@@ -15,6 +15,7 @@ from navkit.events import KeyEvent, MouseClickEvent
 from navkit.reactive import computed, effect, peek, reactive
 from navkit.screen import Surface
 from navkit.style import Style
+from navml.wheel import limit_of
 from navml.widgets.dialog.scroll_bar import ScrollEvent
 
 

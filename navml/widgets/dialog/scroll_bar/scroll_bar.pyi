@@ -11,6 +11,7 @@ from navkit.glyphs import DEFAULT_SCROLLBAR, SCROLLBARS, scrollbar
 from navkit.screen import Surface
 from navkit.stylesheet import StyleProperty
 from navkit.widget import Widget
+from navml.wheel import limit_of
 
 
 class ScrollEvent(Event): ...

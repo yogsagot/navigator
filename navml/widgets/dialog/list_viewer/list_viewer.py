@@ -32,6 +32,7 @@ from navkit.reactive import computed, effect, peek, reactive
 from navkit.screen import Surface
 from navkit.style import Style
 
+from navml.wheel import limit_of
 from navml.widgets.dialog.control import Control
 from navml.widgets.dialog.scroll_bar import ScrollEvent
 
@@ -269,8 +270,10 @@ class ListViewer(Control):
         if self.inert:
             return False
         if event.is_wheel:
-            step = -WHEEL_ROWS if event.button == "wheel_up" else WHEEL_ROWS
-            self.move_cursor(step)
+            # A burst moves no further than the list shows, less one row
+            # (navml.wheel): a short dropped list went past rows unseen.
+            wanted = -WHEEL_ROWS if event.button == "wheel_up" else WHEEL_ROWS
+            self.move_cursor(limit_of(self).step(wanted, self.rows))
             return True
         if event.action != "press" or event.button != "left":
             return False

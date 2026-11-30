@@ -32,6 +32,8 @@ from navkit.screen import Surface
 from navkit.stylesheet import StyleProperty
 from navkit.widget import Widget
 
+from navml.wheel import limit_of
+
 
 @dataclass(frozen=True, slots=True)
 class ScrollEvent(Event):
@@ -109,8 +111,11 @@ class ScrollBar(Widget):
 
     async def on_mouse_click(self, event: MouseClickEvent) -> bool:
         if event.is_wheel:
-            step = -self.step if event.button == "wheel_up" else self.step
-            return await self.scroll_to(self.value + step * 3)
+            # Three steps a notch; a burst no further than a page less one
+            # (navml.wheel).
+            wanted = -self.step * 3 if event.button == "wheel_up" else self.step * 3
+            step = limit_of(self).step(wanted, max(self.page, self.step + 1))
+            return await self.scroll_to(self.value + step) if step else True
         if self._dragging is not None:
             app = self.application
             if app is not None and app.mouse_capture is self:
