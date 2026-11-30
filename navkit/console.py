@@ -45,6 +45,7 @@ import pyte
 from pyte import graphics as _graphics
 from pyte.screens import Char, StaticDefaultDict
 
+from navkit import graphemes
 from navkit.bidi import LaidCell, order_cells
 from navkit.capabilities import is_utf8
 from navkit.screen import ScreenBuffer, Surface, char_width
@@ -184,8 +185,9 @@ pyte.screens.wcwidth = _cell_width
 
 def _loose_mark(char: str) -> bool:
     """A zero-width mark pyte would not combine: no combining class (Thai's
-    vowel and tone marks, many Indic vowel signs)."""
-    return unicodedata.category(char) in ("Mn", "Me") and not unicodedata.combining(char)
+    vowel and tone marks, many Indic vowel signs; and a spacing vowel sign
+    where the terminal folds it into its letter, :data:`navkit.graphemes.MARKS`)."""
+    return graphemes.is_mark(char) and not unicodedata.combining(char)
 
 
 class _Screen(pyte.HistoryScreen):

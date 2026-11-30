@@ -22,7 +22,8 @@ from __future__ import annotations
 
 import re
 
-from navkit.screen import Cell, char_width, is_flag
+from navkit import graphemes
+from navkit.screen import Cell, char_width
 from navkit.style import Style
 
 _SGR = re.compile(r"\x1b\[([0-9;]*)m")
@@ -100,7 +101,7 @@ def _cells(chars: str, style: Style) -> list[Cell]:
     for char in chars:
         if ord(char) < 0x20 or 0x7F <= ord(char) < 0xA0:
             raise ValueError(f"{char!r} is not a cell")
-        joins = char_width(char) == 0 or (len(held) == 1 and is_flag(held + char))
+        joins = char_width(char) == 0 or graphemes.joins(held, char)
         if held and not joins:
             cells.append((held, style))
             cells.extend([("", style)] * (char_width(held) - 1))

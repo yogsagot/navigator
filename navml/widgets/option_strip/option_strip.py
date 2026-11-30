@@ -42,7 +42,8 @@ from navkit.commands import Binding, key_label
 from navkit.events import MouseClickEvent
 from navkit.glyphs import GLYPHS_NERD, GLYPHS_UNICODE
 from navkit.reactive import computed, reactive
-from navkit.screen import Surface, char_width
+from navkit.bidi import display_width
+from navkit.screen import Surface
 from navkit.tooltip import lines, with_keys
 from navkit.widget import Widget
 
@@ -79,7 +80,7 @@ def option_label(word: str, spellings: tuple[str, str], glyphs: int) -> str:
 
 def text_width(text: str) -> int:
     """The columns *text* takes on screen."""
-    return sum(char_width(char) for char in text)
+    return display_width(text)
 
 
 class OptionStrip(Widget):

@@ -19,10 +19,10 @@ import unicodedata
 from collections.abc import Callable, Iterable
 from typing import TYPE_CHECKING
 
-from navkit import glyphs
+from navkit import glyphs, graphemes
 from bidi.mirror import MIRRORED
 
-from navkit.bidi import layout
+from navkit.bidi import clusters, layout
 from navkit.style import DEFAULT_STYLE, RESET_SGR, Style
 
 if TYPE_CHECKING:
@@ -71,7 +71,7 @@ def char_width(char: str) -> int:
     if len(char) > 1:
         if is_flag(char):
             return 2
-        return char_width(char[0])
+        return graphemes.cluster_width(char, char_width)
     code = ord(char)
     if code < 0x20 or 0x7F <= code < 0xA0:
         return 0
@@ -83,6 +83,10 @@ def char_width(char: str) -> int:
     if unicodedata.combining(char) or unicodedata.category(char) in ("Mn", "Me", "Cf"):
         # Marks draw on the cell before them; format characters -- marks of
         # direction, joiners, the soft hyphen -- draw nothing at all.
+        return 0
+    if graphemes.MODE == graphemes.MARKS and unicodedata.category(char) == "Mc":
+        # A spacing vowel sign, drawn by the terminal on its consonant's cell
+        # (kitty); see navkit.graphemes.
         return 0
     # The Private Use Area reports "A" here and so measures one cell, which is
     # what a Nerd Font *Mono* build patches its icons to.  The plain build
@@ -109,10 +113,11 @@ def is_flag(cell: str) -> bool:
 
 
 def _fitting(text: str, limit: int) -> int:
-    """How much of *text*, from the start, fits in *limit* cells."""
+    """How much of *text*, from the start, fits in *limit* cells: whole
+    cells, a letter never parted from the marks on it."""
     used = 0
-    for index, char in enumerate(text):
-        width = char_width(char)
+    for index, cell in clusters(text):
+        width = char_width(cell)
         if used + width > limit:
             return index
         used += width

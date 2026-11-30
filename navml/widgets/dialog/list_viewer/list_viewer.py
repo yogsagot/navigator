@@ -29,7 +29,7 @@ from typing import Any
 from navkit.bidi import display_width
 from navkit.events import KeyEvent, MouseClickEvent
 from navkit.reactive import computed, effect, peek, reactive
-from navkit.screen import Surface, char_width
+from navkit.screen import Surface
 from navkit.style import Style
 
 from navml.widgets.dialog.control import Control
@@ -172,7 +172,7 @@ class ListViewer(Control):
     def cut_text(self, index: int, item: Any) -> str:
         """Row *index*'s :meth:`row_text` while it is wider than the list, else ``""``."""
         text = self.row_text(index, item)
-        return text if sum(char_width(char) for char in text) > self.inner_width else ""
+        return text if display_width(text) > self.inner_width else ""
 
     def tooltip_at(self, x: int, y: int) -> str:
         """The tooltip of the row at *x*, *y*, else the list's own -- the row's

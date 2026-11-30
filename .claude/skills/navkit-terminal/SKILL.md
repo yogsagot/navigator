@@ -1,6 +1,6 @@
 ---
 name: navkit-terminal
-description: The tty layer (navkit/terminal.py, capabilities.py, clipboard.py) -- raw mode, the alternate screen, mouse and bracketed paste, InputParser and escape timeouts, the kitty keyboard protocol and held modifiers, keypad and Ctrl+H/Backspace decoding, TerminalInfo detection and NAVKIT_* overrides, OSC 8 hyperlinks, the OSC 52 clipboard, asking which graphics protocol it speaks (kitty/sixel, NAVKIT_GRAPHICS, cell_px), and tools/keyprobe.py. Use when a key arrives wrong, a terminal behaves differently, or adding a terminal feature.
+description: The tty layer (navkit/terminal.py, capabilities.py, clipboard.py) -- raw mode, the alternate screen, mouse and bracketed paste, InputParser and escape timeouts, the kitty keyboard protocol and held modifiers, keypad and Ctrl+H/Backspace decoding, TerminalInfo detection and NAVKIT_* overrides, how the terminal groups Indic vowel signs and conjuncts into cells (navkit/graphemes.py, NAVKIT_CLUSTERS, measured with CSI 6 n at start), OSC 8 hyperlinks, the OSC 52 clipboard, asking which graphics protocol it speaks (kitty/sixel, NAVKIT_GRAPHICS, cell_px), and tools/keyprobe.py. Use when a key arrives wrong, a terminal behaves differently, or adding a terminal feature.
 ---
 
 # The terminal layer
@@ -172,6 +172,27 @@ screen's `DCS`. `Terminal.notify` writes nothing while suspended or not started.
 - **`cell_px`**, a cell's pixels, is `TIOCGWINSZ`'s pixel fields (`Terminal.cell_px`) first -- refreshed on SIGWINCH,
   a font size change -- else `CSI 16 t`'s answer. Unknown, a picture takes a cell as twice as tall as wide.
 - What is drawn, and when, is `navkit/graphics.py` (`navkit-widgets-input`, *Pictures*).
+
+## Clusters: how wide a vowel sign is, measured at the start
+
+- **Terminals disagree on Indic text** (`navkit/graphemes.py`). `काक्षा` measures 5 in VTE/xterm (`codepoints`: a
+  spacing vowel sign, category Mc, has its own cell), 3 in kitty 0.32 (`marks`: every mark folds into the letter's
+  cell) and 4 in ghostty (`graphemes`: UAX #29 clusters with the Indic conjunct rule GB9c, a cluster two cells wide
+  once anything after its first code point has width). Laid out by the wrong one, a row's frame came out ragged and a
+  diff rewriting one cell of a cluster left blanks (Hindi, Nepali and Bengali in ghostty, kitty and PyCharm).
+- `TerminalInfo.clusters` is guessed from the environment (ghostty, kitty, else codepoints). `Terminal.start` then
+  measures it **synchronously**, before the loop reads anything, because every width a widget measures depends on it:
+  `PROBE` written at the alternate screen's corner, `CSI 6 n`, the corner wiped, the answer awaited up to
+  `CLUSTER_ANSWER_TIMEOUT`. Bytes typed meanwhile are kept (`held_input`) and handed out by the next `read()`, which
+  `_attach_input` schedules. An answer matching none of the three keeps the guess. `NAVKIT_CLUSTERS` states it and
+  nothing is asked. A non-UTF-8 charset is not asked either.
+- `graphemes.use(mode)` is process-wide, like the glyph tier: `bidi.clusters` groups code points into cells by
+  `graphemes.joins`, and `char_width` measures a cell by `graphemes.cluster_width` (and an Mc as 0 under `marks`).
+  **Cut or measure text by cells (`bidi.clusters`, `display_width`, `fit_cells`), never by summing `char_width` per
+  code point**: under `graphemes` that over-counts a conjunct (`क्षा`: 3 against 2).
+- Still per code point: the console's pyte grid, and the viewer's and editor's column models. Under `graphemes`, their
+  cells line up because a cluster's cells are written next to each other, which the terminal joins. The exception is
+  a cluster with two widths after its first code point (`क्षा`), which pushes the rest of that row one column right.
 
 ## Window title
 

@@ -16,15 +16,17 @@ import codecs
 import fcntl
 import os
 import re
+import select
 import struct
 import sys
 import termios
+import time
 import tty
 import unicodedata
 from dataclasses import replace
 from typing import IO
 
-from navkit import keyboard
+from navkit import graphemes, keyboard
 from navkit.capabilities import TerminalInfo, is_utf8
 from navkit.events import (
     Event,
@@ -174,6 +176,10 @@ _CLIPBOARD_REPLY_MAX = 16 * 1024 * 1024
 # long one may be: an ``OK`` or an error message, never more.
 _GRAPHICS_REPLY = b"\x1b_G"
 _GRAPHICS_REPLY_MAX = 4096
+# A cursor position report, ``CSI row ; column R``: the answer to ``CSI 6 n``.
+_CURSOR_REPORT = re.compile(rb"\x1b\[\d+;(\d+)R")
+# How long Terminal.start waits for it, in seconds.
+CLUSTER_ANSWER_TIMEOUT = 0.5
 # Which protocol a terminal speaks, asked once (Terminal.query_graphics): a
 # one-pixel kitty query with an id of its own, the cell size in pixels, and
 # Primary Device Attributes last -- which every terminal answers, so its reply
@@ -1208,6 +1214,9 @@ class Terminal:
         #: and its modes given back.
         self.suspended = False
         self._pending: list[str] = []
+        #: Bytes typed while :meth:`start` waited for the terminal's answer,
+        #: handed out by the next :meth:`read`.
+        self._held_input = b""
         #: The title last sent, and whether the one before Navigator's own
         #: was pushed onto the terminal's title stack to be popped at the end.
         self._title: str | None = None
@@ -1244,6 +1253,58 @@ class Terminal:
             self.erase = erase[0] if isinstance(erase, bytes) else erase
             tty.setraw(self.input_fd)
         self._enter_modes()
+        graphemes.use(self.info.clusters)
+        if self.is_tty and self.info.probe_clusters and is_utf8(self.info.charset):
+            self._measure_clusters()
+
+    def _measure_clusters(self) -> None:
+        """Ask the terminal how wide :data:`navkit.graphemes.PROBE` is, and
+        lay text out its way from now on (:mod:`navkit.graphemes`).
+
+        Written in the corner of the blank alternate screen, measured with a
+        cursor position report (``CSI 6 n``) and wiped at once; the first
+        frame paints over the corner anyway.  Asked before the event loop
+        reads anything, and waited for here, because every width a widget
+        measures depends on it.  Whatever is typed meanwhile is kept for
+        :meth:`read`.  A terminal that does not answer within
+        :data:`CLUSTER_ANSWER_TIMEOUT` keeps the guess.
+        """
+        self.write(f"\x1b[H{graphemes.PROBE}\x1b[6n\x1b[H\x1b[2K")
+        self.flush()
+        fd = self.input_fd
+        deadline = time.monotonic() + CLUSTER_ANSWER_TIMEOUT
+        data = b""
+        while True:
+            found = _CURSOR_REPORT.search(data)
+            if found is not None:
+                break
+            left = deadline - time.monotonic()
+            if left <= 0:
+                self._held_input += data
+                return
+            ready, _, _ = select.select([fd], [], [], left)
+            if not ready:
+                continue
+            try:
+                chunk = os.read(fd, 4096)
+            except (BlockingIOError, InterruptedError):
+                continue
+            if not chunk:
+                break
+            data += chunk
+        if found is None:
+            self._held_input += data
+            return
+        self._held_input += data[: found.start()] + data[found.end() :]
+        mode = graphemes.mode_of_width(int(found.group(1)) - 1)
+        if mode is not None and mode != self.info.clusters:
+            self.info = replace(self.info, clusters=mode)
+            graphemes.use(mode)
+
+    @property
+    def held_input(self) -> bool:
+        """Whether input arrived before the loop was reading it (:meth:`read`)."""
+        return bool(self._held_input)
 
     def stop(self) -> None:
         if not self._started:
@@ -1412,6 +1473,9 @@ class Terminal:
 
     def read(self, size: int = 65536) -> bytes:
         """Read available input.  Returns ``b""`` at end of input."""
+        if self._held_input:
+            data, self._held_input = self._held_input, b""
+            return data
         try:
             return os.read(self.input_fd, size)
         except (BlockingIOError, InterruptedError):

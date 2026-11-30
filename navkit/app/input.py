@@ -162,6 +162,10 @@ class Input(_Base):
         if self.terminal.is_tty:
             self._reader_fd = self.terminal.input_fd
             self._loop.add_reader(self._reader_fd, self._on_readable)
+            if getattr(self.terminal, "held_input", False):
+                # Typed while Terminal.start measured the terminal: the fd
+                # will not say it is readable for bytes already read.
+                self._loop.call_soon(self._read_held)
         for signum in (signal.SIGWINCH, signal.SIGTERM, signal.SIGHUP):
             with contextlib.suppress(NotImplementedError, ValueError, AttributeError):
                 self._loop.add_signal_handler(signum, self._on_signal, signum)
@@ -184,6 +188,10 @@ class Input(_Base):
             with contextlib.suppress(Exception):
                 self._loop.remove_signal_handler(signum)
         self._signals.clear()
+
+    def _read_held(self) -> None:
+        if self.terminal.held_input:  # unless the fd's own callback took it
+            self._on_readable()
 
     def _on_readable(self) -> None:
         data = self.terminal.read()

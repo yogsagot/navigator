@@ -42,6 +42,7 @@ from dataclasses import dataclass, replace
 from functools import lru_cache
 from typing import Mapping
 
+from navkit import graphemes
 from navkit.glyphs import (
     GLYPHS_ASCII,
     GLYPHS_NERD,
@@ -218,6 +219,17 @@ def _bidi(env: Mapping[str, str]) -> str:
     if env.get("TERM") == "xterm-kitty" or env.get("KITTY_WINDOW_ID"):
         return BIDI_WORDS
     return BIDI_APP
+
+
+def _clusters(env: Mapping[str, str]) -> str:
+    """The guess at :attr:`TerminalInfo.clusters` until the terminal is
+    measured: what the first frame is laid out by, so it is best right."""
+    term = env.get("TERM", "")
+    if term == "xterm-ghostty" or env.get("TERM_PROGRAM") == "ghostty":
+        return graphemes.GRAPHEMES
+    if term == "xterm-kitty" or env.get("KITTY_WINDOW_ID"):
+        return graphemes.MARKS
+    return graphemes.CODEPOINTS
 
 
 def _reorders(env: Mapping[str, str]) -> str:
@@ -478,6 +490,13 @@ class TerminalInfo:
     #: speaks (:meth:`navkit.terminal.Terminal.query_graphics`): an interactive
     #: terminal, no multiplexer in between, and ``NAVKIT_GRAPHICS`` unset.
     probe_graphics: bool = False
+    #: Which code points the terminal draws in one cell, and how wide it
+    #: makes it: one of :data:`navkit.graphemes.MODES`.  Guessed from the
+    #: environment, then measured once the terminal is running
+    #: (:attr:`probe_clusters`) unless ``NAVKIT_CLUSTERS`` said.
+    clusters: str = "codepoints"
+    #: Whether :meth:`navkit.terminal.Terminal.start` measures it.
+    probe_clusters: bool = False
     #: One cell's ``(width, height)`` in pixels, or ``None`` while unknown --
     #: what a picture is scaled by to fill whole cells.
     cell_px: tuple[int, int] | None = None
@@ -595,6 +614,10 @@ class TerminalInfo:
         picture is drawn, which is otherwise asked of the terminal once it is
         running -- but not inside tmux or screen, which pass neither protocol
         on unless told to, nor on the Linux console.
+
+        ``NAVKIT_CLUSTERS`` (``codepoints``, ``marks`` or ``graphemes``) says
+        how the terminal groups a letter and its vowel signs into cells
+        (:mod:`navkit.graphemes`), which is otherwise measured at the start.
         """
         env = os.environ if env is None else env
         plain = not is_tty or env.get("TERM", "") in ("", "dumb")
@@ -693,9 +716,17 @@ class TerminalInfo:
         elif choice not in ("none", "off", "no", "0"):
             probe = not plain and env.get("TERM", "") != "linux" and not _multiplexer(env)
 
+        clusters = env.get("NAVKIT_CLUSTERS", "").strip().lower()
+        probe_clusters = False
+        if clusters not in graphemes.MODES:
+            clusters = _clusters(env)
+            probe_clusters = not plain and env.get("TERM", "") != "linux"
+
         return cls(
             graphics=graphics,
             probe_graphics=probe,
+            clusters=clusters,
+            probe_clusters=probe_clusters,
             colors=colors,
             palette=palette,
             glyphs=glyphs,

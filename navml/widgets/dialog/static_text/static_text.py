@@ -11,7 +11,7 @@ from __future__ import annotations
 
 import re
 
-from navkit.bidi import display_width, painted_cells
+from navkit.bidi import clusters, display_width, painted_cells
 from navkit.screen import Surface, char_width
 from navkit.style import Style
 from navkit.widget import Widget
@@ -115,8 +115,8 @@ def _units(paragraph: str) -> list[tuple[str, str]]:
 def _fitting(chunk: str, width: int) -> int:
     """How many characters of *chunk* fit in *width* cells; at least one."""
     used = 0
-    for index, char in enumerate(chunk):
-        used += 0 if char == "~" else char_width(char)
+    for index, cell in clusters(chunk):
+        used += 0 if cell == "~" else char_width(cell)
         if used > width:
             # Only a character with width overflows, so a combining mark --
             # a Thai vowel or tone mark -- always stays on its letter.

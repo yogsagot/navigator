@@ -10,7 +10,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Iterable
 
-from navkit.bidi import display_width
+from navkit.bidi import clusters, display_width
 from navkit.events import Event
 from navkit import glyphs as glyphs_module
 from navkit.screen import char_width
@@ -58,12 +58,12 @@ def skip_cells(text: str, cells: int) -> str:
     if cells <= 0:
         return text
     skipped = 0
-    for index, char in enumerate(text):
+    for index, cell in clusters(text):
         if skipped >= cells:
             return text[index:]
-        skipped += char_width(char)
+        skipped += char_width(cell)
         if skipped > cells:
-            return " " + text[index + 1 :]
+            return " " + text[index + len(cell) :]
     return ""
 
 
@@ -77,8 +77,8 @@ def fit_text(text: str, room: int, marker: str = ELLIPSIS) -> str:
     size = text_width(marker)
     keep = room - size if room > size else room
     used = 0
-    for index, char in enumerate(text):
-        used += char_width(char)
+    for index, cell in clusters(text):
+        used += char_width(cell)
         if used > keep:
             head = text[:index]
             break

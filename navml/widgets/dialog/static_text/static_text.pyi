@@ -6,7 +6,7 @@ from typing import Any as _Any
 from navml.component import Component as _Component
 
 import re
-from navkit.bidi import display_width, painted_cells
+from navkit.bidi import clusters, display_width, painted_cells
 from navkit.screen import Surface, char_width
 from navkit.style import Style
 from navkit.widget import Widget

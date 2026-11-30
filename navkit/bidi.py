@@ -43,6 +43,8 @@ from functools import lru_cache
 
 from bidi.mirror import MIRRORED
 
+from navkit import graphemes
+
 #: One painted cell of laid-out text: the logical index of the character it
 #: starts with, and what it shows (a letter and the marks on it, a shaped
 #: form, a mirrored bracket).
@@ -81,12 +83,9 @@ _LAM_ALEF = {
 }
 
 
-_REGIONAL_A, _REGIONAL_Z = "\U0001f1e6", "\U0001f1ff"
-
-
 def is_mark(char: str) -> bool:
     """Whether *char* draws on the character before it rather than a cell."""
-    return unicodedata.category(char) in ("Mn", "Me")
+    return graphemes.is_mark(char)
 
 
 #: What :func:`reveal` makes visible: the embeddings and overrides
@@ -147,28 +146,23 @@ def has_rtl(text: str) -> bool:
     )
 
 
-def _clusters(text: str) -> list[tuple[int, str]]:
-    """*text* as (index, base and the marks on it), in logical order.
+def clusters(text: str) -> list[tuple[int, str]]:
+    """*text* as (index, what one cell shows), in logical order: a base and
+    the marks on it, as the terminal groups them (:mod:`navkit.graphemes`).
 
     Two Regional Indicators are one cell too: a flag, which a terminal draws
     two cells wide over both (``navkit.screen.is_flag``).
     """
     out: list[tuple[int, str]] = []
+    joins = graphemes.joins
     for index, char in enumerate(text):
-        if (
-            out
-            and _REGIONAL_A <= char <= _REGIONAL_Z
-            and len(out[-1][1]) == 1
-            and _REGIONAL_A <= out[-1][1] <= _REGIONAL_Z
-        ):
-            start, cluster = out[-1]
-            out[-1] = (start, cluster + char)
-        elif out and is_mark(char):
+        if out and joins(out[-1][1], char):
             start, cluster = out[-1]
             out[-1] = (start, cluster + char)
         else:
             out.append((index, char))
     return out
+
 
 
 def _shape(clusters: list[tuple[int, str]]) -> list[tuple[int, str]]:
@@ -224,8 +218,8 @@ def layout(text: str, rtl: bool = False) -> tuple[LaidCell, ...]:
     """
     strong = _first_strong(text)
     if not has_rtl(text) and (strong == "L" or (strong is None and not rtl)):
-        return tuple(_clusters(text))
-    return _order(_clusters(text), strong == "R" or (strong is None and rtl))
+        return tuple(clusters(text))
+    return _order(clusters(text), strong == "R" or (strong is None and rtl))
 
 
 def order_cells(
@@ -403,8 +397,8 @@ def fit_cells(text: str, cells: int) -> str:
     from navkit.screen import char_width  # navkit.screen imports this module
 
     used = 0
-    for index, char in enumerate(text):
-        used += char_width(char)
+    for index, cell in clusters(text):
+        used += char_width(cell)
         if used > cells:
             return text[:index]
     return text

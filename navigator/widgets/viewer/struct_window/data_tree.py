@@ -12,7 +12,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from typing import Any
 
-from navkit.bidi import display_width, reveal
+from navkit.bidi import clusters, display_width, reveal
 from navkit.glyphs import hidden_mark
 from navkit.reactive import computed, effect, peek
 from navkit.screen import Surface, char_width
@@ -54,8 +54,8 @@ def wrap_line(text: str, first: int, width: int) -> list[str]:
     room = max(1, first)
     while True:
         used, cut = 0, len(text)
-        for index, char in enumerate(text):
-            used += char_width(char)
+        for index, cell in clusters(text):
+            used += char_width(cell)
             if used > room:
                 cut = max(1, index)
                 break

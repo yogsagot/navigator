@@ -20,7 +20,7 @@ import time
 from functools import lru_cache
 
 from navkit.i18n import LOCALE, tr
-from navkit.screen import char_width
+from navkit.bidi import display_width
 
 from navml.widgets.dialog.masked_line import mask_for, spans
 
@@ -186,7 +186,7 @@ def _stamp_width(format: str, twelve: bool) -> int:
         for day in range(22, 29):
             when = datetime.datetime(2000, month, day, 23, 59).timetuple()
             text = f"{_date(when, format)} {_time(when, twelve, file=True)}"
-            widest = max(widest, sum(char_width(char) for char in text))
+            widest = max(widest, display_width(text))
     return widest
 
 
