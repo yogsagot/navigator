@@ -307,7 +307,8 @@ MainMenu(MenuBar):
         MenuItem: text='Delete single file', command=DeleteSingle, key='Shift-Del'
             help_topic: "file-operations.md#erase"
             tooltip: "Delete the file at the cursor, not the selection"
-        MenuLine:
+        #: No line before it, as DN had: dropped so the box, with *Projects*
+        #: added, still fits an 80 by 25 screen (asked for).
         MenuItem: text='Execute ~O~S command', command=ExecuteOsCommand
             help_topic: "console.md#execute-a-command"
             tooltip: "Type a command in a box and run it"
