@@ -49,7 +49,7 @@ flag = "KG"
 "~A~dd..." = "~К~ошуу..."
 # navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:44, navigator/widgets/drives/links_dialog/links_dialog.nml:61
 "~E~dit..." = "Т~ү~зөтүү..."
-# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:264 ...
+# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:288 ...
 "~D~elete" = "~Ө~чүрүү"
 # navigator/widgets/drives/host_key_query/host_key_query.nml:11
 "Unknown SSH host" = "Белгисиз SSH сервер"
@@ -87,293 +87,297 @@ flag = "KG"
 "~S~ave in keyring" = "~А~чкычтар топтомуна сактоо"
 # navigator/widgets/drives/password_dialog/password_dialog.nml:34
 "Remember the password in the desktop's keyring, so it is not asked again" = "Сырсөздү иш тактанын ачкычтар топтомунда эстеп калуу, кайра суралбашы үчүн"
-# navigator/widgets/editor/edit_window/edit_window.nml:239
+# navigator/widgets/editor/edit_window/edit_window.nml:263
 "~E~ditor" = "~Р~едактор"
-# navigator/widgets/editor/edit_window/edit_window.nml:241
+# navigator/widgets/editor/edit_window/edit_window.nml:265
 "Editing, the file, search, paragraphs and blocks" = "Түзөтүү, файл, издөө, абзацтар жана блоктор"
-# navigator/widgets/editor/edit_window/edit_window.nml:246, navigator/widgets/editor/file_editor/mouse.py:63
+# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:63
 "~U~ndo" = "~К~айтаруу"
-# navigator/widgets/editor/edit_window/edit_window.nml:247, navigator/widgets/editor/file_editor/mouse.py:64
+# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:64
 "R~e~do" = "Кайта ~ж~асоо"
-# navigator/widgets/editor/edit_window/edit_window.nml:252
+# navigator/widgets/editor/edit_window/edit_window.nml:276
 "C~o~py to..." = "Ф~а~йлга көчүрүү..."
-# navigator/widgets/editor/edit_window/edit_window.nml:253
+# navigator/widgets/editor/edit_window/edit_window.nml:277
 "Write the block to a file" = "Блокту файлга жазуу"
-# navigator/widgets/editor/edit_window/edit_window.nml:254
+# navigator/widgets/editor/edit_window/edit_window.nml:278
 "P~a~ste from..." = "Фа~й~лдан коюу..."
-# navigator/widgets/editor/edit_window/edit_window.nml:255
-"Insert a file's text at the cursor" = "Файлдын текстин курсорго коюу"
-# navigator/widgets/editor/edit_window/edit_window.nml:258
-"Delete the selection without copying it to the clipboard" = "Тандалганды алмашуу буферине көчүрбөй өчүрүү"
-# navigator/widgets/editor/edit_window/edit_window.nml:266
-"Delete a line, a word or the rest of the line" = "Сапты, сөздү же саптын калганын өчүрүү"
-# navigator/widgets/editor/edit_window/edit_window.nml:267, navigator/widgets/editor/file_editor/mouse.py:70
-"~D~elete line" = "Сапты ~ө~чүрүү"
-# navigator/widgets/editor/edit_window/edit_window.nml:268, navigator/widgets/editor/file_editor/mouse.py:71
-"Delete ~w~ord left" = "Сол ~с~өздү өчүрүү"
-# navigator/widgets/editor/edit_window/edit_window.nml:269
-"Delete word ri~g~ht" = "Оң сөздү өч~ү~рүү"
-# navigator/widgets/editor/edit_window/edit_window.nml:270
-"Delete from the cursor to the start of the next word" = "Курсордон кийинки сөздүн башына чейин өчүрүү"
-# navigator/widgets/editor/edit_window/edit_window.nml:271
-"Delete to e~n~d of line" = "Саптын ~а~ягына чейин өчүрүү"
-# navigator/widgets/editor/edit_window/edit_window.nml:272
-"Delete from the cursor to the end of the line" = "Курсордон саптын аягына чейин өчүрүү"
-# navigator/widgets/editor/edit_window/edit_window.nml:273
-"Insert l~i~ne" = "~С~ап коштуруу"
-# navigator/widgets/editor/edit_window/edit_window.nml:275, navigator/widgets/shell/main_menu/main_menu.nml:92
-"~F~ile" = "~Ф~айл"
-# navigator/widgets/editor/edit_window/edit_window.nml:277, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135 ...
-"~O~pen..." = "~А~чуу..."
-# navigator/widgets/editor/edit_window/edit_window.nml:278, navigator/widgets/drives/host_key_query/host_key_query.py:26
-"~S~ave" = "~С~актоо"
 # navigator/widgets/editor/edit_window/edit_window.nml:279
-"Save ~a~s..." = "~Б~ашкача сактоо..."
-# navigator/widgets/editor/edit_window/edit_window.nml:280
-"Save a~l~l..." = "Баа~р~ын сактоо..."
-# navigator/widgets/editor/edit_window/edit_window.nml:282, navigator/widgets/shell/main_menu/main_menu.nml:584
-"New ~v~iew" = "Жа~ң~ы көрүнүш"
-# navigator/widgets/editor/edit_window/edit_window.nml:283
-"Open another window on this text" = "Ушул текст менен дагы бир терезе ачуу"
-# navigator/widgets/editor/edit_window/edit_window.nml:287
-"Line en~d~ings" = "Са~п~ аяктары"
-# navigator/widgets/editor/edit_window/edit_window.nml:289
-"En~c~oding" = "К~о~ддоо"
-# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/shell/main_menu/main_menu.nml:251
-"~P~rint" = "Басып ~ч~ыгаруу"
+"Insert a file's text at the cursor" = "Файлдын текстин курсорго коюу"
+# navigator/widgets/editor/edit_window/edit_window.nml:282
+"Delete the selection without copying it to the clipboard" = "Тандалганды алмашуу буферине көчүрбөй өчүрүү"
+# navigator/widgets/editor/edit_window/edit_window.nml:290
+"Delete a line, a word or the rest of the line" = "Сапты, сөздү же саптын калганын өчүрүү"
+# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:70
+"~D~elete line" = "Сапты ~ө~чүрүү"
+# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:71
+"Delete ~w~ord left" = "Сол ~с~өздү өчүрүү"
 # navigator/widgets/editor/edit_window/edit_window.nml:293
-"Print ~b~lock" = "Б~л~окту басып чыгаруу"
+"Delete word ri~g~ht" = "Оң сөздү өч~ү~рүү"
+# navigator/widgets/editor/edit_window/edit_window.nml:294
+"Delete from the cursor to the start of the next word" = "Курсордон кийинки сөздүн башына чейин өчүрүү"
+# navigator/widgets/editor/edit_window/edit_window.nml:295
+"Delete to e~n~d of line" = "Саптын ~а~ягына чейин өчүрүү"
 # navigator/widgets/editor/edit_window/edit_window.nml:296
-"~M~ain menu" = "~Н~егизги меню"
-# navigator/widgets/editor/edit_window/edit_window.nml:297, navigator/widgets/shell/main_menu/main_menu.nml:314
-"E~x~it" = "Чыг~у~у"
-# navigator/widgets/editor/edit_window/edit_window.nml:298, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
-"~S~earch" = "~И~здөө"
-# navigator/widgets/editor/edit_window/edit_window.nml:301
-"Find ~b~ar" = "Издөө ~т~илкеси"
-# navigator/widgets/editor/edit_window/edit_window.nml:302
-"Search as you type, in a bar over the text" = "Тексттин үстүндөгү тилкеде, терүү учурунда издөө"
+"Delete from the cursor to the end of the line" = "Курсордон саптын аягына чейин өчүрүү"
+# navigator/widgets/editor/edit_window/edit_window.nml:297
+"Insert l~i~ne" = "~С~ап коштуруу"
+# navigator/widgets/editor/edit_window/edit_window.nml:299, navigator/widgets/shell/main_menu/main_menu.nml:92
+"~F~ile" = "~Ф~айл"
+# navigator/widgets/editor/edit_window/edit_window.nml:301, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135 ...
+"~O~pen..." = "~А~чуу..."
+# navigator/widgets/editor/edit_window/edit_window.nml:302, navigator/widgets/drives/host_key_query/host_key_query.py:26
+"~S~ave" = "~С~актоо"
 # navigator/widgets/editor/edit_window/edit_window.nml:303
-"Replace b~a~r" = "Алмаштыруу ти~л~кеси"
-# navigator/widgets/editor/edit_window/edit_window.nml:305, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
-"~F~ind..." = "~И~здөө..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/editor/file_editor/mouse.py:75
-"~R~eplace..." = "~А~лмаштыруу..."
+"Save ~a~s..." = "~Б~ашкача сактоо..."
+# navigator/widgets/editor/edit_window/edit_window.nml:304
+"Save a~l~l..." = "Баа~р~ын сактоо..."
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:585
+"New ~v~iew" = "Жа~ң~ы көрүнүш"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
-"~S~earch again" = "~К~айра издөө"
-# navigator/widgets/editor/edit_window/edit_window.nml:308
-"Re~v~ersed search" = "Т~е~скери издөө"
-# navigator/widgets/editor/edit_window/edit_window.nml:309
-"~G~o to line number..." = "~С~ап номерине өтүү..."
+"Open another window on this text" = "Ушул текст менен дагы бир терезе ачуу"
 # navigator/widgets/editor/edit_window/edit_window.nml:311
-"~M~atching bracket" = "Ж~у~п кашаа"
-# navigator/widgets/editor/edit_window/edit_window.nml:312
-"Jump to the bracket that pairs with the one at the cursor" = "Курсордогу кашаа менен жуп түзгөн кашаага өтүү"
+"Line en~d~ings" = "Са~п~ аяктары"
+# navigator/widgets/editor/edit_window/edit_window.nml:313
+"En~c~oding" = "К~о~ддоо"
+# navigator/widgets/editor/edit_window/edit_window.nml:316, navigator/widgets/shell/main_menu/main_menu.nml:251
+"~P~rint" = "Басып ~ч~ыгаруу"
 # navigator/widgets/editor/edit_window/edit_window.nml:317
-"Pla~c~e marker" = "~Б~елги коюу"
-# navigator/widgets/editor/edit_window/edit_window.nml:319
-"Keep the cursor's place as one of nine markers" = "Курсордун ордун тогуз белгинин бири катары сактоо"
-# navigator/widgets/editor/edit_window/edit_window.nml:320, navigator/widgets/editor/edit_window/edit_window.nml:341
-"Marker ~1~" = "Белги ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:321
-"Keep the cursor's place as marker 1" = "Курсордун ордун 1-белги катары сактоо"
-# navigator/widgets/editor/edit_window/edit_window.nml:322, navigator/widgets/editor/edit_window/edit_window.nml:343
-"Marker ~2~" = "Белги ~2~"
-# navigator/widgets/editor/edit_window/edit_window.nml:323
-"Keep the cursor's place as marker 2" = "Курсордун ордун 2-белги катары сактоо"
-# navigator/widgets/editor/edit_window/edit_window.nml:324, navigator/widgets/editor/edit_window/edit_window.nml:345
-"Marker ~3~" = "Белги ~3~"
+"Print ~b~lock" = "Б~л~окту басып чыгаруу"
+# navigator/widgets/editor/edit_window/edit_window.nml:320
+"~M~ain menu" = "~Н~егизги меню"
+# navigator/widgets/editor/edit_window/edit_window.nml:321, navigator/widgets/shell/main_menu/main_menu.nml:315
+"E~x~it" = "Чыг~у~у"
+# navigator/widgets/editor/edit_window/edit_window.nml:322, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
+"~S~earch" = "~И~здөө"
 # navigator/widgets/editor/edit_window/edit_window.nml:325
-"Keep the cursor's place as marker 3" = "Курсордун ордун 3-белги катары сактоо"
-# navigator/widgets/editor/edit_window/edit_window.nml:326, navigator/widgets/editor/edit_window/edit_window.nml:347
-"Marker ~4~" = "Белги ~4~"
+"Find ~b~ar" = "Издөө ~т~илкеси"
+# navigator/widgets/editor/edit_window/edit_window.nml:326
+"Search as you type, in a bar over the text" = "Тексттин үстүндөгү тилкеде, терүү учурунда издөө"
 # navigator/widgets/editor/edit_window/edit_window.nml:327
-"Keep the cursor's place as marker 4" = "Курсордун ордун 4-белги катары сактоо"
-# navigator/widgets/editor/edit_window/edit_window.nml:328, navigator/widgets/editor/edit_window/edit_window.nml:349
-"Marker ~5~" = "Белги ~5~"
-# navigator/widgets/editor/edit_window/edit_window.nml:329
-"Keep the cursor's place as marker 5" = "Курсордун ордун 5-белги катары сактоо"
-# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/edit_window/edit_window.nml:351
-"Marker ~6~" = "Белги ~6~"
+"Replace b~a~r" = "Алмаштыруу ти~л~кеси"
+# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
+"~F~ind..." = "~И~здөө..."
+# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:75
+"~R~eplace..." = "~А~лмаштыруу..."
 # navigator/widgets/editor/edit_window/edit_window.nml:331
-"Keep the cursor's place as marker 6" = "Курсордун ордун 6-белги катары сактоо"
-# navigator/widgets/editor/edit_window/edit_window.nml:332, navigator/widgets/editor/edit_window/edit_window.nml:353
-"Marker ~7~" = "Белги ~7~"
+"~S~earch again" = "~К~айра издөө"
+# navigator/widgets/editor/edit_window/edit_window.nml:332
+"Re~v~ersed search" = "Т~е~скери издөө"
 # navigator/widgets/editor/edit_window/edit_window.nml:333
-"Keep the cursor's place as marker 7" = "Курсордун ордун 7-белги катары сактоо"
-# navigator/widgets/editor/edit_window/edit_window.nml:334, navigator/widgets/editor/edit_window/edit_window.nml:355
-"Marker ~8~" = "Белги ~8~"
+"~G~o to line number..." = "~С~ап номерине өтүү..."
 # navigator/widgets/editor/edit_window/edit_window.nml:335
-"Keep the cursor's place as marker 8" = "Курсордун ордун 8-белги катары сактоо"
-# navigator/widgets/editor/edit_window/edit_window.nml:336, navigator/widgets/editor/edit_window/edit_window.nml:357
-"Marker ~9~" = "Белги ~9~"
-# navigator/widgets/editor/edit_window/edit_window.nml:337
-"Keep the cursor's place as marker 9" = "Курсордун ордун 9-белги катары сактоо"
-# navigator/widgets/editor/edit_window/edit_window.nml:338
-"G~o~ to marker" = "Белгиге ~ө~түү"
-# navigator/widgets/editor/edit_window/edit_window.nml:340
-"Take the cursor back to a place kept as a marker" = "Курсорду белги катары сакталган жерге кайтаруу"
-# navigator/widgets/editor/edit_window/edit_window.nml:342
-"Take the cursor back to marker 1" = "Курсорду 1-белгиге кайтаруу"
-# navigator/widgets/editor/edit_window/edit_window.nml:344
-"Take the cursor back to marker 2" = "Курсорду 2-белгиге кайтаруу"
-# navigator/widgets/editor/edit_window/edit_window.nml:346
-"Take the cursor back to marker 3" = "Курсорду 3-белгиге кайтаруу"
-# navigator/widgets/editor/edit_window/edit_window.nml:348
-"Take the cursor back to marker 4" = "Курсорду 4-белгиге кайтаруу"
-# navigator/widgets/editor/edit_window/edit_window.nml:350
-"Take the cursor back to marker 5" = "Курсорду 5-белгиге кайтаруу"
-# navigator/widgets/editor/edit_window/edit_window.nml:352
-"Take the cursor back to marker 6" = "Курсорду 6-белгиге кайтаруу"
-# navigator/widgets/editor/edit_window/edit_window.nml:354
-"Take the cursor back to marker 7" = "Курсорду 7-белгиге кайтаруу"
-# navigator/widgets/editor/edit_window/edit_window.nml:356
-"Take the cursor back to marker 8" = "Курсорду 8-белгиге кайтаруу"
-# navigator/widgets/editor/edit_window/edit_window.nml:358
-"Take the cursor back to marker 9" = "Курсорду 9-белгиге кайтаруу"
+"~M~atching bracket" = "Ж~у~п кашаа"
+# navigator/widgets/editor/edit_window/edit_window.nml:336
+"Jump to the bracket that pairs with the one at the cursor" = "Курсордогу кашаа менен жуп түзгөн кашаага өтүү"
+# navigator/widgets/editor/edit_window/edit_window.nml:341
+"Pla~c~e marker" = "~Б~елги коюу"
+# navigator/widgets/editor/edit_window/edit_window.nml:343
+"Keep the cursor's place as one of nine markers" = "Курсордун ордун тогуз белгинин бири катары сактоо"
+# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
+"Marker ~1~" = "Белги ~1~"
+# navigator/widgets/editor/edit_window/edit_window.nml:345
+"Keep the cursor's place as marker 1" = "Курсордун ордун 1-белги катары сактоо"
+# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
+"Marker ~2~" = "Белги ~2~"
+# navigator/widgets/editor/edit_window/edit_window.nml:347
+"Keep the cursor's place as marker 2" = "Курсордун ордун 2-белги катары сактоо"
+# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
+"Marker ~3~" = "Белги ~3~"
+# navigator/widgets/editor/edit_window/edit_window.nml:349
+"Keep the cursor's place as marker 3" = "Курсордун ордун 3-белги катары сактоо"
+# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
+"Marker ~4~" = "Белги ~4~"
+# navigator/widgets/editor/edit_window/edit_window.nml:351
+"Keep the cursor's place as marker 4" = "Курсордун ордун 4-белги катары сактоо"
+# navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
+"Marker ~5~" = "Белги ~5~"
+# navigator/widgets/editor/edit_window/edit_window.nml:353
+"Keep the cursor's place as marker 5" = "Курсордун ордун 5-белги катары сактоо"
+# navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
+"Marker ~6~" = "Белги ~6~"
+# navigator/widgets/editor/edit_window/edit_window.nml:355
+"Keep the cursor's place as marker 6" = "Курсордун ордун 6-белги катары сактоо"
+# navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
+"Marker ~7~" = "Белги ~7~"
+# navigator/widgets/editor/edit_window/edit_window.nml:357
+"Keep the cursor's place as marker 7" = "Курсордун ордун 7-белги катары сактоо"
+# navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
+"Marker ~8~" = "Белги ~8~"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
-"Pa~r~agraph" = "Аб~з~ац"
-# navigator/widgets/editor/edit_window/edit_window.nml:361, navigator/widgets/editor/edit_window/edit_window.nml:373
-"~J~ustify" = "~Т~егиздөө"
+"Keep the cursor's place as marker 8" = "Курсордун ордун 8-белги катары сактоо"
+# navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
+"Marker ~9~" = "Белги ~9~"
+# navigator/widgets/editor/edit_window/edit_window.nml:361
+"Keep the cursor's place as marker 9" = "Курсордун ордун 9-белги катары сактоо"
 # navigator/widgets/editor/edit_window/edit_window.nml:362
-"Justify the block's paragraph to both margins" = "Блоктун абзацын эки чети боюнча тегиздөө"
-# navigator/widgets/editor/edit_window/edit_window.nml:363, navigator/widgets/editor/edit_window/edit_window.nml:375
-"~R~ight" = "~О~ңго"
-# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:377
-"~L~eft" = "~С~олго"
-# navigator/widgets/editor/edit_window/edit_window.nml:365, navigator/widgets/editor/edit_window/edit_window.nml:379
-"~C~enter" = "О~р~того"
+"G~o~ to marker" = "Белгиге ~ө~түү"
+# navigator/widgets/editor/edit_window/edit_window.nml:364
+"Take the cursor back to a place kept as a marker" = "Курсорду белги катары сакталган жерге кайтаруу"
+# navigator/widgets/editor/edit_window/edit_window.nml:366
+"Take the cursor back to marker 1" = "Курсорду 1-белгиге кайтаруу"
+# navigator/widgets/editor/edit_window/edit_window.nml:368
+"Take the cursor back to marker 2" = "Курсорду 2-белгиге кайтаруу"
 # navigator/widgets/editor/edit_window/edit_window.nml:370
-"Current li~n~e" = "~У~чурдагы сап"
+"Take the cursor back to marker 3" = "Курсорду 3-белгиге кайтаруу"
 # navigator/widgets/editor/edit_window/edit_window.nml:372
-"Format the cursor's line alone" = "Курсордогу сапты гана форматтоо"
+"Take the cursor back to marker 4" = "Курсорду 4-белгиге кайтаруу"
 # navigator/widgets/editor/edit_window/edit_window.nml:374
-"Justify the cursor's line to both margins" = "Курсордогу сапты эки чети боюнча тегиздөө"
+"Take the cursor back to marker 5" = "Курсорду 5-белгиге кайтаруу"
 # navigator/widgets/editor/edit_window/edit_window.nml:376
-"Put the cursor's line against the right margin" = "Курсордогу сапты оң четке коюу"
+"Take the cursor back to marker 6" = "Курсорду 6-белгиге кайтаруу"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Put the cursor's line at the left margin" = "Курсордогу сапты сол четке коюу"
+"Take the cursor back to marker 7" = "Курсорду 7-белгиге кайтаруу"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"Center the cursor's line between the margins" = "Курсордогу сапты четтердин ортосуна коюу"
+"Take the cursor back to marker 8" = "Курсорду 8-белгиге кайтаруу"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"~M~argins..." = "~Ч~еттер..."
-# navigator/widgets/editor/edit_window/edit_window.nml:383, navigator/widgets/editor/edit_window/edit_window.nml:432, navigator/widgets/editor/edit_window/edit_window.nml:437 ...
-"~B~lock" = "~Б~лок"
-# navigator/widgets/editor/edit_window/edit_window.nml:388
-"Mar~k~ start" = "Блоктун ~б~аштоосу"
-# navigator/widgets/editor/edit_window/edit_window.nml:389
-"Begin the block at the cursor" = "Блокту курсордон баштоо"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Mark ~e~nd" = "Блоктун ~а~ягы"
-# navigator/widgets/editor/edit_window/edit_window.nml:391
-"End the block at the cursor" = "Блокту курсордо бүтүрүү"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Mark ~w~ord" = "~С~өздү белгилөө"
-# navigator/widgets/editor/edit_window/edit_window.nml:393
-"Mark the word at the cursor as the block" = "Курсордогу сөздү блок катары белгилөө"
+"Take the cursor back to marker 9" = "Курсорду 9-белгиге кайтаруу"
+# navigator/widgets/editor/edit_window/edit_window.nml:383
+"Pa~r~agraph" = "Аб~з~ац"
+# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:397
+"~J~ustify" = "~Т~егиздөө"
+# navigator/widgets/editor/edit_window/edit_window.nml:386
+"Justify the block's paragraph to both margins" = "Блоктун абзацын эки чети боюнча тегиздөө"
+# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:399
+"~R~ight" = "~О~ңго"
+# navigator/widgets/editor/edit_window/edit_window.nml:388, navigator/widgets/editor/edit_window/edit_window.nml:401
+"~L~eft" = "~С~олго"
+# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:403
+"~C~enter" = "О~р~того"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"Mark li~n~e" = "Сапты бел~г~илөө"
-# navigator/widgets/editor/edit_window/edit_window.nml:395
-"Mark the cursor's line as the block" = "Курсордогу сапты блок катары белгилөө"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"~G~o to block start" = "Блоктун башына ө~т~үү"
+"Current li~n~e" = "~У~чурдагы сап"
+# navigator/widgets/editor/edit_window/edit_window.nml:396
+"Format the cursor's line alone" = "Курсордогу сапты гана форматтоо"
 # navigator/widgets/editor/edit_window/edit_window.nml:398
-"Take the cursor to where the block begins" = "Курсорду блок башталган жерге алып баруу"
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Go to block en~d~" = "Блоктун аягына өт~ү~ү"
+"Justify the cursor's line to both margins" = "Курсордогу сапты эки чети боюнча тегиздөө"
 # navigator/widgets/editor/edit_window/edit_window.nml:400
-"Take the cursor to where the block ends" = "Курсорду блок бүткөн жерге алып баруу"
+"Put the cursor's line against the right margin" = "Курсордогу сапты оң четке коюу"
 # navigator/widgets/editor/edit_window/edit_window.nml:402
-"~M~ove" = "~Ж~ылдыруу"
+"Put the cursor's line at the left margin" = "Курсордогу сапты сол четке коюу"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"~I~ndent" = "Ч~е~гинүү"
-# navigator/widgets/editor/edit_window/edit_window.nml:405
-"~U~nindent" = "Чеги~н~үүнү алуу"
-# navigator/widgets/editor/edit_window/edit_window.nml:407
-"~H~ide/show block" = "Б~л~окту жашыруу/көрсөтүү"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"Hide the marked block, or show it again" = "Белгиленген блокту жашыруу же кайра көрсөтүү"
-# navigator/widgets/editor/edit_window/edit_window.nml:410
-"U~p~percase" = "Ч~о~ң тамгалар"
-# navigator/widgets/editor/edit_window/edit_window.nml:411, navigator/widgets/editor/edit_window/edit_window.nml:433
-"~L~owercase" = "Кичине та~м~галар"
+"Center the cursor's line between the margins" = "Курсордогу сапты четтердин ортосуна коюу"
+# navigator/widgets/editor/edit_window/edit_window.nml:406
+"~M~argins..." = "~Ч~еттер..."
+# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/editor/edit_window/edit_window.nml:461 ...
+"~B~lock" = "~Б~лок"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Capi~t~alize" = "Ба~ш~ тамга"
+"Mar~k~ start" = "Блоктун ~б~аштоосу"
+# navigator/widgets/editor/edit_window/edit_window.nml:413
+"Begin the block at the cursor" = "Блокту курсордон баштоо"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"~S~ort" = "~И~ргөө"
+"Mark ~e~nd" = "Блоктун ~а~ягы"
 # navigator/widgets/editor/edit_window/edit_window.nml:415
-"Sort the lines by the column block" = "Саптарды тилке блогу боюнча иргөө"
+"End the block at the cursor" = "Блокту курсордо бүтүрүү"
+# navigator/widgets/editor/edit_window/edit_window.nml:416
+"Mark ~w~ord" = "~С~өздү белгилөө"
 # navigator/widgets/editor/edit_window/edit_window.nml:417
-"C~a~lculate sum" = "Сумманы ~э~септөө"
+"Mark the word at the cursor as the block" = "Курсордогу сөздү блок катары белгилөө"
 # navigator/widgets/editor/edit_window/edit_window.nml:418
-"Add up the column block's numbers; the sum goes to the clipboard" = "Тилке блогундагы сандарды кошуу; сумма алмашуу буферине түшөт"
+"Mark li~n~e" = "Сапты бел~г~илөө"
 # navigator/widgets/editor/edit_window/edit_window.nml:419
-"~M~isc" = "Тү~р~дүү"
+"Mark the cursor's line as the block" = "Курсордогу сапты блок катары белгилөө"
 # navigator/widgets/editor/edit_window/edit_window.nml:421
-"Insert ~d~ate" = "~Д~атаны коюу"
+"~G~o to block start" = "Блоктун башына ө~т~үү"
 # navigator/widgets/editor/edit_window/edit_window.nml:422
-"Insert ~t~ime" = "~У~бакытты коюу"
+"Take the cursor to where the block begins" = "Курсорду блок башталган жерге алып баруу"
 # navigator/widgets/editor/edit_window/edit_window.nml:423
-"Du~p~licate line" = "Сапты ~к~айталоо"
-# navigator/widgets/editor/edit_window/edit_window.nml:424, navigator/widgets/shell/main_menu/main_menu.nml:376
-"Character ta~b~le" = "Белгилер ~т~аблицасы"
-# navigator/widgets/editor/edit_window/edit_window.nml:425
-"Line Dra~w~ing" = "Сызык ~ч~ийүү"
+"Go to block en~d~" = "Блоктун аягына өт~ү~ү"
+# navigator/widgets/editor/edit_window/edit_window.nml:424
+"Take the cursor to where the block ends" = "Курсорду блок бүткөн жерге алып баруу"
 # navigator/widgets/editor/edit_window/edit_window.nml:426
-"Draw lines with the arrow keys: off, single, double" = "Жебе баскычтары менен сызык чийүү: өчүк, жалгыз, кош"
+"~M~ove" = "~Ж~ылдыруу"
 # navigator/widgets/editor/edit_window/edit_window.nml:428
-"~U~ppercase" = "Ч~о~ң тамгалар"
-# navigator/widgets/editor/edit_window/edit_window.nml:430, navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:440
-"~W~ord" = "~С~өз"
-# navigator/widgets/editor/edit_window/edit_window.nml:431, navigator/widgets/editor/edit_window/edit_window.nml:436, navigator/widgets/editor/edit_window/edit_window.nml:441
-"~L~ine" = "С~а~п"
-# navigator/widgets/editor/edit_window/edit_window.nml:438, navigator/widgets/editor/file_editor/mouse.py:83
-"~C~apitalize" = "~Б~аш тамга"
+"~I~ndent" = "Ч~е~гинүү"
+# navigator/widgets/editor/edit_window/edit_window.nml:429
+"~U~nindent" = "Чеги~н~үүнү алуу"
+# navigator/widgets/editor/edit_window/edit_window.nml:431
+"~H~ide/show block" = "Б~л~окту жашыруу/көрсөтүү"
+# navigator/widgets/editor/edit_window/edit_window.nml:432
+"Hide the marked block, or show it again" = "Белгиленген блокту жашыруу же кайра көрсөтүү"
+# navigator/widgets/editor/edit_window/edit_window.nml:434
+"U~p~percase" = "Ч~о~ң тамгалар"
+# navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:457
+"~L~owercase" = "Кичине та~м~галар"
+# navigator/widgets/editor/edit_window/edit_window.nml:436
+"Capi~t~alize" = "Ба~ш~ тамга"
+# navigator/widgets/editor/edit_window/edit_window.nml:438
+"~S~ort" = "~И~ргөө"
+# navigator/widgets/editor/edit_window/edit_window.nml:439
+"Sort the lines by the column block" = "Саптарды тилке блогу боюнча иргөө"
+# navigator/widgets/editor/edit_window/edit_window.nml:441
+"C~a~lculate sum" = "Сумманы ~э~септөө"
+# navigator/widgets/editor/edit_window/edit_window.nml:442
+"Add up the column block's numbers; the sum goes to the clipboard" = "Тилке блогундагы сандарды кошуу; сумма алмашуу буферине түшөт"
 # navigator/widgets/editor/edit_window/edit_window.nml:443
-"Optio~n~s" = "~П~араметрлер"
+"~M~isc" = "Тү~р~дүү"
 # navigator/widgets/editor/edit_window/edit_window.nml:445
-"~B~ackspace indents" = "Backspace ~ч~егинет"
+"Insert ~d~ate" = "~Д~атаны коюу"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"Backspace at a line's start goes back to an indent above" = "Саптын башындагы Backspace жогорку чегинүүгө кайтат"
+"Insert ~t~ime" = "~У~бакытты коюу"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"AutoB~r~ackets" = "Авто~к~ашаалар"
-# navigator/widgets/editor/edit_window/edit_window.nml:448
-"Auto~i~ndent" = "~А~вточегинүү"
+"Du~p~licate line" = "Сапты ~к~айталоо"
+# navigator/widgets/editor/edit_window/edit_window.nml:448, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "Белгилер ~т~аблицасы"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"~A~uto wrap" = "Авто~т~асымалдоо"
-# navigator/widgets/editor/edit_window/edit_window.nml:450, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "Тас~ы~малдаганда тегиздөө"
-# navigator/widgets/editor/edit_window/edit_window.nml:451
-"Widen a wrapped line to the margin" = "Тасымалданган сапты четке чейин кеңейтүү"
-# navigator/widgets/editor/edit_window/edit_window.nml:452, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "~В~ертикалдык блоктор"
-# navigator/widgets/editor/edit_window/edit_window.nml:453
-"Mark column blocks instead of line ones" = "Сап блокторунун ордуна тилке блокторун белгилөө"
-# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "~О~птималдуу толтуруу"
-# navigator/widgets/editor/edit_window/edit_window.nml:455
-"Write blanks as tabs where they reach a tab stop" = "Табуляция токтотмосуна жеткен боштуктарды табуляция катары жазуу"
-# navigator/widgets/editor/edit_window/edit_window.nml:457
-"~T~ab characters" = "Табуляция ~б~елгилери"
-# navigator/widgets/editor/edit_window/edit_window.nml:458
-"Tab types tab characters, not spaces" = "Tab боштук эмес, табуляция белгисин терет"
-# navigator/widgets/editor/edit_window/edit_window.nml:460
-"Soft ~w~rap" = "~Ж~умшак тасымал"
-# navigator/widgets/editor/edit_window/edit_window.nml:461
-"Show long lines wrapped at the edge, the text unchanged" = "Узун саптарды четинде тасымалдап көрсөтүү, текст өзгөрбөйт"
-# navigator/widgets/editor/edit_window/edit_window.nml:463
-"Line ~n~umbers" = "Сап ~н~омерлери"
-# navigator/widgets/editor/edit_window/edit_window.nml:464
-"Number the lines in a gutter beside the text" = "Саптарды тексттин жанындагы тилкеде номерлөө"
-# navigator/widgets/editor/edit_window/edit_window.nml:465
-"Current ~l~ine highlight" = "Учурдагы ~с~апты бөлүү"
-# navigator/widgets/editor/edit_window/edit_window.nml:466
-"Current ~c~olumn highlight" = "~У~чурдагы тилкени бөлүү"
+"Line Dra~w~ing" = "Сызык ~ч~ийүү"
+# navigator/widgets/editor/edit_window/edit_window.nml:450
+"Draw lines with the arrow keys: off, single, double" = "Жебе баскычтары менен сызык чийүү: өчүк, жалгыз, кош"
+# navigator/widgets/editor/edit_window/edit_window.nml:452
+"~U~ppercase" = "Ч~о~ң тамгалар"
+# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/editor/edit_window/edit_window.nml:459, navigator/widgets/editor/edit_window/edit_window.nml:464
+"~W~ord" = "~С~өз"
+# navigator/widgets/editor/edit_window/edit_window.nml:455, navigator/widgets/editor/edit_window/edit_window.nml:460, navigator/widgets/editor/edit_window/edit_window.nml:465
+"~L~ine" = "С~а~п"
+# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/file_editor/mouse.py:83
+"~C~apitalize" = "~Б~аш тамга"
 # navigator/widgets/editor/edit_window/edit_window.nml:467
-"Syntax ~h~ighlight" = "С~и~нтаксисти бөлүү"
+"Optio~n~s" = "~П~араметрлер"
 # navigator/widgets/editor/edit_window/edit_window.nml:469
+"~B~ackspace indents" = "Backspace ~ч~егинет"
+# navigator/widgets/editor/edit_window/edit_window.nml:470
+"Backspace at a line's start goes back to an indent above" = "Саптын башындагы Backspace жогорку чегинүүгө кайтат"
+# navigator/widgets/editor/edit_window/edit_window.nml:471
+"AutoB~r~ackets" = "Авто~к~ашаалар"
+# navigator/widgets/editor/edit_window/edit_window.nml:472
+"Auto~i~ndent" = "~А~вточегинүү"
+# navigator/widgets/editor/edit_window/edit_window.nml:473
+"~A~uto wrap" = "Авто~т~асымалдоо"
+# navigator/widgets/editor/edit_window/edit_window.nml:474, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "Тас~ы~малдаганда тегиздөө"
+# navigator/widgets/editor/edit_window/edit_window.nml:475
+"Widen a wrapped line to the margin" = "Тасымалданган сапты четке чейин кеңейтүү"
+# navigator/widgets/editor/edit_window/edit_window.nml:476, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "~В~ертикалдык блоктор"
+# navigator/widgets/editor/edit_window/edit_window.nml:477
+"Mark column blocks instead of line ones" = "Сап блокторунун ордуна тилке блокторун белгилөө"
+# navigator/widgets/editor/edit_window/edit_window.nml:478, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "~О~птималдуу толтуруу"
+# navigator/widgets/editor/edit_window/edit_window.nml:479
+"Write blanks as tabs where they reach a tab stop" = "Табуляция токтотмосуна жеткен боштуктарды табуляция катары жазуу"
+# navigator/widgets/editor/edit_window/edit_window.nml:481
+"~T~ab characters" = "Табуляция ~б~елгилери"
+# navigator/widgets/editor/edit_window/edit_window.nml:482
+"Tab types tab characters, not spaces" = "Tab боштук эмес, табуляция белгисин терет"
+# navigator/widgets/editor/edit_window/edit_window.nml:484
+"Soft ~w~rap" = "~Ж~умшак тасымал"
+# navigator/widgets/editor/edit_window/edit_window.nml:485
+"Show long lines wrapped at the edge, the text unchanged" = "Узун саптарды четинде тасымалдап көрсөтүү, текст өзгөрбөйт"
+# navigator/widgets/editor/edit_window/edit_window.nml:487
+"Split ~p~review" = "Б~ө~лүнгөн алдын ала көрүү"
+# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/option_items.py:116
+"Show a Markdown or HTML text rendered beside itself" = "Markdown же HTML текстин иштетилген түрдө жанында көрсөтүү"
+# navigator/widgets/editor/edit_window/edit_window.nml:490
+"Line ~n~umbers" = "Сап ~н~омерлери"
+# navigator/widgets/editor/edit_window/edit_window.nml:491
+"Number the lines in a gutter beside the text" = "Саптарды тексттин жанындагы тилкеде номерлөө"
+# navigator/widgets/editor/edit_window/edit_window.nml:492
+"Current ~l~ine highlight" = "Учурдагы ~с~апты бөлүү"
+# navigator/widgets/editor/edit_window/edit_window.nml:493
+"Current ~c~olumn highlight" = "~У~чурдагы тилкени бөлүү"
+# navigator/widgets/editor/edit_window/edit_window.nml:494
+"Syntax ~h~ighlight" = "С~и~нтаксисти бөлүү"
+# navigator/widgets/editor/edit_window/edit_window.nml:496
 "Show hi~d~den characters" = "Жа~ш~ыруун белгилерди көрсөтүү"
-# navigator/widgets/editor/edit_window/edit_window.nml:474
+# navigator/widgets/editor/edit_window/edit_window.nml:501
 "File t~y~pe" = "Файлдын т~ү~рү"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Алмаштыруу"
@@ -835,7 +839,7 @@ flag = "KG"
 "Give this answer for every file that is already there" = "Мурунтан бар ар бир файлга ушул жоопту берүү"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "Ү~с~түнө жазуу"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:648, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
 "A~p~pend" = "~К~ошуу"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "~А~т алмаш"
@@ -933,7 +937,7 @@ flag = "KG"
 "Classic ~t~etris" = "~К~лассикалык тетрис"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:50
 "Penti~x~" = "Penti~x~"
-# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:481
+# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:482
 "~O~ptions" = "~П~араметрлер"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:66
 "~P~iece preview" = "Кийинки ~ф~игура"
@@ -941,7 +945,7 @@ flag = "KG"
 "Show the next piece (it scores less)" = "Кийинки фигураны көрсөтүү (упай азыраак)"
 # navigator/widgets/game/game_window/game_window.nml:22
 "Navigator's game" = "Navigator оюну"
-# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:458
+# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:459
 "~N~ew" = "Жа~ң~ы"
 # navigator/widgets/game/game_window/game_window.nml:76, navigator/widgets/game/game_window/game_window.nml:107
 "~S~etup" = "Ж~ө~ндөө"
@@ -995,7 +999,7 @@ flag = "KG"
 "~L~abel" = "~А~ты"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "Тилкелерди жөндөө"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:99, navigator/widgets/editor/option_items.py:135 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
 "Show" = "Көрсөт"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "~Ө~лчөм"
@@ -1805,13 +1809,13 @@ flag = "KG"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "F3 кайсы файлдарды иштетип көрсөтөт: барак, сүрөт, таблица, дарак же маалымат базасы катары"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Файл панелдери кантип иштейт жана көрүнөт"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:520
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
 "What the information panel (Ctrl+L) shows" = "Маалымат панели (Ctrl+L) эмнени көрсөтөт"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:523
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
 "How a new file manager's panels start" = "Жаңы файл менеджеринин панелдери кантип башталат"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Панель дискте, Find: тизмесинде жана архивде көрсөткөн тилкелер"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:529
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
 "Which files the panels show in which colour" = "Панелдер кайсы файлдарды кайсы түстө көрсөтөт"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Алыскы байланыштар: кармоо, күтүү убактысы, бош байланыштар жана өзгөргөн файлдар"
@@ -2045,7 +2049,7 @@ flag = "KG"
 "The word read as two's complement; unticked, unsigned" = "Сөз кошумча код катары окулат; белгиленбесе, белгисиз"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:385
 "Click a bit, or Space on it, to flip it" = "Битти которуу үчүн аны чыкылдатыңыз же үстүндө Space басыңыз"
-# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:370
+# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:371
 "~C~alculator" = "Ка~л~ькулятор"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:391
 "The calculator's faces, copying its value and closing it" = "Калькулятордун түрлөрү, маанисин көчүрүү жана жабуу"
@@ -2127,7 +2131,7 @@ flag = "KG"
 "Navigator?" = "Navigator?"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "Мындан ары сурабай чыгуу (Параметрлер > Ырастоолор)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
 "~O~pen" = "~А~чуу"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "Программа жөнүндө, экран сактагыч, SmartPad, себет жана оюн"
@@ -2203,7 +2207,7 @@ flag = "KG"
 "Pro~j~ects" = "~Д~олбоорлор"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Папканы долбоор катары ачуу: анын дарагы жана барактардагы файлдары"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:602
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:603
 "~L~ist..." = "Ти~з~ме..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Мурда ачылган долбоорлор, эң жаңысы биринчи"
@@ -2339,281 +2343,281 @@ flag = "KG"
 "Delete single file" = "Бир файлды өчүрүү"
 # navigator/widgets/shell/main_menu/main_menu.nml:309
 "Delete the file at the cursor, not the selection" = "Тандалганды эмес, курсордогу файлды өчүрүү"
-# navigator/widgets/shell/main_menu/main_menu.nml:311
+# navigator/widgets/shell/main_menu/main_menu.nml:312
 "Execute ~O~S command" = "~O~S буйругун аткаруу"
-# navigator/widgets/shell/main_menu/main_menu.nml:313
+# navigator/widgets/shell/main_menu/main_menu.nml:314
 "Type a command in a box and run it" = "Буйрукту кутуга жазып, аткаруу"
-# navigator/widgets/shell/main_menu/main_menu.nml:316
+# navigator/widgets/shell/main_menu/main_menu.nml:317
 "~D~isk" = "~Д~иск"
-# navigator/widgets/shell/main_menu/main_menu.nml:319
-"The directory tree, volumes and the Trash" = "Папкалар дарагы, томдор жана себет"
 # navigator/widgets/shell/main_menu/main_menu.nml:320
+"The directory tree, volumes and the Trash" = "Папкалар дарагы, томдор жана себет"
+# navigator/widgets/shell/main_menu/main_menu.nml:321
 "~D~irectory tree" = "~П~апкалар дарагы"
-# navigator/widgets/shell/main_menu/main_menu.nml:322, navigator/widgets/shell/volumes_window/volumes_window.nml:201
+# navigator/widgets/shell/main_menu/main_menu.nml:323, navigator/widgets/shell/volumes_window/volumes_window.nml:201
 "~V~olumes" = "~Т~омдор"
-# navigator/widgets/shell/main_menu/main_menu.nml:324
+# navigator/widgets/shell/main_menu/main_menu.nml:325
 "Disks and partitions: mount, unmount and eject them" = "Дисктер жана бөлүмдөр: бекитүү, ажыратуу жана чыгаруу"
-# navigator/widgets/shell/main_menu/main_menu.nml:328
+# navigator/widgets/shell/main_menu/main_menu.nml:329
 "~M~ount image" = "Сүрөттү ~б~екитүү"
-# navigator/widgets/shell/main_menu/main_menu.nml:330
-"The .iso or .img at the cursor: attached read-only, mounted and opened" = "Курсордогу .iso же .img: окуу үчүн гана туташтырылып, бекитилип ачылат"
 # navigator/widgets/shell/main_menu/main_menu.nml:331
+"The .iso or .img at the cursor: attached read-only, mounted and opened" = "Курсордогу .iso же .img: окуу үчүн гана туташтырылып, бекитилип ачылат"
+# navigator/widgets/shell/main_menu/main_menu.nml:332
 "~U~nmount image" = "Сүрөттү ~а~жыратуу"
-# navigator/widgets/shell/main_menu/main_menu.nml:333
+# navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Панель турган же курсордогу диск сүрөтү: ажыратылып, бөлүнөт"
-# navigator/widgets/shell/main_menu/main_menu.nml:335
+# navigator/widgets/shell/main_menu/main_menu.nml:336
 "Directory ~s~izes" = "Папкалардын ~к~өлөмү"
-# navigator/widgets/shell/main_menu/main_menu.nml:337
+# navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "Панелдин папкасынын астында орунду эмне ээлейт, эң чоңу биринчи"
-# navigator/widgets/shell/main_menu/main_menu.nml:341, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
 "~T~rash" = "~С~ебет"
-# navigator/widgets/shell/main_menu/main_menu.nml:343
+# navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "С~е~бетти бошотуу"
-# navigator/widgets/shell/main_menu/main_menu.nml:345, navigator/widgets/shell/root_mark.py:59
+# navigator/widgets/shell/main_menu/main_menu.nml:346, navigator/widgets/shell/root_mark.py:59
 "~U~tilities" = "~У~тилиталар"
-# navigator/widgets/shell/main_menu/main_menu.nml:348
-"Calculator, calendar, remote links, the user menu and histories" = "Калькулятор, календарь, алыскы байланыштар, колдонуучу менюсу жана тарыхтар"
 # navigator/widgets/shell/main_menu/main_menu.nml:349
+"Calculator, calendar, remote links, the user menu and histories" = "Калькулятор, календарь, алыскы байланыштар, колдонуучу менюсу жана тарыхтар"
+# navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "Система ~ж~өнүндө маалымат"
-# navigator/widgets/shell/main_menu/main_menu.nml:354
+# navigator/widgets/shell/main_menu/main_menu.nml:355
 "~P~rocess list" = "~П~роцесстер тизмеси"
-# navigator/widgets/shell/main_menu/main_menu.nml:356
+# navigator/widgets/shell/main_menu/main_menu.nml:357
 "The running processes: sort them, see one, send it a signal" = "Иштеп жаткан процесстер: иргөө, бирин көрүү, ага сигнал жиберүү"
-# navigator/widgets/shell/main_menu/main_menu.nml:360, navigator/widgets/shell/service_window/service_window.nml:214
+# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
 "~S~ervices" = "~К~ызматтар"
-# navigator/widgets/shell/main_menu/main_menu.nml:362
+# navigator/widgets/shell/main_menu/main_menu.nml:363
 "The system's services: start, stop, enable them, follow their log" = "Системанын кызматтары: иштетүү, токтотуу, күйгүзүү, журналын ээрчүү"
-# navigator/widgets/shell/main_menu/main_menu.nml:366
+# navigator/widgets/shell/main_menu/main_menu.nml:367
 "System mo~n~itor" = "Система ~м~онитору"
-# navigator/widgets/shell/main_menu/main_menu.nml:368
+# navigator/widgets/shell/main_menu/main_menu.nml:369
 "Each processor's load, the memory and the temperature sensors, read live" = "Ар бир процессордун жүктөмү, эс тутум жана температура сенсорлору, түз окулат"
-# navigator/widgets/shell/main_menu/main_menu.nml:374
+# navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "Кал~е~ндарь"
-# navigator/widgets/shell/main_menu/main_menu.nml:378
+# navigator/widgets/shell/main_menu/main_menu.nml:379
 "Pick a character to type where the cursor is" = "Курсор турган жерге жазыла турган белгини тандоо"
-# navigator/widgets/shell/main_menu/main_menu.nml:390
+# navigator/widgets/shell/main_menu/main_menu.nml:391
 "Lin~k~" = "~Б~айланыш"
-# navigator/widgets/shell/main_menu/main_menu.nml:393
-"A server, a share, a container or a phone: its files in the active panel" = "Сервер, жалпы папка, контейнер же телефон: анын файлдары активдүү панелде"
 # navigator/widgets/shell/main_menu/main_menu.nml:394
-"~S~SH (SFTP)..." = "~S~SH (SFTP)..."
+"A server, a share, a container or a phone: its files in the active panel" = "Сервер, жалпы папка, контейнер же телефон: анын файлдары активдүү панелде"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
-"~F~TP..." = "~F~TP..."
+"~S~SH (SFTP)..." = "~S~SH (SFTP)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:396
-"S~M~B (Windows share)..." = "S~M~B (Windows жалпы папкасы)..."
+"~F~TP..." = "~F~TP..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
+"S~M~B (Windows share)..." = "S~M~B (Windows жалпы папкасы)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:398
 "S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:399
-"~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
+"~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Телефон, WebDAV жалпы папкасы, Google Drive: иш такта беките алган баары"
-# navigator/widgets/shell/main_menu/main_menu.nml:403, navigator/widgets/shell/main_menu/main_menu.nml:420
+# navigator/widgets/shell/main_menu/main_menu.nml:404, navigator/widgets/shell/main_menu/main_menu.nml:421
 "~D~ocker container..." = "Docker ~к~онтейнери..."
-# navigator/widgets/shell/main_menu/main_menu.nml:404
+# navigator/widgets/shell/main_menu/main_menu.nml:405
 "A running container's files, through docker exec" = "Иштеп жаткан контейнердин файлдары, docker exec аркылуу"
-# navigator/widgets/shell/main_menu/main_menu.nml:405, navigator/widgets/shell/main_menu/main_menu.nml:422
+# navigator/widgets/shell/main_menu/main_menu.nml:406, navigator/widgets/shell/main_menu/main_menu.nml:423
 "~P~odman container..." = "Podman к~о~нтейнери..."
-# navigator/widgets/shell/main_menu/main_menu.nml:406
+# navigator/widgets/shell/main_menu/main_menu.nml:407
 "A running container's files, through podman exec" = "Иштеп жаткан контейнердин файлдары, podman exec аркылуу"
-# navigator/widgets/shell/main_menu/main_menu.nml:407, navigator/widgets/shell/main_menu/main_menu.nml:424
+# navigator/widgets/shell/main_menu/main_menu.nml:408, navigator/widgets/shell/main_menu/main_menu.nml:425
 "~A~ndroid device (adb)..." = "Android ~т~үзмөгү (adb)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:408
+# navigator/widgets/shell/main_menu/main_menu.nml:409
 "A phone's or a tablet's files, over USB debugging" = "Телефондун же планшеттин файлдары, USB мүчүлүштүктөрдү оңдоо аркылуу"
-# navigator/widgets/shell/main_menu/main_menu.nml:411
-"~r~clone remote..." = "~r~clone алыскы сактагычы..."
 # navigator/widgets/shell/main_menu/main_menu.nml:412
+"~r~clone remote..." = "~r~clone алыскы сактагычы..."
+# navigator/widgets/shell/main_menu/main_menu.nml:413
 "Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox жана дагы жетимишке жакыны, rclone config менен жөндөлгөн"
-# navigator/widgets/shell/main_menu/main_menu.nml:414
+# navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "Ал~ы~скы кабык"
-# navigator/widgets/shell/main_menu/main_menu.nml:417
-"A shell on a server, in a container or on a phone, in a window" = "Сервердеги, контейнердеги же телефондогу кабык, терезеде"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
-"~S~SH..." = "~S~SH..."
+"A shell on a server, in a container or on a phone, in a window" = "Сервердеги, контейнердеги же телефондогу кабык, терезеде"
 # navigator/widgets/shell/main_menu/main_menu.nml:419
+"~S~SH..." = "~S~SH..."
+# navigator/widgets/shell/main_menu/main_menu.nml:420
 "A login shell on a server, ssh -t" = "Сервердеги кирүү кабыгы, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:421
+# navigator/widgets/shell/main_menu/main_menu.nml:422
 "A shell in a running container, docker exec -it" = "Иштеп жаткан контейнердеги кабык, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:423
+# navigator/widgets/shell/main_menu/main_menu.nml:424
 "A shell in a running container, podman exec -it" = "Иштеп жаткан контейнердеги кабык, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:425
-"A shell on a phone or a tablet, adb shell" = "Телефондогу же планшеттеги кабык, adb shell"
 # navigator/widgets/shell/main_menu/main_menu.nml:426
+"A shell on a phone or a tablet, adb shell" = "Телефондогу же планшеттеги кабык, adb shell"
+# navigator/widgets/shell/main_menu/main_menu.nml:427
 "~D~isconnect" = "~А~жыратуу"
-# navigator/widgets/shell/main_menu/main_menu.nml:428
+# navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "Байланышты жабуу; анын панелдери дискке кайтат"
-# navigator/widgets/shell/main_menu/main_menu.nml:431, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
 "Elevate ~r~oot access" = "~R~oot кирүүсүн алуу"
-# navigator/widgets/shell/main_menu/main_menu.nml:434, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
 "Open root access now: the console's shell and a step refused permission run as root" = "Root кирүүсүн азыр ачуу: консолдун кабыгы жана уруксат берилбеген кадам root катары иштейт"
-# navigator/widgets/shell/main_menu/main_menu.nml:435
+# navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "Сакталган ~ш~илтемелер..."
-# navigator/widgets/shell/main_menu/main_menu.nml:437
+# navigator/widgets/shell/main_menu/main_menu.nml:438
 "The saved connections: edit them, or connect to one" = "Сакталган байланыштар: аларды түзөтүү же бирине туташуу"
-# navigator/widgets/shell/main_menu/main_menu.nml:439
+# navigator/widgets/shell/main_menu/main_menu.nml:440
 "Edi~t~ environment" = "~Ч~өйрөнү түзөтүү"
-# navigator/widgets/shell/main_menu/main_menu.nml:441
-"Edit the environment variables commands run with" = "Буйруктар иштеген чөйрө өзгөрмөлөрүн түзөтүү"
 # navigator/widgets/shell/main_menu/main_menu.nml:442
+"Edit the environment variables commands run with" = "Буйруктар иштеген чөйрө өзгөрмөлөрүн түзөтүү"
+# navigator/widgets/shell/main_menu/main_menu.nml:443
 "~U~ser menu" = "К~о~лдонуучу менюсу"
-# navigator/widgets/shell/main_menu/main_menu.nml:444
+# navigator/widgets/shell/main_menu/main_menu.nml:445
 "Commands ~H~istory" = "Б~у~йруктар тарыхы"
-# navigator/widgets/shell/main_menu/main_menu.nml:447
+# navigator/widgets/shell/main_menu/main_menu.nml:448
 "Fu~z~zy history search..." = "Тарыхтан бүдөмүк ~и~здөө..."
-# navigator/widgets/shell/main_menu/main_menu.nml:449
-"The commands typed, here and in the shell, searched by fzf" = "Бул жерде жана кабыкта терилген буйруктар, fzf менен изделет"
 # navigator/widgets/shell/main_menu/main_menu.nml:450
+"The commands typed, here and in the shell, searched by fzf" = "Бул жерде жана кабыкта терилген буйруктар, fzf менен изделет"
+# navigator/widgets/shell/main_menu/main_menu.nml:451
 "File ~E~dit History" = "~Ф~айлдарды түзөтүү тарыхы"
-# navigator/widgets/shell/main_menu/main_menu.nml:452
+# navigator/widgets/shell/main_menu/main_menu.nml:453
 "File ~V~iew History" = "Фа~й~лдарды көрүү тарыхы"
-# navigator/widgets/shell/main_menu/main_menu.nml:454
+# navigator/widgets/shell/main_menu/main_menu.nml:455
 "~M~anager" = "~М~енеджер"
-# navigator/widgets/shell/main_menu/main_menu.nml:457
+# navigator/widgets/shell/main_menu/main_menu.nml:458
 "New file managers, swapping and hiding panels, bookmarks" = "Жаңы файл менеджерлери, панелдерди алмаштыруу жана жашыруу, кыстармалар"
-# navigator/widgets/shell/main_menu/main_menu.nml:460
+# navigator/widgets/shell/main_menu/main_menu.nml:461
 "~S~wap panels" = "Панелдерди ~а~лмаштыруу"
-# navigator/widgets/shell/main_menu/main_menu.nml:462
+# navigator/widgets/shell/main_menu/main_menu.nml:463
 "Show/hide ~l~eft panel" = "~С~ол панелди көрсөтүү/жашыруу"
-# navigator/widgets/shell/main_menu/main_menu.nml:464
+# navigator/widgets/shell/main_menu/main_menu.nml:465
 "Show/hide ~r~ight panel" = "~О~ң панелди көрсөтүү/жашыруу"
-# navigator/widgets/shell/main_menu/main_menu.nml:466
+# navigator/widgets/shell/main_menu/main_menu.nml:467
 "Show/hide inactive ~p~anel" = "Активдүү ~э~мес панелди көрсөтүү/жашыруу"
-# navigator/widgets/shell/main_menu/main_menu.nml:468
+# navigator/widgets/shell/main_menu/main_menu.nml:469
 "Hide the panel without the keyboard, or show it again" = "Клавиатурасыз панелди жашыруу же кайра көрсөтүү"
-# navigator/widgets/shell/main_menu/main_menu.nml:471
+# navigator/widgets/shell/main_menu/main_menu.nml:472
 "~M~iller columns" = "~М~иллер тилкелери"
-# navigator/widgets/shell/main_menu/main_menu.nml:473
+# navigator/widgets/shell/main_menu/main_menu.nml:474
 "Browse in columns, each directory beside its parent" = "Тилкелер менен кароо, ар бир папка ата-папкасынын жанында"
-# navigator/widgets/shell/main_menu/main_menu.nml:475
+# navigator/widgets/shell/main_menu/main_menu.nml:476
 "Bookmarks le~f~t" = "Солдогу ~к~ыстармалар"
-# navigator/widgets/shell/main_menu/main_menu.nml:477
-"Send the left panel to a bookmarked directory" = "Сол панелди кыстармадагы папкага жиберүү"
 # navigator/widgets/shell/main_menu/main_menu.nml:478
+"Send the left panel to a bookmarked directory" = "Сол панелди кыстармадагы папкага жиберүү"
+# navigator/widgets/shell/main_menu/main_menu.nml:479
 "Bookmarks rig~h~t" = "Оң~д~огу кыстармалар"
-# navigator/widgets/shell/main_menu/main_menu.nml:480
+# navigator/widgets/shell/main_menu/main_menu.nml:481
 "Send the right panel to a bookmarked directory" = "Оң панелди кыстармадагы папкага жиберүү"
-# navigator/widgets/shell/main_menu/main_menu.nml:484
+# navigator/widgets/shell/main_menu/main_menu.nml:485
 "Settings, configuration files, the desktop and colours" = "Жөндөөлөр, конфигурация файлдары, иш такта жана түстөр"
-# navigator/widgets/shell/main_menu/main_menu.nml:487
-"Sett~i~ngs..." = "~Ж~өндөөлөр..."
 # navigator/widgets/shell/main_menu/main_menu.nml:488
+"Sett~i~ngs..." = "~Ж~өндөөлөр..."
+# navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "Бардык жөндөө барактары бир кутуда, өтмөктөрдө"
-# navigator/widgets/shell/main_menu/main_menu.nml:490
+# navigator/widgets/shell/main_menu/main_menu.nml:491
 "~C~onfiguration" = "~К~онфигурация"
-# navigator/widgets/shell/main_menu/main_menu.nml:492
+# navigator/widgets/shell/main_menu/main_menu.nml:493
 "S~y~stem Setup..." = "~С~истема..."
-# navigator/widgets/shell/main_menu/main_menu.nml:494
+# navigator/widgets/shell/main_menu/main_menu.nml:495
 "~S~tartup..." = "~Б~аштоо..."
-# navigator/widgets/shell/main_menu/main_menu.nml:496
+# navigator/widgets/shell/main_menu/main_menu.nml:497
 "~I~nterface..." = "~И~нтерфейс..."
-# navigator/widgets/shell/main_menu/main_menu.nml:498
+# navigator/widgets/shell/main_menu/main_menu.nml:499
 "~C~onfirmations..." = "~Ы~растоолор..."
-# navigator/widgets/shell/main_menu/main_menu.nml:501
+# navigator/widgets/shell/main_menu/main_menu.nml:502
 "Screen sa~v~ers..." = "~Э~кран сактагычтары..."
-# navigator/widgets/shell/main_menu/main_menu.nml:503
+# navigator/widgets/shell/main_menu/main_menu.nml:504
 "C~o~untry support..." = "Ө~л~кө жөндөөлөрү..."
-# navigator/widgets/shell/main_menu/main_menu.nml:505
+# navigator/widgets/shell/main_menu/main_menu.nml:506
 "Comm~u~nications..." = "Б~а~йланыштар..."
-# navigator/widgets/shell/main_menu/main_menu.nml:507
+# navigator/widgets/shell/main_menu/main_menu.nml:508
 "Settings for remote connections" = "Алыскы байланыштардын жөндөөлөрү"
-# navigator/widgets/shell/main_menu/main_menu.nml:509
+# navigator/widgets/shell/main_menu/main_menu.nml:510
 "~E~ditor/Viewer..." = "~Р~едактор/Көрүүчү..."
-# navigator/widgets/shell/main_menu/main_menu.nml:512
+# navigator/widgets/shell/main_menu/main_menu.nml:513
 "~K~ey bindings..." = "Бас~к~ычтарды байлоо..."
-# navigator/widgets/shell/main_menu/main_menu.nml:514
+# navigator/widgets/shell/main_menu/main_menu.nml:515
 "~F~ile Manager" = "~Ф~айл менеджери"
-# navigator/widgets/shell/main_menu/main_menu.nml:516
+# navigator/widgets/shell/main_menu/main_menu.nml:517
 "~S~etup..." = "~Ж~өндөө..."
-# navigator/widgets/shell/main_menu/main_menu.nml:518
+# navigator/widgets/shell/main_menu/main_menu.nml:519
 "~I~nformation panel..." = "~М~аалымат панели..."
-# navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/shell/main_menu/main_menu.nml:522
 "New Manager ~d~efaults..." = "Жаңы менеджердин ~д~емейкилери..."
-# navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/shell/main_menu/main_menu.nml:525
 "~C~olumn defaults..." = "~Т~илке демейкилери..."
-# navigator/widgets/shell/main_menu/main_menu.nml:526
-"The columns a new panel shows" = "Жаңы панель көрсөткөн тилкелер"
 # navigator/widgets/shell/main_menu/main_menu.nml:527
+"The columns a new panel shows" = "Жаңы панель көрсөткөн тилкелер"
+# navigator/widgets/shell/main_menu/main_menu.nml:528
 "~H~ighlight groups..." = "~Б~өлүү топтору..."
-# navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/shell/main_menu/main_menu.nml:531
 "A~r~chives" = "~А~рхивдер"
-# navigator/widgets/shell/main_menu/main_menu.nml:532
+# navigator/widgets/shell/main_menu/main_menu.nml:533
 "Current archiver..." = "Учурдагы архиватор..."
-# navigator/widgets/shell/main_menu/main_menu.nml:534
+# navigator/widgets/shell/main_menu/main_menu.nml:535
 "~Q~uick run file edit..." = "~Т~ез иштетүү файлын түзөтүү..."
-# navigator/widgets/shell/main_menu/main_menu.nml:536
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "quickrun.ini түзөтүү: Ctrl+Shift+F1 - F10 иштеткен буйруктар"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "quickrun.ini түзөтүү: Ctrl+Shift+F1 - F10 иштеткен буйруктар"
+# navigator/widgets/shell/main_menu/main_menu.nml:538
 "E~x~tension file edit..." = "К~е~ңейтүүлөр файлын түзөтүү..."
-# navigator/widgets/shell/main_menu/main_menu.nml:539
-"Edit extensions.ini: what Enter runs for each kind of file" = "extensions.ini түзөтүү: Enter ар бир файл түрү үчүн эмнени иштетет"
 # navigator/widgets/shell/main_menu/main_menu.nml:540
+"Edit extensions.ini: what Enter runs for each kind of file" = "extensions.ini түзөтүү: Enter ар бир файл түрү үчүн эмнени иштетет"
+# navigator/widgets/shell/main_menu/main_menu.nml:541
 "~H~ighlight file edit..." = "~Б~өлүү файлын түзөтүү..."
-# navigator/widgets/shell/main_menu/main_menu.nml:542
-"Edit highlight.ini: which syntax colours which file" = "highlight.ini түзөтүү: кайсы синтаксис кайсы файлды боёйт"
 # navigator/widgets/shell/main_menu/main_menu.nml:543
+"Edit highlight.ini: which syntax colours which file" = "highlight.ini түзөтүү: кайсы синтаксис кайсы файлды боёйт"
+# navigator/widgets/shell/main_menu/main_menu.nml:544
 "Macro file e~d~it..." = "~М~акро файлын түзөтүү..."
-# navigator/widgets/shell/main_menu/main_menu.nml:545
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini түзөтүү: редактордун макростору, Ctrl+J 0 сунуштайт"
 # navigator/widgets/shell/main_menu/main_menu.nml:546
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini түзөтүү: редактордун макростору, Ctrl+J 0 сунуштайт"
+# navigator/widgets/shell/main_menu/main_menu.nml:547
 "~G~lobal menu definition..." = "Жа~л~пы менюну аныктоо..."
-# navigator/widgets/shell/main_menu/main_menu.nml:548
-"Edit the F2 user menu used everywhere" = "Бардык жерде колдонулган F2 колдонуучу менюсун түзөтүү"
 # navigator/widgets/shell/main_menu/main_menu.nml:549
+"Edit the F2 user menu used everywhere" = "Бардык жерде колдонулган F2 колдонуучу менюсун түзөтүү"
+# navigator/widgets/shell/main_menu/main_menu.nml:550
 "Local ~m~enu definition..." = "Жер~г~иликтүү менюну аныктоо..."
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"Edit this directory's own F2 user menu" = "Бул папканын өз F2 колдонуучу менюсун түзөтүү"
 # navigator/widgets/shell/main_menu/main_menu.nml:552
+"Edit this directory's own F2 user menu" = "Бул папканын өз F2 колдонуучу менюсун түзөтүү"
+# navigator/widgets/shell/main_menu/main_menu.nml:553
 "~V~iewers..." = "К~ө~рүүчүлөр..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit viewers.ini: the external viewer for each kind of file" = "viewers.ini түзөтүү: ар бир файл түрү үчүн тышкы көрүүчү"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
+"Edit viewers.ini: the external viewer for each kind of file" = "viewers.ini түзөтүү: ар бир файл түрү үчүн тышкы көрүүчү"
+# navigator/widgets/shell/main_menu/main_menu.nml:556
 "~E~ditors..." = "~Р~едакторлор..."
-# navigator/widgets/shell/main_menu/main_menu.nml:557
+# navigator/widgets/shell/main_menu/main_menu.nml:558
 "Edit editors.ini: the external editor for each kind of file" = "editors.ini түзөтүү: ар бир файл түрү үчүн тышкы редактор"
-# navigator/widgets/shell/main_menu/main_menu.nml:559
+# navigator/widgets/shell/main_menu/main_menu.nml:560
 "~S~ave desktop" = "Иш тактаны ~с~актоо"
-# navigator/widgets/shell/main_menu/main_menu.nml:561
-"Keep the open windows, to have them back later" = "Ачык терезелерди кийин кайра алуу үчүн сактоо"
 # navigator/widgets/shell/main_menu/main_menu.nml:562
+"Keep the open windows, to have them back later" = "Ачык терезелерди кийин кайра алуу үчүн сактоо"
+# navigator/widgets/shell/main_menu/main_menu.nml:563
 "~L~oad desktop" = "~И~ш тактаны жүктөө"
-# navigator/widgets/shell/main_menu/main_menu.nml:564
+# navigator/widgets/shell/main_menu/main_menu.nml:565
 "Replace these windows with the ones last saved" = "Бул терезелерди акыркы сакталгандар менен алмаштыруу"
-# navigator/widgets/shell/main_menu/main_menu.nml:566
+# navigator/widgets/shell/main_menu/main_menu.nml:567
 "C~o~lors..." = "Т~ү~стөр..."
-# navigator/widgets/shell/main_menu/main_menu.nml:568
+# navigator/widgets/shell/main_menu/main_menu.nml:569
 "S~t~ore palette" = "~П~алитраны сактоо"
-# navigator/widgets/shell/main_menu/main_menu.nml:570
-"Save the colours as a theme of your own" = "Түстөрдү өз темаңыз катары сактоо"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
+"Save the colours as a theme of your own" = "Түстөрдү өз темаңыз катары сактоо"
+# navigator/widgets/shell/main_menu/main_menu.nml:572
 "Lo~a~d palette" = "Палитра~н~ы жүктөө"
-# navigator/widgets/shell/main_menu/main_menu.nml:573
-"Use colours saved in a file" = "Файлда сакталган түстөрдү колдонуу"
 # navigator/widgets/shell/main_menu/main_menu.nml:574
+"Use colours saved in a file" = "Файлда сакталган түстөрдү колдонуу"
+# navigator/widgets/shell/main_menu/main_menu.nml:575
 "~W~indow" = "~Т~ерезе"
-# navigator/widgets/shell/main_menu/main_menu.nml:577
-"Arrange, switch between and close windows" = "Терезелерди жайгаштыруу, алмаштыруу жана жабуу"
 # navigator/widgets/shell/main_menu/main_menu.nml:578
+"Arrange, switch between and close windows" = "Терезелерди жайгаштыруу, алмаштыруу жана жабуу"
+# navigator/widgets/shell/main_menu/main_menu.nml:579
 "~T~ile" = "~К~атар"
-# navigator/widgets/shell/main_menu/main_menu.nml:580
+# navigator/widgets/shell/main_menu/main_menu.nml:581
 "C~a~scade" = "~Т~епкич"
-# navigator/widgets/shell/main_menu/main_menu.nml:586
-"Open another window on this editor's text" = "Бул редактордун тексти менен дагы бир терезе ачуу"
 # navigator/widgets/shell/main_menu/main_menu.nml:587
+"Open another window on this editor's text" = "Бул редактордун тексти менен дагы бир терезе ачуу"
+# navigator/widgets/shell/main_menu/main_menu.nml:588
 "Cl~o~se all" = "~Б~аарын жабуу"
-# navigator/widgets/shell/main_menu/main_menu.nml:590
+# navigator/widgets/shell/main_menu/main_menu.nml:591
 "~S~ize/Move" = "Өлчөм/~О~рун"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Move and size the window with the keyboard" = "Терезени клавиатура менен жылдыруу жана өлчөмүн өзгөртүү"
 # navigator/widgets/shell/main_menu/main_menu.nml:593
+"Move and size the window with the keyboard" = "Терезени клавиатура менен жылдыруу жана өлчөмүн өзгөртүү"
+# navigator/widgets/shell/main_menu/main_menu.nml:594
 "~Z~oom" = "~Ч~оңойтуу"
-# navigator/widgets/shell/main_menu/main_menu.nml:595
+# navigator/widgets/shell/main_menu/main_menu.nml:596
 "~N~ext" = "К~и~йинки"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:598
 "~P~revious" = "~М~урунку"
-# navigator/widgets/shell/main_menu/main_menu.nml:604
+# navigator/widgets/shell/main_menu/main_menu.nml:605
 "All the windows, to switch to one or close it" = "Бардык терезелер, бирине өтүү же аны жабуу үчүн"
-# navigator/widgets/shell/main_menu/main_menu.nml:606
+# navigator/widgets/shell/main_menu/main_menu.nml:607
 "~B~ackground operation..." = "~Ф~ондогу иш..."
-# navigator/widgets/shell/main_menu/main_menu.nml:608
+# navigator/widgets/shell/main_menu/main_menu.nml:609
 "Bring back the progress box of a copy or an erase running in the background" = "Фондо иштеп жаткан көчүрүүнүн же өчүрүүнүн жүрүш кутусун кайтаруу"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Менюнун параметрлери"
@@ -3885,7 +3889,7 @@ flag = "KG"
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "Мисалы mtp://Phone/, dav://host/dir же google-drive://you@gmail.com/"
 # navigator/widgets/drives/link_manager/link_manager.py:299
 "New" = "Жаңы"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:755
+# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
 "Save" = "Сакта"
 # navigator/widgets/drives/link_manager/link_manager.py:360
 "Running" = "Иштеп жатат"
@@ -3967,17 +3971,17 @@ flag = "KG"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} алынгандан бери ал жерде өзгөрдү. Үстүнө жазасызбы?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} өзгөртүлдү. Аны {place} жерине кайра жүктөйсүзбү?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:643, navigator/widgets/editor/edit_window/edit_window.py:1187 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1309 ...
 "Warning" = "Эскертүү"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:400 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
 "Cannot write {path}: {error}" = "{path} жазууга болбойт: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "Жүктөө"
 # navigator/widgets/editor/commands.py:139
 "Dupe" = "Кайтал"
-# navigator/widgets/editor/commands.py:190, navigator/widgets/editor/commands.py:653
+# navigator/widgets/editor/commands.py:190, navigator/widgets/editor/commands.py:660
 "Block start" = "Блок башы"
-# navigator/widgets/editor/commands.py:196, navigator/widgets/editor/commands.py:659
+# navigator/widgets/editor/commands.py:196, navigator/widgets/editor/commands.py:666
 "Block end" = "Блок аягы"
 # navigator/widgets/editor/commands.py:202
 "Hide block" = "Блокту жашыр"
@@ -3985,7 +3989,7 @@ flag = "KG"
 "Copy block" = "Блокту көчүр"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "Блокту жылдыр"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:91
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
 "Indent" = "Чегинүү"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "Чегинүүнү ал"
@@ -4056,122 +4060,130 @@ flag = "KG"
 # navigator/widgets/editor/commands.py:472
 "Soft wrap" = "Жумшак тасымал"
 # navigator/widgets/editor/commands.py:479
+"Split preview" = "Бөлүнгөн алдын ала көрүү"
+# navigator/widgets/editor/commands.py:486
 "Optimal fill" = "Оптималдуу толтуруу"
-# navigator/widgets/editor/commands.py:485
+# navigator/widgets/editor/commands.py:492
 "Current line highlight" = "Учурдагы сапты бөлүү"
-# navigator/widgets/editor/commands.py:491
+# navigator/widgets/editor/commands.py:498
 "Current column highlight" = "Учурдагы тилкени бөлүү"
-# navigator/widgets/editor/commands.py:497
+# navigator/widgets/editor/commands.py:504
 "Syntax highlight" = "Синтаксисти бөлүү"
-# navigator/widgets/editor/commands.py:505
+# navigator/widgets/editor/commands.py:512
 "Hidden characters" = "Жашыруун белгилер"
-# navigator/widgets/editor/commands.py:512, navigator/widgets/editor/file_type_menu.py:86
+# navigator/widgets/editor/commands.py:519, navigator/widgets/editor/file_type_menu.py:86
 "File type" = "Файлдын түрү"
-# navigator/widgets/editor/commands.py:520, navigator/widgets/editor/format_menu.py:88
+# navigator/widgets/editor/commands.py:527, navigator/widgets/editor/format_menu.py:88
 "Line endings" = "Сап аяктары"
-# navigator/widgets/editor/commands.py:528, navigator/widgets/editor/file_editor/line_format.py:113, navigator/widgets/editor/format_menu.py:95 ...
+# navigator/widgets/editor/commands.py:535, navigator/widgets/editor/file_editor/line_format.py:113, navigator/widgets/editor/format_menu.py:95 ...
 "Encoding" = "Коддоо"
-# navigator/widgets/editor/commands.py:572
-"AutoBrackets" = "Автокашаалар"
 # navigator/widgets/editor/commands.py:579
-"Auto wrap" = "Автотасымал"
+"AutoBrackets" = "Автокашаалар"
 # navigator/widgets/editor/commands.py:586
+"Auto wrap" = "Автотасымал"
+# navigator/widgets/editor/commands.py:593
 "Justify on wrap" = "Тасымалда тегиздөө"
-# navigator/widgets/editor/commands.py:592
-"Margins" = "Четтер"
 # navigator/widgets/editor/commands.py:599
+"Margins" = "Четтер"
+# navigator/widgets/editor/commands.py:606
 "Go to line" = "Сапка өт"
-# navigator/widgets/editor/commands.py:605
+# navigator/widgets/editor/commands.py:612
 "Uppercase word" = "Сөз чоң тамга"
-# navigator/widgets/editor/commands.py:611
+# navigator/widgets/editor/commands.py:618
 "Lowercase word" = "Сөз кичине тамга"
-# navigator/widgets/editor/commands.py:617
+# navigator/widgets/editor/commands.py:624
 "Capitalize word" = "Сөз баш тамга"
-# navigator/widgets/editor/commands.py:623
+# navigator/widgets/editor/commands.py:630
 "Uppercase line" = "Сап чоң тамга"
-# navigator/widgets/editor/commands.py:629
+# navigator/widgets/editor/commands.py:636
 "Lowercase line" = "Сап кичине тамга"
-# navigator/widgets/editor/commands.py:635
+# navigator/widgets/editor/commands.py:642
 "Capitalize line" = "Сап баш тамга"
-# navigator/widgets/editor/commands.py:641
+# navigator/widgets/editor/commands.py:648
 "Mark word" = "Сөздү белгиле"
-# navigator/widgets/editor/commands.py:647
+# navigator/widgets/editor/commands.py:654
 "Mark line" = "Сапты белгиле"
-# navigator/widgets/editor/commands.py:666
+# navigator/widgets/editor/commands.py:673
 "Place marker" = "Белги кой"
-# navigator/widgets/editor/commands.py:675
+# navigator/widgets/editor/commands.py:682
 "Go to marker" = "Белгиге өт"
-# navigator/widgets/editor/commands.py:685
+# navigator/widgets/editor/commands.py:692
 "Macro" = "Макрос"
-# navigator/widgets/editor/commands.py:691
+# navigator/widgets/editor/commands.py:698
 "Read block" = "Блокту оку"
-# navigator/widgets/editor/commands.py:697
+# navigator/widgets/editor/commands.py:704
 "Write block" = "Блокту жаз"
-# navigator/widgets/editor/commands.py:703
+# navigator/widgets/editor/commands.py:710
 "Insert date" = "Дата кой"
-# navigator/widgets/editor/commands.py:709
-"Insert time" = "Убакыт кой"
 # navigator/widgets/editor/commands.py:716
+"Insert time" = "Убакыт кой"
+# navigator/widgets/editor/commands.py:723
 "Vertical blocks" = "Тик блоктор"
-# navigator/widgets/editor/commands.py:718
+# navigator/widgets/editor/commands.py:725
 "Block" = "Блок"
-# navigator/widgets/editor/commands.py:731
+# navigator/widgets/editor/commands.py:738
 "Redo" = "Кайтала"
-# navigator/widgets/editor/commands.py:737
+# navigator/widgets/editor/commands.py:744
 "Open" = "Ач"
-# navigator/widgets/editor/commands.py:743, navigator/widgets/viewer/commands.py:115
+# navigator/widgets/editor/commands.py:750, navigator/widgets/viewer/commands.py:115
 "Save as" = "Башкача"
-# navigator/widgets/editor/commands.py:749
+# navigator/widgets/editor/commands.py:756
 "Save all" = "Баарын"
-# navigator/widgets/editor/commands.py:764, navigator/lib/config/keybindings.py
+# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Долбоор дарагы"
-# navigator/widgets/editor/edit_window/edit_window.py:67, navigator/widgets/editor/file_editor/line_format.py:99
+# navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{line}-саптагы {char} (U+{code:04X}) белгисин {encoding} коддоосунда жазууга болбойт"
-# navigator/widgets/editor/edit_window/edit_window.py:558
+# navigator/widgets/editor/edit_window/edit_window.py:571
 "Not for SmartPad" = "SmartPad үчүн эмес"
-# navigator/widgets/editor/edit_window/edit_window.py:1185
+# navigator/widgets/editor/edit_window/edit_window.py:573
+"Only for Markdown and HTML files" = "Markdown жана HTML файлдары үчүн гана"
+# navigator/widgets/editor/edit_window/edit_window.py:1307
 "Untitled" = "Аталышсыз"
-# navigator/widgets/editor/edit_window/edit_window.py:556, navigator/widgets/editor/file_editor/file_editor.py:810
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:810
 "No block is marked" = "Эч бир блок белгиленген эмес"
-# navigator/widgets/editor/edit_window/edit_window.py:703
+# navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "Блокту көчүрүү жайы"
-# navigator/widgets/editor/edit_window/edit_window.py:703
+# navigator/widgets/editor/edit_window/edit_window.py:825
 "File ~N~ame" = "Файлдын ~а~ты"
-# navigator/widgets/editor/edit_window/edit_window.py:778
+# navigator/widgets/editor/edit_window/edit_window.py:900
 "Paste from File" = "Файлдан коюу"
-# navigator/widgets/editor/edit_window/edit_window.py:778
+# navigator/widgets/editor/edit_window/edit_window.py:900
 "~P~aste from" = "~К~оюлуучу файл"
-# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
 "Open a File" = "Файл ачуу"
-# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "Файлды башкача сактоо"
-# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "Файлды ~б~ашкача сактоо"
-# navigator/widgets/editor/edit_window/edit_window.py:184
+# navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:186, navigator/widgets/editor/edit_window/edit_window.py:188
+# navigator/widgets/editor/edit_window/edit_window.py:618
+"Drag to resize the preview" = "Алдын ала көрүүнүн өлчөмүн өзгөртүү үчүн сүйрөңүз"
+# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+"Double-click to split them evenly" = "Аларды тең бөлүү үчүн эки жолу чыкылдатыңыз"
+# navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "Түзөтүү - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:644, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "{name} файлы\nмурунтан бар.\nҮстүнө жазасызбы?"
-# navigator/widgets/editor/edit_window/edit_window.py:999
+# navigator/widgets/editor/edit_window/edit_window.py:1121
 "Print {n} line?" = ["{n} сапты басып чыгарасызбы?", "{n} сапты басып чыгарасызбы?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1007
+# navigator/widgets/editor/edit_window/edit_window.py:1129
 "Cannot print: {error}" = "Басып чыгарууга болбойт: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:382
+# navigator/widgets/editor/edit_window/edit_window.py:395
 "Confirm file save" = "Файлды сактоону ырастоо"
-# navigator/widgets/editor/edit_window/edit_window.py:914, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "Изделген сап табылган жок"
-# navigator/widgets/editor/edit_window/edit_window.py:920, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Маалымат"
-# navigator/widgets/editor/edit_window/edit_window.py:920
+# navigator/widgets/editor/edit_window/edit_window.py:1042
 "{n} replace made" = ["{n} алмаштыруу жасалды", "{n} алмаштыруу жасалды"]
-# navigator/widgets/editor/edit_window/edit_window.py:1064, navigator/widgets/editor/project_window/project_window.py:251, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "{path} ачууга болбойт: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:671
+# navigator/widgets/editor/edit_window/edit_window.py:793
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "{name} файлы\nокуу үчүн гана деп белгиленген.\nБаары бир өзгөртөсүзбү?"
-# navigator/widgets/editor/edit_window/edit_window.py:1188
+# navigator/widgets/editor/edit_window/edit_window.py:1310
 "File {name} was modified. Save?" = "{name} файлы өзгөртүлдү. Сактайсызбы?"
-# navigator/widgets/editor/edit_window/edit_window.py:383
+# navigator/widgets/editor/edit_window/edit_window.py:396
 "Save file {name}?" = "{name} файлын сактайсызбы?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Бул аракет үчүн тик блоктор керек"
@@ -4257,65 +4269,69 @@ flag = "KG"
 "~S~ave with encoding" = "Коддоо менен ~с~актоо"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "Файл жазылууда"
-# navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/option_items.py:133
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:109, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:111
+# navigator/widgets/editor/option_items.py:128
 "Img" = "Сүр"
-# navigator/widgets/editor/option_items.py:113, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:115
-"RST" = "RST"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
-"Text" = "Текст"
-# navigator/widgets/editor/option_items.py:89
-"Insert or overwrite" = "Коюу же үстүнө жазуу"
-# navigator/widgets/editor/option_items.py:91
-"Indent new lines automatically" = "Жаңы саптарды автоматтык чегинүү"
-# navigator/widgets/editor/option_items.py:96, navigator/widgets/editor/option_items.py:133
-"Wrap" = "Тасым"
-# navigator/widgets/editor/option_items.py:96
-"Wrap lines at the right margin" = "Саптарды оң четте тасымалдоо"
-# navigator/widgets/editor/option_items.py:97
-"Brk" = "Каш"
-# navigator/widgets/editor/option_items.py:97
-"Close brackets automatically" = "Кашааларды автоматтык жабуу"
-# navigator/widgets/editor/option_items.py:98, navigator/widgets/editor/option_items.py:134
-"Hi" = "Бөл"
-# navigator/widgets/editor/option_items.py:98, navigator/widgets/editor/option_items.py:134
-"Highlight the syntax" = "Синтаксисти бөлүү"
-# navigator/widgets/editor/option_items.py:99, navigator/widgets/editor/option_items.py:135
-"Show hidden characters" = "Жашыруун белгилерди көрсөтүү"
-# navigator/widgets/editor/option_items.py:133, navigator/settings.py
-"Wrap long lines" = "Узун саптарды тасымалдоо"
-# navigator/widgets/editor/option_items.py:88
-"Ovr" = "Үст"
-# navigator/widgets/editor/option_items.py:88
-"Ins" = "Кой"
-# navigator/widgets/editor/option_items.py:90
-"Line or column blocks" = "Сап же тилке блоктору"
-# navigator/widgets/editor/option_items.py:95
-"Tab types tab characters" = "Tab табуляция белгисин терет"
-# navigator/widgets/editor/option_items.py:101, navigator/widgets/editor/option_items.py:138
-"File type for highlighting" = "Бөлүү үчүн файлдын түрү"
 # navigator/widgets/editor/option_items.py:132
+"RST" = "RST"
+# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+"Text" = "Текст"
+# navigator/widgets/editor/option_items.py:101
+"Insert or overwrite" = "Коюу же үстүнө жазуу"
+# navigator/widgets/editor/option_items.py:103
+"Indent new lines automatically" = "Жаңы саптарды автоматтык чегинүү"
+# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
+"Wrap" = "Тасым"
+# navigator/widgets/editor/option_items.py:108
+"Wrap lines at the right margin" = "Саптарды оң четте тасымалдоо"
+# navigator/widgets/editor/option_items.py:109
+"Brk" = "Каш"
+# navigator/widgets/editor/option_items.py:109
+"Close brackets automatically" = "Кашааларды автоматтык жабуу"
+# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
+"Hi" = "Бөл"
+# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
+"Highlight the syntax" = "Синтаксисти бөлүү"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
+"Show hidden characters" = "Жашыруун белгилерди көрсөтүү"
+# navigator/widgets/editor/option_items.py:150, navigator/settings.py
+"Wrap long lines" = "Узун саптарды тасымалдоо"
+# navigator/widgets/editor/option_items.py:100
+"Ovr" = "Үст"
+# navigator/widgets/editor/option_items.py:100
+"Ins" = "Кой"
+# navigator/widgets/editor/option_items.py:102
+"Line or column blocks" = "Сап же тилке блоктору"
+# navigator/widgets/editor/option_items.py:107
+"Tab types tab characters" = "Tab табуляция белгисин терет"
+# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+"File type for highlighting" = "Бөлүү үчүн файлдын түрү"
+# navigator/widgets/editor/option_items.py:149
 "View as text, hex or dump" = "Текст, hex же дамп катары көрүү"
-# navigator/widgets/editor/option_items.py:136
+# navigator/widgets/editor/option_items.py:153
 "Character encoding" = "Белги коддоосу"
-# navigator/widgets/editor/option_items.py:142
+# navigator/widgets/editor/option_items.py:159
 "Show the markup rendered" = "Белгилөөнү иштетип көрсөтүү"
-# navigator/widgets/editor/option_items.py:94, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Таб"
-# navigator/widgets/editor/option_items.py:126
+# navigator/widgets/editor/option_items.py:115
+"Split" = "Бөл"
+# navigator/widgets/editor/option_items.py:143
 "Hex" = "Hex"
-# navigator/widgets/editor/option_items.py:126
+# navigator/widgets/editor/option_items.py:143
 "Dump" = "Dump"
-# navigator/widgets/editor/project_window/project_window.py:110
+# navigator/widgets/editor/preview_view/preview_view.py:138
+"Too large to render" = "Иштетүү үчүн өтө чоң"
+# navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "Долбоор - {name}"
-# navigator/widgets/editor/project_window/project_window.py:471
+# navigator/widgets/editor/project_window/project_window.py:482
 "Drag to resize the tree" = "Дарактын өлчөмүн өзгөртүү үчүн сүйрөңүз"
-# navigator/widgets/editor/project_window/project_window.py:471
+# navigator/widgets/editor/project_window/project_window.py:482
 "Double-click to reset its width" = "Кеңдигин баштапкыга кайтаруу үчүн эки жолу чыкылдатыңыз"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "ACL жазуусун түзөтүү"
@@ -5043,8 +5059,6 @@ flag = "KG"
 "a name cannot hold a /" = "атта / болушу мүмкүн эмес"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "Панелдердин өлчөмүн өзгөртүү үчүн сүйрөңүз"
-# navigator/widgets/manager/manager/sides.py:280
-"Double-click to split them evenly" = "Аларды тең бөлүү үчүн эки жолу чыкылдатыңыз"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "Файл менеджери {left},{right}"
 # navigator/widgets/manager/manager/undo_trash.py:300

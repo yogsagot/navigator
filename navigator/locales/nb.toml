@@ -49,7 +49,7 @@ flag = "NO"
 "~A~dd..." = "~L~egg til..."
 # navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:44, navigator/widgets/drives/links_dialog/links_dialog.nml:61
 "~E~dit..." = "~R~ediger..."
-# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:264 ...
+# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:288 ...
 "~D~elete" = "~S~lett"
 # navigator/widgets/drives/host_key_query/host_key_query.nml:11
 "Unknown SSH host" = "Ukjent SSH-vert"
@@ -87,293 +87,297 @@ flag = "NO"
 "~S~ave in keyring" = "~L~agre i nøkkelring"
 # navigator/widgets/drives/password_dialog/password_dialog.nml:34
 "Remember the password in the desktop's keyring, so it is not asked again" = "Lagre passordet i skrivebordets nøkkelring, så det ikke spørres om igjen"
-# navigator/widgets/editor/edit_window/edit_window.nml:239
+# navigator/widgets/editor/edit_window/edit_window.nml:263
 "~E~ditor" = "~E~ditor"
-# navigator/widgets/editor/edit_window/edit_window.nml:241
+# navigator/widgets/editor/edit_window/edit_window.nml:265
 "Editing, the file, search, paragraphs and blocks" = "Redigering, filen, søk, avsnitt og blokker"
-# navigator/widgets/editor/edit_window/edit_window.nml:246, navigator/widgets/editor/file_editor/mouse.py:63
+# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:63
 "~U~ndo" = "~A~ngre"
-# navigator/widgets/editor/edit_window/edit_window.nml:247, navigator/widgets/editor/file_editor/mouse.py:64
+# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:64
 "R~e~do" = "~G~jør om"
-# navigator/widgets/editor/edit_window/edit_window.nml:252
+# navigator/widgets/editor/edit_window/edit_window.nml:276
 "C~o~py to..." = "Kopier ~t~il..."
-# navigator/widgets/editor/edit_window/edit_window.nml:253
+# navigator/widgets/editor/edit_window/edit_window.nml:277
 "Write the block to a file" = "Skriv blokken til en fil"
-# navigator/widgets/editor/edit_window/edit_window.nml:254
+# navigator/widgets/editor/edit_window/edit_window.nml:278
 "P~a~ste from..." = "Li~m~ inn fra..."
-# navigator/widgets/editor/edit_window/edit_window.nml:255
-"Insert a file's text at the cursor" = "Sett inn en fils tekst ved markøren"
-# navigator/widgets/editor/edit_window/edit_window.nml:258
-"Delete the selection without copying it to the clipboard" = "Slett merkingen uten å kopiere den til utklippstavlen"
-# navigator/widgets/editor/edit_window/edit_window.nml:266
-"Delete a line, a word or the rest of the line" = "Slett en linje, et ord eller resten av linjen"
-# navigator/widgets/editor/edit_window/edit_window.nml:267, navigator/widgets/editor/file_editor/mouse.py:70
-"~D~elete line" = "Slett ~l~inje"
-# navigator/widgets/editor/edit_window/edit_window.nml:268, navigator/widgets/editor/file_editor/mouse.py:71
-"Delete ~w~ord left" = "Slett ~o~rd til venstre"
-# navigator/widgets/editor/edit_window/edit_window.nml:269
-"Delete word ri~g~ht" = "Slett ord til ~h~øyre"
-# navigator/widgets/editor/edit_window/edit_window.nml:270
-"Delete from the cursor to the start of the next word" = "Slett fra markøren til starten av neste ord"
-# navigator/widgets/editor/edit_window/edit_window.nml:271
-"Delete to e~n~d of line" = "Slett til linje~s~lutt"
-# navigator/widgets/editor/edit_window/edit_window.nml:272
-"Delete from the cursor to the end of the line" = "Slett fra markøren til slutten av linjen"
-# navigator/widgets/editor/edit_window/edit_window.nml:273
-"Insert l~i~ne" = "S~e~tt inn linje"
-# navigator/widgets/editor/edit_window/edit_window.nml:275, navigator/widgets/shell/main_menu/main_menu.nml:92
-"~F~ile" = "~F~il"
-# navigator/widgets/editor/edit_window/edit_window.nml:277, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135 ...
-"~O~pen..." = "Å~p~ne..."
-# navigator/widgets/editor/edit_window/edit_window.nml:278, navigator/widgets/drives/host_key_query/host_key_query.py:26
-"~S~ave" = "~L~agre"
 # navigator/widgets/editor/edit_window/edit_window.nml:279
-"Save ~a~s..." = "Lagre ~s~om..."
-# navigator/widgets/editor/edit_window/edit_window.nml:280
-"Save a~l~l..." = "Lagre ~a~lle..."
-# navigator/widgets/editor/edit_window/edit_window.nml:282, navigator/widgets/shell/main_menu/main_menu.nml:584
-"New ~v~iew" = "N~y~ visning"
-# navigator/widgets/editor/edit_window/edit_window.nml:283
-"Open another window on this text" = "Åpne enda et vindu på denne teksten"
-# navigator/widgets/editor/edit_window/edit_window.nml:287
-"Line en~d~ings" = "L~i~njeslutt"
-# navigator/widgets/editor/edit_window/edit_window.nml:289
-"En~c~oding" = "~K~oding"
-# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/shell/main_menu/main_menu.nml:251
-"~P~rint" = "Skriv ~u~t"
+"Insert a file's text at the cursor" = "Sett inn en fils tekst ved markøren"
+# navigator/widgets/editor/edit_window/edit_window.nml:282
+"Delete the selection without copying it to the clipboard" = "Slett merkingen uten å kopiere den til utklippstavlen"
+# navigator/widgets/editor/edit_window/edit_window.nml:290
+"Delete a line, a word or the rest of the line" = "Slett en linje, et ord eller resten av linjen"
+# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:70
+"~D~elete line" = "Slett ~l~inje"
+# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:71
+"Delete ~w~ord left" = "Slett ~o~rd til venstre"
 # navigator/widgets/editor/edit_window/edit_window.nml:293
-"Print ~b~lock" = "Skriv ut ~b~lokk"
+"Delete word ri~g~ht" = "Slett ord til ~h~øyre"
+# navigator/widgets/editor/edit_window/edit_window.nml:294
+"Delete from the cursor to the start of the next word" = "Slett fra markøren til starten av neste ord"
+# navigator/widgets/editor/edit_window/edit_window.nml:295
+"Delete to e~n~d of line" = "Slett til linje~s~lutt"
 # navigator/widgets/editor/edit_window/edit_window.nml:296
-"~M~ain menu" = "~H~ovedmeny"
-# navigator/widgets/editor/edit_window/edit_window.nml:297, navigator/widgets/shell/main_menu/main_menu.nml:314
-"E~x~it" = "Avslu~t~t"
-# navigator/widgets/editor/edit_window/edit_window.nml:298, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
-"~S~earch" = "Sø~k~"
-# navigator/widgets/editor/edit_window/edit_window.nml:301
-"Find ~b~ar" = "Søke~l~inje"
-# navigator/widgets/editor/edit_window/edit_window.nml:302
-"Search as you type, in a bar over the text" = "Søk mens du skriver, i en linje over teksten"
+"Delete from the cursor to the end of the line" = "Slett fra markøren til slutten av linjen"
+# navigator/widgets/editor/edit_window/edit_window.nml:297
+"Insert l~i~ne" = "S~e~tt inn linje"
+# navigator/widgets/editor/edit_window/edit_window.nml:299, navigator/widgets/shell/main_menu/main_menu.nml:92
+"~F~ile" = "~F~il"
+# navigator/widgets/editor/edit_window/edit_window.nml:301, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135 ...
+"~O~pen..." = "Å~p~ne..."
+# navigator/widgets/editor/edit_window/edit_window.nml:302, navigator/widgets/drives/host_key_query/host_key_query.py:26
+"~S~ave" = "~L~agre"
 # navigator/widgets/editor/edit_window/edit_window.nml:303
-"Replace b~a~r" = "E~r~statningslinje"
-# navigator/widgets/editor/edit_window/edit_window.nml:305, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
-"~F~ind..." = "S~ø~k..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/editor/file_editor/mouse.py:75
-"~R~eplace..." = "~E~rstatt..."
+"Save ~a~s..." = "Lagre ~s~om..."
+# navigator/widgets/editor/edit_window/edit_window.nml:304
+"Save a~l~l..." = "Lagre ~a~lle..."
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:585
+"New ~v~iew" = "N~y~ visning"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
-"~S~earch again" = "Søk ~i~gjen"
-# navigator/widgets/editor/edit_window/edit_window.nml:308
-"Re~v~ersed search" = "Søk ~b~akover"
-# navigator/widgets/editor/edit_window/edit_window.nml:309
-"~G~o to line number..." = "~G~å til linjenummer..."
+"Open another window on this text" = "Åpne enda et vindu på denne teksten"
 # navigator/widgets/editor/edit_window/edit_window.nml:311
-"~M~atching bracket" = "~M~otsvarende parentes"
-# navigator/widgets/editor/edit_window/edit_window.nml:312
-"Jump to the bracket that pairs with the one at the cursor" = "Hopp til parentesen som hører sammen med den ved markøren"
+"Line en~d~ings" = "L~i~njeslutt"
+# navigator/widgets/editor/edit_window/edit_window.nml:313
+"En~c~oding" = "~K~oding"
+# navigator/widgets/editor/edit_window/edit_window.nml:316, navigator/widgets/shell/main_menu/main_menu.nml:251
+"~P~rint" = "Skriv ~u~t"
 # navigator/widgets/editor/edit_window/edit_window.nml:317
-"Pla~c~e marker" = "~P~lasser merke"
-# navigator/widgets/editor/edit_window/edit_window.nml:319
-"Keep the cursor's place as one of nine markers" = "Ta vare på markørens plass som ett av ni merker"
-# navigator/widgets/editor/edit_window/edit_window.nml:320, navigator/widgets/editor/edit_window/edit_window.nml:341
-"Marker ~1~" = "Merke ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:321
-"Keep the cursor's place as marker 1" = "Ta vare på markørens plass som merke 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:322, navigator/widgets/editor/edit_window/edit_window.nml:343
-"Marker ~2~" = "Merke ~2~"
-# navigator/widgets/editor/edit_window/edit_window.nml:323
-"Keep the cursor's place as marker 2" = "Ta vare på markørens plass som merke 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:324, navigator/widgets/editor/edit_window/edit_window.nml:345
-"Marker ~3~" = "Merke ~3~"
+"Print ~b~lock" = "Skriv ut ~b~lokk"
+# navigator/widgets/editor/edit_window/edit_window.nml:320
+"~M~ain menu" = "~H~ovedmeny"
+# navigator/widgets/editor/edit_window/edit_window.nml:321, navigator/widgets/shell/main_menu/main_menu.nml:315
+"E~x~it" = "Avslu~t~t"
+# navigator/widgets/editor/edit_window/edit_window.nml:322, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
+"~S~earch" = "Sø~k~"
 # navigator/widgets/editor/edit_window/edit_window.nml:325
-"Keep the cursor's place as marker 3" = "Ta vare på markørens plass som merke 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:326, navigator/widgets/editor/edit_window/edit_window.nml:347
-"Marker ~4~" = "Merke ~4~"
+"Find ~b~ar" = "Søke~l~inje"
+# navigator/widgets/editor/edit_window/edit_window.nml:326
+"Search as you type, in a bar over the text" = "Søk mens du skriver, i en linje over teksten"
 # navigator/widgets/editor/edit_window/edit_window.nml:327
-"Keep the cursor's place as marker 4" = "Ta vare på markørens plass som merke 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:328, navigator/widgets/editor/edit_window/edit_window.nml:349
-"Marker ~5~" = "Merke ~5~"
-# navigator/widgets/editor/edit_window/edit_window.nml:329
-"Keep the cursor's place as marker 5" = "Ta vare på markørens plass som merke 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/edit_window/edit_window.nml:351
-"Marker ~6~" = "Merke ~6~"
+"Replace b~a~r" = "E~r~statningslinje"
+# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
+"~F~ind..." = "S~ø~k..."
+# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:75
+"~R~eplace..." = "~E~rstatt..."
 # navigator/widgets/editor/edit_window/edit_window.nml:331
-"Keep the cursor's place as marker 6" = "Ta vare på markørens plass som merke 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:332, navigator/widgets/editor/edit_window/edit_window.nml:353
-"Marker ~7~" = "Merke ~7~"
+"~S~earch again" = "Søk ~i~gjen"
+# navigator/widgets/editor/edit_window/edit_window.nml:332
+"Re~v~ersed search" = "Søk ~b~akover"
 # navigator/widgets/editor/edit_window/edit_window.nml:333
-"Keep the cursor's place as marker 7" = "Ta vare på markørens plass som merke 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:334, navigator/widgets/editor/edit_window/edit_window.nml:355
-"Marker ~8~" = "Merke ~8~"
+"~G~o to line number..." = "~G~å til linjenummer..."
 # navigator/widgets/editor/edit_window/edit_window.nml:335
-"Keep the cursor's place as marker 8" = "Ta vare på markørens plass som merke 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:336, navigator/widgets/editor/edit_window/edit_window.nml:357
-"Marker ~9~" = "Merke ~9~"
-# navigator/widgets/editor/edit_window/edit_window.nml:337
-"Keep the cursor's place as marker 9" = "Ta vare på markørens plass som merke 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:338
-"G~o~ to marker" = "Gå til mer~k~e"
-# navigator/widgets/editor/edit_window/edit_window.nml:340
-"Take the cursor back to a place kept as a marker" = "Før markøren tilbake til en plass lagret som merke"
-# navigator/widgets/editor/edit_window/edit_window.nml:342
-"Take the cursor back to marker 1" = "Før markøren tilbake til merke 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:344
-"Take the cursor back to marker 2" = "Før markøren tilbake til merke 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:346
-"Take the cursor back to marker 3" = "Før markøren tilbake til merke 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:348
-"Take the cursor back to marker 4" = "Før markøren tilbake til merke 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:350
-"Take the cursor back to marker 5" = "Før markøren tilbake til merke 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:352
-"Take the cursor back to marker 6" = "Før markøren tilbake til merke 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:354
-"Take the cursor back to marker 7" = "Før markøren tilbake til merke 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:356
-"Take the cursor back to marker 8" = "Før markøren tilbake til merke 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:358
-"Take the cursor back to marker 9" = "Før markøren tilbake til merke 9"
+"~M~atching bracket" = "~M~otsvarende parentes"
+# navigator/widgets/editor/edit_window/edit_window.nml:336
+"Jump to the bracket that pairs with the one at the cursor" = "Hopp til parentesen som hører sammen med den ved markøren"
+# navigator/widgets/editor/edit_window/edit_window.nml:341
+"Pla~c~e marker" = "~P~lasser merke"
+# navigator/widgets/editor/edit_window/edit_window.nml:343
+"Keep the cursor's place as one of nine markers" = "Ta vare på markørens plass som ett av ni merker"
+# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
+"Marker ~1~" = "Merke ~1~"
+# navigator/widgets/editor/edit_window/edit_window.nml:345
+"Keep the cursor's place as marker 1" = "Ta vare på markørens plass som merke 1"
+# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
+"Marker ~2~" = "Merke ~2~"
+# navigator/widgets/editor/edit_window/edit_window.nml:347
+"Keep the cursor's place as marker 2" = "Ta vare på markørens plass som merke 2"
+# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
+"Marker ~3~" = "Merke ~3~"
+# navigator/widgets/editor/edit_window/edit_window.nml:349
+"Keep the cursor's place as marker 3" = "Ta vare på markørens plass som merke 3"
+# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
+"Marker ~4~" = "Merke ~4~"
+# navigator/widgets/editor/edit_window/edit_window.nml:351
+"Keep the cursor's place as marker 4" = "Ta vare på markørens plass som merke 4"
+# navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
+"Marker ~5~" = "Merke ~5~"
+# navigator/widgets/editor/edit_window/edit_window.nml:353
+"Keep the cursor's place as marker 5" = "Ta vare på markørens plass som merke 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
+"Marker ~6~" = "Merke ~6~"
+# navigator/widgets/editor/edit_window/edit_window.nml:355
+"Keep the cursor's place as marker 6" = "Ta vare på markørens plass som merke 6"
+# navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
+"Marker ~7~" = "Merke ~7~"
+# navigator/widgets/editor/edit_window/edit_window.nml:357
+"Keep the cursor's place as marker 7" = "Ta vare på markørens plass som merke 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
+"Marker ~8~" = "Merke ~8~"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
-"Pa~r~agraph" = "A~v~snitt"
-# navigator/widgets/editor/edit_window/edit_window.nml:361, navigator/widgets/editor/edit_window/edit_window.nml:373
-"~J~ustify" = "~J~uster"
+"Keep the cursor's place as marker 8" = "Ta vare på markørens plass som merke 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
+"Marker ~9~" = "Merke ~9~"
+# navigator/widgets/editor/edit_window/edit_window.nml:361
+"Keep the cursor's place as marker 9" = "Ta vare på markørens plass som merke 9"
 # navigator/widgets/editor/edit_window/edit_window.nml:362
-"Justify the block's paragraph to both margins" = "Juster blokkens avsnitt mot begge margene"
-# navigator/widgets/editor/edit_window/edit_window.nml:363, navigator/widgets/editor/edit_window/edit_window.nml:375
-"~R~ight" = "~H~øyre"
-# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:377
-"~L~eft" = "~V~enstre"
-# navigator/widgets/editor/edit_window/edit_window.nml:365, navigator/widgets/editor/edit_window/edit_window.nml:379
-"~C~enter" = "~S~entrer"
+"G~o~ to marker" = "Gå til mer~k~e"
+# navigator/widgets/editor/edit_window/edit_window.nml:364
+"Take the cursor back to a place kept as a marker" = "Før markøren tilbake til en plass lagret som merke"
+# navigator/widgets/editor/edit_window/edit_window.nml:366
+"Take the cursor back to marker 1" = "Før markøren tilbake til merke 1"
+# navigator/widgets/editor/edit_window/edit_window.nml:368
+"Take the cursor back to marker 2" = "Før markøren tilbake til merke 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:370
-"Current li~n~e" = "Gjeldende l~i~nje"
+"Take the cursor back to marker 3" = "Før markøren tilbake til merke 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:372
-"Format the cursor's line alone" = "Formater bare markørens linje"
+"Take the cursor back to marker 4" = "Før markøren tilbake til merke 4"
 # navigator/widgets/editor/edit_window/edit_window.nml:374
-"Justify the cursor's line to both margins" = "Juster markørens linje mot begge margene"
+"Take the cursor back to marker 5" = "Før markøren tilbake til merke 5"
 # navigator/widgets/editor/edit_window/edit_window.nml:376
-"Put the cursor's line against the right margin" = "Legg markørens linje mot høyre marg"
+"Take the cursor back to marker 6" = "Før markøren tilbake til merke 6"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Put the cursor's line at the left margin" = "Legg markørens linje ved venstre marg"
+"Take the cursor back to marker 7" = "Før markøren tilbake til merke 7"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"Center the cursor's line between the margins" = "Sentrer markørens linje mellom margene"
+"Take the cursor back to marker 8" = "Før markøren tilbake til merke 8"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"~M~argins..." = "~M~arger..."
-# navigator/widgets/editor/edit_window/edit_window.nml:383, navigator/widgets/editor/edit_window/edit_window.nml:432, navigator/widgets/editor/edit_window/edit_window.nml:437 ...
-"~B~lock" = "~B~lock"
-# navigator/widgets/editor/edit_window/edit_window.nml:388
-"Mar~k~ start" = "Merk ~s~tart"
-# navigator/widgets/editor/edit_window/edit_window.nml:389
-"Begin the block at the cursor" = "Begynn blokken ved markøren"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Mark ~e~nd" = "~M~erk slutt"
-# navigator/widgets/editor/edit_window/edit_window.nml:391
-"End the block at the cursor" = "Avslutt blokken ved markøren"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Mark ~w~ord" = "Merk ~o~rd"
-# navigator/widgets/editor/edit_window/edit_window.nml:393
-"Mark the word at the cursor as the block" = "Merk ordet ved markøren som blokk"
+"Take the cursor back to marker 9" = "Før markøren tilbake til merke 9"
+# navigator/widgets/editor/edit_window/edit_window.nml:383
+"Pa~r~agraph" = "A~v~snitt"
+# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:397
+"~J~ustify" = "~J~uster"
+# navigator/widgets/editor/edit_window/edit_window.nml:386
+"Justify the block's paragraph to both margins" = "Juster blokkens avsnitt mot begge margene"
+# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:399
+"~R~ight" = "~H~øyre"
+# navigator/widgets/editor/edit_window/edit_window.nml:388, navigator/widgets/editor/edit_window/edit_window.nml:401
+"~L~eft" = "~V~enstre"
+# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:403
+"~C~enter" = "~S~entrer"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"Mark li~n~e" = "Merk ~l~inje"
-# navigator/widgets/editor/edit_window/edit_window.nml:395
-"Mark the cursor's line as the block" = "Merk markørens linje som blokk"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"~G~o to block start" = "~G~å til blokkstart"
+"Current li~n~e" = "Gjeldende l~i~nje"
+# navigator/widgets/editor/edit_window/edit_window.nml:396
+"Format the cursor's line alone" = "Formater bare markørens linje"
 # navigator/widgets/editor/edit_window/edit_window.nml:398
-"Take the cursor to where the block begins" = "Før markøren dit blokken begynner"
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Go to block en~d~" = "Gå til blo~k~kslutt"
+"Justify the cursor's line to both margins" = "Juster markørens linje mot begge margene"
 # navigator/widgets/editor/edit_window/edit_window.nml:400
-"Take the cursor to where the block ends" = "Før markøren dit blokken slutter"
+"Put the cursor's line against the right margin" = "Legg markørens linje mot høyre marg"
 # navigator/widgets/editor/edit_window/edit_window.nml:402
-"~M~ove" = "~F~lytt"
+"Put the cursor's line at the left margin" = "Legg markørens linje ved venstre marg"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"~I~ndent" = "~I~nnrykk"
-# navigator/widgets/editor/edit_window/edit_window.nml:405
-"~U~nindent" = "~U~trykk"
-# navigator/widgets/editor/edit_window/edit_window.nml:407
-"~H~ide/show block" = "Skjul/vis ~b~lokk"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"Hide the marked block, or show it again" = "Skjul den merkede blokken, eller vis den igjen"
-# navigator/widgets/editor/edit_window/edit_window.nml:410
-"U~p~percase" = "Stor~e~ bokstaver"
-# navigator/widgets/editor/edit_window/edit_window.nml:411, navigator/widgets/editor/edit_window/edit_window.nml:433
-"~L~owercase" = "Små bokst~a~ver"
+"Center the cursor's line between the margins" = "Sentrer markørens linje mellom margene"
+# navigator/widgets/editor/edit_window/edit_window.nml:406
+"~M~argins..." = "~M~arger..."
+# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/editor/edit_window/edit_window.nml:461 ...
+"~B~lock" = "~B~lock"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Capi~t~alize" = "Stor forboksta~v~"
+"Mar~k~ start" = "Merk ~s~tart"
+# navigator/widgets/editor/edit_window/edit_window.nml:413
+"Begin the block at the cursor" = "Begynn blokken ved markøren"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"~S~ort" = "Sor~t~er"
+"Mark ~e~nd" = "~M~erk slutt"
 # navigator/widgets/editor/edit_window/edit_window.nml:415
-"Sort the lines by the column block" = "Sorter linjene etter kolonneblokken"
+"End the block at the cursor" = "Avslutt blokken ved markøren"
+# navigator/widgets/editor/edit_window/edit_window.nml:416
+"Mark ~w~ord" = "Merk ~o~rd"
 # navigator/widgets/editor/edit_window/edit_window.nml:417
-"C~a~lculate sum" = "Bereg~n~ sum"
+"Mark the word at the cursor as the block" = "Merk ordet ved markøren som blokk"
 # navigator/widgets/editor/edit_window/edit_window.nml:418
-"Add up the column block's numbers; the sum goes to the clipboard" = "Legg sammen kolonneblokkens tall; summen går til utklippstavlen"
+"Mark li~n~e" = "Merk ~l~inje"
 # navigator/widgets/editor/edit_window/edit_window.nml:419
-"~M~isc" = "~D~iverse"
+"Mark the cursor's line as the block" = "Merk markørens linje som blokk"
 # navigator/widgets/editor/edit_window/edit_window.nml:421
-"Insert ~d~ate" = "Sett inn ~d~ato"
+"~G~o to block start" = "~G~å til blokkstart"
 # navigator/widgets/editor/edit_window/edit_window.nml:422
-"Insert ~t~ime" = "Sett inn ~t~id"
+"Take the cursor to where the block begins" = "Før markøren dit blokken begynner"
 # navigator/widgets/editor/edit_window/edit_window.nml:423
-"Du~p~licate line" = "Du~p~liser linje"
-# navigator/widgets/editor/edit_window/edit_window.nml:424, navigator/widgets/shell/main_menu/main_menu.nml:376
-"Character ta~b~le" = "T~e~gntabell"
-# navigator/widgets/editor/edit_window/edit_window.nml:425
-"Line Dra~w~ing" = "Tegn ~l~injer"
+"Go to block en~d~" = "Gå til blo~k~kslutt"
+# navigator/widgets/editor/edit_window/edit_window.nml:424
+"Take the cursor to where the block ends" = "Før markøren dit blokken slutter"
 # navigator/widgets/editor/edit_window/edit_window.nml:426
-"Draw lines with the arrow keys: off, single, double" = "Tegn linjer med piltastene: av, enkel, dobbel"
+"~M~ove" = "~F~lytt"
 # navigator/widgets/editor/edit_window/edit_window.nml:428
-"~U~ppercase" = "~S~tore bokstaver"
-# navigator/widgets/editor/edit_window/edit_window.nml:430, navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:440
-"~W~ord" = "~O~rd"
-# navigator/widgets/editor/edit_window/edit_window.nml:431, navigator/widgets/editor/edit_window/edit_window.nml:436, navigator/widgets/editor/edit_window/edit_window.nml:441
-"~L~ine" = "~L~injer"
-# navigator/widgets/editor/edit_window/edit_window.nml:438, navigator/widgets/editor/file_editor/mouse.py:83
-"~C~apitalize" = "Stor ~f~orbokstav"
+"~I~ndent" = "~I~nnrykk"
+# navigator/widgets/editor/edit_window/edit_window.nml:429
+"~U~nindent" = "~U~trykk"
+# navigator/widgets/editor/edit_window/edit_window.nml:431
+"~H~ide/show block" = "Skjul/vis ~b~lokk"
+# navigator/widgets/editor/edit_window/edit_window.nml:432
+"Hide the marked block, or show it again" = "Skjul den merkede blokken, eller vis den igjen"
+# navigator/widgets/editor/edit_window/edit_window.nml:434
+"U~p~percase" = "Stor~e~ bokstaver"
+# navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:457
+"~L~owercase" = "Små bokst~a~ver"
+# navigator/widgets/editor/edit_window/edit_window.nml:436
+"Capi~t~alize" = "Stor forboksta~v~"
+# navigator/widgets/editor/edit_window/edit_window.nml:438
+"~S~ort" = "Sor~t~er"
+# navigator/widgets/editor/edit_window/edit_window.nml:439
+"Sort the lines by the column block" = "Sorter linjene etter kolonneblokken"
+# navigator/widgets/editor/edit_window/edit_window.nml:441
+"C~a~lculate sum" = "Bereg~n~ sum"
+# navigator/widgets/editor/edit_window/edit_window.nml:442
+"Add up the column block's numbers; the sum goes to the clipboard" = "Legg sammen kolonneblokkens tall; summen går til utklippstavlen"
 # navigator/widgets/editor/edit_window/edit_window.nml:443
-"Optio~n~s" = "Innstill~i~nger"
+"~M~isc" = "~D~iverse"
 # navigator/widgets/editor/edit_window/edit_window.nml:445
-"~B~ackspace indents" = "~B~acksp. rykker inn"
+"Insert ~d~ate" = "Sett inn ~d~ato"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"Backspace at a line's start goes back to an indent above" = "Backspace i starten av en linje går tilbake til et innrykk ovenfor"
+"Insert ~t~ime" = "Sett inn ~t~id"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"AutoB~r~ackets" = "Auto~p~arenteser"
-# navigator/widgets/editor/edit_window/edit_window.nml:448
-"Auto~i~ndent" = "Auto~i~nnrykk"
+"Du~p~licate line" = "Du~p~liser linje"
+# navigator/widgets/editor/edit_window/edit_window.nml:448, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "T~e~gntabell"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"~A~uto wrap" = "~A~utomatisk linjebryting"
-# navigator/widgets/editor/edit_window/edit_window.nml:450, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "~J~uster ved linjebryting"
-# navigator/widgets/editor/edit_window/edit_window.nml:451
-"Widen a wrapped line to the margin" = "Utvid en brutt linje til margen"
-# navigator/widgets/editor/edit_window/edit_window.nml:452, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "L~o~ddrette blokker"
-# navigator/widgets/editor/edit_window/edit_window.nml:453
-"Mark column blocks instead of line ones" = "Merk kolonneblokker i stedet for linjeblokker"
-# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "Opti~m~al utfylling"
-# navigator/widgets/editor/edit_window/edit_window.nml:455
-"Write blanks as tabs where they reach a tab stop" = "Skriv mellomrom som tabulatorer der de når et tabulatorstopp"
-# navigator/widgets/editor/edit_window/edit_window.nml:457
-"~T~ab characters" = "~T~abulatortegn"
-# navigator/widgets/editor/edit_window/edit_window.nml:458
-"Tab types tab characters, not spaces" = "Tab skriver tabulatortegn, ikke mellomrom"
-# navigator/widgets/editor/edit_window/edit_window.nml:460
-"Soft ~w~rap" = "M~y~k linjebryting"
-# navigator/widgets/editor/edit_window/edit_window.nml:461
-"Show long lines wrapped at the edge, the text unchanged" = "Vis lange linjer brutt ved kanten, teksten uendret"
-# navigator/widgets/editor/edit_window/edit_window.nml:463
-"Line ~n~umbers" = "Linje~n~umre"
-# navigator/widgets/editor/edit_window/edit_window.nml:464
-"Number the lines in a gutter beside the text" = "Nummerer linjene i en marg ved siden av teksten"
-# navigator/widgets/editor/edit_window/edit_window.nml:465
-"Current ~l~ine highlight" = "Fremhev ~g~jeldende linje"
-# navigator/widgets/editor/edit_window/edit_window.nml:466
-"Current ~c~olumn highlight" = "Fremhev gjeldende ~k~olonne"
+"Line Dra~w~ing" = "Tegn ~l~injer"
+# navigator/widgets/editor/edit_window/edit_window.nml:450
+"Draw lines with the arrow keys: off, single, double" = "Tegn linjer med piltastene: av, enkel, dobbel"
+# navigator/widgets/editor/edit_window/edit_window.nml:452
+"~U~ppercase" = "~S~tore bokstaver"
+# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/editor/edit_window/edit_window.nml:459, navigator/widgets/editor/edit_window/edit_window.nml:464
+"~W~ord" = "~O~rd"
+# navigator/widgets/editor/edit_window/edit_window.nml:455, navigator/widgets/editor/edit_window/edit_window.nml:460, navigator/widgets/editor/edit_window/edit_window.nml:465
+"~L~ine" = "~L~injer"
+# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/file_editor/mouse.py:83
+"~C~apitalize" = "Stor ~f~orbokstav"
 # navigator/widgets/editor/edit_window/edit_window.nml:467
-"Syntax ~h~ighlight" = "Syntaks~f~remheving"
+"Optio~n~s" = "Innstill~i~nger"
 # navigator/widgets/editor/edit_window/edit_window.nml:469
+"~B~ackspace indents" = "~B~acksp. rykker inn"
+# navigator/widgets/editor/edit_window/edit_window.nml:470
+"Backspace at a line's start goes back to an indent above" = "Backspace i starten av en linje går tilbake til et innrykk ovenfor"
+# navigator/widgets/editor/edit_window/edit_window.nml:471
+"AutoB~r~ackets" = "Auto~p~arenteser"
+# navigator/widgets/editor/edit_window/edit_window.nml:472
+"Auto~i~ndent" = "Auto~i~nnrykk"
+# navigator/widgets/editor/edit_window/edit_window.nml:473
+"~A~uto wrap" = "~A~utomatisk linjebryting"
+# navigator/widgets/editor/edit_window/edit_window.nml:474, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "~J~uster ved linjebryting"
+# navigator/widgets/editor/edit_window/edit_window.nml:475
+"Widen a wrapped line to the margin" = "Utvid en brutt linje til margen"
+# navigator/widgets/editor/edit_window/edit_window.nml:476, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "L~o~ddrette blokker"
+# navigator/widgets/editor/edit_window/edit_window.nml:477
+"Mark column blocks instead of line ones" = "Merk kolonneblokker i stedet for linjeblokker"
+# navigator/widgets/editor/edit_window/edit_window.nml:478, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "Opti~m~al utfylling"
+# navigator/widgets/editor/edit_window/edit_window.nml:479
+"Write blanks as tabs where they reach a tab stop" = "Skriv mellomrom som tabulatorer der de når et tabulatorstopp"
+# navigator/widgets/editor/edit_window/edit_window.nml:481
+"~T~ab characters" = "~T~abulatortegn"
+# navigator/widgets/editor/edit_window/edit_window.nml:482
+"Tab types tab characters, not spaces" = "Tab skriver tabulatortegn, ikke mellomrom"
+# navigator/widgets/editor/edit_window/edit_window.nml:484
+"Soft ~w~rap" = "M~y~k linjebryting"
+# navigator/widgets/editor/edit_window/edit_window.nml:485
+"Show long lines wrapped at the edge, the text unchanged" = "Vis lange linjer brutt ved kanten, teksten uendret"
+# navigator/widgets/editor/edit_window/edit_window.nml:487
+"Split ~p~review" = "~D~elt forhåndsvisning"
+# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/option_items.py:116
+"Show a Markdown or HTML text rendered beside itself" = "Vis en Markdown- eller HTML-tekst gjengitt ved siden av seg selv"
+# navigator/widgets/editor/edit_window/edit_window.nml:490
+"Line ~n~umbers" = "Linje~n~umre"
+# navigator/widgets/editor/edit_window/edit_window.nml:491
+"Number the lines in a gutter beside the text" = "Nummerer linjene i en marg ved siden av teksten"
+# navigator/widgets/editor/edit_window/edit_window.nml:492
+"Current ~l~ine highlight" = "Fremhev ~g~jeldende linje"
+# navigator/widgets/editor/edit_window/edit_window.nml:493
+"Current ~c~olumn highlight" = "Fremhev gjeldende ~k~olonne"
+# navigator/widgets/editor/edit_window/edit_window.nml:494
+"Syntax ~h~ighlight" = "Syntaks~f~remheving"
+# navigator/widgets/editor/edit_window/edit_window.nml:496
 "Show hi~d~den characters" = "~V~is skjulte tegn"
-# navigator/widgets/editor/edit_window/edit_window.nml:474
+# navigator/widgets/editor/edit_window/edit_window.nml:501
 "File t~y~pe" = "Filt~y~pe"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Erstatt"
@@ -835,7 +839,7 @@ flag = "NO"
 "Give this answer for every file that is already there" = "Gi dette svaret for hver fil som allerede finnes"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "~O~verskriv"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:648, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
 "A~p~pend" = "~T~ilføy"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "~N~ytt navn"
@@ -933,7 +937,7 @@ flag = "NO"
 "Classic ~t~etris" = "Klassisk ~t~etris"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:50
 "Penti~x~" = "Penti~x~"
-# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:481
+# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:482
 "~O~ptions" = "~A~lternativer"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:66
 "~P~iece preview" = "~F~orhåndsvisning"
@@ -941,7 +945,7 @@ flag = "NO"
 "Show the next piece (it scores less)" = "Vis neste brikke (det gir færre poeng)"
 # navigator/widgets/game/game_window/game_window.nml:22
 "Navigator's game" = "Navigators spill"
-# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:458
+# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:459
 "~N~ew" = "~N~ytt"
 # navigator/widgets/game/game_window/game_window.nml:76, navigator/widgets/game/game_window/game_window.nml:107
 "~S~etup" = "~O~ppsett"
@@ -995,7 +999,7 @@ flag = "NO"
 "~L~abel" = "~E~tikett"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "Kolonneoppsett"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:99, navigator/widgets/editor/option_items.py:135 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
 "Show" = "Vis"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "~S~tørrelse"
@@ -1805,13 +1809,13 @@ flag = "NO"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "Hvilke filer F3 viser gjengitt: som side, bilde, tabell, tre eller database"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Hvordan filpanelene oppfører seg og ser ut"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:520
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
 "What the information panel (Ctrl+L) shows" = "Hva informasjonspanelet (Ctrl+L) viser"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:523
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
 "How a new file manager's panels start" = "Hvordan en ny filbehandlers paneler starter"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Kolonnene et panel viser på disken, i en Søk:-liste og i et arkiv"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:529
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
 "Which files the panels show in which colour" = "Hvilke filer panelene viser i hvilken farge"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Eksterne tilkoblinger: keep-alive, tidsavbrudd, inaktive lenker og endrede filer"
@@ -2045,7 +2049,7 @@ flag = "NO"
 "The word read as two's complement; unticked, unsigned" = "Ordet lest som toerkomplement; uten hake, uten fortegn"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:385
 "Click a bit, or Space on it, to flip it" = "Klikk på en bit, eller Mellomrom på den, for å snu den"
-# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:370
+# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:371
 "~C~alculator" = "~K~alkulator"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:391
 "The calculator's faces, copying its value and closing it" = "Kalkulatorens former, kopiering av verdien og lukking"
@@ -2127,7 +2131,7 @@ flag = "NO"
 "Navigator?" = "Navigator?"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "Avslutt uten å spørre fra nå av (Alternativer > Bekreftelser)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
 "~O~pen" = "Å~p~ne"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "Om, skjermspareren, SmartPad, papirkurven og spillet"
@@ -2203,7 +2207,7 @@ flag = "NO"
 "Pro~j~ects" = "Prosjekter"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Åpne en mappe som prosjekt: treet og filene i faner"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:602
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:603
 "~L~ist..." = "L~i~ste..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Prosjektene som er åpnet før, nyeste først"
@@ -2339,281 +2343,281 @@ flag = "NO"
 "Delete single file" = "Slett én fil"
 # navigator/widgets/shell/main_menu/main_menu.nml:309
 "Delete the file at the cursor, not the selection" = "Slett filen ved markøren, ikke merkingen"
-# navigator/widgets/shell/main_menu/main_menu.nml:311
+# navigator/widgets/shell/main_menu/main_menu.nml:312
 "Execute ~O~S command" = "K~j~ør systemkommando"
-# navigator/widgets/shell/main_menu/main_menu.nml:313
+# navigator/widgets/shell/main_menu/main_menu.nml:314
 "Type a command in a box and run it" = "Skriv en kommando i en boks og kjør den"
-# navigator/widgets/shell/main_menu/main_menu.nml:316
+# navigator/widgets/shell/main_menu/main_menu.nml:317
 "~D~isk" = "~D~isk"
-# navigator/widgets/shell/main_menu/main_menu.nml:319
-"The directory tree, volumes and the Trash" = "Mappetreet, volumer og papirkurven"
 # navigator/widgets/shell/main_menu/main_menu.nml:320
+"The directory tree, volumes and the Trash" = "Mappetreet, volumer og papirkurven"
+# navigator/widgets/shell/main_menu/main_menu.nml:321
 "~D~irectory tree" = "~M~appetre"
-# navigator/widgets/shell/main_menu/main_menu.nml:322, navigator/widgets/shell/volumes_window/volumes_window.nml:201
+# navigator/widgets/shell/main_menu/main_menu.nml:323, navigator/widgets/shell/volumes_window/volumes_window.nml:201
 "~V~olumes" = "Volum~e~r"
-# navigator/widgets/shell/main_menu/main_menu.nml:324
+# navigator/widgets/shell/main_menu/main_menu.nml:325
 "Disks and partitions: mount, unmount and eject them" = "Disker og partisjoner: monter, avmonter og løs dem ut"
-# navigator/widgets/shell/main_menu/main_menu.nml:328
+# navigator/widgets/shell/main_menu/main_menu.nml:329
 "~M~ount image" = "M~o~nter avbilde"
-# navigator/widgets/shell/main_menu/main_menu.nml:330
-"The .iso or .img at the cursor: attached read-only, mounted and opened" = ".iso eller .img ved markøren: tilkoblet skrivebeskyttet, montert og åpnet"
 # navigator/widgets/shell/main_menu/main_menu.nml:331
+"The .iso or .img at the cursor: attached read-only, mounted and opened" = ".iso eller .img ved markøren: tilkoblet skrivebeskyttet, montert og åpnet"
+# navigator/widgets/shell/main_menu/main_menu.nml:332
 "~U~nmount image" = "~A~vmonter avbilde"
-# navigator/widgets/shell/main_menu/main_menu.nml:333
+# navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Diskavbildet panelet er i, eller ved markøren: avmontert og frakoblet"
-# navigator/widgets/shell/main_menu/main_menu.nml:335
+# navigator/widgets/shell/main_menu/main_menu.nml:336
 "Directory ~s~izes" = "Mappe~s~tørrelser"
-# navigator/widgets/shell/main_menu/main_menu.nml:337
+# navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "Hva som tar plass under panelets mappe, største først"
-# navigator/widgets/shell/main_menu/main_menu.nml:341, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
 "~T~rash" = "~P~apirkurv"
-# navigator/widgets/shell/main_menu/main_menu.nml:343
+# navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "~T~øm papirkurven"
-# navigator/widgets/shell/main_menu/main_menu.nml:345, navigator/widgets/shell/root_mark.py:59
+# navigator/widgets/shell/main_menu/main_menu.nml:346, navigator/widgets/shell/root_mark.py:59
 "~U~tilities" = "~V~erktøy"
-# navigator/widgets/shell/main_menu/main_menu.nml:348
-"Calculator, calendar, remote links, the user menu and histories" = "Kalkulator, kalender, eksterne koblinger, brukermenyen og historikk"
 # navigator/widgets/shell/main_menu/main_menu.nml:349
+"Calculator, calendar, remote links, the user menu and histories" = "Kalkulator, kalender, eksterne koblinger, brukermenyen og historikk"
+# navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "S~y~steminformasjon"
-# navigator/widgets/shell/main_menu/main_menu.nml:354
+# navigator/widgets/shell/main_menu/main_menu.nml:355
 "~P~rocess list" = "~P~rosessliste"
-# navigator/widgets/shell/main_menu/main_menu.nml:356
+# navigator/widgets/shell/main_menu/main_menu.nml:357
 "The running processes: sort them, see one, send it a signal" = "De kjørende prosessene: sorter dem, se en, send den et signal"
-# navigator/widgets/shell/main_menu/main_menu.nml:360, navigator/widgets/shell/service_window/service_window.nml:214
+# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
 "~S~ervices" = "~T~jenester"
-# navigator/widgets/shell/main_menu/main_menu.nml:362
+# navigator/widgets/shell/main_menu/main_menu.nml:363
 "The system's services: start, stop, enable them, follow their log" = "Systemets tjenester: start, stopp, aktiver dem, følg loggen deres"
-# navigator/widgets/shell/main_menu/main_menu.nml:366
+# navigator/widgets/shell/main_menu/main_menu.nml:367
 "System mo~n~itor" = "System~m~onitor"
-# navigator/widgets/shell/main_menu/main_menu.nml:368
+# navigator/widgets/shell/main_menu/main_menu.nml:369
 "Each processor's load, the memory and the temperature sensors, read live" = "Hver prosessors last, minnet og temperatursensorene, lest live"
-# navigator/widgets/shell/main_menu/main_menu.nml:374
+# navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "Ka~l~ender"
-# navigator/widgets/shell/main_menu/main_menu.nml:378
+# navigator/widgets/shell/main_menu/main_menu.nml:379
 "Pick a character to type where the cursor is" = "Velg et tegn å skrive der markøren er"
-# navigator/widgets/shell/main_menu/main_menu.nml:390
+# navigator/widgets/shell/main_menu/main_menu.nml:391
 "Lin~k~" = "Ko~b~ling"
-# navigator/widgets/shell/main_menu/main_menu.nml:393
-"A server, a share, a container or a phone: its files in the active panel" = "En server, en deling, en container eller en telefon: filene i det aktive panelet"
 # navigator/widgets/shell/main_menu/main_menu.nml:394
-"~S~SH (SFTP)..." = "~S~SH (SFTP)..."
+"A server, a share, a container or a phone: its files in the active panel" = "En server, en deling, en container eller en telefon: filene i det aktive panelet"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
-"~F~TP..." = "~F~TP..."
+"~S~SH (SFTP)..." = "~S~SH (SFTP)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:396
-"S~M~B (Windows share)..." = "S~M~B (Windows-deling)..."
+"~F~TP..." = "~F~TP..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
+"S~M~B (Windows share)..." = "S~M~B (Windows-deling)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:398
 "S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:399
-"~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
+"~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "En telefon, en WebDAV-deling, Google Drive: alt skrivebordet kan montere"
-# navigator/widgets/shell/main_menu/main_menu.nml:403, navigator/widgets/shell/main_menu/main_menu.nml:420
+# navigator/widgets/shell/main_menu/main_menu.nml:404, navigator/widgets/shell/main_menu/main_menu.nml:421
 "~D~ocker container..." = "~D~ocker-container..."
-# navigator/widgets/shell/main_menu/main_menu.nml:404
+# navigator/widgets/shell/main_menu/main_menu.nml:405
 "A running container's files, through docker exec" = "En kjørende containers filer, via docker exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:405, navigator/widgets/shell/main_menu/main_menu.nml:422
+# navigator/widgets/shell/main_menu/main_menu.nml:406, navigator/widgets/shell/main_menu/main_menu.nml:423
 "~P~odman container..." = "~P~odman-container..."
-# navigator/widgets/shell/main_menu/main_menu.nml:406
+# navigator/widgets/shell/main_menu/main_menu.nml:407
 "A running container's files, through podman exec" = "En kjørende containers filer, via podman exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:407, navigator/widgets/shell/main_menu/main_menu.nml:424
+# navigator/widgets/shell/main_menu/main_menu.nml:408, navigator/widgets/shell/main_menu/main_menu.nml:425
 "~A~ndroid device (adb)..." = "~A~ndroid-enhet (adb)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:408
+# navigator/widgets/shell/main_menu/main_menu.nml:409
 "A phone's or a tablet's files, over USB debugging" = "En telefons eller nettbretts filer, via USB-feilsøking"
-# navigator/widgets/shell/main_menu/main_menu.nml:411
-"~r~clone remote..." = "~r~clone-fjern..."
 # navigator/widgets/shell/main_menu/main_menu.nml:412
+"~r~clone remote..." = "~r~clone-fjern..."
+# navigator/widgets/shell/main_menu/main_menu.nml:413
 "Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox og rundt sytti til, satt opp med rclone config"
-# navigator/widgets/shell/main_menu/main_menu.nml:414
+# navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "Eksternt ~s~kall"
-# navigator/widgets/shell/main_menu/main_menu.nml:417
-"A shell on a server, in a container or on a phone, in a window" = "Et skall på en server, i en container eller på en telefon, i et vindu"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
-"~S~SH..." = "~S~SH..."
+"A shell on a server, in a container or on a phone, in a window" = "Et skall på en server, i en container eller på en telefon, i et vindu"
 # navigator/widgets/shell/main_menu/main_menu.nml:419
+"~S~SH..." = "~S~SH..."
+# navigator/widgets/shell/main_menu/main_menu.nml:420
 "A login shell on a server, ssh -t" = "Et innloggingsskall på en server, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:421
+# navigator/widgets/shell/main_menu/main_menu.nml:422
 "A shell in a running container, docker exec -it" = "Et skall i en kjørende container, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:423
+# navigator/widgets/shell/main_menu/main_menu.nml:424
 "A shell in a running container, podman exec -it" = "Et skall i en kjørende container, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:425
-"A shell on a phone or a tablet, adb shell" = "Et skall på en telefon eller et nettbrett, adb shell"
 # navigator/widgets/shell/main_menu/main_menu.nml:426
+"A shell on a phone or a tablet, adb shell" = "Et skall på en telefon eller et nettbrett, adb shell"
+# navigator/widgets/shell/main_menu/main_menu.nml:427
 "~D~isconnect" = "Koble ~f~ra"
-# navigator/widgets/shell/main_menu/main_menu.nml:428
+# navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "Lukk en tilkobling; panelene går tilbake til disken"
-# navigator/widgets/shell/main_menu/main_menu.nml:431, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
 "Elevate ~r~oot access" = "Hev til ~r~oot-tilgang"
-# navigator/widgets/shell/main_menu/main_menu.nml:434, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
 "Open root access now: the console's shell and a step refused permission run as root" = "Åpne root-tilgang nå: konsollens skall og et trinn som ble nektet tilgang kjøres som root"
-# navigator/widgets/shell/main_menu/main_menu.nml:435
+# navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "L~a~grede koblinger..."
-# navigator/widgets/shell/main_menu/main_menu.nml:437
+# navigator/widgets/shell/main_menu/main_menu.nml:438
 "The saved connections: edit them, or connect to one" = "De lagrede tilkoblingene: rediger dem, eller koble til en"
-# navigator/widgets/shell/main_menu/main_menu.nml:439
+# navigator/widgets/shell/main_menu/main_menu.nml:440
 "Edi~t~ environment" = "Re~d~iger miljø"
-# navigator/widgets/shell/main_menu/main_menu.nml:441
-"Edit the environment variables commands run with" = "Rediger miljøvariablene kommandoer kjøres med"
 # navigator/widgets/shell/main_menu/main_menu.nml:442
+"Edit the environment variables commands run with" = "Rediger miljøvariablene kommandoer kjøres med"
+# navigator/widgets/shell/main_menu/main_menu.nml:443
 "~U~ser menu" = "Brukerme~n~y"
-# navigator/widgets/shell/main_menu/main_menu.nml:444
+# navigator/widgets/shell/main_menu/main_menu.nml:445
 "Commands ~H~istory" = "Kommando~h~istorikk"
-# navigator/widgets/shell/main_menu/main_menu.nml:447
+# navigator/widgets/shell/main_menu/main_menu.nml:448
 "Fu~z~zy history search..." = "~U~skarpt historikksøk..."
-# navigator/widgets/shell/main_menu/main_menu.nml:449
-"The commands typed, here and in the shell, searched by fzf" = "De skrevne kommandoene, her og i skallet, søkt med fzf"
 # navigator/widgets/shell/main_menu/main_menu.nml:450
+"The commands typed, here and in the shell, searched by fzf" = "De skrevne kommandoene, her og i skallet, søkt med fzf"
+# navigator/widgets/shell/main_menu/main_menu.nml:451
 "File ~E~dit History" = "Red~i~geringshistorikk"
-# navigator/widgets/shell/main_menu/main_menu.nml:452
+# navigator/widgets/shell/main_menu/main_menu.nml:453
 "File ~V~iew History" = "~V~isningshistorikk"
-# navigator/widgets/shell/main_menu/main_menu.nml:454
+# navigator/widgets/shell/main_menu/main_menu.nml:455
 "~M~anager" = "~M~anager"
-# navigator/widgets/shell/main_menu/main_menu.nml:457
+# navigator/widgets/shell/main_menu/main_menu.nml:458
 "New file managers, swapping and hiding panels, bookmarks" = "Nye filbehandlere, bytte og skjule paneler, bokmerker"
-# navigator/widgets/shell/main_menu/main_menu.nml:460
+# navigator/widgets/shell/main_menu/main_menu.nml:461
 "~S~wap panels" = "~B~ytt paneler"
-# navigator/widgets/shell/main_menu/main_menu.nml:462
+# navigator/widgets/shell/main_menu/main_menu.nml:463
 "Show/hide ~l~eft panel" = "Vis/skjul ~v~enstre panel"
-# navigator/widgets/shell/main_menu/main_menu.nml:464
+# navigator/widgets/shell/main_menu/main_menu.nml:465
 "Show/hide ~r~ight panel" = "Vis/skjul ~h~øyre panel"
-# navigator/widgets/shell/main_menu/main_menu.nml:466
+# navigator/widgets/shell/main_menu/main_menu.nml:467
 "Show/hide inactive ~p~anel" = "Vis/skjul inaktivt ~p~anel"
-# navigator/widgets/shell/main_menu/main_menu.nml:468
+# navigator/widgets/shell/main_menu/main_menu.nml:469
 "Hide the panel without the keyboard, or show it again" = "Skjul panelet uten tastaturet, eller vis det igjen"
-# navigator/widgets/shell/main_menu/main_menu.nml:471
+# navigator/widgets/shell/main_menu/main_menu.nml:472
 "~M~iller columns" = "~M~illerkolonner"
-# navigator/widgets/shell/main_menu/main_menu.nml:473
+# navigator/widgets/shell/main_menu/main_menu.nml:474
 "Browse in columns, each directory beside its parent" = "Bla i kolonner, hver mappe ved siden av sin overordnede"
-# navigator/widgets/shell/main_menu/main_menu.nml:475
+# navigator/widgets/shell/main_menu/main_menu.nml:476
 "Bookmarks le~f~t" = "B~o~kmerker venstre"
-# navigator/widgets/shell/main_menu/main_menu.nml:477
-"Send the left panel to a bookmarked directory" = "Send venstre panel til en bokmerket mappe"
 # navigator/widgets/shell/main_menu/main_menu.nml:478
+"Send the left panel to a bookmarked directory" = "Send venstre panel til en bokmerket mappe"
+# navigator/widgets/shell/main_menu/main_menu.nml:479
 "Bookmarks rig~h~t" = "Bokmerker høy~r~e"
-# navigator/widgets/shell/main_menu/main_menu.nml:480
+# navigator/widgets/shell/main_menu/main_menu.nml:481
 "Send the right panel to a bookmarked directory" = "Send høyre panel til en bokmerket mappe"
-# navigator/widgets/shell/main_menu/main_menu.nml:484
+# navigator/widgets/shell/main_menu/main_menu.nml:485
 "Settings, configuration files, the desktop and colours" = "Innstillinger, konfigurasjonsfiler, skrivebordet og farger"
-# navigator/widgets/shell/main_menu/main_menu.nml:487
-"Sett~i~ngs..." = "~I~nnstillinger..."
 # navigator/widgets/shell/main_menu/main_menu.nml:488
+"Sett~i~ngs..." = "~I~nnstillinger..."
+# navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "Hver oppsettside i én boks, bak faner"
-# navigator/widgets/shell/main_menu/main_menu.nml:490
+# navigator/widgets/shell/main_menu/main_menu.nml:491
 "~C~onfiguration" = "~K~onfigurasjon"
-# navigator/widgets/shell/main_menu/main_menu.nml:492
+# navigator/widgets/shell/main_menu/main_menu.nml:493
 "S~y~stem Setup..." = "S~y~stem..."
-# navigator/widgets/shell/main_menu/main_menu.nml:494
+# navigator/widgets/shell/main_menu/main_menu.nml:495
 "~S~tartup..." = "~O~ppstart..."
-# navigator/widgets/shell/main_menu/main_menu.nml:496
+# navigator/widgets/shell/main_menu/main_menu.nml:497
 "~I~nterface..." = "~G~rensesnitt..."
-# navigator/widgets/shell/main_menu/main_menu.nml:498
+# navigator/widgets/shell/main_menu/main_menu.nml:499
 "~C~onfirmations..." = "B~e~kreftelser..."
-# navigator/widgets/shell/main_menu/main_menu.nml:501
+# navigator/widgets/shell/main_menu/main_menu.nml:502
 "Screen sa~v~ers..." = "~S~kjermsparere..."
-# navigator/widgets/shell/main_menu/main_menu.nml:503
+# navigator/widgets/shell/main_menu/main_menu.nml:504
 "C~o~untry support..." = "~L~andinnstillinger..."
-# navigator/widgets/shell/main_menu/main_menu.nml:505
+# navigator/widgets/shell/main_menu/main_menu.nml:506
 "Comm~u~nications..." = "Ko~m~munikasjon..."
-# navigator/widgets/shell/main_menu/main_menu.nml:507
+# navigator/widgets/shell/main_menu/main_menu.nml:508
 "Settings for remote connections" = "Innstillinger for eksterne tilkoblinger"
-# navigator/widgets/shell/main_menu/main_menu.nml:509
+# navigator/widgets/shell/main_menu/main_menu.nml:510
 "~E~ditor/Viewer..." = "~R~edigering/visning..."
-# navigator/widgets/shell/main_menu/main_menu.nml:512
+# navigator/widgets/shell/main_menu/main_menu.nml:513
 "~K~ey bindings..." = "~T~astebindinger..."
-# navigator/widgets/shell/main_menu/main_menu.nml:514
+# navigator/widgets/shell/main_menu/main_menu.nml:515
 "~F~ile Manager" = "~F~ilbehandler"
-# navigator/widgets/shell/main_menu/main_menu.nml:516
+# navigator/widgets/shell/main_menu/main_menu.nml:517
 "~S~etup..." = "~O~ppsett..."
-# navigator/widgets/shell/main_menu/main_menu.nml:518
+# navigator/widgets/shell/main_menu/main_menu.nml:519
 "~I~nformation panel..." = "I~n~formasjonspanel..."
-# navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/shell/main_menu/main_menu.nml:522
 "New Manager ~d~efaults..." = "~S~tandard for ny Manager..."
-# navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/shell/main_menu/main_menu.nml:525
 "~C~olumn defaults..." = "~K~olonnestandard..."
-# navigator/widgets/shell/main_menu/main_menu.nml:526
-"The columns a new panel shows" = "Kolonnene et nytt panel viser"
 # navigator/widgets/shell/main_menu/main_menu.nml:527
+"The columns a new panel shows" = "Kolonnene et nytt panel viser"
+# navigator/widgets/shell/main_menu/main_menu.nml:528
 "~H~ighlight groups..." = "~F~argegrupper..."
-# navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/shell/main_menu/main_menu.nml:531
 "A~r~chives" = "A~r~kiver"
-# navigator/widgets/shell/main_menu/main_menu.nml:532
+# navigator/widgets/shell/main_menu/main_menu.nml:533
 "Current archiver..." = "Gjeldende arkiverer..."
-# navigator/widgets/shell/main_menu/main_menu.nml:534
+# navigator/widgets/shell/main_menu/main_menu.nml:535
 "~Q~uick run file edit..." = "Rediger ~q~uickrun-fil..."
-# navigator/widgets/shell/main_menu/main_menu.nml:536
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Rediger quickrun.ini: kommandoene Ctrl+Shift+F1 til F10 kjører"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Rediger quickrun.ini: kommandoene Ctrl+Shift+F1 til F10 kjører"
+# navigator/widgets/shell/main_menu/main_menu.nml:538
 "E~x~tension file edit..." = "Rediger e~n~delsesfil..."
-# navigator/widgets/shell/main_menu/main_menu.nml:539
-"Edit extensions.ini: what Enter runs for each kind of file" = "Rediger extensions.ini: hva Enter kjører for hver type fil"
 # navigator/widgets/shell/main_menu/main_menu.nml:540
+"Edit extensions.ini: what Enter runs for each kind of file" = "Rediger extensions.ini: hva Enter kjører for hver type fil"
+# navigator/widgets/shell/main_menu/main_menu.nml:541
 "~H~ighlight file edit..." = "Re~d~iger fargingsfil..."
-# navigator/widgets/shell/main_menu/main_menu.nml:542
-"Edit highlight.ini: which syntax colours which file" = "Rediger highlight.ini: hvilken syntaks som farger hvilken fil"
 # navigator/widgets/shell/main_menu/main_menu.nml:543
+"Edit highlight.ini: which syntax colours which file" = "Rediger highlight.ini: hvilken syntaks som farger hvilken fil"
+# navigator/widgets/shell/main_menu/main_menu.nml:544
 "Macro file e~d~it..." = "Rediger ~m~akrofil..."
-# navigator/widgets/shell/main_menu/main_menu.nml:545
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Rediger macros.ini: redigererens makroer, tilbudt av Ctrl+J 0"
 # navigator/widgets/shell/main_menu/main_menu.nml:546
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Rediger macros.ini: redigererens makroer, tilbudt av Ctrl+J 0"
+# navigator/widgets/shell/main_menu/main_menu.nml:547
 "~G~lobal menu definition..." = "~G~lobal menydefinisjon..."
-# navigator/widgets/shell/main_menu/main_menu.nml:548
-"Edit the F2 user menu used everywhere" = "Rediger F2-brukermenyen som brukes overalt"
 # navigator/widgets/shell/main_menu/main_menu.nml:549
+"Edit the F2 user menu used everywhere" = "Rediger F2-brukermenyen som brukes overalt"
+# navigator/widgets/shell/main_menu/main_menu.nml:550
 "Local ~m~enu definition..." = "L~o~kal menydefinisjon..."
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"Edit this directory's own F2 user menu" = "Rediger denne mappens egen F2-brukermeny"
 # navigator/widgets/shell/main_menu/main_menu.nml:552
+"Edit this directory's own F2 user menu" = "Rediger denne mappens egen F2-brukermeny"
+# navigator/widgets/shell/main_menu/main_menu.nml:553
 "~V~iewers..." = "~V~isninger..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit viewers.ini: the external viewer for each kind of file" = "Rediger viewers.ini: den eksterne visningen for hver type fil"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
+"Edit viewers.ini: the external viewer for each kind of file" = "Rediger viewers.ini: den eksterne visningen for hver type fil"
+# navigator/widgets/shell/main_menu/main_menu.nml:556
 "~E~ditors..." = "R~e~digerere..."
-# navigator/widgets/shell/main_menu/main_menu.nml:557
+# navigator/widgets/shell/main_menu/main_menu.nml:558
 "Edit editors.ini: the external editor for each kind of file" = "Rediger editors.ini: den eksterne redigereren for hver type fil"
-# navigator/widgets/shell/main_menu/main_menu.nml:559
+# navigator/widgets/shell/main_menu/main_menu.nml:560
 "~S~ave desktop" = "Lagre ~s~krivebordet"
-# navigator/widgets/shell/main_menu/main_menu.nml:561
-"Keep the open windows, to have them back later" = "Behold de åpne vinduene, for å få dem tilbake senere"
 # navigator/widgets/shell/main_menu/main_menu.nml:562
+"Keep the open windows, to have them back later" = "Behold de åpne vinduene, for å få dem tilbake senere"
+# navigator/widgets/shell/main_menu/main_menu.nml:563
 "~L~oad desktop" = "Las~t~ inn skrivebordet"
-# navigator/widgets/shell/main_menu/main_menu.nml:564
+# navigator/widgets/shell/main_menu/main_menu.nml:565
 "Replace these windows with the ones last saved" = "Erstatt disse vinduene med de sist lagrede"
-# navigator/widgets/shell/main_menu/main_menu.nml:566
+# navigator/widgets/shell/main_menu/main_menu.nml:567
 "C~o~lors..." = "F~a~rger..."
-# navigator/widgets/shell/main_menu/main_menu.nml:568
+# navigator/widgets/shell/main_menu/main_menu.nml:569
 "S~t~ore palette" = "Lagre ~p~alett"
-# navigator/widgets/shell/main_menu/main_menu.nml:570
-"Save the colours as a theme of your own" = "Lagre fargene som et eget tema"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
+"Save the colours as a theme of your own" = "Lagre fargene som et eget tema"
+# navigator/widgets/shell/main_menu/main_menu.nml:572
 "Lo~a~d palette" = "~L~ast inn palett"
-# navigator/widgets/shell/main_menu/main_menu.nml:573
-"Use colours saved in a file" = "Bruk farger lagret i en fil"
 # navigator/widgets/shell/main_menu/main_menu.nml:574
+"Use colours saved in a file" = "Bruk farger lagret i en fil"
+# navigator/widgets/shell/main_menu/main_menu.nml:575
 "~W~indow" = "V~i~ndu"
-# navigator/widgets/shell/main_menu/main_menu.nml:577
-"Arrange, switch between and close windows" = "Ordne, bytt mellom og lukk vinduer"
 # navigator/widgets/shell/main_menu/main_menu.nml:578
+"Arrange, switch between and close windows" = "Ordne, bytt mellom og lukk vinduer"
+# navigator/widgets/shell/main_menu/main_menu.nml:579
 "~T~ile" = "~S~ide ved side"
-# navigator/widgets/shell/main_menu/main_menu.nml:580
+# navigator/widgets/shell/main_menu/main_menu.nml:581
 "C~a~scade" = "O~v~erlappende"
-# navigator/widgets/shell/main_menu/main_menu.nml:586
-"Open another window on this editor's text" = "Åpne enda et vindu på denne redigererens tekst"
 # navigator/widgets/shell/main_menu/main_menu.nml:587
+"Open another window on this editor's text" = "Åpne enda et vindu på denne redigererens tekst"
+# navigator/widgets/shell/main_menu/main_menu.nml:588
 "Cl~o~se all" = "Lukk ~a~lle"
-# navigator/widgets/shell/main_menu/main_menu.nml:590
+# navigator/widgets/shell/main_menu/main_menu.nml:591
 "~S~ize/Move" = "Størrelse/~f~lytt"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Move and size the window with the keyboard" = "Flytt og endre vinduets størrelse med tastaturet"
 # navigator/widgets/shell/main_menu/main_menu.nml:593
+"Move and size the window with the keyboard" = "Flytt og endre vinduets størrelse med tastaturet"
+# navigator/widgets/shell/main_menu/main_menu.nml:594
 "~Z~oom" = "~Z~oom"
-# navigator/widgets/shell/main_menu/main_menu.nml:595
+# navigator/widgets/shell/main_menu/main_menu.nml:596
 "~N~ext" = "~N~este"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:598
 "~P~revious" = "Fo~r~rige"
-# navigator/widgets/shell/main_menu/main_menu.nml:604
+# navigator/widgets/shell/main_menu/main_menu.nml:605
 "All the windows, to switch to one or close it" = "Alle vinduene, for å bytte til ett eller lukke det"
-# navigator/widgets/shell/main_menu/main_menu.nml:606
+# navigator/widgets/shell/main_menu/main_menu.nml:607
 "~B~ackground operation..." = "~B~akgrunnshandling..."
-# navigator/widgets/shell/main_menu/main_menu.nml:608
+# navigator/widgets/shell/main_menu/main_menu.nml:609
 "Bring back the progress box of a copy or an erase running in the background" = "Hent tilbake fremdriftsboksen for en kopiering eller sletting som kjører i bakgrunnen"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Menyparametre"
@@ -3885,7 +3889,7 @@ flag = "NO"
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "For eksempel mtp://Phone/, dav://host/dir eller google-drive://you@gmail.com/"
 # navigator/widgets/drives/link_manager/link_manager.py:299
 "New" = "Ny"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:755
+# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
 "Save" = "Lagre"
 # navigator/widgets/drives/link_manager/link_manager.py:360
 "Running" = "Kjører"
@@ -3967,17 +3971,17 @@ flag = "NO"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} endret seg der siden den ble hentet. Overskrive den?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} ble endret. Laste den opp igjen til {place}?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:643, navigator/widgets/editor/edit_window/edit_window.py:1187 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1309 ...
 "Warning" = "Advarsel"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:400 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
 "Cannot write {path}: {error}" = "Kan ikke skrive {path}: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "Last opp"
 # navigator/widgets/editor/commands.py:139
 "Dupe" = "Dupl."
-# navigator/widgets/editor/commands.py:190, navigator/widgets/editor/commands.py:653
+# navigator/widgets/editor/commands.py:190, navigator/widgets/editor/commands.py:660
 "Block start" = "Blkstart"
-# navigator/widgets/editor/commands.py:196, navigator/widgets/editor/commands.py:659
+# navigator/widgets/editor/commands.py:196, navigator/widgets/editor/commands.py:666
 "Block end" = "Blkslutt"
 # navigator/widgets/editor/commands.py:202
 "Hide block" = "Skjul blk"
@@ -3985,7 +3989,7 @@ flag = "NO"
 "Copy block" = "Kop.blk"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "Flytt blk"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:91
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
 "Indent" = "Innrykk"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "Utrykk"
@@ -4056,122 +4060,130 @@ flag = "NO"
 # navigator/widgets/editor/commands.py:472
 "Soft wrap" = "Myk linjebryting"
 # navigator/widgets/editor/commands.py:479
+"Split preview" = "Delt forhåndsvisning"
+# navigator/widgets/editor/commands.py:486
 "Optimal fill" = "Optimal utfylling"
-# navigator/widgets/editor/commands.py:485
+# navigator/widgets/editor/commands.py:492
 "Current line highlight" = "Fremhev gjeldende linje"
-# navigator/widgets/editor/commands.py:491
+# navigator/widgets/editor/commands.py:498
 "Current column highlight" = "Fremhev gjeldende kolonne"
-# navigator/widgets/editor/commands.py:497
+# navigator/widgets/editor/commands.py:504
 "Syntax highlight" = "Syntaksfremheving"
-# navigator/widgets/editor/commands.py:505
+# navigator/widgets/editor/commands.py:512
 "Hidden characters" = "Skjulte tegn"
-# navigator/widgets/editor/commands.py:512, navigator/widgets/editor/file_type_menu.py:86
+# navigator/widgets/editor/commands.py:519, navigator/widgets/editor/file_type_menu.py:86
 "File type" = "Filtype"
-# navigator/widgets/editor/commands.py:520, navigator/widgets/editor/format_menu.py:88
+# navigator/widgets/editor/commands.py:527, navigator/widgets/editor/format_menu.py:88
 "Line endings" = "Linjeslutt"
-# navigator/widgets/editor/commands.py:528, navigator/widgets/editor/file_editor/line_format.py:113, navigator/widgets/editor/format_menu.py:95 ...
+# navigator/widgets/editor/commands.py:535, navigator/widgets/editor/file_editor/line_format.py:113, navigator/widgets/editor/format_menu.py:95 ...
 "Encoding" = "Koding"
-# navigator/widgets/editor/commands.py:572
-"AutoBrackets" = "Autoparenteser"
 # navigator/widgets/editor/commands.py:579
-"Auto wrap" = "Automatisk linjebryting"
+"AutoBrackets" = "Autoparenteser"
 # navigator/widgets/editor/commands.py:586
+"Auto wrap" = "Automatisk linjebryting"
+# navigator/widgets/editor/commands.py:593
 "Justify on wrap" = "Juster ved linjebryting"
-# navigator/widgets/editor/commands.py:592
-"Margins" = "Marger"
 # navigator/widgets/editor/commands.py:599
+"Margins" = "Marger"
+# navigator/widgets/editor/commands.py:606
 "Go to line" = "Gå til linje"
-# navigator/widgets/editor/commands.py:605
+# navigator/widgets/editor/commands.py:612
 "Uppercase word" = "Ord med store"
-# navigator/widgets/editor/commands.py:611
+# navigator/widgets/editor/commands.py:618
 "Lowercase word" = "Ord med små"
-# navigator/widgets/editor/commands.py:617
+# navigator/widgets/editor/commands.py:624
 "Capitalize word" = "Ord med stor forbokstav"
-# navigator/widgets/editor/commands.py:623
+# navigator/widgets/editor/commands.py:630
 "Uppercase line" = "Linje med store"
-# navigator/widgets/editor/commands.py:629
+# navigator/widgets/editor/commands.py:636
 "Lowercase line" = "Linje med små"
-# navigator/widgets/editor/commands.py:635
+# navigator/widgets/editor/commands.py:642
 "Capitalize line" = "Linje med store forbokstaver"
-# navigator/widgets/editor/commands.py:641
+# navigator/widgets/editor/commands.py:648
 "Mark word" = "Merk ord"
-# navigator/widgets/editor/commands.py:647
+# navigator/widgets/editor/commands.py:654
 "Mark line" = "Merk linje"
-# navigator/widgets/editor/commands.py:666
+# navigator/widgets/editor/commands.py:673
 "Place marker" = "Plasser merke"
-# navigator/widgets/editor/commands.py:675
+# navigator/widgets/editor/commands.py:682
 "Go to marker" = "Gå til merke"
-# navigator/widgets/editor/commands.py:685
+# navigator/widgets/editor/commands.py:692
 "Macro" = "Macro"
-# navigator/widgets/editor/commands.py:691
+# navigator/widgets/editor/commands.py:698
 "Read block" = "Les blokk"
-# navigator/widgets/editor/commands.py:697
+# navigator/widgets/editor/commands.py:704
 "Write block" = "Skriv blokk"
-# navigator/widgets/editor/commands.py:703
+# navigator/widgets/editor/commands.py:710
 "Insert date" = "Sett inn dato"
-# navigator/widgets/editor/commands.py:709
-"Insert time" = "Sett inn tid"
 # navigator/widgets/editor/commands.py:716
+"Insert time" = "Sett inn tid"
+# navigator/widgets/editor/commands.py:723
 "Vertical blocks" = "Loddrette blokker"
-# navigator/widgets/editor/commands.py:718
+# navigator/widgets/editor/commands.py:725
 "Block" = "Block"
-# navigator/widgets/editor/commands.py:731
+# navigator/widgets/editor/commands.py:738
 "Redo" = "Gjør om"
-# navigator/widgets/editor/commands.py:737
+# navigator/widgets/editor/commands.py:744
 "Open" = "Åpne"
-# navigator/widgets/editor/commands.py:743, navigator/widgets/viewer/commands.py:115
+# navigator/widgets/editor/commands.py:750, navigator/widgets/viewer/commands.py:115
 "Save as" = "Lagre som"
-# navigator/widgets/editor/commands.py:749
+# navigator/widgets/editor/commands.py:756
 "Save all" = "Lagre alle"
-# navigator/widgets/editor/commands.py:764, navigator/lib/config/keybindings.py
+# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Prosjekttre"
-# navigator/widgets/editor/edit_window/edit_window.py:67, navigator/widgets/editor/file_editor/line_format.py:99
+# navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) på linje {line} kan ikke skrives i {encoding}"
-# navigator/widgets/editor/edit_window/edit_window.py:558
+# navigator/widgets/editor/edit_window/edit_window.py:571
 "Not for SmartPad" = "Ikke for SmartPad"
-# navigator/widgets/editor/edit_window/edit_window.py:1185
+# navigator/widgets/editor/edit_window/edit_window.py:573
+"Only for Markdown and HTML files" = "Bare for Markdown- og HTML-filer"
+# navigator/widgets/editor/edit_window/edit_window.py:1307
 "Untitled" = "Uten navn"
-# navigator/widgets/editor/edit_window/edit_window.py:556, navigator/widgets/editor/file_editor/file_editor.py:810
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:810
 "No block is marked" = "Ingen blokk er merket"
-# navigator/widgets/editor/edit_window/edit_window.py:703
+# navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "Kopier blokk til"
-# navigator/widgets/editor/edit_window/edit_window.py:703
+# navigator/widgets/editor/edit_window/edit_window.py:825
 "File ~N~ame" = "Fil~n~avn"
-# navigator/widgets/editor/edit_window/edit_window.py:778
+# navigator/widgets/editor/edit_window/edit_window.py:900
 "Paste from File" = "Lim inn fra fil"
-# navigator/widgets/editor/edit_window/edit_window.py:778
+# navigator/widgets/editor/edit_window/edit_window.py:900
 "~P~aste from" = "~L~im inn fra"
-# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
 "Open a File" = "Åpne en fil"
-# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "Lagre fil som"
-# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "~L~agre fil som"
-# navigator/widgets/editor/edit_window/edit_window.py:184
+# navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:186, navigator/widgets/editor/edit_window/edit_window.py:188
+# navigator/widgets/editor/edit_window/edit_window.py:618
+"Drag to resize the preview" = "Dra for å endre forhåndsvisningens størrelse"
+# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+"Double-click to split them evenly" = "Dobbeltklikk for å dele dem likt"
+# navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "Rediger - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:644, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "Filen {name}\nfinnes allerede.\nOverskrive den?"
-# navigator/widgets/editor/edit_window/edit_window.py:999
+# navigator/widgets/editor/edit_window/edit_window.py:1121
 "Print {n} line?" = ["Skrive ut {n} linje?", "Skrive ut {n} linjer?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1007
+# navigator/widgets/editor/edit_window/edit_window.py:1129
 "Cannot print: {error}" = "Kan ikke skrive ut: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:382
+# navigator/widgets/editor/edit_window/edit_window.py:395
 "Confirm file save" = "Bekreft lagring"
-# navigator/widgets/editor/edit_window/edit_window.py:914, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "Søkestrengen ble ikke funnet"
-# navigator/widgets/editor/edit_window/edit_window.py:920, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Informasjon"
-# navigator/widgets/editor/edit_window/edit_window.py:920
+# navigator/widgets/editor/edit_window/edit_window.py:1042
 "{n} replace made" = ["{n} erstatning gjort", "{n} erstatninger gjort"]
-# navigator/widgets/editor/edit_window/edit_window.py:1064, navigator/widgets/editor/project_window/project_window.py:251, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "Kan ikke åpne {path}: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:671
+# navigator/widgets/editor/edit_window/edit_window.py:793
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "Filen {name}\ner merket som skrivebeskyttet.\nEndre den likevel?"
-# navigator/widgets/editor/edit_window/edit_window.py:1188
+# navigator/widgets/editor/edit_window/edit_window.py:1310
 "File {name} was modified. Save?" = "Filen {name} ble endret. Lagre?"
-# navigator/widgets/editor/edit_window/edit_window.py:383
+# navigator/widgets/editor/edit_window/edit_window.py:396
 "Save file {name}?" = "Lagre filen {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Denne handlingen trenger loddrette blokker"
@@ -4257,65 +4269,69 @@ flag = "NO"
 "~S~ave with encoding" = "~L~agre med koding"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "Skriver fil"
-# navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/option_items.py:133
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:109, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:111
+# navigator/widgets/editor/option_items.py:128
 "Img" = "Bild"
-# navigator/widgets/editor/option_items.py:113, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:115
-"RST" = "RST"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
-"Text" = "Text"
-# navigator/widgets/editor/option_items.py:89
-"Insert or overwrite" = "Sett inn eller overskriv"
-# navigator/widgets/editor/option_items.py:91
-"Indent new lines automatically" = "Rykk inn nye linjer automatisk"
-# navigator/widgets/editor/option_items.py:96, navigator/widgets/editor/option_items.py:133
-"Wrap" = "Bryt"
-# navigator/widgets/editor/option_items.py:96
-"Wrap lines at the right margin" = "Bryt linjer ved høyre marg"
-# navigator/widgets/editor/option_items.py:97
-"Brk" = "Par"
-# navigator/widgets/editor/option_items.py:97
-"Close brackets automatically" = "Lukk parenteser automatisk"
-# navigator/widgets/editor/option_items.py:98, navigator/widgets/editor/option_items.py:134
-"Hi" = "Syn"
-# navigator/widgets/editor/option_items.py:98, navigator/widgets/editor/option_items.py:134
-"Highlight the syntax" = "Fremhev syntaksen"
-# navigator/widgets/editor/option_items.py:99, navigator/widgets/editor/option_items.py:135
-"Show hidden characters" = "Vis skjulte tegn"
-# navigator/widgets/editor/option_items.py:133, navigator/settings.py
-"Wrap long lines" = "Bryt lange linjer"
-# navigator/widgets/editor/option_items.py:88
-"Ovr" = "Ovs"
-# navigator/widgets/editor/option_items.py:88
-"Ins" = "Inn"
-# navigator/widgets/editor/option_items.py:90
-"Line or column blocks" = "Linje- eller kolonneblokker"
-# navigator/widgets/editor/option_items.py:95
-"Tab types tab characters" = "Tab skriver tabulatortegn"
-# navigator/widgets/editor/option_items.py:101, navigator/widgets/editor/option_items.py:138
-"File type for highlighting" = "Filtype for fremheving"
 # navigator/widgets/editor/option_items.py:132
+"RST" = "RST"
+# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+"Text" = "Text"
+# navigator/widgets/editor/option_items.py:101
+"Insert or overwrite" = "Sett inn eller overskriv"
+# navigator/widgets/editor/option_items.py:103
+"Indent new lines automatically" = "Rykk inn nye linjer automatisk"
+# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
+"Wrap" = "Bryt"
+# navigator/widgets/editor/option_items.py:108
+"Wrap lines at the right margin" = "Bryt linjer ved høyre marg"
+# navigator/widgets/editor/option_items.py:109
+"Brk" = "Par"
+# navigator/widgets/editor/option_items.py:109
+"Close brackets automatically" = "Lukk parenteser automatisk"
+# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
+"Hi" = "Syn"
+# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
+"Highlight the syntax" = "Fremhev syntaksen"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
+"Show hidden characters" = "Vis skjulte tegn"
+# navigator/widgets/editor/option_items.py:150, navigator/settings.py
+"Wrap long lines" = "Bryt lange linjer"
+# navigator/widgets/editor/option_items.py:100
+"Ovr" = "Ovs"
+# navigator/widgets/editor/option_items.py:100
+"Ins" = "Inn"
+# navigator/widgets/editor/option_items.py:102
+"Line or column blocks" = "Linje- eller kolonneblokker"
+# navigator/widgets/editor/option_items.py:107
+"Tab types tab characters" = "Tab skriver tabulatortegn"
+# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+"File type for highlighting" = "Filtype for fremheving"
+# navigator/widgets/editor/option_items.py:149
 "View as text, hex or dump" = "Vis som tekst, hex eller dump"
-# navigator/widgets/editor/option_items.py:136
+# navigator/widgets/editor/option_items.py:153
 "Character encoding" = "Tegnkoding"
-# navigator/widgets/editor/option_items.py:142
+# navigator/widgets/editor/option_items.py:159
 "Show the markup rendered" = "Vis markup gjengitt"
-# navigator/widgets/editor/option_items.py:94, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:126
+# navigator/widgets/editor/option_items.py:115
+"Split" = "Delt"
+# navigator/widgets/editor/option_items.py:143
 "Hex" = "Hex"
-# navigator/widgets/editor/option_items.py:126
+# navigator/widgets/editor/option_items.py:143
 "Dump" = "Dump"
-# navigator/widgets/editor/project_window/project_window.py:110
+# navigator/widgets/editor/preview_view/preview_view.py:138
+"Too large to render" = "For stor til å gjengis"
+# navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "Prosjekt - {name}"
-# navigator/widgets/editor/project_window/project_window.py:471
+# navigator/widgets/editor/project_window/project_window.py:482
 "Drag to resize the tree" = "Dra for å endre treets størrelse"
-# navigator/widgets/editor/project_window/project_window.py:471
+# navigator/widgets/editor/project_window/project_window.py:482
 "Double-click to reset its width" = "Dobbeltklikk for å tilbakestille bredden"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "Rediger ACL-oppføring"
@@ -5043,8 +5059,6 @@ flag = "NO"
 "a name cannot hold a /" = "et navn kan ikke inneholde /"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "Dra for å endre panelenes størrelse"
-# navigator/widgets/manager/manager/sides.py:280
-"Double-click to split them evenly" = "Dobbeltklikk for å dele dem likt"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "Filbehandler {left},{right}"
 # navigator/widgets/manager/manager/undo_trash.py:300

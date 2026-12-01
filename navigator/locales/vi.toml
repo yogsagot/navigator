@@ -49,7 +49,7 @@ flag = "VN"
 "~A~dd..." = "~T~hêm..."
 # navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:44, navigator/widgets/drives/links_dialog/links_dialog.nml:61
 "~E~dit..." = "~S~ửa..."
-# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:264 ...
+# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:288 ...
 "~D~elete" = "~X~óa"
 # navigator/widgets/drives/host_key_query/host_key_query.nml:11
 "Unknown SSH host" = "Máy chủ SSH lạ"
@@ -87,293 +87,297 @@ flag = "VN"
 "~S~ave in keyring" = "~L~ưu vào keyring"
 # navigator/widgets/drives/password_dialog/password_dialog.nml:34
 "Remember the password in the desktop's keyring, so it is not asked again" = "Ghi nhớ mật khẩu trong keyring của máy, để không hỏi lại"
-# navigator/widgets/editor/edit_window/edit_window.nml:239
+# navigator/widgets/editor/edit_window/edit_window.nml:263
 "~E~ditor" = "~S~oạn thảo"
-# navigator/widgets/editor/edit_window/edit_window.nml:241
+# navigator/widgets/editor/edit_window/edit_window.nml:265
 "Editing, the file, search, paragraphs and blocks" = "Sửa, tệp, tìm kiếm, đoạn văn và khối"
-# navigator/widgets/editor/edit_window/edit_window.nml:246, navigator/widgets/editor/file_editor/mouse.py:63
+# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:63
 "~U~ndo" = "~H~oàn tác"
-# navigator/widgets/editor/edit_window/edit_window.nml:247, navigator/widgets/editor/file_editor/mouse.py:64
+# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:64
 "R~e~do" = "~L~àm lại"
-# navigator/widgets/editor/edit_window/edit_window.nml:252
+# navigator/widgets/editor/edit_window/edit_window.nml:276
 "C~o~py to..." = "Ché~p~ tới..."
-# navigator/widgets/editor/edit_window/edit_window.nml:253
+# navigator/widgets/editor/edit_window/edit_window.nml:277
 "Write the block to a file" = "Ghi khối ra tệp"
-# navigator/widgets/editor/edit_window/edit_window.nml:254
+# navigator/widgets/editor/edit_window/edit_window.nml:278
 "P~a~ste from..." = "Dá~n~ từ..."
-# navigator/widgets/editor/edit_window/edit_window.nml:255
-"Insert a file's text at the cursor" = "Chèn văn bản của một tệp tại con trỏ"
-# navigator/widgets/editor/edit_window/edit_window.nml:258
-"Delete the selection without copying it to the clipboard" = "Xóa vùng chọn mà không chép vào bộ nhớ tạm"
-# navigator/widgets/editor/edit_window/edit_window.nml:266
-"Delete a line, a word or the rest of the line" = "Xóa một dòng, một từ hoặc phần còn lại của dòng"
-# navigator/widgets/editor/edit_window/edit_window.nml:267, navigator/widgets/editor/file_editor/mouse.py:70
-"~D~elete line" = "Xóa ~d~òng"
-# navigator/widgets/editor/edit_window/edit_window.nml:268, navigator/widgets/editor/file_editor/mouse.py:71
-"Delete ~w~ord left" = "Xóa từ bên t~r~ái"
-# navigator/widgets/editor/edit_window/edit_window.nml:269
-"Delete word ri~g~ht" = "Xóa từ bên ~p~hải"
-# navigator/widgets/editor/edit_window/edit_window.nml:270
-"Delete from the cursor to the start of the next word" = "Xóa từ con trỏ đến đầu từ tiếp theo"
-# navigator/widgets/editor/edit_window/edit_window.nml:271
-"Delete to e~n~d of line" = "Xóa đến cuối dòn~g~"
-# navigator/widgets/editor/edit_window/edit_window.nml:272
-"Delete from the cursor to the end of the line" = "Xóa từ con trỏ đến cuối dòng"
-# navigator/widgets/editor/edit_window/edit_window.nml:273
-"Insert l~i~ne" = "Chèn dòn~g~"
-# navigator/widgets/editor/edit_window/edit_window.nml:275, navigator/widgets/shell/main_menu/main_menu.nml:92
-"~F~ile" = "~T~ệp"
-# navigator/widgets/editor/edit_window/edit_window.nml:277, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135 ...
-"~O~pen..." = "~M~ở..."
-# navigator/widgets/editor/edit_window/edit_window.nml:278, navigator/widgets/drives/host_key_query/host_key_query.py:26
-"~S~ave" = "~L~ưu"
 # navigator/widgets/editor/edit_window/edit_window.nml:279
-"Save ~a~s..." = "Lưu ~n~hư..."
-# navigator/widgets/editor/edit_window/edit_window.nml:280
-"Save a~l~l..." = "Lư~u~ tất cả..."
-# navigator/widgets/editor/edit_window/edit_window.nml:282, navigator/widgets/shell/main_menu/main_menu.nml:584
-"New ~v~iew" = "K~h~ung nhìn mới"
-# navigator/widgets/editor/edit_window/edit_window.nml:283
-"Open another window on this text" = "Mở thêm một cửa sổ cho văn bản này"
-# navigator/widgets/editor/edit_window/edit_window.nml:287
-"Line en~d~ings" = "Ký tự xuống ~d~òng"
-# navigator/widgets/editor/edit_window/edit_window.nml:289
-"En~c~oding" = "~B~ảng mã"
-# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/shell/main_menu/main_menu.nml:251
-"~P~rint" = "~I~n"
+"Insert a file's text at the cursor" = "Chèn văn bản của một tệp tại con trỏ"
+# navigator/widgets/editor/edit_window/edit_window.nml:282
+"Delete the selection without copying it to the clipboard" = "Xóa vùng chọn mà không chép vào bộ nhớ tạm"
+# navigator/widgets/editor/edit_window/edit_window.nml:290
+"Delete a line, a word or the rest of the line" = "Xóa một dòng, một từ hoặc phần còn lại của dòng"
+# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:70
+"~D~elete line" = "Xóa ~d~òng"
+# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:71
+"Delete ~w~ord left" = "Xóa từ bên t~r~ái"
 # navigator/widgets/editor/edit_window/edit_window.nml:293
-"Print ~b~lock" = "In ~k~hối"
+"Delete word ri~g~ht" = "Xóa từ bên ~p~hải"
+# navigator/widgets/editor/edit_window/edit_window.nml:294
+"Delete from the cursor to the start of the next word" = "Xóa từ con trỏ đến đầu từ tiếp theo"
+# navigator/widgets/editor/edit_window/edit_window.nml:295
+"Delete to e~n~d of line" = "Xóa đến cuối dòn~g~"
 # navigator/widgets/editor/edit_window/edit_window.nml:296
-"~M~ain menu" = "Menu ~c~hính"
-# navigator/widgets/editor/edit_window/edit_window.nml:297, navigator/widgets/shell/main_menu/main_menu.nml:314
-"E~x~it" = "Th~o~át"
-# navigator/widgets/editor/edit_window/edit_window.nml:298, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
-"~S~earch" = "Tì~m~"
-# navigator/widgets/editor/edit_window/edit_window.nml:301
-"Find ~b~ar" = "T~h~anh tìm"
-# navigator/widgets/editor/edit_window/edit_window.nml:302
-"Search as you type, in a bar over the text" = "Tìm trong lúc gõ, trên một thanh phía trên văn bản"
+"Delete from the cursor to the end of the line" = "Xóa từ con trỏ đến cuối dòng"
+# navigator/widgets/editor/edit_window/edit_window.nml:297
+"Insert l~i~ne" = "Chèn dòn~g~"
+# navigator/widgets/editor/edit_window/edit_window.nml:299, navigator/widgets/shell/main_menu/main_menu.nml:92
+"~F~ile" = "~T~ệp"
+# navigator/widgets/editor/edit_window/edit_window.nml:301, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135 ...
+"~O~pen..." = "~M~ở..."
+# navigator/widgets/editor/edit_window/edit_window.nml:302, navigator/widgets/drives/host_key_query/host_key_query.py:26
+"~S~ave" = "~L~ưu"
 # navigator/widgets/editor/edit_window/edit_window.nml:303
-"Replace b~a~r" = "Thanh th~a~y"
-# navigator/widgets/editor/edit_window/edit_window.nml:305, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
-"~F~ind..." = "~T~ìm..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/editor/file_editor/mouse.py:75
-"~R~eplace..." = "Tha~y~ thế..."
+"Save ~a~s..." = "Lưu ~n~hư..."
+# navigator/widgets/editor/edit_window/edit_window.nml:304
+"Save a~l~l..." = "Lư~u~ tất cả..."
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:585
+"New ~v~iew" = "K~h~ung nhìn mới"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
-"~S~earch again" = "Tìm ~l~ại"
-# navigator/widgets/editor/edit_window/edit_window.nml:308
-"Re~v~ersed search" = "Tìm ~n~gược"
-# navigator/widgets/editor/edit_window/edit_window.nml:309
-"~G~o to line number..." = "Đến số ~d~òng..."
+"Open another window on this text" = "Mở thêm một cửa sổ cho văn bản này"
 # navigator/widgets/editor/edit_window/edit_window.nml:311
-"~M~atching bracket" = "N~g~oặc tương ứng"
-# navigator/widgets/editor/edit_window/edit_window.nml:312
-"Jump to the bracket that pairs with the one at the cursor" = "Nhảy đến dấu ngoặc ghép đôi với dấu tại con trỏ"
+"Line en~d~ings" = "Ký tự xuống ~d~òng"
+# navigator/widgets/editor/edit_window/edit_window.nml:313
+"En~c~oding" = "~B~ảng mã"
+# navigator/widgets/editor/edit_window/edit_window.nml:316, navigator/widgets/shell/main_menu/main_menu.nml:251
+"~P~rint" = "~I~n"
 # navigator/widgets/editor/edit_window/edit_window.nml:317
-"Pla~c~e marker" = "Đặt ~m~ốc"
-# navigator/widgets/editor/edit_window/edit_window.nml:319
-"Keep the cursor's place as one of nine markers" = "Lưu vị trí con trỏ làm một trong chín mốc"
-# navigator/widgets/editor/edit_window/edit_window.nml:320, navigator/widgets/editor/edit_window/edit_window.nml:341
-"Marker ~1~" = "Mốc ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:321
-"Keep the cursor's place as marker 1" = "Lưu vị trí con trỏ làm mốc 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:322, navigator/widgets/editor/edit_window/edit_window.nml:343
-"Marker ~2~" = "Mốc ~2~"
-# navigator/widgets/editor/edit_window/edit_window.nml:323
-"Keep the cursor's place as marker 2" = "Lưu vị trí con trỏ làm mốc 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:324, navigator/widgets/editor/edit_window/edit_window.nml:345
-"Marker ~3~" = "Mốc ~3~"
+"Print ~b~lock" = "In ~k~hối"
+# navigator/widgets/editor/edit_window/edit_window.nml:320
+"~M~ain menu" = "Menu ~c~hính"
+# navigator/widgets/editor/edit_window/edit_window.nml:321, navigator/widgets/shell/main_menu/main_menu.nml:315
+"E~x~it" = "Th~o~át"
+# navigator/widgets/editor/edit_window/edit_window.nml:322, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
+"~S~earch" = "Tì~m~"
 # navigator/widgets/editor/edit_window/edit_window.nml:325
-"Keep the cursor's place as marker 3" = "Lưu vị trí con trỏ làm mốc 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:326, navigator/widgets/editor/edit_window/edit_window.nml:347
-"Marker ~4~" = "Mốc ~4~"
+"Find ~b~ar" = "T~h~anh tìm"
+# navigator/widgets/editor/edit_window/edit_window.nml:326
+"Search as you type, in a bar over the text" = "Tìm trong lúc gõ, trên một thanh phía trên văn bản"
 # navigator/widgets/editor/edit_window/edit_window.nml:327
-"Keep the cursor's place as marker 4" = "Lưu vị trí con trỏ làm mốc 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:328, navigator/widgets/editor/edit_window/edit_window.nml:349
-"Marker ~5~" = "Mốc ~5~"
-# navigator/widgets/editor/edit_window/edit_window.nml:329
-"Keep the cursor's place as marker 5" = "Lưu vị trí con trỏ làm mốc 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/edit_window/edit_window.nml:351
-"Marker ~6~" = "Mốc ~6~"
+"Replace b~a~r" = "Thanh th~a~y"
+# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
+"~F~ind..." = "~T~ìm..."
+# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:75
+"~R~eplace..." = "Tha~y~ thế..."
 # navigator/widgets/editor/edit_window/edit_window.nml:331
-"Keep the cursor's place as marker 6" = "Lưu vị trí con trỏ làm mốc 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:332, navigator/widgets/editor/edit_window/edit_window.nml:353
-"Marker ~7~" = "Mốc ~7~"
+"~S~earch again" = "Tìm ~l~ại"
+# navigator/widgets/editor/edit_window/edit_window.nml:332
+"Re~v~ersed search" = "Tìm ~n~gược"
 # navigator/widgets/editor/edit_window/edit_window.nml:333
-"Keep the cursor's place as marker 7" = "Lưu vị trí con trỏ làm mốc 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:334, navigator/widgets/editor/edit_window/edit_window.nml:355
-"Marker ~8~" = "Mốc ~8~"
+"~G~o to line number..." = "Đến số ~d~òng..."
 # navigator/widgets/editor/edit_window/edit_window.nml:335
-"Keep the cursor's place as marker 8" = "Lưu vị trí con trỏ làm mốc 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:336, navigator/widgets/editor/edit_window/edit_window.nml:357
-"Marker ~9~" = "Mốc ~9~"
-# navigator/widgets/editor/edit_window/edit_window.nml:337
-"Keep the cursor's place as marker 9" = "Lưu vị trí con trỏ làm mốc 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:338
-"G~o~ to marker" = "Đến mố~c~"
-# navigator/widgets/editor/edit_window/edit_window.nml:340
-"Take the cursor back to a place kept as a marker" = "Đưa con trỏ về một vị trí đã lưu làm mốc"
-# navigator/widgets/editor/edit_window/edit_window.nml:342
-"Take the cursor back to marker 1" = "Đưa con trỏ về mốc 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:344
-"Take the cursor back to marker 2" = "Đưa con trỏ về mốc 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:346
-"Take the cursor back to marker 3" = "Đưa con trỏ về mốc 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:348
-"Take the cursor back to marker 4" = "Đưa con trỏ về mốc 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:350
-"Take the cursor back to marker 5" = "Đưa con trỏ về mốc 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:352
-"Take the cursor back to marker 6" = "Đưa con trỏ về mốc 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:354
-"Take the cursor back to marker 7" = "Đưa con trỏ về mốc 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:356
-"Take the cursor back to marker 8" = "Đưa con trỏ về mốc 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:358
-"Take the cursor back to marker 9" = "Đưa con trỏ về mốc 9"
+"~M~atching bracket" = "N~g~oặc tương ứng"
+# navigator/widgets/editor/edit_window/edit_window.nml:336
+"Jump to the bracket that pairs with the one at the cursor" = "Nhảy đến dấu ngoặc ghép đôi với dấu tại con trỏ"
+# navigator/widgets/editor/edit_window/edit_window.nml:341
+"Pla~c~e marker" = "Đặt ~m~ốc"
+# navigator/widgets/editor/edit_window/edit_window.nml:343
+"Keep the cursor's place as one of nine markers" = "Lưu vị trí con trỏ làm một trong chín mốc"
+# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
+"Marker ~1~" = "Mốc ~1~"
+# navigator/widgets/editor/edit_window/edit_window.nml:345
+"Keep the cursor's place as marker 1" = "Lưu vị trí con trỏ làm mốc 1"
+# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
+"Marker ~2~" = "Mốc ~2~"
+# navigator/widgets/editor/edit_window/edit_window.nml:347
+"Keep the cursor's place as marker 2" = "Lưu vị trí con trỏ làm mốc 2"
+# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
+"Marker ~3~" = "Mốc ~3~"
+# navigator/widgets/editor/edit_window/edit_window.nml:349
+"Keep the cursor's place as marker 3" = "Lưu vị trí con trỏ làm mốc 3"
+# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
+"Marker ~4~" = "Mốc ~4~"
+# navigator/widgets/editor/edit_window/edit_window.nml:351
+"Keep the cursor's place as marker 4" = "Lưu vị trí con trỏ làm mốc 4"
+# navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
+"Marker ~5~" = "Mốc ~5~"
+# navigator/widgets/editor/edit_window/edit_window.nml:353
+"Keep the cursor's place as marker 5" = "Lưu vị trí con trỏ làm mốc 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
+"Marker ~6~" = "Mốc ~6~"
+# navigator/widgets/editor/edit_window/edit_window.nml:355
+"Keep the cursor's place as marker 6" = "Lưu vị trí con trỏ làm mốc 6"
+# navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
+"Marker ~7~" = "Mốc ~7~"
+# navigator/widgets/editor/edit_window/edit_window.nml:357
+"Keep the cursor's place as marker 7" = "Lưu vị trí con trỏ làm mốc 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
+"Marker ~8~" = "Mốc ~8~"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
-"Pa~r~agraph" = "Đoạn ~v~ăn"
-# navigator/widgets/editor/edit_window/edit_window.nml:361, navigator/widgets/editor/edit_window/edit_window.nml:373
-"~J~ustify" = "~C~ăn đều"
+"Keep the cursor's place as marker 8" = "Lưu vị trí con trỏ làm mốc 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
+"Marker ~9~" = "Mốc ~9~"
+# navigator/widgets/editor/edit_window/edit_window.nml:361
+"Keep the cursor's place as marker 9" = "Lưu vị trí con trỏ làm mốc 9"
 # navigator/widgets/editor/edit_window/edit_window.nml:362
-"Justify the block's paragraph to both margins" = "Căn đều đoạn văn của khối theo hai lề"
-# navigator/widgets/editor/edit_window/edit_window.nml:363, navigator/widgets/editor/edit_window/edit_window.nml:375
-"~R~ight" = "~P~hải"
-# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:377
-"~L~eft" = "T~r~ái"
-# navigator/widgets/editor/edit_window/edit_window.nml:365, navigator/widgets/editor/edit_window/edit_window.nml:379
-"~C~enter" = "~G~iữa"
+"G~o~ to marker" = "Đến mố~c~"
+# navigator/widgets/editor/edit_window/edit_window.nml:364
+"Take the cursor back to a place kept as a marker" = "Đưa con trỏ về một vị trí đã lưu làm mốc"
+# navigator/widgets/editor/edit_window/edit_window.nml:366
+"Take the cursor back to marker 1" = "Đưa con trỏ về mốc 1"
+# navigator/widgets/editor/edit_window/edit_window.nml:368
+"Take the cursor back to marker 2" = "Đưa con trỏ về mốc 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:370
-"Current li~n~e" = "Dò~n~g hiện tại"
+"Take the cursor back to marker 3" = "Đưa con trỏ về mốc 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:372
-"Format the cursor's line alone" = "Định dạng riêng dòng tại con trỏ"
+"Take the cursor back to marker 4" = "Đưa con trỏ về mốc 4"
 # navigator/widgets/editor/edit_window/edit_window.nml:374
-"Justify the cursor's line to both margins" = "Căn đều dòng tại con trỏ theo hai lề"
+"Take the cursor back to marker 5" = "Đưa con trỏ về mốc 5"
 # navigator/widgets/editor/edit_window/edit_window.nml:376
-"Put the cursor's line against the right margin" = "Đặt dòng tại con trỏ sát lề phải"
+"Take the cursor back to marker 6" = "Đưa con trỏ về mốc 6"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Put the cursor's line at the left margin" = "Đặt dòng tại con trỏ ở lề trái"
+"Take the cursor back to marker 7" = "Đưa con trỏ về mốc 7"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"Center the cursor's line between the margins" = "Căn giữa dòng tại con trỏ giữa hai lề"
+"Take the cursor back to marker 8" = "Đưa con trỏ về mốc 8"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"~M~argins..." = "~L~ề..."
-# navigator/widgets/editor/edit_window/edit_window.nml:383, navigator/widgets/editor/edit_window/edit_window.nml:432, navigator/widgets/editor/edit_window/edit_window.nml:437 ...
-"~B~lock" = "Khố~i~"
-# navigator/widgets/editor/edit_window/edit_window.nml:388
-"Mar~k~ start" = "Đánh dấu đầ~u~"
-# navigator/widgets/editor/edit_window/edit_window.nml:389
-"Begin the block at the cursor" = "Bắt đầu khối tại con trỏ"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Mark ~e~nd" = "Đánh dấu ~c~uối"
-# navigator/widgets/editor/edit_window/edit_window.nml:391
-"End the block at the cursor" = "Kết thúc khối tại con trỏ"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Mark ~w~ord" = "Đánh ~d~ấu từ"
-# navigator/widgets/editor/edit_window/edit_window.nml:393
-"Mark the word at the cursor as the block" = "Đánh dấu từ tại con trỏ làm khối"
+"Take the cursor back to marker 9" = "Đưa con trỏ về mốc 9"
+# navigator/widgets/editor/edit_window/edit_window.nml:383
+"Pa~r~agraph" = "Đoạn ~v~ăn"
+# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:397
+"~J~ustify" = "~C~ăn đều"
+# navigator/widgets/editor/edit_window/edit_window.nml:386
+"Justify the block's paragraph to both margins" = "Căn đều đoạn văn của khối theo hai lề"
+# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:399
+"~R~ight" = "~P~hải"
+# navigator/widgets/editor/edit_window/edit_window.nml:388, navigator/widgets/editor/edit_window/edit_window.nml:401
+"~L~eft" = "T~r~ái"
+# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:403
+"~C~enter" = "~G~iữa"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"Mark li~n~e" = "Đánh dấu dò~n~g"
-# navigator/widgets/editor/edit_window/edit_window.nml:395
-"Mark the cursor's line as the block" = "Đánh dấu dòng tại con trỏ làm khối"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"~G~o to block start" = "Đến đầu ~k~hối"
+"Current li~n~e" = "Dò~n~g hiện tại"
+# navigator/widgets/editor/edit_window/edit_window.nml:396
+"Format the cursor's line alone" = "Định dạng riêng dòng tại con trỏ"
 # navigator/widgets/editor/edit_window/edit_window.nml:398
-"Take the cursor to where the block begins" = "Đưa con trỏ đến nơi khối bắt đầu"
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Go to block en~d~" = "Đến cuối khố~i~"
+"Justify the cursor's line to both margins" = "Căn đều dòng tại con trỏ theo hai lề"
 # navigator/widgets/editor/edit_window/edit_window.nml:400
-"Take the cursor to where the block ends" = "Đưa con trỏ đến nơi khối kết thúc"
+"Put the cursor's line against the right margin" = "Đặt dòng tại con trỏ sát lề phải"
 # navigator/widgets/editor/edit_window/edit_window.nml:402
-"~M~ove" = "Di chu~y~ển"
+"Put the cursor's line at the left margin" = "Đặt dòng tại con trỏ ở lề trái"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"~I~ndent" = "Thụt ~v~ào"
-# navigator/widgets/editor/edit_window/edit_window.nml:405
-"~U~nindent" = "Thụt ~r~a"
-# navigator/widgets/editor/edit_window/edit_window.nml:407
-"~H~ide/show block" = "Ẩn/~h~iện khối"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"Hide the marked block, or show it again" = "Ẩn khối đã đánh dấu, hoặc hiện lại"
-# navigator/widgets/editor/edit_window/edit_window.nml:410
-"U~p~percase" = "Chữ h~o~a"
-# navigator/widgets/editor/edit_window/edit_window.nml:411, navigator/widgets/editor/edit_window/edit_window.nml:433
-"~L~owercase" = "Chữ ~t~hường"
+"Center the cursor's line between the margins" = "Căn giữa dòng tại con trỏ giữa hai lề"
+# navigator/widgets/editor/edit_window/edit_window.nml:406
+"~M~argins..." = "~L~ề..."
+# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/editor/edit_window/edit_window.nml:461 ...
+"~B~lock" = "Khố~i~"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Capi~t~alize" = "Viết ho~a~ chữ đầu"
+"Mar~k~ start" = "Đánh dấu đầ~u~"
+# navigator/widgets/editor/edit_window/edit_window.nml:413
+"Begin the block at the cursor" = "Bắt đầu khối tại con trỏ"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"~S~ort" = "Sắp ~x~ếp"
+"Mark ~e~nd" = "Đánh dấu ~c~uối"
 # navigator/widgets/editor/edit_window/edit_window.nml:415
-"Sort the lines by the column block" = "Sắp xếp các dòng theo khối cột"
+"End the block at the cursor" = "Kết thúc khối tại con trỏ"
+# navigator/widgets/editor/edit_window/edit_window.nml:416
+"Mark ~w~ord" = "Đánh ~d~ấu từ"
 # navigator/widgets/editor/edit_window/edit_window.nml:417
-"C~a~lculate sum" = "Tính tổn~g~"
+"Mark the word at the cursor as the block" = "Đánh dấu từ tại con trỏ làm khối"
 # navigator/widgets/editor/edit_window/edit_window.nml:418
-"Add up the column block's numbers; the sum goes to the clipboard" = "Cộng các số trong khối cột; tổng được đưa vào bộ nhớ tạm"
+"Mark li~n~e" = "Đánh dấu dò~n~g"
 # navigator/widgets/editor/edit_window/edit_window.nml:419
-"~M~isc" = "~K~hác"
+"Mark the cursor's line as the block" = "Đánh dấu dòng tại con trỏ làm khối"
 # navigator/widgets/editor/edit_window/edit_window.nml:421
-"Insert ~d~ate" = "Chèn ~n~gày"
+"~G~o to block start" = "Đến đầu ~k~hối"
 # navigator/widgets/editor/edit_window/edit_window.nml:422
-"Insert ~t~ime" = "Chèn ~g~iờ"
+"Take the cursor to where the block begins" = "Đưa con trỏ đến nơi khối bắt đầu"
 # navigator/widgets/editor/edit_window/edit_window.nml:423
-"Du~p~licate line" = "Nhân đôi ~d~òng"
-# navigator/widgets/editor/edit_window/edit_window.nml:424, navigator/widgets/shell/main_menu/main_menu.nml:376
-"Character ta~b~le" = "~B~ảng ký tự"
-# navigator/widgets/editor/edit_window/edit_window.nml:425
-"Line Dra~w~ing" = "~V~ẽ đường kẻ"
+"Go to block en~d~" = "Đến cuối khố~i~"
+# navigator/widgets/editor/edit_window/edit_window.nml:424
+"Take the cursor to where the block ends" = "Đưa con trỏ đến nơi khối kết thúc"
 # navigator/widgets/editor/edit_window/edit_window.nml:426
-"Draw lines with the arrow keys: off, single, double" = "Vẽ đường kẻ bằng phím mũi tên: tắt, đơn, đôi"
+"~M~ove" = "Di chu~y~ển"
 # navigator/widgets/editor/edit_window/edit_window.nml:428
-"~U~ppercase" = "Chữ ~h~oa"
-# navigator/widgets/editor/edit_window/edit_window.nml:430, navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:440
-"~W~ord" = "~T~ừ"
-# navigator/widgets/editor/edit_window/edit_window.nml:431, navigator/widgets/editor/edit_window/edit_window.nml:436, navigator/widgets/editor/edit_window/edit_window.nml:441
-"~L~ine" = "~D~òng"
-# navigator/widgets/editor/edit_window/edit_window.nml:438, navigator/widgets/editor/file_editor/mouse.py:83
-"~C~apitalize" = "Viết hoa ~c~hữ đầu"
+"~I~ndent" = "Thụt ~v~ào"
+# navigator/widgets/editor/edit_window/edit_window.nml:429
+"~U~nindent" = "Thụt ~r~a"
+# navigator/widgets/editor/edit_window/edit_window.nml:431
+"~H~ide/show block" = "Ẩn/~h~iện khối"
+# navigator/widgets/editor/edit_window/edit_window.nml:432
+"Hide the marked block, or show it again" = "Ẩn khối đã đánh dấu, hoặc hiện lại"
+# navigator/widgets/editor/edit_window/edit_window.nml:434
+"U~p~percase" = "Chữ h~o~a"
+# navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:457
+"~L~owercase" = "Chữ ~t~hường"
+# navigator/widgets/editor/edit_window/edit_window.nml:436
+"Capi~t~alize" = "Viết ho~a~ chữ đầu"
+# navigator/widgets/editor/edit_window/edit_window.nml:438
+"~S~ort" = "Sắp ~x~ếp"
+# navigator/widgets/editor/edit_window/edit_window.nml:439
+"Sort the lines by the column block" = "Sắp xếp các dòng theo khối cột"
+# navigator/widgets/editor/edit_window/edit_window.nml:441
+"C~a~lculate sum" = "Tính tổn~g~"
+# navigator/widgets/editor/edit_window/edit_window.nml:442
+"Add up the column block's numbers; the sum goes to the clipboard" = "Cộng các số trong khối cột; tổng được đưa vào bộ nhớ tạm"
 # navigator/widgets/editor/edit_window/edit_window.nml:443
-"Optio~n~s" = "Tù~y~ chọn"
+"~M~isc" = "~K~hác"
 # navigator/widgets/editor/edit_window/edit_window.nml:445
-"~B~ackspace indents" = "~B~ackspace thụt vào"
+"Insert ~d~ate" = "Chèn ~n~gày"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"Backspace at a line's start goes back to an indent above" = "Backspace ở đầu dòng lùi về mức thụt của dòng trên"
+"Insert ~t~ime" = "Chèn ~g~iờ"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"AutoB~r~ackets" = "Tự đóng ng~o~ặc"
-# navigator/widgets/editor/edit_window/edit_window.nml:448
-"Auto~i~ndent" = "Tự động ~t~hụt lề"
+"Du~p~licate line" = "Nhân đôi ~d~òng"
+# navigator/widgets/editor/edit_window/edit_window.nml:448, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "~B~ảng ký tự"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"~A~uto wrap" = "Tự động ~x~uống dòng"
-# navigator/widgets/editor/edit_window/edit_window.nml:450, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "Căn đều khi xuống dòn~g~"
-# navigator/widgets/editor/edit_window/edit_window.nml:451
-"Widen a wrapped line to the margin" = "Kéo dãn dòng đã ngắt tới lề"
-# navigator/widgets/editor/edit_window/edit_window.nml:452, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "Khối ~d~ọc"
-# navigator/widgets/editor/edit_window/edit_window.nml:453
-"Mark column blocks instead of line ones" = "Đánh dấu khối cột thay vì khối dòng"
-# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "Điề~n~ tối ưu"
-# navigator/widgets/editor/edit_window/edit_window.nml:455
-"Write blanks as tabs where they reach a tab stop" = "Ghi khoảng trắng thành tab khi chạm điểm dừng tab"
-# navigator/widgets/editor/edit_window/edit_window.nml:457
-"~T~ab characters" = "~K~ý tự tab"
-# navigator/widgets/editor/edit_window/edit_window.nml:458
-"Tab types tab characters, not spaces" = "Tab gõ ký tự tab, không phải khoảng trắng"
-# navigator/widgets/editor/edit_window/edit_window.nml:460
-"Soft ~w~rap" = "Ngắt dòng ~m~ềm"
-# navigator/widgets/editor/edit_window/edit_window.nml:461
-"Show long lines wrapped at the edge, the text unchanged" = "Hiện dòng dài ngắt ở mép, văn bản không đổi"
-# navigator/widgets/editor/edit_window/edit_window.nml:463
-"Line ~n~umbers" = "~S~ố dòng"
-# navigator/widgets/editor/edit_window/edit_window.nml:464
-"Number the lines in a gutter beside the text" = "Đánh số các dòng ở lề bên cạnh văn bản"
-# navigator/widgets/editor/edit_window/edit_window.nml:465
-"Current ~l~ine highlight" = "Tô sáng dòng ~h~iện tại"
-# navigator/widgets/editor/edit_window/edit_window.nml:466
-"Current ~c~olumn highlight" = "Tô sáng ~c~ột hiện tại"
+"Line Dra~w~ing" = "~V~ẽ đường kẻ"
+# navigator/widgets/editor/edit_window/edit_window.nml:450
+"Draw lines with the arrow keys: off, single, double" = "Vẽ đường kẻ bằng phím mũi tên: tắt, đơn, đôi"
+# navigator/widgets/editor/edit_window/edit_window.nml:452
+"~U~ppercase" = "Chữ ~h~oa"
+# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/editor/edit_window/edit_window.nml:459, navigator/widgets/editor/edit_window/edit_window.nml:464
+"~W~ord" = "~T~ừ"
+# navigator/widgets/editor/edit_window/edit_window.nml:455, navigator/widgets/editor/edit_window/edit_window.nml:460, navigator/widgets/editor/edit_window/edit_window.nml:465
+"~L~ine" = "~D~òng"
+# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/file_editor/mouse.py:83
+"~C~apitalize" = "Viết hoa ~c~hữ đầu"
 # navigator/widgets/editor/edit_window/edit_window.nml:467
-"Syntax ~h~ighlight" = "Tô sáng cú ~p~háp"
+"Optio~n~s" = "Tù~y~ chọn"
 # navigator/widgets/editor/edit_window/edit_window.nml:469
+"~B~ackspace indents" = "~B~ackspace thụt vào"
+# navigator/widgets/editor/edit_window/edit_window.nml:470
+"Backspace at a line's start goes back to an indent above" = "Backspace ở đầu dòng lùi về mức thụt của dòng trên"
+# navigator/widgets/editor/edit_window/edit_window.nml:471
+"AutoB~r~ackets" = "Tự đóng ng~o~ặc"
+# navigator/widgets/editor/edit_window/edit_window.nml:472
+"Auto~i~ndent" = "Tự động ~t~hụt lề"
+# navigator/widgets/editor/edit_window/edit_window.nml:473
+"~A~uto wrap" = "Tự động ~x~uống dòng"
+# navigator/widgets/editor/edit_window/edit_window.nml:474, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "Căn đều khi xuống dòn~g~"
+# navigator/widgets/editor/edit_window/edit_window.nml:475
+"Widen a wrapped line to the margin" = "Kéo dãn dòng đã ngắt tới lề"
+# navigator/widgets/editor/edit_window/edit_window.nml:476, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "Khối ~d~ọc"
+# navigator/widgets/editor/edit_window/edit_window.nml:477
+"Mark column blocks instead of line ones" = "Đánh dấu khối cột thay vì khối dòng"
+# navigator/widgets/editor/edit_window/edit_window.nml:478, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "Điề~n~ tối ưu"
+# navigator/widgets/editor/edit_window/edit_window.nml:479
+"Write blanks as tabs where they reach a tab stop" = "Ghi khoảng trắng thành tab khi chạm điểm dừng tab"
+# navigator/widgets/editor/edit_window/edit_window.nml:481
+"~T~ab characters" = "~K~ý tự tab"
+# navigator/widgets/editor/edit_window/edit_window.nml:482
+"Tab types tab characters, not spaces" = "Tab gõ ký tự tab, không phải khoảng trắng"
+# navigator/widgets/editor/edit_window/edit_window.nml:484
+"Soft ~w~rap" = "Ngắt dòng ~m~ềm"
+# navigator/widgets/editor/edit_window/edit_window.nml:485
+"Show long lines wrapped at the edge, the text unchanged" = "Hiện dòng dài ngắt ở mép, văn bản không đổi"
+# navigator/widgets/editor/edit_window/edit_window.nml:487
+"Split ~p~review" = "X~e~m trước song song"
+# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/option_items.py:116
+"Show a Markdown or HTML text rendered beside itself" = "Hiện văn bản Markdown hoặc HTML đã kết xuất bên cạnh"
+# navigator/widgets/editor/edit_window/edit_window.nml:490
+"Line ~n~umbers" = "~S~ố dòng"
+# navigator/widgets/editor/edit_window/edit_window.nml:491
+"Number the lines in a gutter beside the text" = "Đánh số các dòng ở lề bên cạnh văn bản"
+# navigator/widgets/editor/edit_window/edit_window.nml:492
+"Current ~l~ine highlight" = "Tô sáng dòng ~h~iện tại"
+# navigator/widgets/editor/edit_window/edit_window.nml:493
+"Current ~c~olumn highlight" = "Tô sáng ~c~ột hiện tại"
+# navigator/widgets/editor/edit_window/edit_window.nml:494
+"Syntax ~h~ighlight" = "Tô sáng cú ~p~háp"
+# navigator/widgets/editor/edit_window/edit_window.nml:496
 "Show hi~d~den characters" = "H~i~ện ký tự ẩn"
-# navigator/widgets/editor/edit_window/edit_window.nml:474
+# navigator/widgets/editor/edit_window/edit_window.nml:501
 "File t~y~pe" = "L~o~ại tệp"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Thay thế"
@@ -835,7 +839,7 @@ flag = "VN"
 "Give this answer for every file that is already there" = "Dùng câu trả lời này cho mọi tệp đã có"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "~G~hi đè"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:648, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
 "A~p~pend" = "~N~ối thêm"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "Đổi ~t~ên"
@@ -933,7 +937,7 @@ flag = "VN"
 "Classic ~t~etris" = "~T~etris cổ điển"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:50
 "Penti~x~" = "Penti~x~"
-# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:481
+# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:482
 "~O~ptions" = "Tùy ~c~họn"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:66
 "~P~iece preview" = "Xem trước ~m~ảnh"
@@ -941,7 +945,7 @@ flag = "VN"
 "Show the next piece (it scores less)" = "Hiện mảnh tiếp theo (được ít điểm hơn)"
 # navigator/widgets/game/game_window/game_window.nml:22
 "Navigator's game" = "Trò chơi của Navigator"
-# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:458
+# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:459
 "~N~ew" = "~M~ới"
 # navigator/widgets/game/game_window/game_window.nml:76, navigator/widgets/game/game_window/game_window.nml:107
 "~S~etup" = "~T~hiết lập"
@@ -995,7 +999,7 @@ flag = "VN"
 "~L~abel" = "~N~hãn"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "Thiết lập cột"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:99, navigator/widgets/editor/option_items.py:135 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
 "Show" = "Hiện"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "~K~ích thước"
@@ -1805,13 +1809,13 @@ flag = "VN"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "Những tệp F3 hiện đã kết xuất: dạng trang, ảnh, bảng, cây hoặc cơ sở dữ liệu"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Hành vi và giao diện của panel tệp"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:520
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
 "What the information panel (Ctrl+L) shows" = "Những gì panel thông tin (Ctrl+L) hiện"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:523
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
 "How a new file manager's panels start" = "Cách các panel của trình quản lý tệp mới bắt đầu"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Các cột một panel hiện trên đĩa, trong danh sách Tìm: và trong tệp nén"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:529
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
 "Which files the panels show in which colour" = "Panel hiện tệp nào bằng màu nào"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Kết nối từ xa: keep-alive, thời gian chờ, liên kết nhàn rỗi và tệp bị đổi"
@@ -2045,7 +2049,7 @@ flag = "VN"
 "The word read as two's complement; unticked, unsigned" = "Word được đọc dạng bù hai; bỏ chọn là không dấu"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:385
 "Click a bit, or Space on it, to flip it" = "Nhấp vào một bit, hoặc nhấn Space trên nó, để đảo"
-# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:370
+# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:371
 "~C~alculator" = "~M~áy tính"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:391
 "The calculator's faces, copying its value and closing it" = "Các giao diện của máy tính, chép giá trị và đóng nó"
@@ -2127,7 +2131,7 @@ flag = "VN"
 "Navigator?" = "Navigator?"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "Thoát mà không hỏi từ nay (Tùy chọn > Xác nhận)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
 "~O~pen" = "~M~ở"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "Giới thiệu, bảo vệ màn hình, SmartPad, Thùng rác và trò chơi"
@@ -2203,7 +2207,7 @@ flag = "VN"
 "Pro~j~ects" = "Dự án (~j~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Mở một thư mục làm dự án: cây thư mục và các tệp trong thẻ"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:602
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:603
 "~L~ist..." = "~D~anh sách..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Các dự án đã mở trước đây, mới nhất trước"
@@ -2339,281 +2343,281 @@ flag = "VN"
 "Delete single file" = "Xóa một tệp"
 # navigator/widgets/shell/main_menu/main_menu.nml:309
 "Delete the file at the cursor, not the selection" = "Xóa tệp tại con trỏ, không phải vùng chọn"
-# navigator/widgets/shell/main_menu/main_menu.nml:311
+# navigator/widgets/shell/main_menu/main_menu.nml:312
 "Execute ~O~S command" = "Chạ~y~ lệnh OS"
-# navigator/widgets/shell/main_menu/main_menu.nml:313
+# navigator/widgets/shell/main_menu/main_menu.nml:314
 "Type a command in a box and run it" = "Gõ một lệnh vào ô và chạy nó"
-# navigator/widgets/shell/main_menu/main_menu.nml:316
+# navigator/widgets/shell/main_menu/main_menu.nml:317
 "~D~isk" = "Ổ đĩa (~d~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:319
-"The directory tree, volumes and the Trash" = "Cây thư mục, ổ đĩa và Thùng rác"
 # navigator/widgets/shell/main_menu/main_menu.nml:320
+"The directory tree, volumes and the Trash" = "Cây thư mục, ổ đĩa và Thùng rác"
+# navigator/widgets/shell/main_menu/main_menu.nml:321
 "~D~irectory tree" = "Cây thư ~m~ục"
-# navigator/widgets/shell/main_menu/main_menu.nml:322, navigator/widgets/shell/volumes_window/volumes_window.nml:201
+# navigator/widgets/shell/main_menu/main_menu.nml:323, navigator/widgets/shell/volumes_window/volumes_window.nml:201
 "~V~olumes" = "~V~olume"
-# navigator/widgets/shell/main_menu/main_menu.nml:324
+# navigator/widgets/shell/main_menu/main_menu.nml:325
 "Disks and partitions: mount, unmount and eject them" = "Đĩa và phân vùng: gắn, tháo và đẩy ra"
-# navigator/widgets/shell/main_menu/main_menu.nml:328
+# navigator/widgets/shell/main_menu/main_menu.nml:329
 "~M~ount image" = "~G~ắn ảnh đĩa"
-# navigator/widgets/shell/main_menu/main_menu.nml:330
-"The .iso or .img at the cursor: attached read-only, mounted and opened" = "Tệp .iso hoặc .img tại con trỏ: gắn chỉ đọc, mount và mở"
 # navigator/widgets/shell/main_menu/main_menu.nml:331
+"The .iso or .img at the cursor: attached read-only, mounted and opened" = "Tệp .iso hoặc .img tại con trỏ: gắn chỉ đọc, mount và mở"
+# navigator/widgets/shell/main_menu/main_menu.nml:332
 "~U~nmount image" = "~T~háo ảnh đĩa"
-# navigator/widgets/shell/main_menu/main_menu.nml:333
+# navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Ảnh đĩa chứa panel, hoặc tại con trỏ: tháo mount và tách ra"
-# navigator/widgets/shell/main_menu/main_menu.nml:335
+# navigator/widgets/shell/main_menu/main_menu.nml:336
 "Directory ~s~izes" = "Dung lượng thư mục (~s~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:337
+# navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "Những gì chiếm chỗ bên dưới thư mục của panel, lớn nhất trước"
-# navigator/widgets/shell/main_menu/main_menu.nml:341, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
 "~T~rash" = "Thùng ~r~ác"
-# navigator/widgets/shell/main_menu/main_menu.nml:343
+# navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "~D~ọn sạch Thùng rác"
-# navigator/widgets/shell/main_menu/main_menu.nml:345, navigator/widgets/shell/root_mark.py:59
+# navigator/widgets/shell/main_menu/main_menu.nml:346, navigator/widgets/shell/root_mark.py:59
 "~U~tilities" = "Tiện íc~h~"
-# navigator/widgets/shell/main_menu/main_menu.nml:348
-"Calculator, calendar, remote links, the user menu and histories" = "Máy tính, lịch, liên kết từ xa, menu người dùng và lịch sử"
 # navigator/widgets/shell/main_menu/main_menu.nml:349
+"Calculator, calendar, remote links, the user menu and histories" = "Máy tính, lịch, liên kết từ xa, menu người dùng và lịch sử"
+# navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "Thông tin hệ thống (~y~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:354
+# navigator/widgets/shell/main_menu/main_menu.nml:355
 "~P~rocess list" = "Danh sách tiến trình (~p~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:356
+# navigator/widgets/shell/main_menu/main_menu.nml:357
 "The running processes: sort them, see one, send it a signal" = "Các tiến trình đang chạy: sắp xếp, xem một tiến trình, gửi tín hiệu"
-# navigator/widgets/shell/main_menu/main_menu.nml:360, navigator/widgets/shell/service_window/service_window.nml:214
+# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
 "~S~ervices" = "~D~ịch vụ"
-# navigator/widgets/shell/main_menu/main_menu.nml:362
+# navigator/widgets/shell/main_menu/main_menu.nml:363
 "The system's services: start, stop, enable them, follow their log" = "Các dịch vụ hệ thống: khởi động, dừng, bật, theo dõi nhật ký"
-# navigator/widgets/shell/main_menu/main_menu.nml:366
+# navigator/widgets/shell/main_menu/main_menu.nml:367
 "System mo~n~itor" = "Giám sát hệ thống (~n~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:368
+# navigator/widgets/shell/main_menu/main_menu.nml:369
 "Each processor's load, the memory and the temperature sensors, read live" = "Tải của mỗi bộ xử lý, bộ nhớ và cảm biến nhiệt độ, đọc trực tiếp"
-# navigator/widgets/shell/main_menu/main_menu.nml:374
+# navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "~L~ịch"
-# navigator/widgets/shell/main_menu/main_menu.nml:378
+# navigator/widgets/shell/main_menu/main_menu.nml:379
 "Pick a character to type where the cursor is" = "Chọn một ký tự để gõ tại con trỏ"
-# navigator/widgets/shell/main_menu/main_menu.nml:390
+# navigator/widgets/shell/main_menu/main_menu.nml:391
 "Lin~k~" = "Liên ~k~ết"
-# navigator/widgets/shell/main_menu/main_menu.nml:393
-"A server, a share, a container or a phone: its files in the active panel" = "Máy chủ, thư mục chia sẻ, container hoặc điện thoại: tệp của nó trong panel đang hoạt động"
 # navigator/widgets/shell/main_menu/main_menu.nml:394
-"~S~SH (SFTP)..." = "~S~SH (SFTP)..."
+"A server, a share, a container or a phone: its files in the active panel" = "Máy chủ, thư mục chia sẻ, container hoặc điện thoại: tệp của nó trong panel đang hoạt động"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
-"~F~TP..." = "~F~TP..."
+"~S~SH (SFTP)..." = "~S~SH (SFTP)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:396
-"S~M~B (Windows share)..." = "S~M~B (chia sẻ Windows)..."
+"~F~TP..." = "~F~TP..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
+"S~M~B (Windows share)..." = "S~M~B (chia sẻ Windows)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:398
 "S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:399
-"~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
+"~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Điện thoại, thư mục WebDAV, Google Drive: bất cứ gì desktop có thể gắn"
-# navigator/widgets/shell/main_menu/main_menu.nml:403, navigator/widgets/shell/main_menu/main_menu.nml:420
+# navigator/widgets/shell/main_menu/main_menu.nml:404, navigator/widgets/shell/main_menu/main_menu.nml:421
 "~D~ocker container..." = "Container ~D~ocker..."
-# navigator/widgets/shell/main_menu/main_menu.nml:404
+# navigator/widgets/shell/main_menu/main_menu.nml:405
 "A running container's files, through docker exec" = "Tệp của một container đang chạy, qua docker exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:405, navigator/widgets/shell/main_menu/main_menu.nml:422
+# navigator/widgets/shell/main_menu/main_menu.nml:406, navigator/widgets/shell/main_menu/main_menu.nml:423
 "~P~odman container..." = "Container ~P~odman..."
-# navigator/widgets/shell/main_menu/main_menu.nml:406
+# navigator/widgets/shell/main_menu/main_menu.nml:407
 "A running container's files, through podman exec" = "Tệp của một container đang chạy, qua podman exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:407, navigator/widgets/shell/main_menu/main_menu.nml:424
+# navigator/widgets/shell/main_menu/main_menu.nml:408, navigator/widgets/shell/main_menu/main_menu.nml:425
 "~A~ndroid device (adb)..." = "Thiết bị ~A~ndroid (adb)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:408
+# navigator/widgets/shell/main_menu/main_menu.nml:409
 "A phone's or a tablet's files, over USB debugging" = "Tệp của điện thoại hoặc máy tính bảng, qua USB debugging"
-# navigator/widgets/shell/main_menu/main_menu.nml:411
-"~r~clone remote..." = "Remote ~r~clone..."
 # navigator/widgets/shell/main_menu/main_menu.nml:412
+"~r~clone remote..." = "Remote ~r~clone..."
+# navigator/widgets/shell/main_menu/main_menu.nml:413
 "Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox và khoảng bảy mươi dịch vụ khác, thiết lập bằng rclone config"
-# navigator/widgets/shell/main_menu/main_menu.nml:414
+# navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "Shell từ xa (~o~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:417
-"A shell on a server, in a container or on a phone, in a window" = "Shell trên máy chủ, trong container hoặc trên điện thoại, trong một cửa sổ"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
-"~S~SH..." = "~S~SH..."
+"A shell on a server, in a container or on a phone, in a window" = "Shell trên máy chủ, trong container hoặc trên điện thoại, trong một cửa sổ"
 # navigator/widgets/shell/main_menu/main_menu.nml:419
+"~S~SH..." = "~S~SH..."
+# navigator/widgets/shell/main_menu/main_menu.nml:420
 "A login shell on a server, ssh -t" = "Shell đăng nhập trên máy chủ, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:421
+# navigator/widgets/shell/main_menu/main_menu.nml:422
 "A shell in a running container, docker exec -it" = "Shell trong một container đang chạy, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:423
+# navigator/widgets/shell/main_menu/main_menu.nml:424
 "A shell in a running container, podman exec -it" = "Shell trong một container đang chạy, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:425
-"A shell on a phone or a tablet, adb shell" = "Shell trên điện thoại hoặc máy tính bảng, adb shell"
 # navigator/widgets/shell/main_menu/main_menu.nml:426
+"A shell on a phone or a tablet, adb shell" = "Shell trên điện thoại hoặc máy tính bảng, adb shell"
+# navigator/widgets/shell/main_menu/main_menu.nml:427
 "~D~isconnect" = "N~g~ắt kết nối"
-# navigator/widgets/shell/main_menu/main_menu.nml:428
+# navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "Đóng một kết nối; các panel của nó quay về đĩa"
-# navigator/widgets/shell/main_menu/main_menu.nml:431, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
 "Elevate ~r~oot access" = "Nâng quyền ~r~oot"
-# navigator/widgets/shell/main_menu/main_menu.nml:434, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
 "Open root access now: the console's shell and a step refused permission run as root" = "Mở quyền root ngay: shell của console và bước bị từ chối quyền chạy với quyền root"
-# navigator/widgets/shell/main_menu/main_menu.nml:435
+# navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "L~i~ên kết đã lưu..."
-# navigator/widgets/shell/main_menu/main_menu.nml:437
+# navigator/widgets/shell/main_menu/main_menu.nml:438
 "The saved connections: edit them, or connect to one" = "Các kết nối đã lưu: sửa chúng, hoặc kết nối tới một cái"
-# navigator/widgets/shell/main_menu/main_menu.nml:439
+# navigator/widgets/shell/main_menu/main_menu.nml:440
 "Edi~t~ environment" = "Sửa môi ~t~rường"
-# navigator/widgets/shell/main_menu/main_menu.nml:441
-"Edit the environment variables commands run with" = "Sửa các biến môi trường mà lệnh chạy cùng"
 # navigator/widgets/shell/main_menu/main_menu.nml:442
+"Edit the environment variables commands run with" = "Sửa các biến môi trường mà lệnh chạy cùng"
+# navigator/widgets/shell/main_menu/main_menu.nml:443
 "~U~ser menu" = "Men~u~ người dùng"
-# navigator/widgets/shell/main_menu/main_menu.nml:444
+# navigator/widgets/shell/main_menu/main_menu.nml:445
 "Commands ~H~istory" = "Lịc~h~ sử lệnh"
-# navigator/widgets/shell/main_menu/main_menu.nml:447
+# navigator/widgets/shell/main_menu/main_menu.nml:448
 "Fu~z~zy history search..." = "Tìm lịch sử mờ (~z~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:449
-"The commands typed, here and in the shell, searched by fzf" = "Các lệnh đã gõ, ở đây và trong shell, tìm bằng fzf"
 # navigator/widgets/shell/main_menu/main_menu.nml:450
+"The commands typed, here and in the shell, searched by fzf" = "Các lệnh đã gõ, ở đây và trong shell, tìm bằng fzf"
+# navigator/widgets/shell/main_menu/main_menu.nml:451
 "File ~E~dit History" = "Lịch sử sửa tệp (~e~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:452
+# navigator/widgets/shell/main_menu/main_menu.nml:453
 "File ~V~iew History" = "Lịch sử xem tệp (~v~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:454
+# navigator/widgets/shell/main_menu/main_menu.nml:455
 "~M~anager" = "Trình quản ~l~ý"
-# navigator/widgets/shell/main_menu/main_menu.nml:457
+# navigator/widgets/shell/main_menu/main_menu.nml:458
 "New file managers, swapping and hiding panels, bookmarks" = "Trình quản lý tệp mới, đổi và ẩn panel, dấu trang"
-# navigator/widgets/shell/main_menu/main_menu.nml:460
+# navigator/widgets/shell/main_menu/main_menu.nml:461
 "~S~wap panels" = "Đổi panel (~s~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:462
+# navigator/widgets/shell/main_menu/main_menu.nml:463
 "Show/hide ~l~eft panel" = "Hiện/ẩn panel t~r~ái"
-# navigator/widgets/shell/main_menu/main_menu.nml:464
+# navigator/widgets/shell/main_menu/main_menu.nml:465
 "Show/hide ~r~ight panel" = "Hiện/ẩn panel ~p~hải"
-# navigator/widgets/shell/main_menu/main_menu.nml:466
+# navigator/widgets/shell/main_menu/main_menu.nml:467
 "Show/hide inactive ~p~anel" = "Hiện/ẩn panel không hoạt động (~i~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:468
+# navigator/widgets/shell/main_menu/main_menu.nml:469
 "Hide the panel without the keyboard, or show it again" = "Ẩn panel không giữ bàn phím, hoặc hiện lại"
-# navigator/widgets/shell/main_menu/main_menu.nml:471
+# navigator/widgets/shell/main_menu/main_menu.nml:472
 "~M~iller columns" = "~C~ột Miller"
-# navigator/widgets/shell/main_menu/main_menu.nml:473
+# navigator/widgets/shell/main_menu/main_menu.nml:474
 "Browse in columns, each directory beside its parent" = "Duyệt theo cột, mỗi thư mục bên cạnh thư mục cha"
-# navigator/widgets/shell/main_menu/main_menu.nml:475
+# navigator/widgets/shell/main_menu/main_menu.nml:476
 "Bookmarks le~f~t" = "Dấu trang bên trái (~f~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:477
-"Send the left panel to a bookmarked directory" = "Đưa panel trái đến một thư mục có dấu trang"
 # navigator/widgets/shell/main_menu/main_menu.nml:478
+"Send the left panel to a bookmarked directory" = "Đưa panel trái đến một thư mục có dấu trang"
+# navigator/widgets/shell/main_menu/main_menu.nml:479
 "Bookmarks rig~h~t" = "Dấu trang bên phải (~h~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:480
+# navigator/widgets/shell/main_menu/main_menu.nml:481
 "Send the right panel to a bookmarked directory" = "Đưa panel phải đến một thư mục có dấu trang"
-# navigator/widgets/shell/main_menu/main_menu.nml:484
+# navigator/widgets/shell/main_menu/main_menu.nml:485
 "Settings, configuration files, the desktop and colours" = "Cài đặt, tệp cấu hình, desktop và màu sắc"
-# navigator/widgets/shell/main_menu/main_menu.nml:487
-"Sett~i~ngs..." = "Cài đặt (~i~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:488
+"Sett~i~ngs..." = "Cài đặt (~i~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "Mọi trang thiết lập trong một hộp, sau các thẻ"
-# navigator/widgets/shell/main_menu/main_menu.nml:490
+# navigator/widgets/shell/main_menu/main_menu.nml:491
 "~C~onfiguration" = "~C~ấu hình"
-# navigator/widgets/shell/main_menu/main_menu.nml:492
+# navigator/widgets/shell/main_menu/main_menu.nml:493
 "S~y~stem Setup..." = "Thiết lập hệ thống (~y~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:494
+# navigator/widgets/shell/main_menu/main_menu.nml:495
 "~S~tartup..." = "~K~hởi động..."
-# navigator/widgets/shell/main_menu/main_menu.nml:496
+# navigator/widgets/shell/main_menu/main_menu.nml:497
 "~I~nterface..." = "Giao d~i~ện..."
-# navigator/widgets/shell/main_menu/main_menu.nml:498
+# navigator/widgets/shell/main_menu/main_menu.nml:499
 "~C~onfirmations..." = "~X~ác nhận..."
-# navigator/widgets/shell/main_menu/main_menu.nml:501
+# navigator/widgets/shell/main_menu/main_menu.nml:502
 "Screen sa~v~ers..." = "Bảo vệ màn hình (~v~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:503
+# navigator/widgets/shell/main_menu/main_menu.nml:504
 "C~o~untry support..." = "Hỗ trợ quốc gia (~o~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:505
+# navigator/widgets/shell/main_menu/main_menu.nml:506
 "Comm~u~nications..." = "Kết nối (~u~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:507
+# navigator/widgets/shell/main_menu/main_menu.nml:508
 "Settings for remote connections" = "Cài đặt cho kết nối từ xa"
-# navigator/widgets/shell/main_menu/main_menu.nml:509
+# navigator/widgets/shell/main_menu/main_menu.nml:510
 "~E~ditor/Viewer..." = "~S~oạn thảo/Xem..."
-# navigator/widgets/shell/main_menu/main_menu.nml:512
+# navigator/widgets/shell/main_menu/main_menu.nml:513
 "~K~ey bindings..." = "~P~hím tắt..."
-# navigator/widgets/shell/main_menu/main_menu.nml:514
+# navigator/widgets/shell/main_menu/main_menu.nml:515
 "~F~ile Manager" = "Trình quản lý ~t~ệp"
-# navigator/widgets/shell/main_menu/main_menu.nml:516
+# navigator/widgets/shell/main_menu/main_menu.nml:517
 "~S~etup..." = "~T~hiết lập..."
-# navigator/widgets/shell/main_menu/main_menu.nml:518
+# navigator/widgets/shell/main_menu/main_menu.nml:519
 "~I~nformation panel..." = "Panel thông t~i~n..."
-# navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/shell/main_menu/main_menu.nml:522
 "New Manager ~d~efaults..." = "Mặc định của Trình quản lý mới (~d~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/shell/main_menu/main_menu.nml:525
 "~C~olumn defaults..." = "Mặc định ~c~ột..."
-# navigator/widgets/shell/main_menu/main_menu.nml:526
-"The columns a new panel shows" = "Các cột một panel mới hiện"
 # navigator/widgets/shell/main_menu/main_menu.nml:527
+"The columns a new panel shows" = "Các cột một panel mới hiện"
+# navigator/widgets/shell/main_menu/main_menu.nml:528
 "~H~ighlight groups..." = "Nhóm tô sáng (~h~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/shell/main_menu/main_menu.nml:531
 "A~r~chives" = "Tệp nén (~r~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:532
+# navigator/widgets/shell/main_menu/main_menu.nml:533
 "Current archiver..." = "Trình nén hiện tại..."
-# navigator/widgets/shell/main_menu/main_menu.nml:534
+# navigator/widgets/shell/main_menu/main_menu.nml:535
 "~Q~uick run file edit..." = "Sửa tệp ~q~uick run..."
-# navigator/widgets/shell/main_menu/main_menu.nml:536
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Sửa quickrun.ini: các lệnh mà Ctrl+Shift+F1 đến F10 chạy"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Sửa quickrun.ini: các lệnh mà Ctrl+Shift+F1 đến F10 chạy"
+# navigator/widgets/shell/main_menu/main_menu.nml:538
 "E~x~tension file edit..." = "Sửa tệp đuôi tệp (~x~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:539
-"Edit extensions.ini: what Enter runs for each kind of file" = "Sửa extensions.ini: Enter chạy gì cho mỗi loại tệp"
 # navigator/widgets/shell/main_menu/main_menu.nml:540
+"Edit extensions.ini: what Enter runs for each kind of file" = "Sửa extensions.ini: Enter chạy gì cho mỗi loại tệp"
+# navigator/widgets/shell/main_menu/main_menu.nml:541
 "~H~ighlight file edit..." = "Sửa tệp tô sáng (~h~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:542
-"Edit highlight.ini: which syntax colours which file" = "Sửa highlight.ini: cú pháp nào tô màu tệp nào"
 # navigator/widgets/shell/main_menu/main_menu.nml:543
+"Edit highlight.ini: which syntax colours which file" = "Sửa highlight.ini: cú pháp nào tô màu tệp nào"
+# navigator/widgets/shell/main_menu/main_menu.nml:544
 "Macro file e~d~it..." = "Sửa tệp macro (~d~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:545
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Sửa macros.ini: macro của trình soạn thảo, mở bằng Ctrl+J 0"
 # navigator/widgets/shell/main_menu/main_menu.nml:546
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Sửa macros.ini: macro của trình soạn thảo, mở bằng Ctrl+J 0"
+# navigator/widgets/shell/main_menu/main_menu.nml:547
 "~G~lobal menu definition..." = "Định nghĩa menu ~g~lobal..."
-# navigator/widgets/shell/main_menu/main_menu.nml:548
-"Edit the F2 user menu used everywhere" = "Sửa menu người dùng F2 dùng ở mọi nơi"
 # navigator/widgets/shell/main_menu/main_menu.nml:549
+"Edit the F2 user menu used everywhere" = "Sửa menu người dùng F2 dùng ở mọi nơi"
+# navigator/widgets/shell/main_menu/main_menu.nml:550
 "Local ~m~enu definition..." = "Định nghĩa menu cục bộ (~m~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"Edit this directory's own F2 user menu" = "Sửa menu người dùng F2 riêng của thư mục này"
 # navigator/widgets/shell/main_menu/main_menu.nml:552
+"Edit this directory's own F2 user menu" = "Sửa menu người dùng F2 riêng của thư mục này"
+# navigator/widgets/shell/main_menu/main_menu.nml:553
 "~V~iewers..." = "Trình x~e~m..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit viewers.ini: the external viewer for each kind of file" = "Sửa viewers.ini: trình xem bên ngoài cho mỗi loại tệp"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
+"Edit viewers.ini: the external viewer for each kind of file" = "Sửa viewers.ini: trình xem bên ngoài cho mỗi loại tệp"
+# navigator/widgets/shell/main_menu/main_menu.nml:556
 "~E~ditors..." = "Trình ~s~oạn thảo..."
-# navigator/widgets/shell/main_menu/main_menu.nml:557
+# navigator/widgets/shell/main_menu/main_menu.nml:558
 "Edit editors.ini: the external editor for each kind of file" = "Sửa editors.ini: trình soạn thảo bên ngoài cho mỗi loại tệp"
-# navigator/widgets/shell/main_menu/main_menu.nml:559
+# navigator/widgets/shell/main_menu/main_menu.nml:560
 "~S~ave desktop" = "~L~ưu desktop"
-# navigator/widgets/shell/main_menu/main_menu.nml:561
-"Keep the open windows, to have them back later" = "Giữ các cửa sổ đang mở, để mở lại sau"
 # navigator/widgets/shell/main_menu/main_menu.nml:562
+"Keep the open windows, to have them back later" = "Giữ các cửa sổ đang mở, để mở lại sau"
+# navigator/widgets/shell/main_menu/main_menu.nml:563
 "~L~oad desktop" = "~N~ạp desktop"
-# navigator/widgets/shell/main_menu/main_menu.nml:564
+# navigator/widgets/shell/main_menu/main_menu.nml:565
 "Replace these windows with the ones last saved" = "Thay các cửa sổ này bằng những cửa sổ đã lưu gần nhất"
-# navigator/widgets/shell/main_menu/main_menu.nml:566
+# navigator/widgets/shell/main_menu/main_menu.nml:567
 "C~o~lors..." = "Màu sắc (~o~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:568
+# navigator/widgets/shell/main_menu/main_menu.nml:569
 "S~t~ore palette" = "Lưu ~b~ảng màu"
-# navigator/widgets/shell/main_menu/main_menu.nml:570
-"Save the colours as a theme of your own" = "Lưu màu sắc thành chủ đề của riêng bạn"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
+"Save the colours as a theme of your own" = "Lưu màu sắc thành chủ đề của riêng bạn"
+# navigator/widgets/shell/main_menu/main_menu.nml:572
 "Lo~a~d palette" = "Nạp bảng màu (~a~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:573
-"Use colours saved in a file" = "Dùng màu đã lưu trong một tệp"
 # navigator/widgets/shell/main_menu/main_menu.nml:574
+"Use colours saved in a file" = "Dùng màu đã lưu trong một tệp"
+# navigator/widgets/shell/main_menu/main_menu.nml:575
 "~W~indow" = "Cửa ~s~ổ"
-# navigator/widgets/shell/main_menu/main_menu.nml:577
-"Arrange, switch between and close windows" = "Sắp xếp, chuyển giữa và đóng các cửa sổ"
 # navigator/widgets/shell/main_menu/main_menu.nml:578
+"Arrange, switch between and close windows" = "Sắp xếp, chuyển giữa và đóng các cửa sổ"
+# navigator/widgets/shell/main_menu/main_menu.nml:579
 "~T~ile" = "~L~át gạch"
-# navigator/widgets/shell/main_menu/main_menu.nml:580
+# navigator/widgets/shell/main_menu/main_menu.nml:581
 "C~a~scade" = "Xếp ~c~hồng"
-# navigator/widgets/shell/main_menu/main_menu.nml:586
-"Open another window on this editor's text" = "Mở thêm một cửa sổ cho văn bản của trình soạn thảo này"
 # navigator/widgets/shell/main_menu/main_menu.nml:587
+"Open another window on this editor's text" = "Mở thêm một cửa sổ cho văn bản của trình soạn thảo này"
+# navigator/widgets/shell/main_menu/main_menu.nml:588
 "Cl~o~se all" = "Đóng tất cả (~o~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:590
+# navigator/widgets/shell/main_menu/main_menu.nml:591
 "~S~ize/Move" = "Kích thước/Di chuyển (~s~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Move and size the window with the keyboard" = "Di chuyển và đổi kích thước cửa sổ bằng bàn phím"
 # navigator/widgets/shell/main_menu/main_menu.nml:593
+"Move and size the window with the keyboard" = "Di chuyển và đổi kích thước cửa sổ bằng bàn phím"
+# navigator/widgets/shell/main_menu/main_menu.nml:594
 "~Z~oom" = "Phóng to (~z~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:595
+# navigator/widgets/shell/main_menu/main_menu.nml:596
 "~N~ext" = "~T~iếp"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:598
 "~P~revious" = "T~r~ước"
-# navigator/widgets/shell/main_menu/main_menu.nml:604
+# navigator/widgets/shell/main_menu/main_menu.nml:605
 "All the windows, to switch to one or close it" = "Mọi cửa sổ, để chuyển tới một cái hoặc đóng nó"
-# navigator/widgets/shell/main_menu/main_menu.nml:606
+# navigator/widgets/shell/main_menu/main_menu.nml:607
 "~B~ackground operation..." = "Thao tác chạy ~n~ền..."
-# navigator/widgets/shell/main_menu/main_menu.nml:608
+# navigator/widgets/shell/main_menu/main_menu.nml:609
 "Bring back the progress box of a copy or an erase running in the background" = "Mang lại hộp tiến độ của một lần chép hay xóa đang chạy nền"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Tham số menu"
@@ -3885,7 +3889,7 @@ flag = "VN"
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "Ví dụ mtp://Phone/, dav://host/dir hoặc google-drive://ban@gmail.com/"
 # navigator/widgets/drives/link_manager/link_manager.py:299
 "New" = "Mới"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:755
+# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
 "Save" = "Lưu"
 # navigator/widgets/drives/link_manager/link_manager.py:360
 "Running" = "Đang chạy"
@@ -3967,17 +3971,17 @@ flag = "VN"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} đã thay đổi ở đó từ khi tải về. Ghi đè?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} đã bị sửa. Tải lên lại {place}?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:643, navigator/widgets/editor/edit_window/edit_window.py:1187 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1309 ...
 "Warning" = "Cảnh báo"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:400 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
 "Cannot write {path}: {error}" = "Không thể ghi {path}: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "Tải lên"
 # navigator/widgets/editor/commands.py:139
 "Dupe" = "Nhân"
-# navigator/widgets/editor/commands.py:190, navigator/widgets/editor/commands.py:653
+# navigator/widgets/editor/commands.py:190, navigator/widgets/editor/commands.py:660
 "Block start" = "Đầu khối"
-# navigator/widgets/editor/commands.py:196, navigator/widgets/editor/commands.py:659
+# navigator/widgets/editor/commands.py:196, navigator/widgets/editor/commands.py:666
 "Block end" = "Cuối khối"
 # navigator/widgets/editor/commands.py:202
 "Hide block" = "Ẩn khối"
@@ -3985,7 +3989,7 @@ flag = "VN"
 "Copy block" = "Chép khối"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "Dời khối"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:91
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
 "Indent" = "Thụt vào"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "Thụt ra"
@@ -4056,122 +4060,130 @@ flag = "VN"
 # navigator/widgets/editor/commands.py:472
 "Soft wrap" = "Ngắt dòng mềm"
 # navigator/widgets/editor/commands.py:479
+"Split preview" = "Xem trước song song"
+# navigator/widgets/editor/commands.py:486
 "Optimal fill" = "Điền tối ưu"
-# navigator/widgets/editor/commands.py:485
+# navigator/widgets/editor/commands.py:492
 "Current line highlight" = "Tô sáng dòng hiện tại"
-# navigator/widgets/editor/commands.py:491
+# navigator/widgets/editor/commands.py:498
 "Current column highlight" = "Tô sáng cột hiện tại"
-# navigator/widgets/editor/commands.py:497
+# navigator/widgets/editor/commands.py:504
 "Syntax highlight" = "Tô sáng cú pháp"
-# navigator/widgets/editor/commands.py:505
+# navigator/widgets/editor/commands.py:512
 "Hidden characters" = "Ký tự ẩn"
-# navigator/widgets/editor/commands.py:512, navigator/widgets/editor/file_type_menu.py:86
+# navigator/widgets/editor/commands.py:519, navigator/widgets/editor/file_type_menu.py:86
 "File type" = "Loại tệp"
-# navigator/widgets/editor/commands.py:520, navigator/widgets/editor/format_menu.py:88
+# navigator/widgets/editor/commands.py:527, navigator/widgets/editor/format_menu.py:88
 "Line endings" = "Ký tự xuống dòng"
-# navigator/widgets/editor/commands.py:528, navigator/widgets/editor/file_editor/line_format.py:113, navigator/widgets/editor/format_menu.py:95 ...
+# navigator/widgets/editor/commands.py:535, navigator/widgets/editor/file_editor/line_format.py:113, navigator/widgets/editor/format_menu.py:95 ...
 "Encoding" = "Bảng mã"
-# navigator/widgets/editor/commands.py:572
-"AutoBrackets" = "Tự đóng ngoặc"
 # navigator/widgets/editor/commands.py:579
-"Auto wrap" = "Tự xuống dòng"
+"AutoBrackets" = "Tự đóng ngoặc"
 # navigator/widgets/editor/commands.py:586
+"Auto wrap" = "Tự xuống dòng"
+# navigator/widgets/editor/commands.py:593
 "Justify on wrap" = "Căn đều khi xuống dòng"
-# navigator/widgets/editor/commands.py:592
-"Margins" = "Lề"
 # navigator/widgets/editor/commands.py:599
+"Margins" = "Lề"
+# navigator/widgets/editor/commands.py:606
 "Go to line" = "Đến dòng"
-# navigator/widgets/editor/commands.py:605
+# navigator/widgets/editor/commands.py:612
 "Uppercase word" = "Từ chữ hoa"
-# navigator/widgets/editor/commands.py:611
+# navigator/widgets/editor/commands.py:618
 "Lowercase word" = "Từ chữ thường"
-# navigator/widgets/editor/commands.py:617
+# navigator/widgets/editor/commands.py:624
 "Capitalize word" = "Hoa chữ đầu của từ"
-# navigator/widgets/editor/commands.py:623
+# navigator/widgets/editor/commands.py:630
 "Uppercase line" = "Dòng chữ hoa"
-# navigator/widgets/editor/commands.py:629
+# navigator/widgets/editor/commands.py:636
 "Lowercase line" = "Dòng chữ thường"
-# navigator/widgets/editor/commands.py:635
+# navigator/widgets/editor/commands.py:642
 "Capitalize line" = "Hoa chữ đầu của dòng"
-# navigator/widgets/editor/commands.py:641
+# navigator/widgets/editor/commands.py:648
 "Mark word" = "Đánh dấu từ"
-# navigator/widgets/editor/commands.py:647
+# navigator/widgets/editor/commands.py:654
 "Mark line" = "Đánh dấu dòng"
-# navigator/widgets/editor/commands.py:666
+# navigator/widgets/editor/commands.py:673
 "Place marker" = "Đặt mốc"
-# navigator/widgets/editor/commands.py:675
+# navigator/widgets/editor/commands.py:682
 "Go to marker" = "Đến mốc"
-# navigator/widgets/editor/commands.py:685
+# navigator/widgets/editor/commands.py:692
 "Macro" = "Macro"
-# navigator/widgets/editor/commands.py:691
+# navigator/widgets/editor/commands.py:698
 "Read block" = "Đọc khối"
-# navigator/widgets/editor/commands.py:697
+# navigator/widgets/editor/commands.py:704
 "Write block" = "Ghi khối"
-# navigator/widgets/editor/commands.py:703
+# navigator/widgets/editor/commands.py:710
 "Insert date" = "Chèn ngày"
-# navigator/widgets/editor/commands.py:709
-"Insert time" = "Chèn giờ"
 # navigator/widgets/editor/commands.py:716
+"Insert time" = "Chèn giờ"
+# navigator/widgets/editor/commands.py:723
 "Vertical blocks" = "Khối dọc"
-# navigator/widgets/editor/commands.py:718
+# navigator/widgets/editor/commands.py:725
 "Block" = "Khối"
-# navigator/widgets/editor/commands.py:731
+# navigator/widgets/editor/commands.py:738
 "Redo" = "Làm lại"
-# navigator/widgets/editor/commands.py:737
+# navigator/widgets/editor/commands.py:744
 "Open" = "Mở"
-# navigator/widgets/editor/commands.py:743, navigator/widgets/viewer/commands.py:115
+# navigator/widgets/editor/commands.py:750, navigator/widgets/viewer/commands.py:115
 "Save as" = "Lưu như"
-# navigator/widgets/editor/commands.py:749
+# navigator/widgets/editor/commands.py:756
 "Save all" = "Lưu hết"
-# navigator/widgets/editor/commands.py:764, navigator/lib/config/keybindings.py
+# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Cây dự án"
-# navigator/widgets/editor/edit_window/edit_window.py:67, navigator/widgets/editor/file_editor/line_format.py:99
+# navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "Không thể ghi {char} (U+{code:04X}) ở dòng {line} bằng {encoding}"
-# navigator/widgets/editor/edit_window/edit_window.py:558
+# navigator/widgets/editor/edit_window/edit_window.py:571
 "Not for SmartPad" = "Không dùng cho SmartPad"
-# navigator/widgets/editor/edit_window/edit_window.py:1185
+# navigator/widgets/editor/edit_window/edit_window.py:573
+"Only for Markdown and HTML files" = "Chỉ dành cho tệp Markdown và HTML"
+# navigator/widgets/editor/edit_window/edit_window.py:1307
 "Untitled" = "Không tên"
-# navigator/widgets/editor/edit_window/edit_window.py:556, navigator/widgets/editor/file_editor/file_editor.py:810
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:810
 "No block is marked" = "Chưa đánh dấu khối nào"
-# navigator/widgets/editor/edit_window/edit_window.py:703
+# navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "Chép khối tới"
-# navigator/widgets/editor/edit_window/edit_window.py:703
+# navigator/widgets/editor/edit_window/edit_window.py:825
 "File ~N~ame" = "~T~ên tệp"
-# navigator/widgets/editor/edit_window/edit_window.py:778
+# navigator/widgets/editor/edit_window/edit_window.py:900
 "Paste from File" = "Dán từ tệp"
-# navigator/widgets/editor/edit_window/edit_window.py:778
+# navigator/widgets/editor/edit_window/edit_window.py:900
 "~P~aste from" = "~D~án từ"
-# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
 "Open a File" = "Mở tệp"
-# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "Lưu tệp như"
-# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "~L~ưu tệp như"
-# navigator/widgets/editor/edit_window/edit_window.py:184
+# navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:186, navigator/widgets/editor/edit_window/edit_window.py:188
+# navigator/widgets/editor/edit_window/edit_window.py:618
+"Drag to resize the preview" = "Kéo để đổi độ rộng phần xem trước"
+# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+"Double-click to split them evenly" = "Nhấp đúp để chia đều"
+# navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "Sửa - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:644, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "Tệp {name}\nđã tồn tại.\nGhi đè?"
-# navigator/widgets/editor/edit_window/edit_window.py:999
+# navigator/widgets/editor/edit_window/edit_window.py:1121
 "Print {n} line?" = ["In {n} dòng?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1007
+# navigator/widgets/editor/edit_window/edit_window.py:1129
 "Cannot print: {error}" = "Không thể in: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:382
+# navigator/widgets/editor/edit_window/edit_window.py:395
 "Confirm file save" = "Xác nhận lưu tệp"
-# navigator/widgets/editor/edit_window/edit_window.py:914, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "Không tìm thấy chuỗi cần tìm"
-# navigator/widgets/editor/edit_window/edit_window.py:920, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Thông tin"
-# navigator/widgets/editor/edit_window/edit_window.py:920
+# navigator/widgets/editor/edit_window/edit_window.py:1042
 "{n} replace made" = ["Đã thay {n} chỗ"]
-# navigator/widgets/editor/edit_window/edit_window.py:1064, navigator/widgets/editor/project_window/project_window.py:251, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "Không thể mở {path}: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:671
+# navigator/widgets/editor/edit_window/edit_window.py:793
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "Tệp {name}\nđược đánh dấu Chỉ đọc.\nVẫn sửa?"
-# navigator/widgets/editor/edit_window/edit_window.py:1188
+# navigator/widgets/editor/edit_window/edit_window.py:1310
 "File {name} was modified. Save?" = "Tệp {name} đã bị sửa. Lưu?"
-# navigator/widgets/editor/edit_window/edit_window.py:383
+# navigator/widgets/editor/edit_window/edit_window.py:396
 "Save file {name}?" = "Lưu tệp {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Thao tác này cần khối dọc"
@@ -4257,65 +4269,69 @@ flag = "VN"
 "~S~ave with encoding" = "~L~ưu với bảng mã"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "Đang ghi tệp"
-# navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/option_items.py:133
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:109, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:111
+# navigator/widgets/editor/option_items.py:128
 "Img" = "Img"
-# navigator/widgets/editor/option_items.py:113, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:115
-"RST" = "RST"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
-"Text" = "Văn bản"
-# navigator/widgets/editor/option_items.py:89
-"Insert or overwrite" = "Chèn hoặc ghi đè"
-# navigator/widgets/editor/option_items.py:91
-"Indent new lines automatically" = "Tự thụt lề dòng mới"
-# navigator/widgets/editor/option_items.py:96, navigator/widgets/editor/option_items.py:133
-"Wrap" = "Ngắt"
-# navigator/widgets/editor/option_items.py:96
-"Wrap lines at the right margin" = "Xuống dòng ở lề phải"
-# navigator/widgets/editor/option_items.py:97
-"Brk" = "Ngặc"
-# navigator/widgets/editor/option_items.py:97
-"Close brackets automatically" = "Tự đóng ngoặc"
-# navigator/widgets/editor/option_items.py:98, navigator/widgets/editor/option_items.py:134
-"Hi" = "Tô"
-# navigator/widgets/editor/option_items.py:98, navigator/widgets/editor/option_items.py:134
-"Highlight the syntax" = "Tô sáng cú pháp"
-# navigator/widgets/editor/option_items.py:99, navigator/widgets/editor/option_items.py:135
-"Show hidden characters" = "Hiện ký tự ẩn"
-# navigator/widgets/editor/option_items.py:133, navigator/settings.py
-"Wrap long lines" = "Ngắt dòng dài"
-# navigator/widgets/editor/option_items.py:88
-"Ovr" = "Đè"
-# navigator/widgets/editor/option_items.py:88
-"Ins" = "Chèn"
-# navigator/widgets/editor/option_items.py:90
-"Line or column blocks" = "Khối dòng hoặc khối cột"
-# navigator/widgets/editor/option_items.py:95
-"Tab types tab characters" = "Tab gõ ký tự tab"
-# navigator/widgets/editor/option_items.py:101, navigator/widgets/editor/option_items.py:138
-"File type for highlighting" = "Loại tệp để tô sáng"
 # navigator/widgets/editor/option_items.py:132
+"RST" = "RST"
+# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+"Text" = "Văn bản"
+# navigator/widgets/editor/option_items.py:101
+"Insert or overwrite" = "Chèn hoặc ghi đè"
+# navigator/widgets/editor/option_items.py:103
+"Indent new lines automatically" = "Tự thụt lề dòng mới"
+# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
+"Wrap" = "Ngắt"
+# navigator/widgets/editor/option_items.py:108
+"Wrap lines at the right margin" = "Xuống dòng ở lề phải"
+# navigator/widgets/editor/option_items.py:109
+"Brk" = "Ngặc"
+# navigator/widgets/editor/option_items.py:109
+"Close brackets automatically" = "Tự đóng ngoặc"
+# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
+"Hi" = "Tô"
+# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
+"Highlight the syntax" = "Tô sáng cú pháp"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
+"Show hidden characters" = "Hiện ký tự ẩn"
+# navigator/widgets/editor/option_items.py:150, navigator/settings.py
+"Wrap long lines" = "Ngắt dòng dài"
+# navigator/widgets/editor/option_items.py:100
+"Ovr" = "Đè"
+# navigator/widgets/editor/option_items.py:100
+"Ins" = "Chèn"
+# navigator/widgets/editor/option_items.py:102
+"Line or column blocks" = "Khối dòng hoặc khối cột"
+# navigator/widgets/editor/option_items.py:107
+"Tab types tab characters" = "Tab gõ ký tự tab"
+# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+"File type for highlighting" = "Loại tệp để tô sáng"
+# navigator/widgets/editor/option_items.py:149
 "View as text, hex or dump" = "Xem dạng văn bản, hex hoặc dump"
-# navigator/widgets/editor/option_items.py:136
+# navigator/widgets/editor/option_items.py:153
 "Character encoding" = "Bảng mã ký tự"
-# navigator/widgets/editor/option_items.py:142
+# navigator/widgets/editor/option_items.py:159
 "Show the markup rendered" = "Hiện markup đã kết xuất"
-# navigator/widgets/editor/option_items.py:94, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:126
+# navigator/widgets/editor/option_items.py:115
+"Split" = "Chia"
+# navigator/widgets/editor/option_items.py:143
 "Hex" = "Hex"
-# navigator/widgets/editor/option_items.py:126
+# navigator/widgets/editor/option_items.py:143
 "Dump" = "Dump"
-# navigator/widgets/editor/project_window/project_window.py:110
+# navigator/widgets/editor/preview_view/preview_view.py:138
+"Too large to render" = "Quá lớn để kết xuất"
+# navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "Dự án - {name}"
-# navigator/widgets/editor/project_window/project_window.py:471
+# navigator/widgets/editor/project_window/project_window.py:482
 "Drag to resize the tree" = "Kéo để đổi độ rộng cây"
-# navigator/widgets/editor/project_window/project_window.py:471
+# navigator/widgets/editor/project_window/project_window.py:482
 "Double-click to reset its width" = "Nhấp đúp để đặt lại độ rộng"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "Sửa mục ACL"
@@ -5043,8 +5059,6 @@ flag = "VN"
 "a name cannot hold a /" = "tên không được chứa /"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "Kéo để đổi kích thước panel"
-# navigator/widgets/manager/manager/sides.py:280
-"Double-click to split them evenly" = "Nhấp đúp để chia đều"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "Trình quản lý tệp {left},{right}"
 # navigator/widgets/manager/manager/undo_trash.py:300

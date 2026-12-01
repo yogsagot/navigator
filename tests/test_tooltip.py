@@ -321,11 +321,17 @@ def test_a_menu_box_row_shows_its_items_tooltip_over_the_open_menu(place):
         seen["single"] = box.tooltip_at(3, captions.index("Delete single file") + 1)
         seen["copy"] = box.tooltip_at(3, captions.index("Copy...") + 1)
         seen["frame"] = box.tooltip_at(0, captions.index("Delete single file") + 1)
-        seen["line"] = box.tooltip_at(3, captions.index("") + 1)   # the first separator
         row = captions.index("Delete single file") + 1
         a.post_event(_motion(box.x + 4, box.y + row))
 
-    run_app(app, [open_file_menu, rows, Until(_shown), lambda a: seen.update(shown=a._tooltip.text)])
+    def separator(a):
+        # File has no separator (dropped so it fits 80 by 25); Disk has one.
+        a.shell.menu.open(a.shell.menu.hotkey("d"), drop=True)
+        box = a.shell.menu.session.boxes[0]
+        captions = [getattr(entry, "text", "").replace("~", "") for entry in box.entries()]
+        seen["line"] = box.tooltip_at(3, captions.index("") + 1)   # the first separator
+
+    run_app(app, [open_file_menu, rows, Until(_shown), lambda a: seen.update(shown=a._tooltip.text), separator])
     # Greyed with the cursor on "..": the tooltip, then why.
     assert seen["single"] == "Delete the file at the cursor, not the selection\nThe cursor is on no file"
     assert seen["copy"] == "No files are tagged, and the cursor is on none"   # its caption says the rest

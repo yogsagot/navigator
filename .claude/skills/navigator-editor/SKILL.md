@@ -611,6 +611,30 @@ description: The internal editor (F4, DN's MICROED.PAS) -- navigator/lib/editor/
   character's code (the table), the block indicator (stream/vertical); elsewhere the whole path.
 - Greyed block, clipboard and undo commands say why (`FileEditor.refusal`, `EditWindow.refusal`).
 
+## Split preview
+
+A departure, asked for: *Editor > Options > Split preview* (`SwitchPreview`, Ctrl+Shift+P), off by default and
+greyed (`EditWindow.refusal`, `can_preview`) unless `preview_view.preview_format(path)` -- F3's
+`MarkupView.format_by_name`, its masks -- says `markdown` or `html`.
+- `PreviewView` (`navigator/widgets/editor/preview_view/`, Python only, id `rendered` in `edit_window.nml`) renders
+  the editor's *current* lines (joined with `\n`, UTF-8) with `navigator.lib.viewer.markdown`/`html` on
+  `Background("nav-edit-preview")`, `SETTLE` (0.15 s) after the last `revision`/path/width/glyph change, a
+  generation number dropping late answers; over `RENDER_LIMIT` it says *Too large to render*. Painting is Help's
+  (`_laid_row`), looks F3's `_render_look`; styles `PreviewView::md.*`, and `PreviewView::token.*` sharing the
+  editor's token rules.
+- **It follows the text**: `editor.top` → `layout.row_for(line_starts[top])`. Its own scrolling (wheel, keys when
+  focused) holds until the text's top line moves. The window's one vertical scroll bar stays on the frame and scrolls
+  the text, the preview following.
+- The window: properties `preview` and `preview_width` (0 = half); `preview_columns()`/`preview_room()` (each side
+  keeps `MIN_PREVIEW` = 12), which the editor's and gutter's widths subtract. The divider is the window's
+  (`preview_column`, `preview_hit`, `_preview_grab`, `dispatch_mouse`/`on_mouse_click`/`on_double_click`,
+  `render_after` -- which calls `super()` first, so its joins are painted over the frame). Kept per file in
+  `EditRecord.preview`/`preview_width`, and in `desktop_state()`.
+- The option strip on the bottom frame has its toggle (`option_items.PREVIEW`: `Split`, `‖`, nf-fa-columns), shown
+  only for a text it renders, lit by the window's `checked: root.preview`.
+- In a project each tab keeps its own (`ProjectTab.preview`/`preview_width`, moved in `_park`/`_show`), and
+  `clamp_tree` leaves the preview room.
+
 ## Projects
 
 File > Projects' window is an `EditWindow` subclass that swaps its one editor's text per tab

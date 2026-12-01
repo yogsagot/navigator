@@ -66,5 +66,9 @@ EditRecord(FileRecord):
     field line_numbers: bool | None
     #: *Soft wrap* (not DN's): None in a record from before it was kept.
     field soft_wrap: bool | None
+    #: *Split preview* and its width in columns, 0 for half (not DN's):
+    #: None in a record from before it was kept.
+    field preview: bool | None
+    field preview_width: int | None
     unique by_path: path
     index by_seq: seq

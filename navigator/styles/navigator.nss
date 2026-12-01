@@ -842,19 +842,28 @@ FileEditor::ruler_tens                         { fg: $editor-menu-shortcut-fg; b
    them plain), `and'/`not'/`in' among them; names stay plain.
    The `:current_line' rule comes first so the classes' foregrounds win. */
 FileEditor::token:current_line                 { fg: $editor-highlight-current-line-fg;          bg: $editor-highlight-current-line-bg; bold: $editor-highlight-current-line-bold; dim: $editor-highlight-current-line-dim; italic: $editor-highlight-current-line-italic; underline: $editor-highlight-current-line-underline; reverse: $editor-highlight-current-line-reverse }
+PreviewView::token.comment,
 FileEditor::token.comment                      { fg: $editor-highlight-comments-fg;              bg: $editor-highlight-comments-bg; bold: $editor-highlight-comments-bold; dim: $editor-highlight-comments-dim; italic: $editor-highlight-comments-italic; underline: $editor-highlight-comments-underline; reverse: $editor-highlight-comments-reverse }
 FileEditor::token.comment:current_line         { fg: $editor-highlight-cur-line-comments-fg;     bg: $editor-highlight-cur-line-comments-bg; bold: $editor-highlight-cur-line-comments-bold; dim: $editor-highlight-cur-line-comments-dim; italic: $editor-highlight-cur-line-comments-italic; underline: $editor-highlight-cur-line-comments-underline; reverse: $editor-highlight-cur-line-comments-reverse }
+PreviewView::token.operator,
 FileEditor::token.operator,
+PreviewView::token.punctuation,
 FileEditor::token.punctuation                  { fg: $editor-highlight-symbols-fg }
+PreviewView::token.string,
 FileEditor::token.string                       { fg: $editor-highlight-strings-fg }
+PreviewView::token.number,
 FileEditor::token.number                       { fg: $editor-highlight-numbers-fg }
+PreviewView::token.keyword,
 FileEditor::token.keyword,
+PreviewView::token.operator.word,
 FileEditor::token.operator.word                { fg: $keyword-fg; bold: $keyword-bold; dim: $keyword-dim; italic: $keyword-italic; underline: $keyword-underline; reverse: $keyword-reverse }
 /* A heading -- Markdown's `#', reStructuredText's, a diff's file and hunk
    lines -- bold in `$heading', the keywords' colour in every DOS theme, as
    the viewer's Markdown view draws one in `$viewer-heading' (a departure:
    DN's editor knew no headings). */
+PreviewView::token.generic.heading,
 FileEditor::token.generic.heading,
+PreviewView::token.generic.subheading,
 FileEditor::token.generic.subheading           { fg: $heading-fg; bold: true }
 /* The viewer had no highlighting in DN.  It takes its own entries --
    `$viewer-comments', `-symbols', `-strings', `-numbers', `-keyword' --
@@ -900,6 +909,25 @@ FileViewer::md.rule,
 FileViewer::md.table,
 FileViewer::md.html                            { fg: $viewer-comments-fg }
 FileViewer::md.th                              { bold: true }
+
+/* A departure, asked for: the editor's split preview of Markdown and HTML
+   (PreviewView) -- the editor text's ground, the rendered parts in F3's
+   Markup view colours, code tokens in the editor's own. */
+PreviewView                                    { fg: $editor-normal-text-fg; bg: $editor-normal-text-bg; bold: $editor-normal-text-bold; dim: $editor-normal-text-dim; italic: $editor-normal-text-italic; underline: $editor-normal-text-underline; reverse: $editor-normal-text-reverse }
+PreviewView::md.heading                        { fg: $viewer-heading-fg; bold: true }
+PreviewView::md.strong                         { fg: $viewer-symbols-fg; bold: true }
+PreviewView::md.emph                           { italic: true }
+PreviewView::md.strike                         { dim: true }
+PreviewView::md.code                           { fg: $viewer-strings-fg }
+PreviewView::md.code.block                     { fg: $editor-normal-text-fg }
+PreviewView::md.link                           { fg: $viewer-links-fg; underline: true }
+PreviewView::md.image                          { fg: $viewer-numbers-fg }
+PreviewView::md.bullet                         { fg: $viewer-links-fg }
+PreviewView::md.quote                          { fg: $viewer-comments-fg; italic: true }
+PreviewView::md.rule,
+PreviewView::md.table,
+PreviewView::md.html                           { fg: $viewer-comments-fg }
+PreviewView::md.th                             { bold: true }
 
 /* The error box's traceback (ErrorDialog, TraceList) is code, so it is shown
    as the editor shows code: the editor's text and current line, and its

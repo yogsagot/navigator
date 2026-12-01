@@ -23,7 +23,7 @@ from pathlib import Path, PurePosixPath
 from typing import Any
 
 from navkit.capabilities import GLYPHS_UNICODE
-from navkit.events import Event
+from navkit.events import DoubleClickEvent, Event
 from navkit.i18n import tr, tr_n
 from navkit.reactive import bind, effect, reactive
 from navml.widgets.dialog.dialog import Dialog
@@ -51,6 +51,7 @@ from navigator.widgets.editor.commands import (
     CloseFindBar,
     SetFileType,
     ShowFindBar,
+    SwitchPreview,
     ShowReplaceBar,
 )
 from navigator.widgets.editor.file_type_menu import choose_file_type, fill_file_types
@@ -133,6 +134,8 @@ class EditWindow(Window):
         #: Whether the last :meth:`_write` made the file, rather than
         #: writing over one: what :class:`FileSaved` says as ``created``.
         self._created = False
+        #: Where the preview's divider was taken hold of, while it is held.
+        self._preview_grab: int | None = None
         if share is not None:
             # Window > *New view* (not DN's): *share*'s text, its undo history
             # and its save; the copy from another drive is the text's too.
@@ -239,6 +242,8 @@ class EditWindow(Window):
             insert_tabs=editor.insert_tabs,
             line_numbers=editor.line_numbers,
             soft_wrap=editor.soft_wrap,
+            preview=bool(self.preview),
+            preview_width=int(self.preview_width),
             left_margin=editor.margins[0],
             right_margin=editor.margins[1],
             paragraph=editor.margins[2],
@@ -283,6 +288,9 @@ class EditWindow(Window):
         if None not in margins:
             editor.margins = fix_margins(*margins)
         editor.restore_block_place(record.block, record.block_hidden)
+        if record.preview_width is not None:
+            self.preview_width = max(0, record.preview_width)
+        self.preview = bool(record.preview) and self.can_preview()
         if self.follows_file_place:
             place_window(self, record)
         self._put_place(record.line, record.col, record.top, record.left)
@@ -315,6 +323,7 @@ class EditWindow(Window):
             "file_type": editor.file_type,
         }
         state.update({name: bool(getattr(editor, name)) for name in self.DESKTOP_MODES})
+        state.update(preview=bool(self.preview), preview_width=int(self.preview_width))
         return state
 
     def restore_desktop_state(self, state: dict[str, Any]) -> None:
@@ -332,6 +341,10 @@ class EditWindow(Window):
             editor.margins = fix_margins(*margins)
         if isinstance(state.get("marks"), str):
             editor.restore_markers(state["marks"])
+        if isinstance(state.get("preview_width"), int):
+            self.preview_width = max(0, state["preview_width"])
+        if isinstance(state.get("preview"), bool):
+            self.preview = state["preview"] and self.can_preview()
         place = [state.get(key) for key in ("line", "col", "top", "left")]
         if all(isinstance(value, int) for value in place):
             self._put_place(*place)
@@ -556,7 +569,116 @@ class EditWindow(Window):
             return "" if self.editor.has_block else tr("No block is marked")
         if isinstance(command, NewView) and self.smartpad:
             return tr("Not for SmartPad")
+        if isinstance(command, SwitchPreview) and not self.preview and not self.can_preview():
+            return tr("Only for Markdown and HTML files")
         return super().refusal(command)
+
+    # -- Split preview (not DN's) ---------------------------------------------------------
+
+    #: The narrowest the text and the preview may be made by their divider.
+    MIN_PREVIEW = 12
+
+    def can_preview(self) -> bool:
+        """Whether the text is one *Split preview* renders: Markdown or HTML,
+        by the masks F3's *Markup view* goes by."""
+        from navigator.widgets.editor.preview_view import preview_format
+
+        return bool(preview_format(self.editor.path))
+
+    def switch_preview(self) -> None:
+        """Editor > Options > *Split preview*: the rendered text beside the text, or not."""
+        self.preview = not self.preview and self.can_preview()
+
+    def preview_columns(self) -> int:
+        """The preview's width: none while it is off, else :attr:`preview_width`
+        -- half the area while that is 0 -- kept so the text and the preview
+        each have :data:`MIN_PREVIEW` columns, when there is room for both."""
+        if not (self.preview and self.shows_text):
+            return 0
+        room = self.width - 1 - self.area_left - 1
+        if room < 2 * self.MIN_PREVIEW:
+            return max(0, room // 2)
+        wanted = self.preview_width or room // 2
+        return max(self.MIN_PREVIEW, min(room - self.MIN_PREVIEW, wanted))
+
+    def preview_room(self) -> int:
+        """The columns the preview and its divider take from the text."""
+        columns = self.preview_columns()
+        return columns + 1 if columns else 0
+
+    def preview_column(self) -> int:
+        """The divider's column, in the window: just left of the preview."""
+        return self.width - 2 - self.preview_columns()
+
+    def preview_hit(self, x: int, y: int) -> bool:
+        return bool(self.preview_columns()) and x == self.preview_column() and self.area_top <= y < self.height - 1
+
+    def tooltip_at(self, x: int, y: int) -> str:
+        if self.preview_hit(x, y):
+            return "\n".join((tr("Drag to resize the preview"), tr("Double-click to split them evenly")))
+        return super().tooltip_at(x, y)
+
+    async def dispatch_mouse(self, event: Any) -> bool:
+        """The preview's divider before the text or the preview under it."""
+        local = event.translated(-self.x, -self.y)
+        if (
+            event.action == "press" and event.button == "left"
+            and not isinstance(event, DoubleClickEvent)
+            and self.preview_hit(local.x, local.y)
+        ):
+            desktop = getattr(self, "desktop", None) or self.parent
+            if desktop is not None and not self.active and hasattr(desktop, "activate"):
+                desktop.activate(self)
+            self._preview_grab = local.x - self.preview_column()
+            app = self.application
+            if app is not None:
+                app.capture_mouse(self)
+            self.invalidate()
+            return True
+        return await super().dispatch_mouse(event)
+
+    async def on_mouse_click(self, event: Any) -> bool:
+        if self._preview_grab is None:
+            return await super().on_mouse_click(event)
+        if event.action == "release":
+            self._preview_grab = None
+            self.invalidate()
+        elif event.action == "move":
+            # The divider at the pointer: the preview is what is right of it.
+            self.preview_width = max(1, self.width - 2 - (event.x - self._preview_grab))
+        return True
+
+    async def on_double_click(self, event: Any) -> bool:
+        if self._preview_grab is None:
+            return await super().on_double_click(event)
+        self._preview_grab = None
+        app = self.application
+        if app is not None and app.mouse_capture is self:
+            app.release_mouse()
+        self.preview_width = 0
+        self.invalidate()
+        return True
+
+    def render_after(self, surface: Any) -> None:
+        """The preview's divider: a single line from the edit area's top to
+        the bottom frame, joining the frame -- and a line above it, a project
+        window's rule under its tabs, where they meet.  After the frame's
+        own, which would paint over the joins."""
+        super().render_after(surface)
+        if self.preview_columns():
+            column = self.preview_column()
+            _, style = surface.get(column, 0)
+            unicode = self.editor.glyphs >= GLYPHS_UNICODE
+            for row in range(self.area_top, self.height - 1):
+                surface.set_cell(column, row, "│" if unicode else "|", style)
+            joins = {"═": "╤", "─": "┬"} if unicode else {}
+            above, _ = surface.get(column, self.area_top - 1)
+            if above in joins:
+                surface.set_cell(column, self.area_top - 1, joins[above], style)
+            feet = {"═": "╧", "─": "┴"} if unicode else {}
+            below, _ = surface.get(column, self.height - 1)
+            if below in feet:
+                surface.set_cell(column, self.height - 1, feet[below], style)
 
     # -- Window > New view (not DN's) ---------------------------------------------------
 

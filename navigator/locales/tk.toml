@@ -49,7 +49,7 @@ flag = "TM"
 "~A~dd..." = "~G~oşmak..."
 # navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:44, navigator/widgets/drives/links_dialog/links_dialog.nml:61
 "~E~dit..." = "~Ü~ýtgetmek..."
-# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:264 ...
+# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:288 ...
 "~D~elete" = "~P~ozmak"
 # navigator/widgets/drives/host_key_query/host_key_query.nml:11
 "Unknown SSH host" = "Näbelli SSH serweri"
@@ -87,293 +87,297 @@ flag = "TM"
 "~S~ave in keyring" = "~A~çarlar toplumyna ýazmak"
 # navigator/widgets/drives/password_dialog/password_dialog.nml:34
 "Remember the password in the desktop's keyring, so it is not asked again" = "Paroly iş stolunyň açarlar toplumynda ýatda saklamak, gaýtadan soralmaz ýaly"
-# navigator/widgets/editor/edit_window/edit_window.nml:239
+# navigator/widgets/editor/edit_window/edit_window.nml:263
 "~E~ditor" = "~R~edaktor"
-# navigator/widgets/editor/edit_window/edit_window.nml:241
+# navigator/widgets/editor/edit_window/edit_window.nml:265
 "Editing, the file, search, paragraphs and blocks" = "Düzetmek, faýl, gözleg, abzaslar we bloklar"
-# navigator/widgets/editor/edit_window/edit_window.nml:246, navigator/widgets/editor/file_editor/mouse.py:63
+# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:63
 "~U~ndo" = "~Y~zyna al"
-# navigator/widgets/editor/edit_window/edit_window.nml:247, navigator/widgets/editor/file_editor/mouse.py:64
+# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:64
 "R~e~do" = "~G~aýtala"
-# navigator/widgets/editor/edit_window/edit_window.nml:252
+# navigator/widgets/editor/edit_window/edit_window.nml:276
 "C~o~py to..." = "~F~aýla göçürmek..."
-# navigator/widgets/editor/edit_window/edit_window.nml:253
+# navigator/widgets/editor/edit_window/edit_window.nml:277
 "Write the block to a file" = "Bloky faýla ýazmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:254
+# navigator/widgets/editor/edit_window/edit_window.nml:278
 "P~a~ste from..." = "Faý~l~dan goýmak..."
-# navigator/widgets/editor/edit_window/edit_window.nml:255
-"Insert a file's text at the cursor" = "Faýlyň tekstini kursora goýmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:258
-"Delete the selection without copying it to the clipboard" = "Saýlananlary bufere göçürmezden pozmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:266
-"Delete a line, a word or the rest of the line" = "Setiri, sözi ýa-da setiriň galanyny pozmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:267, navigator/widgets/editor/file_editor/mouse.py:70
-"~D~elete line" = "Setiri ~p~ozmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:268, navigator/widgets/editor/file_editor/mouse.py:71
-"Delete ~w~ord left" = "Çepdäki ~s~özi pozmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:269
-"Delete word ri~g~ht" = "Sagdaky sö~z~i pozmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:270
-"Delete from the cursor to the start of the next word" = "Kursordan indiki sözüň başyna çenli pozmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:271
-"Delete to e~n~d of line" = "Setiriň ~a~hyryna çenli pozmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:272
-"Delete from the cursor to the end of the line" = "Kursordan setiriň ahyryna çenli pozmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:273
-"Insert l~i~ne" = "~S~etir goşmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:275, navigator/widgets/shell/main_menu/main_menu.nml:92
-"~F~ile" = "Fa~ý~l"
-# navigator/widgets/editor/edit_window/edit_window.nml:277, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135 ...
-"~O~pen..." = "~A~çmak..."
-# navigator/widgets/editor/edit_window/edit_window.nml:278, navigator/widgets/drives/host_key_query/host_key_query.py:26
-"~S~ave" = "~Ý~azmak"
 # navigator/widgets/editor/edit_window/edit_window.nml:279
-"Save ~a~s..." = "~B~aşgaça ýazmak..."
-# navigator/widgets/editor/edit_window/edit_window.nml:280
-"Save a~l~l..." = "Hemmesini ýaz~m~ak..."
-# navigator/widgets/editor/edit_window/edit_window.nml:282, navigator/widgets/shell/main_menu/main_menu.nml:584
-"New ~v~iew" = "Täze ~g~örnüş"
-# navigator/widgets/editor/edit_window/edit_window.nml:283
-"Open another window on this text" = "Şu tekst bilen ýene bir penjire açmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:287
-"Line en~d~ings" = "Setir ~s~oňlary"
-# navigator/widgets/editor/edit_window/edit_window.nml:289
-"En~c~oding" = "K~o~dirowka"
-# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/shell/main_menu/main_menu.nml:251
-"~P~rint" = "~Ç~ap etmek"
+"Insert a file's text at the cursor" = "Faýlyň tekstini kursora goýmak"
+# navigator/widgets/editor/edit_window/edit_window.nml:282
+"Delete the selection without copying it to the clipboard" = "Saýlananlary bufere göçürmezden pozmak"
+# navigator/widgets/editor/edit_window/edit_window.nml:290
+"Delete a line, a word or the rest of the line" = "Setiri, sözi ýa-da setiriň galanyny pozmak"
+# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:70
+"~D~elete line" = "Setiri ~p~ozmak"
+# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:71
+"Delete ~w~ord left" = "Çepdäki ~s~özi pozmak"
 # navigator/widgets/editor/edit_window/edit_window.nml:293
-"Print ~b~lock" = "B~l~oky çap etmek"
+"Delete word ri~g~ht" = "Sagdaky sö~z~i pozmak"
+# navigator/widgets/editor/edit_window/edit_window.nml:294
+"Delete from the cursor to the start of the next word" = "Kursordan indiki sözüň başyna çenli pozmak"
+# navigator/widgets/editor/edit_window/edit_window.nml:295
+"Delete to e~n~d of line" = "Setiriň ~a~hyryna çenli pozmak"
 # navigator/widgets/editor/edit_window/edit_window.nml:296
-"~M~ain menu" = "~E~sasy menýu"
-# navigator/widgets/editor/edit_window/edit_window.nml:297, navigator/widgets/shell/main_menu/main_menu.nml:314
-"E~x~it" = "Çy~k~mak"
-# navigator/widgets/editor/edit_window/edit_window.nml:298, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
-"~S~earch" = "Gö~z~leg"
-# navigator/widgets/editor/edit_window/edit_window.nml:301
-"Find ~b~ar" = "Gözleg ~z~olagy"
-# navigator/widgets/editor/edit_window/edit_window.nml:302
-"Search as you type, in a bar over the text" = "Tekstiň üstündäki zolakda, ýazýan wagtyňyz gözlemek"
+"Delete from the cursor to the end of the line" = "Kursordan setiriň ahyryna çenli pozmak"
+# navigator/widgets/editor/edit_window/edit_window.nml:297
+"Insert l~i~ne" = "~S~etir goşmak"
+# navigator/widgets/editor/edit_window/edit_window.nml:299, navigator/widgets/shell/main_menu/main_menu.nml:92
+"~F~ile" = "Fa~ý~l"
+# navigator/widgets/editor/edit_window/edit_window.nml:301, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135 ...
+"~O~pen..." = "~A~çmak..."
+# navigator/widgets/editor/edit_window/edit_window.nml:302, navigator/widgets/drives/host_key_query/host_key_query.py:26
+"~S~ave" = "~Ý~azmak"
 # navigator/widgets/editor/edit_window/edit_window.nml:303
-"Replace b~a~r" = "Çalyşmak zo~l~agy"
-# navigator/widgets/editor/edit_window/edit_window.nml:305, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
-"~F~ind..." = "G~ö~zlemek..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/editor/file_editor/mouse.py:75
-"~R~eplace..." = "Ç~a~lyşmak..."
+"Save ~a~s..." = "~B~aşgaça ýazmak..."
+# navigator/widgets/editor/edit_window/edit_window.nml:304
+"Save a~l~l..." = "Hemmesini ýaz~m~ak..."
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:585
+"New ~v~iew" = "Täze ~g~örnüş"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
-"~S~earch again" = "~T~äzeden gözlemek"
-# navigator/widgets/editor/edit_window/edit_window.nml:308
-"Re~v~ersed search" = "T~e~rsine gözlemek"
-# navigator/widgets/editor/edit_window/edit_window.nml:309
-"~G~o to line number..." = "Setir ~b~elgisine geçmek..."
+"Open another window on this text" = "Şu tekst bilen ýene bir penjire açmak"
 # navigator/widgets/editor/edit_window/edit_window.nml:311
-"~M~atching bracket" = "~J~übüt ýaý"
-# navigator/widgets/editor/edit_window/edit_window.nml:312
-"Jump to the bracket that pairs with the one at the cursor" = "Kursordaky ýaý bilen jübüt bolýan ýaýa geçmek"
+"Line en~d~ings" = "Setir ~s~oňlary"
+# navigator/widgets/editor/edit_window/edit_window.nml:313
+"En~c~oding" = "K~o~dirowka"
+# navigator/widgets/editor/edit_window/edit_window.nml:316, navigator/widgets/shell/main_menu/main_menu.nml:251
+"~P~rint" = "~Ç~ap etmek"
 # navigator/widgets/editor/edit_window/edit_window.nml:317
-"Pla~c~e marker" = "Belg~i~ goýmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:319
-"Keep the cursor's place as one of nine markers" = "Kursoryň ýerini dokuz belginiň biri hökmünde saklamak"
-# navigator/widgets/editor/edit_window/edit_window.nml:320, navigator/widgets/editor/edit_window/edit_window.nml:341
-"Marker ~1~" = "Belgi ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:321
-"Keep the cursor's place as marker 1" = "Kursoryň ýerini 1-nji belgi hökmünde saklamak"
-# navigator/widgets/editor/edit_window/edit_window.nml:322, navigator/widgets/editor/edit_window/edit_window.nml:343
-"Marker ~2~" = "Belgi ~2~"
-# navigator/widgets/editor/edit_window/edit_window.nml:323
-"Keep the cursor's place as marker 2" = "Kursoryň ýerini 2-nji belgi hökmünde saklamak"
-# navigator/widgets/editor/edit_window/edit_window.nml:324, navigator/widgets/editor/edit_window/edit_window.nml:345
-"Marker ~3~" = "Belgi ~3~"
+"Print ~b~lock" = "B~l~oky çap etmek"
+# navigator/widgets/editor/edit_window/edit_window.nml:320
+"~M~ain menu" = "~E~sasy menýu"
+# navigator/widgets/editor/edit_window/edit_window.nml:321, navigator/widgets/shell/main_menu/main_menu.nml:315
+"E~x~it" = "Çy~k~mak"
+# navigator/widgets/editor/edit_window/edit_window.nml:322, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
+"~S~earch" = "Gö~z~leg"
 # navigator/widgets/editor/edit_window/edit_window.nml:325
-"Keep the cursor's place as marker 3" = "Kursoryň ýerini 3-nji belgi hökmünde saklamak"
-# navigator/widgets/editor/edit_window/edit_window.nml:326, navigator/widgets/editor/edit_window/edit_window.nml:347
-"Marker ~4~" = "Belgi ~4~"
+"Find ~b~ar" = "Gözleg ~z~olagy"
+# navigator/widgets/editor/edit_window/edit_window.nml:326
+"Search as you type, in a bar over the text" = "Tekstiň üstündäki zolakda, ýazýan wagtyňyz gözlemek"
 # navigator/widgets/editor/edit_window/edit_window.nml:327
-"Keep the cursor's place as marker 4" = "Kursoryň ýerini 4-nji belgi hökmünde saklamak"
-# navigator/widgets/editor/edit_window/edit_window.nml:328, navigator/widgets/editor/edit_window/edit_window.nml:349
-"Marker ~5~" = "Belgi ~5~"
-# navigator/widgets/editor/edit_window/edit_window.nml:329
-"Keep the cursor's place as marker 5" = "Kursoryň ýerini 5-nji belgi hökmünde saklamak"
-# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/edit_window/edit_window.nml:351
-"Marker ~6~" = "Belgi ~6~"
+"Replace b~a~r" = "Çalyşmak zo~l~agy"
+# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
+"~F~ind..." = "G~ö~zlemek..."
+# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:75
+"~R~eplace..." = "Ç~a~lyşmak..."
 # navigator/widgets/editor/edit_window/edit_window.nml:331
-"Keep the cursor's place as marker 6" = "Kursoryň ýerini 6-njy belgi hökmünde saklamak"
-# navigator/widgets/editor/edit_window/edit_window.nml:332, navigator/widgets/editor/edit_window/edit_window.nml:353
-"Marker ~7~" = "Belgi ~7~"
+"~S~earch again" = "~T~äzeden gözlemek"
+# navigator/widgets/editor/edit_window/edit_window.nml:332
+"Re~v~ersed search" = "T~e~rsine gözlemek"
 # navigator/widgets/editor/edit_window/edit_window.nml:333
-"Keep the cursor's place as marker 7" = "Kursoryň ýerini 7-nji belgi hökmünde saklamak"
-# navigator/widgets/editor/edit_window/edit_window.nml:334, navigator/widgets/editor/edit_window/edit_window.nml:355
-"Marker ~8~" = "Belgi ~8~"
+"~G~o to line number..." = "Setir ~b~elgisine geçmek..."
 # navigator/widgets/editor/edit_window/edit_window.nml:335
-"Keep the cursor's place as marker 8" = "Kursoryň ýerini 8-nji belgi hökmünde saklamak"
-# navigator/widgets/editor/edit_window/edit_window.nml:336, navigator/widgets/editor/edit_window/edit_window.nml:357
-"Marker ~9~" = "Belgi ~9~"
-# navigator/widgets/editor/edit_window/edit_window.nml:337
-"Keep the cursor's place as marker 9" = "Kursoryň ýerini 9-njy belgi hökmünde saklamak"
-# navigator/widgets/editor/edit_window/edit_window.nml:338
-"G~o~ to marker" = "Belgä geç~m~ek"
-# navigator/widgets/editor/edit_window/edit_window.nml:340
-"Take the cursor back to a place kept as a marker" = "Kursory belgi hökmünde saklanan ýere gaýtarmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:342
-"Take the cursor back to marker 1" = "Kursory 1-nji belgä gaýtarmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:344
-"Take the cursor back to marker 2" = "Kursory 2-nji belgä gaýtarmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:346
-"Take the cursor back to marker 3" = "Kursory 3-nji belgä gaýtarmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:348
-"Take the cursor back to marker 4" = "Kursory 4-nji belgä gaýtarmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:350
-"Take the cursor back to marker 5" = "Kursory 5-nji belgä gaýtarmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:352
-"Take the cursor back to marker 6" = "Kursory 6-njy belgä gaýtarmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:354
-"Take the cursor back to marker 7" = "Kursory 7-nji belgä gaýtarmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:356
-"Take the cursor back to marker 8" = "Kursory 8-nji belgä gaýtarmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:358
-"Take the cursor back to marker 9" = "Kursory 9-njy belgä gaýtarmak"
+"~M~atching bracket" = "~J~übüt ýaý"
+# navigator/widgets/editor/edit_window/edit_window.nml:336
+"Jump to the bracket that pairs with the one at the cursor" = "Kursordaky ýaý bilen jübüt bolýan ýaýa geçmek"
+# navigator/widgets/editor/edit_window/edit_window.nml:341
+"Pla~c~e marker" = "Belg~i~ goýmak"
+# navigator/widgets/editor/edit_window/edit_window.nml:343
+"Keep the cursor's place as one of nine markers" = "Kursoryň ýerini dokuz belginiň biri hökmünde saklamak"
+# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
+"Marker ~1~" = "Belgi ~1~"
+# navigator/widgets/editor/edit_window/edit_window.nml:345
+"Keep the cursor's place as marker 1" = "Kursoryň ýerini 1-nji belgi hökmünde saklamak"
+# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
+"Marker ~2~" = "Belgi ~2~"
+# navigator/widgets/editor/edit_window/edit_window.nml:347
+"Keep the cursor's place as marker 2" = "Kursoryň ýerini 2-nji belgi hökmünde saklamak"
+# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
+"Marker ~3~" = "Belgi ~3~"
+# navigator/widgets/editor/edit_window/edit_window.nml:349
+"Keep the cursor's place as marker 3" = "Kursoryň ýerini 3-nji belgi hökmünde saklamak"
+# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
+"Marker ~4~" = "Belgi ~4~"
+# navigator/widgets/editor/edit_window/edit_window.nml:351
+"Keep the cursor's place as marker 4" = "Kursoryň ýerini 4-nji belgi hökmünde saklamak"
+# navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
+"Marker ~5~" = "Belgi ~5~"
+# navigator/widgets/editor/edit_window/edit_window.nml:353
+"Keep the cursor's place as marker 5" = "Kursoryň ýerini 5-nji belgi hökmünde saklamak"
+# navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
+"Marker ~6~" = "Belgi ~6~"
+# navigator/widgets/editor/edit_window/edit_window.nml:355
+"Keep the cursor's place as marker 6" = "Kursoryň ýerini 6-njy belgi hökmünde saklamak"
+# navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
+"Marker ~7~" = "Belgi ~7~"
+# navigator/widgets/editor/edit_window/edit_window.nml:357
+"Keep the cursor's place as marker 7" = "Kursoryň ýerini 7-nji belgi hökmünde saklamak"
+# navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
+"Marker ~8~" = "Belgi ~8~"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
-"Pa~r~agraph" = "~A~bzas"
-# navigator/widgets/editor/edit_window/edit_window.nml:361, navigator/widgets/editor/edit_window/edit_window.nml:373
-"~J~ustify" = "~D~eňlemek"
+"Keep the cursor's place as marker 8" = "Kursoryň ýerini 8-nji belgi hökmünde saklamak"
+# navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
+"Marker ~9~" = "Belgi ~9~"
+# navigator/widgets/editor/edit_window/edit_window.nml:361
+"Keep the cursor's place as marker 9" = "Kursoryň ýerini 9-njy belgi hökmünde saklamak"
 # navigator/widgets/editor/edit_window/edit_window.nml:362
-"Justify the block's paragraph to both margins" = "Blokuň abzasyny iki gyra boýunça deňlemek"
-# navigator/widgets/editor/edit_window/edit_window.nml:363, navigator/widgets/editor/edit_window/edit_window.nml:375
-"~R~ight" = "~S~aga"
-# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:377
-"~L~eft" = "Ç~e~pe"
-# navigator/widgets/editor/edit_window/edit_window.nml:365, navigator/widgets/editor/edit_window/edit_window.nml:379
-"~C~enter" = "~O~rta"
+"G~o~ to marker" = "Belgä geç~m~ek"
+# navigator/widgets/editor/edit_window/edit_window.nml:364
+"Take the cursor back to a place kept as a marker" = "Kursory belgi hökmünde saklanan ýere gaýtarmak"
+# navigator/widgets/editor/edit_window/edit_window.nml:366
+"Take the cursor back to marker 1" = "Kursory 1-nji belgä gaýtarmak"
+# navigator/widgets/editor/edit_window/edit_window.nml:368
+"Take the cursor back to marker 2" = "Kursory 2-nji belgä gaýtarmak"
 # navigator/widgets/editor/edit_window/edit_window.nml:370
-"Current li~n~e" = "~H~äzirki setir"
+"Take the cursor back to marker 3" = "Kursory 3-nji belgä gaýtarmak"
 # navigator/widgets/editor/edit_window/edit_window.nml:372
-"Format the cursor's line alone" = "Diňe kursoryň setirini formatlamak"
+"Take the cursor back to marker 4" = "Kursory 4-nji belgä gaýtarmak"
 # navigator/widgets/editor/edit_window/edit_window.nml:374
-"Justify the cursor's line to both margins" = "Kursoryň setirini iki gyra boýunça deňlemek"
+"Take the cursor back to marker 5" = "Kursory 5-nji belgä gaýtarmak"
 # navigator/widgets/editor/edit_window/edit_window.nml:376
-"Put the cursor's line against the right margin" = "Kursoryň setirini sag gyra goýmak"
+"Take the cursor back to marker 6" = "Kursory 6-njy belgä gaýtarmak"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Put the cursor's line at the left margin" = "Kursoryň setirini çep gyra goýmak"
+"Take the cursor back to marker 7" = "Kursory 7-nji belgä gaýtarmak"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"Center the cursor's line between the margins" = "Kursoryň setirini gyralaryň ortasyna goýmak"
+"Take the cursor back to marker 8" = "Kursory 8-nji belgä gaýtarmak"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"~M~argins..." = "~G~yralar..."
-# navigator/widgets/editor/edit_window/edit_window.nml:383, navigator/widgets/editor/edit_window/edit_window.nml:432, navigator/widgets/editor/edit_window/edit_window.nml:437 ...
-"~B~lock" = "~B~lok"
-# navigator/widgets/editor/edit_window/edit_window.nml:388
-"Mar~k~ start" = "Blokuň ~b~aşy"
-# navigator/widgets/editor/edit_window/edit_window.nml:389
-"Begin the block at the cursor" = "Bloky kursordan başlamak"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Mark ~e~nd" = "Blokuň ~a~hyry"
-# navigator/widgets/editor/edit_window/edit_window.nml:391
-"End the block at the cursor" = "Bloky kursorda gutarmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Mark ~w~ord" = "~S~özi bellemek"
-# navigator/widgets/editor/edit_window/edit_window.nml:393
-"Mark the word at the cursor as the block" = "Kursordaky sözi blok hökmünde bellemek"
+"Take the cursor back to marker 9" = "Kursory 9-njy belgä gaýtarmak"
+# navigator/widgets/editor/edit_window/edit_window.nml:383
+"Pa~r~agraph" = "~A~bzas"
+# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:397
+"~J~ustify" = "~D~eňlemek"
+# navigator/widgets/editor/edit_window/edit_window.nml:386
+"Justify the block's paragraph to both margins" = "Blokuň abzasyny iki gyra boýunça deňlemek"
+# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:399
+"~R~ight" = "~S~aga"
+# navigator/widgets/editor/edit_window/edit_window.nml:388, navigator/widgets/editor/edit_window/edit_window.nml:401
+"~L~eft" = "Ç~e~pe"
+# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:403
+"~C~enter" = "~O~rta"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"Mark li~n~e" = "Setiri be~l~lemek"
-# navigator/widgets/editor/edit_window/edit_window.nml:395
-"Mark the cursor's line as the block" = "Kursoryň setirini blok hökmünde bellemek"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"~G~o to block start" = "Blokuň başyna ~g~eçmek"
+"Current li~n~e" = "~H~äzirki setir"
+# navigator/widgets/editor/edit_window/edit_window.nml:396
+"Format the cursor's line alone" = "Diňe kursoryň setirini formatlamak"
 # navigator/widgets/editor/edit_window/edit_window.nml:398
-"Take the cursor to where the block begins" = "Kursory blok başlanýan ýere eltmek"
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Go to block en~d~" = "Blokuň ahyryna geç~m~ek"
+"Justify the cursor's line to both margins" = "Kursoryň setirini iki gyra boýunça deňlemek"
 # navigator/widgets/editor/edit_window/edit_window.nml:400
-"Take the cursor to where the block ends" = "Kursory blok gutarýan ýere eltmek"
+"Put the cursor's line against the right margin" = "Kursoryň setirini sag gyra goýmak"
 # navigator/widgets/editor/edit_window/edit_window.nml:402
-"~M~ove" = "Süýşü~r~mek"
+"Put the cursor's line at the left margin" = "Kursoryň setirini çep gyra goýmak"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"~I~ndent" = "~I~çerik"
-# navigator/widgets/editor/edit_window/edit_window.nml:405
-"~U~nindent" = "Içerigi aý~y~rmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:407
-"~H~ide/show block" = "Bl~o~ky gizlemek/görkezmek"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"Hide the marked block, or show it again" = "Bellenen bloky gizlemek ýa-da gaýtadan görkezmek"
-# navigator/widgets/editor/edit_window/edit_window.nml:410
-"U~p~percase" = "Baş ~h~arplar"
-# navigator/widgets/editor/edit_window/edit_window.nml:411, navigator/widgets/editor/edit_window/edit_window.nml:433
-"~L~owercase" = "Kiçi har~p~lar"
+"Center the cursor's line between the margins" = "Kursoryň setirini gyralaryň ortasyna goýmak"
+# navigator/widgets/editor/edit_window/edit_window.nml:406
+"~M~argins..." = "~G~yralar..."
+# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/editor/edit_window/edit_window.nml:461 ...
+"~B~lock" = "~B~lok"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Capi~t~alize" = "~U~ly harp bilen"
+"Mar~k~ start" = "Blokuň ~b~aşy"
+# navigator/widgets/editor/edit_window/edit_window.nml:413
+"Begin the block at the cursor" = "Bloky kursordan başlamak"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"~S~ort" = "~T~ertiplemek"
+"Mark ~e~nd" = "Blokuň ~a~hyry"
 # navigator/widgets/editor/edit_window/edit_window.nml:415
-"Sort the lines by the column block" = "Setirleri sütün bloky boýunça tertiplemek"
+"End the block at the cursor" = "Bloky kursorda gutarmak"
+# navigator/widgets/editor/edit_window/edit_window.nml:416
+"Mark ~w~ord" = "~S~özi bellemek"
 # navigator/widgets/editor/edit_window/edit_window.nml:417
-"C~a~lculate sum" = "~J~emi hasaplamak"
+"Mark the word at the cursor as the block" = "Kursordaky sözi blok hökmünde bellemek"
 # navigator/widgets/editor/edit_window/edit_window.nml:418
-"Add up the column block's numbers; the sum goes to the clipboard" = "Sütün blokundaky sanlary goşmak; jemi bufere düşýär"
+"Mark li~n~e" = "Setiri be~l~lemek"
 # navigator/widgets/editor/edit_window/edit_window.nml:419
-"~M~isc" = "~D~ürli"
+"Mark the cursor's line as the block" = "Kursoryň setirini blok hökmünde bellemek"
 # navigator/widgets/editor/edit_window/edit_window.nml:421
-"Insert ~d~ate" = "~S~ene goýmak"
+"~G~o to block start" = "Blokuň başyna ~g~eçmek"
 # navigator/widgets/editor/edit_window/edit_window.nml:422
-"Insert ~t~ime" = "~W~agt goýmak"
+"Take the cursor to where the block begins" = "Kursory blok başlanýan ýere eltmek"
 # navigator/widgets/editor/edit_window/edit_window.nml:423
-"Du~p~licate line" = "Setiri ~k~opyýalamak"
-# navigator/widgets/editor/edit_window/edit_window.nml:424, navigator/widgets/shell/main_menu/main_menu.nml:376
-"Character ta~b~le" = "Nyşanlar ~t~ablisasy"
-# navigator/widgets/editor/edit_window/edit_window.nml:425
-"Line Dra~w~ing" = "Çyzyk ç~y~zmak"
+"Go to block en~d~" = "Blokuň ahyryna geç~m~ek"
+# navigator/widgets/editor/edit_window/edit_window.nml:424
+"Take the cursor to where the block ends" = "Kursory blok gutarýan ýere eltmek"
 # navigator/widgets/editor/edit_window/edit_window.nml:426
-"Draw lines with the arrow keys: off, single, double" = "Peýkam düwmeleri bilen çyzyk çyzmak: öçük, ýeke, goşa"
+"~M~ove" = "Süýşü~r~mek"
 # navigator/widgets/editor/edit_window/edit_window.nml:428
-"~U~ppercase" = "~B~aş harplar"
-# navigator/widgets/editor/edit_window/edit_window.nml:430, navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:440
-"~W~ord" = "~S~öz"
-# navigator/widgets/editor/edit_window/edit_window.nml:431, navigator/widgets/editor/edit_window/edit_window.nml:436, navigator/widgets/editor/edit_window/edit_window.nml:441
-"~L~ine" = "S~e~tir"
-# navigator/widgets/editor/edit_window/edit_window.nml:438, navigator/widgets/editor/file_editor/mouse.py:83
-"~C~apitalize" = "~U~ly harp bilen"
+"~I~ndent" = "~I~çerik"
+# navigator/widgets/editor/edit_window/edit_window.nml:429
+"~U~nindent" = "Içerigi aý~y~rmak"
+# navigator/widgets/editor/edit_window/edit_window.nml:431
+"~H~ide/show block" = "Bl~o~ky gizlemek/görkezmek"
+# navigator/widgets/editor/edit_window/edit_window.nml:432
+"Hide the marked block, or show it again" = "Bellenen bloky gizlemek ýa-da gaýtadan görkezmek"
+# navigator/widgets/editor/edit_window/edit_window.nml:434
+"U~p~percase" = "Baş ~h~arplar"
+# navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:457
+"~L~owercase" = "Kiçi har~p~lar"
+# navigator/widgets/editor/edit_window/edit_window.nml:436
+"Capi~t~alize" = "~U~ly harp bilen"
+# navigator/widgets/editor/edit_window/edit_window.nml:438
+"~S~ort" = "~T~ertiplemek"
+# navigator/widgets/editor/edit_window/edit_window.nml:439
+"Sort the lines by the column block" = "Setirleri sütün bloky boýunça tertiplemek"
+# navigator/widgets/editor/edit_window/edit_window.nml:441
+"C~a~lculate sum" = "~J~emi hasaplamak"
+# navigator/widgets/editor/edit_window/edit_window.nml:442
+"Add up the column block's numbers; the sum goes to the clipboard" = "Sütün blokundaky sanlary goşmak; jemi bufere düşýär"
 # navigator/widgets/editor/edit_window/edit_window.nml:443
-"Optio~n~s" = "Parame~t~rler"
+"~M~isc" = "~D~ürli"
 # navigator/widgets/editor/edit_window/edit_window.nml:445
-"~B~ackspace indents" = "Backspace ~i~çerik"
+"Insert ~d~ate" = "~S~ene goýmak"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"Backspace at a line's start goes back to an indent above" = "Setiriň başyndaky Backspace ýokardaky içerige gaýdýar"
+"Insert ~t~ime" = "~W~agt goýmak"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"AutoB~r~ackets" = "Awto~ý~aýlar"
-# navigator/widgets/editor/edit_window/edit_window.nml:448
-"Auto~i~ndent" = "~A~wtoiçerik"
+"Du~p~licate line" = "Setiri ~k~opyýalamak"
+# navigator/widgets/editor/edit_window/edit_window.nml:448, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "Nyşanlar ~t~ablisasy"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"~A~uto wrap" = "Awto~g~eçirme"
-# navigator/widgets/editor/edit_window/edit_window.nml:450, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "Geçirende ~d~eňlemek"
-# navigator/widgets/editor/edit_window/edit_window.nml:451
-"Widen a wrapped line to the margin" = "Geçirilen setiri gyra çenli giňeltmek"
-# navigator/widgets/editor/edit_window/edit_window.nml:452, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "~W~ertikal bloklar"
-# navigator/widgets/editor/edit_window/edit_window.nml:453
-"Mark column blocks instead of line ones" = "Setir bloklarynyň ýerine sütün bloklaryny bellemek"
-# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "~O~ptimal doldurma"
-# navigator/widgets/editor/edit_window/edit_window.nml:455
-"Write blanks as tabs where they reach a tab stop" = "Tab duralgasyna ýetýän boşluklary tab hökmünde ýazmak"
-# navigator/widgets/editor/edit_window/edit_window.nml:457
-"~T~ab characters" = "~T~ab nyşanlary"
-# navigator/widgets/editor/edit_window/edit_window.nml:458
-"Tab types tab characters, not spaces" = "Tab boşluk däl-de, tab nyşanyny ýazýar"
-# navigator/widgets/editor/edit_window/edit_window.nml:460
-"Soft ~w~rap" = "Ý~u~mşak geçirme"
-# navigator/widgets/editor/edit_window/edit_window.nml:461
-"Show long lines wrapped at the edge, the text unchanged" = "Uzyn setirleri gyrada geçirip görkezmek, tekst üýtgemeýär"
-# navigator/widgets/editor/edit_window/edit_window.nml:463
-"Line ~n~umbers" = "Setir ~b~elgileri"
-# navigator/widgets/editor/edit_window/edit_window.nml:464
-"Number the lines in a gutter beside the text" = "Setirleri tekstiň gapdalyndaky zolakda belgilemek"
-# navigator/widgets/editor/edit_window/edit_window.nml:465
-"Current ~l~ine highlight" = "Häzirki ~s~etiri bölmek"
-# navigator/widgets/editor/edit_window/edit_window.nml:466
-"Current ~c~olumn highlight" = "~H~äzirki sütüni bölmek"
+"Line Dra~w~ing" = "Çyzyk ç~y~zmak"
+# navigator/widgets/editor/edit_window/edit_window.nml:450
+"Draw lines with the arrow keys: off, single, double" = "Peýkam düwmeleri bilen çyzyk çyzmak: öçük, ýeke, goşa"
+# navigator/widgets/editor/edit_window/edit_window.nml:452
+"~U~ppercase" = "~B~aş harplar"
+# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/editor/edit_window/edit_window.nml:459, navigator/widgets/editor/edit_window/edit_window.nml:464
+"~W~ord" = "~S~öz"
+# navigator/widgets/editor/edit_window/edit_window.nml:455, navigator/widgets/editor/edit_window/edit_window.nml:460, navigator/widgets/editor/edit_window/edit_window.nml:465
+"~L~ine" = "S~e~tir"
+# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/file_editor/mouse.py:83
+"~C~apitalize" = "~U~ly harp bilen"
 # navigator/widgets/editor/edit_window/edit_window.nml:467
-"Syntax ~h~ighlight" = "Si~n~taksisi bölmek"
+"Optio~n~s" = "Parame~t~rler"
 # navigator/widgets/editor/edit_window/edit_window.nml:469
+"~B~ackspace indents" = "Backspace ~i~çerik"
+# navigator/widgets/editor/edit_window/edit_window.nml:470
+"Backspace at a line's start goes back to an indent above" = "Setiriň başyndaky Backspace ýokardaky içerige gaýdýar"
+# navigator/widgets/editor/edit_window/edit_window.nml:471
+"AutoB~r~ackets" = "Awto~ý~aýlar"
+# navigator/widgets/editor/edit_window/edit_window.nml:472
+"Auto~i~ndent" = "~A~wtoiçerik"
+# navigator/widgets/editor/edit_window/edit_window.nml:473
+"~A~uto wrap" = "Awto~g~eçirme"
+# navigator/widgets/editor/edit_window/edit_window.nml:474, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "Geçirende ~d~eňlemek"
+# navigator/widgets/editor/edit_window/edit_window.nml:475
+"Widen a wrapped line to the margin" = "Geçirilen setiri gyra çenli giňeltmek"
+# navigator/widgets/editor/edit_window/edit_window.nml:476, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "~W~ertikal bloklar"
+# navigator/widgets/editor/edit_window/edit_window.nml:477
+"Mark column blocks instead of line ones" = "Setir bloklarynyň ýerine sütün bloklaryny bellemek"
+# navigator/widgets/editor/edit_window/edit_window.nml:478, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "~O~ptimal doldurma"
+# navigator/widgets/editor/edit_window/edit_window.nml:479
+"Write blanks as tabs where they reach a tab stop" = "Tab duralgasyna ýetýän boşluklary tab hökmünde ýazmak"
+# navigator/widgets/editor/edit_window/edit_window.nml:481
+"~T~ab characters" = "~T~ab nyşanlary"
+# navigator/widgets/editor/edit_window/edit_window.nml:482
+"Tab types tab characters, not spaces" = "Tab boşluk däl-de, tab nyşanyny ýazýar"
+# navigator/widgets/editor/edit_window/edit_window.nml:484
+"Soft ~w~rap" = "Ý~u~mşak geçirme"
+# navigator/widgets/editor/edit_window/edit_window.nml:485
+"Show long lines wrapped at the edge, the text unchanged" = "Uzyn setirleri gyrada geçirip görkezmek, tekst üýtgemeýär"
+# navigator/widgets/editor/edit_window/edit_window.nml:487
+"Split ~p~review" = "D~e~slapky görnüş ýanynda"
+# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/option_items.py:116
+"Show a Markdown or HTML text rendered beside itself" = "Markdown ýa-da HTML tekstini işlenen görnüşde ýanynda görkezmek"
+# navigator/widgets/editor/edit_window/edit_window.nml:490
+"Line ~n~umbers" = "Setir ~b~elgileri"
+# navigator/widgets/editor/edit_window/edit_window.nml:491
+"Number the lines in a gutter beside the text" = "Setirleri tekstiň gapdalyndaky zolakda belgilemek"
+# navigator/widgets/editor/edit_window/edit_window.nml:492
+"Current ~l~ine highlight" = "Häzirki ~s~etiri bölmek"
+# navigator/widgets/editor/edit_window/edit_window.nml:493
+"Current ~c~olumn highlight" = "~H~äzirki sütüni bölmek"
+# navigator/widgets/editor/edit_window/edit_window.nml:494
+"Syntax ~h~ighlight" = "Si~n~taksisi bölmek"
+# navigator/widgets/editor/edit_window/edit_window.nml:496
 "Show hi~d~den characters" = "Gi~z~lin nyşanlary görkezmek"
-# navigator/widgets/editor/edit_window/edit_window.nml:474
+# navigator/widgets/editor/edit_window/edit_window.nml:501
 "File t~y~pe" = "Faýlyň gö~r~nüşi"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Çalyşmak"
@@ -835,7 +839,7 @@ flag = "TM"
 "Give this answer for every file that is already there" = "Eýýäm bar bolan her faýl üçin şu jogaby bermek"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "Ü~s~tüne ýaz"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:648, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
 "A~p~pend" = "~G~oşmak"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "~A~t çalyş"
@@ -933,7 +937,7 @@ flag = "TM"
 "Classic ~t~etris" = "K~l~assiki tetris"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:50
 "Penti~x~" = "Penti~x~"
-# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:481
+# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:482
 "~O~ptions" = "~P~arametrler"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:66
 "~P~iece preview" = "Indiki ~f~igura"
@@ -941,7 +945,7 @@ flag = "TM"
 "Show the next piece (it scores less)" = "Indiki figurany görkezmek (utuk azrak)"
 # navigator/widgets/game/game_window/game_window.nml:22
 "Navigator's game" = "Navigator oýny"
-# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:458
+# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:459
 "~N~ew" = "~T~äze"
 # navigator/widgets/game/game_window/game_window.nml:76, navigator/widgets/game/game_window/game_window.nml:107
 "~S~etup" = "~S~azlamak"
@@ -995,7 +999,7 @@ flag = "TM"
 "~L~abel" = "~A~dy"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "Sütünleri sazlamak"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:99, navigator/widgets/editor/option_items.py:135 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
 "Show" = "Görkez"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "~Ö~lçeg"
@@ -1805,13 +1809,13 @@ flag = "TM"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "F3 haýsy faýllary işläp görkezýär: sahypa, surat, tablisa, agaç ýa-da maglumat bazasy hökmünde"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Faýl panelleri nähili işleýär we görünýär"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:520
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
 "What the information panel (Ctrl+L) shows" = "Maglumat paneli (Ctrl+L) näme görkezýär"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:523
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
 "How a new file manager's panels start" = "Täze faýl dolandyryjysynyň panelleri nähili başlaýar"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Paneliň diskde, Find: sanawynda we arhiwde görkezýän sütünleri"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:529
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
 "Which files the panels show in which colour" = "Paneller haýsy faýllary haýsy reňkde görkezýär"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Uzak baglanyşyklar: saklamak, garaşmak wagty, boş baglanyşyklar we üýtgän faýllar"
@@ -2045,7 +2049,7 @@ flag = "TM"
 "The word read as two's complement; unticked, unsigned" = "Söz goşmaça kod hökmünde okalýar; bellenmese, alamatsyz"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:385
 "Click a bit, or Space on it, to flip it" = "Biti öwürmek üçin ony basyň ýa-da üstünde Space basyň"
-# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:370
+# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:371
 "~C~alculator" = "Ka~l~kulýator"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:391
 "The calculator's faces, copying its value and closing it" = "Kalkulýatoryň görnüşleri, bahasyny göçürmek we ýapmak"
@@ -2127,7 +2131,7 @@ flag = "TM"
 "Navigator?" = "Navigator?"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "Mundan beýläk soramazdan çykmak (Parametrler > Tassyklamalar)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
 "~O~pen" = "~A~çmak"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "Programma barada, ekran goragçysy, SmartPad, sebet we oýun"
@@ -2203,7 +2207,7 @@ flag = "TM"
 "Pro~j~ects" = "Taslamalar"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Bukjany taslama hökmünde açmak: onuň agajy we faýllary bölümlerde"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:602
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:603
 "~L~ist..." = "~S~anaw..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Öň açylan taslamalar, iň täzesi birinji"
@@ -2339,281 +2343,281 @@ flag = "TM"
 "Delete single file" = "Bir faýly pozmak"
 # navigator/widgets/shell/main_menu/main_menu.nml:309
 "Delete the file at the cursor, not the selection" = "Saýlawy däl, kursordaky faýly pozmak"
-# navigator/widgets/shell/main_menu/main_menu.nml:311
+# navigator/widgets/shell/main_menu/main_menu.nml:312
 "Execute ~O~S command" = "OS buýrugyny ~ý~erine ýetirmek"
-# navigator/widgets/shell/main_menu/main_menu.nml:313
+# navigator/widgets/shell/main_menu/main_menu.nml:314
 "Type a command in a box and run it" = "Buýrugy gutuda ýazyp, ýerine ýetirmek"
-# navigator/widgets/shell/main_menu/main_menu.nml:316
+# navigator/widgets/shell/main_menu/main_menu.nml:317
 "~D~isk" = "~D~isk"
-# navigator/widgets/shell/main_menu/main_menu.nml:319
-"The directory tree, volumes and the Trash" = "Bukjalar agajy, göwrümler we sebet"
 # navigator/widgets/shell/main_menu/main_menu.nml:320
+"The directory tree, volumes and the Trash" = "Bukjalar agajy, göwrümler we sebet"
+# navigator/widgets/shell/main_menu/main_menu.nml:321
 "~D~irectory tree" = "~B~ukjalar agajy"
-# navigator/widgets/shell/main_menu/main_menu.nml:322, navigator/widgets/shell/volumes_window/volumes_window.nml:201
+# navigator/widgets/shell/main_menu/main_menu.nml:323, navigator/widgets/shell/volumes_window/volumes_window.nml:201
 "~V~olumes" = "~G~öwrümler"
-# navigator/widgets/shell/main_menu/main_menu.nml:324
+# navigator/widgets/shell/main_menu/main_menu.nml:325
 "Disks and partitions: mount, unmount and eject them" = "Diskler we bölümler: birikdirmek, aýyrmak we çykarmak"
-# navigator/widgets/shell/main_menu/main_menu.nml:328
+# navigator/widgets/shell/main_menu/main_menu.nml:329
 "~M~ount image" = "~K~eşbi birikdirmek"
-# navigator/widgets/shell/main_menu/main_menu.nml:330
-"The .iso or .img at the cursor: attached read-only, mounted and opened" = "Kursordaky .iso ýa-da .img: diňe okamak üçin birikdirilip açylýar"
 # navigator/widgets/shell/main_menu/main_menu.nml:331
+"The .iso or .img at the cursor: attached read-only, mounted and opened" = "Kursordaky .iso ýa-da .img: diňe okamak üçin birikdirilip açylýar"
+# navigator/widgets/shell/main_menu/main_menu.nml:332
 "~U~nmount image" = "Keşbi ~a~ýyrmak"
-# navigator/widgets/shell/main_menu/main_menu.nml:333
+# navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Paneliň durýan ýa-da kursordaky disk keşbi: aýrylyp bölünýär"
-# navigator/widgets/shell/main_menu/main_menu.nml:335
+# navigator/widgets/shell/main_menu/main_menu.nml:336
 "Directory ~s~izes" = "Bukjalaryň ~ö~lçegleri"
-# navigator/widgets/shell/main_menu/main_menu.nml:337
+# navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "Paneliň bukjasynyň aşagynda ýeri näme eýeleýär, iň ulusy birinji"
-# navigator/widgets/shell/main_menu/main_menu.nml:341, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
 "~T~rash" = "~S~ebet"
-# navigator/widgets/shell/main_menu/main_menu.nml:343
+# navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "S~e~bedi boşatmak"
-# navigator/widgets/shell/main_menu/main_menu.nml:345, navigator/widgets/shell/root_mark.py:59
+# navigator/widgets/shell/main_menu/main_menu.nml:346, navigator/widgets/shell/root_mark.py:59
 "~U~tilities" = "~G~urallar"
-# navigator/widgets/shell/main_menu/main_menu.nml:348
-"Calculator, calendar, remote links, the user menu and histories" = "Kalkulýator, senenama, uzak baglanyşyklar, ulanyjy menýusy we taryhlar"
 # navigator/widgets/shell/main_menu/main_menu.nml:349
+"Calculator, calendar, remote links, the user menu and histories" = "Kalkulýator, senenama, uzak baglanyşyklar, ulanyjy menýusy we taryhlar"
+# navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "Ulgam ~b~arada maglumat"
-# navigator/widgets/shell/main_menu/main_menu.nml:354
+# navigator/widgets/shell/main_menu/main_menu.nml:355
 "~P~rocess list" = "~P~rosesler sanawy"
-# navigator/widgets/shell/main_menu/main_menu.nml:356
+# navigator/widgets/shell/main_menu/main_menu.nml:357
 "The running processes: sort them, see one, send it a signal" = "Işleýän prosesler: tertiplemek, birini görmek, oňa signal ibermek"
-# navigator/widgets/shell/main_menu/main_menu.nml:360, navigator/widgets/shell/service_window/service_window.nml:214
+# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
 "~S~ervices" = "~H~yzmatlar"
-# navigator/widgets/shell/main_menu/main_menu.nml:362
+# navigator/widgets/shell/main_menu/main_menu.nml:363
 "The system's services: start, stop, enable them, follow their log" = "Ulgamyň hyzmatlary: işletmek, duruzmak, açmak, žurnalyna eýermek"
-# navigator/widgets/shell/main_menu/main_menu.nml:366
+# navigator/widgets/shell/main_menu/main_menu.nml:367
 "System mo~n~itor" = "Ulgam ~m~onitory"
-# navigator/widgets/shell/main_menu/main_menu.nml:368
+# navigator/widgets/shell/main_menu/main_menu.nml:369
 "Each processor's load, the memory and the temperature sensors, read live" = "Her prosessoryň ýüklemesi, ýat we temperatura datçikleri, göni okalýar"
-# navigator/widgets/shell/main_menu/main_menu.nml:374
+# navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "~S~enenama"
-# navigator/widgets/shell/main_menu/main_menu.nml:378
+# navigator/widgets/shell/main_menu/main_menu.nml:379
 "Pick a character to type where the cursor is" = "Kursoryň ýerine ýazmak üçin nyşan saýlamak"
-# navigator/widgets/shell/main_menu/main_menu.nml:390
+# navigator/widgets/shell/main_menu/main_menu.nml:391
 "Lin~k~" = "Bagla~n~yşyk"
-# navigator/widgets/shell/main_menu/main_menu.nml:393
-"A server, a share, a container or a phone: its files in the active panel" = "Serwer, umumy bukja, konteýner ýa-da telefon: onuň faýllary işjeň panelde"
 # navigator/widgets/shell/main_menu/main_menu.nml:394
-"~S~SH (SFTP)..." = "~S~SH (SFTP)..."
+"A server, a share, a container or a phone: its files in the active panel" = "Serwer, umumy bukja, konteýner ýa-da telefon: onuň faýllary işjeň panelde"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
-"~F~TP..." = "~F~TP..."
+"~S~SH (SFTP)..." = "~S~SH (SFTP)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:396
-"S~M~B (Windows share)..." = "S~M~B (Windows umumy bukjasy)..."
+"~F~TP..." = "~F~TP..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
+"S~M~B (Windows share)..." = "S~M~B (Windows umumy bukjasy)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:398
 "S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:399
-"~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
+"~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Telefon, WebDAV umumy bukjasy, Google Drive: iş stolunyň birikdirip bilýän hemme zady"
-# navigator/widgets/shell/main_menu/main_menu.nml:403, navigator/widgets/shell/main_menu/main_menu.nml:420
+# navigator/widgets/shell/main_menu/main_menu.nml:404, navigator/widgets/shell/main_menu/main_menu.nml:421
 "~D~ocker container..." = "~D~ocker konteýneri..."
-# navigator/widgets/shell/main_menu/main_menu.nml:404
+# navigator/widgets/shell/main_menu/main_menu.nml:405
 "A running container's files, through docker exec" = "Işleýän konteýneriň faýllary, docker exec arkaly"
-# navigator/widgets/shell/main_menu/main_menu.nml:405, navigator/widgets/shell/main_menu/main_menu.nml:422
+# navigator/widgets/shell/main_menu/main_menu.nml:406, navigator/widgets/shell/main_menu/main_menu.nml:423
 "~P~odman container..." = "~P~odman konteýneri..."
-# navigator/widgets/shell/main_menu/main_menu.nml:406
+# navigator/widgets/shell/main_menu/main_menu.nml:407
 "A running container's files, through podman exec" = "Işleýän konteýneriň faýllary, podman exec arkaly"
-# navigator/widgets/shell/main_menu/main_menu.nml:407, navigator/widgets/shell/main_menu/main_menu.nml:424
+# navigator/widgets/shell/main_menu/main_menu.nml:408, navigator/widgets/shell/main_menu/main_menu.nml:425
 "~A~ndroid device (adb)..." = "~A~ndroid enjamy (adb)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:408
+# navigator/widgets/shell/main_menu/main_menu.nml:409
 "A phone's or a tablet's files, over USB debugging" = "Telefonyň ýa-da planşetiň faýllary, USB sazlama arkaly"
-# navigator/widgets/shell/main_menu/main_menu.nml:411
-"~r~clone remote..." = "~r~clone uzak ammary..."
 # navigator/widgets/shell/main_menu/main_menu.nml:412
+"~r~clone remote..." = "~r~clone uzak ammary..."
+# navigator/widgets/shell/main_menu/main_menu.nml:413
 "Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox we ýene ýetmişe golaýy, rclone config bilen sazlanan"
-# navigator/widgets/shell/main_menu/main_menu.nml:414
+# navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "Uzak ~g~abyk"
-# navigator/widgets/shell/main_menu/main_menu.nml:417
-"A shell on a server, in a container or on a phone, in a window" = "Serwerdäki, konteýnerdäki ýa-da telefondaky gabyk, penjirede"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
-"~S~SH..." = "~S~SH..."
+"A shell on a server, in a container or on a phone, in a window" = "Serwerdäki, konteýnerdäki ýa-da telefondaky gabyk, penjirede"
 # navigator/widgets/shell/main_menu/main_menu.nml:419
+"~S~SH..." = "~S~SH..."
+# navigator/widgets/shell/main_menu/main_menu.nml:420
 "A login shell on a server, ssh -t" = "Serwerdäki giriş gabygy, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:421
+# navigator/widgets/shell/main_menu/main_menu.nml:422
 "A shell in a running container, docker exec -it" = "Işleýän konteýnerdäki gabyk, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:423
+# navigator/widgets/shell/main_menu/main_menu.nml:424
 "A shell in a running container, podman exec -it" = "Işleýän konteýnerdäki gabyk, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:425
-"A shell on a phone or a tablet, adb shell" = "Telefondaky ýa-da planşetdäki gabyk, adb shell"
 # navigator/widgets/shell/main_menu/main_menu.nml:426
+"A shell on a phone or a tablet, adb shell" = "Telefondaky ýa-da planşetdäki gabyk, adb shell"
+# navigator/widgets/shell/main_menu/main_menu.nml:427
 "~D~isconnect" = "~A~ýyrmak"
-# navigator/widgets/shell/main_menu/main_menu.nml:428
+# navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "Baglanyşygy ýapmak; onuň panelleri diske gaýdýar"
-# navigator/widgets/shell/main_menu/main_menu.nml:431, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
 "Elevate ~r~oot access" = "~R~oot girişini almak"
-# navigator/widgets/shell/main_menu/main_menu.nml:434, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
 "Open root access now: the console's shell and a step refused permission run as root" = "Root girişini häzir açmak: konsolyň gabygy we rugsat berilmedik ädim root hökmünde işleýär"
-# navigator/widgets/shell/main_menu/main_menu.nml:435
+# navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "Ýa~z~ylan baglanyşyklar..."
-# navigator/widgets/shell/main_menu/main_menu.nml:437
+# navigator/widgets/shell/main_menu/main_menu.nml:438
 "The saved connections: edit them, or connect to one" = "Ýazylan baglanyşyklar: olary düzetmek ýa-da birine birikmek"
-# navigator/widgets/shell/main_menu/main_menu.nml:439
+# navigator/widgets/shell/main_menu/main_menu.nml:440
 "Edi~t~ environment" = "Gurşawy ~d~üzetmek"
-# navigator/widgets/shell/main_menu/main_menu.nml:441
-"Edit the environment variables commands run with" = "Buýruklaryň işleýän gurşaw üýtgeýänlerini düzetmek"
 # navigator/widgets/shell/main_menu/main_menu.nml:442
+"Edit the environment variables commands run with" = "Buýruklaryň işleýän gurşaw üýtgeýänlerini düzetmek"
+# navigator/widgets/shell/main_menu/main_menu.nml:443
 "~U~ser menu" = "~U~lanyjy menýusy"
-# navigator/widgets/shell/main_menu/main_menu.nml:444
+# navigator/widgets/shell/main_menu/main_menu.nml:445
 "Commands ~H~istory" = "Buýru~k~laryň taryhy"
-# navigator/widgets/shell/main_menu/main_menu.nml:447
+# navigator/widgets/shell/main_menu/main_menu.nml:448
 "Fu~z~zy history search..." = "Tar~y~hda göwnejaý gözleg..."
-# navigator/widgets/shell/main_menu/main_menu.nml:449
-"The commands typed, here and in the shell, searched by fzf" = "Bu ýerde we gabykda ýazylan buýruklar, fzf bilen gözlenýär"
 # navigator/widgets/shell/main_menu/main_menu.nml:450
+"The commands typed, here and in the shell, searched by fzf" = "Bu ýerde we gabykda ýazylan buýruklar, fzf bilen gözlenýär"
+# navigator/widgets/shell/main_menu/main_menu.nml:451
 "File ~E~dit History" = "~F~aýllary düzediş taryhy"
-# navigator/widgets/shell/main_menu/main_menu.nml:452
+# navigator/widgets/shell/main_menu/main_menu.nml:453
 "File ~V~iew History" = "Faýllary gör~i~ş taryhy"
-# navigator/widgets/shell/main_menu/main_menu.nml:454
+# navigator/widgets/shell/main_menu/main_menu.nml:455
 "~M~anager" = "D~o~landyryjy"
-# navigator/widgets/shell/main_menu/main_menu.nml:457
+# navigator/widgets/shell/main_menu/main_menu.nml:458
 "New file managers, swapping and hiding panels, bookmarks" = "Täze faýl dolandyryjylary, panelleri çalyşmak we gizlemek, bellikler"
-# navigator/widgets/shell/main_menu/main_menu.nml:460
+# navigator/widgets/shell/main_menu/main_menu.nml:461
 "~S~wap panels" = "Panelleri ~ç~alyşmak"
-# navigator/widgets/shell/main_menu/main_menu.nml:462
+# navigator/widgets/shell/main_menu/main_menu.nml:463
 "Show/hide ~l~eft panel" = "Ç~e~p paneli görkezmek/gizlemek"
-# navigator/widgets/shell/main_menu/main_menu.nml:464
+# navigator/widgets/shell/main_menu/main_menu.nml:465
 "Show/hide ~r~ight panel" = "~S~ag paneli görkezmek/gizlemek"
-# navigator/widgets/shell/main_menu/main_menu.nml:466
+# navigator/widgets/shell/main_menu/main_menu.nml:467
 "Show/hide inactive ~p~anel" = "~I~şjeň däl paneli görkezmek/gizlemek"
-# navigator/widgets/shell/main_menu/main_menu.nml:468
+# navigator/widgets/shell/main_menu/main_menu.nml:469
 "Hide the panel without the keyboard, or show it again" = "Klawiaturasyz paneli gizlemek ýa-da gaýtadan görkezmek"
-# navigator/widgets/shell/main_menu/main_menu.nml:471
+# navigator/widgets/shell/main_menu/main_menu.nml:472
 "~M~iller columns" = "~M~iller sütünleri"
-# navigator/widgets/shell/main_menu/main_menu.nml:473
+# navigator/widgets/shell/main_menu/main_menu.nml:474
 "Browse in columns, each directory beside its parent" = "Sütünlerde gözden geçirmek, her bukja öz ene bukjasynyň gapdalynda"
-# navigator/widgets/shell/main_menu/main_menu.nml:475
+# navigator/widgets/shell/main_menu/main_menu.nml:476
 "Bookmarks le~f~t" = "Çepdäki ~b~ellikler"
-# navigator/widgets/shell/main_menu/main_menu.nml:477
-"Send the left panel to a bookmarked directory" = "Çep paneli bellikdäki bukja ibermek"
 # navigator/widgets/shell/main_menu/main_menu.nml:478
+"Send the left panel to a bookmarked directory" = "Çep paneli bellikdäki bukja ibermek"
+# navigator/widgets/shell/main_menu/main_menu.nml:479
 "Bookmarks rig~h~t" = "S~a~gdaky bellikler"
-# navigator/widgets/shell/main_menu/main_menu.nml:480
+# navigator/widgets/shell/main_menu/main_menu.nml:481
 "Send the right panel to a bookmarked directory" = "Sag paneli bellikdäki bukja ibermek"
-# navigator/widgets/shell/main_menu/main_menu.nml:484
+# navigator/widgets/shell/main_menu/main_menu.nml:485
 "Settings, configuration files, the desktop and colours" = "Sazlamalar, konfigurasiýa faýllary, iş stoly we reňkler"
-# navigator/widgets/shell/main_menu/main_menu.nml:487
-"Sett~i~ngs..." = "~S~azlamalar..."
 # navigator/widgets/shell/main_menu/main_menu.nml:488
+"Sett~i~ngs..." = "~S~azlamalar..."
+# navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "Ähli sazlama sahypalary bir gutuda, bölümlerde"
-# navigator/widgets/shell/main_menu/main_menu.nml:490
+# navigator/widgets/shell/main_menu/main_menu.nml:491
 "~C~onfiguration" = "~K~onfigurasiýa"
-# navigator/widgets/shell/main_menu/main_menu.nml:492
+# navigator/widgets/shell/main_menu/main_menu.nml:493
 "S~y~stem Setup..." = "~U~lgam..."
-# navigator/widgets/shell/main_menu/main_menu.nml:494
+# navigator/widgets/shell/main_menu/main_menu.nml:495
 "~S~tartup..." = "~B~aşlamak..."
-# navigator/widgets/shell/main_menu/main_menu.nml:496
+# navigator/widgets/shell/main_menu/main_menu.nml:497
 "~I~nterface..." = "~I~nterfeýs..."
-# navigator/widgets/shell/main_menu/main_menu.nml:498
+# navigator/widgets/shell/main_menu/main_menu.nml:499
 "~C~onfirmations..." = "~T~assyklamalar..."
-# navigator/widgets/shell/main_menu/main_menu.nml:501
+# navigator/widgets/shell/main_menu/main_menu.nml:502
 "Screen sa~v~ers..." = "Ekran ~g~oragçylary..."
-# navigator/widgets/shell/main_menu/main_menu.nml:503
+# navigator/widgets/shell/main_menu/main_menu.nml:504
 "C~o~untry support..." = "Ýurt ~s~azlamalary..."
-# navigator/widgets/shell/main_menu/main_menu.nml:505
+# navigator/widgets/shell/main_menu/main_menu.nml:506
 "Comm~u~nications..." = "A~r~agatnaşyk..."
-# navigator/widgets/shell/main_menu/main_menu.nml:507
+# navigator/widgets/shell/main_menu/main_menu.nml:508
 "Settings for remote connections" = "Uzak baglanyşyklaryň sazlamalary"
-# navigator/widgets/shell/main_menu/main_menu.nml:509
+# navigator/widgets/shell/main_menu/main_menu.nml:510
 "~E~ditor/Viewer..." = "R~e~daktor/Görüji..."
-# navigator/widgets/shell/main_menu/main_menu.nml:512
+# navigator/widgets/shell/main_menu/main_menu.nml:513
 "~K~ey bindings..." = "~D~üwme baglamalary..."
-# navigator/widgets/shell/main_menu/main_menu.nml:514
+# navigator/widgets/shell/main_menu/main_menu.nml:515
 "~F~ile Manager" = "~F~aýl dolandyryjysy"
-# navigator/widgets/shell/main_menu/main_menu.nml:516
+# navigator/widgets/shell/main_menu/main_menu.nml:517
 "~S~etup..." = "~S~azlamak..."
-# navigator/widgets/shell/main_menu/main_menu.nml:518
+# navigator/widgets/shell/main_menu/main_menu.nml:519
 "~I~nformation panel..." = "~M~aglumat paneli..."
-# navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/shell/main_menu/main_menu.nml:522
 "New Manager ~d~efaults..." = "Täze dolandyryjynyň ~d~eslapkylary..."
-# navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/shell/main_menu/main_menu.nml:525
 "~C~olumn defaults..." = "Sütü~n~ deslapkylary..."
-# navigator/widgets/shell/main_menu/main_menu.nml:526
-"The columns a new panel shows" = "Täze paneliň görkezýän sütünleri"
 # navigator/widgets/shell/main_menu/main_menu.nml:527
+"The columns a new panel shows" = "Täze paneliň görkezýän sütünleri"
+# navigator/widgets/shell/main_menu/main_menu.nml:528
 "~H~ighlight groups..." = "Bölmek ~t~oparlary..."
-# navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/shell/main_menu/main_menu.nml:531
 "A~r~chives" = "~A~rhiwler"
-# navigator/widgets/shell/main_menu/main_menu.nml:532
+# navigator/widgets/shell/main_menu/main_menu.nml:533
 "Current archiver..." = "Häzirki arhiwator..."
-# navigator/widgets/shell/main_menu/main_menu.nml:534
+# navigator/widgets/shell/main_menu/main_menu.nml:535
 "~Q~uick run file edit..." = "~Ç~alt işletme faýlyny düzetmek..."
-# navigator/widgets/shell/main_menu/main_menu.nml:536
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "quickrun.ini düzetmek: Ctrl+Shift+F1 - F10 işledýän buýruklar"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "quickrun.ini düzetmek: Ctrl+Shift+F1 - F10 işledýän buýruklar"
+# navigator/widgets/shell/main_menu/main_menu.nml:538
 "E~x~tension file edit..." = "~G~iňeltmeler faýlyny düzetmek..."
-# navigator/widgets/shell/main_menu/main_menu.nml:539
-"Edit extensions.ini: what Enter runs for each kind of file" = "extensions.ini düzetmek: Enter her faýl görnüşi üçin näme işledýär"
 # navigator/widgets/shell/main_menu/main_menu.nml:540
+"Edit extensions.ini: what Enter runs for each kind of file" = "extensions.ini düzetmek: Enter her faýl görnüşi üçin näme işledýär"
+# navigator/widgets/shell/main_menu/main_menu.nml:541
 "~H~ighlight file edit..." = "~B~ölmek faýlyny düzetmek..."
-# navigator/widgets/shell/main_menu/main_menu.nml:542
-"Edit highlight.ini: which syntax colours which file" = "highlight.ini düzetmek: haýsy sintaksis haýsy faýly reňkleýär"
 # navigator/widgets/shell/main_menu/main_menu.nml:543
+"Edit highlight.ini: which syntax colours which file" = "highlight.ini düzetmek: haýsy sintaksis haýsy faýly reňkleýär"
+# navigator/widgets/shell/main_menu/main_menu.nml:544
 "Macro file e~d~it..." = "~M~akro faýlyny düzetmek..."
-# navigator/widgets/shell/main_menu/main_menu.nml:545
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini düzetmek: redaktoryň makroslary, Ctrl+J 0 teklip edýär"
 # navigator/widgets/shell/main_menu/main_menu.nml:546
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini düzetmek: redaktoryň makroslary, Ctrl+J 0 teklip edýär"
+# navigator/widgets/shell/main_menu/main_menu.nml:547
 "~G~lobal menu definition..." = "~U~mumy menýuny kesgitlemek..."
-# navigator/widgets/shell/main_menu/main_menu.nml:548
-"Edit the F2 user menu used everywhere" = "Hemme ýerde ulanylýan F2 ulanyjy menýusyny düzetmek"
 # navigator/widgets/shell/main_menu/main_menu.nml:549
+"Edit the F2 user menu used everywhere" = "Hemme ýerde ulanylýan F2 ulanyjy menýusyny düzetmek"
+# navigator/widgets/shell/main_menu/main_menu.nml:550
 "Local ~m~enu definition..." = "~Ý~erli menýuny kesgitlemek..."
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"Edit this directory's own F2 user menu" = "Bu bukjanyň öz F2 ulanyjy menýusyny düzetmek"
 # navigator/widgets/shell/main_menu/main_menu.nml:552
+"Edit this directory's own F2 user menu" = "Bu bukjanyň öz F2 ulanyjy menýusyny düzetmek"
+# navigator/widgets/shell/main_menu/main_menu.nml:553
 "~V~iewers..." = "Görü~j~iler..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit viewers.ini: the external viewer for each kind of file" = "viewers.ini düzetmek: her faýl görnüşi üçin daşky görüji"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
+"Edit viewers.ini: the external viewer for each kind of file" = "viewers.ini düzetmek: her faýl görnüşi üçin daşky görüji"
+# navigator/widgets/shell/main_menu/main_menu.nml:556
 "~E~ditors..." = "~R~edaktorlar..."
-# navigator/widgets/shell/main_menu/main_menu.nml:557
+# navigator/widgets/shell/main_menu/main_menu.nml:558
 "Edit editors.ini: the external editor for each kind of file" = "editors.ini düzetmek: her faýl görnüşi üçin daşky redaktor"
-# navigator/widgets/shell/main_menu/main_menu.nml:559
+# navigator/widgets/shell/main_menu/main_menu.nml:560
 "~S~ave desktop" = "~I~ş stoluny ýazmak"
-# navigator/widgets/shell/main_menu/main_menu.nml:561
-"Keep the open windows, to have them back later" = "Açyk penjireleri soňra gaýtadan almak üçin saklamak"
 # navigator/widgets/shell/main_menu/main_menu.nml:562
+"Keep the open windows, to have them back later" = "Açyk penjireleri soňra gaýtadan almak üçin saklamak"
+# navigator/widgets/shell/main_menu/main_menu.nml:563
 "~L~oad desktop" = "Iş stoluny ý~ü~klemek"
-# navigator/widgets/shell/main_menu/main_menu.nml:564
+# navigator/widgets/shell/main_menu/main_menu.nml:565
 "Replace these windows with the ones last saved" = "Bu penjireleri soňky ýazylanlar bilen çalyşmak"
-# navigator/widgets/shell/main_menu/main_menu.nml:566
+# navigator/widgets/shell/main_menu/main_menu.nml:567
 "C~o~lors..." = "R~e~ňkler..."
-# navigator/widgets/shell/main_menu/main_menu.nml:568
+# navigator/widgets/shell/main_menu/main_menu.nml:569
 "S~t~ore palette" = "~P~alitrany ýazmak"
-# navigator/widgets/shell/main_menu/main_menu.nml:570
-"Save the colours as a theme of your own" = "Reňkleri öz temaňyz hökmünde ýazmak"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
+"Save the colours as a theme of your own" = "Reňkleri öz temaňyz hökmünde ýazmak"
+# navigator/widgets/shell/main_menu/main_menu.nml:572
 "Lo~a~d palette" = "Pa~l~itrany ýüklemek"
-# navigator/widgets/shell/main_menu/main_menu.nml:573
-"Use colours saved in a file" = "Faýlda ýazylan reňkleri ulanmak"
 # navigator/widgets/shell/main_menu/main_menu.nml:574
+"Use colours saved in a file" = "Faýlda ýazylan reňkleri ulanmak"
+# navigator/widgets/shell/main_menu/main_menu.nml:575
 "~W~indow" = "P~e~njire"
-# navigator/widgets/shell/main_menu/main_menu.nml:577
-"Arrange, switch between and close windows" = "Penjireleri ýerleşdirmek, çalyşmak we ýapmak"
 # navigator/widgets/shell/main_menu/main_menu.nml:578
+"Arrange, switch between and close windows" = "Penjireleri ýerleşdirmek, çalyşmak we ýapmak"
+# navigator/widgets/shell/main_menu/main_menu.nml:579
 "~T~ile" = "Ý~a~naşyk"
-# navigator/widgets/shell/main_menu/main_menu.nml:580
+# navigator/widgets/shell/main_menu/main_menu.nml:581
 "C~a~scade" = "~B~asgançak"
-# navigator/widgets/shell/main_menu/main_menu.nml:586
-"Open another window on this editor's text" = "Bu redaktoryň teksti bilen ýene bir penjire açmak"
 # navigator/widgets/shell/main_menu/main_menu.nml:587
+"Open another window on this editor's text" = "Bu redaktoryň teksti bilen ýene bir penjire açmak"
+# navigator/widgets/shell/main_menu/main_menu.nml:588
 "Cl~o~se all" = "~H~emmesini ýapmak"
-# navigator/widgets/shell/main_menu/main_menu.nml:590
+# navigator/widgets/shell/main_menu/main_menu.nml:591
 "~S~ize/Move" = "Ölçeg/~O~rny"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Move and size the window with the keyboard" = "Penjiräni klawiatura bilen süýşürmek we ölçegini üýtgetmek"
 # navigator/widgets/shell/main_menu/main_menu.nml:593
+"Move and size the window with the keyboard" = "Penjiräni klawiatura bilen süýşürmek we ölçegini üýtgetmek"
+# navigator/widgets/shell/main_menu/main_menu.nml:594
 "~Z~oom" = "~U~laltmak"
-# navigator/widgets/shell/main_menu/main_menu.nml:595
+# navigator/widgets/shell/main_menu/main_menu.nml:596
 "~N~ext" = "~I~ndiki"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:598
 "~P~revious" = "Ö~ň~ki"
-# navigator/widgets/shell/main_menu/main_menu.nml:604
+# navigator/widgets/shell/main_menu/main_menu.nml:605
 "All the windows, to switch to one or close it" = "Ähli penjireler, birine geçmek ýa-da ony ýapmak üçin"
-# navigator/widgets/shell/main_menu/main_menu.nml:606
+# navigator/widgets/shell/main_menu/main_menu.nml:607
 "~B~ackground operation..." = "~F~ondaky iş..."
-# navigator/widgets/shell/main_menu/main_menu.nml:608
+# navigator/widgets/shell/main_menu/main_menu.nml:609
 "Bring back the progress box of a copy or an erase running in the background" = "Fonda işleýän göçürmäniň ýa-da pozmagyň gidiş gutusyny gaýtarmak"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Menýunyň parametrleri"
@@ -3885,7 +3889,7 @@ flag = "TM"
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "Mysal üçin mtp://Phone/, dav://host/dir ýa-da google-drive://you@gmail.com/"
 # navigator/widgets/drives/link_manager/link_manager.py:299
 "New" = "Täze"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:755
+# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
 "Save" = "Ýaz"
 # navigator/widgets/drives/link_manager/link_manager.py:360
 "Running" = "Işleýär"
@@ -3967,17 +3971,17 @@ flag = "TM"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} alnandan bäri ol ýerde üýtgedi. Üstünden ýazmalymy?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} üýtgedildi. Ony {place} ýerine yzyna ýüklemelimi?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:643, navigator/widgets/editor/edit_window/edit_window.py:1187 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1309 ...
 "Warning" = "Duýduryş"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:400 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
 "Cannot write {path}: {error}" = "{path} ýazyp bolmaýar: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "Ýüklemek"
 # navigator/widgets/editor/commands.py:139
 "Dupe" = "Kopiýa"
-# navigator/widgets/editor/commands.py:190, navigator/widgets/editor/commands.py:653
+# navigator/widgets/editor/commands.py:190, navigator/widgets/editor/commands.py:660
 "Block start" = "Blok başy"
-# navigator/widgets/editor/commands.py:196, navigator/widgets/editor/commands.py:659
+# navigator/widgets/editor/commands.py:196, navigator/widgets/editor/commands.py:666
 "Block end" = "Blok ahyry"
 # navigator/widgets/editor/commands.py:202
 "Hide block" = "Bloky gizle"
@@ -3985,7 +3989,7 @@ flag = "TM"
 "Copy block" = "Bloky göçür"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "Bloky süýşür"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:91
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
 "Indent" = "Içerik"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "Içerigi aýyr"
@@ -4056,122 +4060,130 @@ flag = "TM"
 # navigator/widgets/editor/commands.py:472
 "Soft wrap" = "Ýumşak geçirme"
 # navigator/widgets/editor/commands.py:479
+"Split preview" = "Deslapky görnüş ýanynda"
+# navigator/widgets/editor/commands.py:486
 "Optimal fill" = "Optimal doldurma"
-# navigator/widgets/editor/commands.py:485
+# navigator/widgets/editor/commands.py:492
 "Current line highlight" = "Häzirki setiri bölmek"
-# navigator/widgets/editor/commands.py:491
+# navigator/widgets/editor/commands.py:498
 "Current column highlight" = "Häzirki sütüni bölmek"
-# navigator/widgets/editor/commands.py:497
+# navigator/widgets/editor/commands.py:504
 "Syntax highlight" = "Sintaksisi bölmek"
-# navigator/widgets/editor/commands.py:505
+# navigator/widgets/editor/commands.py:512
 "Hidden characters" = "Gizlin nyşanlar"
-# navigator/widgets/editor/commands.py:512, navigator/widgets/editor/file_type_menu.py:86
+# navigator/widgets/editor/commands.py:519, navigator/widgets/editor/file_type_menu.py:86
 "File type" = "Faýlyň görnüşi"
-# navigator/widgets/editor/commands.py:520, navigator/widgets/editor/format_menu.py:88
+# navigator/widgets/editor/commands.py:527, navigator/widgets/editor/format_menu.py:88
 "Line endings" = "Setir soňlary"
-# navigator/widgets/editor/commands.py:528, navigator/widgets/editor/file_editor/line_format.py:113, navigator/widgets/editor/format_menu.py:95 ...
+# navigator/widgets/editor/commands.py:535, navigator/widgets/editor/file_editor/line_format.py:113, navigator/widgets/editor/format_menu.py:95 ...
 "Encoding" = "Kodirowka"
-# navigator/widgets/editor/commands.py:572
-"AutoBrackets" = "Awtoýaýlar"
 # navigator/widgets/editor/commands.py:579
-"Auto wrap" = "Awtogeçirme"
+"AutoBrackets" = "Awtoýaýlar"
 # navigator/widgets/editor/commands.py:586
+"Auto wrap" = "Awtogeçirme"
+# navigator/widgets/editor/commands.py:593
 "Justify on wrap" = "Geçirende deňlemek"
-# navigator/widgets/editor/commands.py:592
-"Margins" = "Gyralar"
 # navigator/widgets/editor/commands.py:599
+"Margins" = "Gyralar"
+# navigator/widgets/editor/commands.py:606
 "Go to line" = "Setire geç"
-# navigator/widgets/editor/commands.py:605
+# navigator/widgets/editor/commands.py:612
 "Uppercase word" = "Söz baş harp"
-# navigator/widgets/editor/commands.py:611
+# navigator/widgets/editor/commands.py:618
 "Lowercase word" = "Söz kiçi harp"
-# navigator/widgets/editor/commands.py:617
+# navigator/widgets/editor/commands.py:624
 "Capitalize word" = "Söz uly harp"
-# navigator/widgets/editor/commands.py:623
+# navigator/widgets/editor/commands.py:630
 "Uppercase line" = "Setir baş harp"
-# navigator/widgets/editor/commands.py:629
+# navigator/widgets/editor/commands.py:636
 "Lowercase line" = "Setir kiçi harp"
-# navigator/widgets/editor/commands.py:635
+# navigator/widgets/editor/commands.py:642
 "Capitalize line" = "Setir uly harp"
-# navigator/widgets/editor/commands.py:641
+# navigator/widgets/editor/commands.py:648
 "Mark word" = "Sözi belle"
-# navigator/widgets/editor/commands.py:647
+# navigator/widgets/editor/commands.py:654
 "Mark line" = "Setiri belle"
-# navigator/widgets/editor/commands.py:666
+# navigator/widgets/editor/commands.py:673
 "Place marker" = "Belgi goý"
-# navigator/widgets/editor/commands.py:675
+# navigator/widgets/editor/commands.py:682
 "Go to marker" = "Belgä geç"
-# navigator/widgets/editor/commands.py:685
+# navigator/widgets/editor/commands.py:692
 "Macro" = "Makros"
-# navigator/widgets/editor/commands.py:691
+# navigator/widgets/editor/commands.py:698
 "Read block" = "Bloky oka"
-# navigator/widgets/editor/commands.py:697
+# navigator/widgets/editor/commands.py:704
 "Write block" = "Bloky ýaz"
-# navigator/widgets/editor/commands.py:703
+# navigator/widgets/editor/commands.py:710
 "Insert date" = "Sene goý"
-# navigator/widgets/editor/commands.py:709
-"Insert time" = "Wagt goý"
 # navigator/widgets/editor/commands.py:716
+"Insert time" = "Wagt goý"
+# navigator/widgets/editor/commands.py:723
 "Vertical blocks" = "Dik bloklar"
-# navigator/widgets/editor/commands.py:718
+# navigator/widgets/editor/commands.py:725
 "Block" = "Blok"
-# navigator/widgets/editor/commands.py:731
+# navigator/widgets/editor/commands.py:738
 "Redo" = "Gaýtala"
-# navigator/widgets/editor/commands.py:737
+# navigator/widgets/editor/commands.py:744
 "Open" = "Aç"
-# navigator/widgets/editor/commands.py:743, navigator/widgets/viewer/commands.py:115
+# navigator/widgets/editor/commands.py:750, navigator/widgets/viewer/commands.py:115
 "Save as" = "Başgaça"
-# navigator/widgets/editor/commands.py:749
+# navigator/widgets/editor/commands.py:756
 "Save all" = "Hemmesi"
-# navigator/widgets/editor/commands.py:764, navigator/lib/config/keybindings.py
+# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Taslama agajy"
-# navigator/widgets/editor/edit_window/edit_window.py:67, navigator/widgets/editor/file_editor/line_format.py:99
+# navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{line}-nji setirdäki {char} (U+{code:04X}) nyşanyny {encoding} kodirowkasynda ýazyp bolmaýar"
-# navigator/widgets/editor/edit_window/edit_window.py:558
+# navigator/widgets/editor/edit_window/edit_window.py:571
 "Not for SmartPad" = "SmartPad üçin däl"
-# navigator/widgets/editor/edit_window/edit_window.py:1185
+# navigator/widgets/editor/edit_window/edit_window.py:573
+"Only for Markdown and HTML files" = "Diňe Markdown we HTML faýllary üçin"
+# navigator/widgets/editor/edit_window/edit_window.py:1307
 "Untitled" = "Atsyz"
-# navigator/widgets/editor/edit_window/edit_window.py:556, navigator/widgets/editor/file_editor/file_editor.py:810
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:810
 "No block is marked" = "Hiç bir blok bellenmedik"
-# navigator/widgets/editor/edit_window/edit_window.py:703
+# navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "Bloky göçürmeli ýeri"
-# navigator/widgets/editor/edit_window/edit_window.py:703
+# navigator/widgets/editor/edit_window/edit_window.py:825
 "File ~N~ame" = "Faýlyň ~a~dy"
-# navigator/widgets/editor/edit_window/edit_window.py:778
+# navigator/widgets/editor/edit_window/edit_window.py:900
 "Paste from File" = "Faýldan goýmak"
-# navigator/widgets/editor/edit_window/edit_window.py:778
+# navigator/widgets/editor/edit_window/edit_window.py:900
 "~P~aste from" = "~G~oýuljak faýl"
-# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
 "Open a File" = "Faýl açmak"
-# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "Faýly başgaça ýazmak"
-# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "Faýly ~b~aşgaça ýazmak"
-# navigator/widgets/editor/edit_window/edit_window.py:184
+# navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:186, navigator/widgets/editor/edit_window/edit_window.py:188
+# navigator/widgets/editor/edit_window/edit_window.py:618
+"Drag to resize the preview" = "Deslapky görnüşiň inini üýtgetmek üçin süýräň"
+# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+"Double-click to split them evenly" = "Olary deň bölmek üçin iki gezek basyň"
+# navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "Düzetmek - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:644, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "{name} faýly\neýýäm bar.\nÜstünden ýazmalymy?"
-# navigator/widgets/editor/edit_window/edit_window.py:999
+# navigator/widgets/editor/edit_window/edit_window.py:1121
 "Print {n} line?" = ["{n} setiri çap etmelimi?", "{n} setiri çap etmelimi?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1007
+# navigator/widgets/editor/edit_window/edit_window.py:1129
 "Cannot print: {error}" = "Çap edip bolmaýar: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:382
+# navigator/widgets/editor/edit_window/edit_window.py:395
 "Confirm file save" = "Faýly ýazmagy tassyklamak"
-# navigator/widgets/editor/edit_window/edit_window.py:914, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "Gözlenýän setir tapylmady"
-# navigator/widgets/editor/edit_window/edit_window.py:920, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Maglumat"
-# navigator/widgets/editor/edit_window/edit_window.py:920
+# navigator/widgets/editor/edit_window/edit_window.py:1042
 "{n} replace made" = ["{n} çalyşma edildi", "{n} çalyşma edildi"]
-# navigator/widgets/editor/edit_window/edit_window.py:1064, navigator/widgets/editor/project_window/project_window.py:251, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "{path} açyp bolmaýar: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:671
+# navigator/widgets/editor/edit_window/edit_window.py:793
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "{name} faýly\ndiňe okamak üçin bellenen.\nBarybir üýtgetmelimi?"
-# navigator/widgets/editor/edit_window/edit_window.py:1188
+# navigator/widgets/editor/edit_window/edit_window.py:1310
 "File {name} was modified. Save?" = "{name} faýly üýtgedildi. Ýazmalymy?"
-# navigator/widgets/editor/edit_window/edit_window.py:383
+# navigator/widgets/editor/edit_window/edit_window.py:396
 "Save file {name}?" = "{name} faýlyny ýazmalymy?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Bu hereket üçin dik bloklar gerek"
@@ -4257,65 +4269,69 @@ flag = "TM"
 "~S~ave with encoding" = "Kodirowka bilen ~ý~azmak"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "Faýl ýazylýar"
-# navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/option_items.py:133
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:109, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:111
+# navigator/widgets/editor/option_items.py:128
 "Img" = "Sur"
-# navigator/widgets/editor/option_items.py:113, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:115
-"RST" = "RST"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
-"Text" = "Tekst"
-# navigator/widgets/editor/option_items.py:89
-"Insert or overwrite" = "Goýmak ýa-da üstünden ýazmak"
-# navigator/widgets/editor/option_items.py:91
-"Indent new lines automatically" = "Täze setirleri awtomatik içeriklemek"
-# navigator/widgets/editor/option_items.py:96, navigator/widgets/editor/option_items.py:133
-"Wrap" = "Geçir"
-# navigator/widgets/editor/option_items.py:96
-"Wrap lines at the right margin" = "Setirleri sag gyrada geçirmek"
-# navigator/widgets/editor/option_items.py:97
-"Brk" = "Ýaý"
-# navigator/widgets/editor/option_items.py:97
-"Close brackets automatically" = "Ýaýlary awtomatik ýapmak"
-# navigator/widgets/editor/option_items.py:98, navigator/widgets/editor/option_items.py:134
-"Hi" = "Böl"
-# navigator/widgets/editor/option_items.py:98, navigator/widgets/editor/option_items.py:134
-"Highlight the syntax" = "Sintaksisi bölmek"
-# navigator/widgets/editor/option_items.py:99, navigator/widgets/editor/option_items.py:135
-"Show hidden characters" = "Gizlin nyşanlary görkezmek"
-# navigator/widgets/editor/option_items.py:133, navigator/settings.py
-"Wrap long lines" = "Uzyn setirleri geçirmek"
-# navigator/widgets/editor/option_items.py:88
-"Ovr" = "Üst"
-# navigator/widgets/editor/option_items.py:88
-"Ins" = "Goý"
-# navigator/widgets/editor/option_items.py:90
-"Line or column blocks" = "Setir ýa-da sütün bloklary"
-# navigator/widgets/editor/option_items.py:95
-"Tab types tab characters" = "Tab tab nyşanyny ýazýar"
-# navigator/widgets/editor/option_items.py:101, navigator/widgets/editor/option_items.py:138
-"File type for highlighting" = "Bölmek üçin faýlyň görnüşi"
 # navigator/widgets/editor/option_items.py:132
+"RST" = "RST"
+# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+"Text" = "Tekst"
+# navigator/widgets/editor/option_items.py:101
+"Insert or overwrite" = "Goýmak ýa-da üstünden ýazmak"
+# navigator/widgets/editor/option_items.py:103
+"Indent new lines automatically" = "Täze setirleri awtomatik içeriklemek"
+# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
+"Wrap" = "Geçir"
+# navigator/widgets/editor/option_items.py:108
+"Wrap lines at the right margin" = "Setirleri sag gyrada geçirmek"
+# navigator/widgets/editor/option_items.py:109
+"Brk" = "Ýaý"
+# navigator/widgets/editor/option_items.py:109
+"Close brackets automatically" = "Ýaýlary awtomatik ýapmak"
+# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
+"Hi" = "Böl"
+# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
+"Highlight the syntax" = "Sintaksisi bölmek"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
+"Show hidden characters" = "Gizlin nyşanlary görkezmek"
+# navigator/widgets/editor/option_items.py:150, navigator/settings.py
+"Wrap long lines" = "Uzyn setirleri geçirmek"
+# navigator/widgets/editor/option_items.py:100
+"Ovr" = "Üst"
+# navigator/widgets/editor/option_items.py:100
+"Ins" = "Goý"
+# navigator/widgets/editor/option_items.py:102
+"Line or column blocks" = "Setir ýa-da sütün bloklary"
+# navigator/widgets/editor/option_items.py:107
+"Tab types tab characters" = "Tab tab nyşanyny ýazýar"
+# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+"File type for highlighting" = "Bölmek üçin faýlyň görnüşi"
+# navigator/widgets/editor/option_items.py:149
 "View as text, hex or dump" = "Tekst, hex ýa-da damp hökmünde görmek"
-# navigator/widgets/editor/option_items.py:136
+# navigator/widgets/editor/option_items.py:153
 "Character encoding" = "Nyşan kodirowkasy"
-# navigator/widgets/editor/option_items.py:142
+# navigator/widgets/editor/option_items.py:159
 "Show the markup rendered" = "Belligi işläp görkezmek"
-# navigator/widgets/editor/option_items.py:94, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:126
+# navigator/widgets/editor/option_items.py:115
+"Split" = "Böl"
+# navigator/widgets/editor/option_items.py:143
 "Hex" = "Hex"
-# navigator/widgets/editor/option_items.py:126
+# navigator/widgets/editor/option_items.py:143
 "Dump" = "Dump"
-# navigator/widgets/editor/project_window/project_window.py:110
+# navigator/widgets/editor/preview_view/preview_view.py:138
+"Too large to render" = "Işlemek üçin örän uly"
+# navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "Taslama - {name}"
-# navigator/widgets/editor/project_window/project_window.py:471
+# navigator/widgets/editor/project_window/project_window.py:482
 "Drag to resize the tree" = "Agajyň inini üýtgetmek üçin süýräň"
-# navigator/widgets/editor/project_window/project_window.py:471
+# navigator/widgets/editor/project_window/project_window.py:482
 "Double-click to reset its width" = "Inini dikeltmek üçin iki gezek basyň"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "ACL ýazgysyny düzetmek"
@@ -5043,8 +5059,6 @@ flag = "TM"
 "a name cannot hold a /" = "atda / bolup bilmez"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "Panelleriň ölçegini üýtgetmek üçin süýräň"
-# navigator/widgets/manager/manager/sides.py:280
-"Double-click to split them evenly" = "Olary deň bölmek üçin iki gezek basyň"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "Faýl dolandyryjysy {left},{right}"
 # navigator/widgets/manager/manager/undo_trash.py:300

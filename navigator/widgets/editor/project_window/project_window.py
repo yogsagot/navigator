@@ -57,6 +57,9 @@ class ProjectTab:
     #: save is still to go back there (``EditWindow.use_set``/``unsent``).
     use_set: Any = None
     unsent: bool = False
+    #: *Split preview* and its width, the window's while the tab is shown.
+    preview: bool = False
+    preview_width: int = 0
     #: The saved-desktop state to put back once the tab is first shown.
     restore: dict[str, Any] = field(default_factory=dict)
 
@@ -170,6 +173,7 @@ class ProjectWindow(EditWindow):
         tab.parked = self.editor.park()
         tab.use_set, tab.unsent = self.use_set, self.unsent
         self.use_set, self.unsent = None, False
+        tab.preview, tab.preview_width = bool(self.preview), int(self.preview_width)
 
     def _show(self, index: int) -> None:
         """Tab *index*'s text in the editor, which takes the keyboard."""
@@ -179,6 +183,8 @@ class ProjectWindow(EditWindow):
             tab.parked = None
         self.use_set, self.unsent = tab.use_set, tab.unsent
         tab.use_set, tab.unsent = None, False
+        self.preview_width = tab.preview_width
+        self.preview = tab.preview and self.can_preview()
         self.current = index
         self.refresh_tabs()
         self.editor.focus()
@@ -257,6 +263,7 @@ class ProjectWindow(EditWindow):
         position = self.current + 1 if self.current >= 0 else len(self.project_tabs)
         self.project_tabs.insert(position, tab)
         self.editor.file_type = ""
+        self.preview, self.preview_width = False, 0
         self.editor.use_document(local, document)
         self.use_set, self.unsent = use, False
         self.current = position
@@ -335,6 +342,7 @@ class ProjectWindow(EditWindow):
         else:
             self.editor.use_document(None, Document())
             self.editor.unlock_file()
+            self.preview = False
             self.tree.focus()
         self.refresh_tabs()
 
@@ -441,6 +449,7 @@ class ProjectWindow(EditWindow):
                 state["margins"] = list(parked["margins"])
                 state["marks"] = ",".join("" if m is None else f"{m[0]}:{m[1]}" for m in parked["markers"])
                 state.update({name: bool(parked[name]) for name in self.DESKTOP_MODES if name in parked})
+                state.update(preview=tab.preview, preview_width=tab.preview_width)
             else:
                 state = dict(tab.restore)
             found.append({"place": str(tab.place), "state": state})
@@ -460,7 +469,9 @@ class ProjectWindow(EditWindow):
         return x == self.divider_column() and 1 <= y < self.height - 1
 
     def clamp_tree(self, width: int) -> int:
-        most = max(MIN_TREE, self.width - 3 - MIN_TEXT)
+        # The text keeps MIN_TEXT columns, and a split preview its own too.
+        preview = 2 * self.MIN_PREVIEW + 1 if self.preview else 0
+        most = max(MIN_TREE, self.width - 3 - MIN_TEXT - preview)
         return max(MIN_TREE, min(most, width))
 
     def default_tree_width(self) -> int:

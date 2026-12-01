@@ -35,6 +35,9 @@ unchanged: files reach a project only through its own tree (asked for; see the *
 - Keys (table `project_window`): Ctrl+Tab / Ctrl+Shift+Tab (`NextTab`/`PreviousTab`), Alt+F1 `ProjectFocus`. The
   tree's table `project_tree`: Ctrl+R `Rescan`, Ctrl+H `ToggleHidden`.
 
+- A split preview (`navigator-editor`, *Split preview*) is the base window's: its divider is `EditWindow`'s and
+  ProjectWindow's mouse overrides fall through to it; each tab keeps its own choice.
+
 ## TabStrip (navml)
 
 Python-only, generic: `items` (a tuple of `TabItem`; replace it), `current`, `first`. Emits `TabSelected`,

@@ -49,7 +49,7 @@ flag = "KR"
 "~A~dd..." = "추가(~A~)..."
 # navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:44, navigator/widgets/drives/links_dialog/links_dialog.nml:61
 "~E~dit..." = "편집(~E~)..."
-# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:264 ...
+# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:288 ...
 "~D~elete" = "삭제(~D~)"
 # navigator/widgets/drives/host_key_query/host_key_query.nml:11
 "Unknown SSH host" = "알 수 없는 SSH 호스트"
@@ -87,293 +87,297 @@ flag = "KR"
 "~S~ave in keyring" = "키링에 저장(~S~)"
 # navigator/widgets/drives/password_dialog/password_dialog.nml:34
 "Remember the password in the desktop's keyring, so it is not asked again" = "데스크톱 키링에 암호를 기억하여 다시 묻지 않습니다"
-# navigator/widgets/editor/edit_window/edit_window.nml:239
+# navigator/widgets/editor/edit_window/edit_window.nml:263
 "~E~ditor" = "편집기(~E~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:241
+# navigator/widgets/editor/edit_window/edit_window.nml:265
 "Editing, the file, search, paragraphs and blocks" = "편집, 파일, 검색, 문단, 블록"
-# navigator/widgets/editor/edit_window/edit_window.nml:246, navigator/widgets/editor/file_editor/mouse.py:63
+# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:63
 "~U~ndo" = "실행 취소(~U~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:247, navigator/widgets/editor/file_editor/mouse.py:64
+# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:64
 "R~e~do" = "다시 실행(~E~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:252
+# navigator/widgets/editor/edit_window/edit_window.nml:276
 "C~o~py to..." = "파일로 복사(~O~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:253
+# navigator/widgets/editor/edit_window/edit_window.nml:277
 "Write the block to a file" = "블록을 파일에 씁니다"
-# navigator/widgets/editor/edit_window/edit_window.nml:254
+# navigator/widgets/editor/edit_window/edit_window.nml:278
 "P~a~ste from..." = "파일에서 붙여넣기(~A~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:255
-"Insert a file's text at the cursor" = "커서 위치에 파일 내용을 삽입합니다"
-# navigator/widgets/editor/edit_window/edit_window.nml:258
-"Delete the selection without copying it to the clipboard" = "선택 영역을 클립보드에 복사하지 않고 삭제합니다"
-# navigator/widgets/editor/edit_window/edit_window.nml:266
-"Delete a line, a word or the rest of the line" = "줄, 단어 또는 줄의 나머지를 삭제"
-# navigator/widgets/editor/edit_window/edit_window.nml:267, navigator/widgets/editor/file_editor/mouse.py:70
-"~D~elete line" = "줄 삭제(~D~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:268, navigator/widgets/editor/file_editor/mouse.py:71
-"Delete ~w~ord left" = "왼쪽 단어 삭제(~W~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:269
-"Delete word ri~g~ht" = "오른쪽 단어 삭제(~G~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:270
-"Delete from the cursor to the start of the next word" = "커서부터 다음 단어 시작까지 삭제"
-# navigator/widgets/editor/edit_window/edit_window.nml:271
-"Delete to e~n~d of line" = "줄 끝까지 삭제(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:272
-"Delete from the cursor to the end of the line" = "커서부터 줄 끝까지 삭제"
-# navigator/widgets/editor/edit_window/edit_window.nml:273
-"Insert l~i~ne" = "줄 삽입(~I~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:275, navigator/widgets/shell/main_menu/main_menu.nml:92
-"~F~ile" = "파일(~F~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:277, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135 ...
-"~O~pen..." = "열기(~O~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:278, navigator/widgets/drives/host_key_query/host_key_query.py:26
-"~S~ave" = "저장(~S~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:279
-"Save ~a~s..." = "다른 이름으로 저장(~A~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:280
-"Save a~l~l..." = "모두 저장(~L~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:282, navigator/widgets/shell/main_menu/main_menu.nml:584
-"New ~v~iew" = "새 보기(~V~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:283
-"Open another window on this text" = "이 텍스트를 다른 창에서도 엽니다"
-# navigator/widgets/editor/edit_window/edit_window.nml:287
-"Line en~d~ings" = "줄 끝 형식(~D~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:289
-"En~c~oding" = "인코딩(~C~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/shell/main_menu/main_menu.nml:251
-"~P~rint" = "인쇄(~P~)"
+"Insert a file's text at the cursor" = "커서 위치에 파일 내용을 삽입합니다"
+# navigator/widgets/editor/edit_window/edit_window.nml:282
+"Delete the selection without copying it to the clipboard" = "선택 영역을 클립보드에 복사하지 않고 삭제합니다"
+# navigator/widgets/editor/edit_window/edit_window.nml:290
+"Delete a line, a word or the rest of the line" = "줄, 단어 또는 줄의 나머지를 삭제"
+# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:70
+"~D~elete line" = "줄 삭제(~D~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:71
+"Delete ~w~ord left" = "왼쪽 단어 삭제(~W~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:293
-"Print ~b~lock" = "블록 인쇄(~B~)"
+"Delete word ri~g~ht" = "오른쪽 단어 삭제(~G~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:294
+"Delete from the cursor to the start of the next word" = "커서부터 다음 단어 시작까지 삭제"
+# navigator/widgets/editor/edit_window/edit_window.nml:295
+"Delete to e~n~d of line" = "줄 끝까지 삭제(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:296
-"~M~ain menu" = "주 메뉴(~M~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:297, navigator/widgets/shell/main_menu/main_menu.nml:314
-"E~x~it" = "끝내기(~X~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:298, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
-"~S~earch" = "검색(~S~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:301
-"Find ~b~ar" = "찾기 막대(~B~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:302
-"Search as you type, in a bar over the text" = "입력하는 대로 검색 (텍스트 위 막대)"
+"Delete from the cursor to the end of the line" = "커서부터 줄 끝까지 삭제"
+# navigator/widgets/editor/edit_window/edit_window.nml:297
+"Insert l~i~ne" = "줄 삽입(~I~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:299, navigator/widgets/shell/main_menu/main_menu.nml:92
+"~F~ile" = "파일(~F~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:301, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135 ...
+"~O~pen..." = "열기(~O~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:302, navigator/widgets/drives/host_key_query/host_key_query.py:26
+"~S~ave" = "저장(~S~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:303
-"Replace b~a~r" = "바꾸기 막대(~A~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:305, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
-"~F~ind..." = "찾기(~F~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/editor/file_editor/mouse.py:75
-"~R~eplace..." = "바꾸기(~R~)..."
+"Save ~a~s..." = "다른 이름으로 저장(~A~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:304
+"Save a~l~l..." = "모두 저장(~L~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:585
+"New ~v~iew" = "새 보기(~V~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
-"~S~earch again" = "다시 검색(~S~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:308
-"Re~v~ersed search" = "역방향 검색(~V~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:309
-"~G~o to line number..." = "줄 번호로 이동(~G~)..."
+"Open another window on this text" = "이 텍스트를 다른 창에서도 엽니다"
 # navigator/widgets/editor/edit_window/edit_window.nml:311
-"~M~atching bracket" = "짝 괄호(~M~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:312
-"Jump to the bracket that pairs with the one at the cursor" = "커서의 괄호와 짝을 이루는 괄호로 이동합니다"
+"Line en~d~ings" = "줄 끝 형식(~D~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:313
+"En~c~oding" = "인코딩(~C~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:316, navigator/widgets/shell/main_menu/main_menu.nml:251
+"~P~rint" = "인쇄(~P~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:317
-"Pla~c~e marker" = "표식 두기(~C~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:319
-"Keep the cursor's place as one of nine markers" = "커서 위치를 아홉 표식 중 하나로 기억합니다"
-# navigator/widgets/editor/edit_window/edit_window.nml:320, navigator/widgets/editor/edit_window/edit_window.nml:341
-"Marker ~1~" = "표식 1(~1~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:321
-"Keep the cursor's place as marker 1" = "커서 위치를 표식 1로 기억"
-# navigator/widgets/editor/edit_window/edit_window.nml:322, navigator/widgets/editor/edit_window/edit_window.nml:343
-"Marker ~2~" = "표식 2(~2~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:323
-"Keep the cursor's place as marker 2" = "커서 위치를 표식 2로 기억"
-# navigator/widgets/editor/edit_window/edit_window.nml:324, navigator/widgets/editor/edit_window/edit_window.nml:345
-"Marker ~3~" = "표식 3(~3~)"
+"Print ~b~lock" = "블록 인쇄(~B~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:320
+"~M~ain menu" = "주 메뉴(~M~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:321, navigator/widgets/shell/main_menu/main_menu.nml:315
+"E~x~it" = "끝내기(~X~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:322, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
+"~S~earch" = "검색(~S~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:325
-"Keep the cursor's place as marker 3" = "커서 위치를 표식 3으로 기억"
-# navigator/widgets/editor/edit_window/edit_window.nml:326, navigator/widgets/editor/edit_window/edit_window.nml:347
-"Marker ~4~" = "표식 4(~4~)"
+"Find ~b~ar" = "찾기 막대(~B~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:326
+"Search as you type, in a bar over the text" = "입력하는 대로 검색 (텍스트 위 막대)"
 # navigator/widgets/editor/edit_window/edit_window.nml:327
-"Keep the cursor's place as marker 4" = "커서 위치를 표식 4로 기억"
-# navigator/widgets/editor/edit_window/edit_window.nml:328, navigator/widgets/editor/edit_window/edit_window.nml:349
-"Marker ~5~" = "표식 5(~5~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:329
-"Keep the cursor's place as marker 5" = "커서 위치를 표식 5로 기억"
-# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/edit_window/edit_window.nml:351
-"Marker ~6~" = "표식 6(~6~)"
+"Replace b~a~r" = "바꾸기 막대(~A~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
+"~F~ind..." = "찾기(~F~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:75
+"~R~eplace..." = "바꾸기(~R~)..."
 # navigator/widgets/editor/edit_window/edit_window.nml:331
-"Keep the cursor's place as marker 6" = "커서 위치를 표식 6으로 기억"
-# navigator/widgets/editor/edit_window/edit_window.nml:332, navigator/widgets/editor/edit_window/edit_window.nml:353
-"Marker ~7~" = "표식 7(~7~)"
+"~S~earch again" = "다시 검색(~S~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:332
+"Re~v~ersed search" = "역방향 검색(~V~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:333
-"Keep the cursor's place as marker 7" = "커서 위치를 표식 7로 기억"
-# navigator/widgets/editor/edit_window/edit_window.nml:334, navigator/widgets/editor/edit_window/edit_window.nml:355
-"Marker ~8~" = "표식 8(~8~)"
+"~G~o to line number..." = "줄 번호로 이동(~G~)..."
 # navigator/widgets/editor/edit_window/edit_window.nml:335
-"Keep the cursor's place as marker 8" = "커서 위치를 표식 8로 기억"
-# navigator/widgets/editor/edit_window/edit_window.nml:336, navigator/widgets/editor/edit_window/edit_window.nml:357
-"Marker ~9~" = "표식 9(~9~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:337
-"Keep the cursor's place as marker 9" = "커서 위치를 표식 9로 기억"
-# navigator/widgets/editor/edit_window/edit_window.nml:338
-"G~o~ to marker" = "표식으로 이동(~O~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:340
-"Take the cursor back to a place kept as a marker" = "표식으로 기억한 위치로 커서를 되돌립니다"
-# navigator/widgets/editor/edit_window/edit_window.nml:342
-"Take the cursor back to marker 1" = "표식 1로 커서 이동"
-# navigator/widgets/editor/edit_window/edit_window.nml:344
-"Take the cursor back to marker 2" = "표식 2로 커서 이동"
-# navigator/widgets/editor/edit_window/edit_window.nml:346
-"Take the cursor back to marker 3" = "표식 3으로 커서 이동"
-# navigator/widgets/editor/edit_window/edit_window.nml:348
-"Take the cursor back to marker 4" = "표식 4로 커서 이동"
-# navigator/widgets/editor/edit_window/edit_window.nml:350
-"Take the cursor back to marker 5" = "표식 5로 커서 이동"
-# navigator/widgets/editor/edit_window/edit_window.nml:352
-"Take the cursor back to marker 6" = "표식 6으로 커서 이동"
-# navigator/widgets/editor/edit_window/edit_window.nml:354
-"Take the cursor back to marker 7" = "표식 7로 커서 이동"
-# navigator/widgets/editor/edit_window/edit_window.nml:356
-"Take the cursor back to marker 8" = "표식 8로 커서 이동"
-# navigator/widgets/editor/edit_window/edit_window.nml:358
-"Take the cursor back to marker 9" = "표식 9로 커서 이동"
+"~M~atching bracket" = "짝 괄호(~M~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:336
+"Jump to the bracket that pairs with the one at the cursor" = "커서의 괄호와 짝을 이루는 괄호로 이동합니다"
+# navigator/widgets/editor/edit_window/edit_window.nml:341
+"Pla~c~e marker" = "표식 두기(~C~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:343
+"Keep the cursor's place as one of nine markers" = "커서 위치를 아홉 표식 중 하나로 기억합니다"
+# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
+"Marker ~1~" = "표식 1(~1~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:345
+"Keep the cursor's place as marker 1" = "커서 위치를 표식 1로 기억"
+# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
+"Marker ~2~" = "표식 2(~2~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:347
+"Keep the cursor's place as marker 2" = "커서 위치를 표식 2로 기억"
+# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
+"Marker ~3~" = "표식 3(~3~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:349
+"Keep the cursor's place as marker 3" = "커서 위치를 표식 3으로 기억"
+# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
+"Marker ~4~" = "표식 4(~4~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:351
+"Keep the cursor's place as marker 4" = "커서 위치를 표식 4로 기억"
+# navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
+"Marker ~5~" = "표식 5(~5~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:353
+"Keep the cursor's place as marker 5" = "커서 위치를 표식 5로 기억"
+# navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
+"Marker ~6~" = "표식 6(~6~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:355
+"Keep the cursor's place as marker 6" = "커서 위치를 표식 6으로 기억"
+# navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
+"Marker ~7~" = "표식 7(~7~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:357
+"Keep the cursor's place as marker 7" = "커서 위치를 표식 7로 기억"
+# navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
+"Marker ~8~" = "표식 8(~8~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
-"Pa~r~agraph" = "문단(~R~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:361, navigator/widgets/editor/edit_window/edit_window.nml:373
-"~J~ustify" = "양쪽 맞춤(~J~)"
+"Keep the cursor's place as marker 8" = "커서 위치를 표식 8로 기억"
+# navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
+"Marker ~9~" = "표식 9(~9~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:361
+"Keep the cursor's place as marker 9" = "커서 위치를 표식 9로 기억"
 # navigator/widgets/editor/edit_window/edit_window.nml:362
-"Justify the block's paragraph to both margins" = "블록의 문단을 양쪽 여백에 맞춥니다"
-# navigator/widgets/editor/edit_window/edit_window.nml:363, navigator/widgets/editor/edit_window/edit_window.nml:375
-"~R~ight" = "오른쪽(~R~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:377
-"~L~eft" = "왼쪽(~L~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:365, navigator/widgets/editor/edit_window/edit_window.nml:379
-"~C~enter" = "가운데(~C~)"
+"G~o~ to marker" = "표식으로 이동(~O~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:364
+"Take the cursor back to a place kept as a marker" = "표식으로 기억한 위치로 커서를 되돌립니다"
+# navigator/widgets/editor/edit_window/edit_window.nml:366
+"Take the cursor back to marker 1" = "표식 1로 커서 이동"
+# navigator/widgets/editor/edit_window/edit_window.nml:368
+"Take the cursor back to marker 2" = "표식 2로 커서 이동"
 # navigator/widgets/editor/edit_window/edit_window.nml:370
-"Current li~n~e" = "현재 줄(~N~)"
+"Take the cursor back to marker 3" = "표식 3으로 커서 이동"
 # navigator/widgets/editor/edit_window/edit_window.nml:372
-"Format the cursor's line alone" = "커서 줄만 정렬"
+"Take the cursor back to marker 4" = "표식 4로 커서 이동"
 # navigator/widgets/editor/edit_window/edit_window.nml:374
-"Justify the cursor's line to both margins" = "커서 줄을 양쪽 맞춤"
+"Take the cursor back to marker 5" = "표식 5로 커서 이동"
 # navigator/widgets/editor/edit_window/edit_window.nml:376
-"Put the cursor's line against the right margin" = "커서 줄을 오른쪽 여백에 맞춤"
+"Take the cursor back to marker 6" = "표식 6으로 커서 이동"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Put the cursor's line at the left margin" = "커서 줄을 왼쪽 여백에 맞춤"
+"Take the cursor back to marker 7" = "표식 7로 커서 이동"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"Center the cursor's line between the margins" = "커서 줄을 여백 사이 가운데로"
+"Take the cursor back to marker 8" = "표식 8로 커서 이동"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"~M~argins..." = "여백(~M~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:383, navigator/widgets/editor/edit_window/edit_window.nml:432, navigator/widgets/editor/edit_window/edit_window.nml:437 ...
-"~B~lock" = "블록(~B~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:388
-"Mar~k~ start" = "시작 표시(~K~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:389
-"Begin the block at the cursor" = "커서에서 블록을 시작합니다"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Mark ~e~nd" = "끝 표시(~E~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:391
-"End the block at the cursor" = "커서에서 블록을 끝냅니다"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Mark ~w~ord" = "단어 표시(~W~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:393
-"Mark the word at the cursor as the block" = "커서의 단어를 블록으로 표시"
+"Take the cursor back to marker 9" = "표식 9로 커서 이동"
+# navigator/widgets/editor/edit_window/edit_window.nml:383
+"Pa~r~agraph" = "문단(~R~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:397
+"~J~ustify" = "양쪽 맞춤(~J~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:386
+"Justify the block's paragraph to both margins" = "블록의 문단을 양쪽 여백에 맞춥니다"
+# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:399
+"~R~ight" = "오른쪽(~R~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:388, navigator/widgets/editor/edit_window/edit_window.nml:401
+"~L~eft" = "왼쪽(~L~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:403
+"~C~enter" = "가운데(~C~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"Mark li~n~e" = "줄 표시(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:395
-"Mark the cursor's line as the block" = "커서 줄을 블록으로 표시"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"~G~o to block start" = "블록 시작으로(~G~)"
+"Current li~n~e" = "현재 줄(~N~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:396
+"Format the cursor's line alone" = "커서 줄만 정렬"
 # navigator/widgets/editor/edit_window/edit_window.nml:398
-"Take the cursor to where the block begins" = "커서를 블록 시작으로 이동"
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Go to block en~d~" = "블록 끝으로(~D~)"
+"Justify the cursor's line to both margins" = "커서 줄을 양쪽 맞춤"
 # navigator/widgets/editor/edit_window/edit_window.nml:400
-"Take the cursor to where the block ends" = "커서를 블록 끝으로 이동"
+"Put the cursor's line against the right margin" = "커서 줄을 오른쪽 여백에 맞춤"
 # navigator/widgets/editor/edit_window/edit_window.nml:402
-"~M~ove" = "이동(~M~)"
+"Put the cursor's line at the left margin" = "커서 줄을 왼쪽 여백에 맞춤"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"~I~ndent" = "들여쓰기(~I~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:405
-"~U~nindent" = "내어쓰기(~U~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:407
-"~H~ide/show block" = "블록 숨기기/보이기(~H~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"Hide the marked block, or show it again" = "표시한 블록을 숨기거나 다시 보입니다"
-# navigator/widgets/editor/edit_window/edit_window.nml:410
-"U~p~percase" = "대문자로(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:411, navigator/widgets/editor/edit_window/edit_window.nml:433
-"~L~owercase" = "소문자로(~L~)"
+"Center the cursor's line between the margins" = "커서 줄을 여백 사이 가운데로"
+# navigator/widgets/editor/edit_window/edit_window.nml:406
+"~M~argins..." = "여백(~M~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/editor/edit_window/edit_window.nml:461 ...
+"~B~lock" = "블록(~B~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Capi~t~alize" = "첫 글자 대문자(~T~)"
+"Mar~k~ start" = "시작 표시(~K~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:413
+"Begin the block at the cursor" = "커서에서 블록을 시작합니다"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"~S~ort" = "정렬(~S~)"
+"Mark ~e~nd" = "끝 표시(~E~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:415
-"Sort the lines by the column block" = "열 블록 기준으로 줄을 정렬합니다"
+"End the block at the cursor" = "커서에서 블록을 끝냅니다"
+# navigator/widgets/editor/edit_window/edit_window.nml:416
+"Mark ~w~ord" = "단어 표시(~W~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:417
-"C~a~lculate sum" = "합계 계산(~A~)"
+"Mark the word at the cursor as the block" = "커서의 단어를 블록으로 표시"
 # navigator/widgets/editor/edit_window/edit_window.nml:418
-"Add up the column block's numbers; the sum goes to the clipboard" = "열 블록의 숫자를 더해 합계를 클립보드에 넣습니다"
+"Mark li~n~e" = "줄 표시(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:419
-"~M~isc" = "기타(~M~)"
+"Mark the cursor's line as the block" = "커서 줄을 블록으로 표시"
 # navigator/widgets/editor/edit_window/edit_window.nml:421
-"Insert ~d~ate" = "날짜 삽입(~D~)"
+"~G~o to block start" = "블록 시작으로(~G~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:422
-"Insert ~t~ime" = "시간 삽입(~T~)"
+"Take the cursor to where the block begins" = "커서를 블록 시작으로 이동"
 # navigator/widgets/editor/edit_window/edit_window.nml:423
-"Du~p~licate line" = "줄 복제(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:424, navigator/widgets/shell/main_menu/main_menu.nml:376
-"Character ta~b~le" = "문자표(~B~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:425
-"Line Dra~w~ing" = "선 그리기(~W~)"
+"Go to block en~d~" = "블록 끝으로(~D~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:424
+"Take the cursor to where the block ends" = "커서를 블록 끝으로 이동"
 # navigator/widgets/editor/edit_window/edit_window.nml:426
-"Draw lines with the arrow keys: off, single, double" = "화살표 키로 선 그리기: 끔, 단선, 이중선"
+"~M~ove" = "이동(~M~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:428
-"~U~ppercase" = "대문자로(~U~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:430, navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:440
-"~W~ord" = "단어(~W~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:431, navigator/widgets/editor/edit_window/edit_window.nml:436, navigator/widgets/editor/edit_window/edit_window.nml:441
-"~L~ine" = "줄(~L~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:438, navigator/widgets/editor/file_editor/mouse.py:83
-"~C~apitalize" = "첫 글자 대문자(~C~)"
+"~I~ndent" = "들여쓰기(~I~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:429
+"~U~nindent" = "내어쓰기(~U~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:431
+"~H~ide/show block" = "블록 숨기기/보이기(~H~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:432
+"Hide the marked block, or show it again" = "표시한 블록을 숨기거나 다시 보입니다"
+# navigator/widgets/editor/edit_window/edit_window.nml:434
+"U~p~percase" = "대문자로(~P~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:457
+"~L~owercase" = "소문자로(~L~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:436
+"Capi~t~alize" = "첫 글자 대문자(~T~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:438
+"~S~ort" = "정렬(~S~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:439
+"Sort the lines by the column block" = "열 블록 기준으로 줄을 정렬합니다"
+# navigator/widgets/editor/edit_window/edit_window.nml:441
+"C~a~lculate sum" = "합계 계산(~A~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:442
+"Add up the column block's numbers; the sum goes to the clipboard" = "열 블록의 숫자를 더해 합계를 클립보드에 넣습니다"
 # navigator/widgets/editor/edit_window/edit_window.nml:443
-"Optio~n~s" = "옵션(~N~)"
+"~M~isc" = "기타(~M~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:445
-"~B~ackspace indents" = "Backspace 내어쓰기(~B~)"
+"Insert ~d~ate" = "날짜 삽입(~D~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"Backspace at a line's start goes back to an indent above" = "줄 시작에서 Backspace는 위 줄의 들여쓰기 위치로 돌아갑니다"
+"Insert ~t~ime" = "시간 삽입(~T~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"AutoB~r~ackets" = "괄호 자동 닫기(~R~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:448
-"Auto~i~ndent" = "자동 들여쓰기(~I~)"
+"Du~p~licate line" = "줄 복제(~P~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:448, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "문자표(~B~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"~A~uto wrap" = "자동 줄 바꿈(~A~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:450, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "줄 바꿈 시 양쪽 맞춤(~J~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:451
-"Widen a wrapped line to the margin" = "줄 바꿈된 줄을 여백까지 넓힙니다"
-# navigator/widgets/editor/edit_window/edit_window.nml:452, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "세로 블록(~V~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:453
-"Mark column blocks instead of line ones" = "줄 블록 대신 열 블록을 표시합니다"
-# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "최적 채우기(~M~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:455
-"Write blanks as tabs where they reach a tab stop" = "탭 위치에 닿는 공백을 탭으로 씁니다"
-# navigator/widgets/editor/edit_window/edit_window.nml:457
-"~T~ab characters" = "탭 문자(~T~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:458
-"Tab types tab characters, not spaces" = "Tab 키가 공백 대신 탭 문자를 입력"
-# navigator/widgets/editor/edit_window/edit_window.nml:460
-"Soft ~w~rap" = "화면 줄 바꿈(~W~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:461
-"Show long lines wrapped at the edge, the text unchanged" = "긴 줄을 가장자리에서 줄 바꿈해 표시 (텍스트는 그대로)"
-# navigator/widgets/editor/edit_window/edit_window.nml:463
-"Line ~n~umbers" = "줄 번호(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:464
-"Number the lines in a gutter beside the text" = "텍스트 옆 여백에 줄 번호 표시"
-# navigator/widgets/editor/edit_window/edit_window.nml:465
-"Current ~l~ine highlight" = "현재 줄 강조(~L~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:466
-"Current ~c~olumn highlight" = "현재 열 강조(~C~)"
+"Line Dra~w~ing" = "선 그리기(~W~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:450
+"Draw lines with the arrow keys: off, single, double" = "화살표 키로 선 그리기: 끔, 단선, 이중선"
+# navigator/widgets/editor/edit_window/edit_window.nml:452
+"~U~ppercase" = "대문자로(~U~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/editor/edit_window/edit_window.nml:459, navigator/widgets/editor/edit_window/edit_window.nml:464
+"~W~ord" = "단어(~W~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:455, navigator/widgets/editor/edit_window/edit_window.nml:460, navigator/widgets/editor/edit_window/edit_window.nml:465
+"~L~ine" = "줄(~L~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/file_editor/mouse.py:83
+"~C~apitalize" = "첫 글자 대문자(~C~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:467
-"Syntax ~h~ighlight" = "구문 강조(~H~)"
+"Optio~n~s" = "옵션(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:469
+"~B~ackspace indents" = "Backspace 내어쓰기(~B~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:470
+"Backspace at a line's start goes back to an indent above" = "줄 시작에서 Backspace는 위 줄의 들여쓰기 위치로 돌아갑니다"
+# navigator/widgets/editor/edit_window/edit_window.nml:471
+"AutoB~r~ackets" = "괄호 자동 닫기(~R~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:472
+"Auto~i~ndent" = "자동 들여쓰기(~I~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:473
+"~A~uto wrap" = "자동 줄 바꿈(~A~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:474, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "줄 바꿈 시 양쪽 맞춤(~J~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:475
+"Widen a wrapped line to the margin" = "줄 바꿈된 줄을 여백까지 넓힙니다"
+# navigator/widgets/editor/edit_window/edit_window.nml:476, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "세로 블록(~V~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:477
+"Mark column blocks instead of line ones" = "줄 블록 대신 열 블록을 표시합니다"
+# navigator/widgets/editor/edit_window/edit_window.nml:478, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "최적 채우기(~M~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:479
+"Write blanks as tabs where they reach a tab stop" = "탭 위치에 닿는 공백을 탭으로 씁니다"
+# navigator/widgets/editor/edit_window/edit_window.nml:481
+"~T~ab characters" = "탭 문자(~T~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:482
+"Tab types tab characters, not spaces" = "Tab 키가 공백 대신 탭 문자를 입력"
+# navigator/widgets/editor/edit_window/edit_window.nml:484
+"Soft ~w~rap" = "화면 줄 바꿈(~W~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:485
+"Show long lines wrapped at the edge, the text unchanged" = "긴 줄을 가장자리에서 줄 바꿈해 표시 (텍스트는 그대로)"
+# navigator/widgets/editor/edit_window/edit_window.nml:487
+"Split ~p~review" = "분할 미리 보기(~P~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/option_items.py:116
+"Show a Markdown or HTML text rendered beside itself" = "Markdown 또는 HTML 텍스트를 렌더링하여 옆에 표시"
+# navigator/widgets/editor/edit_window/edit_window.nml:490
+"Line ~n~umbers" = "줄 번호(~N~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:491
+"Number the lines in a gutter beside the text" = "텍스트 옆 여백에 줄 번호 표시"
+# navigator/widgets/editor/edit_window/edit_window.nml:492
+"Current ~l~ine highlight" = "현재 줄 강조(~L~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:493
+"Current ~c~olumn highlight" = "현재 열 강조(~C~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:494
+"Syntax ~h~ighlight" = "구문 강조(~H~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:496
 "Show hi~d~den characters" = "숨은 문자 표시(~D~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:474
+# navigator/widgets/editor/edit_window/edit_window.nml:501
 "File t~y~pe" = "파일 형식(~Y~)"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "바꾸기"
@@ -835,7 +839,7 @@ flag = "KR"
 "Give this answer for every file that is already there" = "이미 있는 모든 파일에 이 답을 적용합니다"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "덮어쓰기(~O~)"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:648, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
 "A~p~pend" = "추가(~P~)"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "변경(~R~)"
@@ -933,7 +937,7 @@ flag = "KR"
 "Classic ~t~etris" = "클래식 테트리스(~T~)"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:50
 "Penti~x~" = "Penti~x~"
-# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:481
+# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:482
 "~O~ptions" = "옵션(~O~)"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:66
 "~P~iece preview" = "다음 조각 보기(~P~)"
@@ -941,7 +945,7 @@ flag = "KR"
 "Show the next piece (it scores less)" = "다음 조각을 보여 줍니다 (점수가 줄어듦)"
 # navigator/widgets/game/game_window/game_window.nml:22
 "Navigator's game" = "Navigator 게임"
-# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:458
+# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:459
 "~N~ew" = "새 게임(~N~)"
 # navigator/widgets/game/game_window/game_window.nml:76, navigator/widgets/game/game_window/game_window.nml:107
 "~S~etup" = "설정(~S~)"
@@ -995,7 +999,7 @@ flag = "KR"
 "~L~abel" = "이름(~L~)"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "열 설정"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:99, navigator/widgets/editor/option_items.py:135 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
 "Show" = "표시"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "크기(~S~)"
@@ -1805,13 +1809,13 @@ flag = "KR"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "F3이 렌더링해 보여 줄 파일: 페이지, 그림, 표, 트리, 데이터베이스"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "파일 패널의 동작과 모양"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:520
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
 "What the information panel (Ctrl+L) shows" = "정보 패널(Ctrl+L)이 보여 주는 것"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:523
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
 "How a new file manager's panels start" = "새 파일 관리자의 패널 시작 상태"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "디스크, Find: 목록, 압축 파일에서 패널이 보여 주는 열"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:529
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
 "Which files the panels show in which colour" = "패널이 어떤 파일을 어떤 색으로 보여 줄지"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "원격 연결: 연결 유지, 시간 제한, 유휴 연결, 바뀐 파일"
@@ -2045,7 +2049,7 @@ flag = "KR"
 "The word read as two's complement; unticked, unsigned" = "워드를 2의 보수로 읽음. 끄면 부호 없음"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:385
 "Click a bit, or Space on it, to flip it" = "비트를 클릭하거나 Space로 뒤집습니다"
-# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:370
+# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:371
 "~C~alculator" = "계산기(~C~)"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:391
 "The calculator's faces, copying its value and closing it" = "계산기 형태, 값 복사, 닫기"
@@ -2127,7 +2131,7 @@ flag = "KR"
 "Navigator?" = "Navigator"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "이제부터 묻지 않고 끝냅니다 (옵션 > 확인)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
 "~O~pen" = "열기(~O~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "정보, 화면 보호기, SmartPad, 휴지통, 게임"
@@ -2203,7 +2207,7 @@ flag = "KR"
 "Pro~j~ects" = "프로젝트(~J~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "폴더를 프로젝트로 열기: 트리와 탭으로 여는 파일"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:602
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:603
 "~L~ist..." = "목록(~L~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "이전에 연 프로젝트, 최신순"
@@ -2339,281 +2343,281 @@ flag = "KR"
 "Delete single file" = "파일 하나 삭제"
 # navigator/widgets/shell/main_menu/main_menu.nml:309
 "Delete the file at the cursor, not the selection" = "선택이 아니라 커서의 파일을 삭제합니다"
-# navigator/widgets/shell/main_menu/main_menu.nml:311
+# navigator/widgets/shell/main_menu/main_menu.nml:312
 "Execute ~O~S command" = "OS 명령 실행(~O~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:313
+# navigator/widgets/shell/main_menu/main_menu.nml:314
 "Type a command in a box and run it" = "상자에 명령을 입력해 실행합니다"
-# navigator/widgets/shell/main_menu/main_menu.nml:316
+# navigator/widgets/shell/main_menu/main_menu.nml:317
 "~D~isk" = "디스크(~D~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:319
-"The directory tree, volumes and the Trash" = "디렉터리 트리, 볼륨, 휴지통"
 # navigator/widgets/shell/main_menu/main_menu.nml:320
+"The directory tree, volumes and the Trash" = "디렉터리 트리, 볼륨, 휴지통"
+# navigator/widgets/shell/main_menu/main_menu.nml:321
 "~D~irectory tree" = "디렉터리 트리(~D~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:322, navigator/widgets/shell/volumes_window/volumes_window.nml:201
+# navigator/widgets/shell/main_menu/main_menu.nml:323, navigator/widgets/shell/volumes_window/volumes_window.nml:201
 "~V~olumes" = "볼륨(~V~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:324
+# navigator/widgets/shell/main_menu/main_menu.nml:325
 "Disks and partitions: mount, unmount and eject them" = "디스크와 파티션: 마운트, 마운트 해제, 꺼내기"
-# navigator/widgets/shell/main_menu/main_menu.nml:328
+# navigator/widgets/shell/main_menu/main_menu.nml:329
 "~M~ount image" = "이미지 마운트(~M~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:330
-"The .iso or .img at the cursor: attached read-only, mounted and opened" = "커서의 .iso나 .img: 읽기 전용으로 연결, 마운트하고 엽니다"
 # navigator/widgets/shell/main_menu/main_menu.nml:331
+"The .iso or .img at the cursor: attached read-only, mounted and opened" = "커서의 .iso나 .img: 읽기 전용으로 연결, 마운트하고 엽니다"
+# navigator/widgets/shell/main_menu/main_menu.nml:332
 "~U~nmount image" = "이미지 마운트 해제(~U~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:333
+# navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "패널이 있는 디스크 이미지나 커서의 이미지: 마운트 해제하고 분리"
-# navigator/widgets/shell/main_menu/main_menu.nml:335
+# navigator/widgets/shell/main_menu/main_menu.nml:336
 "Directory ~s~izes" = "디렉터리 크기(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:337
+# navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "패널 디렉터리 아래 공간을 차지하는 것, 큰 것부터"
-# navigator/widgets/shell/main_menu/main_menu.nml:341, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
 "~T~rash" = "휴지통(~T~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:343
+# navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "휴지통 비우기(~E~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:345, navigator/widgets/shell/root_mark.py:59
+# navigator/widgets/shell/main_menu/main_menu.nml:346, navigator/widgets/shell/root_mark.py:59
 "~U~tilities" = "도구(~U~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:348
-"Calculator, calendar, remote links, the user menu and histories" = "계산기, 달력, 원격 링크, 사용자 메뉴, 기록"
 # navigator/widgets/shell/main_menu/main_menu.nml:349
+"Calculator, calendar, remote links, the user menu and histories" = "계산기, 달력, 원격 링크, 사용자 메뉴, 기록"
+# navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "시스템 정보(~Y~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:354
+# navigator/widgets/shell/main_menu/main_menu.nml:355
 "~P~rocess list" = "프로세스 목록(~P~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:356
+# navigator/widgets/shell/main_menu/main_menu.nml:357
 "The running processes: sort them, see one, send it a signal" = "실행 중인 프로세스: 정렬, 보기, 시그널 보내기"
-# navigator/widgets/shell/main_menu/main_menu.nml:360, navigator/widgets/shell/service_window/service_window.nml:214
+# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
 "~S~ervices" = "서비스(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:362
+# navigator/widgets/shell/main_menu/main_menu.nml:363
 "The system's services: start, stop, enable them, follow their log" = "시스템 서비스: 시작, 중지, 활성화, 로그 따라가기"
-# navigator/widgets/shell/main_menu/main_menu.nml:366
+# navigator/widgets/shell/main_menu/main_menu.nml:367
 "System mo~n~itor" = "시스템 모니터(~N~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:368
+# navigator/widgets/shell/main_menu/main_menu.nml:369
 "Each processor's load, the memory and the temperature sensors, read live" = "프로세서별 부하, 메모리, 온도 센서를 실시간으로"
-# navigator/widgets/shell/main_menu/main_menu.nml:374
+# navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "달력(~L~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:378
+# navigator/widgets/shell/main_menu/main_menu.nml:379
 "Pick a character to type where the cursor is" = "커서 위치에 입력할 문자를 고릅니다"
-# navigator/widgets/shell/main_menu/main_menu.nml:390
+# navigator/widgets/shell/main_menu/main_menu.nml:391
 "Lin~k~" = "링크(~K~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:393
-"A server, a share, a container or a phone: its files in the active panel" = "서버, 공유, 컨테이너, 휴대폰: 그 파일을 활성 패널에"
 # navigator/widgets/shell/main_menu/main_menu.nml:394
-"~S~SH (SFTP)..." = "SSH (SFTP)(~S~)..."
+"A server, a share, a container or a phone: its files in the active panel" = "서버, 공유, 컨테이너, 휴대폰: 그 파일을 활성 패널에"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
-"~F~TP..." = "FTP(~F~)..."
+"~S~SH (SFTP)..." = "SSH (SFTP)(~S~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:396
-"S~M~B (Windows share)..." = "SMB (Windows 공유)(~M~)..."
+"~F~TP..." = "FTP(~F~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
+"S~M~B (Windows share)..." = "SMB (Windows 공유)(~M~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:398
 "S~3~ (Amazon S3)..." = "S3 (Amazon S3)(~3~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:399
-"~G~Vfs/KIO (MTP, WebDAV...)..." = "GVfs/KIO (MTP, WebDAV...)(~G~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
+"~G~Vfs/KIO (MTP, WebDAV...)..." = "GVfs/KIO (MTP, WebDAV...)(~G~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "휴대폰, WebDAV 공유, Google Drive: 데스크톱이 마운트할 수 있는 모든 것"
-# navigator/widgets/shell/main_menu/main_menu.nml:403, navigator/widgets/shell/main_menu/main_menu.nml:420
+# navigator/widgets/shell/main_menu/main_menu.nml:404, navigator/widgets/shell/main_menu/main_menu.nml:421
 "~D~ocker container..." = "Docker 컨테이너(~D~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:404
+# navigator/widgets/shell/main_menu/main_menu.nml:405
 "A running container's files, through docker exec" = "실행 중인 컨테이너의 파일, docker exec로"
-# navigator/widgets/shell/main_menu/main_menu.nml:405, navigator/widgets/shell/main_menu/main_menu.nml:422
+# navigator/widgets/shell/main_menu/main_menu.nml:406, navigator/widgets/shell/main_menu/main_menu.nml:423
 "~P~odman container..." = "Podman 컨테이너(~P~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:406
+# navigator/widgets/shell/main_menu/main_menu.nml:407
 "A running container's files, through podman exec" = "실행 중인 컨테이너의 파일, podman exec로"
-# navigator/widgets/shell/main_menu/main_menu.nml:407, navigator/widgets/shell/main_menu/main_menu.nml:424
+# navigator/widgets/shell/main_menu/main_menu.nml:408, navigator/widgets/shell/main_menu/main_menu.nml:425
 "~A~ndroid device (adb)..." = "Android 기기 (adb)(~A~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:408
+# navigator/widgets/shell/main_menu/main_menu.nml:409
 "A phone's or a tablet's files, over USB debugging" = "휴대폰이나 태블릿의 파일, USB 디버깅으로"
-# navigator/widgets/shell/main_menu/main_menu.nml:411
-"~r~clone remote..." = "rclone 원격(~R~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:412
+"~r~clone remote..." = "rclone 원격(~R~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:413
 "Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox 외 약 70가지, rclone config로 설정"
-# navigator/widgets/shell/main_menu/main_menu.nml:414
+# navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "원격 셸(~O~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:417
-"A shell on a server, in a container or on a phone, in a window" = "서버, 컨테이너, 휴대폰의 셸을 창에서"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
-"~S~SH..." = "SSH(~S~)..."
+"A shell on a server, in a container or on a phone, in a window" = "서버, 컨테이너, 휴대폰의 셸을 창에서"
 # navigator/widgets/shell/main_menu/main_menu.nml:419
+"~S~SH..." = "SSH(~S~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:420
 "A login shell on a server, ssh -t" = "서버의 로그인 셸, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:421
+# navigator/widgets/shell/main_menu/main_menu.nml:422
 "A shell in a running container, docker exec -it" = "실행 중인 컨테이너의 셸, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:423
+# navigator/widgets/shell/main_menu/main_menu.nml:424
 "A shell in a running container, podman exec -it" = "실행 중인 컨테이너의 셸, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:425
-"A shell on a phone or a tablet, adb shell" = "휴대폰이나 태블릿의 셸, adb shell"
 # navigator/widgets/shell/main_menu/main_menu.nml:426
+"A shell on a phone or a tablet, adb shell" = "휴대폰이나 태블릿의 셸, adb shell"
+# navigator/widgets/shell/main_menu/main_menu.nml:427
 "~D~isconnect" = "연결 끊기(~D~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:428
+# navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "연결을 닫습니다. 그 패널은 디스크로 돌아갑니다"
-# navigator/widgets/shell/main_menu/main_menu.nml:431, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
 "Elevate ~r~oot access" = "root 권한 얻기(~R~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:434, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
 "Open root access now: the console's shell and a step refused permission run as root" = "지금 root 권한을 엽니다: 콘솔 셸과 권한이 거부된 작업을 root로 실행"
-# navigator/widgets/shell/main_menu/main_menu.nml:435
+# navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "저장된 링크(~I~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:437
+# navigator/widgets/shell/main_menu/main_menu.nml:438
 "The saved connections: edit them, or connect to one" = "저장된 연결: 편집하거나 연결"
-# navigator/widgets/shell/main_menu/main_menu.nml:439
+# navigator/widgets/shell/main_menu/main_menu.nml:440
 "Edi~t~ environment" = "환경 편집(~T~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:441
-"Edit the environment variables commands run with" = "명령 실행에 쓰이는 환경 변수를 편집합니다"
 # navigator/widgets/shell/main_menu/main_menu.nml:442
+"Edit the environment variables commands run with" = "명령 실행에 쓰이는 환경 변수를 편집합니다"
+# navigator/widgets/shell/main_menu/main_menu.nml:443
 "~U~ser menu" = "사용자 메뉴(~U~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:444
+# navigator/widgets/shell/main_menu/main_menu.nml:445
 "Commands ~H~istory" = "명령 기록(~H~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:447
+# navigator/widgets/shell/main_menu/main_menu.nml:448
 "Fu~z~zy history search..." = "기록 퍼지 검색(~Z~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:449
-"The commands typed, here and in the shell, searched by fzf" = "여기와 셸에서 입력한 명령을 fzf로 검색"
 # navigator/widgets/shell/main_menu/main_menu.nml:450
+"The commands typed, here and in the shell, searched by fzf" = "여기와 셸에서 입력한 명령을 fzf로 검색"
+# navigator/widgets/shell/main_menu/main_menu.nml:451
 "File ~E~dit History" = "파일 편집 기록(~E~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:452
+# navigator/widgets/shell/main_menu/main_menu.nml:453
 "File ~V~iew History" = "파일 보기 기록(~V~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:454
+# navigator/widgets/shell/main_menu/main_menu.nml:455
 "~M~anager" = "관리(~M~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:457
+# navigator/widgets/shell/main_menu/main_menu.nml:458
 "New file managers, swapping and hiding panels, bookmarks" = "새 파일 관리자, 패널 바꾸기와 숨기기, 책갈피"
-# navigator/widgets/shell/main_menu/main_menu.nml:460
+# navigator/widgets/shell/main_menu/main_menu.nml:461
 "~S~wap panels" = "패널 바꾸기(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:462
+# navigator/widgets/shell/main_menu/main_menu.nml:463
 "Show/hide ~l~eft panel" = "왼쪽 패널 보이기/숨기기(~L~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:464
+# navigator/widgets/shell/main_menu/main_menu.nml:465
 "Show/hide ~r~ight panel" = "오른쪽 패널 보이기/숨기기(~R~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:466
+# navigator/widgets/shell/main_menu/main_menu.nml:467
 "Show/hide inactive ~p~anel" = "비활성 패널 보이기/숨기기(~P~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:468
+# navigator/widgets/shell/main_menu/main_menu.nml:469
 "Hide the panel without the keyboard, or show it again" = "키보드가 없는 쪽 패널을 숨기거나 다시 보입니다"
-# navigator/widgets/shell/main_menu/main_menu.nml:471
+# navigator/widgets/shell/main_menu/main_menu.nml:472
 "~M~iller columns" = "Miller 열(~M~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:473
+# navigator/widgets/shell/main_menu/main_menu.nml:474
 "Browse in columns, each directory beside its parent" = "각 디렉터리를 부모 옆에 두는 열로 탐색합니다"
-# navigator/widgets/shell/main_menu/main_menu.nml:475
+# navigator/widgets/shell/main_menu/main_menu.nml:476
 "Bookmarks le~f~t" = "왼쪽 책갈피(~F~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:477
-"Send the left panel to a bookmarked directory" = "왼쪽 패널을 책갈피한 디렉터리로 보냅니다"
 # navigator/widgets/shell/main_menu/main_menu.nml:478
+"Send the left panel to a bookmarked directory" = "왼쪽 패널을 책갈피한 디렉터리로 보냅니다"
+# navigator/widgets/shell/main_menu/main_menu.nml:479
 "Bookmarks rig~h~t" = "오른쪽 책갈피(~H~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:480
+# navigator/widgets/shell/main_menu/main_menu.nml:481
 "Send the right panel to a bookmarked directory" = "오른쪽 패널을 책갈피한 디렉터리로 보냅니다"
-# navigator/widgets/shell/main_menu/main_menu.nml:484
+# navigator/widgets/shell/main_menu/main_menu.nml:485
 "Settings, configuration files, the desktop and colours" = "설정, 구성 파일, 데스크톱, 색"
-# navigator/widgets/shell/main_menu/main_menu.nml:487
-"Sett~i~ngs..." = "설정(~I~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:488
+"Sett~i~ngs..." = "설정(~I~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "모든 설정 페이지를 탭으로 한 상자에"
-# navigator/widgets/shell/main_menu/main_menu.nml:490
+# navigator/widgets/shell/main_menu/main_menu.nml:491
 "~C~onfiguration" = "구성(~C~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:492
+# navigator/widgets/shell/main_menu/main_menu.nml:493
 "S~y~stem Setup..." = "시스템 설정(~Y~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:494
+# navigator/widgets/shell/main_menu/main_menu.nml:495
 "~S~tartup..." = "시작(~S~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:496
+# navigator/widgets/shell/main_menu/main_menu.nml:497
 "~I~nterface..." = "인터페이스(~I~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:498
+# navigator/widgets/shell/main_menu/main_menu.nml:499
 "~C~onfirmations..." = "확인(~C~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:501
+# navigator/widgets/shell/main_menu/main_menu.nml:502
 "Screen sa~v~ers..." = "화면 보호기(~V~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:503
+# navigator/widgets/shell/main_menu/main_menu.nml:504
 "C~o~untry support..." = "국가 설정(~O~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:505
+# navigator/widgets/shell/main_menu/main_menu.nml:506
 "Comm~u~nications..." = "통신(~U~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:507
+# navigator/widgets/shell/main_menu/main_menu.nml:508
 "Settings for remote connections" = "원격 연결 설정"
-# navigator/widgets/shell/main_menu/main_menu.nml:509
+# navigator/widgets/shell/main_menu/main_menu.nml:510
 "~E~ditor/Viewer..." = "편집기/뷰어(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:512
+# navigator/widgets/shell/main_menu/main_menu.nml:513
 "~K~ey bindings..." = "키 바인딩(~K~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:514
+# navigator/widgets/shell/main_menu/main_menu.nml:515
 "~F~ile Manager" = "파일 관리자(~F~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:516
+# navigator/widgets/shell/main_menu/main_menu.nml:517
 "~S~etup..." = "설정(~S~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:518
+# navigator/widgets/shell/main_menu/main_menu.nml:519
 "~I~nformation panel..." = "정보 패널(~I~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/shell/main_menu/main_menu.nml:522
 "New Manager ~d~efaults..." = "새 관리자 기본값(~D~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/shell/main_menu/main_menu.nml:525
 "~C~olumn defaults..." = "열 기본값(~C~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:526
-"The columns a new panel shows" = "새 패널이 보여 줄 열"
 # navigator/widgets/shell/main_menu/main_menu.nml:527
+"The columns a new panel shows" = "새 패널이 보여 줄 열"
+# navigator/widgets/shell/main_menu/main_menu.nml:528
 "~H~ighlight groups..." = "강조 그룹(~H~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/shell/main_menu/main_menu.nml:531
 "A~r~chives" = "압축(~R~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:532
+# navigator/widgets/shell/main_menu/main_menu.nml:533
 "Current archiver..." = "현재 압축 프로그램..."
-# navigator/widgets/shell/main_menu/main_menu.nml:534
+# navigator/widgets/shell/main_menu/main_menu.nml:535
 "~Q~uick run file edit..." = "빠른 실행 파일 편집(~Q~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:536
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "quickrun.ini 편집: Ctrl+Shift+F1..F10이 실행할 명령"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "quickrun.ini 편집: Ctrl+Shift+F1..F10이 실행할 명령"
+# navigator/widgets/shell/main_menu/main_menu.nml:538
 "E~x~tension file edit..." = "확장자 파일 편집(~X~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:539
-"Edit extensions.ini: what Enter runs for each kind of file" = "extensions.ini 편집: 파일 종류마다 Enter가 실행할 것"
 # navigator/widgets/shell/main_menu/main_menu.nml:540
+"Edit extensions.ini: what Enter runs for each kind of file" = "extensions.ini 편집: 파일 종류마다 Enter가 실행할 것"
+# navigator/widgets/shell/main_menu/main_menu.nml:541
 "~H~ighlight file edit..." = "강조 파일 편집(~H~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:542
-"Edit highlight.ini: which syntax colours which file" = "highlight.ini 편집: 어떤 구문으로 어떤 파일을 색칠할지"
 # navigator/widgets/shell/main_menu/main_menu.nml:543
+"Edit highlight.ini: which syntax colours which file" = "highlight.ini 편집: 어떤 구문으로 어떤 파일을 색칠할지"
+# navigator/widgets/shell/main_menu/main_menu.nml:544
 "Macro file e~d~it..." = "매크로 파일 편집(~D~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:545
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini 편집: Ctrl+J 0으로 쓰는 편집기 매크로"
 # navigator/widgets/shell/main_menu/main_menu.nml:546
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini 편집: Ctrl+J 0으로 쓰는 편집기 매크로"
+# navigator/widgets/shell/main_menu/main_menu.nml:547
 "~G~lobal menu definition..." = "전역 메뉴 정의(~G~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:548
-"Edit the F2 user menu used everywhere" = "어디서나 쓰는 F2 사용자 메뉴를 편집합니다"
 # navigator/widgets/shell/main_menu/main_menu.nml:549
+"Edit the F2 user menu used everywhere" = "어디서나 쓰는 F2 사용자 메뉴를 편집합니다"
+# navigator/widgets/shell/main_menu/main_menu.nml:550
 "Local ~m~enu definition..." = "지역 메뉴 정의(~M~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"Edit this directory's own F2 user menu" = "이 디렉터리 전용 F2 사용자 메뉴를 편집합니다"
 # navigator/widgets/shell/main_menu/main_menu.nml:552
+"Edit this directory's own F2 user menu" = "이 디렉터리 전용 F2 사용자 메뉴를 편집합니다"
+# navigator/widgets/shell/main_menu/main_menu.nml:553
 "~V~iewers..." = "뷰어(~V~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit viewers.ini: the external viewer for each kind of file" = "viewers.ini 편집: 파일 종류별 외부 뷰어"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
+"Edit viewers.ini: the external viewer for each kind of file" = "viewers.ini 편집: 파일 종류별 외부 뷰어"
+# navigator/widgets/shell/main_menu/main_menu.nml:556
 "~E~ditors..." = "편집기(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:557
+# navigator/widgets/shell/main_menu/main_menu.nml:558
 "Edit editors.ini: the external editor for each kind of file" = "editors.ini 편집: 파일 종류별 외부 편집기"
-# navigator/widgets/shell/main_menu/main_menu.nml:559
+# navigator/widgets/shell/main_menu/main_menu.nml:560
 "~S~ave desktop" = "데스크톱 저장(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:561
-"Keep the open windows, to have them back later" = "열린 창을 기억해 나중에 되돌립니다"
 # navigator/widgets/shell/main_menu/main_menu.nml:562
+"Keep the open windows, to have them back later" = "열린 창을 기억해 나중에 되돌립니다"
+# navigator/widgets/shell/main_menu/main_menu.nml:563
 "~L~oad desktop" = "데스크톱 불러오기(~L~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:564
+# navigator/widgets/shell/main_menu/main_menu.nml:565
 "Replace these windows with the ones last saved" = "지금 창을 마지막에 저장한 것으로 바꿉니다"
-# navigator/widgets/shell/main_menu/main_menu.nml:566
+# navigator/widgets/shell/main_menu/main_menu.nml:567
 "C~o~lors..." = "색(~O~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:568
+# navigator/widgets/shell/main_menu/main_menu.nml:569
 "S~t~ore palette" = "팔레트 저장(~T~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:570
-"Save the colours as a theme of your own" = "색을 나만의 테마로 저장합니다"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
+"Save the colours as a theme of your own" = "색을 나만의 테마로 저장합니다"
+# navigator/widgets/shell/main_menu/main_menu.nml:572
 "Lo~a~d palette" = "팔레트 불러오기(~A~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:573
-"Use colours saved in a file" = "파일에 저장한 색을 씁니다"
 # navigator/widgets/shell/main_menu/main_menu.nml:574
+"Use colours saved in a file" = "파일에 저장한 색을 씁니다"
+# navigator/widgets/shell/main_menu/main_menu.nml:575
 "~W~indow" = "창(~W~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:577
-"Arrange, switch between and close windows" = "창 정렬, 전환, 닫기"
 # navigator/widgets/shell/main_menu/main_menu.nml:578
+"Arrange, switch between and close windows" = "창 정렬, 전환, 닫기"
+# navigator/widgets/shell/main_menu/main_menu.nml:579
 "~T~ile" = "바둑판식(~T~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:580
+# navigator/widgets/shell/main_menu/main_menu.nml:581
 "C~a~scade" = "계단식(~A~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:586
-"Open another window on this editor's text" = "이 편집기의 텍스트를 다른 창에서도 엽니다"
 # navigator/widgets/shell/main_menu/main_menu.nml:587
+"Open another window on this editor's text" = "이 편집기의 텍스트를 다른 창에서도 엽니다"
+# navigator/widgets/shell/main_menu/main_menu.nml:588
 "Cl~o~se all" = "모두 닫기(~O~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:590
+# navigator/widgets/shell/main_menu/main_menu.nml:591
 "~S~ize/Move" = "크기/이동(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Move and size the window with the keyboard" = "키보드로 창을 옮기고 크기를 바꿉니다"
 # navigator/widgets/shell/main_menu/main_menu.nml:593
+"Move and size the window with the keyboard" = "키보드로 창을 옮기고 크기를 바꿉니다"
+# navigator/widgets/shell/main_menu/main_menu.nml:594
 "~Z~oom" = "최대화(~Z~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:595
+# navigator/widgets/shell/main_menu/main_menu.nml:596
 "~N~ext" = "다음(~N~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:598
 "~P~revious" = "이전(~P~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:604
+# navigator/widgets/shell/main_menu/main_menu.nml:605
 "All the windows, to switch to one or close it" = "모든 창: 전환하거나 닫기"
-# navigator/widgets/shell/main_menu/main_menu.nml:606
+# navigator/widgets/shell/main_menu/main_menu.nml:607
 "~B~ackground operation..." = "백그라운드 작업(~B~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:608
+# navigator/widgets/shell/main_menu/main_menu.nml:609
 "Bring back the progress box of a copy or an erase running in the background" = "백그라운드에서 실행 중인 복사나 삭제의 진행 상자를 다시 불러옵니다"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "메뉴 매개변수"
@@ -3885,7 +3889,7 @@ flag = "KR"
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "예: mtp://Phone/, dav://host/dir, google-drive://you@gmail.com/"
 # navigator/widgets/drives/link_manager/link_manager.py:299
 "New" = "새로"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:755
+# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
 "Save" = "저장"
 # navigator/widgets/drives/link_manager/link_manager.py:360
 "Running" = "실행 중"
@@ -3967,17 +3971,17 @@ flag = "KR"
 "{names} changed there since it was fetched. Overwrite it?" = "{names}이(가) 가져온 뒤 저쪽에서 바뀌었습니다. 덮어쓰시겠습니까?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name}이(가) 바뀌었습니다. {place}에 다시 올리시겠습니까?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:643, navigator/widgets/editor/edit_window/edit_window.py:1187 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1309 ...
 "Warning" = "경고"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:400 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
 "Cannot write {path}: {error}" = "{path}에 쓸 수 없습니다: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "올리기"
 # navigator/widgets/editor/commands.py:139
 "Dupe" = "줄복제"
-# navigator/widgets/editor/commands.py:190, navigator/widgets/editor/commands.py:653
+# navigator/widgets/editor/commands.py:190, navigator/widgets/editor/commands.py:660
 "Block start" = "블록 시작"
-# navigator/widgets/editor/commands.py:196, navigator/widgets/editor/commands.py:659
+# navigator/widgets/editor/commands.py:196, navigator/widgets/editor/commands.py:666
 "Block end" = "블록 끝"
 # navigator/widgets/editor/commands.py:202
 "Hide block" = "블록 숨김"
@@ -3985,7 +3989,7 @@ flag = "KR"
 "Copy block" = "블록 복사"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "블록 이동"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:91
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
 "Indent" = "들여쓰기"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "내어쓰기"
@@ -4056,122 +4060,130 @@ flag = "KR"
 # navigator/widgets/editor/commands.py:472
 "Soft wrap" = "화면 줄 바꿈"
 # navigator/widgets/editor/commands.py:479
+"Split preview" = "분할 미리 보기"
+# navigator/widgets/editor/commands.py:486
 "Optimal fill" = "최적 채우기"
-# navigator/widgets/editor/commands.py:485
+# navigator/widgets/editor/commands.py:492
 "Current line highlight" = "현재 줄 강조"
-# navigator/widgets/editor/commands.py:491
+# navigator/widgets/editor/commands.py:498
 "Current column highlight" = "현재 열 강조"
-# navigator/widgets/editor/commands.py:497
+# navigator/widgets/editor/commands.py:504
 "Syntax highlight" = "구문 강조"
-# navigator/widgets/editor/commands.py:505
+# navigator/widgets/editor/commands.py:512
 "Hidden characters" = "숨은 문자"
-# navigator/widgets/editor/commands.py:512, navigator/widgets/editor/file_type_menu.py:86
+# navigator/widgets/editor/commands.py:519, navigator/widgets/editor/file_type_menu.py:86
 "File type" = "파일 형식"
-# navigator/widgets/editor/commands.py:520, navigator/widgets/editor/format_menu.py:88
+# navigator/widgets/editor/commands.py:527, navigator/widgets/editor/format_menu.py:88
 "Line endings" = "줄 끝"
-# navigator/widgets/editor/commands.py:528, navigator/widgets/editor/file_editor/line_format.py:113, navigator/widgets/editor/format_menu.py:95 ...
+# navigator/widgets/editor/commands.py:535, navigator/widgets/editor/file_editor/line_format.py:113, navigator/widgets/editor/format_menu.py:95 ...
 "Encoding" = "인코딩"
-# navigator/widgets/editor/commands.py:572
-"AutoBrackets" = "괄호 자동 닫기"
 # navigator/widgets/editor/commands.py:579
-"Auto wrap" = "자동 줄 바꿈"
+"AutoBrackets" = "괄호 자동 닫기"
 # navigator/widgets/editor/commands.py:586
+"Auto wrap" = "자동 줄 바꿈"
+# navigator/widgets/editor/commands.py:593
 "Justify on wrap" = "줄 바꿈 시 양쪽 맞춤"
-# navigator/widgets/editor/commands.py:592
-"Margins" = "여백"
 # navigator/widgets/editor/commands.py:599
+"Margins" = "여백"
+# navigator/widgets/editor/commands.py:606
 "Go to line" = "줄로 이동"
-# navigator/widgets/editor/commands.py:605
+# navigator/widgets/editor/commands.py:612
 "Uppercase word" = "단어 대문자로"
-# navigator/widgets/editor/commands.py:611
+# navigator/widgets/editor/commands.py:618
 "Lowercase word" = "단어 소문자로"
-# navigator/widgets/editor/commands.py:617
+# navigator/widgets/editor/commands.py:624
 "Capitalize word" = "단어 첫 글자 대문자"
-# navigator/widgets/editor/commands.py:623
+# navigator/widgets/editor/commands.py:630
 "Uppercase line" = "줄 대문자로"
-# navigator/widgets/editor/commands.py:629
+# navigator/widgets/editor/commands.py:636
 "Lowercase line" = "줄 소문자로"
-# navigator/widgets/editor/commands.py:635
+# navigator/widgets/editor/commands.py:642
 "Capitalize line" = "줄 첫 글자 대문자"
-# navigator/widgets/editor/commands.py:641
+# navigator/widgets/editor/commands.py:648
 "Mark word" = "단어 표시"
-# navigator/widgets/editor/commands.py:647
+# navigator/widgets/editor/commands.py:654
 "Mark line" = "줄 표시"
-# navigator/widgets/editor/commands.py:666
+# navigator/widgets/editor/commands.py:673
 "Place marker" = "표식 두기"
-# navigator/widgets/editor/commands.py:675
+# navigator/widgets/editor/commands.py:682
 "Go to marker" = "표식으로 이동"
-# navigator/widgets/editor/commands.py:685
+# navigator/widgets/editor/commands.py:692
 "Macro" = "매크로"
-# navigator/widgets/editor/commands.py:691
+# navigator/widgets/editor/commands.py:698
 "Read block" = "블록 읽기"
-# navigator/widgets/editor/commands.py:697
+# navigator/widgets/editor/commands.py:704
 "Write block" = "블록 쓰기"
-# navigator/widgets/editor/commands.py:703
+# navigator/widgets/editor/commands.py:710
 "Insert date" = "날짜 삽입"
-# navigator/widgets/editor/commands.py:709
-"Insert time" = "시간 삽입"
 # navigator/widgets/editor/commands.py:716
+"Insert time" = "시간 삽입"
+# navigator/widgets/editor/commands.py:723
 "Vertical blocks" = "세로 블록"
-# navigator/widgets/editor/commands.py:718
+# navigator/widgets/editor/commands.py:725
 "Block" = "블록"
-# navigator/widgets/editor/commands.py:731
+# navigator/widgets/editor/commands.py:738
 "Redo" = "다시 실행"
-# navigator/widgets/editor/commands.py:737
+# navigator/widgets/editor/commands.py:744
 "Open" = "열기"
-# navigator/widgets/editor/commands.py:743, navigator/widgets/viewer/commands.py:115
+# navigator/widgets/editor/commands.py:750, navigator/widgets/viewer/commands.py:115
 "Save as" = "다른 이름 저장"
-# navigator/widgets/editor/commands.py:749
+# navigator/widgets/editor/commands.py:756
 "Save all" = "모두 저장"
-# navigator/widgets/editor/commands.py:764, navigator/lib/config/keybindings.py
+# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "프로젝트 트리"
-# navigator/widgets/editor/edit_window/edit_window.py:67, navigator/widgets/editor/file_editor/line_format.py:99
+# navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{line}번 줄의 {char} (U+{code:04X})는 {encoding}(으)로 쓸 수 없습니다"
-# navigator/widgets/editor/edit_window/edit_window.py:558
+# navigator/widgets/editor/edit_window/edit_window.py:571
 "Not for SmartPad" = "SmartPad에서는 안 됩니다"
-# navigator/widgets/editor/edit_window/edit_window.py:1185
+# navigator/widgets/editor/edit_window/edit_window.py:573
+"Only for Markdown and HTML files" = "Markdown 및 HTML 파일 전용"
+# navigator/widgets/editor/edit_window/edit_window.py:1307
 "Untitled" = "제목 없음"
-# navigator/widgets/editor/edit_window/edit_window.py:556, navigator/widgets/editor/file_editor/file_editor.py:810
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:810
 "No block is marked" = "표시한 블록이 없습니다"
-# navigator/widgets/editor/edit_window/edit_window.py:703
+# navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "블록 복사 위치"
-# navigator/widgets/editor/edit_window/edit_window.py:703
+# navigator/widgets/editor/edit_window/edit_window.py:825
 "File ~N~ame" = "파일 이름(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.py:778
+# navigator/widgets/editor/edit_window/edit_window.py:900
 "Paste from File" = "파일에서 붙여넣기"
-# navigator/widgets/editor/edit_window/edit_window.py:778
+# navigator/widgets/editor/edit_window/edit_window.py:900
 "~P~aste from" = "붙여넣을 파일(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
 "Open a File" = "파일 열기"
-# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "다른 이름으로 저장"
-# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "다른 이름으로 저장(~S~)"
-# navigator/widgets/editor/edit_window/edit_window.py:184
+# navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:186, navigator/widgets/editor/edit_window/edit_window.py:188
+# navigator/widgets/editor/edit_window/edit_window.py:618
+"Drag to resize the preview" = "드래그하여 미리 보기 크기 조절"
+# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+"Double-click to split them evenly" = "더블 클릭하면 균등하게 나눕니다"
+# navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "편집 - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:644, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "파일 {name}이(가)\n이미 있습니다.\n덮어쓰시겠습니까?"
-# navigator/widgets/editor/edit_window/edit_window.py:999
+# navigator/widgets/editor/edit_window/edit_window.py:1121
 "Print {n} line?" = ["{n}줄을 인쇄하시겠습니까?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1007
+# navigator/widgets/editor/edit_window/edit_window.py:1129
 "Cannot print: {error}" = "인쇄할 수 없습니다: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:382
+# navigator/widgets/editor/edit_window/edit_window.py:395
 "Confirm file save" = "파일 저장 확인"
-# navigator/widgets/editor/edit_window/edit_window.py:914, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "검색 문자열을 찾을 수 없습니다"
-# navigator/widgets/editor/edit_window/edit_window.py:920, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "정보"
-# navigator/widgets/editor/edit_window/edit_window.py:920
+# navigator/widgets/editor/edit_window/edit_window.py:1042
 "{n} replace made" = ["{n}개 바꿨습니다"]
-# navigator/widgets/editor/edit_window/edit_window.py:1064, navigator/widgets/editor/project_window/project_window.py:251, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "{path}을(를) 열 수 없습니다: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:671
+# navigator/widgets/editor/edit_window/edit_window.py:793
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "파일 {name}은(는)\n읽기 전용입니다.\n그래도 수정하시겠습니까?"
-# navigator/widgets/editor/edit_window/edit_window.py:1188
+# navigator/widgets/editor/edit_window/edit_window.py:1310
 "File {name} was modified. Save?" = "파일 {name}이(가) 수정되었습니다. 저장하시겠습니까?"
-# navigator/widgets/editor/edit_window/edit_window.py:383
+# navigator/widgets/editor/edit_window/edit_window.py:396
 "Save file {name}?" = "파일 {name}을(를) 저장하시겠습니까?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "이 작업에는 세로 블록이 필요합니다"
@@ -4257,65 +4269,69 @@ flag = "KR"
 "~S~ave with encoding" = "인코딩 지정해 저장(~S~)"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "파일 쓰는 중"
-# navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/option_items.py:133
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:109, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:111
+# navigator/widgets/editor/option_items.py:128
 "Img" = "그림"
-# navigator/widgets/editor/option_items.py:113, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:115
-"RST" = "RST"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
-"Text" = "텍스트"
-# navigator/widgets/editor/option_items.py:89
-"Insert or overwrite" = "삽입 또는 덮어쓰기"
-# navigator/widgets/editor/option_items.py:91
-"Indent new lines automatically" = "새 줄 자동 들여쓰기"
-# navigator/widgets/editor/option_items.py:96, navigator/widgets/editor/option_items.py:133
-"Wrap" = "줄"
-# navigator/widgets/editor/option_items.py:96
-"Wrap lines at the right margin" = "오른쪽 여백에서 줄 바꿈"
-# navigator/widgets/editor/option_items.py:97
-"Brk" = "괄호"
-# navigator/widgets/editor/option_items.py:97
-"Close brackets automatically" = "괄호 자동 닫기"
-# navigator/widgets/editor/option_items.py:98, navigator/widgets/editor/option_items.py:134
-"Hi" = "강조"
-# navigator/widgets/editor/option_items.py:98, navigator/widgets/editor/option_items.py:134
-"Highlight the syntax" = "구문 강조"
-# navigator/widgets/editor/option_items.py:99, navigator/widgets/editor/option_items.py:135
-"Show hidden characters" = "숨은 문자 표시"
-# navigator/widgets/editor/option_items.py:133, navigator/settings.py
-"Wrap long lines" = "긴 줄 바꿈"
-# navigator/widgets/editor/option_items.py:88
-"Ovr" = "덮어"
-# navigator/widgets/editor/option_items.py:88
-"Ins" = "삽입"
-# navigator/widgets/editor/option_items.py:90
-"Line or column blocks" = "줄 또는 열 블록"
-# navigator/widgets/editor/option_items.py:95
-"Tab types tab characters" = "Tab 키로 탭 문자 입력"
-# navigator/widgets/editor/option_items.py:101, navigator/widgets/editor/option_items.py:138
-"File type for highlighting" = "강조용 파일 형식"
 # navigator/widgets/editor/option_items.py:132
+"RST" = "RST"
+# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+"Text" = "텍스트"
+# navigator/widgets/editor/option_items.py:101
+"Insert or overwrite" = "삽입 또는 덮어쓰기"
+# navigator/widgets/editor/option_items.py:103
+"Indent new lines automatically" = "새 줄 자동 들여쓰기"
+# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
+"Wrap" = "줄"
+# navigator/widgets/editor/option_items.py:108
+"Wrap lines at the right margin" = "오른쪽 여백에서 줄 바꿈"
+# navigator/widgets/editor/option_items.py:109
+"Brk" = "괄호"
+# navigator/widgets/editor/option_items.py:109
+"Close brackets automatically" = "괄호 자동 닫기"
+# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
+"Hi" = "강조"
+# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
+"Highlight the syntax" = "구문 강조"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
+"Show hidden characters" = "숨은 문자 표시"
+# navigator/widgets/editor/option_items.py:150, navigator/settings.py
+"Wrap long lines" = "긴 줄 바꿈"
+# navigator/widgets/editor/option_items.py:100
+"Ovr" = "덮어"
+# navigator/widgets/editor/option_items.py:100
+"Ins" = "삽입"
+# navigator/widgets/editor/option_items.py:102
+"Line or column blocks" = "줄 또는 열 블록"
+# navigator/widgets/editor/option_items.py:107
+"Tab types tab characters" = "Tab 키로 탭 문자 입력"
+# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+"File type for highlighting" = "강조용 파일 형식"
+# navigator/widgets/editor/option_items.py:149
 "View as text, hex or dump" = "텍스트, 16진, 덤프로 보기"
-# navigator/widgets/editor/option_items.py:136
+# navigator/widgets/editor/option_items.py:153
 "Character encoding" = "문자 인코딩"
-# navigator/widgets/editor/option_items.py:142
+# navigator/widgets/editor/option_items.py:159
 "Show the markup rendered" = "마크업을 렌더링해 표시"
-# navigator/widgets/editor/option_items.py:94, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "탭"
-# navigator/widgets/editor/option_items.py:126
+# navigator/widgets/editor/option_items.py:115
+"Split" = "분할"
+# navigator/widgets/editor/option_items.py:143
 "Hex" = "16진"
-# navigator/widgets/editor/option_items.py:126
+# navigator/widgets/editor/option_items.py:143
 "Dump" = "덤프"
-# navigator/widgets/editor/project_window/project_window.py:110
+# navigator/widgets/editor/preview_view/preview_view.py:138
+"Too large to render" = "너무 커서 렌더링할 수 없음"
+# navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "프로젝트 - {name}"
-# navigator/widgets/editor/project_window/project_window.py:471
+# navigator/widgets/editor/project_window/project_window.py:482
 "Drag to resize the tree" = "드래그하여 트리 크기 조절"
-# navigator/widgets/editor/project_window/project_window.py:471
+# navigator/widgets/editor/project_window/project_window.py:482
 "Double-click to reset its width" = "더블 클릭하면 너비를 되돌립니다"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "ACL 항목 편집"
@@ -5043,8 +5059,6 @@ flag = "KR"
 "a name cannot hold a /" = "이름에 /를 넣을 수 없습니다"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "드래그하여 패널 크기 조절"
-# navigator/widgets/manager/manager/sides.py:280
-"Double-click to split them evenly" = "더블 클릭하면 균등하게 나눕니다"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "파일 관리자 {left},{right}"
 # navigator/widgets/manager/manager/undo_trash.py:300

@@ -49,7 +49,7 @@ flag = "TW"
 "~A~dd..." = "新增(~A~)..."
 # navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:44, navigator/widgets/drives/links_dialog/links_dialog.nml:61
 "~E~dit..." = "編輯(~E~)..."
-# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:264 ...
+# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:288 ...
 "~D~elete" = "刪除(~D~)"
 # navigator/widgets/drives/host_key_query/host_key_query.nml:11
 "Unknown SSH host" = "未知的 SSH 主機"
@@ -87,293 +87,297 @@ flag = "TW"
 "~S~ave in keyring" = "儲存到金鑰環(~S~)"
 # navigator/widgets/drives/password_dialog/password_dialog.nml:34
 "Remember the password in the desktop's keyring, so it is not asked again" = "將密碼記在桌面的金鑰環中，不再詢問"
-# navigator/widgets/editor/edit_window/edit_window.nml:239
+# navigator/widgets/editor/edit_window/edit_window.nml:263
 "~E~ditor" = "編輯器(~E~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:241
+# navigator/widgets/editor/edit_window/edit_window.nml:265
 "Editing, the file, search, paragraphs and blocks" = "編輯、檔案、搜尋、段落和區塊"
-# navigator/widgets/editor/edit_window/edit_window.nml:246, navigator/widgets/editor/file_editor/mouse.py:63
+# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:63
 "~U~ndo" = "復原(~U~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:247, navigator/widgets/editor/file_editor/mouse.py:64
+# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:64
 "R~e~do" = "重做(~E~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:252
+# navigator/widgets/editor/edit_window/edit_window.nml:276
 "C~o~py to..." = "複製到(~O~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:253
+# navigator/widgets/editor/edit_window/edit_window.nml:277
 "Write the block to a file" = "將區塊寫入檔案"
-# navigator/widgets/editor/edit_window/edit_window.nml:254
+# navigator/widgets/editor/edit_window/edit_window.nml:278
 "P~a~ste from..." = "從檔案貼上(~A~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:255
-"Insert a file's text at the cursor" = "在游標處插入檔案的文字"
-# navigator/widgets/editor/edit_window/edit_window.nml:258
-"Delete the selection without copying it to the clipboard" = "刪除選取內容，不複製到剪貼簿"
-# navigator/widgets/editor/edit_window/edit_window.nml:266
-"Delete a line, a word or the rest of the line" = "刪除一行、一個單字或行的其餘部分"
-# navigator/widgets/editor/edit_window/edit_window.nml:267, navigator/widgets/editor/file_editor/mouse.py:70
-"~D~elete line" = "刪除行(~D~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:268, navigator/widgets/editor/file_editor/mouse.py:71
-"Delete ~w~ord left" = "刪除左側單字(~W~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:269
-"Delete word ri~g~ht" = "刪除右側單字(~G~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:270
-"Delete from the cursor to the start of the next word" = "從游標刪除到下一個單字的開頭"
-# navigator/widgets/editor/edit_window/edit_window.nml:271
-"Delete to e~n~d of line" = "刪除到行尾(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:272
-"Delete from the cursor to the end of the line" = "從游標刪除到行尾"
-# navigator/widgets/editor/edit_window/edit_window.nml:273
-"Insert l~i~ne" = "插入行(~I~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:275, navigator/widgets/shell/main_menu/main_menu.nml:92
-"~F~ile" = "檔案(~F~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:277, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135 ...
-"~O~pen..." = "開啟(~O~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:278, navigator/widgets/drives/host_key_query/host_key_query.py:26
-"~S~ave" = "儲存(~S~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:279
-"Save ~a~s..." = "另存新檔(~A~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:280
-"Save a~l~l..." = "全部儲存(~L~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:282, navigator/widgets/shell/main_menu/main_menu.nml:584
-"New ~v~iew" = "新檢視(~V~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:283
-"Open another window on this text" = "在另一個視窗中開啟此文字"
-# navigator/widgets/editor/edit_window/edit_window.nml:287
-"Line en~d~ings" = "換行符(~D~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:289
-"En~c~oding" = "編碼(~C~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/shell/main_menu/main_menu.nml:251
-"~P~rint" = "列印(~P~)"
+"Insert a file's text at the cursor" = "在游標處插入檔案的文字"
+# navigator/widgets/editor/edit_window/edit_window.nml:282
+"Delete the selection without copying it to the clipboard" = "刪除選取內容，不複製到剪貼簿"
+# navigator/widgets/editor/edit_window/edit_window.nml:290
+"Delete a line, a word or the rest of the line" = "刪除一行、一個單字或行的其餘部分"
+# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:70
+"~D~elete line" = "刪除行(~D~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:71
+"Delete ~w~ord left" = "刪除左側單字(~W~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:293
-"Print ~b~lock" = "列印區塊(~B~)"
+"Delete word ri~g~ht" = "刪除右側單字(~G~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:294
+"Delete from the cursor to the start of the next word" = "從游標刪除到下一個單字的開頭"
+# navigator/widgets/editor/edit_window/edit_window.nml:295
+"Delete to e~n~d of line" = "刪除到行尾(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:296
-"~M~ain menu" = "主選單(~M~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:297, navigator/widgets/shell/main_menu/main_menu.nml:314
-"E~x~it" = "結束(~X~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:298, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
-"~S~earch" = "搜尋(~S~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:301
-"Find ~b~ar" = "尋找欄(~B~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:302
-"Search as you type, in a bar over the text" = "邊輸入邊搜尋，在文字上方的欄中"
+"Delete from the cursor to the end of the line" = "從游標刪除到行尾"
+# navigator/widgets/editor/edit_window/edit_window.nml:297
+"Insert l~i~ne" = "插入行(~I~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:299, navigator/widgets/shell/main_menu/main_menu.nml:92
+"~F~ile" = "檔案(~F~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:301, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135 ...
+"~O~pen..." = "開啟(~O~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:302, navigator/widgets/drives/host_key_query/host_key_query.py:26
+"~S~ave" = "儲存(~S~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:303
-"Replace b~a~r" = "取代欄(~A~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:305, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
-"~F~ind..." = "尋找(~F~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/editor/file_editor/mouse.py:75
-"~R~eplace..." = "取代(~R~)..."
+"Save ~a~s..." = "另存新檔(~A~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:304
+"Save a~l~l..." = "全部儲存(~L~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:585
+"New ~v~iew" = "新檢視(~V~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
-"~S~earch again" = "再次搜尋(~S~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:308
-"Re~v~ersed search" = "反向搜尋(~V~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:309
-"~G~o to line number..." = "跳至行號(~G~)..."
+"Open another window on this text" = "在另一個視窗中開啟此文字"
 # navigator/widgets/editor/edit_window/edit_window.nml:311
-"~M~atching bracket" = "對應括號(~M~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:312
-"Jump to the bracket that pairs with the one at the cursor" = "跳到與游標處括號配對的括號"
+"Line en~d~ings" = "換行符(~D~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:313
+"En~c~oding" = "編碼(~C~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:316, navigator/widgets/shell/main_menu/main_menu.nml:251
+"~P~rint" = "列印(~P~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:317
-"Pla~c~e marker" = "放置標記(~C~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:319
-"Keep the cursor's place as one of nine markers" = "將游標位置儲存為九個標記之一"
-# navigator/widgets/editor/edit_window/edit_window.nml:320, navigator/widgets/editor/edit_window/edit_window.nml:341
-"Marker ~1~" = "標記 1(~1~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:321
-"Keep the cursor's place as marker 1" = "將游標位置儲存為標記 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:322, navigator/widgets/editor/edit_window/edit_window.nml:343
-"Marker ~2~" = "標記 2(~2~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:323
-"Keep the cursor's place as marker 2" = "將游標位置儲存為標記 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:324, navigator/widgets/editor/edit_window/edit_window.nml:345
-"Marker ~3~" = "標記 3(~3~)"
+"Print ~b~lock" = "列印區塊(~B~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:320
+"~M~ain menu" = "主選單(~M~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:321, navigator/widgets/shell/main_menu/main_menu.nml:315
+"E~x~it" = "結束(~X~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:322, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
+"~S~earch" = "搜尋(~S~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:325
-"Keep the cursor's place as marker 3" = "將游標位置儲存為標記 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:326, navigator/widgets/editor/edit_window/edit_window.nml:347
-"Marker ~4~" = "標記 4(~4~)"
+"Find ~b~ar" = "尋找欄(~B~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:326
+"Search as you type, in a bar over the text" = "邊輸入邊搜尋，在文字上方的欄中"
 # navigator/widgets/editor/edit_window/edit_window.nml:327
-"Keep the cursor's place as marker 4" = "將游標位置儲存為標記 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:328, navigator/widgets/editor/edit_window/edit_window.nml:349
-"Marker ~5~" = "標記 5(~5~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:329
-"Keep the cursor's place as marker 5" = "將游標位置儲存為標記 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/edit_window/edit_window.nml:351
-"Marker ~6~" = "標記 6(~6~)"
+"Replace b~a~r" = "取代欄(~A~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
+"~F~ind..." = "尋找(~F~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:75
+"~R~eplace..." = "取代(~R~)..."
 # navigator/widgets/editor/edit_window/edit_window.nml:331
-"Keep the cursor's place as marker 6" = "將游標位置儲存為標記 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:332, navigator/widgets/editor/edit_window/edit_window.nml:353
-"Marker ~7~" = "標記 7(~7~)"
+"~S~earch again" = "再次搜尋(~S~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:332
+"Re~v~ersed search" = "反向搜尋(~V~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:333
-"Keep the cursor's place as marker 7" = "將游標位置儲存為標記 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:334, navigator/widgets/editor/edit_window/edit_window.nml:355
-"Marker ~8~" = "標記 8(~8~)"
+"~G~o to line number..." = "跳至行號(~G~)..."
 # navigator/widgets/editor/edit_window/edit_window.nml:335
-"Keep the cursor's place as marker 8" = "將游標位置儲存為標記 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:336, navigator/widgets/editor/edit_window/edit_window.nml:357
-"Marker ~9~" = "標記 9(~9~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:337
-"Keep the cursor's place as marker 9" = "將游標位置儲存為標記 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:338
-"G~o~ to marker" = "跳至標記(~O~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:340
-"Take the cursor back to a place kept as a marker" = "將游標帶回儲存為標記的位置"
-# navigator/widgets/editor/edit_window/edit_window.nml:342
-"Take the cursor back to marker 1" = "將游標帶回標記 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:344
-"Take the cursor back to marker 2" = "將游標帶回標記 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:346
-"Take the cursor back to marker 3" = "將游標帶回標記 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:348
-"Take the cursor back to marker 4" = "將游標帶回標記 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:350
-"Take the cursor back to marker 5" = "將游標帶回標記 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:352
-"Take the cursor back to marker 6" = "將游標帶回標記 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:354
-"Take the cursor back to marker 7" = "將游標帶回標記 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:356
-"Take the cursor back to marker 8" = "將游標帶回標記 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:358
-"Take the cursor back to marker 9" = "將游標帶回標記 9"
+"~M~atching bracket" = "對應括號(~M~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:336
+"Jump to the bracket that pairs with the one at the cursor" = "跳到與游標處括號配對的括號"
+# navigator/widgets/editor/edit_window/edit_window.nml:341
+"Pla~c~e marker" = "放置標記(~C~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:343
+"Keep the cursor's place as one of nine markers" = "將游標位置儲存為九個標記之一"
+# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
+"Marker ~1~" = "標記 1(~1~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:345
+"Keep the cursor's place as marker 1" = "將游標位置儲存為標記 1"
+# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
+"Marker ~2~" = "標記 2(~2~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:347
+"Keep the cursor's place as marker 2" = "將游標位置儲存為標記 2"
+# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
+"Marker ~3~" = "標記 3(~3~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:349
+"Keep the cursor's place as marker 3" = "將游標位置儲存為標記 3"
+# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
+"Marker ~4~" = "標記 4(~4~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:351
+"Keep the cursor's place as marker 4" = "將游標位置儲存為標記 4"
+# navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
+"Marker ~5~" = "標記 5(~5~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:353
+"Keep the cursor's place as marker 5" = "將游標位置儲存為標記 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
+"Marker ~6~" = "標記 6(~6~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:355
+"Keep the cursor's place as marker 6" = "將游標位置儲存為標記 6"
+# navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
+"Marker ~7~" = "標記 7(~7~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:357
+"Keep the cursor's place as marker 7" = "將游標位置儲存為標記 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
+"Marker ~8~" = "標記 8(~8~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
-"Pa~r~agraph" = "段落(~R~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:361, navigator/widgets/editor/edit_window/edit_window.nml:373
-"~J~ustify" = "兩端對齊(~J~)"
+"Keep the cursor's place as marker 8" = "將游標位置儲存為標記 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
+"Marker ~9~" = "標記 9(~9~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:361
+"Keep the cursor's place as marker 9" = "將游標位置儲存為標記 9"
 # navigator/widgets/editor/edit_window/edit_window.nml:362
-"Justify the block's paragraph to both margins" = "將區塊所在段落對齊到左右邊距"
-# navigator/widgets/editor/edit_window/edit_window.nml:363, navigator/widgets/editor/edit_window/edit_window.nml:375
-"~R~ight" = "右對齊(~R~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:377
-"~L~eft" = "左對齊(~L~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:365, navigator/widgets/editor/edit_window/edit_window.nml:379
-"~C~enter" = "置中(~C~)"
+"G~o~ to marker" = "跳至標記(~O~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:364
+"Take the cursor back to a place kept as a marker" = "將游標帶回儲存為標記的位置"
+# navigator/widgets/editor/edit_window/edit_window.nml:366
+"Take the cursor back to marker 1" = "將游標帶回標記 1"
+# navigator/widgets/editor/edit_window/edit_window.nml:368
+"Take the cursor back to marker 2" = "將游標帶回標記 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:370
-"Current li~n~e" = "目前行(~N~)"
+"Take the cursor back to marker 3" = "將游標帶回標記 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:372
-"Format the cursor's line alone" = "僅格式化游標所在行"
+"Take the cursor back to marker 4" = "將游標帶回標記 4"
 # navigator/widgets/editor/edit_window/edit_window.nml:374
-"Justify the cursor's line to both margins" = "將游標所在行兩端對齊"
+"Take the cursor back to marker 5" = "將游標帶回標記 5"
 # navigator/widgets/editor/edit_window/edit_window.nml:376
-"Put the cursor's line against the right margin" = "將游標所在行靠右邊距"
+"Take the cursor back to marker 6" = "將游標帶回標記 6"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Put the cursor's line at the left margin" = "將游標所在行靠左邊距"
+"Take the cursor back to marker 7" = "將游標帶回標記 7"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"Center the cursor's line between the margins" = "將游標所在行在邊距間置中"
+"Take the cursor back to marker 8" = "將游標帶回標記 8"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"~M~argins..." = "邊距(~M~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:383, navigator/widgets/editor/edit_window/edit_window.nml:432, navigator/widgets/editor/edit_window/edit_window.nml:437 ...
-"~B~lock" = "區塊(~B~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:388
-"Mar~k~ start" = "標記開始(~K~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:389
-"Begin the block at the cursor" = "從游標處開始區塊"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Mark ~e~nd" = "標記結束(~E~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:391
-"End the block at the cursor" = "在游標處結束區塊"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Mark ~w~ord" = "標記單字(~W~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:393
-"Mark the word at the cursor as the block" = "將游標處的單字標記為區塊"
+"Take the cursor back to marker 9" = "將游標帶回標記 9"
+# navigator/widgets/editor/edit_window/edit_window.nml:383
+"Pa~r~agraph" = "段落(~R~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:397
+"~J~ustify" = "兩端對齊(~J~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:386
+"Justify the block's paragraph to both margins" = "將區塊所在段落對齊到左右邊距"
+# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:399
+"~R~ight" = "右對齊(~R~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:388, navigator/widgets/editor/edit_window/edit_window.nml:401
+"~L~eft" = "左對齊(~L~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:403
+"~C~enter" = "置中(~C~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"Mark li~n~e" = "標記行(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:395
-"Mark the cursor's line as the block" = "將游標所在行標記為區塊"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"~G~o to block start" = "跳至區塊開頭(~G~)"
+"Current li~n~e" = "目前行(~N~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:396
+"Format the cursor's line alone" = "僅格式化游標所在行"
 # navigator/widgets/editor/edit_window/edit_window.nml:398
-"Take the cursor to where the block begins" = "將游標移到區塊開始處"
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Go to block en~d~" = "跳至區塊結尾(~D~)"
+"Justify the cursor's line to both margins" = "將游標所在行兩端對齊"
 # navigator/widgets/editor/edit_window/edit_window.nml:400
-"Take the cursor to where the block ends" = "將游標移到區塊結束處"
+"Put the cursor's line against the right margin" = "將游標所在行靠右邊距"
 # navigator/widgets/editor/edit_window/edit_window.nml:402
-"~M~ove" = "移動(~M~)"
+"Put the cursor's line at the left margin" = "將游標所在行靠左邊距"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"~I~ndent" = "縮排(~I~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:405
-"~U~nindent" = "取消縮排(~U~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:407
-"~H~ide/show block" = "隱藏/顯示區塊(~H~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"Hide the marked block, or show it again" = "隱藏已標記的區塊，或重新顯示"
-# navigator/widgets/editor/edit_window/edit_window.nml:410
-"U~p~percase" = "大寫(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:411, navigator/widgets/editor/edit_window/edit_window.nml:433
-"~L~owercase" = "小寫(~L~)"
+"Center the cursor's line between the margins" = "將游標所在行在邊距間置中"
+# navigator/widgets/editor/edit_window/edit_window.nml:406
+"~M~argins..." = "邊距(~M~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/editor/edit_window/edit_window.nml:461 ...
+"~B~lock" = "區塊(~B~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Capi~t~alize" = "首字母大寫(~T~)"
+"Mar~k~ start" = "標記開始(~K~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:413
+"Begin the block at the cursor" = "從游標處開始區塊"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"~S~ort" = "排序(~S~)"
+"Mark ~e~nd" = "標記結束(~E~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:415
-"Sort the lines by the column block" = "按欄區塊對各行排序"
+"End the block at the cursor" = "在游標處結束區塊"
+# navigator/widgets/editor/edit_window/edit_window.nml:416
+"Mark ~w~ord" = "標記單字(~W~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:417
-"C~a~lculate sum" = "計算總和(~A~)"
+"Mark the word at the cursor as the block" = "將游標處的單字標記為區塊"
 # navigator/widgets/editor/edit_window/edit_window.nml:418
-"Add up the column block's numbers; the sum goes to the clipboard" = "對欄區塊中的數字求和，結果放入剪貼簿"
+"Mark li~n~e" = "標記行(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:419
-"~M~isc" = "雜項(~M~)"
+"Mark the cursor's line as the block" = "將游標所在行標記為區塊"
 # navigator/widgets/editor/edit_window/edit_window.nml:421
-"Insert ~d~ate" = "插入日期(~D~)"
+"~G~o to block start" = "跳至區塊開頭(~G~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:422
-"Insert ~t~ime" = "插入時間(~T~)"
+"Take the cursor to where the block begins" = "將游標移到區塊開始處"
 # navigator/widgets/editor/edit_window/edit_window.nml:423
-"Du~p~licate line" = "複製行(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:424, navigator/widgets/shell/main_menu/main_menu.nml:376
-"Character ta~b~le" = "字元表(~B~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:425
-"Line Dra~w~ing" = "畫線(~W~)"
+"Go to block en~d~" = "跳至區塊結尾(~D~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:424
+"Take the cursor to where the block ends" = "將游標移到區塊結束處"
 # navigator/widgets/editor/edit_window/edit_window.nml:426
-"Draw lines with the arrow keys: off, single, double" = "用方向鍵畫線：關、單線、雙線"
+"~M~ove" = "移動(~M~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:428
-"~U~ppercase" = "大寫(~U~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:430, navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:440
-"~W~ord" = "單字(~W~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:431, navigator/widgets/editor/edit_window/edit_window.nml:436, navigator/widgets/editor/edit_window/edit_window.nml:441
-"~L~ine" = "行(~L~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:438, navigator/widgets/editor/file_editor/mouse.py:83
-"~C~apitalize" = "首字母大寫(~C~)"
+"~I~ndent" = "縮排(~I~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:429
+"~U~nindent" = "取消縮排(~U~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:431
+"~H~ide/show block" = "隱藏/顯示區塊(~H~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:432
+"Hide the marked block, or show it again" = "隱藏已標記的區塊，或重新顯示"
+# navigator/widgets/editor/edit_window/edit_window.nml:434
+"U~p~percase" = "大寫(~P~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:457
+"~L~owercase" = "小寫(~L~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:436
+"Capi~t~alize" = "首字母大寫(~T~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:438
+"~S~ort" = "排序(~S~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:439
+"Sort the lines by the column block" = "按欄區塊對各行排序"
+# navigator/widgets/editor/edit_window/edit_window.nml:441
+"C~a~lculate sum" = "計算總和(~A~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:442
+"Add up the column block's numbers; the sum goes to the clipboard" = "對欄區塊中的數字求和，結果放入剪貼簿"
 # navigator/widgets/editor/edit_window/edit_window.nml:443
-"Optio~n~s" = "選項(~N~)"
+"~M~isc" = "雜項(~M~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:445
-"~B~ackspace indents" = "Backspace 退格縮排(~B~)"
+"Insert ~d~ate" = "插入日期(~D~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"Backspace at a line's start goes back to an indent above" = "在行首按 Backspace 退回到上方的縮排位置"
+"Insert ~t~ime" = "插入時間(~T~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"AutoB~r~ackets" = "自動括號(~R~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:448
-"Auto~i~ndent" = "自動縮排(~I~)"
+"Du~p~licate line" = "複製行(~P~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:448, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "字元表(~B~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"~A~uto wrap" = "自動換行(~A~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:450, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "換行時對齊(~J~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:451
-"Widen a wrapped line to the margin" = "將換行後的行拉伸到邊距"
-# navigator/widgets/editor/edit_window/edit_window.nml:452, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "縱向區塊(~V~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:453
-"Mark column blocks instead of line ones" = "標記欄區塊而不是行區塊"
-# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "最佳填充(~M~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:455
-"Write blanks as tabs where they reach a tab stop" = "空白達到定位點時寫為 Tab 字元"
-# navigator/widgets/editor/edit_window/edit_window.nml:457
-"~T~ab characters" = "Tab 字元(~T~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:458
-"Tab types tab characters, not spaces" = "Tab 鍵輸入 Tab 字元而不是空格"
-# navigator/widgets/editor/edit_window/edit_window.nml:460
-"Soft ~w~rap" = "軟換行(~W~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:461
-"Show long lines wrapped at the edge, the text unchanged" = "長行在邊緣處折行顯示，文字不變"
-# navigator/widgets/editor/edit_window/edit_window.nml:463
-"Line ~n~umbers" = "行號(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:464
-"Number the lines in a gutter beside the text" = "在文字旁的邊欄中為行編號"
-# navigator/widgets/editor/edit_window/edit_window.nml:465
-"Current ~l~ine highlight" = "標示目前行(~L~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:466
-"Current ~c~olumn highlight" = "標示目前欄(~C~)"
+"Line Dra~w~ing" = "畫線(~W~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:450
+"Draw lines with the arrow keys: off, single, double" = "用方向鍵畫線：關、單線、雙線"
+# navigator/widgets/editor/edit_window/edit_window.nml:452
+"~U~ppercase" = "大寫(~U~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/editor/edit_window/edit_window.nml:459, navigator/widgets/editor/edit_window/edit_window.nml:464
+"~W~ord" = "單字(~W~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:455, navigator/widgets/editor/edit_window/edit_window.nml:460, navigator/widgets/editor/edit_window/edit_window.nml:465
+"~L~ine" = "行(~L~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/file_editor/mouse.py:83
+"~C~apitalize" = "首字母大寫(~C~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:467
-"Syntax ~h~ighlight" = "語法著色(~H~)"
+"Optio~n~s" = "選項(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:469
+"~B~ackspace indents" = "Backspace 退格縮排(~B~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:470
+"Backspace at a line's start goes back to an indent above" = "在行首按 Backspace 退回到上方的縮排位置"
+# navigator/widgets/editor/edit_window/edit_window.nml:471
+"AutoB~r~ackets" = "自動括號(~R~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:472
+"Auto~i~ndent" = "自動縮排(~I~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:473
+"~A~uto wrap" = "自動換行(~A~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:474, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "換行時對齊(~J~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:475
+"Widen a wrapped line to the margin" = "將換行後的行拉伸到邊距"
+# navigator/widgets/editor/edit_window/edit_window.nml:476, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "縱向區塊(~V~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:477
+"Mark column blocks instead of line ones" = "標記欄區塊而不是行區塊"
+# navigator/widgets/editor/edit_window/edit_window.nml:478, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "最佳填充(~M~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:479
+"Write blanks as tabs where they reach a tab stop" = "空白達到定位點時寫為 Tab 字元"
+# navigator/widgets/editor/edit_window/edit_window.nml:481
+"~T~ab characters" = "Tab 字元(~T~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:482
+"Tab types tab characters, not spaces" = "Tab 鍵輸入 Tab 字元而不是空格"
+# navigator/widgets/editor/edit_window/edit_window.nml:484
+"Soft ~w~rap" = "軟換行(~W~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:485
+"Show long lines wrapped at the edge, the text unchanged" = "長行在邊緣處折行顯示，文字不變"
+# navigator/widgets/editor/edit_window/edit_window.nml:487
+"Split ~p~review" = "分割預覽(~P~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/option_items.py:116
+"Show a Markdown or HTML text rendered beside itself" = "在 Markdown 或 HTML 文字旁顯示其渲染結果"
+# navigator/widgets/editor/edit_window/edit_window.nml:490
+"Line ~n~umbers" = "行號(~N~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:491
+"Number the lines in a gutter beside the text" = "在文字旁的邊欄中為行編號"
+# navigator/widgets/editor/edit_window/edit_window.nml:492
+"Current ~l~ine highlight" = "標示目前行(~L~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:493
+"Current ~c~olumn highlight" = "標示目前欄(~C~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:494
+"Syntax ~h~ighlight" = "語法著色(~H~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:496
 "Show hi~d~den characters" = "顯示隱藏字元(~D~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:474
+# navigator/widgets/editor/edit_window/edit_window.nml:501
 "File t~y~pe" = "檔案類型(~Y~)"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "取代"
@@ -835,7 +839,7 @@ flag = "TW"
 "Give this answer for every file that is already there" = "對每個已存在的檔案都作出此回答"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "覆蓋(~O~)"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:648, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
 "A~p~pend" = "追加(~P~)"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "更名(~R~)"
@@ -933,7 +937,7 @@ flag = "TW"
 "Classic ~t~etris" = "經典俄羅斯方塊(~T~)"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:50
 "Penti~x~" = "Penti~x~"
-# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:481
+# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:482
 "~O~ptions" = "選項(~O~)"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:66
 "~P~iece preview" = "方塊預覽(~P~)"
@@ -941,7 +945,7 @@ flag = "TW"
 "Show the next piece (it scores less)" = "顯示下一個方塊（得分較少）"
 # navigator/widgets/game/game_window/game_window.nml:22
 "Navigator's game" = "Navigator 遊戲"
-# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:458
+# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:459
 "~N~ew" = "新增(~N~)"
 # navigator/widgets/game/game_window/game_window.nml:76, navigator/widgets/game/game_window/game_window.nml:107
 "~S~etup" = "設定(~S~)"
@@ -995,7 +999,7 @@ flag = "TW"
 "~L~abel" = "標籤(~L~)"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "欄設定"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:99, navigator/widgets/editor/option_items.py:135 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
 "Show" = "顯示"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "大小(~S~)"
@@ -1805,13 +1809,13 @@ flag = "TW"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "F3 以渲染方式顯示哪些檔案: 頁面、圖片、表格、樹或資料庫"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "檔案面板的行為和外觀"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:520
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
 "What the information panel (Ctrl+L) shows" = "資訊面板(Ctrl+L)顯示的內容"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:523
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
 "How a new file manager's panels start" = "新檔案管理器的面板如何開始"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "面板在磁碟上、Find: 清單中和壓縮檔中顯示的欄"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:529
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
 "Which files the panels show in which colour" = "面板用什麼顏色顯示哪些檔案"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "遠端連線：保持連線、逾時、閒置連線和已更改的檔案"
@@ -2045,7 +2049,7 @@ flag = "TW"
 "The word read as two's complement; unticked, unsigned" = "以補碼讀取該字；不勾選為不帶正負號"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:385
 "Click a bit, or Space on it, to flip it" = "按一下某個位元或在其上按空格以翻轉"
-# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:370
+# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:371
 "~C~alculator" = "計算機(~C~)"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:391
 "The calculator's faces, copying its value and closing it" = "計算機的形式、複製其值和關閉"
@@ -2127,7 +2131,7 @@ flag = "TW"
 "Navigator?" = "Navigator？"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "今後結束時不再詢問(選項 > 確認)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
 "~O~pen" = "開啟(~O~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "關於、螢幕保護、SmartPad、垃圾桶和遊戲"
@@ -2203,7 +2207,7 @@ flag = "TW"
 "Pro~j~ects" = "專案(~J~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "將資料夾當作專案開啟：其目錄樹，以及標籤頁中的檔案"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:602
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:603
 "~L~ist..." = "清單(~L~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "之前開啟的專案，最新的在前"
@@ -2339,281 +2343,281 @@ flag = "TW"
 "Delete single file" = "刪除單個檔案"
 # navigator/widgets/shell/main_menu/main_menu.nml:309
 "Delete the file at the cursor, not the selection" = "刪除游標處的檔案，而不是選取的檔案"
-# navigator/widgets/shell/main_menu/main_menu.nml:311
+# navigator/widgets/shell/main_menu/main_menu.nml:312
 "Execute ~O~S command" = "執行系統命令(~O~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:313
+# navigator/widgets/shell/main_menu/main_menu.nml:314
 "Type a command in a box and run it" = "在框中輸入命令並執行"
-# navigator/widgets/shell/main_menu/main_menu.nml:316
+# navigator/widgets/shell/main_menu/main_menu.nml:317
 "~D~isk" = "磁碟(~D~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:319
-"The directory tree, volumes and the Trash" = "目錄樹、磁碟區和垃圾桶"
 # navigator/widgets/shell/main_menu/main_menu.nml:320
+"The directory tree, volumes and the Trash" = "目錄樹、磁碟區和垃圾桶"
+# navigator/widgets/shell/main_menu/main_menu.nml:321
 "~D~irectory tree" = "目錄樹(~D~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:322, navigator/widgets/shell/volumes_window/volumes_window.nml:201
+# navigator/widgets/shell/main_menu/main_menu.nml:323, navigator/widgets/shell/volumes_window/volumes_window.nml:201
 "~V~olumes" = "磁碟區(~V~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:324
+# navigator/widgets/shell/main_menu/main_menu.nml:325
 "Disks and partitions: mount, unmount and eject them" = "磁碟和分割區：掛載、卸載和彈出"
-# navigator/widgets/shell/main_menu/main_menu.nml:328
+# navigator/widgets/shell/main_menu/main_menu.nml:329
 "~M~ount image" = "掛載映像(~M~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:330
-"The .iso or .img at the cursor: attached read-only, mounted and opened" = "游標處的 .iso 或 .img：以唯讀方式附加、掛載並開啟"
 # navigator/widgets/shell/main_menu/main_menu.nml:331
+"The .iso or .img at the cursor: attached read-only, mounted and opened" = "游標處的 .iso 或 .img：以唯讀方式附加、掛載並開啟"
+# navigator/widgets/shell/main_menu/main_menu.nml:332
 "~U~nmount image" = "卸載映像(~U~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:333
+# navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "面板所在或游標處的磁碟映像: 卸載並分離"
-# navigator/widgets/shell/main_menu/main_menu.nml:335
+# navigator/widgets/shell/main_menu/main_menu.nml:336
 "Directory ~s~izes" = "目錄大小(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:337
+# navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "面板目錄中佔用空間的內容，從大到小"
-# navigator/widgets/shell/main_menu/main_menu.nml:341, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
 "~T~rash" = "垃圾桶(~T~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:343
+# navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "清空垃圾桶(~E~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:345, navigator/widgets/shell/root_mark.py:59
+# navigator/widgets/shell/main_menu/main_menu.nml:346, navigator/widgets/shell/root_mark.py:59
 "~U~tilities" = "工具(~U~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:348
-"Calculator, calendar, remote links, the user menu and histories" = "計算機、日曆、遠端連結、使用者選單和歷史"
 # navigator/widgets/shell/main_menu/main_menu.nml:349
+"Calculator, calendar, remote links, the user menu and histories" = "計算機、日曆、遠端連結、使用者選單和歷史"
+# navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "系統資訊(~Y~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:354
+# navigator/widgets/shell/main_menu/main_menu.nml:355
 "~P~rocess list" = "行程清單(~P~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:356
+# navigator/widgets/shell/main_menu/main_menu.nml:357
 "The running processes: sort them, see one, send it a signal" = "正在執行的行程：排序、檢視、傳送訊號"
-# navigator/widgets/shell/main_menu/main_menu.nml:360, navigator/widgets/shell/service_window/service_window.nml:214
+# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
 "~S~ervices" = "服務(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:362
+# navigator/widgets/shell/main_menu/main_menu.nml:363
 "The system's services: start, stop, enable them, follow their log" = "系統服務: 啟動、停止、啟用, 追蹤其日誌"
-# navigator/widgets/shell/main_menu/main_menu.nml:366
+# navigator/widgets/shell/main_menu/main_menu.nml:367
 "System mo~n~itor" = "系統監視器(~N~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:368
+# navigator/widgets/shell/main_menu/main_menu.nml:369
 "Each processor's load, the memory and the temperature sensors, read live" = "每個處理器的負載、記憶體和溫度感測器，即時讀取"
-# navigator/widgets/shell/main_menu/main_menu.nml:374
+# navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "日曆(~L~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:378
+# navigator/widgets/shell/main_menu/main_menu.nml:379
 "Pick a character to type where the cursor is" = "選擇一個字元輸入到游標處"
-# navigator/widgets/shell/main_menu/main_menu.nml:390
+# navigator/widgets/shell/main_menu/main_menu.nml:391
 "Lin~k~" = "連結(~K~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:393
-"A server, a share, a container or a phone: its files in the active panel" = "伺服器、共用、容器或手機: 在活動面板中顯示其檔案"
 # navigator/widgets/shell/main_menu/main_menu.nml:394
-"~S~SH (SFTP)..." = "SSH (SFTP)(~S~)..."
+"A server, a share, a container or a phone: its files in the active panel" = "伺服器、共用、容器或手機: 在活動面板中顯示其檔案"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
-"~F~TP..." = "FTP(~F~)..."
+"~S~SH (SFTP)..." = "SSH (SFTP)(~S~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:396
-"S~M~B (Windows share)..." = "SMB (Windows 共用)(~M~)..."
+"~F~TP..." = "FTP(~F~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
+"S~M~B (Windows share)..." = "SMB (Windows 共用)(~M~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:398
 "S~3~ (Amazon S3)..." = "S3 (Amazon S3)(~3~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:399
-"~G~Vfs/KIO (MTP, WebDAV...)..." = "GVfs/KIO (MTP, WebDAV...)(~G~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
+"~G~Vfs/KIO (MTP, WebDAV...)..." = "GVfs/KIO (MTP, WebDAV...)(~G~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "手機、WebDAV 共用、Google Drive：桌面能掛載的任何東西"
-# navigator/widgets/shell/main_menu/main_menu.nml:403, navigator/widgets/shell/main_menu/main_menu.nml:420
+# navigator/widgets/shell/main_menu/main_menu.nml:404, navigator/widgets/shell/main_menu/main_menu.nml:421
 "~D~ocker container..." = "Docker 容器(~D~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:404
+# navigator/widgets/shell/main_menu/main_menu.nml:405
 "A running container's files, through docker exec" = "執行中容器的檔案, 透過 docker exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:405, navigator/widgets/shell/main_menu/main_menu.nml:422
+# navigator/widgets/shell/main_menu/main_menu.nml:406, navigator/widgets/shell/main_menu/main_menu.nml:423
 "~P~odman container..." = "Podman 容器(~P~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:406
+# navigator/widgets/shell/main_menu/main_menu.nml:407
 "A running container's files, through podman exec" = "執行中容器的檔案, 透過 podman exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:407, navigator/widgets/shell/main_menu/main_menu.nml:424
+# navigator/widgets/shell/main_menu/main_menu.nml:408, navigator/widgets/shell/main_menu/main_menu.nml:425
 "~A~ndroid device (adb)..." = "Android 裝置 (adb)(~A~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:408
+# navigator/widgets/shell/main_menu/main_menu.nml:409
 "A phone's or a tablet's files, over USB debugging" = "手機或平板的檔案, 透過 USB 除錯"
-# navigator/widgets/shell/main_menu/main_menu.nml:411
-"~r~clone remote..." = "rclone 遠端(~R~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:412
+"~r~clone remote..." = "rclone 遠端(~R~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:413
 "Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive、OneDrive、Dropbox 等約七十種, 用 rclone config 設定"
-# navigator/widgets/shell/main_menu/main_menu.nml:414
+# navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "遠端 Shell(~O~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:417
-"A shell on a server, in a container or on a phone, in a window" = "伺服器、容器或手機上的 Shell, 在視窗中"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
-"~S~SH..." = "SSH(~S~)..."
+"A shell on a server, in a container or on a phone, in a window" = "伺服器、容器或手機上的 Shell, 在視窗中"
 # navigator/widgets/shell/main_menu/main_menu.nml:419
+"~S~SH..." = "SSH(~S~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:420
 "A login shell on a server, ssh -t" = "伺服器上的登入 Shell, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:421
+# navigator/widgets/shell/main_menu/main_menu.nml:422
 "A shell in a running container, docker exec -it" = "執行中容器裡的 Shell, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:423
+# navigator/widgets/shell/main_menu/main_menu.nml:424
 "A shell in a running container, podman exec -it" = "執行中容器裡的 Shell, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:425
-"A shell on a phone or a tablet, adb shell" = "手機或平板上的 Shell, adb shell"
 # navigator/widgets/shell/main_menu/main_menu.nml:426
+"A shell on a phone or a tablet, adb shell" = "手機或平板上的 Shell, adb shell"
+# navigator/widgets/shell/main_menu/main_menu.nml:427
 "~D~isconnect" = "中斷連線(~D~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:428
+# navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "關閉連線；其面板回到磁碟"
-# navigator/widgets/shell/main_menu/main_menu.nml:431, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
 "Elevate ~r~oot access" = "取得 root 權限(~R~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:434, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
 "Open root access now: the console's shell and a step refused permission run as root" = "立即開啟 root 權限：主控台的 shell 和被拒絕權限的操作以 root 身份執行"
-# navigator/widgets/shell/main_menu/main_menu.nml:435
+# navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "已儲存的連結(~I~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:437
+# navigator/widgets/shell/main_menu/main_menu.nml:438
 "The saved connections: edit them, or connect to one" = "已儲存的連線：編輯或連線"
-# navigator/widgets/shell/main_menu/main_menu.nml:439
+# navigator/widgets/shell/main_menu/main_menu.nml:440
 "Edi~t~ environment" = "編輯環境變數(~T~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:441
-"Edit the environment variables commands run with" = "編輯執行命令時使用的環境變數"
 # navigator/widgets/shell/main_menu/main_menu.nml:442
+"Edit the environment variables commands run with" = "編輯執行命令時使用的環境變數"
+# navigator/widgets/shell/main_menu/main_menu.nml:443
 "~U~ser menu" = "使用者選單(~U~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:444
+# navigator/widgets/shell/main_menu/main_menu.nml:445
 "Commands ~H~istory" = "命令歷史(~H~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:447
+# navigator/widgets/shell/main_menu/main_menu.nml:448
 "Fu~z~zy history search..." = "模糊搜尋歷史(~Z~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:449
-"The commands typed, here and in the shell, searched by fzf" = "在這裡和 shell 中輸入的命令，用 fzf 搜尋"
 # navigator/widgets/shell/main_menu/main_menu.nml:450
+"The commands typed, here and in the shell, searched by fzf" = "在這裡和 shell 中輸入的命令，用 fzf 搜尋"
+# navigator/widgets/shell/main_menu/main_menu.nml:451
 "File ~E~dit History" = "檔案編輯歷史(~E~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:452
+# navigator/widgets/shell/main_menu/main_menu.nml:453
 "File ~V~iew History" = "檔案檢視歷史(~V~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:454
+# navigator/widgets/shell/main_menu/main_menu.nml:455
 "~M~anager" = "管理(~M~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:457
+# navigator/widgets/shell/main_menu/main_menu.nml:458
 "New file managers, swapping and hiding panels, bookmarks" = "新增檔案管理器、交換和隱藏面板、書籤"
-# navigator/widgets/shell/main_menu/main_menu.nml:460
+# navigator/widgets/shell/main_menu/main_menu.nml:461
 "~S~wap panels" = "交換面板(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:462
+# navigator/widgets/shell/main_menu/main_menu.nml:463
 "Show/hide ~l~eft panel" = "顯示/隱藏左面板(~L~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:464
+# navigator/widgets/shell/main_menu/main_menu.nml:465
 "Show/hide ~r~ight panel" = "顯示/隱藏右面板(~R~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:466
+# navigator/widgets/shell/main_menu/main_menu.nml:467
 "Show/hide inactive ~p~anel" = "顯示/隱藏非活動面板(~P~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:468
+# navigator/widgets/shell/main_menu/main_menu.nml:469
 "Hide the panel without the keyboard, or show it again" = "隱藏沒有鍵盤焦點的面板，或再次顯示"
-# navigator/widgets/shell/main_menu/main_menu.nml:471
+# navigator/widgets/shell/main_menu/main_menu.nml:472
 "~M~iller columns" = "Miller 欄(~M~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:473
+# navigator/widgets/shell/main_menu/main_menu.nml:474
 "Browse in columns, each directory beside its parent" = "分欄瀏覽，每個目錄在其父目錄旁邊"
-# navigator/widgets/shell/main_menu/main_menu.nml:475
+# navigator/widgets/shell/main_menu/main_menu.nml:476
 "Bookmarks le~f~t" = "左側書籤(~F~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:477
-"Send the left panel to a bookmarked directory" = "將左面板跳至書籤中的目錄"
 # navigator/widgets/shell/main_menu/main_menu.nml:478
+"Send the left panel to a bookmarked directory" = "將左面板跳至書籤中的目錄"
+# navigator/widgets/shell/main_menu/main_menu.nml:479
 "Bookmarks rig~h~t" = "右側書籤(~H~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:480
+# navigator/widgets/shell/main_menu/main_menu.nml:481
 "Send the right panel to a bookmarked directory" = "將右面板跳至書籤中的目錄"
-# navigator/widgets/shell/main_menu/main_menu.nml:484
+# navigator/widgets/shell/main_menu/main_menu.nml:485
 "Settings, configuration files, the desktop and colours" = "設定、設定檔、桌面和顏色"
-# navigator/widgets/shell/main_menu/main_menu.nml:487
-"Sett~i~ngs..." = "設定(~I~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:488
+"Sett~i~ngs..." = "設定(~I~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "所有設定頁集中在一個帶標籤頁的框中"
-# navigator/widgets/shell/main_menu/main_menu.nml:490
+# navigator/widgets/shell/main_menu/main_menu.nml:491
 "~C~onfiguration" = "組態(~C~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:492
+# navigator/widgets/shell/main_menu/main_menu.nml:493
 "S~y~stem Setup..." = "系統設定(~Y~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:494
+# navigator/widgets/shell/main_menu/main_menu.nml:495
 "~S~tartup..." = "啟動(~S~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:496
+# navigator/widgets/shell/main_menu/main_menu.nml:497
 "~I~nterface..." = "介面(~I~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:498
+# navigator/widgets/shell/main_menu/main_menu.nml:499
 "~C~onfirmations..." = "確認(~C~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:501
+# navigator/widgets/shell/main_menu/main_menu.nml:502
 "Screen sa~v~ers..." = "螢幕保護(~V~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:503
+# navigator/widgets/shell/main_menu/main_menu.nml:504
 "C~o~untry support..." = "區域支援(~O~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:505
+# navigator/widgets/shell/main_menu/main_menu.nml:506
 "Comm~u~nications..." = "通訊(~U~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:507
+# navigator/widgets/shell/main_menu/main_menu.nml:508
 "Settings for remote connections" = "遠端連線設定"
-# navigator/widgets/shell/main_menu/main_menu.nml:509
+# navigator/widgets/shell/main_menu/main_menu.nml:510
 "~E~ditor/Viewer..." = "編輯器/檢視器(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:512
+# navigator/widgets/shell/main_menu/main_menu.nml:513
 "~K~ey bindings..." = "按鍵繫結(~K~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:514
+# navigator/widgets/shell/main_menu/main_menu.nml:515
 "~F~ile Manager" = "檔案管理器(~F~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:516
+# navigator/widgets/shell/main_menu/main_menu.nml:517
 "~S~etup..." = "設定(~S~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:518
+# navigator/widgets/shell/main_menu/main_menu.nml:519
 "~I~nformation panel..." = "資訊面板(~I~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/shell/main_menu/main_menu.nml:522
 "New Manager ~d~efaults..." = "新管理器預設值(~D~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/shell/main_menu/main_menu.nml:525
 "~C~olumn defaults..." = "欄預設值(~C~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:526
-"The columns a new panel shows" = "新面板顯示的欄"
 # navigator/widgets/shell/main_menu/main_menu.nml:527
+"The columns a new panel shows" = "新面板顯示的欄"
+# navigator/widgets/shell/main_menu/main_menu.nml:528
 "~H~ighlight groups..." = "標示群組(~H~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/shell/main_menu/main_menu.nml:531
 "A~r~chives" = "壓縮檔(~R~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:532
+# navigator/widgets/shell/main_menu/main_menu.nml:533
 "Current archiver..." = "目前壓縮程式..."
-# navigator/widgets/shell/main_menu/main_menu.nml:534
+# navigator/widgets/shell/main_menu/main_menu.nml:535
 "~Q~uick run file edit..." = "編輯快速執行檔案(~Q~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:536
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "編輯 quickrun.ini：Ctrl+Shift+F1 至 F10 執行的命令"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "編輯 quickrun.ini：Ctrl+Shift+F1 至 F10 執行的命令"
+# navigator/widgets/shell/main_menu/main_menu.nml:538
 "E~x~tension file edit..." = "編輯副檔名檔案(~X~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:539
-"Edit extensions.ini: what Enter runs for each kind of file" = "編輯 extensions.ini：Enter 對各類檔案執行什麼"
 # navigator/widgets/shell/main_menu/main_menu.nml:540
+"Edit extensions.ini: what Enter runs for each kind of file" = "編輯 extensions.ini：Enter 對各類檔案執行什麼"
+# navigator/widgets/shell/main_menu/main_menu.nml:541
 "~H~ighlight file edit..." = "編輯標示檔案(~H~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:542
-"Edit highlight.ini: which syntax colours which file" = "編輯 highlight.ini：用哪種語法為哪個檔案著色"
 # navigator/widgets/shell/main_menu/main_menu.nml:543
+"Edit highlight.ini: which syntax colours which file" = "編輯 highlight.ini：用哪種語法為哪個檔案著色"
+# navigator/widgets/shell/main_menu/main_menu.nml:544
 "Macro file e~d~it..." = "編輯巨集檔案(~D~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:545
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "編輯 macros.ini:編輯器的巨集,由 Ctrl+J 0 提供"
 # navigator/widgets/shell/main_menu/main_menu.nml:546
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "編輯 macros.ini:編輯器的巨集,由 Ctrl+J 0 提供"
+# navigator/widgets/shell/main_menu/main_menu.nml:547
 "~G~lobal menu definition..." = "全域選單定義(~G~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:548
-"Edit the F2 user menu used everywhere" = "編輯全域使用的 F2 使用者選單"
 # navigator/widgets/shell/main_menu/main_menu.nml:549
+"Edit the F2 user menu used everywhere" = "編輯全域使用的 F2 使用者選單"
+# navigator/widgets/shell/main_menu/main_menu.nml:550
 "Local ~m~enu definition..." = "本機選單定義(~M~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"Edit this directory's own F2 user menu" = "編輯此目錄自己的 F2 使用者選單"
 # navigator/widgets/shell/main_menu/main_menu.nml:552
+"Edit this directory's own F2 user menu" = "編輯此目錄自己的 F2 使用者選單"
+# navigator/widgets/shell/main_menu/main_menu.nml:553
 "~V~iewers..." = "檢視器(~V~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit viewers.ini: the external viewer for each kind of file" = "編輯 viewers.ini：各類檔案的外部檢視器"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
+"Edit viewers.ini: the external viewer for each kind of file" = "編輯 viewers.ini：各類檔案的外部檢視器"
+# navigator/widgets/shell/main_menu/main_menu.nml:556
 "~E~ditors..." = "編輯器(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:557
+# navigator/widgets/shell/main_menu/main_menu.nml:558
 "Edit editors.ini: the external editor for each kind of file" = "編輯 editors.ini：各類檔案的外部編輯器"
-# navigator/widgets/shell/main_menu/main_menu.nml:559
+# navigator/widgets/shell/main_menu/main_menu.nml:560
 "~S~ave desktop" = "儲存桌面(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:561
-"Keep the open windows, to have them back later" = "儲存開啟的視窗，以便日後恢復"
 # navigator/widgets/shell/main_menu/main_menu.nml:562
+"Keep the open windows, to have them back later" = "儲存開啟的視窗，以便日後恢復"
+# navigator/widgets/shell/main_menu/main_menu.nml:563
 "~L~oad desktop" = "載入桌面(~L~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:564
+# navigator/widgets/shell/main_menu/main_menu.nml:565
 "Replace these windows with the ones last saved" = "用上次儲存的視窗取代目前視窗"
-# navigator/widgets/shell/main_menu/main_menu.nml:566
+# navigator/widgets/shell/main_menu/main_menu.nml:567
 "C~o~lors..." = "顏色(~O~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:568
+# navigator/widgets/shell/main_menu/main_menu.nml:569
 "S~t~ore palette" = "儲存調色盤(~T~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:570
-"Save the colours as a theme of your own" = "將顏色儲存為自己的主題"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
+"Save the colours as a theme of your own" = "將顏色儲存為自己的主題"
+# navigator/widgets/shell/main_menu/main_menu.nml:572
 "Lo~a~d palette" = "載入調色盤(~A~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:573
-"Use colours saved in a file" = "使用檔案中儲存的顏色"
 # navigator/widgets/shell/main_menu/main_menu.nml:574
+"Use colours saved in a file" = "使用檔案中儲存的顏色"
+# navigator/widgets/shell/main_menu/main_menu.nml:575
 "~W~indow" = "視窗(~W~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:577
-"Arrange, switch between and close windows" = "排列、切換和關閉視窗"
 # navigator/widgets/shell/main_menu/main_menu.nml:578
+"Arrange, switch between and close windows" = "排列、切換和關閉視窗"
+# navigator/widgets/shell/main_menu/main_menu.nml:579
 "~T~ile" = "並排(~T~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:580
+# navigator/widgets/shell/main_menu/main_menu.nml:581
 "C~a~scade" = "層疊(~A~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:586
-"Open another window on this editor's text" = "在另一個視窗中開啟此編輯器的文字"
 # navigator/widgets/shell/main_menu/main_menu.nml:587
+"Open another window on this editor's text" = "在另一個視窗中開啟此編輯器的文字"
+# navigator/widgets/shell/main_menu/main_menu.nml:588
 "Cl~o~se all" = "全部關閉(~O~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:590
+# navigator/widgets/shell/main_menu/main_menu.nml:591
 "~S~ize/Move" = "大小/移動(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Move and size the window with the keyboard" = "用鍵盤移動視窗和調整大小"
 # navigator/widgets/shell/main_menu/main_menu.nml:593
+"Move and size the window with the keyboard" = "用鍵盤移動視窗和調整大小"
+# navigator/widgets/shell/main_menu/main_menu.nml:594
 "~Z~oom" = "縮放(~Z~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:595
+# navigator/widgets/shell/main_menu/main_menu.nml:596
 "~N~ext" = "下一個(~N~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:598
 "~P~revious" = "上一個(~P~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:604
+# navigator/widgets/shell/main_menu/main_menu.nml:605
 "All the windows, to switch to one or close it" = "所有視窗，可切換到某個視窗或將其關閉"
-# navigator/widgets/shell/main_menu/main_menu.nml:606
+# navigator/widgets/shell/main_menu/main_menu.nml:607
 "~B~ackground operation..." = "背景操作(~B~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:608
+# navigator/widgets/shell/main_menu/main_menu.nml:609
 "Bring back the progress box of a copy or an erase running in the background" = "恢復在背景執行的複製或刪除的進度框"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "選單參數"
@@ -3885,7 +3889,7 @@ flag = "TW"
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "例如 mtp://Phone/、dav://host/dir 或 google-drive://you@gmail.com/"
 # navigator/widgets/drives/link_manager/link_manager.py:299
 "New" = "新增"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:755
+# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
 "Save" = "儲存"
 # navigator/widgets/drives/link_manager/link_manager.py:360
 "Running" = "執行中"
@@ -3967,17 +3971,17 @@ flag = "TW"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} 在取得後已在遠端被更改。是否覆蓋？"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} 已更改。是否上傳回 {place}？"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:643, navigator/widgets/editor/edit_window/edit_window.py:1187 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1309 ...
 "Warning" = "警告"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:400 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
 "Cannot write {path}: {error}" = "無法寫入 {path}: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "上傳"
 # navigator/widgets/editor/commands.py:139
 "Dupe" = "複製行"
-# navigator/widgets/editor/commands.py:190, navigator/widgets/editor/commands.py:653
+# navigator/widgets/editor/commands.py:190, navigator/widgets/editor/commands.py:660
 "Block start" = "區塊開始"
-# navigator/widgets/editor/commands.py:196, navigator/widgets/editor/commands.py:659
+# navigator/widgets/editor/commands.py:196, navigator/widgets/editor/commands.py:666
 "Block end" = "區塊結束"
 # navigator/widgets/editor/commands.py:202
 "Hide block" = "隱藏區塊"
@@ -3985,7 +3989,7 @@ flag = "TW"
 "Copy block" = "複製區塊"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "移動區塊"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:91
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
 "Indent" = "縮排"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "取消縮排"
@@ -4056,122 +4060,130 @@ flag = "TW"
 # navigator/widgets/editor/commands.py:472
 "Soft wrap" = "軟換行"
 # navigator/widgets/editor/commands.py:479
+"Split preview" = "分割預覽"
+# navigator/widgets/editor/commands.py:486
 "Optimal fill" = "最佳填充"
-# navigator/widgets/editor/commands.py:485
+# navigator/widgets/editor/commands.py:492
 "Current line highlight" = "標示目前行"
-# navigator/widgets/editor/commands.py:491
+# navigator/widgets/editor/commands.py:498
 "Current column highlight" = "標示目前欄"
-# navigator/widgets/editor/commands.py:497
+# navigator/widgets/editor/commands.py:504
 "Syntax highlight" = "語法著色"
-# navigator/widgets/editor/commands.py:505
+# navigator/widgets/editor/commands.py:512
 "Hidden characters" = "隱藏字元"
-# navigator/widgets/editor/commands.py:512, navigator/widgets/editor/file_type_menu.py:86
+# navigator/widgets/editor/commands.py:519, navigator/widgets/editor/file_type_menu.py:86
 "File type" = "檔案類型"
-# navigator/widgets/editor/commands.py:520, navigator/widgets/editor/format_menu.py:88
+# navigator/widgets/editor/commands.py:527, navigator/widgets/editor/format_menu.py:88
 "Line endings" = "換行符"
-# navigator/widgets/editor/commands.py:528, navigator/widgets/editor/file_editor/line_format.py:113, navigator/widgets/editor/format_menu.py:95 ...
+# navigator/widgets/editor/commands.py:535, navigator/widgets/editor/file_editor/line_format.py:113, navigator/widgets/editor/format_menu.py:95 ...
 "Encoding" = "編碼"
-# navigator/widgets/editor/commands.py:572
-"AutoBrackets" = "自動括號"
 # navigator/widgets/editor/commands.py:579
-"Auto wrap" = "自動換行"
+"AutoBrackets" = "自動括號"
 # navigator/widgets/editor/commands.py:586
+"Auto wrap" = "自動換行"
+# navigator/widgets/editor/commands.py:593
 "Justify on wrap" = "換行時對齊"
-# navigator/widgets/editor/commands.py:592
-"Margins" = "邊距"
 # navigator/widgets/editor/commands.py:599
+"Margins" = "邊距"
+# navigator/widgets/editor/commands.py:606
 "Go to line" = "跳至行"
-# navigator/widgets/editor/commands.py:605
+# navigator/widgets/editor/commands.py:612
 "Uppercase word" = "單字大寫"
-# navigator/widgets/editor/commands.py:611
+# navigator/widgets/editor/commands.py:618
 "Lowercase word" = "單字小寫"
-# navigator/widgets/editor/commands.py:617
+# navigator/widgets/editor/commands.py:624
 "Capitalize word" = "單字首字母大寫"
-# navigator/widgets/editor/commands.py:623
+# navigator/widgets/editor/commands.py:630
 "Uppercase line" = "整行大寫"
-# navigator/widgets/editor/commands.py:629
+# navigator/widgets/editor/commands.py:636
 "Lowercase line" = "整行小寫"
-# navigator/widgets/editor/commands.py:635
+# navigator/widgets/editor/commands.py:642
 "Capitalize line" = "整行首字母大寫"
-# navigator/widgets/editor/commands.py:641
+# navigator/widgets/editor/commands.py:648
 "Mark word" = "標記單字"
-# navigator/widgets/editor/commands.py:647
+# navigator/widgets/editor/commands.py:654
 "Mark line" = "標記行"
-# navigator/widgets/editor/commands.py:666
+# navigator/widgets/editor/commands.py:673
 "Place marker" = "放置標記"
-# navigator/widgets/editor/commands.py:675
+# navigator/widgets/editor/commands.py:682
 "Go to marker" = "跳至標記"
-# navigator/widgets/editor/commands.py:685
+# navigator/widgets/editor/commands.py:692
 "Macro" = "巨集"
-# navigator/widgets/editor/commands.py:691
+# navigator/widgets/editor/commands.py:698
 "Read block" = "讀入區塊"
-# navigator/widgets/editor/commands.py:697
+# navigator/widgets/editor/commands.py:704
 "Write block" = "寫出區塊"
-# navigator/widgets/editor/commands.py:703
+# navigator/widgets/editor/commands.py:710
 "Insert date" = "插入日期"
-# navigator/widgets/editor/commands.py:709
-"Insert time" = "插入時間"
 # navigator/widgets/editor/commands.py:716
+"Insert time" = "插入時間"
+# navigator/widgets/editor/commands.py:723
 "Vertical blocks" = "欄區塊"
-# navigator/widgets/editor/commands.py:718
+# navigator/widgets/editor/commands.py:725
 "Block" = "區塊"
-# navigator/widgets/editor/commands.py:731
+# navigator/widgets/editor/commands.py:738
 "Redo" = "重做"
-# navigator/widgets/editor/commands.py:737
+# navigator/widgets/editor/commands.py:744
 "Open" = "開啟"
-# navigator/widgets/editor/commands.py:743, navigator/widgets/viewer/commands.py:115
+# navigator/widgets/editor/commands.py:750, navigator/widgets/viewer/commands.py:115
 "Save as" = "另存"
-# navigator/widgets/editor/commands.py:749
+# navigator/widgets/editor/commands.py:756
 "Save all" = "全部儲存"
-# navigator/widgets/editor/commands.py:764, navigator/lib/config/keybindings.py
+# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "專案樹"
-# navigator/widgets/editor/edit_window/edit_window.py:67, navigator/widgets/editor/file_editor/line_format.py:99
+# navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "第 {line} 行的 {char} (U+{code:04X}) 無法以 {encoding} 寫入"
-# navigator/widgets/editor/edit_window/edit_window.py:558
+# navigator/widgets/editor/edit_window/edit_window.py:571
 "Not for SmartPad" = "SmartPad 不可用"
-# navigator/widgets/editor/edit_window/edit_window.py:1185
+# navigator/widgets/editor/edit_window/edit_window.py:573
+"Only for Markdown and HTML files" = "僅適用於 Markdown 與 HTML 檔案"
+# navigator/widgets/editor/edit_window/edit_window.py:1307
 "Untitled" = "未命名"
-# navigator/widgets/editor/edit_window/edit_window.py:556, navigator/widgets/editor/file_editor/file_editor.py:810
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:810
 "No block is marked" = "未標記區塊"
-# navigator/widgets/editor/edit_window/edit_window.py:703
+# navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "複製區塊到"
-# navigator/widgets/editor/edit_window/edit_window.py:703
+# navigator/widgets/editor/edit_window/edit_window.py:825
 "File ~N~ame" = "檔名(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.py:778
+# navigator/widgets/editor/edit_window/edit_window.py:900
 "Paste from File" = "從檔案貼上"
-# navigator/widgets/editor/edit_window/edit_window.py:778
+# navigator/widgets/editor/edit_window/edit_window.py:900
 "~P~aste from" = "貼上自(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
 "Open a File" = "開啟檔案"
-# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "另存新檔"
-# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "另存新檔(~S~)"
-# navigator/widgets/editor/edit_window/edit_window.py:184
+# navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:186, navigator/widgets/editor/edit_window/edit_window.py:188
+# navigator/widgets/editor/edit_window/edit_window.py:618
+"Drag to resize the preview" = "拖曳以調整預覽寬度"
+# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+"Double-click to split them evenly" = "按兩下以平分面板"
+# navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "編輯 - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:644, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "檔案 {name}\n已存在。\n是否覆蓋？"
-# navigator/widgets/editor/edit_window/edit_window.py:999
+# navigator/widgets/editor/edit_window/edit_window.py:1121
 "Print {n} line?" = ["列印 {n} 行？"]
-# navigator/widgets/editor/edit_window/edit_window.py:1007
+# navigator/widgets/editor/edit_window/edit_window.py:1129
 "Cannot print: {error}" = "無法列印: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:382
+# navigator/widgets/editor/edit_window/edit_window.py:395
 "Confirm file save" = "確認儲存檔案"
-# navigator/widgets/editor/edit_window/edit_window.py:914, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "未找到搜尋字串"
-# navigator/widgets/editor/edit_window/edit_window.py:920, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "資訊"
-# navigator/widgets/editor/edit_window/edit_window.py:920
+# navigator/widgets/editor/edit_window/edit_window.py:1042
 "{n} replace made" = ["已取代 {n} 處"]
-# navigator/widgets/editor/edit_window/edit_window.py:1064, navigator/widgets/editor/project_window/project_window.py:251, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "無法開啟 {path}: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:671
+# navigator/widgets/editor/edit_window/edit_window.py:793
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "檔案 {name}\n被標記為唯讀。\n仍要修改嗎？"
-# navigator/widgets/editor/edit_window/edit_window.py:1188
+# navigator/widgets/editor/edit_window/edit_window.py:1310
 "File {name} was modified. Save?" = "檔案 {name} 已修改。是否儲存？"
-# navigator/widgets/editor/edit_window/edit_window.py:383
+# navigator/widgets/editor/edit_window/edit_window.py:396
 "Save file {name}?" = "儲存檔案 {name}？"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "此操作需要欄區塊"
@@ -4257,65 +4269,69 @@ flag = "TW"
 "~S~ave with encoding" = "以編碼儲存(~S~)"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "正在寫入檔案"
-# navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/option_items.py:133
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:109, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:111
+# navigator/widgets/editor/option_items.py:128
 "Img" = "影像"
-# navigator/widgets/editor/option_items.py:113, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:115
-"RST" = "RST"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
-"Text" = "文字"
-# navigator/widgets/editor/option_items.py:89
-"Insert or overwrite" = "插入或改寫"
-# navigator/widgets/editor/option_items.py:91
-"Indent new lines automatically" = "新行自動縮排"
-# navigator/widgets/editor/option_items.py:96, navigator/widgets/editor/option_items.py:133
-"Wrap" = "換行"
-# navigator/widgets/editor/option_items.py:96
-"Wrap lines at the right margin" = "在右邊距處自動換行"
-# navigator/widgets/editor/option_items.py:97
-"Brk" = "括號"
-# navigator/widgets/editor/option_items.py:97
-"Close brackets automatically" = "自動補全括號"
-# navigator/widgets/editor/option_items.py:98, navigator/widgets/editor/option_items.py:134
-"Hi" = "標示"
-# navigator/widgets/editor/option_items.py:98, navigator/widgets/editor/option_items.py:134
-"Highlight the syntax" = "語法著色"
-# navigator/widgets/editor/option_items.py:99, navigator/widgets/editor/option_items.py:135
-"Show hidden characters" = "顯示隱藏字元"
-# navigator/widgets/editor/option_items.py:133, navigator/settings.py
-"Wrap long lines" = "長行自動換行"
-# navigator/widgets/editor/option_items.py:88
-"Ovr" = "改寫"
-# navigator/widgets/editor/option_items.py:88
-"Ins" = "插入"
-# navigator/widgets/editor/option_items.py:90
-"Line or column blocks" = "行區塊或欄區塊"
-# navigator/widgets/editor/option_items.py:95
-"Tab types tab characters" = "Tab 鍵輸入 Tab 字元"
-# navigator/widgets/editor/option_items.py:101, navigator/widgets/editor/option_items.py:138
-"File type for highlighting" = "用於標示的檔案類型"
 # navigator/widgets/editor/option_items.py:132
+"RST" = "RST"
+# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+"Text" = "文字"
+# navigator/widgets/editor/option_items.py:101
+"Insert or overwrite" = "插入或改寫"
+# navigator/widgets/editor/option_items.py:103
+"Indent new lines automatically" = "新行自動縮排"
+# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
+"Wrap" = "換行"
+# navigator/widgets/editor/option_items.py:108
+"Wrap lines at the right margin" = "在右邊距處自動換行"
+# navigator/widgets/editor/option_items.py:109
+"Brk" = "括號"
+# navigator/widgets/editor/option_items.py:109
+"Close brackets automatically" = "自動補全括號"
+# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
+"Hi" = "標示"
+# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
+"Highlight the syntax" = "語法著色"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
+"Show hidden characters" = "顯示隱藏字元"
+# navigator/widgets/editor/option_items.py:150, navigator/settings.py
+"Wrap long lines" = "長行自動換行"
+# navigator/widgets/editor/option_items.py:100
+"Ovr" = "改寫"
+# navigator/widgets/editor/option_items.py:100
+"Ins" = "插入"
+# navigator/widgets/editor/option_items.py:102
+"Line or column blocks" = "行區塊或欄區塊"
+# navigator/widgets/editor/option_items.py:107
+"Tab types tab characters" = "Tab 鍵輸入 Tab 字元"
+# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+"File type for highlighting" = "用於標示的檔案類型"
+# navigator/widgets/editor/option_items.py:149
 "View as text, hex or dump" = "以文字、十六進位或傾印方式檢視"
-# navigator/widgets/editor/option_items.py:136
+# navigator/widgets/editor/option_items.py:153
 "Character encoding" = "字元編碼"
-# navigator/widgets/editor/option_items.py:142
+# navigator/widgets/editor/option_items.py:159
 "Show the markup rendered" = "顯示渲染後的標記"
-# navigator/widgets/editor/option_items.py:94, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:126
+# navigator/widgets/editor/option_items.py:115
+"Split" = "分欄"
+# navigator/widgets/editor/option_items.py:143
 "Hex" = "十六進位"
-# navigator/widgets/editor/option_items.py:126
+# navigator/widgets/editor/option_items.py:143
 "Dump" = "傾印"
-# navigator/widgets/editor/project_window/project_window.py:110
+# navigator/widgets/editor/preview_view/preview_view.py:138
+"Too large to render" = "太大，無法渲染"
+# navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "專案 - {name}"
-# navigator/widgets/editor/project_window/project_window.py:471
+# navigator/widgets/editor/project_window/project_window.py:482
 "Drag to resize the tree" = "拖曳以調整目錄樹寬度"
-# navigator/widgets/editor/project_window/project_window.py:471
+# navigator/widgets/editor/project_window/project_window.py:482
 "Double-click to reset its width" = "按兩下以還原其寬度"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "編輯 ACL 項目"
@@ -5043,8 +5059,6 @@ flag = "TW"
 "a name cannot hold a /" = "名稱不能包含 /"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "拖曳以調整面板大小"
-# navigator/widgets/manager/manager/sides.py:280
-"Double-click to split them evenly" = "按兩下以平分面板"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "檔案管理器 {left},{right}"
 # navigator/widgets/manager/manager/undo_trash.py:300

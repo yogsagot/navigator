@@ -49,7 +49,7 @@ flag = "ES"
 "~A~dd..." = "~G~ehitu..."
 # navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:44, navigator/widgets/drives/links_dialog/links_dialog.nml:61
 "~E~dit..." = "Ed~i~tatu..."
-# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:264 ...
+# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:288 ...
 "~D~elete" = "E~z~abatu"
 # navigator/widgets/drives/host_key_query/host_key_query.nml:11
 "Unknown SSH host" = "SSH ostalari ezezaguna"
@@ -87,293 +87,297 @@ flag = "ES"
 "~S~ave in keyring" = "Gorde ~g~ako-sortan"
 # navigator/widgets/drives/password_dialog/password_dialog.nml:34
 "Remember the password in the desktop's keyring, so it is not asked again" = "Gogoratu pasahitza mahaigainaren gako-sortan, berriro galdetu ez dezan"
-# navigator/widgets/editor/edit_window/edit_window.nml:239
+# navigator/widgets/editor/edit_window/edit_window.nml:263
 "~E~ditor" = "~E~ditorea"
-# navigator/widgets/editor/edit_window/edit_window.nml:241
+# navigator/widgets/editor/edit_window/edit_window.nml:265
 "Editing, the file, search, paragraphs and blocks" = "Edizioa, fitxategia, bilaketa, paragrafoak eta blokeak"
-# navigator/widgets/editor/edit_window/edit_window.nml:246, navigator/widgets/editor/file_editor/mouse.py:63
+# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:63
 "~U~ndo" = "~D~esegin"
-# navigator/widgets/editor/edit_window/edit_window.nml:247, navigator/widgets/editor/file_editor/mouse.py:64
+# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:64
 "R~e~do" = "~B~erregin"
-# navigator/widgets/editor/edit_window/edit_window.nml:252
+# navigator/widgets/editor/edit_window/edit_window.nml:276
 "C~o~py to..." = "Kopiatu ~h~ona..."
-# navigator/widgets/editor/edit_window/edit_window.nml:253
+# navigator/widgets/editor/edit_window/edit_window.nml:277
 "Write the block to a file" = "Idatzi blokea fitxategi batean"
-# navigator/widgets/editor/edit_window/edit_window.nml:254
+# navigator/widgets/editor/edit_window/edit_window.nml:278
 "P~a~ste from..." = "I~t~satsi hemendik..."
-# navigator/widgets/editor/edit_window/edit_window.nml:255
-"Insert a file's text at the cursor" = "Txertatu fitxategi baten testua kurtsorean"
-# navigator/widgets/editor/edit_window/edit_window.nml:258
-"Delete the selection without copying it to the clipboard" = "Ezabatu hautapena arbelera kopiatu gabe"
-# navigator/widgets/editor/edit_window/edit_window.nml:266
-"Delete a line, a word or the rest of the line" = "Ezabatu lerro bat, hitz bat edo lerroaren gainerakoa"
-# navigator/widgets/editor/edit_window/edit_window.nml:267, navigator/widgets/editor/file_editor/mouse.py:70
-"~D~elete line" = "Ezabatu ~l~erroa"
-# navigator/widgets/editor/edit_window/edit_window.nml:268, navigator/widgets/editor/file_editor/mouse.py:71
-"Delete ~w~ord left" = "Ezabatu ~e~zkerreko hitza"
-# navigator/widgets/editor/edit_window/edit_window.nml:269
-"Delete word ri~g~ht" = "Ezabatu eskuineko ~h~itza"
-# navigator/widgets/editor/edit_window/edit_window.nml:270
-"Delete from the cursor to the start of the next word" = "Ezabatu kurtsoretik hurrengo hitzaren hasierara"
-# navigator/widgets/editor/edit_window/edit_window.nml:271
-"Delete to e~n~d of line" = "Ezabatu ~a~maierara"
-# navigator/widgets/editor/edit_window/edit_window.nml:272
-"Delete from the cursor to the end of the line" = "Ezabatu kurtsoretik lerroaren amaierara"
-# navigator/widgets/editor/edit_window/edit_window.nml:273
-"Insert l~i~ne" = "Txertatu ~l~erroa"
-# navigator/widgets/editor/edit_window/edit_window.nml:275, navigator/widgets/shell/main_menu/main_menu.nml:92
-"~F~ile" = "~F~itxategia"
-# navigator/widgets/editor/edit_window/edit_window.nml:277, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135 ...
-"~O~pen..." = "~I~reki..."
-# navigator/widgets/editor/edit_window/edit_window.nml:278, navigator/widgets/drives/host_key_query/host_key_query.py:26
-"~S~ave" = "~G~orde"
 # navigator/widgets/editor/edit_window/edit_window.nml:279
-"Save ~a~s..." = "Gorde ~h~onela..."
-# navigator/widgets/editor/edit_window/edit_window.nml:280
-"Save a~l~l..." = "Gorde ~d~enak..."
-# navigator/widgets/editor/edit_window/edit_window.nml:282, navigator/widgets/shell/main_menu/main_menu.nml:584
-"New ~v~iew" = "Ik~u~spegi berria"
-# navigator/widgets/editor/edit_window/edit_window.nml:283
-"Open another window on this text" = "Ireki beste leiho bat testu honetan"
-# navigator/widgets/editor/edit_window/edit_window.nml:287
-"Line en~d~ings" = "~L~erro-amaierak"
-# navigator/widgets/editor/edit_window/edit_window.nml:289
-"En~c~oding" = "~K~odeketa"
-# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/shell/main_menu/main_menu.nml:251
-"~P~rint" = "I~n~primatu"
+"Insert a file's text at the cursor" = "Txertatu fitxategi baten testua kurtsorean"
+# navigator/widgets/editor/edit_window/edit_window.nml:282
+"Delete the selection without copying it to the clipboard" = "Ezabatu hautapena arbelera kopiatu gabe"
+# navigator/widgets/editor/edit_window/edit_window.nml:290
+"Delete a line, a word or the rest of the line" = "Ezabatu lerro bat, hitz bat edo lerroaren gainerakoa"
+# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:70
+"~D~elete line" = "Ezabatu ~l~erroa"
+# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:71
+"Delete ~w~ord left" = "Ezabatu ~e~zkerreko hitza"
 # navigator/widgets/editor/edit_window/edit_window.nml:293
-"Print ~b~lock" = "Inprimatu ~b~lokea"
+"Delete word ri~g~ht" = "Ezabatu eskuineko ~h~itza"
+# navigator/widgets/editor/edit_window/edit_window.nml:294
+"Delete from the cursor to the start of the next word" = "Ezabatu kurtsoretik hurrengo hitzaren hasierara"
+# navigator/widgets/editor/edit_window/edit_window.nml:295
+"Delete to e~n~d of line" = "Ezabatu ~a~maierara"
 # navigator/widgets/editor/edit_window/edit_window.nml:296
-"~M~ain menu" = "~M~enu nagusia"
-# navigator/widgets/editor/edit_window/edit_window.nml:297, navigator/widgets/shell/main_menu/main_menu.nml:314
-"E~x~it" = "I~r~ten"
-# navigator/widgets/editor/edit_window/edit_window.nml:298, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
-"~S~earch" = "Bilat~u~"
-# navigator/widgets/editor/edit_window/edit_window.nml:301
-"Find ~b~ar" = "Bilaketa-~b~arra"
-# navigator/widgets/editor/edit_window/edit_window.nml:302
-"Search as you type, in a bar over the text" = "Bilatu idatzi ahala, testuaren gaineko barra batean"
+"Delete from the cursor to the end of the line" = "Ezabatu kurtsoretik lerroaren amaierara"
+# navigator/widgets/editor/edit_window/edit_window.nml:297
+"Insert l~i~ne" = "Txertatu ~l~erroa"
+# navigator/widgets/editor/edit_window/edit_window.nml:299, navigator/widgets/shell/main_menu/main_menu.nml:92
+"~F~ile" = "~F~itxategia"
+# navigator/widgets/editor/edit_window/edit_window.nml:301, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135 ...
+"~O~pen..." = "~I~reki..."
+# navigator/widgets/editor/edit_window/edit_window.nml:302, navigator/widgets/drives/host_key_query/host_key_query.py:26
+"~S~ave" = "~G~orde"
 # navigator/widgets/editor/edit_window/edit_window.nml:303
-"Replace b~a~r" = "Ordezte-b~a~rra"
-# navigator/widgets/editor/edit_window/edit_window.nml:305, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
-"~F~ind..." = "A~u~rkitu..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/editor/file_editor/mouse.py:75
-"~R~eplace..." = "~O~rdeztu..."
+"Save ~a~s..." = "Gorde ~h~onela..."
+# navigator/widgets/editor/edit_window/edit_window.nml:304
+"Save a~l~l..." = "Gorde ~d~enak..."
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:585
+"New ~v~iew" = "Ik~u~spegi berria"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
-"~S~earch again" = "B~i~latu berriro"
-# navigator/widgets/editor/edit_window/edit_window.nml:308
-"Re~v~ersed search" = "Al~d~erantzizko bilaketa"
-# navigator/widgets/editor/edit_window/edit_window.nml:309
-"~G~o to line number..." = "Joan ~l~errora..."
+"Open another window on this text" = "Ireki beste leiho bat testu honetan"
 # navigator/widgets/editor/edit_window/edit_window.nml:311
-"~M~atching bracket" = "~P~areko parentesia"
-# navigator/widgets/editor/edit_window/edit_window.nml:312
-"Jump to the bracket that pairs with the one at the cursor" = "Jauzi kurtsorekoarekin bikotea egiten duen parentesira"
+"Line en~d~ings" = "~L~erro-amaierak"
+# navigator/widgets/editor/edit_window/edit_window.nml:313
+"En~c~oding" = "~K~odeketa"
+# navigator/widgets/editor/edit_window/edit_window.nml:316, navigator/widgets/shell/main_menu/main_menu.nml:251
+"~P~rint" = "I~n~primatu"
 # navigator/widgets/editor/edit_window/edit_window.nml:317
-"Pla~c~e marker" = "Jarri ~m~arka"
-# navigator/widgets/editor/edit_window/edit_window.nml:319
-"Keep the cursor's place as one of nine markers" = "Gorde kurtsorearen lekua bederatzi marketako bat bezala"
-# navigator/widgets/editor/edit_window/edit_window.nml:320, navigator/widgets/editor/edit_window/edit_window.nml:341
-"Marker ~1~" = "~1~. marka"
-# navigator/widgets/editor/edit_window/edit_window.nml:321
-"Keep the cursor's place as marker 1" = "Gorde kurtsorearen lekua 1. marka bezala"
-# navigator/widgets/editor/edit_window/edit_window.nml:322, navigator/widgets/editor/edit_window/edit_window.nml:343
-"Marker ~2~" = "~2~. marka"
-# navigator/widgets/editor/edit_window/edit_window.nml:323
-"Keep the cursor's place as marker 2" = "Gorde kurtsorearen lekua 2. marka bezala"
-# navigator/widgets/editor/edit_window/edit_window.nml:324, navigator/widgets/editor/edit_window/edit_window.nml:345
-"Marker ~3~" = "~3~. marka"
+"Print ~b~lock" = "Inprimatu ~b~lokea"
+# navigator/widgets/editor/edit_window/edit_window.nml:320
+"~M~ain menu" = "~M~enu nagusia"
+# navigator/widgets/editor/edit_window/edit_window.nml:321, navigator/widgets/shell/main_menu/main_menu.nml:315
+"E~x~it" = "I~r~ten"
+# navigator/widgets/editor/edit_window/edit_window.nml:322, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
+"~S~earch" = "Bilat~u~"
 # navigator/widgets/editor/edit_window/edit_window.nml:325
-"Keep the cursor's place as marker 3" = "Gorde kurtsorearen lekua 3. marka bezala"
-# navigator/widgets/editor/edit_window/edit_window.nml:326, navigator/widgets/editor/edit_window/edit_window.nml:347
-"Marker ~4~" = "~4~. marka"
+"Find ~b~ar" = "Bilaketa-~b~arra"
+# navigator/widgets/editor/edit_window/edit_window.nml:326
+"Search as you type, in a bar over the text" = "Bilatu idatzi ahala, testuaren gaineko barra batean"
 # navigator/widgets/editor/edit_window/edit_window.nml:327
-"Keep the cursor's place as marker 4" = "Gorde kurtsorearen lekua 4. marka bezala"
-# navigator/widgets/editor/edit_window/edit_window.nml:328, navigator/widgets/editor/edit_window/edit_window.nml:349
-"Marker ~5~" = "~5~. marka"
-# navigator/widgets/editor/edit_window/edit_window.nml:329
-"Keep the cursor's place as marker 5" = "Gorde kurtsorearen lekua 5. marka bezala"
-# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/edit_window/edit_window.nml:351
-"Marker ~6~" = "~6~. marka"
+"Replace b~a~r" = "Ordezte-b~a~rra"
+# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
+"~F~ind..." = "A~u~rkitu..."
+# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:75
+"~R~eplace..." = "~O~rdeztu..."
 # navigator/widgets/editor/edit_window/edit_window.nml:331
-"Keep the cursor's place as marker 6" = "Gorde kurtsorearen lekua 6. marka bezala"
-# navigator/widgets/editor/edit_window/edit_window.nml:332, navigator/widgets/editor/edit_window/edit_window.nml:353
-"Marker ~7~" = "~7~. marka"
+"~S~earch again" = "B~i~latu berriro"
+# navigator/widgets/editor/edit_window/edit_window.nml:332
+"Re~v~ersed search" = "Al~d~erantzizko bilaketa"
 # navigator/widgets/editor/edit_window/edit_window.nml:333
-"Keep the cursor's place as marker 7" = "Gorde kurtsorearen lekua 7. marka bezala"
-# navigator/widgets/editor/edit_window/edit_window.nml:334, navigator/widgets/editor/edit_window/edit_window.nml:355
-"Marker ~8~" = "~8~. marka"
+"~G~o to line number..." = "Joan ~l~errora..."
 # navigator/widgets/editor/edit_window/edit_window.nml:335
-"Keep the cursor's place as marker 8" = "Gorde kurtsorearen lekua 8. marka bezala"
-# navigator/widgets/editor/edit_window/edit_window.nml:336, navigator/widgets/editor/edit_window/edit_window.nml:357
-"Marker ~9~" = "~9~. marka"
-# navigator/widgets/editor/edit_window/edit_window.nml:337
-"Keep the cursor's place as marker 9" = "Gorde kurtsorearen lekua 9. marka bezala"
-# navigator/widgets/editor/edit_window/edit_window.nml:338
-"G~o~ to marker" = "~J~oan markara"
-# navigator/widgets/editor/edit_window/edit_window.nml:340
-"Take the cursor back to a place kept as a marker" = "Eraman kurtsorea marka gisa gordetako lekura"
-# navigator/widgets/editor/edit_window/edit_window.nml:342
-"Take the cursor back to marker 1" = "Eraman kurtsorea 1. markara"
-# navigator/widgets/editor/edit_window/edit_window.nml:344
-"Take the cursor back to marker 2" = "Eraman kurtsorea 2. markara"
-# navigator/widgets/editor/edit_window/edit_window.nml:346
-"Take the cursor back to marker 3" = "Eraman kurtsorea 3. markara"
-# navigator/widgets/editor/edit_window/edit_window.nml:348
-"Take the cursor back to marker 4" = "Eraman kurtsorea 4. markara"
-# navigator/widgets/editor/edit_window/edit_window.nml:350
-"Take the cursor back to marker 5" = "Eraman kurtsorea 5. markara"
-# navigator/widgets/editor/edit_window/edit_window.nml:352
-"Take the cursor back to marker 6" = "Eraman kurtsorea 6. markara"
-# navigator/widgets/editor/edit_window/edit_window.nml:354
-"Take the cursor back to marker 7" = "Eraman kurtsorea 7. markara"
-# navigator/widgets/editor/edit_window/edit_window.nml:356
-"Take the cursor back to marker 8" = "Eraman kurtsorea 8. markara"
-# navigator/widgets/editor/edit_window/edit_window.nml:358
-"Take the cursor back to marker 9" = "Eraman kurtsorea 9. markara"
+"~M~atching bracket" = "~P~areko parentesia"
+# navigator/widgets/editor/edit_window/edit_window.nml:336
+"Jump to the bracket that pairs with the one at the cursor" = "Jauzi kurtsorekoarekin bikotea egiten duen parentesira"
+# navigator/widgets/editor/edit_window/edit_window.nml:341
+"Pla~c~e marker" = "Jarri ~m~arka"
+# navigator/widgets/editor/edit_window/edit_window.nml:343
+"Keep the cursor's place as one of nine markers" = "Gorde kurtsorearen lekua bederatzi marketako bat bezala"
+# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
+"Marker ~1~" = "~1~. marka"
+# navigator/widgets/editor/edit_window/edit_window.nml:345
+"Keep the cursor's place as marker 1" = "Gorde kurtsorearen lekua 1. marka bezala"
+# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
+"Marker ~2~" = "~2~. marka"
+# navigator/widgets/editor/edit_window/edit_window.nml:347
+"Keep the cursor's place as marker 2" = "Gorde kurtsorearen lekua 2. marka bezala"
+# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
+"Marker ~3~" = "~3~. marka"
+# navigator/widgets/editor/edit_window/edit_window.nml:349
+"Keep the cursor's place as marker 3" = "Gorde kurtsorearen lekua 3. marka bezala"
+# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
+"Marker ~4~" = "~4~. marka"
+# navigator/widgets/editor/edit_window/edit_window.nml:351
+"Keep the cursor's place as marker 4" = "Gorde kurtsorearen lekua 4. marka bezala"
+# navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
+"Marker ~5~" = "~5~. marka"
+# navigator/widgets/editor/edit_window/edit_window.nml:353
+"Keep the cursor's place as marker 5" = "Gorde kurtsorearen lekua 5. marka bezala"
+# navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
+"Marker ~6~" = "~6~. marka"
+# navigator/widgets/editor/edit_window/edit_window.nml:355
+"Keep the cursor's place as marker 6" = "Gorde kurtsorearen lekua 6. marka bezala"
+# navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
+"Marker ~7~" = "~7~. marka"
+# navigator/widgets/editor/edit_window/edit_window.nml:357
+"Keep the cursor's place as marker 7" = "Gorde kurtsorearen lekua 7. marka bezala"
+# navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
+"Marker ~8~" = "~8~. marka"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
-"Pa~r~agraph" = "~P~aragrafoa"
-# navigator/widgets/editor/edit_window/edit_window.nml:361, navigator/widgets/editor/edit_window/edit_window.nml:373
-"~J~ustify" = "~J~ustifikatu"
+"Keep the cursor's place as marker 8" = "Gorde kurtsorearen lekua 8. marka bezala"
+# navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
+"Marker ~9~" = "~9~. marka"
+# navigator/widgets/editor/edit_window/edit_window.nml:361
+"Keep the cursor's place as marker 9" = "Gorde kurtsorearen lekua 9. marka bezala"
 # navigator/widgets/editor/edit_window/edit_window.nml:362
-"Justify the block's paragraph to both margins" = "Justifikatu blokearen paragrafoa bi marjinetara"
-# navigator/widgets/editor/edit_window/edit_window.nml:363, navigator/widgets/editor/edit_window/edit_window.nml:375
-"~R~ight" = "~E~skuinera"
-# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:377
-"~L~eft" = "E~z~kerrera"
-# navigator/widgets/editor/edit_window/edit_window.nml:365, navigator/widgets/editor/edit_window/edit_window.nml:379
-"~C~enter" = "E~r~dian"
+"G~o~ to marker" = "~J~oan markara"
+# navigator/widgets/editor/edit_window/edit_window.nml:364
+"Take the cursor back to a place kept as a marker" = "Eraman kurtsorea marka gisa gordetako lekura"
+# navigator/widgets/editor/edit_window/edit_window.nml:366
+"Take the cursor back to marker 1" = "Eraman kurtsorea 1. markara"
+# navigator/widgets/editor/edit_window/edit_window.nml:368
+"Take the cursor back to marker 2" = "Eraman kurtsorea 2. markara"
 # navigator/widgets/editor/edit_window/edit_window.nml:370
-"Current li~n~e" = "Uneko ~l~erroa"
+"Take the cursor back to marker 3" = "Eraman kurtsorea 3. markara"
 # navigator/widgets/editor/edit_window/edit_window.nml:372
-"Format the cursor's line alone" = "Formatu kurtsorearen lerroa soilik"
+"Take the cursor back to marker 4" = "Eraman kurtsorea 4. markara"
 # navigator/widgets/editor/edit_window/edit_window.nml:374
-"Justify the cursor's line to both margins" = "Justifikatu kurtsorearen lerroa bi marjinetara"
+"Take the cursor back to marker 5" = "Eraman kurtsorea 5. markara"
 # navigator/widgets/editor/edit_window/edit_window.nml:376
-"Put the cursor's line against the right margin" = "Jarri kurtsorearen lerroa eskuineko marjinaren kontra"
+"Take the cursor back to marker 6" = "Eraman kurtsorea 6. markara"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Put the cursor's line at the left margin" = "Jarri kurtsorearen lerroa ezkerreko marjinan"
+"Take the cursor back to marker 7" = "Eraman kurtsorea 7. markara"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"Center the cursor's line between the margins" = "Zentratu kurtsorearen lerroa marjinen artean"
+"Take the cursor back to marker 8" = "Eraman kurtsorea 8. markara"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"~M~argins..." = "~M~arjinak..."
-# navigator/widgets/editor/edit_window/edit_window.nml:383, navigator/widgets/editor/edit_window/edit_window.nml:432, navigator/widgets/editor/edit_window/edit_window.nml:437 ...
-"~B~lock" = "Bl~o~kea"
-# navigator/widgets/editor/edit_window/edit_window.nml:388
-"Mar~k~ start" = "Markatu ~h~asiera"
-# navigator/widgets/editor/edit_window/edit_window.nml:389
-"Begin the block at the cursor" = "Hasi blokea kurtsorean"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Mark ~e~nd" = "Markatu ~a~maiera"
-# navigator/widgets/editor/edit_window/edit_window.nml:391
-"End the block at the cursor" = "Amaitu blokea kurtsorean"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Mark ~w~ord" = "Ma~r~katu hitza"
-# navigator/widgets/editor/edit_window/edit_window.nml:393
-"Mark the word at the cursor as the block" = "Markatu kurtsoreko hitza bloke gisa"
+"Take the cursor back to marker 9" = "Eraman kurtsorea 9. markara"
+# navigator/widgets/editor/edit_window/edit_window.nml:383
+"Pa~r~agraph" = "~P~aragrafoa"
+# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:397
+"~J~ustify" = "~J~ustifikatu"
+# navigator/widgets/editor/edit_window/edit_window.nml:386
+"Justify the block's paragraph to both margins" = "Justifikatu blokearen paragrafoa bi marjinetara"
+# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:399
+"~R~ight" = "~E~skuinera"
+# navigator/widgets/editor/edit_window/edit_window.nml:388, navigator/widgets/editor/edit_window/edit_window.nml:401
+"~L~eft" = "E~z~kerrera"
+# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:403
+"~C~enter" = "E~r~dian"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"Mark li~n~e" = "Markatu ~l~erroa"
-# navigator/widgets/editor/edit_window/edit_window.nml:395
-"Mark the cursor's line as the block" = "Markatu kurtsorearen lerroa bloke gisa"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"~G~o to block start" = "~J~oan blokearen hasierara"
+"Current li~n~e" = "Uneko ~l~erroa"
+# navigator/widgets/editor/edit_window/edit_window.nml:396
+"Format the cursor's line alone" = "Formatu kurtsorearen lerroa soilik"
 # navigator/widgets/editor/edit_window/edit_window.nml:398
-"Take the cursor to where the block begins" = "Eraman kurtsorea blokea hasten den lekura"
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Go to block en~d~" = "Joa~n~ blokearen amaierara"
+"Justify the cursor's line to both margins" = "Justifikatu kurtsorearen lerroa bi marjinetara"
 # navigator/widgets/editor/edit_window/edit_window.nml:400
-"Take the cursor to where the block ends" = "Eraman kurtsorea blokea amaitzen den lekura"
+"Put the cursor's line against the right margin" = "Jarri kurtsorearen lerroa eskuineko marjinaren kontra"
 # navigator/widgets/editor/edit_window/edit_window.nml:402
-"~M~ove" = "~M~ugitu"
+"Put the cursor's line at the left margin" = "Jarri kurtsorearen lerroa ezkerreko marjinan"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"~I~ndent" = "Ko~s~ka"
-# navigator/widgets/editor/edit_window/edit_window.nml:405
-"~U~nindent" = "Ken~d~u koska"
-# navigator/widgets/editor/edit_window/edit_window.nml:407
-"~H~ide/show block" = "~E~zkutatu/erakutsi blokea"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"Hide the marked block, or show it again" = "Ezkutatu markatutako blokea, edo erakutsi berriro"
-# navigator/widgets/editor/edit_window/edit_window.nml:410
-"U~p~percase" = "Mai~u~skulak"
-# navigator/widgets/editor/edit_window/edit_window.nml:411, navigator/widgets/editor/edit_window/edit_window.nml:433
-"~L~owercase" = "M~i~nuskulak"
+"Center the cursor's line between the margins" = "Zentratu kurtsorearen lerroa marjinen artean"
+# navigator/widgets/editor/edit_window/edit_window.nml:406
+"~M~argins..." = "~M~arjinak..."
+# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/editor/edit_window/edit_window.nml:461 ...
+"~B~lock" = "Bl~o~kea"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Capi~t~alize" = "Lehena maiuskula~z~"
+"Mar~k~ start" = "Markatu ~h~asiera"
+# navigator/widgets/editor/edit_window/edit_window.nml:413
+"Begin the block at the cursor" = "Hasi blokea kurtsorean"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"~S~ort" = "~O~rdenatu"
+"Mark ~e~nd" = "Markatu ~a~maiera"
 # navigator/widgets/editor/edit_window/edit_window.nml:415
-"Sort the lines by the column block" = "Ordenatu lerroak zutabe-blokearen arabera"
+"End the block at the cursor" = "Amaitu blokea kurtsorean"
+# navigator/widgets/editor/edit_window/edit_window.nml:416
+"Mark ~w~ord" = "Ma~r~katu hitza"
 # navigator/widgets/editor/edit_window/edit_window.nml:417
-"C~a~lculate sum" = "Kalkulatu ~b~atura"
+"Mark the word at the cursor as the block" = "Markatu kurtsoreko hitza bloke gisa"
 # navigator/widgets/editor/edit_window/edit_window.nml:418
-"Add up the column block's numbers; the sum goes to the clipboard" = "Batu zutabe-blokeko zenbakiak; batura arbelera doa"
+"Mark li~n~e" = "Markatu ~l~erroa"
 # navigator/widgets/editor/edit_window/edit_window.nml:419
-"~M~isc" = "Be~s~telakoak"
+"Mark the cursor's line as the block" = "Markatu kurtsorearen lerroa bloke gisa"
 # navigator/widgets/editor/edit_window/edit_window.nml:421
-"Insert ~d~ate" = "Txertatu ~d~ata"
+"~G~o to block start" = "~J~oan blokearen hasierara"
 # navigator/widgets/editor/edit_window/edit_window.nml:422
-"Insert ~t~ime" = "Txertatu ~o~rdua"
+"Take the cursor to where the block begins" = "Eraman kurtsorea blokea hasten den lekura"
 # navigator/widgets/editor/edit_window/edit_window.nml:423
-"Du~p~licate line" = "Bikoiztu ~l~erroa"
-# navigator/widgets/editor/edit_window/edit_window.nml:424, navigator/widgets/shell/main_menu/main_menu.nml:376
-"Character ta~b~le" = "Karaktere-~t~aula"
-# navigator/widgets/editor/edit_window/edit_window.nml:425
-"Line Dra~w~ing" = "Lerro-~m~arrazketa"
+"Go to block en~d~" = "Joa~n~ blokearen amaierara"
+# navigator/widgets/editor/edit_window/edit_window.nml:424
+"Take the cursor to where the block ends" = "Eraman kurtsorea blokea amaitzen den lekura"
 # navigator/widgets/editor/edit_window/edit_window.nml:426
-"Draw lines with the arrow keys: off, single, double" = "Marraztu lerroak geziekin: desaktibatuta, bakuna, bikoitza"
+"~M~ove" = "~M~ugitu"
 # navigator/widgets/editor/edit_window/edit_window.nml:428
-"~U~ppercase" = "M~a~iuskulak"
-# navigator/widgets/editor/edit_window/edit_window.nml:430, navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:440
-"~W~ord" = "~H~itza"
-# navigator/widgets/editor/edit_window/edit_window.nml:431, navigator/widgets/editor/edit_window/edit_window.nml:436, navigator/widgets/editor/edit_window/edit_window.nml:441
-"~L~ine" = "~L~erroa"
-# navigator/widgets/editor/edit_window/edit_window.nml:438, navigator/widgets/editor/file_editor/mouse.py:83
-"~C~apitalize" = "L~e~hena maiuskulaz"
+"~I~ndent" = "Ko~s~ka"
+# navigator/widgets/editor/edit_window/edit_window.nml:429
+"~U~nindent" = "Ken~d~u koska"
+# navigator/widgets/editor/edit_window/edit_window.nml:431
+"~H~ide/show block" = "~E~zkutatu/erakutsi blokea"
+# navigator/widgets/editor/edit_window/edit_window.nml:432
+"Hide the marked block, or show it again" = "Ezkutatu markatutako blokea, edo erakutsi berriro"
+# navigator/widgets/editor/edit_window/edit_window.nml:434
+"U~p~percase" = "Mai~u~skulak"
+# navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:457
+"~L~owercase" = "M~i~nuskulak"
+# navigator/widgets/editor/edit_window/edit_window.nml:436
+"Capi~t~alize" = "Lehena maiuskula~z~"
+# navigator/widgets/editor/edit_window/edit_window.nml:438
+"~S~ort" = "~O~rdenatu"
+# navigator/widgets/editor/edit_window/edit_window.nml:439
+"Sort the lines by the column block" = "Ordenatu lerroak zutabe-blokearen arabera"
+# navigator/widgets/editor/edit_window/edit_window.nml:441
+"C~a~lculate sum" = "Kalkulatu ~b~atura"
+# navigator/widgets/editor/edit_window/edit_window.nml:442
+"Add up the column block's numbers; the sum goes to the clipboard" = "Batu zutabe-blokeko zenbakiak; batura arbelera doa"
 # navigator/widgets/editor/edit_window/edit_window.nml:443
-"Optio~n~s" = "~A~ukerak"
+"~M~isc" = "Be~s~telakoak"
 # navigator/widgets/editor/edit_window/edit_window.nml:445
-"~B~ackspace indents" = "~B~ackspace-k koska"
+"Insert ~d~ate" = "Txertatu ~d~ata"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"Backspace at a line's start goes back to an indent above" = "Lerro hasierako Backspace-k goiko koskara itzultzen du"
+"Insert ~t~ime" = "Txertatu ~o~rdua"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"AutoB~r~ackets" = "Parentesi ~a~utomatikoak"
-# navigator/widgets/editor/edit_window/edit_window.nml:448
-"Auto~i~ndent" = "~K~oska automatikoa"
+"Du~p~licate line" = "Bikoiztu ~l~erroa"
+# navigator/widgets/editor/edit_window/edit_window.nml:448, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "Karaktere-~t~aula"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"~A~uto wrap" = "~E~gokitze automatikoa"
-# navigator/widgets/editor/edit_window/edit_window.nml:450, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "~J~ustifikatu egokitzean"
-# navigator/widgets/editor/edit_window/edit_window.nml:451
-"Widen a wrapped line to the margin" = "Zabaldu egokitutako lerroa marjinaraino"
-# navigator/widgets/editor/edit_window/edit_window.nml:452, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "Bl~o~ke bertikalak"
-# navigator/widgets/editor/edit_window/edit_window.nml:453
-"Mark column blocks instead of line ones" = "Markatu zutabe-blokeak lerro-blokeen ordez"
-# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "Bete opt~i~moa"
-# navigator/widgets/editor/edit_window/edit_window.nml:455
-"Write blanks as tabs where they reach a tab stop" = "Idatzi zuriuneak tabulazio gisa tabulazio-geldialdira iristen direnean"
-# navigator/widgets/editor/edit_window/edit_window.nml:457
-"~T~ab characters" = "~T~abulazio-karaktereak"
-# navigator/widgets/editor/edit_window/edit_window.nml:458
-"Tab types tab characters, not spaces" = "Tab-ek tabulazioak idazten ditu, ez zuriuneak"
-# navigator/widgets/editor/edit_window/edit_window.nml:460
-"Soft ~w~rap" = "E~g~okitze biguna"
-# navigator/widgets/editor/edit_window/edit_window.nml:461
-"Show long lines wrapped at the edge, the text unchanged" = "Erakutsi lerro luzeak ertzean egokituta, testua aldatu gabe"
-# navigator/widgets/editor/edit_window/edit_window.nml:463
-"Line ~n~umbers" = "Lerro-~z~enbakiak"
-# navigator/widgets/editor/edit_window/edit_window.nml:464
-"Number the lines in a gutter beside the text" = "Zenbakitu lerroak testuaren ondoko barra batean"
-# navigator/widgets/editor/edit_window/edit_window.nml:465
-"Current ~l~ine highlight" = "Nabarmendu uneko ~l~erroa"
-# navigator/widgets/editor/edit_window/edit_window.nml:466
-"Current ~c~olumn highlight" = "~N~abarmendu uneko zutabea"
+"Line Dra~w~ing" = "Lerro-~m~arrazketa"
+# navigator/widgets/editor/edit_window/edit_window.nml:450
+"Draw lines with the arrow keys: off, single, double" = "Marraztu lerroak geziekin: desaktibatuta, bakuna, bikoitza"
+# navigator/widgets/editor/edit_window/edit_window.nml:452
+"~U~ppercase" = "M~a~iuskulak"
+# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/editor/edit_window/edit_window.nml:459, navigator/widgets/editor/edit_window/edit_window.nml:464
+"~W~ord" = "~H~itza"
+# navigator/widgets/editor/edit_window/edit_window.nml:455, navigator/widgets/editor/edit_window/edit_window.nml:460, navigator/widgets/editor/edit_window/edit_window.nml:465
+"~L~ine" = "~L~erroa"
+# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/file_editor/mouse.py:83
+"~C~apitalize" = "L~e~hena maiuskulaz"
 # navigator/widgets/editor/edit_window/edit_window.nml:467
-"Syntax ~h~ighlight" = "~S~intaxi-nabarmentzea"
+"Optio~n~s" = "~A~ukerak"
 # navigator/widgets/editor/edit_window/edit_window.nml:469
+"~B~ackspace indents" = "~B~ackspace-k koska"
+# navigator/widgets/editor/edit_window/edit_window.nml:470
+"Backspace at a line's start goes back to an indent above" = "Lerro hasierako Backspace-k goiko koskara itzultzen du"
+# navigator/widgets/editor/edit_window/edit_window.nml:471
+"AutoB~r~ackets" = "Parentesi ~a~utomatikoak"
+# navigator/widgets/editor/edit_window/edit_window.nml:472
+"Auto~i~ndent" = "~K~oska automatikoa"
+# navigator/widgets/editor/edit_window/edit_window.nml:473
+"~A~uto wrap" = "~E~gokitze automatikoa"
+# navigator/widgets/editor/edit_window/edit_window.nml:474, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "~J~ustifikatu egokitzean"
+# navigator/widgets/editor/edit_window/edit_window.nml:475
+"Widen a wrapped line to the margin" = "Zabaldu egokitutako lerroa marjinaraino"
+# navigator/widgets/editor/edit_window/edit_window.nml:476, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "Bl~o~ke bertikalak"
+# navigator/widgets/editor/edit_window/edit_window.nml:477
+"Mark column blocks instead of line ones" = "Markatu zutabe-blokeak lerro-blokeen ordez"
+# navigator/widgets/editor/edit_window/edit_window.nml:478, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "Bete opt~i~moa"
+# navigator/widgets/editor/edit_window/edit_window.nml:479
+"Write blanks as tabs where they reach a tab stop" = "Idatzi zuriuneak tabulazio gisa tabulazio-geldialdira iristen direnean"
+# navigator/widgets/editor/edit_window/edit_window.nml:481
+"~T~ab characters" = "~T~abulazio-karaktereak"
+# navigator/widgets/editor/edit_window/edit_window.nml:482
+"Tab types tab characters, not spaces" = "Tab-ek tabulazioak idazten ditu, ez zuriuneak"
+# navigator/widgets/editor/edit_window/edit_window.nml:484
+"Soft ~w~rap" = "E~g~okitze biguna"
+# navigator/widgets/editor/edit_window/edit_window.nml:485
+"Show long lines wrapped at the edge, the text unchanged" = "Erakutsi lerro luzeak ertzean egokituta, testua aldatu gabe"
+# navigator/widgets/editor/edit_window/edit_window.nml:487
+"Split ~p~review" = "Aurrebista zatit~u~a"
+# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/option_items.py:116
+"Show a Markdown or HTML text rendered beside itself" = "Erakutsi Markdown edo HTML testua landuta bere ondoan"
+# navigator/widgets/editor/edit_window/edit_window.nml:490
+"Line ~n~umbers" = "Lerro-~z~enbakiak"
+# navigator/widgets/editor/edit_window/edit_window.nml:491
+"Number the lines in a gutter beside the text" = "Zenbakitu lerroak testuaren ondoko barra batean"
+# navigator/widgets/editor/edit_window/edit_window.nml:492
+"Current ~l~ine highlight" = "Nabarmendu uneko ~l~erroa"
+# navigator/widgets/editor/edit_window/edit_window.nml:493
+"Current ~c~olumn highlight" = "~N~abarmendu uneko zutabea"
+# navigator/widgets/editor/edit_window/edit_window.nml:494
+"Syntax ~h~ighlight" = "~S~intaxi-nabarmentzea"
+# navigator/widgets/editor/edit_window/edit_window.nml:496
 "Show hi~d~den characters" = "E~r~akutsi ezkutuko karaktereak"
-# navigator/widgets/editor/edit_window/edit_window.nml:474
+# navigator/widgets/editor/edit_window/edit_window.nml:501
 "File t~y~pe" = "Fitxategi-~m~ota"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Ordeztu"
@@ -835,7 +839,7 @@ flag = "ES"
 "Give this answer for every file that is already there" = "Eman erantzun hau lehendik dagoen fitxategi bakoitzari"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "~G~ainidatzi"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:648, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
 "A~p~pend" = "~E~rantsi"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "~I~zendatu"
@@ -933,7 +937,7 @@ flag = "ES"
 "Classic ~t~etris" = "~T~etris klasikoa"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:50
 "Penti~x~" = "Penti~x~"
-# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:481
+# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:482
 "~O~ptions" = "~A~ukerak"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:66
 "~P~iece preview" = "~P~iezaren aurrebista"
@@ -941,7 +945,7 @@ flag = "ES"
 "Show the next piece (it scores less)" = "Erakutsi hurrengo pieza (puntu gutxiago ematen ditu)"
 # navigator/widgets/game/game_window/game_window.nml:22
 "Navigator's game" = "Navigatorren jokoa"
-# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:458
+# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:459
 "~N~ew" = "~B~erria"
 # navigator/widgets/game/game_window/game_window.nml:76, navigator/widgets/game/game_window/game_window.nml:107
 "~S~etup" = "~E~zarpenak"
@@ -995,7 +999,7 @@ flag = "ES"
 "~L~abel" = "~E~tiketa"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "Zutabeen ezarpenak"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:99, navigator/widgets/editor/option_items.py:135 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
 "Show" = "Ikusi"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "~T~amaina"
@@ -1805,13 +1809,13 @@ flag = "ES"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "Zein fitxategi erakusten dituen F3-k landuta: orri, irudi, taula, zuhaitz edo datu-base gisa"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Fitxategi-panelak nola jokatzen eta ikusten diren"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:520
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
 "What the information panel (Ctrl+L) shows" = "Informazio-panelak (Ctrl+L) zer erakusten duen"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:523
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
 "How a new file manager's panels start" = "Fitxategi-kudeatzaile berri baten panelak nola hasten diren"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Panel batek diskoan, bilaketa-zerrenda batean eta artxibo batean erakusten dituen zutabeak"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:529
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
 "Which files the panels show in which colour" = "Panelek zein fitxategi zein koloretan erakusten dituzten"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Urruneko konexioak: keep-alive, itxaronaldiak, esteka inaktiboak eta aldatutako fitxategiak"
@@ -2045,7 +2049,7 @@ flag = "ES"
 "The word read as two's complement; unticked, unsigned" = "Hitza biren osagarri gisa irakurria; markatu gabe, zeinurik gabe"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:385
 "Click a bit, or Space on it, to flip it" = "Egin klik bit batean, edo Space haren gainean, irauli dadin"
-# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:370
+# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:371
 "~C~alculator" = "~K~alkulagailua"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:391
 "The calculator's faces, copying its value and closing it" = "Kalkulagailuaren itxurak, balioa kopiatzea eta ixtea"
@@ -2127,7 +2131,7 @@ flag = "ES"
 "Navigator?" = "Navigatorretik?"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "Irten galdetu gabe hemendik aurrera (Aukerak > Berrespenak)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
 "~O~pen" = "~I~reki"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "Honi buruz, pantaila-babeslea, SmartPad, zakarrontzia eta jokoa"
@@ -2203,7 +2207,7 @@ flag = "ES"
 "Pro~j~ects" = "Proiektuak"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Ireki karpeta bat proiektu gisa: bere zuhaitza, eta bere fitxategiak fitxetan"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:602
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:603
 "~L~ist..." = "~Z~errenda..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Lehenago irekitako proiektuak, berriena lehenik"
@@ -2339,281 +2343,281 @@ flag = "ES"
 "Delete single file" = "Ezabatu fitxategi bakarra"
 # navigator/widgets/shell/main_menu/main_menu.nml:309
 "Delete the file at the cursor, not the selection" = "Ezabatu kurtsoreko fitxategia, ez hautapena"
-# navigator/widgets/shell/main_menu/main_menu.nml:311
+# navigator/widgets/shell/main_menu/main_menu.nml:312
 "Execute ~O~S command" = "E~x~ekutatu SE komandoa"
-# navigator/widgets/shell/main_menu/main_menu.nml:313
+# navigator/widgets/shell/main_menu/main_menu.nml:314
 "Type a command in a box and run it" = "Idatzi komando bat lauki batean eta exekutatu"
-# navigator/widgets/shell/main_menu/main_menu.nml:316
+# navigator/widgets/shell/main_menu/main_menu.nml:317
 "~D~isk" = "~D~iskoa"
-# navigator/widgets/shell/main_menu/main_menu.nml:319
-"The directory tree, volumes and the Trash" = "Karpeta-zuhaitza, bolumenak eta zakarrontzia"
 # navigator/widgets/shell/main_menu/main_menu.nml:320
+"The directory tree, volumes and the Trash" = "Karpeta-zuhaitza, bolumenak eta zakarrontzia"
+# navigator/widgets/shell/main_menu/main_menu.nml:321
 "~D~irectory tree" = "~K~arpeta-zuhaitza"
-# navigator/widgets/shell/main_menu/main_menu.nml:322, navigator/widgets/shell/volumes_window/volumes_window.nml:201
+# navigator/widgets/shell/main_menu/main_menu.nml:323, navigator/widgets/shell/volumes_window/volumes_window.nml:201
 "~V~olumes" = "~B~olumenak"
-# navigator/widgets/shell/main_menu/main_menu.nml:324
+# navigator/widgets/shell/main_menu/main_menu.nml:325
 "Disks and partitions: mount, unmount and eject them" = "Diskoak eta partizioak: muntatu, desmuntatu eta egotzi"
-# navigator/widgets/shell/main_menu/main_menu.nml:328
+# navigator/widgets/shell/main_menu/main_menu.nml:329
 "~M~ount image" = "~M~untatu irudia"
-# navigator/widgets/shell/main_menu/main_menu.nml:330
-"The .iso or .img at the cursor: attached read-only, mounted and opened" = "Kurtsoreko .iso edo .img: irakurtzeko soilik erantsia, muntatua eta irekia"
 # navigator/widgets/shell/main_menu/main_menu.nml:331
+"The .iso or .img at the cursor: attached read-only, mounted and opened" = "Kurtsoreko .iso edo .img: irakurtzeko soilik erantsia, muntatua eta irekia"
+# navigator/widgets/shell/main_menu/main_menu.nml:332
 "~U~nmount image" = "~D~esmuntatu irudia"
-# navigator/widgets/shell/main_menu/main_menu.nml:333
+# navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Panela dagoen disko-irudia, edo kurtsorekoa: desmuntatua eta askatua"
-# navigator/widgets/shell/main_menu/main_menu.nml:335
+# navigator/widgets/shell/main_menu/main_menu.nml:336
 "Directory ~s~izes" = "Karpeten ~t~amainak"
-# navigator/widgets/shell/main_menu/main_menu.nml:337
+# navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "Panelaren karpetaren azpian lekua zerk hartzen duen, handiena lehenik"
-# navigator/widgets/shell/main_menu/main_menu.nml:341, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
 "~T~rash" = "~Z~akarrontzia"
-# navigator/widgets/shell/main_menu/main_menu.nml:343
+# navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "~H~ustu zakarrontzia"
-# navigator/widgets/shell/main_menu/main_menu.nml:345, navigator/widgets/shell/root_mark.py:59
+# navigator/widgets/shell/main_menu/main_menu.nml:346, navigator/widgets/shell/root_mark.py:59
 "~U~tilities" = "~T~resnak"
-# navigator/widgets/shell/main_menu/main_menu.nml:348
-"Calculator, calendar, remote links, the user menu and histories" = "Kalkulagailua, egutegia, urruneko estekak, erabiltzaile-menua eta historiak"
 # navigator/widgets/shell/main_menu/main_menu.nml:349
+"Calculator, calendar, remote links, the user menu and histories" = "Kalkulagailua, egutegia, urruneko estekak, erabiltzaile-menua eta historiak"
+# navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "~S~istema-informazioa"
-# navigator/widgets/shell/main_menu/main_menu.nml:354
+# navigator/widgets/shell/main_menu/main_menu.nml:355
 "~P~rocess list" = "~P~rozesu-zerrenda"
-# navigator/widgets/shell/main_menu/main_menu.nml:356
+# navigator/widgets/shell/main_menu/main_menu.nml:357
 "The running processes: sort them, see one, send it a signal" = "Exekutatzen ari diren prozesuak: ordenatu, ikusi bat, bidali seinale bat"
-# navigator/widgets/shell/main_menu/main_menu.nml:360, navigator/widgets/shell/service_window/service_window.nml:214
+# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
 "~S~ervices" = "~Z~erbitzuak"
-# navigator/widgets/shell/main_menu/main_menu.nml:362
+# navigator/widgets/shell/main_menu/main_menu.nml:363
 "The system's services: start, stop, enable them, follow their log" = "Sistemaren zerbitzuak: abiarazi, gelditu, gaitu, jarraitu haien erregistroari"
-# navigator/widgets/shell/main_menu/main_menu.nml:366
+# navigator/widgets/shell/main_menu/main_menu.nml:367
 "System mo~n~itor" = "Sistema-~m~onitorea"
-# navigator/widgets/shell/main_menu/main_menu.nml:368
+# navigator/widgets/shell/main_menu/main_menu.nml:369
 "Each processor's load, the memory and the temperature sensors, read live" = "Prozesadore bakoitzaren karga, memoria eta tenperatura-sentsoreak, zuzenean"
-# navigator/widgets/shell/main_menu/main_menu.nml:374
+# navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "E~g~utegia"
-# navigator/widgets/shell/main_menu/main_menu.nml:378
+# navigator/widgets/shell/main_menu/main_menu.nml:379
 "Pick a character to type where the cursor is" = "Aukeratu karaktere bat kurtsorean idazteko"
-# navigator/widgets/shell/main_menu/main_menu.nml:390
+# navigator/widgets/shell/main_menu/main_menu.nml:391
 "Lin~k~" = "~E~steka"
-# navigator/widgets/shell/main_menu/main_menu.nml:393
-"A server, a share, a container or a phone: its files in the active panel" = "Zerbitzari bat, partekatze bat, edukiontzi bat edo telefono bat: bere fitxategiak panel aktiboan"
 # navigator/widgets/shell/main_menu/main_menu.nml:394
-"~S~SH (SFTP)..." = "~S~SH (SFTP)..."
+"A server, a share, a container or a phone: its files in the active panel" = "Zerbitzari bat, partekatze bat, edukiontzi bat edo telefono bat: bere fitxategiak panel aktiboan"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
-"~F~TP..." = "~F~TP..."
+"~S~SH (SFTP)..." = "~S~SH (SFTP)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:396
-"S~M~B (Windows share)..." = "S~M~B (Windows partekatzea)..."
+"~F~TP..." = "~F~TP..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
+"S~M~B (Windows share)..." = "S~M~B (Windows partekatzea)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:398
 "S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:399
-"~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
+"~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Telefono bat, WebDAV partekatze bat, Google Drive: mahaigainak munta dezakeen edozer"
-# navigator/widgets/shell/main_menu/main_menu.nml:403, navigator/widgets/shell/main_menu/main_menu.nml:420
+# navigator/widgets/shell/main_menu/main_menu.nml:404, navigator/widgets/shell/main_menu/main_menu.nml:421
 "~D~ocker container..." = "~D~ocker edukiontzia..."
-# navigator/widgets/shell/main_menu/main_menu.nml:404
+# navigator/widgets/shell/main_menu/main_menu.nml:405
 "A running container's files, through docker exec" = "Exekutatzen ari den edukiontzi baten fitxategiak, docker exec bidez"
-# navigator/widgets/shell/main_menu/main_menu.nml:405, navigator/widgets/shell/main_menu/main_menu.nml:422
+# navigator/widgets/shell/main_menu/main_menu.nml:406, navigator/widgets/shell/main_menu/main_menu.nml:423
 "~P~odman container..." = "~P~odman edukiontzia..."
-# navigator/widgets/shell/main_menu/main_menu.nml:406
+# navigator/widgets/shell/main_menu/main_menu.nml:407
 "A running container's files, through podman exec" = "Exekutatzen ari den edukiontzi baten fitxategiak, podman exec bidez"
-# navigator/widgets/shell/main_menu/main_menu.nml:407, navigator/widgets/shell/main_menu/main_menu.nml:424
+# navigator/widgets/shell/main_menu/main_menu.nml:408, navigator/widgets/shell/main_menu/main_menu.nml:425
 "~A~ndroid device (adb)..." = "~A~ndroid gailua (adb)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:408
+# navigator/widgets/shell/main_menu/main_menu.nml:409
 "A phone's or a tablet's files, over USB debugging" = "Telefono edo tableta baten fitxategiak, USB arazketaren bidez"
-# navigator/widgets/shell/main_menu/main_menu.nml:411
-"~r~clone remote..." = "~r~clone urrunekoa..."
 # navigator/widgets/shell/main_menu/main_menu.nml:412
+"~r~clone remote..." = "~r~clone urrunekoa..."
+# navigator/widgets/shell/main_menu/main_menu.nml:413
 "Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox eta beste hirurogeita hamar inguru, rclone config bidez ezarriak"
-# navigator/widgets/shell/main_menu/main_menu.nml:414
+# navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "Urruneko she~l~l-a"
-# navigator/widgets/shell/main_menu/main_menu.nml:417
-"A shell on a server, in a container or on a phone, in a window" = "Shell bat zerbitzari batean, edukiontzi batean edo telefono batean, leiho batean"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
-"~S~SH..." = "~S~SH..."
+"A shell on a server, in a container or on a phone, in a window" = "Shell bat zerbitzari batean, edukiontzi batean edo telefono batean, leiho batean"
 # navigator/widgets/shell/main_menu/main_menu.nml:419
+"~S~SH..." = "~S~SH..."
+# navigator/widgets/shell/main_menu/main_menu.nml:420
 "A login shell on a server, ssh -t" = "Saio-hasierako shell bat zerbitzari batean, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:421
+# navigator/widgets/shell/main_menu/main_menu.nml:422
 "A shell in a running container, docker exec -it" = "Shell bat exekutatzen ari den edukiontzi batean, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:423
+# navigator/widgets/shell/main_menu/main_menu.nml:424
 "A shell in a running container, podman exec -it" = "Shell bat exekutatzen ari den edukiontzi batean, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:425
-"A shell on a phone or a tablet, adb shell" = "Shell bat telefono edo tableta batean, adb shell"
 # navigator/widgets/shell/main_menu/main_menu.nml:426
+"A shell on a phone or a tablet, adb shell" = "Shell bat telefono edo tableta batean, adb shell"
+# navigator/widgets/shell/main_menu/main_menu.nml:427
 "~D~isconnect" = "~D~eskonektatu"
-# navigator/widgets/shell/main_menu/main_menu.nml:428
+# navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "Itxi konexio bat; bere panelak diskora itzultzen dira"
-# navigator/widgets/shell/main_menu/main_menu.nml:431, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
 "Elevate ~r~oot access" = "Ireki ~r~oot sarbidea"
-# navigator/widgets/shell/main_menu/main_menu.nml:434, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
 "Open root access now: the console's shell and a step refused permission run as root" = "Ireki root sarbidea orain: kontsolaren shell-a eta baimena ukatutako urratsa root gisa exekutatzen dira"
-# navigator/widgets/shell/main_menu/main_menu.nml:435
+# navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "G~o~rdetako estekak..."
-# navigator/widgets/shell/main_menu/main_menu.nml:437
+# navigator/widgets/shell/main_menu/main_menu.nml:438
 "The saved connections: edit them, or connect to one" = "Gordetako konexioak: editatu, edo konektatu batera"
-# navigator/widgets/shell/main_menu/main_menu.nml:439
+# navigator/widgets/shell/main_menu/main_menu.nml:440
 "Edi~t~ environment" = "Editatu ~i~ngurunea"
-# navigator/widgets/shell/main_menu/main_menu.nml:441
-"Edit the environment variables commands run with" = "Editatu komandoek erabiltzen dituzten ingurune-aldagaiak"
 # navigator/widgets/shell/main_menu/main_menu.nml:442
+"Edit the environment variables commands run with" = "Editatu komandoek erabiltzen dituzten ingurune-aldagaiak"
+# navigator/widgets/shell/main_menu/main_menu.nml:443
 "~U~ser menu" = "Er~a~biltzaile-menua"
-# navigator/widgets/shell/main_menu/main_menu.nml:444
+# navigator/widgets/shell/main_menu/main_menu.nml:445
 "Commands ~H~istory" = "Koma~n~doen historia"
-# navigator/widgets/shell/main_menu/main_menu.nml:447
+# navigator/widgets/shell/main_menu/main_menu.nml:448
 "Fu~z~zy history search..." = "Historia-~b~ilaketa lausoa..."
-# navigator/widgets/shell/main_menu/main_menu.nml:449
-"The commands typed, here and in the shell, searched by fzf" = "Idatzitako komandoak, hemen eta shell-ean, fzf bidez bilatuta"
 # navigator/widgets/shell/main_menu/main_menu.nml:450
+"The commands typed, here and in the shell, searched by fzf" = "Idatzitako komandoak, hemen eta shell-ean, fzf bidez bilatuta"
+# navigator/widgets/shell/main_menu/main_menu.nml:451
 "File ~E~dit History" = "Edizio-~h~istoria"
-# navigator/widgets/shell/main_menu/main_menu.nml:452
+# navigator/widgets/shell/main_menu/main_menu.nml:453
 "File ~V~iew History" = "Ik~u~spen-historia"
-# navigator/widgets/shell/main_menu/main_menu.nml:454
+# navigator/widgets/shell/main_menu/main_menu.nml:455
 "~M~anager" = "~K~udeatzailea"
-# navigator/widgets/shell/main_menu/main_menu.nml:457
+# navigator/widgets/shell/main_menu/main_menu.nml:458
 "New file managers, swapping and hiding panels, bookmarks" = "Fitxategi-kudeatzaile berriak, panelak trukatu eta ezkutatu, laster-markak"
-# navigator/widgets/shell/main_menu/main_menu.nml:460
+# navigator/widgets/shell/main_menu/main_menu.nml:461
 "~S~wap panels" = "~T~rukatu panelak"
-# navigator/widgets/shell/main_menu/main_menu.nml:462
+# navigator/widgets/shell/main_menu/main_menu.nml:463
 "Show/hide ~l~eft panel" = "Ezkerreko ~p~anela bai/ez"
-# navigator/widgets/shell/main_menu/main_menu.nml:464
+# navigator/widgets/shell/main_menu/main_menu.nml:465
 "Show/hide ~r~ight panel" = "~E~skuineko panela bai/ez"
-# navigator/widgets/shell/main_menu/main_menu.nml:466
+# navigator/widgets/shell/main_menu/main_menu.nml:467
 "Show/hide inactive ~p~anel" = "Panel ~i~naktiboa bai/ez"
-# navigator/widgets/shell/main_menu/main_menu.nml:468
+# navigator/widgets/shell/main_menu/main_menu.nml:469
 "Hide the panel without the keyboard, or show it again" = "Ezkutatu panela teklaturik gabe, edo erakutsi berriro"
-# navigator/widgets/shell/main_menu/main_menu.nml:471
+# navigator/widgets/shell/main_menu/main_menu.nml:472
 "~M~iller columns" = "~M~iller zutabeak"
-# navigator/widgets/shell/main_menu/main_menu.nml:473
+# navigator/widgets/shell/main_menu/main_menu.nml:474
 "Browse in columns, each directory beside its parent" = "Arakatu zutabetan, karpeta bakoitza bere gurasoaren ondoan"
-# navigator/widgets/shell/main_menu/main_menu.nml:475
+# navigator/widgets/shell/main_menu/main_menu.nml:476
 "Bookmarks le~f~t" = "Laster-markak e~z~kerrean"
-# navigator/widgets/shell/main_menu/main_menu.nml:477
-"Send the left panel to a bookmarked directory" = "Bidali ezkerreko panela laster-markatutako karpeta batera"
 # navigator/widgets/shell/main_menu/main_menu.nml:478
+"Send the left panel to a bookmarked directory" = "Bidali ezkerreko panela laster-markatutako karpeta batera"
+# navigator/widgets/shell/main_menu/main_menu.nml:479
 "Bookmarks rig~h~t" = "Laster-markak e~s~kuinean"
-# navigator/widgets/shell/main_menu/main_menu.nml:480
+# navigator/widgets/shell/main_menu/main_menu.nml:481
 "Send the right panel to a bookmarked directory" = "Bidali eskuineko panela laster-markatutako karpeta batera"
-# navigator/widgets/shell/main_menu/main_menu.nml:484
+# navigator/widgets/shell/main_menu/main_menu.nml:485
 "Settings, configuration files, the desktop and colours" = "Ezarpenak, konfigurazio-fitxategiak, mahaigaina eta koloreak"
-# navigator/widgets/shell/main_menu/main_menu.nml:487
-"Sett~i~ngs..." = "~E~zarpenak..."
 # navigator/widgets/shell/main_menu/main_menu.nml:488
+"Sett~i~ngs..." = "~E~zarpenak..."
+# navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "Ezarpen-orri guztiak lauki bakarrean, fitxen atzean"
-# navigator/widgets/shell/main_menu/main_menu.nml:490
+# navigator/widgets/shell/main_menu/main_menu.nml:491
 "~C~onfiguration" = "Konfigura~z~ioa"
-# navigator/widgets/shell/main_menu/main_menu.nml:492
+# navigator/widgets/shell/main_menu/main_menu.nml:493
 "S~y~stem Setup..." = "~S~istema..."
-# navigator/widgets/shell/main_menu/main_menu.nml:494
+# navigator/widgets/shell/main_menu/main_menu.nml:495
 "~S~tartup..." = "~A~biaraztea..."
-# navigator/widgets/shell/main_menu/main_menu.nml:496
+# navigator/widgets/shell/main_menu/main_menu.nml:497
 "~I~nterface..." = "~I~nterfazea..."
-# navigator/widgets/shell/main_menu/main_menu.nml:498
+# navigator/widgets/shell/main_menu/main_menu.nml:499
 "~C~onfirmations..." = "~B~errespenak..."
-# navigator/widgets/shell/main_menu/main_menu.nml:501
+# navigator/widgets/shell/main_menu/main_menu.nml:502
 "Screen sa~v~ers..." = "~P~antaila-babesleak..."
-# navigator/widgets/shell/main_menu/main_menu.nml:503
+# navigator/widgets/shell/main_menu/main_menu.nml:504
 "C~o~untry support..." = "~H~errialdea..."
-# navigator/widgets/shell/main_menu/main_menu.nml:505
+# navigator/widgets/shell/main_menu/main_menu.nml:506
 "Comm~u~nications..." = "Ko~m~unikazioak..."
-# navigator/widgets/shell/main_menu/main_menu.nml:507
+# navigator/widgets/shell/main_menu/main_menu.nml:508
 "Settings for remote connections" = "Urruneko konexioen ezarpenak"
-# navigator/widgets/shell/main_menu/main_menu.nml:509
+# navigator/widgets/shell/main_menu/main_menu.nml:510
 "~E~ditor/Viewer..." = "~E~ditorea/Ikustailea..."
-# navigator/widgets/shell/main_menu/main_menu.nml:512
+# navigator/widgets/shell/main_menu/main_menu.nml:513
 "~K~ey bindings..." = "~L~aster-teklak..."
-# navigator/widgets/shell/main_menu/main_menu.nml:514
+# navigator/widgets/shell/main_menu/main_menu.nml:515
 "~F~ile Manager" = "~F~itxategi-kudeatzailea"
-# navigator/widgets/shell/main_menu/main_menu.nml:516
+# navigator/widgets/shell/main_menu/main_menu.nml:517
 "~S~etup..." = "~K~onfiguratu..."
-# navigator/widgets/shell/main_menu/main_menu.nml:518
+# navigator/widgets/shell/main_menu/main_menu.nml:519
 "~I~nformation panel..." = "~I~nformazio-panela..."
-# navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/shell/main_menu/main_menu.nml:522
 "New Manager ~d~efaults..." = "Kudeatzaile berriaren ~l~ehenetsiak..."
-# navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/shell/main_menu/main_menu.nml:525
 "~C~olumn defaults..." = "~Z~utabe lehenetsiak..."
-# navigator/widgets/shell/main_menu/main_menu.nml:526
-"The columns a new panel shows" = "Panel berri batek erakusten dituen zutabeak"
 # navigator/widgets/shell/main_menu/main_menu.nml:527
+"The columns a new panel shows" = "Panel berri batek erakusten dituen zutabeak"
+# navigator/widgets/shell/main_menu/main_menu.nml:528
 "~H~ighlight groups..." = "~N~abarmentze-taldeak..."
-# navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/shell/main_menu/main_menu.nml:531
 "A~r~chives" = "~A~rtxiboak"
-# navigator/widgets/shell/main_menu/main_menu.nml:532
+# navigator/widgets/shell/main_menu/main_menu.nml:533
 "Current archiver..." = "Uneko artxibatzailea..."
-# navigator/widgets/shell/main_menu/main_menu.nml:534
+# navigator/widgets/shell/main_menu/main_menu.nml:535
 "~Q~uick run file edit..." = "E~d~itatu abio azkarreko fitxategia..."
-# navigator/widgets/shell/main_menu/main_menu.nml:536
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Editatu quickrun.ini: Ctrl+Shift+F1etik F10era exekutatzen diren komandoak"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Editatu quickrun.ini: Ctrl+Shift+F1etik F10era exekutatzen diren komandoak"
+# navigator/widgets/shell/main_menu/main_menu.nml:538
 "E~x~tension file edit..." = "Editatu ~l~uzapen-fitxategia..."
-# navigator/widgets/shell/main_menu/main_menu.nml:539
-"Edit extensions.ini: what Enter runs for each kind of file" = "Editatu extensions.ini: fitxategi-mota bakoitzerako Enter-ek exekutatzen duena"
 # navigator/widgets/shell/main_menu/main_menu.nml:540
+"Edit extensions.ini: what Enter runs for each kind of file" = "Editatu extensions.ini: fitxategi-mota bakoitzerako Enter-ek exekutatzen duena"
+# navigator/widgets/shell/main_menu/main_menu.nml:541
 "~H~ighlight file edit..." = "Editatu ~n~abarmentze-fitxategia..."
-# navigator/widgets/shell/main_menu/main_menu.nml:542
-"Edit highlight.ini: which syntax colours which file" = "Editatu highlight.ini: zein sintaxik koloreztatzen duen fitxategi bakoitza"
 # navigator/widgets/shell/main_menu/main_menu.nml:543
+"Edit highlight.ini: which syntax colours which file" = "Editatu highlight.ini: zein sintaxik koloreztatzen duen fitxategi bakoitza"
+# navigator/widgets/shell/main_menu/main_menu.nml:544
 "Macro file e~d~it..." = "Editatu ~m~akro-fitxategia..."
-# navigator/widgets/shell/main_menu/main_menu.nml:545
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Editatu macros.ini: editorearen makroak, Ctrl+J 0-k eskainiak"
 # navigator/widgets/shell/main_menu/main_menu.nml:546
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Editatu macros.ini: editorearen makroak, Ctrl+J 0-k eskainiak"
+# navigator/widgets/shell/main_menu/main_menu.nml:547
 "~G~lobal menu definition..." = "Menu ~g~lobalaren definizioa..."
-# navigator/widgets/shell/main_menu/main_menu.nml:548
-"Edit the F2 user menu used everywhere" = "Editatu leku guztietan erabiltzen den F2 erabiltzaile-menua"
 # navigator/widgets/shell/main_menu/main_menu.nml:549
+"Edit the F2 user menu used everywhere" = "Editatu leku guztietan erabiltzen den F2 erabiltzaile-menua"
+# navigator/widgets/shell/main_menu/main_menu.nml:550
 "Local ~m~enu definition..." = "Men~u~ lokalaren definizioa..."
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"Edit this directory's own F2 user menu" = "Editatu karpeta honen F2 erabiltzaile-menu propioa"
 # navigator/widgets/shell/main_menu/main_menu.nml:552
+"Edit this directory's own F2 user menu" = "Editatu karpeta honen F2 erabiltzaile-menu propioa"
+# navigator/widgets/shell/main_menu/main_menu.nml:553
 "~V~iewers..." = "~I~kustaileak..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit viewers.ini: the external viewer for each kind of file" = "Editatu viewers.ini: fitxategi-mota bakoitzaren kanpoko ikustailea"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
+"Edit viewers.ini: the external viewer for each kind of file" = "Editatu viewers.ini: fitxategi-mota bakoitzaren kanpoko ikustailea"
+# navigator/widgets/shell/main_menu/main_menu.nml:556
 "~E~ditors..." = "Edito~r~eak..."
-# navigator/widgets/shell/main_menu/main_menu.nml:557
+# navigator/widgets/shell/main_menu/main_menu.nml:558
 "Edit editors.ini: the external editor for each kind of file" = "Editatu editors.ini: fitxategi-mota bakoitzaren kanpoko editorea"
-# navigator/widgets/shell/main_menu/main_menu.nml:559
+# navigator/widgets/shell/main_menu/main_menu.nml:560
 "~S~ave desktop" = "Gorde ma~h~aigaina"
-# navigator/widgets/shell/main_menu/main_menu.nml:561
-"Keep the open windows, to have them back later" = "Gorde irekitako leihoak, gero berreskuratzeko"
 # navigator/widgets/shell/main_menu/main_menu.nml:562
+"Keep the open windows, to have them back later" = "Gorde irekitako leihoak, gero berreskuratzeko"
+# navigator/widgets/shell/main_menu/main_menu.nml:563
 "~L~oad desktop" = "~K~argatu mahaigaina"
-# navigator/widgets/shell/main_menu/main_menu.nml:564
+# navigator/widgets/shell/main_menu/main_menu.nml:565
 "Replace these windows with the ones last saved" = "Ordeztu leiho hauek azken aldiz gordetakoekin"
-# navigator/widgets/shell/main_menu/main_menu.nml:566
+# navigator/widgets/shell/main_menu/main_menu.nml:567
 "C~o~lors..." = "K~o~loreak..."
-# navigator/widgets/shell/main_menu/main_menu.nml:568
+# navigator/widgets/shell/main_menu/main_menu.nml:569
 "S~t~ore palette" = "Gorde ~p~aleta"
-# navigator/widgets/shell/main_menu/main_menu.nml:570
-"Save the colours as a theme of your own" = "Gorde koloreak zure gai propio gisa"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
+"Save the colours as a theme of your own" = "Gorde koloreak zure gai propio gisa"
+# navigator/widgets/shell/main_menu/main_menu.nml:572
 "Lo~a~d palette" = "Kargatu pale~t~a"
-# navigator/widgets/shell/main_menu/main_menu.nml:573
-"Use colours saved in a file" = "Erabili fitxategi batean gordetako koloreak"
 # navigator/widgets/shell/main_menu/main_menu.nml:574
+"Use colours saved in a file" = "Erabili fitxategi batean gordetako koloreak"
+# navigator/widgets/shell/main_menu/main_menu.nml:575
 "~W~indow" = "~L~eihoa"
-# navigator/widgets/shell/main_menu/main_menu.nml:577
-"Arrange, switch between and close windows" = "Antolatu, aldatu eta itxi leihoak"
 # navigator/widgets/shell/main_menu/main_menu.nml:578
+"Arrange, switch between and close windows" = "Antolatu, aldatu eta itxi leihoak"
+# navigator/widgets/shell/main_menu/main_menu.nml:579
 "~T~ile" = "~L~auza"
-# navigator/widgets/shell/main_menu/main_menu.nml:580
+# navigator/widgets/shell/main_menu/main_menu.nml:581
 "C~a~scade" = "~K~askada"
-# navigator/widgets/shell/main_menu/main_menu.nml:586
-"Open another window on this editor's text" = "Ireki beste leiho bat editore honen testuan"
 # navigator/widgets/shell/main_menu/main_menu.nml:587
+"Open another window on this editor's text" = "Ireki beste leiho bat editore honen testuan"
+# navigator/widgets/shell/main_menu/main_menu.nml:588
 "Cl~o~se all" = "Itxi ~d~enak"
-# navigator/widgets/shell/main_menu/main_menu.nml:590
+# navigator/widgets/shell/main_menu/main_menu.nml:591
 "~S~ize/Move" = "Tamaina/~m~ugitu"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Move and size the window with the keyboard" = "Mugitu leihoa eta aldatu tamaina teklatuarekin"
 # navigator/widgets/shell/main_menu/main_menu.nml:593
+"Move and size the window with the keyboard" = "Mugitu leihoa eta aldatu tamaina teklatuarekin"
+# navigator/widgets/shell/main_menu/main_menu.nml:594
 "~Z~oom" = "~H~anditu"
-# navigator/widgets/shell/main_menu/main_menu.nml:595
+# navigator/widgets/shell/main_menu/main_menu.nml:596
 "~N~ext" = "Hu~r~rengoa"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:598
 "~P~revious" = "~A~urrekoa"
-# navigator/widgets/shell/main_menu/main_menu.nml:604
+# navigator/widgets/shell/main_menu/main_menu.nml:605
 "All the windows, to switch to one or close it" = "Leiho guztiak, batera aldatzeko edo ixteko"
-# navigator/widgets/shell/main_menu/main_menu.nml:606
+# navigator/widgets/shell/main_menu/main_menu.nml:607
 "~B~ackground operation..." = "Atzeko ~p~lanoko eragiketa..."
-# navigator/widgets/shell/main_menu/main_menu.nml:608
+# navigator/widgets/shell/main_menu/main_menu.nml:609
 "Bring back the progress box of a copy or an erase running in the background" = "Ekarri atzeko planoan doan kopia edo ezabatze baten aurrerapen-laukia"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Menuaren parametroak"
@@ -3885,7 +3889,7 @@ flag = "ES"
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "Adibidez mtp://Phone/, dav://host/dir edo google-drive://you@gmail.com/"
 # navigator/widgets/drives/link_manager/link_manager.py:299
 "New" = "Berria"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:755
+# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
 "Save" = "Gorde"
 # navigator/widgets/drives/link_manager/link_manager.py:360
 "Running" = "Martxan"
@@ -3967,17 +3971,17 @@ flag = "ES"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} aldatu egin da han eskuratu zenetik. Gainidatzi?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} aldatu da. Igo berriro {place}(e)ra?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:643, navigator/widgets/editor/edit_window/edit_window.py:1187 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1309 ...
 "Warning" = "Abisua"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:400 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
 "Cannot write {path}: {error}" = "Ezin da {path} idatzi: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "Igo"
 # navigator/widgets/editor/commands.py:139
 "Dupe" = "Kopia"
-# navigator/widgets/editor/commands.py:190, navigator/widgets/editor/commands.py:653
+# navigator/widgets/editor/commands.py:190, navigator/widgets/editor/commands.py:660
 "Block start" = "Blokearen hasiera"
-# navigator/widgets/editor/commands.py:196, navigator/widgets/editor/commands.py:659
+# navigator/widgets/editor/commands.py:196, navigator/widgets/editor/commands.py:666
 "Block end" = "Blokearen amaiera"
 # navigator/widgets/editor/commands.py:202
 "Hide block" = "Ezkutatu blokea"
@@ -3985,7 +3989,7 @@ flag = "ES"
 "Copy block" = "Kopiatu blokea"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "Mugitu blokea"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:91
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
 "Indent" = "Koska"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "Kendu koska"
@@ -4056,122 +4060,130 @@ flag = "ES"
 # navigator/widgets/editor/commands.py:472
 "Soft wrap" = "Egokitze biguna"
 # navigator/widgets/editor/commands.py:479
+"Split preview" = "Aurrebista zatitua"
+# navigator/widgets/editor/commands.py:486
 "Optimal fill" = "Bete optimoa"
-# navigator/widgets/editor/commands.py:485
+# navigator/widgets/editor/commands.py:492
 "Current line highlight" = "Uneko lerroa nabarmendu"
-# navigator/widgets/editor/commands.py:491
+# navigator/widgets/editor/commands.py:498
 "Current column highlight" = "Uneko zutabea nabarmendu"
-# navigator/widgets/editor/commands.py:497
+# navigator/widgets/editor/commands.py:504
 "Syntax highlight" = "Sintaxi-nabarmentzea"
-# navigator/widgets/editor/commands.py:505
+# navigator/widgets/editor/commands.py:512
 "Hidden characters" = "Ezkutuko karaktereak"
-# navigator/widgets/editor/commands.py:512, navigator/widgets/editor/file_type_menu.py:86
+# navigator/widgets/editor/commands.py:519, navigator/widgets/editor/file_type_menu.py:86
 "File type" = "Fitxategi-mota"
-# navigator/widgets/editor/commands.py:520, navigator/widgets/editor/format_menu.py:88
+# navigator/widgets/editor/commands.py:527, navigator/widgets/editor/format_menu.py:88
 "Line endings" = "Lerro-amaierak"
-# navigator/widgets/editor/commands.py:528, navigator/widgets/editor/file_editor/line_format.py:113, navigator/widgets/editor/format_menu.py:95 ...
+# navigator/widgets/editor/commands.py:535, navigator/widgets/editor/file_editor/line_format.py:113, navigator/widgets/editor/format_menu.py:95 ...
 "Encoding" = "Kodeketa"
-# navigator/widgets/editor/commands.py:572
-"AutoBrackets" = "Parentesi automatikoak"
 # navigator/widgets/editor/commands.py:579
-"Auto wrap" = "Egokitze automatikoa"
+"AutoBrackets" = "Parentesi automatikoak"
 # navigator/widgets/editor/commands.py:586
+"Auto wrap" = "Egokitze automatikoa"
+# navigator/widgets/editor/commands.py:593
 "Justify on wrap" = "Justifikatu egokitzean"
-# navigator/widgets/editor/commands.py:592
-"Margins" = "Marjinak"
 # navigator/widgets/editor/commands.py:599
+"Margins" = "Marjinak"
+# navigator/widgets/editor/commands.py:606
 "Go to line" = "Joan lerrora"
-# navigator/widgets/editor/commands.py:605
+# navigator/widgets/editor/commands.py:612
 "Uppercase word" = "Hitza maiuskulaz"
-# navigator/widgets/editor/commands.py:611
+# navigator/widgets/editor/commands.py:618
 "Lowercase word" = "Hitza minuskulaz"
-# navigator/widgets/editor/commands.py:617
+# navigator/widgets/editor/commands.py:624
 "Capitalize word" = "Hitzaren lehena maiuskulaz"
-# navigator/widgets/editor/commands.py:623
+# navigator/widgets/editor/commands.py:630
 "Uppercase line" = "Lerroa maiuskulaz"
-# navigator/widgets/editor/commands.py:629
+# navigator/widgets/editor/commands.py:636
 "Lowercase line" = "Lerroa minuskulaz"
-# navigator/widgets/editor/commands.py:635
+# navigator/widgets/editor/commands.py:642
 "Capitalize line" = "Lerroaren lehenak maiuskulaz"
-# navigator/widgets/editor/commands.py:641
+# navigator/widgets/editor/commands.py:648
 "Mark word" = "Markatu hitza"
-# navigator/widgets/editor/commands.py:647
+# navigator/widgets/editor/commands.py:654
 "Mark line" = "Markatu lerroa"
-# navigator/widgets/editor/commands.py:666
+# navigator/widgets/editor/commands.py:673
 "Place marker" = "Jarri marka"
-# navigator/widgets/editor/commands.py:675
+# navigator/widgets/editor/commands.py:682
 "Go to marker" = "Joan markara"
-# navigator/widgets/editor/commands.py:685
+# navigator/widgets/editor/commands.py:692
 "Macro" = "Macro"
-# navigator/widgets/editor/commands.py:691
+# navigator/widgets/editor/commands.py:698
 "Read block" = "Irakurri blokea"
-# navigator/widgets/editor/commands.py:697
+# navigator/widgets/editor/commands.py:704
 "Write block" = "Idatzi blokea"
-# navigator/widgets/editor/commands.py:703
+# navigator/widgets/editor/commands.py:710
 "Insert date" = "Txertatu data"
-# navigator/widgets/editor/commands.py:709
-"Insert time" = "Txertatu ordua"
 # navigator/widgets/editor/commands.py:716
+"Insert time" = "Txertatu ordua"
+# navigator/widgets/editor/commands.py:723
 "Vertical blocks" = "Bloke bertikalak"
-# navigator/widgets/editor/commands.py:718
+# navigator/widgets/editor/commands.py:725
 "Block" = "Bloke"
-# navigator/widgets/editor/commands.py:731
+# navigator/widgets/editor/commands.py:738
 "Redo" = "Berregin"
-# navigator/widgets/editor/commands.py:737
+# navigator/widgets/editor/commands.py:744
 "Open" = "Ireki"
-# navigator/widgets/editor/commands.py:743, navigator/widgets/viewer/commands.py:115
+# navigator/widgets/editor/commands.py:750, navigator/widgets/viewer/commands.py:115
 "Save as" = "Gorde honela"
-# navigator/widgets/editor/commands.py:749
+# navigator/widgets/editor/commands.py:756
 "Save all" = "Gorde denak"
-# navigator/widgets/editor/commands.py:764, navigator/lib/config/keybindings.py
+# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Proiektuaren zuhaitza"
-# navigator/widgets/editor/edit_window/edit_window.py:67, navigator/widgets/editor/file_editor/line_format.py:99
+# navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{line}. lerroko {char} (U+{code:04X}) ezin da {encoding}(e)n idatzi"
-# navigator/widgets/editor/edit_window/edit_window.py:558
+# navigator/widgets/editor/edit_window/edit_window.py:571
 "Not for SmartPad" = "Ez SmartPad-erako"
-# navigator/widgets/editor/edit_window/edit_window.py:1185
+# navigator/widgets/editor/edit_window/edit_window.py:573
+"Only for Markdown and HTML files" = "Markdown eta HTML fitxategietarako soilik"
+# navigator/widgets/editor/edit_window/edit_window.py:1307
 "Untitled" = "Izengabea"
-# navigator/widgets/editor/edit_window/edit_window.py:556, navigator/widgets/editor/file_editor/file_editor.py:810
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:810
 "No block is marked" = "Ez dago blokerik markatuta"
-# navigator/widgets/editor/edit_window/edit_window.py:703
+# navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "Kopiatu blokea hona"
-# navigator/widgets/editor/edit_window/edit_window.py:703
+# navigator/widgets/editor/edit_window/edit_window.py:825
 "File ~N~ame" = "Fitxategi-~i~zena"
-# navigator/widgets/editor/edit_window/edit_window.py:778
+# navigator/widgets/editor/edit_window/edit_window.py:900
 "Paste from File" = "Itsatsi fitxategitik"
-# navigator/widgets/editor/edit_window/edit_window.py:778
+# navigator/widgets/editor/edit_window/edit_window.py:900
 "~P~aste from" = "~I~tsatsi hemendik"
-# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
 "Open a File" = "Ireki fitxategi bat"
-# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "Gorde fitxategia honela"
-# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "~G~orde fitxategia honela"
-# navigator/widgets/editor/edit_window/edit_window.py:184
+# navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:186, navigator/widgets/editor/edit_window/edit_window.py:188
+# navigator/widgets/editor/edit_window/edit_window.py:618
+"Drag to resize the preview" = "Arrastatu aurrebistaren tamaina aldatzeko"
+# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+"Double-click to split them evenly" = "Klik bikoitza berdin banatzeko"
+# navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "Editatu - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:644, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "{name} fitxategia\nbadago jada.\nGainidatzi?"
-# navigator/widgets/editor/edit_window/edit_window.py:999
+# navigator/widgets/editor/edit_window/edit_window.py:1121
 "Print {n} line?" = ["Lerro {n} inprimatu?", "{n} lerro inprimatu?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1007
+# navigator/widgets/editor/edit_window/edit_window.py:1129
 "Cannot print: {error}" = "Ezin da inprimatu: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:382
+# navigator/widgets/editor/edit_window/edit_window.py:395
 "Confirm file save" = "Berretsi fitxategia gordetzea"
-# navigator/widgets/editor/edit_window/edit_window.py:914, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "Ez da bilaketa-katea aurkitu"
-# navigator/widgets/editor/edit_window/edit_window.py:920, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Informazioa"
-# navigator/widgets/editor/edit_window/edit_window.py:920
+# navigator/widgets/editor/edit_window/edit_window.py:1042
 "{n} replace made" = ["Ordezte {n} egin da", "{n} ordezte egin dira"]
-# navigator/widgets/editor/edit_window/edit_window.py:1064, navigator/widgets/editor/project_window/project_window.py:251, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "Ezin da {path} ireki: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:671
+# navigator/widgets/editor/edit_window/edit_window.py:793
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "{name} fitxategia\nirakurtzeko soilik gisa markatuta dago.\nAldatu hala ere?"
-# navigator/widgets/editor/edit_window/edit_window.py:1188
+# navigator/widgets/editor/edit_window/edit_window.py:1310
 "File {name} was modified. Save?" = "{name} fitxategia aldatu da. Gorde?"
-# navigator/widgets/editor/edit_window/edit_window.py:383
+# navigator/widgets/editor/edit_window/edit_window.py:396
 "Save file {name}?" = "{name} fitxategia gorde?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Eragiketa honek bloke bertikalak behar ditu"
@@ -4257,65 +4269,69 @@ flag = "ES"
 "~S~ave with encoding" = "~G~orde kodeketarekin"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "Fitxategia idazten"
-# navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/option_items.py:133
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:109, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:111
+# navigator/widgets/editor/option_items.py:128
 "Img" = "Img"
-# navigator/widgets/editor/option_items.py:113, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:115
-"RST" = "RST"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
-"Text" = "Testua"
-# navigator/widgets/editor/option_items.py:89
-"Insert or overwrite" = "Txertatu edo gainidatzi"
-# navigator/widgets/editor/option_items.py:91
-"Indent new lines automatically" = "Koskatu lerro berriak automatikoki"
-# navigator/widgets/editor/option_items.py:96, navigator/widgets/editor/option_items.py:133
-"Wrap" = "Egok"
-# navigator/widgets/editor/option_items.py:96
-"Wrap lines at the right margin" = "Egokitu lerroak eskuineko marjinan"
-# navigator/widgets/editor/option_items.py:97
-"Brk" = "Par"
-# navigator/widgets/editor/option_items.py:97
-"Close brackets automatically" = "Itxi parentesiak automatikoki"
-# navigator/widgets/editor/option_items.py:98, navigator/widgets/editor/option_items.py:134
-"Hi" = "Nab"
-# navigator/widgets/editor/option_items.py:98, navigator/widgets/editor/option_items.py:134
-"Highlight the syntax" = "Nabarmendu sintaxia"
-# navigator/widgets/editor/option_items.py:99, navigator/widgets/editor/option_items.py:135
-"Show hidden characters" = "Erakutsi ezkutuko karaktereak"
-# navigator/widgets/editor/option_items.py:133, navigator/settings.py
-"Wrap long lines" = "Egokitu lerro luzeak"
-# navigator/widgets/editor/option_items.py:88
-"Ovr" = "Gain"
-# navigator/widgets/editor/option_items.py:88
-"Ins" = "Ins"
-# navigator/widgets/editor/option_items.py:90
-"Line or column blocks" = "Lerro- edo zutabe-blokeak"
-# navigator/widgets/editor/option_items.py:95
-"Tab types tab characters" = "Tab-ek tabulazioak idazten ditu"
-# navigator/widgets/editor/option_items.py:101, navigator/widgets/editor/option_items.py:138
-"File type for highlighting" = "Nabarmentzeko fitxategi-mota"
 # navigator/widgets/editor/option_items.py:132
+"RST" = "RST"
+# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+"Text" = "Testua"
+# navigator/widgets/editor/option_items.py:101
+"Insert or overwrite" = "Txertatu edo gainidatzi"
+# navigator/widgets/editor/option_items.py:103
+"Indent new lines automatically" = "Koskatu lerro berriak automatikoki"
+# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
+"Wrap" = "Egok"
+# navigator/widgets/editor/option_items.py:108
+"Wrap lines at the right margin" = "Egokitu lerroak eskuineko marjinan"
+# navigator/widgets/editor/option_items.py:109
+"Brk" = "Par"
+# navigator/widgets/editor/option_items.py:109
+"Close brackets automatically" = "Itxi parentesiak automatikoki"
+# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
+"Hi" = "Nab"
+# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
+"Highlight the syntax" = "Nabarmendu sintaxia"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
+"Show hidden characters" = "Erakutsi ezkutuko karaktereak"
+# navigator/widgets/editor/option_items.py:150, navigator/settings.py
+"Wrap long lines" = "Egokitu lerro luzeak"
+# navigator/widgets/editor/option_items.py:100
+"Ovr" = "Gain"
+# navigator/widgets/editor/option_items.py:100
+"Ins" = "Ins"
+# navigator/widgets/editor/option_items.py:102
+"Line or column blocks" = "Lerro- edo zutabe-blokeak"
+# navigator/widgets/editor/option_items.py:107
+"Tab types tab characters" = "Tab-ek tabulazioak idazten ditu"
+# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+"File type for highlighting" = "Nabarmentzeko fitxategi-mota"
+# navigator/widgets/editor/option_items.py:149
 "View as text, hex or dump" = "Ikusi testu, hex edo dump gisa"
-# navigator/widgets/editor/option_items.py:136
+# navigator/widgets/editor/option_items.py:153
 "Character encoding" = "Karaktere-kodeketa"
-# navigator/widgets/editor/option_items.py:142
+# navigator/widgets/editor/option_items.py:159
 "Show the markup rendered" = "Erakutsi markaketa landuta"
-# navigator/widgets/editor/option_items.py:94, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:126
+# navigator/widgets/editor/option_items.py:115
+"Split" = "Zatit"
+# navigator/widgets/editor/option_items.py:143
 "Hex" = "Hex"
-# navigator/widgets/editor/option_items.py:126
+# navigator/widgets/editor/option_items.py:143
 "Dump" = "Dump"
-# navigator/widgets/editor/project_window/project_window.py:110
+# navigator/widgets/editor/preview_view/preview_view.py:138
+"Too large to render" = "Handiegia lantzeko"
+# navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "Proiektua - {name}"
-# navigator/widgets/editor/project_window/project_window.py:471
+# navigator/widgets/editor/project_window/project_window.py:482
 "Drag to resize the tree" = "Arrastatu zuhaitzaren tamaina aldatzeko"
-# navigator/widgets/editor/project_window/project_window.py:471
+# navigator/widgets/editor/project_window/project_window.py:482
 "Double-click to reset its width" = "Klik bikoitza zabalera berrezartzeko"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "Editatu ACL sarrera"
@@ -5043,8 +5059,6 @@ flag = "ES"
 "a name cannot hold a /" = "izen batek ezin du / izan"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "Arrastatu panelen tamaina aldatzeko"
-# navigator/widgets/manager/manager/sides.py:280
-"Double-click to split them evenly" = "Klik bikoitza berdin banatzeko"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "Fitxategi-kudeatzailea {left},{right}"
 # navigator/widgets/manager/manager/undo_trash.py:300

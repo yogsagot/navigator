@@ -49,7 +49,7 @@ flag = "HU"
 "~A~dd..." = "Hozzá~a~dás..."
 # navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:44, navigator/widgets/drives/links_dialog/links_dialog.nml:61
 "~E~dit..." = "~S~zerk..."
-# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:264 ...
+# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:288 ...
 "~D~elete" = "Tör~l~és"
 # navigator/widgets/drives/host_key_query/host_key_query.nml:11
 "Unknown SSH host" = "Ismeretlen SSH-gazdagép"
@@ -87,293 +87,297 @@ flag = "HU"
 "~S~ave in keyring" = "Mentés a ~k~ulcstartóba"
 # navigator/widgets/drives/password_dialog/password_dialog.nml:34
 "Remember the password in the desktop's keyring, so it is not asked again" = "A jelszó megjegyzése az asztal kulcstartójában, hogy ne kérje újra"
-# navigator/widgets/editor/edit_window/edit_window.nml:239
+# navigator/widgets/editor/edit_window/edit_window.nml:263
 "~E~ditor" = "S~z~erkesztés"
-# navigator/widgets/editor/edit_window/edit_window.nml:241
+# navigator/widgets/editor/edit_window/edit_window.nml:265
 "Editing, the file, search, paragraphs and blocks" = "Szerkesztés, a fájl, keresés, bekezdések és blokkok"
-# navigator/widgets/editor/edit_window/edit_window.nml:246, navigator/widgets/editor/file_editor/mouse.py:63
+# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:63
 "~U~ndo" = "~V~isszavonás"
-# navigator/widgets/editor/edit_window/edit_window.nml:247, navigator/widgets/editor/file_editor/mouse.py:64
+# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:64
 "R~e~do" = "~I~smétlés"
-# navigator/widgets/editor/edit_window/edit_window.nml:252
+# navigator/widgets/editor/edit_window/edit_window.nml:276
 "C~o~py to..." = "Másolás ~f~ájlba..."
-# navigator/widgets/editor/edit_window/edit_window.nml:253
+# navigator/widgets/editor/edit_window/edit_window.nml:277
 "Write the block to a file" = "A blokk írása fájlba"
-# navigator/widgets/editor/edit_window/edit_window.nml:254
+# navigator/widgets/editor/edit_window/edit_window.nml:278
 "P~a~ste from..." = "Beillesztés fá~j~lból..."
-# navigator/widgets/editor/edit_window/edit_window.nml:255
-"Insert a file's text at the cursor" = "Egy fájl szövegének beszúrása a kurzorhoz"
-# navigator/widgets/editor/edit_window/edit_window.nml:258
-"Delete the selection without copying it to the clipboard" = "A kijelölés törlése vágólapra másolás nélkül"
-# navigator/widgets/editor/edit_window/edit_window.nml:266
-"Delete a line, a word or the rest of the line" = "Sor, szó vagy a sor maradékának törlése"
-# navigator/widgets/editor/edit_window/edit_window.nml:267, navigator/widgets/editor/file_editor/mouse.py:70
-"~D~elete line" = "~S~or törlése"
-# navigator/widgets/editor/edit_window/edit_window.nml:268, navigator/widgets/editor/file_editor/mouse.py:71
-"Delete ~w~ord left" = "Szó törlése ~b~alra"
-# navigator/widgets/editor/edit_window/edit_window.nml:269
-"Delete word ri~g~ht" = "Szó törlése ~j~obbra"
-# navigator/widgets/editor/edit_window/edit_window.nml:270
-"Delete from the cursor to the start of the next word" = "Törlés a kurzortól a következő szó elejéig"
-# navigator/widgets/editor/edit_window/edit_window.nml:271
-"Delete to e~n~d of line" = "Törlés a sor ~v~égéig"
-# navigator/widgets/editor/edit_window/edit_window.nml:272
-"Delete from the cursor to the end of the line" = "Törlés a kurzortól a sor végéig"
-# navigator/widgets/editor/edit_window/edit_window.nml:273
-"Insert l~i~ne" = "~S~or beszúrása"
-# navigator/widgets/editor/edit_window/edit_window.nml:275, navigator/widgets/shell/main_menu/main_menu.nml:92
-"~F~ile" = "F~á~jl"
-# navigator/widgets/editor/edit_window/edit_window.nml:277, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135 ...
-"~O~pen..." = "Me~g~nyitás..."
-# navigator/widgets/editor/edit_window/edit_window.nml:278, navigator/widgets/drives/host_key_query/host_key_query.py:26
-"~S~ave" = "Men~t~és"
 # navigator/widgets/editor/edit_window/edit_window.nml:279
-"Save ~a~s..." = "Ment~é~s másként..."
-# navigator/widgets/editor/edit_window/edit_window.nml:280
-"Save a~l~l..." = "Mindet m~e~nti..."
-# navigator/widgets/editor/edit_window/edit_window.nml:282, navigator/widgets/shell/main_menu/main_menu.nml:584
-"New ~v~iew" = "Ú~j~ nézet"
-# navigator/widgets/editor/edit_window/edit_window.nml:283
-"Open another window on this text" = "Még egy ablak megnyitása ehhez a szöveghez"
-# navigator/widgets/editor/edit_window/edit_window.nml:287
-"Line en~d~ings" = "~S~orvégek"
-# navigator/widgets/editor/edit_window/edit_window.nml:289
-"En~c~oding" = "~K~ódolás"
-# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/shell/main_menu/main_menu.nml:251
-"~P~rint" = "N~y~omtatás"
+"Insert a file's text at the cursor" = "Egy fájl szövegének beszúrása a kurzorhoz"
+# navigator/widgets/editor/edit_window/edit_window.nml:282
+"Delete the selection without copying it to the clipboard" = "A kijelölés törlése vágólapra másolás nélkül"
+# navigator/widgets/editor/edit_window/edit_window.nml:290
+"Delete a line, a word or the rest of the line" = "Sor, szó vagy a sor maradékának törlése"
+# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:70
+"~D~elete line" = "~S~or törlése"
+# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:71
+"Delete ~w~ord left" = "Szó törlése ~b~alra"
 # navigator/widgets/editor/edit_window/edit_window.nml:293
-"Print ~b~lock" = "~B~lokk nyomtatása"
+"Delete word ri~g~ht" = "Szó törlése ~j~obbra"
+# navigator/widgets/editor/edit_window/edit_window.nml:294
+"Delete from the cursor to the start of the next word" = "Törlés a kurzortól a következő szó elejéig"
+# navigator/widgets/editor/edit_window/edit_window.nml:295
+"Delete to e~n~d of line" = "Törlés a sor ~v~égéig"
 # navigator/widgets/editor/edit_window/edit_window.nml:296
-"~M~ain menu" = "~F~őmenü"
-# navigator/widgets/editor/edit_window/edit_window.nml:297, navigator/widgets/shell/main_menu/main_menu.nml:314
-"E~x~it" = "K~i~lépés"
-# navigator/widgets/editor/edit_window/edit_window.nml:298, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
-"~S~earch" = "Ke~r~esés"
-# navigator/widgets/editor/edit_window/edit_window.nml:301
-"Find ~b~ar" = "~K~eresősáv"
-# navigator/widgets/editor/edit_window/edit_window.nml:302
-"Search as you type, in a bar over the text" = "Keresés gépelés közben, a szöveg fölötti sávban"
+"Delete from the cursor to the end of the line" = "Törlés a kurzortól a sor végéig"
+# navigator/widgets/editor/edit_window/edit_window.nml:297
+"Insert l~i~ne" = "~S~or beszúrása"
+# navigator/widgets/editor/edit_window/edit_window.nml:299, navigator/widgets/shell/main_menu/main_menu.nml:92
+"~F~ile" = "F~á~jl"
+# navigator/widgets/editor/edit_window/edit_window.nml:301, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135 ...
+"~O~pen..." = "Me~g~nyitás..."
+# navigator/widgets/editor/edit_window/edit_window.nml:302, navigator/widgets/drives/host_key_query/host_key_query.py:26
+"~S~ave" = "Men~t~és"
 # navigator/widgets/editor/edit_window/edit_window.nml:303
-"Replace b~a~r" = "~C~seresáv"
-# navigator/widgets/editor/edit_window/edit_window.nml:305, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
-"~F~ind..." = "Ke~r~esés..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/editor/file_editor/mouse.py:75
-"~R~eplace..." = "C~s~ere..."
+"Save ~a~s..." = "Ment~é~s másként..."
+# navigator/widgets/editor/edit_window/edit_window.nml:304
+"Save a~l~l..." = "Mindet m~e~nti..."
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:585
+"New ~v~iew" = "Ú~j~ nézet"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
-"~S~earch again" = "Keresés ~ú~jra"
-# navigator/widgets/editor/edit_window/edit_window.nml:308
-"Re~v~ersed search" = "Keresés ~v~isszafelé"
-# navigator/widgets/editor/edit_window/edit_window.nml:309
-"~G~o to line number..." = "~U~grás sorra..."
+"Open another window on this text" = "Még egy ablak megnyitása ehhez a szöveghez"
 # navigator/widgets/editor/edit_window/edit_window.nml:311
-"~M~atching bracket" = "~P~árzárójel"
-# navigator/widgets/editor/edit_window/edit_window.nml:312
-"Jump to the bracket that pairs with the one at the cursor" = "Ugrás a kurzornál lévő zárójel párjára"
+"Line en~d~ings" = "~S~orvégek"
+# navigator/widgets/editor/edit_window/edit_window.nml:313
+"En~c~oding" = "~K~ódolás"
+# navigator/widgets/editor/edit_window/edit_window.nml:316, navigator/widgets/shell/main_menu/main_menu.nml:251
+"~P~rint" = "N~y~omtatás"
 # navigator/widgets/editor/edit_window/edit_window.nml:317
-"Pla~c~e marker" = "~J~elző elhelyezése"
-# navigator/widgets/editor/edit_window/edit_window.nml:319
-"Keep the cursor's place as one of nine markers" = "A kurzor helyének megjegyzése kilenc jelző egyikeként"
-# navigator/widgets/editor/edit_window/edit_window.nml:320, navigator/widgets/editor/edit_window/edit_window.nml:341
-"Marker ~1~" = "Jelző ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:321
-"Keep the cursor's place as marker 1" = "A kurzor helyének megjegyzése 1. jelzőként"
-# navigator/widgets/editor/edit_window/edit_window.nml:322, navigator/widgets/editor/edit_window/edit_window.nml:343
-"Marker ~2~" = "Jelző ~2~"
-# navigator/widgets/editor/edit_window/edit_window.nml:323
-"Keep the cursor's place as marker 2" = "A kurzor helyének megjegyzése 2. jelzőként"
-# navigator/widgets/editor/edit_window/edit_window.nml:324, navigator/widgets/editor/edit_window/edit_window.nml:345
-"Marker ~3~" = "Jelző ~3~"
+"Print ~b~lock" = "~B~lokk nyomtatása"
+# navigator/widgets/editor/edit_window/edit_window.nml:320
+"~M~ain menu" = "~F~őmenü"
+# navigator/widgets/editor/edit_window/edit_window.nml:321, navigator/widgets/shell/main_menu/main_menu.nml:315
+"E~x~it" = "K~i~lépés"
+# navigator/widgets/editor/edit_window/edit_window.nml:322, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
+"~S~earch" = "Ke~r~esés"
 # navigator/widgets/editor/edit_window/edit_window.nml:325
-"Keep the cursor's place as marker 3" = "A kurzor helyének megjegyzése 3. jelzőként"
-# navigator/widgets/editor/edit_window/edit_window.nml:326, navigator/widgets/editor/edit_window/edit_window.nml:347
-"Marker ~4~" = "Jelző ~4~"
+"Find ~b~ar" = "~K~eresősáv"
+# navigator/widgets/editor/edit_window/edit_window.nml:326
+"Search as you type, in a bar over the text" = "Keresés gépelés közben, a szöveg fölötti sávban"
 # navigator/widgets/editor/edit_window/edit_window.nml:327
-"Keep the cursor's place as marker 4" = "A kurzor helyének megjegyzése 4. jelzőként"
-# navigator/widgets/editor/edit_window/edit_window.nml:328, navigator/widgets/editor/edit_window/edit_window.nml:349
-"Marker ~5~" = "Jelző ~5~"
-# navigator/widgets/editor/edit_window/edit_window.nml:329
-"Keep the cursor's place as marker 5" = "A kurzor helyének megjegyzése 5. jelzőként"
-# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/edit_window/edit_window.nml:351
-"Marker ~6~" = "Jelző ~6~"
+"Replace b~a~r" = "~C~seresáv"
+# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
+"~F~ind..." = "Ke~r~esés..."
+# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:75
+"~R~eplace..." = "C~s~ere..."
 # navigator/widgets/editor/edit_window/edit_window.nml:331
-"Keep the cursor's place as marker 6" = "A kurzor helyének megjegyzése 6. jelzőként"
-# navigator/widgets/editor/edit_window/edit_window.nml:332, navigator/widgets/editor/edit_window/edit_window.nml:353
-"Marker ~7~" = "Jelző ~7~"
+"~S~earch again" = "Keresés ~ú~jra"
+# navigator/widgets/editor/edit_window/edit_window.nml:332
+"Re~v~ersed search" = "Keresés ~v~isszafelé"
 # navigator/widgets/editor/edit_window/edit_window.nml:333
-"Keep the cursor's place as marker 7" = "A kurzor helyének megjegyzése 7. jelzőként"
-# navigator/widgets/editor/edit_window/edit_window.nml:334, navigator/widgets/editor/edit_window/edit_window.nml:355
-"Marker ~8~" = "Jelző ~8~"
+"~G~o to line number..." = "~U~grás sorra..."
 # navigator/widgets/editor/edit_window/edit_window.nml:335
-"Keep the cursor's place as marker 8" = "A kurzor helyének megjegyzése 8. jelzőként"
-# navigator/widgets/editor/edit_window/edit_window.nml:336, navigator/widgets/editor/edit_window/edit_window.nml:357
-"Marker ~9~" = "Jelző ~9~"
-# navigator/widgets/editor/edit_window/edit_window.nml:337
-"Keep the cursor's place as marker 9" = "A kurzor helyének megjegyzése 9. jelzőként"
-# navigator/widgets/editor/edit_window/edit_window.nml:338
-"G~o~ to marker" = "U~g~rás jelzőre"
-# navigator/widgets/editor/edit_window/edit_window.nml:340
-"Take the cursor back to a place kept as a marker" = "A kurzor visszavitele egy jelzőként megjegyzett helyre"
-# navigator/widgets/editor/edit_window/edit_window.nml:342
-"Take the cursor back to marker 1" = "A kurzor visszavitele az 1. jelzőhöz"
-# navigator/widgets/editor/edit_window/edit_window.nml:344
-"Take the cursor back to marker 2" = "A kurzor visszavitele a 2. jelzőhöz"
-# navigator/widgets/editor/edit_window/edit_window.nml:346
-"Take the cursor back to marker 3" = "A kurzor visszavitele a 3. jelzőhöz"
-# navigator/widgets/editor/edit_window/edit_window.nml:348
-"Take the cursor back to marker 4" = "A kurzor visszavitele a 4. jelzőhöz"
-# navigator/widgets/editor/edit_window/edit_window.nml:350
-"Take the cursor back to marker 5" = "A kurzor visszavitele az 5. jelzőhöz"
-# navigator/widgets/editor/edit_window/edit_window.nml:352
-"Take the cursor back to marker 6" = "A kurzor visszavitele a 6. jelzőhöz"
-# navigator/widgets/editor/edit_window/edit_window.nml:354
-"Take the cursor back to marker 7" = "A kurzor visszavitele a 7. jelzőhöz"
-# navigator/widgets/editor/edit_window/edit_window.nml:356
-"Take the cursor back to marker 8" = "A kurzor visszavitele a 8. jelzőhöz"
-# navigator/widgets/editor/edit_window/edit_window.nml:358
-"Take the cursor back to marker 9" = "A kurzor visszavitele a 9. jelzőhöz"
+"~M~atching bracket" = "~P~árzárójel"
+# navigator/widgets/editor/edit_window/edit_window.nml:336
+"Jump to the bracket that pairs with the one at the cursor" = "Ugrás a kurzornál lévő zárójel párjára"
+# navigator/widgets/editor/edit_window/edit_window.nml:341
+"Pla~c~e marker" = "~J~elző elhelyezése"
+# navigator/widgets/editor/edit_window/edit_window.nml:343
+"Keep the cursor's place as one of nine markers" = "A kurzor helyének megjegyzése kilenc jelző egyikeként"
+# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
+"Marker ~1~" = "Jelző ~1~"
+# navigator/widgets/editor/edit_window/edit_window.nml:345
+"Keep the cursor's place as marker 1" = "A kurzor helyének megjegyzése 1. jelzőként"
+# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
+"Marker ~2~" = "Jelző ~2~"
+# navigator/widgets/editor/edit_window/edit_window.nml:347
+"Keep the cursor's place as marker 2" = "A kurzor helyének megjegyzése 2. jelzőként"
+# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
+"Marker ~3~" = "Jelző ~3~"
+# navigator/widgets/editor/edit_window/edit_window.nml:349
+"Keep the cursor's place as marker 3" = "A kurzor helyének megjegyzése 3. jelzőként"
+# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
+"Marker ~4~" = "Jelző ~4~"
+# navigator/widgets/editor/edit_window/edit_window.nml:351
+"Keep the cursor's place as marker 4" = "A kurzor helyének megjegyzése 4. jelzőként"
+# navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
+"Marker ~5~" = "Jelző ~5~"
+# navigator/widgets/editor/edit_window/edit_window.nml:353
+"Keep the cursor's place as marker 5" = "A kurzor helyének megjegyzése 5. jelzőként"
+# navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
+"Marker ~6~" = "Jelző ~6~"
+# navigator/widgets/editor/edit_window/edit_window.nml:355
+"Keep the cursor's place as marker 6" = "A kurzor helyének megjegyzése 6. jelzőként"
+# navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
+"Marker ~7~" = "Jelző ~7~"
+# navigator/widgets/editor/edit_window/edit_window.nml:357
+"Keep the cursor's place as marker 7" = "A kurzor helyének megjegyzése 7. jelzőként"
+# navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
+"Marker ~8~" = "Jelző ~8~"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
-"Pa~r~agraph" = "Beke~z~dés"
-# navigator/widgets/editor/edit_window/edit_window.nml:361, navigator/widgets/editor/edit_window/edit_window.nml:373
-"~J~ustify" = "~S~orkizárt"
+"Keep the cursor's place as marker 8" = "A kurzor helyének megjegyzése 8. jelzőként"
+# navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
+"Marker ~9~" = "Jelző ~9~"
+# navigator/widgets/editor/edit_window/edit_window.nml:361
+"Keep the cursor's place as marker 9" = "A kurzor helyének megjegyzése 9. jelzőként"
 # navigator/widgets/editor/edit_window/edit_window.nml:362
-"Justify the block's paragraph to both margins" = "A blokk bekezdésének sorkizárása"
-# navigator/widgets/editor/edit_window/edit_window.nml:363, navigator/widgets/editor/edit_window/edit_window.nml:375
-"~R~ight" = "~J~obbra"
-# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:377
-"~L~eft" = "~B~alra"
-# navigator/widgets/editor/edit_window/edit_window.nml:365, navigator/widgets/editor/edit_window/edit_window.nml:379
-"~C~enter" = "~K~özépre"
+"G~o~ to marker" = "U~g~rás jelzőre"
+# navigator/widgets/editor/edit_window/edit_window.nml:364
+"Take the cursor back to a place kept as a marker" = "A kurzor visszavitele egy jelzőként megjegyzett helyre"
+# navigator/widgets/editor/edit_window/edit_window.nml:366
+"Take the cursor back to marker 1" = "A kurzor visszavitele az 1. jelzőhöz"
+# navigator/widgets/editor/edit_window/edit_window.nml:368
+"Take the cursor back to marker 2" = "A kurzor visszavitele a 2. jelzőhöz"
 # navigator/widgets/editor/edit_window/edit_window.nml:370
-"Current li~n~e" = "~A~ktuális sor"
+"Take the cursor back to marker 3" = "A kurzor visszavitele a 3. jelzőhöz"
 # navigator/widgets/editor/edit_window/edit_window.nml:372
-"Format the cursor's line alone" = "Csak a kurzor sorának formázása"
+"Take the cursor back to marker 4" = "A kurzor visszavitele a 4. jelzőhöz"
 # navigator/widgets/editor/edit_window/edit_window.nml:374
-"Justify the cursor's line to both margins" = "A kurzor sorának sorkizárása"
+"Take the cursor back to marker 5" = "A kurzor visszavitele az 5. jelzőhöz"
 # navigator/widgets/editor/edit_window/edit_window.nml:376
-"Put the cursor's line against the right margin" = "A kurzor sorának a jobb margóhoz igazítása"
+"Take the cursor back to marker 6" = "A kurzor visszavitele a 6. jelzőhöz"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Put the cursor's line at the left margin" = "A kurzor sorának a bal margóhoz igazítása"
+"Take the cursor back to marker 7" = "A kurzor visszavitele a 7. jelzőhöz"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"Center the cursor's line between the margins" = "A kurzor sorának középre igazítása a margók között"
+"Take the cursor back to marker 8" = "A kurzor visszavitele a 8. jelzőhöz"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"~M~argins..." = "~M~argók..."
-# navigator/widgets/editor/edit_window/edit_window.nml:383, navigator/widgets/editor/edit_window/edit_window.nml:432, navigator/widgets/editor/edit_window/edit_window.nml:437 ...
-"~B~lock" = "~B~lokk"
-# navigator/widgets/editor/edit_window/edit_window.nml:388
-"Mar~k~ start" = "~E~leje jelölése"
-# navigator/widgets/editor/edit_window/edit_window.nml:389
-"Begin the block at the cursor" = "A blokk eleje a kurzornál"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Mark ~e~nd" = "~V~ége jelölése"
-# navigator/widgets/editor/edit_window/edit_window.nml:391
-"End the block at the cursor" = "A blokk vége a kurzornál"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Mark ~w~ord" = "~S~zó jelölése"
-# navigator/widgets/editor/edit_window/edit_window.nml:393
-"Mark the word at the cursor as the block" = "A kurzornál lévő szó jelölése blokként"
+"Take the cursor back to marker 9" = "A kurzor visszavitele a 9. jelzőhöz"
+# navigator/widgets/editor/edit_window/edit_window.nml:383
+"Pa~r~agraph" = "Beke~z~dés"
+# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:397
+"~J~ustify" = "~S~orkizárt"
+# navigator/widgets/editor/edit_window/edit_window.nml:386
+"Justify the block's paragraph to both margins" = "A blokk bekezdésének sorkizárása"
+# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:399
+"~R~ight" = "~J~obbra"
+# navigator/widgets/editor/edit_window/edit_window.nml:388, navigator/widgets/editor/edit_window/edit_window.nml:401
+"~L~eft" = "~B~alra"
+# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:403
+"~C~enter" = "~K~özépre"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"Mark li~n~e" = "Sor ~j~elölése"
-# navigator/widgets/editor/edit_window/edit_window.nml:395
-"Mark the cursor's line as the block" = "A kurzor sorának jelölése blokként"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"~G~o to block start" = "~A~ blokk elejére"
+"Current li~n~e" = "~A~ktuális sor"
+# navigator/widgets/editor/edit_window/edit_window.nml:396
+"Format the cursor's line alone" = "Csak a kurzor sorának formázása"
 # navigator/widgets/editor/edit_window/edit_window.nml:398
-"Take the cursor to where the block begins" = "A kurzor a blokk elejére megy"
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Go to block en~d~" = "A b~l~okk végére"
+"Justify the cursor's line to both margins" = "A kurzor sorának sorkizárása"
 # navigator/widgets/editor/edit_window/edit_window.nml:400
-"Take the cursor to where the block ends" = "A kurzor a blokk végére megy"
+"Put the cursor's line against the right margin" = "A kurzor sorának a jobb margóhoz igazítása"
 # navigator/widgets/editor/edit_window/edit_window.nml:402
-"~M~ove" = "~M~ozgatás"
+"Put the cursor's line at the left margin" = "A kurzor sorának a bal margóhoz igazítása"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"~I~ndent" = "~B~ehúzás"
-# navigator/widgets/editor/edit_window/edit_window.nml:405
-"~U~nindent" = "Behúzás ~c~sökkentése"
-# navigator/widgets/editor/edit_window/edit_window.nml:407
-"~H~ide/show block" = "Blokk elrej~t~ése/mutatása"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"Hide the marked block, or show it again" = "A jelölt blokk elrejtése vagy újbóli mutatása"
-# navigator/widgets/editor/edit_window/edit_window.nml:410
-"U~p~percase" = "~N~agybetűs"
-# navigator/widgets/editor/edit_window/edit_window.nml:411, navigator/widgets/editor/edit_window/edit_window.nml:433
-"~L~owercase" = "Kisbet~ű~s"
+"Center the cursor's line between the margins" = "A kurzor sorának középre igazítása a margók között"
+# navigator/widgets/editor/edit_window/edit_window.nml:406
+"~M~argins..." = "~M~argók..."
+# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/editor/edit_window/edit_window.nml:461 ...
+"~B~lock" = "~B~lokk"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Capi~t~alize" = "Na~g~y kezdőbetű"
+"Mar~k~ start" = "~E~leje jelölése"
+# navigator/widgets/editor/edit_window/edit_window.nml:413
+"Begin the block at the cursor" = "A blokk eleje a kurzornál"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"~S~ort" = "~R~endezés"
+"Mark ~e~nd" = "~V~ége jelölése"
 # navigator/widgets/editor/edit_window/edit_window.nml:415
-"Sort the lines by the column block" = "A sorok rendezése az oszlopblokk szerint"
+"End the block at the cursor" = "A blokk vége a kurzornál"
+# navigator/widgets/editor/edit_window/edit_window.nml:416
+"Mark ~w~ord" = "~S~zó jelölése"
 # navigator/widgets/editor/edit_window/edit_window.nml:417
-"C~a~lculate sum" = "Öss~z~eg számítása"
+"Mark the word at the cursor as the block" = "A kurzornál lévő szó jelölése blokként"
 # navigator/widgets/editor/edit_window/edit_window.nml:418
-"Add up the column block's numbers; the sum goes to the clipboard" = "Az oszlopblokk számainak összeadása; az összeg a vágólapra kerül"
+"Mark li~n~e" = "Sor ~j~elölése"
 # navigator/widgets/editor/edit_window/edit_window.nml:419
-"~M~isc" = "~E~gyéb"
+"Mark the cursor's line as the block" = "A kurzor sorának jelölése blokként"
 # navigator/widgets/editor/edit_window/edit_window.nml:421
-"Insert ~d~ate" = "~D~átum beszúrása"
+"~G~o to block start" = "~A~ blokk elejére"
 # navigator/widgets/editor/edit_window/edit_window.nml:422
-"Insert ~t~ime" = "~I~dő beszúrása"
+"Take the cursor to where the block begins" = "A kurzor a blokk elejére megy"
 # navigator/widgets/editor/edit_window/edit_window.nml:423
-"Du~p~licate line" = "Sor ~m~ásolása"
-# navigator/widgets/editor/edit_window/edit_window.nml:424, navigator/widgets/shell/main_menu/main_menu.nml:376
-"Character ta~b~le" = "~K~araktertábla"
-# navigator/widgets/editor/edit_window/edit_window.nml:425
-"Line Dra~w~ing" = "~V~onalrajzolás"
+"Go to block en~d~" = "A b~l~okk végére"
+# navigator/widgets/editor/edit_window/edit_window.nml:424
+"Take the cursor to where the block ends" = "A kurzor a blokk végére megy"
 # navigator/widgets/editor/edit_window/edit_window.nml:426
-"Draw lines with the arrow keys: off, single, double" = "Vonalak rajzolása a nyilakkal: ki, egyszeres, kettős"
+"~M~ove" = "~M~ozgatás"
 # navigator/widgets/editor/edit_window/edit_window.nml:428
-"~U~ppercase" = "~N~agybetűs"
-# navigator/widgets/editor/edit_window/edit_window.nml:430, navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:440
-"~W~ord" = "~S~zó"
-# navigator/widgets/editor/edit_window/edit_window.nml:431, navigator/widgets/editor/edit_window/edit_window.nml:436, navigator/widgets/editor/edit_window/edit_window.nml:441
-"~L~ine" = "S~o~r"
-# navigator/widgets/editor/edit_window/edit_window.nml:438, navigator/widgets/editor/file_editor/mouse.py:83
-"~C~apitalize" = "N~a~gy kezdőbetű"
+"~I~ndent" = "~B~ehúzás"
+# navigator/widgets/editor/edit_window/edit_window.nml:429
+"~U~nindent" = "Behúzás ~c~sökkentése"
+# navigator/widgets/editor/edit_window/edit_window.nml:431
+"~H~ide/show block" = "Blokk elrej~t~ése/mutatása"
+# navigator/widgets/editor/edit_window/edit_window.nml:432
+"Hide the marked block, or show it again" = "A jelölt blokk elrejtése vagy újbóli mutatása"
+# navigator/widgets/editor/edit_window/edit_window.nml:434
+"U~p~percase" = "~N~agybetűs"
+# navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:457
+"~L~owercase" = "Kisbet~ű~s"
+# navigator/widgets/editor/edit_window/edit_window.nml:436
+"Capi~t~alize" = "Na~g~y kezdőbetű"
+# navigator/widgets/editor/edit_window/edit_window.nml:438
+"~S~ort" = "~R~endezés"
+# navigator/widgets/editor/edit_window/edit_window.nml:439
+"Sort the lines by the column block" = "A sorok rendezése az oszlopblokk szerint"
+# navigator/widgets/editor/edit_window/edit_window.nml:441
+"C~a~lculate sum" = "Öss~z~eg számítása"
+# navigator/widgets/editor/edit_window/edit_window.nml:442
+"Add up the column block's numbers; the sum goes to the clipboard" = "Az oszlopblokk számainak összeadása; az összeg a vágólapra kerül"
 # navigator/widgets/editor/edit_window/edit_window.nml:443
-"Optio~n~s" = "Beáll~í~tások"
+"~M~isc" = "~E~gyéb"
 # navigator/widgets/editor/edit_window/edit_window.nml:445
-"~B~ackspace indents" = "A ~B~ackspace csökkenti a behúzást"
+"Insert ~d~ate" = "~D~átum beszúrása"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"Backspace at a line's start goes back to an indent above" = "A Backspace a sor elején egy feljebb lévő sor behúzásához lép vissza"
+"Insert ~t~ime" = "~I~dő beszúrása"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"AutoB~r~ackets" = "Automatikus ~z~árójelek"
-# navigator/widgets/editor/edit_window/edit_window.nml:448
-"Auto~i~ndent" = "~A~utomatikus behúzás"
+"Du~p~licate line" = "Sor ~m~ásolása"
+# navigator/widgets/editor/edit_window/edit_window.nml:448, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "~K~araktertábla"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"~A~uto wrap" = "Automatikus ~t~ördelés"
-# navigator/widgets/editor/edit_window/edit_window.nml:450, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "So~r~kizárás tördeléskor"
-# navigator/widgets/editor/edit_window/edit_window.nml:451
-"Widen a wrapped line to the margin" = "A tördelt sor kiszélesítése a margóig"
-# navigator/widgets/editor/edit_window/edit_window.nml:452, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "~F~üggőleges blokkok"
-# navigator/widgets/editor/edit_window/edit_window.nml:453
-"Mark column blocks instead of line ones" = "Oszlopblokkok jelölése sorblokkok helyett"
-# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "~O~ptimális kitöltés"
-# navigator/widgets/editor/edit_window/edit_window.nml:455
-"Write blanks as tabs where they reach a tab stop" = "A szóközök tabulátorként írása, ahol tabulátorpozícióig érnek"
-# navigator/widgets/editor/edit_window/edit_window.nml:457
-"~T~ab characters" = "Tab~u~látorok"
-# navigator/widgets/editor/edit_window/edit_window.nml:458
-"Tab types tab characters, not spaces" = "A Tab tabulátort ír, nem szóközt"
-# navigator/widgets/editor/edit_window/edit_window.nml:460
-"Soft ~w~rap" = "~L~ágy tördelés"
-# navigator/widgets/editor/edit_window/edit_window.nml:461
-"Show long lines wrapped at the edge, the text unchanged" = "A hosszú sorok tördelve mutatva a szélen, a szöveg változatlan"
-# navigator/widgets/editor/edit_window/edit_window.nml:463
-"Line ~n~umbers" = "~S~orszámok"
-# navigator/widgets/editor/edit_window/edit_window.nml:464
-"Number the lines in a gutter beside the text" = "A sorok számozása a szöveg melletti sávban"
-# navigator/widgets/editor/edit_window/edit_window.nml:465
-"Current ~l~ine highlight" = "Aktuál~i~s sor kiemelése"
-# navigator/widgets/editor/edit_window/edit_window.nml:466
-"Current ~c~olumn highlight" = "Aktuális oszlo~p~ kiemelése"
+"Line Dra~w~ing" = "~V~onalrajzolás"
+# navigator/widgets/editor/edit_window/edit_window.nml:450
+"Draw lines with the arrow keys: off, single, double" = "Vonalak rajzolása a nyilakkal: ki, egyszeres, kettős"
+# navigator/widgets/editor/edit_window/edit_window.nml:452
+"~U~ppercase" = "~N~agybetűs"
+# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/editor/edit_window/edit_window.nml:459, navigator/widgets/editor/edit_window/edit_window.nml:464
+"~W~ord" = "~S~zó"
+# navigator/widgets/editor/edit_window/edit_window.nml:455, navigator/widgets/editor/edit_window/edit_window.nml:460, navigator/widgets/editor/edit_window/edit_window.nml:465
+"~L~ine" = "S~o~r"
+# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/file_editor/mouse.py:83
+"~C~apitalize" = "N~a~gy kezdőbetű"
 # navigator/widgets/editor/edit_window/edit_window.nml:467
-"Syntax ~h~ighlight" = "Szi~n~taxiskiemelés"
+"Optio~n~s" = "Beáll~í~tások"
 # navigator/widgets/editor/edit_window/edit_window.nml:469
+"~B~ackspace indents" = "A ~B~ackspace csökkenti a behúzást"
+# navigator/widgets/editor/edit_window/edit_window.nml:470
+"Backspace at a line's start goes back to an indent above" = "A Backspace a sor elején egy feljebb lévő sor behúzásához lép vissza"
+# navigator/widgets/editor/edit_window/edit_window.nml:471
+"AutoB~r~ackets" = "Automatikus ~z~árójelek"
+# navigator/widgets/editor/edit_window/edit_window.nml:472
+"Auto~i~ndent" = "~A~utomatikus behúzás"
+# navigator/widgets/editor/edit_window/edit_window.nml:473
+"~A~uto wrap" = "Automatikus ~t~ördelés"
+# navigator/widgets/editor/edit_window/edit_window.nml:474, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "So~r~kizárás tördeléskor"
+# navigator/widgets/editor/edit_window/edit_window.nml:475
+"Widen a wrapped line to the margin" = "A tördelt sor kiszélesítése a margóig"
+# navigator/widgets/editor/edit_window/edit_window.nml:476, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "~F~üggőleges blokkok"
+# navigator/widgets/editor/edit_window/edit_window.nml:477
+"Mark column blocks instead of line ones" = "Oszlopblokkok jelölése sorblokkok helyett"
+# navigator/widgets/editor/edit_window/edit_window.nml:478, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "~O~ptimális kitöltés"
+# navigator/widgets/editor/edit_window/edit_window.nml:479
+"Write blanks as tabs where they reach a tab stop" = "A szóközök tabulátorként írása, ahol tabulátorpozícióig érnek"
+# navigator/widgets/editor/edit_window/edit_window.nml:481
+"~T~ab characters" = "Tab~u~látorok"
+# navigator/widgets/editor/edit_window/edit_window.nml:482
+"Tab types tab characters, not spaces" = "A Tab tabulátort ír, nem szóközt"
+# navigator/widgets/editor/edit_window/edit_window.nml:484
+"Soft ~w~rap" = "~L~ágy tördelés"
+# navigator/widgets/editor/edit_window/edit_window.nml:485
+"Show long lines wrapped at the edge, the text unchanged" = "A hosszú sorok tördelve mutatva a szélen, a szöveg változatlan"
+# navigator/widgets/editor/edit_window/edit_window.nml:487
+"Split ~p~review" = "Osztott ~e~lőnézet"
+# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/option_items.py:116
+"Show a Markdown or HTML text rendered beside itself" = "Markdown- vagy HTML-szöveg megjelenítve önmaga mellett"
+# navigator/widgets/editor/edit_window/edit_window.nml:490
+"Line ~n~umbers" = "~S~orszámok"
+# navigator/widgets/editor/edit_window/edit_window.nml:491
+"Number the lines in a gutter beside the text" = "A sorok számozása a szöveg melletti sávban"
+# navigator/widgets/editor/edit_window/edit_window.nml:492
+"Current ~l~ine highlight" = "Aktuál~i~s sor kiemelése"
+# navigator/widgets/editor/edit_window/edit_window.nml:493
+"Current ~c~olumn highlight" = "Aktuális oszlo~p~ kiemelése"
+# navigator/widgets/editor/edit_window/edit_window.nml:494
+"Syntax ~h~ighlight" = "Szi~n~taxiskiemelés"
+# navigator/widgets/editor/edit_window/edit_window.nml:496
 "Show hi~d~den characters" = "Rejtett ~k~arakterek"
-# navigator/widgets/editor/edit_window/edit_window.nml:474
+# navigator/widgets/editor/edit_window/edit_window.nml:501
 "File t~y~pe" = "Fájltí~p~us"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Csere"
@@ -835,7 +839,7 @@ flag = "HU"
 "Give this answer for every file that is already there" = "Ez a válasz minden már létező fájlra"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "~F~elülírás"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:648, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
 "A~p~pend" = "~H~ozzáfűzés"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "~Á~tnevezés"
@@ -933,7 +937,7 @@ flag = "HU"
 "Classic ~t~etris" = "Klasszikus ~t~etris"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:50
 "Penti~x~" = "Pent~i~x"
-# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:481
+# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:482
 "~O~ptions" = "~B~eállítások"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:66
 "~P~iece preview" = "~E~lem előnézete"
@@ -941,7 +945,7 @@ flag = "HU"
 "Show the next piece (it scores less)" = "A következő elem mutatása (kevesebb pontot ér)"
 # navigator/widgets/game/game_window/game_window.nml:22
 "Navigator's game" = "A Navigator játéka"
-# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:458
+# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:459
 "~N~ew" = "Ú~j~"
 # navigator/widgets/game/game_window/game_window.nml:76, navigator/widgets/game/game_window/game_window.nml:107
 "~S~etup" = "B~e~áll."
@@ -995,7 +999,7 @@ flag = "HU"
 "~L~abel" = "~C~ímke"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "Oszlopok beállítása"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:99, navigator/widgets/editor/option_items.py:135 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
 "Show" = "Mutat"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "~M~éret"
@@ -1805,13 +1809,13 @@ flag = "HU"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "Mely fájlokat mutatja az F3 megjelenítve: oldalként, képként, táblázatként, faként vagy adatbázisként"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Hogyan viselkednek és néznek ki a fájlpanelek"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:520
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
 "What the information panel (Ctrl+L) shows" = "Mit mutat az információs panel (Ctrl+L)"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:523
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
 "How a new file manager's panels start" = "Hogyan indulnak egy új fájlkezelő panelei"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Az oszlopok, amelyeket egy panel mutat a lemezen, egy Keresés: listában és egy archívumban"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:529
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
 "Which files the panels show in which colour" = "Mely fájlokat mutatják a panelek milyen színnel"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Távoli kapcsolatok: keep-alive, időkorlátok, tétlen kapcsolatok és módosított fájlok"
@@ -2045,7 +2049,7 @@ flag = "HU"
 "The word read as two's complement; unticked, unsigned" = "A szó kettes komplemensként olvasva; jelöletlenül előjel nélküli"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:385
 "Click a bit, or Space on it, to flip it" = "Kattintson egy bitre, vagy nyomja rajta a Space-t, hogy átfordítsa"
-# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:370
+# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:371
 "~C~alculator" = "~S~zámológép"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:391
 "The calculator's faces, copying its value and closing it" = "A számológép arcai, értékének másolása és bezárása"
@@ -2127,7 +2131,7 @@ flag = "HU"
 "Navigator?" = "Navigatorból?"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "Kilépés kérdés nélkül mostantól (Beállítások > Megerősítések)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
 "~O~pen" = "~M~egnyitás"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "Névjegy, a képernyővédő, a SmartPad, a kuka és a játék"
@@ -2203,7 +2207,7 @@ flag = "HU"
 "Pro~j~ects" = "~P~rojektek"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Mappa megnyitása projektként: a fája, és a fájljai lapokon"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:602
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:603
 "~L~ist..." = "Li~s~ta..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "A korábban megnyitott projektek, a legújabb elöl"
@@ -2339,281 +2343,281 @@ flag = "HU"
 "Delete single file" = "Egyetlen fájl törlése"
 # navigator/widgets/shell/main_menu/main_menu.nml:309
 "Delete the file at the cursor, not the selection" = "A kurzornál lévő fájl törlése, nem a kijelölésé"
-# navigator/widgets/shell/main_menu/main_menu.nml:311
+# navigator/widgets/shell/main_menu/main_menu.nml:312
 "Execute ~O~S command" = "~O~S-parancs futtatása"
-# navigator/widgets/shell/main_menu/main_menu.nml:313
+# navigator/widgets/shell/main_menu/main_menu.nml:314
 "Type a command in a box and run it" = "Egy parancs beírása egy mezőbe és futtatása"
-# navigator/widgets/shell/main_menu/main_menu.nml:316
+# navigator/widgets/shell/main_menu/main_menu.nml:317
 "~D~isk" = "~L~emez"
-# navigator/widgets/shell/main_menu/main_menu.nml:319
-"The directory tree, volumes and the Trash" = "A könyvtárfa, a kötetek és a kuka"
 # navigator/widgets/shell/main_menu/main_menu.nml:320
+"The directory tree, volumes and the Trash" = "A könyvtárfa, a kötetek és a kuka"
+# navigator/widgets/shell/main_menu/main_menu.nml:321
 "~D~irectory tree" = "Könyvtár~f~a"
-# navigator/widgets/shell/main_menu/main_menu.nml:322, navigator/widgets/shell/volumes_window/volumes_window.nml:201
+# navigator/widgets/shell/main_menu/main_menu.nml:323, navigator/widgets/shell/volumes_window/volumes_window.nml:201
 "~V~olumes" = "Kö~t~etek"
-# navigator/widgets/shell/main_menu/main_menu.nml:324
+# navigator/widgets/shell/main_menu/main_menu.nml:325
 "Disks and partitions: mount, unmount and eject them" = "Lemezek és partíciók: csatolás, leválasztás és kiadás"
-# navigator/widgets/shell/main_menu/main_menu.nml:328
+# navigator/widgets/shell/main_menu/main_menu.nml:329
 "~M~ount image" = "Lemezkép ~c~satolása"
-# navigator/widgets/shell/main_menu/main_menu.nml:330
-"The .iso or .img at the cursor: attached read-only, mounted and opened" = "A kurzornál lévő .iso vagy .img: írásvédetten csatolva, felcsatolva és megnyitva"
 # navigator/widgets/shell/main_menu/main_menu.nml:331
+"The .iso or .img at the cursor: attached read-only, mounted and opened" = "A kurzornál lévő .iso vagy .img: írásvédetten csatolva, felcsatolva és megnyitva"
+# navigator/widgets/shell/main_menu/main_menu.nml:332
 "~U~nmount image" = "Lemezkép ~l~eválasztása"
-# navigator/widgets/shell/main_menu/main_menu.nml:333
+# navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "A lemezkép, amelyen a panel van, vagy a kurzora alatt: leválasztva és lekapcsolva"
-# navigator/widgets/shell/main_menu/main_menu.nml:335
+# navigator/widgets/shell/main_menu/main_menu.nml:336
 "Directory ~s~izes" = "Könyvtár~m~éretek"
-# navigator/widgets/shell/main_menu/main_menu.nml:337
+# navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "Mi foglalja a helyet a panel könyvtára alatt, a legnagyobb elöl"
-# navigator/widgets/shell/main_menu/main_menu.nml:341, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
 "~T~rash" = "K~u~ka"
-# navigator/widgets/shell/main_menu/main_menu.nml:343
+# navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "Kuka ~ü~rítése"
-# navigator/widgets/shell/main_menu/main_menu.nml:345, navigator/widgets/shell/root_mark.py:59
+# navigator/widgets/shell/main_menu/main_menu.nml:346, navigator/widgets/shell/root_mark.py:59
 "~U~tilities" = "~E~szközök"
-# navigator/widgets/shell/main_menu/main_menu.nml:348
-"Calculator, calendar, remote links, the user menu and histories" = "Számológép, naptár, távoli kapcsolatok, a felhasználói menü és az előzmények"
 # navigator/widgets/shell/main_menu/main_menu.nml:349
+"Calculator, calendar, remote links, the user menu and histories" = "Számológép, naptár, távoli kapcsolatok, a felhasználói menü és az előzmények"
+# navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "~R~endszerinformáció"
-# navigator/widgets/shell/main_menu/main_menu.nml:354
+# navigator/widgets/shell/main_menu/main_menu.nml:355
 "~P~rocess list" = "~F~olyamatlista"
-# navigator/widgets/shell/main_menu/main_menu.nml:356
+# navigator/widgets/shell/main_menu/main_menu.nml:357
 "The running processes: sort them, see one, send it a signal" = "A futó folyamatok: rendezés, egy megtekintése, jelzés küldése"
-# navigator/widgets/shell/main_menu/main_menu.nml:360, navigator/widgets/shell/service_window/service_window.nml:214
+# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
 "~S~ervices" = "S~z~olgáltatások"
-# navigator/widgets/shell/main_menu/main_menu.nml:362
+# navigator/widgets/shell/main_menu/main_menu.nml:363
 "The system's services: start, stop, enable them, follow their log" = "A rendszer szolgáltatásai: indítás, leállítás, engedélyezés, naplójuk követése"
-# navigator/widgets/shell/main_menu/main_menu.nml:366
+# navigator/widgets/shell/main_menu/main_menu.nml:367
 "System mo~n~itor" = "Re~n~dszerfigyelő"
-# navigator/widgets/shell/main_menu/main_menu.nml:368
+# navigator/widgets/shell/main_menu/main_menu.nml:369
 "Each processor's load, the memory and the temperature sensors, read live" = "Minden processzor terhelése, a memória és a hőmérséklet-érzékelők, élőben"
-# navigator/widgets/shell/main_menu/main_menu.nml:374
+# navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "Na~p~tár"
-# navigator/widgets/shell/main_menu/main_menu.nml:378
+# navigator/widgets/shell/main_menu/main_menu.nml:379
 "Pick a character to type where the cursor is" = "Egy karakter választása a kurzorhoz gépeléshez"
-# navigator/widgets/shell/main_menu/main_menu.nml:390
+# navigator/widgets/shell/main_menu/main_menu.nml:391
 "Lin~k~" = "K~a~pcsolat"
-# navigator/widgets/shell/main_menu/main_menu.nml:393
-"A server, a share, a container or a phone: its files in the active panel" = "Egy kiszolgáló, megosztás, konténer vagy telefon: fájljai az aktív panelen"
 # navigator/widgets/shell/main_menu/main_menu.nml:394
-"~S~SH (SFTP)..." = "~S~SH (SFTP)..."
+"A server, a share, a container or a phone: its files in the active panel" = "Egy kiszolgáló, megosztás, konténer vagy telefon: fájljai az aktív panelen"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
-"~F~TP..." = "~F~TP..."
+"~S~SH (SFTP)..." = "~S~SH (SFTP)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:396
-"S~M~B (Windows share)..." = "S~M~B (Windows-megosztás)..."
+"~F~TP..." = "~F~TP..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
+"S~M~B (Windows share)..." = "S~M~B (Windows-megosztás)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:398
 "S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:399
-"~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
+"~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Egy telefon, egy WebDAV-megosztás, a Google Drive: bármi, amit az asztal csatolni tud"
-# navigator/widgets/shell/main_menu/main_menu.nml:403, navigator/widgets/shell/main_menu/main_menu.nml:420
+# navigator/widgets/shell/main_menu/main_menu.nml:404, navigator/widgets/shell/main_menu/main_menu.nml:421
 "~D~ocker container..." = "~D~ocker-konténer..."
-# navigator/widgets/shell/main_menu/main_menu.nml:404
+# navigator/widgets/shell/main_menu/main_menu.nml:405
 "A running container's files, through docker exec" = "Egy futó konténer fájljai, docker exec-en át"
-# navigator/widgets/shell/main_menu/main_menu.nml:405, navigator/widgets/shell/main_menu/main_menu.nml:422
+# navigator/widgets/shell/main_menu/main_menu.nml:406, navigator/widgets/shell/main_menu/main_menu.nml:423
 "~P~odman container..." = "~P~odman-konténer..."
-# navigator/widgets/shell/main_menu/main_menu.nml:406
+# navigator/widgets/shell/main_menu/main_menu.nml:407
 "A running container's files, through podman exec" = "Egy futó konténer fájljai, podman exec-en át"
-# navigator/widgets/shell/main_menu/main_menu.nml:407, navigator/widgets/shell/main_menu/main_menu.nml:424
+# navigator/widgets/shell/main_menu/main_menu.nml:408, navigator/widgets/shell/main_menu/main_menu.nml:425
 "~A~ndroid device (adb)..." = "~A~ndroid-eszköz (adb)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:408
+# navigator/widgets/shell/main_menu/main_menu.nml:409
 "A phone's or a tablet's files, over USB debugging" = "Egy telefon vagy táblagép fájljai, USB-hibakeresésen át"
-# navigator/widgets/shell/main_menu/main_menu.nml:411
-"~r~clone remote..." = "~r~clone távoli..."
 # navigator/widgets/shell/main_menu/main_menu.nml:412
+"~r~clone remote..." = "~r~clone távoli..."
+# navigator/widgets/shell/main_menu/main_menu.nml:413
 "Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox és még vagy hetven, rclone confignal beállítva"
-# navigator/widgets/shell/main_menu/main_menu.nml:414
+# navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "~T~ávoli héj"
-# navigator/widgets/shell/main_menu/main_menu.nml:417
-"A shell on a server, in a container or on a phone, in a window" = "Egy héj egy kiszolgálón, konténerben vagy telefonon, ablakban"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
-"~S~SH..." = "~S~SH..."
+"A shell on a server, in a container or on a phone, in a window" = "Egy héj egy kiszolgálón, konténerben vagy telefonon, ablakban"
 # navigator/widgets/shell/main_menu/main_menu.nml:419
+"~S~SH..." = "~S~SH..."
+# navigator/widgets/shell/main_menu/main_menu.nml:420
 "A login shell on a server, ssh -t" = "Bejelentkezési héj egy kiszolgálón, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:421
+# navigator/widgets/shell/main_menu/main_menu.nml:422
 "A shell in a running container, docker exec -it" = "Egy héj egy futó konténerben, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:423
+# navigator/widgets/shell/main_menu/main_menu.nml:424
 "A shell in a running container, podman exec -it" = "Egy héj egy futó konténerben, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:425
-"A shell on a phone or a tablet, adb shell" = "Egy héj telefonon vagy táblagépen, adb shell"
 # navigator/widgets/shell/main_menu/main_menu.nml:426
+"A shell on a phone or a tablet, adb shell" = "Egy héj telefonon vagy táblagépen, adb shell"
+# navigator/widgets/shell/main_menu/main_menu.nml:427
 "~D~isconnect" = "~B~ontás"
-# navigator/widgets/shell/main_menu/main_menu.nml:428
+# navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "Egy kapcsolat bezárása; a panelei visszatérnek a lemezre"
-# navigator/widgets/shell/main_menu/main_menu.nml:431, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
 "Elevate ~r~oot access" = "Root-~h~ozzáférés nyitása"
-# navigator/widgets/shell/main_menu/main_menu.nml:434, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
 "Open root access now: the console's shell and a step refused permission run as root" = "Root-hozzáférés nyitása most: a konzol héja és egy elutasított lépés rootként fut"
-# navigator/widgets/shell/main_menu/main_menu.nml:435
+# navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "~M~entett kapcsolatok..."
-# navigator/widgets/shell/main_menu/main_menu.nml:437
+# navigator/widgets/shell/main_menu/main_menu.nml:438
 "The saved connections: edit them, or connect to one" = "A mentett kapcsolatok: szerkesztésük, vagy csatlakozás egyhez"
-# navigator/widgets/shell/main_menu/main_menu.nml:439
+# navigator/widgets/shell/main_menu/main_menu.nml:440
 "Edi~t~ environment" = "Körn~y~ezet szerkesztése"
-# navigator/widgets/shell/main_menu/main_menu.nml:441
-"Edit the environment variables commands run with" = "A környezeti változók szerkesztése, amelyekkel a parancsok futnak"
 # navigator/widgets/shell/main_menu/main_menu.nml:442
+"Edit the environment variables commands run with" = "A környezeti változók szerkesztése, amelyekkel a parancsok futnak"
+# navigator/widgets/shell/main_menu/main_menu.nml:443
 "~U~ser menu" = "Fe~l~használói menü"
-# navigator/widgets/shell/main_menu/main_menu.nml:444
+# navigator/widgets/shell/main_menu/main_menu.nml:445
 "Commands ~H~istory" = "Parancs~e~lőzmények"
-# navigator/widgets/shell/main_menu/main_menu.nml:447
+# navigator/widgets/shell/main_menu/main_menu.nml:448
 "Fu~z~zy history search..." = "Elm~o~sódó keresés az előzményekben..."
-# navigator/widgets/shell/main_menu/main_menu.nml:449
-"The commands typed, here and in the shell, searched by fzf" = "A beírt parancsok, itt és a héjban, fzf-fel keresve"
 # navigator/widgets/shell/main_menu/main_menu.nml:450
+"The commands typed, here and in the shell, searched by fzf" = "A beírt parancsok, itt és a héjban, fzf-fel keresve"
+# navigator/widgets/shell/main_menu/main_menu.nml:451
 "File ~E~dit History" = "Fá~j~lszerkesztési előzmények"
-# navigator/widgets/shell/main_menu/main_menu.nml:452
+# navigator/widgets/shell/main_menu/main_menu.nml:453
 "File ~V~iew History" = "Fájlme~g~tekintési előzmények"
-# navigator/widgets/shell/main_menu/main_menu.nml:454
+# navigator/widgets/shell/main_menu/main_menu.nml:455
 "~M~anager" = "~K~ezelő"
-# navigator/widgets/shell/main_menu/main_menu.nml:457
+# navigator/widgets/shell/main_menu/main_menu.nml:458
 "New file managers, swapping and hiding panels, bookmarks" = "Új fájlkezelők, panelek cseréje és elrejtése, könyvjelzők"
-# navigator/widgets/shell/main_menu/main_menu.nml:460
+# navigator/widgets/shell/main_menu/main_menu.nml:461
 "~S~wap panels" = "Panelek ~c~seréje"
-# navigator/widgets/shell/main_menu/main_menu.nml:462
+# navigator/widgets/shell/main_menu/main_menu.nml:463
 "Show/hide ~l~eft panel" = "~B~al panel mutatása/elrejtése"
-# navigator/widgets/shell/main_menu/main_menu.nml:464
+# navigator/widgets/shell/main_menu/main_menu.nml:465
 "Show/hide ~r~ight panel" = "Jobb ~p~anel mutatása/elrejtése"
-# navigator/widgets/shell/main_menu/main_menu.nml:466
+# navigator/widgets/shell/main_menu/main_menu.nml:467
 "Show/hide inactive ~p~anel" = "~I~naktív panel mutatása/elrejtése"
-# navigator/widgets/shell/main_menu/main_menu.nml:468
+# navigator/widgets/shell/main_menu/main_menu.nml:469
 "Hide the panel without the keyboard, or show it again" = "A panel elrejtése billentyűzet nélkül, vagy újbóli mutatása"
-# navigator/widgets/shell/main_menu/main_menu.nml:471
+# navigator/widgets/shell/main_menu/main_menu.nml:472
 "~M~iller columns" = "~M~iller-oszlopok"
-# navigator/widgets/shell/main_menu/main_menu.nml:473
+# navigator/widgets/shell/main_menu/main_menu.nml:474
 "Browse in columns, each directory beside its parent" = "Böngészés oszlopokban, minden könyvtár a szülője mellett"
-# navigator/widgets/shell/main_menu/main_menu.nml:475
+# navigator/widgets/shell/main_menu/main_menu.nml:476
 "Bookmarks le~f~t" = "~K~önyvjelzők bal"
-# navigator/widgets/shell/main_menu/main_menu.nml:477
-"Send the left panel to a bookmarked directory" = "A bal panel küldése egy könyvjelzős könyvtárba"
 # navigator/widgets/shell/main_menu/main_menu.nml:478
+"Send the left panel to a bookmarked directory" = "A bal panel küldése egy könyvjelzős könyvtárba"
+# navigator/widgets/shell/main_menu/main_menu.nml:479
 "Bookmarks rig~h~t" = "Kö~n~yvjelzők jobb"
-# navigator/widgets/shell/main_menu/main_menu.nml:480
+# navigator/widgets/shell/main_menu/main_menu.nml:481
 "Send the right panel to a bookmarked directory" = "A jobb panel küldése egy könyvjelzős könyvtárba"
-# navigator/widgets/shell/main_menu/main_menu.nml:484
+# navigator/widgets/shell/main_menu/main_menu.nml:485
 "Settings, configuration files, the desktop and colours" = "Beállítások, konfigurációs fájlok, az asztal és a színek"
-# navigator/widgets/shell/main_menu/main_menu.nml:487
-"Sett~i~ngs..." = "~B~eállítások..."
 # navigator/widgets/shell/main_menu/main_menu.nml:488
+"Sett~i~ngs..." = "~B~eállítások..."
+# navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "Minden beállítási oldal egy mezőben, lapokon"
-# navigator/widgets/shell/main_menu/main_menu.nml:490
+# navigator/widgets/shell/main_menu/main_menu.nml:491
 "~C~onfiguration" = "~K~onfiguráció"
-# navigator/widgets/shell/main_menu/main_menu.nml:492
+# navigator/widgets/shell/main_menu/main_menu.nml:493
 "S~y~stem Setup..." = "~R~endszerbeállítás..."
-# navigator/widgets/shell/main_menu/main_menu.nml:494
+# navigator/widgets/shell/main_menu/main_menu.nml:495
 "~S~tartup..." = "~I~ndulás..."
-# navigator/widgets/shell/main_menu/main_menu.nml:496
+# navigator/widgets/shell/main_menu/main_menu.nml:497
 "~I~nterface..." = "~F~elület..."
-# navigator/widgets/shell/main_menu/main_menu.nml:498
+# navigator/widgets/shell/main_menu/main_menu.nml:499
 "~C~onfirmations..." = "~M~egerősítések..."
-# navigator/widgets/shell/main_menu/main_menu.nml:501
+# navigator/widgets/shell/main_menu/main_menu.nml:502
 "Screen sa~v~ers..." = "Képernyő~v~édők..."
-# navigator/widgets/shell/main_menu/main_menu.nml:503
+# navigator/widgets/shell/main_menu/main_menu.nml:504
 "C~o~untry support..." = "~O~rszági beállítások..."
-# navigator/widgets/shell/main_menu/main_menu.nml:505
+# navigator/widgets/shell/main_menu/main_menu.nml:506
 "Comm~u~nications..." = "~K~ommunikáció..."
-# navigator/widgets/shell/main_menu/main_menu.nml:507
+# navigator/widgets/shell/main_menu/main_menu.nml:508
 "Settings for remote connections" = "A távoli kapcsolatok beállításai"
-# navigator/widgets/shell/main_menu/main_menu.nml:509
+# navigator/widgets/shell/main_menu/main_menu.nml:510
 "~E~ditor/Viewer..." = "~S~zerkesztő/megjelenítő..."
-# navigator/widgets/shell/main_menu/main_menu.nml:512
+# navigator/widgets/shell/main_menu/main_menu.nml:513
 "~K~ey bindings..." = "~B~illentyűkiosztás..."
-# navigator/widgets/shell/main_menu/main_menu.nml:514
+# navigator/widgets/shell/main_menu/main_menu.nml:515
 "~F~ile Manager" = "~F~ájlkezelő"
-# navigator/widgets/shell/main_menu/main_menu.nml:516
+# navigator/widgets/shell/main_menu/main_menu.nml:517
 "~S~etup..." = "~B~eállítás..."
-# navigator/widgets/shell/main_menu/main_menu.nml:518
+# navigator/widgets/shell/main_menu/main_menu.nml:519
 "~I~nformation panel..." = "~I~nformációs panel..."
-# navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/shell/main_menu/main_menu.nml:522
 "New Manager ~d~efaults..." = "Új kezelő ~a~lapértékei..."
-# navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/shell/main_menu/main_menu.nml:525
 "~C~olumn defaults..." = "~O~szlopok alapértékei..."
-# navigator/widgets/shell/main_menu/main_menu.nml:526
-"The columns a new panel shows" = "Az oszlopok, amelyeket egy új panel mutat"
 # navigator/widgets/shell/main_menu/main_menu.nml:527
+"The columns a new panel shows" = "Az oszlopok, amelyeket egy új panel mutat"
+# navigator/widgets/shell/main_menu/main_menu.nml:528
 "~H~ighlight groups..." = "~K~iemelési csoportok..."
-# navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/shell/main_menu/main_menu.nml:531
 "A~r~chives" = "A~r~chívumok"
-# navigator/widgets/shell/main_menu/main_menu.nml:532
+# navigator/widgets/shell/main_menu/main_menu.nml:533
 "Current archiver..." = "Aktuális archiváló..."
-# navigator/widgets/shell/main_menu/main_menu.nml:534
+# navigator/widgets/shell/main_menu/main_menu.nml:535
 "~Q~uick run file edit..." = "~Q~uick run fájl szerkesztése..."
-# navigator/widgets/shell/main_menu/main_menu.nml:536
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "A quickrun.ini szerkesztése: a parancsok, amelyeket a Ctrl+Shift+F1–F10 futtat"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "A quickrun.ini szerkesztése: a parancsok, amelyeket a Ctrl+Shift+F1–F10 futtat"
+# navigator/widgets/shell/main_menu/main_menu.nml:538
 "E~x~tension file edit..." = "K~i~terjesztésfájl szerkesztése..."
-# navigator/widgets/shell/main_menu/main_menu.nml:539
-"Edit extensions.ini: what Enter runs for each kind of file" = "Az extensions.ini szerkesztése: mit futtat az Enter az egyes fájlfajtákhoz"
 # navigator/widgets/shell/main_menu/main_menu.nml:540
+"Edit extensions.ini: what Enter runs for each kind of file" = "Az extensions.ini szerkesztése: mit futtat az Enter az egyes fájlfajtákhoz"
+# navigator/widgets/shell/main_menu/main_menu.nml:541
 "~H~ighlight file edit..." = "Kieme~l~ésfájl szerkesztése..."
-# navigator/widgets/shell/main_menu/main_menu.nml:542
-"Edit highlight.ini: which syntax colours which file" = "A highlight.ini szerkesztése: melyik szintaxis melyik fájlt színezi"
 # navigator/widgets/shell/main_menu/main_menu.nml:543
+"Edit highlight.ini: which syntax colours which file" = "A highlight.ini szerkesztése: melyik szintaxis melyik fájlt színezi"
+# navigator/widgets/shell/main_menu/main_menu.nml:544
 "Macro file e~d~it..." = "~M~akrófájl szerkesztése..."
-# navigator/widgets/shell/main_menu/main_menu.nml:545
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "A macros.ini szerkesztése: a szerkesztő makrói, amelyeket a Ctrl+J 0 kínál"
 # navigator/widgets/shell/main_menu/main_menu.nml:546
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "A macros.ini szerkesztése: a szerkesztő makrói, amelyeket a Ctrl+J 0 kínál"
+# navigator/widgets/shell/main_menu/main_menu.nml:547
 "~G~lobal menu definition..." = "~G~lobális menü megadása..."
-# navigator/widgets/shell/main_menu/main_menu.nml:548
-"Edit the F2 user menu used everywhere" = "A mindenhol használt F2 felhasználói menü szerkesztése"
 # navigator/widgets/shell/main_menu/main_menu.nml:549
+"Edit the F2 user menu used everywhere" = "A mindenhol használt F2 felhasználói menü szerkesztése"
+# navigator/widgets/shell/main_menu/main_menu.nml:550
 "Local ~m~enu definition..." = "~H~elyi menü megadása..."
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"Edit this directory's own F2 user menu" = "Ennek a könyvtárnak a saját F2 felhasználói menüjének szerkesztése"
 # navigator/widgets/shell/main_menu/main_menu.nml:552
+"Edit this directory's own F2 user menu" = "Ennek a könyvtárnak a saját F2 felhasználói menüjének szerkesztése"
+# navigator/widgets/shell/main_menu/main_menu.nml:553
 "~V~iewers..." = "Meg~j~elenítők..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit viewers.ini: the external viewer for each kind of file" = "A viewers.ini szerkesztése: a külső megjelenítő az egyes fájlfajtákhoz"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
+"Edit viewers.ini: the external viewer for each kind of file" = "A viewers.ini szerkesztése: a külső megjelenítő az egyes fájlfajtákhoz"
+# navigator/widgets/shell/main_menu/main_menu.nml:556
 "~E~ditors..." = "S~z~erkesztők..."
-# navigator/widgets/shell/main_menu/main_menu.nml:557
+# navigator/widgets/shell/main_menu/main_menu.nml:558
 "Edit editors.ini: the external editor for each kind of file" = "Az editors.ini szerkesztése: a külső szerkesztő az egyes fájlfajtákhoz"
-# navigator/widgets/shell/main_menu/main_menu.nml:559
+# navigator/widgets/shell/main_menu/main_menu.nml:560
 "~S~ave desktop" = "~A~sztal mentése"
-# navigator/widgets/shell/main_menu/main_menu.nml:561
-"Keep the open windows, to have them back later" = "A nyitott ablakok megőrzése, hogy később visszakaphatók legyenek"
 # navigator/widgets/shell/main_menu/main_menu.nml:562
+"Keep the open windows, to have them back later" = "A nyitott ablakok megőrzése, hogy később visszakaphatók legyenek"
+# navigator/widgets/shell/main_menu/main_menu.nml:563
 "~L~oad desktop" = "Asztal bet~ö~ltése"
-# navigator/widgets/shell/main_menu/main_menu.nml:564
+# navigator/widgets/shell/main_menu/main_menu.nml:565
 "Replace these windows with the ones last saved" = "Ezen ablakok cseréje a legutóbb mentettekre"
-# navigator/widgets/shell/main_menu/main_menu.nml:566
+# navigator/widgets/shell/main_menu/main_menu.nml:567
 "C~o~lors..." = "~S~zínek..."
-# navigator/widgets/shell/main_menu/main_menu.nml:568
+# navigator/widgets/shell/main_menu/main_menu.nml:569
 "S~t~ore palette" = "Paletta ~t~árolása"
-# navigator/widgets/shell/main_menu/main_menu.nml:570
-"Save the colours as a theme of your own" = "A színek mentése saját témaként"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
+"Save the colours as a theme of your own" = "A színek mentése saját témaként"
+# navigator/widgets/shell/main_menu/main_menu.nml:572
 "Lo~a~d palette" = "Paletta b~e~töltése"
-# navigator/widgets/shell/main_menu/main_menu.nml:573
-"Use colours saved in a file" = "Egy fájlba mentett színek használata"
 # navigator/widgets/shell/main_menu/main_menu.nml:574
+"Use colours saved in a file" = "Egy fájlba mentett színek használata"
+# navigator/widgets/shell/main_menu/main_menu.nml:575
 "~W~indow" = "~A~blak"
-# navigator/widgets/shell/main_menu/main_menu.nml:577
-"Arrange, switch between and close windows" = "Ablakok elrendezése, váltása és bezárása"
 # navigator/widgets/shell/main_menu/main_menu.nml:578
+"Arrange, switch between and close windows" = "Ablakok elrendezése, váltása és bezárása"
+# navigator/widgets/shell/main_menu/main_menu.nml:579
 "~T~ile" = "~M~ozaik"
-# navigator/widgets/shell/main_menu/main_menu.nml:580
+# navigator/widgets/shell/main_menu/main_menu.nml:581
 "C~a~scade" = "~L~épcsőzetes"
-# navigator/widgets/shell/main_menu/main_menu.nml:586
-"Open another window on this editor's text" = "Még egy ablak megnyitása ennek a szerkesztőnek a szövegéhez"
 # navigator/widgets/shell/main_menu/main_menu.nml:587
+"Open another window on this editor's text" = "Még egy ablak megnyitása ennek a szerkesztőnek a szövegéhez"
+# navigator/widgets/shell/main_menu/main_menu.nml:588
 "Cl~o~se all" = "M~i~ndet bezár"
-# navigator/widgets/shell/main_menu/main_menu.nml:590
+# navigator/widgets/shell/main_menu/main_menu.nml:591
 "~S~ize/Move" = "Mé~r~et/mozgatás"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Move and size the window with the keyboard" = "Az ablak mozgatása és méretezése a billentyűzettel"
 # navigator/widgets/shell/main_menu/main_menu.nml:593
+"Move and size the window with the keyboard" = "Az ablak mozgatása és méretezése a billentyűzettel"
+# navigator/widgets/shell/main_menu/main_menu.nml:594
 "~Z~oom" = "Na~g~yítás"
-# navigator/widgets/shell/main_menu/main_menu.nml:595
+# navigator/widgets/shell/main_menu/main_menu.nml:596
 "~N~ext" = "~K~övetkező"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:598
 "~P~revious" = "~E~lőző"
-# navigator/widgets/shell/main_menu/main_menu.nml:604
+# navigator/widgets/shell/main_menu/main_menu.nml:605
 "All the windows, to switch to one or close it" = "Az összes ablak, hogy egyikre váltson vagy bezárja"
-# navigator/widgets/shell/main_menu/main_menu.nml:606
+# navigator/widgets/shell/main_menu/main_menu.nml:607
 "~B~ackground operation..." = "~H~áttérművelet..."
-# navigator/widgets/shell/main_menu/main_menu.nml:608
+# navigator/widgets/shell/main_menu/main_menu.nml:609
 "Bring back the progress box of a copy or an erase running in the background" = "A háttérben futó másolás vagy törlés folyamatmezőjének visszahozása"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Menüparaméterek"
@@ -3885,7 +3889,7 @@ flag = "HU"
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "Például mtp://Phone/, dav://host/dir vagy google-drive://you@gmail.com/"
 # navigator/widgets/drives/link_manager/link_manager.py:299
 "New" = "Új"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:755
+# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
 "Save" = "Mentés"
 # navigator/widgets/drives/link_manager/link_manager.py:360
 "Running" = "Futnak"
@@ -3967,17 +3971,17 @@ flag = "HU"
 "{names} changed there since it was fetched. Overwrite it?" = "A(z) {names} ott megváltozott a letöltés óta. Felülírja?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "A(z) {name} módosult. Visszatölti ide: {place}?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:643, navigator/widgets/editor/edit_window/edit_window.py:1187 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1309 ...
 "Warning" = "Figyelmeztetés"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:400 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
 "Cannot write {path}: {error}" = "A(z) {path} nem írható: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "Feltöltés"
 # navigator/widgets/editor/commands.py:139
 "Dupe" = "Dupla"
-# navigator/widgets/editor/commands.py:190, navigator/widgets/editor/commands.py:653
+# navigator/widgets/editor/commands.py:190, navigator/widgets/editor/commands.py:660
 "Block start" = "Blokk el."
-# navigator/widgets/editor/commands.py:196, navigator/widgets/editor/commands.py:659
+# navigator/widgets/editor/commands.py:196, navigator/widgets/editor/commands.py:666
 "Block end" = "Blokk v."
 # navigator/widgets/editor/commands.py:202
 "Hide block" = "Rejt.blk"
@@ -3985,7 +3989,7 @@ flag = "HU"
 "Copy block" = "Más.blk"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "Mozg.blk"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:91
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
 "Indent" = "Behúz"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "Kihúz"
@@ -4056,122 +4060,130 @@ flag = "HU"
 # navigator/widgets/editor/commands.py:472
 "Soft wrap" = "Lágy tördelés"
 # navigator/widgets/editor/commands.py:479
+"Split preview" = "Osztott előnézet"
+# navigator/widgets/editor/commands.py:486
 "Optimal fill" = "Optimális kitöltés"
-# navigator/widgets/editor/commands.py:485
+# navigator/widgets/editor/commands.py:492
 "Current line highlight" = "Aktuális sor kiemelése"
-# navigator/widgets/editor/commands.py:491
+# navigator/widgets/editor/commands.py:498
 "Current column highlight" = "Aktuális oszlop kiemelése"
-# navigator/widgets/editor/commands.py:497
+# navigator/widgets/editor/commands.py:504
 "Syntax highlight" = "Szintaxiskiemelés"
-# navigator/widgets/editor/commands.py:505
+# navigator/widgets/editor/commands.py:512
 "Hidden characters" = "Rejtett karakterek"
-# navigator/widgets/editor/commands.py:512, navigator/widgets/editor/file_type_menu.py:86
+# navigator/widgets/editor/commands.py:519, navigator/widgets/editor/file_type_menu.py:86
 "File type" = "Fájltípus"
-# navigator/widgets/editor/commands.py:520, navigator/widgets/editor/format_menu.py:88
+# navigator/widgets/editor/commands.py:527, navigator/widgets/editor/format_menu.py:88
 "Line endings" = "Sorvégek"
-# navigator/widgets/editor/commands.py:528, navigator/widgets/editor/file_editor/line_format.py:113, navigator/widgets/editor/format_menu.py:95 ...
+# navigator/widgets/editor/commands.py:535, navigator/widgets/editor/file_editor/line_format.py:113, navigator/widgets/editor/format_menu.py:95 ...
 "Encoding" = "Kódolás"
-# navigator/widgets/editor/commands.py:572
-"AutoBrackets" = "Automatikus zárójelek"
 # navigator/widgets/editor/commands.py:579
-"Auto wrap" = "Automatikus tördelés"
+"AutoBrackets" = "Automatikus zárójelek"
 # navigator/widgets/editor/commands.py:586
+"Auto wrap" = "Automatikus tördelés"
+# navigator/widgets/editor/commands.py:593
 "Justify on wrap" = "Sorkizárás tördeléskor"
-# navigator/widgets/editor/commands.py:592
-"Margins" = "Margók"
 # navigator/widgets/editor/commands.py:599
+"Margins" = "Margók"
+# navigator/widgets/editor/commands.py:606
 "Go to line" = "Ugrás sorra"
-# navigator/widgets/editor/commands.py:605
+# navigator/widgets/editor/commands.py:612
 "Uppercase word" = "Szó nagybetűsre"
-# navigator/widgets/editor/commands.py:611
+# navigator/widgets/editor/commands.py:618
 "Lowercase word" = "Szó kisbetűsre"
-# navigator/widgets/editor/commands.py:617
+# navigator/widgets/editor/commands.py:624
 "Capitalize word" = "Szó nagy kezdőbetűvel"
-# navigator/widgets/editor/commands.py:623
+# navigator/widgets/editor/commands.py:630
 "Uppercase line" = "Sor nagybetűsre"
-# navigator/widgets/editor/commands.py:629
+# navigator/widgets/editor/commands.py:636
 "Lowercase line" = "Sor kisbetűsre"
-# navigator/widgets/editor/commands.py:635
+# navigator/widgets/editor/commands.py:642
 "Capitalize line" = "Sor nagy kezdőbetűkkel"
-# navigator/widgets/editor/commands.py:641
+# navigator/widgets/editor/commands.py:648
 "Mark word" = "Szó jelölése"
-# navigator/widgets/editor/commands.py:647
+# navigator/widgets/editor/commands.py:654
 "Mark line" = "Sor jelölése"
-# navigator/widgets/editor/commands.py:666
+# navigator/widgets/editor/commands.py:673
 "Place marker" = "Jelző elhelyezése"
-# navigator/widgets/editor/commands.py:675
+# navigator/widgets/editor/commands.py:682
 "Go to marker" = "Ugrás jelzőre"
-# navigator/widgets/editor/commands.py:685
+# navigator/widgets/editor/commands.py:692
 "Macro" = "Macro"
-# navigator/widgets/editor/commands.py:691
+# navigator/widgets/editor/commands.py:698
 "Read block" = "Blokk olvasása"
-# navigator/widgets/editor/commands.py:697
+# navigator/widgets/editor/commands.py:704
 "Write block" = "Blokk írása"
-# navigator/widgets/editor/commands.py:703
+# navigator/widgets/editor/commands.py:710
 "Insert date" = "Dátum beszúrása"
-# navigator/widgets/editor/commands.py:709
-"Insert time" = "Idő beszúrása"
 # navigator/widgets/editor/commands.py:716
+"Insert time" = "Idő beszúrása"
+# navigator/widgets/editor/commands.py:723
 "Vertical blocks" = "Függőleges blokkok"
-# navigator/widgets/editor/commands.py:718
+# navigator/widgets/editor/commands.py:725
 "Block" = "Blokk"
-# navigator/widgets/editor/commands.py:731
+# navigator/widgets/editor/commands.py:738
 "Redo" = "Ismétlés"
-# navigator/widgets/editor/commands.py:737
+# navigator/widgets/editor/commands.py:744
 "Open" = "Nyit"
-# navigator/widgets/editor/commands.py:743, navigator/widgets/viewer/commands.py:115
+# navigator/widgets/editor/commands.py:750, navigator/widgets/viewer/commands.py:115
 "Save as" = "Ment.m"
-# navigator/widgets/editor/commands.py:749
+# navigator/widgets/editor/commands.py:756
 "Save all" = "Ment.mind"
-# navigator/widgets/editor/commands.py:764, navigator/lib/config/keybindings.py
+# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Projektfa"
-# navigator/widgets/editor/edit_window/edit_window.py:67, navigator/widgets/editor/file_editor/line_format.py:99
+# navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "A(z) {char} (U+{code:04X}) a(z) {line}. sorban nem írható {encoding} kódolással"
-# navigator/widgets/editor/edit_window/edit_window.py:558
+# navigator/widgets/editor/edit_window/edit_window.py:571
 "Not for SmartPad" = "Nem a SmartPadhez"
-# navigator/widgets/editor/edit_window/edit_window.py:1185
+# navigator/widgets/editor/edit_window/edit_window.py:573
+"Only for Markdown and HTML files" = "Csak Markdown- és HTML-fájlokhoz"
+# navigator/widgets/editor/edit_window/edit_window.py:1307
 "Untitled" = "Névtelen"
-# navigator/widgets/editor/edit_window/edit_window.py:556, navigator/widgets/editor/file_editor/file_editor.py:810
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:810
 "No block is marked" = "Nincs jelölt blokk"
-# navigator/widgets/editor/edit_window/edit_window.py:703
+# navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "Blokk másolása ide"
-# navigator/widgets/editor/edit_window/edit_window.py:703
+# navigator/widgets/editor/edit_window/edit_window.py:825
 "File ~N~ame" = "Fájl~n~év"
-# navigator/widgets/editor/edit_window/edit_window.py:778
+# navigator/widgets/editor/edit_window/edit_window.py:900
 "Paste from File" = "Beillesztés fájlból"
-# navigator/widgets/editor/edit_window/edit_window.py:778
+# navigator/widgets/editor/edit_window/edit_window.py:900
 "~P~aste from" = "~B~eillesztés innen"
-# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
 "Open a File" = "Fájl megnyitása"
-# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "Fájl mentése másként"
-# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "Fájl ~m~entése másként"
-# navigator/widgets/editor/edit_window/edit_window.py:184
+# navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:186, navigator/widgets/editor/edit_window/edit_window.py:188
+# navigator/widgets/editor/edit_window/edit_window.py:618
+"Drag to resize the preview" = "Húzza az előnézet átméretezéséhez"
+# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+"Double-click to split them evenly" = "Dupla kattintás egyenlően osztja fel"
+# navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "Szerkesztés - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:644, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "A(z) {name} fájl\nmár létezik.\nFelülírja?"
-# navigator/widgets/editor/edit_window/edit_window.py:999
+# navigator/widgets/editor/edit_window/edit_window.py:1121
 "Print {n} line?" = ["Kinyomtat {n} sort?", "Kinyomtat {n} sort?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1007
+# navigator/widgets/editor/edit_window/edit_window.py:1129
 "Cannot print: {error}" = "Nem nyomtatható: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:382
+# navigator/widgets/editor/edit_window/edit_window.py:395
 "Confirm file save" = "Fájlmentés megerősítése"
-# navigator/widgets/editor/edit_window/edit_window.py:914, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "A keresett szöveg nem található"
-# navigator/widgets/editor/edit_window/edit_window.py:920, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Információ"
-# navigator/widgets/editor/edit_window/edit_window.py:920
+# navigator/widgets/editor/edit_window/edit_window.py:1042
 "{n} replace made" = ["{n} csere történt", "{n} csere történt"]
-# navigator/widgets/editor/edit_window/edit_window.py:1064, navigator/widgets/editor/project_window/project_window.py:251, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "A(z) {path} nem nyitható meg: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:671
+# navigator/widgets/editor/edit_window/edit_window.py:793
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "A(z) {name} fájl\ncsak olvasható.\nMégis módosítja?"
-# navigator/widgets/editor/edit_window/edit_window.py:1188
+# navigator/widgets/editor/edit_window/edit_window.py:1310
 "File {name} was modified. Save?" = "A(z) {name} fájl módosult. Menti?"
-# navigator/widgets/editor/edit_window/edit_window.py:383
+# navigator/widgets/editor/edit_window/edit_window.py:396
 "Save file {name}?" = "Menti a(z) {name} fájlt?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Ehhez a művelethez függőleges blokkok kellenek"
@@ -4257,65 +4269,69 @@ flag = "HU"
 "~S~ave with encoding" = "Mentés ~k~ódolással"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "Fájl írása"
-# navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/option_items.py:133
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:109, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:111
+# navigator/widgets/editor/option_items.py:128
 "Img" = "Kép"
-# navigator/widgets/editor/option_items.py:113, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:115
-"RST" = "RST"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
-"Text" = "Szöveg"
-# navigator/widgets/editor/option_items.py:89
-"Insert or overwrite" = "Beszúrás vagy felülírás"
-# navigator/widgets/editor/option_items.py:91
-"Indent new lines automatically" = "Új sorok automatikus behúzása"
-# navigator/widgets/editor/option_items.py:96, navigator/widgets/editor/option_items.py:133
-"Wrap" = "Tör"
-# navigator/widgets/editor/option_items.py:96
-"Wrap lines at the right margin" = "Sorok tördelése a jobb margónál"
-# navigator/widgets/editor/option_items.py:97
-"Brk" = "Zár"
-# navigator/widgets/editor/option_items.py:97
-"Close brackets automatically" = "Zárójelek automatikus zárása"
-# navigator/widgets/editor/option_items.py:98, navigator/widgets/editor/option_items.py:134
-"Hi" = "Szi"
-# navigator/widgets/editor/option_items.py:98, navigator/widgets/editor/option_items.py:134
-"Highlight the syntax" = "Szintaxis kiemelése"
-# navigator/widgets/editor/option_items.py:99, navigator/widgets/editor/option_items.py:135
-"Show hidden characters" = "Rejtett karakterek mutatása"
-# navigator/widgets/editor/option_items.py:133, navigator/settings.py
-"Wrap long lines" = "Hosszú sorok tördelése"
-# navigator/widgets/editor/option_items.py:88
-"Ovr" = "Fel"
-# navigator/widgets/editor/option_items.py:88
-"Ins" = "Bsz"
-# navigator/widgets/editor/option_items.py:90
-"Line or column blocks" = "Sor- vagy oszlopblokkok"
-# navigator/widgets/editor/option_items.py:95
-"Tab types tab characters" = "A Tab tabulátort ír"
-# navigator/widgets/editor/option_items.py:101, navigator/widgets/editor/option_items.py:138
-"File type for highlighting" = "Fájltípus a kiemeléshez"
 # navigator/widgets/editor/option_items.py:132
+"RST" = "RST"
+# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+"Text" = "Szöveg"
+# navigator/widgets/editor/option_items.py:101
+"Insert or overwrite" = "Beszúrás vagy felülírás"
+# navigator/widgets/editor/option_items.py:103
+"Indent new lines automatically" = "Új sorok automatikus behúzása"
+# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
+"Wrap" = "Tör"
+# navigator/widgets/editor/option_items.py:108
+"Wrap lines at the right margin" = "Sorok tördelése a jobb margónál"
+# navigator/widgets/editor/option_items.py:109
+"Brk" = "Zár"
+# navigator/widgets/editor/option_items.py:109
+"Close brackets automatically" = "Zárójelek automatikus zárása"
+# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
+"Hi" = "Szi"
+# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
+"Highlight the syntax" = "Szintaxis kiemelése"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
+"Show hidden characters" = "Rejtett karakterek mutatása"
+# navigator/widgets/editor/option_items.py:150, navigator/settings.py
+"Wrap long lines" = "Hosszú sorok tördelése"
+# navigator/widgets/editor/option_items.py:100
+"Ovr" = "Fel"
+# navigator/widgets/editor/option_items.py:100
+"Ins" = "Bsz"
+# navigator/widgets/editor/option_items.py:102
+"Line or column blocks" = "Sor- vagy oszlopblokkok"
+# navigator/widgets/editor/option_items.py:107
+"Tab types tab characters" = "A Tab tabulátort ír"
+# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+"File type for highlighting" = "Fájltípus a kiemeléshez"
+# navigator/widgets/editor/option_items.py:149
 "View as text, hex or dump" = "Megtekintés szövegként, hexaként vagy dumpként"
-# navigator/widgets/editor/option_items.py:136
+# navigator/widgets/editor/option_items.py:153
 "Character encoding" = "Karakterkódolás"
-# navigator/widgets/editor/option_items.py:142
+# navigator/widgets/editor/option_items.py:159
 "Show the markup rendered" = "A jelölőnyelv megjelenítve"
-# navigator/widgets/editor/option_items.py:94, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:126
+# navigator/widgets/editor/option_items.py:115
+"Split" = "Oszt"
+# navigator/widgets/editor/option_items.py:143
 "Hex" = "Hexa"
-# navigator/widgets/editor/option_items.py:126
+# navigator/widgets/editor/option_items.py:143
 "Dump" = "Dump"
-# navigator/widgets/editor/project_window/project_window.py:110
+# navigator/widgets/editor/preview_view/preview_view.py:138
+"Too large to render" = "Túl nagy a megjelenítéshez"
+# navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "Projekt - {name}"
-# navigator/widgets/editor/project_window/project_window.py:471
+# navigator/widgets/editor/project_window/project_window.py:482
 "Drag to resize the tree" = "Húzza a fa átméretezéséhez"
-# navigator/widgets/editor/project_window/project_window.py:471
+# navigator/widgets/editor/project_window/project_window.py:482
 "Double-click to reset its width" = "Dupla kattintás visszaállítja a szélességét"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "ACL-bejegyzés szerkesztése"
@@ -5043,8 +5059,6 @@ flag = "HU"
 "a name cannot hold a /" = "egy név nem tartalmazhat /-t"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "Húzza a panelek átméretezéséhez"
-# navigator/widgets/manager/manager/sides.py:280
-"Double-click to split them evenly" = "Dupla kattintás egyenlően osztja fel"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "Fájlkezelő {left},{right}"
 # navigator/widgets/manager/manager/undo_trash.py:300

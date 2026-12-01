@@ -152,6 +152,7 @@ OPTION_HTML = "\uf13b"       # nf-fa-html5
 OPTION_RST = "\uf15c"        # nf-fa-file_text
 OPTION_PDF = "\uf1c1"        # nf-fa-file_pdf_o
 OPTION_IMAGE = "\uf1c5"      # nf-fa-file_image_o
+OPTION_PREVIEW = "\uf0db"    # nf-fa-columns: the editor's split preview
 #: The panel's (``navigator.widgets.manager.panel.option_items``).
 OPTION_HIDDEN_FILES = "\uf06e"  # nf-fa-eye
 OPTION_FOOTER = "\uf2d1"        # nf-fa-window_minimize

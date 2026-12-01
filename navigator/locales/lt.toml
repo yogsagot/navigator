@@ -49,7 +49,7 @@ flag = "LT"
 "~A~dd..." = "Pr~i~dėti..."
 # navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:44, navigator/widgets/drives/links_dialog/links_dialog.nml:61
 "~E~dit..." = "~K~eisti..."
-# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:264 ...
+# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:288 ...
 "~D~elete" = "~Š~alinti"
 # navigator/widgets/drives/host_key_query/host_key_query.nml:11
 "Unknown SSH host" = "Nežinomas SSH kompiuteris"
@@ -87,293 +87,297 @@ flag = "LT"
 "~S~ave in keyring" = "Įrašyti į ~r~aktinę"
 # navigator/widgets/drives/password_dialog/password_dialog.nml:34
 "Remember the password in the desktop's keyring, so it is not asked again" = "Įsiminti slaptažodį darbalaukio raktinėje, kad nebūtų klausiama vėl"
-# navigator/widgets/editor/edit_window/edit_window.nml:239
+# navigator/widgets/editor/edit_window/edit_window.nml:263
 "~E~ditor" = "~R~edaguoti"
-# navigator/widgets/editor/edit_window/edit_window.nml:241
+# navigator/widgets/editor/edit_window/edit_window.nml:265
 "Editing, the file, search, paragraphs and blocks" = "Redagavimas, failas, paieška, pastraipos ir blokai"
-# navigator/widgets/editor/edit_window/edit_window.nml:246, navigator/widgets/editor/file_editor/mouse.py:63
+# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:63
 "~U~ndo" = "~A~nuliuoti"
-# navigator/widgets/editor/edit_window/edit_window.nml:247, navigator/widgets/editor/file_editor/mouse.py:64
+# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:64
 "R~e~do" = "~G~rąžinti"
-# navigator/widgets/editor/edit_window/edit_window.nml:252
+# navigator/widgets/editor/edit_window/edit_window.nml:276
 "C~o~py to..." = "Kopijuoti ~į~..."
-# navigator/widgets/editor/edit_window/edit_window.nml:253
+# navigator/widgets/editor/edit_window/edit_window.nml:277
 "Write the block to a file" = "Bloko rašymas į failą"
-# navigator/widgets/editor/edit_window/edit_window.nml:254
+# navigator/widgets/editor/edit_window/edit_window.nml:278
 "P~a~ste from..." = "Įd~ė~ti iš..."
-# navigator/widgets/editor/edit_window/edit_window.nml:255
-"Insert a file's text at the cursor" = "Failo teksto įterpimas žymeklio vietoje"
-# navigator/widgets/editor/edit_window/edit_window.nml:258
-"Delete the selection without copying it to the clipboard" = "Pažymėto teksto šalinimas nekopijuojant į iškarpinę"
-# navigator/widgets/editor/edit_window/edit_window.nml:266
-"Delete a line, a word or the rest of the line" = "Eilutės, žodžio ar eilutės likučio šalinimas"
-# navigator/widgets/editor/edit_window/edit_window.nml:267, navigator/widgets/editor/file_editor/mouse.py:70
-"~D~elete line" = "Šalinti ~e~ilutę"
-# navigator/widgets/editor/edit_window/edit_window.nml:268, navigator/widgets/editor/file_editor/mouse.py:71
-"Delete ~w~ord left" = "Šalinti žodį ~k~airėje"
-# navigator/widgets/editor/edit_window/edit_window.nml:269
-"Delete word ri~g~ht" = "Šalinti žodį ~d~ešinėje"
-# navigator/widgets/editor/edit_window/edit_window.nml:270
-"Delete from the cursor to the start of the next word" = "Šalinimas nuo žymeklio iki kito žodžio pradžios"
-# navigator/widgets/editor/edit_window/edit_window.nml:271
-"Delete to e~n~d of line" = "Šalinti iki eilutės ~g~alo"
-# navigator/widgets/editor/edit_window/edit_window.nml:272
-"Delete from the cursor to the end of the line" = "Šalinimas nuo žymeklio iki eilutės galo"
-# navigator/widgets/editor/edit_window/edit_window.nml:273
-"Insert l~i~ne" = "Įterpti ~e~ilutę"
-# navigator/widgets/editor/edit_window/edit_window.nml:275, navigator/widgets/shell/main_menu/main_menu.nml:92
-"~F~ile" = "~F~ailas"
-# navigator/widgets/editor/edit_window/edit_window.nml:277, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135 ...
-"~O~pen..." = "Atvert~i~..."
-# navigator/widgets/editor/edit_window/edit_window.nml:278, navigator/widgets/drives/host_key_query/host_key_query.py:26
-"~S~ave" = "Į~r~ašyti"
 # navigator/widgets/editor/edit_window/edit_window.nml:279
-"Save ~a~s..." = "Įrašyti ~k~aip..."
-# navigator/widgets/editor/edit_window/edit_window.nml:280
-"Save a~l~l..." = "Įrašyti ~v~isus..."
-# navigator/widgets/editor/edit_window/edit_window.nml:282, navigator/widgets/shell/main_menu/main_menu.nml:584
-"New ~v~iew" = "~N~aujas rodinys"
-# navigator/widgets/editor/edit_window/edit_window.nml:283
-"Open another window on this text" = "Dar vieno lango su šiuo tekstu atvėrimas"
-# navigator/widgets/editor/edit_window/edit_window.nml:287
-"Line en~d~ings" = "~E~ilučių pabaigos"
-# navigator/widgets/editor/edit_window/edit_window.nml:289
-"En~c~oding" = "K~o~duotė"
-# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/shell/main_menu/main_menu.nml:251
-"~P~rint" = "Spa~u~sdinti"
+"Insert a file's text at the cursor" = "Failo teksto įterpimas žymeklio vietoje"
+# navigator/widgets/editor/edit_window/edit_window.nml:282
+"Delete the selection without copying it to the clipboard" = "Pažymėto teksto šalinimas nekopijuojant į iškarpinę"
+# navigator/widgets/editor/edit_window/edit_window.nml:290
+"Delete a line, a word or the rest of the line" = "Eilutės, žodžio ar eilutės likučio šalinimas"
+# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:70
+"~D~elete line" = "Šalinti ~e~ilutę"
+# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:71
+"Delete ~w~ord left" = "Šalinti žodį ~k~airėje"
 # navigator/widgets/editor/edit_window/edit_window.nml:293
-"Print ~b~lock" = "Spausdinti ~b~loką"
+"Delete word ri~g~ht" = "Šalinti žodį ~d~ešinėje"
+# navigator/widgets/editor/edit_window/edit_window.nml:294
+"Delete from the cursor to the start of the next word" = "Šalinimas nuo žymeklio iki kito žodžio pradžios"
+# navigator/widgets/editor/edit_window/edit_window.nml:295
+"Delete to e~n~d of line" = "Šalinti iki eilutės ~g~alo"
 # navigator/widgets/editor/edit_window/edit_window.nml:296
-"~M~ain menu" = "~P~agrindinis meniu"
-# navigator/widgets/editor/edit_window/edit_window.nml:297, navigator/widgets/shell/main_menu/main_menu.nml:314
-"E~x~it" = "Išei~t~i"
-# navigator/widgets/editor/edit_window/edit_window.nml:298, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
-"~S~earch" = "~P~aieška"
-# navigator/widgets/editor/edit_window/edit_window.nml:301
-"Find ~b~ar" = "Paieškos ~j~uosta"
-# navigator/widgets/editor/edit_window/edit_window.nml:302
-"Search as you type, in a bar over the text" = "Paieška rašant, juostoje virš teksto"
+"Delete from the cursor to the end of the line" = "Šalinimas nuo žymeklio iki eilutės galo"
+# navigator/widgets/editor/edit_window/edit_window.nml:297
+"Insert l~i~ne" = "Įterpti ~e~ilutę"
+# navigator/widgets/editor/edit_window/edit_window.nml:299, navigator/widgets/shell/main_menu/main_menu.nml:92
+"~F~ile" = "~F~ailas"
+# navigator/widgets/editor/edit_window/edit_window.nml:301, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135 ...
+"~O~pen..." = "Atvert~i~..."
+# navigator/widgets/editor/edit_window/edit_window.nml:302, navigator/widgets/drives/host_key_query/host_key_query.py:26
+"~S~ave" = "Į~r~ašyti"
 # navigator/widgets/editor/edit_window/edit_window.nml:303
-"Replace b~a~r" = "Keitimo j~u~osta"
-# navigator/widgets/editor/edit_window/edit_window.nml:305, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
-"~F~ind..." = "~I~eškoti..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/editor/file_editor/mouse.py:75
-"~R~eplace..." = "~K~eisti..."
+"Save ~a~s..." = "Įrašyti ~k~aip..."
+# navigator/widgets/editor/edit_window/edit_window.nml:304
+"Save a~l~l..." = "Įrašyti ~v~isus..."
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:585
+"New ~v~iew" = "~N~aujas rodinys"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
-"~S~earch again" = "Ieškoti ~d~ar"
-# navigator/widgets/editor/edit_window/edit_window.nml:308
-"Re~v~ersed search" = "Ieškoti ~a~tgal"
-# navigator/widgets/editor/edit_window/edit_window.nml:309
-"~G~o to line number..." = "Eiti į ~e~ilutę..."
+"Open another window on this text" = "Dar vieno lango su šiuo tekstu atvėrimas"
 # navigator/widgets/editor/edit_window/edit_window.nml:311
-"~M~atching bracket" = "~P~orinis skliaustas"
-# navigator/widgets/editor/edit_window/edit_window.nml:312
-"Jump to the bracket that pairs with the one at the cursor" = "Šuolis prie skliausto, kuris yra žymeklio skliausto pora"
+"Line en~d~ings" = "~E~ilučių pabaigos"
+# navigator/widgets/editor/edit_window/edit_window.nml:313
+"En~c~oding" = "K~o~duotė"
+# navigator/widgets/editor/edit_window/edit_window.nml:316, navigator/widgets/shell/main_menu/main_menu.nml:251
+"~P~rint" = "Spa~u~sdinti"
 # navigator/widgets/editor/edit_window/edit_window.nml:317
-"Pla~c~e marker" = "Padėti ~ž~ymę"
-# navigator/widgets/editor/edit_window/edit_window.nml:319
-"Keep the cursor's place as one of nine markers" = "Žymeklio vietos įsiminimas kaip vienos iš devynių žymių"
-# navigator/widgets/editor/edit_window/edit_window.nml:320, navigator/widgets/editor/edit_window/edit_window.nml:341
-"Marker ~1~" = "Žymė ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:321
-"Keep the cursor's place as marker 1" = "Žymeklio vietos įsiminimas kaip 1 žymės"
-# navigator/widgets/editor/edit_window/edit_window.nml:322, navigator/widgets/editor/edit_window/edit_window.nml:343
-"Marker ~2~" = "Žymė ~2~"
-# navigator/widgets/editor/edit_window/edit_window.nml:323
-"Keep the cursor's place as marker 2" = "Žymeklio vietos įsiminimas kaip 2 žymės"
-# navigator/widgets/editor/edit_window/edit_window.nml:324, navigator/widgets/editor/edit_window/edit_window.nml:345
-"Marker ~3~" = "Žymė ~3~"
+"Print ~b~lock" = "Spausdinti ~b~loką"
+# navigator/widgets/editor/edit_window/edit_window.nml:320
+"~M~ain menu" = "~P~agrindinis meniu"
+# navigator/widgets/editor/edit_window/edit_window.nml:321, navigator/widgets/shell/main_menu/main_menu.nml:315
+"E~x~it" = "Išei~t~i"
+# navigator/widgets/editor/edit_window/edit_window.nml:322, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
+"~S~earch" = "~P~aieška"
 # navigator/widgets/editor/edit_window/edit_window.nml:325
-"Keep the cursor's place as marker 3" = "Žymeklio vietos įsiminimas kaip 3 žymės"
-# navigator/widgets/editor/edit_window/edit_window.nml:326, navigator/widgets/editor/edit_window/edit_window.nml:347
-"Marker ~4~" = "Žymė ~4~"
+"Find ~b~ar" = "Paieškos ~j~uosta"
+# navigator/widgets/editor/edit_window/edit_window.nml:326
+"Search as you type, in a bar over the text" = "Paieška rašant, juostoje virš teksto"
 # navigator/widgets/editor/edit_window/edit_window.nml:327
-"Keep the cursor's place as marker 4" = "Žymeklio vietos įsiminimas kaip 4 žymės"
-# navigator/widgets/editor/edit_window/edit_window.nml:328, navigator/widgets/editor/edit_window/edit_window.nml:349
-"Marker ~5~" = "Žymė ~5~"
-# navigator/widgets/editor/edit_window/edit_window.nml:329
-"Keep the cursor's place as marker 5" = "Žymeklio vietos įsiminimas kaip 5 žymės"
-# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/edit_window/edit_window.nml:351
-"Marker ~6~" = "Žymė ~6~"
+"Replace b~a~r" = "Keitimo j~u~osta"
+# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
+"~F~ind..." = "~I~eškoti..."
+# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:75
+"~R~eplace..." = "~K~eisti..."
 # navigator/widgets/editor/edit_window/edit_window.nml:331
-"Keep the cursor's place as marker 6" = "Žymeklio vietos įsiminimas kaip 6 žymės"
-# navigator/widgets/editor/edit_window/edit_window.nml:332, navigator/widgets/editor/edit_window/edit_window.nml:353
-"Marker ~7~" = "Žymė ~7~"
+"~S~earch again" = "Ieškoti ~d~ar"
+# navigator/widgets/editor/edit_window/edit_window.nml:332
+"Re~v~ersed search" = "Ieškoti ~a~tgal"
 # navigator/widgets/editor/edit_window/edit_window.nml:333
-"Keep the cursor's place as marker 7" = "Žymeklio vietos įsiminimas kaip 7 žymės"
-# navigator/widgets/editor/edit_window/edit_window.nml:334, navigator/widgets/editor/edit_window/edit_window.nml:355
-"Marker ~8~" = "Žymė ~8~"
+"~G~o to line number..." = "Eiti į ~e~ilutę..."
 # navigator/widgets/editor/edit_window/edit_window.nml:335
-"Keep the cursor's place as marker 8" = "Žymeklio vietos įsiminimas kaip 8 žymės"
-# navigator/widgets/editor/edit_window/edit_window.nml:336, navigator/widgets/editor/edit_window/edit_window.nml:357
-"Marker ~9~" = "Žymė ~9~"
-# navigator/widgets/editor/edit_window/edit_window.nml:337
-"Keep the cursor's place as marker 9" = "Žymeklio vietos įsiminimas kaip 9 žymės"
-# navigator/widgets/editor/edit_window/edit_window.nml:338
-"G~o~ to marker" = "Eiti į ž~y~mę"
-# navigator/widgets/editor/edit_window/edit_window.nml:340
-"Take the cursor back to a place kept as a marker" = "Žymeklio grąžinimas į vietą, įsimintą kaip žymė"
-# navigator/widgets/editor/edit_window/edit_window.nml:342
-"Take the cursor back to marker 1" = "Žymeklio grąžinimas į 1 žymę"
-# navigator/widgets/editor/edit_window/edit_window.nml:344
-"Take the cursor back to marker 2" = "Žymeklio grąžinimas į 2 žymę"
-# navigator/widgets/editor/edit_window/edit_window.nml:346
-"Take the cursor back to marker 3" = "Žymeklio grąžinimas į 3 žymę"
-# navigator/widgets/editor/edit_window/edit_window.nml:348
-"Take the cursor back to marker 4" = "Žymeklio grąžinimas į 4 žymę"
-# navigator/widgets/editor/edit_window/edit_window.nml:350
-"Take the cursor back to marker 5" = "Žymeklio grąžinimas į 5 žymę"
-# navigator/widgets/editor/edit_window/edit_window.nml:352
-"Take the cursor back to marker 6" = "Žymeklio grąžinimas į 6 žymę"
-# navigator/widgets/editor/edit_window/edit_window.nml:354
-"Take the cursor back to marker 7" = "Žymeklio grąžinimas į 7 žymę"
-# navigator/widgets/editor/edit_window/edit_window.nml:356
-"Take the cursor back to marker 8" = "Žymeklio grąžinimas į 8 žymę"
-# navigator/widgets/editor/edit_window/edit_window.nml:358
-"Take the cursor back to marker 9" = "Žymeklio grąžinimas į 9 žymę"
+"~M~atching bracket" = "~P~orinis skliaustas"
+# navigator/widgets/editor/edit_window/edit_window.nml:336
+"Jump to the bracket that pairs with the one at the cursor" = "Šuolis prie skliausto, kuris yra žymeklio skliausto pora"
+# navigator/widgets/editor/edit_window/edit_window.nml:341
+"Pla~c~e marker" = "Padėti ~ž~ymę"
+# navigator/widgets/editor/edit_window/edit_window.nml:343
+"Keep the cursor's place as one of nine markers" = "Žymeklio vietos įsiminimas kaip vienos iš devynių žymių"
+# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
+"Marker ~1~" = "Žymė ~1~"
+# navigator/widgets/editor/edit_window/edit_window.nml:345
+"Keep the cursor's place as marker 1" = "Žymeklio vietos įsiminimas kaip 1 žymės"
+# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
+"Marker ~2~" = "Žymė ~2~"
+# navigator/widgets/editor/edit_window/edit_window.nml:347
+"Keep the cursor's place as marker 2" = "Žymeklio vietos įsiminimas kaip 2 žymės"
+# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
+"Marker ~3~" = "Žymė ~3~"
+# navigator/widgets/editor/edit_window/edit_window.nml:349
+"Keep the cursor's place as marker 3" = "Žymeklio vietos įsiminimas kaip 3 žymės"
+# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
+"Marker ~4~" = "Žymė ~4~"
+# navigator/widgets/editor/edit_window/edit_window.nml:351
+"Keep the cursor's place as marker 4" = "Žymeklio vietos įsiminimas kaip 4 žymės"
+# navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
+"Marker ~5~" = "Žymė ~5~"
+# navigator/widgets/editor/edit_window/edit_window.nml:353
+"Keep the cursor's place as marker 5" = "Žymeklio vietos įsiminimas kaip 5 žymės"
+# navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
+"Marker ~6~" = "Žymė ~6~"
+# navigator/widgets/editor/edit_window/edit_window.nml:355
+"Keep the cursor's place as marker 6" = "Žymeklio vietos įsiminimas kaip 6 žymės"
+# navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
+"Marker ~7~" = "Žymė ~7~"
+# navigator/widgets/editor/edit_window/edit_window.nml:357
+"Keep the cursor's place as marker 7" = "Žymeklio vietos įsiminimas kaip 7 žymės"
+# navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
+"Marker ~8~" = "Žymė ~8~"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
-"Pa~r~agraph" = "Pa~s~traipa"
-# navigator/widgets/editor/edit_window/edit_window.nml:361, navigator/widgets/editor/edit_window/edit_window.nml:373
-"~J~ustify" = "~A~bipusis"
+"Keep the cursor's place as marker 8" = "Žymeklio vietos įsiminimas kaip 8 žymės"
+# navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
+"Marker ~9~" = "Žymė ~9~"
+# navigator/widgets/editor/edit_window/edit_window.nml:361
+"Keep the cursor's place as marker 9" = "Žymeklio vietos įsiminimas kaip 9 žymės"
 # navigator/widgets/editor/edit_window/edit_window.nml:362
-"Justify the block's paragraph to both margins" = "Bloko pastraipos lygiavimas abipusiškai"
-# navigator/widgets/editor/edit_window/edit_window.nml:363, navigator/widgets/editor/edit_window/edit_window.nml:375
-"~R~ight" = "~D~ešinė"
-# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:377
-"~L~eft" = "~K~airė"
-# navigator/widgets/editor/edit_window/edit_window.nml:365, navigator/widgets/editor/edit_window/edit_window.nml:379
-"~C~enter" = "~C~entras"
+"G~o~ to marker" = "Eiti į ž~y~mę"
+# navigator/widgets/editor/edit_window/edit_window.nml:364
+"Take the cursor back to a place kept as a marker" = "Žymeklio grąžinimas į vietą, įsimintą kaip žymė"
+# navigator/widgets/editor/edit_window/edit_window.nml:366
+"Take the cursor back to marker 1" = "Žymeklio grąžinimas į 1 žymę"
+# navigator/widgets/editor/edit_window/edit_window.nml:368
+"Take the cursor back to marker 2" = "Žymeklio grąžinimas į 2 žymę"
 # navigator/widgets/editor/edit_window/edit_window.nml:370
-"Current li~n~e" = "Dabartinė ~e~ilutė"
+"Take the cursor back to marker 3" = "Žymeklio grąžinimas į 3 žymę"
 # navigator/widgets/editor/edit_window/edit_window.nml:372
-"Format the cursor's line alone" = "Tik žymeklio eilutės formatavimas"
+"Take the cursor back to marker 4" = "Žymeklio grąžinimas į 4 žymę"
 # navigator/widgets/editor/edit_window/edit_window.nml:374
-"Justify the cursor's line to both margins" = "Žymeklio eilutės lygiavimas abipusiškai"
+"Take the cursor back to marker 5" = "Žymeklio grąžinimas į 5 žymę"
 # navigator/widgets/editor/edit_window/edit_window.nml:376
-"Put the cursor's line against the right margin" = "Žymeklio eilutės pritraukimas prie dešinės paraštės"
+"Take the cursor back to marker 6" = "Žymeklio grąžinimas į 6 žymę"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Put the cursor's line at the left margin" = "Žymeklio eilutės pritraukimas prie kairės paraštės"
+"Take the cursor back to marker 7" = "Žymeklio grąžinimas į 7 žymę"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"Center the cursor's line between the margins" = "Žymeklio eilutės centravimas tarp paraščių"
+"Take the cursor back to marker 8" = "Žymeklio grąžinimas į 8 žymę"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"~M~argins..." = "~P~araštės..."
-# navigator/widgets/editor/edit_window/edit_window.nml:383, navigator/widgets/editor/edit_window/edit_window.nml:432, navigator/widgets/editor/edit_window/edit_window.nml:437 ...
-"~B~lock" = "~B~lokas"
-# navigator/widgets/editor/edit_window/edit_window.nml:388
-"Mar~k~ start" = "Žymėti ~p~radžią"
-# navigator/widgets/editor/edit_window/edit_window.nml:389
-"Begin the block at the cursor" = "Bloko pradžia žymeklio vietoje"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
-"Mark ~e~nd" = "Žymėti ~g~alą"
-# navigator/widgets/editor/edit_window/edit_window.nml:391
-"End the block at the cursor" = "Bloko galas žymeklio vietoje"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
-"Mark ~w~ord" = "Žymėti ~ž~odį"
-# navigator/widgets/editor/edit_window/edit_window.nml:393
-"Mark the word at the cursor as the block" = "Žymeklio žodžio žymėjimas kaip bloko"
+"Take the cursor back to marker 9" = "Žymeklio grąžinimas į 9 žymę"
+# navigator/widgets/editor/edit_window/edit_window.nml:383
+"Pa~r~agraph" = "Pa~s~traipa"
+# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:397
+"~J~ustify" = "~A~bipusis"
+# navigator/widgets/editor/edit_window/edit_window.nml:386
+"Justify the block's paragraph to both margins" = "Bloko pastraipos lygiavimas abipusiškai"
+# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:399
+"~R~ight" = "~D~ešinė"
+# navigator/widgets/editor/edit_window/edit_window.nml:388, navigator/widgets/editor/edit_window/edit_window.nml:401
+"~L~eft" = "~K~airė"
+# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:403
+"~C~enter" = "~C~entras"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"Mark li~n~e" = "Žymėti ~e~ilutę"
-# navigator/widgets/editor/edit_window/edit_window.nml:395
-"Mark the cursor's line as the block" = "Žymeklio eilutės žymėjimas kaip bloko"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
-"~G~o to block start" = "Į ~b~loko pradžią"
+"Current li~n~e" = "Dabartinė ~e~ilutė"
+# navigator/widgets/editor/edit_window/edit_window.nml:396
+"Format the cursor's line alone" = "Tik žymeklio eilutės formatavimas"
 # navigator/widgets/editor/edit_window/edit_window.nml:398
-"Take the cursor to where the block begins" = "Žymeklis eina į bloko pradžią"
-# navigator/widgets/editor/edit_window/edit_window.nml:399
-"Go to block en~d~" = "Į b~l~oko galą"
+"Justify the cursor's line to both margins" = "Žymeklio eilutės lygiavimas abipusiškai"
 # navigator/widgets/editor/edit_window/edit_window.nml:400
-"Take the cursor to where the block ends" = "Žymeklis eina į bloko galą"
+"Put the cursor's line against the right margin" = "Žymeklio eilutės pritraukimas prie dešinės paraštės"
 # navigator/widgets/editor/edit_window/edit_window.nml:402
-"~M~ove" = "Perkelt~i~"
+"Put the cursor's line at the left margin" = "Žymeklio eilutės pritraukimas prie kairės paraštės"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"~I~ndent" = "Į~t~raukti"
-# navigator/widgets/editor/edit_window/edit_window.nml:405
-"~U~nindent" = "~M~ažinti įtrauką"
-# navigator/widgets/editor/edit_window/edit_window.nml:407
-"~H~ide/show block" = "~S~lėpti/rodyti bloką"
-# navigator/widgets/editor/edit_window/edit_window.nml:408
-"Hide the marked block, or show it again" = "Pažymėto bloko slėpimas arba rodymas vėl"
-# navigator/widgets/editor/edit_window/edit_window.nml:410
-"U~p~percase" = "~D~idžiosios"
-# navigator/widgets/editor/edit_window/edit_window.nml:411, navigator/widgets/editor/edit_window/edit_window.nml:433
-"~L~owercase" = "M~a~žosios"
+"Center the cursor's line between the margins" = "Žymeklio eilutės centravimas tarp paraščių"
+# navigator/widgets/editor/edit_window/edit_window.nml:406
+"~M~argins..." = "~P~araštės..."
+# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/editor/edit_window/edit_window.nml:461 ...
+"~B~lock" = "~B~lokas"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Capi~t~alize" = "Didži~o~ji pirmoji"
+"Mar~k~ start" = "Žymėti ~p~radžią"
+# navigator/widgets/editor/edit_window/edit_window.nml:413
+"Begin the block at the cursor" = "Bloko pradžia žymeklio vietoje"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"~S~ort" = "~R~ikiuoti"
+"Mark ~e~nd" = "Žymėti ~g~alą"
 # navigator/widgets/editor/edit_window/edit_window.nml:415
-"Sort the lines by the column block" = "Eilučių rikiavimas pagal stulpelių bloką"
+"End the block at the cursor" = "Bloko galas žymeklio vietoje"
+# navigator/widgets/editor/edit_window/edit_window.nml:416
+"Mark ~w~ord" = "Žymėti ~ž~odį"
 # navigator/widgets/editor/edit_window/edit_window.nml:417
-"C~a~lculate sum" = "Skaičiuoti s~u~mą"
+"Mark the word at the cursor as the block" = "Žymeklio žodžio žymėjimas kaip bloko"
 # navigator/widgets/editor/edit_window/edit_window.nml:418
-"Add up the column block's numbers; the sum goes to the clipboard" = "Stulpelių bloko skaičių sudėjimas; suma eina į iškarpinę"
+"Mark li~n~e" = "Žymėti ~e~ilutę"
 # navigator/widgets/editor/edit_window/edit_window.nml:419
-"~M~isc" = "Įvai~r~ūs"
+"Mark the cursor's line as the block" = "Žymeklio eilutės žymėjimas kaip bloko"
 # navigator/widgets/editor/edit_window/edit_window.nml:421
-"Insert ~d~ate" = "Įterpti ~d~atą"
+"~G~o to block start" = "Į ~b~loko pradžią"
 # navigator/widgets/editor/edit_window/edit_window.nml:422
-"Insert ~t~ime" = "Įterpti ~l~aiką"
+"Take the cursor to where the block begins" = "Žymeklis eina į bloko pradžią"
 # navigator/widgets/editor/edit_window/edit_window.nml:423
-"Du~p~licate line" = "D~u~bliuoti eilutę"
-# navigator/widgets/editor/edit_window/edit_window.nml:424, navigator/widgets/shell/main_menu/main_menu.nml:376
-"Character ta~b~le" = "Simb~o~lių lentelė"
-# navigator/widgets/editor/edit_window/edit_window.nml:425
-"Line Dra~w~ing" = "Linijų ~b~raižymas"
+"Go to block en~d~" = "Į b~l~oko galą"
+# navigator/widgets/editor/edit_window/edit_window.nml:424
+"Take the cursor to where the block ends" = "Žymeklis eina į bloko galą"
 # navigator/widgets/editor/edit_window/edit_window.nml:426
-"Draw lines with the arrow keys: off, single, double" = "Linijų braižymas rodyklėmis: išjungta, viengubos, dvigubos"
+"~M~ove" = "Perkelt~i~"
 # navigator/widgets/editor/edit_window/edit_window.nml:428
-"~U~ppercase" = "D~i~džiosios"
-# navigator/widgets/editor/edit_window/edit_window.nml:430, navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:440
-"~W~ord" = "~Ž~odis"
-# navigator/widgets/editor/edit_window/edit_window.nml:431, navigator/widgets/editor/edit_window/edit_window.nml:436, navigator/widgets/editor/edit_window/edit_window.nml:441
-"~L~ine" = "~E~ilutė"
-# navigator/widgets/editor/edit_window/edit_window.nml:438, navigator/widgets/editor/file_editor/mouse.py:83
-"~C~apitalize" = "Didžioji ~p~irmoji"
+"~I~ndent" = "Į~t~raukti"
+# navigator/widgets/editor/edit_window/edit_window.nml:429
+"~U~nindent" = "~M~ažinti įtrauką"
+# navigator/widgets/editor/edit_window/edit_window.nml:431
+"~H~ide/show block" = "~S~lėpti/rodyti bloką"
+# navigator/widgets/editor/edit_window/edit_window.nml:432
+"Hide the marked block, or show it again" = "Pažymėto bloko slėpimas arba rodymas vėl"
+# navigator/widgets/editor/edit_window/edit_window.nml:434
+"U~p~percase" = "~D~idžiosios"
+# navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:457
+"~L~owercase" = "M~a~žosios"
+# navigator/widgets/editor/edit_window/edit_window.nml:436
+"Capi~t~alize" = "Didži~o~ji pirmoji"
+# navigator/widgets/editor/edit_window/edit_window.nml:438
+"~S~ort" = "~R~ikiuoti"
+# navigator/widgets/editor/edit_window/edit_window.nml:439
+"Sort the lines by the column block" = "Eilučių rikiavimas pagal stulpelių bloką"
+# navigator/widgets/editor/edit_window/edit_window.nml:441
+"C~a~lculate sum" = "Skaičiuoti s~u~mą"
+# navigator/widgets/editor/edit_window/edit_window.nml:442
+"Add up the column block's numbers; the sum goes to the clipboard" = "Stulpelių bloko skaičių sudėjimas; suma eina į iškarpinę"
 # navigator/widgets/editor/edit_window/edit_window.nml:443
-"Optio~n~s" = "Pari~n~ktys"
+"~M~isc" = "Įvai~r~ūs"
 # navigator/widgets/editor/edit_window/edit_window.nml:445
-"~B~ackspace indents" = "~B~ackspace mažina įtrauką"
+"Insert ~d~ate" = "Įterpti ~d~atą"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"Backspace at a line's start goes back to an indent above" = "Backspace eilutės pradžioje grįžta į aukštesnės eilutės įtrauką"
+"Insert ~t~ime" = "Įterpti ~l~aiką"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"AutoB~r~ackets" = "Automatiniai ~s~kliaustai"
-# navigator/widgets/editor/edit_window/edit_window.nml:448
-"Auto~i~ndent" = "Automatinė į~t~rauka"
+"Du~p~licate line" = "D~u~bliuoti eilutę"
+# navigator/widgets/editor/edit_window/edit_window.nml:448, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "Simb~o~lių lentelė"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"~A~uto wrap" = "~A~utomatinis laužymas"
-# navigator/widgets/editor/edit_window/edit_window.nml:450, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "L~y~giavimas laužiant"
-# navigator/widgets/editor/edit_window/edit_window.nml:451
-"Widen a wrapped line to the margin" = "Laužtos eilutės išplėtimas iki paraštės"
-# navigator/widgets/editor/edit_window/edit_window.nml:452, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "~V~ertikalūs blokai"
-# navigator/widgets/editor/edit_window/edit_window.nml:453
-"Mark column blocks instead of line ones" = "Stulpelių blokų žymėjimas vietoj eilučių blokų"
-# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "~O~ptimalus užpildymas"
-# navigator/widgets/editor/edit_window/edit_window.nml:455
-"Write blanks as tabs where they reach a tab stop" = "Tarpų rašymas tabuliacijomis ten, kur jie pasiekia tabuliacijos poziciją"
-# navigator/widgets/editor/edit_window/edit_window.nml:457
-"~T~ab characters" = "Tab~u~liacijos"
-# navigator/widgets/editor/edit_window/edit_window.nml:458
-"Tab types tab characters, not spaces" = "Tab rašo tabuliacijas, ne tarpus"
-# navigator/widgets/editor/edit_window/edit_window.nml:460
-"Soft ~w~rap" = "~M~inkštas laužymas"
-# navigator/widgets/editor/edit_window/edit_window.nml:461
-"Show long lines wrapped at the edge, the text unchanged" = "Ilgų eilučių rodymas laužytų krašte, tekstas nekeičiamas"
-# navigator/widgets/editor/edit_window/edit_window.nml:463
-"Line ~n~umbers" = "~E~ilučių numeriai"
-# navigator/widgets/editor/edit_window/edit_window.nml:464
-"Number the lines in a gutter beside the text" = "Eilučių numeravimas juostoje šalia teksto"
-# navigator/widgets/editor/edit_window/edit_window.nml:465
-"Current ~l~ine highlight" = "~D~abartinės eilutės paryškinimas"
-# navigator/widgets/editor/edit_window/edit_window.nml:466
-"Current ~c~olumn highlight" = "Dabartinio stulpelio ~p~aryškinimas"
+"Line Dra~w~ing" = "Linijų ~b~raižymas"
+# navigator/widgets/editor/edit_window/edit_window.nml:450
+"Draw lines with the arrow keys: off, single, double" = "Linijų braižymas rodyklėmis: išjungta, viengubos, dvigubos"
+# navigator/widgets/editor/edit_window/edit_window.nml:452
+"~U~ppercase" = "D~i~džiosios"
+# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/editor/edit_window/edit_window.nml:459, navigator/widgets/editor/edit_window/edit_window.nml:464
+"~W~ord" = "~Ž~odis"
+# navigator/widgets/editor/edit_window/edit_window.nml:455, navigator/widgets/editor/edit_window/edit_window.nml:460, navigator/widgets/editor/edit_window/edit_window.nml:465
+"~L~ine" = "~E~ilutė"
+# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/file_editor/mouse.py:83
+"~C~apitalize" = "Didžioji ~p~irmoji"
 # navigator/widgets/editor/edit_window/edit_window.nml:467
-"Syntax ~h~ighlight" = "S~i~ntaksės paryškinimas"
+"Optio~n~s" = "Pari~n~ktys"
 # navigator/widgets/editor/edit_window/edit_window.nml:469
+"~B~ackspace indents" = "~B~ackspace mažina įtrauką"
+# navigator/widgets/editor/edit_window/edit_window.nml:470
+"Backspace at a line's start goes back to an indent above" = "Backspace eilutės pradžioje grįžta į aukštesnės eilutės įtrauką"
+# navigator/widgets/editor/edit_window/edit_window.nml:471
+"AutoB~r~ackets" = "Automatiniai ~s~kliaustai"
+# navigator/widgets/editor/edit_window/edit_window.nml:472
+"Auto~i~ndent" = "Automatinė į~t~rauka"
+# navigator/widgets/editor/edit_window/edit_window.nml:473
+"~A~uto wrap" = "~A~utomatinis laužymas"
+# navigator/widgets/editor/edit_window/edit_window.nml:474, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "L~y~giavimas laužiant"
+# navigator/widgets/editor/edit_window/edit_window.nml:475
+"Widen a wrapped line to the margin" = "Laužtos eilutės išplėtimas iki paraštės"
+# navigator/widgets/editor/edit_window/edit_window.nml:476, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "~V~ertikalūs blokai"
+# navigator/widgets/editor/edit_window/edit_window.nml:477
+"Mark column blocks instead of line ones" = "Stulpelių blokų žymėjimas vietoj eilučių blokų"
+# navigator/widgets/editor/edit_window/edit_window.nml:478, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "~O~ptimalus užpildymas"
+# navigator/widgets/editor/edit_window/edit_window.nml:479
+"Write blanks as tabs where they reach a tab stop" = "Tarpų rašymas tabuliacijomis ten, kur jie pasiekia tabuliacijos poziciją"
+# navigator/widgets/editor/edit_window/edit_window.nml:481
+"~T~ab characters" = "Tab~u~liacijos"
+# navigator/widgets/editor/edit_window/edit_window.nml:482
+"Tab types tab characters, not spaces" = "Tab rašo tabuliacijas, ne tarpus"
+# navigator/widgets/editor/edit_window/edit_window.nml:484
+"Soft ~w~rap" = "~M~inkštas laužymas"
+# navigator/widgets/editor/edit_window/edit_window.nml:485
+"Show long lines wrapped at the edge, the text unchanged" = "Ilgų eilučių rodymas laužytų krašte, tekstas nekeičiamas"
+# navigator/widgets/editor/edit_window/edit_window.nml:487
+"Split ~p~review" = "Pada~l~yta peržiūra"
+# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/option_items.py:116
+"Show a Markdown or HTML text rendered beside itself" = "Rodyti Markdown ar HTML tekstą atvaizduotą šalia jo paties"
+# navigator/widgets/editor/edit_window/edit_window.nml:490
+"Line ~n~umbers" = "~E~ilučių numeriai"
+# navigator/widgets/editor/edit_window/edit_window.nml:491
+"Number the lines in a gutter beside the text" = "Eilučių numeravimas juostoje šalia teksto"
+# navigator/widgets/editor/edit_window/edit_window.nml:492
+"Current ~l~ine highlight" = "~D~abartinės eilutės paryškinimas"
+# navigator/widgets/editor/edit_window/edit_window.nml:493
+"Current ~c~olumn highlight" = "Dabartinio stulpelio ~p~aryškinimas"
+# navigator/widgets/editor/edit_window/edit_window.nml:494
+"Syntax ~h~ighlight" = "S~i~ntaksės paryškinimas"
+# navigator/widgets/editor/edit_window/edit_window.nml:496
 "Show hi~d~den characters" = "Pasl~ė~pti simboliai"
-# navigator/widgets/editor/edit_window/edit_window.nml:474
+# navigator/widgets/editor/edit_window/edit_window.nml:501
 "File t~y~pe" = "Failo ~t~ipas"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Keitimas"
@@ -835,7 +839,7 @@ flag = "LT"
 "Give this answer for every file that is already there" = "Šis atsakymas kiekvienam jau esamam failui"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "~P~errašyti"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:648, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
 "A~p~pend" = "Pa~p~ildyti"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "P~e~rvadinti"
@@ -933,7 +937,7 @@ flag = "LT"
 "Classic ~t~etris" = "Klasikinis ~t~etris"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:50
 "Penti~x~" = "Pent~i~x"
-# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:481
+# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:482
 "~O~ptions" = "~P~arinktys"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:66
 "~P~iece preview" = "Fig~ū~ros peržiūra"
@@ -941,7 +945,7 @@ flag = "LT"
 "Show the next piece (it scores less)" = "Kitos figūros rodymas (duoda mažiau taškų)"
 # navigator/widgets/game/game_window/game_window.nml:22
 "Navigator's game" = "Navigator žaidimas"
-# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:458
+# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:459
 "~N~ew" = "~N~aujas"
 # navigator/widgets/game/game_window/game_window.nml:76, navigator/widgets/game/game_window/game_window.nml:107
 "~S~etup" = "Nu~s~tat."
@@ -995,7 +999,7 @@ flag = "LT"
 "~L~abel" = "~E~tiketė"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "Stulpelių sąranka"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:99, navigator/widgets/editor/option_items.py:135 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
 "Show" = "Rodyti"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "D~y~dis"
@@ -1805,13 +1809,13 @@ flag = "LT"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "Kuriuos failus F3 rodo atvaizduotus: kaip puslapį, paveikslą, lentelę, medį ar duomenų bazę"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Kaip elgiasi ir atrodo failų skydeliai"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:520
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
 "What the information panel (Ctrl+L) shows" = "Ką rodo informacijos skydelis (Ctrl+L)"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:523
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
 "How a new file manager's panels start" = "Kaip prasideda naujos failų tvarkytuvės skydeliai"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Stulpeliai, kuriuos rodo skydelis diske, Paieška: sąraše ir archyve"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:529
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
 "Which files the panels show in which colour" = "Kokius failus skydeliai rodo kokia spalva"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Nuotoliniai ryšiai: keep-alive, laukimo laikai, neveikiantys ryšiai ir pakeisti failai"
@@ -2045,7 +2049,7 @@ flag = "LT"
 "The word read as two's complement; unticked, unsigned" = "Žodis skaitomas papildomuoju kodu; nepažymėta, be ženklo"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:385
 "Click a bit, or Space on it, to flip it" = "Spustelėkite bitą arba Space ant jo, kad jį apverstumėte"
-# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:370
+# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:371
 "~C~alculator" = "Skaiči~u~otuvas"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:391
 "The calculator's faces, copying its value and closing it" = "Skaičiuotuvo pavidalai, jo reikšmės kopijavimas ir užvėrimas"
@@ -2127,7 +2131,7 @@ flag = "LT"
 "Navigator?" = "Navigator?"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "Nuo šiol išeiti neklausiant (Parinktys > Patvirtinimai)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
 "~O~pen" = "~A~tverti"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "Apie, ekrano užsklanda, SmartPad, šiukšlinė ir žaidimas"
@@ -2203,7 +2207,7 @@ flag = "LT"
 "Pro~j~ects" = "Projektai"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Atverti aplanką kaip projektą: jo medį ir jo failus kortelėse"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:602
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:603
 "~L~ist..." = "~S~ąrašas..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Anksčiau atverti projektai, naujausi pirmiau"
@@ -2339,281 +2343,281 @@ flag = "LT"
 "Delete single file" = "Šalinti vieną failą"
 # navigator/widgets/shell/main_menu/main_menu.nml:309
 "Delete the file at the cursor, not the selection" = "Žymeklio failo šalinimas, ne pažymėtų"
-# navigator/widgets/shell/main_menu/main_menu.nml:311
+# navigator/widgets/shell/main_menu/main_menu.nml:312
 "Execute ~O~S command" = "Vykdyti ~O~S komandą"
-# navigator/widgets/shell/main_menu/main_menu.nml:313
+# navigator/widgets/shell/main_menu/main_menu.nml:314
 "Type a command in a box and run it" = "Komandos įvedimas lange ir vykdymas"
-# navigator/widgets/shell/main_menu/main_menu.nml:316
+# navigator/widgets/shell/main_menu/main_menu.nml:317
 "~D~isk" = "~D~iskas"
-# navigator/widgets/shell/main_menu/main_menu.nml:319
-"The directory tree, volumes and the Trash" = "Katalogų medis, tomai ir šiukšlinė"
 # navigator/widgets/shell/main_menu/main_menu.nml:320
+"The directory tree, volumes and the Trash" = "Katalogų medis, tomai ir šiukšlinė"
+# navigator/widgets/shell/main_menu/main_menu.nml:321
 "~D~irectory tree" = "Katalogų ~m~edis"
-# navigator/widgets/shell/main_menu/main_menu.nml:322, navigator/widgets/shell/volumes_window/volumes_window.nml:201
+# navigator/widgets/shell/main_menu/main_menu.nml:323, navigator/widgets/shell/volumes_window/volumes_window.nml:201
 "~V~olumes" = "~T~omai"
-# navigator/widgets/shell/main_menu/main_menu.nml:324
+# navigator/widgets/shell/main_menu/main_menu.nml:325
 "Disks and partitions: mount, unmount and eject them" = "Diskai ir skaidiniai: prijungimas, atjungimas ir išstūmimas"
-# navigator/widgets/shell/main_menu/main_menu.nml:328
+# navigator/widgets/shell/main_menu/main_menu.nml:329
 "~M~ount image" = "~P~rijungti atvaizdį"
-# navigator/widgets/shell/main_menu/main_menu.nml:330
-"The .iso or .img at the cursor: attached read-only, mounted and opened" = "Žymeklio .iso ar .img: prijungtas tik skaitymui, primontuotas ir atvertas"
 # navigator/widgets/shell/main_menu/main_menu.nml:331
+"The .iso or .img at the cursor: attached read-only, mounted and opened" = "Žymeklio .iso ar .img: prijungtas tik skaitymui, primontuotas ir atvertas"
+# navigator/widgets/shell/main_menu/main_menu.nml:332
 "~U~nmount image" = "~A~tjungti atvaizdį"
-# navigator/widgets/shell/main_menu/main_menu.nml:333
+# navigator/widgets/shell/main_menu/main_menu.nml:334
 "The disk image the panel is in, or at its cursor: unmounted and detached" = "Disko atvaizdis, kuriame yra skydelis ar jo žymeklis: atjungtas ir atkabintas"
-# navigator/widgets/shell/main_menu/main_menu.nml:335
+# navigator/widgets/shell/main_menu/main_menu.nml:336
 "Directory ~s~izes" = "Katalogų ~d~ydžiai"
-# navigator/widgets/shell/main_menu/main_menu.nml:337
+# navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "Kas užima vietą po skydelio katalogu, didžiausi pirma"
-# navigator/widgets/shell/main_menu/main_menu.nml:341, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
 "~T~rash" = "Ši~u~kšlinė"
-# navigator/widgets/shell/main_menu/main_menu.nml:343
+# navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "~I~štuštinti šiukšlinę"
-# navigator/widgets/shell/main_menu/main_menu.nml:345, navigator/widgets/shell/root_mark.py:59
+# navigator/widgets/shell/main_menu/main_menu.nml:346, navigator/widgets/shell/root_mark.py:59
 "~U~tilities" = "Į~r~ankiai"
-# navigator/widgets/shell/main_menu/main_menu.nml:348
-"Calculator, calendar, remote links, the user menu and histories" = "Skaičiuotuvas, kalendorius, nuotoliniai ryšiai, naudotojo meniu ir istorijos"
 # navigator/widgets/shell/main_menu/main_menu.nml:349
+"Calculator, calendar, remote links, the user menu and histories" = "Skaičiuotuvas, kalendorius, nuotoliniai ryšiai, naudotojo meniu ir istorijos"
+# navigator/widgets/shell/main_menu/main_menu.nml:350
 "S~y~stem Information" = "~S~istemos informacija"
-# navigator/widgets/shell/main_menu/main_menu.nml:354
+# navigator/widgets/shell/main_menu/main_menu.nml:355
 "~P~rocess list" = "~P~rocesų sąrašas"
-# navigator/widgets/shell/main_menu/main_menu.nml:356
+# navigator/widgets/shell/main_menu/main_menu.nml:357
 "The running processes: sort them, see one, send it a signal" = "Veikiantys procesai: rikiavimas, vieno peržiūra, signalo siuntimas"
-# navigator/widgets/shell/main_menu/main_menu.nml:360, navigator/widgets/shell/service_window/service_window.nml:214
+# navigator/widgets/shell/main_menu/main_menu.nml:361, navigator/widgets/shell/service_window/service_window.nml:214
 "~S~ervices" = "P~a~slaugos"
-# navigator/widgets/shell/main_menu/main_menu.nml:362
+# navigator/widgets/shell/main_menu/main_menu.nml:363
 "The system's services: start, stop, enable them, follow their log" = "Sistemos paslaugos: paleidimas, stabdymas, įjungimas, žurnalo sekimas"
-# navigator/widgets/shell/main_menu/main_menu.nml:366
+# navigator/widgets/shell/main_menu/main_menu.nml:367
 "System mo~n~itor" = "Sistemos ~m~onitorius"
-# navigator/widgets/shell/main_menu/main_menu.nml:368
+# navigator/widgets/shell/main_menu/main_menu.nml:369
 "Each processor's load, the memory and the temperature sensors, read live" = "Kiekvieno procesoriaus apkrova, atmintis ir temperatūros jutikliai, skaitomi gyvai"
-# navigator/widgets/shell/main_menu/main_menu.nml:374
+# navigator/widgets/shell/main_menu/main_menu.nml:375
 "Ca~l~endar" = "Ka~l~endorius"
-# navigator/widgets/shell/main_menu/main_menu.nml:378
+# navigator/widgets/shell/main_menu/main_menu.nml:379
 "Pick a character to type where the cursor is" = "Simbolio, rašomo žymeklio vietoje, pasirinkimas"
-# navigator/widgets/shell/main_menu/main_menu.nml:390
+# navigator/widgets/shell/main_menu/main_menu.nml:391
 "Lin~k~" = "Ry~š~ys"
-# navigator/widgets/shell/main_menu/main_menu.nml:393
-"A server, a share, a container or a phone: its files in the active panel" = "Serveris, bendrinimas, konteineris ar telefonas: jo failai aktyviame skydelyje"
 # navigator/widgets/shell/main_menu/main_menu.nml:394
-"~S~SH (SFTP)..." = "~S~SH (SFTP)..."
+"A server, a share, a container or a phone: its files in the active panel" = "Serveris, bendrinimas, konteineris ar telefonas: jo failai aktyviame skydelyje"
 # navigator/widgets/shell/main_menu/main_menu.nml:395
-"~F~TP..." = "~F~TP..."
+"~S~SH (SFTP)..." = "~S~SH (SFTP)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:396
-"S~M~B (Windows share)..." = "S~M~B (Windows bendrinimas)..."
+"~F~TP..." = "~F~TP..."
 # navigator/widgets/shell/main_menu/main_menu.nml:397
+"S~M~B (Windows share)..." = "S~M~B (Windows bendrinimas)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:398
 "S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:399
-"~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:400
+"~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:401
 "A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Telefonas, WebDAV bendrinimas, Google Drive: viskas, ką darbalaukis gali prijungti"
-# navigator/widgets/shell/main_menu/main_menu.nml:403, navigator/widgets/shell/main_menu/main_menu.nml:420
+# navigator/widgets/shell/main_menu/main_menu.nml:404, navigator/widgets/shell/main_menu/main_menu.nml:421
 "~D~ocker container..." = "~D~ocker konteineris..."
-# navigator/widgets/shell/main_menu/main_menu.nml:404
+# navigator/widgets/shell/main_menu/main_menu.nml:405
 "A running container's files, through docker exec" = "Veikiančio konteinerio failai per docker exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:405, navigator/widgets/shell/main_menu/main_menu.nml:422
+# navigator/widgets/shell/main_menu/main_menu.nml:406, navigator/widgets/shell/main_menu/main_menu.nml:423
 "~P~odman container..." = "~P~odman konteineris..."
-# navigator/widgets/shell/main_menu/main_menu.nml:406
+# navigator/widgets/shell/main_menu/main_menu.nml:407
 "A running container's files, through podman exec" = "Veikiančio konteinerio failai per podman exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:407, navigator/widgets/shell/main_menu/main_menu.nml:424
+# navigator/widgets/shell/main_menu/main_menu.nml:408, navigator/widgets/shell/main_menu/main_menu.nml:425
 "~A~ndroid device (adb)..." = "~A~ndroid įrenginys (adb)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:408
+# navigator/widgets/shell/main_menu/main_menu.nml:409
 "A phone's or a tablet's files, over USB debugging" = "Telefono ar planšetės failai per USB derinimą"
-# navigator/widgets/shell/main_menu/main_menu.nml:411
-"~r~clone remote..." = "~r~clone nuotolinis..."
 # navigator/widgets/shell/main_menu/main_menu.nml:412
+"~r~clone remote..." = "~r~clone nuotolinis..."
+# navigator/widgets/shell/main_menu/main_menu.nml:413
 "Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox ir dar apie septyniasdešimt, nustatyti su rclone config"
-# navigator/widgets/shell/main_menu/main_menu.nml:414
+# navigator/widgets/shell/main_menu/main_menu.nml:415
 "Rem~o~te shell" = "~N~uotolinis apvalkalas"
-# navigator/widgets/shell/main_menu/main_menu.nml:417
-"A shell on a server, in a container or on a phone, in a window" = "Apvalkalas serveryje, konteineryje ar telefone, lange"
 # navigator/widgets/shell/main_menu/main_menu.nml:418
-"~S~SH..." = "~S~SH..."
+"A shell on a server, in a container or on a phone, in a window" = "Apvalkalas serveryje, konteineryje ar telefone, lange"
 # navigator/widgets/shell/main_menu/main_menu.nml:419
+"~S~SH..." = "~S~SH..."
+# navigator/widgets/shell/main_menu/main_menu.nml:420
 "A login shell on a server, ssh -t" = "Prisijungimo apvalkalas serveryje, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:421
+# navigator/widgets/shell/main_menu/main_menu.nml:422
 "A shell in a running container, docker exec -it" = "Apvalkalas veikiančiame konteineryje, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:423
+# navigator/widgets/shell/main_menu/main_menu.nml:424
 "A shell in a running container, podman exec -it" = "Apvalkalas veikiančiame konteineryje, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:425
-"A shell on a phone or a tablet, adb shell" = "Apvalkalas telefone ar planšetėje, adb shell"
 # navigator/widgets/shell/main_menu/main_menu.nml:426
+"A shell on a phone or a tablet, adb shell" = "Apvalkalas telefone ar planšetėje, adb shell"
+# navigator/widgets/shell/main_menu/main_menu.nml:427
 "~D~isconnect" = "A~t~sijungti"
-# navigator/widgets/shell/main_menu/main_menu.nml:428
+# navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "Ryšio užvėrimas; jo skydeliai grįžta į diską"
-# navigator/widgets/shell/main_menu/main_menu.nml:431, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
 "Elevate ~r~oot access" = "Atverti ~r~oot prieigą"
-# navigator/widgets/shell/main_menu/main_menu.nml:434, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
 "Open root access now: the console's shell and a step refused permission run as root" = "Root prieigos atvėrimas dabar: pulto apvalkalas ir atmestas žingsnis vykdomi kaip root"
-# navigator/widgets/shell/main_menu/main_menu.nml:435
+# navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "Įrašyti r~y~šiai..."
-# navigator/widgets/shell/main_menu/main_menu.nml:437
+# navigator/widgets/shell/main_menu/main_menu.nml:438
 "The saved connections: edit them, or connect to one" = "Įrašyti ryšiai: jų redagavimas arba prisijungimas prie vieno"
-# navigator/widgets/shell/main_menu/main_menu.nml:439
+# navigator/widgets/shell/main_menu/main_menu.nml:440
 "Edi~t~ environment" = "R~e~daguoti aplinką"
-# navigator/widgets/shell/main_menu/main_menu.nml:441
-"Edit the environment variables commands run with" = "Aplinkos kintamųjų, su kuriais vykdomos komandos, redagavimas"
 # navigator/widgets/shell/main_menu/main_menu.nml:442
+"Edit the environment variables commands run with" = "Aplinkos kintamųjų, su kuriais vykdomos komandos, redagavimas"
+# navigator/widgets/shell/main_menu/main_menu.nml:443
 "~U~ser menu" = "Nau~d~otojo meniu"
-# navigator/widgets/shell/main_menu/main_menu.nml:444
+# navigator/widgets/shell/main_menu/main_menu.nml:445
 "Commands ~H~istory" = "Komandų ~i~storija"
-# navigator/widgets/shell/main_menu/main_menu.nml:447
+# navigator/widgets/shell/main_menu/main_menu.nml:448
 "Fu~z~zy history search..." = "Neraiš~k~i istorijos paieška..."
-# navigator/widgets/shell/main_menu/main_menu.nml:449
-"The commands typed, here and in the shell, searched by fzf" = "Įvestos komandos, čia ir apvalkale, ieškomos su fzf"
 # navigator/widgets/shell/main_menu/main_menu.nml:450
+"The commands typed, here and in the shell, searched by fzf" = "Įvestos komandos, čia ir apvalkale, ieškomos su fzf"
+# navigator/widgets/shell/main_menu/main_menu.nml:451
 "File ~E~dit History" = "~F~ailų redagavimo istorija"
-# navigator/widgets/shell/main_menu/main_menu.nml:452
+# navigator/widgets/shell/main_menu/main_menu.nml:453
 "File ~V~iew History" = "Failų peržiūros istori~j~a"
-# navigator/widgets/shell/main_menu/main_menu.nml:454
+# navigator/widgets/shell/main_menu/main_menu.nml:455
 "~M~anager" = "~T~varkytuvė"
-# navigator/widgets/shell/main_menu/main_menu.nml:457
+# navigator/widgets/shell/main_menu/main_menu.nml:458
 "New file managers, swapping and hiding panels, bookmarks" = "Naujos failų tvarkytuvės, skydelių sukeitimas ir slėpimas, žymelės"
-# navigator/widgets/shell/main_menu/main_menu.nml:460
+# navigator/widgets/shell/main_menu/main_menu.nml:461
 "~S~wap panels" = "~S~ukeisti skydelius"
-# navigator/widgets/shell/main_menu/main_menu.nml:462
+# navigator/widgets/shell/main_menu/main_menu.nml:463
 "Show/hide ~l~eft panel" = "Rodyti/slėpti ~k~airįjį skydelį"
-# navigator/widgets/shell/main_menu/main_menu.nml:464
+# navigator/widgets/shell/main_menu/main_menu.nml:465
 "Show/hide ~r~ight panel" = "Rodyti/slėpti ~d~ešinįjį skydelį"
-# navigator/widgets/shell/main_menu/main_menu.nml:466
+# navigator/widgets/shell/main_menu/main_menu.nml:467
 "Show/hide inactive ~p~anel" = "~R~odyti/slėpti neaktyvų skydelį"
-# navigator/widgets/shell/main_menu/main_menu.nml:468
+# navigator/widgets/shell/main_menu/main_menu.nml:469
 "Hide the panel without the keyboard, or show it again" = "Skydelio slėpimas be klaviatūros arba rodymas vėl"
-# navigator/widgets/shell/main_menu/main_menu.nml:471
+# navigator/widgets/shell/main_menu/main_menu.nml:472
 "~M~iller columns" = "~M~iller stulpeliai"
-# navigator/widgets/shell/main_menu/main_menu.nml:473
+# navigator/widgets/shell/main_menu/main_menu.nml:474
 "Browse in columns, each directory beside its parent" = "Naršymas stulpeliais, kiekvienas katalogas šalia tėvinio"
-# navigator/widgets/shell/main_menu/main_menu.nml:475
+# navigator/widgets/shell/main_menu/main_menu.nml:476
 "Bookmarks le~f~t" = "Ž~y~melės kairėje"
-# navigator/widgets/shell/main_menu/main_menu.nml:477
-"Send the left panel to a bookmarked directory" = "Kairiojo skydelio nusiuntimas į katalogą iš žymelių"
 # navigator/widgets/shell/main_menu/main_menu.nml:478
+"Send the left panel to a bookmarked directory" = "Kairiojo skydelio nusiuntimas į katalogą iš žymelių"
+# navigator/widgets/shell/main_menu/main_menu.nml:479
 "Bookmarks rig~h~t" = "Žym~e~lės dešinėje"
-# navigator/widgets/shell/main_menu/main_menu.nml:480
+# navigator/widgets/shell/main_menu/main_menu.nml:481
 "Send the right panel to a bookmarked directory" = "Dešiniojo skydelio nusiuntimas į katalogą iš žymelių"
-# navigator/widgets/shell/main_menu/main_menu.nml:484
+# navigator/widgets/shell/main_menu/main_menu.nml:485
 "Settings, configuration files, the desktop and colours" = "Nustatymai, konfigūracijos failai, darbalaukis ir spalvos"
-# navigator/widgets/shell/main_menu/main_menu.nml:487
-"Sett~i~ngs..." = "~N~ustatymai..."
 # navigator/widgets/shell/main_menu/main_menu.nml:488
+"Sett~i~ngs..." = "~N~ustatymai..."
+# navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "Kiekvienas nustatymų puslapis viename lange, kortelėse"
-# navigator/widgets/shell/main_menu/main_menu.nml:490
+# navigator/widgets/shell/main_menu/main_menu.nml:491
 "~C~onfiguration" = "~K~onfigūracija"
-# navigator/widgets/shell/main_menu/main_menu.nml:492
+# navigator/widgets/shell/main_menu/main_menu.nml:493
 "S~y~stem Setup..." = "~S~istemos sąranka..."
-# navigator/widgets/shell/main_menu/main_menu.nml:494
+# navigator/widgets/shell/main_menu/main_menu.nml:495
 "~S~tartup..." = "~P~aleidimas..."
-# navigator/widgets/shell/main_menu/main_menu.nml:496
+# navigator/widgets/shell/main_menu/main_menu.nml:497
 "~I~nterface..." = "Sąs~a~ja..."
-# navigator/widgets/shell/main_menu/main_menu.nml:498
+# navigator/widgets/shell/main_menu/main_menu.nml:499
 "~C~onfirmations..." = "Pa~t~virtinimai..."
-# navigator/widgets/shell/main_menu/main_menu.nml:501
+# navigator/widgets/shell/main_menu/main_menu.nml:502
 "Screen sa~v~ers..." = "Ekrano ~u~žsklandos..."
-# navigator/widgets/shell/main_menu/main_menu.nml:503
+# navigator/widgets/shell/main_menu/main_menu.nml:504
 "C~o~untry support..." = "Ša~l~ies parametrai..."
-# navigator/widgets/shell/main_menu/main_menu.nml:505
+# navigator/widgets/shell/main_menu/main_menu.nml:506
 "Comm~u~nications..." = "~R~yšiai..."
-# navigator/widgets/shell/main_menu/main_menu.nml:507
+# navigator/widgets/shell/main_menu/main_menu.nml:508
 "Settings for remote connections" = "Nuotolinių ryšių nustatymai"
-# navigator/widgets/shell/main_menu/main_menu.nml:509
+# navigator/widgets/shell/main_menu/main_menu.nml:510
 "~E~ditor/Viewer..." = "R~e~daktorius/peržiūra..."
-# navigator/widgets/shell/main_menu/main_menu.nml:512
+# navigator/widgets/shell/main_menu/main_menu.nml:513
 "~K~ey bindings..." = "~K~lavišų priskyrimai..."
-# navigator/widgets/shell/main_menu/main_menu.nml:514
+# navigator/widgets/shell/main_menu/main_menu.nml:515
 "~F~ile Manager" = "~F~ailų tvarkytuvė"
-# navigator/widgets/shell/main_menu/main_menu.nml:516
+# navigator/widgets/shell/main_menu/main_menu.nml:517
 "~S~etup..." = "~S~ąranka..."
-# navigator/widgets/shell/main_menu/main_menu.nml:518
+# navigator/widgets/shell/main_menu/main_menu.nml:519
 "~I~nformation panel..." = "~I~nformacijos skydelis..."
-# navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/shell/main_menu/main_menu.nml:522
 "New Manager ~d~efaults..." = "Naujos tvarkytuvės ~n~umatytieji..."
-# navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/shell/main_menu/main_menu.nml:525
 "~C~olumn defaults..." = "S~t~ulpelių numatytieji..."
-# navigator/widgets/shell/main_menu/main_menu.nml:526
-"The columns a new panel shows" = "Stulpeliai, kuriuos rodo naujas skydelis"
 # navigator/widgets/shell/main_menu/main_menu.nml:527
+"The columns a new panel shows" = "Stulpeliai, kuriuos rodo naujas skydelis"
+# navigator/widgets/shell/main_menu/main_menu.nml:528
 "~H~ighlight groups..." = "~P~aryškinimo grupės..."
-# navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/shell/main_menu/main_menu.nml:531
 "A~r~chives" = "~A~rchyvai"
-# navigator/widgets/shell/main_menu/main_menu.nml:532
+# navigator/widgets/shell/main_menu/main_menu.nml:533
 "Current archiver..." = "Dabartinis archyvatorius..."
-# navigator/widgets/shell/main_menu/main_menu.nml:534
+# navigator/widgets/shell/main_menu/main_menu.nml:535
 "~Q~uick run file edit..." = "Redaguoti ~Q~uick run failą..."
-# navigator/widgets/shell/main_menu/main_menu.nml:536
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "quickrun.ini redagavimas: komandos, kurias vykdo Ctrl+Shift+F1–F10"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "quickrun.ini redagavimas: komandos, kurias vykdo Ctrl+Shift+F1–F10"
+# navigator/widgets/shell/main_menu/main_menu.nml:538
 "E~x~tension file edit..." = "Redaguoti ~p~lėtinių failą..."
-# navigator/widgets/shell/main_menu/main_menu.nml:539
-"Edit extensions.ini: what Enter runs for each kind of file" = "extensions.ini redagavimas: ką Enter vykdo kiekvienam failo tipui"
 # navigator/widgets/shell/main_menu/main_menu.nml:540
+"Edit extensions.ini: what Enter runs for each kind of file" = "extensions.ini redagavimas: ką Enter vykdo kiekvienam failo tipui"
+# navigator/widgets/shell/main_menu/main_menu.nml:541
 "~H~ighlight file edit..." = "Redaguoti pa~r~yškinimo failą..."
-# navigator/widgets/shell/main_menu/main_menu.nml:542
-"Edit highlight.ini: which syntax colours which file" = "highlight.ini redagavimas: kuri sintaksė spalvina kurį failą"
 # navigator/widgets/shell/main_menu/main_menu.nml:543
+"Edit highlight.ini: which syntax colours which file" = "highlight.ini redagavimas: kuri sintaksė spalvina kurį failą"
+# navigator/widgets/shell/main_menu/main_menu.nml:544
 "Macro file e~d~it..." = "Redaguoti ~m~akrokomandų failą..."
-# navigator/widgets/shell/main_menu/main_menu.nml:545
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini redagavimas: redaktoriaus makrokomandos, siūlomos Ctrl+J 0"
 # navigator/widgets/shell/main_menu/main_menu.nml:546
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini redagavimas: redaktoriaus makrokomandos, siūlomos Ctrl+J 0"
+# navigator/widgets/shell/main_menu/main_menu.nml:547
 "~G~lobal menu definition..." = "~G~lobalaus meniu apibrėžtis..."
-# navigator/widgets/shell/main_menu/main_menu.nml:548
-"Edit the F2 user menu used everywhere" = "F2 naudotojo meniu, naudojamo visur, redagavimas"
 # navigator/widgets/shell/main_menu/main_menu.nml:549
+"Edit the F2 user menu used everywhere" = "F2 naudotojo meniu, naudojamo visur, redagavimas"
+# navigator/widgets/shell/main_menu/main_menu.nml:550
 "Local ~m~enu definition..." = "~V~ietinio meniu apibrėžtis..."
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"Edit this directory's own F2 user menu" = "Šio katalogo F2 naudotojo meniu redagavimas"
 # navigator/widgets/shell/main_menu/main_menu.nml:552
+"Edit this directory's own F2 user menu" = "Šio katalogo F2 naudotojo meniu redagavimas"
+# navigator/widgets/shell/main_menu/main_menu.nml:553
 "~V~iewers..." = "Peržiūr~o~s programos..."
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Edit viewers.ini: the external viewer for each kind of file" = "viewers.ini redagavimas: išorinė peržiūra kiekvienam failo tipui"
 # navigator/widgets/shell/main_menu/main_menu.nml:555
+"Edit viewers.ini: the external viewer for each kind of file" = "viewers.ini redagavimas: išorinė peržiūra kiekvienam failo tipui"
+# navigator/widgets/shell/main_menu/main_menu.nml:556
 "~E~ditors..." = "R~e~daktoriai..."
-# navigator/widgets/shell/main_menu/main_menu.nml:557
+# navigator/widgets/shell/main_menu/main_menu.nml:558
 "Edit editors.ini: the external editor for each kind of file" = "editors.ini redagavimas: išorinis redaktorius kiekvienam failo tipui"
-# navigator/widgets/shell/main_menu/main_menu.nml:559
+# navigator/widgets/shell/main_menu/main_menu.nml:560
 "~S~ave desktop" = "Įrašyti ~d~arbalaukį"
-# navigator/widgets/shell/main_menu/main_menu.nml:561
-"Keep the open windows, to have them back later" = "Atvertų langų išsaugojimas, kad vėliau juos būtų galima grąžinti"
 # navigator/widgets/shell/main_menu/main_menu.nml:562
+"Keep the open windows, to have them back later" = "Atvertų langų išsaugojimas, kad vėliau juos būtų galima grąžinti"
+# navigator/widgets/shell/main_menu/main_menu.nml:563
 "~L~oad desktop" = "Įke~l~ti darbalaukį"
-# navigator/widgets/shell/main_menu/main_menu.nml:564
+# navigator/widgets/shell/main_menu/main_menu.nml:565
 "Replace these windows with the ones last saved" = "Šių langų pakeitimas paskutiniais įrašytais"
-# navigator/widgets/shell/main_menu/main_menu.nml:566
+# navigator/widgets/shell/main_menu/main_menu.nml:567
 "C~o~lors..." = "~S~palvos..."
-# navigator/widgets/shell/main_menu/main_menu.nml:568
+# navigator/widgets/shell/main_menu/main_menu.nml:569
 "S~t~ore palette" = "Įraš~y~ti paletę"
-# navigator/widgets/shell/main_menu/main_menu.nml:570
-"Save the colours as a theme of your own" = "Spalvų įrašymas kaip savos temos"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
+"Save the colours as a theme of your own" = "Spalvų įrašymas kaip savos temos"
+# navigator/widgets/shell/main_menu/main_menu.nml:572
 "Lo~a~d palette" = "Įkel~t~i paletę"
-# navigator/widgets/shell/main_menu/main_menu.nml:573
-"Use colours saved in a file" = "Faile įrašytų spalvų naudojimas"
 # navigator/widgets/shell/main_menu/main_menu.nml:574
+"Use colours saved in a file" = "Faile įrašytų spalvų naudojimas"
+# navigator/widgets/shell/main_menu/main_menu.nml:575
 "~W~indow" = "~L~angas"
-# navigator/widgets/shell/main_menu/main_menu.nml:577
-"Arrange, switch between and close windows" = "Langų išdėstymas, perjungimas ir užvėrimas"
 # navigator/widgets/shell/main_menu/main_menu.nml:578
+"Arrange, switch between and close windows" = "Langų išdėstymas, perjungimas ir užvėrimas"
+# navigator/widgets/shell/main_menu/main_menu.nml:579
 "~T~ile" = "Išk~l~otinė"
-# navigator/widgets/shell/main_menu/main_menu.nml:580
+# navigator/widgets/shell/main_menu/main_menu.nml:581
 "C~a~scade" = "~K~askada"
-# navigator/widgets/shell/main_menu/main_menu.nml:586
-"Open another window on this editor's text" = "Dar vieno lango su šio redaktoriaus tekstu atvėrimas"
 # navigator/widgets/shell/main_menu/main_menu.nml:587
+"Open another window on this editor's text" = "Dar vieno lango su šio redaktoriaus tekstu atvėrimas"
+# navigator/widgets/shell/main_menu/main_menu.nml:588
 "Cl~o~se all" = "Užverti ~v~isus"
-# navigator/widgets/shell/main_menu/main_menu.nml:590
+# navigator/widgets/shell/main_menu/main_menu.nml:591
 "~S~ize/Move" = "~D~ydis/perkėlimas"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Move and size the window with the keyboard" = "Lango perkėlimas ir dydžio keitimas klaviatūra"
 # navigator/widgets/shell/main_menu/main_menu.nml:593
+"Move and size the window with the keyboard" = "Lango perkėlimas ir dydžio keitimas klaviatūra"
+# navigator/widgets/shell/main_menu/main_menu.nml:594
 "~Z~oom" = "Išdidin~t~i"
-# navigator/widgets/shell/main_menu/main_menu.nml:595
+# navigator/widgets/shell/main_menu/main_menu.nml:596
 "~N~ext" = "K~i~tas"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:598
 "~P~revious" = "~A~nkstesnis"
-# navigator/widgets/shell/main_menu/main_menu.nml:604
+# navigator/widgets/shell/main_menu/main_menu.nml:605
 "All the windows, to switch to one or close it" = "Visi langai, kad būtų galima pereiti į vieną ar jį užverti"
-# navigator/widgets/shell/main_menu/main_menu.nml:606
+# navigator/widgets/shell/main_menu/main_menu.nml:607
 "~B~ackground operation..." = "Operacija ~f~one..."
-# navigator/widgets/shell/main_menu/main_menu.nml:608
+# navigator/widgets/shell/main_menu/main_menu.nml:609
 "Bring back the progress box of a copy or an erase running in the background" = "Fone vykstančio kopijavimo ar šalinimo eigos lango grąžinimas"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Meniu parametrai"
@@ -3885,7 +3889,7 @@ flag = "LT"
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "Pavyzdžiui mtp://Phone/, dav://host/dir arba google-drive://you@gmail.com/"
 # navigator/widgets/drives/link_manager/link_manager.py:299
 "New" = "Naujas"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:755
+# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
 "Save" = "Įrašyti"
 # navigator/widgets/drives/link_manager/link_manager.py:360
 "Running" = "Veikia"
@@ -3967,17 +3971,17 @@ flag = "LT"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} ten pasikeitė nuo parsiuntimo. Perrašyti?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} pakeistas. Nusiųsti atgal į {place}?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:643, navigator/widgets/editor/edit_window/edit_window.py:1187 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1309 ...
 "Warning" = "Įspėjimas"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:400 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
 "Cannot write {path}: {error}" = "Nepavyksta įrašyti {path}: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "Nusiųsti"
 # navigator/widgets/editor/commands.py:139
 "Dupe" = "Dubl"
-# navigator/widgets/editor/commands.py:190, navigator/widgets/editor/commands.py:653
+# navigator/widgets/editor/commands.py:190, navigator/widgets/editor/commands.py:660
 "Block start" = "Bl.pradž"
-# navigator/widgets/editor/commands.py:196, navigator/widgets/editor/commands.py:659
+# navigator/widgets/editor/commands.py:196, navigator/widgets/editor/commands.py:666
 "Block end" = "Bl.galas"
 # navigator/widgets/editor/commands.py:202
 "Hide block" = "Slėpti"
@@ -3985,7 +3989,7 @@ flag = "LT"
 "Copy block" = "Kop.bl."
 # navigator/widgets/editor/commands.py:214
 "Move block" = "Perk.bl."
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:91
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
 "Indent" = "Įtrauka"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "Be įtr."
@@ -4056,122 +4060,130 @@ flag = "LT"
 # navigator/widgets/editor/commands.py:472
 "Soft wrap" = "Minkštas laužymas"
 # navigator/widgets/editor/commands.py:479
+"Split preview" = "Padalyta peržiūra"
+# navigator/widgets/editor/commands.py:486
 "Optimal fill" = "Optimalus užpildymas"
-# navigator/widgets/editor/commands.py:485
+# navigator/widgets/editor/commands.py:492
 "Current line highlight" = "Dabartinės eilutės paryškinimas"
-# navigator/widgets/editor/commands.py:491
+# navigator/widgets/editor/commands.py:498
 "Current column highlight" = "Dabartinio stulpelio paryškinimas"
-# navigator/widgets/editor/commands.py:497
+# navigator/widgets/editor/commands.py:504
 "Syntax highlight" = "Sintaksės paryškinimas"
-# navigator/widgets/editor/commands.py:505
+# navigator/widgets/editor/commands.py:512
 "Hidden characters" = "Paslėpti simboliai"
-# navigator/widgets/editor/commands.py:512, navigator/widgets/editor/file_type_menu.py:86
+# navigator/widgets/editor/commands.py:519, navigator/widgets/editor/file_type_menu.py:86
 "File type" = "Failo tipas"
-# navigator/widgets/editor/commands.py:520, navigator/widgets/editor/format_menu.py:88
+# navigator/widgets/editor/commands.py:527, navigator/widgets/editor/format_menu.py:88
 "Line endings" = "Eilučių pabaigos"
-# navigator/widgets/editor/commands.py:528, navigator/widgets/editor/file_editor/line_format.py:113, navigator/widgets/editor/format_menu.py:95 ...
+# navigator/widgets/editor/commands.py:535, navigator/widgets/editor/file_editor/line_format.py:113, navigator/widgets/editor/format_menu.py:95 ...
 "Encoding" = "Koduotė"
-# navigator/widgets/editor/commands.py:572
-"AutoBrackets" = "Automatiniai skliaustai"
 # navigator/widgets/editor/commands.py:579
-"Auto wrap" = "Automatinis laužymas"
+"AutoBrackets" = "Automatiniai skliaustai"
 # navigator/widgets/editor/commands.py:586
+"Auto wrap" = "Automatinis laužymas"
+# navigator/widgets/editor/commands.py:593
 "Justify on wrap" = "Lygiavimas laužiant"
-# navigator/widgets/editor/commands.py:592
-"Margins" = "Paraštės"
 # navigator/widgets/editor/commands.py:599
+"Margins" = "Paraštės"
+# navigator/widgets/editor/commands.py:606
 "Go to line" = "Eiti į eilutę"
-# navigator/widgets/editor/commands.py:605
+# navigator/widgets/editor/commands.py:612
 "Uppercase word" = "Žodis didžiosiomis"
-# navigator/widgets/editor/commands.py:611
+# navigator/widgets/editor/commands.py:618
 "Lowercase word" = "Žodis mažosiomis"
-# navigator/widgets/editor/commands.py:617
+# navigator/widgets/editor/commands.py:624
 "Capitalize word" = "Žodis iš didžiosios"
-# navigator/widgets/editor/commands.py:623
+# navigator/widgets/editor/commands.py:630
 "Uppercase line" = "Eilutė didžiosiomis"
-# navigator/widgets/editor/commands.py:629
+# navigator/widgets/editor/commands.py:636
 "Lowercase line" = "Eilutė mažosiomis"
-# navigator/widgets/editor/commands.py:635
+# navigator/widgets/editor/commands.py:642
 "Capitalize line" = "Eilutė iš didžiųjų"
-# navigator/widgets/editor/commands.py:641
+# navigator/widgets/editor/commands.py:648
 "Mark word" = "Žymėti žodį"
-# navigator/widgets/editor/commands.py:647
+# navigator/widgets/editor/commands.py:654
 "Mark line" = "Žymėti eilutę"
-# navigator/widgets/editor/commands.py:666
+# navigator/widgets/editor/commands.py:673
 "Place marker" = "Padėti žymę"
-# navigator/widgets/editor/commands.py:675
+# navigator/widgets/editor/commands.py:682
 "Go to marker" = "Eiti į žymę"
-# navigator/widgets/editor/commands.py:685
+# navigator/widgets/editor/commands.py:692
 "Macro" = "Macro"
-# navigator/widgets/editor/commands.py:691
+# navigator/widgets/editor/commands.py:698
 "Read block" = "Skaityti bloką"
-# navigator/widgets/editor/commands.py:697
+# navigator/widgets/editor/commands.py:704
 "Write block" = "Rašyti bloką"
-# navigator/widgets/editor/commands.py:703
+# navigator/widgets/editor/commands.py:710
 "Insert date" = "Įterpti datą"
-# navigator/widgets/editor/commands.py:709
-"Insert time" = "Įterpti laiką"
 # navigator/widgets/editor/commands.py:716
+"Insert time" = "Įterpti laiką"
+# navigator/widgets/editor/commands.py:723
 "Vertical blocks" = "Vertikalūs blokai"
-# navigator/widgets/editor/commands.py:718
+# navigator/widgets/editor/commands.py:725
 "Block" = "Blokas"
-# navigator/widgets/editor/commands.py:731
+# navigator/widgets/editor/commands.py:738
 "Redo" = "Grąžinti"
-# navigator/widgets/editor/commands.py:737
+# navigator/widgets/editor/commands.py:744
 "Open" = "Atvert"
-# navigator/widgets/editor/commands.py:743, navigator/widgets/viewer/commands.py:115
+# navigator/widgets/editor/commands.py:750, navigator/widgets/viewer/commands.py:115
 "Save as" = "Įr.kaip"
-# navigator/widgets/editor/commands.py:749
+# navigator/widgets/editor/commands.py:756
 "Save all" = "Įr.visus"
-# navigator/widgets/editor/commands.py:764, navigator/lib/config/keybindings.py
+# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Projekto medis"
-# navigator/widgets/editor/edit_window/edit_window.py:67, navigator/widgets/editor/file_editor/line_format.py:99
+# navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) {line} eilutėje negali būti įrašytas {encoding}"
-# navigator/widgets/editor/edit_window/edit_window.py:558
+# navigator/widgets/editor/edit_window/edit_window.py:571
 "Not for SmartPad" = "Ne SmartPad"
-# navigator/widgets/editor/edit_window/edit_window.py:1185
+# navigator/widgets/editor/edit_window/edit_window.py:573
+"Only for Markdown and HTML files" = "Tik Markdown ir HTML failams"
+# navigator/widgets/editor/edit_window/edit_window.py:1307
 "Untitled" = "Be pavadinimo"
-# navigator/widgets/editor/edit_window/edit_window.py:556, navigator/widgets/editor/file_editor/file_editor.py:810
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:810
 "No block is marked" = "Nepažymėtas joks blokas"
-# navigator/widgets/editor/edit_window/edit_window.py:703
+# navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "Kopijuoti bloką į"
-# navigator/widgets/editor/edit_window/edit_window.py:703
+# navigator/widgets/editor/edit_window/edit_window.py:825
 "File ~N~ame" = "Failo ~v~ardas"
-# navigator/widgets/editor/edit_window/edit_window.py:778
+# navigator/widgets/editor/edit_window/edit_window.py:900
 "Paste from File" = "Įdėti iš failo"
-# navigator/widgets/editor/edit_window/edit_window.py:778
+# navigator/widgets/editor/edit_window/edit_window.py:900
 "~P~aste from" = "Į~d~ėti iš"
-# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
 "Open a File" = "Failo atvėrimas"
-# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "Įrašyti failą kaip"
-# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "Į~r~ašyti failą kaip"
-# navigator/widgets/editor/edit_window/edit_window.py:184
+# navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:186, navigator/widgets/editor/edit_window/edit_window.py:188
+# navigator/widgets/editor/edit_window/edit_window.py:618
+"Drag to resize the preview" = "Vilkite peržiūros dydžiui keisti"
+# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+"Double-click to split them evenly" = "Dvigubai spustelėkite tolygiai padalinti"
+# navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "Redagavimas - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:644, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "Failas {name}\njau yra.\nPerrašyti?"
-# navigator/widgets/editor/edit_window/edit_window.py:999
+# navigator/widgets/editor/edit_window/edit_window.py:1121
 "Print {n} line?" = ["Spausdinti {n} eilutę?", "Spausdinti {n} eilutes?", "Spausdinti {n} eilučių?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1007
+# navigator/widgets/editor/edit_window/edit_window.py:1129
 "Cannot print: {error}" = "Nepavyksta spausdinti: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:382
+# navigator/widgets/editor/edit_window/edit_window.py:395
 "Confirm file save" = "Failo įrašymo patvirtinimas"
-# navigator/widgets/editor/edit_window/edit_window.py:914, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "Ieškoma eilutė nerasta"
-# navigator/widgets/editor/edit_window/edit_window.py:920, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Informacija"
-# navigator/widgets/editor/edit_window/edit_window.py:920
+# navigator/widgets/editor/edit_window/edit_window.py:1042
 "{n} replace made" = ["Atliktas {n} pakeitimas", "Atlikti {n} pakeitimai", "Atlikta {n} pakeitimų"]
-# navigator/widgets/editor/edit_window/edit_window.py:1064, navigator/widgets/editor/project_window/project_window.py:251, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "Nepavyksta atverti {path}: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:671
+# navigator/widgets/editor/edit_window/edit_window.py:793
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "Failas {name}\npažymėtas tik skaitymui.\nVis tiek keisti?"
-# navigator/widgets/editor/edit_window/edit_window.py:1188
+# navigator/widgets/editor/edit_window/edit_window.py:1310
 "File {name} was modified. Save?" = "Failas {name} pakeistas. Įrašyti?"
-# navigator/widgets/editor/edit_window/edit_window.py:383
+# navigator/widgets/editor/edit_window/edit_window.py:396
 "Save file {name}?" = "Įrašyti failą {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Šiai operacijai reikia vertikalių blokų"
@@ -4257,65 +4269,69 @@ flag = "LT"
 "~S~ave with encoding" = "Į~r~ašyti su koduote"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "Failo rašymas"
-# navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/option_items.py:133
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:109, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:111
+# navigator/widgets/editor/option_items.py:128
 "Img" = "Pav"
-# navigator/widgets/editor/option_items.py:113, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:115
-"RST" = "RST"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
-"Text" = "Tekstas"
-# navigator/widgets/editor/option_items.py:89
-"Insert or overwrite" = "Įterpimas ar perrašymas"
-# navigator/widgets/editor/option_items.py:91
-"Indent new lines automatically" = "Naujų eilučių automatinė įtrauka"
-# navigator/widgets/editor/option_items.py:96, navigator/widgets/editor/option_items.py:133
-"Wrap" = "Lauž"
-# navigator/widgets/editor/option_items.py:96
-"Wrap lines at the right margin" = "Eilučių laužymas ties dešine paraštė"
-# navigator/widgets/editor/option_items.py:97
-"Brk" = "Skl"
-# navigator/widgets/editor/option_items.py:97
-"Close brackets automatically" = "Automatinis skliaustų uždarymas"
-# navigator/widgets/editor/option_items.py:98, navigator/widgets/editor/option_items.py:134
-"Hi" = "Sin"
-# navigator/widgets/editor/option_items.py:98, navigator/widgets/editor/option_items.py:134
-"Highlight the syntax" = "Sintaksės paryškinimas"
-# navigator/widgets/editor/option_items.py:99, navigator/widgets/editor/option_items.py:135
-"Show hidden characters" = "Paslėptų simbolių rodymas"
-# navigator/widgets/editor/option_items.py:133, navigator/settings.py
-"Wrap long lines" = "Ilgų eilučių laužymas"
-# navigator/widgets/editor/option_items.py:88
-"Ovr" = "Prr"
-# navigator/widgets/editor/option_items.py:88
-"Ins" = "Įtr"
-# navigator/widgets/editor/option_items.py:90
-"Line or column blocks" = "Eilučių ar stulpelių blokai"
-# navigator/widgets/editor/option_items.py:95
-"Tab types tab characters" = "Tab rašo tabuliacijas"
-# navigator/widgets/editor/option_items.py:101, navigator/widgets/editor/option_items.py:138
-"File type for highlighting" = "Failo tipas paryškinimui"
 # navigator/widgets/editor/option_items.py:132
+"RST" = "RST"
+# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+"Text" = "Tekstas"
+# navigator/widgets/editor/option_items.py:101
+"Insert or overwrite" = "Įterpimas ar perrašymas"
+# navigator/widgets/editor/option_items.py:103
+"Indent new lines automatically" = "Naujų eilučių automatinė įtrauka"
+# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
+"Wrap" = "Lauž"
+# navigator/widgets/editor/option_items.py:108
+"Wrap lines at the right margin" = "Eilučių laužymas ties dešine paraštė"
+# navigator/widgets/editor/option_items.py:109
+"Brk" = "Skl"
+# navigator/widgets/editor/option_items.py:109
+"Close brackets automatically" = "Automatinis skliaustų uždarymas"
+# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
+"Hi" = "Sin"
+# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
+"Highlight the syntax" = "Sintaksės paryškinimas"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
+"Show hidden characters" = "Paslėptų simbolių rodymas"
+# navigator/widgets/editor/option_items.py:150, navigator/settings.py
+"Wrap long lines" = "Ilgų eilučių laužymas"
+# navigator/widgets/editor/option_items.py:100
+"Ovr" = "Prr"
+# navigator/widgets/editor/option_items.py:100
+"Ins" = "Įtr"
+# navigator/widgets/editor/option_items.py:102
+"Line or column blocks" = "Eilučių ar stulpelių blokai"
+# navigator/widgets/editor/option_items.py:107
+"Tab types tab characters" = "Tab rašo tabuliacijas"
+# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+"File type for highlighting" = "Failo tipas paryškinimui"
+# navigator/widgets/editor/option_items.py:149
 "View as text, hex or dump" = "Peržiūra kaip tekstas, hex ar iškeltis"
-# navigator/widgets/editor/option_items.py:136
+# navigator/widgets/editor/option_items.py:153
 "Character encoding" = "Simbolių koduotė"
-# navigator/widgets/editor/option_items.py:142
+# navigator/widgets/editor/option_items.py:159
 "Show the markup rendered" = "Atvaizduoto žymėjimo rodymas"
-# navigator/widgets/editor/option_items.py:94, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:126
+# navigator/widgets/editor/option_items.py:115
+"Split" = "Pad"
+# navigator/widgets/editor/option_items.py:143
 "Hex" = "Hex"
-# navigator/widgets/editor/option_items.py:126
+# navigator/widgets/editor/option_items.py:143
 "Dump" = "Iškelt"
-# navigator/widgets/editor/project_window/project_window.py:110
+# navigator/widgets/editor/preview_view/preview_view.py:138
+"Too large to render" = "Per didelis atvaizduoti"
+# navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "Projektas - {name}"
-# navigator/widgets/editor/project_window/project_window.py:471
+# navigator/widgets/editor/project_window/project_window.py:482
 "Drag to resize the tree" = "Vilkite medžio dydžiui keisti"
-# navigator/widgets/editor/project_window/project_window.py:471
+# navigator/widgets/editor/project_window/project_window.py:482
 "Double-click to reset its width" = "Dvigubai spustelėkite atkurti jo plotį"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "ACL įrašo keitimas"
@@ -5043,8 +5059,6 @@ flag = "LT"
 "a name cannot hold a /" = "varde negali būti /"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "Vilkite skydelių dydžiui keisti"
-# navigator/widgets/manager/manager/sides.py:280
-"Double-click to split them evenly" = "Dvigubai spustelėkite tolygiai padalinti"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "Failų tvarkytuvė {left},{right}"
 # navigator/widgets/manager/manager/undo_trash.py:300
