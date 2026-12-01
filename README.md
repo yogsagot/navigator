@@ -42,6 +42,8 @@ juris@juris-dev:~/development/navigator$
 </details>
 <!-- screenshot:end -->
 
+<!-- Install: hidden until the first release is deployed; remove this comment's markers to show it.
+
 ## Install
 
 Navigator needs Python 3.12 or later, on Linux or another POSIX system.
@@ -100,6 +102,8 @@ Every run-time dependency is pure Python. Four optional extras add more:
 Some features use programs you may already have: 7-Zip, `unrar`, `unsquashfs`, `zstd`, `docker`, `podman`, `adb`,
 `rclone`, `gpg`, `age`, `ffprobe`, `gio` or KDE's `kioclient`. A menu entry that needs a missing program is greyed,
 and it names what to install.
+
+-->
 
 ## Quick start
 
