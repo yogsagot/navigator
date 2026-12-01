@@ -1,6 +1,11 @@
-# Navigator project
+# Navigator
 
-Navigator (or nav) is a faithful recreation of the iconic DOS Navigator two-panel file manager for modern POSIX terminals.
+**DOS Navigator, the two-panel file manager, recreated faithfully for modern POSIX terminals.**
+
+Navigator (`nav`) brings back the desktop of overlapping windows from 1990s DOS Navigator, over a console that is
+always there behind it (`Ctrl+O`). Its menus, panels, viewer, editor, dialogs, key bindings and colour palettes are
+transcribed from the original Pascal source. Around that core it reaches what a file manager needs today: servers and
+cloud storage, containers and phones, archives of every common kind, PDFs and pictures, and sixty-three languages.
 
 <!-- screenshot:begin -->
 ![Navigator, 80x24](https://raw.githubusercontent.com/yogsagot/navigator/master/docs/screenshot.svg)
@@ -37,48 +42,214 @@ juris@juris-dev:~/development/navigator$
 </details>
 <!-- screenshot:end -->
 
-It consists of three parts:
+## Install
 
-- **navkit** - the application core library.
-    - defines Application class that holds async event-loop and orchestrates widget render on ANSI terminal
-    - handles ANSI terminal - cell render, terminal events, keyboard and mouse events
-    - defines a screen buffer where all the widgets render their contents and which is rendered to terminal on demand
-    - defines Widget abstract class that has its own render() method that renders to screen buffer
-    - defines observable attributes on widgets that when changed trigger update of other widget attributes that
-      reference them
-    - defines css-like style sheet library and style lookup engine (`*.nss` files)
-- **navml** - custom markup language and widget library
-    - defines a custom markup language in *.nml files heavily inspired by QML and Kivy frameworks – QML for the
-      architecture, Kivy for the syntax, so blocks are made by indentation, and lines carry no semicolons
-    - defines an *.nml file parser that translates it into a node graph suitable for python class code-generator
-    - defines a python class code-generator that traverses node graph from parser
-    - lets a component be written as markup, as python, or as both -- a widget class generated from `*.nml` and a
-      hand-written module of event handlers are two halves of one class, and either half may be absent
-    - keeps an event handler written in markup to a single line taking one argument, always named `event`, and always
-      consuming the event it handles -- anything longer, or a handler that lets the event through, is a method in the
-      hand-written half that the markup line calls, so a document stays a description of a tree
-    - extends python's import machinery so that one `import` yields the component whichever way it was written, and
-      the hand-written half never has to name the generated one
-    - defines a widget library modelled on Borland's TurboVision: windows, dialogs, buttons, static text, labels,
-      input lines, check boxes, radio buttons, scroll bars and list viewers. Its widgets, their parts and their
-      states are transcribed from DOS Navigator's own colour table rather than invented, so every one of the eleven
-      themes already knows what colour they are.
-- **navigator** or nav - two panel file manager application
-    - defines a Manager window that has two panels with file listings
-      -- or, with Alt+F12, Miller columns from the root down to the directory browsed, and a preview
-    - defines View and Edit file windows
-    - performs file operations over the selected files in the manager
-    - uses file system handlers that enable file operations over ssh, smb, in zip files, etc.
-    - defines a flexible plugin system to expand core functionality with third party plugins
-    - carefully recreates the look and feel of classic DOS Navigator by Ritlabs
-    - Falling blocks game from late Soviet Union
+Navigator needs Python 3.12 or later, on Linux or another POSIX system.
 
-Run `nav --help` for the options; `--theme NAME` picks one of the twenty-five colour schemes, and `--list-themes`
-names them: eleven from DOS Navigator's own palettes, and fourteen modern ones -- `ember`, `nord`, `gruvbox`,
-`tokyo-night`, `one-dark`, `kanagawa` and `phosphor` dark, `paper`, `solarized-light`, `gruvbox-light`,
-`everforest-light`, `catppuccin-latte`, `one-light` and `sepia` light.
-`nav --edit FILE` (`-e`, repeatable) opens files in the editor at the start, as DOS Navigator did with the
-files named on its command line.
+```sh
+pipx install navigator-fm        # or: pip install navigator-fm
+nav
+```
 
-Copy and paste depend on your terminal and on a small clipboard tool being installed; [docs/en/clipboard.md](docs/en/clipboard.md)
-explains the keys and how to set them up.
+**Debian 13+, Ubuntu 24.04+**: a signed apt repository keeps it up to date.
+
+```sh
+sudo install -m 0755 -d /usr/share/keyrings
+sudo curl -fsSL -o /usr/share/keyrings/navigator-fm-archive-keyring.gpg \
+    https://yogsagot.github.io/navigator/navigator-fm-archive-keyring.gpg
+
+sudo tee /etc/apt/sources.list.d/navigator-fm.sources > /dev/null <<'EOF'
+Types: deb
+URIs: https://yogsagot.github.io/navigator/deb
+Suites: stable
+Components: main
+Architectures: all amd64 arm64
+Signed-By: /usr/share/keyrings/navigator-fm-archive-keyring.gpg
+EOF
+
+sudo apt update && sudo apt install navigator-fm
+```
+
+**Fedora 39+, RHEL/Alma/Rocky 10+**: a signed dnf repository.
+
+```sh
+sudo rpm --import https://yogsagot.github.io/navigator/navigator-fm-archive-keyring.asc
+
+sudo tee /etc/yum.repos.d/navigator-fm.repo > /dev/null <<'EOF'
+[navigator-fm]
+name=Navigator file manager
+baseurl=https://yogsagot.github.io/navigator/rpm
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=https://yogsagot.github.io/navigator/navigator-fm-archive-keyring.asc
+EOF
+
+sudo dnf install navigator-fm
+```
+
+Every run-time dependency is pure Python. Four optional extras add more:
+
+| Extra | Adds |
+|---|---|
+| `navigator-fm[sftp]` | SSH/SFTP connections (paramiko) |
+| `navigator-fm[smb]` | Windows shares (smbprotocol) |
+| `navigator-fm[keyring]` | Saving passwords in the desktop keyring |
+| `navigator-fm[images]` | Every kind of picture in the viewer on kitty and sixel terminals (Pillow) |
+
+Some features use programs you may already have: 7-Zip, `unrar`, `unsquashfs`, `zstd`, `docker`, `podman`, `adb`,
+`rclone`, `gpg`, `age`, `ffprobe`, `gio` or KDE's `kioclient`. A menu entry that needs a missing program is greyed,
+and it names what to install.
+
+## Quick start
+
+```sh
+nav                              # both panels on the current directory
+nav ~/src /tmp                   # left and right
+nav -e notes.txt                 # open a file in the editor at the start
+nav sftp://user@host/var/log     # a side on a server (also ftp://, smb://, s3://)
+nav --theme nord                 # one of 25 colour schemes; --list-themes names them
+```
+
+| Key | What it does |
+|---|---|
+| `Tab` | Switch between the panels |
+| `Enter` | Go into a directory or archive, or open a file |
+| `F3` / `F4` | View / edit the file |
+| `F5` / `F6` | Copy / rename or move |
+| `F7` / `F8` | Make a directory / erase |
+| `F10` | DOS Navigator's menu, with every command and its key |
+| `Alt+Shift+P` | Find any command by typing part of its name |
+| `Ctrl+O` | Show the console behind the windows |
+| `F1` | Help on whatever you are doing |
+| `Alt+X` | Quit |
+
+Typing goes to the command line, and `Enter` runs the command in your own shell. Copy and paste depend on your
+terminal and a clipboard tool; [Copy and paste](https://github.com/yogsagot/navigator/blob/master/docs/en/clipboard.md)
+explains how to set them up.
+
+## What it does
+
+**[Panels](https://github.com/yogsagot/navigator/blob/master/docs/en/panels.md)**: brief, detailed and list views;
+Miller columns with a preview (`Alt+F12`); quick view (`Ctrl+Q`) and the information panel; tagging, quick search,
+filters and masks; find file with replace in files; find duplicates; panelize; directory history and bookmarks;
+[directory trees](https://github.com/yogsagot/navigator/blob/master/docs/en/trees.md) and an ncdu-style directory
+sizes view. Panels refresh when the directory changes on disk.
+
+**[File operations](https://github.com/yogsagot/navigator/blob/master/docs/en/file-operations.md)**: copy, move,
+rename and multi-rename, symbolic and hard links, and erase, all run in the background with `Ctrl+Z` undo; the
+freedesktop Trash; attributes with ACLs, extended attributes and file flags; split and combine; UU encoding;
+checksums; encryption with GnuPG or age; text encoding conversion. A step refused for lack of permission can be
+[done again as root](https://github.com/yogsagot/navigator/blob/master/docs/en/as-root.md) through sudo or pkexec.
+
+**[Places other than the disk](https://github.com/yogsagot/navigator/blob/master/docs/en/drives.md)**: a panel can
+show:
+
+- [archives](https://github.com/yogsagot/navigator/blob/master/docs/en/archives.md), entered with `Enter`: ZIP, TAR
+  in every compression, 7Z, RAR, Debian and RPM packages, CPIO, SquashFS and AppImages
+- servers over SFTP, FTP/FTPS, SMB and S3, with a
+  [link manager](https://github.com/yogsagot/navigator/blob/master/docs/en/connections.md), saved links, host-key
+  checks and port forwards
+- the inside of running Docker or Podman containers, and Android devices over `adb`
+- any of rclone's seventy-odd remotes: Google Drive, OneDrive, Dropbox and more
+- whatever GVfs or KDE's KIO reach (MTP phones, WebDAV and others); volumes can be mounted and ejected, and disk
+  images attached
+
+`Utilities > Remote shell` opens a shell on the server, in the container or on the device.
+
+**[Viewer](https://github.com/yogsagot/navigator/blob/master/docs/en/viewer.md)** (`F3`): text, hex and dump views,
+wrapping, code pages, and regex search on a background thread. It shows Markdown, reStructuredText, HTML and PDF as
+laid-out pages, and JSON, YAML, TOML and XML as a collapsible data tree. dBase, SQLite and CSV files open as tables.
+On kitty and sixel terminals it draws pictures as pictures.
+
+**[Editor](https://github.com/yogsagot/navigator/blob/master/docs/en/editor.md)** (`F4`): DOS Navigator's editor,
+with WordStar block keys, find and replace, margins, syntax highlighting for hundreds of languages, a live preview
+beside Markdown and HTML, and [macros](https://github.com/yogsagot/navigator/blob/master/docs/en/macros.md). Files
+round-trip byte for byte. *File > Projects* opens a tree of a project's files beside tabs of open files.
+
+**[Console and command line](https://github.com/yogsagot/navigator/blob/master/docs/en/console.md)**: one shell lives
+on through the whole session, so `cd`, variables and aliases persist. It has Tab completion, command and directory
+histories (atuin too), commands in windows of their own, and scrollback behind the panels.
+
+**[Compare](https://github.com/yogsagot/navigator/blob/master/docs/en/compare.md)**: compare two directories and
+synchronize them recursively, or compare two files side by side.
+
+**[Utilities](https://github.com/yogsagot/navigator/blob/master/docs/en/utilities.md)**: a
+[calculator](https://github.com/yogsagot/navigator/blob/master/docs/en/calculator.md) with DN's classic face and
+simple, scientific and programmer's faces; a process list with a tree and signals; services for systemd, OpenRC,
+runit and SysVinit; a system monitor; a calendar in many calendar systems; a character table; SmartPad; the
+environment editor; and DOS Navigator's own falling-blocks
+[game](https://github.com/yogsagot/navigator/blob/master/docs/en/game.md).
+
+**[Windows](https://github.com/yogsagot/navigator/blob/master/docs/en/windows.md)**: overlapping, movable,
+resizable windows with a window list, tile and cascade. You can open several file managers, viewers and editors,
+save the desktop and restore it. Mouse support throughout.
+
+**[Make it yours](https://github.com/yogsagot/navigator/blob/master/docs/en/customizing.md)**:
+
+- 25 colour schemes: eleven decoded from DOS Navigator's own palettes, and fourteen modern ones (ember, nord,
+  gruvbox, tokyo-night, one-dark, kanagawa, phosphor, paper, solarized-light, catppuccin-latte, sepia...), each
+  editable in *Options > Colors*
+- every key rebindable, with default, WordStar, DN 1.51 and Emacs sets
+- an F2 [user menu and file associations](https://github.com/yogsagot/navigator/blob/master/docs/en/user-menu.md)
+- ASCII, Unicode or Nerd Font glyphs, with file-type icons
+- [settings](https://github.com/yogsagot/navigator/blob/master/docs/en/settings.md) for nearly everything
+
+**Languages**: the interface speaks sixty-three languages, and Help is written in English, Latvian, Russian,
+Hebrew, Arabic, Japanese and Chinese. Hebrew and Arabic mirror the whole screen right to left.
+
+## Gallery
+
+<table>
+<tr>
+<td width="50%"><img src="https://raw.githubusercontent.com/yogsagot/navigator/master/docs/en/shots/miller.svg" alt="Miller columns with a preview of the file under the cursor"><br>Miller columns (<code>Alt+F12</code>)</td>
+<td width="50%"><img src="https://raw.githubusercontent.com/yogsagot/navigator/master/docs/en/shots/editor-preview.svg" alt="The editor with a Markdown file and its live preview beside it"><br>The editor, with Markdown preview</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/yogsagot/navigator/master/docs/en/shots/viewer.svg" alt="The viewer showing a text file"><br>The viewer (<code>F3</code>)</td>
+<td><img src="https://raw.githubusercontent.com/yogsagot/navigator/master/docs/en/shots/compare-files.svg" alt="Two files compared side by side"><br>Compare files</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/yogsagot/navigator/master/docs/en/shots/link-manager.svg" alt="The link manager listing saved SSH connections"><br>The link manager (<code>Alt+F11</code>)</td>
+<td><img src="https://raw.githubusercontent.com/yogsagot/navigator/master/docs/en/shots/calculator-scientific.svg" alt="The scientific calculator"><br>The calculator (<code>Ctrl+F6</code>)</td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/yogsagot/navigator/master/docs/en/shots/process-list.svg" alt="The process list with CPU and memory columns"><br>Process list</td>
+<td><img src="https://raw.githubusercontent.com/yogsagot/navigator/master/docs/screenshot-zh.svg" alt="Navigator's desktop in Chinese"><br>The same desktop in Chinese</td>
+</tr>
+</table>
+
+## Help
+
+`F1` opens a help window on whatever you are doing. Its pages are Markdown files you can also read here:
+[docs/en](https://github.com/yogsagot/navigator/blob/master/docs/en/README.md).
+
+## How it's built
+
+Navigator is pure Python in three layers, each depending only on the one below:
+
+- **navkit** is the application core: one asyncio loop, the tty with the kitty keyboard protocol and mouse, a
+  diffing screen renderer, reactive attributes, widgets, focus and commands, a CSS-like `.nss` stylesheet engine,
+  a SQLite model layer, and the console that runs programs on a pty it owns (through pyte).
+- **navml** is a markup language for widgets (`.nml`: QML's architecture with Kivy's indented syntax), compiled to
+  Python by `python -m navml build`, and a Turbo Vision-style widget library: windows, dialogs, menus, controls,
+  layouts, trees and histories.
+- **navigator** is the file manager built on them.
+
+## Development
+
+```sh
+python3.12 -m venv venv
+./venv/bin/pip install -r requirements.txt -r requirements-dev.txt
+./venv/bin/python -m navigator                              # run from the checkout
+./venv/bin/python -m pytest                                 # the test suite
+./venv/bin/python -m navml build navkit navml navigator     # regenerate code after editing any .nml (--check verifies)
+./venv/bin/python tools/screenshot.py                       # repaint the screenshots
+```
+
+`CLAUDE.md` and the skills under `.claude/skills/` describe every subsystem and the rules a change must keep.
+
+## License
+
+MIT. DOS Navigator was created by RIT Research Labs; Navigator is an independent recreation and is not affiliated
+with them.
