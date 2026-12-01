@@ -144,6 +144,10 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
 - See what a terminal sends while it is in Navigator's modes (raw, mouse, bracketed paste, kitty flags):
   `./venv/bin/python tools/keyprobe.py [--legacy] [--no-mouse]`, `q` twice or Ctrl+C quits -- the way to find out whether a key
   the terminal binds for itself (Ctrl+Shift+V) arrives as a paste or as a key
+- Build the website (Help's pages as static HTML in Navigator's look, `navigator-website` skill):
+  `./venv/bin/python tools/website/build.py [--base-url https://navigatorfm.org/]` into `build/site/`; `--check`
+  exits 1 on a broken link or anchor (a test builds two languages). The release workflow publishes it on gh-pages,
+  and so does `.github/workflows/site.yml` (by hand, or on a push changing `docs/` or `tools/website/`)
 - Regenerate the screenshots: `./venv/bin/python tools/screenshot.py` paints each scene headless (pinned
   directory, clock and console). The README's writes `docs/screenshot.svg` plus the text copy between the README's
   `<!-- screenshot:begin/end -->` markers; Help's are cropped and written twice, `docs/en/shots/NAME.svg` and `.ans`
@@ -282,6 +286,7 @@ Each was found by running something, not by reasoning; the owning skill has the 
 | `navigator-kio` | KDE's KIO/Solid commands (`kioclient`, `solid-hardware6`, `ktraderclient6`, `kstart`, kio-fuse over `dbus-send`): the same four features as `navigator-gio` |
 | `navigator-drives` | `Location`/`Drive`, SFTP, archives and the in-memory drive, sessions, credentials, `UseFile`, SSH link, Disconnect, the *Link* box, what still needs the disk |
 | `navigator-viewer` | F3 viewer and Ctrl+Q quick view |
+| `navigator-website` | `tools/website/build.py`: Help's pages as a static site in Navigator's look, `palette.css` from `default.nss`, relative links, the site's own pages, publishing on gh-pages |
 | `navigator-help` | F1 Help: `HelpWindow`/`HelpViewer`, Markdown pages under `docs/en/` (one directory a language), the Markdown subset, links and topic ids, screenshots as `.svg` + `.ans`, the `$help-*` colours |
 | `navigator-editor` | F4 editor |
 | `navigator-projects` | File > Projects: `ProjectWindow` (tree, divider, tabs over one swapped `FileEditor`), navml's `TabStrip`, `ProjectTree`, the `Project` record |

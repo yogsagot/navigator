@@ -10,7 +10,8 @@ topic the keyboard's dialog or window names, else on the contents page. Every di
 *What is left* below has the rest.
 
 **A departure from DN, asked for**: DN compiled `.hlp` files (`DN.HLP`, `hcXxx` contexts). Here help is Markdown under
-`docs/`, because the same files are readable on GitHub, can become a website, and are rendered in-app by the
+`docs/`, because the same files are readable on GitHub, are the website (`tools/website/`, the `navigator-website`
+skill), and are rendered in-app by the
 viewer's Markdown reading (`navigator/lib/viewer/markdown.py`, a pure `render(bytes, width) -> Layout`).
 
 ## Files

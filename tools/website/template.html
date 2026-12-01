@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="$lang" dir="$dir" class="$font_class">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$title - Navigator</title>
+<meta name="description" content="$description">
+<meta name="color-scheme" content="light">
+$head
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="${assets}palette.css">
+<link rel="stylesheet" href="${assets}site.css">
+<script src="${assets}site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">$title</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="$home" title="Navigator">≡</a>
+    <a href="$contents">$menu_contents</a>
+    <a href="$install">$menu_install</a>
+    <a href="$github" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary>$menu_language</summary>
+      <ul class="menubox">
+$languages
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary>$menu_font</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> $font_system</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> $font_vga</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ $tree_title</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="$tree_title">
+    <div class="frame">
+      <p class="caption">$tree_title</p>
+      <div class="scroll">
+      <ul class="tree" dir="$dir">
+$tree
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="$text_lang" dir="$text_dir">
+    <div class="frame">
+      <h1 class="caption">$title</h1>
+$note<article>
+$body
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="$github" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+$keybar
+</footer>
+</body>
+</html>

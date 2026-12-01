@@ -1,0 +1,798 @@
+#!/usr/bin/env python3
+"""Build Navigator's website: Help's Markdown pages under ``docs/`` as a plain
+static HTML site that looks like Navigator itself (the ``navigator-website``
+skill).
+
+    ./venv/bin/python tools/website/build.py [--out build/site]
+        [--base-url https://navigatorfm.org/] [--language CODE]... [--check]
+
+Every link the site writes is relative, so one build serves at a domain's root
+(navigatorfm.org) and under a path (yogsagot.github.io/navigator/) alike;
+``--base-url`` only names the canonical address, for ``<link rel=canonical>``,
+the language alternates and ``sitemap.xml``.
+
+The colours are read from ``navigator/styles/themes/default.nss`` at every
+build (``assets/palette.css``), so the site follows the palette; the Markdown
+is the subset Help renders, with heading anchors made by Help's own ``slug``.
+
+``--check`` builds into a temporary directory and exits 1 when a link or an
+anchor leads nowhere, a picture has no alt text, or a heading's anchor differs
+from the one Help gives it.
+"""
+
+from __future__ import annotations
+
+import argparse
+import html
+import os
+import re
+import shutil
+import string
+import sys
+import tempfile
+from dataclasses import dataclass, field
+from html.parser import HTMLParser
+from pathlib import Path, PurePosixPath
+from urllib.parse import quote, unquote
+
+ROOT = Path(__file__).resolve().parents[2]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from markdown_it import MarkdownIt  # noqa: E402
+from markdown_it.token import Token  # noqa: E402
+from pygments import highlight  # noqa: E402
+from pygments.formatters import HtmlFormatter  # noqa: E402
+from pygments.lexers import get_lexer_by_name  # noqa: E402
+from pygments.util import ClassNotFound  # noqa: E402
+
+from navkit import style as _style  # noqa: E402
+from navkit.capabilities import VGA_PALETTE  # noqa: E402
+from navkit.stylesheet import variables_in  # noqa: E402
+from navigator.lib.viewer import markdown as help_markdown  # noqa: E402
+from navigator.lib.viewer.layout import slug  # noqa: E402
+
+HERE = Path(__file__).resolve().parent
+DOCS = ROOT / "docs"
+PALETTE = ROOT / "navigator" / "styles" / "themes" / "default.nss"
+DEFAULT_OUT = ROOT / "build" / "site"
+GITHUB = "https://github.com/yogsagot/navigator"
+
+#: The file a built site carries so that a later build may empty the directory:
+#: a directory without it is somebody's, and is refused.
+MARKER = ".navigator-site"
+
+#: What the release workflow keeps beside the site on gh-pages: the apt and dnf
+#: repositories and their keys.  The site may never write these names.
+#: The two fonts a visitor chooses between in the Font menu: the system's
+#: monospace, or the IBM VGA's own 8x16 (static/fonts/, CC BY-SA 4.0, which
+#: every page credits).  --font says which a first visit shows.
+FONTS = ("system", "vga")
+VGA_FONT = "WebPlus_IBM_VGA_8x16.woff"
+
+RESERVED = {"deb", "rpm", "navigator-fm-archive-keyring.asc", "navigator-fm-archive-keyring.gpg", ".nojekyll"}
+
+
+@dataclass(frozen=True)
+class Language:
+    code: str
+    name: str  # in itself
+    rtl: bool
+    contents: str
+    install: str
+    language: str
+    help: str
+    previous: str
+    next: str
+    untranslated: str
+    font: str = "Font"
+    font_system: str = "System monospace"
+    font_vga: str = "VGA 8x16"
+
+
+LANGUAGES = [
+    Language("en", "English", False, "Contents", "Install", "Language", "Help", "Previous", "Next",
+             "This page has not been translated yet; it is shown in English.",
+             "Font", "System monospace", "VGA 8x16"),
+    Language("lv", "Latviešu", False, "Saturs", "Instalēšana", "Valoda", "Palīdzība", "Iepriekšējā", "Nākamā",
+             "Šī lapa vēl nav iztulkota; tā ir parādīta angliski.",
+             "Fonts", "Sistēmas vienplatuma", "VGA 8x16"),
+    Language("ru", "Русский", False, "Содержание", "Установка", "Язык", "Справка", "Назад", "Далее",
+             "Эта страница ещё не переведена; она показана на английском.",
+             "Шрифт", "Системный моноширинный", "VGA 8x16"),
+    Language("he", "עברית", True, "תוכן", "התקנה", "שפה", "עזרה", "הקודם", "הבא",
+             "דף זה עדיין לא תורגם; הוא מוצג באנגלית.",
+             "גופן", "גופן המערכת ברוחב קבוע", "VGA 8x16"),
+    Language("ar", "العربية", True, "المحتويات", "التثبيت", "اللغة", "مساعدة", "السابق", "التالي",
+             "لم تُترجم هذه الصفحة بعد؛ وهي معروضة بالإنجليزية.",
+             "الخط", "خط النظام الثابت العرض", "VGA 8x16"),
+    Language("ja", "日本語", False, "目次", "インストール", "言語", "ヘルプ", "前へ", "次へ",
+             "このページはまだ翻訳されていないため、英語で表示しています。",
+             "フォント", "システムの等幅フォント", "VGA 8x16"),
+    Language("zh", "中文", False, "目录", "安装", "语言", "帮助", "上一页", "下一页",
+             "此页面尚未翻译，以英文显示。",
+             "字体", "系统等宽字体", "VGA 8x16"),
+]
+BY_CODE = {language.code: language for language in LANGUAGES}
+ENGLISH = BY_CODE["en"]
+
+#: A key as the key bar and the menus caption it, which a page writes in inline
+#: code: shown as a key cap rather than as code.
+KEY = re.compile(
+    r"^(?:(?:Ctrl|Alt|Shift)\+)*"
+    r"(?:F\d{1,2}|Tab|Enter|Esc|Ins|Del|Home|End|PgUp|PgDn|Space|Backspace|Up|Down|Left|Right|Gray [-+*/])$"
+    r"|^(?:(?:Ctrl|Alt|Shift)\+)+.$"
+)
+
+_SVG_SIZE = re.compile(rb'<svg[^>]*?\swidth="(\d+)"[^>]*?\sheight="(\d+)"')
+_COMMENT = re.compile(r"<!--.*?-->", re.S)
+_SCHEME = re.compile(r"^[a-z][a-z0-9+.-]*:", re.I)
+
+
+# -- the palette -----------------------------------------------------------------------------------------------
+
+_COLOUR_NAMES = {
+    name.lower(): getattr(_style, name)
+    for name in ("BLACK", "RED", "GREEN", "BROWN", "BLUE", "MAGENTA", "CYAN", "LIGHT_GRAY", "DARK_GRAY",
+                 "LIGHT_RED", "LIGHT_GREEN", "YELLOW", "LIGHT_BLUE", "LIGHT_MAGENTA", "LIGHT_CYAN", "WHITE")
+}
+
+
+def palette_css(sheet: Path = PALETTE) -> str:
+    """Every colour *sheet* defines as a CSS custom property: ``$panel-bg:
+    dark_gray`` becomes ``--panel-bg: #555555``, a name meaning the value the
+    VGA's DAC held (``VGA_PALETTE``), as the screenshots paint it."""
+    raw = variables_in(sheet.read_text(encoding="utf-8"))
+    lines = [f"/* Generated by tools/website/build.py from {sheet.relative_to(ROOT)}; do not edit. */", ":root {"]
+    for name in raw:
+        value, seen = raw[name], {name}
+        while value.startswith("$") and value[1:] in raw and value[1:] not in seen:
+            seen.add(value[1:])
+            value = raw[value[1:]]
+        value = value.strip().lower()
+        if re.fullmatch(r"#[0-9a-f]{6}", value):
+            colour = value
+        elif value in _COLOUR_NAMES:
+            r, g, b = VGA_PALETTE[_COLOUR_NAMES[value]]
+            colour = f"#{r:02x}{g:02x}{b:02x}"
+        else:
+            continue
+        lines.append(f"  --{name}: {colour};")
+    lines.append("}")
+    return "\n".join(lines) + "\n"
+
+
+# -- pages -----------------------------------------------------------------------------------------------------
+
+@dataclass
+class Page:
+    language: Language
+    name: PurePosixPath  # the page under docs/CODE/, or under pages/ for the site's own
+    source: Path
+    out: PurePosixPath  # where it is written, under the site
+    fallback: bool = False  # English text standing in for a missing translation
+    site: bool = False  # one of the site's own pages (pages/), not Help's
+    title: str = ""
+    body: str = ""
+    anchors: list[str] = field(default_factory=list)
+
+
+def out_of(language: Language, name: PurePosixPath) -> PurePosixPath:
+    """Where Help's page *name* of *language* is written: ``README.md`` is the
+    directory's ``index.html``, any other ``x.md`` is ``x.html``."""
+    stem = "index" if name.name == "README.md" else name.stem
+    return PurePosixPath(language.code) / name.parent / f"{stem}.html"
+
+
+def relative(target: PurePosixPath | str, page: PurePosixPath) -> str:
+    """*target*, a path under the site's root, as a link from the page written at *page*."""
+    target = str(target)
+    directory = str(page.parent) if str(page.parent) != "." else ""
+    result = os.path.relpath(target or ".", directory or ".")
+    if target.endswith("/") and not result.endswith("/"):
+        result += "/"
+    return result
+
+
+def help_pages(language: Language) -> list[Page]:
+    """Every page of Help in *language*: English's tree, a page the
+    translation lacks standing in English."""
+    english = DOCS / "en"
+    pages = []
+    for source in sorted(english.rglob("*.md")):
+        name = PurePosixPath(source.relative_to(english).as_posix())
+        own = DOCS / language.code / name
+        pages.append(Page(language, name, own if own.is_file() else source, out_of(language, name),
+                          fallback=not own.is_file()))
+    return pages
+
+
+@dataclass
+class Contents:
+    """The *Contents* section of a language's ``README.md``: groups of pages, as the tree shows them."""
+    title: str
+    groups: list[tuple[str | None, list[tuple[str, str]]]]  # (group caption, [(page caption, page.md)])
+
+
+def parser() -> MarkdownIt:
+    """Help's Markdown: CommonMark, GFM tables and strikethrough, no raw HTML."""
+    return MarkdownIt("commonmark", {"html": False}).enable(["table", "strikethrough"])
+
+
+def text_of(inline: Token) -> str:
+    """What an inline token reads as, markup gone."""
+    parts = []
+    for child in inline.children or ():
+        if child.type in ("text", "code_inline"):
+            parts.append(child.content)
+        elif child.type in ("softbreak", "hardbreak"):
+            parts.append(" ")
+    return "".join(parts)
+
+
+def contents_of(language: Language) -> Contents:
+    """The contents page's last section, read as groups: a paragraph is a
+    group's caption, the list after it its pages; a list with no paragraph
+    before it holds pages of no group."""
+    source = DOCS / language.code / "README.md"
+    if not source.is_file():
+        source = DOCS / "en" / "README.md"
+    tokens = parser().parse(_COMMENT.sub("", source.read_text(encoding="utf-8")))
+    title = next(text_of(tokens[i + 1]) for i, t in enumerate(tokens) if t.type == "heading_open" and t.tag == "h1")
+    last = max(i for i, t in enumerate(tokens) if t.type == "heading_open" and t.tag == "h2")
+    groups: list[tuple[str | None, list[tuple[str, str]]]] = []
+    caption: str | None = None
+    depth = 0
+    i = tokens.index(next(t for t in tokens[last:] if t.type == "heading_close"), last) + 1
+    while i < len(tokens):
+        token = tokens[i]
+        if token.type == "paragraph_open" and depth == 0:
+            caption = text_of(tokens[i + 1]).rstrip().rstrip(":：").strip()
+        elif token.type == "bullet_list_open":
+            if depth == 0:
+                groups.append((caption, []))
+                caption = None
+            depth += 1
+        elif token.type == "bullet_list_close":
+            depth -= 1
+        elif token.type == "inline" and depth == 1 and tokens[i - 1].type == "paragraph_open":
+            children = token.children or []
+            for k, child in enumerate(children):
+                if child.type == "link_open":
+                    href = child.attrGet("href") or ""
+                    words = []
+                    for inner in children[k + 1:]:
+                        if inner.type == "link_close":
+                            break
+                        words.append(inner.content)
+                    groups[-1][1].append(("".join(words), unquote(href)))
+                    break
+        i += 1
+    return Contents(title, groups)
+
+
+def order_of(language: Language, pages: list[Page]) -> list[Page]:
+    """*pages* in the contents' order: the contents page, then each page as
+    it is listed, then any page no list names."""
+    by_name = {str(page.name): page for page in pages}
+    ordered = [by_name["README.md"]]
+    for _, items in contents_of(language).groups:
+        for _, href in items:
+            page = by_name.get(href.partition("#")[0])
+            if page is not None and page not in ordered:
+                ordered.append(page)
+    return ordered + [page for page in pages if page not in ordered]
+
+
+# -- rendering -------------------------------------------------------------------------------------------------
+
+@dataclass
+class Env:
+    page: Page
+    assets: set[tuple[Path, PurePosixPath]]  # (file on disk, where it goes in the site)
+    taken: dict[str, int] = field(default_factory=dict)
+
+
+def rewrite(href: str, env: Env, *, image: bool = False) -> str:
+    """A link or a picture of the page, as the site's file it names, relative to the page."""
+    page = env.page
+    if _SCHEME.match(href) or href.startswith("#"):
+        return href
+    path, hash_, anchor = href.partition("#")
+    path = unquote(path)
+    if path.startswith("/"):  # a site page's link from the site's root
+        target = PurePosixPath(path.lstrip("/"))
+        if image:
+            env.assets.add((HERE / "static" / target.relative_to("assets") if target.parts[0] == "assets"
+                            else ROOT / target, target))
+        return quote(relative(str(target) + ("/" if path.endswith("/") else ""), page.out)) + hash_ + anchor
+    if page.site:
+        raise ValueError(f"{page.source}: link {href!r} should start with / (the site's root)")
+    if path.endswith(".md"):  # another page of Help, in the page's own language
+        target = out_of(page.language, (page.name.parent / path))
+        target = PurePosixPath(os.path.normpath(target))
+        return quote(relative(target, page.out)) + hash_ + anchor
+    # a picture or a file: where the page's text came from, English for a fallback
+    source = (page.source.parent / path).resolve()
+    target = PurePosixPath(source.relative_to(DOCS).as_posix())
+    env.assets.add((source, target))
+    return quote(relative(target, page.out)) + hash_ + anchor
+
+
+def _asset_on_disk(href: str, env: Env) -> Path | None:
+    """The file a picture's *href* names, already collected by an earlier mention."""
+    path = unquote(href.partition("#")[0])
+    if _SCHEME.match(path):
+        return None
+    if path.startswith("/"):
+        target = PurePosixPath(path.lstrip("/"))
+        return HERE / "static" / target.relative_to("assets") if target.parts[0] == "assets" else ROOT / target
+    return (env.page.source.parent / path).resolve()
+
+
+def _heading_open(self, tokens, idx, options, env: Env):
+    token = tokens[idx]
+    anchor = slug(text_of(tokens[idx + 1]), env.taken)
+    env.page.anchors.append(anchor)
+    return f'<{token.tag} id="{html.escape(anchor)}">'
+
+
+def _heading_close(self, tokens, idx, options, env: Env):
+    anchor = env.page.anchors[-1]
+    return f'<a class="anchor" href="#{quote(anchor)}" aria-hidden="true">§</a></{tokens[idx].tag}>\n'
+
+
+def _link_open(self, tokens, idx, options, env: Env):
+    token = tokens[idx]
+    href = token.attrGet("href") or ""
+    token.attrSet("href", rewrite(href, env))
+    if _SCHEME.match(href) and not href.startswith("mailto:"):
+        token.attrSet("rel", "noopener")
+        token.attrSet("class", "external")
+    return self.renderToken(tokens, idx, options, env)
+
+
+_SVG_OPEN = re.compile(r"<svg\b([^>]*)>")
+
+
+def inline_svg(disk: Path, alt: str) -> str:
+    """A screenshot from ``tools/screenshot.py``, written into the page rather
+    than linked: an ``<img>``'s SVG is a sealed document, which the page's
+    stylesheet cannot reach and which may not load the page's fonts, so only an
+    inline one follows the Font menu (``site.css``, ``svg.shot``).  Its cells
+    stay where ``textLength`` pins them whatever the font.  It is labelled with
+    the alt text, as an image, and carries its width for the stylesheet to
+    scale it with the text's cell (``--w``)."""
+    text = _COMMENT.sub("", disk.read_text(encoding="utf-8"))
+    opening = _SVG_OPEN.search(text)
+    if opening is None:
+        raise ValueError(f"{disk}: no <svg> element")
+    found = _SVG_SIZE.search(opening.group(0).encode())
+    width = found.group(1).decode() if found else "0"
+    label = html.escape(alt)
+    tag = (f'<svg{opening.group(1)} class="shot" role="img" aria-label="{label}" style="--w: {width}"'
+           f' preserveAspectRatio="xMinYMin meet"><title>{label}</title>')
+    return text[:opening.start()] + tag + text[opening.end():].rstrip() + "\n"
+
+
+def _image(self, tokens, idx, options, env: Env):
+    token = tokens[idx]
+    source = token.attrGet("src") or ""
+    alt = self.renderInlineAsText(token.children or [], options, env)
+    if not alt.strip():
+        raise ValueError(f"{env.page.source}: a picture without alt text: {source}")
+    disk = _asset_on_disk(source, env)
+    if disk is not None and disk.suffix == ".svg":
+        if not disk.is_file():
+            raise FileNotFoundError(f"{env.page.source}: {source} is missing")
+        return inline_svg(disk, alt)
+    src = rewrite(source, env, image=True)
+    return f'<img src="{html.escape(src)}" alt="{html.escape(alt)}" loading="lazy" decoding="async">'
+
+
+def _fence(self, tokens, idx, options, env: Env):
+    token = tokens[idx]
+    language = (token.info or "").strip().split()[0] if token.info else ""
+    try:
+        lexer = get_lexer_by_name(language) if language else None
+    except ClassNotFound:
+        lexer = None
+    if lexer is None:
+        code = html.escape(token.content)
+    else:
+        code = highlight(token.content, lexer, HtmlFormatter(nowrap=True))
+    return f'<pre class="code" dir="ltr"><code>{code}</code></pre>\n'
+
+
+def _code_inline(self, tokens, idx, options, env: Env):
+    content = tokens[idx].content
+    if KEY.match(content):
+        return f"<kbd>{html.escape(content)}</kbd>"
+    return f"<code>{html.escape(content)}</code>"
+
+
+def _table_open(self, tokens, idx, options, env: Env):
+    return '<div class="table">' + self.renderToken(tokens, idx, options, env)
+
+
+def _table_close(self, tokens, idx, options, env: Env):
+    return self.renderToken(tokens, idx, options, env) + "</div>\n"
+
+
+def renderer() -> MarkdownIt:
+    md = parser()
+    for name, rule in (("heading_open", _heading_open), ("heading_close", _heading_close),
+                       ("link_open", _link_open), ("image", _image), ("fence", _fence),
+                       ("code_block", _fence), ("code_inline", _code_inline),
+                       ("table_open", _table_open), ("table_close", _table_close)):
+        md.add_render_rule(name, rule)
+    return md
+
+
+def render(page: Page, assets: set[tuple[Path, PurePosixPath]], languages: list[Language] | None = None) -> None:
+    """Fill *page*'s title and body.  The first ``#`` heading is the window's
+    title, so it is taken out of the body (its anchor is still the title's)."""
+    md = renderer()
+    env = Env(page, assets)
+    text = _COMMENT.sub("", page.source.read_text(encoding="utf-8"))
+    if languages is not None:  # a site page's list of the manual's languages: the ones built
+        text = text.replace("{{languages}}", "\n".join(
+            f"- [{language.name}](/{language.code}/index.html)" for language in languages))
+    tokens = md.parse(text)
+    for i, token in enumerate(tokens):
+        if token.type == "heading_open" and token.tag == "h1":
+            page.title = text_of(tokens[i + 1])
+            page.anchors.append(slug(page.title, env.taken))
+            del tokens[i:i + 3]
+            break
+    page.body = md.renderer.render(tokens, md.options, env)
+
+
+# -- the frame around a page -----------------------------------------------------------------------------------
+
+TEMPLATE = string.Template((HERE / "template.html").read_text(encoding="utf-8"))
+
+
+def hot(caption: str) -> str:
+    """A menu caption with its first letter in the hot-key colour, as DN's menu bar paints it."""
+    return f'<span class="hot">{html.escape(caption[:1])}</span>{html.escape(caption[1:])}'
+
+
+def tree_html(language: Language, current: Page | None, pages: dict[str, Page],
+              here: PurePosixPath | None = None) -> str:
+    """The contents as a tree, drawn as ``DirectoryTree`` draws one: each
+    row's connectors written out, the page shown open to its sections."""
+    contents = contents_of(language)
+    rows: list[str] = []
+    here = here or (current.out if current else PurePosixPath(language.code) / "index.html")
+
+    def row(prefix: str, caption: str, href: str | None, kind: str, selected: bool = False) -> None:
+        classes = kind + (" selected" if selected else "")
+        if language.rtl:  # a mirrored screen draws the connectors mirrored (navkit-bidi's FLIP)
+            prefix = prefix.translate(_MIRRORED)
+        lines = f'<span class="lines" aria-hidden="true">{html.escape(prefix)}</span>'
+        if href is None:
+            label = f'<span class="label">{html.escape(caption)}</span>'
+        else:
+            current_attribute = ' aria-current="page"' if selected else ""
+            label = f'<a class="label" href="{html.escape(href)}"{current_attribute}>{html.escape(caption)}</a>'
+        rows.append(f'<li class="{classes}">{lines}{label}</li>')
+
+    readme = pages["README.md"]
+    row("", contents.title, relative(readme.out, here), "root", current is readme)
+
+    def page_rows(prefix: str, last: bool, caption: str, href: str) -> None:
+        name = href.partition("#")[0]
+        page = pages.get(name)
+        if page is None:
+            return
+        open_ = current is page
+        row(prefix + ("└─" if last else "├─"), caption, relative(page.out, here), "page", open_)
+        if open_:
+            sections = [(anchor, text) for anchor, text in page_sections(page)]
+            for k, (anchor, text) in enumerate(sections):
+                row(prefix + ("  " if last else "│ ") + ("└─" if k == len(sections) - 1 else "├─"), text,
+                    "#" + quote(anchor), "section")
+
+    groups = contents.groups
+    for g, (caption, items) in enumerate(groups):
+        last_group = g == len(groups) - 1
+        if caption is None:
+            for k, (title, href) in enumerate(items):
+                page_rows("", last_group and k == len(items) - 1, title, href)
+            continue
+        row("└─" if last_group else "├─", caption, None, "group")
+        inner = "  " if last_group else "│ "
+        for k, (title, href) in enumerate(items):
+            page_rows(inner, k == len(items) - 1, title, href)
+    return "\n".join(rows)
+
+
+_MIRRORED = str.maketrans("├└┌", "┤┘┐")
+
+_SECTION = re.compile(r'<h2 id="([^"]+)">(.*?)<a class="anchor"', re.S)
+
+
+def page_sections(page: Page) -> list[tuple[str, str]]:
+    """The ``##`` sections of a rendered page: (anchor, caption)."""
+    return [(html.unescape(anchor), html.unescape(re.sub(r"<[^>]+>", "", caption)))
+            for anchor, caption in _SECTION.findall(page.body)]
+
+
+def write_page(out: Path, page: Page, *, language: Language, tree: str, previous: Page | None,
+               following: Page | None, alternates: dict[str, PurePosixPath], base_url: str | None,
+               menu: dict[str, PurePosixPath] | None = None, font: str = "system") -> None:
+    """*alternates* are the same page in other languages (hreflang); *menu*,
+    what the Language menu offers, is those or else each language's contents."""
+    here = page.out
+
+    def link(target: PurePosixPath | str) -> str:
+        return html.escape(relative(target, here))
+
+    contents = PurePosixPath(language.code) / "index.html"
+    head = []
+    if base_url:
+        canonical = base_url + str(here).removesuffix("index.html")
+        head.append(f'<link rel="canonical" href="{html.escape(canonical)}">')
+    for code, target in alternates.items():
+        url = (base_url + str(target).removesuffix("index.html")) if base_url else relative(target, here)
+        head.append(f'<link rel="alternate" hreflang="{code}" href="{html.escape(url)}">')
+    languages = "\n".join(
+        f'<li><a href="{link(target)}" lang="{code}"'
+        f'{" aria-current=\"true\"" if code == language.code else ""}>{html.escape(BY_CODE[code].name)}</a></li>'
+        for code, target in (menu or alternates).items()
+    )
+    note = ""
+    if page.fallback:
+        note = f'<p class="note" lang="{language.code}">{html.escape(language.untranslated)}</p>\n'
+    keys = [("1", language.help, link(contents), "contents")]
+    keys.append(("2", language.install, link("install/index.html"), "install"))
+    if previous is not None:
+        keys.append(("3", language.previous, link(previous.out), "previous"))
+    if following is not None:
+        keys.append(("4", language.next, link(following.out), "next"))
+    keybar = "\n".join(
+        f'<a href="{href}" data-key="F{number}" rel="{rel}"><span class="key">{number}</span>{html.escape(caption)}</a>'
+        if rel in ("previous", "next") else
+        f'<a href="{href}" data-key="F{number}"><span class="key">{number}</span>{html.escape(caption)}</a>'
+        for number, caption, href, rel in keys
+    )
+    text_language = ENGLISH if page.fallback or page.site else language
+    rendered = TEMPLATE.substitute(
+        lang=language.code,
+        dir="rtl" if language.rtl else "ltr",
+        text_lang=text_language.code,
+        text_dir="rtl" if text_language.rtl else "ltr",
+        font_class=font,
+        menu_font=hot(language.font),
+        font_system=html.escape(language.font_system),
+        font_vga=html.escape(language.font_vga),
+        title=html.escape(page.title),
+        description=html.escape(description_of(page)),
+        assets=link("assets/") ,
+        head="\n".join(head),
+        home=link("index.html"),
+        menu_contents=hot(language.contents),
+        contents=link(contents),
+        menu_install=hot(language.install),
+        install=link("install/index.html"),
+        github=GITHUB,
+        menu_language=hot(language.language),
+        languages=languages,
+        tree_title=html.escape(language.contents),
+        tree=tree,
+        note=note,
+        body=page.body,
+        keybar=keybar,
+    )
+    target = out / here
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(rendered, encoding="utf-8")
+
+
+def description_of(page: Page) -> str:
+    """The page's first paragraph as plain text, for search engines' snippets."""
+    found = re.search(r"<p>(.*?)</p>", page.body, re.S)
+    text = re.sub(r"<[^>]+>", "", found.group(1)) if found else page.title
+    text = " ".join(html.unescape(text).split())
+    return text if len(text) <= 200 else text[:197].rsplit(" ", 1)[0] + "..."
+
+
+# -- the site --------------------------------------------------------------------------------------------------
+
+def prepare(out: Path) -> None:
+    """Empty *out* for a build, refusing a directory no build made."""
+    if out.exists() and any(out.iterdir()):
+        if not (out / MARKER).is_file():
+            sys.exit(f"{out} is not empty and no build made it (no {MARKER}); refusing to empty it")
+        shutil.rmtree(out)
+    out.mkdir(parents=True, exist_ok=True)
+    (out / MARKER).write_text("Written by tools/website/build.py; the whole directory is replaced by the next build.\n")
+
+
+def build(out: Path, languages: list[Language], base_url: str | None, font: str = "system") -> list[Page]:
+    if base_url and not base_url.endswith("/"):
+        base_url += "/"
+    prepare(out)
+    assets: set[tuple[Path, PurePosixPath]] = set()
+    written: list[Page] = []
+
+    # Help, in each language.
+    by_language: dict[str, list[Page]] = {}
+    for language in languages:
+        pages = help_pages(language)
+        for page in pages:
+            render(page, assets)
+        by_language[language.code] = order_of(language, pages)
+
+    english_tree_pages = {str(page.name): page for page in by_language.get("en", [])}
+    for language in languages:
+        ordered = by_language[language.code]
+        pages = {str(page.name): page for page in ordered}
+        for i, page in enumerate(ordered):
+            alternates = {code: PurePosixPath(code) / page.out.relative_to(language.code) for code in by_language}
+            write_page(out, page, language=language, tree=tree_html(language, page, pages),
+                       previous=ordered[i - 1] if i else None,
+                       following=ordered[i + 1] if i + 1 < len(ordered) else None,
+                       alternates=alternates, base_url=base_url, font=font)
+            written.append(page)
+
+    # The site's own pages, in English: the front page and Install.
+    first = languages[0]
+    tree_pages = english_tree_pages or {str(page.name): page for page in by_language[first.code]}
+    for name, where in (("index.md", PurePosixPath("index.html")), ("install.md", PurePosixPath("install/index.html"))):
+        page = Page(ENGLISH, PurePosixPath(name), HERE / "pages" / name, where, site=True)
+        render(page, assets, languages)
+        tree = tree_html(ENGLISH if "en" in by_language else first, None, tree_pages, where)
+        root_alternates = {code: PurePosixPath(code) / "index.html" for code in by_language}
+        write_page(out, page, language=ENGLISH, tree=tree, previous=None, following=None,
+                   alternates=root_alternates if name == "index.md" else {}, base_url=base_url,
+                   menu=root_alternates, font=font)
+        written.append(page)
+
+    # What the pages show, and what every page loads.
+    for disk, target in sorted(assets):
+        if not disk.is_file():
+            raise FileNotFoundError(f"{disk} is linked but missing")
+        (out / target).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(disk, out / target)
+    static = out / "assets"
+    static.mkdir(exist_ok=True)
+    for name in ("site.css", "site.js"):
+        shutil.copyfile(HERE / "static" / name, static / name)
+    (static / "fonts").mkdir(exist_ok=True)  # always: the Font menu can choose it on any page
+    for name in (VGA_FONT, "LICENSE.TXT"):
+        shutil.copyfile(HERE / "static" / "fonts" / name, static / "fonts" / name)
+    (static / "palette.css").write_text(palette_css(), encoding="utf-8")
+
+    write_not_found(out, base_url)
+    if base_url:
+        urls = "\n".join(f"  <url><loc>{html.escape(base_url + str(page.out).removesuffix('index.html'))}</loc></url>"
+                         for page in written)
+        (out / "sitemap.xml").write_text(
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "\n</urlset>\n",
+            encoding="utf-8")
+        (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base_url}sitemap.xml\n", encoding="utf-8")
+
+    clash = {path.name for path in out.iterdir()} & RESERVED
+    if clash:
+        sys.exit(f"the site wrote {sorted(clash)}, which gh-pages keeps for the package repositories")
+    return written
+
+
+def write_not_found(out: Path, base_url: str | None) -> None:
+    """``404.html``: served at whatever address was missing, so its links
+    cannot be relative -- they are the canonical site's, or the root's."""
+    root = base_url or "/"
+    (out / "404.html").write_text(f"""<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Not found - Navigator</title>
+<link rel="stylesheet" href="{root}assets/palette.css">
+<link rel="stylesheet" href="{root}assets/site.css">
+<body class="not-found">
+<main class="window dialog">
+<div class="frame"><h1 class="caption">Error</h1>
+<p>There is no such page.</p>
+<p class="buttons"><a class="button" href="{root}"><span class="hot">O</span>K</a></p>
+</div>
+</main>
+</body>
+</html>
+""", encoding="utf-8")
+
+
+# -- checking --------------------------------------------------------------------------------------------------
+
+class _Links(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.ids: set[str] = set()
+        self.refs: list[tuple[str, str]] = []
+        self.images_without_alt: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        values = dict(attrs)
+        if values.get("id"):
+            self.ids.add(values["id"] or "")
+        for name in ("href", "src"):
+            if values.get(name):
+                self.refs.append((tag, values[name] or ""))
+        if tag == "img" and not (values.get("alt") or "").strip():
+            self.images_without_alt.append(values.get("src") or "")
+
+
+def check(out: Path, pages: list[Page]) -> list[str]:
+    """What is wrong with the site built in *out*: links and anchors that lead
+    nowhere, pictures without alt text, and headings whose anchor is not the
+    one Help gives them."""
+    problems: list[str] = []
+    parsed: dict[Path, _Links] = {}
+    for file in out.rglob("*.html"):
+        links = _Links()
+        links.feed(file.read_text(encoding="utf-8"))
+        parsed[file] = links
+    for file, links in parsed.items():
+        if file.name == "404.html":
+            continue
+        where = file.relative_to(out)
+        for src in links.images_without_alt:
+            problems.append(f"{where}: picture {src} has no alt text")
+        for tag, ref in links.refs:
+            if _SCHEME.match(ref) or ref.startswith("//"):
+                continue
+            path, _, anchor = ref.partition("#")
+            target = (file.parent / unquote(path)).resolve() if path else file
+            if path.endswith("/") or target.is_dir():
+                target = target / "index.html"
+            if not target.is_file():
+                problems.append(f"{where}: {tag} {ref} leads nowhere")
+                continue
+            if anchor and target.suffix == ".html":
+                ids = parsed[target].ids if target in parsed else set()
+                if unquote(anchor) not in ids:
+                    problems.append(f"{where}: no #{unquote(anchor)} in {target.relative_to(out)}")
+    for page in pages:
+        if page.site:
+            continue
+        helps = set(help_markdown.render(page.source.read_bytes(), 80).anchors)
+        if set(page.anchors) != helps:
+            problems.append(f"{page.out}: anchors {sorted(set(page.anchors) ^ helps)} differ from Help's")
+    if not (out / "assets" / "fonts" / VGA_FONT).is_file():
+        problems.append(f"assets/fonts/{VGA_FONT} is missing")
+    return problems
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser_ = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    parser_.add_argument("--out", type=Path, default=DEFAULT_OUT, help="where to write the site (build/site)")
+    parser_.add_argument("--base-url", help="the canonical address the site is served at, such as "
+                                            "https://navigatorfm.org/ (canonical links and sitemap.xml)")
+    parser_.add_argument("--language", action="append", choices=[language.code for language in LANGUAGES],
+                         help="build only this language (repeatable); all seven by default")
+    parser_.add_argument("--font", choices=FONTS, default="system",
+                         help="the font a first visit shows (system by default); the Font menu switches, and remembers")
+    parser_.add_argument("--check", action="store_true",
+                         help="build into a temporary directory and exit 1 on a broken link or anchor")
+    args = parser_.parse_args(argv)
+    languages = [BY_CODE[code] for code in args.language] if args.language else LANGUAGES
+    if "en" not in [language.code for language in languages]:
+        languages = [ENGLISH, *languages]  # the site's own pages and every fallback are English
+    if args.check:
+        with tempfile.TemporaryDirectory() as scratch:
+            out = Path(scratch) / "site"
+            pages = build(out, languages, args.base_url, args.font)
+            problems = check(out, pages)
+        for problem in problems:
+            print(problem, file=sys.stderr)
+        print(f"{len(pages)} pages, {len(problems)} problems")
+        return 1 if problems else 0
+    pages = build(args.out, languages, args.base_url, args.font)
+    print(f"{len(pages)} pages written to {args.out}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

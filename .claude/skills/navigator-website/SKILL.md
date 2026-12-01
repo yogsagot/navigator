@@ -1,0 +1,93 @@
+---
+name: navigator-website
+description: Navigator's website -- tools/website/build.py turning Help's Markdown (docs/CODE/*.md, the F1 pages) into a static HTML site in Navigator's look (the VGA font, double frames, a file panel's tree for the contents, the Help window's colours, the menu bar and key bar), palette.css generated from default.nss, the site's own pages (tools/website/pages/: the front page and Install), relative links so one build serves navigatorfm.org and yogsagot.github.io/navigator/, --base-url, --check, and the release workflow publishing it on gh-pages beside the apt/dnf repositories. Use when changing the site's look, its generator, its own pages, or how it is published.
+---
+
+# The website
+
+**Help's pages are the site.** `tools/website/build.py` renders every page under `docs/CODE/` (seven languages, a
+missing translation standing in English with a note, as Help falls back) into a plain static site: no framework, no
+dependency beyond Navigator's own run-time ones (`markdown-it-py`, `pygments`) and Navigator itself.
+
+```
+./venv/bin/python tools/website/build.py                      # into build/site/ (gitignored)
+./venv/bin/python tools/website/build.py --base-url https://navigatorfm.org/   # + canonical links, sitemap.xml
+./venv/bin/python tools/website/build.py --language he        # one language (English always comes along)
+./venv/bin/python tools/website/build.py --check              # build in a temp dir; exit 1 on a broken link
+./venv/bin/python -m http.server -d build/site                # look at it
+```
+
+`tests/test_website.py` builds English and Hebrew and runs the same check (about a second).
+
+## Files
+
+- `build.py` -- the generator. `template.html` -- every page's frame (`string.Template`, so a literal `$` in it is
+  `$$`). `static/site.css`, `static/site.js` (the key bar's F1-F4 and F9, and the Font menu),
+  `static/fonts/` -- *PxPlus IBM VGA 8x16* (int10h.org, **CC BY-SA 4.0**: every page's footer credits it, and
+  must keep doing so).
+- `pages/index.md` (the front page, `/`) and `pages/install.md` (`/install/`): the site's own pages, in English.
+  Their links and pictures are written **from the site's root** (`/en/index.html`, `/docs/screenshot.svg`) and
+  made relative at build; `{{languages}}` is replaced by the list of the manual's built languages.
+  `install.md` replaced `packaging/linux/repo/index.html`, the repository's old one-page front.
+
+## Rules
+
+- **Every link the site writes is relative.** One build is served at navigatorfm.org's root and under
+  `/navigator/` on GitHub Pages; an absolute path would work on one and not the other. `--base-url` only names the
+  canonical address (`<link rel=canonical>`, `hreflang` alternates, `sitemap.xml`, `robots.txt`); both hosts build
+  with `https://navigatorfm.org/`, so GitHub's copy reads as the mirror. The one exception is `404.html`, which is
+  served at whatever address was missing: its links are the base URL's.
+- **One cell sets every size.** `--cell` (`site.css`) is the text's size and grows with the window (`clamp`: 15px
+  on a laptop, about 30px on a 4K screen); `rem`, `ch`, the frame lines (`--line`, a sixteenth of a cell;
+  `--double`), the shadows and the desktop's dots follow it, and a screenshot is drawn at its painted width times
+  `cell / 16` (`style="--w: WIDTH"` on its `<svg>`), so its letters stay the size of the page's. Nothing is sized in
+  fixed pixels.
+- **Two fonts, the visitor's choice.** The menu bar's *Font* menu switches between the system's monospace and the
+  bundled *PxPlus IBM VGA 8x16*: a class on `<html>` (`system`/`vga`) that `site.css` reads, kept in
+  `localStorage` (`navigator-font`) and put back by an inline script in `<head>` before the first paint. The menu
+  is `hidden` until `site.js` shows it, doing nothing without a script. `--font` only picks what a first visit
+  shows. The VGA font is copied into every build (the browser fetches it only when chosen) and credited in every
+  footer (CC BY-SA 4.0). With it the cell is 16px, or 32px from 2400px wide: the bitmap is sharp only at whole
+  multiples.
+- **Screenshots are inline SVG** (`inline_svg`), not `<img>`: an image's SVG is a sealed document the page's CSS
+  cannot reach and which may not load the page's web font, and the Font menu must change the screens too.
+  `site.css` gives their `<g font-family>` the page's `--font` (and 20px under `vga`, where the 8x16 glyph fills
+  `tools/screenshot.py`'s 10x20 cell so box lines join); `textLength` keeps every word on its cells whatever the
+  font. Each is `role="img"` with the alt text as `aria-label` and `<title>`. So no `shots/` is copied; a page
+  weighs its pictures (Settings is 1.3 MB, about 100 KB gzipped: serve with compression).
+- **The palette is read, never copied.** `assets/palette.css` is written at each build from
+  `navigator/styles/themes/default.nss`: every `$name` whose value is a colour becomes `--name`, a colour name
+  meaning `VGA_PALETTE`'s RGB as the screenshots paint it. `site.css` uses only those variables, in the roles
+  Navigator gives them: `$desktop-*` the background, `$bar-*` the menu bar, key bar and menus, the file panel's
+  (`$panel-*`, `$active-frame-*`, `$active-title-*`, `$tree-*`, `$cursor-*`, `$directory-*`, `$column-title-*`) the
+  contents tree, `$help-*` the page as F1 paints it, the editor's (`$editor-*`, `$keyword-*`) a code block.
+- **Anchors are Help's.** Headings get `navigator.lib.viewer.layout.slug` (GitHub's), and `--check` compares each
+  page's set with `navigator.lib.viewer.markdown.render(...).anchors`, so a link `x.md#slug` that works in F1 works
+  on the site. The page's `#` heading becomes the window's caption, not part of the body.
+- **The Markdown is Help's subset** (the `navigator-help` skill): CommonMark, tables, strikethrough, no raw HTML
+  (`html=False`; `<!-- -->` stripped first). Inline code that reads as a key (`` `Ctrl+O` ``, `KEY`) is a `<kbd>`.
+- **The tree is the contents page's last section**, read per language (`contents_of`): a paragraph is a group, the
+  list after it its pages, a list without one pages of no group; the current page is shown open to its `##`
+  sections. Connectors are written into each row, as `DirectoryTree` draws them; on a right-to-left page they are
+  mirrored (`├└` to `┤┘`). Pictures never mirror.
+- **`build.py` empties only a directory it made** (it carries `.navigator-site`) and **never writes `deb`, `rpm`,
+  the keyring files or `.nojekyll`** (`RESERVED`), which gh-pages keeps for the repositories.
+
+## Publishing
+
+- **GitHub Pages**: `release.yml`'s `publish-repo` job (step *Website and keys*) removes the site's own top-level
+  names from the restored `gh-pages` tree, builds into `build/site`, and copies it over: `deb/`, `rpm/` and the keys
+  stay as the repository scripts left them (`release-packaging`). So github.io carries the manual of the last
+  release.
+- **Without a release**: `.github/workflows/site.yml` (*Website*) runs by hand from the Actions tab, and on a push
+  to master that changes `docs/`, `tools/website/`, `default.nss` or the slug function -- so github.io can show
+  docs a release has not shipped yet. It runs `--check`, refuses while a release runs, then
+  `tools/website/publish-gh-pages.sh`: restores the published tree, replaces only the site's names, refuses if any
+  other file changed, commits one parentless commit (as the release does) and pushes it with
+  `--force-with-lease` on the commit it read, so a release publishing meanwhile wins and the site run fails
+  harmlessly. **Not release.yml's concurrency group**: GitHub cancels a pending run when another queues in the same
+  group, which could drop a queued release. The script works on a temporary directory with its own index, never
+  the checkout's; tried against a local bare repository (packages kept, stale pages gone, stale lease refused,
+  first publish).
+- **navigatorfm.org**: the user's own deploy script runs the same build and uploads `build/site/`.
+- The pictures, inlined, are most of the weight (about 6 MB of SVG a language, compressed well by gzip).

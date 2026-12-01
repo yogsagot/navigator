@@ -1,0 +1,60 @@
+name: Website
+
+# Rebuilds the website on gh-pages without a release (the navigator-website
+# skill): by hand from the Actions tab, or when a push to master changes what
+# the site is made of.  A release (release.yml) publishes it too, from the tag.
+#
+# gh-pages also carries the apt and dnf repositories, which only a release
+# writes; tools/website/publish-gh-pages.sh keeps them as they are and pushes
+# only over the commit it read, so a release that publishes meanwhile wins.
+on:
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - "docs/**"
+      - "tools/website/**"
+      - "navigator/styles/themes/default.nss"
+      - "navigator/lib/viewer/layout.py"
+      - ".github/workflows/site.yml"
+
+# Not release.yml's group: GitHub cancels a *pending* run when another queues in
+# the same group, which could drop a queued release.  Site runs only replace
+# each other -- the newest docs win.
+concurrency:
+  group: publish-site
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+
+      - name: Check the site
+        run: python tools/website/build.py --check
+
+      # A release writes the whole of gh-pages; publishing beside one would
+      # lose the race anyway (the lease), so wait for it rather than fail late.
+      - name: No release is publishing
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          busy=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow release.yml --limit 20 \
+                   --json status --jq '[.[] | select(.status != "completed")] | length')
+          if [ "$busy" != 0 ]; then
+            echo "::error::A release is running and will publish the site itself; run this again after it if needed."
+            exit 1
+          fi
+
+      - name: Publish on gh-pages
+        run: ./tools/website/publish-gh-pages.sh origin https://navigatorfm.org/

@@ -209,6 +209,14 @@ jobs:
           name: packages
           path: build/pkg/
 
+      # The website (tools/website/build.py) is built from this checkout, and
+      # needs Navigator's run-time dependencies: markdown-it-py and pygments,
+      # and navkit/navigator themselves for the palette and Help's anchors.
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+
       # The published site is the durable store: regenerating either index
       # requires every previously released file to be on disk, so the branch
       # is checked out and added to rather than rebuilt.  On the very first
@@ -258,7 +266,7 @@ jobs:
           EXPECT_AT_LEAST="$LIVE_DEBS" ./packaging/linux/repo/build-apt-repo.sh site build/pkg/*.deb
           EXPECT_AT_LEAST="$LIVE_RPMS" ./packaging/linux/repo/build-rpm-repo.sh site build/pkg/*.rpm
 
-      - name: Landing page and keys
+      - name: Website and keys
         run: |
           set -eu
           for key in navigator-fm-archive-keyring.asc navigator-fm-archive-keyring.gpg; do
@@ -270,7 +278,18 @@ jobs:
             fi
             cp "packaging/linux/repo/$key" "site/$key"
           done
-          cp packaging/linux/repo/index.html site/index.html
+          # The website is the site's front: Help's pages in every language,
+          # the landing page and Install (which replaced the repository's old
+          # one-page index.html).  Only the website's own names are replaced;
+          # deb/, rpm/ and the keys above are the repositories', and build.py
+          # refuses to write them.  Its links are relative, so it serves under
+          # /navigator/ as it does at navigatorfm.org's root, the canonical
+          # address its pages name.
+          rm -rf site/index.html site/404.html site/install site/assets site/docs \
+                 site/en site/lv site/ru site/he site/ar site/ja site/zh \
+                 site/sitemap.xml site/robots.txt site/.navigator-site
+          python tools/website/build.py --out build/site --base-url https://navigatorfm.org/
+          cp -r build/site/. site/
           # Pages would otherwise run Jekyll over the tree and drop the
           # directories whose names begin with an underscore, among others.
           touch site/.nojekyll
