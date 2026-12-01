@@ -620,8 +620,8 @@ greyed (`EditWindow.refusal`, `can_preview`) unless `preview_view.preview_format
   the editor's *current* lines (joined with `\n`, UTF-8) with `navigator.lib.viewer.markdown`/`html` on
   `Background("nav-edit-preview")`, `SETTLE` (0.15 s) after the last `revision`/path/width/glyph change, a
   generation number dropping late answers; over `RENDER_LIMIT` it says *Too large to render*. Painting is Help's
-  (`_laid_row`), looks F3's `_render_look`; styles `PreviewView::md.*`, and `PreviewView::token.*` sharing the
-  editor's token rules.
+  (`_laid_row`), looks F3's `_render_look`; styles `PreviewView::md.*`, and `PreviewView::token.*` sharing F3's
+  `FileViewer::token.*` rules, on the viewer's ground: the editor's ground made dosshell's headings white on white.
 - **It follows the text**: `editor.top` → `layout.row_for(line_starts[top])`. Its own scrolling (wheel, keys when
   focused) holds until the text's top line moves. The window's one vertical scroll bar stays on the frame and scrolls
   the text, the preview following.
