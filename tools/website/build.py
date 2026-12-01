@@ -568,6 +568,7 @@ def write_page(out: Path, page: Page, *, language: Language, tree: str, previous
         font_system=html.escape(language.font_system),
         font_vga=html.escape(language.font_vga),
         title=html.escape(page.title),
+        page_title=html.escape(page.title if page.title == "Navigator" else f"{page.title} - Navigator"),
         description=html.escape(description_of(page)),
         assets=link("assets/") ,
         head="\n".join(head),
