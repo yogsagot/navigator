@@ -17,7 +17,7 @@ file-per-language shape and drops the numbered ids. gettext was rejected on purp
   `flags()` (`{code: [meta] flag}`, two letters, English `GB`; a catalogue may have none, Kurmanji's, and its name shows alone) and `flag_emoji(region)`; Options > Interface puts
   the flag before each language's name at the Nerd glyph tier only (a departure, beside the icon gutter),
   `PLURAL_RULES` (en, lv and ltg (Latgalian: CLDR has none, it counts as Latvian does), ru/uk/be and hr/sr, pl, cs and sk, ro, lt, sl, fr/pt and hi/bn and fa/hy (fa_AF, Dari, takes fa's through its bare language), is/mk (`_one_but_eleven`: one for 1, 21, 31, 101, never 11), he, ar, ja/zh/ko and id/ms/vi/th (one form, no
-  plural); anything else -- de, es, it, tr, nl, sv, da, nb, fi, et, el, bg, hu, fil, ur, az, kk, uz, ka, gl, ca, eu, sq, ky, tk, tg, mn, ku, ne -- counts like English; Turkish,
+  plural); anything else -- de, es, it, tr, nl, sv, da, nb, fi, et, el, bg, hu, fil, ur, az, kk, uz, ka, gl, ca, eu, sq, ky, tk, tg, mn, ku, ne, sw -- counts like English; Turkish,
   Hungarian, Filipino, Bengali, Persian, Azerbaijani, Kazakh, Uzbek, Georgian, Kyrgyz, Turkmen, Tajik, Mongolian,
   Kurmanji and Nepali write both forms the same, a noun after a number staying as it is).
 - **Catalogues**: `navml/locales/<code>.toml` (the library's captions) and `navigator/locales/<code>.toml` (the
