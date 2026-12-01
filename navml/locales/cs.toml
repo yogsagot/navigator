@@ -593,7 +593,7 @@ flag = "CZ"
 "Vesak (Cambodia)" = "Vesak (Kambodža)"
 # navml/calendars.py:1689
 "Vesak (Thailand, Laos)" = "Vesak (Thajsko, Laos)"
-# navml/commands.py:30, navml/widgets/window/window.py:318
+# navml/commands.py:30, navml/widgets/tab_strip/tab_strip.py:210, navml/widgets/window/window.py:318
 "Close" = "Zavřít"
 # navml/commands.py:36, navml/widgets/window/window.py:320
 "Zoom" = "Zvětšit"
@@ -777,9 +777,9 @@ flag = "CZ"
 "All of it is selected" = "Vše už je vybráno"
 # navml/widgets/dialog/tab_view/tab_view.py:153
 "Tabs" = "Karty"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Earlier tabs" = "Předchozí karty"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Later tabs" = "Další karty"
 # navml/widgets/dialog/tree_view/tree_view.py:582
 "Next" = "Další"
@@ -787,6 +787,18 @@ flag = "CZ"
 "Menu" = "Menu"
 # navml/widgets/progress_bar/progress_bar.py:64
 "{done} of {total} done ({percent}%), {rest} to go" = "Hotovo {done} z {total} ({percent} %), zbývá {rest}"
+# navml/widgets/tab_strip/commands.py:19
+"Close tab" = "Zavřít kartu"
+# navml/widgets/tab_strip/commands.py:27
+"Close all tabs" = "Zavřít všechny karty"
+# navml/widgets/tab_strip/commands.py:34
+"Close other tabs" = "Zavřít ostatní karty"
+# navml/widgets/tab_strip/tab_strip.py:332
+"~C~lose" = "~Z~avřít"
+# navml/widgets/tab_strip/tab_strip.py:333
+"Close ~a~ll" = "Zavřít ~v~še"
+# navml/widgets/tab_strip/tab_strip.py:334
+"Close all ~b~ut this" = "Zavřít ~o~statní"
 # navml/widgets/window/window.py:340
 "A double click zooms, a drag moves" = "Dvojklik zvětší, tažení přesune"
 # navml/widgets/window/window.py:342

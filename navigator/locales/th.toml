@@ -49,7 +49,7 @@ flag = "TH"
 "~A~dd..." = "เพิ่ม(~A~)..."
 # navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:44, navigator/widgets/drives/links_dialog/links_dialog.nml:61
 "~E~dit..." = "แก้ไข(~E~)..."
-# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:253 ...
+# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:264 ...
 "~D~elete" = "ลบ(~D~)"
 # navigator/widgets/drives/host_key_query/host_key_query.nml:11
 "Unknown SSH host" = "โฮสต์ SSH ที่ไม่รู้จัก"
@@ -87,293 +87,293 @@ flag = "TH"
 "~S~ave in keyring" = "บันทึกใน keyring(~S~)"
 # navigator/widgets/drives/password_dialog/password_dialog.nml:34
 "Remember the password in the desktop's keyring, so it is not asked again" = "จำรหัสผ่านไว้ใน keyring ของเดสก์ท็อป จะได้ไม่ถามอีก"
-# navigator/widgets/editor/edit_window/edit_window.nml:228
+# navigator/widgets/editor/edit_window/edit_window.nml:239
 "~E~ditor" = "ตัวแก้ไข(~E~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:230
-"Editing, the file, search, paragraphs and blocks" = "การแก้ไข ไฟล์ การค้นหา ย่อหน้า และบล็อก"
-# navigator/widgets/editor/edit_window/edit_window.nml:235, navigator/widgets/editor/file_editor/mouse.py:63
-"~U~ndo" = "เลิกทำ(~U~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:236, navigator/widgets/editor/file_editor/mouse.py:64
-"R~e~do" = "ทำซ้ำ(~E~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:241
+"Editing, the file, search, paragraphs and blocks" = "การแก้ไข ไฟล์ การค้นหา ย่อหน้า และบล็อก"
+# navigator/widgets/editor/edit_window/edit_window.nml:246, navigator/widgets/editor/file_editor/mouse.py:63
+"~U~ndo" = "เลิกทำ(~U~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:247, navigator/widgets/editor/file_editor/mouse.py:64
+"R~e~do" = "ทำซ้ำ(~E~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:252
 "C~o~py to..." = "คัดลอกไปที่(~O~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:242
+# navigator/widgets/editor/edit_window/edit_window.nml:253
 "Write the block to a file" = "เขียนบล็อกลงไฟล์"
-# navigator/widgets/editor/edit_window/edit_window.nml:243
+# navigator/widgets/editor/edit_window/edit_window.nml:254
 "P~a~ste from..." = "วางจาก(~A~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:244
-"Insert a file's text at the cursor" = "แทรกข้อความของไฟล์ที่เคอร์เซอร์"
-# navigator/widgets/editor/edit_window/edit_window.nml:247
-"Delete the selection without copying it to the clipboard" = "ลบส่วนที่เลือกโดยไม่คัดลอกไปคลิปบอร์ด"
 # navigator/widgets/editor/edit_window/edit_window.nml:255
-"Delete a line, a word or the rest of the line" = "ลบบรรทัด คำ หรือส่วนที่เหลือของบรรทัด"
-# navigator/widgets/editor/edit_window/edit_window.nml:256, navigator/widgets/editor/file_editor/mouse.py:70
-"~D~elete line" = "ลบบรรทัด(~D~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:257, navigator/widgets/editor/file_editor/mouse.py:71
-"Delete ~w~ord left" = "ลบคำทางซ้าย(~W~)"
+"Insert a file's text at the cursor" = "แทรกข้อความของไฟล์ที่เคอร์เซอร์"
 # navigator/widgets/editor/edit_window/edit_window.nml:258
-"Delete word ri~g~ht" = "ลบคำทางขวา(~G~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:259
-"Delete from the cursor to the start of the next word" = "ลบจากเคอร์เซอร์ถึงต้นคำถัดไป"
-# navigator/widgets/editor/edit_window/edit_window.nml:260
-"Delete to e~n~d of line" = "ลบถึงท้ายบรรทัด(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:261
-"Delete from the cursor to the end of the line" = "ลบจากเคอร์เซอร์ถึงท้ายบรรทัด"
-# navigator/widgets/editor/edit_window/edit_window.nml:262
-"Insert l~i~ne" = "แทรกบรรทัด(~I~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:264, navigator/widgets/shell/main_menu/main_menu.nml:92
-"~F~ile" = "ไฟล์(~F~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:266, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135
-"~O~pen..." = "เปิด(~O~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:267, navigator/widgets/drives/host_key_query/host_key_query.py:26
-"~S~ave" = "บันทึก(~S~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:268
-"Save ~a~s..." = "บันทึกเป็น(~A~)..."
+"Delete the selection without copying it to the clipboard" = "ลบส่วนที่เลือกโดยไม่คัดลอกไปคลิปบอร์ด"
+# navigator/widgets/editor/edit_window/edit_window.nml:266
+"Delete a line, a word or the rest of the line" = "ลบบรรทัด คำ หรือส่วนที่เหลือของบรรทัด"
+# navigator/widgets/editor/edit_window/edit_window.nml:267, navigator/widgets/editor/file_editor/mouse.py:70
+"~D~elete line" = "ลบบรรทัด(~D~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:268, navigator/widgets/editor/file_editor/mouse.py:71
+"Delete ~w~ord left" = "ลบคำทางซ้าย(~W~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:269
-"Save a~l~l..." = "บันทึกทั้งหมด(~L~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/shell/main_menu/main_menu.nml:574
-"New ~v~iew" = "มุมมองใหม่(~V~)"
+"Delete word ri~g~ht" = "ลบคำทางขวา(~G~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:270
+"Delete from the cursor to the start of the next word" = "ลบจากเคอร์เซอร์ถึงต้นคำถัดไป"
+# navigator/widgets/editor/edit_window/edit_window.nml:271
+"Delete to e~n~d of line" = "ลบถึงท้ายบรรทัด(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:272
+"Delete from the cursor to the end of the line" = "ลบจากเคอร์เซอร์ถึงท้ายบรรทัด"
+# navigator/widgets/editor/edit_window/edit_window.nml:273
+"Insert l~i~ne" = "แทรกบรรทัด(~I~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:275, navigator/widgets/shell/main_menu/main_menu.nml:92
+"~F~ile" = "ไฟล์(~F~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:277, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135 ...
+"~O~pen..." = "เปิด(~O~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:278, navigator/widgets/drives/host_key_query/host_key_query.py:26
+"~S~ave" = "บันทึก(~S~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:279
+"Save ~a~s..." = "บันทึกเป็น(~A~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:280
+"Save a~l~l..." = "บันทึกทั้งหมด(~L~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:282, navigator/widgets/shell/main_menu/main_menu.nml:584
+"New ~v~iew" = "มุมมองใหม่(~V~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:283
 "Open another window on this text" = "เปิดอีกหน้าต่างสำหรับข้อความนี้"
-# navigator/widgets/editor/edit_window/edit_window.nml:276
+# navigator/widgets/editor/edit_window/edit_window.nml:287
 "Line en~d~ings" = "การขึ้นบรรทัด(~D~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:278
+# navigator/widgets/editor/edit_window/edit_window.nml:289
 "En~c~oding" = "การเข้ารหัสอักขระ(~C~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:281, navigator/widgets/shell/main_menu/main_menu.nml:241
+# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/shell/main_menu/main_menu.nml:251
 "~P~rint" = "พิมพ์(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:282
+# navigator/widgets/editor/edit_window/edit_window.nml:293
 "Print ~b~lock" = "พิมพ์บล็อก(~B~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:285
-"~M~ain menu" = "เมนูหลัก(~M~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:286, navigator/widgets/shell/main_menu/main_menu.nml:304
-"E~x~it" = "ออก(~X~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:287, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
-"~S~earch" = "ค้นหา(~S~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:290
-"Find ~b~ar" = "แถบค้นหา(~B~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:291
-"Search as you type, in a bar over the text" = "ค้นหาขณะพิมพ์ ในแถบเหนือข้อความ"
-# navigator/widgets/editor/edit_window/edit_window.nml:292
-"Replace b~a~r" = "แถบแทนที่(~A~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:294, navigator/widgets/shell/main_menu/main_menu.nml:142, navigator/widgets/editor/file_editor/mouse.py:74
-"~F~ind..." = "ค้นหา(~F~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:295, navigator/widgets/editor/file_editor/mouse.py:75
-"~R~eplace..." = "แทนที่(~R~)..."
 # navigator/widgets/editor/edit_window/edit_window.nml:296
-"~S~earch again" = "ค้นหาอีกครั้ง(~S~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:297
-"Re~v~ersed search" = "ค้นหาย้อนกลับ(~V~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:298
-"~G~o to line number..." = "ไปที่บรรทัดที่(~G~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:300
-"~M~atching bracket" = "วงเล็บคู่(~M~)"
+"~M~ain menu" = "เมนูหลัก(~M~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:297, navigator/widgets/shell/main_menu/main_menu.nml:314
+"E~x~it" = "ออก(~X~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:298, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
+"~S~earch" = "ค้นหา(~S~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:301
-"Jump to the bracket that pairs with the one at the cursor" = "กระโดดไปยังวงเล็บที่เข้าคู่กับวงเล็บที่เคอร์เซอร์"
-# navigator/widgets/editor/edit_window/edit_window.nml:306
-"Pla~c~e marker" = "วางเครื่องหมาย(~C~)"
+"Find ~b~ar" = "แถบค้นหา(~B~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:302
+"Search as you type, in a bar over the text" = "ค้นหาขณะพิมพ์ ในแถบเหนือข้อความ"
+# navigator/widgets/editor/edit_window/edit_window.nml:303
+"Replace b~a~r" = "แถบแทนที่(~A~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:305, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
+"~F~ind..." = "ค้นหา(~F~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/editor/file_editor/mouse.py:75
+"~R~eplace..." = "แทนที่(~R~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:307
+"~S~earch again" = "ค้นหาอีกครั้ง(~S~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:308
-"Keep the cursor's place as one of nine markers" = "เก็บตำแหน่งเคอร์เซอร์เป็นหนึ่งในเก้าเครื่องหมาย"
-# navigator/widgets/editor/edit_window/edit_window.nml:309, navigator/widgets/editor/edit_window/edit_window.nml:330
-"Marker ~1~" = "เครื่องหมาย 1(~1~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:310
-"Keep the cursor's place as marker 1" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:311, navigator/widgets/editor/edit_window/edit_window.nml:332
-"Marker ~2~" = "เครื่องหมาย 2(~2~)"
+"Re~v~ersed search" = "ค้นหาย้อนกลับ(~V~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:309
+"~G~o to line number..." = "ไปที่บรรทัดที่(~G~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:311
+"~M~atching bracket" = "วงเล็บคู่(~M~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:312
+"Jump to the bracket that pairs with the one at the cursor" = "กระโดดไปยังวงเล็บที่เข้าคู่กับวงเล็บที่เคอร์เซอร์"
+# navigator/widgets/editor/edit_window/edit_window.nml:317
+"Pla~c~e marker" = "วางเครื่องหมาย(~C~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:319
+"Keep the cursor's place as one of nine markers" = "เก็บตำแหน่งเคอร์เซอร์เป็นหนึ่งในเก้าเครื่องหมาย"
+# navigator/widgets/editor/edit_window/edit_window.nml:320, navigator/widgets/editor/edit_window/edit_window.nml:341
+"Marker ~1~" = "เครื่องหมาย 1(~1~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:321
+"Keep the cursor's place as marker 1" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 1"
+# navigator/widgets/editor/edit_window/edit_window.nml:322, navigator/widgets/editor/edit_window/edit_window.nml:343
+"Marker ~2~" = "เครื่องหมาย 2(~2~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:323
 "Keep the cursor's place as marker 2" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:313, navigator/widgets/editor/edit_window/edit_window.nml:334
+# navigator/widgets/editor/edit_window/edit_window.nml:324, navigator/widgets/editor/edit_window/edit_window.nml:345
 "Marker ~3~" = "เครื่องหมาย 3(~3~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:314
+# navigator/widgets/editor/edit_window/edit_window.nml:325
 "Keep the cursor's place as marker 3" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:315, navigator/widgets/editor/edit_window/edit_window.nml:336
+# navigator/widgets/editor/edit_window/edit_window.nml:326, navigator/widgets/editor/edit_window/edit_window.nml:347
 "Marker ~4~" = "เครื่องหมาย 4(~4~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:316
-"Keep the cursor's place as marker 4" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:317, navigator/widgets/editor/edit_window/edit_window.nml:338
-"Marker ~5~" = "เครื่องหมาย 5(~5~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:318
-"Keep the cursor's place as marker 5" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:319, navigator/widgets/editor/edit_window/edit_window.nml:340
-"Marker ~6~" = "เครื่องหมาย 6(~6~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:320
-"Keep the cursor's place as marker 6" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:321, navigator/widgets/editor/edit_window/edit_window.nml:342
-"Marker ~7~" = "เครื่องหมาย 7(~7~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:322
-"Keep the cursor's place as marker 7" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:323, navigator/widgets/editor/edit_window/edit_window.nml:344
-"Marker ~8~" = "เครื่องหมาย 8(~8~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:324
-"Keep the cursor's place as marker 8" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:325, navigator/widgets/editor/edit_window/edit_window.nml:346
-"Marker ~9~" = "เครื่องหมาย 9(~9~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:326
-"Keep the cursor's place as marker 9" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 9"
 # navigator/widgets/editor/edit_window/edit_window.nml:327
-"G~o~ to marker" = "ไปที่เครื่องหมาย(~O~)"
+"Keep the cursor's place as marker 4" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 4"
+# navigator/widgets/editor/edit_window/edit_window.nml:328, navigator/widgets/editor/edit_window/edit_window.nml:349
+"Marker ~5~" = "เครื่องหมาย 5(~5~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:329
-"Take the cursor back to a place kept as a marker" = "พาเคอร์เซอร์กลับไปยังตำแหน่งที่เก็บเป็นเครื่องหมาย"
+"Keep the cursor's place as marker 5" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/edit_window/edit_window.nml:351
+"Marker ~6~" = "เครื่องหมาย 6(~6~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:331
-"Take the cursor back to marker 1" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 1"
+"Keep the cursor's place as marker 6" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 6"
+# navigator/widgets/editor/edit_window/edit_window.nml:332, navigator/widgets/editor/edit_window/edit_window.nml:353
+"Marker ~7~" = "เครื่องหมาย 7(~7~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:333
-"Take the cursor back to marker 2" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 2"
+"Keep the cursor's place as marker 7" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:334, navigator/widgets/editor/edit_window/edit_window.nml:355
+"Marker ~8~" = "เครื่องหมาย 8(~8~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:335
-"Take the cursor back to marker 3" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 3"
+"Keep the cursor's place as marker 8" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:336, navigator/widgets/editor/edit_window/edit_window.nml:357
+"Marker ~9~" = "เครื่องหมาย 9(~9~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:337
-"Take the cursor back to marker 4" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:339
-"Take the cursor back to marker 5" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:341
-"Take the cursor back to marker 6" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:343
-"Take the cursor back to marker 7" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Take the cursor back to marker 8" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:347
-"Take the cursor back to marker 9" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 9"
+"Keep the cursor's place as marker 9" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 9"
+# navigator/widgets/editor/edit_window/edit_window.nml:338
+"G~o~ to marker" = "ไปที่เครื่องหมาย(~O~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:340
+"Take the cursor back to a place kept as a marker" = "พาเคอร์เซอร์กลับไปยังตำแหน่งที่เก็บเป็นเครื่องหมาย"
+# navigator/widgets/editor/edit_window/edit_window.nml:342
+"Take the cursor back to marker 1" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 1"
+# navigator/widgets/editor/edit_window/edit_window.nml:344
+"Take the cursor back to marker 2" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 2"
+# navigator/widgets/editor/edit_window/edit_window.nml:346
+"Take the cursor back to marker 3" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:348
-"Pa~r~agraph" = "ย่อหน้า(~R~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:362
-"~J~ustify" = "จัดเต็มแนว(~J~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:351
-"Justify the block's paragraph to both margins" = "จัดย่อหน้าของบล็อกให้ชิดทั้งสองขอบ"
-# navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:364
-"~R~ight" = "ขวา(~R~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:353, navigator/widgets/editor/edit_window/edit_window.nml:366
-"~L~eft" = "ซ้าย(~L~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:368
-"~C~enter" = "กึ่งกลาง(~C~)"
+"Take the cursor back to marker 4" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 4"
+# navigator/widgets/editor/edit_window/edit_window.nml:350
+"Take the cursor back to marker 5" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:352
+"Take the cursor back to marker 6" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 6"
+# navigator/widgets/editor/edit_window/edit_window.nml:354
+"Take the cursor back to marker 7" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:356
+"Take the cursor back to marker 8" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:358
+"Take the cursor back to marker 9" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 9"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
+"Pa~r~agraph" = "ย่อหน้า(~R~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:361, navigator/widgets/editor/edit_window/edit_window.nml:373
+"~J~ustify" = "จัดเต็มแนว(~J~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:362
+"Justify the block's paragraph to both margins" = "จัดย่อหน้าของบล็อกให้ชิดทั้งสองขอบ"
+# navigator/widgets/editor/edit_window/edit_window.nml:363, navigator/widgets/editor/edit_window/edit_window.nml:375
+"~R~ight" = "ขวา(~R~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:377
+"~L~eft" = "ซ้าย(~L~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:365, navigator/widgets/editor/edit_window/edit_window.nml:379
+"~C~enter" = "กึ่งกลาง(~C~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:370
 "Current li~n~e" = "บรรทัดปัจจุบัน(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:361
+# navigator/widgets/editor/edit_window/edit_window.nml:372
 "Format the cursor's line alone" = "จัดรูปแบบเฉพาะบรรทัดของเคอร์เซอร์"
-# navigator/widgets/editor/edit_window/edit_window.nml:363
+# navigator/widgets/editor/edit_window/edit_window.nml:374
 "Justify the cursor's line to both margins" = "จัดบรรทัดของเคอร์เซอร์ให้ชิดทั้งสองขอบ"
-# navigator/widgets/editor/edit_window/edit_window.nml:365
+# navigator/widgets/editor/edit_window/edit_window.nml:376
 "Put the cursor's line against the right margin" = "จัดบรรทัดของเคอร์เซอร์ชิดขอบขวา"
-# navigator/widgets/editor/edit_window/edit_window.nml:367
-"Put the cursor's line at the left margin" = "จัดบรรทัดของเคอร์เซอร์ชิดขอบซ้าย"
-# navigator/widgets/editor/edit_window/edit_window.nml:369
-"Center the cursor's line between the margins" = "จัดบรรทัดของเคอร์เซอร์กึ่งกลางระหว่างขอบ"
-# navigator/widgets/editor/edit_window/edit_window.nml:371
-"~M~argins..." = "ขอบ(~M~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:372, navigator/widgets/editor/edit_window/edit_window.nml:421, navigator/widgets/editor/edit_window/edit_window.nml:426 ...
-"~B~lock" = "บล็อก(~B~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:377
-"Mar~k~ start" = "ทำเครื่องหมายจุดเริ่ม(~K~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Begin the block at the cursor" = "เริ่มบล็อกที่เคอร์เซอร์"
-# navigator/widgets/editor/edit_window/edit_window.nml:379
-"Mark ~e~nd" = "ทำเครื่องหมายจุดจบ(~E~)"
+"Put the cursor's line at the left margin" = "จัดบรรทัดของเคอร์เซอร์ชิดขอบซ้าย"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"End the block at the cursor" = "จบบล็อกที่เคอร์เซอร์"
-# navigator/widgets/editor/edit_window/edit_window.nml:381
-"Mark ~w~ord" = "ทำเครื่องหมายคำ(~W~)"
+"Center the cursor's line between the margins" = "จัดบรรทัดของเคอร์เซอร์กึ่งกลางระหว่างขอบ"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"Mark the word at the cursor as the block" = "ทำเครื่องหมายคำที่เคอร์เซอร์เป็นบล็อก"
-# navigator/widgets/editor/edit_window/edit_window.nml:383
-"Mark li~n~e" = "ทำเครื่องหมายบรรทัด(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:384
-"Mark the cursor's line as the block" = "ทำเครื่องหมายบรรทัดของเคอร์เซอร์เป็นบล็อก"
-# navigator/widgets/editor/edit_window/edit_window.nml:386
-"~G~o to block start" = "ไปที่ต้นบล็อก(~G~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Take the cursor to where the block begins" = "พาเคอร์เซอร์ไปที่บล็อกเริ่มต้น"
+"~M~argins..." = "ขอบ(~M~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:383, navigator/widgets/editor/edit_window/edit_window.nml:432, navigator/widgets/editor/edit_window/edit_window.nml:437 ...
+"~B~lock" = "บล็อก(~B~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:388
-"Go to block en~d~" = "ไปที่ท้ายบล็อก(~D~)"
+"Mar~k~ start" = "ทำเครื่องหมายจุดเริ่ม(~K~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:389
-"Take the cursor to where the block ends" = "พาเคอร์เซอร์ไปที่บล็อกสิ้นสุด"
+"Begin the block at the cursor" = "เริ่มบล็อกที่เคอร์เซอร์"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Mark ~e~nd" = "ทำเครื่องหมายจุดจบ(~E~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:391
-"~M~ove" = "ย้าย(~M~)"
+"End the block at the cursor" = "จบบล็อกที่เคอร์เซอร์"
+# navigator/widgets/editor/edit_window/edit_window.nml:392
+"Mark ~w~ord" = "ทำเครื่องหมายคำ(~W~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:393
-"~I~ndent" = "เยื้องเข้า(~I~)"
+"Mark the word at the cursor as the block" = "ทำเครื่องหมายคำที่เคอร์เซอร์เป็นบล็อก"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"~U~nindent" = "เยื้องออก(~U~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:396
-"~H~ide/show block" = "ซ่อน/แสดงบล็อก(~H~)"
+"Mark li~n~e" = "ทำเครื่องหมายบรรทัด(~N~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:395
+"Mark the cursor's line as the block" = "ทำเครื่องหมายบรรทัดของเคอร์เซอร์เป็นบล็อก"
 # navigator/widgets/editor/edit_window/edit_window.nml:397
-"Hide the marked block, or show it again" = "ซ่อนบล็อกที่ทำเครื่องหมายไว้ หรือแสดงอีกครั้ง"
+"~G~o to block start" = "ไปที่ต้นบล็อก(~G~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:398
+"Take the cursor to where the block begins" = "พาเคอร์เซอร์ไปที่บล็อกเริ่มต้น"
 # navigator/widgets/editor/edit_window/edit_window.nml:399
-"U~p~percase" = "ตัวพิมพ์ใหญ่(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/edit_window/edit_window.nml:422
-"~L~owercase" = "ตัวพิมพ์เล็ก(~L~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Capi~t~alize" = "ขึ้นต้นด้วยตัวใหญ่(~T~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"~S~ort" = "เรียงลำดับ(~S~)"
+"Go to block en~d~" = "ไปที่ท้ายบล็อก(~D~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:400
+"Take the cursor to where the block ends" = "พาเคอร์เซอร์ไปที่บล็อกสิ้นสุด"
+# navigator/widgets/editor/edit_window/edit_window.nml:402
+"~M~ove" = "ย้าย(~M~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"Sort the lines by the column block" = "เรียงบรรทัดตามบล็อกคอลัมน์"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"C~a~lculate sum" = "คำนวณผลรวม(~A~)"
+"~I~ndent" = "เยื้องเข้า(~I~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:405
+"~U~nindent" = "เยื้องออก(~U~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:407
-"Add up the column block's numbers; the sum goes to the clipboard" = "บวกตัวเลขในบล็อกคอลัมน์ ผลรวมไปที่คลิปบอร์ด"
+"~H~ide/show block" = "ซ่อน/แสดงบล็อก(~H~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:408
-"~M~isc" = "อื่นๆ(~M~)"
+"Hide the marked block, or show it again" = "ซ่อนบล็อกที่ทำเครื่องหมายไว้ หรือแสดงอีกครั้ง"
 # navigator/widgets/editor/edit_window/edit_window.nml:410
-"Insert ~d~ate" = "แทรกวันที่(~D~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Insert ~t~ime" = "แทรกเวลา(~T~)"
+"U~p~percase" = "ตัวพิมพ์ใหญ่(~P~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:411, navigator/widgets/editor/edit_window/edit_window.nml:433
+"~L~owercase" = "ตัวพิมพ์เล็ก(~L~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Du~p~licate line" = "ทำซ้ำบรรทัด(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:413, navigator/widgets/shell/main_menu/main_menu.nml:366
-"Character ta~b~le" = "ตารางอักขระ(~B~)"
+"Capi~t~alize" = "ขึ้นต้นด้วยตัวใหญ่(~T~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"Line Dra~w~ing" = "วาดเส้น(~W~)"
+"~S~ort" = "เรียงลำดับ(~S~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:415
-"Draw lines with the arrow keys: off, single, double" = "วาดเส้นด้วยปุ่มลูกศร: ปิด เส้นเดี่ยว เส้นคู่"
+"Sort the lines by the column block" = "เรียงบรรทัดตามบล็อกคอลัมน์"
 # navigator/widgets/editor/edit_window/edit_window.nml:417
+"C~a~lculate sum" = "คำนวณผลรวม(~A~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:418
+"Add up the column block's numbers; the sum goes to the clipboard" = "บวกตัวเลขในบล็อกคอลัมน์ ผลรวมไปที่คลิปบอร์ด"
+# navigator/widgets/editor/edit_window/edit_window.nml:419
+"~M~isc" = "อื่นๆ(~M~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:421
+"Insert ~d~ate" = "แทรกวันที่(~D~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:422
+"Insert ~t~ime" = "แทรกเวลา(~T~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:423
+"Du~p~licate line" = "ทำซ้ำบรรทัด(~P~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:424, navigator/widgets/shell/main_menu/main_menu.nml:376
+"Character ta~b~le" = "ตารางอักขระ(~B~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:425
+"Line Dra~w~ing" = "วาดเส้น(~W~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:426
+"Draw lines with the arrow keys: off, single, double" = "วาดเส้นด้วยปุ่มลูกศร: ปิด เส้นเดี่ยว เส้นคู่"
+# navigator/widgets/editor/edit_window/edit_window.nml:428
 "~U~ppercase" = "ตัวพิมพ์ใหญ่(~U~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:419, navigator/widgets/editor/edit_window/edit_window.nml:424, navigator/widgets/editor/edit_window/edit_window.nml:429
+# navigator/widgets/editor/edit_window/edit_window.nml:430, navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:440
 "~W~ord" = "คำ(~W~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:420, navigator/widgets/editor/edit_window/edit_window.nml:425, navigator/widgets/editor/edit_window/edit_window.nml:430
+# navigator/widgets/editor/edit_window/edit_window.nml:431, navigator/widgets/editor/edit_window/edit_window.nml:436, navigator/widgets/editor/edit_window/edit_window.nml:441
 "~L~ine" = "บรรทัด(~L~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:427, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:438, navigator/widgets/editor/file_editor/mouse.py:83
 "~C~apitalize" = "ขึ้นต้นด้วยตัวใหญ่(~C~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:432
+# navigator/widgets/editor/edit_window/edit_window.nml:443
 "Optio~n~s" = "ตัวเลือก(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:434
+# navigator/widgets/editor/edit_window/edit_window.nml:445
 "~B~ackspace indents" = "Backspace เยื้อง(~B~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:435
-"Backspace at a line's start goes back to an indent above" = "Backspace ที่ต้นบรรทัดถอยกลับไปยังระดับเยื้องของบรรทัดด้านบน"
-# navigator/widgets/editor/edit_window/edit_window.nml:436
-"AutoB~r~ackets" = "ปิดวงเล็บอัตโนมัติ(~R~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:437
-"Auto~i~ndent" = "เยื้องอัตโนมัติ(~I~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:438
-"~A~uto wrap" = "ตัดบรรทัดอัตโนมัติ(~A~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:439, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "จัดเต็มแนวเมื่อตัดบรรทัด(~J~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:440
-"Widen a wrapped line to the margin" = "ขยายบรรทัดที่ตัดแล้วให้ถึงขอบ"
-# navigator/widgets/editor/edit_window/edit_window.nml:441, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "บล็อกแนวตั้ง(~V~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:442
-"Mark column blocks instead of line ones" = "ทำเครื่องหมายบล็อกคอลัมน์แทนบล็อกบรรทัด"
-# navigator/widgets/editor/edit_window/edit_window.nml:443, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "เติมอย่างเหมาะสม(~M~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:444
-"Write blanks as tabs where they reach a tab stop" = "เขียนช่องว่างเป็นแท็บเมื่อถึงจุดหยุดแท็บ"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"~T~ab characters" = "อักขระแท็บ(~T~)"
+"Backspace at a line's start goes back to an indent above" = "Backspace ที่ต้นบรรทัดถอยกลับไปยังระดับเยื้องของบรรทัดด้านบน"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Tab types tab characters, not spaces" = "Tab พิมพ์อักขระแท็บ ไม่ใช่ช่องว่าง"
+"AutoB~r~ackets" = "ปิดวงเล็บอัตโนมัติ(~R~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:448
+"Auto~i~ndent" = "เยื้องอัตโนมัติ(~I~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Soft ~w~rap" = "ตัดบรรทัดแบบนุ่ม(~W~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:450
-"Show long lines wrapped at the edge, the text unchanged" = "แสดงบรรทัดยาวแบบตัดที่ขอบ ข้อความไม่เปลี่ยน"
-# navigator/widgets/editor/edit_window/edit_window.nml:452
-"Line ~n~umbers" = "เลขบรรทัด(~N~)"
+"~A~uto wrap" = "ตัดบรรทัดอัตโนมัติ(~A~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:450, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "จัดเต็มแนวเมื่อตัดบรรทัด(~J~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"Widen a wrapped line to the margin" = "ขยายบรรทัดที่ตัดแล้วให้ถึงขอบ"
+# navigator/widgets/editor/edit_window/edit_window.nml:452, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "บล็อกแนวตั้ง(~V~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:453
-"Number the lines in a gutter beside the text" = "ใส่เลขบรรทัดในช่องข้างข้อความ"
-# navigator/widgets/editor/edit_window/edit_window.nml:454
-"Current ~l~ine highlight" = "เน้นบรรทัดปัจจุบัน(~L~)"
+"Mark column blocks instead of line ones" = "ทำเครื่องหมายบล็อกคอลัมน์แทนบล็อกบรรทัด"
+# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "เติมอย่างเหมาะสม(~M~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:455
-"Current ~c~olumn highlight" = "เน้นคอลัมน์ปัจจุบัน(~C~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:456
-"Syntax ~h~ighlight" = "เน้นไวยากรณ์(~H~)"
+"Write blanks as tabs where they reach a tab stop" = "เขียนช่องว่างเป็นแท็บเมื่อถึงจุดหยุดแท็บ"
+# navigator/widgets/editor/edit_window/edit_window.nml:457
+"~T~ab characters" = "อักขระแท็บ(~T~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:458
-"Show hi~d~den characters" = "แสดงอักขระที่ซ่อน(~D~)"
+"Tab types tab characters, not spaces" = "Tab พิมพ์อักขระแท็บ ไม่ใช่ช่องว่าง"
+# navigator/widgets/editor/edit_window/edit_window.nml:460
+"Soft ~w~rap" = "ตัดบรรทัดแบบนุ่ม(~W~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:461
+"Show long lines wrapped at the edge, the text unchanged" = "แสดงบรรทัดยาวแบบตัดที่ขอบ ข้อความไม่เปลี่ยน"
 # navigator/widgets/editor/edit_window/edit_window.nml:463
+"Line ~n~umbers" = "เลขบรรทัด(~N~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:464
+"Number the lines in a gutter beside the text" = "ใส่เลขบรรทัดในช่องข้างข้อความ"
+# navigator/widgets/editor/edit_window/edit_window.nml:465
+"Current ~l~ine highlight" = "เน้นบรรทัดปัจจุบัน(~L~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:466
+"Current ~c~olumn highlight" = "เน้นคอลัมน์ปัจจุบัน(~C~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:467
+"Syntax ~h~ighlight" = "เน้นไวยากรณ์(~H~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:469
+"Show hi~d~den characters" = "แสดงอักขระที่ซ่อน(~D~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:474
 "File t~y~pe" = "ชนิดไฟล์(~Y~)"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "แทนที่"
@@ -547,7 +547,7 @@ flag = "TH"
 "E~n~tries" = "รายการ(~N~)"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:206, navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:274
 "~A~dd" = "เพิ่ม(~A~)"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:216, navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:284, navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:54 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:216, navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:284, navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:99 ...
 "~E~dit" = "แก้ไข(~E~)"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:237
 "~C~lear" = "ล้าง(~C~)"
@@ -575,7 +575,7 @@ flag = "TH"
 "No COW" = "ไม่ COW"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:330
 "Compress" = "บีบอัด"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:330, navigator/widgets/shell/commands.py:421, navigator/widgets/shell/service_window/journal_window.py:224 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:330, navigator/widgets/shell/commands.py:444, navigator/widgets/shell/service_window/journal_window.py:224 ...
 "Journal" = "เจอร์นัล"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:330
 "Top dir" = "ไดเรกทอรีบนสุด"
@@ -615,7 +615,7 @@ flag = "TH"
 "Files" = "ไฟล์"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:364
 "Dirs" = "ไดเรกทอรี"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:364, navigator/widgets/editor/find_bar/find_bar.py:320, navigator/widgets/shell/commands.py:445 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:364, navigator/widgets/editor/find_bar/find_bar.py:320, navigator/widgets/shell/commands.py:468 ...
 "All" = "ทั้งหมด"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:365
 "Only the tagged directories themselves change" = "เปลี่ยนเฉพาะไดเรกทอรีที่ติดป้ายเท่านั้น"
@@ -835,7 +835,7 @@ flag = "TH"
 "Give this answer for every file that is already there" = "ใช้คำตอบนี้กับทุกไฟล์ที่มีอยู่แล้ว"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "เขียนทับ(~O~)"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:642, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:648, navigator/widgets/manager/manager/encoding.py:524 ...
 "A~p~pend" = "ต่อท้าย(~P~)"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "เปลี่ยนชื่อ(~R~)"
@@ -933,7 +933,7 @@ flag = "TH"
 "Classic ~t~etris" = "เตตริสคลาสสิก(~T~)"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:50
 "Penti~x~" = "Penti~x~"
-# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:471
+# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:481
 "~O~ptions" = "ตัวเลือก(~O~)"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:66
 "~P~iece preview" = "ดูชิ้นถัดไป(~P~)"
@@ -941,7 +941,7 @@ flag = "TH"
 "Show the next piece (it scores less)" = "แสดงชิ้นถัดไป (ได้คะแนนน้อยลง)"
 # navigator/widgets/game/game_window/game_window.nml:22
 "Navigator's game" = "เกมของ Navigator"
-# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:448
+# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:458
 "~N~ew" = "ใหม่(~N~)"
 # navigator/widgets/game/game_window/game_window.nml:76, navigator/widgets/game/game_window/game_window.nml:107
 "~S~etup" = "ตั้งค่า(~S~)"
@@ -961,8 +961,6 @@ flag = "TH"
 "Pre~v~iew" = "ดูล่วงหน้า(~V~)"
 # navigator/widgets/game/game_window/game_window.nml:112
 "Show the next figure" = "แสดงรูปทรงถัดไป"
-# navigator/widgets/game/game_window/game_window.nml:114, navigator/widgets/shell/calendar_window/calendar_window.nml:134, navigator/widgets/shell/main_menu/main_menu.nml:589 ...
-"~C~lose" = "ปิด(~C~)"
 # navigator/widgets/game/top_ten_dialog/top_ten_dialog.nml:10
 "Pentix Top Ten" = "10 อันดับแรกของ Pentix"
 # navigator/widgets/game/top_ten_dialog/top_ten_dialog.nml:10
@@ -1063,7 +1061,7 @@ flag = "TH"
 "~M~inimum size" = "ขนาดต่ำสุด(~M~)"
 # navigator/widgets/manager/duplicates_dialog/duplicates_dialog.nml:42
 "Search ~s~ubdirectories" = "ค้นในไดเรกทอรีย่อย(~S~)"
-# navigator/widgets/manager/filter_dialog/filter_dialog.nml:13, navigator/widgets/shell/commands.py:317, navigator/widgets/shell/commands.py:451 ...
+# navigator/widgets/manager/filter_dialog/filter_dialog.nml:13, navigator/widgets/shell/commands.py:340, navigator/widgets/shell/commands.py:474 ...
 "Filter" = "ตัวกรอง"
 # navigator/widgets/manager/filter_dialog/filter_dialog.nml:39
 "~S~how" = "แสดง(~S~)"
@@ -1229,7 +1227,7 @@ flag = "TH"
 "~J~ump to directory..." = "กระโดดไปไดเรกทอรี(~J~)..."
 # navigator/widgets/manager/manager/manager.nml:398
 "zoxide's directories and the panels' history, searched by fzf" = "ไดเรกทอรีของ zoxide และประวัติพาเนล ค้นด้วย fzf"
-# navigator/widgets/manager/manager/manager.nml:399, navigator/widgets/tree/tree_window/tree_window.nml:57, navigator/widgets/manager/manager/navigation.py:218
+# navigator/widgets/manager/manager/manager.nml:399, navigator/widgets/tree/tree_window/tree_window.nml:57, navigator/widgets/manager/manager/navigation.py:218 ...
 "Quick s~e~arch" = "ค้นหาด่วน(~E~)"
 # navigator/widgets/manager/manager/manager.nml:400, navigator/widgets/shell/monitor_window/monitor_window.nml:108, navigator/widgets/shell/process_window/process_window.nml:225 ...
 "~R~e-read" = "อ่านใหม่(~R~)"
@@ -1787,7 +1785,7 @@ flag = "TH"
 "1~0~ minutes" = "10 นาที(~0~)"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "เรียกด้วยเมาส์(~M~)"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1481, navigator/widgets/shell/commands.py:755
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1481, navigator/widgets/shell/commands.py:778
 "Settings" = "การตั้งค่า"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "ตัวแก้ไขและตัวดูในตัว คลิปบอร์ด ไฟล์ชั่วคราว ความผิดพลาด และสิทธิ์ root"
@@ -1807,13 +1805,13 @@ flag = "TH"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "ไฟล์ที่ F3 แสดงแบบเรนเดอร์: เป็นหน้า รูปภาพ ตาราง ต้นไม้ หรือฐานข้อมูล"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "พฤติกรรมและหน้าตาของพาเนลไฟล์"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:510
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:520
 "What the information panel (Ctrl+L) shows" = "สิ่งที่พาเนลข้อมูล (Ctrl+L) แสดง"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:513
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:523
 "How a new file manager's panels start" = "พาเนลของตัวจัดการไฟล์ใหม่เริ่มต้นอย่างไร"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "คอลัมน์ที่พาเนลแสดงบนดิสก์ ในรายการค้นหา: และในไฟล์บีบอัด"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:519
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:529
 "Which files the panels show in which colour" = "พาเนลแสดงไฟล์ใดด้วยสีใด"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "การเชื่อมต่อระยะไกล: keep-alive เวลารอ ลิงก์ที่ว่าง และไฟล์ที่เปลี่ยน"
@@ -1821,17 +1819,17 @@ flag = "TH"
 "Encryption's identity files, and how often Utilities' windows read again" = "ไฟล์ข้อมูลประจำตัวของการเข้ารหัส และความถี่ที่หน้าต่างยูทิลิตีอ่านใหม่"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:76
 "System" = "ระบบ"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:767
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:790
 "Startup" = "การเริ่มต้น"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:773
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:796
 "Interface" = "ส่วนติดต่อ"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:787
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:810
 "Confirmations" = "การยืนยัน"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:88
 "Savers" = "พักหน้าจอ"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:641
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:664
 "Country" = "ประเทศ"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:793
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:816
 "Editor/Viewer" = "ตัวแก้ไข/ตัวดู"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:97
 "Viewer types" = "ชนิดตัวดู"
@@ -2047,13 +2045,13 @@ flag = "TH"
 "The word read as two's complement; unticked, unsigned" = "อ่าน word เป็นส่วนเติมเต็มสอง ถ้าไม่ติ๊กคือไม่มีเครื่องหมาย"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:385
 "Click a bit, or Space on it, to flip it" = "คลิกบิต หรือกด Space ที่บิต เพื่อสลับ"
-# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:360
+# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:370
 "~C~alculator" = "เครื่องคิดเลข(~C~)"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:391
 "The calculator's faces, copying its value and closing it" = "หน้าตาของเครื่องคิดเลข การคัดลอกค่า และการปิด"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:398
 "~B~it toggling keypad" = "แป้นสลับบิต(~B~)"
-# navigator/widgets/shell/calendar_window/calendar_window.nml:38, navigator/widgets/shell/commands.py:552, navigator/lib/config/keybindings.py
+# navigator/widgets/shell/calendar_window/calendar_window.nml:38, navigator/widgets/shell/commands.py:575, navigator/lib/config/keybindings.py
 "Calendar" = "ปฏิทิน"
 # navigator/widgets/shell/calendar_window/calendar_window.nml:100, navigator/widgets/shell/calendar_window/calendar_window.nml:123, navigator/widgets/shell/calendar_window/calendar_window.py:249
 "Go to current ~d~ate" = "ไปที่วันนี้(~D~)"
@@ -2077,15 +2075,19 @@ flag = "TH"
 "S~w~ap calendars" = "สลับปฏิทิน(~W~)"
 # navigator/widgets/shell/calendar_window/calendar_window.nml:128, navigator/widgets/shell/calendar_window/calendar_window.py:252
 "Calendar ~s~ystem" = "ระบบปฏิทิน(~S~)"
-# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:13
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:25
 "Commands history" = "ประวัติคำสั่ง"
-# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:41
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:38, navigator/widgets/shell/process_window/process_window.nml:95, navigator/widgets/shell/process_window/process_window.nml:238 ...
+"~F~ilter" = "ตัวกรอง(~F~)"
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:59, navigator/widgets/shell/process_window/process_window.nml:119, navigator/widgets/shell/service_window/service_window.nml:111
+"Clear the filter" = "ล้างตัวกรอง"
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:86
 "~R~un" = "รัน(~R~)"
-# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:48
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:93
 "~D~rop" = "ทิ้ง(~D~)"
-# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:60, navigator/widgets/shell/process_window/process_window.nml:188
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:105, navigator/widgets/shell/process_window/process_window.nml:188
 "~K~ill" = "ลบ(~K~)"
-# navigator/widgets/shell/command_palette/command_palette.nml:19, navigator/widgets/shell/commands.py:584
+# navigator/widgets/shell/command_palette/command_palette.nml:19, navigator/widgets/shell/commands.py:607
 "Commands" = "คำสั่ง"
 # navigator/widgets/shell/edit_line_dialog/edit_line_dialog.nml:13, navigator/widgets/shell/commands.py:133
 "Edit History" = "ประวัติการแก้ไข"
@@ -2125,7 +2127,7 @@ flag = "TH"
 "Navigator?" = "Navigator หรือไม่"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "ออกโดยไม่ถามตั้งแต่นี้ (ตัวเลือก > การยืนยัน)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1045, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521 ...
 "~O~pen" = "เปิด(~O~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "เกี่ยวกับ โปรแกรมพักหน้าจอ SmartPad ถังขยะ และเกม"
@@ -2198,420 +2200,426 @@ flag = "TH"
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "แก้ไขไฟล์ที่เลือกในกล่องไฟล์"
 # navigator/widgets/shell/main_menu/main_menu.nml:139
-"Open ~w~ith..." = "เปิดด้วย(~W~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:141
-"Open the file in a desktop application chosen from a list" = "เปิดไฟล์ด้วยแอปพลิเคชันเดสก์ท็อปที่เลือกจากรายการ"
-# navigator/widgets/shell/main_menu/main_menu.nml:146
-"Replace in files..." = "แทนที่ในไฟล์..."
-# navigator/widgets/shell/main_menu/main_menu.nml:148
-"Find files holding a text and replace it in them, file by file" = "หาไฟล์ที่มีข้อความแล้วแทนที่ทีละไฟล์"
-# navigator/widgets/shell/main_menu/main_menu.nml:149, navigator/widgets/manager/panel/mouse.py:247
-"~C~opy..." = "คัดลอก(~C~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:151, navigator/widgets/manager/panel/mouse.py:248
-"~R~ename/Move..." = "เปลี่ยนชื่อ/ย้าย(~R~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:155
-"Rename ~t~ools" = "เครื่องมือเปลี่ยนชื่อ(~T~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:158
-"Quick rename and multi-rename" = "เปลี่ยนชื่อด่วนและเปลี่ยนชื่อหลายไฟล์"
-# navigator/widgets/shell/main_menu/main_menu.nml:161
-"~Q~uick rename..." = "เปลี่ยนชื่อด่วน(~Q~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:163
-"Rename the file at the cursor in a small box" = "เปลี่ยนชื่อไฟล์ที่เคอร์เซอร์ในกล่องเล็ก"
-# navigator/widgets/shell/main_menu/main_menu.nml:166
-"M~u~lti-rename..." = "เปลี่ยนชื่อหลายไฟล์(~U~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:168
-"Rename the tagged files by a pattern" = "เปลี่ยนชื่อไฟล์ที่ติดป้ายตามรูปแบบ"
-# navigator/widgets/shell/main_menu/main_menu.nml:171
-"Select ~b~ad names" = "เลือกชื่อที่เสีย(~B~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:173
-"Tag names that are not UTF-8 or NFC, hold control characters or differ only by case" = "ติดป้ายชื่อที่ไม่ใช่ UTF-8 หรือ NFC มีอักขระควบคุม หรือต่างกันแค่ตัวพิมพ์"
-# navigator/widgets/shell/main_menu/main_menu.nml:175
-"~U~ndo file operation" = "เลิกทำการกระทำกับไฟล์(~U~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:177
-"Take back the last copy, move, rename, delete to Trash or new directory" = "ย้อนการคัดลอก ย้าย เปลี่ยนชื่อ ทิ้งลงถังขยะ หรือสร้างไดเรกทอรีครั้งล่าสุด"
-# navigator/widgets/shell/main_menu/main_menu.nml:181
-"Arch~i~ve" = "ไฟล์บีบอัด(~I~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:183
-"Open, create, extract and test archives" = "เปิด สร้าง แตก และทดสอบไฟล์บีบอัด"
-# navigator/widgets/shell/main_menu/main_menu.nml:187
-"~O~pen archive" = "เปิดไฟล์บีบอัด(~O~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:189
-"Open the file at the cursor as an archive, whatever its name" = "เปิดไฟล์ที่เคอร์เซอร์เป็นไฟล์บีบอัด ไม่ว่าชื่ออะไร"
-# navigator/widgets/shell/main_menu/main_menu.nml:193
-"Create arch~i~ve..." = "สร้างไฟล์บีบอัด(~I~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:195
-"Ex~t~ract archive..." = "แตกไฟล์บีบอัด(~T~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:200, navigator/widgets/manager/panel/mouse.py:272
-"E~x~tract to..." = "แตกไฟล์ไปที่(~X~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:202, navigator/widgets/manager/manager/archives.py:257
-"Test archive" = "ทดสอบไฟล์บีบอัด"
-# navigator/widgets/shell/main_menu/main_menu.nml:204
-"Read the archive through and check it for errors" = "อ่านไฟล์บีบอัดทั้งหมดและตรวจหาข้อผิดพลาด"
-# navigator/widgets/shell/main_menu/main_menu.nml:208
-"Link~s~" = "ลิงก์(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:211
-"Create ~l~ink..." = "สร้างลิงก์(~L~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:212
-"Make a symbolic or hard link to each selected file" = "สร้างลิงก์สัญลักษณ์หรือฮาร์ดลิงก์ไปยังแต่ละไฟล์ที่เลือก"
-# navigator/widgets/shell/main_menu/main_menu.nml:214
-"~E~dit link target..." = "แก้ไขเป้าหมายลิงก์(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:216
-"Change what the selected links point at" = "เปลี่ยนสิ่งที่ลิงก์ที่เลือกชี้ไป"
-# navigator/widgets/shell/main_menu/main_menu.nml:217
-"Make ~r~elative" = "ทำเป็นสัมพัทธ์(~R~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:219
-"Rewrite each selected link's target relative to the link" = "เขียนเป้าหมายของแต่ละลิงก์ที่เลือกใหม่ให้สัมพัทธ์กับลิงก์"
-# navigator/widgets/shell/main_menu/main_menu.nml:220
-"Make ~a~bsolute" = "ทำเป็นสัมบูรณ์(~A~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:222
-"Rewrite each selected link's target as a full path" = "เขียนเป้าหมายของแต่ละลิงก์ที่เลือกใหม่เป็นพาธเต็ม"
-# navigator/widgets/shell/main_menu/main_menu.nml:224
-"Select ~b~roken links" = "เลือกลิงก์เสีย(~B~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:226
-"Tag every link here that points nowhere" = "ติดป้ายทุกลิงก์ที่นี่ที่ไม่ได้ชี้ไปที่ใด"
-# navigator/widgets/shell/main_menu/main_menu.nml:228
-"Show ~h~ard links" = "แสดงฮาร์ดลิงก์(~H~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:230
-"List every name the file at the cursor has on its file system" = "แสดงทุกชื่อของไฟล์ที่เคอร์เซอร์บนระบบไฟล์ของมัน"
-# navigator/widgets/shell/main_menu/main_menu.nml:234
-"Split/com~b~ine..." = "แยก/รวม(~B~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:236
-"Cut the file into parts of a given size, or put a split file back together" = "ตัดไฟล์เป็นส่วนตามขนาดที่กำหนด หรือรวมไฟล์ที่แยกกลับ"
-# navigator/widgets/shell/main_menu/main_menu.nml:239
-"Compare fi~l~es..." = "เปรียบเทียบไฟล์(~L~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:243, navigator/widgets/manager/panel/mouse.py:291
-"~M~ake directory" = "สร้างไดเรกทอรี(~M~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:251, navigator/widgets/manager/panel/mouse.py:233
-"Restore from Tras~h~" = "กู้คืนจากถังขยะ(~H~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:254
-"Put the selected files back where they were deleted from" = "นำไฟล์ที่เลือกกลับไปยังที่ที่ถูกลบมา"
-# navigator/widgets/shell/main_menu/main_menu.nml:256, navigator/widgets/manager/panel/mouse.py:259
-"File ~A~ttributes..." = "แอตทริบิวต์ไฟล์(~A~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:258
-"Permissions, owner, group, dates, ACLs and extended attributes" = "สิทธิ์ เจ้าของ กลุ่ม วันที่ ACL และแอตทริบิวต์ส่วนขยาย"
-# navigator/widgets/shell/main_menu/main_menu.nml:261
-"E~n~coding" = "การเข้ารหัส(~N~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:263
-"UU encoding, checksums, encryption and text conversion" = "การเข้ารหัส UU checksum การเข้ารหัสลับ และการแปลงข้อความ"
-# navigator/widgets/shell/main_menu/main_menu.nml:264
-"UU E~n~code..." = "เข้ารหัส UU(~N~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:266
-"Encode the file as plain text, the old way of mailing files" = "เข้ารหัสไฟล์เป็นข้อความธรรมดา วิธีเก่าในการส่งไฟล์ทางเมล"
-# navigator/widgets/shell/main_menu/main_menu.nml:267
-"~U~U Decode..." = "ถอดรหัส UU(~U~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:269
-"Decode the files UU-encoded in this file" = "ถอดรหัสไฟล์ที่เข้ารหัส UU ในไฟล์นี้"
-# navigator/widgets/shell/main_menu/main_menu.nml:273
-"Chec~k~sums" = "Checksum(~K~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:275
-"~C~alculate..." = "คำนวณ(~C~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:277
-"Hash the tagged files and write their checksums to a list" = "แฮชไฟล์ที่ติดป้ายและเขียน checksum ลงรายการ"
-# navigator/widgets/shell/main_menu/main_menu.nml:278
-"~V~erify" = "ตรวจสอบ(~V~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:280
-"Hash the files a checksum list names again and check them" = "แฮชไฟล์ที่รายการ checksum ระบุอีกครั้งแล้วตรวจสอบ"
-# navigator/widgets/shell/main_menu/main_menu.nml:283
-"Encr~y~ption" = "การเข้ารหัสลับ(~Y~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:285
-"~E~ncrypt..." = "เข้ารหัสลับ(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:287
-"Encrypt the tagged files with gpg or age, each beside itself" = "เข้ารหัสลับไฟล์ที่ติดป้ายด้วย gpg หรือ age แต่ละไฟล์ไว้ข้างตัวเอง"
-# navigator/widgets/shell/main_menu/main_menu.nml:288
-"~D~ecrypt" = "ถอดรหัสลับ(~D~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:290
-"Decrypt the tagged gpg or age files, each beside itself" = "ถอดรหัสลับไฟล์ gpg หรือ age ที่ติดป้าย แต่ละไฟล์ไว้ข้างตัวเอง"
-# navigator/widgets/shell/main_menu/main_menu.nml:294
-"Convert ~t~ext..." = "แปลงข้อความ(~T~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:296
-"Rewrite the tagged text files in another encoding or with other line endings" = "เขียนไฟล์ข้อความที่ติดป้ายใหม่ด้วยการเข้ารหัสอื่นหรือการขึ้นบรรทัดแบบอื่น"
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Delete single file" = "ลบไฟล์เดียว"
-# navigator/widgets/shell/main_menu/main_menu.nml:299
-"Delete the file at the cursor, not the selection" = "ลบไฟล์ที่เคอร์เซอร์ ไม่ใช่ส่วนที่เลือก"
-# navigator/widgets/shell/main_menu/main_menu.nml:301
-"Execute ~O~S command" = "รันคำสั่ง OS(~O~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:303
-"Type a command in a box and run it" = "พิมพ์คำสั่งในกล่องแล้วรัน"
-# navigator/widgets/shell/main_menu/main_menu.nml:306
-"~D~isk" = "ดิสก์(~D~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:309
-"The directory tree, volumes and the Trash" = "ต้นไม้ไดเรกทอรี วอลุ่ม และถังขยะ"
-# navigator/widgets/shell/main_menu/main_menu.nml:310
-"~D~irectory tree" = "ต้นไม้ไดเรกทอรี(~D~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:312, navigator/widgets/shell/volumes_window/volumes_window.nml:201
-"~V~olumes" = "วอลุ่ม(~V~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:314
-"Disks and partitions: mount, unmount and eject them" = "ดิสก์และพาร์ทิชัน: เมานต์ ถอด และดีดออก"
-# navigator/widgets/shell/main_menu/main_menu.nml:318
-"~M~ount image" = "เมานต์อิมเมจ(~M~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:320
-"The .iso or .img at the cursor: attached read-only, mounted and opened" = "ไฟล์ .iso หรือ .img ที่เคอร์เซอร์: แนบแบบอ่านอย่างเดียว เมานต์ และเปิด"
-# navigator/widgets/shell/main_menu/main_menu.nml:321
-"~U~nmount image" = "ถอดอิมเมจ(~U~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:323
-"The disk image the panel is in, or at its cursor: unmounted and detached" = "อิมเมจดิสก์ที่พาเนลอยู่ หรือที่เคอร์เซอร์: ถอดและแยกออก"
-# navigator/widgets/shell/main_menu/main_menu.nml:325
-"Directory ~s~izes" = "ขนาดไดเรกทอรี(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:327
-"What takes the room under the panel's directory, biggest first" = "สิ่งที่ใช้พื้นที่ใต้ไดเรกทอรีของพาเนล ใหญ่สุดก่อน"
-# navigator/widgets/shell/main_menu/main_menu.nml:331, navigator/widgets/manager/manager/navigation.py:335
-"~T~rash" = "ถังขยะ(~T~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:333
-"~E~mpty Trash" = "ล้างถังขยะ(~E~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:335, navigator/widgets/shell/root_mark.py:59
-"~U~tilities" = "ยูทิลิตี(~U~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"Calculator, calendar, remote links, the user menu and histories" = "เครื่องคิดเลข ปฏิทิน ลิงก์ระยะไกล เมนูผู้ใช้ และประวัติ"
-# navigator/widgets/shell/main_menu/main_menu.nml:339
-"S~y~stem Information" = "ข้อมูลระบบ(~Y~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:344
-"~P~rocess list" = "รายการโปรเซส(~P~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:346
-"The running processes: sort them, see one, send it a signal" = "โปรเซสที่กำลังทำงาน: เรียง ดูทีละตัว ส่งสัญญาณ"
-# navigator/widgets/shell/main_menu/main_menu.nml:350, navigator/widgets/shell/service_window/service_window.nml:214
-"~S~ervices" = "บริการ(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:352
-"The system's services: start, stop, enable them, follow their log" = "บริการของระบบ: เริ่ม หยุด เปิดใช้ และติดตามบันทึก"
-# navigator/widgets/shell/main_menu/main_menu.nml:356
-"System mo~n~itor" = "ตัวเฝ้าดูระบบ(~N~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:358
-"Each processor's load, the memory and the temperature sensors, read live" = "โหลดของแต่ละโปรเซสเซอร์ หน่วยความจำ และเซนเซอร์อุณหภูมิ แบบสด"
-# navigator/widgets/shell/main_menu/main_menu.nml:364
-"Ca~l~endar" = "ปฏิทิน(~L~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:368
-"Pick a character to type where the cursor is" = "เลือกอักขระเพื่อพิมพ์ที่เคอร์เซอร์"
-# navigator/widgets/shell/main_menu/main_menu.nml:380
-"Lin~k~" = "ลิงก์(~K~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:383
-"A server, a share, a container or a phone: its files in the active panel" = "เซิร์ฟเวอร์ แชร์ คอนเทนเนอร์ หรือโทรศัพท์: ไฟล์ของมันในพาเนลที่ใช้งาน"
-# navigator/widgets/shell/main_menu/main_menu.nml:384
-"~S~SH (SFTP)..." = "~S~SH (SFTP)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:385
-"~F~TP..." = "~F~TP..."
-# navigator/widgets/shell/main_menu/main_menu.nml:386
-"S~M~B (Windows share)..." = "S~M~B (Windows share)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:387
-"S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:389
-"~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:390
-"A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "โทรศัพท์ แชร์ WebDAV Google Drive: อะไรก็ตามที่เดสก์ท็อปเมานต์ได้"
-# navigator/widgets/shell/main_menu/main_menu.nml:393, navigator/widgets/shell/main_menu/main_menu.nml:410
-"~D~ocker container..." = "คอนเทนเนอร์ Docker(~D~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:394
-"A running container's files, through docker exec" = "ไฟล์ของคอนเทนเนอร์ที่กำลังทำงาน ผ่าน docker exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:395, navigator/widgets/shell/main_menu/main_menu.nml:412
-"~P~odman container..." = "คอนเทนเนอร์ Podman(~P~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:396
-"A running container's files, through podman exec" = "ไฟล์ของคอนเทนเนอร์ที่กำลังทำงาน ผ่าน podman exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:397, navigator/widgets/shell/main_menu/main_menu.nml:414
-"~A~ndroid device (adb)..." = "อุปกรณ์ Android (adb)(~A~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:398
-"A phone's or a tablet's files, over USB debugging" = "ไฟล์ของโทรศัพท์หรือแท็บเล็ต ผ่าน USB debugging"
-# navigator/widgets/shell/main_menu/main_menu.nml:401
-"~r~clone remote..." = "รีโมต rclone(~R~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:402
-"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox และอีกราวเจ็ดสิบบริการ ที่ตั้งค่าด้วย rclone config"
-# navigator/widgets/shell/main_menu/main_menu.nml:404
-"Rem~o~te shell" = "เชลล์ระยะไกล(~O~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:407
-"A shell on a server, in a container or on a phone, in a window" = "เชลล์บนเซิร์ฟเวอร์ ในคอนเทนเนอร์ หรือบนโทรศัพท์ ในหน้าต่าง"
-# navigator/widgets/shell/main_menu/main_menu.nml:408
-"~S~SH..." = "~S~SH..."
-# navigator/widgets/shell/main_menu/main_menu.nml:409
-"A login shell on a server, ssh -t" = "เชลล์ล็อกอินบนเซิร์ฟเวอร์ ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:411
-"A shell in a running container, docker exec -it" = "เชลล์ในคอนเทนเนอร์ที่กำลังทำงาน docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:413
-"A shell in a running container, podman exec -it" = "เชลล์ในคอนเทนเนอร์ที่กำลังทำงาน podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:415
-"A shell on a phone or a tablet, adb shell" = "เชลล์บนโทรศัพท์หรือแท็บเล็ต adb shell"
-# navigator/widgets/shell/main_menu/main_menu.nml:416
-"~D~isconnect" = "ตัดการเชื่อมต่อ(~D~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:418
-"Close a connection; its panels go back to the disk" = "ปิดการเชื่อมต่อ พาเนลของมันกลับไปที่ดิสก์"
-# navigator/widgets/shell/main_menu/main_menu.nml:421, navigator/widgets/shell/shell/links.py:547
-"Elevate ~r~oot access" = "ยกระดับสิทธิ์ root(~R~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:424, navigator/widgets/shell/shell/links.py:548
-"Open root access now: the console's shell and a step refused permission run as root" = "เปิดสิทธิ์ root ตอนนี้: เชลล์ของคอนโซลและขั้นตอนที่ถูกปฏิเสธสิทธิ์จะรันในฐานะ root"
-# navigator/widgets/shell/main_menu/main_menu.nml:425
-"Saved l~i~nks..." = "ลิงก์ที่บันทึกไว้(~I~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:427
-"The saved connections: edit them, or connect to one" = "การเชื่อมต่อที่บันทึกไว้: แก้ไข หรือเชื่อมต่อ"
-# navigator/widgets/shell/main_menu/main_menu.nml:429
-"Edi~t~ environment" = "แก้ไขสภาพแวดล้อม(~T~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:431
-"Edit the environment variables commands run with" = "แก้ไขตัวแปรสภาพแวดล้อมที่คำสั่งใช้รัน"
-# navigator/widgets/shell/main_menu/main_menu.nml:432
-"~U~ser menu" = "เมนูผู้ใช้(~U~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:434
-"Commands ~H~istory" = "ประวัติคำสั่ง(~H~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:437
-"Fu~z~zy history search..." = "ค้นหาประวัติแบบคลุมเครือ(~Z~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:439
-"The commands typed, here and in the shell, searched by fzf" = "คำสั่งที่พิมพ์ ที่นี่และในเชลล์ ค้นด้วย fzf"
-# navigator/widgets/shell/main_menu/main_menu.nml:440
-"File ~E~dit History" = "ประวัติการแก้ไขไฟล์(~E~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:442
-"File ~V~iew History" = "ประวัติการดูไฟล์(~V~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:444
-"~M~anager" = "ตัวจัดการ(~M~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:447
-"New file managers, swapping and hiding panels, bookmarks" = "ตัวจัดการไฟล์ใหม่ การสลับและซ่อนพาเนล ที่คั่นหน้า"
-# navigator/widgets/shell/main_menu/main_menu.nml:450
-"~S~wap panels" = "สลับพาเนล(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:452
-"Show/hide ~l~eft panel" = "แสดง/ซ่อนพาเนลซ้าย(~L~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:454
-"Show/hide ~r~ight panel" = "แสดง/ซ่อนพาเนลขวา(~R~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:456
-"Show/hide inactive ~p~anel" = "แสดง/ซ่อนพาเนลที่ไม่ใช้งาน(~P~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:458
-"Hide the panel without the keyboard, or show it again" = "ซ่อนพาเนลที่ไม่มีแป้นพิมพ์ หรือแสดงอีกครั้ง"
-# navigator/widgets/shell/main_menu/main_menu.nml:461
-"~M~iller columns" = "คอลัมน์ Miller(~M~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:463
-"Browse in columns, each directory beside its parent" = "ท่องแบบคอลัมน์ แต่ละไดเรกทอรีอยู่ข้างไดเรกทอรีแม่"
-# navigator/widgets/shell/main_menu/main_menu.nml:465
-"Bookmarks le~f~t" = "ที่คั่นหน้าซ้าย(~F~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:467
-"Send the left panel to a bookmarked directory" = "ส่งพาเนลซ้ายไปยังไดเรกทอรีที่คั่นหน้าไว้"
-# navigator/widgets/shell/main_menu/main_menu.nml:468
-"Bookmarks rig~h~t" = "ที่คั่นหน้าขวา(~H~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:470
-"Send the right panel to a bookmarked directory" = "ส่งพาเนลขวาไปยังไดเรกทอรีที่คั่นหน้าไว้"
-# navigator/widgets/shell/main_menu/main_menu.nml:474
-"Settings, configuration files, the desktop and colours" = "การตั้งค่า ไฟล์กำหนดค่า เดสก์ท็อป และสี"
-# navigator/widgets/shell/main_menu/main_menu.nml:477
-"Sett~i~ngs..." = "การตั้งค่า(~I~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:478
-"Every setup page in one box, behind tabs" = "ทุกหน้าการตั้งค่าในกล่องเดียว หลังแท็บ"
-# navigator/widgets/shell/main_menu/main_menu.nml:480
-"~C~onfiguration" = "การกำหนดค่า(~C~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:482
-"S~y~stem Setup..." = "ตั้งค่าระบบ(~Y~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:484
-"~S~tartup..." = "การเริ่มต้น(~S~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:486
-"~I~nterface..." = "ส่วนติดต่อ(~I~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:488
-"~C~onfirmations..." = "การยืนยัน(~C~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:491
-"Screen sa~v~ers..." = "โปรแกรมพักหน้าจอ(~V~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:493
-"C~o~untry support..." = "การรองรับประเทศ(~O~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:495
-"Comm~u~nications..." = "การสื่อสาร(~U~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:497
-"Settings for remote connections" = "การตั้งค่าการเชื่อมต่อระยะไกล"
-# navigator/widgets/shell/main_menu/main_menu.nml:499
-"~E~ditor/Viewer..." = "ตัวแก้ไข/ตัวดู(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:502
-"~K~ey bindings..." = "ปุ่มลัด(~K~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:504
-"~F~ile Manager" = "ตัวจัดการไฟล์(~F~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:506
-"~S~etup..." = "ตั้งค่า(~S~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:508
-"~I~nformation panel..." = "พาเนลข้อมูล(~I~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:511
-"New Manager ~d~efaults..." = "ค่าเริ่มต้นของตัวจัดการใหม่(~D~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:514
-"~C~olumn defaults..." = "ค่าเริ่มต้นคอลัมน์(~C~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:516
-"The columns a new panel shows" = "คอลัมน์ที่พาเนลใหม่แสดง"
-# navigator/widgets/shell/main_menu/main_menu.nml:517
-"~H~ighlight groups..." = "กลุ่มการเน้น(~H~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:520
-"A~r~chives" = "ไฟล์บีบอัด(~R~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:522
-"Current archiver..." = "ตัวบีบอัดปัจจุบัน..."
-# navigator/widgets/shell/main_menu/main_menu.nml:524
-"~Q~uick run file edit..." = "แก้ไขไฟล์ quick run(~Q~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:526
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "แก้ไข quickrun.ini: คำสั่งที่ Ctrl+Shift+F1 ถึง F10 รัน"
-# navigator/widgets/shell/main_menu/main_menu.nml:527
-"E~x~tension file edit..." = "แก้ไขไฟล์นามสกุล(~X~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:529
-"Edit extensions.ini: what Enter runs for each kind of file" = "แก้ไข extensions.ini: สิ่งที่ Enter รันสำหรับไฟล์แต่ละชนิด"
-# navigator/widgets/shell/main_menu/main_menu.nml:530
-"~H~ighlight file edit..." = "แก้ไขไฟล์การเน้น(~H~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:532
-"Edit highlight.ini: which syntax colours which file" = "แก้ไข highlight.ini: ไวยากรณ์ใดระบายสีไฟล์ใด"
-# navigator/widgets/shell/main_menu/main_menu.nml:533
-"Macro file e~d~it..." = "แก้ไขไฟล์มาโคร(~D~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:535
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "แก้ไข macros.ini: มาโครของตัวแก้ไข ที่ Ctrl+J 0 เสนอ"
-# navigator/widgets/shell/main_menu/main_menu.nml:536
-"~G~lobal menu definition..." = "กำหนดเมนูส่วนกลาง(~G~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:538
-"Edit the F2 user menu used everywhere" = "แก้ไขเมนูผู้ใช้ F2 ที่ใช้ทุกที่"
-# navigator/widgets/shell/main_menu/main_menu.nml:539
-"Local ~m~enu definition..." = "กำหนดเมนูเฉพาะที่(~M~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:541
-"Edit this directory's own F2 user menu" = "แก้ไขเมนูผู้ใช้ F2 ของไดเรกทอรีนี้"
-# navigator/widgets/shell/main_menu/main_menu.nml:542
-"~V~iewers..." = "ตัวดู(~V~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:544
-"Edit viewers.ini: the external viewer for each kind of file" = "แก้ไข viewers.ini: ตัวดูภายนอกสำหรับไฟล์แต่ละชนิด"
-# navigator/widgets/shell/main_menu/main_menu.nml:545
-"~E~ditors..." = "ตัวแก้ไข(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:547
-"Edit editors.ini: the external editor for each kind of file" = "แก้ไข editors.ini: ตัวแก้ไขภายนอกสำหรับไฟล์แต่ละชนิด"
-# navigator/widgets/shell/main_menu/main_menu.nml:549
-"~S~ave desktop" = "บันทึกเดสก์ท็อป(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"Keep the open windows, to have them back later" = "เก็บหน้าต่างที่เปิดอยู่ไว้เปิดคืนภายหลัง"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"~L~oad desktop" = "โหลดเดสก์ท็อป(~L~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Replace these windows with the ones last saved" = "แทนหน้าต่างเหล่านี้ด้วยที่บันทึกล่าสุด"
-# navigator/widgets/shell/main_menu/main_menu.nml:556
-"C~o~lors..." = "สี(~O~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:558
-"S~t~ore palette" = "บันทึกชุดสี(~T~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:560
-"Save the colours as a theme of your own" = "บันทึกสีเป็นธีมของคุณเอง"
-# navigator/widgets/shell/main_menu/main_menu.nml:561
-"Lo~a~d palette" = "โหลดชุดสี(~A~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:563
-"Use colours saved in a file" = "ใช้สีที่บันทึกในไฟล์"
-# navigator/widgets/shell/main_menu/main_menu.nml:564
-"~W~indow" = "หน้าต่าง(~W~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:567
-"Arrange, switch between and close windows" = "จัด สลับ และปิดหน้าต่าง"
-# navigator/widgets/shell/main_menu/main_menu.nml:568
-"~T~ile" = "เรียงต่อกัน(~T~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:570
-"C~a~scade" = "ซ้อนเหลื่อม(~A~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:576
-"Open another window on this editor's text" = "เปิดอีกหน้าต่างสำหรับข้อความของตัวแก้ไขนี้"
-# navigator/widgets/shell/main_menu/main_menu.nml:577
-"Cl~o~se all" = "ปิดทั้งหมด(~O~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:580
-"~S~ize/Move" = "ขนาด/ย้าย(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:582
-"Move and size the window with the keyboard" = "ย้ายและปรับขนาดหน้าต่างด้วยแป้นพิมพ์"
-# navigator/widgets/shell/main_menu/main_menu.nml:583
-"~Z~oom" = "ขยาย(~Z~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:585
-"~N~ext" = "ถัดไป(~N~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:587
-"~P~revious" = "ก่อนหน้า(~P~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
+"Pro~j~ects" = "โปรเจกต์(~J~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:144
+"Open a folder as a project: its tree, and its files in tabs" = "เปิดโฟลเดอร์เป็นโปรเจกต์: ต้นไม้ของโฟลเดอร์ และไฟล์ในแท็บ"
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:602
 "~L~ist..." = "รายการ(~L~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:594
+# navigator/widgets/shell/main_menu/main_menu.nml:147
+"The projects opened before, newest first" = "โปรเจกต์ที่เปิดก่อนหน้า ล่าสุดก่อน"
+# navigator/widgets/shell/main_menu/main_menu.nml:149
+"Open ~w~ith..." = "เปิดด้วย(~W~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:151
+"Open the file in a desktop application chosen from a list" = "เปิดไฟล์ด้วยแอปพลิเคชันเดสก์ท็อปที่เลือกจากรายการ"
+# navigator/widgets/shell/main_menu/main_menu.nml:156
+"Replace in files..." = "แทนที่ในไฟล์..."
+# navigator/widgets/shell/main_menu/main_menu.nml:158
+"Find files holding a text and replace it in them, file by file" = "หาไฟล์ที่มีข้อความแล้วแทนที่ทีละไฟล์"
+# navigator/widgets/shell/main_menu/main_menu.nml:159, navigator/widgets/manager/panel/mouse.py:247
+"~C~opy..." = "คัดลอก(~C~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:161, navigator/widgets/manager/panel/mouse.py:248
+"~R~ename/Move..." = "เปลี่ยนชื่อ/ย้าย(~R~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:165
+"Rename ~t~ools" = "เครื่องมือเปลี่ยนชื่อ(~T~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:168
+"Quick rename and multi-rename" = "เปลี่ยนชื่อด่วนและเปลี่ยนชื่อหลายไฟล์"
+# navigator/widgets/shell/main_menu/main_menu.nml:171
+"~Q~uick rename..." = "เปลี่ยนชื่อด่วน(~Q~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:173
+"Rename the file at the cursor in a small box" = "เปลี่ยนชื่อไฟล์ที่เคอร์เซอร์ในกล่องเล็ก"
+# navigator/widgets/shell/main_menu/main_menu.nml:176
+"M~u~lti-rename..." = "เปลี่ยนชื่อหลายไฟล์(~U~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:178
+"Rename the tagged files by a pattern" = "เปลี่ยนชื่อไฟล์ที่ติดป้ายตามรูปแบบ"
+# navigator/widgets/shell/main_menu/main_menu.nml:181
+"Select ~b~ad names" = "เลือกชื่อที่เสีย(~B~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:183
+"Tag names that are not UTF-8 or NFC, hold control characters or differ only by case" = "ติดป้ายชื่อที่ไม่ใช่ UTF-8 หรือ NFC มีอักขระควบคุม หรือต่างกันแค่ตัวพิมพ์"
+# navigator/widgets/shell/main_menu/main_menu.nml:185
+"~U~ndo file operation" = "เลิกทำการกระทำกับไฟล์(~U~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:187
+"Take back the last copy, move, rename, delete to Trash or new directory" = "ย้อนการคัดลอก ย้าย เปลี่ยนชื่อ ทิ้งลงถังขยะ หรือสร้างไดเรกทอรีครั้งล่าสุด"
+# navigator/widgets/shell/main_menu/main_menu.nml:191
+"Arch~i~ve" = "ไฟล์บีบอัด(~I~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:193
+"Open, create, extract and test archives" = "เปิด สร้าง แตก และทดสอบไฟล์บีบอัด"
+# navigator/widgets/shell/main_menu/main_menu.nml:197
+"~O~pen archive" = "เปิดไฟล์บีบอัด(~O~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:199
+"Open the file at the cursor as an archive, whatever its name" = "เปิดไฟล์ที่เคอร์เซอร์เป็นไฟล์บีบอัด ไม่ว่าชื่ออะไร"
+# navigator/widgets/shell/main_menu/main_menu.nml:203
+"Create arch~i~ve..." = "สร้างไฟล์บีบอัด(~I~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:205
+"Ex~t~ract archive..." = "แตกไฟล์บีบอัด(~T~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:210, navigator/widgets/manager/panel/mouse.py:272
+"E~x~tract to..." = "แตกไฟล์ไปที่(~X~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:212, navigator/widgets/manager/manager/archives.py:257
+"Test archive" = "ทดสอบไฟล์บีบอัด"
+# navigator/widgets/shell/main_menu/main_menu.nml:214
+"Read the archive through and check it for errors" = "อ่านไฟล์บีบอัดทั้งหมดและตรวจหาข้อผิดพลาด"
+# navigator/widgets/shell/main_menu/main_menu.nml:218
+"Link~s~" = "ลิงก์(~S~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:221
+"Create ~l~ink..." = "สร้างลิงก์(~L~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:222
+"Make a symbolic or hard link to each selected file" = "สร้างลิงก์สัญลักษณ์หรือฮาร์ดลิงก์ไปยังแต่ละไฟล์ที่เลือก"
+# navigator/widgets/shell/main_menu/main_menu.nml:224
+"~E~dit link target..." = "แก้ไขเป้าหมายลิงก์(~E~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:226
+"Change what the selected links point at" = "เปลี่ยนสิ่งที่ลิงก์ที่เลือกชี้ไป"
+# navigator/widgets/shell/main_menu/main_menu.nml:227
+"Make ~r~elative" = "ทำเป็นสัมพัทธ์(~R~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:229
+"Rewrite each selected link's target relative to the link" = "เขียนเป้าหมายของแต่ละลิงก์ที่เลือกใหม่ให้สัมพัทธ์กับลิงก์"
+# navigator/widgets/shell/main_menu/main_menu.nml:230
+"Make ~a~bsolute" = "ทำเป็นสัมบูรณ์(~A~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:232
+"Rewrite each selected link's target as a full path" = "เขียนเป้าหมายของแต่ละลิงก์ที่เลือกใหม่เป็นพาธเต็ม"
+# navigator/widgets/shell/main_menu/main_menu.nml:234
+"Select ~b~roken links" = "เลือกลิงก์เสีย(~B~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:236
+"Tag every link here that points nowhere" = "ติดป้ายทุกลิงก์ที่นี่ที่ไม่ได้ชี้ไปที่ใด"
+# navigator/widgets/shell/main_menu/main_menu.nml:238
+"Show ~h~ard links" = "แสดงฮาร์ดลิงก์(~H~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:240
+"List every name the file at the cursor has on its file system" = "แสดงทุกชื่อของไฟล์ที่เคอร์เซอร์บนระบบไฟล์ของมัน"
+# navigator/widgets/shell/main_menu/main_menu.nml:244
+"Split/com~b~ine..." = "แยก/รวม(~B~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:246
+"Cut the file into parts of a given size, or put a split file back together" = "ตัดไฟล์เป็นส่วนตามขนาดที่กำหนด หรือรวมไฟล์ที่แยกกลับ"
+# navigator/widgets/shell/main_menu/main_menu.nml:249
+"Compare fi~l~es..." = "เปรียบเทียบไฟล์(~L~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:253, navigator/widgets/manager/panel/mouse.py:291
+"~M~ake directory" = "สร้างไดเรกทอรี(~M~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:261, navigator/widgets/manager/panel/mouse.py:233
+"Restore from Tras~h~" = "กู้คืนจากถังขยะ(~H~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:264
+"Put the selected files back where they were deleted from" = "นำไฟล์ที่เลือกกลับไปยังที่ที่ถูกลบมา"
+# navigator/widgets/shell/main_menu/main_menu.nml:266, navigator/widgets/manager/panel/mouse.py:259
+"File ~A~ttributes..." = "แอตทริบิวต์ไฟล์(~A~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:268
+"Permissions, owner, group, dates, ACLs and extended attributes" = "สิทธิ์ เจ้าของ กลุ่ม วันที่ ACL และแอตทริบิวต์ส่วนขยาย"
+# navigator/widgets/shell/main_menu/main_menu.nml:271
+"E~n~coding" = "การเข้ารหัส(~N~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:273
+"UU encoding, checksums, encryption and text conversion" = "การเข้ารหัส UU checksum การเข้ารหัสลับ และการแปลงข้อความ"
+# navigator/widgets/shell/main_menu/main_menu.nml:274
+"UU E~n~code..." = "เข้ารหัส UU(~N~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:276
+"Encode the file as plain text, the old way of mailing files" = "เข้ารหัสไฟล์เป็นข้อความธรรมดา วิธีเก่าในการส่งไฟล์ทางเมล"
+# navigator/widgets/shell/main_menu/main_menu.nml:277
+"~U~U Decode..." = "ถอดรหัส UU(~U~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:279
+"Decode the files UU-encoded in this file" = "ถอดรหัสไฟล์ที่เข้ารหัส UU ในไฟล์นี้"
+# navigator/widgets/shell/main_menu/main_menu.nml:283
+"Chec~k~sums" = "Checksum(~K~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:285
+"~C~alculate..." = "คำนวณ(~C~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:287
+"Hash the tagged files and write their checksums to a list" = "แฮชไฟล์ที่ติดป้ายและเขียน checksum ลงรายการ"
+# navigator/widgets/shell/main_menu/main_menu.nml:288
+"~V~erify" = "ตรวจสอบ(~V~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:290
+"Hash the files a checksum list names again and check them" = "แฮชไฟล์ที่รายการ checksum ระบุอีกครั้งแล้วตรวจสอบ"
+# navigator/widgets/shell/main_menu/main_menu.nml:293
+"Encr~y~ption" = "การเข้ารหัสลับ(~Y~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:295
+"~E~ncrypt..." = "เข้ารหัสลับ(~E~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:297
+"Encrypt the tagged files with gpg or age, each beside itself" = "เข้ารหัสลับไฟล์ที่ติดป้ายด้วย gpg หรือ age แต่ละไฟล์ไว้ข้างตัวเอง"
+# navigator/widgets/shell/main_menu/main_menu.nml:298
+"~D~ecrypt" = "ถอดรหัสลับ(~D~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:300
+"Decrypt the tagged gpg or age files, each beside itself" = "ถอดรหัสลับไฟล์ gpg หรือ age ที่ติดป้าย แต่ละไฟล์ไว้ข้างตัวเอง"
+# navigator/widgets/shell/main_menu/main_menu.nml:304
+"Convert ~t~ext..." = "แปลงข้อความ(~T~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:306
+"Rewrite the tagged text files in another encoding or with other line endings" = "เขียนไฟล์ข้อความที่ติดป้ายใหม่ด้วยการเข้ารหัสอื่นหรือการขึ้นบรรทัดแบบอื่น"
+# navigator/widgets/shell/main_menu/main_menu.nml:307
+"Delete single file" = "ลบไฟล์เดียว"
+# navigator/widgets/shell/main_menu/main_menu.nml:309
+"Delete the file at the cursor, not the selection" = "ลบไฟล์ที่เคอร์เซอร์ ไม่ใช่ส่วนที่เลือก"
+# navigator/widgets/shell/main_menu/main_menu.nml:311
+"Execute ~O~S command" = "รันคำสั่ง OS(~O~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:313
+"Type a command in a box and run it" = "พิมพ์คำสั่งในกล่องแล้วรัน"
+# navigator/widgets/shell/main_menu/main_menu.nml:316
+"~D~isk" = "ดิสก์(~D~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:319
+"The directory tree, volumes and the Trash" = "ต้นไม้ไดเรกทอรี วอลุ่ม และถังขยะ"
+# navigator/widgets/shell/main_menu/main_menu.nml:320
+"~D~irectory tree" = "ต้นไม้ไดเรกทอรี(~D~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:322, navigator/widgets/shell/volumes_window/volumes_window.nml:201
+"~V~olumes" = "วอลุ่ม(~V~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:324
+"Disks and partitions: mount, unmount and eject them" = "ดิสก์และพาร์ทิชัน: เมานต์ ถอด และดีดออก"
+# navigator/widgets/shell/main_menu/main_menu.nml:328
+"~M~ount image" = "เมานต์อิมเมจ(~M~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:330
+"The .iso or .img at the cursor: attached read-only, mounted and opened" = "ไฟล์ .iso หรือ .img ที่เคอร์เซอร์: แนบแบบอ่านอย่างเดียว เมานต์ และเปิด"
+# navigator/widgets/shell/main_menu/main_menu.nml:331
+"~U~nmount image" = "ถอดอิมเมจ(~U~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:333
+"The disk image the panel is in, or at its cursor: unmounted and detached" = "อิมเมจดิสก์ที่พาเนลอยู่ หรือที่เคอร์เซอร์: ถอดและแยกออก"
+# navigator/widgets/shell/main_menu/main_menu.nml:335
+"Directory ~s~izes" = "ขนาดไดเรกทอรี(~S~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:337
+"What takes the room under the panel's directory, biggest first" = "สิ่งที่ใช้พื้นที่ใต้ไดเรกทอรีของพาเนล ใหญ่สุดก่อน"
+# navigator/widgets/shell/main_menu/main_menu.nml:341, navigator/widgets/manager/manager/navigation.py:335
+"~T~rash" = "ถังขยะ(~T~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:343
+"~E~mpty Trash" = "ล้างถังขยะ(~E~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:345, navigator/widgets/shell/root_mark.py:59
+"~U~tilities" = "ยูทิลิตี(~U~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:348
+"Calculator, calendar, remote links, the user menu and histories" = "เครื่องคิดเลข ปฏิทิน ลิงก์ระยะไกล เมนูผู้ใช้ และประวัติ"
+# navigator/widgets/shell/main_menu/main_menu.nml:349
+"S~y~stem Information" = "ข้อมูลระบบ(~Y~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:354
+"~P~rocess list" = "รายการโปรเซส(~P~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:356
+"The running processes: sort them, see one, send it a signal" = "โปรเซสที่กำลังทำงาน: เรียง ดูทีละตัว ส่งสัญญาณ"
+# navigator/widgets/shell/main_menu/main_menu.nml:360, navigator/widgets/shell/service_window/service_window.nml:214
+"~S~ervices" = "บริการ(~S~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:362
+"The system's services: start, stop, enable them, follow their log" = "บริการของระบบ: เริ่ม หยุด เปิดใช้ และติดตามบันทึก"
+# navigator/widgets/shell/main_menu/main_menu.nml:366
+"System mo~n~itor" = "ตัวเฝ้าดูระบบ(~N~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:368
+"Each processor's load, the memory and the temperature sensors, read live" = "โหลดของแต่ละโปรเซสเซอร์ หน่วยความจำ และเซนเซอร์อุณหภูมิ แบบสด"
+# navigator/widgets/shell/main_menu/main_menu.nml:374
+"Ca~l~endar" = "ปฏิทิน(~L~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:378
+"Pick a character to type where the cursor is" = "เลือกอักขระเพื่อพิมพ์ที่เคอร์เซอร์"
+# navigator/widgets/shell/main_menu/main_menu.nml:390
+"Lin~k~" = "ลิงก์(~K~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:393
+"A server, a share, a container or a phone: its files in the active panel" = "เซิร์ฟเวอร์ แชร์ คอนเทนเนอร์ หรือโทรศัพท์: ไฟล์ของมันในพาเนลที่ใช้งาน"
+# navigator/widgets/shell/main_menu/main_menu.nml:394
+"~S~SH (SFTP)..." = "~S~SH (SFTP)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:395
+"~F~TP..." = "~F~TP..."
+# navigator/widgets/shell/main_menu/main_menu.nml:396
+"S~M~B (Windows share)..." = "S~M~B (Windows share)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:397
+"S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:399
+"~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:400
+"A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "โทรศัพท์ แชร์ WebDAV Google Drive: อะไรก็ตามที่เดสก์ท็อปเมานต์ได้"
+# navigator/widgets/shell/main_menu/main_menu.nml:403, navigator/widgets/shell/main_menu/main_menu.nml:420
+"~D~ocker container..." = "คอนเทนเนอร์ Docker(~D~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:404
+"A running container's files, through docker exec" = "ไฟล์ของคอนเทนเนอร์ที่กำลังทำงาน ผ่าน docker exec"
+# navigator/widgets/shell/main_menu/main_menu.nml:405, navigator/widgets/shell/main_menu/main_menu.nml:422
+"~P~odman container..." = "คอนเทนเนอร์ Podman(~P~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:406
+"A running container's files, through podman exec" = "ไฟล์ของคอนเทนเนอร์ที่กำลังทำงาน ผ่าน podman exec"
+# navigator/widgets/shell/main_menu/main_menu.nml:407, navigator/widgets/shell/main_menu/main_menu.nml:424
+"~A~ndroid device (adb)..." = "อุปกรณ์ Android (adb)(~A~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:408
+"A phone's or a tablet's files, over USB debugging" = "ไฟล์ของโทรศัพท์หรือแท็บเล็ต ผ่าน USB debugging"
+# navigator/widgets/shell/main_menu/main_menu.nml:411
+"~r~clone remote..." = "รีโมต rclone(~R~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:412
+"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox และอีกราวเจ็ดสิบบริการ ที่ตั้งค่าด้วย rclone config"
+# navigator/widgets/shell/main_menu/main_menu.nml:414
+"Rem~o~te shell" = "เชลล์ระยะไกล(~O~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:417
+"A shell on a server, in a container or on a phone, in a window" = "เชลล์บนเซิร์ฟเวอร์ ในคอนเทนเนอร์ หรือบนโทรศัพท์ ในหน้าต่าง"
+# navigator/widgets/shell/main_menu/main_menu.nml:418
+"~S~SH..." = "~S~SH..."
+# navigator/widgets/shell/main_menu/main_menu.nml:419
+"A login shell on a server, ssh -t" = "เชลล์ล็อกอินบนเซิร์ฟเวอร์ ssh -t"
+# navigator/widgets/shell/main_menu/main_menu.nml:421
+"A shell in a running container, docker exec -it" = "เชลล์ในคอนเทนเนอร์ที่กำลังทำงาน docker exec -it"
+# navigator/widgets/shell/main_menu/main_menu.nml:423
+"A shell in a running container, podman exec -it" = "เชลล์ในคอนเทนเนอร์ที่กำลังทำงาน podman exec -it"
+# navigator/widgets/shell/main_menu/main_menu.nml:425
+"A shell on a phone or a tablet, adb shell" = "เชลล์บนโทรศัพท์หรือแท็บเล็ต adb shell"
+# navigator/widgets/shell/main_menu/main_menu.nml:426
+"~D~isconnect" = "ตัดการเชื่อมต่อ(~D~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:428
+"Close a connection; its panels go back to the disk" = "ปิดการเชื่อมต่อ พาเนลของมันกลับไปที่ดิสก์"
+# navigator/widgets/shell/main_menu/main_menu.nml:431, navigator/widgets/shell/shell/links.py:547
+"Elevate ~r~oot access" = "ยกระดับสิทธิ์ root(~R~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:434, navigator/widgets/shell/shell/links.py:548
+"Open root access now: the console's shell and a step refused permission run as root" = "เปิดสิทธิ์ root ตอนนี้: เชลล์ของคอนโซลและขั้นตอนที่ถูกปฏิเสธสิทธิ์จะรันในฐานะ root"
+# navigator/widgets/shell/main_menu/main_menu.nml:435
+"Saved l~i~nks..." = "ลิงก์ที่บันทึกไว้(~I~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:437
+"The saved connections: edit them, or connect to one" = "การเชื่อมต่อที่บันทึกไว้: แก้ไข หรือเชื่อมต่อ"
+# navigator/widgets/shell/main_menu/main_menu.nml:439
+"Edi~t~ environment" = "แก้ไขสภาพแวดล้อม(~T~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:441
+"Edit the environment variables commands run with" = "แก้ไขตัวแปรสภาพแวดล้อมที่คำสั่งใช้รัน"
+# navigator/widgets/shell/main_menu/main_menu.nml:442
+"~U~ser menu" = "เมนูผู้ใช้(~U~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:444
+"Commands ~H~istory" = "ประวัติคำสั่ง(~H~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:447
+"Fu~z~zy history search..." = "ค้นหาประวัติแบบคลุมเครือ(~Z~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:449
+"The commands typed, here and in the shell, searched by fzf" = "คำสั่งที่พิมพ์ ที่นี่และในเชลล์ ค้นด้วย fzf"
+# navigator/widgets/shell/main_menu/main_menu.nml:450
+"File ~E~dit History" = "ประวัติการแก้ไขไฟล์(~E~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:452
+"File ~V~iew History" = "ประวัติการดูไฟล์(~V~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:454
+"~M~anager" = "ตัวจัดการ(~M~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:457
+"New file managers, swapping and hiding panels, bookmarks" = "ตัวจัดการไฟล์ใหม่ การสลับและซ่อนพาเนล ที่คั่นหน้า"
+# navigator/widgets/shell/main_menu/main_menu.nml:460
+"~S~wap panels" = "สลับพาเนล(~S~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:462
+"Show/hide ~l~eft panel" = "แสดง/ซ่อนพาเนลซ้าย(~L~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:464
+"Show/hide ~r~ight panel" = "แสดง/ซ่อนพาเนลขวา(~R~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:466
+"Show/hide inactive ~p~anel" = "แสดง/ซ่อนพาเนลที่ไม่ใช้งาน(~P~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:468
+"Hide the panel without the keyboard, or show it again" = "ซ่อนพาเนลที่ไม่มีแป้นพิมพ์ หรือแสดงอีกครั้ง"
+# navigator/widgets/shell/main_menu/main_menu.nml:471
+"~M~iller columns" = "คอลัมน์ Miller(~M~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:473
+"Browse in columns, each directory beside its parent" = "ท่องแบบคอลัมน์ แต่ละไดเรกทอรีอยู่ข้างไดเรกทอรีแม่"
+# navigator/widgets/shell/main_menu/main_menu.nml:475
+"Bookmarks le~f~t" = "ที่คั่นหน้าซ้าย(~F~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:477
+"Send the left panel to a bookmarked directory" = "ส่งพาเนลซ้ายไปยังไดเรกทอรีที่คั่นหน้าไว้"
+# navigator/widgets/shell/main_menu/main_menu.nml:478
+"Bookmarks rig~h~t" = "ที่คั่นหน้าขวา(~H~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:480
+"Send the right panel to a bookmarked directory" = "ส่งพาเนลขวาไปยังไดเรกทอรีที่คั่นหน้าไว้"
+# navigator/widgets/shell/main_menu/main_menu.nml:484
+"Settings, configuration files, the desktop and colours" = "การตั้งค่า ไฟล์กำหนดค่า เดสก์ท็อป และสี"
+# navigator/widgets/shell/main_menu/main_menu.nml:487
+"Sett~i~ngs..." = "การตั้งค่า(~I~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:488
+"Every setup page in one box, behind tabs" = "ทุกหน้าการตั้งค่าในกล่องเดียว หลังแท็บ"
+# navigator/widgets/shell/main_menu/main_menu.nml:490
+"~C~onfiguration" = "การกำหนดค่า(~C~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:492
+"S~y~stem Setup..." = "ตั้งค่าระบบ(~Y~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:494
+"~S~tartup..." = "การเริ่มต้น(~S~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:496
+"~I~nterface..." = "ส่วนติดต่อ(~I~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:498
+"~C~onfirmations..." = "การยืนยัน(~C~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:501
+"Screen sa~v~ers..." = "โปรแกรมพักหน้าจอ(~V~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:503
+"C~o~untry support..." = "การรองรับประเทศ(~O~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:505
+"Comm~u~nications..." = "การสื่อสาร(~U~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:507
+"Settings for remote connections" = "การตั้งค่าการเชื่อมต่อระยะไกล"
+# navigator/widgets/shell/main_menu/main_menu.nml:509
+"~E~ditor/Viewer..." = "ตัวแก้ไข/ตัวดู(~E~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:512
+"~K~ey bindings..." = "ปุ่มลัด(~K~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:514
+"~F~ile Manager" = "ตัวจัดการไฟล์(~F~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:516
+"~S~etup..." = "ตั้งค่า(~S~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:518
+"~I~nformation panel..." = "พาเนลข้อมูล(~I~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:521
+"New Manager ~d~efaults..." = "ค่าเริ่มต้นของตัวจัดการใหม่(~D~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:524
+"~C~olumn defaults..." = "ค่าเริ่มต้นคอลัมน์(~C~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:526
+"The columns a new panel shows" = "คอลัมน์ที่พาเนลใหม่แสดง"
+# navigator/widgets/shell/main_menu/main_menu.nml:527
+"~H~ighlight groups..." = "กลุ่มการเน้น(~H~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:530
+"A~r~chives" = "ไฟล์บีบอัด(~R~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:532
+"Current archiver..." = "ตัวบีบอัดปัจจุบัน..."
+# navigator/widgets/shell/main_menu/main_menu.nml:534
+"~Q~uick run file edit..." = "แก้ไขไฟล์ quick run(~Q~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:536
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "แก้ไข quickrun.ini: คำสั่งที่ Ctrl+Shift+F1 ถึง F10 รัน"
+# navigator/widgets/shell/main_menu/main_menu.nml:537
+"E~x~tension file edit..." = "แก้ไขไฟล์นามสกุล(~X~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:539
+"Edit extensions.ini: what Enter runs for each kind of file" = "แก้ไข extensions.ini: สิ่งที่ Enter รันสำหรับไฟล์แต่ละชนิด"
+# navigator/widgets/shell/main_menu/main_menu.nml:540
+"~H~ighlight file edit..." = "แก้ไขไฟล์การเน้น(~H~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:542
+"Edit highlight.ini: which syntax colours which file" = "แก้ไข highlight.ini: ไวยากรณ์ใดระบายสีไฟล์ใด"
+# navigator/widgets/shell/main_menu/main_menu.nml:543
+"Macro file e~d~it..." = "แก้ไขไฟล์มาโคร(~D~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:545
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "แก้ไข macros.ini: มาโครของตัวแก้ไข ที่ Ctrl+J 0 เสนอ"
+# navigator/widgets/shell/main_menu/main_menu.nml:546
+"~G~lobal menu definition..." = "กำหนดเมนูส่วนกลาง(~G~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:548
+"Edit the F2 user menu used everywhere" = "แก้ไขเมนูผู้ใช้ F2 ที่ใช้ทุกที่"
+# navigator/widgets/shell/main_menu/main_menu.nml:549
+"Local ~m~enu definition..." = "กำหนดเมนูเฉพาะที่(~M~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:551
+"Edit this directory's own F2 user menu" = "แก้ไขเมนูผู้ใช้ F2 ของไดเรกทอรีนี้"
+# navigator/widgets/shell/main_menu/main_menu.nml:552
+"~V~iewers..." = "ตัวดู(~V~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:554
+"Edit viewers.ini: the external viewer for each kind of file" = "แก้ไข viewers.ini: ตัวดูภายนอกสำหรับไฟล์แต่ละชนิด"
+# navigator/widgets/shell/main_menu/main_menu.nml:555
+"~E~ditors..." = "ตัวแก้ไข(~E~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:557
+"Edit editors.ini: the external editor for each kind of file" = "แก้ไข editors.ini: ตัวแก้ไขภายนอกสำหรับไฟล์แต่ละชนิด"
+# navigator/widgets/shell/main_menu/main_menu.nml:559
+"~S~ave desktop" = "บันทึกเดสก์ท็อป(~S~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:561
+"Keep the open windows, to have them back later" = "เก็บหน้าต่างที่เปิดอยู่ไว้เปิดคืนภายหลัง"
+# navigator/widgets/shell/main_menu/main_menu.nml:562
+"~L~oad desktop" = "โหลดเดสก์ท็อป(~L~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:564
+"Replace these windows with the ones last saved" = "แทนหน้าต่างเหล่านี้ด้วยที่บันทึกล่าสุด"
+# navigator/widgets/shell/main_menu/main_menu.nml:566
+"C~o~lors..." = "สี(~O~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:568
+"S~t~ore palette" = "บันทึกชุดสี(~T~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:570
+"Save the colours as a theme of your own" = "บันทึกสีเป็นธีมของคุณเอง"
+# navigator/widgets/shell/main_menu/main_menu.nml:571
+"Lo~a~d palette" = "โหลดชุดสี(~A~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:573
+"Use colours saved in a file" = "ใช้สีที่บันทึกในไฟล์"
+# navigator/widgets/shell/main_menu/main_menu.nml:574
+"~W~indow" = "หน้าต่าง(~W~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:577
+"Arrange, switch between and close windows" = "จัด สลับ และปิดหน้าต่าง"
+# navigator/widgets/shell/main_menu/main_menu.nml:578
+"~T~ile" = "เรียงต่อกัน(~T~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:580
+"C~a~scade" = "ซ้อนเหลื่อม(~A~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:586
+"Open another window on this editor's text" = "เปิดอีกหน้าต่างสำหรับข้อความของตัวแก้ไขนี้"
+# navigator/widgets/shell/main_menu/main_menu.nml:587
+"Cl~o~se all" = "ปิดทั้งหมด(~O~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:590
+"~S~ize/Move" = "ขนาด/ย้าย(~S~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:592
+"Move and size the window with the keyboard" = "ย้ายและปรับขนาดหน้าต่างด้วยแป้นพิมพ์"
+# navigator/widgets/shell/main_menu/main_menu.nml:593
+"~Z~oom" = "ขยาย(~Z~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:595
+"~N~ext" = "ถัดไป(~N~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:597
+"~P~revious" = "ก่อนหน้า(~P~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:604
 "All the windows, to switch to one or close it" = "ทุกหน้าต่าง เพื่อสลับไปหรือปิด"
-# navigator/widgets/shell/main_menu/main_menu.nml:596
+# navigator/widgets/shell/main_menu/main_menu.nml:606
 "~B~ackground operation..." = "งานเบื้องหลัง(~B~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:598
+# navigator/widgets/shell/main_menu/main_menu.nml:608
 "Bring back the progress box of a copy or an erase running in the background" = "นำกล่องความคืบหน้าของการคัดลอกหรือการลบที่ทำงานเบื้องหลังกลับมา"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "พารามิเตอร์เมนู"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:263, navigator/lib/config/keybindings.py
+# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:286, navigator/lib/config/keybindings.py
 "System monitor" = "ตัวเฝ้าดูระบบ"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:287
+# navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:310
 "CPU" = "CPU"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:75, navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:56, navigator/lib/system/diskinfo.py:372 ...
 "Memory" = "หน่วยความจำ"
@@ -2623,12 +2631,8 @@ flag = "TH"
 "The processors, the memory and the sensors" = "โปรเซสเซอร์ หน่วยความจำ และเซนเซอร์"
 # navigator/widgets/shell/process_window/process_window.nml:49, navigator/widgets/shell/process_window/process_window.py:394, navigator/lib/config/keybindings.py
 "Process list" = "รายการโปรเซส"
-# navigator/widgets/shell/process_window/process_window.nml:95, navigator/widgets/shell/process_window/process_window.nml:238, navigator/widgets/shell/service_window/service_window.nml:87 ...
-"~F~ilter" = "ตัวกรอง(~F~)"
 # navigator/widgets/shell/process_window/process_window.nml:106
 "Show only the processes whose command, name, user or PID holds this" = "แสดงเฉพาะโปรเซสที่คำสั่ง ชื่อ ผู้ใช้ หรือ PID มีข้อความนี้"
-# navigator/widgets/shell/process_window/process_window.nml:119, navigator/widgets/shell/service_window/service_window.nml:111
-"Clear the filter" = "ล้างตัวกรอง"
 # navigator/widgets/shell/process_window/process_window.nml:162
 "~M~ine only" = "เฉพาะของฉัน(~M~)"
 # navigator/widgets/shell/process_window/process_window.nml:163, navigator/widgets/shell/process_window/process_window.nml:237
@@ -2667,7 +2671,7 @@ flag = "TH"
 "~S~ignal..." = "สัญญาณ(~S~)..."
 # navigator/widgets/shell/process_window/process_window.nml:243, navigator/widgets/shell/process_window/process_window.py:419
 "~K~ill..." = "Kill(~K~)..."
-# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:353, navigator/widgets/shell/service_window/service_window.py:349 ...
+# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:376, navigator/widgets/shell/service_window/service_window.py:349 ...
 "Services" = "บริการ"
 # navigator/widgets/shell/service_window/service_window.nml:98
 "Show only the units whose name or description holds this" = "แสดงเฉพาะยูนิตที่ชื่อหรือคำอธิบายมีข้อความนี้"
@@ -2707,7 +2711,7 @@ flag = "TH"
 "The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "ไฟล์ของยูนิตในตัวแก้ไข ของแพ็กเกจผ่าน drop-in override เมื่อบันทึก systemd จะอ่านไฟล์ยูนิตใหม่"
 # navigator/widgets/shell/service_window/service_window.nml:235, navigator/widgets/shell/service_window/service_window.py:625
 "Detai~l~s..." = "รายละเอียด(~L~)..."
-# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:379, navigator/widgets/shell/service_window/service_window.py:628
+# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:402, navigator/widgets/shell/service_window/service_window.py:628
 "Restart" = "เริ่มใหม่"
 # navigator/widgets/shell/service_window/service_window.nml:239, navigator/widgets/shell/service_window/service_window.py:629
 "Rel~o~ad" = "โหลดใหม่(~O~)"
@@ -2741,7 +2745,7 @@ flag = "TH"
 "~I~nsert" = "แทรก(~I~)"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "คัดลอก(~P~)"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:208, navigator/widgets/shell/usage_window/usage_window.py:322
+# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
 "Directory sizes" = "ขนาดไดเรกทอรี"
 # navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
 "~A~pparent size" = "ขนาดปรากฏ(~A~)"
@@ -2761,7 +2765,7 @@ flag = "TH"
 "~G~o to directory" = "ไปที่ไดเรกทอรี(~G~)"
 # navigator/widgets/shell/usage_window/usage_window.nml:146
 "~D~elete..." = "ลบ(~D~)..."
-# navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:195, navigator/widgets/shell/volumes_window/volumes_window.py:167
+# navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "วอลุ่ม"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
 "~S~how all mounts" = "แสดงทุกจุดเมานต์(~S~)"
@@ -2991,7 +2995,7 @@ flag = "TH"
 "He~x~" = "He~x~"
 # navigator/__main__.py:751
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "อ่านคลิปบอร์ดของเดสก์ท็อปไม่ได้ Navigator จึงวางสำเนาล่าสุดของตัวเอง ติดตั้ง xclip หรือ xsel (X11) หรือ wl-clipboard (Wayland) เพื่อใช้คลิปบอร์ดร่วมกับโปรแกรมอื่น"
-# navigator/__main__.py:553, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:297
+# navigator/__main__.py:553, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
 "A program in the console has the keys" = "โปรแกรมในคอนโซลถือแป้นพิมพ์อยู่"
 # navigator/__main__.py:555
 "The console is over the windows: Alt-X is the program's" = "คอนโซลอยู่เหนือหน้าต่าง: Alt-X เป็นของโปรแกรม"
@@ -3001,11 +3005,11 @@ flag = "TH"
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "ใน tmux Navigator ปิดการจัดการข้อความขวาไปซ้ายของเทอร์มินัลไม่ได้ ถ้าภาษาฮีบรูหรืออาหรับแสดงกลับด้าน ให้ปิดในการตั้งค่าของเทอร์มินัล"
 # navigator/__main__.py:558
 "The command line is hidden" = "บรรทัดคำสั่งถูกซ่อน"
-# navigator/__main__.py:561, navigator/widgets/shell/shell/shell.py:333
+# navigator/__main__.py:561, navigator/widgets/shell/shell/shell.py:337
 "The editor has the keys" = "ตัวแก้ไขถือแป้นพิมพ์อยู่"
 # navigator/__main__.py:222
 "Right-to-left text" = "ข้อความขวาไปซ้าย"
-# navigator/__main__.py:1152
+# navigator/__main__.py:1154
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: ขั้นตอนการเก็บกวาด {n} ขั้นล้มเหลวขณะออก ดู {log}"]
 # navigator/__main__.py:756
 "Clipboard" = "คลิปบอร์ด"
@@ -3489,11 +3493,11 @@ flag = "TH"
 "Process" = "โปรเซส"
 # navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:495 ...
 "Name" = "ชื่อ"
-# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:299, navigator/widgets/shell/process_list/process_list.py:236
+# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
 "Command" = "คำสั่ง"
 # navigator/lib/system/processes.py:404, navigator/lib/system/mediainfo.py
 "Program" = "โปรแกรม"
-# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:281, navigator/widgets/shell/commands.py:463 ...
+# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:304, navigator/widgets/shell/commands.py:486 ...
 "State" = "สถานะ"
 # navigator/lib/system/processes.py:408
 "Parent" = "แม่"
@@ -3963,9 +3967,9 @@ flag = "TH"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} เปลี่ยนไปที่นั่นตั้งแต่ดึงมา เขียนทับหรือไม่"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} มีการเปลี่ยน อัปโหลดกลับไปที่ {place} หรือไม่"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:637, navigator/widgets/editor/edit_window/edit_window.py:1176 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:643, navigator/widgets/editor/edit_window/edit_window.py:1187 ...
 "Warning" = "คำเตือน"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:394 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:400 ...
 "Cannot write {path}: {error}" = "เขียน {path} ไม่ได้: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "อัปโหลด"
@@ -4119,53 +4123,55 @@ flag = "TH"
 "Save as" = "บันทึกเป็น"
 # navigator/widgets/editor/commands.py:749
 "Save all" = "บันทึกหมด"
+# navigator/widgets/editor/commands.py:764, navigator/lib/config/keybindings.py
+"Project tree" = "ต้นไม้โปรเจกต์"
 # navigator/widgets/editor/edit_window/edit_window.py:67, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) บรรทัด {line} เขียนด้วย {encoding} ไม่ได้"
-# navigator/widgets/editor/edit_window/edit_window.py:552
+# navigator/widgets/editor/edit_window/edit_window.py:558
 "Not for SmartPad" = "ไม่ใช่สำหรับ SmartPad"
-# navigator/widgets/editor/edit_window/edit_window.py:1174
+# navigator/widgets/editor/edit_window/edit_window.py:1185
 "Untitled" = "ไม่มีชื่อ"
-# navigator/widgets/editor/edit_window/edit_window.py:550, navigator/widgets/editor/file_editor/file_editor.py:773
+# navigator/widgets/editor/edit_window/edit_window.py:556, navigator/widgets/editor/file_editor/file_editor.py:810
 "No block is marked" = "ยังไม่ได้ทำเครื่องหมายบล็อก"
-# navigator/widgets/editor/edit_window/edit_window.py:697
+# navigator/widgets/editor/edit_window/edit_window.py:703
 "Copy block to" = "คัดลอกบล็อกไปที่"
-# navigator/widgets/editor/edit_window/edit_window.py:697
+# navigator/widgets/editor/edit_window/edit_window.py:703
 "File ~N~ame" = "ชื่อไฟล์(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.py:772
+# navigator/widgets/editor/edit_window/edit_window.py:778
 "Paste from File" = "วางจากไฟล์"
-# navigator/widgets/editor/edit_window/edit_window.py:772
+# navigator/widgets/editor/edit_window/edit_window.py:778
 "~P~aste from" = "วางจาก(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.py:1045, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521
 "Open a File" = "เปิดไฟล์"
-# navigator/widgets/editor/edit_window/edit_window.py:1090, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "บันทึกไฟล์เป็น"
-# navigator/widgets/editor/edit_window/edit_window.py:1090, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "บันทึกไฟล์เป็น(~S~)"
-# navigator/widgets/editor/edit_window/edit_window.py:179
+# navigator/widgets/editor/edit_window/edit_window.py:184
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:181, navigator/widgets/editor/edit_window/edit_window.py:183
+# navigator/widgets/editor/edit_window/edit_window.py:186, navigator/widgets/editor/edit_window/edit_window.py:188
 "Edit - {path}" = "แก้ไข - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:638, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:644, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "มีไฟล์ {name}\nอยู่แล้ว\nเขียนทับหรือไม่"
-# navigator/widgets/editor/edit_window/edit_window.py:993
+# navigator/widgets/editor/edit_window/edit_window.py:999
 "Print {n} line?" = ["พิมพ์ {n} บรรทัดหรือไม่"]
-# navigator/widgets/editor/edit_window/edit_window.py:1001
+# navigator/widgets/editor/edit_window/edit_window.py:1007
 "Cannot print: {error}" = "พิมพ์ไม่ได้: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:376
+# navigator/widgets/editor/edit_window/edit_window.py:382
 "Confirm file save" = "ยืนยันการบันทึกไฟล์"
-# navigator/widgets/editor/edit_window/edit_window.py:908, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:914, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "ไม่พบข้อความที่ค้นหา"
-# navigator/widgets/editor/edit_window/edit_window.py:914, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:920, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "ข้อมูล"
-# navigator/widgets/editor/edit_window/edit_window.py:914
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "{n} replace made" = ["แทนที่ไป {n} ที่"]
-# navigator/widgets/editor/edit_window/edit_window.py:1053, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1064, navigator/widgets/editor/project_window/project_window.py:251, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "เปิด {path} ไม่ได้: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:665
+# navigator/widgets/editor/edit_window/edit_window.py:671
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "ไฟล์ {name}\nถูกทำเครื่องหมายว่าอ่านอย่างเดียว\nแก้ไขต่อหรือไม่"
-# navigator/widgets/editor/edit_window/edit_window.py:1177
+# navigator/widgets/editor/edit_window/edit_window.py:1188
 "File {name} was modified. Save?" = "ไฟล์ {name} ถูกแก้ไข บันทึกหรือไม่"
-# navigator/widgets/editor/edit_window/edit_window.py:377
+# navigator/widgets/editor/edit_window/edit_window.py:383
 "Save file {name}?" = "บันทึกไฟล์ {name} หรือไม่"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "การกระทำนี้ต้องใช้บล็อกแนวตั้ง"
@@ -4175,35 +4181,35 @@ flag = "TH"
 "macros.ini has no macro for this file" = "macros.ini ไม่มีมาโครสำหรับไฟล์นี้"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "ไม่ใช่คำสั่งของตัวแก้ไข: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:802
+# navigator/widgets/editor/file_editor/file_editor.py:839
 "Not with soft wrap" = "ใช้กับการตัดบรรทัดแบบนุ่มไม่ได้"
-# navigator/widgets/editor/file_editor/file_editor.py:804
+# navigator/widgets/editor/file_editor/file_editor.py:841
 "Not with column blocks" = "ใช้กับบล็อกคอลัมน์ไม่ได้"
-# navigator/widgets/editor/file_editor/file_editor.py:688
+# navigator/widgets/editor/file_editor/file_editor.py:725
 "no file name" = "ไม่มีชื่อไฟล์"
-# navigator/widgets/editor/file_editor/file_editor.py:776, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:813, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "ไม่มีอะไรให้เลิกทำ"
-# navigator/widgets/editor/file_editor/file_editor.py:779
+# navigator/widgets/editor/file_editor/file_editor.py:816
 "Nothing to redo" = "ไม่มีอะไรให้ทำซ้ำ"
-# navigator/widgets/editor/file_editor/file_editor.py:792
+# navigator/widgets/editor/file_editor/file_editor.py:829
 "The clipboard is empty" = "คลิปบอร์ดว่าง"
-# navigator/widgets/editor/file_editor/file_editor.py:799
+# navigator/widgets/editor/file_editor/file_editor.py:836
 "The text is empty" = "ข้อความว่าง"
-# navigator/widgets/editor/file_editor/file_editor.py:807
+# navigator/widgets/editor/file_editor/file_editor.py:844
 "Line format works on line blocks" = "การจัดรูปแบบบรรทัดใช้กับบล็อกบรรทัด"
-# navigator/widgets/editor/file_editor/file_editor.py:1012
+# navigator/widgets/editor/file_editor/file_editor.py:1049
 "Line and column: a click goes to a line" = "บรรทัดและคอลัมน์: คลิกเพื่อไปที่บรรทัด"
-# navigator/widgets/editor/file_editor/file_editor.py:1013
+# navigator/widgets/editor/file_editor/file_editor.py:1050
 "The character's code: a click opens the character table" = "รหัสของอักขระ: คลิกเพื่อเปิดตารางอักขระ"
-# navigator/widgets/editor/file_editor/file_editor.py:1014
+# navigator/widgets/editor/file_editor/file_editor.py:1051
 "Vertical blocks: a click makes them stream blocks" = "บล็อกแนวตั้ง: คลิกเพื่อเป็นบล็อกต่อเนื่อง"
-# navigator/widgets/editor/file_editor/file_editor.py:1015
+# navigator/widgets/editor/file_editor/file_editor.py:1052
 "Stream blocks: a click makes them vertical" = "บล็อกต่อเนื่อง: คลิกเพื่อเป็นแนวตั้ง"
-# navigator/widgets/editor/file_editor/file_editor.py:1070
+# navigator/widgets/editor/file_editor/file_editor.py:1107
 "Line endings: a click makes them the next kind, a right click offers them all" = "การขึ้นบรรทัด: คลิกเพื่อเปลี่ยนเป็นแบบถัดไป คลิกขวาเพื่อดูทั้งหมด"
-# navigator/widgets/editor/file_editor/file_editor.py:1072
+# navigator/widgets/editor/file_editor/file_editor.py:1109
 "Encoding: a click reopens or saves the text in another" = "การเข้ารหัสอักขระ: คลิกเพื่อเปิดใหม่หรือบันทึกด้วยแบบอื่น"
-# navigator/widgets/editor/file_editor/file_editor.py:783
+# navigator/widgets/editor/file_editor/file_editor.py:820
 "Marker {n} is not placed" = "ยังไม่ได้วางเครื่องหมาย {n}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "ข้อความมีอักขระที่ {encoding} เขียนไม่ได้ จึงไม่มีไบต์ให้อ่านใหม่"
@@ -4305,6 +4311,12 @@ flag = "TH"
 "Hex" = "Hex"
 # navigator/widgets/editor/option_items.py:126
 "Dump" = "Dump"
+# navigator/widgets/editor/project_window/project_window.py:110
+"Project - {name}" = "โปรเจกต์ - {name}"
+# navigator/widgets/editor/project_window/project_window.py:471
+"Drag to resize the tree" = "ลากเพื่อปรับขนาดต้นไม้"
+# navigator/widgets/editor/project_window/project_window.py:471
+"Double-click to reset its width" = "ดับเบิลคลิกเพื่อคืนความกว้าง"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "แก้ไขรายการ ACL"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -4349,7 +4361,7 @@ flag = "TH"
 "{n} file" = ["{n} ไฟล์"]
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.py:107
 "{n} directory" = ["{n} ไดเรกทอรี"]
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.py:120, navigator/widgets/manager/panel/info_lines.py:208, navigator/widgets/tree/directory_tree/directory_tree.py:253
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.py:120, navigator/widgets/manager/panel/info_lines.py:208, navigator/widgets/tree/directory_tree/directory_tree.py:264
 "{n:,} byte" = ["{n:,} ไบต์"]
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.py:577
 "<differs>" = "<ต่างกัน>"
@@ -4401,7 +4413,7 @@ flag = "TH"
 "Missing: {missing}    Unreadable: {unreadable}" = "ขาดหาย: {missing}    อ่านไม่ได้: {unreadable}"
 # navigator/widgets/file_ops/combine_dialog/combine_dialog.py:32
 "~C~ombine {name} to" = "รวม {name} ไปที่(~C~)"
-# navigator/widgets/file_ops/commands.py:15, navigator/widgets/manager/commands.py:245, navigator/widgets/shell/commands.py:163 ...
+# navigator/widgets/file_ops/commands.py:15, navigator/widgets/manager/commands.py:245, navigator/widgets/shell/commands.py:186 ...
 "Tree" = "ต้นไม้"
 # navigator/widgets/file_ops/convert_text_dialog/convert_text_dialog.py:28
 "Keep each file's" = "คงแบบของแต่ละไฟล์"
@@ -4459,7 +4471,7 @@ flag = "TH"
 "Speed {n:,} file/s" = ["ความเร็ว {n:,} ไฟล์/วินาที"]
 # navigator/widgets/file_ops/delete_progress/delete_progress.py:40
 "{done:,} of {total:,} ({percent}%)" = "{done:,} จาก {total:,} ({percent}%)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:781
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:804
 "Keys" = "คีย์"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
 "Name at least one recipient." = "ระบุผู้รับอย่างน้อยหนึ่งคน"
@@ -4581,7 +4593,7 @@ flag = "TH"
 "~Name:~ {name}" = "~ชื่อ:~ {name}"
 # navigator/widgets/game/game_window/info.py:97
 "~Score:~ {score}" = "~คะแนน:~ {score}"
-# navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/shell/commands.py:365
+# navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/shell/commands.py:388
 "Start" = "เริ่ม"
 # navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24
 "End" = "จบ"
@@ -4907,7 +4919,7 @@ flag = "TH"
 "Only in a file panel, not beside it" = "ในพาเนลไฟล์เท่านั้น ไม่ใช่ข้างๆ"
 # navigator/widgets/manager/manager/manager.py:484
 "No files are tagged, and the cursor is on none" = "ไม่มีไฟล์ที่ติดป้าย และเคอร์เซอร์ไม่ได้อยู่บนไฟล์"
-# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:394
+# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:398
 "The command line holds text: the key edits it" = "บรรทัดคำสั่งมีข้อความ: ปุ่มนี้แก้ไขมัน"
 # navigator/widgets/manager/manager/manager.py:486
 "This drive cannot be written to" = "เขียนลงไดรฟ์นี้ไม่ได้"
@@ -4933,7 +4945,7 @@ flag = "TH"
 "fzf is not installed, or the shell is not bash or zsh" = "ไม่ได้ติดตั้ง fzf หรือเชลล์ไม่ใช่ bash หรือ zsh"
 # navigator/widgets/manager/manager/manager.py:513, navigator/widgets/manager/manager/manager.py:713, navigator/widgets/manager/manager/manager.py:740
 "The cursor is not on a file" = "เคอร์เซอร์ไม่ได้อยู่บนไฟล์"
-# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:377
+# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:381
 "Neither GIO nor KIO is installed" = "ไม่ได้ติดตั้งทั้ง GIO และ KIO"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "ไม่มีเดสก์ท็อปกราฟิกที่จะเปิด"
@@ -4969,7 +4981,7 @@ flag = "TH"
 "The file clipboard is empty" = "คลิปบอร์ดไฟล์ว่าง"
 # navigator/widgets/manager/manager/manager.py:669
 "File Manager Setup's Del erases is off" = "DEL ลบไฟล์ในตั้งค่าตัวจัดการไฟล์ปิดอยู่"
-# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:335
+# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:339
 "The cursor is on no file" = "เคอร์เซอร์ไม่ได้อยู่บนไฟล์"
 # navigator/widgets/manager/manager/manager.py:688
 "Not inside an archive" = "ไม่ได้อยู่ภายในไฟล์บีบอัด"
@@ -5043,7 +5055,7 @@ flag = "TH"
 "{name} is not empty any more" = "{name} ไม่ว่างแล้ว"
 # navigator/widgets/manager/manager/undo_trash.py:219
 "Cannot remove directory {name}: {error}" = "ลบไดเรกทอรี {name} ไม่ได้: {error}"
-# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:628
+# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:651
 "Empty Trash" = "ล้างถังขยะ"
 # navigator/widgets/manager/manager/undo_trash.py:298
 "The Trash is empty" = "ถังขยะว่าง"
@@ -5333,7 +5345,7 @@ flag = "TH"
 "{weekday}, {date}" = "{weekday} {date}"
 # navigator/widgets/shell/clock/clock.py:54
 "Click for the calendar" = "คลิกเพื่อดูปฏิทิน"
-# navigator/widgets/shell/command_history_dialog/command_history_dialog.py:33
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.py:71
 "Next kept" = "ถัดไปที่เก็บ"
 # navigator/widgets/shell/command_palette/command_palette.py:182
 "No command matches" = "ไม่มีคำสั่งที่ตรง"
@@ -5347,113 +5359,119 @@ flag = "TH"
 "Open to view" = "เปิดเพื่อดู"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "เปิดเพื่อแก้ไข"
-# navigator/widgets/shell/commands.py:171
+# navigator/widgets/shell/commands.py:160
+"Open project" = "เปิดโปรเจกต์"
+# navigator/widgets/shell/commands.py:168
+"Open recent project" = "เปิดโปรเจกต์ล่าสุด"
+# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:477, navigator/widgets/shell/shell/utilities.py:474
+"Projects" = "โปรเจกต์"
+# navigator/widgets/shell/commands.py:194
 "Mount" = "เมานต์"
-# navigator/widgets/shell/commands.py:177
+# navigator/widgets/shell/commands.py:200
 "Unmount" = "ถอด"
-# navigator/widgets/shell/commands.py:184
+# navigator/widgets/shell/commands.py:207
 "Eject" = "ดีดออก"
-# navigator/widgets/shell/commands.py:226, navigator/widgets/shell/usage_list/usage_list.py:196
+# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
 "Entries" = "รายการ"
-# navigator/widgets/shell/commands.py:233
+# navigator/widgets/shell/commands.py:256
 "Apparent" = "ปรากฏ"
-# navigator/widgets/shell/commands.py:240
+# navigator/widgets/shell/commands.py:263
 "Go" = "ไป"
-# navigator/widgets/shell/commands.py:251
+# navigator/widgets/shell/commands.py:274
 "Processes" = "โปรเซส"
-# navigator/widgets/shell/commands.py:269, navigator/widgets/shell/process_list/process_list.py:236
+# navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
 "PID" = "PID"
-# navigator/widgets/shell/commands.py:311
+# navigator/widgets/shell/commands.py:334
 "Mine" = "ของฉัน"
-# navigator/widgets/shell/commands.py:323
+# navigator/widgets/shell/commands.py:346
 "Signal" = "สัญญาณ"
-# navigator/widgets/shell/commands.py:329, navigator/widgets/shell/process_window/process_window.py:320
+# navigator/widgets/shell/commands.py:352, navigator/widgets/shell/process_window/process_window.py:320
 "Kill" = "Kill"
-# navigator/widgets/shell/commands.py:342, navigator/widgets/shell/commands.py:433
+# navigator/widgets/shell/commands.py:365, navigator/widgets/shell/commands.py:456
 "Details" = "รายละเอียด"
-# navigator/widgets/shell/commands.py:372
+# navigator/widgets/shell/commands.py:395
 "Stop" = "หยุด"
-# navigator/widgets/shell/commands.py:386
+# navigator/widgets/shell/commands.py:409
 "Reload" = "โหลดใหม่"
-# navigator/widgets/shell/commands.py:393
+# navigator/widgets/shell/commands.py:416
 "Enable" = "เปิดใช้"
-# navigator/widgets/shell/commands.py:400
+# navigator/widgets/shell/commands.py:423
 "Disable" = "ปิดใช้"
-# navigator/widgets/shell/commands.py:407
+# navigator/widgets/shell/commands.py:430
 "Mask" = "Mask"
-# navigator/widgets/shell/commands.py:414
+# navigator/widgets/shell/commands.py:437
 "Unmask" = "Unmask"
-# navigator/widgets/shell/commands.py:469, navigator/widgets/shell/service_list/service_list.py:47
+# navigator/widgets/shell/commands.py:492, navigator/widgets/shell/service_list/service_list.py:47
 "Start-up" = "การเริ่มต้น"
-# navigator/widgets/shell/commands.py:475, navigator/widgets/shell/service_list/service_list.py:47
+# navigator/widgets/shell/commands.py:498, navigator/widgets/shell/service_list/service_list.py:47
 "Description" = "คำอธิบาย"
-# navigator/widgets/shell/commands.py:610
+# navigator/widgets/shell/commands.py:633
 "Trashcan" = "ถังขยะ"
-# navigator/widgets/shell/commands.py:622, navigator/widgets/shell/trash_can.py:109
+# navigator/widgets/shell/commands.py:645, navigator/widgets/shell/trash_can.py:109
 "Trash" = "ขยะ"
-# navigator/widgets/shell/commands.py:634
+# navigator/widgets/shell/commands.py:657
 "Screen Savers" = "โปรแกรมพักหน้าจอ"
-# navigator/widgets/shell/commands.py:648
+# navigator/widgets/shell/commands.py:671
 "Screen Rest" = "พักหน้าจอ"
-# navigator/widgets/shell/commands.py:761
+# navigator/widgets/shell/commands.py:784
 "System Setup" = "ตั้งค่าระบบ"
-# navigator/widgets/shell/commands.py:802
+# navigator/widgets/shell/commands.py:825
 "File Manager Setup" = "ตั้งค่าตัวจัดการไฟล์"
-# navigator/widgets/shell/commands.py:808
+# navigator/widgets/shell/commands.py:831
 "Information Panel" = "พาเนลข้อมูล"
-# navigator/widgets/shell/commands.py:814
+# navigator/widgets/shell/commands.py:837
 "Column Defaults" = "ค่าเริ่มต้นคอลัมน์"
-# navigator/widgets/shell/commands.py:820
+# navigator/widgets/shell/commands.py:843
 "Highlight Groups" = "กลุ่มการเน้น"
-# navigator/widgets/shell/commands.py:826
+# navigator/widgets/shell/commands.py:849
 "Quick Run File" = "ไฟล์ Quick Run"
-# navigator/widgets/shell/commands.py:832
+# navigator/widgets/shell/commands.py:855
 "Extension File" = "ไฟล์นามสกุล"
-# navigator/widgets/shell/commands.py:838
+# navigator/widgets/shell/commands.py:861
 "Highlight File" = "ไฟล์การเน้น"
-# navigator/widgets/shell/commands.py:846
+# navigator/widgets/shell/commands.py:869
 "Macro File" = "ไฟล์มาโคร"
-# navigator/widgets/shell/commands.py:852
+# navigator/widgets/shell/commands.py:875
 "Viewers" = "ตัวดู"
-# navigator/widgets/shell/commands.py:858
+# navigator/widgets/shell/commands.py:881
 "Editors" = "ตัวแก้ไข"
-# navigator/widgets/shell/commands.py:876
+# navigator/widgets/shell/commands.py:899
 "Panel Defaults" = "ค่าเริ่มต้นพาเนล"
-# navigator/widgets/shell/commands.py:886
+# navigator/widgets/shell/commands.py:909
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:898
-"Term" = "เทอม"
-# navigator/widgets/shell/commands.py:906
-"Docker shell" = "Docker shell"
-# navigator/widgets/shell/commands.py:913
-"Podman shell" = "Podman shell"
 # navigator/widgets/shell/commands.py:921
+"Term" = "เทอม"
+# navigator/widgets/shell/commands.py:929
+"Docker shell" = "Docker shell"
+# navigator/widgets/shell/commands.py:936
+"Podman shell" = "Podman shell"
+# navigator/widgets/shell/commands.py:944
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:930
+# navigator/widgets/shell/commands.py:953
 "Docker" = "Docker"
-# navigator/widgets/shell/commands.py:937
+# navigator/widgets/shell/commands.py:960
 "Podman" = "Podman"
-# navigator/widgets/shell/commands.py:946, navigator/lib/drives/base.py
+# navigator/widgets/shell/commands.py:969, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:956
+# navigator/widgets/shell/commands.py:979
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:965
+# navigator/widgets/shell/commands.py:988
 "Discon" = "ตัดเชื่อม"
-# navigator/widgets/shell/commands.py:974
+# navigator/widgets/shell/commands.py:997
 "Unroot" = "เลิก root"
-# navigator/widgets/shell/commands.py:983
-"Root" = "Root"
-# navigator/widgets/shell/commands.py:998
-"Comms" = "สื่อสาร"
 # navigator/widgets/shell/commands.py:1006
+"Root" = "Root"
+# navigator/widgets/shell/commands.py:1021
+"Comms" = "สื่อสาร"
+# navigator/widgets/shell/commands.py:1029
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1015
+# navigator/widgets/shell/commands.py:1038
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1027
+# navigator/widgets/shell/commands.py:1050
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1035
+# navigator/widgets/shell/commands.py:1058
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1046
+# navigator/widgets/shell/commands.py:1069
 "Backgr" = "เบื้องหลัง"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "เชลล์ root: คำสั่งรันในฐานะ root จนกว่าจะปิดสิทธิ์ root"
@@ -5657,39 +5675,39 @@ flag = "TH"
 "Elapsed time: {time}" = "เวลาที่ผ่านไป: {time}"
 # navigator/widgets/shell/shell/running.py:197
 "No file manager is open to panelize into" = "ไม่มีตัวจัดการไฟล์ที่เปิดอยู่ให้ลงพาเนล"
-# navigator/widgets/shell/shell/shell.py:305
+# navigator/widgets/shell/shell/shell.py:309
 "Interface Setup hides the command line" = "ตั้งค่าส่วนติดต่อซ่อนบรรทัดคำสั่งไว้"
-# navigator/widgets/shell/shell/shell.py:306
-"No file panels are open" = "ไม่มีพาเนลไฟล์ที่เปิดอยู่"
-# navigator/widgets/shell/shell/shell.py:344
-"No connection is open" = "ไม่มีการเชื่อมต่อที่เปิดอยู่"
-# navigator/widgets/shell/shell/shell.py:359
-"No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "ไม่มีทางไป root: สิทธิ์ root ในตั้งค่าระบบเป็น ไม่เสนอเลย หรือไม่มี sudo หรือ pkexec"
-# navigator/widgets/shell/shell/shell.py:409
-"A command is still running" = "คำสั่งยังทำงานอยู่"
-# navigator/widgets/shell/shell/shell.py:304
-"Only an editor has views" = "เฉพาะตัวแก้ไขที่มีมุมมอง"
 # navigator/widgets/shell/shell/shell.py:310
-"There is no /proc to read processes from" = "ไม่มี /proc สำหรับอ่านโปรเซส"
-# navigator/widgets/shell/shell/shell.py:318
-"There is no /proc/stat to read the processors from" = "ไม่มี /proc/stat สำหรับอ่านโปรเซสเซอร์"
-# navigator/widgets/shell/shell/shell.py:353
-"No root access is open" = "ไม่มีสิทธิ์ root ที่เปิดอยู่"
-# navigator/widgets/shell/shell/shell.py:358
-"Navigator runs as root already" = "Navigator ทำงานในฐานะ root อยู่แล้ว"
+"No file panels are open" = "ไม่มีพาเนลไฟล์ที่เปิดอยู่"
+# navigator/widgets/shell/shell/shell.py:348
+"No connection is open" = "ไม่มีการเชื่อมต่อที่เปิดอยู่"
 # navigator/widgets/shell/shell/shell.py:363
+"No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "ไม่มีทางไป root: สิทธิ์ root ในตั้งค่าระบบเป็น ไม่เสนอเลย หรือไม่มี sudo หรือ pkexec"
+# navigator/widgets/shell/shell/shell.py:413
+"A command is still running" = "คำสั่งยังทำงานอยู่"
+# navigator/widgets/shell/shell/shell.py:308
+"Only an editor has views" = "เฉพาะตัวแก้ไขที่มีมุมมอง"
+# navigator/widgets/shell/shell/shell.py:314
+"There is no /proc to read processes from" = "ไม่มี /proc สำหรับอ่านโปรเซส"
+# navigator/widgets/shell/shell/shell.py:322
+"There is no /proc/stat to read the processors from" = "ไม่มี /proc/stat สำหรับอ่านโปรเซสเซอร์"
+# navigator/widgets/shell/shell/shell.py:357
+"No root access is open" = "ไม่มีสิทธิ์ root ที่เปิดอยู่"
+# navigator/widgets/shell/shell/shell.py:362
+"Navigator runs as root already" = "Navigator ทำงานในฐานะ root อยู่แล้ว"
+# navigator/widgets/shell/shell/shell.py:367
 "Nothing is running in the background" = "ไม่มีอะไรทำงานเบื้องหลัง"
-# navigator/widgets/shell/shell/shell.py:383
+# navigator/widgets/shell/shell/shell.py:387
 "Only in a file panel or the console" = "ในพาเนลไฟล์หรือคอนโซลเท่านั้น"
-# navigator/widgets/shell/shell/shell.py:391
+# navigator/widgets/shell/shell/shell.py:395
 "File Manager Setup's Space toggles is off" = "SPACE สลับการเลือกในตั้งค่าตัวจัดการไฟล์ปิดอยู่"
-# navigator/widgets/shell/shell/shell.py:404
-"The command line is empty" = "บรรทัดคำสั่งว่าง"
 # navigator/widgets/shell/shell/shell.py:408
+"The command line is empty" = "บรรทัดคำสั่งว่าง"
+# navigator/widgets/shell/shell/shell.py:412
 "File Manager Setup's Use arrows is off" = "ใช้ปุ่ม ←/→ ในตั้งค่าตัวจัดการไฟล์ปิดอยู่"
-# navigator/widgets/shell/shell/shell.py:350
+# navigator/widgets/shell/shell/shell.py:354
 "The {command} command is not installed" = "ไม่ได้ติดตั้งคำสั่ง {command}"
-# navigator/widgets/shell/shell/shell.py:415
+# navigator/widgets/shell/shell/shell.py:419
 "The shell cannot complete" = "เชลล์เติมคำให้ไม่ได้"
 # navigator/widgets/shell/shell/shell.py:197
 "No desktop has been saved" = "ยังไม่ได้บันทึกเดสก์ท็อป"
@@ -5707,23 +5725,25 @@ flag = "TH"
 "File {name} not found" = "ไม่พบไฟล์ {name}"
 # navigator/widgets/shell/shell/user_menu.py:293
 "Cannot write the menu's script: {error}" = "เขียนสคริปต์ของเมนูไม่ได้: {error}"
-# navigator/widgets/shell/shell/utilities.py:421
+# navigator/widgets/shell/shell/utilities.py:422
 "File View History" = "ประวัติการดูไฟล์"
-# navigator/widgets/shell/shell/utilities.py:421
+# navigator/widgets/shell/shell/utilities.py:422
 "File Edit History" = "ประวัติการแก้ไขไฟล์"
-# navigator/widgets/shell/shell/utilities.py:411
+# navigator/widgets/shell/shell/utilities.py:412
 "Track viewing history" = "ติดตามประวัติการดู"
-# navigator/widgets/shell/shell/utilities.py:411
+# navigator/widgets/shell/shell/utilities.py:412
 "Track editing history" = "ติดตามประวัติการแก้ไข"
-# navigator/widgets/shell/shell/utilities.py:475
+# navigator/widgets/shell/shell/utilities.py:474
+"No project has been opened yet" = "ยังไม่เคยเปิดโปรเจกต์ใด"
+# navigator/widgets/shell/shell/utilities.py:520
 "View file" = "ดูไฟล์"
-# navigator/widgets/shell/shell/utilities.py:475
+# navigator/widgets/shell/shell/utilities.py:520
 "Edit file" = "แก้ไขไฟล์"
-# navigator/widgets/shell/shell/utilities.py:414
+# navigator/widgets/shell/shell/utilities.py:415
 "Set the interface option\n\"{option}\" ON first" = "เปิดตัวเลือกส่วนติดต่อ\n\"{option}\" ก่อน"
-# navigator/widgets/shell/shell/utilities.py:281
+# navigator/widgets/shell/shell/utilities.py:282
 "Cannot save the key bindings: {error}" = "บันทึกปุ่มลัดไม่ได้: {error}"
-# navigator/widgets/shell/shell/utilities.py:386
+# navigator/widgets/shell/shell/utilities.py:387
 "Cannot save the settings: {error}" = "บันทึกการตั้งค่าไม่ได้: {error}"
 # navigator/widgets/shell/terminal_window/terminal_window.py:30
 "exit status {status}" = "สถานะออก {status}"
@@ -5815,8 +5835,10 @@ flag = "TH"
 "The cursor is on no volume" = "เคอร์เซอร์ไม่ได้อยู่บนวอลุ่ม"
 # navigator/widgets/shell/volumes_window/volumes_window.py:286
 "Neither GIO, Solid nor udisks is installed" = "ไม่ได้ติดตั้ง GIO, Solid หรือ udisks"
-# navigator/widgets/tree/directory_tree/directory_tree.py:254
+# navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n} ไฟล์ {total}"]
+# navigator/widgets/tree/project_tree/project_tree.py:205
+"~H~idden files" = "ไฟล์ซ่อน(~H~)"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "ตัดบรรทัด"
 # navigator/widgets/viewer/commands.py:26
@@ -6359,6 +6381,8 @@ flag = "TH"
 "Editor" = "ตัวแก้ไข"
 # navigator/lib/config/keybindings.py
 "Editor window" = "หน้าต่างตัวแก้ไข"
+# navigator/lib/config/keybindings.py
+"Project window" = "หน้าต่างโปรเจกต์"
 # navigator/lib/config/keybindings.py
 "Viewer" = "ตัวดู"
 # navigator/lib/config/keybindings.py

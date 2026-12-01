@@ -593,7 +593,7 @@ flag = "TW"
 "Vesak (Cambodia)" = "衛塞節（柬埔寨）"
 # navml/calendars.py:1689
 "Vesak (Thailand, Laos)" = "衛塞節（泰國、寮國）"
-# navml/commands.py:30, navml/widgets/window/window.py:318
+# navml/commands.py:30, navml/widgets/tab_strip/tab_strip.py:210, navml/widgets/window/window.py:318
 "Close" = "關閉"
 # navml/commands.py:36, navml/widgets/window/window.py:320
 "Zoom" = "縮放"
@@ -777,9 +777,9 @@ flag = "TW"
 "All of it is selected" = "已全部選取"
 # navml/widgets/dialog/tab_view/tab_view.py:153
 "Tabs" = "標籤頁"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Earlier tabs" = "前面的標籤頁"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Later tabs" = "後面的標籤頁"
 # navml/widgets/dialog/tree_view/tree_view.py:582
 "Next" = "下一個"
@@ -787,6 +787,18 @@ flag = "TW"
 "Menu" = "選單"
 # navml/widgets/progress_bar/progress_bar.py:64
 "{done} of {total} done ({percent}%), {rest} to go" = "已完成 {done}/{total} ({percent}%)，剩餘 {rest}"
+# navml/widgets/tab_strip/commands.py:19
+"Close tab" = "關閉標籤頁"
+# navml/widgets/tab_strip/commands.py:27
+"Close all tabs" = "關閉所有標籤頁"
+# navml/widgets/tab_strip/commands.py:34
+"Close other tabs" = "關閉其他標籤頁"
+# navml/widgets/tab_strip/tab_strip.py:332
+"~C~lose" = "關閉(~C~)"
+# navml/widgets/tab_strip/tab_strip.py:333
+"Close ~a~ll" = "全部關閉(~A~)"
+# navml/widgets/tab_strip/tab_strip.py:334
+"Close all ~b~ut this" = "關閉其他(~B~)"
 # navml/widgets/window/window.py:340
 "A double click zooms, a drag moves" = "按兩下縮放，拖曳移動"
 # navml/widgets/window/window.py:342

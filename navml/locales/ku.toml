@@ -592,7 +592,7 @@ name = "Kurmancî"
 "Vesak (Cambodia)" = "Vesak (Kamboçya)"
 # navml/calendars.py:1689
 "Vesak (Thailand, Laos)" = "Vesak (Tayland, Laos)"
-# navml/commands.py:30, navml/widgets/window/window.py:318
+# navml/commands.py:30, navml/widgets/tab_strip/tab_strip.py:210, navml/widgets/window/window.py:318
 "Close" = "Bigire"
 # navml/commands.py:36, navml/widgets/window/window.py:320
 "Zoom" = "Mezin bike"
@@ -776,9 +776,9 @@ name = "Kurmancî"
 "All of it is selected" = "Hemû hatiye hilbijartin"
 # navml/widgets/dialog/tab_view/tab_view.py:153
 "Tabs" = "Rûpel"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Earlier tabs" = "Rûpelên berê"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Later tabs" = "Rûpelên pêş"
 # navml/widgets/dialog/tree_view/tree_view.py:582
 "Next" = "Pêş"
@@ -786,6 +786,18 @@ name = "Kurmancî"
 "Menu" = "Menû"
 # navml/widgets/progress_bar/progress_bar.py:64
 "{done} of {total} done ({percent}%), {rest} to go" = "{done} ji {total} hat kirin ({percent}%), {rest} ma"
+# navml/widgets/tab_strip/commands.py:19
+"Close tab" = "Rûpelê bigire"
+# navml/widgets/tab_strip/commands.py:27
+"Close all tabs" = "Hemû rûpelan bigire"
+# navml/widgets/tab_strip/commands.py:34
+"Close other tabs" = "Rûpelên din bigire"
+# navml/widgets/tab_strip/tab_strip.py:332
+"~C~lose" = "Bigir~e~"
+# navml/widgets/tab_strip/tab_strip.py:333
+"Close ~a~ll" = "~H~emûyan bigire"
+# navml/widgets/tab_strip/tab_strip.py:334
+"Close all ~b~ut this" = "~Y~ên din bigire"
 # navml/widgets/window/window.py:340
 "A double click zooms, a drag moves" = "Du tikandin mezin dike, kişandin diguhezîne"
 # navml/widgets/window/window.py:342

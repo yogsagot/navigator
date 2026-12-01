@@ -593,7 +593,7 @@ flag = "GR"
 "Vesak (Cambodia)" = "Vesak (Καμπότζη)"
 # navml/calendars.py:1689
 "Vesak (Thailand, Laos)" = "Vesak (Ταϊλάνδη, Λάος)"
-# navml/commands.py:30, navml/widgets/window/window.py:318
+# navml/commands.py:30, navml/widgets/tab_strip/tab_strip.py:210, navml/widgets/window/window.py:318
 "Close" = "Κλείσιμο"
 # navml/commands.py:36, navml/widgets/window/window.py:320
 "Zoom" = "Μεγέθυνση"
@@ -777,9 +777,9 @@ flag = "GR"
 "All of it is selected" = "Όλα είναι ήδη επιλεγμένα"
 # navml/widgets/dialog/tab_view/tab_view.py:153
 "Tabs" = "Καρτέλες"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Earlier tabs" = "Προηγούμενες καρτέλες"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Later tabs" = "Επόμενες καρτέλες"
 # navml/widgets/dialog/tree_view/tree_view.py:582
 "Next" = "Επόμενο"
@@ -787,6 +787,18 @@ flag = "GR"
 "Menu" = "Μενού"
 # navml/widgets/progress_bar/progress_bar.py:64
 "{done} of {total} done ({percent}%), {rest} to go" = "Έγιναν {done} από {total} ({percent}%), απομένουν {rest}"
+# navml/widgets/tab_strip/commands.py:19
+"Close tab" = "Κλείσιμο καρτέλας"
+# navml/widgets/tab_strip/commands.py:27
+"Close all tabs" = "Κλείσιμο όλων των καρτελών"
+# navml/widgets/tab_strip/commands.py:34
+"Close other tabs" = "Κλείσιμο των άλλων καρτελών"
+# navml/widgets/tab_strip/tab_strip.py:332
+"~C~lose" = "~Κ~λείσιμο"
+# navml/widgets/tab_strip/tab_strip.py:333
+"Close ~a~ll" = "Κλείσιμο ό~λ~ων"
+# navml/widgets/tab_strip/tab_strip.py:334
+"Close all ~b~ut this" = "Κλείσιμο ~υ~πολοίπων"
 # navml/widgets/window/window.py:340
 "A double click zooms, a drag moves" = "Το διπλό κλικ μεγεθύνει, το σύρσιμο μετακινεί"
 # navml/widgets/window/window.py:342

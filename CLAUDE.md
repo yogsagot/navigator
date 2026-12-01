@@ -284,6 +284,7 @@ Each was found by running something, not by reasoning; the owning skill has the 
 | `navigator-viewer` | F3 viewer and Ctrl+Q quick view |
 | `navigator-help` | F1 Help: `HelpWindow`/`HelpViewer`, Markdown pages under `docs/en/` (one directory a language), the Markdown subset, links and topic ids, screenshots as `.svg` + `.ans`, the `$help-*` colours |
 | `navigator-editor` | F4 editor |
+| `navigator-projects` | File > Projects: `ProjectWindow` (tree, divider, tabs over one swapped `FileEditor`), navml's `TabStrip`, `ProjectTree`, the `Project` record |
 | `navigator-keybindings` | `keybindings.ini`, navkit's run-time key-table overrides, the Key bindings and *Press a key* dialogs |
 | `navigator-settings` | `navigator.ini`, `SETTINGS`, precedence, the Options setup dialogs |
 | `navigator-file-ops` | copy, move, symlink, erase, attributes, mkdir, jobs |

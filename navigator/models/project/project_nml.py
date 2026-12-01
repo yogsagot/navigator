@@ -1,0 +1,64 @@
+# navml: generated
+"""Generated from ``project.nml``.
+
+Do not edit: edit the markup and rerun ``python -m navml build``.
+"""
+
+from __future__ import annotations
+
+from navkit.database import Field as _Field
+from navkit.database import Index as _Index
+from navigator.models.file_record import FileRecord    # project.nml:1
+
+__navml_component__ = "Project"
+
+__all__ = ["Project"]
+
+
+class Project(FileRecord):    # project.nml:12
+    """A folder opened as a project (File > Projects, a departure: DOS Navigator
+
+    had no projects), newest first in File > Projects > List, as the File
+    Edit History lists files -- pinned with Space, its order changed with
+    Shift+Up/Down, deleted unless pinned.
+
+    ``path`` is where the folder is as ``Location.parse`` reads it back: an
+    absolute path on the disk, a URL on another drive.  ``data`` is what the
+    window was when last left, as JSON (``navigator.lib.config.projects``):
+    the tabs and their places, which was shown, the tree's width and branches.
+    """
+
+    #: The document this class was generated from.
+    __navml_source__ = "project.nml"
+    __table__ = "projects"
+    __fields__ = (
+        _Field("path", str, ''),    # project.nml:14
+        _Field("pinned", bool, False),    # project.nml:16
+        _Field("seq", int, 0),    # project.nml:17
+        _Field("used", float, 0.0),    # project.nml:19
+        _Field("data", str, ''),    # project.nml:20
+    )
+    __indexes__ = (
+        _Index("by_path", ('path',), unique=True),    # project.nml:21
+        _Index("by_seq", ('seq',)),    # project.nml:22
+    )
+
+    #: What the table is made from, and the fingerprint _navml_schema
+    #: keeps of it: a database whose row matches is never examined.
+    __ddl__ = (
+        'CREATE TABLE "projects" ("id" INTEGER PRIMARY KEY, "path" TEXT NOT NULL DEFAULT \'\', "pinned" INTEGER NOT NULL DEFAULT 0, "seq" INTEGER NOT NULL DEFAULT 0, "used" REAL NOT NULL DEFAULT 0.0, "data" TEXT NOT NULL DEFAULT \'\')',
+        'CREATE UNIQUE INDEX "projects_by_path" ON "projects" ("path")',
+        'CREATE INDEX "projects_by_seq" ON "projects" ("seq")',
+    )
+    __schema__ = "25d4a4e2acaadf62"
+
+    id: int | None
+    path: str    # project.nml:14
+
+    #: A pinned project is never evicted or deleted.
+    pinned: bool    # project.nml:16
+    seq: int    # project.nml:17
+
+    #: When it was last opened or left, by ``time.time()``.
+    used: float    # project.nml:19
+    data: str    # project.nml:20

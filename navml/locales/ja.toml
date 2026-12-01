@@ -593,7 +593,7 @@ flag = "JP"
 "Vesak (Cambodia)" = "ウェーサーカ祭(カンボジア)"
 # navml/calendars.py:1689
 "Vesak (Thailand, Laos)" = "ウェーサーカ祭(タイ、ラオス)"
-# navml/commands.py:30, navml/widgets/window/window.py:318
+# navml/commands.py:30, navml/widgets/tab_strip/tab_strip.py:210, navml/widgets/window/window.py:318
 "Close" = "閉じる"
 # navml/commands.py:36, navml/widgets/window/window.py:320
 "Zoom" = "最大化"
@@ -777,9 +777,9 @@ flag = "JP"
 "All of it is selected" = "すべて選択済みです"
 # navml/widgets/dialog/tab_view/tab_view.py:153
 "Tabs" = "タブ"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Earlier tabs" = "前のタブ群"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Later tabs" = "後のタブ群"
 # navml/widgets/dialog/tree_view/tree_view.py:582
 "Next" = "次"
@@ -787,6 +787,18 @@ flag = "JP"
 "Menu" = "メニュー"
 # navml/widgets/progress_bar/progress_bar.py:64
 "{done} of {total} done ({percent}%), {rest} to go" = "{total} 中 {done} 完了 ({percent}%)、残り {rest}"
+# navml/widgets/tab_strip/commands.py:19
+"Close tab" = "タブを閉じる"
+# navml/widgets/tab_strip/commands.py:27
+"Close all tabs" = "すべてのタブを閉じる"
+# navml/widgets/tab_strip/commands.py:34
+"Close other tabs" = "他のタブを閉じる"
+# navml/widgets/tab_strip/tab_strip.py:332
+"~C~lose" = "閉じる(~C~)"
+# navml/widgets/tab_strip/tab_strip.py:333
+"Close ~a~ll" = "すべて閉じる(~A~)"
+# navml/widgets/tab_strip/tab_strip.py:334
+"Close all ~b~ut this" = "これ以外を閉じる(~B~)"
 # navml/widgets/window/window.py:340
 "A double click zooms, a drag moves" = "ダブルクリックで最大化、ドラッグで移動"
 # navml/widgets/window/window.py:342

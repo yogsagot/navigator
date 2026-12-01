@@ -95,25 +95,36 @@ EditWindow(Window):
 
     first_focus: editor
 
+    #: Where the edit area (the gutter, then the text) starts inside the
+    #: frame: the frame's own column and row here, further in for a window
+    #: that puts something beside or above it (``ProjectWindow``'s tree and
+    #: tab strip).
+    property area_left: 1
+    property area_top: 1
+    #: Whether there is a text to show: a project's window with no tab open
+    #: shows none, and hides the editor and everything that reports on it.
+    property shows_text: True
+
     #: *Line numbers* (a departure: DN numbered no lines), left of the text
     #: and as wide as the line count's digits and a blank; the editor is
     #: narrowed by it, so its own columns never change.  Off, it is nothing.
     LineGutter:
         id: gutter
         target: editor
-        visible: editor.line_numbers
-        x: 1
-        width: min(gutter_width(editor.line_count), max(0, parent.width - 3)) if editor.line_numbers else 0
+        visible: root.shows_text and editor.line_numbers
+        x: root.area_left
+        width: min(gutter_width(editor.line_count), max(0, parent.width - 2 - root.area_left)) if editor.line_numbers else 0
         anchors:
-            top: 1
+            top: root.area_top
             bottom: 1
 
     FileEditor:
         id: editor
-        x: 1 + gutter.width
-        width: max(0, parent.width - 2 - gutter.width)
+        visible: root.shows_text
+        x: root.area_left + gutter.width
+        width: max(0, parent.width - 1 - root.area_left - gutter.width)
         anchors:
-            top: 1
+            top: root.area_top
             bottom: 1
 
     #: Ctrl+F's Find bar and Ctrl+R's Replace bar (a departure): over the edit
@@ -131,17 +142,17 @@ EditWindow(Window):
     #: for, as the viewer's: DN's was always there).
     ScrollBar:
         id: vbar
-        visible: root.active and editor.overflows
+        visible: root.active and root.shows_text and editor.overflows
         width: 1
         anchors:
             right: 0
-            top: 1
+            top: root.area_top
             bottom: 1
         value: editor.line
         maximum: max(0, editor.line_count - 1)
         page: max(1, editor.height)
 
-    #: From column 24 to the corner, as ``ChangeBounds`` sized it -- or from
+    #: From column 24 (counted from the edit area's start) to the corner, as ``ChangeBounds`` sized it -- or from
     #: after the line-ending and encoding markers, when they reach further
     #: (a departure, with them).  With the
     #: option strip showing it ends a cell short of the strip instead, and
@@ -153,8 +164,8 @@ EditWindow(Window):
     ScrollBar:
         id: hbar
         orientation: "horizontal"
-        visible: root.active and editor.overflows_across and self.width >= 4
-        x: max(24, marks.x + marks.width + 1) if marks.visible and marks.width else 24
+        visible: root.active and root.shows_text and editor.overflows_across and self.width >= 4
+        x: max(root.area_left + 23, marks.x + marks.width + 1) if marks.visible and marks.width else root.area_left + 23
         height: 1
         anchors:
             before: options + 1
@@ -169,8 +180,8 @@ EditWindow(Window):
         id: info
         #: Named, so the sheet can give it the frame's colours.
         name: "info"
-        visible: root.active
-        x: 2
+        visible: root.active and root.shows_text
+        x: root.area_left + 1
         width: min(display_width(editor.info_text), max(0, parent.width - 4))
         anchors:
             bottom: 0
@@ -183,7 +194,7 @@ EditWindow(Window):
     FormatMarks:
         id: marks
         name: "info"
-        visible: root.active
+        visible: root.active and root.shows_text
         width: min(display_width(editor.format_text), max(0, parent.width - 3 - self.x))
         anchors:
             after: info + 1
@@ -197,7 +208,7 @@ EditWindow(Window):
     #: when the frame is short, then the strip, then the scroll bar.
     OptionStrip:
         id: options
-        visible: root.active and SETTINGS.editor.show_options
+        visible: root.active and root.shows_text and SETTINGS.editor.show_options
         target: editor
         room: max(0, parent.width - 3 - (marks.x + marks.width if marks.visible and marks.width else info.x + info.width) - 1)
         width: self.used_width

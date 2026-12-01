@@ -593,7 +593,7 @@ flag = "TJ"
 "Vesak (Cambodia)" = "Vesak (Камбоҷа)"
 # navml/calendars.py:1689
 "Vesak (Thailand, Laos)" = "Vesak (Таиланд, Лаос)"
-# navml/commands.py:30, navml/widgets/window/window.py:318
+# navml/commands.py:30, navml/widgets/tab_strip/tab_strip.py:210, navml/widgets/window/window.py:318
 "Close" = "Пӯшидан"
 # navml/commands.py:36, navml/widgets/window/window.py:320
 "Zoom" = "Калон кардан"
@@ -777,9 +777,9 @@ flag = "TJ"
 "All of it is selected" = "Ҳамааш интихоб шудааст"
 # navml/widgets/dialog/tab_view/tab_view.py:153
 "Tabs" = "Варақаҳо"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Earlier tabs" = "Варақаҳои қаблӣ"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Later tabs" = "Варақаҳои навбатӣ"
 # navml/widgets/dialog/tree_view/tree_view.py:582
 "Next" = "Навбатӣ"
@@ -787,6 +787,18 @@ flag = "TJ"
 "Menu" = "Меню"
 # navml/widgets/progress_bar/progress_bar.py:64
 "{done} of {total} done ({percent}%), {rest} to go" = "{done} аз {total} тайёр ({percent}%), {rest} монд"
+# navml/widgets/tab_strip/commands.py:19
+"Close tab" = "Пӯшидани варақа"
+# navml/widgets/tab_strip/commands.py:27
+"Close all tabs" = "Пӯшидани ҳамаи варақаҳо"
+# navml/widgets/tab_strip/commands.py:34
+"Close other tabs" = "Пӯшидани варақаҳои дигар"
+# navml/widgets/tab_strip/tab_strip.py:332
+"~C~lose" = "П~ӯ~шидан"
+# navml/widgets/tab_strip/tab_strip.py:333
+"Close ~a~ll" = "~Ҳ~амаро пӯшидан"
+# navml/widgets/tab_strip/tab_strip.py:334
+"Close all ~b~ut this" = "~Д~игаронро пӯшидан"
 # navml/widgets/window/window.py:340
 "A double click zooms, a drag moves" = "Ду бор зер кардан калон мекунад, кашидан мекӯчонад"
 # navml/widgets/window/window.py:342

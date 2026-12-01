@@ -547,7 +547,7 @@ class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Sea
             document = Document()
         self.use_document(path, document)
 
-    def use_document(self, path: Path | str, document: Document) -> None:
+    def use_document(self, path: Path | str | None, document: Document) -> None:
         """Edit *document*, already read from *path*, from its start.
 
         What :meth:`open` does once the file is read -- for a caller that read
@@ -556,7 +556,7 @@ class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Sea
         the pen lifted, whatever the text before had (``InsertMode := On``,
         ``DrawMode := 0``, ``LastDir := -1``).
         """
-        path = Path(path)
+        path = Path(path) if path is not None else None
         if not any(document.endings):
             document.newline = NEWLINES[SETTINGS.editor.line_divisor]
         self.apply_defaults(document)
@@ -677,6 +677,43 @@ class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Sea
         for view in self.buffer.views:
             view.revision += 1
         self.lock_file()
+
+    #: What :meth:`park` keeps of a text besides :data:`VIEW_STATE`: where the
+    #: cursor and the view are, the block and the markers.
+    PARKED_STATE = (
+        "line", "col", "top", "top_row", "left", "block", "column_block", "block_hidden",
+        "draw_mode", "ruler",
+    )
+
+    def park(self) -> dict[str, Any]:
+        """Stop showing this text without letting it go: a project's tab
+        switched away from (``ProjectWindow``, a departure).
+
+        Answers everything :meth:`resume` needs to show it again as it was --
+        the buffer (so its undo and save point), the view's state and modes,
+        the markers and the file lock, which stays held while the tab is open.
+        """
+        state: dict[str, Any] = {name: getattr(self, name) for name in self.VIEW_STATE + self.PARKED_STATE}
+        state["markers"] = list(self.markers)
+        state["buffer"] = self.buffer
+        state["lock"] = self._lock
+        self._lock = None
+        self._half_mark = None
+        self._pen = None
+        self._leave_buffer()
+        return state
+
+    def resume(self, state: dict[str, Any]) -> None:
+        """Show a text :meth:`park` put away, exactly as it was then."""
+        self.unlock_file()
+        for name in self.VIEW_STATE:
+            setattr(self, name, state[name])
+        self._use(state["buffer"])
+        for name in self.PARKED_STATE:
+            setattr(self, name, state[name])
+        self.markers = list(state["markers"])
+        self._lock = state["lock"]
+        self.revision += 1
 
     def save(self) -> None:
         """Write the text to :attr:`path`, here and now.  Raises ``OSError``.

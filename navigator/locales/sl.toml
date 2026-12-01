@@ -49,7 +49,7 @@ flag = "SI"
 "~A~dd..." = "~D~odaj..."
 # navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:44, navigator/widgets/drives/links_dialog/links_dialog.nml:61
 "~E~dit..." = "~U~redi..."
-# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:253 ...
+# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:264 ...
 "~D~elete" = "Iz~b~riši"
 # navigator/widgets/drives/host_key_query/host_key_query.nml:11
 "Unknown SSH host" = "Neznan gostitelj SSH"
@@ -87,293 +87,293 @@ flag = "SI"
 "~S~ave in keyring" = "~S~hrani v zbirko ključev"
 # navigator/widgets/drives/password_dialog/password_dialog.nml:34
 "Remember the password in the desktop's keyring, so it is not asked again" = "Zapomni si geslo v zbirki ključev namizja, da ga ne vpraša znova"
-# navigator/widgets/editor/edit_window/edit_window.nml:228
+# navigator/widgets/editor/edit_window/edit_window.nml:239
 "~E~ditor" = "~E~ditor"
-# navigator/widgets/editor/edit_window/edit_window.nml:230
-"Editing, the file, search, paragraphs and blocks" = "Urejanje, datoteka, iskanje, odstavki in bloki"
-# navigator/widgets/editor/edit_window/edit_window.nml:235, navigator/widgets/editor/file_editor/mouse.py:63
-"~U~ndo" = "~R~azveljavi"
-# navigator/widgets/editor/edit_window/edit_window.nml:236, navigator/widgets/editor/file_editor/mouse.py:64
-"R~e~do" = "~U~veljavi"
 # navigator/widgets/editor/edit_window/edit_window.nml:241
+"Editing, the file, search, paragraphs and blocks" = "Urejanje, datoteka, iskanje, odstavki in bloki"
+# navigator/widgets/editor/edit_window/edit_window.nml:246, navigator/widgets/editor/file_editor/mouse.py:63
+"~U~ndo" = "~R~azveljavi"
+# navigator/widgets/editor/edit_window/edit_window.nml:247, navigator/widgets/editor/file_editor/mouse.py:64
+"R~e~do" = "~U~veljavi"
+# navigator/widgets/editor/edit_window/edit_window.nml:252
 "C~o~py to..." = "Kopiraj ~v~..."
-# navigator/widgets/editor/edit_window/edit_window.nml:242
+# navigator/widgets/editor/edit_window/edit_window.nml:253
 "Write the block to a file" = "Zapiši blok v datoteko"
-# navigator/widgets/editor/edit_window/edit_window.nml:243
+# navigator/widgets/editor/edit_window/edit_window.nml:254
 "P~a~ste from..." = "Pril~e~pi iz..."
-# navigator/widgets/editor/edit_window/edit_window.nml:244
-"Insert a file's text at the cursor" = "Vstavi besedilo datoteke na mesto kazalke"
-# navigator/widgets/editor/edit_window/edit_window.nml:247
-"Delete the selection without copying it to the clipboard" = "Izbriši izbor brez kopiranja v odložišče"
 # navigator/widgets/editor/edit_window/edit_window.nml:255
-"Delete a line, a word or the rest of the line" = "Izbriši vrstico, besedo ali preostanek vrstice"
-# navigator/widgets/editor/edit_window/edit_window.nml:256, navigator/widgets/editor/file_editor/mouse.py:70
-"~D~elete line" = "Izbriši ~v~rstico"
-# navigator/widgets/editor/edit_window/edit_window.nml:257, navigator/widgets/editor/file_editor/mouse.py:71
-"Delete ~w~ord left" = "Izbriši besedo ~l~evo"
+"Insert a file's text at the cursor" = "Vstavi besedilo datoteke na mesto kazalke"
 # navigator/widgets/editor/edit_window/edit_window.nml:258
-"Delete word ri~g~ht" = "Izbriši besedo ~d~esno"
-# navigator/widgets/editor/edit_window/edit_window.nml:259
-"Delete from the cursor to the start of the next word" = "Izbriši od kazalke do začetka naslednje besede"
-# navigator/widgets/editor/edit_window/edit_window.nml:260
-"Delete to e~n~d of line" = "Izbriši do ~k~onca vrstice"
-# navigator/widgets/editor/edit_window/edit_window.nml:261
-"Delete from the cursor to the end of the line" = "Izbriši od kazalke do konca vrstice"
-# navigator/widgets/editor/edit_window/edit_window.nml:262
-"Insert l~i~ne" = "Vstavi vr~s~tico"
-# navigator/widgets/editor/edit_window/edit_window.nml:264, navigator/widgets/shell/main_menu/main_menu.nml:92
-"~F~ile" = "~D~atoteka"
-# navigator/widgets/editor/edit_window/edit_window.nml:266, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135
-"~O~pen..." = "~O~dpri..."
-# navigator/widgets/editor/edit_window/edit_window.nml:267, navigator/widgets/drives/host_key_query/host_key_query.py:26
-"~S~ave" = "~S~hrani"
-# navigator/widgets/editor/edit_window/edit_window.nml:268
-"Save ~a~s..." = "Shrani ~k~ot..."
+"Delete the selection without copying it to the clipboard" = "Izbriši izbor brez kopiranja v odložišče"
+# navigator/widgets/editor/edit_window/edit_window.nml:266
+"Delete a line, a word or the rest of the line" = "Izbriši vrstico, besedo ali preostanek vrstice"
+# navigator/widgets/editor/edit_window/edit_window.nml:267, navigator/widgets/editor/file_editor/mouse.py:70
+"~D~elete line" = "Izbriši ~v~rstico"
+# navigator/widgets/editor/edit_window/edit_window.nml:268, navigator/widgets/editor/file_editor/mouse.py:71
+"Delete ~w~ord left" = "Izbriši besedo ~l~evo"
 # navigator/widgets/editor/edit_window/edit_window.nml:269
-"Save a~l~l..." = "Shrani ~v~se..."
-# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/shell/main_menu/main_menu.nml:574
-"New ~v~iew" = "Nov ~p~ogled"
+"Delete word ri~g~ht" = "Izbriši besedo ~d~esno"
+# navigator/widgets/editor/edit_window/edit_window.nml:270
+"Delete from the cursor to the start of the next word" = "Izbriši od kazalke do začetka naslednje besede"
+# navigator/widgets/editor/edit_window/edit_window.nml:271
+"Delete to e~n~d of line" = "Izbriši do ~k~onca vrstice"
 # navigator/widgets/editor/edit_window/edit_window.nml:272
+"Delete from the cursor to the end of the line" = "Izbriši od kazalke do konca vrstice"
+# navigator/widgets/editor/edit_window/edit_window.nml:273
+"Insert l~i~ne" = "Vstavi vr~s~tico"
+# navigator/widgets/editor/edit_window/edit_window.nml:275, navigator/widgets/shell/main_menu/main_menu.nml:92
+"~F~ile" = "~D~atoteka"
+# navigator/widgets/editor/edit_window/edit_window.nml:277, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135 ...
+"~O~pen..." = "~O~dpri..."
+# navigator/widgets/editor/edit_window/edit_window.nml:278, navigator/widgets/drives/host_key_query/host_key_query.py:26
+"~S~ave" = "~S~hrani"
+# navigator/widgets/editor/edit_window/edit_window.nml:279
+"Save ~a~s..." = "Shrani ~k~ot..."
+# navigator/widgets/editor/edit_window/edit_window.nml:280
+"Save a~l~l..." = "Shrani ~v~se..."
+# navigator/widgets/editor/edit_window/edit_window.nml:282, navigator/widgets/shell/main_menu/main_menu.nml:584
+"New ~v~iew" = "Nov ~p~ogled"
+# navigator/widgets/editor/edit_window/edit_window.nml:283
 "Open another window on this text" = "Odpri še eno okno s tem besedilom"
-# navigator/widgets/editor/edit_window/edit_window.nml:276
+# navigator/widgets/editor/edit_window/edit_window.nml:287
 "Line en~d~ings" = "Kon~c~i vrstic"
-# navigator/widgets/editor/edit_window/edit_window.nml:278
+# navigator/widgets/editor/edit_window/edit_window.nml:289
 "En~c~oding" = "Ko~d~iranje"
-# navigator/widgets/editor/edit_window/edit_window.nml:281, navigator/widgets/shell/main_menu/main_menu.nml:241
+# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/shell/main_menu/main_menu.nml:251
 "~P~rint" = "~N~atisni"
-# navigator/widgets/editor/edit_window/edit_window.nml:282
+# navigator/widgets/editor/edit_window/edit_window.nml:293
 "Print ~b~lock" = "Natisni ~b~lok"
-# navigator/widgets/editor/edit_window/edit_window.nml:285
-"~M~ain menu" = "~G~lavni meni"
-# navigator/widgets/editor/edit_window/edit_window.nml:286, navigator/widgets/shell/main_menu/main_menu.nml:304
-"E~x~it" = "Iz~h~od"
-# navigator/widgets/editor/edit_window/edit_window.nml:287, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
-"~S~earch" = "Isk~a~nje"
-# navigator/widgets/editor/edit_window/edit_window.nml:290
-"Find ~b~ar" = "Vrstica ~i~skanja"
-# navigator/widgets/editor/edit_window/edit_window.nml:291
-"Search as you type, in a bar over the text" = "Išči med tipkanjem, v vrstici nad besedilom"
-# navigator/widgets/editor/edit_window/edit_window.nml:292
-"Replace b~a~r" = "Vrstica ~z~amenjave"
-# navigator/widgets/editor/edit_window/edit_window.nml:294, navigator/widgets/shell/main_menu/main_menu.nml:142, navigator/widgets/editor/file_editor/mouse.py:74
-"~F~ind..." = "I~š~či..."
-# navigator/widgets/editor/edit_window/edit_window.nml:295, navigator/widgets/editor/file_editor/mouse.py:75
-"~R~eplace..." = "Z~a~menjaj..."
 # navigator/widgets/editor/edit_window/edit_window.nml:296
-"~S~earch again" = "Išči zno~v~a"
-# navigator/widgets/editor/edit_window/edit_window.nml:297
-"Re~v~ersed search" = "Išči ~n~azaj"
-# navigator/widgets/editor/edit_window/edit_window.nml:298
-"~G~o to line number..." = "~P~ojdi na vrstico..."
-# navigator/widgets/editor/edit_window/edit_window.nml:300
-"~M~atching bracket" = "Ujemajoč ~o~klepaj"
+"~M~ain menu" = "~G~lavni meni"
+# navigator/widgets/editor/edit_window/edit_window.nml:297, navigator/widgets/shell/main_menu/main_menu.nml:314
+"E~x~it" = "Iz~h~od"
+# navigator/widgets/editor/edit_window/edit_window.nml:298, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
+"~S~earch" = "Isk~a~nje"
 # navigator/widgets/editor/edit_window/edit_window.nml:301
-"Jump to the bracket that pairs with the one at the cursor" = "Skoči na oklepaj, ki je v paru s tistim ob kazalki"
-# navigator/widgets/editor/edit_window/edit_window.nml:306
-"Pla~c~e marker" = "Po~s~tavi oznako"
+"Find ~b~ar" = "Vrstica ~i~skanja"
+# navigator/widgets/editor/edit_window/edit_window.nml:302
+"Search as you type, in a bar over the text" = "Išči med tipkanjem, v vrstici nad besedilom"
+# navigator/widgets/editor/edit_window/edit_window.nml:303
+"Replace b~a~r" = "Vrstica ~z~amenjave"
+# navigator/widgets/editor/edit_window/edit_window.nml:305, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
+"~F~ind..." = "I~š~či..."
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/editor/file_editor/mouse.py:75
+"~R~eplace..." = "Z~a~menjaj..."
+# navigator/widgets/editor/edit_window/edit_window.nml:307
+"~S~earch again" = "Išči zno~v~a"
 # navigator/widgets/editor/edit_window/edit_window.nml:308
-"Keep the cursor's place as one of nine markers" = "Zapomni si mesto kazalke kot eno od devetih oznak"
-# navigator/widgets/editor/edit_window/edit_window.nml:309, navigator/widgets/editor/edit_window/edit_window.nml:330
-"Marker ~1~" = "Oznaka ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:310
-"Keep the cursor's place as marker 1" = "Zapomni si mesto kazalke kot oznako 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:311, navigator/widgets/editor/edit_window/edit_window.nml:332
-"Marker ~2~" = "Oznaka ~2~"
+"Re~v~ersed search" = "Išči ~n~azaj"
+# navigator/widgets/editor/edit_window/edit_window.nml:309
+"~G~o to line number..." = "~P~ojdi na vrstico..."
+# navigator/widgets/editor/edit_window/edit_window.nml:311
+"~M~atching bracket" = "Ujemajoč ~o~klepaj"
 # navigator/widgets/editor/edit_window/edit_window.nml:312
+"Jump to the bracket that pairs with the one at the cursor" = "Skoči na oklepaj, ki je v paru s tistim ob kazalki"
+# navigator/widgets/editor/edit_window/edit_window.nml:317
+"Pla~c~e marker" = "Po~s~tavi oznako"
+# navigator/widgets/editor/edit_window/edit_window.nml:319
+"Keep the cursor's place as one of nine markers" = "Zapomni si mesto kazalke kot eno od devetih oznak"
+# navigator/widgets/editor/edit_window/edit_window.nml:320, navigator/widgets/editor/edit_window/edit_window.nml:341
+"Marker ~1~" = "Oznaka ~1~"
+# navigator/widgets/editor/edit_window/edit_window.nml:321
+"Keep the cursor's place as marker 1" = "Zapomni si mesto kazalke kot oznako 1"
+# navigator/widgets/editor/edit_window/edit_window.nml:322, navigator/widgets/editor/edit_window/edit_window.nml:343
+"Marker ~2~" = "Oznaka ~2~"
+# navigator/widgets/editor/edit_window/edit_window.nml:323
 "Keep the cursor's place as marker 2" = "Zapomni si mesto kazalke kot oznako 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:313, navigator/widgets/editor/edit_window/edit_window.nml:334
+# navigator/widgets/editor/edit_window/edit_window.nml:324, navigator/widgets/editor/edit_window/edit_window.nml:345
 "Marker ~3~" = "Oznaka ~3~"
-# navigator/widgets/editor/edit_window/edit_window.nml:314
+# navigator/widgets/editor/edit_window/edit_window.nml:325
 "Keep the cursor's place as marker 3" = "Zapomni si mesto kazalke kot oznako 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:315, navigator/widgets/editor/edit_window/edit_window.nml:336
+# navigator/widgets/editor/edit_window/edit_window.nml:326, navigator/widgets/editor/edit_window/edit_window.nml:347
 "Marker ~4~" = "Oznaka ~4~"
-# navigator/widgets/editor/edit_window/edit_window.nml:316
-"Keep the cursor's place as marker 4" = "Zapomni si mesto kazalke kot oznako 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:317, navigator/widgets/editor/edit_window/edit_window.nml:338
-"Marker ~5~" = "Oznaka ~5~"
-# navigator/widgets/editor/edit_window/edit_window.nml:318
-"Keep the cursor's place as marker 5" = "Zapomni si mesto kazalke kot oznako 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:319, navigator/widgets/editor/edit_window/edit_window.nml:340
-"Marker ~6~" = "Oznaka ~6~"
-# navigator/widgets/editor/edit_window/edit_window.nml:320
-"Keep the cursor's place as marker 6" = "Zapomni si mesto kazalke kot oznako 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:321, navigator/widgets/editor/edit_window/edit_window.nml:342
-"Marker ~7~" = "Oznaka ~7~"
-# navigator/widgets/editor/edit_window/edit_window.nml:322
-"Keep the cursor's place as marker 7" = "Zapomni si mesto kazalke kot oznako 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:323, navigator/widgets/editor/edit_window/edit_window.nml:344
-"Marker ~8~" = "Oznaka ~8~"
-# navigator/widgets/editor/edit_window/edit_window.nml:324
-"Keep the cursor's place as marker 8" = "Zapomni si mesto kazalke kot oznako 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:325, navigator/widgets/editor/edit_window/edit_window.nml:346
-"Marker ~9~" = "Oznaka ~9~"
-# navigator/widgets/editor/edit_window/edit_window.nml:326
-"Keep the cursor's place as marker 9" = "Zapomni si mesto kazalke kot oznako 9"
 # navigator/widgets/editor/edit_window/edit_window.nml:327
-"G~o~ to marker" = "Po~j~di na oznako"
+"Keep the cursor's place as marker 4" = "Zapomni si mesto kazalke kot oznako 4"
+# navigator/widgets/editor/edit_window/edit_window.nml:328, navigator/widgets/editor/edit_window/edit_window.nml:349
+"Marker ~5~" = "Oznaka ~5~"
 # navigator/widgets/editor/edit_window/edit_window.nml:329
-"Take the cursor back to a place kept as a marker" = "Vrni kazalko na mesto, shranjeno kot oznaka"
+"Keep the cursor's place as marker 5" = "Zapomni si mesto kazalke kot oznako 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/edit_window/edit_window.nml:351
+"Marker ~6~" = "Oznaka ~6~"
 # navigator/widgets/editor/edit_window/edit_window.nml:331
-"Take the cursor back to marker 1" = "Vrni kazalko na oznako 1"
+"Keep the cursor's place as marker 6" = "Zapomni si mesto kazalke kot oznako 6"
+# navigator/widgets/editor/edit_window/edit_window.nml:332, navigator/widgets/editor/edit_window/edit_window.nml:353
+"Marker ~7~" = "Oznaka ~7~"
 # navigator/widgets/editor/edit_window/edit_window.nml:333
-"Take the cursor back to marker 2" = "Vrni kazalko na oznako 2"
+"Keep the cursor's place as marker 7" = "Zapomni si mesto kazalke kot oznako 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:334, navigator/widgets/editor/edit_window/edit_window.nml:355
+"Marker ~8~" = "Oznaka ~8~"
 # navigator/widgets/editor/edit_window/edit_window.nml:335
-"Take the cursor back to marker 3" = "Vrni kazalko na oznako 3"
+"Keep the cursor's place as marker 8" = "Zapomni si mesto kazalke kot oznako 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:336, navigator/widgets/editor/edit_window/edit_window.nml:357
+"Marker ~9~" = "Oznaka ~9~"
 # navigator/widgets/editor/edit_window/edit_window.nml:337
-"Take the cursor back to marker 4" = "Vrni kazalko na oznako 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:339
-"Take the cursor back to marker 5" = "Vrni kazalko na oznako 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:341
-"Take the cursor back to marker 6" = "Vrni kazalko na oznako 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:343
-"Take the cursor back to marker 7" = "Vrni kazalko na oznako 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Take the cursor back to marker 8" = "Vrni kazalko na oznako 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:347
-"Take the cursor back to marker 9" = "Vrni kazalko na oznako 9"
+"Keep the cursor's place as marker 9" = "Zapomni si mesto kazalke kot oznako 9"
+# navigator/widgets/editor/edit_window/edit_window.nml:338
+"G~o~ to marker" = "Po~j~di na oznako"
+# navigator/widgets/editor/edit_window/edit_window.nml:340
+"Take the cursor back to a place kept as a marker" = "Vrni kazalko na mesto, shranjeno kot oznaka"
+# navigator/widgets/editor/edit_window/edit_window.nml:342
+"Take the cursor back to marker 1" = "Vrni kazalko na oznako 1"
+# navigator/widgets/editor/edit_window/edit_window.nml:344
+"Take the cursor back to marker 2" = "Vrni kazalko na oznako 2"
+# navigator/widgets/editor/edit_window/edit_window.nml:346
+"Take the cursor back to marker 3" = "Vrni kazalko na oznako 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:348
-"Pa~r~agraph" = "Ods~t~avek"
-# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:362
-"~J~ustify" = "~P~oravnaj obojestransko"
-# navigator/widgets/editor/edit_window/edit_window.nml:351
-"Justify the block's paragraph to both margins" = "Poravnaj odstavek bloka ob oba robova"
-# navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:364
-"~R~ight" = "~D~esno"
-# navigator/widgets/editor/edit_window/edit_window.nml:353, navigator/widgets/editor/edit_window/edit_window.nml:366
-"~L~eft" = "~L~evo"
-# navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:368
-"~C~enter" = "~S~redinsko"
+"Take the cursor back to marker 4" = "Vrni kazalko na oznako 4"
+# navigator/widgets/editor/edit_window/edit_window.nml:350
+"Take the cursor back to marker 5" = "Vrni kazalko na oznako 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:352
+"Take the cursor back to marker 6" = "Vrni kazalko na oznako 6"
+# navigator/widgets/editor/edit_window/edit_window.nml:354
+"Take the cursor back to marker 7" = "Vrni kazalko na oznako 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:356
+"Take the cursor back to marker 8" = "Vrni kazalko na oznako 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:358
+"Take the cursor back to marker 9" = "Vrni kazalko na oznako 9"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
+"Pa~r~agraph" = "Ods~t~avek"
+# navigator/widgets/editor/edit_window/edit_window.nml:361, navigator/widgets/editor/edit_window/edit_window.nml:373
+"~J~ustify" = "~P~oravnaj obojestransko"
+# navigator/widgets/editor/edit_window/edit_window.nml:362
+"Justify the block's paragraph to both margins" = "Poravnaj odstavek bloka ob oba robova"
+# navigator/widgets/editor/edit_window/edit_window.nml:363, navigator/widgets/editor/edit_window/edit_window.nml:375
+"~R~ight" = "~D~esno"
+# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:377
+"~L~eft" = "~L~evo"
+# navigator/widgets/editor/edit_window/edit_window.nml:365, navigator/widgets/editor/edit_window/edit_window.nml:379
+"~C~enter" = "~S~redinsko"
+# navigator/widgets/editor/edit_window/edit_window.nml:370
 "Current li~n~e" = "Trenutna ~v~rstica"
-# navigator/widgets/editor/edit_window/edit_window.nml:361
+# navigator/widgets/editor/edit_window/edit_window.nml:372
 "Format the cursor's line alone" = "Oblikuj samo vrstico kazalke"
-# navigator/widgets/editor/edit_window/edit_window.nml:363
+# navigator/widgets/editor/edit_window/edit_window.nml:374
 "Justify the cursor's line to both margins" = "Poravnaj vrstico kazalke ob oba robova"
-# navigator/widgets/editor/edit_window/edit_window.nml:365
+# navigator/widgets/editor/edit_window/edit_window.nml:376
 "Put the cursor's line against the right margin" = "Postavi vrstico kazalke ob desni rob"
-# navigator/widgets/editor/edit_window/edit_window.nml:367
-"Put the cursor's line at the left margin" = "Postavi vrstico kazalke ob levi rob"
-# navigator/widgets/editor/edit_window/edit_window.nml:369
-"Center the cursor's line between the margins" = "Sredinsko poravnaj vrstico kazalke med robovoma"
-# navigator/widgets/editor/edit_window/edit_window.nml:371
-"~M~argins..." = "~R~obovi..."
-# navigator/widgets/editor/edit_window/edit_window.nml:372, navigator/widgets/editor/edit_window/edit_window.nml:421, navigator/widgets/editor/edit_window/edit_window.nml:426 ...
-"~B~lock" = "B~l~ock"
-# navigator/widgets/editor/edit_window/edit_window.nml:377
-"Mar~k~ start" = "Označi ~z~ačetek"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Begin the block at the cursor" = "Začni blok pri kazalki"
-# navigator/widgets/editor/edit_window/edit_window.nml:379
-"Mark ~e~nd" = "Označi ~k~onec"
+"Put the cursor's line at the left margin" = "Postavi vrstico kazalke ob levi rob"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"End the block at the cursor" = "Končaj blok pri kazalki"
-# navigator/widgets/editor/edit_window/edit_window.nml:381
-"Mark ~w~ord" = "Označi ~b~esedo"
+"Center the cursor's line between the margins" = "Sredinsko poravnaj vrstico kazalke med robovoma"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"Mark the word at the cursor as the block" = "Označi besedo pri kazalki kot blok"
-# navigator/widgets/editor/edit_window/edit_window.nml:383
-"Mark li~n~e" = "Označi ~v~rstico"
-# navigator/widgets/editor/edit_window/edit_window.nml:384
-"Mark the cursor's line as the block" = "Označi vrstico kazalke kot blok"
-# navigator/widgets/editor/edit_window/edit_window.nml:386
-"~G~o to block start" = "~N~a začetek bloka"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Take the cursor to where the block begins" = "Premakni kazalko na začetek bloka"
+"~M~argins..." = "~R~obovi..."
+# navigator/widgets/editor/edit_window/edit_window.nml:383, navigator/widgets/editor/edit_window/edit_window.nml:432, navigator/widgets/editor/edit_window/edit_window.nml:437 ...
+"~B~lock" = "B~l~ock"
 # navigator/widgets/editor/edit_window/edit_window.nml:388
-"Go to block en~d~" = "N~a~ konec bloka"
+"Mar~k~ start" = "Označi ~z~ačetek"
 # navigator/widgets/editor/edit_window/edit_window.nml:389
-"Take the cursor to where the block ends" = "Premakni kazalko na konec bloka"
+"Begin the block at the cursor" = "Začni blok pri kazalki"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Mark ~e~nd" = "Označi ~k~onec"
 # navigator/widgets/editor/edit_window/edit_window.nml:391
-"~M~ove" = "~P~remakni"
+"End the block at the cursor" = "Končaj blok pri kazalki"
+# navigator/widgets/editor/edit_window/edit_window.nml:392
+"Mark ~w~ord" = "Označi ~b~esedo"
 # navigator/widgets/editor/edit_window/edit_window.nml:393
-"~I~ndent" = "Zamakn~i~"
+"Mark the word at the cursor as the block" = "Označi besedo pri kazalki kot blok"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"~U~nindent" = "~O~dmakni"
-# navigator/widgets/editor/edit_window/edit_window.nml:396
-"~H~ide/show block" = "~S~krij/pokaži blok"
+"Mark li~n~e" = "Označi ~v~rstico"
+# navigator/widgets/editor/edit_window/edit_window.nml:395
+"Mark the cursor's line as the block" = "Označi vrstico kazalke kot blok"
 # navigator/widgets/editor/edit_window/edit_window.nml:397
-"Hide the marked block, or show it again" = "Skrij označeni blok ali ga znova pokaži"
+"~G~o to block start" = "~N~a začetek bloka"
+# navigator/widgets/editor/edit_window/edit_window.nml:398
+"Take the cursor to where the block begins" = "Premakni kazalko na začetek bloka"
 # navigator/widgets/editor/edit_window/edit_window.nml:399
-"U~p~percase" = "V~e~like črke"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/edit_window/edit_window.nml:422
-"~L~owercase" = "~M~ale črke"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Capi~t~alize" = "Ve~l~ika začetnica"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"~S~ort" = "~R~azvrsti"
+"Go to block en~d~" = "N~a~ konec bloka"
+# navigator/widgets/editor/edit_window/edit_window.nml:400
+"Take the cursor to where the block ends" = "Premakni kazalko na konec bloka"
+# navigator/widgets/editor/edit_window/edit_window.nml:402
+"~M~ove" = "~P~remakni"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"Sort the lines by the column block" = "Razvrsti vrstice po stolpčnem bloku"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"C~a~lculate sum" = "Izrač~u~naj vsoto"
+"~I~ndent" = "Zamakn~i~"
+# navigator/widgets/editor/edit_window/edit_window.nml:405
+"~U~nindent" = "~O~dmakni"
 # navigator/widgets/editor/edit_window/edit_window.nml:407
-"Add up the column block's numbers; the sum goes to the clipboard" = "Seštej števila stolpčnega bloka; vsota gre v odložišče"
+"~H~ide/show block" = "~S~krij/pokaži blok"
 # navigator/widgets/editor/edit_window/edit_window.nml:408
-"~M~isc" = "Ra~z~no"
+"Hide the marked block, or show it again" = "Skrij označeni blok ali ga znova pokaži"
 # navigator/widgets/editor/edit_window/edit_window.nml:410
-"Insert ~d~ate" = "Vstavi ~d~atum"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Insert ~t~ime" = "Vstavi ~č~as"
+"U~p~percase" = "V~e~like črke"
+# navigator/widgets/editor/edit_window/edit_window.nml:411, navigator/widgets/editor/edit_window/edit_window.nml:433
+"~L~owercase" = "~M~ale črke"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Du~p~licate line" = "~P~odvoji vrstico"
-# navigator/widgets/editor/edit_window/edit_window.nml:413, navigator/widgets/shell/main_menu/main_menu.nml:366
-"Character ta~b~le" = "~T~abela znakov"
+"Capi~t~alize" = "Ve~l~ika začetnica"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"Line Dra~w~ing" = "~R~isanje črt"
+"~S~ort" = "~R~azvrsti"
 # navigator/widgets/editor/edit_window/edit_window.nml:415
-"Draw lines with the arrow keys: off, single, double" = "Riši črte s puščicami: izklopljeno, enojno, dvojno"
+"Sort the lines by the column block" = "Razvrsti vrstice po stolpčnem bloku"
 # navigator/widgets/editor/edit_window/edit_window.nml:417
+"C~a~lculate sum" = "Izrač~u~naj vsoto"
+# navigator/widgets/editor/edit_window/edit_window.nml:418
+"Add up the column block's numbers; the sum goes to the clipboard" = "Seštej števila stolpčnega bloka; vsota gre v odložišče"
+# navigator/widgets/editor/edit_window/edit_window.nml:419
+"~M~isc" = "Ra~z~no"
+# navigator/widgets/editor/edit_window/edit_window.nml:421
+"Insert ~d~ate" = "Vstavi ~d~atum"
+# navigator/widgets/editor/edit_window/edit_window.nml:422
+"Insert ~t~ime" = "Vstavi ~č~as"
+# navigator/widgets/editor/edit_window/edit_window.nml:423
+"Du~p~licate line" = "~P~odvoji vrstico"
+# navigator/widgets/editor/edit_window/edit_window.nml:424, navigator/widgets/shell/main_menu/main_menu.nml:376
+"Character ta~b~le" = "~T~abela znakov"
+# navigator/widgets/editor/edit_window/edit_window.nml:425
+"Line Dra~w~ing" = "~R~isanje črt"
+# navigator/widgets/editor/edit_window/edit_window.nml:426
+"Draw lines with the arrow keys: off, single, double" = "Riši črte s puščicami: izklopljeno, enojno, dvojno"
+# navigator/widgets/editor/edit_window/edit_window.nml:428
 "~U~ppercase" = "~V~elike črke"
-# navigator/widgets/editor/edit_window/edit_window.nml:419, navigator/widgets/editor/edit_window/edit_window.nml:424, navigator/widgets/editor/edit_window/edit_window.nml:429
+# navigator/widgets/editor/edit_window/edit_window.nml:430, navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:440
 "~W~ord" = "~B~eseda"
-# navigator/widgets/editor/edit_window/edit_window.nml:420, navigator/widgets/editor/edit_window/edit_window.nml:425, navigator/widgets/editor/edit_window/edit_window.nml:430
+# navigator/widgets/editor/edit_window/edit_window.nml:431, navigator/widgets/editor/edit_window/edit_window.nml:436, navigator/widgets/editor/edit_window/edit_window.nml:441
 "~L~ine" = "V~r~stica"
-# navigator/widgets/editor/edit_window/edit_window.nml:427, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:438, navigator/widgets/editor/file_editor/mouse.py:83
 "~C~apitalize" = "Velika ~z~ačetnica"
-# navigator/widgets/editor/edit_window/edit_window.nml:432
+# navigator/widgets/editor/edit_window/edit_window.nml:443
 "Optio~n~s" = "~M~ožnosti"
-# navigator/widgets/editor/edit_window/edit_window.nml:434
+# navigator/widgets/editor/edit_window/edit_window.nml:445
 "~B~ackspace indents" = "~B~ackspace zamika"
-# navigator/widgets/editor/edit_window/edit_window.nml:435
-"Backspace at a line's start goes back to an indent above" = "Backspace na začetku vrstice se vrne na zamik vrstice zgoraj"
-# navigator/widgets/editor/edit_window/edit_window.nml:436
-"AutoB~r~ackets" = "Samodejni ~o~klepaji"
-# navigator/widgets/editor/edit_window/edit_window.nml:437
-"Auto~i~ndent" = "Samodejni ~z~amik"
-# navigator/widgets/editor/edit_window/edit_window.nml:438
-"~A~uto wrap" = "~S~amodejni prelom"
-# navigator/widgets/editor/edit_window/edit_window.nml:439, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "Por~a~vnaj ob prelomu"
-# navigator/widgets/editor/edit_window/edit_window.nml:440
-"Widen a wrapped line to the margin" = "Razširi prelomljeno vrstico do roba"
-# navigator/widgets/editor/edit_window/edit_window.nml:441, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "Navpi~č~ni bloki"
-# navigator/widgets/editor/edit_window/edit_window.nml:442
-"Mark column blocks instead of line ones" = "Označuj stolpčne bloke namesto vrstičnih"
-# navigator/widgets/editor/edit_window/edit_window.nml:443, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "Opt~i~malno polnjenje"
-# navigator/widgets/editor/edit_window/edit_window.nml:444
-"Write blanks as tabs where they reach a tab stop" = "Piši presledke kot tabulatorje, kjer dosežejo tabulatorsko mesto"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"~T~ab characters" = "~T~abulatorji"
+"Backspace at a line's start goes back to an indent above" = "Backspace na začetku vrstice se vrne na zamik vrstice zgoraj"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Tab types tab characters, not spaces" = "Tab piše tabulatorje, ne presledkov"
+"AutoB~r~ackets" = "Samodejni ~o~klepaji"
+# navigator/widgets/editor/edit_window/edit_window.nml:448
+"Auto~i~ndent" = "Samodejni ~z~amik"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Soft ~w~rap" = "~M~ehki prelom"
-# navigator/widgets/editor/edit_window/edit_window.nml:450
-"Show long lines wrapped at the edge, the text unchanged" = "Prikaži dolge vrstice prelomljene na robu, besedilo nespremenjeno"
-# navigator/widgets/editor/edit_window/edit_window.nml:452
-"Line ~n~umbers" = "Št~e~vilke vrstic"
+"~A~uto wrap" = "~S~amodejni prelom"
+# navigator/widgets/editor/edit_window/edit_window.nml:450, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "Por~a~vnaj ob prelomu"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"Widen a wrapped line to the margin" = "Razširi prelomljeno vrstico do roba"
+# navigator/widgets/editor/edit_window/edit_window.nml:452, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "Navpi~č~ni bloki"
 # navigator/widgets/editor/edit_window/edit_window.nml:453
-"Number the lines in a gutter beside the text" = "Oštevilči vrstice v traku poleg besedila"
-# navigator/widgets/editor/edit_window/edit_window.nml:454
-"Current ~l~ine highlight" = "Poudari trenutno ~v~rstico"
+"Mark column blocks instead of line ones" = "Označuj stolpčne bloke namesto vrstičnih"
+# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "Opt~i~malno polnjenje"
 # navigator/widgets/editor/edit_window/edit_window.nml:455
-"Current ~c~olumn highlight" = "Po~u~dari trenutni stolpec"
-# navigator/widgets/editor/edit_window/edit_window.nml:456
-"Syntax ~h~ighlight" = "Pou~d~arjanje sintakse"
+"Write blanks as tabs where they reach a tab stop" = "Piši presledke kot tabulatorje, kjer dosežejo tabulatorsko mesto"
+# navigator/widgets/editor/edit_window/edit_window.nml:457
+"~T~ab characters" = "~T~abulatorji"
 # navigator/widgets/editor/edit_window/edit_window.nml:458
-"Show hi~d~den characters" = "Po~k~aži skrite znake"
+"Tab types tab characters, not spaces" = "Tab piše tabulatorje, ne presledkov"
+# navigator/widgets/editor/edit_window/edit_window.nml:460
+"Soft ~w~rap" = "~M~ehki prelom"
+# navigator/widgets/editor/edit_window/edit_window.nml:461
+"Show long lines wrapped at the edge, the text unchanged" = "Prikaži dolge vrstice prelomljene na robu, besedilo nespremenjeno"
 # navigator/widgets/editor/edit_window/edit_window.nml:463
+"Line ~n~umbers" = "Št~e~vilke vrstic"
+# navigator/widgets/editor/edit_window/edit_window.nml:464
+"Number the lines in a gutter beside the text" = "Oštevilči vrstice v traku poleg besedila"
+# navigator/widgets/editor/edit_window/edit_window.nml:465
+"Current ~l~ine highlight" = "Poudari trenutno ~v~rstico"
+# navigator/widgets/editor/edit_window/edit_window.nml:466
+"Current ~c~olumn highlight" = "Po~u~dari trenutni stolpec"
+# navigator/widgets/editor/edit_window/edit_window.nml:467
+"Syntax ~h~ighlight" = "Pou~d~arjanje sintakse"
+# navigator/widgets/editor/edit_window/edit_window.nml:469
+"Show hi~d~den characters" = "Po~k~aži skrite znake"
+# navigator/widgets/editor/edit_window/edit_window.nml:474
 "File t~y~pe" = "Vrsta datote~k~e"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Zamenjaj"
@@ -547,7 +547,7 @@ flag = "SI"
 "E~n~tries" = "~V~nosi"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:206, navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:274
 "~A~dd" = "~D~odaj"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:216, navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:284, navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:54 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:216, navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:284, navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:99 ...
 "~E~dit" = "~U~redi"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:237
 "~C~lear" = "P~o~čisti"
@@ -575,7 +575,7 @@ flag = "SI"
 "No COW" = "Brez COW"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:330
 "Compress" = "Stiskanje"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:330, navigator/widgets/shell/commands.py:421, navigator/widgets/shell/service_window/journal_window.py:224 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:330, navigator/widgets/shell/commands.py:444, navigator/widgets/shell/service_window/journal_window.py:224 ...
 "Journal" = "Journal"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:330
 "Top dir" = "Vrhnja mapa"
@@ -615,7 +615,7 @@ flag = "SI"
 "Files" = "Datot."
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:364
 "Dirs" = "Mape"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:364, navigator/widgets/editor/find_bar/find_bar.py:320, navigator/widgets/shell/commands.py:445 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:364, navigator/widgets/editor/find_bar/find_bar.py:320, navigator/widgets/shell/commands.py:468 ...
 "All" = "Vse"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:365
 "Only the tagged directories themselves change" = "Spremenijo se le označene mape same"
@@ -835,7 +835,7 @@ flag = "SI"
 "Give this answer for every file that is already there" = "Daj ta odgovor za vsako datoteko, ki že obstaja"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "~P~repiši"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:642, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:648, navigator/widgets/manager/manager/encoding.py:524 ...
 "A~p~pend" = "~D~odaj"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "Pre~i~menuj"
@@ -933,7 +933,7 @@ flag = "SI"
 "Classic ~t~etris" = "Klasični ~t~etris"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:50
 "Penti~x~" = "Penti~x~"
-# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:471
+# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:481
 "~O~ptions" = "~M~ožnosti"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:66
 "~P~iece preview" = "~P~redogled kosa"
@@ -941,7 +941,7 @@ flag = "SI"
 "Show the next piece (it scores less)" = "Pokaži naslednji kos (prinese manj točk)"
 # navigator/widgets/game/game_window/game_window.nml:22
 "Navigator's game" = "Navigatorjeva igra"
-# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:448
+# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:458
 "~N~ew" = "~N~ova"
 # navigator/widgets/game/game_window/game_window.nml:76, navigator/widgets/game/game_window/game_window.nml:107
 "~S~etup" = "Na~s~tavi"
@@ -961,8 +961,6 @@ flag = "SI"
 "Pre~v~iew" = "Pr~e~dogled"
 # navigator/widgets/game/game_window/game_window.nml:112
 "Show the next figure" = "Pokaži naslednji lik"
-# navigator/widgets/game/game_window/game_window.nml:114, navigator/widgets/shell/calendar_window/calendar_window.nml:134, navigator/widgets/shell/main_menu/main_menu.nml:589 ...
-"~C~lose" = "~Z~apri"
 # navigator/widgets/game/top_ten_dialog/top_ten_dialog.nml:10
 "Pentix Top Ten" = "Pentix Top Ten"
 # navigator/widgets/game/top_ten_dialog/top_ten_dialog.nml:10
@@ -1063,7 +1061,7 @@ flag = "SI"
 "~M~inimum size" = "~N~ajm. velikost"
 # navigator/widgets/manager/duplicates_dialog/duplicates_dialog.nml:42
 "Search ~s~ubdirectories" = "Išči v ~p~odmapah"
-# navigator/widgets/manager/filter_dialog/filter_dialog.nml:13, navigator/widgets/shell/commands.py:317, navigator/widgets/shell/commands.py:451 ...
+# navigator/widgets/manager/filter_dialog/filter_dialog.nml:13, navigator/widgets/shell/commands.py:340, navigator/widgets/shell/commands.py:474 ...
 "Filter" = "Filter"
 # navigator/widgets/manager/filter_dialog/filter_dialog.nml:39
 "~S~how" = "~P~okaži"
@@ -1229,7 +1227,7 @@ flag = "SI"
 "~J~ump to directory..." = "S~k~oči v mapo..."
 # navigator/widgets/manager/manager/manager.nml:398
 "zoxide's directories and the panels' history, searched by fzf" = "Mape iz zoxide in zgodovina plošč, preiskane s fzf"
-# navigator/widgets/manager/manager/manager.nml:399, navigator/widgets/tree/tree_window/tree_window.nml:57, navigator/widgets/manager/manager/navigation.py:218
+# navigator/widgets/manager/manager/manager.nml:399, navigator/widgets/tree/tree_window/tree_window.nml:57, navigator/widgets/manager/manager/navigation.py:218 ...
 "Quick s~e~arch" = "~H~itro iskanje"
 # navigator/widgets/manager/manager/manager.nml:400, navigator/widgets/shell/monitor_window/monitor_window.nml:108, navigator/widgets/shell/process_window/process_window.nml:225 ...
 "~R~e-read" = "Osve~ž~i"
@@ -1787,7 +1785,7 @@ flag = "SI"
 "1~0~ minutes" = "1~0~ minut"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "Ohranjevalnik kliči z ~m~iško"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1481, navigator/widgets/shell/commands.py:755
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1481, navigator/widgets/shell/commands.py:778
 "Settings" = "Nastavitve"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Notranji urejevalnik in pregledovalnik, odložišče, začasne datoteke, napake in dostop root"
@@ -1807,13 +1805,13 @@ flag = "SI"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "Katere datoteke F3 prikaže izrisane: kot stran, sliko, tabelo, drevo ali zbirko"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Kako se plošči datotek vedeta in izgledata"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:510
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:520
 "What the information panel (Ctrl+L) shows" = "Kaj prikaže informacijska plošča (Ctrl+L)"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:513
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:523
 "How a new file manager's panels start" = "Kako se začneta plošči novega upravitelja datotek"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Stolpci, ki jih plošča prikaže na disku, v izpisu Išči: in v arhivu"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:519
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:529
 "Which files the panels show in which colour" = "Katere datoteke plošči prikažeta v kateri barvi"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Oddaljene povezave: keep-alive, časovne omejitve, nedejavne povezave in spremenjene datoteke"
@@ -1821,17 +1819,17 @@ flag = "SI"
 "Encryption's identity files, and how often Utilities' windows read again" = "Datoteke identitete šifriranja, in kako pogosto okna Orodij znova berejo"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:76
 "System" = "System"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:767
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:790
 "Startup" = "Zagon"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:773
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:796
 "Interface" = "Vmesnik"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:787
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:810
 "Confirmations" = "Potrditve"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:88
 "Savers" = "Ohranjevalniki"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:641
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:664
 "Country" = "Država"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:793
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:816
 "Editor/Viewer" = "Urejevalnik/pregledovalnik"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:97
 "Viewer types" = "Vrste pregledov"
@@ -2047,13 +2045,13 @@ flag = "SI"
 "The word read as two's complement; unticked, unsigned" = "Beseda, brana kot dvojiški komplement; neoznačeno, brez predznaka"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:385
 "Click a bit, or Space on it, to flip it" = "Kliknite bit, ali Presledek na njem, da ga obrnete"
-# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:360
+# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:370
 "~C~alculator" = "~K~alkulator"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:391
 "The calculator's faces, copying its value and closing it" = "Oblike kalkulatorja, kopiranje vrednosti in zapiranje"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:398
 "~B~it toggling keypad" = "~B~itna tipkovnica"
-# navigator/widgets/shell/calendar_window/calendar_window.nml:38, navigator/widgets/shell/commands.py:552, navigator/lib/config/keybindings.py
+# navigator/widgets/shell/calendar_window/calendar_window.nml:38, navigator/widgets/shell/commands.py:575, navigator/lib/config/keybindings.py
 "Calendar" = "Koledar"
 # navigator/widgets/shell/calendar_window/calendar_window.nml:100, navigator/widgets/shell/calendar_window/calendar_window.nml:123, navigator/widgets/shell/calendar_window/calendar_window.py:249
 "Go to current ~d~ate" = "Na današnji ~d~atum"
@@ -2077,15 +2075,19 @@ flag = "SI"
 "S~w~ap calendars" = "Z~a~menjaj koledarja"
 # navigator/widgets/shell/calendar_window/calendar_window.nml:128, navigator/widgets/shell/calendar_window/calendar_window.py:252
 "Calendar ~s~ystem" = "Koledarski ~s~istem"
-# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:13
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:25
 "Commands history" = "Zgodovina ukazov"
-# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:41
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:38, navigator/widgets/shell/process_window/process_window.nml:95, navigator/widgets/shell/process_window/process_window.nml:238 ...
+"~F~ilter" = "~F~ilter"
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:59, navigator/widgets/shell/process_window/process_window.nml:119, navigator/widgets/shell/service_window/service_window.nml:111
+"Clear the filter" = "Počisti filter"
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:86
 "~R~un" = "~Z~aženi"
-# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:48
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:93
 "~D~rop" = "~V~stavi"
-# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:60, navigator/widgets/shell/process_window/process_window.nml:188
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:105, navigator/widgets/shell/process_window/process_window.nml:188
 "~K~ill" = "~O~dstrani"
-# navigator/widgets/shell/command_palette/command_palette.nml:19, navigator/widgets/shell/commands.py:584
+# navigator/widgets/shell/command_palette/command_palette.nml:19, navigator/widgets/shell/commands.py:607
 "Commands" = "Ukazi"
 # navigator/widgets/shell/edit_line_dialog/edit_line_dialog.nml:13, navigator/widgets/shell/commands.py:133
 "Edit History" = "Uredi zgodovino"
@@ -2125,7 +2127,7 @@ flag = "SI"
 "Navigator?" = "Navigator?"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "Odslej zapri brez vprašanja (Možnosti > Potrditve)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1045, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521 ...
 "~O~pen" = "~O~dpri"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "O programu, ohranjevalnik zaslona, SmartPad, koš in igra"
@@ -2198,420 +2200,426 @@ flag = "SI"
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "Uredi datoteko, izbrano v pogovoru datotek"
 # navigator/widgets/shell/main_menu/main_menu.nml:139
-"Open ~w~ith..." = "Odpri ~z~..."
-# navigator/widgets/shell/main_menu/main_menu.nml:141
-"Open the file in a desktop application chosen from a list" = "Odpri datoteko v namiznem programu, izbranem s seznama"
-# navigator/widgets/shell/main_menu/main_menu.nml:146
-"Replace in files..." = "Zamenjaj v datotekah..."
-# navigator/widgets/shell/main_menu/main_menu.nml:148
-"Find files holding a text and replace it in them, file by file" = "Najdi datoteke z besedilom in ga zamenjaj v njih, datoteko za datoteko"
-# navigator/widgets/shell/main_menu/main_menu.nml:149, navigator/widgets/manager/panel/mouse.py:247
-"~C~opy..." = "~K~opiraj..."
-# navigator/widgets/shell/main_menu/main_menu.nml:151, navigator/widgets/manager/panel/mouse.py:248
-"~R~ename/Move..." = "~P~reimenuj/premakni..."
-# navigator/widgets/shell/main_menu/main_menu.nml:155
-"Rename ~t~ools" = "Orod~j~a za preimenovanje"
-# navigator/widgets/shell/main_menu/main_menu.nml:158
-"Quick rename and multi-rename" = "Hitro in množično preimenovanje"
-# navigator/widgets/shell/main_menu/main_menu.nml:161
-"~Q~uick rename..." = "~H~itro preimenovanje..."
-# navigator/widgets/shell/main_menu/main_menu.nml:163
-"Rename the file at the cursor in a small box" = "Preimenuj datoteko pod kazalko v majhnem okvirju"
-# navigator/widgets/shell/main_menu/main_menu.nml:166
-"M~u~lti-rename..." = "~M~nožično preimenovanje..."
-# navigator/widgets/shell/main_menu/main_menu.nml:168
-"Rename the tagged files by a pattern" = "Preimenuj označene datoteke po vzorcu"
-# navigator/widgets/shell/main_menu/main_menu.nml:171
-"Select ~b~ad names" = "Izberi ~s~laba imena"
-# navigator/widgets/shell/main_menu/main_menu.nml:173
-"Tag names that are not UTF-8 or NFC, hold control characters or differ only by case" = "Označi imena, ki niso UTF-8 ali NFC, vsebujejo krmilne znake ali se razlikujejo le po velikosti črk"
-# navigator/widgets/shell/main_menu/main_menu.nml:175
-"~U~ndo file operation" = "~R~azveljavi dejanje z datotekami"
-# navigator/widgets/shell/main_menu/main_menu.nml:177
-"Take back the last copy, move, rename, delete to Trash or new directory" = "Razveljavi zadnje kopiranje, premik, preimenovanje, brisanje v koš ali novo mapo"
-# navigator/widgets/shell/main_menu/main_menu.nml:181
-"Arch~i~ve" = "~A~rhiv"
-# navigator/widgets/shell/main_menu/main_menu.nml:183
-"Open, create, extract and test archives" = "Odpri, ustvari, razpakiraj in preizkusi arhive"
-# navigator/widgets/shell/main_menu/main_menu.nml:187
-"~O~pen archive" = "~O~dpri arhiv"
-# navigator/widgets/shell/main_menu/main_menu.nml:189
-"Open the file at the cursor as an archive, whatever its name" = "Odpri datoteko pod kazalko kot arhiv, ne glede na ime"
-# navigator/widgets/shell/main_menu/main_menu.nml:193
-"Create arch~i~ve..." = "~U~stvari arhiv..."
-# navigator/widgets/shell/main_menu/main_menu.nml:195
-"Ex~t~ract archive..." = "~R~azpakiraj arhiv..."
-# navigator/widgets/shell/main_menu/main_menu.nml:200, navigator/widgets/manager/panel/mouse.py:272
-"E~x~tract to..." = "Razpakiraj ~v~..."
-# navigator/widgets/shell/main_menu/main_menu.nml:202, navigator/widgets/manager/manager/archives.py:257
-"Test archive" = "Preizkusi arhiv"
-# navigator/widgets/shell/main_menu/main_menu.nml:204
-"Read the archive through and check it for errors" = "Preberi arhiv do konca in preveri, ali ima napake"
-# navigator/widgets/shell/main_menu/main_menu.nml:208
-"Link~s~" = "Po~v~ezave"
-# navigator/widgets/shell/main_menu/main_menu.nml:211
-"Create ~l~ink..." = "Ustvari ~p~ovezavo..."
-# navigator/widgets/shell/main_menu/main_menu.nml:212
-"Make a symbolic or hard link to each selected file" = "Ustvari simbolno ali trdo povezavo na vsako izbrano datoteko"
-# navigator/widgets/shell/main_menu/main_menu.nml:214
-"~E~dit link target..." = "~U~redi cilj povezave..."
-# navigator/widgets/shell/main_menu/main_menu.nml:216
-"Change what the selected links point at" = "Spremeni, kam kažejo izbrane povezave"
-# navigator/widgets/shell/main_menu/main_menu.nml:217
-"Make ~r~elative" = "Naredi ~r~elativno"
-# navigator/widgets/shell/main_menu/main_menu.nml:219
-"Rewrite each selected link's target relative to the link" = "Prepiši cilj vsake izbrane povezave relativno na povezavo"
-# navigator/widgets/shell/main_menu/main_menu.nml:220
-"Make ~a~bsolute" = "Naredi ~a~bsolutno"
-# navigator/widgets/shell/main_menu/main_menu.nml:222
-"Rewrite each selected link's target as a full path" = "Prepiši cilj vsake izbrane povezave kot polno pot"
-# navigator/widgets/shell/main_menu/main_menu.nml:224
-"Select ~b~roken links" = "~I~zberi prekinjene povezave"
-# navigator/widgets/shell/main_menu/main_menu.nml:226
-"Tag every link here that points nowhere" = "Označi vsako povezavo tukaj, ki ne kaže nikamor"
-# navigator/widgets/shell/main_menu/main_menu.nml:228
-"Show ~h~ard links" = "Pokaži ~t~rde povezave"
-# navigator/widgets/shell/main_menu/main_menu.nml:230
-"List every name the file at the cursor has on its file system" = "Izpiši vsako ime, ki ga ima datoteka pod kazalko na svojem datotečnem sistemu"
-# navigator/widgets/shell/main_menu/main_menu.nml:234
-"Split/com~b~ine..." = "Razd~e~li/združi..."
-# navigator/widgets/shell/main_menu/main_menu.nml:236
-"Cut the file into parts of a given size, or put a split file back together" = "Razreži datoteko na dele dane velikosti, ali znova združi razdeljeno datoteko"
-# navigator/widgets/shell/main_menu/main_menu.nml:239
-"Compare fi~l~es..." = "Primerjaj ~d~atoteke..."
-# navigator/widgets/shell/main_menu/main_menu.nml:243, navigator/widgets/manager/panel/mouse.py:291
-"~M~ake directory" = "Ustvari ~m~apo"
-# navigator/widgets/shell/main_menu/main_menu.nml:251, navigator/widgets/manager/panel/mouse.py:233
-"Restore from Tras~h~" = "Obnovi ~i~z koša"
-# navigator/widgets/shell/main_menu/main_menu.nml:254
-"Put the selected files back where they were deleted from" = "Vrni izbrane datoteke tja, od koder so bile izbrisane"
-# navigator/widgets/shell/main_menu/main_menu.nml:256, navigator/widgets/manager/panel/mouse.py:259
-"File ~A~ttributes..." = "A~t~ributi datoteke..."
-# navigator/widgets/shell/main_menu/main_menu.nml:258
-"Permissions, owner, group, dates, ACLs and extended attributes" = "Dovoljenja, lastnik, skupina, datumi, ACL in razširjeni atributi"
-# navigator/widgets/shell/main_menu/main_menu.nml:261
-"E~n~coding" = "K~o~diranje"
-# navigator/widgets/shell/main_menu/main_menu.nml:263
-"UU encoding, checksums, encryption and text conversion" = "Kodiranje UU, kontrolne vsote, šifriranje in pretvorba besedila"
-# navigator/widgets/shell/main_menu/main_menu.nml:264
-"UU E~n~code..." = "Kodiranje ~U~U..."
-# navigator/widgets/shell/main_menu/main_menu.nml:266
-"Encode the file as plain text, the old way of mailing files" = "Kodiraj datoteko kot navadno besedilo, stari način pošiljanja datotek po pošti"
-# navigator/widgets/shell/main_menu/main_menu.nml:267
-"~U~U Decode..." = "~D~ekodiranje UU..."
-# navigator/widgets/shell/main_menu/main_menu.nml:269
-"Decode the files UU-encoded in this file" = "Dekodiraj datoteke, kodirane UU v tej datoteki"
-# navigator/widgets/shell/main_menu/main_menu.nml:273
-"Chec~k~sums" = "Kontrolne ~v~sote"
-# navigator/widgets/shell/main_menu/main_menu.nml:275
-"~C~alculate..." = "~I~zračunaj..."
-# navigator/widgets/shell/main_menu/main_menu.nml:277
-"Hash the tagged files and write their checksums to a list" = "Izračunaj zgoščene vrednosti označenih datotek in zapiši kontrolne vsote v seznam"
-# navigator/widgets/shell/main_menu/main_menu.nml:278
-"~V~erify" = "~P~reveri"
-# navigator/widgets/shell/main_menu/main_menu.nml:280
-"Hash the files a checksum list names again and check them" = "Znova izračunaj zgoščene vrednosti datotek s seznama in jih preveri"
-# navigator/widgets/shell/main_menu/main_menu.nml:283
-"Encr~y~ption" = "Ši~f~riranje"
-# navigator/widgets/shell/main_menu/main_menu.nml:285
-"~E~ncrypt..." = "Š~i~friraj..."
-# navigator/widgets/shell/main_menu/main_menu.nml:287
-"Encrypt the tagged files with gpg or age, each beside itself" = "Šifriraj označene datoteke z gpg ali age, vsako poleg sebe"
-# navigator/widgets/shell/main_menu/main_menu.nml:288
-"~D~ecrypt" = "~D~ešifriraj"
-# navigator/widgets/shell/main_menu/main_menu.nml:290
-"Decrypt the tagged gpg or age files, each beside itself" = "Dešifriraj označene datoteke gpg ali age, vsako poleg sebe"
-# navigator/widgets/shell/main_menu/main_menu.nml:294
-"Convert ~t~ext..." = "Pretvori ~b~esedilo..."
-# navigator/widgets/shell/main_menu/main_menu.nml:296
-"Rewrite the tagged text files in another encoding or with other line endings" = "Prepiši označene besedilne datoteke v drugem kodiranju ali z drugimi konci vrstic"
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Delete single file" = "Izbriši eno datoteko"
-# navigator/widgets/shell/main_menu/main_menu.nml:299
-"Delete the file at the cursor, not the selection" = "Izbriši datoteko pod kazalko, ne izbire"
-# navigator/widgets/shell/main_menu/main_menu.nml:301
-"Execute ~O~S command" = "Izvedi ukaz O~S~"
-# navigator/widgets/shell/main_menu/main_menu.nml:303
-"Type a command in a box and run it" = "Vtipkaj ukaz v okvir in ga zaženi"
-# navigator/widgets/shell/main_menu/main_menu.nml:306
-"~D~isk" = "D~i~sk"
-# navigator/widgets/shell/main_menu/main_menu.nml:309
-"The directory tree, volumes and the Trash" = "Drevo map, nosilci in koš"
-# navigator/widgets/shell/main_menu/main_menu.nml:310
-"~D~irectory tree" = "~D~revo map"
-# navigator/widgets/shell/main_menu/main_menu.nml:312, navigator/widgets/shell/volumes_window/volumes_window.nml:201
-"~V~olumes" = "~N~osilci"
-# navigator/widgets/shell/main_menu/main_menu.nml:314
-"Disks and partitions: mount, unmount and eject them" = "Diski in particije: priklopi, odklopi in izvrzi"
-# navigator/widgets/shell/main_menu/main_menu.nml:318
-"~M~ount image" = "~P~riklopi sliko"
-# navigator/widgets/shell/main_menu/main_menu.nml:320
-"The .iso or .img at the cursor: attached read-only, mounted and opened" = ".iso ali .img pod kazalko: priključeno samo za branje, priklopljeno in odprto"
-# navigator/widgets/shell/main_menu/main_menu.nml:321
-"~U~nmount image" = "~O~dklopi sliko"
-# navigator/widgets/shell/main_menu/main_menu.nml:323
-"The disk image the panel is in, or at its cursor: unmounted and detached" = "Slika diska, v kateri je plošča, ali pod kazalko: odklopljena in ločena"
-# navigator/widgets/shell/main_menu/main_menu.nml:325
-"Directory ~s~izes" = "Velikosti ~m~ap"
-# navigator/widgets/shell/main_menu/main_menu.nml:327
-"What takes the room under the panel's directory, biggest first" = "Kaj zaseda prostor pod mapo plošče, največje najprej"
-# navigator/widgets/shell/main_menu/main_menu.nml:331, navigator/widgets/manager/manager/navigation.py:335
-"~T~rash" = "~K~oš"
-# navigator/widgets/shell/main_menu/main_menu.nml:333
-"~E~mpty Trash" = "~I~zprazni koš"
-# navigator/widgets/shell/main_menu/main_menu.nml:335, navigator/widgets/shell/root_mark.py:59
-"~U~tilities" = "~O~rodja"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"Calculator, calendar, remote links, the user menu and histories" = "Kalkulator, koledar, oddaljene povezave, uporabniški meni in zgodovine"
-# navigator/widgets/shell/main_menu/main_menu.nml:339
-"S~y~stem Information" = "Podatki o s~i~stemu"
-# navigator/widgets/shell/main_menu/main_menu.nml:344
-"~P~rocess list" = "Seznam ~p~rocesov"
-# navigator/widgets/shell/main_menu/main_menu.nml:346
-"The running processes: sort them, see one, send it a signal" = "Tekoči procesi: razvrsti jih, oglej si enega, pošlji mu signal"
-# navigator/widgets/shell/main_menu/main_menu.nml:350, navigator/widgets/shell/service_window/service_window.nml:214
-"~S~ervices" = "~S~toritve"
-# navigator/widgets/shell/main_menu/main_menu.nml:352
-"The system's services: start, stop, enable them, follow their log" = "Storitve sistema: zaženi, ustavi, omogoči jih, spremljaj njihov dnevnik"
-# navigator/widgets/shell/main_menu/main_menu.nml:356
-"System mo~n~itor" = "~N~adzor sistema"
-# navigator/widgets/shell/main_menu/main_menu.nml:358
-"Each processor's load, the memory and the temperature sensors, read live" = "Obremenitev vsakega procesorja, pomnilnik in tipala temperature, brani v živo"
-# navigator/widgets/shell/main_menu/main_menu.nml:364
-"Ca~l~endar" = "Ko~l~edar"
-# navigator/widgets/shell/main_menu/main_menu.nml:368
-"Pick a character to type where the cursor is" = "Izberi znak za vnos na mestu kazalke"
-# navigator/widgets/shell/main_menu/main_menu.nml:380
-"Lin~k~" = "Pov~e~zava"
-# navigator/widgets/shell/main_menu/main_menu.nml:383
-"A server, a share, a container or a phone: its files in the active panel" = "Strežnik, skupna raba, vsebnik ali telefon: njegove datoteke v dejavni plošči"
-# navigator/widgets/shell/main_menu/main_menu.nml:384
-"~S~SH (SFTP)..." = "~S~SH (SFTP)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:385
-"~F~TP..." = "~F~TP..."
-# navigator/widgets/shell/main_menu/main_menu.nml:386
-"S~M~B (Windows share)..." = "S~M~B (skupna raba Windows)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:387
-"S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:389
-"~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:390
-"A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Telefon, skupna raba WebDAV, Google Drive: vse, kar lahko namizje priklopi"
-# navigator/widgets/shell/main_menu/main_menu.nml:393, navigator/widgets/shell/main_menu/main_menu.nml:410
-"~D~ocker container..." = "Vsebnik ~D~ocker..."
-# navigator/widgets/shell/main_menu/main_menu.nml:394
-"A running container's files, through docker exec" = "Datoteke tekočega vsebnika, prek docker exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:395, navigator/widgets/shell/main_menu/main_menu.nml:412
-"~P~odman container..." = "Vsebnik ~P~odman..."
-# navigator/widgets/shell/main_menu/main_menu.nml:396
-"A running container's files, through podman exec" = "Datoteke tekočega vsebnika, prek podman exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:397, navigator/widgets/shell/main_menu/main_menu.nml:414
-"~A~ndroid device (adb)..." = "Naprava ~A~ndroid (adb)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:398
-"A phone's or a tablet's files, over USB debugging" = "Datoteke telefona ali tablice, prek razhroščevanja USB"
-# navigator/widgets/shell/main_menu/main_menu.nml:401
-"~r~clone remote..." = "Oddaljeno ~r~clone..."
-# navigator/widgets/shell/main_menu/main_menu.nml:402
-"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox in kakih sedemdeset drugih, nastavljenih z rclone config"
-# navigator/widgets/shell/main_menu/main_menu.nml:404
-"Rem~o~te shell" = "O~d~daljena lupina"
-# navigator/widgets/shell/main_menu/main_menu.nml:407
-"A shell on a server, in a container or on a phone, in a window" = "Lupina na strežniku, v vsebniku ali na telefonu, v oknu"
-# navigator/widgets/shell/main_menu/main_menu.nml:408
-"~S~SH..." = "~S~SH..."
-# navigator/widgets/shell/main_menu/main_menu.nml:409
-"A login shell on a server, ssh -t" = "Prijavna lupina na strežniku, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:411
-"A shell in a running container, docker exec -it" = "Lupina v tekočem vsebniku, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:413
-"A shell in a running container, podman exec -it" = "Lupina v tekočem vsebniku, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:415
-"A shell on a phone or a tablet, adb shell" = "Lupina na telefonu ali tablici, adb shell"
-# navigator/widgets/shell/main_menu/main_menu.nml:416
-"~D~isconnect" = "Prekini pove~z~avo"
-# navigator/widgets/shell/main_menu/main_menu.nml:418
-"Close a connection; its panels go back to the disk" = "Zapri povezavo; njene plošče se vrnejo na disk"
-# navigator/widgets/shell/main_menu/main_menu.nml:421, navigator/widgets/shell/shell/links.py:547
-"Elevate ~r~oot access" = "Pridobi dostop ~r~oot"
-# navigator/widgets/shell/main_menu/main_menu.nml:424, navigator/widgets/shell/shell/links.py:548
-"Open root access now: the console's shell and a step refused permission run as root" = "Odpri dostop root zdaj: lupina konzole in korak, ki mu je bilo zavrnjeno dovoljenje, tečeta kot root"
-# navigator/widgets/shell/main_menu/main_menu.nml:425
-"Saved l~i~nks..." = "Shranjene po~v~ezave..."
-# navigator/widgets/shell/main_menu/main_menu.nml:427
-"The saved connections: edit them, or connect to one" = "Shranjene povezave: uredi jih ali se poveži z eno"
-# navigator/widgets/shell/main_menu/main_menu.nml:429
-"Edi~t~ environment" = "Uredi okol~j~e"
-# navigator/widgets/shell/main_menu/main_menu.nml:431
-"Edit the environment variables commands run with" = "Uredi spremenljivke okolja, s katerimi tečejo ukazi"
-# navigator/widgets/shell/main_menu/main_menu.nml:432
-"~U~ser menu" = "~U~porabniški meni"
-# navigator/widgets/shell/main_menu/main_menu.nml:434
-"Commands ~H~istory" = "Z~g~odovina ukazov"
-# navigator/widgets/shell/main_menu/main_menu.nml:437
-"Fu~z~zy history search..." = "~M~ehko iskanje zgodovine..."
-# navigator/widgets/shell/main_menu/main_menu.nml:439
-"The commands typed, here and in the shell, searched by fzf" = "Vtipkani ukazi, tukaj in v lupini, preiskani s fzf"
-# navigator/widgets/shell/main_menu/main_menu.nml:440
-"File ~E~dit History" = "Zgodovin~a~ urejanja"
-# navigator/widgets/shell/main_menu/main_menu.nml:442
-"File ~V~iew History" = "Zgodovina ~o~gledov"
-# navigator/widgets/shell/main_menu/main_menu.nml:444
-"~M~anager" = "~U~pravitelj"
-# navigator/widgets/shell/main_menu/main_menu.nml:447
-"New file managers, swapping and hiding panels, bookmarks" = "Novi upravitelji datotek, zamenjava in skrivanje plošč, zaznamki"
-# navigator/widgets/shell/main_menu/main_menu.nml:450
-"~S~wap panels" = "~Z~amenjaj plošči"
-# navigator/widgets/shell/main_menu/main_menu.nml:452
-"Show/hide ~l~eft panel" = "Pokaži/skrij ~l~evo ploščo"
-# navigator/widgets/shell/main_menu/main_menu.nml:454
-"Show/hide ~r~ight panel" = "Pokaži/skrij ~d~esno ploščo"
-# navigator/widgets/shell/main_menu/main_menu.nml:456
-"Show/hide inactive ~p~anel" = "~P~okaži/skrij nedejavno ploščo"
-# navigator/widgets/shell/main_menu/main_menu.nml:458
-"Hide the panel without the keyboard, or show it again" = "Skrij ploščo brez tipkovnice, ali jo znova pokaži"
-# navigator/widgets/shell/main_menu/main_menu.nml:461
-"~M~iller columns" = "Stolpci ~M~iller"
-# navigator/widgets/shell/main_menu/main_menu.nml:463
-"Browse in columns, each directory beside its parent" = "Brskaj v stolpcih, vsaka mapa poleg nadrejene"
-# navigator/widgets/shell/main_menu/main_menu.nml:465
-"Bookmarks le~f~t" = "Zaznamki l~e~vo"
-# navigator/widgets/shell/main_menu/main_menu.nml:467
-"Send the left panel to a bookmarked directory" = "Pošlji levo ploščo v mapo iz zaznamkov"
-# navigator/widgets/shell/main_menu/main_menu.nml:468
-"Bookmarks rig~h~t" = "Z~a~znamki desno"
-# navigator/widgets/shell/main_menu/main_menu.nml:470
-"Send the right panel to a bookmarked directory" = "Pošlji desno ploščo v mapo iz zaznamkov"
-# navigator/widgets/shell/main_menu/main_menu.nml:474
-"Settings, configuration files, the desktop and colours" = "Nastavitve, nastavitvene datoteke, namizje in barve"
-# navigator/widgets/shell/main_menu/main_menu.nml:477
-"Sett~i~ngs..." = "~N~astavitve..."
-# navigator/widgets/shell/main_menu/main_menu.nml:478
-"Every setup page in one box, behind tabs" = "Vsaka stran nastavitev v enem okvirju, za zavihki"
-# navigator/widgets/shell/main_menu/main_menu.nml:480
-"~C~onfiguration" = "~K~onfiguracija"
-# navigator/widgets/shell/main_menu/main_menu.nml:482
-"S~y~stem Setup..." = "Nastavitev s~i~stema..."
-# navigator/widgets/shell/main_menu/main_menu.nml:484
-"~S~tartup..." = "~Z~agon..."
-# navigator/widgets/shell/main_menu/main_menu.nml:486
-"~I~nterface..." = "~V~mesnik..."
-# navigator/widgets/shell/main_menu/main_menu.nml:488
-"~C~onfirmations..." = "P~o~trditve..."
-# navigator/widgets/shell/main_menu/main_menu.nml:491
-"Screen sa~v~ers..." = "O~h~ranjevalniki zaslona..."
-# navigator/widgets/shell/main_menu/main_menu.nml:493
-"C~o~untry support..." = "~K~rajevne nastavitve..."
-# navigator/widgets/shell/main_menu/main_menu.nml:495
-"Comm~u~nications..." = "Ko~m~unikacija..."
-# navigator/widgets/shell/main_menu/main_menu.nml:497
-"Settings for remote connections" = "Nastavitve oddaljenih povezav"
-# navigator/widgets/shell/main_menu/main_menu.nml:499
-"~E~ditor/Viewer..." = "~U~rejevalnik/pregledovalnik..."
-# navigator/widgets/shell/main_menu/main_menu.nml:502
-"~K~ey bindings..." = "~B~ližnjice tipkovnice..."
-# navigator/widgets/shell/main_menu/main_menu.nml:504
-"~F~ile Manager" = "~U~pravitelj datotek"
-# navigator/widgets/shell/main_menu/main_menu.nml:506
-"~S~etup..." = "~N~astavitev..."
-# navigator/widgets/shell/main_menu/main_menu.nml:508
-"~I~nformation panel..." = "~I~nformacijska plošča..."
-# navigator/widgets/shell/main_menu/main_menu.nml:511
-"New Manager ~d~efaults..." = "Privzeto za novi ~u~pravitelj..."
-# navigator/widgets/shell/main_menu/main_menu.nml:514
-"~C~olumn defaults..." = "Privzeti ~s~tolpci..."
-# navigator/widgets/shell/main_menu/main_menu.nml:516
-"The columns a new panel shows" = "Stolpci, ki jih prikaže nova plošča"
-# navigator/widgets/shell/main_menu/main_menu.nml:517
-"~H~ighlight groups..." = "Skupine ~p~oudarjanja..."
-# navigator/widgets/shell/main_menu/main_menu.nml:520
-"A~r~chives" = "A~r~hivi"
-# navigator/widgets/shell/main_menu/main_menu.nml:522
-"Current archiver..." = "Trenutni arhivar..."
-# navigator/widgets/shell/main_menu/main_menu.nml:524
-"~Q~uick run file edit..." = "Uredi datoteko ~Q~uick run..."
-# navigator/widgets/shell/main_menu/main_menu.nml:526
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Uredi quickrun.ini: ukazi, ki jih zaženejo Ctrl+Shift+F1 do F10"
-# navigator/widgets/shell/main_menu/main_menu.nml:527
-"E~x~tension file edit..." = "Uredi ~d~atoteko končnic..."
-# navigator/widgets/shell/main_menu/main_menu.nml:529
-"Edit extensions.ini: what Enter runs for each kind of file" = "Uredi extensions.ini: kaj Enter zažene za vsako vrsto datoteke"
-# navigator/widgets/shell/main_menu/main_menu.nml:530
-"~H~ighlight file edit..." = "Uredi datoteko ~p~oudarjanja..."
-# navigator/widgets/shell/main_menu/main_menu.nml:532
-"Edit highlight.ini: which syntax colours which file" = "Uredi highlight.ini: katera sintaksa barva katero datoteko"
-# navigator/widgets/shell/main_menu/main_menu.nml:533
-"Macro file e~d~it..." = "Uredi datoteko ~m~akrov..."
-# navigator/widgets/shell/main_menu/main_menu.nml:535
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Uredi macros.ini: makri urejevalnika, ponujeni s Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:536
-"~G~lobal menu definition..." = "~G~lobalna definicija menija..."
-# navigator/widgets/shell/main_menu/main_menu.nml:538
-"Edit the F2 user menu used everywhere" = "Uredi uporabniški meni F2, ki velja povsod"
-# navigator/widgets/shell/main_menu/main_menu.nml:539
-"Local ~m~enu definition..." = "~L~okalna definicija menija..."
-# navigator/widgets/shell/main_menu/main_menu.nml:541
-"Edit this directory's own F2 user menu" = "Uredi lastni uporabniški meni F2 te mape"
-# navigator/widgets/shell/main_menu/main_menu.nml:542
-"~V~iewers..." = "Pr~e~gledovalniki..."
-# navigator/widgets/shell/main_menu/main_menu.nml:544
-"Edit viewers.ini: the external viewer for each kind of file" = "Uredi viewers.ini: zunanji pregledovalnik za vsako vrsto datoteke"
-# navigator/widgets/shell/main_menu/main_menu.nml:545
-"~E~ditors..." = "Ure~j~evalniki..."
-# navigator/widgets/shell/main_menu/main_menu.nml:547
-"Edit editors.ini: the external editor for each kind of file" = "Uredi editors.ini: zunanji urejevalnik za vsako vrsto datoteke"
-# navigator/widgets/shell/main_menu/main_menu.nml:549
-"~S~ave desktop" = "~S~hrani namizje"
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"Keep the open windows, to have them back later" = "Obdrži odprta okna, da jih pozneje vrneš"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"~L~oad desktop" = "Nal~o~ži namizje"
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Replace these windows with the ones last saved" = "Zamenjaj ta okna z nazadnje shranjenimi"
-# navigator/widgets/shell/main_menu/main_menu.nml:556
-"C~o~lors..." = "~B~arve..."
-# navigator/widgets/shell/main_menu/main_menu.nml:558
-"S~t~ore palette" = "S~h~rani paleto"
-# navigator/widgets/shell/main_menu/main_menu.nml:560
-"Save the colours as a theme of your own" = "Shrani barve kot lastno temo"
-# navigator/widgets/shell/main_menu/main_menu.nml:561
-"Lo~a~d palette" = "Naloži p~a~leto"
-# navigator/widgets/shell/main_menu/main_menu.nml:563
-"Use colours saved in a file" = "Uporabi barve, shranjene v datoteki"
-# navigator/widgets/shell/main_menu/main_menu.nml:564
-"~W~indow" = "O~k~no"
-# navigator/widgets/shell/main_menu/main_menu.nml:567
-"Arrange, switch between and close windows" = "Razporedi, preklapljaj in zapiraj okna"
-# navigator/widgets/shell/main_menu/main_menu.nml:568
-"~T~ile" = "~T~lakuj"
-# navigator/widgets/shell/main_menu/main_menu.nml:570
-"C~a~scade" = "~K~askadno"
-# navigator/widgets/shell/main_menu/main_menu.nml:576
-"Open another window on this editor's text" = "Odpri še eno okno z besedilom tega urejevalnika"
-# navigator/widgets/shell/main_menu/main_menu.nml:577
-"Cl~o~se all" = "Z~a~pri vse"
-# navigator/widgets/shell/main_menu/main_menu.nml:580
-"~S~ize/Move" = "~V~elikost/premik"
-# navigator/widgets/shell/main_menu/main_menu.nml:582
-"Move and size the window with the keyboard" = "Premikaj okno in mu spreminjaj velikost s tipkovnico"
-# navigator/widgets/shell/main_menu/main_menu.nml:583
-"~Z~oom" = "Z~o~om"
-# navigator/widgets/shell/main_menu/main_menu.nml:585
-"~N~ext" = "~N~aslednje"
-# navigator/widgets/shell/main_menu/main_menu.nml:587
-"~P~revious" = "P~r~ejšnje"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
+"Pro~j~ects" = "Projekti"
+# navigator/widgets/shell/main_menu/main_menu.nml:144
+"Open a folder as a project: its tree, and its files in tabs" = "Odpri mapo kot projekt: njeno drevo in datoteke v zavihkih"
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:602
 "~L~ist..." = "~S~eznam..."
-# navigator/widgets/shell/main_menu/main_menu.nml:594
+# navigator/widgets/shell/main_menu/main_menu.nml:147
+"The projects opened before, newest first" = "Prej odprti projekti, najnovejši najprej"
+# navigator/widgets/shell/main_menu/main_menu.nml:149
+"Open ~w~ith..." = "Odpri ~z~..."
+# navigator/widgets/shell/main_menu/main_menu.nml:151
+"Open the file in a desktop application chosen from a list" = "Odpri datoteko v namiznem programu, izbranem s seznama"
+# navigator/widgets/shell/main_menu/main_menu.nml:156
+"Replace in files..." = "Zamenjaj v datotekah..."
+# navigator/widgets/shell/main_menu/main_menu.nml:158
+"Find files holding a text and replace it in them, file by file" = "Najdi datoteke z besedilom in ga zamenjaj v njih, datoteko za datoteko"
+# navigator/widgets/shell/main_menu/main_menu.nml:159, navigator/widgets/manager/panel/mouse.py:247
+"~C~opy..." = "~K~opiraj..."
+# navigator/widgets/shell/main_menu/main_menu.nml:161, navigator/widgets/manager/panel/mouse.py:248
+"~R~ename/Move..." = "~P~reimenuj/premakni..."
+# navigator/widgets/shell/main_menu/main_menu.nml:165
+"Rename ~t~ools" = "Orod~j~a za preimenovanje"
+# navigator/widgets/shell/main_menu/main_menu.nml:168
+"Quick rename and multi-rename" = "Hitro in množično preimenovanje"
+# navigator/widgets/shell/main_menu/main_menu.nml:171
+"~Q~uick rename..." = "~H~itro preimenovanje..."
+# navigator/widgets/shell/main_menu/main_menu.nml:173
+"Rename the file at the cursor in a small box" = "Preimenuj datoteko pod kazalko v majhnem okvirju"
+# navigator/widgets/shell/main_menu/main_menu.nml:176
+"M~u~lti-rename..." = "~M~nožično preimenovanje..."
+# navigator/widgets/shell/main_menu/main_menu.nml:178
+"Rename the tagged files by a pattern" = "Preimenuj označene datoteke po vzorcu"
+# navigator/widgets/shell/main_menu/main_menu.nml:181
+"Select ~b~ad names" = "Izberi ~s~laba imena"
+# navigator/widgets/shell/main_menu/main_menu.nml:183
+"Tag names that are not UTF-8 or NFC, hold control characters or differ only by case" = "Označi imena, ki niso UTF-8 ali NFC, vsebujejo krmilne znake ali se razlikujejo le po velikosti črk"
+# navigator/widgets/shell/main_menu/main_menu.nml:185
+"~U~ndo file operation" = "~R~azveljavi dejanje z datotekami"
+# navigator/widgets/shell/main_menu/main_menu.nml:187
+"Take back the last copy, move, rename, delete to Trash or new directory" = "Razveljavi zadnje kopiranje, premik, preimenovanje, brisanje v koš ali novo mapo"
+# navigator/widgets/shell/main_menu/main_menu.nml:191
+"Arch~i~ve" = "~A~rhiv"
+# navigator/widgets/shell/main_menu/main_menu.nml:193
+"Open, create, extract and test archives" = "Odpri, ustvari, razpakiraj in preizkusi arhive"
+# navigator/widgets/shell/main_menu/main_menu.nml:197
+"~O~pen archive" = "~O~dpri arhiv"
+# navigator/widgets/shell/main_menu/main_menu.nml:199
+"Open the file at the cursor as an archive, whatever its name" = "Odpri datoteko pod kazalko kot arhiv, ne glede na ime"
+# navigator/widgets/shell/main_menu/main_menu.nml:203
+"Create arch~i~ve..." = "~U~stvari arhiv..."
+# navigator/widgets/shell/main_menu/main_menu.nml:205
+"Ex~t~ract archive..." = "~R~azpakiraj arhiv..."
+# navigator/widgets/shell/main_menu/main_menu.nml:210, navigator/widgets/manager/panel/mouse.py:272
+"E~x~tract to..." = "Razpakiraj ~v~..."
+# navigator/widgets/shell/main_menu/main_menu.nml:212, navigator/widgets/manager/manager/archives.py:257
+"Test archive" = "Preizkusi arhiv"
+# navigator/widgets/shell/main_menu/main_menu.nml:214
+"Read the archive through and check it for errors" = "Preberi arhiv do konca in preveri, ali ima napake"
+# navigator/widgets/shell/main_menu/main_menu.nml:218
+"Link~s~" = "Po~v~ezave"
+# navigator/widgets/shell/main_menu/main_menu.nml:221
+"Create ~l~ink..." = "Ustvari ~p~ovezavo..."
+# navigator/widgets/shell/main_menu/main_menu.nml:222
+"Make a symbolic or hard link to each selected file" = "Ustvari simbolno ali trdo povezavo na vsako izbrano datoteko"
+# navigator/widgets/shell/main_menu/main_menu.nml:224
+"~E~dit link target..." = "~U~redi cilj povezave..."
+# navigator/widgets/shell/main_menu/main_menu.nml:226
+"Change what the selected links point at" = "Spremeni, kam kažejo izbrane povezave"
+# navigator/widgets/shell/main_menu/main_menu.nml:227
+"Make ~r~elative" = "Naredi ~r~elativno"
+# navigator/widgets/shell/main_menu/main_menu.nml:229
+"Rewrite each selected link's target relative to the link" = "Prepiši cilj vsake izbrane povezave relativno na povezavo"
+# navigator/widgets/shell/main_menu/main_menu.nml:230
+"Make ~a~bsolute" = "Naredi ~a~bsolutno"
+# navigator/widgets/shell/main_menu/main_menu.nml:232
+"Rewrite each selected link's target as a full path" = "Prepiši cilj vsake izbrane povezave kot polno pot"
+# navigator/widgets/shell/main_menu/main_menu.nml:234
+"Select ~b~roken links" = "~I~zberi prekinjene povezave"
+# navigator/widgets/shell/main_menu/main_menu.nml:236
+"Tag every link here that points nowhere" = "Označi vsako povezavo tukaj, ki ne kaže nikamor"
+# navigator/widgets/shell/main_menu/main_menu.nml:238
+"Show ~h~ard links" = "Pokaži ~t~rde povezave"
+# navigator/widgets/shell/main_menu/main_menu.nml:240
+"List every name the file at the cursor has on its file system" = "Izpiši vsako ime, ki ga ima datoteka pod kazalko na svojem datotečnem sistemu"
+# navigator/widgets/shell/main_menu/main_menu.nml:244
+"Split/com~b~ine..." = "Razd~e~li/združi..."
+# navigator/widgets/shell/main_menu/main_menu.nml:246
+"Cut the file into parts of a given size, or put a split file back together" = "Razreži datoteko na dele dane velikosti, ali znova združi razdeljeno datoteko"
+# navigator/widgets/shell/main_menu/main_menu.nml:249
+"Compare fi~l~es..." = "Primerjaj ~d~atoteke..."
+# navigator/widgets/shell/main_menu/main_menu.nml:253, navigator/widgets/manager/panel/mouse.py:291
+"~M~ake directory" = "Ustvari ~m~apo"
+# navigator/widgets/shell/main_menu/main_menu.nml:261, navigator/widgets/manager/panel/mouse.py:233
+"Restore from Tras~h~" = "Obnovi ~i~z koša"
+# navigator/widgets/shell/main_menu/main_menu.nml:264
+"Put the selected files back where they were deleted from" = "Vrni izbrane datoteke tja, od koder so bile izbrisane"
+# navigator/widgets/shell/main_menu/main_menu.nml:266, navigator/widgets/manager/panel/mouse.py:259
+"File ~A~ttributes..." = "A~t~ributi datoteke..."
+# navigator/widgets/shell/main_menu/main_menu.nml:268
+"Permissions, owner, group, dates, ACLs and extended attributes" = "Dovoljenja, lastnik, skupina, datumi, ACL in razširjeni atributi"
+# navigator/widgets/shell/main_menu/main_menu.nml:271
+"E~n~coding" = "K~o~diranje"
+# navigator/widgets/shell/main_menu/main_menu.nml:273
+"UU encoding, checksums, encryption and text conversion" = "Kodiranje UU, kontrolne vsote, šifriranje in pretvorba besedila"
+# navigator/widgets/shell/main_menu/main_menu.nml:274
+"UU E~n~code..." = "Kodiranje ~U~U..."
+# navigator/widgets/shell/main_menu/main_menu.nml:276
+"Encode the file as plain text, the old way of mailing files" = "Kodiraj datoteko kot navadno besedilo, stari način pošiljanja datotek po pošti"
+# navigator/widgets/shell/main_menu/main_menu.nml:277
+"~U~U Decode..." = "~D~ekodiranje UU..."
+# navigator/widgets/shell/main_menu/main_menu.nml:279
+"Decode the files UU-encoded in this file" = "Dekodiraj datoteke, kodirane UU v tej datoteki"
+# navigator/widgets/shell/main_menu/main_menu.nml:283
+"Chec~k~sums" = "Kontrolne ~v~sote"
+# navigator/widgets/shell/main_menu/main_menu.nml:285
+"~C~alculate..." = "~I~zračunaj..."
+# navigator/widgets/shell/main_menu/main_menu.nml:287
+"Hash the tagged files and write their checksums to a list" = "Izračunaj zgoščene vrednosti označenih datotek in zapiši kontrolne vsote v seznam"
+# navigator/widgets/shell/main_menu/main_menu.nml:288
+"~V~erify" = "~P~reveri"
+# navigator/widgets/shell/main_menu/main_menu.nml:290
+"Hash the files a checksum list names again and check them" = "Znova izračunaj zgoščene vrednosti datotek s seznama in jih preveri"
+# navigator/widgets/shell/main_menu/main_menu.nml:293
+"Encr~y~ption" = "Ši~f~riranje"
+# navigator/widgets/shell/main_menu/main_menu.nml:295
+"~E~ncrypt..." = "Š~i~friraj..."
+# navigator/widgets/shell/main_menu/main_menu.nml:297
+"Encrypt the tagged files with gpg or age, each beside itself" = "Šifriraj označene datoteke z gpg ali age, vsako poleg sebe"
+# navigator/widgets/shell/main_menu/main_menu.nml:298
+"~D~ecrypt" = "~D~ešifriraj"
+# navigator/widgets/shell/main_menu/main_menu.nml:300
+"Decrypt the tagged gpg or age files, each beside itself" = "Dešifriraj označene datoteke gpg ali age, vsako poleg sebe"
+# navigator/widgets/shell/main_menu/main_menu.nml:304
+"Convert ~t~ext..." = "Pretvori ~b~esedilo..."
+# navigator/widgets/shell/main_menu/main_menu.nml:306
+"Rewrite the tagged text files in another encoding or with other line endings" = "Prepiši označene besedilne datoteke v drugem kodiranju ali z drugimi konci vrstic"
+# navigator/widgets/shell/main_menu/main_menu.nml:307
+"Delete single file" = "Izbriši eno datoteko"
+# navigator/widgets/shell/main_menu/main_menu.nml:309
+"Delete the file at the cursor, not the selection" = "Izbriši datoteko pod kazalko, ne izbire"
+# navigator/widgets/shell/main_menu/main_menu.nml:311
+"Execute ~O~S command" = "Izvedi ukaz O~S~"
+# navigator/widgets/shell/main_menu/main_menu.nml:313
+"Type a command in a box and run it" = "Vtipkaj ukaz v okvir in ga zaženi"
+# navigator/widgets/shell/main_menu/main_menu.nml:316
+"~D~isk" = "D~i~sk"
+# navigator/widgets/shell/main_menu/main_menu.nml:319
+"The directory tree, volumes and the Trash" = "Drevo map, nosilci in koš"
+# navigator/widgets/shell/main_menu/main_menu.nml:320
+"~D~irectory tree" = "~D~revo map"
+# navigator/widgets/shell/main_menu/main_menu.nml:322, navigator/widgets/shell/volumes_window/volumes_window.nml:201
+"~V~olumes" = "~N~osilci"
+# navigator/widgets/shell/main_menu/main_menu.nml:324
+"Disks and partitions: mount, unmount and eject them" = "Diski in particije: priklopi, odklopi in izvrzi"
+# navigator/widgets/shell/main_menu/main_menu.nml:328
+"~M~ount image" = "~P~riklopi sliko"
+# navigator/widgets/shell/main_menu/main_menu.nml:330
+"The .iso or .img at the cursor: attached read-only, mounted and opened" = ".iso ali .img pod kazalko: priključeno samo za branje, priklopljeno in odprto"
+# navigator/widgets/shell/main_menu/main_menu.nml:331
+"~U~nmount image" = "~O~dklopi sliko"
+# navigator/widgets/shell/main_menu/main_menu.nml:333
+"The disk image the panel is in, or at its cursor: unmounted and detached" = "Slika diska, v kateri je plošča, ali pod kazalko: odklopljena in ločena"
+# navigator/widgets/shell/main_menu/main_menu.nml:335
+"Directory ~s~izes" = "Velikosti ~m~ap"
+# navigator/widgets/shell/main_menu/main_menu.nml:337
+"What takes the room under the panel's directory, biggest first" = "Kaj zaseda prostor pod mapo plošče, največje najprej"
+# navigator/widgets/shell/main_menu/main_menu.nml:341, navigator/widgets/manager/manager/navigation.py:335
+"~T~rash" = "~K~oš"
+# navigator/widgets/shell/main_menu/main_menu.nml:343
+"~E~mpty Trash" = "~I~zprazni koš"
+# navigator/widgets/shell/main_menu/main_menu.nml:345, navigator/widgets/shell/root_mark.py:59
+"~U~tilities" = "~O~rodja"
+# navigator/widgets/shell/main_menu/main_menu.nml:348
+"Calculator, calendar, remote links, the user menu and histories" = "Kalkulator, koledar, oddaljene povezave, uporabniški meni in zgodovine"
+# navigator/widgets/shell/main_menu/main_menu.nml:349
+"S~y~stem Information" = "Podatki o s~i~stemu"
+# navigator/widgets/shell/main_menu/main_menu.nml:354
+"~P~rocess list" = "Seznam ~p~rocesov"
+# navigator/widgets/shell/main_menu/main_menu.nml:356
+"The running processes: sort them, see one, send it a signal" = "Tekoči procesi: razvrsti jih, oglej si enega, pošlji mu signal"
+# navigator/widgets/shell/main_menu/main_menu.nml:360, navigator/widgets/shell/service_window/service_window.nml:214
+"~S~ervices" = "~S~toritve"
+# navigator/widgets/shell/main_menu/main_menu.nml:362
+"The system's services: start, stop, enable them, follow their log" = "Storitve sistema: zaženi, ustavi, omogoči jih, spremljaj njihov dnevnik"
+# navigator/widgets/shell/main_menu/main_menu.nml:366
+"System mo~n~itor" = "~N~adzor sistema"
+# navigator/widgets/shell/main_menu/main_menu.nml:368
+"Each processor's load, the memory and the temperature sensors, read live" = "Obremenitev vsakega procesorja, pomnilnik in tipala temperature, brani v živo"
+# navigator/widgets/shell/main_menu/main_menu.nml:374
+"Ca~l~endar" = "Ko~l~edar"
+# navigator/widgets/shell/main_menu/main_menu.nml:378
+"Pick a character to type where the cursor is" = "Izberi znak za vnos na mestu kazalke"
+# navigator/widgets/shell/main_menu/main_menu.nml:390
+"Lin~k~" = "Pov~e~zava"
+# navigator/widgets/shell/main_menu/main_menu.nml:393
+"A server, a share, a container or a phone: its files in the active panel" = "Strežnik, skupna raba, vsebnik ali telefon: njegove datoteke v dejavni plošči"
+# navigator/widgets/shell/main_menu/main_menu.nml:394
+"~S~SH (SFTP)..." = "~S~SH (SFTP)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:395
+"~F~TP..." = "~F~TP..."
+# navigator/widgets/shell/main_menu/main_menu.nml:396
+"S~M~B (Windows share)..." = "S~M~B (skupna raba Windows)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:397
+"S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:399
+"~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:400
+"A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Telefon, skupna raba WebDAV, Google Drive: vse, kar lahko namizje priklopi"
+# navigator/widgets/shell/main_menu/main_menu.nml:403, navigator/widgets/shell/main_menu/main_menu.nml:420
+"~D~ocker container..." = "Vsebnik ~D~ocker..."
+# navigator/widgets/shell/main_menu/main_menu.nml:404
+"A running container's files, through docker exec" = "Datoteke tekočega vsebnika, prek docker exec"
+# navigator/widgets/shell/main_menu/main_menu.nml:405, navigator/widgets/shell/main_menu/main_menu.nml:422
+"~P~odman container..." = "Vsebnik ~P~odman..."
+# navigator/widgets/shell/main_menu/main_menu.nml:406
+"A running container's files, through podman exec" = "Datoteke tekočega vsebnika, prek podman exec"
+# navigator/widgets/shell/main_menu/main_menu.nml:407, navigator/widgets/shell/main_menu/main_menu.nml:424
+"~A~ndroid device (adb)..." = "Naprava ~A~ndroid (adb)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:408
+"A phone's or a tablet's files, over USB debugging" = "Datoteke telefona ali tablice, prek razhroščevanja USB"
+# navigator/widgets/shell/main_menu/main_menu.nml:411
+"~r~clone remote..." = "Oddaljeno ~r~clone..."
+# navigator/widgets/shell/main_menu/main_menu.nml:412
+"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox in kakih sedemdeset drugih, nastavljenih z rclone config"
+# navigator/widgets/shell/main_menu/main_menu.nml:414
+"Rem~o~te shell" = "O~d~daljena lupina"
+# navigator/widgets/shell/main_menu/main_menu.nml:417
+"A shell on a server, in a container or on a phone, in a window" = "Lupina na strežniku, v vsebniku ali na telefonu, v oknu"
+# navigator/widgets/shell/main_menu/main_menu.nml:418
+"~S~SH..." = "~S~SH..."
+# navigator/widgets/shell/main_menu/main_menu.nml:419
+"A login shell on a server, ssh -t" = "Prijavna lupina na strežniku, ssh -t"
+# navigator/widgets/shell/main_menu/main_menu.nml:421
+"A shell in a running container, docker exec -it" = "Lupina v tekočem vsebniku, docker exec -it"
+# navigator/widgets/shell/main_menu/main_menu.nml:423
+"A shell in a running container, podman exec -it" = "Lupina v tekočem vsebniku, podman exec -it"
+# navigator/widgets/shell/main_menu/main_menu.nml:425
+"A shell on a phone or a tablet, adb shell" = "Lupina na telefonu ali tablici, adb shell"
+# navigator/widgets/shell/main_menu/main_menu.nml:426
+"~D~isconnect" = "Prekini pove~z~avo"
+# navigator/widgets/shell/main_menu/main_menu.nml:428
+"Close a connection; its panels go back to the disk" = "Zapri povezavo; njene plošče se vrnejo na disk"
+# navigator/widgets/shell/main_menu/main_menu.nml:431, navigator/widgets/shell/shell/links.py:547
+"Elevate ~r~oot access" = "Pridobi dostop ~r~oot"
+# navigator/widgets/shell/main_menu/main_menu.nml:434, navigator/widgets/shell/shell/links.py:548
+"Open root access now: the console's shell and a step refused permission run as root" = "Odpri dostop root zdaj: lupina konzole in korak, ki mu je bilo zavrnjeno dovoljenje, tečeta kot root"
+# navigator/widgets/shell/main_menu/main_menu.nml:435
+"Saved l~i~nks..." = "Shranjene po~v~ezave..."
+# navigator/widgets/shell/main_menu/main_menu.nml:437
+"The saved connections: edit them, or connect to one" = "Shranjene povezave: uredi jih ali se poveži z eno"
+# navigator/widgets/shell/main_menu/main_menu.nml:439
+"Edi~t~ environment" = "Uredi okol~j~e"
+# navigator/widgets/shell/main_menu/main_menu.nml:441
+"Edit the environment variables commands run with" = "Uredi spremenljivke okolja, s katerimi tečejo ukazi"
+# navigator/widgets/shell/main_menu/main_menu.nml:442
+"~U~ser menu" = "~U~porabniški meni"
+# navigator/widgets/shell/main_menu/main_menu.nml:444
+"Commands ~H~istory" = "Z~g~odovina ukazov"
+# navigator/widgets/shell/main_menu/main_menu.nml:447
+"Fu~z~zy history search..." = "~M~ehko iskanje zgodovine..."
+# navigator/widgets/shell/main_menu/main_menu.nml:449
+"The commands typed, here and in the shell, searched by fzf" = "Vtipkani ukazi, tukaj in v lupini, preiskani s fzf"
+# navigator/widgets/shell/main_menu/main_menu.nml:450
+"File ~E~dit History" = "Zgodovin~a~ urejanja"
+# navigator/widgets/shell/main_menu/main_menu.nml:452
+"File ~V~iew History" = "Zgodovina ~o~gledov"
+# navigator/widgets/shell/main_menu/main_menu.nml:454
+"~M~anager" = "~U~pravitelj"
+# navigator/widgets/shell/main_menu/main_menu.nml:457
+"New file managers, swapping and hiding panels, bookmarks" = "Novi upravitelji datotek, zamenjava in skrivanje plošč, zaznamki"
+# navigator/widgets/shell/main_menu/main_menu.nml:460
+"~S~wap panels" = "~Z~amenjaj plošči"
+# navigator/widgets/shell/main_menu/main_menu.nml:462
+"Show/hide ~l~eft panel" = "Pokaži/skrij ~l~evo ploščo"
+# navigator/widgets/shell/main_menu/main_menu.nml:464
+"Show/hide ~r~ight panel" = "Pokaži/skrij ~d~esno ploščo"
+# navigator/widgets/shell/main_menu/main_menu.nml:466
+"Show/hide inactive ~p~anel" = "~P~okaži/skrij nedejavno ploščo"
+# navigator/widgets/shell/main_menu/main_menu.nml:468
+"Hide the panel without the keyboard, or show it again" = "Skrij ploščo brez tipkovnice, ali jo znova pokaži"
+# navigator/widgets/shell/main_menu/main_menu.nml:471
+"~M~iller columns" = "Stolpci ~M~iller"
+# navigator/widgets/shell/main_menu/main_menu.nml:473
+"Browse in columns, each directory beside its parent" = "Brskaj v stolpcih, vsaka mapa poleg nadrejene"
+# navigator/widgets/shell/main_menu/main_menu.nml:475
+"Bookmarks le~f~t" = "Zaznamki l~e~vo"
+# navigator/widgets/shell/main_menu/main_menu.nml:477
+"Send the left panel to a bookmarked directory" = "Pošlji levo ploščo v mapo iz zaznamkov"
+# navigator/widgets/shell/main_menu/main_menu.nml:478
+"Bookmarks rig~h~t" = "Z~a~znamki desno"
+# navigator/widgets/shell/main_menu/main_menu.nml:480
+"Send the right panel to a bookmarked directory" = "Pošlji desno ploščo v mapo iz zaznamkov"
+# navigator/widgets/shell/main_menu/main_menu.nml:484
+"Settings, configuration files, the desktop and colours" = "Nastavitve, nastavitvene datoteke, namizje in barve"
+# navigator/widgets/shell/main_menu/main_menu.nml:487
+"Sett~i~ngs..." = "~N~astavitve..."
+# navigator/widgets/shell/main_menu/main_menu.nml:488
+"Every setup page in one box, behind tabs" = "Vsaka stran nastavitev v enem okvirju, za zavihki"
+# navigator/widgets/shell/main_menu/main_menu.nml:490
+"~C~onfiguration" = "~K~onfiguracija"
+# navigator/widgets/shell/main_menu/main_menu.nml:492
+"S~y~stem Setup..." = "Nastavitev s~i~stema..."
+# navigator/widgets/shell/main_menu/main_menu.nml:494
+"~S~tartup..." = "~Z~agon..."
+# navigator/widgets/shell/main_menu/main_menu.nml:496
+"~I~nterface..." = "~V~mesnik..."
+# navigator/widgets/shell/main_menu/main_menu.nml:498
+"~C~onfirmations..." = "P~o~trditve..."
+# navigator/widgets/shell/main_menu/main_menu.nml:501
+"Screen sa~v~ers..." = "O~h~ranjevalniki zaslona..."
+# navigator/widgets/shell/main_menu/main_menu.nml:503
+"C~o~untry support..." = "~K~rajevne nastavitve..."
+# navigator/widgets/shell/main_menu/main_menu.nml:505
+"Comm~u~nications..." = "Ko~m~unikacija..."
+# navigator/widgets/shell/main_menu/main_menu.nml:507
+"Settings for remote connections" = "Nastavitve oddaljenih povezav"
+# navigator/widgets/shell/main_menu/main_menu.nml:509
+"~E~ditor/Viewer..." = "~U~rejevalnik/pregledovalnik..."
+# navigator/widgets/shell/main_menu/main_menu.nml:512
+"~K~ey bindings..." = "~B~ližnjice tipkovnice..."
+# navigator/widgets/shell/main_menu/main_menu.nml:514
+"~F~ile Manager" = "~U~pravitelj datotek"
+# navigator/widgets/shell/main_menu/main_menu.nml:516
+"~S~etup..." = "~N~astavitev..."
+# navigator/widgets/shell/main_menu/main_menu.nml:518
+"~I~nformation panel..." = "~I~nformacijska plošča..."
+# navigator/widgets/shell/main_menu/main_menu.nml:521
+"New Manager ~d~efaults..." = "Privzeto za novi ~u~pravitelj..."
+# navigator/widgets/shell/main_menu/main_menu.nml:524
+"~C~olumn defaults..." = "Privzeti ~s~tolpci..."
+# navigator/widgets/shell/main_menu/main_menu.nml:526
+"The columns a new panel shows" = "Stolpci, ki jih prikaže nova plošča"
+# navigator/widgets/shell/main_menu/main_menu.nml:527
+"~H~ighlight groups..." = "Skupine ~p~oudarjanja..."
+# navigator/widgets/shell/main_menu/main_menu.nml:530
+"A~r~chives" = "A~r~hivi"
+# navigator/widgets/shell/main_menu/main_menu.nml:532
+"Current archiver..." = "Trenutni arhivar..."
+# navigator/widgets/shell/main_menu/main_menu.nml:534
+"~Q~uick run file edit..." = "Uredi datoteko ~Q~uick run..."
+# navigator/widgets/shell/main_menu/main_menu.nml:536
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Uredi quickrun.ini: ukazi, ki jih zaženejo Ctrl+Shift+F1 do F10"
+# navigator/widgets/shell/main_menu/main_menu.nml:537
+"E~x~tension file edit..." = "Uredi ~d~atoteko končnic..."
+# navigator/widgets/shell/main_menu/main_menu.nml:539
+"Edit extensions.ini: what Enter runs for each kind of file" = "Uredi extensions.ini: kaj Enter zažene za vsako vrsto datoteke"
+# navigator/widgets/shell/main_menu/main_menu.nml:540
+"~H~ighlight file edit..." = "Uredi datoteko ~p~oudarjanja..."
+# navigator/widgets/shell/main_menu/main_menu.nml:542
+"Edit highlight.ini: which syntax colours which file" = "Uredi highlight.ini: katera sintaksa barva katero datoteko"
+# navigator/widgets/shell/main_menu/main_menu.nml:543
+"Macro file e~d~it..." = "Uredi datoteko ~m~akrov..."
+# navigator/widgets/shell/main_menu/main_menu.nml:545
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Uredi macros.ini: makri urejevalnika, ponujeni s Ctrl+J 0"
+# navigator/widgets/shell/main_menu/main_menu.nml:546
+"~G~lobal menu definition..." = "~G~lobalna definicija menija..."
+# navigator/widgets/shell/main_menu/main_menu.nml:548
+"Edit the F2 user menu used everywhere" = "Uredi uporabniški meni F2, ki velja povsod"
+# navigator/widgets/shell/main_menu/main_menu.nml:549
+"Local ~m~enu definition..." = "~L~okalna definicija menija..."
+# navigator/widgets/shell/main_menu/main_menu.nml:551
+"Edit this directory's own F2 user menu" = "Uredi lastni uporabniški meni F2 te mape"
+# navigator/widgets/shell/main_menu/main_menu.nml:552
+"~V~iewers..." = "Pr~e~gledovalniki..."
+# navigator/widgets/shell/main_menu/main_menu.nml:554
+"Edit viewers.ini: the external viewer for each kind of file" = "Uredi viewers.ini: zunanji pregledovalnik za vsako vrsto datoteke"
+# navigator/widgets/shell/main_menu/main_menu.nml:555
+"~E~ditors..." = "Ure~j~evalniki..."
+# navigator/widgets/shell/main_menu/main_menu.nml:557
+"Edit editors.ini: the external editor for each kind of file" = "Uredi editors.ini: zunanji urejevalnik za vsako vrsto datoteke"
+# navigator/widgets/shell/main_menu/main_menu.nml:559
+"~S~ave desktop" = "~S~hrani namizje"
+# navigator/widgets/shell/main_menu/main_menu.nml:561
+"Keep the open windows, to have them back later" = "Obdrži odprta okna, da jih pozneje vrneš"
+# navigator/widgets/shell/main_menu/main_menu.nml:562
+"~L~oad desktop" = "Nal~o~ži namizje"
+# navigator/widgets/shell/main_menu/main_menu.nml:564
+"Replace these windows with the ones last saved" = "Zamenjaj ta okna z nazadnje shranjenimi"
+# navigator/widgets/shell/main_menu/main_menu.nml:566
+"C~o~lors..." = "~B~arve..."
+# navigator/widgets/shell/main_menu/main_menu.nml:568
+"S~t~ore palette" = "S~h~rani paleto"
+# navigator/widgets/shell/main_menu/main_menu.nml:570
+"Save the colours as a theme of your own" = "Shrani barve kot lastno temo"
+# navigator/widgets/shell/main_menu/main_menu.nml:571
+"Lo~a~d palette" = "Naloži p~a~leto"
+# navigator/widgets/shell/main_menu/main_menu.nml:573
+"Use colours saved in a file" = "Uporabi barve, shranjene v datoteki"
+# navigator/widgets/shell/main_menu/main_menu.nml:574
+"~W~indow" = "O~k~no"
+# navigator/widgets/shell/main_menu/main_menu.nml:577
+"Arrange, switch between and close windows" = "Razporedi, preklapljaj in zapiraj okna"
+# navigator/widgets/shell/main_menu/main_menu.nml:578
+"~T~ile" = "~T~lakuj"
+# navigator/widgets/shell/main_menu/main_menu.nml:580
+"C~a~scade" = "~K~askadno"
+# navigator/widgets/shell/main_menu/main_menu.nml:586
+"Open another window on this editor's text" = "Odpri še eno okno z besedilom tega urejevalnika"
+# navigator/widgets/shell/main_menu/main_menu.nml:587
+"Cl~o~se all" = "Z~a~pri vse"
+# navigator/widgets/shell/main_menu/main_menu.nml:590
+"~S~ize/Move" = "~V~elikost/premik"
+# navigator/widgets/shell/main_menu/main_menu.nml:592
+"Move and size the window with the keyboard" = "Premikaj okno in mu spreminjaj velikost s tipkovnico"
+# navigator/widgets/shell/main_menu/main_menu.nml:593
+"~Z~oom" = "Z~o~om"
+# navigator/widgets/shell/main_menu/main_menu.nml:595
+"~N~ext" = "~N~aslednje"
+# navigator/widgets/shell/main_menu/main_menu.nml:597
+"~P~revious" = "P~r~ejšnje"
+# navigator/widgets/shell/main_menu/main_menu.nml:604
 "All the windows, to switch to one or close it" = "Vsa okna, za preklop na eno ali njegovo zaprtje"
-# navigator/widgets/shell/main_menu/main_menu.nml:596
+# navigator/widgets/shell/main_menu/main_menu.nml:606
 "~B~ackground operation..." = "Postop~e~k v ozadju..."
-# navigator/widgets/shell/main_menu/main_menu.nml:598
+# navigator/widgets/shell/main_menu/main_menu.nml:608
 "Bring back the progress box of a copy or an erase running in the background" = "Vrni okvir napredka kopiranja ali brisanja, ki teče v ozadju"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Parametri menija"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:263, navigator/lib/config/keybindings.py
+# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:286, navigator/lib/config/keybindings.py
 "System monitor" = "Nadzor sistema"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:287
+# navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:310
 "CPU" = "CPU"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:75, navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:56, navigator/lib/system/diskinfo.py:372 ...
 "Memory" = "Pomnilnik"
@@ -2623,12 +2631,8 @@ flag = "SI"
 "The processors, the memory and the sensors" = "Procesorji, pomnilnik in tipala"
 # navigator/widgets/shell/process_window/process_window.nml:49, navigator/widgets/shell/process_window/process_window.py:394, navigator/lib/config/keybindings.py
 "Process list" = "Seznam procesov"
-# navigator/widgets/shell/process_window/process_window.nml:95, navigator/widgets/shell/process_window/process_window.nml:238, navigator/widgets/shell/service_window/service_window.nml:87 ...
-"~F~ilter" = "~F~ilter"
 # navigator/widgets/shell/process_window/process_window.nml:106
 "Show only the processes whose command, name, user or PID holds this" = "Prikaži samo procese, katerih ukaz, ime, uporabnik ali PID vsebuje to"
-# navigator/widgets/shell/process_window/process_window.nml:119, navigator/widgets/shell/service_window/service_window.nml:111
-"Clear the filter" = "Počisti filter"
 # navigator/widgets/shell/process_window/process_window.nml:162
 "~M~ine only" = "Samo ~m~oji"
 # navigator/widgets/shell/process_window/process_window.nml:163, navigator/widgets/shell/process_window/process_window.nml:237
@@ -2667,7 +2671,7 @@ flag = "SI"
 "~S~ignal..." = "S~i~gnal..."
 # navigator/widgets/shell/process_window/process_window.nml:243, navigator/widgets/shell/process_window/process_window.py:419
 "~K~ill..." = "U~b~ij..."
-# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:353, navigator/widgets/shell/service_window/service_window.py:349 ...
+# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:376, navigator/widgets/shell/service_window/service_window.py:349 ...
 "Services" = "Storitve"
 # navigator/widgets/shell/service_window/service_window.nml:98
 "Show only the units whose name or description holds this" = "Prikaži samo enote, katerih ime ali opis vsebuje to"
@@ -2707,7 +2711,7 @@ flag = "SI"
 "The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Datoteka enote v urejevalniku, paketna prek drop-in override; po shranjevanju systemd znova prebere svoje datoteke enot"
 # navigator/widgets/shell/service_window/service_window.nml:235, navigator/widgets/shell/service_window/service_window.py:625
 "Detai~l~s..." = "Detai~l~s..."
-# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:379, navigator/widgets/shell/service_window/service_window.py:628
+# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:402, navigator/widgets/shell/service_window/service_window.py:628
 "Restart" = "Znova zaženi"
 # navigator/widgets/shell/service_window/service_window.nml:239, navigator/widgets/shell/service_window/service_window.py:629
 "Rel~o~ad" = "Znova ~n~aloži"
@@ -2741,7 +2745,7 @@ flag = "SI"
 "~I~nsert" = "~V~stavi"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "~K~opiraj"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:208, navigator/widgets/shell/usage_window/usage_window.py:322
+# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
 "Directory sizes" = "Velikosti map"
 # navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
 "~A~pparent size" = "~N~avidezna velikost"
@@ -2761,7 +2765,7 @@ flag = "SI"
 "~G~o to directory" = "Pojdi v ~m~apo"
 # navigator/widgets/shell/usage_window/usage_window.nml:146
 "~D~elete..." = "Iz~b~riši..."
-# navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:195, navigator/widgets/shell/volumes_window/volumes_window.py:167
+# navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Nosilci"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
 "~S~how all mounts" = "~V~si priklopi"
@@ -2991,7 +2995,7 @@ flag = "SI"
 "He~x~" = "He~x~"
 # navigator/__main__.py:751
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Odložišča namizja ni bilo mogoče prebrati, zato je Navigator prilepil svojo zadnjo kopijo. Namestite xclip ali xsel (X11), ali wl-clipboard (Wayland), za deljenje odložišča z drugimi programi."
-# navigator/__main__.py:553, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:297
+# navigator/__main__.py:553, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
 "A program in the console has the keys" = "Program v konzoli ima tipke"
 # navigator/__main__.py:555
 "The console is over the windows: Alt-X is the program's" = "Konzola je nad okni: Alt-X pripada programu"
@@ -3001,11 +3005,11 @@ flag = "SI"
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "Znotraj tmux Navigator ne more izklopiti obdelave besedila od desne proti levi v terminalu. Če se hebrejščina ali arabščina bere nazaj, jo izklopite v nastavitvah terminala."
 # navigator/__main__.py:558
 "The command line is hidden" = "Ukazna vrstica je skrita"
-# navigator/__main__.py:561, navigator/widgets/shell/shell/shell.py:333
+# navigator/__main__.py:561, navigator/widgets/shell/shell/shell.py:337
 "The editor has the keys" = "Urejevalnik ima tipke"
 # navigator/__main__.py:222
 "Right-to-left text" = "Besedilo od desne proti levi"
-# navigator/__main__.py:1152
+# navigator/__main__.py:1154
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: {n} korak čiščenja ob izhodu ni uspel; glej {log}", "nav: {n} koraka čiščenja ob izhodu nista uspela; glej {log}", "nav: {n} koraki čiščenja ob izhodu niso uspeli; glej {log}", "nav: {n} korakov čiščenja ob izhodu ni uspelo; glej {log}"]
 # navigator/__main__.py:756
 "Clipboard" = "Odložišče"
@@ -3489,11 +3493,11 @@ flag = "SI"
 "Process" = "Proces"
 # navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:495 ...
 "Name" = "Ime"
-# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:299, navigator/widgets/shell/process_list/process_list.py:236
+# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
 "Command" = "Ukaz"
 # navigator/lib/system/processes.py:404, navigator/lib/system/mediainfo.py
 "Program" = "Program"
-# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:281, navigator/widgets/shell/commands.py:463 ...
+# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:304, navigator/widgets/shell/commands.py:486 ...
 "State" = "Stanje"
 # navigator/lib/system/processes.py:408
 "Parent" = "Starš"
@@ -3963,9 +3967,9 @@ flag = "SI"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} se je tam spremenila, odkar je bila prenesena. Jo prepisati?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} je spremenjena. Jo naložiti nazaj na {place}?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:637, navigator/widgets/editor/edit_window/edit_window.py:1176 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:643, navigator/widgets/editor/edit_window/edit_window.py:1187 ...
 "Warning" = "Opozorilo"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:394 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:400 ...
 "Cannot write {path}: {error}" = "Ni mogoče zapisati {path}: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "Naloži"
@@ -4119,53 +4123,55 @@ flag = "SI"
 "Save as" = "Shr.kot"
 # navigator/widgets/editor/commands.py:749
 "Save all" = "Shr.vse"
+# navigator/widgets/editor/commands.py:764, navigator/lib/config/keybindings.py
+"Project tree" = "Drevo projekta"
 # navigator/widgets/editor/edit_window/edit_window.py:67, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) v vrstici {line} ni mogoče zapisati v {encoding}"
-# navigator/widgets/editor/edit_window/edit_window.py:552
+# navigator/widgets/editor/edit_window/edit_window.py:558
 "Not for SmartPad" = "Ne za SmartPad"
-# navigator/widgets/editor/edit_window/edit_window.py:1174
+# navigator/widgets/editor/edit_window/edit_window.py:1185
 "Untitled" = "Neimenovano"
-# navigator/widgets/editor/edit_window/edit_window.py:550, navigator/widgets/editor/file_editor/file_editor.py:773
+# navigator/widgets/editor/edit_window/edit_window.py:556, navigator/widgets/editor/file_editor/file_editor.py:810
 "No block is marked" = "Noben blok ni označen"
-# navigator/widgets/editor/edit_window/edit_window.py:697
+# navigator/widgets/editor/edit_window/edit_window.py:703
 "Copy block to" = "Kopiraj blok v"
-# navigator/widgets/editor/edit_window/edit_window.py:697
+# navigator/widgets/editor/edit_window/edit_window.py:703
 "File ~N~ame" = "Ime ~d~atoteke"
-# navigator/widgets/editor/edit_window/edit_window.py:772
+# navigator/widgets/editor/edit_window/edit_window.py:778
 "Paste from File" = "Prilepi iz datoteke"
-# navigator/widgets/editor/edit_window/edit_window.py:772
+# navigator/widgets/editor/edit_window/edit_window.py:778
 "~P~aste from" = "~P~rilepi iz"
-# navigator/widgets/editor/edit_window/edit_window.py:1045, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521
 "Open a File" = "Odpri datoteko"
-# navigator/widgets/editor/edit_window/edit_window.py:1090, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "Shrani datoteko kot"
-# navigator/widgets/editor/edit_window/edit_window.py:1090, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "~S~hrani datoteko kot"
-# navigator/widgets/editor/edit_window/edit_window.py:179
+# navigator/widgets/editor/edit_window/edit_window.py:184
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:181, navigator/widgets/editor/edit_window/edit_window.py:183
+# navigator/widgets/editor/edit_window/edit_window.py:186, navigator/widgets/editor/edit_window/edit_window.py:188
 "Edit - {path}" = "Urejanje - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:638, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:644, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "Datoteka {name}\nže obstaja.\nJo prepisati?"
-# navigator/widgets/editor/edit_window/edit_window.py:993
+# navigator/widgets/editor/edit_window/edit_window.py:999
 "Print {n} line?" = ["Natisniti {n} vrstico?", "Natisniti {n} vrstici?", "Natisniti {n} vrstice?", "Natisniti {n} vrstic?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1001
+# navigator/widgets/editor/edit_window/edit_window.py:1007
 "Cannot print: {error}" = "Ni mogoče natisniti: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:376
+# navigator/widgets/editor/edit_window/edit_window.py:382
 "Confirm file save" = "Potrditev shranjevanja"
-# navigator/widgets/editor/edit_window/edit_window.py:908, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:914, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "Iskanega niza ni mogoče najti"
-# navigator/widgets/editor/edit_window/edit_window.py:914, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:920, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Informacija"
-# navigator/widgets/editor/edit_window/edit_window.py:914
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "{n} replace made" = ["Narejena {n} zamenjava", "Narejeni {n} zamenjavi", "Narejene {n} zamenjave", "Narejenih {n} zamenjav"]
-# navigator/widgets/editor/edit_window/edit_window.py:1053, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1064, navigator/widgets/editor/project_window/project_window.py:251, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "Ni mogoče odpreti {path}: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:665
+# navigator/widgets/editor/edit_window/edit_window.py:671
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "Datoteka {name}\nje označena samo za branje.\nJo vseeno spremeniti?"
-# navigator/widgets/editor/edit_window/edit_window.py:1177
+# navigator/widgets/editor/edit_window/edit_window.py:1188
 "File {name} was modified. Save?" = "Datoteka {name} je spremenjena. Shraniti?"
-# navigator/widgets/editor/edit_window/edit_window.py:377
+# navigator/widgets/editor/edit_window/edit_window.py:383
 "Save file {name}?" = "Shraniti datoteko {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Ta postopek potrebuje navpične bloke"
@@ -4175,35 +4181,35 @@ flag = "SI"
 "macros.ini has no macro for this file" = "macros.ini nima makra za to datoteko"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "Ni ukaz urejevalnika: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:802
+# navigator/widgets/editor/file_editor/file_editor.py:839
 "Not with soft wrap" = "Ne z mehkim prelomom"
-# navigator/widgets/editor/file_editor/file_editor.py:804
+# navigator/widgets/editor/file_editor/file_editor.py:841
 "Not with column blocks" = "Ne s stolpčnimi bloki"
-# navigator/widgets/editor/file_editor/file_editor.py:688
+# navigator/widgets/editor/file_editor/file_editor.py:725
 "no file name" = "ni imena datoteke"
-# navigator/widgets/editor/file_editor/file_editor.py:776, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:813, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "Ničesar ni za razveljaviti"
-# navigator/widgets/editor/file_editor/file_editor.py:779
+# navigator/widgets/editor/file_editor/file_editor.py:816
 "Nothing to redo" = "Ničesar ni za uveljaviti"
-# navigator/widgets/editor/file_editor/file_editor.py:792
+# navigator/widgets/editor/file_editor/file_editor.py:829
 "The clipboard is empty" = "Odložišče je prazno"
-# navigator/widgets/editor/file_editor/file_editor.py:799
+# navigator/widgets/editor/file_editor/file_editor.py:836
 "The text is empty" = "Besedilo je prazno"
-# navigator/widgets/editor/file_editor/file_editor.py:807
+# navigator/widgets/editor/file_editor/file_editor.py:844
 "Line format works on line blocks" = "Oblika vrstice deluje na vrstičnih blokih"
-# navigator/widgets/editor/file_editor/file_editor.py:1012
+# navigator/widgets/editor/file_editor/file_editor.py:1049
 "Line and column: a click goes to a line" = "Vrstica in stolpec: klik gre na vrstico"
-# navigator/widgets/editor/file_editor/file_editor.py:1013
+# navigator/widgets/editor/file_editor/file_editor.py:1050
 "The character's code: a click opens the character table" = "Koda znaka: klik odpre tabelo znakov"
-# navigator/widgets/editor/file_editor/file_editor.py:1014
+# navigator/widgets/editor/file_editor/file_editor.py:1051
 "Vertical blocks: a click makes them stream blocks" = "Navpični bloki: klik jih spremeni v tokovne bloke"
-# navigator/widgets/editor/file_editor/file_editor.py:1015
+# navigator/widgets/editor/file_editor/file_editor.py:1052
 "Stream blocks: a click makes them vertical" = "Tokovni bloki: klik jih naredi navpične"
-# navigator/widgets/editor/file_editor/file_editor.py:1070
+# navigator/widgets/editor/file_editor/file_editor.py:1107
 "Line endings: a click makes them the next kind, a right click offers them all" = "Konci vrstic: klik jih spremeni v naslednjo vrsto, desni klik ponudi vse"
-# navigator/widgets/editor/file_editor/file_editor.py:1072
+# navigator/widgets/editor/file_editor/file_editor.py:1109
 "Encoding: a click reopens or saves the text in another" = "Kodiranje: klik znova odpre ali shrani besedilo v drugem"
-# navigator/widgets/editor/file_editor/file_editor.py:783
+# navigator/widgets/editor/file_editor/file_editor.py:820
 "Marker {n} is not placed" = "Oznaka {n} ni postavljena"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Besedilo ima znake, ki jih {encoding} ne more zapisati, zato nima bajtov za ponovno branje."
@@ -4305,6 +4311,12 @@ flag = "SI"
 "Hex" = "Hex"
 # navigator/widgets/editor/option_items.py:126
 "Dump" = "Dump"
+# navigator/widgets/editor/project_window/project_window.py:110
+"Project - {name}" = "Projekt - {name}"
+# navigator/widgets/editor/project_window/project_window.py:471
+"Drag to resize the tree" = "Povlecite za spremembo širine drevesa"
+# navigator/widgets/editor/project_window/project_window.py:471
+"Double-click to reset its width" = "Dvokliknite za ponastavitev širine"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "Uredi vnos ACL"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -4349,7 +4361,7 @@ flag = "SI"
 "{n} file" = ["{n} datoteka", "{n} datoteki", "{n} datoteke", "{n} datotek"]
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.py:107
 "{n} directory" = ["{n} mapa", "{n} mapi", "{n} mape", "{n} map"]
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.py:120, navigator/widgets/manager/panel/info_lines.py:208, navigator/widgets/tree/directory_tree/directory_tree.py:253
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.py:120, navigator/widgets/manager/panel/info_lines.py:208, navigator/widgets/tree/directory_tree/directory_tree.py:264
 "{n:,} byte" = ["{n:,} bajt", "{n:,} bajta", "{n:,} bajti", "{n:,} bajtov"]
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.py:577
 "<differs>" = "<se razlikuje>"
@@ -4401,7 +4413,7 @@ flag = "SI"
 "Missing: {missing}    Unreadable: {unreadable}" = "Manjka: {missing}    Neberljivo: {unreadable}"
 # navigator/widgets/file_ops/combine_dialog/combine_dialog.py:32
 "~C~ombine {name} to" = "~Z~druži {name} v"
-# navigator/widgets/file_ops/commands.py:15, navigator/widgets/manager/commands.py:245, navigator/widgets/shell/commands.py:163 ...
+# navigator/widgets/file_ops/commands.py:15, navigator/widgets/manager/commands.py:245, navigator/widgets/shell/commands.py:186 ...
 "Tree" = "Drevo"
 # navigator/widgets/file_ops/convert_text_dialog/convert_text_dialog.py:28
 "Keep each file's" = "Obdrži od vsake datoteke"
@@ -4459,7 +4471,7 @@ flag = "SI"
 "Speed {n:,} file/s" = ["Hitrost {n:,} datoteka/s", "Hitrost {n:,} datoteki/s", "Hitrost {n:,} datoteke/s", "Hitrost {n:,} datotek/s"]
 # navigator/widgets/file_ops/delete_progress/delete_progress.py:40
 "{done:,} of {total:,} ({percent}%)" = "{done:,} od {total:,} ({percent}%)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:781
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:804
 "Keys" = "Ključi"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
 "Name at least one recipient." = "Navedite vsaj enega prejemnika."
@@ -4581,7 +4593,7 @@ flag = "SI"
 "~Name:~ {name}" = "~Ime:~ {name}"
 # navigator/widgets/game/game_window/info.py:97
 "~Score:~ {score}" = "~Točke:~ {score}"
-# navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/shell/commands.py:365
+# navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/shell/commands.py:388
 "Start" = "Start"
 # navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24
 "End" = "Konec"
@@ -4907,7 +4919,7 @@ flag = "SI"
 "Only in a file panel, not beside it" = "Samo v plošči datotek, ne poleg nje"
 # navigator/widgets/manager/manager/manager.py:484
 "No files are tagged, and the cursor is on none" = "Nobena datoteka ni označena, kazalka pa ni na nobeni"
-# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:394
+# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:398
 "The command line holds text: the key edits it" = "Ukazna vrstica vsebuje besedilo: tipka jo ureja"
 # navigator/widgets/manager/manager/manager.py:486
 "This drive cannot be written to" = "Na ta pogon ni mogoče pisati"
@@ -4933,7 +4945,7 @@ flag = "SI"
 "fzf is not installed, or the shell is not bash or zsh" = "fzf ni nameščen, ali lupina ni bash ali zsh"
 # navigator/widgets/manager/manager/manager.py:513, navigator/widgets/manager/manager/manager.py:713, navigator/widgets/manager/manager/manager.py:740
 "The cursor is not on a file" = "Kazalka ni na datoteki"
-# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:377
+# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:381
 "Neither GIO nor KIO is installed" = "Ni nameščen niti GIO niti KIO"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Ni grafičnega namizja za odpiranje"
@@ -4969,7 +4981,7 @@ flag = "SI"
 "The file clipboard is empty" = "Odložišče datotek je prazno"
 # navigator/widgets/manager/manager/manager.py:669
 "File Manager Setup's Del erases is off" = "DEL briše datoteke v nastavitvi upravitelja je izklopljeno"
-# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:335
+# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:339
 "The cursor is on no file" = "Kazalka ni na nobeni datoteki"
 # navigator/widgets/manager/manager/manager.py:688
 "Not inside an archive" = "Ne znotraj arhiva"
@@ -5043,7 +5055,7 @@ flag = "SI"
 "{name} is not empty any more" = "{name} ni več prazna"
 # navigator/widgets/manager/manager/undo_trash.py:219
 "Cannot remove directory {name}: {error}" = "Ni mogoče odstraniti mape {name}: {error}"
-# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:628
+# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:651
 "Empty Trash" = "Izprazni koš"
 # navigator/widgets/manager/manager/undo_trash.py:298
 "The Trash is empty" = "Koš je prazen"
@@ -5333,7 +5345,7 @@ flag = "SI"
 "{weekday}, {date}" = "{weekday}, {date}"
 # navigator/widgets/shell/clock/clock.py:54
 "Click for the calendar" = "Kliknite za koledar"
-# navigator/widgets/shell/command_history_dialog/command_history_dialog.py:33
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.py:71
 "Next kept" = "Naslednji ohranjeni"
 # navigator/widgets/shell/command_palette/command_palette.py:182
 "No command matches" = "Noben ukaz se ne ujema"
@@ -5347,113 +5359,119 @@ flag = "SI"
 "Open to view" = "Odpri za ogled"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "Odpri za urejanje"
-# navigator/widgets/shell/commands.py:171
+# navigator/widgets/shell/commands.py:160
+"Open project" = "Odpri projekt"
+# navigator/widgets/shell/commands.py:168
+"Open recent project" = "Odpri nedavni projekt"
+# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:477, navigator/widgets/shell/shell/utilities.py:474
+"Projects" = "Projekti"
+# navigator/widgets/shell/commands.py:194
 "Mount" = "Priklop"
-# navigator/widgets/shell/commands.py:177
+# navigator/widgets/shell/commands.py:200
 "Unmount" = "Odklop"
-# navigator/widgets/shell/commands.py:184
+# navigator/widgets/shell/commands.py:207
 "Eject" = "Izvrzi"
-# navigator/widgets/shell/commands.py:226, navigator/widgets/shell/usage_list/usage_list.py:196
+# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
 "Entries" = "Vnosi"
-# navigator/widgets/shell/commands.py:233
+# navigator/widgets/shell/commands.py:256
 "Apparent" = "Navidez."
-# navigator/widgets/shell/commands.py:240
+# navigator/widgets/shell/commands.py:263
 "Go" = "Pojdi"
-# navigator/widgets/shell/commands.py:251
+# navigator/widgets/shell/commands.py:274
 "Processes" = "Procesi"
-# navigator/widgets/shell/commands.py:269, navigator/widgets/shell/process_list/process_list.py:236
+# navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
 "PID" = "PID"
-# navigator/widgets/shell/commands.py:311
+# navigator/widgets/shell/commands.py:334
 "Mine" = "Moji"
-# navigator/widgets/shell/commands.py:323
+# navigator/widgets/shell/commands.py:346
 "Signal" = "Signal"
-# navigator/widgets/shell/commands.py:329, navigator/widgets/shell/process_window/process_window.py:320
+# navigator/widgets/shell/commands.py:352, navigator/widgets/shell/process_window/process_window.py:320
 "Kill" = "Ubij"
-# navigator/widgets/shell/commands.py:342, navigator/widgets/shell/commands.py:433
+# navigator/widgets/shell/commands.py:365, navigator/widgets/shell/commands.py:456
 "Details" = "Podrobn"
-# navigator/widgets/shell/commands.py:372
+# navigator/widgets/shell/commands.py:395
 "Stop" = "Ustavi"
-# navigator/widgets/shell/commands.py:386
+# navigator/widgets/shell/commands.py:409
 "Reload" = "Naloži"
-# navigator/widgets/shell/commands.py:393
+# navigator/widgets/shell/commands.py:416
 "Enable" = "Omogoči"
-# navigator/widgets/shell/commands.py:400
+# navigator/widgets/shell/commands.py:423
 "Disable" = "Onemog"
-# navigator/widgets/shell/commands.py:407
+# navigator/widgets/shell/commands.py:430
 "Mask" = "Maskiraj"
-# navigator/widgets/shell/commands.py:414
+# navigator/widgets/shell/commands.py:437
 "Unmask" = "Demask"
-# navigator/widgets/shell/commands.py:469, navigator/widgets/shell/service_list/service_list.py:47
+# navigator/widgets/shell/commands.py:492, navigator/widgets/shell/service_list/service_list.py:47
 "Start-up" = "Zagon"
-# navigator/widgets/shell/commands.py:475, navigator/widgets/shell/service_list/service_list.py:47
+# navigator/widgets/shell/commands.py:498, navigator/widgets/shell/service_list/service_list.py:47
 "Description" = "Opis"
-# navigator/widgets/shell/commands.py:610
+# navigator/widgets/shell/commands.py:633
 "Trashcan" = "Koš za smeti"
-# navigator/widgets/shell/commands.py:622, navigator/widgets/shell/trash_can.py:109
+# navigator/widgets/shell/commands.py:645, navigator/widgets/shell/trash_can.py:109
 "Trash" = "Koš"
-# navigator/widgets/shell/commands.py:634
+# navigator/widgets/shell/commands.py:657
 "Screen Savers" = "Ohranj."
-# navigator/widgets/shell/commands.py:648
+# navigator/widgets/shell/commands.py:671
 "Screen Rest" = "Počitek"
-# navigator/widgets/shell/commands.py:761
+# navigator/widgets/shell/commands.py:784
 "System Setup" = "Nastavitev sistema"
-# navigator/widgets/shell/commands.py:802
+# navigator/widgets/shell/commands.py:825
 "File Manager Setup" = "Nastavitev upravitelja datotek"
-# navigator/widgets/shell/commands.py:808
+# navigator/widgets/shell/commands.py:831
 "Information Panel" = "Informacijska plošča"
-# navigator/widgets/shell/commands.py:814
+# navigator/widgets/shell/commands.py:837
 "Column Defaults" = "Privzeti stolpci"
-# navigator/widgets/shell/commands.py:820
+# navigator/widgets/shell/commands.py:843
 "Highlight Groups" = "Skupine poudarjanja"
-# navigator/widgets/shell/commands.py:826
+# navigator/widgets/shell/commands.py:849
 "Quick Run File" = "Datoteka Quick run"
-# navigator/widgets/shell/commands.py:832
+# navigator/widgets/shell/commands.py:855
 "Extension File" = "Datoteka končnic"
-# navigator/widgets/shell/commands.py:838
+# navigator/widgets/shell/commands.py:861
 "Highlight File" = "Datoteka poudarjanja"
-# navigator/widgets/shell/commands.py:846
+# navigator/widgets/shell/commands.py:869
 "Macro File" = "Datoteka makrov"
-# navigator/widgets/shell/commands.py:852
+# navigator/widgets/shell/commands.py:875
 "Viewers" = "Pregledovalniki"
-# navigator/widgets/shell/commands.py:858
+# navigator/widgets/shell/commands.py:881
 "Editors" = "Urejevalniki"
-# navigator/widgets/shell/commands.py:876
+# navigator/widgets/shell/commands.py:899
 "Panel Defaults" = "Privzeto za plošči"
-# navigator/widgets/shell/commands.py:886
+# navigator/widgets/shell/commands.py:909
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:898
-"Term" = "Term"
-# navigator/widgets/shell/commands.py:906
-"Docker shell" = "Lupina Docker"
-# navigator/widgets/shell/commands.py:913
-"Podman shell" = "Lupina Podman"
 # navigator/widgets/shell/commands.py:921
+"Term" = "Term"
+# navigator/widgets/shell/commands.py:929
+"Docker shell" = "Lupina Docker"
+# navigator/widgets/shell/commands.py:936
+"Podman shell" = "Lupina Podman"
+# navigator/widgets/shell/commands.py:944
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:930
+# navigator/widgets/shell/commands.py:953
 "Docker" = "Docker"
-# navigator/widgets/shell/commands.py:937
+# navigator/widgets/shell/commands.py:960
 "Podman" = "Podman"
-# navigator/widgets/shell/commands.py:946, navigator/lib/drives/base.py
+# navigator/widgets/shell/commands.py:969, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:956
+# navigator/widgets/shell/commands.py:979
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:965
+# navigator/widgets/shell/commands.py:988
 "Discon" = "Prekini"
-# navigator/widgets/shell/commands.py:974
+# navigator/widgets/shell/commands.py:997
 "Unroot" = "Unroot"
-# navigator/widgets/shell/commands.py:983
-"Root" = "Root"
-# navigator/widgets/shell/commands.py:998
-"Comms" = "Komun"
 # navigator/widgets/shell/commands.py:1006
+"Root" = "Root"
+# navigator/widgets/shell/commands.py:1021
+"Comms" = "Komun"
+# navigator/widgets/shell/commands.py:1029
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1015
+# navigator/widgets/shell/commands.py:1038
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1027
+# navigator/widgets/shell/commands.py:1050
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1035
+# navigator/widgets/shell/commands.py:1058
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1046
+# navigator/widgets/shell/commands.py:1069
 "Backgr" = "Ozadje"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Lupina root: ukazi tečejo kot root, dokler se dostop root ne zapre"
@@ -5657,39 +5675,39 @@ flag = "SI"
 "Elapsed time: {time}" = "Pretečeni čas: {time}"
 # navigator/widgets/shell/shell/running.py:197
 "No file manager is open to panelize into" = "Noben upravitelj datotek ni odprt za postavitev v ploščo"
-# navigator/widgets/shell/shell/shell.py:305
+# navigator/widgets/shell/shell/shell.py:309
 "Interface Setup hides the command line" = "Nastavitev vmesnika skrije ukazno vrstico"
-# navigator/widgets/shell/shell/shell.py:306
-"No file panels are open" = "Nobena plošča datotek ni odprta"
-# navigator/widgets/shell/shell/shell.py:344
-"No connection is open" = "Nobena povezava ni odprta"
-# navigator/widgets/shell/shell/shell.py:359
-"No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "Ni poti do roota: Dostop root v nastavitvi sistema pravi Nikoli ne ponudi, ali ni sudo ali pkexec"
-# navigator/widgets/shell/shell/shell.py:409
-"A command is still running" = "Ukaz še teče"
-# navigator/widgets/shell/shell/shell.py:304
-"Only an editor has views" = "Samo urejevalnik ima poglede"
 # navigator/widgets/shell/shell/shell.py:310
-"There is no /proc to read processes from" = "Ni /proc za branje procesov"
-# navigator/widgets/shell/shell/shell.py:318
-"There is no /proc/stat to read the processors from" = "Ni /proc/stat za branje procesorjev"
-# navigator/widgets/shell/shell/shell.py:353
-"No root access is open" = "Noben dostop root ni odprt"
-# navigator/widgets/shell/shell/shell.py:358
-"Navigator runs as root already" = "Navigator že teče kot root"
+"No file panels are open" = "Nobena plošča datotek ni odprta"
+# navigator/widgets/shell/shell/shell.py:348
+"No connection is open" = "Nobena povezava ni odprta"
 # navigator/widgets/shell/shell/shell.py:363
+"No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "Ni poti do roota: Dostop root v nastavitvi sistema pravi Nikoli ne ponudi, ali ni sudo ali pkexec"
+# navigator/widgets/shell/shell/shell.py:413
+"A command is still running" = "Ukaz še teče"
+# navigator/widgets/shell/shell/shell.py:308
+"Only an editor has views" = "Samo urejevalnik ima poglede"
+# navigator/widgets/shell/shell/shell.py:314
+"There is no /proc to read processes from" = "Ni /proc za branje procesov"
+# navigator/widgets/shell/shell/shell.py:322
+"There is no /proc/stat to read the processors from" = "Ni /proc/stat za branje procesorjev"
+# navigator/widgets/shell/shell/shell.py:357
+"No root access is open" = "Noben dostop root ni odprt"
+# navigator/widgets/shell/shell/shell.py:362
+"Navigator runs as root already" = "Navigator že teče kot root"
+# navigator/widgets/shell/shell/shell.py:367
 "Nothing is running in the background" = "Nič ne teče v ozadju"
-# navigator/widgets/shell/shell/shell.py:383
+# navigator/widgets/shell/shell/shell.py:387
 "Only in a file panel or the console" = "Samo v plošči datotek ali konzoli"
-# navigator/widgets/shell/shell/shell.py:391
+# navigator/widgets/shell/shell/shell.py:395
 "File Manager Setup's Space toggles is off" = "PRESLEDEK menja izbiro v nastavitvi upravitelja je izklopljeno"
-# navigator/widgets/shell/shell/shell.py:404
-"The command line is empty" = "Ukazna vrstica je prazna"
 # navigator/widgets/shell/shell/shell.py:408
+"The command line is empty" = "Ukazna vrstica je prazna"
+# navigator/widgets/shell/shell/shell.py:412
 "File Manager Setup's Use arrows is off" = "Uporabi ←/→ tipke v nastavitvi upravitelja je izklopljeno"
-# navigator/widgets/shell/shell/shell.py:350
+# navigator/widgets/shell/shell/shell.py:354
 "The {command} command is not installed" = "Ukaz {command} ni nameščen"
-# navigator/widgets/shell/shell/shell.py:415
+# navigator/widgets/shell/shell/shell.py:419
 "The shell cannot complete" = "Lupina ne more dokončati"
 # navigator/widgets/shell/shell/shell.py:197
 "No desktop has been saved" = "Nobeno namizje ni shranjeno"
@@ -5707,23 +5725,25 @@ flag = "SI"
 "File {name} not found" = "Datoteke {name} ni mogoče najti"
 # navigator/widgets/shell/shell/user_menu.py:293
 "Cannot write the menu's script: {error}" = "Skripta menija ni mogoče zapisati: {error}"
-# navigator/widgets/shell/shell/utilities.py:421
+# navigator/widgets/shell/shell/utilities.py:422
 "File View History" = "Zgodovina ogledov datotek"
-# navigator/widgets/shell/shell/utilities.py:421
+# navigator/widgets/shell/shell/utilities.py:422
 "File Edit History" = "Zgodovina urejanja datotek"
-# navigator/widgets/shell/shell/utilities.py:411
+# navigator/widgets/shell/shell/utilities.py:412
 "Track viewing history" = "Sledi zgodovini ogledov"
-# navigator/widgets/shell/shell/utilities.py:411
+# navigator/widgets/shell/shell/utilities.py:412
 "Track editing history" = "Sledi zgodovini urejanja"
-# navigator/widgets/shell/shell/utilities.py:475
+# navigator/widgets/shell/shell/utilities.py:474
+"No project has been opened yet" = "Noben projekt še ni bil odprt"
+# navigator/widgets/shell/shell/utilities.py:520
 "View file" = "Oglej si datoteko"
-# navigator/widgets/shell/shell/utilities.py:475
+# navigator/widgets/shell/shell/utilities.py:520
 "Edit file" = "Uredi datoteko"
-# navigator/widgets/shell/shell/utilities.py:414
+# navigator/widgets/shell/shell/utilities.py:415
 "Set the interface option\n\"{option}\" ON first" = "Najprej VKLOPITE možnost vmesnika\n\"{option}\""
-# navigator/widgets/shell/shell/utilities.py:281
+# navigator/widgets/shell/shell/utilities.py:282
 "Cannot save the key bindings: {error}" = "Bližnjic tipkovnice ni mogoče shraniti: {error}"
-# navigator/widgets/shell/shell/utilities.py:386
+# navigator/widgets/shell/shell/utilities.py:387
 "Cannot save the settings: {error}" = "Nastavitev ni mogoče shraniti: {error}"
 # navigator/widgets/shell/terminal_window/terminal_window.py:30
 "exit status {status}" = "izhodno stanje {status}"
@@ -5815,8 +5835,10 @@ flag = "SI"
 "The cursor is on no volume" = "Kazalka ni na nobenem nosilcu"
 # navigator/widgets/shell/volumes_window/volumes_window.py:286
 "Neither GIO, Solid nor udisks is installed" = "Ni nameščen niti GIO, niti Solid, niti udisks"
-# navigator/widgets/tree/directory_tree/directory_tree.py:254
+# navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n} datoteka s {total}", "{n} datoteki s {total}", "{n} datoteke s {total}", "{n} datotek s {total}"]
+# navigator/widgets/tree/project_tree/project_tree.py:205
+"~H~idden files" = "~S~krite datoteke"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "Prelom"
 # navigator/widgets/viewer/commands.py:26
@@ -6359,6 +6381,8 @@ flag = "SI"
 "Editor" = "Urejevalnik"
 # navigator/lib/config/keybindings.py
 "Editor window" = "Okno urejevalnika"
+# navigator/lib/config/keybindings.py
+"Project window" = "Okno projekta"
 # navigator/lib/config/keybindings.py
 "Viewer" = "Pregledovalnik"
 # navigator/lib/config/keybindings.py

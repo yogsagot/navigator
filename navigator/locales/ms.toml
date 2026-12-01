@@ -49,7 +49,7 @@ flag = "MY"
 "~A~dd..." = "~T~ambah..."
 # navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:44, navigator/widgets/drives/links_dialog/links_dialog.nml:61
 "~E~dit..." = "~S~unting..."
-# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:253 ...
+# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:264 ...
 "~D~elete" = "Pa~d~am"
 # navigator/widgets/drives/host_key_query/host_key_query.nml:11
 "Unknown SSH host" = "Host SSH tidak dikenali"
@@ -87,293 +87,293 @@ flag = "MY"
 "~S~ave in keyring" = "~S~impan di keyring"
 # navigator/widgets/drives/password_dialog/password_dialog.nml:34
 "Remember the password in the desktop's keyring, so it is not asked again" = "Ingat kata laluan di keyring desktop, supaya tidak ditanyakan lagi"
-# navigator/widgets/editor/edit_window/edit_window.nml:228
+# navigator/widgets/editor/edit_window/edit_window.nml:239
 "~E~ditor" = "~E~ditor"
-# navigator/widgets/editor/edit_window/edit_window.nml:230
-"Editing, the file, search, paragraphs and blocks" = "Penyuntingan, fail, carian, perenggan dan blok"
-# navigator/widgets/editor/edit_window/edit_window.nml:235, navigator/widgets/editor/file_editor/mouse.py:63
-"~U~ndo" = "~B~uat asal"
-# navigator/widgets/editor/edit_window/edit_window.nml:236, navigator/widgets/editor/file_editor/mouse.py:64
-"R~e~do" = "B~u~at semula"
 # navigator/widgets/editor/edit_window/edit_window.nml:241
+"Editing, the file, search, paragraphs and blocks" = "Penyuntingan, fail, carian, perenggan dan blok"
+# navigator/widgets/editor/edit_window/edit_window.nml:246, navigator/widgets/editor/file_editor/mouse.py:63
+"~U~ndo" = "~B~uat asal"
+# navigator/widgets/editor/edit_window/edit_window.nml:247, navigator/widgets/editor/file_editor/mouse.py:64
+"R~e~do" = "B~u~at semula"
+# navigator/widgets/editor/edit_window/edit_window.nml:252
 "C~o~py to..." = "Salin ~k~e..."
-# navigator/widgets/editor/edit_window/edit_window.nml:242
+# navigator/widgets/editor/edit_window/edit_window.nml:253
 "Write the block to a file" = "Tulis blok ke fail"
-# navigator/widgets/editor/edit_window/edit_window.nml:243
+# navigator/widgets/editor/edit_window/edit_window.nml:254
 "P~a~ste from..." = "T~a~mpal dari..."
-# navigator/widgets/editor/edit_window/edit_window.nml:244
-"Insert a file's text at the cursor" = "Sisipkan teks fail di kursor"
-# navigator/widgets/editor/edit_window/edit_window.nml:247
-"Delete the selection without copying it to the clipboard" = "Padam pilihan tanpa menyalinnya ke papan keratan"
 # navigator/widgets/editor/edit_window/edit_window.nml:255
-"Delete a line, a word or the rest of the line" = "Padam baris, kata, atau baki baris"
-# navigator/widgets/editor/edit_window/edit_window.nml:256, navigator/widgets/editor/file_editor/mouse.py:70
-"~D~elete line" = "~P~adam baris"
-# navigator/widgets/editor/edit_window/edit_window.nml:257, navigator/widgets/editor/file_editor/mouse.py:71
-"Delete ~w~ord left" = "Padam ~k~ata kiri"
+"Insert a file's text at the cursor" = "Sisipkan teks fail di kursor"
 # navigator/widgets/editor/edit_window/edit_window.nml:258
-"Delete word ri~g~ht" = "P~a~dam kata kanan"
-# navigator/widgets/editor/edit_window/edit_window.nml:259
-"Delete from the cursor to the start of the next word" = "Padam dari kursor sehingga awal kata seterusnya"
-# navigator/widgets/editor/edit_window/edit_window.nml:260
-"Delete to e~n~d of line" = "Padam ~s~ehingga akhir baris"
-# navigator/widgets/editor/edit_window/edit_window.nml:261
-"Delete from the cursor to the end of the line" = "Padam dari kursor sehingga akhir baris"
-# navigator/widgets/editor/edit_window/edit_window.nml:262
-"Insert l~i~ne" = "S~i~sipkan baris"
-# navigator/widgets/editor/edit_window/edit_window.nml:264, navigator/widgets/shell/main_menu/main_menu.nml:92
-"~F~ile" = "~F~ail"
-# navigator/widgets/editor/edit_window/edit_window.nml:266, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135
-"~O~pen..." = "~B~uka..."
-# navigator/widgets/editor/edit_window/edit_window.nml:267, navigator/widgets/drives/host_key_query/host_key_query.py:26
-"~S~ave" = "~S~impan"
-# navigator/widgets/editor/edit_window/edit_window.nml:268
-"Save ~a~s..." = "S~i~mpan sebagai..."
+"Delete the selection without copying it to the clipboard" = "Padam pilihan tanpa menyalinnya ke papan keratan"
+# navigator/widgets/editor/edit_window/edit_window.nml:266
+"Delete a line, a word or the rest of the line" = "Padam baris, kata, atau baki baris"
+# navigator/widgets/editor/edit_window/edit_window.nml:267, navigator/widgets/editor/file_editor/mouse.py:70
+"~D~elete line" = "~P~adam baris"
+# navigator/widgets/editor/edit_window/edit_window.nml:268, navigator/widgets/editor/file_editor/mouse.py:71
+"Delete ~w~ord left" = "Padam ~k~ata kiri"
 # navigator/widgets/editor/edit_window/edit_window.nml:269
-"Save a~l~l..." = "Simpa~n~ semua..."
-# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/shell/main_menu/main_menu.nml:574
-"New ~v~iew" = "~P~aparan baharu"
+"Delete word ri~g~ht" = "P~a~dam kata kanan"
+# navigator/widgets/editor/edit_window/edit_window.nml:270
+"Delete from the cursor to the start of the next word" = "Padam dari kursor sehingga awal kata seterusnya"
+# navigator/widgets/editor/edit_window/edit_window.nml:271
+"Delete to e~n~d of line" = "Padam ~s~ehingga akhir baris"
 # navigator/widgets/editor/edit_window/edit_window.nml:272
+"Delete from the cursor to the end of the line" = "Padam dari kursor sehingga akhir baris"
+# navigator/widgets/editor/edit_window/edit_window.nml:273
+"Insert l~i~ne" = "S~i~sipkan baris"
+# navigator/widgets/editor/edit_window/edit_window.nml:275, navigator/widgets/shell/main_menu/main_menu.nml:92
+"~F~ile" = "~F~ail"
+# navigator/widgets/editor/edit_window/edit_window.nml:277, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135 ...
+"~O~pen..." = "~B~uka..."
+# navigator/widgets/editor/edit_window/edit_window.nml:278, navigator/widgets/drives/host_key_query/host_key_query.py:26
+"~S~ave" = "~S~impan"
+# navigator/widgets/editor/edit_window/edit_window.nml:279
+"Save ~a~s..." = "S~i~mpan sebagai..."
+# navigator/widgets/editor/edit_window/edit_window.nml:280
+"Save a~l~l..." = "Simpa~n~ semua..."
+# navigator/widgets/editor/edit_window/edit_window.nml:282, navigator/widgets/shell/main_menu/main_menu.nml:584
+"New ~v~iew" = "~P~aparan baharu"
+# navigator/widgets/editor/edit_window/edit_window.nml:283
 "Open another window on this text" = "Buka tetingkap lain pada teks ini"
-# navigator/widgets/editor/edit_window/edit_window.nml:276
+# navigator/widgets/editor/edit_window/edit_window.nml:287
 "Line en~d~ings" = "~A~khir baris"
-# navigator/widgets/editor/edit_window/edit_window.nml:278
+# navigator/widgets/editor/edit_window/edit_window.nml:289
 "En~c~oding" = "Pen~g~ekodan"
-# navigator/widgets/editor/edit_window/edit_window.nml:281, navigator/widgets/shell/main_menu/main_menu.nml:241
+# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/shell/main_menu/main_menu.nml:251
 "~P~rint" = "C~e~tak"
-# navigator/widgets/editor/edit_window/edit_window.nml:282
+# navigator/widgets/editor/edit_window/edit_window.nml:293
 "Print ~b~lock" = "Ce~t~ak blok"
-# navigator/widgets/editor/edit_window/edit_window.nml:285
-"~M~ain menu" = "~M~enu utama"
-# navigator/widgets/editor/edit_window/edit_window.nml:286, navigator/widgets/shell/main_menu/main_menu.nml:304
-"E~x~it" = "~K~eluar"
-# navigator/widgets/editor/edit_window/edit_window.nml:287, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
-"~S~earch" = "~C~ari"
-# navigator/widgets/editor/edit_window/edit_window.nml:290
-"Find ~b~ar" = "~B~ar cari"
-# navigator/widgets/editor/edit_window/edit_window.nml:291
-"Search as you type, in a bar over the text" = "Cari sambil menaip, di bar di atas teks"
-# navigator/widgets/editor/edit_window/edit_window.nml:292
-"Replace b~a~r" = "B~a~r ganti"
-# navigator/widgets/editor/edit_window/edit_window.nml:294, navigator/widgets/shell/main_menu/main_menu.nml:142, navigator/widgets/editor/file_editor/mouse.py:74
-"~F~ind..." = "~C~ari..."
-# navigator/widgets/editor/edit_window/edit_window.nml:295, navigator/widgets/editor/file_editor/mouse.py:75
-"~R~eplace..." = "~G~anti..."
 # navigator/widgets/editor/edit_window/edit_window.nml:296
-"~S~earch again" = "Ca~r~i lagi"
-# navigator/widgets/editor/edit_window/edit_window.nml:297
-"Re~v~ersed search" = "Car~i~ ke belakang"
-# navigator/widgets/editor/edit_window/edit_window.nml:298
-"~G~o to line number..." = "~K~e nombor baris..."
-# navigator/widgets/editor/edit_window/edit_window.nml:300
-"~M~atching bracket" = "~P~asangan kurungan"
+"~M~ain menu" = "~M~enu utama"
+# navigator/widgets/editor/edit_window/edit_window.nml:297, navigator/widgets/shell/main_menu/main_menu.nml:314
+"E~x~it" = "~K~eluar"
+# navigator/widgets/editor/edit_window/edit_window.nml:298, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
+"~S~earch" = "~C~ari"
 # navigator/widgets/editor/edit_window/edit_window.nml:301
-"Jump to the bracket that pairs with the one at the cursor" = "Lompat ke kurungan yang berpasangan dengan kurungan di kursor"
-# navigator/widgets/editor/edit_window/edit_window.nml:306
-"Pla~c~e marker" = "~L~etak penanda"
+"Find ~b~ar" = "~B~ar cari"
+# navigator/widgets/editor/edit_window/edit_window.nml:302
+"Search as you type, in a bar over the text" = "Cari sambil menaip, di bar di atas teks"
+# navigator/widgets/editor/edit_window/edit_window.nml:303
+"Replace b~a~r" = "B~a~r ganti"
+# navigator/widgets/editor/edit_window/edit_window.nml:305, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
+"~F~ind..." = "~C~ari..."
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/editor/file_editor/mouse.py:75
+"~R~eplace..." = "~G~anti..."
+# navigator/widgets/editor/edit_window/edit_window.nml:307
+"~S~earch again" = "Ca~r~i lagi"
 # navigator/widgets/editor/edit_window/edit_window.nml:308
-"Keep the cursor's place as one of nine markers" = "Simpan kedudukan kursor sebagai salah satu daripada sembilan penanda"
-# navigator/widgets/editor/edit_window/edit_window.nml:309, navigator/widgets/editor/edit_window/edit_window.nml:330
-"Marker ~1~" = "Penanda ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:310
-"Keep the cursor's place as marker 1" = "Simpan kedudukan kursor sebagai penanda 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:311, navigator/widgets/editor/edit_window/edit_window.nml:332
-"Marker ~2~" = "Penanda ~2~"
+"Re~v~ersed search" = "Car~i~ ke belakang"
+# navigator/widgets/editor/edit_window/edit_window.nml:309
+"~G~o to line number..." = "~K~e nombor baris..."
+# navigator/widgets/editor/edit_window/edit_window.nml:311
+"~M~atching bracket" = "~P~asangan kurungan"
 # navigator/widgets/editor/edit_window/edit_window.nml:312
+"Jump to the bracket that pairs with the one at the cursor" = "Lompat ke kurungan yang berpasangan dengan kurungan di kursor"
+# navigator/widgets/editor/edit_window/edit_window.nml:317
+"Pla~c~e marker" = "~L~etak penanda"
+# navigator/widgets/editor/edit_window/edit_window.nml:319
+"Keep the cursor's place as one of nine markers" = "Simpan kedudukan kursor sebagai salah satu daripada sembilan penanda"
+# navigator/widgets/editor/edit_window/edit_window.nml:320, navigator/widgets/editor/edit_window/edit_window.nml:341
+"Marker ~1~" = "Penanda ~1~"
+# navigator/widgets/editor/edit_window/edit_window.nml:321
+"Keep the cursor's place as marker 1" = "Simpan kedudukan kursor sebagai penanda 1"
+# navigator/widgets/editor/edit_window/edit_window.nml:322, navigator/widgets/editor/edit_window/edit_window.nml:343
+"Marker ~2~" = "Penanda ~2~"
+# navigator/widgets/editor/edit_window/edit_window.nml:323
 "Keep the cursor's place as marker 2" = "Simpan kedudukan kursor sebagai penanda 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:313, navigator/widgets/editor/edit_window/edit_window.nml:334
+# navigator/widgets/editor/edit_window/edit_window.nml:324, navigator/widgets/editor/edit_window/edit_window.nml:345
 "Marker ~3~" = "Penanda ~3~"
-# navigator/widgets/editor/edit_window/edit_window.nml:314
+# navigator/widgets/editor/edit_window/edit_window.nml:325
 "Keep the cursor's place as marker 3" = "Simpan kedudukan kursor sebagai penanda 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:315, navigator/widgets/editor/edit_window/edit_window.nml:336
+# navigator/widgets/editor/edit_window/edit_window.nml:326, navigator/widgets/editor/edit_window/edit_window.nml:347
 "Marker ~4~" = "Penanda ~4~"
-# navigator/widgets/editor/edit_window/edit_window.nml:316
-"Keep the cursor's place as marker 4" = "Simpan kedudukan kursor sebagai penanda 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:317, navigator/widgets/editor/edit_window/edit_window.nml:338
-"Marker ~5~" = "Penanda ~5~"
-# navigator/widgets/editor/edit_window/edit_window.nml:318
-"Keep the cursor's place as marker 5" = "Simpan kedudukan kursor sebagai penanda 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:319, navigator/widgets/editor/edit_window/edit_window.nml:340
-"Marker ~6~" = "Penanda ~6~"
-# navigator/widgets/editor/edit_window/edit_window.nml:320
-"Keep the cursor's place as marker 6" = "Simpan kedudukan kursor sebagai penanda 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:321, navigator/widgets/editor/edit_window/edit_window.nml:342
-"Marker ~7~" = "Penanda ~7~"
-# navigator/widgets/editor/edit_window/edit_window.nml:322
-"Keep the cursor's place as marker 7" = "Simpan kedudukan kursor sebagai penanda 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:323, navigator/widgets/editor/edit_window/edit_window.nml:344
-"Marker ~8~" = "Penanda ~8~"
-# navigator/widgets/editor/edit_window/edit_window.nml:324
-"Keep the cursor's place as marker 8" = "Simpan kedudukan kursor sebagai penanda 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:325, navigator/widgets/editor/edit_window/edit_window.nml:346
-"Marker ~9~" = "Penanda ~9~"
-# navigator/widgets/editor/edit_window/edit_window.nml:326
-"Keep the cursor's place as marker 9" = "Simpan kedudukan kursor sebagai penanda 9"
 # navigator/widgets/editor/edit_window/edit_window.nml:327
-"G~o~ to marker" = "K~e~ penanda"
+"Keep the cursor's place as marker 4" = "Simpan kedudukan kursor sebagai penanda 4"
+# navigator/widgets/editor/edit_window/edit_window.nml:328, navigator/widgets/editor/edit_window/edit_window.nml:349
+"Marker ~5~" = "Penanda ~5~"
 # navigator/widgets/editor/edit_window/edit_window.nml:329
-"Take the cursor back to a place kept as a marker" = "Kembalikan kursor ke kedudukan yang disimpan sebagai penanda"
+"Keep the cursor's place as marker 5" = "Simpan kedudukan kursor sebagai penanda 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/edit_window/edit_window.nml:351
+"Marker ~6~" = "Penanda ~6~"
 # navigator/widgets/editor/edit_window/edit_window.nml:331
-"Take the cursor back to marker 1" = "Kembalikan kursor ke penanda 1"
+"Keep the cursor's place as marker 6" = "Simpan kedudukan kursor sebagai penanda 6"
+# navigator/widgets/editor/edit_window/edit_window.nml:332, navigator/widgets/editor/edit_window/edit_window.nml:353
+"Marker ~7~" = "Penanda ~7~"
 # navigator/widgets/editor/edit_window/edit_window.nml:333
-"Take the cursor back to marker 2" = "Kembalikan kursor ke penanda 2"
+"Keep the cursor's place as marker 7" = "Simpan kedudukan kursor sebagai penanda 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:334, navigator/widgets/editor/edit_window/edit_window.nml:355
+"Marker ~8~" = "Penanda ~8~"
 # navigator/widgets/editor/edit_window/edit_window.nml:335
-"Take the cursor back to marker 3" = "Kembalikan kursor ke penanda 3"
+"Keep the cursor's place as marker 8" = "Simpan kedudukan kursor sebagai penanda 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:336, navigator/widgets/editor/edit_window/edit_window.nml:357
+"Marker ~9~" = "Penanda ~9~"
 # navigator/widgets/editor/edit_window/edit_window.nml:337
-"Take the cursor back to marker 4" = "Kembalikan kursor ke penanda 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:339
-"Take the cursor back to marker 5" = "Kembalikan kursor ke penanda 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:341
-"Take the cursor back to marker 6" = "Kembalikan kursor ke penanda 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:343
-"Take the cursor back to marker 7" = "Kembalikan kursor ke penanda 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Take the cursor back to marker 8" = "Kembalikan kursor ke penanda 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:347
-"Take the cursor back to marker 9" = "Kembalikan kursor ke penanda 9"
+"Keep the cursor's place as marker 9" = "Simpan kedudukan kursor sebagai penanda 9"
+# navigator/widgets/editor/edit_window/edit_window.nml:338
+"G~o~ to marker" = "K~e~ penanda"
+# navigator/widgets/editor/edit_window/edit_window.nml:340
+"Take the cursor back to a place kept as a marker" = "Kembalikan kursor ke kedudukan yang disimpan sebagai penanda"
+# navigator/widgets/editor/edit_window/edit_window.nml:342
+"Take the cursor back to marker 1" = "Kembalikan kursor ke penanda 1"
+# navigator/widgets/editor/edit_window/edit_window.nml:344
+"Take the cursor back to marker 2" = "Kembalikan kursor ke penanda 2"
+# navigator/widgets/editor/edit_window/edit_window.nml:346
+"Take the cursor back to marker 3" = "Kembalikan kursor ke penanda 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:348
-"Pa~r~agraph" = "P~e~renggan"
-# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:362
-"~J~ustify" = "~J~ajar kiri-kanan"
-# navigator/widgets/editor/edit_window/edit_window.nml:351
-"Justify the block's paragraph to both margins" = "Jajarkan perenggan blok ke kedua margin"
-# navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:364
-"~R~ight" = "~K~anan"
-# navigator/widgets/editor/edit_window/edit_window.nml:353, navigator/widgets/editor/edit_window/edit_window.nml:366
-"~L~eft" = "K~i~ri"
-# navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:368
-"~C~enter" = "~T~engah"
+"Take the cursor back to marker 4" = "Kembalikan kursor ke penanda 4"
+# navigator/widgets/editor/edit_window/edit_window.nml:350
+"Take the cursor back to marker 5" = "Kembalikan kursor ke penanda 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:352
+"Take the cursor back to marker 6" = "Kembalikan kursor ke penanda 6"
+# navigator/widgets/editor/edit_window/edit_window.nml:354
+"Take the cursor back to marker 7" = "Kembalikan kursor ke penanda 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:356
+"Take the cursor back to marker 8" = "Kembalikan kursor ke penanda 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:358
+"Take the cursor back to marker 9" = "Kembalikan kursor ke penanda 9"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
+"Pa~r~agraph" = "P~e~renggan"
+# navigator/widgets/editor/edit_window/edit_window.nml:361, navigator/widgets/editor/edit_window/edit_window.nml:373
+"~J~ustify" = "~J~ajar kiri-kanan"
+# navigator/widgets/editor/edit_window/edit_window.nml:362
+"Justify the block's paragraph to both margins" = "Jajarkan perenggan blok ke kedua margin"
+# navigator/widgets/editor/edit_window/edit_window.nml:363, navigator/widgets/editor/edit_window/edit_window.nml:375
+"~R~ight" = "~K~anan"
+# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:377
+"~L~eft" = "K~i~ri"
+# navigator/widgets/editor/edit_window/edit_window.nml:365, navigator/widgets/editor/edit_window/edit_window.nml:379
+"~C~enter" = "~T~engah"
+# navigator/widgets/editor/edit_window/edit_window.nml:370
 "Current li~n~e" = "~B~aris semasa"
-# navigator/widgets/editor/edit_window/edit_window.nml:361
+# navigator/widgets/editor/edit_window/edit_window.nml:372
 "Format the cursor's line alone" = "Format baris kursor sahaja"
-# navigator/widgets/editor/edit_window/edit_window.nml:363
+# navigator/widgets/editor/edit_window/edit_window.nml:374
 "Justify the cursor's line to both margins" = "Jajarkan baris kursor ke kedua margin"
-# navigator/widgets/editor/edit_window/edit_window.nml:365
+# navigator/widgets/editor/edit_window/edit_window.nml:376
 "Put the cursor's line against the right margin" = "Letak baris kursor di margin kanan"
-# navigator/widgets/editor/edit_window/edit_window.nml:367
-"Put the cursor's line at the left margin" = "Letak baris kursor di margin kiri"
-# navigator/widgets/editor/edit_window/edit_window.nml:369
-"Center the cursor's line between the margins" = "Ketengahkan baris kursor di antara margin"
-# navigator/widgets/editor/edit_window/edit_window.nml:371
-"~M~argins..." = "~M~argin..."
-# navigator/widgets/editor/edit_window/edit_window.nml:372, navigator/widgets/editor/edit_window/edit_window.nml:421, navigator/widgets/editor/edit_window/edit_window.nml:426 ...
-"~B~lock" = "Bl~o~k"
-# navigator/widgets/editor/edit_window/edit_window.nml:377
-"Mar~k~ start" = "~T~andai awal"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Begin the block at the cursor" = "Mula blok di kursor"
-# navigator/widgets/editor/edit_window/edit_window.nml:379
-"Mark ~e~nd" = "Ta~n~dai akhir"
+"Put the cursor's line at the left margin" = "Letak baris kursor di margin kiri"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"End the block at the cursor" = "Akhiri blok di kursor"
-# navigator/widgets/editor/edit_window/edit_window.nml:381
-"Mark ~w~ord" = "Tan~d~ai kata"
+"Center the cursor's line between the margins" = "Ketengahkan baris kursor di antara margin"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"Mark the word at the cursor as the block" = "Tandai kata di kursor sebagai blok"
-# navigator/widgets/editor/edit_window/edit_window.nml:383
-"Mark li~n~e" = "Tandai ~b~aris"
-# navigator/widgets/editor/edit_window/edit_window.nml:384
-"Mark the cursor's line as the block" = "Tandai baris kursor sebagai blok"
-# navigator/widgets/editor/edit_window/edit_window.nml:386
-"~G~o to block start" = "~K~e awal blok"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Take the cursor to where the block begins" = "Bawa kursor ke awal blok"
+"~M~argins..." = "~M~argin..."
+# navigator/widgets/editor/edit_window/edit_window.nml:383, navigator/widgets/editor/edit_window/edit_window.nml:432, navigator/widgets/editor/edit_window/edit_window.nml:437 ...
+"~B~lock" = "Bl~o~k"
 # navigator/widgets/editor/edit_window/edit_window.nml:388
-"Go to block en~d~" = "K~e~ akhir blok"
+"Mar~k~ start" = "~T~andai awal"
 # navigator/widgets/editor/edit_window/edit_window.nml:389
-"Take the cursor to where the block ends" = "Bawa kursor ke akhir blok"
+"Begin the block at the cursor" = "Mula blok di kursor"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Mark ~e~nd" = "Ta~n~dai akhir"
 # navigator/widgets/editor/edit_window/edit_window.nml:391
-"~M~ove" = "~A~lihkan"
+"End the block at the cursor" = "Akhiri blok di kursor"
+# navigator/widgets/editor/edit_window/edit_window.nml:392
+"Mark ~w~ord" = "Tan~d~ai kata"
 # navigator/widgets/editor/edit_window/edit_window.nml:393
-"~I~ndent" = "~I~nden"
+"Mark the word at the cursor as the block" = "Tandai kata di kursor sebagai blok"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"~U~nindent" = "~P~adam inden"
-# navigator/widgets/editor/edit_window/edit_window.nml:396
-"~H~ide/show block" = "Se~m~bunyikan/paparkan blok"
+"Mark li~n~e" = "Tandai ~b~aris"
+# navigator/widgets/editor/edit_window/edit_window.nml:395
+"Mark the cursor's line as the block" = "Tandai baris kursor sebagai blok"
 # navigator/widgets/editor/edit_window/edit_window.nml:397
-"Hide the marked block, or show it again" = "Sembunyikan blok yang ditandai, atau paparkan lagi"
+"~G~o to block start" = "~K~e awal blok"
+# navigator/widgets/editor/edit_window/edit_window.nml:398
+"Take the cursor to where the block begins" = "Bawa kursor ke awal blok"
 # navigator/widgets/editor/edit_window/edit_window.nml:399
-"U~p~percase" = "Huru~f~ besar"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/edit_window/edit_window.nml:422
-"~L~owercase" = "H~u~ruf kecil"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Capi~t~alize" = "Hu~r~uf awal besar"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"~S~ort" = "Isi~h~"
+"Go to block en~d~" = "K~e~ akhir blok"
+# navigator/widgets/editor/edit_window/edit_window.nml:400
+"Take the cursor to where the block ends" = "Bawa kursor ke akhir blok"
+# navigator/widgets/editor/edit_window/edit_window.nml:402
+"~M~ove" = "~A~lihkan"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"Sort the lines by the column block" = "Isih baris menurut blok lajur"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"C~a~lculate sum" = "~J~umlahkan"
+"~I~ndent" = "~I~nden"
+# navigator/widgets/editor/edit_window/edit_window.nml:405
+"~U~nindent" = "~P~adam inden"
 # navigator/widgets/editor/edit_window/edit_window.nml:407
-"Add up the column block's numbers; the sum goes to the clipboard" = "Jumlahkan nombor di blok lajur; hasilnya ke papan keratan"
+"~H~ide/show block" = "Se~m~bunyikan/paparkan blok"
 # navigator/widgets/editor/edit_window/edit_window.nml:408
-"~M~isc" = "~L~ain-lain"
+"Hide the marked block, or show it again" = "Sembunyikan blok yang ditandai, atau paparkan lagi"
 # navigator/widgets/editor/edit_window/edit_window.nml:410
-"Insert ~d~ate" = "~S~isipkan tarikh"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Insert ~t~ime" = "Sisipkan ~m~asa"
+"U~p~percase" = "Huru~f~ besar"
+# navigator/widgets/editor/edit_window/edit_window.nml:411, navigator/widgets/editor/edit_window/edit_window.nml:433
+"~L~owercase" = "H~u~ruf kecil"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Du~p~licate line" = "~P~endua baris"
-# navigator/widgets/editor/edit_window/edit_window.nml:413, navigator/widgets/shell/main_menu/main_menu.nml:366
-"Character ta~b~le" = "~J~adual aksara"
+"Capi~t~alize" = "Hu~r~uf awal besar"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"Line Dra~w~ing" = "~L~ukis garis"
+"~S~ort" = "Isi~h~"
 # navigator/widgets/editor/edit_window/edit_window.nml:415
-"Draw lines with the arrow keys: off, single, double" = "Lukis garis dengan kekunci panah: mati, tunggal, berganda"
+"Sort the lines by the column block" = "Isih baris menurut blok lajur"
 # navigator/widgets/editor/edit_window/edit_window.nml:417
+"C~a~lculate sum" = "~J~umlahkan"
+# navigator/widgets/editor/edit_window/edit_window.nml:418
+"Add up the column block's numbers; the sum goes to the clipboard" = "Jumlahkan nombor di blok lajur; hasilnya ke papan keratan"
+# navigator/widgets/editor/edit_window/edit_window.nml:419
+"~M~isc" = "~L~ain-lain"
+# navigator/widgets/editor/edit_window/edit_window.nml:421
+"Insert ~d~ate" = "~S~isipkan tarikh"
+# navigator/widgets/editor/edit_window/edit_window.nml:422
+"Insert ~t~ime" = "Sisipkan ~m~asa"
+# navigator/widgets/editor/edit_window/edit_window.nml:423
+"Du~p~licate line" = "~P~endua baris"
+# navigator/widgets/editor/edit_window/edit_window.nml:424, navigator/widgets/shell/main_menu/main_menu.nml:376
+"Character ta~b~le" = "~J~adual aksara"
+# navigator/widgets/editor/edit_window/edit_window.nml:425
+"Line Dra~w~ing" = "~L~ukis garis"
+# navigator/widgets/editor/edit_window/edit_window.nml:426
+"Draw lines with the arrow keys: off, single, double" = "Lukis garis dengan kekunci panah: mati, tunggal, berganda"
+# navigator/widgets/editor/edit_window/edit_window.nml:428
 "~U~ppercase" = "~H~uruf besar"
-# navigator/widgets/editor/edit_window/edit_window.nml:419, navigator/widgets/editor/edit_window/edit_window.nml:424, navigator/widgets/editor/edit_window/edit_window.nml:429
+# navigator/widgets/editor/edit_window/edit_window.nml:430, navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:440
 "~W~ord" = "~K~ata"
-# navigator/widgets/editor/edit_window/edit_window.nml:420, navigator/widgets/editor/edit_window/edit_window.nml:425, navigator/widgets/editor/edit_window/edit_window.nml:430
+# navigator/widgets/editor/edit_window/edit_window.nml:431, navigator/widgets/editor/edit_window/edit_window.nml:436, navigator/widgets/editor/edit_window/edit_window.nml:441
 "~L~ine" = "~B~aris"
-# navigator/widgets/editor/edit_window/edit_window.nml:427, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:438, navigator/widgets/editor/file_editor/mouse.py:83
 "~C~apitalize" = "Huruf ~a~wal besar"
-# navigator/widgets/editor/edit_window/edit_window.nml:432
+# navigator/widgets/editor/edit_window/edit_window.nml:443
 "Optio~n~s" = "Pili~h~an"
-# navigator/widgets/editor/edit_window/edit_window.nml:434
+# navigator/widgets/editor/edit_window/edit_window.nml:445
 "~B~ackspace indents" = "~B~ackspace menginden"
-# navigator/widgets/editor/edit_window/edit_window.nml:435
-"Backspace at a line's start goes back to an indent above" = "Backspace di awal baris kembali ke inden di atasnya"
-# navigator/widgets/editor/edit_window/edit_window.nml:436
-"AutoB~r~ackets" = "~K~urungan automatik"
-# navigator/widgets/editor/edit_window/edit_window.nml:437
-"Auto~i~ndent" = "~I~nden automatik"
-# navigator/widgets/editor/edit_window/edit_window.nml:438
-"~A~uto wrap" = "Ba~l~ut baris automatik"
-# navigator/widgets/editor/edit_window/edit_window.nml:439, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "~J~ajarkan semasa balut baris"
-# navigator/widgets/editor/edit_window/edit_window.nml:440
-"Widen a wrapped line to the margin" = "Lebarkan baris yang dibalut sehingga margin"
-# navigator/widgets/editor/edit_window/edit_window.nml:441, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "Blok ~v~ertikal"
-# navigator/widgets/editor/edit_window/edit_window.nml:442
-"Mark column blocks instead of line ones" = "Tandai blok lajur, bukan blok baris"
-# navigator/widgets/editor/edit_window/edit_window.nml:443, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "Isian ~o~ptimum"
-# navigator/widgets/editor/edit_window/edit_window.nml:444
-"Write blanks as tabs where they reach a tab stop" = "Tulis ruang sebagai tab apabila mencapai hentian tab"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"~T~ab characters" = "~A~ksara tab"
+"Backspace at a line's start goes back to an indent above" = "Backspace di awal baris kembali ke inden di atasnya"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Tab types tab characters, not spaces" = "Tab menaip aksara tab, bukan ruang"
+"AutoB~r~ackets" = "~K~urungan automatik"
+# navigator/widgets/editor/edit_window/edit_window.nml:448
+"Auto~i~ndent" = "~I~nden automatik"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Soft ~w~rap" = "Bal~u~t lembut"
-# navigator/widgets/editor/edit_window/edit_window.nml:450
-"Show long lines wrapped at the edge, the text unchanged" = "Paparkan baris panjang dibalut di tepi, teks tidak berubah"
-# navigator/widgets/editor/edit_window/edit_window.nml:452
-"Line ~n~umbers" = "~N~ombor baris"
+"~A~uto wrap" = "Ba~l~ut baris automatik"
+# navigator/widgets/editor/edit_window/edit_window.nml:450, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "~J~ajarkan semasa balut baris"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"Widen a wrapped line to the margin" = "Lebarkan baris yang dibalut sehingga margin"
+# navigator/widgets/editor/edit_window/edit_window.nml:452, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "Blok ~v~ertikal"
 # navigator/widgets/editor/edit_window/edit_window.nml:453
-"Number the lines in a gutter beside the text" = "Beri nombor baris di lajur sebelah teks"
-# navigator/widgets/editor/edit_window/edit_window.nml:454
-"Current ~l~ine highlight" = "~S~erlah baris semasa"
+"Mark column blocks instead of line ones" = "Tandai blok lajur, bukan blok baris"
+# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "Isian ~o~ptimum"
 # navigator/widgets/editor/edit_window/edit_window.nml:455
-"Current ~c~olumn highlight" = "S~e~rlah lajur semasa"
-# navigator/widgets/editor/edit_window/edit_window.nml:456
-"Syntax ~h~ighlight" = "Se~r~lah sintaks"
+"Write blanks as tabs where they reach a tab stop" = "Tulis ruang sebagai tab apabila mencapai hentian tab"
+# navigator/widgets/editor/edit_window/edit_window.nml:457
+"~T~ab characters" = "~A~ksara tab"
 # navigator/widgets/editor/edit_window/edit_window.nml:458
-"Show hi~d~den characters" = "~P~aparkan aksara tersembunyi"
+"Tab types tab characters, not spaces" = "Tab menaip aksara tab, bukan ruang"
+# navigator/widgets/editor/edit_window/edit_window.nml:460
+"Soft ~w~rap" = "Bal~u~t lembut"
+# navigator/widgets/editor/edit_window/edit_window.nml:461
+"Show long lines wrapped at the edge, the text unchanged" = "Paparkan baris panjang dibalut di tepi, teks tidak berubah"
 # navigator/widgets/editor/edit_window/edit_window.nml:463
+"Line ~n~umbers" = "~N~ombor baris"
+# navigator/widgets/editor/edit_window/edit_window.nml:464
+"Number the lines in a gutter beside the text" = "Beri nombor baris di lajur sebelah teks"
+# navigator/widgets/editor/edit_window/edit_window.nml:465
+"Current ~l~ine highlight" = "~S~erlah baris semasa"
+# navigator/widgets/editor/edit_window/edit_window.nml:466
+"Current ~c~olumn highlight" = "S~e~rlah lajur semasa"
+# navigator/widgets/editor/edit_window/edit_window.nml:467
+"Syntax ~h~ighlight" = "Se~r~lah sintaks"
+# navigator/widgets/editor/edit_window/edit_window.nml:469
+"Show hi~d~den characters" = "~P~aparkan aksara tersembunyi"
+# navigator/widgets/editor/edit_window/edit_window.nml:474
 "File t~y~pe" = "~J~enis fail"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Ganti"
@@ -547,7 +547,7 @@ flag = "MY"
 "E~n~tries" = "~E~ntri"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:206, navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:274
 "~A~dd" = "~T~ambah"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:216, navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:284, navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:54 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:216, navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:284, navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:99 ...
 "~E~dit" = "S~u~nting"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:237
 "~C~lear" = "~K~osongkan"
@@ -575,7 +575,7 @@ flag = "MY"
 "No COW" = "Tanpa COW"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:330
 "Compress" = "Mampat"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:330, navigator/widgets/shell/commands.py:421, navigator/widgets/shell/service_window/journal_window.py:224 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:330, navigator/widgets/shell/commands.py:444, navigator/widgets/shell/service_window/journal_window.py:224 ...
 "Journal" = "Jurnal"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:330
 "Top dir" = "Dir puncak"
@@ -615,7 +615,7 @@ flag = "MY"
 "Files" = "Fail"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:364
 "Dirs" = "Dir"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:364, navigator/widgets/editor/find_bar/find_bar.py:320, navigator/widgets/shell/commands.py:445 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:364, navigator/widgets/editor/find_bar/find_bar.py:320, navigator/widgets/shell/commands.py:468 ...
 "All" = "Semua"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:365
 "Only the tagged directories themselves change" = "Hanya direktori bertanda itu sendiri yang berubah"
@@ -835,7 +835,7 @@ flag = "MY"
 "Give this answer for every file that is already there" = "Berikan jawapan ini untuk setiap fail yang sudah wujud"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "~T~ulis ganti"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:642, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:648, navigator/widgets/manager/manager/encoding.py:524 ...
 "A~p~pend" = "~T~ambahkan"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "N~a~makan"
@@ -933,7 +933,7 @@ flag = "MY"
 "Classic ~t~etris" = "~T~etris klasik"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:50
 "Penti~x~" = "Penti~x~"
-# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:471
+# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:481
 "~O~ptions" = "Pili~h~an"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:66
 "~P~iece preview" = "Pratonton ~k~eping"
@@ -941,7 +941,7 @@ flag = "MY"
 "Show the next piece (it scores less)" = "Paparkan keping seterusnya (skornya lebih kecil)"
 # navigator/widgets/game/game_window/game_window.nml:22
 "Navigator's game" = "Permainan Navigator"
-# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:448
+# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:458
 "~N~ew" = "~B~aharu"
 # navigator/widgets/game/game_window/game_window.nml:76, navigator/widgets/game/game_window/game_window.nml:107
 "~S~etup" = "T~e~tapan"
@@ -961,8 +961,6 @@ flag = "MY"
 "Pre~v~iew" = "~P~ratonton"
 # navigator/widgets/game/game_window/game_window.nml:112
 "Show the next figure" = "Paparkan bentuk seterusnya"
-# navigator/widgets/game/game_window/game_window.nml:114, navigator/widgets/shell/calendar_window/calendar_window.nml:134, navigator/widgets/shell/main_menu/main_menu.nml:589 ...
-"~C~lose" = "~T~utup"
 # navigator/widgets/game/top_ten_dialog/top_ten_dialog.nml:10
 "Pentix Top Ten" = "Sepuluh Teratas Pentix"
 # navigator/widgets/game/top_ten_dialog/top_ten_dialog.nml:10
@@ -1063,7 +1061,7 @@ flag = "MY"
 "~M~inimum size" = "~S~aiz minimum"
 # navigator/widgets/manager/duplicates_dialog/duplicates_dialog.nml:42
 "Search ~s~ubdirectories" = "~C~ari di subdirektori"
-# navigator/widgets/manager/filter_dialog/filter_dialog.nml:13, navigator/widgets/shell/commands.py:317, navigator/widgets/shell/commands.py:451 ...
+# navigator/widgets/manager/filter_dialog/filter_dialog.nml:13, navigator/widgets/shell/commands.py:340, navigator/widgets/shell/commands.py:474 ...
 "Filter" = "Penapis"
 # navigator/widgets/manager/filter_dialog/filter_dialog.nml:39
 "~S~how" = "~P~apar"
@@ -1229,7 +1227,7 @@ flag = "MY"
 "~J~ump to directory..." = "~L~ompat ke direktori..."
 # navigator/widgets/manager/manager/manager.nml:398
 "zoxide's directories and the panels' history, searched by fzf" = "Direktori zoxide dan sejarah panel, dicari dengan fzf"
-# navigator/widgets/manager/manager/manager.nml:399, navigator/widgets/tree/tree_window/tree_window.nml:57, navigator/widgets/manager/manager/navigation.py:218
+# navigator/widgets/manager/manager/manager.nml:399, navigator/widgets/tree/tree_window/tree_window.nml:57, navigator/widgets/manager/manager/navigation.py:218 ...
 "Quick s~e~arch" = "Carian panta~s~"
 # navigator/widgets/manager/manager/manager.nml:400, navigator/widgets/shell/monitor_window/monitor_window.nml:108, navigator/widgets/shell/process_window/process_window.nml:225 ...
 "~R~e-read" = "~B~aca semula"
@@ -1787,7 +1785,7 @@ flag = "MY"
 "1~0~ minutes" = "1~0~ minit"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "~G~una tetikus untuk memanggil"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1481, navigator/widgets/shell/commands.py:755
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1481, navigator/widgets/shell/commands.py:778
 "Settings" = "Tetapan"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Editor dan pemapar dalaman, papan keratan, fail sementara, kegagalan dan akses root"
@@ -1807,13 +1805,13 @@ flag = "MY"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "Fail mana yang dipaparkan F3 dengan render: sebagai halaman, imej, jadual, pepohon atau pangkalan data"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Kelakuan dan paparan panel fail"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:510
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:520
 "What the information panel (Ctrl+L) shows" = "Yang dipaparkan panel maklumat (Ctrl+L)"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:513
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:523
 "How a new file manager's panels start" = "Cara panel pengurus fail baharu dimulakan"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Lajur yang dipaparkan panel di cakera, di senarai Cari: dan di arkib"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:519
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:529
 "Which files the panels show in which colour" = "Fail mana yang dipaparkan panel dengan warna apa"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Sambungan jauh: keep-alive, batas masa, pautan melahu dan fail berubah"
@@ -1821,17 +1819,17 @@ flag = "MY"
 "Encryption's identity files, and how often Utilities' windows read again" = "Fail identiti penyulitan, dan kekerapan tetingkap Utiliti membaca semula"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:76
 "System" = "Sistem"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:767
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:790
 "Startup" = "Mula"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:773
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:796
 "Interface" = "Antara muka"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:787
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:810
 "Confirmations" = "Pengesahan"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:88
 "Savers" = "Penyelamat"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:641
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:664
 "Country" = "Negara"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:793
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:816
 "Editor/Viewer" = "Editor/Pemapar"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:97
 "Viewer types" = "Jenis pemapar"
@@ -2047,13 +2045,13 @@ flag = "MY"
 "The word read as two's complement; unticked, unsigned" = "Word dibaca sebagai pelengkap dua; tanpa tanda, tak bertanda"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:385
 "Click a bit, or Space on it, to flip it" = "Klik bit, atau tekan Space padanya, untuk menterbalikkannya"
-# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:360
+# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:370
 "~C~alculator" = "Ka~l~kulator"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:391
 "The calculator's faces, copying its value and closing it" = "Wajah kalkulator, menyalin nilainya dan menutupnya"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:398
 "~B~it toggling keypad" = "Papan ~b~it"
-# navigator/widgets/shell/calendar_window/calendar_window.nml:38, navigator/widgets/shell/commands.py:552, navigator/lib/config/keybindings.py
+# navigator/widgets/shell/calendar_window/calendar_window.nml:38, navigator/widgets/shell/commands.py:575, navigator/lib/config/keybindings.py
 "Calendar" = "Kalendar"
 # navigator/widgets/shell/calendar_window/calendar_window.nml:100, navigator/widgets/shell/calendar_window/calendar_window.nml:123, navigator/widgets/shell/calendar_window/calendar_window.py:249
 "Go to current ~d~ate" = "~K~e tarikh hari ini"
@@ -2077,15 +2075,19 @@ flag = "MY"
 "S~w~ap calendars" = "Tuka~r~ kalendar"
 # navigator/widgets/shell/calendar_window/calendar_window.nml:128, navigator/widgets/shell/calendar_window/calendar_window.py:252
 "Calendar ~s~ystem" = "~S~istem kalendar"
-# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:13
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:25
 "Commands history" = "Sejarah arahan"
-# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:41
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:38, navigator/widgets/shell/process_window/process_window.nml:95, navigator/widgets/shell/process_window/process_window.nml:238 ...
+"~F~ilter" = "~P~enapis"
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:59, navigator/widgets/shell/process_window/process_window.nml:119, navigator/widgets/shell/service_window/service_window.nml:111
+"Clear the filter" = "Kosongkan penapis"
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:86
 "~R~un" = "~J~alankan"
-# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:48
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:93
 "~D~rop" = "~B~uang"
-# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:60, navigator/widgets/shell/process_window/process_window.nml:188
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:105, navigator/widgets/shell/process_window/process_window.nml:188
 "~K~ill" = "P~a~dam"
-# navigator/widgets/shell/command_palette/command_palette.nml:19, navigator/widgets/shell/commands.py:584
+# navigator/widgets/shell/command_palette/command_palette.nml:19, navigator/widgets/shell/commands.py:607
 "Commands" = "Arahan"
 # navigator/widgets/shell/edit_line_dialog/edit_line_dialog.nml:13, navigator/widgets/shell/commands.py:133
 "Edit History" = "Sejarah Sunting"
@@ -2125,7 +2127,7 @@ flag = "MY"
 "Navigator?" = "Navigator?"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "Keluar tanpa bertanya mula sekarang (Pilihan > Pengesahan)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1045, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521 ...
 "~O~pen" = "~B~uka"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "Perihal, penyelamat skrin, SmartPad, Tong Sampah dan permainan"
@@ -2198,420 +2200,426 @@ flag = "MY"
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "Sunting fail yang dipilih di kotak fail"
 # navigator/widgets/shell/main_menu/main_menu.nml:139
-"Open ~w~ith..." = "~B~uka dengan..."
-# navigator/widgets/shell/main_menu/main_menu.nml:141
-"Open the file in a desktop application chosen from a list" = "Buka fail di aplikasi desktop yang dipilih dari senarai"
-# navigator/widgets/shell/main_menu/main_menu.nml:146
-"Replace in files..." = "Ganti di fail..."
-# navigator/widgets/shell/main_menu/main_menu.nml:148
-"Find files holding a text and replace it in them, file by file" = "Cari fail yang mengandungi teks dan ganti teks itu, fail demi fail"
-# navigator/widgets/shell/main_menu/main_menu.nml:149, navigator/widgets/manager/panel/mouse.py:247
-"~C~opy..." = "Sal~i~n..."
-# navigator/widgets/shell/main_menu/main_menu.nml:151, navigator/widgets/manager/panel/mouse.py:248
-"~R~ename/Move..." = "Namakan semula/Ali~h~..."
-# navigator/widgets/shell/main_menu/main_menu.nml:155
-"Rename ~t~ools" = "Alat na~m~akan semula"
-# navigator/widgets/shell/main_menu/main_menu.nml:158
-"Quick rename and multi-rename" = "Namakan semula pantas dan namakan semula pukal"
-# navigator/widgets/shell/main_menu/main_menu.nml:161
-"~Q~uick rename..." = "~N~amakan semula pantas..."
-# navigator/widgets/shell/main_menu/main_menu.nml:163
-"Rename the file at the cursor in a small box" = "Namakan semula fail di kursor dalam kotak kecil"
-# navigator/widgets/shell/main_menu/main_menu.nml:166
-"M~u~lti-rename..." = "Namakan ~s~emula pukal..."
-# navigator/widgets/shell/main_menu/main_menu.nml:168
-"Rename the tagged files by a pattern" = "Namakan semula fail bertanda menurut pola"
-# navigator/widgets/shell/main_menu/main_menu.nml:171
-"Select ~b~ad names" = "~P~ilih nama buruk"
-# navigator/widgets/shell/main_menu/main_menu.nml:173
-"Tag names that are not UTF-8 or NFC, hold control characters or differ only by case" = "Tandai nama yang bukan UTF-8 atau NFC, mengandungi aksara kawalan atau hanya beza huruf besar-kecil"
-# navigator/widgets/shell/main_menu/main_menu.nml:175
-"~U~ndo file operation" = "Buat asal ~o~perasi fail"
-# navigator/widgets/shell/main_menu/main_menu.nml:177
-"Take back the last copy, move, rename, delete to Trash or new directory" = "Batalkan salinan, pengalihan, penamaan semula, pembuangan ke Tong Sampah atau direktori baharu yang terakhir"
-# navigator/widgets/shell/main_menu/main_menu.nml:181
-"Arch~i~ve" = "A~r~kib"
-# navigator/widgets/shell/main_menu/main_menu.nml:183
-"Open, create, extract and test archives" = "Buka, cipta, ekstrak dan uji arkib"
-# navigator/widgets/shell/main_menu/main_menu.nml:187
-"~O~pen archive" = "~B~uka arkib"
-# navigator/widgets/shell/main_menu/main_menu.nml:189
-"Open the file at the cursor as an archive, whatever its name" = "Buka fail di kursor sebagai arkib, apa-apa namanya"
-# navigator/widgets/shell/main_menu/main_menu.nml:193
-"Create arch~i~ve..." = "~C~ipta arkib..."
-# navigator/widgets/shell/main_menu/main_menu.nml:195
-"Ex~t~ract archive..." = "~E~kstrak arkib..."
-# navigator/widgets/shell/main_menu/main_menu.nml:200, navigator/widgets/manager/panel/mouse.py:272
-"E~x~tract to..." = "Ekstrak ~k~e..."
-# navigator/widgets/shell/main_menu/main_menu.nml:202, navigator/widgets/manager/manager/archives.py:257
-"Test archive" = "Uji arkib"
-# navigator/widgets/shell/main_menu/main_menu.nml:204
-"Read the archive through and check it for errors" = "Baca seluruh arkib dan semak ralatnya"
-# navigator/widgets/shell/main_menu/main_menu.nml:208
-"Link~s~" = "~P~autan"
-# navigator/widgets/shell/main_menu/main_menu.nml:211
-"Create ~l~ink..." = "~C~ipta pautan..."
-# navigator/widgets/shell/main_menu/main_menu.nml:212
-"Make a symbolic or hard link to each selected file" = "Cipta pautan simbolik atau keras ke setiap fail dipilih"
-# navigator/widgets/shell/main_menu/main_menu.nml:214
-"~E~dit link target..." = "~S~unting destinasi pautan..."
-# navigator/widgets/shell/main_menu/main_menu.nml:216
-"Change what the selected links point at" = "Ubah destinasi pautan dipilih"
-# navigator/widgets/shell/main_menu/main_menu.nml:217
-"Make ~r~elative" = "~J~adikan relatif"
-# navigator/widgets/shell/main_menu/main_menu.nml:219
-"Rewrite each selected link's target relative to the link" = "Tulis semula destinasi setiap pautan dipilih relatif terhadap pautan"
-# navigator/widgets/shell/main_menu/main_menu.nml:220
-"Make ~a~bsolute" = "Jadikan ~a~bsolut"
-# navigator/widgets/shell/main_menu/main_menu.nml:222
-"Rewrite each selected link's target as a full path" = "Tulis semula destinasi setiap pautan dipilih sebagai laluan lengkap"
-# navigator/widgets/shell/main_menu/main_menu.nml:224
-"Select ~b~roken links" = "~P~ilih pautan rosak"
-# navigator/widgets/shell/main_menu/main_menu.nml:226
-"Tag every link here that points nowhere" = "Tandai setiap pautan di sini yang tidak menunjuk ke mana pun"
-# navigator/widgets/shell/main_menu/main_menu.nml:228
-"Show ~h~ard links" = "Paparkan pautan ~k~eras"
-# navigator/widgets/shell/main_menu/main_menu.nml:230
-"List every name the file at the cursor has on its file system" = "Senarai setiap nama fail di kursor di sistem failnya"
-# navigator/widgets/shell/main_menu/main_menu.nml:234
-"Split/com~b~ine..." = "Pisah/~g~abung..."
-# navigator/widgets/shell/main_menu/main_menu.nml:236
-"Cut the file into parts of a given size, or put a split file back together" = "Potong fail menjadi bahagian bersaiz tertentu, atau satukan kembali fail terpisah"
-# navigator/widgets/shell/main_menu/main_menu.nml:239
-"Compare fi~l~es..." = "Bandingkan ~f~ail..."
-# navigator/widgets/shell/main_menu/main_menu.nml:243, navigator/widgets/manager/panel/mouse.py:291
-"~M~ake directory" = "Cip~t~a direktori"
-# navigator/widgets/shell/main_menu/main_menu.nml:251, navigator/widgets/manager/panel/mouse.py:233
-"Restore from Tras~h~" = "Pulihkan dari Tong ~S~ampah"
-# navigator/widgets/shell/main_menu/main_menu.nml:254
-"Put the selected files back where they were deleted from" = "Kembalikan fail dipilih ke tempat asalnya sebelum dipadam"
-# navigator/widgets/shell/main_menu/main_menu.nml:256, navigator/widgets/manager/panel/mouse.py:259
-"File ~A~ttributes..." = "~A~tribut fail..."
-# navigator/widgets/shell/main_menu/main_menu.nml:258
-"Permissions, owner, group, dates, ACLs and extended attributes" = "Kebenaran, pemilik, kumpulan, tarikh, ACL dan atribut tambahan"
-# navigator/widgets/shell/main_menu/main_menu.nml:261
-"E~n~coding" = "Pe~n~gekodan"
-# navigator/widgets/shell/main_menu/main_menu.nml:263
-"UU encoding, checksums, encryption and text conversion" = "Pengekodan UU, checksum, penyulitan dan penukaran teks"
-# navigator/widgets/shell/main_menu/main_menu.nml:264
-"UU E~n~code..." = "~K~odkan UU..."
-# navigator/widgets/shell/main_menu/main_menu.nml:266
-"Encode the file as plain text, the old way of mailing files" = "Kodkan fail sebagai teks biasa, cara lama menghantar fail melalui e-mel"
-# navigator/widgets/shell/main_menu/main_menu.nml:267
-"~U~U Decode..." = "~N~yahkod UU..."
-# navigator/widgets/shell/main_menu/main_menu.nml:269
-"Decode the files UU-encoded in this file" = "Nyahkod fail yang dikodkan UU dalam fail ini"
-# navigator/widgets/shell/main_menu/main_menu.nml:273
-"Chec~k~sums" = "~C~hecksum"
-# navigator/widgets/shell/main_menu/main_menu.nml:275
-"~C~alculate..." = "~K~ira..."
-# navigator/widgets/shell/main_menu/main_menu.nml:277
-"Hash the tagged files and write their checksums to a list" = "Hash fail bertanda dan tulis checksumnya ke senarai"
-# navigator/widgets/shell/main_menu/main_menu.nml:278
-"~V~erify" = "~S~ahkan"
-# navigator/widgets/shell/main_menu/main_menu.nml:280
-"Hash the files a checksum list names again and check them" = "Hash lagi fail yang disebut senarai checksum dan semak"
-# navigator/widgets/shell/main_menu/main_menu.nml:283
-"Encr~y~ption" = "~P~enyulitan"
-# navigator/widgets/shell/main_menu/main_menu.nml:285
-"~E~ncrypt..." = "~S~ulitkan..."
-# navigator/widgets/shell/main_menu/main_menu.nml:287
-"Encrypt the tagged files with gpg or age, each beside itself" = "Sulitkan fail bertanda dengan gpg atau age, masing-masing di sebelahnya"
-# navigator/widgets/shell/main_menu/main_menu.nml:288
-"~D~ecrypt" = "~N~yahsulit"
-# navigator/widgets/shell/main_menu/main_menu.nml:290
-"Decrypt the tagged gpg or age files, each beside itself" = "Nyahsulit fail gpg atau age bertanda, masing-masing di sebelahnya"
-# navigator/widgets/shell/main_menu/main_menu.nml:294
-"Convert ~t~ext..." = "~T~ukar teks..."
-# navigator/widgets/shell/main_menu/main_menu.nml:296
-"Rewrite the tagged text files in another encoding or with other line endings" = "Tulis semula fail teks bertanda dengan pengekodan lain atau akhir baris lain"
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Delete single file" = "Padam satu fail"
-# navigator/widgets/shell/main_menu/main_menu.nml:299
-"Delete the file at the cursor, not the selection" = "Padam fail di kursor, bukan pilihan"
-# navigator/widgets/shell/main_menu/main_menu.nml:301
-"Execute ~O~S command" = "~J~alankan arahan OS"
-# navigator/widgets/shell/main_menu/main_menu.nml:303
-"Type a command in a box and run it" = "Taip arahan di kotak kemudian jalankan"
-# navigator/widgets/shell/main_menu/main_menu.nml:306
-"~D~isk" = "~C~akera"
-# navigator/widgets/shell/main_menu/main_menu.nml:309
-"The directory tree, volumes and the Trash" = "Pepohon direktori, volum dan Tong Sampah"
-# navigator/widgets/shell/main_menu/main_menu.nml:310
-"~D~irectory tree" = "~P~epohon direktori"
-# navigator/widgets/shell/main_menu/main_menu.nml:312, navigator/widgets/shell/volumes_window/volumes_window.nml:201
-"~V~olumes" = "~V~olum"
-# navigator/widgets/shell/main_menu/main_menu.nml:314
-"Disks and partitions: mount, unmount and eject them" = "Cakera dan partisyen: lekap, nyahlekap dan lentingkan"
-# navigator/widgets/shell/main_menu/main_menu.nml:318
-"~M~ount image" = "~L~ekap imej"
-# navigator/widgets/shell/main_menu/main_menu.nml:320
-"The .iso or .img at the cursor: attached read-only, mounted and opened" = "Fail .iso atau .img di kursor: dilampirkan baca sahaja, dilekapkan dan dibuka"
-# navigator/widgets/shell/main_menu/main_menu.nml:321
-"~U~nmount image" = "~N~yahlekap imej"
-# navigator/widgets/shell/main_menu/main_menu.nml:323
-"The disk image the panel is in, or at its cursor: unmounted and detached" = "Imej cakera tempat panel berada, atau di kursornya: dinyahlekap dan ditanggalkan"
-# navigator/widgets/shell/main_menu/main_menu.nml:325
-"Directory ~s~izes" = "~S~aiz direktori"
-# navigator/widgets/shell/main_menu/main_menu.nml:327
-"What takes the room under the panel's directory, biggest first" = "Apa yang memakan ruang di bawah direktori panel, terbesar dahulu"
-# navigator/widgets/shell/main_menu/main_menu.nml:331, navigator/widgets/manager/manager/navigation.py:335
-"~T~rash" = "~T~ong Sampah"
-# navigator/widgets/shell/main_menu/main_menu.nml:333
-"~E~mpty Trash" = "~K~osongkan Tong Sampah"
-# navigator/widgets/shell/main_menu/main_menu.nml:335, navigator/widgets/shell/root_mark.py:59
-"~U~tilities" = "~U~tiliti"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"Calculator, calendar, remote links, the user menu and histories" = "Kalkulator, kalendar, pautan jauh, menu pengguna dan sejarah"
-# navigator/widgets/shell/main_menu/main_menu.nml:339
-"S~y~stem Information" = "~M~aklumat Sistem"
-# navigator/widgets/shell/main_menu/main_menu.nml:344
-"~P~rocess list" = "Senarai pr~o~ses"
-# navigator/widgets/shell/main_menu/main_menu.nml:346
-"The running processes: sort them, see one, send it a signal" = "Proses yang berjalan: isih, lihat satu, hantarkan isyarat"
-# navigator/widgets/shell/main_menu/main_menu.nml:350, navigator/widgets/shell/service_window/service_window.nml:214
-"~S~ervices" = "Perkhi~d~matan"
-# navigator/widgets/shell/main_menu/main_menu.nml:352
-"The system's services: start, stop, enable them, follow their log" = "Perkhidmatan sistem: mula, hentikan, dayakan, ikuti log-nya"
-# navigator/widgets/shell/main_menu/main_menu.nml:356
-"System mo~n~itor" = "P~e~mantau sistem"
-# navigator/widgets/shell/main_menu/main_menu.nml:358
-"Each processor's load, the memory and the temperature sensors, read live" = "Beban setiap pemproses, memori dan penderia suhu, dibaca serta-merta"
-# navigator/widgets/shell/main_menu/main_menu.nml:364
-"Ca~l~endar" = "~K~alendar"
-# navigator/widgets/shell/main_menu/main_menu.nml:368
-"Pick a character to type where the cursor is" = "Pilih aksara untuk ditaip di kursor"
-# navigator/widgets/shell/main_menu/main_menu.nml:380
-"Lin~k~" = "P~a~utan"
-# navigator/widgets/shell/main_menu/main_menu.nml:383
-"A server, a share, a container or a phone: its files in the active panel" = "Pelayan, share, bekas atau telefon: failnya di panel aktif"
-# navigator/widgets/shell/main_menu/main_menu.nml:384
-"~S~SH (SFTP)..." = "~S~SH (SFTP)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:385
-"~F~TP..." = "~F~TP..."
-# navigator/widgets/shell/main_menu/main_menu.nml:386
-"S~M~B (Windows share)..." = "SMB (share ~W~indows)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:387
-"S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:389
-"~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:390
-"A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Telefon, share WebDAV, Google Drive: apa sahaja yang boleh dilekapkan desktop"
-# navigator/widgets/shell/main_menu/main_menu.nml:393, navigator/widgets/shell/main_menu/main_menu.nml:410
-"~D~ocker container..." = "~B~ekas Docker..."
-# navigator/widgets/shell/main_menu/main_menu.nml:394
-"A running container's files, through docker exec" = "Fail bekas yang berjalan, melalui docker exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:395, navigator/widgets/shell/main_menu/main_menu.nml:412
-"~P~odman container..." = "B~e~kas Podman..."
-# navigator/widgets/shell/main_menu/main_menu.nml:396
-"A running container's files, through podman exec" = "Fail bekas yang berjalan, melalui podman exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:397, navigator/widgets/shell/main_menu/main_menu.nml:414
-"~A~ndroid device (adb)..." = "~P~eranti Android (adb)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:398
-"A phone's or a tablet's files, over USB debugging" = "Fail telefon atau tablet, melalui USB debugging"
-# navigator/widgets/shell/main_menu/main_menu.nml:401
-"~r~clone remote..." = "~R~emote rclone..."
-# navigator/widgets/shell/main_menu/main_menu.nml:402
-"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox dan sekitar tujuh puluh lain, ditetapkan dengan rclone config"
-# navigator/widgets/shell/main_menu/main_menu.nml:404
-"Rem~o~te shell" = "S~h~ell jauh"
-# navigator/widgets/shell/main_menu/main_menu.nml:407
-"A shell on a server, in a container or on a phone, in a window" = "Shell di pelayan, di bekas atau di telefon, dalam tetingkap"
-# navigator/widgets/shell/main_menu/main_menu.nml:408
-"~S~SH..." = "~S~SH..."
-# navigator/widgets/shell/main_menu/main_menu.nml:409
-"A login shell on a server, ssh -t" = "Shell login di pelayan, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:411
-"A shell in a running container, docker exec -it" = "Shell di bekas yang berjalan, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:413
-"A shell in a running container, podman exec -it" = "Shell di bekas yang berjalan, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:415
-"A shell on a phone or a tablet, adb shell" = "Shell di telefon atau tablet, adb shell"
-# navigator/widgets/shell/main_menu/main_menu.nml:416
-"~D~isconnect" = "P~u~tuskan"
-# navigator/widgets/shell/main_menu/main_menu.nml:418
-"Close a connection; its panels go back to the disk" = "Tutup sambungan; panelnya kembali ke cakera"
-# navigator/widgets/shell/main_menu/main_menu.nml:421, navigator/widgets/shell/shell/links.py:547
-"Elevate ~r~oot access" = "~N~aikkan akses root"
-# navigator/widgets/shell/main_menu/main_menu.nml:424, navigator/widgets/shell/shell/links.py:548
-"Open root access now: the console's shell and a step refused permission run as root" = "Buka akses root sekarang: shell konsol dan langkah yang ditolak kebenarannya berjalan sebagai root"
-# navigator/widgets/shell/main_menu/main_menu.nml:425
-"Saved l~i~nks..." = "Pautan ~t~ersimpan..."
-# navigator/widgets/shell/main_menu/main_menu.nml:427
-"The saved connections: edit them, or connect to one" = "Sambungan tersimpan: sunting, atau sambungkan ke salah satunya"
-# navigator/widgets/shell/main_menu/main_menu.nml:429
-"Edi~t~ environment" = "Sunt~i~ng persekitaran"
-# navigator/widgets/shell/main_menu/main_menu.nml:431
-"Edit the environment variables commands run with" = "Sunting pembolehubah persekitaran tempat arahan berjalan"
-# navigator/widgets/shell/main_menu/main_menu.nml:432
-"~U~ser menu" = "Menu pen~g~guna"
-# navigator/widgets/shell/main_menu/main_menu.nml:434
-"Commands ~H~istory" = "Seja~r~ah Arahan"
-# navigator/widgets/shell/main_menu/main_menu.nml:437
-"Fu~z~zy history search..." = "~C~ari sejarah fuzzy..."
-# navigator/widgets/shell/main_menu/main_menu.nml:439
-"The commands typed, here and in the shell, searched by fzf" = "Arahan yang ditaip, di sini dan di shell, dicari dengan fzf"
-# navigator/widgets/shell/main_menu/main_menu.nml:440
-"File ~E~dit History" = "Sejarah Sunting ~F~ail"
-# navigator/widgets/shell/main_menu/main_menu.nml:442
-"File ~V~iew History" = "~S~ejarah Lihat Fail"
-# navigator/widgets/shell/main_menu/main_menu.nml:444
-"~M~anager" = "~P~engurus"
-# navigator/widgets/shell/main_menu/main_menu.nml:447
-"New file managers, swapping and hiding panels, bookmarks" = "Pengurus fail baharu, menukar dan menyembunyikan panel, tanda buku"
-# navigator/widgets/shell/main_menu/main_menu.nml:450
-"~S~wap panels" = "~T~ukar panel"
-# navigator/widgets/shell/main_menu/main_menu.nml:452
-"Show/hide ~l~eft panel" = "~P~aparkan/sembunyikan panel kiri"
-# navigator/widgets/shell/main_menu/main_menu.nml:454
-"Show/hide ~r~ight panel" = "Paparkan/~s~embunyikan panel kanan"
-# navigator/widgets/shell/main_menu/main_menu.nml:456
-"Show/hide inactive ~p~anel" = "P~a~parkan/sembunyikan panel pasif"
-# navigator/widgets/shell/main_menu/main_menu.nml:458
-"Hide the panel without the keyboard, or show it again" = "Sembunyikan panel yang tidak memegang papan kekunci, atau paparkan lagi"
-# navigator/widgets/shell/main_menu/main_menu.nml:461
-"~M~iller columns" = "~L~ajur Miller"
-# navigator/widgets/shell/main_menu/main_menu.nml:463
-"Browse in columns, each directory beside its parent" = "Jelajahi dalam lajur, setiap direktori di sebelah induknya"
-# navigator/widgets/shell/main_menu/main_menu.nml:465
-"Bookmarks le~f~t" = "Tanda buku ~k~iri"
-# navigator/widgets/shell/main_menu/main_menu.nml:467
-"Send the left panel to a bookmarked directory" = "Hantar panel kiri ke direktori bertanda buku"
-# navigator/widgets/shell/main_menu/main_menu.nml:468
-"Bookmarks rig~h~t" = "Ta~n~da buku kanan"
-# navigator/widgets/shell/main_menu/main_menu.nml:470
-"Send the right panel to a bookmarked directory" = "Hantar panel kanan ke direktori bertanda buku"
-# navigator/widgets/shell/main_menu/main_menu.nml:474
-"Settings, configuration files, the desktop and colours" = "Tetapan, fail konfigurasi, desktop dan warna"
-# navigator/widgets/shell/main_menu/main_menu.nml:477
-"Sett~i~ngs..." = "~T~etapan..."
-# navigator/widgets/shell/main_menu/main_menu.nml:478
-"Every setup page in one box, behind tabs" = "Semua halaman tetapan dalam satu kotak, di balik tab"
-# navigator/widgets/shell/main_menu/main_menu.nml:480
-"~C~onfiguration" = "~K~onfigurasi"
-# navigator/widgets/shell/main_menu/main_menu.nml:482
-"S~y~stem Setup..." = "~T~etapan Sistem..."
-# navigator/widgets/shell/main_menu/main_menu.nml:484
-"~S~tartup..." = "~M~ula..."
-# navigator/widgets/shell/main_menu/main_menu.nml:486
-"~I~nterface..." = "~A~ntara muka..."
-# navigator/widgets/shell/main_menu/main_menu.nml:488
-"~C~onfirmations..." = "~P~engesahan..."
-# navigator/widgets/shell/main_menu/main_menu.nml:491
-"Screen sa~v~ers..." = "Pe~n~yelamat skrin..."
-# navigator/widgets/shell/main_menu/main_menu.nml:493
-"C~o~untry support..." = "~S~okongan negara..."
-# navigator/widgets/shell/main_menu/main_menu.nml:495
-"Comm~u~nications..." = "~K~omunikasi..."
-# navigator/widgets/shell/main_menu/main_menu.nml:497
-"Settings for remote connections" = "Tetapan untuk sambungan jauh"
-# navigator/widgets/shell/main_menu/main_menu.nml:499
-"~E~ditor/Viewer..." = "~E~ditor/Pemapar..."
-# navigator/widgets/shell/main_menu/main_menu.nml:502
-"~K~ey bindings..." = "Kek~u~nci pintas..."
-# navigator/widgets/shell/main_menu/main_menu.nml:504
-"~F~ile Manager" = "Pen~g~urus Fail"
-# navigator/widgets/shell/main_menu/main_menu.nml:506
-"~S~etup..." = "~T~etapan..."
-# navigator/widgets/shell/main_menu/main_menu.nml:508
-"~I~nformation panel..." = "~P~anel maklumat..."
-# navigator/widgets/shell/main_menu/main_menu.nml:511
-"New Manager ~d~efaults..." = "~L~alai Pengurus baharu..."
-# navigator/widgets/shell/main_menu/main_menu.nml:514
-"~C~olumn defaults..." = "L~a~lai lajur..."
-# navigator/widgets/shell/main_menu/main_menu.nml:516
-"The columns a new panel shows" = "Lajur yang dipaparkan panel baharu"
-# navigator/widgets/shell/main_menu/main_menu.nml:517
-"~H~ighlight groups..." = "~K~umpulan serlahan..."
-# navigator/widgets/shell/main_menu/main_menu.nml:520
-"A~r~chives" = "~A~rkib"
-# navigator/widgets/shell/main_menu/main_menu.nml:522
-"Current archiver..." = "Pengarkib semasa..."
-# navigator/widgets/shell/main_menu/main_menu.nml:524
-"~Q~uick run file edit..." = "~S~unting fail quick run..."
-# navigator/widgets/shell/main_menu/main_menu.nml:526
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Sunting quickrun.ini: arahan yang dijalankan Ctrl+Shift+F1 sehingga F10"
-# navigator/widgets/shell/main_menu/main_menu.nml:527
-"E~x~tension file edit..." = "Sunting ~f~ail sambungan..."
-# navigator/widgets/shell/main_menu/main_menu.nml:529
-"Edit extensions.ini: what Enter runs for each kind of file" = "Sunting extensions.ini: yang dijalankan Enter untuk setiap jenis fail"
-# navigator/widgets/shell/main_menu/main_menu.nml:530
-"~H~ighlight file edit..." = "S~u~nting fail serlahan..."
-# navigator/widgets/shell/main_menu/main_menu.nml:532
-"Edit highlight.ini: which syntax colours which file" = "Sunting highlight.ini: sintaks mana mewarnai fail mana"
-# navigator/widgets/shell/main_menu/main_menu.nml:533
-"Macro file e~d~it..." = "Su~n~ting fail makro..."
-# navigator/widgets/shell/main_menu/main_menu.nml:535
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Sunting macros.ini: makro editor, ditawarkan Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:536
-"~G~lobal menu definition..." = "~D~efinisi menu global..."
-# navigator/widgets/shell/main_menu/main_menu.nml:538
-"Edit the F2 user menu used everywhere" = "Sunting menu pengguna F2 yang digunakan di mana sahaja"
-# navigator/widgets/shell/main_menu/main_menu.nml:539
-"Local ~m~enu definition..." = "Def~i~nisi menu setempat..."
-# navigator/widgets/shell/main_menu/main_menu.nml:541
-"Edit this directory's own F2 user menu" = "Sunting menu pengguna F2 milik direktori ini"
-# navigator/widgets/shell/main_menu/main_menu.nml:542
-"~V~iewers..." = "Pemapa~r~..."
-# navigator/widgets/shell/main_menu/main_menu.nml:544
-"Edit viewers.ini: the external viewer for each kind of file" = "Sunting viewers.ini: pemapar luaran untuk setiap jenis fail"
-# navigator/widgets/shell/main_menu/main_menu.nml:545
-"~E~ditors..." = "~E~ditor..."
-# navigator/widgets/shell/main_menu/main_menu.nml:547
-"Edit editors.ini: the external editor for each kind of file" = "Sunting editors.ini: editor luaran untuk setiap jenis fail"
-# navigator/widgets/shell/main_menu/main_menu.nml:549
-"~S~ave desktop" = "Simpan deskt~o~p"
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"Keep the open windows, to have them back later" = "Simpan tetingkap yang terbuka, untuk dibuka lagi nanti"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"~L~oad desktop" = "~M~uat desktop"
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Replace these windows with the ones last saved" = "Ganti tetingkap ini dengan yang terakhir disimpan"
-# navigator/widgets/shell/main_menu/main_menu.nml:556
-"C~o~lors..." = "~W~arna..."
-# navigator/widgets/shell/main_menu/main_menu.nml:558
-"S~t~ore palette" = "Simpan pa~l~et"
-# navigator/widgets/shell/main_menu/main_menu.nml:560
-"Save the colours as a theme of your own" = "Simpan warna sebagai tema anda sendiri"
-# navigator/widgets/shell/main_menu/main_menu.nml:561
-"Lo~a~d palette" = "Muat ~p~alet"
-# navigator/widgets/shell/main_menu/main_menu.nml:563
-"Use colours saved in a file" = "Guna warna yang disimpan di fail"
-# navigator/widgets/shell/main_menu/main_menu.nml:564
-"~W~indow" = "~T~etingkap"
-# navigator/widgets/shell/main_menu/main_menu.nml:567
-"Arrange, switch between and close windows" = "Susun, bertukar antara dan tutup tetingkap"
-# navigator/widgets/shell/main_menu/main_menu.nml:568
-"~T~ile" = "~J~ubin"
-# navigator/widgets/shell/main_menu/main_menu.nml:570
-"C~a~scade" = "~L~ata"
-# navigator/widgets/shell/main_menu/main_menu.nml:576
-"Open another window on this editor's text" = "Buka tetingkap lain pada teks editor ini"
-# navigator/widgets/shell/main_menu/main_menu.nml:577
-"Cl~o~se all" = "T~u~tup semua"
-# navigator/widgets/shell/main_menu/main_menu.nml:580
-"~S~ize/Move" = "~S~aiz/Alih"
-# navigator/widgets/shell/main_menu/main_menu.nml:582
-"Move and size the window with the keyboard" = "Alihkan dan ubah saiz tetingkap dengan papan kekunci"
-# navigator/widgets/shell/main_menu/main_menu.nml:583
-"~Z~oom" = "~Z~um"
-# navigator/widgets/shell/main_menu/main_menu.nml:585
-"~N~ext" = "S~e~terusnya"
-# navigator/widgets/shell/main_menu/main_menu.nml:587
-"~P~revious" = "Se~b~elumnya"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
+"Pro~j~ects" = "Projek"
+# navigator/widgets/shell/main_menu/main_menu.nml:144
+"Open a folder as a project: its tree, and its files in tabs" = "Buka folder sebagai projek: pepohonnya, dan failnya dalam tab"
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:602
 "~L~ist..." = "Se~n~arai..."
-# navigator/widgets/shell/main_menu/main_menu.nml:594
+# navigator/widgets/shell/main_menu/main_menu.nml:147
+"The projects opened before, newest first" = "Projek yang dibuka sebelum ini, terbaharu dahulu"
+# navigator/widgets/shell/main_menu/main_menu.nml:149
+"Open ~w~ith..." = "~B~uka dengan..."
+# navigator/widgets/shell/main_menu/main_menu.nml:151
+"Open the file in a desktop application chosen from a list" = "Buka fail di aplikasi desktop yang dipilih dari senarai"
+# navigator/widgets/shell/main_menu/main_menu.nml:156
+"Replace in files..." = "Ganti di fail..."
+# navigator/widgets/shell/main_menu/main_menu.nml:158
+"Find files holding a text and replace it in them, file by file" = "Cari fail yang mengandungi teks dan ganti teks itu, fail demi fail"
+# navigator/widgets/shell/main_menu/main_menu.nml:159, navigator/widgets/manager/panel/mouse.py:247
+"~C~opy..." = "Sal~i~n..."
+# navigator/widgets/shell/main_menu/main_menu.nml:161, navigator/widgets/manager/panel/mouse.py:248
+"~R~ename/Move..." = "Namakan semula/Ali~h~..."
+# navigator/widgets/shell/main_menu/main_menu.nml:165
+"Rename ~t~ools" = "Alat na~m~akan semula"
+# navigator/widgets/shell/main_menu/main_menu.nml:168
+"Quick rename and multi-rename" = "Namakan semula pantas dan namakan semula pukal"
+# navigator/widgets/shell/main_menu/main_menu.nml:171
+"~Q~uick rename..." = "~N~amakan semula pantas..."
+# navigator/widgets/shell/main_menu/main_menu.nml:173
+"Rename the file at the cursor in a small box" = "Namakan semula fail di kursor dalam kotak kecil"
+# navigator/widgets/shell/main_menu/main_menu.nml:176
+"M~u~lti-rename..." = "Namakan ~s~emula pukal..."
+# navigator/widgets/shell/main_menu/main_menu.nml:178
+"Rename the tagged files by a pattern" = "Namakan semula fail bertanda menurut pola"
+# navigator/widgets/shell/main_menu/main_menu.nml:181
+"Select ~b~ad names" = "~P~ilih nama buruk"
+# navigator/widgets/shell/main_menu/main_menu.nml:183
+"Tag names that are not UTF-8 or NFC, hold control characters or differ only by case" = "Tandai nama yang bukan UTF-8 atau NFC, mengandungi aksara kawalan atau hanya beza huruf besar-kecil"
+# navigator/widgets/shell/main_menu/main_menu.nml:185
+"~U~ndo file operation" = "Buat asal ~o~perasi fail"
+# navigator/widgets/shell/main_menu/main_menu.nml:187
+"Take back the last copy, move, rename, delete to Trash or new directory" = "Batalkan salinan, pengalihan, penamaan semula, pembuangan ke Tong Sampah atau direktori baharu yang terakhir"
+# navigator/widgets/shell/main_menu/main_menu.nml:191
+"Arch~i~ve" = "A~r~kib"
+# navigator/widgets/shell/main_menu/main_menu.nml:193
+"Open, create, extract and test archives" = "Buka, cipta, ekstrak dan uji arkib"
+# navigator/widgets/shell/main_menu/main_menu.nml:197
+"~O~pen archive" = "~B~uka arkib"
+# navigator/widgets/shell/main_menu/main_menu.nml:199
+"Open the file at the cursor as an archive, whatever its name" = "Buka fail di kursor sebagai arkib, apa-apa namanya"
+# navigator/widgets/shell/main_menu/main_menu.nml:203
+"Create arch~i~ve..." = "~C~ipta arkib..."
+# navigator/widgets/shell/main_menu/main_menu.nml:205
+"Ex~t~ract archive..." = "~E~kstrak arkib..."
+# navigator/widgets/shell/main_menu/main_menu.nml:210, navigator/widgets/manager/panel/mouse.py:272
+"E~x~tract to..." = "Ekstrak ~k~e..."
+# navigator/widgets/shell/main_menu/main_menu.nml:212, navigator/widgets/manager/manager/archives.py:257
+"Test archive" = "Uji arkib"
+# navigator/widgets/shell/main_menu/main_menu.nml:214
+"Read the archive through and check it for errors" = "Baca seluruh arkib dan semak ralatnya"
+# navigator/widgets/shell/main_menu/main_menu.nml:218
+"Link~s~" = "~P~autan"
+# navigator/widgets/shell/main_menu/main_menu.nml:221
+"Create ~l~ink..." = "~C~ipta pautan..."
+# navigator/widgets/shell/main_menu/main_menu.nml:222
+"Make a symbolic or hard link to each selected file" = "Cipta pautan simbolik atau keras ke setiap fail dipilih"
+# navigator/widgets/shell/main_menu/main_menu.nml:224
+"~E~dit link target..." = "~S~unting destinasi pautan..."
+# navigator/widgets/shell/main_menu/main_menu.nml:226
+"Change what the selected links point at" = "Ubah destinasi pautan dipilih"
+# navigator/widgets/shell/main_menu/main_menu.nml:227
+"Make ~r~elative" = "~J~adikan relatif"
+# navigator/widgets/shell/main_menu/main_menu.nml:229
+"Rewrite each selected link's target relative to the link" = "Tulis semula destinasi setiap pautan dipilih relatif terhadap pautan"
+# navigator/widgets/shell/main_menu/main_menu.nml:230
+"Make ~a~bsolute" = "Jadikan ~a~bsolut"
+# navigator/widgets/shell/main_menu/main_menu.nml:232
+"Rewrite each selected link's target as a full path" = "Tulis semula destinasi setiap pautan dipilih sebagai laluan lengkap"
+# navigator/widgets/shell/main_menu/main_menu.nml:234
+"Select ~b~roken links" = "~P~ilih pautan rosak"
+# navigator/widgets/shell/main_menu/main_menu.nml:236
+"Tag every link here that points nowhere" = "Tandai setiap pautan di sini yang tidak menunjuk ke mana pun"
+# navigator/widgets/shell/main_menu/main_menu.nml:238
+"Show ~h~ard links" = "Paparkan pautan ~k~eras"
+# navigator/widgets/shell/main_menu/main_menu.nml:240
+"List every name the file at the cursor has on its file system" = "Senarai setiap nama fail di kursor di sistem failnya"
+# navigator/widgets/shell/main_menu/main_menu.nml:244
+"Split/com~b~ine..." = "Pisah/~g~abung..."
+# navigator/widgets/shell/main_menu/main_menu.nml:246
+"Cut the file into parts of a given size, or put a split file back together" = "Potong fail menjadi bahagian bersaiz tertentu, atau satukan kembali fail terpisah"
+# navigator/widgets/shell/main_menu/main_menu.nml:249
+"Compare fi~l~es..." = "Bandingkan ~f~ail..."
+# navigator/widgets/shell/main_menu/main_menu.nml:253, navigator/widgets/manager/panel/mouse.py:291
+"~M~ake directory" = "Cip~t~a direktori"
+# navigator/widgets/shell/main_menu/main_menu.nml:261, navigator/widgets/manager/panel/mouse.py:233
+"Restore from Tras~h~" = "Pulihkan dari Tong ~S~ampah"
+# navigator/widgets/shell/main_menu/main_menu.nml:264
+"Put the selected files back where they were deleted from" = "Kembalikan fail dipilih ke tempat asalnya sebelum dipadam"
+# navigator/widgets/shell/main_menu/main_menu.nml:266, navigator/widgets/manager/panel/mouse.py:259
+"File ~A~ttributes..." = "~A~tribut fail..."
+# navigator/widgets/shell/main_menu/main_menu.nml:268
+"Permissions, owner, group, dates, ACLs and extended attributes" = "Kebenaran, pemilik, kumpulan, tarikh, ACL dan atribut tambahan"
+# navigator/widgets/shell/main_menu/main_menu.nml:271
+"E~n~coding" = "Pe~n~gekodan"
+# navigator/widgets/shell/main_menu/main_menu.nml:273
+"UU encoding, checksums, encryption and text conversion" = "Pengekodan UU, checksum, penyulitan dan penukaran teks"
+# navigator/widgets/shell/main_menu/main_menu.nml:274
+"UU E~n~code..." = "~K~odkan UU..."
+# navigator/widgets/shell/main_menu/main_menu.nml:276
+"Encode the file as plain text, the old way of mailing files" = "Kodkan fail sebagai teks biasa, cara lama menghantar fail melalui e-mel"
+# navigator/widgets/shell/main_menu/main_menu.nml:277
+"~U~U Decode..." = "~N~yahkod UU..."
+# navigator/widgets/shell/main_menu/main_menu.nml:279
+"Decode the files UU-encoded in this file" = "Nyahkod fail yang dikodkan UU dalam fail ini"
+# navigator/widgets/shell/main_menu/main_menu.nml:283
+"Chec~k~sums" = "~C~hecksum"
+# navigator/widgets/shell/main_menu/main_menu.nml:285
+"~C~alculate..." = "~K~ira..."
+# navigator/widgets/shell/main_menu/main_menu.nml:287
+"Hash the tagged files and write their checksums to a list" = "Hash fail bertanda dan tulis checksumnya ke senarai"
+# navigator/widgets/shell/main_menu/main_menu.nml:288
+"~V~erify" = "~S~ahkan"
+# navigator/widgets/shell/main_menu/main_menu.nml:290
+"Hash the files a checksum list names again and check them" = "Hash lagi fail yang disebut senarai checksum dan semak"
+# navigator/widgets/shell/main_menu/main_menu.nml:293
+"Encr~y~ption" = "~P~enyulitan"
+# navigator/widgets/shell/main_menu/main_menu.nml:295
+"~E~ncrypt..." = "~S~ulitkan..."
+# navigator/widgets/shell/main_menu/main_menu.nml:297
+"Encrypt the tagged files with gpg or age, each beside itself" = "Sulitkan fail bertanda dengan gpg atau age, masing-masing di sebelahnya"
+# navigator/widgets/shell/main_menu/main_menu.nml:298
+"~D~ecrypt" = "~N~yahsulit"
+# navigator/widgets/shell/main_menu/main_menu.nml:300
+"Decrypt the tagged gpg or age files, each beside itself" = "Nyahsulit fail gpg atau age bertanda, masing-masing di sebelahnya"
+# navigator/widgets/shell/main_menu/main_menu.nml:304
+"Convert ~t~ext..." = "~T~ukar teks..."
+# navigator/widgets/shell/main_menu/main_menu.nml:306
+"Rewrite the tagged text files in another encoding or with other line endings" = "Tulis semula fail teks bertanda dengan pengekodan lain atau akhir baris lain"
+# navigator/widgets/shell/main_menu/main_menu.nml:307
+"Delete single file" = "Padam satu fail"
+# navigator/widgets/shell/main_menu/main_menu.nml:309
+"Delete the file at the cursor, not the selection" = "Padam fail di kursor, bukan pilihan"
+# navigator/widgets/shell/main_menu/main_menu.nml:311
+"Execute ~O~S command" = "~J~alankan arahan OS"
+# navigator/widgets/shell/main_menu/main_menu.nml:313
+"Type a command in a box and run it" = "Taip arahan di kotak kemudian jalankan"
+# navigator/widgets/shell/main_menu/main_menu.nml:316
+"~D~isk" = "~C~akera"
+# navigator/widgets/shell/main_menu/main_menu.nml:319
+"The directory tree, volumes and the Trash" = "Pepohon direktori, volum dan Tong Sampah"
+# navigator/widgets/shell/main_menu/main_menu.nml:320
+"~D~irectory tree" = "~P~epohon direktori"
+# navigator/widgets/shell/main_menu/main_menu.nml:322, navigator/widgets/shell/volumes_window/volumes_window.nml:201
+"~V~olumes" = "~V~olum"
+# navigator/widgets/shell/main_menu/main_menu.nml:324
+"Disks and partitions: mount, unmount and eject them" = "Cakera dan partisyen: lekap, nyahlekap dan lentingkan"
+# navigator/widgets/shell/main_menu/main_menu.nml:328
+"~M~ount image" = "~L~ekap imej"
+# navigator/widgets/shell/main_menu/main_menu.nml:330
+"The .iso or .img at the cursor: attached read-only, mounted and opened" = "Fail .iso atau .img di kursor: dilampirkan baca sahaja, dilekapkan dan dibuka"
+# navigator/widgets/shell/main_menu/main_menu.nml:331
+"~U~nmount image" = "~N~yahlekap imej"
+# navigator/widgets/shell/main_menu/main_menu.nml:333
+"The disk image the panel is in, or at its cursor: unmounted and detached" = "Imej cakera tempat panel berada, atau di kursornya: dinyahlekap dan ditanggalkan"
+# navigator/widgets/shell/main_menu/main_menu.nml:335
+"Directory ~s~izes" = "~S~aiz direktori"
+# navigator/widgets/shell/main_menu/main_menu.nml:337
+"What takes the room under the panel's directory, biggest first" = "Apa yang memakan ruang di bawah direktori panel, terbesar dahulu"
+# navigator/widgets/shell/main_menu/main_menu.nml:341, navigator/widgets/manager/manager/navigation.py:335
+"~T~rash" = "~T~ong Sampah"
+# navigator/widgets/shell/main_menu/main_menu.nml:343
+"~E~mpty Trash" = "~K~osongkan Tong Sampah"
+# navigator/widgets/shell/main_menu/main_menu.nml:345, navigator/widgets/shell/root_mark.py:59
+"~U~tilities" = "~U~tiliti"
+# navigator/widgets/shell/main_menu/main_menu.nml:348
+"Calculator, calendar, remote links, the user menu and histories" = "Kalkulator, kalendar, pautan jauh, menu pengguna dan sejarah"
+# navigator/widgets/shell/main_menu/main_menu.nml:349
+"S~y~stem Information" = "~M~aklumat Sistem"
+# navigator/widgets/shell/main_menu/main_menu.nml:354
+"~P~rocess list" = "Senarai pr~o~ses"
+# navigator/widgets/shell/main_menu/main_menu.nml:356
+"The running processes: sort them, see one, send it a signal" = "Proses yang berjalan: isih, lihat satu, hantarkan isyarat"
+# navigator/widgets/shell/main_menu/main_menu.nml:360, navigator/widgets/shell/service_window/service_window.nml:214
+"~S~ervices" = "Perkhi~d~matan"
+# navigator/widgets/shell/main_menu/main_menu.nml:362
+"The system's services: start, stop, enable them, follow their log" = "Perkhidmatan sistem: mula, hentikan, dayakan, ikuti log-nya"
+# navigator/widgets/shell/main_menu/main_menu.nml:366
+"System mo~n~itor" = "P~e~mantau sistem"
+# navigator/widgets/shell/main_menu/main_menu.nml:368
+"Each processor's load, the memory and the temperature sensors, read live" = "Beban setiap pemproses, memori dan penderia suhu, dibaca serta-merta"
+# navigator/widgets/shell/main_menu/main_menu.nml:374
+"Ca~l~endar" = "~K~alendar"
+# navigator/widgets/shell/main_menu/main_menu.nml:378
+"Pick a character to type where the cursor is" = "Pilih aksara untuk ditaip di kursor"
+# navigator/widgets/shell/main_menu/main_menu.nml:390
+"Lin~k~" = "P~a~utan"
+# navigator/widgets/shell/main_menu/main_menu.nml:393
+"A server, a share, a container or a phone: its files in the active panel" = "Pelayan, share, bekas atau telefon: failnya di panel aktif"
+# navigator/widgets/shell/main_menu/main_menu.nml:394
+"~S~SH (SFTP)..." = "~S~SH (SFTP)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:395
+"~F~TP..." = "~F~TP..."
+# navigator/widgets/shell/main_menu/main_menu.nml:396
+"S~M~B (Windows share)..." = "SMB (share ~W~indows)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:397
+"S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:399
+"~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:400
+"A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Telefon, share WebDAV, Google Drive: apa sahaja yang boleh dilekapkan desktop"
+# navigator/widgets/shell/main_menu/main_menu.nml:403, navigator/widgets/shell/main_menu/main_menu.nml:420
+"~D~ocker container..." = "~B~ekas Docker..."
+# navigator/widgets/shell/main_menu/main_menu.nml:404
+"A running container's files, through docker exec" = "Fail bekas yang berjalan, melalui docker exec"
+# navigator/widgets/shell/main_menu/main_menu.nml:405, navigator/widgets/shell/main_menu/main_menu.nml:422
+"~P~odman container..." = "B~e~kas Podman..."
+# navigator/widgets/shell/main_menu/main_menu.nml:406
+"A running container's files, through podman exec" = "Fail bekas yang berjalan, melalui podman exec"
+# navigator/widgets/shell/main_menu/main_menu.nml:407, navigator/widgets/shell/main_menu/main_menu.nml:424
+"~A~ndroid device (adb)..." = "~P~eranti Android (adb)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:408
+"A phone's or a tablet's files, over USB debugging" = "Fail telefon atau tablet, melalui USB debugging"
+# navigator/widgets/shell/main_menu/main_menu.nml:411
+"~r~clone remote..." = "~R~emote rclone..."
+# navigator/widgets/shell/main_menu/main_menu.nml:412
+"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox dan sekitar tujuh puluh lain, ditetapkan dengan rclone config"
+# navigator/widgets/shell/main_menu/main_menu.nml:414
+"Rem~o~te shell" = "S~h~ell jauh"
+# navigator/widgets/shell/main_menu/main_menu.nml:417
+"A shell on a server, in a container or on a phone, in a window" = "Shell di pelayan, di bekas atau di telefon, dalam tetingkap"
+# navigator/widgets/shell/main_menu/main_menu.nml:418
+"~S~SH..." = "~S~SH..."
+# navigator/widgets/shell/main_menu/main_menu.nml:419
+"A login shell on a server, ssh -t" = "Shell login di pelayan, ssh -t"
+# navigator/widgets/shell/main_menu/main_menu.nml:421
+"A shell in a running container, docker exec -it" = "Shell di bekas yang berjalan, docker exec -it"
+# navigator/widgets/shell/main_menu/main_menu.nml:423
+"A shell in a running container, podman exec -it" = "Shell di bekas yang berjalan, podman exec -it"
+# navigator/widgets/shell/main_menu/main_menu.nml:425
+"A shell on a phone or a tablet, adb shell" = "Shell di telefon atau tablet, adb shell"
+# navigator/widgets/shell/main_menu/main_menu.nml:426
+"~D~isconnect" = "P~u~tuskan"
+# navigator/widgets/shell/main_menu/main_menu.nml:428
+"Close a connection; its panels go back to the disk" = "Tutup sambungan; panelnya kembali ke cakera"
+# navigator/widgets/shell/main_menu/main_menu.nml:431, navigator/widgets/shell/shell/links.py:547
+"Elevate ~r~oot access" = "~N~aikkan akses root"
+# navigator/widgets/shell/main_menu/main_menu.nml:434, navigator/widgets/shell/shell/links.py:548
+"Open root access now: the console's shell and a step refused permission run as root" = "Buka akses root sekarang: shell konsol dan langkah yang ditolak kebenarannya berjalan sebagai root"
+# navigator/widgets/shell/main_menu/main_menu.nml:435
+"Saved l~i~nks..." = "Pautan ~t~ersimpan..."
+# navigator/widgets/shell/main_menu/main_menu.nml:437
+"The saved connections: edit them, or connect to one" = "Sambungan tersimpan: sunting, atau sambungkan ke salah satunya"
+# navigator/widgets/shell/main_menu/main_menu.nml:439
+"Edi~t~ environment" = "Sunt~i~ng persekitaran"
+# navigator/widgets/shell/main_menu/main_menu.nml:441
+"Edit the environment variables commands run with" = "Sunting pembolehubah persekitaran tempat arahan berjalan"
+# navigator/widgets/shell/main_menu/main_menu.nml:442
+"~U~ser menu" = "Menu pen~g~guna"
+# navigator/widgets/shell/main_menu/main_menu.nml:444
+"Commands ~H~istory" = "Seja~r~ah Arahan"
+# navigator/widgets/shell/main_menu/main_menu.nml:447
+"Fu~z~zy history search..." = "~C~ari sejarah fuzzy..."
+# navigator/widgets/shell/main_menu/main_menu.nml:449
+"The commands typed, here and in the shell, searched by fzf" = "Arahan yang ditaip, di sini dan di shell, dicari dengan fzf"
+# navigator/widgets/shell/main_menu/main_menu.nml:450
+"File ~E~dit History" = "Sejarah Sunting ~F~ail"
+# navigator/widgets/shell/main_menu/main_menu.nml:452
+"File ~V~iew History" = "~S~ejarah Lihat Fail"
+# navigator/widgets/shell/main_menu/main_menu.nml:454
+"~M~anager" = "~P~engurus"
+# navigator/widgets/shell/main_menu/main_menu.nml:457
+"New file managers, swapping and hiding panels, bookmarks" = "Pengurus fail baharu, menukar dan menyembunyikan panel, tanda buku"
+# navigator/widgets/shell/main_menu/main_menu.nml:460
+"~S~wap panels" = "~T~ukar panel"
+# navigator/widgets/shell/main_menu/main_menu.nml:462
+"Show/hide ~l~eft panel" = "~P~aparkan/sembunyikan panel kiri"
+# navigator/widgets/shell/main_menu/main_menu.nml:464
+"Show/hide ~r~ight panel" = "Paparkan/~s~embunyikan panel kanan"
+# navigator/widgets/shell/main_menu/main_menu.nml:466
+"Show/hide inactive ~p~anel" = "P~a~parkan/sembunyikan panel pasif"
+# navigator/widgets/shell/main_menu/main_menu.nml:468
+"Hide the panel without the keyboard, or show it again" = "Sembunyikan panel yang tidak memegang papan kekunci, atau paparkan lagi"
+# navigator/widgets/shell/main_menu/main_menu.nml:471
+"~M~iller columns" = "~L~ajur Miller"
+# navigator/widgets/shell/main_menu/main_menu.nml:473
+"Browse in columns, each directory beside its parent" = "Jelajahi dalam lajur, setiap direktori di sebelah induknya"
+# navigator/widgets/shell/main_menu/main_menu.nml:475
+"Bookmarks le~f~t" = "Tanda buku ~k~iri"
+# navigator/widgets/shell/main_menu/main_menu.nml:477
+"Send the left panel to a bookmarked directory" = "Hantar panel kiri ke direktori bertanda buku"
+# navigator/widgets/shell/main_menu/main_menu.nml:478
+"Bookmarks rig~h~t" = "Ta~n~da buku kanan"
+# navigator/widgets/shell/main_menu/main_menu.nml:480
+"Send the right panel to a bookmarked directory" = "Hantar panel kanan ke direktori bertanda buku"
+# navigator/widgets/shell/main_menu/main_menu.nml:484
+"Settings, configuration files, the desktop and colours" = "Tetapan, fail konfigurasi, desktop dan warna"
+# navigator/widgets/shell/main_menu/main_menu.nml:487
+"Sett~i~ngs..." = "~T~etapan..."
+# navigator/widgets/shell/main_menu/main_menu.nml:488
+"Every setup page in one box, behind tabs" = "Semua halaman tetapan dalam satu kotak, di balik tab"
+# navigator/widgets/shell/main_menu/main_menu.nml:490
+"~C~onfiguration" = "~K~onfigurasi"
+# navigator/widgets/shell/main_menu/main_menu.nml:492
+"S~y~stem Setup..." = "~T~etapan Sistem..."
+# navigator/widgets/shell/main_menu/main_menu.nml:494
+"~S~tartup..." = "~M~ula..."
+# navigator/widgets/shell/main_menu/main_menu.nml:496
+"~I~nterface..." = "~A~ntara muka..."
+# navigator/widgets/shell/main_menu/main_menu.nml:498
+"~C~onfirmations..." = "~P~engesahan..."
+# navigator/widgets/shell/main_menu/main_menu.nml:501
+"Screen sa~v~ers..." = "Pe~n~yelamat skrin..."
+# navigator/widgets/shell/main_menu/main_menu.nml:503
+"C~o~untry support..." = "~S~okongan negara..."
+# navigator/widgets/shell/main_menu/main_menu.nml:505
+"Comm~u~nications..." = "~K~omunikasi..."
+# navigator/widgets/shell/main_menu/main_menu.nml:507
+"Settings for remote connections" = "Tetapan untuk sambungan jauh"
+# navigator/widgets/shell/main_menu/main_menu.nml:509
+"~E~ditor/Viewer..." = "~E~ditor/Pemapar..."
+# navigator/widgets/shell/main_menu/main_menu.nml:512
+"~K~ey bindings..." = "Kek~u~nci pintas..."
+# navigator/widgets/shell/main_menu/main_menu.nml:514
+"~F~ile Manager" = "Pen~g~urus Fail"
+# navigator/widgets/shell/main_menu/main_menu.nml:516
+"~S~etup..." = "~T~etapan..."
+# navigator/widgets/shell/main_menu/main_menu.nml:518
+"~I~nformation panel..." = "~P~anel maklumat..."
+# navigator/widgets/shell/main_menu/main_menu.nml:521
+"New Manager ~d~efaults..." = "~L~alai Pengurus baharu..."
+# navigator/widgets/shell/main_menu/main_menu.nml:524
+"~C~olumn defaults..." = "L~a~lai lajur..."
+# navigator/widgets/shell/main_menu/main_menu.nml:526
+"The columns a new panel shows" = "Lajur yang dipaparkan panel baharu"
+# navigator/widgets/shell/main_menu/main_menu.nml:527
+"~H~ighlight groups..." = "~K~umpulan serlahan..."
+# navigator/widgets/shell/main_menu/main_menu.nml:530
+"A~r~chives" = "~A~rkib"
+# navigator/widgets/shell/main_menu/main_menu.nml:532
+"Current archiver..." = "Pengarkib semasa..."
+# navigator/widgets/shell/main_menu/main_menu.nml:534
+"~Q~uick run file edit..." = "~S~unting fail quick run..."
+# navigator/widgets/shell/main_menu/main_menu.nml:536
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Sunting quickrun.ini: arahan yang dijalankan Ctrl+Shift+F1 sehingga F10"
+# navigator/widgets/shell/main_menu/main_menu.nml:537
+"E~x~tension file edit..." = "Sunting ~f~ail sambungan..."
+# navigator/widgets/shell/main_menu/main_menu.nml:539
+"Edit extensions.ini: what Enter runs for each kind of file" = "Sunting extensions.ini: yang dijalankan Enter untuk setiap jenis fail"
+# navigator/widgets/shell/main_menu/main_menu.nml:540
+"~H~ighlight file edit..." = "S~u~nting fail serlahan..."
+# navigator/widgets/shell/main_menu/main_menu.nml:542
+"Edit highlight.ini: which syntax colours which file" = "Sunting highlight.ini: sintaks mana mewarnai fail mana"
+# navigator/widgets/shell/main_menu/main_menu.nml:543
+"Macro file e~d~it..." = "Su~n~ting fail makro..."
+# navigator/widgets/shell/main_menu/main_menu.nml:545
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Sunting macros.ini: makro editor, ditawarkan Ctrl+J 0"
+# navigator/widgets/shell/main_menu/main_menu.nml:546
+"~G~lobal menu definition..." = "~D~efinisi menu global..."
+# navigator/widgets/shell/main_menu/main_menu.nml:548
+"Edit the F2 user menu used everywhere" = "Sunting menu pengguna F2 yang digunakan di mana sahaja"
+# navigator/widgets/shell/main_menu/main_menu.nml:549
+"Local ~m~enu definition..." = "Def~i~nisi menu setempat..."
+# navigator/widgets/shell/main_menu/main_menu.nml:551
+"Edit this directory's own F2 user menu" = "Sunting menu pengguna F2 milik direktori ini"
+# navigator/widgets/shell/main_menu/main_menu.nml:552
+"~V~iewers..." = "Pemapa~r~..."
+# navigator/widgets/shell/main_menu/main_menu.nml:554
+"Edit viewers.ini: the external viewer for each kind of file" = "Sunting viewers.ini: pemapar luaran untuk setiap jenis fail"
+# navigator/widgets/shell/main_menu/main_menu.nml:555
+"~E~ditors..." = "~E~ditor..."
+# navigator/widgets/shell/main_menu/main_menu.nml:557
+"Edit editors.ini: the external editor for each kind of file" = "Sunting editors.ini: editor luaran untuk setiap jenis fail"
+# navigator/widgets/shell/main_menu/main_menu.nml:559
+"~S~ave desktop" = "Simpan deskt~o~p"
+# navigator/widgets/shell/main_menu/main_menu.nml:561
+"Keep the open windows, to have them back later" = "Simpan tetingkap yang terbuka, untuk dibuka lagi nanti"
+# navigator/widgets/shell/main_menu/main_menu.nml:562
+"~L~oad desktop" = "~M~uat desktop"
+# navigator/widgets/shell/main_menu/main_menu.nml:564
+"Replace these windows with the ones last saved" = "Ganti tetingkap ini dengan yang terakhir disimpan"
+# navigator/widgets/shell/main_menu/main_menu.nml:566
+"C~o~lors..." = "~W~arna..."
+# navigator/widgets/shell/main_menu/main_menu.nml:568
+"S~t~ore palette" = "Simpan pa~l~et"
+# navigator/widgets/shell/main_menu/main_menu.nml:570
+"Save the colours as a theme of your own" = "Simpan warna sebagai tema anda sendiri"
+# navigator/widgets/shell/main_menu/main_menu.nml:571
+"Lo~a~d palette" = "Muat ~p~alet"
+# navigator/widgets/shell/main_menu/main_menu.nml:573
+"Use colours saved in a file" = "Guna warna yang disimpan di fail"
+# navigator/widgets/shell/main_menu/main_menu.nml:574
+"~W~indow" = "~T~etingkap"
+# navigator/widgets/shell/main_menu/main_menu.nml:577
+"Arrange, switch between and close windows" = "Susun, bertukar antara dan tutup tetingkap"
+# navigator/widgets/shell/main_menu/main_menu.nml:578
+"~T~ile" = "~J~ubin"
+# navigator/widgets/shell/main_menu/main_menu.nml:580
+"C~a~scade" = "~L~ata"
+# navigator/widgets/shell/main_menu/main_menu.nml:586
+"Open another window on this editor's text" = "Buka tetingkap lain pada teks editor ini"
+# navigator/widgets/shell/main_menu/main_menu.nml:587
+"Cl~o~se all" = "T~u~tup semua"
+# navigator/widgets/shell/main_menu/main_menu.nml:590
+"~S~ize/Move" = "~S~aiz/Alih"
+# navigator/widgets/shell/main_menu/main_menu.nml:592
+"Move and size the window with the keyboard" = "Alihkan dan ubah saiz tetingkap dengan papan kekunci"
+# navigator/widgets/shell/main_menu/main_menu.nml:593
+"~Z~oom" = "~Z~um"
+# navigator/widgets/shell/main_menu/main_menu.nml:595
+"~N~ext" = "S~e~terusnya"
+# navigator/widgets/shell/main_menu/main_menu.nml:597
+"~P~revious" = "Se~b~elumnya"
+# navigator/widgets/shell/main_menu/main_menu.nml:604
 "All the windows, to switch to one or close it" = "Semua tetingkap, untuk berpindah ke salah satunya atau menutupnya"
-# navigator/widgets/shell/main_menu/main_menu.nml:596
+# navigator/widgets/shell/main_menu/main_menu.nml:606
 "~B~ackground operation..." = "~O~perasi latar belakang..."
-# navigator/widgets/shell/main_menu/main_menu.nml:598
+# navigator/widgets/shell/main_menu/main_menu.nml:608
 "Bring back the progress box of a copy or an erase running in the background" = "Kembalikan kotak kemajuan salin atau padam yang berjalan di latar belakang"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Parameter Menu"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:263, navigator/lib/config/keybindings.py
+# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:286, navigator/lib/config/keybindings.py
 "System monitor" = "Pemantau sistem"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:287
+# navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:310
 "CPU" = "CPU"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:75, navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:56, navigator/lib/system/diskinfo.py:372 ...
 "Memory" = "Memori"
@@ -2623,12 +2631,8 @@ flag = "MY"
 "The processors, the memory and the sensors" = "Pemproses, memori dan penderia"
 # navigator/widgets/shell/process_window/process_window.nml:49, navigator/widgets/shell/process_window/process_window.py:394, navigator/lib/config/keybindings.py
 "Process list" = "Senarai proses"
-# navigator/widgets/shell/process_window/process_window.nml:95, navigator/widgets/shell/process_window/process_window.nml:238, navigator/widgets/shell/service_window/service_window.nml:87 ...
-"~F~ilter" = "~P~enapis"
 # navigator/widgets/shell/process_window/process_window.nml:106
 "Show only the processes whose command, name, user or PID holds this" = "Paparkan hanya proses yang arahan, nama, pengguna atau PID-nya mengandungi ini"
-# navigator/widgets/shell/process_window/process_window.nml:119, navigator/widgets/shell/service_window/service_window.nml:111
-"Clear the filter" = "Kosongkan penapis"
 # navigator/widgets/shell/process_window/process_window.nml:162
 "~M~ine only" = "~M~ilik saya sahaja"
 # navigator/widgets/shell/process_window/process_window.nml:163, navigator/widgets/shell/process_window/process_window.nml:237
@@ -2667,7 +2671,7 @@ flag = "MY"
 "~S~ignal..." = "Is~y~arat..."
 # navigator/widgets/shell/process_window/process_window.nml:243, navigator/widgets/shell/process_window/process_window.py:419
 "~K~ill..." = "Mati~k~an..."
-# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:353, navigator/widgets/shell/service_window/service_window.py:349 ...
+# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:376, navigator/widgets/shell/service_window/service_window.py:349 ...
 "Services" = "Perkhidmatan"
 # navigator/widgets/shell/service_window/service_window.nml:98
 "Show only the units whose name or description holds this" = "Paparkan hanya unit yang nama atau deskripsinya mengandungi ini"
@@ -2707,7 +2711,7 @@ flag = "MY"
 "The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Fail unit di editor, milik pakej melalui drop-in override; selepas disimpan, systemd membaca semula fail unitnya"
 # navigator/widgets/shell/service_window/service_window.nml:235, navigator/widgets/shell/service_window/service_window.py:625
 "Detai~l~s..." = "Butir~a~n..."
-# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:379, navigator/widgets/shell/service_window/service_window.py:628
+# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:402, navigator/widgets/shell/service_window/service_window.py:628
 "Restart" = "Mulakan semula"
 # navigator/widgets/shell/service_window/service_window.nml:239, navigator/widgets/shell/service_window/service_window.py:629
 "Rel~o~ad" = "Muat ~s~emula"
@@ -2741,7 +2745,7 @@ flag = "MY"
 "~I~nsert" = "~S~isipkan"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "S~a~lin"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:208, navigator/widgets/shell/usage_window/usage_window.py:322
+# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
 "Directory sizes" = "Saiz direktori"
 # navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
 "~A~pparent size" = "~S~aiz nyata"
@@ -2761,7 +2765,7 @@ flag = "MY"
 "~G~o to directory" = "~K~e direktori"
 # navigator/widgets/shell/usage_window/usage_window.nml:146
 "~D~elete..." = "~P~adam..."
-# navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:195, navigator/widgets/shell/volumes_window/volumes_window.py:167
+# navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Volum"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
 "~S~how all mounts" = "~P~aparkan semua mount"
@@ -2991,7 +2995,7 @@ flag = "MY"
 "He~x~" = "~H~eks"
 # navigator/__main__.py:751
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Papan keratan desktop tidak dapat dibaca, jadi Navigator menampal salinan terakhirnya sendiri. Pasang xclip atau xsel (X11), atau wl-clipboard (Wayland), untuk berbagi papan keratan dengan program lain."
-# navigator/__main__.py:553, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:297
+# navigator/__main__.py:553, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
 "A program in the console has the keys" = "Program di konsol memegang papan kekunci"
 # navigator/__main__.py:555
 "The console is over the windows: Alt-X is the program's" = "Konsol berada di atas tetingkap: Alt-X milik program"
@@ -3001,11 +3005,11 @@ flag = "MY"
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "Di dalam tmux Navigator tidak dapat mematikan penanganan kanan-ke-kiri milik terminal. Apabila bahasa Ibrani atau Arab terbaca songsang, matikan di tetapan terminal."
 # navigator/__main__.py:558
 "The command line is hidden" = "Baris arahan disembunyikan"
-# navigator/__main__.py:561, navigator/widgets/shell/shell/shell.py:333
+# navigator/__main__.py:561, navigator/widgets/shell/shell/shell.py:337
 "The editor has the keys" = "Editor memegang papan kekunci"
 # navigator/__main__.py:222
 "Right-to-left text" = "Teks kanan-ke-kiri"
-# navigator/__main__.py:1152
+# navigator/__main__.py:1154
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: {n} langkah pembersihan gagal semasa keluar; lihat {log}"]
 # navigator/__main__.py:756
 "Clipboard" = "Papan keratan"
@@ -3489,11 +3493,11 @@ flag = "MY"
 "Process" = "Proses"
 # navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:495 ...
 "Name" = "Nama"
-# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:299, navigator/widgets/shell/process_list/process_list.py:236
+# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
 "Command" = "Arahan"
 # navigator/lib/system/processes.py:404, navigator/lib/system/mediainfo.py
 "Program" = "Program"
-# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:281, navigator/widgets/shell/commands.py:463 ...
+# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:304, navigator/widgets/shell/commands.py:486 ...
 "State" = "Status"
 # navigator/lib/system/processes.py:408
 "Parent" = "Induk"
@@ -3963,9 +3967,9 @@ flag = "MY"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} berubah di sana sejak diambil. Tulis ganti?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} diubah. Muat naik kembali ke {place}?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:637, navigator/widgets/editor/edit_window/edit_window.py:1176 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:643, navigator/widgets/editor/edit_window/edit_window.py:1187 ...
 "Warning" = "Amaran"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:394 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:400 ...
 "Cannot write {path}: {error}" = "Tidak dapat menulis {path}: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "Muat naik"
@@ -4119,53 +4123,55 @@ flag = "MY"
 "Save as" = "Simpan sbg"
 # navigator/widgets/editor/commands.py:749
 "Save all" = "Smp.semua"
+# navigator/widgets/editor/commands.py:764, navigator/lib/config/keybindings.py
+"Project tree" = "Pepohon projek"
 # navigator/widgets/editor/edit_window/edit_window.py:67, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) di baris {line} tidak dapat ditulis dalam {encoding}"
-# navigator/widgets/editor/edit_window/edit_window.py:552
+# navigator/widgets/editor/edit_window/edit_window.py:558
 "Not for SmartPad" = "Tidak untuk SmartPad"
-# navigator/widgets/editor/edit_window/edit_window.py:1174
+# navigator/widgets/editor/edit_window/edit_window.py:1185
 "Untitled" = "Tanpa tajuk"
-# navigator/widgets/editor/edit_window/edit_window.py:550, navigator/widgets/editor/file_editor/file_editor.py:773
+# navigator/widgets/editor/edit_window/edit_window.py:556, navigator/widgets/editor/file_editor/file_editor.py:810
 "No block is marked" = "Tiada blok yang ditandai"
-# navigator/widgets/editor/edit_window/edit_window.py:697
+# navigator/widgets/editor/edit_window/edit_window.py:703
 "Copy block to" = "Salin blok ke"
-# navigator/widgets/editor/edit_window/edit_window.py:697
+# navigator/widgets/editor/edit_window/edit_window.py:703
 "File ~N~ame" = "~N~ama fail"
-# navigator/widgets/editor/edit_window/edit_window.py:772
+# navigator/widgets/editor/edit_window/edit_window.py:778
 "Paste from File" = "Tampal dari Fail"
-# navigator/widgets/editor/edit_window/edit_window.py:772
+# navigator/widgets/editor/edit_window/edit_window.py:778
 "~P~aste from" = "~T~ampal dari"
-# navigator/widgets/editor/edit_window/edit_window.py:1045, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521
 "Open a File" = "Buka Fail"
-# navigator/widgets/editor/edit_window/edit_window.py:1090, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "Simpan Fail Sebagai"
-# navigator/widgets/editor/edit_window/edit_window.py:1090, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "~S~impan fail sebagai"
-# navigator/widgets/editor/edit_window/edit_window.py:179
+# navigator/widgets/editor/edit_window/edit_window.py:184
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:181, navigator/widgets/editor/edit_window/edit_window.py:183
+# navigator/widgets/editor/edit_window/edit_window.py:186, navigator/widgets/editor/edit_window/edit_window.py:188
 "Edit - {path}" = "Sunting - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:638, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:644, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "Fail {name}\nsudah ada.\nTulis ganti?"
-# navigator/widgets/editor/edit_window/edit_window.py:993
+# navigator/widgets/editor/edit_window/edit_window.py:999
 "Print {n} line?" = ["Cetak {n} baris?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1001
+# navigator/widgets/editor/edit_window/edit_window.py:1007
 "Cannot print: {error}" = "Tidak dapat mencetak: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:376
+# navigator/widgets/editor/edit_window/edit_window.py:382
 "Confirm file save" = "Pengesahan simpan fail"
-# navigator/widgets/editor/edit_window/edit_window.py:908, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:914, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "Teks yang dicari tidak ditemui"
-# navigator/widgets/editor/edit_window/edit_window.py:914, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:920, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Maklumat"
-# navigator/widgets/editor/edit_window/edit_window.py:914
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "{n} replace made" = ["{n} penggantian dilakukan"]
-# navigator/widgets/editor/edit_window/edit_window.py:1053, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1064, navigator/widgets/editor/project_window/project_window.py:251, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "Tidak dapat membuka {path}: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:665
+# navigator/widgets/editor/edit_window/edit_window.py:671
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "Fail {name}\nditandai Baca Sahaja.\nUbah juga?"
-# navigator/widgets/editor/edit_window/edit_window.py:1177
+# navigator/widgets/editor/edit_window/edit_window.py:1188
 "File {name} was modified. Save?" = "Fail {name} telah diubah. Simpan?"
-# navigator/widgets/editor/edit_window/edit_window.py:377
+# navigator/widgets/editor/edit_window/edit_window.py:383
 "Save file {name}?" = "Simpan fail {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Operasi ini memerlukan blok vertikal"
@@ -4175,35 +4181,35 @@ flag = "MY"
 "macros.ini has no macro for this file" = "macros.ini tiada makro untuk fail ini"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "Bukan arahan editor: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:802
+# navigator/widgets/editor/file_editor/file_editor.py:839
 "Not with soft wrap" = "Tidak dengan balut lembut"
-# navigator/widgets/editor/file_editor/file_editor.py:804
+# navigator/widgets/editor/file_editor/file_editor.py:841
 "Not with column blocks" = "Tidak dengan blok lajur"
-# navigator/widgets/editor/file_editor/file_editor.py:688
+# navigator/widgets/editor/file_editor/file_editor.py:725
 "no file name" = "tanpa nama fail"
-# navigator/widgets/editor/file_editor/file_editor.py:776, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:813, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "Tiada yang boleh dibuat asal"
-# navigator/widgets/editor/file_editor/file_editor.py:779
+# navigator/widgets/editor/file_editor/file_editor.py:816
 "Nothing to redo" = "Tiada yang boleh dibuat semula"
-# navigator/widgets/editor/file_editor/file_editor.py:792
+# navigator/widgets/editor/file_editor/file_editor.py:829
 "The clipboard is empty" = "Papan keratan kosong"
-# navigator/widgets/editor/file_editor/file_editor.py:799
+# navigator/widgets/editor/file_editor/file_editor.py:836
 "The text is empty" = "Teks kosong"
-# navigator/widgets/editor/file_editor/file_editor.py:807
+# navigator/widgets/editor/file_editor/file_editor.py:844
 "Line format works on line blocks" = "Format baris berfungsi pada blok baris"
-# navigator/widgets/editor/file_editor/file_editor.py:1012
+# navigator/widgets/editor/file_editor/file_editor.py:1049
 "Line and column: a click goes to a line" = "Baris dan lajur: klik untuk ke sebuah baris"
-# navigator/widgets/editor/file_editor/file_editor.py:1013
+# navigator/widgets/editor/file_editor/file_editor.py:1050
 "The character's code: a click opens the character table" = "Kod aksara: klik membuka jadual aksara"
-# navigator/widgets/editor/file_editor/file_editor.py:1014
+# navigator/widgets/editor/file_editor/file_editor.py:1051
 "Vertical blocks: a click makes them stream blocks" = "Blok vertikal: klik menjadikannya blok aliran"
-# navigator/widgets/editor/file_editor/file_editor.py:1015
+# navigator/widgets/editor/file_editor/file_editor.py:1052
 "Stream blocks: a click makes them vertical" = "Blok aliran: klik menjadikannya vertikal"
-# navigator/widgets/editor/file_editor/file_editor.py:1070
+# navigator/widgets/editor/file_editor/file_editor.py:1107
 "Line endings: a click makes them the next kind, a right click offers them all" = "Akhir baris: klik menjadikannya jenis seterusnya, klik kanan menawarkan semuanya"
-# navigator/widgets/editor/file_editor/file_editor.py:1072
+# navigator/widgets/editor/file_editor/file_editor.py:1109
 "Encoding: a click reopens or saves the text in another" = "Pengekodan: klik membuka semula atau menyimpan teks dengan pengekodan lain"
-# navigator/widgets/editor/file_editor/file_editor.py:783
+# navigator/widgets/editor/file_editor/file_editor.py:820
 "Marker {n} is not placed" = "Penanda {n} belum diletakkan"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Teks mengandungi aksara yang tidak dapat ditulis {encoding}, jadi tiada byte untuk dibaca semula."
@@ -4305,6 +4311,12 @@ flag = "MY"
 "Hex" = "Hex"
 # navigator/widgets/editor/option_items.py:126
 "Dump" = "Dump"
+# navigator/widgets/editor/project_window/project_window.py:110
+"Project - {name}" = "Projek - {name}"
+# navigator/widgets/editor/project_window/project_window.py:471
+"Drag to resize the tree" = "Seret untuk mengubah saiz pepohon"
+# navigator/widgets/editor/project_window/project_window.py:471
+"Double-click to reset its width" = "Dwiklik untuk menetapkan semula lebarnya"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "Sunting Entri ACL"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -4349,7 +4361,7 @@ flag = "MY"
 "{n} file" = ["{n} fail"]
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.py:107
 "{n} directory" = ["{n} direktori"]
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.py:120, navigator/widgets/manager/panel/info_lines.py:208, navigator/widgets/tree/directory_tree/directory_tree.py:253
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.py:120, navigator/widgets/manager/panel/info_lines.py:208, navigator/widgets/tree/directory_tree/directory_tree.py:264
 "{n:,} byte" = ["{n:,} byte"]
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.py:577
 "<differs>" = "<berbeza>"
@@ -4401,7 +4413,7 @@ flag = "MY"
 "Missing: {missing}    Unreadable: {unreadable}" = "Hilang: {missing}    Tak terbaca: {unreadable}"
 # navigator/widgets/file_ops/combine_dialog/combine_dialog.py:32
 "~C~ombine {name} to" = "~G~abungkan {name} ke"
-# navigator/widgets/file_ops/commands.py:15, navigator/widgets/manager/commands.py:245, navigator/widgets/shell/commands.py:163 ...
+# navigator/widgets/file_ops/commands.py:15, navigator/widgets/manager/commands.py:245, navigator/widgets/shell/commands.py:186 ...
 "Tree" = "Pepohon"
 # navigator/widgets/file_ops/convert_text_dialog/convert_text_dialog.py:28
 "Keep each file's" = "Kekalkan milik setiap fail"
@@ -4459,7 +4471,7 @@ flag = "MY"
 "Speed {n:,} file/s" = ["Kelajuan {n:,} fail/s"]
 # navigator/widgets/file_ops/delete_progress/delete_progress.py:40
 "{done:,} of {total:,} ({percent}%)" = "{done:,} daripada {total:,} ({percent}%)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:781
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:804
 "Keys" = "Kunci"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
 "Name at least one recipient." = "Namakan sekurang-kurangnya satu penerima."
@@ -4581,7 +4593,7 @@ flag = "MY"
 "~Name:~ {name}" = "~Nama:~ {name}"
 # navigator/widgets/game/game_window/info.py:97
 "~Score:~ {score}" = "~Skor:~ {score}"
-# navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/shell/commands.py:365
+# navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/shell/commands.py:388
 "Start" = "Mula"
 # navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24
 "End" = "Akhir"
@@ -4907,7 +4919,7 @@ flag = "MY"
 "Only in a file panel, not beside it" = "Hanya di panel fail, bukan di sebelahnya"
 # navigator/widgets/manager/manager/manager.py:484
 "No files are tagged, and the cursor is on none" = "Tiada fail bertanda, dan kursor tidak di atas fail"
-# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:394
+# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:398
 "The command line holds text: the key edits it" = "Baris arahan mengandungi teks: kekunci ini menyuntingnya"
 # navigator/widgets/manager/manager/manager.py:486
 "This drive cannot be written to" = "Pemacu ini tidak dapat ditulisi"
@@ -4933,7 +4945,7 @@ flag = "MY"
 "fzf is not installed, or the shell is not bash or zsh" = "fzf tidak dipasang, atau shell bukan bash atau zsh"
 # navigator/widgets/manager/manager/manager.py:513, navigator/widgets/manager/manager/manager.py:713, navigator/widgets/manager/manager/manager.py:740
 "The cursor is not on a file" = "Kursor tidak di atas fail"
-# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:377
+# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:381
 "Neither GIO nor KIO is installed" = "Baik GIO mahupun KIO tidak dipasang"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Tiada desktop grafik untuk membukanya"
@@ -4969,7 +4981,7 @@ flag = "MY"
 "The file clipboard is empty" = "Papan keratan fail kosong"
 # navigator/widgets/manager/manager/manager.py:669
 "File Manager Setup's Del erases is off" = "Del memadam di Tetapan Pengurus Fail mati"
-# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:335
+# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:339
 "The cursor is on no file" = "Kursor tidak di atas fail"
 # navigator/widgets/manager/manager/manager.py:688
 "Not inside an archive" = "Tidak di dalam arkib"
@@ -5043,7 +5055,7 @@ flag = "MY"
 "{name} is not empty any more" = "{name} tidak kosong lagi"
 # navigator/widgets/manager/manager/undo_trash.py:219
 "Cannot remove directory {name}: {error}" = "Tidak dapat memadam direktori {name}: {error}"
-# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:628
+# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:651
 "Empty Trash" = "Kosongkan Tong Sampah"
 # navigator/widgets/manager/manager/undo_trash.py:298
 "The Trash is empty" = "Tong Sampah kosong"
@@ -5333,7 +5345,7 @@ flag = "MY"
 "{weekday}, {date}" = "{weekday}, {date}"
 # navigator/widgets/shell/clock/clock.py:54
 "Click for the calendar" = "Klik untuk kalendar"
-# navigator/widgets/shell/command_history_dialog/command_history_dialog.py:33
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.py:71
 "Next kept" = "Seterusnya disimpan"
 # navigator/widgets/shell/command_palette/command_palette.py:182
 "No command matches" = "Tiada arahan yang sepadan"
@@ -5347,113 +5359,119 @@ flag = "MY"
 "Open to view" = "Buka untuk dilihat"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "Buka untuk disunting"
-# navigator/widgets/shell/commands.py:171
+# navigator/widgets/shell/commands.py:160
+"Open project" = "Buka projek"
+# navigator/widgets/shell/commands.py:168
+"Open recent project" = "Buka projek terkini"
+# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:477, navigator/widgets/shell/shell/utilities.py:474
+"Projects" = "Projek"
+# navigator/widgets/shell/commands.py:194
 "Mount" = "Lekap"
-# navigator/widgets/shell/commands.py:177
+# navigator/widgets/shell/commands.py:200
 "Unmount" = "Nyahlekap"
-# navigator/widgets/shell/commands.py:184
+# navigator/widgets/shell/commands.py:207
 "Eject" = "Lentingkan"
-# navigator/widgets/shell/commands.py:226, navigator/widgets/shell/usage_list/usage_list.py:196
+# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
 "Entries" = "Entri"
-# navigator/widgets/shell/commands.py:233
+# navigator/widgets/shell/commands.py:256
 "Apparent" = "Nyata"
-# navigator/widgets/shell/commands.py:240
+# navigator/widgets/shell/commands.py:263
 "Go" = "Ke sana"
-# navigator/widgets/shell/commands.py:251
+# navigator/widgets/shell/commands.py:274
 "Processes" = "Proses"
-# navigator/widgets/shell/commands.py:269, navigator/widgets/shell/process_list/process_list.py:236
+# navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
 "PID" = "PID"
-# navigator/widgets/shell/commands.py:311
+# navigator/widgets/shell/commands.py:334
 "Mine" = "Milik saya"
-# navigator/widgets/shell/commands.py:323
+# navigator/widgets/shell/commands.py:346
 "Signal" = "Isyarat"
-# navigator/widgets/shell/commands.py:329, navigator/widgets/shell/process_window/process_window.py:320
+# navigator/widgets/shell/commands.py:352, navigator/widgets/shell/process_window/process_window.py:320
 "Kill" = "Matikan"
-# navigator/widgets/shell/commands.py:342, navigator/widgets/shell/commands.py:433
+# navigator/widgets/shell/commands.py:365, navigator/widgets/shell/commands.py:456
 "Details" = "Butiran"
-# navigator/widgets/shell/commands.py:372
+# navigator/widgets/shell/commands.py:395
 "Stop" = "Henti"
-# navigator/widgets/shell/commands.py:386
+# navigator/widgets/shell/commands.py:409
 "Reload" = "Muat semula"
-# navigator/widgets/shell/commands.py:393
+# navigator/widgets/shell/commands.py:416
 "Enable" = "Dayakan"
-# navigator/widgets/shell/commands.py:400
+# navigator/widgets/shell/commands.py:423
 "Disable" = "Nyahdayakan"
-# navigator/widgets/shell/commands.py:407
+# navigator/widgets/shell/commands.py:430
 "Mask" = "Mask"
-# navigator/widgets/shell/commands.py:414
+# navigator/widgets/shell/commands.py:437
 "Unmask" = "Unmask"
-# navigator/widgets/shell/commands.py:469, navigator/widgets/shell/service_list/service_list.py:47
+# navigator/widgets/shell/commands.py:492, navigator/widgets/shell/service_list/service_list.py:47
 "Start-up" = "Permulaan"
-# navigator/widgets/shell/commands.py:475, navigator/widgets/shell/service_list/service_list.py:47
+# navigator/widgets/shell/commands.py:498, navigator/widgets/shell/service_list/service_list.py:47
 "Description" = "Deskripsi"
-# navigator/widgets/shell/commands.py:610
+# navigator/widgets/shell/commands.py:633
 "Trashcan" = "Tong Sampah"
-# navigator/widgets/shell/commands.py:622, navigator/widgets/shell/trash_can.py:109
+# navigator/widgets/shell/commands.py:645, navigator/widgets/shell/trash_can.py:109
 "Trash" = "Sampah"
-# navigator/widgets/shell/commands.py:634
+# navigator/widgets/shell/commands.py:657
 "Screen Savers" = "Penyelamat Skrin"
-# navigator/widgets/shell/commands.py:648
+# navigator/widgets/shell/commands.py:671
 "Screen Rest" = "Rehat Skrin"
-# navigator/widgets/shell/commands.py:761
+# navigator/widgets/shell/commands.py:784
 "System Setup" = "Tetapan Sistem"
-# navigator/widgets/shell/commands.py:802
+# navigator/widgets/shell/commands.py:825
 "File Manager Setup" = "Tetapan Pengurus Fail"
-# navigator/widgets/shell/commands.py:808
+# navigator/widgets/shell/commands.py:831
 "Information Panel" = "Panel Maklumat"
-# navigator/widgets/shell/commands.py:814
+# navigator/widgets/shell/commands.py:837
 "Column Defaults" = "Lalai Lajur"
-# navigator/widgets/shell/commands.py:820
+# navigator/widgets/shell/commands.py:843
 "Highlight Groups" = "Kumpulan Serlahan"
-# navigator/widgets/shell/commands.py:826
+# navigator/widgets/shell/commands.py:849
 "Quick Run File" = "Fail Quick Run"
-# navigator/widgets/shell/commands.py:832
+# navigator/widgets/shell/commands.py:855
 "Extension File" = "Fail Sambungan"
-# navigator/widgets/shell/commands.py:838
+# navigator/widgets/shell/commands.py:861
 "Highlight File" = "Fail Serlahan"
-# navigator/widgets/shell/commands.py:846
+# navigator/widgets/shell/commands.py:869
 "Macro File" = "Fail Makro"
-# navigator/widgets/shell/commands.py:852
+# navigator/widgets/shell/commands.py:875
 "Viewers" = "Pemapar"
-# navigator/widgets/shell/commands.py:858
+# navigator/widgets/shell/commands.py:881
 "Editors" = "Editor"
-# navigator/widgets/shell/commands.py:876
+# navigator/widgets/shell/commands.py:899
 "Panel Defaults" = "Lalai Panel"
-# navigator/widgets/shell/commands.py:886
+# navigator/widgets/shell/commands.py:909
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:898
-"Term" = "Term"
-# navigator/widgets/shell/commands.py:906
-"Docker shell" = "Shell Docker"
-# navigator/widgets/shell/commands.py:913
-"Podman shell" = "Shell Podman"
 # navigator/widgets/shell/commands.py:921
+"Term" = "Term"
+# navigator/widgets/shell/commands.py:929
+"Docker shell" = "Shell Docker"
+# navigator/widgets/shell/commands.py:936
+"Podman shell" = "Shell Podman"
+# navigator/widgets/shell/commands.py:944
 "adb shell" = "Shell adb"
-# navigator/widgets/shell/commands.py:930
+# navigator/widgets/shell/commands.py:953
 "Docker" = "Docker"
-# navigator/widgets/shell/commands.py:937
+# navigator/widgets/shell/commands.py:960
 "Podman" = "Podman"
-# navigator/widgets/shell/commands.py:946, navigator/lib/drives/base.py
+# navigator/widgets/shell/commands.py:969, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:956
+# navigator/widgets/shell/commands.py:979
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:965
+# navigator/widgets/shell/commands.py:988
 "Discon" = "Putus"
-# navigator/widgets/shell/commands.py:974
+# navigator/widgets/shell/commands.py:997
 "Unroot" = "Tutup root"
-# navigator/widgets/shell/commands.py:983
-"Root" = "Root"
-# navigator/widgets/shell/commands.py:998
-"Comms" = "Komun"
 # navigator/widgets/shell/commands.py:1006
+"Root" = "Root"
+# navigator/widgets/shell/commands.py:1021
+"Comms" = "Komun"
+# navigator/widgets/shell/commands.py:1029
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1015
+# navigator/widgets/shell/commands.py:1038
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1027
+# navigator/widgets/shell/commands.py:1050
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1035
+# navigator/widgets/shell/commands.py:1058
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1046
+# navigator/widgets/shell/commands.py:1069
 "Backgr" = "Latar"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Shell root: arahan berjalan sebagai root sehingga akses root ditutup"
@@ -5657,39 +5675,39 @@ flag = "MY"
 "Elapsed time: {time}" = "Masa berlalu: {time}"
 # navigator/widgets/shell/shell/running.py:197
 "No file manager is open to panelize into" = "Tiada pengurus fail terbuka untuk menerima senarai"
-# navigator/widgets/shell/shell/shell.py:305
+# navigator/widgets/shell/shell/shell.py:309
 "Interface Setup hides the command line" = "Tetapan Antara muka menyembunyikan baris arahan"
-# navigator/widgets/shell/shell/shell.py:306
-"No file panels are open" = "Tiada panel fail terbuka"
-# navigator/widgets/shell/shell/shell.py:344
-"No connection is open" = "Tiada sambungan terbuka"
-# navigator/widgets/shell/shell/shell.py:359
-"No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "Tiada jalan ke root: Akses root di Tetapan Sistem berkata Tiada tawaran, atau tiada sudo atau pkexec"
-# navigator/widgets/shell/shell/shell.py:409
-"A command is still running" = "Satu arahan masih berjalan"
-# navigator/widgets/shell/shell/shell.py:304
-"Only an editor has views" = "Hanya editor yang mempunyai paparan"
 # navigator/widgets/shell/shell/shell.py:310
-"There is no /proc to read processes from" = "Tiada /proc untuk membaca proses"
-# navigator/widgets/shell/shell/shell.py:318
-"There is no /proc/stat to read the processors from" = "Tiada /proc/stat untuk membaca pemproses"
-# navigator/widgets/shell/shell/shell.py:353
-"No root access is open" = "Tiada akses root terbuka"
-# navigator/widgets/shell/shell/shell.py:358
-"Navigator runs as root already" = "Navigator sudah berjalan sebagai root"
+"No file panels are open" = "Tiada panel fail terbuka"
+# navigator/widgets/shell/shell/shell.py:348
+"No connection is open" = "Tiada sambungan terbuka"
 # navigator/widgets/shell/shell/shell.py:363
+"No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "Tiada jalan ke root: Akses root di Tetapan Sistem berkata Tiada tawaran, atau tiada sudo atau pkexec"
+# navigator/widgets/shell/shell/shell.py:413
+"A command is still running" = "Satu arahan masih berjalan"
+# navigator/widgets/shell/shell/shell.py:308
+"Only an editor has views" = "Hanya editor yang mempunyai paparan"
+# navigator/widgets/shell/shell/shell.py:314
+"There is no /proc to read processes from" = "Tiada /proc untuk membaca proses"
+# navigator/widgets/shell/shell/shell.py:322
+"There is no /proc/stat to read the processors from" = "Tiada /proc/stat untuk membaca pemproses"
+# navigator/widgets/shell/shell/shell.py:357
+"No root access is open" = "Tiada akses root terbuka"
+# navigator/widgets/shell/shell/shell.py:362
+"Navigator runs as root already" = "Navigator sudah berjalan sebagai root"
+# navigator/widgets/shell/shell/shell.py:367
 "Nothing is running in the background" = "Tiada yang berjalan di latar belakang"
-# navigator/widgets/shell/shell/shell.py:383
+# navigator/widgets/shell/shell/shell.py:387
 "Only in a file panel or the console" = "Hanya di panel fail atau konsol"
-# navigator/widgets/shell/shell/shell.py:391
+# navigator/widgets/shell/shell/shell.py:395
 "File Manager Setup's Space toggles is off" = "SPACE mengubah pilihan di Tetapan Pengurus Fail mati"
-# navigator/widgets/shell/shell/shell.py:404
-"The command line is empty" = "Baris arahan kosong"
 # navigator/widgets/shell/shell/shell.py:408
+"The command line is empty" = "Baris arahan kosong"
+# navigator/widgets/shell/shell/shell.py:412
 "File Manager Setup's Use arrows is off" = "Guna panah di Tetapan Pengurus Fail mati"
-# navigator/widgets/shell/shell/shell.py:350
+# navigator/widgets/shell/shell/shell.py:354
 "The {command} command is not installed" = "Arahan {command} tidak dipasang"
-# navigator/widgets/shell/shell/shell.py:415
+# navigator/widgets/shell/shell/shell.py:419
 "The shell cannot complete" = "Shell tidak dapat melengkapi"
 # navigator/widgets/shell/shell/shell.py:197
 "No desktop has been saved" = "Belum ada desktop yang disimpan"
@@ -5707,23 +5725,25 @@ flag = "MY"
 "File {name} not found" = "Fail {name} tidak ditemui"
 # navigator/widgets/shell/shell/user_menu.py:293
 "Cannot write the menu's script: {error}" = "Tidak dapat menulis skrip menu: {error}"
-# navigator/widgets/shell/shell/utilities.py:421
+# navigator/widgets/shell/shell/utilities.py:422
 "File View History" = "Sejarah Lihat Fail"
-# navigator/widgets/shell/shell/utilities.py:421
+# navigator/widgets/shell/shell/utilities.py:422
 "File Edit History" = "Sejarah Sunting Fail"
-# navigator/widgets/shell/shell/utilities.py:411
+# navigator/widgets/shell/shell/utilities.py:412
 "Track viewing history" = "Jejak sejarah lihat"
-# navigator/widgets/shell/shell/utilities.py:411
+# navigator/widgets/shell/shell/utilities.py:412
 "Track editing history" = "Jejak sejarah sunting"
-# navigator/widgets/shell/shell/utilities.py:475
+# navigator/widgets/shell/shell/utilities.py:474
+"No project has been opened yet" = "Belum ada projek dibuka"
+# navigator/widgets/shell/shell/utilities.py:520
 "View file" = "Lihat fail"
-# navigator/widgets/shell/shell/utilities.py:475
+# navigator/widgets/shell/shell/utilities.py:520
 "Edit file" = "Sunting fail"
-# navigator/widgets/shell/shell/utilities.py:414
+# navigator/widgets/shell/shell/utilities.py:415
 "Set the interface option\n\"{option}\" ON first" = "Hidupkan dahulu pilihan antara muka\n\"{option}\""
-# navigator/widgets/shell/shell/utilities.py:281
+# navigator/widgets/shell/shell/utilities.py:282
 "Cannot save the key bindings: {error}" = "Tidak dapat menyimpan kekunci pintas: {error}"
-# navigator/widgets/shell/shell/utilities.py:386
+# navigator/widgets/shell/shell/utilities.py:387
 "Cannot save the settings: {error}" = "Tidak dapat menyimpan tetapan: {error}"
 # navigator/widgets/shell/terminal_window/terminal_window.py:30
 "exit status {status}" = "status keluar {status}"
@@ -5815,8 +5835,10 @@ flag = "MY"
 "The cursor is on no volume" = "Kursor tidak di atas volum"
 # navigator/widgets/shell/volumes_window/volumes_window.py:286
 "Neither GIO, Solid nor udisks is installed" = "GIO, Solid mahupun udisks tidak dipasang"
-# navigator/widgets/tree/directory_tree/directory_tree.py:254
+# navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n} fail dengan {total}"]
+# navigator/widgets/tree/project_tree/project_tree.py:205
+"~H~idden files" = "Fail ~t~ersembunyi"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "Balut"
 # navigator/widgets/viewer/commands.py:26
@@ -6359,6 +6381,8 @@ flag = "MY"
 "Editor" = "Editor"
 # navigator/lib/config/keybindings.py
 "Editor window" = "Tetingkap editor"
+# navigator/lib/config/keybindings.py
+"Project window" = "Tetingkap projek"
 # navigator/lib/config/keybindings.py
 "Viewer" = "Pemapar"
 # navigator/lib/config/keybindings.py

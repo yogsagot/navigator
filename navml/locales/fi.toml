@@ -593,7 +593,7 @@ flag = "FI"
 "Vesak (Cambodia)" = "Vesak (Kambodža)"
 # navml/calendars.py:1689
 "Vesak (Thailand, Laos)" = "Vesak (Thaimaa, Laos)"
-# navml/commands.py:30, navml/widgets/window/window.py:318
+# navml/commands.py:30, navml/widgets/tab_strip/tab_strip.py:210, navml/widgets/window/window.py:318
 "Close" = "Sulje"
 # navml/commands.py:36, navml/widgets/window/window.py:320
 "Zoom" = "Suurenna"
@@ -777,9 +777,9 @@ flag = "FI"
 "All of it is selected" = "Kaikki on jo valittu"
 # navml/widgets/dialog/tab_view/tab_view.py:153
 "Tabs" = "Välilehdet"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Earlier tabs" = "Aiemmat välilehdet"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Later tabs" = "Myöhemmät välilehdet"
 # navml/widgets/dialog/tree_view/tree_view.py:582
 "Next" = "Seuraava"
@@ -787,6 +787,18 @@ flag = "FI"
 "Menu" = "Valikko"
 # navml/widgets/progress_bar/progress_bar.py:64
 "{done} of {total} done ({percent}%), {rest} to go" = "{done}/{total} valmis ({percent}%), jäljellä {rest}"
+# navml/widgets/tab_strip/commands.py:19
+"Close tab" = "Sulje välilehti"
+# navml/widgets/tab_strip/commands.py:27
+"Close all tabs" = "Sulje kaikki välilehdet"
+# navml/widgets/tab_strip/commands.py:34
+"Close other tabs" = "Sulje muut välilehdet"
+# navml/widgets/tab_strip/tab_strip.py:332
+"~C~lose" = "~S~ulje"
+# navml/widgets/tab_strip/tab_strip.py:333
+"Close ~a~ll" = "Sulje ~k~aikki"
+# navml/widgets/tab_strip/tab_strip.py:334
+"Close all ~b~ut this" = "Sulje ~m~uut"
 # navml/widgets/window/window.py:340
 "A double click zooms, a drag moves" = "Kaksoisnapsautus suurentaa, vetäminen siirtää"
 # navml/widgets/window/window.py:342

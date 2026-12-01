@@ -207,6 +207,10 @@ class SubMenu(MenuContainer, MenuNode):
     #: height, rather than level with its entry -- still beside it.  A bar's
     #: boxes ignore it.
     centred: bool = False
+    #: Called with this submenu just before a bar opens its box, to fill it
+    #: as things are now -- a list of recent places, say -- or None.  The
+    #: box is measured after, so entries added or removed fit.
+    filler: Any = None
 
 
 def _names(anchor: Anchor, entry: MenuNode) -> bool:

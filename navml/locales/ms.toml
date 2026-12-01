@@ -593,7 +593,7 @@ flag = "MY"
 "Vesak (Cambodia)" = "Wesak (Kemboja)"
 # navml/calendars.py:1689
 "Vesak (Thailand, Laos)" = "Wesak (Thailand, Laos)"
-# navml/commands.py:30, navml/widgets/window/window.py:318
+# navml/commands.py:30, navml/widgets/tab_strip/tab_strip.py:210, navml/widgets/window/window.py:318
 "Close" = "Tutup"
 # navml/commands.py:36, navml/widgets/window/window.py:320
 "Zoom" = "Zum"
@@ -777,9 +777,9 @@ flag = "MY"
 "All of it is selected" = "Semuanya sudah dipilih"
 # navml/widgets/dialog/tab_view/tab_view.py:153
 "Tabs" = "Tab"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Earlier tabs" = "Tab sebelumnya"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Later tabs" = "Tab seterusnya"
 # navml/widgets/dialog/tree_view/tree_view.py:582
 "Next" = "Seterusnya"
@@ -787,6 +787,18 @@ flag = "MY"
 "Menu" = "Menu"
 # navml/widgets/progress_bar/progress_bar.py:64
 "{done} of {total} done ({percent}%), {rest} to go" = "{done} daripada {total} selesai ({percent}%), baki {rest}"
+# navml/widgets/tab_strip/commands.py:19
+"Close tab" = "Tutup tab"
+# navml/widgets/tab_strip/commands.py:27
+"Close all tabs" = "Tutup semua tab"
+# navml/widgets/tab_strip/commands.py:34
+"Close other tabs" = "Tutup tab lain"
+# navml/widgets/tab_strip/tab_strip.py:332
+"~C~lose" = "~T~utup"
+# navml/widgets/tab_strip/tab_strip.py:333
+"Close ~a~ll" = "Tutup ~s~emua"
+# navml/widgets/tab_strip/tab_strip.py:334
+"Close all ~b~ut this" = "Tutup yang ~l~ain"
 # navml/widgets/window/window.py:340
 "A double click zooms, a drag moves" = "Dwiklik mengezum, seret mengalihkan"
 # navml/widgets/window/window.py:342

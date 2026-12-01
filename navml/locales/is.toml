@@ -593,7 +593,7 @@ flag = "IS"
 "Vesak (Cambodia)" = "Vesak (Kambódía)"
 # navml/calendars.py:1689
 "Vesak (Thailand, Laos)" = "Vesak (Taíland, Laos)"
-# navml/commands.py:30, navml/widgets/window/window.py:318
+# navml/commands.py:30, navml/widgets/tab_strip/tab_strip.py:210, navml/widgets/window/window.py:318
 "Close" = "Loka"
 # navml/commands.py:36, navml/widgets/window/window.py:320
 "Zoom" = "Stækka"
@@ -777,9 +777,9 @@ flag = "IS"
 "All of it is selected" = "Allt er valið"
 # navml/widgets/dialog/tab_view/tab_view.py:153
 "Tabs" = "Flipar"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Earlier tabs" = "Fyrri flipar"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Later tabs" = "Seinni flipar"
 # navml/widgets/dialog/tree_view/tree_view.py:582
 "Next" = "Næsta"
@@ -787,6 +787,18 @@ flag = "IS"
 "Menu" = "Valmynd"
 # navml/widgets/progress_bar/progress_bar.py:64
 "{done} of {total} done ({percent}%), {rest} to go" = "{done} af {total} lokið ({percent}%), {rest} eftir"
+# navml/widgets/tab_strip/commands.py:19
+"Close tab" = "Loka flipa"
+# navml/widgets/tab_strip/commands.py:27
+"Close all tabs" = "Loka öllum flipum"
+# navml/widgets/tab_strip/commands.py:34
+"Close other tabs" = "Loka hinum flipunum"
+# navml/widgets/tab_strip/tab_strip.py:332
+"~C~lose" = "Lo~k~a"
+# navml/widgets/tab_strip/tab_strip.py:333
+"Close ~a~ll" = "~L~oka öllum"
+# navml/widgets/tab_strip/tab_strip.py:334
+"Close all ~b~ut this" = "Loka ~h~inum"
 # navml/widgets/window/window.py:340
 "A double click zooms, a drag moves" = "Tvísmellur stækkar, dráttur færir"
 # navml/widgets/window/window.py:342

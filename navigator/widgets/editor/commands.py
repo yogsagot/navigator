@@ -755,7 +755,17 @@ class SaveText(Command):
     title = "Save"
 
 
+# -- a project's window (a departure: DN had no projects) -------------------------
+
+
+class ProjectFocus(Command):
+    """Move the keyboard between a project's tree and its text."""
+
+    title = "Project tree"
+
+
 __all__ = [
+    "ProjectFocus",
     "SelectMacro",
     "Clear",
     "ClipboardCopy",

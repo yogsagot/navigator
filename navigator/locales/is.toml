@@ -49,7 +49,7 @@ flag = "IS"
 "~A~dd..." = "~B~æta við..."
 # navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:44, navigator/widgets/drives/links_dialog/links_dialog.nml:61
 "~E~dit..." = "B~r~eyta..."
-# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:253 ...
+# navigator/widgets/drives/forwards_dialog/forwards_dialog.nml:53, navigator/widgets/drives/links_dialog/links_dialog.nml:79, navigator/widgets/editor/edit_window/edit_window.nml:264 ...
 "~D~elete" = "E~y~ða"
 # navigator/widgets/drives/host_key_query/host_key_query.nml:11
 "Unknown SSH host" = "Óþekkt SSH-vél"
@@ -87,293 +87,293 @@ flag = "IS"
 "~S~ave in keyring" = "~V~ista í lyklakippu"
 # navigator/widgets/drives/password_dialog/password_dialog.nml:34
 "Remember the password in the desktop's keyring, so it is not asked again" = "Muna lykilorðið í lyklakippu skjáborðsins, svo ekki sé spurt aftur"
-# navigator/widgets/editor/edit_window/edit_window.nml:228
+# navigator/widgets/editor/edit_window/edit_window.nml:239
 "~E~ditor" = "~R~itill"
-# navigator/widgets/editor/edit_window/edit_window.nml:230
-"Editing, the file, search, paragraphs and blocks" = "Breytingar, skráin, leit, efnisgreinar og blokkir"
-# navigator/widgets/editor/edit_window/edit_window.nml:235, navigator/widgets/editor/file_editor/mouse.py:63
-"~U~ndo" = "~A~fturkalla"
-# navigator/widgets/editor/edit_window/edit_window.nml:236, navigator/widgets/editor/file_editor/mouse.py:64
-"R~e~do" = "~E~ndurtaka"
 # navigator/widgets/editor/edit_window/edit_window.nml:241
+"Editing, the file, search, paragraphs and blocks" = "Breytingar, skráin, leit, efnisgreinar og blokkir"
+# navigator/widgets/editor/edit_window/edit_window.nml:246, navigator/widgets/editor/file_editor/mouse.py:63
+"~U~ndo" = "~A~fturkalla"
+# navigator/widgets/editor/edit_window/edit_window.nml:247, navigator/widgets/editor/file_editor/mouse.py:64
+"R~e~do" = "~E~ndurtaka"
+# navigator/widgets/editor/edit_window/edit_window.nml:252
 "C~o~py to..." = "A~f~rita í..."
-# navigator/widgets/editor/edit_window/edit_window.nml:242
+# navigator/widgets/editor/edit_window/edit_window.nml:253
 "Write the block to a file" = "Skrifa blokkina í skrá"
-# navigator/widgets/editor/edit_window/edit_window.nml:243
+# navigator/widgets/editor/edit_window/edit_window.nml:254
 "P~a~ste from..." = "Líma ú~r~..."
-# navigator/widgets/editor/edit_window/edit_window.nml:244
-"Insert a file's text at the cursor" = "Setja texta skrár inn við bendilinn"
-# navigator/widgets/editor/edit_window/edit_window.nml:247
-"Delete the selection without copying it to the clipboard" = "Eyða valinu án þess að afrita það á klippiborðið"
 # navigator/widgets/editor/edit_window/edit_window.nml:255
-"Delete a line, a word or the rest of the line" = "Eyða línu, orði eða restinni af línunni"
-# navigator/widgets/editor/edit_window/edit_window.nml:256, navigator/widgets/editor/file_editor/mouse.py:70
-"~D~elete line" = "Eyða ~l~ínu"
-# navigator/widgets/editor/edit_window/edit_window.nml:257, navigator/widgets/editor/file_editor/mouse.py:71
-"Delete ~w~ord left" = "Eyða orði til ~v~instri"
+"Insert a file's text at the cursor" = "Setja texta skrár inn við bendilinn"
 # navigator/widgets/editor/edit_window/edit_window.nml:258
-"Delete word ri~g~ht" = "Eyða orði til ~h~ægri"
-# navigator/widgets/editor/edit_window/edit_window.nml:259
-"Delete from the cursor to the start of the next word" = "Eyða frá bendli að upphafi næsta orðs"
-# navigator/widgets/editor/edit_window/edit_window.nml:260
-"Delete to e~n~d of line" = "Eyða að ~e~nda"
-# navigator/widgets/editor/edit_window/edit_window.nml:261
-"Delete from the cursor to the end of the line" = "Eyða frá bendli að enda línunnar"
-# navigator/widgets/editor/edit_window/edit_window.nml:262
-"Insert l~i~ne" = "Set~j~a inn línu"
-# navigator/widgets/editor/edit_window/edit_window.nml:264, navigator/widgets/shell/main_menu/main_menu.nml:92
-"~F~ile" = "~S~krá"
-# navigator/widgets/editor/edit_window/edit_window.nml:266, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135
-"~O~pen..." = "~O~pna..."
-# navigator/widgets/editor/edit_window/edit_window.nml:267, navigator/widgets/drives/host_key_query/host_key_query.py:26
-"~S~ave" = "~V~ista"
-# navigator/widgets/editor/edit_window/edit_window.nml:268
-"Save ~a~s..." = "V~i~sta sem..."
+"Delete the selection without copying it to the clipboard" = "Eyða valinu án þess að afrita það á klippiborðið"
+# navigator/widgets/editor/edit_window/edit_window.nml:266
+"Delete a line, a word or the rest of the line" = "Eyða línu, orði eða restinni af línunni"
+# navigator/widgets/editor/edit_window/edit_window.nml:267, navigator/widgets/editor/file_editor/mouse.py:70
+"~D~elete line" = "Eyða ~l~ínu"
+# navigator/widgets/editor/edit_window/edit_window.nml:268, navigator/widgets/editor/file_editor/mouse.py:71
+"Delete ~w~ord left" = "Eyða orði til ~v~instri"
 # navigator/widgets/editor/edit_window/edit_window.nml:269
-"Save a~l~l..." = "Vista ~a~llt..."
-# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/shell/main_menu/main_menu.nml:574
-"New ~v~iew" = "Ný ~s~ýn"
+"Delete word ri~g~ht" = "Eyða orði til ~h~ægri"
+# navigator/widgets/editor/edit_window/edit_window.nml:270
+"Delete from the cursor to the start of the next word" = "Eyða frá bendli að upphafi næsta orðs"
+# navigator/widgets/editor/edit_window/edit_window.nml:271
+"Delete to e~n~d of line" = "Eyða að ~e~nda"
 # navigator/widgets/editor/edit_window/edit_window.nml:272
+"Delete from the cursor to the end of the line" = "Eyða frá bendli að enda línunnar"
+# navigator/widgets/editor/edit_window/edit_window.nml:273
+"Insert l~i~ne" = "Set~j~a inn línu"
+# navigator/widgets/editor/edit_window/edit_window.nml:275, navigator/widgets/shell/main_menu/main_menu.nml:92
+"~F~ile" = "~S~krá"
+# navigator/widgets/editor/edit_window/edit_window.nml:277, navigator/widgets/shell/main_menu/main_menu.nml:120, navigator/widgets/shell/main_menu/main_menu.nml:135 ...
+"~O~pen..." = "~O~pna..."
+# navigator/widgets/editor/edit_window/edit_window.nml:278, navigator/widgets/drives/host_key_query/host_key_query.py:26
+"~S~ave" = "~V~ista"
+# navigator/widgets/editor/edit_window/edit_window.nml:279
+"Save ~a~s..." = "V~i~sta sem..."
+# navigator/widgets/editor/edit_window/edit_window.nml:280
+"Save a~l~l..." = "Vista ~a~llt..."
+# navigator/widgets/editor/edit_window/edit_window.nml:282, navigator/widgets/shell/main_menu/main_menu.nml:584
+"New ~v~iew" = "Ný ~s~ýn"
+# navigator/widgets/editor/edit_window/edit_window.nml:283
 "Open another window on this text" = "Opna annan glugga á þennan texta"
-# navigator/widgets/editor/edit_window/edit_window.nml:276
+# navigator/widgets/editor/edit_window/edit_window.nml:287
 "Line en~d~ings" = "Línu~e~ndar"
-# navigator/widgets/editor/edit_window/edit_window.nml:278
+# navigator/widgets/editor/edit_window/edit_window.nml:289
 "En~c~oding" = "~K~óðun"
-# navigator/widgets/editor/edit_window/edit_window.nml:281, navigator/widgets/shell/main_menu/main_menu.nml:241
+# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/shell/main_menu/main_menu.nml:251
 "~P~rint" = "~P~renta"
-# navigator/widgets/editor/edit_window/edit_window.nml:282
+# navigator/widgets/editor/edit_window/edit_window.nml:293
 "Print ~b~lock" = "Prenta ~b~lokk"
-# navigator/widgets/editor/edit_window/edit_window.nml:285
-"~M~ain menu" = "Aða~l~valmynd"
-# navigator/widgets/editor/edit_window/edit_window.nml:286, navigator/widgets/shell/main_menu/main_menu.nml:304
-"E~x~it" = "~H~ætta"
-# navigator/widgets/editor/edit_window/edit_window.nml:287, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
-"~S~earch" = "Le~i~ta"
-# navigator/widgets/editor/edit_window/edit_window.nml:290
-"Find ~b~ar" = "Leitar~s~tika"
-# navigator/widgets/editor/edit_window/edit_window.nml:291
-"Search as you type, in a bar over the text" = "Leita meðan skrifað er, í stiku yfir textanum"
-# navigator/widgets/editor/edit_window/edit_window.nml:292
-"Replace b~a~r" = "S~k~iptistika"
-# navigator/widgets/editor/edit_window/edit_window.nml:294, navigator/widgets/shell/main_menu/main_menu.nml:142, navigator/widgets/editor/file_editor/mouse.py:74
-"~F~ind..." = "~F~inna..."
-# navigator/widgets/editor/edit_window/edit_window.nml:295, navigator/widgets/editor/file_editor/mouse.py:75
-"~R~eplace..." = "Sk~i~pta út..."
 # navigator/widgets/editor/edit_window/edit_window.nml:296
-"~S~earch again" = "Leita ~a~ftur"
-# navigator/widgets/editor/edit_window/edit_window.nml:297
-"Re~v~ersed search" = "~Ö~fug leit"
-# navigator/widgets/editor/edit_window/edit_window.nml:298
-"~G~o to line number..." = "Fara í ~l~ínu..."
-# navigator/widgets/editor/edit_window/edit_window.nml:300
-"~M~atching bracket" = "Sams~v~arandi svigi"
+"~M~ain menu" = "Aða~l~valmynd"
+# navigator/widgets/editor/edit_window/edit_window.nml:297, navigator/widgets/shell/main_menu/main_menu.nml:314
+"E~x~it" = "~H~ætta"
+# navigator/widgets/editor/edit_window/edit_window.nml:298, navigator/widgets/shell/unicode_chart/unicode_chart.nml:39
+"~S~earch" = "Le~i~ta"
 # navigator/widgets/editor/edit_window/edit_window.nml:301
-"Jump to the bracket that pairs with the one at the cursor" = "Stökkva á svigann sem parast við þann við bendilinn"
-# navigator/widgets/editor/edit_window/edit_window.nml:306
-"Pla~c~e marker" = "Setja ~m~erki"
+"Find ~b~ar" = "Leitar~s~tika"
+# navigator/widgets/editor/edit_window/edit_window.nml:302
+"Search as you type, in a bar over the text" = "Leita meðan skrifað er, í stiku yfir textanum"
+# navigator/widgets/editor/edit_window/edit_window.nml:303
+"Replace b~a~r" = "S~k~iptistika"
+# navigator/widgets/editor/edit_window/edit_window.nml:305, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
+"~F~ind..." = "~F~inna..."
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/editor/file_editor/mouse.py:75
+"~R~eplace..." = "Sk~i~pta út..."
+# navigator/widgets/editor/edit_window/edit_window.nml:307
+"~S~earch again" = "Leita ~a~ftur"
 # navigator/widgets/editor/edit_window/edit_window.nml:308
-"Keep the cursor's place as one of nine markers" = "Geyma stað bendilsins sem eitt af níu merkjum"
-# navigator/widgets/editor/edit_window/edit_window.nml:309, navigator/widgets/editor/edit_window/edit_window.nml:330
-"Marker ~1~" = "Merki ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:310
-"Keep the cursor's place as marker 1" = "Geyma stað bendilsins sem merki 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:311, navigator/widgets/editor/edit_window/edit_window.nml:332
-"Marker ~2~" = "Merki ~2~"
+"Re~v~ersed search" = "~Ö~fug leit"
+# navigator/widgets/editor/edit_window/edit_window.nml:309
+"~G~o to line number..." = "Fara í ~l~ínu..."
+# navigator/widgets/editor/edit_window/edit_window.nml:311
+"~M~atching bracket" = "Sams~v~arandi svigi"
 # navigator/widgets/editor/edit_window/edit_window.nml:312
+"Jump to the bracket that pairs with the one at the cursor" = "Stökkva á svigann sem parast við þann við bendilinn"
+# navigator/widgets/editor/edit_window/edit_window.nml:317
+"Pla~c~e marker" = "Setja ~m~erki"
+# navigator/widgets/editor/edit_window/edit_window.nml:319
+"Keep the cursor's place as one of nine markers" = "Geyma stað bendilsins sem eitt af níu merkjum"
+# navigator/widgets/editor/edit_window/edit_window.nml:320, navigator/widgets/editor/edit_window/edit_window.nml:341
+"Marker ~1~" = "Merki ~1~"
+# navigator/widgets/editor/edit_window/edit_window.nml:321
+"Keep the cursor's place as marker 1" = "Geyma stað bendilsins sem merki 1"
+# navigator/widgets/editor/edit_window/edit_window.nml:322, navigator/widgets/editor/edit_window/edit_window.nml:343
+"Marker ~2~" = "Merki ~2~"
+# navigator/widgets/editor/edit_window/edit_window.nml:323
 "Keep the cursor's place as marker 2" = "Geyma stað bendilsins sem merki 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:313, navigator/widgets/editor/edit_window/edit_window.nml:334
+# navigator/widgets/editor/edit_window/edit_window.nml:324, navigator/widgets/editor/edit_window/edit_window.nml:345
 "Marker ~3~" = "Merki ~3~"
-# navigator/widgets/editor/edit_window/edit_window.nml:314
+# navigator/widgets/editor/edit_window/edit_window.nml:325
 "Keep the cursor's place as marker 3" = "Geyma stað bendilsins sem merki 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:315, navigator/widgets/editor/edit_window/edit_window.nml:336
+# navigator/widgets/editor/edit_window/edit_window.nml:326, navigator/widgets/editor/edit_window/edit_window.nml:347
 "Marker ~4~" = "Merki ~4~"
-# navigator/widgets/editor/edit_window/edit_window.nml:316
-"Keep the cursor's place as marker 4" = "Geyma stað bendilsins sem merki 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:317, navigator/widgets/editor/edit_window/edit_window.nml:338
-"Marker ~5~" = "Merki ~5~"
-# navigator/widgets/editor/edit_window/edit_window.nml:318
-"Keep the cursor's place as marker 5" = "Geyma stað bendilsins sem merki 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:319, navigator/widgets/editor/edit_window/edit_window.nml:340
-"Marker ~6~" = "Merki ~6~"
-# navigator/widgets/editor/edit_window/edit_window.nml:320
-"Keep the cursor's place as marker 6" = "Geyma stað bendilsins sem merki 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:321, navigator/widgets/editor/edit_window/edit_window.nml:342
-"Marker ~7~" = "Merki ~7~"
-# navigator/widgets/editor/edit_window/edit_window.nml:322
-"Keep the cursor's place as marker 7" = "Geyma stað bendilsins sem merki 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:323, navigator/widgets/editor/edit_window/edit_window.nml:344
-"Marker ~8~" = "Merki ~8~"
-# navigator/widgets/editor/edit_window/edit_window.nml:324
-"Keep the cursor's place as marker 8" = "Geyma stað bendilsins sem merki 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:325, navigator/widgets/editor/edit_window/edit_window.nml:346
-"Marker ~9~" = "Merki ~9~"
-# navigator/widgets/editor/edit_window/edit_window.nml:326
-"Keep the cursor's place as marker 9" = "Geyma stað bendilsins sem merki 9"
 # navigator/widgets/editor/edit_window/edit_window.nml:327
-"G~o~ to marker" = "Fa~r~a á merki"
+"Keep the cursor's place as marker 4" = "Geyma stað bendilsins sem merki 4"
+# navigator/widgets/editor/edit_window/edit_window.nml:328, navigator/widgets/editor/edit_window/edit_window.nml:349
+"Marker ~5~" = "Merki ~5~"
 # navigator/widgets/editor/edit_window/edit_window.nml:329
-"Take the cursor back to a place kept as a marker" = "Færa bendilinn aftur á stað sem geymdur er sem merki"
+"Keep the cursor's place as marker 5" = "Geyma stað bendilsins sem merki 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/edit_window/edit_window.nml:351
+"Marker ~6~" = "Merki ~6~"
 # navigator/widgets/editor/edit_window/edit_window.nml:331
-"Take the cursor back to marker 1" = "Færa bendilinn aftur á merki 1"
+"Keep the cursor's place as marker 6" = "Geyma stað bendilsins sem merki 6"
+# navigator/widgets/editor/edit_window/edit_window.nml:332, navigator/widgets/editor/edit_window/edit_window.nml:353
+"Marker ~7~" = "Merki ~7~"
 # navigator/widgets/editor/edit_window/edit_window.nml:333
-"Take the cursor back to marker 2" = "Færa bendilinn aftur á merki 2"
+"Keep the cursor's place as marker 7" = "Geyma stað bendilsins sem merki 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:334, navigator/widgets/editor/edit_window/edit_window.nml:355
+"Marker ~8~" = "Merki ~8~"
 # navigator/widgets/editor/edit_window/edit_window.nml:335
-"Take the cursor back to marker 3" = "Færa bendilinn aftur á merki 3"
+"Keep the cursor's place as marker 8" = "Geyma stað bendilsins sem merki 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:336, navigator/widgets/editor/edit_window/edit_window.nml:357
+"Marker ~9~" = "Merki ~9~"
 # navigator/widgets/editor/edit_window/edit_window.nml:337
-"Take the cursor back to marker 4" = "Færa bendilinn aftur á merki 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:339
-"Take the cursor back to marker 5" = "Færa bendilinn aftur á merki 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:341
-"Take the cursor back to marker 6" = "Færa bendilinn aftur á merki 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:343
-"Take the cursor back to marker 7" = "Færa bendilinn aftur á merki 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Take the cursor back to marker 8" = "Færa bendilinn aftur á merki 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:347
-"Take the cursor back to marker 9" = "Færa bendilinn aftur á merki 9"
+"Keep the cursor's place as marker 9" = "Geyma stað bendilsins sem merki 9"
+# navigator/widgets/editor/edit_window/edit_window.nml:338
+"G~o~ to marker" = "Fa~r~a á merki"
+# navigator/widgets/editor/edit_window/edit_window.nml:340
+"Take the cursor back to a place kept as a marker" = "Færa bendilinn aftur á stað sem geymdur er sem merki"
+# navigator/widgets/editor/edit_window/edit_window.nml:342
+"Take the cursor back to marker 1" = "Færa bendilinn aftur á merki 1"
+# navigator/widgets/editor/edit_window/edit_window.nml:344
+"Take the cursor back to marker 2" = "Færa bendilinn aftur á merki 2"
+# navigator/widgets/editor/edit_window/edit_window.nml:346
+"Take the cursor back to marker 3" = "Færa bendilinn aftur á merki 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:348
-"Pa~r~agraph" = "Ef~n~isgrein"
-# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:362
-"~J~ustify" = "~J~afna"
-# navigator/widgets/editor/edit_window/edit_window.nml:351
-"Justify the block's paragraph to both margins" = "Jafna efnisgrein blokkarinnar að báðum spássíum"
-# navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:364
-"~R~ight" = "~H~ægri"
-# navigator/widgets/editor/edit_window/edit_window.nml:353, navigator/widgets/editor/edit_window/edit_window.nml:366
-"~L~eft" = "~V~instri"
-# navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:368
-"~C~enter" = "~M~iðja"
+"Take the cursor back to marker 4" = "Færa bendilinn aftur á merki 4"
+# navigator/widgets/editor/edit_window/edit_window.nml:350
+"Take the cursor back to marker 5" = "Færa bendilinn aftur á merki 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:352
+"Take the cursor back to marker 6" = "Færa bendilinn aftur á merki 6"
+# navigator/widgets/editor/edit_window/edit_window.nml:354
+"Take the cursor back to marker 7" = "Færa bendilinn aftur á merki 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:356
+"Take the cursor back to marker 8" = "Færa bendilinn aftur á merki 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:358
+"Take the cursor back to marker 9" = "Færa bendilinn aftur á merki 9"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
+"Pa~r~agraph" = "Ef~n~isgrein"
+# navigator/widgets/editor/edit_window/edit_window.nml:361, navigator/widgets/editor/edit_window/edit_window.nml:373
+"~J~ustify" = "~J~afna"
+# navigator/widgets/editor/edit_window/edit_window.nml:362
+"Justify the block's paragraph to both margins" = "Jafna efnisgrein blokkarinnar að báðum spássíum"
+# navigator/widgets/editor/edit_window/edit_window.nml:363, navigator/widgets/editor/edit_window/edit_window.nml:375
+"~R~ight" = "~H~ægri"
+# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:377
+"~L~eft" = "~V~instri"
+# navigator/widgets/editor/edit_window/edit_window.nml:365, navigator/widgets/editor/edit_window/edit_window.nml:379
+"~C~enter" = "~M~iðja"
+# navigator/widgets/editor/edit_window/edit_window.nml:370
 "Current li~n~e" = "Núverandi ~l~ína"
-# navigator/widgets/editor/edit_window/edit_window.nml:361
+# navigator/widgets/editor/edit_window/edit_window.nml:372
 "Format the cursor's line alone" = "Sníða aðeins línu bendilsins"
-# navigator/widgets/editor/edit_window/edit_window.nml:363
+# navigator/widgets/editor/edit_window/edit_window.nml:374
 "Justify the cursor's line to both margins" = "Jafna línu bendilsins að báðum spássíum"
-# navigator/widgets/editor/edit_window/edit_window.nml:365
+# navigator/widgets/editor/edit_window/edit_window.nml:376
 "Put the cursor's line against the right margin" = "Setja línu bendilsins að hægri spássíu"
-# navigator/widgets/editor/edit_window/edit_window.nml:367
-"Put the cursor's line at the left margin" = "Setja línu bendilsins á vinstri spássíu"
-# navigator/widgets/editor/edit_window/edit_window.nml:369
-"Center the cursor's line between the margins" = "Miðja línu bendilsins milli spássía"
-# navigator/widgets/editor/edit_window/edit_window.nml:371
-"~M~argins..." = "~S~pássíur..."
-# navigator/widgets/editor/edit_window/edit_window.nml:372, navigator/widgets/editor/edit_window/edit_window.nml:421, navigator/widgets/editor/edit_window/edit_window.nml:426 ...
-"~B~lock" = "~B~lokk"
-# navigator/widgets/editor/edit_window/edit_window.nml:377
-"Mar~k~ start" = "Merkja ~u~pphaf"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Begin the block at the cursor" = "Hefja blokkina við bendilinn"
-# navigator/widgets/editor/edit_window/edit_window.nml:379
-"Mark ~e~nd" = "Merkja ~e~nda"
+"Put the cursor's line at the left margin" = "Setja línu bendilsins á vinstri spássíu"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"End the block at the cursor" = "Ljúka blokkinni við bendilinn"
-# navigator/widgets/editor/edit_window/edit_window.nml:381
-"Mark ~w~ord" = "Merkja ~o~rð"
+"Center the cursor's line between the margins" = "Miðja línu bendilsins milli spássía"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"Mark the word at the cursor as the block" = "Merkja orðið við bendilinn sem blokk"
-# navigator/widgets/editor/edit_window/edit_window.nml:383
-"Mark li~n~e" = "Merkja ~l~ínu"
-# navigator/widgets/editor/edit_window/edit_window.nml:384
-"Mark the cursor's line as the block" = "Merkja línu bendilsins sem blokk"
-# navigator/widgets/editor/edit_window/edit_window.nml:386
-"~G~o to block start" = "Fara á upphaf ~b~lokkar"
-# navigator/widgets/editor/edit_window/edit_window.nml:387
-"Take the cursor to where the block begins" = "Færa bendilinn þangað sem blokkin hefst"
+"~M~argins..." = "~S~pássíur..."
+# navigator/widgets/editor/edit_window/edit_window.nml:383, navigator/widgets/editor/edit_window/edit_window.nml:432, navigator/widgets/editor/edit_window/edit_window.nml:437 ...
+"~B~lock" = "~B~lokk"
 # navigator/widgets/editor/edit_window/edit_window.nml:388
-"Go to block en~d~" = "F~a~ra á enda blokkar"
+"Mar~k~ start" = "Merkja ~u~pphaf"
 # navigator/widgets/editor/edit_window/edit_window.nml:389
-"Take the cursor to where the block ends" = "Færa bendilinn þangað sem blokkin endar"
+"Begin the block at the cursor" = "Hefja blokkina við bendilinn"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Mark ~e~nd" = "Merkja ~e~nda"
 # navigator/widgets/editor/edit_window/edit_window.nml:391
-"~M~ove" = "~F~æra"
+"End the block at the cursor" = "Ljúka blokkinni við bendilinn"
+# navigator/widgets/editor/edit_window/edit_window.nml:392
+"Mark ~w~ord" = "Merkja ~o~rð"
 # navigator/widgets/editor/edit_window/edit_window.nml:393
-"~I~ndent" = "~I~nndráttur"
+"Mark the word at the cursor as the block" = "Merkja orðið við bendilinn sem blokk"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"~U~nindent" = "~M~innka inndrátt"
-# navigator/widgets/editor/edit_window/edit_window.nml:396
-"~H~ide/show block" = "Fela/~s~ýna blokk"
+"Mark li~n~e" = "Merkja ~l~ínu"
+# navigator/widgets/editor/edit_window/edit_window.nml:395
+"Mark the cursor's line as the block" = "Merkja línu bendilsins sem blokk"
 # navigator/widgets/editor/edit_window/edit_window.nml:397
-"Hide the marked block, or show it again" = "Fela merktu blokkina, eða sýna hana aftur"
+"~G~o to block start" = "Fara á upphaf ~b~lokkar"
+# navigator/widgets/editor/edit_window/edit_window.nml:398
+"Take the cursor to where the block begins" = "Færa bendilinn þangað sem blokkin hefst"
 # navigator/widgets/editor/edit_window/edit_window.nml:399
-"U~p~percase" = "~H~ástafir"
-# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/edit_window/edit_window.nml:422
-"~L~owercase" = "Lá~g~stafir"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
-"Capi~t~alize" = "F~y~rsti hástafur"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
-"~S~ort" = "~R~aða"
+"Go to block en~d~" = "F~a~ra á enda blokkar"
+# navigator/widgets/editor/edit_window/edit_window.nml:400
+"Take the cursor to where the block ends" = "Færa bendilinn þangað sem blokkin endar"
+# navigator/widgets/editor/edit_window/edit_window.nml:402
+"~M~ove" = "~F~æra"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"Sort the lines by the column block" = "Raða línunum eftir dálkblokkinni"
-# navigator/widgets/editor/edit_window/edit_window.nml:406
-"C~a~lculate sum" = "Rei~k~na summu"
+"~I~ndent" = "~I~nndráttur"
+# navigator/widgets/editor/edit_window/edit_window.nml:405
+"~U~nindent" = "~M~innka inndrátt"
 # navigator/widgets/editor/edit_window/edit_window.nml:407
-"Add up the column block's numbers; the sum goes to the clipboard" = "Leggja saman tölur dálkblokkarinnar; summan fer á klippiborðið"
+"~H~ide/show block" = "Fela/~s~ýna blokk"
 # navigator/widgets/editor/edit_window/edit_window.nml:408
-"~M~isc" = "Ý~m~islegt"
+"Hide the marked block, or show it again" = "Fela merktu blokkina, eða sýna hana aftur"
 # navigator/widgets/editor/edit_window/edit_window.nml:410
-"Insert ~d~ate" = "Setja inn ~d~agsetningu"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
-"Insert ~t~ime" = "Setja inn ~t~íma"
+"U~p~percase" = "~H~ástafir"
+# navigator/widgets/editor/edit_window/edit_window.nml:411, navigator/widgets/editor/edit_window/edit_window.nml:433
+"~L~owercase" = "Lá~g~stafir"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Du~p~licate line" = "Tvöfalda ~l~ínu"
-# navigator/widgets/editor/edit_window/edit_window.nml:413, navigator/widgets/shell/main_menu/main_menu.nml:366
-"Character ta~b~le" = "~S~tafatafla"
+"Capi~t~alize" = "F~y~rsti hástafur"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"Line Dra~w~ing" = "Lí~n~uteikning"
+"~S~ort" = "~R~aða"
 # navigator/widgets/editor/edit_window/edit_window.nml:415
-"Draw lines with the arrow keys: off, single, double" = "Teikna línur með örvum: af, einföld, tvöföld"
+"Sort the lines by the column block" = "Raða línunum eftir dálkblokkinni"
 # navigator/widgets/editor/edit_window/edit_window.nml:417
+"C~a~lculate sum" = "Rei~k~na summu"
+# navigator/widgets/editor/edit_window/edit_window.nml:418
+"Add up the column block's numbers; the sum goes to the clipboard" = "Leggja saman tölur dálkblokkarinnar; summan fer á klippiborðið"
+# navigator/widgets/editor/edit_window/edit_window.nml:419
+"~M~isc" = "Ý~m~islegt"
+# navigator/widgets/editor/edit_window/edit_window.nml:421
+"Insert ~d~ate" = "Setja inn ~d~agsetningu"
+# navigator/widgets/editor/edit_window/edit_window.nml:422
+"Insert ~t~ime" = "Setja inn ~t~íma"
+# navigator/widgets/editor/edit_window/edit_window.nml:423
+"Du~p~licate line" = "Tvöfalda ~l~ínu"
+# navigator/widgets/editor/edit_window/edit_window.nml:424, navigator/widgets/shell/main_menu/main_menu.nml:376
+"Character ta~b~le" = "~S~tafatafla"
+# navigator/widgets/editor/edit_window/edit_window.nml:425
+"Line Dra~w~ing" = "Lí~n~uteikning"
+# navigator/widgets/editor/edit_window/edit_window.nml:426
+"Draw lines with the arrow keys: off, single, double" = "Teikna línur með örvum: af, einföld, tvöföld"
+# navigator/widgets/editor/edit_window/edit_window.nml:428
 "~U~ppercase" = "~H~ástafir"
-# navigator/widgets/editor/edit_window/edit_window.nml:419, navigator/widgets/editor/edit_window/edit_window.nml:424, navigator/widgets/editor/edit_window/edit_window.nml:429
+# navigator/widgets/editor/edit_window/edit_window.nml:430, navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:440
 "~W~ord" = "~O~rð"
-# navigator/widgets/editor/edit_window/edit_window.nml:420, navigator/widgets/editor/edit_window/edit_window.nml:425, navigator/widgets/editor/edit_window/edit_window.nml:430
+# navigator/widgets/editor/edit_window/edit_window.nml:431, navigator/widgets/editor/edit_window/edit_window.nml:436, navigator/widgets/editor/edit_window/edit_window.nml:441
 "~L~ine" = "~L~ína"
-# navigator/widgets/editor/edit_window/edit_window.nml:427, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:438, navigator/widgets/editor/file_editor/mouse.py:83
 "~C~apitalize" = "~F~yrsti hástafur"
-# navigator/widgets/editor/edit_window/edit_window.nml:432
+# navigator/widgets/editor/edit_window/edit_window.nml:443
 "Optio~n~s" = "~V~alkostir"
-# navigator/widgets/editor/edit_window/edit_window.nml:434
+# navigator/widgets/editor/edit_window/edit_window.nml:445
 "~B~ackspace indents" = "~B~ackspace dregur inn"
-# navigator/widgets/editor/edit_window/edit_window.nml:435
-"Backspace at a line's start goes back to an indent above" = "Backspace í upphafi línu fer á inndrátt ofar"
-# navigator/widgets/editor/edit_window/edit_window.nml:436
-"AutoB~r~ackets" = "Sjálfvirkir ~s~vigar"
-# navigator/widgets/editor/edit_window/edit_window.nml:437
-"Auto~i~ndent" = "Sjálfvirkur ~i~nndráttur"
-# navigator/widgets/editor/edit_window/edit_window.nml:438
-"~A~uto wrap" = "Sjálfvirk ~l~ínuskipting"
-# navigator/widgets/editor/edit_window/edit_window.nml:439, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "~J~afna við línuskiptingu"
-# navigator/widgets/editor/edit_window/edit_window.nml:440
-"Widen a wrapped line to the margin" = "Breikka skipta línu að spássíu"
-# navigator/widgets/editor/edit_window/edit_window.nml:441, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "Lóð~r~éttar blokkir"
-# navigator/widgets/editor/edit_window/edit_window.nml:442
-"Mark column blocks instead of line ones" = "Merkja dálkblokkir í stað línublokka"
-# navigator/widgets/editor/edit_window/edit_window.nml:443, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "Bes~t~ fylling"
-# navigator/widgets/editor/edit_window/edit_window.nml:444
-"Write blanks as tabs where they reach a tab stop" = "Skrifa bil sem dálkstafi þar sem þau ná dálkstoppi"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"~T~ab characters" = "~D~álkstafir"
+"Backspace at a line's start goes back to an indent above" = "Backspace í upphafi línu fer á inndrátt ofar"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Tab types tab characters, not spaces" = "Tab skrifar dálkstafi, ekki bil"
+"AutoB~r~ackets" = "Sjálfvirkir ~s~vigar"
+# navigator/widgets/editor/edit_window/edit_window.nml:448
+"Auto~i~ndent" = "Sjálfvirkur ~i~nndráttur"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Soft ~w~rap" = "~M~júk línuskipting"
-# navigator/widgets/editor/edit_window/edit_window.nml:450
-"Show long lines wrapped at the edge, the text unchanged" = "Sýna langar línur skiptar við brún, textinn óbreyttur"
-# navigator/widgets/editor/edit_window/edit_window.nml:452
-"Line ~n~umbers" = "Lí~n~unúmer"
+"~A~uto wrap" = "Sjálfvirk ~l~ínuskipting"
+# navigator/widgets/editor/edit_window/edit_window.nml:450, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "~J~afna við línuskiptingu"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"Widen a wrapped line to the margin" = "Breikka skipta línu að spássíu"
+# navigator/widgets/editor/edit_window/edit_window.nml:452, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "Lóð~r~éttar blokkir"
 # navigator/widgets/editor/edit_window/edit_window.nml:453
-"Number the lines in a gutter beside the text" = "Númera línurnar í stiku við textann"
-# navigator/widgets/editor/edit_window/edit_window.nml:454
-"Current ~l~ine highlight" = "Lýs~a~ núverandi línu"
+"Mark column blocks instead of line ones" = "Merkja dálkblokkir í stað línublokka"
+# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "Bes~t~ fylling"
 # navigator/widgets/editor/edit_window/edit_window.nml:455
-"Current ~c~olumn highlight" = "Lýsa nú~v~erandi dálk"
-# navigator/widgets/editor/edit_window/edit_window.nml:456
-"Syntax ~h~ighlight" = "S~e~tningarlitun"
+"Write blanks as tabs where they reach a tab stop" = "Skrifa bil sem dálkstafi þar sem þau ná dálkstoppi"
+# navigator/widgets/editor/edit_window/edit_window.nml:457
+"~T~ab characters" = "~D~álkstafir"
 # navigator/widgets/editor/edit_window/edit_window.nml:458
-"Show hi~d~den characters" = "Sýna ~f~alda stafi"
+"Tab types tab characters, not spaces" = "Tab skrifar dálkstafi, ekki bil"
+# navigator/widgets/editor/edit_window/edit_window.nml:460
+"Soft ~w~rap" = "~M~júk línuskipting"
+# navigator/widgets/editor/edit_window/edit_window.nml:461
+"Show long lines wrapped at the edge, the text unchanged" = "Sýna langar línur skiptar við brún, textinn óbreyttur"
 # navigator/widgets/editor/edit_window/edit_window.nml:463
+"Line ~n~umbers" = "Lí~n~unúmer"
+# navigator/widgets/editor/edit_window/edit_window.nml:464
+"Number the lines in a gutter beside the text" = "Númera línurnar í stiku við textann"
+# navigator/widgets/editor/edit_window/edit_window.nml:465
+"Current ~l~ine highlight" = "Lýs~a~ núverandi línu"
+# navigator/widgets/editor/edit_window/edit_window.nml:466
+"Current ~c~olumn highlight" = "Lýsa nú~v~erandi dálk"
+# navigator/widgets/editor/edit_window/edit_window.nml:467
+"Syntax ~h~ighlight" = "S~e~tningarlitun"
+# navigator/widgets/editor/edit_window/edit_window.nml:469
+"Show hi~d~den characters" = "Sýna ~f~alda stafi"
+# navigator/widgets/editor/edit_window/edit_window.nml:474
 "File t~y~pe" = "Skráar~g~erð"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Skipta út"
@@ -547,7 +547,7 @@ flag = "IS"
 "E~n~tries" = "~F~ærslur"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:206, navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:274
 "~A~dd" = "Bæta ~v~ið"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:216, navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:284, navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:54 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:216, navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:284, navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:99 ...
 "~E~dit" = "~B~reyta"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:237
 "~C~lear" = "~H~reinsa"
@@ -575,7 +575,7 @@ flag = "IS"
 "No COW" = "No COW"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:330
 "Compress" = "Þjappa"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:330, navigator/widgets/shell/commands.py:421, navigator/widgets/shell/service_window/journal_window.py:224 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:330, navigator/widgets/shell/commands.py:444, navigator/widgets/shell/service_window/journal_window.py:224 ...
 "Journal" = "Dagbók"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:330
 "Top dir" = "Top dir"
@@ -615,7 +615,7 @@ flag = "IS"
 "Files" = "Skrár"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:364
 "Dirs" = "Möppur"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:364, navigator/widgets/editor/find_bar/find_bar.py:320, navigator/widgets/shell/commands.py:445 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:364, navigator/widgets/editor/find_bar/find_bar.py:320, navigator/widgets/shell/commands.py:468 ...
 "All" = "Allt"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:365
 "Only the tagged directories themselves change" = "Aðeins merktu möppurnar sjálfar breytast"
@@ -835,7 +835,7 @@ flag = "IS"
 "Give this answer for every file that is already there" = "Gefa þetta svar fyrir hverja skrá sem er þegar til"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "~Y~firskrifa"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:642, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:648, navigator/widgets/manager/manager/encoding.py:524 ...
 "A~p~pend" = "~B~æta við"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "~E~ndurnefna"
@@ -933,7 +933,7 @@ flag = "IS"
 "Classic ~t~etris" = "Klassískt ~t~etris"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:50
 "Penti~x~" = "Penti~x~"
-# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:471
+# navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:57, navigator/widgets/setup/system_setup_page/system_setup_page.nml:43, navigator/widgets/shell/main_menu/main_menu.nml:481
 "~O~ptions" = "~V~alkostir"
 # navigator/widgets/game/game_setup_dialog/game_setup_dialog.nml:66
 "~P~iece preview" = "~F~orskoðun kubbs"
@@ -941,7 +941,7 @@ flag = "IS"
 "Show the next piece (it scores less)" = "Sýna næsta kubb (gefur færri stig)"
 # navigator/widgets/game/game_window/game_window.nml:22
 "Navigator's game" = "Leikur Navigator"
-# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:448
+# navigator/widgets/game/game_window/game_window.nml:71, navigator/widgets/game/game_window/game_window.nml:104, navigator/widgets/shell/main_menu/main_menu.nml:458
 "~N~ew" = "~N~ýr"
 # navigator/widgets/game/game_window/game_window.nml:76, navigator/widgets/game/game_window/game_window.nml:107
 "~S~etup" = "~S~tillingar"
@@ -961,8 +961,6 @@ flag = "IS"
 "Pre~v~iew" = "~F~orskoðun"
 # navigator/widgets/game/game_window/game_window.nml:112
 "Show the next figure" = "Sýna næsta form"
-# navigator/widgets/game/game_window/game_window.nml:114, navigator/widgets/shell/calendar_window/calendar_window.nml:134, navigator/widgets/shell/main_menu/main_menu.nml:589 ...
-"~C~lose" = "Lo~k~a"
 # navigator/widgets/game/top_ten_dialog/top_ten_dialog.nml:10
 "Pentix Top Ten" = "Topp 10 í Pentix"
 # navigator/widgets/game/top_ten_dialog/top_ten_dialog.nml:10
@@ -1063,7 +1061,7 @@ flag = "IS"
 "~M~inimum size" = "~L~ágmarksstærð"
 # navigator/widgets/manager/duplicates_dialog/duplicates_dialog.nml:42
 "Search ~s~ubdirectories" = "Leita í ~u~ndirmöppum"
-# navigator/widgets/manager/filter_dialog/filter_dialog.nml:13, navigator/widgets/shell/commands.py:317, navigator/widgets/shell/commands.py:451 ...
+# navigator/widgets/manager/filter_dialog/filter_dialog.nml:13, navigator/widgets/shell/commands.py:340, navigator/widgets/shell/commands.py:474 ...
 "Filter" = "Sía"
 # navigator/widgets/manager/filter_dialog/filter_dialog.nml:39
 "~S~how" = "~S~ýna"
@@ -1229,7 +1227,7 @@ flag = "IS"
 "~J~ump to directory..." = "S~t~ökkva í möppu..."
 # navigator/widgets/manager/manager/manager.nml:398
 "zoxide's directories and the panels' history, searched by fzf" = "Möppur zoxide og ferill spjaldanna, leitað með fzf"
-# navigator/widgets/manager/manager/manager.nml:399, navigator/widgets/tree/tree_window/tree_window.nml:57, navigator/widgets/manager/manager/navigation.py:218
+# navigator/widgets/manager/manager/manager.nml:399, navigator/widgets/tree/tree_window/tree_window.nml:57, navigator/widgets/manager/manager/navigation.py:218 ...
 "Quick s~e~arch" = "~H~raðleit"
 # navigator/widgets/manager/manager/manager.nml:400, navigator/widgets/shell/monitor_window/monitor_window.nml:108, navigator/widgets/shell/process_window/process_window.nml:225 ...
 "~R~e-read" = "~E~ndurlesa"
@@ -1787,7 +1785,7 @@ flag = "IS"
 "1~0~ minutes" = "1~0~ mínútur"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "Kalla með ~m~úsinni"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1481, navigator/widgets/shell/commands.py:755
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1481, navigator/widgets/shell/commands.py:778
 "Settings" = "Stillingar"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Innbyggður ritill og skoðari, klippiborðið, bráðabirgðaskrár, villur og root-aðgangur"
@@ -1807,13 +1805,13 @@ flag = "IS"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "Hvaða skrár F3 sýnir unnar: sem síðu, mynd, töflu, tré eða gagnagrunn"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Hvernig skráaspjöldin hegða sér og líta út"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:510
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:520
 "What the information panel (Ctrl+L) shows" = "Hvað upplýsingaspjaldið (Ctrl+L) sýnir"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:513
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:523
 "How a new file manager's panels start" = "Hvernig spjöld nýs skráastjóra byrja"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Dálkarnir sem spjald sýnir á diski, í leitarlista og í safnskrá"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:519
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:529
 "Which files the panels show in which colour" = "Hvaða skrár spjöldin sýna í hvaða lit"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Fjartengingar: keep-alive, biðtími, aðgerðalausar tengingar og breyttar skrár"
@@ -1821,17 +1819,17 @@ flag = "IS"
 "Encryption's identity files, and how often Utilities' windows read again" = "Auðkennisskrár dulkóðunar, og hversu oft gluggar Tóla lesa aftur"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:76
 "System" = "Kerfi"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:767
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:79, navigator/widgets/shell/commands.py:790
 "Startup" = "Ræsing"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:773
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:796
 "Interface" = "Viðmót"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:787
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:810
 "Confirmations" = "Staðfestingar"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:88
 "Savers" = "Skjáhvílur"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:641
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:664
 "Country" = "Land"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:793
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:816
 "Editor/Viewer" = "Ritill/Skoðari"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:97
 "Viewer types" = "Gerðir skoðara"
@@ -2047,13 +2045,13 @@ flag = "IS"
 "The word read as two's complement; unticked, unsigned" = "Orðið lesið sem tvíandhverfa; ómerkt, án formerkis"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:385
 "Click a bit, or Space on it, to flip it" = "Smelltu á bita, eða Space á honum, til að snúa honum"
-# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:360
+# navigator/widgets/shell/calculator_window/calculator_window.nml:389, navigator/widgets/shell/main_menu/main_menu.nml:370
 "~C~alculator" = "Re~i~knivél"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:391
 "The calculator's faces, copying its value and closing it" = "Útlit reiknivélarinnar, afritun gildis og lokun"
 # navigator/widgets/shell/calculator_window/calculator_window.nml:398
 "~B~it toggling keypad" = "~B~italyklaborð"
-# navigator/widgets/shell/calendar_window/calendar_window.nml:38, navigator/widgets/shell/commands.py:552, navigator/lib/config/keybindings.py
+# navigator/widgets/shell/calendar_window/calendar_window.nml:38, navigator/widgets/shell/commands.py:575, navigator/lib/config/keybindings.py
 "Calendar" = "Dagatal"
 # navigator/widgets/shell/calendar_window/calendar_window.nml:100, navigator/widgets/shell/calendar_window/calendar_window.nml:123, navigator/widgets/shell/calendar_window/calendar_window.py:249
 "Go to current ~d~ate" = "Fara á ~d~aginn í dag"
@@ -2077,15 +2075,19 @@ flag = "IS"
 "S~w~ap calendars" = "Ví~x~la dagatölum"
 # navigator/widgets/shell/calendar_window/calendar_window.nml:128, navigator/widgets/shell/calendar_window/calendar_window.py:252
 "Calendar ~s~ystem" = "Da~g~atalskerfi"
-# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:13
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:25
 "Commands history" = "Skipanaferill"
-# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:41
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:38, navigator/widgets/shell/process_window/process_window.nml:95, navigator/widgets/shell/process_window/process_window.nml:238 ...
+"~F~ilter" = "~S~ía"
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:59, navigator/widgets/shell/process_window/process_window.nml:119, navigator/widgets/shell/service_window/service_window.nml:111
+"Clear the filter" = "Hreinsa síuna"
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:86
 "~R~un" = "~K~eyra"
-# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:48
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:93
 "~D~rop" = "~F~jarlægja"
-# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:60, navigator/widgets/shell/process_window/process_window.nml:188
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.nml:105, navigator/widgets/shell/process_window/process_window.nml:188
 "~K~ill" = "~D~repa"
-# navigator/widgets/shell/command_palette/command_palette.nml:19, navigator/widgets/shell/commands.py:584
+# navigator/widgets/shell/command_palette/command_palette.nml:19, navigator/widgets/shell/commands.py:607
 "Commands" = "Skipanir"
 # navigator/widgets/shell/edit_line_dialog/edit_line_dialog.nml:13, navigator/widgets/shell/commands.py:133
 "Edit History" = "Breytingaferill"
@@ -2125,7 +2127,7 @@ flag = "IS"
 "Navigator?" = "Navigator?"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "Hætta án spurningar héðan í frá (Valkostir > Staðfestingar)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1045, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521 ...
 "~O~pen" = "~O~pna"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "Um, skjáhvílan, SmartPad, ruslafatan og leikurinn"
@@ -2198,420 +2200,426 @@ flag = "IS"
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "Breyta skrá valinni í skráareit"
 # navigator/widgets/shell/main_menu/main_menu.nml:139
-"Open ~w~ith..." = "Opna ~m~eð..."
-# navigator/widgets/shell/main_menu/main_menu.nml:141
-"Open the file in a desktop application chosen from a list" = "Opna skrána í skjáborðsforriti völdu af lista"
-# navigator/widgets/shell/main_menu/main_menu.nml:146
-"Replace in files..." = "Skipta út í skrám..."
-# navigator/widgets/shell/main_menu/main_menu.nml:148
-"Find files holding a text and replace it in them, file by file" = "Finna skrár sem innihalda texta og skipta honum út í þeim, skrá fyrir skrá"
-# navigator/widgets/shell/main_menu/main_menu.nml:149, navigator/widgets/manager/panel/mouse.py:247
-"~C~opy..." = "~A~frita..."
-# navigator/widgets/shell/main_menu/main_menu.nml:151, navigator/widgets/manager/panel/mouse.py:248
-"~R~ename/Move..." = "En~d~urnefna/Færa..."
-# navigator/widgets/shell/main_menu/main_menu.nml:155
-"Rename ~t~ools" = "E~n~durnefningartól"
-# navigator/widgets/shell/main_menu/main_menu.nml:158
-"Quick rename and multi-rename" = "Hröð endurnefning og fjöl-endurnefning"
-# navigator/widgets/shell/main_menu/main_menu.nml:161
-"~Q~uick rename..." = "~H~röð endurnefning..."
-# navigator/widgets/shell/main_menu/main_menu.nml:163
-"Rename the file at the cursor in a small box" = "Endurnefna skrána við bendilinn í litlum reit"
-# navigator/widgets/shell/main_menu/main_menu.nml:166
-"M~u~lti-rename..." = "~F~jöl-endurnefna..."
-# navigator/widgets/shell/main_menu/main_menu.nml:168
-"Rename the tagged files by a pattern" = "Endurnefna merktu skrárnar eftir mynstri"
-# navigator/widgets/shell/main_menu/main_menu.nml:171
-"Select ~b~ad names" = "Velja ~g~ölluð nöfn"
-# navigator/widgets/shell/main_menu/main_menu.nml:173
-"Tag names that are not UTF-8 or NFC, hold control characters or differ only by case" = "Merkja nöfn sem eru ekki UTF-8 eða NFC, innihalda stýristafi eða greinir aðeins á í há-/lágstöfum"
-# navigator/widgets/shell/main_menu/main_menu.nml:175
-"~U~ndo file operation" = "Aft~u~rkalla skráaaðgerð"
-# navigator/widgets/shell/main_menu/main_menu.nml:177
-"Take back the last copy, move, rename, delete to Trash or new directory" = "Afturkalla síðustu afritun, færslu, endurnefningu, eyðingu í rusl eða nýja möppu"
-# navigator/widgets/shell/main_menu/main_menu.nml:181
-"Arch~i~ve" = "~S~afnskrá"
-# navigator/widgets/shell/main_menu/main_menu.nml:183
-"Open, create, extract and test archives" = "Opna, búa til, afþjappa og prófa safnskrár"
-# navigator/widgets/shell/main_menu/main_menu.nml:187
-"~O~pen archive" = "~O~pna safnskrá"
-# navigator/widgets/shell/main_menu/main_menu.nml:189
-"Open the file at the cursor as an archive, whatever its name" = "Opna skrána við bendilinn sem safnskrá, hvað sem hún heitir"
-# navigator/widgets/shell/main_menu/main_menu.nml:193
-"Create arch~i~ve..." = "Búa til ~s~afnskrá..."
-# navigator/widgets/shell/main_menu/main_menu.nml:195
-"Ex~t~ract archive..." = "Af~þ~jappa safnskrá..."
-# navigator/widgets/shell/main_menu/main_menu.nml:200, navigator/widgets/manager/panel/mouse.py:272
-"E~x~tract to..." = "~A~fþjappa í..."
-# navigator/widgets/shell/main_menu/main_menu.nml:202, navigator/widgets/manager/manager/archives.py:257
-"Test archive" = "Prófa safnskrá"
-# navigator/widgets/shell/main_menu/main_menu.nml:204
-"Read the archive through and check it for errors" = "Lesa alla safnskrána og athuga villur"
-# navigator/widgets/shell/main_menu/main_menu.nml:208
-"Link~s~" = "~T~englar"
-# navigator/widgets/shell/main_menu/main_menu.nml:211
-"Create ~l~ink..." = "Búa til ~t~engil..."
-# navigator/widgets/shell/main_menu/main_menu.nml:212
-"Make a symbolic or hard link to each selected file" = "Búa til táknrænan eða harðan tengil á hverja valda skrá"
-# navigator/widgets/shell/main_menu/main_menu.nml:214
-"~E~dit link target..." = "Breyta ~m~arki tengils..."
-# navigator/widgets/shell/main_menu/main_menu.nml:216
-"Change what the selected links point at" = "Breyta hvert valdir tenglar vísa"
-# navigator/widgets/shell/main_menu/main_menu.nml:217
-"Make ~r~elative" = "Gera ~a~fstæðan"
-# navigator/widgets/shell/main_menu/main_menu.nml:219
-"Rewrite each selected link's target relative to the link" = "Endurskrifa mark hvers valins tengils miðað við tengilinn"
-# navigator/widgets/shell/main_menu/main_menu.nml:220
-"Make ~a~bsolute" = "Gera al~g~ildan"
-# navigator/widgets/shell/main_menu/main_menu.nml:222
-"Rewrite each selected link's target as a full path" = "Endurskrifa mark hvers valins tengils sem fulla slóð"
-# navigator/widgets/shell/main_menu/main_menu.nml:224
-"Select ~b~roken links" = "Velja ~b~rotna tengla"
-# navigator/widgets/shell/main_menu/main_menu.nml:226
-"Tag every link here that points nowhere" = "Merkja hvern tengil hér sem vísar hvergi"
-# navigator/widgets/shell/main_menu/main_menu.nml:228
-"Show ~h~ard links" = "Sýna ~h~arða tengla"
-# navigator/widgets/shell/main_menu/main_menu.nml:230
-"List every name the file at the cursor has on its file system" = "Sýna hvert nafn sem skráin við bendilinn hefur á skráakerfi sínu"
-# navigator/widgets/shell/main_menu/main_menu.nml:234
-"Split/com~b~ine..." = "Sk~i~pta/sameina..."
-# navigator/widgets/shell/main_menu/main_menu.nml:236
-"Cut the file into parts of a given size, or put a split file back together" = "Skera skrána í hluta af gefinni stærð, eða setja skipta skrá saman aftur"
-# navigator/widgets/shell/main_menu/main_menu.nml:239
-"Compare fi~l~es..." = "Bera saman s~k~rár..."
-# navigator/widgets/shell/main_menu/main_menu.nml:243, navigator/widgets/manager/panel/mouse.py:291
-"~M~ake directory" = "Búa ti~l~ möppu"
-# navigator/widgets/shell/main_menu/main_menu.nml:251, navigator/widgets/manager/panel/mouse.py:233
-"Restore from Tras~h~" = "Endurheimta úr ~r~usli"
-# navigator/widgets/shell/main_menu/main_menu.nml:254
-"Put the selected files back where they were deleted from" = "Setja völdu skrárnar aftur þangað sem þeim var eytt úr"
-# navigator/widgets/shell/main_menu/main_menu.nml:256, navigator/widgets/manager/panel/mouse.py:259
-"File ~A~ttributes..." = "Ei~g~indi skrár..."
-# navigator/widgets/shell/main_menu/main_menu.nml:258
-"Permissions, owner, group, dates, ACLs and extended attributes" = "Heimildir, eigandi, hópur, dagsetningar, ACL og aukin eigindi"
-# navigator/widgets/shell/main_menu/main_menu.nml:261
-"E~n~coding" = "Kó~ð~un"
-# navigator/widgets/shell/main_menu/main_menu.nml:263
-"UU encoding, checksums, encryption and text conversion" = "UU-kóðun, gátsummur, dulkóðun og textaumbreyting"
-# navigator/widgets/shell/main_menu/main_menu.nml:264
-"UU E~n~code..." = "UU-~k~óða..."
-# navigator/widgets/shell/main_menu/main_menu.nml:266
-"Encode the file as plain text, the old way of mailing files" = "Kóða skrána sem venjulegan texta, gamla leiðin til að senda skrár í pósti"
-# navigator/widgets/shell/main_menu/main_menu.nml:267
-"~U~U Decode..." = "UU-~a~fkóða..."
-# navigator/widgets/shell/main_menu/main_menu.nml:269
-"Decode the files UU-encoded in this file" = "Afkóða UU-kóðuðu skrárnar í þessari skrá"
-# navigator/widgets/shell/main_menu/main_menu.nml:273
-"Chec~k~sums" = "~G~átsummur"
-# navigator/widgets/shell/main_menu/main_menu.nml:275
-"~C~alculate..." = "~R~eikna..."
-# navigator/widgets/shell/main_menu/main_menu.nml:277
-"Hash the tagged files and write their checksums to a list" = "Reikna tætigildi merktra skráa og skrifa gátsummurnar í lista"
-# navigator/widgets/shell/main_menu/main_menu.nml:278
-"~V~erify" = "~S~annreyna"
-# navigator/widgets/shell/main_menu/main_menu.nml:280
-"Hash the files a checksum list names again and check them" = "Reikna aftur tætigildi skránna á lista og athuga þær"
-# navigator/widgets/shell/main_menu/main_menu.nml:283
-"Encr~y~ption" = "~D~ulkóðun"
-# navigator/widgets/shell/main_menu/main_menu.nml:285
-"~E~ncrypt..." = "~D~ulkóða..."
-# navigator/widgets/shell/main_menu/main_menu.nml:287
-"Encrypt the tagged files with gpg or age, each beside itself" = "Dulkóða merktu skrárnar með gpg eða age, hverja við hlið sér"
-# navigator/widgets/shell/main_menu/main_menu.nml:288
-"~D~ecrypt" = "~A~fkóða"
-# navigator/widgets/shell/main_menu/main_menu.nml:290
-"Decrypt the tagged gpg or age files, each beside itself" = "Afkóða merktu gpg- eða age-skrárnar, hverja við hlið sér"
-# navigator/widgets/shell/main_menu/main_menu.nml:294
-"Convert ~t~ext..." = "Umbreyta ~t~exta..."
-# navigator/widgets/shell/main_menu/main_menu.nml:296
-"Rewrite the tagged text files in another encoding or with other line endings" = "Endurskrifa merktu textaskrárnar í annarri kóðun eða með öðrum línuendum"
-# navigator/widgets/shell/main_menu/main_menu.nml:297
-"Delete single file" = "Eyða einni skrá"
-# navigator/widgets/shell/main_menu/main_menu.nml:299
-"Delete the file at the cursor, not the selection" = "Eyða skránni við bendilinn, ekki valinu"
-# navigator/widgets/shell/main_menu/main_menu.nml:301
-"Execute ~O~S command" = "K~e~yra kerfisskipun"
-# navigator/widgets/shell/main_menu/main_menu.nml:303
-"Type a command in a box and run it" = "Slá inn skipun í reit og keyra hana"
-# navigator/widgets/shell/main_menu/main_menu.nml:306
-"~D~isk" = "~D~iskur"
-# navigator/widgets/shell/main_menu/main_menu.nml:309
-"The directory tree, volumes and the Trash" = "Möpputréð, drifin og ruslafatan"
-# navigator/widgets/shell/main_menu/main_menu.nml:310
-"~D~irectory tree" = "~M~öpputré"
-# navigator/widgets/shell/main_menu/main_menu.nml:312, navigator/widgets/shell/volumes_window/volumes_window.nml:201
-"~V~olumes" = "~D~rif"
-# navigator/widgets/shell/main_menu/main_menu.nml:314
-"Disks and partitions: mount, unmount and eject them" = "Diskar og disksneiðar: tengja, aftengja og spýta út"
-# navigator/widgets/shell/main_menu/main_menu.nml:318
-"~M~ount image" = "~T~engja diskmynd"
-# navigator/widgets/shell/main_menu/main_menu.nml:320
-"The .iso or .img at the cursor: attached read-only, mounted and opened" = ".iso eða .img við bendilinn: tengd með lesaðgangi, tengd og opnuð"
-# navigator/widgets/shell/main_menu/main_menu.nml:321
-"~U~nmount image" = "~A~ftengja diskmynd"
-# navigator/widgets/shell/main_menu/main_menu.nml:323
-"The disk image the panel is in, or at its cursor: unmounted and detached" = "Diskmyndin sem spjaldið er í, eða við bendilinn: aftengd og losuð"
-# navigator/widgets/shell/main_menu/main_menu.nml:325
-"Directory ~s~izes" = "Möppu~s~tærðir"
-# navigator/widgets/shell/main_menu/main_menu.nml:327
-"What takes the room under the panel's directory, biggest first" = "Hvað tekur plássið undir möppu spjaldsins, stærst fyrst"
-# navigator/widgets/shell/main_menu/main_menu.nml:331, navigator/widgets/manager/manager/navigation.py:335
-"~T~rash" = "~R~uslafata"
-# navigator/widgets/shell/main_menu/main_menu.nml:333
-"~E~mpty Trash" = "Tæma r~u~slið"
-# navigator/widgets/shell/main_menu/main_menu.nml:335, navigator/widgets/shell/root_mark.py:59
-"~U~tilities" = "~T~ól"
-# navigator/widgets/shell/main_menu/main_menu.nml:338
-"Calculator, calendar, remote links, the user menu and histories" = "Reiknivél, dagatal, fjartenglar, notandavalmyndin og ferlar"
-# navigator/widgets/shell/main_menu/main_menu.nml:339
-"S~y~stem Information" = "~K~erfisupplýsingar"
-# navigator/widgets/shell/main_menu/main_menu.nml:344
-"~P~rocess list" = "~F~erlalisti"
-# navigator/widgets/shell/main_menu/main_menu.nml:346
-"The running processes: sort them, see one, send it a signal" = "Keyrandi ferlar: raða þeim, skoða einn, senda honum merki"
-# navigator/widgets/shell/main_menu/main_menu.nml:350, navigator/widgets/shell/service_window/service_window.nml:214
-"~S~ervices" = "~Þ~jónustur"
-# navigator/widgets/shell/main_menu/main_menu.nml:352
-"The system's services: start, stop, enable them, follow their log" = "Þjónustur kerfisins: ræsa, stöðva, virkja þær, fylgja dagbók þeirra"
-# navigator/widgets/shell/main_menu/main_menu.nml:356
-"System mo~n~itor" = "Kerfis~v~aki"
-# navigator/widgets/shell/main_menu/main_menu.nml:358
-"Each processor's load, the memory and the temperature sensors, read live" = "Álag hvers örgjörva, minnið og hitanemarnir, í rauntíma"
-# navigator/widgets/shell/main_menu/main_menu.nml:364
-"Ca~l~endar" = "Daga~t~al"
-# navigator/widgets/shell/main_menu/main_menu.nml:368
-"Pick a character to type where the cursor is" = "Velja staf til að skrifa við bendilinn"
-# navigator/widgets/shell/main_menu/main_menu.nml:380
-"Lin~k~" = "Te~n~ging"
-# navigator/widgets/shell/main_menu/main_menu.nml:383
-"A server, a share, a container or a phone: its files in the active panel" = "Þjónn, deild, gámur eða sími: skrár hans í virka spjaldinu"
-# navigator/widgets/shell/main_menu/main_menu.nml:384
-"~S~SH (SFTP)..." = "~S~SH (SFTP)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:385
-"~F~TP..." = "~F~TP..."
-# navigator/widgets/shell/main_menu/main_menu.nml:386
-"S~M~B (Windows share)..." = "S~M~B (Windows-deild)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:387
-"S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:389
-"~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:390
-"A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Sími, WebDAV-deild, Google Drive: allt sem skjáborðið getur tengt"
-# navigator/widgets/shell/main_menu/main_menu.nml:393, navigator/widgets/shell/main_menu/main_menu.nml:410
-"~D~ocker container..." = "~D~ocker-gámur..."
-# navigator/widgets/shell/main_menu/main_menu.nml:394
-"A running container's files, through docker exec" = "Skrár keyrandi gáms, með docker exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:395, navigator/widgets/shell/main_menu/main_menu.nml:412
-"~P~odman container..." = "~P~odman-gámur..."
-# navigator/widgets/shell/main_menu/main_menu.nml:396
-"A running container's files, through podman exec" = "Skrár keyrandi gáms, með podman exec"
-# navigator/widgets/shell/main_menu/main_menu.nml:397, navigator/widgets/shell/main_menu/main_menu.nml:414
-"~A~ndroid device (adb)..." = "~A~ndroid-tæki (adb)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:398
-"A phone's or a tablet's files, over USB debugging" = "Skrár síma eða spjaldtölvu, um USB-villuleit"
-# navigator/widgets/shell/main_menu/main_menu.nml:401
-"~r~clone remote..." = "~r~clone-fjarstaður..."
-# navigator/widgets/shell/main_menu/main_menu.nml:402
-"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox og um sjötíu fleiri, sett upp með rclone config"
-# navigator/widgets/shell/main_menu/main_menu.nml:404
-"Rem~o~te shell" = "F~j~arskel"
-# navigator/widgets/shell/main_menu/main_menu.nml:407
-"A shell on a server, in a container or on a phone, in a window" = "Skel á þjóni, í gámi eða á síma, í glugga"
-# navigator/widgets/shell/main_menu/main_menu.nml:408
-"~S~SH..." = "~S~SH..."
-# navigator/widgets/shell/main_menu/main_menu.nml:409
-"A login shell on a server, ssh -t" = "Innskráningarskel á þjóni, ssh -t"
-# navigator/widgets/shell/main_menu/main_menu.nml:411
-"A shell in a running container, docker exec -it" = "Skel í keyrandi gámi, docker exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:413
-"A shell in a running container, podman exec -it" = "Skel í keyrandi gámi, podman exec -it"
-# navigator/widgets/shell/main_menu/main_menu.nml:415
-"A shell on a phone or a tablet, adb shell" = "Skel á síma eða spjaldtölvu, adb shell"
-# navigator/widgets/shell/main_menu/main_menu.nml:416
-"~D~isconnect" = "~A~ftengja"
-# navigator/widgets/shell/main_menu/main_menu.nml:418
-"Close a connection; its panels go back to the disk" = "Loka tengingu; spjöld hennar fara aftur á diskinn"
-# navigator/widgets/shell/main_menu/main_menu.nml:421, navigator/widgets/shell/shell/links.py:547
-"Elevate ~r~oot access" = "Fá ~r~oot-aðgang"
-# navigator/widgets/shell/main_menu/main_menu.nml:424, navigator/widgets/shell/shell/links.py:548
-"Open root access now: the console's shell and a step refused permission run as root" = "Opna root-aðgang núna: skel útstöðvarinnar og skref sem fékk ekki heimild keyra sem root"
-# navigator/widgets/shell/main_menu/main_menu.nml:425
-"Saved l~i~nks..." = "Vistaðar t~e~ngingar..."
-# navigator/widgets/shell/main_menu/main_menu.nml:427
-"The saved connections: edit them, or connect to one" = "Vistuðu tengingarnar: breyta þeim, eða tengjast einni"
-# navigator/widgets/shell/main_menu/main_menu.nml:429
-"Edi~t~ environment" = "Breyta ~u~mhverfi"
-# navigator/widgets/shell/main_menu/main_menu.nml:431
-"Edit the environment variables commands run with" = "Breyta umhverfisbreytunum sem skipanir keyra með"
-# navigator/widgets/shell/main_menu/main_menu.nml:432
-"~U~ser menu" = "N~o~tandavalmynd"
-# navigator/widgets/shell/main_menu/main_menu.nml:434
-"Commands ~H~istory" = "Ski~p~anaferill"
-# navigator/widgets/shell/main_menu/main_menu.nml:437
-"Fu~z~zy history search..." = "~L~oðin leit í ferli..."
-# navigator/widgets/shell/main_menu/main_menu.nml:439
-"The commands typed, here and in the shell, searched by fzf" = "Skipanirnar sem slegnar voru, hér og í skelinni, leitað með fzf"
-# navigator/widgets/shell/main_menu/main_menu.nml:440
-"File ~E~dit History" = "~B~reytingaferill skráa"
-# navigator/widgets/shell/main_menu/main_menu.nml:442
-"File ~V~iew History" = "Sko~ð~unarferill skráa"
-# navigator/widgets/shell/main_menu/main_menu.nml:444
-"~M~anager" = "St~j~óri"
-# navigator/widgets/shell/main_menu/main_menu.nml:447
-"New file managers, swapping and hiding panels, bookmarks" = "Nýir skráastjórar, víxl og felun spjalda, bókamerki"
-# navigator/widgets/shell/main_menu/main_menu.nml:450
-"~S~wap panels" = "~V~íxla spjöldum"
-# navigator/widgets/shell/main_menu/main_menu.nml:452
-"Show/hide ~l~eft panel" = "~S~ýna/fela vinstra spjald"
-# navigator/widgets/shell/main_menu/main_menu.nml:454
-"Show/hide ~r~ight panel" = "Sýna/fela ~h~ægra spjald"
-# navigator/widgets/shell/main_menu/main_menu.nml:456
-"Show/hide inactive ~p~anel" = "Sýna/~f~ela óvirkt spjald"
-# navigator/widgets/shell/main_menu/main_menu.nml:458
-"Hide the panel without the keyboard, or show it again" = "Fela spjaldið án lyklaborðs, eða sýna það aftur"
-# navigator/widgets/shell/main_menu/main_menu.nml:461
-"~M~iller columns" = "~M~iller-dálkar"
-# navigator/widgets/shell/main_menu/main_menu.nml:463
-"Browse in columns, each directory beside its parent" = "Vafra í dálkum, hver mappa við hlið yfirmöppu sinnar"
-# navigator/widgets/shell/main_menu/main_menu.nml:465
-"Bookmarks le~f~t" = "~B~ókamerki vinstra"
-# navigator/widgets/shell/main_menu/main_menu.nml:467
-"Send the left panel to a bookmarked directory" = "Senda vinstra spjaldið í bókamerkta möppu"
-# navigator/widgets/shell/main_menu/main_menu.nml:468
-"Bookmarks rig~h~t" = "Bó~k~amerki hægra"
-# navigator/widgets/shell/main_menu/main_menu.nml:470
-"Send the right panel to a bookmarked directory" = "Senda hægra spjaldið í bókamerkta möppu"
-# navigator/widgets/shell/main_menu/main_menu.nml:474
-"Settings, configuration files, the desktop and colours" = "Stillingar, stillingaskrár, skjáborðið og litir"
-# navigator/widgets/shell/main_menu/main_menu.nml:477
-"Sett~i~ngs..." = "~S~tillingar..."
-# navigator/widgets/shell/main_menu/main_menu.nml:478
-"Every setup page in one box, behind tabs" = "Hver stillingasíða í einum reit, á bak við flipa"
-# navigator/widgets/shell/main_menu/main_menu.nml:480
-"~C~onfiguration" = "~U~ppsetning"
-# navigator/widgets/shell/main_menu/main_menu.nml:482
-"S~y~stem Setup..." = "~K~erfi..."
-# navigator/widgets/shell/main_menu/main_menu.nml:484
-"~S~tartup..." = "~R~æsing..."
-# navigator/widgets/shell/main_menu/main_menu.nml:486
-"~I~nterface..." = "~V~iðmót..."
-# navigator/widgets/shell/main_menu/main_menu.nml:488
-"~C~onfirmations..." = "S~t~aðfestingar..."
-# navigator/widgets/shell/main_menu/main_menu.nml:491
-"Screen sa~v~ers..." = "~S~kjáhvílur..."
-# navigator/widgets/shell/main_menu/main_menu.nml:493
-"C~o~untry support..." = "~L~and..."
-# navigator/widgets/shell/main_menu/main_menu.nml:495
-"Comm~u~nications..." = "Sa~m~skipti..."
-# navigator/widgets/shell/main_menu/main_menu.nml:497
-"Settings for remote connections" = "Stillingar fjartenginga"
-# navigator/widgets/shell/main_menu/main_menu.nml:499
-"~E~ditor/Viewer..." = "R~i~till/Skoðari..."
-# navigator/widgets/shell/main_menu/main_menu.nml:502
-"~K~ey bindings..." = "~F~lýtilyklar..."
-# navigator/widgets/shell/main_menu/main_menu.nml:504
-"~F~ile Manager" = "S~k~ráastjóri"
-# navigator/widgets/shell/main_menu/main_menu.nml:506
-"~S~etup..." = "~S~tillingar..."
-# navigator/widgets/shell/main_menu/main_menu.nml:508
-"~I~nformation panel..." = "~U~pplýsingaspjald..."
-# navigator/widgets/shell/main_menu/main_menu.nml:511
-"New Manager ~d~efaults..." = "Sjálfgefið fyrir ~n~ýjan stjóra..."
-# navigator/widgets/shell/main_menu/main_menu.nml:514
-"~C~olumn defaults..." = "Sjálfgefnir ~d~álkar..."
-# navigator/widgets/shell/main_menu/main_menu.nml:516
-"The columns a new panel shows" = "Dálkarnir sem nýtt spjald sýnir"
-# navigator/widgets/shell/main_menu/main_menu.nml:517
-"~H~ighlight groups..." = "~L~itamerkingarhópar..."
-# navigator/widgets/shell/main_menu/main_menu.nml:520
-"A~r~chives" = "S~a~fnskrár"
-# navigator/widgets/shell/main_menu/main_menu.nml:522
-"Current archiver..." = "Núverandi safnforrit..."
-# navigator/widgets/shell/main_menu/main_menu.nml:524
-"~Q~uick run file edit..." = "Breyta ~h~raðkeyrsluskrá..."
-# navigator/widgets/shell/main_menu/main_menu.nml:526
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Breyta quickrun.ini: skipanirnar sem Ctrl+Shift+F1 til F10 keyra"
-# navigator/widgets/shell/main_menu/main_menu.nml:527
-"E~x~tension file edit..." = "Breyta ~e~ndingaskrá..."
-# navigator/widgets/shell/main_menu/main_menu.nml:529
-"Edit extensions.ini: what Enter runs for each kind of file" = "Breyta extensions.ini: hvað Enter keyrir fyrir hverja skráargerð"
-# navigator/widgets/shell/main_menu/main_menu.nml:530
-"~H~ighlight file edit..." = "~B~reyta litamerkingarskrá..."
-# navigator/widgets/shell/main_menu/main_menu.nml:532
-"Edit highlight.ini: which syntax colours which file" = "Breyta highlight.ini: hvaða setningafræði litar hvaða skrá"
-# navigator/widgets/shell/main_menu/main_menu.nml:533
-"Macro file e~d~it..." = "Breyta ~f~jölvaskrá..."
-# navigator/widgets/shell/main_menu/main_menu.nml:535
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Breyta macros.ini: fjölvar ritilsins, boðnir með Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:536
-"~G~lobal menu definition..." = "~V~íðtæk valmynd..."
-# navigator/widgets/shell/main_menu/main_menu.nml:538
-"Edit the F2 user menu used everywhere" = "Breyta F2-notandavalmyndinni sem notuð er alls staðar"
-# navigator/widgets/shell/main_menu/main_menu.nml:539
-"Local ~m~enu definition..." = "S~t~aðbundin valmynd..."
-# navigator/widgets/shell/main_menu/main_menu.nml:541
-"Edit this directory's own F2 user menu" = "Breyta eigin F2-notandavalmynd þessarar möppu"
-# navigator/widgets/shell/main_menu/main_menu.nml:542
-"~V~iewers..." = "Sk~o~ðarar..."
-# navigator/widgets/shell/main_menu/main_menu.nml:544
-"Edit viewers.ini: the external viewer for each kind of file" = "Breyta viewers.ini: ytri skoðarinn fyrir hverja skráargerð"
-# navigator/widgets/shell/main_menu/main_menu.nml:545
-"~E~ditors..." = "~R~itlar..."
-# navigator/widgets/shell/main_menu/main_menu.nml:547
-"Edit editors.ini: the external editor for each kind of file" = "Breyta editors.ini: ytri ritillinn fyrir hverja skráargerð"
-# navigator/widgets/shell/main_menu/main_menu.nml:549
-"~S~ave desktop" = "V~i~sta skjáborð"
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"Keep the open windows, to have them back later" = "Halda opnu gluggunum, til að fá þá aftur síðar"
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"~L~oad desktop" = "Hlaða sk~j~áborði"
-# navigator/widgets/shell/main_menu/main_menu.nml:554
-"Replace these windows with the ones last saved" = "Skipta þessum gluggum út fyrir þá sem síðast voru vistaðir"
-# navigator/widgets/shell/main_menu/main_menu.nml:556
-"C~o~lors..." = "~L~itir..."
-# navigator/widgets/shell/main_menu/main_menu.nml:558
-"S~t~ore palette" = "Vista litas~p~jald"
-# navigator/widgets/shell/main_menu/main_menu.nml:560
-"Save the colours as a theme of your own" = "Vista litina sem eigið þema"
-# navigator/widgets/shell/main_menu/main_menu.nml:561
-"Lo~a~d palette" = "Hlaða litaspjal~d~i"
-# navigator/widgets/shell/main_menu/main_menu.nml:563
-"Use colours saved in a file" = "Nota liti vistaða í skrá"
-# navigator/widgets/shell/main_menu/main_menu.nml:564
-"~W~indow" = "~G~luggi"
-# navigator/widgets/shell/main_menu/main_menu.nml:567
-"Arrange, switch between and close windows" = "Raða, skipta á milli og loka gluggum"
-# navigator/widgets/shell/main_menu/main_menu.nml:568
-"~T~ile" = "~F~lísa"
-# navigator/widgets/shell/main_menu/main_menu.nml:570
-"C~a~scade" = "St~a~lla"
-# navigator/widgets/shell/main_menu/main_menu.nml:576
-"Open another window on this editor's text" = "Opna annan glugga á texta þessa ritils"
-# navigator/widgets/shell/main_menu/main_menu.nml:577
-"Cl~o~se all" = "L~o~ka öllum"
-# navigator/widgets/shell/main_menu/main_menu.nml:580
-"~S~ize/Move" = "Stæ~r~ð/Færa"
-# navigator/widgets/shell/main_menu/main_menu.nml:582
-"Move and size the window with the keyboard" = "Færa og breyta stærð gluggans með lyklaborði"
-# navigator/widgets/shell/main_menu/main_menu.nml:583
-"~Z~oom" = "S~t~ækka"
-# navigator/widgets/shell/main_menu/main_menu.nml:585
-"~N~ext" = "~N~æsti"
-# navigator/widgets/shell/main_menu/main_menu.nml:587
-"~P~revious" = "F~y~rri"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
+"Pro~j~ects" = "~V~erkefni"
+# navigator/widgets/shell/main_menu/main_menu.nml:144
+"Open a folder as a project: its tree, and its files in tabs" = "Opna möppu sem verkefni: tré hennar og skrár hennar í flipum"
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:602
 "~L~ist..." = "L~i~sti..."
-# navigator/widgets/shell/main_menu/main_menu.nml:594
+# navigator/widgets/shell/main_menu/main_menu.nml:147
+"The projects opened before, newest first" = "Verkefnin sem voru opnuð áður, nýjasta fyrst"
+# navigator/widgets/shell/main_menu/main_menu.nml:149
+"Open ~w~ith..." = "Opna ~m~eð..."
+# navigator/widgets/shell/main_menu/main_menu.nml:151
+"Open the file in a desktop application chosen from a list" = "Opna skrána í skjáborðsforriti völdu af lista"
+# navigator/widgets/shell/main_menu/main_menu.nml:156
+"Replace in files..." = "Skipta út í skrám..."
+# navigator/widgets/shell/main_menu/main_menu.nml:158
+"Find files holding a text and replace it in them, file by file" = "Finna skrár sem innihalda texta og skipta honum út í þeim, skrá fyrir skrá"
+# navigator/widgets/shell/main_menu/main_menu.nml:159, navigator/widgets/manager/panel/mouse.py:247
+"~C~opy..." = "~A~frita..."
+# navigator/widgets/shell/main_menu/main_menu.nml:161, navigator/widgets/manager/panel/mouse.py:248
+"~R~ename/Move..." = "En~d~urnefna/Færa..."
+# navigator/widgets/shell/main_menu/main_menu.nml:165
+"Rename ~t~ools" = "E~n~durnefningartól"
+# navigator/widgets/shell/main_menu/main_menu.nml:168
+"Quick rename and multi-rename" = "Hröð endurnefning og fjöl-endurnefning"
+# navigator/widgets/shell/main_menu/main_menu.nml:171
+"~Q~uick rename..." = "~H~röð endurnefning..."
+# navigator/widgets/shell/main_menu/main_menu.nml:173
+"Rename the file at the cursor in a small box" = "Endurnefna skrána við bendilinn í litlum reit"
+# navigator/widgets/shell/main_menu/main_menu.nml:176
+"M~u~lti-rename..." = "~F~jöl-endurnefna..."
+# navigator/widgets/shell/main_menu/main_menu.nml:178
+"Rename the tagged files by a pattern" = "Endurnefna merktu skrárnar eftir mynstri"
+# navigator/widgets/shell/main_menu/main_menu.nml:181
+"Select ~b~ad names" = "Velja ~g~ölluð nöfn"
+# navigator/widgets/shell/main_menu/main_menu.nml:183
+"Tag names that are not UTF-8 or NFC, hold control characters or differ only by case" = "Merkja nöfn sem eru ekki UTF-8 eða NFC, innihalda stýristafi eða greinir aðeins á í há-/lágstöfum"
+# navigator/widgets/shell/main_menu/main_menu.nml:185
+"~U~ndo file operation" = "Aft~u~rkalla skráaaðgerð"
+# navigator/widgets/shell/main_menu/main_menu.nml:187
+"Take back the last copy, move, rename, delete to Trash or new directory" = "Afturkalla síðustu afritun, færslu, endurnefningu, eyðingu í rusl eða nýja möppu"
+# navigator/widgets/shell/main_menu/main_menu.nml:191
+"Arch~i~ve" = "~S~afnskrá"
+# navigator/widgets/shell/main_menu/main_menu.nml:193
+"Open, create, extract and test archives" = "Opna, búa til, afþjappa og prófa safnskrár"
+# navigator/widgets/shell/main_menu/main_menu.nml:197
+"~O~pen archive" = "~O~pna safnskrá"
+# navigator/widgets/shell/main_menu/main_menu.nml:199
+"Open the file at the cursor as an archive, whatever its name" = "Opna skrána við bendilinn sem safnskrá, hvað sem hún heitir"
+# navigator/widgets/shell/main_menu/main_menu.nml:203
+"Create arch~i~ve..." = "Búa til ~s~afnskrá..."
+# navigator/widgets/shell/main_menu/main_menu.nml:205
+"Ex~t~ract archive..." = "Af~þ~jappa safnskrá..."
+# navigator/widgets/shell/main_menu/main_menu.nml:210, navigator/widgets/manager/panel/mouse.py:272
+"E~x~tract to..." = "~A~fþjappa í..."
+# navigator/widgets/shell/main_menu/main_menu.nml:212, navigator/widgets/manager/manager/archives.py:257
+"Test archive" = "Prófa safnskrá"
+# navigator/widgets/shell/main_menu/main_menu.nml:214
+"Read the archive through and check it for errors" = "Lesa alla safnskrána og athuga villur"
+# navigator/widgets/shell/main_menu/main_menu.nml:218
+"Link~s~" = "~T~englar"
+# navigator/widgets/shell/main_menu/main_menu.nml:221
+"Create ~l~ink..." = "Búa til ~t~engil..."
+# navigator/widgets/shell/main_menu/main_menu.nml:222
+"Make a symbolic or hard link to each selected file" = "Búa til táknrænan eða harðan tengil á hverja valda skrá"
+# navigator/widgets/shell/main_menu/main_menu.nml:224
+"~E~dit link target..." = "Breyta ~m~arki tengils..."
+# navigator/widgets/shell/main_menu/main_menu.nml:226
+"Change what the selected links point at" = "Breyta hvert valdir tenglar vísa"
+# navigator/widgets/shell/main_menu/main_menu.nml:227
+"Make ~r~elative" = "Gera ~a~fstæðan"
+# navigator/widgets/shell/main_menu/main_menu.nml:229
+"Rewrite each selected link's target relative to the link" = "Endurskrifa mark hvers valins tengils miðað við tengilinn"
+# navigator/widgets/shell/main_menu/main_menu.nml:230
+"Make ~a~bsolute" = "Gera al~g~ildan"
+# navigator/widgets/shell/main_menu/main_menu.nml:232
+"Rewrite each selected link's target as a full path" = "Endurskrifa mark hvers valins tengils sem fulla slóð"
+# navigator/widgets/shell/main_menu/main_menu.nml:234
+"Select ~b~roken links" = "Velja ~b~rotna tengla"
+# navigator/widgets/shell/main_menu/main_menu.nml:236
+"Tag every link here that points nowhere" = "Merkja hvern tengil hér sem vísar hvergi"
+# navigator/widgets/shell/main_menu/main_menu.nml:238
+"Show ~h~ard links" = "Sýna ~h~arða tengla"
+# navigator/widgets/shell/main_menu/main_menu.nml:240
+"List every name the file at the cursor has on its file system" = "Sýna hvert nafn sem skráin við bendilinn hefur á skráakerfi sínu"
+# navigator/widgets/shell/main_menu/main_menu.nml:244
+"Split/com~b~ine..." = "Sk~i~pta/sameina..."
+# navigator/widgets/shell/main_menu/main_menu.nml:246
+"Cut the file into parts of a given size, or put a split file back together" = "Skera skrána í hluta af gefinni stærð, eða setja skipta skrá saman aftur"
+# navigator/widgets/shell/main_menu/main_menu.nml:249
+"Compare fi~l~es..." = "Bera saman s~k~rár..."
+# navigator/widgets/shell/main_menu/main_menu.nml:253, navigator/widgets/manager/panel/mouse.py:291
+"~M~ake directory" = "Búa ti~l~ möppu"
+# navigator/widgets/shell/main_menu/main_menu.nml:261, navigator/widgets/manager/panel/mouse.py:233
+"Restore from Tras~h~" = "Endurheimta úr ~r~usli"
+# navigator/widgets/shell/main_menu/main_menu.nml:264
+"Put the selected files back where they were deleted from" = "Setja völdu skrárnar aftur þangað sem þeim var eytt úr"
+# navigator/widgets/shell/main_menu/main_menu.nml:266, navigator/widgets/manager/panel/mouse.py:259
+"File ~A~ttributes..." = "Ei~g~indi skrár..."
+# navigator/widgets/shell/main_menu/main_menu.nml:268
+"Permissions, owner, group, dates, ACLs and extended attributes" = "Heimildir, eigandi, hópur, dagsetningar, ACL og aukin eigindi"
+# navigator/widgets/shell/main_menu/main_menu.nml:271
+"E~n~coding" = "Kó~ð~un"
+# navigator/widgets/shell/main_menu/main_menu.nml:273
+"UU encoding, checksums, encryption and text conversion" = "UU-kóðun, gátsummur, dulkóðun og textaumbreyting"
+# navigator/widgets/shell/main_menu/main_menu.nml:274
+"UU E~n~code..." = "UU-~k~óða..."
+# navigator/widgets/shell/main_menu/main_menu.nml:276
+"Encode the file as plain text, the old way of mailing files" = "Kóða skrána sem venjulegan texta, gamla leiðin til að senda skrár í pósti"
+# navigator/widgets/shell/main_menu/main_menu.nml:277
+"~U~U Decode..." = "UU-~a~fkóða..."
+# navigator/widgets/shell/main_menu/main_menu.nml:279
+"Decode the files UU-encoded in this file" = "Afkóða UU-kóðuðu skrárnar í þessari skrá"
+# navigator/widgets/shell/main_menu/main_menu.nml:283
+"Chec~k~sums" = "~G~átsummur"
+# navigator/widgets/shell/main_menu/main_menu.nml:285
+"~C~alculate..." = "~R~eikna..."
+# navigator/widgets/shell/main_menu/main_menu.nml:287
+"Hash the tagged files and write their checksums to a list" = "Reikna tætigildi merktra skráa og skrifa gátsummurnar í lista"
+# navigator/widgets/shell/main_menu/main_menu.nml:288
+"~V~erify" = "~S~annreyna"
+# navigator/widgets/shell/main_menu/main_menu.nml:290
+"Hash the files a checksum list names again and check them" = "Reikna aftur tætigildi skránna á lista og athuga þær"
+# navigator/widgets/shell/main_menu/main_menu.nml:293
+"Encr~y~ption" = "~D~ulkóðun"
+# navigator/widgets/shell/main_menu/main_menu.nml:295
+"~E~ncrypt..." = "~D~ulkóða..."
+# navigator/widgets/shell/main_menu/main_menu.nml:297
+"Encrypt the tagged files with gpg or age, each beside itself" = "Dulkóða merktu skrárnar með gpg eða age, hverja við hlið sér"
+# navigator/widgets/shell/main_menu/main_menu.nml:298
+"~D~ecrypt" = "~A~fkóða"
+# navigator/widgets/shell/main_menu/main_menu.nml:300
+"Decrypt the tagged gpg or age files, each beside itself" = "Afkóða merktu gpg- eða age-skrárnar, hverja við hlið sér"
+# navigator/widgets/shell/main_menu/main_menu.nml:304
+"Convert ~t~ext..." = "Umbreyta ~t~exta..."
+# navigator/widgets/shell/main_menu/main_menu.nml:306
+"Rewrite the tagged text files in another encoding or with other line endings" = "Endurskrifa merktu textaskrárnar í annarri kóðun eða með öðrum línuendum"
+# navigator/widgets/shell/main_menu/main_menu.nml:307
+"Delete single file" = "Eyða einni skrá"
+# navigator/widgets/shell/main_menu/main_menu.nml:309
+"Delete the file at the cursor, not the selection" = "Eyða skránni við bendilinn, ekki valinu"
+# navigator/widgets/shell/main_menu/main_menu.nml:311
+"Execute ~O~S command" = "K~e~yra kerfisskipun"
+# navigator/widgets/shell/main_menu/main_menu.nml:313
+"Type a command in a box and run it" = "Slá inn skipun í reit og keyra hana"
+# navigator/widgets/shell/main_menu/main_menu.nml:316
+"~D~isk" = "~D~iskur"
+# navigator/widgets/shell/main_menu/main_menu.nml:319
+"The directory tree, volumes and the Trash" = "Möpputréð, drifin og ruslafatan"
+# navigator/widgets/shell/main_menu/main_menu.nml:320
+"~D~irectory tree" = "~M~öpputré"
+# navigator/widgets/shell/main_menu/main_menu.nml:322, navigator/widgets/shell/volumes_window/volumes_window.nml:201
+"~V~olumes" = "~D~rif"
+# navigator/widgets/shell/main_menu/main_menu.nml:324
+"Disks and partitions: mount, unmount and eject them" = "Diskar og disksneiðar: tengja, aftengja og spýta út"
+# navigator/widgets/shell/main_menu/main_menu.nml:328
+"~M~ount image" = "~T~engja diskmynd"
+# navigator/widgets/shell/main_menu/main_menu.nml:330
+"The .iso or .img at the cursor: attached read-only, mounted and opened" = ".iso eða .img við bendilinn: tengd með lesaðgangi, tengd og opnuð"
+# navigator/widgets/shell/main_menu/main_menu.nml:331
+"~U~nmount image" = "~A~ftengja diskmynd"
+# navigator/widgets/shell/main_menu/main_menu.nml:333
+"The disk image the panel is in, or at its cursor: unmounted and detached" = "Diskmyndin sem spjaldið er í, eða við bendilinn: aftengd og losuð"
+# navigator/widgets/shell/main_menu/main_menu.nml:335
+"Directory ~s~izes" = "Möppu~s~tærðir"
+# navigator/widgets/shell/main_menu/main_menu.nml:337
+"What takes the room under the panel's directory, biggest first" = "Hvað tekur plássið undir möppu spjaldsins, stærst fyrst"
+# navigator/widgets/shell/main_menu/main_menu.nml:341, navigator/widgets/manager/manager/navigation.py:335
+"~T~rash" = "~R~uslafata"
+# navigator/widgets/shell/main_menu/main_menu.nml:343
+"~E~mpty Trash" = "Tæma r~u~slið"
+# navigator/widgets/shell/main_menu/main_menu.nml:345, navigator/widgets/shell/root_mark.py:59
+"~U~tilities" = "~T~ól"
+# navigator/widgets/shell/main_menu/main_menu.nml:348
+"Calculator, calendar, remote links, the user menu and histories" = "Reiknivél, dagatal, fjartenglar, notandavalmyndin og ferlar"
+# navigator/widgets/shell/main_menu/main_menu.nml:349
+"S~y~stem Information" = "~K~erfisupplýsingar"
+# navigator/widgets/shell/main_menu/main_menu.nml:354
+"~P~rocess list" = "~F~erlalisti"
+# navigator/widgets/shell/main_menu/main_menu.nml:356
+"The running processes: sort them, see one, send it a signal" = "Keyrandi ferlar: raða þeim, skoða einn, senda honum merki"
+# navigator/widgets/shell/main_menu/main_menu.nml:360, navigator/widgets/shell/service_window/service_window.nml:214
+"~S~ervices" = "~Þ~jónustur"
+# navigator/widgets/shell/main_menu/main_menu.nml:362
+"The system's services: start, stop, enable them, follow their log" = "Þjónustur kerfisins: ræsa, stöðva, virkja þær, fylgja dagbók þeirra"
+# navigator/widgets/shell/main_menu/main_menu.nml:366
+"System mo~n~itor" = "Kerfis~v~aki"
+# navigator/widgets/shell/main_menu/main_menu.nml:368
+"Each processor's load, the memory and the temperature sensors, read live" = "Álag hvers örgjörva, minnið og hitanemarnir, í rauntíma"
+# navigator/widgets/shell/main_menu/main_menu.nml:374
+"Ca~l~endar" = "Daga~t~al"
+# navigator/widgets/shell/main_menu/main_menu.nml:378
+"Pick a character to type where the cursor is" = "Velja staf til að skrifa við bendilinn"
+# navigator/widgets/shell/main_menu/main_menu.nml:390
+"Lin~k~" = "Te~n~ging"
+# navigator/widgets/shell/main_menu/main_menu.nml:393
+"A server, a share, a container or a phone: its files in the active panel" = "Þjónn, deild, gámur eða sími: skrár hans í virka spjaldinu"
+# navigator/widgets/shell/main_menu/main_menu.nml:394
+"~S~SH (SFTP)..." = "~S~SH (SFTP)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:395
+"~F~TP..." = "~F~TP..."
+# navigator/widgets/shell/main_menu/main_menu.nml:396
+"S~M~B (Windows share)..." = "S~M~B (Windows-deild)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:397
+"S~3~ (Amazon S3)..." = "S~3~ (Amazon S3)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:399
+"~G~Vfs/KIO (MTP, WebDAV...)..." = "~G~Vfs/KIO (MTP, WebDAV...)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:400
+"A phone, a WebDAV share, Google Drive: anything the desktop can mount" = "Sími, WebDAV-deild, Google Drive: allt sem skjáborðið getur tengt"
+# navigator/widgets/shell/main_menu/main_menu.nml:403, navigator/widgets/shell/main_menu/main_menu.nml:420
+"~D~ocker container..." = "~D~ocker-gámur..."
+# navigator/widgets/shell/main_menu/main_menu.nml:404
+"A running container's files, through docker exec" = "Skrár keyrandi gáms, með docker exec"
+# navigator/widgets/shell/main_menu/main_menu.nml:405, navigator/widgets/shell/main_menu/main_menu.nml:422
+"~P~odman container..." = "~P~odman-gámur..."
+# navigator/widgets/shell/main_menu/main_menu.nml:406
+"A running container's files, through podman exec" = "Skrár keyrandi gáms, með podman exec"
+# navigator/widgets/shell/main_menu/main_menu.nml:407, navigator/widgets/shell/main_menu/main_menu.nml:424
+"~A~ndroid device (adb)..." = "~A~ndroid-tæki (adb)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:408
+"A phone's or a tablet's files, over USB debugging" = "Skrár síma eða spjaldtölvu, um USB-villuleit"
+# navigator/widgets/shell/main_menu/main_menu.nml:411
+"~r~clone remote..." = "~r~clone-fjarstaður..."
+# navigator/widgets/shell/main_menu/main_menu.nml:412
+"Google Drive, OneDrive, Dropbox and some seventy more, set up with rclone config" = "Google Drive, OneDrive, Dropbox og um sjötíu fleiri, sett upp með rclone config"
+# navigator/widgets/shell/main_menu/main_menu.nml:414
+"Rem~o~te shell" = "F~j~arskel"
+# navigator/widgets/shell/main_menu/main_menu.nml:417
+"A shell on a server, in a container or on a phone, in a window" = "Skel á þjóni, í gámi eða á síma, í glugga"
+# navigator/widgets/shell/main_menu/main_menu.nml:418
+"~S~SH..." = "~S~SH..."
+# navigator/widgets/shell/main_menu/main_menu.nml:419
+"A login shell on a server, ssh -t" = "Innskráningarskel á þjóni, ssh -t"
+# navigator/widgets/shell/main_menu/main_menu.nml:421
+"A shell in a running container, docker exec -it" = "Skel í keyrandi gámi, docker exec -it"
+# navigator/widgets/shell/main_menu/main_menu.nml:423
+"A shell in a running container, podman exec -it" = "Skel í keyrandi gámi, podman exec -it"
+# navigator/widgets/shell/main_menu/main_menu.nml:425
+"A shell on a phone or a tablet, adb shell" = "Skel á síma eða spjaldtölvu, adb shell"
+# navigator/widgets/shell/main_menu/main_menu.nml:426
+"~D~isconnect" = "~A~ftengja"
+# navigator/widgets/shell/main_menu/main_menu.nml:428
+"Close a connection; its panels go back to the disk" = "Loka tengingu; spjöld hennar fara aftur á diskinn"
+# navigator/widgets/shell/main_menu/main_menu.nml:431, navigator/widgets/shell/shell/links.py:547
+"Elevate ~r~oot access" = "Fá ~r~oot-aðgang"
+# navigator/widgets/shell/main_menu/main_menu.nml:434, navigator/widgets/shell/shell/links.py:548
+"Open root access now: the console's shell and a step refused permission run as root" = "Opna root-aðgang núna: skel útstöðvarinnar og skref sem fékk ekki heimild keyra sem root"
+# navigator/widgets/shell/main_menu/main_menu.nml:435
+"Saved l~i~nks..." = "Vistaðar t~e~ngingar..."
+# navigator/widgets/shell/main_menu/main_menu.nml:437
+"The saved connections: edit them, or connect to one" = "Vistuðu tengingarnar: breyta þeim, eða tengjast einni"
+# navigator/widgets/shell/main_menu/main_menu.nml:439
+"Edi~t~ environment" = "Breyta ~u~mhverfi"
+# navigator/widgets/shell/main_menu/main_menu.nml:441
+"Edit the environment variables commands run with" = "Breyta umhverfisbreytunum sem skipanir keyra með"
+# navigator/widgets/shell/main_menu/main_menu.nml:442
+"~U~ser menu" = "N~o~tandavalmynd"
+# navigator/widgets/shell/main_menu/main_menu.nml:444
+"Commands ~H~istory" = "Ski~p~anaferill"
+# navigator/widgets/shell/main_menu/main_menu.nml:447
+"Fu~z~zy history search..." = "~L~oðin leit í ferli..."
+# navigator/widgets/shell/main_menu/main_menu.nml:449
+"The commands typed, here and in the shell, searched by fzf" = "Skipanirnar sem slegnar voru, hér og í skelinni, leitað með fzf"
+# navigator/widgets/shell/main_menu/main_menu.nml:450
+"File ~E~dit History" = "~B~reytingaferill skráa"
+# navigator/widgets/shell/main_menu/main_menu.nml:452
+"File ~V~iew History" = "Sko~ð~unarferill skráa"
+# navigator/widgets/shell/main_menu/main_menu.nml:454
+"~M~anager" = "St~j~óri"
+# navigator/widgets/shell/main_menu/main_menu.nml:457
+"New file managers, swapping and hiding panels, bookmarks" = "Nýir skráastjórar, víxl og felun spjalda, bókamerki"
+# navigator/widgets/shell/main_menu/main_menu.nml:460
+"~S~wap panels" = "~V~íxla spjöldum"
+# navigator/widgets/shell/main_menu/main_menu.nml:462
+"Show/hide ~l~eft panel" = "~S~ýna/fela vinstra spjald"
+# navigator/widgets/shell/main_menu/main_menu.nml:464
+"Show/hide ~r~ight panel" = "Sýna/fela ~h~ægra spjald"
+# navigator/widgets/shell/main_menu/main_menu.nml:466
+"Show/hide inactive ~p~anel" = "Sýna/~f~ela óvirkt spjald"
+# navigator/widgets/shell/main_menu/main_menu.nml:468
+"Hide the panel without the keyboard, or show it again" = "Fela spjaldið án lyklaborðs, eða sýna það aftur"
+# navigator/widgets/shell/main_menu/main_menu.nml:471
+"~M~iller columns" = "~M~iller-dálkar"
+# navigator/widgets/shell/main_menu/main_menu.nml:473
+"Browse in columns, each directory beside its parent" = "Vafra í dálkum, hver mappa við hlið yfirmöppu sinnar"
+# navigator/widgets/shell/main_menu/main_menu.nml:475
+"Bookmarks le~f~t" = "~B~ókamerki vinstra"
+# navigator/widgets/shell/main_menu/main_menu.nml:477
+"Send the left panel to a bookmarked directory" = "Senda vinstra spjaldið í bókamerkta möppu"
+# navigator/widgets/shell/main_menu/main_menu.nml:478
+"Bookmarks rig~h~t" = "Bó~k~amerki hægra"
+# navigator/widgets/shell/main_menu/main_menu.nml:480
+"Send the right panel to a bookmarked directory" = "Senda hægra spjaldið í bókamerkta möppu"
+# navigator/widgets/shell/main_menu/main_menu.nml:484
+"Settings, configuration files, the desktop and colours" = "Stillingar, stillingaskrár, skjáborðið og litir"
+# navigator/widgets/shell/main_menu/main_menu.nml:487
+"Sett~i~ngs..." = "~S~tillingar..."
+# navigator/widgets/shell/main_menu/main_menu.nml:488
+"Every setup page in one box, behind tabs" = "Hver stillingasíða í einum reit, á bak við flipa"
+# navigator/widgets/shell/main_menu/main_menu.nml:490
+"~C~onfiguration" = "~U~ppsetning"
+# navigator/widgets/shell/main_menu/main_menu.nml:492
+"S~y~stem Setup..." = "~K~erfi..."
+# navigator/widgets/shell/main_menu/main_menu.nml:494
+"~S~tartup..." = "~R~æsing..."
+# navigator/widgets/shell/main_menu/main_menu.nml:496
+"~I~nterface..." = "~V~iðmót..."
+# navigator/widgets/shell/main_menu/main_menu.nml:498
+"~C~onfirmations..." = "S~t~aðfestingar..."
+# navigator/widgets/shell/main_menu/main_menu.nml:501
+"Screen sa~v~ers..." = "~S~kjáhvílur..."
+# navigator/widgets/shell/main_menu/main_menu.nml:503
+"C~o~untry support..." = "~L~and..."
+# navigator/widgets/shell/main_menu/main_menu.nml:505
+"Comm~u~nications..." = "Sa~m~skipti..."
+# navigator/widgets/shell/main_menu/main_menu.nml:507
+"Settings for remote connections" = "Stillingar fjartenginga"
+# navigator/widgets/shell/main_menu/main_menu.nml:509
+"~E~ditor/Viewer..." = "R~i~till/Skoðari..."
+# navigator/widgets/shell/main_menu/main_menu.nml:512
+"~K~ey bindings..." = "~F~lýtilyklar..."
+# navigator/widgets/shell/main_menu/main_menu.nml:514
+"~F~ile Manager" = "S~k~ráastjóri"
+# navigator/widgets/shell/main_menu/main_menu.nml:516
+"~S~etup..." = "~S~tillingar..."
+# navigator/widgets/shell/main_menu/main_menu.nml:518
+"~I~nformation panel..." = "~U~pplýsingaspjald..."
+# navigator/widgets/shell/main_menu/main_menu.nml:521
+"New Manager ~d~efaults..." = "Sjálfgefið fyrir ~n~ýjan stjóra..."
+# navigator/widgets/shell/main_menu/main_menu.nml:524
+"~C~olumn defaults..." = "Sjálfgefnir ~d~álkar..."
+# navigator/widgets/shell/main_menu/main_menu.nml:526
+"The columns a new panel shows" = "Dálkarnir sem nýtt spjald sýnir"
+# navigator/widgets/shell/main_menu/main_menu.nml:527
+"~H~ighlight groups..." = "~L~itamerkingarhópar..."
+# navigator/widgets/shell/main_menu/main_menu.nml:530
+"A~r~chives" = "S~a~fnskrár"
+# navigator/widgets/shell/main_menu/main_menu.nml:532
+"Current archiver..." = "Núverandi safnforrit..."
+# navigator/widgets/shell/main_menu/main_menu.nml:534
+"~Q~uick run file edit..." = "Breyta ~h~raðkeyrsluskrá..."
+# navigator/widgets/shell/main_menu/main_menu.nml:536
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Breyta quickrun.ini: skipanirnar sem Ctrl+Shift+F1 til F10 keyra"
+# navigator/widgets/shell/main_menu/main_menu.nml:537
+"E~x~tension file edit..." = "Breyta ~e~ndingaskrá..."
+# navigator/widgets/shell/main_menu/main_menu.nml:539
+"Edit extensions.ini: what Enter runs for each kind of file" = "Breyta extensions.ini: hvað Enter keyrir fyrir hverja skráargerð"
+# navigator/widgets/shell/main_menu/main_menu.nml:540
+"~H~ighlight file edit..." = "~B~reyta litamerkingarskrá..."
+# navigator/widgets/shell/main_menu/main_menu.nml:542
+"Edit highlight.ini: which syntax colours which file" = "Breyta highlight.ini: hvaða setningafræði litar hvaða skrá"
+# navigator/widgets/shell/main_menu/main_menu.nml:543
+"Macro file e~d~it..." = "Breyta ~f~jölvaskrá..."
+# navigator/widgets/shell/main_menu/main_menu.nml:545
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Breyta macros.ini: fjölvar ritilsins, boðnir með Ctrl+J 0"
+# navigator/widgets/shell/main_menu/main_menu.nml:546
+"~G~lobal menu definition..." = "~V~íðtæk valmynd..."
+# navigator/widgets/shell/main_menu/main_menu.nml:548
+"Edit the F2 user menu used everywhere" = "Breyta F2-notandavalmyndinni sem notuð er alls staðar"
+# navigator/widgets/shell/main_menu/main_menu.nml:549
+"Local ~m~enu definition..." = "S~t~aðbundin valmynd..."
+# navigator/widgets/shell/main_menu/main_menu.nml:551
+"Edit this directory's own F2 user menu" = "Breyta eigin F2-notandavalmynd þessarar möppu"
+# navigator/widgets/shell/main_menu/main_menu.nml:552
+"~V~iewers..." = "Sk~o~ðarar..."
+# navigator/widgets/shell/main_menu/main_menu.nml:554
+"Edit viewers.ini: the external viewer for each kind of file" = "Breyta viewers.ini: ytri skoðarinn fyrir hverja skráargerð"
+# navigator/widgets/shell/main_menu/main_menu.nml:555
+"~E~ditors..." = "~R~itlar..."
+# navigator/widgets/shell/main_menu/main_menu.nml:557
+"Edit editors.ini: the external editor for each kind of file" = "Breyta editors.ini: ytri ritillinn fyrir hverja skráargerð"
+# navigator/widgets/shell/main_menu/main_menu.nml:559
+"~S~ave desktop" = "V~i~sta skjáborð"
+# navigator/widgets/shell/main_menu/main_menu.nml:561
+"Keep the open windows, to have them back later" = "Halda opnu gluggunum, til að fá þá aftur síðar"
+# navigator/widgets/shell/main_menu/main_menu.nml:562
+"~L~oad desktop" = "Hlaða sk~j~áborði"
+# navigator/widgets/shell/main_menu/main_menu.nml:564
+"Replace these windows with the ones last saved" = "Skipta þessum gluggum út fyrir þá sem síðast voru vistaðir"
+# navigator/widgets/shell/main_menu/main_menu.nml:566
+"C~o~lors..." = "~L~itir..."
+# navigator/widgets/shell/main_menu/main_menu.nml:568
+"S~t~ore palette" = "Vista litas~p~jald"
+# navigator/widgets/shell/main_menu/main_menu.nml:570
+"Save the colours as a theme of your own" = "Vista litina sem eigið þema"
+# navigator/widgets/shell/main_menu/main_menu.nml:571
+"Lo~a~d palette" = "Hlaða litaspjal~d~i"
+# navigator/widgets/shell/main_menu/main_menu.nml:573
+"Use colours saved in a file" = "Nota liti vistaða í skrá"
+# navigator/widgets/shell/main_menu/main_menu.nml:574
+"~W~indow" = "~G~luggi"
+# navigator/widgets/shell/main_menu/main_menu.nml:577
+"Arrange, switch between and close windows" = "Raða, skipta á milli og loka gluggum"
+# navigator/widgets/shell/main_menu/main_menu.nml:578
+"~T~ile" = "~F~lísa"
+# navigator/widgets/shell/main_menu/main_menu.nml:580
+"C~a~scade" = "St~a~lla"
+# navigator/widgets/shell/main_menu/main_menu.nml:586
+"Open another window on this editor's text" = "Opna annan glugga á texta þessa ritils"
+# navigator/widgets/shell/main_menu/main_menu.nml:587
+"Cl~o~se all" = "L~o~ka öllum"
+# navigator/widgets/shell/main_menu/main_menu.nml:590
+"~S~ize/Move" = "Stæ~r~ð/Færa"
+# navigator/widgets/shell/main_menu/main_menu.nml:592
+"Move and size the window with the keyboard" = "Færa og breyta stærð gluggans með lyklaborði"
+# navigator/widgets/shell/main_menu/main_menu.nml:593
+"~Z~oom" = "S~t~ækka"
+# navigator/widgets/shell/main_menu/main_menu.nml:595
+"~N~ext" = "~N~æsti"
+# navigator/widgets/shell/main_menu/main_menu.nml:597
+"~P~revious" = "F~y~rri"
+# navigator/widgets/shell/main_menu/main_menu.nml:604
 "All the windows, to switch to one or close it" = "Allir gluggarnir, til að skipta yfir í einn eða loka honum"
-# navigator/widgets/shell/main_menu/main_menu.nml:596
+# navigator/widgets/shell/main_menu/main_menu.nml:606
 "~B~ackground operation..." = "~B~akgrunnsaðgerð..."
-# navigator/widgets/shell/main_menu/main_menu.nml:598
+# navigator/widgets/shell/main_menu/main_menu.nml:608
 "Bring back the progress box of a copy or an erase running in the background" = "Sækja aftur framvindureit afritunar eða eyðingar í bakgrunni"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Færibreytur valmyndar"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:263, navigator/lib/config/keybindings.py
+# navigator/widgets/shell/monitor_window/monitor_window.nml:30, navigator/widgets/shell/commands.py:286, navigator/lib/config/keybindings.py
 "System monitor" = "Kerfisvaki"
-# navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:287
+# navigator/widgets/shell/monitor_window/monitor_window.nml:58, navigator/lib/system/sysinfo.py:145, navigator/widgets/shell/commands.py:310
 "CPU" = "CPU"
 # navigator/widgets/shell/monitor_window/monitor_window.nml:75, navigator/widgets/shell/system_info_dialog/system_info_dialog.nml:56, navigator/lib/system/diskinfo.py:372 ...
 "Memory" = "Minni"
@@ -2623,12 +2631,8 @@ flag = "IS"
 "The processors, the memory and the sensors" = "Örgjörvarnir, minnið og nemarnir"
 # navigator/widgets/shell/process_window/process_window.nml:49, navigator/widgets/shell/process_window/process_window.py:394, navigator/lib/config/keybindings.py
 "Process list" = "Ferlalisti"
-# navigator/widgets/shell/process_window/process_window.nml:95, navigator/widgets/shell/process_window/process_window.nml:238, navigator/widgets/shell/service_window/service_window.nml:87 ...
-"~F~ilter" = "~S~ía"
 # navigator/widgets/shell/process_window/process_window.nml:106
 "Show only the processes whose command, name, user or PID holds this" = "Sýna aðeins ferla þar sem skipun, nafn, notandi eða PID inniheldur þetta"
-# navigator/widgets/shell/process_window/process_window.nml:119, navigator/widgets/shell/service_window/service_window.nml:111
-"Clear the filter" = "Hreinsa síuna"
 # navigator/widgets/shell/process_window/process_window.nml:162
 "~M~ine only" = "Aðeins ~m~ínir"
 # navigator/widgets/shell/process_window/process_window.nml:163, navigator/widgets/shell/process_window/process_window.nml:237
@@ -2667,7 +2671,7 @@ flag = "IS"
 "~S~ignal..." = "~M~erki..."
 # navigator/widgets/shell/process_window/process_window.nml:243, navigator/widgets/shell/process_window/process_window.py:419
 "~K~ill..." = "Ki~l~l..."
-# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:353, navigator/widgets/shell/service_window/service_window.py:349 ...
+# navigator/widgets/shell/service_window/service_window.nml:45, navigator/widgets/shell/commands.py:376, navigator/widgets/shell/service_window/service_window.py:349 ...
 "Services" = "Þjónustur"
 # navigator/widgets/shell/service_window/service_window.nml:98
 "Show only the units whose name or description holds this" = "Sýna aðeins einingar þar sem nafn eða lýsing inniheldur þetta"
@@ -2707,7 +2711,7 @@ flag = "IS"
 "The unit's file in the editor, a package's through a drop-in override; saved, systemd reads its unit files again" = "Skrá einingarinnar í ritlinum, skrá pakka um drop-in override; vistað les systemd einingaskrár sínar aftur"
 # navigator/widgets/shell/service_window/service_window.nml:235, navigator/widgets/shell/service_window/service_window.py:625
 "Detai~l~s..." = "~N~ánar..."
-# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:379, navigator/widgets/shell/service_window/service_window.py:628
+# navigator/widgets/shell/service_window/service_window.nml:238, navigator/widgets/shell/commands.py:402, navigator/widgets/shell/service_window/service_window.py:628
 "Restart" = "Endurræsa"
 # navigator/widgets/shell/service_window/service_window.nml:239, navigator/widgets/shell/service_window/service_window.py:629
 "Rel~o~ad" = "Endur~h~laða"
@@ -2741,7 +2745,7 @@ flag = "IS"
 "~I~nsert" = "~S~etja inn"
 # navigator/widgets/shell/unicode_chart/unicode_chart.nml:127
 "Co~p~y" = "~A~frita"
-# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:208, navigator/widgets/shell/usage_window/usage_window.py:322
+# navigator/widgets/shell/usage_window/usage_window.nml:39, navigator/widgets/shell/commands.py:231, navigator/widgets/shell/usage_window/usage_window.py:322
 "Directory sizes" = "Möppustærðir"
 # navigator/widgets/shell/usage_window/usage_window.nml:107, navigator/widgets/shell/usage_window/usage_window.nml:142
 "~A~pparent size" = "Sý~n~ileg stærð"
@@ -2761,7 +2765,7 @@ flag = "IS"
 "~G~o to directory" = "Fara í ~m~öppu"
 # navigator/widgets/shell/usage_window/usage_window.nml:146
 "~D~elete..." = "E~y~ða..."
-# navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:195, navigator/widgets/shell/volumes_window/volumes_window.py:167
+# navigator/widgets/shell/volumes_window/volumes_window.nml:49, navigator/widgets/shell/commands.py:218, navigator/widgets/shell/volumes_window/volumes_window.py:167
 "Volumes" = "Drif"
 # navigator/widgets/shell/volumes_window/volumes_window.nml:114, navigator/widgets/shell/volumes_window/volumes_window.nml:205
 "~S~how all mounts" = "~S~ýna allar tengingar"
@@ -2991,7 +2995,7 @@ flag = "IS"
 "He~x~" = "He~x~"
 # navigator/__main__.py:751
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Ekki tókst að lesa klippiborð skjáborðsins, svo Navigator límdi sitt eigið síðasta afrit. Settu upp xclip eða xsel (X11), eða wl-clipboard (Wayland), til að deila klippiborðinu með öðrum forritum."
-# navigator/__main__.py:553, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:297
+# navigator/__main__.py:553, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
 "A program in the console has the keys" = "Forrit í útstöðinni hefur lyklana"
 # navigator/__main__.py:555
 "The console is over the windows: Alt-X is the program's" = "Útstöðin er yfir gluggunum: Alt-X tilheyrir forritinu"
@@ -3001,11 +3005,11 @@ flag = "IS"
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "Innan tmux getur Navigator ekki slökkt á hægri-til-vinstri meðhöndlun útstöðvarinnar sjálfrar. Ef hebreska eða arabíska lesast öfugt, slökktu á henni í stillingum útstöðvarinnar."
 # navigator/__main__.py:558
 "The command line is hidden" = "Skipanalínan er falin"
-# navigator/__main__.py:561, navigator/widgets/shell/shell/shell.py:333
+# navigator/__main__.py:561, navigator/widgets/shell/shell/shell.py:337
 "The editor has the keys" = "Ritillinn hefur lyklana"
 # navigator/__main__.py:222
 "Right-to-left text" = "Texti hægri-til-vinstri"
-# navigator/__main__.py:1152
+# navigator/__main__.py:1154
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: {n} hreinsunarskref mistókst við lokun; sjá {log}", "nav: {n} hreinsunarskref mistókust við lokun; sjá {log}"]
 # navigator/__main__.py:756
 "Clipboard" = "Klippiborð"
@@ -3489,11 +3493,11 @@ flag = "IS"
 "Process" = "Ferill"
 # navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:495 ...
 "Name" = "Nafn"
-# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:299, navigator/widgets/shell/process_list/process_list.py:236
+# navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
 "Command" = "Skipun"
 # navigator/lib/system/processes.py:404, navigator/lib/system/mediainfo.py
 "Program" = "Forrit"
-# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:281, navigator/widgets/shell/commands.py:463 ...
+# navigator/lib/system/processes.py:407, navigator/widgets/shell/commands.py:304, navigator/widgets/shell/commands.py:486 ...
 "State" = "Staða"
 # navigator/lib/system/processes.py:408
 "Parent" = "Foreldri"
@@ -3963,9 +3967,9 @@ flag = "IS"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} breyttist þar síðan hún var sótt. Yfirskrifa?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} var breytt. Hlaða aftur upp á {place}?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:637, navigator/widgets/editor/edit_window/edit_window.py:1176 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:643, navigator/widgets/editor/edit_window/edit_window.py:1187 ...
 "Warning" = "Viðvörun"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:394 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:400 ...
 "Cannot write {path}: {error}" = "Ekki hægt að skrifa {path}: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "Hlaða upp"
@@ -4119,53 +4123,55 @@ flag = "IS"
 "Save as" = "Vista sem"
 # navigator/widgets/editor/commands.py:749
 "Save all" = "Vista allt"
+# navigator/widgets/editor/commands.py:764, navigator/lib/config/keybindings.py
+"Project tree" = "Verkefnistré"
 # navigator/widgets/editor/edit_window/edit_window.py:67, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) í línu {line} er ekki hægt að skrifa í {encoding}"
-# navigator/widgets/editor/edit_window/edit_window.py:552
+# navigator/widgets/editor/edit_window/edit_window.py:558
 "Not for SmartPad" = "Ekki fyrir SmartPad"
-# navigator/widgets/editor/edit_window/edit_window.py:1174
+# navigator/widgets/editor/edit_window/edit_window.py:1185
 "Untitled" = "Ónefnt"
-# navigator/widgets/editor/edit_window/edit_window.py:550, navigator/widgets/editor/file_editor/file_editor.py:773
+# navigator/widgets/editor/edit_window/edit_window.py:556, navigator/widgets/editor/file_editor/file_editor.py:810
 "No block is marked" = "Engin blokk er merkt"
-# navigator/widgets/editor/edit_window/edit_window.py:697
+# navigator/widgets/editor/edit_window/edit_window.py:703
 "Copy block to" = "Afrita blokk í"
-# navigator/widgets/editor/edit_window/edit_window.py:697
+# navigator/widgets/editor/edit_window/edit_window.py:703
 "File ~N~ame" = "Skráar~h~eiti"
-# navigator/widgets/editor/edit_window/edit_window.py:772
+# navigator/widgets/editor/edit_window/edit_window.py:778
 "Paste from File" = "Líma úr skrá"
-# navigator/widgets/editor/edit_window/edit_window.py:772
+# navigator/widgets/editor/edit_window/edit_window.py:778
 "~P~aste from" = "~L~íma úr"
-# navigator/widgets/editor/edit_window/edit_window.py:1045, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/manager/manager/opening.py:521
 "Open a File" = "Opna skrá"
-# navigator/widgets/editor/edit_window/edit_window.py:1090, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "Vista skrá sem"
-# navigator/widgets/editor/edit_window/edit_window.py:1090, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1101, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "~V~ista skrá sem"
-# navigator/widgets/editor/edit_window/edit_window.py:179
+# navigator/widgets/editor/edit_window/edit_window.py:184
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:181, navigator/widgets/editor/edit_window/edit_window.py:183
+# navigator/widgets/editor/edit_window/edit_window.py:186, navigator/widgets/editor/edit_window/edit_window.py:188
 "Edit - {path}" = "Breyta - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:638, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:644, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "Skráin {name}\ner þegar til.\nYfirskrifa hana?"
-# navigator/widgets/editor/edit_window/edit_window.py:993
+# navigator/widgets/editor/edit_window/edit_window.py:999
 "Print {n} line?" = ["Prenta {n} línu?", "Prenta {n} línur?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1001
+# navigator/widgets/editor/edit_window/edit_window.py:1007
 "Cannot print: {error}" = "Ekki hægt að prenta: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:376
+# navigator/widgets/editor/edit_window/edit_window.py:382
 "Confirm file save" = "Staðfesta vistun"
-# navigator/widgets/editor/edit_window/edit_window.py:908, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:914, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "Leitarstrengur fannst ekki"
-# navigator/widgets/editor/edit_window/edit_window.py:914, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:920, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Upplýsingar"
-# navigator/widgets/editor/edit_window/edit_window.py:914
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "{n} replace made" = ["{n} skipti gert", "{n} skipti gerð"]
-# navigator/widgets/editor/edit_window/edit_window.py:1053, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1064, navigator/widgets/editor/project_window/project_window.py:251, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "Ekki hægt að opna {path}: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:665
+# navigator/widgets/editor/edit_window/edit_window.py:671
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "Skráin {name}\ner merkt aðeins til lestrar.\nBreyta henni samt?"
-# navigator/widgets/editor/edit_window/edit_window.py:1177
+# navigator/widgets/editor/edit_window/edit_window.py:1188
 "File {name} was modified. Save?" = "Skránni {name} var breytt. Vista?"
-# navigator/widgets/editor/edit_window/edit_window.py:377
+# navigator/widgets/editor/edit_window/edit_window.py:383
 "Save file {name}?" = "Vista skrána {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Þessi aðgerð þarf lóðréttar blokkir"
@@ -4175,35 +4181,35 @@ flag = "IS"
 "macros.ini has no macro for this file" = "macros.ini hefur engan fjölva fyrir þessa skrá"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "Ekki skipun ritils: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:802
+# navigator/widgets/editor/file_editor/file_editor.py:839
 "Not with soft wrap" = "Ekki með mjúkri línuskiptingu"
-# navigator/widgets/editor/file_editor/file_editor.py:804
+# navigator/widgets/editor/file_editor/file_editor.py:841
 "Not with column blocks" = "Ekki með dálkblokkum"
-# navigator/widgets/editor/file_editor/file_editor.py:688
+# navigator/widgets/editor/file_editor/file_editor.py:725
 "no file name" = "ekkert skráarheiti"
-# navigator/widgets/editor/file_editor/file_editor.py:776, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:813, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "Ekkert til að afturkalla"
-# navigator/widgets/editor/file_editor/file_editor.py:779
+# navigator/widgets/editor/file_editor/file_editor.py:816
 "Nothing to redo" = "Ekkert til að endurtaka"
-# navigator/widgets/editor/file_editor/file_editor.py:792
+# navigator/widgets/editor/file_editor/file_editor.py:829
 "The clipboard is empty" = "Klippiborðið er tómt"
-# navigator/widgets/editor/file_editor/file_editor.py:799
+# navigator/widgets/editor/file_editor/file_editor.py:836
 "The text is empty" = "Textinn er tómur"
-# navigator/widgets/editor/file_editor/file_editor.py:807
+# navigator/widgets/editor/file_editor/file_editor.py:844
 "Line format works on line blocks" = "Línusnið virkar á línublokkir"
-# navigator/widgets/editor/file_editor/file_editor.py:1012
+# navigator/widgets/editor/file_editor/file_editor.py:1049
 "Line and column: a click goes to a line" = "Lína og dálkur: smellur fer í línu"
-# navigator/widgets/editor/file_editor/file_editor.py:1013
+# navigator/widgets/editor/file_editor/file_editor.py:1050
 "The character's code: a click opens the character table" = "Kóði stafsins: smellur opnar stafatöfluna"
-# navigator/widgets/editor/file_editor/file_editor.py:1014
+# navigator/widgets/editor/file_editor/file_editor.py:1051
 "Vertical blocks: a click makes them stream blocks" = "Lóðréttar blokkir: smellur gerir þær að straumblokkum"
-# navigator/widgets/editor/file_editor/file_editor.py:1015
+# navigator/widgets/editor/file_editor/file_editor.py:1052
 "Stream blocks: a click makes them vertical" = "Straumblokkir: smellur gerir þær lóðréttar"
-# navigator/widgets/editor/file_editor/file_editor.py:1070
+# navigator/widgets/editor/file_editor/file_editor.py:1107
 "Line endings: a click makes them the next kind, a right click offers them all" = "Línuendar: smellur gerir þá að næstu gerð, hægri smellur býður allar"
-# navigator/widgets/editor/file_editor/file_editor.py:1072
+# navigator/widgets/editor/file_editor/file_editor.py:1109
 "Encoding: a click reopens or saves the text in another" = "Kóðun: smellur opnar aftur eða vistar textann í annarri"
-# navigator/widgets/editor/file_editor/file_editor.py:783
+# navigator/widgets/editor/file_editor/file_editor.py:820
 "Marker {n} is not placed" = "Merki {n} er ekki sett"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Textinn hefur stafi sem {encoding} getur ekki skrifað, svo engin bæti eru til að lesa aftur."
@@ -4305,6 +4311,12 @@ flag = "IS"
 "Hex" = "Hex"
 # navigator/widgets/editor/option_items.py:126
 "Dump" = "Dump"
+# navigator/widgets/editor/project_window/project_window.py:110
+"Project - {name}" = "Verkefni - {name}"
+# navigator/widgets/editor/project_window/project_window.py:471
+"Drag to resize the tree" = "Dragðu til að breyta stærð trésins"
+# navigator/widgets/editor/project_window/project_window.py:471
+"Double-click to reset its width" = "Tvísmelltu til að endurstilla breiddina"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "Breyta ACL-færslu"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -4349,7 +4361,7 @@ flag = "IS"
 "{n} file" = ["{n} skrá", "{n} skrár"]
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.py:107
 "{n} directory" = ["{n} mappa", "{n} möppur"]
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.py:120, navigator/widgets/manager/panel/info_lines.py:208, navigator/widgets/tree/directory_tree/directory_tree.py:253
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.py:120, navigator/widgets/manager/panel/info_lines.py:208, navigator/widgets/tree/directory_tree/directory_tree.py:264
 "{n:,} byte" = ["{n:,} bæti", "{n:,} bæti"]
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.py:577
 "<differs>" = "<ólíkt>"
@@ -4401,7 +4413,7 @@ flag = "IS"
 "Missing: {missing}    Unreadable: {unreadable}" = "Vantar: {missing}    Ólæsilegar: {unreadable}"
 # navigator/widgets/file_ops/combine_dialog/combine_dialog.py:32
 "~C~ombine {name} to" = "~S~ameina {name} í"
-# navigator/widgets/file_ops/commands.py:15, navigator/widgets/manager/commands.py:245, navigator/widgets/shell/commands.py:163 ...
+# navigator/widgets/file_ops/commands.py:15, navigator/widgets/manager/commands.py:245, navigator/widgets/shell/commands.py:186 ...
 "Tree" = "Tré"
 # navigator/widgets/file_ops/convert_text_dialog/convert_text_dialog.py:28
 "Keep each file's" = "Halda hverrar skrár"
@@ -4459,7 +4471,7 @@ flag = "IS"
 "Speed {n:,} file/s" = ["Hraði {n:,} skrá/s", "Hraði {n:,} skrár/s"]
 # navigator/widgets/file_ops/delete_progress/delete_progress.py:40
 "{done:,} of {total:,} ({percent}%)" = "{done:,} af {total:,} ({percent}%)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:781
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:804
 "Keys" = "Lyklar"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
 "Name at least one recipient." = "Nefndu að minnsta kosti einn viðtakanda."
@@ -4581,7 +4593,7 @@ flag = "IS"
 "~Name:~ {name}" = "~Nafn:~ {name}"
 # navigator/widgets/game/game_window/info.py:97
 "~Score:~ {score}" = "~Stig:~ {score}"
-# navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/shell/commands.py:365
+# navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/shell/commands.py:388
 "Start" = "Byrja"
 # navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24
 "End" = "Endir"
@@ -4907,7 +4919,7 @@ flag = "IS"
 "Only in a file panel, not beside it" = "Aðeins í skráaspjaldi, ekki við hlið þess"
 # navigator/widgets/manager/manager/manager.py:484
 "No files are tagged, and the cursor is on none" = "Engar skrár eru merktar og bendillinn er á engri"
-# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:394
+# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:398
 "The command line holds text: the key edits it" = "Skipanalínan hefur texta: lykillinn breytir honum"
 # navigator/widgets/manager/manager/manager.py:486
 "This drive cannot be written to" = "Ekki er hægt að skrifa á þetta drif"
@@ -4933,7 +4945,7 @@ flag = "IS"
 "fzf is not installed, or the shell is not bash or zsh" = "fzf er ekki uppsett, eða skelin er hvorki bash né zsh"
 # navigator/widgets/manager/manager/manager.py:513, navigator/widgets/manager/manager/manager.py:713, navigator/widgets/manager/manager/manager.py:740
 "The cursor is not on a file" = "Bendillinn er ekki á skrá"
-# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:377
+# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:381
 "Neither GIO nor KIO is installed" = "Hvorki GIO né KIO er uppsett"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Ekkert myndrænt skjáborð til að opna á"
@@ -4969,7 +4981,7 @@ flag = "IS"
 "The file clipboard is empty" = "Skráaklippiborðið er tómt"
 # navigator/widgets/manager/manager/manager.py:669
 "File Manager Setup's Del erases is off" = "DEL eyðir er af í stillingum skráastjóra"
-# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:335
+# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:339
 "The cursor is on no file" = "Bendillinn er á engri skrá"
 # navigator/widgets/manager/manager/manager.py:688
 "Not inside an archive" = "Ekki inni í safnskrá"
@@ -5043,7 +5055,7 @@ flag = "IS"
 "{name} is not empty any more" = "{name} er ekki lengur tóm"
 # navigator/widgets/manager/manager/undo_trash.py:219
 "Cannot remove directory {name}: {error}" = "Ekki hægt að fjarlægja möppuna {name}: {error}"
-# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:628
+# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:651
 "Empty Trash" = "Tæma ruslið"
 # navigator/widgets/manager/manager/undo_trash.py:298
 "The Trash is empty" = "Ruslið er tómt"
@@ -5333,7 +5345,7 @@ flag = "IS"
 "{weekday}, {date}" = "{weekday}, {date}"
 # navigator/widgets/shell/clock/clock.py:54
 "Click for the calendar" = "Smelltu fyrir dagatalið"
-# navigator/widgets/shell/command_history_dialog/command_history_dialog.py:33
+# navigator/widgets/shell/command_history_dialog/command_history_dialog.py:71
 "Next kept" = "Næsta geymda"
 # navigator/widgets/shell/command_palette/command_palette.py:182
 "No command matches" = "Engin skipun passar"
@@ -5347,113 +5359,119 @@ flag = "IS"
 "Open to view" = "Opna til skoðunar"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "Opna til breytinga"
-# navigator/widgets/shell/commands.py:171
+# navigator/widgets/shell/commands.py:160
+"Open project" = "Opna verkefni"
+# navigator/widgets/shell/commands.py:168
+"Open recent project" = "Opna nýlegt verkefni"
+# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:477, navigator/widgets/shell/shell/utilities.py:474
+"Projects" = "Verkefni"
+# navigator/widgets/shell/commands.py:194
 "Mount" = "Tengja"
-# navigator/widgets/shell/commands.py:177
+# navigator/widgets/shell/commands.py:200
 "Unmount" = "Aftengja"
-# navigator/widgets/shell/commands.py:184
+# navigator/widgets/shell/commands.py:207
 "Eject" = "Spýta út"
-# navigator/widgets/shell/commands.py:226, navigator/widgets/shell/usage_list/usage_list.py:196
+# navigator/widgets/shell/commands.py:249, navigator/widgets/shell/usage_list/usage_list.py:196
 "Entries" = "Færslur"
-# navigator/widgets/shell/commands.py:233
+# navigator/widgets/shell/commands.py:256
 "Apparent" = "Sýnileg"
-# navigator/widgets/shell/commands.py:240
+# navigator/widgets/shell/commands.py:263
 "Go" = "Fara"
-# navigator/widgets/shell/commands.py:251
+# navigator/widgets/shell/commands.py:274
 "Processes" = "Ferlar"
-# navigator/widgets/shell/commands.py:269, navigator/widgets/shell/process_list/process_list.py:236
+# navigator/widgets/shell/commands.py:292, navigator/widgets/shell/process_list/process_list.py:236
 "PID" = "PID"
-# navigator/widgets/shell/commands.py:311
+# navigator/widgets/shell/commands.py:334
 "Mine" = "Mínir"
-# navigator/widgets/shell/commands.py:323
+# navigator/widgets/shell/commands.py:346
 "Signal" = "Merki"
-# navigator/widgets/shell/commands.py:329, navigator/widgets/shell/process_window/process_window.py:320
+# navigator/widgets/shell/commands.py:352, navigator/widgets/shell/process_window/process_window.py:320
 "Kill" = "Kill"
-# navigator/widgets/shell/commands.py:342, navigator/widgets/shell/commands.py:433
+# navigator/widgets/shell/commands.py:365, navigator/widgets/shell/commands.py:456
 "Details" = "Nánar"
-# navigator/widgets/shell/commands.py:372
+# navigator/widgets/shell/commands.py:395
 "Stop" = "Stöðva"
-# navigator/widgets/shell/commands.py:386
+# navigator/widgets/shell/commands.py:409
 "Reload" = "Endurhlaða"
-# navigator/widgets/shell/commands.py:393
+# navigator/widgets/shell/commands.py:416
 "Enable" = "Virkja"
-# navigator/widgets/shell/commands.py:400
+# navigator/widgets/shell/commands.py:423
 "Disable" = "Óvirkja"
-# navigator/widgets/shell/commands.py:407
+# navigator/widgets/shell/commands.py:430
 "Mask" = "Hylja"
-# navigator/widgets/shell/commands.py:414
+# navigator/widgets/shell/commands.py:437
 "Unmask" = "Afhjúpa"
-# navigator/widgets/shell/commands.py:469, navigator/widgets/shell/service_list/service_list.py:47
+# navigator/widgets/shell/commands.py:492, navigator/widgets/shell/service_list/service_list.py:47
 "Start-up" = "Ræsing"
-# navigator/widgets/shell/commands.py:475, navigator/widgets/shell/service_list/service_list.py:47
+# navigator/widgets/shell/commands.py:498, navigator/widgets/shell/service_list/service_list.py:47
 "Description" = "Lýsing"
-# navigator/widgets/shell/commands.py:610
+# navigator/widgets/shell/commands.py:633
 "Trashcan" = "Ruslafata"
-# navigator/widgets/shell/commands.py:622, navigator/widgets/shell/trash_can.py:109
+# navigator/widgets/shell/commands.py:645, navigator/widgets/shell/trash_can.py:109
 "Trash" = "Rusl"
-# navigator/widgets/shell/commands.py:634
+# navigator/widgets/shell/commands.py:657
 "Screen Savers" = "Skjáhvílur"
-# navigator/widgets/shell/commands.py:648
+# navigator/widgets/shell/commands.py:671
 "Screen Rest" = "Skjáhvíld"
-# navigator/widgets/shell/commands.py:761
+# navigator/widgets/shell/commands.py:784
 "System Setup" = "Kerfisstillingar"
-# navigator/widgets/shell/commands.py:802
+# navigator/widgets/shell/commands.py:825
 "File Manager Setup" = "Stillingar skráastjóra"
-# navigator/widgets/shell/commands.py:808
+# navigator/widgets/shell/commands.py:831
 "Information Panel" = "Upplýsingaspjald"
-# navigator/widgets/shell/commands.py:814
+# navigator/widgets/shell/commands.py:837
 "Column Defaults" = "Sjálfgefnir dálkar"
-# navigator/widgets/shell/commands.py:820
+# navigator/widgets/shell/commands.py:843
 "Highlight Groups" = "Litamerkingarhópar"
-# navigator/widgets/shell/commands.py:826
+# navigator/widgets/shell/commands.py:849
 "Quick Run File" = "Hraðkeyrsluskrá"
-# navigator/widgets/shell/commands.py:832
+# navigator/widgets/shell/commands.py:855
 "Extension File" = "Endingaskrá"
-# navigator/widgets/shell/commands.py:838
+# navigator/widgets/shell/commands.py:861
 "Highlight File" = "Litamerkingarskrá"
-# navigator/widgets/shell/commands.py:846
+# navigator/widgets/shell/commands.py:869
 "Macro File" = "Fjölvaskrá"
-# navigator/widgets/shell/commands.py:852
+# navigator/widgets/shell/commands.py:875
 "Viewers" = "Skoðarar"
-# navigator/widgets/shell/commands.py:858
+# navigator/widgets/shell/commands.py:881
 "Editors" = "Ritlar"
-# navigator/widgets/shell/commands.py:876
+# navigator/widgets/shell/commands.py:899
 "Panel Defaults" = "Sjálfgefið spjald"
-# navigator/widgets/shell/commands.py:886
+# navigator/widgets/shell/commands.py:909
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:898
-"Term" = "Útst."
-# navigator/widgets/shell/commands.py:906
-"Docker shell" = "Docker shell"
-# navigator/widgets/shell/commands.py:913
-"Podman shell" = "Podman shell"
 # navigator/widgets/shell/commands.py:921
+"Term" = "Útst."
+# navigator/widgets/shell/commands.py:929
+"Docker shell" = "Docker shell"
+# navigator/widgets/shell/commands.py:936
+"Podman shell" = "Podman shell"
+# navigator/widgets/shell/commands.py:944
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:930
+# navigator/widgets/shell/commands.py:953
 "Docker" = "Docker"
-# navigator/widgets/shell/commands.py:937
+# navigator/widgets/shell/commands.py:960
 "Podman" = "Podman"
-# navigator/widgets/shell/commands.py:946, navigator/lib/drives/base.py
+# navigator/widgets/shell/commands.py:969, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:956
+# navigator/widgets/shell/commands.py:979
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:965
+# navigator/widgets/shell/commands.py:988
 "Discon" = "Aftengja"
-# navigator/widgets/shell/commands.py:974
+# navigator/widgets/shell/commands.py:997
 "Unroot" = "Unroot"
-# navigator/widgets/shell/commands.py:983
-"Root" = "Root"
-# navigator/widgets/shell/commands.py:998
-"Comms" = "Samsk."
 # navigator/widgets/shell/commands.py:1006
+"Root" = "Root"
+# navigator/widgets/shell/commands.py:1021
+"Comms" = "Samsk."
+# navigator/widgets/shell/commands.py:1029
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1015
+# navigator/widgets/shell/commands.py:1038
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1027
+# navigator/widgets/shell/commands.py:1050
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1035
+# navigator/widgets/shell/commands.py:1058
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1046
+# navigator/widgets/shell/commands.py:1069
 "Backgr" = "Bakgr."
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Root-skel: skipanir keyra sem root þar til root-aðgangi er lokað"
@@ -5657,39 +5675,39 @@ flag = "IS"
 "Elapsed time: {time}" = "Liðinn tími: {time}"
 # navigator/widgets/shell/shell/running.py:197
 "No file manager is open to panelize into" = "Enginn skráastjóri opinn til að setja úttak í"
-# navigator/widgets/shell/shell/shell.py:305
+# navigator/widgets/shell/shell/shell.py:309
 "Interface Setup hides the command line" = "Viðmótsstillingar fela skipanalínuna"
-# navigator/widgets/shell/shell/shell.py:306
-"No file panels are open" = "Engin skráaspjöld opin"
-# navigator/widgets/shell/shell/shell.py:344
-"No connection is open" = "Engin tenging opin"
-# navigator/widgets/shell/shell/shell.py:359
-"No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "Engin leið að root: root-aðgangur í kerfisstillingum segir Aldrei bjóða, eða ekkert sudo eða pkexec"
-# navigator/widgets/shell/shell/shell.py:409
-"A command is still running" = "Skipun keyrir enn"
-# navigator/widgets/shell/shell/shell.py:304
-"Only an editor has views" = "Aðeins ritill hefur sýnir"
 # navigator/widgets/shell/shell/shell.py:310
-"There is no /proc to read processes from" = "Ekkert /proc til að lesa ferla úr"
-# navigator/widgets/shell/shell/shell.py:318
-"There is no /proc/stat to read the processors from" = "Ekkert /proc/stat til að lesa örgjörva úr"
-# navigator/widgets/shell/shell/shell.py:353
-"No root access is open" = "Enginn root-aðgangur opinn"
-# navigator/widgets/shell/shell/shell.py:358
-"Navigator runs as root already" = "Navigator keyrir þegar sem root"
+"No file panels are open" = "Engin skráaspjöld opin"
+# navigator/widgets/shell/shell/shell.py:348
+"No connection is open" = "Engin tenging opin"
 # navigator/widgets/shell/shell/shell.py:363
+"No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "Engin leið að root: root-aðgangur í kerfisstillingum segir Aldrei bjóða, eða ekkert sudo eða pkexec"
+# navigator/widgets/shell/shell/shell.py:413
+"A command is still running" = "Skipun keyrir enn"
+# navigator/widgets/shell/shell/shell.py:308
+"Only an editor has views" = "Aðeins ritill hefur sýnir"
+# navigator/widgets/shell/shell/shell.py:314
+"There is no /proc to read processes from" = "Ekkert /proc til að lesa ferla úr"
+# navigator/widgets/shell/shell/shell.py:322
+"There is no /proc/stat to read the processors from" = "Ekkert /proc/stat til að lesa örgjörva úr"
+# navigator/widgets/shell/shell/shell.py:357
+"No root access is open" = "Enginn root-aðgangur opinn"
+# navigator/widgets/shell/shell/shell.py:362
+"Navigator runs as root already" = "Navigator keyrir þegar sem root"
+# navigator/widgets/shell/shell/shell.py:367
 "Nothing is running in the background" = "Ekkert keyrir í bakgrunni"
-# navigator/widgets/shell/shell/shell.py:383
+# navigator/widgets/shell/shell/shell.py:387
 "Only in a file panel or the console" = "Aðeins í skráaspjaldi eða útstöðinni"
-# navigator/widgets/shell/shell/shell.py:391
+# navigator/widgets/shell/shell/shell.py:395
 "File Manager Setup's Space toggles is off" = "SPACE skiptir vali er af í stillingum skráastjóra"
-# navigator/widgets/shell/shell/shell.py:404
-"The command line is empty" = "Skipanalínan er tóm"
 # navigator/widgets/shell/shell/shell.py:408
+"The command line is empty" = "Skipanalínan er tóm"
+# navigator/widgets/shell/shell/shell.py:412
 "File Manager Setup's Use arrows is off" = "Nota ←/→ lykla er af í stillingum skráastjóra"
-# navigator/widgets/shell/shell/shell.py:350
+# navigator/widgets/shell/shell/shell.py:354
 "The {command} command is not installed" = "Skipunin {command} er ekki uppsett"
-# navigator/widgets/shell/shell/shell.py:415
+# navigator/widgets/shell/shell/shell.py:419
 "The shell cannot complete" = "Skelin getur ekki klárað"
 # navigator/widgets/shell/shell/shell.py:197
 "No desktop has been saved" = "Ekkert skjáborð hefur verið vistað"
@@ -5707,23 +5725,25 @@ flag = "IS"
 "File {name} not found" = "Skráin {name} fannst ekki"
 # navigator/widgets/shell/shell/user_menu.py:293
 "Cannot write the menu's script: {error}" = "Ekki hægt að skrifa skriftu valmyndarinnar: {error}"
-# navigator/widgets/shell/shell/utilities.py:421
+# navigator/widgets/shell/shell/utilities.py:422
 "File View History" = "Skoðunarferill skráa"
-# navigator/widgets/shell/shell/utilities.py:421
+# navigator/widgets/shell/shell/utilities.py:422
 "File Edit History" = "Breytingaferill skráa"
-# navigator/widgets/shell/shell/utilities.py:411
+# navigator/widgets/shell/shell/utilities.py:412
 "Track viewing history" = "Skrá skoðunarferil"
-# navigator/widgets/shell/shell/utilities.py:411
+# navigator/widgets/shell/shell/utilities.py:412
 "Track editing history" = "Skrá breytingaferil"
-# navigator/widgets/shell/shell/utilities.py:475
+# navigator/widgets/shell/shell/utilities.py:474
+"No project has been opened yet" = "Ekkert verkefni hefur verið opnað enn"
+# navigator/widgets/shell/shell/utilities.py:520
 "View file" = "Skoða skrá"
-# navigator/widgets/shell/shell/utilities.py:475
+# navigator/widgets/shell/shell/utilities.py:520
 "Edit file" = "Breyta skrá"
-# navigator/widgets/shell/shell/utilities.py:414
+# navigator/widgets/shell/shell/utilities.py:415
 "Set the interface option\n\"{option}\" ON first" = "Kveiktu fyrst á viðmótsvalkostinum\n\"{option}\""
-# navigator/widgets/shell/shell/utilities.py:281
+# navigator/widgets/shell/shell/utilities.py:282
 "Cannot save the key bindings: {error}" = "Ekki hægt að vista flýtilykla: {error}"
-# navigator/widgets/shell/shell/utilities.py:386
+# navigator/widgets/shell/shell/utilities.py:387
 "Cannot save the settings: {error}" = "Ekki hægt að vista stillingarnar: {error}"
 # navigator/widgets/shell/terminal_window/terminal_window.py:30
 "exit status {status}" = "lokastaða {status}"
@@ -5815,8 +5835,10 @@ flag = "IS"
 "The cursor is on no volume" = "Bendillinn er á engu drifi"
 # navigator/widgets/shell/volumes_window/volumes_window.py:286
 "Neither GIO, Solid nor udisks is installed" = "Hvorki GIO, Solid né udisks er uppsett"
-# navigator/widgets/tree/directory_tree/directory_tree.py:254
+# navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n} skrá með {total}", "{n} skrár með {total}"]
+# navigator/widgets/tree/project_tree/project_tree.py:205
+"~H~idden files" = "~F~aldar skrár"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "Skipting"
 # navigator/widgets/viewer/commands.py:26
@@ -6359,6 +6381,8 @@ flag = "IS"
 "Editor" = "Ritill"
 # navigator/lib/config/keybindings.py
 "Editor window" = "Ritilsgluggi"
+# navigator/lib/config/keybindings.py
+"Project window" = "Verkefnisgluggi"
 # navigator/lib/config/keybindings.py
 "Viewer" = "Skoðari"
 # navigator/lib/config/keybindings.py

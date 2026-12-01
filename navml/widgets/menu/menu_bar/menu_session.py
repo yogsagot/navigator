@@ -128,6 +128,8 @@ class MenuSession(Widget):
 
     def _drop(self, menu: SubMenu, x: int, y: int) -> MenuBox:
         """Open a box for *menu* with its corner at *x*, *y*, kept on screen."""
+        if menu.filler is not None:
+            menu.filler(menu)
         width, height = MenuBox.measure(menu, self.application, self._asker())
         # Never over the bar: a box too tall for the rest of the screen is cut
         # to it and scrolls; one that fits moves up as far as the bar's row.

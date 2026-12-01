@@ -593,7 +593,7 @@ flag = "LV"
 "Vesak (Cambodia)" = "Vesaks (Kambodža)"
 # navml/calendars.py:1689
 "Vesak (Thailand, Laos)" = "Vesaks (Taizeme, Laosa)"
-# navml/commands.py:30, navml/widgets/window/window.py:318
+# navml/commands.py:30, navml/widgets/tab_strip/tab_strip.py:210, navml/widgets/window/window.py:318
 "Close" = "Aizvērt"
 # navml/commands.py:36, navml/widgets/window/window.py:320
 "Zoom" = "Izvērst"
@@ -777,9 +777,9 @@ flag = "LV"
 "All of it is selected" = "Viss jau ir atlasīts"
 # navml/widgets/dialog/tab_view/tab_view.py:153
 "Tabs" = "Cilnes"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Earlier tabs" = "Iepriekšējās cilnes"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Later tabs" = "Nākamās cilnes"
 # navml/widgets/dialog/tree_view/tree_view.py:582
 "Next" = "Nākamais"
@@ -787,6 +787,18 @@ flag = "LV"
 "Menu" = "Izvēlne"
 # navml/widgets/progress_bar/progress_bar.py:64
 "{done} of {total} done ({percent}%), {rest} to go" = "Paveikts {done} no {total} ({percent}%), atlicis {rest}"
+# navml/widgets/tab_strip/commands.py:19
+"Close tab" = "Aizvērt cilni"
+# navml/widgets/tab_strip/commands.py:27
+"Close all tabs" = "Aizvērt visas cilnes"
+# navml/widgets/tab_strip/commands.py:34
+"Close other tabs" = "Aizvērt citas cilnes"
+# navml/widgets/tab_strip/tab_strip.py:332
+"~C~lose" = "Ai~z~vērt"
+# navml/widgets/tab_strip/tab_strip.py:333
+"Close ~a~ll" = "Aizvērt ~v~isas"
+# navml/widgets/tab_strip/tab_strip.py:334
+"Close all ~b~ut this" = "Aizvērt ~c~itas"
 # navml/widgets/window/window.py:340
 "A double click zooms, a drag moves" = "Dubultklikšķis izvērš, vilkšana pārvieto"
 # navml/widgets/window/window.py:342

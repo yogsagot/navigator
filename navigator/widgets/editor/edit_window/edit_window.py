@@ -107,8 +107,13 @@ class EditWindow(Window):
     #: deleted (:func:`~navigator.widgets.drives.use_file.offer_upload`).
     unsent: bool = reactive(False)
 
+    #: Whether this window takes the rectangle a file's record keeps, and
+    #: is where *Store editor position* opens the next editor: a window of
+    #: one file does; a project's, which shows many, keeps its own.
+    follows_file_place = True
+
     def __init__(
-        self, path: Path | str, *, document: Document | None = None, new: bool = False,
+        self, path: Path | str | None, *, document: Document | None = None, new: bool = False,
         smartpad: bool = False, share: Any = None, **kwargs: Any,
     ) -> None:
         super().__init__(**kwargs)
@@ -155,7 +160,7 @@ class EditWindow(Window):
         from navigator.lib.config import file_history
 
         _ = (self.x, self.y, self.width, self.height, self.zoomed)
-        if self.smartpad or self.parent is None:
+        if self.smartpad or self.parent is None or not self.follows_file_place:
             return
         file_history.remember_edit_bounds(self)
 
@@ -278,7 +283,8 @@ class EditWindow(Window):
         if None not in margins:
             editor.margins = fix_margins(*margins)
         editor.restore_block_place(record.block, record.block_hidden)
-        place_window(self, record)
+        if self.follows_file_place:
+            place_window(self, record)
         self._put_place(record.line, record.col, record.top, record.left)
 
     def _put_place(self, line: int, col: int, top: int, left: int) -> None:
@@ -1018,7 +1024,12 @@ class EditWindow(Window):
         ]
         for window in windows:
             if window.unsaved():
-                await window.save()
+                await window.save_unsaved()
+
+    async def save_unsaved(self) -> None:
+        """What Ctrl+F2 asks of each editor window: its text written (a
+        project's window writes each of its tabs')."""
+        await self.save()
 
     # -- F3 and Shift+F2 ----------------------------------------------------------------
 

@@ -593,7 +593,7 @@ flag = "GE"
 "Vesak (Cambodia)" = "Vesak (კამბოჯა)"
 # navml/calendars.py:1689
 "Vesak (Thailand, Laos)" = "Vesak (ტაილანდი, ლაოსი)"
-# navml/commands.py:30, navml/widgets/window/window.py:318
+# navml/commands.py:30, navml/widgets/tab_strip/tab_strip.py:210, navml/widgets/window/window.py:318
 "Close" = "დახურვა"
 # navml/commands.py:36, navml/widgets/window/window.py:320
 "Zoom" = "გადიდება"
@@ -777,9 +777,9 @@ flag = "GE"
 "All of it is selected" = "ყველაფერი მონიშნულია"
 # navml/widgets/dialog/tab_view/tab_view.py:153
 "Tabs" = "ჩანართები"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Earlier tabs" = "წინა ჩანართები"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Later tabs" = "შემდეგი ჩანართები"
 # navml/widgets/dialog/tree_view/tree_view.py:582
 "Next" = "შემდეგი"
@@ -787,6 +787,18 @@ flag = "GE"
 "Menu" = "მენიუ"
 # navml/widgets/progress_bar/progress_bar.py:64
 "{done} of {total} done ({percent}%), {rest} to go" = "{total}-დან {done} შესრულდა ({percent}%), დარჩა {rest}"
+# navml/widgets/tab_strip/commands.py:19
+"Close tab" = "ჩანართის დახურვა"
+# navml/widgets/tab_strip/commands.py:27
+"Close all tabs" = "ყველა ჩანართის დახურვა"
+# navml/widgets/tab_strip/commands.py:34
+"Close other tabs" = "სხვა ჩანართების დახურვა"
+# navml/widgets/tab_strip/tab_strip.py:332
+"~C~lose" = "~დ~ახურვა"
+# navml/widgets/tab_strip/tab_strip.py:333
+"Close ~a~ll" = "~ყ~ველას დახურვა"
+# navml/widgets/tab_strip/tab_strip.py:334
+"Close all ~b~ut this" = "~ს~ხვების დახურვა"
 # navml/widgets/window/window.py:340
 "A double click zooms, a drag moves" = "ორმაგი დაწკაპება ადიდებს, გადათრევა გადააადგილებს"
 # navml/widgets/window/window.py:342

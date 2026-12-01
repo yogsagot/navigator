@@ -611,6 +611,12 @@ description: The internal editor (F4, DN's MICROED.PAS) -- navigator/lib/editor/
   character's code (the table), the block indicator (stream/vertical); elsewhere the whole path.
 - Greyed block, clipboard and undo commands say why (`FileEditor.refusal`, `EditWindow.refusal`).
 
+## Projects
+
+File > Projects' window is an `EditWindow` subclass that swaps its one editor's text per tab
+(`FileEditor.park`/`resume`); `area_left`/`area_top`/`shows_text` and `follows_file_place` exist for it. See the
+`navigator-projects` skill.
+
 ## Read when
 
 | Reference | Read when |

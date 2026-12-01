@@ -593,7 +593,7 @@ flag = "TH"
 "Vesak (Cambodia)" = "วิสาขบูชา (กัมพูชา)"
 # navml/calendars.py:1689
 "Vesak (Thailand, Laos)" = "วิสาขบูชา (ไทย ลาว)"
-# navml/commands.py:30, navml/widgets/window/window.py:318
+# navml/commands.py:30, navml/widgets/tab_strip/tab_strip.py:210, navml/widgets/window/window.py:318
 "Close" = "ปิด"
 # navml/commands.py:36, navml/widgets/window/window.py:320
 "Zoom" = "ขยาย"
@@ -777,9 +777,9 @@ flag = "TH"
 "All of it is selected" = "เลือกไว้ทั้งหมดแล้ว"
 # navml/widgets/dialog/tab_view/tab_view.py:153
 "Tabs" = "แท็บ"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Earlier tabs" = "แท็บก่อนหน้า"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Later tabs" = "แท็บถัดไป"
 # navml/widgets/dialog/tree_view/tree_view.py:582
 "Next" = "ถัดไป"
@@ -787,6 +787,18 @@ flag = "TH"
 "Menu" = "เมนู"
 # navml/widgets/progress_bar/progress_bar.py:64
 "{done} of {total} done ({percent}%), {rest} to go" = "เสร็จ {done} จาก {total} ({percent}%) เหลือ {rest}"
+# navml/widgets/tab_strip/commands.py:19
+"Close tab" = "ปิดแท็บ"
+# navml/widgets/tab_strip/commands.py:27
+"Close all tabs" = "ปิดแท็บทั้งหมด"
+# navml/widgets/tab_strip/commands.py:34
+"Close other tabs" = "ปิดแท็บอื่น"
+# navml/widgets/tab_strip/tab_strip.py:332
+"~C~lose" = "ปิด(~C~)"
+# navml/widgets/tab_strip/tab_strip.py:333
+"Close ~a~ll" = "ปิดทั้งหมด(~A~)"
+# navml/widgets/tab_strip/tab_strip.py:334
+"Close all ~b~ut this" = "ปิดทั้งหมดยกเว้นแท็บนี้(~B~)"
 # navml/widgets/window/window.py:340
 "A double click zooms, a drag moves" = "ดับเบิลคลิกเพื่อขยาย ลากเพื่อย้าย"
 # navml/widgets/window/window.py:342

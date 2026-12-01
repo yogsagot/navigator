@@ -593,7 +593,7 @@ flag = "LT"
 "Vesak (Cambodia)" = "Vesak (Kambodža)"
 # navml/calendars.py:1689
 "Vesak (Thailand, Laos)" = "Vesak (Tailandas, Laosas)"
-# navml/commands.py:30, navml/widgets/window/window.py:318
+# navml/commands.py:30, navml/widgets/tab_strip/tab_strip.py:210, navml/widgets/window/window.py:318
 "Close" = "Užverti"
 # navml/commands.py:36, navml/widgets/window/window.py:320
 "Zoom" = "Išdidinti"
@@ -777,9 +777,9 @@ flag = "LT"
 "All of it is selected" = "Viskas jau pažymėta"
 # navml/widgets/dialog/tab_view/tab_view.py:153
 "Tabs" = "Kortelės"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Earlier tabs" = "Ankstesnės kortelės"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Later tabs" = "Vėlesnės kortelės"
 # navml/widgets/dialog/tree_view/tree_view.py:582
 "Next" = "Kitas"
@@ -787,6 +787,18 @@ flag = "LT"
 "Menu" = "Meniu"
 # navml/widgets/progress_bar/progress_bar.py:64
 "{done} of {total} done ({percent}%), {rest} to go" = "Atlikta {done} iš {total} ({percent}%), liko {rest}"
+# navml/widgets/tab_strip/commands.py:19
+"Close tab" = "Užverti kortelę"
+# navml/widgets/tab_strip/commands.py:27
+"Close all tabs" = "Užverti visas korteles"
+# navml/widgets/tab_strip/commands.py:34
+"Close other tabs" = "Užverti kitas korteles"
+# navml/widgets/tab_strip/tab_strip.py:332
+"~C~lose" = "~U~žverti"
+# navml/widgets/tab_strip/tab_strip.py:333
+"Close ~a~ll" = "Užverti ~v~isas"
+# navml/widgets/tab_strip/tab_strip.py:334
+"Close all ~b~ut this" = "Užverti ~k~itas"
 # navml/widgets/window/window.py:340
 "A double click zooms, a drag moves" = "Dvigubas spustelėjimas išdidina, vilkimas perkelia"
 # navml/widgets/window/window.py:342

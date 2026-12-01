@@ -51,41 +51,52 @@ def _elsewhere(data: Any) -> bool:
     return isinstance(data, Location) and not data.is_local
 
 
-def _drive_directories(location: Any, hidden: bool) -> list[str]:
-    """The directories in *location*, on its drive -- a round trip, so only
-    ever on a thread (:attr:`TreeView.load_in_background`)."""
+def list_place(place: Any, hidden: bool, *, files: bool = False) -> list[tuple[str, bool]]:
+    """What *place* holds, as ``(name, is_directory)``: its directories by
+    name, case folded, then -- with *files* -- its files the same way.
+
+    On the disk through ``os.scandir``; on another drive through its
+    ``children``, a round trip, so only ever on a thread
+    (:attr:`TreeView.load_in_background`).  An entry that cannot be told is
+    left out, and a dot-entry is listed only if *hidden*.
+    """
     import stat
 
     from navigator.lib.drives import drive_of
 
-    found = []
-    for name, st in drive_of(location).children(location):
-        if isinstance(st, OSError) or not _listed(name, hidden):
-            continue
-        if stat.S_ISDIR(st.st_mode):
-            found.append(name)
+    found: list[tuple[str, bool]] = []
+    if _elsewhere(place):
+        for name, st in drive_of(place).children(place):
+            if isinstance(st, OSError) or not _listed(name, hidden):
+                continue
+            is_dir = stat.S_ISDIR(st.st_mode)
+            if is_dir or files:
+                found.append((name, is_dir))
+    else:
+        with os.scandir(place) as scan:
+            for item in scan:
+                if not _listed(item.name, hidden):
+                    continue
+                try:
+                    is_dir = item.is_dir()
+                except OSError:
+                    continue
+                if is_dir or files:
+                    found.append((item.name, is_dir))
+    found.sort(key=lambda entry: (not entry[1], entry[0].lower()))
     return found
+
+
+def _drive_directories(location: Any, hidden: bool) -> list[str]:
+    """The directories in *location*, on its drive (:func:`list_place`)."""
+    return [name for name, _ in list_place(location, hidden)]
 
 
 def _subdirectories(node: TreeNode) -> list[TreeNode]:
     """A directory's subdirectories, in the panel's order: by name, case folded."""
     path: Any = node.data
     hidden: bool = node.show_hidden
-    if _elsewhere(path):
-        found = sorted(_drive_directories(path, hidden), key=str.lower)
-        return [directory_node(path / name, name, hidden=hidden) for name in found]
-    found = []
-    with os.scandir(path) as scan:
-        for item in scan:
-            if not _listed(item.name, hidden):
-                continue
-            try:
-                if item.is_dir():
-                    found.append(item.name)
-            except OSError:
-                continue
-    found.sort(key=str.lower)
-    return [directory_node(path / name, name, hidden=hidden) for name in found]
+    return [directory_node(path / name, name, hidden=hidden) for name, _ in list_place(path, hidden)]
 
 
 def _has_subdirectory(node: TreeNode) -> bool:

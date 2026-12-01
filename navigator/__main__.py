@@ -897,14 +897,16 @@ def load_settings(path: Path | None = None) -> None:
 
 def clear_histories() -> None:
     """``ClearHistories``: every unpinned entry gone -- each input line's
-    list, the commands, the directories, and the files viewed and edited.
+    list, the commands, the directories, the files viewed and edited, and
+    the projects opened (not DN's: it had none).
     What is pinned stays, as DN kept an entry flagged ``'+'``."""
     from navigator.models.edit_record import EditRecord
+    from navigator.models.project import Project
     from navigator.models.view_record import ViewRecord
     from navml.models.history_entry import HistoryEntry
 
     with DATABASE.transaction():
-        for model in (HistoryEntry, ViewRecord, EditRecord):
+        for model in (HistoryEntry, ViewRecord, EditRecord, Project):
             model.delete_where(pinned=False)
 
 

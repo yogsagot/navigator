@@ -215,6 +215,10 @@ class Shell(Colors, ConsoleMixin, Fuzzy, CommandLineMixin, Completion, Running, 
         effect(self, Shell._choose_clipboard)
         effect(self, Shell._use_highlight_groups)
         effect(self, Shell._name_root_access)
+        # File > Projects lists the last projects opened, read as it opens.
+        from navigator.lib.config.projects import fill_menu
+
+        self.menu.file_projects.filler = fill_menu
         from navigator.lib.drives.sessions import SESSIONS
 
         SESSIONS.add_listener(self._heard_closed)

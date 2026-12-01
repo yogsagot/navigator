@@ -593,7 +593,7 @@ flag = "IT"
 "Vesak (Cambodia)" = "Vesak (Cambogia)"
 # navml/calendars.py:1689
 "Vesak (Thailand, Laos)" = "Vesak (Thailandia, Laos)"
-# navml/commands.py:30, navml/widgets/window/window.py:318
+# navml/commands.py:30, navml/widgets/tab_strip/tab_strip.py:210, navml/widgets/window/window.py:318
 "Close" = "Chiudi"
 # navml/commands.py:36, navml/widgets/window/window.py:320
 "Zoom" = "Zoom"
@@ -777,9 +777,9 @@ flag = "IT"
 "All of it is selected" = "È già tutto selezionato"
 # navml/widgets/dialog/tab_view/tab_view.py:153
 "Tabs" = "Schede"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Earlier tabs" = "Schede precedenti"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Later tabs" = "Schede successive"
 # navml/widgets/dialog/tree_view/tree_view.py:582
 "Next" = "Avanti"
@@ -787,6 +787,18 @@ flag = "IT"
 "Menu" = "Menu"
 # navml/widgets/progress_bar/progress_bar.py:64
 "{done} of {total} done ({percent}%), {rest} to go" = "{done} di {total} fatti ({percent}%), ne restano {rest}"
+# navml/widgets/tab_strip/commands.py:19
+"Close tab" = "Chiudi scheda"
+# navml/widgets/tab_strip/commands.py:27
+"Close all tabs" = "Chiudi tutte le schede"
+# navml/widgets/tab_strip/commands.py:34
+"Close other tabs" = "Chiudi le altre schede"
+# navml/widgets/tab_strip/tab_strip.py:332
+"~C~lose" = "~C~hiudi"
+# navml/widgets/tab_strip/tab_strip.py:333
+"Close ~a~ll" = "Chiudi ~t~utte"
+# navml/widgets/tab_strip/tab_strip.py:334
+"Close all ~b~ut this" = "Chiudi le ~a~ltre"
 # navml/widgets/window/window.py:340
 "A double click zooms, a drag moves" = "Doppio clic ingrandisce, trascinare sposta"
 # navml/widgets/window/window.py:342

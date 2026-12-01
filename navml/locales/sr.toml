@@ -593,7 +593,7 @@ flag = "RS"
 "Vesak (Cambodia)" = "Весак (Камбоџа)"
 # navml/calendars.py:1689
 "Vesak (Thailand, Laos)" = "Весак (Тајланд, Лаос)"
-# navml/commands.py:30, navml/widgets/window/window.py:318
+# navml/commands.py:30, navml/widgets/tab_strip/tab_strip.py:210, navml/widgets/window/window.py:318
 "Close" = "Затвори"
 # navml/commands.py:36, navml/widgets/window/window.py:320
 "Zoom" = "Увећај"
@@ -777,9 +777,9 @@ flag = "RS"
 "All of it is selected" = "Све је већ изабрано"
 # navml/widgets/dialog/tab_view/tab_view.py:153
 "Tabs" = "Језичци"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Earlier tabs" = "Ранији језичци"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Later tabs" = "Каснији језичци"
 # navml/widgets/dialog/tree_view/tree_view.py:582
 "Next" = "Даље"
@@ -787,6 +787,18 @@ flag = "RS"
 "Menu" = "Мени"
 # navml/widgets/progress_bar/progress_bar.py:64
 "{done} of {total} done ({percent}%), {rest} to go" = "Готово {done} од {total} ({percent}%), преостало {rest}"
+# navml/widgets/tab_strip/commands.py:19
+"Close tab" = "Затвори језичак"
+# navml/widgets/tab_strip/commands.py:27
+"Close all tabs" = "Затвори све језичке"
+# navml/widgets/tab_strip/commands.py:34
+"Close other tabs" = "Затвори остале језичке"
+# navml/widgets/tab_strip/tab_strip.py:332
+"~C~lose" = "~З~атвори"
+# navml/widgets/tab_strip/tab_strip.py:333
+"Close ~a~ll" = "Затвори ~с~ве"
+# navml/widgets/tab_strip/tab_strip.py:334
+"Close all ~b~ut this" = "Затвори ~о~стале"
 # navml/widgets/window/window.py:340
 "A double click zooms, a drag moves" = "Двоклик увећава, превлачење помера"
 # navml/widgets/window/window.py:342

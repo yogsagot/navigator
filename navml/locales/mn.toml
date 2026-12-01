@@ -593,7 +593,7 @@ flag = "MN"
 "Vesak (Cambodia)" = "Vesak (Камбож)"
 # navml/calendars.py:1689
 "Vesak (Thailand, Laos)" = "Vesak (Тайланд, Лаос)"
-# navml/commands.py:30, navml/widgets/window/window.py:318
+# navml/commands.py:30, navml/widgets/tab_strip/tab_strip.py:210, navml/widgets/window/window.py:318
 "Close" = "Хаах"
 # navml/commands.py:36, navml/widgets/window/window.py:320
 "Zoom" = "Томруулах"
@@ -777,9 +777,9 @@ flag = "MN"
 "All of it is selected" = "Бүгд сонгогдсон"
 # navml/widgets/dialog/tab_view/tab_view.py:153
 "Tabs" = "Хуудаснууд"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Earlier tabs" = "Өмнөх хуудаснууд"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Later tabs" = "Дараагийн хуудаснууд"
 # navml/widgets/dialog/tree_view/tree_view.py:582
 "Next" = "Дараах"
@@ -787,6 +787,18 @@ flag = "MN"
 "Menu" = "Цэс"
 # navml/widgets/progress_bar/progress_bar.py:64
 "{done} of {total} done ({percent}%), {rest} to go" = "{total}-аас {done} дууссан ({percent}%), {rest} үлдсэн"
+# navml/widgets/tab_strip/commands.py:19
+"Close tab" = "Хуудас хаах"
+# navml/widgets/tab_strip/commands.py:27
+"Close all tabs" = "Бүх хуудсыг хаах"
+# navml/widgets/tab_strip/commands.py:34
+"Close other tabs" = "Бусад хуудсыг хаах"
+# navml/widgets/tab_strip/tab_strip.py:332
+"~C~lose" = "~Х~аах"
+# navml/widgets/tab_strip/tab_strip.py:333
+"Close ~a~ll" = "Б~ү~гдийг хаах"
+# navml/widgets/tab_strip/tab_strip.py:334
+"Close all ~b~ut this" = "~Б~усдыг хаах"
 # navml/widgets/window/window.py:340
 "A double click zooms, a drag moves" = "Давхар дарахад томруулна, чирэхэд зөөнө"
 # navml/widgets/window/window.py:342

@@ -593,7 +593,7 @@ flag = "NP"
 "Vesak (Cambodia)" = "वैशाख पूर्णिमा (कम्बोडिया)"
 # navml/calendars.py:1689
 "Vesak (Thailand, Laos)" = "वैशाख पूर्णिमा (थाइल्यान्ड, लाओस)"
-# navml/commands.py:30, navml/widgets/window/window.py:318
+# navml/commands.py:30, navml/widgets/tab_strip/tab_strip.py:210, navml/widgets/window/window.py:318
 "Close" = "बन्द"
 # navml/commands.py:36, navml/widgets/window/window.py:320
 "Zoom" = "ठूलो"
@@ -777,9 +777,9 @@ flag = "NP"
 "All of it is selected" = "सबै छानिएको छ"
 # navml/widgets/dialog/tab_view/tab_view.py:153
 "Tabs" = "ट्याबहरू"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Earlier tabs" = "अघिल्ला ट्याबहरू"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Later tabs" = "पछिल्ला ट्याबहरू"
 # navml/widgets/dialog/tree_view/tree_view.py:582
 "Next" = "अर्को"
@@ -787,6 +787,18 @@ flag = "NP"
 "Menu" = "मेनु"
 # navml/widgets/progress_bar/progress_bar.py:64
 "{done} of {total} done ({percent}%), {rest} to go" = "{total} मध्ये {done} भयो ({percent}%), {rest} बाँकी"
+# navml/widgets/tab_strip/commands.py:19
+"Close tab" = "ट्याब बन्द गर्नुहोस्"
+# navml/widgets/tab_strip/commands.py:27
+"Close all tabs" = "सबै ट्याब बन्द गर्नुहोस्"
+# navml/widgets/tab_strip/commands.py:34
+"Close other tabs" = "अन्य ट्याब बन्द गर्नुहोस्"
+# navml/widgets/tab_strip/tab_strip.py:332
+"~C~lose" = "बन्द(~C~)"
+# navml/widgets/tab_strip/tab_strip.py:333
+"Close ~a~ll" = "सबै बन्द(~A~)"
+# navml/widgets/tab_strip/tab_strip.py:334
+"Close all ~b~ut this" = "यो बाहेक सबै बन्द(~B~)"
 # navml/widgets/window/window.py:340
 "A double click zooms, a drag moves" = "डबल क्लिकले ठूलो पार्छ, तान्दा सर्छ"
 # navml/widgets/window/window.py:342

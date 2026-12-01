@@ -594,7 +594,7 @@ direction = "rtl"
 "Vesak (Cambodia)" = "فيساك (كمبوديا)"
 # navml/calendars.py:1689
 "Vesak (Thailand, Laos)" = "فيساك (تايلاند، لاوس)"
-# navml/commands.py:30, navml/widgets/window/window.py:318
+# navml/commands.py:30, navml/widgets/tab_strip/tab_strip.py:210, navml/widgets/window/window.py:318
 "Close" = "إغلاق"
 # navml/commands.py:36, navml/widgets/window/window.py:320
 "Zoom" = "تكبير"
@@ -778,9 +778,9 @@ direction = "rtl"
 "All of it is selected" = "كل شيء محدد بالفعل"
 # navml/widgets/dialog/tab_view/tab_view.py:153
 "Tabs" = "الألسنة"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Earlier tabs" = "الألسنة السابقة"
-# navml/widgets/dialog/tab_view/tab_view.py:418
+# navml/widgets/dialog/tab_view/tab_view.py:418, navml/widgets/tab_strip/tab_strip.py:208
 "Later tabs" = "الألسنة التالية"
 # navml/widgets/dialog/tree_view/tree_view.py:582
 "Next" = "التالي"
@@ -788,6 +788,18 @@ direction = "rtl"
 "Menu" = "القائمة"
 # navml/widgets/progress_bar/progress_bar.py:64
 "{done} of {total} done ({percent}%), {rest} to go" = "تم {done} من {total} ({percent}%)، يتبقى {rest}"
+# navml/widgets/tab_strip/commands.py:19
+"Close tab" = "إغلاق اللسان"
+# navml/widgets/tab_strip/commands.py:27
+"Close all tabs" = "إغلاق كل الألسنة"
+# navml/widgets/tab_strip/commands.py:34
+"Close other tabs" = "إغلاق الألسنة الأخرى"
+# navml/widgets/tab_strip/tab_strip.py:332
+"~C~lose" = "إ~غ~لاق"
+# navml/widgets/tab_strip/tab_strip.py:333
+"Close ~a~ll" = "إغلاق ال~ك~ل"
+# navml/widgets/tab_strip/tab_strip.py:334
+"Close all ~b~ut this" = "إغلاق ~م~ا عدا هذا"
 # navml/widgets/window/window.py:340
 "A double click zooms, a drag moves" = "النقر المزدوج يكبر، السحب ينقل"
 # navml/widgets/window/window.py:342
