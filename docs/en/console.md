@@ -67,6 +67,8 @@ program runs ends the program.
 - *Edit* changes it in a box; the changed command becomes the newest.
 - *Kill*, or `Del`, removes it from the history.
 
+Typing on the list goes to the *Filter* line above it, and the list shows only the commands that contain the text, in any case; `Esc` clears it, and the *X* beside it does too.
+
 *Utilities > Fuzzy history search*, `Alt+Shift+F8`, searches the commands typed here and in the shell with `fzf`.
 
 ## File histories

@@ -67,6 +67,8 @@ darbojas, programma tiek izbeigta.
 - *Rediģēt* maina to lodziņā; mainītā komanda kļūst par jaunāko.
 - *Dzēst* jeb `Del` izņem to no vēstures.
 
+Rakstītais sarakstā nonāk *Filtra* rindā virs tā, un sarakstā paliek tikai komandas, kurās ir šis teksts, neatkarīgi no reģistra; `Esc` to notīra, tāpat kā *X* blakus.
+
 *Rīki > Vēstures meklēšana ar fzf*, `Alt+Shift+F8`, ar `fzf` meklē komandas, kas ierakstītas šeit un čaulā.
 
 ## Failu vēstures

@@ -9,6 +9,7 @@ from navkit.events import Event, KeyEvent
 from navkit.reactive import reactive
 from navkit.tooltip import lines
 
+from navml.widgets.dialog.input_line import InputLine
 from navml.widgets.dialog.list_viewer import ListViewer
 
 from navigator.lib.config.country import last_used
@@ -37,6 +38,9 @@ class HistoryList(ListViewer):
         #: When each command was last run, by ``time.time()``: what a row's
         #: tooltip says, which DN's list could not.
         self.used: dict[str, float] = {}
+        #: The dialog's *Filter* line, which typing on the list goes to, as
+        #: on the process list's (``ColumnList``).
+        self.filter_line: InputLine | None = None
 
     def row_tooltip(self, index: int, item: Any) -> str:
         """The whole command while cut, and when it was last run."""
@@ -63,6 +67,18 @@ class HistoryList(ListViewer):
             index += step
 
     async def on_key(self, event: KeyEvent) -> bool:
+        line = self.filter_line
+        if not self.inert and line is not None:
+            typed = event.is_printable and event.char and not (event.alt or event.ctrl) and event.char != " "
+            if typed or (event.matches("backspace") and line.value):
+                line.focus()
+                line.anchor = None
+                line.cursor = len(line.value)
+                return await line.on_key(event)
+            if event.matches("escape") and line.value:
+                line.value = ""
+                line.cursor = 0
+                return True
         if not self.inert:
             if event.matches("space"):
                 if self.selected is not None:

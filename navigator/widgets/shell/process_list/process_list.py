@@ -328,7 +328,8 @@ class ProcessList(ColumnList):
 class ProcessFilter(InputLine):
     """The window's *Filter* line: what is typed narrows the list
     (:func:`navigator.lib.system.processes.matches`).  Enter and the list's
-    movement keys give the keyboard back to :attr:`rows`, the movement made
+    movement keys give the keyboard back to :attr:`rows` (any list: the
+    process and service lists, *Commands history*), the movement made
     there; Esc empties the line, and an empty line leaves Esc to the window."""
 
     #: A command line's Enter, Home, End and Tab step aside for it.
@@ -336,7 +337,7 @@ class ProcessFilter(InputLine):
 
     def __init__(self, **kwargs: Any) -> None:
         super().__init__(**kwargs)
-        self.rows: ColumnList | None = None
+        self.rows: ListViewer | None = None
 
     async def on_key(self, event: KeyEvent) -> bool:
         if self.inert:
