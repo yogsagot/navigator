@@ -86,19 +86,14 @@ class Mouse(_Base):
         return menu
 
     def prepare_context(self, x: int, y: int) -> None:
-        """A right click outside the block puts the cursor there and drops
-        the block, as a left click does; one inside keeps both, so Cut and
-        Copy act on what was clicked."""
+        """A right click with a block marked keeps the block and the cursor,
+        wherever it is -- on the block or off it -- so Cut, Copy and Clear
+        act on the block (asked for: off it, it used to be dropped as a left
+        click drops it, and the three were greyed).  With no block, the
+        cursor goes to the click."""
+        if self.has_block:
+            return
         line, col = self.cell_at(x, y)
-        picked = self._block_picked(line)
-        if picked is not None:
-            row = columns.cells(self.document.lines[line], self.tab_size)
-            if col < len(row) and row[col][1] in picked[0]:
-                return
-        else:
-            span = self._block_columns(line)
-            if span is not None and span[0] <= col < span[1]:
-                return
         self._moved()
         self._unmark()
         self._move_to(line, col)

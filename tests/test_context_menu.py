@@ -299,6 +299,22 @@ def test_the_editor_offers_select_all_and_a_right_click_inside_the_block_keeps_i
     assert seen["ruler"] is False
 
 
+def test_a_right_click_off_the_block_keeps_it_and_the_cursor_too(tree):
+    app = navigator(tree)
+    seen = {}
+    run_app(app, [KeyEvent("down"), KeyEvent("down"), KeyEvent("down"), KeyEvent("f4"),
+                  EDITING,
+                  KeyEvent("right", shift=True), KeyEvent("right", shift=True),
+                  lambda a: seen.update(block=editor(a).block, cursor=(editor(a).line, editor(a).col)),
+                  right(10, 6), right(10, 6, "release"), OPEN,
+                  lambda a: seen.update(after=editor(a).block, enabled=enabled(a),
+                                        cursor_after=(editor(a).line, editor(a).col))])
+    assert seen["block"] is not None
+    assert seen["after"] == seen["block"]
+    assert seen["cursor_after"] == seen["cursor"]
+    assert seen["enabled"]["Cut"] and seen["enabled"]["Copy"] and seen["enabled"]["Clear"]
+
+
 def test_a_right_press_in_the_editor_waits_for_the_release_and_a_drag_opens_no_menu(tree):
     app = navigator(tree)
     seen = {}
