@@ -185,7 +185,7 @@ right_margin = 72
 وإبقاء الفأرة على كلمة تحتها خط يعرض رسالتها أيضًا. ولا يصل `Ctrl+Shift+I` و`Ctrl+Shift+Space` إلى Navigator
 إلا في طرفية تتكلم بروتوكول لوحة مفاتيح kitty؛ وفي غيرها استخدم القائمة.
 
-الخيار معطّل في المحرر الجديد؛ و`language_servers = yes` في القسم `[editor]` من `navigator.ini` يفعّله لكل محرر.
+الخيار معطّل في المحرر الجديد؛ و*خادم اللغة* في *Options > Configuration > Editor/Viewer* يفعّله لكل محرر.
 وأي خادم يعمل لأي ملف يحدده `lsp.ini`، بجانب `navigator.ini`، ويفتحه *Options > Language servers file edit*:
 
 ```ini

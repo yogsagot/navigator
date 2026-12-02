@@ -189,7 +189,7 @@ Tie visi ir *Editor > Language server* un, tekstā noklikšķinot ar labo pogu, 
 izvēlētos vienu. Arī peles turēšana virs pasvītrota vārda parāda tā ziņojumu. `Ctrl+Shift+I` un `Ctrl+Shift+Space`
 Navigator sasniedz tikai terminālī, kas runā kitty tastatūras protokolu; citur izmantojiet izvēlni.
 
-Jaunam redaktoram šī opcija ir izslēgta; `language_servers = yes` faila `navigator.ini` sadaļā `[editor]` to ieslēdz
+Jaunam redaktoram šī opcija ir izslēgta; *Valodas serveris* sadaļā *Options > Configuration > Editor/Viewer* to ieslēdz
 visiem. Kurš serveris darbojas kuram failam, nosaka `lsp.ini` blakus `navigator.ini`, ko atver *Options > Language
 servers file edit*:
 

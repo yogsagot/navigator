@@ -192,7 +192,7 @@ with *Problems...* (`Ctrl+Alt+P`), which lists every problem in a box to choose 
 `Ctrl+Shift+Space` reach Navigator only in a terminal that speaks the kitty keyboard protocol; elsewhere use the
 menu.
 
-The option is off for a new editor; `language_servers = yes` in `navigator.ini`'s `[editor]` section turns it on for
+The option is off for a new editor; *Language server* in *Options > Configuration > Editor/Viewer* turns it on for
 every one. Which server runs for which file is `lsp.ini`, beside `navigator.ini`, which *Options > Language
 servers file edit* opens:
 

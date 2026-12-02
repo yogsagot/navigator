@@ -19,6 +19,8 @@ from navigator.widgets.setup.settings_page import SettingsPage
 #: blanks): the editor cluster is a row taller for it, all below a row down.
 #: *Line numbers* (``[editor] line_numbers``; DN numbered no lines) fills
 #: the cluster's last place, with no hot key: the page has no letter of it left.
+#: *Language server* (``[editor] language_servers``, asked for; DN knew none)
+#: makes the cluster a row taller, all below a row down, again with no hot key.
 EditorDefaultsPage(SettingsPage):
     class help_topic: "settings.md#editorviewer"
     class section_name: "editor"
@@ -38,16 +40,16 @@ EditorDefaultsPage(SettingsPage):
         id: editor
         key: "OPTIONS"
         y: 2
-        height: 8
+        height: 9
         anchors:
             left: 2
             right: 2
-        items: ["~C~reate backup files", "~B~ackspace unindents", "Au~t~oBrackets", "~A~uto indent", "A~u~towrap", "~J~ustify on wrap", "~V~ertical blocks", "Opti~m~al fill", "~H~ighlight line", "H~i~ghlight column", "~P~ersistent blocks", "~O~verwrite blocks", "Lock ~f~ile", "Tab ~k~ey inserts tabs", "Line numbers", "Option ~s~trip"]
+        items: ["~C~reate backup files", "~B~ackspace unindents", "Au~t~oBrackets", "~A~uto indent", "A~u~towrap", "~J~ustify on wrap", "~V~ertical blocks", "Opti~m~al fill", "~H~ighlight line", "H~i~ghlight column", "~P~ersistent blocks", "~O~verwrite blocks", "Lock ~f~ile", "Tab ~k~ey inserts tabs", "Line numbers", "Language server", "Option ~s~trip"]
 
     Label:
         id: viewer_caption
         x: 2
-        y: 11
+        y: 12
         width: 16
         text: "Viewer options"
         link: viewer
@@ -56,7 +58,7 @@ EditorDefaultsPage(SettingsPage):
         id: viewer
         key: "viewer.OPTIONS"
         x: 2
-        y: 12
+        y: 13
         width: 26
         height: 3
         items: ["He~x~ mode", "~W~rap lines", "Optio~n~ strip"]
@@ -65,7 +67,7 @@ EditorDefaultsPage(SettingsPage):
         id: left_margin
         key: "left_margin"
         x: 30
-        y: 11
+        y: 12
         width: 20
         label_text: "~L~eft margin"
         label_width: 15
@@ -77,7 +79,7 @@ EditorDefaultsPage(SettingsPage):
         id: right_margin
         key: "right_margin"
         x: 30
-        y: 12
+        y: 13
         width: 20
         label_text: "~R~ight margin"
         label_width: 15
@@ -89,7 +91,7 @@ EditorDefaultsPage(SettingsPage):
         id: paragraph
         key: "paragraph"
         x: 30
-        y: 13
+        y: 14
         width: 20
         label_text: "Para~g~raph"
         label_width: 15
@@ -101,7 +103,7 @@ EditorDefaultsPage(SettingsPage):
         id: tab_size
         key: "tab_size"
         x: 30
-        y: 14
+        y: 15
         width: 20
         label_text: "Tab si~z~e"
         label_width: 15
@@ -112,7 +114,7 @@ EditorDefaultsPage(SettingsPage):
     Label:
         id: divisor_caption
         x: 2
-        y: 15
+        y: 16
         width: 24
         text: "Line ~d~ivisor (editor)"
         link: line_divisor
@@ -121,7 +123,7 @@ EditorDefaultsPage(SettingsPage):
         id: line_divisor
         key: "line_divisor"
         x: 2
-        y: 16
+        y: 17
         width: 26
         height: 1
         items: ["LF", "CR+LF", "CR"]
@@ -131,7 +133,7 @@ EditorDefaultsPage(SettingsPage):
     #: Central European*), which a line beside the caption cut.
     Label:
         id: encoding_caption
-        y: 15
+        y: 16
         anchors:
             left: 30
             right: 2
@@ -140,7 +142,7 @@ EditorDefaultsPage(SettingsPage):
 
     ChoiceField:
         id: fallback_encoding
-        y: 16
+        y: 17
         anchors:
             left: 30
             right: 2

@@ -427,7 +427,7 @@ def test_highlight_file_edit_opens_highlight_ini(files):
     from navigator.widgets.shell.commands import EditHGL
 
     app = Navigator(files, files, terminal=FakeTerminal(80, 24))
-    run_app(app, [lambda a: a.spawn(a.shell.on_edit_hgl(EditHGL())),
+    run_app(app, [lambda a: a.spawn(a.shell.on_edit_h_g_l(EditHGL())),
                   Until(lambda a: getattr(window(a), "editor", None) is not None)])
     path = associations.path_of(associations.HIGHLIGHT)
     assert path.read_text() == associations.TEMPLATES[associations.HIGHLIGHT]

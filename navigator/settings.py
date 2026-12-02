@@ -539,7 +539,8 @@ class EditorDefaultsData(Section):
         "create_backup", "backspace_unindents", "auto_brackets", "auto_indent",
         "autowrap", "justify_on_wrap", "vertical_blocks", "optimal_fill",
         "highlight_line", "highlight_column", "persistent_blocks",
-        "overwrite_blocks", "lock_file", "insert_tabs", "line_numbers", "show_options",
+        "overwrite_blocks", "lock_file", "insert_tabs", "line_numbers", "language_servers",
+        "show_options",
     )
     #: DN's order was CR+LF, CR, LF; POSIX's own ending comes first here.
     LINE_DIVISORS: ClassVar[tuple[str, ...]] = ("lf", "crlf", "cr")
@@ -607,7 +608,8 @@ class EditorDefaultsData(Section):
     #: Not DN's, which knew no language beyond DN.HGL's colours: the text
     #: opened on the language server ``lsp.ini`` names for it, its problems
     #: underlined (``navigator.lib.editor.lsp``).  Off by default -- it runs
-    #: programs -- and with no checkbox: Editor > Options switches it per editor.
+    #: programs.  A checkbox on the Editor/Viewer page, before *Option strip*,
+    #: which stays last; Editor > Options switches it per editor.
     language_servers: bool = Setting(
         False, doc="A new editor opens its text on the language server lsp.ini names for it",
     )

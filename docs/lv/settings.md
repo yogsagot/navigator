@@ -115,6 +115,8 @@ Redaktora opcijas:
 - *Bloķēt failu*: redaktors tur failam slēdzeni, ko var redzēt citas programmas.
 - *Tab taustiņš ievada tabulāciju*: `Tab` ievada tabulācijas rakstzīmi, nevis atstarpes.
 - *Rindu numuri*: rindas tiek numurētas gar kreiso malu.
+- *Valodas serveris*: jauns redaktors atver savu tekstu [valodas serverī](editor.md#valodu-serveri), ko tam nosaka `lsp.ini`.
+  Pēc noklusējuma izslēgts, jo tas palaiž programmu.
 - *Opciju josla*: apakšējais rāmis rāda loga opcijas, un klikšķis kādu pārslēdz.
 
 Skatītāja opcijas: *Hex režīms* atver failus hex režīmā, *Pārnest rindas* aplauž garas rindas, un *Opciju josla* ir

@@ -301,11 +301,14 @@ class Associations(_Base):
         chosen = await box.execute(app)
         return chosen_of.get(id(chosen)) if chosen is not None else None
 
-    async def on_edit_hgl(self, event: EditHGL) -> bool:
+    # ``on_edit_h_g_l`` and ``on_edit_l_s_p``: navkit's names for ``EditHGL``
+    # and ``EditLSP`` (``handler_name``, an underscore before each capital).
+    # Named ``on_edit_hgl`` the entry was greyed, nothing answering it.
+    async def on_edit_h_g_l(self, event: EditHGL) -> bool:
         self.spawn(self.edit_associations(HIGHLIGHT))
         return True
 
-    async def on_edit_lsp(self, event: EditLSP) -> bool:
+    async def on_edit_l_s_p(self, event: EditLSP) -> bool:
         from navigator.lib.config.associations import LSP
 
         self.spawn(self.edit_associations(LSP))

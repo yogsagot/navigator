@@ -196,7 +196,7 @@ right_margin = 72
 `Ctrl+Shift+I` и `Ctrl+Shift+Space` доходят до Navigator только в терминале, который поддерживает протокол
 клавиатуры kitty; в остальных пользуйтесь меню.
 
-Для нового редактора параметр выключен; `language_servers = yes` в секции `[editor]` файла `navigator.ini` включает
+Для нового редактора параметр выключен; *Языковой сервер* в *Options > Configuration > Editor/Viewer* включает
 его для всех. Какой сервер запускается для какого файла, решает `lsp.ini` рядом с `navigator.ini`, который открывает
 *Options > Language servers file edit*:
 
