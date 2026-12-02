@@ -57,7 +57,10 @@ across `reload()` and in the record.
 `Project(FileRecord)` (`projects` table): `path` is `projects.key_of(place)` -- absolute local path or a URL --
 never `FileRecord.key_of`, which would mangle a URL. `data` is JSON `{version, tabs: [{place, state}], current,
 tree_width, show_hidden, branches}`; a tab's `state` is `EditWindow.desktop_state()`'s shape. Written on tab
-open/close/move, divider release and window close, whatever *Track editing history* says; cleared (unpinned) by
+open/close/move, divider release, window close and quitting (`file_history.remember_windows`, Alt+X's step,
+calls `remember_project` beside `remember_history`: without it every place since the last tab change was lost,
+the shown tab's and which tab was shown -- `test_quitting_keeps_every_tab_s_place`), whatever *Track editing
+history* says; cleared (unpinned) by
 `clear_histories`. File > Projects ends with the last five (`projects.fill_menu`, run through navml's
 `SubMenu.filler` just before the bar opens the box; entries run `OpenRecentProject(key)`). A saved desktop keeps `{kind: "project", place}` and reopens through `open_project`, which
 connects a remote place first (`Shell.reach`).

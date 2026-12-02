@@ -217,8 +217,16 @@ async def open_editor(desktop: Any, path: Path | str, *, new: bool = False, as_r
 
 
 def remember_windows(desktop: Any) -> None:
-    """Record every viewer and editor still open: Alt+X's ``Valid(cmQuit)``."""
+    """Record every viewer and editor still open: Alt+X's ``Valid(cmQuit)``.
+
+    A project's window (File > Projects) records its project too -- every
+    tab's place, the shown one's as it is now: its record is otherwise
+    written only when a tab opens, closes or moves, and quitting left every
+    place since then behind."""
     for window in desktop.windows():
         remember = getattr(window, "remember_history", None)
         if remember is not None:
             remember()
+        project = getattr(window, "remember_project", None)
+        if project is not None:
+            project()

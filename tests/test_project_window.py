@@ -275,3 +275,39 @@ def test_the_projects_menu_lists_the_last_ones_opened(folder, tmp_path):
     assert [command.key for command in seen["commands"][3:]] == [str(other), str(folder)]
     assert seen["commands"][-1].key == str(folder)
     assert seen["front"] == folder
+
+
+def test_quitting_keeps_every_tab_s_place(folder):
+    """Alt+X with a project open: each tab comes back where it was left, the
+    shown one too -- its record was written only when a tab opened, closed or
+    moved, so quitting lost every place since (``remember_windows``)."""
+    (folder / "long_a.txt").write_text("".join(f"a line {n}\n" for n in range(80)))
+    (folder / "long_b.txt").write_text("".join(f"b line {n}\n" for n in range(80)))
+    seen = {}
+
+    def place(line, col):
+        def go(app):
+            window_of(app).editor.focus()
+            window_of(app).editor._move_to(line, col)
+        return go
+
+    def places(app):
+        window = window_of(app)
+        found = {}
+        for index, tab in enumerate(window.project_tabs):
+            window.select_tab(index)
+            found[tab.name] = (window.editor.line, window.editor.col)
+        return found
+
+    run_app(navigator(folder), [
+        opening(folder), HAS_WINDOW, IDLE,
+        open_file("long_a.txt", folder), Until(lambda a: len(window_of(a).project_tabs) == 1), IDLE, place(40, 3),
+        open_file("long_b.txt", folder), Until(lambda a: len(window_of(a).project_tabs) == 2), IDLE, place(60, 5),
+        lambda a: window_of(a).select_tab(0), place(41, 2),
+    ])
+    run_app(navigator(folder), [
+        opening(folder), HAS_WINDOW, IDLE, Until(lambda a: len(window_of(a).project_tabs) == 2), IDLE,
+        lambda a: seen.update(shown=window_of(a).current_tab().name, places=places(a)),
+    ])
+    assert seen["shown"] == "long_a.txt"
+    assert seen["places"] == {"long_a.txt": (41, 2), "long_b.txt": (60, 5)}
