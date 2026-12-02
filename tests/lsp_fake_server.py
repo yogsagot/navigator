@@ -5,6 +5,9 @@ with the text's version after each ``didOpen``/``didChange``.  A name's
 definition is a line ``def NAME``, ``class NAME`` or ``NAME =``, its
 references every whole-word use -- in the open texts, then in the ``.py``
 files of the root folder -- and its hover a Markdown fence and a sentence.
+Completion offers every function (a snippet with its parentheses) and every
+other name of three letters or more, or after a ``.`` three methods; a
+call's signature is its ``def`` line's, the parameter by the commas typed.
 What it is sent is appended, one JSON message a line, to ``$FAKE_LSP_LOG`` when that is set;
 ``$FAKE_LSP_ENCODING`` is the position encoding it chooses (``utf-16``
 unless that says otherwise, and only if the client offered it).
@@ -108,6 +111,52 @@ def places(texts: dict[str, str], pattern: str) -> list[dict]:
     return found
 
 
+def functions(texts: dict[str, str]) -> dict[str, list[str]]:
+    found = {}
+    for text in texts.values():
+        for match in re.finditer(r"^\s*def\s+(\w+)\(([^)]*)\)", text, re.M):
+            found[match.group(1)] = [p.strip() for p in match.group(2).split(",") if p.strip()]
+    return found
+
+
+def completion(texts: dict[str, str], params: dict) -> list[dict]:
+    text = texts.get(params["textDocument"]["uri"], "")
+    where = params["position"]
+    line = text.split("\n")[where["line"]][:where["character"]]
+    if re.search(r"\.\w*$", line):
+        return [{"label": name, "detail": "method", "kind": 2} for name in ("lower", "strip", "upper")]
+    known = functions(texts)
+    items = [{"label": name, "insertText": f"{name}(${{1:{', '.join(args)}}})", "insertTextFormat": 2,
+              "detail": f"def {name}({', '.join(args)})", "kind": 3, "sortText": f"0{name}"}
+             for name, args in sorted(known.items())]
+    typing = re.search(r"\w*$", line).group()  # the word being typed is no completion of itself
+    words = sorted({word for t in texts.values() for word in re.findall(r"[A-Za-z_]\w{2,}", t)}
+                   - set(known) - {typing})
+    return items + [{"label": word, "kind": 6, "sortText": f"1{word.lower()}"} for word in words]
+
+
+def signature_help(texts: dict[str, str], params: dict) -> dict | None:
+    text = texts.get(params["textDocument"]["uri"], "")
+    where = params["position"]
+    line = text.split("\n")[where["line"]][:where["character"]]
+    depth = 0
+    for at in range(len(line) - 1, -1, -1):
+        if line[at] == ")":
+            depth += 1
+        elif line[at] == "(":
+            if depth == 0:
+                name = re.search(r"(\w+)$", line[:at])
+                args = functions(texts).get(name.group(1)) if name else None
+                if args is None:
+                    return None
+                return {"signatures": [{"label": f"{name.group(1)}({', '.join(args)})",
+                                        "documentation": "Calls it.",
+                                        "parameters": [{"label": arg} for arg in args]}],
+                        "activeSignature": 0, "activeParameter": line[at:].count(",")}
+            depth -= 1
+    return None
+
+
 def main() -> None:
     global encoding
     texts: dict[str, str] = {}
@@ -129,6 +178,8 @@ def main() -> None:
             send({"jsonrpc": "2.0", "id": message["id"], "result": {"capabilities": {
                 "positionEncoding": encoding, "textDocumentSync": {"openClose": True, "change": 1, "save": True},
                 "hoverProvider": True, "definitionProvider": True, "referencesProvider": True,
+                "completionProvider": {"triggerCharacters": ["."]},
+                "signatureHelpProvider": {"triggerCharacters": ["("], "retriggerCharacters": [","]},
             }}})
         elif method == "shutdown":
             send({"jsonrpc": "2.0", "id": message["id"], "result": None})
@@ -158,6 +209,12 @@ def main() -> None:
             name = re.escape(word_at(texts, params))
             found = places(everything(texts, root), rf"\b(?P<name>{name})\b") if name else []
             send({"jsonrpc": "2.0", "id": message["id"], "result": found})
+        elif method == "textDocument/completion":
+            everything_open = everything(texts, root)
+            send({"jsonrpc": "2.0", "id": message["id"], "result": {
+                "isIncomplete": False, "items": completion(everything_open | texts, params)}})
+        elif method == "textDocument/signatureHelp":
+            send({"jsonrpc": "2.0", "id": message["id"], "result": signature_help(everything(texts, root), params)})
         elif "id" in message:
             send({"jsonrpc": "2.0", "id": message["id"], "result": None})
 

@@ -21,7 +21,7 @@ from navml.component import Component as _Component
 from navkit.bidi import display_width    # edit_window.nml:1
 from navigator.commands import NewView, PrintFile    # edit_window.nml:2
 from navigator.widgets.manager.commands import Calculator, EditNamed    # edit_window.nml:3
-from navigator.widgets.editor.commands import BlockStart, BlockEnd, MarkWord, MarkLine, MoveBlockStart, MoveBlockEnd, PlaceMarker, GotoMarker, DeleteWordRight, DeleteToEnd, ChooseEncoding, ChooseLineEnding, ChooseFileType, AsciiTable, CalcBlock, SwitchHiColumn, SwitchHiLine, SwitchHighLight, SwitchHiddenChars, SwitchFill, SwitchTabs, SwitchLineNumbers, SwitchPreview, SwitchSoftWrap, SwitchLanguageServer, NextProblem, PreviousProblem, ShowProblems, GotoDefinition, FindReferences, GoBack, SymbolInfo, ShowFindBar, ShowReplaceBar, CapString, CapWord, LowString, LowWord, UpString, UpWord, DuplicateLine, DeleteLine, DeleteWordLeft, InsertLine, HideBlock, BracketPair, SwitchDrawMode, SwitchBack, SwitchIndent, SwitchBrackets, SwitchSave, SwitchWrap, FCenter, FJustify, FLeft, FRight, LCenter, LJustify, LLeft, LRight, SetMargins, ContSearch, LoadText, Replace, ReverseSearch, StartSearch, SaveAll, SaveTextAs, CapitalizeBlock, Clear, ClipboardCopy, ClipboardCut, ClipboardPaste, CopyBlock, GotoLineNumber, PrintBlock, IndentBlock, InsertDate, InsertTime, BlockRead, BlockWrite, LowcaseBlock, MoveBlock, SaveText, SortBlock, UnindentBlock, Undo, Redo, UpcaseBlock, SwitchBlock    # edit_window.nml:4
+from navigator.widgets.editor.commands import BlockStart, BlockEnd, MarkWord, MarkLine, MoveBlockStart, MoveBlockEnd, PlaceMarker, GotoMarker, DeleteWordRight, DeleteToEnd, ChooseEncoding, ChooseLineEnding, ChooseFileType, AsciiTable, CalcBlock, SwitchHiColumn, SwitchHiLine, SwitchHighLight, SwitchHiddenChars, SwitchFill, SwitchTabs, SwitchLineNumbers, SwitchPreview, SwitchSoftWrap, SwitchLanguageServer, NextProblem, PreviousProblem, ShowProblems, GotoDefinition, FindReferences, GoBack, SymbolInfo, Complete, ParameterInfo, ShowFindBar, ShowReplaceBar, CapString, CapWord, LowString, LowWord, UpString, UpWord, DuplicateLine, DeleteLine, DeleteWordLeft, InsertLine, HideBlock, BracketPair, SwitchDrawMode, SwitchBack, SwitchIndent, SwitchBrackets, SwitchSave, SwitchWrap, FCenter, FJustify, FLeft, FRight, LCenter, LJustify, LLeft, LRight, SetMargins, ContSearch, LoadText, Replace, ReverseSearch, StartSearch, SaveAll, SaveTextAs, CapitalizeBlock, Clear, ClipboardCopy, ClipboardCut, ClipboardPaste, CopyBlock, GotoLineNumber, PrintBlock, IndentBlock, InsertDate, InsertTime, BlockRead, BlockWrite, LowcaseBlock, MoveBlock, SaveText, SortBlock, UnindentBlock, Undo, Redo, UpcaseBlock, SwitchBlock    # edit_window.nml:4
 from navigator.widgets.editor.file_editor import FileEditor, FormatMarks, InfoLine, LineGutter, gutter_width    # edit_window.nml:5
 from navigator.widgets.editor.find_bar import FindBar    # edit_window.nml:6
 from navigator.widgets.editor.preview_view import PreviewView    # edit_window.nml:7
@@ -118,17 +118,17 @@ class EditWindow(Window, _Component):
     edit_menu_encoding: SubMenu    # edit_window.nml:314
     edit_menu_search: SubMenu    # edit_window.nml:323
     edit_menu_language_server: SubMenu    # edit_window.nml:340
-    edit_menu_place_marker: SubMenu    # edit_window.nml:361
-    edit_menu_goto_marker: SubMenu    # edit_window.nml:382
-    edit_menu_paragraph: SubMenu    # edit_window.nml:403
-    edit_menu_line_format: SubMenu    # edit_window.nml:414
-    edit_menu_block: SubMenu    # edit_window.nml:427
-    edit_menu_misc: SubMenu    # edit_window.nml:463
-    edit_menu_misc_uppercase: SubMenu    # edit_window.nml:472
-    edit_menu_misc_lowercase: SubMenu    # edit_window.nml:477
-    edit_menu_misc_capitalize: SubMenu    # edit_window.nml:482
-    edit_menu_options: SubMenu    # edit_window.nml:487
-    edit_menu_file_type: SubMenu    # edit_window.nml:524
+    edit_menu_place_marker: SubMenu    # edit_window.nml:366
+    edit_menu_goto_marker: SubMenu    # edit_window.nml:387
+    edit_menu_paragraph: SubMenu    # edit_window.nml:408
+    edit_menu_line_format: SubMenu    # edit_window.nml:419
+    edit_menu_block: SubMenu    # edit_window.nml:432
+    edit_menu_misc: SubMenu    # edit_window.nml:468
+    edit_menu_misc_uppercase: SubMenu    # edit_window.nml:477
+    edit_menu_misc_lowercase: SubMenu    # edit_window.nml:482
+    edit_menu_misc_capitalize: SubMenu    # edit_window.nml:487
+    edit_menu_options: SubMenu    # edit_window.nml:492
+    edit_menu_file_type: SubMenu    # edit_window.nml:529
 
     #: The commands this component handles itself.
     async def on_save_text(self, event: _Any) -> bool:    # edit_window.nml:76
@@ -326,97 +326,100 @@ class EditWindow(Window, _Component):
         _w43 = MenuItem(parent=self.edit_menu_language_server)    # edit_window.nml:350
         _w44 = MenuItem(parent=self.edit_menu_language_server)    # edit_window.nml:352
         _w45 = MenuItem(parent=self.edit_menu_language_server)    # edit_window.nml:354
-        _w46 = MenuLine(parent=self.edit_menu_search)    # edit_window.nml:359
-        self.edit_menu_place_marker = SubMenu(parent=self.edit_menu_search)    # edit_window.nml:360
-        _w47 = MenuItem(parent=self.edit_menu_place_marker)    # edit_window.nml:363
-        _w48 = MenuItem(parent=self.edit_menu_place_marker)    # edit_window.nml:365
-        _w49 = MenuItem(parent=self.edit_menu_place_marker)    # edit_window.nml:367
-        _w50 = MenuItem(parent=self.edit_menu_place_marker)    # edit_window.nml:369
-        _w51 = MenuItem(parent=self.edit_menu_place_marker)    # edit_window.nml:371
-        _w52 = MenuItem(parent=self.edit_menu_place_marker)    # edit_window.nml:373
-        _w53 = MenuItem(parent=self.edit_menu_place_marker)    # edit_window.nml:375
-        _w54 = MenuItem(parent=self.edit_menu_place_marker)    # edit_window.nml:377
-        _w55 = MenuItem(parent=self.edit_menu_place_marker)    # edit_window.nml:379
-        self.edit_menu_goto_marker = SubMenu(parent=self.edit_menu_search)    # edit_window.nml:381
-        _w56 = MenuItem(parent=self.edit_menu_goto_marker)    # edit_window.nml:384
-        _w57 = MenuItem(parent=self.edit_menu_goto_marker)    # edit_window.nml:386
-        _w58 = MenuItem(parent=self.edit_menu_goto_marker)    # edit_window.nml:388
-        _w59 = MenuItem(parent=self.edit_menu_goto_marker)    # edit_window.nml:390
-        _w60 = MenuItem(parent=self.edit_menu_goto_marker)    # edit_window.nml:392
-        _w61 = MenuItem(parent=self.edit_menu_goto_marker)    # edit_window.nml:394
-        _w62 = MenuItem(parent=self.edit_menu_goto_marker)    # edit_window.nml:396
-        _w63 = MenuItem(parent=self.edit_menu_goto_marker)    # edit_window.nml:398
-        _w64 = MenuItem(parent=self.edit_menu_goto_marker)    # edit_window.nml:400
-        self.edit_menu_paragraph = SubMenu(parent=self.edit_menu)    # edit_window.nml:402
-        _w65 = MenuItem(parent=self.edit_menu_paragraph)    # edit_window.nml:404
-        _w66 = MenuItem(parent=self.edit_menu_paragraph)    # edit_window.nml:406
-        _w67 = MenuItem(parent=self.edit_menu_paragraph)    # edit_window.nml:407
-        _w68 = MenuItem(parent=self.edit_menu_paragraph)    # edit_window.nml:408
-        self.edit_menu_line_format = SubMenu(parent=self.edit_menu_paragraph)    # edit_window.nml:413
-        _w69 = MenuItem(parent=self.edit_menu_line_format)    # edit_window.nml:416
-        _w70 = MenuItem(parent=self.edit_menu_line_format)    # edit_window.nml:418
-        _w71 = MenuItem(parent=self.edit_menu_line_format)    # edit_window.nml:420
-        _w72 = MenuItem(parent=self.edit_menu_line_format)    # edit_window.nml:422
-        _w73 = MenuLine(parent=self.edit_menu_paragraph)    # edit_window.nml:424
-        _w74 = MenuItem(parent=self.edit_menu_paragraph)    # edit_window.nml:425
-        self.edit_menu_block = SubMenu(parent=self.edit_menu)    # edit_window.nml:426
-        _w75 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:431
-        _w76 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:433
-        _w77 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:435
-        _w78 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:437
-        _w79 = MenuLine(parent=self.edit_menu_block)    # edit_window.nml:439
+        _w46 = MenuLine(parent=self.edit_menu_language_server)    # edit_window.nml:356
+        _w47 = MenuItem(parent=self.edit_menu_language_server)    # edit_window.nml:357
+        _w48 = MenuItem(parent=self.edit_menu_language_server)    # edit_window.nml:359
+        _w49 = MenuLine(parent=self.edit_menu_search)    # edit_window.nml:364
+        self.edit_menu_place_marker = SubMenu(parent=self.edit_menu_search)    # edit_window.nml:365
+        _w50 = MenuItem(parent=self.edit_menu_place_marker)    # edit_window.nml:368
+        _w51 = MenuItem(parent=self.edit_menu_place_marker)    # edit_window.nml:370
+        _w52 = MenuItem(parent=self.edit_menu_place_marker)    # edit_window.nml:372
+        _w53 = MenuItem(parent=self.edit_menu_place_marker)    # edit_window.nml:374
+        _w54 = MenuItem(parent=self.edit_menu_place_marker)    # edit_window.nml:376
+        _w55 = MenuItem(parent=self.edit_menu_place_marker)    # edit_window.nml:378
+        _w56 = MenuItem(parent=self.edit_menu_place_marker)    # edit_window.nml:380
+        _w57 = MenuItem(parent=self.edit_menu_place_marker)    # edit_window.nml:382
+        _w58 = MenuItem(parent=self.edit_menu_place_marker)    # edit_window.nml:384
+        self.edit_menu_goto_marker = SubMenu(parent=self.edit_menu_search)    # edit_window.nml:386
+        _w59 = MenuItem(parent=self.edit_menu_goto_marker)    # edit_window.nml:389
+        _w60 = MenuItem(parent=self.edit_menu_goto_marker)    # edit_window.nml:391
+        _w61 = MenuItem(parent=self.edit_menu_goto_marker)    # edit_window.nml:393
+        _w62 = MenuItem(parent=self.edit_menu_goto_marker)    # edit_window.nml:395
+        _w63 = MenuItem(parent=self.edit_menu_goto_marker)    # edit_window.nml:397
+        _w64 = MenuItem(parent=self.edit_menu_goto_marker)    # edit_window.nml:399
+        _w65 = MenuItem(parent=self.edit_menu_goto_marker)    # edit_window.nml:401
+        _w66 = MenuItem(parent=self.edit_menu_goto_marker)    # edit_window.nml:403
+        _w67 = MenuItem(parent=self.edit_menu_goto_marker)    # edit_window.nml:405
+        self.edit_menu_paragraph = SubMenu(parent=self.edit_menu)    # edit_window.nml:407
+        _w68 = MenuItem(parent=self.edit_menu_paragraph)    # edit_window.nml:409
+        _w69 = MenuItem(parent=self.edit_menu_paragraph)    # edit_window.nml:411
+        _w70 = MenuItem(parent=self.edit_menu_paragraph)    # edit_window.nml:412
+        _w71 = MenuItem(parent=self.edit_menu_paragraph)    # edit_window.nml:413
+        self.edit_menu_line_format = SubMenu(parent=self.edit_menu_paragraph)    # edit_window.nml:418
+        _w72 = MenuItem(parent=self.edit_menu_line_format)    # edit_window.nml:421
+        _w73 = MenuItem(parent=self.edit_menu_line_format)    # edit_window.nml:423
+        _w74 = MenuItem(parent=self.edit_menu_line_format)    # edit_window.nml:425
+        _w75 = MenuItem(parent=self.edit_menu_line_format)    # edit_window.nml:427
+        _w76 = MenuLine(parent=self.edit_menu_paragraph)    # edit_window.nml:429
+        _w77 = MenuItem(parent=self.edit_menu_paragraph)    # edit_window.nml:430
+        self.edit_menu_block = SubMenu(parent=self.edit_menu)    # edit_window.nml:431
+        _w78 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:436
+        _w79 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:438
         _w80 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:440
         _w81 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:442
         _w82 = MenuLine(parent=self.edit_menu_block)    # edit_window.nml:444
         _w83 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:445
-        _w84 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:446
-        _w85 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:447
-        _w86 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:448
-        _w87 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:450
-        _w88 = MenuLine(parent=self.edit_menu_block)    # edit_window.nml:452
+        _w84 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:447
+        _w85 = MenuLine(parent=self.edit_menu_block)    # edit_window.nml:449
+        _w86 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:450
+        _w87 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:451
+        _w88 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:452
         _w89 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:453
-        _w90 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:454
-        _w91 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:455
-        _w92 = MenuLine(parent=self.edit_menu_block)    # edit_window.nml:456
-        _w93 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:457
+        _w90 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:455
+        _w91 = MenuLine(parent=self.edit_menu_block)    # edit_window.nml:457
+        _w92 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:458
+        _w93 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:459
         _w94 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:460
-        self.edit_menu_misc = SubMenu(parent=self.edit_menu)    # edit_window.nml:462
-        _w95 = MenuItem(parent=self.edit_menu_misc)    # edit_window.nml:464
-        _w96 = MenuItem(parent=self.edit_menu_misc)    # edit_window.nml:465
-        _w97 = MenuItem(parent=self.edit_menu_misc)    # edit_window.nml:466
-        _w98 = MenuItem(parent=self.edit_menu_misc)    # edit_window.nml:467
-        _w99 = MenuItem(parent=self.edit_menu_misc)    # edit_window.nml:468
-        _w100 = MenuLine(parent=self.edit_menu_misc)    # edit_window.nml:470
-        self.edit_menu_misc_uppercase = SubMenu(parent=self.edit_menu_misc)    # edit_window.nml:471
-        _w101 = MenuItem(parent=self.edit_menu_misc_uppercase)    # edit_window.nml:473
-        _w102 = MenuItem(parent=self.edit_menu_misc_uppercase)    # edit_window.nml:474
-        _w103 = MenuItem(parent=self.edit_menu_misc_uppercase)    # edit_window.nml:475
-        self.edit_menu_misc_lowercase = SubMenu(parent=self.edit_menu_misc)    # edit_window.nml:476
-        _w104 = MenuItem(parent=self.edit_menu_misc_lowercase)    # edit_window.nml:478
-        _w105 = MenuItem(parent=self.edit_menu_misc_lowercase)    # edit_window.nml:479
-        _w106 = MenuItem(parent=self.edit_menu_misc_lowercase)    # edit_window.nml:480
-        self.edit_menu_misc_capitalize = SubMenu(parent=self.edit_menu_misc)    # edit_window.nml:481
-        _w107 = MenuItem(parent=self.edit_menu_misc_capitalize)    # edit_window.nml:483
-        _w108 = MenuItem(parent=self.edit_menu_misc_capitalize)    # edit_window.nml:484
-        _w109 = MenuItem(parent=self.edit_menu_misc_capitalize)    # edit_window.nml:485
-        self.edit_menu_options = SubMenu(parent=self.edit_menu)    # edit_window.nml:486
-        _w110 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:488
-        _w111 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:490
-        _w112 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:491
-        _w113 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:492
-        _w114 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:493
-        _w115 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:495
+        _w95 = MenuLine(parent=self.edit_menu_block)    # edit_window.nml:461
+        _w96 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:462
+        _w97 = MenuItem(parent=self.edit_menu_block)    # edit_window.nml:465
+        self.edit_menu_misc = SubMenu(parent=self.edit_menu)    # edit_window.nml:467
+        _w98 = MenuItem(parent=self.edit_menu_misc)    # edit_window.nml:469
+        _w99 = MenuItem(parent=self.edit_menu_misc)    # edit_window.nml:470
+        _w100 = MenuItem(parent=self.edit_menu_misc)    # edit_window.nml:471
+        _w101 = MenuItem(parent=self.edit_menu_misc)    # edit_window.nml:472
+        _w102 = MenuItem(parent=self.edit_menu_misc)    # edit_window.nml:473
+        _w103 = MenuLine(parent=self.edit_menu_misc)    # edit_window.nml:475
+        self.edit_menu_misc_uppercase = SubMenu(parent=self.edit_menu_misc)    # edit_window.nml:476
+        _w104 = MenuItem(parent=self.edit_menu_misc_uppercase)    # edit_window.nml:478
+        _w105 = MenuItem(parent=self.edit_menu_misc_uppercase)    # edit_window.nml:479
+        _w106 = MenuItem(parent=self.edit_menu_misc_uppercase)    # edit_window.nml:480
+        self.edit_menu_misc_lowercase = SubMenu(parent=self.edit_menu_misc)    # edit_window.nml:481
+        _w107 = MenuItem(parent=self.edit_menu_misc_lowercase)    # edit_window.nml:483
+        _w108 = MenuItem(parent=self.edit_menu_misc_lowercase)    # edit_window.nml:484
+        _w109 = MenuItem(parent=self.edit_menu_misc_lowercase)    # edit_window.nml:485
+        self.edit_menu_misc_capitalize = SubMenu(parent=self.edit_menu_misc)    # edit_window.nml:486
+        _w110 = MenuItem(parent=self.edit_menu_misc_capitalize)    # edit_window.nml:488
+        _w111 = MenuItem(parent=self.edit_menu_misc_capitalize)    # edit_window.nml:489
+        _w112 = MenuItem(parent=self.edit_menu_misc_capitalize)    # edit_window.nml:490
+        self.edit_menu_options = SubMenu(parent=self.edit_menu)    # edit_window.nml:491
+        _w113 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:493
+        _w114 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:495
+        _w115 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:496
         _w116 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:497
-        _w117 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:500
-        _w118 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:503
-        _w119 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:506
-        _w120 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:509
-        _w121 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:512
-        _w122 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:514
-        _w123 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:515
-        _w124 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:516
-        _w125 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:518
-        self.edit_menu_file_type = SubMenu(parent=self.edit_menu)    # edit_window.nml:523
+        _w117 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:498
+        _w118 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:500
+        _w119 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:502
+        _w120 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:505
+        _w121 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:508
+        _w122 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:511
+        _w123 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:514
+        _w124 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:517
+        _w125 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:519
+        _w126 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:520
+        _w127 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:521
+        _w128 = MenuItem(parent=self.edit_menu_options)    # edit_window.nml:523
+        self.edit_menu_file_type = SubMenu(parent=self.edit_menu)    # edit_window.nml:528
 
         self.help_topic = 'editor.md'    # edit_window.nml:32
         self.zoomed = True    # edit_window.nml:33
@@ -789,499 +792,515 @@ class EditWindow(Window, _Component):
             yielding=True,
         )
 
-        self.edit_menu_place_marker.text = _bind(    # edit_window.nml:360
+        _w47.text = _bind(lambda _o: _tr('~C~omplete'), yielding=True)    # edit_window.nml:357
+        _w47.command = Complete    # edit_window.nml:357
+        _w47.key = 'Ctrl-Space'    # edit_window.nml:357
+        _w47.tooltip = _bind(    # edit_window.nml:358
+            lambda _o: _tr('The names the language server offers for what is being typed'),
+            yielding=True,
+        )
+
+        _w48.text = _bind(lambda _o: _tr('Para~m~eter info'), yielding=True)    # edit_window.nml:359
+        _w48.command = ParameterInfo    # edit_window.nml:359
+        _w48.key = 'Ctrl-Shift-Space'    # edit_window.nml:359
+        _w48.tooltip = _bind(    # edit_window.nml:360
+            lambda _o: _tr('The signature of the call the cursor is in, its current parameter set apart'),
+            yielding=True,
+        )
+
+        self.edit_menu_place_marker.text = _bind(    # edit_window.nml:365
             lambda _o: _tr('Pla~c~e marker'),
             yielding=True,
         )
-        self.edit_menu_place_marker.tooltip = _bind(    # edit_window.nml:362
+        self.edit_menu_place_marker.tooltip = _bind(    # edit_window.nml:367
             lambda _o: _tr("Keep the cursor's place as one of nine markers"),
             yielding=True,
         )
 
-        _w47.text = _bind(lambda _o: _tr('Marker ~1~'), yielding=True)    # edit_window.nml:363
-        _w47.command = PlaceMarker(1)    # edit_window.nml:363
-        _w47.tooltip = _bind(    # edit_window.nml:364
+        _w50.text = _bind(lambda _o: _tr('Marker ~1~'), yielding=True)    # edit_window.nml:368
+        _w50.command = PlaceMarker(1)    # edit_window.nml:368
+        _w50.tooltip = _bind(    # edit_window.nml:369
             lambda _o: _tr("Keep the cursor's place as marker 1"),
             yielding=True,
         )
 
-        _w48.text = _bind(lambda _o: _tr('Marker ~2~'), yielding=True)    # edit_window.nml:365
-        _w48.command = PlaceMarker(2)    # edit_window.nml:365
-        _w48.tooltip = _bind(    # edit_window.nml:366
+        _w51.text = _bind(lambda _o: _tr('Marker ~2~'), yielding=True)    # edit_window.nml:370
+        _w51.command = PlaceMarker(2)    # edit_window.nml:370
+        _w51.tooltip = _bind(    # edit_window.nml:371
             lambda _o: _tr("Keep the cursor's place as marker 2"),
             yielding=True,
         )
 
-        _w49.text = _bind(lambda _o: _tr('Marker ~3~'), yielding=True)    # edit_window.nml:367
-        _w49.command = PlaceMarker(3)    # edit_window.nml:367
-        _w49.tooltip = _bind(    # edit_window.nml:368
+        _w52.text = _bind(lambda _o: _tr('Marker ~3~'), yielding=True)    # edit_window.nml:372
+        _w52.command = PlaceMarker(3)    # edit_window.nml:372
+        _w52.tooltip = _bind(    # edit_window.nml:373
             lambda _o: _tr("Keep the cursor's place as marker 3"),
             yielding=True,
         )
 
-        _w50.text = _bind(lambda _o: _tr('Marker ~4~'), yielding=True)    # edit_window.nml:369
-        _w50.command = PlaceMarker(4)    # edit_window.nml:369
-        _w50.tooltip = _bind(    # edit_window.nml:370
+        _w53.text = _bind(lambda _o: _tr('Marker ~4~'), yielding=True)    # edit_window.nml:374
+        _w53.command = PlaceMarker(4)    # edit_window.nml:374
+        _w53.tooltip = _bind(    # edit_window.nml:375
             lambda _o: _tr("Keep the cursor's place as marker 4"),
             yielding=True,
         )
 
-        _w51.text = _bind(lambda _o: _tr('Marker ~5~'), yielding=True)    # edit_window.nml:371
-        _w51.command = PlaceMarker(5)    # edit_window.nml:371
-        _w51.tooltip = _bind(    # edit_window.nml:372
+        _w54.text = _bind(lambda _o: _tr('Marker ~5~'), yielding=True)    # edit_window.nml:376
+        _w54.command = PlaceMarker(5)    # edit_window.nml:376
+        _w54.tooltip = _bind(    # edit_window.nml:377
             lambda _o: _tr("Keep the cursor's place as marker 5"),
             yielding=True,
         )
 
-        _w52.text = _bind(lambda _o: _tr('Marker ~6~'), yielding=True)    # edit_window.nml:373
-        _w52.command = PlaceMarker(6)    # edit_window.nml:373
-        _w52.tooltip = _bind(    # edit_window.nml:374
+        _w55.text = _bind(lambda _o: _tr('Marker ~6~'), yielding=True)    # edit_window.nml:378
+        _w55.command = PlaceMarker(6)    # edit_window.nml:378
+        _w55.tooltip = _bind(    # edit_window.nml:379
             lambda _o: _tr("Keep the cursor's place as marker 6"),
             yielding=True,
         )
 
-        _w53.text = _bind(lambda _o: _tr('Marker ~7~'), yielding=True)    # edit_window.nml:375
-        _w53.command = PlaceMarker(7)    # edit_window.nml:375
-        _w53.tooltip = _bind(    # edit_window.nml:376
+        _w56.text = _bind(lambda _o: _tr('Marker ~7~'), yielding=True)    # edit_window.nml:380
+        _w56.command = PlaceMarker(7)    # edit_window.nml:380
+        _w56.tooltip = _bind(    # edit_window.nml:381
             lambda _o: _tr("Keep the cursor's place as marker 7"),
             yielding=True,
         )
 
-        _w54.text = _bind(lambda _o: _tr('Marker ~8~'), yielding=True)    # edit_window.nml:377
-        _w54.command = PlaceMarker(8)    # edit_window.nml:377
-        _w54.tooltip = _bind(    # edit_window.nml:378
+        _w57.text = _bind(lambda _o: _tr('Marker ~8~'), yielding=True)    # edit_window.nml:382
+        _w57.command = PlaceMarker(8)    # edit_window.nml:382
+        _w57.tooltip = _bind(    # edit_window.nml:383
             lambda _o: _tr("Keep the cursor's place as marker 8"),
             yielding=True,
         )
 
-        _w55.text = _bind(lambda _o: _tr('Marker ~9~'), yielding=True)    # edit_window.nml:379
-        _w55.command = PlaceMarker(9)    # edit_window.nml:379
-        _w55.tooltip = _bind(    # edit_window.nml:380
+        _w58.text = _bind(lambda _o: _tr('Marker ~9~'), yielding=True)    # edit_window.nml:384
+        _w58.command = PlaceMarker(9)    # edit_window.nml:384
+        _w58.tooltip = _bind(    # edit_window.nml:385
             lambda _o: _tr("Keep the cursor's place as marker 9"),
             yielding=True,
         )
 
-        self.edit_menu_goto_marker.text = _bind(    # edit_window.nml:381
+        self.edit_menu_goto_marker.text = _bind(    # edit_window.nml:386
             lambda _o: _tr('G~o~ to marker'),
             yielding=True,
         )
-        self.edit_menu_goto_marker.tooltip = _bind(    # edit_window.nml:383
+        self.edit_menu_goto_marker.tooltip = _bind(    # edit_window.nml:388
             lambda _o: _tr('Take the cursor back to a place kept as a marker'),
             yielding=True,
         )
 
-        _w56.text = _bind(lambda _o: _tr('Marker ~1~'), yielding=True)    # edit_window.nml:384
-        _w56.command = GotoMarker(1)    # edit_window.nml:384
-        _w56.tooltip = _bind(    # edit_window.nml:385
+        _w59.text = _bind(lambda _o: _tr('Marker ~1~'), yielding=True)    # edit_window.nml:389
+        _w59.command = GotoMarker(1)    # edit_window.nml:389
+        _w59.tooltip = _bind(    # edit_window.nml:390
             lambda _o: _tr('Take the cursor back to marker 1'),
             yielding=True,
         )
 
-        _w57.text = _bind(lambda _o: _tr('Marker ~2~'), yielding=True)    # edit_window.nml:386
-        _w57.command = GotoMarker(2)    # edit_window.nml:386
-        _w57.tooltip = _bind(    # edit_window.nml:387
+        _w60.text = _bind(lambda _o: _tr('Marker ~2~'), yielding=True)    # edit_window.nml:391
+        _w60.command = GotoMarker(2)    # edit_window.nml:391
+        _w60.tooltip = _bind(    # edit_window.nml:392
             lambda _o: _tr('Take the cursor back to marker 2'),
             yielding=True,
         )
 
-        _w58.text = _bind(lambda _o: _tr('Marker ~3~'), yielding=True)    # edit_window.nml:388
-        _w58.command = GotoMarker(3)    # edit_window.nml:388
-        _w58.tooltip = _bind(    # edit_window.nml:389
+        _w61.text = _bind(lambda _o: _tr('Marker ~3~'), yielding=True)    # edit_window.nml:393
+        _w61.command = GotoMarker(3)    # edit_window.nml:393
+        _w61.tooltip = _bind(    # edit_window.nml:394
             lambda _o: _tr('Take the cursor back to marker 3'),
             yielding=True,
         )
 
-        _w59.text = _bind(lambda _o: _tr('Marker ~4~'), yielding=True)    # edit_window.nml:390
-        _w59.command = GotoMarker(4)    # edit_window.nml:390
-        _w59.tooltip = _bind(    # edit_window.nml:391
+        _w62.text = _bind(lambda _o: _tr('Marker ~4~'), yielding=True)    # edit_window.nml:395
+        _w62.command = GotoMarker(4)    # edit_window.nml:395
+        _w62.tooltip = _bind(    # edit_window.nml:396
             lambda _o: _tr('Take the cursor back to marker 4'),
             yielding=True,
         )
 
-        _w60.text = _bind(lambda _o: _tr('Marker ~5~'), yielding=True)    # edit_window.nml:392
-        _w60.command = GotoMarker(5)    # edit_window.nml:392
-        _w60.tooltip = _bind(    # edit_window.nml:393
+        _w63.text = _bind(lambda _o: _tr('Marker ~5~'), yielding=True)    # edit_window.nml:397
+        _w63.command = GotoMarker(5)    # edit_window.nml:397
+        _w63.tooltip = _bind(    # edit_window.nml:398
             lambda _o: _tr('Take the cursor back to marker 5'),
             yielding=True,
         )
 
-        _w61.text = _bind(lambda _o: _tr('Marker ~6~'), yielding=True)    # edit_window.nml:394
-        _w61.command = GotoMarker(6)    # edit_window.nml:394
-        _w61.tooltip = _bind(    # edit_window.nml:395
+        _w64.text = _bind(lambda _o: _tr('Marker ~6~'), yielding=True)    # edit_window.nml:399
+        _w64.command = GotoMarker(6)    # edit_window.nml:399
+        _w64.tooltip = _bind(    # edit_window.nml:400
             lambda _o: _tr('Take the cursor back to marker 6'),
             yielding=True,
         )
 
-        _w62.text = _bind(lambda _o: _tr('Marker ~7~'), yielding=True)    # edit_window.nml:396
-        _w62.command = GotoMarker(7)    # edit_window.nml:396
-        _w62.tooltip = _bind(    # edit_window.nml:397
+        _w65.text = _bind(lambda _o: _tr('Marker ~7~'), yielding=True)    # edit_window.nml:401
+        _w65.command = GotoMarker(7)    # edit_window.nml:401
+        _w65.tooltip = _bind(    # edit_window.nml:402
             lambda _o: _tr('Take the cursor back to marker 7'),
             yielding=True,
         )
 
-        _w63.text = _bind(lambda _o: _tr('Marker ~8~'), yielding=True)    # edit_window.nml:398
-        _w63.command = GotoMarker(8)    # edit_window.nml:398
-        _w63.tooltip = _bind(    # edit_window.nml:399
+        _w66.text = _bind(lambda _o: _tr('Marker ~8~'), yielding=True)    # edit_window.nml:403
+        _w66.command = GotoMarker(8)    # edit_window.nml:403
+        _w66.tooltip = _bind(    # edit_window.nml:404
             lambda _o: _tr('Take the cursor back to marker 8'),
             yielding=True,
         )
 
-        _w64.text = _bind(lambda _o: _tr('Marker ~9~'), yielding=True)    # edit_window.nml:400
-        _w64.command = GotoMarker(9)    # edit_window.nml:400
-        _w64.tooltip = _bind(    # edit_window.nml:401
+        _w67.text = _bind(lambda _o: _tr('Marker ~9~'), yielding=True)    # edit_window.nml:405
+        _w67.command = GotoMarker(9)    # edit_window.nml:405
+        _w67.tooltip = _bind(    # edit_window.nml:406
             lambda _o: _tr('Take the cursor back to marker 9'),
             yielding=True,
         )
 
-        self.edit_menu_paragraph.text = _bind(    # edit_window.nml:402
+        self.edit_menu_paragraph.text = _bind(    # edit_window.nml:407
             lambda _o: _tr('Pa~r~agraph'),
             yielding=True,
         )
 
-        _w65.text = _bind(lambda _o: _tr('~J~ustify'), yielding=True)    # edit_window.nml:404
-        _w65.command = FJustify    # edit_window.nml:404
-        _w65.key = 'Alt-J'    # edit_window.nml:404
-        _w65.tooltip = _bind(    # edit_window.nml:405
+        _w68.text = _bind(lambda _o: _tr('~J~ustify'), yielding=True)    # edit_window.nml:409
+        _w68.command = FJustify    # edit_window.nml:409
+        _w68.key = 'Alt-J'    # edit_window.nml:409
+        _w68.tooltip = _bind(    # edit_window.nml:410
             lambda _o: _tr("Justify the block's paragraph to both margins"),
             yielding=True,
         )
 
-        _w66.text = _bind(lambda _o: _tr('~R~ight'), yielding=True)    # edit_window.nml:406
-        _w66.command = FRight    # edit_window.nml:406
-        _w66.key = 'Alt-R'    # edit_window.nml:406
+        _w69.text = _bind(lambda _o: _tr('~R~ight'), yielding=True)    # edit_window.nml:411
+        _w69.command = FRight    # edit_window.nml:411
+        _w69.key = 'Alt-R'    # edit_window.nml:411
 
-        _w67.text = _bind(lambda _o: _tr('~L~eft'), yielding=True)    # edit_window.nml:407
-        _w67.command = FLeft    # edit_window.nml:407
-        _w67.key = 'Alt-L'    # edit_window.nml:407
+        _w70.text = _bind(lambda _o: _tr('~L~eft'), yielding=True)    # edit_window.nml:412
+        _w70.command = FLeft    # edit_window.nml:412
+        _w70.key = 'Alt-L'    # edit_window.nml:412
 
-        _w68.text = _bind(lambda _o: _tr('~C~enter'), yielding=True)    # edit_window.nml:408
-        _w68.command = FCenter    # edit_window.nml:408
-        _w68.key = 'Alt-C'    # edit_window.nml:408
+        _w71.text = _bind(lambda _o: _tr('~C~enter'), yielding=True)    # edit_window.nml:413
+        _w71.command = FCenter    # edit_window.nml:413
+        _w71.key = 'Alt-C'    # edit_window.nml:413
 
-        self.edit_menu_line_format.text = _bind(    # edit_window.nml:413
+        self.edit_menu_line_format.text = _bind(    # edit_window.nml:418
             lambda _o: _tr('Current li~n~e'),
             yielding=True,
         )
-        self.edit_menu_line_format.tooltip = _bind(    # edit_window.nml:415
+        self.edit_menu_line_format.tooltip = _bind(    # edit_window.nml:420
             lambda _o: _tr("Format the cursor's line alone"),
             yielding=True,
         )
 
-        _w69.text = _bind(lambda _o: _tr('~J~ustify'), yielding=True)    # edit_window.nml:416
-        _w69.command = LJustify    # edit_window.nml:416
-        _w69.tooltip = _bind(    # edit_window.nml:417
+        _w72.text = _bind(lambda _o: _tr('~J~ustify'), yielding=True)    # edit_window.nml:421
+        _w72.command = LJustify    # edit_window.nml:421
+        _w72.tooltip = _bind(    # edit_window.nml:422
             lambda _o: _tr("Justify the cursor's line to both margins"),
             yielding=True,
         )
 
-        _w70.text = _bind(lambda _o: _tr('~R~ight'), yielding=True)    # edit_window.nml:418
-        _w70.command = LRight    # edit_window.nml:418
-        _w70.tooltip = _bind(    # edit_window.nml:419
+        _w73.text = _bind(lambda _o: _tr('~R~ight'), yielding=True)    # edit_window.nml:423
+        _w73.command = LRight    # edit_window.nml:423
+        _w73.tooltip = _bind(    # edit_window.nml:424
             lambda _o: _tr("Put the cursor's line against the right margin"),
             yielding=True,
         )
 
-        _w71.text = _bind(lambda _o: _tr('~L~eft'), yielding=True)    # edit_window.nml:420
-        _w71.command = LLeft    # edit_window.nml:420
-        _w71.tooltip = _bind(    # edit_window.nml:421
+        _w74.text = _bind(lambda _o: _tr('~L~eft'), yielding=True)    # edit_window.nml:425
+        _w74.command = LLeft    # edit_window.nml:425
+        _w74.tooltip = _bind(    # edit_window.nml:426
             lambda _o: _tr("Put the cursor's line at the left margin"),
             yielding=True,
         )
 
-        _w72.text = _bind(lambda _o: _tr('~C~enter'), yielding=True)    # edit_window.nml:422
-        _w72.command = LCenter    # edit_window.nml:422
-        _w72.tooltip = _bind(    # edit_window.nml:423
+        _w75.text = _bind(lambda _o: _tr('~C~enter'), yielding=True)    # edit_window.nml:427
+        _w75.command = LCenter    # edit_window.nml:427
+        _w75.tooltip = _bind(    # edit_window.nml:428
             lambda _o: _tr("Center the cursor's line between the margins"),
             yielding=True,
         )
 
-        _w74.text = _bind(lambda _o: _tr('~M~argins...'), yielding=True)    # edit_window.nml:425
-        _w74.command = SetMargins    # edit_window.nml:425
+        _w77.text = _bind(lambda _o: _tr('~M~argins...'), yielding=True)    # edit_window.nml:430
+        _w77.command = SetMargins    # edit_window.nml:430
 
-        self.edit_menu_block.text = _bind(    # edit_window.nml:426
+        self.edit_menu_block.text = _bind(    # edit_window.nml:431
             lambda _o: _tr('~B~lock'),
             yielding=True,
         )
 
-        _w75.text = _bind(lambda _o: _tr('Mar~k~ start'), yielding=True)    # edit_window.nml:431
-        _w75.command = BlockStart    # edit_window.nml:431
-        _w75.tooltip = _bind(    # edit_window.nml:432
+        _w78.text = _bind(lambda _o: _tr('Mar~k~ start'), yielding=True)    # edit_window.nml:436
+        _w78.command = BlockStart    # edit_window.nml:436
+        _w78.tooltip = _bind(    # edit_window.nml:437
             lambda _o: _tr('Begin the block at the cursor'),
             yielding=True,
         )
 
-        _w76.text = _bind(lambda _o: _tr('Mark ~e~nd'), yielding=True)    # edit_window.nml:433
-        _w76.command = BlockEnd    # edit_window.nml:433
-        _w76.tooltip = _bind(    # edit_window.nml:434
+        _w79.text = _bind(lambda _o: _tr('Mark ~e~nd'), yielding=True)    # edit_window.nml:438
+        _w79.command = BlockEnd    # edit_window.nml:438
+        _w79.tooltip = _bind(    # edit_window.nml:439
             lambda _o: _tr('End the block at the cursor'),
             yielding=True,
         )
 
-        _w77.text = _bind(lambda _o: _tr('Mark ~w~ord'), yielding=True)    # edit_window.nml:435
-        _w77.command = MarkWord    # edit_window.nml:435
-        _w77.tooltip = _bind(    # edit_window.nml:436
+        _w80.text = _bind(lambda _o: _tr('Mark ~w~ord'), yielding=True)    # edit_window.nml:440
+        _w80.command = MarkWord    # edit_window.nml:440
+        _w80.tooltip = _bind(    # edit_window.nml:441
             lambda _o: _tr('Mark the word at the cursor as the block'),
             yielding=True,
         )
 
-        _w78.text = _bind(lambda _o: _tr('Mark li~n~e'), yielding=True)    # edit_window.nml:437
-        _w78.command = MarkLine    # edit_window.nml:437
-        _w78.tooltip = _bind(    # edit_window.nml:438
+        _w81.text = _bind(lambda _o: _tr('Mark li~n~e'), yielding=True)    # edit_window.nml:442
+        _w81.command = MarkLine    # edit_window.nml:442
+        _w81.tooltip = _bind(    # edit_window.nml:443
             lambda _o: _tr("Mark the cursor's line as the block"),
             yielding=True,
         )
 
-        _w80.text = _bind(lambda _o: _tr('~G~o to block start'), yielding=True)    # edit_window.nml:440
-        _w80.command = MoveBlockStart    # edit_window.nml:440
-        _w80.tooltip = _bind(    # edit_window.nml:441
+        _w83.text = _bind(lambda _o: _tr('~G~o to block start'), yielding=True)    # edit_window.nml:445
+        _w83.command = MoveBlockStart    # edit_window.nml:445
+        _w83.tooltip = _bind(    # edit_window.nml:446
             lambda _o: _tr('Take the cursor to where the block begins'),
             yielding=True,
         )
 
-        _w81.text = _bind(lambda _o: _tr('Go to block en~d~'), yielding=True)    # edit_window.nml:442
-        _w81.command = MoveBlockEnd    # edit_window.nml:442
-        _w81.tooltip = _bind(    # edit_window.nml:443
+        _w84.text = _bind(lambda _o: _tr('Go to block en~d~'), yielding=True)    # edit_window.nml:447
+        _w84.command = MoveBlockEnd    # edit_window.nml:447
+        _w84.tooltip = _bind(    # edit_window.nml:448
             lambda _o: _tr('Take the cursor to where the block ends'),
             yielding=True,
         )
 
-        _w83.text = _bind(lambda _o: _tr('~M~ove'), yielding=True)    # edit_window.nml:445
-        _w83.command = MoveBlock    # edit_window.nml:445
-        _w83.key = 'Alt-Shift-V'    # edit_window.nml:445
+        _w86.text = _bind(lambda _o: _tr('~M~ove'), yielding=True)    # edit_window.nml:450
+        _w86.command = MoveBlock    # edit_window.nml:450
+        _w86.key = 'Alt-Shift-V'    # edit_window.nml:450
 
-        _w84.text = _bind(lambda _o: _tr('~C~opy'), yielding=True)    # edit_window.nml:446
-        _w84.command = CopyBlock    # edit_window.nml:446
-        _w84.key = 'Alt-Shift-K'    # edit_window.nml:446
+        _w87.text = _bind(lambda _o: _tr('~C~opy'), yielding=True)    # edit_window.nml:451
+        _w87.command = CopyBlock    # edit_window.nml:451
+        _w87.key = 'Alt-Shift-K'    # edit_window.nml:451
 
-        _w85.text = _bind(lambda _o: _tr('~I~ndent'), yielding=True)    # edit_window.nml:447
-        _w85.command = IndentBlock    # edit_window.nml:447
-        _w85.key = 'Alt-Shift-I'    # edit_window.nml:447
+        _w88.text = _bind(lambda _o: _tr('~I~ndent'), yielding=True)    # edit_window.nml:452
+        _w88.command = IndentBlock    # edit_window.nml:452
+        _w88.key = 'Alt-Shift-I'    # edit_window.nml:452
 
-        _w86.text = _bind(lambda _o: _tr('~U~nindent'), yielding=True)    # edit_window.nml:448
-        _w86.command = UnindentBlock    # edit_window.nml:448
-        _w86.key = 'Alt-Shift-O'    # edit_window.nml:448
+        _w89.text = _bind(lambda _o: _tr('~U~nindent'), yielding=True)    # edit_window.nml:453
+        _w89.command = UnindentBlock    # edit_window.nml:453
+        _w89.key = 'Alt-Shift-O'    # edit_window.nml:453
 
-        _w87.text = _bind(lambda _o: _tr('~H~ide/show block'), yielding=True)    # edit_window.nml:450
-        _w87.command = HideBlock    # edit_window.nml:450
-        _w87.key = 'Alt-H'    # edit_window.nml:450
-        _w87.tooltip = _bind(    # edit_window.nml:451
+        _w90.text = _bind(lambda _o: _tr('~H~ide/show block'), yielding=True)    # edit_window.nml:455
+        _w90.command = HideBlock    # edit_window.nml:455
+        _w90.key = 'Alt-H'    # edit_window.nml:455
+        _w90.tooltip = _bind(    # edit_window.nml:456
             lambda _o: _tr('Hide the marked block, or show it again'),
             yielding=True,
         )
 
-        _w89.text = _bind(lambda _o: _tr('U~p~percase'), yielding=True)    # edit_window.nml:453
-        _w89.command = UpcaseBlock    # edit_window.nml:453
-        _w89.key = 'Alt-Shift-U'    # edit_window.nml:453
+        _w92.text = _bind(lambda _o: _tr('U~p~percase'), yielding=True)    # edit_window.nml:458
+        _w92.command = UpcaseBlock    # edit_window.nml:458
+        _w92.key = 'Alt-Shift-U'    # edit_window.nml:458
 
-        _w90.text = _bind(lambda _o: _tr('~L~owercase'), yielding=True)    # edit_window.nml:454
-        _w90.command = LowcaseBlock    # edit_window.nml:454
-        _w90.key = 'Alt-Shift-L'    # edit_window.nml:454
+        _w93.text = _bind(lambda _o: _tr('~L~owercase'), yielding=True)    # edit_window.nml:459
+        _w93.command = LowcaseBlock    # edit_window.nml:459
+        _w93.key = 'Alt-Shift-L'    # edit_window.nml:459
 
-        _w91.text = _bind(lambda _o: _tr('Capi~t~alize'), yielding=True)    # edit_window.nml:455
-        _w91.command = CapitalizeBlock    # edit_window.nml:455
-        _w91.key = 'Alt-Shift-C'    # edit_window.nml:455
+        _w94.text = _bind(lambda _o: _tr('Capi~t~alize'), yielding=True)    # edit_window.nml:460
+        _w94.command = CapitalizeBlock    # edit_window.nml:460
+        _w94.key = 'Alt-Shift-C'    # edit_window.nml:460
 
-        _w93.text = _bind(lambda _o: _tr('~S~ort'), yielding=True)    # edit_window.nml:457
-        _w93.command = SortBlock    # edit_window.nml:457
-        _w93.key = 'Alt-T'    # edit_window.nml:457
-        _w93.tooltip = _bind(    # edit_window.nml:458
+        _w96.text = _bind(lambda _o: _tr('~S~ort'), yielding=True)    # edit_window.nml:462
+        _w96.command = SortBlock    # edit_window.nml:462
+        _w96.key = 'Alt-T'    # edit_window.nml:462
+        _w96.tooltip = _bind(    # edit_window.nml:463
             lambda _o: _tr('Sort the lines by the column block'),
             yielding=True,
         )
 
-        _w94.text = _bind(lambda _o: _tr('C~a~lculate sum'), yielding=True)    # edit_window.nml:460
-        _w94.command = CalcBlock    # edit_window.nml:460
-        _w94.key = 'Alt-Ins'    # edit_window.nml:460
-        _w94.tooltip = _bind(    # edit_window.nml:461
+        _w97.text = _bind(lambda _o: _tr('C~a~lculate sum'), yielding=True)    # edit_window.nml:465
+        _w97.command = CalcBlock    # edit_window.nml:465
+        _w97.key = 'Alt-Ins'    # edit_window.nml:465
+        _w97.tooltip = _bind(    # edit_window.nml:466
             lambda _o: _tr("Add up the column block's numbers; the sum goes to the clipboard"),
             yielding=True,
         )
 
-        self.edit_menu_misc.text = _bind(    # edit_window.nml:462
+        self.edit_menu_misc.text = _bind(    # edit_window.nml:467
             lambda _o: _tr('~M~isc'),
             yielding=True,
         )
 
-        _w95.text = _bind(lambda _o: _tr('Insert ~d~ate'), yielding=True)    # edit_window.nml:464
-        _w95.command = InsertDate    # edit_window.nml:464
-        _w95.key = 'Alt-Shift-D'    # edit_window.nml:464
+        _w98.text = _bind(lambda _o: _tr('Insert ~d~ate'), yielding=True)    # edit_window.nml:469
+        _w98.command = InsertDate    # edit_window.nml:469
+        _w98.key = 'Alt-Shift-D'    # edit_window.nml:469
 
-        _w96.text = _bind(lambda _o: _tr('Insert ~t~ime'), yielding=True)    # edit_window.nml:465
-        _w96.command = InsertTime    # edit_window.nml:465
-        _w96.key = 'Alt-Shift-T'    # edit_window.nml:465
+        _w99.text = _bind(lambda _o: _tr('Insert ~t~ime'), yielding=True)    # edit_window.nml:470
+        _w99.command = InsertTime    # edit_window.nml:470
+        _w99.key = 'Alt-Shift-T'    # edit_window.nml:470
 
-        _w97.text = _bind(lambda _o: _tr('Du~p~licate line'), yielding=True)    # edit_window.nml:466
-        _w97.command = DuplicateLine    # edit_window.nml:466
-        _w97.key = 'F6'    # edit_window.nml:466
+        _w100.text = _bind(lambda _o: _tr('Du~p~licate line'), yielding=True)    # edit_window.nml:471
+        _w100.command = DuplicateLine    # edit_window.nml:471
+        _w100.key = 'F6'    # edit_window.nml:471
 
-        _w98.text = _bind(lambda _o: _tr('Character ta~b~le'), yielding=True)    # edit_window.nml:467
-        _w98.command = AsciiTable    # edit_window.nml:467
-        _w98.key = 'Ctrl P'    # edit_window.nml:467
+        _w101.text = _bind(lambda _o: _tr('Character ta~b~le'), yielding=True)    # edit_window.nml:472
+        _w101.command = AsciiTable    # edit_window.nml:472
+        _w101.key = 'Ctrl P'    # edit_window.nml:472
 
-        _w99.text = _bind(lambda _o: _tr('Line Dra~w~ing'), yielding=True)    # edit_window.nml:468
-        _w99.command = SwitchDrawMode    # edit_window.nml:468
-        _w99.key = 'F4'    # edit_window.nml:468
-        _w99.tooltip = _bind(    # edit_window.nml:469
+        _w102.text = _bind(lambda _o: _tr('Line Dra~w~ing'), yielding=True)    # edit_window.nml:473
+        _w102.command = SwitchDrawMode    # edit_window.nml:473
+        _w102.key = 'F4'    # edit_window.nml:473
+        _w102.tooltip = _bind(    # edit_window.nml:474
             lambda _o: _tr('Draw lines with the arrow keys: off, single, double'),
             yielding=True,
         )
 
-        self.edit_menu_misc_uppercase.text = _bind(    # edit_window.nml:471
+        self.edit_menu_misc_uppercase.text = _bind(    # edit_window.nml:476
             lambda _o: _tr('~U~ppercase'),
             yielding=True,
         )
 
-        _w101.text = _bind(lambda _o: _tr('~W~ord'), yielding=True)    # edit_window.nml:473
-        _w101.command = UpWord    # edit_window.nml:473
-        _w101.key = 'Ctrl ['    # edit_window.nml:473
+        _w104.text = _bind(lambda _o: _tr('~W~ord'), yielding=True)    # edit_window.nml:478
+        _w104.command = UpWord    # edit_window.nml:478
+        _w104.key = 'Ctrl ['    # edit_window.nml:478
 
-        _w102.text = _bind(lambda _o: _tr('~L~ine'), yielding=True)    # edit_window.nml:474
-        _w102.command = UpString    # edit_window.nml:474
-        _w102.key = 'Ctrl+Shift ['    # edit_window.nml:474
+        _w105.text = _bind(lambda _o: _tr('~L~ine'), yielding=True)    # edit_window.nml:479
+        _w105.command = UpString    # edit_window.nml:479
+        _w105.key = 'Ctrl+Shift ['    # edit_window.nml:479
 
-        _w103.text = _bind(lambda _o: _tr('~B~lock'), yielding=True)    # edit_window.nml:475
-        _w103.command = UpcaseBlock    # edit_window.nml:475
-        _w103.key = 'Alt-Shift-U'    # edit_window.nml:475
+        _w106.text = _bind(lambda _o: _tr('~B~lock'), yielding=True)    # edit_window.nml:480
+        _w106.command = UpcaseBlock    # edit_window.nml:480
+        _w106.key = 'Alt-Shift-U'    # edit_window.nml:480
 
-        self.edit_menu_misc_lowercase.text = _bind(    # edit_window.nml:476
+        self.edit_menu_misc_lowercase.text = _bind(    # edit_window.nml:481
             lambda _o: _tr('~L~owercase'),
             yielding=True,
         )
 
-        _w104.text = _bind(lambda _o: _tr('~W~ord'), yielding=True)    # edit_window.nml:478
-        _w104.command = LowWord    # edit_window.nml:478
-        _w104.key = 'Ctrl ]'    # edit_window.nml:478
+        _w107.text = _bind(lambda _o: _tr('~W~ord'), yielding=True)    # edit_window.nml:483
+        _w107.command = LowWord    # edit_window.nml:483
+        _w107.key = 'Ctrl ]'    # edit_window.nml:483
 
-        _w105.text = _bind(lambda _o: _tr('~L~ine'), yielding=True)    # edit_window.nml:479
-        _w105.command = LowString    # edit_window.nml:479
-        _w105.key = 'Ctrl+Shift ]'    # edit_window.nml:479
+        _w108.text = _bind(lambda _o: _tr('~L~ine'), yielding=True)    # edit_window.nml:484
+        _w108.command = LowString    # edit_window.nml:484
+        _w108.key = 'Ctrl+Shift ]'    # edit_window.nml:484
 
-        _w106.text = _bind(lambda _o: _tr('~B~lock'), yielding=True)    # edit_window.nml:480
-        _w106.command = LowcaseBlock    # edit_window.nml:480
-        _w106.key = 'Alt-Shift-L'    # edit_window.nml:480
+        _w109.text = _bind(lambda _o: _tr('~B~lock'), yielding=True)    # edit_window.nml:485
+        _w109.command = LowcaseBlock    # edit_window.nml:485
+        _w109.key = 'Alt-Shift-L'    # edit_window.nml:485
 
-        self.edit_menu_misc_capitalize.text = _bind(    # edit_window.nml:481
+        self.edit_menu_misc_capitalize.text = _bind(    # edit_window.nml:486
             lambda _o: _tr('~C~apitalize'),
             yielding=True,
         )
 
-        _w107.text = _bind(lambda _o: _tr('~W~ord'), yielding=True)    # edit_window.nml:483
-        _w107.command = CapWord    # edit_window.nml:483
-        _w107.key = 'Ctrl \\'    # edit_window.nml:483
+        _w110.text = _bind(lambda _o: _tr('~W~ord'), yielding=True)    # edit_window.nml:488
+        _w110.command = CapWord    # edit_window.nml:488
+        _w110.key = 'Ctrl \\'    # edit_window.nml:488
 
-        _w108.text = _bind(lambda _o: _tr('~L~ine'), yielding=True)    # edit_window.nml:484
-        _w108.command = CapString    # edit_window.nml:484
-        _w108.key = 'Ctrl+Shift \\'    # edit_window.nml:484
+        _w111.text = _bind(lambda _o: _tr('~L~ine'), yielding=True)    # edit_window.nml:489
+        _w111.command = CapString    # edit_window.nml:489
+        _w111.key = 'Ctrl+Shift \\'    # edit_window.nml:489
 
-        _w109.text = _bind(lambda _o: _tr('~B~lock'), yielding=True)    # edit_window.nml:485
-        _w109.command = CapitalizeBlock    # edit_window.nml:485
-        _w109.key = 'Alt-Shift-C'    # edit_window.nml:485
+        _w112.text = _bind(lambda _o: _tr('~B~lock'), yielding=True)    # edit_window.nml:490
+        _w112.command = CapitalizeBlock    # edit_window.nml:490
+        _w112.key = 'Alt-Shift-C'    # edit_window.nml:490
 
-        self.edit_menu_options.text = _bind(    # edit_window.nml:486
+        self.edit_menu_options.text = _bind(    # edit_window.nml:491
             lambda _o: _tr('Optio~n~s'),
             yielding=True,
         )
 
-        _w110.text = _bind(    # edit_window.nml:488
+        _w113.text = _bind(    # edit_window.nml:493
             lambda _o: _tr('~B~ackspace indents'),
             yielding=True,
         )
-        _w110.command = SwitchBack    # edit_window.nml:488
-        _w110.tooltip = _bind(    # edit_window.nml:489
+        _w113.command = SwitchBack    # edit_window.nml:493
+        _w113.tooltip = _bind(    # edit_window.nml:494
             lambda _o: _tr("Backspace at a line's start goes back to an indent above"),
             yielding=True,
         )
 
-        _w111.text = _bind(lambda _o: _tr('AutoB~r~ackets'), yielding=True)    # edit_window.nml:490
-        _w111.command = SwitchBrackets    # edit_window.nml:490
+        _w114.text = _bind(lambda _o: _tr('AutoB~r~ackets'), yielding=True)    # edit_window.nml:495
+        _w114.command = SwitchBrackets    # edit_window.nml:495
 
-        _w112.text = _bind(lambda _o: _tr('Auto~i~ndent'), yielding=True)    # edit_window.nml:491
-        _w112.command = SwitchIndent    # edit_window.nml:491
+        _w115.text = _bind(lambda _o: _tr('Auto~i~ndent'), yielding=True)    # edit_window.nml:496
+        _w115.command = SwitchIndent    # edit_window.nml:496
 
-        _w113.text = _bind(lambda _o: _tr('~A~uto wrap'), yielding=True)    # edit_window.nml:492
-        _w113.command = SwitchSave    # edit_window.nml:492
+        _w116.text = _bind(lambda _o: _tr('~A~uto wrap'), yielding=True)    # edit_window.nml:497
+        _w116.command = SwitchSave    # edit_window.nml:497
 
-        _w114.text = _bind(lambda _o: _tr('~J~ustify on wrap'), yielding=True)    # edit_window.nml:493
-        _w114.command = SwitchWrap    # edit_window.nml:493
-        _w114.tooltip = _bind(    # edit_window.nml:494
+        _w117.text = _bind(lambda _o: _tr('~J~ustify on wrap'), yielding=True)    # edit_window.nml:498
+        _w117.command = SwitchWrap    # edit_window.nml:498
+        _w117.tooltip = _bind(    # edit_window.nml:499
             lambda _o: _tr('Widen a wrapped line to the margin'),
             yielding=True,
         )
 
-        _w115.text = _bind(lambda _o: _tr('~V~ertical blocks'), yielding=True)    # edit_window.nml:495
-        _w115.command = SwitchBlock    # edit_window.nml:495
-        _w115.tooltip = _bind(    # edit_window.nml:496
+        _w118.text = _bind(lambda _o: _tr('~V~ertical blocks'), yielding=True)    # edit_window.nml:500
+        _w118.command = SwitchBlock    # edit_window.nml:500
+        _w118.tooltip = _bind(    # edit_window.nml:501
             lambda _o: _tr('Mark column blocks instead of line ones'),
             yielding=True,
         )
 
-        _w116.text = _bind(lambda _o: _tr('Opti~m~al fill'), yielding=True)    # edit_window.nml:497
-        _w116.command = SwitchFill    # edit_window.nml:497
-        _w116.tooltip = _bind(    # edit_window.nml:498
+        _w119.text = _bind(lambda _o: _tr('Opti~m~al fill'), yielding=True)    # edit_window.nml:502
+        _w119.command = SwitchFill    # edit_window.nml:502
+        _w119.tooltip = _bind(    # edit_window.nml:503
             lambda _o: _tr('Write blanks as tabs where they reach a tab stop'),
             yielding=True,
         )
 
-        _w117.text = _bind(lambda _o: _tr('~T~ab characters'), yielding=True)    # edit_window.nml:500
-        _w117.command = SwitchTabs    # edit_window.nml:500
-        _w117.tooltip = _bind(    # edit_window.nml:501
+        _w120.text = _bind(lambda _o: _tr('~T~ab characters'), yielding=True)    # edit_window.nml:505
+        _w120.command = SwitchTabs    # edit_window.nml:505
+        _w120.tooltip = _bind(    # edit_window.nml:506
             lambda _o: _tr('Tab types tab characters, not spaces'),
             yielding=True,
         )
 
-        _w118.text = _bind(lambda _o: _tr('Soft ~w~rap'), yielding=True)    # edit_window.nml:503
-        _w118.command = SwitchSoftWrap    # edit_window.nml:503
-        _w118.tooltip = _bind(    # edit_window.nml:504
+        _w121.text = _bind(lambda _o: _tr('Soft ~w~rap'), yielding=True)    # edit_window.nml:508
+        _w121.command = SwitchSoftWrap    # edit_window.nml:508
+        _w121.tooltip = _bind(    # edit_window.nml:509
             lambda _o: _tr('Show long lines wrapped at the edge, the text unchanged'),
             yielding=True,
         )
 
-        _w119.text = _bind(lambda _o: _tr('Split ~p~review'), yielding=True)    # edit_window.nml:506
-        _w119.command = SwitchPreview    # edit_window.nml:506
-        _w119.tooltip = _bind(    # edit_window.nml:507
+        _w122.text = _bind(lambda _o: _tr('Split ~p~review'), yielding=True)    # edit_window.nml:511
+        _w122.command = SwitchPreview    # edit_window.nml:511
+        _w122.tooltip = _bind(    # edit_window.nml:512
             lambda _o: _tr('Show a Markdown or HTML text rendered beside itself'),
             yielding=True,
         )
 
-        _w120.text = _bind(lambda _o: _tr('Line ~n~umbers'), yielding=True)    # edit_window.nml:509
-        _w120.command = SwitchLineNumbers    # edit_window.nml:509
-        _w120.tooltip = _bind(    # edit_window.nml:510
+        _w123.text = _bind(lambda _o: _tr('Line ~n~umbers'), yielding=True)    # edit_window.nml:514
+        _w123.command = SwitchLineNumbers    # edit_window.nml:514
+        _w123.tooltip = _bind(    # edit_window.nml:515
             lambda _o: _tr('Number the lines in a gutter beside the text'),
             yielding=True,
         )
 
-        _w121.text = _bind(lambda _o: _tr('Lan~g~uage server'), yielding=True)    # edit_window.nml:512
-        _w121.command = SwitchLanguageServer    # edit_window.nml:512
-        _w121.tooltip = _bind(    # edit_window.nml:513
+        _w124.text = _bind(lambda _o: _tr('Lan~g~uage server'), yielding=True)    # edit_window.nml:517
+        _w124.command = SwitchLanguageServer    # edit_window.nml:517
+        _w124.tooltip = _bind(    # edit_window.nml:518
             lambda _o: _tr('Open the text on the language server lsp.ini names for it'),
             yielding=True,
         )
 
-        _w122.text = _bind(    # edit_window.nml:514
+        _w125.text = _bind(    # edit_window.nml:519
             lambda _o: _tr('Current ~l~ine highlight'),
             yielding=True,
         )
-        _w122.command = SwitchHiLine    # edit_window.nml:514
+        _w125.command = SwitchHiLine    # edit_window.nml:519
 
-        _w123.text = _bind(    # edit_window.nml:515
+        _w126.text = _bind(    # edit_window.nml:520
             lambda _o: _tr('Current ~c~olumn highlight'),
             yielding=True,
         )
-        _w123.command = SwitchHiColumn    # edit_window.nml:515
+        _w126.command = SwitchHiColumn    # edit_window.nml:520
 
-        _w124.text = _bind(lambda _o: _tr('Syntax ~h~ighlight'), yielding=True)    # edit_window.nml:516
-        _w124.command = SwitchHighLight    # edit_window.nml:516
+        _w127.text = _bind(lambda _o: _tr('Syntax ~h~ighlight'), yielding=True)    # edit_window.nml:521
+        _w127.command = SwitchHighLight    # edit_window.nml:521
 
-        _w125.text = _bind(    # edit_window.nml:518
+        _w128.text = _bind(    # edit_window.nml:523
             lambda _o: _tr('Show hi~d~den characters'),
             yielding=True,
         )
-        _w125.command = SwitchHiddenChars    # edit_window.nml:518
+        _w128.command = SwitchHiddenChars    # edit_window.nml:523
 
-        self.edit_menu_file_type.text = _bind(    # edit_window.nml:523
+        self.edit_menu_file_type.text = _bind(    # edit_window.nml:528
             lambda _o: _tr('File t~y~pe'),
             yielding=True,
         )
-        self.edit_menu_file_type.key_command = ChooseFileType    # edit_window.nml:523
+        self.edit_menu_file_type.key_command = ChooseFileType    # edit_window.nml:528
 
         self._navml_built(__class__)

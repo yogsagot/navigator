@@ -172,10 +172,15 @@ Serveris zina arī tekstā esošos nosaukumus: kur katrs ir definēts, kur tas l
 | `Shift+F12` | Katra vieta, kur lietots nosaukums pie kursora, lodziņā; izvēlieties vienu, lai pārietu uz to |
 | `Ctrl+Alt+Left` | Atpakaļ uz vietu, no kuras pēdējo reizi pārgāja ar `F12` vai uz atsauci; vēlreiz -- uz iepriekšējo |
 | `Ctrl+Shift+I` | Ko serveris saka par nosaukumu pie kursora -- tā tips, dokumentācija -- blakus tam, līdz nākamajam taustiņam |
+| `Ctrl+Space` | Nosaukumi, kas var stāvēt pie kursora, lodziņā zem tā; rakstīšana sašaurina sarakstu, `Enter` ieliek izvēlēto iesāktā nosaukuma vietā. Vienīgo ieliek uzreiz |
+| `Ctrl+Shift+Space` | Izsaukums, kurā atrodas kursors: tā parametri, rakstāmais izcelts |
+
+Daļa no tā notiek pati, kamēr rakstāt: pēc `.` atveras nosaukumu lodziņš, bet pēc `(` izsaukuma parametri parādās
+blakus kursoram un, rakstot komatus, seko no viena uz nākamo -- kuras rakstzīmes to dara, izvēlas serveris.
 
 Tie visi ir *Editor > Search > Language server*, kopā ar *Problems...*, kas parāda visas problēmas lodziņā, lai
-izvēlētos vienu. Arī peles turēšana virs pasvītrota vārda parāda tā ziņojumu. `Ctrl+Shift+I` Navigator sasniedz
-tikai terminālī, kas runā kitty tastatūras protokolu; citur izmantojiet izvēlni.
+izvēlētos vienu. Arī peles turēšana virs pasvītrota vārda parāda tā ziņojumu. `Ctrl+Shift+I` un `Ctrl+Shift+Space`
+Navigator sasniedz tikai terminālī, kas runā kitty tastatūras protokolu; citur izmantojiet izvēlni.
 
 Jaunam redaktoram šī opcija ir izslēgta; `language_servers = yes` faila `navigator.ini` sadaļā `[editor]` to ieslēdz
 visiem. Kurš serveris darbojas kuram failam, nosaka `lsp.ini` blakus `navigator.ini`, ko atver *Options > Language

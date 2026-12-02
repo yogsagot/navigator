@@ -1,7 +1,7 @@
 from navkit.bidi import display_width
 from navigator.commands import NewView, PrintFile
 from navigator.widgets.manager.commands import Calculator, EditNamed
-from navigator.widgets.editor.commands import BlockStart, BlockEnd, MarkWord, MarkLine, MoveBlockStart, MoveBlockEnd, PlaceMarker, GotoMarker, DeleteWordRight, DeleteToEnd, ChooseEncoding, ChooseLineEnding, ChooseFileType, AsciiTable, CalcBlock, SwitchHiColumn, SwitchHiLine, SwitchHighLight, SwitchHiddenChars, SwitchFill, SwitchTabs, SwitchLineNumbers, SwitchPreview, SwitchSoftWrap, SwitchLanguageServer, NextProblem, PreviousProblem, ShowProblems, GotoDefinition, FindReferences, GoBack, SymbolInfo, ShowFindBar, ShowReplaceBar, CapString, CapWord, LowString, LowWord, UpString, UpWord, DuplicateLine, DeleteLine, DeleteWordLeft, InsertLine, HideBlock, BracketPair, SwitchDrawMode, SwitchBack, SwitchIndent, SwitchBrackets, SwitchSave, SwitchWrap, FCenter, FJustify, FLeft, FRight, LCenter, LJustify, LLeft, LRight, SetMargins, ContSearch, LoadText, Replace, ReverseSearch, StartSearch, SaveAll, SaveTextAs, CapitalizeBlock, Clear, ClipboardCopy, ClipboardCut, ClipboardPaste, CopyBlock, GotoLineNumber, PrintBlock, IndentBlock, InsertDate, InsertTime, BlockRead, BlockWrite, LowcaseBlock, MoveBlock, SaveText, SortBlock, UnindentBlock, Undo, Redo, UpcaseBlock, SwitchBlock
+from navigator.widgets.editor.commands import BlockStart, BlockEnd, MarkWord, MarkLine, MoveBlockStart, MoveBlockEnd, PlaceMarker, GotoMarker, DeleteWordRight, DeleteToEnd, ChooseEncoding, ChooseLineEnding, ChooseFileType, AsciiTable, CalcBlock, SwitchHiColumn, SwitchHiLine, SwitchHighLight, SwitchHiddenChars, SwitchFill, SwitchTabs, SwitchLineNumbers, SwitchPreview, SwitchSoftWrap, SwitchLanguageServer, NextProblem, PreviousProblem, ShowProblems, GotoDefinition, FindReferences, GoBack, SymbolInfo, Complete, ParameterInfo, ShowFindBar, ShowReplaceBar, CapString, CapWord, LowString, LowWord, UpString, UpWord, DuplicateLine, DeleteLine, DeleteWordLeft, InsertLine, HideBlock, BracketPair, SwitchDrawMode, SwitchBack, SwitchIndent, SwitchBrackets, SwitchSave, SwitchWrap, FCenter, FJustify, FLeft, FRight, LCenter, LJustify, LLeft, LRight, SetMargins, ContSearch, LoadText, Replace, ReverseSearch, StartSearch, SaveAll, SaveTextAs, CapitalizeBlock, Clear, ClipboardCopy, ClipboardCut, ClipboardPaste, CopyBlock, GotoLineNumber, PrintBlock, IndentBlock, InsertDate, InsertTime, BlockRead, BlockWrite, LowcaseBlock, MoveBlock, SaveText, SortBlock, UnindentBlock, Undo, Redo, UpcaseBlock, SwitchBlock
 from navigator.widgets.editor.file_editor import FileEditor, FormatMarks, InfoLine, LineGutter, gutter_width
 from navigator.widgets.editor.find_bar import FindBar
 from navigator.widgets.editor.preview_view import PreviewView
@@ -353,6 +353,11 @@ EditWindow(Window):
                     tooltip: "Back to where the last definition or reference was gone to from"
                 MenuItem: text='Symbol ~i~nfo', command=SymbolInfo, key='Ctrl-Shift-I'
                     tooltip: "What the language server says about the name at the cursor"
+                MenuLine:
+                MenuItem: text='~C~omplete', command=Complete, key='Ctrl-Space'
+                    tooltip: "The names the language server offers for what is being typed"
+                MenuItem: text='Para~m~eter info', command=ParameterInfo, key='Ctrl-Shift-Space'
+                    tooltip: "The signature of the call the cursor is in, its current parameter set apart"
             #: The markers, ^K 1-9 and ^Q 1-9, were keys alone in DN -- a
             #: departure: with the default keys modern, these are how they are
             #: reached; the key column shows WordStar's when its set is in use.

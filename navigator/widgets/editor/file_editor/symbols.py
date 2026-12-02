@@ -29,7 +29,9 @@ from navigator.lib.editor.lsp.client import ServerError
 from navigator.lib.editor.lsp.requests import Location, hover_text, locations, position
 from navigator.lib.editor.lsp.sync import TextSync
 from navigator.widgets.editor.commands import (
+    Complete,
     FindReferences,
+    ParameterInfo,
     GoBack,
     GotoDefinition,
     GotoLocation,
@@ -56,7 +58,8 @@ BACK: list[tuple[Path | None, Pos]] = []
 
 #: Each command, and the capability a server must have said it has to answer it.
 PROVIDERS = {GotoDefinition: "definitionProvider", FindReferences: "referencesProvider",
-             SymbolInfo: "hoverProvider"}
+             SymbolInfo: "hoverProvider", Complete: "completionProvider",
+             ParameterInfo: "signatureHelpProvider"}
 
 
 def _same(one: Path | None, other: Path | None) -> bool:
@@ -110,9 +113,10 @@ class Symbols(_Base):
 
     # -- asking ----------------------------------------------------------------------
 
-    async def _ask(self, method: str, extra: dict[str, Any] | None = None) -> tuple[TextSync, Any] | None:
-        """The server's answer about the cursor's place, or None -- said -- when
-        there is none to be had."""
+    async def _ask(self, method: str, extra: dict[str, Any] | None = None, *,
+                   quiet: bool = False) -> tuple[TextSync, Any] | None:
+        """The server's answer about the cursor's place, or None -- said, unless
+        *quiet* (a question typing asked, not the user) -- when there is none."""
         sync = self._ready()
         if sync is None:
             return None
@@ -124,6 +128,8 @@ class Symbols(_Base):
         try:
             return sync, await asyncio.wait_for(sync.client.request(method, params), REQUEST_TIMEOUT)
         except (ServerError, ConnectionError, asyncio.TimeoutError) as error:
+            if quiet:
+                return None
             self._say(tr("The language server could not answer: {why}").format(
                 why=str(error) or tr("it took too long")))
             return None
@@ -172,6 +178,11 @@ class Symbols(_Base):
         if not text:
             self._say(tr("The language server has nothing to say about this"))
             return
+        self._show_beside(text)
+
+    def _show_beside(self, text: str) -> None:
+        """*text* beside the cursor as its tooltip, until the next key: what
+        :meth:`tooltip_at` says there while the cursor and the text stay."""
         self._hover = (self.line, self.col, self.revision, text)
         app = self.application
         if app is not None and app.focused is self:

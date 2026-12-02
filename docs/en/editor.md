@@ -173,10 +173,17 @@ The server also knows the names in the text: where each is defined, where it is 
 | `Shift+F12` | Every place the name at the cursor is used, in a box; choose one to go to it |
 | `Ctrl+Alt+Left` | Go back to where the last `F12` or reference was taken from; again for the one before |
 | `Ctrl+Shift+I` | What the server says about the name at the cursor -- its type, its documentation -- beside it, until the next key |
+| `Ctrl+Space` | The names that can go at the cursor, in a box under it; typing narrows the list, `Enter` puts the chosen one in place of the name begun. A single one goes in at once |
+| `Ctrl+Shift+Space` | The call the cursor is in: its parameters, the one being typed set apart |
+
+Some of it comes by itself as you type: after a `.` the box of names opens, and after a `(` the call's parameters
+show beside the cursor and follow you from one to the next as you type the commas -- which characters do this is
+the server's choice.
 
 All of them are on *Editor > Search > Language server*, with *Problems...*, which lists every problem in a box to
-choose one from. Resting the mouse on an underlined word shows its message too. `Ctrl+Shift+I` reaches Navigator
-only in a terminal that speaks the kitty keyboard protocol; elsewhere use the menu.
+choose one from. Resting the mouse on an underlined word shows its message too. `Ctrl+Shift+I` and
+`Ctrl+Shift+Space` reach Navigator only in a terminal that speaks the kitty keyboard protocol; elsewhere use the
+menu.
 
 The option is off for a new editor; `language_servers = yes` in `navigator.ini`'s `[editor]` section turns it on for
 every one. Which server runs for which file is `lsp.ini`, beside `navigator.ini`, which *Options > Language

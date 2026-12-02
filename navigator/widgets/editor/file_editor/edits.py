@@ -692,6 +692,9 @@ class Edits(_Base):
     async def on_key(self, event: KeyEvent) -> bool:
         if event.is_printable:
             self.type_text(event.char)
+            # A language server's trigger (``.``, ``(``): completion or the
+            # signature, asked on a task (not DN's).
+            self.typed_for_language(event.char or "")
             return True
         if event.matches("escape") and self.highlight_query is not None and self.application is not None:
             # Esc puts the Find bar away while its matches are lit, before the

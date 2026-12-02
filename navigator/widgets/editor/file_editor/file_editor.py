@@ -44,6 +44,8 @@ from navml.widgets.dialog.static_text import StaticText
 from navml.widgets.menu.context_menu import ContextMenuHost
 
 from navigator.widgets.editor.commands import (
+    Complete,
+    ParameterInfo,
     FindReferences,
     GoBack,
     GotoDefinition,
@@ -161,10 +163,11 @@ from navigator.widgets.editor.file_editor.search import Search
 from navigator.widgets.editor.file_editor.painting import Painting
 from navigator.widgets.editor.file_editor.language import Language
 from navigator.widgets.editor.file_editor.symbols import Symbols
+from navigator.widgets.editor.file_editor.completing import Completing
 
 
 class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Search, Painting, Language,
-                 Symbols, ContextMenuHost, Widget):
+                 Symbols, Completing, ContextMenuHost, Widget):
     """The inside of an editor window: a text, its cursor, and the keys that edit it."""
 
     #: Kept left to right on a right-to-left screen (``Widget.mirrors``):
@@ -335,6 +338,11 @@ class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Sea
         "shift+f12": FindReferences,
         "ctrl+alt+left": GoBack,
         "ctrl+shift+i": SymbolInfo,
+        # Completion, every editor's Ctrl+Space (a NUL from any terminal), and
+        # VS Code's Ctrl+Shift+Space for the signature (Ctrl+P is the
+        # character table here); kitty protocol only, so also on the menu.
+        "ctrl+space": Complete,
+        "ctrl+shift+space": ParameterInfo,
     }
 
     #: Every command :data:`WORDSTAR` binds, those no key above reaches among
@@ -505,6 +513,8 @@ class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Sea
         self._hover: tuple[int, int, int, str] | None = None
         #: The places the last definition or references box offered, and their encoding.
         self._offered: tuple[list[Any], str] | None = None
+        #: A signature is showing: each character typed asks for it again.
+        self._signature_on = False
         #: Each line's rows, by its text, the width and the tab size.
         self._wrap_cache: dict[tuple[str, int, int], list[tuple[int, int]]] = {}
         self.settle_modes()

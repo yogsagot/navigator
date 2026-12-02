@@ -693,7 +693,23 @@ lines from an open editor or read on a thread (`_read_lines`). Hover goes throug
 `_hover` holds it for the cursor and `revision` it was asked at, `Language.tooltip_at` answers it at the
 cursor cell, and `app.show_focus_tooltip()` puts it up -- gone at the next key, as any tooltip. Refusals
 (`symbol_refusal`): no ready server, the capability not offered (`client.offers`), nothing to go back to.
-Still to come: completion, formatting, rename, code actions.
+**Phase 3, completion and the signature** (`file_editor/completing.py`, the `Completing` mixin; parsing in
+`lsp/requests.py`): `Complete` Ctrl+Space (NUL from any terminal, `ctrl+space`), `ParameterInfo` Ctrl+Shift+Space
+(kitty only; Ctrl+P is the character table). `Edits.on_key` calls `typed_for_language(char)` after a typed key
+(not a paste): a `completionProvider.triggerCharacters` character asks completion, a
+`signatureHelpProvider.trigger/retriggerCharacters` one -- or any, while `_signature_on` -- the signature; both
+`_ask(..., quiet=True)`, a failure unsaid. `requests.completions` reads `CompletionList`/`CompletionItem[]`
+(`textEdit` start kept, `insertTextFormat` 2 through `plain_snippet` -- placeholders innermost first, a choice its
+first option, tab stops gone; we advertise `snippetSupport: false` anyway), one per label, sorted by
+`sortText`; `narrowed` keeps those whose `filterText` starts with the name before the cursor (`NAME_BEFORE`,
+re-read when the answer lands, so typing ahead counts). Asked for, a single one goes in at once; else a
+`filterable` `PopupMenu` under the name (above it without room), entries without commands mapped by `id`.
+`_accept` replaces from the name's start -- or the server's `textEdit` start on this line -- to the cursor, one
+undo step; `additionalTextEdits` (auto-imports) are not applied yet. The signature (`requests.signature`, the
+parameter's offsets in the client's encoding, or its name found after `(`) goes through `_show_beside` as a
+navkit `Markup` tooltip, the parameter a `~` key run; it is dropped at the next key and asked again after it,
+until the server answers none (`_signature_on` off).
+Still to come: formatting, rename, code actions, `additionalTextEdits`.
 
 ## Projects
 

@@ -136,6 +136,11 @@ class LanguageClient:
                     "hover": {"dynamicRegistration": False, "contentFormat": ["plaintext", "markdown"]},
                     "definition": {"dynamicRegistration": False, "linkSupport": True},
                     "references": {"dynamicRegistration": False},
+                    "completion": {"dynamicRegistration": False,
+                                   "completionItem": {"snippetSupport": False}},
+                    "signatureHelp": {"dynamicRegistration": False, "signatureInformation": {
+                        "parameterInformation": {"labelOffsetSupport": True},
+                        "activeParameterSupport": True}},
                 },
                 "workspace": {"workspaceFolders": True, "configuration": True},
                 "window": {"workDoneProgress": False},

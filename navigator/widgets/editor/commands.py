@@ -837,6 +837,22 @@ class SymbolInfo(Command):
     title = "Symbol info"
 
 
+class Complete(Command):
+    """Editor > Search > Language server > *Complete*, Ctrl+Space: the names
+    the language server offers for what is being typed, in a box that
+    narrows as it is typed in; one alone goes in at once."""
+
+    title = "Complete"
+
+
+class ParameterInfo(Command):
+    """Editor > Search > Language server > *Parameter info*, Ctrl+Shift+Space:
+    the signature of the call the cursor is in, its current parameter set
+    apart, beside the cursor -- also shown by itself after ``(`` or ``,``."""
+
+    title = "Parameter info"
+
+
 @dataclass(frozen=True, slots=True)
 class GotoLocation(Command):
     """The place *index* of those a definition or references box offers

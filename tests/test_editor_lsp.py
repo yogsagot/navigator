@@ -463,7 +463,7 @@ def test_every_shape_of_location_is_read_and_others_skipped(tmp_path):
 
 @pytest.fixture
 def code(place):
-    (place / "lib.py").write_text("def helper():\n    return 1\n")
+    (place / "lib.py").write_text("def helper(first, second):\n    return 1\n")
     (place / "main.py").write_text("from lib import helper\n\nvalue = helper()\nprint(value)\n")
     return place
 
@@ -524,7 +524,7 @@ def test_shift_f12_offers_every_use_and_goes_to_the_one_chosen(code):
                   KeyEvent("enter"), IDLE, Until(lambda a: editor(a).path.name == "lib.py", timeout=5.0),
                   lambda a: seen.update(there=place_of(a))])
     assert seen["items"] == [
-        "lib.py:1:5  def helper():",
+        "lib.py:1:5  def helper(first, second):",
         "main.py:1:17  from lib import helper",
         "main.py:3:9  value = helper()",
     ]
@@ -569,3 +569,126 @@ def test_without_a_server_the_commands_say_why(code):
     assert seen["definition"] == "This text is not open on a language server"
     assert seen["references"] is False
     assert seen["back"] == "Nothing to go back to"
+
+
+# -- phase 3: completion and the signature -------------------------------------------------
+
+from navigator.widgets.editor.commands import Complete  # noqa: E402
+
+
+def test_a_snippet_is_made_the_text_it_would_type():
+    assert requests.plain_snippet("print(${1:value}, ${2|a,b|})$0 \\$x") == "print(value, a) $x"
+    assert requests.plain_snippet("f(${1:${2:nested}})") == "f(nested)"
+
+
+def test_completions_are_read_sorted_and_narrowed():
+    found = requests.completions({"items": [
+        {"label": "beta", "sortText": "2"},
+        {"label": "alpha", "insertText": "alpha(${1:x})", "insertTextFormat": 2, "sortText": "1",
+         "detail": "def alpha(\n  x)"},
+        {"label": "Alps", "filterText": "alps", "textEdit": {
+            "newText": "Alps", "range": {"start": {"line": 1, "character": 2}, "end": {"line": 1, "character": 4}}}},
+        {"label": "beta"},
+        {"nonsense": True},
+    ]})
+    assert [(c.label, c.text, c.detail, c.start) for c in found] == [
+        ("alpha", "alpha(x)", "def alpha( x)", None), ("beta", "beta", "", None), ("Alps", "Alps", "", (1, 2))]
+    assert [c.label for c in requests.narrowed(found, "AL")] == ["alpha", "Alps"]
+    assert requests.completions([{"label": "x"}])[0].text == "x"
+
+
+def test_a_signature_sets_its_current_parameter_apart():
+    help = {"signatures": [{"label": "f(a, bb)", "documentation": {"kind": "markdown", "value": "Does *f*.\n\nMore."},
+                            "parameters": [{"label": "a"}, {"label": [5, 7]}]}], "activeParameter": 1}
+    assert requests.signature(help) == ("f(a, bb)", (5, 7), "Does *f*.")
+    help["activeParameter"] = 0
+    assert requests.signature(help)[1] == (2, 3)
+    assert requests.signature({"signatures": []}) == ("", None, "")
+
+
+def typed(text):
+    return [KeyEvent(char, char) for char in text]
+
+
+CTRL_SPACE = KeyEvent("space", " ", ctrl=True)
+
+
+def line_of(app, number):
+    return editor(app).document.lines[number]
+
+
+def test_ctrl_space_puts_a_single_completion_in_at_once(code):
+    app = navigator(code)
+    seen = {}
+    run_app(app, [editing(code / "main.py"), IDLE, READY, at(1, 0), *typed("hel"), CTRL_SPACE,
+                  Until(lambda a: line_of(a, 1) != "hel", timeout=5.0),
+                  lambda a: seen.update(line=line_of(a, 1), col=editor(a).col),
+                  KeyEvent("z", ctrl=True),
+                  lambda a: seen.update(undone=line_of(a, 1))])
+    assert seen["line"] == "helper(first, second)"
+    assert seen["col"] == len("helper(first, second)")
+    assert seen["undone"] == "hel"
+
+
+def test_several_completions_are_offered_in_a_box_that_narrows_as_typed(code):
+    from navml.widgets.menu.popup_menu import PopupMenu
+
+    app = navigator(code)
+    seen = {}
+
+    def look(app):
+        seen["first"] = [item.text for item in app.modal.menu.children][:3]
+        ed = editor(app)
+        ox, oy = ed.offset()
+        seen["below"] = app.modal.boxes[-1].y > oy + ed.y + 1
+
+    run_app(app, [editing(code / "main.py"), IDLE, READY, at(1, 0), CTRL_SPACE,
+                  Until(lambda a: isinstance(a.modal, PopupMenu), timeout=5.0), look,
+                  *typed("pri"), KeyEvent("enter"), IDLE,
+                  lambda a: seen.update(line=line_of(a, 1))])
+    assert seen["first"] == ["helper  def helper(first, second)", "bad", "def"]
+    assert seen["below"]
+    assert seen["line"] == "print"
+
+
+def test_a_trigger_character_offers_completions_by_itself(code):
+    from navml.widgets.menu.popup_menu import PopupMenu
+
+    app = navigator(code)
+    seen = {}
+    run_app(app, [editing(code / "main.py"), IDLE, READY, at(1, 0), *typed("value."),
+                  Until(lambda a: isinstance(a.modal, PopupMenu), timeout=5.0),
+                  lambda a: seen.update(items=[item.text for item in a.modal.menu.children]),
+                  KeyEvent("down"), KeyEvent("enter"), IDLE,
+                  lambda a: seen.update(line=line_of(a, 1))])
+    assert seen["items"] == ["lower  method", "strip  method", "upper  method"]
+    assert seen["line"] == "value.strip"
+
+
+def test_the_signature_follows_the_typing_from_parameter_to_parameter(code):
+    app = navigator(code)
+    seen = {}
+
+    def shown(key):
+        def look(app):
+            seen[key] = str(app._tooltip.text) if app._tooltip is not None else None
+        return look
+
+    def showing(text):
+        return Until(lambda a: a._tooltip is not None and str(a._tooltip.text).startswith(text), timeout=5.0)
+
+    run_app(app, [editing(code / "main.py"), IDLE, READY, at(1, 0), *typed("helper("),
+                  showing("helper(~first~"), shown("first"),
+                  *typed("1,"), showing("helper(first, ~second~"), shown("second"),
+                  *typed(" 2)"), Until(lambda a: not editor(a)._signature_on, timeout=5.0)])
+    assert seen["first"] == "helper(~first~, second)\nCalls it."
+    assert seen["second"] == "helper(first, ~second~)\nCalls it."
+
+
+def test_without_a_server_completion_says_why(code):
+    SETTINGS.editor.language_servers = False
+    app = navigator(code)
+    seen = {}
+    run_app(app, [editing(code / "main.py"), IDLE,
+                  lambda a: seen.update(why=editor(a).refusal(Complete()))])
+    assert seen["why"] == "This text is not open on a language server"
