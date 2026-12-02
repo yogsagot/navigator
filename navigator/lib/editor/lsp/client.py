@@ -18,7 +18,7 @@ import asyncio
 import contextlib
 import os
 from pathlib import Path
-from typing import TYPE_CHECKING, Any, Callable
+from typing import TYPE_CHECKING, Any, Awaitable, Callable
 
 from navigator.lib.editor.lsp import protocol
 from navigator.lib.editor.lsp.config import ServerSpec
@@ -57,6 +57,10 @@ class LanguageClient:
         self.documents: dict[str, TextSync] = {}
         #: Called with no arguments when it stops: idle, failed, or gone.
         self.on_stopped: list[Callable[[], None]] = []
+        #: Makes a ``WorkspaceEdit`` the server asks for (``workspace/applyEdit``,
+        #: which a code action's command sends) and says whether it was made;
+        #: None refuses every one.  Set by the editor.
+        self.apply_edit: Callable[[Any], Awaitable[bool]] | None = None
         self._process: asyncio.subprocess.Process | None = None
         self._reader_task: asyncio.Task[None] | None = None
         self._started: asyncio.Future[bool] | None = None
@@ -136,13 +140,24 @@ class LanguageClient:
                     "hover": {"dynamicRegistration": False, "contentFormat": ["plaintext", "markdown"]},
                     "definition": {"dynamicRegistration": False, "linkSupport": True},
                     "references": {"dynamicRegistration": False},
-                    "completion": {"dynamicRegistration": False,
-                                   "completionItem": {"snippetSupport": False}},
+                    "completion": {"dynamicRegistration": False, "completionItem": {
+                        "snippetSupport": False,
+                        "resolveSupport": {"properties": ["additionalTextEdits", "detail", "documentation"]}}},
+                    "formatting": {"dynamicRegistration": False},
+                    "rangeFormatting": {"dynamicRegistration": False},
+                    "rename": {"dynamicRegistration": False, "prepareSupport": True},
+                    "codeAction": {
+                        "dynamicRegistration": False, "isPreferredSupport": True, "disabledSupport": True,
+                        "dataSupport": True, "resolveSupport": {"properties": ["edit"]},
+                        "codeActionLiteralSupport": {"codeActionKind": {"valueSet": [
+                            "", "quickfix", "refactor", "refactor.extract", "refactor.inline",
+                            "refactor.rewrite", "source", "source.organizeImports"]}}},
                     "signatureHelp": {"dynamicRegistration": False, "signatureInformation": {
                         "parameterInformation": {"labelOffsetSupport": True},
                         "activeParameterSupport": True}},
                 },
-                "workspace": {"workspaceFolders": True, "configuration": True},
+                "workspace": {"workspaceFolders": True, "configuration": True, "applyEdit": True,
+                              "workspaceEdit": {"documentChanges": True}},
                 "window": {"workDoneProgress": False},
             },
         }
@@ -271,6 +286,9 @@ class LanguageClient:
         elif method == "workspace/workspaceFolders":
             reply["result"] = [{"uri": protocol.uri_of(self.root), "name": self.root.name or str(self.root)}]
         elif method == "workspace/applyEdit":
+            if self.apply_edit is not None and isinstance(params, dict):
+                asyncio.get_running_loop().create_task(self._apply(ident, params.get("edit")))
+                return
             reply["result"] = {"applied": False}
         elif method in ("window/workDoneProgress/create", "client/registerCapability",
                         "client/unregisterCapability", "window/showMessageRequest",
@@ -279,6 +297,15 @@ class LanguageClient:
         else:
             reply["error"] = {"code": METHOD_NOT_FOUND, "message": f"{method} is not supported"}
         self._write(protocol.encode(reply))
+
+    async def _apply(self, ident: Any, edit: Any) -> None:
+        """``workspace/applyEdit``: made by the editor, then answered."""
+        assert self.apply_edit is not None
+        try:
+            applied = bool(await self.apply_edit(edit))
+        except Exception:
+            applied = False
+        self._write(protocol.encode({"jsonrpc": "2.0", "id": ident, "result": {"applied": applied}}))
 
     # -- what the server takes ---------------------------------------------------------
 

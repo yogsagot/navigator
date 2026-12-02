@@ -174,6 +174,13 @@ Serveris zina arī tekstā esošos nosaukumus: kur katrs ir definēts, kur tas l
 | `Ctrl+Shift+I` | Ko serveris saka par nosaukumu pie kursora -- tā tips, dokumentācija -- blakus tam, līdz nākamajam taustiņam |
 | `Ctrl+Space` | Nosaukumi, kas var stāvēt pie kursora, lodziņā zem tā; rakstīšana sašaurina sarakstu, `Enter` ieliek izvēlēto iesāktā nosaukuma vietā. Vienīgo ieliek uzreiz |
 | `Ctrl+Shift+Space` | Izsaukums, kurā atrodas kursors: tā parametri, rakstāmais izcelts |
+| `Ctrl+Alt+L` | Izkārto tekstu tā, kā to dara serveris: atkāpes, tukšumi, rindu pārnesumi. Ja iezīmēts bloks, tikai tā rindas, ja serveris to prot |
+| `Shift+F6` | Pārdēvē nosaukumu pie kursora: pajautā jauno nosaukumu un tad nomaina to visur, kur tas lietots |
+| `Alt+Enter` | Ko serveris piedāvā šeit izdarīt -- novērst problēmu zem kursora, sakārtot importus -- lodziņā; izvēlieties vienu, lai to izdarītu |
+
+Tas, ko tie maina, tiek mainīts redaktorā, nekad uzreiz diskā: fails, kuru izmaiņa skar, bet kas nav atvērts, tiek
+atvērts savā logā, teksts izmainīts un atstāts nesaglabāts, lai to varētu apskatīt un saglabāt -- vai tur atsaukt,
+pa vienam solim katram failam. Papildinājums, kam vajadzīgs imports, atnes arī to, tajā pašā atsaukšanas solī.
 
 Daļa no tā notiek pati, kamēr rakstāt: pēc `.` atveras nosaukumu lodziņš, bet pēc `(` izsaukuma parametri parādās
 blakus kursoram un, rakstot komatus, seko no viena uz nākamo -- kuras rakstzīmes to dara, izvēlas serveris.

@@ -692,3 +692,150 @@ def test_without_a_server_completion_says_why(code):
     run_app(app, [editing(code / "main.py"), IDLE,
                   lambda a: seen.update(why=editor(a).refusal(Complete()))])
     assert seen["why"] == "This text is not open on a language server"
+
+
+# -- phase 4: formatting, renaming, code actions, a completion's import ---------------------
+
+
+def test_a_workspace_edit_is_read_by_file_and_what_cannot_be_made_counted(tmp_path):
+    a, b = protocol.uri_of(tmp_path / "a.py"), protocol.uri_of(tmp_path / "b.py")
+    span = {"start": {"line": 0, "character": 1}, "end": {"line": 0, "character": 2}}
+    files, skipped = requests.workspace_edit({"documentChanges": [
+        {"textDocument": {"uri": a, "version": 3}, "edits": [{"range": span, "newText": "x"}]},
+        {"kind": "rename", "oldUri": a, "newUri": b},
+        {"textDocument": {"uri": "untitled:1", "version": None}, "edits": [{"range": span, "newText": "y"}]},
+        {"textDocument": {"uri": a, "version": 3}, "edits": [{"range": span, "newText": "z", "annotationId": "q"}]},
+    ]})
+    assert files == {tmp_path / "a.py": [requests.TextEdit((0, 1), (0, 2), "x"), requests.TextEdit((0, 1), (0, 2), "z")]}
+    assert skipped == 2
+    assert requests.workspace_edit({"changes": {b: [{"range": span, "newText": ""}]}}) == (
+        {tmp_path / "b.py": [requests.TextEdit((0, 1), (0, 2), "")]}, 0)
+    assert requests.workspace_edit(None) == ({}, 0)
+
+
+def test_code_actions_put_the_preferred_first_and_leave_out_the_disabled():
+    actions = requests.code_actions([
+        {"title": "run", "command": "x.run", "arguments": [1]},
+        {"title": "fix", "isPreferred": True, "edit": {"changes": {}}},
+        {"title": "not now", "disabled": {"reason": "no"}},
+        {"title": "later", "data": 1},
+    ])
+    assert [(a.title, a.edit is not None, a.command is not None) for a in actions] == [
+        ("fix", True, False), ("run", False, True), ("later", False, False)]
+    assert actions[1].command == {"title": "run", "command": "x.run", "arguments": [1]}
+
+
+def lines_of(app):
+    return list(editor(app).document.lines)
+
+
+@pytest.fixture
+def messy(code):
+    (code / "messy.py").write_text("a=1\nb  =   2   \nc = 3\n")
+    return code
+
+
+def test_format_lays_the_text_out_as_the_server_does_in_one_undo_step(messy):
+    app = navigator(messy)
+    seen = {}
+    run_app(app, [editing(messy / "messy.py"), IDLE, READY, at(1, 3),
+                  KeyEvent("l", ctrl=True, alt=True), Until(lambda a: lines_of(a)[0] == "a = 1", timeout=5.0),
+                  lambda a: seen.update(after=lines_of(a), at=(editor(a).line, editor(a).col)),
+                  KeyEvent("z", ctrl=True), lambda a: seen.update(undone=lines_of(a))])
+    assert seen["after"][:3] == ["a = 1", "b = 2", "c = 3"]
+    assert seen["at"][0] == 1
+    assert seen["undone"][:3] == ["a=1", "b  =   2   ", "c = 3"]
+
+
+def test_with_a_block_only_its_lines_are_formatted(messy):
+    app = navigator(messy)
+    seen = {}
+
+    def mark(app):
+        ed = editor(app)
+        ed.focus()
+        ed._set_block(Pos(1, 0), Pos(1, 3))
+
+    run_app(app, [editing(messy / "messy.py"), IDLE, READY, mark,
+                  KeyEvent("l", ctrl=True, alt=True), Until(lambda a: lines_of(a)[1] == "b = 2", timeout=5.0),
+                  lambda a: seen.update(after=lines_of(a))])
+    assert seen["after"][:2] == ["a=1", "b = 2"]
+
+
+def test_rename_changes_every_use_in_every_file_and_leaves_them_unsaved(code):
+    from navigator.widgets.editor.edit_window import EditWindow
+    from navigator.widgets.shell.edit_line_dialog import EditLineDialog
+
+    app = navigator(code)
+    seen = {}
+
+    def windows(app):
+        return {w.editor.path.name: w for w in app.shell.desktop.windows() if isinstance(w, EditWindow)}
+
+    def asked(app):
+        seen["offered"] = app.modal.line.value
+
+    run_app(app, [editing(code / "main.py"), IDLE, READY, at(2, 9),
+                  KeyEvent("f6", shift=True), Until(lambda a: isinstance(a.modal, EditLineDialog), timeout=5.0), asked,
+                  *typed("assist"), KeyEvent("enter"),
+                  Until(lambda a: "lib.py" in windows(a) and "assist" in windows(a)["main.py"].editor.document.lines[2],
+                        timeout=5.0), IDLE,
+                  lambda a: seen.update(main=list(windows(a)["main.py"].editor.document.lines),
+                                        lib=list(windows(a)["lib.py"].editor.document.lines),
+                                        unsaved=windows(a)["lib.py"].editor.modified,
+                                        front=a.shell.desktop.active_window.editor.path.name)])
+    assert seen["offered"] == "helper"
+    assert seen["main"][:3] == ["from lib import assist", "", "value = assist()"]
+    assert seen["lib"][0] == "def assist(first, second):"
+    assert seen["unsaved"] is True
+    assert seen["front"] == "main.py"
+    assert (code / "lib.py").read_text().startswith("def helper")
+
+
+def choose_action(index):
+    from navml.widgets.menu.popup_menu import PopupMenu
+
+    return [KeyEvent("enter", alt=True), Until(lambda a: isinstance(a.modal, PopupMenu), timeout=5.0),
+            *[KeyEvent("down")] * index, KeyEvent("enter")]
+
+
+def test_a_quick_fix_makes_its_edit(place):
+    app = navigator(place)
+    seen = {}
+
+    def look(app):
+        seen["items"] = [item.text for item in app.modal.menu.children]
+
+    run_app(app, [editing(place / "m.py"), IDLE, REPORTED, at(1, 7),
+                  KeyEvent("enter", alt=True),
+                  Until(lambda a: a.modal is not None and hasattr(a.modal, "menu"), timeout=5.0), look,
+                  KeyEvent("enter"), Until(lambda a: lines_of(a)[1] == "bad = 0", timeout=5.0)])
+    assert seen["items"] == ["Replace XXX with 0", "Add a TODO above", "Upper-case this line"]
+
+
+def test_a_command_action_s_edit_comes_back_from_the_server_and_is_made(place, log):
+    app = navigator(place)
+    run_app(app, [editing(place / "m.py"), IDLE, REPORTED, at(1, 7), *choose_action(1),
+                  Until(lambda a: lines_of(a)[1] == "# TODO", timeout=5.0), IDLE, lambda a: None])
+    answer = next(m for m in sent(log) if m.get("id") == "apply-1")
+    assert answer["result"] == {"applied": True}
+    assert any(m.get("method") == "workspace/executeCommand" for m in sent(log))
+
+
+def test_an_action_without_an_edit_is_resolved_first(place):
+    app = navigator(place)
+    run_app(app, [editing(place / "m.py"), IDLE, REPORTED, at(2, 0), *choose_action(1),
+                  Until(lambda a: lines_of(a)[2] == "OK = 2", timeout=5.0)])
+
+
+def test_a_completion_brings_its_import_in_the_same_undo_step(code):
+    (code / "other.py").write_text("x = 1\n")
+    app = navigator(code)
+    seen = {}
+    run_app(app, [editing(code / "other.py"), IDLE, READY, at(1, 0), *typed("hel"), CTRL_SPACE,
+                  Until(lambda a: lines_of(a)[0].startswith("from"), timeout=5.0),
+                  lambda a: seen.update(lines=lines_of(a), at=(editor(a).line, editor(a).col)),
+                  KeyEvent("z", ctrl=True), lambda a: seen.update(undone=lines_of(a))])
+    assert seen["lines"][:3] == ["from lib import helper", "x = 1", "helper(first, second)"]
+    assert seen["at"] == (2, len("helper(first, second)"))
+    assert seen["undone"][:2] == ["x = 1", "hel"]

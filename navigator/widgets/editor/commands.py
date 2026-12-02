@@ -853,6 +853,30 @@ class ParameterInfo(Command):
     title = "Parameter info"
 
 
+class FormatText(Command):
+    """Editor > Search > Language server > *Format*, Ctrl+Alt+L: the text laid
+    out as the language server lays it out -- the marked lines alone when a
+    stream block is marked and the server can do part of a text."""
+
+    title = "Format"
+
+
+class RenameSymbol(Command):
+    """Editor > Search > Language server > *Rename...*, Shift+F6: the name at the
+    cursor renamed everywhere the language server knows it is used, in every
+    file -- opened in editors, unsaved, one undo step in each."""
+
+    title = "Rename symbol"
+
+
+class CodeActions(Command):
+    """Editor > Search > Language server > *Actions...*, Alt+Enter: what the
+    language server offers to do at the cursor or with the block -- fix a
+    problem, organise imports -- in a box; the one chosen is done."""
+
+    title = "Code actions"
+
+
 @dataclass(frozen=True, slots=True)
 class GotoLocation(Command):
     """The place *index* of those a definition or references box offers

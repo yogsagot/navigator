@@ -709,7 +709,26 @@ undo step; `additionalTextEdits` (auto-imports) are not applied yet. The signatu
 parameter's offsets in the client's encoding, or its name found after `(`) goes through `_show_beside` as a
 navkit `Markup` tooltip, the parameter a `~` key run; it is dropped at the next key and asked again after it,
 until the server answers none (`_signature_on` off).
-Still to come: formatting, rename, code actions, `additionalTextEdits`.
+**Phase 4, the server's edits** (`file_editor/refactoring.py`, the `Refactoring` mixin; parsing in
+`lsp/requests.py`): `FormatText` Ctrl+Alt+L (`formatting`, or `rangeFormatting` over a stream block's span when
+`documentRangeFormattingProvider`), `RenameSymbol` Shift+F6 (`prepareRename` when `renameProvider.prepareProvider`
+-- null means not renameable, its `placeholder` seeds the box -- then the new name in `EditLineDialog`, history
+`rename_symbol`, then `rename`), `CodeActions` Alt+Enter (JetBrains' keys; the manager's Shift+F6/Alt+Enter are its
+own table's). `Symbols._ask` now builds position params and calls `_request(method, params, quiet=)`, which any
+request can use. **Edits are made in editors, never on disk**: `placed_edits` reads every `TextEdit` against the
+text as it stands, `apply_placed` makes them from the last back -- equal starts in the order given (`(start, n)`
+reversed) -- one undo group, the cursor carried by `document.shifted` (or set after edit `main`'s text);
+`apply_workspace_edit` takes `requests.workspace_edit`'s files (`changes` or `documentChanges`; create/rename/delete
+and non-`file:` URIs counted and said, not made), each through `_editor_for` (opened if need be, left unsaved),
+then re-activates the window asked from. Code actions: `requests.code_actions` (bare `Command`s too, `disabled`
+dropped, `isPreferred` first); the request's `context.diagnostics` are the problems on the lines, their `raw`
+item (kept on `Problem`, compare=False) with the range made current; an action with neither edit nor command is
+`codeAction/resolve`d when offered; a command goes to `workspace/executeCommand`, and the server's
+`workspace/applyEdit` comes back through `LanguageClient.apply_edit` (set once per client by `offer_edits` when a
+text is opened: the focused editor makes it, else the opener; answered `{"applied": bool}`). Completion's
+`additionalTextEdits` (`Completion.extra`, else asked by `completionItem/resolve` when `resolveProvider`) go in
+`apply_placed` with the completion itself (`main=0`).
+Still to come: file operations in a workspace edit, semantic tokens, inlay hints.
 
 ## Projects
 

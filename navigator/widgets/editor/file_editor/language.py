@@ -104,6 +104,7 @@ class Language(_Base):
             # opened it: this one may have left by then.
             sync = TextSync(client, buffer, path, spec.language, notify=lambda: _repaint(buffer))
             buffer.language = sync
+            self.offer_edits(client)
             sync.open()
             if await client.wait_started():
                 return

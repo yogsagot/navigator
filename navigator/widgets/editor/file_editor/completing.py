@@ -28,7 +28,7 @@ from navkit.tooltip import Markup
 
 from navigator.lib.editor.document import Pos
 from navigator.lib.editor.lsp import protocol
-from navigator.lib.editor.lsp.requests import Completion, completions, narrowed, signature
+from navigator.lib.editor.lsp.requests import Completion, completions, narrowed, signature, text_edits
 from navigator.lib.editor.lsp.sync import TextSync
 from navigator.widgets.editor.commands import Complete, ParameterInfo
 
@@ -102,11 +102,11 @@ class Completing(_Base):
                 self._say(tr("Nothing to complete here"))
             return
         if len(choices) == 1 and trigger is None:
-            self._accept(choices[0], sync)
+            await self._accept(choices[0], sync)
             return
         chosen = await self._choose_completion(choices, len(prefix))
         if chosen is not None:
-            self._accept(chosen, sync)
+            await self._accept(chosen, sync)
 
     async def _choose_completion(self, choices: list[Completion], typed: int) -> Completion | None:
         """*choices* in a filterable box under the cursor's name (above it when
@@ -136,23 +136,28 @@ class Completing(_Base):
         chosen = await PopupMenu(menu, x, y, behind=self).execute(app)
         return offered.get(id(chosen)) if chosen is not None else None
 
-    def _accept(self, completion: Completion, sync: TextSync) -> None:
+    async def _accept(self, completion: Completion, sync: TextSync) -> None:
         """*completion* in place of the name before the cursor -- or from where
-        the server said, on this line -- as one undo step."""
+        the server said, on this line -- with the edits elsewhere that come with
+        it (an import), as one undo step, the cursor after its text.
+
+        A server that sends those edits only when asked (``resolveProvider``)
+        is asked for the item first."""
+        extra = completion.extra
+        provider = sync.client.capabilities.get("completionProvider")
+        if not extra and isinstance(provider, dict) and provider.get("resolveProvider") and completion.item:
+            answer = await self._request("completionItem/resolve", completion.item, quiet=True)
+            if answer is not None and isinstance(answer[1], dict):
+                extra = tuple(text_edits(answer[1].get("additionalTextEdits")))
         line = self.line
         text = self.document.lines[line]
         index = self._pos().index
         start = self._name_start()
         if completion.start is not None and completion.start[0] == line:
             start = min(index, protocol.from_character(text, completion.start[1], sync.client.encoding))
-        insert = completion.text.replace("\r\n", "\n").replace("\n", self.document.newline)
-        self._moved()
-        self._begin()
-        if start < index:
-            self.buffer.delete(Pos(line, start), Pos(line, index))
-        end = self.buffer.insert(Pos(line, start), insert)
-        self._go(end)
-        self._end()
+        placed = [(Pos(line, start), Pos(line, index), completion.text)]
+        placed += self.placed_edits(extra, sync.client.encoding)
+        self.apply_placed(placed, main=0)
 
     # -- the signature -----------------------------------------------------------------
 

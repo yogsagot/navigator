@@ -44,6 +44,9 @@ from navml.widgets.dialog.static_text import StaticText
 from navml.widgets.menu.context_menu import ContextMenuHost
 
 from navigator.widgets.editor.commands import (
+    CodeActions,
+    FormatText,
+    RenameSymbol,
     Complete,
     ParameterInfo,
     FindReferences,
@@ -164,10 +167,11 @@ from navigator.widgets.editor.file_editor.painting import Painting
 from navigator.widgets.editor.file_editor.language import Language
 from navigator.widgets.editor.file_editor.symbols import Symbols
 from navigator.widgets.editor.file_editor.completing import Completing
+from navigator.widgets.editor.file_editor.refactoring import Refactoring
 
 
 class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Search, Painting, Language,
-                 Symbols, Completing, ContextMenuHost, Widget):
+                 Symbols, Completing, Refactoring, ContextMenuHost, Widget):
     """The inside of an editor window: a text, its cursor, and the keys that edit it."""
 
     #: Kept left to right on a right-to-left screen (``Widget.mirrors``):
@@ -343,6 +347,11 @@ class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Sea
         # character table here); kitty protocol only, so also on the menu.
         "ctrl+space": Complete,
         "ctrl+shift+space": ParameterInfo,
+        # And its edits, JetBrains' keys: Reformat Code, Rename, Show Context
+        # Actions (the manager's Shift+F6 and Alt+Enter are its own table's).
+        "ctrl+alt+l": FormatText,
+        "shift+f6": RenameSymbol,
+        "alt+enter": CodeActions,
     }
 
     #: Every command :data:`WORDSTAR` binds, those no key above reaches among

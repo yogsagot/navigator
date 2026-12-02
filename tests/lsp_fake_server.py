@@ -8,6 +8,12 @@ files of the root folder -- and its hover a Markdown fence and a sentence.
 Completion offers every function (a snippet with its parentheses) and every
 other name of three letters or more, or after a ``.`` three methods; a
 call's signature is its ``def`` line's, the parameter by the commas typed.
+Resolving a function's completion in a file without its import adds one at
+the top.  Formatting puts one blank either side of each ``=`` and drops
+trailing blanks; renaming renames every whole-word use in every file; the
+code actions are a quick fix for an ``XXX`` problem (an edit), *Add a TODO
+above* (a command whose edit comes back as ``workspace/applyEdit``) and
+*Upper-case this line* (an edit only once resolved).
 What it is sent is appended, one JSON message a line, to ``$FAKE_LSP_LOG`` when that is set;
 ``$FAKE_LSP_ENCODING`` is the position encoding it chooses (``utf-16``
 unless that says otherwise, and only if the client offered it).
@@ -127,7 +133,8 @@ def completion(texts: dict[str, str], params: dict) -> list[dict]:
         return [{"label": name, "detail": "method", "kind": 2} for name in ("lower", "strip", "upper")]
     known = functions(texts)
     items = [{"label": name, "insertText": f"{name}(${{1:{', '.join(args)}}})", "insertTextFormat": 2,
-              "detail": f"def {name}({', '.join(args)})", "kind": 3, "sortText": f"0{name}"}
+              "detail": f"def {name}({', '.join(args)})", "kind": 3, "sortText": f"0{name}",
+              "data": {"uri": params["textDocument"]["uri"], "name": name}}
              for name, args in sorted(known.items())]
     typing = re.search(r"\w*$", line).group()  # the word being typed is no completion of itself
     words = sorted({word for t in texts.values() for word in re.findall(r"[A-Za-z_]\w{2,}", t)}
@@ -157,6 +164,46 @@ def signature_help(texts: dict[str, str], params: dict) -> dict | None:
     return None
 
 
+def resolve(texts: dict[str, str], item: dict) -> dict:
+    data = item.get("data") or {}
+    name, uri = data.get("name"), data.get("uri")
+    if not name or uri not in texts or re.search(rf"^\s*def\s+{name}\b|import .*\b{name}\b", texts[uri], re.M):
+        return item
+    home = next((u for u, t in texts.items() if re.search(rf"^\s*def\s+{name}\b", t, re.M)), None)
+    if home is None:
+        return item
+    module = Path(unquote(urlparse(home).path)).stem
+    return dict(item, additionalTextEdits=[{"range": {"start": {"line": 0, "character": 0},
+                                                      "end": {"line": 0, "character": 0}},
+                                            "newText": f"from {module} import {name}\n"}])
+
+
+def formatting(text: str, first: int = 0, last: int | None = None) -> list[dict]:
+    edits = []
+    for number, line in enumerate(text.split("\n")):
+        if number < first or (last is not None and number > last):
+            continue
+        tidy = re.sub(r"(?<![=!<>])\s*=\s*(?!=)", " = ", line).rstrip()
+        if tidy != line:
+            edits.append({"range": {"start": {"line": number, "character": 0},
+                                    "end": {"line": number, "character": units(line)}}, "newText": tidy})
+    return edits
+
+
+def code_actions(uri: str, texts: dict[str, str], params: dict) -> list[dict]:
+    actions = []
+    for diagnostic in params["context"]["diagnostics"]:
+        if diagnostic.get("message") == "XXX found":
+            actions.append({"title": "Replace XXX with 0", "kind": "quickfix", "isPreferred": True,
+                            "diagnostics": [diagnostic],
+                            "edit": {"changes": {uri: [{"range": diagnostic["range"], "newText": "0"}]}}})
+    line = params["range"]["start"]["line"]
+    actions.append({"title": "Add a TODO above", "kind": "refactor",
+                    "command": {"title": "Add a TODO above", "command": "fake.todo", "arguments": [uri, line]}})
+    actions.append({"title": "Upper-case this line", "kind": "refactor", "data": {"uri": uri, "line": line}})
+    return actions
+
+
 def main() -> None:
     global encoding
     texts: dict[str, str] = {}
@@ -178,7 +225,11 @@ def main() -> None:
             send({"jsonrpc": "2.0", "id": message["id"], "result": {"capabilities": {
                 "positionEncoding": encoding, "textDocumentSync": {"openClose": True, "change": 1, "save": True},
                 "hoverProvider": True, "definitionProvider": True, "referencesProvider": True,
-                "completionProvider": {"triggerCharacters": ["."]},
+                "completionProvider": {"triggerCharacters": ["."], "resolveProvider": True},
+                "documentFormattingProvider": True, "documentRangeFormattingProvider": True,
+                "renameProvider": {"prepareProvider": True},
+                "codeActionProvider": {"resolveProvider": True},
+                "executeCommandProvider": {"commands": ["fake.todo"]},
                 "signatureHelpProvider": {"triggerCharacters": ["("], "retriggerCharacters": [","]},
             }}})
         elif method == "shutdown":
@@ -215,6 +266,45 @@ def main() -> None:
                 "isIncomplete": False, "items": completion(everything_open | texts, params)}})
         elif method == "textDocument/signatureHelp":
             send({"jsonrpc": "2.0", "id": message["id"], "result": signature_help(everything(texts, root), params)})
+        elif method == "completionItem/resolve":
+            send({"jsonrpc": "2.0", "id": message["id"], "result": resolve(everything(texts, root), params)})
+        elif method == "textDocument/formatting":
+            send({"jsonrpc": "2.0", "id": message["id"], "result": formatting(texts[params["textDocument"]["uri"]])})
+        elif method == "textDocument/rangeFormatting":
+            span = params["range"]
+            send({"jsonrpc": "2.0", "id": message["id"], "result": formatting(
+                texts[params["textDocument"]["uri"]], span["start"]["line"], span["end"]["line"])})
+        elif method == "textDocument/prepareRename":
+            name = word_at(texts, params)
+            line = texts[params["textDocument"]["uri"]].split("\n")[params["position"]["line"]]
+            start = next((m.start() for m in re.finditer(r"\w+", line) if m.group() == name), 0)
+            result = {"range": {"start": {"line": params["position"]["line"], "character": start},
+                                "end": {"line": params["position"]["line"], "character": start + len(name)}},
+                      "placeholder": name} if name and not name[0].isdigit() else None
+            send({"jsonrpc": "2.0", "id": message["id"], "result": result})
+        elif method == "textDocument/rename":
+            name = re.escape(word_at(texts, params))
+            changes: dict[str, list] = {}
+            for place in places(everything(texts, root), rf"\b(?P<name>{name})\b"):
+                changes.setdefault(place["uri"], []).append({"range": place["range"], "newText": params["newName"]})
+            send({"jsonrpc": "2.0", "id": message["id"], "result": {"changes": changes}})
+        elif method == "textDocument/codeAction":
+            uri = params["textDocument"]["uri"]
+            send({"jsonrpc": "2.0", "id": message["id"], "result": code_actions(uri, texts, params)})
+        elif method == "codeAction/resolve":
+            data = params.get("data") or {}
+            line = texts[data["uri"]].split("\n")[data["line"]]
+            send({"jsonrpc": "2.0", "id": message["id"], "result": dict(params, edit={"changes": {data["uri"]: [
+                {"range": {"start": {"line": data["line"], "character": 0},
+                           "end": {"line": data["line"], "character": units(line)}}, "newText": line.upper()}]}})})
+        elif method == "workspace/executeCommand":
+            uri, line = params["arguments"]
+            send({"jsonrpc": "2.0", "id": "apply-1", "method": "workspace/applyEdit", "params": {"edit": {
+                "changes": {uri: [{"range": {"start": {"line": line, "character": 0},
+                                             "end": {"line": line, "character": 0}}, "newText": "# TODO\n"}]}}}})
+            send({"jsonrpc": "2.0", "id": message["id"], "result": None})
+        elif "id" in message and method is None:
+            pass  # an answer to the server's own request (applyEdit): logged above
         elif "id" in message:
             send({"jsonrpc": "2.0", "id": message["id"], "result": None})
 

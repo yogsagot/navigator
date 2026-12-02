@@ -15,7 +15,7 @@ history.  It hears every edit through ``buffer.listeners`` and
 from __future__ import annotations
 
 import asyncio
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 from typing import TYPE_CHECKING, Any, Callable
 
@@ -44,6 +44,9 @@ class Problem:
     message: str
     source: str = ""
     code: str = ""
+    #: The diagnostic as the server sent it, handed back with a code action
+    #: request (its ``data`` especially); its range is not kept up to date.
+    raw: Any = field(default=None, compare=False)
 
     @property
     def kind(self) -> str:
@@ -53,7 +56,7 @@ class Problem:
     def moved(self, kind: str, start: Pos, end: Pos) -> Problem:
         first = shifted(self.start, kind, start, end)
         last = shifted(self.end, kind, start, end, stay=True)
-        return Problem(first, max(first, last), self.severity, self.message, self.source, self.code)
+        return Problem(first, max(first, last), self.severity, self.message, self.source, self.code, self.raw)
 
     def covers(self, line: int, index: int, length: int) -> bool:
         """Whether index *index* of line *line* (*length* long) is in it.  An
@@ -201,7 +204,7 @@ class TextSync:
             severity = ERROR
         code = item.get("code")
         return Problem(start, max(start, end), int(severity), str(item.get("message", "")).strip(),
-                       str(item.get("source") or ""), "" if code is None else str(code))
+                       str(item.get("source") or ""), "" if code is None else str(code), item)
 
     def _set(self, problems: tuple[Problem, ...]) -> None:
         if problems == self.problems:

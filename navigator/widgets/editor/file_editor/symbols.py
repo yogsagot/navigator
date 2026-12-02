@@ -29,7 +29,10 @@ from navigator.lib.editor.lsp.client import ServerError
 from navigator.lib.editor.lsp.requests import Location, hover_text, locations, position
 from navigator.lib.editor.lsp.sync import TextSync
 from navigator.widgets.editor.commands import (
+    CodeActions,
     Complete,
+    FormatText,
+    RenameSymbol,
     FindReferences,
     ParameterInfo,
     GoBack,
@@ -59,7 +62,8 @@ BACK: list[tuple[Path | None, Pos]] = []
 #: Each command, and the capability a server must have said it has to answer it.
 PROVIDERS = {GotoDefinition: "definitionProvider", FindReferences: "referencesProvider",
              SymbolInfo: "hoverProvider", Complete: "completionProvider",
-             ParameterInfo: "signatureHelpProvider"}
+             ParameterInfo: "signatureHelpProvider", FormatText: "documentFormattingProvider",
+             RenameSymbol: "renameProvider", CodeActions: "codeActionProvider"}
 
 
 def _same(one: Path | None, other: Path | None) -> bool:
@@ -120,11 +124,18 @@ class Symbols(_Base):
         sync = self._ready()
         if sync is None:
             return None
-        sync.flush()  # the server answers about the text as it is now
         line = self.line
         params = position(sync.uri, self.document.lines[line], line, self._pos().index, sync.client.encoding)
         if extra:
             params.update(extra)
+        return await self._request(method, params, quiet=quiet)
+
+    async def _request(self, method: str, params: Any, *, quiet: bool = False) -> tuple[TextSync, Any] | None:
+        """:meth:`_ask` with *params* of its own: the server's answer, or None."""
+        sync = self._ready()
+        if sync is None:
+            return None
+        sync.flush()  # the server answers about the text as it is now
         try:
             return sync, await asyncio.wait_for(sync.client.request(method, params), REQUEST_TIMEOUT)
         except (ServerError, ConnectionError, asyncio.TimeoutError) as error:

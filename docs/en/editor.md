@@ -175,6 +175,13 @@ The server also knows the names in the text: where each is defined, where it is 
 | `Ctrl+Shift+I` | What the server says about the name at the cursor -- its type, its documentation -- beside it, until the next key |
 | `Ctrl+Space` | The names that can go at the cursor, in a box under it; typing narrows the list, `Enter` puts the chosen one in place of the name begun. A single one goes in at once |
 | `Ctrl+Shift+Space` | The call the cursor is in: its parameters, the one being typed set apart |
+| `Ctrl+Alt+L` | Lay the text out as the server does: indents, blanks, line breaks. With a block marked, only its lines, if the server can |
+| `Shift+F6` | Rename the name at the cursor: it asks for the new name, then changes it everywhere it is used |
+| `Alt+Enter` | What the server offers to do here -- fix the problem under the cursor, tidy the imports -- in a box; choose one to do it |
+
+What these change is changed in the editor, never straight on the disk: a file the change reaches that is not open
+is opened in a window of its own, the text changed and left unsaved, so you can look at it and save it -- or undo
+it there, one step for each file. A completion that needs an import brings it too, in the same undo step.
 
 Some of it comes by itself as you type: after a `.` the box of names opens, and after a `(` the call's parameters
 show beside the cursor and follow you from one to the next as you type the commas -- which characters do this is

@@ -10,7 +10,7 @@ editor shows -- lines of plain text, and places in files.
 from __future__ import annotations
 
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
@@ -159,6 +159,16 @@ class Completion:
     start: tuple[int, int] | None = None
     key: str = ""
     match: str = ""
+    #: Edits elsewhere in the text that come with it -- an import -- and the
+    #: item as the server sent it, for ``completionItem/resolve``.
+    extra: tuple[TextEdit, ...] = ()
+    item: Any = field(default=None, compare=False)
+
+
+def _text(item: dict[str, Any], key: str, default: str) -> str:
+    """*item*'s *key* if it is a string, else *default*."""
+    value = item.get(key)
+    return value if isinstance(value, str) else default
 
 
 def completions(result: Any) -> list[Completion]:
@@ -182,16 +192,17 @@ def completions(result: Any) -> list[Completion]:
                 except (KeyError, TypeError, ValueError):
                     start = None
         else:
-            text = item.get("insertText") if isinstance(item.get("insertText"), str) else label
+            text = _text(item, "insertText", label)
         if item.get("insertTextFormat") == 2:
             text = plain_snippet(text)
         if label in seen:
             continue
         seen.add(label)
-        detail = item.get("detail") if isinstance(item.get("detail"), str) else ""
-        key = item.get("sortText") if isinstance(item.get("sortText"), str) else label
-        match = item.get("filterText") if isinstance(item.get("filterText"), str) else label
-        found.append(Completion(label, text, " ".join(detail.split()), start, key, match))
+        detail = _text(item, "detail", "")
+        key = _text(item, "sortText", label)
+        match = _text(item, "filterText", label)
+        found.append(Completion(label, text, " ".join(detail.split()), start, key, match,
+                                tuple(text_edits(item.get("additionalTextEdits"))), item))
     found.sort(key=lambda completion: (completion.key, completion.label))
     return found
 
@@ -224,7 +235,8 @@ def signature(result: Any, encoding: str = "utf-16") -> tuple[str, tuple[int, in
         return "", None, ""
     label = chosen["label"]
     parameter = chosen.get("activeParameter", result.get("activeParameter"))
-    parameters = chosen.get("parameters") if isinstance(chosen.get("parameters"), list) else []
+    listed = chosen.get("parameters")
+    parameters: list[Any] = listed if isinstance(listed, list) else []
     span = None
     if isinstance(parameter, int) and 0 <= parameter < len(parameters) and isinstance(parameters[parameter], dict):
         name = parameters[parameter].get("label")
@@ -238,3 +250,95 @@ def signature(result: Any, encoding: str = "utf-16") -> tuple[str, tuple[int, in
     documentation = _marked(chosen.get("documentation"))
     first = next((line for line in _plain(documentation) if line.strip()), "")
     return label, span, first
+
+
+# -- edits ------------------------------------------------------------------------------
+
+
+@dataclass(frozen=True)
+class TextEdit:
+    """A ``TextEdit``: from *start* to *end* -- ``(line, character)`` in the
+    server's encoding -- replaced by *text*."""
+
+    start: tuple[int, int]
+    end: tuple[int, int]
+    text: str
+
+
+def _point(where: Any) -> tuple[int, int]:
+    return max(0, int(where["line"])), max(0, int(where["character"]))
+
+
+def text_edits(items: Any) -> list[TextEdit]:
+    """A ``TextEdit[]`` (or ``AnnotatedTextEdit[]``) in the server's order;
+    an item that is not one is left out."""
+    found: list[TextEdit] = []
+    for item in items if isinstance(items, list) else ():
+        try:
+            span = item["range"]
+            text = item["newText"]
+            if isinstance(text, str):
+                found.append(TextEdit(_point(span["start"]), _point(span["end"]), text))
+        except (KeyError, TypeError, ValueError):
+            continue
+    return found
+
+
+def workspace_edit(edit: Any) -> tuple[dict[Path, list[TextEdit]], int]:
+    """A ``WorkspaceEdit`` as each local file's edits, in order of first
+    mention, and how many of its changes cannot be made here -- a file to
+    create, rename or delete, or one that is not a local file."""
+    found: dict[Path, list[TextEdit]] = {}
+    skipped = 0
+    if not isinstance(edit, dict):
+        return found, skipped
+    changes = edit.get("documentChanges")
+    if isinstance(changes, list):
+        for change in changes:
+            if not isinstance(change, dict) or "kind" in change:
+                skipped += 1  # create, rename or delete: a file operation
+                continue
+            document = change.get("textDocument")
+            path = protocol.path_of(document.get("uri", "")) if isinstance(document, dict) else None
+            if path is None:
+                skipped += 1
+                continue
+            found.setdefault(path, []).extend(text_edits(change.get("edits")))
+    elif isinstance(edit.get("changes"), dict):
+        for uri, edits in edit["changes"].items():
+            path = protocol.path_of(uri) if isinstance(uri, str) else None
+            if path is None:
+                skipped += 1
+                continue
+            found.setdefault(path, []).extend(text_edits(edits))
+    return {path: edits for path, edits in found.items() if edits}, skipped
+
+
+@dataclass(frozen=True)
+class Action:
+    """A code action -- or a bare ``Command`` -- the server offered: its title,
+    the edit it makes and the command it runs (either may be None), and the
+    whole item, for ``codeAction/resolve``."""
+
+    title: str
+    edit: Any = None
+    command: Any = None
+    preferred: bool = False
+    item: Any = None
+
+
+def code_actions(result: Any) -> list[Action]:
+    """A ``(Command | CodeAction)[]`` as :class:`Action`\\ s, preferred ones
+    first, those the server marks ``disabled`` left out."""
+    found: list[Action] = []
+    for item in result if isinstance(result, list) else ():
+        if not isinstance(item, dict) or not isinstance(item.get("title"), str) or item.get("disabled"):
+            continue
+        if isinstance(item.get("command"), str):
+            # A bare ``Command``: its own fields are the command.
+            found.append(Action(item["title"], None, item, False, item))
+            continue
+        found.append(Action(item["title"], item.get("edit"), item.get("command"),
+                            bool(item.get("isPreferred")), item))
+    found.sort(key=lambda action: not action.preferred)
+    return found
