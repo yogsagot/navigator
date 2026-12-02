@@ -427,6 +427,7 @@ class FileEditor(ContextMenuHost, Widget):
     format_text: str
     info_text: str
     _goal: int | None
+    _laid_size: _Any
     _half_mark: tuple[Any, bool] | None
     _anchor: Pos | None
     _pen: int | None
