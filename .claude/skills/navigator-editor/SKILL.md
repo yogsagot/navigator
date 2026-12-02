@@ -673,10 +673,27 @@ character it stands on, at a line's end the cell past it) -- no theme slot; a ma
 `::note`, so only with *Line numbers*; `tooltip_at` over a problem says it. `NextProblem`/`PreviousProblem`
 (Alt+Down/Alt+Up, the diff window's keys; round the ends; the message as a toast) and `ShowProblems` (a
 `PopupMenu` of `GotoProblem(index=)` entries, as many as the screen holds from the cursor's line) on Editor >
-Search; all four refused with *The language server has reported no problems*. Only local files: a window on a
+Search > Language server; all four refused with *The language server has reported no problems*. Only local files: a window on a
 `UseFile` copy (`EditWindow.use_set`) is never opened on a server, which would take the temporary name and folder. Tests: `tests/test_editor_lsp.py`
 with `tests/lsp_fake_server.py` (`XXX` an error, `TODO` a warning; `$FAKE_LSP_LOG`, `$FAKE_LSP_ENCODING`).
-Still to come: hover, definition, completion, formatting, rename, code actions.
+**Phase 2, a name's answers** (`file_editor/symbols.py`, the `Symbols` mixin; parsing in `lsp/requests.py`):
+`GotoDefinition` F12, `FindReferences` Shift+F12, `GoBack` Ctrl+Alt+Left (JetBrains'; Alt+Left is
+`BracketPair`), `SymbolInfo` Ctrl+Shift+I (Ctrl+Q is the WordStar presets' chord; kitty protocol only, so the
+menu). All seven LSP entries are a submenu, Editor > Search > *Language server* (`edit_menu_language_server`) --
+the Search box would otherwise pass 25 rows. Each handler spawns `_ask(method)`: `sync.flush()` first, then
+`client.request` under `REQUEST_TIMEOUT`, a failure toasted. `requests.locations` takes `Location`,
+`Location[]` and `LocationLink[]` (non-`file:` URIs dropped, duplicates once); `requests.hover_text` makes
+`MarkupContent`/`MarkedString[]` plain (fences dropped, `---` a blank, `\` escapes undone, `HOVER_LINES`).
+A place's character is made an index only once its file is in an editor (`go_to_location`, the answering
+server's encoding). `_editor_for(path)`: this editor, a window already on the file (`desktop.activate`, names
+compared by `normpath`, no disk), or `open_editor`. `BACK` is one module-level history for the desktop
+(`BACK_LIMIT`), pushed before a jump. Several definitions, and every reference, go to `_choose_location`: a
+`PopupMenu` of `GotoLocation(index=)` over `_offered`, `path:line:col  text` relative to the server's root, the
+lines from an open editor or read on a thread (`_read_lines`). Hover goes through navkit's tooltip:
+`_hover` holds it for the cursor and `revision` it was asked at, `Language.tooltip_at` answers it at the
+cursor cell, and `app.show_focus_tooltip()` puts it up -- gone at the next key, as any tooltip. Refusals
+(`symbol_refusal`): no ready server, the capability not offered (`client.offers`), nothing to go back to.
+Still to come: completion, formatting, rename, code actions.
 
 ## Projects
 

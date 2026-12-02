@@ -806,6 +806,45 @@ class ShowProblems(Command):
     title = "Problems"
 
 
+class GotoDefinition(Command):
+    """Editor > Search > Language server > *Go to definition*, F12: where the
+    language server says the name at the cursor is defined -- in this text or
+    another file, opened in an editor; several, a box to choose from."""
+
+    title = "Go to definition"
+
+
+class FindReferences(Command):
+    """Editor > Search > Language server > *Find references...*, Shift+F12:
+    every place the language server says the name at the cursor is used, in a
+    box; the one chosen is gone to."""
+
+    title = "Find references"
+
+
+class GoBack(Command):
+    """Editor > Search > Language server > *Go back*, Ctrl+Alt+Left: to where
+    the cursor was before the last *Go to definition* or reference taken."""
+
+    title = "Go back"
+
+
+class SymbolInfo(Command):
+    """Editor > Search > Language server > *Symbol info*, Ctrl+Shift+I: what
+    the language server says about the name at the cursor (``hover``), beside
+    it until the next key."""
+
+    title = "Symbol info"
+
+
+@dataclass(frozen=True, slots=True)
+class GotoLocation(Command):
+    """The place *index* of those a definition or references box offers
+    (``FileEditor._offered``)."""
+
+    index: int = 0
+
+
 @dataclass(frozen=True, slots=True)
 class GotoProblem(Command):
     """The cursor to problem *index* (``FileEditor.problems``): an entry of the

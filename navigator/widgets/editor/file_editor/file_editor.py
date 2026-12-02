@@ -44,6 +44,10 @@ from navml.widgets.dialog.static_text import StaticText
 from navml.widgets.menu.context_menu import ContextMenuHost
 
 from navigator.widgets.editor.commands import (
+    FindReferences,
+    GoBack,
+    GotoDefinition,
+    SymbolInfo,
     NextProblem,
     PreviousProblem,
     ShowProblems,
@@ -156,10 +160,11 @@ from navigator.widgets.editor.file_editor.mouse import Mouse
 from navigator.widgets.editor.file_editor.search import Search
 from navigator.widgets.editor.file_editor.painting import Painting
 from navigator.widgets.editor.file_editor.language import Language
+from navigator.widgets.editor.file_editor.symbols import Symbols
 
 
 class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Search, Painting, Language,
-                 ContextMenuHost, Widget):
+                 Symbols, ContextMenuHost, Widget):
     """The inside of an editor window: a text, its cursor, and the keys that edit it."""
 
     #: Kept left to right on a right-to-left screen (``Widget.mirrors``):
@@ -322,6 +327,14 @@ class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Sea
         # for its next and previous difference.
         "alt+down": NextProblem,
         "alt+up": PreviousProblem,
+        # And its answers about a name: VS Code's F12 and Shift+F12, JetBrains'
+        # Ctrl+Alt+Left for back; Ctrl+Shift+I, *info* (Ctrl+Q being the
+        # WordStar presets' chord), needs the kitty protocol -- the menu
+        # reaches it anywhere.
+        "f12": GotoDefinition,
+        "shift+f12": FindReferences,
+        "ctrl+alt+left": GoBack,
+        "ctrl+shift+i": SymbolInfo,
     }
 
     #: Every command :data:`WORDSTAR` binds, those no key above reaches among
@@ -488,6 +501,10 @@ class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Sea
         self.language_server = SETTINGS.editor.language_servers
         #: The buffer and file a server is being looked up for, else None.
         self._language_wanted: tuple[Any, Path] | None = None
+        #: The last *Symbol info*: the cursor and revision it was asked at, and its text.
+        self._hover: tuple[int, int, int, str] | None = None
+        #: The places the last definition or references box offered, and their encoding.
+        self._offered: tuple[list[Any], str] | None = None
         #: Each line's rows, by its text, the width and the tab size.
         self._wrap_cache: dict[tuple[str, int, int], list[tuple[int, int]]] = {}
         self.settle_modes()
@@ -869,6 +886,9 @@ class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Sea
             return tr("Not with soft wrap")
         if isinstance(command, SwitchSoftWrap) and self.vertical_blocks:
             return tr("Not with column blocks")
+        symbol = self.symbol_refusal(command)
+        if symbol is not None:
+            return symbol
         if isinstance(command, (NextProblem, PreviousProblem, ShowProblems, GotoProblem)):
             self.problems_seen
             return "" if self.problems else tr("The language server has reported no problems")

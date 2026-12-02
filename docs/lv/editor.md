@@ -162,13 +162,20 @@ tekstā ir nepareizi, kamēr to raksta. Kad *Editor > Options > Language server*
 serverī, kas paredzēts tā faila veidam, sūta tam to, ko rakstāt, un pasvītro to, ko serveris ziņo. Kad ieslēgti arī
 *Line numbers*, atzīme blakus numuram parāda, kas rindā ir: kļūda, brīdinājums vai piezīme.
 
+Serveris zina arī tekstā esošos nosaukumus: kur katrs ir definēts, kur tas lietots un kas tas ir.
+
 | Taustiņš | Ko tas dara |
 |---|---|
 | `Alt+Down` | Pāriet uz nākamo problēmu, no beigām atkal uz pirmo; tās ziņojums uz brīdi parādās |
 | `Alt+Up` | Pāriet uz iepriekšējo |
-| *Editor > Search > Problems...* | Visas problēmas lodziņā; izvēlieties vienu, lai pārietu uz to |
+| `F12` | Pāriet uz vietu, kur definēts nosaukums pie kursora, atverot tā failu, ja tas ir cits; vairākas vietas piedāvā lodziņā |
+| `Shift+F12` | Katra vieta, kur lietots nosaukums pie kursora, lodziņā; izvēlieties vienu, lai pārietu uz to |
+| `Ctrl+Alt+Left` | Atpakaļ uz vietu, no kuras pēdējo reizi pārgāja ar `F12` vai uz atsauci; vēlreiz -- uz iepriekšējo |
+| `Ctrl+Shift+I` | Ko serveris saka par nosaukumu pie kursora -- tā tips, dokumentācija -- blakus tam, līdz nākamajam taustiņam |
 
-Arī peles turēšana virs pasvītrota vārda parāda tā ziņojumu.
+Tie visi ir *Editor > Search > Language server*, kopā ar *Problems...*, kas parāda visas problēmas lodziņā, lai
+izvēlētos vienu. Arī peles turēšana virs pasvītrota vārda parāda tā ziņojumu. `Ctrl+Shift+I` Navigator sasniedz
+tikai terminālī, kas runā kitty tastatūras protokolu; citur izmantojiet izvēlni.
 
 Jaunam redaktoram šī opcija ir izslēgta; `language_servers = yes` faila `navigator.ini` sadaļā `[editor]` to ieslēdz
 visiem. Kurš serveris darbojas kuram failam, nosaka `lsp.ini` blakus `navigator.ini`, ko atver *Options > Language

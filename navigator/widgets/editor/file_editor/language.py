@@ -224,7 +224,11 @@ class Language(_Base):
     # -- what is said on hovering ------------------------------------------------------------
 
     def tooltip_at(self, x: int, y: int) -> str:
-        """Over a problem, what the server said of it."""
+        """At the cursor, the last *Symbol info* asked there; over a problem,
+        what the server said of it."""
+        hover = self.hover_here()
+        if hover and self.cursor_position() == (x, y):
+            return hover
         if self.problems and 0 <= y < len(self.visible_rows()):
             line, col = self.cell_at(x, y)
             if 0 <= line < len(self.document):

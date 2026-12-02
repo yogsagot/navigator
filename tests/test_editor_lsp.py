@@ -422,3 +422,150 @@ def test_views_share_the_text_on_the_server_and_the_last_to_close_closes_it(plac
     # Navigator then stops the server.
     assert "textDocument/didClose" not in methods(log)
     assert methods(log)[-2:] == ["shutdown", "exit"]
+
+
+# -- phase 2: hover, definition, references -----------------------------------------------
+
+from navigator.lib.editor.lsp import requests  # noqa: E402
+from navigator.widgets.editor.commands import FindReferences, GoBack, GotoDefinition, SymbolInfo  # noqa: E402
+from navigator.widgets.editor.file_editor import symbols  # noqa: E402
+
+
+@pytest.fixture(autouse=True)
+def _no_history():
+    symbols.BACK.clear()
+    yield
+    symbols.BACK.clear()
+
+
+def test_hover_markdown_is_made_plain_text():
+    text = requests.hover_text({"contents": {"kind": "markdown",
+                                             "value": "```python\ndef f(x)\n```\n---\nAdds \\*one\\*.\n\n\n"}})
+    assert text == "def f(x)\n\nAdds *one*."
+    assert requests.hover_text({"contents": ["first", {"language": "c", "value": "int x"}]}) == "first\n\nint x"
+    assert requests.hover_text(None) == ""
+    many = requests.hover_text({"contents": "\n".join(str(n) for n in range(100))})
+    assert len(many.split("\n")) == requests.HOVER_LINES and many.endswith("…")
+
+
+def test_every_shape_of_location_is_read_and_others_skipped(tmp_path):
+    uri = protocol.uri_of(tmp_path / "a.py")
+    span = {"start": {"line": 3, "character": 4}, "end": {"line": 3, "character": 9}}
+    assert requests.locations({"uri": uri, "range": span}) == [requests.Location(tmp_path / "a.py", 3, 4)]
+    assert requests.locations([
+        {"targetUri": uri, "targetRange": span, "targetSelectionRange": span},
+        {"uri": uri, "range": span},  # the same place again
+        {"uri": "jdt://contents/x", "range": span},
+        "nonsense",
+    ]) == [requests.Location(tmp_path / "a.py", 3, 4)]
+    assert requests.locations(None) == []
+
+
+@pytest.fixture
+def code(place):
+    (place / "lib.py").write_text("def helper():\n    return 1\n")
+    (place / "main.py").write_text("from lib import helper\n\nvalue = helper()\nprint(value)\n")
+    return place
+
+
+READY = Until(lambda app: editor(app).buffer.language is not None
+              and editor(app).buffer.language.client.state == "ready", timeout=10.0)
+
+
+def at(line, index):
+    def put(app):
+        ed = editor(app)
+        ed.focus()
+        ed._go(Pos(line, index))
+    return put
+
+
+def place_of(app):
+    ed = editor(app)
+    return (ed.path.name, ed.line, ed.col)
+
+
+def test_f12_goes_to_a_definition_in_the_same_text_and_back(code):
+    app = navigator(code)
+    seen = {}
+    run_app(app, [editing(code / "main.py"), IDLE, READY, at(3, 7),
+                  KeyEvent("f12"), IDLE, Until(lambda a: editor(a).line == 2, timeout=5.0),
+                  lambda a: seen.update(there=place_of(a)),
+                  KeyEvent("left", ctrl=True, alt=True), IDLE,
+                  lambda a: seen.update(back=place_of(a))])
+    assert seen["there"] == ("main.py", 2, 0)
+    assert seen["back"] == ("main.py", 3, 7)
+
+
+def test_f12_opens_the_file_a_definition_is_in(code):
+    app = navigator(code)
+    seen = {}
+    run_app(app, [editing(code / "main.py"), IDLE, READY, at(2, 9),
+                  KeyEvent("f12"), IDLE, Until(lambda a: editor(a).path.name == "lib.py", timeout=5.0), IDLE,
+                  lambda a: seen.update(there=place_of(a)),
+                  KeyEvent("left", ctrl=True, alt=True), IDLE,
+                  Until(lambda a: editor(a).path.name == "main.py", timeout=5.0),
+                  lambda a: seen.update(back=place_of(a))])
+    assert seen["there"] == ("lib.py", 0, 4)
+    assert seen["back"] == ("main.py", 2, 9)
+
+
+def test_shift_f12_offers_every_use_and_goes_to_the_one_chosen(code):
+    from navml.widgets.menu.popup_menu import PopupMenu
+
+    app = navigator(code)
+    seen = {}
+
+    def look(app):
+        seen["items"] = [item.text for item in app.modal.menu.children]
+
+    run_app(app, [editing(code / "main.py"), IDLE, READY, at(2, 9),
+                  KeyEvent("f12", shift=True), Until(lambda a: isinstance(a.modal, PopupMenu), timeout=5.0), look,
+                  KeyEvent("enter"), IDLE, Until(lambda a: editor(a).path.name == "lib.py", timeout=5.0),
+                  lambda a: seen.update(there=place_of(a))])
+    assert seen["items"] == [
+        "lib.py:1:5  def helper():",
+        "main.py:1:17  from lib import helper",
+        "main.py:3:9  value = helper()",
+    ]
+    assert seen["there"] == ("lib.py", 0, 4)
+
+
+def test_symbol_info_shows_what_the_server_says_beside_the_cursor(code):
+    app = navigator(code)
+    seen = {}
+    run_app(app, [editing(code / "main.py"), IDLE, READY, at(2, 9),
+                  lambda a: a.spawn(a.run_command(SymbolInfo(), editor(a))),
+                  Until(lambda a: a._tooltip is not None, timeout=5.0),
+                  lambda a: seen.update(text=str(a._tooltip.text)),
+                  KeyEvent("right"),
+                  lambda a: seen.update(after=a._tooltip, hover=editor(a).hover_here())])
+    assert seen["text"] == "helper\n\nThe name *helper*."
+    assert seen["after"] is None and seen["hover"] == ""
+
+
+def test_nothing_found_is_said(code):
+    said = []
+    app = navigator(code)
+
+    def watch(app):
+        original = app.shell.toast
+        app.shell.toast = lambda text, **k: said.append(text) or original(text, **k)
+
+    run_app(app, [watch, editing(code / "main.py"), IDLE, READY, at(3, 0),
+                  KeyEvent("f12"), Until(lambda a: said, timeout=5.0)])
+    assert said == ["No definition found"]
+
+
+def test_without_a_server_the_commands_say_why(code):
+    SETTINGS.editor.language_servers = False
+    app = navigator(code)
+    seen = {}
+    run_app(app, [editing(code / "main.py"), IDLE,
+                  lambda a: seen.update(
+                      definition=editor(a).refusal(GotoDefinition()),
+                      references=a.command_enabled(FindReferences(), editor(a)),
+                      back=editor(a).refusal(GoBack()))])
+    assert seen["definition"] == "This text is not open on a language server"
+    assert seen["references"] is False
+    assert seen["back"] == "Nothing to go back to"

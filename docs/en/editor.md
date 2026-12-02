@@ -163,13 +163,20 @@ says what is wrong with a text while it is being written. With *Editor > Options
 opens the text on the server for its kind of file, sends it what you type, and underlines what the server reports.
 With *Line numbers* on, a mark beside the number shows the line: an error, a warning, or a note.
 
+The server also knows the names in the text: where each is defined, where it is used, and what it is.
+
 | Key | What it does |
 |---|---|
 | `Alt+Down` | Go to the next problem, round to the first; its message shows in passing |
 | `Alt+Up` | Go to the one before |
-| *Editor > Search > Problems...* | All of them in a box; choose one to go to it |
+| `F12` | Go to where the name at the cursor is defined, opening its file if it is another; several places are offered in a box |
+| `Shift+F12` | Every place the name at the cursor is used, in a box; choose one to go to it |
+| `Ctrl+Alt+Left` | Go back to where the last `F12` or reference was taken from; again for the one before |
+| `Ctrl+Shift+I` | What the server says about the name at the cursor -- its type, its documentation -- beside it, until the next key |
 
-Resting the mouse on an underlined word shows its message too.
+All of them are on *Editor > Search > Language server*, with *Problems...*, which lists every problem in a box to
+choose one from. Resting the mouse on an underlined word shows its message too. `Ctrl+Shift+I` reaches Navigator
+only in a terminal that speaks the kitty keyboard protocol; elsewhere use the menu.
 
 The option is off for a new editor; `language_servers = yes` in `navigator.ini`'s `[editor]` section turns it on for
 every one. Which server runs for which file is `lsp.ini`, beside `navigator.ini`, which *Options > Language

@@ -133,6 +133,9 @@ class LanguageClient:
                 "textDocument": {
                     "synchronization": {"dynamicRegistration": False, "didSave": True},
                     "publishDiagnostics": {"relatedInformation": False, "versionSupport": True},
+                    "hover": {"dynamicRegistration": False, "contentFormat": ["plaintext", "markdown"]},
+                    "definition": {"dynamicRegistration": False, "linkSupport": True},
+                    "references": {"dynamicRegistration": False},
                 },
                 "workspace": {"workspaceFolders": True, "configuration": True},
                 "window": {"workDoneProgress": False},
@@ -273,6 +276,12 @@ class LanguageClient:
         self._write(protocol.encode(reply))
 
     # -- what the server takes ---------------------------------------------------------
+
+    def offers(self, provider: str) -> bool:
+        """Whether the server said it answers *provider* (``hoverProvider``,
+        ``definitionProvider``...): ``true`` or an options object."""
+        value = self.capabilities.get(provider)
+        return value is not None and value is not False
 
     @property
     def change_kind(self) -> int:
