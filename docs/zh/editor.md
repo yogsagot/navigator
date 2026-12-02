@@ -132,6 +132,34 @@ right_margin = 72
 
 ![编辑器打开 Markdown 文件：左边是文本，右边是渲染后的同一笔记](shots/editor-preview.svg)
 
+## 语言服务器
+
+语言服务器是一个理解某种语言（Python、C、Rust、Go、TypeScript 等）的程序，它在文本编写过程中指出其中的错误。打开 *编辑器 > 选项 > 语言服务器* 后，编辑器会在对应该类文件的服务器上打开文本，把你输入的内容发送给它，并为服务器报告的问题加下划线。打开 *行号* 时，行号旁的标记表明该行有错误、警告或提示。
+
+| 按键 | 作用 |
+|---|---|
+| `Alt+Down` | 转到下一个问题，到末尾后回到第一个；顺便显示其消息 |
+| `Alt+Up` | 转到上一个问题 |
+| *编辑器 > 搜索 > 问题列表...* | 在一个框中列出全部问题；选择一个即转到该处 |
+
+鼠标停留在带下划线的词上也会显示其消息。
+
+新编辑器默认关闭此选项；在 `navigator.ini` 的 `[editor]` 节中写入 `language_servers = yes` 会为每个编辑器打开它。哪个文件运行哪个服务器由 `navigator.ini` 旁边的 `lsp.ini` 决定，*选项 > 编辑语言服务器文件* 会打开它：
+
+```ini
+[*.py;*.pyi]
+command = pylsp
+language = python
+roots = pyproject.toml;setup.py;.git
+```
+
+- 每个节是一个[文件掩码](panels.md#文件掩码)；第一个与文件匹配的节选择服务器。
+- `command` 是服务器的命令行。为空或为 `none` 表示这些文件不使用服务器。
+- `language` 是服务器所知的语言名称。
+- `roots` 列出标记项目顶层文件夹的文件或文件夹，从文件所在的文件夹向上查找。每个项目只启动一个服务器，由其中所有文件共用，并在最后一个文件关闭一分钟后停止。
+
+该文件列出了常用的服务器：`pylsp`、`clangd`、`rust-analyzer`、`gopls`、`typescript-language-server`、`bash-language-server`、`lua-language-server` 和 `jdtls`。它们不属于 Navigator：请安装你需要的。未安装的服务器只在某个文件第一次需要它时提示一次。只有磁盘上的文件才会在服务器上打开；远程驱动器上或归档中的文件照旧编辑。
+
 ## 项目
 
 ![一个项目：左边是文件夹的树，两个文件在标签页中，显示第二个的文本](shots/project.svg)

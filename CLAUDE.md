@@ -62,6 +62,9 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
 - The `docker`, `podman` and `adb` commands, when installed, are the container and device drives' (`navigator-drives`);
   a missing one greys its Utilities > Link and Remote shell entries with the command to install. `rclone`, when
   installed, is the rclone drive's; without it Utilities > Link > rclone remote is greyed
+- A language server (`pylsp`, `clangd`, `rust-analyzer`...), when installed and named in `lsp.ini`, is what the
+  editor's Editor > Options > *Language server* talks to over stdio (`navigator/lib/editor/lsp/`, off by default;
+  `navigator-editor`, *Language servers*)
 - GnuPG's `gpg` and `age` (with `age-plugin-batchpass` when there) are File > Encoding > Encryption's programs
   (`navigator/lib/file_ops/encrypt.py`); a missing one is greyed with the package to install (`navigator-file-ops`)
 - Four optional extras, each greyed out with what to install when missing: `navigator-fm[sftp]` (paramiko),

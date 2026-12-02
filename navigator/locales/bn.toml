@@ -131,7 +131,7 @@ flag = "BD"
 "Save ~a~s..." = "এভাবে সংরক্ষণ(~A~)..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "সব সংরক্ষণ(~L~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
 "New ~v~iew" = "নতুন দৃশ্য(~V~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "এই লেখায় আরেকটি উইন্ডো খুলুন"
@@ -169,215 +169,231 @@ flag = "BD"
 "~M~atching bracket" = "মিলে যাওয়া বন্ধনী(~M~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:336
 "Jump to the bracket that pairs with the one at the cursor" = "কার্সরের বন্ধনীর জোড়া বন্ধনীতে লাফ দিন"
+# navigator/widgets/editor/edit_window/edit_window.nml:339
+"Ne~x~t problem" = "পরের সমস্যা(~X~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:340
+"Go to the next thing the language server reported" = "ল্যাঙ্গুয়েজ সার্ভার যা জানিয়েছে তার পরেরটিতে যান"
 # navigator/widgets/editor/edit_window/edit_window.nml:341
-"Pla~c~e marker" = "চিহ্ন বসান(~C~)"
+"~P~revious problem" = "আগের সমস্যা(~P~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:342
+"Go to the thing the language server reported before the cursor" = "ল্যাঙ্গুয়েজ সার্ভার কার্সরের আগে যা জানিয়েছে সেখানে যান"
 # navigator/widgets/editor/edit_window/edit_window.nml:343
-"Keep the cursor's place as one of nine markers" = "কার্সরের স্থান নয়টি চিহ্নের একটি হিসেবে রাখুন"
-# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
-"Marker ~1~" = "চিহ্ন 1(~1~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Keep the cursor's place as marker 1" = "কার্সরের স্থান চিহ্ন 1 হিসেবে রাখুন"
-# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
-"Marker ~2~" = "চিহ্ন 2(~2~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:347
-"Keep the cursor's place as marker 2" = "কার্সরের স্থান চিহ্ন 2 হিসেবে রাখুন"
-# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
-"Marker ~3~" = "চিহ্ন 3(~3~)"
+"Probl~e~ms..." = "সমস্যাগুলি(~E~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:344
+"Everything the language server reported, to choose one to go to" = "ল্যাঙ্গুয়েজ সার্ভার যা কিছু জানিয়েছে, যেখানে যাবেন তা বেছে নিতে"
 # navigator/widgets/editor/edit_window/edit_window.nml:349
-"Keep the cursor's place as marker 3" = "কার্সরের স্থান চিহ্ন 3 হিসেবে রাখুন"
-# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
-"Marker ~4~" = "চিহ্ন 4(~4~)"
+"Pla~c~e marker" = "চিহ্ন বসান(~C~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:351
-"Keep the cursor's place as marker 4" = "কার্সরের স্থান চিহ্ন 4 হিসেবে রাখুন"
+"Keep the cursor's place as one of nine markers" = "কার্সরের স্থান নয়টি চিহ্নের একটি হিসেবে রাখুন"
 # navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
-"Marker ~5~" = "চিহ্ন 5(~5~)"
+"Marker ~1~" = "চিহ্ন 1(~1~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:353
-"Keep the cursor's place as marker 5" = "কার্সরের স্থান চিহ্ন 5 হিসেবে রাখুন"
+"Keep the cursor's place as marker 1" = "কার্সরের স্থান চিহ্ন 1 হিসেবে রাখুন"
 # navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
-"Marker ~6~" = "চিহ্ন 6(~6~)"
+"Marker ~2~" = "চিহ্ন 2(~2~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:355
-"Keep the cursor's place as marker 6" = "কার্সরের স্থান চিহ্ন 6 হিসেবে রাখুন"
+"Keep the cursor's place as marker 2" = "কার্সরের স্থান চিহ্ন 2 হিসেবে রাখুন"
 # navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
-"Marker ~7~" = "চিহ্ন 7(~7~)"
+"Marker ~3~" = "চিহ্ন 3(~3~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:357
-"Keep the cursor's place as marker 7" = "কার্সরের স্থান চিহ্ন 7 হিসেবে রাখুন"
+"Keep the cursor's place as marker 3" = "কার্সরের স্থান চিহ্ন 3 হিসেবে রাখুন"
 # navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
-"Marker ~8~" = "চিহ্ন 8(~8~)"
+"Marker ~4~" = "চিহ্ন 4(~4~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
-"Keep the cursor's place as marker 8" = "কার্সরের স্থান চিহ্ন 8 হিসেবে রাখুন"
+"Keep the cursor's place as marker 4" = "কার্সরের স্থান চিহ্ন 4 হিসেবে রাখুন"
 # navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
-"Marker ~9~" = "চিহ্ন 9(~9~)"
+"Marker ~5~" = "চিহ্ন 5(~5~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:361
+"Keep the cursor's place as marker 5" = "কার্সরের স্থান চিহ্ন 5 হিসেবে রাখুন"
+# navigator/widgets/editor/edit_window/edit_window.nml:362, navigator/widgets/editor/edit_window/edit_window.nml:383
+"Marker ~6~" = "চিহ্ন 6(~6~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:363
+"Keep the cursor's place as marker 6" = "কার্সরের স্থান চিহ্ন 6 হিসেবে রাখুন"
+# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:385
+"Marker ~7~" = "চিহ্ন 7(~7~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:365
+"Keep the cursor's place as marker 7" = "কার্সরের স্থান চিহ্ন 7 হিসেবে রাখুন"
+# navigator/widgets/editor/edit_window/edit_window.nml:366, navigator/widgets/editor/edit_window/edit_window.nml:387
+"Marker ~8~" = "চিহ্ন 8(~8~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:367
+"Keep the cursor's place as marker 8" = "কার্সরের স্থান চিহ্ন 8 হিসেবে রাখুন"
+# navigator/widgets/editor/edit_window/edit_window.nml:368, navigator/widgets/editor/edit_window/edit_window.nml:389
+"Marker ~9~" = "চিহ্ন 9(~9~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:369
 "Keep the cursor's place as marker 9" = "কার্সরের স্থান চিহ্ন 9 হিসেবে রাখুন"
-# navigator/widgets/editor/edit_window/edit_window.nml:362
-"G~o~ to marker" = "চিহ্নে যান(~O~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:364
-"Take the cursor back to a place kept as a marker" = "কার্সর চিহ্ন হিসেবে রাখা স্থানে ফেরান"
-# navigator/widgets/editor/edit_window/edit_window.nml:366
-"Take the cursor back to marker 1" = "কার্সর চিহ্ন 1-এ ফেরান"
-# navigator/widgets/editor/edit_window/edit_window.nml:368
-"Take the cursor back to marker 2" = "কার্সর চিহ্ন 2-এ ফেরান"
 # navigator/widgets/editor/edit_window/edit_window.nml:370
-"Take the cursor back to marker 3" = "কার্সর চিহ্ন 3-এ ফেরান"
+"G~o~ to marker" = "চিহ্নে যান(~O~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:372
-"Take the cursor back to marker 4" = "কার্সর চিহ্ন 4-এ ফেরান"
+"Take the cursor back to a place kept as a marker" = "কার্সর চিহ্ন হিসেবে রাখা স্থানে ফেরান"
 # navigator/widgets/editor/edit_window/edit_window.nml:374
-"Take the cursor back to marker 5" = "কার্সর চিহ্ন 5-এ ফেরান"
+"Take the cursor back to marker 1" = "কার্সর চিহ্ন 1-এ ফেরান"
 # navigator/widgets/editor/edit_window/edit_window.nml:376
-"Take the cursor back to marker 6" = "কার্সর চিহ্ন 6-এ ফেরান"
+"Take the cursor back to marker 2" = "কার্সর চিহ্ন 2-এ ফেরান"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Take the cursor back to marker 7" = "কার্সর চিহ্ন 7-এ ফেরান"
+"Take the cursor back to marker 3" = "কার্সর চিহ্ন 3-এ ফেরান"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"Take the cursor back to marker 8" = "কার্সর চিহ্ন 8-এ ফেরান"
+"Take the cursor back to marker 4" = "কার্সর চিহ্ন 4-এ ফেরান"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"Take the cursor back to marker 9" = "কার্সর চিহ্ন 9-এ ফেরান"
-# navigator/widgets/editor/edit_window/edit_window.nml:383
-"Pa~r~agraph" = "অনুচ্ছেদ(~R~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:397
-"~J~ustify" = "দুই পাশে সমান(~J~)"
+"Take the cursor back to marker 5" = "কার্সর চিহ্ন 5-এ ফেরান"
+# navigator/widgets/editor/edit_window/edit_window.nml:384
+"Take the cursor back to marker 6" = "কার্সর চিহ্ন 6-এ ফেরান"
 # navigator/widgets/editor/edit_window/edit_window.nml:386
-"Justify the block's paragraph to both margins" = "ব্লকের অনুচ্ছেদ দুই মার্জিনে সমান করুন"
-# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:399
-"~R~ight" = "ডানে(~R~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:388, navigator/widgets/editor/edit_window/edit_window.nml:401
-"~L~eft" = "বাঁয়ে(~L~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:403
-"~C~enter" = "মাঝে(~C~)"
+"Take the cursor back to marker 7" = "কার্সর চিহ্ন 7-এ ফেরান"
+# navigator/widgets/editor/edit_window/edit_window.nml:388
+"Take the cursor back to marker 8" = "কার্সর চিহ্ন 8-এ ফেরান"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Take the cursor back to marker 9" = "কার্সর চিহ্ন 9-এ ফেরান"
+# navigator/widgets/editor/edit_window/edit_window.nml:391
+"Pa~r~agraph" = "অনুচ্ছেদ(~R~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/edit_window/edit_window.nml:405
+"~J~ustify" = "দুই পাশে সমান(~J~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"Current li~n~e" = "বর্তমান লাইন(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:396
-"Format the cursor's line alone" = "শুধু কার্সরের লাইন বিন্যাস করুন"
-# navigator/widgets/editor/edit_window/edit_window.nml:398
-"Justify the cursor's line to both margins" = "কার্সরের লাইন দুই মার্জিনে সমান করুন"
-# navigator/widgets/editor/edit_window/edit_window.nml:400
-"Put the cursor's line against the right margin" = "কার্সরের লাইন ডান মার্জিনে লাগান"
+"Justify the block's paragraph to both margins" = "ব্লকের অনুচ্ছেদ দুই মার্জিনে সমান করুন"
+# navigator/widgets/editor/edit_window/edit_window.nml:395, navigator/widgets/editor/edit_window/edit_window.nml:407
+"~R~ight" = "ডানে(~R~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/edit_window/edit_window.nml:409
+"~L~eft" = "বাঁয়ে(~L~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:397, navigator/widgets/editor/edit_window/edit_window.nml:411
+"~C~enter" = "মাঝে(~C~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:402
-"Put the cursor's line at the left margin" = "কার্সরের লাইন বাঁ মার্জিনে রাখুন"
+"Current li~n~e" = "বর্তমান লাইন(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"Center the cursor's line between the margins" = "কার্সরের লাইন দুই মার্জিনের মাঝে রাখুন"
+"Format the cursor's line alone" = "শুধু কার্সরের লাইন বিন্যাস করুন"
 # navigator/widgets/editor/edit_window/edit_window.nml:406
-"~M~argins..." = "মার্জিন(~M~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/editor/edit_window/edit_window.nml:461 ...
-"~B~lock" = "ব্লক(~B~)"
+"Justify the cursor's line to both margins" = "কার্সরের লাইন দুই মার্জিনে সমান করুন"
+# navigator/widgets/editor/edit_window/edit_window.nml:408
+"Put the cursor's line against the right margin" = "কার্সরের লাইন ডান মার্জিনে লাগান"
+# navigator/widgets/editor/edit_window/edit_window.nml:410
+"Put the cursor's line at the left margin" = "কার্সরের লাইন বাঁ মার্জিনে রাখুন"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Mar~k~ start" = "শুরু চিহ্নিত(~K~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Begin the block at the cursor" = "কার্সরে ব্লক শুরু করুন"
+"Center the cursor's line between the margins" = "কার্সরের লাইন দুই মার্জিনের মাঝে রাখুন"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"Mark ~e~nd" = "শেষ চিহ্নিত(~E~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"End the block at the cursor" = "কার্সরে ব্লক শেষ করুন"
-# navigator/widgets/editor/edit_window/edit_window.nml:416
-"Mark ~w~ord" = "শব্দ চিহ্নিত(~W~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:417
-"Mark the word at the cursor as the block" = "কার্সরের শব্দকে ব্লক করুন"
-# navigator/widgets/editor/edit_window/edit_window.nml:418
-"Mark li~n~e" = "লাইন চিহ্নিত(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:419
-"Mark the cursor's line as the block" = "কার্সরের লাইনকে ব্লক করুন"
+"~M~argins..." = "মার্জিন(~M~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:415, navigator/widgets/editor/edit_window/edit_window.nml:464, navigator/widgets/editor/edit_window/edit_window.nml:469 ...
+"~B~lock" = "ব্লক(~B~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:420
+"Mar~k~ start" = "শুরু চিহ্নিত(~K~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:421
-"~G~o to block start" = "ব্লকের শুরুতে যান(~G~)"
+"Begin the block at the cursor" = "কার্সরে ব্লক শুরু করুন"
 # navigator/widgets/editor/edit_window/edit_window.nml:422
-"Take the cursor to where the block begins" = "কার্সর ব্লকের শুরুতে নিন"
+"Mark ~e~nd" = "শেষ চিহ্নিত(~E~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:423
-"Go to block en~d~" = "ব্লকের শেষে যান(~D~)"
+"End the block at the cursor" = "কার্সরে ব্লক শেষ করুন"
 # navigator/widgets/editor/edit_window/edit_window.nml:424
-"Take the cursor to where the block ends" = "কার্সর ব্লকের শেষে নিন"
+"Mark ~w~ord" = "শব্দ চিহ্নিত(~W~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:425
+"Mark the word at the cursor as the block" = "কার্সরের শব্দকে ব্লক করুন"
 # navigator/widgets/editor/edit_window/edit_window.nml:426
-"~M~ove" = "সরান(~M~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:428
-"~I~ndent" = "ইন্ডেন্ট(~I~)"
+"Mark li~n~e" = "লাইন চিহ্নিত(~N~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:427
+"Mark the cursor's line as the block" = "কার্সরের লাইনকে ব্লক করুন"
 # navigator/widgets/editor/edit_window/edit_window.nml:429
-"~U~nindent" = "ইন্ডেন্ট সরান(~U~)"
+"~G~o to block start" = "ব্লকের শুরুতে যান(~G~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:430
+"Take the cursor to where the block begins" = "কার্সর ব্লকের শুরুতে নিন"
 # navigator/widgets/editor/edit_window/edit_window.nml:431
-"~H~ide/show block" = "ব্লক লুকান/দেখান(~H~)"
+"Go to block en~d~" = "ব্লকের শেষে যান(~D~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:432
-"Hide the marked block, or show it again" = "চিহ্নিত ব্লক লুকান, বা আবার দেখান"
+"Take the cursor to where the block ends" = "কার্সর ব্লকের শেষে নিন"
 # navigator/widgets/editor/edit_window/edit_window.nml:434
-"U~p~percase" = "বড় হাতের(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:457
-"~L~owercase" = "ছোট হাতের(~L~)"
+"~M~ove" = "সরান(~M~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:436
-"Capi~t~alize" = "প্রথম অক্ষর বড়(~T~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:438
-"~S~ort" = "সাজান(~S~)"
+"~I~ndent" = "ইন্ডেন্ট(~I~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:437
+"~U~nindent" = "ইন্ডেন্ট সরান(~U~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:439
-"Sort the lines by the column block" = "কলাম ব্লক অনুযায়ী লাইন সাজান"
-# navigator/widgets/editor/edit_window/edit_window.nml:441
-"C~a~lculate sum" = "যোগফল হিসাব(~A~)"
+"~H~ide/show block" = "ব্লক লুকান/দেখান(~H~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:440
+"Hide the marked block, or show it again" = "চিহ্নিত ব্লক লুকান, বা আবার দেখান"
 # navigator/widgets/editor/edit_window/edit_window.nml:442
-"Add up the column block's numbers; the sum goes to the clipboard" = "কলাম ব্লকের সংখ্যা যোগ করুন; যোগফল ক্লিপবোর্ডে যায়"
-# navigator/widgets/editor/edit_window/edit_window.nml:443
-"~M~isc" = "বিবিধ(~M~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:445
-"Insert ~d~ate" = "তারিখ বসান(~D~)"
+"U~p~percase" = "বড় হাতের(~P~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:443, navigator/widgets/editor/edit_window/edit_window.nml:465
+"~L~owercase" = "ছোট হাতের(~L~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:444
+"Capi~t~alize" = "প্রথম অক্ষর বড়(~T~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"Insert ~t~ime" = "সময় বসান(~T~)"
+"~S~ort" = "সাজান(~S~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Du~p~licate line" = "লাইন দ্বিগুণ(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:448, navigator/widgets/shell/main_menu/main_menu.nml:377
-"Character ta~b~le" = "অক্ষর সারণি(~B~)"
+"Sort the lines by the column block" = "কলাম ব্লক অনুযায়ী লাইন সাজান"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Line Dra~w~ing" = "রেখা অঙ্কন(~W~)"
+"C~a~lculate sum" = "যোগফল হিসাব(~A~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:450
+"Add up the column block's numbers; the sum goes to the clipboard" = "কলাম ব্লকের সংখ্যা যোগ করুন; যোগফল ক্লিপবোর্ডে যায়"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"~M~isc" = "বিবিধ(~M~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:453
+"Insert ~d~ate" = "তারিখ বসান(~D~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:454
+"Insert ~t~ime" = "সময় বসান(~T~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:455
+"Du~p~licate line" = "লাইন দ্বিগুণ(~P~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "অক্ষর সারণি(~B~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:457
+"Line Dra~w~ing" = "রেখা অঙ্কন(~W~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:458
 "Draw lines with the arrow keys: off, single, double" = "তীর কী দিয়ে রেখা আঁকুন: বন্ধ, একক, দ্বৈত"
-# navigator/widgets/editor/edit_window/edit_window.nml:452
+# navigator/widgets/editor/edit_window/edit_window.nml:460
 "~U~ppercase" = "বড় হাতের(~U~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/editor/edit_window/edit_window.nml:459, navigator/widgets/editor/edit_window/edit_window.nml:464
+# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/edit_window/edit_window.nml:467, navigator/widgets/editor/edit_window/edit_window.nml:472
 "~W~ord" = "শব্দ(~W~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:455, navigator/widgets/editor/edit_window/edit_window.nml:460, navigator/widgets/editor/edit_window/edit_window.nml:465
+# navigator/widgets/editor/edit_window/edit_window.nml:463, navigator/widgets/editor/edit_window/edit_window.nml:468, navigator/widgets/editor/edit_window/edit_window.nml:473
 "~L~ine" = "লাইন(~L~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:470, navigator/widgets/editor/file_editor/mouse.py:83
 "~C~apitalize" = "প্রথম অক্ষর বড়(~C~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:467
-"Optio~n~s" = "বিকল্প(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:469
-"~B~ackspace indents" = "Backspace ইন্ডেন্ট করে(~B~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:470
-"Backspace at a line's start goes back to an indent above" = "লাইনের শুরুতে Backspace উপরের ইন্ডেন্টে ফেরে"
-# navigator/widgets/editor/edit_window/edit_window.nml:471
-"AutoB~r~ackets" = "স্বয়ং বন্ধনী(~R~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:472
-"Auto~i~ndent" = "স্বয়ং ইন্ডেন্ট(~I~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:473
-"~A~uto wrap" = "স্বয়ং র‍্যাপ(~A~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:474, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "র‍্যাপে সমান(~J~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:475
-"Widen a wrapped line to the margin" = "র‍্যাপ করা লাইন মার্জিন পর্যন্ত চওড়া করুন"
-# navigator/widgets/editor/edit_window/edit_window.nml:476, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "উল্লম্ব ব্লক(~V~)"
+"Optio~n~s" = "বিকল্প(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:477
-"Mark column blocks instead of line ones" = "লাইন ব্লকের বদলে কলাম ব্লক চিহ্নিত করুন"
-# navigator/widgets/editor/edit_window/edit_window.nml:478, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "সেরা ভরাট(~M~)"
+"~B~ackspace indents" = "Backspace ইন্ডেন্ট করে(~B~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:478
+"Backspace at a line's start goes back to an indent above" = "লাইনের শুরুতে Backspace উপরের ইন্ডেন্টে ফেরে"
 # navigator/widgets/editor/edit_window/edit_window.nml:479
-"Write blanks as tabs where they reach a tab stop" = "ট্যাব স্টপে পৌঁছানো ফাঁকা ঘর ট্যাব হিসেবে লিখুন"
+"AutoB~r~ackets" = "স্বয়ং বন্ধনী(~R~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:480
+"Auto~i~ndent" = "স্বয়ং ইন্ডেন্ট(~I~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:481
-"~T~ab characters" = "ট্যাব অক্ষর(~T~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:482
-"Tab types tab characters, not spaces" = "Tab ট্যাব অক্ষর লেখে, স্পেস নয়"
-# navigator/widgets/editor/edit_window/edit_window.nml:484
-"Soft ~w~rap" = "নরম র‍্যাপ(~W~)"
+"~A~uto wrap" = "স্বয়ং র‍্যাপ(~A~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:482, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "র‍্যাপে সমান(~J~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:483
+"Widen a wrapped line to the margin" = "র‍্যাপ করা লাইন মার্জিন পর্যন্ত চওড়া করুন"
+# navigator/widgets/editor/edit_window/edit_window.nml:484, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "উল্লম্ব ব্লক(~V~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:485
-"Show long lines wrapped at the edge, the text unchanged" = "লম্বা লাইন কিনারে র‍্যাপ করে দেখান, লেখা অপরিবর্তিত"
+"Mark column blocks instead of line ones" = "লাইন ব্লকের বদলে কলাম ব্লক চিহ্নিত করুন"
+# navigator/widgets/editor/edit_window/edit_window.nml:486, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "সেরা ভরাট(~M~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:487
-"Split ~p~review" = "বিভক্ত পূর্বদর্শন(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/option_items.py:116
-"Show a Markdown or HTML text rendered beside itself" = "Markdown বা HTML লেখা তার পাশে রেন্ডার করে দেখান"
+"Write blanks as tabs where they reach a tab stop" = "ট্যাব স্টপে পৌঁছানো ফাঁকা ঘর ট্যাব হিসেবে লিখুন"
+# navigator/widgets/editor/edit_window/edit_window.nml:489
+"~T~ab characters" = "ট্যাব অক্ষর(~T~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:490
-"Line ~n~umbers" = "লাইন নম্বর(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:491
-"Number the lines in a gutter beside the text" = "লেখার পাশে লাইনগুলোতে নম্বর দিন"
+"Tab types tab characters, not spaces" = "Tab ট্যাব অক্ষর লেখে, স্পেস নয়"
 # navigator/widgets/editor/edit_window/edit_window.nml:492
-"Current ~l~ine highlight" = "বর্তমান লাইন হাইলাইট(~L~)"
+"Soft ~w~rap" = "নরম র‍্যাপ(~W~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:493
-"Current ~c~olumn highlight" = "বর্তমান কলাম হাইলাইট(~C~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:494
-"Syntax ~h~ighlight" = "সিনট্যাক্স হাইলাইট(~H~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:496
-"Show hi~d~den characters" = "লুকানো অক্ষর দেখান(~D~)"
+"Show long lines wrapped at the edge, the text unchanged" = "লম্বা লাইন কিনারে র‍্যাপ করে দেখান, লেখা অপরিবর্তিত"
+# navigator/widgets/editor/edit_window/edit_window.nml:495
+"Split ~p~review" = "বিভক্ত পূর্বদর্শন(~P~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:496, navigator/widgets/editor/option_items.py:116
+"Show a Markdown or HTML text rendered beside itself" = "Markdown বা HTML লেখা তার পাশে রেন্ডার করে দেখান"
+# navigator/widgets/editor/edit_window/edit_window.nml:498
+"Line ~n~umbers" = "লাইন নম্বর(~N~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:499
+"Number the lines in a gutter beside the text" = "লেখার পাশে লাইনগুলোতে নম্বর দিন"
 # navigator/widgets/editor/edit_window/edit_window.nml:501
+"Lan~g~uage server" = "ল্যাঙ্গুয়েজ সার্ভার(~G~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:502
+"Open the text on the language server lsp.ini names for it" = "lsp.ini যে ল্যাঙ্গুয়েজ সার্ভারের নাম দেয় তাতে লেখাটি খুলুন"
+# navigator/widgets/editor/edit_window/edit_window.nml:503
+"Current ~l~ine highlight" = "বর্তমান লাইন হাইলাইট(~L~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:504
+"Current ~c~olumn highlight" = "বর্তমান কলাম হাইলাইট(~C~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:505
+"Syntax ~h~ighlight" = "সিনট্যাক্স হাইলাইট(~H~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:507
+"Show hi~d~den characters" = "লুকানো অক্ষর দেখান(~D~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:512
 "File t~y~pe" = "ফাইলের ধরন(~Y~)"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "প্রতিস্থাপন"
@@ -1789,7 +1805,7 @@ flag = "BD"
 "1~0~ minutes" = "10 মিনিট(~0~)"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "মাউস দিয়ে ডাকুন(~M~)"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1481, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
 "Settings" = "সেটিংস"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "অভ্যন্তরীণ সম্পাদক ও দর্শক, ক্লিপবোর্ড, অস্থায়ী ফাইল, ব্যর্থতা ও root প্রবেশ"
@@ -2207,7 +2223,7 @@ flag = "BD"
 "Pro~j~ects" = "প্রকল্প(~J~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "একটি ফোল্ডার প্রকল্প হিসেবে খুলুন: তার ট্রি, আর তার ফাইল ট্যাবে"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:603
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
 "~L~ist..." = "তালিকা(~L~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "আগে খোলা প্রকল্পগুলি, নতুনটি আগে"
@@ -2557,67 +2573,71 @@ flag = "BD"
 "Macro file e~d~it..." = "ম্যাক্রো ফাইল সম্পাদনা(~D~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:546
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini সম্পাদনা: সম্পাদকের ম্যাক্রো, Ctrl+J 0 দিয়ে দেওয়া"
-# navigator/widgets/shell/main_menu/main_menu.nml:547
-"~G~lobal menu definition..." = "বৈশ্বিক মেনু সংজ্ঞা(~G~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:549
-"Edit the F2 user menu used everywhere" = "সব জায়গায় ব্যবহৃত F2 ব্যবহারকারী মেনু সম্পাদনা করুন"
+# navigator/widgets/shell/main_menu/main_menu.nml:548
+"Lang~u~age servers file edit..." = "ল্যাঙ্গুয়েজ সার্ভার ফাইল সম্পাদনা(~U~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Local ~m~enu definition..." = "স্থানীয় মেনু সংজ্ঞা(~M~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Edit this directory's own F2 user menu" = "এই ডিরেক্টরির নিজস্ব F2 ব্যবহারকারী মেনু সম্পাদনা করুন"
+"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini সম্পাদনা: সম্পাদক কোন ফাইলের জন্য কোন ল্যাঙ্গুয়েজ সার্ভার ব্যবহার করে"
+# navigator/widgets/shell/main_menu/main_menu.nml:551
+"~G~lobal menu definition..." = "বৈশ্বিক মেনু সংজ্ঞা(~G~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:553
-"~V~iewers..." = "দর্শক(~V~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:555
-"Edit viewers.ini: the external viewer for each kind of file" = "viewers.ini সম্পাদনা: প্রতিটি ধরনের ফাইলের বাহ্যিক দর্শক"
+"Edit the F2 user menu used everywhere" = "সব জায়গায় ব্যবহৃত F2 ব্যবহারকারী মেনু সম্পাদনা করুন"
+# navigator/widgets/shell/main_menu/main_menu.nml:554
+"Local ~m~enu definition..." = "স্থানীয় মেনু সংজ্ঞা(~M~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:556
-"~E~ditors..." = "সম্পাদক(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:558
-"Edit editors.ini: the external editor for each kind of file" = "editors.ini সম্পাদনা: প্রতিটি ধরনের ফাইলের বাহ্যিক সম্পাদক"
+"Edit this directory's own F2 user menu" = "এই ডিরেক্টরির নিজস্ব F2 ব্যবহারকারী মেনু সম্পাদনা করুন"
+# navigator/widgets/shell/main_menu/main_menu.nml:557
+"~V~iewers..." = "দর্শক(~V~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:559
+"Edit viewers.ini: the external viewer for each kind of file" = "viewers.ini সম্পাদনা: প্রতিটি ধরনের ফাইলের বাহ্যিক দর্শক"
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~S~ave desktop" = "ডেস্কটপ সংরক্ষণ(~S~)"
+"~E~ditors..." = "সম্পাদক(~E~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:562
+"Edit editors.ini: the external editor for each kind of file" = "editors.ini সম্পাদনা: প্রতিটি ধরনের ফাইলের বাহ্যিক সম্পাদক"
+# navigator/widgets/shell/main_menu/main_menu.nml:564
+"~S~ave desktop" = "ডেস্কটপ সংরক্ষণ(~S~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:566
 "Keep the open windows, to have them back later" = "খোলা উইন্ডো রাখুন, পরে ফিরে পেতে"
-# navigator/widgets/shell/main_menu/main_menu.nml:563
-"~L~oad desktop" = "ডেস্কটপ লোড(~L~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:565
-"Replace these windows with the ones last saved" = "এই উইন্ডোগুলো শেষ সংরক্ষিতগুলো দিয়ে বদলান"
 # navigator/widgets/shell/main_menu/main_menu.nml:567
-"C~o~lors..." = "রং(~O~)..."
+"~L~oad desktop" = "ডেস্কটপ লোড(~L~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:569
-"S~t~ore palette" = "প্যালেট সংরক্ষণ(~T~)"
+"Replace these windows with the ones last saved" = "এই উইন্ডোগুলো শেষ সংরক্ষিতগুলো দিয়ে বদলান"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"Save the colours as a theme of your own" = "রংগুলো নিজের থিম হিসেবে সংরক্ষণ করুন"
-# navigator/widgets/shell/main_menu/main_menu.nml:572
-"Lo~a~d palette" = "প্যালেট লোড(~A~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:574
-"Use colours saved in a file" = "ফাইলে সংরক্ষিত রং ব্যবহার করুন"
+"C~o~lors..." = "রং(~O~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:573
+"S~t~ore palette" = "প্যালেট সংরক্ষণ(~T~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"~W~indow" = "উইন্ডো(~W~)"
+"Save the colours as a theme of your own" = "রংগুলো নিজের থিম হিসেবে সংরক্ষণ করুন"
+# navigator/widgets/shell/main_menu/main_menu.nml:576
+"Lo~a~d palette" = "প্যালেট লোড(~A~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:578
-"Arrange, switch between and close windows" = "উইন্ডো সাজান, বদলান ও বন্ধ করুন"
+"Use colours saved in a file" = "ফাইলে সংরক্ষিত রং ব্যবহার করুন"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
+"~W~indow" = "উইন্ডো(~W~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:582
+"Arrange, switch between and close windows" = "উইন্ডো সাজান, বদলান ও বন্ধ করুন"
+# navigator/widgets/shell/main_menu/main_menu.nml:583
 "~T~ile" = "টাইল(~T~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:581
+# navigator/widgets/shell/main_menu/main_menu.nml:585
 "C~a~scade" = "ক্যাসকেড(~A~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:587
-"Open another window on this editor's text" = "এই সম্পাদকের লেখায় আরেকটি উইন্ডো খুলুন"
-# navigator/widgets/shell/main_menu/main_menu.nml:588
-"Cl~o~se all" = "সব বন্ধ(~O~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:591
+"Open another window on this editor's text" = "এই সম্পাদকের লেখায় আরেকটি উইন্ডো খুলুন"
+# navigator/widgets/shell/main_menu/main_menu.nml:592
+"Cl~o~se all" = "সব বন্ধ(~O~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:595
 "~S~ize/Move" = "আকার/সরান(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:593
+# navigator/widgets/shell/main_menu/main_menu.nml:597
 "Move and size the window with the keyboard" = "কীবোর্ড দিয়ে উইন্ডো সরান ও আকার বদলান"
-# navigator/widgets/shell/main_menu/main_menu.nml:594
-"~Z~oom" = "জুম(~Z~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:596
-"~N~ext" = "পরের(~N~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:598
+"~Z~oom" = "জুম(~Z~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:600
+"~N~ext" = "পরের(~N~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:602
 "~P~revious" = "আগের(~P~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:605
-"All the windows, to switch to one or close it" = "সব উইন্ডো, কোনোটিতে যেতে বা বন্ধ করতে"
-# navigator/widgets/shell/main_menu/main_menu.nml:607
-"~B~ackground operation..." = "পটভূমির কাজ(~B~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:609
+"All the windows, to switch to one or close it" = "সব উইন্ডো, কোনোটিতে যেতে বা বন্ধ করতে"
+# navigator/widgets/shell/main_menu/main_menu.nml:611
+"~B~ackground operation..." = "পটভূমির কাজ(~B~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:613
 "Bring back the progress box of a copy or an erase running in the background" = "পটভূমিতে চলা কপি বা মোছার অগ্রগতি বাক্স ফিরিয়ে আনুন"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "মেনু প্যারামিটার"
@@ -2997,25 +3017,25 @@ flag = "BD"
 "~F~irst row is a header" = "প্রথম সারি হেডার(~F~)"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~x~"
-# navigator/__main__.py:751
+# navigator/__main__.py:758
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "ডেস্কটপের ক্লিপবোর্ড পড়া যায়নি, তাই Navigator তার নিজের শেষ কপি পেস্ট করেছে। অন্য প্রোগ্রামের সাথে ক্লিপবোর্ড ভাগ করতে xclip বা xsel (X11), বা wl-clipboard (Wayland) ইনস্টল করুন।"
-# navigator/__main__.py:553, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
 "A program in the console has the keys" = "কনসোলের একটি প্রোগ্রাম কী ধরে রেখেছে"
-# navigator/__main__.py:555
+# navigator/__main__.py:562
 "The console is over the windows: Alt-X is the program's" = "কনসোল উইন্ডোর উপরে: Alt-X প্রোগ্রামের"
-# navigator/__main__.py:667
+# navigator/__main__.py:674
 "{n} operation is running in the background. Stop it and quit?" = ["{n}টি কাজ পটভূমিতে চলছে। থামিয়ে প্রস্থান করবেন?", "{n}টি কাজ পটভূমিতে চলছে। থামিয়ে প্রস্থান করবেন?"]
 # navigator/__main__.py:220
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "tmux-এর ভেতরে Navigator টার্মিনালের নিজস্ব ডান-থেকে-বাঁ ব্যবস্থা বন্ধ করতে পারে না। হিব্রু বা আরবি উল্টো দেখালে টার্মিনালের সেটিংসে তা বন্ধ করুন।"
-# navigator/__main__.py:558
+# navigator/__main__.py:565
 "The command line is hidden" = "কমান্ড লাইন লুকানো"
-# navigator/__main__.py:561, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
 "The editor has the keys" = "সম্পাদক কী ধরে রেখেছে"
 # navigator/__main__.py:222
 "Right-to-left text" = "ডান-থেকে-বাঁ লেখা"
-# navigator/__main__.py:1154
+# navigator/__main__.py:1161
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: প্রস্থানের সময় {n}টি পরিষ্কারের ধাপ ব্যর্থ; দেখুন {log}", "nav: প্রস্থানের সময় {n}টি পরিষ্কারের ধাপ ব্যর্থ; দেখুন {log}"]
-# navigator/__main__.py:756
+# navigator/__main__.py:763
 "Clipboard" = "ক্লিপবোর্ড"
 # navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
 "Cannot edit file" = "ফাইল সম্পাদনা করা যায় না"
@@ -3691,49 +3711,49 @@ flag = "BD"
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "বিকল্প > কনফিগারেশন > নিশ্চিতকরণ (DN-এর dlgConfirmations)"
 # navigator/settings.py:536
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "বিকল্প > কনফিগারেশন > সম্পাদক/দর্শক -- সম্পাদক (DN-এর dlgEditorDefaults)"
-# navigator/settings.py:620
+# navigator/settings.py:627
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "বিকল্প > কনফিগারেশন > সম্পাদক/দর্শক -- দর্শক (DN-এর dlgEditorDefaults)"
-# navigator/settings.py:706
+# navigator/settings.py:713
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "বিকল্প > ফাইল ব্যবস্থাপক > সেটআপ (DN-এর dlgFMSetup)"
-# navigator/settings.py:794
+# navigator/settings.py:801
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "বিকল্প > ফাইল ব্যবস্থাপক > নতুন ব্যবস্থাপকের ডিফল্ট (DN-এর dlgFMDefaults)"
-# navigator/settings.py:848
+# navigator/settings.py:855
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "বিকল্প > ফাইল ব্যবস্থাপক > তথ্য প্যানেল (DN-এর dlgDriveInfoSetup)"
-# navigator/settings.py:887
+# navigator/settings.py:894
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "বিকল্প > ফাইল ব্যবস্থাপক > কলাম ডিফল্ট (DN-এর dlgColumnsDefaults)"
-# navigator/settings.py:935
+# navigator/settings.py:942
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "বিকল্প > ফাইল ব্যবস্থাপক > হাইলাইট গোষ্ঠী (DN-এর dlgHighlightGroups)"
-# navigator/settings.py:950
+# navigator/settings.py:957
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "বিকল্প > কনফিগারেশন > স্ক্রিন সেভার (DN-এর TSaversDialog)"
-# navigator/settings.py:982
+# navigator/settings.py:989
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "বিকল্প > কনফিগারেশন > দেশ সমর্থন (DN-এর dlgCountrySetup)"
-# navigator/settings.py:1033
+# navigator/settings.py:1040
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > খেলা > সেটআপ (DN-এর dlgGameSetup)"
-# navigator/settings.py:1049
+# navigator/settings.py:1056
 "Utilities > Calculator (not DN's)" = "ইউটিলিটি > ক্যালকুলেটর (DN-এ নেই)"
-# navigator/settings.py:1070
+# navigator/settings.py:1077
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "ফাইল > UU এনকোড / UU ডিকোড (DN-এর dlgUUEncode, dlgUUDecode)"
-# navigator/settings.py:1098
+# navigator/settings.py:1105
 "File > Split/combine (DN's dlgSplitFile)" = "ফাইল > ভাগ/জোড়া (DN-এর dlgSplitFile)"
-# navigator/settings.py:1109
+# navigator/settings.py:1116
 "Make list file, Alt+L (DN's dlgMakeList)" = "তালিকা ফাইল তৈরি, Alt+L (DN-এর dlgMakeList)"
-# navigator/settings.py:1120
+# navigator/settings.py:1127
 "File > Checksums > Calculate (not DN's)" = "ফাইল > চেকসাম > হিসাব (DN-এ নেই)"
-# navigator/settings.py:1135
+# navigator/settings.py:1142
 "File > Encoding > Convert text (not DN's)" = "ফাইল > এনকোডিং > লেখা রূপান্তর (DN-এ নেই)"
-# navigator/settings.py:1157
+# navigator/settings.py:1164
 "File > Encryption (not DN's)" = "ফাইল > এনক্রিপশন (DN-এ নেই)"
-# navigator/settings.py:1177
+# navigator/settings.py:1184
 "Panel > Compare directories > Synchronize (not DN's)" = "প্যানেল > ডিরেক্টরি তুলনা > সিঙ্ক (DN-এ নেই)"
-# navigator/settings.py:1195
+# navigator/settings.py:1202
 "Utilities > Process list (not DN's)" = "ইউটিলিটি > প্রসেস তালিকা (DN-এ নেই)"
-# navigator/settings.py:1205
+# navigator/settings.py:1212
 "Utilities > Services (not DN's)" = "ইউটিলিটি > সেবা (DN-এ নেই)"
-# navigator/settings.py:1223
+# navigator/settings.py:1230
 "Utilities > System monitor (not DN's)" = "ইউটিলিটি > সিস্টেম মনিটর (DN-এ নেই)"
-# navigator/settings.py:1235
+# navigator/settings.py:1242
 "Options > Configuration > Communications (DN's cmSetupModem)" = "বিকল্প > কনফিগারেশন > যোগাযোগ (DN-এর cmSetupModem)"
-# navigator/settings.py:1474
+# navigator/settings.py:1481
 "Settings could not be saved to {path}: {error}. They stay for this session." = "সেটিংস {path}-এ সংরক্ষণ করা যায়নি: {error}। এই সেশনে সেগুলো বহাল থাকবে।"
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "{name}-এর পরিবর্তন লেখা যায়নি: {error}"
@@ -3971,7 +3991,7 @@ flag = "BD"
 "{names} changed there since it was fetched. Overwrite it?" = "আনার পর {names} সেখানে বদলেছে। ওভাররাইট করবেন?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} বদলানো হয়েছে। {place}-এ আবার আপলোড করবেন?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1309 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
 "Warning" = "সতর্কতা"
 # navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
 "Cannot write {path}: {error}" = "{path} লেখা যায়নি: {error}"
@@ -4131,15 +4151,23 @@ flag = "BD"
 "Save all" = "সব সংরক্ষণ"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "প্রকল্প ট্রি"
+# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:135
+"Language server" = "ল্যাঙ্গুয়েজ সার্ভার"
+# navigator/widgets/editor/commands.py:792
+"Next problem" = "পরের সমস্যা"
+# navigator/widgets/editor/commands.py:799
+"Previous problem" = "আগের সমস্যা"
+# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:214, navigator/widgets/editor/file_editor/language.py:219
+"Problems" = "সমস্যাগুলি"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "লাইন {line}-এ {char} (U+{code:04X}) {encoding}-এ লেখা যায় না"
 # navigator/widgets/editor/edit_window/edit_window.py:571
 "Not for SmartPad" = "SmartPad-এর জন্য নয়"
 # navigator/widgets/editor/edit_window/edit_window.py:573
 "Only for Markdown and HTML files" = "শুধু Markdown ও HTML ফাইলের জন্য"
-# navigator/widgets/editor/edit_window/edit_window.py:1307
+# navigator/widgets/editor/edit_window/edit_window.py:1310
 "Untitled" = "শিরোনামহীন"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:810
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:840
 "No block is marked" = "কোনো ব্লক চিহ্নিত নয়"
 # navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "ব্লক এখানে কপি"
@@ -4181,7 +4209,7 @@ flag = "BD"
 "Cannot open {path}: {error}" = "{path} খোলা যায়নি: {error}"
 # navigator/widgets/editor/edit_window/edit_window.py:793
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "ফাইল {name}\nশুধু-পড়া হিসেবে চিহ্নিত।\nতবুও বদলাবেন?"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1313
 "File {name} was modified. Save?" = "ফাইল {name} বদলানো হয়েছে। সংরক্ষণ করবেন?"
 # navigator/widgets/editor/edit_window/edit_window.py:396
 "Save file {name}?" = "ফাইল {name} সংরক্ষণ করবেন?"
@@ -4193,36 +4221,40 @@ flag = "BD"
 "macros.ini has no macro for this file" = "macros.ini-তে এই ফাইলের কোনো ম্যাক্রো নেই"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "সম্পাদকের কমান্ড নয়: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:839
+# navigator/widgets/editor/file_editor/file_editor.py:869
 "Not with soft wrap" = "নরম র‍্যাপের সাথে নয়"
-# navigator/widgets/editor/file_editor/file_editor.py:841
+# navigator/widgets/editor/file_editor/file_editor.py:871
 "Not with column blocks" = "কলাম ব্লকের সাথে নয়"
-# navigator/widgets/editor/file_editor/file_editor.py:725
+# navigator/widgets/editor/file_editor/file_editor.py:751
 "no file name" = "ফাইলের নাম নেই"
-# navigator/widgets/editor/file_editor/file_editor.py:813, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:843, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "পূর্বাবস্থায় ফেরানোর কিছু নেই"
-# navigator/widgets/editor/file_editor/file_editor.py:816
+# navigator/widgets/editor/file_editor/file_editor.py:846
 "Nothing to redo" = "পুনরায় করার কিছু নেই"
-# navigator/widgets/editor/file_editor/file_editor.py:829
+# navigator/widgets/editor/file_editor/file_editor.py:859
 "The clipboard is empty" = "ক্লিপবোর্ড খালি"
-# navigator/widgets/editor/file_editor/file_editor.py:836
+# navigator/widgets/editor/file_editor/file_editor.py:866
 "The text is empty" = "লেখা খালি"
-# navigator/widgets/editor/file_editor/file_editor.py:844
+# navigator/widgets/editor/file_editor/file_editor.py:874
+"The language server has reported no problems" = "ল্যাঙ্গুয়েজ সার্ভার কোনো সমস্যা জানায়নি"
+# navigator/widgets/editor/file_editor/file_editor.py:877
 "Line format works on line blocks" = "লাইন বিন্যাস লাইন ব্লকে কাজ করে"
-# navigator/widgets/editor/file_editor/file_editor.py:1049
+# navigator/widgets/editor/file_editor/file_editor.py:1098
 "Line and column: a click goes to a line" = "লাইন ও কলাম: ক্লিকে একটি লাইনে যায়"
-# navigator/widgets/editor/file_editor/file_editor.py:1050
+# navigator/widgets/editor/file_editor/file_editor.py:1099
 "The character's code: a click opens the character table" = "অক্ষরের কোড: ক্লিকে অক্ষর সারণি খোলে"
-# navigator/widgets/editor/file_editor/file_editor.py:1051
+# navigator/widgets/editor/file_editor/file_editor.py:1100
 "Vertical blocks: a click makes them stream blocks" = "উল্লম্ব ব্লক: ক্লিকে stream ব্লক হয়"
-# navigator/widgets/editor/file_editor/file_editor.py:1052
+# navigator/widgets/editor/file_editor/file_editor.py:1101
 "Stream blocks: a click makes them vertical" = "stream ব্লক: ক্লিকে উল্লম্ব হয়"
-# navigator/widgets/editor/file_editor/file_editor.py:1107
+# navigator/widgets/editor/file_editor/file_editor.py:1156
 "Line endings: a click makes them the next kind, a right click offers them all" = "লাইনের শেষ: ক্লিকে পরের ধরন, ডান ক্লিকে সব দেখায়"
-# navigator/widgets/editor/file_editor/file_editor.py:1109
+# navigator/widgets/editor/file_editor/file_editor.py:1158
 "Encoding: a click reopens or saves the text in another" = "এনকোডিং: ক্লিকে লেখা অন্যটিতে আবার খোলে বা সংরক্ষণ করে"
-# navigator/widgets/editor/file_editor/file_editor.py:820
+# navigator/widgets/editor/file_editor/file_editor.py:850
 "Marker {n} is not placed" = "চিহ্ন {n} বসানো হয়নি"
+# navigator/widgets/editor/file_editor/language.py:107
+"The language server {name} could not be started: {why}" = "ল্যাঙ্গুয়েজ সার্ভার {name} চালু করা যায়নি: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "লেখায় এমন অক্ষর আছে যা {encoding} লিখতে পারে না, তাই আবার পড়ার মতো বাইট নেই।"
 # navigator/widgets/editor/file_editor/line_format.py:72
@@ -5444,48 +5476,50 @@ flag = "BD"
 # navigator/widgets/shell/commands.py:861
 "Highlight File" = "হাইলাইট ফাইল"
 # navigator/widgets/shell/commands.py:869
+"Language Servers File" = "ল্যাঙ্গুয়েজ সার্ভার ফাইল"
+# navigator/widgets/shell/commands.py:877
 "Macro File" = "ম্যাক্রো ফাইল"
-# navigator/widgets/shell/commands.py:875
+# navigator/widgets/shell/commands.py:883
 "Viewers" = "দর্শক"
-# navigator/widgets/shell/commands.py:881
+# navigator/widgets/shell/commands.py:889
 "Editors" = "সম্পাদক"
-# navigator/widgets/shell/commands.py:899
+# navigator/widgets/shell/commands.py:907
 "Panel Defaults" = "প্যানেল ডিফল্ট"
-# navigator/widgets/shell/commands.py:909
+# navigator/widgets/shell/commands.py:917
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:921
-"Term" = "টার্ম"
 # navigator/widgets/shell/commands.py:929
+"Term" = "টার্ম"
+# navigator/widgets/shell/commands.py:937
 "Docker shell" = "Docker shell"
-# navigator/widgets/shell/commands.py:936
-"Podman shell" = "Podman shell"
 # navigator/widgets/shell/commands.py:944
+"Podman shell" = "Podman shell"
+# navigator/widgets/shell/commands.py:952
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:953
+# navigator/widgets/shell/commands.py:961
 "Docker" = "Docker"
-# navigator/widgets/shell/commands.py:960
+# navigator/widgets/shell/commands.py:968
 "Podman" = "Podman"
-# navigator/widgets/shell/commands.py:969, navigator/lib/drives/base.py
+# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:979
+# navigator/widgets/shell/commands.py:987
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:988
+# navigator/widgets/shell/commands.py:996
 "Discon" = "বিচ্ছিন্ন"
-# navigator/widgets/shell/commands.py:997
+# navigator/widgets/shell/commands.py:1005
 "Unroot" = "Unroot"
-# navigator/widgets/shell/commands.py:1006
+# navigator/widgets/shell/commands.py:1014
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1021
-"Comms" = "যোগাযোগ"
 # navigator/widgets/shell/commands.py:1029
+"Comms" = "যোগাযোগ"
+# navigator/widgets/shell/commands.py:1037
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1038
+# navigator/widgets/shell/commands.py:1046
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1050
-"GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1058
+"GVfs" = "GVfs"
+# navigator/widgets/shell/commands.py:1066
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1069
+# navigator/widgets/shell/commands.py:1077
 "Backgr" = "পটভূমি"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "root শেল: root প্রবেশ বন্ধ না হওয়া পর্যন্ত কমান্ড root হিসেবে চলে"
@@ -6643,6 +6677,8 @@ flag = "BD"
 "A new editor numbers its lines in a gutter" = "নতুন সম্পাদক পাশের ফালিতে লাইন নম্বর দেয়"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "নতুন সম্পাদক লম্বা লাইন কিনারায় র‍্যাপ করে দেখায়, লেখা অপরিবর্তিত"
+# navigator/settings.py
+"A new editor opens its text on the language server lsp.ini names for it" = "নতুন সম্পাদক lsp.ini যে ল্যাঙ্গুয়েজ সার্ভারের নাম দেয় তাতে লেখা খোলে"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "UTF-8 নয় এমন ফাইল সম্পাদক কী হিসেবে পড়ে: utf-8 তার বাইট রাখে, বা একটি কোড পেজ"
 # navigator/settings.py

@@ -131,7 +131,7 @@ flag = "JP"
 "Save ~a~s..." = "名前を付けて保存(~A~)..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "すべて保存(~L~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
 "New ~v~iew" = "新しいビュー(~V~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "このテキストを別のウィンドウでも開く"
@@ -169,215 +169,231 @@ flag = "JP"
 "~M~atching bracket" = "対応する括弧(~M~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:336
 "Jump to the bracket that pairs with the one at the cursor" = "カーソル位置の括弧と対になる括弧へ移動します"
+# navigator/widgets/editor/edit_window/edit_window.nml:339
+"Ne~x~t problem" = "次の問題(~X~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:340
+"Go to the next thing the language server reported" = "言語サーバーが報告した次の箇所へ移動"
 # navigator/widgets/editor/edit_window/edit_window.nml:341
-"Pla~c~e marker" = "マーカーを置く(~C~)"
+"~P~revious problem" = "前の問題(~P~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:342
+"Go to the thing the language server reported before the cursor" = "言語サーバーが報告したカーソルより前の箇所へ移動"
 # navigator/widgets/editor/edit_window/edit_window.nml:343
-"Keep the cursor's place as one of nine markers" = "カーソル位置を 9 個のマーカーのひとつとして記憶"
-# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
-"Marker ~1~" = "マーカー 1(~1~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Keep the cursor's place as marker 1" = "カーソル位置をマーカー 1 として記憶"
-# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
-"Marker ~2~" = "マーカー 2(~2~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:347
-"Keep the cursor's place as marker 2" = "カーソル位置をマーカー 2 として記憶"
-# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
-"Marker ~3~" = "マーカー 3(~3~)"
+"Probl~e~ms..." = "問題の一覧(~E~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:344
+"Everything the language server reported, to choose one to go to" = "言語サーバーが報告したすべての箇所から移動先を選択"
 # navigator/widgets/editor/edit_window/edit_window.nml:349
-"Keep the cursor's place as marker 3" = "カーソル位置をマーカー 3 として記憶"
-# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
-"Marker ~4~" = "マーカー 4(~4~)"
+"Pla~c~e marker" = "マーカーを置く(~C~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:351
-"Keep the cursor's place as marker 4" = "カーソル位置をマーカー 4 として記憶"
+"Keep the cursor's place as one of nine markers" = "カーソル位置を 9 個のマーカーのひとつとして記憶"
 # navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
-"Marker ~5~" = "マーカー 5(~5~)"
+"Marker ~1~" = "マーカー 1(~1~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:353
-"Keep the cursor's place as marker 5" = "カーソル位置をマーカー 5 として記憶"
+"Keep the cursor's place as marker 1" = "カーソル位置をマーカー 1 として記憶"
 # navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
-"Marker ~6~" = "マーカー 6(~6~)"
+"Marker ~2~" = "マーカー 2(~2~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:355
-"Keep the cursor's place as marker 6" = "カーソル位置をマーカー 6 として記憶"
+"Keep the cursor's place as marker 2" = "カーソル位置をマーカー 2 として記憶"
 # navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
-"Marker ~7~" = "マーカー 7(~7~)"
+"Marker ~3~" = "マーカー 3(~3~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:357
-"Keep the cursor's place as marker 7" = "カーソル位置をマーカー 7 として記憶"
+"Keep the cursor's place as marker 3" = "カーソル位置をマーカー 3 として記憶"
 # navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
-"Marker ~8~" = "マーカー 8(~8~)"
+"Marker ~4~" = "マーカー 4(~4~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
-"Keep the cursor's place as marker 8" = "カーソル位置をマーカー 8 として記憶"
+"Keep the cursor's place as marker 4" = "カーソル位置をマーカー 4 として記憶"
 # navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
-"Marker ~9~" = "マーカー 9(~9~)"
+"Marker ~5~" = "マーカー 5(~5~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:361
+"Keep the cursor's place as marker 5" = "カーソル位置をマーカー 5 として記憶"
+# navigator/widgets/editor/edit_window/edit_window.nml:362, navigator/widgets/editor/edit_window/edit_window.nml:383
+"Marker ~6~" = "マーカー 6(~6~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:363
+"Keep the cursor's place as marker 6" = "カーソル位置をマーカー 6 として記憶"
+# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:385
+"Marker ~7~" = "マーカー 7(~7~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:365
+"Keep the cursor's place as marker 7" = "カーソル位置をマーカー 7 として記憶"
+# navigator/widgets/editor/edit_window/edit_window.nml:366, navigator/widgets/editor/edit_window/edit_window.nml:387
+"Marker ~8~" = "マーカー 8(~8~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:367
+"Keep the cursor's place as marker 8" = "カーソル位置をマーカー 8 として記憶"
+# navigator/widgets/editor/edit_window/edit_window.nml:368, navigator/widgets/editor/edit_window/edit_window.nml:389
+"Marker ~9~" = "マーカー 9(~9~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:369
 "Keep the cursor's place as marker 9" = "カーソル位置をマーカー 9 として記憶"
-# navigator/widgets/editor/edit_window/edit_window.nml:362
-"G~o~ to marker" = "マーカーへ移動(~O~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:364
-"Take the cursor back to a place kept as a marker" = "マーカーとして記憶した位置へカーソルを戻す"
-# navigator/widgets/editor/edit_window/edit_window.nml:366
-"Take the cursor back to marker 1" = "マーカー 1 へカーソルを戻す"
-# navigator/widgets/editor/edit_window/edit_window.nml:368
-"Take the cursor back to marker 2" = "マーカー 2 へカーソルを戻す"
 # navigator/widgets/editor/edit_window/edit_window.nml:370
-"Take the cursor back to marker 3" = "マーカー 3 へカーソルを戻す"
+"G~o~ to marker" = "マーカーへ移動(~O~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:372
-"Take the cursor back to marker 4" = "マーカー 4 へカーソルを戻す"
+"Take the cursor back to a place kept as a marker" = "マーカーとして記憶した位置へカーソルを戻す"
 # navigator/widgets/editor/edit_window/edit_window.nml:374
-"Take the cursor back to marker 5" = "マーカー 5 へカーソルを戻す"
+"Take the cursor back to marker 1" = "マーカー 1 へカーソルを戻す"
 # navigator/widgets/editor/edit_window/edit_window.nml:376
-"Take the cursor back to marker 6" = "マーカー 6 へカーソルを戻す"
+"Take the cursor back to marker 2" = "マーカー 2 へカーソルを戻す"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Take the cursor back to marker 7" = "マーカー 7 へカーソルを戻す"
+"Take the cursor back to marker 3" = "マーカー 3 へカーソルを戻す"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"Take the cursor back to marker 8" = "マーカー 8 へカーソルを戻す"
+"Take the cursor back to marker 4" = "マーカー 4 へカーソルを戻す"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"Take the cursor back to marker 9" = "マーカー 9 へカーソルを戻す"
-# navigator/widgets/editor/edit_window/edit_window.nml:383
-"Pa~r~agraph" = "段落(~R~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:397
-"~J~ustify" = "両端揃え(~J~)"
+"Take the cursor back to marker 5" = "マーカー 5 へカーソルを戻す"
+# navigator/widgets/editor/edit_window/edit_window.nml:384
+"Take the cursor back to marker 6" = "マーカー 6 へカーソルを戻す"
 # navigator/widgets/editor/edit_window/edit_window.nml:386
-"Justify the block's paragraph to both margins" = "ブロックの段落を左右の余白に揃えます"
-# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:399
-"~R~ight" = "右揃え(~R~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:388, navigator/widgets/editor/edit_window/edit_window.nml:401
-"~L~eft" = "左揃え(~L~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:403
-"~C~enter" = "中央揃え(~C~)"
+"Take the cursor back to marker 7" = "マーカー 7 へカーソルを戻す"
+# navigator/widgets/editor/edit_window/edit_window.nml:388
+"Take the cursor back to marker 8" = "マーカー 8 へカーソルを戻す"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Take the cursor back to marker 9" = "マーカー 9 へカーソルを戻す"
+# navigator/widgets/editor/edit_window/edit_window.nml:391
+"Pa~r~agraph" = "段落(~R~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/edit_window/edit_window.nml:405
+"~J~ustify" = "両端揃え(~J~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"Current li~n~e" = "現在の行(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:396
-"Format the cursor's line alone" = "カーソル行だけを整形"
-# navigator/widgets/editor/edit_window/edit_window.nml:398
-"Justify the cursor's line to both margins" = "カーソル行を両端揃えにする"
-# navigator/widgets/editor/edit_window/edit_window.nml:400
-"Put the cursor's line against the right margin" = "カーソル行を右余白に揃える"
+"Justify the block's paragraph to both margins" = "ブロックの段落を左右の余白に揃えます"
+# navigator/widgets/editor/edit_window/edit_window.nml:395, navigator/widgets/editor/edit_window/edit_window.nml:407
+"~R~ight" = "右揃え(~R~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/edit_window/edit_window.nml:409
+"~L~eft" = "左揃え(~L~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:397, navigator/widgets/editor/edit_window/edit_window.nml:411
+"~C~enter" = "中央揃え(~C~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:402
-"Put the cursor's line at the left margin" = "カーソル行を左余白に揃える"
+"Current li~n~e" = "現在の行(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"Center the cursor's line between the margins" = "カーソル行を余白の中央に置く"
+"Format the cursor's line alone" = "カーソル行だけを整形"
 # navigator/widgets/editor/edit_window/edit_window.nml:406
-"~M~argins..." = "余白(~M~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/editor/edit_window/edit_window.nml:461 ...
-"~B~lock" = "ブロック(~B~)"
+"Justify the cursor's line to both margins" = "カーソル行を両端揃えにする"
+# navigator/widgets/editor/edit_window/edit_window.nml:408
+"Put the cursor's line against the right margin" = "カーソル行を右余白に揃える"
+# navigator/widgets/editor/edit_window/edit_window.nml:410
+"Put the cursor's line at the left margin" = "カーソル行を左余白に揃える"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Mar~k~ start" = "ブロックの開始(~K~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Begin the block at the cursor" = "カーソル位置からブロックを始める"
+"Center the cursor's line between the margins" = "カーソル行を余白の中央に置く"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"Mark ~e~nd" = "ブロックの終了(~E~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"End the block at the cursor" = "カーソル位置でブロックを終える"
-# navigator/widgets/editor/edit_window/edit_window.nml:416
-"Mark ~w~ord" = "単語を選択(~W~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:417
-"Mark the word at the cursor as the block" = "カーソル位置の単語をブロックにする"
-# navigator/widgets/editor/edit_window/edit_window.nml:418
-"Mark li~n~e" = "行を選択(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:419
-"Mark the cursor's line as the block" = "カーソル行をブロックにする"
+"~M~argins..." = "余白(~M~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:415, navigator/widgets/editor/edit_window/edit_window.nml:464, navigator/widgets/editor/edit_window/edit_window.nml:469 ...
+"~B~lock" = "ブロック(~B~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:420
+"Mar~k~ start" = "ブロックの開始(~K~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:421
-"~G~o to block start" = "ブロックの先頭へ移動(~G~)"
+"Begin the block at the cursor" = "カーソル位置からブロックを始める"
 # navigator/widgets/editor/edit_window/edit_window.nml:422
-"Take the cursor to where the block begins" = "ブロックの始まりへカーソルを移動"
+"Mark ~e~nd" = "ブロックの終了(~E~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:423
-"Go to block en~d~" = "ブロックの末尾へ移動(~D~)"
+"End the block at the cursor" = "カーソル位置でブロックを終える"
 # navigator/widgets/editor/edit_window/edit_window.nml:424
-"Take the cursor to where the block ends" = "ブロックの終わりへカーソルを移動"
+"Mark ~w~ord" = "単語を選択(~W~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:425
+"Mark the word at the cursor as the block" = "カーソル位置の単語をブロックにする"
 # navigator/widgets/editor/edit_window/edit_window.nml:426
-"~M~ove" = "移動(~M~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:428
-"~I~ndent" = "インデント(~I~)"
+"Mark li~n~e" = "行を選択(~N~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:427
+"Mark the cursor's line as the block" = "カーソル行をブロックにする"
 # navigator/widgets/editor/edit_window/edit_window.nml:429
-"~U~nindent" = "インデント解除(~U~)"
+"~G~o to block start" = "ブロックの先頭へ移動(~G~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:430
+"Take the cursor to where the block begins" = "ブロックの始まりへカーソルを移動"
 # navigator/widgets/editor/edit_window/edit_window.nml:431
-"~H~ide/show block" = "ブロックの表示/非表示(~H~)"
+"Go to block en~d~" = "ブロックの末尾へ移動(~D~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:432
-"Hide the marked block, or show it again" = "マークしたブロックを隠す、または再表示します"
+"Take the cursor to where the block ends" = "ブロックの終わりへカーソルを移動"
 # navigator/widgets/editor/edit_window/edit_window.nml:434
-"U~p~percase" = "大文字に(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:457
-"~L~owercase" = "小文字に(~L~)"
+"~M~ove" = "移動(~M~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:436
-"Capi~t~alize" = "先頭を大文字に(~T~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:438
-"~S~ort" = "並べ替え(~S~)"
+"~I~ndent" = "インデント(~I~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:437
+"~U~nindent" = "インデント解除(~U~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:439
-"Sort the lines by the column block" = "矩形ブロックの内容で行を並べ替えます"
-# navigator/widgets/editor/edit_window/edit_window.nml:441
-"C~a~lculate sum" = "合計を計算(~A~)"
+"~H~ide/show block" = "ブロックの表示/非表示(~H~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:440
+"Hide the marked block, or show it again" = "マークしたブロックを隠す、または再表示します"
 # navigator/widgets/editor/edit_window/edit_window.nml:442
-"Add up the column block's numbers; the sum goes to the clipboard" = "矩形ブロックの数値を合計し、結果をクリップボードに入れます"
-# navigator/widgets/editor/edit_window/edit_window.nml:443
-"~M~isc" = "その他(~M~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:445
-"Insert ~d~ate" = "日付を挿入(~D~)"
+"U~p~percase" = "大文字に(~P~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:443, navigator/widgets/editor/edit_window/edit_window.nml:465
+"~L~owercase" = "小文字に(~L~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:444
+"Capi~t~alize" = "先頭を大文字に(~T~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"Insert ~t~ime" = "時刻を挿入(~T~)"
+"~S~ort" = "並べ替え(~S~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Du~p~licate line" = "行を複製(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:448, navigator/widgets/shell/main_menu/main_menu.nml:377
-"Character ta~b~le" = "文字表(~B~)"
+"Sort the lines by the column block" = "矩形ブロックの内容で行を並べ替えます"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Line Dra~w~ing" = "罫線描画(~W~)"
+"C~a~lculate sum" = "合計を計算(~A~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:450
+"Add up the column block's numbers; the sum goes to the clipboard" = "矩形ブロックの数値を合計し、結果をクリップボードに入れます"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"~M~isc" = "その他(~M~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:453
+"Insert ~d~ate" = "日付を挿入(~D~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:454
+"Insert ~t~ime" = "時刻を挿入(~T~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:455
+"Du~p~licate line" = "行を複製(~P~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "文字表(~B~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:457
+"Line Dra~w~ing" = "罫線描画(~W~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:458
 "Draw lines with the arrow keys: off, single, double" = "矢印キーで罫線を描く: オフ、一重、二重"
-# navigator/widgets/editor/edit_window/edit_window.nml:452
+# navigator/widgets/editor/edit_window/edit_window.nml:460
 "~U~ppercase" = "大文字に(~U~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/editor/edit_window/edit_window.nml:459, navigator/widgets/editor/edit_window/edit_window.nml:464
+# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/edit_window/edit_window.nml:467, navigator/widgets/editor/edit_window/edit_window.nml:472
 "~W~ord" = "単語(~W~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:455, navigator/widgets/editor/edit_window/edit_window.nml:460, navigator/widgets/editor/edit_window/edit_window.nml:465
+# navigator/widgets/editor/edit_window/edit_window.nml:463, navigator/widgets/editor/edit_window/edit_window.nml:468, navigator/widgets/editor/edit_window/edit_window.nml:473
 "~L~ine" = "行(~L~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:470, navigator/widgets/editor/file_editor/mouse.py:83
 "~C~apitalize" = "先頭を大文字に(~C~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:467
-"Optio~n~s" = "オプション(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:469
-"~B~ackspace indents" = "Backspace でインデント(~B~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:470
-"Backspace at a line's start goes back to an indent above" = "行頭の Backspace で上の行のインデント位置まで戻ります"
-# navigator/widgets/editor/edit_window/edit_window.nml:471
-"AutoB~r~ackets" = "括弧の自動補完(~R~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:472
-"Auto~i~ndent" = "自動インデント(~I~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:473
-"~A~uto wrap" = "自動折り返し(~A~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:474, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "折り返し時に両端揃え(~J~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:475
-"Widen a wrapped line to the margin" = "折り返した行を余白まで広げます"
-# navigator/widgets/editor/edit_window/edit_window.nml:476, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "矩形ブロック(~V~)"
+"Optio~n~s" = "オプション(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:477
-"Mark column blocks instead of line ones" = "行単位ではなく矩形でブロックをマークします"
-# navigator/widgets/editor/edit_window/edit_window.nml:478, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "最適な詰め込み(~M~)"
+"~B~ackspace indents" = "Backspace でインデント(~B~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:478
+"Backspace at a line's start goes back to an indent above" = "行頭の Backspace で上の行のインデント位置まで戻ります"
 # navigator/widgets/editor/edit_window/edit_window.nml:479
-"Write blanks as tabs where they reach a tab stop" = "タブ位置に達する空白をタブで書き込みます"
+"AutoB~r~ackets" = "括弧の自動補完(~R~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:480
+"Auto~i~ndent" = "自動インデント(~I~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:481
-"~T~ab characters" = "タブ文字(~T~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:482
-"Tab types tab characters, not spaces" = "Tab でスペースではなくタブ文字を入力"
-# navigator/widgets/editor/edit_window/edit_window.nml:484
-"Soft ~w~rap" = "折り返し表示(~W~)"
+"~A~uto wrap" = "自動折り返し(~A~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:482, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "折り返し時に両端揃え(~J~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:483
+"Widen a wrapped line to the margin" = "折り返した行を余白まで広げます"
+# navigator/widgets/editor/edit_window/edit_window.nml:484, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "矩形ブロック(~V~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:485
-"Show long lines wrapped at the edge, the text unchanged" = "長い行を端で折り返して表示（テキストは変更しない）"
+"Mark column blocks instead of line ones" = "行単位ではなく矩形でブロックをマークします"
+# navigator/widgets/editor/edit_window/edit_window.nml:486, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "最適な詰め込み(~M~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:487
-"Split ~p~review" = "分割プレビュー(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/option_items.py:116
-"Show a Markdown or HTML text rendered beside itself" = "Markdown や HTML のテキストを、整形した表示と並べて表示します"
+"Write blanks as tabs where they reach a tab stop" = "タブ位置に達する空白をタブで書き込みます"
+# navigator/widgets/editor/edit_window/edit_window.nml:489
+"~T~ab characters" = "タブ文字(~T~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:490
-"Line ~n~umbers" = "行番号(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:491
-"Number the lines in a gutter beside the text" = "テキストの横に行番号を表示"
+"Tab types tab characters, not spaces" = "Tab でスペースではなくタブ文字を入力"
 # navigator/widgets/editor/edit_window/edit_window.nml:492
-"Current ~l~ine highlight" = "現在行の強調表示(~L~)"
+"Soft ~w~rap" = "折り返し表示(~W~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:493
-"Current ~c~olumn highlight" = "現在桁の強調表示(~C~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:494
-"Syntax ~h~ighlight" = "構文の強調表示(~H~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:496
-"Show hi~d~den characters" = "不可視文字を表示(~D~)"
+"Show long lines wrapped at the edge, the text unchanged" = "長い行を端で折り返して表示（テキストは変更しない）"
+# navigator/widgets/editor/edit_window/edit_window.nml:495
+"Split ~p~review" = "分割プレビュー(~P~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:496, navigator/widgets/editor/option_items.py:116
+"Show a Markdown or HTML text rendered beside itself" = "Markdown や HTML のテキストを、整形した表示と並べて表示します"
+# navigator/widgets/editor/edit_window/edit_window.nml:498
+"Line ~n~umbers" = "行番号(~N~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:499
+"Number the lines in a gutter beside the text" = "テキストの横に行番号を表示"
 # navigator/widgets/editor/edit_window/edit_window.nml:501
+"Lan~g~uage server" = "言語サーバー(~G~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:502
+"Open the text on the language server lsp.ini names for it" = "lsp.ini が指定する言語サーバーでテキストを開く"
+# navigator/widgets/editor/edit_window/edit_window.nml:503
+"Current ~l~ine highlight" = "現在行の強調表示(~L~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:504
+"Current ~c~olumn highlight" = "現在桁の強調表示(~C~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:505
+"Syntax ~h~ighlight" = "構文の強調表示(~H~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:507
+"Show hi~d~den characters" = "不可視文字を表示(~D~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:512
 "File t~y~pe" = "ファイル種別(~Y~)"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "置換"
@@ -1789,7 +1805,7 @@ flag = "JP"
 "1~0~ minutes" = "1~0~ 分"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "マウスでセーバー起動(~M~)"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1481, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
 "Settings" = "設定"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "内蔵エディタとビューア、クリップボード、一時ファイル、障害、root アクセス"
@@ -2207,7 +2223,7 @@ flag = "JP"
 "Pro~j~ects" = "プロジェクト(~J~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "フォルダをプロジェクトとして開く: ツリーと、タブで開くファイル"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:603
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
 "~L~ist..." = "一覧(~L~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "以前に開いたプロジェクト (新しい順)"
@@ -2557,67 +2573,71 @@ flag = "JP"
 "Macro file e~d~it..." = "マクロファイルの編集(~D~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:546
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini の編集: Ctrl+J 0 で使うエディタのマクロ"
-# navigator/widgets/shell/main_menu/main_menu.nml:547
-"~G~lobal menu definition..." = "グローバルメニュー定義(~G~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:549
-"Edit the F2 user menu used everywhere" = "どこでも使う F2 のユーザーメニューを編集します"
+# navigator/widgets/shell/main_menu/main_menu.nml:548
+"Lang~u~age servers file edit..." = "言語サーバーファイルの編集(~U~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Local ~m~enu definition..." = "ローカルメニュー定義(~M~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Edit this directory's own F2 user menu" = "このディレクトリ専用の F2 ユーザーメニューを編集します"
+"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini を編集: エディターがどのファイルにどの言語サーバーを使うか"
+# navigator/widgets/shell/main_menu/main_menu.nml:551
+"~G~lobal menu definition..." = "グローバルメニュー定義(~G~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:553
-"~V~iewers..." = "ビューア(~V~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:555
-"Edit viewers.ini: the external viewer for each kind of file" = "viewers.ini を編集: ファイルの種類ごとの外部ビューア"
+"Edit the F2 user menu used everywhere" = "どこでも使う F2 のユーザーメニューを編集します"
+# navigator/widgets/shell/main_menu/main_menu.nml:554
+"Local ~m~enu definition..." = "ローカルメニュー定義(~M~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:556
-"~E~ditors..." = "エディタ(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:558
-"Edit editors.ini: the external editor for each kind of file" = "editors.ini を編集: ファイルの種類ごとの外部エディタ"
+"Edit this directory's own F2 user menu" = "このディレクトリ専用の F2 ユーザーメニューを編集します"
+# navigator/widgets/shell/main_menu/main_menu.nml:557
+"~V~iewers..." = "ビューア(~V~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:559
+"Edit viewers.ini: the external viewer for each kind of file" = "viewers.ini を編集: ファイルの種類ごとの外部ビューア"
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~S~ave desktop" = "デスクトップを保存(~S~)"
+"~E~ditors..." = "エディタ(~E~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:562
+"Edit editors.ini: the external editor for each kind of file" = "editors.ini を編集: ファイルの種類ごとの外部エディタ"
+# navigator/widgets/shell/main_menu/main_menu.nml:564
+"~S~ave desktop" = "デスクトップを保存(~S~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:566
 "Keep the open windows, to have them back later" = "開いているウィンドウを記録し、後で戻せるようにします"
-# navigator/widgets/shell/main_menu/main_menu.nml:563
-"~L~oad desktop" = "デスクトップを読み込み(~L~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:565
-"Replace these windows with the ones last saved" = "現在のウィンドウを最後に保存したものに置き換えます"
 # navigator/widgets/shell/main_menu/main_menu.nml:567
-"C~o~lors..." = "色(~O~)..."
+"~L~oad desktop" = "デスクトップを読み込み(~L~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:569
-"S~t~ore palette" = "パレットを保存(~T~)"
+"Replace these windows with the ones last saved" = "現在のウィンドウを最後に保存したものに置き換えます"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"Save the colours as a theme of your own" = "色を自分のテーマとして保存します"
-# navigator/widgets/shell/main_menu/main_menu.nml:572
-"Lo~a~d palette" = "パレットを読み込み(~A~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:574
-"Use colours saved in a file" = "ファイルに保存した色を使います"
+"C~o~lors..." = "色(~O~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:573
+"S~t~ore palette" = "パレットを保存(~T~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"~W~indow" = "窓(~W~)"
+"Save the colours as a theme of your own" = "色を自分のテーマとして保存します"
+# navigator/widgets/shell/main_menu/main_menu.nml:576
+"Lo~a~d palette" = "パレットを読み込み(~A~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:578
-"Arrange, switch between and close windows" = "ウィンドウの整列、切り替え、閉じる"
+"Use colours saved in a file" = "ファイルに保存した色を使います"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
+"~W~indow" = "窓(~W~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:582
+"Arrange, switch between and close windows" = "ウィンドウの整列、切り替え、閉じる"
+# navigator/widgets/shell/main_menu/main_menu.nml:583
 "~T~ile" = "並べて表示(~T~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:581
+# navigator/widgets/shell/main_menu/main_menu.nml:585
 "C~a~scade" = "重ねて表示(~A~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:587
-"Open another window on this editor's text" = "このエディターのテキストを別のウィンドウでも開く"
-# navigator/widgets/shell/main_menu/main_menu.nml:588
-"Cl~o~se all" = "すべて閉じる(~O~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:591
+"Open another window on this editor's text" = "このエディターのテキストを別のウィンドウでも開く"
+# navigator/widgets/shell/main_menu/main_menu.nml:592
+"Cl~o~se all" = "すべて閉じる(~O~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:595
 "~S~ize/Move" = "サイズ/移動(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:593
+# navigator/widgets/shell/main_menu/main_menu.nml:597
 "Move and size the window with the keyboard" = "キーボードでウィンドウを移動・サイズ変更します"
-# navigator/widgets/shell/main_menu/main_menu.nml:594
-"~Z~oom" = "最大化(~Z~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:596
-"~N~ext" = "次へ(~N~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:598
+"~Z~oom" = "最大化(~Z~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:600
+"~N~ext" = "次へ(~N~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:602
 "~P~revious" = "前へ(~P~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:605
-"All the windows, to switch to one or close it" = "すべてのウィンドウ: 切り替えまたは閉じる"
-# navigator/widgets/shell/main_menu/main_menu.nml:607
-"~B~ackground operation..." = "バックグラウンド処理(~B~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:609
+"All the windows, to switch to one or close it" = "すべてのウィンドウ: 切り替えまたは閉じる"
+# navigator/widgets/shell/main_menu/main_menu.nml:611
+"~B~ackground operation..." = "バックグラウンド処理(~B~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:613
 "Bring back the progress box of a copy or an erase running in the background" = "バックグラウンドで実行中のコピーまたは削除の進行状況ボックスを戻す"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "メニューのパラメータ"
@@ -2997,25 +3017,25 @@ flag = "JP"
 "~F~irst row is a header" = "先頭行は見出し(~F~)"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "16進(~X~)"
-# navigator/__main__.py:751
+# navigator/__main__.py:758
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "デスクトップのクリップボードを読めなかったため、Navigator 自身が最後にコピーした内容を貼り付けました。他のプログラムとクリップボードを共有するには xclip か xsel (X11)、または wl-clipboard (Wayland) をインストールしてください。"
-# navigator/__main__.py:553, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
 "A program in the console has the keys" = "コンソールのプログラムがキー入力を受けています"
-# navigator/__main__.py:555
+# navigator/__main__.py:562
 "The console is over the windows: Alt-X is the program's" = "コンソールがウィンドウの上にあります: Alt-X はプログラムに渡ります"
-# navigator/__main__.py:667
+# navigator/__main__.py:674
 "{n} operation is running in the background. Stop it and quit?" = ["{n} 件の処理がバックグラウンドで実行中です。停止して終了しますか?"]
 # navigator/__main__.py:220
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "tmux の中では、Navigator は端末自身の右から左への処理をオフにできません。ヘブライ語やアラビア語が逆向きに表示される場合は、端末の設定でオフにしてください。"
-# navigator/__main__.py:558
+# navigator/__main__.py:565
 "The command line is hidden" = "コマンドラインは非表示です"
-# navigator/__main__.py:561, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
 "The editor has the keys" = "キーはエディタが使用中です"
 # navigator/__main__.py:222
 "Right-to-left text" = "右から左のテキスト"
-# navigator/__main__.py:1154
+# navigator/__main__.py:1161
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: 終了時に {n} 個の後処理が失敗しました。{log} を参照してください"]
-# navigator/__main__.py:756
+# navigator/__main__.py:763
 "Clipboard" = "クリップボード"
 # navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
 "Cannot edit file" = "ファイルを編集できません"
@@ -3691,49 +3711,49 @@ flag = "JP"
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "設定 > 構成 > 確認 (DN の dlgConfirmations)"
 # navigator/settings.py:536
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "設定 > 構成 > エディタ/ビューア -- エディタ (DN の dlgEditorDefaults)"
-# navigator/settings.py:620
+# navigator/settings.py:627
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "設定 > 構成 > エディタ/ビューア -- ビューア (DN の dlgEditorDefaults)"
-# navigator/settings.py:706
+# navigator/settings.py:713
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "設定 > ファイルマネージャ > 設定 (DN の dlgFMSetup)"
-# navigator/settings.py:794
+# navigator/settings.py:801
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "設定 > ファイルマネージャ > 新規マネージャの既定値 (DN の dlgFMDefaults)"
-# navigator/settings.py:848
+# navigator/settings.py:855
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "設定 > ファイルマネージャ > 情報パネル (DN の dlgDriveInfoSetup)"
-# navigator/settings.py:887
+# navigator/settings.py:894
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "設定 > ファイルマネージャ > 列の既定値 (DN の dlgColumnsDefaults)"
-# navigator/settings.py:935
+# navigator/settings.py:942
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "設定 > ファイルマネージャ > 強調表示グループ (DN の dlgHighlightGroups)"
-# navigator/settings.py:950
+# navigator/settings.py:957
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "設定 > 構成 > スクリーンセーバー (DN の TSaversDialog)"
-# navigator/settings.py:982
+# navigator/settings.py:989
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "設定 > 構成 > 地域設定 (DN の dlgCountrySetup)"
-# navigator/settings.py:1033
+# navigator/settings.py:1040
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > ゲーム > 設定 (DN の dlgGameSetup)"
-# navigator/settings.py:1049
+# navigator/settings.py:1056
 "Utilities > Calculator (not DN's)" = "ユーティリティ > 電卓 (DN にはない)"
-# navigator/settings.py:1070
+# navigator/settings.py:1077
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "ファイル > UU エンコード / UU デコード (DN の dlgUUEncode、dlgUUDecode)"
-# navigator/settings.py:1098
+# navigator/settings.py:1105
 "File > Split/combine (DN's dlgSplitFile)" = "ファイル > 分割/結合 (DN の dlgSplitFile)"
-# navigator/settings.py:1109
+# navigator/settings.py:1116
 "Make list file, Alt+L (DN's dlgMakeList)" = "ファイルリスト作成、Alt+L(DN の dlgMakeList)"
-# navigator/settings.py:1120
+# navigator/settings.py:1127
 "File > Checksums > Calculate (not DN's)" = "ファイル > チェックサム > 計算 (DN にはない機能)"
-# navigator/settings.py:1135
+# navigator/settings.py:1142
 "File > Encoding > Convert text (not DN's)" = "ファイル > エンコード > テキストの変換 (DN にはない)"
-# navigator/settings.py:1157
+# navigator/settings.py:1164
 "File > Encryption (not DN's)" = "ファイル > 暗号化 (DN にはない)"
-# navigator/settings.py:1177
+# navigator/settings.py:1184
 "Panel > Compare directories > Synchronize (not DN's)" = "パネル > ディレクトリ比較 > 同期 (DN にはない機能)"
-# navigator/settings.py:1195
+# navigator/settings.py:1202
 "Utilities > Process list (not DN's)" = "ツール > プロセス一覧 (DN にはない)"
-# navigator/settings.py:1205
+# navigator/settings.py:1212
 "Utilities > Services (not DN's)" = "ユーティリティ > サービス (DN にはない)"
-# navigator/settings.py:1223
+# navigator/settings.py:1230
 "Utilities > System monitor (not DN's)" = "ツール > システムモニタ (DN にはない)"
-# navigator/settings.py:1235
+# navigator/settings.py:1242
 "Options > Configuration > Communications (DN's cmSetupModem)" = "設定 > 構成 > 通信 (DN の cmSetupModem)"
-# navigator/settings.py:1474
+# navigator/settings.py:1481
 "Settings could not be saved to {path}: {error}. They stay for this session." = "設定を {path} に保存できませんでした: {error}。このセッションの間は有効です。"
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "{name} への変更を書き込めませんでした: {error}"
@@ -3971,7 +3991,7 @@ flag = "JP"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} は取得後に向こう側で変更されています。上書きしますか?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} が変更されました。{place} にアップロードし直しますか?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1309 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
 "Warning" = "警告"
 # navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
 "Cannot write {path}: {error}" = "{path} に書き込めません: {error}"
@@ -4131,15 +4151,23 @@ flag = "JP"
 "Save all" = "すべて保存"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "プロジェクトツリー"
+# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:135
+"Language server" = "言語サーバー"
+# navigator/widgets/editor/commands.py:792
+"Next problem" = "次の問題"
+# navigator/widgets/editor/commands.py:799
+"Previous problem" = "前の問題"
+# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:214, navigator/widgets/editor/file_editor/language.py:219
+"Problems" = "問題"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{line} 行目の {char} (U+{code:04X}) は {encoding} では書けません"
 # navigator/widgets/editor/edit_window/edit_window.py:571
 "Not for SmartPad" = "SmartPad では使えません"
 # navigator/widgets/editor/edit_window/edit_window.py:573
 "Only for Markdown and HTML files" = "Markdown と HTML ファイルのみ"
-# navigator/widgets/editor/edit_window/edit_window.py:1307
+# navigator/widgets/editor/edit_window/edit_window.py:1310
 "Untitled" = "無題"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:810
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:840
 "No block is marked" = "ブロックがマークされていません"
 # navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "ブロックのコピー先"
@@ -4181,7 +4209,7 @@ flag = "JP"
 "Cannot open {path}: {error}" = "{path} を開けません: {error}"
 # navigator/widgets/editor/edit_window/edit_window.py:793
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "ファイル {name}\nは読み取り専用です。\nそれでも変更しますか?"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1313
 "File {name} was modified. Save?" = "ファイル {name} は変更されています。保存しますか?"
 # navigator/widgets/editor/edit_window/edit_window.py:396
 "Save file {name}?" = "ファイル {name} を保存しますか?"
@@ -4193,36 +4221,40 @@ flag = "JP"
 "macros.ini has no macro for this file" = "macros.ini にこのファイル用のマクロがありません"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "エディタのコマンドではありません: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:839
+# navigator/widgets/editor/file_editor/file_editor.py:869
 "Not with soft wrap" = "折り返し表示中は使えません"
-# navigator/widgets/editor/file_editor/file_editor.py:841
+# navigator/widgets/editor/file_editor/file_editor.py:871
 "Not with column blocks" = "矩形ブロックでは使えません"
-# navigator/widgets/editor/file_editor/file_editor.py:725
+# navigator/widgets/editor/file_editor/file_editor.py:751
 "no file name" = "ファイル名がありません"
-# navigator/widgets/editor/file_editor/file_editor.py:813, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:843, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "元に戻す操作はありません"
-# navigator/widgets/editor/file_editor/file_editor.py:816
+# navigator/widgets/editor/file_editor/file_editor.py:846
 "Nothing to redo" = "やり直す操作はありません"
-# navigator/widgets/editor/file_editor/file_editor.py:829
+# navigator/widgets/editor/file_editor/file_editor.py:859
 "The clipboard is empty" = "クリップボードは空です"
-# navigator/widgets/editor/file_editor/file_editor.py:836
+# navigator/widgets/editor/file_editor/file_editor.py:866
 "The text is empty" = "テキストが空です"
-# navigator/widgets/editor/file_editor/file_editor.py:844
+# navigator/widgets/editor/file_editor/file_editor.py:874
+"The language server has reported no problems" = "言語サーバーは問題を報告していません"
+# navigator/widgets/editor/file_editor/file_editor.py:877
 "Line format works on line blocks" = "行の整形は行ブロックで使えます"
-# navigator/widgets/editor/file_editor/file_editor.py:1049
+# navigator/widgets/editor/file_editor/file_editor.py:1098
 "Line and column: a click goes to a line" = "行と列: クリックで行へ移動"
-# navigator/widgets/editor/file_editor/file_editor.py:1050
+# navigator/widgets/editor/file_editor/file_editor.py:1099
 "The character's code: a click opens the character table" = "文字コード: クリックで文字表を開く"
-# navigator/widgets/editor/file_editor/file_editor.py:1051
+# navigator/widgets/editor/file_editor/file_editor.py:1100
 "Vertical blocks: a click makes them stream blocks" = "矩形ブロック: クリックで通常ブロックに"
-# navigator/widgets/editor/file_editor/file_editor.py:1052
+# navigator/widgets/editor/file_editor/file_editor.py:1101
 "Stream blocks: a click makes them vertical" = "通常ブロック: クリックで矩形ブロックに"
-# navigator/widgets/editor/file_editor/file_editor.py:1107
+# navigator/widgets/editor/file_editor/file_editor.py:1156
 "Line endings: a click makes them the next kind, a right click offers them all" = "改行コード: クリックで次の種類に、右クリックで一覧を表示"
-# navigator/widgets/editor/file_editor/file_editor.py:1109
+# navigator/widgets/editor/file_editor/file_editor.py:1158
 "Encoding: a click reopens or saves the text in another" = "エンコーディング: クリックで別のエンコーディングで再読み込みまたは保存"
-# navigator/widgets/editor/file_editor/file_editor.py:820
+# navigator/widgets/editor/file_editor/file_editor.py:850
 "Marker {n} is not placed" = "マーカー {n} は置かれていません"
+# navigator/widgets/editor/file_editor/language.py:107
+"The language server {name} could not be started: {why}" = "言語サーバー {name} を起動できませんでした: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "テキストに {encoding} で書けない文字があるため、読み直すバイト列がありません。"
 # navigator/widgets/editor/file_editor/line_format.py:72
@@ -5444,48 +5476,50 @@ flag = "JP"
 # navigator/widgets/shell/commands.py:861
 "Highlight File" = "強調ファイル"
 # navigator/widgets/shell/commands.py:869
+"Language Servers File" = "言語サーバーファイル"
+# navigator/widgets/shell/commands.py:877
 "Macro File" = "マクロファイル"
-# navigator/widgets/shell/commands.py:875
+# navigator/widgets/shell/commands.py:883
 "Viewers" = "ビューア"
-# navigator/widgets/shell/commands.py:881
+# navigator/widgets/shell/commands.py:889
 "Editors" = "エディタ"
-# navigator/widgets/shell/commands.py:899
+# navigator/widgets/shell/commands.py:907
 "Panel Defaults" = "パネルの既定"
-# navigator/widgets/shell/commands.py:909
+# navigator/widgets/shell/commands.py:917
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:921
-"Term" = "端末"
 # navigator/widgets/shell/commands.py:929
+"Term" = "端末"
+# navigator/widgets/shell/commands.py:937
 "Docker shell" = "Docker シェル"
-# navigator/widgets/shell/commands.py:936
-"Podman shell" = "Podman シェル"
 # navigator/widgets/shell/commands.py:944
+"Podman shell" = "Podman シェル"
+# navigator/widgets/shell/commands.py:952
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:953
+# navigator/widgets/shell/commands.py:961
 "Docker" = "Docker"
-# navigator/widgets/shell/commands.py:960
+# navigator/widgets/shell/commands.py:968
 "Podman" = "Podman"
-# navigator/widgets/shell/commands.py:969, navigator/lib/drives/base.py
+# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:979
+# navigator/widgets/shell/commands.py:987
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:988
+# navigator/widgets/shell/commands.py:996
 "Discon" = "切断"
-# navigator/widgets/shell/commands.py:997
+# navigator/widgets/shell/commands.py:1005
 "Unroot" = "root解除"
-# navigator/widgets/shell/commands.py:1006
+# navigator/widgets/shell/commands.py:1014
 "Root" = "root"
-# navigator/widgets/shell/commands.py:1021
-"Comms" = "通信"
 # navigator/widgets/shell/commands.py:1029
+"Comms" = "通信"
+# navigator/widgets/shell/commands.py:1037
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1038
+# navigator/widgets/shell/commands.py:1046
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1050
-"GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1058
+"GVfs" = "GVfs"
+# navigator/widgets/shell/commands.py:1066
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1069
+# navigator/widgets/shell/commands.py:1077
 "Backgr" = "裏処理"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "root シェル: root アクセスを閉じるまでコマンドは root として実行されます"
@@ -6643,6 +6677,8 @@ flag = "JP"
 "A new editor numbers its lines in a gutter" = "新しいエディターで行番号を表示"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "新しいエディターで長い行を端で折り返して表示"
+# navigator/settings.py
+"A new editor opens its text on the language server lsp.ini names for it" = "新しいエディターで lsp.ini が指定する言語サーバーにテキストを開く"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "UTF-8 でないファイルをエディターがどう読むか: utf-8 はバイトを保持、またはコードページ"
 # navigator/settings.py

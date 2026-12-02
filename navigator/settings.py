@@ -604,6 +604,13 @@ class EditorDefaultsData(Section):
     #: shown on as many rows as it needs, the text unchanged.  With no
     #: checkbox (the page is full): Editor > Options switches it per editor.
     soft_wrap: bool = Setting(False, doc="A new editor shows long lines wrapped at its edge, the text unchanged")
+    #: Not DN's, which knew no language beyond DN.HGL's colours: the text
+    #: opened on the language server ``lsp.ini`` names for it, its problems
+    #: underlined (``navigator.lib.editor.lsp``).  Off by default -- it runs
+    #: programs -- and with no checkbox: Editor > Options switches it per editor.
+    language_servers: bool = Setting(
+        False, doc="A new editor opens its text on the language server lsp.ini names for it",
+    )
     #: A departure, asked for, with the encodings the editor learnt
     #: (``navigator.lib.editor.encodings``): ``utf-8`` keeps the bytes that
     #: do not decode as they are.

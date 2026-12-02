@@ -131,7 +131,7 @@ flag = "PL"
 "Save ~a~s..." = "Zapisz j~a~ko..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "Zapisz ~w~szystkie..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
 "New ~v~iew" = "~N~owy widok"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "Otwórz kolejne okno z tym tekstem"
@@ -169,215 +169,231 @@ flag = "PL"
 "~M~atching bracket" = "~N~awias do pary"
 # navigator/widgets/editor/edit_window/edit_window.nml:336
 "Jump to the bracket that pairs with the one at the cursor" = "Skocz do nawiasu tworzącego parę z tym przy kursorze"
+# navigator/widgets/editor/edit_window/edit_window.nml:339
+"Ne~x~t problem" = "N~a~stępny problem"
+# navigator/widgets/editor/edit_window/edit_window.nml:340
+"Go to the next thing the language server reported" = "Przejdź do następnej rzeczy zgłoszonej przez serwer języka"
 # navigator/widgets/editor/edit_window/edit_window.nml:341
-"Pla~c~e marker" = "~U~staw znacznik"
+"~P~revious problem" = "P~o~przedni problem"
+# navigator/widgets/editor/edit_window/edit_window.nml:342
+"Go to the thing the language server reported before the cursor" = "Przejdź do rzeczy zgłoszonej przez serwer języka przed kursorem"
 # navigator/widgets/editor/edit_window/edit_window.nml:343
-"Keep the cursor's place as one of nine markers" = "Zapamiętaj miejsce kursora jako jeden z dziewięciu znaczników"
-# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
-"Marker ~1~" = "Znacznik ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Keep the cursor's place as marker 1" = "Zapamiętaj miejsce kursora jako znacznik 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
-"Marker ~2~" = "Znacznik ~2~"
-# navigator/widgets/editor/edit_window/edit_window.nml:347
-"Keep the cursor's place as marker 2" = "Zapamiętaj miejsce kursora jako znacznik 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
-"Marker ~3~" = "Znacznik ~3~"
+"Probl~e~ms..." = "P~r~oblemy..."
+# navigator/widgets/editor/edit_window/edit_window.nml:344
+"Everything the language server reported, to choose one to go to" = "Wszystko, co zgłosił serwer języka, by wybrać, dokąd przejść"
 # navigator/widgets/editor/edit_window/edit_window.nml:349
-"Keep the cursor's place as marker 3" = "Zapamiętaj miejsce kursora jako znacznik 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
-"Marker ~4~" = "Znacznik ~4~"
+"Pla~c~e marker" = "~U~staw znacznik"
 # navigator/widgets/editor/edit_window/edit_window.nml:351
-"Keep the cursor's place as marker 4" = "Zapamiętaj miejsce kursora jako znacznik 4"
+"Keep the cursor's place as one of nine markers" = "Zapamiętaj miejsce kursora jako jeden z dziewięciu znaczników"
 # navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
-"Marker ~5~" = "Znacznik ~5~"
+"Marker ~1~" = "Znacznik ~1~"
 # navigator/widgets/editor/edit_window/edit_window.nml:353
-"Keep the cursor's place as marker 5" = "Zapamiętaj miejsce kursora jako znacznik 5"
+"Keep the cursor's place as marker 1" = "Zapamiętaj miejsce kursora jako znacznik 1"
 # navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
-"Marker ~6~" = "Znacznik ~6~"
+"Marker ~2~" = "Znacznik ~2~"
 # navigator/widgets/editor/edit_window/edit_window.nml:355
-"Keep the cursor's place as marker 6" = "Zapamiętaj miejsce kursora jako znacznik 6"
+"Keep the cursor's place as marker 2" = "Zapamiętaj miejsce kursora jako znacznik 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
-"Marker ~7~" = "Znacznik ~7~"
+"Marker ~3~" = "Znacznik ~3~"
 # navigator/widgets/editor/edit_window/edit_window.nml:357
-"Keep the cursor's place as marker 7" = "Zapamiętaj miejsce kursora jako znacznik 7"
+"Keep the cursor's place as marker 3" = "Zapamiętaj miejsce kursora jako znacznik 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
-"Marker ~8~" = "Znacznik ~8~"
+"Marker ~4~" = "Znacznik ~4~"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
-"Keep the cursor's place as marker 8" = "Zapamiętaj miejsce kursora jako znacznik 8"
+"Keep the cursor's place as marker 4" = "Zapamiętaj miejsce kursora jako znacznik 4"
 # navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
-"Marker ~9~" = "Znacznik ~9~"
+"Marker ~5~" = "Znacznik ~5~"
 # navigator/widgets/editor/edit_window/edit_window.nml:361
+"Keep the cursor's place as marker 5" = "Zapamiętaj miejsce kursora jako znacznik 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:362, navigator/widgets/editor/edit_window/edit_window.nml:383
+"Marker ~6~" = "Znacznik ~6~"
+# navigator/widgets/editor/edit_window/edit_window.nml:363
+"Keep the cursor's place as marker 6" = "Zapamiętaj miejsce kursora jako znacznik 6"
+# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:385
+"Marker ~7~" = "Znacznik ~7~"
+# navigator/widgets/editor/edit_window/edit_window.nml:365
+"Keep the cursor's place as marker 7" = "Zapamiętaj miejsce kursora jako znacznik 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:366, navigator/widgets/editor/edit_window/edit_window.nml:387
+"Marker ~8~" = "Znacznik ~8~"
+# navigator/widgets/editor/edit_window/edit_window.nml:367
+"Keep the cursor's place as marker 8" = "Zapamiętaj miejsce kursora jako znacznik 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:368, navigator/widgets/editor/edit_window/edit_window.nml:389
+"Marker ~9~" = "Znacznik ~9~"
+# navigator/widgets/editor/edit_window/edit_window.nml:369
 "Keep the cursor's place as marker 9" = "Zapamiętaj miejsce kursora jako znacznik 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:362
-"G~o~ to marker" = "Skocz do zna~c~znika"
-# navigator/widgets/editor/edit_window/edit_window.nml:364
-"Take the cursor back to a place kept as a marker" = "Przenieś kursor do miejsca zapamiętanego jako znacznik"
-# navigator/widgets/editor/edit_window/edit_window.nml:366
-"Take the cursor back to marker 1" = "Przenieś kursor do znacznika 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:368
-"Take the cursor back to marker 2" = "Przenieś kursor do znacznika 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:370
-"Take the cursor back to marker 3" = "Przenieś kursor do znacznika 3"
+"G~o~ to marker" = "Skocz do zna~c~znika"
 # navigator/widgets/editor/edit_window/edit_window.nml:372
-"Take the cursor back to marker 4" = "Przenieś kursor do znacznika 4"
+"Take the cursor back to a place kept as a marker" = "Przenieś kursor do miejsca zapamiętanego jako znacznik"
 # navigator/widgets/editor/edit_window/edit_window.nml:374
-"Take the cursor back to marker 5" = "Przenieś kursor do znacznika 5"
+"Take the cursor back to marker 1" = "Przenieś kursor do znacznika 1"
 # navigator/widgets/editor/edit_window/edit_window.nml:376
-"Take the cursor back to marker 6" = "Przenieś kursor do znacznika 6"
+"Take the cursor back to marker 2" = "Przenieś kursor do znacznika 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Take the cursor back to marker 7" = "Przenieś kursor do znacznika 7"
+"Take the cursor back to marker 3" = "Przenieś kursor do znacznika 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"Take the cursor back to marker 8" = "Przenieś kursor do znacznika 8"
+"Take the cursor back to marker 4" = "Przenieś kursor do znacznika 4"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"Take the cursor back to marker 9" = "Przenieś kursor do znacznika 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:383
-"Pa~r~agraph" = "~A~kapit"
-# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:397
-"~J~ustify" = "~O~bustronnie"
+"Take the cursor back to marker 5" = "Przenieś kursor do znacznika 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:384
+"Take the cursor back to marker 6" = "Przenieś kursor do znacznika 6"
 # navigator/widgets/editor/edit_window/edit_window.nml:386
-"Justify the block's paragraph to both margins" = "Wyrównaj akapit bloku do obu marginesów"
-# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:399
-"~R~ight" = "Do ~p~rawej"
-# navigator/widgets/editor/edit_window/edit_window.nml:388, navigator/widgets/editor/edit_window/edit_window.nml:401
-"~L~eft" = "Do ~l~ewej"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:403
-"~C~enter" = "~W~yśrodkuj"
+"Take the cursor back to marker 7" = "Przenieś kursor do znacznika 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:388
+"Take the cursor back to marker 8" = "Przenieś kursor do znacznika 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Take the cursor back to marker 9" = "Przenieś kursor do znacznika 9"
+# navigator/widgets/editor/edit_window/edit_window.nml:391
+"Pa~r~agraph" = "~A~kapit"
+# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/edit_window/edit_window.nml:405
+"~J~ustify" = "~O~bustronnie"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"Current li~n~e" = "~B~ieżący wiersz"
-# navigator/widgets/editor/edit_window/edit_window.nml:396
-"Format the cursor's line alone" = "Formatuj tylko wiersz kursora"
-# navigator/widgets/editor/edit_window/edit_window.nml:398
-"Justify the cursor's line to both margins" = "Wyrównaj wiersz kursora do obu marginesów"
-# navigator/widgets/editor/edit_window/edit_window.nml:400
-"Put the cursor's line against the right margin" = "Dosuń wiersz kursora do prawego marginesu"
+"Justify the block's paragraph to both margins" = "Wyrównaj akapit bloku do obu marginesów"
+# navigator/widgets/editor/edit_window/edit_window.nml:395, navigator/widgets/editor/edit_window/edit_window.nml:407
+"~R~ight" = "Do ~p~rawej"
+# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/edit_window/edit_window.nml:409
+"~L~eft" = "Do ~l~ewej"
+# navigator/widgets/editor/edit_window/edit_window.nml:397, navigator/widgets/editor/edit_window/edit_window.nml:411
+"~C~enter" = "~W~yśrodkuj"
 # navigator/widgets/editor/edit_window/edit_window.nml:402
-"Put the cursor's line at the left margin" = "Dosuń wiersz kursora do lewego marginesu"
+"Current li~n~e" = "~B~ieżący wiersz"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"Center the cursor's line between the margins" = "Wyśrodkuj wiersz kursora między marginesami"
+"Format the cursor's line alone" = "Formatuj tylko wiersz kursora"
 # navigator/widgets/editor/edit_window/edit_window.nml:406
-"~M~argins..." = "~M~arginesy..."
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/editor/edit_window/edit_window.nml:461 ...
-"~B~lock" = "~B~lok"
+"Justify the cursor's line to both margins" = "Wyrównaj wiersz kursora do obu marginesów"
+# navigator/widgets/editor/edit_window/edit_window.nml:408
+"Put the cursor's line against the right margin" = "Dosuń wiersz kursora do prawego marginesu"
+# navigator/widgets/editor/edit_window/edit_window.nml:410
+"Put the cursor's line at the left margin" = "Dosuń wiersz kursora do lewego marginesu"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Mar~k~ start" = "~P~oczątek bloku"
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Begin the block at the cursor" = "Zacznij blok w miejscu kursora"
+"Center the cursor's line between the margins" = "Wyśrodkuj wiersz kursora między marginesami"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"Mark ~e~nd" = "Koni~e~c bloku"
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"End the block at the cursor" = "Zakończ blok w miejscu kursora"
-# navigator/widgets/editor/edit_window/edit_window.nml:416
-"Mark ~w~ord" = "Zaznacz ~s~łowo"
-# navigator/widgets/editor/edit_window/edit_window.nml:417
-"Mark the word at the cursor as the block" = "Zaznacz słowo przy kursorze jako blok"
-# navigator/widgets/editor/edit_window/edit_window.nml:418
-"Mark li~n~e" = "Zaznacz ~w~iersz"
-# navigator/widgets/editor/edit_window/edit_window.nml:419
-"Mark the cursor's line as the block" = "Zaznacz wiersz kursora jako blok"
+"~M~argins..." = "~M~arginesy..."
+# navigator/widgets/editor/edit_window/edit_window.nml:415, navigator/widgets/editor/edit_window/edit_window.nml:464, navigator/widgets/editor/edit_window/edit_window.nml:469 ...
+"~B~lock" = "~B~lok"
+# navigator/widgets/editor/edit_window/edit_window.nml:420
+"Mar~k~ start" = "~P~oczątek bloku"
 # navigator/widgets/editor/edit_window/edit_window.nml:421
-"~G~o to block start" = "~D~o początku bloku"
+"Begin the block at the cursor" = "Zacznij blok w miejscu kursora"
 # navigator/widgets/editor/edit_window/edit_window.nml:422
-"Take the cursor to where the block begins" = "Przenieś kursor na początek bloku"
+"Mark ~e~nd" = "Koni~e~c bloku"
 # navigator/widgets/editor/edit_window/edit_window.nml:423
-"Go to block en~d~" = "Do końca ~b~loku"
+"End the block at the cursor" = "Zakończ blok w miejscu kursora"
 # navigator/widgets/editor/edit_window/edit_window.nml:424
-"Take the cursor to where the block ends" = "Przenieś kursor na koniec bloku"
+"Mark ~w~ord" = "Zaznacz ~s~łowo"
+# navigator/widgets/editor/edit_window/edit_window.nml:425
+"Mark the word at the cursor as the block" = "Zaznacz słowo przy kursorze jako blok"
 # navigator/widgets/editor/edit_window/edit_window.nml:426
-"~M~ove" = "P~r~zenieś"
-# navigator/widgets/editor/edit_window/edit_window.nml:428
-"~I~ndent" = "~Z~większ wcięcie"
+"Mark li~n~e" = "Zaznacz ~w~iersz"
+# navigator/widgets/editor/edit_window/edit_window.nml:427
+"Mark the cursor's line as the block" = "Zaznacz wiersz kursora jako blok"
 # navigator/widgets/editor/edit_window/edit_window.nml:429
-"~U~nindent" = "Zmniejsz wcię~c~ie"
+"~G~o to block start" = "~D~o początku bloku"
+# navigator/widgets/editor/edit_window/edit_window.nml:430
+"Take the cursor to where the block begins" = "Przenieś kursor na początek bloku"
 # navigator/widgets/editor/edit_window/edit_window.nml:431
-"~H~ide/show block" = "~U~kryj/pokaż blok"
+"Go to block en~d~" = "Do końca ~b~loku"
 # navigator/widgets/editor/edit_window/edit_window.nml:432
-"Hide the marked block, or show it again" = "Ukryj zaznaczony blok lub pokaż go ponownie"
+"Take the cursor to where the block ends" = "Przenieś kursor na koniec bloku"
 # navigator/widgets/editor/edit_window/edit_window.nml:434
-"U~p~percase" = "W~i~elkie litery"
-# navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:457
-"~L~owercase" = "~M~ałe litery"
+"~M~ove" = "P~r~zenieś"
 # navigator/widgets/editor/edit_window/edit_window.nml:436
-"Capi~t~alize" = "Jak w ~t~ytule"
-# navigator/widgets/editor/edit_window/edit_window.nml:438
-"~S~ort" = "S~o~rtuj"
+"~I~ndent" = "~Z~większ wcięcie"
+# navigator/widgets/editor/edit_window/edit_window.nml:437
+"~U~nindent" = "Zmniejsz wcię~c~ie"
 # navigator/widgets/editor/edit_window/edit_window.nml:439
-"Sort the lines by the column block" = "Sortuj wiersze według bloku kolumnowego"
-# navigator/widgets/editor/edit_window/edit_window.nml:441
-"C~a~lculate sum" = "Po~l~icz sumę"
+"~H~ide/show block" = "~U~kryj/pokaż blok"
+# navigator/widgets/editor/edit_window/edit_window.nml:440
+"Hide the marked block, or show it again" = "Ukryj zaznaczony blok lub pokaż go ponownie"
 # navigator/widgets/editor/edit_window/edit_window.nml:442
-"Add up the column block's numbers; the sum goes to the clipboard" = "Zsumuj liczby z bloku kolumnowego; suma trafia do schowka"
-# navigator/widgets/editor/edit_window/edit_window.nml:443
-"~M~isc" = "~R~óżne"
-# navigator/widgets/editor/edit_window/edit_window.nml:445
-"Insert ~d~ate" = "Wstaw ~d~atę"
+"U~p~percase" = "W~i~elkie litery"
+# navigator/widgets/editor/edit_window/edit_window.nml:443, navigator/widgets/editor/edit_window/edit_window.nml:465
+"~L~owercase" = "~M~ałe litery"
+# navigator/widgets/editor/edit_window/edit_window.nml:444
+"Capi~t~alize" = "Jak w ~t~ytule"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"Insert ~t~ime" = "Wstaw ~g~odzinę"
+"~S~ort" = "S~o~rtuj"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Du~p~licate line" = "~P~owiel wiersz"
-# navigator/widgets/editor/edit_window/edit_window.nml:448, navigator/widgets/shell/main_menu/main_menu.nml:377
-"Character ta~b~le" = "~T~ablica znaków"
+"Sort the lines by the column block" = "Sortuj wiersze według bloku kolumnowego"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Line Dra~w~ing" = "~R~ysowanie linii"
+"C~a~lculate sum" = "Po~l~icz sumę"
 # navigator/widgets/editor/edit_window/edit_window.nml:450
+"Add up the column block's numbers; the sum goes to the clipboard" = "Zsumuj liczby z bloku kolumnowego; suma trafia do schowka"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"~M~isc" = "~R~óżne"
+# navigator/widgets/editor/edit_window/edit_window.nml:453
+"Insert ~d~ate" = "Wstaw ~d~atę"
+# navigator/widgets/editor/edit_window/edit_window.nml:454
+"Insert ~t~ime" = "Wstaw ~g~odzinę"
+# navigator/widgets/editor/edit_window/edit_window.nml:455
+"Du~p~licate line" = "~P~owiel wiersz"
+# navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "~T~ablica znaków"
+# navigator/widgets/editor/edit_window/edit_window.nml:457
+"Line Dra~w~ing" = "~R~ysowanie linii"
+# navigator/widgets/editor/edit_window/edit_window.nml:458
 "Draw lines with the arrow keys: off, single, double" = "Rysuj linie strzałkami: wył., pojedyncze, podwójne"
-# navigator/widgets/editor/edit_window/edit_window.nml:452
+# navigator/widgets/editor/edit_window/edit_window.nml:460
 "~U~ppercase" = "~W~ielkie litery"
-# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/editor/edit_window/edit_window.nml:459, navigator/widgets/editor/edit_window/edit_window.nml:464
+# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/edit_window/edit_window.nml:467, navigator/widgets/editor/edit_window/edit_window.nml:472
 "~W~ord" = "~S~łowo"
-# navigator/widgets/editor/edit_window/edit_window.nml:455, navigator/widgets/editor/edit_window/edit_window.nml:460, navigator/widgets/editor/edit_window/edit_window.nml:465
+# navigator/widgets/editor/edit_window/edit_window.nml:463, navigator/widgets/editor/edit_window/edit_window.nml:468, navigator/widgets/editor/edit_window/edit_window.nml:473
 "~L~ine" = "~W~iersz"
-# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:470, navigator/widgets/editor/file_editor/mouse.py:83
 "~C~apitalize" = "~J~ak w tytule"
-# navigator/widgets/editor/edit_window/edit_window.nml:467
-"Optio~n~s" = "Opc~j~e"
-# navigator/widgets/editor/edit_window/edit_window.nml:469
-"~B~ackspace indents" = "~B~ackspace do wcięcia"
-# navigator/widgets/editor/edit_window/edit_window.nml:470
-"Backspace at a line's start goes back to an indent above" = "Backspace na początku wiersza cofa do wcięcia wyżej"
-# navigator/widgets/editor/edit_window/edit_window.nml:471
-"AutoB~r~ackets" = "Auto~n~awiasy"
-# navigator/widgets/editor/edit_window/edit_window.nml:472
-"Auto~i~ndent" = "Auto~w~cięcie"
-# navigator/widgets/editor/edit_window/edit_window.nml:473
-"~A~uto wrap" = "~A~utozawijanie"
-# navigator/widgets/editor/edit_window/edit_window.nml:474, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "~J~ustuj przy zawijaniu"
 # navigator/widgets/editor/edit_window/edit_window.nml:475
-"Widen a wrapped line to the margin" = "Rozciągnij zawinięty wiersz do marginesu"
-# navigator/widgets/editor/edit_window/edit_window.nml:476, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "Bloki ~p~ionowe"
+"Optio~n~s" = "Opc~j~e"
 # navigator/widgets/editor/edit_window/edit_window.nml:477
-"Mark column blocks instead of line ones" = "Zaznaczaj bloki kolumnowe zamiast wierszowych"
-# navigator/widgets/editor/edit_window/edit_window.nml:478, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "~O~ptymalne wypełnienie"
+"~B~ackspace indents" = "~B~ackspace do wcięcia"
+# navigator/widgets/editor/edit_window/edit_window.nml:478
+"Backspace at a line's start goes back to an indent above" = "Backspace na początku wiersza cofa do wcięcia wyżej"
 # navigator/widgets/editor/edit_window/edit_window.nml:479
-"Write blanks as tabs where they reach a tab stop" = "Zapisuj odstępy jako tabulacje tam, gdzie sięgają pozycji tabulacji"
+"AutoB~r~ackets" = "Auto~n~awiasy"
+# navigator/widgets/editor/edit_window/edit_window.nml:480
+"Auto~i~ndent" = "Auto~w~cięcie"
 # navigator/widgets/editor/edit_window/edit_window.nml:481
-"~T~ab characters" = "Znaki ~t~abulacji"
-# navigator/widgets/editor/edit_window/edit_window.nml:482
-"Tab types tab characters, not spaces" = "Tab wstawia znaki tabulacji, nie spacje"
-# navigator/widgets/editor/edit_window/edit_window.nml:484
-"Soft ~w~rap" = "~M~iękkie zawijanie"
+"~A~uto wrap" = "~A~utozawijanie"
+# navigator/widgets/editor/edit_window/edit_window.nml:482, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "~J~ustuj przy zawijaniu"
+# navigator/widgets/editor/edit_window/edit_window.nml:483
+"Widen a wrapped line to the margin" = "Rozciągnij zawinięty wiersz do marginesu"
+# navigator/widgets/editor/edit_window/edit_window.nml:484, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "Bloki ~p~ionowe"
 # navigator/widgets/editor/edit_window/edit_window.nml:485
-"Show long lines wrapped at the edge, the text unchanged" = "Pokazuj długie wiersze zawinięte przy krawędzi, bez zmiany tekstu"
+"Mark column blocks instead of line ones" = "Zaznaczaj bloki kolumnowe zamiast wierszowych"
+# navigator/widgets/editor/edit_window/edit_window.nml:486, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "~O~ptymalne wypełnienie"
 # navigator/widgets/editor/edit_window/edit_window.nml:487
-"Split ~p~review" = "Po~d~gląd obok"
-# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/option_items.py:116
-"Show a Markdown or HTML text rendered beside itself" = "Pokaż tekst Markdown lub HTML wyrenderowany obok niego"
+"Write blanks as tabs where they reach a tab stop" = "Zapisuj odstępy jako tabulacje tam, gdzie sięgają pozycji tabulacji"
+# navigator/widgets/editor/edit_window/edit_window.nml:489
+"~T~ab characters" = "Znaki ~t~abulacji"
 # navigator/widgets/editor/edit_window/edit_window.nml:490
-"Line ~n~umbers" = "N~u~mery wierszy"
-# navigator/widgets/editor/edit_window/edit_window.nml:491
-"Number the lines in a gutter beside the text" = "Numeruj wiersze na marginesie obok tekstu"
+"Tab types tab characters, not spaces" = "Tab wstawia znaki tabulacji, nie spacje"
 # navigator/widgets/editor/edit_window/edit_window.nml:492
-"Current ~l~ine highlight" = "Podświetl wie~r~sz"
+"Soft ~w~rap" = "~M~iękkie zawijanie"
 # navigator/widgets/editor/edit_window/edit_window.nml:493
-"Current ~c~olumn highlight" = "Podświetl ~k~olumnę"
-# navigator/widgets/editor/edit_window/edit_window.nml:494
-"Syntax ~h~ighlight" = "Podświetl ~s~kładnię"
-# navigator/widgets/editor/edit_window/edit_window.nml:496
-"Show hi~d~den characters" = "Pokaż ukryte ~z~naki"
+"Show long lines wrapped at the edge, the text unchanged" = "Pokazuj długie wiersze zawinięte przy krawędzi, bez zmiany tekstu"
+# navigator/widgets/editor/edit_window/edit_window.nml:495
+"Split ~p~review" = "Po~d~gląd obok"
+# navigator/widgets/editor/edit_window/edit_window.nml:496, navigator/widgets/editor/option_items.py:116
+"Show a Markdown or HTML text rendered beside itself" = "Pokaż tekst Markdown lub HTML wyrenderowany obok niego"
+# navigator/widgets/editor/edit_window/edit_window.nml:498
+"Line ~n~umbers" = "N~u~mery wierszy"
+# navigator/widgets/editor/edit_window/edit_window.nml:499
+"Number the lines in a gutter beside the text" = "Numeruj wiersze na marginesie obok tekstu"
 # navigator/widgets/editor/edit_window/edit_window.nml:501
+"Lan~g~uage server" = "S~e~rwer języka"
+# navigator/widgets/editor/edit_window/edit_window.nml:502
+"Open the text on the language server lsp.ini names for it" = "Otwórz tekst na serwerze języka, który wskazuje dla niego lsp.ini"
+# navigator/widgets/editor/edit_window/edit_window.nml:503
+"Current ~l~ine highlight" = "Podświetl wie~r~sz"
+# navigator/widgets/editor/edit_window/edit_window.nml:504
+"Current ~c~olumn highlight" = "Podświetl ~k~olumnę"
+# navigator/widgets/editor/edit_window/edit_window.nml:505
+"Syntax ~h~ighlight" = "Podświetl ~s~kładnię"
+# navigator/widgets/editor/edit_window/edit_window.nml:507
+"Show hi~d~den characters" = "Pokaż ukryte ~z~naki"
+# navigator/widgets/editor/edit_window/edit_window.nml:512
 "File t~y~pe" = "T~y~p pliku"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Zamień"
@@ -1789,7 +1805,7 @@ flag = "PL"
 "1~0~ minutes" = "1~0~ minut"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "~M~ysz wywołuje wygaszacz"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1481, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
 "Settings" = "Ustawienia"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Wbudowany edytor i podgląd, schowek, pliki tymczasowe, błędy i dostęp root"
@@ -2207,7 +2223,7 @@ flag = "PL"
 "Pro~j~ects" = "Projekt~y~"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Otwórz katalog jako projekt: jego drzewo i pliki w kartach"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:603
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
 "~L~ist..." = "~L~ista..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Projekty otwierane wcześniej, od najnowszych"
@@ -2557,67 +2573,71 @@ flag = "PL"
 "Macro file e~d~it..." = "Pl~i~k makr..."
 # navigator/widgets/shell/main_menu/main_menu.nml:546
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Edytuj macros.ini: makra edytora, dostępne przez Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:547
-"~G~lobal menu definition..." = "Menu ~g~lobalne..."
-# navigator/widgets/shell/main_menu/main_menu.nml:549
-"Edit the F2 user menu used everywhere" = "Edytuj menu użytkownika F2 używane wszędzie"
+# navigator/widgets/shell/main_menu/main_menu.nml:548
+"Lang~u~age servers file edit..." = "Plik serwerów ~j~ęzyka..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Local ~m~enu definition..." = "Menu ~l~okalne..."
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Edit this directory's own F2 user menu" = "Edytuj własne menu użytkownika F2 tego katalogu"
+"Edit lsp.ini: which language server the editor uses for which file" = "Edytuj lsp.ini: którego serwera języka edytor używa dla którego pliku"
+# navigator/widgets/shell/main_menu/main_menu.nml:551
+"~G~lobal menu definition..." = "Menu ~g~lobalne..."
 # navigator/widgets/shell/main_menu/main_menu.nml:553
-"~V~iewers..." = "Programy po~d~glądu..."
-# navigator/widgets/shell/main_menu/main_menu.nml:555
-"Edit viewers.ini: the external viewer for each kind of file" = "Edytuj viewers.ini: zewnętrzna przeglądarka dla każdego rodzaju pliku"
+"Edit the F2 user menu used everywhere" = "Edytuj menu użytkownika F2 używane wszędzie"
+# navigator/widgets/shell/main_menu/main_menu.nml:554
+"Local ~m~enu definition..." = "Menu ~l~okalne..."
 # navigator/widgets/shell/main_menu/main_menu.nml:556
-"~E~ditors..." = "~E~dytory..."
-# navigator/widgets/shell/main_menu/main_menu.nml:558
-"Edit editors.ini: the external editor for each kind of file" = "Edytuj editors.ini: zewnętrzny edytor dla każdego rodzaju pliku"
+"Edit this directory's own F2 user menu" = "Edytuj własne menu użytkownika F2 tego katalogu"
+# navigator/widgets/shell/main_menu/main_menu.nml:557
+"~V~iewers..." = "Programy po~d~glądu..."
+# navigator/widgets/shell/main_menu/main_menu.nml:559
+"Edit viewers.ini: the external viewer for each kind of file" = "Edytuj viewers.ini: zewnętrzna przeglądarka dla każdego rodzaju pliku"
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~S~ave desktop" = "~Z~apisz pulpit"
+"~E~ditors..." = "~E~dytory..."
 # navigator/widgets/shell/main_menu/main_menu.nml:562
+"Edit editors.ini: the external editor for each kind of file" = "Edytuj editors.ini: zewnętrzny edytor dla każdego rodzaju pliku"
+# navigator/widgets/shell/main_menu/main_menu.nml:564
+"~S~ave desktop" = "~Z~apisz pulpit"
+# navigator/widgets/shell/main_menu/main_menu.nml:566
 "Keep the open windows, to have them back later" = "Zachowaj otwarte okna, aby przywrócić je później"
-# navigator/widgets/shell/main_menu/main_menu.nml:563
-"~L~oad desktop" = "~W~czytaj pulpit"
-# navigator/widgets/shell/main_menu/main_menu.nml:565
-"Replace these windows with the ones last saved" = "Zastąp te okna ostatnio zapisanymi"
 # navigator/widgets/shell/main_menu/main_menu.nml:567
-"C~o~lors..." = "K~o~lory..."
+"~L~oad desktop" = "~W~czytaj pulpit"
 # navigator/widgets/shell/main_menu/main_menu.nml:569
-"S~t~ore palette" = "Zapisz pale~t~ę"
+"Replace these windows with the ones last saved" = "Zastąp te okna ostatnio zapisanymi"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"Save the colours as a theme of your own" = "Zapisz kolory jako własny motyw"
-# navigator/widgets/shell/main_menu/main_menu.nml:572
-"Lo~a~d palette" = "Wcz~y~taj paletę"
-# navigator/widgets/shell/main_menu/main_menu.nml:574
-"Use colours saved in a file" = "Użyj kolorów zapisanych w pliku"
+"C~o~lors..." = "K~o~lory..."
+# navigator/widgets/shell/main_menu/main_menu.nml:573
+"S~t~ore palette" = "Zapisz pale~t~ę"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"~W~indow" = "O~k~no"
+"Save the colours as a theme of your own" = "Zapisz kolory jako własny motyw"
+# navigator/widgets/shell/main_menu/main_menu.nml:576
+"Lo~a~d palette" = "Wcz~y~taj paletę"
 # navigator/widgets/shell/main_menu/main_menu.nml:578
-"Arrange, switch between and close windows" = "Układanie, przełączanie i zamykanie okien"
+"Use colours saved in a file" = "Użyj kolorów zapisanych w pliku"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
+"~W~indow" = "O~k~no"
+# navigator/widgets/shell/main_menu/main_menu.nml:582
+"Arrange, switch between and close windows" = "Układanie, przełączanie i zamykanie okien"
+# navigator/widgets/shell/main_menu/main_menu.nml:583
 "~T~ile" = "~S~ąsiadująco"
-# navigator/widgets/shell/main_menu/main_menu.nml:581
+# navigator/widgets/shell/main_menu/main_menu.nml:585
 "C~a~scade" = "~K~askada"
-# navigator/widgets/shell/main_menu/main_menu.nml:587
-"Open another window on this editor's text" = "Otwórz kolejne okno z tekstem tego edytora"
-# navigator/widgets/shell/main_menu/main_menu.nml:588
-"Cl~o~se all" = "Zamknij ~w~szystkie"
 # navigator/widgets/shell/main_menu/main_menu.nml:591
+"Open another window on this editor's text" = "Otwórz kolejne okno z tekstem tego edytora"
+# navigator/widgets/shell/main_menu/main_menu.nml:592
+"Cl~o~se all" = "Zamknij ~w~szystkie"
+# navigator/widgets/shell/main_menu/main_menu.nml:595
 "~S~ize/Move" = "~R~ozmiar/przesuń"
-# navigator/widgets/shell/main_menu/main_menu.nml:593
+# navigator/widgets/shell/main_menu/main_menu.nml:597
 "Move and size the window with the keyboard" = "Przesuwaj okno i zmieniaj jego rozmiar klawiaturą"
-# navigator/widgets/shell/main_menu/main_menu.nml:594
-"~Z~oom" = "~M~aksymalizuj"
-# navigator/widgets/shell/main_menu/main_menu.nml:596
-"~N~ext" = "N~a~stępne"
 # navigator/widgets/shell/main_menu/main_menu.nml:598
+"~Z~oom" = "~M~aksymalizuj"
+# navigator/widgets/shell/main_menu/main_menu.nml:600
+"~N~ext" = "N~a~stępne"
+# navigator/widgets/shell/main_menu/main_menu.nml:602
 "~P~revious" = "~P~oprzednie"
-# navigator/widgets/shell/main_menu/main_menu.nml:605
-"All the windows, to switch to one or close it" = "Wszystkie okna, aby przełączyć się na jedno lub je zamknąć"
-# navigator/widgets/shell/main_menu/main_menu.nml:607
-"~B~ackground operation..." = "Operacje w ~t~le..."
 # navigator/widgets/shell/main_menu/main_menu.nml:609
+"All the windows, to switch to one or close it" = "Wszystkie okna, aby przełączyć się na jedno lub je zamknąć"
+# navigator/widgets/shell/main_menu/main_menu.nml:611
+"~B~ackground operation..." = "Operacje w ~t~le..."
+# navigator/widgets/shell/main_menu/main_menu.nml:613
 "Bring back the progress box of a copy or an erase running in the background" = "Przywróć okno postępu kopiowania lub usuwania działającego w tle"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Parametry menu"
@@ -2997,25 +3017,25 @@ flag = "PL"
 "~F~irst row is a header" = "Pierwszy wiersz to ~n~agłówek"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "~H~ex"
-# navigator/__main__.py:751
+# navigator/__main__.py:758
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Nie udało się odczytać schowka pulpitu, więc Navigator wkleił swoją ostatnią kopię. Zainstaluj xclip lub xsel (X11) albo wl-clipboard (Wayland), aby dzielić schowek z innymi programami."
-# navigator/__main__.py:553, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
 "A program in the console has the keys" = "Klawisze ma program w konsoli"
-# navigator/__main__.py:555
+# navigator/__main__.py:562
 "The console is over the windows: Alt-X is the program's" = "Konsola jest nad oknami: Alt-X należy do programu"
-# navigator/__main__.py:667
+# navigator/__main__.py:674
 "{n} operation is running in the background. Stop it and quit?" = ["{n} operacja działa w tle. Zatrzymać ją i zakończyć?", "{n} operacje działają w tle. Zatrzymać je i zakończyć?", "{n} operacji działa w tle. Zatrzymać je i zakończyć?"]
 # navigator/__main__.py:220
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "Wewnątrz tmux Navigator nie może wyłączyć obsługi tekstu od prawej do lewej w terminalu. Jeśli hebrajski lub arabski czyta się wspak, wyłącz ją w ustawieniach terminala."
-# navigator/__main__.py:558
+# navigator/__main__.py:565
 "The command line is hidden" = "Wiersz poleceń jest ukryty"
-# navigator/__main__.py:561, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
 "The editor has the keys" = "Klawisze ma edytor"
 # navigator/__main__.py:222
 "Right-to-left text" = "Tekst od prawej do lewej"
-# navigator/__main__.py:1154
+# navigator/__main__.py:1161
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: {n} krok sprzątania nie powiódł się przy wyjściu; zobacz {log}", "nav: {n} kroki sprzątania nie powiodły się przy wyjściu; zobacz {log}", "nav: {n} kroków sprzątania nie powiodło się przy wyjściu; zobacz {log}"]
-# navigator/__main__.py:756
+# navigator/__main__.py:763
 "Clipboard" = "Schowek"
 # navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
 "Cannot edit file" = "Nie można edytować pliku"
@@ -3691,49 +3711,49 @@ flag = "PL"
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "Opcje > Konfiguracja > Potwierdzenia (dlgConfirmations w DN)"
 # navigator/settings.py:536
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "Opcje > Konfiguracja > Edytor/podgląd -- edytor (dlgEditorDefaults w DN)"
-# navigator/settings.py:620
+# navigator/settings.py:627
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "Opcje > Konfiguracja > Edytor/podgląd -- podgląd (dlgEditorDefaults w DN)"
-# navigator/settings.py:706
+# navigator/settings.py:713
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "Opcje > Menedżer plików > Ustawienia (dlgFMSetup w DN)"
-# navigator/settings.py:794
+# navigator/settings.py:801
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "Opcje > Menedżer plików > Domyślne nowego menedżera (dlgFMDefaults w DN)"
-# navigator/settings.py:848
+# navigator/settings.py:855
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "Opcje > Menedżer plików > Panel informacji (dlgDriveInfoSetup w DN)"
-# navigator/settings.py:887
+# navigator/settings.py:894
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "Opcje > Menedżer plików > Domyślne kolumny (dlgColumnsDefaults w DN)"
-# navigator/settings.py:935
+# navigator/settings.py:942
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "Opcje > Menedżer plików > Grupy podświetlania (dlgHighlightGroups w DN)"
-# navigator/settings.py:950
+# navigator/settings.py:957
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "Opcje > Konfiguracja > Wygaszacze ekranu (TSaversDialog w DN)"
-# navigator/settings.py:982
+# navigator/settings.py:989
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "Opcje > Konfiguracja > Kraj (dlgCountrySetup w DN)"
-# navigator/settings.py:1033
+# navigator/settings.py:1040
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > Gra > Ustawienia (dlgGameSetup w DN)"
-# navigator/settings.py:1049
+# navigator/settings.py:1056
 "Utilities > Calculator (not DN's)" = "Narzędzia > Kalkulator (spoza DN)"
-# navigator/settings.py:1070
+# navigator/settings.py:1077
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "Plik > Koduj UU / Dekoduj UU (dlgUUEncode, dlgUUDecode w DN)"
-# navigator/settings.py:1098
+# navigator/settings.py:1105
 "File > Split/combine (DN's dlgSplitFile)" = "Plik > Rozdziel/połącz (dlgSplitFile w DN)"
-# navigator/settings.py:1109
+# navigator/settings.py:1116
 "Make list file, Alt+L (DN's dlgMakeList)" = "Utwórz plik listy, Alt+L (dlgMakeList w DN)"
-# navigator/settings.py:1120
+# navigator/settings.py:1127
 "File > Checksums > Calculate (not DN's)" = "Plik > Sumy kontrolne > Oblicz (spoza DN)"
-# navigator/settings.py:1135
+# navigator/settings.py:1142
 "File > Encoding > Convert text (not DN's)" = "Plik > Kodowanie > Konwertuj tekst (spoza DN)"
-# navigator/settings.py:1157
+# navigator/settings.py:1164
 "File > Encryption (not DN's)" = "Plik > Szyfrowanie (spoza DN)"
-# navigator/settings.py:1177
+# navigator/settings.py:1184
 "Panel > Compare directories > Synchronize (not DN's)" = "Panel > Porównaj katalogi > Synchronizuj (spoza DN)"
-# navigator/settings.py:1195
+# navigator/settings.py:1202
 "Utilities > Process list (not DN's)" = "Narzędzia > Lista procesów (spoza DN)"
-# navigator/settings.py:1205
+# navigator/settings.py:1212
 "Utilities > Services (not DN's)" = "Narzędzia > Usługi (spoza DN)"
-# navigator/settings.py:1223
+# navigator/settings.py:1230
 "Utilities > System monitor (not DN's)" = "Narzędzia > Monitor systemu (spoza DN)"
-# navigator/settings.py:1235
+# navigator/settings.py:1242
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Opcje > Konfiguracja > Komunikacja (cmSetupModem w DN)"
-# navigator/settings.py:1474
+# navigator/settings.py:1481
 "Settings could not be saved to {path}: {error}. They stay for this session." = "Nie można zapisać ustawień do {path}: {error}. Obowiązują do końca tej sesji."
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "Nie można zapisać zmian w {name}: {error}"
@@ -3971,7 +3991,7 @@ flag = "PL"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} zmienił się tam od pobrania. Nadpisać?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "Zmieniono {name}. Wysłać z powrotem na {place}?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1309 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
 "Warning" = "Ostrzeżenie"
 # navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
 "Cannot write {path}: {error}" = "Nie można zapisać {path}: {error}"
@@ -4131,15 +4151,23 @@ flag = "PL"
 "Save all" = "Zap.wsz"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Drzewo projektu"
+# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:135
+"Language server" = "Serwer języka"
+# navigator/widgets/editor/commands.py:792
+"Next problem" = "Następny problem"
+# navigator/widgets/editor/commands.py:799
+"Previous problem" = "Poprzedni problem"
+# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:216, navigator/widgets/editor/file_editor/language.py:221
+"Problems" = "Problemy"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "Znaku {char} (U+{code:04X}) w wierszu {line} nie można zapisać w {encoding}"
 # navigator/widgets/editor/edit_window/edit_window.py:571
 "Not for SmartPad" = "Niedostępne dla SmartPad"
 # navigator/widgets/editor/edit_window/edit_window.py:573
 "Only for Markdown and HTML files" = "Tylko dla plików Markdown i HTML"
-# navigator/widgets/editor/edit_window/edit_window.py:1307
+# navigator/widgets/editor/edit_window/edit_window.py:1310
 "Untitled" = "Bez nazwy"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:810
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:840
 "No block is marked" = "Nie zaznaczono bloku"
 # navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "Kopiuj blok do"
@@ -4181,7 +4209,7 @@ flag = "PL"
 "Cannot open {path}: {error}" = "Nie można otworzyć {path}: {error}"
 # navigator/widgets/editor/edit_window/edit_window.py:793
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "Plik {name}\njest tylko do odczytu.\nZmienić go mimo to?"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1313
 "File {name} was modified. Save?" = "Plik {name} został zmieniony. Zapisać?"
 # navigator/widgets/editor/edit_window/edit_window.py:396
 "Save file {name}?" = "Zapisać plik {name}?"
@@ -4193,36 +4221,40 @@ flag = "PL"
 "macros.ini has no macro for this file" = "macros.ini nie ma makr dla tego pliku"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "To nie jest polecenie edytora: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:839
+# navigator/widgets/editor/file_editor/file_editor.py:869
 "Not with soft wrap" = "Niedostępne przy miękkim zawijaniu"
-# navigator/widgets/editor/file_editor/file_editor.py:841
+# navigator/widgets/editor/file_editor/file_editor.py:871
 "Not with column blocks" = "Niedostępne z blokami kolumnowymi"
-# navigator/widgets/editor/file_editor/file_editor.py:725
+# navigator/widgets/editor/file_editor/file_editor.py:751
 "no file name" = "brak nazwy pliku"
-# navigator/widgets/editor/file_editor/file_editor.py:813, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:843, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "Nie ma czego cofnąć"
-# navigator/widgets/editor/file_editor/file_editor.py:816
+# navigator/widgets/editor/file_editor/file_editor.py:846
 "Nothing to redo" = "Nie ma czego ponowić"
-# navigator/widgets/editor/file_editor/file_editor.py:829
+# navigator/widgets/editor/file_editor/file_editor.py:859
 "The clipboard is empty" = "Schowek jest pusty"
-# navigator/widgets/editor/file_editor/file_editor.py:836
+# navigator/widgets/editor/file_editor/file_editor.py:866
 "The text is empty" = "Tekst jest pusty"
-# navigator/widgets/editor/file_editor/file_editor.py:844
+# navigator/widgets/editor/file_editor/file_editor.py:874
+"The language server has reported no problems" = "Serwer języka nie zgłosił żadnych problemów"
+# navigator/widgets/editor/file_editor/file_editor.py:877
 "Line format works on line blocks" = "Formatowanie wiersza działa na blokach wierszowych"
-# navigator/widgets/editor/file_editor/file_editor.py:1049
+# navigator/widgets/editor/file_editor/file_editor.py:1098
 "Line and column: a click goes to a line" = "Wiersz i kolumna: kliknięcie przechodzi do wiersza"
-# navigator/widgets/editor/file_editor/file_editor.py:1050
+# navigator/widgets/editor/file_editor/file_editor.py:1099
 "The character's code: a click opens the character table" = "Kod znaku: kliknięcie otwiera tablicę znaków"
-# navigator/widgets/editor/file_editor/file_editor.py:1051
+# navigator/widgets/editor/file_editor/file_editor.py:1100
 "Vertical blocks: a click makes them stream blocks" = "Bloki pionowe: kliknięcie zmienia je na strumieniowe"
-# navigator/widgets/editor/file_editor/file_editor.py:1052
+# navigator/widgets/editor/file_editor/file_editor.py:1101
 "Stream blocks: a click makes them vertical" = "Bloki strumieniowe: kliknięcie zmienia je na pionowe"
-# navigator/widgets/editor/file_editor/file_editor.py:1107
+# navigator/widgets/editor/file_editor/file_editor.py:1156
 "Line endings: a click makes them the next kind, a right click offers them all" = "Końce wierszy: kliknięcie zmienia na następny rodzaj, prawy przycisk pokazuje wszystkie"
-# navigator/widgets/editor/file_editor/file_editor.py:1109
+# navigator/widgets/editor/file_editor/file_editor.py:1158
 "Encoding: a click reopens or saves the text in another" = "Kodowanie: kliknięcie otwiera ponownie lub zapisuje tekst w innym"
-# navigator/widgets/editor/file_editor/file_editor.py:820
+# navigator/widgets/editor/file_editor/file_editor.py:850
 "Marker {n} is not placed" = "Znacznik {n} nie jest ustawiony"
+# navigator/widgets/editor/file_editor/language.py:107
+"The language server {name} could not be started: {why}" = "Nie udało się uruchomić serwera języka {name}: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Tekst zawiera znaki, których {encoding} nie potrafi zapisać, więc nie ma bajtów do ponownego odczytu."
 # navigator/widgets/editor/file_editor/line_format.py:72
@@ -5444,48 +5476,50 @@ flag = "PL"
 # navigator/widgets/shell/commands.py:861
 "Highlight File" = "Podśw."
 # navigator/widgets/shell/commands.py:869
+"Language Servers File" = "Plik serwerów języka"
+# navigator/widgets/shell/commands.py:877
 "Macro File" = "Plik makr"
-# navigator/widgets/shell/commands.py:875
+# navigator/widgets/shell/commands.py:883
 "Viewers" = "Podgl."
-# navigator/widgets/shell/commands.py:881
+# navigator/widgets/shell/commands.py:889
 "Editors" = "Edyt."
-# navigator/widgets/shell/commands.py:899
+# navigator/widgets/shell/commands.py:907
 "Panel Defaults" = "Domyślne panele"
-# navigator/widgets/shell/commands.py:909
+# navigator/widgets/shell/commands.py:917
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:921
-"Term" = "Term"
 # navigator/widgets/shell/commands.py:929
+"Term" = "Term"
+# navigator/widgets/shell/commands.py:937
 "Docker shell" = "Powłoka Docker"
-# navigator/widgets/shell/commands.py:936
-"Podman shell" = "Powłoka Podman"
 # navigator/widgets/shell/commands.py:944
+"Podman shell" = "Powłoka Podman"
+# navigator/widgets/shell/commands.py:952
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:953
+# navigator/widgets/shell/commands.py:961
 "Docker" = "Docker"
-# navigator/widgets/shell/commands.py:960
+# navigator/widgets/shell/commands.py:968
 "Podman" = "Podman"
-# navigator/widgets/shell/commands.py:969, navigator/lib/drives/base.py
+# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:979
+# navigator/widgets/shell/commands.py:987
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:988
+# navigator/widgets/shell/commands.py:996
 "Discon" = "Rozłąc"
-# navigator/widgets/shell/commands.py:997
+# navigator/widgets/shell/commands.py:1005
 "Unroot" = "Bezroot"
-# navigator/widgets/shell/commands.py:1006
+# navigator/widgets/shell/commands.py:1014
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1021
-"Comms" = "Komun."
 # navigator/widgets/shell/commands.py:1029
+"Comms" = "Komun."
+# navigator/widgets/shell/commands.py:1037
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1038
+# navigator/widgets/shell/commands.py:1046
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1050
-"GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1058
+"GVfs" = "GVfs"
+# navigator/widgets/shell/commands.py:1066
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1069
+# navigator/widgets/shell/commands.py:1077
 "Backgr" = "Tło"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Powłoka root: polecenia działają jako root do zamknięcia dostępu root"
@@ -6643,6 +6677,8 @@ flag = "PL"
 "A new editor numbers its lines in a gutter" = "Nowy edytor numeruje wiersze na marginesie"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Nowy edytor pokazuje długie wiersze zawinięte przy krawędzi, bez zmiany tekstu"
+# navigator/settings.py
+"A new editor opens its text on the language server lsp.ini names for it" = "Nowy edytor otwiera tekst na serwerze języka, który wskazuje dla niego lsp.ini"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Jak edytor czyta plik spoza UTF-8: utf-8 zachowuje bajty albo strona kodowa"
 # navigator/settings.py

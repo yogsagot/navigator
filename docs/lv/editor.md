@@ -155,6 +155,44 @@ atkal sadala vienādi. Citiem failiem ieraksts ir pelēks. Fails atkal atveras a
 
 ![Redaktors ar Markdown failu: teksts kreisajā pusē, tās pašas piezīmes atveidotas labajā](shots/editor-preview.svg)
 
+## Valodu serveri
+
+Valodas serveris ir programma, kas saprot vienu valodu -- Python, C, Rust, Go, TypeScript un citas -- un pasaka, kas
+tekstā ir nepareizi, kamēr to raksta. Kad *Editor > Options > Language server* ir ieslēgts, redaktors atver tekstu
+serverī, kas paredzēts tā faila veidam, sūta tam to, ko rakstāt, un pasvītro to, ko serveris ziņo. Kad ieslēgti arī
+*Line numbers*, atzīme blakus numuram parāda, kas rindā ir: kļūda, brīdinājums vai piezīme.
+
+| Taustiņš | Ko tas dara |
+|---|---|
+| `Alt+Down` | Pāriet uz nākamo problēmu, no beigām atkal uz pirmo; tās ziņojums uz brīdi parādās |
+| `Alt+Up` | Pāriet uz iepriekšējo |
+| *Editor > Search > Problems...* | Visas problēmas lodziņā; izvēlieties vienu, lai pārietu uz to |
+
+Arī peles turēšana virs pasvītrota vārda parāda tā ziņojumu.
+
+Jaunam redaktoram šī opcija ir izslēgta; `language_servers = yes` faila `navigator.ini` sadaļā `[editor]` to ieslēdz
+visiem. Kurš serveris darbojas kuram failam, nosaka `lsp.ini` blakus `navigator.ini`, ko atver *Options > Language
+servers file edit*:
+
+```ini
+[*.py;*.pyi]
+command = pylsp
+language = python
+roots = pyproject.toml;setup.py;.git
+```
+
+- Katra sadaļa ir [failu maska](panels.md#failu-maskas); serveri izvēlas pirmā sadaļa, kas atbilst failam.
+- `command` ir servera komandrinda. Tukša vai `none` nozīmē, ka šiem failiem servera nav.
+- `language` ir valodas nosaukums tā, kā to zina serveri.
+- `roots` nosauc failus vai mapes, kas iezīmē projekta augšējo mapi; tos meklē, sākot no faila mapes uz augšu.
+  Serveri palaiž vienreiz katram projektam, un to kopīgi izmanto visi projekta faili; to aptur minūti pēc tam, kad
+  aizvērts tā pēdējais fails.
+
+Failā uzskaitīti parastie serveri: `pylsp`, `clangd`, `rust-analyzer`, `gopls`, `typescript-language-server`,
+`bash-language-server`, `lua-language-server` un `jdtls`. Tie nav Navigator daļa: instalējiet tos, kurus vēlaties.
+Par neinstalētu serveri pasaka vienreiz, kad kāds fails to pirmo reizi pieprasa. Serverī atver tikai failus diskā;
+failu attālā diskā vai arhīvā rediģē tāpat kā līdz šim.
+
 ## Projekti
 
 ![Projekts: tā mapes koks kreisajā pusē, divi faili cilnēs un otrā faila teksts](shots/project.svg)

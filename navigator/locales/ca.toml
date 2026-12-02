@@ -131,7 +131,7 @@ flag = "AD"
 "Save ~a~s..." = "Desa ~c~om a..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "Desa-ho ~t~ot..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
 "New ~v~iew" = "No~v~a vista"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "Obre una altra finestra sobre aquest text"
@@ -169,215 +169,231 @@ flag = "AD"
 "~M~atching bracket" = "~P~arèntesi parell"
 # navigator/widgets/editor/edit_window/edit_window.nml:336
 "Jump to the bracket that pairs with the one at the cursor" = "Salta al parèntesi que fa parella amb el del cursor"
+# navigator/widgets/editor/edit_window/edit_window.nml:339
+"Ne~x~t problem" = "Se~g~üent problema"
+# navigator/widgets/editor/edit_window/edit_window.nml:340
+"Go to the next thing the language server reported" = "Va a la següent cosa de què ha informat el servidor de llenguatge"
 # navigator/widgets/editor/edit_window/edit_window.nml:341
-"Pla~c~e marker" = "Posa una ~m~arca"
+"~P~revious problem" = "Problema an~t~erior"
+# navigator/widgets/editor/edit_window/edit_window.nml:342
+"Go to the thing the language server reported before the cursor" = "Va a allò de què el servidor de llenguatge ha informat abans del cursor"
 # navigator/widgets/editor/edit_window/edit_window.nml:343
-"Keep the cursor's place as one of nine markers" = "Desa el lloc del cursor com una de nou marques"
-# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
-"Marker ~1~" = "Marca ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Keep the cursor's place as marker 1" = "Desa el lloc del cursor com a marca 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
-"Marker ~2~" = "Marca ~2~"
-# navigator/widgets/editor/edit_window/edit_window.nml:347
-"Keep the cursor's place as marker 2" = "Desa el lloc del cursor com a marca 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
-"Marker ~3~" = "Marca ~3~"
+"Probl~e~ms..." = "Pr~o~blemes..."
+# navigator/widgets/editor/edit_window/edit_window.nml:344
+"Everything the language server reported, to choose one to go to" = "Tot allò de què ha informat el servidor de llenguatge, per triar on anar"
 # navigator/widgets/editor/edit_window/edit_window.nml:349
-"Keep the cursor's place as marker 3" = "Desa el lloc del cursor com a marca 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
-"Marker ~4~" = "Marca ~4~"
+"Pla~c~e marker" = "Posa una ~m~arca"
 # navigator/widgets/editor/edit_window/edit_window.nml:351
-"Keep the cursor's place as marker 4" = "Desa el lloc del cursor com a marca 4"
+"Keep the cursor's place as one of nine markers" = "Desa el lloc del cursor com una de nou marques"
 # navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
-"Marker ~5~" = "Marca ~5~"
+"Marker ~1~" = "Marca ~1~"
 # navigator/widgets/editor/edit_window/edit_window.nml:353
-"Keep the cursor's place as marker 5" = "Desa el lloc del cursor com a marca 5"
+"Keep the cursor's place as marker 1" = "Desa el lloc del cursor com a marca 1"
 # navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
-"Marker ~6~" = "Marca ~6~"
+"Marker ~2~" = "Marca ~2~"
 # navigator/widgets/editor/edit_window/edit_window.nml:355
-"Keep the cursor's place as marker 6" = "Desa el lloc del cursor com a marca 6"
+"Keep the cursor's place as marker 2" = "Desa el lloc del cursor com a marca 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
-"Marker ~7~" = "Marca ~7~"
+"Marker ~3~" = "Marca ~3~"
 # navigator/widgets/editor/edit_window/edit_window.nml:357
-"Keep the cursor's place as marker 7" = "Desa el lloc del cursor com a marca 7"
+"Keep the cursor's place as marker 3" = "Desa el lloc del cursor com a marca 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
-"Marker ~8~" = "Marca ~8~"
+"Marker ~4~" = "Marca ~4~"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
-"Keep the cursor's place as marker 8" = "Desa el lloc del cursor com a marca 8"
+"Keep the cursor's place as marker 4" = "Desa el lloc del cursor com a marca 4"
 # navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
-"Marker ~9~" = "Marca ~9~"
+"Marker ~5~" = "Marca ~5~"
 # navigator/widgets/editor/edit_window/edit_window.nml:361
+"Keep the cursor's place as marker 5" = "Desa el lloc del cursor com a marca 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:362, navigator/widgets/editor/edit_window/edit_window.nml:383
+"Marker ~6~" = "Marca ~6~"
+# navigator/widgets/editor/edit_window/edit_window.nml:363
+"Keep the cursor's place as marker 6" = "Desa el lloc del cursor com a marca 6"
+# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:385
+"Marker ~7~" = "Marca ~7~"
+# navigator/widgets/editor/edit_window/edit_window.nml:365
+"Keep the cursor's place as marker 7" = "Desa el lloc del cursor com a marca 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:366, navigator/widgets/editor/edit_window/edit_window.nml:387
+"Marker ~8~" = "Marca ~8~"
+# navigator/widgets/editor/edit_window/edit_window.nml:367
+"Keep the cursor's place as marker 8" = "Desa el lloc del cursor com a marca 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:368, navigator/widgets/editor/edit_window/edit_window.nml:389
+"Marker ~9~" = "Marca ~9~"
+# navigator/widgets/editor/edit_window/edit_window.nml:369
 "Keep the cursor's place as marker 9" = "Desa el lloc del cursor com a marca 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:362
-"G~o~ to marker" = "Vés a la ma~r~ca"
-# navigator/widgets/editor/edit_window/edit_window.nml:364
-"Take the cursor back to a place kept as a marker" = "Torna el cursor a un lloc desat com a marca"
-# navigator/widgets/editor/edit_window/edit_window.nml:366
-"Take the cursor back to marker 1" = "Torna el cursor a la marca 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:368
-"Take the cursor back to marker 2" = "Torna el cursor a la marca 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:370
-"Take the cursor back to marker 3" = "Torna el cursor a la marca 3"
+"G~o~ to marker" = "Vés a la ma~r~ca"
 # navigator/widgets/editor/edit_window/edit_window.nml:372
-"Take the cursor back to marker 4" = "Torna el cursor a la marca 4"
+"Take the cursor back to a place kept as a marker" = "Torna el cursor a un lloc desat com a marca"
 # navigator/widgets/editor/edit_window/edit_window.nml:374
-"Take the cursor back to marker 5" = "Torna el cursor a la marca 5"
+"Take the cursor back to marker 1" = "Torna el cursor a la marca 1"
 # navigator/widgets/editor/edit_window/edit_window.nml:376
-"Take the cursor back to marker 6" = "Torna el cursor a la marca 6"
+"Take the cursor back to marker 2" = "Torna el cursor a la marca 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Take the cursor back to marker 7" = "Torna el cursor a la marca 7"
+"Take the cursor back to marker 3" = "Torna el cursor a la marca 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"Take the cursor back to marker 8" = "Torna el cursor a la marca 8"
+"Take the cursor back to marker 4" = "Torna el cursor a la marca 4"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"Take the cursor back to marker 9" = "Torna el cursor a la marca 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:383
-"Pa~r~agraph" = "~P~aràgraf"
-# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:397
-"~J~ustify" = "~J~ustifica"
+"Take the cursor back to marker 5" = "Torna el cursor a la marca 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:384
+"Take the cursor back to marker 6" = "Torna el cursor a la marca 6"
 # navigator/widgets/editor/edit_window/edit_window.nml:386
-"Justify the block's paragraph to both margins" = "Justifica el paràgraf del bloc als dos marges"
-# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:399
-"~R~ight" = "~D~reta"
-# navigator/widgets/editor/edit_window/edit_window.nml:388, navigator/widgets/editor/edit_window/edit_window.nml:401
-"~L~eft" = "~E~squerra"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:403
-"~C~enter" = "~C~entre"
+"Take the cursor back to marker 7" = "Torna el cursor a la marca 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:388
+"Take the cursor back to marker 8" = "Torna el cursor a la marca 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Take the cursor back to marker 9" = "Torna el cursor a la marca 9"
+# navigator/widgets/editor/edit_window/edit_window.nml:391
+"Pa~r~agraph" = "~P~aràgraf"
+# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/edit_window/edit_window.nml:405
+"~J~ustify" = "~J~ustifica"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"Current li~n~e" = "Línia ~a~ctual"
-# navigator/widgets/editor/edit_window/edit_window.nml:396
-"Format the cursor's line alone" = "Formata només la línia del cursor"
-# navigator/widgets/editor/edit_window/edit_window.nml:398
-"Justify the cursor's line to both margins" = "Justifica la línia del cursor als dos marges"
-# navigator/widgets/editor/edit_window/edit_window.nml:400
-"Put the cursor's line against the right margin" = "Posa la línia del cursor contra el marge dret"
+"Justify the block's paragraph to both margins" = "Justifica el paràgraf del bloc als dos marges"
+# navigator/widgets/editor/edit_window/edit_window.nml:395, navigator/widgets/editor/edit_window/edit_window.nml:407
+"~R~ight" = "~D~reta"
+# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/edit_window/edit_window.nml:409
+"~L~eft" = "~E~squerra"
+# navigator/widgets/editor/edit_window/edit_window.nml:397, navigator/widgets/editor/edit_window/edit_window.nml:411
+"~C~enter" = "~C~entre"
 # navigator/widgets/editor/edit_window/edit_window.nml:402
-"Put the cursor's line at the left margin" = "Posa la línia del cursor al marge esquerre"
+"Current li~n~e" = "Línia ~a~ctual"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"Center the cursor's line between the margins" = "Centra la línia del cursor entre els marges"
+"Format the cursor's line alone" = "Formata només la línia del cursor"
 # navigator/widgets/editor/edit_window/edit_window.nml:406
-"~M~argins..." = "~M~arges..."
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/editor/edit_window/edit_window.nml:461 ...
-"~B~lock" = "~B~loc"
+"Justify the cursor's line to both margins" = "Justifica la línia del cursor als dos marges"
+# navigator/widgets/editor/edit_window/edit_window.nml:408
+"Put the cursor's line against the right margin" = "Posa la línia del cursor contra el marge dret"
+# navigator/widgets/editor/edit_window/edit_window.nml:410
+"Put the cursor's line at the left margin" = "Posa la línia del cursor al marge esquerre"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Mar~k~ start" = "Marca l'~i~nici"
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Begin the block at the cursor" = "Comença el bloc al cursor"
+"Center the cursor's line between the margins" = "Centra la línia del cursor entre els marges"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"Mark ~e~nd" = "Marca el ~f~inal"
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"End the block at the cursor" = "Acaba el bloc al cursor"
-# navigator/widgets/editor/edit_window/edit_window.nml:416
-"Mark ~w~ord" = "Marca la ~p~araula"
-# navigator/widgets/editor/edit_window/edit_window.nml:417
-"Mark the word at the cursor as the block" = "Marca la paraula del cursor com a bloc"
-# navigator/widgets/editor/edit_window/edit_window.nml:418
-"Mark li~n~e" = "Marca la ~l~ínia"
-# navigator/widgets/editor/edit_window/edit_window.nml:419
-"Mark the cursor's line as the block" = "Marca la línia del cursor com a bloc"
+"~M~argins..." = "~M~arges..."
+# navigator/widgets/editor/edit_window/edit_window.nml:415, navigator/widgets/editor/edit_window/edit_window.nml:464, navigator/widgets/editor/edit_window/edit_window.nml:469 ...
+"~B~lock" = "~B~loc"
+# navigator/widgets/editor/edit_window/edit_window.nml:420
+"Mar~k~ start" = "Marca l'~i~nici"
 # navigator/widgets/editor/edit_window/edit_window.nml:421
-"~G~o to block start" = "~V~és a l'inici del bloc"
+"Begin the block at the cursor" = "Comença el bloc al cursor"
 # navigator/widgets/editor/edit_window/edit_window.nml:422
-"Take the cursor to where the block begins" = "Porta el cursor on comença el bloc"
+"Mark ~e~nd" = "Marca el ~f~inal"
 # navigator/widgets/editor/edit_window/edit_window.nml:423
-"Go to block en~d~" = "Vés al final del ~b~loc"
+"End the block at the cursor" = "Acaba el bloc al cursor"
 # navigator/widgets/editor/edit_window/edit_window.nml:424
-"Take the cursor to where the block ends" = "Porta el cursor on acaba el bloc"
+"Mark ~w~ord" = "Marca la ~p~araula"
+# navigator/widgets/editor/edit_window/edit_window.nml:425
+"Mark the word at the cursor as the block" = "Marca la paraula del cursor com a bloc"
 # navigator/widgets/editor/edit_window/edit_window.nml:426
-"~M~ove" = "~M~ou"
-# navigator/widgets/editor/edit_window/edit_window.nml:428
-"~I~ndent" = "~S~agna"
+"Mark li~n~e" = "Marca la ~l~ínia"
+# navigator/widgets/editor/edit_window/edit_window.nml:427
+"Mark the cursor's line as the block" = "Marca la línia del cursor com a bloc"
 # navigator/widgets/editor/edit_window/edit_window.nml:429
-"~U~nindent" = "~T~reu el sagnat"
+"~G~o to block start" = "~V~és a l'inici del bloc"
+# navigator/widgets/editor/edit_window/edit_window.nml:430
+"Take the cursor to where the block begins" = "Porta el cursor on comença el bloc"
 # navigator/widgets/editor/edit_window/edit_window.nml:431
-"~H~ide/show block" = "~O~culta/mostra el bloc"
+"Go to block en~d~" = "Vés al final del ~b~loc"
 # navigator/widgets/editor/edit_window/edit_window.nml:432
-"Hide the marked block, or show it again" = "Oculta el bloc marcat, o torna a mostrar-lo"
+"Take the cursor to where the block ends" = "Porta el cursor on acaba el bloc"
 # navigator/widgets/editor/edit_window/edit_window.nml:434
-"U~p~percase" = "Majúsc~u~les"
-# navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:457
-"~L~owercase" = "Mi~n~úscules"
+"~M~ove" = "~M~ou"
 # navigator/widgets/editor/edit_window/edit_window.nml:436
-"Capi~t~alize" = "Primera ma~j~úscula"
-# navigator/widgets/editor/edit_window/edit_window.nml:438
-"~S~ort" = "O~r~dena"
+"~I~ndent" = "~S~agna"
+# navigator/widgets/editor/edit_window/edit_window.nml:437
+"~U~nindent" = "~T~reu el sagnat"
 # navigator/widgets/editor/edit_window/edit_window.nml:439
-"Sort the lines by the column block" = "Ordena les línies segons el bloc de columna"
-# navigator/widgets/editor/edit_window/edit_window.nml:441
-"C~a~lculate sum" = "C~a~lcula la suma"
+"~H~ide/show block" = "~O~culta/mostra el bloc"
+# navigator/widgets/editor/edit_window/edit_window.nml:440
+"Hide the marked block, or show it again" = "Oculta el bloc marcat, o torna a mostrar-lo"
 # navigator/widgets/editor/edit_window/edit_window.nml:442
-"Add up the column block's numbers; the sum goes to the clipboard" = "Suma els números del bloc de columna; la suma va al porta-retalls"
-# navigator/widgets/editor/edit_window/edit_window.nml:443
-"~M~isc" = "~V~aris"
-# navigator/widgets/editor/edit_window/edit_window.nml:445
-"Insert ~d~ate" = "Insereix la ~d~ata"
+"U~p~percase" = "Majúsc~u~les"
+# navigator/widgets/editor/edit_window/edit_window.nml:443, navigator/widgets/editor/edit_window/edit_window.nml:465
+"~L~owercase" = "Mi~n~úscules"
+# navigator/widgets/editor/edit_window/edit_window.nml:444
+"Capi~t~alize" = "Primera ma~j~úscula"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"Insert ~t~ime" = "Insereix l'~h~ora"
+"~S~ort" = "O~r~dena"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Du~p~licate line" = "Du~p~lica la línia"
-# navigator/widgets/editor/edit_window/edit_window.nml:448, navigator/widgets/shell/main_menu/main_menu.nml:377
-"Character ta~b~le" = "T~a~ula de caràcters"
+"Sort the lines by the column block" = "Ordena les línies segons el bloc de columna"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Line Dra~w~ing" = "Dibuix de ~l~ínies"
+"C~a~lculate sum" = "C~a~lcula la suma"
 # navigator/widgets/editor/edit_window/edit_window.nml:450
+"Add up the column block's numbers; the sum goes to the clipboard" = "Suma els números del bloc de columna; la suma va al porta-retalls"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"~M~isc" = "~V~aris"
+# navigator/widgets/editor/edit_window/edit_window.nml:453
+"Insert ~d~ate" = "Insereix la ~d~ata"
+# navigator/widgets/editor/edit_window/edit_window.nml:454
+"Insert ~t~ime" = "Insereix l'~h~ora"
+# navigator/widgets/editor/edit_window/edit_window.nml:455
+"Du~p~licate line" = "Du~p~lica la línia"
+# navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "T~a~ula de caràcters"
+# navigator/widgets/editor/edit_window/edit_window.nml:457
+"Line Dra~w~ing" = "Dibuix de ~l~ínies"
+# navigator/widgets/editor/edit_window/edit_window.nml:458
 "Draw lines with the arrow keys: off, single, double" = "Dibuixa línies amb les fletxes: desactivat, simple, doble"
-# navigator/widgets/editor/edit_window/edit_window.nml:452
+# navigator/widgets/editor/edit_window/edit_window.nml:460
 "~U~ppercase" = "~M~ajúscules"
-# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/editor/edit_window/edit_window.nml:459, navigator/widgets/editor/edit_window/edit_window.nml:464
+# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/edit_window/edit_window.nml:467, navigator/widgets/editor/edit_window/edit_window.nml:472
 "~W~ord" = "~P~araula"
-# navigator/widgets/editor/edit_window/edit_window.nml:455, navigator/widgets/editor/edit_window/edit_window.nml:460, navigator/widgets/editor/edit_window/edit_window.nml:465
+# navigator/widgets/editor/edit_window/edit_window.nml:463, navigator/widgets/editor/edit_window/edit_window.nml:468, navigator/widgets/editor/edit_window/edit_window.nml:473
 "~L~ine" = "~L~ínia"
-# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:470, navigator/widgets/editor/file_editor/mouse.py:83
 "~C~apitalize" = "P~r~imera majúscula"
-# navigator/widgets/editor/edit_window/edit_window.nml:467
-"Optio~n~s" = "Opc~i~ons"
-# navigator/widgets/editor/edit_window/edit_window.nml:469
-"~B~ackspace indents" = "~R~etrocés sagna"
-# navigator/widgets/editor/edit_window/edit_window.nml:470
-"Backspace at a line's start goes back to an indent above" = "Retrocés a l'inici d'una línia torna a un sagnat de dalt"
-# navigator/widgets/editor/edit_window/edit_window.nml:471
-"AutoB~r~ackets" = "~P~arèntesis automàtics"
-# navigator/widgets/editor/edit_window/edit_window.nml:472
-"Auto~i~ndent" = "Sagnat a~u~tomàtic"
-# navigator/widgets/editor/edit_window/edit_window.nml:473
-"~A~uto wrap" = "~A~justament automàtic"
-# navigator/widgets/editor/edit_window/edit_window.nml:474, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "Justi~f~ica en ajustar"
 # navigator/widgets/editor/edit_window/edit_window.nml:475
-"Widen a wrapped line to the margin" = "Eixampla fins al marge una línia ajustada"
-# navigator/widgets/editor/edit_window/edit_window.nml:476, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "Blocs ~v~erticals"
+"Optio~n~s" = "Opc~i~ons"
 # navigator/widgets/editor/edit_window/edit_window.nml:477
-"Mark column blocks instead of line ones" = "Marca blocs de columna en lloc de línia"
-# navigator/widgets/editor/edit_window/edit_window.nml:478, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "E~m~plenament òptim"
+"~B~ackspace indents" = "~R~etrocés sagna"
+# navigator/widgets/editor/edit_window/edit_window.nml:478
+"Backspace at a line's start goes back to an indent above" = "Retrocés a l'inici d'una línia torna a un sagnat de dalt"
 # navigator/widgets/editor/edit_window/edit_window.nml:479
-"Write blanks as tabs where they reach a tab stop" = "Escriu els espais com a tabulacions on arriben a una aturada"
+"AutoB~r~ackets" = "~P~arèntesis automàtics"
+# navigator/widgets/editor/edit_window/edit_window.nml:480
+"Auto~i~ndent" = "Sagnat a~u~tomàtic"
 # navigator/widgets/editor/edit_window/edit_window.nml:481
-"~T~ab characters" = "Caràcters de ~t~abulació"
-# navigator/widgets/editor/edit_window/edit_window.nml:482
-"Tab types tab characters, not spaces" = "Tab escriu tabulacions, no espais"
-# navigator/widgets/editor/edit_window/edit_window.nml:484
-"Soft ~w~rap" = "Ajustament ~s~uau"
+"~A~uto wrap" = "~A~justament automàtic"
+# navigator/widgets/editor/edit_window/edit_window.nml:482, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "Justi~f~ica en ajustar"
+# navigator/widgets/editor/edit_window/edit_window.nml:483
+"Widen a wrapped line to the margin" = "Eixampla fins al marge una línia ajustada"
+# navigator/widgets/editor/edit_window/edit_window.nml:484, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "Blocs ~v~erticals"
 # navigator/widgets/editor/edit_window/edit_window.nml:485
-"Show long lines wrapped at the edge, the text unchanged" = "Mostra les línies llargues ajustades a la vora, sense canviar el text"
+"Mark column blocks instead of line ones" = "Marca blocs de columna en lloc de línia"
+# navigator/widgets/editor/edit_window/edit_window.nml:486, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "E~m~plenament òptim"
 # navigator/widgets/editor/edit_window/edit_window.nml:487
-"Split ~p~review" = "Visualització d~i~vidida"
-# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/option_items.py:116
-"Show a Markdown or HTML text rendered beside itself" = "Mostra un text Markdown o HTML processat al seu costat"
+"Write blanks as tabs where they reach a tab stop" = "Escriu els espais com a tabulacions on arriben a una aturada"
+# navigator/widgets/editor/edit_window/edit_window.nml:489
+"~T~ab characters" = "Caràcters de ~t~abulació"
 # navigator/widgets/editor/edit_window/edit_window.nml:490
-"Line ~n~umbers" = "~N~úmeros de línia"
-# navigator/widgets/editor/edit_window/edit_window.nml:491
-"Number the lines in a gutter beside the text" = "Numera les línies en un marge al costat del text"
+"Tab types tab characters, not spaces" = "Tab escriu tabulacions, no espais"
 # navigator/widgets/editor/edit_window/edit_window.nml:492
-"Current ~l~ine highlight" = "Ressalta la ~l~ínia actual"
+"Soft ~w~rap" = "Ajustament ~s~uau"
 # navigator/widgets/editor/edit_window/edit_window.nml:493
-"Current ~c~olumn highlight" = "Ressalta la ~c~olumna actual"
-# navigator/widgets/editor/edit_window/edit_window.nml:494
-"Syntax ~h~ighlight" = "Ressaltat ~d~e sintaxi"
-# navigator/widgets/editor/edit_window/edit_window.nml:496
-"Show hi~d~den characters" = "Mostra els caràcters ~o~cults"
+"Show long lines wrapped at the edge, the text unchanged" = "Mostra les línies llargues ajustades a la vora, sense canviar el text"
+# navigator/widgets/editor/edit_window/edit_window.nml:495
+"Split ~p~review" = "Visualització d~i~vidida"
+# navigator/widgets/editor/edit_window/edit_window.nml:496, navigator/widgets/editor/option_items.py:116
+"Show a Markdown or HTML text rendered beside itself" = "Mostra un text Markdown o HTML processat al seu costat"
+# navigator/widgets/editor/edit_window/edit_window.nml:498
+"Line ~n~umbers" = "~N~úmeros de línia"
+# navigator/widgets/editor/edit_window/edit_window.nml:499
+"Number the lines in a gutter beside the text" = "Numera les línies en un marge al costat del text"
 # navigator/widgets/editor/edit_window/edit_window.nml:501
+"Lan~g~uage server" = "S~e~rvidor de llenguatge"
+# navigator/widgets/editor/edit_window/edit_window.nml:502
+"Open the text on the language server lsp.ini names for it" = "Obre el text al servidor de llenguatge que lsp.ini hi indica"
+# navigator/widgets/editor/edit_window/edit_window.nml:503
+"Current ~l~ine highlight" = "Ressalta la ~l~ínia actual"
+# navigator/widgets/editor/edit_window/edit_window.nml:504
+"Current ~c~olumn highlight" = "Ressalta la ~c~olumna actual"
+# navigator/widgets/editor/edit_window/edit_window.nml:505
+"Syntax ~h~ighlight" = "Ressaltat ~d~e sintaxi"
+# navigator/widgets/editor/edit_window/edit_window.nml:507
+"Show hi~d~den characters" = "Mostra els caràcters ~o~cults"
+# navigator/widgets/editor/edit_window/edit_window.nml:512
 "File t~y~pe" = "Tip~u~s de fitxer"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Substitueix"
@@ -1789,7 +1805,7 @@ flag = "AD"
 "1~0~ minutes" = "1~0~ minuts"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "Usa el ~r~atolí per cridar-lo"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1481, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
 "Settings" = "Configuració"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "L'editor i el visualitzador interns, el porta-retalls, els fitxers temporals, les fallades i l'accés root"
@@ -2207,7 +2223,7 @@ flag = "AD"
 "Pro~j~ects" = "Pro~j~ectes"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Obre una carpeta com a projecte: el seu arbre, i els fitxers en pestanyes"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:603
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
 "~L~ist..." = "~L~lista..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Els projectes oberts abans, el més recent primer"
@@ -2557,67 +2573,71 @@ flag = "AD"
 "Macro file e~d~it..." = "Edita el fitxer de ~m~acros..."
 # navigator/widgets/shell/main_menu/main_menu.nml:546
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Edita macros.ini: les macros de l'editor, oferides amb Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:547
-"~G~lobal menu definition..." = "Defi~n~ició del menú global..."
-# navigator/widgets/shell/main_menu/main_menu.nml:549
-"Edit the F2 user menu used everywhere" = "Edita el menú d'usuari F2 que s'usa a tot arreu"
+# navigator/widgets/shell/main_menu/main_menu.nml:548
+"Lang~u~age servers file edit..." = "Edita el fitxer de servidors de lleng~u~atge..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Local ~m~enu definition..." = "Definició del menú ~l~ocal..."
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Edit this directory's own F2 user menu" = "Edita el menú d'usuari F2 propi d'aquest directori"
+"Edit lsp.ini: which language server the editor uses for which file" = "Edita lsp.ini: quin servidor de llenguatge fa servir l'editor per a cada fitxer"
+# navigator/widgets/shell/main_menu/main_menu.nml:551
+"~G~lobal menu definition..." = "Defi~n~ició del menú global..."
 # navigator/widgets/shell/main_menu/main_menu.nml:553
-"~V~iewers..." = "~V~isualitzadors..."
-# navigator/widgets/shell/main_menu/main_menu.nml:555
-"Edit viewers.ini: the external viewer for each kind of file" = "Edita viewers.ini: el visualitzador extern per a cada tipus de fitxer"
+"Edit the F2 user menu used everywhere" = "Edita el menú d'usuari F2 que s'usa a tot arreu"
+# navigator/widgets/shell/main_menu/main_menu.nml:554
+"Local ~m~enu definition..." = "Definició del menú ~l~ocal..."
 # navigator/widgets/shell/main_menu/main_menu.nml:556
-"~E~ditors..." = "~E~ditors..."
-# navigator/widgets/shell/main_menu/main_menu.nml:558
-"Edit editors.ini: the external editor for each kind of file" = "Edita editors.ini: l'editor extern per a cada tipus de fitxer"
+"Edit this directory's own F2 user menu" = "Edita el menú d'usuari F2 propi d'aquest directori"
+# navigator/widgets/shell/main_menu/main_menu.nml:557
+"~V~iewers..." = "~V~isualitzadors..."
+# navigator/widgets/shell/main_menu/main_menu.nml:559
+"Edit viewers.ini: the external viewer for each kind of file" = "Edita viewers.ini: el visualitzador extern per a cada tipus de fitxer"
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~S~ave desktop" = "~D~esa l'escriptori"
+"~E~ditors..." = "~E~ditors..."
 # navigator/widgets/shell/main_menu/main_menu.nml:562
+"Edit editors.ini: the external editor for each kind of file" = "Edita editors.ini: l'editor extern per a cada tipus de fitxer"
+# navigator/widgets/shell/main_menu/main_menu.nml:564
+"~S~ave desktop" = "~D~esa l'escriptori"
+# navigator/widgets/shell/main_menu/main_menu.nml:566
 "Keep the open windows, to have them back later" = "Conserva les finestres obertes, per recuperar-les després"
-# navigator/widgets/shell/main_menu/main_menu.nml:563
-"~L~oad desktop" = "Carrega l'escri~p~tori"
-# navigator/widgets/shell/main_menu/main_menu.nml:565
-"Replace these windows with the ones last saved" = "Substitueix aquestes finestres per les últimes desades"
 # navigator/widgets/shell/main_menu/main_menu.nml:567
-"C~o~lors..." = "C~o~lors..."
+"~L~oad desktop" = "Carrega l'escri~p~tori"
 # navigator/widgets/shell/main_menu/main_menu.nml:569
-"S~t~ore palette" = "Desa la pale~t~a"
+"Replace these windows with the ones last saved" = "Substitueix aquestes finestres per les últimes desades"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"Save the colours as a theme of your own" = "Desa els colors com a tema propi"
-# navigator/widgets/shell/main_menu/main_menu.nml:572
-"Lo~a~d palette" = "C~a~rrega la paleta"
-# navigator/widgets/shell/main_menu/main_menu.nml:574
-"Use colours saved in a file" = "Usa colors desats en un fitxer"
+"C~o~lors..." = "C~o~lors..."
+# navigator/widgets/shell/main_menu/main_menu.nml:573
+"S~t~ore palette" = "Desa la pale~t~a"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"~W~indow" = "F~i~nestra"
+"Save the colours as a theme of your own" = "Desa els colors com a tema propi"
+# navigator/widgets/shell/main_menu/main_menu.nml:576
+"Lo~a~d palette" = "C~a~rrega la paleta"
 # navigator/widgets/shell/main_menu/main_menu.nml:578
-"Arrange, switch between and close windows" = "Disposa, canvia i tanca finestres"
+"Use colours saved in a file" = "Usa colors desats en un fitxer"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
+"~W~indow" = "F~i~nestra"
+# navigator/widgets/shell/main_menu/main_menu.nml:582
+"Arrange, switch between and close windows" = "Disposa, canvia i tanca finestres"
+# navigator/widgets/shell/main_menu/main_menu.nml:583
 "~T~ile" = "~M~osaic"
-# navigator/widgets/shell/main_menu/main_menu.nml:581
+# navigator/widgets/shell/main_menu/main_menu.nml:585
 "C~a~scade" = "C~a~scada"
-# navigator/widgets/shell/main_menu/main_menu.nml:587
-"Open another window on this editor's text" = "Obre una altra finestra sobre el text d'aquest editor"
-# navigator/widgets/shell/main_menu/main_menu.nml:588
-"Cl~o~se all" = "Tan~c~a-ho tot"
 # navigator/widgets/shell/main_menu/main_menu.nml:591
+"Open another window on this editor's text" = "Obre una altra finestra sobre el text d'aquest editor"
+# navigator/widgets/shell/main_menu/main_menu.nml:592
+"Cl~o~se all" = "Tan~c~a-ho tot"
+# navigator/widgets/shell/main_menu/main_menu.nml:595
 "~S~ize/Move" = "M~i~da/Mou"
-# navigator/widgets/shell/main_menu/main_menu.nml:593
+# navigator/widgets/shell/main_menu/main_menu.nml:597
 "Move and size the window with the keyboard" = "Mou i redimensiona la finestra amb el teclat"
-# navigator/widgets/shell/main_menu/main_menu.nml:594
-"~Z~oom" = "Am~p~lia"
-# navigator/widgets/shell/main_menu/main_menu.nml:596
-"~N~ext" = "~S~egüent"
 # navigator/widgets/shell/main_menu/main_menu.nml:598
+"~Z~oom" = "Am~p~lia"
+# navigator/widgets/shell/main_menu/main_menu.nml:600
+"~N~ext" = "~S~egüent"
+# navigator/widgets/shell/main_menu/main_menu.nml:602
 "~P~revious" = "A~n~terior"
-# navigator/widgets/shell/main_menu/main_menu.nml:605
-"All the windows, to switch to one or close it" = "Totes les finestres, per canviar a una o tancar-la"
-# navigator/widgets/shell/main_menu/main_menu.nml:607
-"~B~ackground operation..." = "~O~peració en segon pla..."
 # navigator/widgets/shell/main_menu/main_menu.nml:609
+"All the windows, to switch to one or close it" = "Totes les finestres, per canviar a una o tancar-la"
+# navigator/widgets/shell/main_menu/main_menu.nml:611
+"~B~ackground operation..." = "~O~peració en segon pla..."
+# navigator/widgets/shell/main_menu/main_menu.nml:613
 "Bring back the progress box of a copy or an erase running in the background" = "Recupera la caixa de progrés d'una còpia o esborrat en segon pla"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Paràmetres del menú"
@@ -2997,25 +3017,25 @@ flag = "AD"
 "~F~irst row is a header" = "Primera ~f~ila és capçalera"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~x~"
-# navigator/__main__.py:751
+# navigator/__main__.py:758
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "No s'ha pogut llegir el porta-retalls de l'escriptori, així que el Navigator ha enganxat la seva última còpia. Instal·leu xclip o xsel (X11), o wl-clipboard (Wayland), per compartir el porta-retalls amb altres programes."
-# navigator/__main__.py:553, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
 "A program in the console has the keys" = "Un programa de la consola té les tecles"
-# navigator/__main__.py:555
+# navigator/__main__.py:562
 "The console is over the windows: Alt-X is the program's" = "La consola és sobre les finestres: Alt-X és del programa"
-# navigator/__main__.py:667
+# navigator/__main__.py:674
 "{n} operation is running in the background. Stop it and quit?" = ["Hi ha {n} operació en segon pla. L'atureu i sortiu?", "Hi ha {n} operacions en segon pla. Les atureu i sortiu?"]
 # navigator/__main__.py:220
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "Dins de tmux el Navigator no pot desactivar el tractament de dreta a esquerra del terminal mateix. Si l'hebreu o l'àrab es llegeixen al revés, desactiveu-lo a la configuració del terminal."
-# navigator/__main__.py:558
+# navigator/__main__.py:565
 "The command line is hidden" = "La línia d'ordres està oculta"
-# navigator/__main__.py:561, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
 "The editor has the keys" = "L'editor té les tecles"
 # navigator/__main__.py:222
 "Right-to-left text" = "Text de dreta a esquerra"
-# navigator/__main__.py:1154
+# navigator/__main__.py:1161
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: ha fallat {n} pas de neteja en sortir; vegeu {log}", "nav: han fallat {n} passos de neteja en sortir; vegeu {log}"]
-# navigator/__main__.py:756
+# navigator/__main__.py:763
 "Clipboard" = "Porta-retalls"
 # navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
 "Cannot edit file" = "No es pot editar el fitxer"
@@ -3691,49 +3711,49 @@ flag = "AD"
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "Opcions > Configuració > Confirmacions (dlgConfirmations del DN)"
 # navigator/settings.py:536
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "Opcions > Configuració > Editor/Visualitzador -- l'editor (dlgEditorDefaults del DN)"
-# navigator/settings.py:620
+# navigator/settings.py:627
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "Opcions > Configuració > Editor/Visualitzador -- el visualitzador (dlgEditorDefaults del DN)"
-# navigator/settings.py:706
+# navigator/settings.py:713
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "Opcions > Gestor de fitxers > Configura (dlgFMSetup del DN)"
-# navigator/settings.py:794
+# navigator/settings.py:801
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "Opcions > Gestor de fitxers > Predeterminats del gestor nou (dlgFMDefaults del DN)"
-# navigator/settings.py:848
+# navigator/settings.py:855
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "Opcions > Gestor de fitxers > Plafó d'informació (dlgDriveInfoSetup del DN)"
-# navigator/settings.py:887
+# navigator/settings.py:894
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "Opcions > Gestor de fitxers > Columnes predeterminades (dlgColumnsDefaults del DN)"
-# navigator/settings.py:935
+# navigator/settings.py:942
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "Opcions > Gestor de fitxers > Grups de ressaltat (dlgHighlightGroups del DN)"
-# navigator/settings.py:950
+# navigator/settings.py:957
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "Opcions > Configuració > Estalvis de pantalla (TSaversDialog del DN)"
-# navigator/settings.py:982
+# navigator/settings.py:989
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "Opcions > Configuració > País (dlgCountrySetup del DN)"
-# navigator/settings.py:1033
+# navigator/settings.py:1040
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > Joc > Configura (dlgGameSetup del DN)"
-# navigator/settings.py:1049
+# navigator/settings.py:1056
 "Utilities > Calculator (not DN's)" = "Utilitats > Calculadora (no és del DN)"
-# navigator/settings.py:1070
+# navigator/settings.py:1077
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "Fitxer > Codifica en UU / Descodifica UU (dlgUUEncode, dlgUUDecode del DN)"
-# navigator/settings.py:1098
+# navigator/settings.py:1105
 "File > Split/combine (DN's dlgSplitFile)" = "Fitxer > Divideix/combina (dlgSplitFile del DN)"
-# navigator/settings.py:1109
+# navigator/settings.py:1116
 "Make list file, Alt+L (DN's dlgMakeList)" = "Crea un fitxer de llista, Alt+L (dlgMakeList del DN)"
-# navigator/settings.py:1120
+# navigator/settings.py:1127
 "File > Checksums > Calculate (not DN's)" = "Fitxer > Sumes de verificació > Calcula (no és del DN)"
-# navigator/settings.py:1135
+# navigator/settings.py:1142
 "File > Encoding > Convert text (not DN's)" = "Fitxer > Codificació > Converteix el text (no és del DN)"
-# navigator/settings.py:1157
+# navigator/settings.py:1164
 "File > Encryption (not DN's)" = "Fitxer > Xifratge (no és del DN)"
-# navigator/settings.py:1177
+# navigator/settings.py:1184
 "Panel > Compare directories > Synchronize (not DN's)" = "Plafó > Compara directoris > Sincronitza (no és del DN)"
-# navigator/settings.py:1195
+# navigator/settings.py:1202
 "Utilities > Process list (not DN's)" = "Utilitats > Llista de processos (no és del DN)"
-# navigator/settings.py:1205
+# navigator/settings.py:1212
 "Utilities > Services (not DN's)" = "Utilitats > Serveis (no és del DN)"
-# navigator/settings.py:1223
+# navigator/settings.py:1230
 "Utilities > System monitor (not DN's)" = "Utilitats > Monitor del sistema (no és del DN)"
-# navigator/settings.py:1235
+# navigator/settings.py:1242
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Opcions > Configuració > Comunicacions (cmSetupModem del DN)"
-# navigator/settings.py:1474
+# navigator/settings.py:1481
 "Settings could not be saved to {path}: {error}. They stay for this session." = "No s'ha pogut desar la configuració a {path}: {error}. Es manté per a aquesta sessió."
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "No s'han pogut escriure els canvis a {name}: {error}"
@@ -3971,7 +3991,7 @@ flag = "AD"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} ha canviat allà des que es va portar. El sobreescriviu?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} ha canviat. El torneu a pujar a {place}?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1309 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
 "Warning" = "Avís"
 # navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
 "Cannot write {path}: {error}" = "No es pot escriure {path}: {error}"
@@ -4131,15 +4151,23 @@ flag = "AD"
 "Save all" = "Desa-ho tot"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Arbre del projecte"
+# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:135
+"Language server" = "Servidor de llenguatge"
+# navigator/widgets/editor/commands.py:792
+"Next problem" = "Següent problema"
+# navigator/widgets/editor/commands.py:799
+"Previous problem" = "Problema anterior"
+# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:214, navigator/widgets/editor/file_editor/language.py:219
+"Problems" = "Problemes"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) a la línia {line} no es pot escriure en {encoding}"
 # navigator/widgets/editor/edit_window/edit_window.py:571
 "Not for SmartPad" = "No per a SmartPad"
 # navigator/widgets/editor/edit_window/edit_window.py:573
 "Only for Markdown and HTML files" = "Només per a fitxers Markdown i HTML"
-# navigator/widgets/editor/edit_window/edit_window.py:1307
+# navigator/widgets/editor/edit_window/edit_window.py:1310
 "Untitled" = "Sense títol"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:810
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:840
 "No block is marked" = "No hi ha cap bloc marcat"
 # navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "Copia el bloc a"
@@ -4181,7 +4209,7 @@ flag = "AD"
 "Cannot open {path}: {error}" = "No es pot obrir {path}: {error}"
 # navigator/widgets/editor/edit_window/edit_window.py:793
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "El fitxer {name}\nestà marcat com de només lectura.\nEl modifiqueu igualment?"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1313
 "File {name} was modified. Save?" = "El fitxer {name} s'ha modificat. El deseu?"
 # navigator/widgets/editor/edit_window/edit_window.py:396
 "Save file {name}?" = "Desar el fitxer {name}?"
@@ -4193,36 +4221,40 @@ flag = "AD"
 "macros.ini has no macro for this file" = "macros.ini no té cap macro per a aquest fitxer"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "No és una ordre de l'editor: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:839
+# navigator/widgets/editor/file_editor/file_editor.py:869
 "Not with soft wrap" = "No amb l'ajustament suau"
-# navigator/widgets/editor/file_editor/file_editor.py:841
+# navigator/widgets/editor/file_editor/file_editor.py:871
 "Not with column blocks" = "No amb blocs de columna"
-# navigator/widgets/editor/file_editor/file_editor.py:725
+# navigator/widgets/editor/file_editor/file_editor.py:751
 "no file name" = "sense nom de fitxer"
-# navigator/widgets/editor/file_editor/file_editor.py:813, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:843, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "No hi ha res per desfer"
-# navigator/widgets/editor/file_editor/file_editor.py:816
+# navigator/widgets/editor/file_editor/file_editor.py:846
 "Nothing to redo" = "No hi ha res per refer"
-# navigator/widgets/editor/file_editor/file_editor.py:829
+# navigator/widgets/editor/file_editor/file_editor.py:859
 "The clipboard is empty" = "El porta-retalls és buit"
-# navigator/widgets/editor/file_editor/file_editor.py:836
+# navigator/widgets/editor/file_editor/file_editor.py:866
 "The text is empty" = "El text és buit"
-# navigator/widgets/editor/file_editor/file_editor.py:844
+# navigator/widgets/editor/file_editor/file_editor.py:874
+"The language server has reported no problems" = "El servidor de llenguatge no ha informat de cap problema"
+# navigator/widgets/editor/file_editor/file_editor.py:877
 "Line format works on line blocks" = "El format de línia funciona amb blocs de línia"
-# navigator/widgets/editor/file_editor/file_editor.py:1049
+# navigator/widgets/editor/file_editor/file_editor.py:1098
 "Line and column: a click goes to a line" = "Línia i columna: un clic va a una línia"
-# navigator/widgets/editor/file_editor/file_editor.py:1050
+# navigator/widgets/editor/file_editor/file_editor.py:1099
 "The character's code: a click opens the character table" = "El codi del caràcter: un clic obre la taula de caràcters"
-# navigator/widgets/editor/file_editor/file_editor.py:1051
+# navigator/widgets/editor/file_editor/file_editor.py:1100
 "Vertical blocks: a click makes them stream blocks" = "Blocs verticals: un clic els fa de flux"
-# navigator/widgets/editor/file_editor/file_editor.py:1052
+# navigator/widgets/editor/file_editor/file_editor.py:1101
 "Stream blocks: a click makes them vertical" = "Blocs de flux: un clic els fa verticals"
-# navigator/widgets/editor/file_editor/file_editor.py:1107
+# navigator/widgets/editor/file_editor/file_editor.py:1156
 "Line endings: a click makes them the next kind, a right click offers them all" = "Finals de línia: un clic passa al tipus següent, un clic dret els ofereix tots"
-# navigator/widgets/editor/file_editor/file_editor.py:1109
+# navigator/widgets/editor/file_editor/file_editor.py:1158
 "Encoding: a click reopens or saves the text in another" = "Codificació: un clic torna a obrir o desa el text en una altra"
-# navigator/widgets/editor/file_editor/file_editor.py:820
+# navigator/widgets/editor/file_editor/file_editor.py:850
 "Marker {n} is not placed" = "La marca {n} no està posada"
+# navigator/widgets/editor/file_editor/language.py:107
+"The language server {name} could not be started: {why}" = "No s'ha pogut iniciar el servidor de llenguatge {name}: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "El text té caràcters que {encoding} no pot escriure, així que no té bytes per tornar a llegir."
 # navigator/widgets/editor/file_editor/line_format.py:72
@@ -5444,48 +5476,50 @@ flag = "AD"
 # navigator/widgets/shell/commands.py:861
 "Highlight File" = "Fitxer de ressaltat"
 # navigator/widgets/shell/commands.py:869
+"Language Servers File" = "Fitxer de servidors de llenguatge"
+# navigator/widgets/shell/commands.py:877
 "Macro File" = "Fitxer de macros"
-# navigator/widgets/shell/commands.py:875
+# navigator/widgets/shell/commands.py:883
 "Viewers" = "Visualitzadors"
-# navigator/widgets/shell/commands.py:881
+# navigator/widgets/shell/commands.py:889
 "Editors" = "Editors"
-# navigator/widgets/shell/commands.py:899
+# navigator/widgets/shell/commands.py:907
 "Panel Defaults" = "Predeterminats del plafó"
-# navigator/widgets/shell/commands.py:909
+# navigator/widgets/shell/commands.py:917
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:921
-"Term" = "Term"
 # navigator/widgets/shell/commands.py:929
+"Term" = "Term"
+# navigator/widgets/shell/commands.py:937
 "Docker shell" = "Docker shell"
-# navigator/widgets/shell/commands.py:936
-"Podman shell" = "Podman shell"
 # navigator/widgets/shell/commands.py:944
+"Podman shell" = "Podman shell"
+# navigator/widgets/shell/commands.py:952
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:953
+# navigator/widgets/shell/commands.py:961
 "Docker" = "Docker"
-# navigator/widgets/shell/commands.py:960
+# navigator/widgets/shell/commands.py:968
 "Podman" = "Podman"
-# navigator/widgets/shell/commands.py:969, navigator/lib/drives/base.py
+# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:979
+# navigator/widgets/shell/commands.py:987
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:988
+# navigator/widgets/shell/commands.py:996
 "Discon" = "Desc"
-# navigator/widgets/shell/commands.py:997
+# navigator/widgets/shell/commands.py:1005
 "Unroot" = "Unroot"
-# navigator/widgets/shell/commands.py:1006
+# navigator/widgets/shell/commands.py:1014
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1021
-"Comms" = "Comun"
 # navigator/widgets/shell/commands.py:1029
+"Comms" = "Comun"
+# navigator/widgets/shell/commands.py:1037
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1038
+# navigator/widgets/shell/commands.py:1046
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1050
-"GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1058
+"GVfs" = "GVfs"
+# navigator/widgets/shell/commands.py:1066
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1069
+# navigator/widgets/shell/commands.py:1077
 "Backgr" = "SegPl"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Intèrpret root: les ordres s'executen com a root fins que es tanqui l'accés root"
@@ -6643,6 +6677,8 @@ flag = "AD"
 "A new editor numbers its lines in a gutter" = "Un editor nou numera les seves línies en un marge"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Un editor nou mostra les línies llargues ajustades a la vora, sense canviar el text"
+# navigator/settings.py
+"A new editor opens its text on the language server lsp.ini names for it" = "Un editor nou obre el seu text al servidor de llenguatge que lsp.ini hi indica"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Com llegeix l'editor un fitxer que no és UTF-8: utf-8 en conserva els bytes, o una pàgina de codis"
 # navigator/settings.py

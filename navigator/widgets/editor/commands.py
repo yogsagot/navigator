@@ -771,6 +771,49 @@ class ProjectFocus(Command):
     title = "Project tree"
 
 
+# -- language servers (not DN's) --------------------------------------------------
+#
+# A departure, asked for: DN's editor knew no language beyond DN.HGL's
+# colours.  ``navigator.lib.editor.lsp`` talks to the server ``lsp.ini``
+# names; these go through what it reported.
+
+
+class SwitchLanguageServer(Command):
+    """Editor > Options > *Language server*: this text opened on the server
+    ``lsp.ini`` gives its name, or closed on it (``FileEditor.language_server``)."""
+
+    title = "Language server"
+
+
+class NextProblem(Command):
+    """Editor > Search > *Next problem*, Alt+Down: the cursor to the start of
+    the next thing the language server reported, round to the first."""
+
+    title = "Next problem"
+
+
+class PreviousProblem(Command):
+    """Editor > Search > *Previous problem*, Alt+Up: the cursor to the start of
+    the one before, round to the last."""
+
+    title = "Previous problem"
+
+
+class ShowProblems(Command):
+    """Editor > Search > *Problems...*: what the language server reported, in a
+    box; the one chosen is gone to (:class:`GotoProblem`)."""
+
+    title = "Problems"
+
+
+@dataclass(frozen=True, slots=True)
+class GotoProblem(Command):
+    """The cursor to problem *index* (``FileEditor.problems``): an entry of the
+    box :class:`ShowProblems` opens."""
+
+    index: int = 0
+
+
 __all__ = [
     "SwitchPreview",
     "ProjectFocus",

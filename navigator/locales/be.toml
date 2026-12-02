@@ -131,7 +131,7 @@ flag = "BY"
 "Save ~a~s..." = "Захаваць ~я~к..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "Захаваць ~у~сё..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
 "New ~v~iew" = "Новы ~в~ыгляд"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "Адкрыць яшчэ адно акно з гэтым тэкстам"
@@ -169,215 +169,231 @@ flag = "BY"
 "~M~atching bracket" = "Парная ~д~ужка"
 # navigator/widgets/editor/edit_window/edit_window.nml:336
 "Jump to the bracket that pairs with the one at the cursor" = "Перайсці да дужкі, парнай да той, што ля курсора"
+# navigator/widgets/editor/edit_window/edit_window.nml:339
+"Ne~x~t problem" = "Нас~т~упная праблема"
+# navigator/widgets/editor/edit_window/edit_window.nml:340
+"Go to the next thing the language server reported" = "Перайсці да наступнага, пра што паведаміў моўны сервер"
 # navigator/widgets/editor/edit_window/edit_window.nml:341
-"Pla~c~e marker" = "Па~с~тавіць метку"
+"~P~revious problem" = "Пап~я~рэдняя праблема"
+# navigator/widgets/editor/edit_window/edit_window.nml:342
+"Go to the thing the language server reported before the cursor" = "Перайсці да таго, пра што моўны сервер паведаміў перад курсорам"
 # navigator/widgets/editor/edit_window/edit_window.nml:343
-"Keep the cursor's place as one of nine markers" = "Запомніць месца курсора як адну з дзевяці метак"
-# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
-"Marker ~1~" = "Метка ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Keep the cursor's place as marker 1" = "Запомніць месца курсора як метку 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
-"Marker ~2~" = "Метка ~2~"
-# navigator/widgets/editor/edit_window/edit_window.nml:347
-"Keep the cursor's place as marker 2" = "Запомніць месца курсора як метку 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
-"Marker ~3~" = "Метка ~3~"
+"Probl~e~ms..." = "Пра~б~лемы..."
+# navigator/widgets/editor/edit_window/edit_window.nml:344
+"Everything the language server reported, to choose one to go to" = "Усё, пра што паведаміў моўны сервер, каб выбраць, куды перайсці"
 # navigator/widgets/editor/edit_window/edit_window.nml:349
-"Keep the cursor's place as marker 3" = "Запомніць месца курсора як метку 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
-"Marker ~4~" = "Метка ~4~"
+"Pla~c~e marker" = "Па~с~тавіць метку"
 # navigator/widgets/editor/edit_window/edit_window.nml:351
-"Keep the cursor's place as marker 4" = "Запомніць месца курсора як метку 4"
+"Keep the cursor's place as one of nine markers" = "Запомніць месца курсора як адну з дзевяці метак"
 # navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
-"Marker ~5~" = "Метка ~5~"
+"Marker ~1~" = "Метка ~1~"
 # navigator/widgets/editor/edit_window/edit_window.nml:353
-"Keep the cursor's place as marker 5" = "Запомніць месца курсора як метку 5"
+"Keep the cursor's place as marker 1" = "Запомніць месца курсора як метку 1"
 # navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
-"Marker ~6~" = "Метка ~6~"
+"Marker ~2~" = "Метка ~2~"
 # navigator/widgets/editor/edit_window/edit_window.nml:355
-"Keep the cursor's place as marker 6" = "Запомніць месца курсора як метку 6"
+"Keep the cursor's place as marker 2" = "Запомніць месца курсора як метку 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
-"Marker ~7~" = "Метка ~7~"
+"Marker ~3~" = "Метка ~3~"
 # navigator/widgets/editor/edit_window/edit_window.nml:357
-"Keep the cursor's place as marker 7" = "Запомніць месца курсора як метку 7"
+"Keep the cursor's place as marker 3" = "Запомніць месца курсора як метку 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
-"Marker ~8~" = "Метка ~8~"
+"Marker ~4~" = "Метка ~4~"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
-"Keep the cursor's place as marker 8" = "Запомніць месца курсора як метку 8"
+"Keep the cursor's place as marker 4" = "Запомніць месца курсора як метку 4"
 # navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
-"Marker ~9~" = "Метка ~9~"
+"Marker ~5~" = "Метка ~5~"
 # navigator/widgets/editor/edit_window/edit_window.nml:361
+"Keep the cursor's place as marker 5" = "Запомніць месца курсора як метку 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:362, navigator/widgets/editor/edit_window/edit_window.nml:383
+"Marker ~6~" = "Метка ~6~"
+# navigator/widgets/editor/edit_window/edit_window.nml:363
+"Keep the cursor's place as marker 6" = "Запомніць месца курсора як метку 6"
+# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:385
+"Marker ~7~" = "Метка ~7~"
+# navigator/widgets/editor/edit_window/edit_window.nml:365
+"Keep the cursor's place as marker 7" = "Запомніць месца курсора як метку 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:366, navigator/widgets/editor/edit_window/edit_window.nml:387
+"Marker ~8~" = "Метка ~8~"
+# navigator/widgets/editor/edit_window/edit_window.nml:367
+"Keep the cursor's place as marker 8" = "Запомніць месца курсора як метку 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:368, navigator/widgets/editor/edit_window/edit_window.nml:389
+"Marker ~9~" = "Метка ~9~"
+# navigator/widgets/editor/edit_window/edit_window.nml:369
 "Keep the cursor's place as marker 9" = "Запомніць месца курсора як метку 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:362
-"G~o~ to marker" = "Да м~е~ткі"
-# navigator/widgets/editor/edit_window/edit_window.nml:364
-"Take the cursor back to a place kept as a marker" = "Вярнуць курсор у месца, запомненае меткай"
-# navigator/widgets/editor/edit_window/edit_window.nml:366
-"Take the cursor back to marker 1" = "Вярнуць курсор да меткі 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:368
-"Take the cursor back to marker 2" = "Вярнуць курсор да меткі 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:370
-"Take the cursor back to marker 3" = "Вярнуць курсор да меткі 3"
+"G~o~ to marker" = "Да м~е~ткі"
 # navigator/widgets/editor/edit_window/edit_window.nml:372
-"Take the cursor back to marker 4" = "Вярнуць курсор да меткі 4"
+"Take the cursor back to a place kept as a marker" = "Вярнуць курсор у месца, запомненае меткай"
 # navigator/widgets/editor/edit_window/edit_window.nml:374
-"Take the cursor back to marker 5" = "Вярнуць курсор да меткі 5"
+"Take the cursor back to marker 1" = "Вярнуць курсор да меткі 1"
 # navigator/widgets/editor/edit_window/edit_window.nml:376
-"Take the cursor back to marker 6" = "Вярнуць курсор да меткі 6"
+"Take the cursor back to marker 2" = "Вярнуць курсор да меткі 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Take the cursor back to marker 7" = "Вярнуць курсор да меткі 7"
+"Take the cursor back to marker 3" = "Вярнуць курсор да меткі 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"Take the cursor back to marker 8" = "Вярнуць курсор да меткі 8"
+"Take the cursor back to marker 4" = "Вярнуць курсор да меткі 4"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"Take the cursor back to marker 9" = "Вярнуць курсор да меткі 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:383
-"Pa~r~agraph" = "Абза~ц~"
-# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:397
-"~J~ustify" = "Па ~ш~ырыні"
+"Take the cursor back to marker 5" = "Вярнуць курсор да меткі 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:384
+"Take the cursor back to marker 6" = "Вярнуць курсор да меткі 6"
 # navigator/widgets/editor/edit_window/edit_window.nml:386
-"Justify the block's paragraph to both margins" = "Выраўнаваць абзац блока па абодвух палях"
-# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:399
-"~R~ight" = "~Н~аправа"
-# navigator/widgets/editor/edit_window/edit_window.nml:388, navigator/widgets/editor/edit_window/edit_window.nml:401
-"~L~eft" = "Н~а~лева"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:403
-"~C~enter" = "Па ~ц~энтры"
+"Take the cursor back to marker 7" = "Вярнуць курсор да меткі 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:388
+"Take the cursor back to marker 8" = "Вярнуць курсор да меткі 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Take the cursor back to marker 9" = "Вярнуць курсор да меткі 9"
+# navigator/widgets/editor/edit_window/edit_window.nml:391
+"Pa~r~agraph" = "Абза~ц~"
+# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/edit_window/edit_window.nml:405
+"~J~ustify" = "Па ~ш~ырыні"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"Current li~n~e" = "Бягучы ~р~адок"
-# navigator/widgets/editor/edit_window/edit_window.nml:396
-"Format the cursor's line alone" = "Фарматаваць толькі радок курсора"
-# navigator/widgets/editor/edit_window/edit_window.nml:398
-"Justify the cursor's line to both margins" = "Выраўнаваць радок курсора па абодвух палях"
-# navigator/widgets/editor/edit_window/edit_window.nml:400
-"Put the cursor's line against the right margin" = "Прыціснуць радок курсора да правага поля"
+"Justify the block's paragraph to both margins" = "Выраўнаваць абзац блока па абодвух палях"
+# navigator/widgets/editor/edit_window/edit_window.nml:395, navigator/widgets/editor/edit_window/edit_window.nml:407
+"~R~ight" = "~Н~аправа"
+# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/edit_window/edit_window.nml:409
+"~L~eft" = "Н~а~лева"
+# navigator/widgets/editor/edit_window/edit_window.nml:397, navigator/widgets/editor/edit_window/edit_window.nml:411
+"~C~enter" = "Па ~ц~энтры"
 # navigator/widgets/editor/edit_window/edit_window.nml:402
-"Put the cursor's line at the left margin" = "Паставіць радок курсора на левае поле"
+"Current li~n~e" = "Бягучы ~р~адок"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"Center the cursor's line between the margins" = "Цэнтраваць радок курсора паміж палямі"
+"Format the cursor's line alone" = "Фарматаваць толькі радок курсора"
 # navigator/widgets/editor/edit_window/edit_window.nml:406
-"~M~argins..." = "~П~алі..."
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/editor/edit_window/edit_window.nml:461 ...
-"~B~lock" = "~Б~лок"
+"Justify the cursor's line to both margins" = "Выраўнаваць радок курсора па абодвух палях"
+# navigator/widgets/editor/edit_window/edit_window.nml:408
+"Put the cursor's line against the right margin" = "Прыціснуць радок курсора да правага поля"
+# navigator/widgets/editor/edit_window/edit_window.nml:410
+"Put the cursor's line at the left margin" = "Паставіць радок курсора на левае поле"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Mar~k~ start" = "Пазначыць ~п~ачатак"
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Begin the block at the cursor" = "Пачаць блок ля курсора"
+"Center the cursor's line between the margins" = "Цэнтраваць радок курсора паміж палямі"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"Mark ~e~nd" = "Пазначыць ~к~анец"
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"End the block at the cursor" = "Скончыць блок ля курсора"
-# navigator/widgets/editor/edit_window/edit_window.nml:416
-"Mark ~w~ord" = "Пазначыць ~с~лова"
-# navigator/widgets/editor/edit_window/edit_window.nml:417
-"Mark the word at the cursor as the block" = "Пазначыць слова ля курсора як блок"
-# navigator/widgets/editor/edit_window/edit_window.nml:418
-"Mark li~n~e" = "Пазначыць ~р~адок"
-# navigator/widgets/editor/edit_window/edit_window.nml:419
-"Mark the cursor's line as the block" = "Пазначыць радок курсора як блок"
+"~M~argins..." = "~П~алі..."
+# navigator/widgets/editor/edit_window/edit_window.nml:415, navigator/widgets/editor/edit_window/edit_window.nml:464, navigator/widgets/editor/edit_window/edit_window.nml:469 ...
+"~B~lock" = "~Б~лок"
+# navigator/widgets/editor/edit_window/edit_window.nml:420
+"Mar~k~ start" = "Пазначыць ~п~ачатак"
 # navigator/widgets/editor/edit_window/edit_window.nml:421
-"~G~o to block start" = "~Д~а пачатку блока"
+"Begin the block at the cursor" = "Пачаць блок ля курсора"
 # navigator/widgets/editor/edit_window/edit_window.nml:422
-"Take the cursor to where the block begins" = "Перанесці курсор туды, дзе пачынаецца блок"
+"Mark ~e~nd" = "Пазначыць ~к~анец"
 # navigator/widgets/editor/edit_window/edit_window.nml:423
-"Go to block en~d~" = "Да канца ~б~лока"
+"End the block at the cursor" = "Скончыць блок ля курсора"
 # navigator/widgets/editor/edit_window/edit_window.nml:424
-"Take the cursor to where the block ends" = "Перанесці курсор туды, дзе канчаецца блок"
+"Mark ~w~ord" = "Пазначыць ~с~лова"
+# navigator/widgets/editor/edit_window/edit_window.nml:425
+"Mark the word at the cursor as the block" = "Пазначыць слова ля курсора як блок"
 # navigator/widgets/editor/edit_window/edit_window.nml:426
-"~M~ove" = "П~е~рамясціць"
-# navigator/widgets/editor/edit_window/edit_window.nml:428
-"~I~ndent" = "~А~дступ"
+"Mark li~n~e" = "Пазначыць ~р~адок"
+# navigator/widgets/editor/edit_window/edit_window.nml:427
+"Mark the cursor's line as the block" = "Пазначыць радок курсора як блок"
 # navigator/widgets/editor/edit_window/edit_window.nml:429
-"~U~nindent" = "Пр~ы~браць адступ"
+"~G~o to block start" = "~Д~а пачатку блока"
+# navigator/widgets/editor/edit_window/edit_window.nml:430
+"Take the cursor to where the block begins" = "Перанесці курсор туды, дзе пачынаецца блок"
 # navigator/widgets/editor/edit_window/edit_window.nml:431
-"~H~ide/show block" = "С~х~аваць/паказаць блок"
+"Go to block en~d~" = "Да канца ~б~лока"
 # navigator/widgets/editor/edit_window/edit_window.nml:432
-"Hide the marked block, or show it again" = "Схаваць пазначаны блок, або паказаць зноў"
+"Take the cursor to where the block ends" = "Перанесці курсор туды, дзе канчаецца блок"
 # navigator/widgets/editor/edit_window/edit_window.nml:434
-"U~p~percase" = "~В~ялікія літары"
-# navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:457
-"~L~owercase" = "~М~алыя літары"
+"~M~ove" = "П~е~рамясціць"
 # navigator/widgets/editor/edit_window/edit_window.nml:436
-"Capi~t~alize" = "Пер~ш~ая вялікая"
-# navigator/widgets/editor/edit_window/edit_window.nml:438
-"~S~ort" = "Сар~т~аваць"
+"~I~ndent" = "~А~дступ"
+# navigator/widgets/editor/edit_window/edit_window.nml:437
+"~U~nindent" = "Пр~ы~браць адступ"
 # navigator/widgets/editor/edit_window/edit_window.nml:439
-"Sort the lines by the column block" = "Сартаваць радкі па блоку слупка"
-# navigator/widgets/editor/edit_window/edit_window.nml:441
-"C~a~lculate sum" = "Пад~л~ічыць суму"
+"~H~ide/show block" = "С~х~аваць/паказаць блок"
+# navigator/widgets/editor/edit_window/edit_window.nml:440
+"Hide the marked block, or show it again" = "Схаваць пазначаны блок, або паказаць зноў"
 # navigator/widgets/editor/edit_window/edit_window.nml:442
-"Add up the column block's numbers; the sum goes to the clipboard" = "Скласці лікі блока слупка; сума ідзе ў буфер абмену"
-# navigator/widgets/editor/edit_window/edit_window.nml:443
-"~M~isc" = "Рі~с~нае"
-# navigator/widgets/editor/edit_window/edit_window.nml:445
-"Insert ~d~ate" = "Уставіць ~д~ату"
+"U~p~percase" = "~В~ялікія літары"
+# navigator/widgets/editor/edit_window/edit_window.nml:443, navigator/widgets/editor/edit_window/edit_window.nml:465
+"~L~owercase" = "~М~алыя літары"
+# navigator/widgets/editor/edit_window/edit_window.nml:444
+"Capi~t~alize" = "Пер~ш~ая вялікая"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"Insert ~t~ime" = "Уставіць ~ч~ас"
+"~S~ort" = "Сар~т~аваць"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Du~p~licate line" = "Падвоіць ~р~адок"
-# navigator/widgets/editor/edit_window/edit_window.nml:448, navigator/widgets/shell/main_menu/main_menu.nml:377
-"Character ta~b~le" = "~Т~абліца сімвалаў"
+"Sort the lines by the column block" = "Сартаваць радкі па блоку слупка"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Line Dra~w~ing" = "Малюнак ~л~іній"
+"C~a~lculate sum" = "Пад~л~ічыць суму"
 # navigator/widgets/editor/edit_window/edit_window.nml:450
+"Add up the column block's numbers; the sum goes to the clipboard" = "Скласці лікі блока слупка; сума ідзе ў буфер абмену"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"~M~isc" = "Рі~с~нае"
+# navigator/widgets/editor/edit_window/edit_window.nml:453
+"Insert ~d~ate" = "Уставіць ~д~ату"
+# navigator/widgets/editor/edit_window/edit_window.nml:454
+"Insert ~t~ime" = "Уставіць ~ч~ас"
+# navigator/widgets/editor/edit_window/edit_window.nml:455
+"Du~p~licate line" = "Падвоіць ~р~адок"
+# navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "~Т~абліца сімвалаў"
+# navigator/widgets/editor/edit_window/edit_window.nml:457
+"Line Dra~w~ing" = "Малюнак ~л~іній"
+# navigator/widgets/editor/edit_window/edit_window.nml:458
 "Draw lines with the arrow keys: off, single, double" = "Маляваць лініі стрэлкамі: выкл., адзінарная, падвойная"
-# navigator/widgets/editor/edit_window/edit_window.nml:452
+# navigator/widgets/editor/edit_window/edit_window.nml:460
 "~U~ppercase" = "~В~ялікія літары"
-# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/editor/edit_window/edit_window.nml:459, navigator/widgets/editor/edit_window/edit_window.nml:464
+# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/edit_window/edit_window.nml:467, navigator/widgets/editor/edit_window/edit_window.nml:472
 "~W~ord" = "~С~лова"
-# navigator/widgets/editor/edit_window/edit_window.nml:455, navigator/widgets/editor/edit_window/edit_window.nml:460, navigator/widgets/editor/edit_window/edit_window.nml:465
+# navigator/widgets/editor/edit_window/edit_window.nml:463, navigator/widgets/editor/edit_window/edit_window.nml:468, navigator/widgets/editor/edit_window/edit_window.nml:473
 "~L~ine" = "~Р~адок"
-# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:470, navigator/widgets/editor/file_editor/mouse.py:83
 "~C~apitalize" = "~П~ершая вялікая"
-# navigator/widgets/editor/edit_window/edit_window.nml:467
-"Optio~n~s" = "Пара~м~етры"
-# navigator/widgets/editor/edit_window/edit_window.nml:469
-"~B~ackspace indents" = "~B~ackspace адступае"
-# navigator/widgets/editor/edit_window/edit_window.nml:470
-"Backspace at a line's start goes back to an indent above" = "Backspace у пачатку радка вяртаецца да адступу вышэй"
-# navigator/widgets/editor/edit_window/edit_window.nml:471
-"AutoB~r~ackets" = "Аўта~д~ужкі"
-# navigator/widgets/editor/edit_window/edit_window.nml:472
-"Auto~i~ndent" = "Аўта~а~дступ"
-# navigator/widgets/editor/edit_window/edit_window.nml:473
-"~A~uto wrap" = "Аўта~п~еранос"
-# navigator/widgets/editor/edit_window/edit_window.nml:474, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "В~ы~раўноўваць пры пераносе"
 # navigator/widgets/editor/edit_window/edit_window.nml:475
-"Widen a wrapped line to the margin" = "Расцягнуць перанесены радок да поля"
-# navigator/widgets/editor/edit_window/edit_window.nml:476, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "~В~ертыкальныя блокі"
+"Optio~n~s" = "Пара~м~етры"
 # navigator/widgets/editor/edit_window/edit_window.nml:477
-"Mark column blocks instead of line ones" = "Пазначаць блокі слупкоў, а не радкоў"
-# navigator/widgets/editor/edit_window/edit_window.nml:478, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "Аптымальнае ~з~апаўненне"
+"~B~ackspace indents" = "~B~ackspace адступае"
+# navigator/widgets/editor/edit_window/edit_window.nml:478
+"Backspace at a line's start goes back to an indent above" = "Backspace у пачатку радка вяртаецца да адступу вышэй"
 # navigator/widgets/editor/edit_window/edit_window.nml:479
-"Write blanks as tabs where they reach a tab stop" = "Запісваць прабелы таб-сімваламі, дзе яны даходзяць да прыпынку"
+"AutoB~r~ackets" = "Аўта~д~ужкі"
+# navigator/widgets/editor/edit_window/edit_window.nml:480
+"Auto~i~ndent" = "Аўта~а~дступ"
 # navigator/widgets/editor/edit_window/edit_window.nml:481
-"~T~ab characters" = "Сімвалы ~т~абуляцыі"
-# navigator/widgets/editor/edit_window/edit_window.nml:482
-"Tab types tab characters, not spaces" = "Tab піша сімвалы табуляцыі, не прабелы"
-# navigator/widgets/editor/edit_window/edit_window.nml:484
-"Soft ~w~rap" = "~М~яккі перанос"
+"~A~uto wrap" = "Аўта~п~еранос"
+# navigator/widgets/editor/edit_window/edit_window.nml:482, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "В~ы~раўноўваць пры пераносе"
+# navigator/widgets/editor/edit_window/edit_window.nml:483
+"Widen a wrapped line to the margin" = "Расцягнуць перанесены радок да поля"
+# navigator/widgets/editor/edit_window/edit_window.nml:484, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "~В~ертыкальныя блокі"
 # navigator/widgets/editor/edit_window/edit_window.nml:485
-"Show long lines wrapped at the edge, the text unchanged" = "Паказваць доўгія радкі перанесенымі ля краю, не мяняючы тэкст"
+"Mark column blocks instead of line ones" = "Пазначаць блокі слупкоў, а не радкоў"
+# navigator/widgets/editor/edit_window/edit_window.nml:486, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "Аптымальнае ~з~апаўненне"
 # navigator/widgets/editor/edit_window/edit_window.nml:487
-"Split ~p~review" = "Перадпрагляд п~о~бач"
-# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/option_items.py:116
-"Show a Markdown or HTML text rendered beside itself" = "Паказаць тэкст Markdown або HTML апрацаваным побач з ім самім"
+"Write blanks as tabs where they reach a tab stop" = "Запісваць прабелы таб-сімваламі, дзе яны даходзяць да прыпынку"
+# navigator/widgets/editor/edit_window/edit_window.nml:489
+"~T~ab characters" = "Сімвалы ~т~абуляцыі"
 # navigator/widgets/editor/edit_window/edit_window.nml:490
-"Line ~n~umbers" = "~Н~умары радкоў"
-# navigator/widgets/editor/edit_window/edit_window.nml:491
-"Number the lines in a gutter beside the text" = "Нумараваць радкі ў палосцы побач з тэкстам"
+"Tab types tab characters, not spaces" = "Tab піша сімвалы табуляцыі, не прабелы"
 # navigator/widgets/editor/edit_window/edit_window.nml:492
-"Current ~l~ine highlight" = "Падсвятляць бягучы ~р~адок"
+"Soft ~w~rap" = "~М~яккі перанос"
 # navigator/widgets/editor/edit_window/edit_window.nml:493
-"Current ~c~olumn highlight" = "Падсвятляць бягучы ~с~лупок"
-# navigator/widgets/editor/edit_window/edit_window.nml:494
-"Syntax ~h~ighlight" = "Падсв~е~тка сінтаксісу"
-# navigator/widgets/editor/edit_window/edit_window.nml:496
-"Show hi~d~den characters" = "Па~к~азваць схаваныя сімвалы"
+"Show long lines wrapped at the edge, the text unchanged" = "Паказваць доўгія радкі перанесенымі ля краю, не мяняючы тэкст"
+# navigator/widgets/editor/edit_window/edit_window.nml:495
+"Split ~p~review" = "Перадпрагляд п~о~бач"
+# navigator/widgets/editor/edit_window/edit_window.nml:496, navigator/widgets/editor/option_items.py:116
+"Show a Markdown or HTML text rendered beside itself" = "Паказаць тэкст Markdown або HTML апрацаваным побач з ім самім"
+# navigator/widgets/editor/edit_window/edit_window.nml:498
+"Line ~n~umbers" = "~Н~умары радкоў"
+# navigator/widgets/editor/edit_window/edit_window.nml:499
+"Number the lines in a gutter beside the text" = "Нумараваць радкі ў палосцы побач з тэкстам"
 # navigator/widgets/editor/edit_window/edit_window.nml:501
+"Lan~g~uage server" = "Мо~ў~ны сервер"
+# navigator/widgets/editor/edit_window/edit_window.nml:502
+"Open the text on the language server lsp.ini names for it" = "Адкрываць тэкст на моўным серверы, які называе для яго lsp.ini"
+# navigator/widgets/editor/edit_window/edit_window.nml:503
+"Current ~l~ine highlight" = "Падсвятляць бягучы ~р~адок"
+# navigator/widgets/editor/edit_window/edit_window.nml:504
+"Current ~c~olumn highlight" = "Падсвятляць бягучы ~с~лупок"
+# navigator/widgets/editor/edit_window/edit_window.nml:505
+"Syntax ~h~ighlight" = "Падсв~е~тка сінтаксісу"
+# navigator/widgets/editor/edit_window/edit_window.nml:507
+"Show hi~d~den characters" = "Па~к~азваць схаваныя сімвалы"
+# navigator/widgets/editor/edit_window/edit_window.nml:512
 "File t~y~pe" = "~Т~ып файла"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Замяніць"
@@ -1789,7 +1805,7 @@ flag = "BY"
 "1~0~ minutes" = "1~0~ хвілін"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "Выклік ~м~ышшу"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1481, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
 "Settings" = "Налады"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Убудаваныя рэдактар і праглядальнік, буфер абмену, часовыя файлы, збоі і доступ root"
@@ -2207,7 +2223,7 @@ flag = "BY"
 "Pro~j~ects" = "Праекты"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Адкрыць папку як праект: яе дрэва, а файлы ва ўкладках"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:603
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
 "~L~ist..." = "~С~піс..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Праекты, адкрытыя раней, навейшыя першымі"
@@ -2557,67 +2573,71 @@ flag = "BY"
 "Macro file e~d~it..." = "Файл ~м~акрасаў..."
 # navigator/widgets/shell/main_menu/main_menu.nml:546
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Правіць macros.ini: макрасы рэдактара, што прапануе Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:547
-"~G~lobal menu definition..." = "~Г~лабальнае меню..."
-# navigator/widgets/shell/main_menu/main_menu.nml:549
-"Edit the F2 user menu used everywhere" = "Правіць меню карыстальніка F2, што ўжываецца ўсюды"
+# navigator/widgets/shell/main_menu/main_menu.nml:548
+"Lang~u~age servers file edit..." = "Файл моўных с~е~рвераў..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Local ~m~enu definition..." = "~Л~акальнае меню..."
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Edit this directory's own F2 user menu" = "Правіць уласнае меню карыстальніка F2 гэтай тэчкі"
+"Edit lsp.ini: which language server the editor uses for which file" = "Правіць lsp.ini: які моўны сервер рэдактар выкарыстоўвае для якога файла"
+# navigator/widgets/shell/main_menu/main_menu.nml:551
+"~G~lobal menu definition..." = "~Г~лабальнае меню..."
 # navigator/widgets/shell/main_menu/main_menu.nml:553
-"~V~iewers..." = "Прагл~я~дальнікі..."
-# navigator/widgets/shell/main_menu/main_menu.nml:555
-"Edit viewers.ini: the external viewer for each kind of file" = "Правіць viewers.ini: знешні праглядальнік для кожнага тыпу файла"
+"Edit the F2 user menu used everywhere" = "Правіць меню карыстальніка F2, што ўжываецца ўсюды"
+# navigator/widgets/shell/main_menu/main_menu.nml:554
+"Local ~m~enu definition..." = "~Л~акальнае меню..."
 # navigator/widgets/shell/main_menu/main_menu.nml:556
-"~E~ditors..." = "~Р~эдактары..."
-# navigator/widgets/shell/main_menu/main_menu.nml:558
-"Edit editors.ini: the external editor for each kind of file" = "Правіць editors.ini: знешні рэдактар для кожнага тыпу файла"
+"Edit this directory's own F2 user menu" = "Правіць уласнае меню карыстальніка F2 гэтай тэчкі"
+# navigator/widgets/shell/main_menu/main_menu.nml:557
+"~V~iewers..." = "Прагл~я~дальнікі..."
+# navigator/widgets/shell/main_menu/main_menu.nml:559
+"Edit viewers.ini: the external viewer for each kind of file" = "Правіць viewers.ini: знешні праглядальнік для кожнага тыпу файла"
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~S~ave desktop" = "~З~ахаваць стол"
+"~E~ditors..." = "~Р~эдактары..."
 # navigator/widgets/shell/main_menu/main_menu.nml:562
+"Edit editors.ini: the external editor for each kind of file" = "Правіць editors.ini: знешні рэдактар для кожнага тыпу файла"
+# navigator/widgets/shell/main_menu/main_menu.nml:564
+"~S~ave desktop" = "~З~ахаваць стол"
+# navigator/widgets/shell/main_menu/main_menu.nml:566
 "Keep the open windows, to have them back later" = "Захаваць адкрытыя вокны, каб вярнуць іх пазней"
-# navigator/widgets/shell/main_menu/main_menu.nml:563
-"~L~oad desktop" = "Загрузіць ~с~тол"
-# navigator/widgets/shell/main_menu/main_menu.nml:565
-"Replace these windows with the ones last saved" = "Замяніць гэтыя вокны апошнімі захаванымі"
 # navigator/widgets/shell/main_menu/main_menu.nml:567
-"C~o~lors..." = "К~о~леры..."
+"~L~oad desktop" = "Загрузіць ~с~тол"
 # navigator/widgets/shell/main_menu/main_menu.nml:569
-"S~t~ore palette" = "Заха~в~аць палітру"
+"Replace these windows with the ones last saved" = "Замяніць гэтыя вокны апошнімі захаванымі"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"Save the colours as a theme of your own" = "Захаваць колеры як уласную тэму"
-# navigator/widgets/shell/main_menu/main_menu.nml:572
-"Lo~a~d palette" = "Загр~у~зіць палітру"
-# navigator/widgets/shell/main_menu/main_menu.nml:574
-"Use colours saved in a file" = "Ужыць колеры, захаваныя ў файле"
+"C~o~lors..." = "К~о~леры..."
+# navigator/widgets/shell/main_menu/main_menu.nml:573
+"S~t~ore palette" = "Заха~в~аць палітру"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"~W~indow" = "~А~кно"
+"Save the colours as a theme of your own" = "Захаваць колеры як уласную тэму"
+# navigator/widgets/shell/main_menu/main_menu.nml:576
+"Lo~a~d palette" = "Загр~у~зіць палітру"
 # navigator/widgets/shell/main_menu/main_menu.nml:578
-"Arrange, switch between and close windows" = "Упарадкаванне, пераключэнне і закрыццё вокнаў"
+"Use colours saved in a file" = "Ужыць колеры, захаваныя ў файле"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
+"~W~indow" = "~А~кно"
+# navigator/widgets/shell/main_menu/main_menu.nml:582
+"Arrange, switch between and close windows" = "Упарадкаванне, пераключэнне і закрыццё вокнаў"
+# navigator/widgets/shell/main_menu/main_menu.nml:583
 "~T~ile" = "~П~літкай"
-# navigator/widgets/shell/main_menu/main_menu.nml:581
+# navigator/widgets/shell/main_menu/main_menu.nml:585
 "C~a~scade" = "~К~аскадам"
-# navigator/widgets/shell/main_menu/main_menu.nml:587
-"Open another window on this editor's text" = "Адкрыць яшчэ адно акно з тэкстам гэтага рэдактара"
-# navigator/widgets/shell/main_menu/main_menu.nml:588
-"Cl~o~se all" = "~З~акрыць усе"
 # navigator/widgets/shell/main_menu/main_menu.nml:591
+"Open another window on this editor's text" = "Адкрыць яшчэ адно акно з тэкстам гэтага рэдактара"
+# navigator/widgets/shell/main_menu/main_menu.nml:592
+"Cl~o~se all" = "~З~акрыць усе"
+# navigator/widgets/shell/main_menu/main_menu.nml:595
 "~S~ize/Move" = "Па~м~ер/перамясціць"
-# navigator/widgets/shell/main_menu/main_menu.nml:593
+# navigator/widgets/shell/main_menu/main_menu.nml:597
 "Move and size the window with the keyboard" = "Перамяшчаць і змяняць памер акна клавіятурай"
-# navigator/widgets/shell/main_menu/main_menu.nml:594
-"~Z~oom" = "~Р~азгарнуць"
-# navigator/widgets/shell/main_menu/main_menu.nml:596
-"~N~ext" = "~Н~аступнае"
 # navigator/widgets/shell/main_menu/main_menu.nml:598
+"~Z~oom" = "~Р~азгарнуць"
+# navigator/widgets/shell/main_menu/main_menu.nml:600
+"~N~ext" = "~Н~аступнае"
+# navigator/widgets/shell/main_menu/main_menu.nml:602
 "~P~revious" = "П~а~пярэдняе"
-# navigator/widgets/shell/main_menu/main_menu.nml:605
-"All the windows, to switch to one or close it" = "Усе вокны, каб пераключыцца на адно ці закрыць яго"
-# navigator/widgets/shell/main_menu/main_menu.nml:607
-"~B~ackground operation..." = "Аперацыя ў ~ф~оне..."
 # navigator/widgets/shell/main_menu/main_menu.nml:609
+"All the windows, to switch to one or close it" = "Усе вокны, каб пераключыцца на адно ці закрыць яго"
+# navigator/widgets/shell/main_menu/main_menu.nml:611
+"~B~ackground operation..." = "Аперацыя ў ~ф~оне..."
+# navigator/widgets/shell/main_menu/main_menu.nml:613
 "Bring back the progress box of a copy or an erase running in the background" = "Вярнуць поле прагрэсу капіявання або сцірання ў фоне"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Параметры меню"
@@ -2997,25 +3017,25 @@ flag = "BY"
 "~F~irst row is a header" = "~П~ершы радок — загаловак"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~x~"
-# navigator/__main__.py:751
+# navigator/__main__.py:758
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Не ўдалося прачытаць буфер абмену стала, таму Navigator уставіў сваю апошнюю копію. Усталюйце xclip або xsel (X11), або wl-clipboard (Wayland), каб дзяліць буфер абмену з іншымі праграмамі."
-# navigator/__main__.py:553, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
 "A program in the console has the keys" = "Клавішы ў праграмы ў кансолі"
-# navigator/__main__.py:555
+# navigator/__main__.py:562
 "The console is over the windows: Alt-X is the program's" = "Кансоль над вокнамі: Alt-X належыць праграме"
-# navigator/__main__.py:667
+# navigator/__main__.py:674
 "{n} operation is running in the background. Stop it and quit?" = ["У фоне выконваецца {n} аперацыя. Спыніць яе і выйсці?", "У фоне выконваюцца {n} аперацыі. Спыніць іх і выйсці?", "У фоне выконваецца {n} аперацый. Спыніць іх і выйсці?"]
 # navigator/__main__.py:220
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "Унутры tmux Navigator не можа адключыць апрацоўку справа налева самога тэрмінала. Калі іўрыт або арабская чытаюцца задам наперад, адключыце яе ў наладах тэрмінала."
-# navigator/__main__.py:558
+# navigator/__main__.py:565
 "The command line is hidden" = "Камандны радок схаваны"
-# navigator/__main__.py:561, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
 "The editor has the keys" = "Клавішы ў рэдактара"
 # navigator/__main__.py:222
 "Right-to-left text" = "Тэкст справа налева"
-# navigator/__main__.py:1154
+# navigator/__main__.py:1161
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: {n} крок ачысткі не ўдаўся пры выхадзе; гл. {log}", "nav: {n} крокі ачысткі не ўдаліся пры выхадзе; гл. {log}", "nav: {n} крокаў ачысткі не ўдаліся пры выхадзе; гл. {log}"]
-# navigator/__main__.py:756
+# navigator/__main__.py:763
 "Clipboard" = "Буфер абмену"
 # navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
 "Cannot edit file" = "Нельга правіць файл"
@@ -3691,49 +3711,49 @@ flag = "BY"
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "Параметры > Канфігурацыя > Пацвярджэнні (dlgConfirmations у DN)"
 # navigator/settings.py:536
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "Параметры > Канфігурацыя > Рэдактар/Праглядальнік -- рэдактар (dlgEditorDefaults у DN)"
-# navigator/settings.py:620
+# navigator/settings.py:627
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "Параметры > Канфігурацыя > Рэдактар/Праглядальнік -- праглядальнік (dlgEditorDefaults у DN)"
-# navigator/settings.py:706
+# navigator/settings.py:713
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "Параметры > Кіраўнік файлаў > Налады (dlgFMSetup у DN)"
-# navigator/settings.py:794
+# navigator/settings.py:801
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "Параметры > Кіраўнік файлаў > Стандарты новага кіраўніка (dlgFMDefaults у DN)"
-# navigator/settings.py:848
+# navigator/settings.py:855
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "Параметры > Кіраўнік файлаў > Інфапанэль (dlgDriveInfoSetup у DN)"
-# navigator/settings.py:887
+# navigator/settings.py:894
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "Параметры > Кіраўнік файлаў > Стандартныя слупкі (dlgColumnsDefaults у DN)"
-# navigator/settings.py:935
+# navigator/settings.py:942
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "Параметры > Кіраўнік файлаў > Групы падсветкі (dlgHighlightGroups у DN)"
-# navigator/settings.py:950
+# navigator/settings.py:957
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "Параметры > Канфігурацыя > Захавальнікі экрана (TSaversDialog у DN)"
-# navigator/settings.py:982
+# navigator/settings.py:989
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "Параметры > Канфігурацыя > Краіна (dlgCountrySetup у DN)"
-# navigator/settings.py:1033
+# navigator/settings.py:1040
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > Гульня > Налады (dlgGameSetup у DN)"
-# navigator/settings.py:1049
+# navigator/settings.py:1056
 "Utilities > Calculator (not DN's)" = "Утыліты > Калькулятар (не з DN)"
-# navigator/settings.py:1070
+# navigator/settings.py:1077
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "Файл > UU-кадаваць / UU-дэкадаваць (dlgUUEncode, dlgUUDecode у DN)"
-# navigator/settings.py:1098
+# navigator/settings.py:1105
 "File > Split/combine (DN's dlgSplitFile)" = "Файл > Падзяліць/абʼяднаць (dlgSplitFile у DN)"
-# navigator/settings.py:1109
+# navigator/settings.py:1116
 "Make list file, Alt+L (DN's dlgMakeList)" = "Стварыць файл-спіс, Alt+L (dlgMakeList у DN)"
-# navigator/settings.py:1120
+# navigator/settings.py:1127
 "File > Checksums > Calculate (not DN's)" = "Файл > Кантрольныя сумы > Падлічыць (не з DN)"
-# navigator/settings.py:1135
+# navigator/settings.py:1142
 "File > Encoding > Convert text (not DN's)" = "Файл > Кадаванне > Пераўтварыць тэкст (не з DN)"
-# navigator/settings.py:1157
+# navigator/settings.py:1164
 "File > Encryption (not DN's)" = "Файл > Шыфраванне (не з DN)"
-# navigator/settings.py:1177
+# navigator/settings.py:1184
 "Panel > Compare directories > Synchronize (not DN's)" = "Панэль > Параўнаць тэчкі > Сінхранізацыя (не з DN)"
-# navigator/settings.py:1195
+# navigator/settings.py:1202
 "Utilities > Process list (not DN's)" = "Утыліты > Спіс працэсаў (не з DN)"
-# navigator/settings.py:1205
+# navigator/settings.py:1212
 "Utilities > Services (not DN's)" = "Утыліты > Сэрвісы (не з DN)"
-# navigator/settings.py:1223
+# navigator/settings.py:1230
 "Utilities > System monitor (not DN's)" = "Утыліты > Манітор сістэмы (не з DN)"
-# navigator/settings.py:1235
+# navigator/settings.py:1242
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Параметры > Канфігурацыя > Сувязь (cmSetupModem у DN)"
-# navigator/settings.py:1474
+# navigator/settings.py:1481
 "Settings could not be saved to {path}: {error}. They stay for this session." = "Не ўдалося захаваць налады ў {path}: {error}. Яны застаюцца на гэты сеанс."
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "Не ўдалося запісаць змены ў {name}: {error}"
@@ -3971,7 +3991,7 @@ flag = "BY"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} змяніўся там пасля атрымання. Перапісаць?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} зменены. Загрузіць назад на {place}?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1309 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
 "Warning" = "Папярэджанне"
 # navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
 "Cannot write {path}: {error}" = "Нельга запісаць {path}: {error}"
@@ -4131,15 +4151,23 @@ flag = "BY"
 "Save all" = "Захаваць усё"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Дрэва праекта"
+# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:135
+"Language server" = "Моўны сервер"
+# navigator/widgets/editor/commands.py:792
+"Next problem" = "Наступная праблема"
+# navigator/widgets/editor/commands.py:799
+"Previous problem" = "Папярэдняя праблема"
+# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:214, navigator/widgets/editor/file_editor/language.py:219
+"Problems" = "Праблемы"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) у радку {line} нельга запісаць у {encoding}"
 # navigator/widgets/editor/edit_window/edit_window.py:571
 "Not for SmartPad" = "Не для SmartPad"
 # navigator/widgets/editor/edit_window/edit_window.py:573
 "Only for Markdown and HTML files" = "Толькі для файлаў Markdown і HTML"
-# navigator/widgets/editor/edit_window/edit_window.py:1307
+# navigator/widgets/editor/edit_window/edit_window.py:1310
 "Untitled" = "Без назвы"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:810
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:840
 "No block is marked" = "Блок не пазначаны"
 # navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "Капіяваць блок у"
@@ -4181,7 +4209,7 @@ flag = "BY"
 "Cannot open {path}: {error}" = "Нельга адкрыць {path}: {error}"
 # navigator/widgets/editor/edit_window/edit_window.py:793
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "Файл {name}\nтолькі для чытання.\nЗмяніць усё роўна?"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1313
 "File {name} was modified. Save?" = "Файл {name} зменены. Захаваць?"
 # navigator/widgets/editor/edit_window/edit_window.py:396
 "Save file {name}?" = "Захаваць файл {name}?"
@@ -4193,36 +4221,40 @@ flag = "BY"
 "macros.ini has no macro for this file" = "У macros.ini няма макраса для гэтага файла"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "Не каманда рэдактара: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:839
+# navigator/widgets/editor/file_editor/file_editor.py:869
 "Not with soft wrap" = "Не з мяккім пераносам"
-# navigator/widgets/editor/file_editor/file_editor.py:841
+# navigator/widgets/editor/file_editor/file_editor.py:871
 "Not with column blocks" = "Не з блокамі слупкоў"
-# navigator/widgets/editor/file_editor/file_editor.py:725
+# navigator/widgets/editor/file_editor/file_editor.py:751
 "no file name" = "няма імя файла"
-# navigator/widgets/editor/file_editor/file_editor.py:813, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:843, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "Няма чаго адрабіць"
-# navigator/widgets/editor/file_editor/file_editor.py:816
+# navigator/widgets/editor/file_editor/file_editor.py:846
 "Nothing to redo" = "Няма чаго паўтарыць"
-# navigator/widgets/editor/file_editor/file_editor.py:829
+# navigator/widgets/editor/file_editor/file_editor.py:859
 "The clipboard is empty" = "Буфер абмену пусты"
-# navigator/widgets/editor/file_editor/file_editor.py:836
+# navigator/widgets/editor/file_editor/file_editor.py:866
 "The text is empty" = "Тэкст пусты"
-# navigator/widgets/editor/file_editor/file_editor.py:844
+# navigator/widgets/editor/file_editor/file_editor.py:874
+"The language server has reported no problems" = "Моўны сервер не паведаміў ні пра якія праблемы"
+# navigator/widgets/editor/file_editor/file_editor.py:877
 "Line format works on line blocks" = "Фармат радка працуе з блокамі радкоў"
-# navigator/widgets/editor/file_editor/file_editor.py:1049
+# navigator/widgets/editor/file_editor/file_editor.py:1098
 "Line and column: a click goes to a line" = "Радок і слупок: пстрычка пераходзіць да радка"
-# navigator/widgets/editor/file_editor/file_editor.py:1050
+# navigator/widgets/editor/file_editor/file_editor.py:1099
 "The character's code: a click opens the character table" = "Код сімвала: пстрычка адкрывае табліцу сімвалаў"
-# navigator/widgets/editor/file_editor/file_editor.py:1051
+# navigator/widgets/editor/file_editor/file_editor.py:1100
 "Vertical blocks: a click makes them stream blocks" = "Вертыкальныя блокі: пстрычка робіць іх паточнымі"
-# navigator/widgets/editor/file_editor/file_editor.py:1052
+# navigator/widgets/editor/file_editor/file_editor.py:1101
 "Stream blocks: a click makes them vertical" = "Паточныя блокі: пстрычка робіць іх вертыкальнымі"
-# navigator/widgets/editor/file_editor/file_editor.py:1107
+# navigator/widgets/editor/file_editor/file_editor.py:1156
 "Line endings: a click makes them the next kind, a right click offers them all" = "Канцы радкоў: пстрычка — наступны тып, правая пстрычка — усе"
-# navigator/widgets/editor/file_editor/file_editor.py:1109
+# navigator/widgets/editor/file_editor/file_editor.py:1158
 "Encoding: a click reopens or saves the text in another" = "Кадзіроўка: пстрычка зноў адкрывае або захоўвае тэкст у іншай"
-# navigator/widgets/editor/file_editor/file_editor.py:820
+# navigator/widgets/editor/file_editor/file_editor.py:850
 "Marker {n} is not placed" = "Метка {n} не пастаўлена"
+# navigator/widgets/editor/file_editor/language.py:107
+"The language server {name} could not be started: {why}" = "Моўны сервер {name} не ўдалося запусціць: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "У тэксце ёсць сімвалы, якія {encoding} не можа запісаць, таму няма байтаў для перачытання."
 # navigator/widgets/editor/file_editor/line_format.py:72
@@ -5444,48 +5476,50 @@ flag = "BY"
 # navigator/widgets/shell/commands.py:861
 "Highlight File" = "Файл падсветкі"
 # navigator/widgets/shell/commands.py:869
+"Language Servers File" = "Файл моўных сервераў"
+# navigator/widgets/shell/commands.py:877
 "Macro File" = "Файл макрасаў"
-# navigator/widgets/shell/commands.py:875
+# navigator/widgets/shell/commands.py:883
 "Viewers" = "Праглядальнікі"
-# navigator/widgets/shell/commands.py:881
+# navigator/widgets/shell/commands.py:889
 "Editors" = "Рэдактары"
-# navigator/widgets/shell/commands.py:899
+# navigator/widgets/shell/commands.py:907
 "Panel Defaults" = "Стандарты панэлі"
-# navigator/widgets/shell/commands.py:909
+# navigator/widgets/shell/commands.py:917
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:921
-"Term" = "Тэрм"
 # navigator/widgets/shell/commands.py:929
+"Term" = "Тэрм"
+# navigator/widgets/shell/commands.py:937
 "Docker shell" = "Docker shell"
-# navigator/widgets/shell/commands.py:936
-"Podman shell" = "Podman shell"
 # navigator/widgets/shell/commands.py:944
+"Podman shell" = "Podman shell"
+# navigator/widgets/shell/commands.py:952
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:953
+# navigator/widgets/shell/commands.py:961
 "Docker" = "Docker"
-# navigator/widgets/shell/commands.py:960
+# navigator/widgets/shell/commands.py:968
 "Podman" = "Podman"
-# navigator/widgets/shell/commands.py:969, navigator/lib/drives/base.py
+# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:979
+# navigator/widgets/shell/commands.py:987
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:988
+# navigator/widgets/shell/commands.py:996
 "Discon" = "Адлуч"
-# navigator/widgets/shell/commands.py:997
+# navigator/widgets/shell/commands.py:1005
 "Unroot" = "Unroot"
-# navigator/widgets/shell/commands.py:1006
+# navigator/widgets/shell/commands.py:1014
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1021
-"Comms" = "Сувязь"
 # navigator/widgets/shell/commands.py:1029
+"Comms" = "Сувязь"
+# navigator/widgets/shell/commands.py:1037
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1038
+# navigator/widgets/shell/commands.py:1046
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1050
-"GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1058
+"GVfs" = "GVfs"
+# navigator/widgets/shell/commands.py:1066
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1069
+# navigator/widgets/shell/commands.py:1077
 "Backgr" = "Фон"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Абалонка root: каманды выконваюцца як root, пакуль доступ root не закрыты"
@@ -6643,6 +6677,8 @@ flag = "BY"
 "A new editor numbers its lines in a gutter" = "Новы рэдактар нумаруе радкі ў палосцы"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Новы рэдактар паказвае доўгія радкі перанесенымі ля краю, не мяняючы тэкст"
+# navigator/settings.py
+"A new editor opens its text on the language server lsp.ini names for it" = "Новы рэдактар адкрывае тэкст на моўным серверы, які называе для яго lsp.ini"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Як рэдактар чытае файл не ў UTF-8: utf-8 захоўвае яго байты, або кодавая старонка"
 # navigator/settings.py

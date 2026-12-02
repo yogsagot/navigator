@@ -861,6 +861,14 @@ class EditHGL(Command):
     title = "Highlight File"
 
 
+class EditLSP(Command):
+    """Options > Language servers file edit (not DN's): ``lsp.ini``, which
+    language server the editor uses for which file
+    (``navigator.lib.editor.lsp.config``)."""
+
+    title = "Language Servers File"
+
+
 class EditMacros(Command):
     """Options > Macro file edit: ``macros.ini``, the editor's macros -- DN
     kept them in ``DN.HGL``, edited by Highlight file edit; a file of their

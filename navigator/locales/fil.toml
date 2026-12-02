@@ -131,7 +131,7 @@ flag = "PH"
 "Save ~a~s..." = "I-save ~b~ilang..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "I-sa~v~e lahat..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
 "New ~v~iew" = "Ba~g~ong tanaw"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "Magbukas ng isa pang window sa tekstong ito"
@@ -169,215 +169,231 @@ flag = "PH"
 "~M~atching bracket" = "~K~apares na bracket"
 # navigator/widgets/editor/edit_window/edit_window.nml:336
 "Jump to the bracket that pairs with the one at the cursor" = "Tumalon sa bracket na kapares ng nasa cursor"
+# navigator/widgets/editor/edit_window/edit_window.nml:339
+"Ne~x~t problem" = "Susunod na p~r~oblema"
+# navigator/widgets/editor/edit_window/edit_window.nml:340
+"Go to the next thing the language server reported" = "Pumunta sa susunod na iniulat ng language server"
 # navigator/widgets/editor/edit_window/edit_window.nml:341
-"Pla~c~e marker" = "Ma~g~lagay ng marker"
+"~P~revious problem" = "Nakaraang pr~o~blema"
+# navigator/widgets/editor/edit_window/edit_window.nml:342
+"Go to the thing the language server reported before the cursor" = "Pumunta sa iniulat ng language server bago ang cursor"
 # navigator/widgets/editor/edit_window/edit_window.nml:343
-"Keep the cursor's place as one of nine markers" = "Itago ang lugar ng cursor bilang isa sa siyam na marker"
-# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
-"Marker ~1~" = "Marker ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Keep the cursor's place as marker 1" = "Itago ang lugar ng cursor bilang marker 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
-"Marker ~2~" = "Marker ~2~"
-# navigator/widgets/editor/edit_window/edit_window.nml:347
-"Keep the cursor's place as marker 2" = "Itago ang lugar ng cursor bilang marker 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
-"Marker ~3~" = "Marker ~3~"
+"Probl~e~ms..." = "Mga probl~e~ma..."
+# navigator/widgets/editor/edit_window/edit_window.nml:344
+"Everything the language server reported, to choose one to go to" = "Lahat ng iniulat ng language server, para pumili ng isang pupuntahan"
 # navigator/widgets/editor/edit_window/edit_window.nml:349
-"Keep the cursor's place as marker 3" = "Itago ang lugar ng cursor bilang marker 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
-"Marker ~4~" = "Marker ~4~"
+"Pla~c~e marker" = "Ma~g~lagay ng marker"
 # navigator/widgets/editor/edit_window/edit_window.nml:351
-"Keep the cursor's place as marker 4" = "Itago ang lugar ng cursor bilang marker 4"
+"Keep the cursor's place as one of nine markers" = "Itago ang lugar ng cursor bilang isa sa siyam na marker"
 # navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
-"Marker ~5~" = "Marker ~5~"
+"Marker ~1~" = "Marker ~1~"
 # navigator/widgets/editor/edit_window/edit_window.nml:353
-"Keep the cursor's place as marker 5" = "Itago ang lugar ng cursor bilang marker 5"
+"Keep the cursor's place as marker 1" = "Itago ang lugar ng cursor bilang marker 1"
 # navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
-"Marker ~6~" = "Marker ~6~"
+"Marker ~2~" = "Marker ~2~"
 # navigator/widgets/editor/edit_window/edit_window.nml:355
-"Keep the cursor's place as marker 6" = "Itago ang lugar ng cursor bilang marker 6"
+"Keep the cursor's place as marker 2" = "Itago ang lugar ng cursor bilang marker 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
-"Marker ~7~" = "Marker ~7~"
+"Marker ~3~" = "Marker ~3~"
 # navigator/widgets/editor/edit_window/edit_window.nml:357
-"Keep the cursor's place as marker 7" = "Itago ang lugar ng cursor bilang marker 7"
+"Keep the cursor's place as marker 3" = "Itago ang lugar ng cursor bilang marker 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
-"Marker ~8~" = "Marker ~8~"
+"Marker ~4~" = "Marker ~4~"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
-"Keep the cursor's place as marker 8" = "Itago ang lugar ng cursor bilang marker 8"
+"Keep the cursor's place as marker 4" = "Itago ang lugar ng cursor bilang marker 4"
 # navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
-"Marker ~9~" = "Marker ~9~"
+"Marker ~5~" = "Marker ~5~"
 # navigator/widgets/editor/edit_window/edit_window.nml:361
+"Keep the cursor's place as marker 5" = "Itago ang lugar ng cursor bilang marker 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:362, navigator/widgets/editor/edit_window/edit_window.nml:383
+"Marker ~6~" = "Marker ~6~"
+# navigator/widgets/editor/edit_window/edit_window.nml:363
+"Keep the cursor's place as marker 6" = "Itago ang lugar ng cursor bilang marker 6"
+# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:385
+"Marker ~7~" = "Marker ~7~"
+# navigator/widgets/editor/edit_window/edit_window.nml:365
+"Keep the cursor's place as marker 7" = "Itago ang lugar ng cursor bilang marker 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:366, navigator/widgets/editor/edit_window/edit_window.nml:387
+"Marker ~8~" = "Marker ~8~"
+# navigator/widgets/editor/edit_window/edit_window.nml:367
+"Keep the cursor's place as marker 8" = "Itago ang lugar ng cursor bilang marker 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:368, navigator/widgets/editor/edit_window/edit_window.nml:389
+"Marker ~9~" = "Marker ~9~"
+# navigator/widgets/editor/edit_window/edit_window.nml:369
 "Keep the cursor's place as marker 9" = "Itago ang lugar ng cursor bilang marker 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:362
-"G~o~ to marker" = "Pumunta ~s~a marker"
-# navigator/widgets/editor/edit_window/edit_window.nml:364
-"Take the cursor back to a place kept as a marker" = "Ibalik ang cursor sa lugar na itinago bilang marker"
-# navigator/widgets/editor/edit_window/edit_window.nml:366
-"Take the cursor back to marker 1" = "Ibalik ang cursor sa marker 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:368
-"Take the cursor back to marker 2" = "Ibalik ang cursor sa marker 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:370
-"Take the cursor back to marker 3" = "Ibalik ang cursor sa marker 3"
+"G~o~ to marker" = "Pumunta ~s~a marker"
 # navigator/widgets/editor/edit_window/edit_window.nml:372
-"Take the cursor back to marker 4" = "Ibalik ang cursor sa marker 4"
+"Take the cursor back to a place kept as a marker" = "Ibalik ang cursor sa lugar na itinago bilang marker"
 # navigator/widgets/editor/edit_window/edit_window.nml:374
-"Take the cursor back to marker 5" = "Ibalik ang cursor sa marker 5"
+"Take the cursor back to marker 1" = "Ibalik ang cursor sa marker 1"
 # navigator/widgets/editor/edit_window/edit_window.nml:376
-"Take the cursor back to marker 6" = "Ibalik ang cursor sa marker 6"
+"Take the cursor back to marker 2" = "Ibalik ang cursor sa marker 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Take the cursor back to marker 7" = "Ibalik ang cursor sa marker 7"
+"Take the cursor back to marker 3" = "Ibalik ang cursor sa marker 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"Take the cursor back to marker 8" = "Ibalik ang cursor sa marker 8"
+"Take the cursor back to marker 4" = "Ibalik ang cursor sa marker 4"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"Take the cursor back to marker 9" = "Ibalik ang cursor sa marker 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:383
-"Pa~r~agraph" = "~T~alata"
-# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:397
-"~J~ustify" = "I-~j~ustify"
+"Take the cursor back to marker 5" = "Ibalik ang cursor sa marker 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:384
+"Take the cursor back to marker 6" = "Ibalik ang cursor sa marker 6"
 # navigator/widgets/editor/edit_window/edit_window.nml:386
-"Justify the block's paragraph to both margins" = "I-justify ang talata ng block sa dalawang margin"
-# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:399
-"~R~ight" = "~K~anan"
-# navigator/widgets/editor/edit_window/edit_window.nml:388, navigator/widgets/editor/edit_window/edit_window.nml:401
-"~L~eft" = "Ka~l~iwa"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:403
-"~C~enter" = "~G~itna"
+"Take the cursor back to marker 7" = "Ibalik ang cursor sa marker 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:388
+"Take the cursor back to marker 8" = "Ibalik ang cursor sa marker 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Take the cursor back to marker 9" = "Ibalik ang cursor sa marker 9"
+# navigator/widgets/editor/edit_window/edit_window.nml:391
+"Pa~r~agraph" = "~T~alata"
+# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/edit_window/edit_window.nml:405
+"~J~ustify" = "I-~j~ustify"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"Current li~n~e" = "Kasalukuyang li~n~ya"
-# navigator/widgets/editor/edit_window/edit_window.nml:396
-"Format the cursor's line alone" = "I-format ang linya ng cursor lamang"
-# navigator/widgets/editor/edit_window/edit_window.nml:398
-"Justify the cursor's line to both margins" = "I-justify ang linya ng cursor sa dalawang margin"
-# navigator/widgets/editor/edit_window/edit_window.nml:400
-"Put the cursor's line against the right margin" = "Ilagay ang linya ng cursor sa kanang margin"
+"Justify the block's paragraph to both margins" = "I-justify ang talata ng block sa dalawang margin"
+# navigator/widgets/editor/edit_window/edit_window.nml:395, navigator/widgets/editor/edit_window/edit_window.nml:407
+"~R~ight" = "~K~anan"
+# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/edit_window/edit_window.nml:409
+"~L~eft" = "Ka~l~iwa"
+# navigator/widgets/editor/edit_window/edit_window.nml:397, navigator/widgets/editor/edit_window/edit_window.nml:411
+"~C~enter" = "~G~itna"
 # navigator/widgets/editor/edit_window/edit_window.nml:402
-"Put the cursor's line at the left margin" = "Ilagay ang linya ng cursor sa kaliwang margin"
+"Current li~n~e" = "Kasalukuyang li~n~ya"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"Center the cursor's line between the margins" = "Igitna ang linya ng cursor sa pagitan ng mga margin"
+"Format the cursor's line alone" = "I-format ang linya ng cursor lamang"
 # navigator/widgets/editor/edit_window/edit_window.nml:406
-"~M~argins..." = "Mga ~m~argin..."
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/editor/edit_window/edit_window.nml:461 ...
-"~B~lock" = "~B~lock"
+"Justify the cursor's line to both margins" = "I-justify ang linya ng cursor sa dalawang margin"
+# navigator/widgets/editor/edit_window/edit_window.nml:408
+"Put the cursor's line against the right margin" = "Ilagay ang linya ng cursor sa kanang margin"
+# navigator/widgets/editor/edit_window/edit_window.nml:410
+"Put the cursor's line at the left margin" = "Ilagay ang linya ng cursor sa kaliwang margin"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Mar~k~ start" = "Markahan ang ~s~imula"
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Begin the block at the cursor" = "Simulan ang block sa cursor"
+"Center the cursor's line between the margins" = "Igitna ang linya ng cursor sa pagitan ng mga margin"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"Mark ~e~nd" = "Markahan ang ~d~ulo"
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"End the block at the cursor" = "Tapusin ang block sa cursor"
-# navigator/widgets/editor/edit_window/edit_window.nml:416
-"Mark ~w~ord" = "Ma~r~kahan ang salita"
-# navigator/widgets/editor/edit_window/edit_window.nml:417
-"Mark the word at the cursor as the block" = "Markahan ang salita sa cursor bilang block"
-# navigator/widgets/editor/edit_window/edit_window.nml:418
-"Mark li~n~e" = "Markahan ang li~n~ya"
-# navigator/widgets/editor/edit_window/edit_window.nml:419
-"Mark the cursor's line as the block" = "Markahan ang linya ng cursor bilang block"
+"~M~argins..." = "Mga ~m~argin..."
+# navigator/widgets/editor/edit_window/edit_window.nml:415, navigator/widgets/editor/edit_window/edit_window.nml:464, navigator/widgets/editor/edit_window/edit_window.nml:469 ...
+"~B~lock" = "~B~lock"
+# navigator/widgets/editor/edit_window/edit_window.nml:420
+"Mar~k~ start" = "Markahan ang ~s~imula"
 # navigator/widgets/editor/edit_window/edit_window.nml:421
-"~G~o to block start" = "Pumunta sa simula ng ~b~lock"
+"Begin the block at the cursor" = "Simulan ang block sa cursor"
 # navigator/widgets/editor/edit_window/edit_window.nml:422
-"Take the cursor to where the block begins" = "Dalhin ang cursor kung saan nagsisimula ang block"
+"Mark ~e~nd" = "Markahan ang ~d~ulo"
 # navigator/widgets/editor/edit_window/edit_window.nml:423
-"Go to block en~d~" = "Pumunt~a~ sa dulo ng block"
+"End the block at the cursor" = "Tapusin ang block sa cursor"
 # navigator/widgets/editor/edit_window/edit_window.nml:424
-"Take the cursor to where the block ends" = "Dalhin ang cursor kung saan nagtatapos ang block"
+"Mark ~w~ord" = "Ma~r~kahan ang salita"
+# navigator/widgets/editor/edit_window/edit_window.nml:425
+"Mark the word at the cursor as the block" = "Markahan ang salita sa cursor bilang block"
 # navigator/widgets/editor/edit_window/edit_window.nml:426
-"~M~ove" = "~I~lipat"
-# navigator/widgets/editor/edit_window/edit_window.nml:428
-"~I~ndent" = "I-ind~e~nt"
+"Mark li~n~e" = "Markahan ang li~n~ya"
+# navigator/widgets/editor/edit_window/edit_window.nml:427
+"Mark the cursor's line as the block" = "Markahan ang linya ng cursor bilang block"
 # navigator/widgets/editor/edit_window/edit_window.nml:429
-"~U~nindent" = "A~l~isin ang indent"
+"~G~o to block start" = "Pumunta sa simula ng ~b~lock"
+# navigator/widgets/editor/edit_window/edit_window.nml:430
+"Take the cursor to where the block begins" = "Dalhin ang cursor kung saan nagsisimula ang block"
 # navigator/widgets/editor/edit_window/edit_window.nml:431
-"~H~ide/show block" = "Ita~g~o/ipakita ang block"
+"Go to block en~d~" = "Pumunt~a~ sa dulo ng block"
 # navigator/widgets/editor/edit_window/edit_window.nml:432
-"Hide the marked block, or show it again" = "Itago ang minarkahang block, o ipakita itong muli"
+"Take the cursor to where the block ends" = "Dalhin ang cursor kung saan nagtatapos ang block"
 # navigator/widgets/editor/edit_window/edit_window.nml:434
-"U~p~percase" = "Malalaking ~t~itik"
-# navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:457
-"~L~owercase" = "~M~aliliit na titik"
+"~M~ove" = "~I~lipat"
 # navigator/widgets/editor/edit_window/edit_window.nml:436
-"Capi~t~alize" = "Malaking ~u~nang titik"
-# navigator/widgets/editor/edit_window/edit_window.nml:438
-"~S~ort" = "~P~agsunud-sunurin"
+"~I~ndent" = "I-ind~e~nt"
+# navigator/widgets/editor/edit_window/edit_window.nml:437
+"~U~nindent" = "A~l~isin ang indent"
 # navigator/widgets/editor/edit_window/edit_window.nml:439
-"Sort the lines by the column block" = "Pagsunud-sunurin ang mga linya ayon sa column block"
-# navigator/widgets/editor/edit_window/edit_window.nml:441
-"C~a~lculate sum" = "Ku~w~entahin ang kabuuan"
+"~H~ide/show block" = "Ita~g~o/ipakita ang block"
+# navigator/widgets/editor/edit_window/edit_window.nml:440
+"Hide the marked block, or show it again" = "Itago ang minarkahang block, o ipakita itong muli"
 # navigator/widgets/editor/edit_window/edit_window.nml:442
-"Add up the column block's numbers; the sum goes to the clipboard" = "Pagsamahin ang mga numero ng column block; papunta sa clipboard ang kabuuan"
-# navigator/widgets/editor/edit_window/edit_window.nml:443
-"~M~isc" = "~I~ba pa"
-# navigator/widgets/editor/edit_window/edit_window.nml:445
-"Insert ~d~ate" = "Isingit ang ~p~etsa"
+"U~p~percase" = "Malalaking ~t~itik"
+# navigator/widgets/editor/edit_window/edit_window.nml:443, navigator/widgets/editor/edit_window/edit_window.nml:465
+"~L~owercase" = "~M~aliliit na titik"
+# navigator/widgets/editor/edit_window/edit_window.nml:444
+"Capi~t~alize" = "Malaking ~u~nang titik"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"Insert ~t~ime" = "Isingit ang ~o~ras"
+"~S~ort" = "~P~agsunud-sunurin"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Du~p~licate line" = "Doblehin ang ~l~inya"
-# navigator/widgets/editor/edit_window/edit_window.nml:448, navigator/widgets/shell/main_menu/main_menu.nml:377
-"Character ta~b~le" = "T~a~lahanayan ng mga karakter"
+"Sort the lines by the column block" = "Pagsunud-sunurin ang mga linya ayon sa column block"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Line Dra~w~ing" = "Pagguhit ~n~g linya"
+"C~a~lculate sum" = "Ku~w~entahin ang kabuuan"
 # navigator/widgets/editor/edit_window/edit_window.nml:450
+"Add up the column block's numbers; the sum goes to the clipboard" = "Pagsamahin ang mga numero ng column block; papunta sa clipboard ang kabuuan"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"~M~isc" = "~I~ba pa"
+# navigator/widgets/editor/edit_window/edit_window.nml:453
+"Insert ~d~ate" = "Isingit ang ~p~etsa"
+# navigator/widgets/editor/edit_window/edit_window.nml:454
+"Insert ~t~ime" = "Isingit ang ~o~ras"
+# navigator/widgets/editor/edit_window/edit_window.nml:455
+"Du~p~licate line" = "Doblehin ang ~l~inya"
+# navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "T~a~lahanayan ng mga karakter"
+# navigator/widgets/editor/edit_window/edit_window.nml:457
+"Line Dra~w~ing" = "Pagguhit ~n~g linya"
+# navigator/widgets/editor/edit_window/edit_window.nml:458
 "Draw lines with the arrow keys: off, single, double" = "Gumuhit ng linya gamit ang mga arrow key: patay, isahan, doble"
-# navigator/widgets/editor/edit_window/edit_window.nml:452
+# navigator/widgets/editor/edit_window/edit_window.nml:460
 "~U~ppercase" = "Malalaking ~t~itik"
-# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/editor/edit_window/edit_window.nml:459, navigator/widgets/editor/edit_window/edit_window.nml:464
+# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/edit_window/edit_window.nml:467, navigator/widgets/editor/edit_window/edit_window.nml:472
 "~W~ord" = "~S~alita"
-# navigator/widgets/editor/edit_window/edit_window.nml:455, navigator/widgets/editor/edit_window/edit_window.nml:460, navigator/widgets/editor/edit_window/edit_window.nml:465
+# navigator/widgets/editor/edit_window/edit_window.nml:463, navigator/widgets/editor/edit_window/edit_window.nml:468, navigator/widgets/editor/edit_window/edit_window.nml:473
 "~L~ine" = "~L~inya"
-# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:470, navigator/widgets/editor/file_editor/mouse.py:83
 "~C~apitalize" = "Malaking ~u~nang titik"
-# navigator/widgets/editor/edit_window/edit_window.nml:467
-"Optio~n~s" = "~M~ga opisyon"
-# navigator/widgets/editor/edit_window/edit_window.nml:469
-"~B~ackspace indents" = "Nag-i-indent ang ~B~ackspace"
-# navigator/widgets/editor/edit_window/edit_window.nml:470
-"Backspace at a line's start goes back to an indent above" = "Bumabalik ang Backspace sa simula ng linya sa indent na nasa itaas"
-# navigator/widgets/editor/edit_window/edit_window.nml:471
-"AutoB~r~ackets" = "Awt~o~matikong bracket"
-# navigator/widgets/editor/edit_window/edit_window.nml:472
-"Auto~i~ndent" = "Awtomatikong ~i~ndent"
-# navigator/widgets/editor/edit_window/edit_window.nml:473
-"~A~uto wrap" = "~A~wtomatikong wrap"
-# navigator/widgets/editor/edit_window/edit_window.nml:474, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "I-~j~ustify sa wrap"
 # navigator/widgets/editor/edit_window/edit_window.nml:475
-"Widen a wrapped line to the margin" = "Palaparin ang na-wrap na linya hanggang sa margin"
-# navigator/widgets/editor/edit_window/edit_window.nml:476, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "Mga ~v~ertical na block"
+"Optio~n~s" = "~M~ga opisyon"
 # navigator/widgets/editor/edit_window/edit_window.nml:477
-"Mark column blocks instead of line ones" = "Markahan ang mga column block sa halip na mga linya"
-# navigator/widgets/editor/edit_window/edit_window.nml:478, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "Optimal na pa~g~puno"
+"~B~ackspace indents" = "Nag-i-indent ang ~B~ackspace"
+# navigator/widgets/editor/edit_window/edit_window.nml:478
+"Backspace at a line's start goes back to an indent above" = "Bumabalik ang Backspace sa simula ng linya sa indent na nasa itaas"
 # navigator/widgets/editor/edit_window/edit_window.nml:479
-"Write blanks as tabs where they reach a tab stop" = "Isulat ang mga blangko bilang tab kung umaabot sa tab stop"
+"AutoB~r~ackets" = "Awt~o~matikong bracket"
+# navigator/widgets/editor/edit_window/edit_window.nml:480
+"Auto~i~ndent" = "Awtomatikong ~i~ndent"
 # navigator/widgets/editor/edit_window/edit_window.nml:481
-"~T~ab characters" = "Mga karakter na ~t~ab"
-# navigator/widgets/editor/edit_window/edit_window.nml:482
-"Tab types tab characters, not spaces" = "Nagta-type ng tab ang Tab, hindi mga space"
-# navigator/widgets/editor/edit_window/edit_window.nml:484
-"Soft ~w~rap" = "Soft ~w~rap"
+"~A~uto wrap" = "~A~wtomatikong wrap"
+# navigator/widgets/editor/edit_window/edit_window.nml:482, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "I-~j~ustify sa wrap"
+# navigator/widgets/editor/edit_window/edit_window.nml:483
+"Widen a wrapped line to the margin" = "Palaparin ang na-wrap na linya hanggang sa margin"
+# navigator/widgets/editor/edit_window/edit_window.nml:484, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "Mga ~v~ertical na block"
 # navigator/widgets/editor/edit_window/edit_window.nml:485
-"Show long lines wrapped at the edge, the text unchanged" = "Ipakita ang mahahabang linya na naka-wrap sa gilid, hindi binabago ang teksto"
+"Mark column blocks instead of line ones" = "Markahan ang mga column block sa halip na mga linya"
+# navigator/widgets/editor/edit_window/edit_window.nml:486, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "Optimal na pa~g~puno"
 # navigator/widgets/editor/edit_window/edit_window.nml:487
-"Split ~p~review" = "~H~ating silip"
-# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/option_items.py:116
-"Show a Markdown or HTML text rendered beside itself" = "Ipakita nang naka-render ang Markdown o HTML na teksto sa tabi nito"
+"Write blanks as tabs where they reach a tab stop" = "Isulat ang mga blangko bilang tab kung umaabot sa tab stop"
+# navigator/widgets/editor/edit_window/edit_window.nml:489
+"~T~ab characters" = "Mga karakter na ~t~ab"
 # navigator/widgets/editor/edit_window/edit_window.nml:490
-"Line ~n~umbers" = "Mga ~n~umero ng linya"
-# navigator/widgets/editor/edit_window/edit_window.nml:491
-"Number the lines in a gutter beside the text" = "Lagyan ng numero ang mga linya sa gilid ng teksto"
+"Tab types tab characters, not spaces" = "Nagta-type ng tab ang Tab, hindi mga space"
 # navigator/widgets/editor/edit_window/edit_window.nml:492
-"Current ~l~ine highlight" = "I-highlight ang kasalukuyang ~l~inya"
+"Soft ~w~rap" = "Soft ~w~rap"
 # navigator/widgets/editor/edit_window/edit_window.nml:493
-"Current ~c~olumn highlight" = "I-highlight ang kasalukuyang ~c~olumn"
-# navigator/widgets/editor/edit_window/edit_window.nml:494
-"Syntax ~h~ighlight" = "I-highlight ang ~s~yntax"
-# navigator/widgets/editor/edit_window/edit_window.nml:496
-"Show hi~d~den characters" = "Ipakita ang mga nakatagong ~k~arakter"
+"Show long lines wrapped at the edge, the text unchanged" = "Ipakita ang mahahabang linya na naka-wrap sa gilid, hindi binabago ang teksto"
+# navigator/widgets/editor/edit_window/edit_window.nml:495
+"Split ~p~review" = "~H~ating silip"
+# navigator/widgets/editor/edit_window/edit_window.nml:496, navigator/widgets/editor/option_items.py:116
+"Show a Markdown or HTML text rendered beside itself" = "Ipakita nang naka-render ang Markdown o HTML na teksto sa tabi nito"
+# navigator/widgets/editor/edit_window/edit_window.nml:498
+"Line ~n~umbers" = "Mga ~n~umero ng linya"
+# navigator/widgets/editor/edit_window/edit_window.nml:499
+"Number the lines in a gutter beside the text" = "Lagyan ng numero ang mga linya sa gilid ng teksto"
 # navigator/widgets/editor/edit_window/edit_window.nml:501
+"Lan~g~uage server" = "Lang~u~age server"
+# navigator/widgets/editor/edit_window/edit_window.nml:502
+"Open the text on the language server lsp.ini names for it" = "Buksan ang teksto sa language server na itinakda ng lsp.ini para dito"
+# navigator/widgets/editor/edit_window/edit_window.nml:503
+"Current ~l~ine highlight" = "I-highlight ang kasalukuyang ~l~inya"
+# navigator/widgets/editor/edit_window/edit_window.nml:504
+"Current ~c~olumn highlight" = "I-highlight ang kasalukuyang ~c~olumn"
+# navigator/widgets/editor/edit_window/edit_window.nml:505
+"Syntax ~h~ighlight" = "I-highlight ang ~s~yntax"
+# navigator/widgets/editor/edit_window/edit_window.nml:507
+"Show hi~d~den characters" = "Ipakita ang mga nakatagong ~k~arakter"
+# navigator/widgets/editor/edit_window/edit_window.nml:512
 "File t~y~pe" = "Uri ~n~g file"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Palitan"
@@ -1789,7 +1805,7 @@ flag = "PH"
 "1~0~ minutes" = "1~0~ minuto"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "Tawagin gamit ang ~m~ouse"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1481, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
 "Settings" = "Mga Setting"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Ang internal na editor at viewer, ang clipboard, pansamantalang file, mga pagkabigo at root access"
@@ -2207,7 +2223,7 @@ flag = "PH"
 "Pro~j~ects" = "Mga proyekto"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Buksan ang folder bilang proyekto: ang puno nito, at ang mga file nito sa mga tab"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:603
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
 "~L~ist..." = "Lista~h~an..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Ang mga proyektong binuksan dati, pinakabago muna"
@@ -2557,67 +2573,71 @@ flag = "PH"
 "Macro file e~d~it..." = "I-edit ang ~m~acro file..."
 # navigator/widgets/shell/main_menu/main_menu.nml:546
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "I-edit ang macros.ini: ang mga macro ng editor, inaalok ng Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:547
-"~G~lobal menu definition..." = "Depinisyon ng ~g~lobal menu..."
-# navigator/widgets/shell/main_menu/main_menu.nml:549
-"Edit the F2 user menu used everywhere" = "I-edit ang F2 user menu na ginagamit kahit saan"
+# navigator/widgets/shell/main_menu/main_menu.nml:548
+"Lang~u~age servers file edit..." = "I-edit ang la~n~guage servers file..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Local ~m~enu definition..." = "Depinisyon ng ~l~okal menu..."
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Edit this directory's own F2 user menu" = "I-edit ang sariling F2 user menu ng direktoryong ito"
+"Edit lsp.ini: which language server the editor uses for which file" = "I-edit ang lsp.ini: aling language server ang ginagamit ng editor para sa aling file"
+# navigator/widgets/shell/main_menu/main_menu.nml:551
+"~G~lobal menu definition..." = "Depinisyon ng ~g~lobal menu..."
 # navigator/widgets/shell/main_menu/main_menu.nml:553
-"~V~iewers..." = "Mga ~v~iewer..."
-# navigator/widgets/shell/main_menu/main_menu.nml:555
-"Edit viewers.ini: the external viewer for each kind of file" = "I-edit ang viewers.ini: ang external viewer para sa bawat uri ng file"
+"Edit the F2 user menu used everywhere" = "I-edit ang F2 user menu na ginagamit kahit saan"
+# navigator/widgets/shell/main_menu/main_menu.nml:554
+"Local ~m~enu definition..." = "Depinisyon ng ~l~okal menu..."
 # navigator/widgets/shell/main_menu/main_menu.nml:556
-"~E~ditors..." = "Mga ~e~ditor..."
-# navigator/widgets/shell/main_menu/main_menu.nml:558
-"Edit editors.ini: the external editor for each kind of file" = "I-edit ang editors.ini: ang external editor para sa bawat uri ng file"
+"Edit this directory's own F2 user menu" = "I-edit ang sariling F2 user menu ng direktoryong ito"
+# navigator/widgets/shell/main_menu/main_menu.nml:557
+"~V~iewers..." = "Mga ~v~iewer..."
+# navigator/widgets/shell/main_menu/main_menu.nml:559
+"Edit viewers.ini: the external viewer for each kind of file" = "I-edit ang viewers.ini: ang external viewer para sa bawat uri ng file"
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~S~ave desktop" = "~I~-save ang desktop"
+"~E~ditors..." = "Mga ~e~ditor..."
 # navigator/widgets/shell/main_menu/main_menu.nml:562
+"Edit editors.ini: the external editor for each kind of file" = "I-edit ang editors.ini: ang external editor para sa bawat uri ng file"
+# navigator/widgets/shell/main_menu/main_menu.nml:564
+"~S~ave desktop" = "~I~-save ang desktop"
+# navigator/widgets/shell/main_menu/main_menu.nml:566
 "Keep the open windows, to have them back later" = "Itago ang mga bukas na window, para maibalik mamaya"
-# navigator/widgets/shell/main_menu/main_menu.nml:563
-"~L~oad desktop" = "I-load ang ~d~esktop"
-# navigator/widgets/shell/main_menu/main_menu.nml:565
-"Replace these windows with the ones last saved" = "Palitan ang mga window na ito ng huling na-save"
 # navigator/widgets/shell/main_menu/main_menu.nml:567
-"C~o~lors..." = "Mga k~u~lay..."
+"~L~oad desktop" = "I-load ang ~d~esktop"
 # navigator/widgets/shell/main_menu/main_menu.nml:569
-"S~t~ore palette" = "I-save ang ~p~alette"
+"Replace these windows with the ones last saved" = "Palitan ang mga window na ito ng huling na-save"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"Save the colours as a theme of your own" = "I-save ang mga kulay bilang sarili mong tema"
-# navigator/widgets/shell/main_menu/main_menu.nml:572
-"Lo~a~d palette" = "I-lo~a~d ang palette"
-# navigator/widgets/shell/main_menu/main_menu.nml:574
-"Use colours saved in a file" = "Gamitin ang mga kulay na naka-save sa isang file"
+"C~o~lors..." = "Mga k~u~lay..."
+# navigator/widgets/shell/main_menu/main_menu.nml:573
+"S~t~ore palette" = "I-save ang ~p~alette"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"~W~indow" = "~W~indow"
+"Save the colours as a theme of your own" = "I-save ang mga kulay bilang sarili mong tema"
+# navigator/widgets/shell/main_menu/main_menu.nml:576
+"Lo~a~d palette" = "I-lo~a~d ang palette"
 # navigator/widgets/shell/main_menu/main_menu.nml:578
-"Arrange, switch between and close windows" = "Ayusin, lumipat at isara ang mga window"
+"Use colours saved in a file" = "Gamitin ang mga kulay na naka-save sa isang file"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
+"~W~indow" = "~W~indow"
+# navigator/widgets/shell/main_menu/main_menu.nml:582
+"Arrange, switch between and close windows" = "Ayusin, lumipat at isara ang mga window"
+# navigator/widgets/shell/main_menu/main_menu.nml:583
 "~T~ile" = "I-~t~ile"
-# navigator/widgets/shell/main_menu/main_menu.nml:581
+# navigator/widgets/shell/main_menu/main_menu.nml:585
 "C~a~scade" = "I-c~a~scade"
-# navigator/widgets/shell/main_menu/main_menu.nml:587
-"Open another window on this editor's text" = "Magbukas ng isa pang window sa teksto ng editor na ito"
-# navigator/widgets/shell/main_menu/main_menu.nml:588
-"Cl~o~se all" = "~I~sara lahat"
 # navigator/widgets/shell/main_menu/main_menu.nml:591
+"Open another window on this editor's text" = "Magbukas ng isa pang window sa teksto ng editor na ito"
+# navigator/widgets/shell/main_menu/main_menu.nml:592
+"Cl~o~se all" = "~I~sara lahat"
+# navigator/widgets/shell/main_menu/main_menu.nml:595
 "~S~ize/Move" = "~L~aki/Ilipat"
-# navigator/widgets/shell/main_menu/main_menu.nml:593
+# navigator/widgets/shell/main_menu/main_menu.nml:597
 "Move and size the window with the keyboard" = "Ilipat at baguhin ang laki ng window gamit ang keyboard"
-# navigator/widgets/shell/main_menu/main_menu.nml:594
-"~Z~oom" = "I-~z~oom"
-# navigator/widgets/shell/main_menu/main_menu.nml:596
-"~N~ext" = "S~u~sunod"
 # navigator/widgets/shell/main_menu/main_menu.nml:598
+"~Z~oom" = "I-~z~oom"
+# navigator/widgets/shell/main_menu/main_menu.nml:600
+"~N~ext" = "S~u~sunod"
+# navigator/widgets/shell/main_menu/main_menu.nml:602
 "~P~revious" = "~N~akaraan"
-# navigator/widgets/shell/main_menu/main_menu.nml:605
-"All the windows, to switch to one or close it" = "Lahat ng window, para lumipat sa isa o isara ito"
-# navigator/widgets/shell/main_menu/main_menu.nml:607
-"~B~ackground operation..." = "Operasyon sa ~b~ackground..."
 # navigator/widgets/shell/main_menu/main_menu.nml:609
+"All the windows, to switch to one or close it" = "Lahat ng window, para lumipat sa isa o isara ito"
+# navigator/widgets/shell/main_menu/main_menu.nml:611
+"~B~ackground operation..." = "Operasyon sa ~b~ackground..."
+# navigator/widgets/shell/main_menu/main_menu.nml:613
 "Bring back the progress box of a copy or an erase running in the background" = "Ibalik ang progress box ng kopya o pagburang tumatakbo sa background"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Mga Parameter ng Menu"
@@ -2997,25 +3017,25 @@ flag = "PH"
 "~F~irst row is a header" = "~H~eader ang unang hilera"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~x~"
-# navigator/__main__.py:751
+# navigator/__main__.py:758
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Hindi mabasa ang clipboard ng desktop, kaya idinikit ng Navigator ang sarili nitong huling kopya. Mag-install ng xclip o xsel (X11), o wl-clipboard (Wayland), para makibahagi sa clipboard ng ibang programa."
-# navigator/__main__.py:553, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
 "A program in the console has the keys" = "May programa sa console na humahawak sa mga key"
-# navigator/__main__.py:555
+# navigator/__main__.py:562
 "The console is over the windows: Alt-X is the program's" = "Nasa ibabaw ng mga window ang console: sa programa ang Alt-X"
-# navigator/__main__.py:667
+# navigator/__main__.py:674
 "{n} operation is running in the background. Stop it and quit?" = ["{n} operasyon ang tumatakbo sa background. Ihinto ito at lumabas?", "{n} operasyon ang tumatakbo sa background. Ihinto ang mga ito at lumabas?"]
 # navigator/__main__.py:220
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "Sa loob ng tmux hindi maisasara ng Navigator ang sariling paghawak ng terminal sa right-to-left. Kung pabaligtad ang Hebreo o Arabe, isara ito sa mga setting ng terminal."
-# navigator/__main__.py:558
+# navigator/__main__.py:565
 "The command line is hidden" = "Nakatago ang command line"
-# navigator/__main__.py:561, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
 "The editor has the keys" = "Hawak ng editor ang mga key"
 # navigator/__main__.py:222
 "Right-to-left text" = "Tekstong right-to-left"
-# navigator/__main__.py:1154
+# navigator/__main__.py:1161
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: {n} hakbang sa paglilinis ang nabigo sa paglabas; tingnan ang {log}", "nav: {n} hakbang sa paglilinis ang nabigo sa paglabas; tingnan ang {log}"]
-# navigator/__main__.py:756
+# navigator/__main__.py:763
 "Clipboard" = "Clipboard"
 # navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
 "Cannot edit file" = "Hindi ma-edit ang file"
@@ -3691,49 +3711,49 @@ flag = "PH"
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "Mga Opsyon > Configuration > Mga Kumpirmasyon (dlgConfirmations ng DN)"
 # navigator/settings.py:536
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "Mga Opsyon > Configuration > Editor/Viewer -- ang editor (dlgEditorDefaults ng DN)"
-# navigator/settings.py:620
+# navigator/settings.py:627
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "Mga Opsyon > Configuration > Editor/Viewer -- ang viewer (dlgEditorDefaults ng DN)"
-# navigator/settings.py:706
+# navigator/settings.py:713
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "Mga Opsyon > File Manager > Ayusin (dlgFMSetup ng DN)"
-# navigator/settings.py:794
+# navigator/settings.py:801
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "Mga Opsyon > File Manager > Mga default ng bagong Manager (dlgFMDefaults ng DN)"
-# navigator/settings.py:848
+# navigator/settings.py:855
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "Mga Opsyon > File Manager > Information panel (dlgDriveInfoSetup ng DN)"
-# navigator/settings.py:887
+# navigator/settings.py:894
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "Mga Opsyon > File Manager > Mga default ng column (dlgColumnsDefaults ng DN)"
-# navigator/settings.py:935
+# navigator/settings.py:942
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "Mga Opsyon > File Manager > Mga grupo ng highlight (dlgHighlightGroups ng DN)"
-# navigator/settings.py:950
+# navigator/settings.py:957
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "Mga Opsyon > Configuration > Mga screen saver (TSaversDialog ng DN)"
-# navigator/settings.py:982
+# navigator/settings.py:989
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "Mga Opsyon > Configuration > Suporta sa bansa (dlgCountrySetup ng DN)"
-# navigator/settings.py:1033
+# navigator/settings.py:1040
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > Laro > Ayusin (dlgGameSetup ng DN)"
-# navigator/settings.py:1049
+# navigator/settings.py:1056
 "Utilities > Calculator (not DN's)" = "Mga Utility > Calculator (hindi sa DN)"
-# navigator/settings.py:1070
+# navigator/settings.py:1077
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "File > UU Encode / UU Decode (dlgUUEncode, dlgUUDecode ng DN)"
-# navigator/settings.py:1098
+# navigator/settings.py:1105
 "File > Split/combine (DN's dlgSplitFile)" = "File > Hatiin/pagsamahin (dlgSplitFile ng DN)"
-# navigator/settings.py:1109
+# navigator/settings.py:1116
 "Make list file, Alt+L (DN's dlgMakeList)" = "Gumawa ng list file, Alt+L (dlgMakeList ng DN)"
-# navigator/settings.py:1120
+# navigator/settings.py:1127
 "File > Checksums > Calculate (not DN's)" = "File > Mga checksum > Kuwentahin (hindi sa DN)"
-# navigator/settings.py:1135
+# navigator/settings.py:1142
 "File > Encoding > Convert text (not DN's)" = "File > Encoding > I-convert ang teksto (hindi sa DN)"
-# navigator/settings.py:1157
+# navigator/settings.py:1164
 "File > Encryption (not DN's)" = "File > Encryption (hindi sa DN)"
-# navigator/settings.py:1177
+# navigator/settings.py:1184
 "Panel > Compare directories > Synchronize (not DN's)" = "Panel > Ihambing ang mga direktoryo > I-sync (hindi sa DN)"
-# navigator/settings.py:1195
+# navigator/settings.py:1202
 "Utilities > Process list (not DN's)" = "Mga Utility > Process list (hindi sa DN)"
-# navigator/settings.py:1205
+# navigator/settings.py:1212
 "Utilities > Services (not DN's)" = "Mga Utility > Mga service (hindi sa DN)"
-# navigator/settings.py:1223
+# navigator/settings.py:1230
 "Utilities > System monitor (not DN's)" = "Mga Utility > System monitor (hindi sa DN)"
-# navigator/settings.py:1235
+# navigator/settings.py:1242
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Mga Opsyon > Configuration > Komunikasyon (cmSetupModem ng DN)"
-# navigator/settings.py:1474
+# navigator/settings.py:1481
 "Settings could not be saved to {path}: {error}. They stay for this session." = "Hindi ma-save ang mga setting sa {path}: {error}. Mananatili ang mga ito sa session na ito."
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "Hindi maisulat ang mga pagbabago sa {name}: {error}"
@@ -3971,7 +3991,7 @@ flag = "PH"
 "{names} changed there since it was fetched. Overwrite it?" = "Nagbago doon ang {names} mula nang kunin ito. Patungan ito?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "Binago ang {name}. I-upload pabalik sa {place}?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1309 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
 "Warning" = "Babala"
 # navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
 "Cannot write {path}: {error}" = "Hindi maisulat ang {path}: {error}"
@@ -4131,15 +4151,23 @@ flag = "PH"
 "Save all" = "Save lahat"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Puno ng proyekto"
+# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:135
+"Language server" = "Language server"
+# navigator/widgets/editor/commands.py:792
+"Next problem" = "Susunod na problema"
+# navigator/widgets/editor/commands.py:799
+"Previous problem" = "Nakaraang problema"
+# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:214, navigator/widgets/editor/file_editor/language.py:219
+"Problems" = "Mga problema"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "Hindi maisusulat sa {encoding} ang {char} (U+{code:04X}) sa linya {line}"
 # navigator/widgets/editor/edit_window/edit_window.py:571
 "Not for SmartPad" = "Hindi para sa SmartPad"
 # navigator/widgets/editor/edit_window/edit_window.py:573
 "Only for Markdown and HTML files" = "Para lang sa mga Markdown at HTML file"
-# navigator/widgets/editor/edit_window/edit_window.py:1307
+# navigator/widgets/editor/edit_window/edit_window.py:1310
 "Untitled" = "Walang pamagat"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:810
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:840
 "No block is marked" = "Walang minarkahang block"
 # navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "Kopyahin ang block sa"
@@ -4181,7 +4209,7 @@ flag = "PH"
 "Cannot open {path}: {error}" = "Hindi mabuksan ang {path}: {error}"
 # navigator/widgets/editor/edit_window/edit_window.py:793
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "Ang file na {name}\nay naka-markang Read-Only.\nBaguhin pa rin?"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1313
 "File {name} was modified. Save?" = "Binago ang file na {name}. I-save?"
 # navigator/widgets/editor/edit_window/edit_window.py:396
 "Save file {name}?" = "I-save ang file na {name}?"
@@ -4193,36 +4221,40 @@ flag = "PH"
 "macros.ini has no macro for this file" = "Walang macro ang macros.ini para sa file na ito"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "Hindi utos ng editor: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:839
+# navigator/widgets/editor/file_editor/file_editor.py:869
 "Not with soft wrap" = "Hindi kapag may soft wrap"
-# navigator/widgets/editor/file_editor/file_editor.py:841
+# navigator/widgets/editor/file_editor/file_editor.py:871
 "Not with column blocks" = "Hindi kapag column block"
-# navigator/widgets/editor/file_editor/file_editor.py:725
+# navigator/widgets/editor/file_editor/file_editor.py:751
 "no file name" = "walang pangalan ng file"
-# navigator/widgets/editor/file_editor/file_editor.py:813, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:843, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "Walang ma-undo"
-# navigator/widgets/editor/file_editor/file_editor.py:816
+# navigator/widgets/editor/file_editor/file_editor.py:846
 "Nothing to redo" = "Walang ma-redo"
-# navigator/widgets/editor/file_editor/file_editor.py:829
+# navigator/widgets/editor/file_editor/file_editor.py:859
 "The clipboard is empty" = "Walang laman ang clipboard"
-# navigator/widgets/editor/file_editor/file_editor.py:836
+# navigator/widgets/editor/file_editor/file_editor.py:866
 "The text is empty" = "Walang laman ang teksto"
-# navigator/widgets/editor/file_editor/file_editor.py:844
+# navigator/widgets/editor/file_editor/file_editor.py:874
+"The language server has reported no problems" = "Walang iniulat na problema ang language server"
+# navigator/widgets/editor/file_editor/file_editor.py:877
 "Line format works on line blocks" = "Gumagana ang format ng linya sa mga line block"
-# navigator/widgets/editor/file_editor/file_editor.py:1049
+# navigator/widgets/editor/file_editor/file_editor.py:1098
 "Line and column: a click goes to a line" = "Linya at column: pumupunta sa linya ang click"
-# navigator/widgets/editor/file_editor/file_editor.py:1050
+# navigator/widgets/editor/file_editor/file_editor.py:1099
 "The character's code: a click opens the character table" = "Ang code ng karakter: binubuksan ng click ang talahanayan ng karakter"
-# navigator/widgets/editor/file_editor/file_editor.py:1051
+# navigator/widgets/editor/file_editor/file_editor.py:1100
 "Vertical blocks: a click makes them stream blocks" = "Mga vertical na block: ginagawang stream block ng click"
-# navigator/widgets/editor/file_editor/file_editor.py:1052
+# navigator/widgets/editor/file_editor/file_editor.py:1101
 "Stream blocks: a click makes them vertical" = "Mga stream block: ginagawang vertical ng click"
-# navigator/widgets/editor/file_editor/file_editor.py:1107
+# navigator/widgets/editor/file_editor/file_editor.py:1156
 "Line endings: a click makes them the next kind, a right click offers them all" = "Mga dulo ng linya: ginagawang susunod na uri ng click, inaalok lahat ng right click"
-# navigator/widgets/editor/file_editor/file_editor.py:1109
+# navigator/widgets/editor/file_editor/file_editor.py:1158
 "Encoding: a click reopens or saves the text in another" = "Encoding: binubuksan muli o sine-save sa iba ng click ang teksto"
-# navigator/widgets/editor/file_editor/file_editor.py:820
+# navigator/widgets/editor/file_editor/file_editor.py:850
 "Marker {n} is not placed" = "Hindi pa nailalagay ang marker {n}"
+# navigator/widgets/editor/file_editor/language.py:107
+"The language server {name} could not be started: {why}" = "Hindi masimulan ang language server na {name}: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "May mga karakter ang teksto na hindi maisusulat ng {encoding}, kaya wala itong byte na mababasa muli."
 # navigator/widgets/editor/file_editor/line_format.py:72
@@ -5444,48 +5476,50 @@ flag = "PH"
 # navigator/widgets/shell/commands.py:861
 "Highlight File" = "Highlight File"
 # navigator/widgets/shell/commands.py:869
+"Language Servers File" = "Language Servers File"
+# navigator/widgets/shell/commands.py:877
 "Macro File" = "Macro File"
-# navigator/widgets/shell/commands.py:875
+# navigator/widgets/shell/commands.py:883
 "Viewers" = "Mga viewer"
-# navigator/widgets/shell/commands.py:881
+# navigator/widgets/shell/commands.py:889
 "Editors" = "Mga editor"
-# navigator/widgets/shell/commands.py:899
+# navigator/widgets/shell/commands.py:907
 "Panel Defaults" = "Mga Default ng Panel"
-# navigator/widgets/shell/commands.py:909
+# navigator/widgets/shell/commands.py:917
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:921
-"Term" = "Term"
 # navigator/widgets/shell/commands.py:929
+"Term" = "Term"
+# navigator/widgets/shell/commands.py:937
 "Docker shell" = "Docker shell"
-# navigator/widgets/shell/commands.py:936
-"Podman shell" = "Podman shell"
 # navigator/widgets/shell/commands.py:944
+"Podman shell" = "Podman shell"
+# navigator/widgets/shell/commands.py:952
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:953
+# navigator/widgets/shell/commands.py:961
 "Docker" = "Docker"
-# navigator/widgets/shell/commands.py:960
+# navigator/widgets/shell/commands.py:968
 "Podman" = "Podman"
-# navigator/widgets/shell/commands.py:969, navigator/lib/drives/base.py
+# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:979
+# navigator/widgets/shell/commands.py:987
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:988
+# navigator/widgets/shell/commands.py:996
 "Discon" = "Diskonek"
-# navigator/widgets/shell/commands.py:997
+# navigator/widgets/shell/commands.py:1005
 "Unroot" = "Unroot"
-# navigator/widgets/shell/commands.py:1006
+# navigator/widgets/shell/commands.py:1014
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1021
-"Comms" = "Komun"
 # navigator/widgets/shell/commands.py:1029
+"Comms" = "Komun"
+# navigator/widgets/shell/commands.py:1037
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1038
+# navigator/widgets/shell/commands.py:1046
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1050
-"GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1058
+"GVfs" = "GVfs"
+# navigator/widgets/shell/commands.py:1066
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1069
+# navigator/widgets/shell/commands.py:1077
 "Backgr" = "Backgr"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Root shell: tumatakbo bilang root ang mga utos hanggang isara ang root access"
@@ -6643,6 +6677,8 @@ flag = "PH"
 "A new editor numbers its lines in a gutter" = "Nilalagyan ng numero ng bagong editor ang mga linya nito sa gilid"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Ipinapakita ng bagong editor ang mahahabang linya na naka-wrap sa gilid, hindi binabago ang teksto"
+# navigator/settings.py
+"A new editor opens its text on the language server lsp.ini names for it" = "Binubuksan ng bagong editor ang teksto nito sa language server na itinakda ng lsp.ini para dito"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Paano binabasa ng editor ang file na hindi UTF-8: pinapanatili ng utf-8 ang mga byte, o isang code page"
 # navigator/settings.py

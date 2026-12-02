@@ -779,6 +779,12 @@ EditWindow InfoLine::column_block              { reverse: true }
    passive and active frame [70]/[71] in the DOS themes. */
 LineGutter                                     { fg: $gutter-fg;         bg: $gutter-bg;         bold: $gutter-bold;         dim: $gutter-dim;         italic: $gutter-italic;         underline: $gutter-underline;         reverse: $gutter-reverse }
 LineGutter::current                            { fg: $gutter-current-fg; bg: $gutter-current-bg; bold: $gutter-current-bold; dim: $gutter-current-dim; italic: $gutter-current-italic; underline: $gutter-current-underline; reverse: $gutter-current-reverse }
+/* A departure: a language server's mark on a line with a problem, in the
+   gutter's blank -- an error in the error box's colours, a warning in a changed
+   title's, anything less the gutter's own; the text is only underlined. */
+LineGutter::error                              { fg: $error-dialog-fg;   bg: $error-dialog-bg;   bold: true }
+LineGutter::warning                            { fg: $modified-title-fg; bg: $gutter-bg;         bold: true }
+LineGutter::note                               { fg: $gutter-fg;         bg: $gutter-bg }
 /* A departure: the option strip (OptionStrip) -- DN had none.  The active
    frame's colours, an option that is on reversed as (↕) is, one that cannot
    run now faint. */

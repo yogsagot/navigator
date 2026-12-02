@@ -131,7 +131,7 @@ flag = "AM"
 "Save ~a~s..." = "Պահել ~ո~րպես..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "Պ~ա~հել բոլորը..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
 "New ~v~iew" = "Նոր ~տ~եսք"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "Բացել այլ պատուհան այս տեքստի վրա"
@@ -169,215 +169,231 @@ flag = "AM"
 "~M~atching bracket" = "~Զ~ույգ փակագիծ"
 # navigator/widgets/editor/edit_window/edit_window.nml:336
 "Jump to the bracket that pairs with the one at the cursor" = "Անցնել կուրսորի փակագծի զույգին"
+# navigator/widgets/editor/edit_window/edit_window.nml:339
+"Ne~x~t problem" = "Հա~ջ~որդ խնդիր"
+# navigator/widgets/editor/edit_window/edit_window.nml:340
+"Go to the next thing the language server reported" = "Անցնել լեզվի սերվերի հաղորդած հաջորդին"
 # navigator/widgets/editor/edit_window/edit_window.nml:341
-"Pla~c~e marker" = "~Դ~նել նշիչ"
+"~P~revious problem" = "Նա~խ~որդ խնդիր"
+# navigator/widgets/editor/edit_window/edit_window.nml:342
+"Go to the thing the language server reported before the cursor" = "Անցնել լեզվի սերվերի հաղորդածին, որ կուրսորից առաջ է"
 # navigator/widgets/editor/edit_window/edit_window.nml:343
-"Keep the cursor's place as one of nine markers" = "Պահել կուրսորի տեղը ինը նշիչներից մեկում"
-# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
-"Marker ~1~" = "Նշիչ ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Keep the cursor's place as marker 1" = "Պահել կուրսորի տեղը որպես նշիչ 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
-"Marker ~2~" = "Նշիչ ~2~"
-# navigator/widgets/editor/edit_window/edit_window.nml:347
-"Keep the cursor's place as marker 2" = "Պահել կուրսորի տեղը որպես նշիչ 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
-"Marker ~3~" = "Նշիչ ~3~"
+"Probl~e~ms..." = "Խնդի~ր~ներ..."
+# navigator/widgets/editor/edit_window/edit_window.nml:344
+"Everything the language server reported, to choose one to go to" = "Լեզվի սերվերի հաղորդած ամեն ինչը՝ ընտրելու, թե ուր անցնել"
 # navigator/widgets/editor/edit_window/edit_window.nml:349
-"Keep the cursor's place as marker 3" = "Պահել կուրսորի տեղը որպես նշիչ 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
-"Marker ~4~" = "Նշիչ ~4~"
+"Pla~c~e marker" = "~Դ~նել նշիչ"
 # navigator/widgets/editor/edit_window/edit_window.nml:351
-"Keep the cursor's place as marker 4" = "Պահել կուրսորի տեղը որպես նշիչ 4"
+"Keep the cursor's place as one of nine markers" = "Պահել կուրսորի տեղը ինը նշիչներից մեկում"
 # navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
-"Marker ~5~" = "Նշիչ ~5~"
+"Marker ~1~" = "Նշիչ ~1~"
 # navigator/widgets/editor/edit_window/edit_window.nml:353
-"Keep the cursor's place as marker 5" = "Պահել կուրսորի տեղը որպես նշիչ 5"
+"Keep the cursor's place as marker 1" = "Պահել կուրսորի տեղը որպես նշիչ 1"
 # navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
-"Marker ~6~" = "Նշիչ ~6~"
+"Marker ~2~" = "Նշիչ ~2~"
 # navigator/widgets/editor/edit_window/edit_window.nml:355
-"Keep the cursor's place as marker 6" = "Պահել կուրսորի տեղը որպես նշիչ 6"
+"Keep the cursor's place as marker 2" = "Պահել կուրսորի տեղը որպես նշիչ 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
-"Marker ~7~" = "Նշիչ ~7~"
+"Marker ~3~" = "Նշիչ ~3~"
 # navigator/widgets/editor/edit_window/edit_window.nml:357
-"Keep the cursor's place as marker 7" = "Պահել կուրսորի տեղը որպես նշիչ 7"
+"Keep the cursor's place as marker 3" = "Պահել կուրսորի տեղը որպես նշիչ 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
-"Marker ~8~" = "Նշիչ ~8~"
+"Marker ~4~" = "Նշիչ ~4~"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
-"Keep the cursor's place as marker 8" = "Պահել կուրսորի տեղը որպես նշիչ 8"
+"Keep the cursor's place as marker 4" = "Պահել կուրսորի տեղը որպես նշիչ 4"
 # navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
-"Marker ~9~" = "Նշիչ ~9~"
+"Marker ~5~" = "Նշիչ ~5~"
 # navigator/widgets/editor/edit_window/edit_window.nml:361
+"Keep the cursor's place as marker 5" = "Պահել կուրսորի տեղը որպես նշիչ 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:362, navigator/widgets/editor/edit_window/edit_window.nml:383
+"Marker ~6~" = "Նշիչ ~6~"
+# navigator/widgets/editor/edit_window/edit_window.nml:363
+"Keep the cursor's place as marker 6" = "Պահել կուրսորի տեղը որպես նշիչ 6"
+# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:385
+"Marker ~7~" = "Նշիչ ~7~"
+# navigator/widgets/editor/edit_window/edit_window.nml:365
+"Keep the cursor's place as marker 7" = "Պահել կուրսորի տեղը որպես նշիչ 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:366, navigator/widgets/editor/edit_window/edit_window.nml:387
+"Marker ~8~" = "Նշիչ ~8~"
+# navigator/widgets/editor/edit_window/edit_window.nml:367
+"Keep the cursor's place as marker 8" = "Պահել կուրսորի տեղը որպես նշիչ 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:368, navigator/widgets/editor/edit_window/edit_window.nml:389
+"Marker ~9~" = "Նշիչ ~9~"
+# navigator/widgets/editor/edit_window/edit_window.nml:369
 "Keep the cursor's place as marker 9" = "Պահել կուրսորի տեղը որպես նշիչ 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:362
-"G~o~ to marker" = "Անցնել ~ն~շիչին"
-# navigator/widgets/editor/edit_window/edit_window.nml:364
-"Take the cursor back to a place kept as a marker" = "Վերադարձնել կուրսորը նշիչով պահված տեղը"
-# navigator/widgets/editor/edit_window/edit_window.nml:366
-"Take the cursor back to marker 1" = "Կուրսորը նշիչ 1-ին"
-# navigator/widgets/editor/edit_window/edit_window.nml:368
-"Take the cursor back to marker 2" = "Կուրսորը նշիչ 2-ին"
 # navigator/widgets/editor/edit_window/edit_window.nml:370
-"Take the cursor back to marker 3" = "Կուրսորը նշիչ 3-ին"
+"G~o~ to marker" = "Անցնել ~ն~շիչին"
 # navigator/widgets/editor/edit_window/edit_window.nml:372
-"Take the cursor back to marker 4" = "Կուրսորը նշիչ 4-ին"
+"Take the cursor back to a place kept as a marker" = "Վերադարձնել կուրսորը նշիչով պահված տեղը"
 # navigator/widgets/editor/edit_window/edit_window.nml:374
-"Take the cursor back to marker 5" = "Կուրսորը նշիչ 5-ին"
+"Take the cursor back to marker 1" = "Կուրսորը նշիչ 1-ին"
 # navigator/widgets/editor/edit_window/edit_window.nml:376
-"Take the cursor back to marker 6" = "Կուրսորը նշիչ 6-ին"
+"Take the cursor back to marker 2" = "Կուրսորը նշիչ 2-ին"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Take the cursor back to marker 7" = "Կուրսորը նշիչ 7-ին"
+"Take the cursor back to marker 3" = "Կուրսորը նշիչ 3-ին"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"Take the cursor back to marker 8" = "Կուրսորը նշիչ 8-ին"
+"Take the cursor back to marker 4" = "Կուրսորը նշիչ 4-ին"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"Take the cursor back to marker 9" = "Կուրսորը նշիչ 9-ին"
-# navigator/widgets/editor/edit_window/edit_window.nml:383
-"Pa~r~agraph" = "Պա~ր~բերություն"
-# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:397
-"~J~ustify" = "~Հ~ավասարեցնել"
+"Take the cursor back to marker 5" = "Կուրսորը նշիչ 5-ին"
+# navigator/widgets/editor/edit_window/edit_window.nml:384
+"Take the cursor back to marker 6" = "Կուրսորը նշիչ 6-ին"
 # navigator/widgets/editor/edit_window/edit_window.nml:386
-"Justify the block's paragraph to both margins" = "Հավասարեցնել բլոկի պարբերությունը երկու լուսանցքներին"
-# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:399
-"~R~ight" = "~Ա~ջ"
-# navigator/widgets/editor/edit_window/edit_window.nml:388, navigator/widgets/editor/edit_window/edit_window.nml:401
-"~L~eft" = "~Ձ~ախ"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:403
-"~C~enter" = "~Կ~ենտրոն"
+"Take the cursor back to marker 7" = "Կուրսորը նշիչ 7-ին"
+# navigator/widgets/editor/edit_window/edit_window.nml:388
+"Take the cursor back to marker 8" = "Կուրսորը նշիչ 8-ին"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Take the cursor back to marker 9" = "Կուրսորը նշիչ 9-ին"
+# navigator/widgets/editor/edit_window/edit_window.nml:391
+"Pa~r~agraph" = "Պա~ր~բերություն"
+# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/edit_window/edit_window.nml:405
+"~J~ustify" = "~Հ~ավասարեցնել"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"Current li~n~e" = "Ընթացիկ ~տ~ող"
-# navigator/widgets/editor/edit_window/edit_window.nml:396
-"Format the cursor's line alone" = "Ձևաչափել միայն կուրսորի տողը"
-# navigator/widgets/editor/edit_window/edit_window.nml:398
-"Justify the cursor's line to both margins" = "Հավասարեցնել կուրսորի տողը երկու լուսանցքներին"
-# navigator/widgets/editor/edit_window/edit_window.nml:400
-"Put the cursor's line against the right margin" = "Դնել կուրսորի տողը աջ լուսանցքին"
+"Justify the block's paragraph to both margins" = "Հավասարեցնել բլոկի պարբերությունը երկու լուսանցքներին"
+# navigator/widgets/editor/edit_window/edit_window.nml:395, navigator/widgets/editor/edit_window/edit_window.nml:407
+"~R~ight" = "~Ա~ջ"
+# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/edit_window/edit_window.nml:409
+"~L~eft" = "~Ձ~ախ"
+# navigator/widgets/editor/edit_window/edit_window.nml:397, navigator/widgets/editor/edit_window/edit_window.nml:411
+"~C~enter" = "~Կ~ենտրոն"
 # navigator/widgets/editor/edit_window/edit_window.nml:402
-"Put the cursor's line at the left margin" = "Դնել կուրսորի տողը ձախ լուսանցքին"
+"Current li~n~e" = "Ընթացիկ ~տ~ող"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"Center the cursor's line between the margins" = "Կենտրոնացնել կուրսորի տողը լուսանցքների միջև"
+"Format the cursor's line alone" = "Ձևաչափել միայն կուրսորի տողը"
 # navigator/widgets/editor/edit_window/edit_window.nml:406
-"~M~argins..." = "~Լ~ուսանցքներ..."
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/editor/edit_window/edit_window.nml:461 ...
-"~B~lock" = "Բ~լ~ոկ"
+"Justify the cursor's line to both margins" = "Հավասարեցնել կուրսորի տողը երկու լուսանցքներին"
+# navigator/widgets/editor/edit_window/edit_window.nml:408
+"Put the cursor's line against the right margin" = "Դնել կուրսորի տողը աջ լուսանցքին"
+# navigator/widgets/editor/edit_window/edit_window.nml:410
+"Put the cursor's line at the left margin" = "Դնել կուրսորի տողը ձախ լուսանցքին"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Mar~k~ start" = "Նշել ~ս~կիզբը"
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Begin the block at the cursor" = "Սկսել բլոկը կուրսորից"
+"Center the cursor's line between the margins" = "Կենտրոնացնել կուրսորի տողը լուսանցքների միջև"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"Mark ~e~nd" = "Նշել ~վ~երջը"
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"End the block at the cursor" = "Ավարտել բլոկը կուրսորում"
-# navigator/widgets/editor/edit_window/edit_window.nml:416
-"Mark ~w~ord" = "Նշել ~բ~առը"
-# navigator/widgets/editor/edit_window/edit_window.nml:417
-"Mark the word at the cursor as the block" = "Նշել կուրսորի բառը որպես բլոկ"
-# navigator/widgets/editor/edit_window/edit_window.nml:418
-"Mark li~n~e" = "Նշել ~տ~ողը"
-# navigator/widgets/editor/edit_window/edit_window.nml:419
-"Mark the cursor's line as the block" = "Նշել կուրսորի տողը որպես բլոկ"
+"~M~argins..." = "~Լ~ուսանցքներ..."
+# navigator/widgets/editor/edit_window/edit_window.nml:415, navigator/widgets/editor/edit_window/edit_window.nml:464, navigator/widgets/editor/edit_window/edit_window.nml:469 ...
+"~B~lock" = "Բ~լ~ոկ"
+# navigator/widgets/editor/edit_window/edit_window.nml:420
+"Mar~k~ start" = "Նշել ~ս~կիզբը"
 # navigator/widgets/editor/edit_window/edit_window.nml:421
-"~G~o to block start" = "Բ~լ~ոկի սկիզբ"
+"Begin the block at the cursor" = "Սկսել բլոկը կուրսորից"
 # navigator/widgets/editor/edit_window/edit_window.nml:422
-"Take the cursor to where the block begins" = "Կուրսորը տանել բլոկի սկիզբ"
+"Mark ~e~nd" = "Նշել ~վ~երջը"
 # navigator/widgets/editor/edit_window/edit_window.nml:423
-"Go to block en~d~" = "Բլ~ո~կի վերջ"
+"End the block at the cursor" = "Ավարտել բլոկը կուրսորում"
 # navigator/widgets/editor/edit_window/edit_window.nml:424
-"Take the cursor to where the block ends" = "Կուրսորը տանել բլոկի վերջ"
+"Mark ~w~ord" = "Նշել ~բ~առը"
+# navigator/widgets/editor/edit_window/edit_window.nml:425
+"Mark the word at the cursor as the block" = "Նշել կուրսորի բառը որպես բլոկ"
 # navigator/widgets/editor/edit_window/edit_window.nml:426
-"~M~ove" = "Տ~ե~ղափոխել"
-# navigator/widgets/editor/edit_window/edit_window.nml:428
-"~I~ndent" = "~Ն~ահանջ"
+"Mark li~n~e" = "Նշել ~տ~ողը"
+# navigator/widgets/editor/edit_window/edit_window.nml:427
+"Mark the cursor's line as the block" = "Նշել կուրսորի տողը որպես բլոկ"
 # navigator/widgets/editor/edit_window/edit_window.nml:429
-"~U~nindent" = "Հանել ն~ա~հանջը"
+"~G~o to block start" = "Բ~լ~ոկի սկիզբ"
+# navigator/widgets/editor/edit_window/edit_window.nml:430
+"Take the cursor to where the block begins" = "Կուրսորը տանել բլոկի սկիզբ"
 # navigator/widgets/editor/edit_window/edit_window.nml:431
-"~H~ide/show block" = "~Թ~աքցնել/ցույց տալ բլոկը"
+"Go to block en~d~" = "Բլ~ո~կի վերջ"
 # navigator/widgets/editor/edit_window/edit_window.nml:432
-"Hide the marked block, or show it again" = "Թաքցնել նշված բլոկը կամ նորից ցույց տալ"
+"Take the cursor to where the block ends" = "Կուրսորը տանել բլոկի վերջ"
 # navigator/widgets/editor/edit_window/edit_window.nml:434
-"U~p~percase" = "~Մ~եծատառ"
-# navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:457
-"~L~owercase" = "~Փ~ոքրատառ"
+"~M~ove" = "Տ~ե~ղափոխել"
 # navigator/widgets/editor/edit_window/edit_window.nml:436
-"Capi~t~alize" = "Մե~ծ~ատառով սկսել"
-# navigator/widgets/editor/edit_window/edit_window.nml:438
-"~S~ort" = "Տեսա~կ~ավորել"
+"~I~ndent" = "~Ն~ահանջ"
+# navigator/widgets/editor/edit_window/edit_window.nml:437
+"~U~nindent" = "Հանել ն~ա~հանջը"
 # navigator/widgets/editor/edit_window/edit_window.nml:439
-"Sort the lines by the column block" = "Տեսակավորել տողերը սյունակային բլոկով"
-# navigator/widgets/editor/edit_window/edit_window.nml:441
-"C~a~lculate sum" = "~Գ~ումարել"
+"~H~ide/show block" = "~Թ~աքցնել/ցույց տալ բլոկը"
+# navigator/widgets/editor/edit_window/edit_window.nml:440
+"Hide the marked block, or show it again" = "Թաքցնել նշված բլոկը կամ նորից ցույց տալ"
 # navigator/widgets/editor/edit_window/edit_window.nml:442
-"Add up the column block's numbers; the sum goes to the clipboard" = "Գումարել սյունակային բլոկի թվերը, գումարը՝ սեղմատախտակին"
-# navigator/widgets/editor/edit_window/edit_window.nml:443
-"~M~isc" = "Տար~բ~եր"
-# navigator/widgets/editor/edit_window/edit_window.nml:445
-"Insert ~d~ate" = "Տեղադրել ~ա~մսաթիվ"
+"U~p~percase" = "~Մ~եծատառ"
+# navigator/widgets/editor/edit_window/edit_window.nml:443, navigator/widgets/editor/edit_window/edit_window.nml:465
+"~L~owercase" = "~Փ~ոքրատառ"
+# navigator/widgets/editor/edit_window/edit_window.nml:444
+"Capi~t~alize" = "Մե~ծ~ատառով սկսել"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"Insert ~t~ime" = "Տեղադրել ~ժ~ամ"
+"~S~ort" = "Տեսա~կ~ավորել"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Du~p~licate line" = "~Կ~րկնօրինակել տողը"
-# navigator/widgets/editor/edit_window/edit_window.nml:448, navigator/widgets/shell/main_menu/main_menu.nml:377
-"Character ta~b~le" = "~Ն~իշերի աղյուսակ"
+"Sort the lines by the column block" = "Տեսակավորել տողերը սյունակային բլոկով"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Line Dra~w~ing" = "Գծերի ~գ~ծում"
+"C~a~lculate sum" = "~Գ~ումարել"
 # navigator/widgets/editor/edit_window/edit_window.nml:450
+"Add up the column block's numbers; the sum goes to the clipboard" = "Գումարել սյունակային բլոկի թվերը, գումարը՝ սեղմատախտակին"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"~M~isc" = "Տար~բ~եր"
+# navigator/widgets/editor/edit_window/edit_window.nml:453
+"Insert ~d~ate" = "Տեղադրել ~ա~մսաթիվ"
+# navigator/widgets/editor/edit_window/edit_window.nml:454
+"Insert ~t~ime" = "Տեղադրել ~ժ~ամ"
+# navigator/widgets/editor/edit_window/edit_window.nml:455
+"Du~p~licate line" = "~Կ~րկնօրինակել տողը"
+# navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "~Ն~իշերի աղյուսակ"
+# navigator/widgets/editor/edit_window/edit_window.nml:457
+"Line Dra~w~ing" = "Գծերի ~գ~ծում"
+# navigator/widgets/editor/edit_window/edit_window.nml:458
 "Draw lines with the arrow keys: off, single, double" = "Գծել գծեր սլաքներով՝ անջատված, մեկ, կրկնակի"
-# navigator/widgets/editor/edit_window/edit_window.nml:452
+# navigator/widgets/editor/edit_window/edit_window.nml:460
 "~U~ppercase" = "~Մ~եծատառ"
-# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/editor/edit_window/edit_window.nml:459, navigator/widgets/editor/edit_window/edit_window.nml:464
+# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/edit_window/edit_window.nml:467, navigator/widgets/editor/edit_window/edit_window.nml:472
 "~W~ord" = "~Բ~առ"
-# navigator/widgets/editor/edit_window/edit_window.nml:455, navigator/widgets/editor/edit_window/edit_window.nml:460, navigator/widgets/editor/edit_window/edit_window.nml:465
+# navigator/widgets/editor/edit_window/edit_window.nml:463, navigator/widgets/editor/edit_window/edit_window.nml:468, navigator/widgets/editor/edit_window/edit_window.nml:473
 "~L~ine" = "~Տ~ող"
-# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:470, navigator/widgets/editor/file_editor/mouse.py:83
 "~C~apitalize" = "Մեծատառով ~ս~կսել"
-# navigator/widgets/editor/edit_window/edit_window.nml:467
-"Optio~n~s" = "~Ը~նտրանքներ"
-# navigator/widgets/editor/edit_window/edit_window.nml:469
-"~B~ackspace indents" = "~B~ackspace-ը նահանջում է"
-# navigator/widgets/editor/edit_window/edit_window.nml:470
-"Backspace at a line's start goes back to an indent above" = "Տողի սկզբում Backspace-ը վերադառնում է վերևի նահանջին"
-# navigator/widgets/editor/edit_window/edit_window.nml:471
-"AutoB~r~ackets" = "Ավտո~փ~ակագծեր"
-# navigator/widgets/editor/edit_window/edit_window.nml:472
-"Auto~i~ndent" = "Ավտո~ն~ահանջ"
-# navigator/widgets/editor/edit_window/edit_window.nml:473
-"~A~uto wrap" = "~Ա~վտոփաթաթում"
-# navigator/widgets/editor/edit_window/edit_window.nml:474, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "Փաթաթելիս ~հ~ավասարեցնել"
 # navigator/widgets/editor/edit_window/edit_window.nml:475
-"Widen a wrapped line to the margin" = "Լայնացնել փաթաթված տողը մինչև լուսանցքը"
-# navigator/widgets/editor/edit_window/edit_window.nml:476, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "~Ո~ւղղահայաց բլոկներ"
+"Optio~n~s" = "~Ը~նտրանքներ"
 # navigator/widgets/editor/edit_window/edit_window.nml:477
-"Mark column blocks instead of line ones" = "Նշել սյունակային բլոկներ՝ տողայինի փոխարեն"
-# navigator/widgets/editor/edit_window/edit_window.nml:478, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "~Օ~պտիմալ լրացում"
+"~B~ackspace indents" = "~B~ackspace-ը նահանջում է"
+# navigator/widgets/editor/edit_window/edit_window.nml:478
+"Backspace at a line's start goes back to an indent above" = "Տողի սկզբում Backspace-ը վերադառնում է վերևի նահանջին"
 # navigator/widgets/editor/edit_window/edit_window.nml:479
-"Write blanks as tabs where they reach a tab stop" = "Գրել բացատները որպես tab, որտեղ հասնում են tab-ի կանգառին"
+"AutoB~r~ackets" = "Ավտո~փ~ակագծեր"
+# navigator/widgets/editor/edit_window/edit_window.nml:480
+"Auto~i~ndent" = "Ավտո~ն~ահանջ"
 # navigator/widgets/editor/edit_window/edit_window.nml:481
-"~T~ab characters" = "~T~ab նիշեր"
-# navigator/widgets/editor/edit_window/edit_window.nml:482
-"Tab types tab characters, not spaces" = "Tab-ը գրում է tab նիշ, ոչ բացատներ"
-# navigator/widgets/editor/edit_window/edit_window.nml:484
-"Soft ~w~rap" = "Փափո~ւ~կ փաթաթում"
+"~A~uto wrap" = "~Ա~վտոփաթաթում"
+# navigator/widgets/editor/edit_window/edit_window.nml:482, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "Փաթաթելիս ~հ~ավասարեցնել"
+# navigator/widgets/editor/edit_window/edit_window.nml:483
+"Widen a wrapped line to the margin" = "Լայնացնել փաթաթված տողը մինչև լուսանցքը"
+# navigator/widgets/editor/edit_window/edit_window.nml:484, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "~Ո~ւղղահայաց բլոկներ"
 # navigator/widgets/editor/edit_window/edit_window.nml:485
-"Show long lines wrapped at the edge, the text unchanged" = "Ցույց տալ երկար տողերը եզրին փաթաթված, տեքստն անփոփոխ"
+"Mark column blocks instead of line ones" = "Նշել սյունակային բլոկներ՝ տողայինի փոխարեն"
+# navigator/widgets/editor/edit_window/edit_window.nml:486, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "~Օ~պտիմալ լրացում"
 # navigator/widgets/editor/edit_window/edit_window.nml:487
-"Split ~p~review" = "~Բ~աժանված նախադիտում"
-# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/option_items.py:116
-"Show a Markdown or HTML text rendered beside itself" = "Ցույց տալ Markdown կամ HTML տեքստը մշակված՝ իր կողքին"
+"Write blanks as tabs where they reach a tab stop" = "Գրել բացատները որպես tab, որտեղ հասնում են tab-ի կանգառին"
+# navigator/widgets/editor/edit_window/edit_window.nml:489
+"~T~ab characters" = "~T~ab նիշեր"
 # navigator/widgets/editor/edit_window/edit_window.nml:490
-"Line ~n~umbers" = "Տո~ղ~ի համարներ"
-# navigator/widgets/editor/edit_window/edit_window.nml:491
-"Number the lines in a gutter beside the text" = "Համարակալել տողերը տեքստի կողքի գոտում"
+"Tab types tab characters, not spaces" = "Tab-ը գրում է tab նիշ, ոչ բացատներ"
 # navigator/widgets/editor/edit_window/edit_window.nml:492
-"Current ~l~ine highlight" = "Ընթացիկ ~տ~ողի ընդգծում"
+"Soft ~w~rap" = "Փափո~ւ~կ փաթաթում"
 # navigator/widgets/editor/edit_window/edit_window.nml:493
-"Current ~c~olumn highlight" = "Ընթացիկ ~ս~յունակի ընդգծում"
-# navigator/widgets/editor/edit_window/edit_window.nml:494
-"Syntax ~h~ighlight" = "Շարահյուսության ~գ~ույներ"
-# navigator/widgets/editor/edit_window/edit_window.nml:496
-"Show hi~d~den characters" = "~Թ~աքնված նիշեր"
+"Show long lines wrapped at the edge, the text unchanged" = "Ցույց տալ երկար տողերը եզրին փաթաթված, տեքստն անփոփոխ"
+# navigator/widgets/editor/edit_window/edit_window.nml:495
+"Split ~p~review" = "~Բ~աժանված նախադիտում"
+# navigator/widgets/editor/edit_window/edit_window.nml:496, navigator/widgets/editor/option_items.py:116
+"Show a Markdown or HTML text rendered beside itself" = "Ցույց տալ Markdown կամ HTML տեքստը մշակված՝ իր կողքին"
+# navigator/widgets/editor/edit_window/edit_window.nml:498
+"Line ~n~umbers" = "Տո~ղ~ի համարներ"
+# navigator/widgets/editor/edit_window/edit_window.nml:499
+"Number the lines in a gutter beside the text" = "Համարակալել տողերը տեքստի կողքի գոտում"
 # navigator/widgets/editor/edit_window/edit_window.nml:501
+"Lan~g~uage server" = "~Լ~եզվի սերվեր"
+# navigator/widgets/editor/edit_window/edit_window.nml:502
+"Open the text on the language server lsp.ini names for it" = "Բացել տեքստը լեզվի այն սերվերում, որը lsp.ini-ն նշում է դրա համար"
+# navigator/widgets/editor/edit_window/edit_window.nml:503
+"Current ~l~ine highlight" = "Ընթացիկ ~տ~ողի ընդգծում"
+# navigator/widgets/editor/edit_window/edit_window.nml:504
+"Current ~c~olumn highlight" = "Ընթացիկ ~ս~յունակի ընդգծում"
+# navigator/widgets/editor/edit_window/edit_window.nml:505
+"Syntax ~h~ighlight" = "Շարահյուսության ~գ~ույներ"
+# navigator/widgets/editor/edit_window/edit_window.nml:507
+"Show hi~d~den characters" = "~Թ~աքնված նիշեր"
+# navigator/widgets/editor/edit_window/edit_window.nml:512
 "File t~y~pe" = "Ֆայլ~ի~ տեսակ"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Փոխարինել"
@@ -1789,7 +1805,7 @@ flag = "AM"
 "1~0~ minutes" = "1~0~ րոպե"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "Կանչել ~մ~կնիկով"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1481, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
 "Settings" = "Կարգավորումներ"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Ներքին խմբագրիչ և դիտիչ, սեղմատախտակ, ժամանակավոր ֆայլեր, ձախողումներ և root մուտք"
@@ -2207,7 +2223,7 @@ flag = "AM"
 "Pro~j~ects" = "~Ն~ախագծեր"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Բացել թղթապանակը որպես նախագիծ՝ նրա ծառը, և ֆայլերը ներդիրներում"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:603
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
 "~L~ist..." = "Ց~ո~ւցակ..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Նախկինում բացված նախագծերը, նորագույնը առաջինը"
@@ -2557,67 +2573,71 @@ flag = "AM"
 "Macro file e~d~it..." = "~Մ~ակրոների ֆայլ..."
 # navigator/widgets/shell/main_menu/main_menu.nml:546
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Խմբագրել macros.ini-ն՝ խմբագրիչի մակրոները, Ctrl+J 0-ով"
-# navigator/widgets/shell/main_menu/main_menu.nml:547
-"~G~lobal menu definition..." = "~Գ~լոբալ մենյու..."
-# navigator/widgets/shell/main_menu/main_menu.nml:549
-"Edit the F2 user menu used everywhere" = "Խմբագրել ամենուր օգտագործվող F2 օգտատիրոջ մենյուն"
+# navigator/widgets/shell/main_menu/main_menu.nml:548
+"Lang~u~age servers file edit..." = "Լեզվի ~ս~երվերների ֆայլ..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Local ~m~enu definition..." = "~Տ~եղային մենյու..."
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Edit this directory's own F2 user menu" = "Խմբագրել այս թղթապանակի սեփական F2 մենյուն"
+"Edit lsp.ini: which language server the editor uses for which file" = "Խմբագրել lsp.ini-ն՝ որ լեզվի սերվերն է խմբագրիչը օգտագործում որ ֆայլի համար"
+# navigator/widgets/shell/main_menu/main_menu.nml:551
+"~G~lobal menu definition..." = "~Գ~լոբալ մենյու..."
 # navigator/widgets/shell/main_menu/main_menu.nml:553
-"~V~iewers..." = "~Դ~իտիչներ..."
-# navigator/widgets/shell/main_menu/main_menu.nml:555
-"Edit viewers.ini: the external viewer for each kind of file" = "Խմբագրել viewers.ini-ն՝ արտաքին դիտիչ ամեն տեսակի ֆայլի համար"
+"Edit the F2 user menu used everywhere" = "Խմբագրել ամենուր օգտագործվող F2 օգտատիրոջ մենյուն"
+# navigator/widgets/shell/main_menu/main_menu.nml:554
+"Local ~m~enu definition..." = "~Տ~եղային մենյու..."
 # navigator/widgets/shell/main_menu/main_menu.nml:556
-"~E~ditors..." = "~Խ~մբագրիչներ..."
-# navigator/widgets/shell/main_menu/main_menu.nml:558
-"Edit editors.ini: the external editor for each kind of file" = "Խմբագրել editors.ini-ն՝ արտաքին խմբագրիչ ամեն տեսակի ֆայլի համար"
+"Edit this directory's own F2 user menu" = "Խմբագրել այս թղթապանակի սեփական F2 մենյուն"
+# navigator/widgets/shell/main_menu/main_menu.nml:557
+"~V~iewers..." = "~Դ~իտիչներ..."
+# navigator/widgets/shell/main_menu/main_menu.nml:559
+"Edit viewers.ini: the external viewer for each kind of file" = "Խմբագրել viewers.ini-ն՝ արտաքին դիտիչ ամեն տեսակի ֆայլի համար"
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~S~ave desktop" = "~Պ~ահել աշխատասեղանը"
+"~E~ditors..." = "~Խ~մբագրիչներ..."
 # navigator/widgets/shell/main_menu/main_menu.nml:562
+"Edit editors.ini: the external editor for each kind of file" = "Խմբագրել editors.ini-ն՝ արտաքին խմբագրիչ ամեն տեսակի ֆայլի համար"
+# navigator/widgets/shell/main_menu/main_menu.nml:564
+"~S~ave desktop" = "~Պ~ահել աշխատասեղանը"
+# navigator/widgets/shell/main_menu/main_menu.nml:566
 "Keep the open windows, to have them back later" = "Պահել բաց պատուհանները՝ հետո վերադարձնելու համար"
-# navigator/widgets/shell/main_menu/main_menu.nml:563
-"~L~oad desktop" = "~Բ~եռնել աշխատասեղանը"
-# navigator/widgets/shell/main_menu/main_menu.nml:565
-"Replace these windows with the ones last saved" = "Փոխարինել այս պատուհանները վերջին պահվածներով"
 # navigator/widgets/shell/main_menu/main_menu.nml:567
-"C~o~lors..." = "Գ~ո~ւյներ..."
+"~L~oad desktop" = "~Բ~եռնել աշխատասեղանը"
 # navigator/widgets/shell/main_menu/main_menu.nml:569
-"S~t~ore palette" = "Պա~հ~ել գունապնակը"
+"Replace these windows with the ones last saved" = "Փոխարինել այս պատուհանները վերջին պահվածներով"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"Save the colours as a theme of your own" = "Պահել գույները որպես սեփական թեմա"
-# navigator/widgets/shell/main_menu/main_menu.nml:572
-"Lo~a~d palette" = "Բ~ե~ռնել գունապնակը"
-# navigator/widgets/shell/main_menu/main_menu.nml:574
-"Use colours saved in a file" = "Օգտագործել ֆայլում պահված գույները"
+"C~o~lors..." = "Գ~ո~ւյներ..."
+# navigator/widgets/shell/main_menu/main_menu.nml:573
+"S~t~ore palette" = "Պա~հ~ել գունապնակը"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"~W~indow" = "~Պ~ատուհան"
+"Save the colours as a theme of your own" = "Պահել գույները որպես սեփական թեմա"
+# navigator/widgets/shell/main_menu/main_menu.nml:576
+"Lo~a~d palette" = "Բ~ե~ռնել գունապնակը"
 # navigator/widgets/shell/main_menu/main_menu.nml:578
-"Arrange, switch between and close windows" = "Դասավորել, փոխանջատել և փակել պատուհանները"
+"Use colours saved in a file" = "Օգտագործել ֆայլում պահված գույները"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
+"~W~indow" = "~Պ~ատուհան"
+# navigator/widgets/shell/main_menu/main_menu.nml:582
+"Arrange, switch between and close windows" = "Դասավորել, փոխանջատել և փակել պատուհանները"
+# navigator/widgets/shell/main_menu/main_menu.nml:583
 "~T~ile" = "~Կ~ողք կողքի"
-# navigator/widgets/shell/main_menu/main_menu.nml:581
+# navigator/widgets/shell/main_menu/main_menu.nml:585
 "C~a~scade" = "Կ~ա~սկադ"
-# navigator/widgets/shell/main_menu/main_menu.nml:587
-"Open another window on this editor's text" = "Բացել այլ պատուհան այս խմբագրիչի տեքստի վրա"
-# navigator/widgets/shell/main_menu/main_menu.nml:588
-"Cl~o~se all" = "Փակել ~բ~ոլորը"
 # navigator/widgets/shell/main_menu/main_menu.nml:591
+"Open another window on this editor's text" = "Բացել այլ պատուհան այս խմբագրիչի տեքստի վրա"
+# navigator/widgets/shell/main_menu/main_menu.nml:592
+"Cl~o~se all" = "Փակել ~բ~ոլորը"
+# navigator/widgets/shell/main_menu/main_menu.nml:595
 "~S~ize/Move" = "~Չ~ափ/Տեղափոխում"
-# navigator/widgets/shell/main_menu/main_menu.nml:593
+# navigator/widgets/shell/main_menu/main_menu.nml:597
 "Move and size the window with the keyboard" = "Տեղափոխել և չափափոխել պատուհանը ստեղնաշարով"
-# navigator/widgets/shell/main_menu/main_menu.nml:594
-"~Z~oom" = "~Մ~եծացնել"
-# navigator/widgets/shell/main_menu/main_menu.nml:596
-"~N~ext" = "~Հ~աջորդ"
 # navigator/widgets/shell/main_menu/main_menu.nml:598
+"~Z~oom" = "~Մ~եծացնել"
+# navigator/widgets/shell/main_menu/main_menu.nml:600
+"~N~ext" = "~Հ~աջորդ"
+# navigator/widgets/shell/main_menu/main_menu.nml:602
 "~P~revious" = "~Ն~ախորդ"
-# navigator/widgets/shell/main_menu/main_menu.nml:605
-"All the windows, to switch to one or close it" = "Բոլոր պատուհանները՝ մեկին անցնելու կամ փակելու համար"
-# navigator/widgets/shell/main_menu/main_menu.nml:607
-"~B~ackground operation..." = "~Ֆ~ոնային գործողություն..."
 # navigator/widgets/shell/main_menu/main_menu.nml:609
+"All the windows, to switch to one or close it" = "Բոլոր պատուհանները՝ մեկին անցնելու կամ փակելու համար"
+# navigator/widgets/shell/main_menu/main_menu.nml:611
+"~B~ackground operation..." = "~Ֆ~ոնային գործողություն..."
+# navigator/widgets/shell/main_menu/main_menu.nml:613
 "Bring back the progress box of a copy or an erase running in the background" = "Վերադարձնել ֆոնում ընթացող պատճենման կամ ջնջման առաջընթացի տուփը"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Մենյուի պարամետրեր"
@@ -2997,25 +3017,25 @@ flag = "AM"
 "~F~irst row is a header" = "Առաջին ~տ~ողը վերնագիր է"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~x~"
-# navigator/__main__.py:751
+# navigator/__main__.py:758
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Աշխատասեղանի սեղմատախտակը հնարավոր չեղավ կարդալ, ուստի Navigator-ը տեղադրեց իր վերջին պատճենը։ Սեղմատախտակը այլ ծրագրերի հետ կիսելու համար տեղադրեք xclip կամ xsel (X11), կամ wl-clipboard (Wayland)։"
-# navigator/__main__.py:553, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
 "A program in the console has the keys" = "Ստեղները կոնսոլի ծրագրինն են"
-# navigator/__main__.py:555
+# navigator/__main__.py:562
 "The console is over the windows: Alt-X is the program's" = "Կոնսոլը պատուհանների վրա է՝ Alt-X-ը ծրագրինն է"
-# navigator/__main__.py:667
+# navigator/__main__.py:674
 "{n} operation is running in the background. Stop it and quit?" = ["Ֆոնում ընթանում է {n} գործողություն։ Կանգնեցնե՞լ և դուրս գալ։", "Ֆոնում ընթանում է {n} գործողություն։ Կանգնեցնե՞լ և դուրս գալ։"]
 # navigator/__main__.py:220
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "tmux-ի ներսում Navigator-ը չի կարող անջատել տերմինալի աջից ձախ մշակումը։ Եթե եբրայերենը կամ արաբերենը հակառակ է կարդացվում, անջատեք այն տերմինալի կարգավորումներում։"
-# navigator/__main__.py:558
+# navigator/__main__.py:565
 "The command line is hidden" = "Հրամանի տողը թաքնված է"
-# navigator/__main__.py:561, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
 "The editor has the keys" = "Ստեղները խմբագրիչինն են"
 # navigator/__main__.py:222
 "Right-to-left text" = "Աջից ձախ տեքստ"
-# navigator/__main__.py:1154
+# navigator/__main__.py:1161
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: դուրս գալիս {n} մաքրման քայլ ձախողվեց, տես {log}", "nav: դուրս գալիս {n} մաքրման քայլ ձախողվեց, տես {log}"]
-# navigator/__main__.py:756
+# navigator/__main__.py:763
 "Clipboard" = "Սեղմատախտակ"
 # navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
 "Cannot edit file" = "Ֆայլը հնարավոր չէ խմբագրել"
@@ -3691,49 +3711,49 @@ flag = "AM"
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "Ընտրանքներ > Կազմաձևում > Հաստատումներ (DN-ի dlgConfirmations)"
 # navigator/settings.py:536
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "Ընտրանքներ > Կազմաձևում > Խմբագրիչ/Դիտիչ -- խմբագրիչ (DN-ի dlgEditorDefaults)"
-# navigator/settings.py:620
+# navigator/settings.py:627
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "Ընտրանքներ > Կազմաձևում > Խմբագրիչ/Դիտիչ -- դիտիչ (DN-ի dlgEditorDefaults)"
-# navigator/settings.py:706
+# navigator/settings.py:713
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "Ընտրանքներ > Ֆայլերի կառավարիչ > Կարգավորում (DN-ի dlgFMSetup)"
-# navigator/settings.py:794
+# navigator/settings.py:801
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "Ընտրանքներ > Ֆայլերի կառավարիչ > Նոր կառավարչի լռելյայններ (DN-ի dlgFMDefaults)"
-# navigator/settings.py:848
+# navigator/settings.py:855
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "Ընտրանքներ > Ֆայլերի կառավարիչ > Տեղեկ. վահանակ (DN-ի dlgDriveInfoSetup)"
-# navigator/settings.py:887
+# navigator/settings.py:894
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "Ընտրանքներ > Ֆայլերի կառավարիչ > Սյունակների լռելյայններ (DN-ի dlgColumnsDefaults)"
-# navigator/settings.py:935
+# navigator/settings.py:942
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "Ընտրանքներ > Ֆայլերի կառավարիչ > Ընդգծման խմբեր (DN-ի dlgHighlightGroups)"
-# navigator/settings.py:950
+# navigator/settings.py:957
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "Ընտրանքներ > Կազմաձևում > Էկրանապահներ (DN-ի TSaversDialog)"
-# navigator/settings.py:982
+# navigator/settings.py:989
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "Ընտրանքներ > Կազմաձևում > Երկիր (DN-ի dlgCountrySetup)"
-# navigator/settings.py:1033
+# navigator/settings.py:1040
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > Խաղ > Կարգավորում (DN-ի dlgGameSetup)"
-# navigator/settings.py:1049
+# navigator/settings.py:1056
 "Utilities > Calculator (not DN's)" = "Գործիքներ > Հաշվիչ (DN-ում չկար)"
-# navigator/settings.py:1070
+# navigator/settings.py:1077
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "Ֆայլ > UU կոդավորել / UU ապակոդավորել (DN-ի dlgUUEncode, dlgUUDecode)"
-# navigator/settings.py:1098
+# navigator/settings.py:1105
 "File > Split/combine (DN's dlgSplitFile)" = "Ֆայլ > Բաժանել/միավորել (DN-ի dlgSplitFile)"
-# navigator/settings.py:1109
+# navigator/settings.py:1116
 "Make list file, Alt+L (DN's dlgMakeList)" = "Ստեղծել ցանկի ֆայլ, Alt+L (DN-ի dlgMakeList)"
-# navigator/settings.py:1120
+# navigator/settings.py:1127
 "File > Checksums > Calculate (not DN's)" = "Ֆայլ > Ստուգիչ գումարներ > Հաշվել (DN-ում չկար)"
-# navigator/settings.py:1135
+# navigator/settings.py:1142
 "File > Encoding > Convert text (not DN's)" = "Ֆայլ > Կոդավորում > Փոխակերպել տեքստը (DN-ում չկար)"
-# navigator/settings.py:1157
+# navigator/settings.py:1164
 "File > Encryption (not DN's)" = "Ֆայլ > Գաղտնագրում (DN-ում չկար)"
-# navigator/settings.py:1177
+# navigator/settings.py:1184
 "Panel > Compare directories > Synchronize (not DN's)" = "Վահանակ > Համեմատել թղթապանակները > Համաժամեցնել (DN-ում չկար)"
-# navigator/settings.py:1195
+# navigator/settings.py:1202
 "Utilities > Process list (not DN's)" = "Գործիքներ > Պրոցեսների ցանկ (DN-ում չկար)"
-# navigator/settings.py:1205
+# navigator/settings.py:1212
 "Utilities > Services (not DN's)" = "Գործիքներ > Ծառայություններ (DN-ում չկար)"
-# navigator/settings.py:1223
+# navigator/settings.py:1230
 "Utilities > System monitor (not DN's)" = "Գործիքներ > Համակարգի մոնիտոր (DN-ում չկար)"
-# navigator/settings.py:1235
+# navigator/settings.py:1242
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Ընտրանքներ > Կազմաձևում > Կապ (DN-ի cmSetupModem)"
-# navigator/settings.py:1474
+# navigator/settings.py:1481
 "Settings could not be saved to {path}: {error}. They stay for this session." = "Կարգավորումները հնարավոր չեղավ պահել {path}-ում՝ {error}։ Դրանք մնում են այս աշխատաշրջանի համար։"
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "{name}-ի փոփոխությունները հնարավոր չեղավ գրել՝ {error}"
@@ -3971,7 +3991,7 @@ flag = "AM"
 "{names} changed there since it was fetched. Overwrite it?" = "{names}-ը փոխվել է այնտեղ բերելուց հետո։ Վերագրե՞լ"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name}-ը փոխվել է։ Վերբեռնե՞լ հետ {place}"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1309 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
 "Warning" = "Զգուշացում"
 # navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
 "Cannot write {path}: {error}" = "Հնարավոր չէ գրել {path}-ը՝ {error}"
@@ -4131,15 +4151,23 @@ flag = "AM"
 "Save all" = "Բոլորը"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Նախագծի ծառ"
+# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:135
+"Language server" = "Լեզվի սերվեր"
+# navigator/widgets/editor/commands.py:792
+"Next problem" = "Հաջորդ խնդիր"
+# navigator/widgets/editor/commands.py:799
+"Previous problem" = "Նախորդ խնդիր"
+# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:214, navigator/widgets/editor/file_editor/language.py:219
+"Problems" = "Խնդիրներ"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char}-ը (U+{code:04X}) {line} տողում հնարավոր չէ գրել {encoding}-ով"
 # navigator/widgets/editor/edit_window/edit_window.py:571
 "Not for SmartPad" = "SmartPad-ի համար չէ"
 # navigator/widgets/editor/edit_window/edit_window.py:573
 "Only for Markdown and HTML files" = "Միայն Markdown և HTML ֆայլերի համար"
-# navigator/widgets/editor/edit_window/edit_window.py:1307
+# navigator/widgets/editor/edit_window/edit_window.py:1310
 "Untitled" = "Անանուն"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:810
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:840
 "No block is marked" = "Բլոկ նշված չէ"
 # navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "Պատճենել բլոկը"
@@ -4181,7 +4209,7 @@ flag = "AM"
 "Cannot open {path}: {error}" = "Հնարավոր չէ բացել {path}-ը՝ {error}"
 # navigator/widgets/editor/edit_window/edit_window.py:793
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "{name} ֆայլը\nնշված է որպես միայն ընթերցվող։\nՓոխե՞լ այնուամենայնիվ"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1313
 "File {name} was modified. Save?" = "{name} ֆայլը փոխվել է։ Պահե՞լ"
 # navigator/widgets/editor/edit_window/edit_window.py:396
 "Save file {name}?" = "Պահե՞լ {name} ֆայլը"
@@ -4193,36 +4221,40 @@ flag = "AM"
 "macros.ini has no macro for this file" = "macros.ini-ում այս ֆայլի համար մակրո չկա"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "Խմբագրիչի հրաման չէ՝ {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:839
+# navigator/widgets/editor/file_editor/file_editor.py:869
 "Not with soft wrap" = "Ոչ փափուկ փաթաթմամբ"
-# navigator/widgets/editor/file_editor/file_editor.py:841
+# navigator/widgets/editor/file_editor/file_editor.py:871
 "Not with column blocks" = "Ոչ սյունակային բլոկներով"
-# navigator/widgets/editor/file_editor/file_editor.py:725
+# navigator/widgets/editor/file_editor/file_editor.py:751
 "no file name" = "ֆայլի անուն չկա"
-# navigator/widgets/editor/file_editor/file_editor.py:813, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:843, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "Հետարկելու բան չկա"
-# navigator/widgets/editor/file_editor/file_editor.py:816
+# navigator/widgets/editor/file_editor/file_editor.py:846
 "Nothing to redo" = "Վերարկելու բան չկա"
-# navigator/widgets/editor/file_editor/file_editor.py:829
+# navigator/widgets/editor/file_editor/file_editor.py:859
 "The clipboard is empty" = "Սեղմատախտակը դատարկ է"
-# navigator/widgets/editor/file_editor/file_editor.py:836
+# navigator/widgets/editor/file_editor/file_editor.py:866
 "The text is empty" = "Տեքստը դատարկ է"
-# navigator/widgets/editor/file_editor/file_editor.py:844
+# navigator/widgets/editor/file_editor/file_editor.py:874
+"The language server has reported no problems" = "Լեզվի սերվերը խնդիրներ չի հաղորդել"
+# navigator/widgets/editor/file_editor/file_editor.py:877
 "Line format works on line blocks" = "Տողի ձևաչափը աշխատում է տողային բլոկներով"
-# navigator/widgets/editor/file_editor/file_editor.py:1049
+# navigator/widgets/editor/file_editor/file_editor.py:1098
 "Line and column: a click goes to a line" = "Տող և սյունակ՝ սեղմումը տանում է տողին"
-# navigator/widgets/editor/file_editor/file_editor.py:1050
+# navigator/widgets/editor/file_editor/file_editor.py:1099
 "The character's code: a click opens the character table" = "Նիշի կոդը՝ սեղմումը բացում է նիշերի աղյուսակը"
-# navigator/widgets/editor/file_editor/file_editor.py:1051
+# navigator/widgets/editor/file_editor/file_editor.py:1100
 "Vertical blocks: a click makes them stream blocks" = "Ուղղահայաց բլոկներ՝ սեղմումը դարձնում է հոսքային"
-# navigator/widgets/editor/file_editor/file_editor.py:1052
+# navigator/widgets/editor/file_editor/file_editor.py:1101
 "Stream blocks: a click makes them vertical" = "Հոսքային բլոկներ՝ սեղմումը դարձնում է ուղղահայաց"
-# navigator/widgets/editor/file_editor/file_editor.py:1107
+# navigator/widgets/editor/file_editor/file_editor.py:1156
 "Line endings: a click makes them the next kind, a right click offers them all" = "Տողի վերջեր՝ սեղմումը փոխում է հաջորդ տեսակի, աջ սեղմումը առաջարկում է բոլորը"
-# navigator/widgets/editor/file_editor/file_editor.py:1109
+# navigator/widgets/editor/file_editor/file_editor.py:1158
 "Encoding: a click reopens or saves the text in another" = "Կոդավորում՝ սեղմումը վերաբացում կամ պահում է տեքստը այլ կոդավորմամբ"
-# navigator/widgets/editor/file_editor/file_editor.py:820
+# navigator/widgets/editor/file_editor/file_editor.py:850
 "Marker {n} is not placed" = "Նշիչ {n}-ը դրված չէ"
+# navigator/widgets/editor/file_editor/language.py:107
+"The language server {name} could not be started: {why}" = "Լեզվի {name} սերվերը հնարավոր չեղավ գործարկել. {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Տեքստում կան նիշեր, որոնք {encoding}-ը չի կարող գրել, ուստի կրկին կարդալու բայթեր չկան։"
 # navigator/widgets/editor/file_editor/line_format.py:72
@@ -5444,48 +5476,50 @@ flag = "AM"
 # navigator/widgets/shell/commands.py:861
 "Highlight File" = "Ընդգծման ֆայլ"
 # navigator/widgets/shell/commands.py:869
+"Language Servers File" = "Լեզվի սերվերների ֆայլ"
+# navigator/widgets/shell/commands.py:877
 "Macro File" = "Մակրոների ֆայլ"
-# navigator/widgets/shell/commands.py:875
+# navigator/widgets/shell/commands.py:883
 "Viewers" = "Դիտիչներ"
-# navigator/widgets/shell/commands.py:881
+# navigator/widgets/shell/commands.py:889
 "Editors" = "Խմբագրիչներ"
-# navigator/widgets/shell/commands.py:899
+# navigator/widgets/shell/commands.py:907
 "Panel Defaults" = "Վահանակի լռելյայններ"
-# navigator/widgets/shell/commands.py:909
+# navigator/widgets/shell/commands.py:917
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:921
-"Term" = "Term"
 # navigator/widgets/shell/commands.py:929
+"Term" = "Term"
+# navigator/widgets/shell/commands.py:937
 "Docker shell" = "Docker shell"
-# navigator/widgets/shell/commands.py:936
-"Podman shell" = "Podman shell"
 # navigator/widgets/shell/commands.py:944
+"Podman shell" = "Podman shell"
+# navigator/widgets/shell/commands.py:952
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:953
+# navigator/widgets/shell/commands.py:961
 "Docker" = "Docker"
-# navigator/widgets/shell/commands.py:960
+# navigator/widgets/shell/commands.py:968
 "Podman" = "Podman"
-# navigator/widgets/shell/commands.py:969, navigator/lib/drives/base.py
+# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:979
+# navigator/widgets/shell/commands.py:987
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:988
+# navigator/widgets/shell/commands.py:996
 "Discon" = "Անջատ."
-# navigator/widgets/shell/commands.py:997
+# navigator/widgets/shell/commands.py:1005
 "Unroot" = "Unroot"
-# navigator/widgets/shell/commands.py:1006
+# navigator/widgets/shell/commands.py:1014
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1021
-"Comms" = "Կապ"
 # navigator/widgets/shell/commands.py:1029
+"Comms" = "Կապ"
+# navigator/widgets/shell/commands.py:1037
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1038
+# navigator/widgets/shell/commands.py:1046
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1050
-"GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1058
+"GVfs" = "GVfs"
+# navigator/widgets/shell/commands.py:1066
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1069
+# navigator/widgets/shell/commands.py:1077
 "Backgr" = "Ֆոն"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Root shell՝ հրամանները աշխատում են root-ով մինչև root մուտքի փակումը"
@@ -6643,6 +6677,8 @@ flag = "AM"
 "A new editor numbers its lines in a gutter" = "Նոր խմբագրիչը համարակալում է տողերը կողքի գոտում"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Նոր խմբագրիչը ցույց է տալիս երկար տողերը եզրին փաթաթված, տեքստն անփոփոխ"
+# navigator/settings.py
+"A new editor opens its text on the language server lsp.ini names for it" = "Նոր խմբագրիչը բացում է տեքստը լեզվի այն սերվերում, որը lsp.ini-ն նշում է դրա համար"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Ինչպես է խմբագրիչը կարդում ոչ UTF-8 ֆայլը՝ utf-8-ը պահում է բայթերը, կամ կոդային էջ"
 # navigator/settings.py

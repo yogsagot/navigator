@@ -131,7 +131,7 @@ flag = "AL"
 "Save ~a~s..." = "Ruaj ~s~i..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "Ruaj ~t~ë gjitha..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
 "New ~v~iew" = "Pamje ~e~ re"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "Hap një dritare tjetër mbi këtë tekst"
@@ -169,215 +169,231 @@ flag = "AL"
 "~M~atching bracket" = "K~l~lapa çift"
 # navigator/widgets/editor/edit_window/edit_window.nml:336
 "Jump to the bracket that pairs with the one at the cursor" = "Kalo te kllapa që bën çift me atë të kursorit"
+# navigator/widgets/editor/edit_window/edit_window.nml:339
+"Ne~x~t problem" = "Problemi ~p~asues"
+# navigator/widgets/editor/edit_window/edit_window.nml:340
+"Go to the next thing the language server reported" = "Shko te gjëja tjetër që raportoi serveri i gjuhës"
 # navigator/widgets/editor/edit_window/edit_window.nml:341
-"Pla~c~e marker" = "V~e~ndos shenjë"
+"~P~revious problem" = "Problemi i ~m~ëparshëm"
+# navigator/widgets/editor/edit_window/edit_window.nml:342
+"Go to the thing the language server reported before the cursor" = "Shko te gjëja që serveri i gjuhës raportoi para kursorit"
 # navigator/widgets/editor/edit_window/edit_window.nml:343
-"Keep the cursor's place as one of nine markers" = "Ruaj vendin e kursorit si një nga nëntë shenjat"
-# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
-"Marker ~1~" = "Shenja ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Keep the cursor's place as marker 1" = "Ruaj vendin e kursorit si shenjën 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
-"Marker ~2~" = "Shenja ~2~"
-# navigator/widgets/editor/edit_window/edit_window.nml:347
-"Keep the cursor's place as marker 2" = "Ruaj vendin e kursorit si shenjën 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
-"Marker ~3~" = "Shenja ~3~"
+"Probl~e~ms..." = "Pro~b~lemet..."
+# navigator/widgets/editor/edit_window/edit_window.nml:344
+"Everything the language server reported, to choose one to go to" = "Gjithçka që raportoi serveri i gjuhës, për të zgjedhur ku të shkosh"
 # navigator/widgets/editor/edit_window/edit_window.nml:349
-"Keep the cursor's place as marker 3" = "Ruaj vendin e kursorit si shenjën 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
-"Marker ~4~" = "Shenja ~4~"
+"Pla~c~e marker" = "V~e~ndos shenjë"
 # navigator/widgets/editor/edit_window/edit_window.nml:351
-"Keep the cursor's place as marker 4" = "Ruaj vendin e kursorit si shenjën 4"
+"Keep the cursor's place as one of nine markers" = "Ruaj vendin e kursorit si një nga nëntë shenjat"
 # navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
-"Marker ~5~" = "Shenja ~5~"
+"Marker ~1~" = "Shenja ~1~"
 # navigator/widgets/editor/edit_window/edit_window.nml:353
-"Keep the cursor's place as marker 5" = "Ruaj vendin e kursorit si shenjën 5"
+"Keep the cursor's place as marker 1" = "Ruaj vendin e kursorit si shenjën 1"
 # navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
-"Marker ~6~" = "Shenja ~6~"
+"Marker ~2~" = "Shenja ~2~"
 # navigator/widgets/editor/edit_window/edit_window.nml:355
-"Keep the cursor's place as marker 6" = "Ruaj vendin e kursorit si shenjën 6"
+"Keep the cursor's place as marker 2" = "Ruaj vendin e kursorit si shenjën 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
-"Marker ~7~" = "Shenja ~7~"
+"Marker ~3~" = "Shenja ~3~"
 # navigator/widgets/editor/edit_window/edit_window.nml:357
-"Keep the cursor's place as marker 7" = "Ruaj vendin e kursorit si shenjën 7"
+"Keep the cursor's place as marker 3" = "Ruaj vendin e kursorit si shenjën 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
-"Marker ~8~" = "Shenja ~8~"
+"Marker ~4~" = "Shenja ~4~"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
-"Keep the cursor's place as marker 8" = "Ruaj vendin e kursorit si shenjën 8"
+"Keep the cursor's place as marker 4" = "Ruaj vendin e kursorit si shenjën 4"
 # navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
-"Marker ~9~" = "Shenja ~9~"
+"Marker ~5~" = "Shenja ~5~"
 # navigator/widgets/editor/edit_window/edit_window.nml:361
+"Keep the cursor's place as marker 5" = "Ruaj vendin e kursorit si shenjën 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:362, navigator/widgets/editor/edit_window/edit_window.nml:383
+"Marker ~6~" = "Shenja ~6~"
+# navigator/widgets/editor/edit_window/edit_window.nml:363
+"Keep the cursor's place as marker 6" = "Ruaj vendin e kursorit si shenjën 6"
+# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:385
+"Marker ~7~" = "Shenja ~7~"
+# navigator/widgets/editor/edit_window/edit_window.nml:365
+"Keep the cursor's place as marker 7" = "Ruaj vendin e kursorit si shenjën 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:366, navigator/widgets/editor/edit_window/edit_window.nml:387
+"Marker ~8~" = "Shenja ~8~"
+# navigator/widgets/editor/edit_window/edit_window.nml:367
+"Keep the cursor's place as marker 8" = "Ruaj vendin e kursorit si shenjën 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:368, navigator/widgets/editor/edit_window/edit_window.nml:389
+"Marker ~9~" = "Shenja ~9~"
+# navigator/widgets/editor/edit_window/edit_window.nml:369
 "Keep the cursor's place as marker 9" = "Ruaj vendin e kursorit si shenjën 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:362
-"G~o~ to marker" = "Shko ~t~e shenja"
-# navigator/widgets/editor/edit_window/edit_window.nml:364
-"Take the cursor back to a place kept as a marker" = "Ktheje kursorin te një vend i ruajtur si shenjë"
-# navigator/widgets/editor/edit_window/edit_window.nml:366
-"Take the cursor back to marker 1" = "Ktheje kursorin te shenja 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:368
-"Take the cursor back to marker 2" = "Ktheje kursorin te shenja 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:370
-"Take the cursor back to marker 3" = "Ktheje kursorin te shenja 3"
+"G~o~ to marker" = "Shko ~t~e shenja"
 # navigator/widgets/editor/edit_window/edit_window.nml:372
-"Take the cursor back to marker 4" = "Ktheje kursorin te shenja 4"
+"Take the cursor back to a place kept as a marker" = "Ktheje kursorin te një vend i ruajtur si shenjë"
 # navigator/widgets/editor/edit_window/edit_window.nml:374
-"Take the cursor back to marker 5" = "Ktheje kursorin te shenja 5"
+"Take the cursor back to marker 1" = "Ktheje kursorin te shenja 1"
 # navigator/widgets/editor/edit_window/edit_window.nml:376
-"Take the cursor back to marker 6" = "Ktheje kursorin te shenja 6"
+"Take the cursor back to marker 2" = "Ktheje kursorin te shenja 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Take the cursor back to marker 7" = "Ktheje kursorin te shenja 7"
+"Take the cursor back to marker 3" = "Ktheje kursorin te shenja 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"Take the cursor back to marker 8" = "Ktheje kursorin te shenja 8"
+"Take the cursor back to marker 4" = "Ktheje kursorin te shenja 4"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"Take the cursor back to marker 9" = "Ktheje kursorin te shenja 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:383
-"Pa~r~agraph" = "Paragraf~i~"
-# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:397
-"~J~ustify" = "~J~ustifiko"
+"Take the cursor back to marker 5" = "Ktheje kursorin te shenja 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:384
+"Take the cursor back to marker 6" = "Ktheje kursorin te shenja 6"
 # navigator/widgets/editor/edit_window/edit_window.nml:386
-"Justify the block's paragraph to both margins" = "Justifiko paragrafin e bllokut në të dy kufijtë"
-# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:399
-"~R~ight" = "~D~jathtas"
-# navigator/widgets/editor/edit_window/edit_window.nml:388, navigator/widgets/editor/edit_window/edit_window.nml:401
-"~L~eft" = "~M~ajtas"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:403
-"~C~enter" = "~Q~endër"
+"Take the cursor back to marker 7" = "Ktheje kursorin te shenja 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:388
+"Take the cursor back to marker 8" = "Ktheje kursorin te shenja 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Take the cursor back to marker 9" = "Ktheje kursorin te shenja 9"
+# navigator/widgets/editor/edit_window/edit_window.nml:391
+"Pa~r~agraph" = "Paragraf~i~"
+# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/edit_window/edit_window.nml:405
+"~J~ustify" = "~J~ustifiko"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"Current li~n~e" = "Rreshti ~a~ktual"
-# navigator/widgets/editor/edit_window/edit_window.nml:396
-"Format the cursor's line alone" = "Formato vetëm rreshtin e kursorit"
-# navigator/widgets/editor/edit_window/edit_window.nml:398
-"Justify the cursor's line to both margins" = "Justifiko rreshtin e kursorit në të dy kufijtë"
-# navigator/widgets/editor/edit_window/edit_window.nml:400
-"Put the cursor's line against the right margin" = "Vendose rreshtin e kursorit te kufiri i djathtë"
+"Justify the block's paragraph to both margins" = "Justifiko paragrafin e bllokut në të dy kufijtë"
+# navigator/widgets/editor/edit_window/edit_window.nml:395, navigator/widgets/editor/edit_window/edit_window.nml:407
+"~R~ight" = "~D~jathtas"
+# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/edit_window/edit_window.nml:409
+"~L~eft" = "~M~ajtas"
+# navigator/widgets/editor/edit_window/edit_window.nml:397, navigator/widgets/editor/edit_window/edit_window.nml:411
+"~C~enter" = "~Q~endër"
 # navigator/widgets/editor/edit_window/edit_window.nml:402
-"Put the cursor's line at the left margin" = "Vendose rreshtin e kursorit te kufiri i majtë"
+"Current li~n~e" = "Rreshti ~a~ktual"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"Center the cursor's line between the margins" = "Vendose rreshtin e kursorit në qendër mes kufijve"
+"Format the cursor's line alone" = "Formato vetëm rreshtin e kursorit"
 # navigator/widgets/editor/edit_window/edit_window.nml:406
-"~M~argins..." = "~K~ufijtë..."
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/editor/edit_window/edit_window.nml:461 ...
-"~B~lock" = "~B~llok"
+"Justify the cursor's line to both margins" = "Justifiko rreshtin e kursorit në të dy kufijtë"
+# navigator/widgets/editor/edit_window/edit_window.nml:408
+"Put the cursor's line against the right margin" = "Vendose rreshtin e kursorit te kufiri i djathtë"
+# navigator/widgets/editor/edit_window/edit_window.nml:410
+"Put the cursor's line at the left margin" = "Vendose rreshtin e kursorit te kufiri i majtë"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Mar~k~ start" = "Shëno ~f~illimin"
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Begin the block at the cursor" = "Fillo bllokun te kursori"
+"Center the cursor's line between the margins" = "Vendose rreshtin e kursorit në qendër mes kufijve"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"Mark ~e~nd" = "Shëno ~m~barimin"
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"End the block at the cursor" = "Mbaro bllokun te kursori"
-# navigator/widgets/editor/edit_window/edit_window.nml:416
-"Mark ~w~ord" = "~S~hëno fjalën"
-# navigator/widgets/editor/edit_window/edit_window.nml:417
-"Mark the word at the cursor as the block" = "Shëno fjalën e kursorit si bllok"
-# navigator/widgets/editor/edit_window/edit_window.nml:418
-"Mark li~n~e" = "Shëno ~r~reshtin"
-# navigator/widgets/editor/edit_window/edit_window.nml:419
-"Mark the cursor's line as the block" = "Shëno rreshtin e kursorit si bllok"
+"~M~argins..." = "~K~ufijtë..."
+# navigator/widgets/editor/edit_window/edit_window.nml:415, navigator/widgets/editor/edit_window/edit_window.nml:464, navigator/widgets/editor/edit_window/edit_window.nml:469 ...
+"~B~lock" = "~B~llok"
+# navigator/widgets/editor/edit_window/edit_window.nml:420
+"Mar~k~ start" = "Shëno ~f~illimin"
 # navigator/widgets/editor/edit_window/edit_window.nml:421
-"~G~o to block start" = "Shko ~t~e fillimi i bllokut"
+"Begin the block at the cursor" = "Fillo bllokun te kursori"
 # navigator/widgets/editor/edit_window/edit_window.nml:422
-"Take the cursor to where the block begins" = "Çoje kursorin aty ku fillon blloku"
+"Mark ~e~nd" = "Shëno ~m~barimin"
 # navigator/widgets/editor/edit_window/edit_window.nml:423
-"Go to block en~d~" = "Shko te mbarimi ~i~ bllokut"
+"End the block at the cursor" = "Mbaro bllokun te kursori"
 # navigator/widgets/editor/edit_window/edit_window.nml:424
-"Take the cursor to where the block ends" = "Çoje kursorin aty ku mbaron blloku"
+"Mark ~w~ord" = "~S~hëno fjalën"
+# navigator/widgets/editor/edit_window/edit_window.nml:425
+"Mark the word at the cursor as the block" = "Shëno fjalën e kursorit si bllok"
 # navigator/widgets/editor/edit_window/edit_window.nml:426
-"~M~ove" = "~Z~hvendos"
-# navigator/widgets/editor/edit_window/edit_window.nml:428
-"~I~ndent" = "~D~hëmbëzo"
+"Mark li~n~e" = "Shëno ~r~reshtin"
+# navigator/widgets/editor/edit_window/edit_window.nml:427
+"Mark the cursor's line as the block" = "Shëno rreshtin e kursorit si bllok"
 # navigator/widgets/editor/edit_window/edit_window.nml:429
-"~U~nindent" = "~H~iq dhëmbëzimin"
+"~G~o to block start" = "Shko ~t~e fillimi i bllokut"
+# navigator/widgets/editor/edit_window/edit_window.nml:430
+"Take the cursor to where the block begins" = "Çoje kursorin aty ku fillon blloku"
 # navigator/widgets/editor/edit_window/edit_window.nml:431
-"~H~ide/show block" = "Fsheh/shfaq ~b~llokun"
+"Go to block en~d~" = "Shko te mbarimi ~i~ bllokut"
 # navigator/widgets/editor/edit_window/edit_window.nml:432
-"Hide the marked block, or show it again" = "Fsheh bllokun e shënuar, ose shfaqe sërish"
+"Take the cursor to where the block ends" = "Çoje kursorin aty ku mbaron blloku"
 # navigator/widgets/editor/edit_window/edit_window.nml:434
-"U~p~percase" = "Shkr~o~nja të mëdha"
-# navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:457
-"~L~owercase" = "Shkron~j~a të vogla"
+"~M~ove" = "~Z~hvendos"
 # navigator/widgets/editor/edit_window/edit_window.nml:436
-"Capi~t~alize" = "~E~ para e madhe"
-# navigator/widgets/editor/edit_window/edit_window.nml:438
-"~S~ort" = "Re~n~dit"
+"~I~ndent" = "~D~hëmbëzo"
+# navigator/widgets/editor/edit_window/edit_window.nml:437
+"~U~nindent" = "~H~iq dhëmbëzimin"
 # navigator/widgets/editor/edit_window/edit_window.nml:439
-"Sort the lines by the column block" = "Rendit rreshtat sipas bllokut të kolonës"
-# navigator/widgets/editor/edit_window/edit_window.nml:441
-"C~a~lculate sum" = "~L~logarit shumën"
+"~H~ide/show block" = "Fsheh/shfaq ~b~llokun"
+# navigator/widgets/editor/edit_window/edit_window.nml:440
+"Hide the marked block, or show it again" = "Fsheh bllokun e shënuar, ose shfaqe sërish"
 # navigator/widgets/editor/edit_window/edit_window.nml:442
-"Add up the column block's numbers; the sum goes to the clipboard" = "Mblidh numrat e bllokut të kolonës; shuma shkon në kujtesë"
-# navigator/widgets/editor/edit_window/edit_window.nml:443
-"~M~isc" = "~T~ë ndryshme"
-# navigator/widgets/editor/edit_window/edit_window.nml:445
-"Insert ~d~ate" = "Fut ~d~atën"
+"U~p~percase" = "Shkr~o~nja të mëdha"
+# navigator/widgets/editor/edit_window/edit_window.nml:443, navigator/widgets/editor/edit_window/edit_window.nml:465
+"~L~owercase" = "Shkron~j~a të vogla"
+# navigator/widgets/editor/edit_window/edit_window.nml:444
+"Capi~t~alize" = "~E~ para e madhe"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"Insert ~t~ime" = "Fut ~o~rën"
+"~S~ort" = "Re~n~dit"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Du~p~licate line" = "Dyfisho ~r~reshtin"
-# navigator/widgets/editor/edit_window/edit_window.nml:448, navigator/widgets/shell/main_menu/main_menu.nml:377
-"Character ta~b~le" = "~T~abela e simboleve"
+"Sort the lines by the column block" = "Rendit rreshtat sipas bllokut të kolonës"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Line Dra~w~ing" = "~V~izatim vijash"
+"C~a~lculate sum" = "~L~logarit shumën"
 # navigator/widgets/editor/edit_window/edit_window.nml:450
+"Add up the column block's numbers; the sum goes to the clipboard" = "Mblidh numrat e bllokut të kolonës; shuma shkon në kujtesë"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"~M~isc" = "~T~ë ndryshme"
+# navigator/widgets/editor/edit_window/edit_window.nml:453
+"Insert ~d~ate" = "Fut ~d~atën"
+# navigator/widgets/editor/edit_window/edit_window.nml:454
+"Insert ~t~ime" = "Fut ~o~rën"
+# navigator/widgets/editor/edit_window/edit_window.nml:455
+"Du~p~licate line" = "Dyfisho ~r~reshtin"
+# navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "~T~abela e simboleve"
+# navigator/widgets/editor/edit_window/edit_window.nml:457
+"Line Dra~w~ing" = "~V~izatim vijash"
+# navigator/widgets/editor/edit_window/edit_window.nml:458
 "Draw lines with the arrow keys: off, single, double" = "Vizato vija me shigjetat: joaktiv, njëfish, dyfish"
-# navigator/widgets/editor/edit_window/edit_window.nml:452
+# navigator/widgets/editor/edit_window/edit_window.nml:460
 "~U~ppercase" = "Shkronja të ~m~ëdha"
-# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/editor/edit_window/edit_window.nml:459, navigator/widgets/editor/edit_window/edit_window.nml:464
+# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/edit_window/edit_window.nml:467, navigator/widgets/editor/edit_window/edit_window.nml:472
 "~W~ord" = "~F~jala"
-# navigator/widgets/editor/edit_window/edit_window.nml:455, navigator/widgets/editor/edit_window/edit_window.nml:460, navigator/widgets/editor/edit_window/edit_window.nml:465
+# navigator/widgets/editor/edit_window/edit_window.nml:463, navigator/widgets/editor/edit_window/edit_window.nml:468, navigator/widgets/editor/edit_window/edit_window.nml:473
 "~L~ine" = "~R~reshti"
-# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:470, navigator/widgets/editor/file_editor/mouse.py:83
 "~C~apitalize" = "~E~ para e madhe"
-# navigator/widgets/editor/edit_window/edit_window.nml:467
-"Optio~n~s" = "~O~psione"
-# navigator/widgets/editor/edit_window/edit_window.nml:469
-"~B~ackspace indents" = "~B~ackspace dhëmbëzon"
-# navigator/widgets/editor/edit_window/edit_window.nml:470
-"Backspace at a line's start goes back to an indent above" = "Backspace në fillim të rreshtit kthehet te një dhëmbëzim më lart"
-# navigator/widgets/editor/edit_window/edit_window.nml:471
-"AutoB~r~ackets" = "~K~llapa automatike"
-# navigator/widgets/editor/edit_window/edit_window.nml:472
-"Auto~i~ndent" = "Dhëmbëzim ~a~utomatik"
-# navigator/widgets/editor/edit_window/edit_window.nml:473
-"~A~uto wrap" = "~M~bështjellje automatike"
-# navigator/widgets/editor/edit_window/edit_window.nml:474, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "~J~ustifiko kur mbështjell"
 # navigator/widgets/editor/edit_window/edit_window.nml:475
-"Widen a wrapped line to the margin" = "Zgjeroje deri te kufiri një rresht të mbështjellë"
-# navigator/widgets/editor/edit_window/edit_window.nml:476, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "Blloqe ~v~ertikale"
+"Optio~n~s" = "~O~psione"
 # navigator/widgets/editor/edit_window/edit_window.nml:477
-"Mark column blocks instead of line ones" = "Shëno blloqe kolone në vend të rreshtave"
-# navigator/widgets/editor/edit_window/edit_window.nml:478, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "Mbushje ~o~ptimale"
+"~B~ackspace indents" = "~B~ackspace dhëmbëzon"
+# navigator/widgets/editor/edit_window/edit_window.nml:478
+"Backspace at a line's start goes back to an indent above" = "Backspace në fillim të rreshtit kthehet te një dhëmbëzim më lart"
 # navigator/widgets/editor/edit_window/edit_window.nml:479
-"Write blanks as tabs where they reach a tab stop" = "Shkruaji hapësirat si tabulime ku arrijnë një ndalesë"
+"AutoB~r~ackets" = "~K~llapa automatike"
+# navigator/widgets/editor/edit_window/edit_window.nml:480
+"Auto~i~ndent" = "Dhëmbëzim ~a~utomatik"
 # navigator/widgets/editor/edit_window/edit_window.nml:481
-"~T~ab characters" = "Shenja ~t~abulimi"
-# navigator/widgets/editor/edit_window/edit_window.nml:482
-"Tab types tab characters, not spaces" = "Tab shkruan tabulime, jo hapësira"
-# navigator/widgets/editor/edit_window/edit_window.nml:484
-"Soft ~w~rap" = "Mbështjellje ~e~ butë"
+"~A~uto wrap" = "~M~bështjellje automatike"
+# navigator/widgets/editor/edit_window/edit_window.nml:482, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "~J~ustifiko kur mbështjell"
+# navigator/widgets/editor/edit_window/edit_window.nml:483
+"Widen a wrapped line to the margin" = "Zgjeroje deri te kufiri një rresht të mbështjellë"
+# navigator/widgets/editor/edit_window/edit_window.nml:484, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "Blloqe ~v~ertikale"
 # navigator/widgets/editor/edit_window/edit_window.nml:485
-"Show long lines wrapped at the edge, the text unchanged" = "Shfaq rreshtat e gjatë të mbështjellë në skaj, pa e ndryshuar tekstin"
+"Mark column blocks instead of line ones" = "Shëno blloqe kolone në vend të rreshtave"
+# navigator/widgets/editor/edit_window/edit_window.nml:486, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "Mbushje ~o~ptimale"
 # navigator/widgets/editor/edit_window/edit_window.nml:487
-"Split ~p~review" = "~P~arapamje anësore"
-# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/option_items.py:116
-"Show a Markdown or HTML text rendered beside itself" = "Shfaq një tekst Markdown ose HTML të përpunuar pranë tij"
+"Write blanks as tabs where they reach a tab stop" = "Shkruaji hapësirat si tabulime ku arrijnë një ndalesë"
+# navigator/widgets/editor/edit_window/edit_window.nml:489
+"~T~ab characters" = "Shenja ~t~abulimi"
 # navigator/widgets/editor/edit_window/edit_window.nml:490
-"Line ~n~umbers" = "~N~umrat e rreshtave"
-# navigator/widgets/editor/edit_window/edit_window.nml:491
-"Number the lines in a gutter beside the text" = "Numëro rreshtat në një shirit pranë tekstit"
+"Tab types tab characters, not spaces" = "Tab shkruan tabulime, jo hapësira"
 # navigator/widgets/editor/edit_window/edit_window.nml:492
-"Current ~l~ine highlight" = "Thekso ~r~reshtin aktual"
+"Soft ~w~rap" = "Mbështjellje ~e~ butë"
 # navigator/widgets/editor/edit_window/edit_window.nml:493
-"Current ~c~olumn highlight" = "T~h~ekso kolonën aktuale"
-# navigator/widgets/editor/edit_window/edit_window.nml:494
-"Syntax ~h~ighlight" = "Ngjyrosje ~s~intakse"
-# navigator/widgets/editor/edit_window/edit_window.nml:496
-"Show hi~d~den characters" = "Shfaq shenjat e ~f~shehura"
+"Show long lines wrapped at the edge, the text unchanged" = "Shfaq rreshtat e gjatë të mbështjellë në skaj, pa e ndryshuar tekstin"
+# navigator/widgets/editor/edit_window/edit_window.nml:495
+"Split ~p~review" = "~P~arapamje anësore"
+# navigator/widgets/editor/edit_window/edit_window.nml:496, navigator/widgets/editor/option_items.py:116
+"Show a Markdown or HTML text rendered beside itself" = "Shfaq një tekst Markdown ose HTML të përpunuar pranë tij"
+# navigator/widgets/editor/edit_window/edit_window.nml:498
+"Line ~n~umbers" = "~N~umrat e rreshtave"
+# navigator/widgets/editor/edit_window/edit_window.nml:499
+"Number the lines in a gutter beside the text" = "Numëro rreshtat në një shirit pranë tekstit"
 # navigator/widgets/editor/edit_window/edit_window.nml:501
+"Lan~g~uage server" = "Serveri i ~g~juhës"
+# navigator/widgets/editor/edit_window/edit_window.nml:502
+"Open the text on the language server lsp.ini names for it" = "Hap tekstin në serverin e gjuhës që lsp.ini cakton për të"
+# navigator/widgets/editor/edit_window/edit_window.nml:503
+"Current ~l~ine highlight" = "Thekso ~r~reshtin aktual"
+# navigator/widgets/editor/edit_window/edit_window.nml:504
+"Current ~c~olumn highlight" = "T~h~ekso kolonën aktuale"
+# navigator/widgets/editor/edit_window/edit_window.nml:505
+"Syntax ~h~ighlight" = "Ngjyrosje ~s~intakse"
+# navigator/widgets/editor/edit_window/edit_window.nml:507
+"Show hi~d~den characters" = "Shfaq shenjat e ~f~shehura"
+# navigator/widgets/editor/edit_window/edit_window.nml:512
 "File t~y~pe" = "~L~loji i skedarit"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Zëvendëso"
@@ -1789,7 +1805,7 @@ flag = "AL"
 "1~0~ minutes" = "1~0~ minuta"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "Përdor ~m~iun për ta thirrur"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1481, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
 "Settings" = "Cilësimet"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Redaktuesi dhe shikuesi i brendshëm, kujtesa, skedarët e përkohshëm, dështimet dhe aksesi root"
@@ -2207,7 +2223,7 @@ flag = "AL"
 "Pro~j~ects" = "~P~rojektet"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Hap një dosje si projekt: pemën e saj dhe skedarët në skeda"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:603
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
 "~L~ist..." = "~L~ista..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Projektet e hapura më parë, më të rejat së pari"
@@ -2557,67 +2573,71 @@ flag = "AL"
 "Macro file e~d~it..." = "Redakto skedarin e ~m~akrove..."
 # navigator/widgets/shell/main_menu/main_menu.nml:546
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Redakto macros.ini: makrot e redaktuesit, të ofruara nga Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:547
-"~G~lobal menu definition..." = "Përcaktimi i menysë ~g~lobale..."
-# navigator/widgets/shell/main_menu/main_menu.nml:549
-"Edit the F2 user menu used everywhere" = "Redakto menynë e përdoruesit F2 që përdoret kudo"
+# navigator/widgets/shell/main_menu/main_menu.nml:548
+"Lang~u~age servers file edit..." = "Redakto skedarin e ser~v~erëve të gjuhës..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Local ~m~enu definition..." = "Përcaktimi i menysë ~l~okale..."
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Edit this directory's own F2 user menu" = "Redakto menynë e përdoruesit F2 të kësaj dosjeje"
+"Edit lsp.ini: which language server the editor uses for which file" = "Redakto lsp.ini: cilin server gjuhe përdor redaktuesi për cilin skedar"
+# navigator/widgets/shell/main_menu/main_menu.nml:551
+"~G~lobal menu definition..." = "Përcaktimi i menysë ~g~lobale..."
 # navigator/widgets/shell/main_menu/main_menu.nml:553
-"~V~iewers..." = "S~h~ikuesit..."
-# navigator/widgets/shell/main_menu/main_menu.nml:555
-"Edit viewers.ini: the external viewer for each kind of file" = "Redakto viewers.ini: shikuesi i jashtëm për çdo lloj skedari"
+"Edit the F2 user menu used everywhere" = "Redakto menynë e përdoruesit F2 që përdoret kudo"
+# navigator/widgets/shell/main_menu/main_menu.nml:554
+"Local ~m~enu definition..." = "Përcaktimi i menysë ~l~okale..."
 # navigator/widgets/shell/main_menu/main_menu.nml:556
-"~E~ditors..." = "~R~edaktuesit..."
-# navigator/widgets/shell/main_menu/main_menu.nml:558
-"Edit editors.ini: the external editor for each kind of file" = "Redakto editors.ini: redaktuesi i jashtëm për çdo lloj skedari"
+"Edit this directory's own F2 user menu" = "Redakto menynë e përdoruesit F2 të kësaj dosjeje"
+# navigator/widgets/shell/main_menu/main_menu.nml:557
+"~V~iewers..." = "S~h~ikuesit..."
+# navigator/widgets/shell/main_menu/main_menu.nml:559
+"Edit viewers.ini: the external viewer for each kind of file" = "Redakto viewers.ini: shikuesi i jashtëm për çdo lloj skedari"
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~S~ave desktop" = "Ruaj ~d~esktopin"
+"~E~ditors..." = "~R~edaktuesit..."
 # navigator/widgets/shell/main_menu/main_menu.nml:562
+"Edit editors.ini: the external editor for each kind of file" = "Redakto editors.ini: redaktuesi i jashtëm për çdo lloj skedari"
+# navigator/widgets/shell/main_menu/main_menu.nml:564
+"~S~ave desktop" = "Ruaj ~d~esktopin"
+# navigator/widgets/shell/main_menu/main_menu.nml:566
 "Keep the open windows, to have them back later" = "Mbaj dritaret e hapura, për t'i rikthyer më vonë"
-# navigator/widgets/shell/main_menu/main_menu.nml:563
-"~L~oad desktop" = "~N~garko desktopin"
-# navigator/widgets/shell/main_menu/main_menu.nml:565
-"Replace these windows with the ones last saved" = "Zëvendëso këto dritare me të ruajturat e fundit"
 # navigator/widgets/shell/main_menu/main_menu.nml:567
-"C~o~lors..." = "Ng~j~yrat..."
+"~L~oad desktop" = "~N~garko desktopin"
 # navigator/widgets/shell/main_menu/main_menu.nml:569
-"S~t~ore palette" = "R~u~aj paletën"
+"Replace these windows with the ones last saved" = "Zëvendëso këto dritare me të ruajturat e fundit"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"Save the colours as a theme of your own" = "Ruaj ngjyrat si temë të vetën"
-# navigator/widgets/shell/main_menu/main_menu.nml:572
-"Lo~a~d palette" = "Ngark~o~ paletën"
-# navigator/widgets/shell/main_menu/main_menu.nml:574
-"Use colours saved in a file" = "Përdor ngjyra të ruajtura në një skedar"
+"C~o~lors..." = "Ng~j~yrat..."
+# navigator/widgets/shell/main_menu/main_menu.nml:573
+"S~t~ore palette" = "R~u~aj paletën"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"~W~indow" = "D~r~itarja"
+"Save the colours as a theme of your own" = "Ruaj ngjyrat si temë të vetën"
+# navigator/widgets/shell/main_menu/main_menu.nml:576
+"Lo~a~d palette" = "Ngark~o~ paletën"
 # navigator/widgets/shell/main_menu/main_menu.nml:578
-"Arrange, switch between and close windows" = "Rregullo, ndërro dhe mbyll dritaret"
+"Use colours saved in a file" = "Përdor ngjyra të ruajtura në një skedar"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
+"~W~indow" = "D~r~itarja"
+# navigator/widgets/shell/main_menu/main_menu.nml:582
+"Arrange, switch between and close windows" = "Rregullo, ndërro dhe mbyll dritaret"
+# navigator/widgets/shell/main_menu/main_menu.nml:583
 "~T~ile" = "~P~llaka"
-# navigator/widgets/shell/main_menu/main_menu.nml:581
+# navigator/widgets/shell/main_menu/main_menu.nml:585
 "C~a~scade" = "~K~askadë"
-# navigator/widgets/shell/main_menu/main_menu.nml:587
-"Open another window on this editor's text" = "Hap një dritare tjetër mbi tekstin e këtij redaktuesi"
-# navigator/widgets/shell/main_menu/main_menu.nml:588
-"Cl~o~se all" = "~M~byll të gjitha"
 # navigator/widgets/shell/main_menu/main_menu.nml:591
+"Open another window on this editor's text" = "Hap një dritare tjetër mbi tekstin e këtij redaktuesi"
+# navigator/widgets/shell/main_menu/main_menu.nml:592
+"Cl~o~se all" = "~M~byll të gjitha"
+# navigator/widgets/shell/main_menu/main_menu.nml:595
 "~S~ize/Move" = "M~a~dhësia/Zhvendos"
-# navigator/widgets/shell/main_menu/main_menu.nml:593
+# navigator/widgets/shell/main_menu/main_menu.nml:597
 "Move and size the window with the keyboard" = "Zhvendos dhe ndrysho madhësinë e dritares me tastierë"
-# navigator/widgets/shell/main_menu/main_menu.nml:594
-"~Z~oom" = "~Z~madho"
-# navigator/widgets/shell/main_menu/main_menu.nml:596
-"~N~ext" = "~T~jetra"
 # navigator/widgets/shell/main_menu/main_menu.nml:598
+"~Z~oom" = "~Z~madho"
+# navigator/widgets/shell/main_menu/main_menu.nml:600
+"~N~ext" = "~T~jetra"
+# navigator/widgets/shell/main_menu/main_menu.nml:602
 "~P~revious" = "E mëpa~r~shmja"
-# navigator/widgets/shell/main_menu/main_menu.nml:605
-"All the windows, to switch to one or close it" = "Të gjitha dritaret, për të kaluar te njëra ose për ta mbyllur"
-# navigator/widgets/shell/main_menu/main_menu.nml:607
-"~B~ackground operation..." = "Veprim në ~s~fond..."
 # navigator/widgets/shell/main_menu/main_menu.nml:609
+"All the windows, to switch to one or close it" = "Të gjitha dritaret, për të kaluar te njëra ose për ta mbyllur"
+# navigator/widgets/shell/main_menu/main_menu.nml:611
+"~B~ackground operation..." = "Veprim në ~s~fond..."
+# navigator/widgets/shell/main_menu/main_menu.nml:613
 "Bring back the progress box of a copy or an erase running in the background" = "Rikthe kutinë e përparimit të një kopjimi ose fshirjeje në sfond"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Parametrat e menysë"
@@ -2997,25 +3017,25 @@ flag = "AL"
 "~F~irst row is a header" = "~R~reshti i parë është krye"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~x~"
-# navigator/__main__.py:751
+# navigator/__main__.py:758
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Kujtesa e desktopit nuk u lexua, ndaj Navigator ngjiti kopjen e vet të fundit. Instaloni xclip ose xsel (X11), ose wl-clipboard (Wayland), për ta ndarë kujtesën me programe të tjera."
-# navigator/__main__.py:553, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
 "A program in the console has the keys" = "Një program në konsolë i ka tastet"
-# navigator/__main__.py:555
+# navigator/__main__.py:562
 "The console is over the windows: Alt-X is the program's" = "Konsola është mbi dritaret: Alt-X i përket programit"
-# navigator/__main__.py:667
+# navigator/__main__.py:674
 "{n} operation is running in the background. Stop it and quit?" = ["{n} veprim po punon në sfond. Ta ndal dhe të dal?", "{n} veprime po punojnë në sfond. T'i ndal dhe të dal?"]
 # navigator/__main__.py:220
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "Brenda tmux, Navigator nuk mund ta çaktivizojë trajtimin djathtas-majtas të vetë terminalit. Nëse hebraishtja ose arabishtja lexohen së prapthi, çaktivizojeni në cilësimet e terminalit."
-# navigator/__main__.py:558
+# navigator/__main__.py:565
 "The command line is hidden" = "Rreshti i komandave është i fshehur"
-# navigator/__main__.py:561, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
 "The editor has the keys" = "Redaktuesi i ka tastet"
 # navigator/__main__.py:222
 "Right-to-left text" = "Tekst djathtas-majtas"
-# navigator/__main__.py:1154
+# navigator/__main__.py:1161
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: {n} hap pastrimi dështoi gjatë daljes; shihni {log}", "nav: {n} hapa pastrimi dështuan gjatë daljes; shihni {log}"]
-# navigator/__main__.py:756
+# navigator/__main__.py:763
 "Clipboard" = "Kujtesa"
 # navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
 "Cannot edit file" = "Skedari nuk mund të redaktohet"
@@ -3691,49 +3711,49 @@ flag = "AL"
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "Opsione > Konfigurimi > Konfirmimet (dlgConfirmations i DN)"
 # navigator/settings.py:536
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "Opsione > Konfigurimi > Redaktues/Shikues -- redaktuesi (dlgEditorDefaults i DN)"
-# navigator/settings.py:620
+# navigator/settings.py:627
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "Opsione > Konfigurimi > Redaktues/Shikues -- shikuesi (dlgEditorDefaults i DN)"
-# navigator/settings.py:706
+# navigator/settings.py:713
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "Opsione > Menaxheri i skedarëve > Cilësime (dlgFMSetup i DN)"
-# navigator/settings.py:794
+# navigator/settings.py:801
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "Opsione > Menaxheri i skedarëve > Parazgjedhjet e menaxherit të ri (dlgFMDefaults i DN)"
-# navigator/settings.py:848
+# navigator/settings.py:855
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "Opsione > Menaxheri i skedarëve > Paneli i informacionit (dlgDriveInfoSetup i DN)"
-# navigator/settings.py:887
+# navigator/settings.py:894
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "Opsione > Menaxheri i skedarëve > Parazgjedhjet e kolonave (dlgColumnsDefaults i DN)"
-# navigator/settings.py:935
+# navigator/settings.py:942
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "Opsione > Menaxheri i skedarëve > Grupet e theksimit (dlgHighlightGroups i DN)"
-# navigator/settings.py:950
+# navigator/settings.py:957
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "Opsione > Konfigurimi > Mbrojtësit e ekranit (TSaversDialog i DN)"
-# navigator/settings.py:982
+# navigator/settings.py:989
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "Opsione > Konfigurimi > Vendi (dlgCountrySetup i DN)"
-# navigator/settings.py:1033
+# navigator/settings.py:1040
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > Loja > Cilësime (dlgGameSetup i DN)"
-# navigator/settings.py:1049
+# navigator/settings.py:1056
 "Utilities > Calculator (not DN's)" = "Mjetet > Kalkulatori (jo i DN)"
-# navigator/settings.py:1070
+# navigator/settings.py:1077
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "Skedari > Kodo UU / Dekodo UU (dlgUUEncode, dlgUUDecode të DN)"
-# navigator/settings.py:1098
+# navigator/settings.py:1105
 "File > Split/combine (DN's dlgSplitFile)" = "Skedari > Ndaj/bashko (dlgSplitFile i DN)"
-# navigator/settings.py:1109
+# navigator/settings.py:1116
 "Make list file, Alt+L (DN's dlgMakeList)" = "Krijo skedar liste, Alt+L (dlgMakeList i DN)"
-# navigator/settings.py:1120
+# navigator/settings.py:1127
 "File > Checksums > Calculate (not DN's)" = "Skedari > Shumat e kontrollit > Llogarit (jo i DN)"
-# navigator/settings.py:1135
+# navigator/settings.py:1142
 "File > Encoding > Convert text (not DN's)" = "Skedari > Kodimi > Konverto tekstin (jo i DN)"
-# navigator/settings.py:1157
+# navigator/settings.py:1164
 "File > Encryption (not DN's)" = "Skedari > Enkriptimi (jo i DN)"
-# navigator/settings.py:1177
+# navigator/settings.py:1184
 "Panel > Compare directories > Synchronize (not DN's)" = "Paneli > Krahaso dosjet > Sinkronizo (jo i DN)"
-# navigator/settings.py:1195
+# navigator/settings.py:1202
 "Utilities > Process list (not DN's)" = "Mjetet > Lista e proceseve (jo i DN)"
-# navigator/settings.py:1205
+# navigator/settings.py:1212
 "Utilities > Services (not DN's)" = "Mjetet > Shërbimet (jo i DN)"
-# navigator/settings.py:1223
+# navigator/settings.py:1230
 "Utilities > System monitor (not DN's)" = "Mjetet > Monitori i sistemit (jo i DN)"
-# navigator/settings.py:1235
+# navigator/settings.py:1242
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Opsione > Konfigurimi > Komunikimet (cmSetupModem i DN)"
-# navigator/settings.py:1474
+# navigator/settings.py:1481
 "Settings could not be saved to {path}: {error}. They stay for this session." = "Cilësimet nuk u ruajtën në {path}: {error}. Mbeten për këtë seancë."
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "Ndryshimet në {name} nuk u shkruan: {error}"
@@ -3971,7 +3991,7 @@ flag = "AL"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} ndryshoi atje pasi u soll. Ta mbishkruaj?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} u ndryshua. Ta ngarkoj mbrapsht te {place}?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1309 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
 "Warning" = "Paralajmërim"
 # navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
 "Cannot write {path}: {error}" = "{path} nuk shkruhet: {error}"
@@ -4131,15 +4151,23 @@ flag = "AL"
 "Save all" = "Ruaj të gjitha"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Pema e projektit"
+# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:135
+"Language server" = "Serveri i gjuhës"
+# navigator/widgets/editor/commands.py:792
+"Next problem" = "Problemi pasues"
+# navigator/widgets/editor/commands.py:799
+"Previous problem" = "Problemi i mëparshëm"
+# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:216, navigator/widgets/editor/file_editor/language.py:221
+"Problems" = "Problemet"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) në rreshtin {line} nuk mund të shkruhet në {encoding}"
 # navigator/widgets/editor/edit_window/edit_window.py:571
 "Not for SmartPad" = "Jo për SmartPad"
 # navigator/widgets/editor/edit_window/edit_window.py:573
 "Only for Markdown and HTML files" = "Vetëm për skedarë Markdown dhe HTML"
-# navigator/widgets/editor/edit_window/edit_window.py:1307
+# navigator/widgets/editor/edit_window/edit_window.py:1310
 "Untitled" = "Pa titull"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:810
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:840
 "No block is marked" = "Nuk ka bllok të shënuar"
 # navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "Kopjo bllokun te"
@@ -4181,7 +4209,7 @@ flag = "AL"
 "Cannot open {path}: {error}" = "{path} nuk hapet: {error}"
 # navigator/widgets/editor/edit_window/edit_window.py:793
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "Skedari {name}\nështë vetëm për lexim.\nTa ndryshoj gjithsesi?"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1313
 "File {name} was modified. Save?" = "Skedari {name} u ndryshua. Ta ruaj?"
 # navigator/widgets/editor/edit_window/edit_window.py:396
 "Save file {name}?" = "Të ruhet skedari {name}?"
@@ -4193,36 +4221,40 @@ flag = "AL"
 "macros.ini has no macro for this file" = "macros.ini nuk ka makro për këtë skedar"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "Nuk është komandë e redaktuesit: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:839
+# navigator/widgets/editor/file_editor/file_editor.py:869
 "Not with soft wrap" = "Jo me mbështjellje të butë"
-# navigator/widgets/editor/file_editor/file_editor.py:841
+# navigator/widgets/editor/file_editor/file_editor.py:871
 "Not with column blocks" = "Jo me blloqe kolone"
-# navigator/widgets/editor/file_editor/file_editor.py:725
+# navigator/widgets/editor/file_editor/file_editor.py:751
 "no file name" = "pa emër skedari"
-# navigator/widgets/editor/file_editor/file_editor.py:813, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:843, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "Asgjë për të zhbërë"
-# navigator/widgets/editor/file_editor/file_editor.py:816
+# navigator/widgets/editor/file_editor/file_editor.py:846
 "Nothing to redo" = "Asgjë për të ribërë"
-# navigator/widgets/editor/file_editor/file_editor.py:829
+# navigator/widgets/editor/file_editor/file_editor.py:859
 "The clipboard is empty" = "Kujtesa është bosh"
-# navigator/widgets/editor/file_editor/file_editor.py:836
+# navigator/widgets/editor/file_editor/file_editor.py:866
 "The text is empty" = "Teksti është bosh"
-# navigator/widgets/editor/file_editor/file_editor.py:844
+# navigator/widgets/editor/file_editor/file_editor.py:874
+"The language server has reported no problems" = "Serveri i gjuhës nuk ka raportuar asnjë problem"
+# navigator/widgets/editor/file_editor/file_editor.py:877
 "Line format works on line blocks" = "Formati i rreshtit punon me blloqe rreshtash"
-# navigator/widgets/editor/file_editor/file_editor.py:1049
+# navigator/widgets/editor/file_editor/file_editor.py:1098
 "Line and column: a click goes to a line" = "Rreshti dhe kolona: një klikim shkon te një rresht"
-# navigator/widgets/editor/file_editor/file_editor.py:1050
+# navigator/widgets/editor/file_editor/file_editor.py:1099
 "The character's code: a click opens the character table" = "Kodi i shenjës: një klikim hap tabelën e simboleve"
-# navigator/widgets/editor/file_editor/file_editor.py:1051
+# navigator/widgets/editor/file_editor/file_editor.py:1100
 "Vertical blocks: a click makes them stream blocks" = "Blloqe vertikale: një klikim i bën rrjedhëse"
-# navigator/widgets/editor/file_editor/file_editor.py:1052
+# navigator/widgets/editor/file_editor/file_editor.py:1101
 "Stream blocks: a click makes them vertical" = "Blloqe rrjedhëse: një klikim i bën vertikale"
-# navigator/widgets/editor/file_editor/file_editor.py:1107
+# navigator/widgets/editor/file_editor/file_editor.py:1156
 "Line endings: a click makes them the next kind, a right click offers them all" = "Fundet e rreshtave: një klikim i bën llojin tjetër, klikimi i djathtë i ofron të gjitha"
-# navigator/widgets/editor/file_editor/file_editor.py:1109
+# navigator/widgets/editor/file_editor/file_editor.py:1158
 "Encoding: a click reopens or saves the text in another" = "Kodimi: një klikim rihap ose ruan tekstin në një tjetër"
-# navigator/widgets/editor/file_editor/file_editor.py:820
+# navigator/widgets/editor/file_editor/file_editor.py:850
 "Marker {n} is not placed" = "Shenja {n} nuk është vendosur"
+# navigator/widgets/editor/file_editor/language.py:107
+"The language server {name} could not be started: {why}" = "Serveri i gjuhës {name} nuk mund të niset: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Teksti ka shenja që {encoding} nuk mund t'i shkruajë, ndaj nuk ka bajte për t'u rilexuar."
 # navigator/widgets/editor/file_editor/line_format.py:72
@@ -5444,48 +5476,50 @@ flag = "AL"
 # navigator/widgets/shell/commands.py:861
 "Highlight File" = "Skedari i theksimit"
 # navigator/widgets/shell/commands.py:869
+"Language Servers File" = "Skedari i serverëve të gjuhës"
+# navigator/widgets/shell/commands.py:877
 "Macro File" = "Skedari i makrove"
-# navigator/widgets/shell/commands.py:875
+# navigator/widgets/shell/commands.py:883
 "Viewers" = "Shikuesit"
-# navigator/widgets/shell/commands.py:881
+# navigator/widgets/shell/commands.py:889
 "Editors" = "Redaktuesit"
-# navigator/widgets/shell/commands.py:899
+# navigator/widgets/shell/commands.py:907
 "Panel Defaults" = "Parazgjedhjet e panelit"
-# navigator/widgets/shell/commands.py:909
+# navigator/widgets/shell/commands.py:917
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:921
-"Term" = "Term"
 # navigator/widgets/shell/commands.py:929
+"Term" = "Term"
+# navigator/widgets/shell/commands.py:937
 "Docker shell" = "Docker shell"
-# navigator/widgets/shell/commands.py:936
-"Podman shell" = "Podman shell"
 # navigator/widgets/shell/commands.py:944
+"Podman shell" = "Podman shell"
+# navigator/widgets/shell/commands.py:952
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:953
+# navigator/widgets/shell/commands.py:961
 "Docker" = "Docker"
-# navigator/widgets/shell/commands.py:960
+# navigator/widgets/shell/commands.py:968
 "Podman" = "Podman"
-# navigator/widgets/shell/commands.py:969, navigator/lib/drives/base.py
+# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:979
+# navigator/widgets/shell/commands.py:987
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:988
+# navigator/widgets/shell/commands.py:996
 "Discon" = "Shkëp"
-# navigator/widgets/shell/commands.py:997
+# navigator/widgets/shell/commands.py:1005
 "Unroot" = "Unroot"
-# navigator/widgets/shell/commands.py:1006
+# navigator/widgets/shell/commands.py:1014
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1021
-"Comms" = "Komun"
 # navigator/widgets/shell/commands.py:1029
+"Comms" = "Komun"
+# navigator/widgets/shell/commands.py:1037
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1038
+# navigator/widgets/shell/commands.py:1046
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1050
-"GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1058
+"GVfs" = "GVfs"
+# navigator/widgets/shell/commands.py:1066
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1069
+# navigator/widgets/shell/commands.py:1077
 "Backgr" = "Sfond"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Guaskë root: komandat ekzekutohen si root derisa të mbyllet aksesi root"
@@ -6643,6 +6677,8 @@ flag = "AL"
 "A new editor numbers its lines in a gutter" = "Një redaktues i ri numëron rreshtat në një shirit"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Një redaktues i ri shfaq rreshtat e gjatë të mbështjellë në skaj, pa e ndryshuar tekstin"
+# navigator/settings.py
+"A new editor opens its text on the language server lsp.ini names for it" = "Një redaktues i ri e hap tekstin e tij në serverin e gjuhës që lsp.ini cakton për të"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Si lexon redaktuesi një skedar që nuk është UTF-8: utf-8 mban bajtet e tij, ose një faqe kodi"
 # navigator/settings.py

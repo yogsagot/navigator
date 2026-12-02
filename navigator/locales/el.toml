@@ -131,7 +131,7 @@ flag = "GR"
 "Save ~a~s..." = "Αποθήκευση ~ω~ς..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "Αποθήκευση ό~λ~ων..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
 "New ~v~iew" = "Νέα πρ~ο~βολή"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "Άνοιγμα ενός ακόμη παραθύρου σε αυτό το κείμενο"
@@ -169,215 +169,231 @@ flag = "GR"
 "~M~atching bracket" = "Αν~τ~ίστοιχη παρένθεση"
 # navigator/widgets/editor/edit_window/edit_window.nml:336
 "Jump to the bracket that pairs with the one at the cursor" = "Μετάβαση στην παρένθεση που ταιριάζει με αυτή του δρομέα"
+# navigator/widgets/editor/edit_window/edit_window.nml:339
+"Ne~x~t problem" = "~Ε~πόμενο πρόβλημα"
+# navigator/widgets/editor/edit_window/edit_window.nml:340
+"Go to the next thing the language server reported" = "Μετάβαση στο επόμενο που ανέφερε ο διακομιστής γλώσσας"
 # navigator/widgets/editor/edit_window/edit_window.nml:341
-"Pla~c~e marker" = "Τοποθέτηση ~σ~ημαδιού"
+"~P~revious problem" = "Π~ρ~οηγούμενο πρόβλημα"
+# navigator/widgets/editor/edit_window/edit_window.nml:342
+"Go to the thing the language server reported before the cursor" = "Μετάβαση σε ό,τι ανέφερε ο διακομιστής γλώσσας πριν από τον δρομέα"
 # navigator/widgets/editor/edit_window/edit_window.nml:343
-"Keep the cursor's place as one of nine markers" = "Απομνημόνευση της θέσης του δρομέα ως ένα από εννέα σημάδια"
-# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
-"Marker ~1~" = "Σημάδι ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Keep the cursor's place as marker 1" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
-"Marker ~2~" = "Σημάδι ~2~"
-# navigator/widgets/editor/edit_window/edit_window.nml:347
-"Keep the cursor's place as marker 2" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
-"Marker ~3~" = "Σημάδι ~3~"
+"Probl~e~ms..." = "Προ~β~λήματα..."
+# navigator/widgets/editor/edit_window/edit_window.nml:344
+"Everything the language server reported, to choose one to go to" = "Όλα όσα ανέφερε ο διακομιστής γλώσσας, για να επιλέξετε πού θα μεταβείτε"
 # navigator/widgets/editor/edit_window/edit_window.nml:349
-"Keep the cursor's place as marker 3" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
-"Marker ~4~" = "Σημάδι ~4~"
+"Pla~c~e marker" = "Τοποθέτηση ~σ~ημαδιού"
 # navigator/widgets/editor/edit_window/edit_window.nml:351
-"Keep the cursor's place as marker 4" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 4"
+"Keep the cursor's place as one of nine markers" = "Απομνημόνευση της θέσης του δρομέα ως ένα από εννέα σημάδια"
 # navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
-"Marker ~5~" = "Σημάδι ~5~"
+"Marker ~1~" = "Σημάδι ~1~"
 # navigator/widgets/editor/edit_window/edit_window.nml:353
-"Keep the cursor's place as marker 5" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 5"
+"Keep the cursor's place as marker 1" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 1"
 # navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
-"Marker ~6~" = "Σημάδι ~6~"
+"Marker ~2~" = "Σημάδι ~2~"
 # navigator/widgets/editor/edit_window/edit_window.nml:355
-"Keep the cursor's place as marker 6" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 6"
+"Keep the cursor's place as marker 2" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
-"Marker ~7~" = "Σημάδι ~7~"
+"Marker ~3~" = "Σημάδι ~3~"
 # navigator/widgets/editor/edit_window/edit_window.nml:357
-"Keep the cursor's place as marker 7" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 7"
+"Keep the cursor's place as marker 3" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
-"Marker ~8~" = "Σημάδι ~8~"
+"Marker ~4~" = "Σημάδι ~4~"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
-"Keep the cursor's place as marker 8" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 8"
+"Keep the cursor's place as marker 4" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 4"
 # navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
-"Marker ~9~" = "Σημάδι ~9~"
+"Marker ~5~" = "Σημάδι ~5~"
 # navigator/widgets/editor/edit_window/edit_window.nml:361
+"Keep the cursor's place as marker 5" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:362, navigator/widgets/editor/edit_window/edit_window.nml:383
+"Marker ~6~" = "Σημάδι ~6~"
+# navigator/widgets/editor/edit_window/edit_window.nml:363
+"Keep the cursor's place as marker 6" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 6"
+# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:385
+"Marker ~7~" = "Σημάδι ~7~"
+# navigator/widgets/editor/edit_window/edit_window.nml:365
+"Keep the cursor's place as marker 7" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:366, navigator/widgets/editor/edit_window/edit_window.nml:387
+"Marker ~8~" = "Σημάδι ~8~"
+# navigator/widgets/editor/edit_window/edit_window.nml:367
+"Keep the cursor's place as marker 8" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:368, navigator/widgets/editor/edit_window/edit_window.nml:389
+"Marker ~9~" = "Σημάδι ~9~"
+# navigator/widgets/editor/edit_window/edit_window.nml:369
 "Keep the cursor's place as marker 9" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:362
-"G~o~ to marker" = "Μετάβαση σε σ~η~μάδι"
-# navigator/widgets/editor/edit_window/edit_window.nml:364
-"Take the cursor back to a place kept as a marker" = "Επιστροφή του δρομέα σε θέση που απομνημονεύτηκε ως σημάδι"
-# navigator/widgets/editor/edit_window/edit_window.nml:366
-"Take the cursor back to marker 1" = "Επιστροφή του δρομέα στο σημάδι 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:368
-"Take the cursor back to marker 2" = "Επιστροφή του δρομέα στο σημάδι 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:370
-"Take the cursor back to marker 3" = "Επιστροφή του δρομέα στο σημάδι 3"
+"G~o~ to marker" = "Μετάβαση σε σ~η~μάδι"
 # navigator/widgets/editor/edit_window/edit_window.nml:372
-"Take the cursor back to marker 4" = "Επιστροφή του δρομέα στο σημάδι 4"
+"Take the cursor back to a place kept as a marker" = "Επιστροφή του δρομέα σε θέση που απομνημονεύτηκε ως σημάδι"
 # navigator/widgets/editor/edit_window/edit_window.nml:374
-"Take the cursor back to marker 5" = "Επιστροφή του δρομέα στο σημάδι 5"
+"Take the cursor back to marker 1" = "Επιστροφή του δρομέα στο σημάδι 1"
 # navigator/widgets/editor/edit_window/edit_window.nml:376
-"Take the cursor back to marker 6" = "Επιστροφή του δρομέα στο σημάδι 6"
+"Take the cursor back to marker 2" = "Επιστροφή του δρομέα στο σημάδι 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Take the cursor back to marker 7" = "Επιστροφή του δρομέα στο σημάδι 7"
+"Take the cursor back to marker 3" = "Επιστροφή του δρομέα στο σημάδι 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"Take the cursor back to marker 8" = "Επιστροφή του δρομέα στο σημάδι 8"
+"Take the cursor back to marker 4" = "Επιστροφή του δρομέα στο σημάδι 4"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"Take the cursor back to marker 9" = "Επιστροφή του δρομέα στο σημάδι 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:383
-"Pa~r~agraph" = "Παρά~γ~ραφος"
-# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:397
-"~J~ustify" = "~Π~λήρης στοίχιση"
+"Take the cursor back to marker 5" = "Επιστροφή του δρομέα στο σημάδι 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:384
+"Take the cursor back to marker 6" = "Επιστροφή του δρομέα στο σημάδι 6"
 # navigator/widgets/editor/edit_window/edit_window.nml:386
-"Justify the block's paragraph to both margins" = "Πλήρης στοίχιση της παραγράφου του μπλοκ"
-# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:399
-"~R~ight" = "~Δ~εξιά"
-# navigator/widgets/editor/edit_window/edit_window.nml:388, navigator/widgets/editor/edit_window/edit_window.nml:401
-"~L~eft" = "~Α~ριστερά"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:403
-"~C~enter" = "~Κ~έντρο"
+"Take the cursor back to marker 7" = "Επιστροφή του δρομέα στο σημάδι 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:388
+"Take the cursor back to marker 8" = "Επιστροφή του δρομέα στο σημάδι 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Take the cursor back to marker 9" = "Επιστροφή του δρομέα στο σημάδι 9"
+# navigator/widgets/editor/edit_window/edit_window.nml:391
+"Pa~r~agraph" = "Παρά~γ~ραφος"
+# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/edit_window/edit_window.nml:405
+"~J~ustify" = "~Π~λήρης στοίχιση"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"Current li~n~e" = "Τρέχουσα ~γ~ραμμή"
-# navigator/widgets/editor/edit_window/edit_window.nml:396
-"Format the cursor's line alone" = "Μορφοποίηση μόνο της γραμμής του δρομέα"
-# navigator/widgets/editor/edit_window/edit_window.nml:398
-"Justify the cursor's line to both margins" = "Πλήρης στοίχιση της γραμμής του δρομέα"
-# navigator/widgets/editor/edit_window/edit_window.nml:400
-"Put the cursor's line against the right margin" = "Μετακίνηση της γραμμής του δρομέα στο δεξί περιθώριο"
+"Justify the block's paragraph to both margins" = "Πλήρης στοίχιση της παραγράφου του μπλοκ"
+# navigator/widgets/editor/edit_window/edit_window.nml:395, navigator/widgets/editor/edit_window/edit_window.nml:407
+"~R~ight" = "~Δ~εξιά"
+# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/edit_window/edit_window.nml:409
+"~L~eft" = "~Α~ριστερά"
+# navigator/widgets/editor/edit_window/edit_window.nml:397, navigator/widgets/editor/edit_window/edit_window.nml:411
+"~C~enter" = "~Κ~έντρο"
 # navigator/widgets/editor/edit_window/edit_window.nml:402
-"Put the cursor's line at the left margin" = "Μετακίνηση της γραμμής του δρομέα στο αριστερό περιθώριο"
+"Current li~n~e" = "Τρέχουσα ~γ~ραμμή"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"Center the cursor's line between the margins" = "Κεντράρισμα της γραμμής του δρομέα ανάμεσα στα περιθώρια"
+"Format the cursor's line alone" = "Μορφοποίηση μόνο της γραμμής του δρομέα"
 # navigator/widgets/editor/edit_window/edit_window.nml:406
-"~M~argins..." = "Π~ε~ριθώρια..."
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/editor/edit_window/edit_window.nml:461 ...
-"~B~lock" = "~Μ~πλοκ"
+"Justify the cursor's line to both margins" = "Πλήρης στοίχιση της γραμμής του δρομέα"
+# navigator/widgets/editor/edit_window/edit_window.nml:408
+"Put the cursor's line against the right margin" = "Μετακίνηση της γραμμής του δρομέα στο δεξί περιθώριο"
+# navigator/widgets/editor/edit_window/edit_window.nml:410
+"Put the cursor's line at the left margin" = "Μετακίνηση της γραμμής του δρομέα στο αριστερό περιθώριο"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Mar~k~ start" = "Σήμανση ~α~ρχής"
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Begin the block at the cursor" = "Αρχή του μπλοκ στον δρομέα"
+"Center the cursor's line between the margins" = "Κεντράρισμα της γραμμής του δρομέα ανάμεσα στα περιθώρια"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"Mark ~e~nd" = "Σήμανση ~τ~έλους"
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"End the block at the cursor" = "Τέλος του μπλοκ στον δρομέα"
-# navigator/widgets/editor/edit_window/edit_window.nml:416
-"Mark ~w~ord" = "Σήμανση ~λ~έξης"
-# navigator/widgets/editor/edit_window/edit_window.nml:417
-"Mark the word at the cursor as the block" = "Σήμανση της λέξης του δρομέα ως μπλοκ"
-# navigator/widgets/editor/edit_window/edit_window.nml:418
-"Mark li~n~e" = "Σήμανση ~γ~ραμμής"
-# navigator/widgets/editor/edit_window/edit_window.nml:419
-"Mark the cursor's line as the block" = "Σήμανση της γραμμής του δρομέα ως μπλοκ"
+"~M~argins..." = "Π~ε~ριθώρια..."
+# navigator/widgets/editor/edit_window/edit_window.nml:415, navigator/widgets/editor/edit_window/edit_window.nml:464, navigator/widgets/editor/edit_window/edit_window.nml:469 ...
+"~B~lock" = "~Μ~πλοκ"
+# navigator/widgets/editor/edit_window/edit_window.nml:420
+"Mar~k~ start" = "Σήμανση ~α~ρχής"
 # navigator/widgets/editor/edit_window/edit_window.nml:421
-"~G~o to block start" = "Στ~η~ν αρχή του μπλοκ"
+"Begin the block at the cursor" = "Αρχή του μπλοκ στον δρομέα"
 # navigator/widgets/editor/edit_window/edit_window.nml:422
-"Take the cursor to where the block begins" = "Ο δρομέας πηγαίνει στην αρχή του μπλοκ"
+"Mark ~e~nd" = "Σήμανση ~τ~έλους"
 # navigator/widgets/editor/edit_window/edit_window.nml:423
-"Go to block en~d~" = "Στ~ο~ τέλος του μπλοκ"
+"End the block at the cursor" = "Τέλος του μπλοκ στον δρομέα"
 # navigator/widgets/editor/edit_window/edit_window.nml:424
-"Take the cursor to where the block ends" = "Ο δρομέας πηγαίνει στο τέλος του μπλοκ"
+"Mark ~w~ord" = "Σήμανση ~λ~έξης"
+# navigator/widgets/editor/edit_window/edit_window.nml:425
+"Mark the word at the cursor as the block" = "Σήμανση της λέξης του δρομέα ως μπλοκ"
 # navigator/widgets/editor/edit_window/edit_window.nml:426
-"~M~ove" = "~Μ~ετακίνηση"
-# navigator/widgets/editor/edit_window/edit_window.nml:428
-"~I~ndent" = "Ε~σ~οχή"
+"Mark li~n~e" = "Σήμανση ~γ~ραμμής"
+# navigator/widgets/editor/edit_window/edit_window.nml:427
+"Mark the cursor's line as the block" = "Σήμανση της γραμμής του δρομέα ως μπλοκ"
 # navigator/widgets/editor/edit_window/edit_window.nml:429
-"~U~nindent" = "Αφαίρεση ~ε~σοχής"
+"~G~o to block start" = "Στ~η~ν αρχή του μπλοκ"
+# navigator/widgets/editor/edit_window/edit_window.nml:430
+"Take the cursor to where the block begins" = "Ο δρομέας πηγαίνει στην αρχή του μπλοκ"
 # navigator/widgets/editor/edit_window/edit_window.nml:431
-"~H~ide/show block" = "Από~κ~ρυψη/εμφάνιση μπλοκ"
+"Go to block en~d~" = "Στ~ο~ τέλος του μπλοκ"
 # navigator/widgets/editor/edit_window/edit_window.nml:432
-"Hide the marked block, or show it again" = "Απόκρυψη του επισημασμένου μπλοκ ή επανεμφάνισή του"
+"Take the cursor to where the block ends" = "Ο δρομέας πηγαίνει στο τέλος του μπλοκ"
 # navigator/widgets/editor/edit_window/edit_window.nml:434
-"U~p~percase" = "Κε~φ~αλαία"
-# navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:457
-"~L~owercase" = "~Π~εζά"
+"~M~ove" = "~Μ~ετακίνηση"
 # navigator/widgets/editor/edit_window/edit_window.nml:436
-"Capi~t~alize" = "Κεφαλαίο π~ρ~ώτο"
-# navigator/widgets/editor/edit_window/edit_window.nml:438
-"~S~ort" = "Τα~ξ~ινόμηση"
+"~I~ndent" = "Ε~σ~οχή"
+# navigator/widgets/editor/edit_window/edit_window.nml:437
+"~U~nindent" = "Αφαίρεση ~ε~σοχής"
 # navigator/widgets/editor/edit_window/edit_window.nml:439
-"Sort the lines by the column block" = "Ταξινόμηση των γραμμών κατά το μπλοκ στηλών"
-# navigator/widgets/editor/edit_window/edit_window.nml:441
-"C~a~lculate sum" = "~Υ~πολογισμός αθροίσματος"
+"~H~ide/show block" = "Από~κ~ρυψη/εμφάνιση μπλοκ"
+# navigator/widgets/editor/edit_window/edit_window.nml:440
+"Hide the marked block, or show it again" = "Απόκρυψη του επισημασμένου μπλοκ ή επανεμφάνισή του"
 # navigator/widgets/editor/edit_window/edit_window.nml:442
-"Add up the column block's numbers; the sum goes to the clipboard" = "Πρόσθεση των αριθμών του μπλοκ στηλών· το άθροισμα πάει στο πρόχειρο"
-# navigator/widgets/editor/edit_window/edit_window.nml:443
-"~M~isc" = "Διά~φ~ορα"
-# navigator/widgets/editor/edit_window/edit_window.nml:445
-"Insert ~d~ate" = "Εισαγωγή ~η~μερομηνίας"
+"U~p~percase" = "Κε~φ~αλαία"
+# navigator/widgets/editor/edit_window/edit_window.nml:443, navigator/widgets/editor/edit_window/edit_window.nml:465
+"~L~owercase" = "~Π~εζά"
+# navigator/widgets/editor/edit_window/edit_window.nml:444
+"Capi~t~alize" = "Κεφαλαίο π~ρ~ώτο"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"Insert ~t~ime" = "~Ε~ισαγωγή ώρας"
+"~S~ort" = "Τα~ξ~ινόμηση"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Du~p~licate line" = "~Δ~ιπλασιασμός γραμμής"
-# navigator/widgets/editor/edit_window/edit_window.nml:448, navigator/widgets/shell/main_menu/main_menu.nml:377
-"Character ta~b~le" = "Πίνακας ~χ~αρακτήρων"
+"Sort the lines by the column block" = "Ταξινόμηση των γραμμών κατά το μπλοκ στηλών"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Line Dra~w~ing" = "Σχεδίαση ~γ~ραμμών"
+"C~a~lculate sum" = "~Υ~πολογισμός αθροίσματος"
 # navigator/widgets/editor/edit_window/edit_window.nml:450
+"Add up the column block's numbers; the sum goes to the clipboard" = "Πρόσθεση των αριθμών του μπλοκ στηλών· το άθροισμα πάει στο πρόχειρο"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"~M~isc" = "Διά~φ~ορα"
+# navigator/widgets/editor/edit_window/edit_window.nml:453
+"Insert ~d~ate" = "Εισαγωγή ~η~μερομηνίας"
+# navigator/widgets/editor/edit_window/edit_window.nml:454
+"Insert ~t~ime" = "~Ε~ισαγωγή ώρας"
+# navigator/widgets/editor/edit_window/edit_window.nml:455
+"Du~p~licate line" = "~Δ~ιπλασιασμός γραμμής"
+# navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "Πίνακας ~χ~αρακτήρων"
+# navigator/widgets/editor/edit_window/edit_window.nml:457
+"Line Dra~w~ing" = "Σχεδίαση ~γ~ραμμών"
+# navigator/widgets/editor/edit_window/edit_window.nml:458
 "Draw lines with the arrow keys: off, single, double" = "Σχεδίαση γραμμών με τα βέλη: ανενεργό, μονές, διπλές"
-# navigator/widgets/editor/edit_window/edit_window.nml:452
+# navigator/widgets/editor/edit_window/edit_window.nml:460
 "~U~ppercase" = "~Κ~εφαλαία"
-# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/editor/edit_window/edit_window.nml:459, navigator/widgets/editor/edit_window/edit_window.nml:464
+# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/edit_window/edit_window.nml:467, navigator/widgets/editor/edit_window/edit_window.nml:472
 "~W~ord" = "~Λ~έξη"
-# navigator/widgets/editor/edit_window/edit_window.nml:455, navigator/widgets/editor/edit_window/edit_window.nml:460, navigator/widgets/editor/edit_window/edit_window.nml:465
+# navigator/widgets/editor/edit_window/edit_window.nml:463, navigator/widgets/editor/edit_window/edit_window.nml:468, navigator/widgets/editor/edit_window/edit_window.nml:473
 "~L~ine" = "~Γ~ραμμή"
-# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:470, navigator/widgets/editor/file_editor/mouse.py:83
 "~C~apitalize" = "Κε~φ~αλαίο πρώτο"
-# navigator/widgets/editor/edit_window/edit_window.nml:467
-"Optio~n~s" = "Επιλ~ο~γές"
-# navigator/widgets/editor/edit_window/edit_window.nml:469
-"~B~ackspace indents" = "Το ~B~ackspace αφαιρεί εσοχή"
-# navigator/widgets/editor/edit_window/edit_window.nml:470
-"Backspace at a line's start goes back to an indent above" = "Το Backspace στην αρχή γραμμής επιστρέφει στην εσοχή μιας γραμμής από πάνω"
-# navigator/widgets/editor/edit_window/edit_window.nml:471
-"AutoB~r~ackets" = "Αυτόματες ~π~αρενθέσεις"
-# navigator/widgets/editor/edit_window/edit_window.nml:472
-"Auto~i~ndent" = "Αυτόματη ~ε~σοχή"
-# navigator/widgets/editor/edit_window/edit_window.nml:473
-"~A~uto wrap" = "Αυτόματη ~α~λλαγή γραμμής"
-# navigator/widgets/editor/edit_window/edit_window.nml:474, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "~Σ~τοίχιση στην αλλαγή"
 # navigator/widgets/editor/edit_window/edit_window.nml:475
-"Widen a wrapped line to the margin" = "Επέκταση της γραμμής που αναδιπλώθηκε ως το περιθώριο"
-# navigator/widgets/editor/edit_window/edit_window.nml:476, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "~Κ~άθετα μπλοκ"
+"Optio~n~s" = "Επιλ~ο~γές"
 # navigator/widgets/editor/edit_window/edit_window.nml:477
-"Mark column blocks instead of line ones" = "Σήμανση μπλοκ στηλών αντί για μπλοκ γραμμών"
-# navigator/widgets/editor/edit_window/edit_window.nml:478, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "~Β~έλτιστο γέμισμα"
+"~B~ackspace indents" = "Το ~B~ackspace αφαιρεί εσοχή"
+# navigator/widgets/editor/edit_window/edit_window.nml:478
+"Backspace at a line's start goes back to an indent above" = "Το Backspace στην αρχή γραμμής επιστρέφει στην εσοχή μιας γραμμής από πάνω"
 # navigator/widgets/editor/edit_window/edit_window.nml:479
-"Write blanks as tabs where they reach a tab stop" = "Εγγραφή κενών ως tab όπου φτάνουν σε στάση tab"
+"AutoB~r~ackets" = "Αυτόματες ~π~αρενθέσεις"
+# navigator/widgets/editor/edit_window/edit_window.nml:480
+"Auto~i~ndent" = "Αυτόματη ~ε~σοχή"
 # navigator/widgets/editor/edit_window/edit_window.nml:481
-"~T~ab characters" = "Χαρακτήρες ~t~ab"
-# navigator/widgets/editor/edit_window/edit_window.nml:482
-"Tab types tab characters, not spaces" = "Το Tab γράφει χαρακτήρες tab, όχι κενά"
-# navigator/widgets/editor/edit_window/edit_window.nml:484
-"Soft ~w~rap" = "Ήπ~ι~α αναδίπλωση"
+"~A~uto wrap" = "Αυτόματη ~α~λλαγή γραμμής"
+# navigator/widgets/editor/edit_window/edit_window.nml:482, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "~Σ~τοίχιση στην αλλαγή"
+# navigator/widgets/editor/edit_window/edit_window.nml:483
+"Widen a wrapped line to the margin" = "Επέκταση της γραμμής που αναδιπλώθηκε ως το περιθώριο"
+# navigator/widgets/editor/edit_window/edit_window.nml:484, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "~Κ~άθετα μπλοκ"
 # navigator/widgets/editor/edit_window/edit_window.nml:485
-"Show long lines wrapped at the edge, the text unchanged" = "Εμφάνιση μεγάλων γραμμών αναδιπλωμένων στην άκρη, το κείμενο αμετάβλητο"
+"Mark column blocks instead of line ones" = "Σήμανση μπλοκ στηλών αντί για μπλοκ γραμμών"
+# navigator/widgets/editor/edit_window/edit_window.nml:486, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "~Β~έλτιστο γέμισμα"
 # navigator/widgets/editor/edit_window/edit_window.nml:487
-"Split ~p~review" = "~Δ~ιαιρεμένη προεπισκόπηση"
-# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/option_items.py:116
-"Show a Markdown or HTML text rendered beside itself" = "Εμφάνιση κειμένου Markdown ή HTML αποδοσμένου δίπλα στον εαυτό του"
+"Write blanks as tabs where they reach a tab stop" = "Εγγραφή κενών ως tab όπου φτάνουν σε στάση tab"
+# navigator/widgets/editor/edit_window/edit_window.nml:489
+"~T~ab characters" = "Χαρακτήρες ~t~ab"
 # navigator/widgets/editor/edit_window/edit_window.nml:490
-"Line ~n~umbers" = "Α~ρ~ιθμοί γραμμών"
-# navigator/widgets/editor/edit_window/edit_window.nml:491
-"Number the lines in a gutter beside the text" = "Αρίθμηση των γραμμών σε μια λωρίδα δίπλα στο κείμενο"
+"Tab types tab characters, not spaces" = "Το Tab γράφει χαρακτήρες tab, όχι κενά"
 # navigator/widgets/editor/edit_window/edit_window.nml:492
-"Current ~l~ine highlight" = "Επισήμανση τρέχουσας ~γ~ραμμής"
+"Soft ~w~rap" = "Ήπ~ι~α αναδίπλωση"
 # navigator/widgets/editor/edit_window/edit_window.nml:493
-"Current ~c~olumn highlight" = "Επισήμανση ~τ~ρέχουσας στήλης"
-# navigator/widgets/editor/edit_window/edit_window.nml:494
-"Syntax ~h~ighlight" = "Επισή~μ~ανση σύνταξης"
-# navigator/widgets/editor/edit_window/edit_window.nml:496
-"Show hi~d~den characters" = "Κρυφοί ~χ~αρακτήρες"
+"Show long lines wrapped at the edge, the text unchanged" = "Εμφάνιση μεγάλων γραμμών αναδιπλωμένων στην άκρη, το κείμενο αμετάβλητο"
+# navigator/widgets/editor/edit_window/edit_window.nml:495
+"Split ~p~review" = "~Δ~ιαιρεμένη προεπισκόπηση"
+# navigator/widgets/editor/edit_window/edit_window.nml:496, navigator/widgets/editor/option_items.py:116
+"Show a Markdown or HTML text rendered beside itself" = "Εμφάνιση κειμένου Markdown ή HTML αποδοσμένου δίπλα στον εαυτό του"
+# navigator/widgets/editor/edit_window/edit_window.nml:498
+"Line ~n~umbers" = "Α~ρ~ιθμοί γραμμών"
+# navigator/widgets/editor/edit_window/edit_window.nml:499
+"Number the lines in a gutter beside the text" = "Αρίθμηση των γραμμών σε μια λωρίδα δίπλα στο κείμενο"
 # navigator/widgets/editor/edit_window/edit_window.nml:501
+"Lan~g~uage server" = "Διακ~ο~μιστής γλώσσας"
+# navigator/widgets/editor/edit_window/edit_window.nml:502
+"Open the text on the language server lsp.ini names for it" = "Άνοιγμα του κειμένου στον διακομιστή γλώσσας που ορίζει γι' αυτό το lsp.ini"
+# navigator/widgets/editor/edit_window/edit_window.nml:503
+"Current ~l~ine highlight" = "Επισήμανση τρέχουσας ~γ~ραμμής"
+# navigator/widgets/editor/edit_window/edit_window.nml:504
+"Current ~c~olumn highlight" = "Επισήμανση ~τ~ρέχουσας στήλης"
+# navigator/widgets/editor/edit_window/edit_window.nml:505
+"Syntax ~h~ighlight" = "Επισή~μ~ανση σύνταξης"
+# navigator/widgets/editor/edit_window/edit_window.nml:507
+"Show hi~d~den characters" = "Κρυφοί ~χ~αρακτήρες"
+# navigator/widgets/editor/edit_window/edit_window.nml:512
 "File t~y~pe" = "~Τ~ύπος αρχείου"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Αντικατάσταση"
@@ -1789,7 +1805,7 @@ flag = "GR"
 "1~0~ minutes" = "1~0~ λεπτά"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "~Κ~λήση με το ποντίκι"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1481, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
 "Settings" = "Ρυθμίσεις"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Ο εσωτερικός επεξεργαστής και προβολέας, το πρόχειρο, προσωρινά αρχεία, αποτυχίες και πρόσβαση root"
@@ -2207,7 +2223,7 @@ flag = "GR"
 "Pro~j~ects" = "Έργα"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Άνοιγμα φακέλου ως έργο: το δέντρο του, και τα αρχεία του σε καρτέλες"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:603
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
 "~L~ist..." = "Λί~σ~τα..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Τα έργα που ανοίχτηκαν πριν, πρώτα τα νεότερα"
@@ -2557,67 +2573,71 @@ flag = "GR"
 "Macro file e~d~it..." = "Επεξεργασία αρχείου ~μ~ακροεντολών..."
 # navigator/widgets/shell/main_menu/main_menu.nml:546
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Επεξεργασία του macros.ini: οι μακροεντολές του επεξεργαστή, που προσφέρει το Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:547
-"~G~lobal menu definition..." = "Ορισμός ~κ~αθολικού μενού..."
-# navigator/widgets/shell/main_menu/main_menu.nml:549
-"Edit the F2 user menu used everywhere" = "Επεξεργασία του μενού χρήστη F2 που χρησιμοποιείται παντού"
+# navigator/widgets/shell/main_menu/main_menu.nml:548
+"Lang~u~age servers file edit..." = "Επεξεργασία αρχείου διακομιστών γ~λ~ώσσας..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Local ~m~enu definition..." = "Ορισμός ~τ~οπικού μενού..."
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Edit this directory's own F2 user menu" = "Επεξεργασία του δικού του μενού χρήστη F2 αυτού του καταλόγου"
+"Edit lsp.ini: which language server the editor uses for which file" = "Επεξεργασία του lsp.ini: ποιον διακομιστή γλώσσας χρησιμοποιεί ο επεξεργαστής για ποιο αρχείο"
+# navigator/widgets/shell/main_menu/main_menu.nml:551
+"~G~lobal menu definition..." = "Ορισμός ~κ~αθολικού μενού..."
 # navigator/widgets/shell/main_menu/main_menu.nml:553
-"~V~iewers..." = "Πρ~ο~βολείς..."
-# navigator/widgets/shell/main_menu/main_menu.nml:555
-"Edit viewers.ini: the external viewer for each kind of file" = "Επεξεργασία του viewers.ini: ο εξωτερικός προβολέας για κάθε είδος αρχείου"
+"Edit the F2 user menu used everywhere" = "Επεξεργασία του μενού χρήστη F2 που χρησιμοποιείται παντού"
+# navigator/widgets/shell/main_menu/main_menu.nml:554
+"Local ~m~enu definition..." = "Ορισμός ~τ~οπικού μενού..."
 # navigator/widgets/shell/main_menu/main_menu.nml:556
-"~E~ditors..." = "Επεξερ~γ~αστές..."
-# navigator/widgets/shell/main_menu/main_menu.nml:558
-"Edit editors.ini: the external editor for each kind of file" = "Επεξεργασία του editors.ini: ο εξωτερικός επεξεργαστής για κάθε είδος αρχείου"
+"Edit this directory's own F2 user menu" = "Επεξεργασία του δικού του μενού χρήστη F2 αυτού του καταλόγου"
+# navigator/widgets/shell/main_menu/main_menu.nml:557
+"~V~iewers..." = "Πρ~ο~βολείς..."
+# navigator/widgets/shell/main_menu/main_menu.nml:559
+"Edit viewers.ini: the external viewer for each kind of file" = "Επεξεργασία του viewers.ini: ο εξωτερικός προβολέας για κάθε είδος αρχείου"
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~S~ave desktop" = "Αποθήκευση ~ε~πιφάνειας"
+"~E~ditors..." = "Επεξερ~γ~αστές..."
 # navigator/widgets/shell/main_menu/main_menu.nml:562
+"Edit editors.ini: the external editor for each kind of file" = "Επεξεργασία του editors.ini: ο εξωτερικός επεξεργαστής για κάθε είδος αρχείου"
+# navigator/widgets/shell/main_menu/main_menu.nml:564
+"~S~ave desktop" = "Αποθήκευση ~ε~πιφάνειας"
+# navigator/widgets/shell/main_menu/main_menu.nml:566
 "Keep the open windows, to have them back later" = "Διατήρηση των ανοιχτών παραθύρων, για να επιστρέψουν αργότερα"
-# navigator/widgets/shell/main_menu/main_menu.nml:563
-"~L~oad desktop" = "Φόρτ~ω~ση επιφάνειας"
-# navigator/widgets/shell/main_menu/main_menu.nml:565
-"Replace these windows with the ones last saved" = "Αντικατάσταση αυτών των παραθύρων με τα τελευταία αποθηκευμένα"
 # navigator/widgets/shell/main_menu/main_menu.nml:567
-"C~o~lors..." = "~Χ~ρώματα..."
+"~L~oad desktop" = "Φόρτ~ω~ση επιφάνειας"
 # navigator/widgets/shell/main_menu/main_menu.nml:569
-"S~t~ore palette" = "Αποθήκε~υ~ση παλέτας"
+"Replace these windows with the ones last saved" = "Αντικατάσταση αυτών των παραθύρων με τα τελευταία αποθηκευμένα"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"Save the colours as a theme of your own" = "Αποθήκευση των χρωμάτων ως δικό σας θέμα"
-# navigator/widgets/shell/main_menu/main_menu.nml:572
-"Lo~a~d palette" = "~Φ~όρτωση παλέτας"
-# navigator/widgets/shell/main_menu/main_menu.nml:574
-"Use colours saved in a file" = "Χρήση χρωμάτων αποθηκευμένων σε αρχείο"
+"C~o~lors..." = "~Χ~ρώματα..."
+# navigator/widgets/shell/main_menu/main_menu.nml:573
+"S~t~ore palette" = "Αποθήκε~υ~ση παλέτας"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"~W~indow" = "~Π~αράθυρο"
+"Save the colours as a theme of your own" = "Αποθήκευση των χρωμάτων ως δικό σας θέμα"
+# navigator/widgets/shell/main_menu/main_menu.nml:576
+"Lo~a~d palette" = "~Φ~όρτωση παλέτας"
 # navigator/widgets/shell/main_menu/main_menu.nml:578
-"Arrange, switch between and close windows" = "Διάταξη, εναλλαγή και κλείσιμο παραθύρων"
+"Use colours saved in a file" = "Χρήση χρωμάτων αποθηκευμένων σε αρχείο"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
+"~W~indow" = "~Π~αράθυρο"
+# navigator/widgets/shell/main_menu/main_menu.nml:582
+"Arrange, switch between and close windows" = "Διάταξη, εναλλαγή και κλείσιμο παραθύρων"
+# navigator/widgets/shell/main_menu/main_menu.nml:583
 "~T~ile" = "Π~α~ράθεση"
-# navigator/widgets/shell/main_menu/main_menu.nml:581
+# navigator/widgets/shell/main_menu/main_menu.nml:585
 "C~a~scade" = "~Δ~ιαδοχή"
-# navigator/widgets/shell/main_menu/main_menu.nml:587
-"Open another window on this editor's text" = "Άνοιγμα ενός ακόμη παραθύρου στο κείμενο αυτού του επεξεργαστή"
-# navigator/widgets/shell/main_menu/main_menu.nml:588
-"Cl~o~se all" = "Κλείσιμο ό~λ~ων"
 # navigator/widgets/shell/main_menu/main_menu.nml:591
+"Open another window on this editor's text" = "Άνοιγμα ενός ακόμη παραθύρου στο κείμενο αυτού του επεξεργαστή"
+# navigator/widgets/shell/main_menu/main_menu.nml:592
+"Cl~o~se all" = "Κλείσιμο ό~λ~ων"
+# navigator/widgets/shell/main_menu/main_menu.nml:595
 "~S~ize/Move" = "~Μ~έγεθος/μετακίνηση"
-# navigator/widgets/shell/main_menu/main_menu.nml:593
+# navigator/widgets/shell/main_menu/main_menu.nml:597
 "Move and size the window with the keyboard" = "Μετακίνηση και αλλαγή μεγέθους του παραθύρου με το πληκτρολόγιο"
-# navigator/widgets/shell/main_menu/main_menu.nml:594
-"~Z~oom" = "Μεγέ~θ~υνση"
-# navigator/widgets/shell/main_menu/main_menu.nml:596
-"~N~ext" = "~Ε~πόμενο"
 # navigator/widgets/shell/main_menu/main_menu.nml:598
+"~Z~oom" = "Μεγέ~θ~υνση"
+# navigator/widgets/shell/main_menu/main_menu.nml:600
+"~N~ext" = "~Ε~πόμενο"
+# navigator/widgets/shell/main_menu/main_menu.nml:602
 "~P~revious" = "Π~ρ~οηγούμενο"
-# navigator/widgets/shell/main_menu/main_menu.nml:605
-"All the windows, to switch to one or close it" = "Όλα τα παράθυρα, για μετάβαση σε ένα ή κλείσιμό του"
-# navigator/widgets/shell/main_menu/main_menu.nml:607
-"~B~ackground operation..." = "Λειτουργία στο ~π~αρασκήνιο..."
 # navigator/widgets/shell/main_menu/main_menu.nml:609
+"All the windows, to switch to one or close it" = "Όλα τα παράθυρα, για μετάβαση σε ένα ή κλείσιμό του"
+# navigator/widgets/shell/main_menu/main_menu.nml:611
+"~B~ackground operation..." = "Λειτουργία στο ~π~αρασκήνιο..."
+# navigator/widgets/shell/main_menu/main_menu.nml:613
 "Bring back the progress box of a copy or an erase running in the background" = "Επαναφορά του πλαισίου προόδου μιας αντιγραφής ή διαγραφής που τρέχει στο παρασκήνιο"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Παράμετροι μενού"
@@ -2997,25 +3017,25 @@ flag = "GR"
 "~F~irst row is a header" = "~Π~ρώτη γραμμή κεφαλίδα"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~x~"
-# navigator/__main__.py:751
+# navigator/__main__.py:758
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Το πρόχειρο της επιφάνειας εργασίας δεν διαβάστηκε, γι' αυτό ο Navigator επικόλλησε το δικό του τελευταίο αντίγραφο. Εγκαταστήστε xclip ή xsel (X11), ή wl-clipboard (Wayland), για κοινό πρόχειρο με άλλα προγράμματα."
-# navigator/__main__.py:553, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
 "A program in the console has the keys" = "Ένα πρόγραμμα στην κονσόλα έχει τα πλήκτρα"
-# navigator/__main__.py:555
+# navigator/__main__.py:562
 "The console is over the windows: Alt-X is the program's" = "Η κονσόλα είναι πάνω από τα παράθυρα: το Alt-X ανήκει στο πρόγραμμα"
-# navigator/__main__.py:667
+# navigator/__main__.py:674
 "{n} operation is running in the background. Stop it and quit?" = ["{n} λειτουργία τρέχει στο παρασκήνιο. Διακοπή και έξοδος;", "{n} λειτουργίες τρέχουν στο παρασκήνιο. Διακοπή και έξοδος;"]
 # navigator/__main__.py:220
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "Μέσα στο tmux ο Navigator δεν μπορεί να απενεργοποιήσει τον χειρισμό κειμένου από δεξιά προς αριστερά του τερματικού. Αν τα εβραϊκά ή αραβικά διαβάζονται ανάποδα, απενεργοποιήστε τον στις ρυθμίσεις του τερματικού."
-# navigator/__main__.py:558
+# navigator/__main__.py:565
 "The command line is hidden" = "Η γραμμή εντολών είναι κρυφή"
-# navigator/__main__.py:561, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
 "The editor has the keys" = "Ο επεξεργαστής έχει τα πλήκτρα"
 # navigator/__main__.py:222
 "Right-to-left text" = "Κείμενο από δεξιά προς αριστερά"
-# navigator/__main__.py:1154
+# navigator/__main__.py:1161
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: {n} βήμα καθαρισμού απέτυχε κατά την έξοδο· δείτε {log}", "nav: {n} βήματα καθαρισμού απέτυχαν κατά την έξοδο· δείτε {log}"]
-# navigator/__main__.py:756
+# navigator/__main__.py:763
 "Clipboard" = "Πρόχειρο"
 # navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
 "Cannot edit file" = "Δεν είναι δυνατή η επεξεργασία του αρχείου"
@@ -3691,49 +3711,49 @@ flag = "GR"
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "Επιλογές > Διαμόρφωση > Επιβεβαιώσεις (dlgConfirmations του DN)"
 # navigator/settings.py:536
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "Επιλογές > Διαμόρφωση > Επεξεργαστής/προβολέας -- ο επεξεργαστής (dlgEditorDefaults του DN)"
-# navigator/settings.py:620
+# navigator/settings.py:627
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "Επιλογές > Διαμόρφωση > Επεξεργαστής/προβολέας -- ο προβολέας (dlgEditorDefaults του DN)"
-# navigator/settings.py:706
+# navigator/settings.py:713
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "Επιλογές > Διαχειριστής αρχείων > Ρύθμιση (dlgFMSetup του DN)"
-# navigator/settings.py:794
+# navigator/settings.py:801
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "Επιλογές > Διαχειριστής αρχείων > Προεπιλογές νέου Διαχειριστή (dlgFMDefaults του DN)"
-# navigator/settings.py:848
+# navigator/settings.py:855
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "Επιλογές > Διαχειριστής αρχείων > Πλαίσιο πληροφοριών (dlgDriveInfoSetup του DN)"
-# navigator/settings.py:887
+# navigator/settings.py:894
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "Επιλογές > Διαχειριστής αρχείων > Προεπιλογές στηλών (dlgColumnsDefaults του DN)"
-# navigator/settings.py:935
+# navigator/settings.py:942
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "Επιλογές > Διαχειριστής αρχείων > Ομάδες επισήμανσης (dlgHighlightGroups του DN)"
-# navigator/settings.py:950
+# navigator/settings.py:957
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "Επιλογές > Διαμόρφωση > Προφυλάξεις οθόνης (TSaversDialog του DN)"
-# navigator/settings.py:982
+# navigator/settings.py:989
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "Επιλογές > Διαμόρφωση > Ρυθμίσεις χώρας (dlgCountrySetup του DN)"
-# navigator/settings.py:1033
+# navigator/settings.py:1040
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > Παιχνίδι > Ρύθμιση (dlgGameSetup του DN)"
-# navigator/settings.py:1049
+# navigator/settings.py:1056
 "Utilities > Calculator (not DN's)" = "Εργαλεία > Αριθμομηχανή (όχι του DN)"
-# navigator/settings.py:1070
+# navigator/settings.py:1077
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "Αρχείο > Κωδικοποίηση UU / Αποκωδικοποίηση UU (dlgUUEncode, dlgUUDecode του DN)"
-# navigator/settings.py:1098
+# navigator/settings.py:1105
 "File > Split/combine (DN's dlgSplitFile)" = "Αρχείο > Διαίρεση/συνένωση (dlgSplitFile του DN)"
-# navigator/settings.py:1109
+# navigator/settings.py:1116
 "Make list file, Alt+L (DN's dlgMakeList)" = "Δημιουργία αρχείου λίστας, Alt+L (dlgMakeList του DN)"
-# navigator/settings.py:1120
+# navigator/settings.py:1127
 "File > Checksums > Calculate (not DN's)" = "Αρχείο > Αθροίσματα ελέγχου > Υπολογισμός (όχι του DN)"
-# navigator/settings.py:1135
+# navigator/settings.py:1142
 "File > Encoding > Convert text (not DN's)" = "Αρχείο > Κωδικοποίηση > Μετατροπή κειμένου (όχι του DN)"
-# navigator/settings.py:1157
+# navigator/settings.py:1164
 "File > Encryption (not DN's)" = "Αρχείο > Κρυπτογράφηση (όχι του DN)"
-# navigator/settings.py:1177
+# navigator/settings.py:1184
 "Panel > Compare directories > Synchronize (not DN's)" = "Πλαίσιο > Σύγκριση καταλόγων > Συγχρονισμός (όχι του DN)"
-# navigator/settings.py:1195
+# navigator/settings.py:1202
 "Utilities > Process list (not DN's)" = "Εργαλεία > Λίστα διεργασιών (όχι του DN)"
-# navigator/settings.py:1205
+# navigator/settings.py:1212
 "Utilities > Services (not DN's)" = "Εργαλεία > Υπηρεσίες (όχι του DN)"
-# navigator/settings.py:1223
+# navigator/settings.py:1230
 "Utilities > System monitor (not DN's)" = "Εργαλεία > Παρακολούθηση συστήματος (όχι του DN)"
-# navigator/settings.py:1235
+# navigator/settings.py:1242
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Επιλογές > Διαμόρφωση > Επικοινωνίες (cmSetupModem του DN)"
-# navigator/settings.py:1474
+# navigator/settings.py:1481
 "Settings could not be saved to {path}: {error}. They stay for this session." = "Οι ρυθμίσεις δεν αποθηκεύτηκαν στο {path}: {error}. Ισχύουν για αυτή τη συνεδρία."
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "Οι αλλαγές στο {name} δεν γράφτηκαν: {error}"
@@ -3971,7 +3991,7 @@ flag = "GR"
 "{names} changed there since it was fetched. Overwrite it?" = "Το {names} άλλαξε εκεί από τότε που λήφθηκε. Αντικατάσταση;"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "Το {name} άλλαξε. Να αποσταλεί πίσω στο {place};"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1309 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
 "Warning" = "Προειδοποίηση"
 # navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
 "Cannot write {path}: {error}" = "Δεν είναι δυνατή η εγγραφή του {path}: {error}"
@@ -4131,15 +4151,23 @@ flag = "GR"
 "Save all" = "Αποθ.όλα"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Δέντρο έργου"
+# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:135
+"Language server" = "Διακομιστής γλώσσας"
+# navigator/widgets/editor/commands.py:792
+"Next problem" = "Επόμενο πρόβλημα"
+# navigator/widgets/editor/commands.py:799
+"Previous problem" = "Προηγούμενο πρόβλημα"
+# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:214, navigator/widgets/editor/file_editor/language.py:219
+"Problems" = "Προβλήματα"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "Το {char} (U+{code:04X}) στη γραμμή {line} δεν μπορεί να γραφτεί σε {encoding}"
 # navigator/widgets/editor/edit_window/edit_window.py:571
 "Not for SmartPad" = "Όχι για το SmartPad"
 # navigator/widgets/editor/edit_window/edit_window.py:573
 "Only for Markdown and HTML files" = "Μόνο για αρχεία Markdown και HTML"
-# navigator/widgets/editor/edit_window/edit_window.py:1307
+# navigator/widgets/editor/edit_window/edit_window.py:1310
 "Untitled" = "Χωρίς τίτλο"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:810
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:840
 "No block is marked" = "Κανένα μπλοκ δεν είναι σημειωμένο"
 # navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "Αντιγραφή μπλοκ σε"
@@ -4181,7 +4209,7 @@ flag = "GR"
 "Cannot open {path}: {error}" = "Δεν είναι δυνατό το άνοιγμα του {path}: {error}"
 # navigator/widgets/editor/edit_window/edit_window.py:793
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "Το αρχείο {name}\nείναι μόνο για ανάγνωση.\nΝα τροποποιηθεί παρ' όλα αυτά;"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1313
 "File {name} was modified. Save?" = "Το αρχείο {name} τροποποιήθηκε. Αποθήκευση;"
 # navigator/widgets/editor/edit_window/edit_window.py:396
 "Save file {name}?" = "Αποθήκευση του αρχείου {name};"
@@ -4193,36 +4221,40 @@ flag = "GR"
 "macros.ini has no macro for this file" = "Το macros.ini δεν έχει μακροεντολή για αυτό το αρχείο"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "Δεν είναι εντολή του επεξεργαστή: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:839
+# navigator/widgets/editor/file_editor/file_editor.py:869
 "Not with soft wrap" = "Όχι με ήπια αναδίπλωση"
-# navigator/widgets/editor/file_editor/file_editor.py:841
+# navigator/widgets/editor/file_editor/file_editor.py:871
 "Not with column blocks" = "Όχι με μπλοκ στηλών"
-# navigator/widgets/editor/file_editor/file_editor.py:725
+# navigator/widgets/editor/file_editor/file_editor.py:751
 "no file name" = "χωρίς όνομα αρχείου"
-# navigator/widgets/editor/file_editor/file_editor.py:813, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:843, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "Τίποτα για αναίρεση"
-# navigator/widgets/editor/file_editor/file_editor.py:816
+# navigator/widgets/editor/file_editor/file_editor.py:846
 "Nothing to redo" = "Τίποτα για επανάληψη"
-# navigator/widgets/editor/file_editor/file_editor.py:829
+# navigator/widgets/editor/file_editor/file_editor.py:859
 "The clipboard is empty" = "Το πρόχειρο είναι κενό"
-# navigator/widgets/editor/file_editor/file_editor.py:836
+# navigator/widgets/editor/file_editor/file_editor.py:866
 "The text is empty" = "Το κείμενο είναι κενό"
-# navigator/widgets/editor/file_editor/file_editor.py:844
+# navigator/widgets/editor/file_editor/file_editor.py:874
+"The language server has reported no problems" = "Ο διακομιστής γλώσσας δεν έχει αναφέρει προβλήματα"
+# navigator/widgets/editor/file_editor/file_editor.py:877
 "Line format works on line blocks" = "Η μορφή γραμμής λειτουργεί σε μπλοκ γραμμών"
-# navigator/widgets/editor/file_editor/file_editor.py:1049
+# navigator/widgets/editor/file_editor/file_editor.py:1098
 "Line and column: a click goes to a line" = "Γραμμή και στήλη: ένα κλικ πηγαίνει σε γραμμή"
-# navigator/widgets/editor/file_editor/file_editor.py:1050
+# navigator/widgets/editor/file_editor/file_editor.py:1099
 "The character's code: a click opens the character table" = "Ο κωδικός του χαρακτήρα: ένα κλικ ανοίγει τον πίνακα χαρακτήρων"
-# navigator/widgets/editor/file_editor/file_editor.py:1051
+# navigator/widgets/editor/file_editor/file_editor.py:1100
 "Vertical blocks: a click makes them stream blocks" = "Κάθετα μπλοκ: ένα κλικ τα κάνει μπλοκ ροής"
-# navigator/widgets/editor/file_editor/file_editor.py:1052
+# navigator/widgets/editor/file_editor/file_editor.py:1101
 "Stream blocks: a click makes them vertical" = "Μπλοκ ροής: ένα κλικ τα κάνει κάθετα"
-# navigator/widgets/editor/file_editor/file_editor.py:1107
+# navigator/widgets/editor/file_editor/file_editor.py:1156
 "Line endings: a click makes them the next kind, a right click offers them all" = "Τερματισμοί γραμμής: ένα κλικ τους αλλάζει στο επόμενο είδος, δεξί κλικ τους προσφέρει όλους"
-# navigator/widgets/editor/file_editor/file_editor.py:1109
+# navigator/widgets/editor/file_editor/file_editor.py:1158
 "Encoding: a click reopens or saves the text in another" = "Κωδικοποίηση: ένα κλικ ξανανοίγει ή αποθηκεύει το κείμενο σε άλλη"
-# navigator/widgets/editor/file_editor/file_editor.py:820
+# navigator/widgets/editor/file_editor/file_editor.py:850
 "Marker {n} is not placed" = "Το σημάδι {n} δεν έχει τοποθετηθεί"
+# navigator/widgets/editor/file_editor/language.py:107
+"The language server {name} could not be started: {why}" = "Ο διακομιστής γλώσσας {name} δεν ήταν δυνατό να ξεκινήσει: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Το κείμενο έχει χαρακτήρες που δεν μπορεί να γράψει το {encoding}, οπότε δεν έχει byte για νέα ανάγνωση."
 # navigator/widgets/editor/file_editor/line_format.py:72
@@ -5444,48 +5476,50 @@ flag = "GR"
 # navigator/widgets/shell/commands.py:861
 "Highlight File" = "Αρχείο επισήμανσης"
 # navigator/widgets/shell/commands.py:869
+"Language Servers File" = "Αρχείο διακομιστών γλώσσας"
+# navigator/widgets/shell/commands.py:877
 "Macro File" = "Αρχείο μακροεντολών"
-# navigator/widgets/shell/commands.py:875
+# navigator/widgets/shell/commands.py:883
 "Viewers" = "Προβολείς"
-# navigator/widgets/shell/commands.py:881
+# navigator/widgets/shell/commands.py:889
 "Editors" = "Επεξεργαστές"
-# navigator/widgets/shell/commands.py:899
+# navigator/widgets/shell/commands.py:907
 "Panel Defaults" = "Προεπιλογές πλαισίων"
-# navigator/widgets/shell/commands.py:909
+# navigator/widgets/shell/commands.py:917
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:921
-"Term" = "Τερμ"
 # navigator/widgets/shell/commands.py:929
+"Term" = "Τερμ"
+# navigator/widgets/shell/commands.py:937
 "Docker shell" = "Κέλυφος Docker"
-# navigator/widgets/shell/commands.py:936
-"Podman shell" = "Κέλυφος Podman"
 # navigator/widgets/shell/commands.py:944
+"Podman shell" = "Κέλυφος Podman"
+# navigator/widgets/shell/commands.py:952
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:953
+# navigator/widgets/shell/commands.py:961
 "Docker" = "Docker"
-# navigator/widgets/shell/commands.py:960
+# navigator/widgets/shell/commands.py:968
 "Podman" = "Podman"
-# navigator/widgets/shell/commands.py:969, navigator/lib/drives/base.py
+# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:979
+# navigator/widgets/shell/commands.py:987
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:988
+# navigator/widgets/shell/commands.py:996
 "Discon" = "Αποσυν"
-# navigator/widgets/shell/commands.py:997
+# navigator/widgets/shell/commands.py:1005
 "Unroot" = "Unroot"
-# navigator/widgets/shell/commands.py:1006
+# navigator/widgets/shell/commands.py:1014
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1021
-"Comms" = "Επικ"
 # navigator/widgets/shell/commands.py:1029
+"Comms" = "Επικ"
+# navigator/widgets/shell/commands.py:1037
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1038
+# navigator/widgets/shell/commands.py:1046
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1050
-"GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1058
+"GVfs" = "GVfs"
+# navigator/widgets/shell/commands.py:1066
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1069
+# navigator/widgets/shell/commands.py:1077
 "Backgr" = "Παρασκ"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Κέλυφος root: οι εντολές τρέχουν ως root ώσπου να κλείσει η πρόσβαση root"
@@ -6643,6 +6677,8 @@ flag = "GR"
 "A new editor numbers its lines in a gutter" = "Ένας νέος επεξεργαστής αριθμεί τις γραμμές του σε λωρίδα"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Ένας νέος επεξεργαστής δείχνει μεγάλες γραμμές αναδιπλωμένες στην άκρη του, το κείμενο αμετάβλητο"
+# navigator/settings.py
+"A new editor opens its text on the language server lsp.ini names for it" = "Ένας νέος επεξεργαστής ανοίγει το κείμενό του στον διακομιστή γλώσσας που ορίζει γι' αυτό το lsp.ini"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Πώς διαβάζει ο επεξεργαστής ένα αρχείο που δεν είναι UTF-8: το utf-8 κρατά τα byte του, ή μια κωδικοσελίδα"
 # navigator/settings.py

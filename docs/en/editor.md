@@ -156,6 +156,44 @@ left it.
 
 ![The editor on a Markdown file: the text on the left, the same notes rendered on the right](shots/editor-preview.svg)
 
+## Language servers
+
+A language server is a program that understands one language -- Python, C, Rust, Go, TypeScript and others -- and
+says what is wrong with a text while it is being written. With *Editor > Options > Language server* on, the editor
+opens the text on the server for its kind of file, sends it what you type, and underlines what the server reports.
+With *Line numbers* on, a mark beside the number shows the line: an error, a warning, or a note.
+
+| Key | What it does |
+|---|---|
+| `Alt+Down` | Go to the next problem, round to the first; its message shows in passing |
+| `Alt+Up` | Go to the one before |
+| *Editor > Search > Problems...* | All of them in a box; choose one to go to it |
+
+Resting the mouse on an underlined word shows its message too.
+
+The option is off for a new editor; `language_servers = yes` in `navigator.ini`'s `[editor]` section turns it on for
+every one. Which server runs for which file is `lsp.ini`, beside `navigator.ini`, which *Options > Language
+servers file edit* opens:
+
+```ini
+[*.py;*.pyi]
+command = pylsp
+language = python
+roots = pyproject.toml;setup.py;.git
+```
+
+- Each section is a [file mask](panels.md#file-masks); the first that matches the file chooses the server.
+- `command` is the server's command line. Empty, or `none`, means no server for those files.
+- `language` is the language's name as servers know it.
+- `roots` names the files or folders that mark a project's top folder, looked for from the file's folder up. A
+  server is started once for each project and shared by every file in it, and stopped a minute after its last file
+  is closed.
+
+The file lists the usual servers: `pylsp`, `clangd`, `rust-analyzer`, `gopls`, `typescript-language-server`,
+`bash-language-server`, `lua-language-server` and `jdtls`. They are not part of Navigator: install the ones you
+want. One that is not installed is said once, when a file first asks for it. Only files on the disk are opened on
+a server; a file on a remote drive or in an archive is edited as before.
+
 ## Projects
 
 ![A project: its folder's tree on the left, two files in tabs, and the second one's text](shots/project.svg)

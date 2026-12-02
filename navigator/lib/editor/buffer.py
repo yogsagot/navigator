@@ -98,6 +98,10 @@ class EditBuffer:
         #: The view whose edit the listeners are hearing now -- set by it just
         #: before it edits, so the others know the edit is not theirs.
         self.editing: Any = None
+        #: The text open on a language server
+        #: (:class:`navigator.lib.editor.lsp.sync.TextSync`), shared by its
+        #: views as the undo history is, or None.
+        self.language: Any = None
 
     # -- grouping ----------------------------------------------------------------
 

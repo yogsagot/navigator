@@ -1,0 +1,424 @@
+"""The editor's language servers (not DN's): ``navigator.lib.editor.lsp`` and what the editor does with it.
+
+The server is ``tests/lsp_fake_server.py``: every ``XXX`` an error, every
+``TODO`` a warning, reported with the text's version after each change.
+"""
+
+from __future__ import annotations
+
+import asyncio
+import json
+import sys
+from pathlib import Path
+
+import pytest
+
+from conftest import IDLE, FakeTerminal, Until, run_app
+from navkit.events import KeyEvent
+
+from navigator.__main__ import Navigator
+from navigator.lib.config import associations
+from navigator.lib.config.file_history import open_editor
+from navigator.lib.editor.buffer import EditBuffer
+from navigator.lib.editor.document import Document, Pos
+from navigator.lib.editor.lsp import config, protocol, servers
+from navigator.lib.editor.lsp.config import ServerSpec
+from navigator.lib.editor.lsp.sync import ERROR, WARNING, Problem, TextSync
+from navigator.settings import SETTINGS
+from navigator.widgets.editor.commands import NextProblem, ShowProblems
+
+FAKE = Path(__file__).with_name("lsp_fake_server.py")
+
+
+@pytest.fixture(autouse=True)
+def _no_servers_left():
+    servers.forget()
+    yield
+    servers.forget()
+
+
+@pytest.fixture
+def log(tmp_path, monkeypatch) -> Path:
+    path = tmp_path / "lsp.log"
+    monkeypatch.setenv("FAKE_LSP_LOG", str(path))
+    return path
+
+
+def sent(log: Path) -> list[dict]:
+    if not log.exists():
+        return []
+    return [json.loads(line) for line in log.read_text().splitlines()]
+
+
+def methods(log: Path) -> list[str]:
+    return [message.get("method", "") for message in sent(log)]
+
+
+def spec(**changes) -> ServerSpec:
+    values = dict(mask="*.py", command=(sys.executable, str(FAKE)), language="python")
+    values.update(changes)
+    return ServerSpec(**values)
+
+
+# -- the wire -------------------------------------------------------------------------
+
+
+def test_messages_are_framed_and_read_back_however_the_bytes_are_cut():
+    data = protocol.encode({"id": 1, "result": "é"}) + protocol.encode({"method": "x"})
+    reader = protocol.Reader()
+    found = []
+    for byte in data:
+        found += reader.feed(bytes([byte]))
+    assert found == [{"id": 1, "result": "é"}, {"method": "x"}]
+
+
+def test_a_body_that_is_not_json_is_skipped_by_its_length():
+    reader = protocol.Reader()
+    junk = b"Content-Length: 3\r\n\r\n{{{"
+    assert reader.feed(junk + protocol.encode({"ok": True})) == [{"ok": True}]
+
+
+@pytest.mark.parametrize("encoding, expected", [("utf-32", 3), ("utf-16", 4), ("utf-8", 8)])
+def test_a_place_is_counted_as_the_server_counts(encoding, expected):
+    line = "€😀 TODO"
+    assert protocol.to_character(line, 3, encoding) == expected
+    assert protocol.from_character(line, expected, encoding) == 3
+
+
+def test_a_byte_that_was_not_utf8_is_one_replacement_character():
+    line = "a\udcffb"
+    assert protocol.clean(line) == "a�b"
+    assert protocol.to_character(line, 2, "utf-8") == 4  # U+FFFD is three bytes
+    assert protocol.from_character(line, 4, "utf-8") == 2
+
+
+def test_a_path_round_trips_as_a_file_uri(tmp_path):
+    path = tmp_path / "a dir" / "x#1.py"
+    uri = protocol.uri_of(path)
+    assert uri.startswith("file:///") and " " not in uri and "#" not in uri
+    assert protocol.path_of(uri) == path
+    assert protocol.path_of("untitled:x") is None
+
+
+# -- lsp.ini --------------------------------------------------------------------------
+
+
+def test_the_first_mask_that_takes_the_name_wins_and_none_means_no_server():
+    specs = config.parse("""
+[*.py]
+command = pylsp --verbose
+[*.txt]
+command = none
+[*]
+command = catch-all
+roots = Makefile; .git
+""")
+    assert config.matching(specs, "A.PY").command == ("pylsp", "--verbose")
+    assert config.matching(specs, "A.PY").language == "py"
+    assert config.matching(specs, "notes.txt") is None
+    assert config.matching(specs, "x.c").roots == ("Makefile", ".git")
+
+
+def test_the_template_names_a_server_for_python_and_is_seeded(tmp_path):
+    assert config.matching(config.default_specs(), "x.py").command == ("pylsp",)
+    assert config.matching(config.default_specs(), "x.py").language == "python"
+    assert associations.seed(associations.LSP)
+    assert associations.path_of(associations.LSP).read_text() == associations.TEMPLATES[associations.LSP]
+
+
+def test_the_root_is_the_nearest_directory_with_a_marker(tmp_path):
+    (tmp_path / "proj" / "pkg").mkdir(parents=True)
+    (tmp_path / "proj" / "pyproject.toml").write_text("")
+    file = tmp_path / "proj" / "pkg" / "m.py"
+    assert config.root_for(file, spec(roots=("pyproject.toml",))) == tmp_path / "proj"
+    assert config.root_for(file, spec(roots=("nothing-here",))) == tmp_path / "proj" / "pkg"
+
+
+# -- a text on a server ---------------------------------------------------------------
+
+
+def test_problems_arrive_follow_edits_and_a_stale_report_is_dropped(tmp_path, log):
+    seen = {}
+
+    async def main():
+        client = servers.client_for(spec(), tmp_path)
+        buffer = EditBuffer(Document.from_bytes("a = 1\nb = XXX\n€😀 TODO\n".encode()))
+        sync = TextSync(client, buffer, tmp_path / "m.py", "python")
+        buffer.language = sync
+        sync.open()
+        assert await client.wait_started()
+        for _ in range(100):
+            if sync.problems:
+                break
+            await asyncio.sleep(0.02)
+        seen["first"] = sync.problems
+        buffer.begin((0, 0))
+        buffer.insert(Pos(1, 0), "zz")
+        buffer.end()
+        seen["shifted"] = sync.problems
+        # A report on the text before the edit is not this text's.
+        sync.published({"uri": sync.uri, "version": sync.version - 1, "diagnostics": []})
+        seen["kept"] = sync.problems
+        sync.flush()
+        sync.saved()
+        await asyncio.sleep(0.3)
+        sync.close()
+        await servers.shutdown()
+
+    asyncio.run(main())
+    first = seen["first"]
+    assert [(p.start, p.end, p.severity) for p in first] == [
+        (Pos(1, 4), Pos(1, 7), ERROR),
+        (Pos(2, 3), Pos(2, 7), WARNING),  # UTF-16's four units are three characters
+    ]
+    assert seen["shifted"][0].start == Pos(1, 6)
+    assert seen["kept"] == seen["shifted"]
+    names = methods(log)
+    assert names[:3] == ["initialize", "initialized", "textDocument/didOpen"]
+    assert "textDocument/didChange" in names and "textDocument/didSave" in names
+    assert names[-3:] == ["textDocument/didClose", "shutdown", "exit"]
+    change = next(m for m in sent(log) if m.get("method") == "textDocument/didChange")
+    assert change["params"]["contentChanges"][0]["text"].startswith("a = 1\nzzb = XXX")
+
+
+def test_a_server_choosing_code_points_is_given_them(tmp_path, log, monkeypatch):
+    monkeypatch.setenv("FAKE_LSP_ENCODING", "utf-32")
+
+    async def main():
+        client = servers.client_for(spec(), tmp_path)
+        assert await client.wait_started()
+        encoding = client.encoding
+        await servers.shutdown()
+        return encoding
+
+    assert asyncio.run(main()) == "utf-32"
+    assert sent(log)[0]["params"]["capabilities"]["general"]["positionEncodings"][0] == "utf-32"
+
+
+def test_a_server_that_is_not_installed_fails_once(tmp_path):
+    async def main():
+        client = servers.client_for(spec(command=("no-such-language-server-at-all",)), tmp_path)
+        started = await client.wait_started()
+        return started, client.failure, servers.first_failure(client), servers.first_failure(client)
+
+    started, failure, first, again = asyncio.run(main())
+    assert started is False and failure
+    assert (first, again) == (True, False)
+
+
+def test_an_empty_range_takes_the_character_it_stands_on():
+    problem = Problem(Pos(0, 9), Pos(0, 9), ERROR, "eol")
+    assert problem.covers(0, 2, 3)  # past the end: the line's last character
+    assert not problem.covers(0, 1, 3)
+    assert Problem(Pos(0, 1), Pos(1, 2), ERROR, "two lines").covers(1, 0, 5)
+
+
+# -- in the editor ----------------------------------------------------------------------
+
+
+@pytest.fixture
+def place(tmp_path, monkeypatch, log):
+    monkeypatch.setattr("navigator.lib.system.subshell.Subshell.start", lambda self, *a, **k: None)
+    (tmp_path / "m.py").write_text("ok = 1\nbad = XXX\nok = 2\n# TODO later\n")
+    ini = associations.path_of(associations.LSP)
+    ini.parent.mkdir(parents=True, exist_ok=True)
+    ini.write_text(f"[*.py]\ncommand = {sys.executable} {FAKE}\nlanguage = python\n")
+    SETTINGS.editor.language_servers = True
+    return tmp_path
+
+
+def navigator(path) -> Navigator:
+    return Navigator(path, path, terminal=FakeTerminal(100, 30))
+
+
+def editing(path):
+    return lambda app: app.shell.spawn(open_editor(app.shell.desktop, path))
+
+
+def editor(app):
+    return app.shell.desktop.active_window.editor
+
+
+REPORTED = Until(lambda app: len(editor(app).problems) == 2, timeout=10.0)
+
+
+def test_the_problems_are_underlined_and_alt_down_goes_to_them(place):
+    app = navigator(place)
+    seen = {}
+
+    def look(app):
+        ed = editor(app)
+        ox, oy = ed.offset()
+        x, y = ox + ed.x + 6, oy + ed.y + 1  # the X of "bad = XXX"
+        seen["cell"] = app._front.get(x, y)
+        seen["plain"] = app._front.get(ox + ed.x, oy + ed.y)
+        seen["tooltip"] = ed.tooltip_at(6, 1)
+        ed.focus()
+
+    run_app(app, [editing(place / "m.py"), IDLE, REPORTED, lambda a: None, look,
+                  KeyEvent("down", alt=True),
+                  lambda a: seen.update(first=(editor(a).line, editor(a).col)),
+                  KeyEvent("down", alt=True),
+                  lambda a: seen.update(second=(editor(a).line, editor(a).col)),
+                  KeyEvent("down", alt=True),
+                  lambda a: seen.update(round=(editor(a).line, editor(a).col)),
+                  KeyEvent("up", alt=True),
+                  lambda a: seen.update(back=(editor(a).line, editor(a).col))])
+    assert seen["cell"][0] == "X" and seen["cell"][1].underline
+    assert not seen["plain"][1].underline
+    assert seen["tooltip"] == "2:7 XXX found (fake)"
+    assert seen["first"] == (1, 6)
+    assert seen["second"] == (3, 2)
+    assert seen["round"] == (1, 6)
+    assert seen["back"] == (3, 2)
+
+
+def test_typing_is_sent_and_reported_on(place, log):
+    app = navigator(place)
+
+    def type_at_start(app):
+        editor(app).focus()
+
+    run_app(app, [editing(place / "m.py"), IDLE, REPORTED, type_at_start,
+                  KeyEvent("X", "X"), KeyEvent("X", "X"), KeyEvent("X", "X"),
+                  Until(lambda a: len(editor(a).problems) == 3, timeout=10.0)])
+    changes = [m for m in sent(log) if m.get("method") == "textDocument/didChange"]
+    assert changes and changes[-1]["params"]["contentChanges"][0]["text"].startswith("XXXok = 1")
+
+
+def test_the_gutter_marks_a_line_with_a_problem(place):
+    SETTINGS.editor.line_numbers = True
+    app = navigator(place)
+    seen = {}
+
+    def look(app):
+        window = app.shell.desktop.active_window
+        gutter = window.gutter
+        ox, oy = gutter.offset()
+        mark_x = ox + gutter.x + gutter.width - 1
+        seen["marks"] = [app._front.get(mark_x, oy + gutter.y + row)[0] for row in range(4)]
+
+    run_app(app, [editing(place / "m.py"), IDLE, REPORTED, lambda a: None, look])
+    assert seen["marks"] == [" ", "●", " ", "●"]
+
+
+def test_without_problems_the_commands_say_why(place):
+    (place / "clean.py").write_text("ok = 1\n")
+    app = navigator(place)
+    seen = {}
+    run_app(app, [editing(place / "clean.py"), IDLE,
+                  Until(lambda a: editor(a).buffer.language is not None
+                        and editor(a).buffer.language.client.state == "ready", timeout=10.0),
+                  lambda a: seen.update(next=editor(a).refusal(NextProblem()),
+                                        show=a.command_enabled(ShowProblems(), editor(a)))])
+    assert seen["next"]
+    assert seen["show"] is False
+
+
+def test_closing_the_window_closes_the_text_on_the_server(place, log):
+    app = navigator(place)
+    run_app(app, [editing(place / "m.py"), IDLE, REPORTED,
+                  lambda a: a.shell.desktop.active_window.close(),
+                  Until(lambda a: "textDocument/didClose" in methods(log), timeout=5.0)])
+    assert "textDocument/didClose" in methods(log)
+    # And leaving Navigator stops the server.
+    assert methods(log)[-2:] == ["shutdown", "exit"]
+
+
+def test_switched_off_the_text_is_closed_and_its_problems_go(place, log):
+    app = navigator(place)
+    seen = {}
+
+    def off(app):
+        editor(app).focus()
+        editor(app).spawn(editor(app).on_switch_language_server(None))
+
+    run_app(app, [editing(place / "m.py"), IDLE, REPORTED, off, IDLE,
+                  lambda a: seen.update(problems=editor(a).problems, on=editor(a).language_server)])
+    assert seen == {"problems": (), "on": False}
+    assert "textDocument/didClose" in methods(log)
+
+
+def test_off_by_default_no_server_is_started(place, log):
+    SETTINGS.editor.language_servers = False
+    app = navigator(place)
+    run_app(app, [editing(place / "m.py"), IDLE, lambda a: None])
+    assert sent(log) == []
+    assert servers.CLIENTS == {}
+
+
+def test_a_missing_server_is_said_once(place, monkeypatch):
+    associations.path_of(associations.LSP).write_text("[*.py]\ncommand = no-such-language-server-at-all\n")
+    (place / "n.py").write_text("x = 1\n")
+    said = []
+    app = navigator(place)
+
+    def watch(app):
+        original = app.shell.toast
+        monkeypatch.setattr(app.shell, "toast", lambda text, **k: said.append(text) or original(text, **k))
+
+    run_app(app, [watch, editing(place / "m.py"), IDLE,
+                  Until(lambda a: said, timeout=5.0),
+                  editing(place / "n.py"), IDLE, lambda a: None])
+    assert len(said) == 1 and "no-such-language-server-at-all" in said[0]
+
+
+def test_the_problems_box_lists_them_and_goes_to_the_one_chosen(place):
+    app = navigator(place)
+    seen = {}
+
+    def show(app):
+        ed = editor(app)
+        ed.focus()
+        ed.spawn(ed.on_show_problems(ShowProblems()))
+
+    def boxed(app):
+        from navml.widgets.menu.popup_menu import PopupMenu
+
+        return isinstance(app.modal, PopupMenu)
+
+    def look(app):
+        box = app.modal
+        seen["items"] = [item.text for item in box.menu.children]
+
+    run_app(app, [editing(place / "m.py"), IDLE, REPORTED, show, Until(boxed), look,
+                  KeyEvent("down"), KeyEvent("enter"), IDLE,
+                  lambda a: seen.update(at=(editor(a).line, editor(a).col))])
+    assert seen["items"] == ["E 2:7 XXX found (fake)", "W 4:3 TODO found (fake)"]
+    assert seen["at"] == (3, 2)
+
+
+def test_views_share_the_text_on_the_server_and_the_last_to_close_closes_it(place, log):
+    from navigator.commands import NewView
+    from navigator.widgets.editor.edit_window import EditWindow
+
+    def windows(app):
+        return [w for w in app.shell.desktop.windows() if isinstance(w, EditWindow)]
+
+    app = navigator(place)
+    seen = {}
+
+    def close_first(app):
+        first = windows(app)[-1] if windows(app)[0] is app.shell.desktop.active_window else windows(app)[0]
+        seen["kept"] = next(w for w in windows(app) if w is not first).editor
+        first.close()
+
+    def type_xxx(app):
+        seen["kept"].focus()
+
+    run_app(app, [editing(place / "m.py"), IDLE, REPORTED,
+                  lambda a: a.spawn(a.run_command(NewView(), editor(a))),
+                  Until(lambda a: len(windows(a)) == 2), IDLE,
+                  lambda a: seen.update(shared=windows(a)[0].editor.buffer.language
+                                        is windows(a)[1].editor.buffer.language),
+                  close_first, IDLE, type_xxx,
+                  KeyEvent("X", "X"), KeyEvent("X", "X"), KeyEvent("X", "X"),
+                  Until(lambda a: len(seen["kept"].problems) == 3, timeout=10.0),
+                  lambda a: seen.update(painted=seen["kept"].problems_seen)])
+    assert seen["shared"]
+    assert seen["painted"] > 0
+    assert methods(log).count("textDocument/didOpen") == 1
+    # Closing the first view left the text open for the other; leaving
+    # Navigator then stops the server.
+    assert "textDocument/didClose" not in methods(log)
+    assert methods(log)[-2:] == ["shutdown", "exit"]

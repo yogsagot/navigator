@@ -131,7 +131,7 @@ flag = "RO"
 "Save ~a~s..." = "Salvare ~c~a..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "Salvare ~t~oate..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
 "New ~v~iew" = "Vedere ~n~ouă"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "Deschiderea încă unei ferestre pe acest text"
@@ -169,215 +169,231 @@ flag = "RO"
 "~M~atching bracket" = "~P~aranteza pereche"
 # navigator/widgets/editor/edit_window/edit_window.nml:336
 "Jump to the bracket that pairs with the one at the cursor" = "Salt la paranteza pereche a celei de la cursor"
+# navigator/widgets/editor/edit_window/edit_window.nml:339
+"Ne~x~t problem" = "Problema urmă~t~oare"
+# navigator/widgets/editor/edit_window/edit_window.nml:340
+"Go to the next thing the language server reported" = "Salt la următorul lucru raportat de serverul de limbaj"
 # navigator/widgets/editor/edit_window/edit_window.nml:341
-"Pla~c~e marker" = "Plasare ~m~arcaj"
+"~P~revious problem" = "Problema ~a~nterioară"
+# navigator/widgets/editor/edit_window/edit_window.nml:342
+"Go to the thing the language server reported before the cursor" = "Salt la lucrul raportat de serverul de limbaj înaintea cursorului"
 # navigator/widgets/editor/edit_window/edit_window.nml:343
-"Keep the cursor's place as one of nine markers" = "Memorarea locului cursorului ca unul din nouă marcaje"
-# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
-"Marker ~1~" = "Marcaj ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Keep the cursor's place as marker 1" = "Memorarea locului cursorului ca marcajul 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
-"Marker ~2~" = "Marcaj ~2~"
-# navigator/widgets/editor/edit_window/edit_window.nml:347
-"Keep the cursor's place as marker 2" = "Memorarea locului cursorului ca marcajul 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
-"Marker ~3~" = "Marcaj ~3~"
+"Probl~e~ms..." = "Pro~b~leme..."
+# navigator/widgets/editor/edit_window/edit_window.nml:344
+"Everything the language server reported, to choose one to go to" = "Tot ce a raportat serverul de limbaj, pentru a alege unde să se sară"
 # navigator/widgets/editor/edit_window/edit_window.nml:349
-"Keep the cursor's place as marker 3" = "Memorarea locului cursorului ca marcajul 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
-"Marker ~4~" = "Marcaj ~4~"
+"Pla~c~e marker" = "Plasare ~m~arcaj"
 # navigator/widgets/editor/edit_window/edit_window.nml:351
-"Keep the cursor's place as marker 4" = "Memorarea locului cursorului ca marcajul 4"
+"Keep the cursor's place as one of nine markers" = "Memorarea locului cursorului ca unul din nouă marcaje"
 # navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
-"Marker ~5~" = "Marcaj ~5~"
+"Marker ~1~" = "Marcaj ~1~"
 # navigator/widgets/editor/edit_window/edit_window.nml:353
-"Keep the cursor's place as marker 5" = "Memorarea locului cursorului ca marcajul 5"
+"Keep the cursor's place as marker 1" = "Memorarea locului cursorului ca marcajul 1"
 # navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
-"Marker ~6~" = "Marcaj ~6~"
+"Marker ~2~" = "Marcaj ~2~"
 # navigator/widgets/editor/edit_window/edit_window.nml:355
-"Keep the cursor's place as marker 6" = "Memorarea locului cursorului ca marcajul 6"
+"Keep the cursor's place as marker 2" = "Memorarea locului cursorului ca marcajul 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
-"Marker ~7~" = "Marcaj ~7~"
+"Marker ~3~" = "Marcaj ~3~"
 # navigator/widgets/editor/edit_window/edit_window.nml:357
-"Keep the cursor's place as marker 7" = "Memorarea locului cursorului ca marcajul 7"
+"Keep the cursor's place as marker 3" = "Memorarea locului cursorului ca marcajul 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
-"Marker ~8~" = "Marcaj ~8~"
+"Marker ~4~" = "Marcaj ~4~"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
-"Keep the cursor's place as marker 8" = "Memorarea locului cursorului ca marcajul 8"
+"Keep the cursor's place as marker 4" = "Memorarea locului cursorului ca marcajul 4"
 # navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
-"Marker ~9~" = "Marcaj ~9~"
+"Marker ~5~" = "Marcaj ~5~"
 # navigator/widgets/editor/edit_window/edit_window.nml:361
+"Keep the cursor's place as marker 5" = "Memorarea locului cursorului ca marcajul 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:362, navigator/widgets/editor/edit_window/edit_window.nml:383
+"Marker ~6~" = "Marcaj ~6~"
+# navigator/widgets/editor/edit_window/edit_window.nml:363
+"Keep the cursor's place as marker 6" = "Memorarea locului cursorului ca marcajul 6"
+# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:385
+"Marker ~7~" = "Marcaj ~7~"
+# navigator/widgets/editor/edit_window/edit_window.nml:365
+"Keep the cursor's place as marker 7" = "Memorarea locului cursorului ca marcajul 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:366, navigator/widgets/editor/edit_window/edit_window.nml:387
+"Marker ~8~" = "Marcaj ~8~"
+# navigator/widgets/editor/edit_window/edit_window.nml:367
+"Keep the cursor's place as marker 8" = "Memorarea locului cursorului ca marcajul 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:368, navigator/widgets/editor/edit_window/edit_window.nml:389
+"Marker ~9~" = "Marcaj ~9~"
+# navigator/widgets/editor/edit_window/edit_window.nml:369
 "Keep the cursor's place as marker 9" = "Memorarea locului cursorului ca marcajul 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:362
-"G~o~ to marker" = "Salt la ma~r~caj"
-# navigator/widgets/editor/edit_window/edit_window.nml:364
-"Take the cursor back to a place kept as a marker" = "Ducerea cursorului înapoi la un loc memorat ca marcaj"
-# navigator/widgets/editor/edit_window/edit_window.nml:366
-"Take the cursor back to marker 1" = "Ducerea cursorului înapoi la marcajul 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:368
-"Take the cursor back to marker 2" = "Ducerea cursorului înapoi la marcajul 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:370
-"Take the cursor back to marker 3" = "Ducerea cursorului înapoi la marcajul 3"
+"G~o~ to marker" = "Salt la ma~r~caj"
 # navigator/widgets/editor/edit_window/edit_window.nml:372
-"Take the cursor back to marker 4" = "Ducerea cursorului înapoi la marcajul 4"
+"Take the cursor back to a place kept as a marker" = "Ducerea cursorului înapoi la un loc memorat ca marcaj"
 # navigator/widgets/editor/edit_window/edit_window.nml:374
-"Take the cursor back to marker 5" = "Ducerea cursorului înapoi la marcajul 5"
+"Take the cursor back to marker 1" = "Ducerea cursorului înapoi la marcajul 1"
 # navigator/widgets/editor/edit_window/edit_window.nml:376
-"Take the cursor back to marker 6" = "Ducerea cursorului înapoi la marcajul 6"
+"Take the cursor back to marker 2" = "Ducerea cursorului înapoi la marcajul 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Take the cursor back to marker 7" = "Ducerea cursorului înapoi la marcajul 7"
+"Take the cursor back to marker 3" = "Ducerea cursorului înapoi la marcajul 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"Take the cursor back to marker 8" = "Ducerea cursorului înapoi la marcajul 8"
+"Take the cursor back to marker 4" = "Ducerea cursorului înapoi la marcajul 4"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"Take the cursor back to marker 9" = "Ducerea cursorului înapoi la marcajul 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:383
-"Pa~r~agraph" = "~P~aragraf"
-# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:397
-"~J~ustify" = "~J~ustificare"
+"Take the cursor back to marker 5" = "Ducerea cursorului înapoi la marcajul 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:384
+"Take the cursor back to marker 6" = "Ducerea cursorului înapoi la marcajul 6"
 # navigator/widgets/editor/edit_window/edit_window.nml:386
-"Justify the block's paragraph to both margins" = "Justificarea paragrafului blocului"
-# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:399
-"~R~ight" = "~D~reapta"
-# navigator/widgets/editor/edit_window/edit_window.nml:388, navigator/widgets/editor/edit_window/edit_window.nml:401
-"~L~eft" = "~S~tânga"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:403
-"~C~enter" = "~C~entrare"
+"Take the cursor back to marker 7" = "Ducerea cursorului înapoi la marcajul 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:388
+"Take the cursor back to marker 8" = "Ducerea cursorului înapoi la marcajul 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Take the cursor back to marker 9" = "Ducerea cursorului înapoi la marcajul 9"
+# navigator/widgets/editor/edit_window/edit_window.nml:391
+"Pa~r~agraph" = "~P~aragraf"
+# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/edit_window/edit_window.nml:405
+"~J~ustify" = "~J~ustificare"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"Current li~n~e" = "Linia c~u~rentă"
-# navigator/widgets/editor/edit_window/edit_window.nml:396
-"Format the cursor's line alone" = "Formatarea doar a liniei cursorului"
-# navigator/widgets/editor/edit_window/edit_window.nml:398
-"Justify the cursor's line to both margins" = "Justificarea liniei cursorului"
-# navigator/widgets/editor/edit_window/edit_window.nml:400
-"Put the cursor's line against the right margin" = "Aducerea liniei cursorului la marginea dreaptă"
+"Justify the block's paragraph to both margins" = "Justificarea paragrafului blocului"
+# navigator/widgets/editor/edit_window/edit_window.nml:395, navigator/widgets/editor/edit_window/edit_window.nml:407
+"~R~ight" = "~D~reapta"
+# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/edit_window/edit_window.nml:409
+"~L~eft" = "~S~tânga"
+# navigator/widgets/editor/edit_window/edit_window.nml:397, navigator/widgets/editor/edit_window/edit_window.nml:411
+"~C~enter" = "~C~entrare"
 # navigator/widgets/editor/edit_window/edit_window.nml:402
-"Put the cursor's line at the left margin" = "Aducerea liniei cursorului la marginea stângă"
+"Current li~n~e" = "Linia c~u~rentă"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"Center the cursor's line between the margins" = "Centrarea liniei cursorului între margini"
+"Format the cursor's line alone" = "Formatarea doar a liniei cursorului"
 # navigator/widgets/editor/edit_window/edit_window.nml:406
-"~M~argins..." = "~M~argini..."
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/editor/edit_window/edit_window.nml:461 ...
-"~B~lock" = "~B~loc"
+"Justify the cursor's line to both margins" = "Justificarea liniei cursorului"
+# navigator/widgets/editor/edit_window/edit_window.nml:408
+"Put the cursor's line against the right margin" = "Aducerea liniei cursorului la marginea dreaptă"
+# navigator/widgets/editor/edit_window/edit_window.nml:410
+"Put the cursor's line at the left margin" = "Aducerea liniei cursorului la marginea stângă"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Mar~k~ start" = "Marcare ~î~nceput"
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Begin the block at the cursor" = "Începutul blocului la cursor"
+"Center the cursor's line between the margins" = "Centrarea liniei cursorului între margini"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"Mark ~e~nd" = "Marcare ~s~fârșit"
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"End the block at the cursor" = "Sfârșitul blocului la cursor"
-# navigator/widgets/editor/edit_window/edit_window.nml:416
-"Mark ~w~ord" = "Marcare ~c~uvânt"
-# navigator/widgets/editor/edit_window/edit_window.nml:417
-"Mark the word at the cursor as the block" = "Marcarea cuvântului de la cursor ca bloc"
-# navigator/widgets/editor/edit_window/edit_window.nml:418
-"Mark li~n~e" = "Marcare ~l~inie"
-# navigator/widgets/editor/edit_window/edit_window.nml:419
-"Mark the cursor's line as the block" = "Marcarea liniei cursorului ca bloc"
+"~M~argins..." = "~M~argini..."
+# navigator/widgets/editor/edit_window/edit_window.nml:415, navigator/widgets/editor/edit_window/edit_window.nml:464, navigator/widgets/editor/edit_window/edit_window.nml:469 ...
+"~B~lock" = "~B~loc"
+# navigator/widgets/editor/edit_window/edit_window.nml:420
+"Mar~k~ start" = "Marcare ~î~nceput"
 # navigator/widgets/editor/edit_window/edit_window.nml:421
-"~G~o to block start" = "Salt la începutul ~b~locului"
+"Begin the block at the cursor" = "Începutul blocului la cursor"
 # navigator/widgets/editor/edit_window/edit_window.nml:422
-"Take the cursor to where the block begins" = "Cursorul merge la începutul blocului"
+"Mark ~e~nd" = "Marcare ~s~fârșit"
 # navigator/widgets/editor/edit_window/edit_window.nml:423
-"Go to block en~d~" = "Salt la sfârșitul bl~o~cului"
+"End the block at the cursor" = "Sfârșitul blocului la cursor"
 # navigator/widgets/editor/edit_window/edit_window.nml:424
-"Take the cursor to where the block ends" = "Cursorul merge la sfârșitul blocului"
+"Mark ~w~ord" = "Marcare ~c~uvânt"
+# navigator/widgets/editor/edit_window/edit_window.nml:425
+"Mark the word at the cursor as the block" = "Marcarea cuvântului de la cursor ca bloc"
 # navigator/widgets/editor/edit_window/edit_window.nml:426
-"~M~ove" = "~M~utare"
-# navigator/widgets/editor/edit_window/edit_window.nml:428
-"~I~ndent" = "~I~ndentare"
+"Mark li~n~e" = "Marcare ~l~inie"
+# navigator/widgets/editor/edit_window/edit_window.nml:427
+"Mark the cursor's line as the block" = "Marcarea liniei cursorului ca bloc"
 # navigator/widgets/editor/edit_window/edit_window.nml:429
-"~U~nindent" = "~D~eindentare"
+"~G~o to block start" = "Salt la începutul ~b~locului"
+# navigator/widgets/editor/edit_window/edit_window.nml:430
+"Take the cursor to where the block begins" = "Cursorul merge la începutul blocului"
 # navigator/widgets/editor/edit_window/edit_window.nml:431
-"~H~ide/show block" = "Ascundere/~a~fișare bloc"
+"Go to block en~d~" = "Salt la sfârșitul bl~o~cului"
 # navigator/widgets/editor/edit_window/edit_window.nml:432
-"Hide the marked block, or show it again" = "Ascunderea blocului marcat, sau reafișarea lui"
+"Take the cursor to where the block ends" = "Cursorul merge la sfârșitul blocului"
 # navigator/widgets/editor/edit_window/edit_window.nml:434
-"U~p~percase" = "Ma~j~uscule"
-# navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:457
-"~L~owercase" = "Mi~n~uscule"
+"~M~ove" = "~M~utare"
 # navigator/widgets/editor/edit_window/edit_window.nml:436
-"Capi~t~alize" = "Majuscul~ă~ inițială"
-# navigator/widgets/editor/edit_window/edit_window.nml:438
-"~S~ort" = "Sor~t~are"
+"~I~ndent" = "~I~ndentare"
+# navigator/widgets/editor/edit_window/edit_window.nml:437
+"~U~nindent" = "~D~eindentare"
 # navigator/widgets/editor/edit_window/edit_window.nml:439
-"Sort the lines by the column block" = "Sortarea liniilor după blocul de coloane"
-# navigator/widgets/editor/edit_window/edit_window.nml:441
-"C~a~lculate sum" = "Calculare s~u~mă"
+"~H~ide/show block" = "Ascundere/~a~fișare bloc"
+# navigator/widgets/editor/edit_window/edit_window.nml:440
+"Hide the marked block, or show it again" = "Ascunderea blocului marcat, sau reafișarea lui"
 # navigator/widgets/editor/edit_window/edit_window.nml:442
-"Add up the column block's numbers; the sum goes to the clipboard" = "Adunarea numerelor din blocul de coloane; suma merge în clipboard"
-# navigator/widgets/editor/edit_window/edit_window.nml:443
-"~M~isc" = "Di~v~erse"
-# navigator/widgets/editor/edit_window/edit_window.nml:445
-"Insert ~d~ate" = "Inserare ~d~ată"
+"U~p~percase" = "Ma~j~uscule"
+# navigator/widgets/editor/edit_window/edit_window.nml:443, navigator/widgets/editor/edit_window/edit_window.nml:465
+"~L~owercase" = "Mi~n~uscule"
+# navigator/widgets/editor/edit_window/edit_window.nml:444
+"Capi~t~alize" = "Majuscul~ă~ inițială"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"Insert ~t~ime" = "Inserare ~o~ră"
+"~S~ort" = "Sor~t~are"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Du~p~licate line" = "D~u~blare linie"
-# navigator/widgets/editor/edit_window/edit_window.nml:448, navigator/widgets/shell/main_menu/main_menu.nml:377
-"Character ta~b~le" = "T~a~bel de caractere"
+"Sort the lines by the column block" = "Sortarea liniilor după blocul de coloane"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Line Dra~w~ing" = "Desenare ~l~inii"
+"C~a~lculate sum" = "Calculare s~u~mă"
 # navigator/widgets/editor/edit_window/edit_window.nml:450
+"Add up the column block's numbers; the sum goes to the clipboard" = "Adunarea numerelor din blocul de coloane; suma merge în clipboard"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"~M~isc" = "Di~v~erse"
+# navigator/widgets/editor/edit_window/edit_window.nml:453
+"Insert ~d~ate" = "Inserare ~d~ată"
+# navigator/widgets/editor/edit_window/edit_window.nml:454
+"Insert ~t~ime" = "Inserare ~o~ră"
+# navigator/widgets/editor/edit_window/edit_window.nml:455
+"Du~p~licate line" = "D~u~blare linie"
+# navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "T~a~bel de caractere"
+# navigator/widgets/editor/edit_window/edit_window.nml:457
+"Line Dra~w~ing" = "Desenare ~l~inii"
+# navigator/widgets/editor/edit_window/edit_window.nml:458
 "Draw lines with the arrow keys: off, single, double" = "Desenarea liniilor cu săgețile: oprit, simple, duble"
-# navigator/widgets/editor/edit_window/edit_window.nml:452
+# navigator/widgets/editor/edit_window/edit_window.nml:460
 "~U~ppercase" = "~M~ajuscule"
-# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/editor/edit_window/edit_window.nml:459, navigator/widgets/editor/edit_window/edit_window.nml:464
+# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/edit_window/edit_window.nml:467, navigator/widgets/editor/edit_window/edit_window.nml:472
 "~W~ord" = "~C~uvânt"
-# navigator/widgets/editor/edit_window/edit_window.nml:455, navigator/widgets/editor/edit_window/edit_window.nml:460, navigator/widgets/editor/edit_window/edit_window.nml:465
+# navigator/widgets/editor/edit_window/edit_window.nml:463, navigator/widgets/editor/edit_window/edit_window.nml:468, navigator/widgets/editor/edit_window/edit_window.nml:473
 "~L~ine" = "~L~inie"
-# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:470, navigator/widgets/editor/file_editor/mouse.py:83
 "~C~apitalize" = "Majusculă ~i~nițială"
-# navigator/widgets/editor/edit_window/edit_window.nml:467
-"Optio~n~s" = "~O~pțiuni"
-# navigator/widgets/editor/edit_window/edit_window.nml:469
-"~B~ackspace indents" = "~B~ackspace deindentează"
-# navigator/widgets/editor/edit_window/edit_window.nml:470
-"Backspace at a line's start goes back to an indent above" = "Backspace la începutul liniei revine la indentarea unei linii de deasupra"
-# navigator/widgets/editor/edit_window/edit_window.nml:471
-"AutoB~r~ackets" = "~P~aranteze automate"
-# navigator/widgets/editor/edit_window/edit_window.nml:472
-"Auto~i~ndent" = "~I~ndentare automată"
-# navigator/widgets/editor/edit_window/edit_window.nml:473
-"~A~uto wrap" = "Încadrare ~a~utomată"
-# navigator/widgets/editor/edit_window/edit_window.nml:474, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "~J~ustificare la încadrare"
 # navigator/widgets/editor/edit_window/edit_window.nml:475
-"Widen a wrapped line to the margin" = "Lărgirea liniei încadrate până la margine"
-# navigator/widgets/editor/edit_window/edit_window.nml:476, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "Blocuri ~v~erticale"
+"Optio~n~s" = "~O~pțiuni"
 # navigator/widgets/editor/edit_window/edit_window.nml:477
-"Mark column blocks instead of line ones" = "Marcarea blocurilor de coloane în loc de blocuri de linii"
-# navigator/widgets/editor/edit_window/edit_window.nml:478, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "Umplere ~o~ptimă"
+"~B~ackspace indents" = "~B~ackspace deindentează"
+# navigator/widgets/editor/edit_window/edit_window.nml:478
+"Backspace at a line's start goes back to an indent above" = "Backspace la începutul liniei revine la indentarea unei linii de deasupra"
 # navigator/widgets/editor/edit_window/edit_window.nml:479
-"Write blanks as tabs where they reach a tab stop" = "Scrierea spațiilor ca tabulatori acolo unde ating o oprire de tab"
+"AutoB~r~ackets" = "~P~aranteze automate"
+# navigator/widgets/editor/edit_window/edit_window.nml:480
+"Auto~i~ndent" = "~I~ndentare automată"
 # navigator/widgets/editor/edit_window/edit_window.nml:481
-"~T~ab characters" = "~T~abulatori"
-# navigator/widgets/editor/edit_window/edit_window.nml:482
-"Tab types tab characters, not spaces" = "Tab scrie tabulatori, nu spații"
-# navigator/widgets/editor/edit_window/edit_window.nml:484
-"Soft ~w~rap" = "În~c~adrare vizuală"
+"~A~uto wrap" = "Încadrare ~a~utomată"
+# navigator/widgets/editor/edit_window/edit_window.nml:482, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "~J~ustificare la încadrare"
+# navigator/widgets/editor/edit_window/edit_window.nml:483
+"Widen a wrapped line to the margin" = "Lărgirea liniei încadrate până la margine"
+# navigator/widgets/editor/edit_window/edit_window.nml:484, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "Blocuri ~v~erticale"
 # navigator/widgets/editor/edit_window/edit_window.nml:485
-"Show long lines wrapped at the edge, the text unchanged" = "Afișarea liniilor lungi încadrate la margine, textul neschimbat"
+"Mark column blocks instead of line ones" = "Marcarea blocurilor de coloane în loc de blocuri de linii"
+# navigator/widgets/editor/edit_window/edit_window.nml:486, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "Umplere ~o~ptimă"
 # navigator/widgets/editor/edit_window/edit_window.nml:487
-"Split ~p~review" = "Previ~z~ualizare alăturată"
-# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/option_items.py:116
-"Show a Markdown or HTML text rendered beside itself" = "Afișarea unui text Markdown sau HTML randat alături de el"
+"Write blanks as tabs where they reach a tab stop" = "Scrierea spațiilor ca tabulatori acolo unde ating o oprire de tab"
+# navigator/widgets/editor/edit_window/edit_window.nml:489
+"~T~ab characters" = "~T~abulatori"
 # navigator/widgets/editor/edit_window/edit_window.nml:490
-"Line ~n~umbers" = "~N~umere de linie"
-# navigator/widgets/editor/edit_window/edit_window.nml:491
-"Number the lines in a gutter beside the text" = "Numerotarea liniilor într-o bandă lângă text"
+"Tab types tab characters, not spaces" = "Tab scrie tabulatori, nu spații"
 # navigator/widgets/editor/edit_window/edit_window.nml:492
-"Current ~l~ine highlight" = "Evidențiere linie c~u~rentă"
+"Soft ~w~rap" = "În~c~adrare vizuală"
 # navigator/widgets/editor/edit_window/edit_window.nml:493
-"Current ~c~olumn highlight" = "Evidențiere coloană cu~r~entă"
-# navigator/widgets/editor/edit_window/edit_window.nml:494
-"Syntax ~h~ighlight" = "Evidențiere ~s~intaxă"
-# navigator/widgets/editor/edit_window/edit_window.nml:496
-"Show hi~d~den characters" = "Caract~e~re ascunse"
+"Show long lines wrapped at the edge, the text unchanged" = "Afișarea liniilor lungi încadrate la margine, textul neschimbat"
+# navigator/widgets/editor/edit_window/edit_window.nml:495
+"Split ~p~review" = "Previ~z~ualizare alăturată"
+# navigator/widgets/editor/edit_window/edit_window.nml:496, navigator/widgets/editor/option_items.py:116
+"Show a Markdown or HTML text rendered beside itself" = "Afișarea unui text Markdown sau HTML randat alături de el"
+# navigator/widgets/editor/edit_window/edit_window.nml:498
+"Line ~n~umbers" = "~N~umere de linie"
+# navigator/widgets/editor/edit_window/edit_window.nml:499
+"Number the lines in a gutter beside the text" = "Numerotarea liniilor într-o bandă lângă text"
 # navigator/widgets/editor/edit_window/edit_window.nml:501
+"Lan~g~uage server" = "Server de ~l~imbaj"
+# navigator/widgets/editor/edit_window/edit_window.nml:502
+"Open the text on the language server lsp.ini names for it" = "Deschide textul pe serverul de limbaj pe care lsp.ini îl numește pentru el"
+# navigator/widgets/editor/edit_window/edit_window.nml:503
+"Current ~l~ine highlight" = "Evidențiere linie c~u~rentă"
+# navigator/widgets/editor/edit_window/edit_window.nml:504
+"Current ~c~olumn highlight" = "Evidențiere coloană cu~r~entă"
+# navigator/widgets/editor/edit_window/edit_window.nml:505
+"Syntax ~h~ighlight" = "Evidențiere ~s~intaxă"
+# navigator/widgets/editor/edit_window/edit_window.nml:507
+"Show hi~d~den characters" = "Caract~e~re ascunse"
+# navigator/widgets/editor/edit_window/edit_window.nml:512
 "File t~y~pe" = "Tip d~e~ fișier"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Înlocuire"
@@ -1789,7 +1805,7 @@ flag = "RO"
 "1~0~ minutes" = "1~0~ minute"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "Apelare cu ~m~ouse-ul"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1481, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
 "Settings" = "Setări"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Editorul și vizualizatorul interne, clipboardul, fișierele temporare, eșecurile și accesul root"
@@ -2207,7 +2223,7 @@ flag = "RO"
 "Pro~j~ects" = "Proiecte"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Deschide un director ca proiect: arborele lui și fișierele în file"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:603
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
 "~L~ist..." = "~L~istă..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Proiectele deschise anterior, cele mai noi primele"
@@ -2557,67 +2573,71 @@ flag = "RO"
 "Macro file e~d~it..." = "Editare fișier ~m~acro..."
 # navigator/widgets/shell/main_menu/main_menu.nml:546
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Editarea macros.ini: macrourile editorului, oferite de Ctrl+J 0"
-# navigator/widgets/shell/main_menu/main_menu.nml:547
-"~G~lobal menu definition..." = "Definire meniu ~g~lobal..."
-# navigator/widgets/shell/main_menu/main_menu.nml:549
-"Edit the F2 user menu used everywhere" = "Editarea meniului utilizator F2 folosit peste tot"
+# navigator/widgets/shell/main_menu/main_menu.nml:548
+"Lang~u~age servers file edit..." = "Editare fișier servere de lim~b~aj..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Local ~m~enu definition..." = "Definire meniu ~l~ocal..."
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Edit this directory's own F2 user menu" = "Editarea meniului utilizator F2 propriu al acestui director"
+"Edit lsp.ini: which language server the editor uses for which file" = "Editarea lsp.ini: ce server de limbaj folosește editorul pentru ce fișier"
+# navigator/widgets/shell/main_menu/main_menu.nml:551
+"~G~lobal menu definition..." = "Definire meniu ~g~lobal..."
 # navigator/widgets/shell/main_menu/main_menu.nml:553
-"~V~iewers..." = "~V~izualizatoare..."
-# navigator/widgets/shell/main_menu/main_menu.nml:555
-"Edit viewers.ini: the external viewer for each kind of file" = "Editarea viewers.ini: vizualizatorul extern pentru fiecare tip de fișier"
+"Edit the F2 user menu used everywhere" = "Editarea meniului utilizator F2 folosit peste tot"
+# navigator/widgets/shell/main_menu/main_menu.nml:554
+"Local ~m~enu definition..." = "Definire meniu ~l~ocal..."
 # navigator/widgets/shell/main_menu/main_menu.nml:556
-"~E~ditors..." = "Ed~i~toare..."
-# navigator/widgets/shell/main_menu/main_menu.nml:558
-"Edit editors.ini: the external editor for each kind of file" = "Editarea editors.ini: editorul extern pentru fiecare tip de fișier"
+"Edit this directory's own F2 user menu" = "Editarea meniului utilizator F2 propriu al acestui director"
+# navigator/widgets/shell/main_menu/main_menu.nml:557
+"~V~iewers..." = "~V~izualizatoare..."
+# navigator/widgets/shell/main_menu/main_menu.nml:559
+"Edit viewers.ini: the external viewer for each kind of file" = "Editarea viewers.ini: vizualizatorul extern pentru fiecare tip de fișier"
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~S~ave desktop" = "Salvare des~k~top"
+"~E~ditors..." = "Ed~i~toare..."
 # navigator/widgets/shell/main_menu/main_menu.nml:562
+"Edit editors.ini: the external editor for each kind of file" = "Editarea editors.ini: editorul extern pentru fiecare tip de fișier"
+# navigator/widgets/shell/main_menu/main_menu.nml:564
+"~S~ave desktop" = "Salvare des~k~top"
+# navigator/widgets/shell/main_menu/main_menu.nml:566
 "Keep the open windows, to have them back later" = "Păstrarea ferestrelor deschise, pentru a le avea înapoi mai târziu"
-# navigator/widgets/shell/main_menu/main_menu.nml:563
-"~L~oad desktop" = "Încărcare ~d~esktop"
-# navigator/widgets/shell/main_menu/main_menu.nml:565
-"Replace these windows with the ones last saved" = "Înlocuirea acestor ferestre cu cele salvate ultima dată"
 # navigator/widgets/shell/main_menu/main_menu.nml:567
-"C~o~lors..." = "C~u~lori..."
+"~L~oad desktop" = "Încărcare ~d~esktop"
 # navigator/widgets/shell/main_menu/main_menu.nml:569
-"S~t~ore palette" = "S~t~ocare paletă"
+"Replace these windows with the ones last saved" = "Înlocuirea acestor ferestre cu cele salvate ultima dată"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"Save the colours as a theme of your own" = "Salvarea culorilor ca temă proprie"
-# navigator/widgets/shell/main_menu/main_menu.nml:572
-"Lo~a~d palette" = "Încărc~a~re paletă"
-# navigator/widgets/shell/main_menu/main_menu.nml:574
-"Use colours saved in a file" = "Folosirea culorilor salvate într-un fișier"
+"C~o~lors..." = "C~u~lori..."
+# navigator/widgets/shell/main_menu/main_menu.nml:573
+"S~t~ore palette" = "S~t~ocare paletă"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"~W~indow" = "F~e~reastră"
+"Save the colours as a theme of your own" = "Salvarea culorilor ca temă proprie"
+# navigator/widgets/shell/main_menu/main_menu.nml:576
+"Lo~a~d palette" = "Încărc~a~re paletă"
 # navigator/widgets/shell/main_menu/main_menu.nml:578
-"Arrange, switch between and close windows" = "Aranjarea, comutarea și închiderea ferestrelor"
+"Use colours saved in a file" = "Folosirea culorilor salvate într-un fișier"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
+"~W~indow" = "F~e~reastră"
+# navigator/widgets/shell/main_menu/main_menu.nml:582
+"Arrange, switch between and close windows" = "Aranjarea, comutarea și închiderea ferestrelor"
+# navigator/widgets/shell/main_menu/main_menu.nml:583
 "~T~ile" = "~M~ozaic"
-# navigator/widgets/shell/main_menu/main_menu.nml:581
+# navigator/widgets/shell/main_menu/main_menu.nml:585
 "C~a~scade" = "C~a~scadă"
-# navigator/widgets/shell/main_menu/main_menu.nml:587
-"Open another window on this editor's text" = "Deschiderea încă unei ferestre pe textul acestui editor"
-# navigator/widgets/shell/main_menu/main_menu.nml:588
-"Cl~o~se all" = "Închide ~t~oate"
 # navigator/widgets/shell/main_menu/main_menu.nml:591
+"Open another window on this editor's text" = "Deschiderea încă unei ferestre pe textul acestui editor"
+# navigator/widgets/shell/main_menu/main_menu.nml:592
+"Cl~o~se all" = "Închide ~t~oate"
+# navigator/widgets/shell/main_menu/main_menu.nml:595
 "~S~ize/Move" = "~D~imensionare/mutare"
-# navigator/widgets/shell/main_menu/main_menu.nml:593
+# navigator/widgets/shell/main_menu/main_menu.nml:597
 "Move and size the window with the keyboard" = "Mutarea și dimensionarea ferestrei cu tastatura"
-# navigator/widgets/shell/main_menu/main_menu.nml:594
-"~Z~oom" = "Mă~r~ire"
-# navigator/widgets/shell/main_menu/main_menu.nml:596
-"~N~ext" = "~U~rmătoarea"
 # navigator/widgets/shell/main_menu/main_menu.nml:598
+"~Z~oom" = "Mă~r~ire"
+# navigator/widgets/shell/main_menu/main_menu.nml:600
+"~N~ext" = "~U~rmătoarea"
+# navigator/widgets/shell/main_menu/main_menu.nml:602
 "~P~revious" = "Ant~e~rioara"
-# navigator/widgets/shell/main_menu/main_menu.nml:605
-"All the windows, to switch to one or close it" = "Toate ferestrele, pentru a comuta la una sau a o închide"
-# navigator/widgets/shell/main_menu/main_menu.nml:607
-"~B~ackground operation..." = "Operație în ~f~undal..."
 # navigator/widgets/shell/main_menu/main_menu.nml:609
+"All the windows, to switch to one or close it" = "Toate ferestrele, pentru a comuta la una sau a o închide"
+# navigator/widgets/shell/main_menu/main_menu.nml:611
+"~B~ackground operation..." = "Operație în ~f~undal..."
+# navigator/widgets/shell/main_menu/main_menu.nml:613
 "Bring back the progress box of a copy or an erase running in the background" = "Readucerea casetei de progres a unei copieri sau ștergeri care rulează în fundal"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Parametri meniu"
@@ -2997,25 +3017,25 @@ flag = "RO"
 "~F~irst row is a header" = "Primul rând ~e~ antet"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~x~"
-# navigator/__main__.py:751
+# navigator/__main__.py:758
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Clipboardul desktopului nu a putut fi citit, așa că Navigator a lipit propria ultimă copie. Instalați xclip sau xsel (X11), sau wl-clipboard (Wayland), pentru a partaja clipboardul cu alte programe."
-# navigator/__main__.py:553, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
 "A program in the console has the keys" = "Un program din consolă are tastele"
-# navigator/__main__.py:555
+# navigator/__main__.py:562
 "The console is over the windows: Alt-X is the program's" = "Consola e peste ferestre: Alt-X e al programului"
-# navigator/__main__.py:667
+# navigator/__main__.py:674
 "{n} operation is running in the background. Stop it and quit?" = ["{n} operație rulează în fundal. O opriți și ieșiți?", "{n} operații rulează în fundal. Le opriți și ieșiți?", "{n} de operații rulează în fundal. Le opriți și ieșiți?"]
 # navigator/__main__.py:220
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "În tmux, Navigator nu poate opri gestionarea textului de la dreapta la stânga a terminalului. Dacă ebraica sau araba se citesc invers, opriți-o în setările terminalului."
-# navigator/__main__.py:558
+# navigator/__main__.py:565
 "The command line is hidden" = "Linia de comandă e ascunsă"
-# navigator/__main__.py:561, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
 "The editor has the keys" = "Editorul are tastele"
 # navigator/__main__.py:222
 "Right-to-left text" = "Text de la dreapta la stânga"
-# navigator/__main__.py:1154
+# navigator/__main__.py:1161
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: {n} pas de curățare a eșuat la ieșire; vedeți {log}", "nav: {n} pași de curățare au eșuat la ieșire; vedeți {log}", "nav: {n} de pași de curățare au eșuat la ieșire; vedeți {log}"]
-# navigator/__main__.py:756
+# navigator/__main__.py:763
 "Clipboard" = "Clipboard"
 # navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
 "Cannot edit file" = "Fișierul nu poate fi editat"
@@ -3691,49 +3711,49 @@ flag = "RO"
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "Opțiuni > Configurare > Confirmări (dlgConfirmations din DN)"
 # navigator/settings.py:536
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "Opțiuni > Configurare > Editor/vizualizator -- editorul (dlgEditorDefaults din DN)"
-# navigator/settings.py:620
+# navigator/settings.py:627
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "Opțiuni > Configurare > Editor/vizualizator -- vizualizatorul (dlgEditorDefaults din DN)"
-# navigator/settings.py:706
+# navigator/settings.py:713
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "Opțiuni > Manager de fișiere > Configurare (dlgFMSetup din DN)"
-# navigator/settings.py:794
+# navigator/settings.py:801
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "Opțiuni > Manager de fișiere > Valori implicite Manager nou (dlgFMDefaults din DN)"
-# navigator/settings.py:848
+# navigator/settings.py:855
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "Opțiuni > Manager de fișiere > Panou de informații (dlgDriveInfoSetup din DN)"
-# navigator/settings.py:887
+# navigator/settings.py:894
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "Opțiuni > Manager de fișiere > Coloane implicite (dlgColumnsDefaults din DN)"
-# navigator/settings.py:935
+# navigator/settings.py:942
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "Opțiuni > Manager de fișiere > Grupuri de evidențiere (dlgHighlightGroups din DN)"
-# navigator/settings.py:950
+# navigator/settings.py:957
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "Opțiuni > Configurare > Protecții de ecran (TSaversDialog din DN)"
-# navigator/settings.py:982
+# navigator/settings.py:989
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "Opțiuni > Configurare > Suport țară (dlgCountrySetup din DN)"
-# navigator/settings.py:1033
+# navigator/settings.py:1040
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > Joc > Configurare (dlgGameSetup din DN)"
-# navigator/settings.py:1049
+# navigator/settings.py:1056
 "Utilities > Calculator (not DN's)" = "Utilitare > Calculator (nu din DN)"
-# navigator/settings.py:1070
+# navigator/settings.py:1077
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "Fișier > Codare UU / Decodare UU (dlgUUEncode, dlgUUDecode din DN)"
-# navigator/settings.py:1098
+# navigator/settings.py:1105
 "File > Split/combine (DN's dlgSplitFile)" = "Fișier > Împărțire/combinare (dlgSplitFile din DN)"
-# navigator/settings.py:1109
+# navigator/settings.py:1116
 "Make list file, Alt+L (DN's dlgMakeList)" = "Creare fișier listă, Alt+L (dlgMakeList din DN)"
-# navigator/settings.py:1120
+# navigator/settings.py:1127
 "File > Checksums > Calculate (not DN's)" = "Fișier > Sume de control > Calculare (nu din DN)"
-# navigator/settings.py:1135
+# navigator/settings.py:1142
 "File > Encoding > Convert text (not DN's)" = "Fișier > Codificare > Conversie text (nu din DN)"
-# navigator/settings.py:1157
+# navigator/settings.py:1164
 "File > Encryption (not DN's)" = "Fișier > Criptare (nu din DN)"
-# navigator/settings.py:1177
+# navigator/settings.py:1184
 "Panel > Compare directories > Synchronize (not DN's)" = "Panou > Comparare directoare > Sincronizare (nu din DN)"
-# navigator/settings.py:1195
+# navigator/settings.py:1202
 "Utilities > Process list (not DN's)" = "Utilitare > Listă de procese (nu din DN)"
-# navigator/settings.py:1205
+# navigator/settings.py:1212
 "Utilities > Services (not DN's)" = "Utilitare > Servicii (nu din DN)"
-# navigator/settings.py:1223
+# navigator/settings.py:1230
 "Utilities > System monitor (not DN's)" = "Utilitare > Monitor de sistem (nu din DN)"
-# navigator/settings.py:1235
+# navigator/settings.py:1242
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Opțiuni > Configurare > Comunicații (cmSetupModem din DN)"
-# navigator/settings.py:1474
+# navigator/settings.py:1481
 "Settings could not be saved to {path}: {error}. They stay for this session." = "Setările nu au putut fi salvate în {path}: {error}. Rămân pentru această sesiune."
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "Modificările din {name} nu au putut fi scrise: {error}"
@@ -3971,7 +3991,7 @@ flag = "RO"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} s-a schimbat acolo de când a fost adus. Îl suprascrieți?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} a fost modificat. Îl trimiteți înapoi pe {place}?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1309 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
 "Warning" = "Avertisment"
 # navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
 "Cannot write {path}: {error}" = "{path} nu poate fi scris: {error}"
@@ -4131,15 +4151,23 @@ flag = "RO"
 "Save all" = "Salv.tot"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Arborele proiectului"
+# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:135
+"Language server" = "Server de limbaj"
+# navigator/widgets/editor/commands.py:792
+"Next problem" = "Problema următoare"
+# navigator/widgets/editor/commands.py:799
+"Previous problem" = "Problema anterioară"
+# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:216, navigator/widgets/editor/file_editor/language.py:221
+"Problems" = "Probleme"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) de pe linia {line} nu poate fi scris în {encoding}"
 # navigator/widgets/editor/edit_window/edit_window.py:571
 "Not for SmartPad" = "Nu pentru SmartPad"
 # navigator/widgets/editor/edit_window/edit_window.py:573
 "Only for Markdown and HTML files" = "Doar pentru fișiere Markdown și HTML"
-# navigator/widgets/editor/edit_window/edit_window.py:1307
+# navigator/widgets/editor/edit_window/edit_window.py:1310
 "Untitled" = "Fără titlu"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:810
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:840
 "No block is marked" = "Niciun bloc nu este marcat"
 # navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "Copiere bloc în"
@@ -4181,7 +4209,7 @@ flag = "RO"
 "Cannot open {path}: {error}" = "{path} nu poate fi deschis: {error}"
 # navigator/widgets/editor/edit_window/edit_window.py:793
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "Fișierul {name}\neste marcat doar citire.\nÎl modificați oricum?"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1313
 "File {name} was modified. Save?" = "Fișierul {name} a fost modificat. Îl salvați?"
 # navigator/widgets/editor/edit_window/edit_window.py:396
 "Save file {name}?" = "Salvați fișierul {name}?"
@@ -4193,36 +4221,40 @@ flag = "RO"
 "macros.ini has no macro for this file" = "macros.ini nu are niciun macro pentru acest fișier"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "Nu este o comandă a editorului: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:839
+# navigator/widgets/editor/file_editor/file_editor.py:869
 "Not with soft wrap" = "Nu cu încadrare vizuală"
-# navigator/widgets/editor/file_editor/file_editor.py:841
+# navigator/widgets/editor/file_editor/file_editor.py:871
 "Not with column blocks" = "Nu cu blocuri de coloane"
-# navigator/widgets/editor/file_editor/file_editor.py:725
+# navigator/widgets/editor/file_editor/file_editor.py:751
 "no file name" = "fără nume de fișier"
-# navigator/widgets/editor/file_editor/file_editor.py:813, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:843, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "Nimic de anulat"
-# navigator/widgets/editor/file_editor/file_editor.py:816
+# navigator/widgets/editor/file_editor/file_editor.py:846
 "Nothing to redo" = "Nimic de refăcut"
-# navigator/widgets/editor/file_editor/file_editor.py:829
+# navigator/widgets/editor/file_editor/file_editor.py:859
 "The clipboard is empty" = "Clipboardul e gol"
-# navigator/widgets/editor/file_editor/file_editor.py:836
+# navigator/widgets/editor/file_editor/file_editor.py:866
 "The text is empty" = "Textul e gol"
-# navigator/widgets/editor/file_editor/file_editor.py:844
+# navigator/widgets/editor/file_editor/file_editor.py:874
+"The language server has reported no problems" = "Serverul de limbaj nu a raportat nicio problemă"
+# navigator/widgets/editor/file_editor/file_editor.py:877
 "Line format works on line blocks" = "Formatul de linie funcționează pe blocuri de linii"
-# navigator/widgets/editor/file_editor/file_editor.py:1049
+# navigator/widgets/editor/file_editor/file_editor.py:1098
 "Line and column: a click goes to a line" = "Linie și coloană: un clic duce la o linie"
-# navigator/widgets/editor/file_editor/file_editor.py:1050
+# navigator/widgets/editor/file_editor/file_editor.py:1099
 "The character's code: a click opens the character table" = "Codul caracterului: un clic deschide tabelul de caractere"
-# navigator/widgets/editor/file_editor/file_editor.py:1051
+# navigator/widgets/editor/file_editor/file_editor.py:1100
 "Vertical blocks: a click makes them stream blocks" = "Blocuri verticale: un clic le face blocuri flux"
-# navigator/widgets/editor/file_editor/file_editor.py:1052
+# navigator/widgets/editor/file_editor/file_editor.py:1101
 "Stream blocks: a click makes them vertical" = "Blocuri flux: un clic le face verticale"
-# navigator/widgets/editor/file_editor/file_editor.py:1107
+# navigator/widgets/editor/file_editor/file_editor.py:1156
 "Line endings: a click makes them the next kind, a right click offers them all" = "Terminații de linie: un clic le face tipul următor, un clic dreapta le oferă pe toate"
-# navigator/widgets/editor/file_editor/file_editor.py:1109
+# navigator/widgets/editor/file_editor/file_editor.py:1158
 "Encoding: a click reopens or saves the text in another" = "Codificare: un clic redeschide sau salvează textul în alta"
-# navigator/widgets/editor/file_editor/file_editor.py:820
+# navigator/widgets/editor/file_editor/file_editor.py:850
 "Marker {n} is not placed" = "Marcajul {n} nu este plasat"
+# navigator/widgets/editor/file_editor/language.py:107
+"The language server {name} could not be started: {why}" = "Serverul de limbaj {name} nu a putut fi pornit: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Textul are caractere pe care {encoding} nu le poate scrie, deci nu are octeți de recitit."
 # navigator/widgets/editor/file_editor/line_format.py:72
@@ -5444,48 +5476,50 @@ flag = "RO"
 # navigator/widgets/shell/commands.py:861
 "Highlight File" = "Fișier evidențiere"
 # navigator/widgets/shell/commands.py:869
+"Language Servers File" = "Fișier servere de limbaj"
+# navigator/widgets/shell/commands.py:877
 "Macro File" = "Fișier macro"
-# navigator/widgets/shell/commands.py:875
+# navigator/widgets/shell/commands.py:883
 "Viewers" = "Vizualizatoare"
-# navigator/widgets/shell/commands.py:881
+# navigator/widgets/shell/commands.py:889
 "Editors" = "Editoare"
-# navigator/widgets/shell/commands.py:899
+# navigator/widgets/shell/commands.py:907
 "Panel Defaults" = "Panouri implicite"
-# navigator/widgets/shell/commands.py:909
+# navigator/widgets/shell/commands.py:917
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:921
-"Term" = "Term"
 # navigator/widgets/shell/commands.py:929
+"Term" = "Term"
+# navigator/widgets/shell/commands.py:937
 "Docker shell" = "Shell Docker"
-# navigator/widgets/shell/commands.py:936
-"Podman shell" = "Shell Podman"
 # navigator/widgets/shell/commands.py:944
+"Podman shell" = "Shell Podman"
+# navigator/widgets/shell/commands.py:952
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:953
+# navigator/widgets/shell/commands.py:961
 "Docker" = "Docker"
-# navigator/widgets/shell/commands.py:960
+# navigator/widgets/shell/commands.py:968
 "Podman" = "Podman"
-# navigator/widgets/shell/commands.py:969, navigator/lib/drives/base.py
+# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:979
+# navigator/widgets/shell/commands.py:987
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:988
+# navigator/widgets/shell/commands.py:996
 "Discon" = "Deconect"
-# navigator/widgets/shell/commands.py:997
+# navigator/widgets/shell/commands.py:1005
 "Unroot" = "Unroot"
-# navigator/widgets/shell/commands.py:1006
+# navigator/widgets/shell/commands.py:1014
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1021
-"Comms" = "Comun"
 # navigator/widgets/shell/commands.py:1029
+"Comms" = "Comun"
+# navigator/widgets/shell/commands.py:1037
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1038
+# navigator/widgets/shell/commands.py:1046
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1050
-"GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1058
+"GVfs" = "GVfs"
+# navigator/widgets/shell/commands.py:1066
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1069
+# navigator/widgets/shell/commands.py:1077
 "Backgr" = "Fundal"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Shell root: comenzile rulează ca root până se închide accesul root"
@@ -6643,6 +6677,8 @@ flag = "RO"
 "A new editor numbers its lines in a gutter" = "Un editor nou își numerotează liniile într-o bandă"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Un editor nou arată liniile lungi încadrate la marginea lui, textul neschimbat"
+# navigator/settings.py
+"A new editor opens its text on the language server lsp.ini names for it" = "Un editor nou își deschide textul pe serverul de limbaj pe care lsp.ini îl numește pentru el"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Cum citește editorul un fișier care nu e UTF-8: utf-8 îi păstrează octeții, sau o pagină de cod"
 # navigator/settings.py

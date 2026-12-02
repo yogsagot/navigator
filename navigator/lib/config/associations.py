@@ -68,6 +68,9 @@ QUICK_RUN = "quickrun.ini"
 HIGHLIGHT = "highlight.ini"
 #: The editor's macros (DN's ``MACRO`` blocks in ``DN.HGL``): ``navigator.lib.config.macros``.
 MACROS = "macros.ini"
+#: Which language server the editor talks to for which file (not DN's):
+#: :mod:`navigator.lib.editor.lsp.config` reads it.
+LSP = "lsp.ini"
 #: F2's user menu, DN's ``DN.MNU``: :mod:`navigator.lib.config.usermenu` reads it.
 MENU = "menu.ini"  # usermenu.GLOBAL_NAME, spelt out: importing the user menu is for when it is used
 
@@ -206,6 +209,8 @@ Disk usage = du -sh !\\*
     MENU: files("navigator.assets").joinpath("menu.ini").read_text(encoding="utf-8"),
     # The editor's macros, commented and with a few to start from.
     MACROS: files("navigator.assets").joinpath("macros.ini").read_text(encoding="utf-8"),
+    # Language servers for the editor, commented, the usual ones named.
+    LSP: files("navigator.assets").joinpath("lsp.ini").read_text(encoding="utf-8"),
 }
 
 

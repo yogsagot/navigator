@@ -635,6 +635,49 @@ greyed (`EditWindow.refusal`, `can_preview`) unless `preview_view.preview_format
 - In a project each tab keeps its own (`ProjectTab.preview`/`preview_width`, moved in `_park`/`_show`), and
   `clamp_tree` leaves the preview room.
 
+## Language servers
+
+A departure, asked for (DN's editor knew no language beyond `DN.HGL`'s colours): the Language Server Protocol,
+diagnostics only so far. `navigator/lib/editor/lsp/` is the model, no dependency -- stdio JSON-RPC by hand:
+
+- `protocol.py`: `encode`/`Reader` (Content-Length framing, any cut), `to_character`/`from_character` per line
+  (`utf-32` = code points, offered first; `utf-16` the default; `utf-8`), `clean` (a surrogateescape byte is sent as
+  U+FFFD, one unit in every encoding, so places hold), `uri_of`/`path_of`.
+- `config.py`: `lsp.ini` beside `navigator.ini` (`associations.LSP`, template `navigator/assets/lsp.ini`, seeded,
+  *Options > Language servers file edit*, `EditLSP`): mask sections, `command` (shlex; empty/`none` = no server),
+  `language` (else the mask's extension), `roots` (else `.git;.hg;.svn`; none found, the file's directory).
+  `spec_for`/`root_for` touch the disk -- called through `asyncio.to_thread`.
+- `client.py`: `LanguageClient(spec, root)` -- `asyncio.create_subprocess_exec` (stderr to DEVNULL, its own
+  session), `initialize` then `initialized`; what is sent before is held in `_outbox`. Server requests get the
+  answers of a client that offers nothing (`workspace/configuration` nulls, `applyEdit` refused, unknown -32601).
+  Only `publishDiagnostics` is read. `stop()`: `shutdown`, `exit`, kill after `STOP_TIMEOUT`.
+- `servers.py`: one client per (command, root), `client_for`; a failed one stays listed so it is not retried and
+  `first_failure` says it once (a toast); `released` stops one with no text after `IDLE_SECONDS`; `shutdown()` is
+  a step of `Navigator.on_stop`; `forget()` for tests.
+- `sync.py`: `TextSync` hangs off the buffer (`EditBuffer.language`), so views share it as they share undo. It is a
+  `buffer.listeners` entry: every edit bumps `version`, shifts `problems` (`Problem.moved`, `document.shifted`; the
+  end with `stay`), and `CHANGE_DELAY` later the **whole** text is sent (full sync; no incremental). A report whose
+  `version` is not the text's, or with none while edits are unsent, is dropped. `"replace"` clears the problems.
+
+The editor: `FileEditor.language_server` (reactive, `[editor] language_servers`, default off -- it runs programs --
+no checkbox, Editor > Options > *Language server*, `SwitchLanguageServer`, in `VIEW_STATE`), and the `Language` mixin
+(`file_editor/language.py`). `follow_language()` opens or closes the text as the switch and `path` say; it is
+called from `use_document`, `share`, `resume`, `mounted()` (a window takes its text up before it has an
+application) and Save as; `_leave_buffer` calls `leave_language`, the last view closing it (`didClose`), so a
+parked project tab is closed and reopened. `saved()`/`save()` send `didSave`. Problems repaint through the reactive
+counter `problems_seen` (`_problems_changed`, plus a `WakeEvent`: the reply comes from a task, not a batch).
+
+Shown as: the characters **underlined in their own colours** (`render`, `Problem.covers`; an empty range takes the
+character it stands on, at a line's end the cell past it) -- no theme slot; a mark in `LineGutter`'s blank column
+(`●`/`·`, ascii `!`/`.`) as `LineGutter::error` (the error box's colours), `::warning` (`$modified-title-fg`),
+`::note`, so only with *Line numbers*; `tooltip_at` over a problem says it. `NextProblem`/`PreviousProblem`
+(Alt+Down/Alt+Up, the diff window's keys; round the ends; the message as a toast) and `ShowProblems` (a
+`PopupMenu` of `GotoProblem(index=)` entries, as many as the screen holds from the cursor's line) on Editor >
+Search; all four refused with *The language server has reported no problems*. Only local files: a window on a
+`UseFile` copy (`EditWindow.use_set`) is never opened on a server, which would take the temporary name and folder. Tests: `tests/test_editor_lsp.py`
+with `tests/lsp_fake_server.py` (`XXX` an error, `TODO` a warning; `$FAKE_LSP_LOG`, `$FAKE_LSP_ENCODING`).
+Still to come: hover, definition, completion, formatting, rename, code actions.
+
 ## Projects
 
 File > Projects' window is an `EditWindow` subclass that swaps its one editor's text per tab

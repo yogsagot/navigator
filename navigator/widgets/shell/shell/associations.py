@@ -16,7 +16,7 @@ from navkit.i18n import tr
 from navml.widgets.dialog.dialog import Dialog
 
 from navigator.lib.drives import Location
-from navigator.widgets.shell.commands import EditHGL, EditMacros, QuickRun
+from navigator.widgets.shell.commands import EditHGL, EditLSP, EditMacros, QuickRun
 from navigator.lib.config.associations import EXTENSIONS, HIGHLIGHT, QUICK_RUN
 from navigator.settings import SETTINGS
 
@@ -303,6 +303,12 @@ class Associations(_Base):
 
     async def on_edit_hgl(self, event: EditHGL) -> bool:
         self.spawn(self.edit_associations(HIGHLIGHT))
+        return True
+
+    async def on_edit_lsp(self, event: EditLSP) -> bool:
+        from navigator.lib.config.associations import LSP
+
+        self.spawn(self.edit_associations(LSP))
         return True
 
     async def on_edit_macros(self, event: EditMacros) -> bool:

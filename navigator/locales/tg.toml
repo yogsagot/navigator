@@ -131,7 +131,7 @@ flag = "TJ"
 "Save ~a~s..." = "Захира ~ҳ~амчун..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "Ҳамаро з~а~хира..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
 "New ~v~iew" = "Намуди ~н~ав"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "Бо ҳамин матн боз як тиреза кушодан"
@@ -169,215 +169,231 @@ flag = "TJ"
 "~M~atching bracket" = "Қавси ~ҷ~уфт"
 # navigator/widgets/editor/edit_window/edit_window.nml:336
 "Jump to the bracket that pairs with the one at the cursor" = "Ба қавсе гузаштан, ки бо қавси назди курсор ҷуфт аст"
+# navigator/widgets/editor/edit_window/edit_window.nml:339
+"Ne~x~t problem" = "Мушкили ~о~янда"
+# navigator/widgets/editor/edit_window/edit_window.nml:340
+"Go to the next thing the language server reported" = "Ба чизи навбатие, ки сервери забон хабар дод, гузаштан"
 # navigator/widgets/editor/edit_window/edit_window.nml:341
-"Pla~c~e marker" = "~Н~ишона гузоштан"
+"~P~revious problem" = "Мушкили ~қ~аблӣ"
+# navigator/widgets/editor/edit_window/edit_window.nml:342
+"Go to the thing the language server reported before the cursor" = "Ба чизе, ки сервери забон пеш аз курсор хабар дод, гузаштан"
 # navigator/widgets/editor/edit_window/edit_window.nml:343
-"Keep the cursor's place as one of nine markers" = "Ҷои курсорро ҳамчун яке аз нӯҳ нишона нигоҳ доштан"
-# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
-"Marker ~1~" = "Нишонаи ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Keep the cursor's place as marker 1" = "Ҷои курсорро ҳамчун нишонаи 1 нигоҳ доштан"
-# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
-"Marker ~2~" = "Нишонаи ~2~"
-# navigator/widgets/editor/edit_window/edit_window.nml:347
-"Keep the cursor's place as marker 2" = "Ҷои курсорро ҳамчун нишонаи 2 нигоҳ доштан"
-# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
-"Marker ~3~" = "Нишонаи ~3~"
+"Probl~e~ms..." = "~М~ушкилҳо..."
+# navigator/widgets/editor/edit_window/edit_window.nml:344
+"Everything the language server reported, to choose one to go to" = "Ҳар чизе, ки сервери забон хабар дод, барои интихоби ҷои гузариш"
 # navigator/widgets/editor/edit_window/edit_window.nml:349
-"Keep the cursor's place as marker 3" = "Ҷои курсорро ҳамчун нишонаи 3 нигоҳ доштан"
-# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
-"Marker ~4~" = "Нишонаи ~4~"
+"Pla~c~e marker" = "~Н~ишона гузоштан"
 # navigator/widgets/editor/edit_window/edit_window.nml:351
-"Keep the cursor's place as marker 4" = "Ҷои курсорро ҳамчун нишонаи 4 нигоҳ доштан"
+"Keep the cursor's place as one of nine markers" = "Ҷои курсорро ҳамчун яке аз нӯҳ нишона нигоҳ доштан"
 # navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
-"Marker ~5~" = "Нишонаи ~5~"
+"Marker ~1~" = "Нишонаи ~1~"
 # navigator/widgets/editor/edit_window/edit_window.nml:353
-"Keep the cursor's place as marker 5" = "Ҷои курсорро ҳамчун нишонаи 5 нигоҳ доштан"
+"Keep the cursor's place as marker 1" = "Ҷои курсорро ҳамчун нишонаи 1 нигоҳ доштан"
 # navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
-"Marker ~6~" = "Нишонаи ~6~"
+"Marker ~2~" = "Нишонаи ~2~"
 # navigator/widgets/editor/edit_window/edit_window.nml:355
-"Keep the cursor's place as marker 6" = "Ҷои курсорро ҳамчун нишонаи 6 нигоҳ доштан"
+"Keep the cursor's place as marker 2" = "Ҷои курсорро ҳамчун нишонаи 2 нигоҳ доштан"
 # navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
-"Marker ~7~" = "Нишонаи ~7~"
+"Marker ~3~" = "Нишонаи ~3~"
 # navigator/widgets/editor/edit_window/edit_window.nml:357
-"Keep the cursor's place as marker 7" = "Ҷои курсорро ҳамчун нишонаи 7 нигоҳ доштан"
+"Keep the cursor's place as marker 3" = "Ҷои курсорро ҳамчун нишонаи 3 нигоҳ доштан"
 # navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
-"Marker ~8~" = "Нишонаи ~8~"
+"Marker ~4~" = "Нишонаи ~4~"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
-"Keep the cursor's place as marker 8" = "Ҷои курсорро ҳамчун нишонаи 8 нигоҳ доштан"
+"Keep the cursor's place as marker 4" = "Ҷои курсорро ҳамчун нишонаи 4 нигоҳ доштан"
 # navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
-"Marker ~9~" = "Нишонаи ~9~"
+"Marker ~5~" = "Нишонаи ~5~"
 # navigator/widgets/editor/edit_window/edit_window.nml:361
+"Keep the cursor's place as marker 5" = "Ҷои курсорро ҳамчун нишонаи 5 нигоҳ доштан"
+# navigator/widgets/editor/edit_window/edit_window.nml:362, navigator/widgets/editor/edit_window/edit_window.nml:383
+"Marker ~6~" = "Нишонаи ~6~"
+# navigator/widgets/editor/edit_window/edit_window.nml:363
+"Keep the cursor's place as marker 6" = "Ҷои курсорро ҳамчун нишонаи 6 нигоҳ доштан"
+# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:385
+"Marker ~7~" = "Нишонаи ~7~"
+# navigator/widgets/editor/edit_window/edit_window.nml:365
+"Keep the cursor's place as marker 7" = "Ҷои курсорро ҳамчун нишонаи 7 нигоҳ доштан"
+# navigator/widgets/editor/edit_window/edit_window.nml:366, navigator/widgets/editor/edit_window/edit_window.nml:387
+"Marker ~8~" = "Нишонаи ~8~"
+# navigator/widgets/editor/edit_window/edit_window.nml:367
+"Keep the cursor's place as marker 8" = "Ҷои курсорро ҳамчун нишонаи 8 нигоҳ доштан"
+# navigator/widgets/editor/edit_window/edit_window.nml:368, navigator/widgets/editor/edit_window/edit_window.nml:389
+"Marker ~9~" = "Нишонаи ~9~"
+# navigator/widgets/editor/edit_window/edit_window.nml:369
 "Keep the cursor's place as marker 9" = "Ҷои курсорро ҳамчун нишонаи 9 нигоҳ доштан"
-# navigator/widgets/editor/edit_window/edit_window.nml:362
-"G~o~ to marker" = "Ба нишона ~г~узаштан"
-# navigator/widgets/editor/edit_window/edit_window.nml:364
-"Take the cursor back to a place kept as a marker" = "Курсорро ба ҷое, ки ҳамчун нишона нигоҳ дошта шудааст, баргардондан"
-# navigator/widgets/editor/edit_window/edit_window.nml:366
-"Take the cursor back to marker 1" = "Курсорро ба нишонаи 1 баргардондан"
-# navigator/widgets/editor/edit_window/edit_window.nml:368
-"Take the cursor back to marker 2" = "Курсорро ба нишонаи 2 баргардондан"
 # navigator/widgets/editor/edit_window/edit_window.nml:370
-"Take the cursor back to marker 3" = "Курсорро ба нишонаи 3 баргардондан"
+"G~o~ to marker" = "Ба нишона ~г~узаштан"
 # navigator/widgets/editor/edit_window/edit_window.nml:372
-"Take the cursor back to marker 4" = "Курсорро ба нишонаи 4 баргардондан"
+"Take the cursor back to a place kept as a marker" = "Курсорро ба ҷое, ки ҳамчун нишона нигоҳ дошта шудааст, баргардондан"
 # navigator/widgets/editor/edit_window/edit_window.nml:374
-"Take the cursor back to marker 5" = "Курсорро ба нишонаи 5 баргардондан"
+"Take the cursor back to marker 1" = "Курсорро ба нишонаи 1 баргардондан"
 # navigator/widgets/editor/edit_window/edit_window.nml:376
-"Take the cursor back to marker 6" = "Курсорро ба нишонаи 6 баргардондан"
+"Take the cursor back to marker 2" = "Курсорро ба нишонаи 2 баргардондан"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Take the cursor back to marker 7" = "Курсорро ба нишонаи 7 баргардондан"
+"Take the cursor back to marker 3" = "Курсорро ба нишонаи 3 баргардондан"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"Take the cursor back to marker 8" = "Курсорро ба нишонаи 8 баргардондан"
+"Take the cursor back to marker 4" = "Курсорро ба нишонаи 4 баргардондан"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"Take the cursor back to marker 9" = "Курсорро ба нишонаи 9 баргардондан"
-# navigator/widgets/editor/edit_window/edit_window.nml:383
-"Pa~r~agraph" = "~С~арсатр"
-# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:397
-"~J~ustify" = "~Б~аробар кардан"
+"Take the cursor back to marker 5" = "Курсорро ба нишонаи 5 баргардондан"
+# navigator/widgets/editor/edit_window/edit_window.nml:384
+"Take the cursor back to marker 6" = "Курсорро ба нишонаи 6 баргардондан"
 # navigator/widgets/editor/edit_window/edit_window.nml:386
-"Justify the block's paragraph to both margins" = "Сарсатри блокро аз ду канор баробар кардан"
-# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:399
-"~R~ight" = "~Р~ост"
-# navigator/widgets/editor/edit_window/edit_window.nml:388, navigator/widgets/editor/edit_window/edit_window.nml:401
-"~L~eft" = "~Ч~ап"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:403
-"~C~enter" = "~М~арказ"
+"Take the cursor back to marker 7" = "Курсорро ба нишонаи 7 баргардондан"
+# navigator/widgets/editor/edit_window/edit_window.nml:388
+"Take the cursor back to marker 8" = "Курсорро ба нишонаи 8 баргардондан"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Take the cursor back to marker 9" = "Курсорро ба нишонаи 9 баргардондан"
+# navigator/widgets/editor/edit_window/edit_window.nml:391
+"Pa~r~agraph" = "~С~арсатр"
+# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/edit_window/edit_window.nml:405
+"~J~ustify" = "~Б~аробар кардан"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"Current li~n~e" = "Сатри ~ҷ~орӣ"
-# navigator/widgets/editor/edit_window/edit_window.nml:396
-"Format the cursor's line alone" = "Танҳо сатри курсорро формат кардан"
-# navigator/widgets/editor/edit_window/edit_window.nml:398
-"Justify the cursor's line to both margins" = "Сатри курсорро аз ду канор баробар кардан"
-# navigator/widgets/editor/edit_window/edit_window.nml:400
-"Put the cursor's line against the right margin" = "Сатри курсорро ба канори рост гузоштан"
+"Justify the block's paragraph to both margins" = "Сарсатри блокро аз ду канор баробар кардан"
+# navigator/widgets/editor/edit_window/edit_window.nml:395, navigator/widgets/editor/edit_window/edit_window.nml:407
+"~R~ight" = "~Р~ост"
+# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/edit_window/edit_window.nml:409
+"~L~eft" = "~Ч~ап"
+# navigator/widgets/editor/edit_window/edit_window.nml:397, navigator/widgets/editor/edit_window/edit_window.nml:411
+"~C~enter" = "~М~арказ"
 # navigator/widgets/editor/edit_window/edit_window.nml:402
-"Put the cursor's line at the left margin" = "Сатри курсорро ба канори чап гузоштан"
+"Current li~n~e" = "Сатри ~ҷ~орӣ"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"Center the cursor's line between the margins" = "Сатри курсорро дар байни канорҳо гузоштан"
+"Format the cursor's line alone" = "Танҳо сатри курсорро формат кардан"
 # navigator/widgets/editor/edit_window/edit_window.nml:406
-"~M~argins..." = "~К~анорҳо..."
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/editor/edit_window/edit_window.nml:461 ...
-"~B~lock" = "Б~л~ок"
+"Justify the cursor's line to both margins" = "Сатри курсорро аз ду канор баробар кардан"
+# navigator/widgets/editor/edit_window/edit_window.nml:408
+"Put the cursor's line against the right margin" = "Сатри курсорро ба канори рост гузоштан"
+# navigator/widgets/editor/edit_window/edit_window.nml:410
+"Put the cursor's line at the left margin" = "Сатри курсорро ба канори чап гузоштан"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Mar~k~ start" = "Оғ~о~зи блок"
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Begin the block at the cursor" = "Блокро аз курсор оғоз кардан"
+"Center the cursor's line between the margins" = "Сатри курсорро дар байни канорҳо гузоштан"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"Mark ~e~nd" = "Охири ~б~лок"
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"End the block at the cursor" = "Блокро дар курсор анҷом додан"
-# navigator/widgets/editor/edit_window/edit_window.nml:416
-"Mark ~w~ord" = "Қайди ~к~алима"
-# navigator/widgets/editor/edit_window/edit_window.nml:417
-"Mark the word at the cursor as the block" = "Калимаи назди курсорро ҳамчун блок қайд кардан"
-# navigator/widgets/editor/edit_window/edit_window.nml:418
-"Mark li~n~e" = "Қайди с~а~тр"
-# navigator/widgets/editor/edit_window/edit_window.nml:419
-"Mark the cursor's line as the block" = "Сатри курсорро ҳамчун блок қайд кардан"
+"~M~argins..." = "~К~анорҳо..."
+# navigator/widgets/editor/edit_window/edit_window.nml:415, navigator/widgets/editor/edit_window/edit_window.nml:464, navigator/widgets/editor/edit_window/edit_window.nml:469 ...
+"~B~lock" = "Б~л~ок"
+# navigator/widgets/editor/edit_window/edit_window.nml:420
+"Mar~k~ start" = "Оғ~о~зи блок"
 # navigator/widgets/editor/edit_window/edit_window.nml:421
-"~G~o to block start" = "Ба оғози блок ~г~узаштан"
+"Begin the block at the cursor" = "Блокро аз курсор оғоз кардан"
 # navigator/widgets/editor/edit_window/edit_window.nml:422
-"Take the cursor to where the block begins" = "Курсорро ба ҷои оғози блок бурдан"
+"Mark ~e~nd" = "Охири ~б~лок"
 # navigator/widgets/editor/edit_window/edit_window.nml:423
-"Go to block en~d~" = "Ба охири блок гу~з~аштан"
+"End the block at the cursor" = "Блокро дар курсор анҷом додан"
 # navigator/widgets/editor/edit_window/edit_window.nml:424
-"Take the cursor to where the block ends" = "Курсорро ба ҷои анҷоми блок бурдан"
+"Mark ~w~ord" = "Қайди ~к~алима"
+# navigator/widgets/editor/edit_window/edit_window.nml:425
+"Mark the word at the cursor as the block" = "Калимаи назди курсорро ҳамчун блок қайд кардан"
 # navigator/widgets/editor/edit_window/edit_window.nml:426
-"~M~ove" = "К~ӯ~чонидан"
-# navigator/widgets/editor/edit_window/edit_window.nml:428
-"~I~ndent" = "~Ф~осила"
+"Mark li~n~e" = "Қайди с~а~тр"
+# navigator/widgets/editor/edit_window/edit_window.nml:427
+"Mark the cursor's line as the block" = "Сатри курсорро ҳамчун блок қайд кардан"
 # navigator/widgets/editor/edit_window/edit_window.nml:429
-"~U~nindent" = "~Ҳ~азфи фосила"
+"~G~o to block start" = "Ба оғози блок ~г~узаштан"
+# navigator/widgets/editor/edit_window/edit_window.nml:430
+"Take the cursor to where the block begins" = "Курсорро ба ҷои оғози блок бурдан"
 # navigator/widgets/editor/edit_window/edit_window.nml:431
-"~H~ide/show block" = "~П~инҳон/нишон додани блок"
+"Go to block en~d~" = "Ба охири блок гу~з~аштан"
 # navigator/widgets/editor/edit_window/edit_window.nml:432
-"Hide the marked block, or show it again" = "Блоки қайдшударо пинҳон кардан ё боз нишон додан"
+"Take the cursor to where the block ends" = "Курсорро ба ҷои анҷоми блок бурдан"
 # navigator/widgets/editor/edit_window/edit_window.nml:434
-"U~p~percase" = "Ҳа~р~фҳои калон"
-# navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:457
-"~L~owercase" = "Ҳарфҳои х~у~рд"
+"~M~ove" = "К~ӯ~чонидан"
 # navigator/widgets/editor/edit_window/edit_window.nml:436
-"Capi~t~alize" = "Ҳарф~и~ аввал калон"
-# navigator/widgets/editor/edit_window/edit_window.nml:438
-"~S~ort" = "~Т~артиб"
+"~I~ndent" = "~Ф~осила"
+# navigator/widgets/editor/edit_window/edit_window.nml:437
+"~U~nindent" = "~Ҳ~азфи фосила"
 # navigator/widgets/editor/edit_window/edit_window.nml:439
-"Sort the lines by the column block" = "Сатрҳоро аз рӯи блоки сутун тартиб додан"
-# navigator/widgets/editor/edit_window/edit_window.nml:441
-"C~a~lculate sum" = "Ҳисоби ~ҷ~амъ"
+"~H~ide/show block" = "~П~инҳон/нишон додани блок"
+# navigator/widgets/editor/edit_window/edit_window.nml:440
+"Hide the marked block, or show it again" = "Блоки қайдшударо пинҳон кардан ё боз нишон додан"
 # navigator/widgets/editor/edit_window/edit_window.nml:442
-"Add up the column block's numbers; the sum goes to the clipboard" = "Рақамҳои блоки сутунро ҷамъ кардан; ҷамъ ба буфер меравад"
-# navigator/widgets/editor/edit_window/edit_window.nml:443
-"~M~isc" = "Гун~о~гун"
-# navigator/widgets/editor/edit_window/edit_window.nml:445
-"Insert ~d~ate" = "Гузоштани ~с~ана"
+"U~p~percase" = "Ҳа~р~фҳои калон"
+# navigator/widgets/editor/edit_window/edit_window.nml:443, navigator/widgets/editor/edit_window/edit_window.nml:465
+"~L~owercase" = "Ҳарфҳои х~у~рд"
+# navigator/widgets/editor/edit_window/edit_window.nml:444
+"Capi~t~alize" = "Ҳарф~и~ аввал калон"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"Insert ~t~ime" = "Гузоштани ~в~ақт"
+"~S~ort" = "~Т~артиб"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Du~p~licate line" = "~Т~акрори сатр"
-# navigator/widgets/editor/edit_window/edit_window.nml:448, navigator/widgets/shell/main_menu/main_menu.nml:377
-"Character ta~b~le" = "Ҷадвали ~а~ломатҳо"
+"Sort the lines by the column block" = "Сатрҳоро аз рӯи блоки сутун тартиб додан"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Line Dra~w~ing" = "~Х~аткашӣ"
+"C~a~lculate sum" = "Ҳисоби ~ҷ~амъ"
 # navigator/widgets/editor/edit_window/edit_window.nml:450
+"Add up the column block's numbers; the sum goes to the clipboard" = "Рақамҳои блоки сутунро ҷамъ кардан; ҷамъ ба буфер меравад"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"~M~isc" = "Гун~о~гун"
+# navigator/widgets/editor/edit_window/edit_window.nml:453
+"Insert ~d~ate" = "Гузоштани ~с~ана"
+# navigator/widgets/editor/edit_window/edit_window.nml:454
+"Insert ~t~ime" = "Гузоштани ~в~ақт"
+# navigator/widgets/editor/edit_window/edit_window.nml:455
+"Du~p~licate line" = "~Т~акрори сатр"
+# navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "Ҷадвали ~а~ломатҳо"
+# navigator/widgets/editor/edit_window/edit_window.nml:457
+"Line Dra~w~ing" = "~Х~аткашӣ"
+# navigator/widgets/editor/edit_window/edit_window.nml:458
 "Draw lines with the arrow keys: off, single, double" = "Бо тугмаҳои тир хат кашидан: хомӯш, якка, дукарата"
-# navigator/widgets/editor/edit_window/edit_window.nml:452
+# navigator/widgets/editor/edit_window/edit_window.nml:460
 "~U~ppercase" = "Ҳарфҳои ~к~алон"
-# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/editor/edit_window/edit_window.nml:459, navigator/widgets/editor/edit_window/edit_window.nml:464
+# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/edit_window/edit_window.nml:467, navigator/widgets/editor/edit_window/edit_window.nml:472
 "~W~ord" = "~К~алима"
-# navigator/widgets/editor/edit_window/edit_window.nml:455, navigator/widgets/editor/edit_window/edit_window.nml:460, navigator/widgets/editor/edit_window/edit_window.nml:465
+# navigator/widgets/editor/edit_window/edit_window.nml:463, navigator/widgets/editor/edit_window/edit_window.nml:468, navigator/widgets/editor/edit_window/edit_window.nml:473
 "~L~ine" = "~С~атр"
-# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:470, navigator/widgets/editor/file_editor/mouse.py:83
 "~C~apitalize" = "~Ҳ~арфи аввал калон"
-# navigator/widgets/editor/edit_window/edit_window.nml:467
-"Optio~n~s" = "~П~араметрҳо"
-# navigator/widgets/editor/edit_window/edit_window.nml:469
-"~B~ackspace indents" = "Backspace ~ф~осила"
-# navigator/widgets/editor/edit_window/edit_window.nml:470
-"Backspace at a line's start goes back to an indent above" = "Backspace дар оғози сатр ба фосилаи болоӣ бармегардад"
-# navigator/widgets/editor/edit_window/edit_window.nml:471
-"AutoB~r~ackets" = "Худ~қ~авсҳо"
-# navigator/widgets/editor/edit_window/edit_window.nml:472
-"Auto~i~ndent" = "~Х~удфосила"
-# navigator/widgets/editor/edit_window/edit_window.nml:473
-"~A~uto wrap" = "Худ~г~узариш"
-# navigator/widgets/editor/edit_window/edit_window.nml:474, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "~Б~аробаркунӣ ҳангоми гузариш"
 # navigator/widgets/editor/edit_window/edit_window.nml:475
-"Widen a wrapped line to the margin" = "Сатри гузаронидашударо то канор васеъ кардан"
-# navigator/widgets/editor/edit_window/edit_window.nml:476, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "Блокҳои ~а~моцӣ"
+"Optio~n~s" = "~П~араметрҳо"
 # navigator/widgets/editor/edit_window/edit_window.nml:477
-"Mark column blocks instead of line ones" = "Ба ҷои блокҳои сатр блокҳои сутунро қайд кардан"
-# navigator/widgets/editor/edit_window/edit_window.nml:478, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "Пуркунии ~о~птималӣ"
+"~B~ackspace indents" = "Backspace ~ф~осила"
+# navigator/widgets/editor/edit_window/edit_window.nml:478
+"Backspace at a line's start goes back to an indent above" = "Backspace дар оғози сатр ба фосилаи болоӣ бармегардад"
 # navigator/widgets/editor/edit_window/edit_window.nml:479
-"Write blanks as tabs where they reach a tab stop" = "Фосилаҳое, ки ба таваққуфи табулятсия мерасанд, ҳамчун табулятсия навиштан"
+"AutoB~r~ackets" = "Худ~қ~авсҳо"
+# navigator/widgets/editor/edit_window/edit_window.nml:480
+"Auto~i~ndent" = "~Х~удфосила"
 # navigator/widgets/editor/edit_window/edit_window.nml:481
-"~T~ab characters" = "Аломатҳои ~т~абулятсия"
-# navigator/widgets/editor/edit_window/edit_window.nml:482
-"Tab types tab characters, not spaces" = "Tab на фосила, балки аломати табулятсия мегузорад"
-# navigator/widgets/editor/edit_window/edit_window.nml:484
-"Soft ~w~rap" = "Гузариши ~н~арм"
+"~A~uto wrap" = "Худ~г~узариш"
+# navigator/widgets/editor/edit_window/edit_window.nml:482, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "~Б~аробаркунӣ ҳангоми гузариш"
+# navigator/widgets/editor/edit_window/edit_window.nml:483
+"Widen a wrapped line to the margin" = "Сатри гузаронидашударо то канор васеъ кардан"
+# navigator/widgets/editor/edit_window/edit_window.nml:484, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "Блокҳои ~а~моцӣ"
 # navigator/widgets/editor/edit_window/edit_window.nml:485
-"Show long lines wrapped at the edge, the text unchanged" = "Сатрҳои дарозро дар канор гузаронида нишон додан, матн тағйир намеёбад"
+"Mark column blocks instead of line ones" = "Ба ҷои блокҳои сатр блокҳои сутунро қайд кардан"
+# navigator/widgets/editor/edit_window/edit_window.nml:486, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "Пуркунии ~о~птималӣ"
 # navigator/widgets/editor/edit_window/edit_window.nml:487
-"Split ~p~review" = "Пешна~м~оиш дар паҳлу"
-# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/option_items.py:116
-"Show a Markdown or HTML text rendered beside itself" = "Матни Markdown ё HTML-ро коркардашуда дар паҳлуяш нишон додан"
+"Write blanks as tabs where they reach a tab stop" = "Фосилаҳое, ки ба таваққуфи табулятсия мерасанд, ҳамчун табулятсия навиштан"
+# navigator/widgets/editor/edit_window/edit_window.nml:489
+"~T~ab characters" = "Аломатҳои ~т~абулятсия"
 # navigator/widgets/editor/edit_window/edit_window.nml:490
-"Line ~n~umbers" = "~Р~ақамҳои сатр"
-# navigator/widgets/editor/edit_window/edit_window.nml:491
-"Number the lines in a gutter beside the text" = "Сатрҳоро дар лавҳаи паҳлӯи матн рақамгузорӣ кардан"
+"Tab types tab characters, not spaces" = "Tab на фосила, балки аломати табулятсия мегузорад"
 # navigator/widgets/editor/edit_window/edit_window.nml:492
-"Current ~l~ine highlight" = "Ҷудо кардани ~с~атри ҷорӣ"
+"Soft ~w~rap" = "Гузариши ~н~арм"
 # navigator/widgets/editor/edit_window/edit_window.nml:493
-"Current ~c~olumn highlight" = "Ҷудо кардани сут~у~ни ҷорӣ"
-# navigator/widgets/editor/edit_window/edit_window.nml:494
-"Syntax ~h~ighlight" = "Ранг~и~ синтаксис"
-# navigator/widgets/editor/edit_window/edit_window.nml:496
-"Show hi~d~den characters" = "Нишон додани аломатҳои ~п~инҳон"
+"Show long lines wrapped at the edge, the text unchanged" = "Сатрҳои дарозро дар канор гузаронида нишон додан, матн тағйир намеёбад"
+# navigator/widgets/editor/edit_window/edit_window.nml:495
+"Split ~p~review" = "Пешна~м~оиш дар паҳлу"
+# navigator/widgets/editor/edit_window/edit_window.nml:496, navigator/widgets/editor/option_items.py:116
+"Show a Markdown or HTML text rendered beside itself" = "Матни Markdown ё HTML-ро коркардашуда дар паҳлуяш нишон додан"
+# navigator/widgets/editor/edit_window/edit_window.nml:498
+"Line ~n~umbers" = "~Р~ақамҳои сатр"
+# navigator/widgets/editor/edit_window/edit_window.nml:499
+"Number the lines in a gutter beside the text" = "Сатрҳоро дар лавҳаи паҳлӯи матн рақамгузорӣ кардан"
 # navigator/widgets/editor/edit_window/edit_window.nml:501
+"Lan~g~uage server" = "Сервери ~з~абон"
+# navigator/widgets/editor/edit_window/edit_window.nml:502
+"Open the text on the language server lsp.ini names for it" = "Матнро дар сервери забоне, ки lsp.ini барояш муайян мекунад, кушодан"
+# navigator/widgets/editor/edit_window/edit_window.nml:503
+"Current ~l~ine highlight" = "Ҷудо кардани ~с~атри ҷорӣ"
+# navigator/widgets/editor/edit_window/edit_window.nml:504
+"Current ~c~olumn highlight" = "Ҷудо кардани сут~у~ни ҷорӣ"
+# navigator/widgets/editor/edit_window/edit_window.nml:505
+"Syntax ~h~ighlight" = "Ранг~и~ синтаксис"
+# navigator/widgets/editor/edit_window/edit_window.nml:507
+"Show hi~d~den characters" = "Нишон додани аломатҳои ~п~инҳон"
+# navigator/widgets/editor/edit_window/edit_window.nml:512
 "File t~y~pe" = "Н~а~муди файл"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Иваз кардан"
@@ -1789,7 +1805,7 @@ flag = "TJ"
 "1~0~ minutes" = "1~0~ дақиқа"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "Даъвати ҳифзкунанда бо ~м~уш"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1481, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
 "Settings" = "Танзимот"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Муҳаррир ва намоишгари дохилӣ, буфер, файлҳои муваққатӣ, хатоҳо ва дастрасии root"
@@ -2207,7 +2223,7 @@ flag = "TJ"
 "Pro~j~ects" = "~Л~оиҳаҳо"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Кушодани ҷузвдон ҳамчун лоиҳа: дарахти он ва файлҳояш дар варақаҳо"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:603
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
 "~L~ist..." = "~Р~ӯйхат..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Лоиҳаҳои пештар кушодашуда, аз навтарин"
@@ -2557,67 +2573,71 @@ flag = "TJ"
 "Macro file e~d~it..." = "~Ф~айли макро..."
 # navigator/widgets/shell/main_menu/main_menu.nml:546
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Таҳрири macros.ini: макросҳои муҳаррир, ки Ctrl+J 0 пешниҳод мекунад"
-# navigator/widgets/shell/main_menu/main_menu.nml:547
-"~G~lobal menu definition..." = "Менюи ~у~мумӣ..."
-# navigator/widgets/shell/main_menu/main_menu.nml:549
-"Edit the F2 user menu used everywhere" = "Таҳрири менюи корбари F2, ки дар ҳама ҷо истифода мешавад"
+# navigator/widgets/shell/main_menu/main_menu.nml:548
+"Lang~u~age servers file edit..." = "Файли ~с~ерверҳои забон..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Local ~m~enu definition..." = "М~е~нюи маҳаллӣ..."
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Edit this directory's own F2 user menu" = "Таҳрири менюи корбари F2-и худи ин ҷузвдон"
+"Edit lsp.ini: which language server the editor uses for which file" = "Таҳрири lsp.ini: муҳаррир барои кадом файл кадом сервери забонро истифода мебарад"
+# navigator/widgets/shell/main_menu/main_menu.nml:551
+"~G~lobal menu definition..." = "Менюи ~у~мумӣ..."
 # navigator/widgets/shell/main_menu/main_menu.nml:553
-"~V~iewers..." = "~Н~амоишгарҳо..."
-# navigator/widgets/shell/main_menu/main_menu.nml:555
-"Edit viewers.ini: the external viewer for each kind of file" = "Таҳрири viewers.ini: намоишгари берунӣ барои ҳар навъи файл"
+"Edit the F2 user menu used everywhere" = "Таҳрири менюи корбари F2, ки дар ҳама ҷо истифода мешавад"
+# navigator/widgets/shell/main_menu/main_menu.nml:554
+"Local ~m~enu definition..." = "М~е~нюи маҳаллӣ..."
 # navigator/widgets/shell/main_menu/main_menu.nml:556
-"~E~ditors..." = "Му~ҳ~аррирҳо..."
-# navigator/widgets/shell/main_menu/main_menu.nml:558
-"Edit editors.ini: the external editor for each kind of file" = "Таҳрири editors.ini: муҳаррири берунӣ барои ҳар навъи файл"
+"Edit this directory's own F2 user menu" = "Таҳрири менюи корбари F2-и худи ин ҷузвдон"
+# navigator/widgets/shell/main_menu/main_menu.nml:557
+"~V~iewers..." = "~Н~амоишгарҳо..."
+# navigator/widgets/shell/main_menu/main_menu.nml:559
+"Edit viewers.ini: the external viewer for each kind of file" = "Таҳрири viewers.ini: намоишгари берунӣ барои ҳар навъи файл"
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~S~ave desktop" = "За~х~ираи мизи корӣ"
+"~E~ditors..." = "Му~ҳ~аррирҳо..."
 # navigator/widgets/shell/main_menu/main_menu.nml:562
+"Edit editors.ini: the external editor for each kind of file" = "Таҳрири editors.ini: муҳаррири берунӣ барои ҳар навъи файл"
+# navigator/widgets/shell/main_menu/main_menu.nml:564
+"~S~ave desktop" = "За~х~ираи мизи корӣ"
+# navigator/widgets/shell/main_menu/main_menu.nml:566
 "Keep the open windows, to have them back later" = "Тирезаҳои кушодаро нигоҳ доштан, то баъдтар баргардонед"
-# navigator/widgets/shell/main_menu/main_menu.nml:563
-"~L~oad desktop" = "Б~о~р кардани мизи корӣ"
-# navigator/widgets/shell/main_menu/main_menu.nml:565
-"Replace these windows with the ones last saved" = "Ин тирезаҳоро бо охирин захирашудаҳо иваз кардан"
 # navigator/widgets/shell/main_menu/main_menu.nml:567
-"C~o~lors..." = "Ран~г~ҳо..."
+"~L~oad desktop" = "Б~о~р кардани мизи корӣ"
 # navigator/widgets/shell/main_menu/main_menu.nml:569
-"S~t~ore palette" = "Захираи ~п~алитра"
+"Replace these windows with the ones last saved" = "Ин тирезаҳоро бо охирин захирашудаҳо иваз кардан"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"Save the colours as a theme of your own" = "Рангҳоро ҳамчун мавзӯи худатон захира кардан"
-# navigator/widgets/shell/main_menu/main_menu.nml:572
-"Lo~a~d palette" = "Бор кардани п~а~литра"
-# navigator/widgets/shell/main_menu/main_menu.nml:574
-"Use colours saved in a file" = "Рангҳои дар файл захирашударо истифода бурдан"
+"C~o~lors..." = "Ран~г~ҳо..."
+# navigator/widgets/shell/main_menu/main_menu.nml:573
+"S~t~ore palette" = "Захираи ~п~алитра"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"~W~indow" = "~Т~иреза"
+"Save the colours as a theme of your own" = "Рангҳоро ҳамчун мавзӯи худатон захира кардан"
+# navigator/widgets/shell/main_menu/main_menu.nml:576
+"Lo~a~d palette" = "Бор кардани п~а~литра"
 # navigator/widgets/shell/main_menu/main_menu.nml:578
-"Arrange, switch between and close windows" = "Ҷобаҷокунӣ, гузариш ва пӯшидани тирезаҳо"
+"Use colours saved in a file" = "Рангҳои дар файл захирашударо истифода бурдан"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
+"~W~indow" = "~Т~иреза"
+# navigator/widgets/shell/main_menu/main_menu.nml:582
+"Arrange, switch between and close windows" = "Ҷобаҷокунӣ, гузариш ва пӯшидани тирезаҳо"
+# navigator/widgets/shell/main_menu/main_menu.nml:583
 "~T~ile" = "~П~аҳлӯ ба паҳлӯ"
-# navigator/widgets/shell/main_menu/main_menu.nml:581
+# navigator/widgets/shell/main_menu/main_menu.nml:585
 "C~a~scade" = "~З~инапоя"
-# navigator/widgets/shell/main_menu/main_menu.nml:587
-"Open another window on this editor's text" = "Бо матни ин муҳаррир боз як тиреза кушодан"
-# navigator/widgets/shell/main_menu/main_menu.nml:588
-"Cl~o~se all" = "~Ҳ~амаро пӯшидан"
 # navigator/widgets/shell/main_menu/main_menu.nml:591
+"Open another window on this editor's text" = "Бо матни ин муҳаррир боз як тиреза кушодан"
+# navigator/widgets/shell/main_menu/main_menu.nml:592
+"Cl~o~se all" = "~Ҳ~амаро пӯшидан"
+# navigator/widgets/shell/main_menu/main_menu.nml:595
 "~S~ize/Move" = "~А~ндоза/Ҷой"
-# navigator/widgets/shell/main_menu/main_menu.nml:593
+# navigator/widgets/shell/main_menu/main_menu.nml:597
 "Move and size the window with the keyboard" = "Тирезаро бо клавиатура кӯчонидан ва андозаашро иваз кардан"
-# navigator/widgets/shell/main_menu/main_menu.nml:594
-"~Z~oom" = "~К~алон кардан"
-# navigator/widgets/shell/main_menu/main_menu.nml:596
-"~N~ext" = "На~в~батӣ"
 # navigator/widgets/shell/main_menu/main_menu.nml:598
+"~Z~oom" = "~К~алон кардан"
+# navigator/widgets/shell/main_menu/main_menu.nml:600
+"~N~ext" = "На~в~батӣ"
+# navigator/widgets/shell/main_menu/main_menu.nml:602
 "~P~revious" = "~Қ~аблӣ"
-# navigator/widgets/shell/main_menu/main_menu.nml:605
-"All the windows, to switch to one or close it" = "Ҳамаи тирезаҳо, барои гузаштан ба яке ё пӯшидани он"
-# navigator/widgets/shell/main_menu/main_menu.nml:607
-"~B~ackground operation..." = "А~м~али заминавӣ..."
 # navigator/widgets/shell/main_menu/main_menu.nml:609
+"All the windows, to switch to one or close it" = "Ҳамаи тирезаҳо, барои гузаштан ба яке ё пӯшидани он"
+# navigator/widgets/shell/main_menu/main_menu.nml:611
+"~B~ackground operation..." = "А~м~али заминавӣ..."
+# navigator/widgets/shell/main_menu/main_menu.nml:613
 "Bring back the progress box of a copy or an erase running in the background" = "Қуттии пешрафти нусха ё несткунии дар замина буда баргардондан"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Параметрҳои меню"
@@ -2997,25 +3017,25 @@ flag = "TJ"
 "~F~irst row is a header" = "~С~атри аввал сарлавҳа аст"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~x~"
-# navigator/__main__.py:751
+# navigator/__main__.py:758
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Буфери мизи кориро хондан нашуд, бинобар ин Navigator нусхаи охирини худро гузошт. Барои мубодилаи буфер бо барномаҳои дигар xclip ё xsel (X11), ё wl-clipboard (Wayland) насб кунед."
-# navigator/__main__.py:553, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
 "A program in the console has the keys" = "Тугмаҳо ба барномаи консол тааллуқ доранд"
-# navigator/__main__.py:555
+# navigator/__main__.py:562
 "The console is over the windows: Alt-X is the program's" = "Консол болои тирезаҳост: Alt-X аз они барнома аст"
-# navigator/__main__.py:667
+# navigator/__main__.py:674
 "{n} operation is running in the background. Stop it and quit?" = ["{n} амал дар замина иҷро мешавад. Онро қатъ карда бароед?", "{n} амал дар замина иҷро мешавад. Онҳоро қатъ карда бароед?"]
 # navigator/__main__.py:220
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "Дар дохили tmux Navigator коркарди аз рост ба чапи худи терминалро хомӯш карда наметавонад. Агар матни ибрӣ ё арабӣ баръакс хонда шавад, онро дар танзимоти терминал хомӯш кунед."
-# navigator/__main__.py:558
+# navigator/__main__.py:565
 "The command line is hidden" = "Сатри фармон пинҳон аст"
-# navigator/__main__.py:561, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
 "The editor has the keys" = "Тугмаҳо аз они муҳаррир аст"
 # navigator/__main__.py:222
 "Right-to-left text" = "Матни аз рост ба чап"
-# navigator/__main__.py:1154
+# navigator/__main__.py:1161
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: ҳангоми баромад {n} қадами тозакунӣ ноком шуд; ба {log} нигаред", "nav: ҳангоми баромад {n} қадами тозакунӣ ноком шуд; ба {log} нигаред"]
-# navigator/__main__.py:756
+# navigator/__main__.py:763
 "Clipboard" = "Буфер"
 # navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
 "Cannot edit file" = "Файлро таҳрир кардан мумкин нест"
@@ -3691,49 +3711,49 @@ flag = "TJ"
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "Параметрҳо > Конфигуратсия > Тасдиқҳо (dlgConfirmations-и DN)"
 # navigator/settings.py:536
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "Параметрҳо > Конфигуратсия > Муҳаррир/Намоишгар -- муҳаррир (dlgEditorDefaults-и DN)"
-# navigator/settings.py:620
+# navigator/settings.py:627
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "Параметрҳо > Конфигуратсия > Муҳаррир/Намоишгар -- намоишгар (dlgEditorDefaults-и DN)"
-# navigator/settings.py:706
+# navigator/settings.py:713
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "Параметрҳо > Мудири файл > Танзим (dlgFMSetup-и DN)"
-# navigator/settings.py:794
+# navigator/settings.py:801
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "Параметрҳо > Мудири файл > Пешфарзҳои панел (dlgFMDefaults-и DN)"
-# navigator/settings.py:848
+# navigator/settings.py:855
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "Параметрҳо > Мудири файл > Панели маълумот (dlgDriveInfoSetup-и DN)"
-# navigator/settings.py:887
+# navigator/settings.py:894
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "Параметрҳо > Мудири файл > Пешфарзҳои сутун (dlgColumnsDefaults-и DN)"
-# navigator/settings.py:935
+# navigator/settings.py:942
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "Параметрҳо > Мудири файл > Гурӯҳҳои ранг (dlgHighlightGroups-и DN)"
-# navigator/settings.py:950
+# navigator/settings.py:957
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "Параметрҳо > Конфигуратсия > Ҳифзкунандаҳои экран (TSaversDialog-и DN)"
-# navigator/settings.py:982
+# navigator/settings.py:989
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "Параметрҳо > Конфигуратсия > Кишвар (dlgCountrySetup-и DN)"
-# navigator/settings.py:1033
+# navigator/settings.py:1040
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > Бозӣ > Танзим (dlgGameSetup-и DN)"
-# navigator/settings.py:1049
+# navigator/settings.py:1056
 "Utilities > Calculator (not DN's)" = "Абзорҳо > Ҳисобкунак (на аз DN)"
-# navigator/settings.py:1070
+# navigator/settings.py:1077
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "Файл > Рамзгузории UU / Рамзкушоии UU (dlgUUEncode, dlgUUDecode-и DN)"
-# navigator/settings.py:1098
+# navigator/settings.py:1105
 "File > Split/combine (DN's dlgSplitFile)" = "Файл > Тақсим/якҷоя (dlgSplitFile-и DN)"
-# navigator/settings.py:1109
+# navigator/settings.py:1116
 "Make list file, Alt+L (DN's dlgMakeList)" = "Сохтани файли рӯйхат, Alt+L (dlgMakeList-и DN)"
-# navigator/settings.py:1120
+# navigator/settings.py:1127
 "File > Checksums > Calculate (not DN's)" = "Файл > Ҷамъҳои назоратӣ > Ҳисоб (на аз DN)"
-# navigator/settings.py:1135
+# navigator/settings.py:1142
 "File > Encoding > Convert text (not DN's)" = "Файл > Рамзгузорӣ > Табдили матн (на аз DN)"
-# navigator/settings.py:1157
+# navigator/settings.py:1164
 "File > Encryption (not DN's)" = "Файл > Рамзгузорӣ (на аз DN)"
-# navigator/settings.py:1177
+# navigator/settings.py:1184
 "Panel > Compare directories > Synchronize (not DN's)" = "Панел > Муқоисаи ҷузвдонҳо > Ҳамоҳангсозӣ (на аз DN)"
-# navigator/settings.py:1195
+# navigator/settings.py:1202
 "Utilities > Process list (not DN's)" = "Абзорҳо > Рӯйхати равандҳо (на аз DN)"
-# navigator/settings.py:1205
+# navigator/settings.py:1212
 "Utilities > Services (not DN's)" = "Абзорҳо > Хидматҳо (на аз DN)"
-# navigator/settings.py:1223
+# navigator/settings.py:1230
 "Utilities > System monitor (not DN's)" = "Абзорҳо > Мониторинги система (на аз DN)"
-# navigator/settings.py:1235
+# navigator/settings.py:1242
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Параметрҳо > Конфигуратсия > Алоқа (cmSetupModem-и DN)"
-# navigator/settings.py:1474
+# navigator/settings.py:1481
 "Settings could not be saved to {path}: {error}. They stay for this session." = "Танзимотро ба {path} захира кардан нашуд: {error}. Онҳо дар ин сеанс мемонанд."
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "Тағйироти {name}-ро навиштан нашуд: {error}"
@@ -3971,7 +3991,7 @@ flag = "TJ"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} пас аз гирифтан дар он ҷо тағйир ёфт. Болояш нависед?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} тағйир ёфт. Онро ба {place} бозфиристед?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1309 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
 "Warning" = "Огоҳӣ"
 # navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
 "Cannot write {path}: {error}" = "{path}-ро навиштан мумкин нест: {error}"
@@ -4131,15 +4151,23 @@ flag = "TJ"
 "Save all" = "Ҳама"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Дарахти лоиҳа"
+# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:135
+"Language server" = "Сервери забон"
+# navigator/widgets/editor/commands.py:792
+"Next problem" = "Мушкили оянда"
+# navigator/widgets/editor/commands.py:799
+"Previous problem" = "Мушкили қаблӣ"
+# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:216, navigator/widgets/editor/file_editor/language.py:221
+"Problems" = "Мушкилҳо"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) дар сатри {line} бо {encoding} навишта намешавад"
 # navigator/widgets/editor/edit_window/edit_window.py:571
 "Not for SmartPad" = "На барои SmartPad"
 # navigator/widgets/editor/edit_window/edit_window.py:573
 "Only for Markdown and HTML files" = "Танҳо барои файлҳои Markdown ва HTML"
-# navigator/widgets/editor/edit_window/edit_window.py:1307
+# navigator/widgets/editor/edit_window/edit_window.py:1310
 "Untitled" = "Беном"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:810
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:840
 "No block is marked" = "Ягон блок қайд нашудааст"
 # navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "Нусхаи блок ба"
@@ -4181,7 +4209,7 @@ flag = "TJ"
 "Cannot open {path}: {error}" = "{path}-ро кушодан мумкин нест: {error}"
 # navigator/widgets/editor/edit_window/edit_window.py:793
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "Файли {name}\nҳамчун танҳо хондан қайд шудааст.\nБо вуҷуди ин тағйир диҳед?"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1313
 "File {name} was modified. Save?" = "Файли {name} тағйир ёфт. Захира кунед?"
 # navigator/widgets/editor/edit_window/edit_window.py:396
 "Save file {name}?" = "Файли {name}-ро захира кунед?"
@@ -4193,36 +4221,40 @@ flag = "TJ"
 "macros.ini has no macro for this file" = "Дар macros.ini барои ин файл макро нест"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "Фармони муҳаррир нест: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:839
+# navigator/widgets/editor/file_editor/file_editor.py:869
 "Not with soft wrap" = "На бо гузариши нарм"
-# navigator/widgets/editor/file_editor/file_editor.py:841
+# navigator/widgets/editor/file_editor/file_editor.py:871
 "Not with column blocks" = "На бо блокҳои сутун"
-# navigator/widgets/editor/file_editor/file_editor.py:725
+# navigator/widgets/editor/file_editor/file_editor.py:751
 "no file name" = "номи файл нест"
-# navigator/widgets/editor/file_editor/file_editor.py:813, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:843, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "Чизе барои бозгашт нест"
-# navigator/widgets/editor/file_editor/file_editor.py:816
+# navigator/widgets/editor/file_editor/file_editor.py:846
 "Nothing to redo" = "Чизе барои такрор нест"
-# navigator/widgets/editor/file_editor/file_editor.py:829
+# navigator/widgets/editor/file_editor/file_editor.py:859
 "The clipboard is empty" = "Буфер холӣ аст"
-# navigator/widgets/editor/file_editor/file_editor.py:836
+# navigator/widgets/editor/file_editor/file_editor.py:866
 "The text is empty" = "Матн холӣ аст"
-# navigator/widgets/editor/file_editor/file_editor.py:844
+# navigator/widgets/editor/file_editor/file_editor.py:874
+"The language server has reported no problems" = "Сервери забон ягон мушкил хабар надодааст"
+# navigator/widgets/editor/file_editor/file_editor.py:877
 "Line format works on line blocks" = "Формати сатр бо блокҳои сатр кор мекунад"
-# navigator/widgets/editor/file_editor/file_editor.py:1049
+# navigator/widgets/editor/file_editor/file_editor.py:1098
 "Line and column: a click goes to a line" = "Сатр ва сутун: зер кардан ба сатр мегузарад"
-# navigator/widgets/editor/file_editor/file_editor.py:1050
+# navigator/widgets/editor/file_editor/file_editor.py:1099
 "The character's code: a click opens the character table" = "Рамзи аломат: зер кардан ҷадвали аломатҳоро мекушояд"
-# navigator/widgets/editor/file_editor/file_editor.py:1051
+# navigator/widgets/editor/file_editor/file_editor.py:1100
 "Vertical blocks: a click makes them stream blocks" = "Блокҳои амудӣ: зер кардан онҳоро блокҳои ҷараён мекунад"
-# navigator/widgets/editor/file_editor/file_editor.py:1052
+# navigator/widgets/editor/file_editor/file_editor.py:1101
 "Stream blocks: a click makes them vertical" = "Блокҳои ҷараён: зер кардан онҳоро амудӣ мекунад"
-# navigator/widgets/editor/file_editor/file_editor.py:1107
+# navigator/widgets/editor/file_editor/file_editor.py:1156
 "Line endings: a click makes them the next kind, a right click offers them all" = "Охири сатрҳо: зер кардан ба навъи навбатӣ иваз мекунад, зери рост ҳамаро пешниҳод мекунад"
-# navigator/widgets/editor/file_editor/file_editor.py:1109
+# navigator/widgets/editor/file_editor/file_editor.py:1158
 "Encoding: a click reopens or saves the text in another" = "Рамзгузорӣ: зер кардан матнро бо рамзгузории дигар аз нав мекушояд ё захира мекунад"
-# navigator/widgets/editor/file_editor/file_editor.py:820
+# navigator/widgets/editor/file_editor/file_editor.py:850
 "Marker {n} is not placed" = "Нишонаи {n} гузошта нашудааст"
+# navigator/widgets/editor/file_editor/language.py:107
+"The language server {name} could not be started: {why}" = "Сервери забон {name} оғоз нашуд: {why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Дар матн аломатҳое ҳастанд, ки {encoding} навишта наметавонад, бинобар ин байте барои аз нав хондан нест."
 # navigator/widgets/editor/file_editor/line_format.py:72
@@ -5444,48 +5476,50 @@ flag = "TJ"
 # navigator/widgets/shell/commands.py:861
 "Highlight File" = "Файли ранг"
 # navigator/widgets/shell/commands.py:869
+"Language Servers File" = "Файли серверҳои забон"
+# navigator/widgets/shell/commands.py:877
 "Macro File" = "Файли макро"
-# navigator/widgets/shell/commands.py:875
+# navigator/widgets/shell/commands.py:883
 "Viewers" = "Намоишгарҳо"
-# navigator/widgets/shell/commands.py:881
+# navigator/widgets/shell/commands.py:889
 "Editors" = "Муҳаррирҳо"
-# navigator/widgets/shell/commands.py:899
+# navigator/widgets/shell/commands.py:907
 "Panel Defaults" = "Пешфарзҳои панел"
-# navigator/widgets/shell/commands.py:909
+# navigator/widgets/shell/commands.py:917
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:921
-"Term" = "Term"
 # navigator/widgets/shell/commands.py:929
+"Term" = "Term"
+# navigator/widgets/shell/commands.py:937
 "Docker shell" = "Пӯсти Docker"
-# navigator/widgets/shell/commands.py:936
-"Podman shell" = "Пӯсти Podman"
 # navigator/widgets/shell/commands.py:944
+"Podman shell" = "Пӯсти Podman"
+# navigator/widgets/shell/commands.py:952
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:953
+# navigator/widgets/shell/commands.py:961
 "Docker" = "Docker"
-# navigator/widgets/shell/commands.py:960
+# navigator/widgets/shell/commands.py:968
 "Podman" = "Podman"
-# navigator/widgets/shell/commands.py:969, navigator/lib/drives/base.py
+# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:979
+# navigator/widgets/shell/commands.py:987
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:988
+# navigator/widgets/shell/commands.py:996
 "Discon" = "Ҷудо"
-# navigator/widgets/shell/commands.py:997
+# navigator/widgets/shell/commands.py:1005
 "Unroot" = "Бе root"
-# navigator/widgets/shell/commands.py:1006
+# navigator/widgets/shell/commands.py:1014
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1021
-"Comms" = "Алоқа"
 # navigator/widgets/shell/commands.py:1029
+"Comms" = "Алоқа"
+# navigator/widgets/shell/commands.py:1037
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1038
+# navigator/widgets/shell/commands.py:1046
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1050
-"GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1058
+"GVfs" = "GVfs"
+# navigator/widgets/shell/commands.py:1066
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1069
+# navigator/widgets/shell/commands.py:1077
 "Backgr" = "Замина"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Пӯсти root: фармонҳо то пӯшидани дастрасии root ҳамчун root иҷро мешаванд"
@@ -6643,6 +6677,8 @@ flag = "TJ"
 "A new editor numbers its lines in a gutter" = "Муҳаррири нав сатрҳояшро дар лавҳа рақамгузорӣ мекунад"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "Муҳаррири нав сатрҳои дарозро дар канораш гузаронида нишон медиҳад, матн тағйир намеёбад"
+# navigator/settings.py
+"A new editor opens its text on the language server lsp.ini names for it" = "Муҳаррири нав матнашро дар сервери забоне, ки lsp.ini барояш муайян мекунад, мекушояд"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "Муҳаррир файли ғайри UTF-8-ро ҳамчун чӣ мехонад: utf-8 байтҳояшро нигоҳ медорад, ё саҳифаи рамз"
 # navigator/settings.py

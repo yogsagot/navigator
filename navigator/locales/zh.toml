@@ -131,7 +131,7 @@ flag = "CN"
 "Save ~a~s..." = "另存为(~A~)..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "全部保存(~L~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
 "New ~v~iew" = "新视图(~V~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "在另一个窗口中打开此文本"
@@ -169,215 +169,231 @@ flag = "CN"
 "~M~atching bracket" = "匹配括号(~M~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:336
 "Jump to the bracket that pairs with the one at the cursor" = "跳到与光标处括号配对的括号"
+# navigator/widgets/editor/edit_window/edit_window.nml:339
+"Ne~x~t problem" = "下一个问题(~X~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:340
+"Go to the next thing the language server reported" = "转到语言服务器报告的下一处"
 # navigator/widgets/editor/edit_window/edit_window.nml:341
-"Pla~c~e marker" = "放置标记(~C~)"
+"~P~revious problem" = "上一个问题(~P~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:342
+"Go to the thing the language server reported before the cursor" = "转到语言服务器在光标之前报告的那一处"
 # navigator/widgets/editor/edit_window/edit_window.nml:343
-"Keep the cursor's place as one of nine markers" = "将光标位置保存为九个标记之一"
-# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
-"Marker ~1~" = "标记 1(~1~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Keep the cursor's place as marker 1" = "将光标位置保存为标记 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
-"Marker ~2~" = "标记 2(~2~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:347
-"Keep the cursor's place as marker 2" = "将光标位置保存为标记 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
-"Marker ~3~" = "标记 3(~3~)"
+"Probl~e~ms..." = "问题列表(~E~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:344
+"Everything the language server reported, to choose one to go to" = "语言服务器报告的全部内容，从中选一处转到"
 # navigator/widgets/editor/edit_window/edit_window.nml:349
-"Keep the cursor's place as marker 3" = "将光标位置保存为标记 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
-"Marker ~4~" = "标记 4(~4~)"
+"Pla~c~e marker" = "放置标记(~C~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:351
-"Keep the cursor's place as marker 4" = "将光标位置保存为标记 4"
+"Keep the cursor's place as one of nine markers" = "将光标位置保存为九个标记之一"
 # navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
-"Marker ~5~" = "标记 5(~5~)"
+"Marker ~1~" = "标记 1(~1~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:353
-"Keep the cursor's place as marker 5" = "将光标位置保存为标记 5"
+"Keep the cursor's place as marker 1" = "将光标位置保存为标记 1"
 # navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
-"Marker ~6~" = "标记 6(~6~)"
+"Marker ~2~" = "标记 2(~2~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:355
-"Keep the cursor's place as marker 6" = "将光标位置保存为标记 6"
+"Keep the cursor's place as marker 2" = "将光标位置保存为标记 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
-"Marker ~7~" = "标记 7(~7~)"
+"Marker ~3~" = "标记 3(~3~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:357
-"Keep the cursor's place as marker 7" = "将光标位置保存为标记 7"
+"Keep the cursor's place as marker 3" = "将光标位置保存为标记 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
-"Marker ~8~" = "标记 8(~8~)"
+"Marker ~4~" = "标记 4(~4~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:359
-"Keep the cursor's place as marker 8" = "将光标位置保存为标记 8"
+"Keep the cursor's place as marker 4" = "将光标位置保存为标记 4"
 # navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
-"Marker ~9~" = "标记 9(~9~)"
+"Marker ~5~" = "标记 5(~5~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:361
+"Keep the cursor's place as marker 5" = "将光标位置保存为标记 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:362, navigator/widgets/editor/edit_window/edit_window.nml:383
+"Marker ~6~" = "标记 6(~6~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:363
+"Keep the cursor's place as marker 6" = "将光标位置保存为标记 6"
+# navigator/widgets/editor/edit_window/edit_window.nml:364, navigator/widgets/editor/edit_window/edit_window.nml:385
+"Marker ~7~" = "标记 7(~7~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:365
+"Keep the cursor's place as marker 7" = "将光标位置保存为标记 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:366, navigator/widgets/editor/edit_window/edit_window.nml:387
+"Marker ~8~" = "标记 8(~8~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:367
+"Keep the cursor's place as marker 8" = "将光标位置保存为标记 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:368, navigator/widgets/editor/edit_window/edit_window.nml:389
+"Marker ~9~" = "标记 9(~9~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:369
 "Keep the cursor's place as marker 9" = "将光标位置保存为标记 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:362
-"G~o~ to marker" = "转到标记(~O~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:364
-"Take the cursor back to a place kept as a marker" = "将光标带回保存为标记的位置"
-# navigator/widgets/editor/edit_window/edit_window.nml:366
-"Take the cursor back to marker 1" = "将光标带回标记 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:368
-"Take the cursor back to marker 2" = "将光标带回标记 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:370
-"Take the cursor back to marker 3" = "将光标带回标记 3"
+"G~o~ to marker" = "转到标记(~O~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:372
-"Take the cursor back to marker 4" = "将光标带回标记 4"
+"Take the cursor back to a place kept as a marker" = "将光标带回保存为标记的位置"
 # navigator/widgets/editor/edit_window/edit_window.nml:374
-"Take the cursor back to marker 5" = "将光标带回标记 5"
+"Take the cursor back to marker 1" = "将光标带回标记 1"
 # navigator/widgets/editor/edit_window/edit_window.nml:376
-"Take the cursor back to marker 6" = "将光标带回标记 6"
+"Take the cursor back to marker 2" = "将光标带回标记 2"
 # navigator/widgets/editor/edit_window/edit_window.nml:378
-"Take the cursor back to marker 7" = "将光标带回标记 7"
+"Take the cursor back to marker 3" = "将光标带回标记 3"
 # navigator/widgets/editor/edit_window/edit_window.nml:380
-"Take the cursor back to marker 8" = "将光标带回标记 8"
+"Take the cursor back to marker 4" = "将光标带回标记 4"
 # navigator/widgets/editor/edit_window/edit_window.nml:382
-"Take the cursor back to marker 9" = "将光标带回标记 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:383
-"Pa~r~agraph" = "段落(~R~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:397
-"~J~ustify" = "两端对齐(~J~)"
+"Take the cursor back to marker 5" = "将光标带回标记 5"
+# navigator/widgets/editor/edit_window/edit_window.nml:384
+"Take the cursor back to marker 6" = "将光标带回标记 6"
 # navigator/widgets/editor/edit_window/edit_window.nml:386
-"Justify the block's paragraph to both margins" = "将块所在段落对齐到左右边距"
-# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:399
-"~R~ight" = "右对齐(~R~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:388, navigator/widgets/editor/edit_window/edit_window.nml:401
-"~L~eft" = "左对齐(~L~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:403
-"~C~enter" = "居中(~C~)"
+"Take the cursor back to marker 7" = "将光标带回标记 7"
+# navigator/widgets/editor/edit_window/edit_window.nml:388
+"Take the cursor back to marker 8" = "将光标带回标记 8"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Take the cursor back to marker 9" = "将光标带回标记 9"
+# navigator/widgets/editor/edit_window/edit_window.nml:391
+"Pa~r~agraph" = "段落(~R~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/edit_window/edit_window.nml:405
+"~J~ustify" = "两端对齐(~J~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:394
-"Current li~n~e" = "当前行(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:396
-"Format the cursor's line alone" = "仅格式化光标所在行"
-# navigator/widgets/editor/edit_window/edit_window.nml:398
-"Justify the cursor's line to both margins" = "将光标所在行两端对齐"
-# navigator/widgets/editor/edit_window/edit_window.nml:400
-"Put the cursor's line against the right margin" = "将光标所在行靠右边距"
+"Justify the block's paragraph to both margins" = "将块所在段落对齐到左右边距"
+# navigator/widgets/editor/edit_window/edit_window.nml:395, navigator/widgets/editor/edit_window/edit_window.nml:407
+"~R~ight" = "右对齐(~R~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/edit_window/edit_window.nml:409
+"~L~eft" = "左对齐(~L~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:397, navigator/widgets/editor/edit_window/edit_window.nml:411
+"~C~enter" = "居中(~C~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:402
-"Put the cursor's line at the left margin" = "将光标所在行靠左边距"
+"Current li~n~e" = "当前行(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:404
-"Center the cursor's line between the margins" = "将光标所在行在边距间居中"
+"Format the cursor's line alone" = "仅格式化光标所在行"
 # navigator/widgets/editor/edit_window/edit_window.nml:406
-"~M~argins..." = "边距(~M~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/editor/edit_window/edit_window.nml:461 ...
-"~B~lock" = "块(~B~)"
+"Justify the cursor's line to both margins" = "将光标所在行两端对齐"
+# navigator/widgets/editor/edit_window/edit_window.nml:408
+"Put the cursor's line against the right margin" = "将光标所在行靠右边距"
+# navigator/widgets/editor/edit_window/edit_window.nml:410
+"Put the cursor's line at the left margin" = "将光标所在行靠左边距"
 # navigator/widgets/editor/edit_window/edit_window.nml:412
-"Mar~k~ start" = "标记开始(~K~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:413
-"Begin the block at the cursor" = "从光标处开始块"
+"Center the cursor's line between the margins" = "将光标所在行在边距间居中"
 # navigator/widgets/editor/edit_window/edit_window.nml:414
-"Mark ~e~nd" = "标记结束(~E~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:415
-"End the block at the cursor" = "在光标处结束块"
-# navigator/widgets/editor/edit_window/edit_window.nml:416
-"Mark ~w~ord" = "标记单词(~W~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:417
-"Mark the word at the cursor as the block" = "将光标处的单词标记为块"
-# navigator/widgets/editor/edit_window/edit_window.nml:418
-"Mark li~n~e" = "标记行(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:419
-"Mark the cursor's line as the block" = "将光标所在行标记为块"
+"~M~argins..." = "边距(~M~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:415, navigator/widgets/editor/edit_window/edit_window.nml:464, navigator/widgets/editor/edit_window/edit_window.nml:469 ...
+"~B~lock" = "块(~B~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:420
+"Mar~k~ start" = "标记开始(~K~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:421
-"~G~o to block start" = "转到块开头(~G~)"
+"Begin the block at the cursor" = "从光标处开始块"
 # navigator/widgets/editor/edit_window/edit_window.nml:422
-"Take the cursor to where the block begins" = "将光标移到块开始处"
+"Mark ~e~nd" = "标记结束(~E~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:423
-"Go to block en~d~" = "转到块结尾(~D~)"
+"End the block at the cursor" = "在光标处结束块"
 # navigator/widgets/editor/edit_window/edit_window.nml:424
-"Take the cursor to where the block ends" = "将光标移到块结束处"
+"Mark ~w~ord" = "标记单词(~W~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:425
+"Mark the word at the cursor as the block" = "将光标处的单词标记为块"
 # navigator/widgets/editor/edit_window/edit_window.nml:426
-"~M~ove" = "移动(~M~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:428
-"~I~ndent" = "缩进(~I~)"
+"Mark li~n~e" = "标记行(~N~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:427
+"Mark the cursor's line as the block" = "将光标所在行标记为块"
 # navigator/widgets/editor/edit_window/edit_window.nml:429
-"~U~nindent" = "取消缩进(~U~)"
+"~G~o to block start" = "转到块开头(~G~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:430
+"Take the cursor to where the block begins" = "将光标移到块开始处"
 # navigator/widgets/editor/edit_window/edit_window.nml:431
-"~H~ide/show block" = "隐藏/显示块(~H~)"
+"Go to block en~d~" = "转到块结尾(~D~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:432
-"Hide the marked block, or show it again" = "隐藏已标记的块，或重新显示"
+"Take the cursor to where the block ends" = "将光标移到块结束处"
 # navigator/widgets/editor/edit_window/edit_window.nml:434
-"U~p~percase" = "大写(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:435, navigator/widgets/editor/edit_window/edit_window.nml:457
-"~L~owercase" = "小写(~L~)"
+"~M~ove" = "移动(~M~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:436
-"Capi~t~alize" = "首字母大写(~T~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:438
-"~S~ort" = "排序(~S~)"
+"~I~ndent" = "缩进(~I~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:437
+"~U~nindent" = "取消缩进(~U~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:439
-"Sort the lines by the column block" = "按列块对各行排序"
-# navigator/widgets/editor/edit_window/edit_window.nml:441
-"C~a~lculate sum" = "计算总和(~A~)"
+"~H~ide/show block" = "隐藏/显示块(~H~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:440
+"Hide the marked block, or show it again" = "隐藏已标记的块，或重新显示"
 # navigator/widgets/editor/edit_window/edit_window.nml:442
-"Add up the column block's numbers; the sum goes to the clipboard" = "对列块中的数字求和，结果放入剪贴板"
-# navigator/widgets/editor/edit_window/edit_window.nml:443
-"~M~isc" = "杂项(~M~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:445
-"Insert ~d~ate" = "插入日期(~D~)"
+"U~p~percase" = "大写(~P~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:443, navigator/widgets/editor/edit_window/edit_window.nml:465
+"~L~owercase" = "小写(~L~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:444
+"Capi~t~alize" = "首字母大写(~T~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"Insert ~t~ime" = "插入时间(~T~)"
+"~S~ort" = "排序(~S~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Du~p~licate line" = "复制行(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:448, navigator/widgets/shell/main_menu/main_menu.nml:377
-"Character ta~b~le" = "字符表(~B~)"
+"Sort the lines by the column block" = "按列块对各行排序"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Line Dra~w~ing" = "画线(~W~)"
+"C~a~lculate sum" = "计算总和(~A~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:450
+"Add up the column block's numbers; the sum goes to the clipboard" = "对列块中的数字求和，结果放入剪贴板"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"~M~isc" = "杂项(~M~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:453
+"Insert ~d~ate" = "插入日期(~D~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:454
+"Insert ~t~ime" = "插入时间(~T~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:455
+"Du~p~licate line" = "复制行(~P~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:456, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "字符表(~B~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:457
+"Line Dra~w~ing" = "画线(~W~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:458
 "Draw lines with the arrow keys: off, single, double" = "用方向键画线：关、单线、双线"
-# navigator/widgets/editor/edit_window/edit_window.nml:452
+# navigator/widgets/editor/edit_window/edit_window.nml:460
 "~U~ppercase" = "大写(~U~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:454, navigator/widgets/editor/edit_window/edit_window.nml:459, navigator/widgets/editor/edit_window/edit_window.nml:464
+# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/edit_window/edit_window.nml:467, navigator/widgets/editor/edit_window/edit_window.nml:472
 "~W~ord" = "单词(~W~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:455, navigator/widgets/editor/edit_window/edit_window.nml:460, navigator/widgets/editor/edit_window/edit_window.nml:465
+# navigator/widgets/editor/edit_window/edit_window.nml:463, navigator/widgets/editor/edit_window/edit_window.nml:468, navigator/widgets/editor/edit_window/edit_window.nml:473
 "~L~ine" = "行(~L~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:462, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:470, navigator/widgets/editor/file_editor/mouse.py:83
 "~C~apitalize" = "首字母大写(~C~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:467
-"Optio~n~s" = "选项(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:469
-"~B~ackspace indents" = "Backspace 退格缩进(~B~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:470
-"Backspace at a line's start goes back to an indent above" = "在行首按 Backspace 退回到上方的缩进位置"
-# navigator/widgets/editor/edit_window/edit_window.nml:471
-"AutoB~r~ackets" = "自动括号(~R~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:472
-"Auto~i~ndent" = "自动缩进(~I~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:473
-"~A~uto wrap" = "自动换行(~A~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:474, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "换行时对齐(~J~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:475
-"Widen a wrapped line to the margin" = "将换行后的行拉伸到边距"
-# navigator/widgets/editor/edit_window/edit_window.nml:476, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "纵向块(~V~)"
+"Optio~n~s" = "选项(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:477
-"Mark column blocks instead of line ones" = "标记列块而不是行块"
-# navigator/widgets/editor/edit_window/edit_window.nml:478, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "最佳填充(~M~)"
+"~B~ackspace indents" = "Backspace 退格缩进(~B~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:478
+"Backspace at a line's start goes back to an indent above" = "在行首按 Backspace 退回到上方的缩进位置"
 # navigator/widgets/editor/edit_window/edit_window.nml:479
-"Write blanks as tabs where they reach a tab stop" = "空白达到制表位时写为制表符"
+"AutoB~r~ackets" = "自动括号(~R~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:480
+"Auto~i~ndent" = "自动缩进(~I~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:481
-"~T~ab characters" = "制表符(~T~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:482
-"Tab types tab characters, not spaces" = "Tab 键输入制表符而不是空格"
-# navigator/widgets/editor/edit_window/edit_window.nml:484
-"Soft ~w~rap" = "软换行(~W~)"
+"~A~uto wrap" = "自动换行(~A~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:482, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~J~ustify on wrap" = "换行时对齐(~J~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:483
+"Widen a wrapped line to the margin" = "将换行后的行拉伸到边距"
+# navigator/widgets/editor/edit_window/edit_window.nml:484, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"~V~ertical blocks" = "纵向块(~V~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:485
-"Show long lines wrapped at the edge, the text unchanged" = "长行在边缘处折行显示，文本不变"
+"Mark column blocks instead of line ones" = "标记列块而不是行块"
+# navigator/widgets/editor/edit_window/edit_window.nml:486, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "最佳填充(~M~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:487
-"Split ~p~review" = "分屏预览(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/option_items.py:116
-"Show a Markdown or HTML text rendered beside itself" = "在 Markdown 或 HTML 文本旁显示其渲染结果"
+"Write blanks as tabs where they reach a tab stop" = "空白达到制表位时写为制表符"
+# navigator/widgets/editor/edit_window/edit_window.nml:489
+"~T~ab characters" = "制表符(~T~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:490
-"Line ~n~umbers" = "行号(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:491
-"Number the lines in a gutter beside the text" = "在文本旁的边栏中为行编号"
+"Tab types tab characters, not spaces" = "Tab 键输入制表符而不是空格"
 # navigator/widgets/editor/edit_window/edit_window.nml:492
-"Current ~l~ine highlight" = "高亮当前行(~L~)"
+"Soft ~w~rap" = "软换行(~W~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:493
-"Current ~c~olumn highlight" = "高亮当前列(~C~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:494
-"Syntax ~h~ighlight" = "语法高亮(~H~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:496
-"Show hi~d~den characters" = "显示隐藏字符(~D~)"
+"Show long lines wrapped at the edge, the text unchanged" = "长行在边缘处折行显示，文本不变"
+# navigator/widgets/editor/edit_window/edit_window.nml:495
+"Split ~p~review" = "分屏预览(~P~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:496, navigator/widgets/editor/option_items.py:116
+"Show a Markdown or HTML text rendered beside itself" = "在 Markdown 或 HTML 文本旁显示其渲染结果"
+# navigator/widgets/editor/edit_window/edit_window.nml:498
+"Line ~n~umbers" = "行号(~N~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:499
+"Number the lines in a gutter beside the text" = "在文本旁的边栏中为行编号"
 # navigator/widgets/editor/edit_window/edit_window.nml:501
+"Lan~g~uage server" = "语言服务器(~G~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:502
+"Open the text on the language server lsp.ini names for it" = "在 lsp.ini 为其指定的语言服务器上打开文本"
+# navigator/widgets/editor/edit_window/edit_window.nml:503
+"Current ~l~ine highlight" = "高亮当前行(~L~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:504
+"Current ~c~olumn highlight" = "高亮当前列(~C~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:505
+"Syntax ~h~ighlight" = "语法高亮(~H~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:507
+"Show hi~d~den characters" = "显示隐藏字符(~D~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:512
 "File t~y~pe" = "文件类型(~Y~)"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "替换"
@@ -1789,7 +1805,7 @@ flag = "CN"
 "1~0~ minutes" = "10 分钟(~0~)"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "用鼠标启动屏幕保护(~M~)"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1481, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
 "Settings" = "设置"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "内部编辑器和查看器、剪贴板、临时文件、故障和 root 权限"
@@ -2207,7 +2223,7 @@ flag = "CN"
 "Pro~j~ects" = "项目(~J~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "将文件夹作为项目打开：其目录树，以及标签页中的文件"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:603
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
 "~L~ist..." = "列表(~L~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "以前打开的项目，最新的在前"
@@ -2557,67 +2573,71 @@ flag = "CN"
 "Macro file e~d~it..." = "编辑宏文件(~D~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:546
 "Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "编辑 macros.ini:编辑器的宏,由 Ctrl+J 0 提供"
-# navigator/widgets/shell/main_menu/main_menu.nml:547
-"~G~lobal menu definition..." = "全局菜单定义(~G~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:549
-"Edit the F2 user menu used everywhere" = "编辑全局使用的 F2 用户菜单"
+# navigator/widgets/shell/main_menu/main_menu.nml:548
+"Lang~u~age servers file edit..." = "编辑语言服务器文件(~U~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Local ~m~enu definition..." = "本地菜单定义(~M~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:552
-"Edit this directory's own F2 user menu" = "编辑此目录自己的 F2 用户菜单"
+"Edit lsp.ini: which language server the editor uses for which file" = "编辑 lsp.ini：编辑器对哪个文件使用哪个语言服务器"
+# navigator/widgets/shell/main_menu/main_menu.nml:551
+"~G~lobal menu definition..." = "全局菜单定义(~G~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:553
-"~V~iewers..." = "查看器(~V~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:555
-"Edit viewers.ini: the external viewer for each kind of file" = "编辑 viewers.ini：各类文件的外部查看器"
+"Edit the F2 user menu used everywhere" = "编辑全局使用的 F2 用户菜单"
+# navigator/widgets/shell/main_menu/main_menu.nml:554
+"Local ~m~enu definition..." = "本地菜单定义(~M~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:556
-"~E~ditors..." = "编辑器(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:558
-"Edit editors.ini: the external editor for each kind of file" = "编辑 editors.ini：各类文件的外部编辑器"
+"Edit this directory's own F2 user menu" = "编辑此目录自己的 F2 用户菜单"
+# navigator/widgets/shell/main_menu/main_menu.nml:557
+"~V~iewers..." = "查看器(~V~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:559
+"Edit viewers.ini: the external viewer for each kind of file" = "编辑 viewers.ini：各类文件的外部查看器"
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~S~ave desktop" = "保存桌面(~S~)"
+"~E~ditors..." = "编辑器(~E~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:562
+"Edit editors.ini: the external editor for each kind of file" = "编辑 editors.ini：各类文件的外部编辑器"
+# navigator/widgets/shell/main_menu/main_menu.nml:564
+"~S~ave desktop" = "保存桌面(~S~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:566
 "Keep the open windows, to have them back later" = "保存打开的窗口，以便日后恢复"
-# navigator/widgets/shell/main_menu/main_menu.nml:563
-"~L~oad desktop" = "加载桌面(~L~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:565
-"Replace these windows with the ones last saved" = "用上次保存的窗口替换当前窗口"
 # navigator/widgets/shell/main_menu/main_menu.nml:567
-"C~o~lors..." = "颜色(~O~)..."
+"~L~oad desktop" = "加载桌面(~L~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:569
-"S~t~ore palette" = "存储调色板(~T~)"
+"Replace these windows with the ones last saved" = "用上次保存的窗口替换当前窗口"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"Save the colours as a theme of your own" = "将颜色保存为自己的主题"
-# navigator/widgets/shell/main_menu/main_menu.nml:572
-"Lo~a~d palette" = "加载调色板(~A~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:574
-"Use colours saved in a file" = "使用文件中保存的颜色"
+"C~o~lors..." = "颜色(~O~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:573
+"S~t~ore palette" = "存储调色板(~T~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"~W~indow" = "窗口(~W~)"
+"Save the colours as a theme of your own" = "将颜色保存为自己的主题"
+# navigator/widgets/shell/main_menu/main_menu.nml:576
+"Lo~a~d palette" = "加载调色板(~A~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:578
-"Arrange, switch between and close windows" = "排列、切换和关闭窗口"
+"Use colours saved in a file" = "使用文件中保存的颜色"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
+"~W~indow" = "窗口(~W~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:582
+"Arrange, switch between and close windows" = "排列、切换和关闭窗口"
+# navigator/widgets/shell/main_menu/main_menu.nml:583
 "~T~ile" = "平铺(~T~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:581
+# navigator/widgets/shell/main_menu/main_menu.nml:585
 "C~a~scade" = "层叠(~A~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:587
-"Open another window on this editor's text" = "在另一个窗口中打开此编辑器的文本"
-# navigator/widgets/shell/main_menu/main_menu.nml:588
-"Cl~o~se all" = "全部关闭(~O~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:591
+"Open another window on this editor's text" = "在另一个窗口中打开此编辑器的文本"
+# navigator/widgets/shell/main_menu/main_menu.nml:592
+"Cl~o~se all" = "全部关闭(~O~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:595
 "~S~ize/Move" = "大小/移动(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:593
+# navigator/widgets/shell/main_menu/main_menu.nml:597
 "Move and size the window with the keyboard" = "用键盘移动窗口和调整大小"
-# navigator/widgets/shell/main_menu/main_menu.nml:594
-"~Z~oom" = "缩放(~Z~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:596
-"~N~ext" = "下一个(~N~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:598
+"~Z~oom" = "缩放(~Z~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:600
+"~N~ext" = "下一个(~N~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:602
 "~P~revious" = "上一个(~P~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:605
-"All the windows, to switch to one or close it" = "所有窗口，可切换到某个窗口或将其关闭"
-# navigator/widgets/shell/main_menu/main_menu.nml:607
-"~B~ackground operation..." = "后台操作(~B~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:609
+"All the windows, to switch to one or close it" = "所有窗口，可切换到某个窗口或将其关闭"
+# navigator/widgets/shell/main_menu/main_menu.nml:611
+"~B~ackground operation..." = "后台操作(~B~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:613
 "Bring back the progress box of a copy or an erase running in the background" = "恢复在后台运行的复制或删除的进度框"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "菜单参数"
@@ -2997,25 +3017,25 @@ flag = "CN"
 "~F~irst row is a header" = "首行为标题(~F~)"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "十六进制(~X~)"
-# navigator/__main__.py:751
+# navigator/__main__.py:758
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "无法读取桌面剪贴板，因此 Navigator 粘贴了自己最近复制的内容。安装 xclip 或 xsel (X11)，或 wl-clipboard (Wayland)，即可与其他程序共享剪贴板。"
-# navigator/__main__.py:553, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
 "A program in the console has the keys" = "控制台中的程序正在接收按键"
-# navigator/__main__.py:555
+# navigator/__main__.py:562
 "The console is over the windows: Alt-X is the program's" = "控制台位于窗口之上：Alt-X 归该程序所有"
-# navigator/__main__.py:667
+# navigator/__main__.py:674
 "{n} operation is running in the background. Stop it and quit?" = ["{n} 个操作正在后台运行。停止它们并退出?"]
 # navigator/__main__.py:220
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "在 tmux 中，Navigator 无法关闭终端自身的从右到左处理。如果希伯来文或阿拉伯文显示颠倒，请在终端设置中将其关闭。"
-# navigator/__main__.py:558
+# navigator/__main__.py:565
 "The command line is hidden" = "命令行已隐藏"
-# navigator/__main__.py:561, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
 "The editor has the keys" = "按键由编辑器处理"
 # navigator/__main__.py:222
 "Right-to-left text" = "从右到左的文字"
-# navigator/__main__.py:1154
+# navigator/__main__.py:1161
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: 退出时有 {n} 个清理步骤失败;请查看 {log}"]
-# navigator/__main__.py:756
+# navigator/__main__.py:763
 "Clipboard" = "剪贴板"
 # navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
 "Cannot edit file" = "无法编辑文件"
@@ -3691,49 +3711,49 @@ flag = "CN"
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "选项 > 配置 > 确认（DN 的 dlgConfirmations）"
 # navigator/settings.py:536
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "选项 > 配置 > 编辑器/查看器 -- 编辑器（DN 的 dlgEditorDefaults）"
-# navigator/settings.py:620
+# navigator/settings.py:627
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "选项 > 配置 > 编辑器/查看器 -- 查看器（DN 的 dlgEditorDefaults）"
-# navigator/settings.py:706
+# navigator/settings.py:713
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "选项 > 文件管理器 > 设置（DN 的 dlgFMSetup）"
-# navigator/settings.py:794
+# navigator/settings.py:801
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "选项 > 文件管理器 > 新管理器默认值（DN 的 dlgFMDefaults）"
-# navigator/settings.py:848
+# navigator/settings.py:855
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "选项 > 文件管理器 > 信息面板（DN 的 dlgDriveInfoSetup）"
-# navigator/settings.py:887
+# navigator/settings.py:894
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "选项 > 文件管理器 > 列默认值（DN 的 dlgColumnsDefaults）"
-# navigator/settings.py:935
+# navigator/settings.py:942
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "选项 > 文件管理器 > 高亮组（DN 的 dlgHighlightGroups）"
-# navigator/settings.py:950
+# navigator/settings.py:957
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "选项 > 配置 > 屏幕保护（DN 的 TSaversDialog）"
-# navigator/settings.py:982
+# navigator/settings.py:989
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "选项 > 配置 > 国家/地区（DN 的 dlgCountrySetup）"
-# navigator/settings.py:1033
+# navigator/settings.py:1040
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > 游戏 > 设置（DN 的 dlgGameSetup）"
-# navigator/settings.py:1049
+# navigator/settings.py:1056
 "Utilities > Calculator (not DN's)" = "实用工具 > 计算器（非 DN）"
-# navigator/settings.py:1070
+# navigator/settings.py:1077
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "文件 > UU 编码 / UU 解码（DN 的 dlgUUEncode、dlgUUDecode）"
-# navigator/settings.py:1098
+# navigator/settings.py:1105
 "File > Split/combine (DN's dlgSplitFile)" = "文件 > 分割/合并（DN 的 dlgSplitFile）"
-# navigator/settings.py:1109
+# navigator/settings.py:1116
 "Make list file, Alt+L (DN's dlgMakeList)" = "生成文件列表，Alt+L（DN 的 dlgMakeList）"
-# navigator/settings.py:1120
+# navigator/settings.py:1127
 "File > Checksums > Calculate (not DN's)" = "文件 > 校验和 > 计算（非 DN 原有）"
-# navigator/settings.py:1135
+# navigator/settings.py:1142
 "File > Encoding > Convert text (not DN's)" = "文件 > 编码与加密 > 转换文本（DN 没有）"
-# navigator/settings.py:1157
+# navigator/settings.py:1164
 "File > Encryption (not DN's)" = "文件 > 加密 (非 DN 原有)"
-# navigator/settings.py:1177
+# navigator/settings.py:1184
 "Panel > Compare directories > Synchronize (not DN's)" = "面板 > 比较目录 > 同步（非 DN 原有）"
-# navigator/settings.py:1195
+# navigator/settings.py:1202
 "Utilities > Process list (not DN's)" = "工具 > 进程列表（非 DN 原有）"
-# navigator/settings.py:1205
+# navigator/settings.py:1212
 "Utilities > Services (not DN's)" = "实用工具 > 服务 (非 DN 原有)"
-# navigator/settings.py:1223
+# navigator/settings.py:1230
 "Utilities > System monitor (not DN's)" = "工具 > 系统监视器 (DN 没有)"
-# navigator/settings.py:1235
+# navigator/settings.py:1242
 "Options > Configuration > Communications (DN's cmSetupModem)" = "选项 > 配置 > 通信（DN 的 cmSetupModem）"
-# navigator/settings.py:1474
+# navigator/settings.py:1481
 "Settings could not be saved to {path}: {error}. They stay for this session." = "无法将设置保存到 {path}: {error}。它们在本次会话中仍然有效。"
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "无法写入对 {name} 的更改: {error}"
@@ -3971,7 +3991,7 @@ flag = "CN"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} 在获取后已在远端被更改。是否覆盖？"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} 已更改。是否上传回 {place}？"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1309 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
 "Warning" = "警告"
 # navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
 "Cannot write {path}: {error}" = "无法写入 {path}: {error}"
@@ -4131,15 +4151,23 @@ flag = "CN"
 "Save all" = "全部保存"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "项目树"
+# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:139
+"Language server" = "语言服务器"
+# navigator/widgets/editor/commands.py:792
+"Next problem" = "下一个问题"
+# navigator/widgets/editor/commands.py:799
+"Previous problem" = "上一个问题"
+# navigator/widgets/editor/commands.py:806, navigator/widgets/editor/file_editor/language.py:220, navigator/widgets/editor/file_editor/language.py:225
+"Problems" = "问题"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "第 {line} 行的 {char} (U+{code:04X}) 无法以 {encoding} 写入"
 # navigator/widgets/editor/edit_window/edit_window.py:571
 "Not for SmartPad" = "SmartPad 不可用"
 # navigator/widgets/editor/edit_window/edit_window.py:573
 "Only for Markdown and HTML files" = "仅适用于 Markdown 和 HTML 文件"
-# navigator/widgets/editor/edit_window/edit_window.py:1307
+# navigator/widgets/editor/edit_window/edit_window.py:1310
 "Untitled" = "未命名"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:810
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:840
 "No block is marked" = "未标记块"
 # navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "复制块到"
@@ -4181,7 +4209,7 @@ flag = "CN"
 "Cannot open {path}: {error}" = "无法打开 {path}: {error}"
 # navigator/widgets/editor/edit_window/edit_window.py:793
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "文件 {name}\n被标记为只读。\n仍要修改吗？"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1313
 "File {name} was modified. Save?" = "文件 {name} 已修改。是否保存？"
 # navigator/widgets/editor/edit_window/edit_window.py:396
 "Save file {name}?" = "保存文件 {name}？"
@@ -4193,36 +4221,40 @@ flag = "CN"
 "macros.ini has no macro for this file" = "macros.ini 中没有适用于此文件的宏"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "不是编辑器命令: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:839
+# navigator/widgets/editor/file_editor/file_editor.py:869
 "Not with soft wrap" = "软换行时不可用"
-# navigator/widgets/editor/file_editor/file_editor.py:841
+# navigator/widgets/editor/file_editor/file_editor.py:871
 "Not with column blocks" = "列块时不可用"
-# navigator/widgets/editor/file_editor/file_editor.py:725
+# navigator/widgets/editor/file_editor/file_editor.py:751
 "no file name" = "没有文件名"
-# navigator/widgets/editor/file_editor/file_editor.py:813, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:843, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "没有可撤销的操作"
-# navigator/widgets/editor/file_editor/file_editor.py:816
+# navigator/widgets/editor/file_editor/file_editor.py:846
 "Nothing to redo" = "没有可重做的操作"
-# navigator/widgets/editor/file_editor/file_editor.py:829
+# navigator/widgets/editor/file_editor/file_editor.py:859
 "The clipboard is empty" = "剪贴板为空"
-# navigator/widgets/editor/file_editor/file_editor.py:836
+# navigator/widgets/editor/file_editor/file_editor.py:866
 "The text is empty" = "文本为空"
-# navigator/widgets/editor/file_editor/file_editor.py:844
+# navigator/widgets/editor/file_editor/file_editor.py:874
+"The language server has reported no problems" = "语言服务器未报告任何问题"
+# navigator/widgets/editor/file_editor/file_editor.py:877
 "Line format works on line blocks" = "行格式化仅适用于行块"
-# navigator/widgets/editor/file_editor/file_editor.py:1049
+# navigator/widgets/editor/file_editor/file_editor.py:1098
 "Line and column: a click goes to a line" = "行和列: 单击可转到某行"
-# navigator/widgets/editor/file_editor/file_editor.py:1050
+# navigator/widgets/editor/file_editor/file_editor.py:1099
 "The character's code: a click opens the character table" = "字符代码: 单击打开字符表"
-# navigator/widgets/editor/file_editor/file_editor.py:1051
+# navigator/widgets/editor/file_editor/file_editor.py:1100
 "Vertical blocks: a click makes them stream blocks" = "列块: 单击切换为流块"
-# navigator/widgets/editor/file_editor/file_editor.py:1052
+# navigator/widgets/editor/file_editor/file_editor.py:1101
 "Stream blocks: a click makes them vertical" = "流块: 单击切换为列块"
-# navigator/widgets/editor/file_editor/file_editor.py:1107
+# navigator/widgets/editor/file_editor/file_editor.py:1156
 "Line endings: a click makes them the next kind, a right click offers them all" = "换行符：单击切换到下一种，右键单击列出全部"
-# navigator/widgets/editor/file_editor/file_editor.py:1109
+# navigator/widgets/editor/file_editor/file_editor.py:1158
 "Encoding: a click reopens or saves the text in another" = "编码：单击可用其他编码重新打开或保存文本"
-# navigator/widgets/editor/file_editor/file_editor.py:820
+# navigator/widgets/editor/file_editor/file_editor.py:850
 "Marker {n} is not placed" = "标记 {n} 尚未放置"
+# navigator/widgets/editor/file_editor/language.py:111
+"The language server {name} could not be started: {why}" = "无法启动语言服务器 {name}：{why}"
 # navigator/widgets/editor/file_editor/line_format.py:68
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "文本中有 {encoding} 无法写入的字符，因此没有可重新读取的字节。"
 # navigator/widgets/editor/file_editor/line_format.py:72
@@ -5444,48 +5476,50 @@ flag = "CN"
 # navigator/widgets/shell/commands.py:861
 "Highlight File" = "高亮文件"
 # navigator/widgets/shell/commands.py:869
+"Language Servers File" = "语言服务器文件"
+# navigator/widgets/shell/commands.py:877
 "Macro File" = "宏文件"
-# navigator/widgets/shell/commands.py:875
+# navigator/widgets/shell/commands.py:883
 "Viewers" = "查看器"
-# navigator/widgets/shell/commands.py:881
+# navigator/widgets/shell/commands.py:889
 "Editors" = "编辑器"
-# navigator/widgets/shell/commands.py:899
+# navigator/widgets/shell/commands.py:907
 "Panel Defaults" = "面板默认值"
-# navigator/widgets/shell/commands.py:909
+# navigator/widgets/shell/commands.py:917
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:921
-"Term" = "终端"
 # navigator/widgets/shell/commands.py:929
+"Term" = "终端"
+# navigator/widgets/shell/commands.py:937
 "Docker shell" = "Docker Shell"
-# navigator/widgets/shell/commands.py:936
-"Podman shell" = "Podman Shell"
 # navigator/widgets/shell/commands.py:944
+"Podman shell" = "Podman Shell"
+# navigator/widgets/shell/commands.py:952
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:953
+# navigator/widgets/shell/commands.py:961
 "Docker" = "Docker"
-# navigator/widgets/shell/commands.py:960
+# navigator/widgets/shell/commands.py:968
 "Podman" = "Podman"
-# navigator/widgets/shell/commands.py:969, navigator/lib/drives/base.py
+# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
 "Android" = "Android"
-# navigator/widgets/shell/commands.py:979
+# navigator/widgets/shell/commands.py:987
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:988
+# navigator/widgets/shell/commands.py:996
 "Discon" = "断开"
-# navigator/widgets/shell/commands.py:997
+# navigator/widgets/shell/commands.py:1005
 "Unroot" = "退出root"
-# navigator/widgets/shell/commands.py:1006
+# navigator/widgets/shell/commands.py:1014
 "Root" = "root"
-# navigator/widgets/shell/commands.py:1021
-"Comms" = "通信"
 # navigator/widgets/shell/commands.py:1029
+"Comms" = "通信"
+# navigator/widgets/shell/commands.py:1037
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1038
+# navigator/widgets/shell/commands.py:1046
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1050
-"GVfs" = "GVfs"
 # navigator/widgets/shell/commands.py:1058
+"GVfs" = "GVfs"
+# navigator/widgets/shell/commands.py:1066
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1069
+# navigator/widgets/shell/commands.py:1077
 "Backgr" = "后台"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "root shell：在关闭 root 权限之前，命令以 root 身份运行"
@@ -6643,6 +6677,8 @@ flag = "CN"
 "A new editor numbers its lines in a gutter" = "新编辑器在边栏中为行编号"
 # navigator/settings.py
 "A new editor shows long lines wrapped at its edge, the text unchanged" = "新编辑器在边缘处折行显示长行，文本不变"
+# navigator/settings.py
+"A new editor opens its text on the language server lsp.ini names for it" = "新编辑器在 lsp.ini 为其指定的语言服务器上打开文本"
 # navigator/settings.py
 "What a file that is not UTF-8 is read as by the editor: utf-8 keeps its bytes, or a code page" = "编辑器如何读取非 UTF-8 文件：utf-8 保留其字节，或指定代码页"
 # navigator/settings.py
