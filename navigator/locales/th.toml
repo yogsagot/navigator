@@ -91,9 +91,9 @@ flag = "TH"
 "~E~ditor" = "ตัวแก้ไข(~E~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:265
 "Editing, the file, search, paragraphs and blocks" = "การแก้ไข ไฟล์ การค้นหา ย่อหน้า และบล็อก"
-# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:63
+# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:75
 "~U~ndo" = "เลิกทำ(~U~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:64
+# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:76
 "R~e~do" = "ทำซ้ำ(~E~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:276
 "C~o~py to..." = "คัดลอกไปที่(~O~)..."
@@ -107,9 +107,9 @@ flag = "TH"
 "Delete the selection without copying it to the clipboard" = "ลบส่วนที่เลือกโดยไม่คัดลอกไปคลิปบอร์ด"
 # navigator/widgets/editor/edit_window/edit_window.nml:290
 "Delete a line, a word or the rest of the line" = "ลบบรรทัด คำ หรือส่วนที่เหลือของบรรทัด"
-# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:70
+# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:82
 "~D~elete line" = "ลบบรรทัด(~D~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:71
+# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:83
 "Delete ~w~ord left" = "ลบคำทางซ้าย(~W~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:293
 "Delete word ri~g~ht" = "ลบคำทางขวา(~G~)"
@@ -155,9 +155,9 @@ flag = "TH"
 "Search as you type, in a bar over the text" = "ค้นหาขณะพิมพ์ ในแถบเหนือข้อความ"
 # navigator/widgets/editor/edit_window/edit_window.nml:327
 "Replace b~a~r" = "แถบแทนที่(~A~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
+# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:86
 "~F~ind..." = "ค้นหา(~F~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:75
+# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:87
 "~R~eplace..." = "แทนที่(~R~)..."
 # navigator/widgets/editor/edit_window/edit_window.nml:331
 "~S~earch again" = "ค้นหาอีกครั้ง(~S~)"
@@ -169,269 +169,269 @@ flag = "TH"
 "~M~atching bracket" = "วงเล็บคู่(~M~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:336
 "Jump to the bracket that pairs with the one at the cursor" = "กระโดดไปยังวงเล็บที่เข้าคู่กับวงเล็บที่เคอร์เซอร์"
-# navigator/widgets/editor/edit_window/edit_window.nml:339
-"~L~anguage server" = "เซิร์ฟเวอร์ภาษา(~L~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:341
-"Ne~x~t problem" = "ปัญหาถัดไป(~X~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:342
-"Go to the next thing the language server reported" = "ไปยังสิ่งถัดไปที่เซิร์ฟเวอร์ภาษารายงาน"
-# navigator/widgets/editor/edit_window/edit_window.nml:343
-"~P~revious problem" = "ปัญหาก่อนหน้า(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:344
-"Go to the thing the language server reported before the cursor" = "ไปยังสิ่งที่เซิร์ฟเวอร์ภาษารายงานก่อนเคอร์เซอร์"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Probl~e~ms..." = "ปัญหา(~E~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:346
-"Everything the language server reported, to choose one to go to" = "ทุกสิ่งที่เซิร์ฟเวอร์ภาษารายงาน เพื่อเลือกรายการที่จะไป"
-# navigator/widgets/editor/edit_window/edit_window.nml:348
-"Go to ~d~efinition" = "ไปยังนิยาม(~D~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:349
-"Go to where the name at the cursor is defined" = "ไปยังตำแหน่งที่นิยามชื่อที่เคอร์เซอร์"
-# navigator/widgets/editor/edit_window/edit_window.nml:350
-"Find ~r~eferences..." = "ค้นหาการอ้างอิง(~R~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:351
-"Every place the name at the cursor is used, to choose one to go to" = "ทุกตำแหน่งที่ใช้ชื่อที่เคอร์เซอร์ เพื่อเลือกรายการที่จะไป"
-# navigator/widgets/editor/edit_window/edit_window.nml:352
-"Go ~b~ack" = "ย้อนกลับ(~B~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:353
-"Back to where the last definition or reference was gone to from" = "ย้อนกลับไปยังตำแหน่งก่อนไปยังนิยามหรือการอ้างอิงครั้งล่าสุด"
-# navigator/widgets/editor/edit_window/edit_window.nml:354
-"Symbol ~i~nfo" = "ข้อมูลสัญลักษณ์(~I~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:355
-"What the language server says about the name at the cursor" = "สิ่งที่เซิร์ฟเวอร์ภาษาบอกเกี่ยวกับชื่อที่เคอร์เซอร์"
-# navigator/widgets/editor/edit_window/edit_window.nml:357
-"~C~omplete" = "เติมคำ(~C~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:358
-"The names the language server offers for what is being typed" = "ชื่อที่เซิร์ฟเวอร์ภาษาเสนอสำหรับสิ่งที่กำลังพิมพ์"
-# navigator/widgets/editor/edit_window/edit_window.nml:359
-"Para~m~eter info" = "ข้อมูลพารามิเตอร์(~M~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:360
-"The signature of the call the cursor is in, its current parameter set apart" = "ลายเซ็นของการเรียกที่เคอร์เซอร์อยู่ภายใน โดยแยกพารามิเตอร์ปัจจุบันให้เห็นชัด"
-# navigator/widgets/editor/edit_window/edit_window.nml:362
-"~F~ormat" = "จัดรูปแบบ(~F~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:363
-"Lay the text out as the language server does; with a block marked, its lines" = "จัดวางข้อความแบบที่เซิร์ฟเวอร์ภาษาทำ เมื่อทำเครื่องหมายบล็อกไว้ จะจัดเฉพาะบรรทัดของบล็อก"
-# navigator/widgets/editor/edit_window/edit_window.nml:364
-"Re~n~ame..." = "เปลี่ยนชื่อ(~N~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:365
-"Rename the name at the cursor everywhere it is used, in every file" = "เปลี่ยนชื่อที่เคอร์เซอร์ทุกแห่งที่มีการใช้ ในทุกไฟล์"
-# navigator/widgets/editor/edit_window/edit_window.nml:366
-"~A~ctions..." = "การดำเนินการ(~A~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:367
-"What the language server offers to do here: fix a problem, tidy the imports" = "สิ่งที่เซิร์ฟเวอร์ภาษาเสนอให้ทำตรงนี้: แก้ปัญหา จัดระเบียบการนำเข้า"
-# navigator/widgets/editor/edit_window/edit_window.nml:372
 "Pla~c~e marker" = "วางเครื่องหมาย(~C~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:374
+# navigator/widgets/editor/edit_window/edit_window.nml:343
 "Keep the cursor's place as one of nine markers" = "เก็บตำแหน่งเคอร์เซอร์เป็นหนึ่งในเก้าเครื่องหมาย"
-# navigator/widgets/editor/edit_window/edit_window.nml:375, navigator/widgets/editor/edit_window/edit_window.nml:396
+# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
 "Marker ~1~" = "เครื่องหมาย 1(~1~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:376
+# navigator/widgets/editor/edit_window/edit_window.nml:345
 "Keep the cursor's place as marker 1" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:377, navigator/widgets/editor/edit_window/edit_window.nml:398
+# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
 "Marker ~2~" = "เครื่องหมาย 2(~2~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:378
+# navigator/widgets/editor/edit_window/edit_window.nml:347
 "Keep the cursor's place as marker 2" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:379, navigator/widgets/editor/edit_window/edit_window.nml:400
+# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
 "Marker ~3~" = "เครื่องหมาย 3(~3~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:380
+# navigator/widgets/editor/edit_window/edit_window.nml:349
 "Keep the cursor's place as marker 3" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:381, navigator/widgets/editor/edit_window/edit_window.nml:402
+# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
 "Marker ~4~" = "เครื่องหมาย 4(~4~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:382
+# navigator/widgets/editor/edit_window/edit_window.nml:351
 "Keep the cursor's place as marker 4" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:383, navigator/widgets/editor/edit_window/edit_window.nml:404
+# navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
 "Marker ~5~" = "เครื่องหมาย 5(~5~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:384
+# navigator/widgets/editor/edit_window/edit_window.nml:353
 "Keep the cursor's place as marker 5" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:406
+# navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
 "Marker ~6~" = "เครื่องหมาย 6(~6~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:386
+# navigator/widgets/editor/edit_window/edit_window.nml:355
 "Keep the cursor's place as marker 6" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:408
+# navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
 "Marker ~7~" = "เครื่องหมาย 7(~7~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:388
+# navigator/widgets/editor/edit_window/edit_window.nml:357
 "Keep the cursor's place as marker 7" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:410
+# navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
 "Marker ~8~" = "เครื่องหมาย 8(~8~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
+# navigator/widgets/editor/edit_window/edit_window.nml:359
 "Keep the cursor's place as marker 8" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/edit_window/edit_window.nml:412
+# navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
 "Marker ~9~" = "เครื่องหมาย 9(~9~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
+# navigator/widgets/editor/edit_window/edit_window.nml:361
 "Keep the cursor's place as marker 9" = "เก็บตำแหน่งเคอร์เซอร์เป็นเครื่องหมาย 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:393
+# navigator/widgets/editor/edit_window/edit_window.nml:362
 "G~o~ to marker" = "ไปที่เครื่องหมาย(~O~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:395
+# navigator/widgets/editor/edit_window/edit_window.nml:364
 "Take the cursor back to a place kept as a marker" = "พาเคอร์เซอร์กลับไปยังตำแหน่งที่เก็บเป็นเครื่องหมาย"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
+# navigator/widgets/editor/edit_window/edit_window.nml:366
 "Take the cursor back to marker 1" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:399
+# navigator/widgets/editor/edit_window/edit_window.nml:368
 "Take the cursor back to marker 2" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
+# navigator/widgets/editor/edit_window/edit_window.nml:370
 "Take the cursor back to marker 3" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
+# navigator/widgets/editor/edit_window/edit_window.nml:372
 "Take the cursor back to marker 4" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:405
+# navigator/widgets/editor/edit_window/edit_window.nml:374
 "Take the cursor back to marker 5" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:407
+# navigator/widgets/editor/edit_window/edit_window.nml:376
 "Take the cursor back to marker 6" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:409
+# navigator/widgets/editor/edit_window/edit_window.nml:378
 "Take the cursor back to marker 7" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
+# navigator/widgets/editor/edit_window/edit_window.nml:380
 "Take the cursor back to marker 8" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:413
+# navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "พาเคอร์เซอร์กลับไปยังเครื่องหมาย 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:414
+# navigator/widgets/editor/edit_window/edit_window.nml:387
+"Language ser~v~er" = ""
+# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
+"Ne~x~t problem" = "ปัญหาถัดไป(~X~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Go to the next thing the language server reported" = "ไปยังสิ่งถัดไปที่เซิร์ฟเวอร์ภาษารายงาน"
+# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
+"~P~revious problem" = "ปัญหาก่อนหน้า(~P~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:392
+"Go to the thing the language server reported before the cursor" = "ไปยังสิ่งที่เซิร์ฟเวอร์ภาษารายงานก่อนเคอร์เซอร์"
+# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
+"Probl~e~ms..." = "ปัญหา(~E~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:394
+"Everything the language server reported, to choose one to go to" = "ทุกสิ่งที่เซิร์ฟเวอร์ภาษารายงาน เพื่อเลือกรายการที่จะไป"
+# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
+"Go to ~d~efinition" = "ไปยังนิยาม(~D~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:397
+"Go to where the name at the cursor is defined" = "ไปยังตำแหน่งที่นิยามชื่อที่เคอร์เซอร์"
+# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
+"Find ~r~eferences..." = "ค้นหาการอ้างอิง(~R~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:399
+"Every place the name at the cursor is used, to choose one to go to" = "ทุกตำแหน่งที่ใช้ชื่อที่เคอร์เซอร์ เพื่อเลือกรายการที่จะไป"
+# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
+"Go ~b~ack" = "ย้อนกลับ(~B~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:401
+"Back to where the last definition or reference was gone to from" = "ย้อนกลับไปยังตำแหน่งก่อนไปยังนิยามหรือการอ้างอิงครั้งล่าสุด"
+# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
+"Symbol ~i~nfo" = "ข้อมูลสัญลักษณ์(~I~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:403
+"What the language server says about the name at the cursor" = "สิ่งที่เซิร์ฟเวอร์ภาษาบอกเกี่ยวกับชื่อที่เคอร์เซอร์"
+# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
+"~C~omplete" = "เติมคำ(~C~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:406
+"The names the language server offers for what is being typed" = "ชื่อที่เซิร์ฟเวอร์ภาษาเสนอสำหรับสิ่งที่กำลังพิมพ์"
+# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
+"Para~m~eter info" = "ข้อมูลพารามิเตอร์(~M~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:408
+"The signature of the call the cursor is in, its current parameter set apart" = "ลายเซ็นของการเรียกที่เคอร์เซอร์อยู่ภายใน โดยแยกพารามิเตอร์ปัจจุบันให้เห็นชัด"
+# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
+"~F~ormat" = "จัดรูปแบบ(~F~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:411
+"Lay the text out as the language server does; with a block marked, its lines" = "จัดวางข้อความแบบที่เซิร์ฟเวอร์ภาษาทำ เมื่อทำเครื่องหมายบล็อกไว้ จะจัดเฉพาะบรรทัดของบล็อก"
+# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
+"Re~n~ame..." = "เปลี่ยนชื่อ(~N~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:413
+"Rename the name at the cursor everywhere it is used, in every file" = "เปลี่ยนชื่อที่เคอร์เซอร์ทุกแห่งที่มีการใช้ ในทุกไฟล์"
+# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
+"~A~ctions..." = "การดำเนินการ(~A~)..."
+# navigator/widgets/editor/edit_window/edit_window.nml:415
+"What the language server offers to do here: fix a problem, tidy the imports" = "สิ่งที่เซิร์ฟเวอร์ภาษาเสนอให้ทำตรงนี้: แก้ปัญหา จัดระเบียบการนำเข้า"
+# navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "ย่อหน้า(~R~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:416, navigator/widgets/editor/edit_window/edit_window.nml:428
-"~J~ustify" = "จัดเต็มแนว(~J~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:417
-"Justify the block's paragraph to both margins" = "จัดย่อหน้าของบล็อกให้ชิดทั้งสองขอบ"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
+"~J~ustify" = "จัดเต็มแนว(~J~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:419
+"Justify the block's paragraph to both margins" = "จัดย่อหน้าของบล็อกให้ชิดทั้งสองขอบ"
+# navigator/widgets/editor/edit_window/edit_window.nml:420, navigator/widgets/editor/edit_window/edit_window.nml:432
 "~R~ight" = "ขวา(~R~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:419, navigator/widgets/editor/edit_window/edit_window.nml:432
+# navigator/widgets/editor/edit_window/edit_window.nml:421, navigator/widgets/editor/edit_window/edit_window.nml:434
 "~L~eft" = "ซ้าย(~L~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:420, navigator/widgets/editor/edit_window/edit_window.nml:434
+# navigator/widgets/editor/edit_window/edit_window.nml:422, navigator/widgets/editor/edit_window/edit_window.nml:436
 "~C~enter" = "กึ่งกลาง(~C~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:425
-"Current li~n~e" = "บรรทัดปัจจุบัน(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:427
-"Format the cursor's line alone" = "จัดรูปแบบเฉพาะบรรทัดของเคอร์เซอร์"
+"Current li~n~e" = "บรรทัดปัจจุบัน(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:429
-"Justify the cursor's line to both margins" = "จัดบรรทัดของเคอร์เซอร์ให้ชิดทั้งสองขอบ"
+"Format the cursor's line alone" = "จัดรูปแบบเฉพาะบรรทัดของเคอร์เซอร์"
 # navigator/widgets/editor/edit_window/edit_window.nml:431
-"Put the cursor's line against the right margin" = "จัดบรรทัดของเคอร์เซอร์ชิดขอบขวา"
+"Justify the cursor's line to both margins" = "จัดบรรทัดของเคอร์เซอร์ให้ชิดทั้งสองขอบ"
 # navigator/widgets/editor/edit_window/edit_window.nml:433
-"Put the cursor's line at the left margin" = "จัดบรรทัดของเคอร์เซอร์ชิดขอบซ้าย"
+"Put the cursor's line against the right margin" = "จัดบรรทัดของเคอร์เซอร์ชิดขอบขวา"
 # navigator/widgets/editor/edit_window/edit_window.nml:435
-"Center the cursor's line between the margins" = "จัดบรรทัดของเคอร์เซอร์กึ่งกลางระหว่างขอบ"
+"Put the cursor's line at the left margin" = "จัดบรรทัดของเคอร์เซอร์ชิดขอบซ้าย"
 # navigator/widgets/editor/edit_window/edit_window.nml:437
+"Center the cursor's line between the margins" = "จัดบรรทัดของเคอร์เซอร์กึ่งกลางระหว่างขอบ"
+# navigator/widgets/editor/edit_window/edit_window.nml:439
 "~M~argins..." = "ขอบ(~M~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:438, navigator/widgets/editor/edit_window/edit_window.nml:487, navigator/widgets/editor/edit_window/edit_window.nml:492 ...
+# navigator/widgets/editor/edit_window/edit_window.nml:440, navigator/widgets/editor/edit_window/edit_window.nml:489, navigator/widgets/editor/edit_window/edit_window.nml:494 ...
 "~B~lock" = "บล็อก(~B~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:443
-"Mar~k~ start" = "ทำเครื่องหมายจุดเริ่ม(~K~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:444
-"Begin the block at the cursor" = "เริ่มบล็อกที่เคอร์เซอร์"
 # navigator/widgets/editor/edit_window/edit_window.nml:445
-"Mark ~e~nd" = "ทำเครื่องหมายจุดจบ(~E~)"
+"Mar~k~ start" = "ทำเครื่องหมายจุดเริ่ม(~K~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"End the block at the cursor" = "จบบล็อกที่เคอร์เซอร์"
+"Begin the block at the cursor" = "เริ่มบล็อกที่เคอร์เซอร์"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Mark ~w~ord" = "ทำเครื่องหมายคำ(~W~)"
+"Mark ~e~nd" = "ทำเครื่องหมายจุดจบ(~E~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:448
-"Mark the word at the cursor as the block" = "ทำเครื่องหมายคำที่เคอร์เซอร์เป็นบล็อก"
+"End the block at the cursor" = "จบบล็อกที่เคอร์เซอร์"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Mark li~n~e" = "ทำเครื่องหมายบรรทัด(~N~)"
+"Mark ~w~ord" = "ทำเครื่องหมายคำ(~W~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:450
-"Mark the cursor's line as the block" = "ทำเครื่องหมายบรรทัดของเคอร์เซอร์เป็นบล็อก"
+"Mark the word at the cursor as the block" = "ทำเครื่องหมายคำที่เคอร์เซอร์เป็นบล็อก"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"Mark li~n~e" = "ทำเครื่องหมายบรรทัด(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:452
-"~G~o to block start" = "ไปที่ต้นบล็อก(~G~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:453
-"Take the cursor to where the block begins" = "พาเคอร์เซอร์ไปที่บล็อกเริ่มต้น"
+"Mark the cursor's line as the block" = "ทำเครื่องหมายบรรทัดของเคอร์เซอร์เป็นบล็อก"
 # navigator/widgets/editor/edit_window/edit_window.nml:454
-"Go to block en~d~" = "ไปที่ท้ายบล็อก(~D~)"
+"~G~o to block start" = "ไปที่ต้นบล็อก(~G~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:455
-"Take the cursor to where the block ends" = "พาเคอร์เซอร์ไปที่บล็อกสิ้นสุด"
+"Take the cursor to where the block begins" = "พาเคอร์เซอร์ไปที่บล็อกเริ่มต้น"
+# navigator/widgets/editor/edit_window/edit_window.nml:456
+"Go to block en~d~" = "ไปที่ท้ายบล็อก(~D~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:457
-"~M~ove" = "ย้าย(~M~)"
+"Take the cursor to where the block ends" = "พาเคอร์เซอร์ไปที่บล็อกสิ้นสุด"
 # navigator/widgets/editor/edit_window/edit_window.nml:459
+"~M~ove" = "ย้าย(~M~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:461
 "~I~ndent" = "เยื้องเข้า(~I~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:460
-"~U~nindent" = "เยื้องออก(~U~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:462
+"~U~nindent" = "เยื้องออก(~U~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:464
 "~H~ide/show block" = "ซ่อน/แสดงบล็อก(~H~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:463
-"Hide the marked block, or show it again" = "ซ่อนบล็อกที่ทำเครื่องหมายไว้ หรือแสดงอีกครั้ง"
 # navigator/widgets/editor/edit_window/edit_window.nml:465
-"U~p~percase" = "ตัวพิมพ์ใหญ่(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:466, navigator/widgets/editor/edit_window/edit_window.nml:488
-"~L~owercase" = "ตัวพิมพ์เล็ก(~L~)"
+"Hide the marked block, or show it again" = "ซ่อนบล็อกที่ทำเครื่องหมายไว้ หรือแสดงอีกครั้ง"
 # navigator/widgets/editor/edit_window/edit_window.nml:467
-"Capi~t~alize" = "ขึ้นต้นด้วยตัวใหญ่(~T~)"
+"U~p~percase" = "ตัวพิมพ์ใหญ่(~P~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:468, navigator/widgets/editor/edit_window/edit_window.nml:490
+"~L~owercase" = "ตัวพิมพ์เล็ก(~L~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:469
+"Capi~t~alize" = "ขึ้นต้นด้วยตัวใหญ่(~T~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:471
 "~S~ort" = "เรียงลำดับ(~S~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:470
-"Sort the lines by the column block" = "เรียงบรรทัดตามบล็อกคอลัมน์"
 # navigator/widgets/editor/edit_window/edit_window.nml:472
-"C~a~lculate sum" = "คำนวณผลรวม(~A~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:473
-"Add up the column block's numbers; the sum goes to the clipboard" = "บวกตัวเลขในบล็อกคอลัมน์ ผลรวมไปที่คลิปบอร์ด"
+"Sort the lines by the column block" = "เรียงบรรทัดตามบล็อกคอลัมน์"
 # navigator/widgets/editor/edit_window/edit_window.nml:474
-"~M~isc" = "อื่นๆ(~M~)"
+"C~a~lculate sum" = "คำนวณผลรวม(~A~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:475
+"Add up the column block's numbers; the sum goes to the clipboard" = "บวกตัวเลขในบล็อกคอลัมน์ ผลรวมไปที่คลิปบอร์ด"
 # navigator/widgets/editor/edit_window/edit_window.nml:476
-"Insert ~d~ate" = "แทรกวันที่(~D~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:477
-"Insert ~t~ime" = "แทรกเวลา(~T~)"
+"~M~isc" = "อื่นๆ(~M~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:478
-"Du~p~licate line" = "ทำซ้ำบรรทัด(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:479, navigator/widgets/shell/main_menu/main_menu.nml:377
-"Character ta~b~le" = "ตารางอักขระ(~B~)"
+"Insert ~d~ate" = "แทรกวันที่(~D~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:479
+"Insert ~t~ime" = "แทรกเวลา(~T~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:480
+"Du~p~licate line" = "ทำซ้ำบรรทัด(~P~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:481, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "ตารางอักขระ(~B~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:482
 "Line Dra~w~ing" = "วาดเส้น(~W~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:481
-"Draw lines with the arrow keys: off, single, double" = "วาดเส้นด้วยปุ่มลูกศร: ปิด เส้นเดี่ยว เส้นคู่"
 # navigator/widgets/editor/edit_window/edit_window.nml:483
+"Draw lines with the arrow keys: off, single, double" = "วาดเส้นด้วยปุ่มลูกศร: ปิด เส้นเดี่ยว เส้นคู่"
+# navigator/widgets/editor/edit_window/edit_window.nml:485
 "~U~ppercase" = "ตัวพิมพ์ใหญ่(~U~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:485, navigator/widgets/editor/edit_window/edit_window.nml:490, navigator/widgets/editor/edit_window/edit_window.nml:495
+# navigator/widgets/editor/edit_window/edit_window.nml:487, navigator/widgets/editor/edit_window/edit_window.nml:492, navigator/widgets/editor/edit_window/edit_window.nml:497
 "~W~ord" = "คำ(~W~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:486, navigator/widgets/editor/edit_window/edit_window.nml:491, navigator/widgets/editor/edit_window/edit_window.nml:496
+# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/edit_window/edit_window.nml:493, navigator/widgets/editor/edit_window/edit_window.nml:498
 "~L~ine" = "บรรทัด(~L~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:493, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:495, navigator/widgets/editor/file_editor/mouse.py:114
 "~C~apitalize" = "ขึ้นต้นด้วยตัวใหญ่(~C~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:498
-"Optio~n~s" = "ตัวเลือก(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:500
-"~B~ackspace indents" = "Backspace เยื้อง(~B~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:501
-"Backspace at a line's start goes back to an indent above" = "Backspace ที่ต้นบรรทัดถอยกลับไปยังระดับเยื้องของบรรทัดด้านบน"
+"Optio~n~s" = "ตัวเลือก(~N~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:502
-"AutoB~r~ackets" = "ปิดวงเล็บอัตโนมัติ(~R~)"
+"~B~ackspace indents" = "Backspace เยื้อง(~B~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:503
-"Auto~i~ndent" = "เยื้องอัตโนมัติ(~I~)"
+"Backspace at a line's start goes back to an indent above" = "Backspace ที่ต้นบรรทัดถอยกลับไปยังระดับเยื้องของบรรทัดด้านบน"
 # navigator/widgets/editor/edit_window/edit_window.nml:504
-"~A~uto wrap" = "ตัดบรรทัดอัตโนมัติ(~A~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:505, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "จัดเต็มแนวเมื่อตัดบรรทัด(~J~)"
+"AutoB~r~ackets" = "ปิดวงเล็บอัตโนมัติ(~R~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:505
+"Auto~i~ndent" = "เยื้องอัตโนมัติ(~I~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
-"Widen a wrapped line to the margin" = "ขยายบรรทัดที่ตัดแล้วให้ถึงขอบ"
+"~A~uto wrap" = "ตัดบรรทัดอัตโนมัติ(~A~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "บล็อกแนวตั้ง(~V~)"
+"~J~ustify on wrap" = "จัดเต็มแนวเมื่อตัดบรรทัด(~J~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
-"Mark column blocks instead of line ones" = "ทำเครื่องหมายบล็อกคอลัมน์แทนบล็อกบรรทัด"
+"Widen a wrapped line to the margin" = "ขยายบรรทัดที่ตัดแล้วให้ถึงขอบ"
 # navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "เติมอย่างเหมาะสม(~M~)"
+"~V~ertical blocks" = "บล็อกแนวตั้ง(~V~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
-"Write blanks as tabs where they reach a tab stop" = "เขียนช่องว่างเป็นแท็บเมื่อถึงจุดหยุดแท็บ"
+"Mark column blocks instead of line ones" = "ทำเครื่องหมายบล็อกคอลัมน์แทนบล็อกบรรทัด"
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "เติมอย่างเหมาะสม(~M~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
+"Write blanks as tabs where they reach a tab stop" = "เขียนช่องว่างเป็นแท็บเมื่อถึงจุดหยุดแท็บ"
+# navigator/widgets/editor/edit_window/edit_window.nml:514
 "~T~ab characters" = "อักขระแท็บ(~T~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:513
-"Tab types tab characters, not spaces" = "Tab พิมพ์อักขระแท็บ ไม่ใช่ช่องว่าง"
 # navigator/widgets/editor/edit_window/edit_window.nml:515
+"Tab types tab characters, not spaces" = "Tab พิมพ์อักขระแท็บ ไม่ใช่ช่องว่าง"
+# navigator/widgets/editor/edit_window/edit_window.nml:517
 "Soft ~w~rap" = "ตัดบรรทัดแบบนุ่ม(~W~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:516
-"Show long lines wrapped at the edge, the text unchanged" = "แสดงบรรทัดยาวแบบตัดที่ขอบ ข้อความไม่เปลี่ยน"
 # navigator/widgets/editor/edit_window/edit_window.nml:518
+"Show long lines wrapped at the edge, the text unchanged" = "แสดงบรรทัดยาวแบบตัดที่ขอบ ข้อความไม่เปลี่ยน"
+# navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "ดูตัวอย่างข้างกัน(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:519, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
 "Show a Markdown or HTML text rendered beside itself" = "แสดงข้อความ Markdown หรือ HTML แบบเรนเดอร์ไว้ข้างกัน"
-# navigator/widgets/editor/edit_window/edit_window.nml:521
+# navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "เลขบรรทัด(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:522
-"Number the lines in a gutter beside the text" = "ใส่เลขบรรทัดในช่องข้างข้อความ"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
-"Lan~g~uage server" = "เซิร์ฟเวอร์ภาษา(~G~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:525
-"Open the text on the language server lsp.ini names for it" = "เปิดข้อความบนเซิร์ฟเวอร์ภาษาที่ lsp.ini ระบุไว้สำหรับไฟล์นั้น"
+"Number the lines in a gutter beside the text" = "ใส่เลขบรรทัดในช่องข้างข้อความ"
 # navigator/widgets/editor/edit_window/edit_window.nml:526
-"Current ~l~ine highlight" = "เน้นบรรทัดปัจจุบัน(~L~)"
+"Lan~g~uage server" = "เซิร์ฟเวอร์ภาษา(~G~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:527
-"Current ~c~olumn highlight" = "เน้นคอลัมน์ปัจจุบัน(~C~)"
+"Open the text on the language server lsp.ini names for it" = "เปิดข้อความบนเซิร์ฟเวอร์ภาษาที่ lsp.ini ระบุไว้สำหรับไฟล์นั้น"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
-"Syntax ~h~ighlight" = "เน้นไวยากรณ์(~H~)"
+"Current ~l~ine highlight" = "เน้นบรรทัดปัจจุบัน(~L~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:529
+"Current ~c~olumn highlight" = "เน้นคอลัมน์ปัจจุบัน(~C~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:530
+"Syntax ~h~ighlight" = "เน้นไวยากรณ์(~H~)"
+# navigator/widgets/editor/edit_window/edit_window.nml:532
 "Show hi~d~den characters" = "แสดงอักขระที่ซ่อน(~D~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:535
+# navigator/widgets/editor/edit_window/edit_window.nml:537
 "File t~y~pe" = "ชนิดไฟล์(~Y~)"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "แทนที่"
@@ -4221,7 +4221,7 @@ flag = "TH"
 "Only for Markdown and HTML files" = "สำหรับไฟล์ Markdown และ HTML เท่านั้น"
 # navigator/widgets/editor/edit_window/edit_window.py:1310
 "Untitled" = "ไม่มีชื่อ"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:876
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "ยังไม่ได้ทำเครื่องหมายบล็อก"
 # navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "คัดลอกบล็อกไปที่"
@@ -4279,37 +4279,37 @@ flag = "TH"
 "macros.ini has no macro for this file" = "macros.ini ไม่มีมาโครสำหรับไฟล์นี้"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "ไม่ใช่คำสั่งของตัวแก้ไข: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:905
+# navigator/widgets/editor/file_editor/file_editor.py:906
 "Not with soft wrap" = "ใช้กับการตัดบรรทัดแบบนุ่มไม่ได้"
-# navigator/widgets/editor/file_editor/file_editor.py:907
+# navigator/widgets/editor/file_editor/file_editor.py:908
 "Not with column blocks" = "ใช้กับบล็อกคอลัมน์ไม่ได้"
-# navigator/widgets/editor/file_editor/file_editor.py:787
+# navigator/widgets/editor/file_editor/file_editor.py:788
 "no file name" = "ไม่มีชื่อไฟล์"
-# navigator/widgets/editor/file_editor/file_editor.py:879, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:880, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "ไม่มีอะไรให้เลิกทำ"
-# navigator/widgets/editor/file_editor/file_editor.py:882
+# navigator/widgets/editor/file_editor/file_editor.py:883
 "Nothing to redo" = "ไม่มีอะไรให้ทำซ้ำ"
-# navigator/widgets/editor/file_editor/file_editor.py:895
+# navigator/widgets/editor/file_editor/file_editor.py:896
 "The clipboard is empty" = "คลิปบอร์ดว่าง"
-# navigator/widgets/editor/file_editor/file_editor.py:902
+# navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "ข้อความว่าง"
-# navigator/widgets/editor/file_editor/file_editor.py:913
+# navigator/widgets/editor/file_editor/file_editor.py:914
 "The language server has reported no problems" = "เซิร์ฟเวอร์ภาษาไม่ได้รายงานปัญหาใด"
-# navigator/widgets/editor/file_editor/file_editor.py:916
+# navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "การจัดรูปแบบบรรทัดใช้กับบล็อกบรรทัด"
-# navigator/widgets/editor/file_editor/file_editor.py:1137
-"Line and column: a click goes to a line" = "บรรทัดและคอลัมน์: คลิกเพื่อไปที่บรรทัด"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
-"The character's code: a click opens the character table" = "รหัสของอักขระ: คลิกเพื่อเปิดตารางอักขระ"
+"Line and column: a click goes to a line" = "บรรทัดและคอลัมน์: คลิกเพื่อไปที่บรรทัด"
 # navigator/widgets/editor/file_editor/file_editor.py:1139
-"Vertical blocks: a click makes them stream blocks" = "บล็อกแนวตั้ง: คลิกเพื่อเป็นบล็อกต่อเนื่อง"
+"The character's code: a click opens the character table" = "รหัสของอักขระ: คลิกเพื่อเปิดตารางอักขระ"
 # navigator/widgets/editor/file_editor/file_editor.py:1140
+"Vertical blocks: a click makes them stream blocks" = "บล็อกแนวตั้ง: คลิกเพื่อเป็นบล็อกต่อเนื่อง"
+# navigator/widgets/editor/file_editor/file_editor.py:1141
 "Stream blocks: a click makes them vertical" = "บล็อกต่อเนื่อง: คลิกเพื่อเป็นแนวตั้ง"
-# navigator/widgets/editor/file_editor/file_editor.py:1195
+# navigator/widgets/editor/file_editor/file_editor.py:1196
 "Line endings: a click makes them the next kind, a right click offers them all" = "การขึ้นบรรทัด: คลิกเพื่อเปลี่ยนเป็นแบบถัดไป คลิกขวาเพื่อดูทั้งหมด"
-# navigator/widgets/editor/file_editor/file_editor.py:1197
+# navigator/widgets/editor/file_editor/file_editor.py:1198
 "Encoding: a click reopens or saves the text in another" = "การเข้ารหัสอักขระ: คลิกเพื่อเปิดใหม่หรือบันทึกด้วยแบบอื่น"
-# navigator/widgets/editor/file_editor/file_editor.py:886
+# navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "ยังไม่ได้วางเครื่องหมาย {n}"
 # navigator/widgets/editor/file_editor/language.py:114
 "The language server {name} could not be started: {why}" = "ไม่สามารถเริ่มเซิร์ฟเวอร์ภาษา {name}: {why}"
@@ -4317,19 +4317,21 @@ flag = "TH"
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "ข้อความมีอักขระที่ {encoding} เขียนไม่ได้ จึงไม่มีไบต์ให้อ่านใหม่"
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "อ่านข้อความเป็น {encoding} ไม่ได้"
-# navigator/widgets/editor/file_editor/mouse.py:76
+# navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "ไปที่บรรทัด(~G~)..."
-# navigator/widgets/editor/file_editor/mouse.py:78
+# navigator/widgets/editor/file_editor/mouse.py:92
+"Language server t~o~ols" = "เครื่องมือเซิร์ฟเวอร์ภาษา(~O~)"
+# navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "เยื้องบล็อกเข้า(~I~)"
-# navigator/widgets/editor/file_editor/mouse.py:79
+# navigator/widgets/editor/file_editor/mouse.py:110
 "U~n~indent block" = "เยื้องบล็อกออก(~N~)"
-# navigator/widgets/editor/file_editor/mouse.py:80
+# navigator/widgets/editor/file_editor/mouse.py:111
 "Change ca~s~e" = "เปลี่ยนตัวพิมพ์(~S~)"
-# navigator/widgets/editor/file_editor/mouse.py:81
+# navigator/widgets/editor/file_editor/mouse.py:112
 "~U~pper case" = "ตัวพิมพ์ใหญ่(~U~)"
-# navigator/widgets/editor/file_editor/mouse.py:82
+# navigator/widgets/editor/file_editor/mouse.py:113
 "~L~ower case" = "ตัวพิมพ์เล็ก(~L~)"
-# navigator/widgets/editor/file_editor/mouse.py:85
+# navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "บันทึก(~V~)"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "การเปลี่ยนแปลงบางอย่างไม่ได้ทำ: ไฟล์ที่ต้องสร้าง เปลี่ยนชื่อ หรือลบ"
@@ -7045,3 +7047,7 @@ flag = "TH"
 "Words added to every Remote shell's ssh command, before a connection's own" = "คำที่เพิ่มในทุกคำสั่ง ssh ของเชลล์ระยะไกล ก่อนของการเชื่อมต่อ"
 # navigator/settings.py
 "Seconds between looks at a server's directory for Auto refresh; 0 never" = "วินาทีระหว่างการตรวจไดเรกทอรีของเซิร์ฟเวอร์สำหรับรีเฟรชอัตโนมัติ 0 คือไม่เลย"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"~L~anguage server" = "เซิร์ฟเวอร์ภาษา(~L~)"

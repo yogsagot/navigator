@@ -16,6 +16,18 @@ from navml.widgets.menu.context_menu import ContextMenu
 from navml.widgets.menu.context_menu.context_menu import open_on_click
 
 from navigator.widgets.editor.commands import (
+    CodeActions,
+    Complete,
+    FindReferences,
+    FormatText,
+    GoBack,
+    GotoDefinition,
+    NextProblem,
+    ParameterInfo,
+    PreviousProblem,
+    RenameSymbol,
+    ShowProblems,
+    SymbolInfo,
     Replace,
     StartSearch,
     GotoLineNumber,
@@ -74,6 +86,25 @@ class Mouse(_Base):
         menu.add_item(tr("~F~ind..."), StartSearch)
         menu.add_item(tr("~R~eplace..."), Replace)
         menu.add_item(tr("~G~o to line..."), GotoLineNumber)
+        # Editor > Language server's entries (not DN's), greyed with
+        # their reason while the text is on no server.  ``t~o~ols``: every
+        # letter of "Language server" is another entry's here.
+        server = menu.add_submenu(tr("Language server t~o~ols"))
+        server.add_item(tr("Go to ~d~efinition"), GotoDefinition)
+        server.add_item(tr("Find ~r~eferences..."), FindReferences)
+        server.add_item(tr("Go ~b~ack"), GoBack)
+        server.add_item(tr("Symbol ~i~nfo"), SymbolInfo)
+        server.add_line()
+        server.add_item(tr("Re~n~ame..."), RenameSymbol)
+        server.add_item(tr("~A~ctions..."), CodeActions)
+        server.add_item(tr("~F~ormat"), FormatText)
+        server.add_line()
+        server.add_item(tr("~C~omplete"), Complete)
+        server.add_item(tr("Para~m~eter info"), ParameterInfo)
+        server.add_line()
+        server.add_item(tr("Ne~x~t problem"), NextProblem)
+        server.add_item(tr("~P~revious problem"), PreviousProblem)
+        server.add_item(tr("Probl~e~ms..."), ShowProblems)
         menu.add_line()
         menu.add_item(tr("~I~ndent block"), IndentBlock)
         menu.add_item(tr("U~n~indent block"), UnindentBlock)

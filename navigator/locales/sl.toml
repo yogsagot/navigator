@@ -91,9 +91,9 @@ flag = "SI"
 "~E~ditor" = "~E~ditor"
 # navigator/widgets/editor/edit_window/edit_window.nml:265
 "Editing, the file, search, paragraphs and blocks" = "Urejanje, datoteka, iskanje, odstavki in bloki"
-# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:63
+# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:75
 "~U~ndo" = "~R~azveljavi"
-# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:64
+# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:76
 "R~e~do" = "~U~veljavi"
 # navigator/widgets/editor/edit_window/edit_window.nml:276
 "C~o~py to..." = "Kopiraj ~v~..."
@@ -107,9 +107,9 @@ flag = "SI"
 "Delete the selection without copying it to the clipboard" = "Izbriši izbor brez kopiranja v odložišče"
 # navigator/widgets/editor/edit_window/edit_window.nml:290
 "Delete a line, a word or the rest of the line" = "Izbriši vrstico, besedo ali preostanek vrstice"
-# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:70
+# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:82
 "~D~elete line" = "Izbriši ~v~rstico"
-# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:71
+# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:83
 "Delete ~w~ord left" = "Izbriši besedo ~l~evo"
 # navigator/widgets/editor/edit_window/edit_window.nml:293
 "Delete word ri~g~ht" = "Izbriši besedo ~d~esno"
@@ -155,9 +155,9 @@ flag = "SI"
 "Search as you type, in a bar over the text" = "Išči med tipkanjem, v vrstici nad besedilom"
 # navigator/widgets/editor/edit_window/edit_window.nml:327
 "Replace b~a~r" = "Vrstica ~z~amenjave"
-# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
+# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:86
 "~F~ind..." = "I~š~či..."
-# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:75
+# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:87
 "~R~eplace..." = "Z~a~menjaj..."
 # navigator/widgets/editor/edit_window/edit_window.nml:331
 "~S~earch again" = "Išči zno~v~a"
@@ -169,269 +169,269 @@ flag = "SI"
 "~M~atching bracket" = "Ujemajoč ~o~klepaj"
 # navigator/widgets/editor/edit_window/edit_window.nml:336
 "Jump to the bracket that pairs with the one at the cursor" = "Skoči na oklepaj, ki je v paru s tistim ob kazalki"
-# navigator/widgets/editor/edit_window/edit_window.nml:339
-"~L~anguage server" = "Jezi~k~ovni strežnik"
 # navigator/widgets/editor/edit_window/edit_window.nml:341
-"Ne~x~t problem" = "Nas~l~ednja težava"
-# navigator/widgets/editor/edit_window/edit_window.nml:342
-"Go to the next thing the language server reported" = "Pojdi na naslednje, kar je sporočil jezikovni strežnik"
-# navigator/widgets/editor/edit_window/edit_window.nml:343
-"~P~revious problem" = "P~r~ejšnja težava"
-# navigator/widgets/editor/edit_window/edit_window.nml:344
-"Go to the thing the language server reported before the cursor" = "Pojdi na tisto, kar je jezikovni strežnik sporočil pred kazalko"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Probl~e~ms..." = "~T~ežave..."
-# navigator/widgets/editor/edit_window/edit_window.nml:346
-"Everything the language server reported, to choose one to go to" = "Vse, kar je sporočil jezikovni strežnik, za izbiro, kam iti"
-# navigator/widgets/editor/edit_window/edit_window.nml:348
-"Go to ~d~efinition" = "Pojdi na ~d~efinicijo"
-# navigator/widgets/editor/edit_window/edit_window.nml:349
-"Go to where the name at the cursor is defined" = "Pojdi tja, kjer je definirano ime ob kazalki"
-# navigator/widgets/editor/edit_window/edit_window.nml:350
-"Find ~r~eferences..." = "Najdi ~s~klice..."
-# navigator/widgets/editor/edit_window/edit_window.nml:351
-"Every place the name at the cursor is used, to choose one to go to" = "Vsa mesta, kjer je uporabljeno ime ob kazalki, za izbiro, kam iti"
-# navigator/widgets/editor/edit_window/edit_window.nml:352
-"Go ~b~ack" = "~N~azaj"
-# navigator/widgets/editor/edit_window/edit_window.nml:353
-"Back to where the last definition or reference was gone to from" = "Nazaj tja, od koder je bil zadnji skok na definicijo ali sklic"
-# navigator/widgets/editor/edit_window/edit_window.nml:354
-"Symbol ~i~nfo" = "~P~odatki o simbolu"
-# navigator/widgets/editor/edit_window/edit_window.nml:355
-"What the language server says about the name at the cursor" = "Kaj jezikovni strežnik pove o imenu ob kazalki"
-# navigator/widgets/editor/edit_window/edit_window.nml:357
-"~C~omplete" = "Dop~o~lni"
-# navigator/widgets/editor/edit_window/edit_window.nml:358
-"The names the language server offers for what is being typed" = "Imena, ki jih jezikovni strežnik ponuja za to, kar se tipka"
-# navigator/widgets/editor/edit_window/edit_window.nml:359
-"Para~m~eter info" = "Podatki o p~a~rametrih"
-# navigator/widgets/editor/edit_window/edit_window.nml:360
-"The signature of the call the cursor is in, its current parameter set apart" = "Podpis klica, v katerem je kazalka, z izpostavljenim trenutnim parametrom"
-# navigator/widgets/editor/edit_window/edit_window.nml:362
-"~F~ormat" = "O~b~likuj"
-# navigator/widgets/editor/edit_window/edit_window.nml:363
-"Lay the text out as the language server does; with a block marked, its lines" = "Oblikuj besedilo tako, kot ga oblikuje jezikovni strežnik; z označenim blokom njegove vrstice"
-# navigator/widgets/editor/edit_window/edit_window.nml:364
-"Re~n~ame..." = "Pr~e~imenuj..."
-# navigator/widgets/editor/edit_window/edit_window.nml:365
-"Rename the name at the cursor everywhere it is used, in every file" = "Preimenuj ime ob kazalki povsod, kjer je uporabljeno, v vseh datotekah"
-# navigator/widgets/editor/edit_window/edit_window.nml:366
-"~A~ctions..." = "De~j~anja..."
-# navigator/widgets/editor/edit_window/edit_window.nml:367
-"What the language server offers to do here: fix a problem, tidy the imports" = "Kaj jezikovni strežnik ponuja narediti tukaj: odpraviti težavo, urediti uvoze"
-# navigator/widgets/editor/edit_window/edit_window.nml:372
 "Pla~c~e marker" = "Po~s~tavi oznako"
-# navigator/widgets/editor/edit_window/edit_window.nml:374
+# navigator/widgets/editor/edit_window/edit_window.nml:343
 "Keep the cursor's place as one of nine markers" = "Zapomni si mesto kazalke kot eno od devetih oznak"
-# navigator/widgets/editor/edit_window/edit_window.nml:375, navigator/widgets/editor/edit_window/edit_window.nml:396
+# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
 "Marker ~1~" = "Oznaka ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:376
+# navigator/widgets/editor/edit_window/edit_window.nml:345
 "Keep the cursor's place as marker 1" = "Zapomni si mesto kazalke kot oznako 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:377, navigator/widgets/editor/edit_window/edit_window.nml:398
+# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
 "Marker ~2~" = "Oznaka ~2~"
-# navigator/widgets/editor/edit_window/edit_window.nml:378
+# navigator/widgets/editor/edit_window/edit_window.nml:347
 "Keep the cursor's place as marker 2" = "Zapomni si mesto kazalke kot oznako 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:379, navigator/widgets/editor/edit_window/edit_window.nml:400
+# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
 "Marker ~3~" = "Oznaka ~3~"
-# navigator/widgets/editor/edit_window/edit_window.nml:380
+# navigator/widgets/editor/edit_window/edit_window.nml:349
 "Keep the cursor's place as marker 3" = "Zapomni si mesto kazalke kot oznako 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:381, navigator/widgets/editor/edit_window/edit_window.nml:402
+# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
 "Marker ~4~" = "Oznaka ~4~"
-# navigator/widgets/editor/edit_window/edit_window.nml:382
+# navigator/widgets/editor/edit_window/edit_window.nml:351
 "Keep the cursor's place as marker 4" = "Zapomni si mesto kazalke kot oznako 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:383, navigator/widgets/editor/edit_window/edit_window.nml:404
+# navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
 "Marker ~5~" = "Oznaka ~5~"
-# navigator/widgets/editor/edit_window/edit_window.nml:384
+# navigator/widgets/editor/edit_window/edit_window.nml:353
 "Keep the cursor's place as marker 5" = "Zapomni si mesto kazalke kot oznako 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:406
+# navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
 "Marker ~6~" = "Oznaka ~6~"
-# navigator/widgets/editor/edit_window/edit_window.nml:386
+# navigator/widgets/editor/edit_window/edit_window.nml:355
 "Keep the cursor's place as marker 6" = "Zapomni si mesto kazalke kot oznako 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:408
+# navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
 "Marker ~7~" = "Oznaka ~7~"
-# navigator/widgets/editor/edit_window/edit_window.nml:388
+# navigator/widgets/editor/edit_window/edit_window.nml:357
 "Keep the cursor's place as marker 7" = "Zapomni si mesto kazalke kot oznako 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:410
+# navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
 "Marker ~8~" = "Oznaka ~8~"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
+# navigator/widgets/editor/edit_window/edit_window.nml:359
 "Keep the cursor's place as marker 8" = "Zapomni si mesto kazalke kot oznako 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/edit_window/edit_window.nml:412
+# navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
 "Marker ~9~" = "Oznaka ~9~"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
+# navigator/widgets/editor/edit_window/edit_window.nml:361
 "Keep the cursor's place as marker 9" = "Zapomni si mesto kazalke kot oznako 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:393
+# navigator/widgets/editor/edit_window/edit_window.nml:362
 "G~o~ to marker" = "Po~j~di na oznako"
-# navigator/widgets/editor/edit_window/edit_window.nml:395
+# navigator/widgets/editor/edit_window/edit_window.nml:364
 "Take the cursor back to a place kept as a marker" = "Vrni kazalko na mesto, shranjeno kot oznaka"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
+# navigator/widgets/editor/edit_window/edit_window.nml:366
 "Take the cursor back to marker 1" = "Vrni kazalko na oznako 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:399
+# navigator/widgets/editor/edit_window/edit_window.nml:368
 "Take the cursor back to marker 2" = "Vrni kazalko na oznako 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
+# navigator/widgets/editor/edit_window/edit_window.nml:370
 "Take the cursor back to marker 3" = "Vrni kazalko na oznako 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
+# navigator/widgets/editor/edit_window/edit_window.nml:372
 "Take the cursor back to marker 4" = "Vrni kazalko na oznako 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:405
+# navigator/widgets/editor/edit_window/edit_window.nml:374
 "Take the cursor back to marker 5" = "Vrni kazalko na oznako 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:407
+# navigator/widgets/editor/edit_window/edit_window.nml:376
 "Take the cursor back to marker 6" = "Vrni kazalko na oznako 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:409
+# navigator/widgets/editor/edit_window/edit_window.nml:378
 "Take the cursor back to marker 7" = "Vrni kazalko na oznako 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
+# navigator/widgets/editor/edit_window/edit_window.nml:380
 "Take the cursor back to marker 8" = "Vrni kazalko na oznako 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:413
+# navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Vrni kazalko na oznako 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:414
+# navigator/widgets/editor/edit_window/edit_window.nml:387
+"Language ser~v~er" = ""
+# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
+"Ne~x~t problem" = "Nas~l~ednja težava"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Go to the next thing the language server reported" = "Pojdi na naslednje, kar je sporočil jezikovni strežnik"
+# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
+"~P~revious problem" = "P~r~ejšnja težava"
+# navigator/widgets/editor/edit_window/edit_window.nml:392
+"Go to the thing the language server reported before the cursor" = "Pojdi na tisto, kar je jezikovni strežnik sporočil pred kazalko"
+# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
+"Probl~e~ms..." = "~T~ežave..."
+# navigator/widgets/editor/edit_window/edit_window.nml:394
+"Everything the language server reported, to choose one to go to" = "Vse, kar je sporočil jezikovni strežnik, za izbiro, kam iti"
+# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
+"Go to ~d~efinition" = "Pojdi na ~d~efinicijo"
+# navigator/widgets/editor/edit_window/edit_window.nml:397
+"Go to where the name at the cursor is defined" = "Pojdi tja, kjer je definirano ime ob kazalki"
+# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
+"Find ~r~eferences..." = "Najdi ~s~klice..."
+# navigator/widgets/editor/edit_window/edit_window.nml:399
+"Every place the name at the cursor is used, to choose one to go to" = "Vsa mesta, kjer je uporabljeno ime ob kazalki, za izbiro, kam iti"
+# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
+"Go ~b~ack" = "~N~azaj"
+# navigator/widgets/editor/edit_window/edit_window.nml:401
+"Back to where the last definition or reference was gone to from" = "Nazaj tja, od koder je bil zadnji skok na definicijo ali sklic"
+# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
+"Symbol ~i~nfo" = "~P~odatki o simbolu"
+# navigator/widgets/editor/edit_window/edit_window.nml:403
+"What the language server says about the name at the cursor" = "Kaj jezikovni strežnik pove o imenu ob kazalki"
+# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
+"~C~omplete" = "Dop~o~lni"
+# navigator/widgets/editor/edit_window/edit_window.nml:406
+"The names the language server offers for what is being typed" = "Imena, ki jih jezikovni strežnik ponuja za to, kar se tipka"
+# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
+"Para~m~eter info" = "Podatki o p~a~rametrih"
+# navigator/widgets/editor/edit_window/edit_window.nml:408
+"The signature of the call the cursor is in, its current parameter set apart" = "Podpis klica, v katerem je kazalka, z izpostavljenim trenutnim parametrom"
+# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
+"~F~ormat" = "O~b~likuj"
+# navigator/widgets/editor/edit_window/edit_window.nml:411
+"Lay the text out as the language server does; with a block marked, its lines" = "Oblikuj besedilo tako, kot ga oblikuje jezikovni strežnik; z označenim blokom njegove vrstice"
+# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
+"Re~n~ame..." = "Pr~e~imenuj..."
+# navigator/widgets/editor/edit_window/edit_window.nml:413
+"Rename the name at the cursor everywhere it is used, in every file" = "Preimenuj ime ob kazalki povsod, kjer je uporabljeno, v vseh datotekah"
+# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
+"~A~ctions..." = "De~j~anja..."
+# navigator/widgets/editor/edit_window/edit_window.nml:415
+"What the language server offers to do here: fix a problem, tidy the imports" = "Kaj jezikovni strežnik ponuja narediti tukaj: odpraviti težavo, urediti uvoze"
+# navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "Ods~t~avek"
-# navigator/widgets/editor/edit_window/edit_window.nml:416, navigator/widgets/editor/edit_window/edit_window.nml:428
-"~J~ustify" = "~P~oravnaj obojestransko"
-# navigator/widgets/editor/edit_window/edit_window.nml:417
-"Justify the block's paragraph to both margins" = "Poravnaj odstavek bloka ob oba robova"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
+"~J~ustify" = "~P~oravnaj obojestransko"
+# navigator/widgets/editor/edit_window/edit_window.nml:419
+"Justify the block's paragraph to both margins" = "Poravnaj odstavek bloka ob oba robova"
+# navigator/widgets/editor/edit_window/edit_window.nml:420, navigator/widgets/editor/edit_window/edit_window.nml:432
 "~R~ight" = "~D~esno"
-# navigator/widgets/editor/edit_window/edit_window.nml:419, navigator/widgets/editor/edit_window/edit_window.nml:432
+# navigator/widgets/editor/edit_window/edit_window.nml:421, navigator/widgets/editor/edit_window/edit_window.nml:434
 "~L~eft" = "~L~evo"
-# navigator/widgets/editor/edit_window/edit_window.nml:420, navigator/widgets/editor/edit_window/edit_window.nml:434
+# navigator/widgets/editor/edit_window/edit_window.nml:422, navigator/widgets/editor/edit_window/edit_window.nml:436
 "~C~enter" = "~S~redinsko"
-# navigator/widgets/editor/edit_window/edit_window.nml:425
-"Current li~n~e" = "Trenutna ~v~rstica"
 # navigator/widgets/editor/edit_window/edit_window.nml:427
-"Format the cursor's line alone" = "Oblikuj samo vrstico kazalke"
+"Current li~n~e" = "Trenutna ~v~rstica"
 # navigator/widgets/editor/edit_window/edit_window.nml:429
-"Justify the cursor's line to both margins" = "Poravnaj vrstico kazalke ob oba robova"
+"Format the cursor's line alone" = "Oblikuj samo vrstico kazalke"
 # navigator/widgets/editor/edit_window/edit_window.nml:431
-"Put the cursor's line against the right margin" = "Postavi vrstico kazalke ob desni rob"
+"Justify the cursor's line to both margins" = "Poravnaj vrstico kazalke ob oba robova"
 # navigator/widgets/editor/edit_window/edit_window.nml:433
-"Put the cursor's line at the left margin" = "Postavi vrstico kazalke ob levi rob"
+"Put the cursor's line against the right margin" = "Postavi vrstico kazalke ob desni rob"
 # navigator/widgets/editor/edit_window/edit_window.nml:435
-"Center the cursor's line between the margins" = "Sredinsko poravnaj vrstico kazalke med robovoma"
+"Put the cursor's line at the left margin" = "Postavi vrstico kazalke ob levi rob"
 # navigator/widgets/editor/edit_window/edit_window.nml:437
+"Center the cursor's line between the margins" = "Sredinsko poravnaj vrstico kazalke med robovoma"
+# navigator/widgets/editor/edit_window/edit_window.nml:439
 "~M~argins..." = "~R~obovi..."
-# navigator/widgets/editor/edit_window/edit_window.nml:438, navigator/widgets/editor/edit_window/edit_window.nml:487, navigator/widgets/editor/edit_window/edit_window.nml:492 ...
+# navigator/widgets/editor/edit_window/edit_window.nml:440, navigator/widgets/editor/edit_window/edit_window.nml:489, navigator/widgets/editor/edit_window/edit_window.nml:494 ...
 "~B~lock" = "B~l~ock"
-# navigator/widgets/editor/edit_window/edit_window.nml:443
-"Mar~k~ start" = "Označi ~z~ačetek"
-# navigator/widgets/editor/edit_window/edit_window.nml:444
-"Begin the block at the cursor" = "Začni blok pri kazalki"
 # navigator/widgets/editor/edit_window/edit_window.nml:445
-"Mark ~e~nd" = "Označi ~k~onec"
+"Mar~k~ start" = "Označi ~z~ačetek"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"End the block at the cursor" = "Končaj blok pri kazalki"
+"Begin the block at the cursor" = "Začni blok pri kazalki"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Mark ~w~ord" = "Označi ~b~esedo"
+"Mark ~e~nd" = "Označi ~k~onec"
 # navigator/widgets/editor/edit_window/edit_window.nml:448
-"Mark the word at the cursor as the block" = "Označi besedo pri kazalki kot blok"
+"End the block at the cursor" = "Končaj blok pri kazalki"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Mark li~n~e" = "Označi ~v~rstico"
+"Mark ~w~ord" = "Označi ~b~esedo"
 # navigator/widgets/editor/edit_window/edit_window.nml:450
-"Mark the cursor's line as the block" = "Označi vrstico kazalke kot blok"
+"Mark the word at the cursor as the block" = "Označi besedo pri kazalki kot blok"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"Mark li~n~e" = "Označi ~v~rstico"
 # navigator/widgets/editor/edit_window/edit_window.nml:452
-"~G~o to block start" = "~N~a začetek bloka"
-# navigator/widgets/editor/edit_window/edit_window.nml:453
-"Take the cursor to where the block begins" = "Premakni kazalko na začetek bloka"
+"Mark the cursor's line as the block" = "Označi vrstico kazalke kot blok"
 # navigator/widgets/editor/edit_window/edit_window.nml:454
-"Go to block en~d~" = "N~a~ konec bloka"
+"~G~o to block start" = "~N~a začetek bloka"
 # navigator/widgets/editor/edit_window/edit_window.nml:455
-"Take the cursor to where the block ends" = "Premakni kazalko na konec bloka"
+"Take the cursor to where the block begins" = "Premakni kazalko na začetek bloka"
+# navigator/widgets/editor/edit_window/edit_window.nml:456
+"Go to block en~d~" = "N~a~ konec bloka"
 # navigator/widgets/editor/edit_window/edit_window.nml:457
-"~M~ove" = "~P~remakni"
+"Take the cursor to where the block ends" = "Premakni kazalko na konec bloka"
 # navigator/widgets/editor/edit_window/edit_window.nml:459
+"~M~ove" = "~P~remakni"
+# navigator/widgets/editor/edit_window/edit_window.nml:461
 "~I~ndent" = "Zamakn~i~"
-# navigator/widgets/editor/edit_window/edit_window.nml:460
-"~U~nindent" = "~O~dmakni"
 # navigator/widgets/editor/edit_window/edit_window.nml:462
+"~U~nindent" = "~O~dmakni"
+# navigator/widgets/editor/edit_window/edit_window.nml:464
 "~H~ide/show block" = "~S~krij/pokaži blok"
-# navigator/widgets/editor/edit_window/edit_window.nml:463
-"Hide the marked block, or show it again" = "Skrij označeni blok ali ga znova pokaži"
 # navigator/widgets/editor/edit_window/edit_window.nml:465
-"U~p~percase" = "V~e~like črke"
-# navigator/widgets/editor/edit_window/edit_window.nml:466, navigator/widgets/editor/edit_window/edit_window.nml:488
-"~L~owercase" = "~M~ale črke"
+"Hide the marked block, or show it again" = "Skrij označeni blok ali ga znova pokaži"
 # navigator/widgets/editor/edit_window/edit_window.nml:467
-"Capi~t~alize" = "Ve~l~ika začetnica"
+"U~p~percase" = "V~e~like črke"
+# navigator/widgets/editor/edit_window/edit_window.nml:468, navigator/widgets/editor/edit_window/edit_window.nml:490
+"~L~owercase" = "~M~ale črke"
 # navigator/widgets/editor/edit_window/edit_window.nml:469
+"Capi~t~alize" = "Ve~l~ika začetnica"
+# navigator/widgets/editor/edit_window/edit_window.nml:471
 "~S~ort" = "~R~azvrsti"
-# navigator/widgets/editor/edit_window/edit_window.nml:470
-"Sort the lines by the column block" = "Razvrsti vrstice po stolpčnem bloku"
 # navigator/widgets/editor/edit_window/edit_window.nml:472
-"C~a~lculate sum" = "Izrač~u~naj vsoto"
-# navigator/widgets/editor/edit_window/edit_window.nml:473
-"Add up the column block's numbers; the sum goes to the clipboard" = "Seštej števila stolpčnega bloka; vsota gre v odložišče"
+"Sort the lines by the column block" = "Razvrsti vrstice po stolpčnem bloku"
 # navigator/widgets/editor/edit_window/edit_window.nml:474
-"~M~isc" = "Ra~z~no"
+"C~a~lculate sum" = "Izrač~u~naj vsoto"
+# navigator/widgets/editor/edit_window/edit_window.nml:475
+"Add up the column block's numbers; the sum goes to the clipboard" = "Seštej števila stolpčnega bloka; vsota gre v odložišče"
 # navigator/widgets/editor/edit_window/edit_window.nml:476
-"Insert ~d~ate" = "Vstavi ~d~atum"
-# navigator/widgets/editor/edit_window/edit_window.nml:477
-"Insert ~t~ime" = "Vstavi ~č~as"
+"~M~isc" = "Ra~z~no"
 # navigator/widgets/editor/edit_window/edit_window.nml:478
-"Du~p~licate line" = "~P~odvoji vrstico"
-# navigator/widgets/editor/edit_window/edit_window.nml:479, navigator/widgets/shell/main_menu/main_menu.nml:377
-"Character ta~b~le" = "~T~abela znakov"
+"Insert ~d~ate" = "Vstavi ~d~atum"
+# navigator/widgets/editor/edit_window/edit_window.nml:479
+"Insert ~t~ime" = "Vstavi ~č~as"
 # navigator/widgets/editor/edit_window/edit_window.nml:480
+"Du~p~licate line" = "~P~odvoji vrstico"
+# navigator/widgets/editor/edit_window/edit_window.nml:481, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "~T~abela znakov"
+# navigator/widgets/editor/edit_window/edit_window.nml:482
 "Line Dra~w~ing" = "~R~isanje črt"
-# navigator/widgets/editor/edit_window/edit_window.nml:481
-"Draw lines with the arrow keys: off, single, double" = "Riši črte s puščicami: izklopljeno, enojno, dvojno"
 # navigator/widgets/editor/edit_window/edit_window.nml:483
+"Draw lines with the arrow keys: off, single, double" = "Riši črte s puščicami: izklopljeno, enojno, dvojno"
+# navigator/widgets/editor/edit_window/edit_window.nml:485
 "~U~ppercase" = "~V~elike črke"
-# navigator/widgets/editor/edit_window/edit_window.nml:485, navigator/widgets/editor/edit_window/edit_window.nml:490, navigator/widgets/editor/edit_window/edit_window.nml:495
+# navigator/widgets/editor/edit_window/edit_window.nml:487, navigator/widgets/editor/edit_window/edit_window.nml:492, navigator/widgets/editor/edit_window/edit_window.nml:497
 "~W~ord" = "~B~eseda"
-# navigator/widgets/editor/edit_window/edit_window.nml:486, navigator/widgets/editor/edit_window/edit_window.nml:491, navigator/widgets/editor/edit_window/edit_window.nml:496
+# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/edit_window/edit_window.nml:493, navigator/widgets/editor/edit_window/edit_window.nml:498
 "~L~ine" = "V~r~stica"
-# navigator/widgets/editor/edit_window/edit_window.nml:493, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:495, navigator/widgets/editor/file_editor/mouse.py:114
 "~C~apitalize" = "Velika ~z~ačetnica"
-# navigator/widgets/editor/edit_window/edit_window.nml:498
-"Optio~n~s" = "~M~ožnosti"
 # navigator/widgets/editor/edit_window/edit_window.nml:500
-"~B~ackspace indents" = "~B~ackspace zamika"
-# navigator/widgets/editor/edit_window/edit_window.nml:501
-"Backspace at a line's start goes back to an indent above" = "Backspace na začetku vrstice se vrne na zamik vrstice zgoraj"
+"Optio~n~s" = "~M~ožnosti"
 # navigator/widgets/editor/edit_window/edit_window.nml:502
-"AutoB~r~ackets" = "Samodejni ~o~klepaji"
+"~B~ackspace indents" = "~B~ackspace zamika"
 # navigator/widgets/editor/edit_window/edit_window.nml:503
-"Auto~i~ndent" = "Samodejni ~z~amik"
+"Backspace at a line's start goes back to an indent above" = "Backspace na začetku vrstice se vrne na zamik vrstice zgoraj"
 # navigator/widgets/editor/edit_window/edit_window.nml:504
-"~A~uto wrap" = "~S~amodejni prelom"
-# navigator/widgets/editor/edit_window/edit_window.nml:505, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "Por~a~vnaj ob prelomu"
+"AutoB~r~ackets" = "Samodejni ~o~klepaji"
+# navigator/widgets/editor/edit_window/edit_window.nml:505
+"Auto~i~ndent" = "Samodejni ~z~amik"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
-"Widen a wrapped line to the margin" = "Razširi prelomljeno vrstico do roba"
+"~A~uto wrap" = "~S~amodejni prelom"
 # navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "Navpi~č~ni bloki"
+"~J~ustify on wrap" = "Por~a~vnaj ob prelomu"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
-"Mark column blocks instead of line ones" = "Označuj stolpčne bloke namesto vrstičnih"
+"Widen a wrapped line to the margin" = "Razširi prelomljeno vrstico do roba"
 # navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "Opt~i~malno polnjenje"
+"~V~ertical blocks" = "Navpi~č~ni bloki"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
-"Write blanks as tabs where they reach a tab stop" = "Piši presledke kot tabulatorje, kjer dosežejo tabulatorsko mesto"
+"Mark column blocks instead of line ones" = "Označuj stolpčne bloke namesto vrstičnih"
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "Opt~i~malno polnjenje"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
+"Write blanks as tabs where they reach a tab stop" = "Piši presledke kot tabulatorje, kjer dosežejo tabulatorsko mesto"
+# navigator/widgets/editor/edit_window/edit_window.nml:514
 "~T~ab characters" = "~T~abulatorji"
-# navigator/widgets/editor/edit_window/edit_window.nml:513
-"Tab types tab characters, not spaces" = "Tab piše tabulatorje, ne presledkov"
 # navigator/widgets/editor/edit_window/edit_window.nml:515
+"Tab types tab characters, not spaces" = "Tab piše tabulatorje, ne presledkov"
+# navigator/widgets/editor/edit_window/edit_window.nml:517
 "Soft ~w~rap" = "~M~ehki prelom"
-# navigator/widgets/editor/edit_window/edit_window.nml:516
-"Show long lines wrapped at the edge, the text unchanged" = "Prikaži dolge vrstice prelomljene na robu, besedilo nespremenjeno"
 # navigator/widgets/editor/edit_window/edit_window.nml:518
+"Show long lines wrapped at the edge, the text unchanged" = "Prikaži dolge vrstice prelomljene na robu, besedilo nespremenjeno"
+# navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "~P~redogled ob strani"
-# navigator/widgets/editor/edit_window/edit_window.nml:519, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
 "Show a Markdown or HTML text rendered beside itself" = "Prikaži besedilo Markdown ali HTML izrisano ob njem"
-# navigator/widgets/editor/edit_window/edit_window.nml:521
+# navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "Št~e~vilke vrstic"
-# navigator/widgets/editor/edit_window/edit_window.nml:522
-"Number the lines in a gutter beside the text" = "Oštevilči vrstice v traku poleg besedila"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
-"Lan~g~uage server" = "~J~ezikovni strežnik"
-# navigator/widgets/editor/edit_window/edit_window.nml:525
-"Open the text on the language server lsp.ini names for it" = "Odpri besedilo na jezikovnem strežniku, ki ga zanj določa lsp.ini"
+"Number the lines in a gutter beside the text" = "Oštevilči vrstice v traku poleg besedila"
 # navigator/widgets/editor/edit_window/edit_window.nml:526
-"Current ~l~ine highlight" = "Poudari trenutno ~v~rstico"
+"Lan~g~uage server" = "~J~ezikovni strežnik"
 # navigator/widgets/editor/edit_window/edit_window.nml:527
-"Current ~c~olumn highlight" = "Po~u~dari trenutni stolpec"
+"Open the text on the language server lsp.ini names for it" = "Odpri besedilo na jezikovnem strežniku, ki ga zanj določa lsp.ini"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
-"Syntax ~h~ighlight" = "Pou~d~arjanje sintakse"
+"Current ~l~ine highlight" = "Poudari trenutno ~v~rstico"
+# navigator/widgets/editor/edit_window/edit_window.nml:529
+"Current ~c~olumn highlight" = "Po~u~dari trenutni stolpec"
 # navigator/widgets/editor/edit_window/edit_window.nml:530
+"Syntax ~h~ighlight" = "Pou~d~arjanje sintakse"
+# navigator/widgets/editor/edit_window/edit_window.nml:532
 "Show hi~d~den characters" = "Po~k~aži skrite znake"
-# navigator/widgets/editor/edit_window/edit_window.nml:535
+# navigator/widgets/editor/edit_window/edit_window.nml:537
 "File t~y~pe" = "Vrsta datote~k~e"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Zamenjaj"
@@ -4221,7 +4221,7 @@ flag = "SI"
 "Only for Markdown and HTML files" = "Samo za datoteke Markdown in HTML"
 # navigator/widgets/editor/edit_window/edit_window.py:1310
 "Untitled" = "Neimenovano"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:876
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "Noben blok ni označen"
 # navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "Kopiraj blok v"
@@ -4279,37 +4279,37 @@ flag = "SI"
 "macros.ini has no macro for this file" = "macros.ini nima makra za to datoteko"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "Ni ukaz urejevalnika: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:905
+# navigator/widgets/editor/file_editor/file_editor.py:906
 "Not with soft wrap" = "Ne z mehkim prelomom"
-# navigator/widgets/editor/file_editor/file_editor.py:907
+# navigator/widgets/editor/file_editor/file_editor.py:908
 "Not with column blocks" = "Ne s stolpčnimi bloki"
-# navigator/widgets/editor/file_editor/file_editor.py:787
+# navigator/widgets/editor/file_editor/file_editor.py:788
 "no file name" = "ni imena datoteke"
-# navigator/widgets/editor/file_editor/file_editor.py:879, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:880, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "Ničesar ni za razveljaviti"
-# navigator/widgets/editor/file_editor/file_editor.py:882
+# navigator/widgets/editor/file_editor/file_editor.py:883
 "Nothing to redo" = "Ničesar ni za uveljaviti"
-# navigator/widgets/editor/file_editor/file_editor.py:895
+# navigator/widgets/editor/file_editor/file_editor.py:896
 "The clipboard is empty" = "Odložišče je prazno"
-# navigator/widgets/editor/file_editor/file_editor.py:902
+# navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Besedilo je prazno"
-# navigator/widgets/editor/file_editor/file_editor.py:913
+# navigator/widgets/editor/file_editor/file_editor.py:914
 "The language server has reported no problems" = "Jezikovni strežnik ni sporočil nobene težave"
-# navigator/widgets/editor/file_editor/file_editor.py:916
+# navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Oblika vrstice deluje na vrstičnih blokih"
-# navigator/widgets/editor/file_editor/file_editor.py:1137
-"Line and column: a click goes to a line" = "Vrstica in stolpec: klik gre na vrstico"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
-"The character's code: a click opens the character table" = "Koda znaka: klik odpre tabelo znakov"
+"Line and column: a click goes to a line" = "Vrstica in stolpec: klik gre na vrstico"
 # navigator/widgets/editor/file_editor/file_editor.py:1139
-"Vertical blocks: a click makes them stream blocks" = "Navpični bloki: klik jih spremeni v tokovne bloke"
+"The character's code: a click opens the character table" = "Koda znaka: klik odpre tabelo znakov"
 # navigator/widgets/editor/file_editor/file_editor.py:1140
+"Vertical blocks: a click makes them stream blocks" = "Navpični bloki: klik jih spremeni v tokovne bloke"
+# navigator/widgets/editor/file_editor/file_editor.py:1141
 "Stream blocks: a click makes them vertical" = "Tokovni bloki: klik jih naredi navpične"
-# navigator/widgets/editor/file_editor/file_editor.py:1195
+# navigator/widgets/editor/file_editor/file_editor.py:1196
 "Line endings: a click makes them the next kind, a right click offers them all" = "Konci vrstic: klik jih spremeni v naslednjo vrsto, desni klik ponudi vse"
-# navigator/widgets/editor/file_editor/file_editor.py:1197
+# navigator/widgets/editor/file_editor/file_editor.py:1198
 "Encoding: a click reopens or saves the text in another" = "Kodiranje: klik znova odpre ali shrani besedilo v drugem"
-# navigator/widgets/editor/file_editor/file_editor.py:886
+# navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "Oznaka {n} ni postavljena"
 # navigator/widgets/editor/file_editor/language.py:114
 "The language server {name} could not be started: {why}" = "Jezikovnega strežnika {name} ni bilo mogoče zagnati: {why}"
@@ -4317,19 +4317,21 @@ flag = "SI"
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Besedilo ima znake, ki jih {encoding} ne more zapisati, zato nima bajtov za ponovno branje."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Besedilo se ne bere kot {encoding}."
-# navigator/widgets/editor/file_editor/mouse.py:76
+# navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "~P~ojdi na vrstico..."
-# navigator/widgets/editor/file_editor/mouse.py:78
+# navigator/widgets/editor/file_editor/mouse.py:92
+"Language server t~o~ols" = "Oro~d~ja jezikovnega strežnika"
+# navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "~Z~amakni blok"
-# navigator/widgets/editor/file_editor/mouse.py:79
+# navigator/widgets/editor/file_editor/mouse.py:110
 "U~n~indent block" = "~O~dmakni blok"
-# navigator/widgets/editor/file_editor/mouse.py:80
+# navigator/widgets/editor/file_editor/mouse.py:111
 "Change ca~s~e" = "Spremeni ~v~elikost črk"
-# navigator/widgets/editor/file_editor/mouse.py:81
+# navigator/widgets/editor/file_editor/mouse.py:112
 "~U~pper case" = "~V~elike črke"
-# navigator/widgets/editor/file_editor/mouse.py:82
+# navigator/widgets/editor/file_editor/mouse.py:113
 "~L~ower case" = "~M~ale črke"
-# navigator/widgets/editor/file_editor/mouse.py:85
+# navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "~S~hrani"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "Nekatere spremembe niso bile narejene: datoteke za ustvarjanje, preimenovanje ali brisanje"
@@ -7045,3 +7047,7 @@ flag = "SI"
 "Words added to every Remote shell's ssh command, before a connection's own" = "Besede, dodane vsakemu ukazu ssh oddaljene lupine, pred lastnimi besedami povezave"
 # navigator/settings.py
 "Seconds between looks at a server's directory for Auto refresh; 0 never" = "Sekunde med pregledi mape strežnika za samodejno osveževanje; 0 nikoli"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"~L~anguage server" = "Jezi~k~ovni strežnik"

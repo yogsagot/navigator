@@ -91,9 +91,9 @@ flag = "MK"
 "~E~ditor" = "~У~редувач"
 # navigator/widgets/editor/edit_window/edit_window.nml:265
 "Editing, the file, search, paragraphs and blocks" = "Уредување, датотеката, барање, пасуси и блокови"
-# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:63
+# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:75
 "~U~ndo" = "~В~рати"
-# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:64
+# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:76
 "R~e~do" = "~П~овтори"
 # navigator/widgets/editor/edit_window/edit_window.nml:276
 "C~o~py to..." = "~К~опирај во..."
@@ -107,9 +107,9 @@ flag = "MK"
 "Delete the selection without copying it to the clipboard" = "Избриши го изборот без да го копираш во клипбордот"
 # navigator/widgets/editor/edit_window/edit_window.nml:290
 "Delete a line, a word or the rest of the line" = "Избриши ред, збор или остатокот од редот"
-# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:70
+# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:82
 "~D~elete line" = "Избриши ~р~ед"
-# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:71
+# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:83
 "Delete ~w~ord left" = "Избриши збор ~л~ево"
 # navigator/widgets/editor/edit_window/edit_window.nml:293
 "Delete word ri~g~ht" = "Избриши збор ~д~есно"
@@ -155,9 +155,9 @@ flag = "MK"
 "Search as you type, in a bar over the text" = "Барај додека пишуваш, во лента над текстот"
 # navigator/widgets/editor/edit_window/edit_window.nml:327
 "Replace b~a~r" = "Лента за ~з~амена"
-# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
+# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:86
 "~F~ind..." = "~Н~ајди..."
-# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:75
+# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:87
 "~R~eplace..." = "З~а~мени..."
 # navigator/widgets/editor/edit_window/edit_window.nml:331
 "~S~earch again" = "Барај ~п~овторно"
@@ -169,269 +169,269 @@ flag = "MK"
 "~M~atching bracket" = "~С~оодветна заграда"
 # navigator/widgets/editor/edit_window/edit_window.nml:336
 "Jump to the bracket that pairs with the one at the cursor" = "Скокни на заградата што е пар со онаа кај курсорот"
-# navigator/widgets/editor/edit_window/edit_window.nml:339
-"~L~anguage server" = "~Ј~азичен сервер"
 # navigator/widgets/editor/edit_window/edit_window.nml:341
-"Ne~x~t problem" = "Нар~е~ден проблем"
-# navigator/widgets/editor/edit_window/edit_window.nml:342
-"Go to the next thing the language server reported" = "Оди на следното нешто што го пријави јазичниот сервер"
-# navigator/widgets/editor/edit_window/edit_window.nml:343
-"~P~revious problem" = "Пре~т~ходен проблем"
-# navigator/widgets/editor/edit_window/edit_window.nml:344
-"Go to the thing the language server reported before the cursor" = "Оди на она што јазичниот сервер го пријави пред курсорот"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Probl~e~ms..." = "Проб~л~еми..."
-# navigator/widgets/editor/edit_window/edit_window.nml:346
-"Everything the language server reported, to choose one to go to" = "Сè што пријави јазичниот сервер, за да изберете каде да одите"
-# navigator/widgets/editor/edit_window/edit_window.nml:348
-"Go to ~d~efinition" = "Оди на ~д~ефиниција"
-# navigator/widgets/editor/edit_window/edit_window.nml:349
-"Go to where the name at the cursor is defined" = "Оди таму каде што е дефинирано името под курсорот"
-# navigator/widgets/editor/edit_window/edit_window.nml:350
-"Find ~r~eferences..." = "Најди ~р~еференци..."
-# navigator/widgets/editor/edit_window/edit_window.nml:351
-"Every place the name at the cursor is used, to choose one to go to" = "Секое место каде што се користи името под курсорот, за да изберете каде да одите"
-# navigator/widgets/editor/edit_window/edit_window.nml:352
-"Go ~b~ack" = "~Н~азад"
-# navigator/widgets/editor/edit_window/edit_window.nml:353
-"Back to where the last definition or reference was gone to from" = "Назад таму од каде што последен пат се отиде на дефиниција или референца"
-# navigator/widgets/editor/edit_window/edit_window.nml:354
-"Symbol ~i~nfo" = "~И~нформации за симболот"
-# navigator/widgets/editor/edit_window/edit_window.nml:355
-"What the language server says about the name at the cursor" = "Што вели јазичниот сервер за името под курсорот"
-# navigator/widgets/editor/edit_window/edit_window.nml:357
-"~C~omplete" = "Д~о~полни"
-# navigator/widgets/editor/edit_window/edit_window.nml:358
-"The names the language server offers for what is being typed" = "Имињата што јазичниот сервер ги нуди за она што се пишува"
-# navigator/widgets/editor/edit_window/edit_window.nml:359
-"Para~m~eter info" = "Информации за ~п~араметрите"
-# navigator/widgets/editor/edit_window/edit_window.nml:360
-"The signature of the call the cursor is in, its current parameter set apart" = "Потписот на повикот во кој е курсорот, со тековниот параметар издвоен"
-# navigator/widgets/editor/edit_window/edit_window.nml:362
-"~F~ormat" = "~Ф~орматирај"
-# navigator/widgets/editor/edit_window/edit_window.nml:363
-"Lay the text out as the language server does; with a block marked, its lines" = "Распореди го текстот како што тоа го прави јазичниот сервер; ако е означен блок, неговите редови"
-# navigator/widgets/editor/edit_window/edit_window.nml:364
-"Re~n~ame..." = "Преи~м~енувај..."
-# navigator/widgets/editor/edit_window/edit_window.nml:365
-"Rename the name at the cursor everywhere it is used, in every file" = "Преименувај го името под курсорот секаде каде што се користи, во секоја датотека"
-# navigator/widgets/editor/edit_window/edit_window.nml:366
-"~A~ctions..." = "Дејст~в~а..."
-# navigator/widgets/editor/edit_window/edit_window.nml:367
-"What the language server offers to do here: fix a problem, tidy the imports" = "Што нуди јазичниот сервер да направи тука: да поправи проблем, да ги среди увозите"
-# navigator/widgets/editor/edit_window/edit_window.nml:372
 "Pla~c~e marker" = "Постави ~м~аркер"
-# navigator/widgets/editor/edit_window/edit_window.nml:374
+# navigator/widgets/editor/edit_window/edit_window.nml:343
 "Keep the cursor's place as one of nine markers" = "Зачувај го местото на курсорот како еден од девет маркери"
-# navigator/widgets/editor/edit_window/edit_window.nml:375, navigator/widgets/editor/edit_window/edit_window.nml:396
+# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
 "Marker ~1~" = "Маркер ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:376
+# navigator/widgets/editor/edit_window/edit_window.nml:345
 "Keep the cursor's place as marker 1" = "Зачувај го местото на курсорот како маркер 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:377, navigator/widgets/editor/edit_window/edit_window.nml:398
+# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
 "Marker ~2~" = "Маркер ~2~"
-# navigator/widgets/editor/edit_window/edit_window.nml:378
+# navigator/widgets/editor/edit_window/edit_window.nml:347
 "Keep the cursor's place as marker 2" = "Зачувај го местото на курсорот како маркер 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:379, navigator/widgets/editor/edit_window/edit_window.nml:400
+# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
 "Marker ~3~" = "Маркер ~3~"
-# navigator/widgets/editor/edit_window/edit_window.nml:380
+# navigator/widgets/editor/edit_window/edit_window.nml:349
 "Keep the cursor's place as marker 3" = "Зачувај го местото на курсорот како маркер 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:381, navigator/widgets/editor/edit_window/edit_window.nml:402
+# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
 "Marker ~4~" = "Маркер ~4~"
-# navigator/widgets/editor/edit_window/edit_window.nml:382
+# navigator/widgets/editor/edit_window/edit_window.nml:351
 "Keep the cursor's place as marker 4" = "Зачувај го местото на курсорот како маркер 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:383, navigator/widgets/editor/edit_window/edit_window.nml:404
+# navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
 "Marker ~5~" = "Маркер ~5~"
-# navigator/widgets/editor/edit_window/edit_window.nml:384
+# navigator/widgets/editor/edit_window/edit_window.nml:353
 "Keep the cursor's place as marker 5" = "Зачувај го местото на курсорот како маркер 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:406
+# navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
 "Marker ~6~" = "Маркер ~6~"
-# navigator/widgets/editor/edit_window/edit_window.nml:386
+# navigator/widgets/editor/edit_window/edit_window.nml:355
 "Keep the cursor's place as marker 6" = "Зачувај го местото на курсорот како маркер 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:408
+# navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
 "Marker ~7~" = "Маркер ~7~"
-# navigator/widgets/editor/edit_window/edit_window.nml:388
+# navigator/widgets/editor/edit_window/edit_window.nml:357
 "Keep the cursor's place as marker 7" = "Зачувај го местото на курсорот како маркер 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:410
+# navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
 "Marker ~8~" = "Маркер ~8~"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
+# navigator/widgets/editor/edit_window/edit_window.nml:359
 "Keep the cursor's place as marker 8" = "Зачувај го местото на курсорот како маркер 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/edit_window/edit_window.nml:412
+# navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
 "Marker ~9~" = "Маркер ~9~"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
+# navigator/widgets/editor/edit_window/edit_window.nml:361
 "Keep the cursor's place as marker 9" = "Зачувај го местото на курсорот како маркер 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:393
+# navigator/widgets/editor/edit_window/edit_window.nml:362
 "G~o~ to marker" = "О~д~и на маркер"
-# navigator/widgets/editor/edit_window/edit_window.nml:395
+# navigator/widgets/editor/edit_window/edit_window.nml:364
 "Take the cursor back to a place kept as a marker" = "Врати го курсорот на место зачувано како маркер"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
+# navigator/widgets/editor/edit_window/edit_window.nml:366
 "Take the cursor back to marker 1" = "Врати го курсорот на маркер 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:399
+# navigator/widgets/editor/edit_window/edit_window.nml:368
 "Take the cursor back to marker 2" = "Врати го курсорот на маркер 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
+# navigator/widgets/editor/edit_window/edit_window.nml:370
 "Take the cursor back to marker 3" = "Врати го курсорот на маркер 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
+# navigator/widgets/editor/edit_window/edit_window.nml:372
 "Take the cursor back to marker 4" = "Врати го курсорот на маркер 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:405
+# navigator/widgets/editor/edit_window/edit_window.nml:374
 "Take the cursor back to marker 5" = "Врати го курсорот на маркер 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:407
+# navigator/widgets/editor/edit_window/edit_window.nml:376
 "Take the cursor back to marker 6" = "Врати го курсорот на маркер 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:409
+# navigator/widgets/editor/edit_window/edit_window.nml:378
 "Take the cursor back to marker 7" = "Врати го курсорот на маркер 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
+# navigator/widgets/editor/edit_window/edit_window.nml:380
 "Take the cursor back to marker 8" = "Врати го курсорот на маркер 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:413
+# navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Врати го курсорот на маркер 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:414
+# navigator/widgets/editor/edit_window/edit_window.nml:387
+"Language ser~v~er" = ""
+# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
+"Ne~x~t problem" = "Нар~е~ден проблем"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Go to the next thing the language server reported" = "Оди на следното нешто што го пријави јазичниот сервер"
+# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
+"~P~revious problem" = "Пре~т~ходен проблем"
+# navigator/widgets/editor/edit_window/edit_window.nml:392
+"Go to the thing the language server reported before the cursor" = "Оди на она што јазичниот сервер го пријави пред курсорот"
+# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
+"Probl~e~ms..." = "Проб~л~еми..."
+# navigator/widgets/editor/edit_window/edit_window.nml:394
+"Everything the language server reported, to choose one to go to" = "Сè што пријави јазичниот сервер, за да изберете каде да одите"
+# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
+"Go to ~d~efinition" = "Оди на ~д~ефиниција"
+# navigator/widgets/editor/edit_window/edit_window.nml:397
+"Go to where the name at the cursor is defined" = "Оди таму каде што е дефинирано името под курсорот"
+# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
+"Find ~r~eferences..." = "Најди ~р~еференци..."
+# navigator/widgets/editor/edit_window/edit_window.nml:399
+"Every place the name at the cursor is used, to choose one to go to" = "Секое место каде што се користи името под курсорот, за да изберете каде да одите"
+# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
+"Go ~b~ack" = "~Н~азад"
+# navigator/widgets/editor/edit_window/edit_window.nml:401
+"Back to where the last definition or reference was gone to from" = "Назад таму од каде што последен пат се отиде на дефиниција или референца"
+# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
+"Symbol ~i~nfo" = "~И~нформации за симболот"
+# navigator/widgets/editor/edit_window/edit_window.nml:403
+"What the language server says about the name at the cursor" = "Што вели јазичниот сервер за името под курсорот"
+# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
+"~C~omplete" = "Д~о~полни"
+# navigator/widgets/editor/edit_window/edit_window.nml:406
+"The names the language server offers for what is being typed" = "Имињата што јазичниот сервер ги нуди за она што се пишува"
+# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
+"Para~m~eter info" = "Информации за ~п~араметрите"
+# navigator/widgets/editor/edit_window/edit_window.nml:408
+"The signature of the call the cursor is in, its current parameter set apart" = "Потписот на повикот во кој е курсорот, со тековниот параметар издвоен"
+# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
+"~F~ormat" = "~Ф~орматирај"
+# navigator/widgets/editor/edit_window/edit_window.nml:411
+"Lay the text out as the language server does; with a block marked, its lines" = "Распореди го текстот како што тоа го прави јазичниот сервер; ако е означен блок, неговите редови"
+# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
+"Re~n~ame..." = "Преи~м~енувај..."
+# navigator/widgets/editor/edit_window/edit_window.nml:413
+"Rename the name at the cursor everywhere it is used, in every file" = "Преименувај го името под курсорот секаде каде што се користи, во секоја датотека"
+# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
+"~A~ctions..." = "Дејст~в~а..."
+# navigator/widgets/editor/edit_window/edit_window.nml:415
+"What the language server offers to do here: fix a problem, tidy the imports" = "Што нуди јазичниот сервер да направи тука: да поправи проблем, да ги среди увозите"
+# navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "Пас~у~с"
-# navigator/widgets/editor/edit_window/edit_window.nml:416, navigator/widgets/editor/edit_window/edit_window.nml:428
-"~J~ustify" = "~П~орамни"
-# navigator/widgets/editor/edit_window/edit_window.nml:417
-"Justify the block's paragraph to both margins" = "Порамни го пасусот на блокот до двете маргини"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
+"~J~ustify" = "~П~орамни"
+# navigator/widgets/editor/edit_window/edit_window.nml:419
+"Justify the block's paragraph to both margins" = "Порамни го пасусот на блокот до двете маргини"
+# navigator/widgets/editor/edit_window/edit_window.nml:420, navigator/widgets/editor/edit_window/edit_window.nml:432
 "~R~ight" = "~Д~есно"
-# navigator/widgets/editor/edit_window/edit_window.nml:419, navigator/widgets/editor/edit_window/edit_window.nml:432
+# navigator/widgets/editor/edit_window/edit_window.nml:421, navigator/widgets/editor/edit_window/edit_window.nml:434
 "~L~eft" = "~Л~ево"
-# navigator/widgets/editor/edit_window/edit_window.nml:420, navigator/widgets/editor/edit_window/edit_window.nml:434
+# navigator/widgets/editor/edit_window/edit_window.nml:422, navigator/widgets/editor/edit_window/edit_window.nml:436
 "~C~enter" = "~С~редина"
-# navigator/widgets/editor/edit_window/edit_window.nml:425
-"Current li~n~e" = "Тековен ~р~ед"
 # navigator/widgets/editor/edit_window/edit_window.nml:427
-"Format the cursor's line alone" = "Форматирај го само редот на курсорот"
+"Current li~n~e" = "Тековен ~р~ед"
 # navigator/widgets/editor/edit_window/edit_window.nml:429
-"Justify the cursor's line to both margins" = "Порамни го редот на курсорот до двете маргини"
+"Format the cursor's line alone" = "Форматирај го само редот на курсорот"
 # navigator/widgets/editor/edit_window/edit_window.nml:431
-"Put the cursor's line against the right margin" = "Стави го редот на курсорот до десната маргина"
+"Justify the cursor's line to both margins" = "Порамни го редот на курсорот до двете маргини"
 # navigator/widgets/editor/edit_window/edit_window.nml:433
-"Put the cursor's line at the left margin" = "Стави го редот на курсорот на левата маргина"
+"Put the cursor's line against the right margin" = "Стави го редот на курсорот до десната маргина"
 # navigator/widgets/editor/edit_window/edit_window.nml:435
-"Center the cursor's line between the margins" = "Центрирај го редот на курсорот меѓу маргините"
+"Put the cursor's line at the left margin" = "Стави го редот на курсорот на левата маргина"
 # navigator/widgets/editor/edit_window/edit_window.nml:437
+"Center the cursor's line between the margins" = "Центрирај го редот на курсорот меѓу маргините"
+# navigator/widgets/editor/edit_window/edit_window.nml:439
 "~M~argins..." = "~М~аргини..."
-# navigator/widgets/editor/edit_window/edit_window.nml:438, navigator/widgets/editor/edit_window/edit_window.nml:487, navigator/widgets/editor/edit_window/edit_window.nml:492 ...
+# navigator/widgets/editor/edit_window/edit_window.nml:440, navigator/widgets/editor/edit_window/edit_window.nml:489, navigator/widgets/editor/edit_window/edit_window.nml:494 ...
 "~B~lock" = "~Б~лок"
-# navigator/widgets/editor/edit_window/edit_window.nml:443
-"Mar~k~ start" = "Означи ~п~очеток"
-# navigator/widgets/editor/edit_window/edit_window.nml:444
-"Begin the block at the cursor" = "Почни го блокот кај курсорот"
 # navigator/widgets/editor/edit_window/edit_window.nml:445
-"Mark ~e~nd" = "Означи ~к~рај"
+"Mar~k~ start" = "Означи ~п~очеток"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"End the block at the cursor" = "Заврши го блокот кај курсорот"
+"Begin the block at the cursor" = "Почни го блокот кај курсорот"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Mark ~w~ord" = "Означи ~з~бор"
+"Mark ~e~nd" = "Означи ~к~рај"
 # navigator/widgets/editor/edit_window/edit_window.nml:448
-"Mark the word at the cursor as the block" = "Означи го зборот кај курсорот како блок"
+"End the block at the cursor" = "Заврши го блокот кај курсорот"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Mark li~n~e" = "Означи ~р~ед"
+"Mark ~w~ord" = "Означи ~з~бор"
 # navigator/widgets/editor/edit_window/edit_window.nml:450
-"Mark the cursor's line as the block" = "Означи го редот на курсорот како блок"
+"Mark the word at the cursor as the block" = "Означи го зборот кај курсорот како блок"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"Mark li~n~e" = "Означи ~р~ед"
 # navigator/widgets/editor/edit_window/edit_window.nml:452
-"~G~o to block start" = "~О~ди на почеток на блок"
-# navigator/widgets/editor/edit_window/edit_window.nml:453
-"Take the cursor to where the block begins" = "Однеси го курсорот каде почнува блокот"
+"Mark the cursor's line as the block" = "Означи го редот на курсорот како блок"
 # navigator/widgets/editor/edit_window/edit_window.nml:454
-"Go to block en~d~" = "Оди ~н~а крај на блок"
+"~G~o to block start" = "~О~ди на почеток на блок"
 # navigator/widgets/editor/edit_window/edit_window.nml:455
-"Take the cursor to where the block ends" = "Однеси го курсорот каде завршува блокот"
+"Take the cursor to where the block begins" = "Однеси го курсорот каде почнува блокот"
+# navigator/widgets/editor/edit_window/edit_window.nml:456
+"Go to block en~d~" = "Оди ~н~а крај на блок"
 # navigator/widgets/editor/edit_window/edit_window.nml:457
-"~M~ove" = "Пом~е~сти"
+"Take the cursor to where the block ends" = "Однеси го курсорот каде завршува блокот"
 # navigator/widgets/editor/edit_window/edit_window.nml:459
+"~M~ove" = "Пом~е~сти"
+# navigator/widgets/editor/edit_window/edit_window.nml:461
 "~I~ndent" = "~В~овлечи"
-# navigator/widgets/editor/edit_window/edit_window.nml:460
-"~U~nindent" = "~И~звлечи"
 # navigator/widgets/editor/edit_window/edit_window.nml:462
+"~U~nindent" = "~И~звлечи"
+# navigator/widgets/editor/edit_window/edit_window.nml:464
 "~H~ide/show block" = "~С~криј/прикажи блок"
-# navigator/widgets/editor/edit_window/edit_window.nml:463
-"Hide the marked block, or show it again" = "Скриј го означениот блок, или прикажи го повторно"
 # navigator/widgets/editor/edit_window/edit_window.nml:465
-"U~p~percase" = "~Г~олеми букви"
-# navigator/widgets/editor/edit_window/edit_window.nml:466, navigator/widgets/editor/edit_window/edit_window.nml:488
-"~L~owercase" = "~М~али букви"
+"Hide the marked block, or show it again" = "Скриј го означениот блок, или прикажи го повторно"
 # navigator/widgets/editor/edit_window/edit_window.nml:467
-"Capi~t~alize" = "Прва го~л~ема"
+"U~p~percase" = "~Г~олеми букви"
+# navigator/widgets/editor/edit_window/edit_window.nml:468, navigator/widgets/editor/edit_window/edit_window.nml:490
+"~L~owercase" = "~М~али букви"
 # navigator/widgets/editor/edit_window/edit_window.nml:469
+"Capi~t~alize" = "Прва го~л~ема"
+# navigator/widgets/editor/edit_window/edit_window.nml:471
 "~S~ort" = "Сор~т~ирај"
-# navigator/widgets/editor/edit_window/edit_window.nml:470
-"Sort the lines by the column block" = "Сортирај ги редовите по блокот на колоната"
 # navigator/widgets/editor/edit_window/edit_window.nml:472
-"C~a~lculate sum" = "Пресмета~ј~ збир"
-# navigator/widgets/editor/edit_window/edit_window.nml:473
-"Add up the column block's numbers; the sum goes to the clipboard" = "Собери ги броевите од блокот на колоната; збирот оди во клипбордот"
+"Sort the lines by the column block" = "Сортирај ги редовите по блокот на колоната"
 # navigator/widgets/editor/edit_window/edit_window.nml:474
-"~M~isc" = "Раз~н~о"
+"C~a~lculate sum" = "Пресмета~ј~ збир"
+# navigator/widgets/editor/edit_window/edit_window.nml:475
+"Add up the column block's numbers; the sum goes to the clipboard" = "Собери ги броевите од блокот на колоната; збирот оди во клипбордот"
 # navigator/widgets/editor/edit_window/edit_window.nml:476
-"Insert ~d~ate" = "Вметни ~д~атум"
-# navigator/widgets/editor/edit_window/edit_window.nml:477
-"Insert ~t~ime" = "Вметни ~в~реме"
+"~M~isc" = "Раз~н~о"
 # navigator/widgets/editor/edit_window/edit_window.nml:478
-"Du~p~licate line" = "Удвои ~р~ед"
-# navigator/widgets/editor/edit_window/edit_window.nml:479, navigator/widgets/shell/main_menu/main_menu.nml:377
-"Character ta~b~le" = "Табела на ~з~наци"
+"Insert ~d~ate" = "Вметни ~д~атум"
+# navigator/widgets/editor/edit_window/edit_window.nml:479
+"Insert ~t~ime" = "Вметни ~в~реме"
 # navigator/widgets/editor/edit_window/edit_window.nml:480
+"Du~p~licate line" = "Удвои ~р~ед"
+# navigator/widgets/editor/edit_window/edit_window.nml:481, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "Табела на ~з~наци"
+# navigator/widgets/editor/edit_window/edit_window.nml:482
 "Line Dra~w~ing" = "Цртање ~л~инии"
-# navigator/widgets/editor/edit_window/edit_window.nml:481
-"Draw lines with the arrow keys: off, single, double" = "Цртај линии со стрелките: исклучено, единечно, двојно"
 # navigator/widgets/editor/edit_window/edit_window.nml:483
+"Draw lines with the arrow keys: off, single, double" = "Цртај линии со стрелките: исклучено, единечно, двојно"
+# navigator/widgets/editor/edit_window/edit_window.nml:485
 "~U~ppercase" = "~Г~олеми букви"
-# navigator/widgets/editor/edit_window/edit_window.nml:485, navigator/widgets/editor/edit_window/edit_window.nml:490, navigator/widgets/editor/edit_window/edit_window.nml:495
+# navigator/widgets/editor/edit_window/edit_window.nml:487, navigator/widgets/editor/edit_window/edit_window.nml:492, navigator/widgets/editor/edit_window/edit_window.nml:497
 "~W~ord" = "~З~бор"
-# navigator/widgets/editor/edit_window/edit_window.nml:486, navigator/widgets/editor/edit_window/edit_window.nml:491, navigator/widgets/editor/edit_window/edit_window.nml:496
+# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/edit_window/edit_window.nml:493, navigator/widgets/editor/edit_window/edit_window.nml:498
 "~L~ine" = "~Р~ед"
-# navigator/widgets/editor/edit_window/edit_window.nml:493, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:495, navigator/widgets/editor/file_editor/mouse.py:114
 "~C~apitalize" = "~П~рва голема"
-# navigator/widgets/editor/edit_window/edit_window.nml:498
-"Optio~n~s" = "~О~пции"
 # navigator/widgets/editor/edit_window/edit_window.nml:500
-"~B~ackspace indents" = "~B~ackspace вовлекува"
-# navigator/widgets/editor/edit_window/edit_window.nml:501
-"Backspace at a line's start goes back to an indent above" = "Backspace на почетокот на редот се враќа на вовлекувањето погоре"
+"Optio~n~s" = "~О~пции"
 # navigator/widgets/editor/edit_window/edit_window.nml:502
-"AutoB~r~ackets" = "Автоматски ~з~агради"
+"~B~ackspace indents" = "~B~ackspace вовлекува"
 # navigator/widgets/editor/edit_window/edit_window.nml:503
-"Auto~i~ndent" = "Автоматско ~в~овлекување"
+"Backspace at a line's start goes back to an indent above" = "Backspace на почетокот на редот се враќа на вовлекувањето погоре"
 # navigator/widgets/editor/edit_window/edit_window.nml:504
-"~A~uto wrap" = "Автоматско ~п~реламување"
-# navigator/widgets/editor/edit_window/edit_window.nml:505, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "П~о~рамни при прекршување"
+"AutoB~r~ackets" = "Автоматски ~з~агради"
+# navigator/widgets/editor/edit_window/edit_window.nml:505
+"Auto~i~ndent" = "Автоматско ~в~овлекување"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
-"Widen a wrapped line to the margin" = "Прошири го до маргината прекршениот ред"
+"~A~uto wrap" = "Автоматско ~п~реламување"
 # navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "В~е~ртикални блокови"
+"~J~ustify on wrap" = "П~о~рамни при прекршување"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
-"Mark column blocks instead of line ones" = "Означувај блокови од колони наместо од редови"
+"Widen a wrapped line to the margin" = "Прошири го до маргината прекршениот ред"
 # navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "Опт~и~мално полнење"
+"~V~ertical blocks" = "В~е~ртикални блокови"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
-"Write blanks as tabs where they reach a tab stop" = "Пиши ги празнините како табулатори каде стигнуваат до стоп"
+"Mark column blocks instead of line ones" = "Означувај блокови од колони наместо од редови"
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "Опт~и~мално полнење"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
+"Write blanks as tabs where they reach a tab stop" = "Пиши ги празнините како табулатори каде стигнуваат до стоп"
+# navigator/widgets/editor/edit_window/edit_window.nml:514
 "~T~ab characters" = "Знаци за ~т~абулатор"
-# navigator/widgets/editor/edit_window/edit_window.nml:513
-"Tab types tab characters, not spaces" = "Tab пишува табулатори, не празнини"
 # navigator/widgets/editor/edit_window/edit_window.nml:515
+"Tab types tab characters, not spaces" = "Tab пишува табулатори, не празнини"
+# navigator/widgets/editor/edit_window/edit_window.nml:517
 "Soft ~w~rap" = "~М~еко прекршување"
-# navigator/widgets/editor/edit_window/edit_window.nml:516
-"Show long lines wrapped at the edge, the text unchanged" = "Прикажи ги долгите редови прекршени на работ, без промена на текстот"
 # navigator/widgets/editor/edit_window/edit_window.nml:518
+"Show long lines wrapped at the edge, the text unchanged" = "Прикажи ги долгите редови прекршени на работ, без промена на текстот"
+# navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "По~д~елен преглед"
-# navigator/widgets/editor/edit_window/edit_window.nml:519, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
 "Show a Markdown or HTML text rendered beside itself" = "Прикажи Markdown или HTML текст обработен покрај самиот себе"
-# navigator/widgets/editor/edit_window/edit_window.nml:521
+# navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "~Б~роеви на редови"
-# navigator/widgets/editor/edit_window/edit_window.nml:522
-"Number the lines in a gutter beside the text" = "Нумерирај ги редовите во лента покрај текстот"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
-"Lan~g~uage server" = "~Ј~азичен сервер"
-# navigator/widgets/editor/edit_window/edit_window.nml:525
-"Open the text on the language server lsp.ini names for it" = "Отвори го текстот на јазичниот сервер што lsp.ini го наведува за него"
+"Number the lines in a gutter beside the text" = "Нумерирај ги редовите во лента покрај текстот"
 # navigator/widgets/editor/edit_window/edit_window.nml:526
-"Current ~l~ine highlight" = "Истакни го тековниот ~р~ед"
+"Lan~g~uage server" = "~Ј~азичен сервер"
 # navigator/widgets/editor/edit_window/edit_window.nml:527
-"Current ~c~olumn highlight" = "Истакни ја тековната ~к~олона"
+"Open the text on the language server lsp.ini names for it" = "Отвори го текстот на јазичниот сервер што lsp.ini го наведува за него"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
-"Syntax ~h~ighlight" = "Боење на ~с~интаксата"
+"Current ~l~ine highlight" = "Истакни го тековниот ~р~ед"
+# navigator/widgets/editor/edit_window/edit_window.nml:529
+"Current ~c~olumn highlight" = "Истакни ја тековната ~к~олона"
 # navigator/widgets/editor/edit_window/edit_window.nml:530
+"Syntax ~h~ighlight" = "Боење на ~с~интаксата"
+# navigator/widgets/editor/edit_window/edit_window.nml:532
 "Show hi~d~den characters" = "Прикажи ~г~и скриените знаци"
-# navigator/widgets/editor/edit_window/edit_window.nml:535
+# navigator/widgets/editor/edit_window/edit_window.nml:537
 "File t~y~pe" = "Вид да~т~отека"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Замени"
@@ -4221,7 +4221,7 @@ flag = "MK"
 "Only for Markdown and HTML files" = "Само за Markdown и HTML датотеки"
 # navigator/widgets/editor/edit_window/edit_window.py:1310
 "Untitled" = "Без наслов"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:876
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "Нема означен блок"
 # navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "Копирај блок во"
@@ -4279,37 +4279,37 @@ flag = "MK"
 "macros.ini has no macro for this file" = "macros.ini нема макро за оваа датотека"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "Не е команда на уредувачот: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:905
+# navigator/widgets/editor/file_editor/file_editor.py:906
 "Not with soft wrap" = "Не со меко прекршување"
-# navigator/widgets/editor/file_editor/file_editor.py:907
+# navigator/widgets/editor/file_editor/file_editor.py:908
 "Not with column blocks" = "Не со блокови од колони"
-# navigator/widgets/editor/file_editor/file_editor.py:787
+# navigator/widgets/editor/file_editor/file_editor.py:788
 "no file name" = "нема име на датотека"
-# navigator/widgets/editor/file_editor/file_editor.py:879, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:880, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "Нема што да се врати"
-# navigator/widgets/editor/file_editor/file_editor.py:882
+# navigator/widgets/editor/file_editor/file_editor.py:883
 "Nothing to redo" = "Нема што да се повтори"
-# navigator/widgets/editor/file_editor/file_editor.py:895
+# navigator/widgets/editor/file_editor/file_editor.py:896
 "The clipboard is empty" = "Клипбордот е празен"
-# navigator/widgets/editor/file_editor/file_editor.py:902
+# navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Текстот е празен"
-# navigator/widgets/editor/file_editor/file_editor.py:913
+# navigator/widgets/editor/file_editor/file_editor.py:914
 "The language server has reported no problems" = "Јазичниот сервер не пријави проблеми"
-# navigator/widgets/editor/file_editor/file_editor.py:916
+# navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Форматот на ред работи на блокови од редови"
-# navigator/widgets/editor/file_editor/file_editor.py:1137
-"Line and column: a click goes to a line" = "Ред и колона: клик оди на ред"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
-"The character's code: a click opens the character table" = "Кодот на знакот: клик ја отвора табелата на знаци"
+"Line and column: a click goes to a line" = "Ред и колона: клик оди на ред"
 # navigator/widgets/editor/file_editor/file_editor.py:1139
-"Vertical blocks: a click makes them stream blocks" = "Вертикални блокови: клик ги прави тековни"
+"The character's code: a click opens the character table" = "Кодот на знакот: клик ја отвора табелата на знаци"
 # navigator/widgets/editor/file_editor/file_editor.py:1140
+"Vertical blocks: a click makes them stream blocks" = "Вертикални блокови: клик ги прави тековни"
+# navigator/widgets/editor/file_editor/file_editor.py:1141
 "Stream blocks: a click makes them vertical" = "Тековни блокови: клик ги прави вертикални"
-# navigator/widgets/editor/file_editor/file_editor.py:1195
+# navigator/widgets/editor/file_editor/file_editor.py:1196
 "Line endings: a click makes them the next kind, a right click offers them all" = "Краеви на редови: клик ги прави следниот вид, десен клик ги нуди сите"
-# navigator/widgets/editor/file_editor/file_editor.py:1197
+# navigator/widgets/editor/file_editor/file_editor.py:1198
 "Encoding: a click reopens or saves the text in another" = "Кодирање: клик го отвора повторно или зачувува текстот во друго"
-# navigator/widgets/editor/file_editor/file_editor.py:886
+# navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "Маркерот {n} не е поставен"
 # navigator/widgets/editor/file_editor/language.py:114
 "The language server {name} could not be started: {why}" = "Јазичниот сервер {name} не можеше да се стартува: {why}"
@@ -4317,19 +4317,21 @@ flag = "MK"
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Текстот има знаци што {encoding} не може да ги запише, па нема бајти за повторно читање."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Текстот не се чита како {encoding}."
-# navigator/widgets/editor/file_editor/mouse.py:76
+# navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "Оди на ~р~ед..."
-# navigator/widgets/editor/file_editor/mouse.py:78
+# navigator/widgets/editor/file_editor/mouse.py:92
+"Language server t~o~ols" = "Алатки на ~ј~азичниот сервер"
+# navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "~В~овлечи блок"
-# navigator/widgets/editor/file_editor/mouse.py:79
+# navigator/widgets/editor/file_editor/mouse.py:110
 "U~n~indent block" = "~И~звлечи блок"
-# navigator/widgets/editor/file_editor/mouse.py:80
+# navigator/widgets/editor/file_editor/mouse.py:111
 "Change ca~s~e" = "Смени ~г~олемина на букви"
-# navigator/widgets/editor/file_editor/mouse.py:81
+# navigator/widgets/editor/file_editor/mouse.py:112
 "~U~pper case" = "~Г~олеми букви"
-# navigator/widgets/editor/file_editor/mouse.py:82
+# navigator/widgets/editor/file_editor/mouse.py:113
 "~L~ower case" = "~М~али букви"
-# navigator/widgets/editor/file_editor/mouse.py:85
+# navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "~З~ачувај"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "Некои од промените не се направени: датотеки за создавање, преименување или бришење"
@@ -7045,3 +7047,7 @@ flag = "MK"
 "Words added to every Remote shell's ssh command, before a connection's own" = "Зборови додадени на секоја ssh команда на оддалечената школка, пред оние на врската"
 # navigator/settings.py
 "Seconds between looks at a server's directory for Auto refresh; 0 never" = "Секунди меѓу проверките на папката на серверот за автоматско освежување; 0 никогаш"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"~L~anguage server" = "~Ј~азичен сервер"

@@ -75,9 +75,9 @@ class EditWindow(Window, _Component):
     edit_menu_line_endings: SubMenu
     edit_menu_encoding: SubMenu
     edit_menu_search: SubMenu
-    edit_menu_language_server: SubMenu
     edit_menu_place_marker: SubMenu
     edit_menu_goto_marker: SubMenu
+    edit_menu_language_server: SubMenu
     edit_menu_paragraph: SubMenu
     edit_menu_line_format: SubMenu
     edit_menu_block: SubMenu

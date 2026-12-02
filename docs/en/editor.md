@@ -187,8 +187,8 @@ Some of it comes by itself as you type: after a `.` the box of names opens, and 
 show beside the cursor and follow you from one to the next as you type the commas -- which characters do this is
 the server's choice.
 
-All of them are on *Editor > Search > Language server*, with *Problems...*, which lists every problem in a box to
-choose one from. Resting the mouse on an underlined word shows its message too. `Ctrl+Shift+I` and
+All of them are on *Editor > Language server* and, with a right click in the text, on *Language server tools*,
+with *Problems...* (`Ctrl+Alt+P`), which lists every problem in a box to choose one from. Resting the mouse on an underlined word shows its message too. `Ctrl+Shift+I` and
 `Ctrl+Shift+Space` reach Navigator only in a terminal that speaks the kitty keyboard protocol; elsewhere use the
 menu.
 

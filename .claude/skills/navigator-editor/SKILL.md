@@ -672,15 +672,19 @@ character it stands on, at a line's end the cell past it) -- no theme slot; a ma
 (`●`/`·`, ascii `!`/`.`) as `LineGutter::error` (the error box's colours), `::warning` (`$modified-title-fg`),
 `::note`, so only with *Line numbers*; `tooltip_at` over a problem says it. `NextProblem`/`PreviousProblem`
 (Alt+Down/Alt+Up, the diff window's keys; round the ends; the message as a toast) and `ShowProblems` (a
-`PopupMenu` of `GotoProblem(index=)` entries, as many as the screen holds from the cursor's line) on Editor >
-Search > Language server; all four refused with *The language server has reported no problems*. Only local files: a window on a
+`PopupMenu` of `GotoProblem(index=)` entries, as many as the screen holds from the cursor's line; Ctrl+Alt+P, so
+the context menu can show a key) on Editor > Language server; all four refused with *The language server has reported no problems*. Only local files: a window on a
 `UseFile` copy (`EditWindow.use_set`) is never opened on a server, which would take the temporary name and folder. Tests: `tests/test_editor_lsp.py`
 with `tests/lsp_fake_server.py` (`XXX` an error, `TODO` a warning; `$FAKE_LSP_LOG`, `$FAKE_LSP_ENCODING`).
 **Phase 2, a name's answers** (`file_editor/symbols.py`, the `Symbols` mixin; parsing in `lsp/requests.py`):
 `GotoDefinition` F12, `FindReferences` Shift+F12, `GoBack` Ctrl+Alt+Left (JetBrains'; Alt+Left is
 `BracketPair`), `SymbolInfo` Ctrl+Shift+I (Ctrl+Q is the WordStar presets' chord; kitty protocol only, so the
-menu). All seven LSP entries are a submenu, Editor > Search > *Language server* (`edit_menu_language_server`) --
-the Search box would otherwise pass 25 rows. Each handler spawns `_ask(method)`: `sync.flush()` first, then
+menu). Every LSP entry is in a submenu on the Editor menu itself, *Language ser~v~er* (`edit_menu_language_server`,
+asked for; `v` since Clear has `l`; a key of its own, not Options' *Lan~g~uage server*, since one translation
+could not keep clear of both menus' letters), between Search and Paragraph -- the
+box is 23 rows, inside `test_every_menu_box_fits_an_80_by_25_screen` -- and again in the context menu as
+*Language server t~o~ols* (`Mouse.context_menu`; every letter of "Language server" is another entry's there, and
+`test_every_entry_on_the_editor_s_menu_shows_its_key` wants a key on each, hence Ctrl+Alt+P for Problems). Each handler spawns `_ask(method)`: `sync.flush()` first, then
 `client.request` under `REQUEST_TIMEOUT`, a failure toasted. `requests.locations` takes `Location`,
 `Location[]` and `LocationLink[]` (non-`file:` URIs dropped, duplicates once); `requests.hover_text` makes
 `MarkupContent`/`MarkedString[]` plain (fences dropped, `---` a blank, `\` escapes undone, `HOVER_LINES`).

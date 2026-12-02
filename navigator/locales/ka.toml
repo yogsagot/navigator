@@ -91,9 +91,9 @@ flag = "GE"
 "~E~ditor" = "~რ~ედაქტორი"
 # navigator/widgets/editor/edit_window/edit_window.nml:265
 "Editing, the file, search, paragraphs and blocks" = "რედაქტირება, ფაილი, ძებნა, აბზაცები და ბლოკები"
-# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:63
+# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:75
 "~U~ndo" = "~გ~აუქმება"
-# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:64
+# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:76
 "R~e~do" = "~დ~აბრუნება"
 # navigator/widgets/editor/edit_window/edit_window.nml:276
 "C~o~py to..." = "ფაილში ~კ~ოპირება..."
@@ -107,9 +107,9 @@ flag = "GE"
 "Delete the selection without copying it to the clipboard" = "მონიშნულის წაშლა ბუფერში კოპირების გარეშე"
 # navigator/widgets/editor/edit_window/edit_window.nml:290
 "Delete a line, a word or the rest of the line" = "ხაზის, სიტყვის ან ხაზის დარჩენილი ნაწილის წაშლა"
-# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:70
+# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:82
 "~D~elete line" = "ხაზის ~წ~აშლა"
-# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:71
+# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:83
 "Delete ~w~ord left" = "მარცხენა ~ს~იტყვის წაშლა"
 # navigator/widgets/editor/edit_window/edit_window.nml:293
 "Delete word ri~g~ht" = "მარჯვენა სი~ტ~ყვის წაშლა"
@@ -155,9 +155,9 @@ flag = "GE"
 "Search as you type, in a bar over the text" = "ძებნა აკრეფისას, ტექსტის ზემოთ ზოლში"
 # navigator/widgets/editor/edit_window/edit_window.nml:327
 "Replace b~a~r" = "ჩანაცვლების ზ~ო~ლი"
-# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
+# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:86
 "~F~ind..." = "~პ~ოვნა..."
-# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:75
+# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:87
 "~R~eplace..." = "ჩ~ა~ნაცვლება..."
 # navigator/widgets/editor/edit_window/edit_window.nml:331
 "~S~earch again" = "~ხ~ელახლა ძებნა"
@@ -169,269 +169,269 @@ flag = "GE"
 "~M~atching bracket" = "~წ~ყვილი ფრჩხილი"
 # navigator/widgets/editor/edit_window/edit_window.nml:336
 "Jump to the bracket that pairs with the one at the cursor" = "კურსორთან მყოფი ფრჩხილის წყვილზე გადასვლა"
-# navigator/widgets/editor/edit_window/edit_window.nml:339
-"~L~anguage server" = "~ე~ნის სერვერი"
 # navigator/widgets/editor/edit_window/edit_window.nml:341
-"Ne~x~t problem" = "~შ~ემდეგი პრობლემა"
-# navigator/widgets/editor/edit_window/edit_window.nml:342
-"Go to the next thing the language server reported" = "ენის სერვერის მიერ მოხსენებულ შემდეგზე გადასვლა"
-# navigator/widgets/editor/edit_window/edit_window.nml:343
-"~P~revious problem" = "წინა პრობლ~ე~მა"
-# navigator/widgets/editor/edit_window/edit_window.nml:344
-"Go to the thing the language server reported before the cursor" = "ენის სერვერის მიერ კურსორამდე მოხსენებულზე გადასვლა"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Probl~e~ms..." = "პრობ~ლ~ემები..."
-# navigator/widgets/editor/edit_window/edit_window.nml:346
-"Everything the language server reported, to choose one to go to" = "ყველაფერი, რაც ენის სერვერმა მოახსენა, გადასასვლელის ასარჩევად"
-# navigator/widgets/editor/edit_window/edit_window.nml:348
-"Go to ~d~efinition" = "განსაზღვრებაზე ~გ~ადასვლა"
-# navigator/widgets/editor/edit_window/edit_window.nml:349
-"Go to where the name at the cursor is defined" = "გადასვლა იქ, სადაც კურსორთან მყოფი სახელია განსაზღვრული"
-# navigator/widgets/editor/edit_window/edit_window.nml:350
-"Find ~r~eferences..." = "მიმართვების ~ძ~ებნა..."
-# navigator/widgets/editor/edit_window/edit_window.nml:351
-"Every place the name at the cursor is used, to choose one to go to" = "ყველა ადგილი, სადაც კურსორთან მყოფი სახელი გამოიყენება, გადასასვლელის ასარჩევად"
-# navigator/widgets/editor/edit_window/edit_window.nml:352
-"Go ~b~ack" = "~უ~კან დაბრუნება"
-# navigator/widgets/editor/edit_window/edit_window.nml:353
-"Back to where the last definition or reference was gone to from" = "დაბრუნება იქ, საიდანაც ბოლო განსაზღვრებაზე ან მიმართვაზე გადავედით"
-# navigator/widgets/editor/edit_window/edit_window.nml:354
-"Symbol ~i~nfo" = "სიმბოლოს ~ი~ნფორმაცია"
-# navigator/widgets/editor/edit_window/edit_window.nml:355
-"What the language server says about the name at the cursor" = "რას ამბობს ენის სერვერი კურსორთან მყოფ სახელზე"
-# navigator/widgets/editor/edit_window/edit_window.nml:357
-"~C~omplete" = "~დ~ასრულება"
-# navigator/widgets/editor/edit_window/edit_window.nml:358
-"The names the language server offers for what is being typed" = "სახელები, რომლებსაც ენის სერვერი სთავაზობს აკრეფილისთვის"
-# navigator/widgets/editor/edit_window/edit_window.nml:359
-"Para~m~eter info" = "~პ~არამეტრების ინფორმაცია"
-# navigator/widgets/editor/edit_window/edit_window.nml:360
-"The signature of the call the cursor is in, its current parameter set apart" = "გამოძახების სიგნატურა, რომელშიც კურსორია, მიმდინარე პარამეტრი გამოყოფილია"
-# navigator/widgets/editor/edit_window/edit_window.nml:362
-"~F~ormat" = "~ფ~ორმატირება"
-# navigator/widgets/editor/edit_window/edit_window.nml:363
-"Lay the text out as the language server does; with a block marked, its lines" = "ტექსტის განლაგება ისე, როგორც ენის სერვერი აკეთებს; მონიშნული ბლოკისას — მისი სტრიქონები"
-# navigator/widgets/editor/edit_window/edit_window.nml:364
-"Re~n~ame..." = "გადა~რ~ქმევა..."
-# navigator/widgets/editor/edit_window/edit_window.nml:365
-"Rename the name at the cursor everywhere it is used, in every file" = "კურსორთან მყოფი სახელის გადარქმევა ყველგან, სადაც ის გამოიყენება, ყველა ფაილში"
-# navigator/widgets/editor/edit_window/edit_window.nml:366
-"~A~ctions..." = "~ქ~მედებები..."
-# navigator/widgets/editor/edit_window/edit_window.nml:367
-"What the language server offers to do here: fix a problem, tidy the imports" = "რას გთავაზობთ ენის სერვერი აქ: პრობლემის გასწორება, იმპორტების მოწესრიგება"
-# navigator/widgets/editor/edit_window/edit_window.nml:372
 "Pla~c~e marker" = "~ნ~იშნის დასმა"
-# navigator/widgets/editor/edit_window/edit_window.nml:374
+# navigator/widgets/editor/edit_window/edit_window.nml:343
 "Keep the cursor's place as one of nine markers" = "კურსორის ადგილის შენახვა ცხრა ნიშნიდან ერთ-ერთად"
-# navigator/widgets/editor/edit_window/edit_window.nml:375, navigator/widgets/editor/edit_window/edit_window.nml:396
+# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
 "Marker ~1~" = "ნიშანი ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:376
+# navigator/widgets/editor/edit_window/edit_window.nml:345
 "Keep the cursor's place as marker 1" = "კურსორის ადგილის შენახვა ნიშნად 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:377, navigator/widgets/editor/edit_window/edit_window.nml:398
+# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
 "Marker ~2~" = "ნიშანი ~2~"
-# navigator/widgets/editor/edit_window/edit_window.nml:378
+# navigator/widgets/editor/edit_window/edit_window.nml:347
 "Keep the cursor's place as marker 2" = "კურსორის ადგილის შენახვა ნიშნად 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:379, navigator/widgets/editor/edit_window/edit_window.nml:400
+# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
 "Marker ~3~" = "ნიშანი ~3~"
-# navigator/widgets/editor/edit_window/edit_window.nml:380
+# navigator/widgets/editor/edit_window/edit_window.nml:349
 "Keep the cursor's place as marker 3" = "კურსორის ადგილის შენახვა ნიშნად 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:381, navigator/widgets/editor/edit_window/edit_window.nml:402
+# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
 "Marker ~4~" = "ნიშანი ~4~"
-# navigator/widgets/editor/edit_window/edit_window.nml:382
+# navigator/widgets/editor/edit_window/edit_window.nml:351
 "Keep the cursor's place as marker 4" = "კურსორის ადგილის შენახვა ნიშნად 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:383, navigator/widgets/editor/edit_window/edit_window.nml:404
+# navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
 "Marker ~5~" = "ნიშანი ~5~"
-# navigator/widgets/editor/edit_window/edit_window.nml:384
+# navigator/widgets/editor/edit_window/edit_window.nml:353
 "Keep the cursor's place as marker 5" = "კურსორის ადგილის შენახვა ნიშნად 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:406
+# navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
 "Marker ~6~" = "ნიშანი ~6~"
-# navigator/widgets/editor/edit_window/edit_window.nml:386
+# navigator/widgets/editor/edit_window/edit_window.nml:355
 "Keep the cursor's place as marker 6" = "კურსორის ადგილის შენახვა ნიშნად 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:408
+# navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
 "Marker ~7~" = "ნიშანი ~7~"
-# navigator/widgets/editor/edit_window/edit_window.nml:388
+# navigator/widgets/editor/edit_window/edit_window.nml:357
 "Keep the cursor's place as marker 7" = "კურსორის ადგილის შენახვა ნიშნად 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:410
+# navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
 "Marker ~8~" = "ნიშანი ~8~"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
+# navigator/widgets/editor/edit_window/edit_window.nml:359
 "Keep the cursor's place as marker 8" = "კურსორის ადგილის შენახვა ნიშნად 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/edit_window/edit_window.nml:412
+# navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
 "Marker ~9~" = "ნიშანი ~9~"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
+# navigator/widgets/editor/edit_window/edit_window.nml:361
 "Keep the cursor's place as marker 9" = "კურსორის ადგილის შენახვა ნიშნად 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:393
+# navigator/widgets/editor/edit_window/edit_window.nml:362
 "G~o~ to marker" = "ნ~ი~შანზე გადასვლა"
-# navigator/widgets/editor/edit_window/edit_window.nml:395
+# navigator/widgets/editor/edit_window/edit_window.nml:364
 "Take the cursor back to a place kept as a marker" = "კურსორის დაბრუნება ნიშნად შენახულ ადგილზე"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
+# navigator/widgets/editor/edit_window/edit_window.nml:366
 "Take the cursor back to marker 1" = "კურსორის დაბრუნება ნიშანზე 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:399
+# navigator/widgets/editor/edit_window/edit_window.nml:368
 "Take the cursor back to marker 2" = "კურსორის დაბრუნება ნიშანზე 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
+# navigator/widgets/editor/edit_window/edit_window.nml:370
 "Take the cursor back to marker 3" = "კურსორის დაბრუნება ნიშანზე 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
+# navigator/widgets/editor/edit_window/edit_window.nml:372
 "Take the cursor back to marker 4" = "კურსორის დაბრუნება ნიშანზე 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:405
+# navigator/widgets/editor/edit_window/edit_window.nml:374
 "Take the cursor back to marker 5" = "კურსორის დაბრუნება ნიშანზე 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:407
+# navigator/widgets/editor/edit_window/edit_window.nml:376
 "Take the cursor back to marker 6" = "კურსორის დაბრუნება ნიშანზე 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:409
+# navigator/widgets/editor/edit_window/edit_window.nml:378
 "Take the cursor back to marker 7" = "კურსორის დაბრუნება ნიშანზე 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
+# navigator/widgets/editor/edit_window/edit_window.nml:380
 "Take the cursor back to marker 8" = "კურსორის დაბრუნება ნიშანზე 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:413
+# navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "კურსორის დაბრუნება ნიშანზე 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:414
+# navigator/widgets/editor/edit_window/edit_window.nml:387
+"Language ser~v~er" = ""
+# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
+"Ne~x~t problem" = "~შ~ემდეგი პრობლემა"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Go to the next thing the language server reported" = "ენის სერვერის მიერ მოხსენებულ შემდეგზე გადასვლა"
+# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
+"~P~revious problem" = "წინა პრობლ~ე~მა"
+# navigator/widgets/editor/edit_window/edit_window.nml:392
+"Go to the thing the language server reported before the cursor" = "ენის სერვერის მიერ კურსორამდე მოხსენებულზე გადასვლა"
+# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
+"Probl~e~ms..." = "პრობ~ლ~ემები..."
+# navigator/widgets/editor/edit_window/edit_window.nml:394
+"Everything the language server reported, to choose one to go to" = "ყველაფერი, რაც ენის სერვერმა მოახსენა, გადასასვლელის ასარჩევად"
+# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
+"Go to ~d~efinition" = "განსაზღვრებაზე ~გ~ადასვლა"
+# navigator/widgets/editor/edit_window/edit_window.nml:397
+"Go to where the name at the cursor is defined" = "გადასვლა იქ, სადაც კურსორთან მყოფი სახელია განსაზღვრული"
+# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
+"Find ~r~eferences..." = "მიმართვების ~ძ~ებნა..."
+# navigator/widgets/editor/edit_window/edit_window.nml:399
+"Every place the name at the cursor is used, to choose one to go to" = "ყველა ადგილი, სადაც კურსორთან მყოფი სახელი გამოიყენება, გადასასვლელის ასარჩევად"
+# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
+"Go ~b~ack" = "~უ~კან დაბრუნება"
+# navigator/widgets/editor/edit_window/edit_window.nml:401
+"Back to where the last definition or reference was gone to from" = "დაბრუნება იქ, საიდანაც ბოლო განსაზღვრებაზე ან მიმართვაზე გადავედით"
+# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
+"Symbol ~i~nfo" = "სიმბოლოს ~ი~ნფორმაცია"
+# navigator/widgets/editor/edit_window/edit_window.nml:403
+"What the language server says about the name at the cursor" = "რას ამბობს ენის სერვერი კურსორთან მყოფ სახელზე"
+# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
+"~C~omplete" = "~დ~ასრულება"
+# navigator/widgets/editor/edit_window/edit_window.nml:406
+"The names the language server offers for what is being typed" = "სახელები, რომლებსაც ენის სერვერი სთავაზობს აკრეფილისთვის"
+# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
+"Para~m~eter info" = "~პ~არამეტრების ინფორმაცია"
+# navigator/widgets/editor/edit_window/edit_window.nml:408
+"The signature of the call the cursor is in, its current parameter set apart" = "გამოძახების სიგნატურა, რომელშიც კურსორია, მიმდინარე პარამეტრი გამოყოფილია"
+# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
+"~F~ormat" = "~ფ~ორმატირება"
+# navigator/widgets/editor/edit_window/edit_window.nml:411
+"Lay the text out as the language server does; with a block marked, its lines" = "ტექსტის განლაგება ისე, როგორც ენის სერვერი აკეთებს; მონიშნული ბლოკისას — მისი სტრიქონები"
+# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
+"Re~n~ame..." = "გადა~რ~ქმევა..."
+# navigator/widgets/editor/edit_window/edit_window.nml:413
+"Rename the name at the cursor everywhere it is used, in every file" = "კურსორთან მყოფი სახელის გადარქმევა ყველგან, სადაც ის გამოიყენება, ყველა ფაილში"
+# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
+"~A~ctions..." = "~ქ~მედებები..."
+# navigator/widgets/editor/edit_window/edit_window.nml:415
+"What the language server offers to do here: fix a problem, tidy the imports" = "რას გთავაზობთ ენის სერვერი აქ: პრობლემის გასწორება, იმპორტების მოწესრიგება"
+# navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "აბ~ზ~აცი"
-# navigator/widgets/editor/edit_window/edit_window.nml:416, navigator/widgets/editor/edit_window/edit_window.nml:428
-"~J~ustify" = "ორივე ~მ~ხარეს"
-# navigator/widgets/editor/edit_window/edit_window.nml:417
-"Justify the block's paragraph to both margins" = "ბლოკის აბზაცის გასწორება ორივე კიდეზე"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
+"~J~ustify" = "ორივე ~მ~ხარეს"
+# navigator/widgets/editor/edit_window/edit_window.nml:419
+"Justify the block's paragraph to both margins" = "ბლოკის აბზაცის გასწორება ორივე კიდეზე"
+# navigator/widgets/editor/edit_window/edit_window.nml:420, navigator/widgets/editor/edit_window/edit_window.nml:432
 "~R~ight" = "მ~ა~რჯვნივ"
-# navigator/widgets/editor/edit_window/edit_window.nml:419, navigator/widgets/editor/edit_window/edit_window.nml:432
+# navigator/widgets/editor/edit_window/edit_window.nml:421, navigator/widgets/editor/edit_window/edit_window.nml:434
 "~L~eft" = "მა~რ~ცხნივ"
-# navigator/widgets/editor/edit_window/edit_window.nml:420, navigator/widgets/editor/edit_window/edit_window.nml:434
+# navigator/widgets/editor/edit_window/edit_window.nml:422, navigator/widgets/editor/edit_window/edit_window.nml:436
 "~C~enter" = "~ც~ენტრში"
-# navigator/widgets/editor/edit_window/edit_window.nml:425
-"Current li~n~e" = "მიმდინარე ~ხ~აზი"
 # navigator/widgets/editor/edit_window/edit_window.nml:427
-"Format the cursor's line alone" = "მხოლოდ კურსორის ხაზის ფორმატირება"
+"Current li~n~e" = "მიმდინარე ~ხ~აზი"
 # navigator/widgets/editor/edit_window/edit_window.nml:429
-"Justify the cursor's line to both margins" = "კურსორის ხაზის გასწორება ორივე კიდეზე"
+"Format the cursor's line alone" = "მხოლოდ კურსორის ხაზის ფორმატირება"
 # navigator/widgets/editor/edit_window/edit_window.nml:431
-"Put the cursor's line against the right margin" = "კურსორის ხაზის მიდება მარჯვენა კიდეზე"
+"Justify the cursor's line to both margins" = "კურსორის ხაზის გასწორება ორივე კიდეზე"
 # navigator/widgets/editor/edit_window/edit_window.nml:433
-"Put the cursor's line at the left margin" = "კურსორის ხაზის დასმა მარცხენა კიდეზე"
+"Put the cursor's line against the right margin" = "კურსორის ხაზის მიდება მარჯვენა კიდეზე"
 # navigator/widgets/editor/edit_window/edit_window.nml:435
-"Center the cursor's line between the margins" = "კურსორის ხაზის ცენტრში მოთავსება კიდეებს შორის"
+"Put the cursor's line at the left margin" = "კურსორის ხაზის დასმა მარცხენა კიდეზე"
 # navigator/widgets/editor/edit_window/edit_window.nml:437
+"Center the cursor's line between the margins" = "კურსორის ხაზის ცენტრში მოთავსება კიდეებს შორის"
+# navigator/widgets/editor/edit_window/edit_window.nml:439
 "~M~argins..." = "~კ~იდეები..."
-# navigator/widgets/editor/edit_window/edit_window.nml:438, navigator/widgets/editor/edit_window/edit_window.nml:487, navigator/widgets/editor/edit_window/edit_window.nml:492 ...
+# navigator/widgets/editor/edit_window/edit_window.nml:440, navigator/widgets/editor/edit_window/edit_window.nml:489, navigator/widgets/editor/edit_window/edit_window.nml:494 ...
 "~B~lock" = "~ბ~ლოკი"
-# navigator/widgets/editor/edit_window/edit_window.nml:443
-"Mar~k~ start" = "დასა~წ~ყისის მონიშვნა"
-# navigator/widgets/editor/edit_window/edit_window.nml:444
-"Begin the block at the cursor" = "ბლოკის დაწყება კურსორთან"
 # navigator/widgets/editor/edit_window/edit_window.nml:445
-"Mark ~e~nd" = "~ბ~ოლოს მონიშვნა"
+"Mar~k~ start" = "დასა~წ~ყისის მონიშვნა"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"End the block at the cursor" = "ბლოკის დასრულება კურსორთან"
+"Begin the block at the cursor" = "ბლოკის დაწყება კურსორთან"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Mark ~w~ord" = "~ს~იტყვის მონიშვნა"
+"Mark ~e~nd" = "~ბ~ოლოს მონიშვნა"
 # navigator/widgets/editor/edit_window/edit_window.nml:448
-"Mark the word at the cursor as the block" = "კურსორთან მყოფი სიტყვის მონიშვნა ბლოკად"
+"End the block at the cursor" = "ბლოკის დასრულება კურსორთან"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Mark li~n~e" = "~ხ~აზის მონიშვნა"
+"Mark ~w~ord" = "~ს~იტყვის მონიშვნა"
 # navigator/widgets/editor/edit_window/edit_window.nml:450
-"Mark the cursor's line as the block" = "კურსორის ხაზის მონიშვნა ბლოკად"
+"Mark the word at the cursor as the block" = "კურსორთან მყოფი სიტყვის მონიშვნა ბლოკად"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"Mark li~n~e" = "~ხ~აზის მონიშვნა"
 # navigator/widgets/editor/edit_window/edit_window.nml:452
-"~G~o to block start" = "ბ~ლ~ოკის დასაწყისზე"
-# navigator/widgets/editor/edit_window/edit_window.nml:453
-"Take the cursor to where the block begins" = "კურსორის გადატანა ბლოკის დასაწყისში"
+"Mark the cursor's line as the block" = "კურსორის ხაზის მონიშვნა ბლოკად"
 # navigator/widgets/editor/edit_window/edit_window.nml:454
-"Go to block en~d~" = "ბლ~ო~კის ბოლოზე"
+"~G~o to block start" = "ბ~ლ~ოკის დასაწყისზე"
 # navigator/widgets/editor/edit_window/edit_window.nml:455
-"Take the cursor to where the block ends" = "კურსორის გადატანა ბლოკის ბოლოში"
+"Take the cursor to where the block begins" = "კურსორის გადატანა ბლოკის დასაწყისში"
+# navigator/widgets/editor/edit_window/edit_window.nml:456
+"Go to block en~d~" = "ბლ~ო~კის ბოლოზე"
 # navigator/widgets/editor/edit_window/edit_window.nml:457
-"~M~ove" = "~გ~ადატანა"
+"Take the cursor to where the block ends" = "კურსორის გადატანა ბლოკის ბოლოში"
 # navigator/widgets/editor/edit_window/edit_window.nml:459
+"~M~ove" = "~გ~ადატანა"
+# navigator/widgets/editor/edit_window/edit_window.nml:461
 "~I~ndent" = "შ~ე~წევა"
-# navigator/widgets/editor/edit_window/edit_window.nml:460
-"~U~nindent" = "შეწევის ~მ~ოხსნა"
 # navigator/widgets/editor/edit_window/edit_window.nml:462
+"~U~nindent" = "შეწევის ~მ~ოხსნა"
+# navigator/widgets/editor/edit_window/edit_window.nml:464
 "~H~ide/show block" = "ბლო~კ~ის დამალვა/ჩვენება"
-# navigator/widgets/editor/edit_window/edit_window.nml:463
-"Hide the marked block, or show it again" = "მონიშნული ბლოკის დამალვა ან ხელახლა ჩვენება"
 # navigator/widgets/editor/edit_window/edit_window.nml:465
-"U~p~percase" = "დ~ი~დი ასოები"
-# navigator/widgets/editor/edit_window/edit_window.nml:466, navigator/widgets/editor/edit_window/edit_window.nml:488
-"~L~owercase" = "~პ~ატარა ასოები"
+"Hide the marked block, or show it again" = "მონიშნული ბლოკის დამალვა ან ხელახლა ჩვენება"
 # navigator/widgets/editor/edit_window/edit_window.nml:467
-"Capi~t~alize" = "სათა~ვ~ე ასო"
+"U~p~percase" = "დ~ი~დი ასოები"
+# navigator/widgets/editor/edit_window/edit_window.nml:468, navigator/widgets/editor/edit_window/edit_window.nml:490
+"~L~owercase" = "~პ~ატარა ასოები"
 # navigator/widgets/editor/edit_window/edit_window.nml:469
+"Capi~t~alize" = "სათა~ვ~ე ასო"
+# navigator/widgets/editor/edit_window/edit_window.nml:471
 "~S~ort" = "~დ~ალაგება"
-# navigator/widgets/editor/edit_window/edit_window.nml:470
-"Sort the lines by the column block" = "ხაზების დალაგება სვეტის ბლოკით"
 # navigator/widgets/editor/edit_window/edit_window.nml:472
-"C~a~lculate sum" = "~ჯ~ამის გამოთვლა"
-# navigator/widgets/editor/edit_window/edit_window.nml:473
-"Add up the column block's numbers; the sum goes to the clipboard" = "სვეტის ბლოკის რიცხვების შეკრება; ჯამი ბუფერში გადადის"
+"Sort the lines by the column block" = "ხაზების დალაგება სვეტის ბლოკით"
 # navigator/widgets/editor/edit_window/edit_window.nml:474
-"~M~isc" = "სხ~ვ~ადასხვა"
+"C~a~lculate sum" = "~ჯ~ამის გამოთვლა"
+# navigator/widgets/editor/edit_window/edit_window.nml:475
+"Add up the column block's numbers; the sum goes to the clipboard" = "სვეტის ბლოკის რიცხვების შეკრება; ჯამი ბუფერში გადადის"
 # navigator/widgets/editor/edit_window/edit_window.nml:476
-"Insert ~d~ate" = "თ~ა~რიღის ჩასმა"
-# navigator/widgets/editor/edit_window/edit_window.nml:477
-"Insert ~t~ime" = "~დ~როის ჩასმა"
+"~M~isc" = "სხ~ვ~ადასხვა"
 # navigator/widgets/editor/edit_window/edit_window.nml:478
-"Du~p~licate line" = "ხა~ზ~ის დუბლირება"
-# navigator/widgets/editor/edit_window/edit_window.nml:479, navigator/widgets/shell/main_menu/main_menu.nml:377
-"Character ta~b~le" = "სიმბოლოების ~ც~ხრილი"
+"Insert ~d~ate" = "თ~ა~რიღის ჩასმა"
+# navigator/widgets/editor/edit_window/edit_window.nml:479
+"Insert ~t~ime" = "~დ~როის ჩასმა"
 # navigator/widgets/editor/edit_window/edit_window.nml:480
+"Du~p~licate line" = "ხა~ზ~ის დუბლირება"
+# navigator/widgets/editor/edit_window/edit_window.nml:481, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "სიმბოლოების ~ც~ხრილი"
+# navigator/widgets/editor/edit_window/edit_window.nml:482
 "Line Dra~w~ing" = "ხაზების ~ხ~ატვა"
-# navigator/widgets/editor/edit_window/edit_window.nml:481
-"Draw lines with the arrow keys: off, single, double" = "ისრებით ხაზების ხატვა: გამორთული, ერთმაგი, ორმაგი"
 # navigator/widgets/editor/edit_window/edit_window.nml:483
+"Draw lines with the arrow keys: off, single, double" = "ისრებით ხაზების ხატვა: გამორთული, ერთმაგი, ორმაგი"
+# navigator/widgets/editor/edit_window/edit_window.nml:485
 "~U~ppercase" = "დ~ი~დი ასოები"
-# navigator/widgets/editor/edit_window/edit_window.nml:485, navigator/widgets/editor/edit_window/edit_window.nml:490, navigator/widgets/editor/edit_window/edit_window.nml:495
+# navigator/widgets/editor/edit_window/edit_window.nml:487, navigator/widgets/editor/edit_window/edit_window.nml:492, navigator/widgets/editor/edit_window/edit_window.nml:497
 "~W~ord" = "~ს~იტყვა"
-# navigator/widgets/editor/edit_window/edit_window.nml:486, navigator/widgets/editor/edit_window/edit_window.nml:491, navigator/widgets/editor/edit_window/edit_window.nml:496
+# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/edit_window/edit_window.nml:493, navigator/widgets/editor/edit_window/edit_window.nml:498
 "~L~ine" = "~ხ~აზი"
-# navigator/widgets/editor/edit_window/edit_window.nml:493, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:495, navigator/widgets/editor/file_editor/mouse.py:114
 "~C~apitalize" = "~ს~ათავე ასო"
-# navigator/widgets/editor/edit_window/edit_window.nml:498
-"Optio~n~s" = "~ო~ფციები"
 # navigator/widgets/editor/edit_window/edit_window.nml:500
-"~B~ackspace indents" = "~B~ackspace შეწევს"
-# navigator/widgets/editor/edit_window/edit_window.nml:501
-"Backspace at a line's start goes back to an indent above" = "ხაზის დასაწყისში Backspace ზემოთა შეწევას უბრუნდება"
+"Optio~n~s" = "~ო~ფციები"
 # navigator/widgets/editor/edit_window/edit_window.nml:502
-"AutoB~r~ackets" = "ავტო~ფ~რჩხილები"
+"~B~ackspace indents" = "~B~ackspace შეწევს"
 # navigator/widgets/editor/edit_window/edit_window.nml:503
-"Auto~i~ndent" = "ავტოშ~ე~წევა"
+"Backspace at a line's start goes back to an indent above" = "ხაზის დასაწყისში Backspace ზემოთა შეწევას უბრუნდება"
 # navigator/widgets/editor/edit_window/edit_window.nml:504
-"~A~uto wrap" = "~ა~ვტოგადატანა"
-# navigator/widgets/editor/edit_window/edit_window.nml:505, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "გადატანისას ~გ~ასწორება"
+"AutoB~r~ackets" = "ავტო~ფ~რჩხილები"
+# navigator/widgets/editor/edit_window/edit_window.nml:505
+"Auto~i~ndent" = "ავტოშ~ე~წევა"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
-"Widen a wrapped line to the margin" = "გადატანილი ხაზის გაფართოება კიდემდე"
+"~A~uto wrap" = "~ა~ვტოგადატანა"
 # navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "~ვ~ერტიკალური ბლოკები"
+"~J~ustify on wrap" = "გადატანისას ~გ~ასწორება"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
-"Mark column blocks instead of line ones" = "ხაზის ბლოკების ნაცვლად სვეტის ბლოკების მონიშვნა"
+"Widen a wrapped line to the margin" = "გადატანილი ხაზის გაფართოება კიდემდე"
 # navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "~ო~პტიმალური შევსება"
+"~V~ertical blocks" = "~ვ~ერტიკალური ბლოკები"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
-"Write blanks as tabs where they reach a tab stop" = "ტაბის გაჩერებამდე მისული ჰარების ტაბად ჩაწერა"
+"Mark column blocks instead of line ones" = "ხაზის ბლოკების ნაცვლად სვეტის ბლოკების მონიშვნა"
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "~ო~პტიმალური შევსება"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
+"Write blanks as tabs where they reach a tab stop" = "ტაბის გაჩერებამდე მისული ჰარების ტაბად ჩაწერა"
+# navigator/widgets/editor/edit_window/edit_window.nml:514
 "~T~ab characters" = "~ტ~აბის სიმბოლოები"
-# navigator/widgets/editor/edit_window/edit_window.nml:513
-"Tab types tab characters, not spaces" = "Tab ტაბის სიმბოლოს წერს, არა ჰარებს"
 # navigator/widgets/editor/edit_window/edit_window.nml:515
+"Tab types tab characters, not spaces" = "Tab ტაბის სიმბოლოს წერს, არა ჰარებს"
+# navigator/widgets/editor/edit_window/edit_window.nml:517
 "Soft ~w~rap" = "~რ~ბილი გადატანა"
-# navigator/widgets/editor/edit_window/edit_window.nml:516
-"Show long lines wrapped at the edge, the text unchanged" = "გრძელი ხაზების კიდეზე გადატანით ჩვენება, ტექსტი უცვლელია"
 # navigator/widgets/editor/edit_window/edit_window.nml:518
+"Show long lines wrapped at the edge, the text unchanged" = "გრძელი ხაზების კიდეზე გადატანით ჩვენება, ტექსტი უცვლელია"
+# navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "გა~ყ~ოფილი გადახედვა"
-# navigator/widgets/editor/edit_window/edit_window.nml:519, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
 "Show a Markdown or HTML text rendered beside itself" = "Markdown ან HTML ტექსტის დამუშავებულად ჩვენება მის გვერდით"
-# navigator/widgets/editor/edit_window/edit_window.nml:521
+# navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "ხაზის ~ნ~ომრები"
-# navigator/widgets/editor/edit_window/edit_window.nml:522
-"Number the lines in a gutter beside the text" = "ხაზების დანომვრა ტექსტის გვერდით ზოლში"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
-"Lan~g~uage server" = "ენის სერვერის გა~მ~ოყენება"
-# navigator/widgets/editor/edit_window/edit_window.nml:525
-"Open the text on the language server lsp.ini names for it" = "ტექსტის გახსნა ენის იმ სერვერზე, რომელსაც lsp.ini მისთვის ასახელებს"
+"Number the lines in a gutter beside the text" = "ხაზების დანომვრა ტექსტის გვერდით ზოლში"
 # navigator/widgets/editor/edit_window/edit_window.nml:526
-"Current ~l~ine highlight" = "მიმდინარე ~ხ~აზის გამოყოფა"
+"Lan~g~uage server" = "ენის სერვერის გა~მ~ოყენება"
 # navigator/widgets/editor/edit_window/edit_window.nml:527
-"Current ~c~olumn highlight" = "მიმდინარე ~ს~ვეტის გამოყოფა"
+"Open the text on the language server lsp.ini names for it" = "ტექსტის გახსნა ენის იმ სერვერზე, რომელსაც lsp.ini მისთვის ასახელებს"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
-"Syntax ~h~ighlight" = "ს~ი~ნტაქსის ფერები"
+"Current ~l~ine highlight" = "მიმდინარე ~ხ~აზის გამოყოფა"
+# navigator/widgets/editor/edit_window/edit_window.nml:529
+"Current ~c~olumn highlight" = "მიმდინარე ~ს~ვეტის გამოყოფა"
 # navigator/widgets/editor/edit_window/edit_window.nml:530
+"Syntax ~h~ighlight" = "ს~ი~ნტაქსის ფერები"
+# navigator/widgets/editor/edit_window/edit_window.nml:532
 "Show hi~d~den characters" = "~დ~ამალული სიმბოლოების ჩვენება"
-# navigator/widgets/editor/edit_window/edit_window.nml:535
+# navigator/widgets/editor/edit_window/edit_window.nml:537
 "File t~y~pe" = "ფაილის ~ტ~იპი"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "ჩანაცვლება"
@@ -4221,7 +4221,7 @@ flag = "GE"
 "Only for Markdown and HTML files" = "მხოლოდ Markdown და HTML ფაილებისთვის"
 # navigator/widgets/editor/edit_window/edit_window.py:1310
 "Untitled" = "უსახელო"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:876
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "ბლოკი მონიშნული არ არის"
 # navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "ბლოკის კოპირება სად"
@@ -4279,37 +4279,37 @@ flag = "GE"
 "macros.ini has no macro for this file" = "macros.ini-ში ამ ფაილისთვის მაკრო არ არის"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "რედაქტორის ბრძანება არ არის: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:905
+# navigator/widgets/editor/file_editor/file_editor.py:906
 "Not with soft wrap" = "რბილი გადატანით არა"
-# navigator/widgets/editor/file_editor/file_editor.py:907
+# navigator/widgets/editor/file_editor/file_editor.py:908
 "Not with column blocks" = "სვეტის ბლოკებით არა"
-# navigator/widgets/editor/file_editor/file_editor.py:787
+# navigator/widgets/editor/file_editor/file_editor.py:788
 "no file name" = "ფაილის სახელი არ არის"
-# navigator/widgets/editor/file_editor/file_editor.py:879, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:880, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "გასაუქმებელი არაფერია"
-# navigator/widgets/editor/file_editor/file_editor.py:882
+# navigator/widgets/editor/file_editor/file_editor.py:883
 "Nothing to redo" = "დასაბრუნებელი არაფერია"
-# navigator/widgets/editor/file_editor/file_editor.py:895
+# navigator/widgets/editor/file_editor/file_editor.py:896
 "The clipboard is empty" = "ბუფერი ცარიელია"
-# navigator/widgets/editor/file_editor/file_editor.py:902
+# navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "ტექსტი ცარიელია"
-# navigator/widgets/editor/file_editor/file_editor.py:913
+# navigator/widgets/editor/file_editor/file_editor.py:914
 "The language server has reported no problems" = "ენის სერვერს პრობლემები არ მოუხსენებია"
-# navigator/widgets/editor/file_editor/file_editor.py:916
+# navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "ხაზის ფორმატი ხაზის ბლოკებზე მუშაობს"
-# navigator/widgets/editor/file_editor/file_editor.py:1137
-"Line and column: a click goes to a line" = "ხაზი და სვეტი: დაწკაპება ხაზზე გადადის"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
-"The character's code: a click opens the character table" = "სიმბოლოს კოდი: დაწკაპება სიმბოლოების ცხრილს ხსნის"
+"Line and column: a click goes to a line" = "ხაზი და სვეტი: დაწკაპება ხაზზე გადადის"
 # navigator/widgets/editor/file_editor/file_editor.py:1139
-"Vertical blocks: a click makes them stream blocks" = "ვერტიკალური ბლოკები: დაწკაპება ნაკადის ბლოკებად აქცევს"
+"The character's code: a click opens the character table" = "სიმბოლოს კოდი: დაწკაპება სიმბოლოების ცხრილს ხსნის"
 # navigator/widgets/editor/file_editor/file_editor.py:1140
+"Vertical blocks: a click makes them stream blocks" = "ვერტიკალური ბლოკები: დაწკაპება ნაკადის ბლოკებად აქცევს"
+# navigator/widgets/editor/file_editor/file_editor.py:1141
 "Stream blocks: a click makes them vertical" = "ნაკადის ბლოკები: დაწკაპება ვერტიკალურად აქცევს"
-# navigator/widgets/editor/file_editor/file_editor.py:1195
+# navigator/widgets/editor/file_editor/file_editor.py:1196
 "Line endings: a click makes them the next kind, a right click offers them all" = "ხაზის ბოლოები: დაწკაპება შემდეგ ტიპზე გადართავს, მარჯვენა დაწკაპება ყველას გთავაზობთ"
-# navigator/widgets/editor/file_editor/file_editor.py:1197
+# navigator/widgets/editor/file_editor/file_editor.py:1198
 "Encoding: a click reopens or saves the text in another" = "კოდირება: დაწკაპება ტექსტს სხვაში ხელახლა ხსნის ან ინახავს"
-# navigator/widgets/editor/file_editor/file_editor.py:886
+# navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "ნიშანი {n} დასმული არ არის"
 # navigator/widgets/editor/file_editor/language.py:114
 "The language server {name} could not be started: {why}" = "ენის სერვერი {name} ვერ გაეშვა: {why}"
@@ -4317,19 +4317,21 @@ flag = "GE"
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "ტექსტს აქვს სიმბოლოები, რომლებსაც {encoding} ვერ წერს, ამიტომ ხელახლა წასაკითხი ბაიტები არ არის."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "ტექსტი {encoding}-ად არ იკითხება."
-# navigator/widgets/editor/file_editor/mouse.py:76
+# navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "ხაზზე ~გ~ადასვლა..."
-# navigator/widgets/editor/file_editor/mouse.py:78
+# navigator/widgets/editor/file_editor/mouse.py:92
+"Language server t~o~ols" = "~ე~ნის სერვერის ხელსაწყოები"
+# navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "~ბ~ლოკის შეწევა"
-# navigator/widgets/editor/file_editor/mouse.py:79
+# navigator/widgets/editor/file_editor/mouse.py:110
 "U~n~indent block" = "ბლოკის შეწევის ~მ~ოხსნა"
-# navigator/widgets/editor/file_editor/mouse.py:80
+# navigator/widgets/editor/file_editor/mouse.py:111
 "Change ca~s~e" = "~რ~ეგისტრის შეცვლა"
-# navigator/widgets/editor/file_editor/mouse.py:81
+# navigator/widgets/editor/file_editor/mouse.py:112
 "~U~pper case" = "~დ~იდი ასოები"
-# navigator/widgets/editor/file_editor/mouse.py:82
+# navigator/widgets/editor/file_editor/mouse.py:113
 "~L~ower case" = "~პ~ატარა ასოები"
-# navigator/widgets/editor/file_editor/mouse.py:85
+# navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "შე~ნ~ახვა"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "ზოგიერთი ცვლილება არ შესრულდა: შესაქმნელი, გადასარქმევი ან წასაშლელი ფაილები"
@@ -7045,3 +7047,7 @@ flag = "GE"
 "Words added to every Remote shell's ssh command, before a connection's own" = "სიტყვები, რომლებიც ყველა დისტანციური shell-ის ssh ბრძანებას ემატება, კავშირის საკუთარამდე"
 # navigator/settings.py
 "Seconds between looks at a server's directory for Auto refresh; 0 never" = "წამები სერვერის საქაღალდის შემოწმებებს შორის ავტოგანახლებისთვის; 0 არასოდეს"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"~L~anguage server" = "~ე~ნის სერვერი"

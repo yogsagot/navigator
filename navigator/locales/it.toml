@@ -91,9 +91,9 @@ flag = "IT"
 "~E~ditor" = "~E~ditor"
 # navigator/widgets/editor/edit_window/edit_window.nml:265
 "Editing, the file, search, paragraphs and blocks" = "Modifica, file, ricerca, paragrafi e blocchi"
-# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:63
+# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:75
 "~U~ndo" = "~A~nnulla"
-# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:64
+# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:76
 "R~e~do" = "~R~ipeti"
 # navigator/widgets/editor/edit_window/edit_window.nml:276
 "C~o~py to..." = "Copia ~s~u file..."
@@ -107,9 +107,9 @@ flag = "IT"
 "Delete the selection without copying it to the clipboard" = "Elimina la selezione senza copiarla negli appunti"
 # navigator/widgets/editor/edit_window/edit_window.nml:290
 "Delete a line, a word or the rest of the line" = "Elimina una riga, una parola o il resto della riga"
-# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:70
+# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:82
 "~D~elete line" = "Elimina ~r~iga"
-# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:71
+# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:83
 "Delete ~w~ord left" = "Elimina parola a ~s~inistra"
 # navigator/widgets/editor/edit_window/edit_window.nml:293
 "Delete word ri~g~ht" = "Elimina parola a ~d~estra"
@@ -155,9 +155,9 @@ flag = "IT"
 "Search as you type, in a bar over the text" = "Cerca mentre si digita, in una barra sopra il testo"
 # navigator/widgets/editor/edit_window/edit_window.nml:327
 "Replace b~a~r" = "B~a~rra di sostituzione"
-# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
+# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:86
 "~F~ind..." = "~T~rova..."
-# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:75
+# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:87
 "~R~eplace..." = "~S~ostituisci..."
 # navigator/widgets/editor/edit_window/edit_window.nml:331
 "~S~earch again" = "~R~ipeti ricerca"
@@ -169,269 +169,269 @@ flag = "IT"
 "~M~atching bracket" = "~P~arentesi corrispondente"
 # navigator/widgets/editor/edit_window/edit_window.nml:336
 "Jump to the bracket that pairs with the one at the cursor" = "Salta alla parentesi che fa coppia con quella al cursore"
-# navigator/widgets/editor/edit_window/edit_window.nml:339
-"~L~anguage server" = "~L~anguage server"
 # navigator/widgets/editor/edit_window/edit_window.nml:341
-"Ne~x~t problem" = "Problema su~c~cessivo"
-# navigator/widgets/editor/edit_window/edit_window.nml:342
-"Go to the next thing the language server reported" = "Va' alla prossima segnalazione del language server"
-# navigator/widgets/editor/edit_window/edit_window.nml:343
-"~P~revious problem" = "Problema prece~d~ente"
-# navigator/widgets/editor/edit_window/edit_window.nml:344
-"Go to the thing the language server reported before the cursor" = "Va' alla segnalazione del language server prima del cursore"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Probl~e~ms..." = "Probl~e~mi..."
-# navigator/widgets/editor/edit_window/edit_window.nml:346
-"Everything the language server reported, to choose one to go to" = "Tutto ciò che il language server ha segnalato, per sceglierne uno a cui andare"
-# navigator/widgets/editor/edit_window/edit_window.nml:348
-"Go to ~d~efinition" = "Vai alla de~f~inizione"
-# navigator/widgets/editor/edit_window/edit_window.nml:349
-"Go to where the name at the cursor is defined" = "Va' dove è definito il nome sotto il cursore"
-# navigator/widgets/editor/edit_window/edit_window.nml:350
-"Find ~r~eferences..." = "Trova ~r~iferimenti..."
-# navigator/widgets/editor/edit_window/edit_window.nml:351
-"Every place the name at the cursor is used, to choose one to go to" = "Ogni punto in cui è usato il nome sotto il cursore, per sceglierne uno a cui andare"
-# navigator/widgets/editor/edit_window/edit_window.nml:352
-"Go ~b~ack" = "Torna ~i~ndietro"
-# navigator/widgets/editor/edit_window/edit_window.nml:353
-"Back to where the last definition or reference was gone to from" = "Torna al punto da cui si è andati all'ultima definizione o riferimento"
-# navigator/widgets/editor/edit_window/edit_window.nml:354
-"Symbol ~i~nfo" = "Info ~s~imbolo"
-# navigator/widgets/editor/edit_window/edit_window.nml:355
-"What the language server says about the name at the cursor" = "Ciò che il language server dice del nome sotto il cursore"
-# navigator/widgets/editor/edit_window/edit_window.nml:357
-"~C~omplete" = "C~o~mpleta"
-# navigator/widgets/editor/edit_window/edit_window.nml:358
-"The names the language server offers for what is being typed" = "I nomi che il language server propone per ciò che si sta scrivendo"
-# navigator/widgets/editor/edit_window/edit_window.nml:359
-"Para~m~eter info" = "Info ~p~arametri"
-# navigator/widgets/editor/edit_window/edit_window.nml:360
-"The signature of the call the cursor is in, its current parameter set apart" = "La firma della chiamata in cui si trova il cursore, con il parametro corrente messo in evidenza"
-# navigator/widgets/editor/edit_window/edit_window.nml:362
-"~F~ormat" = "Forma~t~ta"
-# navigator/widgets/editor/edit_window/edit_window.nml:363
-"Lay the text out as the language server does; with a block marked, its lines" = "Impagina il testo come fa il language server; con un blocco segnato, le sue righe"
-# navigator/widgets/editor/edit_window/edit_window.nml:364
-"Re~n~ame..." = "Ri~n~omina..."
-# navigator/widgets/editor/edit_window/edit_window.nml:365
-"Rename the name at the cursor everywhere it is used, in every file" = "Rinomina il nome sotto il cursore ovunque sia usato, in ogni file"
-# navigator/widgets/editor/edit_window/edit_window.nml:366
-"~A~ctions..." = "~A~zioni..."
-# navigator/widgets/editor/edit_window/edit_window.nml:367
-"What the language server offers to do here: fix a problem, tidy the imports" = "Ciò che il language server propone di fare qui: correggere un problema, riordinare gli import"
-# navigator/widgets/editor/edit_window/edit_window.nml:372
 "Pla~c~e marker" = "~I~mposta segnalibro"
-# navigator/widgets/editor/edit_window/edit_window.nml:374
+# navigator/widgets/editor/edit_window/edit_window.nml:343
 "Keep the cursor's place as one of nine markers" = "Memorizza la posizione del cursore come uno dei nove segnalibri"
-# navigator/widgets/editor/edit_window/edit_window.nml:375, navigator/widgets/editor/edit_window/edit_window.nml:396
+# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
 "Marker ~1~" = "Segnalibro ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:376
+# navigator/widgets/editor/edit_window/edit_window.nml:345
 "Keep the cursor's place as marker 1" = "Memorizza la posizione del cursore come segnalibro 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:377, navigator/widgets/editor/edit_window/edit_window.nml:398
+# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
 "Marker ~2~" = "Segnalibro ~2~"
-# navigator/widgets/editor/edit_window/edit_window.nml:378
+# navigator/widgets/editor/edit_window/edit_window.nml:347
 "Keep the cursor's place as marker 2" = "Memorizza la posizione del cursore come segnalibro 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:379, navigator/widgets/editor/edit_window/edit_window.nml:400
+# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
 "Marker ~3~" = "Segnalibro ~3~"
-# navigator/widgets/editor/edit_window/edit_window.nml:380
+# navigator/widgets/editor/edit_window/edit_window.nml:349
 "Keep the cursor's place as marker 3" = "Memorizza la posizione del cursore come segnalibro 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:381, navigator/widgets/editor/edit_window/edit_window.nml:402
+# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
 "Marker ~4~" = "Segnalibro ~4~"
-# navigator/widgets/editor/edit_window/edit_window.nml:382
+# navigator/widgets/editor/edit_window/edit_window.nml:351
 "Keep the cursor's place as marker 4" = "Memorizza la posizione del cursore come segnalibro 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:383, navigator/widgets/editor/edit_window/edit_window.nml:404
+# navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
 "Marker ~5~" = "Segnalibro ~5~"
-# navigator/widgets/editor/edit_window/edit_window.nml:384
+# navigator/widgets/editor/edit_window/edit_window.nml:353
 "Keep the cursor's place as marker 5" = "Memorizza la posizione del cursore come segnalibro 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:406
+# navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
 "Marker ~6~" = "Segnalibro ~6~"
-# navigator/widgets/editor/edit_window/edit_window.nml:386
+# navigator/widgets/editor/edit_window/edit_window.nml:355
 "Keep the cursor's place as marker 6" = "Memorizza la posizione del cursore come segnalibro 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:408
+# navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
 "Marker ~7~" = "Segnalibro ~7~"
-# navigator/widgets/editor/edit_window/edit_window.nml:388
+# navigator/widgets/editor/edit_window/edit_window.nml:357
 "Keep the cursor's place as marker 7" = "Memorizza la posizione del cursore come segnalibro 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:410
+# navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
 "Marker ~8~" = "Segnalibro ~8~"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
+# navigator/widgets/editor/edit_window/edit_window.nml:359
 "Keep the cursor's place as marker 8" = "Memorizza la posizione del cursore come segnalibro 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/edit_window/edit_window.nml:412
+# navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
 "Marker ~9~" = "Segnalibro ~9~"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
+# navigator/widgets/editor/edit_window/edit_window.nml:361
 "Keep the cursor's place as marker 9" = "Memorizza la posizione del cursore come segnalibro 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:393
+# navigator/widgets/editor/edit_window/edit_window.nml:362
 "G~o~ to marker" = "~V~ai a segnalibro"
-# navigator/widgets/editor/edit_window/edit_window.nml:395
+# navigator/widgets/editor/edit_window/edit_window.nml:364
 "Take the cursor back to a place kept as a marker" = "Riporta il cursore a una posizione memorizzata come segnalibro"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
+# navigator/widgets/editor/edit_window/edit_window.nml:366
 "Take the cursor back to marker 1" = "Riporta il cursore al segnalibro 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:399
+# navigator/widgets/editor/edit_window/edit_window.nml:368
 "Take the cursor back to marker 2" = "Riporta il cursore al segnalibro 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
+# navigator/widgets/editor/edit_window/edit_window.nml:370
 "Take the cursor back to marker 3" = "Riporta il cursore al segnalibro 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
+# navigator/widgets/editor/edit_window/edit_window.nml:372
 "Take the cursor back to marker 4" = "Riporta il cursore al segnalibro 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:405
+# navigator/widgets/editor/edit_window/edit_window.nml:374
 "Take the cursor back to marker 5" = "Riporta il cursore al segnalibro 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:407
+# navigator/widgets/editor/edit_window/edit_window.nml:376
 "Take the cursor back to marker 6" = "Riporta il cursore al segnalibro 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:409
+# navigator/widgets/editor/edit_window/edit_window.nml:378
 "Take the cursor back to marker 7" = "Riporta il cursore al segnalibro 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
+# navigator/widgets/editor/edit_window/edit_window.nml:380
 "Take the cursor back to marker 8" = "Riporta il cursore al segnalibro 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:413
+# navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Riporta il cursore al segnalibro 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:414
+# navigator/widgets/editor/edit_window/edit_window.nml:387
+"Language ser~v~er" = ""
+# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
+"Ne~x~t problem" = "Problema su~c~cessivo"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Go to the next thing the language server reported" = "Va' alla prossima segnalazione del language server"
+# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
+"~P~revious problem" = "Problema prece~d~ente"
+# navigator/widgets/editor/edit_window/edit_window.nml:392
+"Go to the thing the language server reported before the cursor" = "Va' alla segnalazione del language server prima del cursore"
+# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
+"Probl~e~ms..." = "Probl~e~mi..."
+# navigator/widgets/editor/edit_window/edit_window.nml:394
+"Everything the language server reported, to choose one to go to" = "Tutto ciò che il language server ha segnalato, per sceglierne uno a cui andare"
+# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
+"Go to ~d~efinition" = "Vai alla de~f~inizione"
+# navigator/widgets/editor/edit_window/edit_window.nml:397
+"Go to where the name at the cursor is defined" = "Va' dove è definito il nome sotto il cursore"
+# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
+"Find ~r~eferences..." = "Trova ~r~iferimenti..."
+# navigator/widgets/editor/edit_window/edit_window.nml:399
+"Every place the name at the cursor is used, to choose one to go to" = "Ogni punto in cui è usato il nome sotto il cursore, per sceglierne uno a cui andare"
+# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
+"Go ~b~ack" = "Torna ~i~ndietro"
+# navigator/widgets/editor/edit_window/edit_window.nml:401
+"Back to where the last definition or reference was gone to from" = "Torna al punto da cui si è andati all'ultima definizione o riferimento"
+# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
+"Symbol ~i~nfo" = "Info ~s~imbolo"
+# navigator/widgets/editor/edit_window/edit_window.nml:403
+"What the language server says about the name at the cursor" = "Ciò che il language server dice del nome sotto il cursore"
+# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
+"~C~omplete" = "C~o~mpleta"
+# navigator/widgets/editor/edit_window/edit_window.nml:406
+"The names the language server offers for what is being typed" = "I nomi che il language server propone per ciò che si sta scrivendo"
+# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
+"Para~m~eter info" = "Info ~p~arametri"
+# navigator/widgets/editor/edit_window/edit_window.nml:408
+"The signature of the call the cursor is in, its current parameter set apart" = "La firma della chiamata in cui si trova il cursore, con il parametro corrente messo in evidenza"
+# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
+"~F~ormat" = "Forma~t~ta"
+# navigator/widgets/editor/edit_window/edit_window.nml:411
+"Lay the text out as the language server does; with a block marked, its lines" = "Impagina il testo come fa il language server; con un blocco segnato, le sue righe"
+# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
+"Re~n~ame..." = "Ri~n~omina..."
+# navigator/widgets/editor/edit_window/edit_window.nml:413
+"Rename the name at the cursor everywhere it is used, in every file" = "Rinomina il nome sotto il cursore ovunque sia usato, in ogni file"
+# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
+"~A~ctions..." = "~A~zioni..."
+# navigator/widgets/editor/edit_window/edit_window.nml:415
+"What the language server offers to do here: fix a problem, tidy the imports" = "Ciò che il language server propone di fare qui: correggere un problema, riordinare gli import"
+# navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "~P~aragrafo"
-# navigator/widgets/editor/edit_window/edit_window.nml:416, navigator/widgets/editor/edit_window/edit_window.nml:428
-"~J~ustify" = "~G~iustifica"
-# navigator/widgets/editor/edit_window/edit_window.nml:417
-"Justify the block's paragraph to both margins" = "Giustifica il paragrafo del blocco su entrambi i margini"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
+"~J~ustify" = "~G~iustifica"
+# navigator/widgets/editor/edit_window/edit_window.nml:419
+"Justify the block's paragraph to both margins" = "Giustifica il paragrafo del blocco su entrambi i margini"
+# navigator/widgets/editor/edit_window/edit_window.nml:420, navigator/widgets/editor/edit_window/edit_window.nml:432
 "~R~ight" = "A ~d~estra"
-# navigator/widgets/editor/edit_window/edit_window.nml:419, navigator/widgets/editor/edit_window/edit_window.nml:432
+# navigator/widgets/editor/edit_window/edit_window.nml:421, navigator/widgets/editor/edit_window/edit_window.nml:434
 "~L~eft" = "A ~s~inistra"
-# navigator/widgets/editor/edit_window/edit_window.nml:420, navigator/widgets/editor/edit_window/edit_window.nml:434
+# navigator/widgets/editor/edit_window/edit_window.nml:422, navigator/widgets/editor/edit_window/edit_window.nml:436
 "~C~enter" = "~C~entra"
-# navigator/widgets/editor/edit_window/edit_window.nml:425
-"Current li~n~e" = "~R~iga corrente"
 # navigator/widgets/editor/edit_window/edit_window.nml:427
-"Format the cursor's line alone" = "Formatta solo la riga del cursore"
+"Current li~n~e" = "~R~iga corrente"
 # navigator/widgets/editor/edit_window/edit_window.nml:429
-"Justify the cursor's line to both margins" = "Giustifica la riga del cursore su entrambi i margini"
+"Format the cursor's line alone" = "Formatta solo la riga del cursore"
 # navigator/widgets/editor/edit_window/edit_window.nml:431
-"Put the cursor's line against the right margin" = "Allinea la riga del cursore al margine destro"
+"Justify the cursor's line to both margins" = "Giustifica la riga del cursore su entrambi i margini"
 # navigator/widgets/editor/edit_window/edit_window.nml:433
-"Put the cursor's line at the left margin" = "Allinea la riga del cursore al margine sinistro"
+"Put the cursor's line against the right margin" = "Allinea la riga del cursore al margine destro"
 # navigator/widgets/editor/edit_window/edit_window.nml:435
-"Center the cursor's line between the margins" = "Centra la riga del cursore tra i margini"
+"Put the cursor's line at the left margin" = "Allinea la riga del cursore al margine sinistro"
 # navigator/widgets/editor/edit_window/edit_window.nml:437
+"Center the cursor's line between the margins" = "Centra la riga del cursore tra i margini"
+# navigator/widgets/editor/edit_window/edit_window.nml:439
 "~M~argins..." = "~M~argini..."
-# navigator/widgets/editor/edit_window/edit_window.nml:438, navigator/widgets/editor/edit_window/edit_window.nml:487, navigator/widgets/editor/edit_window/edit_window.nml:492 ...
+# navigator/widgets/editor/edit_window/edit_window.nml:440, navigator/widgets/editor/edit_window/edit_window.nml:489, navigator/widgets/editor/edit_window/edit_window.nml:494 ...
 "~B~lock" = "~B~locco"
-# navigator/widgets/editor/edit_window/edit_window.nml:443
-"Mar~k~ start" = "Segna ~i~nizio"
-# navigator/widgets/editor/edit_window/edit_window.nml:444
-"Begin the block at the cursor" = "Inizia il blocco al cursore"
 # navigator/widgets/editor/edit_window/edit_window.nml:445
-"Mark ~e~nd" = "Segna ~f~ine"
+"Mar~k~ start" = "Segna ~i~nizio"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"End the block at the cursor" = "Termina il blocco al cursore"
+"Begin the block at the cursor" = "Inizia il blocco al cursore"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Mark ~w~ord" = "Segna ~p~arola"
+"Mark ~e~nd" = "Segna ~f~ine"
 # navigator/widgets/editor/edit_window/edit_window.nml:448
-"Mark the word at the cursor as the block" = "Segna come blocco la parola al cursore"
+"End the block at the cursor" = "Termina il blocco al cursore"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Mark li~n~e" = "Segna ri~g~a"
+"Mark ~w~ord" = "Segna ~p~arola"
 # navigator/widgets/editor/edit_window/edit_window.nml:450
-"Mark the cursor's line as the block" = "Segna come blocco la riga del cursore"
+"Mark the word at the cursor as the block" = "Segna come blocco la parola al cursore"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"Mark li~n~e" = "Segna ri~g~a"
 # navigator/widgets/editor/edit_window/edit_window.nml:452
-"~G~o to block start" = "~V~ai a inizio blocco"
-# navigator/widgets/editor/edit_window/edit_window.nml:453
-"Take the cursor to where the block begins" = "Porta il cursore dove inizia il blocco"
+"Mark the cursor's line as the block" = "Segna come blocco la riga del cursore"
 # navigator/widgets/editor/edit_window/edit_window.nml:454
-"Go to block en~d~" = "Vai a fin~e~ blocco"
+"~G~o to block start" = "~V~ai a inizio blocco"
 # navigator/widgets/editor/edit_window/edit_window.nml:455
-"Take the cursor to where the block ends" = "Porta il cursore dove finisce il blocco"
+"Take the cursor to where the block begins" = "Porta il cursore dove inizia il blocco"
+# navigator/widgets/editor/edit_window/edit_window.nml:456
+"Go to block en~d~" = "Vai a fin~e~ blocco"
 # navigator/widgets/editor/edit_window/edit_window.nml:457
-"~M~ove" = "~S~posta"
+"Take the cursor to where the block ends" = "Porta il cursore dove finisce il blocco"
 # navigator/widgets/editor/edit_window/edit_window.nml:459
+"~M~ove" = "~S~posta"
+# navigator/widgets/editor/edit_window/edit_window.nml:461
 "~I~ndent" = "~R~ientra"
-# navigator/widgets/editor/edit_window/edit_window.nml:460
-"~U~nindent" = "Ri~d~uci rientro"
 # navigator/widgets/editor/edit_window/edit_window.nml:462
+"~U~nindent" = "Ri~d~uci rientro"
+# navigator/widgets/editor/edit_window/edit_window.nml:464
 "~H~ide/show block" = "~N~ascondi/mostra blocco"
-# navigator/widgets/editor/edit_window/edit_window.nml:463
-"Hide the marked block, or show it again" = "Nasconde il blocco segnato o lo mostra di nuovo"
 # navigator/widgets/editor/edit_window/edit_window.nml:465
-"U~p~percase" = "~M~aiuscole"
-# navigator/widgets/editor/edit_window/edit_window.nml:466, navigator/widgets/editor/edit_window/edit_window.nml:488
-"~L~owercase" = "Min~u~scole"
+"Hide the marked block, or show it again" = "Nasconde il blocco segnato o lo mostra di nuovo"
 # navigator/widgets/editor/edit_window/edit_window.nml:467
-"Capi~t~alize" = "Inizia~l~i maiuscole"
+"U~p~percase" = "~M~aiuscole"
+# navigator/widgets/editor/edit_window/edit_window.nml:468, navigator/widgets/editor/edit_window/edit_window.nml:490
+"~L~owercase" = "Min~u~scole"
 # navigator/widgets/editor/edit_window/edit_window.nml:469
+"Capi~t~alize" = "Inizia~l~i maiuscole"
+# navigator/widgets/editor/edit_window/edit_window.nml:471
 "~S~ort" = "~O~rdina"
-# navigator/widgets/editor/edit_window/edit_window.nml:470
-"Sort the lines by the column block" = "Ordina le righe secondo il blocco verticale"
 # navigator/widgets/editor/edit_window/edit_window.nml:472
-"C~a~lculate sum" = "C~a~lcola somma"
-# navigator/widgets/editor/edit_window/edit_window.nml:473
-"Add up the column block's numbers; the sum goes to the clipboard" = "Somma i numeri del blocco verticale; il totale va negli appunti"
+"Sort the lines by the column block" = "Ordina le righe secondo il blocco verticale"
 # navigator/widgets/editor/edit_window/edit_window.nml:474
-"~M~isc" = "~V~arie"
+"C~a~lculate sum" = "C~a~lcola somma"
+# navigator/widgets/editor/edit_window/edit_window.nml:475
+"Add up the column block's numbers; the sum goes to the clipboard" = "Somma i numeri del blocco verticale; il totale va negli appunti"
 # navigator/widgets/editor/edit_window/edit_window.nml:476
-"Insert ~d~ate" = "Inserisci ~d~ata"
-# navigator/widgets/editor/edit_window/edit_window.nml:477
-"Insert ~t~ime" = "Inserisci ~o~ra"
+"~M~isc" = "~V~arie"
 # navigator/widgets/editor/edit_window/edit_window.nml:478
-"Du~p~licate line" = "Du~p~lica riga"
-# navigator/widgets/editor/edit_window/edit_window.nml:479, navigator/widgets/shell/main_menu/main_menu.nml:377
-"Character ta~b~le" = "Ta~b~ella caratteri"
+"Insert ~d~ate" = "Inserisci ~d~ata"
+# navigator/widgets/editor/edit_window/edit_window.nml:479
+"Insert ~t~ime" = "Inserisci ~o~ra"
 # navigator/widgets/editor/edit_window/edit_window.nml:480
+"Du~p~licate line" = "Du~p~lica riga"
+# navigator/widgets/editor/edit_window/edit_window.nml:481, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "Ta~b~ella caratteri"
+# navigator/widgets/editor/edit_window/edit_window.nml:482
 "Line Dra~w~ing" = "Disegno ~l~inee"
-# navigator/widgets/editor/edit_window/edit_window.nml:481
-"Draw lines with the arrow keys: off, single, double" = "Disegna linee con le frecce: no, singole, doppie"
 # navigator/widgets/editor/edit_window/edit_window.nml:483
+"Draw lines with the arrow keys: off, single, double" = "Disegna linee con le frecce: no, singole, doppie"
+# navigator/widgets/editor/edit_window/edit_window.nml:485
 "~U~ppercase" = "~M~aiuscole"
-# navigator/widgets/editor/edit_window/edit_window.nml:485, navigator/widgets/editor/edit_window/edit_window.nml:490, navigator/widgets/editor/edit_window/edit_window.nml:495
+# navigator/widgets/editor/edit_window/edit_window.nml:487, navigator/widgets/editor/edit_window/edit_window.nml:492, navigator/widgets/editor/edit_window/edit_window.nml:497
 "~W~ord" = "~P~arola"
-# navigator/widgets/editor/edit_window/edit_window.nml:486, navigator/widgets/editor/edit_window/edit_window.nml:491, navigator/widgets/editor/edit_window/edit_window.nml:496
+# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/edit_window/edit_window.nml:493, navigator/widgets/editor/edit_window/edit_window.nml:498
 "~L~ine" = "~R~iga"
-# navigator/widgets/editor/edit_window/edit_window.nml:493, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:495, navigator/widgets/editor/file_editor/mouse.py:114
 "~C~apitalize" = "~I~niziali maiuscole"
-# navigator/widgets/editor/edit_window/edit_window.nml:498
-"Optio~n~s" = "Op~z~ioni"
 # navigator/widgets/editor/edit_window/edit_window.nml:500
-"~B~ackspace indents" = "~B~ackspace rientra"
-# navigator/widgets/editor/edit_window/edit_window.nml:501
-"Backspace at a line's start goes back to an indent above" = "Backspace a inizio riga torna a un rientro superiore"
+"Optio~n~s" = "Op~z~ioni"
 # navigator/widgets/editor/edit_window/edit_window.nml:502
-"AutoB~r~ackets" = "Pa~r~entesi auto"
+"~B~ackspace indents" = "~B~ackspace rientra"
 # navigator/widgets/editor/edit_window/edit_window.nml:503
-"Auto~i~ndent" = "R~i~entro auto"
+"Backspace at a line's start goes back to an indent above" = "Backspace a inizio riga torna a un rientro superiore"
 # navigator/widgets/editor/edit_window/edit_window.nml:504
-"~A~uto wrap" = "~A~ capo auto"
-# navigator/widgets/editor/edit_window/edit_window.nml:505, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "~G~iustifica a capo"
+"AutoB~r~ackets" = "Pa~r~entesi auto"
+# navigator/widgets/editor/edit_window/edit_window.nml:505
+"Auto~i~ndent" = "R~i~entro auto"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
-"Widen a wrapped line to the margin" = "Allarga fino al margine una riga andata a capo"
+"~A~uto wrap" = "~A~ capo auto"
 # navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "Blocchi ~v~erticali"
+"~J~ustify on wrap" = "~G~iustifica a capo"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
-"Mark column blocks instead of line ones" = "Segna blocchi verticali invece che di righe"
+"Widen a wrapped line to the margin" = "Allarga fino al margine una riga andata a capo"
 # navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "Riem~p~imento ottimale"
+"~V~ertical blocks" = "Blocchi ~v~erticali"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
-"Write blanks as tabs where they reach a tab stop" = "Scrive gli spazi come tabulazioni dove arrivano a un punto di tabulazione"
+"Mark column blocks instead of line ones" = "Segna blocchi verticali invece che di righe"
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "Riem~p~imento ottimale"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
+"Write blanks as tabs where they reach a tab stop" = "Scrive gli spazi come tabulazioni dove arrivano a un punto di tabulazione"
+# navigator/widgets/editor/edit_window/edit_window.nml:514
 "~T~ab characters" = "Caratteri ~t~ab"
-# navigator/widgets/editor/edit_window/edit_window.nml:513
-"Tab types tab characters, not spaces" = "Tab inserisce caratteri di tabulazione, non spazi"
 # navigator/widgets/editor/edit_window/edit_window.nml:515
+"Tab types tab characters, not spaces" = "Tab inserisce caratteri di tabulazione, non spazi"
+# navigator/widgets/editor/edit_window/edit_window.nml:517
 "Soft ~w~rap" = "A ~c~apo visivo"
-# navigator/widgets/editor/edit_window/edit_window.nml:516
-"Show long lines wrapped at the edge, the text unchanged" = "Mostra le righe lunghe a capo sul bordo, senza cambiare il testo"
 # navigator/widgets/editor/edit_window/edit_window.nml:518
+"Show long lines wrapped at the edge, the text unchanged" = "Mostra le righe lunghe a capo sul bordo, senza cambiare il testo"
+# navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "Anteprima a~f~fiancata"
-# navigator/widgets/editor/edit_window/edit_window.nml:519, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
 "Show a Markdown or HTML text rendered beside itself" = "Mostra un testo Markdown o HTML reso accanto a sé"
-# navigator/widgets/editor/edit_window/edit_window.nml:521
+# navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "~N~umeri di riga"
-# navigator/widgets/editor/edit_window/edit_window.nml:522
-"Number the lines in a gutter beside the text" = "Numera le righe in una colonna accanto al testo"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
-"Lan~g~uage server" = "Lang~u~age server"
-# navigator/widgets/editor/edit_window/edit_window.nml:525
-"Open the text on the language server lsp.ini names for it" = "Apre il testo sul language server che lsp.ini indica per esso"
+"Number the lines in a gutter beside the text" = "Numera le righe in una colonna accanto al testo"
 # navigator/widgets/editor/edit_window/edit_window.nml:526
-"Current ~l~ine highlight" = "~E~videnzia riga corrente"
+"Lan~g~uage server" = "Lang~u~age server"
 # navigator/widgets/editor/edit_window/edit_window.nml:527
-"Current ~c~olumn highlight" = "Evidenzia co~l~onna corrente"
+"Open the text on the language server lsp.ini names for it" = "Apre il testo sul language server che lsp.ini indica per esso"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
-"Syntax ~h~ighlight" = "Evidenzia ~s~intassi"
+"Current ~l~ine highlight" = "~E~videnzia riga corrente"
+# navigator/widgets/editor/edit_window/edit_window.nml:529
+"Current ~c~olumn highlight" = "Evidenzia co~l~onna corrente"
 # navigator/widgets/editor/edit_window/edit_window.nml:530
+"Syntax ~h~ighlight" = "Evidenzia ~s~intassi"
+# navigator/widgets/editor/edit_window/edit_window.nml:532
 "Show hi~d~den characters" = "~M~ostra caratteri nascosti"
-# navigator/widgets/editor/edit_window/edit_window.nml:535
+# navigator/widgets/editor/edit_window/edit_window.nml:537
 "File t~y~pe" = "Tipo di fi~l~e"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Sostituisci"
@@ -4221,7 +4221,7 @@ flag = "IT"
 "Only for Markdown and HTML files" = "Solo per file Markdown e HTML"
 # navigator/widgets/editor/edit_window/edit_window.py:1310
 "Untitled" = "Senza nome"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:876
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "Nessun blocco segnato"
 # navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "Copia blocco in"
@@ -4279,37 +4279,37 @@ flag = "IT"
 "macros.ini has no macro for this file" = "macros.ini non ha macro per questo file"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "Non è un comando dell'editor: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:905
+# navigator/widgets/editor/file_editor/file_editor.py:906
 "Not with soft wrap" = "Non con l'a capo visivo"
-# navigator/widgets/editor/file_editor/file_editor.py:907
+# navigator/widgets/editor/file_editor/file_editor.py:908
 "Not with column blocks" = "Non con i blocchi verticali"
-# navigator/widgets/editor/file_editor/file_editor.py:787
+# navigator/widgets/editor/file_editor/file_editor.py:788
 "no file name" = "nessun nome di file"
-# navigator/widgets/editor/file_editor/file_editor.py:879, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:880, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "Niente da annullare"
-# navigator/widgets/editor/file_editor/file_editor.py:882
+# navigator/widgets/editor/file_editor/file_editor.py:883
 "Nothing to redo" = "Niente da ripetere"
-# navigator/widgets/editor/file_editor/file_editor.py:895
+# navigator/widgets/editor/file_editor/file_editor.py:896
 "The clipboard is empty" = "Gli appunti sono vuoti"
-# navigator/widgets/editor/file_editor/file_editor.py:902
+# navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Il testo è vuoto"
-# navigator/widgets/editor/file_editor/file_editor.py:913
+# navigator/widgets/editor/file_editor/file_editor.py:914
 "The language server has reported no problems" = "Il language server non ha segnalato problemi"
-# navigator/widgets/editor/file_editor/file_editor.py:916
+# navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Il formato riga funziona sui blocchi di righe"
-# navigator/widgets/editor/file_editor/file_editor.py:1137
-"Line and column: a click goes to a line" = "Riga e colonna: un clic va a una riga"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
-"The character's code: a click opens the character table" = "Il codice del carattere: un clic apre la tabella caratteri"
+"Line and column: a click goes to a line" = "Riga e colonna: un clic va a una riga"
 # navigator/widgets/editor/file_editor/file_editor.py:1139
-"Vertical blocks: a click makes them stream blocks" = "Blocchi verticali: un clic li rende blocchi di flusso"
+"The character's code: a click opens the character table" = "Il codice del carattere: un clic apre la tabella caratteri"
 # navigator/widgets/editor/file_editor/file_editor.py:1140
+"Vertical blocks: a click makes them stream blocks" = "Blocchi verticali: un clic li rende blocchi di flusso"
+# navigator/widgets/editor/file_editor/file_editor.py:1141
 "Stream blocks: a click makes them vertical" = "Blocchi di flusso: un clic li rende verticali"
-# navigator/widgets/editor/file_editor/file_editor.py:1195
+# navigator/widgets/editor/file_editor/file_editor.py:1196
 "Line endings: a click makes them the next kind, a right click offers them all" = "Fine riga: un clic passa al tipo successivo, il clic destro li offre tutti"
-# navigator/widgets/editor/file_editor/file_editor.py:1197
+# navigator/widgets/editor/file_editor/file_editor.py:1198
 "Encoding: a click reopens or saves the text in another" = "Codifica: un clic riapre o salva il testo in un'altra"
-# navigator/widgets/editor/file_editor/file_editor.py:886
+# navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "Il segnalibro {n} non è impostato"
 # navigator/widgets/editor/file_editor/language.py:114
 "The language server {name} could not be started: {why}" = "Impossibile avviare il language server {name}: {why}"
@@ -4317,19 +4317,21 @@ flag = "IT"
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Il testo ha caratteri che {encoding} non può scrivere, quindi non ha byte da rileggere."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Il testo non si legge come {encoding}."
-# navigator/widgets/editor/file_editor/mouse.py:76
+# navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "~V~ai alla riga..."
-# navigator/widgets/editor/file_editor/mouse.py:78
+# navigator/widgets/editor/file_editor/mouse.py:92
+"Language server t~o~ols" = "Str~u~menti del language server"
+# navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "~R~ientra blocco"
-# navigator/widgets/editor/file_editor/mouse.py:79
+# navigator/widgets/editor/file_editor/mouse.py:110
 "U~n~indent block" = "Ri~d~uci rientro blocco"
-# navigator/widgets/editor/file_editor/mouse.py:80
+# navigator/widgets/editor/file_editor/mouse.py:111
 "Change ca~s~e" = "~M~aiuscole/minuscole"
-# navigator/widgets/editor/file_editor/mouse.py:81
+# navigator/widgets/editor/file_editor/mouse.py:112
 "~U~pper case" = "~M~aiuscole"
-# navigator/widgets/editor/file_editor/mouse.py:82
+# navigator/widgets/editor/file_editor/mouse.py:113
 "~L~ower case" = "Mi~n~uscole"
-# navigator/widgets/editor/file_editor/mouse.py:85
+# navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "~S~alva"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "Alcune modifiche non sono state fatte: file da creare, rinominare o eliminare"
@@ -7045,3 +7047,7 @@ flag = "IT"
 "Words added to every Remote shell's ssh command, before a connection's own" = "Parole aggiunte a ogni comando ssh della shell remota, prima di quelle della connessione"
 # navigator/settings.py
 "Seconds between looks at a server's directory for Auto refresh; 0 never" = "Secondi tra i controlli della directory di un server per l'aggiornamento automatico; 0 mai"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"~L~anguage server" = "~L~anguage server"

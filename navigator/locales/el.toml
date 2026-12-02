@@ -91,9 +91,9 @@ flag = "GR"
 "~E~ditor" = "~Ε~πεξεργ."
 # navigator/widgets/editor/edit_window/edit_window.nml:265
 "Editing, the file, search, paragraphs and blocks" = "Επεξεργασία, το αρχείο, αναζήτηση, παράγραφοι και μπλοκ"
-# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:63
+# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:75
 "~U~ndo" = "~Α~ναίρεση"
-# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:64
+# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:76
 "R~e~do" = "Ακύρωση α~ν~αίρεσης"
 # navigator/widgets/editor/edit_window/edit_window.nml:276
 "C~o~py to..." = "Αντιγραφή ~σ~ε..."
@@ -107,9 +107,9 @@ flag = "GR"
 "Delete the selection without copying it to the clipboard" = "Διαγραφή της επιλογής χωρίς αντιγραφή στο πρόχειρο"
 # navigator/widgets/editor/edit_window/edit_window.nml:290
 "Delete a line, a word or the rest of the line" = "Διαγραφή γραμμής, λέξης ή του υπόλοιπου της γραμμής"
-# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:70
+# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:82
 "~D~elete line" = "Διαγραφή ~γ~ραμμής"
-# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:71
+# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:83
 "Delete ~w~ord left" = "Διαγραφή λέξης ~α~ριστερά"
 # navigator/widgets/editor/edit_window/edit_window.nml:293
 "Delete word ri~g~ht" = "Διαγραφή λέξης ~δ~εξιά"
@@ -155,9 +155,9 @@ flag = "GR"
 "Search as you type, in a bar over the text" = "Αναζήτηση κατά την πληκτρολόγηση, σε μια γραμμή πάνω από το κείμενο"
 # navigator/widgets/editor/edit_window/edit_window.nml:327
 "Replace b~a~r" = "~Γ~ραμμή αντικατάστασης"
-# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
+# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:86
 "~F~ind..." = "Ανα~ζ~ήτηση..."
-# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:75
+# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:87
 "~R~eplace..." = "Α~ν~τικατάσταση..."
 # navigator/widgets/editor/edit_window/edit_window.nml:331
 "~S~earch again" = "Αναζήτηση ~ξ~ανά"
@@ -169,269 +169,269 @@ flag = "GR"
 "~M~atching bracket" = "Αν~τ~ίστοιχη παρένθεση"
 # navigator/widgets/editor/edit_window/edit_window.nml:336
 "Jump to the bracket that pairs with the one at the cursor" = "Μετάβαση στην παρένθεση που ταιριάζει με αυτή του δρομέα"
-# navigator/widgets/editor/edit_window/edit_window.nml:339
-"~L~anguage server" = "~Δ~ιακομιστής γλώσσας"
 # navigator/widgets/editor/edit_window/edit_window.nml:341
-"Ne~x~t problem" = "~Ε~πόμενο πρόβλημα"
-# navigator/widgets/editor/edit_window/edit_window.nml:342
-"Go to the next thing the language server reported" = "Μετάβαση στο επόμενο που ανέφερε ο διακομιστής γλώσσας"
-# navigator/widgets/editor/edit_window/edit_window.nml:343
-"~P~revious problem" = "Π~ρ~οηγούμενο πρόβλημα"
-# navigator/widgets/editor/edit_window/edit_window.nml:344
-"Go to the thing the language server reported before the cursor" = "Μετάβαση σε ό,τι ανέφερε ο διακομιστής γλώσσας πριν από τον δρομέα"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Probl~e~ms..." = "Προ~β~λήματα..."
-# navigator/widgets/editor/edit_window/edit_window.nml:346
-"Everything the language server reported, to choose one to go to" = "Όλα όσα ανέφερε ο διακομιστής γλώσσας, για να επιλέξετε πού θα μεταβείτε"
-# navigator/widgets/editor/edit_window/edit_window.nml:348
-"Go to ~d~efinition" = "Μετάβαση στον ~ο~ρισμό"
-# navigator/widgets/editor/edit_window/edit_window.nml:349
-"Go to where the name at the cursor is defined" = "Μετάβαση εκεί όπου ορίζεται το όνομα στη θέση του δρομέα"
-# navigator/widgets/editor/edit_window/edit_window.nml:350
-"Find ~r~eferences..." = "Εύρεση ~α~ναφορών..."
-# navigator/widgets/editor/edit_window/edit_window.nml:351
-"Every place the name at the cursor is used, to choose one to go to" = "Κάθε σημείο όπου χρησιμοποιείται το όνομα στη θέση του δρομέα, για να επιλέξετε σε ποιο θα μεταβείτε"
-# navigator/widgets/editor/edit_window/edit_window.nml:352
-"Go ~b~ack" = "~Π~ίσω"
-# navigator/widgets/editor/edit_window/edit_window.nml:353
-"Back to where the last definition or reference was gone to from" = "Πίσω εκεί από όπου έγινε η μετάβαση στον τελευταίο ορισμό ή την τελευταία αναφορά"
-# navigator/widgets/editor/edit_window/edit_window.nml:354
-"Symbol ~i~nfo" = "Πληροφορίες ~σ~υμβόλου"
-# navigator/widgets/editor/edit_window/edit_window.nml:355
-"What the language server says about the name at the cursor" = "Τι λέει ο διακομιστής γλώσσας για το όνομα στη θέση του δρομέα"
-# navigator/widgets/editor/edit_window/edit_window.nml:357
-"~C~omplete" = "Συμπ~λ~ήρωση"
-# navigator/widgets/editor/edit_window/edit_window.nml:358
-"The names the language server offers for what is being typed" = "Τα ονόματα που προτείνει ο διακομιστής γλώσσας για ό,τι πληκτρολογείται"
-# navigator/widgets/editor/edit_window/edit_window.nml:359
-"Para~m~eter info" = "Πληροφορίες παρα~μ~έτρων"
-# navigator/widgets/editor/edit_window/edit_window.nml:360
-"The signature of the call the cursor is in, its current parameter set apart" = "Η υπογραφή της κλήσης στην οποία βρίσκεται ο δρομέας, με την τρέχουσα παράμετρο ξεχωριστά"
-# navigator/widgets/editor/edit_window/edit_window.nml:362
-"~F~ormat" = "Μορ~φ~οποίηση"
-# navigator/widgets/editor/edit_window/edit_window.nml:363
-"Lay the text out as the language server does; with a block marked, its lines" = "Διάταξη του κειμένου όπως το κάνει ο διακομιστής γλώσσας· με επισημασμένο μπλοκ, οι γραμμές του"
-# navigator/widgets/editor/edit_window/edit_window.nml:364
-"Re~n~ame..." = "Με~τ~ονομασία..."
-# navigator/widgets/editor/edit_window/edit_window.nml:365
-"Rename the name at the cursor everywhere it is used, in every file" = "Μετονομασία του ονόματος στη θέση του δρομέα παντού όπου χρησιμοποιείται, σε κάθε αρχείο"
-# navigator/widgets/editor/edit_window/edit_window.nml:366
-"~A~ctions..." = "Ε~ν~έργειες..."
-# navigator/widgets/editor/edit_window/edit_window.nml:367
-"What the language server offers to do here: fix a problem, tidy the imports" = "Τι προσφέρεται να κάνει εδώ ο διακομιστής γλώσσας: διόρθωση ενός προβλήματος, τακτοποίηση των εισαγωγών"
-# navigator/widgets/editor/edit_window/edit_window.nml:372
 "Pla~c~e marker" = "Τοποθέτηση ~σ~ημαδιού"
-# navigator/widgets/editor/edit_window/edit_window.nml:374
+# navigator/widgets/editor/edit_window/edit_window.nml:343
 "Keep the cursor's place as one of nine markers" = "Απομνημόνευση της θέσης του δρομέα ως ένα από εννέα σημάδια"
-# navigator/widgets/editor/edit_window/edit_window.nml:375, navigator/widgets/editor/edit_window/edit_window.nml:396
+# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
 "Marker ~1~" = "Σημάδι ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:376
+# navigator/widgets/editor/edit_window/edit_window.nml:345
 "Keep the cursor's place as marker 1" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:377, navigator/widgets/editor/edit_window/edit_window.nml:398
+# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
 "Marker ~2~" = "Σημάδι ~2~"
-# navigator/widgets/editor/edit_window/edit_window.nml:378
+# navigator/widgets/editor/edit_window/edit_window.nml:347
 "Keep the cursor's place as marker 2" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:379, navigator/widgets/editor/edit_window/edit_window.nml:400
+# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
 "Marker ~3~" = "Σημάδι ~3~"
-# navigator/widgets/editor/edit_window/edit_window.nml:380
+# navigator/widgets/editor/edit_window/edit_window.nml:349
 "Keep the cursor's place as marker 3" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:381, navigator/widgets/editor/edit_window/edit_window.nml:402
+# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
 "Marker ~4~" = "Σημάδι ~4~"
-# navigator/widgets/editor/edit_window/edit_window.nml:382
+# navigator/widgets/editor/edit_window/edit_window.nml:351
 "Keep the cursor's place as marker 4" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:383, navigator/widgets/editor/edit_window/edit_window.nml:404
+# navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
 "Marker ~5~" = "Σημάδι ~5~"
-# navigator/widgets/editor/edit_window/edit_window.nml:384
+# navigator/widgets/editor/edit_window/edit_window.nml:353
 "Keep the cursor's place as marker 5" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:406
+# navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
 "Marker ~6~" = "Σημάδι ~6~"
-# navigator/widgets/editor/edit_window/edit_window.nml:386
+# navigator/widgets/editor/edit_window/edit_window.nml:355
 "Keep the cursor's place as marker 6" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:408
+# navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
 "Marker ~7~" = "Σημάδι ~7~"
-# navigator/widgets/editor/edit_window/edit_window.nml:388
+# navigator/widgets/editor/edit_window/edit_window.nml:357
 "Keep the cursor's place as marker 7" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:410
+# navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
 "Marker ~8~" = "Σημάδι ~8~"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
+# navigator/widgets/editor/edit_window/edit_window.nml:359
 "Keep the cursor's place as marker 8" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/edit_window/edit_window.nml:412
+# navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
 "Marker ~9~" = "Σημάδι ~9~"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
+# navigator/widgets/editor/edit_window/edit_window.nml:361
 "Keep the cursor's place as marker 9" = "Απομνημόνευση της θέσης του δρομέα ως σημάδι 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:393
+# navigator/widgets/editor/edit_window/edit_window.nml:362
 "G~o~ to marker" = "Μετάβαση σε σ~η~μάδι"
-# navigator/widgets/editor/edit_window/edit_window.nml:395
+# navigator/widgets/editor/edit_window/edit_window.nml:364
 "Take the cursor back to a place kept as a marker" = "Επιστροφή του δρομέα σε θέση που απομνημονεύτηκε ως σημάδι"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
+# navigator/widgets/editor/edit_window/edit_window.nml:366
 "Take the cursor back to marker 1" = "Επιστροφή του δρομέα στο σημάδι 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:399
+# navigator/widgets/editor/edit_window/edit_window.nml:368
 "Take the cursor back to marker 2" = "Επιστροφή του δρομέα στο σημάδι 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
+# navigator/widgets/editor/edit_window/edit_window.nml:370
 "Take the cursor back to marker 3" = "Επιστροφή του δρομέα στο σημάδι 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
+# navigator/widgets/editor/edit_window/edit_window.nml:372
 "Take the cursor back to marker 4" = "Επιστροφή του δρομέα στο σημάδι 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:405
+# navigator/widgets/editor/edit_window/edit_window.nml:374
 "Take the cursor back to marker 5" = "Επιστροφή του δρομέα στο σημάδι 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:407
+# navigator/widgets/editor/edit_window/edit_window.nml:376
 "Take the cursor back to marker 6" = "Επιστροφή του δρομέα στο σημάδι 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:409
+# navigator/widgets/editor/edit_window/edit_window.nml:378
 "Take the cursor back to marker 7" = "Επιστροφή του δρομέα στο σημάδι 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
+# navigator/widgets/editor/edit_window/edit_window.nml:380
 "Take the cursor back to marker 8" = "Επιστροφή του δρομέα στο σημάδι 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:413
+# navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Επιστροφή του δρομέα στο σημάδι 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:414
+# navigator/widgets/editor/edit_window/edit_window.nml:387
+"Language ser~v~er" = "Δια~κ~ομιστής γλώσσας"
+# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
+"Ne~x~t problem" = "~Ε~πόμενο πρόβλημα"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Go to the next thing the language server reported" = "Μετάβαση στο επόμενο που ανέφερε ο διακομιστής γλώσσας"
+# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
+"~P~revious problem" = "Π~ρ~οηγούμενο πρόβλημα"
+# navigator/widgets/editor/edit_window/edit_window.nml:392
+"Go to the thing the language server reported before the cursor" = "Μετάβαση σε ό,τι ανέφερε ο διακομιστής γλώσσας πριν από τον δρομέα"
+# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
+"Probl~e~ms..." = "Προ~β~λήματα..."
+# navigator/widgets/editor/edit_window/edit_window.nml:394
+"Everything the language server reported, to choose one to go to" = "Όλα όσα ανέφερε ο διακομιστής γλώσσας, για να επιλέξετε πού θα μεταβείτε"
+# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
+"Go to ~d~efinition" = "Μετάβαση στον ~ο~ρισμό"
+# navigator/widgets/editor/edit_window/edit_window.nml:397
+"Go to where the name at the cursor is defined" = "Μετάβαση εκεί όπου ορίζεται το όνομα στη θέση του δρομέα"
+# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
+"Find ~r~eferences..." = "Εύρεση ~α~ναφορών..."
+# navigator/widgets/editor/edit_window/edit_window.nml:399
+"Every place the name at the cursor is used, to choose one to go to" = "Κάθε σημείο όπου χρησιμοποιείται το όνομα στη θέση του δρομέα, για να επιλέξετε σε ποιο θα μεταβείτε"
+# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
+"Go ~b~ack" = "~Π~ίσω"
+# navigator/widgets/editor/edit_window/edit_window.nml:401
+"Back to where the last definition or reference was gone to from" = "Πίσω εκεί από όπου έγινε η μετάβαση στον τελευταίο ορισμό ή την τελευταία αναφορά"
+# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
+"Symbol ~i~nfo" = "Πληροφορίες ~σ~υμβόλου"
+# navigator/widgets/editor/edit_window/edit_window.nml:403
+"What the language server says about the name at the cursor" = "Τι λέει ο διακομιστής γλώσσας για το όνομα στη θέση του δρομέα"
+# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
+"~C~omplete" = "Συμπ~λ~ήρωση"
+# navigator/widgets/editor/edit_window/edit_window.nml:406
+"The names the language server offers for what is being typed" = "Τα ονόματα που προτείνει ο διακομιστής γλώσσας για ό,τι πληκτρολογείται"
+# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
+"Para~m~eter info" = "Πληροφορίες παρα~μ~έτρων"
+# navigator/widgets/editor/edit_window/edit_window.nml:408
+"The signature of the call the cursor is in, its current parameter set apart" = "Η υπογραφή της κλήσης στην οποία βρίσκεται ο δρομέας, με την τρέχουσα παράμετρο ξεχωριστά"
+# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
+"~F~ormat" = "Μορ~φ~οποίηση"
+# navigator/widgets/editor/edit_window/edit_window.nml:411
+"Lay the text out as the language server does; with a block marked, its lines" = "Διάταξη του κειμένου όπως το κάνει ο διακομιστής γλώσσας· με επισημασμένο μπλοκ, οι γραμμές του"
+# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
+"Re~n~ame..." = "Με~τ~ονομασία..."
+# navigator/widgets/editor/edit_window/edit_window.nml:413
+"Rename the name at the cursor everywhere it is used, in every file" = "Μετονομασία του ονόματος στη θέση του δρομέα παντού όπου χρησιμοποιείται, σε κάθε αρχείο"
+# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
+"~A~ctions..." = "Ε~ν~έργειες..."
+# navigator/widgets/editor/edit_window/edit_window.nml:415
+"What the language server offers to do here: fix a problem, tidy the imports" = "Τι προσφέρεται να κάνει εδώ ο διακομιστής γλώσσας: διόρθωση ενός προβλήματος, τακτοποίηση των εισαγωγών"
+# navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "Παρά~γ~ραφος"
-# navigator/widgets/editor/edit_window/edit_window.nml:416, navigator/widgets/editor/edit_window/edit_window.nml:428
-"~J~ustify" = "~Π~λήρης στοίχιση"
-# navigator/widgets/editor/edit_window/edit_window.nml:417
-"Justify the block's paragraph to both margins" = "Πλήρης στοίχιση της παραγράφου του μπλοκ"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
+"~J~ustify" = "~Π~λήρης στοίχιση"
+# navigator/widgets/editor/edit_window/edit_window.nml:419
+"Justify the block's paragraph to both margins" = "Πλήρης στοίχιση της παραγράφου του μπλοκ"
+# navigator/widgets/editor/edit_window/edit_window.nml:420, navigator/widgets/editor/edit_window/edit_window.nml:432
 "~R~ight" = "~Δ~εξιά"
-# navigator/widgets/editor/edit_window/edit_window.nml:419, navigator/widgets/editor/edit_window/edit_window.nml:432
+# navigator/widgets/editor/edit_window/edit_window.nml:421, navigator/widgets/editor/edit_window/edit_window.nml:434
 "~L~eft" = "~Α~ριστερά"
-# navigator/widgets/editor/edit_window/edit_window.nml:420, navigator/widgets/editor/edit_window/edit_window.nml:434
+# navigator/widgets/editor/edit_window/edit_window.nml:422, navigator/widgets/editor/edit_window/edit_window.nml:436
 "~C~enter" = "~Κ~έντρο"
-# navigator/widgets/editor/edit_window/edit_window.nml:425
-"Current li~n~e" = "Τρέχουσα ~γ~ραμμή"
 # navigator/widgets/editor/edit_window/edit_window.nml:427
-"Format the cursor's line alone" = "Μορφοποίηση μόνο της γραμμής του δρομέα"
+"Current li~n~e" = "Τρέχουσα ~γ~ραμμή"
 # navigator/widgets/editor/edit_window/edit_window.nml:429
-"Justify the cursor's line to both margins" = "Πλήρης στοίχιση της γραμμής του δρομέα"
+"Format the cursor's line alone" = "Μορφοποίηση μόνο της γραμμής του δρομέα"
 # navigator/widgets/editor/edit_window/edit_window.nml:431
-"Put the cursor's line against the right margin" = "Μετακίνηση της γραμμής του δρομέα στο δεξί περιθώριο"
+"Justify the cursor's line to both margins" = "Πλήρης στοίχιση της γραμμής του δρομέα"
 # navigator/widgets/editor/edit_window/edit_window.nml:433
-"Put the cursor's line at the left margin" = "Μετακίνηση της γραμμής του δρομέα στο αριστερό περιθώριο"
+"Put the cursor's line against the right margin" = "Μετακίνηση της γραμμής του δρομέα στο δεξί περιθώριο"
 # navigator/widgets/editor/edit_window/edit_window.nml:435
-"Center the cursor's line between the margins" = "Κεντράρισμα της γραμμής του δρομέα ανάμεσα στα περιθώρια"
+"Put the cursor's line at the left margin" = "Μετακίνηση της γραμμής του δρομέα στο αριστερό περιθώριο"
 # navigator/widgets/editor/edit_window/edit_window.nml:437
+"Center the cursor's line between the margins" = "Κεντράρισμα της γραμμής του δρομέα ανάμεσα στα περιθώρια"
+# navigator/widgets/editor/edit_window/edit_window.nml:439
 "~M~argins..." = "Π~ε~ριθώρια..."
-# navigator/widgets/editor/edit_window/edit_window.nml:438, navigator/widgets/editor/edit_window/edit_window.nml:487, navigator/widgets/editor/edit_window/edit_window.nml:492 ...
+# navigator/widgets/editor/edit_window/edit_window.nml:440, navigator/widgets/editor/edit_window/edit_window.nml:489, navigator/widgets/editor/edit_window/edit_window.nml:494 ...
 "~B~lock" = "~Μ~πλοκ"
-# navigator/widgets/editor/edit_window/edit_window.nml:443
-"Mar~k~ start" = "Σήμανση ~α~ρχής"
-# navigator/widgets/editor/edit_window/edit_window.nml:444
-"Begin the block at the cursor" = "Αρχή του μπλοκ στον δρομέα"
 # navigator/widgets/editor/edit_window/edit_window.nml:445
-"Mark ~e~nd" = "Σήμανση ~τ~έλους"
+"Mar~k~ start" = "Σήμανση ~α~ρχής"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"End the block at the cursor" = "Τέλος του μπλοκ στον δρομέα"
+"Begin the block at the cursor" = "Αρχή του μπλοκ στον δρομέα"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Mark ~w~ord" = "Σήμανση ~λ~έξης"
+"Mark ~e~nd" = "Σήμανση ~τ~έλους"
 # navigator/widgets/editor/edit_window/edit_window.nml:448
-"Mark the word at the cursor as the block" = "Σήμανση της λέξης του δρομέα ως μπλοκ"
+"End the block at the cursor" = "Τέλος του μπλοκ στον δρομέα"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Mark li~n~e" = "Σήμανση ~γ~ραμμής"
+"Mark ~w~ord" = "Σήμανση ~λ~έξης"
 # navigator/widgets/editor/edit_window/edit_window.nml:450
-"Mark the cursor's line as the block" = "Σήμανση της γραμμής του δρομέα ως μπλοκ"
+"Mark the word at the cursor as the block" = "Σήμανση της λέξης του δρομέα ως μπλοκ"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"Mark li~n~e" = "Σήμανση ~γ~ραμμής"
 # navigator/widgets/editor/edit_window/edit_window.nml:452
-"~G~o to block start" = "Στ~η~ν αρχή του μπλοκ"
-# navigator/widgets/editor/edit_window/edit_window.nml:453
-"Take the cursor to where the block begins" = "Ο δρομέας πηγαίνει στην αρχή του μπλοκ"
+"Mark the cursor's line as the block" = "Σήμανση της γραμμής του δρομέα ως μπλοκ"
 # navigator/widgets/editor/edit_window/edit_window.nml:454
-"Go to block en~d~" = "Στ~ο~ τέλος του μπλοκ"
+"~G~o to block start" = "Στ~η~ν αρχή του μπλοκ"
 # navigator/widgets/editor/edit_window/edit_window.nml:455
-"Take the cursor to where the block ends" = "Ο δρομέας πηγαίνει στο τέλος του μπλοκ"
+"Take the cursor to where the block begins" = "Ο δρομέας πηγαίνει στην αρχή του μπλοκ"
+# navigator/widgets/editor/edit_window/edit_window.nml:456
+"Go to block en~d~" = "Στ~ο~ τέλος του μπλοκ"
 # navigator/widgets/editor/edit_window/edit_window.nml:457
-"~M~ove" = "~Μ~ετακίνηση"
+"Take the cursor to where the block ends" = "Ο δρομέας πηγαίνει στο τέλος του μπλοκ"
 # navigator/widgets/editor/edit_window/edit_window.nml:459
+"~M~ove" = "~Μ~ετακίνηση"
+# navigator/widgets/editor/edit_window/edit_window.nml:461
 "~I~ndent" = "Ε~σ~οχή"
-# navigator/widgets/editor/edit_window/edit_window.nml:460
-"~U~nindent" = "Αφαίρεση ~ε~σοχής"
 # navigator/widgets/editor/edit_window/edit_window.nml:462
+"~U~nindent" = "Αφαίρεση ~ε~σοχής"
+# navigator/widgets/editor/edit_window/edit_window.nml:464
 "~H~ide/show block" = "Από~κ~ρυψη/εμφάνιση μπλοκ"
-# navigator/widgets/editor/edit_window/edit_window.nml:463
-"Hide the marked block, or show it again" = "Απόκρυψη του επισημασμένου μπλοκ ή επανεμφάνισή του"
 # navigator/widgets/editor/edit_window/edit_window.nml:465
-"U~p~percase" = "Κε~φ~αλαία"
-# navigator/widgets/editor/edit_window/edit_window.nml:466, navigator/widgets/editor/edit_window/edit_window.nml:488
-"~L~owercase" = "~Π~εζά"
+"Hide the marked block, or show it again" = "Απόκρυψη του επισημασμένου μπλοκ ή επανεμφάνισή του"
 # navigator/widgets/editor/edit_window/edit_window.nml:467
-"Capi~t~alize" = "Κεφαλαίο π~ρ~ώτο"
+"U~p~percase" = "Κε~φ~αλαία"
+# navigator/widgets/editor/edit_window/edit_window.nml:468, navigator/widgets/editor/edit_window/edit_window.nml:490
+"~L~owercase" = "~Π~εζά"
 # navigator/widgets/editor/edit_window/edit_window.nml:469
+"Capi~t~alize" = "Κεφαλαίο π~ρ~ώτο"
+# navigator/widgets/editor/edit_window/edit_window.nml:471
 "~S~ort" = "Τα~ξ~ινόμηση"
-# navigator/widgets/editor/edit_window/edit_window.nml:470
-"Sort the lines by the column block" = "Ταξινόμηση των γραμμών κατά το μπλοκ στηλών"
 # navigator/widgets/editor/edit_window/edit_window.nml:472
-"C~a~lculate sum" = "~Υ~πολογισμός αθροίσματος"
-# navigator/widgets/editor/edit_window/edit_window.nml:473
-"Add up the column block's numbers; the sum goes to the clipboard" = "Πρόσθεση των αριθμών του μπλοκ στηλών· το άθροισμα πάει στο πρόχειρο"
+"Sort the lines by the column block" = "Ταξινόμηση των γραμμών κατά το μπλοκ στηλών"
 # navigator/widgets/editor/edit_window/edit_window.nml:474
-"~M~isc" = "Διά~φ~ορα"
+"C~a~lculate sum" = "~Υ~πολογισμός αθροίσματος"
+# navigator/widgets/editor/edit_window/edit_window.nml:475
+"Add up the column block's numbers; the sum goes to the clipboard" = "Πρόσθεση των αριθμών του μπλοκ στηλών· το άθροισμα πάει στο πρόχειρο"
 # navigator/widgets/editor/edit_window/edit_window.nml:476
-"Insert ~d~ate" = "Εισαγωγή ~η~μερομηνίας"
-# navigator/widgets/editor/edit_window/edit_window.nml:477
-"Insert ~t~ime" = "~Ε~ισαγωγή ώρας"
+"~M~isc" = "Διά~φ~ορα"
 # navigator/widgets/editor/edit_window/edit_window.nml:478
-"Du~p~licate line" = "~Δ~ιπλασιασμός γραμμής"
-# navigator/widgets/editor/edit_window/edit_window.nml:479, navigator/widgets/shell/main_menu/main_menu.nml:377
-"Character ta~b~le" = "Πίνακας ~χ~αρακτήρων"
+"Insert ~d~ate" = "Εισαγωγή ~η~μερομηνίας"
+# navigator/widgets/editor/edit_window/edit_window.nml:479
+"Insert ~t~ime" = "~Ε~ισαγωγή ώρας"
 # navigator/widgets/editor/edit_window/edit_window.nml:480
+"Du~p~licate line" = "~Δ~ιπλασιασμός γραμμής"
+# navigator/widgets/editor/edit_window/edit_window.nml:481, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "Πίνακας ~χ~αρακτήρων"
+# navigator/widgets/editor/edit_window/edit_window.nml:482
 "Line Dra~w~ing" = "Σχεδίαση ~γ~ραμμών"
-# navigator/widgets/editor/edit_window/edit_window.nml:481
-"Draw lines with the arrow keys: off, single, double" = "Σχεδίαση γραμμών με τα βέλη: ανενεργό, μονές, διπλές"
 # navigator/widgets/editor/edit_window/edit_window.nml:483
+"Draw lines with the arrow keys: off, single, double" = "Σχεδίαση γραμμών με τα βέλη: ανενεργό, μονές, διπλές"
+# navigator/widgets/editor/edit_window/edit_window.nml:485
 "~U~ppercase" = "~Κ~εφαλαία"
-# navigator/widgets/editor/edit_window/edit_window.nml:485, navigator/widgets/editor/edit_window/edit_window.nml:490, navigator/widgets/editor/edit_window/edit_window.nml:495
+# navigator/widgets/editor/edit_window/edit_window.nml:487, navigator/widgets/editor/edit_window/edit_window.nml:492, navigator/widgets/editor/edit_window/edit_window.nml:497
 "~W~ord" = "~Λ~έξη"
-# navigator/widgets/editor/edit_window/edit_window.nml:486, navigator/widgets/editor/edit_window/edit_window.nml:491, navigator/widgets/editor/edit_window/edit_window.nml:496
+# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/edit_window/edit_window.nml:493, navigator/widgets/editor/edit_window/edit_window.nml:498
 "~L~ine" = "~Γ~ραμμή"
-# navigator/widgets/editor/edit_window/edit_window.nml:493, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:495, navigator/widgets/editor/file_editor/mouse.py:114
 "~C~apitalize" = "Κε~φ~αλαίο πρώτο"
-# navigator/widgets/editor/edit_window/edit_window.nml:498
-"Optio~n~s" = "Επιλ~ο~γές"
 # navigator/widgets/editor/edit_window/edit_window.nml:500
-"~B~ackspace indents" = "Το ~B~ackspace αφαιρεί εσοχή"
-# navigator/widgets/editor/edit_window/edit_window.nml:501
-"Backspace at a line's start goes back to an indent above" = "Το Backspace στην αρχή γραμμής επιστρέφει στην εσοχή μιας γραμμής από πάνω"
+"Optio~n~s" = "Επιλ~ο~γές"
 # navigator/widgets/editor/edit_window/edit_window.nml:502
-"AutoB~r~ackets" = "Αυτόματες ~π~αρενθέσεις"
+"~B~ackspace indents" = "Το ~B~ackspace αφαιρεί εσοχή"
 # navigator/widgets/editor/edit_window/edit_window.nml:503
-"Auto~i~ndent" = "Αυτόματη ~ε~σοχή"
+"Backspace at a line's start goes back to an indent above" = "Το Backspace στην αρχή γραμμής επιστρέφει στην εσοχή μιας γραμμής από πάνω"
 # navigator/widgets/editor/edit_window/edit_window.nml:504
-"~A~uto wrap" = "Αυτόματη ~α~λλαγή γραμμής"
-# navigator/widgets/editor/edit_window/edit_window.nml:505, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "~Σ~τοίχιση στην αλλαγή"
+"AutoB~r~ackets" = "Αυτόματες ~π~αρενθέσεις"
+# navigator/widgets/editor/edit_window/edit_window.nml:505
+"Auto~i~ndent" = "Αυτόματη ~ε~σοχή"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
-"Widen a wrapped line to the margin" = "Επέκταση της γραμμής που αναδιπλώθηκε ως το περιθώριο"
+"~A~uto wrap" = "Αυτόματη ~α~λλαγή γραμμής"
 # navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "~Κ~άθετα μπλοκ"
+"~J~ustify on wrap" = "~Σ~τοίχιση στην αλλαγή"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
-"Mark column blocks instead of line ones" = "Σήμανση μπλοκ στηλών αντί για μπλοκ γραμμών"
+"Widen a wrapped line to the margin" = "Επέκταση της γραμμής που αναδιπλώθηκε ως το περιθώριο"
 # navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "~Β~έλτιστο γέμισμα"
+"~V~ertical blocks" = "~Κ~άθετα μπλοκ"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
-"Write blanks as tabs where they reach a tab stop" = "Εγγραφή κενών ως tab όπου φτάνουν σε στάση tab"
+"Mark column blocks instead of line ones" = "Σήμανση μπλοκ στηλών αντί για μπλοκ γραμμών"
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "~Β~έλτιστο γέμισμα"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
+"Write blanks as tabs where they reach a tab stop" = "Εγγραφή κενών ως tab όπου φτάνουν σε στάση tab"
+# navigator/widgets/editor/edit_window/edit_window.nml:514
 "~T~ab characters" = "Χαρακτήρες ~t~ab"
-# navigator/widgets/editor/edit_window/edit_window.nml:513
-"Tab types tab characters, not spaces" = "Το Tab γράφει χαρακτήρες tab, όχι κενά"
 # navigator/widgets/editor/edit_window/edit_window.nml:515
+"Tab types tab characters, not spaces" = "Το Tab γράφει χαρακτήρες tab, όχι κενά"
+# navigator/widgets/editor/edit_window/edit_window.nml:517
 "Soft ~w~rap" = "Ήπ~ι~α αναδίπλωση"
-# navigator/widgets/editor/edit_window/edit_window.nml:516
-"Show long lines wrapped at the edge, the text unchanged" = "Εμφάνιση μεγάλων γραμμών αναδιπλωμένων στην άκρη, το κείμενο αμετάβλητο"
 # navigator/widgets/editor/edit_window/edit_window.nml:518
+"Show long lines wrapped at the edge, the text unchanged" = "Εμφάνιση μεγάλων γραμμών αναδιπλωμένων στην άκρη, το κείμενο αμετάβλητο"
+# navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "~Δ~ιαιρεμένη προεπισκόπηση"
-# navigator/widgets/editor/edit_window/edit_window.nml:519, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
 "Show a Markdown or HTML text rendered beside itself" = "Εμφάνιση κειμένου Markdown ή HTML αποδοσμένου δίπλα στον εαυτό του"
-# navigator/widgets/editor/edit_window/edit_window.nml:521
+# navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "Α~ρ~ιθμοί γραμμών"
-# navigator/widgets/editor/edit_window/edit_window.nml:522
-"Number the lines in a gutter beside the text" = "Αρίθμηση των γραμμών σε μια λωρίδα δίπλα στο κείμενο"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
-"Lan~g~uage server" = "Διακ~ο~μιστής γλώσσας"
-# navigator/widgets/editor/edit_window/edit_window.nml:525
-"Open the text on the language server lsp.ini names for it" = "Άνοιγμα του κειμένου στον διακομιστή γλώσσας που ορίζει γι' αυτό το lsp.ini"
+"Number the lines in a gutter beside the text" = "Αρίθμηση των γραμμών σε μια λωρίδα δίπλα στο κείμενο"
 # navigator/widgets/editor/edit_window/edit_window.nml:526
-"Current ~l~ine highlight" = "Επισήμανση τρέχουσας ~γ~ραμμής"
+"Lan~g~uage server" = "Διακ~ο~μιστής γλώσσας"
 # navigator/widgets/editor/edit_window/edit_window.nml:527
-"Current ~c~olumn highlight" = "Επισήμανση ~τ~ρέχουσας στήλης"
+"Open the text on the language server lsp.ini names for it" = "Άνοιγμα του κειμένου στον διακομιστή γλώσσας που ορίζει γι' αυτό το lsp.ini"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
-"Syntax ~h~ighlight" = "Επισή~μ~ανση σύνταξης"
+"Current ~l~ine highlight" = "Επισήμανση τρέχουσας ~γ~ραμμής"
+# navigator/widgets/editor/edit_window/edit_window.nml:529
+"Current ~c~olumn highlight" = "Επισήμανση ~τ~ρέχουσας στήλης"
 # navigator/widgets/editor/edit_window/edit_window.nml:530
+"Syntax ~h~ighlight" = "Επισή~μ~ανση σύνταξης"
+# navigator/widgets/editor/edit_window/edit_window.nml:532
 "Show hi~d~den characters" = "Κρυφοί ~χ~αρακτήρες"
-# navigator/widgets/editor/edit_window/edit_window.nml:535
+# navigator/widgets/editor/edit_window/edit_window.nml:537
 "File t~y~pe" = "~Τ~ύπος αρχείου"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Αντικατάσταση"
@@ -4221,7 +4221,7 @@ flag = "GR"
 "Only for Markdown and HTML files" = "Μόνο για αρχεία Markdown και HTML"
 # navigator/widgets/editor/edit_window/edit_window.py:1310
 "Untitled" = "Χωρίς τίτλο"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:876
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "Κανένα μπλοκ δεν είναι σημειωμένο"
 # navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "Αντιγραφή μπλοκ σε"
@@ -4279,37 +4279,37 @@ flag = "GR"
 "macros.ini has no macro for this file" = "Το macros.ini δεν έχει μακροεντολή για αυτό το αρχείο"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "Δεν είναι εντολή του επεξεργαστή: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:905
+# navigator/widgets/editor/file_editor/file_editor.py:906
 "Not with soft wrap" = "Όχι με ήπια αναδίπλωση"
-# navigator/widgets/editor/file_editor/file_editor.py:907
+# navigator/widgets/editor/file_editor/file_editor.py:908
 "Not with column blocks" = "Όχι με μπλοκ στηλών"
-# navigator/widgets/editor/file_editor/file_editor.py:787
+# navigator/widgets/editor/file_editor/file_editor.py:788
 "no file name" = "χωρίς όνομα αρχείου"
-# navigator/widgets/editor/file_editor/file_editor.py:879, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:880, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "Τίποτα για αναίρεση"
-# navigator/widgets/editor/file_editor/file_editor.py:882
+# navigator/widgets/editor/file_editor/file_editor.py:883
 "Nothing to redo" = "Τίποτα για επανάληψη"
-# navigator/widgets/editor/file_editor/file_editor.py:895
+# navigator/widgets/editor/file_editor/file_editor.py:896
 "The clipboard is empty" = "Το πρόχειρο είναι κενό"
-# navigator/widgets/editor/file_editor/file_editor.py:902
+# navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Το κείμενο είναι κενό"
-# navigator/widgets/editor/file_editor/file_editor.py:913
+# navigator/widgets/editor/file_editor/file_editor.py:914
 "The language server has reported no problems" = "Ο διακομιστής γλώσσας δεν έχει αναφέρει προβλήματα"
-# navigator/widgets/editor/file_editor/file_editor.py:916
+# navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Η μορφή γραμμής λειτουργεί σε μπλοκ γραμμών"
-# navigator/widgets/editor/file_editor/file_editor.py:1137
-"Line and column: a click goes to a line" = "Γραμμή και στήλη: ένα κλικ πηγαίνει σε γραμμή"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
-"The character's code: a click opens the character table" = "Ο κωδικός του χαρακτήρα: ένα κλικ ανοίγει τον πίνακα χαρακτήρων"
+"Line and column: a click goes to a line" = "Γραμμή και στήλη: ένα κλικ πηγαίνει σε γραμμή"
 # navigator/widgets/editor/file_editor/file_editor.py:1139
-"Vertical blocks: a click makes them stream blocks" = "Κάθετα μπλοκ: ένα κλικ τα κάνει μπλοκ ροής"
+"The character's code: a click opens the character table" = "Ο κωδικός του χαρακτήρα: ένα κλικ ανοίγει τον πίνακα χαρακτήρων"
 # navigator/widgets/editor/file_editor/file_editor.py:1140
+"Vertical blocks: a click makes them stream blocks" = "Κάθετα μπλοκ: ένα κλικ τα κάνει μπλοκ ροής"
+# navigator/widgets/editor/file_editor/file_editor.py:1141
 "Stream blocks: a click makes them vertical" = "Μπλοκ ροής: ένα κλικ τα κάνει κάθετα"
-# navigator/widgets/editor/file_editor/file_editor.py:1195
+# navigator/widgets/editor/file_editor/file_editor.py:1196
 "Line endings: a click makes them the next kind, a right click offers them all" = "Τερματισμοί γραμμής: ένα κλικ τους αλλάζει στο επόμενο είδος, δεξί κλικ τους προσφέρει όλους"
-# navigator/widgets/editor/file_editor/file_editor.py:1197
+# navigator/widgets/editor/file_editor/file_editor.py:1198
 "Encoding: a click reopens or saves the text in another" = "Κωδικοποίηση: ένα κλικ ξανανοίγει ή αποθηκεύει το κείμενο σε άλλη"
-# navigator/widgets/editor/file_editor/file_editor.py:886
+# navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "Το σημάδι {n} δεν έχει τοποθετηθεί"
 # navigator/widgets/editor/file_editor/language.py:114
 "The language server {name} could not be started: {why}" = "Ο διακομιστής γλώσσας {name} δεν ήταν δυνατό να ξεκινήσει: {why}"
@@ -4317,19 +4317,21 @@ flag = "GR"
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Το κείμενο έχει χαρακτήρες που δεν μπορεί να γράψει το {encoding}, οπότε δεν έχει byte για νέα ανάγνωση."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Το κείμενο δεν διαβάζεται ως {encoding}."
-# navigator/widgets/editor/file_editor/mouse.py:76
+# navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "~Μ~ετάβαση σε γραμμή..."
-# navigator/widgets/editor/file_editor/mouse.py:78
+# navigator/widgets/editor/file_editor/mouse.py:92
+"Language server t~o~ols" = "~Ε~ργαλεία διακομιστή γλώσσας"
+# navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "Ε~σ~οχή μπλοκ"
-# navigator/widgets/editor/file_editor/mouse.py:79
+# navigator/widgets/editor/file_editor/mouse.py:110
 "U~n~indent block" = "~Α~φαίρεση εσοχής μπλοκ"
-# navigator/widgets/editor/file_editor/mouse.py:80
+# navigator/widgets/editor/file_editor/mouse.py:111
 "Change ca~s~e" = "Αλλαγή ~π~εζών/κεφαλαίων"
-# navigator/widgets/editor/file_editor/mouse.py:81
+# navigator/widgets/editor/file_editor/mouse.py:112
 "~U~pper case" = "~Κ~εφαλαία"
-# navigator/widgets/editor/file_editor/mouse.py:82
+# navigator/widgets/editor/file_editor/mouse.py:113
 "~L~ower case" = "Π~ε~ζά"
-# navigator/widgets/editor/file_editor/mouse.py:85
+# navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "Α~π~οθήκευση"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "Ορισμένες αλλαγές δεν έγιναν: αρχεία προς δημιουργία, μετονομασία ή διαγραφή"
@@ -7045,3 +7047,7 @@ flag = "GR"
 "Words added to every Remote shell's ssh command, before a connection's own" = "Λέξεις που προστίθενται σε κάθε εντολή ssh του απομακρυσμένου κελύφους, πριν από αυτές της σύνδεσης"
 # navigator/settings.py
 "Seconds between looks at a server's directory for Auto refresh; 0 never" = "Δευτερόλεπτα ανάμεσα στους ελέγχους του καταλόγου ενός διακομιστή για αυτόματη ανανέωση· 0 ποτέ"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"~L~anguage server" = "~Δ~ιακομιστής γλώσσας"

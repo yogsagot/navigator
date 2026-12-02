@@ -839,3 +839,25 @@ def test_a_completion_brings_its_import_in_the_same_undo_step(code):
     assert seen["lines"][:3] == ["from lib import helper", "x = 1", "helper(first, second)"]
     assert seen["at"] == (2, len("helper(first, second)"))
     assert seen["undone"][:2] == ["x = 1", "hel"]
+
+
+def test_the_context_menu_offers_the_language_server_s_commands(code):
+    app = navigator(code)
+    seen = {}
+
+    def look(app):
+        ed = editor(app)
+        menu = ed.context_menu()
+        server = next(entry for entry in menu.children if getattr(entry, "text", "") == "Language server t~o~ols")
+        seen["items"] = [item.text for item in server.children if getattr(item, "command", None) is not None]
+        seen["enabled"] = {item.text: app.command_enabled(item.command, ed)
+                           for item in server.children if getattr(item, "command", None) is not None}
+
+    run_app(app, [editing(code / "main.py"), IDLE, READY, at(2, 9), look])
+    assert seen["items"] == ["Go to ~d~efinition", "Find ~r~eferences...", "Go ~b~ack", "Symbol ~i~nfo",
+                             "Re~n~ame...", "~A~ctions...", "~F~ormat", "~C~omplete", "Para~m~eter info",
+                             "Ne~x~t problem", "~P~revious problem", "Probl~e~ms..."]
+    enabled = seen["enabled"]
+    assert enabled["Go to ~d~efinition"] and enabled["Re~n~ame..."] and enabled["~F~ormat"]
+    assert not enabled["Go ~b~ack"]  # nothing to go back to yet
+    assert not enabled["Ne~x~t problem"]  # main.py has no problems

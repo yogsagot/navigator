@@ -334,37 +334,6 @@ EditWindow(Window):
             #: ^Q[ / ^Q] had no menu entry in DN -- a departure, asked for.
             MenuItem: text='~M~atching bracket', command=BracketPair, key='Alt-Left'
                 tooltip: "Jump to the bracket that pairs with the one at the cursor"
-            #: A departure: what the language server says (``lsp.ini``), a
-            #: submenu so the Search box still fits a 25-row screen.
-            SubMenu: text='~L~anguage server'
-                id: edit_menu_language_server
-                MenuItem: text='Ne~x~t problem', command=NextProblem, key='Alt-Down'
-                    tooltip: "Go to the next thing the language server reported"
-                MenuItem: text='~P~revious problem', command=PreviousProblem, key='Alt-Up'
-                    tooltip: "Go to the thing the language server reported before the cursor"
-                MenuItem: text='Probl~e~ms...', command=ShowProblems
-                    tooltip: "Everything the language server reported, to choose one to go to"
-                MenuLine:
-                MenuItem: text='Go to ~d~efinition', command=GotoDefinition, key='F12'
-                    tooltip: "Go to where the name at the cursor is defined"
-                MenuItem: text='Find ~r~eferences...', command=FindReferences, key='Shift-F12'
-                    tooltip: "Every place the name at the cursor is used, to choose one to go to"
-                MenuItem: text='Go ~b~ack', command=GoBack, key='Ctrl-Alt-Left'
-                    tooltip: "Back to where the last definition or reference was gone to from"
-                MenuItem: text='Symbol ~i~nfo', command=SymbolInfo, key='Ctrl-Shift-I'
-                    tooltip: "What the language server says about the name at the cursor"
-                MenuLine:
-                MenuItem: text='~C~omplete', command=Complete, key='Ctrl-Space'
-                    tooltip: "The names the language server offers for what is being typed"
-                MenuItem: text='Para~m~eter info', command=ParameterInfo, key='Ctrl-Shift-Space'
-                    tooltip: "The signature of the call the cursor is in, its current parameter set apart"
-                MenuLine:
-                MenuItem: text='~F~ormat', command=FormatText, key='Ctrl-Alt-L'
-                    tooltip: "Lay the text out as the language server does; with a block marked, its lines"
-                MenuItem: text='Re~n~ame...', command=RenameSymbol, key='Shift-F6'
-                    tooltip: "Rename the name at the cursor everywhere it is used, in every file"
-                MenuItem: text='~A~ctions...', command=CodeActions, key='Alt-Enter'
-                    tooltip: "What the language server offers to do here: fix a problem, tidy the imports"
             #: The markers, ^K 1-9 and ^Q 1-9, were keys alone in DN -- a
             #: departure: with the default keys modern, these are how they are
             #: reached; the key column shows WordStar's when its set is in use.
@@ -411,6 +380,39 @@ EditWindow(Window):
                     tooltip: "Take the cursor back to marker 8"
                 MenuItem: text='Marker ~9~', command=GotoMarker(9)
                     tooltip: "Take the cursor back to marker 9"
+        #: A departure: what the language server says (``lsp.ini``), on the
+        #: Editor menu itself (asked for), and on the context menu too.
+        #: A caption of its own, not Options' switch's: one translation could
+        #: not keep clear of both menus' letters.  ``v``: Clear has ``l`` here.
+        SubMenu: text='Language ser~v~er'
+            id: edit_menu_language_server
+            MenuItem: text='Ne~x~t problem', command=NextProblem, key='Alt-Down'
+                tooltip: "Go to the next thing the language server reported"
+            MenuItem: text='~P~revious problem', command=PreviousProblem, key='Alt-Up'
+                tooltip: "Go to the thing the language server reported before the cursor"
+            MenuItem: text='Probl~e~ms...', command=ShowProblems, key='Ctrl-Alt-P'
+                tooltip: "Everything the language server reported, to choose one to go to"
+            MenuLine:
+            MenuItem: text='Go to ~d~efinition', command=GotoDefinition, key='F12'
+                tooltip: "Go to where the name at the cursor is defined"
+            MenuItem: text='Find ~r~eferences...', command=FindReferences, key='Shift-F12'
+                tooltip: "Every place the name at the cursor is used, to choose one to go to"
+            MenuItem: text='Go ~b~ack', command=GoBack, key='Ctrl-Alt-Left'
+                tooltip: "Back to where the last definition or reference was gone to from"
+            MenuItem: text='Symbol ~i~nfo', command=SymbolInfo, key='Ctrl-Shift-I'
+                tooltip: "What the language server says about the name at the cursor"
+            MenuLine:
+            MenuItem: text='~C~omplete', command=Complete, key='Ctrl-Space'
+                tooltip: "The names the language server offers for what is being typed"
+            MenuItem: text='Para~m~eter info', command=ParameterInfo, key='Ctrl-Shift-Space'
+                tooltip: "The signature of the call the cursor is in, its current parameter set apart"
+            MenuLine:
+            MenuItem: text='~F~ormat', command=FormatText, key='Ctrl-Alt-L'
+                tooltip: "Lay the text out as the language server does; with a block marked, its lines"
+            MenuItem: text='Re~n~ame...', command=RenameSymbol, key='Shift-F6'
+                tooltip: "Rename the name at the cursor everywhere it is used, in every file"
+            MenuItem: text='~A~ctions...', command=CodeActions, key='Alt-Enter'
+                tooltip: "What the language server offers to do here: fix a problem, tidy the imports"
         SubMenu: text='Pa~r~agraph'
             id: edit_menu_paragraph
             MenuItem: text='~J~ustify', command=FJustify, key='Alt-J'

@@ -91,9 +91,9 @@ flag = "KE"
 "~E~ditor" = "~K~ihariri"
 # navigator/widgets/editor/edit_window/edit_window.nml:265
 "Editing, the file, search, paragraphs and blocks" = "Kuhariri, faili, utafutaji, aya na vipande"
-# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:63
+# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:75
 "~U~ndo" = "T~e~ndua"
-# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:64
+# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:76
 "R~e~do" = "~R~udia"
 # navigator/widgets/editor/edit_window/edit_window.nml:276
 "C~o~py to..." = "~N~akili kwenda..."
@@ -107,9 +107,9 @@ flag = "KE"
 "Delete the selection without copying it to the clipboard" = "Futa uteuzi bila kuunakili kwenye ubao wa kunakili"
 # navigator/widgets/editor/edit_window/edit_window.nml:290
 "Delete a line, a word or the rest of the line" = "Futa mstari, neno au sehemu iliyobaki ya mstari"
-# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:70
+# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:82
 "~D~elete line" = "~F~uta mstari"
-# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:71
+# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:83
 "Delete ~w~ord left" = "Futa neno ~k~ushoto"
 # navigator/widgets/editor/edit_window/edit_window.nml:293
 "Delete word ri~g~ht" = "Futa neno ~u~lia"
@@ -155,9 +155,9 @@ flag = "KE"
 "Search as you type, in a bar over the text" = "Tafuta unapoandika, katika upau juu ya maandishi"
 # navigator/widgets/editor/edit_window/edit_window.nml:327
 "Replace b~a~r" = "Upau wa ~k~ubadilisha"
-# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
+# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:86
 "~F~ind..." = "~T~afuta..."
-# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:75
+# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:87
 "~R~eplace..." = "~B~adilisha..."
 # navigator/widgets/editor/edit_window/edit_window.nml:331
 "~S~earch again" = "T~a~futa tena"
@@ -169,269 +169,269 @@ flag = "KE"
 "~M~atching bracket" = "~M~abano yanayolingana"
 # navigator/widgets/editor/edit_window/edit_window.nml:336
 "Jump to the bracket that pairs with the one at the cursor" = "Ruka hadi kwenye bano linaloungana na lile lililo kwenye kishale"
-# navigator/widgets/editor/edit_window/edit_window.nml:339
-"~L~anguage server" = "~S~eva ya lugha"
 # navigator/widgets/editor/edit_window/edit_window.nml:341
-"Ne~x~t problem" = "Tatizo ~l~inalofuata"
-# navigator/widgets/editor/edit_window/edit_window.nml:342
-"Go to the next thing the language server reported" = "Nenda kwenye jambo linalofuata ambalo seva ya lugha iliripoti"
-# navigator/widgets/editor/edit_window/edit_window.nml:343
-"~P~revious problem" = "Tatizo lililotan~g~ulia"
-# navigator/widgets/editor/edit_window/edit_window.nml:344
-"Go to the thing the language server reported before the cursor" = "Nenda kwenye jambo ambalo seva ya lugha iliripoti kabla ya kishale"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Probl~e~ms..." = "Matat~i~zo..."
-# navigator/widgets/editor/edit_window/edit_window.nml:346
-"Everything the language server reported, to choose one to go to" = "Kila kitu ambacho seva ya lugha iliripoti, ili kuchagua kimoja cha kwenda"
-# navigator/widgets/editor/edit_window/edit_window.nml:348
-"Go to ~d~efinition" = "Nenda kwenye ~u~fafanuzi"
-# navigator/widgets/editor/edit_window/edit_window.nml:349
-"Go to where the name at the cursor is defined" = "Nenda mahali ambapo jina lililo kwenye kishale limefafanuliwa"
-# navigator/widgets/editor/edit_window/edit_window.nml:350
-"Find ~r~eferences..." = "Tafuta ~m~arejeo..."
-# navigator/widgets/editor/edit_window/edit_window.nml:351
-"Every place the name at the cursor is used, to choose one to go to" = "Kila mahali ambapo jina lililo kwenye kishale linatumika, ili kuchagua kimoja cha kwenda"
-# navigator/widgets/editor/edit_window/edit_window.nml:352
-"Go ~b~ack" = "~R~udi nyuma"
-# navigator/widgets/editor/edit_window/edit_window.nml:353
-"Back to where the last definition or reference was gone to from" = "Rudi pale ulipotoka ulipoenda kwenye ufafanuzi au rejeo la mwisho"
-# navigator/widgets/editor/edit_window/edit_window.nml:354
-"Symbol ~i~nfo" = "~T~aarifa za alama"
-# navigator/widgets/editor/edit_window/edit_window.nml:355
-"What the language server says about the name at the cursor" = "Kile ambacho seva ya lugha inasema kuhusu jina lililo kwenye kishale"
-# navigator/widgets/editor/edit_window/edit_window.nml:357
-"~C~omplete" = "~K~amilisha"
-# navigator/widgets/editor/edit_window/edit_window.nml:358
-"The names the language server offers for what is being typed" = "Majina ambayo seva ya lugha inapendekeza kwa kinachoandikwa"
-# navigator/widgets/editor/edit_window/edit_window.nml:359
-"Para~m~eter info" = "Taarifa za ~v~igezo"
-# navigator/widgets/editor/edit_window/edit_window.nml:360
-"The signature of the call the cursor is in, its current parameter set apart" = "Saini ya mwito ambao kishale kimo ndani yake, kigezo cha sasa kikiwa kimetofautishwa"
-# navigator/widgets/editor/edit_window/edit_window.nml:362
-"~F~ormat" = "~P~anga"
-# navigator/widgets/editor/edit_window/edit_window.nml:363
-"Lay the text out as the language server does; with a block marked, its lines" = "Panga maandishi kama seva ya lugha inavyofanya; kipande kikiwa kimewekwa alama, mistari yake"
-# navigator/widgets/editor/edit_window/edit_window.nml:364
-"Re~n~ame..." = "Badilisha ~j~ina..."
-# navigator/widgets/editor/edit_window/edit_window.nml:365
-"Rename the name at the cursor everywhere it is used, in every file" = "Badilisha jina lililo kwenye kishale kila mahali linapotumika, katika kila faili"
-# navigator/widgets/editor/edit_window/edit_window.nml:366
-"~A~ctions..." = "Vit~e~ndo..."
-# navigator/widgets/editor/edit_window/edit_window.nml:367
-"What the language server offers to do here: fix a problem, tidy the imports" = "Kile ambacho seva ya lugha inapendekeza kufanya hapa: kurekebisha tatizo, kupanga uingizaji"
-# navigator/widgets/editor/edit_window/edit_window.nml:372
 "Pla~c~e marker" = "~W~eka alama"
-# navigator/widgets/editor/edit_window/edit_window.nml:374
+# navigator/widgets/editor/edit_window/edit_window.nml:343
 "Keep the cursor's place as one of nine markers" = "Hifadhi mahali pa kishale kama mojawapo ya alama tisa"
-# navigator/widgets/editor/edit_window/edit_window.nml:375, navigator/widgets/editor/edit_window/edit_window.nml:396
+# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
 "Marker ~1~" = "Alama ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:376
+# navigator/widgets/editor/edit_window/edit_window.nml:345
 "Keep the cursor's place as marker 1" = "Hifadhi mahali pa kishale kama alama 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:377, navigator/widgets/editor/edit_window/edit_window.nml:398
+# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
 "Marker ~2~" = "Alama ~2~"
-# navigator/widgets/editor/edit_window/edit_window.nml:378
+# navigator/widgets/editor/edit_window/edit_window.nml:347
 "Keep the cursor's place as marker 2" = "Hifadhi mahali pa kishale kama alama 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:379, navigator/widgets/editor/edit_window/edit_window.nml:400
+# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
 "Marker ~3~" = "Alama ~3~"
-# navigator/widgets/editor/edit_window/edit_window.nml:380
+# navigator/widgets/editor/edit_window/edit_window.nml:349
 "Keep the cursor's place as marker 3" = "Hifadhi mahali pa kishale kama alama 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:381, navigator/widgets/editor/edit_window/edit_window.nml:402
+# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
 "Marker ~4~" = "Alama ~4~"
-# navigator/widgets/editor/edit_window/edit_window.nml:382
+# navigator/widgets/editor/edit_window/edit_window.nml:351
 "Keep the cursor's place as marker 4" = "Hifadhi mahali pa kishale kama alama 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:383, navigator/widgets/editor/edit_window/edit_window.nml:404
+# navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
 "Marker ~5~" = "Alama ~5~"
-# navigator/widgets/editor/edit_window/edit_window.nml:384
+# navigator/widgets/editor/edit_window/edit_window.nml:353
 "Keep the cursor's place as marker 5" = "Hifadhi mahali pa kishale kama alama 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:406
+# navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
 "Marker ~6~" = "Alama ~6~"
-# navigator/widgets/editor/edit_window/edit_window.nml:386
+# navigator/widgets/editor/edit_window/edit_window.nml:355
 "Keep the cursor's place as marker 6" = "Hifadhi mahali pa kishale kama alama 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:408
+# navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
 "Marker ~7~" = "Alama ~7~"
-# navigator/widgets/editor/edit_window/edit_window.nml:388
+# navigator/widgets/editor/edit_window/edit_window.nml:357
 "Keep the cursor's place as marker 7" = "Hifadhi mahali pa kishale kama alama 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:410
+# navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
 "Marker ~8~" = "Alama ~8~"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
+# navigator/widgets/editor/edit_window/edit_window.nml:359
 "Keep the cursor's place as marker 8" = "Hifadhi mahali pa kishale kama alama 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/edit_window/edit_window.nml:412
+# navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
 "Marker ~9~" = "Alama ~9~"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
+# navigator/widgets/editor/edit_window/edit_window.nml:361
 "Keep the cursor's place as marker 9" = "Hifadhi mahali pa kishale kama alama 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:393
+# navigator/widgets/editor/edit_window/edit_window.nml:362
 "G~o~ to marker" = "Nen~d~a kwenye alama"
-# navigator/widgets/editor/edit_window/edit_window.nml:395
+# navigator/widgets/editor/edit_window/edit_window.nml:364
 "Take the cursor back to a place kept as a marker" = "Rudisha kishale mahali palipohifadhiwa kama alama"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
+# navigator/widgets/editor/edit_window/edit_window.nml:366
 "Take the cursor back to marker 1" = "Rudisha kishale kwenye alama 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:399
+# navigator/widgets/editor/edit_window/edit_window.nml:368
 "Take the cursor back to marker 2" = "Rudisha kishale kwenye alama 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
+# navigator/widgets/editor/edit_window/edit_window.nml:370
 "Take the cursor back to marker 3" = "Rudisha kishale kwenye alama 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
+# navigator/widgets/editor/edit_window/edit_window.nml:372
 "Take the cursor back to marker 4" = "Rudisha kishale kwenye alama 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:405
+# navigator/widgets/editor/edit_window/edit_window.nml:374
 "Take the cursor back to marker 5" = "Rudisha kishale kwenye alama 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:407
+# navigator/widgets/editor/edit_window/edit_window.nml:376
 "Take the cursor back to marker 6" = "Rudisha kishale kwenye alama 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:409
+# navigator/widgets/editor/edit_window/edit_window.nml:378
 "Take the cursor back to marker 7" = "Rudisha kishale kwenye alama 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
+# navigator/widgets/editor/edit_window/edit_window.nml:380
 "Take the cursor back to marker 8" = "Rudisha kishale kwenye alama 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:413
+# navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Rudisha kishale kwenye alama 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:414
+# navigator/widgets/editor/edit_window/edit_window.nml:387
+"Language ser~v~er" = ""
+# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
+"Ne~x~t problem" = "Tatizo ~l~inalofuata"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Go to the next thing the language server reported" = "Nenda kwenye jambo linalofuata ambalo seva ya lugha iliripoti"
+# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
+"~P~revious problem" = "Tatizo lililotan~g~ulia"
+# navigator/widgets/editor/edit_window/edit_window.nml:392
+"Go to the thing the language server reported before the cursor" = "Nenda kwenye jambo ambalo seva ya lugha iliripoti kabla ya kishale"
+# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
+"Probl~e~ms..." = "Matat~i~zo..."
+# navigator/widgets/editor/edit_window/edit_window.nml:394
+"Everything the language server reported, to choose one to go to" = "Kila kitu ambacho seva ya lugha iliripoti, ili kuchagua kimoja cha kwenda"
+# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
+"Go to ~d~efinition" = "Nenda kwenye ~u~fafanuzi"
+# navigator/widgets/editor/edit_window/edit_window.nml:397
+"Go to where the name at the cursor is defined" = "Nenda mahali ambapo jina lililo kwenye kishale limefafanuliwa"
+# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
+"Find ~r~eferences..." = "Tafuta ~m~arejeo..."
+# navigator/widgets/editor/edit_window/edit_window.nml:399
+"Every place the name at the cursor is used, to choose one to go to" = "Kila mahali ambapo jina lililo kwenye kishale linatumika, ili kuchagua kimoja cha kwenda"
+# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
+"Go ~b~ack" = "~R~udi nyuma"
+# navigator/widgets/editor/edit_window/edit_window.nml:401
+"Back to where the last definition or reference was gone to from" = "Rudi pale ulipotoka ulipoenda kwenye ufafanuzi au rejeo la mwisho"
+# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
+"Symbol ~i~nfo" = "~T~aarifa za alama"
+# navigator/widgets/editor/edit_window/edit_window.nml:403
+"What the language server says about the name at the cursor" = "Kile ambacho seva ya lugha inasema kuhusu jina lililo kwenye kishale"
+# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
+"~C~omplete" = "~K~amilisha"
+# navigator/widgets/editor/edit_window/edit_window.nml:406
+"The names the language server offers for what is being typed" = "Majina ambayo seva ya lugha inapendekeza kwa kinachoandikwa"
+# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
+"Para~m~eter info" = "Taarifa za ~v~igezo"
+# navigator/widgets/editor/edit_window/edit_window.nml:408
+"The signature of the call the cursor is in, its current parameter set apart" = "Saini ya mwito ambao kishale kimo ndani yake, kigezo cha sasa kikiwa kimetofautishwa"
+# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
+"~F~ormat" = "~P~anga"
+# navigator/widgets/editor/edit_window/edit_window.nml:411
+"Lay the text out as the language server does; with a block marked, its lines" = "Panga maandishi kama seva ya lugha inavyofanya; kipande kikiwa kimewekwa alama, mistari yake"
+# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
+"Re~n~ame..." = "Badilisha ~j~ina..."
+# navigator/widgets/editor/edit_window/edit_window.nml:413
+"Rename the name at the cursor everywhere it is used, in every file" = "Badilisha jina lililo kwenye kishale kila mahali linapotumika, katika kila faili"
+# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
+"~A~ctions..." = "Vit~e~ndo..."
+# navigator/widgets/editor/edit_window/edit_window.nml:415
+"What the language server offers to do here: fix a problem, tidy the imports" = "Kile ambacho seva ya lugha inapendekeza kufanya hapa: kurekebisha tatizo, kupanga uingizaji"
+# navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "A~y~a"
-# navigator/widgets/editor/edit_window/edit_window.nml:416, navigator/widgets/editor/edit_window/edit_window.nml:428
-"~J~ustify" = "~P~angilia pande zote"
-# navigator/widgets/editor/edit_window/edit_window.nml:417
-"Justify the block's paragraph to both margins" = "Pangilia aya ya kipande kwenye pambizo zote mbili"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
+"~J~ustify" = "~P~angilia pande zote"
+# navigator/widgets/editor/edit_window/edit_window.nml:419
+"Justify the block's paragraph to both margins" = "Pangilia aya ya kipande kwenye pambizo zote mbili"
+# navigator/widgets/editor/edit_window/edit_window.nml:420, navigator/widgets/editor/edit_window/edit_window.nml:432
 "~R~ight" = "~K~ulia"
-# navigator/widgets/editor/edit_window/edit_window.nml:419, navigator/widgets/editor/edit_window/edit_window.nml:432
+# navigator/widgets/editor/edit_window/edit_window.nml:421, navigator/widgets/editor/edit_window/edit_window.nml:434
 "~L~eft" = "K~u~shoto"
-# navigator/widgets/editor/edit_window/edit_window.nml:420, navigator/widgets/editor/edit_window/edit_window.nml:434
+# navigator/widgets/editor/edit_window/edit_window.nml:422, navigator/widgets/editor/edit_window/edit_window.nml:436
 "~C~enter" = "K~a~tikati"
-# navigator/widgets/editor/edit_window/edit_window.nml:425
-"Current li~n~e" = "~M~stari wa sasa"
 # navigator/widgets/editor/edit_window/edit_window.nml:427
-"Format the cursor's line alone" = "Panga mstari wa kishale peke yake"
+"Current li~n~e" = "~M~stari wa sasa"
 # navigator/widgets/editor/edit_window/edit_window.nml:429
-"Justify the cursor's line to both margins" = "Pangilia mstari wa kishale kwenye pambizo zote mbili"
+"Format the cursor's line alone" = "Panga mstari wa kishale peke yake"
 # navigator/widgets/editor/edit_window/edit_window.nml:431
-"Put the cursor's line against the right margin" = "Weka mstari wa kishale kwenye pambizo la kulia"
+"Justify the cursor's line to both margins" = "Pangilia mstari wa kishale kwenye pambizo zote mbili"
 # navigator/widgets/editor/edit_window/edit_window.nml:433
-"Put the cursor's line at the left margin" = "Weka mstari wa kishale kwenye pambizo la kushoto"
+"Put the cursor's line against the right margin" = "Weka mstari wa kishale kwenye pambizo la kulia"
 # navigator/widgets/editor/edit_window/edit_window.nml:435
-"Center the cursor's line between the margins" = "Weka mstari wa kishale katikati ya pambizo"
+"Put the cursor's line at the left margin" = "Weka mstari wa kishale kwenye pambizo la kushoto"
 # navigator/widgets/editor/edit_window/edit_window.nml:437
+"Center the cursor's line between the margins" = "Weka mstari wa kishale katikati ya pambizo"
+# navigator/widgets/editor/edit_window/edit_window.nml:439
 "~M~argins..." = "Pam~b~izo..."
-# navigator/widgets/editor/edit_window/edit_window.nml:438, navigator/widgets/editor/edit_window/edit_window.nml:487, navigator/widgets/editor/edit_window/edit_window.nml:492 ...
+# navigator/widgets/editor/edit_window/edit_window.nml:440, navigator/widgets/editor/edit_window/edit_window.nml:489, navigator/widgets/editor/edit_window/edit_window.nml:494 ...
 "~B~lock" = "Ki~p~ande"
-# navigator/widgets/editor/edit_window/edit_window.nml:443
-"Mar~k~ start" = "~A~nza kipande"
-# navigator/widgets/editor/edit_window/edit_window.nml:444
-"Begin the block at the cursor" = "Anza kipande kwenye kishale"
 # navigator/widgets/editor/edit_window/edit_window.nml:445
-"Mark ~e~nd" = "~M~aliza kipande"
+"Mar~k~ start" = "~A~nza kipande"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"End the block at the cursor" = "Maliza kipande kwenye kishale"
+"Begin the block at the cursor" = "Anza kipande kwenye kishale"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Mark ~w~ord" = "Chagua ~n~eno"
+"Mark ~e~nd" = "~M~aliza kipande"
 # navigator/widgets/editor/edit_window/edit_window.nml:448
-"Mark the word at the cursor as the block" = "Chagua neno lililo kwenye kishale kama kipande"
+"End the block at the cursor" = "Maliza kipande kwenye kishale"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Mark li~n~e" = "~C~hagua mstari"
+"Mark ~w~ord" = "Chagua ~n~eno"
 # navigator/widgets/editor/edit_window/edit_window.nml:450
-"Mark the cursor's line as the block" = "Chagua mstari wa kishale kama kipande"
+"Mark the word at the cursor as the block" = "Chagua neno lililo kwenye kishale kama kipande"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"Mark li~n~e" = "~C~hagua mstari"
 # navigator/widgets/editor/edit_window/edit_window.nml:452
-"~G~o to block start" = "Nenda mwanzo ~w~a kipande"
-# navigator/widgets/editor/edit_window/edit_window.nml:453
-"Take the cursor to where the block begins" = "Peleka kishale mahali kipande kinapoanzia"
+"Mark the cursor's line as the block" = "Chagua mstari wa kishale kama kipande"
 # navigator/widgets/editor/edit_window/edit_window.nml:454
-"Go to block en~d~" = "N~e~nda mwisho wa kipande"
+"~G~o to block start" = "Nenda mwanzo ~w~a kipande"
 # navigator/widgets/editor/edit_window/edit_window.nml:455
-"Take the cursor to where the block ends" = "Peleka kishale mahali kipande kinapoishia"
+"Take the cursor to where the block begins" = "Peleka kishale mahali kipande kinapoanzia"
+# navigator/widgets/editor/edit_window/edit_window.nml:456
+"Go to block en~d~" = "N~e~nda mwisho wa kipande"
 # navigator/widgets/editor/edit_window/edit_window.nml:457
-"~M~ove" = "~H~amisha"
+"Take the cursor to where the block ends" = "Peleka kishale mahali kipande kinapoishia"
 # navigator/widgets/editor/edit_window/edit_window.nml:459
+"~M~ove" = "~H~amisha"
+# navigator/widgets/editor/edit_window/edit_window.nml:461
 "~I~ndent" = "~O~ngeza ujongezaji"
-# navigator/widgets/editor/edit_window/edit_window.nml:460
-"~U~nindent" = "~P~unguza ujongezaji"
 # navigator/widgets/editor/edit_window/edit_window.nml:462
+"~U~nindent" = "~P~unguza ujongezaji"
+# navigator/widgets/editor/edit_window/edit_window.nml:464
 "~H~ide/show block" = "~F~icha/onyesha kipande"
-# navigator/widgets/editor/edit_window/edit_window.nml:463
-"Hide the marked block, or show it again" = "Ficha kipande kilichochaguliwa, au kionyeshe tena"
 # navigator/widgets/editor/edit_window/edit_window.nml:465
-"U~p~percase" = "Herufi ~k~ubwa"
-# navigator/widgets/editor/edit_window/edit_window.nml:466, navigator/widgets/editor/edit_window/edit_window.nml:488
-"~L~owercase" = "Heruf~i~ ndogo"
+"Hide the marked block, or show it again" = "Ficha kipande kilichochaguliwa, au kionyeshe tena"
 # navigator/widgets/editor/edit_window/edit_window.nml:467
-"Capi~t~alize" = "He~r~ufi kubwa mwanzoni"
+"U~p~percase" = "Herufi ~k~ubwa"
+# navigator/widgets/editor/edit_window/edit_window.nml:468, navigator/widgets/editor/edit_window/edit_window.nml:490
+"~L~owercase" = "Heruf~i~ ndogo"
 # navigator/widgets/editor/edit_window/edit_window.nml:469
+"Capi~t~alize" = "He~r~ufi kubwa mwanzoni"
+# navigator/widgets/editor/edit_window/edit_window.nml:471
 "~S~ort" = "Pan~g~a"
-# navigator/widgets/editor/edit_window/edit_window.nml:470
-"Sort the lines by the column block" = "Panga mistari kwa kipande cha safu wima"
 # navigator/widgets/editor/edit_window/edit_window.nml:472
-"C~a~lculate sum" = "~J~umlisha"
-# navigator/widgets/editor/edit_window/edit_window.nml:473
-"Add up the column block's numbers; the sum goes to the clipboard" = "Jumlisha namba za kipande cha safu wima; jumla inaenda kwenye ubao wa kunakili"
+"Sort the lines by the column block" = "Panga mistari kwa kipande cha safu wima"
 # navigator/widgets/editor/edit_window/edit_window.nml:474
-"~M~isc" = "~M~engineyo"
+"C~a~lculate sum" = "~J~umlisha"
+# navigator/widgets/editor/edit_window/edit_window.nml:475
+"Add up the column block's numbers; the sum goes to the clipboard" = "Jumlisha namba za kipande cha safu wima; jumla inaenda kwenye ubao wa kunakili"
 # navigator/widgets/editor/edit_window/edit_window.nml:476
-"Insert ~d~ate" = "Ingiza ~t~arehe"
-# navigator/widgets/editor/edit_window/edit_window.nml:477
-"Insert ~t~ime" = "Ingiza ~s~aa"
+"~M~isc" = "~M~engineyo"
 # navigator/widgets/editor/edit_window/edit_window.nml:478
-"Du~p~licate line" = "~R~udufu mstari"
-# navigator/widgets/editor/edit_window/edit_window.nml:479, navigator/widgets/shell/main_menu/main_menu.nml:377
-"Character ta~b~le" = "~J~edwali la herufi"
+"Insert ~d~ate" = "Ingiza ~t~arehe"
+# navigator/widgets/editor/edit_window/edit_window.nml:479
+"Insert ~t~ime" = "Ingiza ~s~aa"
 # navigator/widgets/editor/edit_window/edit_window.nml:480
+"Du~p~licate line" = "~R~udufu mstari"
+# navigator/widgets/editor/edit_window/edit_window.nml:481, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "~J~edwali la herufi"
+# navigator/widgets/editor/edit_window/edit_window.nml:482
 "Line Dra~w~ing" = "~U~choraji wa mistari"
-# navigator/widgets/editor/edit_window/edit_window.nml:481
-"Draw lines with the arrow keys: off, single, double" = "Chora mistari kwa vitufe vya mishale: zima, mmoja, miwili"
 # navigator/widgets/editor/edit_window/edit_window.nml:483
+"Draw lines with the arrow keys: off, single, double" = "Chora mistari kwa vitufe vya mishale: zima, mmoja, miwili"
+# navigator/widgets/editor/edit_window/edit_window.nml:485
 "~U~ppercase" = "Herufi ~k~ubwa"
-# navigator/widgets/editor/edit_window/edit_window.nml:485, navigator/widgets/editor/edit_window/edit_window.nml:490, navigator/widgets/editor/edit_window/edit_window.nml:495
+# navigator/widgets/editor/edit_window/edit_window.nml:487, navigator/widgets/editor/edit_window/edit_window.nml:492, navigator/widgets/editor/edit_window/edit_window.nml:497
 "~W~ord" = "~N~eno"
-# navigator/widgets/editor/edit_window/edit_window.nml:486, navigator/widgets/editor/edit_window/edit_window.nml:491, navigator/widgets/editor/edit_window/edit_window.nml:496
+# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/edit_window/edit_window.nml:493, navigator/widgets/editor/edit_window/edit_window.nml:498
 "~L~ine" = "~M~stari"
-# navigator/widgets/editor/edit_window/edit_window.nml:493, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:495, navigator/widgets/editor/file_editor/mouse.py:114
 "~C~apitalize" = "Herufi kubwa ~m~wanzoni"
-# navigator/widgets/editor/edit_window/edit_window.nml:498
-"Optio~n~s" = "~C~haguo"
 # navigator/widgets/editor/edit_window/edit_window.nml:500
-"~B~ackspace indents" = "~B~ackspace hujongeza"
-# navigator/widgets/editor/edit_window/edit_window.nml:501
-"Backspace at a line's start goes back to an indent above" = "Backspace mwanzoni mwa mstari hurudi kwenye ujongezaji wa juu"
+"Optio~n~s" = "~C~haguo"
 # navigator/widgets/editor/edit_window/edit_window.nml:502
-"AutoB~r~ackets" = "~M~abano otomatiki"
+"~B~ackspace indents" = "~B~ackspace hujongeza"
 # navigator/widgets/editor/edit_window/edit_window.nml:503
-"Auto~i~ndent" = "~U~jongezaji otomatiki"
+"Backspace at a line's start goes back to an indent above" = "Backspace mwanzoni mwa mstari hurudi kwenye ujongezaji wa juu"
 # navigator/widgets/editor/edit_window/edit_window.nml:504
-"~A~uto wrap" = "~K~unja otomatiki"
-# navigator/widgets/editor/edit_window/edit_window.nml:505, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "~P~angilia unapokunja"
+"AutoB~r~ackets" = "~M~abano otomatiki"
+# navigator/widgets/editor/edit_window/edit_window.nml:505
+"Auto~i~ndent" = "~U~jongezaji otomatiki"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
-"Widen a wrapped line to the margin" = "Panua mstari uliokunjwa hadi kwenye pambizo"
+"~A~uto wrap" = "~K~unja otomatiki"
 # navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "~V~ipande vya wima"
+"~J~ustify on wrap" = "~P~angilia unapokunja"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
-"Mark column blocks instead of line ones" = "Chagua vipande vya safu wima badala ya vya mistari"
+"Widen a wrapped line to the margin" = "Panua mstari uliokunjwa hadi kwenye pambizo"
 # navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "~J~aza kwa ufanisi"
+"~V~ertical blocks" = "~V~ipande vya wima"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
-"Write blanks as tabs where they reach a tab stop" = "Andika nafasi kama vichupo pale zinapofikia kituo cha kichupo"
+"Mark column blocks instead of line ones" = "Chagua vipande vya safu wima badala ya vya mistari"
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "~J~aza kwa ufanisi"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
+"Write blanks as tabs where they reach a tab stop" = "Andika nafasi kama vichupo pale zinapofikia kituo cha kichupo"
+# navigator/widgets/editor/edit_window/edit_window.nml:514
 "~T~ab characters" = "~H~erufi za kichupo"
-# navigator/widgets/editor/edit_window/edit_window.nml:513
-"Tab types tab characters, not spaces" = "Tab huandika herufi za kichupo, si nafasi"
 # navigator/widgets/editor/edit_window/edit_window.nml:515
+"Tab types tab characters, not spaces" = "Tab huandika herufi za kichupo, si nafasi"
+# navigator/widgets/editor/edit_window/edit_window.nml:517
 "Soft ~w~rap" = "Ku~n~ja laini"
-# navigator/widgets/editor/edit_window/edit_window.nml:516
-"Show long lines wrapped at the edge, the text unchanged" = "Onyesha mistari mirefu ikiwa imekunjwa ukingoni, maandishi bila kubadilika"
 # navigator/widgets/editor/edit_window/edit_window.nml:518
+"Show long lines wrapped at the edge, the text unchanged" = "Onyesha mistari mirefu ikiwa imekunjwa ukingoni, maandishi bila kubadilika"
+# navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "~O~nyesho lililogawanywa"
-# navigator/widgets/editor/edit_window/edit_window.nml:519, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
 "Show a Markdown or HTML text rendered beside itself" = "Onyesha maandishi ya Markdown au HTML yakiwa yametolewa kando yake"
-# navigator/widgets/editor/edit_window/edit_window.nml:521
+# navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "Namba ~z~a mistari"
-# navigator/widgets/editor/edit_window/edit_window.nml:522
-"Number the lines in a gutter beside the text" = "Weka namba kwenye mistari katika ukanda kando ya maandishi"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
-"Lan~g~uage server" = "Seva ya ~l~ugha"
-# navigator/widgets/editor/edit_window/edit_window.nml:525
-"Open the text on the language server lsp.ini names for it" = "Fungua maandishi kwenye seva ya lugha ambayo lsp.ini inaitaja kwa ajili yake"
+"Number the lines in a gutter beside the text" = "Weka namba kwenye mistari katika ukanda kando ya maandishi"
 # navigator/widgets/editor/edit_window/edit_window.nml:526
-"Current ~l~ine highlight" = "Angazia mstari ~w~a sasa"
+"Lan~g~uage server" = "Seva ya ~l~ugha"
 # navigator/widgets/editor/edit_window/edit_window.nml:527
-"Current ~c~olumn highlight" = "Angazia ~s~afu wima ya sasa"
+"Open the text on the language server lsp.ini names for it" = "Fungua maandishi kwenye seva ya lugha ambayo lsp.ini inaitaja kwa ajili yake"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
-"Syntax ~h~ighlight" = "~A~ngazia sintaksia"
+"Current ~l~ine highlight" = "Angazia mstari ~w~a sasa"
+# navigator/widgets/editor/edit_window/edit_window.nml:529
+"Current ~c~olumn highlight" = "Angazia ~s~afu wima ya sasa"
 # navigator/widgets/editor/edit_window/edit_window.nml:530
+"Syntax ~h~ighlight" = "~A~ngazia sintaksia"
+# navigator/widgets/editor/edit_window/edit_window.nml:532
 "Show hi~d~den characters" = "Onyesha herufi ~f~iche"
-# navigator/widgets/editor/edit_window/edit_window.nml:535
+# navigator/widgets/editor/edit_window/edit_window.nml:537
 "File t~y~pe" = "A~i~na ya faili"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Badilisha"
@@ -4221,7 +4221,7 @@ flag = "KE"
 "Only for Markdown and HTML files" = "Kwa faili za Markdown na HTML pekee"
 # navigator/widgets/editor/edit_window/edit_window.py:1310
 "Untitled" = "Bila jina"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:876
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "Hakuna kipande kilichowekwa alama"
 # navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "Nakili kipande kwenda"
@@ -4279,37 +4279,37 @@ flag = "KE"
 "macros.ini has no macro for this file" = "macros.ini haina makro ya faili hii"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "Si amri ya kihariri: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:905
+# navigator/widgets/editor/file_editor/file_editor.py:906
 "Not with soft wrap" = "Si pamoja na kunja laini"
-# navigator/widgets/editor/file_editor/file_editor.py:907
+# navigator/widgets/editor/file_editor/file_editor.py:908
 "Not with column blocks" = "Si pamoja na vipande vya safu wima"
-# navigator/widgets/editor/file_editor/file_editor.py:787
+# navigator/widgets/editor/file_editor/file_editor.py:788
 "no file name" = "hakuna jina la faili"
-# navigator/widgets/editor/file_editor/file_editor.py:879, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:880, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "Hakuna cha kutendua"
-# navigator/widgets/editor/file_editor/file_editor.py:882
+# navigator/widgets/editor/file_editor/file_editor.py:883
 "Nothing to redo" = "Hakuna cha kurudia"
-# navigator/widgets/editor/file_editor/file_editor.py:895
+# navigator/widgets/editor/file_editor/file_editor.py:896
 "The clipboard is empty" = "Ubao wa kunakili ni mtupu"
-# navigator/widgets/editor/file_editor/file_editor.py:902
+# navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Maandishi ni matupu"
-# navigator/widgets/editor/file_editor/file_editor.py:913
+# navigator/widgets/editor/file_editor/file_editor.py:914
 "The language server has reported no problems" = "Seva ya lugha haijaripoti matatizo yoyote"
-# navigator/widgets/editor/file_editor/file_editor.py:916
+# navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Muundo wa mstari hufanya kazi kwenye vipande vya mistari"
-# navigator/widgets/editor/file_editor/file_editor.py:1137
-"Line and column: a click goes to a line" = "Mstari na safu wima: kubofya huenda kwenye mstari"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
-"The character's code: a click opens the character table" = "Msimbo wa herufi: kubofya hufungua jedwali la herufi"
+"Line and column: a click goes to a line" = "Mstari na safu wima: kubofya huenda kwenye mstari"
 # navigator/widgets/editor/file_editor/file_editor.py:1139
-"Vertical blocks: a click makes them stream blocks" = "Vipande wima: kubofya huvifanya vipande vya mtiririko"
+"The character's code: a click opens the character table" = "Msimbo wa herufi: kubofya hufungua jedwali la herufi"
 # navigator/widgets/editor/file_editor/file_editor.py:1140
+"Vertical blocks: a click makes them stream blocks" = "Vipande wima: kubofya huvifanya vipande vya mtiririko"
+# navigator/widgets/editor/file_editor/file_editor.py:1141
 "Stream blocks: a click makes them vertical" = "Vipande vya mtiririko: kubofya huvifanya wima"
-# navigator/widgets/editor/file_editor/file_editor.py:1195
+# navigator/widgets/editor/file_editor/file_editor.py:1196
 "Line endings: a click makes them the next kind, a right click offers them all" = "Miisho ya mistari: kubofya huibadilisha kuwa aina inayofuata, kubofya kulia huonyesha zote"
-# navigator/widgets/editor/file_editor/file_editor.py:1197
+# navigator/widgets/editor/file_editor/file_editor.py:1198
 "Encoding: a click reopens or saves the text in another" = "Usimbaji: kubofya hufungua upya au kuhifadhi maandishi kwa usimbaji mwingine"
-# navigator/widgets/editor/file_editor/file_editor.py:886
+# navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "Kialama {n} hakijawekwa"
 # navigator/widgets/editor/file_editor/language.py:114
 "The language server {name} could not be started: {why}" = "Seva ya lugha {name} haikuweza kuanzishwa: {why}"
@@ -4317,19 +4317,21 @@ flag = "KE"
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Maandishi yana herufi ambazo {encoding} haiwezi kuandika, kwa hivyo hayana baiti za kusoma tena."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Maandishi hayasomeki kama {encoding}."
-# navigator/widgets/editor/file_editor/mouse.py:76
+# navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "~N~enda kwenye mstari..."
-# navigator/widgets/editor/file_editor/mouse.py:78
+# navigator/widgets/editor/file_editor/mouse.py:92
+"Language server t~o~ols" = "~Z~ana za seva ya lugha"
+# navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "~J~ongeza kipande"
-# navigator/widgets/editor/file_editor/mouse.py:79
+# navigator/widgets/editor/file_editor/mouse.py:110
 "U~n~indent block" = "~R~udisha ujongezaji wa kipande"
-# navigator/widgets/editor/file_editor/mouse.py:80
+# navigator/widgets/editor/file_editor/mouse.py:111
 "Change ca~s~e" = "Badilisha ~u~kubwa wa herufi"
-# navigator/widgets/editor/file_editor/mouse.py:81
+# navigator/widgets/editor/file_editor/mouse.py:112
 "~U~pper case" = "Herufi ~k~ubwa"
-# navigator/widgets/editor/file_editor/mouse.py:82
+# navigator/widgets/editor/file_editor/mouse.py:113
 "~L~ower case" = "Herufi ~n~dogo"
-# navigator/widgets/editor/file_editor/mouse.py:85
+# navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "~H~ifadhi"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "Baadhi ya mabadiliko hayakufanywa: faili za kuunda, kubadilisha jina au kufuta"
@@ -7045,3 +7047,7 @@ flag = "KE"
 "Words added to every Remote shell's ssh command, before a connection's own" = "Maneno yanayoongezwa kwenye amri ya ssh ya kila Ganda la mbali, kabla ya yale ya muunganisho wenyewe"
 # navigator/settings.py
 "Seconds between looks at a server's directory for Auto refresh; 0 never" = "Sekunde kati ya kutazama folda ya seva kwa Onyesha upya kiotomatiki; 0 kamwe"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"~L~anguage server" = "~S~eva ya lugha"

@@ -334,6 +334,7 @@ class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Sea
         # for its next and previous difference.
         "alt+down": NextProblem,
         "alt+up": PreviousProblem,
+        "ctrl+alt+p": ShowProblems,
         # And its answers about a name: VS Code's F12 and Shift+F12, JetBrains'
         # Ctrl+Alt+Left for back; Ctrl+Shift+I, *info* (Ctrl+Q being the
         # WordStar presets' chord), needs the kitty protocol -- the menu

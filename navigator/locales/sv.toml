@@ -91,9 +91,9 @@ flag = "SE"
 "~E~ditor" = "~E~ditor"
 # navigator/widgets/editor/edit_window/edit_window.nml:265
 "Editing, the file, search, paragraphs and blocks" = "Redigering, filen, sökning, stycken och block"
-# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:63
+# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:75
 "~U~ndo" = "Ån~g~ra"
-# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:64
+# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:76
 "R~e~do" = "Gör ~o~m"
 # navigator/widgets/editor/edit_window/edit_window.nml:276
 "C~o~py to..." = "Ko~p~iera till..."
@@ -107,9 +107,9 @@ flag = "SE"
 "Delete the selection without copying it to the clipboard" = "Ta bort markeringen utan att kopiera den till urklipp"
 # navigator/widgets/editor/edit_window/edit_window.nml:290
 "Delete a line, a word or the rest of the line" = "Ta bort en rad, ett ord eller resten av raden"
-# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:70
+# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:82
 "~D~elete line" = "Ta bort ~r~ad"
-# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:71
+# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:83
 "Delete ~w~ord left" = "Ta bort ~o~rd till vänster"
 # navigator/widgets/editor/edit_window/edit_window.nml:293
 "Delete word ri~g~ht" = "Ta bort ord till ~h~öger"
@@ -155,9 +155,9 @@ flag = "SE"
 "Search as you type, in a bar over the text" = "Sök medan du skriver, i ett fält över texten"
 # navigator/widgets/editor/edit_window/edit_window.nml:327
 "Replace b~a~r" = "Ersätt~n~ingsfält"
-# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
+# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:86
 "~F~ind..." = "~S~ök..."
-# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:75
+# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:87
 "~R~eplace..." = "~E~rsätt..."
 # navigator/widgets/editor/edit_window/edit_window.nml:331
 "~S~earch again" = "Sök ~i~gen"
@@ -169,269 +169,269 @@ flag = "SE"
 "~M~atching bracket" = "~M~otsvarande parentes"
 # navigator/widgets/editor/edit_window/edit_window.nml:336
 "Jump to the bracket that pairs with the one at the cursor" = "Hoppa till parentesen som hör ihop med den vid markören"
-# navigator/widgets/editor/edit_window/edit_window.nml:339
-"~L~anguage server" = "Sp~r~åkserver"
 # navigator/widgets/editor/edit_window/edit_window.nml:341
-"Ne~x~t problem" = "Näs~t~a problem"
-# navigator/widgets/editor/edit_window/edit_window.nml:342
-"Go to the next thing the language server reported" = "Gå till nästa sak som språkservern rapporterade"
-# navigator/widgets/editor/edit_window/edit_window.nml:343
-"~P~revious problem" = "Fö~r~egående problem"
-# navigator/widgets/editor/edit_window/edit_window.nml:344
-"Go to the thing the language server reported before the cursor" = "Gå till det som språkservern rapporterade före markören"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Probl~e~ms..." = "Pr~o~blem..."
-# navigator/widgets/editor/edit_window/edit_window.nml:346
-"Everything the language server reported, to choose one to go to" = "Allt som språkservern rapporterade, för att välja ett att gå till"
-# navigator/widgets/editor/edit_window/edit_window.nml:348
-"Go to ~d~efinition" = "Gå till ~d~efinition"
-# navigator/widgets/editor/edit_window/edit_window.nml:349
-"Go to where the name at the cursor is defined" = "Gå till platsen där namnet vid markören definieras"
-# navigator/widgets/editor/edit_window/edit_window.nml:350
-"Find ~r~eferences..." = "~H~itta referenser..."
-# navigator/widgets/editor/edit_window/edit_window.nml:351
-"Every place the name at the cursor is used, to choose one to go to" = "Varje plats där namnet vid markören används, för att välja en att gå till"
-# navigator/widgets/editor/edit_window/edit_window.nml:352
-"Go ~b~ack" = "Gå till~b~aka"
-# navigator/widgets/editor/edit_window/edit_window.nml:353
-"Back to where the last definition or reference was gone to from" = "Tillbaka dit det senaste hoppet till en definition eller referens gjordes från"
-# navigator/widgets/editor/edit_window/edit_window.nml:354
-"Symbol ~i~nfo" = "Symbol~i~nformation"
-# navigator/widgets/editor/edit_window/edit_window.nml:355
-"What the language server says about the name at the cursor" = "Vad språkservern säger om namnet vid markören"
-# navigator/widgets/editor/edit_window/edit_window.nml:357
-"~C~omplete" = "~K~omplettera"
-# navigator/widgets/editor/edit_window/edit_window.nml:358
-"The names the language server offers for what is being typed" = "Namnen som språkservern föreslår för det som skrivs"
-# navigator/widgets/editor/edit_window/edit_window.nml:359
-"Para~m~eter info" = "~P~arameterinformation"
-# navigator/widgets/editor/edit_window/edit_window.nml:360
-"The signature of the call the cursor is in, its current parameter set apart" = "Signaturen för anropet som markören står i, med den aktuella parametern framhävd"
-# navigator/widgets/editor/edit_window/edit_window.nml:362
-"~F~ormat" = "~F~ormatera"
-# navigator/widgets/editor/edit_window/edit_window.nml:363
-"Lay the text out as the language server does; with a block marked, its lines" = "Formatera texten som språkservern gör det; med ett block markerat, dess rader"
-# navigator/widgets/editor/edit_window/edit_window.nml:364
-"Re~n~ame..." = "Byt ~n~amn..."
-# navigator/widgets/editor/edit_window/edit_window.nml:365
-"Rename the name at the cursor everywhere it is used, in every file" = "Byt namn på namnet vid markören överallt där det används, i varje fil"
-# navigator/widgets/editor/edit_window/edit_window.nml:366
-"~A~ctions..." = "Åt~g~ärder..."
-# navigator/widgets/editor/edit_window/edit_window.nml:367
-"What the language server offers to do here: fix a problem, tidy the imports" = "Vad språkservern erbjuder att göra här: rätta ett problem, städa importerna"
-# navigator/widgets/editor/edit_window/edit_window.nml:372
 "Pla~c~e marker" = "~P~lacera markör"
-# navigator/widgets/editor/edit_window/edit_window.nml:374
+# navigator/widgets/editor/edit_window/edit_window.nml:343
 "Keep the cursor's place as one of nine markers" = "Spara markörens plats som en av nio markeringar"
-# navigator/widgets/editor/edit_window/edit_window.nml:375, navigator/widgets/editor/edit_window/edit_window.nml:396
+# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
 "Marker ~1~" = "Markering ~1~"
-# navigator/widgets/editor/edit_window/edit_window.nml:376
+# navigator/widgets/editor/edit_window/edit_window.nml:345
 "Keep the cursor's place as marker 1" = "Spara markörens plats som markering 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:377, navigator/widgets/editor/edit_window/edit_window.nml:398
+# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
 "Marker ~2~" = "Markering ~2~"
-# navigator/widgets/editor/edit_window/edit_window.nml:378
+# navigator/widgets/editor/edit_window/edit_window.nml:347
 "Keep the cursor's place as marker 2" = "Spara markörens plats som markering 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:379, navigator/widgets/editor/edit_window/edit_window.nml:400
+# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
 "Marker ~3~" = "Markering ~3~"
-# navigator/widgets/editor/edit_window/edit_window.nml:380
+# navigator/widgets/editor/edit_window/edit_window.nml:349
 "Keep the cursor's place as marker 3" = "Spara markörens plats som markering 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:381, navigator/widgets/editor/edit_window/edit_window.nml:402
+# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
 "Marker ~4~" = "Markering ~4~"
-# navigator/widgets/editor/edit_window/edit_window.nml:382
+# navigator/widgets/editor/edit_window/edit_window.nml:351
 "Keep the cursor's place as marker 4" = "Spara markörens plats som markering 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:383, navigator/widgets/editor/edit_window/edit_window.nml:404
+# navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
 "Marker ~5~" = "Markering ~5~"
-# navigator/widgets/editor/edit_window/edit_window.nml:384
+# navigator/widgets/editor/edit_window/edit_window.nml:353
 "Keep the cursor's place as marker 5" = "Spara markörens plats som markering 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:406
+# navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
 "Marker ~6~" = "Markering ~6~"
-# navigator/widgets/editor/edit_window/edit_window.nml:386
+# navigator/widgets/editor/edit_window/edit_window.nml:355
 "Keep the cursor's place as marker 6" = "Spara markörens plats som markering 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:408
+# navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
 "Marker ~7~" = "Markering ~7~"
-# navigator/widgets/editor/edit_window/edit_window.nml:388
+# navigator/widgets/editor/edit_window/edit_window.nml:357
 "Keep the cursor's place as marker 7" = "Spara markörens plats som markering 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:410
+# navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
 "Marker ~8~" = "Markering ~8~"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
+# navigator/widgets/editor/edit_window/edit_window.nml:359
 "Keep the cursor's place as marker 8" = "Spara markörens plats som markering 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/edit_window/edit_window.nml:412
+# navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
 "Marker ~9~" = "Markering ~9~"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
+# navigator/widgets/editor/edit_window/edit_window.nml:361
 "Keep the cursor's place as marker 9" = "Spara markörens plats som markering 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:393
+# navigator/widgets/editor/edit_window/edit_window.nml:362
 "G~o~ to marker" = "Gå ti~l~l markering"
-# navigator/widgets/editor/edit_window/edit_window.nml:395
+# navigator/widgets/editor/edit_window/edit_window.nml:364
 "Take the cursor back to a place kept as a marker" = "För markören tillbaka till en plats sparad som markering"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
+# navigator/widgets/editor/edit_window/edit_window.nml:366
 "Take the cursor back to marker 1" = "För markören tillbaka till markering 1"
-# navigator/widgets/editor/edit_window/edit_window.nml:399
+# navigator/widgets/editor/edit_window/edit_window.nml:368
 "Take the cursor back to marker 2" = "För markören tillbaka till markering 2"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
+# navigator/widgets/editor/edit_window/edit_window.nml:370
 "Take the cursor back to marker 3" = "För markören tillbaka till markering 3"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
+# navigator/widgets/editor/edit_window/edit_window.nml:372
 "Take the cursor back to marker 4" = "För markören tillbaka till markering 4"
-# navigator/widgets/editor/edit_window/edit_window.nml:405
+# navigator/widgets/editor/edit_window/edit_window.nml:374
 "Take the cursor back to marker 5" = "För markören tillbaka till markering 5"
-# navigator/widgets/editor/edit_window/edit_window.nml:407
+# navigator/widgets/editor/edit_window/edit_window.nml:376
 "Take the cursor back to marker 6" = "För markören tillbaka till markering 6"
-# navigator/widgets/editor/edit_window/edit_window.nml:409
+# navigator/widgets/editor/edit_window/edit_window.nml:378
 "Take the cursor back to marker 7" = "För markören tillbaka till markering 7"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
+# navigator/widgets/editor/edit_window/edit_window.nml:380
 "Take the cursor back to marker 8" = "För markören tillbaka till markering 8"
-# navigator/widgets/editor/edit_window/edit_window.nml:413
+# navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "För markören tillbaka till markering 9"
-# navigator/widgets/editor/edit_window/edit_window.nml:414
+# navigator/widgets/editor/edit_window/edit_window.nml:387
+"Language ser~v~er" = ""
+# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
+"Ne~x~t problem" = "Näs~t~a problem"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Go to the next thing the language server reported" = "Gå till nästa sak som språkservern rapporterade"
+# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
+"~P~revious problem" = "Fö~r~egående problem"
+# navigator/widgets/editor/edit_window/edit_window.nml:392
+"Go to the thing the language server reported before the cursor" = "Gå till det som språkservern rapporterade före markören"
+# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
+"Probl~e~ms..." = "Pr~o~blem..."
+# navigator/widgets/editor/edit_window/edit_window.nml:394
+"Everything the language server reported, to choose one to go to" = "Allt som språkservern rapporterade, för att välja ett att gå till"
+# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
+"Go to ~d~efinition" = "Gå till ~d~efinition"
+# navigator/widgets/editor/edit_window/edit_window.nml:397
+"Go to where the name at the cursor is defined" = "Gå till platsen där namnet vid markören definieras"
+# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
+"Find ~r~eferences..." = "~H~itta referenser..."
+# navigator/widgets/editor/edit_window/edit_window.nml:399
+"Every place the name at the cursor is used, to choose one to go to" = "Varje plats där namnet vid markören används, för att välja en att gå till"
+# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
+"Go ~b~ack" = "Gå till~b~aka"
+# navigator/widgets/editor/edit_window/edit_window.nml:401
+"Back to where the last definition or reference was gone to from" = "Tillbaka dit det senaste hoppet till en definition eller referens gjordes från"
+# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
+"Symbol ~i~nfo" = "Symbol~i~nformation"
+# navigator/widgets/editor/edit_window/edit_window.nml:403
+"What the language server says about the name at the cursor" = "Vad språkservern säger om namnet vid markören"
+# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
+"~C~omplete" = "~K~omplettera"
+# navigator/widgets/editor/edit_window/edit_window.nml:406
+"The names the language server offers for what is being typed" = "Namnen som språkservern föreslår för det som skrivs"
+# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
+"Para~m~eter info" = "~P~arameterinformation"
+# navigator/widgets/editor/edit_window/edit_window.nml:408
+"The signature of the call the cursor is in, its current parameter set apart" = "Signaturen för anropet som markören står i, med den aktuella parametern framhävd"
+# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
+"~F~ormat" = "~F~ormatera"
+# navigator/widgets/editor/edit_window/edit_window.nml:411
+"Lay the text out as the language server does; with a block marked, its lines" = "Formatera texten som språkservern gör det; med ett block markerat, dess rader"
+# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
+"Re~n~ame..." = "Byt ~n~amn..."
+# navigator/widgets/editor/edit_window/edit_window.nml:413
+"Rename the name at the cursor everywhere it is used, in every file" = "Byt namn på namnet vid markören överallt där det används, i varje fil"
+# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
+"~A~ctions..." = "Åt~g~ärder..."
+# navigator/widgets/editor/edit_window/edit_window.nml:415
+"What the language server offers to do here: fix a problem, tidy the imports" = "Vad språkservern erbjuder att göra här: rätta ett problem, städa importerna"
+# navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "Sty~c~ke"
-# navigator/widgets/editor/edit_window/edit_window.nml:416, navigator/widgets/editor/edit_window/edit_window.nml:428
-"~J~ustify" = "~M~arginaljustera"
-# navigator/widgets/editor/edit_window/edit_window.nml:417
-"Justify the block's paragraph to both margins" = "Justera blockets stycke mot båda marginalerna"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
+"~J~ustify" = "~M~arginaljustera"
+# navigator/widgets/editor/edit_window/edit_window.nml:419
+"Justify the block's paragraph to both margins" = "Justera blockets stycke mot båda marginalerna"
+# navigator/widgets/editor/edit_window/edit_window.nml:420, navigator/widgets/editor/edit_window/edit_window.nml:432
 "~R~ight" = "~H~öger"
-# navigator/widgets/editor/edit_window/edit_window.nml:419, navigator/widgets/editor/edit_window/edit_window.nml:432
+# navigator/widgets/editor/edit_window/edit_window.nml:421, navigator/widgets/editor/edit_window/edit_window.nml:434
 "~L~eft" = "~V~änster"
-# navigator/widgets/editor/edit_window/edit_window.nml:420, navigator/widgets/editor/edit_window/edit_window.nml:434
+# navigator/widgets/editor/edit_window/edit_window.nml:422, navigator/widgets/editor/edit_window/edit_window.nml:436
 "~C~enter" = "~C~entrera"
-# navigator/widgets/editor/edit_window/edit_window.nml:425
-"Current li~n~e" = "Aktuell ~r~ad"
 # navigator/widgets/editor/edit_window/edit_window.nml:427
-"Format the cursor's line alone" = "Formatera bara markörens rad"
+"Current li~n~e" = "Aktuell ~r~ad"
 # navigator/widgets/editor/edit_window/edit_window.nml:429
-"Justify the cursor's line to both margins" = "Justera markörens rad mot båda marginalerna"
+"Format the cursor's line alone" = "Formatera bara markörens rad"
 # navigator/widgets/editor/edit_window/edit_window.nml:431
-"Put the cursor's line against the right margin" = "Lägg markörens rad mot högermarginalen"
+"Justify the cursor's line to both margins" = "Justera markörens rad mot båda marginalerna"
 # navigator/widgets/editor/edit_window/edit_window.nml:433
-"Put the cursor's line at the left margin" = "Lägg markörens rad vid vänstermarginalen"
+"Put the cursor's line against the right margin" = "Lägg markörens rad mot högermarginalen"
 # navigator/widgets/editor/edit_window/edit_window.nml:435
-"Center the cursor's line between the margins" = "Centrera markörens rad mellan marginalerna"
+"Put the cursor's line at the left margin" = "Lägg markörens rad vid vänstermarginalen"
 # navigator/widgets/editor/edit_window/edit_window.nml:437
+"Center the cursor's line between the margins" = "Centrera markörens rad mellan marginalerna"
+# navigator/widgets/editor/edit_window/edit_window.nml:439
 "~M~argins..." = "M~a~rginaler..."
-# navigator/widgets/editor/edit_window/edit_window.nml:438, navigator/widgets/editor/edit_window/edit_window.nml:487, navigator/widgets/editor/edit_window/edit_window.nml:492 ...
+# navigator/widgets/editor/edit_window/edit_window.nml:440, navigator/widgets/editor/edit_window/edit_window.nml:489, navigator/widgets/editor/edit_window/edit_window.nml:494 ...
 "~B~lock" = "~B~lock"
-# navigator/widgets/editor/edit_window/edit_window.nml:443
-"Mar~k~ start" = "Markera ~b~örjan"
-# navigator/widgets/editor/edit_window/edit_window.nml:444
-"Begin the block at the cursor" = "Börja blocket vid markören"
 # navigator/widgets/editor/edit_window/edit_window.nml:445
-"Mark ~e~nd" = "Markera s~l~ut"
+"Mar~k~ start" = "Markera ~b~örjan"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"End the block at the cursor" = "Avsluta blocket vid markören"
+"Begin the block at the cursor" = "Börja blocket vid markören"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Mark ~w~ord" = "Markera ~o~rd"
+"Mark ~e~nd" = "Markera s~l~ut"
 # navigator/widgets/editor/edit_window/edit_window.nml:448
-"Mark the word at the cursor as the block" = "Markera ordet vid markören som block"
+"End the block at the cursor" = "Avsluta blocket vid markören"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Mark li~n~e" = "Markera ~r~ad"
+"Mark ~w~ord" = "Markera ~o~rd"
 # navigator/widgets/editor/edit_window/edit_window.nml:450
-"Mark the cursor's line as the block" = "Markera markörens rad som block"
+"Mark the word at the cursor as the block" = "Markera ordet vid markören som block"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"Mark li~n~e" = "Markera ~r~ad"
 # navigator/widgets/editor/edit_window/edit_window.nml:452
-"~G~o to block start" = "~G~å till blockets början"
-# navigator/widgets/editor/edit_window/edit_window.nml:453
-"Take the cursor to where the block begins" = "För markören dit blocket börjar"
+"Mark the cursor's line as the block" = "Markera markörens rad som block"
 # navigator/widgets/editor/edit_window/edit_window.nml:454
-"Go to block en~d~" = "Gå ~t~ill blockets slut"
+"~G~o to block start" = "~G~å till blockets början"
 # navigator/widgets/editor/edit_window/edit_window.nml:455
-"Take the cursor to where the block ends" = "För markören dit blocket slutar"
+"Take the cursor to where the block begins" = "För markören dit blocket börjar"
+# navigator/widgets/editor/edit_window/edit_window.nml:456
+"Go to block en~d~" = "Gå ~t~ill blockets slut"
 # navigator/widgets/editor/edit_window/edit_window.nml:457
-"~M~ove" = "~F~lytta"
+"Take the cursor to where the block ends" = "För markören dit blocket slutar"
 # navigator/widgets/editor/edit_window/edit_window.nml:459
+"~M~ove" = "~F~lytta"
+# navigator/widgets/editor/edit_window/edit_window.nml:461
 "~I~ndent" = "~I~ndrag"
-# navigator/widgets/editor/edit_window/edit_window.nml:460
-"~U~nindent" = "~M~insk indrag"
 # navigator/widgets/editor/edit_window/edit_window.nml:462
+"~U~nindent" = "~M~insk indrag"
+# navigator/widgets/editor/edit_window/edit_window.nml:464
 "~H~ide/show block" = "~D~ölj/visa block"
-# navigator/widgets/editor/edit_window/edit_window.nml:463
-"Hide the marked block, or show it again" = "Dölj det markerade blocket, eller visa det igen"
 # navigator/widgets/editor/edit_window/edit_window.nml:465
-"U~p~percase" = "~V~ersaler"
-# navigator/widgets/editor/edit_window/edit_window.nml:466, navigator/widgets/editor/edit_window/edit_window.nml:488
-"~L~owercase" = "G~e~mener"
+"Hide the marked block, or show it again" = "Dölj det markerade blocket, eller visa det igen"
 # navigator/widgets/editor/edit_window/edit_window.nml:467
-"Capi~t~alize" = "Stor bo~k~stav först"
+"U~p~percase" = "~V~ersaler"
+# navigator/widgets/editor/edit_window/edit_window.nml:468, navigator/widgets/editor/edit_window/edit_window.nml:490
+"~L~owercase" = "G~e~mener"
 # navigator/widgets/editor/edit_window/edit_window.nml:469
+"Capi~t~alize" = "Stor bo~k~stav först"
+# navigator/widgets/editor/edit_window/edit_window.nml:471
 "~S~ort" = "~S~ortera"
-# navigator/widgets/editor/edit_window/edit_window.nml:470
-"Sort the lines by the column block" = "Sortera raderna efter kolumnblocket"
 # navigator/widgets/editor/edit_window/edit_window.nml:472
-"C~a~lculate sum" = "Beräkna s~u~mma"
-# navigator/widgets/editor/edit_window/edit_window.nml:473
-"Add up the column block's numbers; the sum goes to the clipboard" = "Summera kolumnblockets tal; summan går till urklipp"
+"Sort the lines by the column block" = "Sortera raderna efter kolumnblocket"
 # navigator/widgets/editor/edit_window/edit_window.nml:474
-"~M~isc" = "~D~iverse"
+"C~a~lculate sum" = "Beräkna s~u~mma"
+# navigator/widgets/editor/edit_window/edit_window.nml:475
+"Add up the column block's numbers; the sum goes to the clipboard" = "Summera kolumnblockets tal; summan går till urklipp"
 # navigator/widgets/editor/edit_window/edit_window.nml:476
-"Insert ~d~ate" = "Infoga ~d~atum"
-# navigator/widgets/editor/edit_window/edit_window.nml:477
-"Insert ~t~ime" = "Infoga ~t~id"
+"~M~isc" = "~D~iverse"
 # navigator/widgets/editor/edit_window/edit_window.nml:478
-"Du~p~licate line" = "Du~p~licera rad"
-# navigator/widgets/editor/edit_window/edit_window.nml:479, navigator/widgets/shell/main_menu/main_menu.nml:377
-"Character ta~b~le" = "Te~c~kentabell"
+"Insert ~d~ate" = "Infoga ~d~atum"
+# navigator/widgets/editor/edit_window/edit_window.nml:479
+"Insert ~t~ime" = "Infoga ~t~id"
 # navigator/widgets/editor/edit_window/edit_window.nml:480
+"Du~p~licate line" = "Du~p~licera rad"
+# navigator/widgets/editor/edit_window/edit_window.nml:481, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "Te~c~kentabell"
+# navigator/widgets/editor/edit_window/edit_window.nml:482
 "Line Dra~w~ing" = "Rita ~l~injer"
-# navigator/widgets/editor/edit_window/edit_window.nml:481
-"Draw lines with the arrow keys: off, single, double" = "Rita linjer med piltangenterna: av, enkel, dubbel"
 # navigator/widgets/editor/edit_window/edit_window.nml:483
+"Draw lines with the arrow keys: off, single, double" = "Rita linjer med piltangenterna: av, enkel, dubbel"
+# navigator/widgets/editor/edit_window/edit_window.nml:485
 "~U~ppercase" = "~V~ersaler"
-# navigator/widgets/editor/edit_window/edit_window.nml:485, navigator/widgets/editor/edit_window/edit_window.nml:490, navigator/widgets/editor/edit_window/edit_window.nml:495
+# navigator/widgets/editor/edit_window/edit_window.nml:487, navigator/widgets/editor/edit_window/edit_window.nml:492, navigator/widgets/editor/edit_window/edit_window.nml:497
 "~W~ord" = "~O~rd"
-# navigator/widgets/editor/edit_window/edit_window.nml:486, navigator/widgets/editor/edit_window/edit_window.nml:491, navigator/widgets/editor/edit_window/edit_window.nml:496
+# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/edit_window/edit_window.nml:493, navigator/widgets/editor/edit_window/edit_window.nml:498
 "~L~ine" = "~R~ad"
-# navigator/widgets/editor/edit_window/edit_window.nml:493, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:495, navigator/widgets/editor/file_editor/mouse.py:114
 "~C~apitalize" = "Stor ~b~okstav först"
-# navigator/widgets/editor/edit_window/edit_window.nml:498
-"Optio~n~s" = "Alter~n~ativ"
 # navigator/widgets/editor/edit_window/edit_window.nml:500
-"~B~ackspace indents" = "~B~ackstegsindrag"
-# navigator/widgets/editor/edit_window/edit_window.nml:501
-"Backspace at a line's start goes back to an indent above" = "Backsteg i början av en rad går tillbaka till ett indrag ovanför"
+"Optio~n~s" = "Alter~n~ativ"
 # navigator/widgets/editor/edit_window/edit_window.nml:502
-"AutoB~r~ackets" = "Auto~p~arenteser"
+"~B~ackspace indents" = "~B~ackstegsindrag"
 # navigator/widgets/editor/edit_window/edit_window.nml:503
-"Auto~i~ndent" = "Auto~i~ndrag"
+"Backspace at a line's start goes back to an indent above" = "Backsteg i början av en rad går tillbaka till ett indrag ovanför"
 # navigator/widgets/editor/edit_window/edit_window.nml:504
-"~A~uto wrap" = "~A~utomatisk radbrytning"
-# navigator/widgets/editor/edit_window/edit_window.nml:505, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "~J~ustera vid radbrytning"
+"AutoB~r~ackets" = "Auto~p~arenteser"
+# navigator/widgets/editor/edit_window/edit_window.nml:505
+"Auto~i~ndent" = "Auto~i~ndrag"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
-"Widen a wrapped line to the margin" = "Bredda en bruten rad till marginalen"
+"~A~uto wrap" = "~A~utomatisk radbrytning"
 # navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "~V~ertikala block"
+"~J~ustify on wrap" = "~J~ustera vid radbrytning"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
-"Mark column blocks instead of line ones" = "Markera kolumnblock i stället för radblock"
+"Widen a wrapped line to the margin" = "Bredda en bruten rad till marginalen"
 # navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "Opti~m~al fyllning"
+"~V~ertical blocks" = "~V~ertikala block"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
-"Write blanks as tabs where they reach a tab stop" = "Skriv blanksteg som tabbar där de når ett tabbstopp"
+"Mark column blocks instead of line ones" = "Markera kolumnblock i stället för radblock"
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "Opti~m~al fyllning"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
+"Write blanks as tabs where they reach a tab stop" = "Skriv blanksteg som tabbar där de når ett tabbstopp"
+# navigator/widgets/editor/edit_window/edit_window.nml:514
 "~T~ab characters" = "~T~abbtecken"
-# navigator/widgets/editor/edit_window/edit_window.nml:513
-"Tab types tab characters, not spaces" = "Tabb skriver tabbtecken, inte blanksteg"
 # navigator/widgets/editor/edit_window/edit_window.nml:515
+"Tab types tab characters, not spaces" = "Tabb skriver tabbtecken, inte blanksteg"
+# navigator/widgets/editor/edit_window/edit_window.nml:517
 "Soft ~w~rap" = "Mjuk radbr~y~tning"
-# navigator/widgets/editor/edit_window/edit_window.nml:516
-"Show long lines wrapped at the edge, the text unchanged" = "Visa långa rader brutna vid kanten, texten oförändrad"
 # navigator/widgets/editor/edit_window/edit_window.nml:518
+"Show long lines wrapped at the edge, the text unchanged" = "Visa långa rader brutna vid kanten, texten oförändrad"
+# navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "För~h~andsvisning bredvid"
-# navigator/widgets/editor/edit_window/edit_window.nml:519, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
 "Show a Markdown or HTML text rendered beside itself" = "Visa en Markdown- eller HTML-text renderad bredvid sig själv"
-# navigator/widgets/editor/edit_window/edit_window.nml:521
+# navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "Rad~n~ummer"
-# navigator/widgets/editor/edit_window/edit_window.nml:522
-"Number the lines in a gutter beside the text" = "Numrera raderna i en marginal bredvid texten"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
-"Lan~g~uage server" = "~S~pråkserver"
-# navigator/widgets/editor/edit_window/edit_window.nml:525
-"Open the text on the language server lsp.ini names for it" = "Öppna texten i den språkserver som lsp.ini anger för den"
+"Number the lines in a gutter beside the text" = "Numrera raderna i en marginal bredvid texten"
 # navigator/widgets/editor/edit_window/edit_window.nml:526
-"Current ~l~ine highlight" = "Markera aktuell ~r~ad"
+"Lan~g~uage server" = "~S~pråkserver"
 # navigator/widgets/editor/edit_window/edit_window.nml:527
-"Current ~c~olumn highlight" = "Markera aktuell ~k~olumn"
+"Open the text on the language server lsp.ini names for it" = "Öppna texten i den språkserver som lsp.ini anger för den"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
-"Syntax ~h~ighlight" = "Syntax~f~ärgning"
+"Current ~l~ine highlight" = "Markera aktuell ~r~ad"
+# navigator/widgets/editor/edit_window/edit_window.nml:529
+"Current ~c~olumn highlight" = "Markera aktuell ~k~olumn"
 # navigator/widgets/editor/edit_window/edit_window.nml:530
+"Syntax ~h~ighlight" = "Syntax~f~ärgning"
+# navigator/widgets/editor/edit_window/edit_window.nml:532
 "Show hi~d~den characters" = "Visa ~d~olda tecken"
-# navigator/widgets/editor/edit_window/edit_window.nml:535
+# navigator/widgets/editor/edit_window/edit_window.nml:537
 "File t~y~pe" = "Filt~y~p"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Ersätt"
@@ -4221,7 +4221,7 @@ flag = "SE"
 "Only for Markdown and HTML files" = "Bara för Markdown- och HTML-filer"
 # navigator/widgets/editor/edit_window/edit_window.py:1310
 "Untitled" = "Namnlös"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:876
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "Inget block är markerat"
 # navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "Kopiera block till"
@@ -4279,37 +4279,37 @@ flag = "SE"
 "macros.ini has no macro for this file" = "macros.ini har inget makro för den här filen"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "Inte ett redigerarkommando: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:905
+# navigator/widgets/editor/file_editor/file_editor.py:906
 "Not with soft wrap" = "Inte med mjuk radbrytning"
-# navigator/widgets/editor/file_editor/file_editor.py:907
+# navigator/widgets/editor/file_editor/file_editor.py:908
 "Not with column blocks" = "Inte med kolumnblock"
-# navigator/widgets/editor/file_editor/file_editor.py:787
+# navigator/widgets/editor/file_editor/file_editor.py:788
 "no file name" = "inget filnamn"
-# navigator/widgets/editor/file_editor/file_editor.py:879, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:880, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "Inget att ångra"
-# navigator/widgets/editor/file_editor/file_editor.py:882
+# navigator/widgets/editor/file_editor/file_editor.py:883
 "Nothing to redo" = "Inget att göra om"
-# navigator/widgets/editor/file_editor/file_editor.py:895
+# navigator/widgets/editor/file_editor/file_editor.py:896
 "The clipboard is empty" = "Urklipp är tomt"
-# navigator/widgets/editor/file_editor/file_editor.py:902
+# navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Texten är tom"
-# navigator/widgets/editor/file_editor/file_editor.py:913
+# navigator/widgets/editor/file_editor/file_editor.py:914
 "The language server has reported no problems" = "Språkservern har inte rapporterat några problem"
-# navigator/widgets/editor/file_editor/file_editor.py:916
+# navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Radformat fungerar på radblock"
-# navigator/widgets/editor/file_editor/file_editor.py:1137
-"Line and column: a click goes to a line" = "Rad och kolumn: ett klick går till en rad"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
-"The character's code: a click opens the character table" = "Teckenkoden: ett klick öppnar teckentabellen"
+"Line and column: a click goes to a line" = "Rad och kolumn: ett klick går till en rad"
 # navigator/widgets/editor/file_editor/file_editor.py:1139
-"Vertical blocks: a click makes them stream blocks" = "Vertikala block: ett klick gör dem till flödesblock"
+"The character's code: a click opens the character table" = "Teckenkoden: ett klick öppnar teckentabellen"
 # navigator/widgets/editor/file_editor/file_editor.py:1140
+"Vertical blocks: a click makes them stream blocks" = "Vertikala block: ett klick gör dem till flödesblock"
+# navigator/widgets/editor/file_editor/file_editor.py:1141
 "Stream blocks: a click makes them vertical" = "Flödesblock: ett klick gör dem vertikala"
-# navigator/widgets/editor/file_editor/file_editor.py:1195
+# navigator/widgets/editor/file_editor/file_editor.py:1196
 "Line endings: a click makes them the next kind, a right click offers them all" = "Radslut: ett klick gör dem till nästa sort, ett högerklick erbjuder alla"
-# navigator/widgets/editor/file_editor/file_editor.py:1197
+# navigator/widgets/editor/file_editor/file_editor.py:1198
 "Encoding: a click reopens or saves the text in another" = "Kodning: ett klick öppnar om eller sparar texten i en annan"
-# navigator/widgets/editor/file_editor/file_editor.py:886
+# navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "Markering {n} är inte placerad"
 # navigator/widgets/editor/file_editor/language.py:114
 "The language server {name} could not be started: {why}" = "Språkservern {name} kunde inte startas: {why}"
@@ -4317,19 +4317,21 @@ flag = "SE"
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Texten har tecken {encoding} inte kan skriva, så den har inga byte att läsa om."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Texten läses inte som {encoding}."
-# navigator/widgets/editor/file_editor/mouse.py:76
+# navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "~G~å till rad..."
-# navigator/widgets/editor/file_editor/mouse.py:78
+# navigator/widgets/editor/file_editor/mouse.py:92
+"Language server t~o~ols" = "~V~erktyg för språkserver"
+# navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "~I~ndrag för block"
-# navigator/widgets/editor/file_editor/mouse.py:79
+# navigator/widgets/editor/file_editor/mouse.py:110
 "U~n~indent block" = "~M~insk indrag för block"
-# navigator/widgets/editor/file_editor/mouse.py:80
+# navigator/widgets/editor/file_editor/mouse.py:111
 "Change ca~s~e" = "Byt ~s~kiftläge"
-# navigator/widgets/editor/file_editor/mouse.py:81
+# navigator/widgets/editor/file_editor/mouse.py:112
 "~U~pper case" = "~V~ersaler"
-# navigator/widgets/editor/file_editor/mouse.py:82
+# navigator/widgets/editor/file_editor/mouse.py:113
 "~L~ower case" = "~G~emener"
-# navigator/widgets/editor/file_editor/mouse.py:85
+# navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "Sp~a~ra"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "Några av ändringarna gjordes inte: filer att skapa, byta namn på eller ta bort"
@@ -7045,3 +7047,7 @@ flag = "SE"
 "Words added to every Remote shell's ssh command, before a connection's own" = "Ord som läggs till varje fjärrskals ssh-kommando, före en anslutnings egna"
 # navigator/settings.py
 "Seconds between looks at a server's directory for Auto refresh; 0 never" = "Sekunder mellan titter på en servers katalog för Automatisk uppdatering; 0 aldrig"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"~L~anguage server" = "Sp~r~åkserver"

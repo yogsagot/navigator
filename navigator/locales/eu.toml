@@ -91,9 +91,9 @@ flag = "ES"
 "~E~ditor" = "~E~ditorea"
 # navigator/widgets/editor/edit_window/edit_window.nml:265
 "Editing, the file, search, paragraphs and blocks" = "Edizioa, fitxategia, bilaketa, paragrafoak eta blokeak"
-# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:63
+# navigator/widgets/editor/edit_window/edit_window.nml:270, navigator/widgets/editor/file_editor/mouse.py:75
 "~U~ndo" = "~D~esegin"
-# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:64
+# navigator/widgets/editor/edit_window/edit_window.nml:271, navigator/widgets/editor/file_editor/mouse.py:76
 "R~e~do" = "~B~erregin"
 # navigator/widgets/editor/edit_window/edit_window.nml:276
 "C~o~py to..." = "Kopiatu ~h~ona..."
@@ -107,9 +107,9 @@ flag = "ES"
 "Delete the selection without copying it to the clipboard" = "Ezabatu hautapena arbelera kopiatu gabe"
 # navigator/widgets/editor/edit_window/edit_window.nml:290
 "Delete a line, a word or the rest of the line" = "Ezabatu lerro bat, hitz bat edo lerroaren gainerakoa"
-# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:70
+# navigator/widgets/editor/edit_window/edit_window.nml:291, navigator/widgets/editor/file_editor/mouse.py:82
 "~D~elete line" = "Ezabatu ~l~erroa"
-# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:71
+# navigator/widgets/editor/edit_window/edit_window.nml:292, navigator/widgets/editor/file_editor/mouse.py:83
 "Delete ~w~ord left" = "Ezabatu ~e~zkerreko hitza"
 # navigator/widgets/editor/edit_window/edit_window.nml:293
 "Delete word ri~g~ht" = "Ezabatu eskuineko ~h~itza"
@@ -155,9 +155,9 @@ flag = "ES"
 "Search as you type, in a bar over the text" = "Bilatu idatzi ahala, testuaren gaineko barra batean"
 # navigator/widgets/editor/edit_window/edit_window.nml:327
 "Replace b~a~r" = "Ordezte-b~a~rra"
-# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:74
+# navigator/widgets/editor/edit_window/edit_window.nml:329, navigator/widgets/shell/main_menu/main_menu.nml:152, navigator/widgets/editor/file_editor/mouse.py:86
 "~F~ind..." = "A~u~rkitu..."
-# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:75
+# navigator/widgets/editor/edit_window/edit_window.nml:330, navigator/widgets/editor/file_editor/mouse.py:87
 "~R~eplace..." = "~O~rdeztu..."
 # navigator/widgets/editor/edit_window/edit_window.nml:331
 "~S~earch again" = "B~i~latu berriro"
@@ -169,269 +169,269 @@ flag = "ES"
 "~M~atching bracket" = "~P~areko parentesia"
 # navigator/widgets/editor/edit_window/edit_window.nml:336
 "Jump to the bracket that pairs with the one at the cursor" = "Jauzi kurtsorekoarekin bikotea egiten duen parentesira"
-# navigator/widgets/editor/edit_window/edit_window.nml:339
-"~L~anguage server" = "~H~izkuntza-zerbitzaria"
 # navigator/widgets/editor/edit_window/edit_window.nml:341
-"Ne~x~t problem" = "~H~urrengo arazoa"
-# navigator/widgets/editor/edit_window/edit_window.nml:342
-"Go to the next thing the language server reported" = "Joan hizkuntza-zerbitzariak jakinarazitako hurrengo gauzara"
-# navigator/widgets/editor/edit_window/edit_window.nml:343
-"~P~revious problem" = "Au~r~reko arazoa"
-# navigator/widgets/editor/edit_window/edit_window.nml:344
-"Go to the thing the language server reported before the cursor" = "Joan hizkuntza-zerbitzariak kurtsorearen aurretik jakinarazitako gauzara"
-# navigator/widgets/editor/edit_window/edit_window.nml:345
-"Probl~e~ms..." = "Ara~z~oak..."
-# navigator/widgets/editor/edit_window/edit_window.nml:346
-"Everything the language server reported, to choose one to go to" = "Hizkuntza-zerbitzariak jakinarazitako guztia, joateko bat aukeratzeko"
-# navigator/widgets/editor/edit_window/edit_window.nml:348
-"Go to ~d~efinition" = "Joan ~d~efiniziora"
-# navigator/widgets/editor/edit_window/edit_window.nml:349
-"Go to where the name at the cursor is defined" = "Joan kurtsoreko izena definitzen den lekura"
-# navigator/widgets/editor/edit_window/edit_window.nml:350
-"Find ~r~eferences..." = "Bilatu ~e~rreferentziak..."
-# navigator/widgets/editor/edit_window/edit_window.nml:351
-"Every place the name at the cursor is used, to choose one to go to" = "Kurtsoreko izena erabiltzen den leku guztiak, joateko bat aukeratzeko"
-# navigator/widgets/editor/edit_window/edit_window.nml:352
-"Go ~b~ack" = "~A~tzera"
-# navigator/widgets/editor/edit_window/edit_window.nml:353
-"Back to where the last definition or reference was gone to from" = "Azken definiziora edo erreferentziara joan aurretik zeunden lekura itzuli"
-# navigator/widgets/editor/edit_window/edit_window.nml:354
-"Symbol ~i~nfo" = "Ikurraren ~i~nformazioa"
-# navigator/widgets/editor/edit_window/edit_window.nml:355
-"What the language server says about the name at the cursor" = "Hizkuntza-zerbitzariak kurtsoreko izenari buruz esaten duena"
-# navigator/widgets/editor/edit_window/edit_window.nml:357
-"~C~omplete" = "~O~satu"
-# navigator/widgets/editor/edit_window/edit_window.nml:358
-"The names the language server offers for what is being typed" = "Hizkuntza-zerbitzariak idazten ari denerako eskaintzen dituen izenak"
-# navigator/widgets/editor/edit_window/edit_window.nml:359
-"Para~m~eter info" = "~P~arametroen informazioa"
-# navigator/widgets/editor/edit_window/edit_window.nml:360
-"The signature of the call the cursor is in, its current parameter set apart" = "Kurtsorea dagoen deiaren sinadura, uneko parametroa nabarmenduta"
-# navigator/widgets/editor/edit_window/edit_window.nml:362
-"~F~ormat" = "~F~ormateatu"
-# navigator/widgets/editor/edit_window/edit_window.nml:363
-"Lay the text out as the language server does; with a block marked, its lines" = "Antolatu testua hizkuntza-zerbitzariak egiten duen bezala; bloke bat markatuta, haren lerroak"
-# navigator/widgets/editor/edit_window/edit_window.nml:364
-"Re~n~ame..." = "~B~errizendatu..."
-# navigator/widgets/editor/edit_window/edit_window.nml:365
-"Rename the name at the cursor everywhere it is used, in every file" = "Berrizendatu kurtsoreko izena erabiltzen den leku guztietan, fitxategi guztietan"
-# navigator/widgets/editor/edit_window/edit_window.nml:366
-"~A~ctions..." = "E~k~intzak..."
-# navigator/widgets/editor/edit_window/edit_window.nml:367
-"What the language server offers to do here: fix a problem, tidy the imports" = "Hizkuntza-zerbitzariak hemen egiteko eskaintzen duena: arazo bat konpondu, inportazioak txukundu"
-# navigator/widgets/editor/edit_window/edit_window.nml:372
 "Pla~c~e marker" = "Jarri ~m~arka"
-# navigator/widgets/editor/edit_window/edit_window.nml:374
+# navigator/widgets/editor/edit_window/edit_window.nml:343
 "Keep the cursor's place as one of nine markers" = "Gorde kurtsorearen lekua bederatzi marketako bat bezala"
-# navigator/widgets/editor/edit_window/edit_window.nml:375, navigator/widgets/editor/edit_window/edit_window.nml:396
+# navigator/widgets/editor/edit_window/edit_window.nml:344, navigator/widgets/editor/edit_window/edit_window.nml:365
 "Marker ~1~" = "~1~. marka"
-# navigator/widgets/editor/edit_window/edit_window.nml:376
+# navigator/widgets/editor/edit_window/edit_window.nml:345
 "Keep the cursor's place as marker 1" = "Gorde kurtsorearen lekua 1. marka bezala"
-# navigator/widgets/editor/edit_window/edit_window.nml:377, navigator/widgets/editor/edit_window/edit_window.nml:398
+# navigator/widgets/editor/edit_window/edit_window.nml:346, navigator/widgets/editor/edit_window/edit_window.nml:367
 "Marker ~2~" = "~2~. marka"
-# navigator/widgets/editor/edit_window/edit_window.nml:378
+# navigator/widgets/editor/edit_window/edit_window.nml:347
 "Keep the cursor's place as marker 2" = "Gorde kurtsorearen lekua 2. marka bezala"
-# navigator/widgets/editor/edit_window/edit_window.nml:379, navigator/widgets/editor/edit_window/edit_window.nml:400
+# navigator/widgets/editor/edit_window/edit_window.nml:348, navigator/widgets/editor/edit_window/edit_window.nml:369
 "Marker ~3~" = "~3~. marka"
-# navigator/widgets/editor/edit_window/edit_window.nml:380
+# navigator/widgets/editor/edit_window/edit_window.nml:349
 "Keep the cursor's place as marker 3" = "Gorde kurtsorearen lekua 3. marka bezala"
-# navigator/widgets/editor/edit_window/edit_window.nml:381, navigator/widgets/editor/edit_window/edit_window.nml:402
+# navigator/widgets/editor/edit_window/edit_window.nml:350, navigator/widgets/editor/edit_window/edit_window.nml:371
 "Marker ~4~" = "~4~. marka"
-# navigator/widgets/editor/edit_window/edit_window.nml:382
+# navigator/widgets/editor/edit_window/edit_window.nml:351
 "Keep the cursor's place as marker 4" = "Gorde kurtsorearen lekua 4. marka bezala"
-# navigator/widgets/editor/edit_window/edit_window.nml:383, navigator/widgets/editor/edit_window/edit_window.nml:404
+# navigator/widgets/editor/edit_window/edit_window.nml:352, navigator/widgets/editor/edit_window/edit_window.nml:373
 "Marker ~5~" = "~5~. marka"
-# navigator/widgets/editor/edit_window/edit_window.nml:384
+# navigator/widgets/editor/edit_window/edit_window.nml:353
 "Keep the cursor's place as marker 5" = "Gorde kurtsorearen lekua 5. marka bezala"
-# navigator/widgets/editor/edit_window/edit_window.nml:385, navigator/widgets/editor/edit_window/edit_window.nml:406
+# navigator/widgets/editor/edit_window/edit_window.nml:354, navigator/widgets/editor/edit_window/edit_window.nml:375
 "Marker ~6~" = "~6~. marka"
-# navigator/widgets/editor/edit_window/edit_window.nml:386
+# navigator/widgets/editor/edit_window/edit_window.nml:355
 "Keep the cursor's place as marker 6" = "Gorde kurtsorearen lekua 6. marka bezala"
-# navigator/widgets/editor/edit_window/edit_window.nml:387, navigator/widgets/editor/edit_window/edit_window.nml:408
+# navigator/widgets/editor/edit_window/edit_window.nml:356, navigator/widgets/editor/edit_window/edit_window.nml:377
 "Marker ~7~" = "~7~. marka"
-# navigator/widgets/editor/edit_window/edit_window.nml:388
+# navigator/widgets/editor/edit_window/edit_window.nml:357
 "Keep the cursor's place as marker 7" = "Gorde kurtsorearen lekua 7. marka bezala"
-# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/edit_window/edit_window.nml:410
+# navigator/widgets/editor/edit_window/edit_window.nml:358, navigator/widgets/editor/edit_window/edit_window.nml:379
 "Marker ~8~" = "~8~. marka"
-# navigator/widgets/editor/edit_window/edit_window.nml:390
+# navigator/widgets/editor/edit_window/edit_window.nml:359
 "Keep the cursor's place as marker 8" = "Gorde kurtsorearen lekua 8. marka bezala"
-# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/edit_window/edit_window.nml:412
+# navigator/widgets/editor/edit_window/edit_window.nml:360, navigator/widgets/editor/edit_window/edit_window.nml:381
 "Marker ~9~" = "~9~. marka"
-# navigator/widgets/editor/edit_window/edit_window.nml:392
+# navigator/widgets/editor/edit_window/edit_window.nml:361
 "Keep the cursor's place as marker 9" = "Gorde kurtsorearen lekua 9. marka bezala"
-# navigator/widgets/editor/edit_window/edit_window.nml:393
+# navigator/widgets/editor/edit_window/edit_window.nml:362
 "G~o~ to marker" = "~J~oan markara"
-# navigator/widgets/editor/edit_window/edit_window.nml:395
+# navigator/widgets/editor/edit_window/edit_window.nml:364
 "Take the cursor back to a place kept as a marker" = "Eraman kurtsorea marka gisa gordetako lekura"
-# navigator/widgets/editor/edit_window/edit_window.nml:397
+# navigator/widgets/editor/edit_window/edit_window.nml:366
 "Take the cursor back to marker 1" = "Eraman kurtsorea 1. markara"
-# navigator/widgets/editor/edit_window/edit_window.nml:399
+# navigator/widgets/editor/edit_window/edit_window.nml:368
 "Take the cursor back to marker 2" = "Eraman kurtsorea 2. markara"
-# navigator/widgets/editor/edit_window/edit_window.nml:401
+# navigator/widgets/editor/edit_window/edit_window.nml:370
 "Take the cursor back to marker 3" = "Eraman kurtsorea 3. markara"
-# navigator/widgets/editor/edit_window/edit_window.nml:403
+# navigator/widgets/editor/edit_window/edit_window.nml:372
 "Take the cursor back to marker 4" = "Eraman kurtsorea 4. markara"
-# navigator/widgets/editor/edit_window/edit_window.nml:405
+# navigator/widgets/editor/edit_window/edit_window.nml:374
 "Take the cursor back to marker 5" = "Eraman kurtsorea 5. markara"
-# navigator/widgets/editor/edit_window/edit_window.nml:407
+# navigator/widgets/editor/edit_window/edit_window.nml:376
 "Take the cursor back to marker 6" = "Eraman kurtsorea 6. markara"
-# navigator/widgets/editor/edit_window/edit_window.nml:409
+# navigator/widgets/editor/edit_window/edit_window.nml:378
 "Take the cursor back to marker 7" = "Eraman kurtsorea 7. markara"
-# navigator/widgets/editor/edit_window/edit_window.nml:411
+# navigator/widgets/editor/edit_window/edit_window.nml:380
 "Take the cursor back to marker 8" = "Eraman kurtsorea 8. markara"
-# navigator/widgets/editor/edit_window/edit_window.nml:413
+# navigator/widgets/editor/edit_window/edit_window.nml:382
 "Take the cursor back to marker 9" = "Eraman kurtsorea 9. markara"
-# navigator/widgets/editor/edit_window/edit_window.nml:414
+# navigator/widgets/editor/edit_window/edit_window.nml:387
+"Language ser~v~er" = "Hizku~n~tza-zerbitzaria"
+# navigator/widgets/editor/edit_window/edit_window.nml:389, navigator/widgets/editor/file_editor/mouse.py:105
+"Ne~x~t problem" = "~H~urrengo arazoa"
+# navigator/widgets/editor/edit_window/edit_window.nml:390
+"Go to the next thing the language server reported" = "Joan hizkuntza-zerbitzariak jakinarazitako hurrengo gauzara"
+# navigator/widgets/editor/edit_window/edit_window.nml:391, navigator/widgets/editor/file_editor/mouse.py:106
+"~P~revious problem" = "Au~r~reko arazoa"
+# navigator/widgets/editor/edit_window/edit_window.nml:392
+"Go to the thing the language server reported before the cursor" = "Joan hizkuntza-zerbitzariak kurtsorearen aurretik jakinarazitako gauzara"
+# navigator/widgets/editor/edit_window/edit_window.nml:393, navigator/widgets/editor/file_editor/mouse.py:107
+"Probl~e~ms..." = "Ara~z~oak..."
+# navigator/widgets/editor/edit_window/edit_window.nml:394
+"Everything the language server reported, to choose one to go to" = "Hizkuntza-zerbitzariak jakinarazitako guztia, joateko bat aukeratzeko"
+# navigator/widgets/editor/edit_window/edit_window.nml:396, navigator/widgets/editor/file_editor/mouse.py:93
+"Go to ~d~efinition" = "Joan ~d~efiniziora"
+# navigator/widgets/editor/edit_window/edit_window.nml:397
+"Go to where the name at the cursor is defined" = "Joan kurtsoreko izena definitzen den lekura"
+# navigator/widgets/editor/edit_window/edit_window.nml:398, navigator/widgets/editor/file_editor/mouse.py:94
+"Find ~r~eferences..." = "Bilatu ~e~rreferentziak..."
+# navigator/widgets/editor/edit_window/edit_window.nml:399
+"Every place the name at the cursor is used, to choose one to go to" = "Kurtsoreko izena erabiltzen den leku guztiak, joateko bat aukeratzeko"
+# navigator/widgets/editor/edit_window/edit_window.nml:400, navigator/widgets/editor/file_editor/mouse.py:95
+"Go ~b~ack" = "~A~tzera"
+# navigator/widgets/editor/edit_window/edit_window.nml:401
+"Back to where the last definition or reference was gone to from" = "Azken definiziora edo erreferentziara joan aurretik zeunden lekura itzuli"
+# navigator/widgets/editor/edit_window/edit_window.nml:402, navigator/widgets/editor/file_editor/mouse.py:96
+"Symbol ~i~nfo" = "Ikurraren ~i~nformazioa"
+# navigator/widgets/editor/edit_window/edit_window.nml:403
+"What the language server says about the name at the cursor" = "Hizkuntza-zerbitzariak kurtsoreko izenari buruz esaten duena"
+# navigator/widgets/editor/edit_window/edit_window.nml:405, navigator/widgets/editor/file_editor/mouse.py:102
+"~C~omplete" = "~O~satu"
+# navigator/widgets/editor/edit_window/edit_window.nml:406
+"The names the language server offers for what is being typed" = "Hizkuntza-zerbitzariak idazten ari denerako eskaintzen dituen izenak"
+# navigator/widgets/editor/edit_window/edit_window.nml:407, navigator/widgets/editor/file_editor/mouse.py:103
+"Para~m~eter info" = "~P~arametroen informazioa"
+# navigator/widgets/editor/edit_window/edit_window.nml:408
+"The signature of the call the cursor is in, its current parameter set apart" = "Kurtsorea dagoen deiaren sinadura, uneko parametroa nabarmenduta"
+# navigator/widgets/editor/edit_window/edit_window.nml:410, navigator/widgets/editor/file_editor/mouse.py:100
+"~F~ormat" = "~F~ormateatu"
+# navigator/widgets/editor/edit_window/edit_window.nml:411
+"Lay the text out as the language server does; with a block marked, its lines" = "Antolatu testua hizkuntza-zerbitzariak egiten duen bezala; bloke bat markatuta, haren lerroak"
+# navigator/widgets/editor/edit_window/edit_window.nml:412, navigator/widgets/editor/file_editor/mouse.py:98
+"Re~n~ame..." = "~B~errizendatu..."
+# navigator/widgets/editor/edit_window/edit_window.nml:413
+"Rename the name at the cursor everywhere it is used, in every file" = "Berrizendatu kurtsoreko izena erabiltzen den leku guztietan, fitxategi guztietan"
+# navigator/widgets/editor/edit_window/edit_window.nml:414, navigator/widgets/editor/file_editor/mouse.py:99
+"~A~ctions..." = "E~k~intzak..."
+# navigator/widgets/editor/edit_window/edit_window.nml:415
+"What the language server offers to do here: fix a problem, tidy the imports" = "Hizkuntza-zerbitzariak hemen egiteko eskaintzen duena: arazo bat konpondu, inportazioak txukundu"
+# navigator/widgets/editor/edit_window/edit_window.nml:416
 "Pa~r~agraph" = "~P~aragrafoa"
-# navigator/widgets/editor/edit_window/edit_window.nml:416, navigator/widgets/editor/edit_window/edit_window.nml:428
-"~J~ustify" = "~J~ustifikatu"
-# navigator/widgets/editor/edit_window/edit_window.nml:417
-"Justify the block's paragraph to both margins" = "Justifikatu blokearen paragrafoa bi marjinetara"
 # navigator/widgets/editor/edit_window/edit_window.nml:418, navigator/widgets/editor/edit_window/edit_window.nml:430
+"~J~ustify" = "~J~ustifikatu"
+# navigator/widgets/editor/edit_window/edit_window.nml:419
+"Justify the block's paragraph to both margins" = "Justifikatu blokearen paragrafoa bi marjinetara"
+# navigator/widgets/editor/edit_window/edit_window.nml:420, navigator/widgets/editor/edit_window/edit_window.nml:432
 "~R~ight" = "~E~skuinera"
-# navigator/widgets/editor/edit_window/edit_window.nml:419, navigator/widgets/editor/edit_window/edit_window.nml:432
+# navigator/widgets/editor/edit_window/edit_window.nml:421, navigator/widgets/editor/edit_window/edit_window.nml:434
 "~L~eft" = "E~z~kerrera"
-# navigator/widgets/editor/edit_window/edit_window.nml:420, navigator/widgets/editor/edit_window/edit_window.nml:434
+# navigator/widgets/editor/edit_window/edit_window.nml:422, navigator/widgets/editor/edit_window/edit_window.nml:436
 "~C~enter" = "E~r~dian"
-# navigator/widgets/editor/edit_window/edit_window.nml:425
-"Current li~n~e" = "Uneko ~l~erroa"
 # navigator/widgets/editor/edit_window/edit_window.nml:427
-"Format the cursor's line alone" = "Formatu kurtsorearen lerroa soilik"
+"Current li~n~e" = "Uneko ~l~erroa"
 # navigator/widgets/editor/edit_window/edit_window.nml:429
-"Justify the cursor's line to both margins" = "Justifikatu kurtsorearen lerroa bi marjinetara"
+"Format the cursor's line alone" = "Formatu kurtsorearen lerroa soilik"
 # navigator/widgets/editor/edit_window/edit_window.nml:431
-"Put the cursor's line against the right margin" = "Jarri kurtsorearen lerroa eskuineko marjinaren kontra"
+"Justify the cursor's line to both margins" = "Justifikatu kurtsorearen lerroa bi marjinetara"
 # navigator/widgets/editor/edit_window/edit_window.nml:433
-"Put the cursor's line at the left margin" = "Jarri kurtsorearen lerroa ezkerreko marjinan"
+"Put the cursor's line against the right margin" = "Jarri kurtsorearen lerroa eskuineko marjinaren kontra"
 # navigator/widgets/editor/edit_window/edit_window.nml:435
-"Center the cursor's line between the margins" = "Zentratu kurtsorearen lerroa marjinen artean"
+"Put the cursor's line at the left margin" = "Jarri kurtsorearen lerroa ezkerreko marjinan"
 # navigator/widgets/editor/edit_window/edit_window.nml:437
+"Center the cursor's line between the margins" = "Zentratu kurtsorearen lerroa marjinen artean"
+# navigator/widgets/editor/edit_window/edit_window.nml:439
 "~M~argins..." = "~M~arjinak..."
-# navigator/widgets/editor/edit_window/edit_window.nml:438, navigator/widgets/editor/edit_window/edit_window.nml:487, navigator/widgets/editor/edit_window/edit_window.nml:492 ...
+# navigator/widgets/editor/edit_window/edit_window.nml:440, navigator/widgets/editor/edit_window/edit_window.nml:489, navigator/widgets/editor/edit_window/edit_window.nml:494 ...
 "~B~lock" = "Bl~o~kea"
-# navigator/widgets/editor/edit_window/edit_window.nml:443
-"Mar~k~ start" = "Markatu ~h~asiera"
-# navigator/widgets/editor/edit_window/edit_window.nml:444
-"Begin the block at the cursor" = "Hasi blokea kurtsorean"
 # navigator/widgets/editor/edit_window/edit_window.nml:445
-"Mark ~e~nd" = "Markatu ~a~maiera"
+"Mar~k~ start" = "Markatu ~h~asiera"
 # navigator/widgets/editor/edit_window/edit_window.nml:446
-"End the block at the cursor" = "Amaitu blokea kurtsorean"
+"Begin the block at the cursor" = "Hasi blokea kurtsorean"
 # navigator/widgets/editor/edit_window/edit_window.nml:447
-"Mark ~w~ord" = "Ma~r~katu hitza"
+"Mark ~e~nd" = "Markatu ~a~maiera"
 # navigator/widgets/editor/edit_window/edit_window.nml:448
-"Mark the word at the cursor as the block" = "Markatu kurtsoreko hitza bloke gisa"
+"End the block at the cursor" = "Amaitu blokea kurtsorean"
 # navigator/widgets/editor/edit_window/edit_window.nml:449
-"Mark li~n~e" = "Markatu ~l~erroa"
+"Mark ~w~ord" = "Ma~r~katu hitza"
 # navigator/widgets/editor/edit_window/edit_window.nml:450
-"Mark the cursor's line as the block" = "Markatu kurtsorearen lerroa bloke gisa"
+"Mark the word at the cursor as the block" = "Markatu kurtsoreko hitza bloke gisa"
+# navigator/widgets/editor/edit_window/edit_window.nml:451
+"Mark li~n~e" = "Markatu ~l~erroa"
 # navigator/widgets/editor/edit_window/edit_window.nml:452
-"~G~o to block start" = "~J~oan blokearen hasierara"
-# navigator/widgets/editor/edit_window/edit_window.nml:453
-"Take the cursor to where the block begins" = "Eraman kurtsorea blokea hasten den lekura"
+"Mark the cursor's line as the block" = "Markatu kurtsorearen lerroa bloke gisa"
 # navigator/widgets/editor/edit_window/edit_window.nml:454
-"Go to block en~d~" = "Joa~n~ blokearen amaierara"
+"~G~o to block start" = "~J~oan blokearen hasierara"
 # navigator/widgets/editor/edit_window/edit_window.nml:455
-"Take the cursor to where the block ends" = "Eraman kurtsorea blokea amaitzen den lekura"
+"Take the cursor to where the block begins" = "Eraman kurtsorea blokea hasten den lekura"
+# navigator/widgets/editor/edit_window/edit_window.nml:456
+"Go to block en~d~" = "Joa~n~ blokearen amaierara"
 # navigator/widgets/editor/edit_window/edit_window.nml:457
-"~M~ove" = "~M~ugitu"
+"Take the cursor to where the block ends" = "Eraman kurtsorea blokea amaitzen den lekura"
 # navigator/widgets/editor/edit_window/edit_window.nml:459
+"~M~ove" = "~M~ugitu"
+# navigator/widgets/editor/edit_window/edit_window.nml:461
 "~I~ndent" = "Ko~s~ka"
-# navigator/widgets/editor/edit_window/edit_window.nml:460
-"~U~nindent" = "Ken~d~u koska"
 # navigator/widgets/editor/edit_window/edit_window.nml:462
+"~U~nindent" = "Ken~d~u koska"
+# navigator/widgets/editor/edit_window/edit_window.nml:464
 "~H~ide/show block" = "~E~zkutatu/erakutsi blokea"
-# navigator/widgets/editor/edit_window/edit_window.nml:463
-"Hide the marked block, or show it again" = "Ezkutatu markatutako blokea, edo erakutsi berriro"
 # navigator/widgets/editor/edit_window/edit_window.nml:465
-"U~p~percase" = "Mai~u~skulak"
-# navigator/widgets/editor/edit_window/edit_window.nml:466, navigator/widgets/editor/edit_window/edit_window.nml:488
-"~L~owercase" = "M~i~nuskulak"
+"Hide the marked block, or show it again" = "Ezkutatu markatutako blokea, edo erakutsi berriro"
 # navigator/widgets/editor/edit_window/edit_window.nml:467
-"Capi~t~alize" = "Lehena maiuskula~z~"
+"U~p~percase" = "Mai~u~skulak"
+# navigator/widgets/editor/edit_window/edit_window.nml:468, navigator/widgets/editor/edit_window/edit_window.nml:490
+"~L~owercase" = "M~i~nuskulak"
 # navigator/widgets/editor/edit_window/edit_window.nml:469
+"Capi~t~alize" = "Lehena maiuskula~z~"
+# navigator/widgets/editor/edit_window/edit_window.nml:471
 "~S~ort" = "~O~rdenatu"
-# navigator/widgets/editor/edit_window/edit_window.nml:470
-"Sort the lines by the column block" = "Ordenatu lerroak zutabe-blokearen arabera"
 # navigator/widgets/editor/edit_window/edit_window.nml:472
-"C~a~lculate sum" = "Kalkulatu ~b~atura"
-# navigator/widgets/editor/edit_window/edit_window.nml:473
-"Add up the column block's numbers; the sum goes to the clipboard" = "Batu zutabe-blokeko zenbakiak; batura arbelera doa"
+"Sort the lines by the column block" = "Ordenatu lerroak zutabe-blokearen arabera"
 # navigator/widgets/editor/edit_window/edit_window.nml:474
-"~M~isc" = "Be~s~telakoak"
+"C~a~lculate sum" = "Kalkulatu ~b~atura"
+# navigator/widgets/editor/edit_window/edit_window.nml:475
+"Add up the column block's numbers; the sum goes to the clipboard" = "Batu zutabe-blokeko zenbakiak; batura arbelera doa"
 # navigator/widgets/editor/edit_window/edit_window.nml:476
-"Insert ~d~ate" = "Txertatu ~d~ata"
-# navigator/widgets/editor/edit_window/edit_window.nml:477
-"Insert ~t~ime" = "Txertatu ~o~rdua"
+"~M~isc" = "Be~s~telakoak"
 # navigator/widgets/editor/edit_window/edit_window.nml:478
-"Du~p~licate line" = "Bikoiztu ~l~erroa"
-# navigator/widgets/editor/edit_window/edit_window.nml:479, navigator/widgets/shell/main_menu/main_menu.nml:377
-"Character ta~b~le" = "Karaktere-~t~aula"
+"Insert ~d~ate" = "Txertatu ~d~ata"
+# navigator/widgets/editor/edit_window/edit_window.nml:479
+"Insert ~t~ime" = "Txertatu ~o~rdua"
 # navigator/widgets/editor/edit_window/edit_window.nml:480
+"Du~p~licate line" = "Bikoiztu ~l~erroa"
+# navigator/widgets/editor/edit_window/edit_window.nml:481, navigator/widgets/shell/main_menu/main_menu.nml:377
+"Character ta~b~le" = "Karaktere-~t~aula"
+# navigator/widgets/editor/edit_window/edit_window.nml:482
 "Line Dra~w~ing" = "Lerro-~m~arrazketa"
-# navigator/widgets/editor/edit_window/edit_window.nml:481
-"Draw lines with the arrow keys: off, single, double" = "Marraztu lerroak geziekin: desaktibatuta, bakuna, bikoitza"
 # navigator/widgets/editor/edit_window/edit_window.nml:483
+"Draw lines with the arrow keys: off, single, double" = "Marraztu lerroak geziekin: desaktibatuta, bakuna, bikoitza"
+# navigator/widgets/editor/edit_window/edit_window.nml:485
 "~U~ppercase" = "M~a~iuskulak"
-# navigator/widgets/editor/edit_window/edit_window.nml:485, navigator/widgets/editor/edit_window/edit_window.nml:490, navigator/widgets/editor/edit_window/edit_window.nml:495
+# navigator/widgets/editor/edit_window/edit_window.nml:487, navigator/widgets/editor/edit_window/edit_window.nml:492, navigator/widgets/editor/edit_window/edit_window.nml:497
 "~W~ord" = "~H~itza"
-# navigator/widgets/editor/edit_window/edit_window.nml:486, navigator/widgets/editor/edit_window/edit_window.nml:491, navigator/widgets/editor/edit_window/edit_window.nml:496
+# navigator/widgets/editor/edit_window/edit_window.nml:488, navigator/widgets/editor/edit_window/edit_window.nml:493, navigator/widgets/editor/edit_window/edit_window.nml:498
 "~L~ine" = "~L~erroa"
-# navigator/widgets/editor/edit_window/edit_window.nml:493, navigator/widgets/editor/file_editor/mouse.py:83
+# navigator/widgets/editor/edit_window/edit_window.nml:495, navigator/widgets/editor/file_editor/mouse.py:114
 "~C~apitalize" = "L~e~hena maiuskulaz"
-# navigator/widgets/editor/edit_window/edit_window.nml:498
-"Optio~n~s" = "~A~ukerak"
 # navigator/widgets/editor/edit_window/edit_window.nml:500
-"~B~ackspace indents" = "~B~ackspace-k koska"
-# navigator/widgets/editor/edit_window/edit_window.nml:501
-"Backspace at a line's start goes back to an indent above" = "Lerro hasierako Backspace-k goiko koskara itzultzen du"
+"Optio~n~s" = "~A~ukerak"
 # navigator/widgets/editor/edit_window/edit_window.nml:502
-"AutoB~r~ackets" = "Parentesi ~a~utomatikoak"
+"~B~ackspace indents" = "~B~ackspace-k koska"
 # navigator/widgets/editor/edit_window/edit_window.nml:503
-"Auto~i~ndent" = "~K~oska automatikoa"
+"Backspace at a line's start goes back to an indent above" = "Lerro hasierako Backspace-k goiko koskara itzultzen du"
 # navigator/widgets/editor/edit_window/edit_window.nml:504
-"~A~uto wrap" = "~E~gokitze automatikoa"
-# navigator/widgets/editor/edit_window/edit_window.nml:505, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~J~ustify on wrap" = "~J~ustifikatu egokitzean"
+"AutoB~r~ackets" = "Parentesi ~a~utomatikoak"
+# navigator/widgets/editor/edit_window/edit_window.nml:505
+"Auto~i~ndent" = "~K~oska automatikoa"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
-"Widen a wrapped line to the margin" = "Zabaldu egokitutako lerroa marjinaraino"
+"~A~uto wrap" = "~E~gokitze automatikoa"
 # navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"~V~ertical blocks" = "Bl~o~ke bertikalak"
+"~J~ustify on wrap" = "~J~ustifikatu egokitzean"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
-"Mark column blocks instead of line ones" = "Markatu zutabe-blokeak lerro-blokeen ordez"
+"Widen a wrapped line to the margin" = "Zabaldu egokitutako lerroa marjinaraino"
 # navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
-"Opti~m~al fill" = "Bete opt~i~moa"
+"~V~ertical blocks" = "Bl~o~ke bertikalak"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
-"Write blanks as tabs where they reach a tab stop" = "Idatzi zuriuneak tabulazio gisa tabulazio-geldialdira iristen direnean"
+"Mark column blocks instead of line ones" = "Markatu zutabe-blokeak lerro-blokeen ordez"
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+"Opti~m~al fill" = "Bete opt~i~moa"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
+"Write blanks as tabs where they reach a tab stop" = "Idatzi zuriuneak tabulazio gisa tabulazio-geldialdira iristen direnean"
+# navigator/widgets/editor/edit_window/edit_window.nml:514
 "~T~ab characters" = "~T~abulazio-karaktereak"
-# navigator/widgets/editor/edit_window/edit_window.nml:513
-"Tab types tab characters, not spaces" = "Tab-ek tabulazioak idazten ditu, ez zuriuneak"
 # navigator/widgets/editor/edit_window/edit_window.nml:515
+"Tab types tab characters, not spaces" = "Tab-ek tabulazioak idazten ditu, ez zuriuneak"
+# navigator/widgets/editor/edit_window/edit_window.nml:517
 "Soft ~w~rap" = "E~g~okitze biguna"
-# navigator/widgets/editor/edit_window/edit_window.nml:516
-"Show long lines wrapped at the edge, the text unchanged" = "Erakutsi lerro luzeak ertzean egokituta, testua aldatu gabe"
 # navigator/widgets/editor/edit_window/edit_window.nml:518
+"Show long lines wrapped at the edge, the text unchanged" = "Erakutsi lerro luzeak ertzean egokituta, testua aldatu gabe"
+# navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "Aurrebista zatit~u~a"
-# navigator/widgets/editor/edit_window/edit_window.nml:519, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
 "Show a Markdown or HTML text rendered beside itself" = "Erakutsi Markdown edo HTML testua landuta bere ondoan"
-# navigator/widgets/editor/edit_window/edit_window.nml:521
+# navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "Lerro-~z~enbakiak"
-# navigator/widgets/editor/edit_window/edit_window.nml:522
-"Number the lines in a gutter beside the text" = "Zenbakitu lerroak testuaren ondoko barra batean"
 # navigator/widgets/editor/edit_window/edit_window.nml:524
-"Lan~g~uage server" = "~H~izkuntza-zerbitzaria"
-# navigator/widgets/editor/edit_window/edit_window.nml:525
-"Open the text on the language server lsp.ini names for it" = "Ireki testua lsp.ini-k horretarako izendatzen duen hizkuntza-zerbitzarian"
+"Number the lines in a gutter beside the text" = "Zenbakitu lerroak testuaren ondoko barra batean"
 # navigator/widgets/editor/edit_window/edit_window.nml:526
-"Current ~l~ine highlight" = "Nabarmendu uneko ~l~erroa"
+"Lan~g~uage server" = "~H~izkuntza-zerbitzaria"
 # navigator/widgets/editor/edit_window/edit_window.nml:527
-"Current ~c~olumn highlight" = "~N~abarmendu uneko zutabea"
+"Open the text on the language server lsp.ini names for it" = "Ireki testua lsp.ini-k horretarako izendatzen duen hizkuntza-zerbitzarian"
 # navigator/widgets/editor/edit_window/edit_window.nml:528
-"Syntax ~h~ighlight" = "~S~intaxi-nabarmentzea"
+"Current ~l~ine highlight" = "Nabarmendu uneko ~l~erroa"
+# navigator/widgets/editor/edit_window/edit_window.nml:529
+"Current ~c~olumn highlight" = "~N~abarmendu uneko zutabea"
 # navigator/widgets/editor/edit_window/edit_window.nml:530
+"Syntax ~h~ighlight" = "~S~intaxi-nabarmentzea"
+# navigator/widgets/editor/edit_window/edit_window.nml:532
 "Show hi~d~den characters" = "E~r~akutsi ezkutuko karaktereak"
-# navigator/widgets/editor/edit_window/edit_window.nml:535
+# navigator/widgets/editor/edit_window/edit_window.nml:537
 "File t~y~pe" = "Fitxategi-~m~ota"
 # navigator/widgets/editor/find_dialog/find_dialog.nml:22, navigator/widgets/file_ops/replace_query/replace_query.nml:19, navigator/widgets/editor/commands.py:295 ...
 "Replace" = "Ordeztu"
@@ -4221,7 +4221,7 @@ flag = "ES"
 "Only for Markdown and HTML files" = "Markdown eta HTML fitxategietarako soilik"
 # navigator/widgets/editor/edit_window/edit_window.py:1310
 "Untitled" = "Izengabea"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:876
+# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "Ez dago blokerik markatuta"
 # navigator/widgets/editor/edit_window/edit_window.py:825
 "Copy block to" = "Kopiatu blokea hona"
@@ -4279,37 +4279,37 @@ flag = "ES"
 "macros.ini has no macro for this file" = "macros.ini-k ez du makrorik fitxategi honentzat"
 # navigator/widgets/editor/file_editor/drawing.py:223
 "Not an editor command: {names}" = "Ez da editore-komandoa: {names}"
-# navigator/widgets/editor/file_editor/file_editor.py:905
+# navigator/widgets/editor/file_editor/file_editor.py:906
 "Not with soft wrap" = "Ez egokitze bigunarekin"
-# navigator/widgets/editor/file_editor/file_editor.py:907
+# navigator/widgets/editor/file_editor/file_editor.py:908
 "Not with column blocks" = "Ez zutabe-blokeekin"
-# navigator/widgets/editor/file_editor/file_editor.py:787
+# navigator/widgets/editor/file_editor/file_editor.py:788
 "no file name" = "fitxategi-izenik ez"
-# navigator/widgets/editor/file_editor/file_editor.py:879, navigator/widgets/manager/manager/manager.py:495
+# navigator/widgets/editor/file_editor/file_editor.py:880, navigator/widgets/manager/manager/manager.py:495
 "Nothing to undo" = "Ez dago desegiteko ezer"
-# navigator/widgets/editor/file_editor/file_editor.py:882
+# navigator/widgets/editor/file_editor/file_editor.py:883
 "Nothing to redo" = "Ez dago berregiteko ezer"
-# navigator/widgets/editor/file_editor/file_editor.py:895
+# navigator/widgets/editor/file_editor/file_editor.py:896
 "The clipboard is empty" = "Arbela hutsik dago"
-# navigator/widgets/editor/file_editor/file_editor.py:902
+# navigator/widgets/editor/file_editor/file_editor.py:903
 "The text is empty" = "Testua hutsik dago"
-# navigator/widgets/editor/file_editor/file_editor.py:913
+# navigator/widgets/editor/file_editor/file_editor.py:914
 "The language server has reported no problems" = "Hizkuntza-zerbitzariak ez du arazorik jakinarazi"
-# navigator/widgets/editor/file_editor/file_editor.py:916
+# navigator/widgets/editor/file_editor/file_editor.py:917
 "Line format works on line blocks" = "Lerro-formatuak lerro-blokeekin funtzionatzen du"
-# navigator/widgets/editor/file_editor/file_editor.py:1137
-"Line and column: a click goes to a line" = "Lerroa eta zutabea: klik batek lerro batera darama"
 # navigator/widgets/editor/file_editor/file_editor.py:1138
-"The character's code: a click opens the character table" = "Karakterearen kodea: klik batek karaktere-taula irekitzen du"
+"Line and column: a click goes to a line" = "Lerroa eta zutabea: klik batek lerro batera darama"
 # navigator/widgets/editor/file_editor/file_editor.py:1139
-"Vertical blocks: a click makes them stream blocks" = "Bloke bertikalak: klik batek korronte-bloke bihurtzen ditu"
+"The character's code: a click opens the character table" = "Karakterearen kodea: klik batek karaktere-taula irekitzen du"
 # navigator/widgets/editor/file_editor/file_editor.py:1140
+"Vertical blocks: a click makes them stream blocks" = "Bloke bertikalak: klik batek korronte-bloke bihurtzen ditu"
+# navigator/widgets/editor/file_editor/file_editor.py:1141
 "Stream blocks: a click makes them vertical" = "Korronte-blokeak: klik batek bertikal bihurtzen ditu"
-# navigator/widgets/editor/file_editor/file_editor.py:1195
+# navigator/widgets/editor/file_editor/file_editor.py:1196
 "Line endings: a click makes them the next kind, a right click offers them all" = "Lerro-amaierak: klik batek hurrengo motara aldatzen ditu, eskuineko klik batek denak eskaintzen ditu"
-# navigator/widgets/editor/file_editor/file_editor.py:1197
+# navigator/widgets/editor/file_editor/file_editor.py:1198
 "Encoding: a click reopens or saves the text in another" = "Kodeketa: klik batek testua beste batean berriro ireki edo gordetzen du"
-# navigator/widgets/editor/file_editor/file_editor.py:886
+# navigator/widgets/editor/file_editor/file_editor.py:887
 "Marker {n} is not placed" = "{n}. marka ez dago jarrita"
 # navigator/widgets/editor/file_editor/language.py:114
 "The language server {name} could not be started: {why}" = "Ezin izan da {name} hizkuntza-zerbitzaria abiarazi: {why}"
@@ -4317,19 +4317,21 @@ flag = "ES"
 "The text has characters {encoding} cannot write, so it has no bytes to read again." = "Testuak {encoding}(e)k idatzi ezin dituen karaktereak ditu, beraz ez du berriro irakurtzeko byterik."
 # navigator/widgets/editor/file_editor/line_format.py:72
 "The text does not read as {encoding}." = "Testua ez da {encoding} gisa irakurtzen."
-# navigator/widgets/editor/file_editor/mouse.py:76
+# navigator/widgets/editor/file_editor/mouse.py:88
 "~G~o to line..." = "~J~oan lerrora..."
-# navigator/widgets/editor/file_editor/mouse.py:78
+# navigator/widgets/editor/file_editor/mouse.py:92
+"Language server t~o~ols" = "~H~izkuntza-zerbitzariaren tresnak"
+# navigator/widgets/editor/file_editor/mouse.py:109
 "~I~ndent block" = "~K~oska blokeari"
-# navigator/widgets/editor/file_editor/mouse.py:79
+# navigator/widgets/editor/file_editor/mouse.py:110
 "U~n~indent block" = "~K~endu koska blokeari"
-# navigator/widgets/editor/file_editor/mouse.py:80
+# navigator/widgets/editor/file_editor/mouse.py:111
 "Change ca~s~e" = "~A~ldatu maiuskulak"
-# navigator/widgets/editor/file_editor/mouse.py:81
+# navigator/widgets/editor/file_editor/mouse.py:112
 "~U~pper case" = "~M~aiuskulak"
-# navigator/widgets/editor/file_editor/mouse.py:82
+# navigator/widgets/editor/file_editor/mouse.py:113
 "~L~ower case" = "M~i~nuskulak"
-# navigator/widgets/editor/file_editor/mouse.py:85
+# navigator/widgets/editor/file_editor/mouse.py:116
 "Sa~v~e" = "~G~orde"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "Aldaketetako batzuk ez dira egin: sortu, berrizendatu edo ezabatu beharreko fitxategiak"
@@ -7045,3 +7047,7 @@ flag = "ES"
 "Words added to every Remote shell's ssh command, before a connection's own" = "Urruneko shell-aren ssh komando bakoitzari gehitutako hitzak, konexioarenen aurretik"
 # navigator/settings.py
 "Seconds between looks at a server's directory for Auto refresh; 0 never" = "Zerbitzari baten karpetaren egiaztapenen arteko segundoak freskatze automatikorako; 0 inoiz ez"
+
+# No longer shown anywhere; kept so nothing written is lost.
+[unused]
+"~L~anguage server" = "~H~izkuntza-zerbitzaria"

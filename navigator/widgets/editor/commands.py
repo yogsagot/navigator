@@ -786,28 +786,28 @@ class SwitchLanguageServer(Command):
 
 
 class NextProblem(Command):
-    """Editor > Search > *Next problem*, Alt+Down: the cursor to the start of
+    """Editor > Language server > *Next problem*, Alt+Down: the cursor to the start of
     the next thing the language server reported, round to the first."""
 
     title = "Next problem"
 
 
 class PreviousProblem(Command):
-    """Editor > Search > *Previous problem*, Alt+Up: the cursor to the start of
+    """Editor > Language server > *Previous problem*, Alt+Up: the cursor to the start of
     the one before, round to the last."""
 
     title = "Previous problem"
 
 
 class ShowProblems(Command):
-    """Editor > Search > *Problems...*: what the language server reported, in a
+    """Editor > Language server > *Problems...*, Ctrl+Alt+P: what the language server reported, in a
     box; the one chosen is gone to (:class:`GotoProblem`)."""
 
     title = "Problems"
 
 
 class GotoDefinition(Command):
-    """Editor > Search > Language server > *Go to definition*, F12: where the
+    """Editor > Language server > *Go to definition*, F12: where the
     language server says the name at the cursor is defined -- in this text or
     another file, opened in an editor; several, a box to choose from."""
 
@@ -815,7 +815,7 @@ class GotoDefinition(Command):
 
 
 class FindReferences(Command):
-    """Editor > Search > Language server > *Find references...*, Shift+F12:
+    """Editor > Language server > *Find references...*, Shift+F12:
     every place the language server says the name at the cursor is used, in a
     box; the one chosen is gone to."""
 
@@ -823,14 +823,14 @@ class FindReferences(Command):
 
 
 class GoBack(Command):
-    """Editor > Search > Language server > *Go back*, Ctrl+Alt+Left: to where
+    """Editor > Language server > *Go back*, Ctrl+Alt+Left: to where
     the cursor was before the last *Go to definition* or reference taken."""
 
     title = "Go back"
 
 
 class SymbolInfo(Command):
-    """Editor > Search > Language server > *Symbol info*, Ctrl+Shift+I: what
+    """Editor > Language server > *Symbol info*, Ctrl+Shift+I: what
     the language server says about the name at the cursor (``hover``), beside
     it until the next key."""
 
@@ -838,7 +838,7 @@ class SymbolInfo(Command):
 
 
 class Complete(Command):
-    """Editor > Search > Language server > *Complete*, Ctrl+Space: the names
+    """Editor > Language server > *Complete*, Ctrl+Space: the names
     the language server offers for what is being typed, in a box that
     narrows as it is typed in; one alone goes in at once."""
 
@@ -846,7 +846,7 @@ class Complete(Command):
 
 
 class ParameterInfo(Command):
-    """Editor > Search > Language server > *Parameter info*, Ctrl+Shift+Space:
+    """Editor > Language server > *Parameter info*, Ctrl+Shift+Space:
     the signature of the call the cursor is in, its current parameter set
     apart, beside the cursor -- also shown by itself after ``(`` or ``,``."""
 
@@ -854,7 +854,7 @@ class ParameterInfo(Command):
 
 
 class FormatText(Command):
-    """Editor > Search > Language server > *Format*, Ctrl+Alt+L: the text laid
+    """Editor > Language server > *Format*, Ctrl+Alt+L: the text laid
     out as the language server lays it out -- the marked lines alone when a
     stream block is marked and the server can do part of a text."""
 
@@ -862,7 +862,7 @@ class FormatText(Command):
 
 
 class RenameSymbol(Command):
-    """Editor > Search > Language server > *Rename...*, Shift+F6: the name at the
+    """Editor > Language server > *Rename...*, Shift+F6: the name at the
     cursor renamed everywhere the language server knows it is used, in every
     file -- opened in editors, unsaved, one undo step in each."""
 
@@ -870,7 +870,7 @@ class RenameSymbol(Command):
 
 
 class CodeActions(Command):
-    """Editor > Search > Language server > *Actions...*, Alt+Enter: what the
+    """Editor > Language server > *Actions...*, Alt+Enter: what the
     language server offers to do at the cursor or with the block -- fix a
     problem, organise imports -- in a box; the one chosen is done."""
 

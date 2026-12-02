@@ -185,7 +185,7 @@ pa vienam solim katram failam. Papildinājums, kam vajadzīgs imports, atnes ar�
 Daļa no tā notiek pati, kamēr rakstāt: pēc `.` atveras nosaukumu lodziņš, bet pēc `(` izsaukuma parametri parādās
 blakus kursoram un, rakstot komatus, seko no viena uz nākamo -- kuras rakstzīmes to dara, izvēlas serveris.
 
-Tie visi ir *Editor > Search > Language server*, kopā ar *Problems...*, kas parāda visas problēmas lodziņā, lai
+Tie visi ir *Editor > Search > Language server* un, tekstā noklikšķinot ar labo pogu, *Language server tools*, kopā ar *Problems...*, kas parāda visas problēmas lodziņā, lai
 izvēlētos vienu. Arī peles turēšana virs pasvītrota vārda parāda tā ziņojumu. `Ctrl+Shift+I` un `Ctrl+Shift+Space`
 Navigator sasniedz tikai terminālī, kas runā kitty tastatūras protokolu; citur izmantojiet izvēlni.
 
