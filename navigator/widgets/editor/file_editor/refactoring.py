@@ -115,15 +115,19 @@ class Refactoring(_Base):
             self._say(tr("Some of the changes were not made: files to create, rename or delete"))
         if not files:
             return False
-        home = self.parent
+        # Where it was asked from, gone back to after: in a project the
+        # editor shows each file's tab in turn.
+        home = self.path
         for path, edits in files.items():
             editor = await self._editor_for(path)
             if editor is not None:
                 editor.apply_text_edits(edits, encoding)
-        desktop = getattr(getattr(self.application, "shell", None), "desktop", None)
-        if desktop is not None and home is not None and home.parent is not None:
-            desktop.activate(home)
-        self.focus()
+        editor = await self._editor_for(home)
+        if editor is not None:
+            desktop = getattr(getattr(self.application, "shell", None), "desktop", None)
+            if desktop is not None and editor.parent is not None and editor.parent.parent is not None:
+                desktop.activate(editor.parent)
+            editor.focus()
         return True
 
     def _range_of(self, start: Pos, end: Pos, encoding: str) -> dict[str, Any]:

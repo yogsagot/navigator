@@ -690,7 +690,10 @@ box is 23 rows, inside `test_every_menu_box_fits_an_80_by_25_screen` -- and agai
 `MarkupContent`/`MarkedString[]` plain (fences dropped, `---` a blank, `\` escapes undone, `HOVER_LINES`).
 A place's character is made an index only once its file is in an editor (`go_to_location`, the answering
 server's encoding). `_editor_for(path)`: this editor, a window already on the file (`desktop.activate`, names
-compared by `normpath`, no disk), or `open_editor`. `BACK` is one module-level history for the desktop
+compared by `normpath`, no disk), or `open_editor` -- but in a `ProjectWindow` the file's tab of that window
+(`open_file`: the tab it has, else a new one), the editor being this one showing it (asked for: a project keeps
+its files together). So `go_to_location` takes the place to go back to *before* going, and
+`apply_workspace_edit` ends on the file it was asked from (`_editor_for(home)`), not the last one edited. `BACK` is one module-level history for the desktop
 (`BACK_LIMIT`), pushed before a jump. Several definitions, and every reference, go to `_choose_location`: a
 `PopupMenu` of `GotoLocation(index=)` over `_offered`, `path:line:col  text` relative to the server's root, the
 lines from an open editor or read on a thread (`_read_lines`). Hover goes through navkit's tooltip:

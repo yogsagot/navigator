@@ -208,13 +208,13 @@ class Symbols(_Base):
 
     # -- going ---------------------------------------------------------------------
 
-    def _remember(self) -> None:
-        BACK.append((self.path, self._pos()))
-        del BACK[:-BACK_LIMIT]
-
     async def go_to_location(self, place: Location, encoding: str, *, remember: bool = True) -> bool:
         """The cursor to *place*, in whichever editor holds its file -- opened
-        if none does.  True once there."""
+        if none does.  True once there.
+
+        Where the cursor was is taken before going: in a project the editor
+        going is this one, showing the other file by then."""
+        here = (self.path, self._pos())
         editor = await self._editor_for(place.path)
         if editor is None:
             return False
@@ -222,7 +222,8 @@ class Symbols(_Base):
         line = min(place.line, len(lines) - 1)
         index = protocol.from_character(lines[line], place.character, encoding)
         if remember:
-            self._remember()
+            BACK.append(here)
+            del BACK[:-BACK_LIMIT]
         editor._land(Pos(line, index))
         return True
 
@@ -236,9 +237,19 @@ class Symbols(_Base):
 
     async def _editor_for(self, path: Path | None) -> Any:
         """The editor on *path*: this one, one already open (brought to the
-        front), or one opened now; None when it cannot be."""
+        front), or one opened now; None when it cannot be.
+
+        In a project (File > Projects) the file's tab instead, in the same
+        window -- the one it has, or a new one (``ProjectWindow.open_file``) --
+        and the editor is this one, showing it: a project keeps its files
+        together, as an IDE's go-to-definition does."""
         if path is None or _same(path, self.path):
             return self
+        from navigator.widgets.editor.project_window import ProjectWindow
+
+        window = self.parent
+        if isinstance(window, ProjectWindow):
+            return window.editor if await window.open_file(path) else None
         app = self.application
         desktop = getattr(getattr(app, "shell", None), "desktop", None)
         if desktop is None:

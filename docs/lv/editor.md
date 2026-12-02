@@ -168,7 +168,7 @@ Serveris zina arī tekstā esošos nosaukumus: kur katrs ir definēts, kur tas l
 |---|---|
 | `Alt+Down` | Pāriet uz nākamo problēmu, no beigām atkal uz pirmo; tās ziņojums uz brīdi parādās |
 | `Alt+Up` | Pāriet uz iepriekšējo |
-| `F12` | Pāriet uz vietu, kur definēts nosaukums pie kursora, atverot tā failu, ja tas ir cits; vairākas vietas piedāvā lodziņā |
+| `F12` | Pāriet uz vietu, kur definēts nosaukums pie kursora, atverot tā failu, ja tas ir cits -- projektā projekta loga cilnē; vairākas vietas piedāvā lodziņā |
 | `Shift+F12` | Katra vieta, kur lietots nosaukums pie kursora, lodziņā; izvēlieties vienu, lai pārietu uz to |
 | `Ctrl+Alt+Left` | Atpakaļ uz vietu, no kuras pēdējo reizi pārgāja ar `F12` vai uz atsauci; vēlreiz -- uz iepriekšējo |
 | `Ctrl+Shift+I` | Ko serveris saka par nosaukumu pie kursora -- tā tips, dokumentācija -- blakus tam, līdz nākamajam taustiņam |
