@@ -311,3 +311,45 @@ def test_quitting_keeps_every_tab_s_place(folder):
     ])
     assert seen["shown"] == "long_a.txt"
     assert seen["places"] == {"long_a.txt": (41, 2), "long_b.txt": (60, 5)}
+
+
+def test_a_view_scrolled_off_the_cursor_comes_back_as_left(folder):
+    """The wheel scrolls the view and moves no cursor: closing the project and
+    opening it again shows each tab as it was scrolled, not snapped back to
+    its cursor (``EditWindow._put_place`` puts the cursor first, the view
+    after; the first layout does not follow the cursor)."""
+    from navkit.events import MouseClickEvent
+
+    for name in ("long_a.txt", "long_b.txt"):
+        (folder / name).write_text("".join(f"{name} {n}\n" for n in range(200)))
+    seen = {}
+
+    def wheel(rows):
+        def go(app):
+            editor = window_of(app).editor
+            ox, oy = editor.offset()
+            for _ in range(rows):
+                app.post_event(MouseClickEvent(ox + editor.x + 5, oy + editor.y + 5, "wheel_down", "press"))
+        return go
+
+    def views(app):
+        window = window_of(app)
+        found = {}
+        for index, tab in enumerate(window.project_tabs):
+            window.select_tab(index)
+            found[tab.name] = (window.editor.line, window.editor.top)
+        return found
+
+    run_app(navigator(folder), [
+        opening(folder), HAS_WINDOW, IDLE,
+        open_file("long_a.txt", folder), Until(lambda a: len(window_of(a).project_tabs) == 1), IDLE,
+        open_file("long_b.txt", folder), Until(lambda a: len(window_of(a).project_tabs) == 2), IDLE,
+        lambda a: window_of(a).select_tab(1), wheel(10), IDLE,
+        lambda a: window_of(a).select_tab(0), wheel(20), IDLE,
+        lambda a: seen.update(before=views(a)),
+        KeyEvent("f4", ctrl=True), IDLE,
+        opening(folder), HAS_WINDOW, IDLE, Until(lambda a: len(window_of(a).project_tabs) == 2), IDLE,
+        lambda a: seen.update(after=views(a)),
+    ])
+    assert seen["before"]["long_a.txt"][1] > 0 and seen["before"]["long_b.txt"][1] > 0
+    assert seen["after"] == seen["before"]

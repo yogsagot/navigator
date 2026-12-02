@@ -297,12 +297,16 @@ class EditWindow(Window):
 
     def _put_place(self, line: int, col: int, top: int, left: int) -> None:
         """The scroll and cursor put back, a line past a shorter text's end on
-        its last, as ``ScrollTo`` and ``Pos`` clamped them."""
+        its last, as ``ScrollTo`` and ``Pos`` clamped them.
+
+        The cursor first, then the view: the cursor's move scrolls to it, and
+        a view left scrolled away from the cursor -- the wheel moves no cursor
+        -- came back at the cursor instead of as it was left."""
         editor = self.editor
         last = max(0, editor.line_count - 1)
+        editor._move_to(line, col)
         editor.top = min(max(0, top), last)
         editor.left = max(0, left)
-        editor._move_to(line, col)
 
     #: What a saved desktop keeps of an editor beside its place, markers and
     #: margins: ``TFileEditor.Store``'s modes, then Navigator's own switches.

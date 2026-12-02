@@ -308,8 +308,15 @@ class Cursor(_Base):
         return self._visual_column(self.line, self.col) - self.left, self.line - self.top
 
     def layout(self, width: int, height: int) -> None:
+        """A new size: the cursor kept on screen -- but not on the first, from
+        nothing, which would undo a view put back (``EditWindow._put_place``)
+        that the cursor is off: one scrolled with the wheel, which moves no
+        cursor, and left so."""
+        laid = getattr(self, "_laid_size", (0, 0))
         super().layout(width, height)
-        self._follow()
+        self._laid_size = (width, height)
+        if laid[0] > 0 and laid[1] > 0 and laid != (width, height):
+            self._follow()
 
     def _moved(self) -> None:
         """A movement ends the typing run an undo would take back together."""

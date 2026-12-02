@@ -76,6 +76,11 @@ description: The internal editor (F4, DN's MICROED.PAS) -- navigator/lib/editor/
   before it appears, has a spinner, a gauge with a percentage and *Cancel* (DN's was a still message read past by Esc);
   a cancelled save removes its temporary and leaves the file as it was, except a write in place (hard links), which
   cannot stop half way and hides *Cancel* (`job.cancellable`).
+- **A view put back keeps its scroll even off the cursor**: the wheel scrolls (`_scroll_view`) and moves no cursor,
+  so a text can be left scrolled away from it. `EditWindow._put_place` therefore puts the cursor first (`_move_to`,
+  which follows it) and the saved `top`/`left` after; and `Cursor.layout` follows the cursor only on a real resize,
+  not the first layout from nothing (`_laid_size`), which would undo it. Reopening a file, a saved desktop and a
+  project's tabs all go through `_put_place` (`test_a_view_scrolled_off_the_cursor_comes_back_as_left`).
 - **The cursor stays within the line's text** (a departure, asked for; DN's stood anywhere): movements go through
   `_move_to`, which clamps the column unless `_free` (line drawing, or extending a column block -- Shift+movement, Shift+click, a
   drag, flagged by `_extending`; a plain click or move clamps in column mode too, *Vertical blocks* being per file).
