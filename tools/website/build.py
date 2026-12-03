@@ -112,6 +112,9 @@ LANGUAGES = [
     Language("zh", "中文", False, "目录", "安装", "语言", "帮助", "上一页", "下一页",
              "此页面尚未翻译，以英文显示。",
              "字体", "系统等宽字体", "VGA 8x16"),
+    Language("de", "Deutsch", False, "Inhalt", "Installation", "Sprache", "Hilfe", "Zurück", "Weiter",
+             "Diese Seite ist noch nicht übersetzt; sie wird auf Englisch angezeigt.",
+             "Schrift", "System-Festbreitenschrift", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
