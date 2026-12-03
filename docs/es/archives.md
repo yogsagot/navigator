@@ -9,8 +9,8 @@ desempaquetar archivos comprimidos.
 ![Un archivo zip abierto en un panel en la vista detallada: sus directorios y archivos con su tamaño, tamaño comprimido, proporción y fecha, y el tamaño comprimido y la proporción del archivo bajo el cursor](shots/open-archive.svg)
 
 `Enter` o `Ctrl+PgDn` sobre un archivo comprimido entra en él; `..` en su nivel superior vuelve a salir. `Enter`
-reconoce un archivo comprimido por su nombre: `.zip`, `.tar.gz`, `.7z`, `.deb` y similares. *Archivo > Comprimidos
-> Abrir comprimido*, o `Ctrl+PgDn`, abre el archivo bajo el cursor como archivo comprimido sea cual sea su nombre,
+reconoce un archivo comprimido por su nombre: `.zip`, `.tar.gz`, `.7z`, `.deb` y similares.
+*Archivo > Comprimidos > Abrir comprimido*, o `Ctrl+PgDn`, abre el archivo bajo el cursor como archivo comprimido sea cual sea su nombre,
 que es la forma de mirar dentro de una biblioteca estática (`.a`) o de una AppImage, que `Enter` ejecutaría. Con
 *ENTER abre comprimidos* desactivada en la página [Paneles](settings.md#paneles) de los ajustes, solo lo hace
 `Ctrl+PgDn`.
