@@ -89,6 +89,12 @@ class Language:
     font_system: str = "System monospace"
     font_vga: str = "VGA 8x16"
 
+    @property
+    def tag(self) -> str:
+        """The BCP 47 tag HTML's ``lang`` and ``hreflang`` take: ``zh-TW`` for
+        the catalogue's and directory's ``zh_TW``."""
+        return self.code.replace("_", "-")
+
 
 LANGUAGES = [
     Language("en", "English", False, "Contents", "Install", "Language", "Help", "Previous", "Next",
@@ -130,6 +136,9 @@ LANGUAGES = [
     Language("ko", "한국어", False, "목차", "설치", "언어", "도움말", "이전", "다음",
              "이 페이지는 아직 번역되지 않아 영어로 표시됩니다.",
              "글꼴", "시스템 고정폭 글꼴", "VGA 8x16"),
+    Language("zh_TW", "繁體中文", False, "目錄", "安裝", "語言", "說明", "上一頁", "下一頁",
+             "此頁面尚未翻譯，以英文顯示。",
+             "字型", "系統等寬字型", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
@@ -561,15 +570,15 @@ def write_page(out: Path, page: Page, *, language: Language, tree: str, previous
         head.append(f'<link rel="canonical" href="{html.escape(canonical)}">')
     for code, target in alternates.items():
         url = (base_url + str(target).removesuffix("index.html")) if base_url else relative(target, here)
-        head.append(f'<link rel="alternate" hreflang="{code}" href="{html.escape(url)}">')
+        head.append(f'<link rel="alternate" hreflang="{BY_CODE[code].tag}" href="{html.escape(url)}">')
     languages = "\n".join(
-        f'<li><a href="{link(target)}" lang="{code}"'
+        f'<li><a href="{link(target)}" lang="{BY_CODE[code].tag}"'
         f'{" aria-current=\"true\"" if code == language.code else ""}>{html.escape(BY_CODE[code].name)}</a></li>'
         for code, target in (menu or alternates).items()
     )
     note = ""
     if page.fallback:
-        note = f'<p class="note" lang="{language.code}">{html.escape(language.untranslated)}</p>\n'
+        note = f'<p class="note" lang="{language.tag}">{html.escape(language.untranslated)}</p>\n'
     keys = [("1", language.help, link(contents), "contents")]
     keys.append(("2", language.install, link("install/index.html"), "install"))
     if previous is not None:
@@ -584,9 +593,9 @@ def write_page(out: Path, page: Page, *, language: Language, tree: str, previous
     )
     text_language = ENGLISH if page.fallback or page.site else language
     rendered = TEMPLATE.substitute(
-        lang=language.code,
+        lang=language.tag,
         dir="rtl" if language.rtl else "ltr",
-        text_lang=text_language.code,
+        text_lang=text_language.tag,
         text_dir="rtl" if text_language.rtl else "ltr",
         font_class=font,
         menu_font=hot(language.font),
