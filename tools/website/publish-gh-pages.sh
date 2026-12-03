@@ -28,10 +28,12 @@ trap 'rm -rf "$WORK"' EXIT
 SITE="$WORK/site"
 mkdir "$SITE"
 
-# What the website writes at the top of the tree (tools/website/build.py), and
+# What the website writes at the top of the tree (build.py --own-names: the
+# language directories among them, so a new language is the website's too), and
 # .nojekyll, which both this and the release write; everything else on gh-pages
 # belongs to the repositories.
-OWN='^(index\.html|404\.html|install|assets|docs|en|lv|ru|he|ar|ja|zh|sitemap\.xml|robots\.txt|\.navigator-site|\.nojekyll)(/|$)'
+NAMES=$("$PYTHON" tools/website/build.py --own-names)
+OWN="^($(printf '%s\n' $NAMES .nojekyll | sed 's/\./\\./g' | paste -sd '|' -))(/|\$)"
 
 others() {
     (cd "$SITE" && find . -type f | sed 's|^\./||' | grep -Ev "$OWN" | sort) || true
@@ -50,7 +52,7 @@ others > "$WORK/before"
 echo "$(wc -l < "$WORK/before") file(s) on gh-pages are the repositories', kept as they are"
 
 # 2. The website's names, built afresh.
-for name in index.html 404.html install assets docs en lv ru he ar ja zh sitemap.xml robots.txt .navigator-site; do
+for name in $NAMES; do
     rm -rf "${SITE:?}/$name"
 done
 "$PYTHON" tools/website/build.py --out "$WORK/build" --base-url "$BASE_URL"

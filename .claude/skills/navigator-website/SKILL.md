@@ -5,8 +5,8 @@ description: Navigator's website -- tools/website/build.py turning Help's Markdo
 
 # The website
 
-**Help's pages are the site.** `tools/website/build.py` renders every page under `docs/CODE/` (seven languages, a
-missing translation standing in English with a note, as Help falls back) into a plain static site: no framework, no
+**Help's pages are the site.** `tools/website/build.py` renders every page under `docs/CODE/` (every language in
+`LANGUAGES`, a missing translation standing in English with a note, as Help falls back) into a plain static site: no framework, no
 dependency beyond Navigator's own run-time ones (`markdown-it-py`, `pygments`) and Navigator itself.
 
 ```
@@ -89,5 +89,10 @@ dependency beyond Navigator's own run-time ones (`markdown-it-py`, `pygments`) a
   group, which could drop a queued release. The script works on a temporary directory with its own index, never
   the checkout's; tried against a local bare repository (packages kept, stale pages gone, stale lease refused,
   first publish).
+- **The site's names are `OWN_NAMES`** (`build.py --own-names`): the front page, `install/`, `assets/`, `docs/`,
+  a directory for each language in `LANGUAGES`, `sitemap.xml`, `robots.txt` and the marker. Both the release step
+  and `publish-gh-pages.sh` ask for them. They were once a list written into each, so the first site run after
+  German was added (47084268890) took `de/` for the repositories' and refused to publish. **A new language needs
+  only its `Language(...)` row.**
 - **navigatorfm.org**: the user's own deploy script runs the same build and uploads `build/site/`.
 - The pictures, inlined, are most of the weight (about 6 MB of SVG a language, compressed well by gzip).

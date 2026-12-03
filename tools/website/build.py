@@ -134,6 +134,13 @@ LANGUAGES = [
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
 
+#: The names the website writes at the top of its tree: what a publish on
+#: gh-pages replaces, every other name there being the repositories'.  Both
+#: tools/website/publish-gh-pages.sh and the release workflow ask for them
+#: (--own-names), so a language added here is never taken for a stranger's.
+OWN_NAMES = ("index.html", "404.html", "install", "assets", "docs",
+             *(language.code for language in LANGUAGES), "sitemap.xml", "robots.txt", MARKER)
+
 #: A key as the key bar and the menus caption it, which a page writes in inline
 #: code: shown as a key cap rather than as code.
 KEY = re.compile(
@@ -790,12 +797,17 @@ def main(argv: list[str] | None = None) -> int:
     parser_.add_argument("--base-url", help="the canonical address the site is served at, such as "
                                             "https://navigatorfm.org/ (canonical links and sitemap.xml)")
     parser_.add_argument("--language", action="append", choices=[language.code for language in LANGUAGES],
-                         help="build only this language (repeatable); all seven by default")
+                         help="build only this language (repeatable); every language by default")
     parser_.add_argument("--font", choices=FONTS, default="system",
                          help="the font a first visit shows (system by default); the Font menu switches, and remembers")
     parser_.add_argument("--check", action="store_true",
                          help="build into a temporary directory and exit 1 on a broken link or anchor")
+    parser_.add_argument("--own-names", action="store_true",
+                         help="print the names the site writes at the top of its tree, one a line, and build nothing")
     args = parser_.parse_args(argv)
+    if args.own_names:
+        print("\n".join(OWN_NAMES))
+        return 0
     languages = [BY_CODE[code] for code in args.language] if args.language else LANGUAGES
     if "en" not in [language.code for language in languages]:
         languages = [ENGLISH, *languages]  # the site's own pages and every fallback are English

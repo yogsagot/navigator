@@ -285,9 +285,11 @@ jobs:
           # refuses to write them.  Its links are relative, so it serves under
           # /navigator/ as it does at navigatorfm.org's root, the canonical
           # address its pages name.
-          rm -rf site/index.html site/404.html site/install site/assets site/docs \
-                 site/en site/lv site/ru site/he site/ar site/ja site/zh \
-                 site/sitemap.xml site/robots.txt site/.navigator-site
+          # Which names those are, the language directories among them, is
+          # build.py's to say (--own-names).
+          for name in $(python tools/website/build.py --own-names); do
+            rm -rf "site/$name"
+          done
           python tools/website/build.py --out build/site --base-url https://navigatorfm.org/
           cp -r build/site/. site/
           # Pages would otherwise run Jekyll over the tree and drop the
