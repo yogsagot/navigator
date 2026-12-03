@@ -151,6 +151,9 @@ LANGUAGES = [
     Language("nl", "Nederlands", False, "Inhoud", "Installatie", "Taal", "Help", "Vorige", "Volgende",
              "Deze pagina is nog niet vertaald; ze wordt in het Engels getoond.",
              "Lettertype", "Vaste-breedtelettertype van het systeem", "VGA 8x16"),
+    Language("id", "Bahasa Indonesia", False, "Daftar isi", "Instalasi", "Bahasa", "Bantuan", "Sebelumnya", "Berikutnya",
+             "Halaman ini belum diterjemahkan; ditampilkan dalam bahasa Inggris.",
+             "Fon", "Fon monospasi sistem", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
