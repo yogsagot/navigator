@@ -159,7 +159,7 @@ Perilaku:
 - *ENTER memasang image disk*: `Enter` pada berkas `.iso` atau `.img` memasangnya lalu membukanya.
 - *SPASI mengubah pilihan*, *DEL menghapus berkas*, *BS - ke direktori atas*: tombol-tombol ini bekerja pada panel
   selama baris perintah kosong.
-- *Pakai tombol ←/→ (k)*: panah, `Home` dan `End` menyunting baris perintah yang berisi teks. Jika dimatikan,
+- *Pakai tombol ←/→*: panah, `Home` dan `End` menyunting baris perintah yang berisi teks. Jika dimatikan,
   tombol-tombol itu melakukannya bersama `Shift`.
 - *Perbarui panel otomatis*: panel membaca direktorinya lagi saat direktori itu berubah di disk.
 - *F8 memindah ke Tempat Sampah*: `F8` memindahkan berkas ke Tempat Sampah alih-alih menghapusnya.
