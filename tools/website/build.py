@@ -148,6 +148,9 @@ LANGUAGES = [
     Language("tr", "Türkçe", False, "İçindekiler", "Kurulum", "Dil", "Yardım", "Önceki", "Sonraki",
              "Bu sayfa henüz çevrilmedi; İngilizce gösteriliyor.",
              "Yazı tipi", "Sistemin eş aralıklı yazı tipi", "VGA 8x16"),
+    Language("nl", "Nederlands", False, "Inhoud", "Installatie", "Taal", "Help", "Vorige", "Volgende",
+             "Deze pagina is nog niet vertaald; ze wordt in het Engels getoond.",
+             "Lettertype", "Vaste-breedtelettertype van het systeem", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
