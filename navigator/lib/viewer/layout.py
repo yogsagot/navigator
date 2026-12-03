@@ -22,7 +22,7 @@ whose rows carry cells already styled.
 from __future__ import annotations
 
 import bisect
-import re
+import unicodedata
 from dataclasses import dataclass, field
 from typing import Any
 
@@ -205,17 +205,23 @@ def _cells(text: str, classes: tuple[str, ...] = (), link: str | None = None) ->
     return cells
 
 
-_NOT_IN_A_SLUG = re.compile(r"[^\w\- ]")
+def _in_a_slug(char: str) -> bool:
+    """Whether GitHub keeps *char* in a heading's anchor: a letter, a digit,
+    ``_``, ``-``, a blank -- or a combining mark.  Python's ``\\w`` has no
+    marks, and Thai, Devanagari, Bengali and the rest write vowels with them
+    (``การคัดลอก``), as Arabic and Hebrew write harakat and niqqud: dropping
+    them gave an anchor GitHub does not have."""
+    return char.isalnum() or char in "_- " or unicodedata.category(char)[0] == "M"
 
 
 def slug(text: str, taken: dict[str, int] | None = None) -> str:
     """The anchor GitHub gives a heading reading *text*: lower case, what is
-    neither a letter, a digit, ``_``, ``-`` nor a blank dropped, blanks to
-    hyphens.  With *taken* (anchors already given on the page, and how many
+    neither a letter, a mark, a digit, ``_``, ``-`` nor a blank dropped, blanks
+    to hyphens.  With *taken* (anchors already given on the page, and how many
     times), a repeated heading is ``name-1``, ``name-2``, as GitHub numbers
     them; *taken* is updated.
     """
-    name = _NOT_IN_A_SLUG.sub("", text.strip().lower()).replace(" ", "-")
+    name = "".join(filter(_in_a_slug, text.strip().lower())).replace(" ", "-")
     if taken is None:
         return name
     count = taken.get(name)

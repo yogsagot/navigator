@@ -157,6 +157,9 @@ LANGUAGES = [
     Language("vi", "Tiếng Việt", False, "Mục lục", "Cài đặt", "Ngôn ngữ", "Trợ giúp", "Trước", "Tiếp",
              "Trang này chưa được dịch; nội dung được hiển thị bằng tiếng Anh.",
              "Phông chữ", "Phông chữ đơn cách của hệ thống", "VGA 8x16"),
+    Language("th", "ไทย", False, "สารบัญ", "การติดตั้ง", "ภาษา", "วิธีใช้", "ก่อนหน้า", "ถัดไป",
+             "หน้านี้ยังไม่ได้แปล จึงแสดงเป็นภาษาอังกฤษ",
+             "แบบอักษร", "แบบอักษรความกว้างคงที่ของระบบ", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]

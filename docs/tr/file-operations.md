@@ -343,7 +343,7 @@ işleyenlerin listesinden seçilir ve olağan olan ilk sıradadır.
 - *Komut* kendi komut satırınızı sorar. İçindeki `!.!` dosyanın yerine geçer; o olmadan dosyanın adı sona eklenir.
   Komut konsolda çalışır ve her uzantı kullanılan komutların geçmişini tutar.
 
-Masaüstünün `gio` aracını ya da KDE'nin araçlarını gerektirir; ayarların [İletişim](settings.md#iletişim)
+Masaüstünün `gio` aracını ya da KDE'nin araçlarını gerektirir; ayarların [İletişim](settings.md#i̇letişim)
 sayfasındaki *Masaüstü tümleştirmesi* seçeneğine bakın. Sunucudaki bir dosya önce getirilir. Bir uygulamanın
 değiştirdiği şey geri gönderilmez; *Komut* ile yapılan değişiklikler ise komut bittiğinde gönderilir.
 

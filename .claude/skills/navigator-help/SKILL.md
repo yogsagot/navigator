@@ -30,8 +30,9 @@ viewer's Markdown reading (`navigator/lib/viewer/markdown.py`, a pure `render(by
   translated text), but a topic id always names the **English** slug, and `pages.aliases` maps it to the heading
   in the same place (`HelpViewer._resolve`, the aliases read with the page on the thread). A page out of step
   opens at its top, never at a wrong heading. **So adding, removing or moving an English heading means doing the
-  same in all six translations.** No vowel marks (harakat, niqqud) in a heading: Python's `\w` drops them where
-  GitHub keeps them.
+  same in all six translations.** A heading may carry combining marks (Thai and Indic vowels, harakat, niqqud,
+  Turkish *İ* lowered to *i̇*): `layout.slug` keeps them as GitHub does. It once dropped them with `\w`, which broke
+  those anchors on GitHub only.
 - **Links in a translation are written as English's** (`file-operations.md#copy`) and then
   `./venv/bin/python tools/help_anchors.py [CODE...]` rewrites each anchor (the Markdown reader percent-encodes it; `pages.follow` decodes) to the target's own heading in that
   language; `--check` exits 1 when one is left (a test runs it). Captions in a translated page are the

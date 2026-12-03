@@ -23,6 +23,11 @@ def test_a_slug_is_githubs():
     assert slug("What `Ctrl+C` does, and why?") == "what-ctrlc-does-and-why"
     assert slug("Snake_case and kebab-case") == "snake_case-and-kebab-case"
     assert slug("Kopēšana un ielīmēšana") == "kopēšana-un-ielīmēšana"
+    # Combining marks stay, as GitHub keeps them: Thai and Devanagari vowels,
+    # Arabic harakat.  Python's \w alone dropped them.
+    assert slug("การคัดลอกไฟล์") == "การคัดลอกไฟล์"
+    assert slug("प्रतिलिपि बनाना") == "प्रतिलिपि-बनाना"
+    assert slug("ما يُفعل بالملفات") == "ما-يُفعل-بالملفات"
     taken: dict[str, int] = {}
     assert [slug("Keys", taken) for _ in range(3)] == ["keys", "keys-1", "keys-2"]
 
