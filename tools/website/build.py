@@ -115,6 +115,9 @@ LANGUAGES = [
     Language("de", "Deutsch", False, "Inhalt", "Installation", "Sprache", "Hilfe", "Zurück", "Weiter",
              "Diese Seite ist noch nicht übersetzt; sie wird auf Englisch angezeigt.",
              "Schrift", "System-Festbreitenschrift", "VGA 8x16"),
+    Language("fr", "Français", False, "Sommaire", "Installation", "Langue", "Aide", "Précédent", "Suivant",
+             "Cette page n'est pas encore traduite ; elle est affichée en anglais.",
+             "Police", "Police à chasse fixe du système", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
