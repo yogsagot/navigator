@@ -172,6 +172,9 @@ LANGUAGES = [
     Language("ur", "اردو", True, "فہرست", "تنصیب", "زبان", "مدد", "پچھلا", "اگلا",
              "اس صفحے کا ابھی ترجمہ نہیں ہوا؛ یہ انگریزی میں دکھایا گیا ہے۔",
              "فونٹ", "سسٹم کا یکساں چوڑائی والا فونٹ", "VGA 8x16"),
+    Language("cs", "Čeština", False, "Obsah", "Instalace", "Jazyk", "Nápověda", "Předchozí", "Další",
+             "Tato stránka zatím není přeložena; zobrazuje se anglicky.",
+             "Písmo", "Systémové neproporcionální písmo", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
