@@ -226,6 +226,9 @@ LANGUAGES = [
     Language("fil", "Filipino", False, "Nilalaman", "Pag-install", "Wika", "Tulong", "Nakaraan", "Susunod",
              "Hindi pa naisasalin ang pahinang ito; ipinapakita ito sa Ingles.",
              "Font", "Ang monospaced na font ng system", "VGA 8x16"),
+    Language("sw", "Kiswahili", False, "Yaliyomo", "Usakinishaji", "Lugha", "Usaidizi", "Iliyotangulia", "Inayofuata",
+             "Ukurasa huu bado haujatafsiriwa; unaonyeshwa kwa Kiingereza.",
+             "Fonti", "Fonti ya mfumo yenye upana usiobadilika", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
