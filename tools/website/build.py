@@ -211,6 +211,9 @@ LANGUAGES = [
     Language("sl", "Slovenščina", False, "Kazalo", "Namestitev", "Jezik", "Pomoč", "Prejšnja", "Naslednja",
              "Ta stran še ni prevedena; prikazana je v angleščini.",
              "Pisava", "Sistemska pisava s stalno širino", "VGA 8x16"),
+    Language("lt", "Lietuvių", False, "Turinys", "Įdiegimas", "Kalba", "Pagalba", "Ankstesnis", "Kitas",
+             "Šis puslapis dar neišverstas; rodomas anglų kalba.",
+             "Šriftas", "Sistemos lygiaplotis šriftas", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
