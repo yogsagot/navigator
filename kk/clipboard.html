@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="kk" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navigator-да көшіру және қыстыру - Navigator</title>
+<meta name="description" content="Терминал бағдарламасының ішінде көшіру мен қыстыру көрінгенінен күрделірек. Navigator-дың өз терезесі жоқ, сондықтан графикалық редактор сияқты жұмыс үстелінің алмасу буферімен тікелей сөйлесе...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Navigator-да көшіру және қыстыру</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">М</span>азмұны</a>
+    <a href="../install/index.html"><span class="hot">О</span>рнату</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">Т</span>іл</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="clipboard.html" lang="kk" aria-current="true">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Қ</span>аріп</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Жүйенің моноенді қарпі</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Мазмұны</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Мазмұны">
+    <div class="frame">
+      <p class="caption">Мазмұны</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Navigator анықтамасы</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Файлдар мен бумалар</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Панельдер</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Файл операциялары</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Мұрағаттар</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Салыстыру</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Бумалар ағаштары</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Дискіден басқа орындар</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">root ретінде жұмыс істеу</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Байланыстар</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Бетбелгілер</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Файлдарды қарау және өзгерту</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Қарау құралы</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Редактор</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Макростар</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Navigator-мен жұмыс істеу</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Пәрмен жолы және консоль</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Navigator-ды іске қосу</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Терезелер</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Диалог терезелері</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Көшіру және қою</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D0%B6%D1%8B%D0%BB%D0%B4%D0%B0%D0%BC-%D0%B1%D0%B0%D1%81%D1%82%D0%B0%D1%83">Жылдам бастау</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D0%BF%D0%B5%D1%80%D0%BD%D0%B5%D0%BB%D0%B5%D1%80">Пернелер</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D1%82%D1%96%D0%BD%D1%82%D1%83%D1%96%D1%80-%D0%B6%D3%99%D0%BD%D0%B5-%D0%B1%D0%B0%D1%81%D1%82%D0%B0%D0%BF%D2%9B%D1%8B-%D1%82%D0%B0%D2%A3%D0%B4%D0%B0%D1%83">Тінтуір және бастапқы таңдау</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB%D1%8B%D2%A3%D1%8B%D0%B7%D0%B4%D1%8B%D2%A3-%D3%A9%D0%B7-%D2%9B%D1%8B%D1%81%D1%82%D1%8B%D1%80%D1%83%D1%8B">Терминалыңыздың өз қыстыруы</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D0%B6%D2%AF%D0%B9%D0%B5%D0%BB%D1%96%D0%BA-%D0%B0%D0%BB%D0%BC%D0%B0%D1%81%D1%83-%D0%B1%D1%83%D1%84%D0%B5%D1%80%D1%96%D0%BD-%D2%9B%D0%BE%D0%BB%D0%B4%D0%B0%D0%BD%D1%83-%D0%B1%D0%B0%D0%BF%D1%82%D0%B0%D1%83%D1%8B">«Жүйелік алмасу буферін қолдану» баптауы</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB-%D1%82%D1%83%D1%80%D0%B0%D0%BB%D1%8B-%D0%B5%D1%81%D0%BA%D0%B5%D1%80%D1%82%D0%BF%D0%B5%D0%BB%D0%B5%D1%80">Терминал туралы ескертпелер</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D0%B0%D0%BB%D0%BC%D0%B0%D1%81%D1%83-%D0%B1%D1%83%D1%84%D0%B5%D1%80%D1%96-%D2%9B%D2%B1%D1%80%D0%B0%D0%BB%D1%8B%D0%BD%D1%81%D1%8B%D0%B7">Алмасу буфері құралынсыз</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#ssh-%D0%B0%D1%80%D2%9B%D1%8B%D0%BB%D1%8B-%D2%9B%D0%B0%D1%88%D1%8B%D2%9B%D1%82%D0%B0%D2%93%D1%8B-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%B4%D0%B5">ssh арқылы қашықтағы серверде</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D0%B0%D2%9B%D0%B0%D1%83%D0%BB%D1%8B%D2%9B%D1%82%D0%B0%D1%80%D0%B4%D1%8B-%D0%B6%D0%BE%D1%8E">Ақаулықтарды жою</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%D0%BF%D0%B5%D1%80%D0%BD%D0%B5%D0%BB%D0%B5%D1%80%D0%B4%D1%96-%D3%A9%D0%B7%D0%B3%D0%B5%D1%80%D1%82%D1%83">Пернелерді өзгерту</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Баптаулар</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Пернелер және түстер</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="user-menu.html">Пайдаланушы мәзірі және файл ассоциациялары</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Құралдар</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="calculator.html">Калькулятор</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="utilities.html">Утилиталар</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="game.html">Ойын</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="help.html">Анықтама туралы анықтама</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="kk" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Navigator-да көшіру және қыстыру</h1>
+<article>
+<p>Терминал бағдарламасының ішінде көшіру мен қыстыру көрінгенінен күрделірек. Navigator-дың өз терезесі жоқ, сондықтан
+графикалық редактор сияқты жұмыс үстелінің алмасу буферімен тікелей сөйлесе алмайды. Оған жетудің екі жолы бар:</p>
+<ul>
+<li><strong>Шағын алмасу буфері құралы</strong> компьютеріңізге орнатылады (X11-де <code>xclip</code> немесе <code>xsel</code>, Wayland-та
+<code>wl-clipboard</code>). Navigator мәтінді құралға береді, ал құрал оны алмасу буферіне салады. Бұл — сенімді жол.</li>
+<li><strong>Терминалыңыз.</strong> Navigator терминалдан мәтінді алмасу буферіне салуды немесе оны қайта оқуды сұрай алады. Кейбір
+терминалдар мұны орындайды, кейбіреулері алдымен сізден сұрайды, ал кейбіреулері сұранысты мүлде елемейді.</li>
+</ul>
+<p>Оған қоса, терминалдар кейбір пернелерді өзіне қалдырады, сондықтан бір терминалда көшіретін перне басқасында
+Navigator-ға мүлде жетпеуі мүмкін. Бұл нұсқаулық қайда не істейтінін және бәрі өздігінен жұмыс істеуі үшін мұны қалай
+баптау керектігін түсіндіреді.</p>
+<h2 id="жылдам-бастау">Жылдам бастау<a class="anchor" href="#%D0%B6%D1%8B%D0%BB%D0%B4%D0%B0%D0%BC-%D0%B1%D0%B0%D1%81%D1%82%D0%B0%D1%83" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Алмасу буфері құралын орнатыңыз.</strong> Қандай жұмыс үстелі сеансын пайдаланатыныңызды анықтаңыз:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Сосын соған арналған құралды орнатыңыз:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Session</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> да <code>xclip</code> сияқты жұмыс істейді; олардың біреуі ғана қажет.</p>
+</li>
+<li>
+<p><strong>Редакторда Ctrl+C, Ctrl+X және Ctrl+V пернелерін пайдаланыңыз.</strong> Олар осы күнге дейін сыналған барлық терминалда
+жұмыс істейді.</p>
+</li>
+<li>
+<p><strong>Ghostty пайдалансаңыз</strong>, мына жолдарды <code>~/.config/ghostty/config</code> файлына (немесе <code>config.ghostty</code>) қосып,
+Ghostty-ді қайта іске қосыңыз:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>Көпшілікке осы жеткілікті. Бұл нұсқаулықтың қалған бөлігі — соның егжей-тегжейі. Navigator-ды серверде ssh арқылы
+жұмыс істетіп жатырсыз ба? <a href="#ssh-%D0%B0%D1%80%D2%9B%D1%8B%D0%BB%D1%8B-%D2%9B%D0%B0%D1%88%D1%8B%D2%9B%D1%82%D0%B0%D2%93%D1%8B-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%B4%D0%B5">ssh арқылы қашықтағы серверде</a> бөлімін қараңыз.</p>
+<h2 id="пернелер">Пернелер<a class="anchor" href="#%D0%BF%D0%B5%D1%80%D0%BD%D0%B5%D0%BB%D0%B5%D1%80" aria-hidden="true">§</a></h2>
+<p>Пернелер Navigator-дың қай жерінде тұрғаныңызға байланысты.</p>
+<h3 id="редакторда-f4">Редакторда (F4)<a class="anchor" href="#%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%BE%D1%80%D0%B4%D0%B0-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Мақсат</th>
+<th>Басылатын перне</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Көшіру</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins немесе Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Қиып алу</td>
+<td><strong>Ctrl+X</strong>, Shift+Del немесе Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Қыстыру</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins немесе Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>Белгіленген блокты көшірмей жою</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Төртеуі де <em>Редактор</em> мәзірінің жоғарғы жағында бар (редактор белсенді болғанда мәзір жолында).</p>
+<p>Көшіру мен қиып алу белгіленген блокпен жұмыс істейді. Блокты белгілеу үшін меңзерді жылжытқанда Shift басып
+тұрыңыз немесе тінтуірмен сүйреңіз.</p>
+<p>Пернелердің үш жиыны бар, өйткені бірде-бір жиын барлық жерде жұмыс істемейді:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> — DOS Navigator-дың бастапқы пернелері. Кейбір терминалдар Ctrl+Ins пен
+Shift+Ins пернелерін өзіне алып қояды (<a href="#%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB-%D1%82%D1%83%D1%80%D0%B0%D0%BB%D1%8B-%D0%B5%D1%81%D0%BA%D0%B5%D1%80%D1%82%D0%BF%D0%B5%D0%BB%D0%B5%D1%80">Терминал туралы ескертпелерді</a> қараңыз).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> — әрбір басқа бағдарлама пайдаланатын пернелер.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> — терминалыңыз немесе жұмыс үстеліңіз басқа екеуін алып қойған жағдайға
+арналған қосалқы жиын.</li>
+</ul>
+<blockquote>
+<p><strong>DOS Navigator-дан келдіңіз бе?</strong> Оның редакторында Ctrl+C, Ctrl+X және Ctrl+V пернелері бетті төмен жылжыту,
+меңзерді төмен түсіру және қыстыру/үстінен жазу режимін ауыстыру үшін болды (WordStar пернелері). Navigator оларды
+алмасу буфері үшін пайдаланады. PgDn, Down және Ins бұл міндеттерді әлі де атқарады. WordStar-дың басқа пернелері
+(Ctrl+K…, Ctrl+Q…, Ctrl+E, Ctrl+S және т.б.) де әдепкіде тағайындалмаған; оларды қайтару үшін
+Параметрлер &gt; Конфигурация &gt; Перне тағайындаулары &gt; Жүктеу арқылы <code>keybindings_wordstar.ini</code> жүктеңіз, ал
+DN-дың Ctrl+C/X/V пернелері де қайтсын десеңіз, <code>keybindings_dn151.ini</code> жүктеңіз.</p>
+</blockquote>
+<h3 id="диалог-енгізу-жолдарында-және-пәрмен-жолында">Диалог енгізу жолдарында және пәрмен жолында<a class="anchor" href="#%D0%B4%D0%B8%D0%B0%D0%BB%D0%BE%D0%B3-%D0%B5%D0%BD%D0%B3%D1%96%D0%B7%D1%83-%D0%B6%D0%BE%D0%BB%D0%B4%D0%B0%D1%80%D1%8B%D0%BD%D0%B4%D0%B0-%D0%B6%D3%99%D0%BD%D0%B5-%D0%BF%D3%99%D1%80%D0%BC%D0%B5%D0%BD-%D0%B6%D0%BE%D0%BB%D1%8B%D0%BD%D0%B4%D0%B0" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Мақсат</th>
+<th>Басылатын перне</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Көшіру</td>
+<td>Ctrl+Ins: таңдалғанды көшіреді, ештеңе таңдалмаса — бүкіл жолды. Ctrl+C таңдалғанды көшіреді.</td>
+</tr>
+<tr>
+<td>Қиып алу</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Қыстыру</td>
+<td>Shift+Ins немесе Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Жолдағы мәтінді таңдау үшін меңзерді жылжытқанда Shift басып тұрыңыз немесе тінтуірмен сүйреңіз.</p>
+<p>Панельдердің астындағы пәрмен жолында <strong>Ctrl+E және Ctrl+X пәрмендер тарихы бойынша артқа және алға жүреді</strong>, сондықтан
+Ctrl+X онда қиып алмайды.</p>
+<h3 id="консольде-ctrlo">Консольде (Ctrl+O)<a class="anchor" href="#%D0%BA%D0%BE%D0%BD%D1%81%D0%BE%D0%BB%D1%8C%D0%B4%D0%B5-ctrlo" aria-hidden="true">§</a></h3>
+<p>Мәтінді тінтуірмен сүйреп таңдаңыз немесе сөзді екі рет шертіңіз. Содан кейін:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Мақсат</th>
+<th>Басылатын перне</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Көшіру</td>
+<td>Ctrl+Ins, немесе бағдарлама жұмыс істемей тұрғанда Ctrl+C</td>
+</tr>
+<tr>
+<td>Қыстыру</td>
+<td>Терминалыңыздың өз қыстыру пернесі (әдетте Ctrl+Shift+V) немесе ортаңғы түймені шерту</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Консольде бағдарлама жұмыс істеп тұрғанда Ctrl+C сол бағдарламаға барады (әдетте оны тоқтату үшін), күткеніңіздей.
+Қыстырған мәтініңіз де жұмыс істеп тұрған бағдарламаға барады.</p>
+<h3 id="көшірудің-басқа-тәсілдері">Көшірудің басқа тәсілдері<a class="anchor" href="#%D0%BA%D3%A9%D1%88%D1%96%D1%80%D1%83%D0%B4%D1%96%D2%A3-%D0%B1%D0%B0%D1%81%D2%9B%D0%B0-%D1%82%D3%99%D1%81%D1%96%D0%BB%D0%B4%D0%B5%D1%80%D1%96" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Калькулятор</strong>: <em>Көшіру</em> батырмасы (Classic) және <em>Калькулятор &gt; Көшіру</em> (әрбір түрі) нәтижені алмасу буферіне
+салады.</li>
+<li><strong>Экран түсіргіші</strong> (Alt+Shift+Ins): аймақты көрсеткілермен және Shift+көрсеткілермен жылжытып, өлшемін өзгертіңіз,
+сосын экранның сол бөлігін мәтін ретінде көшіру үшін Enter басыңыз -- немесе аймақты тінтуірмен сүйреп шығарыңыз,
+ол жібергенде көшіріледі. Esc немесе оң жақ шерту көшірместен шығады.</li>
+<li><strong>Баған қосындысы</strong> (редакторда Alt+Ins, тік блоктар қосулы кезде): белгіленген бағандағы сандарды қосып, жиынтықты
+алмасу буферіне салады.</li>
+</ul>
+<h2 id="тінтуір-және-бастапқы-таңдау">Тінтуір және бастапқы таңдау<a class="anchor" href="#%D1%82%D1%96%D0%BD%D1%82%D1%83%D1%96%D1%80-%D0%B6%D3%99%D0%BD%D0%B5-%D0%B1%D0%B0%D1%81%D1%82%D0%B0%D0%BF%D2%9B%D1%8B-%D1%82%D0%B0%D2%A3%D0%B4%D0%B0%D1%83" aria-hidden="true">§</a></h2>
+<p>Linux-те шын мәнінде екі алмасу буфері бар:</p>
+<ul>
+<li><strong>алмасу буфері</strong> — көшіру толтырады, қыстыру оқиды;</li>
+<li><strong>бастапқы таңдау</strong> — мәтінді таңдаудың өзімен толады және ортаңғы тінтуір түймесімен қыстырылады.</li>
+</ul>
+<p>Navigator да осы келісімді ұстанады. Редакторда, консольде немесе енгізу жолында мәтінді сүйрегенде, ол бастапқы
+таңдауға айналады, ал <strong>ортаңғы түймені шерту</strong> бастапқы таңдауды қыстырады. <strong>Қос шерту</strong> сөзді таңдайды.</p>
+<p>Navigator тінтуірді өзі пайдаланатындықтан, ол жұмыс істеп тұрғанда терминалдың өз тінтуір таңдауына қол жетпейді.
+Оны бәрібір пайдалану үшін (мәтінді терминалша таңдау немесе оның оң жақ шерту мәзіріне жету үшін) сүйреген немесе
+шерткен кезде <strong>Shift басып тұрыңыз</strong>. Бұл көптеген терминалдарда жұмыс істейді.</p>
+<h2 id="терминалыңыздың-өз-қыстыруы">Терминалыңыздың өз қыстыруы<a class="anchor" href="#%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB%D1%8B%D2%A3%D1%8B%D0%B7%D0%B4%D1%8B%D2%A3-%D3%A9%D0%B7-%D2%9B%D1%8B%D1%81%D1%82%D1%8B%D1%80%D1%83%D1%8B" aria-hidden="true">§</a></h2>
+<p>Терминалыңызда өз қыстыру пернесі бар, әдетте <strong>Ctrl+Shift+V</strong>, және мәзірінде Қыстыру тармағы бар. Бұл қыстыруды
+терминалдың өзі жасайды: ол жұмыс үстелінің алмасу буферін Navigator-ға сіз теріп жатқандай енгізеді. Ол Navigator-дың
+баптауларына және алмасу буфері құралының орнатылғанына қарамастан жұмыс істейді.</p>
+<p>Сондықтан басқа бағдарламада көшірілген мәтінді қыстыру жақсы жұмыс істей алады, ал Navigator-дан <em>сыртқа</em> көшіру
+жұмыс істемейді: бірінші бағыт — терминалдың міндеті, екіншісі — Navigator-дың.</p>
+<h2 id="жүйелік-алмасу-буферін-қолдану-баптауы">«Жүйелік алмасу буферін қолдану» баптауы<a class="anchor" href="#%D0%B6%D2%AF%D0%B9%D0%B5%D0%BB%D1%96%D0%BA-%D0%B0%D0%BB%D0%BC%D0%B0%D1%81%D1%83-%D0%B1%D1%83%D1%84%D0%B5%D1%80%D1%96%D0%BD-%D2%9B%D0%BE%D0%BB%D0%B4%D0%B0%D0%BD%D1%83-%D0%B1%D0%B0%D0%BF%D1%82%D0%B0%D1%83%D1%8B" aria-hidden="true">§</a></h2>
+<p><strong>Параметрлер &gt; Конфигурация &gt; Жүйені баптау &gt; Жүйелік алмасу буферін қолдану</strong></p>
+<ul>
+<li><strong>Қосулы</strong> (әдепкі): Көшіру мәтінді жұмыс үстелінің алмасу буферіне салады, сондықтан басқа бағдарламалар оны қыстыра
+алады, ал Қыстыру жұмыс үстелінің алмасу буферін оқиды.</li>
+<li><strong>Өшірулі</strong>: Navigator DOS Navigator сияқты өзінің жеке алмасу буферін сақтайды. Көшірген ештеңеңіз Navigator-дан
+шықпайды. Терминалыңыздың өз қыстыруы (Ctrl+Shift+V) жұмыс үстелінің алмасу буферінде не болса, соны әлі де енгізеді.</li>
+</ul>
+<p>Navigator бұл қалай бапталғанына қарамастан соңғы көшірілгеннің өз көшірмесін әрқашан сақтайды.</p>
+<h2 id="терминал-туралы-ескертпелер">Терминал туралы ескертпелер<a class="anchor" href="#%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB-%D1%82%D1%83%D1%80%D0%B0%D0%BB%D1%8B-%D0%B5%D1%81%D0%BA%D0%B5%D1%80%D1%82%D0%BF%D0%B5%D0%BB%D0%B5%D1%80" aria-hidden="true">§</a></h2>
+<p>Кейбір терминалдар пернелерді Navigator көрмей тұрып өзіне алады, және бағдарламаның алмасу буферін пайдалануына рұқсат
+беруі жағынан да ерекшеленеді.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Терминал</th>
+<th>Өзіне алатыны</th>
+<th>Navigator-ға алмасу буферін пайдалануға рұқсат</th>
+<th>Не істеу керек</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Көшіру: иә. Қыстыру: алдымен сізден сұрайды</td>
+<td>Пернелерді босатыңыз (төменде)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (өзгертуге болмайды)</td>
+<td>Жоқ</td>
+<td>Алмасу буфері құралын орнатыңыз; Ctrl+C/X/V пайдаланыңыз</td>
+</tr>
+<tr>
+<td><strong>PyCharm және басқа JetBrains терминалдары</strong></td>
+<td>–</td>
+<td>Жоқ</td>
+<td>Алмасу буфері құралын орнатыңыз</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Әдепкіде Ghostty <strong>Ctrl+Ins</strong> пернесін өз таңдауын көшіру үшін, ал <strong>Shift+Ins</strong> пернесін бастапқы таңдауды қыстыру
+үшін пайдаланады, сондықтан бұл пернелер Navigator-ға жетпейді. Ол сондай-ақ Shift+PgUp, Shift+PgDn, Shift+Home және
+Shift+End пернелерін айналдыру үшін пайдаланады, ал редакторға олар мәтінді белгілеу үшін керек. Мынаны Ghostty
+баптау файлына қосып, Ghostty-ді қайта іске қосыңыз (барлық терезені жабыңыз; жаңа бет жеткіліксіз):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>Ghostty-дің өзінде көшіру мен қыстыруды әлі де Ctrl+Shift+C және Ctrl+Shift+V арқылы жасай аласыз.</p>
+<p>Ghostty бағдарламаға алмасу буферін <em>оқуға</em> рұқсат берместен бұрын сұрайды. Алмасу буфері құралы орнатылмаған болса,
+Navigator сіздің жауабыңызды күтпей, орнына өзінің соңғы көшірмесін қыстырады. Navigator-ға алмасу буферін сұрамай
+оқуға рұқсат беру үшін мынаны қосыңыз:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Ghostty қандай пернелерді тағайындағанын көру үшін <code>ghostty +list-keybinds --default</code> іске қосыңыз.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>Бұл терминалдардың бәрі бір кітапханада (VTE) құрылған, ол <strong>Ctrl+Ins</strong> (көшіру) және <strong>Shift+Ins</strong> (бастапқы
+таңдауды қыстыру) пернелерін өзі өңдейді. Бұл пернелерді қайтарып беретін баптау жоқ, сондықтан орнына <strong>Ctrl+C /
+Ctrl+X / Ctrl+V</strong> (немесе Ctrl+Alt+C / X / V) пайдаланыңыз.</p>
+<p>Олар сондай-ақ бағдарламаның алмасу буферін пайдалану сұраныстарын елемейді, сондықтан Navigator-дан сыртқа көшіру
+үшін <strong>алмасу буфері құралы қажет</strong>.</p>
+<p><strong>xfce4-terminal</strong> терминалында, сонымен қатар <em>Edit &gt; Preferences &gt; Advanced</em> ашып, <strong>Disable all menu access keys</strong> және
+<strong>Disable menu shortcut key</strong> қосыңыз. Әйтпесе терминал Navigator пайдаланатын Alt+E, Alt+F, Alt+V, Alt+T, Alt+B,
+Alt+H және F10 пернелерінде өз мәзірлерін ашады. Бұның алмасу буферіне қатысы жоқ, бірақ келесі кездесетін нәрсе дәл
+осы.</p>
+<h3 id="pycharm-және-басқа-jetbrains-ide-орталары">PyCharm және басқа JetBrains IDE орталары<a class="anchor" href="#pycharm-%D0%B6%D3%99%D0%BD%D0%B5-%D0%B1%D0%B0%D1%81%D2%9B%D0%B0-jetbrains-ide-%D0%BE%D1%80%D1%82%D0%B0%D0%BB%D0%B0%D1%80%D1%8B" aria-hidden="true">§</a></h3>
+<p>Кіріктірілген терминал бағдарламаның алмасу буферін пайдалану сұраныстарын елемейді, сондықтан алмасу буфері құралын
+орнатыңыз. <em>Жүйелік алмасу буферін қолдану</em> өшірулі болғанда, Navigator ішінде көшіру мен қыстыру құралсыз жұмыс
+істейді.</p>
+<h2 id="алмасу-буфері-құралынсыз">Алмасу буфері құралынсыз<a class="anchor" href="#%D0%B0%D0%BB%D0%BC%D0%B0%D1%81%D1%83-%D0%B1%D1%83%D1%84%D0%B5%D1%80%D1%96-%D2%9B%D2%B1%D1%80%D0%B0%D0%BB%D1%8B%D0%BD%D1%81%D1%8B%D0%B7" aria-hidden="true">§</a></h2>
+<p>Navigator алмасу буфері құралы орнатылмаса да жұмыс істейді:</p>
+<ul>
+<li><strong>Navigator ішінде</strong> көшіру мен қыстыру жұмыс істейді. Жұмыс үстелінің алмасу буферін оқу мүмкін болмағанда,
+Navigator өзінің соңғы көшірмесін қыстырады. Бұл алғаш рет болғанда, хабар алмасу буфері құралын орнатуды ұсынады.</li>
+<li>Navigator-дан басқа бағдарламаларға <strong>сыртқа көшіру</strong> терминалыңыз сұранысты қабылдағанда ғана жұмыс істейді
+(Ghostty қабылдайды; xfce4-terminal, GNOME Terminal және PyCharm қабылдамайды).</li>
+<li>Басқа бағдарламалардан Navigator-ға <strong>қыстыру</strong> терминалыңыздың өз қыстыру пернесімен (Ctrl+Shift+V) әрқашан
+жұмыс істейді.</li>
+</ul>
+<p>Мәселе мынада: Navigator-дың Қыстыруы сонда басқа бағдарламада көшіргеннен кейін емес, <em>Navigator-да соңғы
+көшіргеніңізді</em> қыстыруы мүмкін.</p>
+<h2 id="ssh-арқылы-қашықтағы-серверде">ssh арқылы қашықтағы серверде<a class="anchor" href="#ssh-%D0%B0%D1%80%D2%9B%D1%8B%D0%BB%D1%8B-%D2%9B%D0%B0%D1%88%D1%8B%D2%9B%D1%82%D0%B0%D2%93%D1%8B-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%B4%D0%B5" aria-hidden="true">§</a></h2>
+<p>Navigator-ды ssh арқылы басқа машинада іске қосқанда, Navigator <em>сонда</em> жұмыс істейді, ал сізге керек алмасу буфері
+<em>сіздің</em> компьютеріңізде. Серверде орнатылған алмасу буфері құралы жалғыз өзі көмектесе алмайды: серверде жұмыс үстелі
+жоқ, сондықтан ондағы <code>xclip</code> мәтінді салатын жер таппайды. Бұл алшақтықты жоюдың үш жолы бар, және біреуден көбін
+пайдалана аласыз.</p>
+<p><strong>Navigator ішінде көшіру мен қыстыру</strong> нені баптағаныңызға қарамастан әрқашан жұмыс істейді. Компьютеріңіздегі алмасу
+буферіне жету мүмкін болмағанда, Navigator өзінің соңғы көшірмесін қыстырады.</p>
+<h3 id="ішке-қыстыру-терминалыңыздың-қыстыру-пернесі">Ішке қыстыру: терминалыңыздың қыстыру пернесі<a class="anchor" href="#%D1%96%D1%88%D0%BA%D0%B5-%D2%9B%D1%8B%D1%81%D1%82%D1%8B%D1%80%D1%83-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB%D1%8B%D2%A3%D1%8B%D0%B7%D0%B4%D1%8B%D2%A3-%D2%9B%D1%8B%D1%81%D1%82%D1%8B%D1%80%D1%83-%D0%BF%D0%B5%D1%80%D0%BD%D0%B5%D1%81%D1%96" aria-hidden="true">§</a></h3>
+<p>Терминалыңыздың өз қыстыруы (әдетте <strong>Ctrl+Shift+V</strong>, немесе оның мәзірі) жергілікті алмасу буферіңізді ssh сеансына
+енгізеді. Ол ешқандай баптауды қажет етпейді және компьютеріңізден мәтін енгізудің ең жылдам жолы, өйткені оны алу үшін
+ештеңе артқа жүруі керек емес. Navigator-дың өз Қыстыру пернелері тек Navigator-да көшірген мәтін үшін қажет.</p>
+<h3 id="сыртқа-көшіру-терминалыңыз-osc-52">Сыртқа көшіру: терминалыңыз (OSC 52)<a class="anchor" href="#%D1%81%D1%8B%D1%80%D1%82%D2%9B%D0%B0-%D0%BA%D3%A9%D1%88%D1%96%D1%80%D1%83-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB%D1%8B%D2%A3%D1%8B%D0%B7-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator жергілікті терминалыңыздан көшірілген мәтінді алмасу буферіңізге салуды сұрайды, ол үшін OSC 52 деп аталатын
+терминал мүмкіндігін пайдаланады. Сұраныс ssh қосылымымен кез келген басқа шығыс сияқты жүреді, сондықтан серверде ештеңе
+қажет емес. Бұл не істейтіні <strong>жергілікті</strong> терминалыңызға байланысты:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Терминал</th>
+<th>Сыртқа көшіру</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Жұмыс істейді</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Жұмыс істейді (<code>clipboard_control</code> <code>write-clipboard</code> рұқсат етуі керек, әдепкіде солай)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Жұмыс істейді (<code>[terminal]</code> ішіндегі <code>osc52</code> <code>Disabled</code> болмауы керек)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>Қолдау жоқ; X11 бағыттауын пайдаланыңыз (төменде)</td>
+</tr>
+<tr>
+<td>PyCharm және басқа JetBrains терминалдары</td>
+<td>Қолдау жоқ</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Терминалыңызды Navigator-сыз сынау үшін, мынаны серверде іске қосып, сосын компьютеріңізде қыстырыңыз:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p><code>hello</code> келсе, Navigator-дан сыртқа көшіру де жұмыс істейді. Келмесе, терминалыңыз OSC 52 елемейді.</p>
+<p>OSC 52 алмасу буферін <em>оқи</em> да алады, бірақ көптеген терминал бас тартады немесе алдымен сұрайды, сондықтан ішке қыстыру
+үшін терминалдың қыстыру пернесін пайдаланыңыз.</p>
+<h3 id="екі-бағытта-x11-бағыттауы">Екі бағытта: X11 бағыттауы<a class="anchor" href="#%D0%B5%D0%BA%D1%96-%D0%B1%D0%B0%D2%93%D1%8B%D1%82%D1%82%D0%B0-x11-%D0%B1%D0%B0%D2%93%D1%8B%D1%82%D1%82%D0%B0%D1%83%D1%8B" aria-hidden="true">§</a></h3>
+<p>ssh X11 қосылымдарын серверден компьютеріңізге қарай тасымалдай алады. Сонда сервер жұмыс үстеліңізге апаратын <code>DISPLAY</code>
+алады, ал сервердегі Navigator-дың алмасу буфері құралы терминалыңыз не қолдайтынына қарамастан, көшіру үшін де,
+қыстыру үшін де <strong>сіздің</strong> алмасу буферіңізге жетеді.</p>
+<p>Сізге мыналар керек:</p>
+<ul>
+<li><strong>Компьютеріңізде</strong>: X сервері. Кез келген X11 жұмыс үстелінде бар; Wayland-та XWayland жарайды және алмасу
+буферін Wayland бағдарламаларымен бөліседі.</li>
+<li><strong>Серверде</strong>: <code>xclip</code> (немесе <code>xsel</code>) және <code>xauth</code> (<code>sudo apt install xclip xauth</code>, немесе <code>sudo dnf install xclip xorg-x11-xauth</code>), және <code>/etc/ssh/sshd_config</code> ішінде <code>X11Forwarding yes</code>, оны көптеген дистрибутив бұрыннан
+орнатады. <code>sudo sshd -T | grep -i x11forwarding</code> арқылы тексеріңіз.</li>
+</ul>
+<p>Сосын <strong><code>-Y</code></strong> арқылы қосылыңыз:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>Алғашқы рет <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code> дегенді көруіңіз мүмкін. Бұл зиянсыз:
+<code>xauth</code> файлды жасайды және хабар қайталанбайды. Жұмыс істейтінін тексеру үшін:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>Navigator-ды дәл сол сеанстан, <em>Жүйелік алмасу буферін қолдану</em> қосулы күйде іске қосыңыз. Сол серверге қосылған сайын
+X11-ді бағыттау үшін мынаны компьютеріңіздегі <code>~/.ssh/config</code> файлына қосыңыз:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>Білу керек нәрселер:</p>
+<ul>
+<li><strong>Қауіпсіздік.</strong> <code>-Y</code> серверге X сеансыңызға сенім артады: ондағы бағдарлама немесе сондағы root құқығы бар кез келген
+адам қосылып тұрғанда пернелер басуларыңызды, экраныңызды және алмасу буферіңізді оқи алады. Оны тек сенімді серверлермен
+пайдаланыңыз. Қарапайым <code>-X</code> серверді шектейді, бірақ бұл шектеу <code>xclip</code> құралының алмасу буферіңізді оқуына да кедергі
+болуы мүмкін, сондықтан қыстыру жұмыс істемеуі мүмкін.</li>
+<li><strong>Қыстыру аздап кешігеді.</strong> Navigator-дың әр қыстыруы серверде <code>xclip</code> іске қосады, ол алмасу буферіңізді желі арқылы
+алады. Интернет арқылы бірнеше жүз миллисекунд қалыпты жағдай. Терминалдың қыстыру пернесі бұл айналымды болдырмайды.
+Алу 2 секундтан ұзаққа созылса, Navigator бас тартып, өзінің соңғы көшірмесін қыстырады.</li>
+<li><strong>Көшірме сіз ажыратқанда жоғалуы мүмкін.</strong> <code>xclip</code> көшірілген мәтінді серверден беріп тұрады, сондықтан кейін керек
+болса, жүйеден шықпас бұрын оны компьютеріңіздегі бір жерге қыстырып алыңыз.</li>
+</ul>
+<h3 id="tmux-немесе-screen-ішінде">tmux немесе screen ішінде<a class="anchor" href="#tmux-%D0%BD%D0%B5%D0%BC%D0%B5%D1%81%D0%B5-screen-%D1%96%D1%88%D1%96%D0%BD%D0%B4%D0%B5" aria-hidden="true">§</a></h3>
+<p><strong>tmux</strong> ішінде tmux-қа OSC 52 көшіру сұраныстарын терминалыңызға жіберуге мынаны <code>~/.tmux.conf</code> файлына қосу арқылы
+рұқсат етіңіз:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>X11 бағыттауы tmux ішінде tmux сеансы бағыттауы бар ssh сеансынан іске қосылған жағдайда жұмыс істейді. Бұрын жасалған
+немесе жаңа қосылымнан қайта қосылған сеанс ескі <code>DISPLAY</code> мәнін сақтайды. Онда <code>export DISPLAY=...</code> пәрменін жаңа
+мәнмен орындаңыз немесе Navigator-ды жаңа tmux терезесінде іске қосыңыз.</p>
+<p>Көшіргенде терминал түсініксіз таңбалар басып шығарса, терминал жолын Navigator-ды <code>NAVKIT_CLIPBOARD=off nav</code>
+арқылы іске қосып өшіруге болады.</p>
+<h2 id="ақаулықтарды-жою">Ақаулықтарды жою<a class="anchor" href="#%D0%B0%D2%9B%D0%B0%D1%83%D0%BB%D1%8B%D2%9B%D1%82%D0%B0%D1%80%D0%B4%D1%8B-%D0%B6%D0%BE%D1%8E" aria-hidden="true">§</a></h2>
+<p><strong>Көшіру ештеңе істемейді немесе мәтін басқа бағдарламаларға жетпейді.</strong>
+Алмасу буфері құралы орнатылмаған, ал терминалыңыз Navigator-дың сұранысын елемейді. <code>xclip</code> немесе <code>wl-clipboard</code>
+орнатыңыз (<a href="#%D0%B6%D1%8B%D0%BB%D0%B4%D0%B0%D0%BC-%D0%B1%D0%B0%D1%81%D1%82%D0%B0%D1%83">Жылдам бастауды</a> қараңыз).</p>
+<p><strong>Қыстыру басқа бағдарламада көшіргенімді емес, ескі мәтінді қыстырады.</strong>
+Navigator жұмыс үстелінің алмасу буферін оқи алмай, өзінің соңғы көшірмесін пайдаланды. Алмасу буфері құралын
+орнатыңыз. Ghostty-де <code>clipboard-read = allow</code> деп те орнатуға болады. Ол болғанша терминалыңыздың қыстыру пернесін
+(Ctrl+Shift+V) пайдаланыңыз.</p>
+<p><strong>Shift+Ins Ctrl+V-дан басқаша нәрсені қыстырады.</strong>
+Терминалыңыз Shift+Ins пернесін ұстап алып, алмасу буферінің орнына <em>бастапқы таңдауды</em> (кез келген жерде соңғы
+бөлектеген мәтініңізді) қыстырды. Ghostty-де оны жоғарыда көрсетілгендей босатыңыз. xfce4-terminal және GNOME Terminal
+терминалдарында Ctrl+V пайдаланыңыз.</p>
+<p><strong>Перне мүлде ештеңе істемейді.</strong>
+Терминалыңыз немесе жұмыс үстеліңіз ол пернені өзіне алатын шығар. Navigator бастапқы кодының көшірмесінен нақты не
+келетінін көруге болады:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Пернені басыңыз. Ештеңе басылмаса, терминал оны өзіне алған. Шығу үшін <code>q</code> екі рет басыңыз. Жоғарыда тізілген басқа
+пернені пайдаланыңыз немесе өзіңіздікін тағайындаңыз (келесі бөлім).</p>
+<p><strong>ssh арқылы көшірілген мәтін компьютеріме жетпейді.</strong>
+Серверде жұмыс үстелі жоқ, ал жергілікті терминалыңыз OSC 52 елемейді. X11 бағыттауын (<code>ssh -Y</code>) немесе OSC 52
+қолдайтын терминалды пайдаланыңыз; <a href="#ssh-%D0%B0%D1%80%D2%9B%D1%8B%D0%BB%D1%8B-%D2%9B%D0%B0%D1%88%D1%8B%D2%9B%D1%82%D0%B0%D2%93%D1%8B-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%B4%D0%B5">ssh арқылы қашықтағы серверде</a> бөлімін қараңыз.</p>
+<p><strong>ssh арқылы қыстыру біраз уақыт алады.</strong>
+X11 бағыттауымен әр қыстыру алмасу буферіңізді желі арқылы алады. Компьютеріңіздегі мәтін үшін терминалдың қыстыру
+пернесін (Ctrl+Shift+V) пайдаланыңыз; оған айналым керек емес.</p>
+<p><strong>Бір терминалда жұмыс істейді, екіншісінде жоқ.</strong>
+Бұл күтілетін жағдай. Сол терминалды <a href="#%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB-%D1%82%D1%83%D1%80%D0%B0%D0%BB%D1%8B-%D0%B5%D1%81%D0%BA%D0%B5%D1%80%D1%82%D0%BF%D0%B5%D0%BB%D0%B5%D1%80">Терминал туралы ескертпелерден</a> тексеріңіз.</p>
+<h2 id="пернелерді-өзгерту">Пернелерді өзгерту<a class="anchor" href="#%D0%BF%D0%B5%D1%80%D0%BD%D0%B5%D0%BB%D0%B5%D1%80%D0%B4%D1%96-%D3%A9%D0%B7%D0%B3%D0%B5%D1%80%D1%82%D1%83" aria-hidden="true">§</a></h2>
+<p>Әрбір перне — өзіңіздікі, оны <strong>Параметрлер &gt; Конфигурация &gt; Перне тағайындаулары</strong> ішінде немесе
+<code>~/.config/navigator/keybindings.ini</code> файлында өзгертуге болады. Бір пәрменде үтірмен бөлінген бірнеше перне болуы
+мүмкін:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>Бір перне бір жерде тек бір пәрменге тиесілі бола алады. Редакторда Ctrl+C пернесін басқа нәрсеге беру үшін, алдымен
+оны <code>clipboard_copy</code> пәрменінен алып тастаңыз.</p>
+<p>Navigator файлды алғаш іске қосылғанда барлық әдепкі мәндермен жазады және сонда жазылғанды сақтайды. Файлыңыз
+әдепкілердің өзгерісінен ескірек болса, ол сіздің ескі пернелеріңізді сақтайды. Жаңаларын алу үшін Перне
+тағайындаулары диалогында пәрменді таңдап, <strong>Әдепкі</strong> батырмасын басыңыз.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Анықтама</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Орнату</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>Алдыңғы</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Келесі</a>
+</footer>
+</body>
+</html>

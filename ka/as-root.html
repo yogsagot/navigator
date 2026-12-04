@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="ka" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>მუშაობა root-ად - Navigator</title>
+<meta name="description" content="როცა თქვენს დისკზე ნაბიჯი უარყოფილია, რადგან უფლება არ გაქვთ, Navigator შეიძლება მას ისევ root-ად შეასრულოს. პაროლს ის sudo-ით გეკითხებათ ან pkexec-ს აკითხებს. პაროლი არ ინახება, მაგრამ root...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ka/as-root.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/as-root.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/as-root.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/as-root.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/as-root.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/as-root.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/as-root.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/as-root.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/as-root.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/as-root.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/as-root.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/as-root.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/as-root.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/as-root.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/as-root.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/as-root.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/as-root.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/as-root.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/as-root.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/as-root.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/as-root.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/as-root.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/as-root.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/as-root.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/as-root.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/as-root.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/as-root.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/as-root.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/as-root.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/as-root.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/as-root.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/as-root.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/as-root.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/as-root.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/as-root.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/as-root.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/as-root.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/as-root.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/as-root.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/as-root.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/as-root.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/as-root.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/as-root.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/as-root.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/as-root.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/as-root.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/as-root.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/as-root.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/as-root.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/as-root.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/as-root.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/as-root.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/as-root.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/as-root.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/as-root.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/as-root.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/as-root.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/as-root.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/as-root.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/as-root.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">მუშაობა root-ად</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">ს</span>არჩევი</a>
+    <a href="../install/index.html"><span class="hot">ი</span>ნსტალაცია</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">ე</span>ნა</summary>
+      <ul class="menubox">
+<li><a href="../en/as-root.html" lang="en">English</a></li>
+<li><a href="../lv/as-root.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/as-root.html" lang="ru">Русский</a></li>
+<li><a href="../he/as-root.html" lang="he">עברית</a></li>
+<li><a href="../ar/as-root.html" lang="ar">العربية</a></li>
+<li><a href="../ja/as-root.html" lang="ja">日本語</a></li>
+<li><a href="../zh/as-root.html" lang="zh">中文</a></li>
+<li><a href="../de/as-root.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/as-root.html" lang="fr">Français</a></li>
+<li><a href="../es/as-root.html" lang="es">Español</a></li>
+<li><a href="../pt/as-root.html" lang="pt">Português</a></li>
+<li><a href="../it/as-root.html" lang="it">Italiano</a></li>
+<li><a href="../ko/as-root.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/as-root.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/as-root.html" lang="uk">Українська</a></li>
+<li><a href="../pl/as-root.html" lang="pl">Polski</a></li>
+<li><a href="../tr/as-root.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/as-root.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/as-root.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/as-root.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/as-root.html" lang="th">ไทย</a></li>
+<li><a href="../hi/as-root.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/as-root.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/as-root.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/as-root.html" lang="ur">اردو</a></li>
+<li><a href="../cs/as-root.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/as-root.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/as-root.html" lang="ro">Română</a></li>
+<li><a href="../hu/as-root.html" lang="hu">Magyar</a></li>
+<li><a href="../el/as-root.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/as-root.html" lang="da">Dansk</a></li>
+<li><a href="../fi/as-root.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/as-root.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/as-root.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/as-root.html" lang="bg">Български</a></li>
+<li><a href="../hr/as-root.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/as-root.html" lang="sr">Српски</a></li>
+<li><a href="../sl/as-root.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/as-root.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/as-root.html" lang="et">Eesti</a></li>
+<li><a href="../ca/as-root.html" lang="ca">Català</a></li>
+<li><a href="../ms/as-root.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/as-root.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/as-root.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/as-root.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/as-root.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/as-root.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="as-root.html" lang="ka" aria-current="true">ქართული</a></li>
+<li><a href="../hy/as-root.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/as-root.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/as-root.html" lang="gl">Galego</a></li>
+<li><a href="../eu/as-root.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/as-root.html" lang="sq">Shqip</a></li>
+<li><a href="../is/as-root.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/as-root.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/as-root.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/as-root.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/as-root.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/as-root.html" lang="mn">Монгол</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">შ</span>რიფტი</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> სისტემის მონოსივრცული შრიფტი</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ სარჩევი</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="სარჩევი">
+    <div class="frame">
+      <p class="caption">სარჩევი</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Navigator-ის ცნობარი</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">ფაილები და საქაღალდეები</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">პანელები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">ფაილური ოპერაციები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">არქივები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">შედარება</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">საქაღალდეების ხეები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">დისკის გარეთ მდებარე ადგილები</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html" aria-current="page">მუშაობა root-ად</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%99%E1%83%98%E1%83%97%E1%83%AE%E1%83%95%E1%83%90-root-%E1%83%90%E1%83%93">კითხვა „root-ად“</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#root-%E1%83%AC%E1%83%95%E1%83%93%E1%83%9D%E1%83%9B%E1%83%90">Root წვდომა</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%E1%83%9E%E1%83%90%E1%83%A0%E1%83%90%E1%83%9B%E1%83%94%E1%83%A2%E1%83%A0%E1%83%94%E1%83%91%E1%83%98">პარამეტრები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">კავშირები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">სანიშნეები</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">ფაილების ნახვა და შეცვლა</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">მნახველი</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">რედაქტორი</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">მაკროები</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">მუშაობა Navigator-თან</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">ბრძანების ხაზი და კონსოლი</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Navigator-ის გაშვება</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">ფანჯრები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">დიალოგური ფანჯრები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html">კოპირება და ჩასმა</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">პარამეტრები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">ღილაკები და ფერები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="user-menu.html">მომხმარებლის მენიუ და ფაილების ასოციაციები</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">ინსტრუმენტები</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="calculator.html">კალკულატორი</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="utilities.html">უტილიტები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="game.html">თამაში</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="help.html">ცნობარი ცნობარზე</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ka" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">მუშაობა root-ად</h1>
+<article>
+<p>როცა თქვენს დისკზე ნაბიჯი უარყოფილია, რადგან უფლება არ გაქვთ, Navigator შეიძლება მას ისევ root-ად შეასრულოს. პაროლს ის
+<code>sudo</code>-ით გეკითხებათ ან <code>pkexec</code>-ს აკითხებს. პაროლი არ ინახება, მაგრამ root წვდომა ბოლო ნაბიჯის შემდეგ რამდენიმე წუთით
+ღია რჩება და Navigator-იდან გასვლისას იხურება.</p>
+<h2 id="კითხვა-root-ად">კითხვა „root-ად“<a class="anchor" href="#%E1%83%99%E1%83%98%E1%83%97%E1%83%AE%E1%83%95%E1%83%90-root-%E1%83%90%E1%83%93" aria-hidden="true">§</a></h2>
+<p>როცა კოპირება, გადატანა, წაშლა, გადარქმევა, საქაღალდის ან ბმულის შექმნა, ატრიბუტების შეცვლა, რედაქტორში შენახვა ან
+ფაილის წაკითხვა უარყოფილია, შეტყობინება გვთავაზობს ღილაკს <em>Root-ად</em>: ღილაკებთან <em>გამოტოვება</em> და <em>გაუქმება</em>, როცა
+გასაგრძელებლად კიდევ არის ფაილები, როგორც კოპირებისას ან წაშლისას, და სხვა შემთხვევაში მხოლოდ <em>გაუქმების</em> გვერდით.
+აირჩიეთ ის, მიუთითეთ პაროლი და ნაბიჯი ისევ root-ად სრულდება, ისევე როგორც ამავე ოპერაციის ყოველი შემდგომი ნაბიჯი, ხელახალი
+კითხვის გარეშე.</p>
+<p>საქაღალდეში შესვლა, რომლის წაკითხვაც არ შეგიძლიათ, იგივეს კითხულობს. პასუხის შემდეგ პანელი საქაღალდეს root-ად ჩამოთვლის:
+მისი გზა <code>root:///path</code>-ად ჩანს, კოპირება, წაშლა, ნახვა, რედაქტირება და დანარჩენი იქ ისევე მუშაობს, როგორც სხვაგან.
+ბრძანებები, რომლებიც root-ის ნაცვლად თქვენ მიერ შესრულდებოდა, მაგალითად <em>პანელზე</em> და <em>მყარი ბმულების ჩვენება</em>, იქ
+ნაცრისფერია. საქაღალდეში ასვლა, რომლის წაკითხვაც შეგიძლიათ, პანელს დისკზე აბრუნებს.</p>
+<h2 id="root-წვდომა">Root წვდომა<a class="anchor" href="#root-%E1%83%AC%E1%83%95%E1%83%93%E1%83%9D%E1%83%9B%E1%83%90" aria-hidden="true">§</a></h2>
+<p><em>უტილიტები &gt; Root წვდომის გაზრდა</em> პაროლს ერთხელ კითხულობს და root წვდომას ღიად ტოვებს: სანამ ის არ დაიხურება, საქაღალდე,
+რომლის წაკითხვაც არ შეგიძლიათ, root-ად იხსნება კითხვის გარეშე, <a href="console.html">კონსოლი</a> კი root shell-ს უშვებს, რომელიც პანელს მისდევს.
+სანამ ის ღიაა, მენიუს ზოლზე საათის გვერდით <em>ROOT</em> ჩანს, ხოლო ღილაკების ზოლზე, როცა მენიუს ზოლი დამალულია ან კონსოლი ჩანს.</p>
+<p><em>უტილიტები &gt; Root წვდომის დახურვა</em> -- იგივე პუნქტი, რომელიც root წვდომის ღიად ყოფნისას სახელს იცვლის -- ან დაწკაპუნება
+<em>ROOT</em>-ზე ხურავს მას: პანელები, რომლებიც root-ად ათვალიერებდა, დისკზე ბრუნდება, კონსოლი კი თქვენს საკუთარ shell-ს უბრუნდება.</p>
+<p>Root წვდომა თავისით იხურება, თუ გარკვეული დროა არ გამოიყენება, და ყოველთვის, როცა Navigator-იდან გადიხართ.</p>
+<h2 id="პარამეტრები">პარამეტრები<a class="anchor" href="#%E1%83%9E%E1%83%90%E1%83%A0%E1%83%90%E1%83%9B%E1%83%94%E1%83%A2%E1%83%A0%E1%83%94%E1%83%91%E1%83%98" aria-hidden="true">§</a></h2>
+<p>პარამეტრების გვერდზე <a href="settings.html#%E1%83%A1%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9B%E1%83%90">სისტემა</a>:</p>
+<ul>
+<li><em>Root წვდომა</em> ირჩევს, როგორ გახდეთ root: <em>ავტო</em> იყენებს <code>sudo</code>-ს, თუ არა და <code>pkexec</code>-ს; <em>sudo</em> და <em>pkexec</em> იყენებს
+მხოლოდ მას; <em>არ შემოთავაზება</em> ამას თიშავს. <em>არ შემოთავაზებისას</em> ან როცა არცერთი პროგრამა დაყენებული არ არის, <em>Root-ად</em>
+არაფერი გვთავაზობს.</li>
+<li><em>Root ღია უქმად</em> არის, რამდენ წუთს რჩება root წვდომა ღია ბოლო ნაბიჯის შემდეგ. <code>0</code>-ისას ის იხურება, როგორც კი
+თითოეული ოპერაცია მთავრდება.</li>
+</ul>
+<p>თუ Navigator-ს უკვე root-ად უშვებთ, არაფერი შემოგთავაზებათ: ყოველი ნაბიჯი root-ისაა.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>ცნობარი</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>ინსტალაცია</a>
+<a href="drives.html" data-key="F3" rel="previous"><span class="key">3</span>წინა</a>
+<a href="connections.html" data-key="F4" rel="next"><span class="key">4</span>შემდეგი</a>
+</footer>
+</body>
+</html>

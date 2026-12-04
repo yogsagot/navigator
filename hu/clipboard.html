@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="hu" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Másolás és beillesztés a Navigatorban - Navigator</title>
+<meta name="description" content="A másolás és beillesztés egy terminálprogramban kevésbé egyszerű, mint amilyennek látszik. A Navigatornak nincs saját ablaka, ezért nem tud közvetlenül az asztal vágólapjával beszélni, ahogyan egy...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Másolás és beillesztés a Navigatorban</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">T</span>artalom</a>
+    <a href="../install/index.html"><span class="hot">T</span>elepítés</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">N</span>yelv</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="clipboard.html" lang="hu" aria-current="true">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">B</span>etűtípus</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> A rendszer rögzített szélességű betűtípusa</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Tartalom</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Tartalom">
+    <div class="frame">
+      <p class="caption">Tartalom</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Navigator súgó</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Fájlok és könyvtárak</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Panelek</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Fájlműveletek</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Archívumok</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Összehasonlítás</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Könyvtárfák</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Helyek a lemezen kívül</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Munka rootként</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Kapcsolatok</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Könyvjelzők</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Fájlok megtekintése és módosítása</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">A megjelenítő</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">A szerkesztő</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Makrók</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Munka a Navigatorral</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">A parancssor és a konzol</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">A Navigator indítása</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Ablakok</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Párbeszédablakok</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Másolás és beillesztés</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#gyors-kezd%C3%A9s">Gyors kezdés</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#billenty%C5%B1k">Billentyűk</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#az-eg%C3%A9r-%C3%A9s-az-els%C5%91dleges-kijel%C3%B6l%C3%A9s">Az egér és az elsődleges kijelölés</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#a-termin%C3%A1l-saj%C3%A1t-beilleszt%C3%A9se">A terminál saját beillesztése</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#a-rendszerv%C3%A1g%C3%B3lap-be%C3%A1ll%C3%ADt%C3%A1s">A „Rendszervágólap” beállítás</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#megjegyz%C3%A9sek-a-termin%C3%A1lokr%C3%B3l">Megjegyzések a terminálokról</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#v%C3%A1g%C3%B3lapeszk%C3%B6z-n%C3%A9lk%C3%BCl">Vágólapeszköz nélkül</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#t%C3%A1voli-kiszolg%C3%A1l%C3%B3n-ssh-n-kereszt%C3%BCl">Távoli kiszolgálón ssh-n keresztül</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#hibaelh%C3%A1r%C3%ADt%C3%A1s">Hibaelhárítás</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#a-billenty%C5%B1k-m%C3%B3dos%C3%ADt%C3%A1sa">A billentyűk módosítása</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Beállítások</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Billentyűk és színek</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="user-menu.html">A felhasználói menü és a fájltársítások</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Eszközök</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="calculator.html">A számológép</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="utilities.html">Segédprogramok</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="game.html">A játék</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="help.html">Súgó a súgóhoz</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="hu" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Másolás és beillesztés a Navigatorban</h1>
+<article>
+<p>A másolás és beillesztés egy terminálprogramban kevésbé egyszerű, mint amilyennek látszik. A Navigatornak nincs
+saját ablaka, ezért nem tud közvetlenül az asztal vágólapjával beszélni, ahogyan egy grafikus szerkesztő. Kétféle
+módon éri el:</p>
+<ul>
+<li><strong>Egy kis vágólapeszközzel</strong>, amely telepítve van a számítógépén (X11 alatt <code>xclip</code> vagy <code>xsel</code>, Wayland alatt
+<code>wl-clipboard</code>). A Navigator átadja a szöveget az eszköznek, az pedig a vágólapra teszi. Ez a megbízható út.</li>
+<li><strong>A terminálján keresztül.</strong> A Navigator megkérheti a terminált, hogy tegye a szöveget a vágólapra, vagy olvassa
+vissza onnan. Egyes terminálok ezt megteszik, mások előbb megkérdezik Önt, megint mások teljesen figyelmen kívül
+hagyják a kérést.</li>
+</ul>
+<p>Ráadásul a terminálok egyes billentyűket maguknak tartanak meg, így egy billentyű, amely az egyik terminálban
+másol, a másikban talán sosem jut el a Navigatorhoz. Ez az útmutató elmagyarázza, mi hol működik, és hogyan állítsa
+be úgy, hogy minden egyszerűen működjön.</p>
+<h2 id="gyors-kezdés">Gyors kezdés<a class="anchor" href="#gyors-kezd%C3%A9s" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Telepítsen egy vágólapeszközt.</strong> Nézze meg, milyen asztali munkamenetet futtat:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Majd telepítse hozzá az eszközt:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Munkamenet</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Az <code>xsel</code> ugyanúgy működik, mint az <code>xclip</code>; csak az egyikre van szükség.</p>
+</li>
+<li>
+<p><strong>A szerkesztőben használja a Ctrl+C, Ctrl+X és Ctrl+V billentyűket.</strong> Eddig minden kipróbált terminálban
+működnek.</p>
+</li>
+<li>
+<p><strong>Ha Ghosttyt használ</strong>, adja hozzá ezeket a sorokat a <code>~/.config/ghostty/config</code> (vagy <code>config.ghostty</code>)
+fájlhoz, és indítsa újra a Ghosttyt:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>A legtöbb felhasználónak ennyi elég. Az útmutató további része a mögötte álló részleteket írja le. Ssh-n keresztül
+egy kiszolgálón futtatja a Navigatort? Lásd: <a href="#t%C3%A1voli-kiszolg%C3%A1l%C3%B3n-ssh-n-kereszt%C3%BCl">Távoli kiszolgálón ssh-n keresztül</a>.</p>
+<h2 id="billentyűk">Billentyűk<a class="anchor" href="#billenty%C5%B1k" aria-hidden="true">§</a></h2>
+<p>A billentyűk attól függnek, hol jár a Navigatorban.</p>
+<h3 id="a-szerkesztőben-f4">A szerkesztőben (F4)<a class="anchor" href="#a-szerkeszt%C5%91ben-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Művelet</th>
+<th>Billentyű</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Másolás</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins vagy Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Kivágás</td>
+<td><strong>Ctrl+X</strong>, Shift+Del vagy Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Beillesztés</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins vagy Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>A kijelölt blokk törlése másolás nélkül</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Mind a négy megtalálható a <strong>Szerkesztés</strong> menü tetején is (a menüsoron, amíg egy szerkesztő aktív).</p>
+<p>A Másolás és a Kivágás a kijelölt blokkon működik. Blokk kijelöléséhez tartsa lenyomva a Shift billentyűt a kurzor
+mozgatása közben, vagy húzza az egeret.</p>
+<p>Azért van három billentyűkészlet, mert egyetlen készlet sem működik mindenhol:</p>
+<ul>
+<li>A <strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> az eredeti DOS Navigator billentyűi. Egyes terminálok a Ctrl+Ins és a
+Shift+Ins billentyűt maguknak tartják meg (lásd: <a href="#megjegyz%C3%A9sek-a-termin%C3%A1lokr%C3%B3l">Megjegyzések a terminálokról</a>).</li>
+<li>A <strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> az a billentyűkészlet, amelyet minden más program használ.</li>
+<li>A <strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> tartalékkészlet arra az esetre, ha a terminál vagy az asztal elvenné
+a másik kettőt.</li>
+</ul>
+<blockquote>
+<p><strong>A DOS Navigatorból érkezik?</strong> Annak szerkesztője a Ctrl+C, Ctrl+X és Ctrl+V billentyűt a Page Down, a kurzor
+lefelé és a beszúrás/felülírás váltás céljára használta (WordStar-billentyűk). A Navigator ehelyett a vágólapra
+használja őket. A PgDn, a Down és az Ins továbbra is ellátja ezeket a feladatokat. A többi WordStar-billentyű
+(Ctrl+K…, Ctrl+Q…, Ctrl+E, Ctrl+S és így tovább) alapértelmezés szerint szintén nincs hozzárendelve; a
+visszaállításukhoz töltse be a <code>keybindings_wordstar.ini</code> fájlt a
+<em>Beállítások &gt; Konfiguráció &gt; Billentyűkiosztás &gt; Betöltés</em> segítségével, vagy a <code>keybindings_dn151.ini</code> fájlt, ha
+a DN Ctrl+C/X/V billentyűit is szeretné.</p>
+</blockquote>
+<h3 id="a-párbeszédablakok-beviteli-soraiban-és-a-parancssorban">A párbeszédablakok beviteli soraiban és a parancssorban<a class="anchor" href="#a-p%C3%A1rbesz%C3%A9dablakok-beviteli-soraiban-%C3%A9s-a-parancssorban" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Művelet</th>
+<th>Billentyű</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Másolás</td>
+<td>Ctrl+Ins: a kijelölést másolja, vagy ha nincs kijelölés, az egész sort. A Ctrl+C a kijelölést másolja.</td>
+</tr>
+<tr>
+<td>Kivágás</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Beillesztés</td>
+<td>Shift+Ins vagy Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Egy sorban a szöveg kijelöléséhez tartsa lenyomva a Shift billentyűt, és mozgassa a kurzort, vagy húzza az egeret.</p>
+<p>A panelek alatti parancssorban <strong>a Ctrl+E és a Ctrl+X a parancselőzményekben lép vissza és előre</strong>, így ott a
+Ctrl+X nem vág ki.</p>
+<h3 id="a-konzolban-ctrlo">A konzolban (Ctrl+O)<a class="anchor" href="#a-konzolban-ctrlo" aria-hidden="true">§</a></h3>
+<p>Jelölje ki a szöveget az egér húzásával, vagy kattintson duplán egy szóra. Ezután:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Művelet</th>
+<th>Billentyű</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Másolás</td>
+<td>Ctrl+Ins, vagy Ctrl+C, ha nem fut program</td>
+</tr>
+<tr>
+<td>Beillesztés</td>
+<td>A terminál saját beillesztő billentyűje (általában Ctrl+Shift+V), vagy középső kattintás</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Ha a konzolban egy program fut, a Ctrl+C ahhoz a programhoz jut el (általában leállítja), ahogyan várható. A
+beillesztett szöveg is a futó programhoz kerül.</p>
+<h3 id="más-másolási-lehetőségek">Más másolási lehetőségek<a class="anchor" href="#m%C3%A1s-m%C3%A1sol%C3%A1si-lehet%C5%91s%C3%A9gek" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Számológép</strong>: a <em>Másolás</em> gomb (Classic) és a <em>Számológép &gt; Másolás</em> (minden nézetben) az eredményt a vágólapra
+teszi.</li>
+<li><strong>Képernyőkivágás</strong> (Alt+Shift+Ins): a területet a nyilakkal és a Shift+nyilakkal mozgathatja és méretezheti,
+majd az Enter a képernyő azon részét szövegként másolja -- vagy húzza ki a területet az egérrel, és a gomb
+felengedésekor átmásolódik. Az Esc vagy egy jobb kattintás másolás nélkül lép ki.</li>
+<li><strong>Oszlopösszeg</strong> (Alt+Ins a szerkesztőben, bekapcsolt függőleges blokkokkal): összeadja a kijelölt oszlopban lévő
+számokat, és az összeget a vágólapra teszi.</li>
+</ul>
+<h2 id="az-egér-és-az-elsődleges-kijelölés">Az egér és az elsődleges kijelölés<a class="anchor" href="#az-eg%C3%A9r-%C3%A9s-az-els%C5%91dleges-kijel%C3%B6l%C3%A9s" aria-hidden="true">§</a></h2>
+<p>Linuxon valójában két vágólap van:</p>
+<ul>
+<li>a <strong>vágólap</strong>, amelyet a Másolás tölt fel, és a Beillesztés olvas;</li>
+<li>az <strong>elsődleges kijelölés</strong>, amelyet már a szöveg kijelölése is feltölt, és a középső egérgomb illeszt be.</li>
+</ul>
+<p>A Navigator ugyanezt a szokást követi. Amikor a szerkesztőben, a konzolban vagy egy beviteli sorban szöveg fölött
+húzza az egeret, az lesz az elsődleges kijelölés, és a <strong>középső kattintás</strong> az elsődleges kijelölést illeszti be. A
+<strong>dupla kattintás</strong> egy szót jelöl ki.</p>
+<p>Mivel a Navigator maga használja az egeret, a terminál saját egeres kijelölése nem érhető el, amíg a Navigator fut.
+Ha mégis használná (hogy a terminál módján jelöljön ki szöveget, vagy elérje a jobb kattintásos menüjét), <strong>tartsa
+lenyomva a Shift billentyűt</strong> húzás vagy kattintás közben. Ez a legtöbb terminálban működik.</p>
+<h2 id="a-terminál-saját-beillesztése">A terminál saját beillesztése<a class="anchor" href="#a-termin%C3%A1l-saj%C3%A1t-beilleszt%C3%A9se" aria-hidden="true">§</a></h2>
+<p>A terminálnak saját beillesztő billentyűje van, általában a <strong>Ctrl+Shift+V</strong>, és a menüjében egy Paste menüpont. Ezt
+a beillesztést a terminál végzi: az asztal vágólapjának tartalmát úgy gépeli be a Navigatorba, mintha Ön gépelte
+volna. A Navigator beállításaitól függetlenül működik, akár telepítve van vágólapeszköz, akár nincs.</p>
+<p>Ezért fordulhat elő, hogy egy másik programban másolt szöveg beillesztése rendben működik, a Navigatorból <em>kifelé</em>
+másolás viszont nem: az első irány a terminál dolga, a második a Navigatoré.</p>
+<h2 id="a-rendszervágólap-beállítás">A „Rendszervágólap” beállítás<a class="anchor" href="#a-rendszerv%C3%A1g%C3%B3lap-be%C3%A1ll%C3%ADt%C3%A1s" aria-hidden="true">§</a></h2>
+<p><strong>Beállítások &gt; Konfiguráció &gt; Rendszerbeállítás &gt; Rendszervágólap</strong></p>
+<ul>
+<li><strong>Be</strong> (az alapértelmezés): a Másolás az asztal vágólapjára teszi a szöveget, így más programok beilleszthetik,
+a Beillesztés pedig az asztal vágólapját olvassa.</li>
+<li><strong>Ki</strong>: a Navigator saját, privát vágólapot tart fenn, ahogyan a DOS Navigator. Semmi sem hagyja el a Navigatort,
+amit másol. A terminál saját beillesztése (Ctrl+Shift+V) továbbra is behozza azt, ami az asztal vágólapján van.</li>
+</ul>
+<p>A Navigator mindig megtartja a saját másolatát annak, amit legutóbb másolt, akárhogyan is van ez beállítva.</p>
+<h2 id="megjegyzések-a-terminálokról">Megjegyzések a terminálokról<a class="anchor" href="#megjegyz%C3%A9sek-a-termin%C3%A1lokr%C3%B3l" aria-hidden="true">§</a></h2>
+<p>Egyes terminálok bizonyos billentyűket maguknak tartanak meg, mielőtt a Navigator egyáltalán látná őket, és abban
+is különböznek, hogy engedik-e egy programnak a vágólap használatát.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminál</th>
+<th>Magának tartja meg</th>
+<th>Engedi a Navigatornak a vágólapot</th>
+<th>Teendő</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Másolás: igen. Beillesztés: előbb rákérdez</td>
+<td>A billentyűk hozzárendelésének törlése (lent)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (nem módosítható)</td>
+<td>Nem</td>
+<td>Vágólapeszköz telepítése; Ctrl+C/X/V használata</td>
+</tr>
+<tr>
+<td><strong>PyCharm és más JetBrains-terminálok</strong></td>
+<td>–</td>
+<td>Nem</td>
+<td>Vágólapeszköz telepítése</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>A Ghostty alapértelmezés szerint a <strong>Ctrl+Ins</strong> billentyűvel a saját kijelölését másolja, a <strong>Shift+Ins</strong>
+billentyűvel pedig az elsődleges kijelölést illeszti be, így ezek a billentyűk sosem jutnak el a Navigatorhoz. A
+Shift+PgUp, Shift+PgDn, Shift+Home és Shift+End billentyűt is görgetésre használja, pedig a szerkesztőnek ezekre a
+szöveg kijelöléséhez van szüksége. Adja hozzá ezt a Ghostty konfigurációs fájljához, és indítsa újra a Ghosttyt
+(zárjon be minden ablakot; egy új lap nem elég):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>Magában a Ghosttyban továbbra is másolhat és beilleszthet a Ctrl+Shift+C és a Ctrl+Shift+V billentyűvel.</p>
+<p>A Ghostty engedélyt kér, mielőtt egy program <em>olvashatná</em> a vágólapot. Ha nincs telepítve vágólapeszköz, a
+Navigator nem várja meg a válaszát, hanem a saját utolsó másolatát illeszti be. Ha azt szeretné, hogy a Navigator
+kérdés nélkül olvashassa a vágólapot, adja hozzá ezt:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Hogy megnézze, mely billentyűket rendeli hozzá a Ghostty, futtassa a <code>ghostty +list-keybinds --default</code> parancsot.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>Ezek a terminálok mind ugyanarra a könyvtárra (VTE) épülnek, amely maga kezeli a <strong>Ctrl+Ins</strong> (másolás) és a
+<strong>Shift+Ins</strong> (az elsődleges kijelölés beillesztése) billentyűt. Nincs olyan beállítás, amellyel ezek a billentyűk
+visszaadhatók, ezért helyettük használja a <strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> (vagy a Ctrl+Alt+C / X / V) billentyűket.</p>
+<p>A program vágólap-használati kéréseit is figyelmen kívül hagyják, ezért a Navigatorból kifelé másoláshoz <strong>vágólapeszköz
+szükséges</strong>.</p>
+<p>Az <strong>xfce4-terminal</strong> esetében nyissa meg az <em>Edit &gt; Preferences &gt; Advanced</em> lapot is, és kapcsolja be a <strong>Disable
+all menu access keys</strong> és a <strong>Disable menu shortcut key</strong> beállítást. Különben a terminál az Alt+E, Alt+F, Alt+V,
+Alt+T, Alt+B, Alt+H és F10 billentyűre a saját menüit nyitja meg, pedig ezeket a Navigator használja. Ennek nincs
+köze a vágólaphoz, de ez a következő, amibe belefutna.</p>
+<h3 id="pycharm-és-más-jetbrains-ide-k">PyCharm és más JetBrains IDE-k<a class="anchor" href="#pycharm-%C3%A9s-m%C3%A1s-jetbrains-ide-k" aria-hidden="true">§</a></h3>
+<p>A beépített terminál figyelmen kívül hagyja a program vágólap-használati kéréseit, ezért telepítsen
+vágólapeszközt. Ha a <em>Rendszervágólap</em> ki van kapcsolva, a Navigatoron belüli másolás és beillesztés nélküle is
+működik.</p>
+<h2 id="vágólapeszköz-nélkül">Vágólapeszköz nélkül<a class="anchor" href="#v%C3%A1g%C3%B3lapeszk%C3%B6z-n%C3%A9lk%C3%BCl" aria-hidden="true">§</a></h2>
+<p>A Navigator vágólapeszköz nélkül is működik:</p>
+<ul>
+<li>A másolás és beillesztés <strong>a Navigatoron belül</strong> működik. Ha az asztal vágólapja nem olvasható, a Navigator a saját
+utolsó másolatát illeszti be. Amikor ez először történik meg, egy üzenet javasolja egy vágólapeszköz telepítését.</li>
+<li>A <strong>Navigatorból kifelé</strong>, más programokba másolás csak akkor működik, ha a terminál elfogadja a kérést (a Ghostty
+igen; az xfce4-terminal, a GNOME Terminal és a PyCharm nem).</li>
+<li>Más programokból <strong>a Navigatorba</strong> beillesztés a terminál saját beillesztő billentyűjével (Ctrl+Shift+V) mindig
+működik.</li>
+</ul>
+<p>A bökkenő az, hogy a Navigator Beillesztés parancsa ilyenkor azt illesztheti be, amit <em>legutóbb a Navigatorban
+másolt</em>, nem azt, amit azóta egy másik programban másolt.</p>
+<h2 id="távoli-kiszolgálón-ssh-n-keresztül">Távoli kiszolgálón ssh-n keresztül<a class="anchor" href="#t%C3%A1voli-kiszolg%C3%A1l%C3%B3n-ssh-n-kereszt%C3%BCl" aria-hidden="true">§</a></h2>
+<p>Ha a Navigatort ssh-n keresztül egy másik gépen futtatja, a Navigator <em>ott</em> fut, a kívánt vágólap viszont az <em>Ön</em>
+számítógépén van. A kiszolgálón lévő vágólapeszköz önmagában nem segít: a kiszolgálón nincs asztal, így az ottani
+<code>xclip</code> nem tudja hová tenni a szöveget. A rés háromféleképpen hidalható át, és egyszerre több is használható.</p>
+<p><strong>A Navigatoron belüli másolás és beillesztés mindig működik</strong>, bármit is állít be. Ha az Ön számítógépén lévő
+vágólap nem érhető el, a Navigator a saját utolsó másolatát illeszti be.</p>
+<h3 id="beillesztés-befelé-a-terminál-beillesztő-billentyűje">Beillesztés befelé: a terminál beillesztő billentyűje<a class="anchor" href="#beilleszt%C3%A9s-befel%C3%A9-a-termin%C3%A1l-beilleszt%C5%91-billenty%C5%B1je" aria-hidden="true">§</a></h3>
+<p>A terminál saját beillesztése (általában <strong>Ctrl+Shift+V</strong>, vagy a menüje) a helyi vágólapot begépeli az
+ssh-munkamenetbe. Nem igényel beállítást, és ez a leggyorsabb módja annak, hogy szöveget hozzon be a számítógépéről,
+mivel semminek sem kell visszautaznia érte. A Navigator saját Beillesztés billentyűire csak a Navigatoron belül
+másolt szöveghez van szükség.</p>
+<h3 id="másolás-kifelé-a-terminál-osc-52">Másolás kifelé: a terminál (OSC 52)<a class="anchor" href="#m%C3%A1sol%C3%A1s-kifel%C3%A9-a-termin%C3%A1l-osc-52" aria-hidden="true">§</a></h3>
+<p>A Navigator megkéri a helyi terminált, hogy tegye a másolt szöveget az Ön vágólapjára, egy OSC 52 nevű
+terminálfunkció segítségével. A kérés az ssh-kapcsolaton ugyanúgy halad, mint bármely más kimenet, így a kiszolgálón
+semmit sem igényel. Hogy működik-e, az a <strong>helyi</strong> termináltól függ:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminál</th>
+<th>Másolás kifelé</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Működik</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Működik (a <code>clipboard_control</code> beállításnak engedélyeznie kell a <code>write-clipboard</code> értéket, ahogyan alapértelmezés szerint teszi)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Működik (a <code>[terminal]</code> szakasz <code>osc52</code> értéke nem lehet <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>Nem támogatott; használjon X11-továbbítást (lent)</td>
+</tr>
+<tr>
+<td>PyCharm és más JetBrains-terminálok</td>
+<td>Nem támogatott</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Ha Navigator nélkül szeretné kipróbálni a terminálját, futtassa ezt a kiszolgálón, majd illessze be a
+számítógépén:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>Ha a <code>hello</code> megérkezik, a Navigatorból kifelé másolás is működik. Ha nem, a terminál figyelmen kívül hagyja az
+OSC 52-t.</p>
+<p>Az OSC 52 a vágólap <em>olvasására</em> is képes, de a legtöbb terminál ezt elutasítja, vagy előbb rákérdez, ezért a
+befelé beillesztéshez a terminál beillesztő billentyűjét használja.</p>
+<h3 id="mindkét-irányban-x11-továbbítás">Mindkét irányban: X11-továbbítás<a class="anchor" href="#mindk%C3%A9t-ir%C3%A1nyban-x11-tov%C3%A1bb%C3%ADt%C3%A1s" aria-hidden="true">§</a></h3>
+<p>Az ssh képes X11-kapcsolatokat továbbítani a kiszolgálóról vissza az Ön számítógépére. A kiszolgáló ekkor olyan
+<code>DISPLAY</code> értéket kap, amely az Ön asztalához vezet, és a Navigator vágólapeszköze a kiszolgálón az <strong>Ön</strong>
+vágólapját éri el, másoláshoz és beillesztéshez egyaránt, függetlenül attól, mit támogat a terminál.</p>
+<p>Ehhez a következők kellenek:</p>
+<ul>
+<li><strong>Az Ön számítógépén</strong>: egy X-kiszolgáló. Minden X11-asztalon van ilyen; Waylandon az XWayland látja el ezt a
+feladatot, és megosztja a vágólapot a Wayland-programokkal.</li>
+<li><strong>A kiszolgálón</strong>: <code>xclip</code> (vagy <code>xsel</code>) és <code>xauth</code> (<code>sudo apt install xclip xauth</code> vagy <code>sudo dnf install xclip xorg-x11-xauth</code>), valamint <code>X11Forwarding yes</code> az <code>/etc/ssh/sshd_config</code> fájlban, amit a legtöbb disztribúció már
+beállít. Ellenőrizze ezzel: <code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>Ezután a <strong><code>-Y</code></strong> kapcsolóval csatlakozzon:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>Első alkalommal megjelenhet a <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code> üzenet. Ez ártalmatlan:
+az <code>xauth</code> létrehozza a fájlt, és az üzenet többé nem jelenik meg. A működés ellenőrzése:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>Ugyanebből a munkamenetből indítsa a Navigatort, bekapcsolt <em>Rendszervágólap</em> beállítással. Ha minden
+csatlakozáskor továbbítani szeretné az X11-et arra a kiszolgálóra, adja hozzá ezt a számítógépén a <code>~/.ssh/config</code>
+fájlhoz:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>Tudnivalók:</p>
+<ul>
+<li><strong>Biztonság.</strong> A <code>-Y</code> megbízik a kiszolgálóban az Ön X-munkamenetét illetően: egy ott futó program, vagy bárki,
+akinek ott root jogosultsága van, olvashatja a billentyűleütéseit, a képernyőjét és a vágólapját, amíg csatlakozva
+van. Csak megbízható kiszolgálókkal használja. Az egyszerű <code>-X</code> korlátozza a kiszolgálót, de a korlátozás azt is
+megakadályozhatja, hogy az <code>xclip</code> olvassa az Ön vágólapját, így a beillesztés esetleg nem működik.</li>
+<li><strong>A beillesztésnek rövid késleltetése van.</strong> Minden Navigator-beillesztés elindítja az <code>xclip</code>-et a kiszolgálón,
+amely a hálózaton át lekéri az Ön vágólapját. Interneten keresztül néhány száz ezredmásodperc szokásos. A terminál
+beillesztő billentyűje elkerüli ezt az oda-vissza utat. Ha a lekérés 2 másodpercnél tovább tart, a Navigator
+feladja, és a saját utolsó másolatát illeszti be.</li>
+<li><strong>Egy másolat eltűnhet, amikor bontja a kapcsolatot.</strong> Az <code>xclip</code> a kiszolgálóról szolgálja ki a másolt szöveget,
+ezért ha később szüksége lesz rá, kijelentkezés előtt illessze be valahová a számítógépén.</li>
+</ul>
+<h3 id="tmuxban-vagy-screenben">tmuxban vagy screenben<a class="anchor" href="#tmuxban-vagy-screenben" aria-hidden="true">§</a></h3>
+<p>A <strong>tmuxban</strong> engedje meg, hogy a tmux továbbadja az OSC 52 másolási kéréseket a terminálnak; ehhez adja hozzá ezt
+a <code>~/.tmux.conf</code> fájlhoz:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>Az X11-továbbítás tmuxban is működik, ha a tmux-munkamenetet továbbítással rendelkező ssh-munkamenetből indították.
+A korábban létrehozott, vagy egy új kapcsolatból újra csatolt munkamenet a régi <code>DISPLAY</code> értéket tartja meg. Ott
+futtassa az <code>export DISPLAY=...</code> parancsot az új értékkel, vagy indítsa a Navigatort egy új tmux-ablakban.</p>
+<p>Ha egy terminál másoláskor értelmetlen karaktereket ír ki, a terminálon át vezető utat kikapcsolhatja, ha a
+Navigatort <code>NAVKIT_CLIPBOARD=off nav</code> paranccsal indítja.</p>
+<h2 id="hibaelhárítás">Hibaelhárítás<a class="anchor" href="#hibaelh%C3%A1r%C3%ADt%C3%A1s" aria-hidden="true">§</a></h2>
+<p><strong>A Másolás nem csinál semmit, vagy a szöveg nem érkezik meg más programokba.</strong>
+Nincs telepítve vágólapeszköz, és a terminál figyelmen kívül hagyja a Navigator kérését. Telepítse az <code>xclip</code> vagy a
+<code>wl-clipboard</code> csomagot (lásd: <a href="#gyors-kezd%C3%A9s">Gyors kezdés</a>).</p>
+<p><strong>A Beillesztés régi szöveget illeszt be, nem azt, amit éppen egy másik programban másoltam.</strong>
+A Navigator nem tudta olvasni az asztal vágólapját, és a saját utolsó másolatát használta. Telepítsen
+vágólapeszközt. Ghosttyban a <code>clipboard-read = allow</code> is beállítható. Addig használja a terminál beillesztő
+billentyűjét (Ctrl+Shift+V).</p>
+<p><strong>A Shift+Ins mást illeszt be, mint a Ctrl+V.</strong>
+A terminál elkapta a Shift+Ins billentyűt, és a vágólap helyett az <em>elsődleges kijelölést</em> (a bárhol legutóbb
+kijelölt szöveget) illesztette be. Ghosttyban törölje a hozzárendelését a fent látható módon. Az xfce4-terminalban
+és a GNOME Terminalban használja a Ctrl+V billentyűt.</p>
+<p><strong>Egy billentyű egyáltalán nem csinál semmit.</strong>
+Valószínűleg a terminál vagy az asztal tartja meg azt a billentyűt. A Navigator egy forráskód-példányából
+megnézheti, mi érkezik meg valójában:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Nyomja meg a billentyűt. Ha semmi sem jelenik meg, a terminál megtartotta. A kilépéshez nyomja meg kétszer a <code>q</code>
+billentyűt. Használja a fent felsorolt billentyűk egy másikát, vagy rendeljen hozzá sajátot (következő szakasz).</p>
+<p><strong>Ssh-n keresztül a másolt szöveg sosem érkezik meg a számítógépemre.</strong>
+A kiszolgálón nincs asztal, és a helyi terminál figyelmen kívül hagyja az OSC 52-t. Használjon X11-továbbítást
+(<code>ssh -Y</code>), vagy olyan terminált, amely támogatja az OSC 52-t; lásd: <a href="#t%C3%A1voli-kiszolg%C3%A1l%C3%B3n-ssh-n-kereszt%C3%BCl">Távoli kiszolgálón ssh-n
+keresztül</a>.</p>
+<p><strong>Ssh-n keresztül a beillesztés eltart egy ideig.</strong>
+X11-továbbítással minden beillesztés a hálózaton át kéri le az Ön vágólapját. A számítógépéről származó szöveghez
+használja a terminál beillesztő billentyűjét (Ctrl+Shift+V); annak nincs szüksége az oda-vissza útra.</p>
+<p><strong>Az egyik terminálban működik, a másikban nem.</strong>
+Ez várható. Nézze meg az adott terminált a <a href="#megjegyz%C3%A9sek-a-termin%C3%A1lokr%C3%B3l">Megjegyzések a terminálokról</a> szakaszban.</p>
+<h2 id="a-billentyűk-módosítása">A billentyűk módosítása<a class="anchor" href="#a-billenty%C5%B1k-m%C3%B3dos%C3%ADt%C3%A1sa" aria-hidden="true">§</a></h2>
+<p>Minden billentyűt módosíthat a <strong>Beállítások &gt; Konfiguráció &gt; Billentyűkiosztás</strong> párbeszédablakban, vagy a
+<code>~/.config/navigator/keybindings.ini</code> fájlban. Egy parancsnak több billentyűje is lehet, vesszővel elválasztva:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>Ugyanazon a helyen egy billentyű csak egy parancshoz tartozhat. Ha a szerkesztőben a Ctrl+C billentyűt valami
+másnak szeretné adni, előbb vegye el a <code>clipboard_copy</code> parancstól.</p>
+<p>A Navigator az első indításkor minden alapértékével megírja a fájlt, és megtartja, ami benne áll. Ha a fájlja régebbi
+az alapértékek egy változásánál, a régi billentyűit tartja meg. Az újakhoz válassza ki a parancsot a
+Billentyűkiosztás párbeszédablakban, és nyomja meg az <strong>Alapért.</strong> gombot.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Súgó</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Telepítés</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>Előző</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Következő</a>
+</footer>
+</body>
+</html>

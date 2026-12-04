@@ -1,0 +1,635 @@
+<!doctype html>
+<html lang="et" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kopeerimine ja kleepimine Navigatoris - Navigator</title>
+<meta name="description" content="Kopeerimine ja kleepimine terminaliprogrammis pole nii lihtne, kui paistab. Navigatoril pole oma akent, seega ei saa see töölaua lõikelauaga otse suhelda, nagu graafiline redaktor. Selle...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Kopeerimine ja kleepimine Navigatoris</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">S</span>isukord</a>
+    <a href="../install/index.html"><span class="hot">P</span>aigaldus</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">K</span>eel</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="clipboard.html" lang="et" aria-current="true">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Süsteemi püsilaiusega font</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Sisukord</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Sisukord">
+    <div class="frame">
+      <p class="caption">Sisukord</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Navigatori abi</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Failid ja kataloogid</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Paneelid</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Failitoimingud</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Arhiivid</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Võrdlemine</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Kataloogipuud</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Kohad peale ketta</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Töö rootina</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Ühendused</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Järjehoidjad</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Failide vaatamine ja muutmine</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Vaatur</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Redaktor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Makrod</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Navigatoriga töötamine</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Käsurida ja konsool</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Navigatori käivitamine</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Aknad</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Dialoogiaknad</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Kopeerimine ja kleepimine</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kiirstart">Kiirstart</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#klahvid">Klahvid</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#hiir-ja-esmane-valik">Hiir ja esmane valik</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#teie-terminali-enda-kleepimine">Teie terminali enda kleepimine</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#s%C3%A4te-s%C3%BCsteemi-l%C3%B5ikelaud">Säte „Süsteemi lõikelaud“</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#terminalim%C3%A4rkmed">Terminalimärkmed</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#ilma-l%C3%B5ikelauat%C3%B6%C3%B6riistata">Ilma lõikelauatööriistata</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kaugserveris-ssh-kaudu">Kaugserveris ssh kaudu</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#t%C3%B5rkeotsing">Tõrkeotsing</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#klahvide-muutmine">Klahvide muutmine</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Seaded</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Klahvid ja värvid</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="user-menu.html">Kasutajamenüü ja failiseosed</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Tööriistad</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="calculator.html">Kalkulaator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="utilities.html">Tööriistad</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="game.html">Mäng</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="help.html">Abi abist</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="et" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Kopeerimine ja kleepimine Navigatoris</h1>
+<article>
+<p>Kopeerimine ja kleepimine terminaliprogrammis pole nii lihtne, kui paistab. Navigatoril pole oma akent, seega ei saa
+see töölaua lõikelauaga otse suhelda, nagu graafiline redaktor. Selle jõudmiseks on kaks võimalust:</p>
+<ul>
+<li><strong>Väike lõikelauatööriist</strong>, mis on teie arvutisse paigaldatud (<code>xclip</code> või <code>xsel</code> X11-s, <code>wl-clipboard</code>
+Waylandis). Navigator annab teksti tööriistale ja tööriist paneb selle lõikelauale. See on usaldusväärne viis.</li>
+<li><strong>Teie terminal.</strong> Navigator võib paluda terminalil panna tekst lõikelauale või see sealt tagasi lugeda. Mõni
+terminal teeb seda, mõni küsib enne teilt luba ja mõni ignoreerib palvet täiesti.</li>
+</ul>
+<p>Lisaks hoiavad terminalid mõned klahvid enda jaoks, nii et klahv, mis ühes terminalis kopeerib, ei pruugi teises
+Navigatorini jõuda. See juhend selgitab, mis kus töötab ja kuidas kõik seadistada, et see lihtsalt töötaks.</p>
+<h2 id="kiirstart">Kiirstart<a class="anchor" href="#kiirstart" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Paigaldage lõikelauatööriist.</strong> Selgitage välja, millist töölauaseanssi te kasutate:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Seejärel paigaldage sellele sobiv tööriist:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Seanss</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> töötab sama hästi kui <code>xclip</code>; vaja on ainult ühte neist.</p>
+</li>
+<li>
+<p><strong>Kasutage redaktoris Ctrl+C, Ctrl+X ja Ctrl+V.</strong> Need töötavad igas seni katsetatud terminalis.</p>
+</li>
+<li>
+<p><strong>Kui kasutate Ghosttyt</strong>, lisage need read faili <code>~/.config/ghostty/config</code> (või <code>config.ghostty</code>) ja
+taaskäivitage Ghostty:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>See on kõik, mida enamik inimesi vajab. Ülejäänud juhend on selle taga olev üksikasjalik teave. Kas käitate
+Navigatorit serveris ssh kaudu? Vt <a href="#kaugserveris-ssh-kaudu">Kaugserveris ssh kaudu</a>.</p>
+<h2 id="klahvid">Klahvid<a class="anchor" href="#klahvid" aria-hidden="true">§</a></h2>
+<p>Klahvid sõltuvad sellest, kus Navigatoris te olete.</p>
+<h3 id="redaktoris-f4">Redaktoris (F4)<a class="anchor" href="#redaktoris-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Soov</th>
+<th>Vajutage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopeerida</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins või Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Lõigata</td>
+<td><strong>Ctrl+X</strong>, Shift+Del või Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Kleepida</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins või Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>Kustutada märgitud plokk kopeerimata</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Kõik neli on ka menüü <strong>Redaktor</strong> ülaosas (menüüribal, kui redaktor on aktiivne).</p>
+<p>Kopeerimine ja lõikamine toimivad märgitud plokil. Ploki märkimiseks hoidke kursorit liigutades all Shift-klahvi
+või lohistage hiirega.</p>
+<p>Klahvikomplekte on kolm, sest ükski komplekt ei tööta igal pool:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> on algse DOS Navigatori klahvid. Mõni terminal hoiab Ctrl+Ins ja Shift+Ins
+enda jaoks (vt <a href="#terminalim%C3%A4rkmed">Terminalimärkmed</a>).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> on klahvid, mida kasutavad kõik teised programmid.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> on varukomplekt juhuks, kui teie terminal või töölaud võtab ülejäänud
+kaks.</li>
+</ul>
+<blockquote>
+<p><strong>Tulete DOS Navigatorist?</strong> Selle redaktoris olid Ctrl+C, Ctrl+X ja Ctrl+V leheküljest alla, kursor alla ja
+sisestus-/ülekirjutusrežiimi lüliti (WordStari klahvid). Navigator kasutab neid hoopis lõikelaua jaoks. PgDn, Down
+ja Ins teevad neid töid ikka. Ka teised WordStari klahvid (Ctrl+K…, Ctrl+Q…, Ctrl+E, Ctrl+S jne) pole vaikimisi
+seotud; nende tagasi saamiseks laadige fail <code>keybindings_wordstar.ini</code> menüüst Valikud &gt; Konfiguratsioon &gt;
+Klahviseosed &gt; Laadi või fail <code>keybindings_dn151.ini</code>, et saada tagasi ka DN-i Ctrl+C/X/V.</p>
+</blockquote>
+<h3 id="dialoogiakna-sisestusridades-ja-käsureal">Dialoogiakna sisestusridades ja käsureal<a class="anchor" href="#dialoogiakna-sisestusridades-ja-k%C3%A4sureal" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Soov</th>
+<th>Vajutage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopeerida</td>
+<td>Ctrl+Ins: kopeerib valiku või kogu rea, kui midagi pole valitud. Ctrl+C kopeerib valiku.</td>
+</tr>
+<tr>
+<td>Lõigata</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Kleepida</td>
+<td>Shift+Ins või Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Rea teksti valimiseks hoidke kursorit liigutades all Shift-klahvi või lohistage hiirega.</p>
+<p>Paneelide all olevas käsureal <strong>liiguvad Ctrl+E ja Ctrl+X käskude ajaloos tagasi ja edasi</strong>, seega Ctrl+X seal ei
+lõika.</p>
+<h3 id="konsoolis-ctrlo">Konsoolis (Ctrl+O)<a class="anchor" href="#konsoolis-ctrlo" aria-hidden="true">§</a></h3>
+<p>Valige tekst hiirega lohistades või tehke sõnal topeltklõps. Seejärel:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Soov</th>
+<th>Vajutage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopeerida</td>
+<td>Ctrl+Ins või Ctrl+C, kui ükski programm ei tööta</td>
+</tr>
+<tr>
+<td>Kleepida</td>
+<td>Teie terminali enda kleepimisklahv (tavaliselt Ctrl+Shift+V) või keskmine klõps</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Kui konsoolis töötab programm, läheb Ctrl+C sellele programmile (tavaliselt selle peatamiseks), nagu ootate.
+Kleebitud tekst läheb samuti töötavale programmile.</p>
+<h3 id="muud-kopeerimisviisid">Muud kopeerimisviisid<a class="anchor" href="#muud-kopeerimisviisid" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Kalkulaator</strong>: nupp <em>Kopeeri</em> (Classic) ja <em>Kalkulaator &gt; Kopeeri</em> (kõik näod) panevad tulemuse lõikelauale.</li>
+<li><strong>Ekraanikopeerija</strong> (Alt+Shift+Ins): liigutage ja suurendage ala nooltega ja Shift+nooltega, seejärel vajutage
+Enter, et see ekraaniosa tekstina kopeerida -- või lohistage ala hiirega välja ning see kopeeritakse, kui
+lasete lahti. Esc või parem klõps lahkub kopeerimata.</li>
+<li><strong>Veeru summa</strong> (Alt+Ins redaktoris, kui vertikaalsed plokid on sees): liidab märgitud veeru arvud ja paneb
+kogusumma lõikelauale.</li>
+</ul>
+<h2 id="hiir-ja-esmane-valik">Hiir ja esmane valik<a class="anchor" href="#hiir-ja-esmane-valik" aria-hidden="true">§</a></h2>
+<p>Linuxis on tegelikult kaks lõikelauda:</p>
+<ul>
+<li><strong>lõikelaud</strong>, mida täidab Kopeeri ja loeb Kleebi;</li>
+<li><strong>esmane valik</strong>, mis täitub lihtsalt teksti valimisega ja mida kleebitakse hiire keskmise nupuga.</li>
+</ul>
+<p>Navigator järgib sama tava. Kui lohistate üle teksti redaktoris, konsoolis või sisestusreas, saab see esmaseks
+valikuks ja <strong>keskmine klõps</strong> kleebib esmase valiku. <strong>Topeltklõps</strong> valib sõna.</p>
+<p>Kuna Navigator kasutab hiirt ise, pole teie terminali enda hiirevalik Navigatori töö ajal kättesaadav. Selle
+ikkagi kasutamiseks (teksti valimiseks terminali moel või selle parema klõpsu menüü avamiseks) <strong>hoidke all
+Shift-klahvi</strong>, kui lohistate või klõpsate. See töötab enamikus terminalides.</p>
+<h2 id="teie-terminali-enda-kleepimine">Teie terminali enda kleepimine<a class="anchor" href="#teie-terminali-enda-kleepimine" aria-hidden="true">§</a></h2>
+<p>Teie terminalil on oma kleepimisklahv, tavaliselt <strong>Ctrl+Shift+V</strong>, ja Kleebi-kirje menüüs. Selle kleepimise teeb
+terminal: see trükib töölaua lõikelaua sisu Navigatorisse, nagu oleksite selle ise trükkinud. See töötab olenemata
+Navigatori sätetest ja sellest, kas lõikelauatööriist on paigaldatud.</p>
+<p>Seepärast võib teises programmis kopeeritud teksti kleepimine hästi töötada, kuigi Navigatorist <em>välja</em>
+kopeerimine ei tööta: esimene suund on terminali, teine Navigatori ülesanne.</p>
+<h2 id="säte-süsteemi-lõikelaud">Säte „Süsteemi lõikelaud“<a class="anchor" href="#s%C3%A4te-s%C3%BCsteemi-l%C3%B5ikelaud" aria-hidden="true">§</a></h2>
+<p><strong>Valikud &gt; Konfiguratsioon &gt; Süsteemi seadistus &gt; Süsteemi lõikelaud</strong></p>
+<ul>
+<li><strong>Sees</strong> (vaikimisi): Kopeeri paneb teksti teie töölaua lõikelauale, nii et teised programmid saavad seda
+kleepida, ja Kleebi loeb töölaua lõikelauda.</li>
+<li><strong>Väljas</strong>: Navigator peab oma privaatset lõikelauda, nagu DOS Navigator. Miski, mida kopeerite, ei lahku
+Navigatorist. Teie terminali enda kleepimine (Ctrl+Shift+V) toob endiselt sisse selle, mida töölaua lõikelaud
+hoiab.</li>
+</ul>
+<p>Navigator hoiab alati oma koopiat viimasest kopeeritust, olenemata sellest, kuidas see on seatud.</p>
+<h2 id="terminalimärkmed">Terminalimärkmed<a class="anchor" href="#terminalim%C3%A4rkmed" aria-hidden="true">§</a></h2>
+<p>Mõned terminalid hoiavad klahve enda jaoks enne, kui Navigator neid üldse näeb, ja need erinevad selle poolest, kas
+nad lasevad programmil lõikelauda kasutada.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Võtab enda jaoks</th>
+<th>Lubab Navigatoril lõikelauda kasutada</th>
+<th>Mida teha</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Kopeerimine: jah. Kleepimine: küsib enne luba</td>
+<td>Eemaldage klahvide sidumine (allpool)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (ei saa muuta)</td>
+<td>Ei</td>
+<td>Paigaldage lõikelauatööriist; kasutage Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm ja teised JetBrainsi terminalid</strong></td>
+<td>–</td>
+<td>Ei</td>
+<td>Paigaldage lõikelauatööriist</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Vaikimisi kasutab Ghostty <strong>Ctrl+Ins</strong> oma valiku kopeerimiseks ja <strong>Shift+Ins</strong> esmase valiku kleepimiseks, nii et
+need klahvid ei jõua kunagi Navigatorini. Samuti kasutab see kerimiseks Shift+PgUp, Shift+PgDn, Shift+Home ja
+Shift+End, mida redaktor vajab teksti märkimiseks. Lisage see Ghostty seadistusfaili ja taaskäivitage Ghostty
+(sulgege kõik aknad; uus kaart ei piisa):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>Ghostty-s endas saate ikka kopeerida ja kleepida klahvidega Ctrl+Shift+C ja Ctrl+Shift+V.</p>
+<p>Ghostty küsib luba enne, kui programm tohib lõikelauda <em>lugeda</em>. Kui lõikelauatööriista pole paigaldatud, ei oota
+Navigator teie vastust ja kleebib selle asemel oma viimase koopia. Et lubada Navigatoril lõikelauda ilma küsimata
+lugeda, lisage:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Et näha, milliseid klahve Ghostty seob, käivitage <code>ghostty +list-keybinds --default</code>.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>Need terminalid on kõik ehitatud sama teegi (VTE) peale, mis käsitleb <strong>Ctrl+Ins</strong> (kopeerimine) ja <strong>Shift+Ins</strong>
+(esmase valiku kleepimine) ise. Nende klahvide tagasiandmiseks pole sätet, seega kasutage selle asemel <strong>Ctrl+C /
+Ctrl+X / Ctrl+V</strong> (või Ctrl+Alt+C / X / V).</p>
+<p>Need ignoreerivad ka programmi palveid lõikelauda kasutada, seega Navigatorist välja kopeerimiseks <strong>on
+lõikelauatööriist nõutav</strong>.</p>
+<p><strong>xfce4-terminalis</strong> avage lisaks <em>Edit &gt; Preferences &gt; Advanced</em> ja lülitage sisse <strong>Disable all menu access
+keys</strong> ja <strong>Disable menu shortcut key</strong>. Muidu avab terminal oma menüüd klahvidega Alt+E, Alt+F, Alt+V, Alt+T,
+Alt+B, Alt+H ja F10, mida Navigator kasutab. See pole lõikelauaga seotud, kuid on järgmine asi, mille otsa te
+komistaksite.</p>
+<h3 id="pycharm-ja-teised-jetbrainsi-ide-d">PyCharm ja teised JetBrainsi IDE-d<a class="anchor" href="#pycharm-ja-teised-jetbrainsi-ide-d" aria-hidden="true">§</a></h3>
+<p>Sisseehitatud terminal ignoreerib programmi palveid lõikelauda kasutada, seega paigaldage lõikelauatööriist. Kui
+<em>Süsteemi lõikelaud</em> on väljas, töötab kopeerimine ja kleepimine Navigatori sees ilma selleta.</p>
+<h2 id="ilma-lõikelauatööriistata">Ilma lõikelauatööriistata<a class="anchor" href="#ilma-l%C3%B5ikelauat%C3%B6%C3%B6riistata" aria-hidden="true">§</a></h2>
+<p>Navigator töötab ka siis, kui lõikelauatööriista pole paigaldatud:</p>
+<ul>
+<li>Kopeerimine ja kleepimine <strong>Navigatori sees</strong> töötavad. Kui töölaua lõikelauda ei saa lugeda, kleebib Navigator
+oma viimase koopia. Esimesel korral soovitab teade paigaldada lõikelauatööriista.</li>
+<li>Kopeerimine <strong>Navigatorist välja</strong> teistesse programmidesse töötab ainult siis, kui teie terminal palve vastu
+võtab (Ghostty võtab; xfce4-terminal, GNOME Terminal ja PyCharm mitte).</li>
+<li>Kleepimine <strong>Navigatorisse</strong> teistest programmidest töötab alati teie terminali enda kleepimisklahviga
+(Ctrl+Shift+V).</li>
+</ul>
+<p>Konks on selles, et Navigatori Kleebi võib siis kleepida selle, mida <em>te viimati Navigatoris kopeerisite</em>, mitte
+seda, mida olete vahepeal teises programmis kopeerinud.</p>
+<h2 id="kaugserveris-ssh-kaudu">Kaugserveris ssh kaudu<a class="anchor" href="#kaugserveris-ssh-kaudu" aria-hidden="true">§</a></h2>
+<p>Kui käitate Navigatorit ssh kaudu teises masinas, töötab Navigator <em>seal</em>, kuid lõikelaud, mida soovite, on <em>teie</em>
+arvutis. Serveris olev lõikelauatööriist ei saa üksi aidata: serveril pole töölauda, seega pole serveri <code>xclip</code>-il
+kuhugi teksti panna. Lünga ületamiseks on kolm viisi ja võite kasutada rohkem kui ühte.</p>
+<p><strong>Kopeerimine ja kleepimine Navigatori sees töötab alati</strong>, olenemata sellest, mida seadistate. Kui teie arvuti
+lõikelauda ei saa kätte, kleebib Navigator oma viimase koopia.</p>
+<h3 id="sisse-kleepimine-teie-terminali-kleepimisklahv">Sisse kleepimine: teie terminali kleepimisklahv<a class="anchor" href="#sisse-kleepimine-teie-terminali-kleepimisklahv" aria-hidden="true">§</a></h3>
+<p>Teie terminali enda kleepimine (tavaliselt <strong>Ctrl+Shift+V</strong> või selle menüü) trükib teie kohaliku lõikelaua ssh
+seanssi. See ei vaja seadistamist ja on kiireim viis teie arvutist teksti sisse tuua, kuna midagi ei pea selle
+järele tagasi liikuma. Navigatori enda Kleebi-klahve on vaja ainult Navigatoris kopeeritud teksti jaoks.</p>
+<h3 id="välja-kopeerimine-teie-terminal-osc-52">Välja kopeerimine: teie terminal (OSC 52)<a class="anchor" href="#v%C3%A4lja-kopeerimine-teie-terminal-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator palub teie kohalikul terminalil panna kopeeritud tekst teie lõikelauale, kasutades terminali funktsiooni
+nimega OSC 52. Palve liigub mööda ssh ühendust nagu iga muu väljund, seega ei vaja see serveris midagi. See, kas
+see töötab, sõltub teie <strong>kohalikust</strong> terminalist:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Välja kopeerimine</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Töötab</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Töötab (<code>clipboard_control</code> peab lubama <code>write-clipboard</code>, nagu vaikimisi lubab)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Töötab (<code>osc52</code> jaotises <code>[terminal]</code> ei tohi olla <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>Pole toetatud; kasutage X11 edastust (allpool)</td>
+</tr>
+<tr>
+<td>PyCharm ja teised JetBrainsi terminalid</td>
+<td>Pole toetatud</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Terminali Navigatorita proovimiseks käivitage serveris see ja kleepige seejärel oma arvutis:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>Kui <code>hello</code> jõuab kohale, töötab ka Navigatorist välja kopeerimine. Kui ei, ignoreerib teie terminal OSC 52.</p>
+<p>OSC 52 võib lõikelauda ka <em>lugeda</em>, kuid enamik terminale keeldub või küsib enne luba, seega kasutage sisse
+kleepimiseks terminali kleepimisklahvi.</p>
+<h3 id="mõlemat-pidi-x11-edastus">Mõlemat pidi: X11 edastus<a class="anchor" href="#m%C3%B5lemat-pidi-x11-edastus" aria-hidden="true">§</a></h3>
+<p>ssh võib kanda X11 ühendusi serverist tagasi teie arvutisse. Server saab siis <code>DISPLAY</code>, mis viib teie töölauani,
+ja Navigatori lõikelauatööriist serveris jõuab <strong>teie</strong> lõikelauani, nii kopeerimiseks kui kleepimiseks, olenemata
+sellest, mida teie terminal toetab.</p>
+<p>Vaja on:</p>
+<ul>
+<li><strong>Teie arvutis</strong>: X-serverit. Igal X11 töölaual see on; Waylandis teeb selle töö ära XWayland ja jagab
+lõikelauda Waylandi programmidega.</li>
+<li><strong>Serveris</strong>: <code>xclip</code> (või <code>xsel</code>) ja <code>xauth</code> (<code>sudo apt install xclip xauth</code> või <code>sudo dnf install xclip xorg-x11-xauth</code>) ning <code>X11Forwarding yes</code> failis <code>/etc/ssh/sshd_config</code>, mille enamik distributsioone juba
+seab. Kontrollige käsuga <code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>Seejärel looge ühendus lülitiga <strong><code>-Y</code></strong>:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>Esimesel korral võite näha teadet <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>. See on kahjutu:
+<code>xauth</code> loob faili ja teade ei tule enam tagasi. Töötamise kontrollimiseks:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>Käivitage Navigator samast seansist, kui <em>Süsteemi lõikelaud</em> on sees. Et X11 edastada iga kord, kui selle
+serveriga ühenduse loote, lisage see oma arvutis faili <code>~/.ssh/config</code>:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>Mida teada:</p>
+<ul>
+<li><strong>Turvalisus.</strong> <code>-Y</code> usaldab serverit teie X-seansiga: seal olev programm või igaüks, kellel seal on root,
+saab ühenduse ajal lugeda teie klahvivajutusi, ekraani ja lõikelauda. Kasutage seda ainult serveritega, mida
+usaldate. Lihtne <code>-X</code> piirab serverit, kuid piirang võib takistada ka <code>xclip</code>-il teie lõikelauda lugemast, seega
+kleepimine ei pruugi töötada.</li>
+<li><strong>Kleepimisel on väike viivitus.</strong> Iga Navigatori kleepimine käivitab serveris <code>xclip</code>-i, mis toob teie
+lõikelaua võrgu kaudu. Paarsada millisekundit on internetis normaalne. Teie terminali kleepimisklahv väldib seda
+edasi-tagasi sõitu. Kui toomine võtab kauem kui 2 sekundit, annab Navigator alla ja kleebib oma viimase koopia.</li>
+<li><strong>Kopeeritu võib ühenduse katkestamisel kaduda.</strong> <code>xclip</code> jätkab kopeeritud teksti pakkumist serverist, seega
+kleepige see enne väljalogimist kuhugi oma arvutis, kui seda hiljem vaja läheb.</li>
+</ul>
+<h3 id="tmuxis-või-screenis">tmuxis või screenis<a class="anchor" href="#tmuxis-v%C3%B5i-screenis" aria-hidden="true">§</a></h3>
+<p><strong>tmuxi</strong> sees laske tmuxil OSC 52 kopeerimispalved teie terminalile edasi anda, lisades faili <code>~/.tmux.conf</code>:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>X11 edastus töötab tmuxis seni, kuni tmuxi seanss alustati ssh seansist, kus edastus oli sees. Varem loodud või
+uuest ühendusest taasühendatud seanss hoiab vana <code>DISPLAY</code> väärtust. Käivitage seal <code>export DISPLAY=...</code> uue
+väärtusega või käivitage Navigator uues tmuxi aknas.</p>
+<p>Kui terminal trükib kopeerimisel kraami, võite terminalitee välja lülitada, käivitades Navigatori käsuga
+<code>NAVKIT_CLIPBOARD=off nav</code>.</p>
+<h2 id="tõrkeotsing">Tõrkeotsing<a class="anchor" href="#t%C3%B5rkeotsing" aria-hidden="true">§</a></h2>
+<p><strong>Kopeerimine ei tee midagi või tekst ei jõua teistesse programmidesse.</strong>
+Lõikelauatööriista pole paigaldatud ja teie terminal ignoreerib Navigatori palvet. Paigaldage <code>xclip</code> või
+<code>wl-clipboard</code> (vt <a href="#kiirstart">Kiirstart</a>).</p>
+<p><strong>Kleepimine kleebib vana teksti, mitte seda, mille just teises programmis kopeerisin.</strong>
+Navigator ei saanud töölaua lõikelauda lugeda ja kasutas oma viimast koopiat. Paigaldage lõikelauatööriist.
+Ghostty-s võite ka seada <code>clipboard-read = allow</code>. Seni kasutage terminali kleepimisklahvi (Ctrl+Shift+V).</p>
+<p><strong>Shift+Ins kleebib midagi muud kui Ctrl+V.</strong>
+Teie terminal püüdis Shift+Ins kinni ja kleepis lõikelaua asemel <em>esmase valiku</em> (viimase teksti, mille kuskil
+esile tõstsite). Ghostty-s eemaldage selle sidumine, nagu eespool näidatud. xfce4-terminalis ja GNOME Terminalis
+kasutage Ctrl+V.</p>
+<p><strong>Klahv ei tee üldse midagi.</strong>
+Teie terminal või töölaud hoiab seda klahvi tõenäoliselt endale. Navigatori lähtekoodi koopiast näete, mis tegelikult
+kohale jõuab:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Vajutage klahvi. Kui midagi ei trükita, jättis terminal selle endale. Väljumiseks vajutage kaks korda <code>q</code>. Kasutage
+mõnda teist ülal loetletud klahvi või siduge oma (järgmine jaotis).</p>
+<p><strong>Ssh kaudu ei jõua kopeeritud tekst minu arvutisse.</strong>
+Serveril pole töölauda ja teie kohalik terminal ignoreerib OSC 52. Kasutage X11 edastust (<code>ssh -Y</code>) või terminali,
+mis toetab OSC 52; vt <a href="#kaugserveris-ssh-kaudu">Kaugserveris ssh kaudu</a>.</p>
+<p><strong>Ssh kaudu võtab kleepimine natuke aega.</strong>
+X11 edastusega toob iga kleepimine teie lõikelaua võrgu kaudu. Kasutage oma arvutist pärit teksti jaoks terminali
+kleepimisklahvi (Ctrl+Shift+V); see ei vaja edasi-tagasi sõitu.</p>
+<p><strong>See töötab ühes terminalis, aga mitte teises.</strong>
+See on ootuspärane. Vaadake seda terminali jaotisest <a href="#terminalim%C3%A4rkmed">Terminalimärkmed</a>.</p>
+<h2 id="klahvide-muutmine">Klahvide muutmine<a class="anchor" href="#klahvide-muutmine" aria-hidden="true">§</a></h2>
+<p>Iga klahvi saate muuta menüüs <strong>Valikud &gt; Konfiguratsioon &gt; Klahviseosed</strong> või failis
+<code>~/.config/navigator/keybindings.ini</code>. Käsul võib olla mitu klahvi, eraldatud komadega:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>Klahv saab samas kohas kuuluda ainult ühele käsule. Et anda Ctrl+C redaktoris millelegi muule, võtke see esmalt
+käsult <code>clipboard_copy</code> ära.</p>
+<p>Navigator kirjutab faili esimesel käivitamisel kõigi vaikeväärtustega ja hoiab selle, mis sinna on kirjutatud. Kui
+teie fail on vanem kui vaikeväärtuste muudatus, jätab see teie vanad klahvid alles. Valige dialoogiaknas
+Klahviseosed käsk ja vajutage nuppu <strong>Vaikimisi</strong>, et võtta uued.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Abi</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Paigaldus</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>Eelmine</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Järgmine</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="mk" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Копирање и залепување во Navigator - Navigator</title>
+<meta name="description" content="Копирањето и залепувањето во програма во терминал е помалку едноставно отколку што изгледа. Navigator нема свој прозорец, па не може директно да разговара со клипбордот на вашата работна површина...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Копирање и залепување во Navigator</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">С</span>одржина</a>
+    <a href="../install/index.html"><span class="hot">И</span>нсталација</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">Ј</span>азик</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="clipboard.html" lang="mk" aria-current="true">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Ф</span>онт</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Системскиот моноширок фонт</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Содржина</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Содржина">
+    <div class="frame">
+      <p class="caption">Содржина</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Помош за Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Датотеки и папки</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Панели</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Операции со датотеки</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Архиви</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Споредување</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Дрва на папки</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Места различни од дискот</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Работа како root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Врски</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Обележувачи</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Гледање и менување датотеки</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Прегледувачот</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Уредувачот</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Макроа</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Работа со Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Командната линија и конзолата</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Стартување на Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Прозорци</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Дијалози</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Копирање и лепење</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D0%B1%D1%80%D0%B7-%D0%BF%D0%BE%D1%87%D0%B5%D1%82%D0%BE%D0%BA">Брз почеток</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D1%82%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%B8">Тастери</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D0%B3%D0%BB%D1%83%D0%B2%D1%87%D0%B5%D1%82%D0%BE-%D0%B8-%D0%BF%D1%80%D0%B8%D0%BC%D0%B0%D1%80%D0%BD%D0%B8%D0%BE%D1%82-%D0%B8%D0%B7%D0%B1%D0%BE%D1%80">Глувчето и примарниот избор</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D0%B7%D0%B0%D0%BB%D0%B5%D0%BF%D1%83%D0%B2%D0%B0%D1%9A%D0%B5%D1%82%D0%BE-%D0%BD%D0%B0-%D0%B2%D0%B0%D1%88%D0%B8%D0%BE%D1%82-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB">Залепувањето на вашиот терминал</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%D1%82%D0%B0-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%81%D0%BA%D0%B8-%D0%BA%D0%BB%D0%B8%D0%BF%D0%B1%D0%BE%D1%80%D0%B4">Поставката „Системски клипборд“</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D0%B1%D0%B5%D0%BB%D0%B5%D1%88%D0%BA%D0%B8-%D0%B7%D0%B0-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B5">Белешки за терминалите</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D0%B1%D0%B5%D0%B7-%D0%B0%D0%BB%D0%B0%D1%82%D0%BA%D0%B0-%D0%B7%D0%B0-%D0%BA%D0%BB%D0%B8%D0%BF%D0%B1%D0%BE%D1%80%D0%B4">Без алатка за клипборд</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D0%BD%D0%B0-%D0%BE%D0%B4%D0%B4%D0%B0%D0%BB%D0%B5%D1%87%D0%B5%D0%BD-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80-%D0%BF%D1%80%D0%B5%D0%BA%D1%83-ssh">На оддалечен сервер преку ssh</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D0%BE%D1%82%D1%81%D1%82%D1%80%D0%B0%D0%BD%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B8">Отстранување проблеми</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%D0%BC%D0%B5%D0%BD%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D1%82%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%B8%D1%82%D0%B5">Менување на тастерите</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Поставки</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Тастери и бои</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="user-menu.html">Корисничкото мени и придружувањата на датотеки</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Алатки</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="calculator.html">Калкулаторот</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="utilities.html">Алатки</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="game.html">Играта</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="help.html">Помош за помошта</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="mk" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Копирање и залепување во Navigator</h1>
+<article>
+<p>Копирањето и залепувањето во програма во терминал е помалку едноставно отколку што изгледа. Navigator нема свој
+прозорец, па не може директно да разговара со клипбордот на вашата работна површина како што може графички уредувач.
+Има два начина да стигне до него:</p>
+<ul>
+<li><strong>Мала алатка за клипборд</strong> инсталирана на вашиот компјутер (<code>xclip</code> или <code>xsel</code> на X11, <code>wl-clipboard</code> на Wayland).
+Navigator ѝ го предава текстот на алатката, а таа го става на клипбордот. Ова е сигурниот начин.</li>
+<li><strong>Вашиот терминал.</strong> Navigator може да побара од терминалот да стави текст на клипбордот, или да го прочита назад.
+Некои терминали го прават тоа, некои прво ве прашуваат, а некои барањето воопшто го игнорираат.</li>
+</ul>
+<p>Освен тоа, терминалите задржуваат некои тастери за себе, па тастер што копира во еден терминал може никогаш да не
+стигне до Navigator во друг. Овој водич објаснува што работи каде и како да го наместите сè да работи без проблем.</p>
+<h2 id="брз-почеток">Брз почеток<a class="anchor" href="#%D0%B1%D1%80%D0%B7-%D0%BF%D0%BE%D1%87%D0%B5%D1%82%D0%BE%D0%BA" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Инсталирајте алатка за клипборд.</strong> Дознајте каков вид сесија на работна површина користите:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Потоа инсталирајте ја алатката за неа:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Сесија</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> работи исто како <code>xclip</code>; потребна ви е само една од нив.</p>
+</li>
+<li>
+<p><strong>Во уредувачот користете Ctrl+C, Ctrl+X и Ctrl+V.</strong> Работат во секој досега испробан терминал.</p>
+</li>
+<li>
+<p><strong>Ако користите Ghostty</strong>, додајте ги овие редови во <code>~/.config/ghostty/config</code> (или <code>config.ghostty</code>) и
+рестартирајте го Ghostty:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>Тоа е сè што им треба на повеќето луѓе. Остатокот од овој водич се детали зад тоа. Го користите Navigator на сервер
+преку ssh? Видете <a href="#%D0%BD%D0%B0-%D0%BE%D0%B4%D0%B4%D0%B0%D0%BB%D0%B5%D1%87%D0%B5%D0%BD-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80-%D0%BF%D1%80%D0%B5%D0%BA%D1%83-ssh">На оддалечен сервер преку ssh</a>.</p>
+<h2 id="тастери">Тастери<a class="anchor" href="#%D1%82%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%B8" aria-hidden="true">§</a></h2>
+<p>Тастерите зависат од тоа каде сте во Navigator.</p>
+<h3 id="во-уредувачот-f4">Во уредувачот (F4)<a class="anchor" href="#%D0%B2%D0%BE-%D1%83%D1%80%D0%B5%D0%B4%D1%83%D0%B2%D0%B0%D1%87%D0%BE%D1%82-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>За да</th>
+<th>Притиснете</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Копирате</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins или Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Исечете</td>
+<td><strong>Ctrl+X</strong>, Shift+Del или Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Залепите</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins или Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>Го избришете означениот блок без копирање</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Сите четири се и на врвот на менито <strong>Уредувач</strong> (на лентата со менија додека е активен уредувач).</p>
+<p>Копирај и Исечи работат на означениот блок. За да означите блок, држете Shift додека го движите курсорот, или влечете
+со глувчето.</p>
+<p>Има три збира тастери затоа што ниту еден не работи насекаде:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> се оригиналните тастери на DOS Navigator. Некои терминали ги задржуваат
+Ctrl+Ins и Shift+Ins за себе (видете <a href="#%D0%B1%D0%B5%D0%BB%D0%B5%D1%88%D0%BA%D0%B8-%D0%B7%D0%B0-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B5">Белешки за терминалите</a>).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> се тастерите што ги користи секоја друга програма.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> се резервен збир, во случај вашиот терминал или работна површина да ги
+зема другите два.</li>
+</ul>
+<blockquote>
+<p><strong>Доаѓате од DOS Navigator?</strong> Неговиот уредувач ги користеше Ctrl+C, Ctrl+X и Ctrl+V за Page Down, курсор надолу и
+префрлање вметнување/пребришување (тастерите на WordStar). Navigator наместо тоа ги користи за клипбордот. PgDn,
+Down и Ins сè уште ги вршат тие работи. Ни другите тастери на WordStar (Ctrl+K…, Ctrl+Q…, Ctrl+E, Ctrl+S и така
+натаму) не се врзани стандардно; вчитајте <code>keybindings_wordstar.ini</code> од Опции &gt; Конфигурација &gt; Кратенки на
+тастатурата &gt; Вчитај за да ги вратите, или <code>keybindings_dn151.ini</code> за да ги добиете и Ctrl+C/X/V на DN.</p>
+</blockquote>
+<h3 id="во-линиите-за-внес-на-дијалозите-и-на-командната-линија">Во линиите за внес на дијалозите и на командната линија<a class="anchor" href="#%D0%B2%D0%BE-%D0%BB%D0%B8%D0%BD%D0%B8%D0%B8%D1%82%D0%B5-%D0%B7%D0%B0-%D0%B2%D0%BD%D0%B5%D1%81-%D0%BD%D0%B0-%D0%B4%D0%B8%D1%98%D0%B0%D0%BB%D0%BE%D0%B7%D0%B8%D1%82%D0%B5-%D0%B8-%D0%BD%D0%B0-%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%BD%D0%B0%D1%82%D0%B0-%D0%BB%D0%B8%D0%BD%D0%B8%D1%98%D0%B0" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>За да</th>
+<th>Притиснете</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Копирате</td>
+<td>Ctrl+Ins: го копира изборот, или целиот ред ако ништо не е избрано. Ctrl+C копира избор.</td>
+</tr>
+<tr>
+<td>Исечете</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Залепите</td>
+<td>Shift+Ins или Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>За да изберете текст во линија, држете Shift и движете го курсорот, или влечете со глувчето.</p>
+<p>На командната линија под панелите, <strong>Ctrl+E и Ctrl+X одат наназад и нанапред низ историјата на командите</strong>, па
+Ctrl+X таму не сече.</p>
+<h3 id="во-конзолата-ctrlo">Во конзолата (Ctrl+O)<a class="anchor" href="#%D0%B2%D0%BE-%D0%BA%D0%BE%D0%BD%D0%B7%D0%BE%D0%BB%D0%B0%D1%82%D0%B0-ctrlo" aria-hidden="true">§</a></h3>
+<p>Изберете текст со влечење на глувчето, или со двоен клик на збор. Потоа:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>За да</th>
+<th>Притиснете</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Копирате</td>
+<td>Ctrl+Ins, или Ctrl+C кога не работи програма</td>
+</tr>
+<tr>
+<td>Залепите</td>
+<td>Тастерот за залепување на вашиот терминал (обично Ctrl+Shift+V), или среден клик</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Кога во конзолата работи програма, Ctrl+C оди до таа програма (обично за да ја запре), како што и очекувате.
+Текстот што го залепувате оди исто така до програмата што работи.</p>
+<h3 id="други-начини-за-копирање">Други начини за копирање<a class="anchor" href="#%D0%B4%D1%80%D1%83%D0%B3%D0%B8-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D0%B8-%D0%B7%D0%B0-%D0%BA%D0%BE%D0%BF%D0%B8%D1%80%D0%B0%D1%9A%D0%B5" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Калкулатор</strong>: копчето <em>Копирај</em> (Classic) и <em>Калкулатор &gt; Копирај</em> (секој приказ) го ставаат резултатот на
+клипбордот.</li>
+<li><strong>Фаќање на екранот</strong> (Alt+Shift+Ins): поместете и променете ја големината на површината со стрелките и
+Shift+стрелките, потоа притиснете Enter за да се копира тој дел од екранот како текст -- или извлечете ја
+површината со глувчето, и се копира кога ќе го пуштите. Esc или десен клик излегува без копирање.</li>
+<li><strong>Збир на колона</strong> (Alt+Ins во уредувачот, со вклучени вертикални блокови): ги собира броевите во означената
+колона и го става збирот на клипбордот.</li>
+</ul>
+<h2 id="глувчето-и-примарниот-избор">Глувчето и примарниот избор<a class="anchor" href="#%D0%B3%D0%BB%D1%83%D0%B2%D1%87%D0%B5%D1%82%D0%BE-%D0%B8-%D0%BF%D1%80%D0%B8%D0%BC%D0%B0%D1%80%D0%BD%D0%B8%D0%BE%D1%82-%D0%B8%D0%B7%D0%B1%D0%BE%D1%80" aria-hidden="true">§</a></h2>
+<p>На Linux всушност има два клипборда:</p>
+<ul>
+<li><strong>клипбордот</strong>, што се полни со Копирај, а се чита со Залепи;</li>
+<li><strong>примарниот избор</strong>, што се полни само со избирање текст, а се залепува со средното копче на глувчето.</li>
+</ul>
+<p>Navigator ја следи истата конвенција. Кога влечете врз текст во уредувачот, конзолата или линија за внес, тој станува
+примарен избор, а <strong>среден клик</strong> го залепува примарниот избор. <strong>Двоен клик</strong> избира збор.</p>
+<p>Бидејќи Navigator го користи глувчето сам, изборот со глувче на вашиот терминал е недостапен додека Navigator работи.
+За сепак да го користите (за да изберете текст на начинот на терминалот, или да стигнете до неговото мени на десен
+клик), <strong>држете Shift</strong> додека влечете или кликате. Тоа работи во повеќето терминали.</p>
+<h2 id="залепувањето-на-вашиот-терминал">Залепувањето на вашиот терминал<a class="anchor" href="#%D0%B7%D0%B0%D0%BB%D0%B5%D0%BF%D1%83%D0%B2%D0%B0%D1%9A%D0%B5%D1%82%D0%BE-%D0%BD%D0%B0-%D0%B2%D0%B0%D1%88%D0%B8%D0%BE%D1%82-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB" aria-hidden="true">§</a></h2>
+<p>Вашиот терминал си има свој тастер за залепување, обично <strong>Ctrl+Shift+V</strong>, и ставка Paste во својот мени. Тоа
+залепување го врши терминалот: го впишува клипбордот на работната површина во Navigator како да сте го напишале вие.
+Работи без оглед на поставките на Navigator и дали е инсталирана алатка за клипборд.</p>
+<p>Затоа залепувањето текст копиран во друга програма може да работи одлично додека копирањето <em>надвор од</em> Navigator не
+работи: првата насока е работа на терминалот, втората на Navigator.</p>
+<h2 id="поставката-системски-клипборд">Поставката „Системски клипборд“<a class="anchor" href="#%D0%BF%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%D1%82%D0%B0-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%81%D0%BA%D0%B8-%D0%BA%D0%BB%D0%B8%D0%BF%D0%B1%D0%BE%D1%80%D0%B4" aria-hidden="true">§</a></h2>
+<p><strong>Опции &gt; Конфигурација &gt; Поставки на системот &gt; Системски клипборд</strong></p>
+<ul>
+<li><strong>Вклучено</strong> (стандардно): Копирај го става текстот на клипбордот на вашата работна површина, за да можат другите
+програми да го залепат, а Залепи го чита клипбордот на работната површина.</li>
+<li><strong>Исклучено</strong>: Navigator чува свој приватен клипборд, како што правеше DOS Navigator. Ништо што ќе го копирате не
+излегува од Navigator. Залепувањето на вашиот терминал (Ctrl+Shift+V) сè уште внесува што и да држи клипбордот на
+работната површина.</li>
+</ul>
+<p>Navigator секогаш чува своја копија од последното што сте го копирале, како и да е ова поставено.</p>
+<h2 id="белешки-за-терминалите">Белешки за терминалите<a class="anchor" href="#%D0%B1%D0%B5%D0%BB%D0%B5%D1%88%D0%BA%D0%B8-%D0%B7%D0%B0-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B5" aria-hidden="true">§</a></h2>
+<p>Некои терминали задржуваат тастери за себе пред Navigator воопшто да ги види, а се разликуваат и по тоа дали
+дозволуваат програма да го користи клипбордот.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Терминал</th>
+<th>Што зема за себе</th>
+<th>Дозволува Navigator да го користи клипбордот</th>
+<th>Што да направите</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Копирање: да. Залепување: прво ве прашува</td>
+<td>Одврзете ги тастерите (подолу)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (не може да се смени)</td>
+<td>Не</td>
+<td>Инсталирајте алатка за клипборд; користете Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm и другите терминали на JetBrains</strong></td>
+<td>–</td>
+<td>Не</td>
+<td>Инсталирајте алатка за клипборд</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Стандардно Ghostty го користи <strong>Ctrl+Ins</strong> за да го копира својот избор и <strong>Shift+Ins</strong> за да го залепи примарниот
+избор, па тие тастери никогаш не стигнуваат до Navigator. Користи и Shift+PgUp, Shift+PgDn, Shift+Home и Shift+End
+за листање, што му требаат на уредувачот за означување текст. Додајте го ова во конфигурациската датотека на Ghostty и
+рестартирајте го Ghostty (затворете го секој прозорец; ново јазиче не е доволно):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>Во самиот Ghostty сè уште можете да копирате и залепувате со Ctrl+Shift+C и Ctrl+Shift+V.</p>
+<p>Ghostty бара дозвола пред програма да смее да го <em>чита</em> клипбордот. Ако немате инсталирано алатка за клипборд,
+Navigator не го чека вашиот одговор и залепува своја последна копија. За да му дозволите на Navigator да го чита
+клипбордот без прашање, додајте:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>За да видите кои тастери ги врзува Ghostty, извршете <code>ghostty +list-keybinds --default</code>.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>Овие терминали се сите изградени на истата библиотека (VTE), која сама ги обработува <strong>Ctrl+Ins</strong> (копирање) и
+<strong>Shift+Ins</strong> (залепување на примарниот избор). Нема поставка за да се вратат овие тастери, па користете
+<strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> (или Ctrl+Alt+C / X / V) наместо нив.</p>
+<p>Тие ги игнорираат и барањата на програмата да го користи клипбордот, па <strong>алатка за клипборд е задолжителна</strong> за
+копирање надвор од Navigator.</p>
+<p>Во <strong>xfce4-terminal</strong>, отворете и <em>Edit &gt; Preferences &gt; Advanced</em> и вклучете <strong>Disable all menu access keys</strong> и
+<strong>Disable menu shortcut key</strong>. Инаку терминалот ги отвора своите менија на Alt+E, Alt+F, Alt+V, Alt+T, Alt+B, Alt+H
+и F10, што ги користи Navigator. Ова нема врска со клипбордот, но е следното на што би налетале.</p>
+<h3 id="pycharm-и-другите-ide-на-jetbrains">PyCharm и другите IDE на JetBrains<a class="anchor" href="#pycharm-%D0%B8-%D0%B4%D1%80%D1%83%D0%B3%D0%B8%D1%82%D0%B5-ide-%D0%BD%D0%B0-jetbrains" aria-hidden="true">§</a></h3>
+<p>Вградениот терминал ги игнорира барањата на програмата да го користи клипбордот, па инсталирајте алатка за
+клипборд. Со исклучен <em>Системски клипборд</em>, копирањето и залепувањето во Navigator работат и без неа.</p>
+<h2 id="без-алатка-за-клипборд">Без алатка за клипборд<a class="anchor" href="#%D0%B1%D0%B5%D0%B7-%D0%B0%D0%BB%D0%B0%D1%82%D0%BA%D0%B0-%D0%B7%D0%B0-%D0%BA%D0%BB%D0%B8%D0%BF%D0%B1%D0%BE%D1%80%D0%B4" aria-hidden="true">§</a></h2>
+<p>Navigator сепак работи и без инсталирана алатка за клипборд:</p>
+<ul>
+<li>Копирањето и залепувањето <strong>во Navigator</strong> работат. Кога клипбордот на работната површина не може да се прочита,
+Navigator ја залепува својата последна копија. Првиот пат кога ќе се случи тоа, порака предлага да се инсталира
+алатка за клипборд.</li>
+<li>Копирањето <strong>надвор од Navigator</strong> во други програми работи само ако вашиот терминал го прифаќа барањето (Ghostty
+го прифаќа; xfce4-terminal, GNOME Terminal и PyCharm не).</li>
+<li>Залепувањето <strong>во Navigator</strong> од други програми секогаш работи со тастерот за залепување на вашиот терминал
+(Ctrl+Shift+V).</li>
+</ul>
+<p>Проблемот е што Залепи на Navigator тогаш може да го залепи она што <em>последен пат сте го копирале во Navigator</em>, а
+не она што оттогаш сте го копирале во друга програма.</p>
+<h2 id="на-оддалечен-сервер-преку-ssh">На оддалечен сервер преку ssh<a class="anchor" href="#%D0%BD%D0%B0-%D0%BE%D0%B4%D0%B4%D0%B0%D0%BB%D0%B5%D1%87%D0%B5%D0%BD-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80-%D0%BF%D1%80%D0%B5%D0%BA%D1%83-ssh" aria-hidden="true">§</a></h2>
+<p>Кога го извршувате Navigator на друга машина преку ssh, Navigator работи <em>таму</em>, но клипбордот што го сакате е на
+<em>вашиот</em> компјутер. Алатка за клипборд на серверот не може сама да помогне: серверот нема работна површина, па <code>xclip</code>
+таму нема каде да го стави текстот. Има три начини да се премости јазот, а можете да користите повеќе од еден.</p>
+<p><strong>Копирањето и залепувањето во Navigator секогаш работи</strong>, што и да поставите. Кога до клипбордот на вашиот компјутер
+не може да се стигне, Navigator ја залепува својата последна копија.</p>
+<h3 id="залепување-внатре-тастерот-за-залепување-на-вашиот-терминал">Залепување внатре: тастерот за залепување на вашиот терминал<a class="anchor" href="#%D0%B7%D0%B0%D0%BB%D0%B5%D0%BF%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%B2%D0%BD%D0%B0%D1%82%D1%80%D0%B5-%D1%82%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%BE%D1%82-%D0%B7%D0%B0-%D0%B7%D0%B0%D0%BB%D0%B5%D0%BF%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D0%B2%D0%B0%D1%88%D0%B8%D0%BE%D1%82-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB" aria-hidden="true">§</a></h3>
+<p>Залепувањето на вашиот терминал (обично <strong>Ctrl+Shift+V</strong>, или неговото мени) го впишува вашиот локален клипборд во
+ssh сесијата. Не бара поставување и е најбрзиот начин да внесете текст од вашиот компјутер, бидејќи ништо не мора да
+патува назад за да го земе. Тастерите за залепување на самиот Navigator се потребни само за текст што сте го копирале
+во Navigator.</p>
+<h3 id="копирање-надвор-вашиот-терминал-osc-52">Копирање надвор: вашиот терминал (OSC 52)<a class="anchor" href="#%D0%BA%D0%BE%D0%BF%D0%B8%D1%80%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0%D0%B4%D0%B2%D0%BE%D1%80-%D0%B2%D0%B0%D1%88%D0%B8%D0%BE%D1%82-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator бара од вашиот локален терминал да го стави копираниот текст на вашиот клипборд, со терминалска
+способност наречена OSC 52. Барањето патува низ ssh врската како секој друг излез, па не бара ништо на серверот. Дали
+работи зависи од вашиот <strong>локален</strong> терминал:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Терминал</th>
+<th>Копирање надвор</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Работи</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Работи (<code>clipboard_control</code> мора да дозволува <code>write-clipboard</code>, како што стандардно дозволува)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Работи (<code>osc52</code> во <code>[terminal]</code> не смее да биде <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>Не е поддржано; користете препраќање на X11 (подолу)</td>
+</tr>
+<tr>
+<td>PyCharm и другите терминали на JetBrains</td>
+<td>Не е поддржано</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>За да го испробате вашиот терминал без Navigator, извршете го ова на серверот, па залепете на вашиот компјутер:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>Ако <code>hello</code> пристигне, работи и копирањето надвор од Navigator. Ако не, вашиот терминал го игнорира OSC 52.</p>
+<p>OSC 52 може и да го <em>чита</em> клипбордот, но повеќето терминали одбиваат или прво прашуваат, па за залепување внатре
+користете го тастерот за залепување на терминалот.</p>
+<h3 id="во-двете-насоки-препраќање-на-x11">Во двете насоки: препраќање на X11<a class="anchor" href="#%D0%B2%D0%BE-%D0%B4%D0%B2%D0%B5%D1%82%D0%B5-%D0%BD%D0%B0%D1%81%D0%BE%D0%BA%D0%B8-%D0%BF%D1%80%D0%B5%D0%BF%D1%80%D0%B0%D1%9C%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-x11" aria-hidden="true">§</a></h3>
+<p>ssh може да носи X11 врски од серверот назад до вашиот компјутер. Тогаш серверот добива <code>DISPLAY</code> што води до вашата
+работна површина, а алатката за клипборд на Navigator на серверот стигнува до <strong>вашиот</strong> клипборд, за копирање и за
+залепување, што и да поддржува вашиот терминал.</p>
+<p>Ви треба:</p>
+<ul>
+<li><strong>На вашиот компјутер</strong>: X сервер. Секоја работна површина на X11 има еден; на Wayland ја работи XWayland и го дели
+клипбордот со програмите на Wayland.</li>
+<li><strong>На серверот</strong>: <code>xclip</code> (или <code>xsel</code>) и <code>xauth</code> (<code>sudo apt install xclip xauth</code>, или <code>sudo dnf install xclip xorg-x11-xauth</code>), и <code>X11Forwarding yes</code> во <code>/etc/ssh/sshd_config</code>, што повеќето дистрибуции веќе го поставуваат.
+Проверете со <code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>Потоа поврзете се со <strong><code>-Y</code></strong>:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>Првиот пат може да видите <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>. Тоа е безопасно: <code>xauth</code> ја
+создава датотеката и пораката не се враќа. За да проверите дали работи:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>Стартувајте го Navigator од истата сесија, со вклучен <em>Системски клипборд</em>. За да се препраќа X11 секој пат кога
+се поврзувате со тој сервер, додајте го ова во <code>~/.ssh/config</code> на вашиот компјутер:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>Работи што треба да ги знаете:</p>
+<ul>
+<li><strong>Безбедност.</strong> <code>-Y</code> му верува на серверот со вашата X сесија: програма на него, или секој со root таму, може да ги
+чита вашите притисоци на тастери, вашиот екран и вашиот клипборд додека сте поврзани. Користете го само со сервери
+на кои им верувате. Обичното <code>-X</code> го ограничува серверот, но ограничувањето може да го спречи и <code>xclip</code> да го чита
+вашиот клипборд, па залепувањето може да не работи.</li>
+<li><strong>Залепувањето има кратко одложување.</strong> Секое залепување во Navigator стартува <code>xclip</code> на серверот, што го зема
+вашиот клипборд преку мрежата. Неколку стотини милисекунди е нормално преку интернет. Тастерот за залепување на
+вашиот терминал го избегнува патувањето. Ако земањето трае подолго од 2 секунди, Navigator се откажува и ја
+залепува својата последна копија.</li>
+<li><strong>Копија може да исчезне кога ќе се исклучите.</strong> <code>xclip</code> продолжува да го служи копираниот текст од серверот, па
+залепете го некаде на вашиот компјутер пред да се одјавите ако ви треба потоа.</li>
+</ul>
+<h3 id="во-tmux-или-screen">Во tmux или screen<a class="anchor" href="#%D0%B2%D0%BE-tmux-%D0%B8%D0%BB%D0%B8-screen" aria-hidden="true">§</a></h3>
+<p>Во <strong>tmux</strong>, дозволете му на tmux да ги проследува барањата за копирање OSC 52 до вашиот терминал, додавајќи го
+ова во <code>~/.tmux.conf</code>:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>Препраќањето на X11 работи во tmux сè додека сесијата на tmux била стартувана од ssh сесија со препраќање. Сесија
+создадена порано, или повторно прикачена од нова врска, го задржува старото <code>DISPLAY</code>. Извршете таму <code>export DISPLAY=...</code> со новата вредност, или стартувајте го Navigator во нов прозорец на tmux.</p>
+<p>Ако терминалот испечати ѓубре кога копирате, можете да го исклучите патот преку терминалот со стартување на Navigator
+со <code>NAVKIT_CLIPBOARD=off nav</code>.</p>
+<h2 id="отстранување-проблеми">Отстранување проблеми<a class="anchor" href="#%D0%BE%D1%82%D1%81%D1%82%D1%80%D0%B0%D0%BD%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B8" aria-hidden="true">§</a></h2>
+<p><strong>Копирањето не прави ништо, или текстот не стигнува до други програми.</strong>
+Не е инсталирана алатка за клипборд, а вашиот терминал го игнорира барањето на Navigator. Инсталирајте <code>xclip</code> или
+<code>wl-clipboard</code> (видете <a href="#%D0%B1%D1%80%D0%B7-%D0%BF%D0%BE%D1%87%D0%B5%D1%82%D0%BE%D0%BA">Брз почеток</a>).</p>
+<p><strong>Залепувањето залепува стар текст, не она што штотуку го копирав во друга програма.</strong>
+Navigator не можеше да го прочита клипбордот на работната површина и ја употреби својата последна копија.
+Инсталирајте алатка за клипборд. Во Ghostty можете да поставите и <code>clipboard-read = allow</code>. Дотогаш користете го
+тастерот за залепување на вашиот терминал (Ctrl+Shift+V).</p>
+<p><strong>Shift+Ins залепува нешто различно од Ctrl+V.</strong>
+Вашиот терминал го фати Shift+Ins и го залепи <em>примарниот избор</em> (последниот текст што сте го истакнале насекаде)
+наместо клипбордот. Во Ghostty, одврзете го како што е прикажано погоре. Во xfce4-terminal и GNOME Terminal користете
+Ctrl+V.</p>
+<p><strong>Тастерот воопшто не прави ништо.</strong>
+Вашиот терминал или работна површина веројатно го задржува тој тастер. Од извор на Navigator можете да видите што
+всушност пристигнува:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Притиснете го тастерот. Ако ништо не се испечати, терминалот го задржал. Притиснете <code>q</code> двапати за да излезете.
+Користете некој друг од тастерите наведени погоре, или врзете свој (следниот дел).</p>
+<p><strong>Преку ssh, копираниот текст никогаш не стигнува до мојот компјутер.</strong>
+Серверот нема работна површина, а вашиот локален терминал го игнорира OSC 52. Користете препраќање на X11 (<code>ssh -Y</code>),
+или терминал што го поддржува OSC 52; видете <a href="#%D0%BD%D0%B0-%D0%BE%D0%B4%D0%B4%D0%B0%D0%BB%D0%B5%D1%87%D0%B5%D0%BD-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80-%D0%BF%D1%80%D0%B5%D0%BA%D1%83-ssh">На оддалечен сервер преку ssh</a>.</p>
+<p><strong>Преку ssh, залепувањето трае малку.</strong>
+Со препраќање на X11, секое залепување го зема вашиот клипборд преку мрежата. Користете го тастерот за залепување на
+вашиот терминал (Ctrl+Shift+V) за текст од вашиот компјутер; не му треба патувањето.</p>
+<p><strong>Работи во еден терминал, а во друг не.</strong>
+Тоа е очекувано. Проверете го тој терминал во <a href="#%D0%B1%D0%B5%D0%BB%D0%B5%D1%88%D0%BA%D0%B8-%D0%B7%D0%B0-%D1%82%D0%B5%D1%80%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B5">Белешки за терминалите</a>.</p>
+<h2 id="менување-на-тастерите">Менување на тастерите<a class="anchor" href="#%D0%BC%D0%B5%D0%BD%D1%83%D0%B2%D0%B0%D1%9A%D0%B5-%D0%BD%D0%B0-%D1%82%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%B8%D1%82%D0%B5" aria-hidden="true">§</a></h2>
+<p>Секој тастер е ваш за менување во <strong>Опции &gt; Конфигурација &gt; Кратенки на тастатурата</strong>, или во
+<code>~/.config/navigator/keybindings.ini</code>. Една команда може да има неколку тастери, одвоени со запирки:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>Тастер може да припаѓа само на една команда на исто место. За да му го дадете Ctrl+C на нешто друго во уредувачот,
+прво одземете му го од <code>clipboard_copy</code>.</p>
+<p>Navigator ја пишува датотеката со сите свои стандарди кога првпат ќе се стартува и го задржува она што е напишано
+таму. Ако вашата датотека е постара од промена на стандардите, ги задржува вашите стари тастери. Изберете ја
+командата во дијалогот Кратенки на тастатурата и притиснете <strong>Стандардно</strong> за да ги земете новите.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Помош</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Инсталација</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>Претходна</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Следна</a>
+</footer>
+</body>
+</html>

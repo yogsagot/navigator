@@ -1,0 +1,635 @@
+<!doctype html>
+<html lang="fi" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kopiointi ja liittäminen Navigatorissa - Navigator</title>
+<meta name="description" content="Kopioiminen ja liittäminen päätteessä toimivassa ohjelmassa on vaikeampaa kuin miltä se näyttää. Navigatorilla ei ole omaa ikkunaa, joten se ei voi puhua työpöytäsi leikepöydälle suoraan, kuten...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Kopiointi ja liittäminen Navigatorissa</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">S</span>isältö</a>
+    <a href="../install/index.html"><span class="hot">A</span>sennus</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">K</span>ieli</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="clipboard.html" lang="fi" aria-current="true">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">K</span>irjasin</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Järjestelmän tasalevyinen kirjasin</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Sisältö</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Sisältö">
+    <div class="frame">
+      <p class="caption">Sisältö</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Navigatorin ohje</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Tiedostot ja hakemistot</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Paneelit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Tiedostotoiminnot</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Arkistot</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Vertailu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Hakemistopuut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Muut paikat kuin levy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Työskentely rootina</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Yhteydet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Kirjanmerkit</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Tiedostojen katselu ja muokkaus</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Katselin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Muokkain</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Makrot</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Navigatorin käyttö</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Komentorivi ja konsoli</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Navigatorin käynnistys</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Ikkunat</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Valintaikkunat</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Kopioi ja liitä</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#pikaopas">Pikaopas</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#n%C3%A4pp%C3%A4imet">Näppäimet</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#hiiri-ja-ensisijainen-valinta">Hiiri ja ensisijainen valinta</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#p%C3%A4%C3%A4tteesi-oma-liitt%C3%A4minen">Päätteesi oma liittäminen</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#asetus-j%C3%A4rjestelm%C3%A4n-leikep%C3%B6yt%C3%A4">Asetus ”Järjestelmän leikepöytä”</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#p%C3%A4%C3%A4tteiden-huomautuksia">Päätteiden huomautuksia</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#ilman-leikep%C3%B6yt%C3%A4ty%C3%B6kalua">Ilman leikepöytätyökalua</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#et%C3%A4palvelimella-sshn-yli">Etäpalvelimella ssh:n yli</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#vianetsint%C3%A4">Vianetsintä</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#n%C3%A4pp%C3%A4inten-muuttaminen">Näppäinten muuttaminen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Asetukset</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Näppäimet ja värit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="user-menu.html">Käyttäjävalikko ja tiedostoliitokset</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Työkalut</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="calculator.html">Laskin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="utilities.html">Työkalut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="game.html">Peli</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="help.html">Ohje ohjeesta</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="fi" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Kopiointi ja liittäminen Navigatorissa</h1>
+<article>
+<p>Kopioiminen ja liittäminen päätteessä toimivassa ohjelmassa on vaikeampaa kuin miltä se näyttää. Navigatorilla ei
+ole omaa ikkunaa, joten se ei voi puhua työpöytäsi leikepöydälle suoraan, kuten graafinen muokkain. Siihen on kaksi
+tietä:</p>
+<ul>
+<li><strong>Pieni leikepöytätyökalu</strong>, joka on asennettu tietokoneellesi (<code>xclip</code> tai <code>xsel</code> X11:ssä, <code>wl-clipboard</code>
+Waylandissa). Navigator antaa tekstin työkalulle, ja työkalu panee sen leikepöydälle. Tämä on luotettava tapa.</li>
+<li><strong>Pääte.</strong> Navigator voi pyytää päätettä panemaan tekstin leikepöydälle tai lukemaan sen sieltä. Jotkin päätteet
+tekevät niin, jotkin kysyvät ensin sinulta, ja jotkin ohittavat pyynnön kokonaan.</li>
+</ul>
+<p>Lisäksi päätteet pitävät joitakin näppäimiä itsellään, joten näppäin, joka kopioi yhdessä päätteessä, ei ehkä
+koskaan tavoita Navigatoria toisessa. Tämä opas selittää, mikä toimii missäkin ja miten kaiken saa toimimaan.</p>
+<h2 id="pikaopas">Pikaopas<a class="anchor" href="#pikaopas" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Asenna leikepöytätyökalu.</strong> Selvitä ensin, millaista työpöytäistuntoa käytät:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Asenna sitten sille sopiva työkalu:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Istunto</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> toimii yhtä hyvin kuin <code>xclip</code>; tarvitset vain toisen niistä.</p>
+</li>
+<li>
+<p><strong>Käytä muokkaimessa näppäimiä Ctrl+C, Ctrl+X ja Ctrl+V.</strong> Ne toimivat kaikissa tähän mennessä kokeilluissa
+päätteissä.</p>
+</li>
+<li>
+<p><strong>Jos käytät Ghosttya</strong>, lisää nämä rivit tiedostoon <code>~/.config/ghostty/config</code> (tai <code>config.ghostty</code>) ja
+käynnistä Ghostty uudelleen:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>Useimmat eivät tarvitse muuta. Loppu tästä oppaasta on tämän taustatietoa. Käytätkö Navigatoria palvelimella ssh:n
+yli? Katso <a href="#et%C3%A4palvelimella-sshn-yli">Etäpalvelimella ssh:n yli</a>.</p>
+<h2 id="näppäimet">Näppäimet<a class="anchor" href="#n%C3%A4pp%C3%A4imet" aria-hidden="true">§</a></h2>
+<p>Näppäimet riippuvat siitä, missä kohtaa Navigatoria olet.</p>
+<h3 id="muokkaimessa-f4">Muokkaimessa (F4)<a class="anchor" href="#muokkaimessa-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Tehtävä</th>
+<th>Paina</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopioi</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins tai Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Leikkaa</td>
+<td><strong>Ctrl+X</strong>, Shift+Del tai Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Liitä</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins tai Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>Poista merkitty lohko kopioimatta sitä</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Kaikki neljä ovat myös <em>Muokkain</em>-valikon alussa (valikkorivillä, kun muokkain on aktiivinen).</p>
+<p>Kopioi ja Leikkaa toimivat merkityllä lohkolla. Lohkon merkitset pitämällä Shiftiä alhaalla kohdistinta siirtäessäsi
+tai vetämällä hiirellä.</p>
+<p>Näppäinjoukkoja on kolme, koska mikään yksittäinen joukko ei toimi kaikkialla:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> ovat alkuperäisen DOS Navigatorin näppäimet. Jotkin päätteet pitävät Ctrl+Insin
+ja Shift+Insin itsellään (katso <a href="#p%C3%A4%C3%A4tteiden-huomautuksia">Päätteiden huomautuksia</a>).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> ovat näppäimet, joita kaikki muut ohjelmat käyttävät.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> ovat varajoukko siltä varalta, että pääte tai työpöytä ottaa kaksi
+muuta.</li>
+</ul>
+<blockquote>
+<p><strong>Tuletko DOS Navigatorista?</strong> Sen muokkaimessa Ctrl+C, Ctrl+X ja Ctrl+V olivat Page Down, kohdistin alas ja
+lisäys-/korvaustilan vaihto (WordStar-näppäimet). Navigator käyttää niitä leikepöytään. PgDn, Down ja Ins tekevät
+yhä nuo tehtävät. Muitakaan WordStar-näppäimiä (Ctrl+K…, Ctrl+Q…, Ctrl+E, Ctrl+S ja niin edelleen) ei ole sidottu
+oletuksena; lataa <code>keybindings_wordstar.ini</code> kohdasta Valinnat &gt; Määritykset &gt; Näppäinsidokset &gt; Lataa saadaksesi
+ne takaisin, tai <code>keybindings_dn151.ini</code> saadaksesi myös DN:n Ctrl+C/X/V.</p>
+</blockquote>
+<h3 id="valintaikkunoiden-syöttöriveillä-ja-komentorivillä">Valintaikkunoiden syöttöriveillä ja komentorivillä<a class="anchor" href="#valintaikkunoiden-sy%C3%B6tt%C3%B6riveill%C3%A4-ja-komentorivill%C3%A4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Tehtävä</th>
+<th>Paina</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopioi</td>
+<td>Ctrl+Ins: kopioi valinnan tai koko rivin, jos mitään ei ole valittu. Ctrl+C kopioi valinnan.</td>
+</tr>
+<tr>
+<td>Leikkaa</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Liitä</td>
+<td>Shift+Ins tai Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Rivillä olevan tekstin valitset pitämällä Shiftiä alhaalla kohdistinta siirtäessäsi tai vetämällä hiirellä.</p>
+<p>Paneelien alla olevalla komentorivillä <strong>Ctrl+E ja Ctrl+X selaavat komentohistoriaa taaksepäin ja eteenpäin</strong>, joten
+Ctrl+X ei leikkaa siellä.</p>
+<h3 id="konsolissa-ctrlo">Konsolissa (Ctrl+O)<a class="anchor" href="#konsolissa-ctrlo" aria-hidden="true">§</a></h3>
+<p>Valitse teksti vetämällä hiirellä tai kaksoisnapsauta sanaa. Sen jälkeen:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Tehtävä</th>
+<th>Paina</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopioi</td>
+<td>Ctrl+Ins tai Ctrl+C, kun mikään ohjelma ei ole käynnissä</td>
+</tr>
+<tr>
+<td>Liitä</td>
+<td>Päätteesi oma liitysnäppäin (yleensä Ctrl+Shift+V) tai keskinapsautus</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Kun konsolissa on ohjelma käynnissä, Ctrl+C menee sille ohjelmalle (yleensä sen pysäyttämiseksi), kuten odottaisit.
+Myös liittämäsi teksti menee käynnissä olevalle ohjelmalle.</p>
+<h3 id="muita-tapoja-kopioida">Muita tapoja kopioida<a class="anchor" href="#muita-tapoja-kopioida" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Laskin</strong>: painike <em>Kopioi</em> (Classic) ja <em>Laskin &gt; Kopioi</em> (kaikki ulkoasut) panevat tuloksen leikepöydälle.</li>
+<li><strong>Näytön kaappaus</strong> (Alt+Shift+Ins): siirrä ja mitoita alue nuolilla ja Shift+nuolilla ja paina sitten Enter
+kopioidaksesi kyseisen osan näytöstä tekstinä -- tai vedä alue hiirellä, jolloin se kopioidaan, kun päästät irti.
+Esc tai oikea napsautus poistuu kopioimatta.</li>
+<li><strong>Sarakkeen summa</strong> (Alt+Ins muokkaimessa, kun pystylohkot ovat käytössä): laskee yhteen merkityn sarakkeen luvut
+ja panee summan leikepöydälle.</li>
+</ul>
+<h2 id="hiiri-ja-ensisijainen-valinta">Hiiri ja ensisijainen valinta<a class="anchor" href="#hiiri-ja-ensisijainen-valinta" aria-hidden="true">§</a></h2>
+<p>Linuxissa leikepöytiä on oikeastaan kaksi:</p>
+<ul>
+<li><strong>leikepöytä</strong>, jonka Kopioi täyttää ja jota Liitä lukee;</li>
+<li><strong>ensisijainen valinta</strong> (primary selection), jonka täyttää pelkkä tekstin valitseminen ja joka liitetään
+hiiren keskipainikkeella.</li>
+</ul>
+<p>Navigator noudattaa samaa käytäntöä. Kun vedät tekstin yli muokkaimessa, konsolissa tai syöttörivillä, siitä tulee
+ensisijainen valinta, ja <strong>keskinapsautus</strong> liittää ensisijaisen valinnan. <strong>Kaksoisnapsautus</strong> valitsee sanan.</p>
+<p>Koska Navigator käyttää itse hiirtä, päätteesi oma hiirivalinta ei ole käytettävissä Navigatorin ollessa käynnissä.
+Voit silti käyttää sitä (valitaksesi tekstin päätteen tapaan tai avataksesi sen oikean napsautuksen valikon)
+<strong>pitämällä Shiftiä alhaalla</strong> vetäessäsi tai napsauttaessasi. Se toimii useimmissa päätteissä.</p>
+<h2 id="päätteesi-oma-liittäminen">Päätteesi oma liittäminen<a class="anchor" href="#p%C3%A4%C3%A4tteesi-oma-liitt%C3%A4minen" aria-hidden="true">§</a></h2>
+<p>Päätteessäsi on oma liitysnäppäin, yleensä <strong>Ctrl+Shift+V</strong>, sekä Liitä-kohta sen valikossa. Sen liittämisen tekee
+pääte: se kirjoittaa työpöydän leikepöydän sisällön Navigatoriin ikään kuin olisit kirjoittanut sen itse. Se toimii
+Navigatorin asetuksista riippumatta ja siitä riippumatta, onko leikepöytätyökalu asennettu.</p>
+<p>Siksi toisessa ohjelmassa kopioidun tekstin liittäminen voi toimia moitteetta, vaikka kopioiminen Navigatorista
+<em>ulos</em> ei toimi: ensimmäinen suunta on päätteen tehtävä, jälkimmäinen Navigatorin.</p>
+<h2 id="asetus-järjestelmän-leikepöytä">Asetus ”Järjestelmän leikepöytä”<a class="anchor" href="#asetus-j%C3%A4rjestelm%C3%A4n-leikep%C3%B6yt%C3%A4" aria-hidden="true">§</a></h2>
+<p><strong>Valinnat &gt; Määritykset &gt; Järjestelmän asetukset &gt; Järjestelmän leikepöytä</strong></p>
+<ul>
+<li><strong>Päällä</strong> (oletus): Kopioi panee tekstin työpöydän leikepöydälle, jotta muut ohjelmat voivat liittää sen, ja
+Liitä lukee työpöydän leikepöydän.</li>
+<li><strong>Pois</strong>: Navigator pitää omaa yksityistä leikepöytäänsä, kuten DOS Navigator. Mikään kopioimasi ei poistu
+Navigatorista. Päätteesi oma liittäminen (Ctrl+Shift+V) tuo silti sisään sen, mitä työpöydän leikepöydällä on.</li>
+</ul>
+<p>Navigator pitää aina oman kopionsa viimeksi kopioimastasi riippumatta siitä, kumpi asetus on käytössä.</p>
+<h2 id="päätteiden-huomautuksia">Päätteiden huomautuksia<a class="anchor" href="#p%C3%A4%C3%A4tteiden-huomautuksia" aria-hidden="true">§</a></h2>
+<p>Jotkin päätteet pitävät näppäimiä itsellään ennen kuin Navigator näkee ne, ja ne eroavat siinä, sallivatko ne
+ohjelman käyttää leikepöytää.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Pääte</th>
+<th>Ottaa itselleen</th>
+<th>Sallii Navigatorin käyttää leikepöytää</th>
+<th>Mitä tehdä</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Kopiointi: kyllä. Liittäminen: kysyy ensin</td>
+<td>Vapauta näppäimet (alla)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (ei muutettavissa)</td>
+<td>Ei</td>
+<td>Asenna leikepöytätyökalu; käytä Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm ja muut JetBrainsin päätteet</strong></td>
+<td>–</td>
+<td>Ei</td>
+<td>Asenna leikepöytätyökalu</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Oletuksena Ghostty käyttää <strong>Ctrl+Insiä</strong> oman valintansa kopioimiseen ja <strong>Shift+Insiä</strong> ensisijaisen valinnan
+liittämiseen, joten nämä näppäimet eivät koskaan tavoita Navigatoria. Se käyttää myös Shift+PgUpia, Shift+PgDniä,
+Shift+Homea ja Shift+Endiä vierittämiseen, vaikka muokkain tarvitsee niitä tekstin merkitsemiseen. Lisää tämä
+Ghostty-asetustiedostoon ja käynnistä Ghostty uudelleen (sulje jokainen ikkuna; uusi välilehti ei riitä):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>Voit yhä kopioida ja liittää itse Ghostty-päätteessä näppäimillä Ctrl+Shift+C ja Ctrl+Shift+V.</p>
+<p>Ghostty kysyy lupaa, ennen kuin ohjelma saa <em>lukea</em> leikepöytää. Jos leikepöytätyökalua ei ole asennettu, Navigator
+ei odota vastaustasi vaan liittää oman viimeisen kopionsa. Jotta Navigator voi lukea leikepöydän kysymättä, lisää:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Näet, mitkä näppäimet Ghostty on sitonut, komennolla <code>ghostty +list-keybinds --default</code>.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>Nämä päätteet on kaikki rakennettu samalle kirjastolle (VTE), joka käsittelee <strong>Ctrl+Insin</strong> (kopioi) ja
+<strong>Shift+Insin</strong> (liitä ensisijainen valinta) itse. Näiden näppäinten antamiseen takaisin ei ole asetusta, joten
+käytä niiden sijaan näppäimiä <strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> (tai Ctrl+Alt+C / X / V).</p>
+<p>Ne myös ohittavat ohjelman pyynnöt käyttää leikepöytää, joten Navigatorista ulos kopioimiseen <strong>tarvitaan
+leikepöytätyökalu</strong>.</p>
+<p>Ota <strong>xfce4-terminalissa</strong> lisäksi avaamalla <em>Edit &gt; Preferences &gt; Advanced</em> käyttöön <strong>Disable all menu access
+keys</strong> ja <strong>Disable menu shortcut key</strong>. Muuten pääte avaa omia valikkojaan näppäimillä Alt+E, Alt+F, Alt+V, Alt+T,
+Alt+B, Alt+H ja F10, joita Navigator käyttää. Tällä ei ole mitään tekemistä leikepöydän kanssa, mutta se on seuraava
+asia, johon törmäisit.</p>
+<h3 id="pycharm-ja-muut-jetbrains-idet">PyCharm ja muut JetBrains-IDE:t<a class="anchor" href="#pycharm-ja-muut-jetbrains-idet" aria-hidden="true">§</a></h3>
+<p>Sisäänrakennettu pääte ohittaa ohjelman pyynnöt käyttää leikepöytää, joten asenna leikepöytätyökalu. Kun
+<em>Järjestelmän leikepöytä</em> on pois päältä, kopioiminen ja liittäminen Navigatorin sisällä toimii ilman sitä.</p>
+<h2 id="ilman-leikepöytätyökalua">Ilman leikepöytätyökalua<a class="anchor" href="#ilman-leikep%C3%B6yt%C3%A4ty%C3%B6kalua" aria-hidden="true">§</a></h2>
+<p>Navigator toimii ilman asennettua leikepöytätyökalua:</p>
+<ul>
+<li>Kopioiminen ja liittäminen <strong>Navigatorin sisällä</strong> toimivat. Kun työpöydän leikepöytää ei voi lukea, Navigator
+liittää oman viimeisen kopionsa. Ensimmäisellä kerralla viesti ehdottaa leikepöytätyökalun asentamista.</li>
+<li>Kopioiminen <strong>Navigatorista ulos</strong> muihin ohjelmiin toimii vain, jos pääte hyväksyy pyynnön (Ghostty hyväksyy;
+xfce4-terminal, GNOME Terminal ja PyCharm eivät).</li>
+<li>Liittäminen <strong>Navigatoriin</strong> muista ohjelmista toimii aina päätteesi omalla liitysnäppäimellä (Ctrl+Shift+V).</li>
+</ul>
+<p>Ongelma on, että Navigatorin Liitä voi silloin liittää sen, minkä <em>viimeksi kopioit Navigatorissa</em>, eikä sitä, minkä
+olet sen jälkeen kopioinut toisessa ohjelmassa.</p>
+<h2 id="etäpalvelimella-sshn-yli">Etäpalvelimella ssh:n yli<a class="anchor" href="#et%C3%A4palvelimella-sshn-yli" aria-hidden="true">§</a></h2>
+<p>Kun ajat Navigatoria toisella koneella ssh:n yli, Navigator toimii <em>siellä</em>, mutta haluamasi leikepöytä on <em>sinun</em>
+tietokoneellasi. Palvelimen leikepöytätyökalu ei yksin auta: palvelimella ei ole työpöytää, joten sen <code>xclip</code>illä ei
+ole minne panna tekstiä. Kuilun yli on kolme siltaa, ja voit käyttää useampaa kuin yhtä.</p>
+<p><strong>Kopioiminen ja liittäminen Navigatorin sisällä toimii aina</strong>, mitä tahansa asetatkin. Kun tietokoneesi leikepöytää
+ei voi tavoittaa, Navigator liittää oman viimeisen kopionsa.</p>
+<h3 id="liittäminen-sisään-päätteesi-liitysnäppäin">Liittäminen sisään: päätteesi liitysnäppäin<a class="anchor" href="#liitt%C3%A4minen-sis%C3%A4%C3%A4n-p%C3%A4%C3%A4tteesi-liitysn%C3%A4pp%C3%A4in" aria-hidden="true">§</a></h3>
+<p>Päätteesi oma liittäminen (yleensä <strong>Ctrl+Shift+V</strong> tai sen valikko) kirjoittaa paikallisen leikepöytäsi ssh-istuntoon.
+Se ei vaadi asetuksia ja on nopein tapa tuoda tekstiä tietokoneeltasi, koska mitään ei tarvitse kuljettaa takaisin
+noutamista varten. Navigatorin omia Liitä-näppäimiä tarvitaan vain Navigatorissa kopioidulle tekstille.</p>
+<h3 id="kopioiminen-ulos-pääte-osc-52">Kopioiminen ulos: pääte (OSC 52)<a class="anchor" href="#kopioiminen-ulos-p%C3%A4%C3%A4te-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator pyytää paikallista päätettäsi panemaan kopioidun tekstin leikepöydällesi päätteen ominaisuudella nimeltä
+OSC 52. Pyyntö kulkee ssh-yhteyttä pitkin kuten mikä tahansa muu tuloste, joten se ei vaadi mitään palvelimelta.
+Toimiiko se, riippuu <strong>paikallisesta</strong> päätteestäsi:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Pääte</th>
+<th>Kopiointi ulos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Toimii</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Toimii (<code>clipboard_control</code>in on sallittava <code>write-clipboard</code>, kuten se oletuksena sallii)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Toimii (<code>osc52</code> kohdassa <code>[terminal]</code> ei saa olla <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>Ei tuettu; käytä X11-välitystä (alla)</td>
+</tr>
+<tr>
+<td>PyCharm ja muut JetBrainsin päätteet</td>
+<td>Ei tuettu</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Päätteesi voit kokeilla ilman Navigatoria ajamalla tämän palvelimella ja liittämällä sitten tietokoneellasi:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>Jos <code>hello</code> saapuu perille, myös Navigatorista kopioiminen toimii. Jos ei, pääte ohittaa OSC 52:n.</p>
+<p>OSC 52 voi myös <em>lukea</em> leikepöytää, mutta useimmat päätteet kieltäytyvät tai kysyvät ensin, joten sisään
+liittämiseen kannattaa käyttää päätteen liitysnäppäintä.</p>
+<h3 id="molempiin-suuntiin-x11-välitys">Molempiin suuntiin: X11-välitys<a class="anchor" href="#molempiin-suuntiin-x11-v%C3%A4litys" aria-hidden="true">§</a></h3>
+<p>ssh voi kuljettaa X11-yhteyksiä palvelimelta takaisin tietokoneellesi. Palvelin saa silloin <code>DISPLAY</code>-arvon, joka
+johtaa työpöydällesi, ja Navigatorin leikepöytätyökalu palvelimella tavoittaa <strong>sinun</strong> leikepöytäsi sekä kopioimista
+että liittämistä varten, mitä pääte sitten tukeekin.</p>
+<p>Tarvitset:</p>
+<ul>
+<li><strong>Tietokoneellesi</strong>: X-palvelimen. Jokaisessa X11-työpöydässä on sellainen; Waylandissa XWayland hoitaa asian ja
+jakaa leikepöydän Wayland-ohjelmien kanssa.</li>
+<li><strong>Palvelimelle</strong>: <code>xclip</code> (tai <code>xsel</code>) ja <code>xauth</code> (<code>sudo apt install xclip xauth</code> tai <code>sudo dnf install xclip xorg-x11-xauth</code>) sekä <code>X11Forwarding yes</code> tiedostossa <code>/etc/ssh/sshd_config</code>, minkä useimmat jakelut jo
+asettavat. Tarkista komennolla <code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>Muodosta sitten yhteys valitsimella <strong><code>-Y</code></strong>:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>Ensimmäisellä kerralla saatat nähdä viestin <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>. Se on
+vaaraton: <code>xauth</code> luo tiedoston, eikä viesti palaa. Toimivuuden tarkistat näin:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>Käynnistä Navigator samasta istunnosta niin, että <em>Järjestelmän leikepöytä</em> on päällä. Jos haluat välittää X11:n
+joka kerta, kun otat yhteyden kyseiseen palvelimeen, lisää tämä tiedostoon <code>~/.ssh/config</code> omalla tietokoneellasi:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>Hyvä tietää:</p>
+<ul>
+<li><strong>Turvallisuus.</strong> <code>-Y</code> antaa palvelimelle luottamuksen X-istuntoosi: sen ohjelma tai kuka tahansa siellä
+pääkäyttäjänä voi lukea näppäinpainalluksesi, näyttösi ja leikepöytäsi yhteyden ollessa auki. Käytä sitä vain
+palvelimilla, joihin luotat. Pelkkä <code>-X</code> rajoittaa palvelinta, mutta rajoitus voi myös estää <code>xclip</code>iä lukemasta
+leikepöytääsi, jolloin liittäminen ei ehkä toimi.</li>
+<li><strong>Liittämisessä on pieni viive.</strong> Jokainen Navigatorin liittäminen käynnistää <code>xclip</code>in palvelimella, joka noutaa
+leikepöytäsi verkon yli. Muutama sata millisekuntia on normaalia internetin yli. Päätteesi liitysnäppäin välttää
+edestakaisen matkan. Jos noutaminen kestää yli 2 sekuntia, Navigator luovuttaa ja liittää oman viimeisen kopionsa.</li>
+<li><strong>Kopio voi kadota yhteyden katketessa.</strong> <code>xclip</code> tarjoaa kopioitua tekstiä palvelimelta, joten liitä se
+johonkin omalla tietokoneellasi ennen uloskirjautumista, jos tarvitset sen sen jälkeen.</li>
+</ul>
+<h3 id="tmuxissa-tai-screenissä">tmuxissa tai screenissä<a class="anchor" href="#tmuxissa-tai-screeniss%C3%A4" aria-hidden="true">§</a></h3>
+<p><strong>tmuxissa</strong> anna tmuxin välittää OSC 52 -kopiointipyynnöt päätteellesi lisäämällä tämä tiedostoon <code>~/.tmux.conf</code>:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>X11-välitys toimii tmuxissa, kunhan tmux-istunto on käynnistetty ssh-istunnosta, jossa välitys on päällä.
+Aiemmin luotu tai uudesta yhteydestä uudelleen liitetty istunto säilyttää vanhan <code>DISPLAY</code>-arvon. Aja siellä
+<code>export DISPLAY=...</code> uudella arvolla tai käynnistä Navigator uudessa tmux-ikkunassa.</p>
+<p>Jos pääte tulostaa roskaa kopioidessasi, voit kytkeä päätteen kautta kulkevan tien pois käynnistämällä Navigatorin
+komennolla <code>NAVKIT_CLIPBOARD=off nav</code>.</p>
+<h2 id="vianetsintä">Vianetsintä<a class="anchor" href="#vianetsint%C3%A4" aria-hidden="true">§</a></h2>
+<p><strong>Kopioi ei tee mitään, tai teksti ei saavu muihin ohjelmiin.</strong>
+Leikepöytätyökalua ei ole asennettu, ja pääte ohittaa Navigatorin pyynnön. Asenna <code>xclip</code> tai <code>wl-clipboard</code>
+(katso <a href="#pikaopas">Pikaopas</a>).</p>
+<p><strong>Liitä liittää vanhaa tekstiä, ei sitä, minkä juuri kopioin toisessa ohjelmassa.</strong>
+Navigator ei voinut lukea työpöydän leikepöytää ja käytti omaa viimeistä kopiotaan. Asenna leikepöytätyökalu.
+Ghosttyssa voit myös asettaa <code>clipboard-read = allow</code>. Siihen asti käytä päätteesi liitysnäppäintä (Ctrl+Shift+V).</p>
+<p><strong>Shift+Ins liittää eri asian kuin Ctrl+V.</strong>
+Pääte sieppasi Shift+Insin ja liitti <em>ensisijaisen valinnan</em> (viimeksi missä tahansa korostamasi tekstin)
+leikepöydän sijaan. Ghosttyssa vapauta näppäin yllä kuvatulla tavalla. xfce4-terminalissa ja GNOME Terminalissa
+käytä Ctrl+V:tä.</p>
+<p><strong>Näppäin ei tee mitään.</strong>
+Pääte tai työpöytä todennäköisesti pitää kyseisen näppäimen itsellään. Navigatorin lähdekoodikopiosta näet, mitä
+oikeasti saapuu:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Paina näppäintä. Jos mitään ei tulostu, pääte piti sen. Lopeta painamalla <code>q</code> kahdesti. Käytä jotakin muuta yllä
+lueteltua näppäintä tai sido oma (seuraava osa).</p>
+<p><strong>Ssh:n yli kopioitu teksti ei koskaan saavu tietokoneelleni.</strong>
+Palvelimella ei ole työpöytää, ja paikallinen pääte ohittaa OSC 52:n. Käytä X11-välitystä (<code>ssh -Y</code>) tai päätettä,
+joka tukee OSC 52:ta; katso <a href="#et%C3%A4palvelimella-sshn-yli">Etäpalvelimella ssh:n yli</a>.</p>
+<p><strong>Ssh:n yli liittäminen kestää hetken.</strong>
+X11-välityksellä jokainen liittäminen noutaa leikepöytäsi verkon yli. Käytä päätteesi liitysnäppäintä
+(Ctrl+Shift+V) tietokoneeltasi tulevalle tekstille; se ei tarvitse edestakaista matkaa.</p>
+<p><strong>Se toimii yhdessä päätteessä mutta ei toisessa.</strong>
+Se on odotettua. Tarkista kyseinen pääte kohdasta <a href="#p%C3%A4%C3%A4tteiden-huomautuksia">Päätteiden huomautuksia</a>.</p>
+<h2 id="näppäinten-muuttaminen">Näppäinten muuttaminen<a class="anchor" href="#n%C3%A4pp%C3%A4inten-muuttaminen" aria-hidden="true">§</a></h2>
+<p>Jokainen näppäin on sinun muutettavissasi kohdassa <strong>Valinnat &gt; Määritykset &gt; Näppäinsidokset</strong> tai tiedostossa
+<code>~/.config/navigator/keybindings.ini</code>. Komennolla voi olla useita näppäimiä pilkuilla erotettuina:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>Näppäin voi kuulua vain yhdelle komennolle samassa paikassa. Jos haluat antaa Ctrl+C:n muokkaimessa jollekin
+muulle, ota se ensin pois komennolta <code>clipboard_copy</code>.</p>
+<p>Navigator kirjoittaa tiedoston kaikkine oletuksineen, kun se käynnistyy ensimmäisen kerran, ja säilyttää sinne
+kirjoitetun. Jos tiedostosi on vanhempi kuin jokin oletusten muutos, se säilyttää vanhat näppäimesi. Valitse
+komento Näppäinsidokset-ikkunassa ja paina <strong>Oletus</strong> ottaaksesi uudet käyttöön.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Ohje</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Asennus</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>Edellinen</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Seuraava</a>
+</footer>
+</body>
+</html>

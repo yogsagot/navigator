@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="pl" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kopiowanie i wklejanie w programie Navigator - Navigator</title>
+<meta name="description" content="Kopiowanie i wklejanie w programie terminalowym jest mniej proste, niż się wydaje. Navigator nie ma własnego okna, więc nie może rozmawiać ze schowkiem pulpitu bezpośrednio, tak jak robi to edytor...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Kopiowanie i wklejanie w programie Navigator</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">S</span>pis treści</a>
+    <a href="../install/index.html"><span class="hot">I</span>nstalacja</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">J</span>ęzyk</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="clipboard.html" lang="pl" aria-current="true">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">C</span>zcionka</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Systemowa o stałej szerokości</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Spis treści</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Spis treści">
+    <div class="frame">
+      <p class="caption">Spis treści</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Pomoc programu Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Pliki i katalogi</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Panele</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Operacje na plikach</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Archiwa</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Porównywanie</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Drzewa katalogów</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Miejsca inne niż dysk</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Praca jako root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Połączenia</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Zakładki</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Przeglądanie i zmienianie plików</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Podgląd</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Edytor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Makra</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Praca z programem Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Wiersz poleceń i konsola</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Uruchamianie programu Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Okna</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Okna dialogowe</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Kopiowanie i wklejanie</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#szybki-start">Szybki start</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#klawisze">Klawisze</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#mysz-i-zaznaczenie-podstawowe">Mysz i zaznaczenie podstawowe</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#w%C5%82asne-wklejanie-terminala">Własne wklejanie terminala</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#ustawienie-schowek-systemowy">Ustawienie „Schowek systemowy”</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#uwagi-o-terminalach">Uwagi o terminalach</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#bez-narz%C4%99dzia-schowka">Bez narzędzia schowka</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#na-zdalnym-serwerze-przez-ssh">Na zdalnym serwerze przez ssh</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#rozwi%C4%85zywanie-problem%C3%B3w">Rozwiązywanie problemów</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#zmiana-klawiszy">Zmiana klawiszy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Ustawienia</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Klawisze i kolory</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="user-menu.html">Menu użytkownika i skojarzenia plików</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Narzędzia</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="calculator.html">Kalkulator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="utilities.html">Narzędzia</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="game.html">Gra</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="help.html">O pomocy</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="pl" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Kopiowanie i wklejanie w programie Navigator</h1>
+<article>
+<p>Kopiowanie i wklejanie w programie terminalowym jest mniej proste, niż się wydaje. Navigator nie ma własnego okna,
+więc nie może rozmawiać ze schowkiem pulpitu bezpośrednio, tak jak robi to edytor graficzny. Ma dwa sposoby, by do
+niego dotrzeć:</p>
+<ul>
+<li><strong>Małe narzędzie schowka</strong> zainstalowane na komputerze (<code>xclip</code> lub <code>xsel</code> w X11, <code>wl-clipboard</code> w Wayland).
+Navigator przekazuje tekst narzędziu, a narzędzie umieszcza go w schowku. To sposób niezawodny.</li>
+<li><strong>Twój terminal.</strong> Navigator może poprosić terminal, by umieścił tekst w schowku albo go z niego odczytał. Niektóre
+terminale to robią, niektóre najpierw pytają, a niektóre całkowicie ignorują prośbę.</li>
+</ul>
+<p>Do tego terminale zatrzymują niektóre klawisze dla siebie, więc klawisz, który kopiuje w jednym terminalu, w innym
+może nigdy nie dotrzeć do programu Navigator. Ten przewodnik wyjaśnia, co gdzie działa i jak wszystko ustawić, żeby
+po prostu działało.</p>
+<h2 id="szybki-start">Szybki start<a class="anchor" href="#szybki-start" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Zainstaluj narzędzie schowka.</strong> Sprawdź, jakiego rodzaju sesję pulpitu uruchamiasz:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Następnie zainstaluj narzędzie dla niej:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Sesja</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> działa tak samo dobrze jak <code>xclip</code>; wystarczy jedno z nich.</p>
+</li>
+<li>
+<p><strong>W edytorze używaj Ctrl+C, Ctrl+X i Ctrl+V.</strong> Działają w każdym dotąd sprawdzonym terminalu.</p>
+</li>
+<li>
+<p><strong>Jeśli używasz programu Ghostty</strong>, dodaj te wiersze do <code>~/.config/ghostty/config</code> (lub <code>config.ghostty</code>)
+i uruchom Ghostty ponownie:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>To wszystko, czego potrzebuje większość osób. Reszta przewodnika to szczegóły, które za tym stoją. Uruchamiasz
+Navigator na serwerze przez ssh? Zobacz <a href="#na-zdalnym-serwerze-przez-ssh">Na zdalnym serwerze przez ssh</a>.</p>
+<h2 id="klawisze">Klawisze<a class="anchor" href="#klawisze" aria-hidden="true">§</a></h2>
+<p>Klawisze zależą od tego, gdzie w programie Navigator jesteś.</p>
+<h3 id="w-edytorze-f4">W edytorze (F4)<a class="anchor" href="#w-edytorze-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Aby</th>
+<th>Naciśnij</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Skopiować</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins lub Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Wyciąć</td>
+<td><strong>Ctrl+X</strong>, Shift+Del lub Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Wkleić</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins lub Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>Usunąć zaznaczony blok bez kopiowania go</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Wszystkie cztery są też na początku menu <strong>Edytor</strong> (na pasku menu, gdy edytor jest aktywny).</p>
+<p>Kopiowanie i wycinanie działają na zaznaczonym bloku. Aby zaznaczyć blok, przytrzymaj Shift podczas przesuwania
+kursora albo przeciągnij myszą.</p>
+<p>Są trzy zestawy klawiszy, bo żaden pojedynczy zestaw nie działa wszędzie:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> to oryginalne klawisze programu DOS Navigator. Niektóre terminale zatrzymują
+Ctrl+Ins i Shift+Ins dla siebie (zobacz <a href="#uwagi-o-terminalach">Uwagi o terminalach</a>).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> to klawisze, których używa każdy inny program.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> to zestaw zapasowy, na wypadek gdyby terminal lub pulpit zajmował dwa
+pozostałe.</li>
+</ul>
+<blockquote>
+<p><strong>Przechodzisz z programu DOS Navigator?</strong> Jego edytor używał Ctrl+C, Ctrl+X i Ctrl+V do Page Down, przesunięcia
+kursora w dół i przełączania wstawiania/zastępowania (klawisze WordStar). Navigator używa ich zamiast tego do
+schowka. PgDn, Down i Ins nadal wykonują te zadania. Pozostałe klawisze WordStar (Ctrl+K…, Ctrl+Q…, Ctrl+E,
+Ctrl+S i tak dalej) też nie są domyślnie przypisane; aby je odzyskać, wczytaj <code>keybindings_wordstar.ini</code> z
+Opcje &gt; Konfiguracja &gt; Skróty klawiszowe &gt; Wczytaj, albo <code>keybindings_dn151.ini</code>, by dostać także Ctrl+C/X/V
+z DN.</p>
+</blockquote>
+<h3 id="w-polach-tekstowych-okien-dialogowych-i-w-wierszu-poleceń">W polach tekstowych okien dialogowych i w wierszu poleceń<a class="anchor" href="#w-polach-tekstowych-okien-dialogowych-i-w-wierszu-polece%C5%84" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Aby</th>
+<th>Naciśnij</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Skopiować</td>
+<td>Ctrl+Ins: kopiuje zaznaczenie, a gdy nic nie jest zaznaczone, cały wiersz. Ctrl+C kopiuje zaznaczenie.</td>
+</tr>
+<tr>
+<td>Wyciąć</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Wkleić</td>
+<td>Shift+Ins lub Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Aby zaznaczyć tekst w wierszu, przytrzymaj Shift i przesuwaj kursor albo przeciągnij myszą.</p>
+<p>W wierszu poleceń pod panelami <strong>Ctrl+E i Ctrl+X przechodzą wstecz i naprzód po historii poleceń</strong>, więc Ctrl+X
+nie wycina tam tekstu.</p>
+<h3 id="w-konsoli-ctrlo">W konsoli (Ctrl+O)<a class="anchor" href="#w-konsoli-ctrlo" aria-hidden="true">§</a></h3>
+<p>Zaznacz tekst, przeciągając myszą, albo kliknij dwukrotnie słowo. Następnie:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Aby</th>
+<th>Naciśnij</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Skopiować</td>
+<td>Ctrl+Ins albo Ctrl+C, gdy nie działa żaden program</td>
+</tr>
+<tr>
+<td>Wkleić</td>
+<td>Własny klawisz wklejania terminala (zwykle Ctrl+Shift+V) albo środkowy przycisk</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Gdy w konsoli działa program, Ctrl+C trafia do tego programu (zwykle, by go zatrzymać), jak można się spodziewać.
+Wklejany tekst też trafia do działającego programu.</p>
+<h3 id="inne-sposoby-kopiowania">Inne sposoby kopiowania<a class="anchor" href="#inne-sposoby-kopiowania" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Kalkulator</strong>: przycisk <em>Kopiuj</em> (Klasyczny) i <em>Kalkulator &gt; Kopiuj</em> (każdy wygląd) umieszczają wynik w schowku.</li>
+<li><strong>Przechwytywanie ekranu</strong> (Alt+Shift+Ins): przesuń obszar i zmień jego rozmiar strzałkami i Shift+strzałkami,
+a potem naciśnij Enter, by skopiować tę część ekranu jako tekst -- albo wyciągnij obszar myszą, a zostanie
+skopiowany, gdy puścisz przycisk. Esc lub prawy przycisk myszy wychodzi bez kopiowania.</li>
+<li><strong>Suma kolumny</strong> (Alt+Ins w edytorze, przy włączonych blokach pionowych): sumuje liczby w zaznaczonej kolumnie
+i umieszcza wynik w schowku.</li>
+</ul>
+<h2 id="mysz-i-zaznaczenie-podstawowe">Mysz i zaznaczenie podstawowe<a class="anchor" href="#mysz-i-zaznaczenie-podstawowe" aria-hidden="true">§</a></h2>
+<p>W Linuksie są właściwie dwa schowki:</p>
+<ul>
+<li><strong>schowek</strong>, wypełniany przez kopiowanie i odczytywany przez wklejanie;</li>
+<li><strong>zaznaczenie podstawowe</strong> (primary selection), wypełniane samym zaznaczeniem tekstu i wklejane środkowym
+przyciskiem myszy.</li>
+</ul>
+<p>Navigator trzyma się tej samej konwencji. Gdy przeciągasz myszą po tekście w edytorze, konsoli lub polu tekstowym,
+staje się on zaznaczeniem podstawowym, a <strong>kliknięcie środkowym przyciskiem</strong> wkleja zaznaczenie podstawowe.
+<strong>Dwukrotne kliknięcie</strong> zaznacza słowo.</p>
+<p>Ponieważ Navigator sam używa myszy, własne zaznaczanie myszą terminala jest niedostępne, gdy Navigator działa. Aby
+mimo to z niego skorzystać (by zaznaczyć tekst tak, jak robi to terminal, albo dostać się do jego menu pod prawym
+przyciskiem), <strong>przytrzymaj Shift</strong> podczas przeciągania lub klikania. Działa to w większości terminali.</p>
+<h2 id="własne-wklejanie-terminala">Własne wklejanie terminala<a class="anchor" href="#w%C5%82asne-wklejanie-terminala" aria-hidden="true">§</a></h2>
+<p>Terminal ma własny klawisz wklejania, zwykle <strong>Ctrl+Shift+V</strong>, i pozycję Paste w swoim menu. To wklejanie wykonuje
+terminal: wpisuje schowek pulpitu do programu Navigator tak, jakbyś go napisał. Działa niezależnie od ustawień
+programu Navigator i od tego, czy zainstalowano narzędzie schowka.</p>
+<p>Dlatego wklejanie tekstu skopiowanego w innym programie może działać dobrze, podczas gdy kopiowanie <em>z</em> programu
+Navigator nie działa: pierwszy kierunek to zadanie terminala, drugi -- programu Navigator.</p>
+<h2 id="ustawienie-schowek-systemowy">Ustawienie „Schowek systemowy”<a class="anchor" href="#ustawienie-schowek-systemowy" aria-hidden="true">§</a></h2>
+<p><strong>Opcje &gt; Konfiguracja &gt; System &gt; Schowek systemowy</strong></p>
+<ul>
+<li><strong>Włączone</strong> (domyślnie): kopiowanie umieszcza tekst w schowku pulpitu, więc inne programy mogą go wkleić,
+a wklejanie odczytuje schowek pulpitu.</li>
+<li><strong>Wyłączone</strong>: Navigator prowadzi własny, prywatny schowek, jak robił to DOS Navigator. Nic, co skopiujesz, nie
+opuszcza programu Navigator. Własne wklejanie terminala (Ctrl+Shift+V) nadal wprowadza to, co jest w schowku
+pulpitu.</li>
+</ul>
+<p>Navigator zawsze przechowuje własną kopię ostatnio skopiowanej rzeczy, niezależnie od tego ustawienia.</p>
+<h2 id="uwagi-o-terminalach">Uwagi o terminalach<a class="anchor" href="#uwagi-o-terminalach" aria-hidden="true">§</a></h2>
+<p>Niektóre terminale zatrzymują klawisze dla siebie, zanim Navigator je zobaczy, i różnią się tym, czy pozwalają
+programowi korzystać ze schowka.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Zatrzymuje dla siebie</th>
+<th>Pozwala programowi Navigator korzystać ze schowka</th>
+<th>Co zrobić</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Kopiowanie: tak. Wklejanie: najpierw pyta</td>
+<td>Odepnij klawisze (poniżej)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (nie da się zmienić)</td>
+<td>Nie</td>
+<td>Zainstaluj narzędzie schowka; używaj Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm i inne terminale JetBrains</strong></td>
+<td>–</td>
+<td>Nie</td>
+<td>Zainstaluj narzędzie schowka</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Domyślnie Ghostty używa <strong>Ctrl+Ins</strong> do kopiowania własnego zaznaczenia i <strong>Shift+Ins</strong> do wklejania zaznaczenia
+podstawowego, więc te klawisze nigdy nie docierają do programu Navigator. Używa też Shift+PgUp, Shift+PgDn,
+Shift+Home i Shift+End do przewijania, a edytor potrzebuje ich do zaznaczania tekstu. Dodaj to do pliku
+konfiguracyjnego programu Ghostty i uruchom go ponownie (zamknij wszystkie okna; nowa karta nie wystarczy):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>W samym Ghostty nadal można kopiować i wklejać klawiszami Ctrl+Shift+C i Ctrl+Shift+V.</p>
+<p>Ghostty prosi o zgodę, zanim program może <em>odczytać</em> schowek. Jeśli nie masz zainstalowanego narzędzia schowka,
+Navigator nie czeka na odpowiedź i zamiast tego wkleja własną ostatnią kopię. Aby pozwolić programowi Navigator
+odczytywać schowek bez pytania, dodaj:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Aby zobaczyć, które klawisze przypisuje Ghostty, uruchom <code>ghostty +list-keybinds --default</code>.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>Wszystkie te terminale są zbudowane na tej samej bibliotece (VTE), która sama obsługuje <strong>Ctrl+Ins</strong> (kopiowanie)
+i <strong>Shift+Ins</strong> (wklejanie zaznaczenia podstawowego). Nie ma ustawienia, które oddałoby te klawisze, więc używaj
+zamiast nich <strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> (albo Ctrl+Alt+C / X / V).</p>
+<p>Ignorują też prośby programów o dostęp do schowka, więc do kopiowania z programu Navigator <strong>narzędzie schowka jest
+niezbędne</strong>.</p>
+<p>W <strong>xfce4-terminal</strong> otwórz też <em>Edit &gt; Preferences &gt; Advanced</em> i włącz <strong>Disable all menu access keys</strong> oraz
+<strong>Disable menu shortcut key</strong>. W przeciwnym razie terminal otwiera własne menu na Alt+E, Alt+F, Alt+V, Alt+T,
+Alt+B, Alt+H i F10, których używa Navigator. Nie ma to nic wspólnego ze schowkiem, ale to następna rzecz, na którą
+byś trafił.</p>
+<h3 id="pycharm-i-inne-ide-jetbrains">PyCharm i inne IDE JetBrains<a class="anchor" href="#pycharm-i-inne-ide-jetbrains" aria-hidden="true">§</a></h3>
+<p>Wbudowany terminal ignoruje prośby programów o dostęp do schowka, więc zainstaluj narzędzie schowka. Przy
+wyłączonym <em>Schowek systemowy</em> kopiowanie i wklejanie wewnątrz programu Navigator działa bez niego.</p>
+<h2 id="bez-narzędzia-schowka">Bez narzędzia schowka<a class="anchor" href="#bez-narz%C4%99dzia-schowka" aria-hidden="true">§</a></h2>
+<p>Navigator działa także bez zainstalowanego narzędzia schowka:</p>
+<ul>
+<li>Kopiowanie i wklejanie <strong>wewnątrz programu Navigator</strong> działa. Gdy schowka pulpitu nie da się odczytać, Navigator
+wkleja własną ostatnią kopię. Za pierwszym razem komunikat proponuje zainstalowanie narzędzia schowka.</li>
+<li>Kopiowanie <strong>z programu Navigator</strong> do innych programów działa tylko wtedy, gdy terminal przyjmuje prośbę (Ghostty
+tak; xfce4-terminal, GNOME Terminal i PyCharm nie).</li>
+<li>Wklejanie <strong>do programu Navigator</strong> z innych programów zawsze działa własnym klawiszem wklejania terminala
+(Ctrl+Shift+V).</li>
+</ul>
+<p>Haczyk polega na tym, że wklejanie w programie Navigator może wtedy wkleić to, co <em>ostatnio skopiowano w programie
+Navigator</em>, a nie to, co skopiowano później w innym programie.</p>
+<h2 id="na-zdalnym-serwerze-przez-ssh">Na zdalnym serwerze przez ssh<a class="anchor" href="#na-zdalnym-serwerze-przez-ssh" aria-hidden="true">§</a></h2>
+<p>Gdy uruchamiasz Navigator na innej maszynie przez ssh, Navigator działa <em>tam</em>, ale schowek, którego chcesz użyć, jest
+na <em>twoim</em> komputerze. Narzędzie schowka na serwerze samo nie pomoże: serwer nie ma pulpitu, więc <code>xclip</code> nie ma tam
+gdzie umieścić tekstu. Są trzy sposoby na pokonanie tej przepaści i można używać więcej niż jednego.</p>
+<p><strong>Kopiowanie i wklejanie wewnątrz programu Navigator działa zawsze</strong>, cokolwiek ustawisz. Gdy schowek na twoim
+komputerze jest nieosiągalny, Navigator wkleja własną ostatnią kopię.</p>
+<h3 id="wklejanie-do-środka-klawisz-wklejania-terminala">Wklejanie do środka: klawisz wklejania terminala<a class="anchor" href="#wklejanie-do-%C5%9Brodka-klawisz-wklejania-terminala" aria-hidden="true">§</a></h3>
+<p>Własne wklejanie terminala (zwykle <strong>Ctrl+Shift+V</strong> albo jego menu) wpisuje lokalny schowek do sesji ssh. Nie
+wymaga konfiguracji i jest najszybszym sposobem, by wprowadzić tekst z komputera, bo nic nie musi wędrować z powrotem,
+by go pobrać. Klawisze wklejania programu Navigator są potrzebne tylko dla tekstu skopiowanego w programie Navigator.</p>
+<h3 id="kopiowanie-na-zewnątrz-terminal-osc-52">Kopiowanie na zewnątrz: terminal (OSC 52)<a class="anchor" href="#kopiowanie-na-zewn%C4%85trz-terminal-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator prosi lokalny terminal, by umieścił skopiowany tekst w twoim schowku, używając funkcji terminala zwanej
+OSC 52. Prośba wędruje połączeniem ssh jak każde inne wyjście, więc nie wymaga niczego na serwerze. To, czy działa,
+zależy od <strong>lokalnego</strong> terminala:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Kopiowanie na zewnątrz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Działa</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Działa (<code>clipboard_control</code> musi zezwalać na <code>write-clipboard</code>, jak domyślnie)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Działa (<code>osc52</code> w <code>[terminal]</code> nie może być <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>Nieobsługiwane; użyj przekazywania X11 (poniżej)</td>
+</tr>
+<tr>
+<td>PyCharm i inne terminale JetBrains</td>
+<td>Nieobsługiwane</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Aby sprawdzić terminal bez programu Navigator, uruchom to na serwerze, a potem wklej na swoim komputerze:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>Jeśli dotrze <code>hello</code>, kopiowanie z programu Navigator też działa. Jeśli nie, terminal ignoruje OSC 52.</p>
+<p>OSC 52 potrafi też <em>odczytać</em> schowek, ale większość terminali odmawia lub najpierw pyta, więc do wklejania używaj
+klawisza wklejania terminala.</p>
+<h3 id="w-obie-strony-przekazywanie-x11">W obie strony: przekazywanie X11<a class="anchor" href="#w-obie-strony-przekazywanie-x11" aria-hidden="true">§</a></h3>
+<p>ssh potrafi przenosić połączenia X11 z serwera z powrotem do twojego komputera. Serwer dostaje wtedy <code>DISPLAY</code>
+prowadzący do twojego pulpitu, a narzędzie schowka programu Navigator na serwerze sięga do <strong>twojego</strong> schowka,
+zarówno przy kopiowaniu, jak i przy wklejaniu, niezależnie od tego, co obsługuje terminal.</p>
+<p>Potrzebujesz:</p>
+<ul>
+<li><strong>Na swoim komputerze</strong>: serwera X. Ma go każdy pulpit X11; w Wayland robi to XWayland, który dzieli schowek
+z programami Wayland.</li>
+<li><strong>Na serwerze</strong>: <code>xclip</code> (lub <code>xsel</code>) i <code>xauth</code> (<code>sudo apt install xclip xauth</code> albo <code>sudo dnf install xclip xorg-x11-xauth</code>) oraz <code>X11Forwarding yes</code> w <code>/etc/ssh/sshd_config</code>, co większość dystrybucji ustawia już
+domyślnie. Sprawdź poleceniem <code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>Następnie połącz się z <strong><code>-Y</code></strong>:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>Za pierwszym razem może się pojawić <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>. To nieszkodliwe:
+<code>xauth</code> tworzy plik i komunikat już nie wraca. Aby sprawdzić, czy to działa:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>Uruchom Navigator z tej samej sesji, z włączonym <em>Schowek systemowy</em>. Aby przekazywać X11 przy każdym połączeniu
+z tym serwerem, dodaj to do <code>~/.ssh/config</code> na swoim komputerze:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>Warto wiedzieć:</p>
+<ul>
+<li><strong>Bezpieczeństwo.</strong> <code>-Y</code> powierza serwerowi twoją sesję X: działający na nim program albo każdy, kto ma tam roota,
+może czytać twoje naciśnięcia klawiszy, twój ekran i twój schowek, dopóki jesteś połączony. Używaj tego tylko
+z zaufanymi serwerami. Zwykłe <code>-X</code> ogranicza serwer, ale to ograniczenie może też uniemożliwić <code>xclip</code> odczyt
+twojego schowka, więc wklejanie może nie działać.</li>
+<li><strong>Wklejanie ma krótkie opóźnienie.</strong> Każde wklejenie w programie Navigator uruchamia <code>xclip</code> na serwerze, który
+pobiera twój schowek przez sieć. Kilkaset milisekund przez internet to normalne. Klawisz wklejania terminala omija
+tę podróż w obie strony. Jeśli pobieranie trwa dłużej niż 2 sekundy, Navigator rezygnuje i wkleja własną ostatnią
+kopię.</li>
+<li><strong>Kopia może zniknąć po rozłączeniu.</strong> <code>xclip</code> udostępnia skopiowany tekst z serwera, więc jeśli będzie potrzebny
+później, wklej go gdzieś na swoim komputerze przed wylogowaniem.</li>
+</ul>
+<h3 id="w-tmux-lub-screen">W tmux lub screen<a class="anchor" href="#w-tmux-lub-screen" aria-hidden="true">§</a></h3>
+<p>W <strong>tmux</strong> pozwól, by tmux przekazywał prośby kopiowania OSC 52 do terminala, dodając to do <code>~/.tmux.conf</code>:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>Przekazywanie X11 działa w tmux, o ile sesję tmux uruchomiono z sesji ssh z przekazywaniem. Sesja utworzona
+wcześniej albo ponownie dołączona z nowego połączenia zachowuje stary <code>DISPLAY</code>. Uruchom tam <code>export DISPLAY=...</code>
+z nową wartością albo uruchom Navigator w nowym oknie tmux.</p>
+<p>Jeśli terminal przy kopiowaniu wypisuje śmieci, możesz wyłączyć drogę przez terminal, uruchamiając Navigator
+poleceniem <code>NAVKIT_CLIPBOARD=off nav</code>.</p>
+<h2 id="rozwiązywanie-problemów">Rozwiązywanie problemów<a class="anchor" href="#rozwi%C4%85zywanie-problem%C3%B3w" aria-hidden="true">§</a></h2>
+<p><strong>Kopiowanie nic nie robi albo tekst nie dociera do innych programów.</strong>
+Nie zainstalowano narzędzia schowka, a terminal ignoruje prośbę programu Navigator. Zainstaluj <code>xclip</code> lub
+<code>wl-clipboard</code> (zobacz <a href="#szybki-start">Szybki start</a>).</p>
+<p><strong>Wklejanie wkleja stary tekst, a nie to, co właśnie skopiowałem w innym programie.</strong>
+Navigator nie mógł odczytać schowka pulpitu i użył własnej ostatniej kopii. Zainstaluj narzędzie schowka. W Ghostty
+możesz też ustawić <code>clipboard-read = allow</code>. Do tego czasu używaj klawisza wklejania terminala (Ctrl+Shift+V).</p>
+<p><strong>Shift+Ins wkleja co innego niż Ctrl+V.</strong>
+Terminal przechwycił Shift+Ins i zamiast schowka wkleił <em>zaznaczenie podstawowe</em> (ostatni tekst zaznaczony
+gdziekolwiek). W Ghostty odepnij ten klawisz, jak pokazano wyżej. W xfce4-terminal i GNOME Terminal używaj Ctrl+V.</p>
+<p><strong>Klawisz w ogóle nic nie robi.</strong>
+Prawdopodobnie zatrzymuje go terminal lub pulpit. Z kopii źródeł programu Navigator możesz zobaczyć, co naprawdę
+dociera:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Naciśnij klawisz. Jeśli nic się nie wypisze, terminal go zatrzymał. Naciśnij dwa razy <code>q</code>, by wyjść. Użyj innego
+z wymienionych wyżej klawiszy albo przypisz własny (następna sekcja).</p>
+<p><strong>Przez ssh skopiowany tekst nigdy nie dociera do mojego komputera.</strong>
+Serwer nie ma pulpitu, a lokalny terminal ignoruje OSC 52. Użyj przekazywania X11 (<code>ssh -Y</code>) albo terminala, który
+obsługuje OSC 52; zobacz <a href="#na-zdalnym-serwerze-przez-ssh">Na zdalnym serwerze przez ssh</a>.</p>
+<p><strong>Przez ssh wklejanie chwilę trwa.</strong>
+Przy przekazywaniu X11 każde wklejenie pobiera twój schowek przez sieć. Do tekstu z komputera używaj klawisza
+wklejania terminala (Ctrl+Shift+V); nie potrzebuje on podróży w obie strony.</p>
+<p><strong>W jednym terminalu działa, a w innym nie.</strong>
+Tak ma być. Sprawdź ten terminal w <a href="#uwagi-o-terminalach">Uwagach o terminalach</a>.</p>
+<h2 id="zmiana-klawiszy">Zmiana klawiszy<a class="anchor" href="#zmiana-klawiszy" aria-hidden="true">§</a></h2>
+<p>Każdy klawisz można zmienić w <strong>Opcje &gt; Konfiguracja &gt; Skróty klawiszowe</strong> albo w
+<code>~/.config/navigator/keybindings.ini</code>. Polecenie może mieć kilka klawiszy, rozdzielonych przecinkami:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>W tym samym miejscu klawisz może należeć tylko do jednego polecenia. Aby w edytorze dać Ctrl+C czemuś innemu,
+najpierw odbierz go poleceniu <code>clipboard_copy</code>.</p>
+<p>Navigator zapisuje plik ze wszystkimi wartościami domyślnymi przy pierwszym uruchomieniu i zachowuje to, co w nim
+zapisano. Jeśli plik jest starszy niż zmiana wartości domyślnych, zachowuje twoje stare klawisze. Wybierz polecenie
+w oknie Skróty klawiszowe i naciśnij <strong>Domyślne</strong>, by przyjąć nowe.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Pomoc</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Instalacja</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>Poprzednia</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Następna</a>
+</footer>
+</body>
+</html>

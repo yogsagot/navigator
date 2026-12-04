@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="ko" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사용자 메뉴와 파일 연결 - Navigator</title>
+<meta name="description" content="F2 키는 사용자 자신의 명령을 모은 메뉴를 엽니다. Navigator는 패널의 디렉터리와 그 위의 각 디렉터리에서 .navigator-menu.ini라는 파일을 찾습니다. 이것이 지역 메뉴입니다. 그런 파일이 없으면 Navigator의 구성 디렉터리에 있는 menu.ini, 곧 전역 메뉴를 씁니다.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ko/user-menu.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/user-menu.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/user-menu.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/user-menu.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/user-menu.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/user-menu.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/user-menu.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/user-menu.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/user-menu.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/user-menu.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/user-menu.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/user-menu.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/user-menu.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/user-menu.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/user-menu.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/user-menu.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/user-menu.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/user-menu.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/user-menu.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/user-menu.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/user-menu.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/user-menu.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/user-menu.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/user-menu.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/user-menu.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/user-menu.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/user-menu.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/user-menu.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/user-menu.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/user-menu.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/user-menu.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/user-menu.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/user-menu.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/user-menu.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/user-menu.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/user-menu.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/user-menu.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/user-menu.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/user-menu.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/user-menu.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/user-menu.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/user-menu.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/user-menu.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/user-menu.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/user-menu.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/user-menu.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/user-menu.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/user-menu.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/user-menu.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/user-menu.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/user-menu.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/user-menu.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/user-menu.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/user-menu.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/user-menu.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/user-menu.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/user-menu.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/user-menu.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/user-menu.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/user-menu.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">사용자 메뉴와 파일 연결</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">목</span>차</a>
+    <a href="../install/index.html"><span class="hot">설</span>치</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">언</span>어</summary>
+      <ul class="menubox">
+<li><a href="../en/user-menu.html" lang="en">English</a></li>
+<li><a href="../lv/user-menu.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/user-menu.html" lang="ru">Русский</a></li>
+<li><a href="../he/user-menu.html" lang="he">עברית</a></li>
+<li><a href="../ar/user-menu.html" lang="ar">العربية</a></li>
+<li><a href="../ja/user-menu.html" lang="ja">日本語</a></li>
+<li><a href="../zh/user-menu.html" lang="zh">中文</a></li>
+<li><a href="../de/user-menu.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/user-menu.html" lang="fr">Français</a></li>
+<li><a href="../es/user-menu.html" lang="es">Español</a></li>
+<li><a href="../pt/user-menu.html" lang="pt">Português</a></li>
+<li><a href="../it/user-menu.html" lang="it">Italiano</a></li>
+<li><a href="user-menu.html" lang="ko" aria-current="true">한국어</a></li>
+<li><a href="../zh_TW/user-menu.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/user-menu.html" lang="uk">Українська</a></li>
+<li><a href="../pl/user-menu.html" lang="pl">Polski</a></li>
+<li><a href="../tr/user-menu.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/user-menu.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/user-menu.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/user-menu.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/user-menu.html" lang="th">ไทย</a></li>
+<li><a href="../hi/user-menu.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/user-menu.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/user-menu.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/user-menu.html" lang="ur">اردو</a></li>
+<li><a href="../cs/user-menu.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/user-menu.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/user-menu.html" lang="ro">Română</a></li>
+<li><a href="../hu/user-menu.html" lang="hu">Magyar</a></li>
+<li><a href="../el/user-menu.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/user-menu.html" lang="da">Dansk</a></li>
+<li><a href="../fi/user-menu.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/user-menu.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/user-menu.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/user-menu.html" lang="bg">Български</a></li>
+<li><a href="../hr/user-menu.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/user-menu.html" lang="sr">Српски</a></li>
+<li><a href="../sl/user-menu.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/user-menu.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/user-menu.html" lang="et">Eesti</a></li>
+<li><a href="../ca/user-menu.html" lang="ca">Català</a></li>
+<li><a href="../ms/user-menu.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/user-menu.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/user-menu.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/user-menu.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/user-menu.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/user-menu.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/user-menu.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/user-menu.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/user-menu.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/user-menu.html" lang="gl">Galego</a></li>
+<li><a href="../eu/user-menu.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/user-menu.html" lang="sq">Shqip</a></li>
+<li><a href="../is/user-menu.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/user-menu.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/user-menu.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/user-menu.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/user-menu.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/user-menu.html" lang="mn">Монгол</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">글</span>꼴</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 시스템 고정폭 글꼴</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 목차</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="목차">
+    <div class="frame">
+      <p class="caption">목차</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Navigator 도움말</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">파일과 디렉터리</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">패널</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">파일 작업</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">압축 파일</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">비교</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">디렉터리 트리</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">디스크 밖의 장소</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">root로 작업하기</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">연결</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">책갈피</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">파일 보기와 고치기</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">뷰어</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">편집기</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">매크로</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Navigator로 작업하기</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">명령줄과 콘솔</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Navigator 시작하기</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">창</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">대화 상자</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html">복사와 붙여 넣기</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">설정</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">키와 색</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="user-menu.html" aria-current="page">사용자 메뉴와 파일 연결</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   ├─</span><a class="label" href="#%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%A9%94%EB%89%B4">사용자 메뉴</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│   └─</span><a class="label" href="#%ED%8C%8C%EC%9D%BC-%EC%97%B0%EA%B2%B0">파일 연결</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">도구</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="calculator.html">계산기</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="utilities.html">도구</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="game.html">게임</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="help.html">도움말 사용법</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ko" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">사용자 메뉴와 파일 연결</h1>
+<article>
+<h2 id="사용자-메뉴">사용자 메뉴<a class="anchor" href="#%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%A9%94%EB%89%B4" aria-hidden="true">§</a></h2>
+<p><kbd>F2</kbd> 키는 사용자 자신의 명령을 모은 메뉴를 엽니다. Navigator는 패널의 디렉터리와 그 위의 각 디렉터리에서
+<code>.navigator-menu.ini</code>라는 파일을 찾습니다. 이것이 <em>지역</em> 메뉴입니다. 그런 파일이 없으면 Navigator의 구성
+디렉터리에 있는 <code>menu.ini</code>, 곧 <em>전역</em> 메뉴를 씁니다.</p>
+<p><svg xmlns="http://www.w3.org/2000/svg" width="394" height="284" viewBox="0 0 394 284" class="shot" role="img" aria-label="Navigator에 딸려 오는 사용자 메뉴: 명령 네 개와 하위 메뉴 다섯 개" style="--w: 394" preserveAspectRatio="xMinYMin meet"><title>Navigator에 딸려 오는 사용자 메뉴: 명령 네 개와 하위 메뉴 다섯 개</title>
+
+<rect width="100%" height="100%" rx="8" fill="#000000"/>
+<g transform="translate(12 12)">
+<g shape-rendering="crispEdges">
+<rect x="0" y="0" width="350" height="20" fill="#aaaaaa"/>
+<rect x="350" y="0" width="20" height="20" fill="#555555"/>
+<rect x="0" y="20" width="20" height="20" fill="#aaaaaa"/>
+<rect x="20" y="20" width="310" height="20" fill="#00aa00"/>
+<rect x="330" y="20" width="20" height="20" fill="#aaaaaa"/>
+<rect x="350" y="20" width="20" height="20" fill="#000000"/>
+<rect x="0" y="40" width="350" height="20" fill="#aaaaaa"/>
+<rect x="350" y="40" width="20" height="20" fill="#000000"/>
+<rect x="0" y="60" width="350" height="20" fill="#aaaaaa"/>
+<rect x="350" y="60" width="20" height="20" fill="#000000"/>
+<rect x="0" y="80" width="350" height="20" fill="#aaaaaa"/>
+<rect x="350" y="80" width="20" height="20" fill="#000000"/>
+<rect x="0" y="100" width="350" height="20" fill="#aaaaaa"/>
+<rect x="350" y="100" width="20" height="20" fill="#000000"/>
+<rect x="0" y="120" width="350" height="20" fill="#aaaaaa"/>
+<rect x="350" y="120" width="20" height="20" fill="#000000"/>
+<rect x="0" y="140" width="350" height="20" fill="#aaaaaa"/>
+<rect x="350" y="140" width="20" height="20" fill="#000000"/>
+<rect x="0" y="160" width="350" height="20" fill="#aaaaaa"/>
+<rect x="350" y="160" width="20" height="20" fill="#000000"/>
+<rect x="0" y="180" width="350" height="20" fill="#aaaaaa"/>
+<rect x="350" y="180" width="20" height="20" fill="#000000"/>
+<rect x="0" y="200" width="350" height="20" fill="#aaaaaa"/>
+<rect x="350" y="200" width="20" height="20" fill="#000000"/>
+<rect x="0" y="220" width="350" height="20" fill="#aaaaaa"/>
+<rect x="350" y="220" width="20" height="20" fill="#000000"/>
+<rect x="0" y="240" width="20" height="20" fill="#555555"/>
+<rect x="20" y="240" width="350" height="20" fill="#000000"/>
+</g>
+<g font-family="&#x27;DejaVu Sans Mono&#x27;, &#x27;Cascadia Mono&#x27;, Menlo, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="16.5">
+<text x="80" y="15" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">사</text>
+<text x="100" y="15" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">용</text>
+<text x="120" y="15" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">자</text>
+<text x="150" y="15" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">메</text>
+<text x="170" y="15" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">뉴</text>
+<text x="200" y="15" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">(</text>
+<text x="210" y="15" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">전</text>
+<text x="230" y="15" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">역</text>
+<text x="250" y="15" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">)</text>
+<text x="30" y="35" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">E</text>
+<text x="40" y="35" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#000000">dit</text>
+<text x="80" y="35" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000">with</text>
+<text x="130" y="35" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#000000">$EDITOR</text>
+<text x="30" y="55" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">O</text>
+<text x="40" y="55" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#000000">pen</text>
+<text x="80" y="55" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000">with</text>
+<text x="130" y="55" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#000000">default</text>
+<text x="210" y="55" textLength="110" lengthAdjust="spacingAndGlyphs" fill="#000000">application</text>
+<text x="30" y="75" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000">File</text>
+<text x="80" y="75" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">i</text>
+<text x="90" y="75" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#000000">nfo</text>
+<text x="30" y="95" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">R</text>
+<text x="40" y="95" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">un</text>
+<text x="70" y="95" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">in</text>
+<text x="100" y="95" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#000000">window</text>
+<text x="30" y="135" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">F</text>
+<text x="40" y="135" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000">iles</text>
+<text x="310" y="135" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">►</text>
+<text x="30" y="155" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">A</text>
+<text x="40" y="155" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#000000">rchive</text>
+<text x="310" y="155" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">►</text>
+<text x="30" y="175" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">G</text>
+<text x="40" y="175" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#000000">it</text>
+<text x="310" y="175" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">►</text>
+<text x="30" y="195" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">S</text>
+<text x="40" y="195" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#000000">earch</text>
+<text x="310" y="195" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">►</text>
+<text x="30" y="215" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">S</text>
+<text x="40" y="215" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#aa0000">y</text>
+<text x="50" y="215" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000">stem</text>
+<text x="310" y="215" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">►</text>
+<text x="10" y="255" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#55ffff">3</text>
+<text x="20" y="255" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#555555">1-12-1999</text>
+<text x="120" y="255" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#555555">23:59</text>
+<text x="200" y="255" textLength="20" lengthAdjust="spacingAndGlyphs" fill="#555555">..</text>
+<text x="310" y="255" textLength="60" lengthAdjust="spacingAndGlyphs" fill="#555555">&lt;UP--D</text>
+</g>
+<g stroke-width="1.25" stroke-linecap="square">
+<line x1="15" y1="10" x2="15" y2="20" stroke="#000000"/>
+<line x1="15" y1="10" x2="20" y2="10" stroke="#000000"/>
+<line x1="25" y1="10" x2="20" y2="10" stroke="#000000"/>
+<line x1="25" y1="10" x2="30" y2="10" stroke="#000000"/>
+<line x1="35" y1="10" x2="30" y2="10" stroke="#000000"/>
+<line x1="35" y1="10" x2="40" y2="10" stroke="#000000"/>
+<line x1="45" y1="10" x2="40" y2="10" stroke="#000000"/>
+<line x1="45" y1="10" x2="50" y2="10" stroke="#000000"/>
+<line x1="55" y1="10" x2="50" y2="10" stroke="#000000"/>
+<line x1="55" y1="10" x2="60" y2="10" stroke="#000000"/>
+<line x1="65" y1="10" x2="60" y2="10" stroke="#000000"/>
+<line x1="65" y1="10" x2="70" y2="10" stroke="#000000"/>
+<line x1="275" y1="10" x2="270" y2="10" stroke="#000000"/>
+<line x1="275" y1="10" x2="280" y2="10" stroke="#000000"/>
+<line x1="285" y1="10" x2="280" y2="10" stroke="#000000"/>
+<line x1="285" y1="10" x2="290" y2="10" stroke="#000000"/>
+<line x1="295" y1="10" x2="290" y2="10" stroke="#000000"/>
+<line x1="295" y1="10" x2="300" y2="10" stroke="#000000"/>
+<line x1="305" y1="10" x2="300" y2="10" stroke="#000000"/>
+<line x1="305" y1="10" x2="310" y2="10" stroke="#000000"/>
+<line x1="315" y1="10" x2="310" y2="10" stroke="#000000"/>
+<line x1="315" y1="10" x2="320" y2="10" stroke="#000000"/>
+<line x1="325" y1="10" x2="320" y2="10" stroke="#000000"/>
+<line x1="325" y1="10" x2="330" y2="10" stroke="#000000"/>
+<line x1="335" y1="10" x2="335" y2="20" stroke="#000000"/>
+<line x1="335" y1="10" x2="330" y2="10" stroke="#000000"/>
+<line x1="15" y1="30" x2="15" y2="20" stroke="#000000"/>
+<line x1="15" y1="30" x2="15" y2="40" stroke="#000000"/>
+<line x1="335" y1="30" x2="335" y2="20" stroke="#000000"/>
+<line x1="335" y1="30" x2="335" y2="40" stroke="#000000"/>
+<line x1="15" y1="50" x2="15" y2="40" stroke="#000000"/>
+<line x1="15" y1="50" x2="15" y2="60" stroke="#000000"/>
+<line x1="335" y1="50" x2="335" y2="40" stroke="#000000"/>
+<line x1="335" y1="50" x2="335" y2="60" stroke="#000000"/>
+<line x1="15" y1="70" x2="15" y2="60" stroke="#000000"/>
+<line x1="15" y1="70" x2="15" y2="80" stroke="#000000"/>
+<line x1="335" y1="70" x2="335" y2="60" stroke="#000000"/>
+<line x1="335" y1="70" x2="335" y2="80" stroke="#000000"/>
+<line x1="15" y1="90" x2="15" y2="80" stroke="#000000"/>
+<line x1="15" y1="90" x2="15" y2="100" stroke="#000000"/>
+<line x1="335" y1="90" x2="335" y2="80" stroke="#000000"/>
+<line x1="335" y1="90" x2="335" y2="100" stroke="#000000"/>
+<line x1="15" y1="110" x2="15" y2="100" stroke="#000000"/>
+<line x1="15" y1="110" x2="15" y2="120" stroke="#000000"/>
+<line x1="15" y1="110" x2="20" y2="110" stroke="#000000"/>
+<line x1="25" y1="110" x2="20" y2="110" stroke="#000000"/>
+<line x1="25" y1="110" x2="30" y2="110" stroke="#000000"/>
+<line x1="35" y1="110" x2="30" y2="110" stroke="#000000"/>
+<line x1="35" y1="110" x2="40" y2="110" stroke="#000000"/>
+<line x1="45" y1="110" x2="40" y2="110" stroke="#000000"/>
+<line x1="45" y1="110" x2="50" y2="110" stroke="#000000"/>
+<line x1="55" y1="110" x2="50" y2="110" stroke="#000000"/>
+<line x1="55" y1="110" x2="60" y2="110" stroke="#000000"/>
+<line x1="65" y1="110" x2="60" y2="110" stroke="#000000"/>
+<line x1="65" y1="110" x2="70" y2="110" stroke="#000000"/>
+<line x1="75" y1="110" x2="70" y2="110" stroke="#000000"/>
+<line x1="75" y1="110" x2="80" y2="110" stroke="#000000"/>
+<line x1="85" y1="110" x2="80" y2="110" stroke="#000000"/>
+<line x1="85" y1="110" x2="90" y2="110" stroke="#000000"/>
+<line x1="95" y1="110" x2="90" y2="110" stroke="#000000"/>
+<line x1="95" y1="110" x2="100" y2="110" stroke="#000000"/>
+<line x1="105" y1="110" x2="100" y2="110" stroke="#000000"/>
+<line x1="105" y1="110" x2="110" y2="110" stroke="#000000"/>
+<line x1="115" y1="110" x2="110" y2="110" stroke="#000000"/>
+<line x1="115" y1="110" x2="120" y2="110" stroke="#000000"/>
+<line x1="125" y1="110" x2="120" y2="110" stroke="#000000"/>
+<line x1="125" y1="110" x2="130" y2="110" stroke="#000000"/>
+<line x1="135" y1="110" x2="130" y2="110" stroke="#000000"/>
+<line x1="135" y1="110" x2="140" y2="110" stroke="#000000"/>
+<line x1="145" y1="110" x2="140" y2="110" stroke="#000000"/>
+<line x1="145" y1="110" x2="150" y2="110" stroke="#000000"/>
+<line x1="155" y1="110" x2="150" y2="110" stroke="#000000"/>
+<line x1="155" y1="110" x2="160" y2="110" stroke="#000000"/>
+<line x1="165" y1="110" x2="160" y2="110" stroke="#000000"/>
+<line x1="165" y1="110" x2="170" y2="110" stroke="#000000"/>
+<line x1="175" y1="110" x2="170" y2="110" stroke="#000000"/>
+<line x1="175" y1="110" x2="180" y2="110" stroke="#000000"/>
+<line x1="185" y1="110" x2="180" y2="110" stroke="#000000"/>
+<line x1="185" y1="110" x2="190" y2="110" stroke="#000000"/>
+<line x1="195" y1="110" x2="190" y2="110" stroke="#000000"/>
+<line x1="195" y1="110" x2="200" y2="110" stroke="#000000"/>
+<line x1="205" y1="110" x2="200" y2="110" stroke="#000000"/>
+<line x1="205" y1="110" x2="210" y2="110" stroke="#000000"/>
+<line x1="215" y1="110" x2="210" y2="110" stroke="#000000"/>
+<line x1="215" y1="110" x2="220" y2="110" stroke="#000000"/>
+<line x1="225" y1="110" x2="220" y2="110" stroke="#000000"/>
+<line x1="225" y1="110" x2="230" y2="110" stroke="#000000"/>
+<line x1="235" y1="110" x2="230" y2="110" stroke="#000000"/>
+<line x1="235" y1="110" x2="240" y2="110" stroke="#000000"/>
+<line x1="245" y1="110" x2="240" y2="110" stroke="#000000"/>
+<line x1="245" y1="110" x2="250" y2="110" stroke="#000000"/>
+<line x1="255" y1="110" x2="250" y2="110" stroke="#000000"/>
+<line x1="255" y1="110" x2="260" y2="110" stroke="#000000"/>
+<line x1="265" y1="110" x2="260" y2="110" stroke="#000000"/>
+<line x1="265" y1="110" x2="270" y2="110" stroke="#000000"/>
+<line x1="275" y1="110" x2="270" y2="110" stroke="#000000"/>
+<line x1="275" y1="110" x2="280" y2="110" stroke="#000000"/>
+<line x1="285" y1="110" x2="280" y2="110" stroke="#000000"/>
+<line x1="285" y1="110" x2="290" y2="110" stroke="#000000"/>
+<line x1="295" y1="110" x2="290" y2="110" stroke="#000000"/>
+<line x1="295" y1="110" x2="300" y2="110" stroke="#000000"/>
+<line x1="305" y1="110" x2="300" y2="110" stroke="#000000"/>
+<line x1="305" y1="110" x2="310" y2="110" stroke="#000000"/>
+<line x1="315" y1="110" x2="310" y2="110" stroke="#000000"/>
+<line x1="315" y1="110" x2="320" y2="110" stroke="#000000"/>
+<line x1="325" y1="110" x2="320" y2="110" stroke="#000000"/>
+<line x1="325" y1="110" x2="330" y2="110" stroke="#000000"/>
+<line x1="335" y1="110" x2="335" y2="100" stroke="#000000"/>
+<line x1="335" y1="110" x2="335" y2="120" stroke="#000000"/>
+<line x1="335" y1="110" x2="330" y2="110" stroke="#000000"/>
+<line x1="15" y1="130" x2="15" y2="120" stroke="#000000"/>
+<line x1="15" y1="130" x2="15" y2="140" stroke="#000000"/>
+<line x1="335" y1="130" x2="335" y2="120" stroke="#000000"/>
+<line x1="335" y1="130" x2="335" y2="140" stroke="#000000"/>
+<line x1="15" y1="150" x2="15" y2="140" stroke="#000000"/>
+<line x1="15" y1="150" x2="15" y2="160" stroke="#000000"/>
+<line x1="335" y1="150" x2="335" y2="140" stroke="#000000"/>
+<line x1="335" y1="150" x2="335" y2="160" stroke="#000000"/>
+<line x1="15" y1="170" x2="15" y2="160" stroke="#000000"/>
+<line x1="15" y1="170" x2="15" y2="180" stroke="#000000"/>
+<line x1="335" y1="170" x2="335" y2="160" stroke="#000000"/>
+<line x1="335" y1="170" x2="335" y2="180" stroke="#000000"/>
+<line x1="15" y1="190" x2="15" y2="180" stroke="#000000"/>
+<line x1="15" y1="190" x2="15" y2="200" stroke="#000000"/>
+<line x1="335" y1="190" x2="335" y2="180" stroke="#000000"/>
+<line x1="335" y1="190" x2="335" y2="200" stroke="#000000"/>
+<line x1="15" y1="210" x2="15" y2="200" stroke="#000000"/>
+<line x1="15" y1="210" x2="15" y2="220" stroke="#000000"/>
+<line x1="335" y1="210" x2="335" y2="200" stroke="#000000"/>
+<line x1="335" y1="210" x2="335" y2="220" stroke="#000000"/>
+<line x1="15" y1="230" x2="15" y2="220" stroke="#000000"/>
+<line x1="15" y1="230" x2="20" y2="230" stroke="#000000"/>
+<line x1="25" y1="230" x2="20" y2="230" stroke="#000000"/>
+<line x1="25" y1="230" x2="30" y2="230" stroke="#000000"/>
+<line x1="35" y1="230" x2="30" y2="230" stroke="#000000"/>
+<line x1="35" y1="230" x2="40" y2="230" stroke="#000000"/>
+<line x1="45" y1="230" x2="40" y2="230" stroke="#000000"/>
+<line x1="45" y1="230" x2="50" y2="230" stroke="#000000"/>
+<line x1="55" y1="230" x2="50" y2="230" stroke="#000000"/>
+<line x1="55" y1="230" x2="60" y2="230" stroke="#000000"/>
+<line x1="65" y1="230" x2="60" y2="230" stroke="#000000"/>
+<line x1="65" y1="230" x2="70" y2="230" stroke="#000000"/>
+<line x1="75" y1="230" x2="70" y2="230" stroke="#000000"/>
+<line x1="75" y1="230" x2="80" y2="230" stroke="#000000"/>
+<line x1="85" y1="230" x2="80" y2="230" stroke="#000000"/>
+<line x1="85" y1="230" x2="90" y2="230" stroke="#000000"/>
+<line x1="95" y1="230" x2="90" y2="230" stroke="#000000"/>
+<line x1="95" y1="230" x2="100" y2="230" stroke="#000000"/>
+<line x1="105" y1="230" x2="100" y2="230" stroke="#000000"/>
+<line x1="105" y1="230" x2="110" y2="230" stroke="#000000"/>
+<line x1="115" y1="230" x2="110" y2="230" stroke="#000000"/>
+<line x1="115" y1="230" x2="120" y2="230" stroke="#000000"/>
+<line x1="125" y1="230" x2="120" y2="230" stroke="#000000"/>
+<line x1="125" y1="230" x2="130" y2="230" stroke="#000000"/>
+<line x1="135" y1="230" x2="130" y2="230" stroke="#000000"/>
+<line x1="135" y1="230" x2="140" y2="230" stroke="#000000"/>
+<line x1="145" y1="230" x2="140" y2="230" stroke="#000000"/>
+<line x1="145" y1="230" x2="150" y2="230" stroke="#000000"/>
+<line x1="155" y1="230" x2="150" y2="230" stroke="#000000"/>
+<line x1="155" y1="230" x2="160" y2="230" stroke="#000000"/>
+<line x1="165" y1="230" x2="160" y2="230" stroke="#000000"/>
+<line x1="165" y1="230" x2="170" y2="230" stroke="#000000"/>
+<line x1="175" y1="230" x2="170" y2="230" stroke="#000000"/>
+<line x1="175" y1="230" x2="180" y2="230" stroke="#000000"/>
+<line x1="185" y1="230" x2="180" y2="230" stroke="#000000"/>
+<line x1="185" y1="230" x2="190" y2="230" stroke="#000000"/>
+<line x1="195" y1="230" x2="190" y2="230" stroke="#000000"/>
+<line x1="195" y1="230" x2="200" y2="230" stroke="#000000"/>
+<line x1="205" y1="230" x2="200" y2="230" stroke="#000000"/>
+<line x1="205" y1="230" x2="210" y2="230" stroke="#000000"/>
+<line x1="215" y1="230" x2="210" y2="230" stroke="#000000"/>
+<line x1="215" y1="230" x2="220" y2="230" stroke="#000000"/>
+<line x1="225" y1="230" x2="220" y2="230" stroke="#000000"/>
+<line x1="225" y1="230" x2="230" y2="230" stroke="#000000"/>
+<line x1="235" y1="230" x2="230" y2="230" stroke="#000000"/>
+<line x1="235" y1="230" x2="240" y2="230" stroke="#000000"/>
+<line x1="245" y1="230" x2="240" y2="230" stroke="#000000"/>
+<line x1="245" y1="230" x2="250" y2="230" stroke="#000000"/>
+<line x1="255" y1="230" x2="250" y2="230" stroke="#000000"/>
+<line x1="255" y1="230" x2="260" y2="230" stroke="#000000"/>
+<line x1="265" y1="230" x2="260" y2="230" stroke="#000000"/>
+<line x1="265" y1="230" x2="270" y2="230" stroke="#000000"/>
+<line x1="275" y1="230" x2="270" y2="230" stroke="#000000"/>
+<line x1="275" y1="230" x2="280" y2="230" stroke="#000000"/>
+<line x1="285" y1="230" x2="280" y2="230" stroke="#000000"/>
+<line x1="285" y1="230" x2="290" y2="230" stroke="#000000"/>
+<line x1="295" y1="230" x2="290" y2="230" stroke="#000000"/>
+<line x1="295" y1="230" x2="300" y2="230" stroke="#000000"/>
+<line x1="305" y1="230" x2="300" y2="230" stroke="#000000"/>
+<line x1="305" y1="230" x2="310" y2="230" stroke="#000000"/>
+<line x1="315" y1="230" x2="310" y2="230" stroke="#000000"/>
+<line x1="315" y1="230" x2="320" y2="230" stroke="#000000"/>
+<line x1="325" y1="230" x2="320" y2="230" stroke="#000000"/>
+<line x1="325" y1="230" x2="330" y2="230" stroke="#000000"/>
+<line x1="335" y1="230" x2="335" y2="220" stroke="#000000"/>
+<line x1="335" y1="230" x2="330" y2="230" stroke="#000000"/>
+<line x1="355" y1="230" x2="350" y2="230" stroke="#555555"/>
+<line x1="355" y1="230" x2="360" y2="230" stroke="#555555"/>
+<line x1="365" y1="230" x2="360" y2="230" stroke="#555555"/>
+<line x1="365" y1="230" x2="370" y2="230" stroke="#555555"/>
+<line x1="175" y1="250" x2="175" y2="240" stroke="#555555"/>
+<line x1="175" y1="250" x2="175" y2="260" stroke="#555555"/>
+<line x1="185" y1="250" x2="185" y2="240" stroke="#555555"/>
+<line x1="185" y1="250" x2="185" y2="260" stroke="#555555"/>
+</g>
+</g>
+</svg>
+</p>
+<p>메뉴 안에서 <kbd>F2</kbd> 키는 지역 메뉴와 전역 메뉴 사이를 전환하고, <kbd>F4</kbd> 키는 보이고 있는 메뉴를 편집기에서 엽니다.
+<em>옵션 &gt; 전역 메뉴 정의</em>와 <em>지역 메뉴 정의</em>로도 편집할 수 있습니다.</p>
+<h3 id="메뉴-작성하기">메뉴 작성하기<a class="anchor" href="#%EB%A9%94%EB%89%B4-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0" aria-hidden="true">§</a></h3>
+<pre class="code" dir="ltr"><code><span class="c1"># A comment</span>
+<span class="na">~S~how the file</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">less !.!</span>
+
+<span class="k">[Archive]</span>
+<span class="na">~P~ack this file</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">tar czf !.tar.gz !.!</span>
+<span class="na">-</span>
+<span class="na">~L~ist</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">tar tf !.!</span>
+</code></pre>
+<ul>
+<li><code>Caption = command</code>가 항목 하나입니다. 그 아래에 들여 쓴 줄은 같은 항목의 명령이 더 있는 것입니다.</li>
+<li><code>[Name]</code>은 하위 메뉴를 시작하고, <code>[Name/Inner]</code>는 그 안의 하위 메뉴를 시작합니다.</li>
+<li><code>-</code>만 있는 줄은 구분선입니다.</li>
+<li>글자 앞의 <code>~</code>는 그 글자를 항목의 단축키로 만듭니다. <kbd>F1</kbd>부터 <kbd>F12</kbd>까지와 공백으로 시작하는 캡션은 그 키로
+선택됩니다.</li>
+</ul>
+<p>다음 기호는 활성 패널의 커서 위치에 있는 파일을 나타냅니다.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>쓰는 것</th>
+<th>바뀌는 것</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>!</code></td>
+<td>확장자를 뺀 이름</td>
+</tr>
+<tr>
+<td><code>.!</code></td>
+<td>점을 포함한 확장자</td>
+</tr>
+<tr>
+<td><code>!.!</code></td>
+<td>이름 전체</td>
+</tr>
+<tr>
+<td><code>!\</code></td>
+<td><code>/</code>로 끝나는 디렉터리</td>
+</tr>
+<tr>
+<td><code>!/</code></td>
+<td>끝의 <code>/</code>가 없는 디렉터리</td>
+</tr>
+<tr>
+<td><code>!!</code></td>
+<td><code>!</code> 하나</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>!</code> 대신 <code>$</code>를 쓴 같은 기호는 다른 패널의 파일을 나타냅니다. 그러므로 <code>$</code> 문자 자체는 <code>$$</code>로 씁니다. <code>%1</code>은
+활성 패널에서 표시한 이름들을 나열한 파일이고, <code>%2</code>는 다른 패널의 것입니다.</p>
+<p><code>%3</code>부터 <code>%9</code>까지는 항목을 실행할 때 물어보는 단어입니다. <code>&lt;Title</code> 줄은 질문에 제목을 붙이고, <code>&lt;=text</code>는
+처음에 채워 둘 답을 정합니다.</p>
+<p>이름은 필요한 곳에서 셸에 맞게 따옴표로 묶이므로, 이름을 따옴표로 묶지 마십시오. 명령은 직접 입력한 것처럼
+콘솔의 셸에서 실행됩니다.</p>
+<h2 id="파일-연결">파일 연결<a class="anchor" href="#%ED%8C%8C%EC%9D%BC-%EC%97%B0%EA%B2%B0" aria-hidden="true">§</a></h2>
+<p>구성 디렉터리에 있는 다른 파일 다섯 개가 파일 종류마다 어떻게 다룰지 정합니다. 각 파일에는 파일 마스크마다
+섹션이 하나씩 있습니다.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>파일</th>
+<th>정하는 것</th>
+<th>편집하는 곳</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>extensions.ini</code></td>
+<td>파일에서 <kbd>Enter</kbd> 키가 실행하는 것</td>
+<td><em>옵션 &gt; 확장자 파일 편집</em></td>
+</tr>
+<tr>
+<td><code>viewers.ini</code></td>
+<td>뷰어 대신 <kbd>F3</kbd> 키가 실행하는 것</td>
+<td><em>옵션 &gt; 뷰어</em></td>
+</tr>
+<tr>
+<td><code>editors.ini</code></td>
+<td>편집기 대신 <kbd>F4</kbd> 키가 실행하는 것</td>
+<td><em>옵션 &gt; 편집기</em></td>
+</tr>
+<tr>
+<td><code>quickrun.ini</code></td>
+<td><kbd>Ctrl+Shift+F1</kbd>부터 <kbd>Ctrl+Shift+F10</kbd>까지가 실행하는 것</td>
+<td><em>옵션 &gt; 빠른 실행 파일 편집</em></td>
+</tr>
+<tr>
+<td><code>highlight.ini</code></td>
+<td>편집기와 뷰어가 파일에 색을 입히는 방법, 그리고 그 파일에 대한 편집기의 옵션</td>
+<td><em>옵션 &gt; 강조 파일 편집</em></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><kbd>Alt+F3</kbd> 키는 언제나 Navigator 자체의 뷰어를 씁니다. <kbd>Alt+F4</kbd> 키는 <kbd>F4</kbd> 키가 Navigator의 편집기를 쓰는 동안
+<code>editors.ini</code>의 프로그램을 쓰고, 그 반대도 마찬가지입니다. <a href="editor.html#%ED%8C%8C%EC%9D%BC-%EC%97%B4%EA%B8%B0">편집기</a>를 참조하십시오.
+각 파일은 Navigator가 처음 시작할 때 예제와 함께 작성됩니다. <code>highlight.ini</code>는 <a href="editor.html#%EA%B5%AC%EB%AC%B8-%EA%B0%95%EC%A1%B0">구문
+강조</a>에서 설명합니다.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>도움말</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>설치</a>
+<a href="customizing.html" data-key="F3" rel="previous"><span class="key">3</span>이전</a>
+<a href="calculator.html" data-key="F4" rel="next"><span class="key">4</span>다음</a>
+</footer>
+</body>
+</html>

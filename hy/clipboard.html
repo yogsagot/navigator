@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="hy" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Պատճենում և տեղադրում Navigator-ում - Navigator</title>
+<meta name="description" content="Տերմինալային ծրագրում պատճենելն ու տեղադրելը ավելի բարդ է, քան թվում է։ Navigator-ը պատուհան չունի, ուստի չի կարող անմիջապես խոսել ձեր աշխատասեղանի սեղմատախտակի հետ, ինչպես գրաֆիկական խմբագրիչը։...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Պատճենում և տեղադրում Navigator-ում</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">Բ</span>ովանդակություն</a>
+    <a href="../install/index.html"><span class="hot">Տ</span>եղադրում</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">Լ</span>եզու</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="clipboard.html" lang="hy" aria-current="true">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Տ</span>առատեսակ</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Համակարգի հավասարալայն տառատեսակը</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Բովանդակություն</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Բովանդակություն">
+    <div class="frame">
+      <p class="caption">Բովանդակություն</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Navigator-ի ուղեցույց</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Ֆայլեր և թղթապանակներ.</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Վահանակներ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Ֆայլերի գործողություններ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Արխիվներ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Համեմատում</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Թղթապանակների ծառեր</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Սկավառակից բացի այլ վայրեր</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Աշխատանք root-ով</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Կապեր</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Էջանիշներ</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Ֆայլերը դիտելը և փոփոխելը.</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Դիտիչը</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Խմբագրիչը</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Մակրոներ</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Աշխատանք Navigator-ի հետ.</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Հրամանի տողը և կոնսոլը</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Navigator-ի գործարկումը</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Պատուհաններ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Երկխոսության պատուհաններ</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Պատճենում և տեղադրում</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D5%A1%D6%80%D5%A1%D5%A3-%D5%BD%D5%AF%D5%AB%D5%A6%D5%A2">Արագ սկիզբ</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D5%BD%D5%BF%D5%A5%D5%B2%D5%B6%D5%A5%D6%80">Ստեղներ</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D5%B4%D5%AF%D5%B6%D5%AB%D5%AF%D5%A8-%D6%87-%D5%A1%D5%BC%D5%A1%D5%BB%D5%B6%D5%A1%D5%B5%D5%AB%D5%B6-%D5%A8%D5%B6%D5%BF%D6%80%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6%D5%A8">Մկնիկը և առաջնային ընտրությունը</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D5%B1%D5%A5%D6%80-%D5%BF%D5%A5%D6%80%D5%B4%D5%AB%D5%B6%D5%A1%D5%AC%D5%AB-%D5%BD%D5%A5%D6%83%D5%A1%D5%AF%D5%A1%D5%B6-%D5%BF%D5%A5%D5%B2%D5%A1%D5%A4%D6%80%D5%B8%D6%82%D5%B4%D5%A8">Ձեր տերմինալի սեփական տեղադրումը</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D5%B0%D5%A1%D5%B4%D5%A1%D5%AF%D5%A1%D6%80%D5%A3%D5%AB-%D5%BD%D5%A5%D5%B2%D5%B4%D5%A1%D5%BF%D5%A1%D5%AD%D5%BF%D5%A1%D5%AF-%D5%AF%D5%A1%D6%80%D5%A3%D5%A1%D5%BE%D5%B8%D6%80%D5%B8%D6%82%D5%B4%D5%A8">«Համակարգի սեղմատախտակ» կարգավորումը</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D5%B6%D5%B7%D5%B8%D6%82%D5%B4%D5%B6%D5%A5%D6%80-%D5%BF%D5%A5%D6%80%D5%B4%D5%AB%D5%B6%D5%A1%D5%AC%D5%B6%D5%A5%D6%80%D5%AB-%D5%B4%D5%A1%D5%BD%D5%AB%D5%B6">Նշումներ տերմինալների մասին</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D5%A1%D5%BC%D5%A1%D5%B6%D6%81-%D5%BD%D5%A5%D5%B2%D5%B4%D5%A1%D5%BF%D5%A1%D5%AD%D5%BF%D5%A1%D5%AF%D5%AB-%D5%A3%D5%B8%D6%80%D5%AE%D5%AB%D6%84%D5%AB">Առանց սեղմատախտակի գործիքի</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D5%B0%D5%A5%D5%BC%D5%A1%D5%BE%D5%B8%D6%80-%D5%BD%D5%A5%D6%80%D5%BE%D5%A5%D6%80%D5%B8%D6%82%D5%B4-ssh-%D5%B8%D5%BE">Հեռավոր սերվերում ssh-ով</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%D5%AD%D5%B6%D5%A4%D5%AB%D6%80%D5%B6%D5%A5%D6%80%D5%AB-%D5%AC%D5%B8%D6%82%D5%AE%D5%B8%D6%82%D5%B4">Խնդիրների լուծում</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%D5%BD%D5%BF%D5%A5%D5%B2%D5%B6%D5%A5%D6%80%D5%AB-%D6%83%D5%B8%D6%83%D5%B8%D5%AD%D5%B8%D6%82%D5%B4%D5%A8">Ստեղների փոփոխումը</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Կարգավորումներ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Ստեղներ և գույներ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="user-menu.html">Օգտվողի մենյուն և ֆայլերի կապակցումները</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Գործիքներ.</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="calculator.html">Հաշվիչը</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="utilities.html">Գործիքներ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="game.html">Խաղը</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="help.html">Ուղեցույցի ուղեցույց</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="hy" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Պատճենում և տեղադրում Navigator-ում</h1>
+<article>
+<p>Տերմինալային ծրագրում պատճենելն ու տեղադրելը ավելի բարդ է, քան թվում է։ Navigator-ը պատուհան չունի, ուստի չի կարող
+անմիջապես խոսել ձեր աշխատասեղանի սեղմատախտակի հետ, ինչպես գրաֆիկական խմբագրիչը։ Նրա առջև երկու ճանապարհ կա.</p>
+<ul>
+<li><strong>Սեղմատախտակի փոքր գործիք</strong>, տեղադրված ձեր համակարգչում (<code>xclip</code> կամ <code>xsel</code>՝ X11-ում, <code>wl-clipboard</code>՝
+Wayland-ում)։ Navigator-ը տեքստը հանձնում է գործիքին, իսկ գործիքը այն դնում է սեղմատախտակին։ Սա հուսալի ճանապարհն է։</li>
+<li><strong>Ձեր տերմինալը</strong>։ Navigator-ը կարող է խնդրել տերմինալին տեքստը դնել սեղմատախտակին կամ կարդալ այն հետ։ Որոշ
+տերմինալներ դա անում են, որոշները նախ հարցնում են ձեզ, իսկ որոշները հարցումն ընդհանրապես անտեսում են։</li>
+</ul>
+<p>Դրանից բացի, տերմինալները որոշ ստեղներ պահում են իրենց համար, ուստի մի տերմինալում պատճենող ստեղնը կարող է
+մյուսում երբեք չհասնել Navigator-ին։ Այս ուղեցույցը բացատրում է, թե որտեղ ինչն է աշխատում և ինչպես կարգավորել
+ամեն ինչ, որպեսզի պարզապես աշխատի։</p>
+<h2 id="արագ-սկիզբ">Արագ սկիզբ<a class="anchor" href="#%D5%A1%D6%80%D5%A1%D5%A3-%D5%BD%D5%AF%D5%AB%D5%A6%D5%A2" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Տեղադրեք սեղմատախտակի գործիք։</strong> Պարզեք, թե աշխատասեղանի ինչ տեսակի աշխատաշրջան եք օգտագործում.</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Ապա տեղադրեք դրա գործիքը.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Աշխատաշրջան</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code>-ը նույնքան լավ է աշխատում, որքան <code>xclip</code>-ը. պետք է միայն մեկը։</p>
+</li>
+<li>
+<p><strong>Խմբագրիչում օգտագործեք Ctrl+C, Ctrl+X և Ctrl+V։</strong> Դրանք աշխատում են մինչ այժմ փորձարկված բոլոր տերմինալներում։</p>
+</li>
+<li>
+<p><strong>Եթե օգտագործում եք Ghostty</strong>, ավելացրեք այս տողերը <code>~/.config/ghostty/config</code>-ում (կամ <code>config.ghostty</code>-ում) և
+վերագործարկեք Ghostty-ն.</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>Շատերին պետք է միայն սա։ Ուղեցույցի մնացածը դրա մանրամասներն են։ Navigator-ը աշխատեցնո՞ւմ եք սերվերում ssh-ով։
+Տես <a href="#%D5%B0%D5%A5%D5%BC%D5%A1%D5%BE%D5%B8%D6%80-%D5%BD%D5%A5%D6%80%D5%BE%D5%A5%D6%80%D5%B8%D6%82%D5%B4-ssh-%D5%B8%D5%BE">Հեռավոր սերվերում ssh-ով</a>։</p>
+<h2 id="ստեղներ">Ստեղներ<a class="anchor" href="#%D5%BD%D5%BF%D5%A5%D5%B2%D5%B6%D5%A5%D6%80" aria-hidden="true">§</a></h2>
+<p>Ստեղները կախված են նրանից, թե Navigator-ում որտեղ եք։</p>
+<h3 id="խմբագրիչում-f4">Խմբագրիչում (F4)<a class="anchor" href="#%D5%AD%D5%B4%D5%A2%D5%A1%D5%A3%D6%80%D5%AB%D5%B9%D5%B8%D6%82%D5%B4-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Ինչ անել</th>
+<th>Սեղմել</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Պատճենել</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins կամ Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Կտրել</td>
+<td><strong>Ctrl+X</strong>, Shift+Del կամ Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Տեղադրել</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins կամ Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>Ջնջել նշված բլոկը առանց պատճենելու</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Բոլոր չորսը կան նաև <strong>Խմբագրիչ</strong> մենյուի վերևում (մենյուի գոտում, երբ խմբագրիչը ակտիվ է)։</p>
+<p>Պատճենումը և կտրումը աշխատում են նշված բլոկի վրա։ Բլոկ նշելու համար կուրսորը տեղափոխելիս պահեք Shift-ը կամ քաշեք
+մկնիկով։</p>
+<p>Ստեղների երեք հավաքածու կա, որովհետև ոչ մի հավաքածու ամենուր չի աշխատում.</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong>-ը DOS Navigator-ի սկզբնական ստեղներն են։ Որոշ տերմինալներ Ctrl+Ins-ը և
+Shift+Ins-ը պահում են իրենց համար (տես <a href="#%D5%B6%D5%B7%D5%B8%D6%82%D5%B4%D5%B6%D5%A5%D6%80-%D5%BF%D5%A5%D6%80%D5%B4%D5%AB%D5%B6%D5%A1%D5%AC%D5%B6%D5%A5%D6%80%D5%AB-%D5%B4%D5%A1%D5%BD%D5%AB%D5%B6">Նշումներ տերմինալների մասին</a>)։</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong>-ը այն ստեղներն են, որ օգտագործում են մյուս բոլոր ծրագրերը։</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong>-ը պահեստային հավաքածու է՝ այն դեպքի համար, եթե ձեր տերմինալը կամ
+աշխատասեղանը վերցնում է մյուս երկուսը։</li>
+</ul>
+<blockquote>
+<p><strong>DOS Navigator-ից եք գալիս՞։</strong> Նրա խմբագրիչում Ctrl+C, Ctrl+X և Ctrl+V-ն նշանակում էին Page Down, կուրսորը ներքև
+և ներդրման/վերագրման փոխարկում (WordStar-ի ստեղներ)։ Navigator-ը դրանք փոխարենը օգտագործում է սեղմատախտակի համար։
+PgDn-ը, Down-ը և Ins-ը դեռ անում են այդ գործերը։ WordStar-ի մյուս ստեղները (Ctrl+K…, Ctrl+Q…, Ctrl+E, Ctrl+S և
+այլն) նույնպես լռելյայն կցված չեն. դրանք հետ ստանալու համար բեռնեք <code>keybindings_wordstar.ini</code>-ն
+<em>Ընտրանքներ &gt; Կազմաձևում &gt; Ստեղների կցումներ &gt; Բեռնել</em>-ով, կամ <code>keybindings_dn151.ini</code>-ն, որպեսզի ստանաք նաև DN-ի
+Ctrl+C/X/V-ն։</p>
+</blockquote>
+<h3 id="երկխոսության-մուտքագրման-տողերում-և-հրամանի-տողում">Երկխոսության մուտքագրման տողերում և հրամանի տողում<a class="anchor" href="#%D5%A5%D6%80%D5%AF%D5%AD%D5%B8%D5%BD%D5%B8%D6%82%D5%A9%D5%B5%D5%A1%D5%B6-%D5%B4%D5%B8%D6%82%D5%BF%D6%84%D5%A1%D5%A3%D6%80%D5%B4%D5%A1%D5%B6-%D5%BF%D5%B8%D5%B2%D5%A5%D6%80%D5%B8%D6%82%D5%B4-%D6%87-%D5%B0%D6%80%D5%A1%D5%B4%D5%A1%D5%B6%D5%AB-%D5%BF%D5%B8%D5%B2%D5%B8%D6%82%D5%B4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Ինչ անել</th>
+<th>Սեղմել</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Պատճենել</td>
+<td>Ctrl+Ins. պատճենում է ընտրվածը, կամ ամբողջ տողը, եթե ոչինչ ընտրված չէ։ Ctrl+C-ն պատճենում է ընտրվածը։</td>
+</tr>
+<tr>
+<td>Կտրել</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Տեղադրել</td>
+<td>Shift+Ins կամ Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Տողում տեքստ ընտրելու համար պահեք Shift-ը և տեղափոխեք կուրսորը կամ քաշեք մկնիկով։</p>
+<p>Վահանակների տակի հրամանի տողում <strong>Ctrl+E-ն և Ctrl+X-ը հրամանների պատմությամբ գնում են հետ և առաջ</strong>, ուստի այնտեղ
+Ctrl+X-ը չի կտրում։</p>
+<h3 id="կոնսոլում-ctrlo">Կոնսոլում (Ctrl+O)<a class="anchor" href="#%D5%AF%D5%B8%D5%B6%D5%BD%D5%B8%D5%AC%D5%B8%D6%82%D5%B4-ctrlo" aria-hidden="true">§</a></h3>
+<p>Տեքստը ընտրեք մկնիկով քաշելով, կամ կրկնակի սեղմեք բառի վրա։ Ապա.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Ինչ անել</th>
+<th>Սեղմել</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Պատճենել</td>
+<td>Ctrl+Ins, կամ Ctrl+C, երբ ոչ մի ծրագիր չի աշխատում</td>
+</tr>
+<tr>
+<td>Տեղադրել</td>
+<td>Ձեր տերմինալի սեփական տեղադրման ստեղնը (սովորաբար Ctrl+Shift+V), կամ միջին սեղմում</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Երբ կոնսոլում ծրագիր է աշխատում, Ctrl+C-ն գնում է այդ ծրագրին (սովորաբար՝ այն կանգնեցնելու համար), ինչպես և սպասում
+եք։ Ձեր տեղադրած տեքստն էլ գնում է աշխատող ծրագրին։</p>
+<h3 id="պատճենելու-այլ-եղանակներ">Պատճենելու այլ եղանակներ<a class="anchor" href="#%D5%BA%D5%A1%D5%BF%D5%B3%D5%A5%D5%B6%D5%A5%D5%AC%D5%B8%D6%82-%D5%A1%D5%B5%D5%AC-%D5%A5%D5%B2%D5%A1%D5%B6%D5%A1%D5%AF%D5%B6%D5%A5%D6%80" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Հաշվիչ</strong>. <em>Պատճենել</em> կոճակը (Դասական) և <em>Հաշվիչ &gt; Պատճենել</em> (ամեն տեսքում) արդյունքը դնում են սեղմատախտակին։</li>
+<li><strong>Էկրանի բռնիչ</strong> (Alt+Shift+Ins). տարածքը տեղափոխեք և չափափոխեք սլաքներով և Shift+սլաքներով, ապա սեղմեք Enter՝
+էկրանի այդ մասը որպես տեքստ պատճենելու համար, կամ տարածքը քաշեք մկնիկով, և այն պատճենվում է, երբ բաց թողնեք։ Esc-ը
+կամ աջ սեղմումը դուրս է գալիս առանց պատճենելու։</li>
+<li><strong>Սյան գումար</strong> (Alt+Ins խմբագրիչում, ուղղահայաց բլոկները միացված). գումարում է նշված սյան թվերը և ընդհանուրը դնում
+է սեղմատախտակին։</li>
+</ul>
+<h2 id="մկնիկը-և-առաջնային-ընտրությունը">Մկնիկը և առաջնային ընտրությունը<a class="anchor" href="#%D5%B4%D5%AF%D5%B6%D5%AB%D5%AF%D5%A8-%D6%87-%D5%A1%D5%BC%D5%A1%D5%BB%D5%B6%D5%A1%D5%B5%D5%AB%D5%B6-%D5%A8%D5%B6%D5%BF%D6%80%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6%D5%A8" aria-hidden="true">§</a></h2>
+<p>Linux-ում իրականում երկու սեղմատախտակ կա.</p>
+<ul>
+<li><strong>սեղմատախտակը</strong>, որը լցվում է Պատճենելով և կարդացվում է Տեղադրելով.</li>
+<li><strong>առաջնային ընտրությունը</strong>, որը լցվում է տեքստն ընտրելով և տեղադրվում է մկնիկի միջին կոճակով։</li>
+</ul>
+<p>Navigator-ը հետևում է նույն սովորույթին։ Երբ խմբագրիչում, կոնսոլում կամ մուտքագրման տողում տեքստի վրայով քաշում
+եք, այն դառնում է առաջնային ընտրություն, իսկ <strong>միջին սեղմումը</strong> տեղադրում է առաջնային ընտրությունը։ <strong>Կրկնակի
+սեղմումը</strong> ընտրում է բառ։</p>
+<p>Քանի որ Navigator-ը ինքն է օգտագործում մկնիկը, ձեր տերմինալի սեփական մկնիկային ընտրությունը անհասանելի է, քանի դեռ
+Navigator-ն աշխատում է։ Այն միևնույնն է օգտագործելու համար (տեքստն ընտրելու տերմինալի եղանակով կամ նրա աջ սեղմման
+մենյուին հասնելու համար) քաշելիս կամ սեղմելիս <strong>պահեք Shift-ը</strong>։ Դա աշխատում է տերմինալների մեծ մասում։</p>
+<h2 id="ձեր-տերմինալի-սեփական-տեղադրումը">Ձեր տերմինալի սեփական տեղադրումը<a class="anchor" href="#%D5%B1%D5%A5%D6%80-%D5%BF%D5%A5%D6%80%D5%B4%D5%AB%D5%B6%D5%A1%D5%AC%D5%AB-%D5%BD%D5%A5%D6%83%D5%A1%D5%AF%D5%A1%D5%B6-%D5%BF%D5%A5%D5%B2%D5%A1%D5%A4%D6%80%D5%B8%D6%82%D5%B4%D5%A8" aria-hidden="true">§</a></h2>
+<p>Ձեր տերմինալը տեղադրման սեփական ստեղն ունի, սովորաբար <strong>Ctrl+Shift+V</strong>, և Տեղադրել կետ իր մենյուում։ Այդ տեղադրումը
+կատարում է տերմինալը. այն աշխատասեղանի սեղմատախտակի պարունակությունը Navigator-ի մեջ մուտքագրում է այնպես, կարծես
+դուք եք մուտքագրել։ Այն աշխատում է՝ ինչ էլ լինեն Navigator-ի կարգավորումները, և անկախ նրանից՝ սեղմատախտակի գործիք
+տեղադրված է, թե ոչ։</p>
+<p>Ահա թե ինչու մեկ այլ ծրագրում պատճենված տեքստի տեղադրումը կարող է լավ աշխատել, իսկ Navigator-ից <em>դուրս</em> պատճենելը՝
+ոչ. առաջին ուղղությունը տերմինալի գործն է, երկրորդը՝ Navigator-ինը։</p>
+<h2 id="համակարգի-սեղմատախտակ-կարգավորումը">«Համակարգի սեղմատախտակ» կարգավորումը<a class="anchor" href="#%D5%B0%D5%A1%D5%B4%D5%A1%D5%AF%D5%A1%D6%80%D5%A3%D5%AB-%D5%BD%D5%A5%D5%B2%D5%B4%D5%A1%D5%BF%D5%A1%D5%AD%D5%BF%D5%A1%D5%AF-%D5%AF%D5%A1%D6%80%D5%A3%D5%A1%D5%BE%D5%B8%D6%80%D5%B8%D6%82%D5%B4%D5%A8" aria-hidden="true">§</a></h2>
+<p><strong>Ընտրանքներ &gt; Կազմաձևում &gt; Համակարգի կարգավորում &gt; Համակարգի սեղմատախտակ</strong></p>
+<ul>
+<li><strong>Միացված</strong> (լռելյայն). Պատճենելը տեքստը դնում է ձեր աշխատասեղանի սեղմատախտակին, որպեսզի մյուս ծրագրերը կարողանան
+այն տեղադրել, իսկ Տեղադրելը կարդում է աշխատասեղանի սեղմատախտակը։</li>
+<li><strong>Անջատված</strong>. Navigator-ը պահում է սեփական մասնավոր սեղմատախտակ, ինչպես DOS Navigator-ն էր անում։ Ձեր պատճենածից
+ոչինչ դուրս չի գալիս Navigator-ից։ Ձեր տերմինալի սեփական տեղադրումը (Ctrl+Shift+V) դեռ բերում է այն, ինչ պահում
+է աշխատասեղանի սեղմատախտակը։</li>
+</ul>
+<p>Navigator-ը միշտ պահում է վերջին պատճենածի իր սեփական օրինակը՝ ինչպես էլ սա սահմանված լինի։</p>
+<h2 id="նշումներ-տերմինալների-մասին">Նշումներ տերմինալների մասին<a class="anchor" href="#%D5%B6%D5%B7%D5%B8%D6%82%D5%B4%D5%B6%D5%A5%D6%80-%D5%BF%D5%A5%D6%80%D5%B4%D5%AB%D5%B6%D5%A1%D5%AC%D5%B6%D5%A5%D6%80%D5%AB-%D5%B4%D5%A1%D5%BD%D5%AB%D5%B6" aria-hidden="true">§</a></h2>
+<p>Որոշ տերմինալներ ստեղներ պահում են իրենց համար՝ նախքան Navigator-ը դրանք կտեսնի, և նրանք տարբերվում են նրանով,
+թե թույլ են տալիս ծրագրին օգտագործել սեղմատախտակը։</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Տերմինալ</th>
+<th>Վերցնում է իր համար</th>
+<th>Թույլ է տալիս Navigator-ին օգտագործել սեղմատախտակը</th>
+<th>Ինչ անել</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Պատճենել՝ այո։ Տեղադրել՝ նախ հարցնում է ձեզ</td>
+<td>Արձակել ստեղները (ստորև)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (չի կարելի փոխել)</td>
+<td>Ոչ</td>
+<td>Տեղադրել սեղմատախտակի գործիք. օգտագործել Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm և այլ JetBrains տերմինալներ</strong></td>
+<td>–</td>
+<td>Ոչ</td>
+<td>Տեղադրել սեղմատախտակի գործիք</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Լռելյայն Ghostty-ն օգտագործում է <strong>Ctrl+Ins</strong>-ը իր ընտրածը պատճենելու և <strong>Shift+Ins</strong>-ը առաջնային ընտրությունը
+տեղադրելու համար, ուստի այդ ստեղները երբեք չեն հասնում Navigator-ին։ Այն օգտագործում է նաև Shift+PgUp, Shift+PgDn,
+Shift+Home և Shift+End՝ ոլորելու համար, մինչդեռ խմբագրիչին դրանք պետք են տեքստ նշելու համար։ Ավելացրեք սա Ghostty-ի
+կազմաձևման ֆայլում և վերագործարկեք Ghostty-ն (փակեք բոլոր պատուհանները. նոր ներդիրը բավարար չէ).</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>Հենց Ghostty-ում դեռ կարող եք պատճենել և տեղադրել Ctrl+Shift+C-ով և Ctrl+Shift+V-ով։</p>
+<p>Ghostty-ն թույլտվություն է հարցնում, նախքան ծրագիրը կկարդա սեղմատախտակը։ Եթե սեղմատախտակի գործիք տեղադրված չէ,
+Navigator-ը ձեր պատասխանին չի սպասում և փոխարենը տեղադրում է իր վերջին պատճենածը։ Որպեսզի Navigator-ը սեղմատախտակը
+կարդա առանց հարցնելու, ավելացրեք.</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Տեսնելու համար, թե Ghostty-ն ինչ ստեղներ է կցում, գործարկեք <code>ghostty +list-keybinds --default</code>։</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>Այս տերմինալները բոլորը կառուցված են նույն գրադարանով (VTE), որը ինքն է մշակում <strong>Ctrl+Ins</strong>-ը (պատճենել) և
+<strong>Shift+Ins</strong>-ը (տեղադրել առաջնային ընտրությունը)։ Այս ստեղները հետ տալու կարգավորում չկա, ուստի փոխարենը օգտագործեք
+<strong>Ctrl+C / Ctrl+X / Ctrl+V</strong>-ը (կամ Ctrl+Alt+C / X / V)։</p>
+<p>Դրանք նաև անտեսում են ծրագրի՝ սեղմատախտակն օգտագործելու հարցումները, ուստի Navigator-ից դուրս պատճենելու համար
+<strong>սեղմատախտակի գործիք պարտադիր է</strong>։</p>
+<p><strong>xfce4-terminal</strong>-ում բացեք նաև <em>Edit &gt; Preferences &gt; Advanced</em> և միացրեք <strong>Disable all menu access keys</strong> և
+<strong>Disable menu shortcut key</strong>։ Հակառակ դեպքում տերմինալը բացում է իր սեփական մենյուները Alt+E, Alt+F, Alt+V, Alt+T,
+Alt+B, Alt+H և F10-ով, որոնք օգտագործում է Navigator-ը։ Սա սեղմատախտակի հետ կապ չունի, բայց հաջորդ բանն է, որի
+հետ կհանդիպեք։</p>
+<h3 id="pycharm-և-jetbrains-ի-մյուս-ide-ները">PyCharm և JetBrains-ի մյուս IDE-ները<a class="anchor" href="#pycharm-%D6%87-jetbrains-%D5%AB-%D5%B4%D5%B5%D5%B8%D6%82%D5%BD-ide-%D5%B6%D5%A5%D6%80%D5%A8" aria-hidden="true">§</a></h3>
+<p>Ներկառուցված տերմինալն անտեսում է ծրագրի՝ սեղմատախտակն օգտագործելու հարցումները, ուստի տեղադրեք սեղմատախտակի
+գործիք։ Երբ <em>Համակարգի սեղմատախտակ</em>-ը անջատված է, Navigator-ի ներսում պատճենելը և տեղադրելը աշխատում են առանց
+գործիքի։</p>
+<h2 id="առանց-սեղմատախտակի-գործիքի">Առանց սեղմատախտակի գործիքի<a class="anchor" href="#%D5%A1%D5%BC%D5%A1%D5%B6%D6%81-%D5%BD%D5%A5%D5%B2%D5%B4%D5%A1%D5%BF%D5%A1%D5%AD%D5%BF%D5%A1%D5%AF%D5%AB-%D5%A3%D5%B8%D6%80%D5%AE%D5%AB%D6%84%D5%AB" aria-hidden="true">§</a></h2>
+<p>Navigator-ը աշխատում է նաև առանց տեղադրված սեղմատախտակի գործիքի.</p>
+<ul>
+<li>Պատճենումը և տեղադրումը <strong>Navigator-ի ներսում</strong> աշխատում են։ Երբ աշխատասեղանի սեղմատախտակը չի կարող կարդացվել,
+Navigator-ը տեղադրում է իր վերջին պատճենածը։ Առաջին անգամ, երբ դա պատահում է, հաղորդագրությունը առաջարկում է
+տեղադրել սեղմատախտակի գործիք։</li>
+<li><strong>Navigator-ից</strong> այլ ծրագրեր պատճենելը աշխատում է միայն եթե ձեր տերմինալը ընդունում է հարցումը (Ghostty-ն
+ընդունում է. xfce4-terminal-ը, GNOME Terminal-ը և PyCharm-ը՝ ոչ)։</li>
+<li>Այլ ծրագրերից <strong>Navigator</strong> տեղադրելը միշտ աշխատում է ձեր տերմինալի սեփական տեղադրման ստեղնով (Ctrl+Shift+V)։</li>
+</ul>
+<p>Բանն այն է, որ Navigator-ի Տեղադրելը կարող է այդ դեպքում տեղադրել այն, <em>ինչ վերջին անգամ պատճենել եք Navigator-ում</em>,
+այլ ոչ թե այն, ինչ պատճենել եք մեկ այլ ծրագրում դրանից հետո։</p>
+<h2 id="հեռավոր-սերվերում-ssh-ով">Հեռավոր սերվերում ssh-ով<a class="anchor" href="#%D5%B0%D5%A5%D5%BC%D5%A1%D5%BE%D5%B8%D6%80-%D5%BD%D5%A5%D6%80%D5%BE%D5%A5%D6%80%D5%B8%D6%82%D5%B4-ssh-%D5%B8%D5%BE" aria-hidden="true">§</a></h2>
+<p>Երբ Navigator-ը աշխատեցնում եք մեկ այլ մեքենայում ssh-ով, Navigator-ը աշխատում է <em>այնտեղ</em>, բայց ձեզ պետք եղած
+սեղմատախտակը <em>ձեր</em> համակարգչում է։ Սերվերի սեղմատախտակի գործիքը ինքնին չի կարող օգնել. սերվերը աշխատասեղան չունի,
+ուստի այնտեղի <code>xclip</code>-ը տեքստը դնելու տեղ չունի։ Բացը կամրջելու երեք եղանակ կա, և կարող եք մեկից ավելին օգտագործել։</p>
+<p><strong>Navigator-ի ներսում պատճենելը և տեղադրելը միշտ աշխատում է</strong>՝ ինչ էլ կարգավորեք։ Երբ ձեր համակարգչի
+սեղմատախտակին չի հաջողվում հասնել, Navigator-ը տեղադրում է իր վերջին պատճենածը։</p>
+<h3 id="տեղադրում-ձեր-տերմինալի-տեղադրման-ստեղնը">Տեղադրում. ձեր տերմինալի տեղադրման ստեղնը<a class="anchor" href="#%D5%BF%D5%A5%D5%B2%D5%A1%D5%A4%D6%80%D5%B8%D6%82%D5%B4-%D5%B1%D5%A5%D6%80-%D5%BF%D5%A5%D6%80%D5%B4%D5%AB%D5%B6%D5%A1%D5%AC%D5%AB-%D5%BF%D5%A5%D5%B2%D5%A1%D5%A4%D6%80%D5%B4%D5%A1%D5%B6-%D5%BD%D5%BF%D5%A5%D5%B2%D5%B6%D5%A8" aria-hidden="true">§</a></h3>
+<p>Ձեր տերմինալի սեփական տեղադրումը (սովորաբար <strong>Ctrl+Shift+V</strong>, կամ նրա մենյուն) ձեր տեղական սեղմատախտակը մուտքագրում
+է ssh աշխատաշրջանի մեջ։ Այն կարգավորում չի պահանջում և ձեր համակարգչից տեքստ բերելու ամենաարագ եղանակն է, քանի որ
+ոչինչ չի պետք հետ ուղևորվի այն բերելու համար։ Navigator-ի սեփական Տեղադրել ստեղները պետք են միայն այն տեքստի համար,
+որ պատճենել եք Navigator-ում։</p>
+<h3 id="պատճենում-ձեր-տերմինալը-osc-52">Պատճենում. ձեր տերմինալը (OSC 52)<a class="anchor" href="#%D5%BA%D5%A1%D5%BF%D5%B3%D5%A5%D5%B6%D5%B8%D6%82%D5%B4-%D5%B1%D5%A5%D6%80-%D5%BF%D5%A5%D6%80%D5%B4%D5%AB%D5%B6%D5%A1%D5%AC%D5%A8-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator-ը խնդրում է ձեր տեղական տերմինալին պատճենված տեքստը դնել ձեր սեղմատախտակին՝ օգտագործելով տերմինալի OSC 52
+կոչվող հնարավորությունը։ Հարցումը ssh կապով անցնում է ինչպես ցանկացած այլ ելք, ուստի սերվերում ոչինչ պետք չէ։ Աշխատում
+է թե ոչ՝ կախված է ձեր <strong>տեղական</strong> տերմինալից.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Տերմինալ</th>
+<th>Պատճենում դուրս</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Աշխատում է</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Աշխատում է (<code>clipboard_control</code>-ը պետք է թույլ տա <code>write-clipboard</code>, ինչպես լռելյայն թույլ է տալիս)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Աշխատում է (<code>[terminal]</code>-ում <code>osc52</code>-ը չպետք է լինի <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>Չի աջակցվում. օգտագործեք X11 փոխանցումը (ստորև)</td>
+</tr>
+<tr>
+<td>PyCharm և այլ JetBrains տերմինալներ</td>
+<td>Չի աջակցվում</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Ձեր տերմինալը Navigator-ից առանց փորձարկելու համար սերվերում գործարկեք սա և ապա տեղադրեք ձեր համակարգչում.</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>Եթե <code>hello</code>-ն հասնում է, Navigator-ից պատճենելն էլ կաշխատի։ Եթե ոչ, ձեր տերմինալն անտեսում է OSC 52-ը։</p>
+<p>OSC 52-ը կարող է նաև <em>կարդալ</em> սեղմատախտակը, բայց տերմինալների մեծ մասը հրաժարվում է կամ նախ հարցնում է ձեզ,
+ուստի տեղադրելու համար օգտագործեք տերմինալի տեղադրման ստեղնը։</p>
+<h3 id="երկու-ուղղություններով-x11-փոխանցում">Երկու ուղղություններով. X11 փոխանցում<a class="anchor" href="#%D5%A5%D6%80%D5%AF%D5%B8%D6%82-%D5%B8%D6%82%D5%B2%D5%B2%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6%D5%B6%D5%A5%D6%80%D5%B8%D5%BE-x11-%D6%83%D5%B8%D5%AD%D5%A1%D5%B6%D6%81%D5%B8%D6%82%D5%B4" aria-hidden="true">§</a></h3>
+<p>ssh-ը կարող է X11 կապերը սերվերից հետ տանել ձեր համակարգիչ։ Այդ դեպքում սերվերը ստանում է <code>DISPLAY</code>, որը տանում է ձեր
+աշխատասեղանին, և սերվերի վրա Navigator-ի սեղմատախտակի գործիքը հասնում է <strong>ձեր</strong> սեղմատախտակին՝ թե պատճենելու, թե
+տեղադրելու համար, ինչ էլ ձեր տերմինալն աջակցի։</p>
+<p>Ձեզ պետք է.</p>
+<ul>
+<li><strong>Ձեր համակարգչում</strong>. X սերվեր։ Ցանկացած X11 աշխատասեղան ունի այն. Wayland-ում XWayland-ը կատարում է գործը և
+սեղմատախտակը կիսում է Wayland-ի ծրագրերի հետ։</li>
+<li><strong>Սերվերում</strong>. <code>xclip</code> (կամ <code>xsel</code>) և <code>xauth</code> (<code>sudo apt install xclip xauth</code>, կամ <code>sudo dnf install xclip xorg-x11-xauth</code>), և <code>X11Forwarding yes</code> <code>/etc/ssh/sshd_config</code>-ում, որը բաշխումների մեծ մասն արդեն դնում է։ Ստուգեք
+<code>sudo sshd -T | grep -i x11forwarding</code>-ով։</li>
+</ul>
+<p>Ապա միացեք <strong><code>-Y</code></strong>-ով.</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>Առաջին անգամ կարող եք տեսնել <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>։ Դա անվնաս է. <code>xauth</code>-ը
+ստեղծում է ֆայլը, և հաղորդագրությունն այլևս չի գալիս։ Աշխատելը ստուգելու համար.</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>Navigator-ը գործարկեք նույն աշխատաշրջանից՝ <em>Համակարգի սեղմատախտակ</em>-ը միացված։ Որպեսզի X11-ը փոխանցվի ամեն անգամ, երբ
+միանում եք այդ սերվերին, ավելացրեք սա ձեր համակարգչի <code>~/.ssh/config</code>-ում.</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>Ինչ պետք է իմանալ.</p>
+<ul>
+<li><strong>Անվտանգություն։</strong> <code>-Y</code>-ը ձեր X աշխատաշրջանը վստահում է սերվերին. նրա վրայի ծրագիրը կամ այնտեղ root ունեցող ցանկացած
+մեկը, քանի դեռ կապակցված եք, կարող է կարդալ ձեր ստեղնաշարի մուտքը, ձեր էկրանը և ձեր սեղմատախտակը։ Օգտագործեք այն միայն
+ձեր վստահած սերվերների հետ։ Սովորական <code>-X</code>-ը սահմանափակում է սերվերին, բայց սահմանափակումը կարող է նաև խանգարել
+<code>xclip</code>-ին կարդալ ձեր սեղմատախտակը, ուստի տեղադրումը կարող է չաշխատել։</li>
+<li><strong>Տեղադրումը կարճ ուշացում ունի։</strong> Navigator-ի ամեն տեղադրում սերվերում գործարկում է <code>xclip</code>, որը ձեր սեղմատախտակը
+բերում է ցանցով։ Մի քանի հարյուր միլիվայրկյանը նորմալ է համացանցով։ Ձեր տերմինալի տեղադրման ստեղնը խուսափում է
+այդ շրջանցումից։ Եթե բերելը 2 վայրկյանից ավել է տևում, Navigator-ը հրաժարվում է և տեղադրում է իր վերջին պատճենածը։</li>
+<li><strong>Պատճենածը կարող է անհետանալ, երբ անջատվեք։</strong> <code>xclip</code>-ը շարունակում է սերվերից մատուցել պատճենված տեքստը, ուստի
+եթե հետո պետք է, տեղադրեք այն ձեր համակարգչի որևէ տեղ՝ նախքան դուրս գալը։</li>
+</ul>
+<h3 id="tmux-ում-կամ-screen-ում">tmux-ում կամ screen-ում<a class="anchor" href="#tmux-%D5%B8%D6%82%D5%B4-%D5%AF%D5%A1%D5%B4-screen-%D5%B8%D6%82%D5%B4" aria-hidden="true">§</a></h3>
+<p><strong>tmux</strong>-ի ներսում թույլ տվեք, որ tmux-ը OSC 52 պատճենման հարցումները փոխանցի ձեր տերմինալին՝ ավելացնելով սա
+<code>~/.tmux.conf</code>-ում.</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>X11 փոխանցումը tmux-ում աշխատում է, քանի դեռ tmux-ի աշխատաշրջանը սկսվել է փոխանցմամբ ssh աշխատաշրջանից։ Ավելի վաղ
+ստեղծված կամ նոր կապից նորից կցված աշխատաշրջանը պահում է հին <code>DISPLAY</code>-ը։ Այնտեղ գործարկեք <code>export DISPLAY=...</code>՝
+նոր արժեքով, կամ Navigator-ը գործարկեք tmux-ի նոր պատուհանում։</p>
+<p>Եթե պատճենելիս տերմինալը աղբ է տպում, տերմինալային ճանապարհը կարող եք անջատել՝ Navigator-ը գործարկելով
+<code>NAVKIT_CLIPBOARD=off nav</code>-ով։</p>
+<h2 id="խնդիրների-լուծում">Խնդիրների լուծում<a class="anchor" href="#%D5%AD%D5%B6%D5%A4%D5%AB%D6%80%D5%B6%D5%A5%D6%80%D5%AB-%D5%AC%D5%B8%D6%82%D5%AE%D5%B8%D6%82%D5%B4" aria-hidden="true">§</a></h2>
+<p><strong>Պատճենելը ոչինչ չի անում, կամ տեքստը չի հասնում այլ ծրագրերին։</strong>
+Սեղմատախտակի գործիք տեղադրված չէ, և ձեր տերմինալը անտեսում է Navigator-ի հարցումը։ Տեղադրեք <code>xclip</code> կամ
+<code>wl-clipboard</code> (տես <a href="#%D5%A1%D6%80%D5%A1%D5%A3-%D5%BD%D5%AF%D5%AB%D5%A6%D5%A2">Արագ սկիզբ</a>)։</p>
+<p><strong>Տեղադրելը տեղադրում է հին տեքստ, ոչ թե այն, ինչ նոր պատճենեցի այլ ծրագրում։</strong>
+Navigator-ը չկարողացավ կարդալ աշխատասեղանի սեղմատախտակը և օգտագործեց իր վերջին պատճենածը։ Տեղադրեք սեղմատախտակի
+գործիք։ Ghostty-ում կարող եք նաև սահմանել <code>clipboard-read = allow</code>։ Մինչ այդ օգտագործեք ձեր տերմինալի տեղադրման
+ստեղնը (Ctrl+Shift+V)։</p>
+<p><strong>Shift+Ins-ը տեղադրում է Ctrl+V-ից տարբեր բան։</strong>
+Ձեր տերմինալը բռնեց Shift+Ins-ը և սեղմատախտակի փոխարեն տեղադրեց <em>առաջնային ընտրությունը</em> (վերջին տեքստը, որ որևէ
+տեղ ընդգծել եք)։ Ghostty-ում արձակեք այն՝ ինչպես վերևում ցույց է տրված։ xfce4-terminal-ում և GNOME Terminal-ում
+օգտագործեք Ctrl+V։</p>
+<p><strong>Ստեղնը ընդհանրապես ոչինչ չի անում։</strong>
+Ձեր տերմինալը կամ աշխատասեղանը հավանաբար պահում է այդ ստեղնը։ Navigator-ի սկզբնական կոդի պատճենից կարող եք տեսնել,
+թե իրականում ինչ է հասնում.</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Սեղմեք ստեղնը։ Եթե ոչինչ չի տպվում, տերմինալը պահել է այն։ Դուրս գալու համար երկու անգամ սեղմեք <code>q</code>։ Օգտագործեք
+վերևում թվարկված մյուս ստեղներից մեկը, կամ կցեք ձերը (հաջորդ բաժինը)։</p>
+<p><strong>ssh-ով պատճենված տեքստը երբեք չի հասնում իմ համակարգչին։</strong>
+Սերվերը աշխատասեղան չունի, և ձեր տեղական տերմինալն անտեսում է OSC 52-ը։ Օգտագործեք X11 փոխանցումը (<code>ssh -Y</code>), կամ
+OSC 52 աջակցող տերմինալ. տես <a href="#%D5%B0%D5%A5%D5%BC%D5%A1%D5%BE%D5%B8%D6%80-%D5%BD%D5%A5%D6%80%D5%BE%D5%A5%D6%80%D5%B8%D6%82%D5%B4-ssh-%D5%B8%D5%BE">Հեռավոր սերվերում ssh-ով</a>։</p>
+<p><strong>ssh-ով տեղադրելը մի պահ է տևում։</strong>
+X11 փոխանցմամբ յուրաքանչյուր տեղադրում ձեր սեղմատախտակը բերում է ցանցով։ Ձեր համակարգչի տեքստի համար օգտագործեք
+ձեր տերմինալի տեղադրման ստեղնը (Ctrl+Shift+V). այն շրջանցում չի պահանջում։</p>
+<p><strong>Մի տերմինալում աշխատում է, մյուսում՝ ոչ։</strong>
+Դա սպասելի է։ Ստուգեք այդ տերմինալը <a href="#%D5%B6%D5%B7%D5%B8%D6%82%D5%B4%D5%B6%D5%A5%D6%80-%D5%BF%D5%A5%D6%80%D5%B4%D5%AB%D5%B6%D5%A1%D5%AC%D5%B6%D5%A5%D6%80%D5%AB-%D5%B4%D5%A1%D5%BD%D5%AB%D5%B6">Նշումներ տերմինալների մասին</a> բաժնում։</p>
+<h2 id="ստեղների-փոփոխումը">Ստեղների փոփոխումը<a class="anchor" href="#%D5%BD%D5%BF%D5%A5%D5%B2%D5%B6%D5%A5%D6%80%D5%AB-%D6%83%D5%B8%D6%83%D5%B8%D5%AD%D5%B8%D6%82%D5%B4%D5%A8" aria-hidden="true">§</a></h2>
+<p>Յուրաքանչյուր ստեղն ձերն է փոխելու համար՝ <strong>Ընտրանքներ &gt; Կազմաձևում &gt; Ստեղների կցումներ</strong>-ում, կամ
+<code>~/.config/navigator/keybindings.ini</code>-ում։ Հրամանը կարող է ունենալ մի քանի ստեղն՝ բաժանված ստորակետերով.</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>Ստեղնը նույն տեղում կարող է պատկանել միայն մեկ հրամանի։ Խմբագրիչում Ctrl+C-ն ուրիշ բանի տալու համար նախ վերցրեք այն
+<code>clipboard_copy</code>-ից։</p>
+<p>Navigator-ը ֆայլը գրում է իր բոլոր լռելյայններով, երբ առաջին անգամ սկսվում է, և պահում է այնտեղ գրվածը։ Եթե ձեր
+ֆայլը ավելի հին է, քան լռելյայնների փոփոխությունը, այն պահում է ձեր հին ստեղները։ Ստեղների կցումների երկխոսության
+մեջ ընտրեք հրամանը և սեղմեք <strong>Լռելյայն</strong>՝ նոր ստեղները ստանալու համար։</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Ուղեցույց</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Տեղադրում</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>Նախորդ</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Հաջորդ</a>
+</footer>
+</body>
+</html>

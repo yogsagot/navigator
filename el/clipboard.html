@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="el" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Αντιγραφή και επικόλληση στο Navigator - Navigator</title>
+<meta name="description" content="Η αντιγραφή και η επικόλληση μέσα σε ένα πρόγραμμα τερματικού δεν είναι τόσο απλή όσο φαίνεται. Το Navigator δεν έχει δικό του παράθυρο, οπότε δεν μπορεί να μιλήσει απευθείας με το πρόχειρο της...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Αντιγραφή και επικόλληση στο Navigator</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">Π</span>εριεχόμενα</a>
+    <a href="../install/index.html"><span class="hot">Ε</span>γκατάσταση</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">Γ</span>λώσσα</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="clipboard.html" lang="el" aria-current="true">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Γ</span>ραμματοσειρά</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Η γραμματοσειρά σταθερού πλάτους του συστήματος</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Περιεχόμενα</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Περιεχόμενα">
+    <div class="frame">
+      <p class="caption">Περιεχόμενα</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Βοήθεια του Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Αρχεία και κατάλογοι</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Πλαίσια</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Λειτουργίες αρχείων</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Αρχειοθήκες</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Σύγκριση</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Δέντρα καταλόγων</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Τοποθεσίες εκτός του δίσκου</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Εργασία ως root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Συνδέσεις</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Σελιδοδείκτες</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Προβολή και αλλαγή αρχείων</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Ο προβολέας</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Ο επεξεργαστής</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Μακροεντολές</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Εργασία με το Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Η γραμμή εντολών και η κονσόλα</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Εκκίνηση του Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Παράθυρα</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Πλαίσια διαλόγου</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Αντιγραφή και επικόλληση</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%CE%B3%CF%81%CE%AE%CE%B3%CE%BF%CF%81%CE%B7-%CE%B5%CE%BA%CE%BA%CE%AF%CE%BD%CE%B7%CF%83%CE%B7">Γρήγορη εκκίνηση</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%CF%80%CE%BB%CE%AE%CE%BA%CF%84%CF%81%CE%B1">Πλήκτρα</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%CF%84%CE%BF-%CF%80%CE%BF%CE%BD%CF%84%CE%AF%CE%BA%CE%B9-%CE%BA%CE%B1%CE%B9-%CE%B7-%CE%BA%CF%8D%CF%81%CE%B9%CE%B1-%CE%B5%CF%80%CE%B9%CE%BB%CE%BF%CE%B3%CE%AE">Το ποντίκι και η κύρια επιλογή</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%CE%B7-%CE%B5%CF%80%CE%B9%CE%BA%CF%8C%CE%BB%CE%BB%CE%B7%CF%83%CE%B7-%CF%84%CE%BF%CF%85-%CE%AF%CE%B4%CE%B9%CE%BF%CF%85-%CF%84%CE%BF%CF%85-%CF%84%CE%B5%CF%81%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%BF%CF%8D-%CF%83%CE%B1%CF%82">Η επικόλληση του ίδιου του τερματικού σας</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%CE%B7-%CF%81%CF%8D%CE%B8%CE%BC%CE%B9%CF%83%CE%B7-%CF%80%CF%81%CF%8C%CF%87%CE%B5%CE%B9%CF%81%CE%BF-%CF%83%CF%85%CF%83%CF%84%CE%AE%CE%BC%CE%B1%CF%84%CE%BF%CF%82">Η ρύθμιση «Πρόχειρο συστήματος»</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%CF%83%CE%B7%CE%BC%CE%B5%CE%B9%CF%8E%CF%83%CE%B5%CE%B9%CF%82-%CE%B3%CE%B9%CE%B1-%CF%84%CE%B5%CF%81%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%AC">Σημειώσεις για τερματικά</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%CF%87%CF%89%CF%81%CE%AF%CF%82-%CE%B5%CF%81%CE%B3%CE%B1%CE%BB%CE%B5%CE%AF%CE%BF-%CF%80%CF%81%CE%BF%CF%87%CE%B5%CE%AF%CF%81%CE%BF%CF%85">Χωρίς εργαλείο προχείρου</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%CF%83%CE%B5-%CE%B1%CF%80%CE%BF%CE%BC%CE%B1%CE%BA%CF%81%CF%85%CF%83%CE%BC%CE%AD%CE%BD%CE%BF-%CE%B4%CE%B9%CE%B1%CE%BA%CE%BF%CE%BC%CE%B9%CF%83%CF%84%CE%AE-%CE%BC%CE%AD%CF%83%CF%89-ssh">Σε απομακρυσμένο διακομιστή μέσω ssh</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%CE%B1%CE%BD%CF%84%CE%B9%CE%BC%CE%B5%CF%84%CF%8E%CF%80%CE%B9%CF%83%CE%B7-%CF%80%CF%81%CE%BF%CE%B2%CE%BB%CE%B7%CE%BC%CE%AC%CF%84%CF%89%CE%BD">Αντιμετώπιση προβλημάτων</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%CE%B1%CE%BB%CE%BB%CE%B1%CE%B3%CE%AE-%CF%84%CF%89%CE%BD-%CF%80%CE%BB%CE%AE%CE%BA%CF%84%CF%81%CF%89%CE%BD">Αλλαγή των πλήκτρων</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Ρυθμίσεις</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Πλήκτρα και χρώματα</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="user-menu.html">Το μενού χρήστη και οι συσχετίσεις αρχείων</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Εργαλεία</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="calculator.html">Η αριθμομηχανή</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="utilities.html">Εργαλεία</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="game.html">Το παιχνίδι</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="help.html">Βοήθεια για τη βοήθεια</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="el" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Αντιγραφή και επικόλληση στο Navigator</h1>
+<article>
+<p>Η αντιγραφή και η επικόλληση μέσα σε ένα πρόγραμμα τερματικού δεν είναι τόσο απλή όσο φαίνεται. Το Navigator δεν
+έχει δικό του παράθυρο, οπότε δεν μπορεί να μιλήσει απευθείας με το πρόχειρο της επιφάνειας εργασίας σας, όπως
+κάνει ένας γραφικός επεξεργαστής. Έχει δύο τρόπους να φτάσει σε αυτό:</p>
+<ul>
+<li><strong>Ένα μικρό εργαλείο προχείρου</strong> εγκατεστημένο στον υπολογιστή σας (<code>xclip</code> ή <code>xsel</code> σε X11, <code>wl-clipboard</code> σε
+Wayland). Το Navigator δίνει το κείμενο στο εργαλείο και το εργαλείο το βάζει στο πρόχειρο. Αυτός είναι ο
+αξιόπιστος τρόπος.</li>
+<li><strong>Το τερματικό σας.</strong> Το Navigator μπορεί να ζητήσει από το τερματικό να βάλει κείμενο στο πρόχειρο ή να το
+διαβάσει πίσω. Μερικά τερματικά το κάνουν, μερικά σας ρωτούν πρώτα και μερικά αγνοούν εντελώς το αίτημα.</li>
+</ul>
+<p>Επιπλέον, τα τερματικά κρατούν ορισμένα πλήκτρα για τον εαυτό τους, οπότε ένα πλήκτρο που αντιγράφει σε ένα
+τερματικό μπορεί να μη φτάσει ποτέ στο Navigator σε κάποιο άλλο. Ο οδηγός αυτός εξηγεί τι λειτουργεί πού και πώς να
+ρυθμίσετε τα πράγματα ώστε όλα να λειτουργούν απλώς.</p>
+<h2 id="γρήγορη-εκκίνηση">Γρήγορη εκκίνηση<a class="anchor" href="#%CE%B3%CF%81%CE%AE%CE%B3%CE%BF%CF%81%CE%B7-%CE%B5%CE%BA%CE%BA%CE%AF%CE%BD%CE%B7%CF%83%CE%B7" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Εγκαταστήστε ένα εργαλείο προχείρου.</strong> Βρείτε τι είδους συνεδρία επιφάνειας εργασίας εκτελείτε:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Έπειτα εγκαταστήστε το εργαλείο που της αντιστοιχεί:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Συνεδρία</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Το <code>xsel</code> λειτουργεί εξίσου καλά με το <code>xclip</code>· χρειάζεστε μόνο ένα από τα δύο.</p>
+</li>
+<li>
+<p><strong>Στον επεξεργαστή, χρησιμοποιήστε Ctrl+C, Ctrl+X και Ctrl+V.</strong> Λειτουργούν σε κάθε τερματικό που έχει
+δοκιμαστεί μέχρι τώρα.</p>
+</li>
+<li>
+<p><strong>Αν χρησιμοποιείτε Ghostty</strong>, προσθέστε αυτές τις γραμμές στο <code>~/.config/ghostty/config</code> (ή στο
+<code>config.ghostty</code>) και επανεκκινήστε το Ghostty:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>Αυτά χρειάζονται οι περισσότεροι. Ο υπόλοιπος οδηγός είναι οι λεπτομέρειες πίσω από αυτά. Εκτελείτε το Navigator
+σε διακομιστή μέσω ssh; Δείτε <a href="#%CF%83%CE%B5-%CE%B1%CF%80%CE%BF%CE%BC%CE%B1%CE%BA%CF%81%CF%85%CF%83%CE%BC%CE%AD%CE%BD%CE%BF-%CE%B4%CE%B9%CE%B1%CE%BA%CE%BF%CE%BC%CE%B9%CF%83%CF%84%CE%AE-%CE%BC%CE%AD%CF%83%CF%89-ssh">Σε απομακρυσμένο διακομιστή μέσω ssh</a>.</p>
+<h2 id="πλήκτρα">Πλήκτρα<a class="anchor" href="#%CF%80%CE%BB%CE%AE%CE%BA%CF%84%CF%81%CE%B1" aria-hidden="true">§</a></h2>
+<p>Τα πλήκτρα εξαρτώνται από το σημείο του Navigator όπου βρίσκεστε.</p>
+<h3 id="στον-επεξεργαστή-f4">Στον επεξεργαστή (F4)<a class="anchor" href="#%CF%83%CF%84%CE%BF%CE%BD-%CE%B5%CF%80%CE%B5%CE%BE%CE%B5%CF%81%CE%B3%CE%B1%CF%83%CF%84%CE%AE-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Για</th>
+<th>Πατήστε</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Αντιγραφή</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins ή Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Αποκοπή</td>
+<td><strong>Ctrl+X</strong>, Shift+Del ή Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Επικόλληση</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins ή Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>Διαγραφή του σημειωμένου μπλοκ χωρίς αντιγραφή</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Και τα τέσσερα βρίσκονται επίσης στην κορυφή του μενού <strong>Επεξεργ.</strong> (στη γραμμή μενού όσο είναι ενεργός ένας
+επεξεργαστής).</p>
+<p>Η αντιγραφή και η αποκοπή ενεργούν στο σημειωμένο μπλοκ. Για να σημειώσετε ένα μπλοκ, κρατήστε πατημένο το Shift
+ενώ μετακινείτε τον δρομέα ή σύρετε με το ποντίκι.</p>
+<p>Υπάρχουν τρία σύνολα πλήκτρων, επειδή κανένα σύνολο από μόνο του δεν λειτουργεί παντού:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> είναι τα αρχικά πλήκτρα του DOS Navigator. Μερικά τερματικά κρατούν τα
+Ctrl+Ins και Shift+Ins για τον εαυτό τους (δείτε <a href="#%CF%83%CE%B7%CE%BC%CE%B5%CE%B9%CF%8E%CF%83%CE%B5%CE%B9%CF%82-%CE%B3%CE%B9%CE%B1-%CF%84%CE%B5%CF%81%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%AC">Σημειώσεις για τερματικά</a>).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> είναι τα πλήκτρα που χρησιμοποιεί κάθε άλλο πρόγραμμα.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> είναι ένα εφεδρικό σύνολο, σε περίπτωση που το τερματικό ή η επιφάνεια
+εργασίας σας παίρνει τα άλλα δύο.</li>
+</ul>
+<blockquote>
+<p><strong>Έρχεστε από το DOS Navigator;</strong> Ο επεξεργαστής του χρησιμοποιούσε τα Ctrl+C, Ctrl+X και Ctrl+V για Page Down,
+κάτω βέλος και εναλλαγή εισαγωγής/αντικατάστασης (πλήκτρα WordStar). Το Navigator τα χρησιμοποιεί αντί γι' αυτό
+για το πρόχειρο. Τα PgDn, Down και Ins εξακολουθούν να κάνουν αυτές τις δουλειές. Τα άλλα πλήκτρα WordStar
+(Ctrl+K…, Ctrl+Q…, Ctrl+E, Ctrl+S κ.ο.κ.) δεν είναι επίσης αντιστοιχισμένα εξ ορισμού· φορτώστε το
+<code>keybindings_wordstar.ini</code> από <em>Επιλογές &gt; Διαμόρφωση &gt; Αντιστοιχίσεις πλήκτρων &gt; Φόρτωση</em> για να τα πάρετε
+πίσω, ή το <code>keybindings_dn151.ini</code> για να πάρετε και τα Ctrl+C/X/V του DN.</p>
+</blockquote>
+<h3 id="σε-γραμμές-εισαγωγής-πλαισίων-διαλόγου-και-στη-γραμμή-εντολών">Σε γραμμές εισαγωγής πλαισίων διαλόγου και στη γραμμή εντολών<a class="anchor" href="#%CF%83%CE%B5-%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%AD%CF%82-%CE%B5%CE%B9%CF%83%CE%B1%CE%B3%CF%89%CE%B3%CE%AE%CF%82-%CF%80%CE%BB%CE%B1%CE%B9%CF%83%CE%AF%CF%89%CE%BD-%CE%B4%CE%B9%CE%B1%CE%BB%CF%8C%CE%B3%CE%BF%CF%85-%CE%BA%CE%B1%CE%B9-%CF%83%CF%84%CE%B7-%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%AE-%CE%B5%CE%BD%CF%84%CE%BF%CE%BB%CF%8E%CE%BD" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Για</th>
+<th>Πατήστε</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Αντιγραφή</td>
+<td>Ctrl+Ins: αντιγράφει την επιλογή ή ολόκληρη τη γραμμή αν δεν έχει επιλεγεί τίποτα. Το Ctrl+C αντιγράφει μια επιλογή.</td>
+</tr>
+<tr>
+<td>Αποκοπή</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Επικόλληση</td>
+<td>Shift+Ins ή Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Για να επιλέξετε κείμενο σε μια γραμμή, κρατήστε πατημένο το Shift και μετακινήστε τον δρομέα ή σύρετε με το
+ποντίκι.</p>
+<p>Στη γραμμή εντολών κάτω από τα πλαίσια, <strong>τα Ctrl+E και Ctrl+X κινούνται πίσω και μπροστά στο ιστορικό εντολών</strong>,
+οπότε εκεί το Ctrl+X δεν κάνει αποκοπή.</p>
+<h3 id="στην-κονσόλα-ctrlo">Στην κονσόλα (Ctrl+O)<a class="anchor" href="#%CF%83%CF%84%CE%B7%CE%BD-%CE%BA%CE%BF%CE%BD%CF%83%CF%8C%CE%BB%CE%B1-ctrlo" aria-hidden="true">§</a></h3>
+<p>Επιλέξτε κείμενο σύροντας με το ποντίκι ή κάντε διπλό κλικ σε μια λέξη. Έπειτα:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Για</th>
+<th>Πατήστε</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Αντιγραφή</td>
+<td>Ctrl+Ins, ή Ctrl+C όταν δεν εκτελείται κανένα πρόγραμμα</td>
+</tr>
+<tr>
+<td>Επικόλληση</td>
+<td>Το δικό πλήκτρο επικόλλησης του τερματικού σας (συνήθως Ctrl+Shift+V) ή μεσαίο κλικ</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Όταν ένα πρόγραμμα εκτελείται στην κονσόλα, το Ctrl+C πηγαίνει σε αυτό το πρόγραμμα (συνήθως για να το σταματήσει),
+όπως θα περιμένατε. Το κείμενο που επικολλάτε πηγαίνει επίσης στο πρόγραμμα που εκτελείται.</p>
+<h3 id="άλλοι-τρόποι-αντιγραφής">Άλλοι τρόποι αντιγραφής<a class="anchor" href="#%CE%AC%CE%BB%CE%BB%CE%BF%CE%B9-%CF%84%CF%81%CF%8C%CF%80%CE%BF%CE%B9-%CE%B1%CE%BD%CF%84%CE%B9%CE%B3%CF%81%CE%B1%CF%86%CE%AE%CF%82" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Αριθμομηχανή</strong>: το κουμπί <em>Αντιγραφή</em> (Classic) και το <em>Αριθμομηχανή &gt; Αντιγραφή</em> (σε κάθε όψη) βάζουν το
+αποτέλεσμα στο πρόχειρο.</li>
+<li><strong>Σύλληψη οθόνης</strong> (Alt+Shift+Ins): μετακινήστε την περιοχή και αλλάξτε το μέγεθός της με τα βέλη και τα
+Shift+βέλη, έπειτα πατήστε Enter για να αντιγράψετε αυτό το μέρος της οθόνης ως κείμενο -- ή σύρετε την περιοχή
+με το ποντίκι, και αντιγράφεται μόλις αφήσετε το κουμπί. Το Esc ή ένα δεξί κλικ φεύγει χωρίς αντιγραφή.</li>
+<li><strong>Άθροισμα στήλης</strong> (Alt+Ins στον επεξεργαστή, με τα κατακόρυφα μπλοκ ενεργά): προσθέτει τους αριθμούς της
+σημειωμένης στήλης και βάζει το σύνολο στο πρόχειρο.</li>
+</ul>
+<h2 id="το-ποντίκι-και-η-κύρια-επιλογή">Το ποντίκι και η κύρια επιλογή<a class="anchor" href="#%CF%84%CE%BF-%CF%80%CE%BF%CE%BD%CF%84%CE%AF%CE%BA%CE%B9-%CE%BA%CE%B1%CE%B9-%CE%B7-%CE%BA%CF%8D%CF%81%CE%B9%CE%B1-%CE%B5%CF%80%CE%B9%CE%BB%CE%BF%CE%B3%CE%AE" aria-hidden="true">§</a></h2>
+<p>Στο Linux υπάρχουν στην πραγματικότητα δύο πρόχειρα:</p>
+<ul>
+<li>το <strong>πρόχειρο</strong>, που το γεμίζει η αντιγραφή και το διαβάζει η επικόλληση·</li>
+<li>η <strong>κύρια επιλογή</strong> (primary selection), που γεμίζει απλώς με την επιλογή κειμένου και επικολλάται με το μεσαίο
+κουμπί του ποντικιού.</li>
+</ul>
+<p>Το Navigator ακολουθεί την ίδια σύμβαση. Όταν σύρετε πάνω από κείμενο στον επεξεργαστή, στην κονσόλα ή σε μια γραμμή
+εισαγωγής, αυτό γίνεται η κύρια επιλογή, και ένα <strong>μεσαίο κλικ</strong> επικολλά την κύρια επιλογή. Ένα <strong>διπλό κλικ</strong>
+επιλέγει μια λέξη.</p>
+<p>Επειδή το Navigator χρησιμοποιεί το ίδιο το ποντίκι, η επιλογή με το ποντίκι του ίδιου του τερματικού σας δεν είναι
+διαθέσιμη όσο εκτελείται το Navigator. Για να τη χρησιμοποιήσετε παρ' όλα αυτά (για να επιλέξετε κείμενο με τον
+τρόπο του τερματικού ή να φτάσετε στο μενού δεξιού κλικ του), <strong>κρατήστε πατημένο το Shift</strong> ενώ σύρετε ή κάνετε
+κλικ. Αυτό λειτουργεί στα περισσότερα τερματικά.</p>
+<h2 id="η-επικόλληση-του-ίδιου-του-τερματικού-σας">Η επικόλληση του ίδιου του τερματικού σας<a class="anchor" href="#%CE%B7-%CE%B5%CF%80%CE%B9%CE%BA%CF%8C%CE%BB%CE%BB%CE%B7%CF%83%CE%B7-%CF%84%CE%BF%CF%85-%CE%AF%CE%B4%CE%B9%CE%BF%CF%85-%CF%84%CE%BF%CF%85-%CF%84%CE%B5%CF%81%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%BF%CF%8D-%CF%83%CE%B1%CF%82" aria-hidden="true">§</a></h2>
+<p>Το τερματικό σας έχει το δικό του πλήκτρο επικόλλησης, συνήθως <strong>Ctrl+Shift+V</strong>, και ένα στοιχείο Paste στο μενού
+του. Αυτή την επικόλληση την κάνει το τερματικό: πληκτρολογεί το πρόχειρο της επιφάνειας εργασίας μέσα στο Navigator
+σαν να το είχατε πληκτρολογήσει εσείς. Λειτουργεί όποιες κι αν είναι οι ρυθμίσεις του Navigator και είτε είναι
+εγκατεστημένο ένα εργαλείο προχείρου είτε όχι.</p>
+<p>Γι' αυτό η επικόλληση κειμένου που αντιγράφηκε σε άλλο πρόγραμμα μπορεί να λειτουργεί μια χαρά, ενώ η αντιγραφή
+<em>από</em> το Navigator όχι: η πρώτη κατεύθυνση είναι δουλειά του τερματικού, η δεύτερη του Navigator.</p>
+<h2 id="η-ρύθμιση-πρόχειρο-συστήματος">Η ρύθμιση «Πρόχειρο συστήματος»<a class="anchor" href="#%CE%B7-%CF%81%CF%8D%CE%B8%CE%BC%CE%B9%CF%83%CE%B7-%CF%80%CF%81%CF%8C%CF%87%CE%B5%CE%B9%CF%81%CE%BF-%CF%83%CF%85%CF%83%CF%84%CE%AE%CE%BC%CE%B1%CF%84%CE%BF%CF%82" aria-hidden="true">§</a></h2>
+<p><strong>Επιλογές &gt; Διαμόρφωση &gt; Ρύθμιση συστήματος &gt; Πρόχειρο συστήματος</strong></p>
+<ul>
+<li><strong>Ενεργή</strong> (η προεπιλογή): η αντιγραφή βάζει το κείμενο στο πρόχειρο της επιφάνειας εργασίας σας, ώστε να μπορούν
+να το επικολλήσουν άλλα προγράμματα, και η επικόλληση διαβάζει το πρόχειρο της επιφάνειας εργασίας.</li>
+<li><strong>Ανενεργή</strong>: το Navigator κρατά ένα ιδιωτικό δικό του πρόχειρο, όπως έκανε το DOS Navigator. Τίποτα από όσα
+αντιγράφετε δεν βγαίνει από το Navigator. Η επικόλληση του ίδιου του τερματικού σας (Ctrl+Shift+V) εξακολουθεί να
+φέρνει ό,τι περιέχει το πρόχειρο της επιφάνειας εργασίας.</li>
+</ul>
+<p>Το Navigator κρατά πάντα το δικό του αντίγραφο του τελευταίου πράγματος που αντιγράψατε, όπως κι αν είναι ρυθμισμένη
+αυτή η επιλογή.</p>
+<h2 id="σημειώσεις-για-τερματικά">Σημειώσεις για τερματικά<a class="anchor" href="#%CF%83%CE%B7%CE%BC%CE%B5%CE%B9%CF%8E%CF%83%CE%B5%CE%B9%CF%82-%CE%B3%CE%B9%CE%B1-%CF%84%CE%B5%CF%81%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%AC" aria-hidden="true">§</a></h2>
+<p>Μερικά τερματικά κρατούν πλήκτρα για τον εαυτό τους πριν τα δει ποτέ το Navigator, και διαφέρουν ως προς το αν
+επιτρέπουν σε ένα πρόγραμμα να χρησιμοποιεί το πρόχειρο.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Τερματικό</th>
+<th>Κρατά για τον εαυτό του</th>
+<th>Επιτρέπει στο Navigator να χρησιμοποιεί το πρόχειρο</th>
+<th>Τι να κάνετε</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Αντιγραφή: ναι. Επικόλληση: ρωτά πρώτα</td>
+<td>Αποδεσμεύστε τα πλήκτρα (παρακάτω)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (δεν αλλάζει)</td>
+<td>Όχι</td>
+<td>Εγκαταστήστε ένα εργαλείο προχείρου· χρησιμοποιήστε Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm και άλλα τερματικά JetBrains</strong></td>
+<td>–</td>
+<td>Όχι</td>
+<td>Εγκαταστήστε ένα εργαλείο προχείρου</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Εξ ορισμού το Ghostty χρησιμοποιεί το <strong>Ctrl+Ins</strong> για να αντιγράψει τη δική του επιλογή και το <strong>Shift+Ins</strong> για να
+επικολλήσει την κύρια επιλογή, οπότε αυτά τα πλήκτρα δεν φτάνουν ποτέ στο Navigator. Χρησιμοποιεί επίσης τα
+Shift+PgUp, Shift+PgDn, Shift+Home και Shift+End για κύλιση, που ο επεξεργαστής τα χρειάζεται για τη σημείωση
+κειμένου. Προσθέστε τα εξής στο αρχείο ρυθμίσεων του Ghostty και επανεκκινήστε το Ghostty (κλείστε κάθε παράθυρο·
+μια νέα καρτέλα δεν αρκεί):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>Μπορείτε ακόμη να αντιγράφετε και να επικολλάτε στο ίδιο το Ghostty με Ctrl+Shift+C και Ctrl+Shift+V.</p>
+<p>Το Ghostty ζητά άδεια πριν ένα πρόγραμμα <em>διαβάσει</em> το πρόχειρο. Αν δεν έχετε εγκαταστήσει εργαλείο προχείρου, το
+Navigator δεν περιμένει την απάντησή σας και επικολλά αντί γι' αυτό το δικό του τελευταίο αντίγραφο. Για να
+επιτρέψετε στο Navigator να διαβάζει το πρόχειρο χωρίς ερώτηση, προσθέστε:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Για να δείτε ποια πλήκτρα δεσμεύει το Ghostty, εκτελέστε <code>ghostty +list-keybinds --default</code>.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>Αυτά τα τερματικά είναι όλα χτισμένα πάνω στην ίδια βιβλιοθήκη (VTE), η οποία χειρίζεται η ίδια τα <strong>Ctrl+Ins</strong>
+(αντιγραφή) και <strong>Shift+Ins</strong> (επικόλληση της κύριας επιλογής). Δεν υπάρχει ρύθμιση για να επιστραφούν αυτά τα
+πλήκτρα, οπότε χρησιμοποιήστε αντί γι' αυτά τα <strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> (ή Ctrl+Alt+C / X / V).</p>
+<p>Αγνοούν επίσης τα αιτήματα ενός προγράμματος να χρησιμοποιήσει το πρόχειρο, οπότε <strong>απαιτείται εργαλείο προχείρου</strong>
+για την αντιγραφή από το Navigator.</p>
+<p>Στο <strong>xfce4-terminal</strong>, ανοίξτε επίσης <em>Edit &gt; Preferences &gt; Advanced</em> και ενεργοποιήστε τα <strong>Disable all menu
+access keys</strong> και <strong>Disable menu shortcut key</strong>. Αλλιώς το τερματικό ανοίγει τα δικά του μενού με τα Alt+E, Alt+F,
+Alt+V, Alt+T, Alt+B, Alt+H και F10, που τα χρησιμοποιεί το Navigator. Αυτό δεν έχει σχέση με το πρόχειρο, αλλά είναι
+το επόμενο πράγμα που θα συναντούσατε.</p>
+<h3 id="pycharm-και-άλλα-ide-της-jetbrains">PyCharm και άλλα IDE της JetBrains<a class="anchor" href="#pycharm-%CE%BA%CE%B1%CE%B9-%CE%AC%CE%BB%CE%BB%CE%B1-ide-%CF%84%CE%B7%CF%82-jetbrains" aria-hidden="true">§</a></h3>
+<p>Το ενσωματωμένο τερματικό αγνοεί τα αιτήματα ενός προγράμματος να χρησιμοποιήσει το πρόχειρο, οπότε εγκαταστήστε ένα
+εργαλείο προχείρου. Με την επιλογή <em>Πρόχειρο συστήματος</em> ανενεργή, η αντιγραφή και η επικόλληση μέσα στο Navigator
+λειτουργούν και χωρίς αυτό.</p>
+<h2 id="χωρίς-εργαλείο-προχείρου">Χωρίς εργαλείο προχείρου<a class="anchor" href="#%CF%87%CF%89%CF%81%CE%AF%CF%82-%CE%B5%CF%81%CE%B3%CE%B1%CE%BB%CE%B5%CE%AF%CE%BF-%CF%80%CF%81%CE%BF%CF%87%CE%B5%CE%AF%CF%81%CE%BF%CF%85" aria-hidden="true">§</a></h2>
+<p>Το Navigator λειτουργεί και χωρίς εγκατεστημένο εργαλείο προχείρου:</p>
+<ul>
+<li>Η αντιγραφή και η επικόλληση <strong>μέσα στο Navigator</strong> λειτουργούν. Όταν το πρόχειρο της επιφάνειας εργασίας δεν
+μπορεί να διαβαστεί, το Navigator επικολλά το δικό του τελευταίο αντίγραφο. Την πρώτη φορά που συμβαίνει αυτό, ένα
+μήνυμα προτείνει να εγκαταστήσετε ένα εργαλείο προχείρου.</li>
+<li>Η αντιγραφή <strong>από το Navigator</strong> σε άλλα προγράμματα λειτουργεί μόνο αν το τερματικό σας δέχεται το αίτημα (το
+Ghostty το δέχεται· τα xfce4-terminal, GNOME Terminal και PyCharm όχι).</li>
+<li>Η επικόλληση <strong>στο Navigator</strong> από άλλα προγράμματα λειτουργεί πάντα με το δικό πλήκτρο επικόλλησης του
+τερματικού σας (Ctrl+Shift+V).</li>
+</ul>
+<p>Το μειονέκτημα είναι ότι η επικόλληση του Navigator μπορεί τότε να επικολλήσει αυτό που <em>αντιγράψατε τελευταίο στο
+Navigator</em>, όχι αυτό που αντιγράψατε στο μεταξύ σε άλλο πρόγραμμα.</p>
+<h2 id="σε-απομακρυσμένο-διακομιστή-μέσω-ssh">Σε απομακρυσμένο διακομιστή μέσω ssh<a class="anchor" href="#%CF%83%CE%B5-%CE%B1%CF%80%CE%BF%CE%BC%CE%B1%CE%BA%CF%81%CF%85%CF%83%CE%BC%CE%AD%CE%BD%CE%BF-%CE%B4%CE%B9%CE%B1%CE%BA%CE%BF%CE%BC%CE%B9%CF%83%CF%84%CE%AE-%CE%BC%CE%AD%CF%83%CF%89-ssh" aria-hidden="true">§</a></h2>
+<p>Όταν εκτελείτε το Navigator σε άλλο μηχάνημα μέσω ssh, το Navigator εκτελείται <em>εκεί</em>, αλλά το πρόχειρο που θέλετε
+είναι στον <em>δικό σας</em> υπολογιστή. Ένα εργαλείο προχείρου στον διακομιστή δεν μπορεί να βοηθήσει από μόνο του: ο
+διακομιστής δεν έχει επιφάνεια εργασίας, οπότε το <code>xclip</code> εκεί δεν έχει πού να βάλει το κείμενο. Υπάρχουν τρεις
+τρόποι να γεφυρωθεί το κενό, και μπορείτε να χρησιμοποιήσετε περισσότερους από έναν.</p>
+<p><strong>Η αντιγραφή και η επικόλληση μέσα στο Navigator λειτουργούν πάντα</strong>, ό,τι κι αν ρυθμίσετε. Όταν το πρόχειρο του
+υπολογιστή σας δεν είναι προσβάσιμο, το Navigator επικολλά το δικό του τελευταίο αντίγραφο.</p>
+<h3 id="επικόλληση-προς-τα-μέσα-το-πλήκτρο-επικόλλησης-του-τερματικού-σας">Επικόλληση προς τα μέσα: το πλήκτρο επικόλλησης του τερματικού σας<a class="anchor" href="#%CE%B5%CF%80%CE%B9%CE%BA%CF%8C%CE%BB%CE%BB%CE%B7%CF%83%CE%B7-%CF%80%CF%81%CE%BF%CF%82-%CF%84%CE%B1-%CE%BC%CE%AD%CF%83%CE%B1-%CF%84%CE%BF-%CF%80%CE%BB%CE%AE%CE%BA%CF%84%CF%81%CE%BF-%CE%B5%CF%80%CE%B9%CE%BA%CF%8C%CE%BB%CE%BB%CE%B7%CF%83%CE%B7%CF%82-%CF%84%CE%BF%CF%85-%CF%84%CE%B5%CF%81%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%BF%CF%8D-%CF%83%CE%B1%CF%82" aria-hidden="true">§</a></h3>
+<p>Η επικόλληση του ίδιου του τερματικού σας (συνήθως <strong>Ctrl+Shift+V</strong>, ή το μενού του) πληκτρολογεί το τοπικό σας
+πρόχειρο μέσα στη συνεδρία ssh. Δεν χρειάζεται καμία ρύθμιση και είναι ο γρηγορότερος τρόπος να φέρετε κείμενο από
+τον υπολογιστή σας, αφού τίποτα δεν χρειάζεται να ταξιδέψει πίσω για να το φέρει. Τα δικά πλήκτρα επικόλλησης του
+Navigator χρειάζονται μόνο για κείμενο που αντιγράψατε μέσα στο Navigator.</p>
+<h3 id="αντιγραφή-προς-τα-έξω-το-τερματικό-σας-osc-52">Αντιγραφή προς τα έξω: το τερματικό σας (OSC 52)<a class="anchor" href="#%CE%B1%CE%BD%CF%84%CE%B9%CE%B3%CF%81%CE%B1%CF%86%CE%AE-%CF%80%CF%81%CE%BF%CF%82-%CF%84%CE%B1-%CE%AD%CE%BE%CF%89-%CF%84%CE%BF-%CF%84%CE%B5%CF%81%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CF%8C-%CF%83%CE%B1%CF%82-osc-52" aria-hidden="true">§</a></h3>
+<p>Το Navigator ζητά από το τοπικό σας τερματικό να βάλει το αντιγραμμένο κείμενο στο πρόχειρό σας, με μια δυνατότητα
+τερματικού που λέγεται OSC 52. Το αίτημα ταξιδεύει μέσα από τη σύνδεση ssh όπως κάθε άλλη έξοδος, οπότε δεν χρειάζεται
+τίποτα στον διακομιστή. Το αν λειτουργεί εξαρτάται από το <strong>τοπικό</strong> σας τερματικό:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Τερματικό</th>
+<th>Αντιγραφή προς τα έξω</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Λειτουργεί</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Λειτουργεί (το <code>clipboard_control</code> πρέπει να επιτρέπει το <code>write-clipboard</code>, όπως κάνει εξ ορισμού)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Λειτουργεί (το <code>osc52</code> στο <code>[terminal]</code> δεν πρέπει να είναι <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>Δεν υποστηρίζεται· χρησιμοποιήστε προώθηση X11 (παρακάτω)</td>
+</tr>
+<tr>
+<td>PyCharm και άλλα τερματικά JetBrains</td>
+<td>Δεν υποστηρίζεται</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Για να δοκιμάσετε το τερματικό σας χωρίς το Navigator, εκτελέστε αυτό στον διακομιστή και έπειτα επικολλήστε στον
+υπολογιστή σας:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>Αν φτάσει το <code>hello</code>, λειτουργεί και η αντιγραφή από το Navigator. Αν όχι, το τερματικό σας αγνοεί το OSC 52.</p>
+<p>Το OSC 52 μπορεί επίσης να <em>διαβάσει</em> το πρόχειρο, αλλά τα περισσότερα τερματικά αρνούνται ή σας ρωτούν πρώτα, οπότε
+για επικόλληση προς τα μέσα χρησιμοποιήστε το πλήκτρο επικόλλησης του τερματικού.</p>
+<h3 id="και-προς-τις-δύο-κατευθύνσεις-προώθηση-x11">Και προς τις δύο κατευθύνσεις: προώθηση X11<a class="anchor" href="#%CE%BA%CE%B1%CE%B9-%CF%80%CF%81%CE%BF%CF%82-%CF%84%CE%B9%CF%82-%CE%B4%CF%8D%CE%BF-%CE%BA%CE%B1%CF%84%CE%B5%CF%85%CE%B8%CF%8D%CE%BD%CF%83%CE%B5%CE%B9%CF%82-%CF%80%CF%81%CE%BF%CF%8E%CE%B8%CE%B7%CF%83%CE%B7-x11" aria-hidden="true">§</a></h3>
+<p>Το ssh μπορεί να μεταφέρει συνδέσεις X11 από τον διακομιστή πίσω στον υπολογιστή σας. Ο διακομιστής τότε παίρνει ένα
+<code>DISPLAY</code> που οδηγεί στην επιφάνεια εργασίας σας, και το εργαλείο προχείρου του Navigator στον διακομιστή φτάνει στο
+<strong>δικό σας</strong> πρόχειρο, για αντιγραφή και για επικόλληση, ό,τι κι αν υποστηρίζει το τερματικό σας.</p>
+<p>Χρειάζεστε:</p>
+<ul>
+<li><strong>Στον υπολογιστή σας</strong>: έναν διακομιστή X. Κάθε επιφάνεια εργασίας X11 έχει έναν· σε Wayland, το XWayland κάνει
+τη δουλειά και μοιράζεται το πρόχειρο με τα προγράμματα Wayland.</li>
+<li><strong>Στον διακομιστή</strong>: <code>xclip</code> (ή <code>xsel</code>) και <code>xauth</code> (<code>sudo apt install xclip xauth</code>, ή <code>sudo dnf install xclip xorg-x11-xauth</code>), και <code>X11Forwarding yes</code> στο <code>/etc/ssh/sshd_config</code>, που οι περισσότερες διανομές το ορίζουν ήδη.
+Ελέγξτε με <code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>Έπειτα συνδεθείτε με <strong><code>-Y</code></strong>:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>Την πρώτη φορά ίσως δείτε <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>. Είναι αβλαβές: το <code>xauth</code>
+δημιουργεί το αρχείο και το μήνυμα δεν ξαναεμφανίζεται. Για να ελέγξετε ότι λειτουργεί:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>Ξεκινήστε το Navigator από την ίδια συνεδρία, με την επιλογή <em>Πρόχειρο συστήματος</em> ενεργή. Για να προωθείται το X11
+κάθε φορά που συνδέεστε σε αυτόν τον διακομιστή, προσθέστε αυτό στο <code>~/.ssh/config</code> του υπολογιστή σας:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>Τι πρέπει να ξέρετε:</p>
+<ul>
+<li><strong>Ασφάλεια.</strong> Το <code>-Y</code> εμπιστεύεται στον διακομιστή τη συνεδρία X σας: ένα πρόγραμμα σε αυτόν, ή οποιοσδήποτε έχει
+root εκεί, μπορεί να διαβάσει τις πληκτρολογήσεις σας, την οθόνη σας και το πρόχειρό σας όσο είστε συνδεδεμένοι.
+Χρησιμοποιήστε το μόνο με διακομιστές που εμπιστεύεστε. Το απλό <code>-X</code> περιορίζει τον διακομιστή, αλλά ο περιορισμός
+μπορεί επίσης να εμποδίσει το <code>xclip</code> να διαβάσει το πρόχειρό σας, οπότε η επικόλληση μπορεί να μη λειτουργεί.</li>
+<li><strong>Η επικόλληση έχει μια μικρή καθυστέρηση.</strong> Κάθε επικόλληση του Navigator ξεκινά το <code>xclip</code> στον διακομιστή, το
+οποίο φέρνει το πρόχειρό σας μέσω του δικτύου. Μερικές εκατοντάδες χιλιοστά του δευτερολέπτου είναι φυσιολογικά
+μέσω διαδικτύου. Το πλήκτρο επικόλλησης του τερματικού σας αποφεύγει τη διαδρομή μετ' επιστροφής. Αν η λήψη
+διαρκέσει περισσότερο από 2 δευτερόλεπτα, το Navigator εγκαταλείπει και επικολλά το δικό του τελευταίο αντίγραφο.</li>
+<li><strong>Ένα αντίγραφο μπορεί να χαθεί όταν αποσυνδεθείτε.</strong> Το <code>xclip</code> συνεχίζει να σερβίρει το αντιγραμμένο κείμενο
+από τον διακομιστή, οπότε επικολλήστε το κάπου στον υπολογιστή σας πριν αποσυνδεθείτε, αν το χρειάζεστε μετά.</li>
+</ul>
+<h3 id="σε-tmux-ή-screen">Σε tmux ή screen<a class="anchor" href="#%CF%83%CE%B5-tmux-%CE%AE-screen" aria-hidden="true">§</a></h3>
+<p>Μέσα στο <strong>tmux</strong>, αφήστε το tmux να προωθεί τα αιτήματα αντιγραφής OSC 52 στο τερματικό σας, προσθέτοντας αυτό στο
+<code>~/.tmux.conf</code>:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>Η προώθηση X11 λειτουργεί στο tmux εφόσον η συνεδρία tmux ξεκίνησε από συνεδρία ssh με προώθηση. Μια συνεδρία που
+δημιουργήθηκε νωρίτερα, ή που επανασυνδέθηκε από νέα σύνδεση, κρατά το παλιό <code>DISPLAY</code>. Εκτελέστε εκεί
+<code>export DISPLAY=...</code> με τη νέα τιμή, ή ξεκινήστε το Navigator σε νέο παράθυρο του tmux.</p>
+<p>Αν ένα τερματικό τυπώνει σκουπίδια όταν αντιγράφετε, μπορείτε να απενεργοποιήσετε τη διαδρομή μέσω τερματικού
+ξεκινώντας το Navigator με <code>NAVKIT_CLIPBOARD=off nav</code>.</p>
+<h2 id="αντιμετώπιση-προβλημάτων">Αντιμετώπιση προβλημάτων<a class="anchor" href="#%CE%B1%CE%BD%CF%84%CE%B9%CE%BC%CE%B5%CF%84%CF%8E%CF%80%CE%B9%CF%83%CE%B7-%CF%80%CF%81%CE%BF%CE%B2%CE%BB%CE%B7%CE%BC%CE%AC%CF%84%CF%89%CE%BD" aria-hidden="true">§</a></h2>
+<p><strong>Η αντιγραφή δεν κάνει τίποτα, ή το κείμενο δεν φτάνει σε άλλα προγράμματα.</strong>
+Δεν είναι εγκατεστημένο εργαλείο προχείρου και το τερματικό σας αγνοεί το αίτημα του Navigator. Εγκαταστήστε το
+<code>xclip</code> ή το <code>wl-clipboard</code> (δείτε <a href="#%CE%B3%CF%81%CE%AE%CE%B3%CE%BF%CF%81%CE%B7-%CE%B5%CE%BA%CE%BA%CE%AF%CE%BD%CE%B7%CF%83%CE%B7">Γρήγορη εκκίνηση</a>).</p>
+<p><strong>Η επικόλληση βάζει παλιό κείμενο, όχι αυτό που μόλις αντέγραψα σε άλλο πρόγραμμα.</strong>
+Το Navigator δεν μπόρεσε να διαβάσει το πρόχειρο της επιφάνειας εργασίας και χρησιμοποίησε το δικό του τελευταίο
+αντίγραφο. Εγκαταστήστε ένα εργαλείο προχείρου. Στο Ghostty μπορείτε επίσης να ορίσετε <code>clipboard-read = allow</code>.
+Μέχρι τότε, χρησιμοποιήστε το πλήκτρο επικόλλησης του τερματικού σας (Ctrl+Shift+V).</p>
+<p><strong>Το Shift+Ins επικολλά κάτι διαφορετικό από το Ctrl+V.</strong>
+Το τερματικό σας έπιασε το Shift+Ins και επικόλλησε την <em>κύρια επιλογή</em> (το τελευταίο κείμενο που επισημάνατε
+οπουδήποτε) αντί για το πρόχειρο. Στο Ghostty, αποδεσμεύστε το όπως φαίνεται παραπάνω. Στα xfce4-terminal και GNOME
+Terminal, χρησιμοποιήστε το Ctrl+V.</p>
+<p><strong>Ένα πλήκτρο δεν κάνει απολύτως τίποτα.</strong>
+Πιθανότατα το κρατά το τερματικό ή η επιφάνεια εργασίας σας. Από ένα αντίγραφο του πηγαίου κώδικα του Navigator
+μπορείτε να δείτε τι πραγματικά φτάνει:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Πατήστε το πλήκτρο. Αν δεν τυπωθεί τίποτα, το κράτησε το τερματικό. Πατήστε <code>q</code> δύο φορές για έξοδο. Χρησιμοποιήστε
+κάποιο άλλο από τα πλήκτρα που αναφέρονται παραπάνω ή αντιστοιχίστε δικό σας (επόμενη ενότητα).</p>
+<p><strong>Μέσω ssh, το αντιγραμμένο κείμενο δεν φτάνει ποτέ στον υπολογιστή μου.</strong>
+Ο διακομιστής δεν έχει επιφάνεια εργασίας και το τοπικό σας τερματικό αγνοεί το OSC 52. Χρησιμοποιήστε προώθηση X11
+(<code>ssh -Y</code>) ή ένα τερματικό που υποστηρίζει OSC 52· δείτε
+<a href="#%CF%83%CE%B5-%CE%B1%CF%80%CE%BF%CE%BC%CE%B1%CE%BA%CF%81%CF%85%CF%83%CE%BC%CE%AD%CE%BD%CE%BF-%CE%B4%CE%B9%CE%B1%CE%BA%CE%BF%CE%BC%CE%B9%CF%83%CF%84%CE%AE-%CE%BC%CE%AD%CF%83%CF%89-ssh">Σε απομακρυσμένο διακομιστή μέσω ssh</a>.</p>
+<p><strong>Μέσω ssh, η επικόλληση παίρνει λίγο χρόνο.</strong>
+Με προώθηση X11, κάθε επικόλληση φέρνει το πρόχειρό σας μέσω του δικτύου. Χρησιμοποιήστε το πλήκτρο επικόλλησης του
+τερματικού σας (Ctrl+Shift+V) για κείμενο από τον υπολογιστή σας· δεν χρειάζεται τη διαδρομή μετ' επιστροφής.</p>
+<p><strong>Λειτουργεί σε ένα τερματικό και όχι σε άλλο.</strong>
+Αυτό είναι αναμενόμενο. Ελέγξτε αυτό το τερματικό στις <a href="#%CF%83%CE%B7%CE%BC%CE%B5%CE%B9%CF%8E%CF%83%CE%B5%CE%B9%CF%82-%CE%B3%CE%B9%CE%B1-%CF%84%CE%B5%CF%81%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CE%AC">Σημειώσεις για τερματικά</a>.</p>
+<h2 id="αλλαγή-των-πλήκτρων">Αλλαγή των πλήκτρων<a class="anchor" href="#%CE%B1%CE%BB%CE%BB%CE%B1%CE%B3%CE%AE-%CF%84%CF%89%CE%BD-%CF%80%CE%BB%CE%AE%CE%BA%CF%84%CF%81%CF%89%CE%BD" aria-hidden="true">§</a></h2>
+<p>Κάθε πλήκτρο μπορείτε να το αλλάξετε στο <strong>Επιλογές &gt; Διαμόρφωση &gt; Αντιστοιχίσεις πλήκτρων</strong> ή στο
+<code>~/.config/navigator/keybindings.ini</code>. Μια εντολή μπορεί να έχει πολλά πλήκτρα, χωρισμένα με κόμματα:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>Ένα πλήκτρο μπορεί να ανήκει σε μία μόνο εντολή στο ίδιο σημείο. Για να δώσετε το Ctrl+C σε κάτι άλλο στον
+επεξεργαστή, αφαιρέστε το πρώτα από το <code>clipboard_copy</code>.</p>
+<p>Το Navigator γράφει το αρχείο με όλες τις προεπιλογές του όταν ξεκινά για πρώτη φορά και κρατά ό,τι είναι γραμμένο
+εκεί. Αν το αρχείο σας είναι παλαιότερο από μια αλλαγή στις προεπιλογές, κρατά τα παλιά σας πλήκτρα. Επιλέξτε την
+εντολή στο πλαίσιο διαλόγου <em>Αντιστοιχίσεις πλήκτρων</em> και πατήστε <strong>Προεπιλογή</strong> για να πάρετε τα νέα.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Βοήθεια</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Εγκατάσταση</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>Προηγούμενη</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Επόμενη</a>
+</footer>
+</body>
+</html>

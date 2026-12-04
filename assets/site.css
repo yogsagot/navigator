@@ -1,0 +1,414 @@
+/* Navigator's website: the look of Navigator on a VGA text screen.
+ *
+ * Every colour is a variable palette.css defines from default.nss
+ * (tools/website/build.py writes it), named as the sheet names it: the
+ * desktop, the menu bar and key bar, a file panel and its tree for the
+ * contents, and the Help window (F1) for the page.  Sizes are in character
+ * cells -- ch across, 1rem down -- and one cell, --cell, grows with the
+ * window, so a 4K screen gets the same page as a laptop's, larger.  A line of
+ * a frame is a sixteenth of a cell: one pixel at 16px, as the VGA drew it.
+ *
+ * The font is the system's monospace; a site built with --font vga sets
+ * <html class="vga"> and uses the IBM VGA's own 8x16 instead.
+ */
+
+@font-face {
+  font-family: "PxPlus IBM VGA 8x16";
+  src: url("fonts/WebPlus_IBM_VGA_8x16.woff") format("woff");
+  font-display: swap;
+}
+
+:root {
+  /* 16px on a laptop, about 20px at 1920 wide, 30px on a 4K screen. */
+  --cell: clamp(15px, calc(7px + 0.6vw), 32px);
+  --line: max(1px, calc(var(--cell) / 16));
+  --double: calc(var(--line) * 3);
+  --leading: 1.25;
+  --font: ui-monospace, "Cascadia Mono", "JetBrains Mono", "DejaVu Sans Mono", "Liberation Mono", Menlo, Consolas,
+          "Noto Sans Mono CJK SC", "Noto Sans Mono", monospace;
+  --shadow: color-mix(in srgb, var(--shadow-bg) 75%, transparent);
+  --tree-width: 34ch;
+}
+
+/* The VGA's own font is a bitmap: it is sharp only at whole multiples of its
+   16 pixels, and its lines need no room between them. */
+html.vga {
+  --cell: 16px;
+  --leading: 1;
+  --font: "PxPlus IBM VGA 8x16", ui-monospace, "DejaVu Sans Mono", Menlo, Consolas, "Noto Sans Mono CJK SC",
+          "Noto Sans Mono", monospace;
+  -webkit-font-smoothing: none;
+  text-rendering: optimizeSpeed;
+}
+@media (min-width: 2400px) { html.vga { --cell: 32px; } }
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  font: var(--cell)/var(--leading) var(--font);
+  font-synthesis: none;
+  -webkit-text-size-adjust: 100%;
+  /* A link to a heading (the tree's sections, a page's #anchor) scrolls it
+     clear of the sticky menu bar above and key bar below, with a cell spare. */
+  scroll-padding-top: calc(var(--cell) * 3);
+  scroll-padding-bottom: calc(var(--cell) * 2);
+}
+
+/* The desktop: DN's light grey; its dotted pattern is kept faint, behind a page of text. */
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: var(--help-fg);
+  /* The desktop's ground, DN's light grey, with its pattern only hinted at:
+     DN's blue dots made a busy backdrop for a page of text. */
+  --dots: color-mix(in srgb, var(--desktop-bg) 88%, black);
+  background:
+    radial-gradient(circle at 25% 25%, var(--dots) 0 18%, transparent 20%) 0 0 / calc(var(--line) * 4) calc(var(--line) * 4),
+    radial-gradient(circle at 75% 75%, var(--dots) 0 18%, transparent 20%) 0 0 / calc(var(--line) * 4) calc(var(--line) * 4),
+    var(--desktop-bg);
+}
+
+/* Arabic and the CJK scripts need more room between lines. */
+html :lang(ar), html :lang(ja), html :lang(zh) { line-height: 1.5; }
+
+a { color: inherit; }
+
+.skip { position: absolute; inset-inline-start: -999ch; }
+.skip:focus { inset-inline-start: 1ch; top: 0; z-index: 10; background: var(--bar-selected-bg); color: var(--bar-selected-fg); }
+
+/* -- the menu bar --------------------------------------------------------------------------------------------- */
+
+.menubar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  min-height: var(--cell);
+  background: var(--bar-bg);
+  color: var(--bar-fg);
+  line-height: 1;
+}
+
+.menus { display: flex; flex-wrap: wrap; }
+
+.menus > a, .menu > summary, .tree-toggle {
+  display: block;
+  padding: 0 1ch;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  list-style: none;
+}
+.menu > summary::-webkit-details-marker { display: none; }
+.menus > a:hover, .menus > a:focus-visible, .menu > summary:hover, .menu[open] > summary, .tree-toggle:hover {
+  background: var(--bar-selected-bg);
+  color: var(--bar-selected-fg);
+  outline: none;
+}
+.hot { color: var(--bar-key-fg); }
+.menus > a.system { padding: 0 1ch; }
+
+.menu { position: relative; }
+.menubox {
+  position: absolute;
+  inset-inline-start: 0;
+  top: var(--cell);
+  margin: 0;
+  padding: .5rem 1ch;
+  list-style: none;
+  background: var(--bar-bg);
+  border: var(--line) solid var(--bar-fg);
+  outline: 1ch solid var(--bar-bg);
+  outline-offset: -1ch;
+  box-shadow: 2ch 1rem 0 var(--shadow);
+  min-width: 18ch;
+}
+.menubox a, .menubox button {
+  display: block;
+  width: 100%;
+  padding: 0 1ch;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.menubox a:hover, .menubox a:focus-visible, .menubox button:hover, .menubox button:focus-visible {
+  background: var(--bar-selected-bg);
+  color: var(--bar-selected-fg);
+  outline: none;
+}
+.menubox .mark { white-space: pre; }
+.menu[hidden] { display: none; }
+.menubox a[aria-current] { color: var(--bar-key-fg); }
+
+.tree-toggle { display: none; }
+
+/* -- windows ------------------------------------------------------------------------------------------------- */
+
+.desktop {
+  flex: 1;
+  display: grid;
+  grid-template-columns: var(--tree-width) minmax(0, 1fr);
+  gap: 1rem 3ch;
+  align-items: start;
+  width: 100%;
+  max-width: 150ch;
+  margin: 0 auto;
+  padding: 1rem 3ch 2rem 2ch;
+}
+
+/* A window: a cell of its colour around a double frame, the title set into the
+   top line, and the shadow two cells right and one down. */
+.window {
+  padding: calc(var(--cell) / 2) 1ch;
+  box-shadow: 2ch 1rem 0 var(--shadow);
+}
+.window > .frame {
+  position: relative;
+  border: var(--double) double var(--frame-colour);
+  padding: 1rem 2ch;
+}
+.window .caption {
+  position: absolute;
+  top: calc(var(--cell) / -2 - var(--line) * 2);
+  inset-inline: 0;
+  width: fit-content;
+  max-width: calc(100% - 6ch);
+  margin: 0 auto;
+  padding: 0 1ch;
+  font: inherit;
+  line-height: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  background: var(--caption-bg);
+  color: var(--caption-fg);
+}
+
+/* The contents: a file panel's colours, its tree as DirectoryTree draws one. */
+.panel {
+  position: sticky;
+  top: calc(var(--cell) * 2);
+  max-height: calc(100vh - var(--cell) * 5);
+  display: flex;
+  flex-direction: column;
+  background: var(--panel-bg);
+  color: var(--panel-fg);
+  --frame-colour: var(--active-frame-fg);
+  --caption-bg: var(--active-title-bg);
+  --caption-fg: var(--active-title-fg);
+}
+.panel > .frame { display: flex; min-height: 0; padding: 1rem 0 1rem 1ch; }
+.panel .scroll {
+  overflow: auto;
+  min-height: 0;
+  flex: 1;
+  padding-inline-end: 1ch;
+  scrollbar-color: var(--scrollbar-page-fg) var(--panel-bg);
+}
+
+.tree { margin: 0; padding: 0; list-style: none; line-height: 1.05; }  /* so │ joins from row to row */
+.tree li { display: flex; white-space: nowrap; }
+.tree .lines { color: var(--tree-normal-tree-fg); white-space: pre; flex: none; }
+.tree .label {
+  display: block;
+  padding: 0 1ch 0 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-decoration: none;
+  min-width: 0;
+}
+.tree .lines + .label { padding-inline-start: 1ch; }
+.tree .root .label, .tree .group .label { color: var(--directory-fg); }
+.tree .page .label { color: var(--panel-fg); }
+.tree .section .label { color: var(--column-title-fg); }
+.tree a.label:hover { color: var(--tree-normal-nodes-fg); background: color-mix(in srgb, var(--cursor-bg) 35%, transparent); }
+.tree a.label:focus-visible, .tree .selected .label {
+  background: var(--cursor-bg);
+  color: var(--cursor-fg);
+  outline: none;
+}
+
+/* The page: the Help window's colours, as F1 paints it. */
+.help {
+  background: var(--help-bg);
+  color: var(--help-fg);
+  --frame-colour: var(--help-frame-fg);
+  --caption-bg: var(--help-frame-bg);
+  --caption-fg: var(--help-frame-fg);
+  min-width: 0;
+}
+.help > .frame { padding: 1.5rem 3ch 1rem; }
+.help .caption { font-weight: normal; }
+
+article { max-width: 100ch; line-height: 1.25; overflow-wrap: break-word; }
+:lang(ar) article, :lang(ja) article, :lang(zh) article { line-height: 1.6; }
+article > :first-child { margin-top: 0; }
+
+article h2, article h3, article h4 {
+  font: inherit;
+  color: var(--help-frame-fg);
+  margin: 2rem 0 1rem;
+}
+article h2 { border-bottom: var(--double) double var(--help-frame-fg); padding-bottom: calc(var(--line) * 2); }
+article h3 { border-bottom: var(--line) solid var(--help-frame-fg); padding-bottom: calc(var(--line) * 2); }
+article h4 { margin: 1.5rem 0 .5rem; }
+article .anchor { margin-inline-start: 1ch; text-decoration: none; opacity: 0; color: var(--help-keyword-fg); }
+article :is(h2, h3, h4):hover .anchor, article .anchor:focus { opacity: 1; }
+
+article p, article ul, article ol, article .table, article pre { margin: 0 0 1rem; }
+article ul, article ol { padding-inline-start: 3ch; }
+article li { margin: 0 0 .25rem; }
+article ul > li::marker { content: "∙ "; color: var(--help-frame-fg); }
+article strong, article th { color: var(--help-frame-fg); font-weight: normal; }
+article em { font-style: italic; }
+article del { opacity: .6; }
+article hr { border: 0; border-top: var(--line) solid var(--help-frame-fg); margin: 1.5rem 0; }
+
+article a, .note a, .credits a { color: var(--help-keyword-fg); text-decoration: none; }
+article a:hover, article a:focus-visible, .credits a:hover, .credits a:focus-visible {
+  background: var(--help-selected-bg);
+  color: var(--help-selected-fg);
+  outline: none;
+}
+
+article code, article kbd { font: inherit; color: var(--help-frame-fg); }
+article kbd {
+  padding: 0 .5ch;
+  background: var(--bar-bg);
+  color: var(--bar-fg);
+  white-space: nowrap;
+}
+article kbd::first-letter { color: inherit; }
+
+/* A code block: the editor's ground and its syntax colours. */
+article pre.code {
+  font: inherit;
+  padding: .5rem 2ch;
+  overflow-x: auto;
+  background: var(--editor-normal-text-bg);
+  color: var(--editor-normal-text-fg);
+  line-height: var(--leading);
+  border: var(--double) double var(--editor-frame-active-fg, var(--help-frame-fg));
+  text-align: left;
+}
+pre.code code { color: inherit; }
+pre.code :is(.c, .c1, .cm, .ch, .cs, .cp, .cpf) { color: var(--editor-highlight-comments-fg); }
+pre.code :is(.s, .s1, .s2, .sb, .sc, .sd, .se, .sh, .si, .sx, .sr, .ss, .dl) { color: var(--editor-highlight-strings-fg); }
+pre.code :is(.m, .mi, .mf, .mh, .mo, .mb, .il) { color: var(--editor-highlight-numbers-fg); }
+pre.code :is(.k, .kc, .kd, .kn, .kp, .kr, .kt, .ow, .nb, .bp) { color: var(--keyword-fg); }
+pre.code :is(.o, .p) { color: var(--editor-highlight-symbols-fg); }
+pre.code :is(.gh, .gu, .nt, .na) { color: var(--heading-fg); }
+
+/* Tables: single lines in the frame's colour, as Help draws them. */
+article .table { overflow-x: auto; }
+article table { border-collapse: collapse; }
+article th, article td {
+  border: var(--line) solid var(--help-frame-fg);
+  padding: .25rem 1ch;
+  text-align: start;
+  vertical-align: top;
+}
+article thead th { border-bottom-width: var(--double); border-bottom-style: double; }
+
+/* A picture is a screen: laid out already, never mirrored.  A screenshot is
+   inline SVG (build.py's inline_svg), painted with 16-pixel text; it grows with
+   the text's own cell so that its letters stay the size of the page's. */
+article img, article svg.shot {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 0 1rem;
+  direction: ltr;
+}
+article svg.shot { width: calc(var(--w) * var(--cell) / 16); }
+
+/* Its text takes the page's font, so the Font menu changes the screens too:
+   textLength keeps each word on its cells whatever the font.  The VGA's 8x16
+   glyph fills a screenshot's 10x20 cell at 20px, so its box lines join. */
+svg.shot g[font-family] { font-family: var(--font); }
+html.vga svg.shot g[font-family] { font-size: 20px; }
+
+.note {
+  margin: 0 0 1rem;
+  padding: 0 1ch;
+  background: var(--help-selected-bg);
+  color: var(--help-selected-fg);
+}
+
+.credits {
+  margin-top: 2rem;
+  padding-top: .5rem;
+  border-top: var(--line) solid var(--help-frame-fg);
+  font-size: inherit;
+  line-height: 1.25;
+  opacity: .85;
+}
+
+/* -- the key bar --------------------------------------------------------------------------------------------- */
+
+.keybar {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1ch;
+  padding: 0 1ch;
+  background: var(--bar-bg);
+  color: var(--bar-fg);
+  line-height: 1;
+}
+.keybar a { text-decoration: none; padding-inline-end: 1ch; white-space: nowrap; }
+.keybar .key { color: var(--bar-key-fg); padding-inline-end: .5ch; }
+.keybar a:hover, .keybar a:focus-visible { background: var(--bar-selected-bg); color: var(--bar-selected-fg); outline: none; }
+
+/* -- the error box (404) ------------------------------------------------------------------------------------- */
+
+.not-found { align-items: center; justify-content: center; }
+.dialog {
+  background: var(--dialog-frame-background-bg);
+  color: var(--dialog-static-text-fg);
+  --frame-colour: var(--dialog-frame-background-fg);
+  --caption-bg: var(--dialog-frame-background-bg);
+  --caption-fg: var(--dialog-frame-background-fg);
+  min-width: 40ch;
+  text-align: center;
+}
+.dialog p { margin: 1rem 0; }
+.button {
+  display: inline-block;
+  padding: 0 3ch;
+  background: var(--dialog-button-default-bg);
+  color: var(--dialog-button-default-fg);
+  text-decoration: none;
+  box-shadow: 1ch .5rem 0 var(--shadow);
+}
+.button .hot { color: var(--dialog-shortcut-default-fg); }
+
+/* -- narrow screens: the contents fold under the menu bar ---------------------------------------------------- */
+
+@media (max-width: 760px) {
+  html { scroll-padding-top: calc(var(--cell) * 4); }  /* the menu bar may wrap to two rows */
+  .desktop { grid-template-columns: minmax(0, 1fr); padding: 1rem 2ch 2rem 1ch; }
+  .tree-toggle { display: block; }
+  .panel { display: none; position: static; max-height: none; }
+  .tree-toggle-state:checked + .desktop .panel { display: flex; }
+  .help > .frame { padding: 1.5rem 1ch 1rem; }
+  .window { box-shadow: 1ch .5rem 0 var(--shadow); }
+}
+
+@media print {
+  body { background: none; }
+  .menubar, .keybar, .panel, .credits { display: none; }
+  .desktop { display: block; padding: 0; }
+  .window { box-shadow: none; }
+}

@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="zh-TW" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在 Navigator 中複製和貼上 - Navigator</title>
+<meta name="description" content="在終端機程式裡複製和貼上，並不像看起來那麼簡單。Navigator 沒有自己的視窗，因此無法像圖形編輯器那樣直接與桌面的剪貼簿溝通。 它有兩種方式可以觸及剪貼簿：">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">在 Navigator 中複製和貼上</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">目</span>錄</a>
+    <a href="../install/index.html"><span class="hot">安</span>裝</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">語</span>言</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="clipboard.html" lang="zh-TW" aria-current="true">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">字</span>型</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 系統等寬字型</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 目錄</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="目錄">
+    <div class="frame">
+      <p class="caption">目錄</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Navigator 說明</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">檔案與目錄</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">面板</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">檔案操作</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">壓縮檔</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">比較</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">目錄樹</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">磁碟以外的位置</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">以 root 身分工作</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">連線</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">書籤</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">檢視與修改檔案</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">檢視器</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">編輯器</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">巨集</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">使用 Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">命令列與主控台</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">啟動 Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">視窗</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">對話方塊</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">複製與貼上</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E5%BF%AB%E9%80%9F%E5%85%A5%E9%96%80">快速入門</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E6%8C%89%E9%8D%B5">按鍵</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E6%BB%91%E9%BC%A0%E8%88%87%E4%B8%BB%E8%A6%81%E9%81%B8%E5%8F%96%E5%8D%80">滑鼠與主要選取區</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E7%B5%82%E7%AB%AF%E6%A9%9F%E8%87%AA%E5%B7%B1%E7%9A%84%E8%B2%BC%E4%B8%8A">終端機自己的貼上</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E4%BD%BF%E7%94%A8%E7%B3%BB%E7%B5%B1%E5%89%AA%E8%B2%BC%E7%B0%BF%E8%A8%AD%E5%AE%9A">「使用系統剪貼簿」設定</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E7%B5%82%E7%AB%AF%E6%A9%9F%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85">終端機注意事項</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E6%B2%92%E6%9C%89%E5%89%AA%E8%B2%BC%E7%B0%BF%E5%B7%A5%E5%85%B7%E6%99%82">沒有剪貼簿工具時</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E9%80%8F%E9%81%8E-ssh-%E5%9C%A8%E9%81%A0%E7%AB%AF%E4%BC%BA%E6%9C%8D%E5%99%A8%E4%B8%8A">透過 ssh 在遠端伺服器上</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E7%96%91%E9%9B%A3%E6%8E%92%E8%A7%A3">疑難排解</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%E8%AE%8A%E6%9B%B4%E6%8C%89%E9%8D%B5">變更按鍵</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">設定</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">按鍵與顏色</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="user-menu.html">使用者選單與檔案關聯</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">工具</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="calculator.html">計算機</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="utilities.html">公用程式</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="game.html">遊戲</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="help.html">說明的說明</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="zh-TW" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">在 Navigator 中複製和貼上</h1>
+<article>
+<p>在終端機程式裡複製和貼上，並不像看起來那麼簡單。Navigator 沒有自己的視窗，因此無法像圖形編輯器那樣直接與桌面的剪貼簿溝通。
+它有兩種方式可以觸及剪貼簿：</p>
+<ul>
+<li><strong>電腦上安裝的小型剪貼簿工具</strong>（X11 上的 <code>xclip</code> 或 <code>xsel</code>，Wayland 上的 <code>wl-clipboard</code>）。
+Navigator 把文字交給該工具，由工具放到剪貼簿上。這是可靠的方式。</li>
+<li><strong>您的終端機。</strong> Navigator 可以請終端機把文字放到剪貼簿上，或把剪貼簿內容讀回來。有些終端機會照做，有些會先詢問您，
+有些則完全忽略這個要求。</li>
+</ul>
+<p>此外，終端機會為自己保留一些按鍵，因此在某個終端機中能複製的按鍵，在另一個終端機中可能永遠到不了 Navigator。
+本指南說明在哪裡什麼能用，以及如何設定才能一切順利運作。</p>
+<h2 id="快速入門">快速入門<a class="anchor" href="#%E5%BF%AB%E9%80%9F%E5%85%A5%E9%96%80" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>安裝剪貼簿工具。</strong> 先查出您執行的是哪一種桌面工作階段：</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>然後安裝對應的工具：</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>工作階段</th>
+<th>Debian、Ubuntu、Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> 和 <code>xclip</code> 一樣好用；兩者只需要其中一個。</p>
+</li>
+<li>
+<p><strong>在編輯器中使用 Ctrl+C、Ctrl+X 和 Ctrl+V。</strong> 到目前為止測試過的每個終端機都能使用。</p>
+</li>
+<li>
+<p><strong>如果您使用 Ghostty</strong>，請在 <code>~/.config/ghostty/config</code>（或 <code>config.ghostty</code>）中加入以下幾行，然後重新啟動 Ghostty：</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>大多數人只需要這些。本指南其餘部分是背後的細節。透過 ssh 在伺服器上執行 Navigator？
+請參閱<a href="#%E9%80%8F%E9%81%8E-ssh-%E5%9C%A8%E9%81%A0%E7%AB%AF%E4%BC%BA%E6%9C%8D%E5%99%A8%E4%B8%8A">透過 ssh 在遠端伺服器上</a>。</p>
+<h2 id="按鍵">按鍵<a class="anchor" href="#%E6%8C%89%E9%8D%B5" aria-hidden="true">§</a></h2>
+<p>按鍵取決於您在 Navigator 中所在的位置。</p>
+<h3 id="在編輯器中f4">在編輯器中（F4）<a class="anchor" href="#%E5%9C%A8%E7%B7%A8%E8%BC%AF%E5%99%A8%E4%B8%ADf4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>要</th>
+<th>按</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>複製</td>
+<td><strong>Ctrl+C</strong>、Ctrl+Ins 或 Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>剪下</td>
+<td><strong>Ctrl+X</strong>、Shift+Del 或 Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>貼上</td>
+<td><strong>Ctrl+V</strong>、Shift+Ins 或 Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>刪除標記的區塊而不複製</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>這四項也都位於 <strong>編輯器</strong> 選單的最上方（編輯器作用中時，該選單在選單列上）。</p>
+<p>複製和剪下作用於標記的區塊。若要標記區塊，請在移動游標時按住 Shift，或用滑鼠拖曳。</p>
+<p>之所以有三組按鍵，是因為沒有一組能在所有地方都使用：</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> 是 DOS Navigator 原本的按鍵。有些終端機會為自己保留 Ctrl+Ins 和 Shift+Ins
+（請參閱<a href="#%E7%B5%82%E7%AB%AF%E6%A9%9F%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85">終端機注意事項</a>）。</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> 是其他所有程式都使用的按鍵。</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> 是備用的一組，以防終端機或桌面占用了另外兩組。</li>
+</ul>
+<blockquote>
+<p><strong>從 DOS Navigator 轉過來？</strong> 它的編輯器把 Ctrl+C、Ctrl+X 和 Ctrl+V 用於向下翻頁、游標下移和插入/覆寫切換
+（WordStar 按鍵）。Navigator 則改用它們操作剪貼簿。PgDn、Down 和 Ins 仍然執行那些工作。其他 WordStar 按鍵
+（Ctrl+K…、Ctrl+Q…、Ctrl+E、Ctrl+S 等）預設也沒有繫結；從 <em>選項 &gt; 組態 &gt; 按鍵繫結 &gt; 載入</em> 載入
+<code>keybindings_wordstar.ini</code> 即可找回它們，或載入 <code>keybindings_dn151.ini</code>，連 DN 的 Ctrl+C/X/V 也一併找回。</p>
+</blockquote>
+<h3 id="在對話方塊的輸入列和命令列中">在對話方塊的輸入列和命令列中<a class="anchor" href="#%E5%9C%A8%E5%B0%8D%E8%A9%B1%E6%96%B9%E5%A1%8A%E7%9A%84%E8%BC%B8%E5%85%A5%E5%88%97%E5%92%8C%E5%91%BD%E4%BB%A4%E5%88%97%E4%B8%AD" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>要</th>
+<th>按</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>複製</td>
+<td>Ctrl+Ins：複製選取範圍；沒有選取任何內容時複製整行。Ctrl+C 複製選取範圍。</td>
+</tr>
+<tr>
+<td>剪下</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>貼上</td>
+<td>Shift+Ins 或 Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>若要選取一行中的文字，請按住 Shift 並移動游標，或用滑鼠拖曳。</p>
+<p>在面板下方的命令列上，<strong>Ctrl+E 和 Ctrl+X 在命令歷程記錄中往前和往後移動</strong>，因此 Ctrl+X 在那裡不會剪下。</p>
+<h3 id="在主控台中ctrlo">在主控台中（Ctrl+O）<a class="anchor" href="#%E5%9C%A8%E4%B8%BB%E6%8E%A7%E5%8F%B0%E4%B8%ADctrlo" aria-hidden="true">§</a></h3>
+<p>用滑鼠拖曳來選取文字，或按兩下一個字。然後：</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>要</th>
+<th>按</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>複製</td>
+<td>Ctrl+Ins，或沒有程式在執行時按 Ctrl+C</td>
+</tr>
+<tr>
+<td>貼上</td>
+<td>終端機自己的貼上鍵（通常是 Ctrl+Shift+V），或按一下滑鼠中鍵</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>當主控台中有程式在執行時，Ctrl+C 會送給該程式（通常是要停止它），正如您所預期。您貼上的文字也會送給執行中的程式。</p>
+<h3 id="其他複製方式">其他複製方式<a class="anchor" href="#%E5%85%B6%E4%BB%96%E8%A4%87%E8%A3%BD%E6%96%B9%E5%BC%8F" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>計算機</strong>：<em>複製</em> 按鈕（Classic）以及 <em>計算機 &gt; 複製</em>（每種外觀都有）會把結果放到剪貼簿上。</li>
+<li><strong>螢幕擷取器</strong>（Alt+Shift+Ins）：用方向鍵和 Shift+方向鍵移動區域並調整大小，然後按 Enter 把螢幕的這一部分當作文字複製
+——或用滑鼠拖曳出區域，放開時即複製。按 Esc 或按一下右鍵則不複製直接離開。</li>
+<li><strong>欄加總</strong>（在編輯器中按 Alt+Ins，需開啟垂直區塊）：把標記欄中的數字加總，並把總和放到剪貼簿上。</li>
+</ul>
+<h2 id="滑鼠與主要選取區">滑鼠與主要選取區<a class="anchor" href="#%E6%BB%91%E9%BC%A0%E8%88%87%E4%B8%BB%E8%A6%81%E9%81%B8%E5%8F%96%E5%8D%80" aria-hidden="true">§</a></h2>
+<p>在 Linux 上其實有兩個剪貼簿：</p>
+<ul>
+<li><strong>剪貼簿</strong>，由「複製」填入，由「貼上」讀取；</li>
+<li><strong>主要選取區</strong>，只要選取文字就會填入，用滑鼠中鍵貼上。</li>
+</ul>
+<p>Navigator 遵循同樣的慣例。當您在編輯器、主控台或輸入列中拖曳選取文字時，它就成為主要選取區，<strong>按一下滑鼠中鍵</strong>
+會貼上主要選取區。<strong>按兩下</strong>會選取一個字。</p>
+<p>由於 Navigator 自己使用滑鼠，Navigator 執行期間無法使用終端機本身的滑鼠選取功能。若仍要使用它（以終端機的方式選取文字，
+或開啟其右鍵選單），請在拖曳或按一下時<strong>按住 Shift</strong>。這在大多數終端機中都有效。</p>
+<h2 id="終端機自己的貼上">終端機自己的貼上<a class="anchor" href="#%E7%B5%82%E7%AB%AF%E6%A9%9F%E8%87%AA%E5%B7%B1%E7%9A%84%E8%B2%BC%E4%B8%8A" aria-hidden="true">§</a></h2>
+<p>您的終端機有自己的貼上鍵，通常是 <strong>Ctrl+Shift+V</strong>，選單中也有「貼上」項目。這種貼上由終端機完成：它把桌面剪貼簿的內容
+輸入到 Navigator 中，就像您親手打的一樣。無論 Navigator 如何設定、是否安裝了剪貼簿工具，它都能運作。</p>
+<p>這就是為什麼貼上從其他程式複製的文字可以正常運作，而從 Navigator <em>往外</em> 複製卻不行：前一個方向是終端機的工作，
+後一個方向是 Navigator 的工作。</p>
+<h2 id="使用系統剪貼簿設定">「使用系統剪貼簿」設定<a class="anchor" href="#%E4%BD%BF%E7%94%A8%E7%B3%BB%E7%B5%B1%E5%89%AA%E8%B2%BC%E7%B0%BF%E8%A8%AD%E5%AE%9A" aria-hidden="true">§</a></h2>
+<p><strong>選項 &gt; 組態 &gt; 系統設定 &gt; 使用系統剪貼簿</strong></p>
+<ul>
+<li><strong>開啟</strong>（預設）：「複製」把文字放到桌面的剪貼簿上，讓其他程式可以貼上；「貼上」讀取桌面的剪貼簿。</li>
+<li><strong>關閉</strong>：Navigator 保有一個自己的私人剪貼簿，就像 DOS Navigator 一樣。您複製的任何內容都不會離開 Navigator。
+終端機自己的貼上（Ctrl+Shift+V）仍會帶入桌面剪貼簿中的內容。</li>
+</ul>
+<p>無論這項如何設定，Navigator 都會保留您最後一次複製內容的副本。</p>
+<h2 id="終端機注意事項">終端機注意事項<a class="anchor" href="#%E7%B5%82%E7%AB%AF%E6%A9%9F%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85" aria-hidden="true">§</a></h2>
+<p>有些終端機會在 Navigator 看到按鍵之前就為自己保留它們，而且它們在是否允許程式使用剪貼簿這點上各不相同。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>終端機</th>
+<th>為自己保留</th>
+<th>讓 Navigator 使用剪貼簿</th>
+<th>該怎麼做</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins、Shift+Ins、Shift+PgUp/PgDn/Home/End</td>
+<td>複製：是。貼上：先詢問您</td>
+<td>解除這些按鍵的繫結（見下文）</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal、GNOME Terminal、Tilix</strong></td>
+<td>Ctrl+Ins、Shift+Ins（無法變更）</td>
+<td>否</td>
+<td>安裝剪貼簿工具；使用 Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm 及其他 JetBrains 終端機</strong></td>
+<td>–</td>
+<td>否</td>
+<td>安裝剪貼簿工具</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Ghostty 預設用 <strong>Ctrl+Ins</strong> 複製它自己的選取範圍，用 <strong>Shift+Ins</strong> 貼上主要選取區，因此這些按鍵永遠到不了 Navigator。
+它也用 Shift+PgUp、Shift+PgDn、Shift+Home 和 Shift+End 捲動，而編輯器需要這些按鍵來標記文字。請把以下內容加到
+Ghostty 的設定檔，然後重新啟動 Ghostty（關閉所有視窗；開新分頁並不夠）：</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>在 Ghostty 本身中，您仍然可以用 Ctrl+Shift+C 和 Ctrl+Shift+V 複製和貼上。</p>
+<p>Ghostty 在程式<em>讀取</em>剪貼簿之前會先徵求許可。如果您沒有安裝剪貼簿工具，Navigator 不會等待您的回答，而是改為貼上它自己
+最後一次複製的內容。若要讓 Navigator 不經詢問即可讀取剪貼簿，請加入：</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>若要查看 Ghostty 繫結了哪些按鍵，請執行 <code>ghostty +list-keybinds --default</code>。</p>
+<h3 id="xfce4-terminalgnome-terminaltilix">xfce4-terminal、GNOME Terminal、Tilix<a class="anchor" href="#xfce4-terminalgnome-terminaltilix" aria-hidden="true">§</a></h3>
+<p>這些終端機都建構在同一個程式庫（VTE）之上，它會自行處理 <strong>Ctrl+Ins</strong>（複製）和 <strong>Shift+Ins</strong>（貼上主要選取區）。
+沒有任何設定可以把這些按鍵還給程式，因此請改用 <strong>Ctrl+C / Ctrl+X / Ctrl+V</strong>（或 Ctrl+Alt+C / X / V）。</p>
+<p>它們也會忽略程式使用剪貼簿的要求，因此要從 Navigator 往外複製，<strong>必須安裝剪貼簿工具</strong>。</p>
+<p>在 <strong>xfce4-terminal</strong> 中，還請開啟 <em>Edit &gt; Preferences &gt; Advanced</em>，並開啟 <strong>Disable all menu access keys</strong> 和
+<strong>Disable menu shortcut key</strong>。否則終端機會在 Alt+E、Alt+F、Alt+V、Alt+T、Alt+B、Alt+H 和 F10 上開啟它自己的選單，
+而這些按鍵 Navigator 都要用。這與剪貼簿無關，但卻是您接下來會遇到的問題。</p>
+<h3 id="pycharm-及其他-jetbrains-ide">PyCharm 及其他 JetBrains IDE<a class="anchor" href="#pycharm-%E5%8F%8A%E5%85%B6%E4%BB%96-jetbrains-ide" aria-hidden="true">§</a></h3>
+<p>內建終端機會忽略程式使用剪貼簿的要求，因此請安裝剪貼簿工具。關閉 <em>使用系統剪貼簿</em> 時，在 Navigator 內部複製和貼上
+不需要剪貼簿工具也能運作。</p>
+<h2 id="沒有剪貼簿工具時">沒有剪貼簿工具時<a class="anchor" href="#%E6%B2%92%E6%9C%89%E5%89%AA%E8%B2%BC%E7%B0%BF%E5%B7%A5%E5%85%B7%E6%99%82" aria-hidden="true">§</a></h2>
+<p>即使沒有安裝剪貼簿工具，Navigator 仍可運作：</p>
+<ul>
+<li><strong>在 Navigator 內部</strong>複製和貼上可以運作。當無法讀取桌面的剪貼簿時，Navigator 會貼上它自己最後一次複製的內容。
+第一次發生這種情況時，會出現一則訊息建議安裝剪貼簿工具。</li>
+<li><strong>從 Navigator 往外</strong>複製到其他程式，只有在終端機接受該要求時才能運作（Ghostty 接受；xfce4-terminal、
+GNOME Terminal 和 PyCharm 不接受）。</li>
+<li>從其他程式<strong>貼上到 Navigator</strong>，用終端機自己的貼上鍵（Ctrl+Shift+V）一定能運作。</li>
+</ul>
+<p>問題在於，這時 Navigator 的「貼上」貼上的可能是<em>您最後一次在 Navigator 中複製的內容</em>，而不是您之後在其他程式中複製的內容。</p>
+<h2 id="透過-ssh-在遠端伺服器上">透過 ssh 在遠端伺服器上<a class="anchor" href="#%E9%80%8F%E9%81%8E-ssh-%E5%9C%A8%E9%81%A0%E7%AB%AF%E4%BC%BA%E6%9C%8D%E5%99%A8%E4%B8%8A" aria-hidden="true">§</a></h2>
+<p>當您透過 ssh 在另一台電腦上執行 Navigator 時，Navigator 是在<em>那裡</em>執行，但您想要的剪貼簿卻在<em>您自己</em>的電腦上。
+伺服器上的剪貼簿工具本身無濟於事：伺服器沒有桌面，所以那裡的 <code>xclip</code> 無處可放文字。有三種方式可以跨越這個鴻溝，
+而且可以同時使用不只一種。</p>
+<p><strong>在 Navigator 內部複製和貼上一定能運作</strong>，不論您做了什麼設定。當無法觸及您電腦上的剪貼簿時，Navigator 會貼上它自己
+最後一次複製的內容。</p>
+<h3 id="貼上進來終端機的貼上鍵">貼上進來：終端機的貼上鍵<a class="anchor" href="#%E8%B2%BC%E4%B8%8A%E9%80%B2%E4%BE%86%E7%B5%82%E7%AB%AF%E6%A9%9F%E7%9A%84%E8%B2%BC%E4%B8%8A%E9%8D%B5" aria-hidden="true">§</a></h3>
+<p>終端機自己的貼上（通常是 <strong>Ctrl+Shift+V</strong>，或其選單）會把本機剪貼簿的內容輸入到 ssh 工作階段中。它不需要任何設定，
+是從您的電腦帶入文字最快的方式，因為不必再往回擷取任何東西。只有貼上您在 Navigator 內部複製的文字時，才需要 Navigator
+自己的貼上鍵。</p>
+<h3 id="複製出去終端機osc-52">複製出去：終端機（OSC 52）<a class="anchor" href="#%E8%A4%87%E8%A3%BD%E5%87%BA%E5%8E%BB%E7%B5%82%E7%AB%AF%E6%A9%9Fosc-52" aria-hidden="true">§</a></h3>
+<p>Navigator 會請您的本機終端機把複製的文字放到您的剪貼簿上，使用的是一種稱為 OSC 52 的終端機功能。這個要求會像其他
+輸出一樣沿著 ssh 連線傳下去，因此伺服器上不需要任何東西。能否運作取決於您的<strong>本機</strong>終端機：</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>終端機</th>
+<th>複製出去</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty、WezTerm、foot</td>
+<td>可以</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>可以（<code>clipboard_control</code> 必須允許 <code>write-clipboard</code>，預設即是如此）</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>可以（<code>[terminal]</code> 中的 <code>osc52</code> 不得為 <code>Disabled</code>）</td>
+</tr>
+<tr>
+<td>xfce4-terminal、GNOME Terminal、Tilix</td>
+<td>不支援；請使用 X11 轉送（見下文）</td>
+</tr>
+<tr>
+<td>PyCharm 及其他 JetBrains 終端機</td>
+<td>不支援</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>若要在不使用 Navigator 的情況下測試您的終端機，請在伺服器上執行以下命令，然後在您的電腦上貼上：</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>如果貼出了 <code>hello</code>，那麼從 Navigator 往外複製也能運作。如果沒有，表示您的終端機會忽略 OSC 52。</p>
+<p>OSC 52 也可以<em>讀取</em>剪貼簿，但大多數終端機會拒絕或先詢問您，因此要貼上進來，請使用終端機的貼上鍵。</p>
+<h3 id="雙向x11-轉送">雙向：X11 轉送<a class="anchor" href="#%E9%9B%99%E5%90%91x11-%E8%BD%89%E9%80%81" aria-hidden="true">§</a></h3>
+<p>ssh 可以把 X11 連線從伺服器帶回您的電腦。這樣伺服器就會得到一個通往您桌面的 <code>DISPLAY</code>，而伺服器上 Navigator 的剪貼簿
+工具就能觸及<strong>您的</strong>剪貼簿，無論複製或貼上皆可，不論您的終端機支援什麼。</p>
+<p>您需要：</p>
+<ul>
+<li><strong>在您的電腦上</strong>：一個 X 伺服器。任何 X11 桌面都有；在 Wayland 上，XWayland 就能勝任，並且會與 Wayland 程式共用剪貼簿。</li>
+<li><strong>在伺服器上</strong>：<code>xclip</code>（或 <code>xsel</code>）和 <code>xauth</code>（<code>sudo apt install xclip xauth</code>，或 <code>sudo dnf install xclip xorg-x11-xauth</code>），以及 <code>/etc/ssh/sshd_config</code> 中的 <code>X11Forwarding yes</code>，大多數發行版本已經這樣設定。
+可用 <code>sudo sshd -T | grep -i x11forwarding</code> 檢查。</li>
+</ul>
+<p>然後用 <strong><code>-Y</code></strong> 連線：</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>第一次時，您可能會看到 <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>。這無害：<code>xauth</code> 會建立該檔案，
+訊息不會再出現。若要確認它能運作：</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>從同一個工作階段啟動 Navigator，並開啟 <em>使用系統剪貼簿</em>。若要每次連線到該伺服器時都轉送 X11，請在您電腦上的
+<code>~/.ssh/config</code> 中加入：</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>須知事項：</p>
+<ul>
+<li><strong>安全性。</strong> <code>-Y</code> 讓伺服器信任您的 X 工作階段：連線期間，伺服器上的程式或任何在那裡擁有 root 權限的人，都能讀取您的
+按鍵輸入、螢幕和剪貼簿。只對您信任的伺服器使用。單純的 <code>-X</code> 會限制伺服器，但這種限制也可能讓 <code>xclip</code> 無法讀取您的
+剪貼簿，因此貼上可能無法運作。</li>
+<li><strong>貼上會有短暫延遲。</strong> Navigator 每次貼上都會在伺服器上啟動 <code>xclip</code>，由它透過網路擷取您的剪貼簿。經由網際網路，
+延遲幾百毫秒是正常的。終端機的貼上鍵可以避免這一來一回。如果擷取超過 2 秒，Navigator 就會放棄，改為貼上它自己
+最後一次複製的內容。</li>
+<li><strong>中斷連線時，複製的內容可能會消失。</strong> <code>xclip</code> 是從伺服器持續提供複製的文字，因此如果登出後還需要它，請在登出前把它
+貼到您電腦上的某處。</li>
+</ul>
+<h3 id="在-tmux-或-screen-中">在 tmux 或 screen 中<a class="anchor" href="#%E5%9C%A8-tmux-%E6%88%96-screen-%E4%B8%AD" aria-hidden="true">§</a></h3>
+<p>在 <strong>tmux</strong> 中，請在 <code>~/.tmux.conf</code> 中加入以下內容，讓 tmux 把 OSC 52 複製要求轉交給您的終端機：</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>只要 tmux 工作階段是從啟用轉送的 ssh 工作階段啟動的，X11 轉送在 tmux 中就能運作。較早建立的工作階段，或從新連線重新
+附加的工作階段，會保留舊的 <code>DISPLAY</code>。請在那裡用新值執行 <code>export DISPLAY=...</code>，或在新的 tmux 視窗中啟動 Navigator。</p>
+<p>如果某個終端機在您複製時印出亂碼，可以用 <code>NAVKIT_CLIPBOARD=off nav</code> 啟動 Navigator，關閉經由終端機的途徑。</p>
+<h2 id="疑難排解">疑難排解<a class="anchor" href="#%E7%96%91%E9%9B%A3%E6%8E%92%E8%A7%A3" aria-hidden="true">§</a></h2>
+<p><strong>複製沒有作用，或文字沒有到達其他程式。</strong>
+沒有安裝剪貼簿工具，而且您的終端機忽略了 Navigator 的要求。請安裝 <code>xclip</code> 或 <code>wl-clipboard</code>
+（請參閱<a href="#%E5%BF%AB%E9%80%9F%E5%85%A5%E9%96%80">快速入門</a>）。</p>
+<p><strong>貼上的是舊文字，而不是我剛在其他程式中複製的內容。</strong>
+Navigator 無法讀取桌面的剪貼簿，因此使用了它自己最後一次複製的內容。請安裝剪貼簿工具。在 Ghostty 中，也可以設定
+<code>clipboard-read = allow</code>。在此之前，請使用終端機的貼上鍵（Ctrl+Shift+V）。</p>
+<p><strong>Shift+Ins 貼上的內容與 Ctrl+V 不同。</strong>
+您的終端機攔截了 Shift+Ins，貼上的是<em>主要選取區</em>（您在任何地方最後反白的文字），而不是剪貼簿。在 Ghostty 中，
+請依上文所示解除其繫結。在 xfce4-terminal 和 GNOME Terminal 中，請使用 Ctrl+V。</p>
+<p><strong>某個按鍵完全沒有作用。</strong>
+您的終端機或桌面可能保留了該按鍵。在 Navigator 的原始碼工作目錄中，您可以查看實際送達的內容：</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>按下該按鍵。如果沒有印出任何內容，表示終端機保留了它。按 <code>q</code> 兩次結束。請改用上面列出的其他按鍵，或自行繫結
+（下一節）。</p>
+<p><strong>透過 ssh 時，複製的文字始終沒有到達我的電腦。</strong>
+伺服器沒有桌面，而您的本機終端機忽略 OSC 52。請使用 X11 轉送（<code>ssh -Y</code>），或支援 OSC 52 的終端機；請參閱
+<a href="#%E9%80%8F%E9%81%8E-ssh-%E5%9C%A8%E9%81%A0%E7%AB%AF%E4%BC%BA%E6%9C%8D%E5%99%A8%E4%B8%8A">透過 ssh 在遠端伺服器上</a>。</p>
+<p><strong>透過 ssh 時，貼上要等一下。</strong>
+使用 X11 轉送時，每次貼上都會透過網路擷取您的剪貼簿。對於來自您電腦的文字，請使用終端機的貼上鍵（Ctrl+Shift+V）；
+它不需要一來一回。</p>
+<p><strong>在某個終端機中能用，在另一個中卻不行。</strong>
+這是預料中的事。請在<a href="#%E7%B5%82%E7%AB%AF%E6%A9%9F%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85">終端機注意事項</a>中查看該終端機。</p>
+<h2 id="變更按鍵">變更按鍵<a class="anchor" href="#%E8%AE%8A%E6%9B%B4%E6%8C%89%E9%8D%B5" aria-hidden="true">§</a></h2>
+<p>每個按鍵都可以在 <strong>選項 &gt; 組態 &gt; 按鍵繫結</strong> 中，或在 <code>~/.config/navigator/keybindings.ini</code> 中自行變更。
+一個命令可以有數個按鍵，以逗號分隔：</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>在同一個地方，一個按鍵只能屬於一個命令。若要在編輯器中把 Ctrl+C 給別的命令使用，請先把它從 <code>clipboard_copy</code> 中移除。</p>
+<p>Navigator 第一次啟動時會寫入包含所有預設值的檔案，之後保留檔案中所寫的內容。如果您的檔案比預設值的某次變更還舊，
+它會保留您原來的按鍵。請在「按鍵繫結」對話方塊中選擇該命令，然後按 <strong>預設</strong> 取得新的按鍵。</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>說明</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>安裝</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>上一頁</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>下一頁</a>
+</footer>
+</body>
+</html>

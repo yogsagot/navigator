@@ -1,0 +1,635 @@
+<!doctype html>
+<html lang="lv" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kopēšana un ielīmēšana Navigator - Navigator</title>
+<meta name="description" content="Kopēšana un ielīmēšana termināļa programmā nav tik vienkārša, kā izskatās. Navigator nepieder savs logs, tāpēc tas nevar sazināties ar darbvirsmas starpliktuvi tieši, kā to var grafisks redaktors....">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Kopēšana un ielīmēšana Navigator</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">S</span>aturs</a>
+    <a href="../install/index.html"><span class="hot">I</span>nstalēšana</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">V</span>aloda</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="clipboard.html" lang="lv" aria-current="true">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>onts</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Sistēmas vienplatuma</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Saturs</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Saturs">
+    <div class="frame">
+      <p class="caption">Saturs</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Navigator palīdzība</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Faili un direktorijas</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Paneļi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Failu darbības</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Arhīvi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Salīdzināšana</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Direktoriju koki</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Vietas ārpus diska</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Darbs kā root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Savienojumi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Grāmatzīmes</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Failu aplūkošana un mainīšana</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Skatītājs</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Redaktors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Makro</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Darbs ar Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Komandrinda un konsole</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Navigator palaišana</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Logi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Dialoglodziņi</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Kopēšana un ielīmēšana</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%C4%81trais-s%C4%81kums">Ātrais sākums</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#tausti%C5%86i">Taustiņi</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#pele-un-prim%C4%81r%C4%81-atlase">Pele un primārā atlase</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#termin%C4%81%C4%BCa-pa%C5%A1a-iel%C4%ABm%C4%93%C5%A1ana">Termināļa paša ielīmēšana</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#iestat%C4%ABjums-sist%C4%93mas-starpliktuve">Iestatījums &quot;Sistēmas starpliktuve&quot;</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#piez%C4%ABmes-par-termin%C4%81%C4%BCiem">Piezīmes par termināļiem</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#bez-starpliktuves-r%C4%ABka">Bez starpliktuves rīka</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#att%C4%81l%C4%81-server%C4%AB-caur-ssh">Attālā serverī caur ssh</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#probl%C4%93mu-nov%C4%93r%C5%A1ana">Problēmu novēršana</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#tausti%C5%86u-mai%C5%86a">Taustiņu maiņa</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Iestatījumi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Taustiņi un krāsas</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="user-menu.html">Lietotāja izvēlne un failu asociācijas</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Rīki</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="calculator.html">Kalkulators</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="utilities.html">Rīki</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="game.html">Spēle</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="help.html">Palīdzība par palīdzību</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="lv" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Kopēšana un ielīmēšana Navigator</h1>
+<article>
+<p>Kopēšana un ielīmēšana termināļa programmā nav tik vienkārša, kā izskatās. Navigator nepieder savs logs, tāpēc tas
+nevar sazināties ar darbvirsmas starpliktuvi tieši, kā to var grafisks redaktors. Tam ir divi ceļi, kā to sasniegt:</p>
+<ul>
+<li><strong>Neliels starpliktuves rīks</strong>, kas instalēts jūsu datorā (<code>xclip</code> vai <code>xsel</code> X11 vidē, <code>wl-clipboard</code> Wayland
+vidē). Navigator nodod tekstu rīkam, un rīks to ieliek starpliktuvē. Tas ir uzticamais ceļš.</li>
+<li><strong>Jūsu terminālis.</strong> Navigator var palūgt terminālim ielikt tekstu starpliktuvē vai nolasīt to atpakaļ. Daži
+termināļi to dara, daži vispirms pajautā jums, bet daži šo pieprasījumu pilnībā ignorē.</li>
+</ul>
+<p>Turklāt termināļi dažus taustiņus patur sev, tāpēc taustiņš, kas vienā terminālī kopē, citā var nekad nenonākt līdz
+Navigator. Šī rokasgrāmata izskaidro, kas kur darbojas un kā visu iestatīt, lai viss vienkārši darbotos.</p>
+<h2 id="ātrais-sākums">Ātrais sākums<a class="anchor" href="#%C4%81trais-s%C4%81kums" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Instalējiet starpliktuves rīku.</strong> Noskaidrojiet, kāda veida darbvirsmas sesija jums darbojas:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Tad instalējiet tai atbilstošo rīku:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Sesija</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> der tikpat labi kā <code>xclip</code>; vajag tikai vienu no tiem.</p>
+</li>
+<li>
+<p><strong>Redaktorā lietojiet Ctrl+C, Ctrl+X un Ctrl+V.</strong> Tie darbojas visos līdz šim pārbaudītajos termināļos.</p>
+</li>
+<li>
+<p><strong>Ja lietojat Ghostty</strong>, pievienojiet šīs rindas failam <code>~/.config/ghostty/config</code> (vai <code>config.ghostty</code>) un
+palaidiet Ghostty no jauna:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>Ar to pietiek lielākajai daļai lietotāju. Pārējā rokasgrāmatas daļa ir sīkāka informācija par to, kas aiz tā slēpjas.
+Darbināt Navigator serverī caur ssh? Skatiet <a href="#att%C4%81l%C4%81-server%C4%AB-caur-ssh">Attālā serverī caur ssh</a>.</p>
+<h2 id="taustiņi">Taustiņi<a class="anchor" href="#tausti%C5%86i" aria-hidden="true">§</a></h2>
+<p>Taustiņi ir atkarīgi no tā, kur Navigator atrodaties.</p>
+<h3 id="redaktorā-f4">Redaktorā (F4)<a class="anchor" href="#redaktor%C4%81-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Lai</th>
+<th>Spiediet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopētu</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins vai Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Izgrieztu</td>
+<td><strong>Ctrl+X</strong>, Shift+Del vai Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Ielīmētu</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins vai Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>Dzēstu iezīmēto bloku, to nenokopējot</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Visi četri ir arī izvēlnes <strong>Redaktors</strong> augšā (izvēlņu joslā, kamēr redaktors ir aktīvs).</p>
+<p>Kopēšana un izgriešana darbojas ar iezīmēto bloku. Lai iezīmētu bloku, turiet nospiestu Shift, pārvietojot kursoru,
+vai velciet ar peli.</p>
+<p>Taustiņu komplekti ir trīs, jo neviens komplekts nedarbojas visur:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> ir oriģinālie DOS Navigator taustiņi. Daži termināļi Ctrl+Ins un Shift+Ins
+patur sev (skatiet <a href="#piez%C4%ABmes-par-termin%C4%81%C4%BCiem">Piezīmes par termināļiem</a>).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> ir taustiņi, ko lieto visas pārējās programmas.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> ir rezerves komplekts gadījumam, ja jūsu terminālis vai darbvirsma
+aizņem abus pārējos.</li>
+</ul>
+<blockquote>
+<p><strong>Nākat no DOS Navigator?</strong> Tā redaktors lietoja Ctrl+C, Ctrl+X un Ctrl+V, lai pārvietotos lapu uz leju, kursoru
+uz leju un pārslēgtu ievietošanas/pārrakstīšanas režīmu (WordStar taustiņi). Navigator tos tā vietā lieto
+starpliktuvei. PgDn, Down un Ins joprojām dara šos darbus. Arī pārējie WordStar taustiņi (Ctrl+K…, Ctrl+Q…, Ctrl+E,
+Ctrl+S un tā tālāk) pēc noklusējuma nav piesaistīti; ielādējiet <code>keybindings_wordstar.ini</code> no Iestatījumi &gt;
+Konfigurācija &gt; Taustiņu piesaiste &gt; Ielādēt, lai tos atgūtu, vai <code>keybindings_dn151.ini</code>, lai atgūtu arī DN
+Ctrl+C/X/V.</p>
+</blockquote>
+<h3 id="dialogu-ievades-rindās-un-komandrindā">Dialogu ievades rindās un komandrindā<a class="anchor" href="#dialogu-ievades-rind%C4%81s-un-komandrind%C4%81" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Lai</th>
+<th>Spiediet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopētu</td>
+<td>Ctrl+Ins: kopē atlasi vai visu rindu, ja nekas nav atlasīts. Ctrl+C kopē atlasi.</td>
+</tr>
+<tr>
+<td>Izgrieztu</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Ielīmētu</td>
+<td>Shift+Ins vai Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Lai atlasītu tekstu rindā, turiet nospiestu Shift un pārvietojiet kursoru vai velciet ar peli.</p>
+<p>Komandrindā zem paneļiem <strong>Ctrl+E un Ctrl+X pārvietojas atpakaļ un uz priekšu pa komandu vēsturi</strong>, tāpēc tur
+Ctrl+X neizgriež.</p>
+<h3 id="konsolē-ctrlo">Konsolē (Ctrl+O)<a class="anchor" href="#konsol%C4%93-ctrlo" aria-hidden="true">§</a></h3>
+<p>Atlasiet tekstu, velkot ar peli, vai veiciet dubultklikšķi uz vārda. Tad:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Lai</th>
+<th>Spiediet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopētu</td>
+<td>Ctrl+Ins vai Ctrl+C, kad nedarbojas neviena programma</td>
+</tr>
+<tr>
+<td>Ielīmētu</td>
+<td>Jūsu termināļa paša ielīmēšanas taustiņš (parasti Ctrl+Shift+V) vai vidējais klikšķis</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Kad konsolē darbojas programma, Ctrl+C nonāk pie šīs programmas (parasti, lai to apturētu), kā jau gaidāms. Arī
+ielīmētais teksts nonāk pie darbojošās programmas.</p>
+<h3 id="citi-kopēšanas-veidi">Citi kopēšanas veidi<a class="anchor" href="#citi-kop%C4%93%C5%A1anas-veidi" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Kalkulators</strong>: poga <em>Kopēt</em> (Classic) un <em>Kalkulators &gt; Kopēt</em> (visos veidos) ieliek rezultātu starpliktuvē.</li>
+<li><strong>Ekrāna tvērējs</strong> (Alt+Shift+Ins): pārvietojiet apgabalu un mainiet tā izmēru ar bultiņām un Shift+bultiņām, tad
+nospiediet Enter, lai nokopētu šo ekrāna daļu kā tekstu -- vai izvelciet apgabalu ar peli, un tas tiek nokopēts,
+kad pogu atlaižat. Esc vai labais klikšķis iziet, neko nenokopējot.</li>
+<li><strong>Kolonnas summa</strong> (Alt+Ins redaktorā, ar ieslēgtiem vertikālajiem blokiem): saskaita iezīmētās kolonnas skaitļus
+un ieliek kopsummu starpliktuvē.</li>
+</ul>
+<h2 id="pele-un-primārā-atlase">Pele un primārā atlase<a class="anchor" href="#pele-un-prim%C4%81r%C4%81-atlase" aria-hidden="true">§</a></h2>
+<p>Linux sistēmā patiesībā ir divas starpliktuves:</p>
+<ul>
+<li><strong>starpliktuve</strong>, ko aizpilda kopēšana un nolasa ielīmēšana;</li>
+<li><strong>primārā atlase</strong>, ko aizpilda jau pati teksta atlasīšana un ielīmē ar peles vidējo pogu.</li>
+</ul>
+<p>Navigator ievēro to pašu konvenciju. Kad velkat pāri tekstam redaktorā, konsolē vai ievades rindā, tas kļūst par
+primāro atlasi, un <strong>vidējais klikšķis</strong> ielīmē primāro atlasi. <strong>Dubultklikšķis</strong> atlasa vārdu.</p>
+<p>Tā kā Navigator peli lieto pats, jūsu termināļa paša peles atlase, kamēr Navigator darbojas, nav pieejama. Lai to
+tomēr izmantotu (lai atlasītu tekstu termināļa veidā vai piekļūtu tā labā klikšķa izvēlnei), velkot vai klikšķinot
+<strong>turiet nospiestu Shift</strong>. Tas darbojas vairumā termināļu.</p>
+<h2 id="termināļa-paša-ielīmēšana">Termināļa paša ielīmēšana<a class="anchor" href="#termin%C4%81%C4%BCa-pa%C5%A1a-iel%C4%ABm%C4%93%C5%A1ana" aria-hidden="true">§</a></h2>
+<p>Jūsu terminālim ir savs ielīmēšanas taustiņš, parasti <strong>Ctrl+Shift+V</strong>, un vienums Paste tā izvēlnē. Šo ielīmēšanu
+veic terminālis: tas ieraksta darbvirsmas starpliktuves saturu Navigator tā, it kā jūs to būtu ierakstījis. Tas
+darbojas neatkarīgi no Navigator iestatījumiem un no tā, vai starpliktuves rīks ir instalēts.</p>
+<p>Tāpēc citā programmā nokopēta teksta ielīmēšana var darboties lieliski, kamēr kopēšana <em>no</em> Navigator nedarbojas:
+pirmais virziens ir termināļa darbs, otrais ir Navigator darbs.</p>
+<h2 id="iestatījums-sistēmas-starpliktuve">Iestatījums &quot;Sistēmas starpliktuve&quot;<a class="anchor" href="#iestat%C4%ABjums-sist%C4%93mas-starpliktuve" aria-hidden="true">§</a></h2>
+<p><strong>Iestatījumi &gt; Konfigurācija &gt; Sistēmas iestatīšana &gt; Sistēmas starpliktuve</strong></p>
+<ul>
+<li><strong>Ieslēgts</strong> (pēc noklusējuma): kopēšana ieliek tekstu jūsu darbvirsmas starpliktuvē, lai citas programmas to
+varētu ielīmēt, un ielīmēšana nolasa darbvirsmas starpliktuvi.</li>
+<li><strong>Izslēgts</strong>: Navigator tur savu privātu starpliktuvi, kā to darīja DOS Navigator. Nekas no nokopētā neatstāj
+Navigator. Jūsu termināļa paša ielīmēšana (Ctrl+Shift+V) joprojām ienes visu, kas ir darbvirsmas starpliktuvē.</li>
+</ul>
+<p>Navigator vienmēr patur pats savu kopiju no pēdējā, ko nokopējāt, lai kā šis iestatījums būtu iestatīts.</p>
+<h2 id="piezīmes-par-termināļiem">Piezīmes par termināļiem<a class="anchor" href="#piez%C4%ABmes-par-termin%C4%81%C4%BCiem" aria-hidden="true">§</a></h2>
+<p>Daži termināļi patur taustiņus sev, pirms Navigator tos vispār ierauga, un tie atšķiras ar to, vai ļauj programmai
+lietot starpliktuvi.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminālis</th>
+<th>Patur sev</th>
+<th>Ļauj Navigator lietot starpliktuvi</th>
+<th>Ko darīt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Kopēt: jā. Ielīmēt: vispirms jautā</td>
+<td>Atsaistiet taustiņus (zemāk)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (nevar mainīt)</td>
+<td>Nē</td>
+<td>Instalējiet starpliktuves rīku; lietojiet Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm un citi JetBrains termināļi</strong></td>
+<td>–</td>
+<td>Nē</td>
+<td>Instalējiet starpliktuves rīku</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Pēc noklusējuma Ghostty lieto <strong>Ctrl+Ins</strong>, lai kopētu savu atlasi, un <strong>Shift+Ins</strong>, lai ielīmētu primāro
+atlasi, tāpēc šie taustiņi nekad nenonāk līdz Navigator. Tas arī lieto Shift+PgUp, Shift+PgDn, Shift+Home un
+Shift+End ritināšanai, bet redaktoram tie vajadzīgi teksta iezīmēšanai. Pievienojiet šo Ghostty konfigurācijas
+failam un palaidiet Ghostty no jauna (aizveriet visus logus; ar jaunu cilni nepietiek):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>Pašā Ghostty joprojām var kopēt un ielīmēt ar Ctrl+Shift+C un Ctrl+Shift+V.</p>
+<p>Ghostty prasa atļauju, pirms programma drīkst <em>nolasīt</em> starpliktuvi. Ja jums nav instalēts starpliktuves rīks,
+Navigator negaida jūsu atbildi, bet tā vietā ielīmē savu pēdējo kopiju. Lai ļautu Navigator nolasīt starpliktuvi
+bez jautāšanas, pievienojiet:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Lai redzētu, kurus taustiņus Ghostty piesaista, palaidiet <code>ghostty +list-keybinds --default</code>.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>Visi šie termināļi ir veidoti uz vienas un tās pašas bibliotēkas (VTE), kas pati apstrādā <strong>Ctrl+Ins</strong> (kopēt) un
+<strong>Shift+Ins</strong> (ielīmēt primāro atlasi). Nav iestatījuma, kas šos taustiņus atdotu atpakaļ, tāpēc to vietā lietojiet
+<strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> (vai Ctrl+Alt+C / X / V).</p>
+<p>Tie arī ignorē programmas pieprasījumus lietot starpliktuvi, tāpēc kopēšanai no Navigator <strong>starpliktuves rīks ir
+obligāts</strong>.</p>
+<p>Terminālī <strong>xfce4-terminal</strong> atveriet arī <em>Edit &gt; Preferences &gt; Advanced</em> un ieslēdziet <strong>Disable all menu access
+keys</strong> un <strong>Disable menu shortcut key</strong>. Citādi terminālis atver savas izvēlnes ar Alt+E, Alt+F, Alt+V, Alt+T,
+Alt+B, Alt+H un F10, ko lieto Navigator. Ar starpliktuvi tam nav nekāda sakara, taču tā ir nākamā lieta, ar ko jūs
+saskartos.</p>
+<h3 id="pycharm-un-citas-jetbrains-ide">PyCharm un citas JetBrains IDE<a class="anchor" href="#pycharm-un-citas-jetbrains-ide" aria-hidden="true">§</a></h3>
+<p>Iebūvētais terminālis ignorē programmas pieprasījumus lietot starpliktuvi, tāpēc instalējiet starpliktuves rīku. Ja
+<em>Sistēmas starpliktuve</em> ir izslēgta, kopēšana un ielīmēšana Navigator iekšienē darbojas arī bez tā.</p>
+<h2 id="bez-starpliktuves-rīka">Bez starpliktuves rīka<a class="anchor" href="#bez-starpliktuves-r%C4%ABka" aria-hidden="true">§</a></h2>
+<p>Navigator darbojas arī tad, ja starpliktuves rīks nav instalēts:</p>
+<ul>
+<li>Kopēšana un ielīmēšana <strong>Navigator iekšienē</strong> darbojas. Kad darbvirsmas starpliktuvi nevar nolasīt, Navigator
+ielīmē savu pēdējo kopiju. Pirmajā reizē, kad tā notiek, ziņojums iesaka instalēt starpliktuves rīku.</li>
+<li>Kopēšana <strong>no Navigator</strong> uz citām programmām darbojas tikai tad, ja jūsu terminālis pieņem pieprasījumu (Ghostty
+pieņem; xfce4-terminal, GNOME Terminal un PyCharm ne).</li>
+<li>Ielīmēšana <strong>Navigator</strong> no citām programmām vienmēr darbojas ar jūsu termināļa paša ielīmēšanas taustiņu
+(Ctrl+Shift+V).</li>
+</ul>
+<p>Āķis ir tāds, ka Navigator ielīmēšana tad var ielīmēt to, <em>ko pēdējo nokopējāt Navigator</em>, nevis to, ko kopš tā
+laika nokopējāt citā programmā.</p>
+<h2 id="attālā-serverī-caur-ssh">Attālā serverī caur ssh<a class="anchor" href="#att%C4%81l%C4%81-server%C4%AB-caur-ssh" aria-hidden="true">§</a></h2>
+<p>Kad darbināt Navigator citā datorā caur ssh, Navigator darbojas <em>tur</em>, bet vajadzīgā starpliktuve ir <em>jūsu</em> datorā.
+Starpliktuves rīks serverī viens pats palīdzēt nevar: serverim nav darbvirsmas, tāpēc <code>xclip</code> tur nav kur likt
+tekstu. Ir trīs veidi, kā šo plaisu pārvarēt, un var lietot vairākus.</p>
+<p><strong>Kopēšana un ielīmēšana Navigator iekšienē darbojas vienmēr</strong>, lai ko jūs iestatītu. Kad jūsu datora starpliktuvei
+nevar piekļūt, Navigator ielīmē savu pēdējo kopiju.</p>
+<h3 id="ielīmēšana-termināļa-ielīmēšanas-taustiņš">Ielīmēšana: termināļa ielīmēšanas taustiņš<a class="anchor" href="#iel%C4%ABm%C4%93%C5%A1ana-termin%C4%81%C4%BCa-iel%C4%ABm%C4%93%C5%A1anas-tausti%C5%86%C5%A1" aria-hidden="true">§</a></h3>
+<p>Jūsu termināļa paša ielīmēšana (parasti <strong>Ctrl+Shift+V</strong> vai tā izvēlne) ieraksta jūsu lokālās starpliktuves saturu
+ssh sesijā. Tai nekas nav jāiestata, un tas ir ātrākais veids, kā ienest tekstu no jūsu datora, jo nekam nav
+jāceļo atpakaļ, lai to paņemtu. Navigator paša ielīmēšanas taustiņi vajadzīgi tikai tekstam, ko nokopējāt Navigator
+iekšienē.</p>
+<h3 id="kopēšana-ārā-jūsu-terminālis-osc-52">Kopēšana ārā: jūsu terminālis (OSC 52)<a class="anchor" href="#kop%C4%93%C5%A1ana-%C4%81r%C4%81-j%C5%ABsu-termin%C4%81lis-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator lūdz jūsu lokālo termināli ielikt nokopēto tekstu jūsu starpliktuvē, izmantojot termināļa iespēju OSC 52.
+Pieprasījums ceļo pa ssh savienojumu tāpat kā jebkura cita izvade, tāpēc serverī tam nekas nav vajadzīgs. Vai tas
+darbojas, atkarīgs no jūsu <strong>lokālā</strong> termināļa:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminālis</th>
+<th>Kopēšana ārā</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Darbojas</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Darbojas (<code>clipboard_control</code> jāatļauj <code>write-clipboard</code>, kā tas ir pēc noklusējuma)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Darbojas (<code>osc52</code> sadaļā <code>[terminal]</code> nedrīkst būt <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>Netiek atbalstīts; lietojiet X11 pāradresāciju (zemāk)</td>
+</tr>
+<tr>
+<td>PyCharm un citi JetBrains termināļi</td>
+<td>Netiek atbalstīts</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Lai pārbaudītu savu termināli bez Navigator, palaidiet šo serverī un tad ielīmējiet savā datorā:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>Ja <code>hello</code> atnāk, kopēšana no Navigator arī darbojas. Ja ne, jūsu terminālis ignorē OSC 52.</p>
+<p>OSC 52 var arī <em>nolasīt</em> starpliktuvi, taču vairums termināļu atsakās vai vispirms pajautā jums, tāpēc ielīmēšanai
+lietojiet termināļa ielīmēšanas taustiņu.</p>
+<h3 id="abos-virzienos-x11-pāradresācija">Abos virzienos: X11 pāradresācija<a class="anchor" href="#abos-virzienos-x11-p%C4%81radres%C4%81cija" aria-hidden="true">§</a></h3>
+<p>ssh var pārnest X11 savienojumus no servera atpakaļ uz jūsu datoru. Tad serveris saņem <code>DISPLAY</code>, kas ved uz jūsu
+darbvirsmu, un Navigator starpliktuves rīks serverī sasniedz <strong>jūsu</strong> starpliktuvi gan kopēšanai, gan ielīmēšanai,
+lai ko atbalstītu jūsu terminālis.</p>
+<p>Vajadzīgs:</p>
+<ul>
+<li><strong>Jūsu datorā</strong>: X serveris. Tāds ir jebkurai X11 darbvirsmai; Wayland vidē šo darbu veic XWayland, un tas dala
+starpliktuvi ar Wayland programmām.</li>
+<li><strong>Serverī</strong>: <code>xclip</code> (vai <code>xsel</code>) un <code>xauth</code> (<code>sudo apt install xclip xauth</code> vai <code>sudo dnf install xclip xorg-x11-xauth</code>), un <code>X11Forwarding yes</code> failā <code>/etc/ssh/sshd_config</code>, ko vairums distribūciju jau iestata.
+Pārbaudiet ar <code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>Tad pievienojieties ar <strong><code>-Y</code></strong>:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>Pirmajā reizē var parādīties <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>. Tas ir nekaitīgi: <code>xauth</code>
+izveido failu, un ziņojums vairs neatgriežas. Lai pārbaudītu, vai tas darbojas:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># kaut kas līdzīgs localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># tad ielīmējiet savā datorā</span>
+</code></pre>
+<p>Palaidiet Navigator no tās pašas sesijas ar ieslēgtu <em>Sistēmas starpliktuve</em>. Lai pāradresētu X11 katru reizi, kad
+pievienojaties šim serverim, pievienojiet šo failam <code>~/.ssh/config</code> savā datorā:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>Kas jāzina:</p>
+<ul>
+<li><strong>Drošība.</strong> <code>-Y</code> uztic serverim jūsu X sesiju: programma tajā vai ikviens, kam tur ir root tiesības, var nolasīt
+jūsu taustiņsitienus, ekrānu un starpliktuvi, kamēr esat pievienojies. Lietojiet to tikai ar serveriem, kuriem
+uzticaties. Vienkāršais <code>-X</code> serveri ierobežo, taču ierobežojums var arī neļaut <code>xclip</code> nolasīt jūsu starpliktuvi,
+tāpēc ielīmēšana var nedarboties.</li>
+<li><strong>Ielīmēšanai ir neliela aizkave.</strong> Katra Navigator ielīmēšana palaiž <code>xclip</code> serverī, kas paņem jūsu starpliktuvi
+pa tīklu. Pa internetu daži simti milisekunžu ir normāli. Jūsu termināļa ielīmēšanas taustiņš šo turp un atpakaļ
+ceļu apiet. Ja paņemšana ilgst vairāk nekā 2 sekundes, Navigator padodas un ielīmē savu pēdējo kopiju.</li>
+<li><strong>Kopija var pazust, kad atvienojaties.</strong> <code>xclip</code> turpina pasniegt nokopēto tekstu no servera, tāpēc, ja tas jums
+vēlāk vajadzīgs, ielīmējiet to kaut kur savā datorā, pirms izrakstāties.</li>
+</ul>
+<h3 id="tmux-vai-screen-vidē">tmux vai screen vidē<a class="anchor" href="#tmux-vai-screen-vid%C4%93" aria-hidden="true">§</a></h3>
+<p><strong>tmux</strong> vidē ļaujiet tmux nodot OSC 52 kopēšanas pieprasījumus tālāk jūsu terminālim, pievienojot šo failam
+<code>~/.tmux.conf</code>:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>X11 pāradresācija tmux vidē darbojas, ja vien tmux sesija tika palaista no ssh sesijas ar pāradresāciju. Agrāk
+izveidota sesija vai sesija, kas atkal pievienota no jauna savienojuma, patur veco <code>DISPLAY</code>. Palaidiet tur <code>export DISPLAY=...</code> ar jauno vērtību vai palaidiet Navigator jaunā tmux logā.</p>
+<p>Ja terminālis, kopējot, izdrukā nesakarīgas rakstzīmes, termināļa ceļu var izslēgt, palaižot Navigator ar
+<code>NAVKIT_CLIPBOARD=off nav</code>.</p>
+<h2 id="problēmu-novēršana">Problēmu novēršana<a class="anchor" href="#probl%C4%93mu-nov%C4%93r%C5%A1ana" aria-hidden="true">§</a></h2>
+<p><strong>Kopēšana neko nedara, vai teksts nenonāk citās programmās.</strong>
+Nav instalēts starpliktuves rīks, un jūsu terminālis ignorē Navigator pieprasījumu. Instalējiet <code>xclip</code> vai
+<code>wl-clipboard</code> (skatiet <a href="#%C4%81trais-s%C4%81kums">Ātrais sākums</a>).</p>
+<p><strong>Ielīmēšana ielīmē vecu tekstu, nevis to, ko tikko nokopēju citā programmā.</strong>
+Navigator nevarēja nolasīt darbvirsmas starpliktuvi un izmantoja savu pēdējo kopiju. Instalējiet starpliktuves rīku.
+Ghostty var arī iestatīt <code>clipboard-read = allow</code>. Līdz tam lietojiet termināļa ielīmēšanas taustiņu (Ctrl+Shift+V).</p>
+<p><strong>Shift+Ins ielīmē ko citu nekā Ctrl+V.</strong>
+Jūsu terminālis pārtvēra Shift+Ins un starpliktuves vietā ielīmēja <em>primāro atlasi</em> (pēdējo tekstu, ko jebkur
+iezīmējāt). Ghostty atsaistiet to, kā parādīts iepriekš. xfce4-terminal un GNOME Terminal lietojiet Ctrl+V.</p>
+<p><strong>Taustiņš vispār neko nedara.</strong>
+Jūsu terminālis vai darbvirsma, visticamāk, šo taustiņu patur sev. No Navigator pirmkoda kopijas var redzēt, kas
+patiesībā atnāk:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Nospiediet taustiņu. Ja nekas netiek izdrukāts, terminālis to paturēja. Lai izietu, divreiz nospiediet <code>q</code>.
+Lietojiet citu no iepriekš minētajiem taustiņiem vai piesaistiet savu (nākamā sadaļa).</p>
+<p><strong>Caur ssh nokopētais teksts nekad nenonāk manā datorā.</strong>
+Serverim nav darbvirsmas, un jūsu lokālais terminālis ignorē OSC 52. Lietojiet X11 pāradresāciju (<code>ssh -Y</code>) vai
+termināli, kas atbalsta OSC 52; skatiet <a href="#att%C4%81l%C4%81-server%C4%AB-caur-ssh">Attālā serverī caur ssh</a>.</p>
+<p><strong>Caur ssh ielīmēšana aizņem brīdi.</strong>
+Ar X11 pāradresāciju katra ielīmēšana paņem jūsu starpliktuvi pa tīklu. Tekstam no sava datora lietojiet termināļa
+ielīmēšanas taustiņu (Ctrl+Shift+V); tam nav vajadzīgs ceļš turp un atpakaļ.</p>
+<p><strong>Vienā terminālī darbojas, citā ne.</strong>
+Tā tam jābūt. Pārbaudiet šo termināli sadaļā <a href="#piez%C4%ABmes-par-termin%C4%81%C4%BCiem">Piezīmes par termināļiem</a>.</p>
+<h2 id="taustiņu-maiņa">Taustiņu maiņa<a class="anchor" href="#tausti%C5%86u-mai%C5%86a" aria-hidden="true">§</a></h2>
+<p>Jebkuru taustiņu varat mainīt sadaļā <strong>Iestatījumi &gt; Konfigurācija &gt; Taustiņu piesaiste</strong> vai failā
+<code>~/.config/navigator/keybindings.ini</code>. Komandai var būt vairāki taustiņi, atdalīti ar komatiem:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>Taustiņš vienā vietā var piederēt tikai vienai komandai. Lai redaktorā atdotu Ctrl+C kam citam, vispirms noņemiet to
+no <code>clipboard_copy</code>.</p>
+<p>Navigator, pirmo reizi startējot, ieraksta failu ar visiem noklusējumiem un patur to, kas tajā ierakstīts. Ja jūsu
+fails ir vecāks par noklusējumu maiņu, tas patur jūsu vecos taustiņus. Izvēlieties komandu dialogā Taustiņu piesaiste
+un nospiediet <strong>Noklusēts</strong>, lai paņemtu jaunos.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Palīdzība</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Instalēšana</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>Iepriekšējā</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Nākamā</a>
+</footer>
+</body>
+</html>

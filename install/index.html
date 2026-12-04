@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install - Navigator</title>
+<meta name="description" content="Navigator needs Python 3.12 or later, on Linux or another POSIX system.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/install/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Install</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="../en/index.html"><span class="hot">C</span>ontents</a>
+    <a href="index.html"><span class="hot">I</span>nstall</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>anguage</summary>
+      <ul class="menubox">
+<li><a href="../en/index.html" lang="en" aria-current="true">English</a></li>
+<li><a href="../lv/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/index.html" lang="ru">Русский</a></li>
+<li><a href="../he/index.html" lang="he">עברית</a></li>
+<li><a href="../ar/index.html" lang="ar">العربية</a></li>
+<li><a href="../ja/index.html" lang="ja">日本語</a></li>
+<li><a href="../zh/index.html" lang="zh">中文</a></li>
+<li><a href="../de/index.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/index.html" lang="fr">Français</a></li>
+<li><a href="../es/index.html" lang="es">Español</a></li>
+<li><a href="../pt/index.html" lang="pt">Português</a></li>
+<li><a href="../it/index.html" lang="it">Italiano</a></li>
+<li><a href="../ko/index.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/index.html" lang="uk">Українська</a></li>
+<li><a href="../pl/index.html" lang="pl">Polski</a></li>
+<li><a href="../tr/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/index.html" lang="th">ไทย</a></li>
+<li><a href="../hi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/index.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/index.html" lang="ur">اردو</a></li>
+<li><a href="../cs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/index.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/index.html" lang="ro">Română</a></li>
+<li><a href="../hu/index.html" lang="hu">Magyar</a></li>
+<li><a href="../el/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/index.html" lang="da">Dansk</a></li>
+<li><a href="../fi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/index.html" lang="bg">Български</a></li>
+<li><a href="../hr/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/index.html" lang="sr">Српски</a></li>
+<li><a href="../sl/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/index.html" lang="et">Eesti</a></li>
+<li><a href="../ca/index.html" lang="ca">Català</a></li>
+<li><a href="../ms/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/index.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/index.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/index.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/index.html" lang="gl">Galego</a></li>
+<li><a href="../eu/index.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/index.html" lang="sq">Shqip</a></li>
+<li><a href="../is/index.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/index.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/index.html" lang="mn">Монгол</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> System monospace</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contents</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contents">
+    <div class="frame">
+      <p class="caption">Contents</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../en/index.html">Navigator help</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Files and directories</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../en/panels.html">Panels</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../en/file-operations.html">File operations</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../en/archives.html">Archives</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../en/compare.html">Comparing</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../en/trees.html">Directory trees</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../en/drives.html">Places other than the disk</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../en/as-root.html">Working as root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../en/connections.html">Connections</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../en/bookmarks.html">Bookmarks</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Looking at files and changing them</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../en/viewer.html">The viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../en/editor.html">The editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../en/macros.html">Macros</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Working with Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../en/console.html">The command line and the console</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../en/command-line.html">Starting Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../en/windows.html">Windows</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../en/dialogs.html">Dialog boxes</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../en/clipboard.html">Copy and paste</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../en/settings.html">Settings</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../en/customizing.html">Keys and colours</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../en/user-menu.html">The user menu and file associations</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Tools</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../en/calculator.html">The calculator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../en/utilities.html">Utilities</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../en/game.html">The game</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../en/help.html">Help on help</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="en" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Install</h1>
+<article>
+<p>Navigator needs Python 3.12 or later, on Linux or another POSIX system.</p>
+<h2 id="debian-ubuntu">Debian, Ubuntu<a class="anchor" href="#debian-ubuntu" aria-hidden="true">§</a></h2>
+<p>Needs Ubuntu 24.04 or Debian 13 and later.</p>
+<pre class="code" dir="ltr"><code>sudo<span class="w"> </span>install<span class="w"> </span>-m<span class="w"> </span><span class="m">0755</span><span class="w"> </span>-d<span class="w"> </span>/usr/share/keyrings
+sudo<span class="w"> </span>curl<span class="w"> </span>-fsSL<span class="w"> </span>-o<span class="w"> </span>/usr/share/keyrings/navigator-fm-archive-keyring.gpg<span class="w"> </span><span class="se">\</span>
+<span class="w">    </span>https://yogsagot.github.io/navigator/navigator-fm-archive-keyring.gpg
+
+sudo<span class="w"> </span>tee<span class="w"> </span>/etc/apt/sources.list.d/navigator-fm.sources<span class="w"> </span>&gt;<span class="w"> </span>/dev/null<span class="w"> </span><span class="s">&lt;&lt;'EOF'</span>
+<span class="s">Types: deb</span>
+<span class="s">URIs: https://yogsagot.github.io/navigator/deb</span>
+<span class="s">Suites: stable</span>
+<span class="s">Components: main</span>
+<span class="s">Architectures: all amd64 arm64</span>
+<span class="s">Signed-By: /usr/share/keyrings/navigator-fm-archive-keyring.gpg</span>
+<span class="s">EOF</span>
+
+sudo<span class="w"> </span>apt<span class="w"> </span>update<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>navigator-fm
+</code></pre>
+<h2 id="fedora-rhel-alma-rocky">Fedora, RHEL, Alma, Rocky<a class="anchor" href="#fedora-rhel-alma-rocky" aria-hidden="true">§</a></h2>
+<p>Needs Fedora 39 or RHEL 10 and later.</p>
+<pre class="code" dir="ltr"><code>sudo<span class="w"> </span>rpm<span class="w"> </span>--import<span class="w"> </span>https://yogsagot.github.io/navigator/navigator-fm-archive-keyring.asc
+
+sudo<span class="w"> </span>tee<span class="w"> </span>/etc/yum.repos.d/navigator-fm.repo<span class="w"> </span>&gt;<span class="w"> </span>/dev/null<span class="w"> </span><span class="s">&lt;&lt;'EOF'</span>
+<span class="s">[navigator-fm]</span>
+<span class="s">name=Navigator file manager</span>
+<span class="s">baseurl=https://yogsagot.github.io/navigator/rpm</span>
+<span class="s">enabled=1</span>
+<span class="s">gpgcheck=1</span>
+<span class="s">repo_gpgcheck=1</span>
+<span class="s">gpgkey=https://yogsagot.github.io/navigator/navigator-fm-archive-keyring.asc</span>
+<span class="s">EOF</span>
+
+sudo<span class="w"> </span>dnf<span class="w"> </span>install<span class="w"> </span>navigator-fm
+</code></pre>
+<h2 id="anywhere-else">Anywhere else<a class="anchor" href="#anywhere-else" aria-hidden="true">§</a></h2>
+<p>Navigator is on PyPI as <code>navigator-fm</code>. This route does not update itself, which is why the repositories above
+exist.</p>
+<pre class="code" dir="ltr"><code>pipx<span class="w"> </span>install<span class="w"> </span>navigator-fm
+</code></pre>
+<p>Four optional extras add more: <code>navigator-fm[sftp]</code> (SSH connections), <code>navigator-fm[smb]</code> (Windows shares),
+<code>navigator-fm[keyring]</code> (passwords in the desktop keyring) and <code>navigator-fm[images]</code> (every kind of picture in the
+viewer).</p>
+<h2 id="which-copy-am-i-running">Which copy am I running?<a class="anchor" href="#which-copy-am-i-running" aria-hidden="true">§</a></h2>
+<p><code>nav --version</code> prints the directory it was imported from, not just the number. If Navigator is installed more than
+one way, <code>~/.local/bin</code> comes before <code>/usr/bin</code> on most paths, so the copy that runs may not be the one you just
+installed.</p>
+<pre class="code" dir="ltr"><code>$ nav --version
+nav 0.1.0 from /usr/lib/navigator-fm/navigator (python 3.12.3)
+</code></pre>
+<p>Everything in the repositories is signed. If <code>apt update</code> stops complaining after you delete the keyring, something
+is wrong; <a href="https://github.com/yogsagot/navigator/issues" rel="noopener" class="external">tell us</a>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../en/index.html" data-key="F1"><span class="key">1</span>Help</a>
+<a href="index.html" data-key="F2"><span class="key">2</span>Install</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,636 @@
+<!doctype html>
+<html lang="vi" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sao chép và dán trong Navigator - Navigator</title>
+<meta name="description" content="Sao chép và dán bên trong một chương trình chạy trong terminal không đơn giản như vẻ ngoài. Navigator không sở hữu cửa sổ riêng, nên nó không thể trao đổi trực tiếp với bộ nhớ tạm (clipboard) của...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Sao chép và dán trong Navigator</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">M</span>ục lục</a>
+    <a href="../install/index.html"><span class="hot">C</span>ài đặt</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">N</span>gôn ngữ</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="clipboard.html" lang="vi" aria-current="true">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">P</span>hông chữ</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Phông chữ đơn cách của hệ thống</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Mục lục</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Mục lục">
+    <div class="frame">
+      <p class="caption">Mục lục</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Trợ giúp Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Tệp và thư mục</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Bảng</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Thao tác với tệp</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Tệp nén</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">So sánh</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Cây thư mục</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Những nơi khác ngoài đĩa</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Làm việc với quyền root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Kết nối</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Dấu trang</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Xem tệp và thay đổi chúng</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Trình xem</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Trình soạn thảo</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Macro</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Làm việc với Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Dòng lệnh và bảng điều khiển (console)</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Khởi động Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Cửa sổ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Hộp thoại</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Sao chép và dán</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#b%E1%BA%AFt-%C4%91%E1%BA%A7u-nhanh">Bắt đầu nhanh</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#ph%C3%ADm">Phím</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#chu%E1%BB%99t-v%C3%A0-v%C3%B9ng-ch%E1%BB%8Dn-ch%C3%ADnh">Chuột và vùng chọn chính</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#l%E1%BB%87nh-d%C3%A1n-ri%C3%AAng-c%E1%BB%A7a-terminal">Lệnh dán riêng của terminal</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#c%C3%A0i-%C4%91%E1%BA%B7t-d%C3%B9ng-b%E1%BB%99-nh%E1%BB%9B-t%E1%BA%A1m-h%E1%BB%87-th%E1%BB%91ng">Cài đặt &quot;Dùng bộ nhớ tạm hệ thống&quot;</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#ghi-ch%C3%BA-v%E1%BB%81-terminal">Ghi chú về terminal</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#khi-kh%C3%B4ng-c%C3%B3-c%C3%B4ng-c%E1%BB%A5-b%E1%BB%99-nh%E1%BB%9B-t%E1%BA%A1m">Khi không có công cụ bộ nhớ tạm</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#tr%C3%AAn-m%C3%A1y-ch%E1%BB%A7-t%E1%BB%AB-xa-qua-ssh">Trên máy chủ từ xa qua ssh</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kh%E1%BA%AFc-ph%E1%BB%A5c-s%E1%BB%B1-c%E1%BB%91">Khắc phục sự cố</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%C4%91%E1%BB%95i-ph%C3%ADm">Đổi phím</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Cài đặt</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Phím và màu sắc</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="user-menu.html">Menu người dùng và liên kết kiểu tệp</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Công cụ</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="calculator.html">Máy tính</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="utilities.html">Tiện ích</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="game.html">Trò chơi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="help.html">Trợ giúp về trợ giúp</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="vi" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Sao chép và dán trong Navigator</h1>
+<article>
+<p>Sao chép và dán bên trong một chương trình chạy trong terminal không đơn giản như vẻ ngoài. Navigator không sở hữu
+cửa sổ riêng, nên nó không thể trao đổi trực tiếp với bộ nhớ tạm (clipboard) của màn hình nền như một trình soạn thảo
+đồ họa. Nó có hai cách để tới được bộ nhớ tạm:</p>
+<ul>
+<li><strong>Một công cụ bộ nhớ tạm nhỏ</strong> cài trên máy tính của bạn (<code>xclip</code> hoặc <code>xsel</code> trên X11, <code>wl-clipboard</code> trên
+Wayland). Navigator chuyển văn bản cho công cụ đó, và công cụ đặt nó vào bộ nhớ tạm. Đây là cách đáng tin cậy.</li>
+<li><strong>Terminal của bạn.</strong> Navigator có thể yêu cầu terminal đặt văn bản vào bộ nhớ tạm, hoặc đọc nó ra. Có terminal làm
+việc này, có terminal hỏi bạn trước, và có terminal bỏ qua hoàn toàn yêu cầu đó.</li>
+</ul>
+<p>Thêm vào đó, terminal giữ một số phím cho riêng mình, nên một phím dùng để sao chép trong terminal này có thể không
+bao giờ tới được Navigator trong terminal khác. Hướng dẫn này giải thích cái gì hoạt động ở đâu, và cách thiết lập để
+mọi thứ cứ thế hoạt động.</p>
+<h2 id="bắt-đầu-nhanh">Bắt đầu nhanh<a class="anchor" href="#b%E1%BA%AFt-%C4%91%E1%BA%A7u-nhanh" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Cài một công cụ bộ nhớ tạm.</strong> Xác định loại phiên màn hình nền bạn đang chạy:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Sau đó cài công cụ tương ứng:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Phiên</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> dùng được không kém <code>xclip</code>; bạn chỉ cần một trong hai.</p>
+</li>
+<li>
+<p><strong>Trong trình soạn thảo, dùng Ctrl+C, Ctrl+X và Ctrl+V.</strong> Chúng hoạt động trong mọi terminal đã thử cho tới nay.</p>
+</li>
+<li>
+<p><strong>Nếu bạn dùng Ghostty</strong>, thêm các dòng này vào <code>~/.config/ghostty/config</code> (hoặc <code>config.ghostty</code>) rồi khởi động
+lại Ghostty:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>Phần lớn mọi người chỉ cần có vậy. Phần còn lại của hướng dẫn là chi tiết phía sau. Chạy Navigator trên một máy chủ
+qua ssh? Xem <a href="#tr%C3%AAn-m%C3%A1y-ch%E1%BB%A7-t%E1%BB%AB-xa-qua-ssh">Trên máy chủ từ xa qua ssh</a>.</p>
+<h2 id="phím">Phím<a class="anchor" href="#ph%C3%ADm" aria-hidden="true">§</a></h2>
+<p>Các phím phụ thuộc vào chỗ bạn đang ở trong Navigator.</p>
+<h3 id="trong-trình-soạn-thảo-f4">Trong trình soạn thảo (F4)<a class="anchor" href="#trong-tr%C3%ACnh-so%E1%BA%A1n-th%E1%BA%A3o-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Để</th>
+<th>Nhấn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sao chép</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins hoặc Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Cắt</td>
+<td><strong>Ctrl+X</strong>, Shift+Del hoặc Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Dán</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins hoặc Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>Xóa khối đã đánh dấu mà không sao chép</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Cả bốn lệnh cũng nằm ở đầu menu <strong>Soạn thảo</strong> (trên thanh menu khi một trình soạn thảo đang hoạt động).</p>
+<p>Sao chép và Cắt tác động lên khối đã đánh dấu. Để đánh dấu một khối, giữ Shift trong khi di chuyển con trỏ, hoặc kéo
+bằng chuột.</p>
+<p>Có ba bộ phím vì không có bộ nào hoạt động ở mọi nơi:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> là các phím gốc của DOS Navigator. Một số terminal giữ Ctrl+Ins và Shift+Ins
+cho riêng mình (xem <a href="#ghi-ch%C3%BA-v%E1%BB%81-terminal">Ghi chú về terminal</a>).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> là các phím mọi chương trình khác đều dùng.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> là bộ dự phòng, phòng khi terminal hoặc màn hình nền của bạn chiếm hai bộ
+kia.</li>
+</ul>
+<blockquote>
+<p><strong>Từng dùng DOS Navigator?</strong> Trình soạn thảo của nó dùng Ctrl+C, Ctrl+X và Ctrl+V để sang trang dưới, đưa con trỏ
+xuống và bật/tắt chế độ chèn/ghi đè (các phím WordStar). Navigator dùng chúng cho bộ nhớ tạm thay vào đó. PgDn, Down
+và Ins vẫn làm các việc ấy. Các phím WordStar khác (Ctrl+K…, Ctrl+Q…, Ctrl+E, Ctrl+S, v.v.) mặc định cũng không được
+gán; hãy nạp <code>keybindings_wordstar.ini</code> từ <em>Tùy chọn &gt; Cấu hình &gt; Phím tắt &gt; Nạp</em> để lấy lại chúng, hoặc
+<code>keybindings_dn151.ini</code> để có cả Ctrl+C/X/V của DN.</p>
+</blockquote>
+<h3 id="trong-dòng-nhập-của-hộp-thoại-và-trên-dòng-lệnh">Trong dòng nhập của hộp thoại và trên dòng lệnh<a class="anchor" href="#trong-d%C3%B2ng-nh%E1%BA%ADp-c%E1%BB%A7a-h%E1%BB%99p-tho%E1%BA%A1i-v%C3%A0-tr%C3%AAn-d%C3%B2ng-l%E1%BB%87nh" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Để</th>
+<th>Nhấn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sao chép</td>
+<td>Ctrl+Ins: sao chép vùng chọn, hoặc cả dòng nếu không có gì được chọn. Ctrl+C sao chép một vùng chọn.</td>
+</tr>
+<tr>
+<td>Cắt</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Dán</td>
+<td>Shift+Ins hoặc Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Để chọn văn bản trong một dòng, giữ Shift và di chuyển con trỏ, hoặc kéo bằng chuột.</p>
+<p>Trên dòng lệnh dưới các bảng, <strong>Ctrl+E và Ctrl+X đi lùi và đi tới trong lịch sử lệnh</strong>, nên ở đó Ctrl+X không cắt.</p>
+<h3 id="trong-bảng-điều-khiển-ctrlo">Trong bảng điều khiển (Ctrl+O)<a class="anchor" href="#trong-b%E1%BA%A3ng-%C4%91i%E1%BB%81u-khi%E1%BB%83n-ctrlo" aria-hidden="true">§</a></h3>
+<p>Chọn văn bản bằng cách kéo chuột, hoặc nhấp đúp vào một từ. Sau đó:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Để</th>
+<th>Nhấn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sao chép</td>
+<td>Ctrl+Ins, hoặc Ctrl+C khi không có chương trình nào đang chạy</td>
+</tr>
+<tr>
+<td>Dán</td>
+<td>Phím dán riêng của terminal (thường là Ctrl+Shift+V), hoặc nhấp chuột giữa</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Khi một chương trình đang chạy trong bảng điều khiển, Ctrl+C được chuyển tới chương trình đó (thường để dừng nó),
+đúng như bạn mong đợi. Văn bản bạn dán cũng được chuyển tới chương trình đang chạy.</p>
+<h3 id="các-cách-sao-chép-khác">Các cách sao chép khác<a class="anchor" href="#c%C3%A1c-c%C3%A1ch-sao-ch%C3%A9p-kh%C3%A1c" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Máy tính</strong>: nút <em>Sao chép</em> (Cổ điển) và <em>Máy tính &gt; Sao chép</em> (ở mọi giao diện) đặt kết quả vào bộ nhớ tạm.</li>
+<li><strong>Chụp màn hình</strong> (Alt+Shift+Ins): di chuyển và đổi kích thước vùng bằng các phím mũi tên và Shift+mũi tên, rồi nhấn
+Enter để sao chép phần màn hình đó dưới dạng văn bản -- hoặc kéo chuột để vẽ vùng, và nó được sao chép khi bạn thả
+nút chuột. Esc hoặc nhấp chuột phải sẽ thoát mà không sao chép.</li>
+<li><strong>Tổng cột</strong> (Alt+Ins trong trình soạn thảo, khi bật khối dọc): cộng các số trong cột đã đánh dấu và đặt tổng vào
+bộ nhớ tạm.</li>
+</ul>
+<h2 id="chuột-và-vùng-chọn-chính">Chuột và vùng chọn chính<a class="anchor" href="#chu%E1%BB%99t-v%C3%A0-v%C3%B9ng-ch%E1%BB%8Dn-ch%C3%ADnh" aria-hidden="true">§</a></h2>
+<p>Trên Linux thực ra có hai bộ nhớ tạm:</p>
+<ul>
+<li><strong>bộ nhớ tạm</strong> (clipboard), được điền bởi Sao chép và được đọc bởi Dán;</li>
+<li><strong>vùng chọn chính</strong> (primary selection), được điền chỉ bằng việc chọn văn bản và được dán bằng nút chuột giữa.</li>
+</ul>
+<p>Navigator theo cùng quy ước đó. Khi bạn kéo chuột qua văn bản trong trình soạn thảo, bảng điều khiển hoặc một dòng
+nhập, văn bản đó trở thành vùng chọn chính, và <strong>nhấp chuột giữa</strong> sẽ dán vùng chọn chính. <strong>Nhấp đúp</strong> chọn một từ.</p>
+<p>Vì Navigator tự dùng chuột, nên khi Navigator đang chạy bạn không với tới được tính năng chọn bằng chuột của chính
+terminal. Để vẫn dùng được nó (chọn văn bản theo cách của terminal, hoặc mở menu chuột phải của nó), <strong>giữ Shift</strong>
+khi kéo hoặc nhấp. Cách này hoạt động trong phần lớn các terminal.</p>
+<h2 id="lệnh-dán-riêng-của-terminal">Lệnh dán riêng của terminal<a class="anchor" href="#l%E1%BB%87nh-d%C3%A1n-ri%C3%AAng-c%E1%BB%A7a-terminal" aria-hidden="true">§</a></h2>
+<p>Terminal của bạn có phím dán riêng, thường là <strong>Ctrl+Shift+V</strong>, và một mục Paste trong menu của nó. Lệnh dán đó do
+terminal thực hiện: nó gõ nội dung bộ nhớ tạm của màn hình nền vào Navigator như thể chính bạn gõ. Nó hoạt động bất
+kể cài đặt của Navigator ra sao và dù có cài công cụ bộ nhớ tạm hay không.</p>
+<p>Đó là lý do việc dán văn bản đã sao chép trong một chương trình khác có thể hoạt động tốt trong khi sao chép <em>ra khỏi</em>
+Navigator thì không: chiều thứ nhất là việc của terminal, chiều thứ hai là việc của Navigator.</p>
+<h2 id="cài-đặt-dùng-bộ-nhớ-tạm-hệ-thống">Cài đặt &quot;Dùng bộ nhớ tạm hệ thống&quot;<a class="anchor" href="#c%C3%A0i-%C4%91%E1%BA%B7t-d%C3%B9ng-b%E1%BB%99-nh%E1%BB%9B-t%E1%BA%A1m-h%E1%BB%87-th%E1%BB%91ng" aria-hidden="true">§</a></h2>
+<p><strong>Tùy chọn &gt; Cấu hình &gt; Thiết lập hệ thống &gt; Dùng bộ nhớ tạm hệ thống</strong></p>
+<ul>
+<li><strong>Bật</strong> (mặc định): Sao chép đặt văn bản vào bộ nhớ tạm của màn hình nền, nên các chương trình khác có thể dán nó,
+và Dán đọc bộ nhớ tạm của màn hình nền.</li>
+<li><strong>Tắt</strong>: Navigator giữ một bộ nhớ tạm riêng, như DOS Navigator từng làm. Không gì bạn sao chép ra khỏi Navigator.
+Lệnh dán riêng của terminal (Ctrl+Shift+V) vẫn đưa vào bất cứ thứ gì đang có trong bộ nhớ tạm của màn hình nền.</li>
+</ul>
+<p>Dù cài đặt này thế nào, Navigator luôn giữ bản sao riêng của thứ cuối cùng bạn đã sao chép.</p>
+<h2 id="ghi-chú-về-terminal">Ghi chú về terminal<a class="anchor" href="#ghi-ch%C3%BA-v%E1%BB%81-terminal" aria-hidden="true">§</a></h2>
+<p>Một số terminal giữ phím cho riêng mình trước khi Navigator kịp nhận được, và chúng khác nhau ở chỗ có cho chương
+trình dùng bộ nhớ tạm hay không.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Giữ cho riêng mình</th>
+<th>Cho Navigator dùng bộ nhớ tạm</th>
+<th>Cần làm gì</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Sao chép: có. Dán: hỏi bạn trước</td>
+<td>Bỏ gán các phím (bên dưới)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (không thể thay đổi)</td>
+<td>Không</td>
+<td>Cài một công cụ bộ nhớ tạm; dùng Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm và các terminal JetBrains khác</strong></td>
+<td>–</td>
+<td>Không</td>
+<td>Cài một công cụ bộ nhớ tạm</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Theo mặc định Ghostty dùng <strong>Ctrl+Ins</strong> để sao chép vùng chọn của chính nó và <strong>Shift+Ins</strong> để dán vùng chọn chính,
+nên các phím đó không bao giờ tới được Navigator. Nó cũng dùng Shift+PgUp, Shift+PgDn, Shift+Home và Shift+End để
+cuộn, trong khi trình soạn thảo cần chúng để đánh dấu văn bản. Thêm đoạn này vào tệp cấu hình của Ghostty rồi khởi
+động lại Ghostty (đóng mọi cửa sổ; mở một tab mới là chưa đủ):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>Bạn vẫn có thể sao chép và dán trong chính Ghostty bằng Ctrl+Shift+C và Ctrl+Shift+V.</p>
+<p>Ghostty xin phép trước khi cho một chương trình <em>đọc</em> bộ nhớ tạm. Nếu bạn chưa cài công cụ bộ nhớ tạm, Navigator
+không chờ câu trả lời của bạn mà dán bản sao cuối cùng của chính nó. Để Navigator đọc bộ nhớ tạm mà không cần hỏi,
+thêm:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Để xem Ghostty gán những phím nào, chạy <code>ghostty +list-keybinds --default</code>.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>Các terminal này đều được xây dựng trên cùng một thư viện (VTE), thư viện tự xử lý <strong>Ctrl+Ins</strong> (sao chép) và
+<strong>Shift+Ins</strong> (dán vùng chọn chính). Không có cài đặt nào để trả lại các phím này, vì vậy hãy dùng <strong>Ctrl+C / Ctrl+X
+/ Ctrl+V</strong> (hoặc Ctrl+Alt+C / X / V) thay thế.</p>
+<p>Chúng cũng bỏ qua yêu cầu dùng bộ nhớ tạm của chương trình, nên <strong>bắt buộc phải có công cụ bộ nhớ tạm</strong> để sao chép
+ra khỏi Navigator.</p>
+<p>Trong <strong>xfce4-terminal</strong>, hãy mở thêm <em>Edit &gt; Preferences &gt; Advanced</em> và bật <strong>Disable all menu access keys</strong> cùng
+<strong>Disable menu shortcut key</strong>. Nếu không, terminal sẽ mở các menu riêng của nó khi nhấn Alt+E, Alt+F, Alt+V, Alt+T,
+Alt+B, Alt+H và F10, là những phím Navigator dùng. Việc này không liên quan đến bộ nhớ tạm, nhưng đó là điều tiếp theo
+bạn sẽ gặp.</p>
+<h3 id="pycharm-và-các-ide-jetbrains-khác">PyCharm và các IDE JetBrains khác<a class="anchor" href="#pycharm-v%C3%A0-c%C3%A1c-ide-jetbrains-kh%C3%A1c" aria-hidden="true">§</a></h3>
+<p>Terminal tích hợp bỏ qua yêu cầu dùng bộ nhớ tạm của chương trình, nên hãy cài một công cụ bộ nhớ tạm. Khi tắt <em>Dùng
+bộ nhớ tạm hệ thống</em>, việc sao chép và dán bên trong Navigator vẫn hoạt động mà không cần công cụ.</p>
+<h2 id="khi-không-có-công-cụ-bộ-nhớ-tạm">Khi không có công cụ bộ nhớ tạm<a class="anchor" href="#khi-kh%C3%B4ng-c%C3%B3-c%C3%B4ng-c%E1%BB%A5-b%E1%BB%99-nh%E1%BB%9B-t%E1%BA%A1m" aria-hidden="true">§</a></h2>
+<p>Navigator vẫn hoạt động khi chưa cài công cụ bộ nhớ tạm:</p>
+<ul>
+<li>Sao chép và dán <strong>bên trong Navigator</strong> vẫn hoạt động. Khi không đọc được bộ nhớ tạm của màn hình nền, Navigator dán
+bản sao cuối cùng của chính nó. Lần đầu điều này xảy ra, một thông báo gợi ý cài công cụ bộ nhớ tạm.</li>
+<li>Sao chép <strong>ra khỏi Navigator</strong> sang chương trình khác chỉ hoạt động nếu terminal của bạn chấp nhận yêu cầu (Ghostty
+có; xfce4-terminal, GNOME Terminal và PyCharm thì không).</li>
+<li>Dán <strong>vào Navigator</strong> từ chương trình khác luôn hoạt động bằng phím dán riêng của terminal (Ctrl+Shift+V).</li>
+</ul>
+<p>Điểm cần lưu ý là khi đó lệnh Dán của Navigator có thể dán thứ <em>bạn sao chép lần cuối trong Navigator</em>, chứ không phải
+thứ bạn đã sao chép trong một chương trình khác sau đó.</p>
+<h2 id="trên-máy-chủ-từ-xa-qua-ssh">Trên máy chủ từ xa qua ssh<a class="anchor" href="#tr%C3%AAn-m%C3%A1y-ch%E1%BB%A7-t%E1%BB%AB-xa-qua-ssh" aria-hidden="true">§</a></h2>
+<p>Khi bạn chạy Navigator trên một máy khác qua ssh, Navigator chạy <em>ở đó</em>, nhưng bộ nhớ tạm bạn muốn lại nằm trên máy
+tính <em>của bạn</em>. Bản thân một công cụ bộ nhớ tạm trên máy chủ không giúp được gì: máy chủ không có màn hình nền, nên
+<code>xclip</code> ở đó không có chỗ nào để đặt văn bản. Có ba cách bắc cầu qua khoảng cách này, và bạn có thể dùng nhiều hơn
+một cách.</p>
+<p><strong>Sao chép và dán bên trong Navigator luôn hoạt động</strong>, dù bạn thiết lập thế nào. Khi không với tới được bộ nhớ tạm
+trên máy tính của bạn, Navigator dán bản sao cuối cùng của chính nó.</p>
+<h3 id="dán-vào-phím-dán-của-terminal">Dán vào: phím dán của terminal<a class="anchor" href="#d%C3%A1n-v%C3%A0o-ph%C3%ADm-d%C3%A1n-c%E1%BB%A7a-terminal" aria-hidden="true">§</a></h3>
+<p>Lệnh dán riêng của terminal (thường là <strong>Ctrl+Shift+V</strong>, hoặc từ menu của nó) gõ bộ nhớ tạm cục bộ của bạn vào phiên
+ssh. Nó không cần thiết lập gì và là cách nhanh nhất để đưa văn bản từ máy tính của bạn vào, vì không có gì phải đi
+ngược về để lấy. Các phím Dán của chính Navigator chỉ cần cho văn bản bạn đã sao chép bên trong Navigator.</p>
+<h3 id="sao-chép-ra-terminal-của-bạn-osc-52">Sao chép ra: terminal của bạn (OSC 52)<a class="anchor" href="#sao-ch%C3%A9p-ra-terminal-c%E1%BB%A7a-b%E1%BA%A1n-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator yêu cầu terminal cục bộ của bạn đặt văn bản đã sao chép vào bộ nhớ tạm, bằng một tính năng của terminal tên
+là OSC 52. Yêu cầu này đi theo kết nối ssh như mọi đầu ra khác, nên không cần gì trên máy chủ. Nó có hoạt động hay
+không tùy vào terminal <strong>cục bộ</strong> của bạn:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Sao chép ra</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Hoạt động</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Hoạt động (<code>clipboard_control</code> phải cho phép <code>write-clipboard</code>, như mặc định)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Hoạt động (<code>osc52</code> trong <code>[terminal]</code> không được là <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>Không hỗ trợ; dùng chuyển tiếp X11 (bên dưới)</td>
+</tr>
+<tr>
+<td>PyCharm và các terminal JetBrains khác</td>
+<td>Không hỗ trợ</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Để thử terminal của bạn mà không cần Navigator, chạy lệnh này trên máy chủ rồi dán trên máy tính của bạn:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>Nếu <code>hello</code> xuất hiện, việc sao chép ra khỏi Navigator cũng hoạt động. Nếu không, terminal của bạn bỏ qua OSC 52.</p>
+<p>OSC 52 cũng có thể <em>đọc</em> bộ nhớ tạm, nhưng phần lớn terminal từ chối hoặc hỏi bạn trước, vì vậy để dán vào, hãy dùng
+phím dán của terminal.</p>
+<h3 id="cả-hai-chiều-chuyển-tiếp-x11">Cả hai chiều: chuyển tiếp X11<a class="anchor" href="#c%E1%BA%A3-hai-chi%E1%BB%81u-chuy%E1%BB%83n-ti%E1%BA%BFp-x11" aria-hidden="true">§</a></h3>
+<p>ssh có thể mang các kết nối X11 từ máy chủ về máy tính của bạn. Khi đó máy chủ có một <code>DISPLAY</code> dẫn tới màn hình nền
+của bạn, và công cụ bộ nhớ tạm của Navigator trên máy chủ với tới được bộ nhớ tạm <strong>của bạn</strong>, cho cả sao chép lẫn
+dán, bất kể terminal của bạn hỗ trợ gì.</p>
+<p>Bạn cần:</p>
+<ul>
+<li><strong>Trên máy tính của bạn</strong>: một X server. Mọi màn hình nền X11 đều có; trên Wayland, XWayland đảm nhận việc này và
+dùng chung bộ nhớ tạm với các chương trình Wayland.</li>
+<li><strong>Trên máy chủ</strong>: <code>xclip</code> (hoặc <code>xsel</code>) và <code>xauth</code> (<code>sudo apt install xclip xauth</code>, hoặc <code>sudo dnf install xclip xorg-x11-xauth</code>), và <code>X11Forwarding yes</code> trong <code>/etc/ssh/sshd_config</code>, điều mà phần lớn bản phân phối đã đặt sẵn.
+Kiểm tra bằng <code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>Sau đó kết nối với <strong><code>-Y</code></strong>:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>Lần đầu, bạn có thể thấy <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>. Điều đó vô hại: <code>xauth</code> tạo
+tệp và thông báo không xuất hiện lại. Để kiểm tra rằng nó hoạt động:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>Khởi động Navigator từ chính phiên đó, với <em>Dùng bộ nhớ tạm hệ thống</em> đang bật. Để chuyển tiếp X11 mỗi lần bạn kết
+nối tới máy chủ đó, thêm đoạn này vào <code>~/.ssh/config</code> trên máy tính của bạn:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>Những điều cần biết:</p>
+<ul>
+<li><strong>Bảo mật.</strong> <code>-Y</code> tin tưởng máy chủ với phiên X của bạn: một chương trình trên đó, hoặc bất kỳ ai có quyền root ở
+đó, có thể đọc các phím bạn gõ, màn hình và bộ nhớ tạm của bạn trong khi bạn đang kết nối. Chỉ dùng nó với máy chủ
+bạn tin cậy. Chỉ dùng <code>-X</code> thì máy chủ bị giới hạn, nhưng giới hạn đó cũng có thể ngăn <code>xclip</code> đọc bộ nhớ tạm của bạn, nên
+việc dán có thể không hoạt động.</li>
+<li><strong>Dán có độ trễ ngắn.</strong> Mỗi lần dán, Navigator khởi chạy <code>xclip</code> trên máy chủ, công cụ này lấy bộ nhớ tạm của bạn
+qua mạng. Vài trăm mili giây là bình thường qua internet. Phím dán của terminal tránh được chuyến đi về này. Nếu việc
+lấy mất hơn 2 giây, Navigator bỏ cuộc và dán bản sao cuối cùng của chính nó.</li>
+<li><strong>Một bản sao có thể biến mất khi bạn ngắt kết nối.</strong> <code>xclip</code> tiếp tục cung cấp văn bản đã sao chép từ máy chủ, vì
+vậy hãy dán nó vào đâu đó trên máy tính của bạn trước khi đăng xuất nếu bạn cần nó sau đó.</li>
+</ul>
+<h3 id="trong-tmux-hoặc-screen">Trong tmux hoặc screen<a class="anchor" href="#trong-tmux-ho%E1%BA%B7c-screen" aria-hidden="true">§</a></h3>
+<p>Bên trong <strong>tmux</strong>, hãy để tmux chuyển tiếp các yêu cầu sao chép OSC 52 tới terminal của bạn bằng cách thêm dòng này
+vào <code>~/.tmux.conf</code>:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>Chuyển tiếp X11 hoạt động trong tmux miễn là phiên tmux được khởi động từ một phiên ssh có chuyển tiếp. Một phiên tạo
+từ trước, hoặc được gắn lại từ một kết nối mới, vẫn giữ <code>DISPLAY</code> cũ. Hãy chạy <code>export DISPLAY=...</code> với giá trị mới
+ở đó, hoặc khởi động Navigator trong một cửa sổ tmux mới.</p>
+<p>Nếu một terminal in ra ký tự rác khi bạn sao chép, bạn có thể tắt đường đi qua terminal bằng cách khởi động Navigator
+với <code>NAVKIT_CLIPBOARD=off nav</code>.</p>
+<h2 id="khắc-phục-sự-cố">Khắc phục sự cố<a class="anchor" href="#kh%E1%BA%AFc-ph%E1%BB%A5c-s%E1%BB%B1-c%E1%BB%91" aria-hidden="true">§</a></h2>
+<p><strong>Sao chép không làm gì cả, hoặc văn bản không tới được các chương trình khác.</strong>
+Chưa cài công cụ bộ nhớ tạm, và terminal của bạn bỏ qua yêu cầu của Navigator. Hãy cài <code>xclip</code> hoặc <code>wl-clipboard</code>
+(xem <a href="#b%E1%BA%AFt-%C4%91%E1%BA%A7u-nhanh">Bắt đầu nhanh</a>).</p>
+<p><strong>Dán ra văn bản cũ, không phải thứ tôi vừa sao chép trong một chương trình khác.</strong>
+Navigator không đọc được bộ nhớ tạm của màn hình nền và đã dùng bản sao cuối cùng của chính nó. Hãy cài một công cụ
+bộ nhớ tạm. Trong Ghostty bạn cũng có thể đặt <code>clipboard-read = allow</code>. Cho tới lúc đó, hãy dùng phím dán của terminal
+(Ctrl+Shift+V).</p>
+<p><strong>Shift+Ins dán ra thứ khác với Ctrl+V.</strong>
+Terminal của bạn đã bắt Shift+Ins và dán <em>vùng chọn chính</em> (văn bản cuối cùng bạn tô chọn ở bất kỳ đâu) thay vì bộ
+nhớ tạm. Trong Ghostty, hãy bỏ gán nó như trình bày ở trên. Trong xfce4-terminal và GNOME Terminal, hãy dùng Ctrl+V.</p>
+<p><strong>Một phím hoàn toàn không làm gì.</strong>
+Có lẽ terminal hoặc màn hình nền của bạn giữ phím đó. Từ một bản lấy mã nguồn Navigator, bạn có thể xem thực sự cái
+gì tới được:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Nhấn phím đó. Nếu không có gì được in ra, terminal đã giữ nó. Nhấn <code>q</code> hai lần để thoát. Hãy dùng một phím khác trong
+số các phím liệt kê ở trên, hoặc gán phím của riêng bạn (phần tiếp theo).</p>
+<p><strong>Qua ssh, văn bản đã sao chép không bao giờ tới được máy tính của tôi.</strong>
+Máy chủ không có màn hình nền, và terminal cục bộ của bạn bỏ qua OSC 52. Hãy dùng chuyển tiếp X11 (<code>ssh -Y</code>), hoặc
+một terminal hỗ trợ OSC 52; xem <a href="#tr%C3%AAn-m%C3%A1y-ch%E1%BB%A7-t%E1%BB%AB-xa-qua-ssh">Trên máy chủ từ xa qua ssh</a>.</p>
+<p><strong>Qua ssh, việc dán mất một lúc.</strong>
+Với chuyển tiếp X11, mỗi lần dán đều lấy bộ nhớ tạm của bạn qua mạng. Hãy dùng phím dán của terminal (Ctrl+Shift+V)
+cho văn bản từ máy tính của bạn; nó không cần chuyến đi về đó.</p>
+<p><strong>Nó hoạt động trong terminal này mà không hoạt động trong terminal khác.</strong>
+Điều đó là bình thường. Hãy xem terminal đó trong <a href="#ghi-ch%C3%BA-v%E1%BB%81-terminal">Ghi chú về terminal</a>.</p>
+<h2 id="đổi-phím">Đổi phím<a class="anchor" href="#%C4%91%E1%BB%95i-ph%C3%ADm" aria-hidden="true">§</a></h2>
+<p>Mọi phím đều do bạn thay đổi trong <strong>Tùy chọn &gt; Cấu hình &gt; Phím tắt</strong>, hoặc trong
+<code>~/.config/navigator/keybindings.ini</code>. Một lệnh có thể có nhiều phím, phân cách bằng dấu phẩy:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>Ở cùng một nơi, một phím chỉ có thể thuộc về một lệnh. Để giao Ctrl+C cho việc khác trong trình soạn thảo, trước hết
+hãy gỡ nó khỏi <code>clipboard_copy</code>.</p>
+<p>Navigator ghi tệp này cùng toàn bộ giá trị mặc định khi khởi động lần đầu, và giữ những gì được ghi ở đó. Nếu tệp của
+bạn cũ hơn một thay đổi trong các giá trị mặc định, nó vẫn giữ các phím cũ của bạn. Hãy chọn lệnh trong hộp thoại Phím
+tắt và nhấn <strong>Mặc định</strong> để lấy các phím mới.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Trợ giúp</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Cài đặt</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>Trước</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Tiếp</a>
+</footer>
+</body>
+</html>

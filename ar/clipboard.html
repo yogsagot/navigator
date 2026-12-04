@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>النسخ واللصق في Navigator - Navigator</title>
+<meta name="description" content="النسخ واللصق داخل برنامج طرفية أقل بساطة مما يبدو. لا يملك Navigator نافذة، فلا يستطيع التخاطب مع حافظة سطح المكتب مباشرة كما يفعل محرر رسومي. لديه طريقتان للوصول إليها:">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">النسخ واللصق في Navigator</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">ا</span>لمحتويات</a>
+    <a href="../install/index.html"><span class="hot">ا</span>لتثبيت</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">ا</span>للغة</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="clipboard.html" lang="ar" aria-current="true">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">ا</span>لخط</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> خط النظام الثابت العرض</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ المحتويات</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="المحتويات">
+    <div class="frame">
+      <p class="caption">المحتويات</p>
+      <div class="scroll">
+      <ul class="tree" dir="rtl">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">مساعدة Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">┤─</span><span class="label">الملفات والمجلدات</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="panels.html">اللوحات</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="file-operations.html">عمليات الملفات</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="archives.html">الأرشيفات</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="compare.html">المقارنة</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="trees.html">أشجار المجلدات</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="drives.html">أماكن غير القرص</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="as-root.html">العمل بصلاحيات root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="connections.html">الاتصالات</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┘─</span><a class="label" href="bookmarks.html">الإشارات المرجعية</a></li>
+<li class="group"><span class="lines" aria-hidden="true">┤─</span><span class="label">عرض الملفات وتغييرها</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="viewer.html">العارض</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="editor.html">المحرر</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┘─</span><a class="label" href="macros.html">وحدات الماكرو</a></li>
+<li class="group"><span class="lines" aria-hidden="true">┤─</span><span class="label">العمل مع Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="console.html">سطر الأوامر ووحدة التحكم</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="command-line.html">تشغيل Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="windows.html">النوافذ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="dialogs.html">مربعات الحوار</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="clipboard.html" aria-current="page">النسخ واللصق</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9%D8%A9">البداية السريعة</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D8%A7%D9%84%D9%85%D9%81%D8%A7%D8%AA%D9%8A%D8%AD">المفاتيح</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D8%A7%D9%84%D9%81%D8%A3%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A">الفأرة والتحديد الأساسي</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D8%A7%D9%84%D9%84%D8%B5%D9%82-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5-%D8%A8%D8%B7%D8%B1%D9%81%D9%8A%D8%AA%D9%83">اللصق الخاص بطرفيتك</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85">إعداد «استخدام حافظة النظام»</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A7%D8%AA-%D8%B9%D9%86-%D8%A7%D9%84%D8%B7%D8%B1%D9%81%D9%8A%D8%A7%D8%AA">ملاحظات عن الطرفيات</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D8%AF%D9%88%D9%86-%D8%A3%D8%AF%D8%A7%D8%A9-%D8%AD%D8%A7%D9%81%D8%B8%D8%A9">دون أداة حافظة</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D8%B9%D9%84%D9%89-%D8%AE%D8%A7%D8%AF%D9%85-%D8%A8%D8%B9%D9%8A%D8%AF-%D8%B9%D8%A8%D8%B1-ssh">على خادم بعيد عبر ssh</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┤─</span><a class="label" href="#%D8%AD%D9%84-%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A7%D8%AA">حل المشكلات</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ┘─</span><a class="label" href="#%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%81%D8%A7%D8%AA%D9%8A%D8%AD">تغيير المفاتيح</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="settings.html">الإعدادات</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="customizing.html">المفاتيح والألوان</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┘─</span><a class="label" href="user-menu.html">قائمة المستخدم وارتباطات الملفات</a></li>
+<li class="group"><span class="lines" aria-hidden="true">┘─</span><span class="label">الأدوات</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="calculator.html">الآلة الحاسبة</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="utilities.html">الأدوات</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="game.html">اللعبة</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┘─</span><a class="label" href="help.html">حول المساعدة</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ar" dir="rtl">
+    <div class="frame">
+      <h1 class="caption">النسخ واللصق في Navigator</h1>
+<article>
+<p>النسخ واللصق داخل برنامج طرفية أقل بساطة مما يبدو. لا يملك Navigator نافذة، فلا يستطيع التخاطب مع حافظة سطح المكتب
+مباشرة كما يفعل محرر رسومي. لديه طريقتان للوصول إليها:</p>
+<ul>
+<li><strong>أداة حافظة صغيرة</strong> مثبتة على حاسوبك (<code>xclip</code> أو <code>xsel</code> على X11، و<code>wl-clipboard</code> على Wayland). يسلّم Navigator
+النص إلى الأداة، وتضعه الأداة في الحافظة. هذه هي الطريقة الموثوقة.</li>
+<li><strong>طرفيتك.</strong> يستطيع Navigator أن يطلب من الطرفية وضع نص في الحافظة، أو قراءته منها. بعض الطرفيات تفعل ذلك، وبعضها
+يسألك أولا، وبعضها يتجاهل الطلب كليا.</li>
+</ul>
+<p>وفوق ذلك، تحتفظ الطرفيات ببعض المفاتيح لنفسها، فالمفتاح الذي ينسخ في طرفية قد لا يصل إلى Navigator أبدا في طرفية
+أخرى. يشرح هذا الدليل ما يعمل وأين، وكيف تضبط الأمور بحيث يعمل كل شيء ببساطة.</p>
+<h2 id="البداية-السريعة">البداية السريعة<a class="anchor" href="#%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9%D8%A9" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>ثبّت أداة حافظة.</strong> اعرف نوع جلسة سطح المكتب التي تعمل فيها:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>ثم ثبّت الأداة المناسبة لها:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>الجلسة</th>
+<th>Debian وUbuntu وMint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>يعمل <code>xsel</code> كما يعمل <code>xclip</code>؛ ولا تحتاج إلا إلى أحدهما.</p>
+</li>
+<li>
+<p><strong>في المحرر، استخدم Ctrl+C وCtrl+X وCtrl+V.</strong> فهي تعمل في كل طرفية جُرّبت حتى الآن.</p>
+</li>
+<li>
+<p><strong>إن كنت تستخدم Ghostty</strong>، أضف هذه الأسطر إلى <code>~/.config/ghostty/config</code> (أو <code>config.ghostty</code>) وأعد تشغيل Ghostty:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>هذا كل ما يحتاجه معظم الناس. وبقية الدليل هي التفاصيل التي وراء ذلك. هل تشغّل Navigator على خادم عبر ssh؟ انظر
+<a href="#%D8%B9%D9%84%D9%89-%D8%AE%D8%A7%D8%AF%D9%85-%D8%A8%D8%B9%D9%8A%D8%AF-%D8%B9%D8%A8%D8%B1-ssh">على خادم بعيد عبر ssh</a>.</p>
+<h2 id="المفاتيح">المفاتيح<a class="anchor" href="#%D8%A7%D9%84%D9%85%D9%81%D8%A7%D8%AA%D9%8A%D8%AD" aria-hidden="true">§</a></h2>
+<p>تتوقف المفاتيح على مكانك في Navigator.</p>
+<h3 id="في-المحرر-f4">في المحرر (F4)<a class="anchor" href="#%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D8%B1-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>لكي</th>
+<th>اضغط</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>تنسخ</td>
+<td><strong>Ctrl+C</strong> أو Ctrl+Ins أو Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>تقص</td>
+<td><strong>Ctrl+X</strong> أو Shift+Del أو Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>تلصق</td>
+<td><strong>Ctrl+V</strong> أو Shift+Ins أو Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>تحذف الكتلة المعلَّمة دون نسخها</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>والأربعة موجودة أيضا في أعلى القائمة <strong>المحرر</strong> (على شريط القوائم ما دام محرر نشطا).</p>
+<p>يعمل النسخ والقص على الكتلة المعلَّمة. لتعليم كتلة، اضغط Shift باستمرار أثناء تحريك المؤشر، أو اسحب بالفأرة.</p>
+<p>هناك ثلاث مجموعات من المفاتيح لأنه لا توجد مجموعة واحدة تعمل في كل مكان:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> هي مفاتيح DOS Navigator الأصلية. بعض الطرفيات تحتفظ بـ Ctrl+Ins وShift+Ins
+لنفسها (انظر <a href="#%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A7%D8%AA-%D8%B9%D9%86-%D8%A7%D9%84%D8%B7%D8%B1%D9%81%D9%8A%D8%A7%D8%AA">ملاحظات عن الطرفيات</a>).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> هي المفاتيح التي تستخدمها كل البرامج الأخرى.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> مجموعة احتياطية، في حال أخذت طرفيتك أو سطح المكتب المجموعتين الأخريين.</li>
+</ul>
+<blockquote>
+<p><strong>قادم من DOS Navigator؟</strong> كان محرره يستخدم Ctrl+C وCtrl+X وCtrl+V للصفحة التالية، وتحريك المؤشر إلى أسفل، والتبديل
+بين الإدراج والاستبدال (مفاتيح WordStar). أما Navigator فيستخدمها للحافظة. ولا يزال PgDn وDown وIns يؤدون تلك
+المهام. ومفاتيح WordStar الأخرى (Ctrl+K…، Ctrl+Q…، Ctrl+E، Ctrl+S وغيرها) غير مربوطة افتراضيا كذلك؛ حمّل
+<code>keybindings_wordstar.ini</code> من خيارات &gt; تهيئة &gt; ربط المفاتيح &gt; تحميل لاستعادتها، أو <code>keybindings_dn151.ini</code> لتحصل
+على Ctrl+C/X/V كما في DN أيضا.</p>
+</blockquote>
+<h3 id="في-أسطر-الإدخال-في-مربعات-الحوار-وعلى-سطر-الأوامر">في أسطر الإدخال في مربعات الحوار وعلى سطر الأوامر<a class="anchor" href="#%D9%81%D9%8A-%D8%A3%D8%B3%D8%B7%D8%B1-%D8%A7%D9%84%D8%A5%D8%AF%D8%AE%D8%A7%D9%84-%D9%81%D9%8A-%D9%85%D8%B1%D8%A8%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%B1-%D9%88%D8%B9%D9%84%D9%89-%D8%B3%D8%B7%D8%B1-%D8%A7%D9%84%D8%A3%D9%88%D8%A7%D9%85%D8%B1" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>لكي</th>
+<th>اضغط</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>تنسخ</td>
+<td>Ctrl+Ins: ينسخ التحديد، أو السطر كله إن لم يكن هناك تحديد. وCtrl+C ينسخ تحديدا.</td>
+</tr>
+<tr>
+<td>تقص</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>تلصق</td>
+<td>Shift+Ins أو Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>لتحديد نص في سطر، اضغط Shift باستمرار وحرّك المؤشر، أو اسحب بالفأرة.</p>
+<p>على سطر الأوامر تحت اللوحات، <strong>يتنقل Ctrl+E وCtrl+X إلى الخلف وإلى الأمام في سجل الأوامر</strong>، فلا يقص Ctrl+X هناك.</p>
+<h3 id="في-وحدة-التحكم-ctrlo">في وحدة التحكم (Ctrl+O)<a class="anchor" href="#%D9%81%D9%8A-%D9%88%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D9%83%D9%85-ctrlo" aria-hidden="true">§</a></h3>
+<p>حدّد النص بالسحب بالفأرة، أو انقر نقرا مزدوجا على كلمة. ثم:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>لكي</th>
+<th>اضغط</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>تنسخ</td>
+<td>Ctrl+Ins، أو Ctrl+C حين لا يعمل أي برنامج</td>
+</tr>
+<tr>
+<td>تلصق</td>
+<td>مفتاح اللصق الخاص بطرفيتك (عادة Ctrl+Shift+V)، أو النقر بالزر الأوسط</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>حين يعمل برنامج في وحدة التحكم، يذهب Ctrl+C إلى ذلك البرنامج (عادة لإيقافه)، كما تتوقع. والنص الذي تلصقه يذهب إلى
+البرنامج العامل كذلك.</p>
+<h3 id="طرق-أخرى-للنسخ">طرق أخرى للنسخ<a class="anchor" href="#%D8%B7%D8%B1%D9%82-%D8%A3%D8%AE%D8%B1%D9%89-%D9%84%D9%84%D9%86%D8%B3%D8%AE" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>الآلة الحاسبة</strong>: يضع الزر <em>نسخ</em> (في الكلاسيكي) و<em>الحاسبة &gt; نسخ</em> (في كل الواجهات) الناتج في الحافظة.</li>
+<li><strong>لاقط الشاشة</strong> (Alt+Shift+Ins): حرّك المنطقة وغيّر حجمها بالأسهم وShift مع الأسهم، ثم اضغط Enter لنسخ ذلك الجزء من
+الشاشة نصا -- أو ارسم المنطقة بسحب الفأرة، فتُنسخ حين تفلتها. يخرج Esc أو النقر بالزر الأيمن دون نسخ.</li>
+<li><strong>مجموع العمود</strong> (Alt+Ins في المحرر، مع تشغيل الكتل العمودية): يجمع الأرقام في العمود المعلَّم ويضع المجموع في
+الحافظة.</li>
+</ul>
+<h2 id="الفأرة-والتحديد-الأساسي">الفأرة والتحديد الأساسي<a class="anchor" href="#%D8%A7%D9%84%D9%81%D8%A3%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A" aria-hidden="true">§</a></h2>
+<p>في Linux هناك في الواقع حافظتان:</p>
+<ul>
+<li><strong>الحافظة</strong>، يملؤها النسخ ويقرؤها اللصق؛</li>
+<li><strong>التحديد الأساسي</strong> (primary selection)، يُملأ بمجرد تحديد نص ويُلصق بزر الفأرة الأوسط.</li>
+</ul>
+<p>يتبع Navigator العُرف نفسه. حين تسحب فوق نص في المحرر أو وحدة التحكم أو سطر إدخال، يصبح التحديد الأساسي، و<strong>النقر
+بالزر الأوسط</strong> يلصق التحديد الأساسي. و<strong>النقر المزدوج</strong> يحدد كلمة.</p>
+<p>ولأن Navigator يستخدم الفأرة بنفسه، يكون تحديد الطرفية بالفأرة بعيد المنال ما دام Navigator يعمل. لاستخدامه رغم ذلك
+(لتحديد النص بطريقة الطرفية، أو للوصول إلى قائمة النقر الأيمن فيها)، <strong>اضغط Shift باستمرار</strong> أثناء السحب أو النقر.
+ينجح ذلك في معظم الطرفيات.</p>
+<h2 id="اللصق-الخاص-بطرفيتك">اللصق الخاص بطرفيتك<a class="anchor" href="#%D8%A7%D9%84%D9%84%D8%B5%D9%82-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5-%D8%A8%D8%B7%D8%B1%D9%81%D9%8A%D8%AA%D9%83" aria-hidden="true">§</a></h2>
+<p>لطرفيتك مفتاح لصق خاص بها، عادة <strong>Ctrl+Shift+V</strong>، ومدخل لصق في قائمتها. هذا اللصق تؤديه الطرفية: تكتب حافظة سطح
+المكتب في Navigator كأنك كتبتها بنفسك. يعمل أيا كانت إعدادات Navigator، وسواء ثُبّتت أداة حافظة أم لا.</p>
+<p>لهذا قد ينجح لصق نص نُسخ في برنامج آخر، بينما لا ينجح النسخ <em>من</em> Navigator: الاتجاه الأول من عمل الطرفية، والثاني
+من عمل Navigator.</p>
+<h2 id="إعداد-استخدام-حافظة-النظام">إعداد «استخدام حافظة النظام»<a class="anchor" href="#%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85" aria-hidden="true">§</a></h2>
+<p><strong>خيارات &gt; تهيئة &gt; إعدادات النظام &gt; استخدام حافظة النظام</strong></p>
+<ul>
+<li><strong>مفعّل</strong> (الافتراضي): يضع النسخ النص في حافظة سطح المكتب، فتستطيع البرامج الأخرى لصقه، ويقرأ اللصق حافظة سطح
+المكتب.</li>
+<li><strong>ملغى</strong>: يحتفظ Navigator بحافظة خاصة به، كما كان DOS Navigator يفعل. لا يغادر Navigator شيء مما تنسخه. ولا يزال
+لصق طرفيتك (Ctrl+Shift+V) يجلب ما في حافظة سطح المكتب.</li>
+</ul>
+<p>يحتفظ Navigator دائما بنسخته الخاصة من آخر شيء نسخته، أيا كان هذا الإعداد.</p>
+<h2 id="ملاحظات-عن-الطرفيات">ملاحظات عن الطرفيات<a class="anchor" href="#%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A7%D8%AA-%D8%B9%D9%86-%D8%A7%D9%84%D8%B7%D8%B1%D9%81%D9%8A%D8%A7%D8%AA" aria-hidden="true">§</a></h2>
+<p>بعض الطرفيات تحتفظ بمفاتيح لنفسها قبل أن يراها Navigator أصلا، وتختلف في سماحها لبرنامج باستخدام الحافظة.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>الطرفية</th>
+<th>تأخذ لنفسها</th>
+<th>تسمح لـ Navigator باستخدام الحافظة</th>
+<th>ما العمل</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins، Shift+Ins، Shift+PgUp/PgDn/Home/End</td>
+<td>النسخ: نعم. اللصق: تسألك أولا</td>
+<td>فك ربط المفاتيح (أدناه)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal وGNOME Terminal وTilix</strong></td>
+<td>Ctrl+Ins، Shift+Ins (لا يمكن تغييرهما)</td>
+<td>لا</td>
+<td>ثبّت أداة حافظة؛ واستخدم Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm وطرفيات JetBrains الأخرى</strong></td>
+<td>–</td>
+<td>لا</td>
+<td>ثبّت أداة حافظة</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>يستخدم Ghostty افتراضيا <strong>Ctrl+Ins</strong> لنسخ تحديده الخاص و<strong>Shift+Ins</strong> للصق التحديد الأساسي، فلا يصل هذان المفتاحان
+إلى Navigator أبدا. ويستخدم أيضا Shift+PgUp وShift+PgDn وShift+Home وShift+End للتمرير، وهي ما يحتاجه المحرر لتعليم
+النص. أضف هذا إلى ملف تهيئة Ghostty وأعد تشغيله (أغلق كل النوافذ؛ لا يكفي فتح بطاقة جديدة):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>لا يزال بإمكانك النسخ واللصق في Ghostty نفسه بـ Ctrl+Shift+C وCtrl+Shift+V.</p>
+<p>يطلب Ghostty الإذن قبل أن يُسمح لبرنامج <em>بقراءة</em> الحافظة. إن لم تكن قد ثبّت أداة حافظة، لا ينتظر Navigator جوابك
+ويلصق آخر نسخة لديه بدلا من ذلك. للسماح لـ Navigator بقراءة الحافظة دون سؤال، أضف:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>لمعرفة المفاتيح التي يربطها Ghostty، شغّل <code>ghostty +list-keybinds --default</code>.</p>
+<h3 id="xfce4-terminal-وgnome-terminal-وtilix">xfce4-terminal وGNOME Terminal وTilix<a class="anchor" href="#xfce4-terminal-%D9%88gnome-terminal-%D9%88tilix" aria-hidden="true">§</a></h3>
+<p>هذه الطرفيات كلها مبنية على المكتبة نفسها (VTE)، التي تعالج <strong>Ctrl+Ins</strong> (النسخ) و<strong>Shift+Ins</strong> (لصق التحديد
+الأساسي) بنفسها. لا يوجد إعداد يعيد هذين المفتاحين، فاستخدم <strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> (أو Ctrl+Alt+C / X / V)
+بدلا منهما.</p>
+<p>وهي تتجاهل أيضا طلبات البرامج لاستخدام الحافظة، لذا <strong>أداة الحافظة لازمة</strong> للنسخ من Navigator.</p>
+<p>في <strong>xfce4-terminal</strong>، افتح أيضا <em>Edit &gt; Preferences &gt; Advanced</em> وفعّل <strong>Disable all menu access keys</strong>
+و<strong>Disable menu shortcut key</strong>. وإلا فتحت الطرفية قوائمها الخاصة عند Alt+E وAlt+F وAlt+V وAlt+T وAlt+B وAlt+H وF10،
+وهي مفاتيح يستخدمها Navigator. لا علاقة لهذا بالحافظة، لكنه أول ما ستصادفه بعدها.</p>
+<h3 id="pycharm-وبيئات-jetbrains-الأخرى">PyCharm وبيئات JetBrains الأخرى<a class="anchor" href="#pycharm-%D9%88%D8%A8%D9%8A%D8%A6%D8%A7%D8%AA-jetbrains-%D8%A7%D9%84%D8%A3%D8%AE%D8%B1%D9%89" aria-hidden="true">§</a></h3>
+<p>تتجاهل الطرفية المدمجة طلبات البرامج لاستخدام الحافظة، فثبّت أداة حافظة. ومع إلغاء <em>استخدام حافظة النظام</em>، يعمل
+النسخ واللصق داخل Navigator دونها.</p>
+<h2 id="دون-أداة-حافظة">دون أداة حافظة<a class="anchor" href="#%D8%AF%D9%88%D9%86-%D8%A3%D8%AF%D8%A7%D8%A9-%D8%AD%D8%A7%D9%81%D8%B8%D8%A9" aria-hidden="true">§</a></h2>
+<p>يظل Navigator يعمل دون أداة حافظة مثبتة:</p>
+<ul>
+<li>يعمل النسخ واللصق <strong>داخل Navigator</strong>. حين لا يمكن قراءة حافظة سطح المكتب، يلصق Navigator آخر نسخة لديه. وفي أول
+مرة يحدث هذا، تقترح رسالة تثبيت أداة حافظة.</li>
+<li>النسخ <strong>من Navigator</strong> إلى برامج أخرى لا يعمل إلا إن قبلت طرفيتك الطلب (Ghostty يقبله؛ وxfce4-terminal وGNOME
+Terminal وPyCharm لا تقبله).</li>
+<li>اللصق <strong>في Navigator</strong> من برامج أخرى يعمل دائما بمفتاح اللصق الخاص بطرفيتك (Ctrl+Shift+V).</li>
+</ul>
+<p>العقبة أن لصق Navigator قد يلصق حينئذ <em>ما نسخته آخر مرة في Navigator</em>، لا ما نسخته في برنامج آخر بعد ذلك.</p>
+<h2 id="على-خادم-بعيد-عبر-ssh">على خادم بعيد عبر ssh<a class="anchor" href="#%D8%B9%D9%84%D9%89-%D8%AE%D8%A7%D8%AF%D9%85-%D8%A8%D8%B9%D9%8A%D8%AF-%D8%B9%D8%A8%D8%B1-ssh" aria-hidden="true">§</a></h2>
+<p>حين تشغّل Navigator على جهاز آخر عبر ssh، يعمل Navigator <em>هناك</em>، لكن الحافظة التي تريدها على حاسوبك <em>أنت</em>. لا تفيد
+أداة حافظة على الخادم وحدها: لا سطح مكتب على الخادم، فلا مكان يضع فيه <code>xclip</code> هناك النص. توجد ثلاث طرق لسد الفجوة،
+ويمكنك استخدام أكثر من واحدة.</p>
+<p><strong>النسخ واللصق داخل Navigator يعملان دائما</strong>، أيا كان ما تضبطه. حين يتعذر الوصول إلى الحافظة على حاسوبك، يلصق
+Navigator آخر نسخة لديه.</p>
+<h3 id="اللصق-إلى-الداخل-مفتاح-اللصق-في-طرفيتك">اللصق إلى الداخل: مفتاح اللصق في طرفيتك<a class="anchor" href="#%D8%A7%D9%84%D9%84%D8%B5%D9%82-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84-%D9%85%D9%81%D8%AA%D8%A7%D8%AD-%D8%A7%D9%84%D9%84%D8%B5%D9%82-%D9%81%D9%8A-%D8%B7%D8%B1%D9%81%D9%8A%D8%AA%D9%83" aria-hidden="true">§</a></h3>
+<p>يكتب لصق طرفيتك (عادة <strong>Ctrl+Shift+V</strong>، أو من قائمتها) حافظتك المحلية في جلسة ssh. لا يحتاج إلى أي إعداد، وهو
+أسرع طريقة لجلب نص من حاسوبك، إذ لا يلزم أن يعود شيء لجلبه. ولا حاجة إلى مفاتيح اللصق في Navigator إلا للنص الذي
+نسخته داخل Navigator.</p>
+<h3 id="النسخ-إلى-الخارج-طرفيتك-osc-52">النسخ إلى الخارج: طرفيتك (OSC 52)<a class="anchor" href="#%D8%A7%D9%84%D9%86%D8%B3%D8%AE-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC-%D8%B7%D8%B1%D9%81%D9%8A%D8%AA%D9%83-osc-52" aria-hidden="true">§</a></h3>
+<p>يطلب Navigator من طرفيتك المحلية وضع النص المنسوخ في حافظتك، مستخدما ميزة في الطرفيات تسمى OSC 52. ينتقل الطلب عبر
+اتصال ssh كأي مخرجات أخرى، فلا يحتاج إلى شيء على الخادم. ويتوقف نجاحه على طرفيتك <strong>المحلية</strong>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>الطرفية</th>
+<th>النسخ إلى الخارج</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty وWezTerm وfoot</td>
+<td>يعمل</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>يعمل (يجب أن يسمح <code>clipboard_control</code> بـ <code>write-clipboard</code>، كما يفعل افتراضيا)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>يعمل (يجب ألا يكون <code>osc52</code> في <code>[terminal]</code> بقيمة <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal وGNOME Terminal وTilix</td>
+<td>غير مدعوم؛ استخدم توجيه X11 (أدناه)</td>
+</tr>
+<tr>
+<td>PyCharm وطرفيات JetBrains الأخرى</td>
+<td>غير مدعوم</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>لاختبار طرفيتك دون Navigator، شغّل هذا على الخادم ثم الصق على حاسوبك:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>إن وصلت <code>hello</code>، فالنسخ من Navigator يعمل أيضا. وإن لم تصل، فطرفيتك تتجاهل OSC 52.</p>
+<p>يستطيع OSC 52 أيضا <em>قراءة</em> الحافظة، لكن معظم الطرفيات ترفض أو تسألك أولا، فللصق إلى الداخل استخدم مفتاح اللصق في
+الطرفية.</p>
+<h3 id="في-الاتجاهين-توجيه-x11">في الاتجاهين: توجيه X11<a class="anchor" href="#%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AC%D8%A7%D9%87%D9%8A%D9%86-%D8%AA%D9%88%D8%AC%D9%8A%D9%87-x11" aria-hidden="true">§</a></h3>
+<p>يستطيع ssh حمل اتصالات X11 من الخادم عائدا إلى حاسوبك. فيحصل الخادم على <code>DISPLAY</code> يقود إلى سطح مكتبك، وتصل أداة
+الحافظة التي يستخدمها Navigator على الخادم إلى حافظتك <strong>أنت</strong>، للنسخ وللصق، أيا كان ما تدعمه طرفيتك.</p>
+<p>تحتاج إلى:</p>
+<ul>
+<li><strong>على حاسوبك</strong>: خادم X. كل سطح مكتب X11 فيه واحد؛ وعلى Wayland يؤدي XWayland المهمة ويشارك الحافظة مع برامج
+Wayland.</li>
+<li><strong>على الخادم</strong>: <code>xclip</code> (أو <code>xsel</code>) و<code>xauth</code> (<code>sudo apt install xclip xauth</code>، أو <code>sudo dnf install xclip xorg-x11-xauth</code>)، و<code>X11Forwarding yes</code> في <code>/etc/ssh/sshd_config</code>، وهو مضبوط مسبقا في معظم التوزيعات. تحقق منه
+بـ <code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>ثم اتصل بـ <strong><code>-Y</code></strong>:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>في المرة الأولى قد ترى <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>. هذا غير ضار: ينشئ <code>xauth</code> الملف
+ولا تعود الرسالة. للتحقق من أنه يعمل:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>شغّل Navigator من الجلسة نفسها، مع تفعيل <em>استخدام حافظة النظام</em>. لتوجيه X11 في كل مرة تتصل فيها بذلك الخادم، أضف
+هذا إلى <code>~/.ssh/config</code> على حاسوبك:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>أمور ينبغي معرفتها:</p>
+<ul>
+<li><strong>الأمان.</strong> يجعل <code>-Y</code> الخادم موثوقا على جلسة X لديك: يستطيع برنامج عليه، أو أي شخص يملك صلاحيات root هناك، قراءة
+ضغطات مفاتيحك وشاشتك وحافظتك ما دمت متصلا. لا تستخدمه إلا مع خوادم تثق بها. أما <code>-X</code> العادي فيقيّد الخادم، لكن
+التقييد قد يمنع <code>xclip</code> أيضا من قراءة حافظتك، فقد لا يعمل اللصق.</li>
+<li><strong>للصق تأخير قصير.</strong> كل لصق في Navigator يشغّل <code>xclip</code> على الخادم، فيجلب حافظتك عبر الشبكة. بضع مئات من أجزاء
+الثانية أمر عادي عبر الإنترنت. ومفتاح اللصق في طرفيتك يتجنب هذه الرحلة ذهابا وإيابا. وإن استغرق الجلب أكثر من
+ثانيتين، يتخلى Navigator ويلصق آخر نسخة لديه.</li>
+<li><strong>قد تختفي النسخة عند قطع الاتصال.</strong> يظل <code>xclip</code> يقدّم النص المنسوخ من الخادم، فالصقه في مكان ما على حاسوبك قبل
+تسجيل الخروج إن احتجت إليه بعد ذلك.</li>
+</ul>
+<h3 id="في-tmux-أو-screen">في tmux أو screen<a class="anchor" href="#%D9%81%D9%8A-tmux-%D8%A3%D9%88-screen" aria-hidden="true">§</a></h3>
+<p>داخل <strong>tmux</strong>، اسمح لـ tmux بتمرير طلبات النسخ OSC 52 إلى طرفيتك بإضافة هذا إلى <code>~/.tmux.conf</code>:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>يعمل توجيه X11 في tmux ما دامت جلسة tmux قد بدأت من جلسة ssh فيها توجيه. أما الجلسة المنشأة قبل ذلك، أو المعاد
+الارتباط بها من اتصال جديد، فتحتفظ بـ <code>DISPLAY</code> القديم. شغّل هناك <code>export DISPLAY=...</code> بالقيمة الجديدة، أو ابدأ
+Navigator في نافذة tmux جديدة.</p>
+<p>إن طبعت طرفية رموزا مشوشة حين تنسخ، يمكنك إيقاف طريق الطرفية بتشغيل Navigator بالأمر <code>NAVKIT_CLIPBOARD=off nav</code>.</p>
+<h2 id="حل-المشكلات">حل المشكلات<a class="anchor" href="#%D8%AD%D9%84-%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A7%D8%AA" aria-hidden="true">§</a></h2>
+<p><strong>النسخ لا يفعل شيئا، أو النص لا يصل إلى البرامج الأخرى.</strong>
+لا توجد أداة حافظة مثبتة، وطرفيتك تتجاهل طلب Navigator. ثبّت <code>xclip</code> أو <code>wl-clipboard</code> (انظر
+<a href="#%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9%D8%A9">البداية السريعة</a>).</p>
+<p><strong>اللصق يلصق نصا قديما، لا ما نسخته للتو في برنامج آخر.</strong>
+لم يستطع Navigator قراءة حافظة سطح المكتب فاستخدم آخر نسخة لديه. ثبّت أداة حافظة. وفي Ghostty يمكنك أيضا ضبط
+<code>clipboard-read = allow</code>. وحتى ذلك الحين، استخدم مفتاح اللصق في طرفيتك (Ctrl+Shift+V).</p>
+<p><strong>Shift+Ins يلصق شيئا مختلفا عن Ctrl+V.</strong>
+التقطت طرفيتك Shift+Ins ولصقت <em>التحديد الأساسي</em> (آخر نص ظللته في أي مكان) بدلا من الحافظة. في Ghostty، فك ربطه كما
+هو موضح أعلاه. وفي xfce4-terminal وGNOME Terminal، استخدم Ctrl+V.</p>
+<p><strong>مفتاح لا يفعل شيئا على الإطلاق.</strong>
+على الأرجح تحتفظ طرفيتك أو سطح المكتب بذلك المفتاح. من نسخة مصدرية من Navigator يمكنك رؤية ما يصل فعلا:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>اضغط المفتاح. إن لم يُطبع شيء، فالطرفية احتفظت به. اضغط <code>q</code> مرتين للخروج. استخدم مفتاحا آخر من المفاتيح المذكورة
+أعلاه، أو اربط مفتاحك الخاص (القسم التالي).</p>
+<p><strong>عبر ssh، لا يصل النص المنسوخ إلى حاسوبي أبدا.</strong>
+لا سطح مكتب على الخادم، وطرفيتك المحلية تتجاهل OSC 52. استخدم توجيه X11 (<code>ssh -Y</code>)، أو طرفية تدعم OSC 52؛ انظر
+<a href="#%D8%B9%D9%84%D9%89-%D8%AE%D8%A7%D8%AF%D9%85-%D8%A8%D8%B9%D9%8A%D8%AF-%D8%B9%D8%A8%D8%B1-ssh">على خادم بعيد عبر ssh</a>.</p>
+<p><strong>عبر ssh، يستغرق اللصق لحظة.</strong>
+مع توجيه X11، يجلب كل لصق حافظتك عبر الشبكة. استخدم مفتاح اللصق في طرفيتك (Ctrl+Shift+V) للنص القادم من حاسوبك؛
+فهو لا يحتاج إلى تلك الرحلة.</p>
+<p><strong>يعمل في طرفية ولا يعمل في أخرى.</strong>
+هذا متوقع. راجع تلك الطرفية في <a href="#%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A7%D8%AA-%D8%B9%D9%86-%D8%A7%D9%84%D8%B7%D8%B1%D9%81%D9%8A%D8%A7%D8%AA">ملاحظات عن الطرفيات</a>.</p>
+<h2 id="تغيير-المفاتيح">تغيير المفاتيح<a class="anchor" href="#%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%81%D8%A7%D8%AA%D9%8A%D8%AD" aria-hidden="true">§</a></h2>
+<p>كل مفتاح لك أن تغيّره في <strong>خيارات &gt; تهيئة &gt; ربط المفاتيح</strong>، أو في <code>~/.config/navigator/keybindings.ini</code>. يمكن أن
+يكون للأمر عدة مفاتيح، تفصل بينها فواصل:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>لا يمكن أن ينتمي المفتاح إلا إلى أمر واحد في المكان نفسه. لإعطاء Ctrl+C شيئا آخر في المحرر، انزعه من
+<code>clipboard_copy</code> أولا.</p>
+<p>يكتب Navigator الملف بكل قيمه الافتراضية عند أول تشغيل، ويحتفظ بما كُتب فيه. إن كان ملفك أقدم من تغيير في القيم
+الافتراضية، فهو يحتفظ بمفاتيحك القديمة. اختر الأمر في مربع ربط المفاتيح واضغط <strong>افتراضي</strong> لتأخذ المفاتيح الجديدة.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>مساعدة</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>التثبيت</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>السابق</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>التالي</a>
+</footer>
+</body>
+</html>

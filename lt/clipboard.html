@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="lt" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kopijavimas ir įdėjimas Navigator programoje - Navigator</title>
+<meta name="description" content="Kopijuoti ir įdėti terminalo programoje nėra taip paprasta, kaip atrodo. Navigator neturi savo lango, todėl negali tiesiogiai kreiptis į jūsų darbalaukio iškarpinę, kaip tai daro grafinis...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Kopijavimas ir įdėjimas Navigator programoje</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">T</span>urinys</a>
+    <a href="../install/index.html"><span class="hot">Į</span>diegimas</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">K</span>alba</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="clipboard.html" lang="lt" aria-current="true">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Š</span>riftas</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Sistemos lygiaplotis šriftas</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Turinys</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Turinys">
+    <div class="frame">
+      <p class="caption">Turinys</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Navigator pagalba</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Failai ir katalogai</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Skydeliai</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Failų operacijos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Archyvai</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Palyginimas</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Katalogų medžiai</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Kitos vietos nei diskas</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Darbas kaip root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Ryšiai</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Žymelės</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Failų peržiūra ir keitimas</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Peržiūra</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Redaktorius</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Makrokomandos</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Darbas su Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Komandų eilutė ir konsolė</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Navigator paleidimas</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Langai</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Dialogo langai</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Kopijavimas ir įklijavimas</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#greita-prad%C5%BEia">Greita pradžia</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#klavi%C5%A1ai">Klavišai</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#pel%C4%97-ir-pirminis-%C5%BEym%C4%97jimas">Pelė ir pirminis žymėjimas</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#j%C5%ABs%C5%B3-terminalo-%C4%AFd%C4%97jimas">Jūsų terminalo įdėjimas</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#nustatymas-sistemos-i%C5%A1karpin%C4%97">Nustatymas „Sistemos iškarpinė“</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#terminal%C5%B3-pastabos">Terminalų pastabos</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#be-i%C5%A1karpin%C4%97s-programos">Be iškarpinės programos</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#nuotoliniame-serveryje-per-ssh">Nuotoliniame serveryje per ssh</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#trik%C4%8Di%C5%B3-%C5%A1alinimas">Trikčių šalinimas</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#klavi%C5%A1%C5%B3-keitimas">Klavišų keitimas</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Nustatymai</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Klavišai ir spalvos</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="user-menu.html">Vartotojo meniu ir failų susiejimai</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Įrankiai</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="calculator.html">Skaičiuotuvas</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="utilities.html">Įrankiai</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="game.html">Žaidimas</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="help.html">Pagalba apie pagalbą</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="lt" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Kopijavimas ir įdėjimas Navigator programoje</h1>
+<article>
+<p>Kopijuoti ir įdėti terminalo programoje nėra taip paprasta, kaip atrodo. Navigator neturi savo lango, todėl negali
+tiesiogiai kreiptis į jūsų darbalaukio iškarpinę, kaip tai daro grafinis redaktorius. Iškarpinę pasiekti galima dviem
+būdais:</p>
+<ul>
+<li><strong>Maža iškarpinės programa</strong>, įdiegta jūsų kompiuteryje (<code>xclip</code> arba <code>xsel</code> X11 aplinkoje, <code>wl-clipboard</code>
+Wayland aplinkoje). Navigator perduoda tekstą programai, o ši įdeda jį į iškarpinę. Tai patikimas būdas.</li>
+<li><strong>Jūsų terminalas.</strong> Navigator gali paprašyti terminalo įdėti tekstą į iškarpinę arba perskaityti ją atgal.
+Vieni terminalai tai daro, kiti pirma paklausia jūsų, treti prašymą visiškai ignoruoja.</li>
+</ul>
+<p>Be to, terminalai pasilieka kai kuriuos klavišus sau, todėl vienoje terminale kopijuojantis klavišas kitoje gali
+visai nepasiekti Navigator. Šiame vadove aiškinama, kas kur veikia ir kaip viską sutvarkyti, kad tiesiog veiktų.</p>
+<h2 id="greita-pradžia">Greita pradžia<a class="anchor" href="#greita-prad%C5%BEia" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Įdiekite iškarpinės programą.</strong> Išsiaiškinkite, kokio tipo darbalaukio seansą naudojate:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Tada įdiekite jam skirtą programą:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Seansas</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> tinka lygiai taip pat kaip <code>xclip</code>; reikia tik vienos iš jų.</p>
+</li>
+<li>
+<p><strong>Redaktoriuje naudokite Ctrl+C, Ctrl+X ir Ctrl+V.</strong> Jie veikia visuose iki šiol išbandytuose terminaluose.</p>
+</li>
+<li>
+<p><strong>Jei naudojate Ghostty</strong>, įrašykite šias eilutes į <code>~/.config/ghostty/config</code> (arba <code>config.ghostty</code>) ir
+paleiskite Ghostty iš naujo:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>Daugumai žmonių to pakanka. Likusi vadovo dalis yra smulkmenos. Paleidžiate Navigator serveryje per ssh? Žr.
+<a href="#nuotoliniame-serveryje-per-ssh">Nuotoliniame serveryje per ssh</a>.</p>
+<h2 id="klavišai">Klavišai<a class="anchor" href="#klavi%C5%A1ai" aria-hidden="true">§</a></h2>
+<p>Klavišai priklauso nuo to, kur Navigator esate.</p>
+<h3 id="redaktoriuje-f4">Redaktoriuje (F4)<a class="anchor" href="#redaktoriuje-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Veiksmas</th>
+<th>Klavišai</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopijuoti</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins arba Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Iškirpti</td>
+<td><strong>Ctrl+X</strong>, Shift+Del arba Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Įdėti</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins arba Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>Ištrinti pažymėtą bloką jo nekopijuojant</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Visi keturi yra ir meniu <em>Redaguoti</em> viršuje (meniu juostoje, kol aktyvus redaktorius).</p>
+<p>Kopijuoti ir iškirpti galima pažymėtą bloką. Bloką pažymėsite laikydami Shift ir judindami žymeklį arba tempdami
+pelę.</p>
+<p>Klavišų rinkinių yra trys, nes joks vienas rinkinys neveikia visur:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> yra originalūs DOS Navigator klavišai. Kai kurie terminalai Ctrl+Ins ir
+Shift+Ins pasilieka sau (žr. <a href="#terminal%C5%B3-pastabos">Terminalų pastabos</a>).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> yra klavišai, kuriuos naudoja visos kitos programos.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> yra atsarginis rinkinys, jei jūsų terminalas ar darbalaukis pasiima kitus
+du.</li>
+</ul>
+<blockquote>
+<p><strong>Atėjote iš DOS Navigator?</strong> Jo redaktoriuje Ctrl+C, Ctrl+X ir Ctrl+V buvo puslapis žemyn, žymeklis žemyn ir
+įterpimo/perrašymo perjungiklis (WordStar klavišai). Navigator juos naudoja iškarpinei. PgDn, Down ir Ins tuos
+darbus tebeatlieka. Kiti WordStar klavišai (Ctrl+K…, Ctrl+Q…, Ctrl+E, Ctrl+S ir t. t.) pagal numatytuosius
+nustatymus taip pat nepriskirti; norėdami juos susigrąžinti, įkelkite <code>keybindings_wordstar.ini</code> per
+<em>Parinktys &gt; Konfigūracija &gt; Klavišų priskyrimai &gt; Įkelti</em>, o <code>keybindings_dn151.ini</code> grąžina ir DN Ctrl+C/X/V.</p>
+</blockquote>
+<h3 id="dialogų-įvesties-eilutėse-ir-komandų-eilutėje">Dialogų įvesties eilutėse ir komandų eilutėje<a class="anchor" href="#dialog%C5%B3-%C4%AFvesties-eilut%C4%97se-ir-komand%C5%B3-eilut%C4%97je" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Veiksmas</th>
+<th>Klavišai</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopijuoti</td>
+<td>Ctrl+Ins: nukopijuoja pažymėtą tekstą arba visą eilutę, jei nieko nepažymėta. Ctrl+C kopijuoja pažymėtą tekstą.</td>
+</tr>
+<tr>
+<td>Iškirpti</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Įdėti</td>
+<td>Shift+Ins arba Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Norėdami pažymėti eilutėje tekstą, laikykite Shift ir judinkite žymeklį arba tempkite pelę.</p>
+<p>Komandų eilutėje po skydeliais <strong>Ctrl+E ir Ctrl+X naršo komandų istoriją atgal ir pirmyn</strong>, todėl ten Ctrl+X
+neiškerpa.</p>
+<h3 id="konsolėje-ctrlo">Konsolėje (Ctrl+O)<a class="anchor" href="#konsol%C4%97je-ctrlo" aria-hidden="true">§</a></h3>
+<p>Tekstą pažymėkite tempdami pelę arba dukart spustelėkite žodį. Tada:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Veiksmas</th>
+<th>Klavišai</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopijuoti</td>
+<td>Ctrl+Ins arba Ctrl+C, kai neveikia jokia programa</td>
+</tr>
+<tr>
+<td>Įdėti</td>
+<td>Jūsų terminalo įdėjimo klavišas (dažniausiai Ctrl+Shift+V) arba vidurinis pelės mygtukas</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Kai konsolėje veikia programa, Ctrl+C eina tai programai (dažniausiai ją sustabdo), kaip ir tikėtumėtės. Įdedamas
+tekstas taip pat eina veikiančiai programai.</p>
+<h3 id="kiti-kopijavimo-būdai">Kiti kopijavimo būdai<a class="anchor" href="#kiti-kopijavimo-b%C5%ABdai" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Skaičiuotuvas</strong>: mygtukas <em>Kopijuoti</em> (Klasikinis) ir <em>Skaičiuotuvas &gt; Kopijuoti</em> (kiekvienas vaizdas) įdeda
+rezultatą į iškarpinę.</li>
+<li><strong>Ekrano kopijuoklis</strong> (Alt+Shift+Ins): rodyklėmis ir Shift+rodyklėmis perkelkite bei pakeiskite srities dydį, tada
+paspauskite Enter, ir ta ekrano dalis nukopijuojama kaip tekstas -- arba išvilkite sritį pele, ir ji nukopijuojama
+atleidus mygtuką. Esc arba dešinysis spustelėjimas išeina nekopijuojant.</li>
+<li><strong>Stulpelio suma</strong> (Alt+Ins redaktoriuje, kai įjungti vertikalūs blokai): sudeda pažymėtame stulpelyje esančius
+skaičius ir įdeda sumą į iškarpinę.</li>
+</ul>
+<h2 id="pelė-ir-pirminis-žymėjimas">Pelė ir pirminis žymėjimas<a class="anchor" href="#pel%C4%97-ir-pirminis-%C5%BEym%C4%97jimas" aria-hidden="true">§</a></h2>
+<p>Linux sistemoje iš tikrųjų yra dvi iškarpinės:</p>
+<ul>
+<li><strong>iškarpinė</strong>, kurią užpildo kopijavimas ir kurią skaito įdėjimas;</li>
+<li><strong>pirminis žymėjimas</strong> (primary selection), kurį užpildo tiesiog teksto pažymėjimas ir kuris įdedamas vidurinį
+pelės mygtuku.</li>
+</ul>
+<p>Navigator laikosi tos pačios tvarkos. Kai pele pažymite tekstą redaktoriuje, konsolėje ar įvesties eilutėje, jis
+tampa pirminiu žymėjimu, o <strong>vidurinis spustelėjimas</strong> įdeda pirminį žymėjimą. <strong>Dukart spustelėjus</strong> pažymimas
+žodis.</p>
+<p>Kadangi Navigator pati naudoja pelę, paties terminalo pelės žymėjimas jos veikimo metu nepasiekiamas. Norėdami jį
+vis tiek naudoti (pažymėti tekstą terminalo būdu arba pasiekti jo dešiniojo mygtuko meniu), tempdami ar spustelėdami
+<strong>laikykite Shift</strong>. Tai veikia daugumoje terminalų.</p>
+<h2 id="jūsų-terminalo-įdėjimas">Jūsų terminalo įdėjimas<a class="anchor" href="#j%C5%ABs%C5%B3-terminalo-%C4%AFd%C4%97jimas" aria-hidden="true">§</a></h2>
+<p>Jūsų terminalas turi savo įdėjimo klavišą, dažniausiai <strong>Ctrl+Shift+V</strong>, ir meniu punktą „Paste“. Tą įdėjimą atlieka
+pats terminalas: jis „įrašo“ darbalaukio iškarpinės turinį į Navigator tarsi būtumėte jį surinkę klaviatūra. Jis
+veikia nepriklausomai nuo Navigator nustatymų ir nuo to, ar įdiegta iškarpinės programa.</p>
+<p>Todėl įdėti kitoje programoje nukopijuotą tekstą gali puikiai sektis, o kopijuoti <em>iš</em> Navigator -- ne: pirmoji
+kryptis yra terminalo darbas, antroji -- Navigator.</p>
+<h2 id="nustatymas-sistemos-iškarpinė">Nustatymas „Sistemos iškarpinė“<a class="anchor" href="#nustatymas-sistemos-i%C5%A1karpin%C4%97" aria-hidden="true">§</a></h2>
+<p><strong>Parinktys &gt; Konfigūracija &gt; Sistemos sąranka &gt; Sistemos iškarpinė</strong></p>
+<ul>
+<li><strong>Įjungta</strong> (numatytoji): kopijavimas įdeda tekstą į jūsų darbalaukio iškarpinę, todėl kitos programos gali jį
+įdėti, o įdėjimas skaito darbalaukio iškarpinę.</li>
+<li><strong>Išjungta</strong>: Navigator laiko savo privačią iškarpinę, kaip DOS Navigator. Nieko, ką nukopijuojate, neišeina už
+Navigator ribų. Jūsų terminalo įdėjimas (Ctrl+Shift+V) vis tiek atneša tai, ką laiko darbalaukio iškarpinė.</li>
+</ul>
+<p>Navigator visada pasilaiko savo paskutinio nukopijuoto teksto kopiją, kad ir kaip šis nustatymas būtų nustatytas.</p>
+<h2 id="terminalų-pastabos">Terminalų pastabos<a class="anchor" href="#terminal%C5%B3-pastabos" aria-hidden="true">§</a></h2>
+<p>Kai kurie terminalai pasilieka klavišus sau, kol jų nepamato Navigator, ir skiriasi tuo, ar leidžia programai
+naudoti iškarpinę.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminalas</th>
+<th>Pasiima sau</th>
+<th>Leidžia Navigator naudoti iškarpinę</th>
+<th>Ką daryti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Kopijuoti: taip. Įdėti: pirma paklausia jūsų</td>
+<td>Atsieti klavišus (žemiau)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (pakeisti negalima)</td>
+<td>Ne</td>
+<td>Įdiegti iškarpinės programą; naudoti Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm ir kiti JetBrains terminalai</strong></td>
+<td>–</td>
+<td>Ne</td>
+<td>Įdiegti iškarpinės programą</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Pagal numatytuosius nustatymus Ghostty <strong>Ctrl+Ins</strong> naudoja savo žymėjimui kopijuoti, o <strong>Shift+Ins</strong> pirminiam
+žymėjimui įdėti, todėl šie klavišai Navigator nepasiekia. Jis taip pat naudoja Shift+PgUp, Shift+PgDn, Shift+Home ir
+Shift+End slinkčiai, o redaktoriui jų reikia tekstui žymėti. Įrašykite tai į Ghostty konfigūracijos failą ir
+paleiskite Ghostty iš naujo (uždarykite visus langus; nauja kortelė nepakanka):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>Pačiame Ghostty vis tiek galite kopijuoti ir įdėti klavišais Ctrl+Shift+C ir Ctrl+Shift+V.</p>
+<p>Ghostty paprašo leidimo, kol programa gali <em>skaityti</em> iškarpinę. Jei neįdiegta iškarpinės programa, Navigator
+nelaukia jūsų atsakymo ir įdeda savo paskutinę kopiją. Kad Navigator galėtų skaityti iškarpinę nieko nepaklausdama,
+pridėkite:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Norėdami pamatyti, kokius klavišus Ghostty priskiria, paleiskite <code>ghostty +list-keybinds --default</code>.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>Visi šie terminalai sukurti ant tos pačios bibliotekos (VTE), kuri pati tvarko <strong>Ctrl+Ins</strong> (kopijuoti) ir
+<strong>Shift+Ins</strong> (įdėti pirminį žymėjimą). Šių klavišų atiduoti nėra kaip, todėl vietoj jų naudokite <strong>Ctrl+C / Ctrl+X
+/ Ctrl+V</strong> (arba Ctrl+Alt+C / X / V).</p>
+<p>Jie taip pat ignoruoja programos prašymus naudoti iškarpinę, todėl kopijuoti iš Navigator <strong>būtina iškarpinės
+programa</strong>.</p>
+<p><strong>xfce4-terminal</strong> programoje taip pat atverkite <em>Edit &gt; Preferences &gt; Advanced</em> ir įjunkite <strong>Disable all menu
+access keys</strong> bei <strong>Disable menu shortcut key</strong>. Priešingu atveju terminalas atveria savo meniu paspaudus Alt+E,
+Alt+F, Alt+V, Alt+T, Alt+B, Alt+H ir F10, kuriuos naudoja Navigator. Tai nesusiję su iškarpine, bet tai kitas dalykas,
+į kurį atsitrenktumėte.</p>
+<h3 id="pycharm-ir-kitos-jetbrains-ide">PyCharm ir kitos JetBrains IDE<a class="anchor" href="#pycharm-ir-kitos-jetbrains-ide" aria-hidden="true">§</a></h3>
+<p>Įtaisytasis terminalas ignoruoja programos prašymus naudoti iškarpinę, todėl įdiekite iškarpinės programą. Kai
+<em>Sistemos iškarpinė</em> išjungta, kopijuoti ir įdėti Navigator viduje galima ir be jos.</p>
+<h2 id="be-iškarpinės-programos">Be iškarpinės programos<a class="anchor" href="#be-i%C5%A1karpin%C4%97s-programos" aria-hidden="true">§</a></h2>
+<p>Navigator veikia ir neįdiegus iškarpinės programos:</p>
+<ul>
+<li>Kopijavimas ir įdėjimas <strong>Navigator viduje</strong> veikia. Kai darbalaukio iškarpinės perskaityti nepavyksta, Navigator
+įdeda savo paskutinę kopiją. Pirmą kartą taip nutikus, pranešimas pasiūlo įdiegti iškarpinės programą.</li>
+<li>Kopijuoti <strong>iš Navigator</strong> į kitas programas pavyksta tik tada, jei terminalas priima prašymą (Ghostty priima;
+xfce4-terminal, GNOME Terminal ir PyCharm -- ne).</li>
+<li>Įdėti <strong>į Navigator</strong> iš kitų programų visada pavyksta jūsų terminalo įdėjimo klavišu (Ctrl+Shift+V).</li>
+</ul>
+<p>Bėda ta, kad Navigator įdėjimas tuomet gali įdėti tai, ką <em>paskutinį kartą nukopijavote Navigator</em>, o ne tai, ką po to
+nukopijavote kitoje programoje.</p>
+<h2 id="nuotoliniame-serveryje-per-ssh">Nuotoliniame serveryje per ssh<a class="anchor" href="#nuotoliniame-serveryje-per-ssh" aria-hidden="true">§</a></h2>
+<p>Kai Navigator paleidžiate kitame kompiuteryje per ssh, ji veikia <em>ten</em>, bet jums reikalinga iškarpinė yra <em>jūsų</em>
+kompiuteryje. Serverio iškarpinės programa pati vien nepadės: serveris neturi darbalaukio, todėl <code>xclip</code> ten neturi
+kur dėti teksto. Spragai užpildyti yra trys būdai, ir galite naudoti kelis.</p>
+<p><strong>Kopijavimas ir įdėjimas Navigator viduje veikia visada</strong>, ką bebūtumėte nustatę. Kai jūsų kompiuterio iškarpinės
+pasiekti nepavyksta, Navigator įdeda savo paskutinę kopiją.</p>
+<h3 id="įdėjimas-jūsų-terminalo-įdėjimo-klavišas">Įdėjimas: jūsų terminalo įdėjimo klavišas<a class="anchor" href="#%C4%AFd%C4%97jimas-j%C5%ABs%C5%B3-terminalo-%C4%AFd%C4%97jimo-klavi%C5%A1as" aria-hidden="true">§</a></h3>
+<p>Jūsų terminalo įdėjimas (dažniausiai <strong>Ctrl+Shift+V</strong> arba jo meniu) įrašo jūsų vietinę iškarpinę į ssh seansą. Jam
+nereikia jokių nustatymų, ir tai greičiausias būdas atsinešti tekstą iš savo kompiuterio, nes nieko nereikia siųsti
+atgal jam gauti. Navigator įdėjimo klavišų reikia tik tekstui, kurį nukopijavote pačioje Navigator.</p>
+<h3 id="kopijavimas-jūsų-terminalas-osc-52">Kopijavimas: jūsų terminalas (OSC 52)<a class="anchor" href="#kopijavimas-j%C5%ABs%C5%B3-terminalas-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator prašo jūsų vietinio terminalo įdėti nukopijuotą tekstą į jūsų iškarpinę, naudodama terminalo galimybę, vadinamą
+OSC 52. Prašymas keliauja ssh ryšiu kaip bet kuri kita išvestis, todėl serveryje nieko daugiau nereikia. Ar tai
+veiks, priklauso nuo jūsų <strong>vietinio</strong> terminalo:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminalas</th>
+<th>Kopijavimas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Veikia</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Veikia (<code>clipboard_control</code> turi leisti <code>write-clipboard</code>, kaip pagal numatytuosius nustatymus)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Veikia (<code>osc52</code> skiltyje <code>[terminal]</code> negali būti <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>Nepalaikoma; naudokite X11 persiuntimą (žemiau)</td>
+</tr>
+<tr>
+<td>PyCharm ir kiti JetBrains terminalai</td>
+<td>Nepalaikoma</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Norėdami patikrinti savo terminalą be Navigator, paleiskite tai serveryje, tada įdėkite savo kompiuteryje:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>Jei <code>hello</code> atkeliauja, tai kopijavimas iš Navigator taip pat veiks. Jei ne, jūsų terminalas ignoruoja OSC 52.</p>
+<p>OSC 52 gali ir <em>skaityti</em> iškarpinę, bet dauguma terminalų atsisako arba pirma paklausia, todėl įdėjimui naudokite
+terminalo įdėjimo klavišą.</p>
+<h3 id="abi-kryptys-x11-persiuntimas">Abi kryptys: X11 persiuntimas<a class="anchor" href="#abi-kryptys-x11-persiuntimas" aria-hidden="true">§</a></h3>
+<p>ssh gali nešti X11 ryšius iš serverio atgal į jūsų kompiuterį. Tada serveris gauna <code>DISPLAY</code>, vedantį į jūsų
+darbalaukį, ir serveryje esanti Navigator iškarpinės programa pasiekia <strong>jūsų</strong> iškarpinę -- kopijuoti ir įdėti,
+kad ir ką palaikytų jūsų terminalas.</p>
+<p>Jums reikia:</p>
+<ul>
+<li><strong>Jūsų kompiuteryje</strong>: X serverio. Jį turi kiekvienas X11 darbalaukis; Wayland aplinkoje tą darbą atlieka
+XWayland ir dalijasi iškarpine su Wayland programomis.</li>
+<li><strong>Serveryje</strong>: <code>xclip</code> (arba <code>xsel</code>) ir <code>xauth</code> (<code>sudo apt install xclip xauth</code> arba <code>sudo dnf install xclip xorg-x11-xauth</code>), taip pat <code>X11Forwarding yes</code> faile <code>/etc/ssh/sshd_config</code>, kurį daugelis distribucijų jau
+nustato. Patikrinkite komanda <code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>Tada prisijunkite su <strong><code>-Y</code></strong>:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>Pirmą kartą galite pamatyti <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>. Tai nekenkia: <code>xauth</code>
+sukuria failą ir pranešimas daugiau nebepasirodo. Patikrinti, ar veikia:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>Paleiskite Navigator iš to paties seanso, kai <em>Sistemos iškarpinė</em> įjungta. Norėdami kiekvieną kartą jungdamiesi
+prie to serverio persiųsti X11, pridėkite tai į <code>~/.ssh/config</code> savo kompiuteryje:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>Ką verta žinoti:</p>
+<ul>
+<li><strong>Saugumas.</strong> <code>-Y</code> suteikia serveriui pasitikėjimą jūsų X seansu: jame veikianti programa ar bet kas, turintis ten
+root teises, jums prisijungus gali skaityti jūsų klavišų paspaudimus, ekraną ir iškarpinę. Naudokite tik su
+serveriais, kuriais pasitikite. Paprastas <code>-X</code> serverį apriboja, bet apribojimas gali neleisti ir <code>xclip</code> skaityti
+jūsų iškarpinės, todėl įdėjimas gali neveikti.</li>
+<li><strong>Įdėjimas šiek tiek vėluoja.</strong> Kiekvienas Navigator įdėjimas serveryje paleidžia <code>xclip</code>, kuris gauna jūsų
+iškarpinę tinklu. Internete kelių šimtų milisekundžių vėlavimas yra normalus. Jūsų terminalo įdėjimo klavišas
+apeina kelionę tinklu. Jei gavimas trunka ilgiau nei 2 sekundes, Navigator pasiduoda ir įdeda savo paskutinę
+kopiją.</li>
+<li><strong>Nukopijuotas tekstas gali dingti atsijungus.</strong> <code>xclip</code> toliau teikia nukopijuotą tekstą iš serverio, todėl jei
+jo prireiks vėliau, įdėkite jį kur nors savo kompiuteryje, prieš atsijungdami.</li>
+</ul>
+<h3 id="tmux-ar-screen-viduje">tmux ar screen viduje<a class="anchor" href="#tmux-ar-screen-viduje" aria-hidden="true">§</a></h3>
+<p><strong>tmux</strong> viduje leiskite tmux perduoti OSC 52 kopijavimo prašymus jūsų terminalui, pridėdami tai į <code>~/.tmux.conf</code>:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>X11 persiuntimas tmux veikia, jei tmux seansas buvo paleistas iš ssh seanso su persiuntimu. Anksčiau sukurtas arba iš
+naujo prie naujo ryšio prijungtas seansas pasilaiko seną <code>DISPLAY</code>. Ten paleiskite <code>export DISPLAY=...</code> su nauja
+reikšme arba paleiskite Navigator naujame tmux lange.</p>
+<p>Jei terminalas kopijuojant spausdina nesąmones, terminalo kelią galite išjungti paleisdami Navigator su
+<code>NAVKIT_CLIPBOARD=off nav</code>.</p>
+<h2 id="trikčių-šalinimas">Trikčių šalinimas<a class="anchor" href="#trik%C4%8Di%C5%B3-%C5%A1alinimas" aria-hidden="true">§</a></h2>
+<p><strong>Kopijavimas nieko nedaro arba tekstas nepasiekia kitų programų.</strong>
+Neįdiegta iškarpinės programa, o jūsų terminalas ignoruoja Navigator prašymą. Įdiekite <code>xclip</code> arba <code>wl-clipboard</code>
+(žr. <a href="#greita-prad%C5%BEia">Greita pradžia</a>).</p>
+<p><strong>Įdėjimas įdeda seną tekstą, o ne tai, ką ką tik nukopijavau kitoje programoje.</strong>
+Navigator negalėjo perskaityti darbalaukio iškarpinės ir panaudojo savo paskutinę kopiją. Įdiekite iškarpinės
+programą. Ghostty galite nustatyti ir <code>clipboard-read = allow</code>. Kol to nepadarėte, naudokite terminalo įdėjimo klavišą
+(Ctrl+Shift+V).</p>
+<p><strong>Shift+Ins įdeda kitką nei Ctrl+V.</strong>
+Jūsų terminalas pagavo Shift+Ins ir vietoj iškarpinės įdėjo <em>pirminį žymėjimą</em> (paskutinį bet kur paryškintą
+tekstą). Ghostty atsiekite jį, kaip parodyta aukščiau. xfce4-terminal ir GNOME Terminal programose naudokite Ctrl+V.</p>
+<p><strong>Klavišas visai nieko nedaro.</strong>
+Tikriausiai jūsų terminalas ar darbalaukis pasilieka tą klavišą. Iš Navigator šaltinių kopijos galite pamatyti, kas
+iš tikrųjų pasiekia programą:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Paspauskite klavišą. Jei nieko neišspausdinama, terminalas jį pasiliko. Du kartus paspauskite <code>q</code>, kad išeitumėte.
+Naudokite kitą aukščiau išvardytą klavišą arba priskirkite savo (kitas skyrius).</p>
+<p><strong>Per ssh nukopijuotas tekstas nepasiekia mano kompiuterio.</strong>
+Serveris neturi darbalaukio, o jūsų vietinis terminalas ignoruoja OSC 52. Naudokite X11 persiuntimą (<code>ssh -Y</code>) arba
+terminalą, palaikantį OSC 52; žr. <a href="#nuotoliniame-serveryje-per-ssh">Nuotoliniame serveryje per ssh</a>.</p>
+<p><strong>Per ssh įdėjimas užtrunka.</strong>
+Su X11 persiuntimu kiekvienas įdėjimas gauna jūsų iškarpinę tinklu. Tekstui iš savo kompiuterio naudokite savo
+terminalo įdėjimo klavišą (Ctrl+Shift+V); jam šios kelionės nereikia.</p>
+<p><strong>Viename terminale veikia, kitame ne.</strong>
+Taip ir turi būti. Patikrinkite tą terminalą skyriuje <a href="#terminal%C5%B3-pastabos">Terminalų pastabos</a>.</p>
+<h2 id="klavišų-keitimas">Klavišų keitimas<a class="anchor" href="#klavi%C5%A1%C5%B3-keitimas" aria-hidden="true">§</a></h2>
+<p>Kiekvieną klavišą galite pakeisti per <strong>Parinktys &gt; Konfigūracija &gt; Klavišų priskyrimai</strong> arba faile
+<code>~/.config/navigator/keybindings.ini</code>. Komanda gali turėti kelis klavišus, atskirtus kableliais:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>Tame pačiame kontekste klavišas gali priklausyti tik vienai komandai. Norėdami redaktoriuje Ctrl+C priskirti kam nors
+kitam, pirma atimkite jį iš <code>clipboard_copy</code>.</p>
+<p>Navigator pirmą kartą paleista įrašo failą su visomis numatytosiomis reikšmėmis ir toliau laiko tai, kas ten įrašyta.
+Jei jūsų failas senesnis už numatytųjų reikšmių pakeitimą, jis pasilaiko jūsų senus klavišus. Klavišų priskyrimų
+dialoge pasirinkite komandą ir spustelėkite <strong>Numatytasis</strong>, kad gautumėte naujus.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Pagalba</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Įdiegimas</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>Ankstesnis</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Kitas</a>
+</footer>
+</body>
+</html>

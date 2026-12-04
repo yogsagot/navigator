@@ -1,0 +1,647 @@
+<!doctype html>
+<html lang="id" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menyalin dan menempel di Navigator - Navigator</title>
+<meta name="description" content="Menyalin dan menempel di dalam program terminal tidak sesederhana kelihatannya. Navigator tidak memiliki jendela sendiri, sehingga ia tidak dapat berbicara langsung dengan papan klip desktop Anda...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Menyalin dan menempel di Navigator</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">D</span>aftar isi</a>
+    <a href="../install/index.html"><span class="hot">I</span>nstalasi</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">B</span>ahasa</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="clipboard.html" lang="id" aria-current="true">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>on</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Fon monospasi sistem</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Daftar isi</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Daftar isi">
+    <div class="frame">
+      <p class="caption">Daftar isi</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Bantuan Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Berkas dan direktori</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Panel</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Operasi berkas</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Arsip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Membandingkan</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Pohon direktori</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Tempat selain disk</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Bekerja sebagai root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Koneksi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Markah</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Melihat dan mengubah berkas</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Penampil</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Penyunting</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Makro</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Bekerja dengan Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Baris perintah dan konsol</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Menjalankan Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Jendela</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Kotak dialog</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Salin dan tempel</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#mulai-cepat">Mulai cepat</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#tombol">Tombol</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#tetikus-dan-pilihan-primer">Tetikus dan pilihan primer</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#tempel-milik-terminal-anda">Tempel milik terminal Anda</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#pengaturan-pakai-papan-klip-sistem">Pengaturan &quot;Pakai papan klip sistem&quot;</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#catatan-terminal">Catatan terminal</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#tanpa-alat-papan-klip">Tanpa alat papan klip</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#di-server-jarak-jauh-melalui-ssh">Di server jarak jauh melalui ssh</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#pemecahan-masalah">Pemecahan masalah</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#mengubah-tombol">Mengubah tombol</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Pengaturan</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Tombol dan warna</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="user-menu.html">Menu pengguna dan asosiasi berkas</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Alat</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="calculator.html">Kalkulator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="utilities.html">Utilitas</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="game.html">Permainan</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="help.html">Bantuan tentang bantuan</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="id" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Menyalin dan menempel di Navigator</h1>
+<article>
+<p>Menyalin dan menempel di dalam program terminal tidak sesederhana kelihatannya. Navigator tidak memiliki jendela
+sendiri, sehingga ia tidak dapat berbicara langsung dengan papan klip desktop Anda seperti yang dilakukan editor
+grafis. Ada dua cara baginya untuk menjangkau papan klip:</p>
+<ul>
+<li><strong>Alat papan klip kecil</strong> yang terpasang di komputer Anda (<code>xclip</code> atau <code>xsel</code> di X11, <code>wl-clipboard</code> di Wayland).
+Navigator menyerahkan teks kepada alat itu, dan alat itu menaruhnya di papan klip. Inilah cara yang andal.</li>
+<li><strong>Terminal Anda.</strong> Navigator dapat meminta terminal menaruh teks di papan klip, atau membacanya kembali. Sebagian
+terminal melakukannya, sebagian bertanya kepada Anda terlebih dahulu, dan sebagian sama sekali mengabaikan
+permintaan itu.</li>
+</ul>
+<p>Selain itu, terminal menyimpan beberapa tombol untuk dirinya sendiri, sehingga tombol yang menyalin di satu terminal
+mungkin tidak pernah sampai ke Navigator di terminal lain. Panduan ini menjelaskan apa yang berfungsi di mana, dan
+cara menyiapkan semuanya agar langsung berfungsi.</p>
+<h2 id="mulai-cepat">Mulai cepat<a class="anchor" href="#mulai-cepat" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Pasang alat papan klip.</strong> Cari tahu jenis sesi desktop yang Anda jalankan:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Lalu pasang alat yang sesuai:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Sesi</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> berfungsi sama baiknya dengan <code>xclip</code>; Anda hanya memerlukan salah satunya.</p>
+</li>
+<li>
+<p><strong>Di penyunting, gunakan Ctrl+C, Ctrl+X, dan Ctrl+V.</strong> Tombol-tombol ini berfungsi di setiap terminal yang sejauh
+ini telah diuji.</p>
+</li>
+<li>
+<p><strong>Jika Anda memakai Ghostty</strong>, tambahkan baris-baris berikut ke <code>~/.config/ghostty/config</code> (atau <code>config.ghostty</code>)
+lalu mulai ulang Ghostty:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>Hanya itu yang diperlukan kebanyakan orang. Sisa panduan ini adalah rincian di baliknya. Menjalankan Navigator di
+server melalui ssh? Lihat <a href="#di-server-jarak-jauh-melalui-ssh">Di server jarak jauh melalui ssh</a>.</p>
+<h2 id="tombol">Tombol<a class="anchor" href="#tombol" aria-hidden="true">§</a></h2>
+<p>Tombolnya bergantung pada tempat Anda berada di Navigator.</p>
+<h3 id="di-penyunting-f4">Di penyunting (F4)<a class="anchor" href="#di-penyunting-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Untuk</th>
+<th>Tekan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menyalin</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins atau Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Memotong</td>
+<td><strong>Ctrl+X</strong>, Shift+Del atau Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Menempel</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins atau Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>Menghapus blok bertanda tanpa menyalinnya</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Keempatnya juga ada di bagian atas menu <strong>Editor</strong> (di bilah menu selama sebuah penyunting aktif).</p>
+<p>Salin dan Potong bekerja pada blok bertanda. Untuk menandai blok, tahan Shift sambil menggerakkan kursor, atau seret
+dengan tetikus.</p>
+<p>Ada tiga set tombol karena tidak ada satu set pun yang berfungsi di mana saja:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> adalah tombol asli DOS Navigator. Sebagian terminal menyimpan Ctrl+Ins dan
+Shift+Ins untuk dirinya sendiri (lihat <a href="#catatan-terminal">Catatan terminal</a>).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> adalah tombol yang dipakai semua program lain.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> adalah set cadangan, seandainya terminal atau desktop Anda mengambil dua
+set yang lain.</li>
+</ul>
+<blockquote>
+<p><strong>Beralih dari DOS Navigator?</strong> Penyuntingnya memakai Ctrl+C, Ctrl+X, dan Ctrl+V untuk Page Down, kursor turun, dan
+pengalih sisip/timpa (tombol WordStar). Navigator memakainya untuk papan klip. PgDn, Down, dan Ins tetap melakukan
+tugas-tugas itu. Tombol WordStar lainnya (Ctrl+K…, Ctrl+Q…, Ctrl+E, Ctrl+S, dan seterusnya) juga tidak terpasang
+secara bawaan; muat <code>keybindings_wordstar.ini</code> dari Opsi &gt; Konfigurasi &gt; Tombol pintas &gt; Muat untuk
+mendapatkannya kembali, atau <code>keybindings_dn151.ini</code> untuk mendapatkan juga Ctrl+C/X/V milik DN.</p>
+</blockquote>
+<h3 id="di-baris-masukan-kotak-dialog-dan-di-baris-perintah">Di baris masukan kotak dialog dan di baris perintah<a class="anchor" href="#di-baris-masukan-kotak-dialog-dan-di-baris-perintah" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Untuk</th>
+<th>Tekan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menyalin</td>
+<td>Ctrl+Ins: menyalin pilihan, atau seluruh baris jika tidak ada yang dipilih. Ctrl+C menyalin pilihan.</td>
+</tr>
+<tr>
+<td>Memotong</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Menempel</td>
+<td>Shift+Ins atau Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Untuk memilih teks di sebuah baris, tahan Shift dan gerakkan kursor, atau seret dengan tetikus.</p>
+<p>Di baris perintah di bawah panel, <strong>Ctrl+E dan Ctrl+X bergerak mundur dan maju melalui riwayat perintah</strong>, sehingga
+Ctrl+X tidak memotong di sana.</p>
+<h3 id="di-konsol-ctrlo">Di konsol (Ctrl+O)<a class="anchor" href="#di-konsol-ctrlo" aria-hidden="true">§</a></h3>
+<p>Pilih teks dengan menyeret tetikus, atau klik ganda sebuah kata. Lalu:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Untuk</th>
+<th>Tekan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menyalin</td>
+<td>Ctrl+Ins, atau Ctrl+C saat tidak ada program yang berjalan</td>
+</tr>
+<tr>
+<td>Menempel</td>
+<td>Tombol tempel milik terminal Anda (biasanya Ctrl+Shift+V), atau klik tengah</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Saat sebuah program berjalan di konsol, Ctrl+C diteruskan ke program itu (biasanya untuk menghentikannya), seperti
+yang Anda harapkan. Teks yang Anda tempel juga diteruskan ke program yang sedang berjalan.</p>
+<h3 id="cara-lain-untuk-menyalin">Cara lain untuk menyalin<a class="anchor" href="#cara-lain-untuk-menyalin" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Kalkulator</strong>: tombol <em>Salin</em> (Classic) dan <em>Kalkulator &gt; Salin</em> (di setiap tampilan) menaruh hasilnya di papan
+klip.</li>
+<li><strong>Penangkap layar</strong> (Alt+Shift+Ins): pindahkan dan ubah ukuran area dengan tombol panah dan Shift+panah, lalu tekan
+Enter untuk menyalin bagian layar itu sebagai teks -- atau seret area itu dengan tetikus, dan area itu disalin saat
+Anda melepaskannya. Esc atau klik kanan keluar tanpa menyalin.</li>
+<li><strong>Jumlah kolom</strong> (Alt+Ins di penyunting, dengan blok vertikal aktif): menjumlahkan angka-angka di kolom bertanda
+dan menaruh totalnya di papan klip.</li>
+</ul>
+<h2 id="tetikus-dan-pilihan-primer">Tetikus dan pilihan primer<a class="anchor" href="#tetikus-dan-pilihan-primer" aria-hidden="true">§</a></h2>
+<p>Di Linux sebenarnya ada dua papan klip:</p>
+<ul>
+<li><strong>papan klip</strong>, diisi oleh Salin dan dibaca oleh Tempel;</li>
+<li><strong>pilihan primer</strong>, diisi hanya dengan memilih teks dan ditempel dengan tombol tengah tetikus.</li>
+</ul>
+<p>Navigator mengikuti konvensi yang sama. Saat Anda menyeret di atas teks di penyunting, konsol, atau baris masukan,
+teks itu menjadi pilihan primer, dan <strong>klik tengah</strong> menempelkan pilihan primer. <strong>Klik ganda</strong> memilih satu kata.</p>
+<p>Karena Navigator sendiri memakai tetikus, pemilihan teks dengan tetikus milik terminal Anda tidak terjangkau selama
+Navigator berjalan. Untuk tetap memakainya (memilih teks dengan cara terminal, atau membuka menu klik kanannya),
+<strong>tahan Shift</strong> sambil menyeret atau mengklik. Cara ini berfungsi di kebanyakan terminal.</p>
+<h2 id="tempel-milik-terminal-anda">Tempel milik terminal Anda<a class="anchor" href="#tempel-milik-terminal-anda" aria-hidden="true">§</a></h2>
+<p>Terminal Anda memiliki tombol tempel sendiri, biasanya <strong>Ctrl+Shift+V</strong>, dan butir Paste di menunya. Penempelan itu
+dilakukan oleh terminal: terminal mengetikkan isi papan klip desktop ke Navigator seolah-olah Anda yang mengetiknya.
+Cara ini berfungsi apa pun pengaturan Navigator dan baik ada maupun tidak ada alat papan klip yang terpasang.</p>
+<p>Inilah sebabnya menempel teks yang disalin di program lain bisa berfungsi dengan baik sementara menyalin <em>keluar
+dari</em> Navigator tidak: arah pertama adalah tugas terminal, arah kedua tugas Navigator.</p>
+<h2 id="pengaturan-pakai-papan-klip-sistem">Pengaturan &quot;Pakai papan klip sistem&quot;<a class="anchor" href="#pengaturan-pakai-papan-klip-sistem" aria-hidden="true">§</a></h2>
+<p><strong>Opsi &gt; Konfigurasi &gt; Pengaturan Sistem &gt; Pakai papan klip sistem</strong></p>
+<ul>
+<li><strong>Aktif</strong> (bawaan): Salin menaruh teks di papan klip desktop Anda, sehingga program lain dapat menempelnya, dan
+Tempel membaca papan klip desktop.</li>
+<li><strong>Nonaktif</strong>: Navigator menyimpan papan klip pribadinya sendiri, seperti DOS Navigator dulu. Tidak ada yang Anda
+salin yang keluar dari Navigator. Tempel milik terminal Anda (Ctrl+Shift+V) tetap memasukkan apa pun yang ada di
+papan klip desktop.</li>
+</ul>
+<p>Navigator selalu menyimpan salinannya sendiri dari hal terakhir yang Anda salin, bagaimanapun pengaturan ini dipasang.</p>
+<h2 id="catatan-terminal">Catatan terminal<a class="anchor" href="#catatan-terminal" aria-hidden="true">§</a></h2>
+<p>Sebagian terminal menyimpan tombol untuk dirinya sendiri sebelum Navigator sempat menerimanya, dan terminal-terminal
+itu berbeda dalam hal apakah mereka mengizinkan program memakai papan klip.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Diambil untuk dirinya sendiri</th>
+<th>Mengizinkan Navigator memakai papan klip</th>
+<th>Yang perlu dilakukan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Salin: ya. Tempel: bertanya dulu kepada Anda</td>
+<td>Lepaskan ikatan tombol-tombol itu (di bawah)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (tidak dapat diubah)</td>
+<td>Tidak</td>
+<td>Pasang alat papan klip; gunakan Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm dan terminal JetBrains lainnya</strong></td>
+<td>–</td>
+<td>Tidak</td>
+<td>Pasang alat papan klip</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Secara bawaan Ghostty memakai <strong>Ctrl+Ins</strong> untuk menyalin pilihannya sendiri dan <strong>Shift+Ins</strong> untuk menempel
+pilihan primer, sehingga tombol-tombol itu tidak pernah sampai ke Navigator. Ghostty juga memakai Shift+PgUp,
+Shift+PgDn, Shift+Home, dan Shift+End untuk menggulir, padahal penyunting memerlukannya untuk menandai teks.
+Tambahkan ini ke berkas konfigurasi Ghostty lalu mulai ulang Ghostty (tutup setiap jendela; tab baru tidak cukup):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>Anda tetap dapat menyalin dan menempel di Ghostty sendiri dengan Ctrl+Shift+C dan Ctrl+Shift+V.</p>
+<p>Ghostty meminta izin sebelum sebuah program boleh <em>membaca</em> papan klip. Jika Anda tidak memasang alat papan klip,
+Navigator tidak menunggu jawaban Anda dan menempelkan salinan terakhirnya sendiri. Agar Navigator dapat membaca papan
+klip tanpa bertanya, tambahkan:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Untuk melihat tombol mana saja yang diikat Ghostty, jalankan <code>ghostty +list-keybinds --default</code>.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>Terminal-terminal ini semuanya dibangun di atas pustaka yang sama (VTE), yang menangani sendiri <strong>Ctrl+Ins</strong> (salin)
+dan <strong>Shift+Ins</strong> (tempel pilihan primer). Tidak ada pengaturan untuk mengembalikan tombol-tombol ini, jadi gunakan
+<strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> (atau Ctrl+Alt+C / X / V) sebagai gantinya.</p>
+<p>Terminal-terminal ini juga mengabaikan permintaan program untuk memakai papan klip, sehingga <strong>alat papan klip
+wajib ada</strong> untuk menyalin keluar dari Navigator.</p>
+<p>Di <strong>xfce4-terminal</strong>, buka juga <em>Edit &gt; Preferences &gt; Advanced</em> dan aktifkan <strong>Disable all menu access keys</strong> dan
+<strong>Disable menu shortcut key</strong>. Jika tidak, terminal membuka menunya sendiri pada Alt+E, Alt+F, Alt+V, Alt+T, Alt+B,
+Alt+H, dan F10, yang dipakai Navigator. Ini tidak ada hubungannya dengan papan klip, tetapi inilah hal berikutnya yang
+akan Anda temui.</p>
+<h3 id="pycharm-dan-ide-jetbrains-lainnya">PyCharm dan IDE JetBrains lainnya<a class="anchor" href="#pycharm-dan-ide-jetbrains-lainnya" aria-hidden="true">§</a></h3>
+<p>Terminal bawaannya mengabaikan permintaan program untuk memakai papan klip, jadi pasanglah alat papan klip. Dengan
+<em>Pakai papan klip sistem</em> nonaktif, menyalin dan menempel di dalam Navigator berfungsi tanpa alat itu.</p>
+<h2 id="tanpa-alat-papan-klip">Tanpa alat papan klip<a class="anchor" href="#tanpa-alat-papan-klip" aria-hidden="true">§</a></h2>
+<p>Navigator tetap berfungsi tanpa alat papan klip yang terpasang:</p>
+<ul>
+<li>Menyalin dan menempel <strong>di dalam Navigator</strong> berfungsi. Saat papan klip desktop tidak dapat dibaca, Navigator
+menempelkan salinan terakhirnya sendiri. Saat hal ini pertama kali terjadi, sebuah pesan menyarankan pemasangan alat
+papan klip.</li>
+<li>Menyalin <strong>keluar dari Navigator</strong> ke program lain hanya berfungsi jika terminal Anda menerima permintaannya
+(Ghostty menerima; xfce4-terminal, GNOME Terminal, dan PyCharm tidak).</li>
+<li>Menempel <strong>ke dalam Navigator</strong> dari program lain selalu berfungsi dengan tombol tempel milik terminal Anda
+(Ctrl+Shift+V).</li>
+</ul>
+<p>Kelemahannya, Tempel milik Navigator kemudian mungkin menempelkan apa yang <em>terakhir Anda salin di Navigator</em>, bukan
+apa yang Anda salin sesudahnya di program lain.</p>
+<h2 id="di-server-jarak-jauh-melalui-ssh">Di server jarak jauh melalui ssh<a class="anchor" href="#di-server-jarak-jauh-melalui-ssh" aria-hidden="true">§</a></h2>
+<p>Saat Anda menjalankan Navigator di mesin lain melalui ssh, Navigator berjalan <em>di sana</em>, tetapi papan klip yang Anda
+inginkan ada di komputer <em>Anda</em>. Alat papan klip di server tidak dapat membantu dengan sendirinya: server tidak
+memiliki desktop, sehingga <code>xclip</code> di sana tidak punya tempat untuk menaruh teks. Ada tiga cara untuk menjembatani
+celah ini, dan Anda dapat memakai lebih dari satu.</p>
+<p><strong>Menyalin dan menempel di dalam Navigator selalu berfungsi</strong>, apa pun yang Anda siapkan. Saat papan klip di komputer
+Anda tidak terjangkau, Navigator menempelkan salinan terakhirnya sendiri.</p>
+<h3 id="menempel-masuk-tombol-tempel-terminal-anda">Menempel masuk: tombol tempel terminal Anda<a class="anchor" href="#menempel-masuk-tombol-tempel-terminal-anda" aria-hidden="true">§</a></h3>
+<p>Tempel milik terminal Anda (biasanya <strong>Ctrl+Shift+V</strong>, atau menunya) mengetikkan papan klip lokal Anda ke sesi ssh.
+Cara ini tidak memerlukan persiapan apa pun dan merupakan cara tercepat untuk membawa masuk teks dari komputer Anda,
+karena tidak ada yang perlu dikirim balik untuk mengambilnya. Tombol Tempel milik Navigator hanya diperlukan untuk
+teks yang Anda salin di dalam Navigator.</p>
+<h3 id="menyalin-keluar-terminal-anda-osc-52">Menyalin keluar: terminal Anda (OSC 52)<a class="anchor" href="#menyalin-keluar-terminal-anda-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator meminta terminal lokal Anda menaruh teks yang disalin di papan klip Anda, memakai fitur terminal yang
+disebut OSC 52. Permintaan itu berjalan melalui koneksi ssh seperti keluaran lainnya, sehingga tidak memerlukan apa
+pun di server. Apakah cara ini berfungsi bergantung pada terminal <strong>lokal</strong> Anda:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Menyalin keluar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Berfungsi</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Berfungsi (<code>clipboard_control</code> harus mengizinkan <code>write-clipboard</code>, seperti bawaannya)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Berfungsi (<code>osc52</code> di <code>[terminal]</code> tidak boleh <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>Tidak didukung; gunakan penerusan X11 (di bawah)</td>
+</tr>
+<tr>
+<td>PyCharm dan terminal JetBrains lainnya</td>
+<td>Tidak didukung</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Untuk menguji terminal Anda tanpa Navigator, jalankan ini di server lalu tempel di komputer Anda:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>Jika <code>hello</code> sampai, menyalin keluar dari Navigator juga berfungsi. Jika tidak, terminal Anda mengabaikan OSC 52.</p>
+<p>OSC 52 juga dapat <em>membaca</em> papan klip, tetapi kebanyakan terminal menolak atau bertanya dulu kepada Anda, jadi untuk
+menempel masuk, gunakan tombol tempel terminal.</p>
+<h3 id="dua-arah-penerusan-x11">Dua arah: penerusan X11<a class="anchor" href="#dua-arah-penerusan-x11" aria-hidden="true">§</a></h3>
+<p>ssh dapat membawa koneksi X11 dari server kembali ke komputer Anda. Server kemudian mendapatkan <code>DISPLAY</code> yang
+mengarah ke desktop Anda, dan alat papan klip Navigator di server menjangkau papan klip <strong>Anda</strong>, untuk menyalin dan
+untuk menempel, apa pun yang didukung terminal Anda.</p>
+<p>Anda memerlukan:</p>
+<ul>
+<li><strong>Di komputer Anda</strong>: sebuah server X. Setiap desktop X11 memilikinya; di Wayland, XWayland melakukan tugas itu dan
+berbagi papan klip dengan program Wayland.</li>
+<li><strong>Di server</strong>: <code>xclip</code> (atau <code>xsel</code>) dan <code>xauth</code> (<code>sudo apt install xclip xauth</code>, atau <code>sudo dnf install xclip xorg-x11-xauth</code>), serta <code>X11Forwarding yes</code> di <code>/etc/ssh/sshd_config</code>, yang sudah diatur oleh kebanyakan
+distribusi. Periksa dengan <code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>Lalu sambungkan dengan <strong><code>-Y</code></strong>:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>Pada kali pertama, Anda mungkin melihat <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>. Itu tidak
+berbahaya: <code>xauth</code> membuat berkasnya dan pesan itu tidak muncul lagi. Untuk memeriksa bahwa semuanya berfungsi:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>Jalankan Navigator dari sesi yang sama itu, dengan <em>Pakai papan klip sistem</em> aktif. Untuk meneruskan X11 setiap kali
+Anda tersambung ke server itu, tambahkan ini ke <code>~/.ssh/config</code> di komputer Anda:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>Hal-hal yang perlu diketahui:</p>
+<ul>
+<li><strong>Keamanan.</strong> <code>-Y</code> memercayakan sesi X Anda kepada server: sebuah program di sana, atau siapa pun yang memiliki
+akses root di sana, dapat membaca ketukan tombol, layar, dan papan klip Anda selama Anda tersambung. Gunakan hanya
+dengan server yang Anda percayai. <code>-X</code> biasa membatasi server, tetapi pembatasan itu juga dapat menghalangi <code>xclip</code>
+membaca papan klip Anda, sehingga menempel mungkin tidak berfungsi.</li>
+<li><strong>Menempel memiliki sedikit jeda.</strong> Setiap penempelan di Navigator menjalankan <code>xclip</code> di server, yang mengambil
+papan klip Anda melalui jaringan. Beberapa ratus milidetik adalah hal biasa melalui internet. Tombol tempel terminal
+Anda menghindari perjalanan bolak-balik itu. Jika pengambilan memakan waktu lebih dari 2 detik, Navigator menyerah
+dan menempelkan salinan terakhirnya sendiri.</li>
+<li><strong>Salinan dapat hilang saat Anda memutus sambungan.</strong> <code>xclip</code> terus menyajikan teks yang disalin dari server, jadi
+tempelkan di suatu tempat di komputer Anda sebelum keluar jika Anda memerlukannya sesudahnya.</li>
+</ul>
+<h3 id="di-tmux-atau-screen">Di tmux atau screen<a class="anchor" href="#di-tmux-atau-screen" aria-hidden="true">§</a></h3>
+<p>Di dalam <strong>tmux</strong>, izinkan tmux meneruskan permintaan salin OSC 52 ke terminal Anda dengan menambahkan ini ke
+<code>~/.tmux.conf</code>:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>Penerusan X11 berfungsi di tmux selama sesi tmux itu dimulai dari sesi ssh dengan penerusan. Sesi yang dibuat lebih
+awal, atau disambungkan kembali dari koneksi baru, tetap memakai <code>DISPLAY</code> yang lama. Jalankan <code>export DISPLAY=...</code>
+dengan nilai baru di sana, atau jalankan Navigator di jendela tmux baru.</p>
+<p>Jika sebuah terminal mencetak karakter sampah saat Anda menyalin, Anda dapat mematikan jalur lewat terminal dengan
+menjalankan Navigator memakai <code>NAVKIT_CLIPBOARD=off nav</code>.</p>
+<h2 id="pemecahan-masalah">Pemecahan masalah<a class="anchor" href="#pemecahan-masalah" aria-hidden="true">§</a></h2>
+<p><strong>Salin tidak melakukan apa-apa, atau teks tidak sampai di program lain.</strong>
+Tidak ada alat papan klip yang terpasang, dan terminal Anda mengabaikan permintaan Navigator. Pasang <code>xclip</code> atau
+<code>wl-clipboard</code> (lihat <a href="#mulai-cepat">Mulai cepat</a>).</p>
+<p><strong>Tempel menempelkan teks lama, bukan yang baru saja saya salin di program lain.</strong>
+Navigator tidak dapat membaca papan klip desktop dan memakai salinan terakhirnya sendiri. Pasang alat papan klip. Di
+Ghostty Anda juga dapat mengatur <code>clipboard-read = allow</code>. Sampai saat itu, gunakan tombol tempel terminal Anda
+(Ctrl+Shift+V).</p>
+<p><strong>Shift+Ins menempelkan sesuatu yang berbeda dari Ctrl+V.</strong>
+Terminal Anda menangkap Shift+Ins dan menempelkan <em>pilihan primer</em> (teks terakhir yang Anda sorot di mana pun) alih-alih
+papan klip. Di Ghostty, lepaskan ikatannya seperti yang ditunjukkan di atas. Di xfce4-terminal dan GNOME Terminal,
+gunakan Ctrl+V.</p>
+<p><strong>Sebuah tombol sama sekali tidak melakukan apa-apa.</strong>
+Terminal atau desktop Anda kemungkinan menyimpan tombol itu. Dari salinan kode sumber Navigator Anda dapat melihat apa
+yang sebenarnya sampai:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Tekan tombol itu. Jika tidak ada yang tercetak, terminal menyimpannya. Tekan <code>q</code> dua kali untuk keluar. Gunakan
+tombol lain yang tercantum di atas, atau ikat tombol Anda sendiri (bagian berikutnya).</p>
+<p><strong>Melalui ssh, teks yang disalin tidak pernah sampai ke komputer saya.</strong>
+Server tidak memiliki desktop, dan terminal lokal Anda mengabaikan OSC 52. Gunakan penerusan X11 (<code>ssh -Y</code>), atau
+terminal yang mendukung OSC 52; lihat <a href="#di-server-jarak-jauh-melalui-ssh">Di server jarak jauh melalui ssh</a>.</p>
+<p><strong>Melalui ssh, menempel butuh waktu sebentar.</strong>
+Dengan penerusan X11, setiap penempelan mengambil papan klip Anda melalui jaringan. Gunakan tombol tempel terminal
+Anda (Ctrl+Shift+V) untuk teks dari komputer Anda; tombol itu tidak memerlukan perjalanan bolak-balik.</p>
+<p><strong>Berfungsi di satu terminal dan tidak di terminal lain.</strong>
+Itu memang wajar. Periksa terminal tersebut di <a href="#catatan-terminal">Catatan terminal</a>.</p>
+<h2 id="mengubah-tombol">Mengubah tombol<a class="anchor" href="#mengubah-tombol" aria-hidden="true">§</a></h2>
+<p>Setiap tombol dapat Anda ubah di <strong>Opsi &gt; Konfigurasi &gt; Tombol pintas</strong>, atau di
+<code>~/.config/navigator/keybindings.ini</code>. Sebuah perintah dapat memiliki beberapa tombol, dipisahkan dengan koma:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>Sebuah tombol hanya dapat menjadi milik satu perintah di tempat yang sama. Untuk memberikan Ctrl+C kepada hal lain di
+penyunting, cabut dulu tombol itu dari <code>clipboard_copy</code>.</p>
+<p>Navigator menulis berkas itu dengan semua nilai bawaannya saat pertama kali dijalankan, dan mempertahankan apa yang
+tertulis di sana. Jika berkas Anda lebih lama daripada suatu perubahan pada nilai bawaan, berkas itu mempertahankan
+tombol lama Anda. Pilih perintahnya di kotak dialog Tombol pintas lalu tekan <strong>Bawaan</strong> untuk mengambil tombol yang
+baru.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Bantuan</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Instalasi</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>Sebelumnya</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Berikutnya</a>
+</footer>
+</body>
+</html>

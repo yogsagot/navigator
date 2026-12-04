@@ -1,0 +1,644 @@
+<!doctype html>
+<html lang="ca" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copiar i enganxar al Navigator - Navigator</title>
+<meta name="description" content="Copiar i enganxar dins d&#x27;un programa de terminal és menys senzill del que sembla. El Navigator no té finestra pròpia, de manera que no pot parlar directament amb el porta-retalls de l&#x27;escriptori...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Copiar i enganxar al Navigator</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">C</span>ontingut</a>
+    <a href="../install/index.html"><span class="hot">I</span>nstal·lació</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>lengua</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="clipboard.html" lang="ca" aria-current="true">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">T</span>ipus de lletra</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> El tipus de lletra monoespai del sistema</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contingut</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contingut">
+    <div class="frame">
+      <p class="caption">Contingut</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Ajuda del Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Fitxers i directoris</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Plafons</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Operacions amb fitxers</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Arxius</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Comparació</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Arbres de directoris</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Llocs que no són el disc</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Treballar com a root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Connexions</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Marcadors</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Mirar fitxers i canviar-los</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">El visualitzador</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">L&#x27;editor</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Macros</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Treballar amb Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">La línia d&#x27;ordres i la consola</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Iniciar Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Finestres</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Quadres de diàleg</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Copiar i enganxar</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#inici-r%C3%A0pid">Inici ràpid</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#tecles">Tecles</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#el-ratol%C3%AD-i-la-selecci%C3%B3-prim%C3%A0ria">El ratolí i la selecció primària</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#lenganxada-pr%C3%B2pia-del-terminal">L&#x27;enganxada pròpia del terminal</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#el-par%C3%A0metre-usa-el-porta-retalls-del-sistema">El paràmetre «Usa el porta-retalls del sistema»</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#notes-sobre-els-terminals">Notes sobre els terminals</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#sense-una-eina-de-porta-retalls">Sense una eina de porta-retalls</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#en-un-servidor-remot-per-ssh">En un servidor remot per ssh</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#resoluci%C3%B3-de-problemes">Resolució de problemes</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#canviar-les-tecles">Canviar les tecles</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Configuració</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Tecles i colors</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="user-menu.html">El menú d&#x27;usuari i les associacions de fitxers</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Eines</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="calculator.html">La calculadora</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="utilities.html">Utilitats</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="game.html">El joc</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="help.html">Ajuda sobre l&#x27;ajuda</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ca" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Copiar i enganxar al Navigator</h1>
+<article>
+<p>Copiar i enganxar dins d'un programa de terminal és menys senzill del que sembla. El Navigator no té finestra pròpia, de
+manera que no pot parlar directament amb el porta-retalls de l'escriptori com ho fa un editor gràfic. Hi ha dues maneres
+d'arribar-hi:</p>
+<ul>
+<li><strong>Una petita eina de porta-retalls</strong> instal·lada a l'ordinador (<code>xclip</code> o <code>xsel</code> a X11, <code>wl-clipboard</code> a Wayland).
+El Navigator lliura el text a l'eina, i l'eina el posa al porta-retalls. Aquesta és la via fiable.</li>
+<li><strong>El vostre terminal.</strong> El Navigator pot demanar al terminal que posi text al porta-retalls, o que el torni a llegir.
+Alguns terminals ho fan, alguns us ho pregunten abans i alguns ignoren la petició del tot.</li>
+</ul>
+<p>A més, els terminals es reserven algunes tecles, de manera que una tecla que copia en un terminal pot no arribar mai al
+Navigator en un altre. Aquesta guia explica què funciona on, i com configurar les coses perquè tot funcioni sense més.</p>
+<h2 id="inici-ràpid">Inici ràpid<a class="anchor" href="#inici-r%C3%A0pid" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Instal·leu una eina de porta-retalls.</strong> Esbrineu quin tipus de sessió d'escriptori feu servir:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Després instal·leu l'eina corresponent:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Sessió</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> funciona igual que <code>xclip</code>; només us cal una de les dues.</p>
+</li>
+<li>
+<p><strong>A l'editor, feu servir Ctrl+C, Ctrl+X i Ctrl+V.</strong> Funcionen en tots els terminals provats fins ara.</p>
+</li>
+<li>
+<p><strong>Si feu servir Ghostty</strong>, afegiu aquestes línies a <code>~/.config/ghostty/config</code> (o <code>config.ghostty</code>) i reinicieu el
+Ghostty:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>Això és tot el que la majoria de la gent necessita. La resta de la guia és el detall que hi ha al darrere. Executeu el
+Navigator en un servidor per ssh? Vegeu <a href="#en-un-servidor-remot-per-ssh">En un servidor remot per ssh</a>.</p>
+<h2 id="tecles">Tecles<a class="anchor" href="#tecles" aria-hidden="true">§</a></h2>
+<p>Les tecles depenen d'on sou al Navigator.</p>
+<h3 id="a-leditor-f4">A l'editor (F4)<a class="anchor" href="#a-leditor-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Per a</th>
+<th>Premeu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Copiar</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins o Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Retallar</td>
+<td><strong>Ctrl+X</strong>, Shift+Del o Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Enganxar</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins o Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>Suprimir el bloc marcat sense copiar-lo</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Les quatre ordres també són a dalt del menú <strong>Editor</strong> (a la barra de menús mentre hi ha un editor actiu).</p>
+<p>Copiar i Retallar actuen sobre el bloc marcat. Per marcar un bloc, mantingueu premut Shift mentre moveu el cursor, o
+arrossegueu amb el ratolí.</p>
+<p>Hi ha tres jocs de tecles perquè cap joc únic funciona a tot arreu:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> són les tecles originals del DOS Navigator. Alguns terminals es reserven Ctrl+Ins
+i Shift+Ins (vegeu <a href="#notes-sobre-els-terminals">Notes sobre els terminals</a>).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> són les tecles que fan servir tots els altres programes.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> són un joc de reserva, per si el terminal o l'escriptori s'apropien els altres
+dos.</li>
+</ul>
+<blockquote>
+<p><strong>Veniu del DOS Navigator?</strong> El seu editor feia servir Ctrl+C, Ctrl+X i Ctrl+V per a Av Pàg, cursor avall i
+l'alternança entre inserció i sobreescriptura (tecles de WordStar). El Navigator les fa servir per al porta-retalls.
+PgDn, Down i Ins continuen fent aquestes tasques. Les altres tecles de WordStar (Ctrl+K…, Ctrl+Q…, Ctrl+E, Ctrl+S i
+així successivament) tampoc no estan assignades per defecte; carregueu <code>keybindings_wordstar.ini</code> des d'Opcions &gt;
+Configuració &gt; Dreceres de teclat &gt; Carrega per recuperar-les, o <code>keybindings_dn151.ini</code> per tenir també els
+Ctrl+C/X/V del DN.</p>
+</blockquote>
+<h3 id="a-les-línies-dentrada-dels-diàlegs-i-a-la-línia-dordres">A les línies d'entrada dels diàlegs i a la línia d'ordres<a class="anchor" href="#a-les-l%C3%ADnies-dentrada-dels-di%C3%A0legs-i-a-la-l%C3%ADnia-dordres" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Per a</th>
+<th>Premeu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Copiar</td>
+<td>Ctrl+Ins: copia la selecció, o tota la línia si no hi ha res seleccionat. Ctrl+C copia una selecció.</td>
+</tr>
+<tr>
+<td>Retallar</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Enganxar</td>
+<td>Shift+Ins o Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Per seleccionar text en una línia, mantingueu premut Shift i moveu el cursor, o arrossegueu amb el ratolí.</p>
+<p>A la línia d'ordres sota els plafons, <strong>Ctrl+E i Ctrl+X van enrere i endavant per l'historial d'ordres</strong>, de manera que
+Ctrl+X no retalla allà.</p>
+<h3 id="a-la-consola-ctrlo">A la consola (Ctrl+O)<a class="anchor" href="#a-la-consola-ctrlo" aria-hidden="true">§</a></h3>
+<p>Seleccioneu text arrossegant amb el ratolí, o feu doble clic en una paraula. Després:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Per a</th>
+<th>Premeu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Copiar</td>
+<td>Ctrl+Ins, o Ctrl+C quan no hi ha cap programa en execució</td>
+</tr>
+<tr>
+<td>Enganxar</td>
+<td>La tecla d'enganxar del vostre terminal (normalment Ctrl+Shift+V), o un clic del mig</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Quan hi ha un programa en execució a la consola, Ctrl+C va a aquest programa (normalment per aturar-lo), com és d'esperar.
+El text que enganxeu també va al programa en execució.</p>
+<h3 id="altres-maneres-de-copiar">Altres maneres de copiar<a class="anchor" href="#altres-maneres-de-copiar" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Calculadora</strong>: el botó <em>Copia</em> (Classic) i <em>Calculadora &gt; Copia</em> (totes les cares) posen el resultat al porta-retalls.</li>
+<li><strong>Captura de pantalla</strong> (Alt+Shift+Ins): moveu i redimensioneu l'àrea amb les fletxes i Shift+fletxes, i premeu Enter
+per copiar aquesta part de la pantalla com a text -- o arrossegueu l'àrea amb el ratolí, i es copia en deixar anar el
+botó. Esc o un clic dret surt sense copiar.</li>
+<li><strong>Suma de columna</strong> (Alt+Ins a l'editor, amb els blocs verticals activats): suma els números de la columna marcada i
+posa el total al porta-retalls.</li>
+</ul>
+<h2 id="el-ratolí-i-la-selecció-primària">El ratolí i la selecció primària<a class="anchor" href="#el-ratol%C3%AD-i-la-selecci%C3%B3-prim%C3%A0ria" aria-hidden="true">§</a></h2>
+<p>A Linux hi ha realment dos porta-retalls:</p>
+<ul>
+<li>el <strong>porta-retalls</strong>, que s'omple amb Copia i es llegeix amb Enganxa;</li>
+<li>la <strong>selecció primària</strong>, que s'omple només seleccionant text i s'enganxa amb el botó del mig del ratolí.</li>
+</ul>
+<p>El Navigator segueix la mateixa convenció. Quan arrossegueu sobre text a l'editor, a la consola o en una línia d'entrada,
+passa a ser la selecció primària, i un <strong>clic del mig</strong> enganxa la selecció primària. Un <strong>doble clic</strong> selecciona una
+paraula.</p>
+<p>Com que el Navigator fa servir el ratolí per si mateix, la selecció amb ratolí del vostre terminal queda fora d'abast
+mentre el Navigator s'executa. Per fer-la servir igualment (per seleccionar text a la manera del terminal, o per arribar
+al seu menú del botó dret), <strong>mantingueu premut Shift</strong> mentre arrossegueu o feu clic. Això funciona en la majoria de
+terminals.</p>
+<h2 id="lenganxada-pròpia-del-terminal">L'enganxada pròpia del terminal<a class="anchor" href="#lenganxada-pr%C3%B2pia-del-terminal" aria-hidden="true">§</a></h2>
+<p>El vostre terminal té la seva pròpia tecla d'enganxar, normalment <strong>Ctrl+Shift+V</strong>, i un element Enganxa al seu menú.
+Aquesta enganxada la fa el terminal: escriu el porta-retalls de l'escriptori dins del Navigator com si ho haguéssiu
+teclejat. Funciona sigui quina sigui la configuració del Navigator i tant si hi ha una eina de porta-retalls instal·lada
+com si no.</p>
+<p>Per això enganxar text copiat en un altre programa pot funcionar bé mentre que copiar <em>des del</em> Navigator no: la primera
+direcció és feina del terminal, la segona és feina del Navigator.</p>
+<h2 id="el-paràmetre-usa-el-porta-retalls-del-sistema">El paràmetre «Usa el porta-retalls del sistema»<a class="anchor" href="#el-par%C3%A0metre-usa-el-porta-retalls-del-sistema" aria-hidden="true">§</a></h2>
+<p><strong>Opcions &gt; Configuració &gt; Configuració del sistema &gt; Usa el porta-retalls del sistema</strong></p>
+<ul>
+<li><strong>Activat</strong> (per defecte): Copia posa el text al porta-retalls de l'escriptori, de manera que altres programes poden
+enganxar-lo, i Enganxa llegeix el porta-retalls de l'escriptori.</li>
+<li><strong>Desactivat</strong>: el Navigator té un porta-retalls privat propi, com el DOS Navigator. Res del que copieu surt del
+Navigator. L'enganxada pròpia del terminal (Ctrl+Shift+V) continua portant el que tingui el porta-retalls de
+l'escriptori.</li>
+</ul>
+<p>El Navigator conserva sempre la seva pròpia còpia de l'última cosa que heu copiat, tant si això està activat com si no.</p>
+<h2 id="notes-sobre-els-terminals">Notes sobre els terminals<a class="anchor" href="#notes-sobre-els-terminals" aria-hidden="true">§</a></h2>
+<p>Alguns terminals es reserven tecles abans que el Navigator les vegi, i difereixen en si deixen que un programa faci servir
+el porta-retalls.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Es reserva</th>
+<th>Deixa que el Navigator faci servir el porta-retalls</th>
+<th>Què cal fer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Copiar: sí. Enganxar: us ho pregunta abans</td>
+<td>Deslligueu les tecles (vegeu avall)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (no es pot canviar)</td>
+<td>No</td>
+<td>Instal·leu una eina de porta-retalls; feu servir Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm i altres terminals de JetBrains</strong></td>
+<td>–</td>
+<td>No</td>
+<td>Instal·leu una eina de porta-retalls</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Per defecte el Ghostty fa servir <strong>Ctrl+Ins</strong> per copiar la seva pròpia selecció i <strong>Shift+Ins</strong> per enganxar la selecció
+primària, de manera que aquestes tecles no arriben mai al Navigator. També fa servir Shift+PgUp, Shift+PgDn, Shift+Home i
+Shift+End per desplaçar, i l'editor les necessita per marcar text. Afegiu això al fitxer de configuració del Ghostty i
+reinicieu-lo (tanqueu totes les finestres; una pestanya nova no n'hi ha prou):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>Encara podeu copiar i enganxar al Ghostty mateix amb Ctrl+Shift+C i Ctrl+Shift+V.</p>
+<p>El Ghostty demana permís abans que un programa pugui <em>llegir</em> el porta-retalls. Si no teniu cap eina de porta-retalls
+instal·lada, el Navigator no espera la vostra resposta i enganxa la seva pròpia darrera còpia. Per deixar que el Navigator
+llegeixi el porta-retalls sense preguntar, afegiu:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Per veure quines tecles té assignades el Ghostty, executeu <code>ghostty +list-keybinds --default</code>.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>Aquests terminals estan tots construïts sobre la mateixa biblioteca (VTE), que gestiona ella mateixa <strong>Ctrl+Ins</strong> (copiar)
+i <strong>Shift+Ins</strong> (enganxar la selecció primària). No hi ha cap paràmetre per tornar aquestes tecles, de manera que feu
+servir <strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> (o Ctrl+Alt+C / X / V) en lloc seu.</p>
+<p>També ignoren les peticions d'un programa d'usar el porta-retalls, de manera que <strong>cal una eina de porta-retalls</strong> per
+copiar des del Navigator.</p>
+<p>A l'<strong>xfce4-terminal</strong>, obriu també <em>Edit &gt; Preferences &gt; Advanced</em> i activeu <strong>Disable all menu access keys</strong> i
+<strong>Disable menu shortcut key</strong>. Si no, el terminal obre els seus propis menús amb Alt+E, Alt+F, Alt+V, Alt+T, Alt+B, Alt+H
+i F10, que el Navigator fa servir. Això no té res a veure amb el porta-retalls, però és el següent problema amb què us
+trobaríeu.</p>
+<h3 id="pycharm-i-altres-ide-de-jetbrains">PyCharm i altres IDE de JetBrains<a class="anchor" href="#pycharm-i-altres-ide-de-jetbrains" aria-hidden="true">§</a></h3>
+<p>El terminal integrat ignora les peticions d'un programa d'usar el porta-retalls, de manera que instal·leu una eina de
+porta-retalls. Amb <em>Usa el porta-retalls del sistema</em> desactivat, copiar i enganxar dins del Navigator funciona sense
+cap.</p>
+<h2 id="sense-una-eina-de-porta-retalls">Sense una eina de porta-retalls<a class="anchor" href="#sense-una-eina-de-porta-retalls" aria-hidden="true">§</a></h2>
+<p>El Navigator continua funcionant sense cap eina de porta-retalls instal·lada:</p>
+<ul>
+<li>Copiar i enganxar <strong>dins del Navigator</strong> funcionen. Quan no es pot llegir el porta-retalls de l'escriptori, el Navigator
+enganxa la seva pròpia darrera còpia. La primera vegada que passa, un missatge suggereix instal·lar una eina de
+porta-retalls.</li>
+<li>Copiar <strong>des del Navigator</strong> cap a altres programes només funciona si el terminal accepta la petició (el Ghostty ho fa;
+l'xfce4-terminal, el GNOME Terminal i el PyCharm no).</li>
+<li>Enganxar <strong>al Navigator</strong> des d'altres programes sempre funciona amb la tecla d'enganxar del terminal (Ctrl+Shift+V).</li>
+</ul>
+<p>L'inconvenient és que l'Enganxa del Navigator pot enganxar llavors el que <em>vau copiar per últim al Navigator</em>, no el que
+heu copiat en un altre programa després.</p>
+<h2 id="en-un-servidor-remot-per-ssh">En un servidor remot per ssh<a class="anchor" href="#en-un-servidor-remot-per-ssh" aria-hidden="true">§</a></h2>
+<p>Quan executeu el Navigator en una altra màquina per ssh, el Navigator s'executa <em>allà</em>, però el porta-retalls que voleu és
+a <em>el vostre</em> ordinador. Una eina de porta-retalls al servidor no pot ajudar per si sola: el servidor no té escriptori, de
+manera que <code>xclip</code> allà no té on posar el text. Hi ha tres maneres de salvar la distància, i en podeu fer servir més
+d'una.</p>
+<p><strong>Copiar i enganxar dins del Navigator funciona sempre</strong>, sigui quina sigui la configuració. Quan no es pot arribar al
+porta-retalls del vostre ordinador, el Navigator enganxa la seva pròpia darrera còpia.</p>
+<h3 id="enganxar-des-de-fora-la-tecla-denganxar-del-terminal">Enganxar des de fora: la tecla d'enganxar del terminal<a class="anchor" href="#enganxar-des-de-fora-la-tecla-denganxar-del-terminal" aria-hidden="true">§</a></h3>
+<p>L'enganxada pròpia del terminal (normalment <strong>Ctrl+Shift+V</strong>, o el seu menú) escriu el porta-retalls local dins de la
+sessió ssh. No cal cap configuració i és la manera més ràpida de portar text des del vostre ordinador, ja que no cal que
+res viatgi enrere a buscar-lo. Les tecles d'enganxar del Navigator només calen per al text que heu copiat dins del
+Navigator.</p>
+<h3 id="copiar-cap-a-fora-el-terminal-osc-52">Copiar cap a fora: el terminal (OSC 52)<a class="anchor" href="#copiar-cap-a-fora-el-terminal-osc-52" aria-hidden="true">§</a></h3>
+<p>El Navigator demana al terminal local que posi el text copiat al porta-retalls, amb una funció dels terminals anomenada
+OSC 52. La petició viatja per la connexió ssh com qualsevol altra sortida, de manera que no cal res al servidor. Que
+funcioni depèn del vostre terminal <strong>local</strong>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Copiar cap a fora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Funciona</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Funciona (<code>clipboard_control</code> ha de permetre <code>write-clipboard</code>, com fa per defecte)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Funciona (<code>osc52</code> a <code>[terminal]</code> no ha de ser <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>No és compatible; feu servir el reenviament d'X11 (vegeu avall)</td>
+</tr>
+<tr>
+<td>PyCharm i altres terminals de JetBrains</td>
+<td>No és compatible</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Per provar el terminal sense el Navigator, executeu això al servidor i després enganxeu al vostre ordinador:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>Si arriba <code>hello</code>, copiar des del Navigator també funcionarà. Si no, el terminal ignora OSC 52.</p>
+<p>OSC 52 també pot <em>llegir</em> el porta-retalls, però la majoria de terminals ho refusen o us ho pregunten abans, de manera
+que per enganxar des de fora feu servir la tecla d'enganxar del terminal.</p>
+<h3 id="en-tots-dos-sentits-el-reenviament-dx11">En tots dos sentits: el reenviament d'X11<a class="anchor" href="#en-tots-dos-sentits-el-reenviament-dx11" aria-hidden="true">§</a></h3>
+<p>ssh pot portar connexions X11 del servidor de tornada al vostre ordinador. Llavors el servidor obté un <code>DISPLAY</code> que duu
+al vostre escriptori, i l'eina de porta-retalls del Navigator al servidor arriba al <strong>vostre</strong> porta-retalls, per copiar i
+per enganxar, sigui el que sigui que admeti el terminal.</p>
+<p>Us cal:</p>
+<ul>
+<li><strong>Al vostre ordinador</strong>: un servidor X. Qualsevol escriptori X11 en té un; a Wayland, XWayland fa la feina i comparteix
+el porta-retalls amb els programes de Wayland.</li>
+<li><strong>Al servidor</strong>: <code>xclip</code> (o <code>xsel</code>) i <code>xauth</code> (<code>sudo apt install xclip xauth</code>, o <code>sudo dnf install xclip xorg-x11-xauth</code>), i <code>X11Forwarding yes</code> a <code>/etc/ssh/sshd_config</code>, que la majoria de distribucions ja tenen
+establert. Comproveu-ho amb <code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>Després connecteu amb <strong><code>-Y</code></strong>:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>La primera vegada, potser veureu <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>. És innocu: <code>xauth</code> crea el
+fitxer i el missatge no torna. Per comprovar que funciona:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>Inicieu el Navigator des d'aquesta mateixa sessió, amb <em>Usa el porta-retalls del sistema</em> activat. Per reenviar X11 cada
+vegada que connecteu amb aquest servidor, afegiu això a <code>~/.ssh/config</code> al vostre ordinador:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>Coses que cal saber:</p>
+<ul>
+<li><strong>Seguretat.</strong> <code>-Y</code> confia al servidor la vostra sessió X: un programa que hi hagi, o qualsevol amb root allà, pot
+llegir les vostres pulsacions de tecles, la vostra pantalla i el vostre porta-retalls mentre sou connectat. Feu-lo
+servir només amb servidors de confiança. <code>-X</code> simple restringeix el servidor, però la restricció també pot impedir que
+<code>xclip</code> llegeixi el vostre porta-retalls, de manera que és possible que enganxar no funcioni.</li>
+<li><strong>Enganxar té un petit retard.</strong> Cada enganxada del Navigator inicia <code>xclip</code> al servidor, que va a buscar el vostre
+porta-retalls per la xarxa. Uns quants centenars de mil·lisegons és normal per Internet. La tecla d'enganxar del
+terminal evita el viatge d'anada i tornada. Si la recerca triga més de 2 segons, el Navigator es rendeix i enganxa la
+seva pròpia darrera còpia.</li>
+<li><strong>Una còpia pot desaparèixer en desconnectar.</strong> <code>xclip</code> continua servint el text copiat des del servidor, de manera que
+enganxeu-lo en algun lloc del vostre ordinador abans de sortir si el necessiteu després.</li>
+</ul>
+<h3 id="a-tmux-o-screen">A tmux o screen<a class="anchor" href="#a-tmux-o-screen" aria-hidden="true">§</a></h3>
+<p>A <strong>tmux</strong>, deixeu que tmux passi les peticions de còpia OSC 52 al vostre terminal afegint això a <code>~/.tmux.conf</code>:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>El reenviament d'X11 funciona a tmux sempre que la sessió de tmux s'hagi iniciat des d'una sessió ssh amb reenviament. Una
+sessió creada abans, o tornada a connectar des d'una connexió nova, conserva el <code>DISPLAY</code> antic. Executeu-hi <code>export DISPLAY=...</code> amb el valor nou, o inicieu el Navigator en una finestra nova de tmux.</p>
+<p>Si un terminal imprimeix brossa quan copieu, podeu desactivar la via del terminal iniciant el Navigator amb
+<code>NAVKIT_CLIPBOARD=off nav</code>.</p>
+<h2 id="resolució-de-problemes">Resolució de problemes<a class="anchor" href="#resoluci%C3%B3-de-problemes" aria-hidden="true">§</a></h2>
+<p><strong>Copiar no fa res, o el text no arriba als altres programes.</strong>
+No hi ha cap eina de porta-retalls instal·lada, i el terminal ignora la petició del Navigator. Instal·leu <code>xclip</code> o
+<code>wl-clipboard</code> (vegeu <a href="#inici-r%C3%A0pid">Inici ràpid</a>).</p>
+<p><strong>Enganxar enganxa text antic, no el que acabo de copiar en un altre programa.</strong>
+El Navigator no ha pogut llegir el porta-retalls de l'escriptori i ha fet servir la seva pròpia darrera còpia.
+Instal·leu una eina de porta-retalls. Al Ghostty també podeu establir <code>clipboard-read = allow</code>. Fins llavors, feu servir
+la tecla d'enganxar del terminal (Ctrl+Shift+V).</p>
+<p><strong>Shift+Ins enganxa una cosa diferent de Ctrl+V.</strong>
+El terminal ha capturat Shift+Ins i ha enganxat la <em>selecció primària</em> (l'últim text que heu ressaltat a qualsevol lloc)
+en comptes del porta-retalls. Al Ghostty, deslligueu-la com s'ha mostrat. A l'xfce4-terminal i al GNOME Terminal, feu
+servir Ctrl+V.</p>
+<p><strong>Una tecla no fa res en absolut.</strong>
+El terminal o l'escriptori probablement es reserva aquesta tecla. Des d'una còpia de les fonts del Navigator podeu veure
+què arriba realment:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Premeu la tecla. Si no s'imprimeix res, el terminal se l'ha quedada. Premeu <code>q</code> dues vegades per sortir. Feu servir una
+altra de les tecles llistades més amunt, o assigneu-ne una de pròpia (secció següent).</p>
+<p><strong>Per ssh, el text copiat no arriba mai al meu ordinador.</strong>
+El servidor no té escriptori, i el terminal local ignora OSC 52. Feu servir el reenviament d'X11 (<code>ssh -Y</code>), o un terminal
+compatible amb OSC 52; vegeu <a href="#en-un-servidor-remot-per-ssh">En un servidor remot per ssh</a>.</p>
+<p><strong>Per ssh, enganxar triga un moment.</strong>
+Amb el reenviament d'X11, cada enganxada va a buscar el vostre porta-retalls per la xarxa. Feu servir la tecla d'enganxar
+del terminal (Ctrl+Shift+V) per al text del vostre ordinador; no necessita el viatge d'anada i tornada.</p>
+<p><strong>Funciona en un terminal i en un altre no.</strong>
+Això és normal. Comproveu aquest terminal a <a href="#notes-sobre-els-terminals">Notes sobre els terminals</a>.</p>
+<h2 id="canviar-les-tecles">Canviar les tecles<a class="anchor" href="#canviar-les-tecles" aria-hidden="true">§</a></h2>
+<p>Totes les tecles són vostres per canviar-les a <strong>Opcions &gt; Configuració &gt; Dreceres de teclat</strong>, o a
+<code>~/.config/navigator/keybindings.ini</code>. Una ordre pot tenir diverses tecles, separades per comes:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>Una tecla només pot pertànyer a una ordre al mateix lloc. Per donar Ctrl+C a una altra cosa a l'editor, traieu-la primer
+de <code>clipboard_copy</code>.</p>
+<p>El Navigator escriu el fitxer amb tots els valors per defecte la primera vegada que s'inicia, i conserva el que hi ha
+escrit. Si el fitxer és anterior a un canvi dels valors per defecte, conserva les tecles antigues. Trieu l'ordre al
+diàleg Dreceres de teclat i premeu <strong>Predeterm.</strong> per prendre les noves.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Ajuda</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Instal·lació</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>Anterior</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Següent</a>
+</footer>
+</body>
+</html>

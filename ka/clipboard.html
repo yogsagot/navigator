@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="ka" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>კოპირება და ჩასმა Navigator-ში - Navigator</title>
+<meta name="description" content="ტერმინალურ პროგრამაში კოპირება და ჩასმა ისე მარტივი არ არის, როგორც ჩანს. Navigator-ს საკუთარი ფანჯარა არ აქვს, ამიტომ თქვენს სამუშაო მაგიდის ბუფერთან პირდაპირ ვერ მუშაობს, როგორც გრაფიკული...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">კოპირება და ჩასმა Navigator-ში</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">ს</span>არჩევი</a>
+    <a href="../install/index.html"><span class="hot">ი</span>ნსტალაცია</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">ე</span>ნა</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="clipboard.html" lang="ka" aria-current="true">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">შ</span>რიფტი</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> სისტემის მონოსივრცული შრიფტი</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ სარჩევი</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="სარჩევი">
+    <div class="frame">
+      <p class="caption">სარჩევი</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Navigator-ის ცნობარი</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">ფაილები და საქაღალდეები</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">პანელები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">ფაილური ოპერაციები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">არქივები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">შედარება</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">საქაღალდეების ხეები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">დისკის გარეთ მდებარე ადგილები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">მუშაობა root-ად</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">კავშირები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">სანიშნეები</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">ფაილების ნახვა და შეცვლა</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">მნახველი</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">რედაქტორი</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">მაკროები</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">მუშაობა Navigator-თან</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">ბრძანების ხაზი და კონსოლი</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Navigator-ის გაშვება</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">ფანჯრები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">დიალოგური ფანჯრები</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">კოპირება და ჩასმა</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%A1%E1%83%AC%E1%83%A0%E1%83%90%E1%83%A4%E1%83%98-%E1%83%93%E1%83%90%E1%83%AC%E1%83%A7%E1%83%94%E1%83%91%E1%83%90">სწრაფი დაწყება</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%A6%E1%83%98%E1%83%9A%E1%83%90%E1%83%99%E1%83%94%E1%83%91%E1%83%98">ღილაკები</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%97%E1%83%90%E1%83%92%E1%83%A3%E1%83%9C%E1%83%90-%E1%83%93%E1%83%90-%E1%83%9E%E1%83%98%E1%83%A0%E1%83%95%E1%83%94%E1%83%9A%E1%83%90%E1%83%93%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9C%E1%83%98%E1%83%A8%E1%83%95%E1%83%9C%E1%83%90">თაგუნა და პირველადი მონიშვნა</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%97%E1%83%A5%E1%83%95%E1%83%94%E1%83%9C%E1%83%98-%E1%83%A2%E1%83%94%E1%83%A0%E1%83%9B%E1%83%98%E1%83%9C%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1-%E1%83%A1%E1%83%90%E1%83%99%E1%83%A3%E1%83%97%E1%83%90%E1%83%A0%E1%83%98-%E1%83%A9%E1%83%90%E1%83%A1%E1%83%9B%E1%83%90">თქვენი ტერმინალის საკუთარი ჩასმა</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%9E%E1%83%90%E1%83%A0%E1%83%90%E1%83%9B%E1%83%94%E1%83%A2%E1%83%A0%E1%83%98-%E1%83%A1%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9B%E1%83%98%E1%83%A1-%E1%83%91%E1%83%A3%E1%83%A4%E1%83%94%E1%83%A0%E1%83%98">პარამეტრი „სისტემის ბუფერი“</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%A8%E1%83%94%E1%83%9C%E1%83%98%E1%83%A8%E1%83%95%E1%83%9C%E1%83%94%E1%83%91%E1%83%98-%E1%83%A2%E1%83%94%E1%83%A0%E1%83%9B%E1%83%98%E1%83%9C%E1%83%90%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%A8%E1%83%94%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%91">შენიშვნები ტერმინალების შესახებ</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%91%E1%83%A3%E1%83%A4%E1%83%94%E1%83%A0%E1%83%98%E1%83%A1-%E1%83%AE%E1%83%94%E1%83%9A%E1%83%A1%E1%83%90%E1%83%AC%E1%83%A7%E1%83%9D%E1%83%A1-%E1%83%92%E1%83%90%E1%83%A0%E1%83%94%E1%83%A8%E1%83%94">ბუფერის ხელსაწყოს გარეშე</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%93%E1%83%90%E1%83%A8%E1%83%9D%E1%83%A0%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A-%E1%83%A1%E1%83%94%E1%83%A0%E1%83%95%E1%83%94%E1%83%A0%E1%83%96%E1%83%94-ssh-%E1%83%98%E1%83%97">დაშორებულ სერვერზე ssh-ით</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%91%E1%83%9A%E1%83%94%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%AD%E1%83%A0%E1%83%90">პრობლემების გადაჭრა</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#%E1%83%A6%E1%83%98%E1%83%9A%E1%83%90%E1%83%99%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%A8%E1%83%94%E1%83%AA%E1%83%95%E1%83%9A%E1%83%90">ღილაკების შეცვლა</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">პარამეტრები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">ღილაკები და ფერები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="user-menu.html">მომხმარებლის მენიუ და ფაილების ასოციაციები</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">ინსტრუმენტები</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="calculator.html">კალკულატორი</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="utilities.html">უტილიტები</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="game.html">თამაში</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="help.html">ცნობარი ცნობარზე</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ka" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">კოპირება და ჩასმა Navigator-ში</h1>
+<article>
+<p>ტერმინალურ პროგრამაში კოპირება და ჩასმა ისე მარტივი არ არის, როგორც ჩანს. Navigator-ს საკუთარი ფანჯარა არ აქვს,
+ამიტომ თქვენს სამუშაო მაგიდის ბუფერთან პირდაპირ ვერ მუშაობს, როგორც გრაფიკული რედაქტორი. მასთან მისასვლელად ორი გზა
+აქვს:</p>
+<ul>
+<li><strong>პატარა ბუფერის ხელსაწყო</strong>, დაყენებული თქვენს კომპიუტერში (<code>xclip</code> ან <code>xsel</code> X11-ზე, <code>wl-clipboard</code>
+Wayland-ზე). Navigator ტექსტს ხელსაწყოს გადასცემს, ხელსაწყო კი ბუფერში ათავსებს. ეს საიმედო გზაა.</li>
+<li><strong>თქვენი ტერმინალი.</strong> Navigator-ს შეუძლია ტერმინალს სთხოვოს ტექსტის ბუფერში მოთავსება ან უკან წაკითხვა. ზოგი
+ტერმინალი ამას აკეთებს, ზოგი ჯერ გეკითხებათ, ზოგი კი მოთხოვნას სრულიად უგულებელყოფს.</li>
+</ul>
+<p>გარდა ამისა, ტერმინალები ზოგ ღილაკს თავისთვის იტოვებენ, ამიტომ ღილაკი, რომელიც ერთ ტერმინალში აკოპირებს,
+სხვაში შეიძლება Navigator-მდე საერთოდ არ მივიდეს. ეს სახელმძღვანელო განმარტავს, რა სად მუშაობს და როგორ
+მოვაწყოთ ყველაფერი, რომ უპრობლემოდ იმუშაოს.</p>
+<h2 id="სწრაფი-დაწყება">სწრაფი დაწყება<a class="anchor" href="#%E1%83%A1%E1%83%AC%E1%83%A0%E1%83%90%E1%83%A4%E1%83%98-%E1%83%93%E1%83%90%E1%83%AC%E1%83%A7%E1%83%94%E1%83%91%E1%83%90" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>დააყენეთ ბუფერის ხელსაწყო.</strong> გაარკვიეთ, რომელი სახის სამუშაო სესიას იყენებთ:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>შემდეგ დააყენეთ მისთვის განკუთვნილი ხელსაწყო:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>სესია</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> <code>xclip</code>-ის ტოლფასია; საკმარისია ერთ-ერთი.</p>
+</li>
+<li>
+<p><strong>რედაქტორში გამოიყენეთ Ctrl+C, Ctrl+X და Ctrl+V.</strong> ისინი ყველა ამ დრომდე გამოცდილ ტერმინალში მუშაობს.</p>
+</li>
+<li>
+<p><strong>თუ Ghostty-ს იყენებთ</strong>, დაამატეთ ეს ხაზები ფაილში <code>~/.config/ghostty/config</code> (ან <code>config.ghostty</code>) და
+გადატვირთეთ Ghostty:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>უმრავლესობისთვის ესაა ყველაფერი. ამ სახელმძღვანელოს დანარჩენი ნაწილი დეტალებია. Navigator-ს სერვერზე ssh-ით
+ხსნით? იხილეთ <a href="#%E1%83%93%E1%83%90%E1%83%A8%E1%83%9D%E1%83%A0%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A-%E1%83%A1%E1%83%94%E1%83%A0%E1%83%95%E1%83%94%E1%83%A0%E1%83%96%E1%83%94-ssh-%E1%83%98%E1%83%97">დაშორებულ სერვერზე ssh-ით</a>.</p>
+<h2 id="ღილაკები">ღილაკები<a class="anchor" href="#%E1%83%A6%E1%83%98%E1%83%9A%E1%83%90%E1%83%99%E1%83%94%E1%83%91%E1%83%98" aria-hidden="true">§</a></h2>
+<p>ღილაკები იმაზეა დამოკიდებული, Navigator-ის რომელ ნაწილში იმყოფებით.</p>
+<h3 id="რედაქტორში-f4">რედაქტორში (F4)<a class="anchor" href="#%E1%83%A0%E1%83%94%E1%83%93%E1%83%90%E1%83%A5%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%A8%E1%83%98-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>მოქმედება</th>
+<th>ღილაკი</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>კოპირება</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins ან Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>ამოჭრა</td>
+<td><strong>Ctrl+X</strong>, Shift+Del ან Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>ჩასმა</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins ან Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>მონიშნული ბლოკის წაშლა კოპირების გარეშე</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>ოთხივე ასევე მენიუს <em>რედაქტორი</em> თავშია (მენიუს ზოლზე, სანამ რედაქტორი აქტიურია).</p>
+<p>კოპირება და ამოჭრა მონიშნულ ბლოკზე მუშაობს. ბლოკის მოსანიშნად კურსორის გადაადგილებისას დააჭირეთ Shift-ს ან
+გადაათრიეთ თაგუნა.</p>
+<p>ღილაკების სამი კრებულია, რადგან არც ერთი არ მუშაობს ყველგან:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> DOS Navigator-ის ორიგინალური ღილაკებია. ზოგი ტერმინალი Ctrl+Ins-სა და
+Shift+Ins-ს თავისთვის იტოვებს (იხილეთ <a href="#%E1%83%A8%E1%83%94%E1%83%9C%E1%83%98%E1%83%A8%E1%83%95%E1%83%9C%E1%83%94%E1%83%91%E1%83%98-%E1%83%A2%E1%83%94%E1%83%A0%E1%83%9B%E1%83%98%E1%83%9C%E1%83%90%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%A8%E1%83%94%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%91">შენიშვნები ტერმინალების შესახებ</a>).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> ის ღილაკებია, რომლებსაც ყველა სხვა პროგრამა იყენებს.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> სათადარიგო კრებულია იმ შემთხვევისთვის, თუ თქვენი ტერმინალი ან სამუშაო
+მაგიდა დანარჩენ ორს იკავებს.</li>
+</ul>
+<blockquote>
+<p><strong>DOS Navigator-იდან მოდიხართ?</strong> მის რედაქტორში Ctrl+C, Ctrl+X და Ctrl+V ნიშნავდა შესაბამისად გვერდი ქვემოთ,
+კურსორი ქვემოთ და ჩასმა/გადაწერის გადამრთველს (WordStar-ის ღილაკები). Navigator მათ ბუფერისთვის იყენებს.
+PgDn, Down და Ins ისევ იმავეს აკეთებს. WordStar-ის დანარჩენი ღილაკებიც (Ctrl+K…, Ctrl+Q…, Ctrl+E, Ctrl+S და
+სხვა) ნაგულისხმევად მიბმული არ არის; დასაბრუნებლად ჩატვირთეთ <code>keybindings_wordstar.ini</code> პუნქტებით <em>ოფციები &gt;
+კონფიგურაცია &gt; ღილაკების მინიჭება &gt; ჩატვირთვა</em>, ხოლო DN-ის Ctrl+C/X/V-ის დასაბრუნებლად <code>keybindings_dn151.ini</code>.</p>
+</blockquote>
+<h3 id="დიალოგების-შეყვანის-ხაზებში-და-ბრძანების-ხაზზე">დიალოგების შეყვანის ხაზებში და ბრძანების ხაზზე<a class="anchor" href="#%E1%83%93%E1%83%98%E1%83%90%E1%83%9A%E1%83%9D%E1%83%92%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%A8%E1%83%94%E1%83%A7%E1%83%95%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1-%E1%83%AE%E1%83%90%E1%83%96%E1%83%94%E1%83%91%E1%83%A8%E1%83%98-%E1%83%93%E1%83%90-%E1%83%91%E1%83%A0%E1%83%AB%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%AE%E1%83%90%E1%83%96%E1%83%96%E1%83%94" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>მოქმედება</th>
+<th>ღილაკი</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>კოპირება</td>
+<td>Ctrl+Ins: აკოპირებს მონიშნულს, ან მთელ ხაზს, თუ არაფერია მონიშნული. Ctrl+C მონიშნულს აკოპირებს.</td>
+</tr>
+<tr>
+<td>ამოჭრა</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>ჩასმა</td>
+<td>Shift+Ins ან Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>ხაზში ტექსტის მოსანიშნად კურსორის გადაადგილებისას დააჭირეთ Shift-ს ან გადაათრიეთ თაგუნა.</p>
+<p>პანელების ქვემოთ მდებარე ბრძანების ხაზზე <strong>Ctrl+E და Ctrl+X ბრძანებების ისტორიაში უკან და წინ მოძრაობს</strong>, ამიტომ
+იქ Ctrl+X არ ამოჭრის.</p>
+<h3 id="კონსოლში-ctrlo">კონსოლში (Ctrl+O)<a class="anchor" href="#%E1%83%99%E1%83%9D%E1%83%9C%E1%83%A1%E1%83%9D%E1%83%9A%E1%83%A8%E1%83%98-ctrlo" aria-hidden="true">§</a></h3>
+<p>მონიშნეთ ტექსტი თაგუნის გადათრევით, ან ორჯერ დააწკაპუნეთ სიტყვაზე. შემდეგ:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>მოქმედება</th>
+<th>ღილაკი</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>კოპირება</td>
+<td>Ctrl+Ins, ან Ctrl+C, როცა არც ერთი პროგრამა არ მუშაობს</td>
+</tr>
+<tr>
+<td>ჩასმა</td>
+<td>თქვენი ტერმინალის საკუთარი ჩასმის ღილაკი (ჩვეულებრივ Ctrl+Shift+V) ან შუა დაწკაპუნება</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>როცა კონსოლში პროგრამა მუშაობს, Ctrl+C ამ პროგრამას გადაეცემა (ჩვეულებრივ მის გასაჩერებლად), როგორც მოელით. ჩასმული
+ტექსტიც გაშვებულ პროგრამას გადაეცემა.</p>
+<h3 id="კოპირების-სხვა-გზები">კოპირების სხვა გზები<a class="anchor" href="#%E1%83%99%E1%83%9D%E1%83%9E%E1%83%98%E1%83%A0%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%A1%E1%83%AE%E1%83%95%E1%83%90-%E1%83%92%E1%83%96%E1%83%94%E1%83%91%E1%83%98" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>კალკულატორი</strong>: ღილაკი <em>ასლი</em> (Classic) და <em>კალკულატორი &gt; ასლი</em> (ყველა სახე) შედეგს ბუფერში ათავსებს.</li>
+<li><strong>ეკრანის გადამღები</strong> (Alt+Shift+Ins): ისრებითა და Shift+ისრებით გადაიტანეთ და შეცვალეთ არეს ზომა, შემდეგ
+დააჭირეთ Enter-ს, რომ ეკრანის ეს ნაწილი ტექსტად დაკოპირდეს -- ან თაგუნით გამოსახეთ არე და ის თაგუნის
+აშვებისას დაკოპირდება. Esc ან მარჯვენა დაწკაპუნება კოპირების გარეშე გამოდის.</li>
+<li><strong>სვეტის ჯამი</strong> (Alt+Ins რედაქტორში, ვერტიკალური ბლოკების ჩართვისას): აჯამებს მონიშნულ სვეტში რიცხვებს და
+ჯამს ბუფერში ათავსებს.</li>
+</ul>
+<h2 id="თაგუნა-და-პირველადი-მონიშვნა">თაგუნა და პირველადი მონიშვნა<a class="anchor" href="#%E1%83%97%E1%83%90%E1%83%92%E1%83%A3%E1%83%9C%E1%83%90-%E1%83%93%E1%83%90-%E1%83%9E%E1%83%98%E1%83%A0%E1%83%95%E1%83%94%E1%83%9A%E1%83%90%E1%83%93%E1%83%98-%E1%83%9B%E1%83%9D%E1%83%9C%E1%83%98%E1%83%A8%E1%83%95%E1%83%9C%E1%83%90" aria-hidden="true">§</a></h2>
+<p>Linux-ზე სინამდვილეში ორი ბუფერია:</p>
+<ul>
+<li><strong>ბუფერი</strong>, რომელსაც კოპირება ავსებს და ჩასმა კითხულობს;</li>
+<li><strong>პირველადი მონიშვნა</strong>, რომელიც ტექსტის უბრალოდ მონიშვნით ივსება და თაგუნის შუა ღილაკით ჩაისმება.</li>
+</ul>
+<p>Navigator ამავე წესს მისდევს. როცა რედაქტორში, კონსოლში ან შეყვანის ხაზში ტექსტს გადათრევით მონიშნავთ, ის
+პირველად მონიშვნად იქცევა, <strong>შუა დაწკაპუნება</strong> კი პირველად მონიშვნას ჩასვამს. <strong>ორმაგი დაწკაპუნება</strong> სიტყვას
+მონიშნავს.</p>
+<p>რადგან Navigator თაგუნას თავად იყენებს, ტერმინალის საკუთარი თაგუნით მონიშვნა მისი მუშაობისას მიუწვდომელია. რომ
+მაინც გამოიყენოთ (ტექსტის ტერმინალის წესით მოსანიშნად ან მისი მარჯვენა ღილაკის მენიუს გასახსნელად), გადათრევისას
+ან დაწკაპუნებისას <strong>დააჭირეთ Shift-ს</strong>. უმეტეს ტერმინალში ეს მუშაობს.</p>
+<h2 id="თქვენი-ტერმინალის-საკუთარი-ჩასმა">თქვენი ტერმინალის საკუთარი ჩასმა<a class="anchor" href="#%E1%83%97%E1%83%A5%E1%83%95%E1%83%94%E1%83%9C%E1%83%98-%E1%83%A2%E1%83%94%E1%83%A0%E1%83%9B%E1%83%98%E1%83%9C%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1-%E1%83%A1%E1%83%90%E1%83%99%E1%83%A3%E1%83%97%E1%83%90%E1%83%A0%E1%83%98-%E1%83%A9%E1%83%90%E1%83%A1%E1%83%9B%E1%83%90" aria-hidden="true">§</a></h2>
+<p>თქვენს ტერმინალს აქვს საკუთარი ჩასმის ღილაკი, ჩვეულებრივ <strong>Ctrl+Shift+V</strong>, და მენიუს პუნქტი Paste. ამ ჩასმას
+ტერმინალი ასრულებს: ის სამუშაო მაგიდის ბუფერს Navigator-ში ისე აკრებს, თითქოს თქვენ აკრიფეთ. ის მუშაობს
+Navigator-ის პარამეტრების მიუხედავად და იმის მიუხედავად, დაყენებულია თუ არა ბუფერის ხელსაწყო.</p>
+<p>ამიტომ შეიძლება სხვა პროგრამაში დაკოპირებული ტექსტის ჩასმა კარგად მუშაობდეს, Navigator-იდან <em>გარეთ</em> კოპირება კი
+-- არა: პირველი მიმართულება ტერმინალის საქმეა, მეორე -- Navigator-ის.</p>
+<h2 id="პარამეტრი-სისტემის-ბუფერი">პარამეტრი „სისტემის ბუფერი“<a class="anchor" href="#%E1%83%9E%E1%83%90%E1%83%A0%E1%83%90%E1%83%9B%E1%83%94%E1%83%A2%E1%83%A0%E1%83%98-%E1%83%A1%E1%83%98%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9B%E1%83%98%E1%83%A1-%E1%83%91%E1%83%A3%E1%83%A4%E1%83%94%E1%83%A0%E1%83%98" aria-hidden="true">§</a></h2>
+<p><strong>ოფციები &gt; კონფიგურაცია &gt; სისტემის პარამეტრები &gt; სისტემის ბუფერი</strong></p>
+<ul>
+<li><strong>ჩართული</strong> (ნაგულისხმევი): კოპირება ტექსტს თქვენი სამუშაო მაგიდის ბუფერში ათავსებს, ასე რომ სხვა პროგრამებსაც
+შეუძლიათ მისი ჩასმა, ჩასმა კი სამუშაო მაგიდის ბუფერს კითხულობს.</li>
+<li><strong>გამორთული</strong>: Navigator საკუთარ, პირად ბუფერს ინახავს, როგორც DOS Navigator. რასაც აკოპირებთ, Navigator-ს არ
+ტოვებს. თქვენი ტერმინალის საკუთარი ჩასმა (Ctrl+Shift+V) ისევ შემოიტანს იმას, რაც სამუშაო მაგიდის ბუფერშია.</li>
+</ul>
+<p>Navigator ბოლოს დაკოპირებულის საკუთარ ასლს ყოველთვის ინახავს, ამ პარამეტრის მიუხედავად.</p>
+<h2 id="შენიშვნები-ტერმინალების-შესახებ">შენიშვნები ტერმინალების შესახებ<a class="anchor" href="#%E1%83%A8%E1%83%94%E1%83%9C%E1%83%98%E1%83%A8%E1%83%95%E1%83%9C%E1%83%94%E1%83%91%E1%83%98-%E1%83%A2%E1%83%94%E1%83%A0%E1%83%9B%E1%83%98%E1%83%9C%E1%83%90%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%A8%E1%83%94%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%91" aria-hidden="true">§</a></h2>
+<p>ზოგი ტერმინალი ღილაკებს თავისთვის იტოვებს, სანამ Navigator მათ დაინახავდეს, და განსხვავდებიან იმითაც, პროგრამას
+ბუფერის გამოყენების უფლებას აძლევენ თუ არა.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>ტერმინალი</th>
+<th>რას იტოვებს თავისთვის</th>
+<th>აძლევს თუ არა Navigator-ს ბუფერის გამოყენებას</th>
+<th>რა ვქნათ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>კოპირება: დიახ. ჩასმა: ჯერ გეკითხებათ</td>
+<td>მოხსენით ღილაკების მიბმა (ქვემოთ)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (ვერ იცვლება)</td>
+<td>არა</td>
+<td>დააყენეთ ბუფერის ხელსაწყო; გამოიყენეთ Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm და სხვა JetBrains-ის ტერმინალები</strong></td>
+<td>–</td>
+<td>არა</td>
+<td>დააყენეთ ბუფერის ხელსაწყო</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>ნაგულისხმევად Ghostty <strong>Ctrl+Ins</strong>-ს საკუთარი მონიშვნის დასაკოპირებლად იყენებს, <strong>Shift+Ins</strong>-ს კი პირველადი
+მონიშვნის ჩასასმელად, ამიტომ ეს ღილაკები Navigator-მდე არ აღწევს. გადასახვევად ის ასევე იყენებს Shift+PgUp-ს,
+Shift+PgDn-ს, Shift+Home-სა და Shift+End-ს, რომლებიც რედაქტორს ტექსტის მოსანიშნად სჭირდება. დაამატეთ ეს Ghostty-ის
+კონფიგურაციის ფაილში და გადატვირთეთ Ghostty (დახურეთ ყველა ფანჯარა; ახალი ჩანართი საკმარისი არ არის):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>თვით Ghostty-ში კოპირება და ჩასმა მაინც შეგიძლიათ Ctrl+Shift+C-თი და Ctrl+Shift+V-ით.</p>
+<p>Ghostty უფლებას გეკითხებათ, სანამ პროგრამას ბუფერის <em>წაკითხვის</em> საშუალებას მისცემს. თუ ბუფერის ხელსაწყო დაყენებული
+არ გაქვთ, Navigator თქვენს პასუხს არ ელოდება და მის მაგივრად ბოლო საკუთარ ასლს ჩასვამს. რომ Navigator-მა ბუფერი
+კითხვის გარეშე წაიკითხოს, დაამატეთ:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>რომელ ღილაკებს აქვს Ghostty მიბმული, იხილავთ ბრძანებით <code>ghostty +list-keybinds --default</code>.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>ეს ტერმინალები ყველა ერთ ბიბლიოთეკაზეა აგებული (VTE), რომელიც <strong>Ctrl+Ins</strong>-ს (კოპირება) და <strong>Shift+Ins</strong>-ს
+(პირველადი მონიშვნის ჩასმა) თავად ამუშავებს. ამ ღილაკების დასაბრუნებელი პარამეტრი არ არსებობს, ამიტომ გამოიყენეთ
+<strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> (ან Ctrl+Alt+C / X / V).</p>
+<p>ისინი ასევე უგულებელყოფენ პროგრამის მოთხოვნას ბუფერის გამოყენებაზე, ამიტომ Navigator-იდან გარეთ კოპირებისთვის
+<strong>ბუფერის ხელსაწყო აუცილებელია</strong>.</p>
+<p><strong>xfce4-terminal</strong>-ში ასევე გახსენით <em>Edit &gt; Preferences &gt; Advanced</em> და ჩართეთ <strong>Disable all menu access keys</strong> და
+<strong>Disable menu shortcut key</strong>. თორემ ტერმინალი საკუთარ მენიუებს გახსნის Alt+E-ზე, Alt+F-ზე, Alt+V-ზე, Alt+T-ზე,
+Alt+B-ზე, Alt+H-სა და F10-ზე, რომლებსაც Navigator იყენებს. ამას ბუფერთან კავშირი არ აქვს, მაგრამ ეს შემდეგი
+რამაა, რაც შეგხვდებათ.</p>
+<h3 id="pycharm-და-სხვა-jetbrains-ის-ide-ები">PyCharm და სხვა JetBrains-ის IDE-ები<a class="anchor" href="#pycharm-%E1%83%93%E1%83%90-%E1%83%A1%E1%83%AE%E1%83%95%E1%83%90-jetbrains-%E1%83%98%E1%83%A1-ide-%E1%83%94%E1%83%91%E1%83%98" aria-hidden="true">§</a></h3>
+<p>ჩაშენებული ტერმინალი პროგრამის მოთხოვნებს ბუფერის გამოყენებაზე უგულებელყოფს, ამიტომ დააყენეთ ბუფერის ხელსაწყო.
+როცა <em>სისტემის ბუფერი</em> გამორთულია, კოპირება და ჩასმა Navigator-ის შიგნით მის გარეშეც მუშაობს.</p>
+<h2 id="ბუფერის-ხელსაწყოს-გარეშე">ბუფერის ხელსაწყოს გარეშე<a class="anchor" href="#%E1%83%91%E1%83%A3%E1%83%A4%E1%83%94%E1%83%A0%E1%83%98%E1%83%A1-%E1%83%AE%E1%83%94%E1%83%9A%E1%83%A1%E1%83%90%E1%83%AC%E1%83%A7%E1%83%9D%E1%83%A1-%E1%83%92%E1%83%90%E1%83%A0%E1%83%94%E1%83%A8%E1%83%94" aria-hidden="true">§</a></h2>
+<p>Navigator ბუფერის ხელსაწყოს გარეშეც მუშაობს:</p>
+<ul>
+<li>კოპირება და ჩასმა <strong>Navigator-ის შიგნით</strong> მუშაობს. როცა სამუშაო მაგიდის ბუფერის წაკითხვა შეუძლებელია,
+Navigator ბოლო საკუთარ ასლს ჩასვამს. პირველად ამის მოხდენისას შეტყობინება ბუფერის ხელსაწყოს დაყენებას გირჩევთ.</li>
+<li><strong>Navigator-იდან</strong> სხვა პროგრამებში კოპირება მხოლოდ მაშინ მუშაობს, თუ თქვენი ტერმინალი მოთხოვნას მიიღებს
+(Ghostty იღებს; xfce4-terminal, GNOME Terminal და PyCharm -- არა).</li>
+<li>სხვა პროგრამებიდან <strong>Navigator-ში</strong> ჩასმა ყოველთვის მუშაობს თქვენი ტერმინალის საკუთარი ჩასმის ღილაკით
+(Ctrl+Shift+V).</li>
+</ul>
+<p>ხრიკი ისაა, რომ Navigator-ის ჩასმამ შეიძლება მაშინ ჩასვას ის, რაც <em>ბოლოს Navigator-ში დააკოპირეთ</em>, და არა ის,
+რაც მას შემდეგ სხვა პროგრამაში დააკოპირეთ.</p>
+<h2 id="დაშორებულ-სერვერზე-ssh-ით">დაშორებულ სერვერზე ssh-ით<a class="anchor" href="#%E1%83%93%E1%83%90%E1%83%A8%E1%83%9D%E1%83%A0%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A-%E1%83%A1%E1%83%94%E1%83%A0%E1%83%95%E1%83%94%E1%83%A0%E1%83%96%E1%83%94-ssh-%E1%83%98%E1%83%97" aria-hidden="true">§</a></h2>
+<p>როცა Navigator-ს სხვა მანქანაზე ssh-ით უშვებთ, ის <em>იქ</em> მუშაობს, საჭირო ბუფერი კი <em>თქვენს</em> კომპიუტერშია. სერვერზე
+დაყენებული ბუფერის ხელსაწყო თავისით ვერ გიშველით: სერვერს სამუშაო მაგიდა არ აქვს, ამიტომ <code>xclip</code>-ს იქ ტექსტის
+მოსათავსებელი ადგილი არა აქვს. ამ ხარვეზის გადასაკვეთად სამი გზაა და შეგიძლიათ რამდენიმე ერთად გამოიყენოთ.</p>
+<p><strong>კოპირება და ჩასმა Navigator-ის შიგნით ყოველთვის მუშაობს</strong>, რასაც არ უნდა მოაწყობდეთ. როცა თქვენი კომპიუტერის
+ბუფერამდე მისვლა შეუძლებელია, Navigator ბოლო საკუთარ ასლს ჩასვამს.</p>
+<h3 id="ჩასმა-თქვენი-ტერმინალის-ჩასმის-ღილაკი">ჩასმა: თქვენი ტერმინალის ჩასმის ღილაკი<a class="anchor" href="#%E1%83%A9%E1%83%90%E1%83%A1%E1%83%9B%E1%83%90-%E1%83%97%E1%83%A5%E1%83%95%E1%83%94%E1%83%9C%E1%83%98-%E1%83%A2%E1%83%94%E1%83%A0%E1%83%9B%E1%83%98%E1%83%9C%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1-%E1%83%A9%E1%83%90%E1%83%A1%E1%83%9B%E1%83%98%E1%83%A1-%E1%83%A6%E1%83%98%E1%83%9A%E1%83%90%E1%83%99%E1%83%98" aria-hidden="true">§</a></h3>
+<p>თქვენი ტერმინალის საკუთარი ჩასმა (ჩვეულებრივ <strong>Ctrl+Shift+V</strong>, ან მისი მენიუ) თქვენი კომპიუტერის ბუფერს ssh
+სესიაში აკრებს. მას მოწყობა არ სჭირდება და ტექსტის თქვენი კომპიუტერიდან შემოსატანად ყველაზე სწრაფი გზაა, რადგან
+არაფერი უნდა გაიგზავნოს უკან მის მისაღებად. Navigator-ის საკუთარი ჩასმის ღილაკები მხოლოდ იმ ტექსტისთვისაა
+საჭირო, რომელიც Navigator-ში დააკოპირეთ.</p>
+<h3 id="კოპირება-თქვენი-ტერმინალი-osc-52">კოპირება: თქვენი ტერმინალი (OSC 52)<a class="anchor" href="#%E1%83%99%E1%83%9D%E1%83%9E%E1%83%98%E1%83%A0%E1%83%94%E1%83%91%E1%83%90-%E1%83%97%E1%83%A5%E1%83%95%E1%83%94%E1%83%9C%E1%83%98-%E1%83%A2%E1%83%94%E1%83%A0%E1%83%9B%E1%83%98%E1%83%9C%E1%83%90%E1%83%9A%E1%83%98-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator თქვენს ლოკალურ ტერმინალს სთხოვს დაკოპირებული ტექსტი თქვენს ბუფერში მოათავსოს, ტერმინალის ფუნქციით,
+რომელსაც OSC 52 ჰქვია. მოთხოვნა ssh კავშირით გადის, როგორც ნებისმიერი სხვა გამოტანა, ამიტომ სერვერზე არაფერი
+სჭირდება. მუშაობა თქვენს <strong>ლოკალურ</strong> ტერმინალზეა დამოკიდებული:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>ტერმინალი</th>
+<th>კოპირება გარეთ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>მუშაობს</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>მუშაობს (<code>clipboard_control</code>-მა უნდა დაუშვას <code>write-clipboard</code>, როგორც ნაგულისხმევად დაუშვებს)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>მუშაობს (<code>osc52</code> განყოფილებაში <code>[terminal]</code> არ უნდა იყოს <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>არ არის მხარდაჭერილი; გამოიყენეთ X11-ის გადამისამართება (ქვემოთ)</td>
+</tr>
+<tr>
+<td>PyCharm და სხვა JetBrains-ის ტერმინალები</td>
+<td>არ არის მხარდაჭერილი</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>თქვენი ტერმინალის Navigator-ის გარეშე შესამოწმებლად გაუშვით ეს სერვერზე და შემდეგ ჩასვით თქვენს კომპიუტერში:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>თუ <code>hello</code> მოვიდა, Navigator-იდან კოპირებაც იმუშავებს. თუ არა, თქვენი ტერმინალი OSC 52-ს უგულებელყოფს.</p>
+<p>OSC 52-ს ბუფერის <em>წაკითხვაც</em> შეუძლია, მაგრამ უმეტესობა ტერმინალებისა უარს ამბობს ან ჯერ გეკითხებათ, ამიტომ
+ჩასასმელად ტერმინალის ჩასმის ღილაკი გამოიყენეთ.</p>
+<h3 id="ორივე-მიმართულებით-x11-ის-გადამისამართება">ორივე მიმართულებით: X11-ის გადამისამართება<a class="anchor" href="#%E1%83%9D%E1%83%A0%E1%83%98%E1%83%95%E1%83%94-%E1%83%9B%E1%83%98%E1%83%9B%E1%83%90%E1%83%A0%E1%83%97%E1%83%A3%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%97-x11-%E1%83%98%E1%83%A1-%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%9B%E1%83%98%E1%83%A1%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%97%E1%83%94%E1%83%91%E1%83%90" aria-hidden="true">§</a></h3>
+<p>ssh-ს შეუძლია X11 კავშირები სერვერიდან თქვენს კომპიუტერამდე გადაიტანოს. მაშინ სერვერი იღებს <code>DISPLAY</code>-ს, რომელიც
+თქვენს სამუშაო მაგიდამდე მიდის, და სერვერზე არსებული Navigator-ის ბუფერის ხელსაწყო <strong>თქვენს</strong> ბუფერს აღწევს --
+კოპირებისთვისაც და ჩასმისთვისაც, თქვენი ტერმინალის შესაძლებლობების მიუხედავად.</p>
+<p>დაგჭირდებათ:</p>
+<ul>
+<li><strong>თქვენს კომპიუტერში</strong>: X სერვერი. ყველა X11 სამუშაო მაგიდას აქვს; Wayland-ზე ამას XWayland აკეთებს და ბუფერს
+Wayland-ის პროგრამებთან იზიარებს.</li>
+<li><strong>სერვერზე</strong>: <code>xclip</code> (ან <code>xsel</code>) და <code>xauth</code> (<code>sudo apt install xclip xauth</code> ან <code>sudo dnf install xclip xorg-x11-xauth</code>), და <code>X11Forwarding yes</code> ფაილში <code>/etc/ssh/sshd_config</code>, რასაც დისტრიბუტივების უმეტესობა უკვე
+აყენებს. შეამოწმეთ ბრძანებით <code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>შემდეგ დაუკავშირდით <strong><code>-Y</code></strong>-ით:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>პირველად შეიძლება ნახოთ <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>. ეს უვნებელია: <code>xauth</code> ფაილს
+შექმნის და შეტყობინება აღარ დაბრუნდება. რომ შეამოწმოთ, მუშაობს თუ არა:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>გაუშვით Navigator ამავე სესიიდან, როცა <em>სისტემის ბუფერი</em> ჩართულია. რომ X11 ამ სერვერთან ყოველ დაკავშირებაზე
+გადამისამართდეს, დაამატეთ ეს თქვენს კომპიუტერზე ფაილში <code>~/.ssh/config</code>:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>რაც უნდა იცოდეთ:</p>
+<ul>
+<li><strong>უსაფრთხოება.</strong> <code>-Y</code> სერვერს თქვენს X სესიას ანდობს: მასზე მომუშავე პროგრამას ან იქ root-ის მქონე ნებისმიერს
+შეუძლია წაიკითხოს თქვენი კლავიშების დაჭერები, თქვენი ეკრანი და თქვენი ბუფერი, სანამ დაკავშირებული ხართ.
+გამოიყენეთ მხოლოდ სანდო სერვერებთან. უბრალო <code>-X</code> სერვერს ზღუდავს, მაგრამ ეს შეზღუდვა <code>xclip</code>-საც შეიძლება
+უშლიდეს თქვენი ბუფერის კითხვაში, ამიტომ ჩასმა შეიძლება არ იმუშაოს.</li>
+<li><strong>ჩასმას მცირე დაყოვნება აქვს.</strong> Navigator-ის ყოველი ჩასმა სერვერზე <code>xclip</code>-ს უშვებს, რომელიც თქვენს ბუფერს ქსელით
+იღებს. ინტერნეტში რამდენიმე ასეული მილიწამი ნორმალურია. თქვენი ტერმინალის ჩასმის ღილაკი ამ მოგზაურობას
+ერიდება. თუ მიღებას 2 წამზე მეტი სჭირდება, Navigator თავს ანებებს და ბოლო საკუთარ ასლს ჩასვამს.</li>
+<li><strong>კოპირებული შეიძლება გაქრეს გამოსვლისას.</strong> <code>xclip</code> დაკოპირებულ ტექსტს სერვერიდან აწვდის, ამიტომ თუ ის შემდეგაც
+გჭირდებათ, გამოსვლამდე ჩასვით თქვენს კომპიუტერში სადმე.</li>
+</ul>
+<h3 id="tmux-ში-ან-screen-ში">tmux-ში ან screen-ში<a class="anchor" href="#tmux-%E1%83%A8%E1%83%98-%E1%83%90%E1%83%9C-screen-%E1%83%A8%E1%83%98" aria-hidden="true">§</a></h3>
+<p><strong>tmux</strong>-ში მიეცით tmux-ს OSC 52 კოპირების მოთხოვნების თქვენი ტერმინალისთვის გადაცემის საშუალება; ამისთვის
+დაამატეთ ეს ფაილში <code>~/.tmux.conf</code>:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>X11-ის გადამისამართება tmux-ში მუშაობს, თუ tmux-ის სესია გადამისამართებიან ssh სესიაში დაიწყო. ადრე შექმნილი ან
+ახალი კავშირიდან ხელახლა მიერთებული სესია ძველ <code>DISPLAY</code>-ს ინარჩუნებს. გაუშვით იქ <code>export DISPLAY=...</code> ახალი
+მნიშვნელობით, ან გაუშვით Navigator ახალ tmux-ის ფანჯარაში.</p>
+<p>თუ ტერმინალი კოპირებისას უაზრო სიმბოლოებს ბეჭდავს, ტერმინალის გზა შეგიძლიათ გამორთოთ Navigator-ის გაშვებით
+<code>NAVKIT_CLIPBOARD=off nav</code>.</p>
+<h2 id="პრობლემების-გადაჭრა">პრობლემების გადაჭრა<a class="anchor" href="#%E1%83%9E%E1%83%A0%E1%83%9D%E1%83%91%E1%83%9A%E1%83%94%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%AD%E1%83%A0%E1%83%90" aria-hidden="true">§</a></h2>
+<p><strong>კოპირება არაფერს აკეთებს, ან ტექსტი სხვა პროგრამებში არ მიდის.</strong>
+ბუფერის ხელსაწყო დაყენებული არ არის და თქვენი ტერმინალი Navigator-ის მოთხოვნას უგულებელყოფს. დააყენეთ <code>xclip</code> ან
+<code>wl-clipboard</code> (იხილეთ <a href="#%E1%83%A1%E1%83%AC%E1%83%A0%E1%83%90%E1%83%A4%E1%83%98-%E1%83%93%E1%83%90%E1%83%AC%E1%83%A7%E1%83%94%E1%83%91%E1%83%90">სწრაფი დაწყება</a>).</p>
+<p><strong>ჩასმა ძველ ტექსტს ჩასვამს და არა იმას, რაც ახლა სხვა პროგრამაში დავაკოპირე.</strong>
+Navigator-მა სამუშაო მაგიდის ბუფერი ვერ წაიკითხა და ბოლო საკუთარი ასლი გამოიყენა. დააყენეთ ბუფერის ხელსაწყო.
+Ghostty-ში ასევე შეგიძლიათ დააყენოთ <code>clipboard-read = allow</code>. მანამდე გამოიყენეთ თქვენი ტერმინალის ჩასმის ღილაკი
+(Ctrl+Shift+V).</p>
+<p><strong>Shift+Ins Ctrl+V-სგან განსხვავებულს ჩასვამს.</strong>
+თქვენმა ტერმინალმა Shift+Ins დაიჭირა და ბუფერის ნაცვლად <em>პირველადი მონიშვნა</em> ჩასვა (ბოლო ტექსტი, რომელიც
+სადმე მონიშნეთ). Ghostty-ში მოხსენით მისი მიბმა, როგორც ზემოთ ჩანს. xfce4-terminal-სა და GNOME Terminal-ში
+გამოიყენეთ Ctrl+V.</p>
+<p><strong>ღილაკი საერთოდ არაფერს აკეთებს.</strong>
+სავარაუდოდ თქვენი ტერმინალი ან სამუშაო მაგიდა ამ ღილაკს თავისთვის იტოვებს. Navigator-ის საწყისი კოდის
+ასლიდან შეგიძლიათ ნახოთ, რა მოდის სინამდვილეში:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>დააჭირეთ ღილაკს. თუ არაფერი ბეჭდავს, ტერმინალმა დაიტოვა. გასასვლელად ორჯერ დააჭირეთ <code>q</code>-ს. გამოიყენეთ ზემოთ
+ჩამოთვლილი სხვა ღილაკი, ან მიაბით საკუთარი (შემდეგი ნაწილი).</p>
+<p><strong>ssh-ით დაკოპირებული ტექსტი ჩემს კომპიუტერამდე არ აღწევს.</strong>
+სერვერს სამუშაო მაგიდა არ აქვს, თქვენი ლოკალური ტერმინალი კი OSC 52-ს უგულებელყოფს. გამოიყენეთ X11-ის
+გადამისამართება (<code>ssh -Y</code>) ან ტერმინალი, რომელიც OSC 52-ს უჭერს მხარს; იხილეთ <a href="#%E1%83%93%E1%83%90%E1%83%A8%E1%83%9D%E1%83%A0%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A-%E1%83%A1%E1%83%94%E1%83%A0%E1%83%95%E1%83%94%E1%83%A0%E1%83%96%E1%83%94-ssh-%E1%83%98%E1%83%97">დაშორებულ სერვერზე
+ssh-ით</a>.</p>
+<p><strong>ssh-ით ჩასმას დრო სჭირდება.</strong>
+X11-ის გადამისამართებისას ყოველი ჩასმა თქვენს ბუფერს ქსელით იღებს. თქვენი კომპიუტერიდან ტექსტისთვის გამოიყენეთ
+ტერმინალის ჩასმის ღილაკი (Ctrl+Shift+V); მას ეს მოგზაურობა არ სჭირდება.</p>
+<p><strong>ერთ ტერმინალში მუშაობს, მეორეში -- არა.</strong>
+ეს მოსალოდნელია. იხილეთ ეს ტერმინალი <a href="#%E1%83%A8%E1%83%94%E1%83%9C%E1%83%98%E1%83%A8%E1%83%95%E1%83%9C%E1%83%94%E1%83%91%E1%83%98-%E1%83%A2%E1%83%94%E1%83%A0%E1%83%9B%E1%83%98%E1%83%9C%E1%83%90%E1%83%9A%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%A8%E1%83%94%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%91">შენიშვნებში ტერმინალების შესახებ</a>.</p>
+<h2 id="ღილაკების-შეცვლა">ღილაკების შეცვლა<a class="anchor" href="#%E1%83%A6%E1%83%98%E1%83%9A%E1%83%90%E1%83%99%E1%83%94%E1%83%91%E1%83%98%E1%83%A1-%E1%83%A8%E1%83%94%E1%83%AA%E1%83%95%E1%83%9A%E1%83%90" aria-hidden="true">§</a></h2>
+<p>ყველა ღილაკის შეცვლა თქვენზეა: <em>ოფციები &gt; კონფიგურაცია &gt; ღილაკების მინიჭება</em>, ან ფაილში
+<code>~/.config/navigator/keybindings.ini</code>. ერთ ბრძანებას რამდენიმე ღილაკი შეიძლება ჰქონდეს, მძიმეებით გამოყოფილი:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>ერთსა და იმავე ადგილას ღილაკი მხოლოდ ერთ ბრძანებას შეიძლება ეკუთვნოდეს. რომ Ctrl+C რედაქტორში სხვა რამეს მისცეთ,
+ჯერ წაართვით <code>clipboard_copy</code>-ს.</p>
+<p>Navigator ფაილს პირველი გაშვებისას ყველა ნაგულისხმევით წერს და რაც იქ წერია, ინარჩუნებს. თუ თქვენი ფაილი
+ნაგულისხმევების ცვლილებაზე ძველია, ის თქვენს ძველ ღილაკებს ინარჩუნებს. ახლების მისაღებად აირჩიეთ ბრძანება
+ღილაკების მინიჭების დიალოგში და დააჭირეთ <strong>ნაგულისხმევი</strong>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>ცნობარი</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>ინსტალაცია</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>წინა</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>შემდეგი</a>
+</footer>
+</body>
+</html>

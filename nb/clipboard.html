@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="nb" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kopiering og liming i Navigator - Navigator</title>
+<meta name="description" content="Kopiering og liming i et terminalprogram er mindre enkelt enn det ser ut. Navigator eier ikke et vindu, så det kan ikke snakke direkte med skrivebordets utklippstavle slik et grafisk...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Kopiering og liming i Navigator</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">I</span>nnhold</a>
+    <a href="../install/index.html"><span class="hot">I</span>nstallasjon</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">S</span>pråk</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="clipboard.html" lang="nb" aria-current="true">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="../sq/clipboard.html" lang="sq">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">S</span>krifttype</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Systemets skrifttype med fast bredde</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Innhold</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Innhold">
+    <div class="frame">
+      <p class="caption">Innhold</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Hjelp for Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Filer og mapper</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Paneler</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Filoperasjoner</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Arkiver</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Sammenligning</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Mappetrær</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Andre steder enn disken</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Å arbeide som root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Tilkoblinger</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Bokmerker</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Å se på filer og endre dem</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Visningen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Redigereren</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Makroer</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Å arbeide med Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Kommandolinjen og konsollen</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Å starte Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Vinduer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Dialogbokser</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Kopiering og liming</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#kom-i-gang">Kom i gang</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#taster">Taster</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#musen-og-prim%C3%A6rmarkeringen">Musen og primærmarkeringen</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#terminalens-egen-liming">Terminalens egen liming</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#innstillingen-bruk-systemets-utklippstavle">Innstillingen «Bruk systemets utklippstavle»</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#merknader-om-terminaler">Merknader om terminaler</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#uten-utklippstavleverkt%C3%B8y">Uten utklippstavleverktøy</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#p%C3%A5-en-ekstern-tjener-over-ssh">På en ekstern tjener over ssh</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#feils%C3%B8king">Feilsøking</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#endre-tastene">Endre tastene</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Innstillinger</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Taster og farger</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="user-menu.html">Brukermenyen og filtilknytninger</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Verktøy</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="calculator.html">Kalkulatoren</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="utilities.html">Verktøy</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="game.html">Spillet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="help.html">Hjelp om hjelpen</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="nb" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Kopiering og liming i Navigator</h1>
+<article>
+<p>Kopiering og liming i et terminalprogram er mindre enkelt enn det ser ut. Navigator eier ikke et vindu, så det kan
+ikke snakke direkte med skrivebordets utklippstavle slik et grafisk redigeringsprogram kan. Det har to måter å nå den
+på:</p>
+<ul>
+<li><strong>Et lite utklippstavleverktøy</strong> installert på datamaskinen (<code>xclip</code> eller <code>xsel</code> på X11, <code>wl-clipboard</code> på
+Wayland). Navigator gir teksten til verktøyet, og verktøyet legger den på utklippstavlen. Dette er den pålitelige
+måten.</li>
+<li><strong>Terminalen din.</strong> Navigator kan be terminalen om å legge tekst på utklippstavlen, eller lese den tilbake. Noen
+terminaler gjør dette, noen spør deg først, og noen ignorerer forespørselen helt.</li>
+</ul>
+<p>På toppen av dette beholder terminaler noen taster for seg selv, så en tast som kopierer i én terminal, kommer kanskje
+aldri fram til Navigator i en annen. Denne veiledningen forklarer hva som fungerer hvor, og hvordan du setter opp alt
+slik at det bare virker.</p>
+<h2 id="kom-i-gang">Kom i gang<a class="anchor" href="#kom-i-gang" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Installer et utklippstavleverktøy.</strong> Finn ut hva slags skrivebordsøkt du kjører:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Installer deretter verktøyet for den:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Økt</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> fungerer like bra som <code>xclip</code>; du trenger bare ett av dem.</p>
+</li>
+<li>
+<p><strong>Bruk Ctrl+C, Ctrl+X og Ctrl+V i redigereren.</strong> De virker i alle terminaler som er prøvd så langt.</p>
+</li>
+<li>
+<p><strong>Hvis du bruker Ghostty</strong>, legg til disse linjene i <code>~/.config/ghostty/config</code> (eller <code>config.ghostty</code>) og start
+Ghostty på nytt:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>Det er alt de fleste trenger. Resten av veiledningen er detaljene bak. Kjører du Navigator på en tjener over ssh? Se
+<a href="#p%C3%A5-en-ekstern-tjener-over-ssh">På en ekstern tjener over ssh</a>.</p>
+<h2 id="taster">Taster<a class="anchor" href="#taster" aria-hidden="true">§</a></h2>
+<p>Tastene avhenger av hvor du er i Navigator.</p>
+<h3 id="i-redigereren-f4">I redigereren (F4)<a class="anchor" href="#i-redigereren-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>For å</th>
+<th>Trykk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopiere</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins eller Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Klippe ut</td>
+<td><strong>Ctrl+X</strong>, Shift+Del eller Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Lime inn</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins eller Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>Slette den merkede blokken uten å kopiere den</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Alle fire står også øverst i menyen <strong>Redigerer</strong> (på menylinjen mens en redigerer er aktiv).</p>
+<p>Kopier og Klipp ut virker på den merkede blokken. Du merker en blokk ved å holde nede Shift mens du flytter markøren,
+eller ved å dra med musen.</p>
+<p>Det finnes tre sett taster fordi ikke noe enkelt sett virker overalt:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> er de opprinnelige DOS Navigator-tastene. Noen terminaler beholder Ctrl+Ins og
+Shift+Ins for seg selv (se <a href="#merknader-om-terminaler">Merknader om terminaler</a>).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> er tastene alle andre programmer bruker.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> er et reservesett, i tilfelle terminalen eller skrivebordet ditt tar de to
+andre.</li>
+</ul>
+<blockquote>
+<p><strong>Kommer du fra DOS Navigator?</strong> Redigereren der brukte Ctrl+C, Ctrl+X og Ctrl+V til Page Down, markør ned og
+veksling mellom innsetting og overskriving (WordStar-taster). Navigator bruker dem til utklippstavlen i stedet.
+PgDn, Down og Ins gjør fortsatt de oppgavene. De andre WordStar-tastene (Ctrl+K…, Ctrl+Q…, Ctrl+E, Ctrl+S og så
+videre) er heller ikke bundet som standard; last inn <code>keybindings_wordstar.ini</code> fra Alternativer &gt; Konfigurasjon &gt;
+Tastebindinger &gt; Last inn for å få dem tilbake, eller <code>keybindings_dn151.ini</code> for å få DNs Ctrl+C/X/V også.</p>
+</blockquote>
+<h3 id="i-inndatalinjer-i-dialoger-og-på-kommandolinjen">I inndatalinjer i dialoger og på kommandolinjen<a class="anchor" href="#i-inndatalinjer-i-dialoger-og-p%C3%A5-kommandolinjen" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>For å</th>
+<th>Trykk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopiere</td>
+<td>Ctrl+Ins: kopierer markeringen, eller hele linjen hvis ingenting er markert. Ctrl+C kopierer en markering.</td>
+</tr>
+<tr>
+<td>Klippe ut</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Lime inn</td>
+<td>Shift+Ins eller Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>For å markere tekst i en linje holder du nede Shift og flytter markøren, eller drar med musen.</p>
+<p>På kommandolinjen under panelene <strong>går Ctrl+E og Ctrl+X bakover og framover i kommandohistorikken</strong>, så Ctrl+X klipper
+ikke ut der.</p>
+<h3 id="i-konsollet-ctrlo">I konsollet (Ctrl+O)<a class="anchor" href="#i-konsollet-ctrlo" aria-hidden="true">§</a></h3>
+<p>Marker tekst ved å dra med musen, eller dobbeltklikk på et ord. Deretter:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>For å</th>
+<th>Trykk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopiere</td>
+<td>Ctrl+Ins, eller Ctrl+C når ingen program kjører</td>
+</tr>
+<tr>
+<td>Lime inn</td>
+<td>Terminalens egen limtast (vanligvis Ctrl+Shift+V), eller et midtklikk</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Når et program kjører i konsollet, går Ctrl+C til programmet (vanligvis for å stoppe det), som du skulle vente. Tekst
+du limer inn, går også til programmet som kjører.</p>
+<h3 id="andre-måter-å-kopiere-på">Andre måter å kopiere på<a class="anchor" href="#andre-m%C3%A5ter-%C3%A5-kopiere-p%C3%A5" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Kalkulator</strong>: knappen <em>Kopier</em> (Classic) og <em>Kalkulator &gt; Kopier</em> (alle utseender) legger resultatet på
+utklippstavlen.</li>
+<li><strong>Skjermfanger</strong> (Alt+Shift+Ins): flytt og endre størrelsen på området med piltastene og Shift+piltastene, og trykk
+deretter Enter for å kopiere den delen av skjermen som tekst -- eller dra området ut med musen, så kopieres det når
+du slipper. Esc eller et høyreklikk går ut uten å kopiere.</li>
+<li><strong>Kolonnesum</strong> (Alt+Ins i redigereren, med vertikale blokker på): summerer tallene i den merkede kolonnen og legger
+summen på utklippstavlen.</li>
+</ul>
+<h2 id="musen-og-primærmarkeringen">Musen og primærmarkeringen<a class="anchor" href="#musen-og-prim%C3%A6rmarkeringen" aria-hidden="true">§</a></h2>
+<p>På Linux finnes det egentlig to utklippstavler:</p>
+<ul>
+<li><strong>utklippstavlen</strong>, som fylles av Kopier og leses av Lim inn;</li>
+<li><strong>primærmarkeringen</strong>, som fylles bare ved å markere tekst og limes inn med midtre museknapp.</li>
+</ul>
+<p>Navigator følger samme konvensjon. Når du drar over tekst i redigereren, konsollet eller en inndatalinje, blir den
+primærmarkeringen, og et <strong>midtklikk</strong> limer inn primærmarkeringen. Et <strong>dobbeltklikk</strong> markerer et ord.</p>
+<p>Siden Navigator bruker musen selv, er terminalens egen musemarkering utilgjengelig mens Navigator kjører. For å bruke
+den likevel (for å markere tekst på terminalens måte, eller for å nå høyreklikkmenyen) <strong>holder du nede Shift</strong> mens du
+drar eller klikker. Det virker i de fleste terminaler.</p>
+<h2 id="terminalens-egen-liming">Terminalens egen liming<a class="anchor" href="#terminalens-egen-liming" aria-hidden="true">§</a></h2>
+<p>Terminalen din har sin egen limtast, vanligvis <strong>Ctrl+Shift+V</strong>, og et Lim inn-valg i menyen sin. Den limingen gjøres
+av terminalen: den taster skrivebordets utklippstavle inn i Navigator som om du hadde tastet den selv. Den virker
+uansett hvordan Navigator er innstilt og om et utklippstavleverktøy er installert eller ikke.</p>
+<p>Derfor kan liming av tekst kopiert i et annet program fungere helt fint mens kopiering <em>ut av</em> Navigator ikke gjør det:
+den første retningen er terminalens jobb, den andre er Navigators.</p>
+<h2 id="innstillingen-bruk-systemets-utklippstavle">Innstillingen «Bruk systemets utklippstavle»<a class="anchor" href="#innstillingen-bruk-systemets-utklippstavle" aria-hidden="true">§</a></h2>
+<p><strong>Alternativer &gt; Konfigurasjon &gt; Systeminnstillinger &gt; Bruk systemets utklippstavle</strong></p>
+<ul>
+<li><strong>På</strong> (standard): Kopier legger tekst på skrivebordets utklippstavle, så andre programmer kan lime den inn, og Lim
+inn leser skrivebordets utklippstavle.</li>
+<li><strong>Av</strong>: Navigator har en egen privat utklippstavle, slik DOS Navigator hadde. Ingenting du kopierer forlater
+Navigator. Terminalens egen liming (Ctrl+Shift+V) henter fortsatt inn det skrivebordets utklippstavle inneholder.</li>
+</ul>
+<p>Navigator beholder alltid sin egen kopi av det siste du kopierte, uansett hvordan dette er satt.</p>
+<h2 id="merknader-om-terminaler">Merknader om terminaler<a class="anchor" href="#merknader-om-terminaler" aria-hidden="true">§</a></h2>
+<p>Noen terminaler beholder taster for seg selv før Navigator ser dem, og de er ulike når det gjelder om de lar et program
+bruke utklippstavlen.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Tar for seg selv</th>
+<th>Lar Navigator bruke utklippstavlen</th>
+<th>Hva du kan gjøre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Kopiere: ja. Lime inn: spør deg først</td>
+<td>Fjern bindingene (nedenfor)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (kan ikke endres)</td>
+<td>Nei</td>
+<td>Installer et utklippstavleverktøy; bruk Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm og andre JetBrains-terminaler</strong></td>
+<td>–</td>
+<td>Nei</td>
+<td>Installer et utklippstavleverktøy</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Som standard bruker Ghostty <strong>Ctrl+Ins</strong> til å kopiere sin egen markering og <strong>Shift+Ins</strong> til å lime inn
+primærmarkeringen, så de tastene når aldri fram til Navigator. Den bruker også Shift+PgUp, Shift+PgDn, Shift+Home og
+Shift+End til å rulle, noe redigereren trenger for å merke tekst. Legg dette til i Ghostty-konfigurasjonsfilen og
+start Ghostty på nytt (lukk alle vinduer; en ny fane er ikke nok):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>Du kan fortsatt kopiere og lime inn i Ghostty selv med Ctrl+Shift+C og Ctrl+Shift+V.</p>
+<p>Ghostty ber om tillatelse før et program får <em>lese</em> utklippstavlen. Hvis du ikke har noe utklippstavleverktøy
+installert, venter ikke Navigator på svaret ditt, men limer inn sin egen siste kopi. For å la Navigator lese
+utklippstavlen uten å spørre, legg til:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>For å se hvilke taster Ghostty binder, kjør <code>ghostty +list-keybinds --default</code>.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>Disse terminalene er alle bygd på samme bibliotek (VTE), som håndterer <strong>Ctrl+Ins</strong> (kopier) og <strong>Shift+Ins</strong> (lim
+inn primærmarkeringen) selv. Det finnes ingen innstilling for å gi disse tastene tilbake, så bruk <strong>Ctrl+C / Ctrl+X /
+Ctrl+V</strong> (eller Ctrl+Alt+C / X / V) i stedet.</p>
+<p>De ignorerer også et programs forespørsler om å bruke utklippstavlen, så <strong>et utklippstavleverktøy er nødvendig</strong> for å
+kopiere ut av Navigator.</p>
+<p>I <strong>xfce4-terminal</strong> åpner du i tillegg <em>Edit &gt; Preferences &gt; Advanced</em> og slår på <strong>Disable all menu access keys</strong> og
+<strong>Disable menu shortcut key</strong>. Ellers åpner terminalen sine egne menyer på Alt+E, Alt+F, Alt+V, Alt+T, Alt+B, Alt+H
+og F10, som Navigator bruker. Dette har ikke noe med utklippstavlen å gjøre, men det er det neste du ville støtt på.</p>
+<h3 id="pycharm-og-andre-jetbrains-ide-er">PyCharm og andre JetBrains-IDE-er<a class="anchor" href="#pycharm-og-andre-jetbrains-ide-er" aria-hidden="true">§</a></h3>
+<p>Den innebygde terminalen ignorerer et programs forespørsler om å bruke utklippstavlen, så installer et
+utklippstavleverktøy. Med <em>Bruk systemets utklippstavle</em> av fungerer kopiering og liming inni Navigator uten.</p>
+<h2 id="uten-utklippstavleverktøy">Uten utklippstavleverktøy<a class="anchor" href="#uten-utklippstavleverkt%C3%B8y" aria-hidden="true">§</a></h2>
+<p>Navigator fungerer fortsatt uten et utklippstavleverktøy:</p>
+<ul>
+<li>Kopiering og liming <strong>inni Navigator</strong> virker. Når skrivebordets utklippstavle ikke kan leses, limer Navigator inn
+sin egen siste kopi. Første gang dette skjer, foreslår en melding å installere et utklippstavleverktøy.</li>
+<li>Kopiering <strong>ut av Navigator</strong> til andre programmer virker bare hvis terminalen godtar forespørselen (Ghostty gjør
+det; xfce4-terminal, GNOME Terminal og PyCharm gjør det ikke).</li>
+<li>Liming <strong>inn i Navigator</strong> fra andre programmer virker alltid med terminalens egen limtast (Ctrl+Shift+V).</li>
+</ul>
+<p>Haken er at Navigators Lim inn da kan lime inn det <em>du sist kopierte i Navigator</em>, ikke det du har kopiert i et annet
+program siden.</p>
+<h2 id="på-en-ekstern-tjener-over-ssh">På en ekstern tjener over ssh<a class="anchor" href="#p%C3%A5-en-ekstern-tjener-over-ssh" aria-hidden="true">§</a></h2>
+<p>Når du kjører Navigator på en annen maskin over ssh, kjører Navigator <em>der</em>, men utklippstavlen du vil ha, er på
+<em>din</em> datamaskin. Et utklippstavleverktøy på tjeneren kan ikke hjelpe alene: tjeneren har ikke noe skrivebord, så
+<code>xclip</code> der har ingen steder å legge teksten. Det finnes tre måter å slå bro over gapet på, og du kan bruke flere av
+dem.</p>
+<p><strong>Kopiering og liming inni Navigator virker alltid</strong>, uansett hva du setter opp. Når utklippstavlen på datamaskinen
+din ikke kan nås, limer Navigator inn sin egen siste kopi.</p>
+<h3 id="inn-terminalens-limtast">Inn: terminalens limtast<a class="anchor" href="#inn-terminalens-limtast" aria-hidden="true">§</a></h3>
+<p>Terminalens egen liming (vanligvis <strong>Ctrl+Shift+V</strong>, eller menyen) taster den lokale utklippstavlen din inn i
+ssh-økten. Den trenger ikke noe oppsett og er den raskeste måten å hente tekst inn fra datamaskinen din, siden ingenting
+må reise tilbake for å hente den. Navigators egne limtaster trengs bare for tekst du kopierte inni Navigator.</p>
+<h3 id="ut-terminalen-osc-52">Ut: terminalen (OSC 52)<a class="anchor" href="#ut-terminalen-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator ber den lokale terminalen din om å legge kopiert tekst på utklippstavlen din, ved hjelp av en
+terminalfunksjon som heter OSC 52. Forespørselen går nedover ssh-forbindelsen som all annen utskrift, så den trenger
+ingenting på tjeneren. Om det virker, avhenger av din <strong>lokale</strong> terminal:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminal</th>
+<th>Kopiere ut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Virker</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Virker (<code>clipboard_control</code> må tillate <code>write-clipboard</code>, som den gjør som standard)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Virker (<code>osc52</code> i <code>[terminal]</code> må ikke være <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>Støttes ikke; bruk X11-videresending (nedenfor)</td>
+</tr>
+<tr>
+<td>PyCharm og andre JetBrains-terminaler</td>
+<td>Støttes ikke</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>For å teste terminalen din uten Navigator, kjør dette på tjeneren og lim deretter inn på datamaskinen din:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>Hvis <code>hello</code> kommer fram, virker kopiering ut av Navigator også. Hvis ikke, ignorerer terminalen din OSC 52.</p>
+<p>OSC 52 kan også <em>lese</em> utklippstavlen, men de fleste terminaler nekter eller spør deg først, så for å lime inn bruker du
+terminalens limtast.</p>
+<h3 id="begge-veier-x11-videresending">Begge veier: X11-videresending<a class="anchor" href="#begge-veier-x11-videresending" aria-hidden="true">§</a></h3>
+<p>ssh kan bære X11-forbindelser fra tjeneren tilbake til datamaskinen din. Tjeneren får da en <code>DISPLAY</code> som leder til
+skrivebordet ditt, og Navigators utklippstavleverktøy på tjeneren når <strong>din</strong> utklippstavle, både for kopiering og
+liming, uansett hva terminalen din støtter.</p>
+<p>Du trenger:</p>
+<ul>
+<li><strong>På datamaskinen din</strong>: en X-tjener. Alle X11-skrivebord har en; på Wayland gjør XWayland jobben og deler
+utklippstavlen med Wayland-programmer.</li>
+<li><strong>På tjeneren</strong>: <code>xclip</code> (eller <code>xsel</code>) og <code>xauth</code> (<code>sudo apt install xclip xauth</code>, eller <code>sudo dnf install xclip xorg-x11-xauth</code>), og <code>X11Forwarding yes</code> i <code>/etc/ssh/sshd_config</code>, som de fleste distribusjoner allerede setter.
+Sjekk med <code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>Koble deretter til med <strong><code>-Y</code></strong>:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>Første gang kan du se <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>. Det er harmløst: <code>xauth</code> lager
+filen, og meldingen kommer ikke tilbake. For å sjekke at det virker:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>Start Navigator fra den samme økten, med <em>Bruk systemets utklippstavle</em> på. For å videresende X11 hver gang du kobler til
+den tjeneren, legg dette til i <code>~/.ssh/config</code> på datamaskinen din:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>Ting du bør vite:</p>
+<ul>
+<li><strong>Sikkerhet.</strong> <code>-Y</code> gir tjeneren tillit til X-økten din: et program på den, eller hvem som helst med root der, kan
+lese tastetrykkene, skjermen og utklippstavlen din mens du er tilkoblet. Bruk det bare med tjenere du stoler på.
+Ren <code>-X</code> begrenser tjeneren, men begrensningen kan også hindre <code>xclip</code> i å lese utklippstavlen din, så liming
+fungerer kanskje ikke.</li>
+<li><strong>Liming har en kort forsinkelse.</strong> Hver liming i Navigator starter <code>xclip</code> på tjeneren, som henter utklippstavlen din
+over nettverket. Noen hundre millisekunder er vanlig over internett. Terminalens limtast unngår rundturen. Hvis
+hentingen tar lengre enn 2 sekunder, gir Navigator opp og limer inn sin egen siste kopi.</li>
+<li><strong>En kopi kan forsvinne når du kobler fra.</strong> <code>xclip</code> fortsetter å tilby kopiert tekst fra tjeneren, så lim den inn et
+sted på datamaskinen din før du logger ut hvis du trenger den etterpå.</li>
+</ul>
+<h3 id="i-tmux-eller-screen">I tmux eller screen<a class="anchor" href="#i-tmux-eller-screen" aria-hidden="true">§</a></h3>
+<p>I <strong>tmux</strong> lar du tmux sende OSC 52-kopieringsforespørslene videre til terminalen din ved å legge dette i
+<code>~/.tmux.conf</code>:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>X11-videresending virker i tmux så lenge tmux-økten ble startet fra en ssh-økt med videresending. En økt som ble laget
+tidligere, eller koblet til igjen fra en ny forbindelse, beholder den gamle <code>DISPLAY</code>. Kjør <code>export DISPLAY=...</code> med den
+nye verdien der, eller start Navigator i et nytt tmux-vindu.</p>
+<p>Hvis en terminal skriver ut rot når du kopierer, kan du slå av terminalveien ved å starte Navigator med
+<code>NAVKIT_CLIPBOARD=off nav</code>.</p>
+<h2 id="feilsøking">Feilsøking<a class="anchor" href="#feils%C3%B8king" aria-hidden="true">§</a></h2>
+<p><strong>Kopier gjør ingenting, eller teksten kommer ikke fram i andre programmer.</strong>
+Det er ikke installert noe utklippstavleverktøy, og terminalen din ignorerer Navigators forespørsel. Installer <code>xclip</code>
+eller <code>wl-clipboard</code> (se <a href="#kom-i-gang">Kom i gang</a>).</p>
+<p><strong>Lim inn limer inn gammel tekst, ikke det jeg nettopp kopierte i et annet program.</strong>
+Navigator kunne ikke lese skrivebordets utklippstavle og brukte sin egen siste kopi. Installer et
+utklippstavleverktøy. I Ghostty kan du også sette <code>clipboard-read = allow</code>. Inntil da bruker du terminalens limtast
+(Ctrl+Shift+V).</p>
+<p><strong>Shift+Ins limer inn noe annet enn Ctrl+V.</strong>
+Terminalen din fanget Shift+Ins og limte inn <em>primærmarkeringen</em> (den siste teksten du markerte hvor som helst) i stedet
+for utklippstavlen. I Ghostty fjerner du bindingen som vist ovenfor. I xfce4-terminal og GNOME Terminal bruker du
+Ctrl+V.</p>
+<p><strong>En tast gjør ingenting i det hele tatt.</strong>
+Terminalen eller skrivebordet ditt beholder trolig den tasten. Fra en utsjekket Navigator-kildekode kan du se hva som
+faktisk kommer fram:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Trykk tasten. Hvis ingenting skrives ut, beholdt terminalen den. Trykk <code>q</code> to ganger for å avslutte. Bruk en av de
+andre tastene som er nevnt ovenfor, eller bind din egen (neste avsnitt).</p>
+<p><strong>Over ssh kommer ikke kopiert tekst fram til datamaskinen min.</strong>
+Tjeneren har ikke noe skrivebord, og din lokale terminal ignorerer OSC 52. Bruk X11-videresending (<code>ssh -Y</code>), eller en
+terminal som støtter OSC 52; se <a href="#p%C3%A5-en-ekstern-tjener-over-ssh">På en ekstern tjener over ssh</a>.</p>
+<p><strong>Over ssh tar liming et øyeblikk.</strong>
+Med X11-videresending henter hver liming utklippstavlen din over nettverket. Bruk terminalens limtast (Ctrl+Shift+V)
+for tekst fra datamaskinen din; den trenger ikke rundturen.</p>
+<p><strong>Det virker i én terminal og ikke i en annen.</strong>
+Det er forventet. Sjekk den terminalen under <a href="#merknader-om-terminaler">Merknader om terminaler</a>.</p>
+<h2 id="endre-tastene">Endre tastene<a class="anchor" href="#endre-tastene" aria-hidden="true">§</a></h2>
+<p>Hver tast kan du endre selv i <strong>Alternativer &gt; Konfigurasjon &gt; Tastebindinger</strong>, eller i
+<code>~/.config/navigator/keybindings.ini</code>. En kommando kan ha flere taster, atskilt med komma:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>En tast kan høre til bare én kommando på samme sted. For å gi Ctrl+C til noe annet i redigereren må du først ta den bort
+fra <code>clipboard_copy</code>.</p>
+<p>Navigator skriver filen med alle standardverdiene første gang det starter, og beholder det som står der. Hvis filen din
+er eldre enn en endring i standardverdiene, beholder den de gamle tastene dine. Velg kommandoen i dialogboksen
+Tastebindinger og trykk <strong>Standard</strong> for å ta de nye.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Hjelp</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Installasjon</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>Forrige</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>Neste</a>
+</footer>
+</body>
+</html>

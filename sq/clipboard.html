@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="sq" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kopjimi dhe ngjitja në Navigator - Navigator</title>
+<meta name="description" content="Kopjimi dhe ngjitja brenda një programi terminali është më pak i thjeshtë nga sa duket. Navigator nuk zotëron një dritare, prandaj nuk mund të flasë drejtpërdrejt me kujtesën e desktopit tuaj siç...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/clipboard.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/clipboard.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/clipboard.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/clipboard.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/clipboard.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/clipboard.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/clipboard.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/clipboard.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/clipboard.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/clipboard.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/clipboard.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/clipboard.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/clipboard.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/clipboard.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/clipboard.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/clipboard.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/clipboard.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/clipboard.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/clipboard.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/clipboard.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/clipboard.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/clipboard.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/clipboard.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/clipboard.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/clipboard.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/clipboard.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/clipboard.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/clipboard.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/clipboard.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/clipboard.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/clipboard.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/clipboard.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/clipboard.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/clipboard.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/clipboard.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/clipboard.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/clipboard.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/clipboard.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/clipboard.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/clipboard.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/clipboard.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/clipboard.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/clipboard.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/clipboard.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/clipboard.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/clipboard.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/clipboard.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/clipboard.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/clipboard.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/clipboard.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/clipboard.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/clipboard.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/clipboard.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/clipboard.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/clipboard.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/clipboard.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/clipboard.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/clipboard.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/clipboard.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../assets/palette.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Kopjimi dhe ngjitja në Navigator</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../index.html" title="Navigator">≡</a>
+    <a href="index.html"><span class="hot">P</span>ërmbajtja</a>
+    <a href="../install/index.html"><span class="hot">I</span>nstalimi</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">G</span>juha</summary>
+      <ul class="menubox">
+<li><a href="../en/clipboard.html" lang="en">English</a></li>
+<li><a href="../lv/clipboard.html" lang="lv">Latviešu</a></li>
+<li><a href="../ru/clipboard.html" lang="ru">Русский</a></li>
+<li><a href="../he/clipboard.html" lang="he">עברית</a></li>
+<li><a href="../ar/clipboard.html" lang="ar">العربية</a></li>
+<li><a href="../ja/clipboard.html" lang="ja">日本語</a></li>
+<li><a href="../zh/clipboard.html" lang="zh">中文</a></li>
+<li><a href="../de/clipboard.html" lang="de">Deutsch</a></li>
+<li><a href="../fr/clipboard.html" lang="fr">Français</a></li>
+<li><a href="../es/clipboard.html" lang="es">Español</a></li>
+<li><a href="../pt/clipboard.html" lang="pt">Português</a></li>
+<li><a href="../it/clipboard.html" lang="it">Italiano</a></li>
+<li><a href="../ko/clipboard.html" lang="ko">한국어</a></li>
+<li><a href="../zh_TW/clipboard.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../uk/clipboard.html" lang="uk">Українська</a></li>
+<li><a href="../pl/clipboard.html" lang="pl">Polski</a></li>
+<li><a href="../tr/clipboard.html" lang="tr">Türkçe</a></li>
+<li><a href="../nl/clipboard.html" lang="nl">Nederlands</a></li>
+<li><a href="../id/clipboard.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../vi/clipboard.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../th/clipboard.html" lang="th">ไทย</a></li>
+<li><a href="../hi/clipboard.html" lang="hi">हिन्दी</a></li>
+<li><a href="../bn/clipboard.html" lang="bn">বাংলা</a></li>
+<li><a href="../fa/clipboard.html" lang="fa">فارسی</a></li>
+<li><a href="../ur/clipboard.html" lang="ur">اردو</a></li>
+<li><a href="../cs/clipboard.html" lang="cs">Čeština</a></li>
+<li><a href="../sv/clipboard.html" lang="sv">Svenska</a></li>
+<li><a href="../ro/clipboard.html" lang="ro">Română</a></li>
+<li><a href="../hu/clipboard.html" lang="hu">Magyar</a></li>
+<li><a href="../el/clipboard.html" lang="el">Ελληνικά</a></li>
+<li><a href="../da/clipboard.html" lang="da">Dansk</a></li>
+<li><a href="../fi/clipboard.html" lang="fi">Suomi</a></li>
+<li><a href="../nb/clipboard.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../sk/clipboard.html" lang="sk">Slovenčina</a></li>
+<li><a href="../bg/clipboard.html" lang="bg">Български</a></li>
+<li><a href="../hr/clipboard.html" lang="hr">Hrvatski</a></li>
+<li><a href="../sr/clipboard.html" lang="sr">Српски</a></li>
+<li><a href="../sl/clipboard.html" lang="sl">Slovenščina</a></li>
+<li><a href="../lt/clipboard.html" lang="lt">Lietuvių</a></li>
+<li><a href="../et/clipboard.html" lang="et">Eesti</a></li>
+<li><a href="../ca/clipboard.html" lang="ca">Català</a></li>
+<li><a href="../ms/clipboard.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../fil/clipboard.html" lang="fil">Filipino</a></li>
+<li><a href="../sw/clipboard.html" lang="sw">Kiswahili</a></li>
+<li><a href="../az/clipboard.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../uz/clipboard.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../kk/clipboard.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../ka/clipboard.html" lang="ka">ქართული</a></li>
+<li><a href="../hy/clipboard.html" lang="hy">Հայերեն</a></li>
+<li><a href="../be/clipboard.html" lang="be">Беларуская</a></li>
+<li><a href="../gl/clipboard.html" lang="gl">Galego</a></li>
+<li><a href="../eu/clipboard.html" lang="eu">Euskara</a></li>
+<li><a href="clipboard.html" lang="sq" aria-current="true">Shqip</a></li>
+<li><a href="../is/clipboard.html" lang="is">Íslenska</a></li>
+<li><a href="../mk/clipboard.html" lang="mk">Македонски</a></li>
+<li><a href="../ky/clipboard.html" lang="ky">Кыргызча</a></li>
+<li><a href="../tk/clipboard.html" lang="tk">Türkmençe</a></li>
+<li><a href="../tg/clipboard.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../mn/clipboard.html" lang="mn">Монгол</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">S</span>hkronjat</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Shkronjat monospace të sistemit</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Përmbajtja</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Përmbajtja">
+    <div class="frame">
+      <p class="caption">Përmbajtja</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="index.html">Ndihma e Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Skedarët dhe dosjet</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="panels.html">Panelet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="file-operations.html">Veprimet me skedarë</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="archives.html">Arkivat</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="compare.html">Krahasimi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="trees.html">Pemët e dosjeve</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="drives.html">Vende të tjera përveç diskut</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="as-root.html">Puna si root</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="connections.html">Lidhjet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="bookmarks.html">Faqerojtësit</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Shikimi dhe ndryshimi i skedarëve</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="viewer.html">Shikuesi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="editor.html">Redaktuesi</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="macros.html">Makrot</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><span class="label">Puna me Navigator</span></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="console.html">Rreshti i komandave dhe konsola</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="command-line.html">Nisja e Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="windows.html">Dritaret</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="dialogs.html">Kutitë e dialogut</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="clipboard.html" aria-current="page">Kopjo dhe ngjit</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#fillim-i-shpejt%C3%AB">Fillim i shpejtë</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#tastet">Tastet</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#miu-dhe-p%C3%ABrzgjedhja-par%C3%ABsore">Miu dhe përzgjedhja parësore</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#ngjitja-e-vet%C3%AB-terminalit-tuaj">Ngjitja e vetë terminalit tuaj</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#cil%C3%ABsimi-kujtesa-e-sistemit">Cilësimi «Kujtesa e sistemit»</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#sh%C3%ABnime-p%C3%ABr-terminalet">Shënime për terminalet</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#pa-nj%C3%AB-mjet-kujtese">Pa një mjet kujtese</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#n%C3%AB-nj%C3%AB-server-t%C3%AB-larg%C3%ABt-n%C3%ABp%C3%ABrmjet-ssh">Në një server të largët nëpërmjet ssh</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ ├─</span><a class="label" href="#zgjidhja-e-problemeve">Zgjidhja e problemeve</a></li>
+<li class="section"><span class="lines" aria-hidden="true">│ │ └─</span><a class="label" href="#ndryshimi-i-tasteve">Ndryshimi i tasteve</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="settings.html">Cilësimet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="customizing.html">Tastet dhe ngjyrat</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="user-menu.html">Menyja e përdoruesit dhe lidhjet e skedarëve</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><span class="label">Mjetet</span></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="calculator.html">Kalkulatori</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="utilities.html">Mjetet</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="game.html">Loja</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="help.html">Ndihmë për ndihmën</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="sq" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Kopjimi dhe ngjitja në Navigator</h1>
+<article>
+<p>Kopjimi dhe ngjitja brenda një programi terminali është më pak i thjeshtë nga sa duket. Navigator nuk zotëron një
+dritare, prandaj nuk mund të flasë drejtpërdrejt me kujtesën e desktopit tuaj siç bën një redaktues grafik. Ka dy
+mënyra për ta arritur:</p>
+<ul>
+<li><strong>Një mjet i vogël kujtese</strong> i instaluar në kompjuterin tuaj (<code>xclip</code> ose <code>xsel</code> në X11, <code>wl-clipboard</code> në
+Wayland). Navigator ia jep tekstin mjetit, dhe mjeti e vë në kujtesë. Kjo është mënyra e besueshme.</li>
+<li><strong>Terminali juaj.</strong> Navigator mund t'i kërkojë terminalit ta vendosë tekstin në kujtesë, ose ta lexojë prej saj.
+Disa terminale e bëjnë, disa ju pyesin së pari, dhe disa e shpërfillin fare kërkesën.</li>
+</ul>
+<p>Mbi të gjitha, terminalet i mbajnë disa taste për vete, kështu që një tast që kopjon në një terminal mund të mos
+arrijë kurrë te Navigator në një tjetër. Ky udhëzues shpjegon çfarë funksionon ku, dhe si ta rregulloni që gjithçka
+të punojë thjesht.</p>
+<h2 id="fillim-i-shpejtë">Fillim i shpejtë<a class="anchor" href="#fillim-i-shpejt%C3%AB" aria-hidden="true">§</a></h2>
+<ol>
+<li>
+<p><strong>Instaloni një mjet kujtese.</strong> Zbuloni çfarë lloj seance desktopi po përdorni:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$XDG_SESSION_TYPE</span>
+</code></pre>
+<p>Pastaj instaloni mjetin për të:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Seanca</th>
+<th>Debian, Ubuntu, Mint</th>
+<th>Fedora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>x11</code></td>
+<td><code>sudo apt install xclip</code></td>
+<td><code>sudo dnf install xclip</code></td>
+</tr>
+<tr>
+<td><code>wayland</code></td>
+<td><code>sudo apt install wl-clipboard</code></td>
+<td><code>sudo dnf install wl-clipboard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>xsel</code> punon po aq mirë sa <code>xclip</code>; ju duhet vetëm njëri prej tyre.</p>
+</li>
+<li>
+<p><strong>Në redaktues, përdorni Ctrl+C, Ctrl+X dhe Ctrl+V.</strong> Ato punojnë në çdo terminal të provuar deri tani.</p>
+</li>
+<li>
+<p><strong>Nëse përdorni Ghostty</strong>, shtoni këto rreshta te <code>~/.config/ghostty/config</code> (ose <code>config.ghostty</code>) dhe rinisni
+Ghostty:</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+</code></pre>
+</li>
+</ol>
+<p>Kaq u duhet shumicës së njerëzve. Pjesa tjetër e këtij udhëzuesi është detaji pas kësaj. Po e ekzekutoni Navigator
+në një server nëpërmjet ssh? Shihni <a href="#n%C3%AB-nj%C3%AB-server-t%C3%AB-larg%C3%ABt-n%C3%ABp%C3%ABrmjet-ssh">Në një server të largët nëpërmjet ssh</a>.</p>
+<h2 id="tastet">Tastet<a class="anchor" href="#tastet" aria-hidden="true">§</a></h2>
+<p>Tastet varen nga vendi ku ndodheni në Navigator.</p>
+<h3 id="në-redaktues-f4">Në redaktues (F4)<a class="anchor" href="#n%C3%AB-redaktues-f4" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Për të</th>
+<th>Shtypni</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopjuar</td>
+<td><strong>Ctrl+C</strong>, Ctrl+Ins ose Ctrl+Alt+C</td>
+</tr>
+<tr>
+<td>Prerë</td>
+<td><strong>Ctrl+X</strong>, Shift+Del ose Ctrl+Alt+X</td>
+</tr>
+<tr>
+<td>Ngjitur</td>
+<td><strong>Ctrl+V</strong>, Shift+Ins ose Ctrl+Alt+V</td>
+</tr>
+<tr>
+<td>Fshirë bllokun e shënuar pa e kopjuar</td>
+<td>Ctrl+Del</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Të katërta gjenden edhe në krye të menysë <strong>Redaktuesi</strong> (në shiritin e menysë ndërsa një redaktues është aktiv).</p>
+<p>Kopjimi dhe prerja punojnë mbi bllokun e shënuar. Për të shënuar një bllok, mbani Shift ndërsa lëvizni kursorin, ose
+tërhiqni me miun.</p>
+<p>Ka tre bashkësi tastesh sepse asnjë bashkësi e vetme nuk punon kudo:</p>
+<ul>
+<li><strong>Ctrl+Ins / Shift+Del / Shift+Ins</strong> janë tastet origjinale të DOS Navigator. Disa terminale i mbajnë Ctrl+Ins dhe
+Shift+Ins për vete (shihni <a href="#sh%C3%ABnime-p%C3%ABr-terminalet">Shënime për terminalet</a>).</li>
+<li><strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> janë tastet që përdor çdo program tjetër.</li>
+<li><strong>Ctrl+Alt+C / Ctrl+Alt+X / Ctrl+Alt+V</strong> janë një bashkësi rezervë, në rast se terminali ose desktopi juaj merr
+dy të tjerat.</li>
+</ul>
+<blockquote>
+<p><strong>Vini nga DOS Navigator?</strong> Redaktuesi i tij i përdorte Ctrl+C, Ctrl+X dhe Ctrl+V për Page Down, kursorin poshtë
+dhe ndërrimin e futjes/mbishkrimit (tastet e WordStar). Navigator i përdor ato për kujtesën. PgDn, Down dhe Ins
+ende i bëjnë ato punë. Tastet e tjera të WordStar (Ctrl+K…, Ctrl+Q…, Ctrl+E, Ctrl+S e kështu me radhë) nuk janë të lidhura as
+ato si parazgjedhje; ngarkoni <code>keybindings_wordstar.ini</code> nga Opsione &gt; Konfigurimi &gt; Tastet e shkurtra &gt;
+Ngarko për t'i marrë përsëri, ose <code>keybindings_dn151.ini</code> për të marrë edhe Ctrl+C/X/V e DN.</p>
+</blockquote>
+<h3 id="në-rreshtat-e-futjes-të-dialogjeve-dhe-në-rreshtin-e-komandave">Në rreshtat e futjes të dialogjeve dhe në rreshtin e komandave<a class="anchor" href="#n%C3%AB-rreshtat-e-futjes-t%C3%AB-dialogjeve-dhe-n%C3%AB-rreshtin-e-komandave" aria-hidden="true">§</a></h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Për të</th>
+<th>Shtypni</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopjuar</td>
+<td>Ctrl+Ins: kopjon përzgjedhjen, ose gjithë rreshtin nëse nuk ka asnjë të përzgjedhur. Ctrl+C kopjon një përzgjedhje.</td>
+</tr>
+<tr>
+<td>Prerë</td>
+<td>Shift+Del</td>
+</tr>
+<tr>
+<td>Ngjitur</td>
+<td>Shift+Ins ose Ctrl+V</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Për të përzgjedhur tekst në një rresht, mbani Shift dhe lëvizni kursorin, ose tërhiqni me miun.</p>
+<p>Në rreshtin e komandave nën panele, <strong>Ctrl+E dhe Ctrl+X shkojnë prapa dhe përpara nëpër historikun e komandave</strong>,
+kështu që Ctrl+X nuk pret aty.</p>
+<h3 id="në-konsolë-ctrlo">Në konsolë (Ctrl+O)<a class="anchor" href="#n%C3%AB-konsol%C3%AB-ctrlo" aria-hidden="true">§</a></h3>
+<p>Përzgjidhni tekst duke tërhequr me miun, ose klikoni dy herë një fjalë. Pastaj:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Për të</th>
+<th>Shtypni</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kopjuar</td>
+<td>Ctrl+Ins, ose Ctrl+C kur nuk po ekzekutohet asnjë program</td>
+</tr>
+<tr>
+<td>Ngjitur</td>
+<td>Tastin e ngjitjes të vetë terminalit tuaj (zakonisht Ctrl+Shift+V), ose një klikim me të mesmin</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Kur një program po ekzekutohet në konsolë, Ctrl+C shkon te ai program (zakonisht për ta ndaluar), siç do të prisni.
+Teksti që ngjitni shkon gjithashtu te programi që ekzekutohet.</p>
+<h3 id="mënyra-të-tjera-për-të-kopjuar">Mënyra të tjera për të kopjuar<a class="anchor" href="#m%C3%ABnyra-t%C3%AB-tjera-p%C3%ABr-t%C3%AB-kopjuar" aria-hidden="true">§</a></h3>
+<ul>
+<li><strong>Kalkulatori</strong>: butoni <em>Kopjo</em> (Classic) dhe <em>Kalkulatori &gt; Kopjo</em> (çdo pamje) e vënë rezultatin në kujtesë.</li>
+<li><strong>Kapje ekrani</strong> (Alt+Shift+Ins): lëvizni dhe ndryshoni madhësinë e zonës me shigjetat dhe Shift+shigjetat, pastaj
+shtypni Enter për të kopjuar atë pjesë të ekranit si tekst -- ose tërhiqeni zonën me miun, dhe kopjohet kur ta
+lëshoni. Esc ose një klikim i djathtë del pa kopjuar.</li>
+<li><strong>Shuma e kolonës</strong> (Alt+Ins në redaktues, me blloqet vertikale të ndezura): mbledh numrat në kolonën e shënuar dhe
+e vë totalin në kujtesë.</li>
+</ul>
+<h2 id="miu-dhe-përzgjedhja-parësore">Miu dhe përzgjedhja parësore<a class="anchor" href="#miu-dhe-p%C3%ABrzgjedhja-par%C3%ABsore" aria-hidden="true">§</a></h2>
+<p>Në Linux ka në fakt dy kujtesa:</p>
+<ul>
+<li><strong>kujtesa</strong>, e mbushur nga Kopjimi dhe e lexuar nga Ngjitja;</li>
+<li><strong>përzgjedhja parësore</strong>, e mbushur thjesht duke përzgjedhur tekst dhe e ngjitur me butonin e mesëm të miut.</li>
+</ul>
+<p>Navigator ndjek të njëjtën konventë. Kur tërhiqni mbi tekst në redaktues, në konsolë ose në një rresht futjeje, ai
+bëhet përzgjedhja parësore, dhe një <strong>klikim me të mesmin</strong> ngjit përzgjedhjen parësore. Një <strong>klikim i dyfishtë</strong>
+përzgjedh një fjalë.</p>
+<p>Meqë Navigator e përdor vetë miun, përzgjedhja e terminalit tuaj me mi është jashtë mundësive ndërsa Navigator
+ekzekutohet. Për ta përdorur gjithsesi (për të përzgjedhur tekst në mënyrën e terminalit, ose për të arritur menynë e
+tij me klikim të djathtë), <strong>mbani Shift</strong> ndërsa tërhiqni ose klikoni. Kjo punon në shumicën e terminaleve.</p>
+<h2 id="ngjitja-e-vetë-terminalit-tuaj">Ngjitja e vetë terminalit tuaj<a class="anchor" href="#ngjitja-e-vet%C3%AB-terminalit-tuaj" aria-hidden="true">§</a></h2>
+<p>Terminali juaj ka tastin e vet të ngjitjes, zakonisht <strong>Ctrl+Shift+V</strong>, dhe një zë Paste në menynë e tij. Ajo ngjitje
+bëhet nga terminali: ai e shtyp kujtesën e desktopit te Navigator sikur ta kishit shtypur ju. Punon çfarëdo cilësimesh
+të ketë Navigator dhe pavarësisht nëse është instaluar një mjet kujtese.</p>
+<p>Prandaj ngjitja e tekstit të kopjuar në një program tjetër mund të punojë mirë ndërsa kopjimi <em>jashtë</em> Navigator jo:
+drejtimi i parë është puna e terminalit, i dyti puna e Navigator.</p>
+<h2 id="cilësimi-kujtesa-e-sistemit">Cilësimi «Kujtesa e sistemit»<a class="anchor" href="#cil%C3%ABsimi-kujtesa-e-sistemit" aria-hidden="true">§</a></h2>
+<p><strong>Opsione &gt; Konfigurimi &gt; Cilësimet e sistemit &gt; Kujtesa e sistemit</strong></p>
+<ul>
+<li><strong>E ndezur</strong> (parazgjedhja): Kopjimi e vë tekstin në kujtesën e desktopit tuaj, që programet e tjera ta ngjitin, dhe
+Ngjitja lexon kujtesën e desktopit.</li>
+<li><strong>E fikur</strong>: Navigator mban një kujtesë private të vetën, siç bënte DOS Navigator. Asgjë nga ajo që kopjoni nuk
+del nga Navigator. Ngjitja e vetë terminalit tuaj (Ctrl+Shift+V) prapë sjell çfarëdo që mban kujtesa e desktopit.</li>
+</ul>
+<p>Navigator mban gjithmonë kopjen e vet të gjësë së fundit që keni kopjuar, si ta keni caktuar këtë.</p>
+<h2 id="shënime-për-terminalet">Shënime për terminalet<a class="anchor" href="#sh%C3%ABnime-p%C3%ABr-terminalet" aria-hidden="true">§</a></h2>
+<p>Disa terminale i mbajnë tastet për vete para se Navigator t'i shohë ndonjëherë, dhe ndryshojnë në atë nëse e lënë një
+program të përdorë kujtesën.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminali</th>
+<th>Çfarë merr për vete</th>
+<th>E lë Navigator të përdorë kujtesën</th>
+<th>Çfarë të bëhet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ghostty</strong></td>
+<td>Ctrl+Ins, Shift+Ins, Shift+PgUp/PgDn/Home/End</td>
+<td>Kopjim: po. Ngjitje: ju pyet së pari</td>
+<td>Hiqni lidhjen e tasteve (më poshtë)</td>
+</tr>
+<tr>
+<td><strong>xfce4-terminal, GNOME Terminal, Tilix</strong></td>
+<td>Ctrl+Ins, Shift+Ins (nuk ndryshohen)</td>
+<td>Jo</td>
+<td>Instaloni një mjet kujtese; përdorni Ctrl+C/X/V</td>
+</tr>
+<tr>
+<td><strong>PyCharm dhe terminalet e tjera JetBrains</strong></td>
+<td>–</td>
+<td>Jo</td>
+<td>Instaloni një mjet kujtese</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="ghostty">Ghostty<a class="anchor" href="#ghostty" aria-hidden="true">§</a></h3>
+<p>Si parazgjedhje Ghostty përdor <strong>Ctrl+Ins</strong> për të kopjuar përzgjedhjen e vet dhe <strong>Shift+Ins</strong> për të ngjitur
+përzgjedhjen parësore, kështu që ato taste nuk arrijnë kurrë te Navigator. Përdor edhe Shift+PgUp, Shift+PgDn,
+Shift+Home dhe Shift+End për të rrëshqitur, gjë që redaktuesi e do për të shënuar tekst. Shtoni këtë te skedari i
+konfigurimit të Ghostty dhe rinisni Ghostty (mbyllni çdo dritare; një skedë e re nuk mjafton):</p>
+<pre class="code" dir="ltr"><code>keybind = ctrl+insert=unbind
+keybind = shift+insert=unbind
+keybind = shift+page_up=unbind
+keybind = shift+page_down=unbind
+keybind = shift+home=unbind
+keybind = shift+end=unbind
+</code></pre>
+<p>Mund të kopjoni dhe ngjitni prapë brenda vetë Ghostty me Ctrl+Shift+C dhe Ctrl+Shift+V.</p>
+<p>Ghostty kërkon leje para se një program të <em>lexojë</em> kujtesën. Nëse nuk keni të instaluar asnjë mjet kujtese,
+Navigator nuk pret përgjigjen tuaj dhe ngjit kopjen e vet të fundit. Që Navigator të lexojë kujtesën pa pyetur,
+shtoni:</p>
+<pre class="code" dir="ltr"><code>clipboard-read = allow
+</code></pre>
+<p>Për të parë cilët taste i lidh Ghostty, ekzekutoni <code>ghostty +list-keybinds --default</code>.</p>
+<h3 id="xfce4-terminal-gnome-terminal-tilix">xfce4-terminal, GNOME Terminal, Tilix<a class="anchor" href="#xfce4-terminal-gnome-terminal-tilix" aria-hidden="true">§</a></h3>
+<p>Këto terminale janë ndërtuar të gjitha mbi të njëjtën bibliotekë (VTE), që i trajton vetë <strong>Ctrl+Ins</strong> (kopjim) dhe
+<strong>Shift+Ins</strong> (ngjit përzgjedhjen parësore). Nuk ka asnjë cilësim për t'i kthyer këto taste, prandaj përdorni
+<strong>Ctrl+C / Ctrl+X / Ctrl+V</strong> (ose Ctrl+Alt+C / X / V) në vend të tyre.</p>
+<p>Ato i shpërfillin edhe kërkesat e një programi për të përdorur kujtesën, kështu që <strong>kërkohet një mjet kujtese</strong> për
+kopjimin jashtë Navigator.</p>
+<p>Në <strong>xfce4-terminal</strong>, hapni gjithashtu <em>Edit &gt; Preferences &gt; Advanced</em> dhe ndizni <strong>Disable all menu access keys</strong>
+dhe <strong>Disable menu shortcut key</strong>. Përndryshe terminali i hap menytë e veta me Alt+E, Alt+F, Alt+V, Alt+T, Alt+B,
+Alt+H dhe F10, që i përdor Navigator. Kjo nuk ka lidhje me kujtesën, por është gjëja tjetër që do të ndeshni.</p>
+<h3 id="pycharm-dhe-ide-të-e-tjera-jetbrains">PyCharm dhe IDE-të e tjera JetBrains<a class="anchor" href="#pycharm-dhe-ide-t%C3%AB-e-tjera-jetbrains" aria-hidden="true">§</a></h3>
+<p>Terminali i brendshëm i shpërfill kërkesat e një programi për të përdorur kujtesën, prandaj instaloni një mjet
+kujtese. Me <em>Kujtesa e sistemit</em> të fikur, kopjimi dhe ngjitja brenda Navigator punojnë pa të.</p>
+<h2 id="pa-një-mjet-kujtese">Pa një mjet kujtese<a class="anchor" href="#pa-nj%C3%AB-mjet-kujtese" aria-hidden="true">§</a></h2>
+<p>Navigator prapë punon pa një mjet kujtese të instaluar:</p>
+<ul>
+<li>Kopjimi dhe ngjitja <strong>brenda Navigator</strong> punojnë. Kur kujtesa e desktopit nuk mund të lexohet, Navigator ngjit
+kopjen e vet të fundit. Herën e parë që ndodh, një mesazh sugjeron instalimin e një mjeti kujtese.</li>
+<li>Kopjimi <strong>jashtë Navigator</strong> te programet e tjera punon vetëm nëse terminali juaj e pranon kërkesën (Ghostty po;
+xfce4-terminal, GNOME Terminal dhe PyCharm jo).</li>
+<li>Ngjitja <strong>në Navigator</strong> nga programet e tjera punon gjithmonë me tastin e ngjitjes të vetë terminalit tuaj
+(Ctrl+Shift+V).</li>
+</ul>
+<p>Çështja është që Ngjitja e Navigator mund të ngjitë atë që <em>kopjuat së fundi në Navigator</em>, jo atë që keni kopjuar
+në një program tjetër që atëherë.</p>
+<h2 id="në-një-server-të-largët-nëpërmjet-ssh">Në një server të largët nëpërmjet ssh<a class="anchor" href="#n%C3%AB-nj%C3%AB-server-t%C3%AB-larg%C3%ABt-n%C3%ABp%C3%ABrmjet-ssh" aria-hidden="true">§</a></h2>
+<p>Kur ekzekutoni Navigator në një makinë tjetër nëpërmjet ssh, Navigator ekzekutohet <em>atje</em>, por kujtesa që ju duhet
+është në kompjuterin <em>tuaj</em>. Një mjet kujtese në server nuk mund të ndihmojë vetë: serveri nuk ka desktop, kështu që
+<code>xclip</code> atje nuk ka ku ta vërë tekstin. Ka tre mënyra për ta mbushur boshllëkun, dhe mund të përdorni më shumë se
+një.</p>
+<p><strong>Kopjimi dhe ngjitja brenda Navigator punojnë gjithmonë</strong>, çfarëdo që të rregulloni. Kur kujtesa në kompjuterin tuaj
+nuk arrihet, Navigator ngjit kopjen e vet të fundit.</p>
+<h3 id="ngjitja-brenda-tasti-i-ngjitjes-i-terminalit-tuaj">Ngjitja brenda: tasti i ngjitjes i terminalit tuaj<a class="anchor" href="#ngjitja-brenda-tasti-i-ngjitjes-i-terminalit-tuaj" aria-hidden="true">§</a></h3>
+<p>Ngjitja e vetë terminalit tuaj (zakonisht <strong>Ctrl+Shift+V</strong>, ose menyja e tij) e shtyp kujtesën tuaj vendore në seancën
+ssh. Nuk kërkon asnjë rregullim dhe është mënyra më e shpejtë për të sjellë tekst nga kompjuteri juaj, meqë asgjë
+nuk duhet të udhëtojë prapa për ta marrë. Tastet e ngjitjes të vetë Navigator duhen vetëm për tekstin që keni
+kopjuar brenda Navigator.</p>
+<h3 id="kopjimi-jashtë-terminali-juaj-osc-52">Kopjimi jashtë: terminali juaj (OSC 52)<a class="anchor" href="#kopjimi-jasht%C3%AB-terminali-juaj-osc-52" aria-hidden="true">§</a></h3>
+<p>Navigator i kërkon terminalit tuaj vendor ta vërë tekstin e kopjuar në kujtesën tuaj, me një veçori terminali që
+quhet OSC 52. Kërkesa udhëton poshtë lidhjes ssh si çdo dalje tjetër, prandaj nuk kërkon asgjë në server. Nëse
+punon varet nga terminali juaj <strong>vendor</strong>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Terminali</th>
+<th>Kopjimi jashtë</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ghostty, WezTerm, foot</td>
+<td>Punon</td>
+</tr>
+<tr>
+<td>kitty</td>
+<td>Punon (<code>clipboard_control</code> duhet të lejojë <code>write-clipboard</code>, siç bën si parazgjedhje)</td>
+</tr>
+<tr>
+<td>Alacritty</td>
+<td>Punon (<code>osc52</code> te <code>[terminal]</code> nuk duhet të jetë <code>Disabled</code>)</td>
+</tr>
+<tr>
+<td>xfce4-terminal, GNOME Terminal, Tilix</td>
+<td>Nuk mbështetet; përdorni përcjelljen X11 (më poshtë)</td>
+</tr>
+<tr>
+<td>PyCharm dhe terminalet e tjera JetBrains</td>
+<td>Nuk mbështetet</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Për të provuar terminalin tuaj pa Navigator, ekzekutoni këtë në server dhe pastaj ngjitni në kompjuterin tuaj:</p>
+<pre class="code" dir="ltr"><code><span class="nb">printf</span><span class="w"> </span><span class="s1">'\e]52;c;%s\a'</span><span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">printf</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>base64<span class="k">)</span><span class="s2">"</span>
+</code></pre>
+<p>Nëse <code>hello</code> arrin, edhe kopjimi jashtë Navigator punon. Nëse jo, terminali juaj e shpërfill OSC 52.</p>
+<p>OSC 52 mund të <em>lexojë</em> gjithashtu kujtesën, por shumica e terminaleve e refuzojnë ose ju pyesin së pari, prandaj
+për ngjitjen brenda përdorni tastin e ngjitjes të terminalit.</p>
+<h3 id="të-dyja-drejtimet-përcjellja-x11">Të dyja drejtimet: përcjellja X11<a class="anchor" href="#t%C3%AB-dyja-drejtimet-p%C3%ABrcjellja-x11" aria-hidden="true">§</a></h3>
+<p>ssh mund të bartë lidhje X11 nga serveri prapa te kompjuteri juaj. Atëherë serveri merr një <code>DISPLAY</code> që të çon te
+desktopi juaj, dhe mjeti i kujtesës i Navigator në server arrin kujtesën <strong>tuaj</strong>, për kopjim dhe për ngjitje,
+çfarëdo që mbështet terminali juaj.</p>
+<p>Ju duhet:</p>
+<ul>
+<li><strong>Në kompjuterin tuaj</strong>: një server X. Çdo desktop X11 e ka; në Wayland e bën punën XWayland, dhe e ndan kujtesën
+me programet Wayland.</li>
+<li><strong>Në server</strong>: <code>xclip</code> (ose <code>xsel</code>) dhe <code>xauth</code> (<code>sudo apt install xclip xauth</code>, ose <code>sudo dnf install xclip xorg-x11-xauth</code>), dhe <code>X11Forwarding yes</code> te <code>/etc/ssh/sshd_config</code>, që shumica e shpërndarjeve e kanë caktuar
+tashmë. Kontrolloni me <code>sudo sshd -T | grep -i x11forwarding</code>.</li>
+</ul>
+<p>Pastaj lidhuni me <strong><code>-Y</code></strong>:</p>
+<pre class="code" dir="ltr"><code>ssh<span class="w"> </span>-Y<span class="w"> </span>user@server
+</code></pre>
+<p>Herën e parë mund të shihni <code>/usr/bin/xauth: file /home/user/.Xauthority does not exist</code>. Është e padëmshme:
+<code>xauth</code> e krijon skedarin dhe mesazhi nuk kthehet. Për të kontrolluar që punon:</p>
+<pre class="code" dir="ltr"><code><span class="nb">echo</span><span class="w"> </span><span class="nv">$DISPLAY</span><span class="w">                            </span><span class="c1"># something like localhost:10.0</span>
+<span class="nb">echo</span><span class="w"> </span>hello<span class="w"> </span><span class="p">|</span><span class="w"> </span>xclip<span class="w"> </span>-selection<span class="w"> </span>clipboard<span class="w">  </span><span class="c1"># then paste on your computer</span>
+</code></pre>
+<p>Nisni Navigator nga e njëjta seancë, me <em>Kujtesa e sistemit</em> të ndezur. Për të përcjellë X11 sa herë lidheni me atë
+server, shtoni këtë te <code>~/.ssh/config</code> në kompjuterin tuaj:</p>
+<pre class="code" dir="ltr"><code>Host server
+    ForwardX11 yes
+    ForwardX11Trusted yes
+</code></pre>
+<p>Gjëra për t'u ditur:</p>
+<ul>
+<li><strong>Siguria.</strong> <code>-Y</code> i beson serverit seancën tuaj X: një program në të, ose kushdo me root atje, mund të lexojë
+shtypjet tuaja të tasteve, ekranin dhe kujtesën tuaj gjatë lidhjes. Përdoreni vetëm me servera që u besoni. <code>-X</code>
+i thjeshtë e kufizon serverin, por kufizimi mund ta pengojë edhe <code>xclip</code> të lexojë kujtesën tuaj, prandaj ngjitja
+mund të mos punojë.</li>
+<li><strong>Ngjitja ka një vonesë të shkurtër.</strong> Çdo ngjitje e Navigator nis <code>xclip</code> në server, që e merr kujtesën tuaj
+nëpër rrjet. Disa qindra milisekonda janë normale nëpër internet. Tasti i ngjitjes i terminalit tuaj e shmang
+udhëtimin vajtje-ardhje. Nëse marrja zgjat më shumë se 2 sekonda, Navigator heq dorë dhe ngjit kopjen e vet të
+fundit.</li>
+<li><strong>Një kopjim mund të zhduket kur shkëputeni.</strong> <code>xclip</code> vazhdon të shërbejë tekstin e kopjuar nga serveri, prandaj
+ngjitni diku në kompjuterin tuaj para se të dilni nëse ju duhet më pas.</li>
+</ul>
+<h3 id="në-tmux-ose-screen">Në tmux ose screen<a class="anchor" href="#n%C3%AB-tmux-ose-screen" aria-hidden="true">§</a></h3>
+<p>Brenda <strong>tmux</strong>, lëreni tmux t'i kalojë kërkesat e kopjimit OSC 52 te terminali juaj duke shtuar këtë te
+<code>~/.tmux.conf</code>:</p>
+<pre class="code" dir="ltr"><code>set -g set-clipboard on
+</code></pre>
+<p>Përcjellja X11 punon në tmux për sa kohë seanca tmux është nisur nga një seancë ssh me përcjellje. Një seancë e
+krijuar më herët, ose e lidhur sërish nga një lidhje e re, mban <code>DISPLAY</code> e vjetër. Ekzekutoni atje <code>export DISPLAY=...</code> me vlerën e re, ose nisni Navigator në një dritare të re tmux.</p>
+<p>Nëse një terminal printon rrëmujë kur kopjoni, mund ta fikni rrugën e terminalit duke nisur Navigator me
+<code>NAVKIT_CLIPBOARD=off nav</code>.</p>
+<h2 id="zgjidhja-e-problemeve">Zgjidhja e problemeve<a class="anchor" href="#zgjidhja-e-problemeve" aria-hidden="true">§</a></h2>
+<p><strong>Kopjimi nuk bën asgjë, ose teksti nuk arrin te programet e tjera.</strong>
+Nuk është instaluar asnjë mjet kujtese, dhe terminali juaj e shpërfill kërkesën e Navigator. Instaloni <code>xclip</code> ose
+<code>wl-clipboard</code> (shihni <a href="#fillim-i-shpejt%C3%AB">Fillim i shpejtë</a>).</p>
+<p><strong>Ngjitja ngjit tekst të vjetër, jo atë që sapo kopjova në një program tjetër.</strong>
+Navigator nuk mundi ta lexonte kujtesën e desktopit dhe përdori kopjen e vet të fundit. Instaloni një mjet kujtese.
+Në Ghostty mund të caktoni edhe <code>clipboard-read = allow</code>. Deri atëherë, përdorni tastin e ngjitjes të terminalit
+(Ctrl+Shift+V).</p>
+<p><strong>Shift+Ins ngjit diçka ndryshe nga Ctrl+V.</strong>
+Terminali juaj e kapi Shift+Ins dhe ngjiti <em>përzgjedhjen parësore</em> (tekstin e fundit që theksuat kudo) në vend të
+kujtesës. Në Ghostty, hiqni lidhjen siç tregohet më sipër. Në xfce4-terminal dhe GNOME Terminal, përdorni Ctrl+V.</p>
+<p><strong>Një tast nuk bën asgjë fare.</strong>
+Ka shumë gjasa që terminali ose desktopi juaj e mban atë tast. Nga një kopje e burimit të Navigator mund të shihni
+çfarë arrin në fakt:</p>
+<pre class="code" dir="ltr"><code>./venv/bin/python<span class="w"> </span>tools/keyprobe.py
+</code></pre>
+<p>Shtypni tastin. Nëse nuk printohet asgjë, terminali e mbajti. Shtypni <code>q</code> dy herë për të dalë. Përdorni një nga
+tastet e tjera të listuara më sipër, ose lidhni tastin tuaj (seksioni tjetër).</p>
+<p><strong>Nëpërmjet ssh, teksti i kopjuar nuk arrin kurrë te kompjuteri im.</strong>
+Serveri nuk ka desktop, dhe terminali juaj vendor e shpërfill OSC 52. Përdorni përcjelljen X11 (<code>ssh -Y</code>), ose një
+terminal që mbështet OSC 52; shihni <a href="#n%C3%AB-nj%C3%AB-server-t%C3%AB-larg%C3%ABt-n%C3%ABp%C3%ABrmjet-ssh">Në një server të largët nëpërmjet ssh</a>.</p>
+<p><strong>Nëpërmjet ssh, ngjitja zgjat pak.</strong>
+Me përcjelljen X11, çdo ngjitje merr kujtesën tuaj nëpër rrjet. Përdorni tastin e ngjitjes të terminalit
+(Ctrl+Shift+V) për tekstin nga kompjuteri juaj; nuk ka nevojë për udhëtimin vajtje-ardhje.</p>
+<p><strong>Punon në një terminal dhe jo në tjetrin.</strong>
+Kjo pritet. Kontrolloni atë terminal te <a href="#sh%C3%ABnime-p%C3%ABr-terminalet">Shënime për terminalet</a>.</p>
+<h2 id="ndryshimi-i-tasteve">Ndryshimi i tasteve<a class="anchor" href="#ndryshimi-i-tasteve" aria-hidden="true">§</a></h2>
+<p>Çdo tast është i juaji për ta ndryshuar te <strong>Opsione &gt; Konfigurimi &gt; Tastet e shkurtra</strong>, ose te
+<code>~/.config/navigator/keybindings.ini</code>. Një komandë mund të ketë disa taste, të ndara me presje:</p>
+<pre class="code" dir="ltr"><code><span class="na">clipboard_cut</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+delete, ctrl+x, ctrl+alt+x</span>
+<span class="na">clipboard_copy</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">ctrl+insert, ctrl+c, ctrl+alt+c</span>
+<span class="na">clipboard_paste</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">shift+insert, ctrl+v, ctrl+alt+v</span>
+</code></pre>
+<p>Një tast mund t'i përkasë vetëm një komande në të njëjtin vend. Që t'ia jepni Ctrl+C diçkaje tjetër në redaktues,
+hiqeni më parë nga <code>clipboard_copy</code>.</p>
+<p>Navigator e shkruan skedarin me të gjitha parazgjedhjet kur niset për herë të parë, dhe mban atë që është shkruar
+aty. Nëse skedari juaj është më i vjetër se një ndryshim i parazgjedhjeve, ai i mban tastet tuaja të vjetra. Zgjidhni
+komandën te dialogu Tastet e shkurtra dhe shtypni <strong>Parazgjedhje</strong> për të marrë të rejat.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="index.html" data-key="F1"><span class="key">1</span>Ndihmë</a>
+<a href="../install/index.html" data-key="F2"><span class="key">2</span>Instalimi</a>
+<a href="dialogs.html" data-key="F3" rel="previous"><span class="key">3</span>E mëparshmja</a>
+<a href="settings.html" data-key="F4" rel="next"><span class="key">4</span>E tjetra</a>
+</footer>
+</body>
+</html>
