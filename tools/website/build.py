@@ -181,6 +181,9 @@ LANGUAGES = [
     Language("ro", "Română", False, "Cuprins", "Instalare", "Limbă", "Ajutor", "Anterioara", "Următoarea",
              "Această pagină nu a fost încă tradusă; este afișată în engleză.",
              "Font", "Fontul monospațiat al sistemului", "VGA 8x16"),
+    Language("hu", "Magyar", False, "Tartalom", "Telepítés", "Nyelv", "Súgó", "Előző", "Következő",
+             "Ez az oldal még nincs lefordítva, ezért angolul jelenik meg.",
+             "Betűtípus", "A rendszer rögzített szélességű betűtípusa", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
