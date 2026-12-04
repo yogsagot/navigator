@@ -229,6 +229,9 @@ LANGUAGES = [
     Language("sw", "Kiswahili", False, "Yaliyomo", "Usakinishaji", "Lugha", "Usaidizi", "Iliyotangulia", "Inayofuata",
              "Ukurasa huu bado haujatafsiriwa; unaonyeshwa kwa Kiingereza.",
              "Fonti", "Fonti ya mfumo yenye upana usiobadilika", "VGA 8x16"),
+    Language("az", "Azərbaycanca", False, "Mündəricat", "Quraşdırma", "Dil", "Kömək", "Əvvəlki", "Növbəti",
+             "Bu səhifə hələ tərcümə olunmayıb; ingiliscə göstərilir.",
+             "Şrift", "Sistemin eyni enli şrifti", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
