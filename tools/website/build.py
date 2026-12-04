@@ -265,6 +265,9 @@ LANGUAGES = [
     Language("ky", "Кыргызча", False, "Мазмуну", "Орнотуу", "Тил", "Жардам", "Мурунку", "Кийинки",
              "Бул барак али которула элек; ал англисче көрсөтүлөт.",
              "Арип", "Тутумдун туурасы бирдей арибин", "VGA 8x16"),
+    Language("tk", "Türkmençe", False, "Mazmuny", "Gurnama", "Dil", "Kömek", "Öňki", "Indiki",
+             "Bu sahypa entek terjime edilmedi; ol iňlisçe görkezilýär.",
+             "Şrift", "Ulgamyň deň giňlikli şrifti", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
