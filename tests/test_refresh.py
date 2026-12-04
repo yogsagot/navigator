@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from conftest import FakeTerminal, run_app
+from conftest import LISTED, FakeTerminal, run_app
 
 from navigator.__main__ import Navigator
 from navigator.commands import Refresh
@@ -17,7 +17,8 @@ def test_refresh_sends_every_cell_again_where_a_frame_would_send_nothing(tmp_pat
         seen["first"] = len(a.terminal.frames[0])
         seen["count"] = len(a.terminal.frames)
 
-    run_app(app, [lambda a: None, before, lambda a: a.invalidate(), lambda a: None,
+    # LISTED first: a directory read landing late would add a frame after the count is taken.
+    run_app(app, [lambda a: None, LISTED, before, lambda a: a.invalidate(), lambda a: None,
                   lambda a: seen.update(idle=len(a.terminal.frames)),
                   lambda a: a.spawn(a.run_command(Refresh)), lambda a: None, lambda a: None,
                   lambda a: seen.update(after=a.terminal.frames[-1], total=len(a.terminal.frames))])
