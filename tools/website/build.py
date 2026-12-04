@@ -253,6 +253,9 @@ LANGUAGES = [
     Language("eu", "Euskara", False, "Aurkibidea", "Instalazioa", "Hizkuntza", "Laguntza", "Aurrekoa", "Hurrengoa",
              "Orri hau oraindik ez dago itzulita; ingelesez erakusten da.",
              "Letra-tipoa", "Sistemaren zabalera finkoko letra-tipoa", "VGA 8x16"),
+    Language("sq", "Shqip", False, "Përmbajtja", "Instalimi", "Gjuha", "Ndihmë", "E mëparshmja", "E tjetra",
+             "Kjo faqe ende nuk është përkthyer; shfaqet në anglisht.",
+             "Shkronjat", "Shkronjat monospace të sistemit", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
