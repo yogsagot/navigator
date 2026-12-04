@@ -196,6 +196,9 @@ LANGUAGES = [
     Language("nb", "Norsk bokmål", False, "Innhold", "Installasjon", "Språk", "Hjelp", "Forrige", "Neste",
              "Denne siden er ikke oversatt ennå; den vises på engelsk.",
              "Skrifttype", "Systemets skrifttype med fast bredde", "VGA 8x16"),
+    Language("sk", "Slovenčina", False, "Obsah", "Inštalácia", "Jazyk", "Pomoc", "Predchádzajúca", "Nasledujúca",
+             "Táto stránka ešte nie je preložená; zobrazuje sa v angličtine.",
+             "Písmo", "Systémové písmo s pevnou šírkou", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
