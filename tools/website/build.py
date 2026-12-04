@@ -208,6 +208,9 @@ LANGUAGES = [
     Language("sr", "Српски", False, "Садржај", "Инсталација", "Језик", "Помоћ", "Претходна", "Следећа",
              "Ова страница још није преведена; приказује се на енглеском.",
              "Фонт", "Системски фонт сталне ширине", "VGA 8x16"),
+    Language("sl", "Slovenščina", False, "Kazalo", "Namestitev", "Jezik", "Pomoč", "Prejšnja", "Naslednja",
+             "Ta stran še ni prevedena; prikazana je v angleščini.",
+             "Pisava", "Sistemska pisava s stalno širino", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
