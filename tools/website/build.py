@@ -184,6 +184,9 @@ LANGUAGES = [
     Language("hu", "Magyar", False, "Tartalom", "Telepítés", "Nyelv", "Súgó", "Előző", "Következő",
              "Ez az oldal még nincs lefordítva, ezért angolul jelenik meg.",
              "Betűtípus", "A rendszer rögzített szélességű betűtípusa", "VGA 8x16"),
+    Language("el", "Ελληνικά", False, "Περιεχόμενα", "Εγκατάσταση", "Γλώσσα", "Βοήθεια", "Προηγούμενη", "Επόμενη",
+             "Αυτή η σελίδα δεν έχει μεταφραστεί ακόμη· εμφανίζεται στα αγγλικά.",
+             "Γραμματοσειρά", "Η γραμματοσειρά σταθερού πλάτους του συστήματος", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
