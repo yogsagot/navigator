@@ -259,6 +259,9 @@ LANGUAGES = [
     Language("is", "Íslenska", False, "Efnisyfirlit", "Uppsetning", "Tungumál", "Hjálp", "Fyrri", "Næsta",
              "Þessi síða hefur ekki enn verið þýdd; hún birtist á ensku.",
              "Leturgerð", "Kerfisleturgerð með fastri breidd", "VGA 8x16"),
+    Language("mk", "Македонски", False, "Содржина", "Инсталација", "Јазик", "Помош", "Претходна", "Следна",
+             "Оваа страница сѐ уште не е преведена; се прикажува на англиски.",
+             "Фонт", "Системскиот моноширок фонт", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
