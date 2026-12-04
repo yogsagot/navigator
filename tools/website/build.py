@@ -247,6 +247,9 @@ LANGUAGES = [
     Language("be", "Беларуская", False, "Змест", "Усталяванне", "Мова", "Дапамога", "Папярэдняя", "Наступная",
              "Гэтая старонка яшчэ не перакладзена; яна паказваецца па-англійску.",
              "Шрыфт", "Сістэмны монашырынны шрыфт", "VGA 8x16"),
+    Language("gl", "Galego", False, "Contido", "Instalación", "Idioma", "Axuda", "Anterior", "Seguinte",
+             "Esta páxina aínda non está traducida; móstrase en inglés.",
+             "Tipo de letra", "O tipo de letra de ancho fixo do sistema", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
