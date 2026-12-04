@@ -178,6 +178,9 @@ LANGUAGES = [
     Language("sv", "Svenska", False, "Innehåll", "Installation", "Språk", "Hjälp", "Föregående", "Nästa",
              "Den här sidan är ännu inte översatt; den visas på engelska.",
              "Typsnitt", "Systemets typsnitt med fast bredd", "VGA 8x16"),
+    Language("ro", "Română", False, "Cuprins", "Instalare", "Limbă", "Ajutor", "Anterioara", "Următoarea",
+             "Această pagină nu a fost încă tradusă; este afișată în engleză.",
+             "Font", "Fontul monospațiat al sistemului", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]

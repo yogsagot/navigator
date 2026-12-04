@@ -1748,13 +1748,13 @@ flag = "RO"
 # navigator/widgets/setup/interface_page/interface_page.nml:32
 "Hide ~m~enu bar" = "Ascundere bară de ~m~eniu"
 # navigator/widgets/setup/interface_page/interface_page.nml:32
-"Hide ~s~tatus line" = "Ascundere ~l~inia tastelor"
+"Hide ~s~tatus line" = "Ascundere ~l~inie de taste"
 # navigator/widgets/setup/interface_page/interface_page.nml:32
 "ESC for ~u~ser screen" = "ESC pentru ecranul ~u~tilizatorului"
 # navigator/widgets/setup/interface_page/interface_page.nml:32
-"Hide Command ~L~ine" = "Ascu~n~dere linia de comandă"
+"Hide Command ~L~ine" = "Ascu~n~dere linie de comandă"
 # navigator/widgets/setup/interface_page/interface_page.nml:32
-"~A~uto hide Command Line" = "Ascundere ~a~utomată linia de comandă"
+"~A~uto hide Command Line" = "Ascundere ~a~utomată linie de comandă"
 # navigator/widgets/setup/interface_page/interface_page.nml:32
 "~B~lock Insert Cursor" = "Cursor ~b~loc la inserare"
 # navigator/widgets/setup/interface_page/interface_page.nml:32
@@ -2320,7 +2320,7 @@ flag = "RO"
 # navigator/widgets/shell/main_menu/main_menu.nml:221
 "Create ~l~ink..." = "Creare ~l~egătură..."
 # navigator/widgets/shell/main_menu/main_menu.nml:222
-"Make a symbolic or hard link to each selected file" = "Crearea unei legături simbolice sau fixe spre fiecare fișier selectat"
+"Make a symbolic or hard link to each selected file" = "Crearea unei legături simbolice sau fizice spre fiecare fișier selectat"
 # navigator/widgets/shell/main_menu/main_menu.nml:224
 "~E~dit link target..." = "~E~ditare țintă legătură..."
 # navigator/widgets/shell/main_menu/main_menu.nml:226
@@ -3276,15 +3276,15 @@ flag = "RO"
 # navigator/lib/file_ops/filecopy.py:935
 "Can not overwrite directory {name}" = "Directorul {name} nu poate fi suprascris"
 # navigator/lib/file_ops/filelink.py:110, navigator/lib/file_ops/filelink.py:126
-"A hard link cannot cross file systems" = "O legătură fixă nu poate traversa sisteme de fișiere"
+"A hard link cannot cross file systems" = "O legătură fizică nu poate traversa sisteme de fișiere"
 # navigator/lib/file_ops/filelink.py:119
-"A directory cannot be hard-linked" = "Un director nu poate avea legătură fixă"
+"A directory cannot be hard-linked" = "Un director nu poate avea legătură fizică"
 # navigator/lib/file_ops/filelink.py:215
 "Not a symbolic link" = "Nu este o legătură simbolică"
 # navigator/lib/file_ops/filelink.py:86
 "A link cannot point to another drive" = "O legătură nu poate indica altă unitate"
 # navigator/lib/file_ops/filelink.py:117
-"This drive cannot hold hard links" = "Această unitate nu poate conține legături fixe"
+"This drive cannot hold hard links" = "Această unitate nu poate conține legături fizice"
 # navigator/lib/file_ops/filereplace.py:329
 "Invalid regular expression: {reason}" = "Expresie regulată nevalidă: {reason}"
 # navigator/lib/file_ops/filereplace.py:271
@@ -5012,7 +5012,7 @@ flag = "RO"
 # navigator/widgets/manager/manager/helpers.py:311
 "Install {extra}" = "Instalați {extra}"
 # navigator/widgets/manager/manager/links.py:190
-"Find hard links" = "Găsire legături fixe"
+"Find hard links" = "Găsire legături fizice"
 # navigator/widgets/manager/manager/links.py:321
 "{n} link was left as it was:" = ["{n} legătură a rămas cum era:", "{n} legături au rămas cum erau:", "{n} de legături au rămas cum erau:"]
 # navigator/widgets/manager/manager/links.py:203, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
@@ -5224,7 +5224,7 @@ flag = "RO"
 # navigator/widgets/manager/panel/modes.py:288
 "Permissions: the owner's, the group's and others'" = "Permisiuni: ale proprietarului, ale grupului și ale altora"
 # navigator/widgets/manager/panel/modes.py:289
-"How many names the file has: its hard links" = "Câte nume are fișierul: legăturile lui fixe"
+"How many names the file has: its hard links" = "Câte nume are fișierul: legăturile lui fizice"
 # navigator/widgets/manager/panel/modes.py:290
 "The owner and group" = "Proprietarul și grupul"
 # navigator/widgets/manager/panel/modes.py:291
@@ -5274,7 +5274,7 @@ flag = "RO"
 # navigator/widgets/manager/panel/mouse.py:254
 "Make absolute" = "Transformare în absolută"
 # navigator/widgets/manager/panel/mouse.py:257
-"Show hard links" = "Afișare legături fixe"
+"Show hard links" = "Afișare legături fizice"
 # navigator/widgets/manager/panel/mouse.py:276
 "E~x~tract archive..." = "E~x~tragere arhivă..."
 # navigator/widgets/manager/panel/mouse.py:287, navigator/widgets/shell/volumes_window/volumes_window.py:219
@@ -5922,7 +5922,7 @@ flag = "RO"
 # navigator/widgets/shell/usage_list/usage_list.py:186
 "Could not be read" = "Nu a putut fi citit"
 # navigator/widgets/shell/usage_list/usage_list.py:188
-"A hard link already counted under another name" = "O legătură fixă deja numărată sub alt nume"
+"A hard link already counted under another name" = "O legătură fizică deja numărată sub alt nume"
 # navigator/widgets/shell/usage_list/usage_list.py:190
 "A symbolic link, counted as itself" = "O legătură simbolică, numărată ca ea însăși"
 # navigator/widgets/shell/usage_list/usage_list.py:196
@@ -6904,7 +6904,7 @@ flag = "RO"
 # navigator/settings.py
 "A directory shows the attributes" = "Un director arată atributele"
 # navigator/settings.py
-"A directory shows how many names (hard links) each file has" = "Un director arată câte nume (legături fixe) are fiecare fișier"
+"A directory shows how many names (hard links) each file has" = "Un director arată câte nume (legături fizice) are fiecare fișier"
 # navigator/settings.py
 "A directory shows the owner" = "Un director arată proprietarul"
 # navigator/settings.py
@@ -6914,7 +6914,7 @@ flag = "RO"
 # navigator/settings.py
 "A Find: listing shows the attributes" = "O listare Căutare: arată atributele"
 # navigator/settings.py
-"A Find: listing shows how many names (hard links) each file has" = "O listare Căutare: arată câte nume (legături fixe) are fiecare fișier"
+"A Find: listing shows how many names (hard links) each file has" = "O listare Căutare: arată câte nume (legături fizice) are fiecare fișier"
 # navigator/settings.py
 "A Find: listing shows the owner" = "O listare Căutare: arată proprietarul"
 # navigator/settings.py
