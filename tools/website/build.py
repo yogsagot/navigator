@@ -250,6 +250,9 @@ LANGUAGES = [
     Language("gl", "Galego", False, "Contido", "Instalación", "Idioma", "Axuda", "Anterior", "Seguinte",
              "Esta páxina aínda non está traducida; móstrase en inglés.",
              "Tipo de letra", "O tipo de letra de ancho fixo do sistema", "VGA 8x16"),
+    Language("eu", "Euskara", False, "Aurkibidea", "Instalazioa", "Hizkuntza", "Laguntza", "Aurrekoa", "Hurrengoa",
+             "Orri hau oraindik ez dago itzulita; ingelesez erakusten da.",
+             "Letra-tipoa", "Sistemaren zabalera finkoko letra-tipoa", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
