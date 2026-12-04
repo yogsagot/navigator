@@ -232,6 +232,9 @@ LANGUAGES = [
     Language("az", "Azərbaycanca", False, "Mündəricat", "Quraşdırma", "Dil", "Kömək", "Əvvəlki", "Növbəti",
              "Bu səhifə hələ tərcümə olunmayıb; ingiliscə göstərilir.",
              "Şrift", "Sistemin eyni enli şrifti", "VGA 8x16"),
+    Language("uz", "Oʻzbekcha", False, "Mundarija", "Oʻrnatish", "Til", "Yordam", "Oldingi", "Keyingi",
+             "Bu sahifa hali tarjima qilinmagan; u inglizcha koʻrsatilmoqda.",
+             "Shrift", "Tizimning bir xil kenglikdagi shrifti", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
