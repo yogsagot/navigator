@@ -220,6 +220,9 @@ LANGUAGES = [
     Language("ca", "Català", False, "Contingut", "Instal·lació", "Llengua", "Ajuda", "Anterior", "Següent",
              "Aquesta pàgina encara no està traduïda; es mostra en anglès.",
              "Tipus de lletra", "El tipus de lletra monoespai del sistema", "VGA 8x16"),
+    Language("ms", "Bahasa Melayu", False, "Kandungan", "Pemasangan", "Bahasa", "Bantuan", "Sebelumnya", "Seterusnya",
+             "Halaman ini belum diterjemahkan; ia dipaparkan dalam bahasa Inggeris.",
+             "Fon", "Fon monoruang sistem", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
