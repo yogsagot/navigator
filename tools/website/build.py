@@ -190,6 +190,9 @@ LANGUAGES = [
     Language("da", "Dansk", False, "Indhold", "Installation", "Sprog", "Hjælp", "Forrige", "Næste",
              "Denne side er endnu ikke oversat; den vises på engelsk.",
              "Skrifttype", "Systemets skrifttype med fast bredde", "VGA 8x16"),
+    Language("fi", "Suomi", False, "Sisältö", "Asennus", "Kieli", "Ohje", "Edellinen", "Seuraava",
+             "Tätä sivua ei ole vielä käännetty; se näytetään englanniksi.",
+             "Kirjasin", "Järjestelmän tasalevyinen kirjasin", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
