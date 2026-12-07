@@ -274,6 +274,9 @@ LANGUAGES = [
     Language("mn", "Монгол", False, "Агуулга", "Суулгах", "Хэл", "Тусламж", "Өмнөх", "Дараах",
              "Энэ хуудас хараахан орчуулагдаагүй байна; англиар харуулж байна.",
              "Фонт", "Системийн тогтмол өргөнтэй фонт", "VGA 8x16"),
+    Language("ku", "Kurdî", False, "Naverok", "Sazkirin", "Ziman", "Alîkarî", "Berê", "Paşê",
+             "Ev rûpel hê nehatiye wergerandin; bi îngilîzî tê nîşandan.",
+             "Font", "Fonta pergalê ya bi firehiya sabît", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]

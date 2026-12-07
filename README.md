@@ -200,7 +200,7 @@ save the desktop and restore it. Mouse support throughout.
 - [settings](https://github.com/yogsagot/navigator/blob/master/docs/en/settings.md) for nearly everything
 
 **Languages**: the interface speaks sixty-three languages, and Help is written in English, Latvian, Russian,
-Hebrew, Arabic, Japanese, Chinese, German, French, Spanish, Portuguese, Italian, Korean, Traditional Chinese, Ukrainian, Polish, Turkish, Dutch, Indonesian, Vietnamese, Thai, Hindi, Bengali, Persian, Urdu, Czech, Swedish, Romanian, Hungarian, Greek, Danish, Finnish, Norwegian Bokmål, Slovak, Bulgarian, Croatian, Serbian, Slovenian, Lithuanian, Estonian, Catalan, Malay, Filipino, Swahili, Azerbaijani, Uzbek, Kazakh, Georgian, Armenian, Belarusian, Galician, Basque, Albanian, Icelandic, Macedonian, Kyrgyz, Turkmen, Tajik and Mongolian. Hebrew, Arabic, Persian, Dari and Urdu mirror the whole screen right to left.
+Hebrew, Arabic, Japanese, Chinese, German, French, Spanish, Portuguese, Italian, Korean, Traditional Chinese, Ukrainian, Polish, Turkish, Dutch, Indonesian, Vietnamese, Thai, Hindi, Bengali, Persian, Urdu, Czech, Swedish, Romanian, Hungarian, Greek, Danish, Finnish, Norwegian Bokmål, Slovak, Bulgarian, Croatian, Serbian, Slovenian, Lithuanian, Estonian, Catalan, Malay, Filipino, Swahili, Azerbaijani, Uzbek, Kazakh, Georgian, Armenian, Belarusian, Galician, Basque, Albanian, Icelandic, Macedonian, Kyrgyz, Turkmen, Tajik, Mongolian and Kurdish. Hebrew, Arabic, Persian, Dari and Urdu mirror the whole screen right to left.
 
 ## Gallery
 
