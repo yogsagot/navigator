@@ -41,7 +41,7 @@ from navkit.stylesheet import StyleProperty
 
 from navml.widgets.dialog.list_viewer import ListViewer
 
-from navigator.lib.appearance import filetypes
+from navigator.lib.appearance import filetypes, panel_extras
 from navigator.lib.config import country
 from navigator.lib.drives import Drive, DriveGone, Location, drive_of
 from navigator.lib.file_ops.clip import CLIP
@@ -1043,7 +1043,12 @@ class Panel(Places, Tagging, Modes, QuickSearching, Mouse, InfoLines, Painting, 
         shown = [key for key in self.DETAIL_ORDER
                  if key in wanted and (key not in self.ARCHIVE_ONLY or in_archive)
                  and not (key == "links" and in_archive)]
+        # The plugins' columns, after Navigator's and the first to go.
+        _ = panel_extras.REVISION.n  # read for the dependency
+        added = panel_extras.COLUMNS
+        shown += list(added)
         widths = {key: width for key, (_, width, _) in self.DETAIL_COLUMNS.items()}
+        widths.update({key: column.width for key, column in added.items()})
         widths["owner"] = self._owner_width()
         widths["date"] = country.stamp_width()
         # As wide as its heading in the language, which may be wider than five.
@@ -1052,7 +1057,7 @@ class Panel(Places, Tagging, Modes, QuickSearching, Mouse, InfoLines, Painting, 
         def rest() -> int:
             return inner - sum(widths[key] + 1 for key in shown)
 
-        for key in self.DROP_ORDER:
+        for key in (*reversed(list(added)), *self.DROP_ORDER):
             if rest() >= self.MIN_NAME_WIDTH:
                 break
             if key in shown:

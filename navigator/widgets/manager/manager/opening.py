@@ -246,8 +246,21 @@ class Opening(_Base):
         desktop = self.desktop
         if entry is None or entry.is_dir or desktop is None:
             return
+        from navigator.lib.viewer import registry
         from navigator.lib.viewer.table import is_table
 
+        if registry.VIEWERS and not plain and mode is None:
+            # A plugin's viewer for this name, asked before Navigator's own;
+            # one that answers False -- or fails -- leaves the file to the next.
+            place = panel.entry_location(entry)
+            for kind in registry.viewers_for(entry.name):
+                try:
+                    if await kind.open(self, place):
+                        return
+                except Exception as error:
+                    from navkit.hooks import HOOKS
+
+                    HOOKS.report(error, f"viewer of {kind.owner or 'unnamed'} for {entry.name}")
         if not plain and (mode == "sheet" or (mode is None and is_table(entry.name))):
             local = panel.location.is_local or entry.directory is not None
             place = entry.path_in(panel.path) if local else panel.entry_location(entry)

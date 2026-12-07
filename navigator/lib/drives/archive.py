@@ -47,6 +47,7 @@ import zipfile
 import zlib
 from dataclasses import dataclass, field
 from pathlib import Path, PurePosixPath
+from collections.abc import Callable
 from typing import IO, Any
 
 from navigator.lib.drives.base import CHMOD, RENAME, SYMLINK, WRITE, Child, Drive, FileStat
@@ -142,7 +143,83 @@ TOOL_KINDS = ("7z", "rar")
 
 #: The kinds read and never written (``members.ListedArchive``): every step
 #: that would change one is ``EROFS``, and its capabilities grey them.
-READ_ONLY_KINDS = ("deb", "rpm", "cpio", "squashfs", "ar")
+READ_ONLY_KINDS: list[str] = ["deb", "rpm", "cpio", "squashfs", "ar"]
+
+
+@dataclass(frozen=True)
+class Reader:
+    """A format a plugin reads (:func:`register_reader`)."""
+
+    #: What the archive is called: a panel's title says it (``KIND:``) and
+    #: ``ArchiveDrive.kind`` is it.  Not one of Navigator's.
+    kind: str
+    #: ``sniff(local, head)``: whether *local*, whose first 512 bytes are *head*, is one.
+    sniff: Callable[[Path, bytes], bool]
+    #: ``open(local, job)``: a :class:`~navigator.lib.drives.members.ListedArchive`
+    #: -- ``infolist()`` of ``ToolInfo``, ``open(info)``, ``close()`` -- read-only.
+    open: Callable[[Path, Any], Any]
+    owner: str = ""
+
+
+#: The readers plugins added, asked before Navigator's own.
+READERS: list[Reader] = []
+
+
+def register_reader(kind: str, sniff: Callable[[Path, bytes], bool], open: Callable[[Path, Any], Any], *,
+                    masks: str = "", owner: str = "") -> Reader:
+    """Enter on a file *sniff* says is *kind* goes inside it, listed by what
+    *open* returns; read-only, like a deb.  *masks* (``*.foo;*.bar``) are
+    names that are archives -- coloured so, Enter going inside them -- as
+    :func:`navigator.lib.appearance.filetypes.add_archive_masks` says; without
+    them Enter on the file runs it as any file.  What *sniff* or *open*
+    raises is reported (``errors.log``): the first is "no", the second "not an
+    archive".  ``ValueError`` for a kind in use.  Undone by :func:`unregister_reader`."""
+    from navigator.lib.appearance import filetypes
+
+    known = {reader.kind for reader in READERS} | set(READ_ONLY_KINDS) | set(TOOL_KINDS) | {"zip", "tar", STREAM}
+    if not kind or kind in known:
+        raise ValueError(f"there is an archive kind {kind!r} already")
+    reader = Reader(kind, sniff, open, owner)
+    READERS.append(reader)
+    READ_ONLY_KINDS.append(kind)
+    if masks:
+        filetypes.add_archive_masks(f"reader:{kind}", masks)
+    return reader
+
+
+def unregister_reader(kind: str) -> None:
+    from navigator.lib.appearance import filetypes
+
+    READERS[:] = [reader for reader in READERS if reader.kind != kind]
+    if kind in READ_ONLY_KINDS and kind not in ("deb", "rpm", "cpio", "squashfs", "ar"):
+        READ_ONLY_KINDS.remove(kind)
+    filetypes.remove_archive_masks(f"reader:{kind}")
+
+
+def _plugin_open(local: Path, job: Any) -> tuple[str, Any, str, Path | None] | None:
+    """*local* opened by the first plugin reader that says it is one, or None."""
+    from navkit.hooks import HOOKS
+
+    try:
+        with open(local, "rb") as file:
+            head = file.read(512)
+    except OSError:
+        return None
+    for reader in list(READERS):
+        try:
+            if not reader.sniff(local, head):
+                continue
+        except Exception as error:
+            HOOKS.report(error, f"{reader.kind} archive reader of {reader.owner or 'unnamed'}: sniffing")
+            continue
+        try:
+            return reader.kind, reader.open(local, job), "", None
+        except NotAnArchive:
+            raise
+        except Exception as error:
+            HOOKS.report(error, f"{reader.kind} archive reader of {reader.owner or 'unnamed'}: opening")
+            raise NotAnArchive(str(error) or type(error).__name__) from error
+    return None
 
 #: A single compressed file (:mod:`navigator.lib.drives.stream`): its one
 #: member may be written over, nothing else.
@@ -1086,6 +1163,10 @@ def _open(local: Path, password: str = "", job: Any = None) -> tuple[str, Any, s
     passes that decompress."""
     from navigator.lib.drives import arctool, cpio, debpkg, members, rpmpkg, squashfs
 
+    if READERS:
+        found = _plugin_open(local, job)
+        if found is not None:
+            return found
     kind = arctool.kind_of(local)
     if kind is not None:
         return kind, _tool_archive(local, kind, password), "", None
@@ -1358,6 +1439,6 @@ def keep_open(drive: ArchiveDrive) -> ArchiveDrive:
 
 
 __all__ = ["ARCHIVE_SITE", "ArchiveDrive", "ArchiveOptions", "FORMATS", "LEVELS", "LEVEL_NAMES", "NEW_KINDS",
-           "NeedPassword", "NeedsTool", "NotAnArchive", "READ_ONLY_KINDS", "STREAM", "TOOL_KINDS", "can_encrypt", "close_all", "find",
+           "NeedPassword", "NeedsTool", "NotAnArchive", "READERS", "READ_ONLY_KINDS", "Reader", "STREAM", "TOOL_KINDS", "register_reader", "unregister_reader", "can_encrypt", "close_all", "find",
            "format_missing", "hold", "leave", "level_of", "new_kind", "keep_open", "open_archive", "pending",
            "release_unheld", "release_unused"]

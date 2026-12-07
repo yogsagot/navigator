@@ -25,6 +25,7 @@ from navigator.lib.config.bookmarks import bookmarked_paths
 from navigator.lib.drives import DriveGone, drive_of
 from navigator.lib.file_ops.clip import CLIP
 from navigator.lib.drives.listing import DirEntry
+from navigator.lib.appearance import panel_extras
 from navigator.lib.system import gitstatus
 from navigator.settings import SETTINGS
 from navigator.widgets.manager.panel.helpers import fit_text, text_width, window_text
@@ -171,9 +172,27 @@ class Painting(_Base):
     GIT_CELLS = 3
 
     @property
+    def decoration_cells(self) -> int:
+        """The cells plugins' decorations take before the git letter's:
+        one each, while its ``when`` says this panel has it
+        (:mod:`navigator.lib.appearance.panel_extras`)."""
+        _ = panel_extras.REVISION.n  # read for the dependency: one is added or taken away
+        return len(panel_extras.active(self)) if panel_extras.DECORATIONS else 0
+
+    @property
     def git_cells(self) -> int:
-        """:data:`GIT_CELLS` while the directory shown is in a work tree, else none."""
-        return self.GIT_CELLS if self.git is not None else 0
+        """The cells at the end of a name that are not the name's: :data:`GIT_CELLS`
+        while the directory shown is in a work tree, and one for each plugin
+        decoration.  (Named for the first, which was the only one.)"""
+        return (self.GIT_CELLS if self.git is not None else 0) + self.decoration_cells
+
+    def column_text(self, key: str, item: DirEntry) -> str:
+        """What detailed column *key* shows for *item*: a ``DirEntry`` property
+        of Navigator's, or a plugin's column's text."""
+        column = panel_extras.COLUMNS.get(key)
+        if column is not None:
+            return panel_extras.column_text(column, item)
+        return getattr(item, self.DETAIL_COLUMNS[key][2])
 
     def git_mark(self, item: DirEntry) -> str:
         """*item*'s letter (:mod:`navigator.lib.system.gitstatus`), or a blank."""
@@ -422,10 +441,22 @@ class Painting(_Base):
             surface.draw_text(x, y, mark, sign, gutter)
         git = self.git_cells if width > gutter + self.git_cells else 0
         if git:
-            mark = self.git_mark(item)
-            letter = style if selected or mark == " " else self.part_style(
-                "git", classes=(gitstatus.CLASSES.get(mark, "modified"),))
-            surface.draw_text(x + width - 2, y, mark, letter, 1)
+            # Right to left: the git letter (a blank either side), then the
+            # plugins' decorations, the last registered nearest the letter.
+            tail = x + width
+            if self.git is not None:
+                mark = self.git_mark(item)
+                letter = style if selected or mark == " " else self.part_style(
+                    "git", classes=(gitstatus.CLASSES.get(mark, "modified"),))
+                surface.draw_text(tail - 2, y, mark, letter, 1)
+                tail -= self.GIT_CELLS
+            for each in reversed(panel_extras.active(self)) if panel_extras.DECORATIONS else ():
+                tail -= 1
+                found = panel_extras.mark_of(each, self, item)
+                if found is not None:
+                    char, css = found
+                    surface.draw_text(tail, y, char, style if selected else self.part_style(
+                        "git", classes=(css,)), 1)
         if width > gutter + git:
             room = width - gutter - git
             name = window_text(reveal(item.name, REVEALED), offset, room, self.ellipsis)
@@ -446,7 +477,7 @@ class Painting(_Base):
                 if selected:
                     # The cursor bar covers the dividers; draw them back in it.
                     surface.draw_text(x - 1, y, self.divider_glyph, style, 1)
-                text = getattr(item, self.DETAIL_COLUMNS[key][2])
+                text = self.column_text(key, item)
                 if key == "links":
                     text = text.rjust(width)  # a count, right-aligned as ``ls -l`` has it
                 surface.draw_text(x, y, fit_text(text, width, self.ellipsis), style, width)
@@ -491,6 +522,9 @@ class Painting(_Base):
     def heading(key: str) -> str:
         """The column *key*'s heading in the current language: ``name`` or
         one of :data:`DETAIL_COLUMNS`, whose headings are these in English."""
+        added = panel_extras.COLUMNS.get(key)
+        if added is not None:
+            return added.heading
         return {
             "name": tr("Name"),
             "size": tr("Size"),

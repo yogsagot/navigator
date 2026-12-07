@@ -5,10 +5,10 @@ description: Plugins and hooks -- navkit/hooks.py (HOOKS, declare, Hooks.on/befo
 
 # Plugins and hooks
 
-Not DN's: DOS Navigator had none. **Steps 1-3 of the plugin work are here**: the loader, the hook bus and the first
-registries (commands, keys, settings sections, key tables, desktop-state kinds, stylesheets, help roots, menu items). The
-domain registries (link protocols, archive readers, viewer modes, panel columns, popup contributions, Settings dialog
-pages) are still hard-coded -- see *What is still closed* below.
+Not DN's: DOS Navigator had none. **Steps 1-4 of the plugin work are here**: the loader, the hook bus, the first
+registries (commands, keys, settings sections, key tables, desktop-state kinds, stylesheets, help roots, menu items) and
+the domain ones (connection schemes, archive readers, F3 viewers and Markup formats, layered `.ini` data, panel columns and
+decorations). Popup contributions and Settings dialog pages are still hard-coded -- see *What is still closed* below.
 
 ## The contract with a plugin author
 
@@ -64,6 +64,18 @@ slug and `_NAME`).
 | `add_menu_item/submenu/line(menu, ...)` | `MenuContainer.add_*` | removed again when the plugin goes; call from `start` (the menu exists) |
 | `register_package(pkg)` | `navml.register` + `i18n.register_package` | step 1 |
 
+### The domains (step 4)
+
+| Host method | Registry | Notes |
+|---|---|---|
+| `register_scheme(scheme, module, sign=, name=, hint=, as_written=, caption=, connect=)` | `sessions.register_scheme`: `SCHEMES`, `PROTOCOLS`, `EXTRA_HINT`, `location.AS_WRITTEN` (now a `set`), `LINK_ENTRIES` | `module` has `available()` and `connect(site, answers)`. **Navigator's link boxes are made for its own protocols** (`FAMILIES`, `ConnectDialog`'s if-chains, the Link menu's `.nml`), so a plugin brings its own box: `caption` + `async connect(shell, panel)` add a *New ... link* to the Alt+F1 box's *Link* (`link_section`) and `Shell.navy_link(panel, scheme=)` calls it; it connects through `shell.go_remote(panel, Location(...))`, which asks the generic password/passphrase/host-key questions. The Utilities > Link menu, the Saved links editor and Remote shell are not extended; a plugin may add a menu item and `profiles.save` for itself. `unregister_scheme` closes that scheme's open connections |
+| `register_archive_reader(kind, sniff(path, head512), open(path, job), masks=)` | `archive.register_reader`: `READERS`, `READ_ONLY_KINDS` (now a `list`), `filetypes.add_archive_masks` | asked **first**, in `archive._open`; `open` returns a `members.ListedArchive` (read-only, so the plugin gets listing, reading, extract and test for free); a failing `sniff` is "no", a failing `open` is `NotAnArchive`; `masks` extend the `archive` file type so Enter goes inside |
+| `register_viewer(masks, async open(manager, place) -> bool)` | `navigator.lib.viewer.registry.VIEWERS` | asked at the top of `Manager.view` (not Alt+F3, not an asked-for mode); False or a raise passes the file on |
+| `register_markup_format(name, masks, render, label=, short=)` | `registry.MARKUP_FORMATS` | name becomes `plugin_<slug>_<name>`; found by `MarkupView.format_by_name` **after** the five built-ins; `helpers._renderer`, `format_label` and the Options label know it. Not in the editor's preview |
+| `add_config_layer(file, text or Path)` | `associations.add_layer` / `LAYERS` | for `extensions.ini`, `viewers.ini`, `editors.ini`, `quickrun.ini` (through `associations.read`), `highlight.ini` (`read_rules`) and `lsp.ini` (`config.read`): sections **after** the user's, so theirs win; `layer_revision` is part of those two readers' cache stamps. A layer that will not parse or read is reported and left out |
+| `register_panel_column(key, heading, width, text(entry))` | `panel_extras.COLUMNS` | always shown while loaded, dropped first, sorts nothing; `Painting.column_text` is the one place a row, the info panel and the tooltips ask; `REVISION` is a reactive the `detail_columns` computed reads so a late add repaints |
+| `register_panel_decoration(key, mark(panel, entry) -> (char, class), when=)` | `panel_extras.DECORATIONS` | one cell each, left of the git letter, painted in `Panel::git` with the class; counted in `Painting.git_cells` (which now means *all* cells at a name's end), so every layout that reserved the git letter reserves them |
+
 There is deliberately **no window-by-name registry**: `app.shell.desktop.open(window)` already opens a plugin window, and
 `register_window_kind`'s `make` covers restoring one.
 
@@ -85,6 +97,7 @@ There is deliberately **no window-by-name registry**: `app.shell.desktop.open(wi
 
 ## What is still closed (later steps)
 
-The Settings dialog's pages, `SCHEMES`/`FAMILIES`/the Link menu and connect dialog, archive readers, F3's dispatch,
-panel columns and `DirEntry`, undo record types, popup menus (panel context menu, bookmarks box, F2 user menu), layered
-`.ini` data (highlight/lsp/extensions/viewers).
+The Settings dialog's pages, the Utilities > Link menu / Saved links editor / Remote shell for a plugin's protocol,
+sorting by a plugin column and choosing which plugin columns show (*Columns Setup*), new fields on `DirEntry`, undo
+record types, popup menus (panel context menu, bookmarks box, F2 user menu), a Markup format in the editor's preview,
+layering `menu.ini` and `macros.ini`.

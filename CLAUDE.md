@@ -300,7 +300,7 @@ Each was found by running something, not by reasoning; the owning skill has the 
 | `navigator-elevation` | *As root*: sudo/pkexec, the root helper and `RootDrive`, wiring an operation to offer it |
 | `i18n` | `tr`/`tr_n`, TOML catalogues, generated live captions and yielding bindings, `--language`, `tools/i18n.py` |
 | `navkit-bidi` | Hebrew/Arabic layout (`navkit/bidi.py`), `draw_runs`, the mirrored screen, `Widget.mirrors`, `--direction`, kitty/VTE handling |
-| `navigator-plugins` | the plugin loader (`navigator.plugins` entry points, `plugins/` beside `navigator.ini`, `register`/`start`/`stop`, `--no-plugins`, `[plugins]` in navigator.ini) navkit's hook bus (`HOOKS`, declared names, `before` veto/`after`/`fire`, where each is fired) and what a plugin registers (`Host.register_*`: commands, keys, settings sections, key tables, window kinds, stylesheets, help) |
+| `navigator-plugins` | the plugin loader (`navigator.plugins` entry points, `plugins/` beside `navigator.ini`, `register`/`start`/`stop`, `--no-plugins`, `[plugins]` in navigator.ini) navkit's hook bus (`HOOKS`, declared names, `before` veto/`after`/`fire`, where each is fired) and what a plugin registers (`Host.register_*`: commands, keys, settings sections, key tables, window kinds, stylesheets, help, connection schemes, archive readers, F3 viewers and Markup formats, `.ini` layers, panel columns and decorations) |
 | `release-packaging` | PyPI, version, `.deb`/`.rpm`, repositories, GPG, release workflow |
 | `dn-porting` | finding DN's source, naming after it, recording departures |
 

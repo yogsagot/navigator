@@ -310,6 +310,15 @@ def link_section(menu: Any, *, before: Any = None, glyphs: int = glyphs_module.G
             extra = sessions.EXTRA_HINT.get(scheme)
             new.tooltip = "\n".join([why] + ([tr("Install {extra}").format(extra=extra)] if extra else []))
         found[id(new)] = scheme
+    # A plugin's protocols, each with the caption and the box it brought.
+    for added in sessions.LINK_ENTRIES:
+        new = link.add_item(added.caption)
+        why = sessions.available(added.scheme)
+        if why is not None:
+            new.disabled = True
+            new.key = sessions.EXTRA_HINT.get(added.scheme, "")
+            new.tooltip = "\n".join([why] + ([tr("Install {extra}").format(extra=new.key)] if new.key else []))
+        found[id(new)] = added.scheme
     # Whatever the desktop's GVfs or KIO reaches: a URI asked (``Shell.gvfs_link``).
     from navigator.lib.system import desktop
 

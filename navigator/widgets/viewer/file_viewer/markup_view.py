@@ -21,7 +21,7 @@ from navkit.screen import Surface
 from navml.background import Outcome
 
 from navigator.settings import SETTINGS
-from navigator.lib.viewer import image, markdown, pdf, rst
+from navigator.lib.viewer import image, markdown, pdf, registry, rst
 from navigator.lib.viewer.layout import RENDER_LIMIT
 from navigator.lib.viewer import WHOLE_LINE
 from navigator.widgets.viewer.file_viewer.helpers import _RENDERER, _lay_out, _picture, _when_here
@@ -57,7 +57,8 @@ class MarkupView(_Base):
             if on and any(fnmatch.fnmatchcase(name, mask.strip().lower())
                           for mask in masks.split(";") if mask.strip()):
                 return format
-        return ""
+        # A plugin's, when none of ours takes it.
+        return registry.markup_format_for(name) if registry.MARKUP_FORMATS else ""
 
     def format_label(self) -> str:
         """What the mark calls the format: *Image*, *PDF*, *HTML*, *reST*, *Markdown*."""
@@ -70,7 +71,8 @@ class MarkupView(_Base):
             return tr("HTML")
         if format == "rst":
             return tr("reST")
-        return tr("Markdown")
+        added = registry.MARKUP_FORMATS.get(format)
+        return added.label if added is not None else tr("Markdown")
 
     @property
     def can_render(self) -> bool:

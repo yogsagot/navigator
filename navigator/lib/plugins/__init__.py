@@ -217,6 +217,92 @@ class Host:
         self.on_close(lambda: pages.unregister_root(self.help_prefix))
         return self.help_prefix
 
+    # -- what a plugin adds to the domains: drives, archives, F3, panels, ini data ----------
+
+    def register_scheme(self, scheme: str, module: Any, *, sign: str = "", name: str = "", hint: str = "",
+                        as_written: bool = False, caption: str = "", connect: Callable[..., Any] | None = None) -> None:
+        """``scheme://`` places are connections made by *module* (its name, or
+        the module: ``available() -> str | None`` and ``connect(site, answers) ->
+        Drive``).  With *caption* and *connect* -- ``async def connect(shell,
+        panel) -> bool``, which asks what it needs and goes there through
+        ``shell.go_remote(panel, Location(Site(...), path))`` -- the Alt+F1 box's *Link*
+        has a *New ... link* for it.  The scheme is global (``ValueError`` for
+        one in use); see :func:`navigator.lib.drives.sessions.register_scheme`."""
+        from navigator.lib.drives import sessions
+
+        sessions.register_scheme(scheme, getattr(module, "__name__", module), sign=sign, name=name, hint=hint,
+                                 as_written=as_written, caption=caption, connect=connect, owner=self.name)
+        self.on_close(lambda: sessions.unregister_scheme(scheme))
+
+    def register_archive_reader(self, kind: str, sniff: Callable[[Any, bytes], bool],
+                                open: Callable[[Any, Any], Any], *, masks: str = "") -> None:
+        """Enter on a file *sniff(path, first 512 bytes)* says is *kind* goes
+        inside it, as ``open(path, job)`` lists it (a
+        ``navigator.lib.drives.members.ListedArchive``), read-only.  *masks*
+        (``*.foo;*.bar``) make such names archives in the panel's colours.
+        Asked before Navigator's own readers.  *kind* is global."""
+        from navigator.lib.drives import archive
+
+        archive.register_reader(kind, sniff, open, masks=masks, owner=self.name)
+        self.on_close(lambda: archive.unregister_reader(kind))
+
+    def register_viewer(self, masks: str, open: Callable[[Any, Any], Any]) -> None:
+        """F3 on a name matching *masks* goes to ``async def open(manager,
+        place) -> bool`` first -- *place* a ``Location``, on any drive; False
+        passes the file on.  Not for Alt+F3's plain viewer nor an asked-for mode."""
+        from navigator.lib.viewer import registry
+
+        kind = registry.register_viewer(masks, open, owner=self.name)
+        self.on_close(lambda: registry.unregister_viewer(kind))
+
+    def register_markup_format(self, name: str, masks: str, render: Callable[..., Any], *, label: str,
+                               short: str = "") -> str:
+        """Markup view renders names matching *masks*, when none of Navigator's
+        formats takes them, with ``render(data, width, *, codec, unicode)`` (on a
+        thread) into a ``navigator.lib.viewer.layout.Layout``; *label* names it in
+        the mark.  The format's name, which is :attr:`slug`-prefixed."""
+        from navigator.lib.viewer import registry
+
+        full = f"plugin_{self.slug}_{name}"
+        registry.register_markup_format(full, masks, render, label=label, short=short, owner=self.name)
+        self.on_close(lambda: registry.unregister_markup_format(full))
+        return full
+
+    def add_config_layer(self, file_name: str, source: Any) -> None:
+        """Sections for ``extensions.ini``, ``viewers.ini``, ``editors.ini``,
+        ``quickrun.ini``, ``highlight.ini`` or ``lsp.ini`` -- *source* the text or a
+        ``Path`` -- read **after** the user's own, so the user's always win.  Call
+        it in ``register``: a lexer or server already looked up is not looked up again."""
+        from navigator.lib.config import associations
+
+        associations.add_layer(file_name, source, self.name)
+        self.on_close(lambda: associations.remove_layers(self.name))
+
+    def register_panel_column(self, key: str, heading: str, width: int, text: Callable[[Any], str], *,
+                              description: str = "") -> str:
+        """A column in every panel's detailed view, shown while the plugin is
+        loaded, dropped first when the panel is narrow, sorting nothing:
+        ``text(entry)`` for a ``DirEntry``, quick, on the loop.  The column's
+        key, :attr:`slug`-prefixed."""
+        from navigator.lib.appearance import panel_extras
+
+        full = f"plugin_{self.slug}_{key}"
+        panel_extras.register_column(full, heading, width, text, description=description, owner=self.name)
+        self.on_close(lambda: panel_extras.unregister_column(full))
+        return full
+
+    def register_panel_decoration(self, key: str, mark: Callable[[Any, Any], tuple[str, str] | None], *,
+                                  when: Callable[[Any], bool] | None = None) -> str:
+        """One cell at the end of every name in a panel where ``when(panel)`` is
+        true: ``mark(panel, entry) -> (character, class) | None``, painted in
+        the ``Panel::git`` part with that class.  The key, :attr:`slug`-prefixed."""
+        from navigator.lib.appearance import panel_extras
+
+        full = f"plugin_{self.slug}_{key}"
+        panel_extras.register_decoration(full, mark, when=when, owner=self.name)
+        self.on_close(lambda: panel_extras.unregister_decoration(full))
+        return full
+
     def add_menu_item(self, menu: Any, text: str, command: Any = None, key: str = "", *,
                       before: Any = None, after: Any = None) -> Any:
         """``menu.add_item(...)`` (a menu bar or a submenu, found as

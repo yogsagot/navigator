@@ -98,7 +98,7 @@ class InfoLines(_Base):
                 text = fit_text(text, width, self.ellipsis)
                 text = " " * (width - text_width(text)) + text
             else:
-                text = fit_text(getattr(entry, self.DETAIL_COLUMNS[key][2]), width, self.ellipsis)
+                text = fit_text(self.column_text(key, entry), width, self.ellipsis)
                 if key == "links":
                     text = text.rjust(width)
             pieces.append((x, text))

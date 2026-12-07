@@ -35,6 +35,7 @@ from dataclasses import dataclass
 from functools import lru_cache
 from typing import Any, Sequence
 
+from navigator.lib.config import associations
 from navigator.lib.config.associations import HIGHLIGHT, TEMPLATES, path_of
 from navigator.lib.appearance.filetypes import patterns
 
@@ -228,7 +229,7 @@ def default_rules() -> Rules:
     return parse_rules(TEMPLATES[HIGHLIGHT], HIGHLIGHT)
 
 _rules_lock = threading.Lock()
-_rules_cache: dict[str, tuple[tuple[int, int], Rules]] = {}
+_rules_cache: dict[str, tuple[tuple[int, int, int], Rules]] = {}
 
 
 def read_rules() -> Rules:
@@ -237,11 +238,12 @@ def read_rules() -> Rules:
     broken file is not worth failing to open the text over).  Touches the
     file system: run it on a thread."""
     path = path_of(HIGHLIGHT)
+    revision = associations.layer_revision
     try:
         info = os.stat(path)
     except OSError:
-        return default_rules()
-    stamp = (info.st_mtime_ns, info.st_size)
+        return _layered(default_rules())
+    stamp = (info.st_mtime_ns, info.st_size, revision)
     with _rules_lock:
         cached = _rules_cache.get(str(path))
         if cached is not None and cached[0] == stamp:
@@ -250,8 +252,25 @@ def read_rules() -> Rules:
         rules = parse_rules(path.read_text(encoding="utf-8", errors="replace"), str(path))
     except (OSError, ValueError):
         rules = default_rules()
+    rules = _layered(rules)
     with _rules_lock:
         _rules_cache[str(path)] = (stamp, rules)
+    return rules
+
+
+def _layered(rules: Rules) -> Rules:
+    """*rules* with the plugins' layers of ``highlight.ini`` after them: their
+    sections are tried after every one of the file's, and ``[*]`` stays the file's."""
+    from dataclasses import replace
+
+    for source, text in associations.layer_texts(HIGHLIGHT):
+        try:
+            more = parse_rules(text, source)
+        except ValueError as error:
+            associations._report(error, source)
+            continue
+        rules = replace(rules, masks=rules.masks + more.masks, shebangs=rules.shebangs + more.shebangs,
+                        editor=rules.editor + more.editor)
     return rules
 
 

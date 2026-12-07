@@ -21,6 +21,7 @@ from navigator.lib import highlight
 
 from navigator.lib.appearance import icons
 from navigator.lib import viewer as viewer_model
+from navigator.lib.viewer import registry
 from navigator.widgets.editor.commands import (
     ChooseFileType,
     SwitchBlock,
@@ -130,6 +131,9 @@ def _format_label(viewer: Any) -> str:
         return option_label(tr("HTML"), HTML, viewer.glyphs)
     if format == "rst":
         return option_label(tr("RST"), RST, viewer.glyphs)
+    added = registry.MARKUP_FORMATS.get(format)
+    if added is not None:
+        return option_label(added.short or added.label, MARKDOWN, viewer.glyphs)
     return option_label(tr("MD"), MARKDOWN, viewer.glyphs)
 
 

@@ -87,6 +87,10 @@ class Links(_Base):
             scheme = request.scheme
         if scheme == "gvfs":
             return await self.gvfs_link(panel)
+        added = sessions.link_entry(scheme)
+        if added is not None and request is None:
+            # A plugin's protocol: its own box, which connects through go_remote.
+            return bool(await added.connect(self, panel))
         if request is None:
             # Every protocol's menu item, and the Link box's *New ... link*:
             # its connection manager.  A *request* (filled in from elsewhere)

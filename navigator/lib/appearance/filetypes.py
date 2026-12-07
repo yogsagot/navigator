@@ -152,6 +152,33 @@ def use_masks(masks: dict[str, str]) -> bool:
     return True
 
 
+#: What plugins added to the ``archive`` mask, by owner (:func:`add_archive_masks`).
+_archive_extras: dict[str, str] = {}
+
+
+def add_archive_masks(owner: str, mask: str) -> None:
+    """Names matching *mask* (``;``-separated, as :data:`CATEGORIES`) are
+    archives too -- coloured as one, and Enter goes inside them -- for *owner*:
+    a plugin that reads a format Navigator does not.  Taken back with
+    :func:`remove_archive_masks`.  A listing already painted keeps its colours
+    until it is read again."""
+    _archive_extras[owner] = mask
+    _reindex_archives()
+
+
+def remove_archive_masks(owner: str) -> None:
+    if _archive_extras.pop(owner, None) is not None:
+        _reindex_archives()
+
+
+def _reindex_archives() -> None:
+    global _BY_EXTENSION, _OTHERS
+    _masks["archive"] = ";".join([CATEGORIES["archive"], *_archive_extras.values()])
+    _BY_EXTENSION, _OTHERS = _index(_masks)
+    group_of.cache_clear()
+    category_of.cache_clear()
+
+
 #: DN's ``TType`` order, which *Group* sorts by: ``ttDirectory``, ``ttExec``,
 #: ``ttArc``, then the custom groups (``ttCust1``..``ttCust5``) -- here the
 #: categories after ``archive``, in their order -- and last, everything else.

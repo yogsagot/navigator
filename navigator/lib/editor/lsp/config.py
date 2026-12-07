@@ -26,6 +26,7 @@ from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
 
+from navigator.lib.config import associations
 from navigator.lib.config.associations import LSP, TEMPLATES, path_of, patterns
 
 #: What ``roots`` is when a section does not say: the usual project files.
@@ -87,18 +88,19 @@ def default_specs() -> tuple[ServerSpec, ...]:
 
 
 _lock = threading.Lock()
-_cache: dict[str, tuple[tuple[int, int], tuple[ServerSpec, ...]]] = {}
+_cache: dict[str, tuple[tuple[int, int, int], tuple[ServerSpec, ...]]] = {}
 
 
 def read() -> tuple[ServerSpec, ...]:
     """``lsp.ini``, read again only once it has changed.  Touches the disk:
     run it on a thread."""
     path = path_of(LSP)
+    revision = associations.layer_revision
     try:
         info = os.stat(path)
     except OSError:
-        return default_specs()
-    stamp = (info.st_mtime_ns, info.st_size)
+        return _layered(default_specs())
+    stamp = (info.st_mtime_ns, info.st_size, revision)
     with _lock:
         cached = _cache.get(str(path))
         if cached is not None and cached[0] == stamp:
@@ -107,8 +109,19 @@ def read() -> tuple[ServerSpec, ...]:
         specs = parse(path.read_text(encoding="utf-8", errors="replace"), str(path))
     except (OSError, ValueError):
         specs = default_specs()
+    specs = _layered(specs)
     with _lock:
         _cache[str(path)] = (stamp, specs)
+    return specs
+
+
+def _layered(specs: tuple[ServerSpec, ...]) -> tuple[ServerSpec, ...]:
+    """*specs* with the plugins' layers of ``lsp.ini`` after them."""
+    for source, text in associations.layer_texts(LSP):
+        try:
+            specs = specs + parse(text, source)
+        except ValueError as error:
+            associations._report(error, source)
     return specs
 
 

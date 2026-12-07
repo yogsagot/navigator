@@ -13,7 +13,7 @@ from navkit.bidi import order_cells
 from navml.background import Background
 
 from navigator.lib import highlight
-from navigator.lib.viewer import image, markdown, pdf, rst
+from navigator.lib.viewer import image, markdown, pdf, registry, rst
 from navigator.lib.viewer.layout import Layout
 from navigator.lib.viewer import NotYet
 
@@ -59,6 +59,9 @@ def _renderer(format: str) -> Any:
     """*format*'s renderer.  HTML's is imported on first use: ``html.parser``
     is a few milliseconds of every start, the quick view being in the
     file manager's markup whether or not it is ever shown."""
+    if format not in RENDERERS:
+        # A plugin's (``navigator.lib.viewer.registry``).
+        return registry.MARKUP_FORMATS[format].render
     found = RENDERERS[format]
     if found is None:
         from navigator.lib.viewer import html

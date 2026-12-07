@@ -21,7 +21,9 @@ and says so through :func:`available`.
 
 from __future__ import annotations
 
+import asyncio
 import importlib
+import re
 import threading
 import time
 import weakref
@@ -106,6 +108,80 @@ PROTOCOLS: dict[str, tuple[str, str]] = {
     "gdrive": ("GDRIVE", "Google Drive"),
     "kdeconnect": ("KDECONNECT", "KDE Connect"),
 }
+
+
+@dataclass(frozen=True)
+class LinkEntry:
+    """A *New ... link* in the Alt+F1 box's *Link* that a plugin added: its
+    caption (with its ``~hotkey~``, translated by the plugin), the scheme it
+    stands for, and ``connect(shell, panel)`` -- an ``async def`` that asks
+    what it needs, connects through ``shell.go_remote(panel, Location(...))`` and
+    answers whether the panel got there."""
+
+    scheme: str
+    caption: str
+    connect: Callable[..., Any]
+    owner: str = ""
+
+
+#: The links plugins add to the Alt+F1 box, in the order registered.
+LINK_ENTRIES: list[LinkEntry] = []
+
+
+def register_scheme(scheme: str, module: str, *, sign: str = "", name: str = "", hint: str = "",
+                    as_written: bool = False, caption: str = "",
+                    connect: Callable[..., Any] | None = None, owner: str = "") -> None:
+    """Make *scheme* a connection: ``scheme://...`` places go to *module*
+    (a module name, importable: ``available() -> str | None`` and ``connect(site,
+    answers) -> Drive``, as :data:`SCHEMES` says), named *name* in boxes and
+    *sign* in a panel's title; *hint* is what to install when ``available()``
+    says no.  *as_written*: the host is a name, kept in its case and
+    percent-encoded (``location.AS_WRITTEN``).  With *caption* and *connect*
+    (:class:`LinkEntry`) the Alt+F1 box's *Link* lists a *New ... link* that
+    runs it -- a plugin's own box, since Navigator's are made for its own
+    protocols.  ``ValueError`` for a scheme that is not one, or one that is
+    spoken already (Navigator's, GVfs's, KIO's, the Trash's).  Undone by
+    :func:`unregister_scheme`."""
+    from navigator.lib.drives import location
+    from navigator.lib.system.gio import GVFS_SCHEMES
+    from navigator.lib.system.kio import KIO_SCHEMES
+
+    if not re.fullmatch(r"[a-z][a-z0-9+.-]*", scheme):
+        raise ValueError(f"{scheme!r} is not a URL scheme")
+    if scheme in SCHEMES or scheme in GVFS_SCHEMES or scheme in KIO_SCHEMES or scheme in ("trash", "file", "arc"):
+        raise ValueError(f"{scheme}:// is spoken already")
+    if bool(caption) != (connect is not None):
+        raise ValueError("a link entry needs both a caption and a connect function")
+    if connect is not None and not asyncio.iscoroutinefunction(connect):
+        raise TypeError(f"connect for {scheme}:// must be `async def`")
+    SCHEMES[scheme] = module
+    PROTOCOLS[scheme] = (sign or scheme.upper(), name or sign or scheme.upper())
+    if hint:
+        EXTRA_HINT[scheme] = hint
+    if as_written:
+        location.AS_WRITTEN.add(scheme)
+    if connect is not None:
+        LINK_ENTRIES.append(LinkEntry(scheme, caption, connect, owner))
+
+
+def unregister_scheme(scheme: str) -> None:
+    """*scheme* no longer spoken: its connections closed, its tables cleared."""
+    from navigator.lib.drives import location
+
+    if scheme not in SCHEMES:
+        return
+    for drive in mounted():
+        if drive.site.scheme == scheme:
+            SESSIONS.close(drive.site)
+    for table in (SCHEMES, PROTOCOLS, EXTRA_HINT):
+        table.pop(scheme, None)
+    location.AS_WRITTEN.discard(scheme)
+    LINK_ENTRIES[:] = [entry for entry in LINK_ENTRIES if entry.scheme != scheme]
+
+
+def link_entry(scheme: str) -> LinkEntry | None:
+    """The plugin's *New ... link* for *scheme*, if it has one."""
+    return next((entry for entry in LINK_ENTRIES if entry.scheme == scheme), None)
 
 
 def protocol_sign(scheme: str) -> str:

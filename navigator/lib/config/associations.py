@@ -96,6 +96,71 @@ class Group:
         return any(fnmatch.fnmatchcase(name, pattern.lower()) for pattern in patterns(self.name))
 
 
+#: What plugins add under each file's own sections, by file name: ``(owner,
+#: source)``, a ``Path`` read when the file is or the text itself.  **After**
+#: the user's, so the first match -- the user's -- wins and a plugin only
+#: fills in what the file leaves open.
+LAYERS: dict[str, list[tuple[str, str | Path]]] = {}
+
+#: Bumped by every change to :data:`LAYERS`: what a reader that caches by the
+#: file's stamp adds to it (``highlight.read_rules``, ``lsp.config.read``).
+layer_revision = 0
+
+#: What can be layered: the files read by :func:`read`, and the two with a reader of their own.
+LAYERABLE = ()  # set below, once the names are all there
+
+
+def add_layer(file_name: str, source: str | Path, owner: str = "") -> None:
+    """Sections for *file_name* (``extensions.ini``, ``viewers.ini``,
+    ``editors.ini``, ``quickrun.ini``, ``highlight.ini`` or ``lsp.ini``), as
+    that file spells them -- *source* its text or a ``Path`` to it -- read
+    after the user's own.  A layer that does not parse is left out and
+    reported.  ``ValueError`` for another file.  Taken back by :func:`remove_layers`."""
+    global layer_revision
+    if file_name not in LAYERABLE:
+        raise ValueError(f"{file_name} takes no layers; {', '.join(LAYERABLE)} do")
+    LAYERS.setdefault(file_name, []).append((owner, source))
+    layer_revision += 1
+
+
+def remove_layers(owner: str) -> int:
+    """Every layer *owner* added, gone; how many."""
+    global layer_revision
+    gone = 0
+    for name in list(LAYERS):
+        kept = [layer for layer in LAYERS[name] if layer[0] != owner]
+        gone += len(LAYERS[name]) - len(kept)
+        if kept:
+            LAYERS[name] = kept
+        else:
+            del LAYERS[name]
+    if gone:
+        layer_revision += 1
+    return gone
+
+
+def layer_texts(file_name: str) -> list[tuple[str, str]]:
+    """*file_name*'s layers as ``(source name, text)``, in the order added; one
+    that cannot be read is reported and left out.  Touches the disk: on a thread."""
+    found: list[tuple[str, str]] = []
+    for owner, source in list(LAYERS.get(file_name, ())):
+        name = f"{owner or 'plugin'}:{file_name}"
+        if isinstance(source, Path):
+            try:
+                found.append((str(source), source.read_text(encoding="utf-8", errors="replace")))
+            except OSError as error:
+                _report(error, name)
+        else:
+            found.append((name, source))
+    return found
+
+
+def _report(error: BaseException, name: str) -> None:
+    from navkit.hooks import HOOKS
+
+    HOOKS.report(error, f"layer {name}")
+
+
 def path_of(file_name: str) -> Path:
     """Where *file_name* (one of :data:`TEMPLATES`') lives: beside ``navigator.ini``."""
     return config_dir() / file_name
@@ -135,10 +200,16 @@ def read(file_name: str) -> list[Group]:
     """
     path = path_of(file_name)
     try:
-        text = path.read_text(encoding="utf-8", errors="replace")
+        groups = parse(path.read_text(encoding="utf-8", errors="replace"), str(path))
     except FileNotFoundError:
-        return []
-    return parse(text, str(path))
+        groups = []
+    # The plugins', under the user's: the first match is the user's.
+    for source, text in layer_texts(file_name):
+        try:
+            groups.extend(parse(text, source))
+        except ValueError as error:
+            _report(error, source)
+    return groups
 
 
 def for_file(groups: list[Group], file_name: str) -> Group | None:
@@ -244,3 +315,6 @@ def seed_all() -> list[str]:
         except OSError as error:
             problems.append(f"{path_of(file_name)}: {error.strerror or error}")
     return problems
+
+
+LAYERABLE = (EXTENSIONS, VIEWERS, EDITORS, QUICK_RUN, HIGHLIGHT, LSP)

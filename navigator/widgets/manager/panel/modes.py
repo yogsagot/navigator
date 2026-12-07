@@ -14,7 +14,7 @@ from navkit.i18n import tr, tr_n
 from navkit.reactive import untracked
 from navkit.tooltip import lines as tooltip_lines, with_keys
 
-from navigator.lib.appearance import filetypes
+from navigator.lib.appearance import filetypes, panel_extras
 from navigator.lib.config import directory_settings
 from navigator.lib.drives import Location
 from navigator.settings import SETTINGS
@@ -280,6 +280,9 @@ class Modes(_Base):
     @staticmethod
     def column_description(key: str) -> str:
         """What column *key* shows, in a sentence: its title's longer self."""
+        added = panel_extras.COLUMNS.get(key)
+        if added is not None:
+            return added.description or added.heading
         return {
             "name": tr("The file's name"),
             "size": tr("The file's size"),
