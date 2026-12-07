@@ -126,6 +126,12 @@ a { color: inherit; }
   outline-offset: -1ch;
   box-shadow: 2ch 1rem 0 var(--shadow);
   min-width: 18ch;
+  /* A long menu (Language) scrolls inside what is left between the menu bar and the key bar. */
+  max-height: calc(100vh - var(--cell) * 3);
+  max-height: calc(100dvh - var(--cell) * 3);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: var(--bar-fg) var(--bar-bg);
 }
 .menubox a, .menubox button {
   display: block;
