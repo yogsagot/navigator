@@ -15,8 +15,8 @@ closed is listed below.
 URL since PyPI shows the README): keep it in step with any `Host` method or hook added here. **The example is
 `examples/plugins/protect`**, loaded through the real loader by `tests/test_example_plugin.py`; it uses vetoes, an
 after hook, a section, a command with a menu item and a key, a context-menu entry carrying a field, and a column.
-There is **no F1 Help page** for plugins: `tests/test_help_docs.py` holds every language to English's tree, so a page
-means 65 translations -- a decision for the help translation batch, not one to slip in.
+There is **no F1 Help page** for plugins, by decision: F1 Help is the user's manual, and writing plugins belongs in the
+software developer's manual, which does not exist yet. Until it does, `PLUGINS.md` is where plugin documentation goes.
 
 ## The contract with a plugin author
 
