@@ -27,6 +27,16 @@ The workflow builds the index for the pull request and prints its report, withou
 A later release appears in the index only once a pull request raises `reviewed` to it. `reviewed = "*"` lists every
 release unread, which is only for plugins Navigator's own maintainers write.
 
+## Plugins kept in this repository
+
+A plugin can also live in Navigator's own repository under `plugins/`, as `plugins/git` does: its entry says
+`source = "repo:plugins/git"`. The workflow builds its wheel (`python -m build`) the first time a version is seen,
+publishes it at `https://navigatorfm.org/plugins/wheels/` beside the index, and keeps every published one, as the apt
+pool keeps old packages. **A version's wheel is built once**, so the sha256 the index pins never changes; release a
+change by raising the version in the plugin's `plugin.toml` and `pyproject.toml`. When the code changed but the version
+did not, the report says so, and the published wheel stays. Navigator's own maintainers write these, so their entries
+say `reviewed = "*"`.
+
 ## Reviewing an entry
 
 Before merging, read the plugin's source at the release `reviewed` names. Look for what a plugin should not do:

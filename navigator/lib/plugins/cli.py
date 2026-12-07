@@ -48,9 +48,25 @@ TIMEOUT = 30
 NEXT_START = "It takes effect when Navigator next starts."
 
 
+#: The options before the verb that take a value.
+_VALUED = ("--config", "--index")
+
+
 def wants(argv: list[str]) -> bool:
-    """Whether *argv* is ``plugin VERB ...``: a plugin command, not a directory called *plugin*."""
-    return len(argv) >= 2 and argv[0] == "plugin" and (argv[1] in VERBS or argv[1] in ("-h", "--help", "--config"))
+    """Whether *argv* is ``plugin [OPTIONS] VERB ...``: a plugin command, not a
+    directory called *plugin*.  The options before the verb (``--config PATH``,
+    ``--index URL``, ``--help``) are skipped to find it."""
+    if not argv or argv[0] != "plugin":
+        return False
+    words = iter(argv[1:])
+    for word in words:
+        if word in ("-h", "--help"):
+            return True
+        if word in _VALUED:
+            next(words, None)
+        elif not word.startswith(tuple(option + "=" for option in _VALUED)):
+            return word in VERBS
+    return False
 
 
 def parser() -> argparse.ArgumentParser:

@@ -40,6 +40,12 @@ jobs:
         run: |
           ulimit -c unlimited
           python -m pytest -o addopts="" -v
+      # The git plugin (plugins/git): not part of Navigator's packages, but the
+      # plugin system's large example, so it is kept working with every change.
+      - name: The git plugin's tests and check
+        run: |
+          python -m pytest -o addopts="" -v plugins/git/tests
+          python -m navigator plugin check plugins/git
       - name: Native stacks of a crash
         if: failure()
         run: |

@@ -1308,7 +1308,7 @@ def main(argv: list[str] | None = None) -> int:
                    "nav: {n} clean-up steps failed on the way out; see {log}",
                    failures).format(n=failures, log=errorlog.PATH),
               file=sys.stderr)
-    if app.restart_requested:
+    if getattr(app, "restart_requested", False):
         restart_process()
     return 0
 

@@ -1,0 +1,43 @@
+from navml.widgets.dialog.check_boxes import CheckBoxes
+from navml.widgets.dialog.masked_field import MaskedField
+from navigator.widgets.setup.settings_page import SettingsPage
+
+#: Options > Settings > Git: ``[plugin_git]`` -- how many commits the Log
+#: reads at a time, whether it draws the graph, and whether it opens on every
+#: branch.  A page a plugin adds (``host.register_settings_page``); each control
+#: says the setting it edits (``key:``), and ``SettingsPage`` does the rest.
+GitSettingsPage(SettingsPage):
+    class help_topic: "plugin_git/README.md#settings"
+    class section_name: "plugin_git"
+
+    #: The caption on its tab, which *Settings* gives it.
+    property title: "Git"
+
+    MaskedField:
+        id: log_limit
+        key: "log_limit"
+        x: 3
+        y: 1
+        width: 40
+        label_text: "~C~ommits read at a time"
+        label_width: 32
+        mask: "99999"
+        page_keys: False
+
+    CheckBoxes:
+        id: show_graph
+        key: "show_graph"
+        x: 2
+        y: 3
+        width: 40
+        height: 1
+        items: ["Draw the commit ~g~raph"]
+
+    CheckBoxes:
+        id: all_branches
+        key: "all_branches"
+        x: 2
+        y: 4
+        width: 40
+        height: 1
+        items: ["Open the Log on ~a~ll branches"]

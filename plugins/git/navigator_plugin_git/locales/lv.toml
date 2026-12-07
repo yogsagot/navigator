@@ -1,0 +1,198 @@
+[meta]
+name = "Latviešu"
+
+[strings]
+# navigator_plugin_git/commit_window/commit_window.nml:28, navigator_plugin_git/__init__.py:166, navigator_plugin_git/commands.py:26
+"Git commit" = "Git iesūtīšana"
+# navigator_plugin_git/commit_window/commit_window.nml:79
+"~M~essage" = "~Z~iņojums"
+# navigator_plugin_git/commit_window/commit_window.nml:95
+"~A~mend" = "~L~abot pēdējo"
+# navigator_plugin_git/commit_window/commit_window.nml:96
+"Change the last commit instead of making a new one" = "Labot pēdējo iesūtījumu, nevis veidot jaunu"
+# navigator_plugin_git/commit_window/commit_window.nml:100, navigator_plugin_git/commit_window/commit_window.nml:155
+"~C~ommit" = "~I~esūtīt"
+# navigator_plugin_git/commit_window/commit_window.nml:111
+"Me~s~sage..." = "Ziņo~j~ums..."
+# navigator_plugin_git/commit_window/commit_window.nml:118
+"Write the whole message in the editor" = "Rakstīt visu ziņojumu redaktorā"
+# navigator_plugin_git/commit_window/commit_window.nml:122
+"~R~ollback..." = "~A~tsaukt..."
+# navigator_plugin_git/commit_window/commit_window.nml:129
+"Undo the changes to the file under the cursor" = "Atsaukt izmaiņas failā zem kursora"
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:113, navigator_plugin_git/__init__.py:177
+"~G~it" = "~G~it"
+# navigator_plugin_git/commit_window/commit_window.nml:144
+"Stage, compare and commit the work tree's changes" = "Pievienot, salīdzināt un iesūtīt darba koka izmaiņas"
+# navigator_plugin_git/commit_window/commit_window.nml:145, navigator_plugin_git/log_window/log_window.nml:116
+"~R~e-read" = "Pār~l~asīt"
+# navigator_plugin_git/commit_window/commit_window.nml:147
+"~S~tage or unstage" = "~P~ievienot vai izņemt"
+# navigator_plugin_git/commit_window/commit_window.nml:148
+"Stage ~a~ll" = "Pievienot ~v~isu"
+# navigator_plugin_git/commit_window/commit_window.nml:149
+"~U~nstage all" = "Izņemt vis~u~"
+# navigator_plugin_git/commit_window/commit_window.nml:150, navigator_plugin_git/log_window/log_window.nml:118
+"~D~iff" = "A~t~šķirības"
+# navigator_plugin_git/commit_window/commit_window.nml:151
+"~E~dit file" = "Labot ~f~ailu"
+# navigator_plugin_git/commit_window/commit_window.nml:152
+"R~o~llback..." = "Atsaukt iz~m~aiņas..."
+# navigator_plugin_git/commit_window/commit_window.nml:154
+"~M~essage..." = "~Z~iņojums..."
+# navigator_plugin_git/commit_window/commit_window.nml:157
+"Lo~g~" = "Vē~s~ture"
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:122, navigator_plugin_git/__init__.py:186
+"~B~ranches..." = "Za~r~i..."
+# navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
+"Git log" = "Git vēsture"
+# navigator_plugin_git/log_window/log_window.nml:72
+"~F~ilter" = "~F~iltrs"
+# navigator_plugin_git/log_window/log_window.nml:82
+"Show only the commits whose subject, author or hash holds this" = "Rādīt tikai iesūtījumus, kuru tematā, autorā vai kodā ir šis teksts"
+# navigator_plugin_git/log_window/log_window.nml:115
+"The repository's history, branches and changes" = "Repozitorija vēsture, zari un izmaiņas"
+# navigator_plugin_git/log_window/log_window.nml:117
+"~A~ll branches" = "~V~isi zari"
+# navigator_plugin_git/log_window/log_window.nml:119
+"The file under the cursor beside its version before the commit" = "Fails zem kursora blakus tā versijai pirms iesūtījuma"
+# navigator_plugin_git/log_window/log_window.nml:121, navigator_plugin_git/__init__.py:185
+"~C~ommit..." = "~I~esūtīt..."
+# navigator_plugin_git/settings_page/settings_page.nml:22
+"~C~ommits read at a time" = "~I~esūtījumi vienā nolasīšanā"
+# navigator_plugin_git/settings_page/settings_page.nml:34
+"Draw the commit ~g~raph" = "Zīmēt iesūtījumu ~g~rafu"
+# navigator_plugin_git/settings_page/settings_page.nml:43
+"Open the Log on ~a~ll branches" = "Atvērt vēsturi ar ~v~isiem zariem"
+# navigator_plugin_git/__init__.py:69
+"The git command is not installed" = "Komanda git nav instalēta"
+# navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
+"The active panel is not in a git repository" = "Aktīvais panelis nav git repozitorijā"
+# navigator_plugin_git/__init__.py:148
+"Git: ~h~istory of this file" = "Git: faila ~v~ēsture"
+# navigator_plugin_git/__init__.py:185
+"~L~og" = "Vē~s~ture"
+# navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:57, navigator_plugin_git/branches.py:194 ...
+"Git" = "Git"
+# navigator_plugin_git/branch_tree/branch_tree.py:43, navigator_plugin_git/commands.py:45
+"All branches" = "Visi zari"
+# navigator_plugin_git/branch_tree/branch_tree.py:37
+"Local" = "Lokālie"
+# navigator_plugin_git/branch_tree/branch_tree.py:39
+"Remote" = "Attālie"
+# navigator_plugin_git/branch_tree/branch_tree.py:42
+"Tags" = "Birkas"
+# navigator_plugin_git/branch_tree/branch_tree.py:35
+"HEAD ({branch})" = "HEAD ({branch})"
+# navigator_plugin_git/branches.py:86
+"~N~ew branch..." = "~J~auns zars..."
+# navigator_plugin_git/branches.py:87
+"Checkout ~t~ag or revision..." = "Pārslēgties uz ~b~irku vai versiju..."
+# navigator_plugin_git/branches.py:123
+"~N~ew branch from..." = "~J~auns zars no šī..."
+# navigator_plugin_git/branches.py:89
+"Local branches" = "Lokālie zari"
+# navigator_plugin_git/branches.py:89
+"Remote branches" = "Attālie zari"
+# navigator_plugin_git/branches.py:122
+"~C~heckout" = "~P~ārslēgties"
+# navigator_plugin_git/branches.py:125
+"~M~erge into current" = "~A~pvienot ar pašreizējo"
+# navigator_plugin_git/branches.py:127
+"~R~ename..." = "Pā~r~dēvēt..."
+# navigator_plugin_git/branches.py:176
+"New branch" = "Jauns zars"
+# navigator_plugin_git/branches.py:204
+"{name} is not merged: its commits would be lost. Delete it anyway?" = "{name} nav apvienots: tā iesūtījumi tiktu zaudēti. Tomēr dzēst?"
+# navigator_plugin_git/branches.py:129
+"~D~elete" = "D~z~ēst"
+# navigator_plugin_git/branches.py:100
+"Branches: {head}" = "Zari: {head}"
+# navigator_plugin_git/branches.py:106
+"Checkout tag or revision" = "Pārslēgties uz birku vai versiju"
+# navigator_plugin_git/branches.py:106
+"~T~ag, branch or commit" = "~B~irka, zars vai iesūtījums"
+# navigator_plugin_git/branches.py:159
+"{name} is not a valid branch name" = "{name} nav derīgs zara vārds"
+# navigator_plugin_git/branches.py:100
+"no commit yet" = "vēl nav iesūtījumu"
+# navigator_plugin_git/branches.py:178
+"Creating {ref}" = "Veido {ref}"
+# navigator_plugin_git/branches.py:183
+"Merging {ref}" = "Apvieno {ref}"
+# navigator_plugin_git/branches.py:189
+"Merging {ref} stopped on conflicts. Resolve them, stage the files and commit." = "{ref} apvienošana apstājās pie konfliktiem. Atrisiniet tos, pievienojiet failus un iesūtiet."
+# navigator_plugin_git/branches.py:198, navigator_plugin_git/branches.py:207
+"Deleting {ref}" = "Dzēš {ref}"
+# navigator_plugin_git/branches.py:136, navigator_plugin_git/branches.py:139, navigator_plugin_git/branches.py:108
+"Checking out {ref}" = "Pārslēdzas uz {ref}"
+# navigator_plugin_git/branches.py:145
+"Rename branch" = "Pārdēvēt zaru"
+# navigator_plugin_git/branches.py:145
+"~N~ew name" = "~J~aunais vārds"
+# navigator_plugin_git/branches.py:194
+"Delete the branch {name}?" = "Dzēst zaru {name}?"
+# navigator_plugin_git/branches.py:149
+"Renaming {ref}" = "Pārdēvē {ref}"
+# navigator_plugin_git/commands.py:32
+"Git branches" = "Git zari"
+# navigator_plugin_git/commands.py:51
+"Show diff" = "Atšķirības"
+# navigator_plugin_git/commands.py:57
+"Stage" = "Pievienot"
+# navigator_plugin_git/commands.py:61
+"Stage all" = "Pievienot visu"
+# navigator_plugin_git/commands.py:65
+"Unstage all" = "Izņemt visu"
+# navigator_plugin_git/commands.py:71, navigator_plugin_git/commit_window/commit_window.py:232
+"Rollback" = "Atsaukt"
+# navigator_plugin_git/commands.py:75
+"Commit" = "Iesūtīt"
+# navigator_plugin_git/commands.py:81
+"Edit message" = "Labot ziņojumu"
+# navigator_plugin_git/commands.py:87
+"Edit" = "Labot"
+# navigator_plugin_git/commit_list/commit_list.py:72
+"Subject" = "Temats"
+# navigator_plugin_git/commit_list/commit_list.py:72
+"Author" = "Autors"
+# navigator_plugin_git/commit_list/commit_list.py:72
+"Date" = "Datums"
+# navigator_plugin_git/commit_list/commit_list.py:72
+"Hash" = "Kods"
+# navigator_plugin_git/commit_window/commit_window.py:230
+"Undo the changes to {names}? They are lost." = ["Atsaukt izmaiņas: {names}? Tās tiks zaudētas.", "Atsaukt izmaiņas {n} failos ({names})? Tās tiks zaudētas.", "Atsaukt izmaiņas {n} failos ({names})? Tās tiks zaudētas."]
+# navigator_plugin_git/commit_window/commit_window.py:97
+"detached HEAD" = "atvienots HEAD"
+# navigator_plugin_git/commit_window/commit_window.py:53
+"Git commit: {name}" = "Git iesūtīšana: {name}"
+# navigator_plugin_git/commit_window/commit_window.py:101
+"{branch}: nothing to commit" = "{branch}: nav ko iesūtīt"
+# navigator_plugin_git/commit_window/commit_window.py:105
+"{n} not staged" = ["{n} nepievienots", "{n} nepievienoti", "{n} nepievienoto"]
+# navigator_plugin_git/commit_window/commit_window.py:192, navigator_plugin_git/log_window/log_window.py:212
+"nothing" = "nekas"
+# navigator_plugin_git/commit_window/commit_window.py:274
+"Committed {sha}" = "Iesūtīts {sha}"
+# navigator_plugin_git/commit_window/commit_window.py:103
+"{branch}: {n} staged" = ["{branch}: {n} pievienots", "{branch}: {n} pievienoti", "{branch}: {n} pievienoto"]
+# navigator_plugin_git/commit_window/commit_window.py:189, navigator_plugin_git/commit_window/commit_window.py:195
+"index:{path}" = "indekss:{path}"
+# navigator_plugin_git/file_list/file_list.py:51
+"File" = "Fails"
+# navigator_plugin_git/file_list/file_list.py:34
+"Staged" = "Pievienotie"
+# navigator_plugin_git/file_list/file_list.py:34
+"Changes" = "Izmaiņas"
+# navigator_plugin_git/file_list/file_list.py:34
+"Conflicts" = "Konflikti"
+# navigator_plugin_git/file_list/file_list.py:35
+"Untracked" = "Neizsekotie"
+# navigator_plugin_git/git_diff.py:29
+"Diff {left} with {right}" = "{left} un {right} atšķirības"
+# navigator_plugin_git/log_window/log_window.py:124
+"No commits" = "Nav iesūtījumu"
+# navigator_plugin_git/log_window/log_window.py:124
+"No commit matches the filter" = "Neviens iesūtījums neatbilst filtram"
+# navigator_plugin_git/log_window/log_window.py:65
+"Git log: {what}" = "Git vēsture: {what}"

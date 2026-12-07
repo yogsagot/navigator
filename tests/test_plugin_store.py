@@ -291,6 +291,10 @@ def test_nav_plugin_is_a_command_only_with_a_verb(monkeypatch):
 
     assert cli.wants(["plugin", "list"]) and cli.wants(["plugin", "--help"])
     assert not cli.wants(["plugin"]) and not cli.wants(["plugin", "other-dir"])
+    # Its own options before the verb (found by running `nav plugin --index URL search` for real).
+    assert cli.wants(["plugin", "--index", "file:///x/index.json", "search", "git"])
+    assert cli.wants(["plugin", "--config=/x.ini", "--index", "u", "install", "git"])
+    assert not cli.wants(["plugin", "--index", "u"]) and not cli.wants(["plugin", "--index", "u", "somedir"])
     seen = []
     monkeypatch.setattr(cli, "main", lambda argv: seen.append(argv) or 0)
     assert main(["plugin", "list"]) == 0 and seen == [["list"]]

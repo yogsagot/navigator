@@ -1,0 +1,124 @@
+from navigator.widgets.manager.commands import Rescan
+from navigator.widgets.shell.process_list import ProcessFilter
+from navigator_plugin_git.branch_tree import BranchTree
+from navigator_plugin_git.commands import GitShowAll, GitShowDiff, ShowGitBranches, ShowGitCommit
+from navigator_plugin_git.commit_list import CommitList
+from navigator_plugin_git.file_list import FileList
+from navml.commands import CloseWindow
+from navml.widgets.dialog.commands import SelectNext, SelectPrevious
+from navml.widgets.dialog.label import Label
+from navml.widgets.dialog.static_text import StaticText
+from navml.widgets.menu.menu_item import MenuItem
+from navml.widgets.menu.menu_line import MenuLine
+from navml.widgets.menu.sub_menu import SubMenu
+from navml.widgets.window import Window
+
+#: Utilities > Git > Log: PyCharm's Git > Log tool window in a window of its own.
+#:
+#: The branches down the left (*All branches*, the one checked out, Local,
+#: Remote by remote, Tags); Enter on one shows its history.  The commits on
+#: the right, under a *Filter* line -- typing on the list goes there and keeps
+#: the commits whose subject, author or hash holds it -- each with the commit
+#: graph, its refs and its subject, then author, date and hash.  Under them the
+#: commit under the cursor: its hash, author, date and whole message, then the
+#: files it changed; Enter or F3 on one shows it side by side with its version
+#: before the commit.  Tab steps between the three lists.
+LogWindow(Window):
+    help_topic: "plugin_git/README.md#the-log"
+    title: "Git log"
+    zoomed: True
+    min_width: 60
+    min_height: 18
+
+    #: The branches' column, and how many rows the details and the files take.
+    property tree_width: 24
+    property details_height: 5
+    property files_height: 6
+
+    keys:
+        escape: CloseWindow
+        ctrl+r: Rescan
+        alt+r: Rescan
+        ctrl+a: GitShowAll
+        f3: GitShowDiff
+        tab: SelectNext
+        shift+tab: SelectPrevious
+
+    #: The commands this component handles itself.
+    commands:
+        Rescan: root.reload()
+        GitShowAll: root.show_ref('--all')
+        GitShowDiff: root.spawn(root.show_diff())
+        SelectNext: root._step(1)
+        SelectPrevious: root._step(-1)
+
+    first_focus: commits
+    local_menu: git_menu
+
+    BranchTree:
+        id: branches
+        framed: False
+        x: 1
+        width: root.tree_width
+        anchors:
+            top: 1
+            bottom: 1
+
+    Label:
+        id: filter_caption
+        x: root.tree_width + 2
+        y: 1
+        width: 8
+        text: "~F~ilter"
+        link: filter
+
+    #: Keeps the commits whose subject, author or hash holds what is typed.
+    ProcessFilter:
+        id: filter
+        y: 1
+        width: max(1, parent.width - 2 - self.x)
+        anchors:
+            after: filter_caption
+        tooltip: "Show only the commits whose subject, author or hash holds this"
+
+    CommitList:
+        id: commits
+        framed: False
+        anchors:
+            left: root.tree_width + 1
+            right: 0
+            top: 2
+            bottom: root.details_height + root.files_height + 1
+
+    #: The commit under the cursor: hash, author, date, message.
+    StaticText:
+        id: details
+        wrap: True
+        height: root.details_height
+        anchors:
+            left: root.tree_width + 2
+            right: 1
+            bottom: root.files_height + 1
+
+    FileList:
+        id: files
+        framed: False
+        height: root.files_height
+        anchors:
+            left: root.tree_width + 1
+            right: 0
+            bottom: 1
+
+    #: The window's own menu on the bar after *File* while it is active; also its right-click menu.
+    SubMenu: text='~G~it', after='File'
+        id: git_menu
+        tooltip: "The repository's history, branches and changes"
+        MenuItem: text='~R~e-read', command=Rescan, key='Ctrl-R'
+        MenuItem: text='~A~ll branches', command=GitShowAll, key='Ctrl-A'
+        MenuItem: text='~D~iff', command=GitShowDiff, key='F3'
+            tooltip: "The file under the cursor beside its version before the commit"
+        MenuLine:
+        MenuItem: text='~C~ommit...', command=ShowGitCommit
+        MenuItem: text='~B~ranches...', command=ShowGitBranches
+        MenuLine:
+        MenuItem: text='C~l~ose', command=CloseWindow

@@ -1,0 +1,160 @@
+from navigator.widgets.manager.commands import Rescan
+from navigator_plugin_git.commands import GitCommitNow, GitEditFile, GitEditMessage, GitRollback, GitShowDiff, GitStage, GitStageAll, GitUnstageAll, ShowGitBranches, ShowGitLog
+from navigator_plugin_git.file_list import FileList
+from navml.commands import CloseWindow
+from navml.widgets.dialog.button import Button
+from navml.widgets.dialog.check_boxes import CheckBoxes
+from navml.widgets.dialog.field import Field
+from navml.widgets.dialog.static_text import StaticText
+from navml.widgets.menu.menu_item import MenuItem
+from navml.widgets.menu.menu_line import MenuLine
+from navml.widgets.menu.sub_menu import SubMenu
+from navml.widgets.window import Window
+
+#: Utilities > Git > Commit: PyCharm's Commit tool window in a window of its own.
+#:
+#: The work tree's changes under their groups -- *Staged*, *Changes*,
+#: *Conflicts*, *Untracked* -- each file with the letter the panels give it.
+#: Space or Ins stages the file under the cursor, or unstages it (PyCharm's
+#: check boxes); Gray+ stages every change, Gray- unstages everything.  Enter
+#: or F3 shows it beside its other version (HEAD and the index for a staged
+#: one, the index and the file for the rest), F4 edits it.  Under the list the
+#: message -- a line, or the whole of it in the editor with *Message...* --
+#: *Amend*, and *Commit*, greyed until something is staged and there is a
+#: message.  Read again on Ctrl+R and whenever Navigator saves a file or ends
+#: an operation.
+CommitWindow(Window):
+    help_topic: "plugin_git/README.md#the-commit-window"
+    title: "Git commit"
+    min_width: 60
+    min_height: 14
+
+    keys:
+        escape: CloseWindow
+        ctrl+r: Rescan
+        alt+r: Rescan
+        space: GitStage
+        insert: GitStage
+        kp_plus: GitStageAll
+        kp_minus: GitUnstageAll
+        f3: GitShowDiff
+        f4: GitEditFile
+        ctrl+enter: GitCommitNow
+
+    #: The commands this component handles itself.
+    commands:
+        Rescan: root.reload()
+        GitStage: root.spawn(root.toggle_stage())
+        GitStageAll: root.spawn(root.stage_all(True))
+        GitUnstageAll: root.spawn(root.stage_all(False))
+        GitShowDiff: root.spawn(root.show_diff())
+        GitEditFile: root.spawn(root.edit_file())
+        GitRollback: root.spawn(root.rollback())
+        GitCommitNow: root.spawn(root.commit())
+        GitEditMessage: root.spawn(root.edit_message())
+
+    first_focus: changes
+    local_menu: git_menu
+
+    FileList:
+        id: changes
+        framed: False
+        anchors:
+            left: 1
+            right: 0
+            top: 1
+            bottom: 6
+
+    #: The branch and what waits to be committed, or what the last commit did.
+    StaticText:
+        id: status
+        height: 1
+        anchors:
+            left: 2
+            right: 2
+            bottom: 5
+
+    Field:
+        id: message
+        label_text: "~M~essage"
+        label_width: 10
+        history_id: "plugin_git_message"
+        height: 1
+        anchors:
+            left: 2
+            right: 2
+            bottom: 4
+
+    CheckBoxes:
+        id: amend
+        x: 2
+        width: 20
+        height: 1
+        anchors:
+            bottom: 3
+        items: ["~A~mend"]
+        tooltips: ["Change the last commit instead of making a new one"]
+
+    Button:
+        id: commit_button
+        text: "~C~ommit"
+        default: True
+        width: 14
+        height: 2
+        anchors:
+            left: 2
+            bottom: 1
+        command: GitCommitNow
+
+    Button:
+        id: message_button
+        text: "Me~s~sage..."
+        width: 14
+        height: 2
+        anchors:
+            after: commit_button + 1
+            bottom: 1
+        command: GitEditMessage
+        tooltip: "Write the whole message in the editor"
+
+    Button:
+        id: rollback_button
+        text: "~R~ollback..."
+        width: 14
+        height: 2
+        anchors:
+            after: message_button + 1
+            bottom: 1
+        command: GitRollback
+        tooltip: "Undo the changes to the file under the cursor"
+
+    Button:
+        id: close_button
+        text: "Close"
+        width: 11
+        height: 2
+        anchors:
+            right: 2
+            bottom: 1
+        on_click: root.request_close()
+
+    #: The window's own menu on the bar after *File* while it is active; also its right-click menu.
+    SubMenu: text='~G~it', after='File'
+        id: git_menu
+        tooltip: "Stage, compare and commit the work tree's changes"
+        MenuItem: text='~R~e-read', command=Rescan, key='Ctrl-R'
+        MenuLine:
+        MenuItem: text='~S~tage or unstage', command=GitStage, key='Space'
+        MenuItem: text='Stage ~a~ll', command=GitStageAll, key='Gray +'
+        MenuItem: text='~U~nstage all', command=GitUnstageAll, key='Gray -'
+        MenuItem: text='~D~iff', command=GitShowDiff, key='F3'
+        MenuItem: text='~E~dit file', command=GitEditFile, key='F4'
+        MenuItem: text='R~o~llback...', command=GitRollback
+        MenuLine:
+        MenuItem: text='~M~essage...', command=GitEditMessage
+        MenuItem: text='~C~ommit', command=GitCommitNow, key='Ctrl-Enter'
+        MenuLine:
+        MenuItem: text='Lo~g~', command=ShowGitLog
+        MenuItem: text='~B~ranches...', command=ShowGitBranches
+        MenuLine:
+        MenuItem: text='C~l~ose', command=CloseWindow

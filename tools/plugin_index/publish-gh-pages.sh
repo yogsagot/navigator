@@ -10,11 +10,15 @@
 # its one name:
 #
 #   1. restores the published tree as it is,
-#   2. builds the index into plugins/ alone, reusing the releases the
-#      published one already has (--previous),
+#   2. builds the index into plugins/, reusing the releases the published one
+#      already has (--previous), and builds the wheel of each repo: plugin
+#      whose version is new into plugins/wheels/ -- a published wheel is
+#      never built again, so the sha256 the index pins never changes,
 #   3. signs plugins/index.json when GPG_KEY_ID is set (the release's subkey,
 #      imported by the workflow),
-#   4. refuses if any file outside plugins/ went missing or changed,
+#   4. refuses if anything that was published went missing or changed, but
+#      for plugins/index.json, its signature and report.txt, or if anything new
+#      appeared outside plugins/wheels/,
 #   5. commits the tree as one parentless commit, as the release does, and
 #   6. pushes it only if gh-pages is still the commit step 1 read
 #      (--force-with-lease): a release or a site publish that landed meanwhile
@@ -34,8 +38,10 @@ trap 'rm -rf "$WORK"' EXIT
 SITE="$WORK/site"
 mkdir "$SITE"
 
-others() {
-    (cd "$SITE" && find . -type f -not -path './plugins/*' | sed 's|^\./||' | sort | while read -r file; do
+# Every published file but the three the build writes afresh, with its sha256.
+kept() {
+    (cd "$SITE" && find . -type f | sed 's|^\./||' \
+        | grep -Ev '^plugins/(index\.json|index\.json\.asc|report\.txt)$' | sort | while read -r file; do
         printf '%s  %s\n' "$(sha256sum < "$file" | cut -d' ' -f1)" "$file"
     done) || true
 }
@@ -49,8 +55,8 @@ if [ -n "$live" ]; then
 else
     echo "gh-pages does not exist yet: publishing the plugin index alone"
 fi
-others > "$WORK/before"
-echo "$(wc -l < "$WORK/before") file(s) on gh-pages are not the index's, kept as they are"
+kept > "$WORK/before"
+echo "$(wc -l < "$WORK/before") file(s) on gh-pages are kept as they are"
 
 # 2. The index, built afresh beside the published one it reuses.
 previous=""
@@ -58,9 +64,10 @@ if [ -f "$SITE/plugins/index.json" ]; then
     cp "$SITE/plugins/index.json" "$WORK/previous.json"
     previous="--previous $WORK/previous.json"
 fi
-rm -rf "${SITE:?}/plugins"
+rm -f "$SITE/plugins/index.json" "$SITE/plugins/index.json.asc" "$SITE/plugins/report.txt"
 # shellcheck disable=SC2086 -- $previous is empty or two words
-"$PYTHON" tools/plugin_index/build_index.py --entries "$ENTRIES" --out "$SITE/plugins" --sign "" $previous
+"$PYTHON" tools/plugin_index/build_index.py --entries "$ENTRIES" --out "$SITE/plugins" \
+    --wheels "$SITE/plugins/wheels" --sign "" $previous
 cat "$SITE/plugins/report.txt"
 
 # 3. Signed with the release's subkey, when the workflow imported it.
@@ -72,13 +79,22 @@ else
     echo "GPG_KEY_ID is not set: the index is published unsigned"
 fi
 
-# 4. Everything that is not the index exactly as it was.
-others > "$WORK/after"
-if ! cmp -s "$WORK/before" "$WORK/after"; then
-    echo "error: files outside plugins/ changed; nothing is published:" >&2
-    diff "$WORK/before" "$WORK/after" >&2 || true
+# 4. Everything published before exactly as it was; anything new a wheel.
+kept > "$WORK/after"
+gone=$(comm -23 "$WORK/before" "$WORK/after")
+if [ -n "$gone" ]; then
+    echo "error: published files changed or went missing; nothing is published:" >&2
+    echo "$gone" >&2
     exit 1
 fi
+stray=$(comm -13 "$WORK/before" "$WORK/after" | cut -c67- | grep -Ev '^plugins/wheels/' || true)
+if [ -n "$stray" ]; then
+    echo "error: new files outside plugins/wheels/; nothing is published:" >&2
+    echo "$stray" >&2
+    exit 1
+fi
+added=$(comm -13 "$WORK/before" "$WORK/after" | cut -c67-)
+[ -n "$added" ] && echo "new: $added"
 
 # 5. One parentless commit of the whole tree.
 export GIT_INDEX_FILE="$WORK/publish.index"

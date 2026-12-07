@@ -491,7 +491,8 @@ MainMenu(MenuBar):
         MenuItem: text='~P~lugins...', command=PluginManager
             help_topic: "plugins.md"
             tooltip: "Enable, disable, install and remove plugins"
-        MenuLine:
+        #: No line before the submenus: one row more and the menu no longer
+        #: fits an 80x25 screen; they are what *Settings* holds anyway.
         SubMenu: text='~C~onfiguration'
             id: options_configuration
             MenuItem: text='S~y~stem Setup...', command=SystemSetup

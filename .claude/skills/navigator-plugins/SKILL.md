@@ -177,6 +177,28 @@ lease refuse ("stale info") with nothing changed.
 
   CLI: `nav plugin new ID [--name] [--dir]`, `nav plugin check [PATH] [--no-load]`, which exits 1 on an error.
 
+## The git plugin (`plugins/git/`)
+
+The plugin system's large example and its proof, PyCharm's git tools. It is a separate distribution
+(`navigator-plugin-git`) in the repository, never in Navigator's packages; `setup.py` takes `navigator*` only, which
+is why it is at the top level and not under `navigator/`.
+- **Layout:** `repo.py` is the git layer, blocking and parsing NUL-separated output. `graph.py` is the lane algorithm,
+  with corners drawn after the lines so a longer line makes tees. Then come `log_window/` (BranchTree, CommitList with
+  graph runs, FileList), `commit_window/`, `branches.py` (two `PopupMenu`s), `git_diff.py` (`DiffWindow` subclass,
+  sides read by functions, Ctrl+R re-reads), the settings page and `styles/git.nss` (theme variables only).
+- **The API it uses:** `sections`, `register_command` with `enables`/`refusal`, `add_menu_submenu`/`add_menu_item`,
+  `register_keys` per key (a taken key is logged, not fatal), `register_key_table`, `register_window_kind` with async
+  `make` (the repository found on a thread), `register_settings_page`, `contribute_context_menu`, the `file.saved` and
+  `job.finished` hooks, catalogues and docs by convention.
+- **Tests:** `plugins/git/tests` runs with its own `conftest.py`, which puts the project on `sys.path` and makes temporary
+  repositories. It uses `navigator.testing.Sandbox`/`plugin_app` against real git; CI runs it and `nav plugin check`.
+- **Published** via `plugin-index/entries/git.toml` (`repo:plugins/git`). `build_index.Web` builds the wheel once a
+  version into `plugins/wheels/` with a `.source` digest beside it; changed code with the same version is a report
+  line. `publish-gh-pages.sh` keeps every published file (wheels included) and allows new ones only under
+  `plugins/wheels/`.
+- **Found by running it end to end** (index built, `nav plugin --index file://... install git`, loaded from the
+  store, Log opened): `cli.wants` did not skip `--index URL` before the verb. Fixed, with a test.
+
 ## Rules
 
 - **`[plugins]` is not a typed settings section** on purpose: a `Section` needs a `doc` and `title` per setting, each a

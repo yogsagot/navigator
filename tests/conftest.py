@@ -12,6 +12,7 @@ from pathlib import Path
 
 import pytest
 
+from navkit.capabilities import FULL  # noqa: F401 -- tests take it from here
 from navkit.reactive import SCHEDULER
 from navkit.screen import Surface
 from navkit.style import Style
@@ -20,7 +21,7 @@ from navkit.widget import Widget
 # Moved to navigator.testing, where a plugin's tests find them too; imported
 # here so every test's ``from conftest import ...`` is as it was.
 from navigator.testing import (  # noqa: F401 -- re-exported for the tests
-    IDLE, LISTED, FakeTerminal, Until, awaited, handled, run_app, settle, started, wait_until,
+    IDLE, LISTED, FakeTerminal, Until, _listed, awaited, handled, run_app, settle, started, wait_until,
 )
 
 ROOT = Path(__file__).resolve().parent.parent

@@ -38,6 +38,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -96,11 +97,83 @@ def _get_json(url: str) -> Any:
         return json.load(response)
 
 
+#: Where ``repo:`` plugins' wheels are published, beside ``index.json``.
+WHEEL_BASE = "https://navigatorfm.org/plugins/wheels/"
+
+
+def source_digest(package: Path) -> str:
+    """A digest of a plugin package's files (names and contents, ``__pycache__``
+    left out): what tells a ``repo:`` plugin's code changed under one version."""
+    digest = hashlib.sha256()
+    for path in sorted(package.rglob("*")):
+        if path.is_file() and "__pycache__" not in path.parts:
+            digest.update(str(path.relative_to(package)).encode() + b"\0" + path.read_bytes() + b"\0")
+    return digest.hexdigest()
+
+
 class Web:
-    """PyPI's JSON API and GitHub's releases."""
+    """PyPI's JSON API, GitHub's releases, and ``repo:PATH`` -- a plugin kept in
+    this repository (``plugins/git``), whose wheel is built here.
+
+    A ``repo:`` plugin has one release, the version its ``plugin.toml`` says.  Its
+    wheel goes to *wheels* (the published ``plugins/wheels/``, restored before the
+    build) and is served from :data:`WHEEL_BASE`.  **A version's wheel is built
+    once**: one already in *wheels* is used as it is, so its sha256 never changes
+    under the index's pin.  Beside each, ``NAME.whl.source`` keeps the digest of the
+    package it was built from; code changed without the version raised is said in
+    the report (:attr:`notes`), and the old wheel stays what is published."""
+
+    def __init__(self, *, root: Path = Path("."), wheels: Path | None = None, base: str = WHEEL_BASE) -> None:
+        self.root = root
+        self.wheels = wheels
+        self.base = base
+        #: Lines for the report, about ``repo:`` plugins.
+        self.notes: list[str] = []
+        #: A ``repo:`` wheel's file, by its address.
+        self._local: dict[str, Path] = {}
+
+    def _repo_release(self, relative: str) -> list[Found]:
+        project = (self.root / relative).resolve()
+        packages = [path.parent for path in project.glob("*/plugin.toml")]
+        if len(packages) != 1:
+            raise ValueError(f"repo:{relative} holds no single plugin package")
+        manifest = manifests.read(packages[0] / "plugin.toml")
+        if self.wheels is None:
+            raise ValueError(f"repo:{relative}: no wheels directory to build into (--wheels)")
+        meta = tomllib.loads((project / "pyproject.toml").read_text(encoding="utf-8")).get("project", {})
+        if str(meta.get("version", "")) != manifest.version:
+            raise ValueError(f"repo:{relative}: pyproject.toml's version {meta.get('version')} is not "
+                             f"plugin.toml's {manifest.version}")
+        self.wheels.mkdir(parents=True, exist_ok=True)
+        # The file name a wheel of this distribution and version has (PEP 427: - . folded to _).
+        name = f"{re.sub(r'[-_.]+', '_', str(meta.get('name', ''))).lower()}-{manifest.version}-py3-none-any.whl"
+        wheel = self.wheels / name
+        digest = source_digest(packages[0])
+        stamp = wheel.with_name(wheel.name + ".source")
+        if wheel.is_file():
+            if stamp.is_file() and stamp.read_text().strip() != digest:
+                self.notes.append(f"{manifest.id} {manifest.version}: its code changed but its version did not; "
+                                  f"the wheel published for {manifest.version} stays -- raise the version")
+        else:
+            with tempfile.TemporaryDirectory() as out:
+                done = subprocess.run([sys.executable, "-m", "build", "--wheel", "--outdir", out, str(project)],
+                                      capture_output=True, text=True)
+                built = list(Path(out).glob("*.whl"))
+                if done.returncode != 0 or len(built) != 1:
+                    said = (done.stderr or done.stdout).strip().splitlines()
+                    raise ValueError(f"repo:{relative}: building the wheel failed: {said[-1] if said else 'no output'}")
+                if built[0].name != name:
+                    raise ValueError(f"repo:{relative}: the build made {built[0].name}, not {name}")
+                shutil.move(str(built[0]), wheel)
+            stamp.write_text(digest + "\n")
+        url = self.base + name
+        self._local[url] = wheel
+        return [Found(manifest.version, url, sha256_of(wheel), wheel.stat().st_size)]
 
     def releases(self, source: str) -> list[Found]:
         kind, _, name = source.partition(":")
+        if kind == "repo":
+            return self._repo_release(name)
         if kind == "pypi":
             data = _get_json(f"https://pypi.org/pypi/{name}/json")
             found = []
@@ -120,9 +193,12 @@ class Web:
                         found.append(Found(release["tag_name"].lstrip("v"), asset["browser_download_url"],
                                            digest.removeprefix("sha256:"), asset.get("size", 0)))
             return found
-        raise ValueError(f"source {source!r} is not pypi:NAME or github:OWNER/REPO")
+        raise ValueError(f"source {source!r} is not pypi:NAME, github:OWNER/REPO or repo:PATH")
 
     def download(self, url: str, target: Path) -> None:
+        if url in self._local:
+            shutil.copyfile(self._local[url], target)
+            return
         request = urllib.request.Request(url, headers={"User-Agent": "navigator-plugin-index"})
         with urllib.request.urlopen(request, timeout=120) as response, target.open("wb") as file:
             while block := response.read(1 << 16):
@@ -353,6 +429,9 @@ def main(argv: list[str] | None = None) -> int:
                         help="sign index.json with this key (default: $GPG_KEY_ID, the release's signing subkey)")
     parser.add_argument("--python", action="append", default=None, help=f"default: {', '.join(PYTHONS)}")
     parser.add_argument("--platform", action="append", default=None, choices=sorted(PLATFORMS))
+    parser.add_argument("--wheels", type=Path, default=None,
+                        help="where repo: plugins' wheels are kept and built (default: OUT/wheels)")
+    parser.add_argument("--wheel-base", default=WHEEL_BASE, help=f"the address they are served from (default: {WHEEL_BASE})")
     args = parser.parse_args(argv)
     previous = None
     if args.previous:
@@ -362,8 +441,10 @@ def main(argv: list[str] | None = None) -> int:
         except (OSError, ValueError) as error:
             print(f"build_index: --previous {args.previous}: {error}; building from nothing", file=sys.stderr)
     report: list[str] = []
-    index = build(args.entries, sources=Web(), locker=Pip(), previous=previous,
+    sources = Web(wheels=args.wheels or args.out / "wheels", base=args.wheel_base)
+    index = build(args.entries, sources=sources, locker=Pip(), previous=previous,
                   pythons=args.python or PYTHONS, platforms=args.platform or tuple(PLATFORMS), report=report)
+    report += sources.notes
     args.out.mkdir(parents=True, exist_ok=True)
     target = args.out / "index.json"
     target.write_text(json.dumps(index, indent=1, sort_keys=True) + "\n")

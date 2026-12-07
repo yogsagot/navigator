@@ -7,6 +7,11 @@ one that uses most of what follows; its test, `tests/test_example_plugin.py`, ke
 
 Plugins are not part of DOS Navigator, which had none.
 
+**A large example** is [`plugins/git`](plugins/git/README.md), PyCharm's git Log, Commit window and Branches box as a
+Navigator plugin. It has windows written in markup, lists, a settings page, key tables, window kinds kept on a saved
+desktop, hooks, a stylesheet, a Latvian catalogue, F1 pages and tests with `navigator.testing`. It lives in Navigator's
+repository but not in its packages; users install it from the plugin index (`nav plugin install git`).
+
 ## Starting a plugin
 
 ```
