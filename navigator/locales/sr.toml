@@ -59,7 +59,7 @@ flag = "RS"
 "~U~RI" = "~U~RI"
 # navigator/widgets/drives/link_manager/link_manager.nml:146
 "ssh opt~i~ons" = "ssh о~п~ције"
-# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards..." = "П~р~ослеђивања..."
 # navigator/widgets/drives/link_manager/link_manager.nml:168
 "Copy ~k~ey..." = "Коп~и~рај кључ..."
@@ -131,7 +131,7 @@ flag = "RS"
 "Save ~a~s..." = "Сачувај ~к~ао..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "С~а~чувај све..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:593
 "New ~v~iew" = "~Н~ови преглед"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "Отвори још један прозор са овим текстом"
@@ -391,15 +391,15 @@ flag = "RS"
 "Auto~i~ndent" = "Аутоматско ~у~влачење"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
 "~A~uto wrap" = "~А~утоматски прелом"
-# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~J~ustify on wrap" = "Порав~н~ај при прелому"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
 "Widen a wrapped line to the margin" = "Прошири преломљени ред до маргине"
-# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~V~ertical blocks" = "Успра~в~ни блокови"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
 "Mark column blocks instead of line ones" = "Означавај блокове колона уместо блокова редова"
-# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Opti~m~al fill" = "Опт~и~мално пуњење"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
 "Write blanks as tabs where they reach a tab stop" = "Пиши размаке као табулаторе где досегну табулаторско место"
@@ -413,7 +413,7 @@ flag = "RS"
 "Show long lines wrapped at the edge, the text unchanged" = "Прикажи дуге редове преломљене на ивици, текст непромењен"
 # navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "~П~реглед поред"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
 "Show a Markdown or HTML text rendered beside itself" = "Прикажи Markdown или HTML текст исцртан поред њега"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "~Б~ројеви редова"
@@ -477,9 +477,9 @@ flag = "RS"
 "~L~ine number" = "Број ~р~еда"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:13
 "Format Margins" = "Маргине"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:70
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:72
 "~L~eft margin" = "~Л~ева маргина"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:82
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:84
 "~R~ight margin" = "~Д~есна маргина"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:40
 "~P~aragraph" = "П~а~сус"
@@ -571,7 +571,7 @@ flag = "RS"
 "File system flags, such as immutable and append-only" = "Заставице система датотека, као непроменљиво и само додавање"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:77
 "Mode" = "Режим"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:35 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:43 ...
 "O~w~ner" = "В~л~асник"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:100
 "Others" = "Остали"
@@ -591,11 +591,11 @@ flag = "RS"
 "In a directory, only a file's owner may delete or rename it" = "У фасцикли датотеку сме да обрише или преименује само њен власник"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:125
 "~O~ctal" = "~О~ктално"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:124
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:135
 "~U~ser" = "~К~орисник"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:154, navigator/widgets/setup/colors_dialog/colors_dialog.nml:30
 "~G~roup" = "~Г~рупа"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:35
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:43
 "~D~ate" = "~Д~атум"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:179, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/setup/country_page/country_page.nml:49 ...
 "~T~ime" = "В~р~еме"
@@ -737,7 +737,7 @@ flag = "RS"
 "C~R~ (classic Mac)" = "C~R~ (класични Mac)"
 # navigator/widgets/file_ops/convert_text_dialog/convert_text_dialog.nml:68
 "Keep file ~t~imes" = "Задржи ~в~ремена датотека"
-# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:421
+# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:452
 "Rename/move" = "Преименуј/премести"
 # navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:69
 "~O~verwrite all existing files" = "Пре~п~иши све постојеће датотеке"
@@ -767,7 +767,7 @@ flag = "RS"
 "Delete the originals once copied: a move" = "Обриши оригинале после копирања: премештање"
 # navigator/widgets/file_ops/count_progress/count_progress.nml:15
 "Counting directory length" = "Бројање величине фасцикле"
-# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:299 ...
+# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:314 ...
 "Delete" = "Обриши"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:28
 "Do you wish to move to the Trash" = "Желите ли да преместите у смеће"
@@ -777,7 +777,7 @@ flag = "RS"
 "~R~ecursive delete" = "~Р~екурзивно брисање"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:48
 "Delete directories with everything in them" = "Обриши фасцикле са свим у њима"
-# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/erasing.py:161
+# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Брисање"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
 "Encrypt Files" = "Шифруј датотеке"
@@ -789,7 +789,7 @@ flag = "RS"
 "ag~e~" = "ag~e~"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
 "Encrypt ~t~o" = "Шифруј ~з~а"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:669
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
 "~P~assphrase" = "~Л~озинка"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
 "~R~ecipients' keys" = "~К~ључеви прималаца"
@@ -823,7 +823,7 @@ flag = "RS"
 "Make the archive's directories; off, every file goes straight into the target" = "Направи фасцикле архиве; искључено, свака датотека иде право у одредиште"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:60
 "Check the archive for errors, writing nothing" = "Провери архиву на грешке, не уписујући ништа"
-# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21
+# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21, navigator/widgets/manager/manager/links.py:87
 "Create link" = "Направи везу"
 # navigator/widgets/file_ops/link_dialog/link_dialog.nml:63, navigator/widgets/manager/advanced_search_dialog/advanced_search_dialog.nml:76
 "S~y~mbolic link" = "Сим~б~оличка веза"
@@ -839,7 +839,7 @@ flag = "RS"
 "Point the link at a path relative to it, so the two can be moved together" = "Усмери везу на путању релативну према њој, да могу да се премештају заједно"
 # navigator/widgets/file_ops/link_target_dialog/link_target_dialog.nml:15
 "Edit link target" = "Уреди циљ везе"
-# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20
+# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20, navigator/widgets/file_ops/make_directory.py:110
 "Make directory" = "Направи фасциклу"
 # navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:37
 "~D~irectory name" = "Назив ~ф~асцикле"
@@ -893,7 +893,7 @@ flag = "RS"
 "Give this answer for every file that is already there" = "Дај овај одговор за сваку датотеку која већ постоји"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "~П~репиши"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:783, navigator/widgets/manager/manager/encoding.py:554 ...
 "A~p~pend" = "~Д~одај"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "Пре~и~менуј"
@@ -1053,11 +1053,11 @@ flag = "RS"
 "~L~abel" = "~О~знака"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "Подешавање колона"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156 ...
 "Show" = "Види"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "Вели~ч~ина"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:34, navigator/widgets/manager/manager/helpers.py:38
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:42, navigator/widgets/manager/manager/helpers.py:38
 "~A~ttributes" = "~А~трибути"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38
 "L~i~nks" = "В~е~зе"
@@ -1471,7 +1471,7 @@ flag = "RS"
 "R~e~verse" = "~О~брнуто"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:25
 "~D~isk Drive" = "~Д~иск"
-# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:500
+# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:540
 "Links" = "Везе"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:69 ...
 "Owner" = "Власник"
@@ -1607,55 +1607,57 @@ flag = "RS"
 "Memory for ~N~avigator" = "Мемо~р~ија за Навигатор"
 # navigator/widgets/setup/drive_info_page/drive_info_page.nml:33
 "~I~nformation file" = "~И~нформациона датотека"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:34
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:36
 "Editor options" = "Уређивач"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~C~reate backup files" = "~П~рави резервне копије"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~B~ackspace unindents" = "~B~ackspace извлачи"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Au~t~oBrackets" = "Ауто ~з~аграде"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~A~uto indent" = "Ауто ~у~влачење"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "A~u~towrap" = "~А~уто прелом"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~H~ighlight line" = "Истакни ~р~ед"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "H~i~ghlight column" = "Истакни ~к~олону"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~P~ersistent blocks" = "Тра~ј~ни блокови"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~O~verwrite blocks" = "Препиши ~б~локове"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Lock ~f~ile" = "Зак~љ~учај датотеку"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Tab ~k~ey inserts tabs" = "Тастер ~T~ab умеће tab"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Бројеви редова"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
+"Language server" = "Језички сервер"
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Трака ~о~пција"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:52
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
 "Viewer options" = "Прегледач"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "He~x~ mode" = "~Х~екс режим"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
 "~W~rap lines" = "Пр~е~ламај редове"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "Optio~n~ strip" = "Трака оп~ц~ија"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:94
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:96
 "Para~g~raph" = "Па~с~ус"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:106
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:108
 "Tab si~z~e" = "~Т~абулатор"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:117
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:119
 "Line ~d~ivisor (editor)" = "Завр~ш~еци (уређивач)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "LF" = "LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR+LF" = "CR+LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR" = "CR"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:138
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:140
 "Fallback ~e~ncoding" = "Резервно кодира~њ~е"
 # navigator/widgets/setup/fm_defaults_page/fm_defaults_page.nml:78
 "Left panel in new Manager will be..." = "Леви панел у новом управнику биће..."
@@ -1721,7 +1723,7 @@ flag = "RS"
 "Conte~x~t menu" = "Конт~е~кстни мени"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:106
 "Se~l~ect files" = "Из~б~ор датотека"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158
+# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:47
 "Off" = "Искљ."
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125
 "Marked directories" = "Означене фасцикле"
@@ -1823,6 +1825,30 @@ flag = "RS"
 "~P~review palette" = "~П~реглед палете"
 # navigator/widgets/setup/palette_file_dialog/palette_file_dialog.nml:25
 "Paint the palette under the cursor in the box beside the list" = "Исцртај палету под курсором у оквиру поред списка"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:15
+"Plugin catalogue" = "Каталог прикључака"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:26
+"~F~ind" = "~Т~ражи"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:66
+"~I~nstall" = "~И~нсталирај"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:15, navigator/lib/help/pages.py:109, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:118 ...
+"Plugins" = "Прикључци"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:29
+"~P~lugins" = "~П~рикључци"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~E~nable" = "~О~могући"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~D~isable" = "Оне~м~огући"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:69
+"~R~emove..." = "~У~клони..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:78
+"~I~nstall..." = "~И~нсталирај..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:87
+"Ca~t~alogue..." = "~К~аталог..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:96
+"~S~ettings..." = "По~д~ешавања..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:105
+"Restart ~n~ow" = "~Р~естартуј"
 # navigator/widgets/setup/savers_page/savers_page.nml:30
 "~S~elected savers" = "~И~забрани"
 # navigator/widgets/setup/savers_page/savers_page.nml:45
@@ -1843,7 +1869,7 @@ flag = "RS"
 "1~0~ minutes" = "1~0~ минута"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "Чувар позивај ~м~ишем"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1551, navigator/widgets/shell/commands.py:778
 "Settings" = "Подешавања"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Унутрашњи уређивач и прегледач, остава, привремене датотеке, грешке и root приступ"
@@ -1863,13 +1889,13 @@ flag = "RS"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "Које датотеке F3 приказује исцртане: као страну, слику, табелу, стабло или базу"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Како се панели датотека понашају и изгледају"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:525
 "What the information panel (Ctrl+L) shows" = "Шта приказује информациони панел (Ctrl+L)"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:528
 "How a new file manager's panels start" = "Како почињу панели новог управника датотека"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Колоне које панел приказује на диску, у испису Тражи: и у архиви"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:534
 "Which files the panels show in which colour" = "Које датотеке панели приказују којом бојом"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Удаљене везе: keep-alive, временска ограничења, неактивне везе и промењене датотеке"
@@ -1881,13 +1907,13 @@ flag = "RS"
 "Startup" = "Покретање"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:796
 "Interface" = "Сучеље"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:810
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:818
 "Confirmations" = "Потврде"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:88
 "Savers" = "Чувари"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:664
 "Country" = "Земља"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:816
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:824
 "Editor/Viewer" = "Уређивач/прегледач"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:97
 "Viewer types" = "Врсте прегледа"
@@ -2185,7 +2211,7 @@ flag = "RS"
 "Navigator?" = "Навигатора?"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "Од сада излази без питања (Опције > Потврде)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542 ...
 "~O~pen" = "~О~твори"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "О програму, чувар екрана, SmartPad, смеће и игра"
@@ -2261,7 +2287,7 @@ flag = "RS"
 "Pro~j~ects" = "Про~ј~екти"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Отвори фасциклу као пројекат: њено стабло и датотеке у језичцима"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "Сп~и~сак..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Раније отварани пројекти, најновији први"
@@ -2423,7 +2449,7 @@ flag = "RS"
 "Directory ~s~izes" = "Величине ~ф~асцикли"
 # navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "Шта заузима простор испод фасцикле панела, највеће прво"
-# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "См~е~ће"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "~И~спразни смеће"
@@ -2499,9 +2525,9 @@ flag = "RS"
 "~D~isconnect" = "П~р~екини везу"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "Затвори везу; њени панели се враћају на диск"
-# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:561
 "Elevate ~r~oot access" = "Добиј ~r~oot приступ"
-# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:562
 "Open root access now: the console's shell and a step refused permission run as root" = "Отвори root приступ сада: љуска конзоле и корак коме је ускраћена дозвола извршавају се као root"
 # navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "Сачуване в~е~зе..."
@@ -2556,126 +2582,130 @@ flag = "RS"
 # navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "Свака страна подешавања у једном оквиру, иза језичака"
 # navigator/widgets/shell/main_menu/main_menu.nml:491
-"~C~onfiguration" = "~К~онфигурација"
+"~P~lugins..." = "Прикључ~ц~и..."
 # navigator/widgets/shell/main_menu/main_menu.nml:493
-"S~y~stem Setup..." = "Подешавање с~и~стема..."
+"Enable, disable, install and remove plugins" = "Омогућавање, онемогућавање, инсталирање и уклањање прикључака"
 # navigator/widgets/shell/main_menu/main_menu.nml:495
-"~S~tartup..." = "~П~окретање..."
+"~C~onfiguration" = "~К~онфигурација"
 # navigator/widgets/shell/main_menu/main_menu.nml:497
-"~I~nterface..." = "~С~учеље..."
+"S~y~stem Setup..." = "Подешавање с~и~стема..."
 # navigator/widgets/shell/main_menu/main_menu.nml:499
+"~S~tartup..." = "~П~окретање..."
+# navigator/widgets/shell/main_menu/main_menu.nml:501
+"~I~nterface..." = "~С~учеље..."
+# navigator/widgets/shell/main_menu/main_menu.nml:503
 "~C~onfirmations..." = "П~о~тврде..."
-# navigator/widgets/shell/main_menu/main_menu.nml:502
-"Screen sa~v~ers..." = "Чувари ~е~крана..."
-# navigator/widgets/shell/main_menu/main_menu.nml:504
-"C~o~untry support..." = "~Л~окална подешавања..."
 # navigator/widgets/shell/main_menu/main_menu.nml:506
-"Comm~u~nications..." = "Ко~м~уникација..."
+"Screen sa~v~ers..." = "Чувари ~е~крана..."
 # navigator/widgets/shell/main_menu/main_menu.nml:508
-"Settings for remote connections" = "Подешавања удаљених веза"
+"C~o~untry support..." = "~Л~окална подешавања..."
 # navigator/widgets/shell/main_menu/main_menu.nml:510
+"Comm~u~nications..." = "Ко~м~уникација..."
+# navigator/widgets/shell/main_menu/main_menu.nml:512
+"Settings for remote connections" = "Подешавања удаљених веза"
+# navigator/widgets/shell/main_menu/main_menu.nml:514
 "~E~ditor/Viewer..." = "~У~ређивач/прегледач..."
-# navigator/widgets/shell/main_menu/main_menu.nml:513
-"~K~ey bindings..." = "Пречице ~т~астатуре..."
-# navigator/widgets/shell/main_menu/main_menu.nml:515
-"~F~ile Manager" = "~У~правник датотека"
 # navigator/widgets/shell/main_menu/main_menu.nml:517
-"~S~etup..." = "~П~одешавање..."
+"~K~ey bindings..." = "Пречице ~т~астатуре..."
 # navigator/widgets/shell/main_menu/main_menu.nml:519
+"~F~ile Manager" = "~У~правник датотека"
+# navigator/widgets/shell/main_menu/main_menu.nml:521
+"~S~etup..." = "~П~одешавање..."
+# navigator/widgets/shell/main_menu/main_menu.nml:523
 "~I~nformation panel..." = "~И~нформациони панел..."
-# navigator/widgets/shell/main_menu/main_menu.nml:522
+# navigator/widgets/shell/main_menu/main_menu.nml:526
 "New Manager ~d~efaults..." = "Подразумевано за нови ~у~правник..."
-# navigator/widgets/shell/main_menu/main_menu.nml:525
+# navigator/widgets/shell/main_menu/main_menu.nml:529
 "~C~olumn defaults..." = "Подразумеване ~к~олоне..."
-# navigator/widgets/shell/main_menu/main_menu.nml:527
-"The columns a new panel shows" = "Колоне које приказује нови панел"
-# navigator/widgets/shell/main_menu/main_menu.nml:528
-"~H~ighlight groups..." = "~Г~рупе истицања..."
 # navigator/widgets/shell/main_menu/main_menu.nml:531
-"A~r~chives" = "А~р~хиве"
-# navigator/widgets/shell/main_menu/main_menu.nml:533
-"Current archiver..." = "Тренутни архивер..."
+"The columns a new panel shows" = "Колоне које приказује нови панел"
+# navigator/widgets/shell/main_menu/main_menu.nml:532
+"~H~ighlight groups..." = "~Г~рупе истицања..."
 # navigator/widgets/shell/main_menu/main_menu.nml:535
-"~Q~uick run file edit..." = "Уреди датотеку ~Q~uick run..."
+"A~r~chives" = "А~р~хиве"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Уреди quickrun.ini: наредбе које покрећу Ctrl+Shift+F1 до F10"
-# navigator/widgets/shell/main_menu/main_menu.nml:538
-"E~x~tension file edit..." = "Уреди датотеку ~н~аставака..."
-# navigator/widgets/shell/main_menu/main_menu.nml:540
-"Edit extensions.ini: what Enter runs for each kind of file" = "Уреди extensions.ini: шта Ентер покреће за сваку врсту датотеке"
+"Current archiver..." = "Тренутни архивер..."
+# navigator/widgets/shell/main_menu/main_menu.nml:539
+"~Q~uick run file edit..." = "Уреди датотеку ~Q~uick run..."
 # navigator/widgets/shell/main_menu/main_menu.nml:541
-"~H~ighlight file edit..." = "Уреди датотеку ~и~стицања..."
-# navigator/widgets/shell/main_menu/main_menu.nml:543
-"Edit highlight.ini: which syntax colours which file" = "Уреди highlight.ini: која синтакса боји коју датотеку"
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Уреди quickrun.ini: наредбе које покрећу Ctrl+Shift+F1 до F10"
+# navigator/widgets/shell/main_menu/main_menu.nml:542
+"E~x~tension file edit..." = "Уреди датотеку ~н~аставака..."
 # navigator/widgets/shell/main_menu/main_menu.nml:544
-"Macro file e~d~it..." = "Уреди датотеку ~м~акроа..."
-# navigator/widgets/shell/main_menu/main_menu.nml:546
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Уреди macros.ini: макрои уређивача, понуђени преко Ctrl+J 0"
+"Edit extensions.ini: what Enter runs for each kind of file" = "Уреди extensions.ini: шта Ентер покреће за сваку врсту датотеке"
+# navigator/widgets/shell/main_menu/main_menu.nml:545
+"~H~ighlight file edit..." = "Уреди датотеку ~и~стицања..."
+# navigator/widgets/shell/main_menu/main_menu.nml:547
+"Edit highlight.ini: which syntax colours which file" = "Уреди highlight.ini: која синтакса боји коју датотеку"
 # navigator/widgets/shell/main_menu/main_menu.nml:548
-"Lang~u~age servers file edit..." = "Уреди датотеку ~ј~езичких сервера..."
+"Macro file e~d~it..." = "Уреди датотеку ~м~акроа..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Edit lsp.ini: which language server the editor uses for which file" = "Уреди lsp.ini: који језички сервер уређивач користи за коју датотеку"
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"~G~lobal menu definition..." = "~Г~лобална дефиниција менија..."
-# navigator/widgets/shell/main_menu/main_menu.nml:553
-"Edit the F2 user menu used everywhere" = "Уреди кориснички мени F2 који се користи свуда"
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Уреди macros.ini: макрои уређивача, понуђени преко Ctrl+J 0"
+# navigator/widgets/shell/main_menu/main_menu.nml:552
+"Lang~u~age servers file edit..." = "Уреди датотеку ~ј~езичких сервера..."
 # navigator/widgets/shell/main_menu/main_menu.nml:554
-"Local ~m~enu definition..." = "~Л~окална дефиниција менија..."
-# navigator/widgets/shell/main_menu/main_menu.nml:556
-"Edit this directory's own F2 user menu" = "Уреди сопствени кориснички мени F2 ове фасцикле"
+"Edit lsp.ini: which language server the editor uses for which file" = "Уреди lsp.ini: који језички сервер уређивач користи за коју датотеку"
+# navigator/widgets/shell/main_menu/main_menu.nml:555
+"~G~lobal menu definition..." = "~Г~лобална дефиниција менија..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
-"~V~iewers..." = "Пр~е~гледачи..."
-# navigator/widgets/shell/main_menu/main_menu.nml:559
-"Edit viewers.ini: the external viewer for each kind of file" = "Уреди viewers.ini: спољни прегледач за сваку врсту датотеке"
+"Edit the F2 user menu used everywhere" = "Уреди кориснички мени F2 који се користи свуда"
+# navigator/widgets/shell/main_menu/main_menu.nml:558
+"Local ~m~enu definition..." = "~Л~окална дефиниција менија..."
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~E~ditors..." = "Уре~ђ~ивачи..."
-# navigator/widgets/shell/main_menu/main_menu.nml:562
-"Edit editors.ini: the external editor for each kind of file" = "Уреди editors.ini: спољни уређивач за сваку врсту датотеке"
+"Edit this directory's own F2 user menu" = "Уреди сопствени кориснички мени F2 ове фасцикле"
+# navigator/widgets/shell/main_menu/main_menu.nml:561
+"~V~iewers..." = "Пр~е~гледачи..."
+# navigator/widgets/shell/main_menu/main_menu.nml:563
+"Edit viewers.ini: the external viewer for each kind of file" = "Уреди viewers.ini: спољни прегледач за сваку врсту датотеке"
 # navigator/widgets/shell/main_menu/main_menu.nml:564
-"~S~ave desktop" = "~С~ачувај радну површ"
+"~E~ditors..." = "Уре~ђ~ивачи..."
 # navigator/widgets/shell/main_menu/main_menu.nml:566
+"Edit editors.ini: the external editor for each kind of file" = "Уреди editors.ini: спољни уређивач за сваку врсту датотеке"
+# navigator/widgets/shell/main_menu/main_menu.nml:568
+"~S~ave desktop" = "~С~ачувај радну површ"
+# navigator/widgets/shell/main_menu/main_menu.nml:570
 "Keep the open windows, to have them back later" = "Задржи отворене прозоре, да их касније вратиш"
-# navigator/widgets/shell/main_menu/main_menu.nml:567
-"~L~oad desktop" = "У~ч~итај радну површ"
-# navigator/widgets/shell/main_menu/main_menu.nml:569
-"Replace these windows with the ones last saved" = "Замени ове прозоре последње сачуваним"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"C~o~lors..." = "~Б~оје..."
+"~L~oad desktop" = "У~ч~итај радну површ"
 # navigator/widgets/shell/main_menu/main_menu.nml:573
-"S~t~ore palette" = "Сачу~в~ај палету"
+"Replace these windows with the ones last saved" = "Замени ове прозоре последње сачуваним"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"Save the colours as a theme of your own" = "Сачувај боје као сопствену тему"
-# navigator/widgets/shell/main_menu/main_menu.nml:576
-"Lo~a~d palette" = "Учитај п~а~лету"
-# navigator/widgets/shell/main_menu/main_menu.nml:578
-"Use colours saved in a file" = "Користи боје сачуване у датотеци"
+"C~o~lors..." = "~Б~оје..."
+# navigator/widgets/shell/main_menu/main_menu.nml:577
+"S~t~ore palette" = "Сачу~в~ај палету"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
-"~W~indow" = "~П~розор"
+"Save the colours as a theme of your own" = "Сачувај боје као сопствену тему"
+# navigator/widgets/shell/main_menu/main_menu.nml:580
+"Lo~a~d palette" = "Учитај п~а~лету"
 # navigator/widgets/shell/main_menu/main_menu.nml:582
-"Arrange, switch between and close windows" = "Распореди, пребацуј и затварај прозоре"
+"Use colours saved in a file" = "Користи боје сачуване у датотеци"
 # navigator/widgets/shell/main_menu/main_menu.nml:583
+"~W~indow" = "~П~розор"
+# navigator/widgets/shell/main_menu/main_menu.nml:586
+"Arrange, switch between and close windows" = "Распореди, пребацуј и затварај прозоре"
+# navigator/widgets/shell/main_menu/main_menu.nml:587
 "~T~ile" = "~П~оплочај"
-# navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/shell/main_menu/main_menu.nml:589
 "C~a~scade" = "~К~аскадно"
-# navigator/widgets/shell/main_menu/main_menu.nml:591
-"Open another window on this editor's text" = "Отвори још један прозор са текстом овог уређивача"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Cl~o~se all" = "З~а~твори све"
 # navigator/widgets/shell/main_menu/main_menu.nml:595
+"Open another window on this editor's text" = "Отвори још један прозор са текстом овог уређивача"
+# navigator/widgets/shell/main_menu/main_menu.nml:596
+"Cl~o~se all" = "З~а~твори све"
+# navigator/widgets/shell/main_menu/main_menu.nml:599
 "~S~ize/Move" = "~В~еличина/помак"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:601
 "Move and size the window with the keyboard" = "Помери прозор и мењај му величину тастатуром"
-# navigator/widgets/shell/main_menu/main_menu.nml:598
-"~Z~oom" = "~У~већај"
-# navigator/widgets/shell/main_menu/main_menu.nml:600
-"~N~ext" = "~С~ледећи"
 # navigator/widgets/shell/main_menu/main_menu.nml:602
+"~Z~oom" = "~У~већај"
+# navigator/widgets/shell/main_menu/main_menu.nml:604
+"~N~ext" = "~С~ледећи"
+# navigator/widgets/shell/main_menu/main_menu.nml:606
 "~P~revious" = "П~р~етходни"
-# navigator/widgets/shell/main_menu/main_menu.nml:609
-"All the windows, to switch to one or close it" = "Сви прозори, за пребацивање на неки или његово затварање"
-# navigator/widgets/shell/main_menu/main_menu.nml:611
-"~B~ackground operation..." = "П~о~ступак у позадини..."
 # navigator/widgets/shell/main_menu/main_menu.nml:613
+"All the windows, to switch to one or close it" = "Сви прозори, за пребацивање на неки или његово затварање"
+# navigator/widgets/shell/main_menu/main_menu.nml:615
+"~B~ackground operation..." = "П~о~ступак у позадини..."
+# navigator/widgets/shell/main_menu/main_menu.nml:617
 "Bring back the progress box of a copy or an erase running in the background" = "Врати оквир напретка копирања или брисања које тече у позадини"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Параметри менија"
@@ -2993,7 +3023,7 @@ flag = "RS"
 "Encod~i~ng..." = "К~о~дирање..."
 # navigator/widgets/viewer/file_window/file_window.nml:247
 "The code page the file is read in" = "Кодна страна у којој се датотека чита"
-# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:438
 "Filter lines" = "Филтрирај редове"
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:21
 "~S~how lines containing" = "~П~рикажи редове који садрже"
@@ -3055,27 +3085,27 @@ flag = "RS"
 "~F~irst row is a header" = "~П~рви ред је заглавље"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~x~"
-# navigator/__main__.py:758
+# navigator/__main__.py:826
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Остава радне површи није могла да се прочита, па је Навигатор налепио своју последњу копију. Инсталирајте xclip или xsel (X11), или wl-clipboard (Wayland), за дељење оставе са другим програмима."
-# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:614, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:311
 "A program in the console has the keys" = "Програм у конзоли има тастере"
-# navigator/__main__.py:562
+# navigator/__main__.py:616
 "The console is over the windows: Alt-X is the program's" = "Конзола је изнад прозора: Alt-X припада програму"
-# navigator/__main__.py:674
+# navigator/__main__.py:741
 "{n} operation is running in the background. Stop it and quit?" = ["У позадини тече {n} поступак. Зауставити га и изаћи?", "У позадини теку {n} поступка. Зауставити их и изаћи?", "У позадини тече {n} поступака. Зауставити их и изаћи?"]
-# navigator/__main__.py:220
+# navigator/__main__.py:253
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "Унутар tmux-а Навигатор не може да искључи обраду текста здесна налево у терминалу. Ако се хебрејски или арапски чита уназад, искључите је у подешавањима терминала."
-# navigator/__main__.py:565
+# navigator/__main__.py:619
 "The command line is hidden" = "Наредбени ред је скривен"
-# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:622, navigator/widgets/shell/shell/shell.py:347
 "The editor has the keys" = "Уређивач има тастере"
-# navigator/__main__.py:222
+# navigator/__main__.py:255
 "Right-to-left text" = "Текст здесна налево"
-# navigator/__main__.py:1161
+# navigator/__main__.py:1307
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: {n} корак чишћења није успео при изласку; види {log}", "nav: {n} корака чишћења нису успела при изласку; види {log}", "nav: {n} корака чишћења није успело при изласку; види {log}"]
-# navigator/__main__.py:763
+# navigator/__main__.py:831
 "Clipboard" = "Остава"
-# navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
+# navigator/__main__.py:286, navigator/widgets/manager/manager/opening.py:580, navigator/widgets/manager/manager/opening.py:635 ...
 "Cannot edit file" = "Датотека не може да се уреди"
 # navigator/commands.py:30
 "Record" = "Сними"
@@ -3129,11 +3159,11 @@ flag = "RS"
 "Last used {time}" = "Последње коришћено {time}"
 # navigator/lib/config/file_history.py:168, navigator/widgets/editor/loading.py:71
 "Reading file" = "Читање датотеке"
-# navigator/lib/config/usermenu.py:401
+# navigator/lib/config/usermenu.py:440
 "Asks for parameters first" = "Прво тражи параметре"
-# navigator/lib/config/usermenu.py:403
+# navigator/lib/config/usermenu.py:442
 "Its output becomes the active panel's listing" = "Њен излаз постаје испис активног панела"
-# navigator/lib/config/usermenu.py:405
+# navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Извршава се у сопственом прозору"
 # navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
 "adb: command not found" = "adb: наредба није пронађена"
@@ -3151,7 +3181,7 @@ flag = "RS"
 "{kind} archives need 7-Zip: install 7zip (7zz) or p7zip (7z)" = "Архиве {kind} захтевају 7-Zip: инсталирајте 7zip (7zz) или p7zip (7z)"
 # navigator/lib/drives/arctool.py:467
 "rar exited with {returncode}" = "rar је завршио са {returncode}"
-# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:507
+# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:521
 "Remote drive {name} is not accessible" = "Удаљени уређај {name} није доступан"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "То је фасцикла"
@@ -3177,11 +3207,11 @@ flag = "RS"
 "Not on this GVfs mount" = "Није на овом GVfs монтирању"
 # navigator/lib/drives/gvfs.py:48
 "GVfs's FUSE bridge (gvfsd-fuse) is not running" = "GVfs FUSE мост (gvfsd-fuse) није покренут"
-# navigator/lib/drives/listing.py:125, navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:129, navigator/lib/drives/listing.py:252
 "UP--DIR" = "ГОРЕ"
-# navigator/lib/drives/listing.py:125, navigator/widgets/manager/sync_list/sync_list.py:314
+# navigator/lib/drives/listing.py:129, navigator/widgets/manager/sync_list/sync_list.py:314
 "DIR" = "ФАСЦ"
-# navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:252
 "SUB-DIR" = "ПОДФАСЦ"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Архива се завршава пре овог члана"
@@ -3207,7 +3237,7 @@ flag = "RS"
 "Cannot reach {host}: {reason}" = "Не може да се дође до {host}: {reason}"
 # navigator/lib/drives/s3.py:628
 "{host} refused the AWS credentials: {strerror}" = "{host} је одбио AWS акредитиве: {strerror}"
-# navigator/lib/drives/sessions.py:220
+# navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Ниједан уређај не говори {scheme}://"
 # navigator/lib/drives/sftp.py:243
 "Cannot reach {host} through {via}: {reason}" = "Не може да се дође до {host} преко {via}: {reason}"
@@ -3219,7 +3249,7 @@ flag = "RS"
 "Not a regular file" = "Није обична датотека"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "закључао други програм"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:849
+# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
 "no age identity file: set one in Options > Settings > Tools" = "нема датотеке идентитета age: подесите је у Опције > Подешавања > Алатке"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} није инсталиран"
@@ -3253,7 +3283,7 @@ flag = "RS"
 "Disk full\n{path}" = "Диск је пун\n{path}"
 # navigator/lib/file_ops/filecopy.py:1237
 "Could not rename file {path}\nto {to}\n{reason}" = "Није могуће преименовати датотеку {path}\nу {to}\n{reason}"
-# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:35
+# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:37
 "Could not create the directory {path}\n{reason}" = "Није могуће направити фасциклу {path}\n{reason}"
 # navigator/lib/file_ops/filecopy.py:1239
 "Could not erase the file {path}\n{reason}" = "Није могуће обрисати датотеку {path}\n{reason}"
@@ -3269,7 +3299,7 @@ flag = "RS"
 "Can not overwrite {name} with a directory" = "Не може да се препише {name} фасциклом"
 # navigator/lib/file_ops/filecopy.py:975, navigator/lib/file_ops/filecopy.py:855
 "{name} can not be copied to itself" = "{name} не може да се копира на саму себе"
-# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:208
+# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:210
 "Cannot copy directory {name} into itself" = "Не може да се копира фасцикла {name} у саму себе"
 # navigator/lib/file_ops/filecopy.py:860
 "Can not append to {name}: it is a link" = "Не може да се дода на {name}: то је веза"
@@ -3299,31 +3329,31 @@ flag = "RS"
 "[{token}] is not a placeholder" = "[{token}] није резервисано место"
 # navigator/lib/file_ops/multirename.py:308
 "Not a regular expression: {reason}" = "Није регуларни израз: {reason}"
-# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:127
+# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:139
 "a file of that name is already there" = "датотека тог назива већ постоји"
-# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:129 ...
+# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:141 ...
 "Could not rename {old}\nto {new}: {reason}" = "Није могуће преименовати {old}\nу {new}: {reason}"
 # navigator/lib/file_ops/multirename.py:314
 "Cannot replace with {text}: {reason}" = "Не може да се замени са {text}: {reason}"
 # navigator/lib/file_ops/multirename.py:544
 "{reason}; it is left as {name}" = "{reason}; остаје као {name}"
-# navigator/lib/file_ops/splitfile.py:70
+# navigator/lib/file_ops/splitfile.py:71
 "A part must be at least one byte" = "Део мора да има бар један бајт"
-# navigator/lib/file_ops/splitfile.py:345
+# navigator/lib/file_ops/splitfile.py:354
 "The parts cannot be combined over one of themselves" = "Делови не могу да се споје преко једног од њих"
-# navigator/lib/file_ops/splitfile.py:65
+# navigator/lib/file_ops/splitfile.py:66
 "{text} is not a size: write it as 100M, 1.44M, 4G or in bytes" = "{text} није величина: напишите је као 100M, 1.44M, 4G или у бајтовима"
-# navigator/lib/file_ops/splitfile.py:240
+# navigator/lib/file_ops/splitfile.py:244
 "{name} is no larger than one part" = "{name} није већи од једног дела"
-# navigator/lib/file_ops/splitfile.py:310
+# navigator/lib/file_ops/splitfile.py:319
 "{name} is not a part of a split file" = "{name} није део подељене датотеке"
-# navigator/lib/file_ops/splitfile.py:326, navigator/lib/file_ops/splitfile.py:337
+# navigator/lib/file_ops/splitfile.py:335, navigator/lib/file_ops/splitfile.py:346
 "{name} is missing" = "{name} недостаје"
-# navigator/lib/file_ops/splitfile.py:382
+# navigator/lib/file_ops/splitfile.py:394
 "{name} does not match {crc}: a part is damaged" = "{name} не одговара {crc}: део је оштећен"
-# navigator/lib/file_ops/splitfile.py:339
+# navigator/lib/file_ops/splitfile.py:348
 "The parts of {name} do not add up to the size {crc} says" = "Делови {name} не дају величину коју наводи {crc}"
-# navigator/lib/file_ops/splitfile.py:277
+# navigator/lib/file_ops/splitfile.py:285
 "{name} ended before its size said" = "{name} се завршио пре своје величине"
 # navigator/lib/file_ops/trash.py:182
 "No trash on this file system" = "На овом систему датотека нема смећа"
@@ -3369,45 +3399,45 @@ flag = "RS"
 "Remove {name}, copied to {where}?" = "Уклонити {name}, копирано у {where}?"
 # navigator/lib/file_ops/undo.py:158
 "Restore {name} from the Trash?" = "Вратити {name} из смећа?"
-# navigator/lib/file_ops/uucode.py:566
+# navigator/lib/file_ops/uucode.py:574
 "Duplicate section {number} of file {name}" = "Удвостручени одељак {number} датотеке {name}"
-# navigator/lib/file_ops/uucode.py:692
-"Can not interpret CheckSum format" = "Не може да се протумачи облик контролног збира"
-# navigator/lib/file_ops/uucode.py:787
-"There is no UUCode stuff in this file" = "У овој датотеци нема ничег UU-кодираног"
-# navigator/lib/file_ops/uucode.py:601
-"Can not interpret section header" = "Не може да се протумачи заглавље одељка"
-# navigator/lib/file_ops/uucode.py:638
-"File name expected" = "Очекиван назив датотеке"
-# navigator/lib/file_ops/uucode.py:662
-"Unexpected \"end\" encountered" = "Пронађен неочекивани \"end\""
-# navigator/lib/file_ops/uucode.py:721
-"Section {ranges} of file {name} ({total}) is absent" = ["Одељак {ranges} датотеке {name} ({total}) недостаје", "Одељци {ranges} датотеке {name} ({total}) недостају", "Одељци {ranges} датотеке {name} ({total}) недостају"]
-# navigator/lib/file_ops/uucode.py:724
-"Failed to decode completely {name}" = "Није успело потпуно декодирање {name}"
-# navigator/lib/file_ops/uucode.py:527
-"Failed to decode {name}" = "Није успело декодирање {name}"
-# navigator/lib/file_ops/uucode.py:610
-"Maximal section number mismatch" = "Највећи број одељка не одговара"
-# navigator/lib/file_ops/uucode.py:628
-"Invalid filetime number" = "Неисправан број времена датотеке"
-# navigator/lib/file_ops/uucode.py:645
-"Filenames of \"section\" and \"begin\" mismatch" = "Називи датотека у \"section\" и \"begin\" не одговарају"
 # navigator/lib/file_ops/uucode.py:700
+"Can not interpret CheckSum format" = "Не може да се протумачи облик контролног збира"
+# navigator/lib/file_ops/uucode.py:806
+"There is no UUCode stuff in this file" = "У овој датотеци нема ничег UU-кодираног"
+# navigator/lib/file_ops/uucode.py:609
+"Can not interpret section header" = "Не може да се протумачи заглавље одељка"
+# navigator/lib/file_ops/uucode.py:646
+"File name expected" = "Очекиван назив датотеке"
+# navigator/lib/file_ops/uucode.py:670
+"Unexpected \"end\" encountered" = "Пронађен неочекивани \"end\""
+# navigator/lib/file_ops/uucode.py:735
+"Section {ranges} of file {name} ({total}) is absent" = ["Одељак {ranges} датотеке {name} ({total}) недостаје", "Одељци {ranges} датотеке {name} ({total}) недостају", "Одељци {ranges} датотеке {name} ({total}) недостају"]
+# navigator/lib/file_ops/uucode.py:738
+"Failed to decode completely {name}" = "Није успело потпуно декодирање {name}"
+# navigator/lib/file_ops/uucode.py:535
+"Failed to decode {name}" = "Није успело декодирање {name}"
+# navigator/lib/file_ops/uucode.py:618
+"Maximal section number mismatch" = "Највећи број одељка не одговара"
+# navigator/lib/file_ops/uucode.py:636
+"Invalid filetime number" = "Неисправан број времена датотеке"
+# navigator/lib/file_ops/uucode.py:653
+"Filenames of \"section\" and \"begin\" mismatch" = "Називи датотека у \"section\" и \"begin\" не одговарају"
+# navigator/lib/file_ops/uucode.py:708
 "CRC error - {name}, Section {number}" = "CRC грешка - {name}, одељак {number}"
-# navigator/lib/file_ops/uucode.py:702
+# navigator/lib/file_ops/uucode.py:710
 "Size mismatch - {name}, Section {number}" = "Величина не одговара - {name}, одељак {number}"
-# navigator/lib/file_ops/uucode.py:726
+# navigator/lib/file_ops/uucode.py:740
 "File is not terminated ({name})" = "Датотека није завршена ({name})"
-# navigator/lib/file_ops/uucode.py:731
+# navigator/lib/file_ops/uucode.py:745
 "Size mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "Величина датотеке {name} не одговара, наведено={listed}, израчунато={calculated}"
-# navigator/lib/file_ops/uucode.py:742
+# navigator/lib/file_ops/uucode.py:756
 "Can not create {name}: {reason}" = "Не може да се направи {name}: {reason}"
-# navigator/lib/file_ops/uucode.py:734
+# navigator/lib/file_ops/uucode.py:748
 "CRC mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "CRC датотеке {name} не одговара, наведено={listed}, израчунато={calculated}"
-# navigator/lib/highlight/__init__.py:353, navigator/lib/highlight/__init__.py:358
+# navigator/lib/highlight/__init__.py:372, navigator/lib/highlight/__init__.py:377
 "plain" = "обично"
-# navigator/lib/highlight/__init__.py:357, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
+# navigator/lib/highlight/__init__.py:376, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
 "auto" = "auto"
 # navigator/lib/system/desktop.py:160
 "xdg-open failed ({code})" = "xdg-open није успео ({code})"
@@ -3435,7 +3465,7 @@ flag = "RS"
 "Size: ~not counted~" = "Величина: ~није избројано~"
 # navigator/lib/system/diskinfo.py:249
 "Size: ~{n:,}~ byte" = ["Величина: ~{n:,}~ бајт", "Величина: ~{n:,}~ бајта", "Величина: ~{n:,}~ бајтова"]
-# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1163
+# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1201
 "~{n:,}~ byte" = ["~{n:,}~ бајт", "~{n:,}~ бајта", "~{n:,}~ бајтова"]
 # navigator/lib/system/diskinfo.py:243
 "Name: ~{name}~" = "Назив: ~{name}~"
@@ -3465,7 +3495,7 @@ flag = "RS"
 "Links: ~{links}~, inode ~{inode}~" = "Везе: ~{links}~, inode ~{inode}~"
 # navigator/lib/system/diskinfo.py:265
 "Link to: ~{target}~" = "Веза на: ~{target}~"
-# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1161
+# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1199
 "No files in this directory" = "Нема датотека у овој фасцикли"
 # navigator/lib/system/diskinfo.py:331
 "~{n:,}~ file with {total}" = ["~{n:,}~ датотека са {total}", "~{n:,}~ датотеке са {total}", "~{n:,}~ датотека са {total}"]
@@ -3553,7 +3583,7 @@ flag = "RS"
 "The process has ended" = "Процес је завршио"
 # navigator/lib/system/processes.py:401
 "Process" = "Процес"
-# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:495 ...
+# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Назив"
 # navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
 "Command" = "Наредба"
@@ -3737,61 +3767,61 @@ flag = "RS"
 "Pictures other than PNG need Pillow: pip install {extra}" = "Слике осим PNG захтевају Pillow: pip install {extra}"
 # navigator/lib/viewer/pdf.py:70
 "Page {page} of {pages}" = "Страна {page} од {pages}"
-# navigator/settings.py:271
+# navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "Изглед -- заставице --theme, --palette, --colors, --glyphs, --marks и --dim-modal"
-# navigator/settings.py:311
+# navigator/settings.py:323
 "Options > Configuration > System Setup (DN's dlgSystemSetup)" = "Опције > Конфигурација > Подешавање система (DN-ов dlgSystemSetup)"
-# navigator/settings.py:394
+# navigator/settings.py:406
 "Options > Configuration > Startup (DN's dlgStartupSetup)" = "Опције > Конфигурација > Покретање (DN-ов dlgStartupSetup)"
-# navigator/settings.py:420
+# navigator/settings.py:432
 "Options > Configuration > Interface (DN's dlgInterfaceSetup)" = "Опције > Конфигурација > Сучеље (DN-ов dlgInterfaceSetup)"
-# navigator/settings.py:508
+# navigator/settings.py:520
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "Опције > Конфигурација > Потврде (DN-ов dlgConfirmations)"
-# navigator/settings.py:536
+# navigator/settings.py:548
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "Опције > Конфигурација > Уређивач/прегледач -- уређивач (DN-ов dlgEditorDefaults)"
-# navigator/settings.py:627
+# navigator/settings.py:641
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "Опције > Конфигурација > Уређивач/прегледач -- прегледач (DN-ов dlgEditorDefaults)"
-# navigator/settings.py:713
+# navigator/settings.py:727
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "Опције > Управник датотека > Подешавање (DN-ов dlgFMSetup)"
-# navigator/settings.py:801
+# navigator/settings.py:815
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "Опције > Управник датотека > Подразумевано за нови управник (DN-ов dlgFMDefaults)"
-# navigator/settings.py:855
+# navigator/settings.py:869
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "Опције > Управник датотека > Информациони панел (DN-ов dlgDriveInfoSetup)"
-# navigator/settings.py:894
+# navigator/settings.py:908
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "Опције > Управник датотека > Подразумеване колоне (DN-ов dlgColumnsDefaults)"
-# navigator/settings.py:942
+# navigator/settings.py:956
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "Опције > Управник датотека > Групе истицања (DN-ов dlgHighlightGroups)"
-# navigator/settings.py:957
+# navigator/settings.py:971
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "Опције > Конфигурација > Чувари екрана (DN-ов TSaversDialog)"
-# navigator/settings.py:989
+# navigator/settings.py:1003
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "Опције > Конфигурација > Локална подешавања (DN-ов dlgCountrySetup)"
-# navigator/settings.py:1040
+# navigator/settings.py:1054
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > Игра > Подешавање (DN-ов dlgGameSetup)"
-# navigator/settings.py:1056
+# navigator/settings.py:1070
 "Utilities > Calculator (not DN's)" = "Алатке > Калкулатор (није из DN-а)"
-# navigator/settings.py:1077
+# navigator/settings.py:1091
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "Датотека > UU кодирање / UU декодирање (DN-ови dlgUUEncode, dlgUUDecode)"
-# navigator/settings.py:1105
+# navigator/settings.py:1119
 "File > Split/combine (DN's dlgSplitFile)" = "Датотека > Подели/споји (DN-ов dlgSplitFile)"
-# navigator/settings.py:1116
+# navigator/settings.py:1130
 "Make list file, Alt+L (DN's dlgMakeList)" = "Направи датотеку списка, Alt+L (DN-ов dlgMakeList)"
-# navigator/settings.py:1127
+# navigator/settings.py:1141
 "File > Checksums > Calculate (not DN's)" = "Датотека > Контролни збирови > Израчунај (није из DN-а)"
-# navigator/settings.py:1142
+# navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Датотека > Кодирање > Претвори текст (није из DN-а)"
-# navigator/settings.py:1164
+# navigator/settings.py:1178
 "File > Encryption (not DN's)" = "Датотека > Шифровање (није из DN-а)"
-# navigator/settings.py:1184
+# navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Панел > Упореди фасцикле > Усклади (није из DN-а)"
-# navigator/settings.py:1202
+# navigator/settings.py:1216
 "Utilities > Process list (not DN's)" = "Алатке > Списак процеса (није из DN-а)"
-# navigator/settings.py:1212
+# navigator/settings.py:1226
 "Utilities > Services (not DN's)" = "Алатке > Услуге (није из DN-а)"
-# navigator/settings.py:1230
+# navigator/settings.py:1244
 "Utilities > System monitor (not DN's)" = "Алатке > Надзор система (није из DN-а)"
-# navigator/settings.py:1242
+# navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Опције > Конфигурација > Комуникација (DN-ов cmSetupModem)"
-# navigator/settings.py:1481
+# navigator/settings.py:1544
 "Settings could not be saved to {path}: {error}. They stay for this session." = "Подешавања нису могла да се сачувају у {path}: {error}. Важе за ову сесију."
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "Измене у {name} нису могле да се упишу: {error}"
@@ -3809,25 +3839,27 @@ flag = "RS"
 "Archive password" = "Лозинка архиве"
 # navigator/widgets/drives/archives.py:96
 "{name} is not an archive Navigator can read" = "{name} није архива коју Навигатор може да чита"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:109
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
+"{protocol} link" = "{protocol} веза"
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~Д~ељење/фасц."
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:113
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
 "~E~ndpoint" = "~К~рајња тачка"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:114
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
 "~A~ccess key" = "~П~риступни кључ"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:115, navigator/widgets/drives/link_manager/link_manager.py:248
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
 "~B~ucket/dir" = "~B~ucket/фасц."
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:123
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "~К~онтејнер"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:128
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
 "~S~erial" = "~С~еријски број"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:132
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~У~даљено"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:74
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "GVfs/KIO веза ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:75
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Уреди GVfs/KIO везу ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:116
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
 "Encrypt with ~T~LS (HTTPS)" = "Шифруј помоћу ~T~LS-а (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Уреди SSH везу (SFTP)"
@@ -3859,15 +3891,15 @@ flag = "RS"
 "rclone remote" = "rclone удаљено"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "Edit rclone remote link" = "Уреди везу rclone удаљеног"
-# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:226
+# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "GVfs/KIO веза"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, webdav://, gdrive://...)" = "~U~RI (mtp://, webdav://, gdrive://...)"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, dav://, google-drive://...)" = "~U~RI (mtp://, dav://, google-drive://...)"
-# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:547
+# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:562
 "{uri} is no place KIO reaches. It knows {schemes}" = "{uri} није место до ког KIO допире. Познаје {schemes}"
-# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:548
+# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:563
 "{uri} is no place GVfs reaches. It knows {schemes}" = "{uri} није место до ког GVfs допире. Познаје {schemes}"
 # navigator/widgets/drives/disk_image.py:138
 "{n} file system mounted" = ["Монтиран {n} систем датотека", "Монтирана {n} система датотека", "Монтирано {n} система датотека"]
@@ -3907,119 +3939,119 @@ flag = "RS"
 "~A~ccept" = "~П~рихвати"
 # navigator/widgets/drives/host_key_query/host_key_query.py:20
 "The authenticity of host {host} can't be established.\n{type} key fingerprint is\n{fingerprint}" = "Аутентичност хоста {host} не може да се утврди.\nОтисак {type} кључа је\n{fingerprint}"
-# navigator/widgets/drives/link_manager/link_manager.py:233
+# navigator/widgets/drives/link_manager/link_manager.py:248
 "Added to Remote shell's ssh command, after Communications' own (-Y); SSH link's panel reads ~/.ssh/config alone" = "Додаје се ssh наредби удаљене љуске, иза сопствених из Комуникације (-Y); панел SSH везе чита само ~/.ssh/config"
-# navigator/widgets/drives/link_manager/link_manager.py:237
+# navigator/widgets/drives/link_manager/link_manager.py:252
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Прослеђивања портова (-L, -R, -D) отворена са везом панела и ssh-ом удаљене љуске"
-# navigator/widgets/drives/link_manager/link_manager.py:240
-"Put your public key on the server (ssh-copy-id), so no password is asked" = "Стави свој јавни кључ на сервер (ssh-copy-id), да се не тражи лозинка"
-# navigator/widgets/drives/link_manager/link_manager.py:244
-"Sh~a~re/dir" = "Д~е~љење/фасц."
-# navigator/widgets/drives/link_manager/link_manager.py:246
-"End~p~oint" = "Крајња ~т~ачка"
-# navigator/widgets/drives/link_manager/link_manager.py:247
-"Access ~k~ey" = "Приступни ~к~ључ"
-# navigator/widgets/drives/link_manager/link_manager.py:254
-"Cont~a~iner" = "Конт~е~јнер"
 # navigator/widgets/drives/link_manager/link_manager.py:255
-"Use~r~" = "Кори~с~ник"
-# navigator/widgets/drives/link_manager/link_manager.py:258
-"Se~r~ial" = "~С~еријски број"
+"Put your public key on the server (ssh-copy-id), so no password is asked" = "Стави свој јавни кључ на сервер (ssh-copy-id), да се не тражи лозинка"
+# navigator/widgets/drives/link_manager/link_manager.py:259
+"Sh~a~re/dir" = "Д~е~љење/фасц."
 # navigator/widgets/drives/link_manager/link_manager.py:261
-"Empty: the container's working directory, or a device's /sdcard" = "Празно: радна фасцикла контејнера, или /sdcard уређаја"
-# navigator/widgets/drives/link_manager/link_manager.py:264
-"Re~m~ote" = "У~д~аљено"
-# navigator/widgets/drives/link_manager/link_manager.py:265
-"A remote's name, as rclone config set it up" = "Назив удаљеног, како га је подесио rclone config"
-# navigator/widgets/drives/link_manager/link_manager.py:268
-"Empty: the remote's root" = "Празно: корен удаљеног"
+"End~p~oint" = "Крајња ~т~ачка"
+# navigator/widgets/drives/link_manager/link_manager.py:262
+"Access ~k~ey" = "Приступни ~к~ључ"
+# navigator/widgets/drives/link_manager/link_manager.py:269
+"Cont~a~iner" = "Конт~е~јнер"
 # navigator/widgets/drives/link_manager/link_manager.py:270
-"Set up, change or remove remotes with rclone config, in a window" = "Подеси, промени или уклони удаљена помоћу rclone config, у прозору"
-# navigator/widgets/drives/link_manager/link_manager.py:538
-"Type a host to connect to" = "Укуцајте хост за повезивање"
-# navigator/widgets/drives/link_manager/link_manager.py:541
-"Type a URI to connect to" = "Укуцајте URI за повезивање"
-# navigator/widgets/drives/link_manager/link_manager.py:185
-"Remote shell" = "Удаљена љуска"
+"Use~r~" = "Кори~с~ник"
+# navigator/widgets/drives/link_manager/link_manager.py:273
+"Se~r~ial" = "~С~еријски број"
+# navigator/widgets/drives/link_manager/link_manager.py:276
+"Empty: the container's working directory, or a device's /sdcard" = "Празно: радна фасцикла контејнера, или /sdcard уређаја"
+# navigator/widgets/drives/link_manager/link_manager.py:279
+"Re~m~ote" = "У~д~аљено"
+# navigator/widgets/drives/link_manager/link_manager.py:280
+"A remote's name, as rclone config set it up" = "Назив удаљеног, како га је подесио rclone config"
 # navigator/widgets/drives/link_manager/link_manager.py:283
-"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "На пример mtp://Phone/, webdav://host/dir или gdrive://you@gmail.com/"
+"Empty: the remote's root" = "Празно: корен удаљеног"
 # navigator/widgets/drives/link_manager/link_manager.py:285
+"Set up, change or remove remotes with rclone config, in a window" = "Подеси, промени или уклони удаљена помоћу rclone config, у прозору"
+# navigator/widgets/drives/link_manager/link_manager.py:553
+"Type a host to connect to" = "Укуцајте хост за повезивање"
+# navigator/widgets/drives/link_manager/link_manager.py:556
+"Type a URI to connect to" = "Укуцајте URI за повезивање"
+# navigator/widgets/drives/link_manager/link_manager.py:200
+"Remote shell" = "Удаљена љуска"
+# navigator/widgets/drives/link_manager/link_manager.py:298
+"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "На пример mtp://Phone/, webdav://host/dir или gdrive://you@gmail.com/"
+# navigator/widgets/drives/link_manager/link_manager.py:300
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "На пример mtp://Phone/, dav://host/dir или google-drive://you@gmail.com/"
-# navigator/widgets/drives/link_manager/link_manager.py:299
+# navigator/widgets/drives/link_manager/link_manager.py:314
 "New" = "Ново"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
+# navigator/widgets/drives/link_manager/link_manager.py:314, navigator/widgets/editor/commands.py:762
 "Save" = "Сачувај"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Покренут"
-# navigator/widgets/drives/link_manager/link_manager.py:389
+# navigator/widgets/drives/link_manager/link_manager.py:404
 "No device is attached (is USB debugging on?)" = "Ниједан уређај није прикључен (да ли је USB отклањање грешака укључено?)"
-# navigator/widgets/drives/link_manager/link_manager.py:533
+# navigator/widgets/drives/link_manager/link_manager.py:548
 "Type a device's serial, or choose one below" = "Укуцајте серијски број уређаја, или изаберите један испод"
-# navigator/widgets/drives/link_manager/link_manager.py:535
+# navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "Укуцајте назив удаљеног, или изаберите једно испод"
-# navigator/widgets/drives/link_manager/link_manager.py:537
+# navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Укуцајте назив контејнера, или изаберите један испод"
-# navigator/widgets/drives/link_manager/link_manager.py:724
+# navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id није инсталиран (долази са OpenSSH клијентом)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (HTTPS)" = "Шифруј помоћу ~T~LS-а (HTTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "Шифруј помоћу ~T~LS-а (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:390
+# navigator/widgets/drives/link_manager/link_manager.py:405
 "rclone has no remotes: Configure... sets one up" = "rclone нема удаљених: Подеси... подешава једно"
-# navigator/widgets/drives/link_manager/link_manager.py:391
+# navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Ниједан контејнер није покренут"
-# navigator/widgets/drives/link_manager/link_manager.py:632
+# navigator/widgets/drives/link_manager/link_manager.py:647
 "Type its URI, then New keeps it" = "Укуцајте URI, затим га Ново задржава"
-# navigator/widgets/drives/link_manager/link_manager.py:642
+# navigator/widgets/drives/link_manager/link_manager.py:657
 "New connection" = "Нова веза"
-# navigator/widgets/drives/link_manager/link_manager.py:676
+# navigator/widgets/drives/link_manager/link_manager.py:691
 "\"{name}\" saved" = "\"{name}\" сачувано"
-# navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards ({n})..." = "~П~рослеђивања ({n})..."
-# navigator/widgets/drives/link_manager/link_manager.py:778
+# navigator/widgets/drives/link_manager/link_manager.py:793
 "\"{name}\" deleted" = "\"{name}\" обрисано"
-# navigator/widgets/drives/link_manager/link_manager.py:189
+# navigator/widgets/drives/link_manager/link_manager.py:204
 "Remote shell: {protocol}" = "Удаљена љуска: {protocol}"
-# navigator/widgets/drives/link_manager/link_manager.py:342
+# navigator/widgets/drives/link_manager/link_manager.py:357
 "Changed — Save keeps it" = "Промењено — Сачувај то задржава"
-# navigator/widgets/drives/link_manager/link_manager.py:360, navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Повезано"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375
 "Configured" = "Подешено"
-# navigator/widgets/drives/link_manager/link_manager.py:667
+# navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "Друга веза се зове \"{name}\""
-# navigator/widgets/drives/link_manager/link_manager.py:344
+# navigator/widgets/drives/link_manager/link_manager.py:359
 "Not saved — New keeps it" = "Није сачувано — Ново то задржава"
-# navigator/widgets/drives/link_manager/link_manager.py:574
+# navigator/widgets/drives/link_manager/link_manager.py:589
 "Save changes" = "Сачувај измене"
-# navigator/widgets/drives/link_manager/link_manager.py:760
+# navigator/widgets/drives/link_manager/link_manager.py:775
 "Key to copy" = "Кључ за копирање"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "Copy key" = "Копирај кључ"
-# navigator/widgets/drives/link_manager/link_manager.py:575
+# navigator/widgets/drives/link_manager/link_manager.py:590
 "Save changes to \"{name}\"?" = "Сачувати измене у \"{name}\"?"
-# navigator/widgets/drives/link_manager/link_manager.py:771, navigator/widgets/drives/links_dialog/links_dialog.py:165
+# navigator/widgets/drives/link_manager/link_manager.py:786, navigator/widgets/drives/links_dialog/links_dialog.py:177
 "Delete the link \"{name}\"?" = "Обрисати везу \"{name}\"?"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "There is no public key in {directory}. Make {key} (ed25519) and copy it?" = "У {directory} нема јавног кључа. Направити {key} (ed25519) и копирати га?"
-# navigator/widgets/drives/links_dialog/links_dialog.py:117, navigator/widgets/manager/manager/helpers.py:316
+# navigator/widgets/drives/links_dialog/links_dialog.py:126, navigator/widgets/manager/manager/helpers.py:343
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Нова ~G~Vfs/KIO веза (MTP, WebDAV...)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "~Н~ова SSH веза (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "New ~F~TP link..." = "Нова ~F~TP веза..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Нова S~M~B веза (Windows дељење)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~3~ link (Amazon S3)..." = "Нова S~3~ веза (Amazon S3)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:300
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Нова веза ~D~ocker контејнера..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:301
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
 "New ~P~odman container link..." = "Нова веза ~P~odman контејнера..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:302
+# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
 "New ~A~ndroid device link (adb)..." = "Нова веза ~A~ndroid уређаја (adb)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:124
+# navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Нова веза"
 # navigator/widgets/drives/use_file.py:137
 "{n} file was changed. Upload it back?" = ["{n} датотека је промењена. Вратити је на сервер?", "{n} датотеке су промењене. Вратити их на сервер?", "{n} датотека је промењено. Вратити их на сервер?"]
@@ -4029,9 +4061,9 @@ flag = "RS"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} се тамо променио откад је преузет. Преписати га?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} је промењен. Вратити га на {place}?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:778, navigator/widgets/editor/edit_window/edit_window.py:1332 ...
 "Warning" = "Упозорење"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:417 ...
 "Cannot write {path}: {error}" = "Не може да се упише {path}: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "Пренеси"
@@ -4047,7 +4079,7 @@ flag = "RS"
 "Copy block" = "Коп.бл."
 # navigator/widgets/editor/commands.py:214
 "Move block" = "Пом.бл."
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:104
 "Indent" = "Увуци"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "Извуци"
@@ -4189,8 +4221,6 @@ flag = "RS"
 "Save all" = "Сач.све"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Стабло пројекта"
-# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Језички сервер"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Следећи проблем"
 # navigator/widgets/editor/commands.py:799
@@ -4209,63 +4239,63 @@ flag = "RS"
 "Complete" = "Допуни"
 # navigator/widgets/editor/commands.py:853
 "Parameter info" = "Подаци о параметрима"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:203
+# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
 "Rename symbol" = "Преименуј симбол"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:268
+# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
 "Code actions" = "Акције кода"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) у реду {line} не може да се упише у {encoding}"
-# navigator/widgets/editor/edit_window/edit_window.py:571
+# navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "Не за SmartPad"
-# navigator/widgets/editor/edit_window/edit_window.py:573
+# navigator/widgets/editor/edit_window/edit_window.py:586
 "Only for Markdown and HTML files" = "Само за Markdown и HTML датотеке"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "Без назива"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
+# navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "Ниједан блок није означен"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "Copy block to" = "Копирај блок у"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "File ~N~ame" = "Назив ~д~атотеке"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "Paste from File" = "Налепи из датотеке"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "~P~aste from" = "~Н~алепи из"
-# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542
 "Open a File" = "Отвори датотеку"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "Сачувај датотеку као"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "~С~ачувај датотеку као"
 # navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:618
+# navigator/widgets/editor/edit_window/edit_window.py:631
 "Drag to resize the preview" = "Превуците за промену ширине прегледа"
-# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+# navigator/widgets/editor/edit_window/edit_window.py:631, navigator/widgets/manager/manager/sides.py:280
 "Double-click to split them evenly" = "Двокликните да их равномерно поделите"
 # navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "Уређивање - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:779, navigator/widgets/manager/manager/encoding.py:552, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "Датотека {name}\nвећ постоји.\nПреписати је?"
-# navigator/widgets/editor/edit_window/edit_window.py:1121
+# navigator/widgets/editor/edit_window/edit_window.py:1141
 "Print {n} line?" = ["Штампати {n} ред?", "Штампати {n} реда?", "Штампати {n} редова?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1129
+# navigator/widgets/editor/edit_window/edit_window.py:1149
 "Cannot print: {error}" = "Не може да се штампа: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:395
+# navigator/widgets/editor/edit_window/edit_window.py:399
 "Confirm file save" = "Потврда чувања"
-# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "Тражени низ није пронађен"
-# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1062, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Информација"
-# navigator/widgets/editor/edit_window/edit_window.py:1042
+# navigator/widgets/editor/edit_window/edit_window.py:1062
 "{n} replace made" = ["Направљена {n} замена", "Направљене {n} замене", "Направљено {n} замена"]
-# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1206, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "Не може да се отвори {path}: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:793
+# navigator/widgets/editor/edit_window/edit_window.py:806
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "Датотека {name}\nозначена је само за читање.\nИпак је мењати?"
-# navigator/widgets/editor/edit_window/edit_window.py:1313
+# navigator/widgets/editor/edit_window/edit_window.py:1333
 "File {name} was modified. Save?" = "Датотека {name} је измењена. Сачувати?"
-# navigator/widgets/editor/edit_window/edit_window.py:396
+# navigator/widgets/editor/edit_window/edit_window.py:400
 "Save file {name}?" = "Сачувати датотеку {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "За овај поступак требају усправни блокови"
@@ -4335,15 +4365,15 @@ flag = "RS"
 "Sa~v~e" = "~С~ачувај"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "Неке измене нису направљене: датотеке за прављење, преименовање или брисање"
-# navigator/widgets/editor/file_editor/refactoring.py:161
+# navigator/widgets/editor/file_editor/refactoring.py:165
 "Formatting changed nothing" = "Обликовање ништа није променило"
-# navigator/widgets/editor/file_editor/refactoring.py:200, navigator/widgets/editor/file_editor/refactoring.py:195
+# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
 "This cannot be renamed" = "Ово не може да се преименује"
-# navigator/widgets/editor/file_editor/refactoring.py:202, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
+# navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~Н~ови назив"
-# navigator/widgets/editor/file_editor/refactoring.py:212
+# navigator/widgets/editor/file_editor/refactoring.py:216
 "Nothing was renamed" = "Ништа није преименовано"
-# navigator/widgets/editor/file_editor/refactoring.py:248
+# navigator/widgets/editor/file_editor/refactoring.py:252
 "The language server offers nothing to do here" = "Језички сервер овде не нуди ништа да се уради"
 # navigator/widgets/editor/file_editor/symbols.py:113
 "This text is not open on a language server" = "Овај текст није отворен на језичком серверу"
@@ -4393,63 +4423,63 @@ flag = "RS"
 "~S~ave with encoding" = "~С~ачувај са кодирањем"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "Уписивање датотеке"
-# navigator/widgets/editor/option_items.py:133
+# navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:128
+# navigator/widgets/editor/option_items.py:129
 "Img" = "Сл."
-# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:132
+# navigator/widgets/editor/option_items.py:133
 "RST" = "RST"
-# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+# navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "Текст"
-# navigator/widgets/editor/option_items.py:101
-"Insert or overwrite" = "Уметање или преписивање"
-# navigator/widgets/editor/option_items.py:103
-"Indent new lines automatically" = "Аутоматски увлачи нове редове"
-# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
-"Wrap" = "Прел"
-# navigator/widgets/editor/option_items.py:108
-"Wrap lines at the right margin" = "Преламај редове на десној маргини"
-# navigator/widgets/editor/option_items.py:109
-"Brk" = "Заг"
-# navigator/widgets/editor/option_items.py:109
-"Close brackets automatically" = "Аутоматски затварај заграде"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Hi" = "Син"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Highlight the syntax" = "Истичи синтаксу"
-# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
-"Show hidden characters" = "Прикажи скривене знаке"
-# navigator/widgets/editor/option_items.py:150, navigator/settings.py
-"Wrap long lines" = "Преламај дуге редове"
-# navigator/widgets/editor/option_items.py:100
-"Ovr" = "Пре"
-# navigator/widgets/editor/option_items.py:100
-"Ins" = "Уме"
 # navigator/widgets/editor/option_items.py:102
+"Insert or overwrite" = "Уметање или преписивање"
+# navigator/widgets/editor/option_items.py:104
+"Indent new lines automatically" = "Аутоматски увлачи нове редове"
+# navigator/widgets/editor/option_items.py:109, navigator/widgets/editor/option_items.py:154
+"Wrap" = "Прел"
+# navigator/widgets/editor/option_items.py:109
+"Wrap lines at the right margin" = "Преламај редове на десној маргини"
+# navigator/widgets/editor/option_items.py:110
+"Brk" = "Заг"
+# navigator/widgets/editor/option_items.py:110
+"Close brackets automatically" = "Аутоматски затварај заграде"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Hi" = "Син"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Highlight the syntax" = "Истичи синтаксу"
+# navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156
+"Show hidden characters" = "Прикажи скривене знаке"
+# navigator/widgets/editor/option_items.py:154, navigator/settings.py
+"Wrap long lines" = "Преламај дуге редове"
+# navigator/widgets/editor/option_items.py:101
+"Ovr" = "Пре"
+# navigator/widgets/editor/option_items.py:101
+"Ins" = "Уме"
+# navigator/widgets/editor/option_items.py:103
 "Line or column blocks" = "Блокови редова или колона"
-# navigator/widgets/editor/option_items.py:107
+# navigator/widgets/editor/option_items.py:108
 "Tab types tab characters" = "Tab пише табулаторе"
-# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+# navigator/widgets/editor/option_items.py:119, navigator/widgets/editor/option_items.py:159
 "File type for highlighting" = "Врста датотеке за истицање"
-# navigator/widgets/editor/option_items.py:149
-"View as text, hex or dump" = "Прегледај као текст, хекс или испис"
 # navigator/widgets/editor/option_items.py:153
+"View as text, hex or dump" = "Прегледај као текст, хекс или испис"
+# navigator/widgets/editor/option_items.py:157
 "Character encoding" = "Кодирање знакова"
-# navigator/widgets/editor/option_items.py:159
+# navigator/widgets/editor/option_items.py:163
 "Show the markup rendered" = "Прикажи исцртану ознаку"
-# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:115
+# navigator/widgets/editor/option_items.py:116
 "Split" = "Подела"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Hex" = "Хекс"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Dump" = "Испис"
-# navigator/widgets/editor/preview_view/preview_view.py:138
+# navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Превелико за исцртавање"
 # navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "Пројекат - {name}"
@@ -4611,7 +4641,7 @@ flag = "RS"
 "Speed {n:,} file/s" = ["Брзина {n:,} датотека/s", "Брзина {n:,} датотеке/s", "Брзина {n:,} датотека/s"]
 # navigator/widgets/file_ops/delete_progress/delete_progress.py:40
 "{done:,} of {total:,} ({percent}%)" = "{done:,} од {total:,} ({percent}%)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:804
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Кључеви"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
 "Name at least one recipient." = "Наведите бар једног примаоца."
@@ -4753,11 +4783,11 @@ flag = "RS"
 "This is the first page" = "Ово је прва страна"
 # navigator/widgets/help/help_window/help_window.py:139
 "No link is selected" = "Ниједна веза није изабрана"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~O~riginal size" = "~И~зворна величина"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "Pa~c~ked size" = "~С~ажета величина"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~R~atio" = "~О~днос"
 # navigator/widgets/manager/commands.py:29
 "View" = "Прегл"
@@ -4767,7 +4797,7 @@ flag = "RS"
 "Ren" = "Преим"
 # navigator/widgets/manager/commands.py:91
 "SymLnk" = "SymLnk"
-# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:499
+# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:539
 "Attr" = "Атр"
 # navigator/widgets/manager/commands.py:145
 "MkDir" = "НовФас"
@@ -4811,7 +4841,7 @@ flag = "RS"
 "Testing {name}" = "Тестирање {name}"
 # navigator/widgets/manager/manager/archives.py:250
 "No errors found in {name}" = "У {name} нису пронађене грешке"
-# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:535, navigator/widgets/manager/manager/encoding.py:786 ...
+# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:565, navigator/widgets/manager/manager/encoding.py:848 ...
 "and {n} more" = ["и још {n}", "и још {n}", "и још {n}"]
 # navigator/widgets/manager/manager/archives.py:255
 "{n} error found in {name}:" = ["У {name} пронађена је {n} грешка:", "У {name} пронађене су {n} грешке:", "У {name} пронађено је {n} грешака:"]
@@ -4825,203 +4855,203 @@ flag = "RS"
 "Comparing files" = "Поређење датотека"
 # navigator/widgets/manager/manager/compare.py:91
 "Both panels show the same directory." = "Оба панела приказују исту фасциклу."
-# navigator/widgets/manager/manager/copying.py:261
+# navigator/widgets/manager/manager/copying.py:263
 "To {path}" = "У {path}"
-# navigator/widgets/manager/manager/copying.py:66
+# navigator/widgets/manager/manager/copying.py:68
 "Print {n} file?" = ["Штампати {n} датотеку?", "Штампати {n} датотеке?", "Штампати {n} датотека?"]
-# navigator/widgets/manager/manager/copying.py:250
-"~C~opy here" = "~К~опирај овде"
-# navigator/widgets/manager/manager/copying.py:251
-"~M~ove here" = "~П~ремести овде"
 # navigator/widgets/manager/manager/copying.py:252
-"~S~ymlink here" = "~С~имболичка веза овде"
+"~C~opy here" = "~К~опирај овде"
 # navigator/widgets/manager/manager/copying.py:253
+"~M~ove here" = "~П~ремести овде"
+# navigator/widgets/manager/manager/copying.py:254
+"~S~ymlink here" = "~С~имболичка веза овде"
+# navigator/widgets/manager/manager/copying.py:255
 "~R~elative symlink here" = "~Р~елативна симболичка веза овде"
-# navigator/widgets/manager/manager/copying.py:225
+# navigator/widgets/manager/manager/copying.py:227
 "Do you wish to move {n} file to the Trash?" = ["Желите ли да преместите {n} датотеку у смеће?", "Желите ли да преместите {n} датотеке у смеће?", "Желите ли да преместите {n} датотека у смеће?"]
-# navigator/widgets/manager/manager/copying.py:230
+# navigator/widgets/manager/manager/copying.py:232
 "Do you wish to delete {n} file?" = ["Желите ли да обришете {n} датотеку?", "Желите ли да обришете {n} датотеке?", "Желите ли да обришете {n} датотека?"]
-# navigator/widgets/manager/manager/copying.py:64
+# navigator/widgets/manager/manager/copying.py:66
 "Print file {name}?" = "Штампати датотеку {name}?"
-# navigator/widgets/manager/manager/copying.py:381
+# navigator/widgets/manager/manager/copying.py:404
 "Times, permissions or owner were not kept on {n} file: {path}: {reason}" = ["Времена, дозволе или власник нису задржани на {n} датотеци: {path}: {reason}", "Времена, дозволе или власник нису задржани на {n} датотеке: {path}: {reason}", "Времена, дозволе или власник нису задржани на {n} датотека: {path}: {reason}"]
-# navigator/widgets/manager/manager/copying.py:223
+# navigator/widgets/manager/manager/copying.py:225
 "Do you wish to move {name} to the Trash?" = "Желите ли да преместите {name} у смеће?"
-# navigator/widgets/manager/manager/copying.py:228
+# navigator/widgets/manager/manager/copying.py:230
 "Do you wish to delete {name}?" = "Желите ли да обришете {name}?"
-# navigator/widgets/manager/manager/copying.py:483, navigator/lib/appearance/palette.py
+# navigator/widgets/manager/manager/copying.py:514, navigator/lib/appearance/palette.py
 "Navigator" = "Навигатор"
-# navigator/widgets/manager/manager/copying.py:584, navigator/widgets/manager/manager/copying.py:594
+# navigator/widgets/manager/manager/copying.py:622, navigator/widgets/manager/manager/copying.py:632
 "Finished" = "Готово"
-# navigator/widgets/manager/manager/copying.py:594, navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:632, navigator/widgets/manager/manager/copying.py:624
 "Stopped" = "Заустављено"
-# navigator/widgets/manager/manager/copying.py:516
+# navigator/widgets/manager/manager/copying.py:547
 "Waiting for an answer" = "Чека се одговор"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:44
 "Failed" = "Неуспело"
-# navigator/widgets/manager/manager/copying.py:584
+# navigator/widgets/manager/manager/copying.py:622
 "Finished: {what}" = "Готово: {what}"
-# navigator/widgets/manager/manager/copying.py:615, navigator/widgets/manager/manager/links.py:115
+# navigator/widgets/manager/manager/copying.py:653, navigator/widgets/manager/manager/links.py:124
 "Would you like to create directory {path}?" = "Желите ли да направите фасциклу {path}?"
-# navigator/widgets/manager/manager/copying.py:621
+# navigator/widgets/manager/manager/copying.py:659
 "There is not enough room\non {drive} to copy\nfile {name}. Copy other files?" = "Нема довољно места\nна {drive} за копирање\nдатотеке {name}. Копирати остале датотеке?"
-# navigator/widgets/manager/manager/copying.py:515
+# navigator/widgets/manager/manager/copying.py:546
 "Waiting for an answer: {what}" = "Чека се одговор: {what}"
-# navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:624
 "Stopped: {what}" = "Заустављено: {what}"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626
 "Failed: {what}" = "Неуспело: {what}"
-# navigator/widgets/manager/manager/copying.py:551
+# navigator/widgets/manager/manager/copying.py:582
 "Abort operation?" = "Прекинути поступак?"
-# navigator/widgets/manager/manager/copying.py:93
+# navigator/widgets/manager/manager/copying.py:95
 "Cannot print {name}: {reason}" = "Не може да се штампа {name}: {reason}"
-# navigator/widgets/manager/manager/encoding.py:388
+# navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Рачунање контролних збирова"
-# navigator/widgets/manager/manager/encoding.py:572
+# navigator/widgets/manager/manager/encoding.py:602
 "Encrypting" = "Шифровање"
-# navigator/widgets/manager/manager/encoding.py:631
+# navigator/widgets/manager/manager/encoding.py:685
 "Decrypting" = "Дешифровање"
-# navigator/widgets/manager/manager/encoding.py:725
+# navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Претварање"
-# navigator/widgets/manager/manager/encoding.py:830
+# navigator/widgets/manager/manager/encoding.py:892
 "{n} file already exists.\nOK to overwrite it?" = ["{n} датотека већ постоји.\nПреписати је?", "{n} датотеке већ постоје.\nПреписати их?", "{n} датотека већ постоји.\nПреписати их?"]
-# navigator/widgets/manager/manager/encoding.py:537
+# navigator/widgets/manager/manager/encoding.py:567
 "{n} file could not be read:" = ["{n} датотека није могла да се прочита:", "{n} датотеке нису могле да се прочитају:", "{n} датотека није могло да се прочита:"]
-# navigator/widgets/manager/manager/encoding.py:812
+# navigator/widgets/manager/manager/encoding.py:874
 "{n} file converted" = ["Претворена {n} датотека", "Претворене {n} датотеке", "Претворено {n} датотека"]
-# navigator/widgets/manager/manager/encoding.py:813
+# navigator/widgets/manager/manager/encoding.py:875
 "{n} file already so" = ["{n} датотека је већ таква", "{n} датотеке су већ такве", "{n} датотека је већ такво"]
-# navigator/widgets/manager/manager/encoding.py:825
+# navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Претвори текст"
-# navigator/widgets/manager/manager/encoding.py:848
+# navigator/widgets/manager/manager/encoding.py:910
 "wrong passphrase" = "погрешна лозинка"
-# navigator/widgets/manager/manager/encoding.py:850
+# navigator/widgets/manager/manager/encoding.py:912
 "no secret key for it" = "нема тајног кључа за њу"
-# navigator/widgets/manager/manager/encoding.py:60
+# navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Кодирање {name}"
-# navigator/widgets/manager/manager/encoding.py:113
+# navigator/widgets/manager/manager/encoding.py:119
 "Decoding {name}" = "Декодирање {name}"
-# navigator/widgets/manager/manager/encoding.py:764
+# navigator/widgets/manager/manager/encoding.py:826
 "Convert them as root?" = "Претворити их као root?"
-# navigator/widgets/manager/manager/encoding.py:787
+# navigator/widgets/manager/manager/encoding.py:849
 "{n} file was refused permission:" = ["{n} датотеци ускраћена је дозвола:", "{n} датотекама ускраћена је дозвола:", "{n} датотека ускраћена је дозвола:"]
-# navigator/widgets/manager/manager/encoding.py:806
+# navigator/widgets/manager/manager/encoding.py:868
 "looks binary" = "изгледа бинарно"
-# navigator/widgets/manager/manager/encoding.py:807
+# navigator/widgets/manager/manager/encoding.py:869
 "not UTF-8, and no encoding was chosen to read it as" = "није UTF-8, и није изабрано кодирање за читање"
-# navigator/widgets/manager/manager/encoding.py:810
+# navigator/widgets/manager/manager/encoding.py:872
 "too large" = "превелика"
-# navigator/widgets/manager/manager/encoding.py:816
+# navigator/widgets/manager/manager/encoding.py:878
 "{n} file left alone:" = ["{n} датотека остављена:", "{n} датотеке остављене:", "{n} датотека остављено:"]
-# navigator/widgets/manager/manager/encoding.py:817
+# navigator/widgets/manager/manager/encoding.py:879
 "{n} file could not be converted:" = ["{n} датотека није могла да се претвори:", "{n} датотеке нису могле да се претворе:", "{n} датотека није могло да се претвори:"]
-# navigator/widgets/manager/manager/encoding.py:279
+# navigator/widgets/manager/manager/encoding.py:298
 "The input file is too small to UU-Encode." = "Улазна датотека је премала за UU кодирање."
-# navigator/widgets/manager/manager/encoding.py:431
+# navigator/widgets/manager/manager/encoding.py:457
 "{n} checksum file already exists.\nOK to overwrite it?" = ["{n} датотека контролних збирова већ постоји.\nПреписати је?", "{n} датотеке контролних збирова већ постоје.\nПреписати их?", "{n} датотека контролних збирова већ постоји.\nПреписати их?"]
-# navigator/widgets/manager/manager/encoding.py:458
+# navigator/widgets/manager/manager/encoding.py:488
 "{n} checksum file could not be written:" = ["{n} датотека контролних збирова није могла да се упише:", "{n} датотеке контролних збирова нису могле да се упишу:", "{n} датотека контролних збирова није могло да се упише:"]
-# navigator/widgets/manager/manager/encoding.py:486
+# navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Провера контролних збирова"
-# navigator/widgets/manager/manager/encoding.py:589
+# navigator/widgets/manager/manager/encoding.py:621
 "Encrypt them as root?" = "Шифровати их као root?"
-# navigator/widgets/manager/manager/encoding.py:600
+# navigator/widgets/manager/manager/encoding.py:640
 "{n} file could not be encrypted:" = ["{n} датотека није могла да се шифрује:", "{n} датотеке нису могле да се шифрују:", "{n} датотека није могло да се шифрује:"]
-# navigator/widgets/manager/manager/encoding.py:660
+# navigator/widgets/manager/manager/encoding.py:716
 "Decrypt them as root?" = "Дешифровати их као root?"
-# navigator/widgets/manager/manager/encoding.py:664
+# navigator/widgets/manager/manager/encoding.py:720
 "The passphrase is wrong. Type it again:" = "Лозинка је погрешна. Укуцајте је поново:"
-# navigator/widgets/manager/manager/encoding.py:666
+# navigator/widgets/manager/manager/encoding.py:722
 "{n} file needs a passphrase:" = ["{n} датотека захтева лозинку:", "{n} датотеке захтевају лозинку:", "{n} датотека захтева лозинку:"]
-# navigator/widgets/manager/manager/encoding.py:693
+# navigator/widgets/manager/manager/encoding.py:750
 "{n} file could not be decrypted:" = ["{n} датотека није могла да се дешифрује:", "{n} датотеке нису могле да се дешифрују:", "{n} датотека није могло да се дешифрује:"]
-# navigator/widgets/manager/manager/encoding.py:352
+# navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Дељење {name}"
-# navigator/widgets/manager/manager/encoding.py:442
+# navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Уписати њихове датотеке контролних збирова као root?"
-# navigator/widgets/manager/manager/encoding.py:667
+# navigator/widgets/manager/manager/encoding.py:723
 "Passphrase" = "Лозинка"
-# navigator/widgets/manager/manager/encoding.py:808
+# navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "кодирање не може да упише знак на {place}"
-# navigator/widgets/manager/manager/encoding.py:337
+# navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Спајање {name}"
-# navigator/widgets/manager/manager/encoding.py:639, navigator/widgets/manager/manager/manager.py:527
+# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
 "No encrypted file is tagged or at the cursor" = "Ниједна шифрована датотека није означена ни под курсором"
-# navigator/widgets/manager/manager/erasing.py:113
-"OK to move {n} file to the Trash?" = ["Преместити {n} датотеку у смеће?", "Преместити {n} датотеке у смеће?", "Преместити {n} датотека у смеће?"]
 # navigator/widgets/manager/manager/erasing.py:115
+"OK to move {n} file to the Trash?" = ["Преместити {n} датотеку у смеће?", "Преместити {n} датотеке у смеће?", "Преместити {n} датотека у смеће?"]
+# navigator/widgets/manager/manager/erasing.py:117
 "OK to delete {n} file?" = ["Обрисати {n} датотеку?", "Обрисати {n} датотеке?", "Обрисати {n} датотека?"]
-# navigator/widgets/manager/manager/helpers.py:97
+# navigator/widgets/manager/manager/helpers.py:115
 "Copy {n} file to {target}" = ["Копирај {n} датотеку у {target}", "Копирај {n} датотеке у {target}", "Копирај {n} датотека у {target}"]
-# navigator/widgets/manager/manager/helpers.py:238
+# navigator/widgets/manager/manager/helpers.py:256
 "Only on the local disk" = "Само на локалном диску"
 # navigator/widgets/manager/manager/helpers.py:38
 "T~y~pe" = "~В~рста"
-# navigator/widgets/manager/manager/helpers.py:94
+# navigator/widgets/manager/manager/helpers.py:112
 "Erase {n} file" = ["Обриши {n} датотеку", "Обриши {n} датотеке", "Обриши {n} датотека"]
-# navigator/widgets/manager/manager/helpers.py:96
+# navigator/widgets/manager/manager/helpers.py:114
 "Move {n} file to {target}" = ["Премести {n} датотеку у {target}", "Премести {n} датотеке у {target}", "Премести {n} датотека у {target}"]
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
 "Simple" = "Једноставно"
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29
 "Detailed" = "Детаљно"
-# navigator/widgets/manager/manager/helpers.py:237
+# navigator/widgets/manager/manager/helpers.py:255
 "Not as root: the command runs as you" = "Не као root: наредба се извршава као ви"
-# navigator/widgets/manager/manager/helpers.py:274
+# navigator/widgets/manager/manager/helpers.py:292
 "~L~ink" = "~В~еза"
-# navigator/widgets/manager/manager/helpers.py:320
+# navigator/widgets/manager/manager/helpers.py:347
 "Needs the desktop's gio or KDE's kioclient command" = "Захтева наредбу gio радне површи или kioclient из KDE-а"
-# navigator/widgets/manager/manager/helpers.py:138
+# navigator/widgets/manager/manager/helpers.py:156
 "Hidden files are not shown" = "Скривене датотеке се не приказују"
-# navigator/widgets/manager/manager/helpers.py:140
+# navigator/widgets/manager/manager/helpers.py:158
 "The directories below are shown the same way" = "Фасцикле испод приказују се исто"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~R~emove this folder" = "~У~клони ову фасциклу"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~A~dd this folder" = "~Д~одај ову фасциклу"
-# navigator/widgets/manager/manager/helpers.py:91
+# navigator/widgets/manager/manager/helpers.py:109
 "Copy {name} to {target}" = "Копирај {name} у {target}"
-# navigator/widgets/manager/manager/helpers.py:117
+# navigator/widgets/manager/manager/helpers.py:135
 "Erasing the file" = "Брисање датотеке"
-# navigator/widgets/manager/manager/helpers.py:118
+# navigator/widgets/manager/manager/helpers.py:136
 "Erasing the directory" = "Брисање фасцикле"
-# navigator/widgets/manager/manager/helpers.py:119
+# navigator/widgets/manager/manager/helpers.py:137
 "Moving to the Trash" = "Премештање у смеће"
-# navigator/widgets/manager/manager/helpers.py:120
+# navigator/widgets/manager/manager/helpers.py:138
 "Changing attributes of" = "Мењање атрибута"
-# navigator/widgets/manager/manager/helpers.py:134
+# navigator/widgets/manager/manager/helpers.py:152
 "View mode: {mode}" = "Начин приказа: {mode}"
-# navigator/widgets/manager/manager/helpers.py:186
+# navigator/widgets/manager/manager/helpers.py:204
 "Mounted now, not a bookmark" = "Сада монтирано, није обележивач"
-# navigator/widgets/manager/manager/helpers.py:188
+# navigator/widgets/manager/manager/helpers.py:206
 "Not there now" = "Сада није тамо"
-# navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/manager/manager/helpers.py:308
 "Not connected" = "Није повезано"
-# navigator/widgets/manager/manager/helpers.py:88
+# navigator/widgets/manager/manager/helpers.py:106
 "Erase {name}" = "Обриши {name}"
-# navigator/widgets/manager/manager/helpers.py:90
+# navigator/widgets/manager/manager/helpers.py:108
 "Move {name} to {target}" = "Премести {name} у {target}"
-# navigator/widgets/manager/manager/helpers.py:131
+# navigator/widgets/manager/manager/helpers.py:149
 "Sorted by {mode}, reversed" = "Разврстано по {mode}, обрнуто"
-# navigator/widgets/manager/manager/helpers.py:132
+# navigator/widgets/manager/manager/helpers.py:150
 "Sorted by {mode}" = "Разврстано по {mode}"
-# navigator/widgets/manager/manager/helpers.py:136, navigator/widgets/manager/panel/modes.py:222
+# navigator/widgets/manager/manager/helpers.py:154, navigator/widgets/manager/panel/modes.py:223
 "Only files matching {mask} are shown" = "Приказују се само датотеке које одговарају {mask}"
-# navigator/widgets/manager/manager/helpers.py:325
+# navigator/widgets/manager/manager/helpers.py:352
 "~E~dit links..." = "~У~реди везе..."
-# navigator/widgets/manager/manager/helpers.py:311
+# navigator/widgets/manager/manager/helpers.py:329, navigator/widgets/manager/manager/helpers.py:338
 "Install {extra}" = "Инсталирајте {extra}"
-# navigator/widgets/manager/manager/links.py:190
+# navigator/widgets/manager/manager/links.py:201
 "Find hard links" = "Пронађи чврсте везе"
-# navigator/widgets/manager/manager/links.py:321
+# navigator/widgets/manager/manager/links.py:332
 "{n} link was left as it was:" = ["{n} веза остављена је каква је била:", "{n} везе остављене су какве су биле:", "{n} веза остављено је какве су биле:"]
-# navigator/widgets/manager/manager/links.py:203, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
+# navigator/widgets/manager/manager/links.py:214, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
 "Cancel search?" = "Отказати претрагу?"
-# navigator/widgets/manager/manager/links.py:216, navigator/widgets/manager/manager/links.py:222
+# navigator/widgets/manager/manager/links.py:227, navigator/widgets/manager/manager/links.py:233
 "Links: {name}" = "Везе: {name}"
-# navigator/widgets/manager/manager/links.py:221
+# navigator/widgets/manager/manager/links.py:232
 "{found} of {count} names found" = "Пронађено {found} од {count} назива"
-# navigator/widgets/manager/manager/links.py:307
+# navigator/widgets/manager/manager/links.py:318
 "a link on the way would lead elsewhere" = "веза на путу водила би другде"
 # navigator/widgets/manager/manager/listings.py:113
 "Panelize" = "У панел"
@@ -5055,7 +5085,7 @@ flag = "RS"
 "Only in a file panel, not beside it" = "Само у панелу датотека, не поред њега"
 # navigator/widgets/manager/manager/manager.py:484
 "No files are tagged, and the cursor is on none" = "Ниједна датотека није означена, а курсор није ни на једној"
-# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:398
+# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:416
 "The command line holds text: the key edits it" = "Наредбени ред садржи текст: тастер га уређује"
 # navigator/widgets/manager/manager/manager.py:486
 "This drive cannot be written to" = "На овај уређај не може да се пише"
@@ -5081,7 +5111,7 @@ flag = "RS"
 "fzf is not installed, or the shell is not bash or zsh" = "fzf није инсталиран, или љуска није bash ни zsh"
 # navigator/widgets/manager/manager/manager.py:513, navigator/widgets/manager/manager/manager.py:713, navigator/widgets/manager/manager/manager.py:740
 "The cursor is not on a file" = "Курсор није на датотеци"
-# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:381
+# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:399
 "Neither GIO nor KIO is installed" = "Није инсталиран ни GIO ни KIO"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Нема графичке радне површи за отварање"
@@ -5117,7 +5147,7 @@ flag = "RS"
 "The file clipboard is empty" = "Остава датотека је празна"
 # navigator/widgets/manager/manager/manager.py:669
 "File Manager Setup's Del erases is off" = "DEL брише датотеке у подешавању управника је искључено"
-# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:339
+# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:349
 "The cursor is on no file" = "Курсор није ни на једној датотеци"
 # navigator/widgets/manager/manager/manager.py:688
 "Not inside an archive" = "Не унутар архиве"
@@ -5139,15 +5169,15 @@ flag = "RS"
 "Remembered directories" = "Запамћене фасцикле"
 # navigator/widgets/manager/manager/navigation.py:220
 "~C~lose tree" = "~З~атвори стабло"
-# navigator/widgets/manager/manager/navigation.py:354
+# navigator/widgets/manager/manager/navigation.py:362
 "Bookmarks" = "Обележивачи"
 # navigator/widgets/manager/manager/navigation.py:131
 "Store this directory\nas bookmark {slot}?" = "Сачувати ову фасциклу\nкао обележивач {slot}?"
-# navigator/widgets/manager/manager/navigation.py:339
+# navigator/widgets/manager/manager/navigation.py:340
 "A place inside an archive cannot be bookmarked" = "Месту унутар архиве не може да се дода обележивач"
 # navigator/widgets/manager/manager/navigation.py:178
 "and below" = "и испод"
-# navigator/widgets/manager/manager/navigation.py:357
+# navigator/widgets/manager/manager/navigation.py:365
 "Label" = "Ознака"
 # navigator/widgets/manager/manager/navigation.py:186
 "Forget" = "Заборави"
@@ -5157,41 +5187,41 @@ flag = "RS"
 "No directory has settings of its own" = "Ниједна фасцикла нема сопствена подешавања"
 # navigator/widgets/manager/manager/navigation.py:77
 "Directory {place} is not there" = "Фасцикла {place} не постоји"
-# navigator/widgets/manager/manager/opening.py:448
+# navigator/widgets/manager/manager/opening.py:469
 "~I~nternal editor" = "~У~нутрашњи уређивач"
-# navigator/widgets/manager/manager/opening.py:543, navigator/widgets/manager/manager/opening.py:592
+# navigator/widgets/manager/manager/opening.py:564, navigator/widgets/manager/manager/opening.py:613
 "No such directory" = "Нема такве фасцикле"
-# navigator/widgets/manager/manager/opening.py:606
+# navigator/widgets/manager/manager/opening.py:627
 "$EDITOR edits a file on another drive only once it is there" = "$EDITOR уређује датотеку на другом уређају тек кад је овде"
-# navigator/widgets/manager/manager/opening.py:450
+# navigator/widgets/manager/manager/opening.py:471
 "Choose editor" = "Изабери уређивач"
-# navigator/widgets/manager/manager/opening.py:74
+# navigator/widgets/manager/manager/opening.py:76
 "Reading file attributes" = "Читање атрибута датотеке"
-# navigator/widgets/manager/manager/opening.py:349, navigator/widgets/manager/manager/opening.py:279, navigator/widgets/manager/manager/opening.py:297 ...
+# navigator/widgets/manager/manager/opening.py:370, navigator/widgets/manager/manager/opening.py:300, navigator/widgets/manager/manager/opening.py:318 ...
 "Cannot view file" = "Датотека не може да се прегледа"
-# navigator/widgets/manager/manager/opening.py:298, navigator/widgets/manager/manager/opening.py:273, navigator/widgets/manager/manager/opening.py:312
+# navigator/widgets/manager/manager/opening.py:319, navigator/widgets/manager/manager/opening.py:294, navigator/widgets/manager/manager/opening.py:333
 "{name}: not a dBase or SQLite file" = "{name}: није dBase ни SQLite датотека"
 # navigator/widgets/manager/manager/panel_options.py:97
 "Branch: {path}" = "Грана: {path}"
-# navigator/widgets/manager/manager/renaming.py:248
+# navigator/widgets/manager/manager/renaming.py:269, navigator/widgets/manager/manager/renaming.py:240, navigator/widgets/manager/manager/renaming.py:104
 "Rename" = "Преименуј"
-# navigator/widgets/manager/manager/renaming.py:100
+# navigator/widgets/manager/manager/renaming.py:112
 "a name cannot hold a /" = "назив не може да садржи /"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "Превуците за промену величине панела"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "Управник датотека {left},{right}"
-# navigator/widgets/manager/manager/undo_trash.py:300
+# navigator/widgets/manager/manager/undo_trash.py:348
 "Do you wish to empty the Trash?\n{n} item will be erased for good." = ["Желите ли да испразните смеће?\n{n} ставка биће трајно обрисана.", "Желите ли да испразните смеће?\n{n} ставке биће трајно обрисане.", "Желите ли да испразните смеће?\n{n} ставки биће трајно обрисано."]
-# navigator/widgets/manager/manager/undo_trash.py:133
+# navigator/widgets/manager/manager/undo_trash.py:161
 "{n} entry changed since the copy, kept:" = ["{n} ставка се променила од копирања, задржана:", "{n} ставке су се промениле од копирања, задржане:", "{n} ставки се променило од копирања, задржане:"]
-# navigator/widgets/manager/manager/undo_trash.py:217
+# navigator/widgets/manager/manager/undo_trash.py:250
 "{name} is not empty any more" = "{name} више није празна"
-# navigator/widgets/manager/manager/undo_trash.py:219
+# navigator/widgets/manager/manager/undo_trash.py:252
 "Cannot remove directory {name}: {error}" = "Не може да се уклони фасцикла {name}: {error}"
-# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:651
+# navigator/widgets/manager/manager/undo_trash.py:346, navigator/widgets/manager/manager/undo_trash.py:350, navigator/widgets/shell/commands.py:651
 "Empty Trash" = "Испразни смеће"
-# navigator/widgets/manager/manager/undo_trash.py:298
+# navigator/widgets/manager/manager/undo_trash.py:346
 "The Trash is empty" = "Смеће је празно"
 # navigator/widgets/manager/panel/drag.py:80
 "{n} selected file" = ["{n} изабрана датотека", "{n} изабране датотеке", "{n} изабраних датотека"]
@@ -5201,7 +5231,7 @@ flag = "RS"
 "No files selected" = "Нема изабраних датотека"
 # navigator/widgets/manager/panel/info_lines.py:59
 "~{n:,}({packed:,})~ byte" = ["~{n:,}({packed:,})~ бајт", "~{n:,}({packed:,})~ бајта", "~{n:,}({packed:,})~ бајтова"]
-# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1173
+# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1211
 "~{n:,}~ free byte on ~{mount}" = ["~{n:,}~ слободан бајт на ~{mount}", "~{n:,}~ слободна бајта на ~{mount}", "~{n:,}~ слободних бајтова на ~{mount}"]
 # navigator/widgets/manager/panel/info_lines.py:137
 "~Packed:~ {packed} ~Ratio:~ {ratio}" = "~Сажето:~ {packed} ~Однос:~ {ratio}"
@@ -5211,37 +5241,37 @@ flag = "RS"
 "an unknown place" = "непознато место"
 # navigator/widgets/manager/panel/info_lines.py:157, navigator/widgets/manager/panel/info_lines.py:226
 "From {path}, deleted {when}" = "Из {path}, обрисано {when}"
-# navigator/widgets/manager/panel/modes.py:213
+# navigator/widgets/manager/panel/modes.py:214
 "A read-only file system: nothing here can be changed" = "Систем датотека само за читање: овде ништа не може да се мења"
-# navigator/widgets/manager/panel/modes.py:284
-"The file's name" = "Назив датотеке"
-# navigator/widgets/manager/panel/modes.py:285
-"The file's size" = "Величина датотеке"
-# navigator/widgets/manager/panel/modes.py:286
-"The size packed in the archive" = "Сажета величина у архиви"
-# navigator/widgets/manager/panel/modes.py:287
-"The packed size as a percentage of the original" = "Сажета величина као проценат изворне"
 # navigator/widgets/manager/panel/modes.py:288
-"Permissions: the owner's, the group's and others'" = "Дозволе: власника, групе и осталих"
+"The file's name" = "Назив датотеке"
 # navigator/widgets/manager/panel/modes.py:289
-"How many names the file has: its hard links" = "Колико назива датотека има: њене чврсте везе"
+"The file's size" = "Величина датотеке"
 # navigator/widgets/manager/panel/modes.py:290
-"The owner and group" = "Власник и група"
+"The size packed in the archive" = "Сажета величина у архиви"
 # navigator/widgets/manager/panel/modes.py:291
+"The packed size as a percentage of the original" = "Сажета величина као проценат изворне"
+# navigator/widgets/manager/panel/modes.py:292
+"Permissions: the owner's, the group's and others'" = "Дозволе: власника, групе и осталих"
+# navigator/widgets/manager/panel/modes.py:293
+"How many names the file has: its hard links" = "Колико назива датотека има: њене чврсте везе"
+# navigator/widgets/manager/panel/modes.py:294
+"The owner and group" = "Власник и група"
+# navigator/widgets/manager/panel/modes.py:295
 "When the file was last modified" = "Кад је датотека последњи пут измењена"
-# navigator/widgets/manager/panel/modes.py:216
+# navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "Ова фасцикла задржава сопствени редослед, приказ и маску датотека"
-# navigator/widgets/manager/panel/modes.py:233
+# navigator/widgets/manager/panel/modes.py:234
 "{n} commit ahead of its upstream" = ["{n} commit испред upstream-а", "{n} commit-а испред upstream-а", "{n} commit-ова испред upstream-а"]
-# navigator/widgets/manager/panel/modes.py:235
+# navigator/widgets/manager/panel/modes.py:236
 "{n} commit behind its upstream" = ["{n} commit иза upstream-а", "{n} commit-а иза upstream-а", "{n} commit-ова иза upstream-а"]
-# navigator/widgets/manager/panel/modes.py:174
+# navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "Клик разврстава по {order}"
-# navigator/widgets/manager/panel/modes.py:218
+# navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "Приказано са подешавањима запамћеним за {path} и испод"
-# navigator/widgets/manager/panel/modes.py:229
+# navigator/widgets/manager/panel/modes.py:230
 "Git work tree, HEAD detached at {commit}" = "Git радно стабло, HEAD одвојен на {commit}"
-# navigator/widgets/manager/panel/modes.py:231
+# navigator/widgets/manager/panel/modes.py:232
 "Git work tree, on {branch}" = "Git радно стабло, на {branch}"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "Налепи из ~о~ставе"
@@ -5289,21 +5319,21 @@ flag = "RS"
 "View mode: simple, detailed or list" = "Начин приказа: једноставно, детаљно или списак"
 # navigator/widgets/manager/panel/option_items.py:57
 "Sort order" = "Редослед"
-# navigator/widgets/manager/panel/painting.py:192
+# navigator/widgets/manager/panel/painting.py:215
 "R/O" = "R/O"
-# navigator/widgets/manager/panel/painting.py:466
+# navigator/widgets/manager/panel/painting.py:503
 "Reading directory..." = "Читање фасцикле..."
-# navigator/widgets/manager/panel/painting.py:497, navigator/lib/drives/base.py
+# navigator/widgets/manager/panel/painting.py:537, navigator/lib/drives/base.py
 "Packed" = "Сажето"
-# navigator/widgets/manager/panel/painting.py:498
+# navigator/widgets/manager/panel/painting.py:538
 "%" = "%"
-# navigator/widgets/manager/panel/panel.py:1154
+# navigator/widgets/manager/panel/panel.py:1192
 "Clipboard: ~{n}~ file to move" = ["Остава: ~{n}~ датотека за премештање", "Остава: ~{n}~ датотеке за премештање", "Остава: ~{n}~ датотека за премештање"]
-# navigator/widgets/manager/panel/panel.py:1156
+# navigator/widgets/manager/panel/panel.py:1194
 "Clipboard: ~{n}~ file to copy" = ["Остава: ~{n}~ датотека за копирање", "Остава: ~{n}~ датотеке за копирање", "Остава: ~{n}~ датотека за копирање"]
-# navigator/widgets/manager/panel/panel.py:1164
+# navigator/widgets/manager/panel/panel.py:1202
 "Total: ~{n:,}~ file with {total}" = ["Укупно: ~{n:,}~ датотека са {total}", "Укупно: ~{n:,}~ датотеке са {total}", "Укупно: ~{n:,}~ датотека са {total}"]
-# navigator/widgets/manager/panel/panel.py:1175
+# navigator/widgets/manager/panel/panel.py:1213
 "~{size}~ free on ~{mount}" = "~{size}~ слободно на ~{mount}"
 # navigator/widgets/manager/panel/quick_search.py:106
 "Search:" = "Тражи:"
@@ -5441,6 +5471,38 @@ flag = "RS"
 "Cannot make {path}: {error}" = "Не може да се направи {path}: {error}"
 # navigator/widgets/setup/key_bindings_dialog/key_bindings_dialog.py:160
 "{key} is the global key for {command}, which is\nlooked at first. Bind it here anyway?" = "{key} је глобални тастер за {command}, који се\nгледа први. Ипак га повезати овде?"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:59, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:75
+"No plugins" = "Нема прикључака"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:76
+"No release of it is for this Navigator, Python or machine." = "Нема издања за ову верзију програма Navigator, Python или машину."
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:52
+"(installed: {version})" = "(инсталирано: {version})"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:34
+"Removed after a restart" = "Уклања се по рестарту"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:36
+"Off after a restart" = "Искључен по рестарту"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:38
+"On after a restart" = "Укључен по рестарту"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:46
+"Not for this Navigator" = "Није за овај Navigator"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:169
+"{source} comes from no plugin index, and a plugin runs with your rights. Install it?" = "{source} није из каталога прикључака, а прикључак ради са вашим правима. Инсталирати?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:77
+"Changes take effect when Navigator restarts." = "Измене ступају на снагу када се Navigator поново покрене."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:40
+"{version} after a restart" = "{version} по рестарту"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:183
+"Reading the plugin index" = "Читање каталога прикључака"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:162, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:170
+"Install plugin" = "Инсталирање прикључка"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:163
+"~W~heel, zip or https:// address" = "~Д~атотека wheel, zip или адреса https://"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:198
+"Installing {name}" = "Инсталирање {name}"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:149
+"Also remove its settings, tables and files?" = "Уклонити и његова подешавања, табеле и датотеке?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:145
+"Remove {name}?" = "Уклонити {name}?"
 # navigator/widgets/setup/savers_page/savers_page.py:33
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Чувари који се смењују кад екран мирује; Уклони вади онај под курсором"
 # navigator/widgets/setup/savers_page/savers_page.py:34
@@ -5497,7 +5559,7 @@ flag = "RS"
 "Open project" = "Отвори пројекат"
 # navigator/widgets/shell/commands.py:168
 "Open recent project" = "Отвори недавни пројекат"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:477, navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
 "Projects" = "Пројекти"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Монтир"
@@ -5549,65 +5611,65 @@ flag = "RS"
 "Screen Rest" = "Одмор"
 # navigator/widgets/shell/commands.py:784
 "System Setup" = "Подешавање система"
-# navigator/widgets/shell/commands.py:825
+# navigator/widgets/shell/commands.py:833
 "File Manager Setup" = "Подешавање управника датотека"
-# navigator/widgets/shell/commands.py:831
+# navigator/widgets/shell/commands.py:839
 "Information Panel" = "Информациони панел"
-# navigator/widgets/shell/commands.py:837
+# navigator/widgets/shell/commands.py:845
 "Column Defaults" = "Подразумеване колоне"
-# navigator/widgets/shell/commands.py:843
+# navigator/widgets/shell/commands.py:851
 "Highlight Groups" = "Групе истицања"
-# navigator/widgets/shell/commands.py:849
+# navigator/widgets/shell/commands.py:857
 "Quick Run File" = "Датотека Quick run"
-# navigator/widgets/shell/commands.py:855
+# navigator/widgets/shell/commands.py:863
 "Extension File" = "Датотека наставака"
-# navigator/widgets/shell/commands.py:861
-"Highlight File" = "Датотека истицања"
 # navigator/widgets/shell/commands.py:869
-"Language Servers File" = "Датотека језичких сервера"
+"Highlight File" = "Датотека истицања"
 # navigator/widgets/shell/commands.py:877
+"Language Servers File" = "Датотека језичких сервера"
+# navigator/widgets/shell/commands.py:885
 "Macro File" = "Датотека макроа"
-# navigator/widgets/shell/commands.py:883
+# navigator/widgets/shell/commands.py:891
 "Viewers" = "Прегледачи"
-# navigator/widgets/shell/commands.py:889
+# navigator/widgets/shell/commands.py:897
 "Editors" = "Уређивачи"
-# navigator/widgets/shell/commands.py:907
+# navigator/widgets/shell/commands.py:915
 "Panel Defaults" = "Подразумевано за панеле"
-# navigator/widgets/shell/commands.py:917
+# navigator/widgets/shell/commands.py:925
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:929
-"Term" = "Терм"
 # navigator/widgets/shell/commands.py:937
+"Term" = "Терм"
+# navigator/widgets/shell/commands.py:945
 "Docker shell" = "Docker љуска"
-# navigator/widgets/shell/commands.py:944
-"Podman shell" = "Podman љуска"
 # navigator/widgets/shell/commands.py:952
+"Podman shell" = "Podman љуска"
+# navigator/widgets/shell/commands.py:960
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:961
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:968
-"Podman" = "Podman"
-# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
-"Android" = "Android"
 # navigator/widgets/shell/commands.py:987
+"Docker" = "Docker"
+# navigator/widgets/shell/commands.py:994
+"Podman" = "Podman"
+# navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
+"Android" = "Android"
+# navigator/widgets/shell/commands.py:1013
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:996
+# navigator/widgets/shell/commands.py:1022
 "Discon" = "Прекини"
-# navigator/widgets/shell/commands.py:1005
+# navigator/widgets/shell/commands.py:1031
 "Unroot" = "Unroot"
-# navigator/widgets/shell/commands.py:1014
+# navigator/widgets/shell/commands.py:1040
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1029
+# navigator/widgets/shell/commands.py:1055
 "Comms" = "Комун"
-# navigator/widgets/shell/commands.py:1037
+# navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1046
+# navigator/widgets/shell/commands.py:1072
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1058
+# navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1066
+# navigator/widgets/shell/commands.py:1092
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1077
+# navigator/widgets/shell/commands.py:1103
 "Backgr" = "Позад"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Root љуска: наредбе се извршавају као root док се root приступ не затвори"
@@ -5695,7 +5757,7 @@ flag = "RS"
 "It closes after {n} idle minute" = ["Затвара се после {n} минута неактивности", "Затвара се после {n} минута неактивности", "Затвара се после {n} минута неактивности"]
 # navigator/widgets/shell/root_mark.py:60
 "Click, or {menu}, to close it now" = "Кликните, или {menu}, да га сада затворите"
-# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:544
+# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "Затвори ~r~oot приступ"
 # navigator/widgets/shell/service_list/service_list.py:46
 "Unit" = "Јединица"
@@ -5775,111 +5837,109 @@ flag = "RS"
 "Not a palette:\n{error}" = "Није палета:\n{error}"
 # navigator/widgets/shell/shell/console_keys.py:75
 "Use arrows to move area\nUse Shift-Arrows to change area size\n\nAfter selecting press Enter to place\narea image into the clipboard" = "Стрелицама померајте подручје\nShift-стрелицама мењајте величину\n\nПосле избора притисните Ентер да се\nслика подручја стави у оставу"
-# navigator/widgets/shell/shell/links.py:471, navigator/widgets/shell/shell/links.py:464
+# navigator/widgets/shell/shell/links.py:485, navigator/widgets/shell/shell/links.py:478
 "Disconnect" = "Прекини везу"
-# navigator/widgets/shell/shell/links.py:545
+# navigator/widgets/shell/shell/links.py:559
 "End root access now; the console goes back to your own shell" = "Заврши root приступ сада; конзола се враћа у вашу љуску"
-# navigator/widgets/shell/shell/links.py:227, navigator/widgets/shell/shell/links.py:509
-"{protocol} link" = "{protocol} веза"
-# navigator/widgets/shell/shell/links.py:462
+# navigator/widgets/shell/shell/links.py:476
 "Close the {protocol} connection to {host}?" = "Затворити {protocol} везу са {host}?"
-# navigator/widgets/shell/shell/links.py:504
+# navigator/widgets/shell/shell/links.py:518
 "Remote drive {name} is not accessible: {reason}" = "Удаљени уређај {name} није доступан: {reason}"
-# navigator/widgets/shell/shell/links.py:260
+# navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Лозинка није сачувана у привеску кључева: {reason}"
-# navigator/widgets/shell/shell/links.py:281
+# navigator/widgets/shell/shell/links.py:295
 "Wrong password for rclone's configuration. Try again:" = "Погрешна лозинка конфигурације rclone. Покушајте поново:"
-# navigator/widgets/shell/shell/links.py:282
+# navigator/widgets/shell/shell/links.py:296
 "Password for rclone's configuration:" = "Лозинка конфигурације rclone:"
-# navigator/widgets/shell/shell/links.py:293
+# navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "Погрешна лозинка за {key}. Покушајте поново:"
-# navigator/widgets/shell/shell/links.py:294
+# navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "Лозинка за {key}:"
-# navigator/widgets/shell/shell/links.py:276
+# navigator/widgets/shell/shell/links.py:290
 "Wrong secret key for {who}. Try again:" = "Погрешан тајни кључ за {who}. Покушајте поново:"
-# navigator/widgets/shell/shell/links.py:277
+# navigator/widgets/shell/shell/links.py:291
 "Secret key for {who}:" = "Тајни кључ за {who}:"
-# navigator/widgets/shell/shell/links.py:252
+# navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "Повезивање на {host} преко {protocol}"
-# navigator/widgets/shell/shell/links.py:284
+# navigator/widgets/shell/shell/links.py:298
 "Wrong {protocol} password for {who}. Try again:" = "Погрешна {protocol} лозинка за {who}. Покушајте поново:"
-# navigator/widgets/shell/shell/links.py:285
+# navigator/widgets/shell/shell/links.py:299
 "{protocol} password for {who}:" = "{protocol} лозинка за {who}:"
-# navigator/widgets/shell/shell/links.py:577
+# navigator/widgets/shell/shell/links.py:591
 "The console could not be made root's: {reason}" = "Конзола није могла да постане root-ова: {reason}"
 # navigator/widgets/shell/shell/running.py:237
 "Elapsed time: {time}" = "Протекло време: {time}"
 # navigator/widgets/shell/shell/running.py:197
 "No file manager is open to panelize into" = "Ниједан управник датотека није отворен за стављање у панел"
-# navigator/widgets/shell/shell/shell.py:309
+# navigator/widgets/shell/shell/shell.py:319
 "Interface Setup hides the command line" = "Подешавање сучеља скрива наредбени ред"
-# navigator/widgets/shell/shell/shell.py:310
+# navigator/widgets/shell/shell/shell.py:320
 "No file panels are open" = "Ниједан панел датотека није отворен"
-# navigator/widgets/shell/shell/shell.py:348
+# navigator/widgets/shell/shell/shell.py:358
 "No connection is open" = "Ниједна веза није отворена"
-# navigator/widgets/shell/shell/shell.py:363
+# navigator/widgets/shell/shell/shell.py:381
 "No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "Нема пута до root-а: Root приступ у подешавању система каже Никад не нуди, или нема sudo ни pkexec"
-# navigator/widgets/shell/shell/shell.py:413
+# navigator/widgets/shell/shell/shell.py:431
 "A command is still running" = "Наредба се још извршава"
-# navigator/widgets/shell/shell/shell.py:308
+# navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Само уређивач има прегледе"
-# navigator/widgets/shell/shell/shell.py:314
+# navigator/widgets/shell/shell/shell.py:324
 "There is no /proc to read processes from" = "Нема /proc за читање процеса"
-# navigator/widgets/shell/shell/shell.py:322
+# navigator/widgets/shell/shell/shell.py:332
 "There is no /proc/stat to read the processors from" = "Нема /proc/stat за читање процесора"
-# navigator/widgets/shell/shell/shell.py:357
+# navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Ниједан root приступ није отворен"
-# navigator/widgets/shell/shell/shell.py:362
+# navigator/widgets/shell/shell/shell.py:380
 "Navigator runs as root already" = "Навигатор већ ради као root"
-# navigator/widgets/shell/shell/shell.py:367
+# navigator/widgets/shell/shell/shell.py:385
 "Nothing is running in the background" = "Ништа се не извршава у позадини"
-# navigator/widgets/shell/shell/shell.py:387
+# navigator/widgets/shell/shell/shell.py:405
 "Only in a file panel or the console" = "Само у панелу датотека или конзоли"
-# navigator/widgets/shell/shell/shell.py:395
+# navigator/widgets/shell/shell/shell.py:413
 "File Manager Setup's Space toggles is off" = "РАЗМАК мења избор у подешавању управника је искључено"
-# navigator/widgets/shell/shell/shell.py:408
+# navigator/widgets/shell/shell/shell.py:426
 "The command line is empty" = "Наредбени ред је празан"
-# navigator/widgets/shell/shell/shell.py:412
+# navigator/widgets/shell/shell/shell.py:430
 "File Manager Setup's Use arrows is off" = "Користи ←/→ тастере у подешавању управника је искључено"
-# navigator/widgets/shell/shell/shell.py:354
+# navigator/widgets/shell/shell/shell.py:372
 "The {command} command is not installed" = "Наредба {command} није инсталирана"
-# navigator/widgets/shell/shell/shell.py:419
+# navigator/widgets/shell/shell/shell.py:437
 "The shell cannot complete" = "Љуска не може да доврши"
-# navigator/widgets/shell/shell/shell.py:197
+# navigator/widgets/shell/shell/shell.py:199
 "No desktop has been saved" = "Ниједна радна површ није сачувана"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "User menu (global)" = "Кориснички мени (глобални)"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "Local menu" = "Локални мени"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "User menu (local)" = "Кориснички мени (локални)"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "Global menu" = "Глобални мени"
 # navigator/widgets/shell/shell/user_menu.py:111
 "Cannot edit {path}: {error}" = "Не може да се уреди {path}: {error}"
 # navigator/widgets/shell/shell/user_menu.py:138
 "File {name} not found" = "Датотека {name} није пронађена"
-# navigator/widgets/shell/shell/user_menu.py:293
+# navigator/widgets/shell/shell/user_menu.py:295
 "Cannot write the menu's script: {error}" = "Не може да се упише скрипта менија: {error}"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File View History" = "Историја прегледа датотека"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File Edit History" = "Историја уређивања датотека"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track viewing history" = "Прати историју прегледа"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Прати историју уређивања"
-# navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/shell/utilities.py:502
 "No project has been opened yet" = "Још није отворен ниједан пројекат"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Прегледај датотеку"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "Edit file" = "Уреди датотеку"
-# navigator/widgets/shell/shell/utilities.py:415
+# navigator/widgets/shell/shell/utilities.py:443
 "Set the interface option\n\"{option}\" ON first" = "Прво УКЉУЧИТЕ опцију сучеља\n\"{option}\""
-# navigator/widgets/shell/shell/utilities.py:282
+# navigator/widgets/shell/shell/utilities.py:308
 "Cannot save the key bindings: {error}" = "Не могу да се сачувају пречице тастатуре: {error}"
-# navigator/widgets/shell/shell/utilities.py:387
+# navigator/widgets/shell/shell/utilities.py:415
 "Cannot save the settings: {error}" = "Не могу да се сачувају подешавања: {error}"
 # navigator/widgets/shell/terminal_window/terminal_window.py:30
 "exit status {status}" = "излазни статус {status}"
@@ -6137,21 +6197,21 @@ flag = "RS"
 "{shown} of {lines} lines" = "{shown} од {lines} редова"
 # navigator/widgets/viewer/file_viewer/file_viewer.py:239
 "Lines: {pattern}" = "Редови: {pattern}"
-# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:438
 "No lines match" = "Ниједан ред не одговара"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"Markdown" = "Markdown"
-# navigator/widgets/viewer/file_viewer/markup_view.py:98
+# navigator/widgets/viewer/file_viewer/markup_view.py:100
 "Not a markup file, or too big to render" = "Није означна датотека, или је превелика за исцртавање"
-# navigator/widgets/viewer/file_viewer/markup_view.py:66, navigator/widgets/viewer/file_viewer/markup_view.py:228, navigator/lib/drives/base.py
+# navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "Слика"
-# navigator/widgets/viewer/file_viewer/markup_view.py:72
+# navigator/widgets/viewer/file_viewer/markup_view.py:73
 "reST" = "reST"
-# navigator/widgets/viewer/file_viewer/markup_view.py:94
-"This terminal draws no pictures" = "Овај терминал не црта слике"
+# navigator/widgets/viewer/file_viewer/markup_view.py:75
+"Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
+"This terminal draws no pictures" = "Овај терминал не црта слике"
+# navigator/widgets/viewer/file_viewer/markup_view.py:98
 "Too big to show as a picture" = "Превелика за приказ као слика"
-# navigator/widgets/viewer/file_viewer/markup_view.py:227
+# navigator/widgets/viewer/file_viewer/markup_view.py:229
 "{format} {width}×{height}" = "{format} {width}×{height}"
 # navigator/widgets/viewer/file_viewer/painting.py:311, navigator/widgets/viewer/file_viewer/painting.py:300
 "Reading..." = "Читање..."
@@ -6161,33 +6221,33 @@ flag = "RS"
 "Byte {hex}, decimal {decimal}, octal {octal}, binary {binary}" = "Бајт {hex}, декадно {decimal}, октално {octal}, бинарно {binary}"
 # navigator/widgets/viewer/file_viewer/painting.py:278
 "Character {char}" = "Знак {char}"
-# navigator/widgets/viewer/file_window/file_window.py:598, navigator/widgets/viewer/viewer_host.py:296
+# navigator/widgets/viewer/file_window/file_window.py:606, navigator/widgets/viewer/viewer_host.py:305
 "Only in the text view" = "Само у текстуалном приказу"
-# navigator/widgets/viewer/file_window/file_window.py:326
+# navigator/widgets/viewer/file_window/file_window.py:334
 "This file has no size to follow" = "Ова датотека нема величину за праћење"
-# navigator/widgets/viewer/file_window/file_window.py:328
+# navigator/widgets/viewer/file_window/file_window.py:336
 "Not for a copy fetched from elsewhere" = "Не за копију преузету однекуд другде"
-# navigator/widgets/viewer/file_window/file_window.py:330
+# navigator/widgets/viewer/file_window/file_window.py:338
 "Not while bytes typed over are not stored" = "Не док преписани бајтови нису сачувани"
-# navigator/widgets/viewer/file_window/file_window.py:332, navigator/widgets/viewer/file_window/file_window.py:622, navigator/widgets/viewer/file_window/file_window.py:617 ...
+# navigator/widgets/viewer/file_window/file_window.py:340, navigator/widgets/viewer/file_window/file_window.py:630, navigator/widgets/viewer/file_window/file_window.py:625 ...
 "Not while the markup is rendered" = "Не док је ознака исцртана"
-# navigator/widgets/viewer/file_window/file_window.py:600, navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/viewer_host.py:300
+# navigator/widgets/viewer/file_window/file_window.py:608, navigator/widgets/viewer/file_window/file_window.py:628, navigator/widgets/viewer/viewer_host.py:309
 "Not while lines are filtered" = "Не док се редови филтрирају"
 # navigator/widgets/viewer/file_window/file_window.py:85
 "View - {path}" = "Преглед - {path}"
-# navigator/widgets/viewer/file_window/file_window.py:595
+# navigator/widgets/viewer/file_window/file_window.py:603
 "Nothing has been typed over in hex" = "Ништа није преписано у хексу"
-# navigator/widgets/viewer/file_window/file_window.py:611
+# navigator/widgets/viewer/file_window/file_window.py:619
 "Not for a file read across a network" = "Не за датотеку читану преко мреже"
-# navigator/widgets/viewer/file_window/file_window.py:612, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
+# navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
 "Nothing is open" = "Ништа није отворено"
 # navigator/widgets/viewer/file_window/file_window.py:229
 "Information was modified. Save changes?" = "Подаци су измењени. Сачувати измене?"
-# navigator/widgets/viewer/file_window/file_window.py:267, navigator/widgets/viewer/file_window/file_window.py:279
+# navigator/widgets/viewer/file_window/file_window.py:274, navigator/widgets/viewer/file_window/file_window.py:286
 "Could not write to file {path}: {error}" = "Није могуће писати у датотеку {path}: {error}"
-# navigator/widgets/viewer/file_window/file_window.py:508
+# navigator/widgets/viewer/file_window/file_window.py:516
 "Not a tree" = "Није стабло"
-# navigator/widgets/viewer/file_window/file_window.py:274
+# navigator/widgets/viewer/file_window/file_window.py:281
 "{path} has changed since it was opened. Nothing was written." = "{path} се променио откад је отворен. Ништа није уписано."
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.py:41
 "Not a regular expression: {error}" = "Није регуларни израз: {error}"
@@ -6199,7 +6259,7 @@ flag = "RS"
 "Nothing is under the cursor" = "Ништа није под курсором"
 # navigator/widgets/viewer/struct_window/struct_window.py:56
 "{format} View - {path}" = "{format} преглед - {path}"
-# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:306
+# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:315
 "Nothing has been searched for yet" = "Још се ништа није тражило"
 # navigator/widgets/viewer/struct_window/struct_window.py:210
 "Line {line}, column {column}: {message}" = "Ред {line}, колона {column}: {message}"
@@ -6207,7 +6267,7 @@ flag = "RS"
 "Too many nodes to open at once: open the branches one by one" = "Превише чворова за отварање одједном: отварајте гране једну по једну"
 # navigator/widgets/viewer/struct_window/struct_window.py:190
 "Too big to show as a tree: more than {size} MiB" = "Превелико за приказ као стабло: више од {size} MiB"
-# navigator/widgets/viewer/viewer_host.py:298
+# navigator/widgets/viewer/viewer_host.py:307
 "Only in the hex and dump views" = "Само у хекс и испис приказу"
 # navigator/widgets/viewer/viewer_host.py:122
 "Save the file translated\nfrom {encoding} to UTF-8?" = "Сачувати датотеку преведену\nиз {encoding} у UTF-8?"

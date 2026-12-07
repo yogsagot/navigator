@@ -59,7 +59,7 @@ flag = "TW"
 "~U~RI" = "URI(~U~)"
 # navigator/widgets/drives/link_manager/link_manager.nml:146
 "ssh opt~i~ons" = "ssh 選項(~I~)"
-# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards..." = "轉送(~F~)..."
 # navigator/widgets/drives/link_manager/link_manager.nml:168
 "Copy ~k~ey..." = "複製金鑰(~K~)..."
@@ -131,7 +131,7 @@ flag = "TW"
 "Save ~a~s..." = "另存新檔(~A~)..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "全部儲存(~L~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:593
 "New ~v~iew" = "新檢視(~V~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "在另一個視窗中開啟此文字"
@@ -391,15 +391,15 @@ flag = "TW"
 "Auto~i~ndent" = "自動縮排(~I~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
 "~A~uto wrap" = "自動換行(~A~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~J~ustify on wrap" = "換行時對齊(~J~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
 "Widen a wrapped line to the margin" = "將換行後的行拉伸到邊距"
-# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~V~ertical blocks" = "縱向區塊(~V~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
 "Mark column blocks instead of line ones" = "標記欄區塊而不是行區塊"
-# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Opti~m~al fill" = "最佳填充(~M~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
 "Write blanks as tabs where they reach a tab stop" = "空白達到定位點時寫為 Tab 字元"
@@ -413,7 +413,7 @@ flag = "TW"
 "Show long lines wrapped at the edge, the text unchanged" = "長行在邊緣處折行顯示，文字不變"
 # navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "分割預覽(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
 "Show a Markdown or HTML text rendered beside itself" = "在 Markdown 或 HTML 文字旁顯示其渲染結果"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "行號(~N~)"
@@ -477,9 +477,9 @@ flag = "TW"
 "~L~ine number" = "行號(~L~)"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:13
 "Format Margins" = "格式邊距"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:70
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:72
 "~L~eft margin" = "左邊距(~L~)"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:82
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:84
 "~R~ight margin" = "右邊距(~R~)"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:40
 "~P~aragraph" = "段落(~P~)"
@@ -571,7 +571,7 @@ flag = "TW"
 "File system flags, such as immutable and append-only" = "檔案系統旗標，如不可變和僅追加"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:77
 "Mode" = "模式"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:35 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:43 ...
 "O~w~ner" = "所有者(~W~)"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:100
 "Others" = "其他"
@@ -591,11 +591,11 @@ flag = "TW"
 "In a directory, only a file's owner may delete or rename it" = "在目錄中，只有檔案所有者才能刪除或重新命名檔案"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:125
 "~O~ctal" = "八進位(~O~)"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:124
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:135
 "~U~ser" = "使用者(~U~)"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:154, navigator/widgets/setup/colors_dialog/colors_dialog.nml:30
 "~G~roup" = "群組(~G~)"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:35
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:43
 "~D~ate" = "日期(~D~)"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:179, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/setup/country_page/country_page.nml:49 ...
 "~T~ime" = "時間(~T~)"
@@ -737,7 +737,7 @@ flag = "TW"
 "C~R~ (classic Mac)" = "C~R~ (經典 Mac)"
 # navigator/widgets/file_ops/convert_text_dialog/convert_text_dialog.nml:68
 "Keep file ~t~imes" = "保留檔案時間(~T~)"
-# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:421
+# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:452
 "Rename/move" = "重新命名/移動"
 # navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:69
 "~O~verwrite all existing files" = "覆蓋所有已存在的檔案(~O~)"
@@ -767,7 +767,7 @@ flag = "TW"
 "Delete the originals once copied: a move" = "複製完成後刪除原檔案，即移動"
 # navigator/widgets/file_ops/count_progress/count_progress.nml:15
 "Counting directory length" = "正在統計目錄大小"
-# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:299 ...
+# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:314 ...
 "Delete" = "刪除"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:28
 "Do you wish to move to the Trash" = "是否移到垃圾桶"
@@ -777,7 +777,7 @@ flag = "TW"
 "~R~ecursive delete" = "遞迴刪除(~R~)"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:48
 "Delete directories with everything in them" = "刪除目錄及其中的所有內容"
-# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/erasing.py:161
+# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "刪除"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
 "Encrypt Files" = "加密檔案"
@@ -789,7 +789,7 @@ flag = "TW"
 "ag~e~" = "ag~e~"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
 "Encrypt ~t~o" = "加密方式(~T~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:669
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
 "~P~assphrase" = "密碼短語(~P~)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
 "~R~ecipients' keys" = "收件人金鑰(~R~)"
@@ -823,7 +823,7 @@ flag = "TW"
 "Make the archive's directories; off, every file goes straight into the target" = "建立壓縮檔中的目錄；關閉時所有檔案直接放入目標"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:60
 "Check the archive for errors, writing nothing" = "檢查壓縮檔是否有錯誤，不寫入任何內容"
-# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21
+# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21, navigator/widgets/manager/manager/links.py:87
 "Create link" = "建立連結"
 # navigator/widgets/file_ops/link_dialog/link_dialog.nml:63, navigator/widgets/manager/advanced_search_dialog/advanced_search_dialog.nml:76
 "S~y~mbolic link" = "符號連結(~Y~)"
@@ -839,7 +839,7 @@ flag = "TW"
 "Point the link at a path relative to it, so the two can be moved together" = "讓連結指向相對路徑，以便兩者可以一起移動"
 # navigator/widgets/file_ops/link_target_dialog/link_target_dialog.nml:15
 "Edit link target" = "編輯連結目標"
-# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20
+# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20, navigator/widgets/file_ops/make_directory.py:110
 "Make directory" = "建立目錄"
 # navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:37
 "~D~irectory name" = "目錄名(~D~)"
@@ -893,7 +893,7 @@ flag = "TW"
 "Give this answer for every file that is already there" = "對每個已存在的檔案都作出此回答"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "覆蓋(~O~)"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:783, navigator/widgets/manager/manager/encoding.py:554 ...
 "A~p~pend" = "追加(~P~)"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "更名(~R~)"
@@ -1053,11 +1053,11 @@ flag = "TW"
 "~L~abel" = "標籤(~L~)"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "欄設定"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156 ...
 "Show" = "顯示"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "大小(~S~)"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:34, navigator/widgets/manager/manager/helpers.py:38
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:42, navigator/widgets/manager/manager/helpers.py:38
 "~A~ttributes" = "屬性(~A~)"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38
 "L~i~nks" = "連結數(~I~)"
@@ -1471,7 +1471,7 @@ flag = "TW"
 "R~e~verse" = "反白(~E~)"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:25
 "~D~isk Drive" = "磁碟機(~D~)"
-# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:500
+# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:540
 "Links" = "連結數"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:69 ...
 "Owner" = "所有者"
@@ -1607,55 +1607,57 @@ flag = "TW"
 "Memory for ~N~avigator" = "Navigator 記憶體(~N~)"
 # navigator/widgets/setup/drive_info_page/drive_info_page.nml:33
 "~I~nformation file" = "資訊檔案(~I~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:34
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:36
 "Editor options" = "編輯器選項"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~C~reate backup files" = "建立備份檔案(~C~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~B~ackspace unindents" = "退格減少縮排(~B~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Au~t~oBrackets" = "自動補全括號(~T~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~A~uto indent" = "自動縮排(~A~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "A~u~towrap" = "自動換行(~U~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~H~ighlight line" = "標示目前行(~H~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "H~i~ghlight column" = "標示目前欄(~I~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~P~ersistent blocks" = "持久區塊(~P~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~O~verwrite blocks" = "覆蓋區塊(~O~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Lock ~f~ile" = "鎖定檔案(~F~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Tab ~k~ey inserts tabs" = "Tab 鍵插入 Tab(~K~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "行號"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
+"Language server" = "語言伺服器"
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "選項欄(~S~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:52
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
 "Viewer options" = "檢視器選項"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "He~x~ mode" = "十六進位模式(~X~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
 "~W~rap lines" = "自動換行(~W~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "Optio~n~ strip" = "選項欄(~N~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:94
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:96
 "Para~g~raph" = "段落(~G~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:106
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:108
 "Tab si~z~e" = "Tab 寬度(~Z~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:117
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:119
 "Line ~d~ivisor (editor)" = "行分隔字元(編輯器)(~D~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "LF" = "LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR+LF" = "CR+LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR" = "CR"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:138
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:140
 "Fallback ~e~ncoding" = "備用編碼(~E~)"
 # navigator/widgets/setup/fm_defaults_page/fm_defaults_page.nml:78
 "Left panel in new Manager will be..." = "新管理器的左面板為..."
@@ -1721,7 +1723,7 @@ flag = "TW"
 "Conte~x~t menu" = "右鍵選單(~X~)"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:106
 "Se~l~ect files" = "選擇檔案(~L~)"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158
+# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:47
 "Off" = "關閉"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125
 "Marked directories" = "標記的目錄"
@@ -1823,6 +1825,30 @@ flag = "TW"
 "~P~review palette" = "預覽調色盤(~P~)"
 # navigator/widgets/setup/palette_file_dialog/palette_file_dialog.nml:25
 "Paint the palette under the cursor in the box beside the list" = "在清單旁的框中顯示游標處的調色盤"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:15
+"Plugin catalogue" = "外掛程式目錄"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:26
+"~F~ind" = "尋找(~F~)"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:66
+"~I~nstall" = "安裝(~I~)"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:15, navigator/lib/help/pages.py:109, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:118 ...
+"Plugins" = "外掛程式"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:29
+"~P~lugins" = "外掛程式(~P~)"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~E~nable" = "啟用(~E~)"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~D~isable" = "停用(~D~)"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:69
+"~R~emove..." = "刪除(~R~)..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:78
+"~I~nstall..." = "安裝(~I~)..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:87
+"Ca~t~alogue..." = "目錄(~T~)..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:96
+"~S~ettings..." = "設定(~S~)..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:105
+"Restart ~n~ow" = "重新啟動(~N~)"
 # navigator/widgets/setup/savers_page/savers_page.nml:30
 "~S~elected savers" = "已選螢幕保護(~S~)"
 # navigator/widgets/setup/savers_page/savers_page.nml:45
@@ -1843,7 +1869,7 @@ flag = "TW"
 "1~0~ minutes" = "10 分鐘(~0~)"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "用滑鼠啟動螢幕保護(~M~)"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1551, navigator/widgets/shell/commands.py:778
 "Settings" = "設定"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "內部編輯器和檢視器、剪貼簿、暫存檔案、故障和 root 權限"
@@ -1863,13 +1889,13 @@ flag = "TW"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "F3 以渲染方式顯示哪些檔案: 頁面、圖片、表格、樹或資料庫"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "檔案面板的行為和外觀"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:525
 "What the information panel (Ctrl+L) shows" = "資訊面板(Ctrl+L)顯示的內容"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:528
 "How a new file manager's panels start" = "新檔案管理器的面板如何開始"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "面板在磁碟上、Find: 清單中和壓縮檔中顯示的欄"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:534
 "Which files the panels show in which colour" = "面板用什麼顏色顯示哪些檔案"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "遠端連線：保持連線、逾時、閒置連線和已更改的檔案"
@@ -1881,13 +1907,13 @@ flag = "TW"
 "Startup" = "啟動"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:796
 "Interface" = "介面"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:810
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:818
 "Confirmations" = "確認"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:88
 "Savers" = "螢幕保護"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:664
 "Country" = "區域"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:816
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:824
 "Editor/Viewer" = "編輯器/檢視器"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:97
 "Viewer types" = "檢視器類型"
@@ -2185,7 +2211,7 @@ flag = "TW"
 "Navigator?" = "Navigator？"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "今後結束時不再詢問(選項 > 確認)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542 ...
 "~O~pen" = "開啟(~O~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "關於、螢幕保護、SmartPad、垃圾桶和遊戲"
@@ -2261,7 +2287,7 @@ flag = "TW"
 "Pro~j~ects" = "專案(~J~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "將資料夾當作專案開啟：其目錄樹，以及標籤頁中的檔案"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "清單(~L~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "之前開啟的專案，最新的在前"
@@ -2423,7 +2449,7 @@ flag = "TW"
 "Directory ~s~izes" = "目錄大小(~S~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "面板目錄中佔用空間的內容，從大到小"
-# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "垃圾桶(~T~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "清空垃圾桶(~E~)"
@@ -2499,9 +2525,9 @@ flag = "TW"
 "~D~isconnect" = "中斷連線(~D~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "關閉連線；其面板回到磁碟"
-# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:561
 "Elevate ~r~oot access" = "取得 root 權限(~R~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:562
 "Open root access now: the console's shell and a step refused permission run as root" = "立即開啟 root 權限：主控台的 shell 和被拒絕權限的操作以 root 身份執行"
 # navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "已儲存的連結(~I~)..."
@@ -2556,126 +2582,130 @@ flag = "TW"
 # navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "所有設定頁集中在一個帶標籤頁的框中"
 # navigator/widgets/shell/main_menu/main_menu.nml:491
-"~C~onfiguration" = "組態(~C~)"
+"~P~lugins..." = "外掛程式(~P~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:493
-"S~y~stem Setup..." = "系統設定(~Y~)..."
+"Enable, disable, install and remove plugins" = "啟用、停用、安裝和刪除外掛程式"
 # navigator/widgets/shell/main_menu/main_menu.nml:495
-"~S~tartup..." = "啟動(~S~)..."
+"~C~onfiguration" = "組態(~C~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:497
-"~I~nterface..." = "介面(~I~)..."
+"S~y~stem Setup..." = "系統設定(~Y~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:499
+"~S~tartup..." = "啟動(~S~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:501
+"~I~nterface..." = "介面(~I~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:503
 "~C~onfirmations..." = "確認(~C~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:502
-"Screen sa~v~ers..." = "螢幕保護(~V~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:504
-"C~o~untry support..." = "區域支援(~O~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:506
-"Comm~u~nications..." = "通訊(~U~)..."
+"Screen sa~v~ers..." = "螢幕保護(~V~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:508
-"Settings for remote connections" = "遠端連線設定"
+"C~o~untry support..." = "區域支援(~O~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:510
+"Comm~u~nications..." = "通訊(~U~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:512
+"Settings for remote connections" = "遠端連線設定"
+# navigator/widgets/shell/main_menu/main_menu.nml:514
 "~E~ditor/Viewer..." = "編輯器/檢視器(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:513
-"~K~ey bindings..." = "按鍵繫結(~K~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:515
-"~F~ile Manager" = "檔案管理器(~F~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:517
-"~S~etup..." = "設定(~S~)..."
+"~K~ey bindings..." = "按鍵繫結(~K~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:519
+"~F~ile Manager" = "檔案管理器(~F~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:521
+"~S~etup..." = "設定(~S~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:523
 "~I~nformation panel..." = "資訊面板(~I~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:522
+# navigator/widgets/shell/main_menu/main_menu.nml:526
 "New Manager ~d~efaults..." = "新管理器預設值(~D~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:525
+# navigator/widgets/shell/main_menu/main_menu.nml:529
 "~C~olumn defaults..." = "欄預設值(~C~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:527
-"The columns a new panel shows" = "新面板顯示的欄"
-# navigator/widgets/shell/main_menu/main_menu.nml:528
-"~H~ighlight groups..." = "標示群組(~H~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:531
-"A~r~chives" = "壓縮檔(~R~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:533
-"Current archiver..." = "目前壓縮程式..."
+"The columns a new panel shows" = "新面板顯示的欄"
+# navigator/widgets/shell/main_menu/main_menu.nml:532
+"~H~ighlight groups..." = "標示群組(~H~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:535
-"~Q~uick run file edit..." = "編輯快速執行檔案(~Q~)..."
+"A~r~chives" = "壓縮檔(~R~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "編輯 quickrun.ini：Ctrl+Shift+F1 至 F10 執行的命令"
-# navigator/widgets/shell/main_menu/main_menu.nml:538
-"E~x~tension file edit..." = "編輯副檔名檔案(~X~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:540
-"Edit extensions.ini: what Enter runs for each kind of file" = "編輯 extensions.ini：Enter 對各類檔案執行什麼"
+"Current archiver..." = "目前壓縮程式..."
+# navigator/widgets/shell/main_menu/main_menu.nml:539
+"~Q~uick run file edit..." = "編輯快速執行檔案(~Q~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:541
-"~H~ighlight file edit..." = "編輯標示檔案(~H~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:543
-"Edit highlight.ini: which syntax colours which file" = "編輯 highlight.ini：用哪種語法為哪個檔案著色"
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "編輯 quickrun.ini：Ctrl+Shift+F1 至 F10 執行的命令"
+# navigator/widgets/shell/main_menu/main_menu.nml:542
+"E~x~tension file edit..." = "編輯副檔名檔案(~X~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:544
-"Macro file e~d~it..." = "編輯巨集檔案(~D~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:546
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "編輯 macros.ini:編輯器的巨集,由 Ctrl+J 0 提供"
+"Edit extensions.ini: what Enter runs for each kind of file" = "編輯 extensions.ini：Enter 對各類檔案執行什麼"
+# navigator/widgets/shell/main_menu/main_menu.nml:545
+"~H~ighlight file edit..." = "編輯標示檔案(~H~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:547
+"Edit highlight.ini: which syntax colours which file" = "編輯 highlight.ini：用哪種語法為哪個檔案著色"
 # navigator/widgets/shell/main_menu/main_menu.nml:548
-"Lang~u~age servers file edit..." = "編輯語言伺服器檔案(~U~)..."
+"Macro file e~d~it..." = "編輯巨集檔案(~D~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Edit lsp.ini: which language server the editor uses for which file" = "編輯 lsp.ini：編輯器對哪個檔案使用哪個語言伺服器"
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"~G~lobal menu definition..." = "全域選單定義(~G~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:553
-"Edit the F2 user menu used everywhere" = "編輯全域使用的 F2 使用者選單"
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "編輯 macros.ini:編輯器的巨集,由 Ctrl+J 0 提供"
+# navigator/widgets/shell/main_menu/main_menu.nml:552
+"Lang~u~age servers file edit..." = "編輯語言伺服器檔案(~U~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:554
-"Local ~m~enu definition..." = "本機選單定義(~M~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:556
-"Edit this directory's own F2 user menu" = "編輯此目錄自己的 F2 使用者選單"
+"Edit lsp.ini: which language server the editor uses for which file" = "編輯 lsp.ini：編輯器對哪個檔案使用哪個語言伺服器"
+# navigator/widgets/shell/main_menu/main_menu.nml:555
+"~G~lobal menu definition..." = "全域選單定義(~G~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
-"~V~iewers..." = "檢視器(~V~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:559
-"Edit viewers.ini: the external viewer for each kind of file" = "編輯 viewers.ini：各類檔案的外部檢視器"
+"Edit the F2 user menu used everywhere" = "編輯全域使用的 F2 使用者選單"
+# navigator/widgets/shell/main_menu/main_menu.nml:558
+"Local ~m~enu definition..." = "本機選單定義(~M~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~E~ditors..." = "編輯器(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:562
-"Edit editors.ini: the external editor for each kind of file" = "編輯 editors.ini：各類檔案的外部編輯器"
+"Edit this directory's own F2 user menu" = "編輯此目錄自己的 F2 使用者選單"
+# navigator/widgets/shell/main_menu/main_menu.nml:561
+"~V~iewers..." = "檢視器(~V~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:563
+"Edit viewers.ini: the external viewer for each kind of file" = "編輯 viewers.ini：各類檔案的外部檢視器"
 # navigator/widgets/shell/main_menu/main_menu.nml:564
-"~S~ave desktop" = "儲存桌面(~S~)"
+"~E~ditors..." = "編輯器(~E~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:566
+"Edit editors.ini: the external editor for each kind of file" = "編輯 editors.ini：各類檔案的外部編輯器"
+# navigator/widgets/shell/main_menu/main_menu.nml:568
+"~S~ave desktop" = "儲存桌面(~S~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:570
 "Keep the open windows, to have them back later" = "儲存開啟的視窗，以便日後恢復"
-# navigator/widgets/shell/main_menu/main_menu.nml:567
-"~L~oad desktop" = "載入桌面(~L~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:569
-"Replace these windows with the ones last saved" = "用上次儲存的視窗取代目前視窗"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"C~o~lors..." = "顏色(~O~)..."
+"~L~oad desktop" = "載入桌面(~L~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:573
-"S~t~ore palette" = "儲存調色盤(~T~)"
+"Replace these windows with the ones last saved" = "用上次儲存的視窗取代目前視窗"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"Save the colours as a theme of your own" = "將顏色儲存為自己的主題"
-# navigator/widgets/shell/main_menu/main_menu.nml:576
-"Lo~a~d palette" = "載入調色盤(~A~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:578
-"Use colours saved in a file" = "使用檔案中儲存的顏色"
+"C~o~lors..." = "顏色(~O~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:577
+"S~t~ore palette" = "儲存調色盤(~T~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
-"~W~indow" = "視窗(~W~)"
+"Save the colours as a theme of your own" = "將顏色儲存為自己的主題"
+# navigator/widgets/shell/main_menu/main_menu.nml:580
+"Lo~a~d palette" = "載入調色盤(~A~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:582
-"Arrange, switch between and close windows" = "排列、切換和關閉視窗"
+"Use colours saved in a file" = "使用檔案中儲存的顏色"
 # navigator/widgets/shell/main_menu/main_menu.nml:583
+"~W~indow" = "視窗(~W~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:586
+"Arrange, switch between and close windows" = "排列、切換和關閉視窗"
+# navigator/widgets/shell/main_menu/main_menu.nml:587
 "~T~ile" = "並排(~T~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/shell/main_menu/main_menu.nml:589
 "C~a~scade" = "層疊(~A~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:591
-"Open another window on this editor's text" = "在另一個視窗中開啟此編輯器的文字"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Cl~o~se all" = "全部關閉(~O~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:595
+"Open another window on this editor's text" = "在另一個視窗中開啟此編輯器的文字"
+# navigator/widgets/shell/main_menu/main_menu.nml:596
+"Cl~o~se all" = "全部關閉(~O~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:599
 "~S~ize/Move" = "大小/移動(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:601
 "Move and size the window with the keyboard" = "用鍵盤移動視窗和調整大小"
-# navigator/widgets/shell/main_menu/main_menu.nml:598
-"~Z~oom" = "縮放(~Z~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:600
-"~N~ext" = "下一個(~N~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:602
+"~Z~oom" = "縮放(~Z~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:604
+"~N~ext" = "下一個(~N~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:606
 "~P~revious" = "上一個(~P~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:609
-"All the windows, to switch to one or close it" = "所有視窗，可切換到某個視窗或將其關閉"
-# navigator/widgets/shell/main_menu/main_menu.nml:611
-"~B~ackground operation..." = "背景操作(~B~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:613
+"All the windows, to switch to one or close it" = "所有視窗，可切換到某個視窗或將其關閉"
+# navigator/widgets/shell/main_menu/main_menu.nml:615
+"~B~ackground operation..." = "背景操作(~B~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:617
 "Bring back the progress box of a copy or an erase running in the background" = "恢復在背景執行的複製或刪除的進度框"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "選單參數"
@@ -2993,7 +3023,7 @@ flag = "TW"
 "Encod~i~ng..." = "編碼(~I~)..."
 # navigator/widgets/viewer/file_window/file_window.nml:247
 "The code page the file is read in" = "讀取檔案所用的內碼表"
-# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:438
 "Filter lines" = "篩選行"
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:21
 "~S~how lines containing" = "顯示包含以下內容的行(~S~)"
@@ -3055,27 +3085,27 @@ flag = "TW"
 "~F~irst row is a header" = "首列為標題(~F~)"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "十六進位(~X~)"
-# navigator/__main__.py:758
+# navigator/__main__.py:826
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "無法讀取桌面剪貼簿，因此 Navigator 貼上了自己最近複製的內容。安裝 xclip 或 xsel (X11)，或 wl-clipboard (Wayland)，即可與其他程式共用剪貼簿。"
-# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:614, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:311
 "A program in the console has the keys" = "主控台中的程式正在接收按鍵"
-# navigator/__main__.py:562
+# navigator/__main__.py:616
 "The console is over the windows: Alt-X is the program's" = "主控台位於視窗之上：Alt-X 歸該程式所有"
-# navigator/__main__.py:674
+# navigator/__main__.py:741
 "{n} operation is running in the background. Stop it and quit?" = ["{n} 個操作正在背景執行。停止它們並結束?"]
-# navigator/__main__.py:220
+# navigator/__main__.py:253
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "在 tmux 中，Navigator 無法關閉終端機自身的從右到左處理。如果希伯來文或阿拉伯文顯示顛倒，請在終端機設定中將其關閉。"
-# navigator/__main__.py:565
+# navigator/__main__.py:619
 "The command line is hidden" = "命令列已隱藏"
-# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:622, navigator/widgets/shell/shell/shell.py:347
 "The editor has the keys" = "按鍵由編輯器處理"
-# navigator/__main__.py:222
+# navigator/__main__.py:255
 "Right-to-left text" = "從右到左的文字"
-# navigator/__main__.py:1161
+# navigator/__main__.py:1307
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: 結束時有 {n} 個清理步驟失敗;請檢視 {log}"]
-# navigator/__main__.py:763
+# navigator/__main__.py:831
 "Clipboard" = "剪貼簿"
-# navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
+# navigator/__main__.py:286, navigator/widgets/manager/manager/opening.py:580, navigator/widgets/manager/manager/opening.py:635 ...
 "Cannot edit file" = "無法編輯檔案"
 # navigator/commands.py:30
 "Record" = "錄製"
@@ -3129,11 +3159,11 @@ flag = "TW"
 "Last used {time}" = "上次使用 {time}"
 # navigator/lib/config/file_history.py:168, navigator/widgets/editor/loading.py:71
 "Reading file" = "正在讀取檔案"
-# navigator/lib/config/usermenu.py:401
+# navigator/lib/config/usermenu.py:440
 "Asks for parameters first" = "先詢問參數"
-# navigator/lib/config/usermenu.py:403
+# navigator/lib/config/usermenu.py:442
 "Its output becomes the active panel's listing" = "其輸出成為活動面板的清單"
-# navigator/lib/config/usermenu.py:405
+# navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "在獨立視窗中執行"
 # navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
 "adb: command not found" = "adb: 找不到命令"
@@ -3151,7 +3181,7 @@ flag = "TW"
 "{kind} archives need 7-Zip: install 7zip (7zz) or p7zip (7z)" = "{kind} 壓縮檔需要 7-Zip: 請安裝 7zip (7zz) 或 p7zip (7z)"
 # navigator/lib/drives/arctool.py:467
 "rar exited with {returncode}" = "rar 以 {returncode} 結束"
-# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:507
+# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:521
 "Remote drive {name} is not accessible" = "遠端磁碟機 {name} 無法存取"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "是一個目錄"
@@ -3177,11 +3207,11 @@ flag = "TW"
 "Not on this GVfs mount" = "不在此 GVfs 掛載上"
 # navigator/lib/drives/gvfs.py:48
 "GVfs's FUSE bridge (gvfsd-fuse) is not running" = "GVfs 的 FUSE 橋 (gvfsd-fuse) 未執行"
-# navigator/lib/drives/listing.py:125, navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:129, navigator/lib/drives/listing.py:252
 "UP--DIR" = "上層目錄"
-# navigator/lib/drives/listing.py:125, navigator/widgets/manager/sync_list/sync_list.py:314
+# navigator/lib/drives/listing.py:129, navigator/widgets/manager/sync_list/sync_list.py:314
 "DIR" = "目錄"
-# navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:252
 "SUB-DIR" = "子目錄"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "壓縮檔在該成員結束之前就結束了"
@@ -3207,7 +3237,7 @@ flag = "TW"
 "Cannot reach {host}: {reason}" = "無法存取 {host}: {reason}"
 # navigator/lib/drives/s3.py:628
 "{host} refused the AWS credentials: {strerror}" = "{host} 拒絕了 AWS 憑證: {strerror}"
-# navigator/lib/drives/sessions.py:220
+# navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "沒有磁碟機支援 {scheme}://"
 # navigator/lib/drives/sftp.py:243
 "Cannot reach {host} through {via}: {reason}" = "無法透過 {via} 存取 {host}: {reason}"
@@ -3219,7 +3249,7 @@ flag = "TW"
 "Not a regular file" = "不是一般檔案"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "已被另一個程式鎖定"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:849
+# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
 "no age identity file: set one in Options > Settings > Tools" = "沒有 age 身份檔案: 請在 選項 > 設定 > 工具 中設定"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "未安裝 {name}"
@@ -3253,7 +3283,7 @@ flag = "TW"
 "Disk full\n{path}" = "磁碟已滿\n{path}"
 # navigator/lib/file_ops/filecopy.py:1237
 "Could not rename file {path}\nto {to}\n{reason}" = "無法將檔案 {path}\n重新命名為 {to}\n{reason}"
-# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:35
+# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:37
 "Could not create the directory {path}\n{reason}" = "無法建立目錄 {path}\n{reason}"
 # navigator/lib/file_ops/filecopy.py:1239
 "Could not erase the file {path}\n{reason}" = "無法刪除檔案 {path}\n{reason}"
@@ -3269,7 +3299,7 @@ flag = "TW"
 "Can not overwrite {name} with a directory" = "無法用目錄覆蓋 {name}"
 # navigator/lib/file_ops/filecopy.py:975, navigator/lib/file_ops/filecopy.py:855
 "{name} can not be copied to itself" = "{name} 不能複製到自身"
-# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:208
+# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:210
 "Cannot copy directory {name} into itself" = "無法將目錄 {name} 複製到其自身中"
 # navigator/lib/file_ops/filecopy.py:860
 "Can not append to {name}: it is a link" = "無法追加到 {name}：它是連結"
@@ -3299,31 +3329,31 @@ flag = "TW"
 "[{token}] is not a placeholder" = "[{token}] 不是預留位置"
 # navigator/lib/file_ops/multirename.py:308
 "Not a regular expression: {reason}" = "不是正規表示式：{reason}"
-# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:127
+# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:139
 "a file of that name is already there" = "已存在同名檔案"
-# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:129 ...
+# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:141 ...
 "Could not rename {old}\nto {new}: {reason}" = "無法將 {old}\n重新命名為 {new}：{reason}"
 # navigator/lib/file_ops/multirename.py:314
 "Cannot replace with {text}: {reason}" = "無法取代為 {text}：{reason}"
 # navigator/lib/file_ops/multirename.py:544
 "{reason}; it is left as {name}" = "{reason}；保留為 {name}"
-# navigator/lib/file_ops/splitfile.py:70
+# navigator/lib/file_ops/splitfile.py:71
 "A part must be at least one byte" = "分卷至少為一個位元組"
-# navigator/lib/file_ops/splitfile.py:345
+# navigator/lib/file_ops/splitfile.py:354
 "The parts cannot be combined over one of themselves" = "不能合併到其中一個分卷之上"
-# navigator/lib/file_ops/splitfile.py:65
+# navigator/lib/file_ops/splitfile.py:66
 "{text} is not a size: write it as 100M, 1.44M, 4G or in bytes" = "{text} 不是大小：請寫成 100M、1.44M、4G 或位元組數"
-# navigator/lib/file_ops/splitfile.py:240
+# navigator/lib/file_ops/splitfile.py:244
 "{name} is no larger than one part" = "{name} 不大於一個分卷"
-# navigator/lib/file_ops/splitfile.py:310
+# navigator/lib/file_ops/splitfile.py:319
 "{name} is not a part of a split file" = "{name} 不是分割檔案的一部分"
-# navigator/lib/file_ops/splitfile.py:326, navigator/lib/file_ops/splitfile.py:337
+# navigator/lib/file_ops/splitfile.py:335, navigator/lib/file_ops/splitfile.py:346
 "{name} is missing" = "缺少 {name}"
-# navigator/lib/file_ops/splitfile.py:382
+# navigator/lib/file_ops/splitfile.py:394
 "{name} does not match {crc}: a part is damaged" = "{name} 與 {crc} 不符：有分卷已損壞"
-# navigator/lib/file_ops/splitfile.py:339
+# navigator/lib/file_ops/splitfile.py:348
 "The parts of {name} do not add up to the size {crc} says" = "{name} 的各分卷之和與 {crc} 所寫的大小不符"
-# navigator/lib/file_ops/splitfile.py:277
+# navigator/lib/file_ops/splitfile.py:285
 "{name} ended before its size said" = "{name} 在達到其大小之前就結束了"
 # navigator/lib/file_ops/trash.py:182
 "No trash on this file system" = "此檔案系統上沒有垃圾桶"
@@ -3369,45 +3399,45 @@ flag = "TW"
 "Remove {name}, copied to {where}?" = "刪除複製到 {where} 的 {name}?"
 # navigator/lib/file_ops/undo.py:158
 "Restore {name} from the Trash?" = "從垃圾桶還原 {name}?"
-# navigator/lib/file_ops/uucode.py:566
+# navigator/lib/file_ops/uucode.py:574
 "Duplicate section {number} of file {name}" = "檔案 {name} 的第 {number} 段重複"
-# navigator/lib/file_ops/uucode.py:692
-"Can not interpret CheckSum format" = "無法解析校驗和格式"
-# navigator/lib/file_ops/uucode.py:787
-"There is no UUCode stuff in this file" = "此檔案中沒有 UU 編碼內容"
-# navigator/lib/file_ops/uucode.py:601
-"Can not interpret section header" = "無法解析段頭"
-# navigator/lib/file_ops/uucode.py:638
-"File name expected" = "缺少檔名"
-# navigator/lib/file_ops/uucode.py:662
-"Unexpected \"end\" encountered" = "遇到意外的 \"end\""
-# navigator/lib/file_ops/uucode.py:721
-"Section {ranges} of file {name} ({total}) is absent" = ["檔案 {name} ({total}) 缺少第 {ranges} 段"]
-# navigator/lib/file_ops/uucode.py:724
-"Failed to decode completely {name}" = "未能完整解碼 {name}"
-# navigator/lib/file_ops/uucode.py:527
-"Failed to decode {name}" = "解碼 {name} 失敗"
-# navigator/lib/file_ops/uucode.py:610
-"Maximal section number mismatch" = "最大段號不相符"
-# navigator/lib/file_ops/uucode.py:628
-"Invalid filetime number" = "無效的檔案時間數值"
-# navigator/lib/file_ops/uucode.py:645
-"Filenames of \"section\" and \"begin\" mismatch" = "\"section\" 與 \"begin\" 的檔名不相符"
 # navigator/lib/file_ops/uucode.py:700
+"Can not interpret CheckSum format" = "無法解析校驗和格式"
+# navigator/lib/file_ops/uucode.py:806
+"There is no UUCode stuff in this file" = "此檔案中沒有 UU 編碼內容"
+# navigator/lib/file_ops/uucode.py:609
+"Can not interpret section header" = "無法解析段頭"
+# navigator/lib/file_ops/uucode.py:646
+"File name expected" = "缺少檔名"
+# navigator/lib/file_ops/uucode.py:670
+"Unexpected \"end\" encountered" = "遇到意外的 \"end\""
+# navigator/lib/file_ops/uucode.py:735
+"Section {ranges} of file {name} ({total}) is absent" = ["檔案 {name} ({total}) 缺少第 {ranges} 段"]
+# navigator/lib/file_ops/uucode.py:738
+"Failed to decode completely {name}" = "未能完整解碼 {name}"
+# navigator/lib/file_ops/uucode.py:535
+"Failed to decode {name}" = "解碼 {name} 失敗"
+# navigator/lib/file_ops/uucode.py:618
+"Maximal section number mismatch" = "最大段號不相符"
+# navigator/lib/file_ops/uucode.py:636
+"Invalid filetime number" = "無效的檔案時間數值"
+# navigator/lib/file_ops/uucode.py:653
+"Filenames of \"section\" and \"begin\" mismatch" = "\"section\" 與 \"begin\" 的檔名不相符"
+# navigator/lib/file_ops/uucode.py:708
 "CRC error - {name}, Section {number}" = "CRC 錯誤 - {name}，第 {number} 段"
-# navigator/lib/file_ops/uucode.py:702
+# navigator/lib/file_ops/uucode.py:710
 "Size mismatch - {name}, Section {number}" = "大小不相符 - {name}，第 {number} 段"
-# navigator/lib/file_ops/uucode.py:726
+# navigator/lib/file_ops/uucode.py:740
 "File is not terminated ({name})" = "檔案未結束 ({name})"
-# navigator/lib/file_ops/uucode.py:731
+# navigator/lib/file_ops/uucode.py:745
 "Size mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "檔案 {name} 大小不相符，列出={listed}，計算={calculated}"
-# navigator/lib/file_ops/uucode.py:742
+# navigator/lib/file_ops/uucode.py:756
 "Can not create {name}: {reason}" = "無法建立 {name}：{reason}"
-# navigator/lib/file_ops/uucode.py:734
+# navigator/lib/file_ops/uucode.py:748
 "CRC mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "檔案 {name} CRC 不相符，列出={listed}，計算={calculated}"
-# navigator/lib/highlight/__init__.py:353, navigator/lib/highlight/__init__.py:358
+# navigator/lib/highlight/__init__.py:372, navigator/lib/highlight/__init__.py:377
 "plain" = "純文字"
-# navigator/lib/highlight/__init__.py:357, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
+# navigator/lib/highlight/__init__.py:376, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
 "auto" = "自動"
 # navigator/lib/system/desktop.py:160
 "xdg-open failed ({code})" = "xdg-open 失敗 ({code})"
@@ -3435,7 +3465,7 @@ flag = "TW"
 "Size: ~not counted~" = "大小: ~未統計~"
 # navigator/lib/system/diskinfo.py:249
 "Size: ~{n:,}~ byte" = ["大小: ~{n:,}~ 位元組"]
-# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1163
+# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1201
 "~{n:,}~ byte" = ["~{n:,}~ 位元組"]
 # navigator/lib/system/diskinfo.py:243
 "Name: ~{name}~" = "名稱: ~{name}~"
@@ -3465,7 +3495,7 @@ flag = "TW"
 "Links: ~{links}~, inode ~{inode}~" = "連結: ~{links}~，inode ~{inode}~"
 # navigator/lib/system/diskinfo.py:265
 "Link to: ~{target}~" = "連結到: ~{target}~"
-# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1161
+# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1199
 "No files in this directory" = "此目錄中沒有檔案"
 # navigator/lib/system/diskinfo.py:331
 "~{n:,}~ file with {total}" = ["~{n:,}~ 個檔案，共 {total}"]
@@ -3553,7 +3583,7 @@ flag = "TW"
 "The process has ended" = "行程已結束"
 # navigator/lib/system/processes.py:401
 "Process" = "行程"
-# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:495 ...
+# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "名稱"
 # navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
 "Command" = "命令"
@@ -3737,61 +3767,61 @@ flag = "TW"
 "Pictures other than PNG need Pillow: pip install {extra}" = "PNG 以外的圖片需要 Pillow：pip install {extra}"
 # navigator/lib/viewer/pdf.py:70
 "Page {page} of {pages}" = "第 {page} 頁，共 {pages} 頁"
-# navigator/settings.py:271
+# navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "外觀 -- --theme、--palette、--colors、--glyphs、--marks 和 --dim-modal 參數"
-# navigator/settings.py:311
+# navigator/settings.py:323
 "Options > Configuration > System Setup (DN's dlgSystemSetup)" = "選項 > 組態 > 系統設定（DN 的 dlgSystemSetup）"
-# navigator/settings.py:394
+# navigator/settings.py:406
 "Options > Configuration > Startup (DN's dlgStartupSetup)" = "選項 > 組態 > 啟動（DN 的 dlgStartupSetup）"
-# navigator/settings.py:420
+# navigator/settings.py:432
 "Options > Configuration > Interface (DN's dlgInterfaceSetup)" = "選項 > 組態 > 介面（DN 的 dlgInterfaceSetup）"
-# navigator/settings.py:508
+# navigator/settings.py:520
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "選項 > 組態 > 確認（DN 的 dlgConfirmations）"
-# navigator/settings.py:536
+# navigator/settings.py:548
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "選項 > 組態 > 編輯器/檢視器 -- 編輯器（DN 的 dlgEditorDefaults）"
-# navigator/settings.py:627
+# navigator/settings.py:641
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "選項 > 組態 > 編輯器/檢視器 -- 檢視器（DN 的 dlgEditorDefaults）"
-# navigator/settings.py:713
+# navigator/settings.py:727
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "選項 > 檔案管理器 > 設定（DN 的 dlgFMSetup）"
-# navigator/settings.py:801
+# navigator/settings.py:815
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "選項 > 檔案管理器 > 新管理器預設值（DN 的 dlgFMDefaults）"
-# navigator/settings.py:855
+# navigator/settings.py:869
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "選項 > 檔案管理器 > 資訊面板（DN 的 dlgDriveInfoSetup）"
-# navigator/settings.py:894
+# navigator/settings.py:908
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "選項 > 檔案管理器 > 欄預設值（DN 的 dlgColumnsDefaults）"
-# navigator/settings.py:942
+# navigator/settings.py:956
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "選項 > 檔案管理器 > 標示群組（DN 的 dlgHighlightGroups）"
-# navigator/settings.py:957
+# navigator/settings.py:971
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "選項 > 組態 > 螢幕保護（DN 的 TSaversDialog）"
-# navigator/settings.py:989
+# navigator/settings.py:1003
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "選項 > 組態 > 國家/地區（DN 的 dlgCountrySetup）"
-# navigator/settings.py:1040
+# navigator/settings.py:1054
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > 遊戲 > 設定（DN 的 dlgGameSetup）"
-# navigator/settings.py:1056
+# navigator/settings.py:1070
 "Utilities > Calculator (not DN's)" = "工具 > 計算機（非 DN）"
-# navigator/settings.py:1077
+# navigator/settings.py:1091
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "檔案 > UU 編碼 / UU 解碼（DN 的 dlgUUEncode、dlgUUDecode）"
-# navigator/settings.py:1105
+# navigator/settings.py:1119
 "File > Split/combine (DN's dlgSplitFile)" = "檔案 > 分割/合併（DN 的 dlgSplitFile）"
-# navigator/settings.py:1116
+# navigator/settings.py:1130
 "Make list file, Alt+L (DN's dlgMakeList)" = "產生檔案清單，Alt+L（DN 的 dlgMakeList）"
-# navigator/settings.py:1127
+# navigator/settings.py:1141
 "File > Checksums > Calculate (not DN's)" = "檔案 > 校驗和 > 計算（非 DN 原有）"
-# navigator/settings.py:1142
+# navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "檔案 > 編碼與加密 > 轉換文字（DN 沒有）"
-# navigator/settings.py:1164
+# navigator/settings.py:1178
 "File > Encryption (not DN's)" = "檔案 > 加密 (非 DN 原有)"
-# navigator/settings.py:1184
+# navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "面板 > 比較目錄 > 同步（非 DN 原有）"
-# navigator/settings.py:1202
+# navigator/settings.py:1216
 "Utilities > Process list (not DN's)" = "工具 > 行程清單（非 DN 原有）"
-# navigator/settings.py:1212
+# navigator/settings.py:1226
 "Utilities > Services (not DN's)" = "工具 > 服務 (非 DN 原有)"
-# navigator/settings.py:1230
+# navigator/settings.py:1244
 "Utilities > System monitor (not DN's)" = "工具 > 系統監視器 (DN 沒有)"
-# navigator/settings.py:1242
+# navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "選項 > 組態 > 通訊（DN 的 cmSetupModem）"
-# navigator/settings.py:1481
+# navigator/settings.py:1544
 "Settings could not be saved to {path}: {error}. They stay for this session." = "無法將設定儲存到 {path}: {error}。它們在本次工作階段中仍然有效。"
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "無法寫入對 {name} 的更改: {error}"
@@ -3809,25 +3839,27 @@ flag = "TW"
 "Archive password" = "壓縮檔密碼"
 # navigator/widgets/drives/archives.py:96
 "{name} is not an archive Navigator can read" = "{name} 不是 Navigator 能讀取的壓縮檔"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:109
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
+"{protocol} link" = "{protocol} 連結"
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "共用/目錄(~S~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:113
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
 "~E~ndpoint" = "端點(~E~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:114
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
 "~A~ccess key" = "存取金鑰(~A~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:115, navigator/widgets/drives/link_manager/link_manager.py:248
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
 "~B~ucket/dir" = "儲存桶/目錄(~B~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:123
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "容器(~C~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:128
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
 "~S~erial" = "序號(~S~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:132
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "遠端(~R~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:74
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "GVfs/KIO 連結 ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:75
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "編輯 GVfs/KIO 連結 ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:116
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
 "Encrypt with ~T~LS (HTTPS)" = "用 TLS 加密(~T~) (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "編輯 SSH 連結 (SFTP)"
@@ -3859,15 +3891,15 @@ flag = "TW"
 "rclone remote" = "rclone 遠端"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "Edit rclone remote link" = "編輯 rclone 遠端連結"
-# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:226
+# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "GVfs/KIO 連結"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, webdav://, gdrive://...)" = "URI(~U~) (mtp://, webdav://, gdrive://...)"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, dav://, google-drive://...)" = "URI(~U~) (mtp://, dav://, google-drive://...)"
-# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:547
+# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:562
 "{uri} is no place KIO reaches. It knows {schemes}" = "KIO 無法存取 {uri}。它支援 {schemes}"
-# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:548
+# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:563
 "{uri} is no place GVfs reaches. It knows {schemes}" = "GVfs 無法存取 {uri}。它支援 {schemes}"
 # navigator/widgets/drives/disk_image.py:138
 "{n} file system mounted" = ["已掛載 {n} 個檔案系統"]
@@ -3907,119 +3939,119 @@ flag = "TW"
 "~A~ccept" = "接受(~A~)"
 # navigator/widgets/drives/host_key_query/host_key_query.py:20
 "The authenticity of host {host} can't be established.\n{type} key fingerprint is\n{fingerprint}" = "無法確認主機 {host} 的真實性。\n{type} 金鑰指紋為\n{fingerprint}"
-# navigator/widgets/drives/link_manager/link_manager.py:233
+# navigator/widgets/drives/link_manager/link_manager.py:248
 "Added to Remote shell's ssh command, after Communications' own (-Y); SSH link's panel reads ~/.ssh/config alone" = "新增到遠端 Shell 的 ssh 命令中,位於「通訊」的通用選項 (-Y) 之後;SSH 連結的面板只讀取 ~/.ssh/config"
-# navigator/widgets/drives/link_manager/link_manager.py:237
+# navigator/widgets/drives/link_manager/link_manager.py:252
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "隨面板連線和遠端 shell 的 ssh 一起開啟的埠轉送(-L、-R、-D)"
-# navigator/widgets/drives/link_manager/link_manager.py:240
-"Put your public key on the server (ssh-copy-id), so no password is asked" = "把您的公鑰放到伺服器上(ssh-copy-id),以後不再詢問密碼"
-# navigator/widgets/drives/link_manager/link_manager.py:244
-"Sh~a~re/dir" = "共用/目錄(~A~)"
-# navigator/widgets/drives/link_manager/link_manager.py:246
-"End~p~oint" = "端點(~P~)"
-# navigator/widgets/drives/link_manager/link_manager.py:247
-"Access ~k~ey" = "存取金鑰(~K~)"
-# navigator/widgets/drives/link_manager/link_manager.py:254
-"Cont~a~iner" = "容器(~A~)"
 # navigator/widgets/drives/link_manager/link_manager.py:255
-"Use~r~" = "使用者(~R~)"
-# navigator/widgets/drives/link_manager/link_manager.py:258
-"Se~r~ial" = "序號(~R~)"
+"Put your public key on the server (ssh-copy-id), so no password is asked" = "把您的公鑰放到伺服器上(ssh-copy-id),以後不再詢問密碼"
+# navigator/widgets/drives/link_manager/link_manager.py:259
+"Sh~a~re/dir" = "共用/目錄(~A~)"
 # navigator/widgets/drives/link_manager/link_manager.py:261
-"Empty: the container's working directory, or a device's /sdcard" = "留空: 容器的工作目錄, 或裝置的 /sdcard"
-# navigator/widgets/drives/link_manager/link_manager.py:264
-"Re~m~ote" = "遠端(~M~)"
-# navigator/widgets/drives/link_manager/link_manager.py:265
-"A remote's name, as rclone config set it up" = "rclone config 中設定的遠端名稱"
-# navigator/widgets/drives/link_manager/link_manager.py:268
-"Empty: the remote's root" = "留空: 遠端的根目錄"
+"End~p~oint" = "端點(~P~)"
+# navigator/widgets/drives/link_manager/link_manager.py:262
+"Access ~k~ey" = "存取金鑰(~K~)"
+# navigator/widgets/drives/link_manager/link_manager.py:269
+"Cont~a~iner" = "容器(~A~)"
 # navigator/widgets/drives/link_manager/link_manager.py:270
-"Set up, change or remove remotes with rclone config, in a window" = "在視窗中用 rclone config 新增、修改或刪除遠端"
-# navigator/widgets/drives/link_manager/link_manager.py:538
-"Type a host to connect to" = "請輸入要連線的主機"
-# navigator/widgets/drives/link_manager/link_manager.py:541
-"Type a URI to connect to" = "請輸入要連線的 URI"
-# navigator/widgets/drives/link_manager/link_manager.py:185
-"Remote shell" = "遠端 Shell"
+"Use~r~" = "使用者(~R~)"
+# navigator/widgets/drives/link_manager/link_manager.py:273
+"Se~r~ial" = "序號(~R~)"
+# navigator/widgets/drives/link_manager/link_manager.py:276
+"Empty: the container's working directory, or a device's /sdcard" = "留空: 容器的工作目錄, 或裝置的 /sdcard"
+# navigator/widgets/drives/link_manager/link_manager.py:279
+"Re~m~ote" = "遠端(~M~)"
+# navigator/widgets/drives/link_manager/link_manager.py:280
+"A remote's name, as rclone config set it up" = "rclone config 中設定的遠端名稱"
 # navigator/widgets/drives/link_manager/link_manager.py:283
-"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "例如 mtp://Phone/、webdav://host/dir 或 gdrive://you@gmail.com/"
+"Empty: the remote's root" = "留空: 遠端的根目錄"
 # navigator/widgets/drives/link_manager/link_manager.py:285
+"Set up, change or remove remotes with rclone config, in a window" = "在視窗中用 rclone config 新增、修改或刪除遠端"
+# navigator/widgets/drives/link_manager/link_manager.py:553
+"Type a host to connect to" = "請輸入要連線的主機"
+# navigator/widgets/drives/link_manager/link_manager.py:556
+"Type a URI to connect to" = "請輸入要連線的 URI"
+# navigator/widgets/drives/link_manager/link_manager.py:200
+"Remote shell" = "遠端 Shell"
+# navigator/widgets/drives/link_manager/link_manager.py:298
+"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "例如 mtp://Phone/、webdav://host/dir 或 gdrive://you@gmail.com/"
+# navigator/widgets/drives/link_manager/link_manager.py:300
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "例如 mtp://Phone/、dav://host/dir 或 google-drive://you@gmail.com/"
-# navigator/widgets/drives/link_manager/link_manager.py:299
+# navigator/widgets/drives/link_manager/link_manager.py:314
 "New" = "新增"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
+# navigator/widgets/drives/link_manager/link_manager.py:314, navigator/widgets/editor/commands.py:762
 "Save" = "儲存"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "執行中"
-# navigator/widgets/drives/link_manager/link_manager.py:389
+# navigator/widgets/drives/link_manager/link_manager.py:404
 "No device is attached (is USB debugging on?)" = "沒有連接裝置 (USB 除錯是否已開啟?)"
-# navigator/widgets/drives/link_manager/link_manager.py:533
+# navigator/widgets/drives/link_manager/link_manager.py:548
 "Type a device's serial, or choose one below" = "輸入裝置序號, 或在下方選擇一個"
-# navigator/widgets/drives/link_manager/link_manager.py:535
+# navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "輸入遠端名稱, 或在下方選擇一個"
-# navigator/widgets/drives/link_manager/link_manager.py:537
+# navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "輸入容器名稱, 或在下方選擇一個"
-# navigator/widgets/drives/link_manager/link_manager.py:724
+# navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "未安裝 ssh-copy-id(它隨 OpenSSH 用戶端提供)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (HTTPS)" = "使用 TLS 加密 (HTTPS)(~Y~)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "使用 TLS 加密 (FTPS)(~Y~)"
-# navigator/widgets/drives/link_manager/link_manager.py:390
+# navigator/widgets/drives/link_manager/link_manager.py:405
 "rclone has no remotes: Configure... sets one up" = "rclone 沒有遠端：用「設定...」新增"
-# navigator/widgets/drives/link_manager/link_manager.py:391
+# navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "沒有正在執行的容器"
-# navigator/widgets/drives/link_manager/link_manager.py:632
+# navigator/widgets/drives/link_manager/link_manager.py:647
 "Type its URI, then New keeps it" = "輸入 URI 後,「新增」可儲存"
-# navigator/widgets/drives/link_manager/link_manager.py:642
+# navigator/widgets/drives/link_manager/link_manager.py:657
 "New connection" = "新連線"
-# navigator/widgets/drives/link_manager/link_manager.py:676
+# navigator/widgets/drives/link_manager/link_manager.py:691
 "\"{name}\" saved" = "已儲存「{name}」"
-# navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards ({n})..." = "轉送 {n}(~F~)..."
-# navigator/widgets/drives/link_manager/link_manager.py:778
+# navigator/widgets/drives/link_manager/link_manager.py:793
 "\"{name}\" deleted" = "已刪除「{name}」"
-# navigator/widgets/drives/link_manager/link_manager.py:189
+# navigator/widgets/drives/link_manager/link_manager.py:204
 "Remote shell: {protocol}" = "遠端 Shell: {protocol}"
-# navigator/widgets/drives/link_manager/link_manager.py:342
+# navigator/widgets/drives/link_manager/link_manager.py:357
 "Changed — Save keeps it" = "已更改 — 「儲存」可儲存"
-# navigator/widgets/drives/link_manager/link_manager.py:360, navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "已連線"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375
 "Configured" = "已設定"
-# navigator/widgets/drives/link_manager/link_manager.py:667
+# navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "已有名為「{name}」的連線"
-# navigator/widgets/drives/link_manager/link_manager.py:344
+# navigator/widgets/drives/link_manager/link_manager.py:359
 "Not saved — New keeps it" = "未儲存 — 「新增」可儲存"
-# navigator/widgets/drives/link_manager/link_manager.py:574
+# navigator/widgets/drives/link_manager/link_manager.py:589
 "Save changes" = "儲存更改"
-# navigator/widgets/drives/link_manager/link_manager.py:760
+# navigator/widgets/drives/link_manager/link_manager.py:775
 "Key to copy" = "要複製的金鑰"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "Copy key" = "複製金鑰"
-# navigator/widgets/drives/link_manager/link_manager.py:575
+# navigator/widgets/drives/link_manager/link_manager.py:590
 "Save changes to \"{name}\"?" = "儲存對「{name}」的更改?"
-# navigator/widgets/drives/link_manager/link_manager.py:771, navigator/widgets/drives/links_dialog/links_dialog.py:165
+# navigator/widgets/drives/link_manager/link_manager.py:786, navigator/widgets/drives/links_dialog/links_dialog.py:177
 "Delete the link \"{name}\"?" = "刪除連結「{name}」？"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "There is no public key in {directory}. Make {key} (ed25519) and copy it?" = "{directory} 中沒有公鑰。要建立 {key}(ed25519)並複製它嗎?"
-# navigator/widgets/drives/links_dialog/links_dialog.py:117, navigator/widgets/manager/manager/helpers.py:316
+# navigator/widgets/drives/links_dialog/links_dialog.py:126, navigator/widgets/manager/manager/helpers.py:343
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "新增 GVfs/KIO 連結(~G~) (MTP, WebDAV...)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "新增 SSH 連結(~N~) (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "New ~F~TP link..." = "新增 FTP 連結(~F~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "新增 SMB 連結(~M~) (Windows 共用)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~3~ link (Amazon S3)..." = "新增 S3 連結(~3~) (Amazon S3)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:300
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "新增 Docker 容器連結(~D~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:301
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
 "New ~P~odman container link..." = "新增 Podman 容器連結(~P~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:302
+# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
 "New ~A~ndroid device link (adb)..." = "新增 Android 裝置連結(~A~) (adb)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:124
+# navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "新增連結"
 # navigator/widgets/drives/use_file.py:137
 "{n} file was changed. Upload it back?" = ["{n} 個檔案已更改。是否上傳回去？"]
@@ -4029,9 +4061,9 @@ flag = "TW"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} 在取得後已在遠端被更改。是否覆蓋？"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} 已更改。是否上傳回 {place}？"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:778, navigator/widgets/editor/edit_window/edit_window.py:1332 ...
 "Warning" = "警告"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:417 ...
 "Cannot write {path}: {error}" = "無法寫入 {path}: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "上傳"
@@ -4047,7 +4079,7 @@ flag = "TW"
 "Copy block" = "複製區塊"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "移動區塊"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:104
 "Indent" = "縮排"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "取消縮排"
@@ -4189,8 +4221,6 @@ flag = "TW"
 "Save all" = "全部儲存"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "專案樹"
-# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "語言伺服器"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "下一個問題"
 # navigator/widgets/editor/commands.py:799
@@ -4209,63 +4239,63 @@ flag = "TW"
 "Complete" = "自動完成"
 # navigator/widgets/editor/commands.py:853
 "Parameter info" = "參數資訊"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:203
+# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
 "Rename symbol" = "重新命名符號"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:268
+# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
 "Code actions" = "程式碼動作"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "第 {line} 行的 {char} (U+{code:04X}) 無法以 {encoding} 寫入"
-# navigator/widgets/editor/edit_window/edit_window.py:571
+# navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "SmartPad 不可用"
-# navigator/widgets/editor/edit_window/edit_window.py:573
+# navigator/widgets/editor/edit_window/edit_window.py:586
 "Only for Markdown and HTML files" = "僅適用於 Markdown 與 HTML 檔案"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "未命名"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
+# navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "未標記區塊"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "Copy block to" = "複製區塊到"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "File ~N~ame" = "檔名(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "Paste from File" = "從檔案貼上"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "~P~aste from" = "貼上自(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542
 "Open a File" = "開啟檔案"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "另存新檔"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "另存新檔(~S~)"
 # navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:618
+# navigator/widgets/editor/edit_window/edit_window.py:631
 "Drag to resize the preview" = "拖曳以調整預覽寬度"
-# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+# navigator/widgets/editor/edit_window/edit_window.py:631, navigator/widgets/manager/manager/sides.py:280
 "Double-click to split them evenly" = "按兩下以平分面板"
 # navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "編輯 - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:779, navigator/widgets/manager/manager/encoding.py:552, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "檔案 {name}\n已存在。\n是否覆蓋？"
-# navigator/widgets/editor/edit_window/edit_window.py:1121
+# navigator/widgets/editor/edit_window/edit_window.py:1141
 "Print {n} line?" = ["列印 {n} 行？"]
-# navigator/widgets/editor/edit_window/edit_window.py:1129
+# navigator/widgets/editor/edit_window/edit_window.py:1149
 "Cannot print: {error}" = "無法列印: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:395
+# navigator/widgets/editor/edit_window/edit_window.py:399
 "Confirm file save" = "確認儲存檔案"
-# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "未找到搜尋字串"
-# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1062, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "資訊"
-# navigator/widgets/editor/edit_window/edit_window.py:1042
+# navigator/widgets/editor/edit_window/edit_window.py:1062
 "{n} replace made" = ["已取代 {n} 處"]
-# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1206, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "無法開啟 {path}: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:793
+# navigator/widgets/editor/edit_window/edit_window.py:806
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "檔案 {name}\n被標記為唯讀。\n仍要修改嗎？"
-# navigator/widgets/editor/edit_window/edit_window.py:1313
+# navigator/widgets/editor/edit_window/edit_window.py:1333
 "File {name} was modified. Save?" = "檔案 {name} 已修改。是否儲存？"
-# navigator/widgets/editor/edit_window/edit_window.py:396
+# navigator/widgets/editor/edit_window/edit_window.py:400
 "Save file {name}?" = "儲存檔案 {name}？"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "此操作需要欄區塊"
@@ -4335,15 +4365,15 @@ flag = "TW"
 "Sa~v~e" = "儲存(~V~)"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "部分變更未執行：需要建立、重新命名或刪除的檔案"
-# navigator/widgets/editor/file_editor/refactoring.py:161
+# navigator/widgets/editor/file_editor/refactoring.py:165
 "Formatting changed nothing" = "格式化未做任何變更"
-# navigator/widgets/editor/file_editor/refactoring.py:200, navigator/widgets/editor/file_editor/refactoring.py:195
+# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
 "This cannot be renamed" = "此處無法重新命名"
-# navigator/widgets/editor/file_editor/refactoring.py:202, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
+# navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "新名稱(~N~)"
-# navigator/widgets/editor/file_editor/refactoring.py:212
+# navigator/widgets/editor/file_editor/refactoring.py:216
 "Nothing was renamed" = "未重新命名任何內容"
-# navigator/widgets/editor/file_editor/refactoring.py:248
+# navigator/widgets/editor/file_editor/refactoring.py:252
 "The language server offers nothing to do here" = "語言伺服器在此處沒有可執行的動作"
 # navigator/widgets/editor/file_editor/symbols.py:113
 "This text is not open on a language server" = "此文字未在語言伺服器上開啟"
@@ -4393,63 +4423,63 @@ flag = "TW"
 "~S~ave with encoding" = "以編碼儲存(~S~)"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "正在寫入檔案"
-# navigator/widgets/editor/option_items.py:133
+# navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:128
+# navigator/widgets/editor/option_items.py:129
 "Img" = "影像"
-# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:132
+# navigator/widgets/editor/option_items.py:133
 "RST" = "RST"
-# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+# navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "文字"
-# navigator/widgets/editor/option_items.py:101
-"Insert or overwrite" = "插入或改寫"
-# navigator/widgets/editor/option_items.py:103
-"Indent new lines automatically" = "新行自動縮排"
-# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
-"Wrap" = "換行"
-# navigator/widgets/editor/option_items.py:108
-"Wrap lines at the right margin" = "在右邊距處自動換行"
-# navigator/widgets/editor/option_items.py:109
-"Brk" = "括號"
-# navigator/widgets/editor/option_items.py:109
-"Close brackets automatically" = "自動補全括號"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Hi" = "標示"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Highlight the syntax" = "語法著色"
-# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
-"Show hidden characters" = "顯示隱藏字元"
-# navigator/widgets/editor/option_items.py:150, navigator/settings.py
-"Wrap long lines" = "長行自動換行"
-# navigator/widgets/editor/option_items.py:100
-"Ovr" = "改寫"
-# navigator/widgets/editor/option_items.py:100
-"Ins" = "插入"
 # navigator/widgets/editor/option_items.py:102
+"Insert or overwrite" = "插入或改寫"
+# navigator/widgets/editor/option_items.py:104
+"Indent new lines automatically" = "新行自動縮排"
+# navigator/widgets/editor/option_items.py:109, navigator/widgets/editor/option_items.py:154
+"Wrap" = "換行"
+# navigator/widgets/editor/option_items.py:109
+"Wrap lines at the right margin" = "在右邊距處自動換行"
+# navigator/widgets/editor/option_items.py:110
+"Brk" = "括號"
+# navigator/widgets/editor/option_items.py:110
+"Close brackets automatically" = "自動補全括號"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Hi" = "標示"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Highlight the syntax" = "語法著色"
+# navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156
+"Show hidden characters" = "顯示隱藏字元"
+# navigator/widgets/editor/option_items.py:154, navigator/settings.py
+"Wrap long lines" = "長行自動換行"
+# navigator/widgets/editor/option_items.py:101
+"Ovr" = "改寫"
+# navigator/widgets/editor/option_items.py:101
+"Ins" = "插入"
+# navigator/widgets/editor/option_items.py:103
 "Line or column blocks" = "行區塊或欄區塊"
-# navigator/widgets/editor/option_items.py:107
+# navigator/widgets/editor/option_items.py:108
 "Tab types tab characters" = "Tab 鍵輸入 Tab 字元"
-# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+# navigator/widgets/editor/option_items.py:119, navigator/widgets/editor/option_items.py:159
 "File type for highlighting" = "用於標示的檔案類型"
-# navigator/widgets/editor/option_items.py:149
-"View as text, hex or dump" = "以文字、十六進位或傾印方式檢視"
 # navigator/widgets/editor/option_items.py:153
+"View as text, hex or dump" = "以文字、十六進位或傾印方式檢視"
+# navigator/widgets/editor/option_items.py:157
 "Character encoding" = "字元編碼"
-# navigator/widgets/editor/option_items.py:159
+# navigator/widgets/editor/option_items.py:163
 "Show the markup rendered" = "顯示渲染後的標記"
-# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:115
+# navigator/widgets/editor/option_items.py:116
 "Split" = "分欄"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Hex" = "十六進位"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Dump" = "傾印"
-# navigator/widgets/editor/preview_view/preview_view.py:138
+# navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "太大，無法渲染"
 # navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "專案 - {name}"
@@ -4611,7 +4641,7 @@ flag = "TW"
 "Speed {n:,} file/s" = ["速度 {n:,} 個檔案/秒"]
 # navigator/widgets/file_ops/delete_progress/delete_progress.py:40
 "{done:,} of {total:,} ({percent}%)" = "{done:,}/{total:,} ({percent}%)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:804
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "按鍵"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
 "Name at least one recipient." = "請至少指定一個收件人。"
@@ -4753,11 +4783,11 @@ flag = "TW"
 "This is the first page" = "這是第一頁"
 # navigator/widgets/help/help_window/help_window.py:139
 "No link is selected" = "未選擇連結"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~O~riginal size" = "原始大小(~O~)"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "Pa~c~ked size" = "壓縮後大小(~C~)"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~R~atio" = "壓縮率(~R~)"
 # navigator/widgets/manager/commands.py:29
 "View" = "檢視"
@@ -4767,7 +4797,7 @@ flag = "TW"
 "Ren" = "更名"
 # navigator/widgets/manager/commands.py:91
 "SymLnk" = "符號連結"
-# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:499
+# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:539
 "Attr" = "屬性"
 # navigator/widgets/manager/commands.py:145
 "MkDir" = "建目錄"
@@ -4811,7 +4841,7 @@ flag = "TW"
 "Testing {name}" = "正在測試 {name}"
 # navigator/widgets/manager/manager/archives.py:250
 "No errors found in {name}" = "{name} 中未發現錯誤"
-# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:535, navigator/widgets/manager/manager/encoding.py:786 ...
+# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:565, navigator/widgets/manager/manager/encoding.py:848 ...
 "and {n} more" = ["及其他 {n} 項"]
 # navigator/widgets/manager/manager/archives.py:255
 "{n} error found in {name}:" = ["{name} 中發現 {n} 個錯誤:"]
@@ -4825,203 +4855,203 @@ flag = "TW"
 "Comparing files" = "正在比較檔案"
 # navigator/widgets/manager/manager/compare.py:91
 "Both panels show the same directory." = "兩個面板顯示的是同一目錄。"
-# navigator/widgets/manager/manager/copying.py:261
+# navigator/widgets/manager/manager/copying.py:263
 "To {path}" = "到 {path}"
-# navigator/widgets/manager/manager/copying.py:66
+# navigator/widgets/manager/manager/copying.py:68
 "Print {n} file?" = ["列印 {n} 個檔案？"]
-# navigator/widgets/manager/manager/copying.py:250
-"~C~opy here" = "複製到此處(~C~)"
-# navigator/widgets/manager/manager/copying.py:251
-"~M~ove here" = "移動到此處(~M~)"
 # navigator/widgets/manager/manager/copying.py:252
-"~S~ymlink here" = "在此處建立符號連結(~S~)"
+"~C~opy here" = "複製到此處(~C~)"
 # navigator/widgets/manager/manager/copying.py:253
+"~M~ove here" = "移動到此處(~M~)"
+# navigator/widgets/manager/manager/copying.py:254
+"~S~ymlink here" = "在此處建立符號連結(~S~)"
+# navigator/widgets/manager/manager/copying.py:255
 "~R~elative symlink here" = "在此處建立相對符號連結(~R~)"
-# navigator/widgets/manager/manager/copying.py:225
+# navigator/widgets/manager/manager/copying.py:227
 "Do you wish to move {n} file to the Trash?" = ["是否將 {n} 個檔案移到垃圾桶？"]
-# navigator/widgets/manager/manager/copying.py:230
+# navigator/widgets/manager/manager/copying.py:232
 "Do you wish to delete {n} file?" = ["是否刪除 {n} 個檔案？"]
-# navigator/widgets/manager/manager/copying.py:64
+# navigator/widgets/manager/manager/copying.py:66
 "Print file {name}?" = "列印檔案 {name}？"
-# navigator/widgets/manager/manager/copying.py:381
+# navigator/widgets/manager/manager/copying.py:404
 "Times, permissions or owner were not kept on {n} file: {path}: {reason}" = ["有 {n} 個檔案未能保留時間、權限或所有者,第一個是 {path}: {reason}"]
-# navigator/widgets/manager/manager/copying.py:223
+# navigator/widgets/manager/manager/copying.py:225
 "Do you wish to move {name} to the Trash?" = "是否將 {name} 移到垃圾桶？"
-# navigator/widgets/manager/manager/copying.py:228
+# navigator/widgets/manager/manager/copying.py:230
 "Do you wish to delete {name}?" = "是否刪除 {name}？"
-# navigator/widgets/manager/manager/copying.py:483, navigator/lib/appearance/palette.py
+# navigator/widgets/manager/manager/copying.py:514, navigator/lib/appearance/palette.py
 "Navigator" = "Navigator"
-# navigator/widgets/manager/manager/copying.py:584, navigator/widgets/manager/manager/copying.py:594
+# navigator/widgets/manager/manager/copying.py:622, navigator/widgets/manager/manager/copying.py:632
 "Finished" = "已完成"
-# navigator/widgets/manager/manager/copying.py:594, navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:632, navigator/widgets/manager/manager/copying.py:624
 "Stopped" = "已停止"
-# navigator/widgets/manager/manager/copying.py:516
+# navigator/widgets/manager/manager/copying.py:547
 "Waiting for an answer" = "等待回答"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:44
 "Failed" = "失敗"
-# navigator/widgets/manager/manager/copying.py:584
+# navigator/widgets/manager/manager/copying.py:622
 "Finished: {what}" = "已完成：{what}"
-# navigator/widgets/manager/manager/copying.py:615, navigator/widgets/manager/manager/links.py:115
+# navigator/widgets/manager/manager/copying.py:653, navigator/widgets/manager/manager/links.py:124
 "Would you like to create directory {path}?" = "是否建立目錄 {path}？"
-# navigator/widgets/manager/manager/copying.py:621
+# navigator/widgets/manager/manager/copying.py:659
 "There is not enough room\non {drive} to copy\nfile {name}. Copy other files?" = "{drive} 上\n空間不足，無法複製\n檔案 {name}。是否複製其他檔案？"
-# navigator/widgets/manager/manager/copying.py:515
+# navigator/widgets/manager/manager/copying.py:546
 "Waiting for an answer: {what}" = "等待回答：{what}"
-# navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:624
 "Stopped: {what}" = "已停止：{what}"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626
 "Failed: {what}" = "失敗：{what}"
-# navigator/widgets/manager/manager/copying.py:551
+# navigator/widgets/manager/manager/copying.py:582
 "Abort operation?" = "中止操作？"
-# navigator/widgets/manager/manager/copying.py:93
+# navigator/widgets/manager/manager/copying.py:95
 "Cannot print {name}: {reason}" = "無法列印 {name}: {reason}"
-# navigator/widgets/manager/manager/encoding.py:388
+# navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "正在計算校驗和"
-# navigator/widgets/manager/manager/encoding.py:572
+# navigator/widgets/manager/manager/encoding.py:602
 "Encrypting" = "正在加密"
-# navigator/widgets/manager/manager/encoding.py:631
+# navigator/widgets/manager/manager/encoding.py:685
 "Decrypting" = "正在解密"
-# navigator/widgets/manager/manager/encoding.py:725
+# navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "正在轉換"
-# navigator/widgets/manager/manager/encoding.py:830
+# navigator/widgets/manager/manager/encoding.py:892
 "{n} file already exists.\nOK to overwrite it?" = ["{n} 個檔案已存在。\n要覆蓋嗎?"]
-# navigator/widgets/manager/manager/encoding.py:537
+# navigator/widgets/manager/manager/encoding.py:567
 "{n} file could not be read:" = ["{n} 個檔案無法讀取:"]
-# navigator/widgets/manager/manager/encoding.py:812
+# navigator/widgets/manager/manager/encoding.py:874
 "{n} file converted" = ["已轉換 {n} 個檔案"]
-# navigator/widgets/manager/manager/encoding.py:813
+# navigator/widgets/manager/manager/encoding.py:875
 "{n} file already so" = ["{n} 個檔案已符合要求"]
-# navigator/widgets/manager/manager/encoding.py:825
+# navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "轉換文字"
-# navigator/widgets/manager/manager/encoding.py:848
+# navigator/widgets/manager/manager/encoding.py:910
 "wrong passphrase" = "密碼短語錯誤"
-# navigator/widgets/manager/manager/encoding.py:850
+# navigator/widgets/manager/manager/encoding.py:912
 "no secret key for it" = "沒有對應的私鑰"
-# navigator/widgets/manager/manager/encoding.py:60
+# navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "正在編碼 {name}"
-# navigator/widgets/manager/manager/encoding.py:113
+# navigator/widgets/manager/manager/encoding.py:119
 "Decoding {name}" = "正在解碼 {name}"
-# navigator/widgets/manager/manager/encoding.py:764
+# navigator/widgets/manager/manager/encoding.py:826
 "Convert them as root?" = "以 root 身份轉換它們？"
-# navigator/widgets/manager/manager/encoding.py:787
+# navigator/widgets/manager/manager/encoding.py:849
 "{n} file was refused permission:" = ["{n} 個檔案被拒絕存取："]
-# navigator/widgets/manager/manager/encoding.py:806
+# navigator/widgets/manager/manager/encoding.py:868
 "looks binary" = "看似二進位檔案"
-# navigator/widgets/manager/manager/encoding.py:807
+# navigator/widgets/manager/manager/encoding.py:869
 "not UTF-8, and no encoding was chosen to read it as" = "不是 UTF-8，且未選擇用於讀取的編碼"
-# navigator/widgets/manager/manager/encoding.py:810
+# navigator/widgets/manager/manager/encoding.py:872
 "too large" = "太大"
-# navigator/widgets/manager/manager/encoding.py:816
+# navigator/widgets/manager/manager/encoding.py:878
 "{n} file left alone:" = ["{n} 個檔案未改動："]
-# navigator/widgets/manager/manager/encoding.py:817
+# navigator/widgets/manager/manager/encoding.py:879
 "{n} file could not be converted:" = ["{n} 個檔案無法轉換："]
-# navigator/widgets/manager/manager/encoding.py:279
+# navigator/widgets/manager/manager/encoding.py:298
 "The input file is too small to UU-Encode." = "輸入檔案太小，無法進行 UU 編碼。"
-# navigator/widgets/manager/manager/encoding.py:431
+# navigator/widgets/manager/manager/encoding.py:457
 "{n} checksum file already exists.\nOK to overwrite it?" = ["{n} 個校驗和檔案已存在。\n是否覆蓋？"]
-# navigator/widgets/manager/manager/encoding.py:458
+# navigator/widgets/manager/manager/encoding.py:488
 "{n} checksum file could not be written:" = ["有 {n} 個校驗和檔案無法寫入:"]
-# navigator/widgets/manager/manager/encoding.py:486
+# navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "正在驗證校驗和"
-# navigator/widgets/manager/manager/encoding.py:589
+# navigator/widgets/manager/manager/encoding.py:621
 "Encrypt them as root?" = "以 root 身份加密它們嗎?"
-# navigator/widgets/manager/manager/encoding.py:600
+# navigator/widgets/manager/manager/encoding.py:640
 "{n} file could not be encrypted:" = ["{n} 個檔案無法加密:"]
-# navigator/widgets/manager/manager/encoding.py:660
+# navigator/widgets/manager/manager/encoding.py:716
 "Decrypt them as root?" = "以 root 身份解密它們嗎?"
-# navigator/widgets/manager/manager/encoding.py:664
+# navigator/widgets/manager/manager/encoding.py:720
 "The passphrase is wrong. Type it again:" = "密碼短語錯誤。請重新輸入:"
-# navigator/widgets/manager/manager/encoding.py:666
+# navigator/widgets/manager/manager/encoding.py:722
 "{n} file needs a passphrase:" = ["{n} 個檔案需要密碼短語:"]
-# navigator/widgets/manager/manager/encoding.py:693
+# navigator/widgets/manager/manager/encoding.py:750
 "{n} file could not be decrypted:" = ["{n} 個檔案無法解密:"]
-# navigator/widgets/manager/manager/encoding.py:352
+# navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "正在分割 {name}"
-# navigator/widgets/manager/manager/encoding.py:442
+# navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "以 root 身份寫入它們的校驗和檔案嗎?"
-# navigator/widgets/manager/manager/encoding.py:667
+# navigator/widgets/manager/manager/encoding.py:723
 "Passphrase" = "密碼短語"
-# navigator/widgets/manager/manager/encoding.py:808
+# navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "該編碼無法寫入位於 {place} 的字元"
-# navigator/widgets/manager/manager/encoding.py:337
+# navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "正在合併 {name}"
-# navigator/widgets/manager/manager/encoding.py:639, navigator/widgets/manager/manager/manager.py:527
+# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
 "No encrypted file is tagged or at the cursor" = "沒有標記加密檔案,游標處也沒有"
-# navigator/widgets/manager/manager/erasing.py:113
-"OK to move {n} file to the Trash?" = ["確定將 {n} 個檔案移到垃圾桶嗎？"]
 # navigator/widgets/manager/manager/erasing.py:115
+"OK to move {n} file to the Trash?" = ["確定將 {n} 個檔案移到垃圾桶嗎？"]
+# navigator/widgets/manager/manager/erasing.py:117
 "OK to delete {n} file?" = ["確定刪除 {n} 個檔案嗎？"]
-# navigator/widgets/manager/manager/helpers.py:97
+# navigator/widgets/manager/manager/helpers.py:115
 "Copy {n} file to {target}" = ["將 {n} 個檔案複製到 {target}"]
-# navigator/widgets/manager/manager/helpers.py:238
+# navigator/widgets/manager/manager/helpers.py:256
 "Only on the local disk" = "僅限本機磁碟"
 # navigator/widgets/manager/manager/helpers.py:38
 "T~y~pe" = "類型(~Y~)"
-# navigator/widgets/manager/manager/helpers.py:94
+# navigator/widgets/manager/manager/helpers.py:112
 "Erase {n} file" = ["刪除 {n} 個檔案"]
-# navigator/widgets/manager/manager/helpers.py:96
+# navigator/widgets/manager/manager/helpers.py:114
 "Move {n} file to {target}" = ["將 {n} 個檔案移動到 {target}"]
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
 "Simple" = "簡單"
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29
 "Detailed" = "詳細"
-# navigator/widgets/manager/manager/helpers.py:237
+# navigator/widgets/manager/manager/helpers.py:255
 "Not as root: the command runs as you" = "不以 root 身份: 該命令以您的身份執行"
-# navigator/widgets/manager/manager/helpers.py:274
+# navigator/widgets/manager/manager/helpers.py:292
 "~L~ink" = "連結(~L~)"
-# navigator/widgets/manager/manager/helpers.py:320
+# navigator/widgets/manager/manager/helpers.py:347
 "Needs the desktop's gio or KDE's kioclient command" = "需要桌面的 gio 或 KDE 的 kioclient 命令"
-# navigator/widgets/manager/manager/helpers.py:138
+# navigator/widgets/manager/manager/helpers.py:156
 "Hidden files are not shown" = "不顯示隱藏檔案"
-# navigator/widgets/manager/manager/helpers.py:140
+# navigator/widgets/manager/manager/helpers.py:158
 "The directories below are shown the same way" = "其下的目錄同樣顯示"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~R~emove this folder" = "移除此目錄(~R~)"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~A~dd this folder" = "新增此目錄(~A~)"
-# navigator/widgets/manager/manager/helpers.py:91
+# navigator/widgets/manager/manager/helpers.py:109
 "Copy {name} to {target}" = "將 {name} 複製到 {target}"
-# navigator/widgets/manager/manager/helpers.py:117
+# navigator/widgets/manager/manager/helpers.py:135
 "Erasing the file" = "正在刪除檔案"
-# navigator/widgets/manager/manager/helpers.py:118
+# navigator/widgets/manager/manager/helpers.py:136
 "Erasing the directory" = "正在刪除目錄"
-# navigator/widgets/manager/manager/helpers.py:119
+# navigator/widgets/manager/manager/helpers.py:137
 "Moving to the Trash" = "正在移到垃圾桶"
-# navigator/widgets/manager/manager/helpers.py:120
+# navigator/widgets/manager/manager/helpers.py:138
 "Changing attributes of" = "正在更改屬性:"
-# navigator/widgets/manager/manager/helpers.py:134
+# navigator/widgets/manager/manager/helpers.py:152
 "View mode: {mode}" = "檢視模式：{mode}"
-# navigator/widgets/manager/manager/helpers.py:186
+# navigator/widgets/manager/manager/helpers.py:204
 "Mounted now, not a bookmark" = "目前已掛載，非書籤"
-# navigator/widgets/manager/manager/helpers.py:188
+# navigator/widgets/manager/manager/helpers.py:206
 "Not there now" = "目前不存在"
-# navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/manager/manager/helpers.py:308
 "Not connected" = "未連線"
-# navigator/widgets/manager/manager/helpers.py:88
+# navigator/widgets/manager/manager/helpers.py:106
 "Erase {name}" = "刪除 {name}"
-# navigator/widgets/manager/manager/helpers.py:90
+# navigator/widgets/manager/manager/helpers.py:108
 "Move {name} to {target}" = "將 {name} 移動到 {target}"
-# navigator/widgets/manager/manager/helpers.py:131
+# navigator/widgets/manager/manager/helpers.py:149
 "Sorted by {mode}, reversed" = "按{mode}排序，倒序"
-# navigator/widgets/manager/manager/helpers.py:132
+# navigator/widgets/manager/manager/helpers.py:150
 "Sorted by {mode}" = "按{mode}排序"
-# navigator/widgets/manager/manager/helpers.py:136, navigator/widgets/manager/panel/modes.py:222
+# navigator/widgets/manager/manager/helpers.py:154, navigator/widgets/manager/panel/modes.py:223
 "Only files matching {mask} are shown" = "僅顯示相符 {mask} 的檔案"
-# navigator/widgets/manager/manager/helpers.py:325
+# navigator/widgets/manager/manager/helpers.py:352
 "~E~dit links..." = "編輯連結(~E~)..."
-# navigator/widgets/manager/manager/helpers.py:311
+# navigator/widgets/manager/manager/helpers.py:329, navigator/widgets/manager/manager/helpers.py:338
 "Install {extra}" = "請安裝 {extra}"
-# navigator/widgets/manager/manager/links.py:190
+# navigator/widgets/manager/manager/links.py:201
 "Find hard links" = "尋找硬連結"
-# navigator/widgets/manager/manager/links.py:321
+# navigator/widgets/manager/manager/links.py:332
 "{n} link was left as it was:" = ["{n} 個連結保持原樣:"]
-# navigator/widgets/manager/manager/links.py:203, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
+# navigator/widgets/manager/manager/links.py:214, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
 "Cancel search?" = "取消搜尋？"
-# navigator/widgets/manager/manager/links.py:216, navigator/widgets/manager/manager/links.py:222
+# navigator/widgets/manager/manager/links.py:227, navigator/widgets/manager/manager/links.py:233
 "Links: {name}" = "連結：{name}"
-# navigator/widgets/manager/manager/links.py:221
+# navigator/widgets/manager/manager/links.py:232
 "{found} of {count} names found" = "找到 {found} 個名稱，共 {count} 個"
-# navigator/widgets/manager/manager/links.py:307
+# navigator/widgets/manager/manager/links.py:318
 "a link on the way would lead elsewhere" = "路徑上的連結會指向別處"
 # navigator/widgets/manager/manager/listings.py:113
 "Panelize" = "列入面板"
@@ -5055,7 +5085,7 @@ flag = "TW"
 "Only in a file panel, not beside it" = "僅限檔案面板內，不能在其旁邊"
 # navigator/widgets/manager/manager/manager.py:484
 "No files are tagged, and the cursor is on none" = "沒有已標記的檔案，游標也不在檔案上"
-# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:398
+# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:416
 "The command line holds text: the key edits it" = "命令列中有文字: 此鍵用於編輯它"
 # navigator/widgets/manager/manager/manager.py:486
 "This drive cannot be written to" = "此磁碟機不可寫"
@@ -5081,7 +5111,7 @@ flag = "TW"
 "fzf is not installed, or the shell is not bash or zsh" = "未安裝 fzf，或 shell 不是 bash 或 zsh"
 # navigator/widgets/manager/manager/manager.py:513, navigator/widgets/manager/manager/manager.py:713, navigator/widgets/manager/manager/manager.py:740
 "The cursor is not on a file" = "游標不在檔案上"
-# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:381
+# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:399
 "Neither GIO nor KIO is installed" = "GIO 和 KIO 均未安裝"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "沒有可用於開啟它的圖形桌面"
@@ -5117,7 +5147,7 @@ flag = "TW"
 "The file clipboard is empty" = "檔案剪貼簿為空"
 # navigator/widgets/manager/manager/manager.py:669
 "File Manager Setup's Del erases is off" = "檔案管理器設定中的「Del 刪除」已關閉"
-# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:339
+# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:349
 "The cursor is on no file" = "游標不在任何檔案上"
 # navigator/widgets/manager/manager/manager.py:688
 "Not inside an archive" = "不在壓縮檔內"
@@ -5139,15 +5169,15 @@ flag = "TW"
 "Remembered directories" = "已記住的目錄"
 # navigator/widgets/manager/manager/navigation.py:220
 "~C~lose tree" = "關閉樹(~C~)"
-# navigator/widgets/manager/manager/navigation.py:354
+# navigator/widgets/manager/manager/navigation.py:362
 "Bookmarks" = "書籤"
 # navigator/widgets/manager/manager/navigation.py:131
 "Store this directory\nas bookmark {slot}?" = "將此目錄儲存\n為書籤 {slot}？"
-# navigator/widgets/manager/manager/navigation.py:339
+# navigator/widgets/manager/manager/navigation.py:340
 "A place inside an archive cannot be bookmarked" = "壓縮檔內的位置不能加入書籤"
 # navigator/widgets/manager/manager/navigation.py:178
 "and below" = "及以下"
-# navigator/widgets/manager/manager/navigation.py:357
+# navigator/widgets/manager/manager/navigation.py:365
 "Label" = "標籤"
 # navigator/widgets/manager/manager/navigation.py:186
 "Forget" = "忘記"
@@ -5157,41 +5187,41 @@ flag = "TW"
 "No directory has settings of its own" = "沒有目錄有自己的設定"
 # navigator/widgets/manager/manager/navigation.py:77
 "Directory {place} is not there" = "目錄 {place} 不存在"
-# navigator/widgets/manager/manager/opening.py:448
+# navigator/widgets/manager/manager/opening.py:469
 "~I~nternal editor" = "內建編輯器(~I~)"
-# navigator/widgets/manager/manager/opening.py:543, navigator/widgets/manager/manager/opening.py:592
+# navigator/widgets/manager/manager/opening.py:564, navigator/widgets/manager/manager/opening.py:613
 "No such directory" = "沒有此目錄"
-# navigator/widgets/manager/manager/opening.py:606
+# navigator/widgets/manager/manager/opening.py:627
 "$EDITOR edits a file on another drive only once it is there" = "$EDITOR 只能在檔案複製到本機後編輯其他磁碟機上的檔案"
-# navigator/widgets/manager/manager/opening.py:450
+# navigator/widgets/manager/manager/opening.py:471
 "Choose editor" = "選擇編輯器"
-# navigator/widgets/manager/manager/opening.py:74
+# navigator/widgets/manager/manager/opening.py:76
 "Reading file attributes" = "正在讀取檔案屬性"
-# navigator/widgets/manager/manager/opening.py:349, navigator/widgets/manager/manager/opening.py:279, navigator/widgets/manager/manager/opening.py:297 ...
+# navigator/widgets/manager/manager/opening.py:370, navigator/widgets/manager/manager/opening.py:300, navigator/widgets/manager/manager/opening.py:318 ...
 "Cannot view file" = "無法檢視檔案"
-# navigator/widgets/manager/manager/opening.py:298, navigator/widgets/manager/manager/opening.py:273, navigator/widgets/manager/manager/opening.py:312
+# navigator/widgets/manager/manager/opening.py:319, navigator/widgets/manager/manager/opening.py:294, navigator/widgets/manager/manager/opening.py:333
 "{name}: not a dBase or SQLite file" = "{name}: 不是 dBase 或 SQLite 檔案"
 # navigator/widgets/manager/manager/panel_options.py:97
 "Branch: {path}" = "分支: {path}"
-# navigator/widgets/manager/manager/renaming.py:248
+# navigator/widgets/manager/manager/renaming.py:269, navigator/widgets/manager/manager/renaming.py:240, navigator/widgets/manager/manager/renaming.py:104
 "Rename" = "重新命名"
-# navigator/widgets/manager/manager/renaming.py:100
+# navigator/widgets/manager/manager/renaming.py:112
 "a name cannot hold a /" = "名稱不能包含 /"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "拖曳以調整面板大小"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "檔案管理器 {left},{right}"
-# navigator/widgets/manager/manager/undo_trash.py:300
+# navigator/widgets/manager/manager/undo_trash.py:348
 "Do you wish to empty the Trash?\n{n} item will be erased for good." = ["是否清空垃圾桶？\n{n} 項將被永久刪除。"]
-# navigator/widgets/manager/manager/undo_trash.py:133
+# navigator/widgets/manager/manager/undo_trash.py:161
 "{n} entry changed since the copy, kept:" = ["複製後有 {n} 項已更改,已保留:"]
-# navigator/widgets/manager/manager/undo_trash.py:217
+# navigator/widgets/manager/manager/undo_trash.py:250
 "{name} is not empty any more" = "{name} 已不再為空"
-# navigator/widgets/manager/manager/undo_trash.py:219
+# navigator/widgets/manager/manager/undo_trash.py:252
 "Cannot remove directory {name}: {error}" = "無法刪除目錄 {name}: {error}"
-# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:651
+# navigator/widgets/manager/manager/undo_trash.py:346, navigator/widgets/manager/manager/undo_trash.py:350, navigator/widgets/shell/commands.py:651
 "Empty Trash" = "清空垃圾桶"
-# navigator/widgets/manager/manager/undo_trash.py:298
+# navigator/widgets/manager/manager/undo_trash.py:346
 "The Trash is empty" = "垃圾桶為空"
 # navigator/widgets/manager/panel/drag.py:80
 "{n} selected file" = ["{n} 個選取的檔案"]
@@ -5201,7 +5231,7 @@ flag = "TW"
 "No files selected" = "未選取檔案"
 # navigator/widgets/manager/panel/info_lines.py:59
 "~{n:,}({packed:,})~ byte" = ["~{n:,}({packed:,})~ 位元組"]
-# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1173
+# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1211
 "~{n:,}~ free byte on ~{mount}" = ["可用 ~{n:,}~ 位元組，位於 ~{mount}"]
 # navigator/widgets/manager/panel/info_lines.py:137
 "~Packed:~ {packed} ~Ratio:~ {ratio}" = "~壓縮後:~ {packed} ~壓縮率:~ {ratio}"
@@ -5211,37 +5241,37 @@ flag = "TW"
 "an unknown place" = "未知位置"
 # navigator/widgets/manager/panel/info_lines.py:157, navigator/widgets/manager/panel/info_lines.py:226
 "From {path}, deleted {when}" = "來自 {path}，刪除於 {when}"
-# navigator/widgets/manager/panel/modes.py:213
+# navigator/widgets/manager/panel/modes.py:214
 "A read-only file system: nothing here can be changed" = "唯讀檔案系統: 此處無法更改任何內容"
-# navigator/widgets/manager/panel/modes.py:284
-"The file's name" = "檔案名稱"
-# navigator/widgets/manager/panel/modes.py:285
-"The file's size" = "檔案大小"
-# navigator/widgets/manager/panel/modes.py:286
-"The size packed in the archive" = "在壓縮檔中壓縮後的大小"
-# navigator/widgets/manager/panel/modes.py:287
-"The packed size as a percentage of the original" = "壓縮後大小佔原始大小的百分比"
 # navigator/widgets/manager/panel/modes.py:288
-"Permissions: the owner's, the group's and others'" = "權限: 所有者、群組和其他使用者的"
+"The file's name" = "檔案名稱"
 # navigator/widgets/manager/panel/modes.py:289
-"How many names the file has: its hard links" = "檔案的名稱數：它的硬連結"
+"The file's size" = "檔案大小"
 # navigator/widgets/manager/panel/modes.py:290
-"The owner and group" = "所有者和群組"
+"The size packed in the archive" = "在壓縮檔中壓縮後的大小"
 # navigator/widgets/manager/panel/modes.py:291
+"The packed size as a percentage of the original" = "壓縮後大小佔原始大小的百分比"
+# navigator/widgets/manager/panel/modes.py:292
+"Permissions: the owner's, the group's and others'" = "權限: 所有者、群組和其他使用者的"
+# navigator/widgets/manager/panel/modes.py:293
+"How many names the file has: its hard links" = "檔案的名稱數：它的硬連結"
+# navigator/widgets/manager/panel/modes.py:294
+"The owner and group" = "所有者和群組"
+# navigator/widgets/manager/panel/modes.py:295
 "When the file was last modified" = "檔案的最後修改時間"
-# navigator/widgets/manager/panel/modes.py:216
+# navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "此目錄保留自己的排序、檢視和檔案遮罩"
-# navigator/widgets/manager/panel/modes.py:233
+# navigator/widgets/manager/panel/modes.py:234
 "{n} commit ahead of its upstream" = ["領先上游 {n} 個提交"]
-# navigator/widgets/manager/panel/modes.py:235
+# navigator/widgets/manager/panel/modes.py:236
 "{n} commit behind its upstream" = ["落後上游 {n} 個提交"]
-# navigator/widgets/manager/panel/modes.py:174
+# navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "按一下按{order}排序"
-# navigator/widgets/manager/panel/modes.py:218
+# navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "以為 {path} 及以下記住的設定顯示"
-# navigator/widgets/manager/panel/modes.py:229
+# navigator/widgets/manager/panel/modes.py:230
 "Git work tree, HEAD detached at {commit}" = "Git 工作樹，HEAD 分離於 {commit}"
-# navigator/widgets/manager/panel/modes.py:231
+# navigator/widgets/manager/panel/modes.py:232
 "Git work tree, on {branch}" = "Git 工作樹，位於 {branch}"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "從剪貼簿貼上(~B~)"
@@ -5289,21 +5319,21 @@ flag = "TW"
 "View mode: simple, detailed or list" = "檢視模式: 簡單、詳細或清單"
 # navigator/widgets/manager/panel/option_items.py:57
 "Sort order" = "排序方式"
-# navigator/widgets/manager/panel/painting.py:192
+# navigator/widgets/manager/panel/painting.py:215
 "R/O" = "唯讀"
-# navigator/widgets/manager/panel/painting.py:466
+# navigator/widgets/manager/panel/painting.py:503
 "Reading directory..." = "正在讀取目錄..."
-# navigator/widgets/manager/panel/painting.py:497, navigator/lib/drives/base.py
+# navigator/widgets/manager/panel/painting.py:537, navigator/lib/drives/base.py
 "Packed" = "壓縮後"
-# navigator/widgets/manager/panel/painting.py:498
+# navigator/widgets/manager/panel/painting.py:538
 "%" = "%"
-# navigator/widgets/manager/panel/panel.py:1154
+# navigator/widgets/manager/panel/panel.py:1192
 "Clipboard: ~{n}~ file to move" = ["剪貼簿: ~{n}~ 個檔案待移動"]
-# navigator/widgets/manager/panel/panel.py:1156
+# navigator/widgets/manager/panel/panel.py:1194
 "Clipboard: ~{n}~ file to copy" = ["剪貼簿: ~{n}~ 個檔案待複製"]
-# navigator/widgets/manager/panel/panel.py:1164
+# navigator/widgets/manager/panel/panel.py:1202
 "Total: ~{n:,}~ file with {total}" = ["總計: ~{n:,}~ 個檔案，共 {total}"]
-# navigator/widgets/manager/panel/panel.py:1175
+# navigator/widgets/manager/panel/panel.py:1213
 "~{size}~ free on ~{mount}" = "可用 ~{size}~，位於 ~{mount}"
 # navigator/widgets/manager/panel/quick_search.py:106
 "Search:" = "搜尋:"
@@ -5441,6 +5471,38 @@ flag = "TW"
 "Cannot make {path}: {error}" = "無法建立 {path}：{error}"
 # navigator/widgets/setup/key_bindings_dialog/key_bindings_dialog.py:160
 "{key} is the global key for {command}, which is\nlooked at first. Bind it here anyway?" = "{key} 是 {command} 的全域按鍵，會被\n優先處理。仍要在此繫結？"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:59, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:75
+"No plugins" = "沒有外掛程式"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:76
+"No release of it is for this Navigator, Python or machine." = "沒有適用於此 Navigator、Python 或機器的版本。"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:52
+"(installed: {version})" = "(已安裝: {version})"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:34
+"Removed after a restart" = "重新啟動後刪除"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:36
+"Off after a restart" = "重新啟動後關閉"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:38
+"On after a restart" = "重新啟動後啟用"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:46
+"Not for this Navigator" = "不適用於此 Navigator"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:169
+"{source} comes from no plugin index, and a plugin runs with your rights. Install it?" = "{source} 不是來自任何外掛程式索引，而外掛程式會以您的權限執行。要安裝嗎？"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:77
+"Changes take effect when Navigator restarts." = "變更將在 Navigator 重新啟動後生效。"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:40
+"{version} after a restart" = "重新啟動後為 {version}"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:183
+"Reading the plugin index" = "正在讀取外掛程式索引"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:162, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:170
+"Install plugin" = "安裝外掛程式"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:163
+"~W~heel, zip or https:// address" = "wheel、zip 或 https:// 位址(~W~)"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:198
+"Installing {name}" = "正在安裝 {name}"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:149
+"Also remove its settings, tables and files?" = "同時刪除其設定、資料表和檔案？"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:145
+"Remove {name}?" = "刪除 {name}？"
 # navigator/widgets/setup/savers_page/savers_page.py:33
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "螢幕休息時輪流顯示的螢幕保護；「刪除」移除游標處的一項"
 # navigator/widgets/setup/savers_page/savers_page.py:34
@@ -5497,7 +5559,7 @@ flag = "TW"
 "Open project" = "開啟專案"
 # navigator/widgets/shell/commands.py:168
 "Open recent project" = "開啟最近的專案"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:477, navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
 "Projects" = "專案"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "掛載"
@@ -5549,65 +5611,65 @@ flag = "TW"
 "Screen Rest" = "螢幕休息"
 # navigator/widgets/shell/commands.py:784
 "System Setup" = "系統設定"
-# navigator/widgets/shell/commands.py:825
+# navigator/widgets/shell/commands.py:833
 "File Manager Setup" = "檔案管理器設定"
-# navigator/widgets/shell/commands.py:831
+# navigator/widgets/shell/commands.py:839
 "Information Panel" = "資訊面板"
-# navigator/widgets/shell/commands.py:837
+# navigator/widgets/shell/commands.py:845
 "Column Defaults" = "預設欄"
-# navigator/widgets/shell/commands.py:843
+# navigator/widgets/shell/commands.py:851
 "Highlight Groups" = "標示群組"
-# navigator/widgets/shell/commands.py:849
+# navigator/widgets/shell/commands.py:857
 "Quick Run File" = "快速執行檔案"
-# navigator/widgets/shell/commands.py:855
+# navigator/widgets/shell/commands.py:863
 "Extension File" = "副檔名檔案"
-# navigator/widgets/shell/commands.py:861
-"Highlight File" = "標示檔案"
 # navigator/widgets/shell/commands.py:869
-"Language Servers File" = "語言伺服器檔案"
+"Highlight File" = "標示檔案"
 # navigator/widgets/shell/commands.py:877
+"Language Servers File" = "語言伺服器檔案"
+# navigator/widgets/shell/commands.py:885
 "Macro File" = "巨集檔案"
-# navigator/widgets/shell/commands.py:883
+# navigator/widgets/shell/commands.py:891
 "Viewers" = "檢視器"
-# navigator/widgets/shell/commands.py:889
+# navigator/widgets/shell/commands.py:897
 "Editors" = "編輯器"
-# navigator/widgets/shell/commands.py:907
+# navigator/widgets/shell/commands.py:915
 "Panel Defaults" = "面板預設值"
-# navigator/widgets/shell/commands.py:917
+# navigator/widgets/shell/commands.py:925
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:929
-"Term" = "終端"
 # navigator/widgets/shell/commands.py:937
+"Term" = "終端"
+# navigator/widgets/shell/commands.py:945
 "Docker shell" = "Docker Shell"
-# navigator/widgets/shell/commands.py:944
-"Podman shell" = "Podman Shell"
 # navigator/widgets/shell/commands.py:952
+"Podman shell" = "Podman Shell"
+# navigator/widgets/shell/commands.py:960
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:961
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:968
-"Podman" = "Podman"
-# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
-"Android" = "Android"
 # navigator/widgets/shell/commands.py:987
+"Docker" = "Docker"
+# navigator/widgets/shell/commands.py:994
+"Podman" = "Podman"
+# navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
+"Android" = "Android"
+# navigator/widgets/shell/commands.py:1013
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:996
+# navigator/widgets/shell/commands.py:1022
 "Discon" = "斷線"
-# navigator/widgets/shell/commands.py:1005
+# navigator/widgets/shell/commands.py:1031
 "Unroot" = "結束root"
-# navigator/widgets/shell/commands.py:1014
+# navigator/widgets/shell/commands.py:1040
 "Root" = "root"
-# navigator/widgets/shell/commands.py:1029
+# navigator/widgets/shell/commands.py:1055
 "Comms" = "通訊"
-# navigator/widgets/shell/commands.py:1037
+# navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1046
+# navigator/widgets/shell/commands.py:1072
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1058
+# navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1066
+# navigator/widgets/shell/commands.py:1092
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1077
+# navigator/widgets/shell/commands.py:1103
 "Backgr" = "背景"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "root shell：在關閉 root 權限之前，命令以 root 身份執行"
@@ -5695,7 +5757,7 @@ flag = "TW"
 "It closes after {n} idle minute" = ["閒置 {n} 分鐘後關閉"]
 # navigator/widgets/shell/root_mark.py:60
 "Click, or {menu}, to close it now" = "按一下或 {menu} 可立即關閉"
-# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:544
+# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "關閉 root 權限(~R~)"
 # navigator/widgets/shell/service_list/service_list.py:46
 "Unit" = "單元"
@@ -5775,111 +5837,109 @@ flag = "TW"
 "Not a palette:\n{error}" = "不是調色盤：\n{error}"
 # navigator/widgets/shell/shell/console_keys.py:75
 "Use arrows to move area\nUse Shift-Arrows to change area size\n\nAfter selecting press Enter to place\narea image into the clipboard" = "用方向鍵移動區域\n用 Shift-方向鍵調整區域大小\n\n選好後按 Enter 將區域\n影像放入剪貼簿"
-# navigator/widgets/shell/shell/links.py:471, navigator/widgets/shell/shell/links.py:464
+# navigator/widgets/shell/shell/links.py:485, navigator/widgets/shell/shell/links.py:478
 "Disconnect" = "中斷連線"
-# navigator/widgets/shell/shell/links.py:545
+# navigator/widgets/shell/shell/links.py:559
 "End root access now; the console goes back to your own shell" = "立即結束 root 權限；主控台回到您自己的 shell"
-# navigator/widgets/shell/shell/links.py:227, navigator/widgets/shell/shell/links.py:509
-"{protocol} link" = "{protocol} 連結"
-# navigator/widgets/shell/shell/links.py:462
+# navigator/widgets/shell/shell/links.py:476
 "Close the {protocol} connection to {host}?" = "關閉到 {host} 的 {protocol} 連線？"
-# navigator/widgets/shell/shell/links.py:504
+# navigator/widgets/shell/shell/links.py:518
 "Remote drive {name} is not accessible: {reason}" = "遠端磁碟機 {name} 無法存取: {reason}"
-# navigator/widgets/shell/shell/links.py:260
+# navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "密碼未儲存到金鑰環: {reason}"
-# navigator/widgets/shell/shell/links.py:281
+# navigator/widgets/shell/shell/links.py:295
 "Wrong password for rclone's configuration. Try again:" = "rclone 組態密碼錯誤。請重試："
-# navigator/widgets/shell/shell/links.py:282
+# navigator/widgets/shell/shell/links.py:296
 "Password for rclone's configuration:" = "rclone 組態密碼："
-# navigator/widgets/shell/shell/links.py:293
+# navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "{key} 的密碼短語錯誤。請重試："
-# navigator/widgets/shell/shell/links.py:294
+# navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "{key} 的密碼短語："
-# navigator/widgets/shell/shell/links.py:276
+# navigator/widgets/shell/shell/links.py:290
 "Wrong secret key for {who}. Try again:" = "{who} 的私密金鑰錯誤。請重試："
-# navigator/widgets/shell/shell/links.py:277
+# navigator/widgets/shell/shell/links.py:291
 "Secret key for {who}:" = "{who} 的私密金鑰："
-# navigator/widgets/shell/shell/links.py:252
+# navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "正在透過 {protocol} 連線 {host}"
-# navigator/widgets/shell/shell/links.py:284
+# navigator/widgets/shell/shell/links.py:298
 "Wrong {protocol} password for {who}. Try again:" = "{who} 的 {protocol} 密碼錯誤。請重試："
-# navigator/widgets/shell/shell/links.py:285
+# navigator/widgets/shell/shell/links.py:299
 "{protocol} password for {who}:" = "{who} 的 {protocol} 密碼："
-# navigator/widgets/shell/shell/links.py:577
+# navigator/widgets/shell/shell/links.py:591
 "The console could not be made root's: {reason}" = "無法將主控台切換為 root：{reason}"
 # navigator/widgets/shell/shell/running.py:237
 "Elapsed time: {time}" = "用時：{time}"
 # navigator/widgets/shell/shell/running.py:197
 "No file manager is open to panelize into" = "沒有開啟的檔案管理器可放入清單"
-# navigator/widgets/shell/shell/shell.py:309
+# navigator/widgets/shell/shell/shell.py:319
 "Interface Setup hides the command line" = "介面設定隱藏了命令列"
-# navigator/widgets/shell/shell/shell.py:310
+# navigator/widgets/shell/shell/shell.py:320
 "No file panels are open" = "沒有開啟的檔案面板"
-# navigator/widgets/shell/shell/shell.py:348
+# navigator/widgets/shell/shell/shell.py:358
 "No connection is open" = "沒有開啟的連線"
-# navigator/widgets/shell/shell/shell.py:363
+# navigator/widgets/shell/shell/shell.py:381
 "No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "無法取得 root：系統設定中的 root 權限為「從不提供」，或沒有 sudo 和 pkexec"
-# navigator/widgets/shell/shell/shell.py:413
+# navigator/widgets/shell/shell/shell.py:431
 "A command is still running" = "命令仍在執行"
-# navigator/widgets/shell/shell/shell.py:308
+# navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "只有編輯器才有檢視"
-# navigator/widgets/shell/shell/shell.py:314
+# navigator/widgets/shell/shell/shell.py:324
 "There is no /proc to read processes from" = "沒有可讀取行程的 /proc"
-# navigator/widgets/shell/shell/shell.py:322
+# navigator/widgets/shell/shell/shell.py:332
 "There is no /proc/stat to read the processors from" = "沒有可讀取處理器資訊的 /proc/stat"
-# navigator/widgets/shell/shell/shell.py:357
+# navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "未開啟 root 權限"
-# navigator/widgets/shell/shell/shell.py:362
+# navigator/widgets/shell/shell/shell.py:380
 "Navigator runs as root already" = "Navigator 已經以 root 身份執行"
-# navigator/widgets/shell/shell/shell.py:367
+# navigator/widgets/shell/shell/shell.py:385
 "Nothing is running in the background" = "背景沒有正在執行的操作"
-# navigator/widgets/shell/shell/shell.py:387
+# navigator/widgets/shell/shell/shell.py:405
 "Only in a file panel or the console" = "僅在檔案面板或主控台中可用"
-# navigator/widgets/shell/shell/shell.py:395
+# navigator/widgets/shell/shell/shell.py:413
 "File Manager Setup's Space toggles is off" = "檔案管理器設定的「空格切換」已關閉"
-# navigator/widgets/shell/shell/shell.py:408
+# navigator/widgets/shell/shell/shell.py:426
 "The command line is empty" = "命令列為空"
-# navigator/widgets/shell/shell/shell.py:412
+# navigator/widgets/shell/shell/shell.py:430
 "File Manager Setup's Use arrows is off" = "檔案管理器設定的「使用方向鍵」已關閉"
-# navigator/widgets/shell/shell/shell.py:354
+# navigator/widgets/shell/shell/shell.py:372
 "The {command} command is not installed" = "未安裝 {command} 命令"
-# navigator/widgets/shell/shell/shell.py:419
+# navigator/widgets/shell/shell/shell.py:437
 "The shell cannot complete" = "shell 無法補全"
-# navigator/widgets/shell/shell/shell.py:197
+# navigator/widgets/shell/shell/shell.py:199
 "No desktop has been saved" = "尚未儲存桌面"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "User menu (global)" = "使用者選單（全域）"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "Local menu" = "本機選單"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "User menu (local)" = "使用者選單（本機）"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "Global menu" = "全域選單"
 # navigator/widgets/shell/shell/user_menu.py:111
 "Cannot edit {path}: {error}" = "無法編輯 {path}：{error}"
 # navigator/widgets/shell/shell/user_menu.py:138
 "File {name} not found" = "找不到檔案 {name}"
-# navigator/widgets/shell/shell/user_menu.py:293
+# navigator/widgets/shell/shell/user_menu.py:295
 "Cannot write the menu's script: {error}" = "無法寫入選單指令碼：{error}"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File View History" = "檔案檢視歷史"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File Edit History" = "檔案編輯歷史"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track viewing history" = "記錄檢視歷史"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "記錄編輯歷史"
-# navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/shell/utilities.py:502
 "No project has been opened yet" = "尚未開啟過任何專案"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "View file" = "檢視檔案"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "Edit file" = "編輯檔案"
-# navigator/widgets/shell/shell/utilities.py:415
+# navigator/widgets/shell/shell/utilities.py:443
 "Set the interface option\n\"{option}\" ON first" = "請先開啟介面選項\n「{option}」"
-# navigator/widgets/shell/shell/utilities.py:282
+# navigator/widgets/shell/shell/utilities.py:308
 "Cannot save the key bindings: {error}" = "無法儲存按鍵繫結：{error}"
-# navigator/widgets/shell/shell/utilities.py:387
+# navigator/widgets/shell/shell/utilities.py:415
 "Cannot save the settings: {error}" = "無法儲存設定：{error}"
 # navigator/widgets/shell/terminal_window/terminal_window.py:30
 "exit status {status}" = "結束狀態 {status}"
@@ -6137,21 +6197,21 @@ flag = "TW"
 "{shown} of {lines} lines" = "{shown} / {lines} 行"
 # navigator/widgets/viewer/file_viewer/file_viewer.py:239
 "Lines: {pattern}" = "行: {pattern}"
-# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:438
 "No lines match" = "沒有相符的行"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"Markdown" = "Markdown"
-# navigator/widgets/viewer/file_viewer/markup_view.py:98
+# navigator/widgets/viewer/file_viewer/markup_view.py:100
 "Not a markup file, or too big to render" = "不是標記檔案，或太大無法渲染"
-# navigator/widgets/viewer/file_viewer/markup_view.py:66, navigator/widgets/viewer/file_viewer/markup_view.py:228, navigator/lib/drives/base.py
+# navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "影像"
-# navigator/widgets/viewer/file_viewer/markup_view.py:72
+# navigator/widgets/viewer/file_viewer/markup_view.py:73
 "reST" = "reST"
-# navigator/widgets/viewer/file_viewer/markup_view.py:94
-"This terminal draws no pictures" = "此終端機不能繪製圖片"
+# navigator/widgets/viewer/file_viewer/markup_view.py:75
+"Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
+"This terminal draws no pictures" = "此終端機不能繪製圖片"
+# navigator/widgets/viewer/file_viewer/markup_view.py:98
 "Too big to show as a picture" = "太大，無法顯示為圖片"
-# navigator/widgets/viewer/file_viewer/markup_view.py:227
+# navigator/widgets/viewer/file_viewer/markup_view.py:229
 "{format} {width}×{height}" = "{format} {width}×{height}"
 # navigator/widgets/viewer/file_viewer/painting.py:311, navigator/widgets/viewer/file_viewer/painting.py:300
 "Reading..." = "正在讀取..."
@@ -6161,33 +6221,33 @@ flag = "TW"
 "Byte {hex}, decimal {decimal}, octal {octal}, binary {binary}" = "位元組 {hex}，十進位 {decimal}，八進位 {octal}，二進位 {binary}"
 # navigator/widgets/viewer/file_viewer/painting.py:278
 "Character {char}" = "字元 {char}"
-# navigator/widgets/viewer/file_window/file_window.py:598, navigator/widgets/viewer/viewer_host.py:296
+# navigator/widgets/viewer/file_window/file_window.py:606, navigator/widgets/viewer/viewer_host.py:305
 "Only in the text view" = "僅在文字檢視中可用"
-# navigator/widgets/viewer/file_window/file_window.py:326
+# navigator/widgets/viewer/file_window/file_window.py:334
 "This file has no size to follow" = "此檔案沒有可跟隨的大小"
-# navigator/widgets/viewer/file_window/file_window.py:328
+# navigator/widgets/viewer/file_window/file_window.py:336
 "Not for a copy fetched from elsewhere" = "不適用於從別處取來的副本"
-# navigator/widgets/viewer/file_window/file_window.py:330
+# navigator/widgets/viewer/file_window/file_window.py:338
 "Not while bytes typed over are not stored" = "改寫的位元組尚未儲存時不可用"
-# navigator/widgets/viewer/file_window/file_window.py:332, navigator/widgets/viewer/file_window/file_window.py:622, navigator/widgets/viewer/file_window/file_window.py:617 ...
+# navigator/widgets/viewer/file_window/file_window.py:340, navigator/widgets/viewer/file_window/file_window.py:630, navigator/widgets/viewer/file_window/file_window.py:625 ...
 "Not while the markup is rendered" = "渲染標記時不可用"
-# navigator/widgets/viewer/file_window/file_window.py:600, navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/viewer_host.py:300
+# navigator/widgets/viewer/file_window/file_window.py:608, navigator/widgets/viewer/file_window/file_window.py:628, navigator/widgets/viewer/viewer_host.py:309
 "Not while lines are filtered" = "篩選行時不可用"
 # navigator/widgets/viewer/file_window/file_window.py:85
 "View - {path}" = "檢視 - {path}"
-# navigator/widgets/viewer/file_window/file_window.py:595
+# navigator/widgets/viewer/file_window/file_window.py:603
 "Nothing has been typed over in hex" = "尚未在十六進位檢視中改寫任何內容"
-# navigator/widgets/viewer/file_window/file_window.py:611
+# navigator/widgets/viewer/file_window/file_window.py:619
 "Not for a file read across a network" = "不適用於透過網路讀取的檔案"
-# navigator/widgets/viewer/file_window/file_window.py:612, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
+# navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
 "Nothing is open" = "沒有開啟任何內容"
 # navigator/widgets/viewer/file_window/file_window.py:229
 "Information was modified. Save changes?" = "資訊已修改。儲存更改嗎?"
-# navigator/widgets/viewer/file_window/file_window.py:267, navigator/widgets/viewer/file_window/file_window.py:279
+# navigator/widgets/viewer/file_window/file_window.py:274, navigator/widgets/viewer/file_window/file_window.py:286
 "Could not write to file {path}: {error}" = "無法寫入檔案 {path}: {error}"
-# navigator/widgets/viewer/file_window/file_window.py:508
+# navigator/widgets/viewer/file_window/file_window.py:516
 "Not a tree" = "不是樹"
-# navigator/widgets/viewer/file_window/file_window.py:274
+# navigator/widgets/viewer/file_window/file_window.py:281
 "{path} has changed since it was opened. Nothing was written." = "{path} 自開啟以來已被更改。未寫入任何內容。"
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.py:41
 "Not a regular expression: {error}" = "不是正規表示式: {error}"
@@ -6199,7 +6259,7 @@ flag = "TW"
 "Nothing is under the cursor" = "游標處沒有內容"
 # navigator/widgets/viewer/struct_window/struct_window.py:56
 "{format} View - {path}" = "{format} 檢視 - {path}"
-# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:306
+# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:315
 "Nothing has been searched for yet" = "尚未搜尋過"
 # navigator/widgets/viewer/struct_window/struct_window.py:210
 "Line {line}, column {column}: {message}" = "第 {line} 行，第 {column} 欄: {message}"
@@ -6207,7 +6267,7 @@ flag = "TW"
 "Too many nodes to open at once: open the branches one by one" = "節點太多，無法一次展開：請逐個展開分支"
 # navigator/widgets/viewer/struct_window/struct_window.py:190
 "Too big to show as a tree: more than {size} MiB" = "太大，無法顯示為樹: 超過 {size} MiB"
-# navigator/widgets/viewer/viewer_host.py:298
+# navigator/widgets/viewer/viewer_host.py:307
 "Only in the hex and dump views" = "僅在十六進位和傾印檢視中可用"
 # navigator/widgets/viewer/viewer_host.py:122
 "Save the file translated\nfrom {encoding} to UTF-8?" = "將檔案從 {encoding}\n轉換為 UTF-8 後儲存?"

@@ -59,7 +59,7 @@ flag = "KE"
 "~U~RI" = "~U~RI"
 # navigator/widgets/drives/link_manager/link_manager.nml:146
 "ssh opt~i~ons" = "~C~haguo za ssh"
-# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards..." = "Us~a~mbazaji..."
 # navigator/widgets/drives/link_manager/link_manager.nml:168
 "Copy ~k~ey..." = "~N~akili ufunguo..."
@@ -131,7 +131,7 @@ flag = "KE"
 "Save ~a~s..." = "Hifadhi ~k~ama..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "Hifadhi ~z~ote..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:593
 "New ~v~iew" = "M~w~onekano mpya"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "Fungua dirisha jingine kwenye maandishi haya"
@@ -391,15 +391,15 @@ flag = "KE"
 "Auto~i~ndent" = "~U~jongezaji otomatiki"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
 "~A~uto wrap" = "~K~unja otomatiki"
-# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~J~ustify on wrap" = "~P~angilia unapokunja"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
 "Widen a wrapped line to the margin" = "Panua mstari uliokunjwa hadi kwenye pambizo"
-# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~V~ertical blocks" = "~V~ipande vya wima"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
 "Mark column blocks instead of line ones" = "Chagua vipande vya safu wima badala ya vya mistari"
-# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Opti~m~al fill" = "~J~aza kwa ufanisi"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
 "Write blanks as tabs where they reach a tab stop" = "Andika nafasi kama vichupo pale zinapofikia kituo cha kichupo"
@@ -413,7 +413,7 @@ flag = "KE"
 "Show long lines wrapped at the edge, the text unchanged" = "Onyesha mistari mirefu ikiwa imekunjwa ukingoni, maandishi bila kubadilika"
 # navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "~O~nyesho lililogawanywa"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
 "Show a Markdown or HTML text rendered beside itself" = "Onyesha maandishi ya Markdown au HTML yakiwa yametolewa kando yake"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "Namba ~z~a mistari"
@@ -477,9 +477,9 @@ flag = "KE"
 "~L~ine number" = "~N~amba mstari"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:13
 "Format Margins" = "Pambizo za umbizo"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:70
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:72
 "~L~eft margin" = "Ku~s~hoto"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:82
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:84
 "~R~ight margin" = "Ku~l~ia"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:40
 "~P~aragraph" = "~A~ya"
@@ -571,7 +571,7 @@ flag = "KE"
 "File system flags, such as immutable and append-only" = "Bendera za mfumo wa faili, kama zisizobadilika na za kuongeza tu"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:77
 "Mode" = "Hali"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:35 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:43 ...
 "O~w~ner" = "~M~miliki"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:100
 "Others" = "Wengine"
@@ -591,11 +591,11 @@ flag = "KE"
 "In a directory, only a file's owner may delete or rename it" = "Katika folda, mmiliki wa faili pekee ndiye anayeweza kuifuta au kuibadilisha jina"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:125
 "~O~ctal" = "~O~ktali"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:124
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:135
 "~U~ser" = "Mt~u~miaji"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:154, navigator/widgets/setup/colors_dialog/colors_dialog.nml:30
 "~G~roup" = "~K~ikundi"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:35
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:43
 "~D~ate" = "~T~arehe"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:179, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/setup/country_page/country_page.nml:49 ...
 "~T~ime" = "~S~aa"
@@ -737,7 +737,7 @@ flag = "KE"
 "C~R~ (classic Mac)" = "C~R~ (Mac ya zamani)"
 # navigator/widgets/file_ops/convert_text_dialog/convert_text_dialog.nml:68
 "Keep file ~t~imes" = "Bakiza ~n~yakati za faili"
-# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:421
+# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:452
 "Rename/move" = "Badilisha jina/hamisha"
 # navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:69
 "~O~verwrite all existing files" = "~A~ndika juu ya faili zote zilizopo"
@@ -767,7 +767,7 @@ flag = "KE"
 "Delete the originals once copied: a move" = "Futa asili baada ya kunakiliwa: kuhamisha"
 # navigator/widgets/file_ops/count_progress/count_progress.nml:15
 "Counting directory length" = "Inahesabu ukubwa wa folda"
-# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:299 ...
+# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:314 ...
 "Delete" = "Futa"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:28
 "Do you wish to move to the Trash" = "Je, unataka kuhamisha kwenye Pipa la taka"
@@ -777,7 +777,7 @@ flag = "KE"
 "~R~ecursive delete" = "~F~uta kwa ndani"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:48
 "Delete directories with everything in them" = "Futa folda pamoja na kila kitu kilichomo"
-# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/erasing.py:161
+# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Futa"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
 "Encrypt Files" = "Simba faili kwa fiche"
@@ -789,7 +789,7 @@ flag = "KE"
 "ag~e~" = "ag~e~"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
 "Encrypt ~t~o" = "Simba ~k~wenda"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:669
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
 "~P~assphrase" = "Kau~l~isiri"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
 "~R~ecipients' keys" = "~F~unguo za wapokeaji"
@@ -823,7 +823,7 @@ flag = "KE"
 "Make the archive's directories; off, every file goes straight into the target" = "Unda folda za jalada; ikizimwa, kila faili huenda moja kwa moja kwenye lengo"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:60
 "Check the archive for errors, writing nothing" = "Kagua jalada kwa hitilafu, bila kuandika chochote"
-# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21
+# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21, navigator/widgets/manager/manager/links.py:87
 "Create link" = "Unda kiungo"
 # navigator/widgets/file_ops/link_dialog/link_dialog.nml:63, navigator/widgets/manager/advanced_search_dialog/advanced_search_dialog.nml:76
 "S~y~mbolic link" = "Kiu~n~go ishara"
@@ -839,7 +839,7 @@ flag = "KE"
 "Point the link at a path relative to it, so the two can be moved together" = "Elekeza kiungo kwenye njia inayohusiana nacho, ili viwili vihamishwe pamoja"
 # navigator/widgets/file_ops/link_target_dialog/link_target_dialog.nml:15
 "Edit link target" = "Hariri lengo la kiungo"
-# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20
+# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20, navigator/widgets/file_ops/make_directory.py:110
 "Make directory" = "Unda folda"
 # navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:37
 "~D~irectory name" = "~J~ina la folda"
@@ -893,7 +893,7 @@ flag = "KE"
 "Give this answer for every file that is already there" = "Toa jibu hili kwa kila faili ambayo tayari ipo"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "~A~ndika juu"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:783, navigator/widgets/manager/manager/encoding.py:554 ...
 "A~p~pend" = "~O~ngeza"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "~P~a jina"
@@ -1053,11 +1053,11 @@ flag = "KE"
 "~L~abel" = "~L~ebo"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "Usanidi wa safu wima"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156 ...
 "Show" = "Tazama"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "~U~kubwa"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:34, navigator/widgets/manager/manager/helpers.py:38
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:42, navigator/widgets/manager/manager/helpers.py:38
 "~A~ttributes" = "~S~ifa"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38
 "L~i~nks" = "~V~iungo"
@@ -1471,7 +1471,7 @@ flag = "KE"
 "R~e~verse" = "~G~euza"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:25
 "~D~isk Drive" = "~H~ifadhi"
-# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:500
+# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:540
 "Links" = "Viungo"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:69 ...
 "Owner" = "Mmiliki"
@@ -1607,55 +1607,57 @@ flag = "KE"
 "Memory for ~N~avigator" = "Kum~b~ukumbu ya Navigator"
 # navigator/widgets/setup/drive_info_page/drive_info_page.nml:33
 "~I~nformation file" = "~F~aili ya taarifa"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:34
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:36
 "Editor options" = "Kihariri"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~C~reate backup files" = "Unda faili za nakala ~r~udufu"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~B~ackspace unindents" = "~B~ackspace hupunguza ujongezaji"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Au~t~oBrackets" = "~M~abano otomatiki"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~A~uto indent" = "Ujongezaji ~o~tomatiki"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "A~u~towrap" = "~K~unja otomatiki"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~H~ighlight line" = "An~g~azia mstari"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "H~i~ghlight column" = "Anga~z~ia safu wima"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~P~ersistent blocks" = "V~i~pande vya kudumu"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~O~verwrite blocks" = "Andika juu ~y~a vipande"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Lock ~f~ile" = "~F~unga faili"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Tab ~k~ey inserts tabs" = "~T~ab huingiza vichupo"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Namba za mistari"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
+"Language server" = "Seva ya lugha"
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Ukanda ~w~a chaguo"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:52
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
 "Viewer options" = "Kitazamaji"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "He~x~ mode" = "Hali ya ~h~ex"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
 "~W~rap lines" = "Ku~n~ja mistari"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "Optio~n~ strip" = "Ukanda wa ~c~haguo"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:94
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:96
 "Para~g~raph" = "~A~ya"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:106
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:108
 "Tab si~z~e" = "~U~kubwa kichupo"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:117
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:119
 "Line ~d~ivisor (editor)" = "Kit~e~nganishi mistari"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "LF" = "LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR+LF" = "CR+LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR" = "CR"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:138
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:140
 "Fallback ~e~ncoding" = "Usimbaji mba~d~ala"
 # navigator/widgets/setup/fm_defaults_page/fm_defaults_page.nml:78
 "Left panel in new Manager will be..." = "Paneli ya kushoto ya Meneja mpya:"
@@ -1721,7 +1723,7 @@ flag = "KE"
 "Conte~x~t menu" = "Me~n~yu ya muktadha"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:106
 "Se~l~ect files" = "~C~hagua faili"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158
+# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:47
 "Off" = "Zima"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125
 "Marked directories" = "Folda zilizowekwa alama"
@@ -1823,6 +1825,30 @@ flag = "KE"
 "~P~review palette" = "~O~nyesho la paleti"
 # navigator/widgets/setup/palette_file_dialog/palette_file_dialog.nml:25
 "Paint the palette under the cursor in the box beside the list" = "Chora paleti iliyo chini ya kishale kwenye kisanduku kando ya orodha"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:15
+"Plugin catalogue" = "Katalogi ya programu-jalizi"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:26
+"~F~ind" = "~T~afuta"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:66
+"~I~nstall" = "~S~akinisha"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:15, navigator/lib/help/pages.py:109, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:118 ...
+"Plugins" = "Programu-jalizi"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:29
+"~P~lugins" = "~P~rogramu-jalizi"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~E~nable" = "~W~ezesha"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~D~isable" = "~Z~ima"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:69
+"~R~emove..." = "~O~ndoa..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:78
+"~I~nstall..." = "~S~akinisha..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:87
+"Ca~t~alogue..." = "~K~atalogi..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:96
+"~S~ettings..." = "~M~ipangilio..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:105
+"Restart ~n~ow" = "~A~nzisha upya"
 # navigator/widgets/setup/savers_page/savers_page.nml:30
 "~S~elected savers" = "~V~ilivyochaguliwa"
 # navigator/widgets/setup/savers_page/savers_page.nml:45
@@ -1843,7 +1869,7 @@ flag = "KE"
 "1~0~ minutes" = "Dakika 1~0~"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "~T~umia kipanya kukiita"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1551, navigator/widgets/shell/commands.py:778
 "Settings" = "Mipangilio"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Kihariri na kitazamaji cha ndani, ubao wa kunakili, faili za muda, hitilafu na ufikiaji wa root"
@@ -1863,13 +1889,13 @@ flag = "KE"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "Faili zipi F3 huonyesha zikiwa zimetolewa: kama ukurasa, picha, jedwali, mti au hifadhidata"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Jinsi paneli za faili zinavyotenda na kuonekana"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:525
 "What the information panel (Ctrl+L) shows" = "Kile paneli ya taarifa (Ctrl+L) huonyesha"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:528
 "How a new file manager's panels start" = "Jinsi paneli za kidhibiti faili kipya zinavyoanza"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Safu wima ambazo paneli huonyesha kwenye diski, katika orodha ya Find: na katika jalada"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:534
 "Which files the panels show in which colour" = "Faili zipi paneli huonyesha kwa rangi ipi"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Miunganisho ya mbali: keep-alive, muda wa kusubiri, viungo visivyotumika na faili zilizobadilika"
@@ -1881,13 +1907,13 @@ flag = "KE"
 "Startup" = "Kuanza"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:796
 "Interface" = "Kiolesura"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:810
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:818
 "Confirmations" = "Uthibitisho"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:88
 "Savers" = "Vihifadhi skrini"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:664
 "Country" = "Nchi"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:816
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:824
 "Editor/Viewer" = "Kihariri/Kitazamaji"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:97
 "Viewer types" = "Aina za kitazamaji"
@@ -2185,7 +2211,7 @@ flag = "KE"
 "Navigator?" = "Navigator?"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "Toka bila kuuliza kuanzia sasa (Chaguo > Uthibitisho)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542 ...
 "~O~pen" = "~F~ungua"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "Kuhusu, kihifadhi skrini, SmartPad, Pipa la taka na mchezo"
@@ -2261,7 +2287,7 @@ flag = "KE"
 "Pro~j~ects" = "~M~iradi"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Fungua folda kama mradi: mti wake, na faili zake katika vichupo"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "~O~rodha..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Miradi iliyofunguliwa awali, mipya kwanza"
@@ -2423,7 +2449,7 @@ flag = "KE"
 "Directory ~s~izes" = "~U~kubwa wa folda"
 # navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "Kinachochukua nafasi chini ya folda ya paneli, kikubwa zaidi kwanza"
-# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~P~ipa la taka"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "Mwaga Pipa ~l~a taka"
@@ -2499,9 +2525,9 @@ flag = "KE"
 "~D~isconnect" = "T~e~nganisha"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "Funga muunganisho; paneli zake hurudi kwenye diski"
-# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:561
 "Elevate ~r~oot access" = "Pandisha ufikiaji wa ~r~oot"
-# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:562
 "Open root access now: the console's shell and a step refused permission run as root" = "Fungua ufikiaji wa root sasa: ganda la koni na hatua iliyonyimwa ruhusa huendeshwa kama root"
 # navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "~V~iungo vilivyohifadhiwa..."
@@ -2556,126 +2582,130 @@ flag = "KE"
 # navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "Kila ukurasa wa usanidi katika kisanduku kimoja, nyuma ya vichupo"
 # navigator/widgets/shell/main_menu/main_menu.nml:491
-"~C~onfiguration" = "~U~sanidi"
+"~P~lugins..." = "~D~hibiti programu-jalizi..."
 # navigator/widgets/shell/main_menu/main_menu.nml:493
-"S~y~stem Setup..." = "Usanidi wa ~m~fumo..."
+"Enable, disable, install and remove plugins" = "Wezesha, zima, sakinisha na ondoa programu-jalizi"
 # navigator/widgets/shell/main_menu/main_menu.nml:495
-"~S~tartup..." = "~K~uanza..."
+"~C~onfiguration" = "~U~sanidi"
 # navigator/widgets/shell/main_menu/main_menu.nml:497
-"~I~nterface..." = "K~i~olesura..."
+"S~y~stem Setup..." = "Usanidi wa ~m~fumo..."
 # navigator/widgets/shell/main_menu/main_menu.nml:499
+"~S~tartup..." = "~K~uanza..."
+# navigator/widgets/shell/main_menu/main_menu.nml:501
+"~I~nterface..." = "K~i~olesura..."
+# navigator/widgets/shell/main_menu/main_menu.nml:503
 "~C~onfirmations..." = "~U~thibitisho..."
-# navigator/widgets/shell/main_menu/main_menu.nml:502
-"Screen sa~v~ers..." = "~V~ihifadhi skrini..."
-# navigator/widgets/shell/main_menu/main_menu.nml:504
-"C~o~untry support..." = "Usaidizi wa ~n~chi..."
 # navigator/widgets/shell/main_menu/main_menu.nml:506
-"Comm~u~nications..." = "M~a~wasiliano..."
+"Screen sa~v~ers..." = "~V~ihifadhi skrini..."
 # navigator/widgets/shell/main_menu/main_menu.nml:508
-"Settings for remote connections" = "Mipangilio ya miunganisho ya mbali"
+"C~o~untry support..." = "Usaidizi wa ~n~chi..."
 # navigator/widgets/shell/main_menu/main_menu.nml:510
+"Comm~u~nications..." = "M~a~wasiliano..."
+# navigator/widgets/shell/main_menu/main_menu.nml:512
+"Settings for remote connections" = "Mipangilio ya miunganisho ya mbali"
+# navigator/widgets/shell/main_menu/main_menu.nml:514
 "~E~ditor/Viewer..." = "Ki~h~ariri/Kitazamaji..."
-# navigator/widgets/shell/main_menu/main_menu.nml:513
-"~K~ey bindings..." = "Njia ~z~a mkato..."
-# navigator/widgets/shell/main_menu/main_menu.nml:515
-"~F~ile Manager" = "~K~idhibiti faili"
 # navigator/widgets/shell/main_menu/main_menu.nml:517
-"~S~etup..." = "~U~sanidi..."
+"~K~ey bindings..." = "Njia ~z~a mkato..."
 # navigator/widgets/shell/main_menu/main_menu.nml:519
+"~F~ile Manager" = "~K~idhibiti faili"
+# navigator/widgets/shell/main_menu/main_menu.nml:521
+"~S~etup..." = "~U~sanidi..."
+# navigator/widgets/shell/main_menu/main_menu.nml:523
 "~I~nformation panel..." = "~P~aneli ya taarifa..."
-# navigator/widgets/shell/main_menu/main_menu.nml:522
+# navigator/widgets/shell/main_menu/main_menu.nml:526
 "New Manager ~d~efaults..." = "~C~haguo-msingi za kidhibiti kipya..."
-# navigator/widgets/shell/main_menu/main_menu.nml:525
+# navigator/widgets/shell/main_menu/main_menu.nml:529
 "~C~olumn defaults..." = "Chaguo-msingi za ~s~afu wima..."
-# navigator/widgets/shell/main_menu/main_menu.nml:527
-"The columns a new panel shows" = "Safu wima ambazo paneli mpya huonyesha"
-# navigator/widgets/shell/main_menu/main_menu.nml:528
-"~H~ighlight groups..." = "~V~ikundi vya uangaziaji..."
 # navigator/widgets/shell/main_menu/main_menu.nml:531
-"A~r~chives" = "Maja~l~ada"
-# navigator/widgets/shell/main_menu/main_menu.nml:533
-"Current archiver..." = "Programu ya jalada ya sasa..."
+"The columns a new panel shows" = "Safu wima ambazo paneli mpya huonyesha"
+# navigator/widgets/shell/main_menu/main_menu.nml:532
+"~H~ighlight groups..." = "~V~ikundi vya uangaziaji..."
 # navigator/widgets/shell/main_menu/main_menu.nml:535
-"~Q~uick run file edit..." = "Hariri faili ~y~a uendeshaji wa haraka..."
+"A~r~chives" = "Maja~l~ada"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Hariri quickrun.ini: amri ambazo Ctrl+Shift+F1 hadi F10 huendesha"
-# navigator/widgets/shell/main_menu/main_menu.nml:538
-"E~x~tension file edit..." = "Hariri faili ya vie~n~delezi..."
-# navigator/widgets/shell/main_menu/main_menu.nml:540
-"Edit extensions.ini: what Enter runs for each kind of file" = "Hariri extensions.ini: kile Enter huendesha kwa kila aina ya faili"
+"Current archiver..." = "Programu ya jalada ya sasa..."
+# navigator/widgets/shell/main_menu/main_menu.nml:539
+"~Q~uick run file edit..." = "Hariri faili ~y~a uendeshaji wa haraka..."
 # navigator/widgets/shell/main_menu/main_menu.nml:541
-"~H~ighlight file edit..." = "Har~i~ri faili ya uangaziaji..."
-# navigator/widgets/shell/main_menu/main_menu.nml:543
-"Edit highlight.ini: which syntax colours which file" = "Hariri highlight.ini: sintaksia ipi hupaka rangi faili ipi"
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Hariri quickrun.ini: amri ambazo Ctrl+Shift+F1 hadi F10 huendesha"
+# navigator/widgets/shell/main_menu/main_menu.nml:542
+"E~x~tension file edit..." = "Hariri faili ya vie~n~delezi..."
 # navigator/widgets/shell/main_menu/main_menu.nml:544
-"Macro file e~d~it..." = "Hariri faili ya makr~o~..."
-# navigator/widgets/shell/main_menu/main_menu.nml:546
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Hariri macros.ini: makro za kihariri, zinazotolewa na Ctrl+J 0"
+"Edit extensions.ini: what Enter runs for each kind of file" = "Hariri extensions.ini: kile Enter huendesha kwa kila aina ya faili"
+# navigator/widgets/shell/main_menu/main_menu.nml:545
+"~H~ighlight file edit..." = "Har~i~ri faili ya uangaziaji..."
+# navigator/widgets/shell/main_menu/main_menu.nml:547
+"Edit highlight.ini: which syntax colours which file" = "Hariri highlight.ini: sintaksia ipi hupaka rangi faili ipi"
 # navigator/widgets/shell/main_menu/main_menu.nml:548
-"Lang~u~age servers file edit..." = "Hariri faili ya ~s~eva za lugha..."
+"Macro file e~d~it..." = "Hariri faili ya makr~o~..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Edit lsp.ini: which language server the editor uses for which file" = "Hariri lsp.ini: seva ipi ya lugha kihariri hutumia kwa faili ipi"
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"~G~lobal menu definition..." = "Ufafanuzi wa menyu ya ~j~umla..."
-# navigator/widgets/shell/main_menu/main_menu.nml:553
-"Edit the F2 user menu used everywhere" = "Hariri menyu ya mtumiaji ya F2 inayotumika kila mahali"
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Hariri macros.ini: makro za kihariri, zinazotolewa na Ctrl+J 0"
+# navigator/widgets/shell/main_menu/main_menu.nml:552
+"Lang~u~age servers file edit..." = "Hariri faili ya ~s~eva za lugha..."
 # navigator/widgets/shell/main_menu/main_menu.nml:554
-"Local ~m~enu definition..." = "Ufafanuzi wa menyu ya ~e~neo..."
-# navigator/widgets/shell/main_menu/main_menu.nml:556
-"Edit this directory's own F2 user menu" = "Hariri menyu ya mtumiaji ya F2 ya folda hii yenyewe"
+"Edit lsp.ini: which language server the editor uses for which file" = "Hariri lsp.ini: seva ipi ya lugha kihariri hutumia kwa faili ipi"
+# navigator/widgets/shell/main_menu/main_menu.nml:555
+"~G~lobal menu definition..." = "Ufafanuzi wa menyu ya ~j~umla..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
-"~V~iewers..." = "Vi~t~azamaji..."
-# navigator/widgets/shell/main_menu/main_menu.nml:559
-"Edit viewers.ini: the external viewer for each kind of file" = "Hariri viewers.ini: kitazamaji cha nje kwa kila aina ya faili"
+"Edit the F2 user menu used everywhere" = "Hariri menyu ya mtumiaji ya F2 inayotumika kila mahali"
+# navigator/widgets/shell/main_menu/main_menu.nml:558
+"Local ~m~enu definition..." = "Ufafanuzi wa menyu ya ~e~neo..."
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~E~ditors..." = "~V~ihariri..."
-# navigator/widgets/shell/main_menu/main_menu.nml:562
-"Edit editors.ini: the external editor for each kind of file" = "Hariri editors.ini: kihariri cha nje kwa kila aina ya faili"
+"Edit this directory's own F2 user menu" = "Hariri menyu ya mtumiaji ya F2 ya folda hii yenyewe"
+# navigator/widgets/shell/main_menu/main_menu.nml:561
+"~V~iewers..." = "Vi~t~azamaji..."
+# navigator/widgets/shell/main_menu/main_menu.nml:563
+"Edit viewers.ini: the external viewer for each kind of file" = "Hariri viewers.ini: kitazamaji cha nje kwa kila aina ya faili"
 # navigator/widgets/shell/main_menu/main_menu.nml:564
-"~S~ave desktop" = "~H~ifadhi eneo-kazi"
+"~E~ditors..." = "~V~ihariri..."
 # navigator/widgets/shell/main_menu/main_menu.nml:566
+"Edit editors.ini: the external editor for each kind of file" = "Hariri editors.ini: kihariri cha nje kwa kila aina ya faili"
+# navigator/widgets/shell/main_menu/main_menu.nml:568
+"~S~ave desktop" = "~H~ifadhi eneo-kazi"
+# navigator/widgets/shell/main_menu/main_menu.nml:570
 "Keep the open windows, to have them back later" = "Weka madirisha yaliyo wazi, ili kuyapata tena baadaye"
-# navigator/widgets/shell/main_menu/main_menu.nml:567
-"~L~oad desktop" = "~P~akia eneo-kazi"
-# navigator/widgets/shell/main_menu/main_menu.nml:569
-"Replace these windows with the ones last saved" = "Badilisha madirisha haya kwa yale yaliyohifadhiwa mwisho"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"C~o~lors..." = "~R~angi..."
+"~L~oad desktop" = "~P~akia eneo-kazi"
 # navigator/widgets/shell/main_menu/main_menu.nml:573
-"S~t~ore palette" = "Hi~f~adhi paleti"
+"Replace these windows with the ones last saved" = "Badilisha madirisha haya kwa yale yaliyohifadhiwa mwisho"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"Save the colours as a theme of your own" = "Hifadhi rangi kama mandhari yako mwenyewe"
-# navigator/widgets/shell/main_menu/main_menu.nml:576
-"Lo~a~d palette" = "P~a~kia paleti"
-# navigator/widgets/shell/main_menu/main_menu.nml:578
-"Use colours saved in a file" = "Tumia rangi zilizohifadhiwa katika faili"
+"C~o~lors..." = "~R~angi..."
+# navigator/widgets/shell/main_menu/main_menu.nml:577
+"S~t~ore palette" = "Hi~f~adhi paleti"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
-"~W~indow" = "D~i~risha"
+"Save the colours as a theme of your own" = "Hifadhi rangi kama mandhari yako mwenyewe"
+# navigator/widgets/shell/main_menu/main_menu.nml:580
+"Lo~a~d palette" = "P~a~kia paleti"
 # navigator/widgets/shell/main_menu/main_menu.nml:582
-"Arrange, switch between and close windows" = "Panga, badili kati ya na funga madirisha"
+"Use colours saved in a file" = "Tumia rangi zilizohifadhiwa katika faili"
 # navigator/widgets/shell/main_menu/main_menu.nml:583
+"~W~indow" = "D~i~risha"
+# navigator/widgets/shell/main_menu/main_menu.nml:586
+"Arrange, switch between and close windows" = "Panga, badili kati ya na funga madirisha"
+# navigator/widgets/shell/main_menu/main_menu.nml:587
 "~T~ile" = "~V~igae"
-# navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/shell/main_menu/main_menu.nml:589
 "C~a~scade" = "~M~poromoko"
-# navigator/widgets/shell/main_menu/main_menu.nml:591
-"Open another window on this editor's text" = "Fungua dirisha lingine kwenye maandishi ya kihariri hiki"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Cl~o~se all" = "~F~unga yote"
 # navigator/widgets/shell/main_menu/main_menu.nml:595
+"Open another window on this editor's text" = "Fungua dirisha lingine kwenye maandishi ya kihariri hiki"
+# navigator/widgets/shell/main_menu/main_menu.nml:596
+"Cl~o~se all" = "~F~unga yote"
+# navigator/widgets/shell/main_menu/main_menu.nml:599
 "~S~ize/Move" = "~U~kubwa/Hamisha"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:601
 "Move and size the window with the keyboard" = "Hamisha na badilisha ukubwa wa dirisha kwa kibodi"
-# navigator/widgets/shell/main_menu/main_menu.nml:598
-"~Z~oom" = "~K~uza"
-# navigator/widgets/shell/main_menu/main_menu.nml:600
-"~N~ext" = "~I~nayofuata"
 # navigator/widgets/shell/main_menu/main_menu.nml:602
+"~Z~oom" = "~K~uza"
+# navigator/widgets/shell/main_menu/main_menu.nml:604
+"~N~ext" = "~I~nayofuata"
+# navigator/widgets/shell/main_menu/main_menu.nml:606
 "~P~revious" = "Iliyota~n~gulia"
-# navigator/widgets/shell/main_menu/main_menu.nml:609
-"All the windows, to switch to one or close it" = "Madirisha yote, ili kubadili kwenda moja au kulifunga"
-# navigator/widgets/shell/main_menu/main_menu.nml:611
-"~B~ackground operation..." = "Operesheni ya ~c~hinichini..."
 # navigator/widgets/shell/main_menu/main_menu.nml:613
+"All the windows, to switch to one or close it" = "Madirisha yote, ili kubadili kwenda moja au kulifunga"
+# navigator/widgets/shell/main_menu/main_menu.nml:615
+"~B~ackground operation..." = "Operesheni ya ~c~hinichini..."
+# navigator/widgets/shell/main_menu/main_menu.nml:617
 "Bring back the progress box of a copy or an erase running in the background" = "Rudisha kisanduku cha maendeleo cha unakili au ufutaji unaoendeshwa chinichini"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Vigezo vya menyu"
@@ -2993,7 +3023,7 @@ flag = "KE"
 "Encod~i~ng..." = "~U~simbaji..."
 # navigator/widgets/viewer/file_window/file_window.nml:247
 "The code page the file is read in" = "Ukurasa wa msimbo ambao faili husomwa nao"
-# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:438
 "Filter lines" = "Chuja mistari"
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:21
 "~S~how lines containing" = "~O~nyesha mistari yenye"
@@ -3055,27 +3085,27 @@ flag = "KE"
 "~F~irst row is a header" = "~S~afu ya kwanza ni kichwa"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~k~si"
-# navigator/__main__.py:758
+# navigator/__main__.py:826
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Ubao wa kunakili wa eneo-kazi haukuweza kusomwa, kwa hiyo Navigator ilibandika nakala yake ya mwisho. Sakinisha xclip au xsel (X11), au wl-clipboard (Wayland), ili kushiriki ubao wa kunakili na programu nyingine."
-# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:614, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:311
 "A program in the console has the keys" = "Programu katika koni ina vitufe"
-# navigator/__main__.py:562
+# navigator/__main__.py:616
 "The console is over the windows: Alt-X is the program's" = "Koni iko juu ya madirisha: Alt-X ni ya programu"
-# navigator/__main__.py:674
+# navigator/__main__.py:741
 "{n} operation is running in the background. Stop it and quit?" = ["Operesheni {n} inaendeshwa chinichini. Isimamishe na utoke?", "Operesheni {n} zinaendeshwa chinichini. Zisimamishe na utoke?"]
-# navigator/__main__.py:220
+# navigator/__main__.py:253
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "Ndani ya tmux Navigator haiwezi kuzima ushughulikiaji wa maandishi ya kulia-kwenda-kushoto wa kituo chenyewe. Kiebrania au Kiarabu kikisomeka kinyume, kizime katika mipangilio ya kituo."
-# navigator/__main__.py:565
+# navigator/__main__.py:619
 "The command line is hidden" = "Mstari wa amri umefichwa"
-# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:622, navigator/widgets/shell/shell/shell.py:347
 "The editor has the keys" = "Kihariri kina vitufe"
-# navigator/__main__.py:222
+# navigator/__main__.py:255
 "Right-to-left text" = "Maandishi ya kulia-kwenda-kushoto"
-# navigator/__main__.py:1161
+# navigator/__main__.py:1307
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: hatua {n} ya usafishaji imeshindwa wakati wa kutoka; tazama {log}", "nav: hatua {n} za usafishaji zimeshindwa wakati wa kutoka; tazama {log}"]
-# navigator/__main__.py:763
+# navigator/__main__.py:831
 "Clipboard" = "Ubao wa kunakili"
-# navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
+# navigator/__main__.py:286, navigator/widgets/manager/manager/opening.py:580, navigator/widgets/manager/manager/opening.py:635 ...
 "Cannot edit file" = "Haiwezi kuhariri faili"
 # navigator/commands.py:30
 "Record" = "Rekodi"
@@ -3129,11 +3159,11 @@ flag = "KE"
 "Last used {time}" = "Ilitumika mwisho {time}"
 # navigator/lib/config/file_history.py:168, navigator/widgets/editor/loading.py:71
 "Reading file" = "Inasoma faili"
-# navigator/lib/config/usermenu.py:401
+# navigator/lib/config/usermenu.py:440
 "Asks for parameters first" = "Huuliza vigezo kwanza"
-# navigator/lib/config/usermenu.py:403
+# navigator/lib/config/usermenu.py:442
 "Its output becomes the active panel's listing" = "Matokeo yake huwa orodha ya paneli amilifu"
-# navigator/lib/config/usermenu.py:405
+# navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Huendeshwa katika dirisha lake lenyewe"
 # navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
 "adb: command not found" = "adb: amri haipatikani"
@@ -3151,7 +3181,7 @@ flag = "KE"
 "{kind} archives need 7-Zip: install 7zip (7zz) or p7zip (7z)" = "Majalada ya {kind} yanahitaji 7-Zip: sakinisha 7zip (7zz) au p7zip (7z)"
 # navigator/lib/drives/arctool.py:467
 "rar exited with {returncode}" = "rar ilitoka na {returncode}"
-# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:507
+# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:521
 "Remote drive {name} is not accessible" = "Hifadhi ya mbali {name} haifikiki"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "Ni folda"
@@ -3177,11 +3207,11 @@ flag = "KE"
 "Not on this GVfs mount" = "Haiko kwenye kiwekaji hiki cha GVfs"
 # navigator/lib/drives/gvfs.py:48
 "GVfs's FUSE bridge (gvfsd-fuse) is not running" = "Daraja la FUSE la GVfs (gvfsd-fuse) haliendeshwi"
-# navigator/lib/drives/listing.py:125, navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:129, navigator/lib/drives/listing.py:252
 "UP--DIR" = "JUU"
-# navigator/lib/drives/listing.py:125, navigator/widgets/manager/sync_list/sync_list.py:314
+# navigator/lib/drives/listing.py:129, navigator/widgets/manager/sync_list/sync_list.py:314
 "DIR" = "FOLDA"
-# navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:252
 "SUB-DIR" = "NDANI"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Jalada linaisha kabla ya mwanachama huyu kuisha"
@@ -3207,7 +3237,7 @@ flag = "KE"
 "Cannot reach {host}: {reason}" = "Haiwezi kufikia {host}: {reason}"
 # navigator/lib/drives/s3.py:628
 "{host} refused the AWS credentials: {strerror}" = "{host} imekataa vitambulisho vya AWS: {strerror}"
-# navigator/lib/drives/sessions.py:220
+# navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Hakuna hifadhi inayozungumza {scheme}://"
 # navigator/lib/drives/sftp.py:243
 "Cannot reach {host} through {via}: {reason}" = "Haiwezi kufikia {host} kupitia {via}: {reason}"
@@ -3219,7 +3249,7 @@ flag = "KE"
 "Not a regular file" = "Si faili ya kawaida"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "imefungwa na programu nyingine"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:849
+# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
 "no age identity file: set one in Options > Settings > Tools" = "hakuna faili ya utambulisho ya age: weka moja katika Chaguo > Mipangilio > Zana"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} haijasakinishwa"
@@ -3253,7 +3283,7 @@ flag = "KE"
 "Disk full\n{path}" = "Diski imejaa\n{path}"
 # navigator/lib/file_ops/filecopy.py:1237
 "Could not rename file {path}\nto {to}\n{reason}" = "Haikuweza kubadilisha jina la faili {path}\nkuwa {to}\n{reason}"
-# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:35
+# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:37
 "Could not create the directory {path}\n{reason}" = "Haikuweza kuunda folda {path}\n{reason}"
 # navigator/lib/file_ops/filecopy.py:1239
 "Could not erase the file {path}\n{reason}" = "Haikuweza kufuta faili {path}\n{reason}"
@@ -3269,7 +3299,7 @@ flag = "KE"
 "Can not overwrite {name} with a directory" = "Haiwezi kuandika folda juu ya {name}"
 # navigator/lib/file_ops/filecopy.py:975, navigator/lib/file_ops/filecopy.py:855
 "{name} can not be copied to itself" = "{name} haiwezi kunakiliwa juu yake yenyewe"
-# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:208
+# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:210
 "Cannot copy directory {name} into itself" = "Haiwezi kunakili folda {name} ndani yake yenyewe"
 # navigator/lib/file_ops/filecopy.py:860
 "Can not append to {name}: it is a link" = "Haiwezi kuongeza mwishoni mwa {name}: ni kiungo"
@@ -3299,31 +3329,31 @@ flag = "KE"
 "[{token}] is not a placeholder" = "[{token}] si kishika nafasi"
 # navigator/lib/file_ops/multirename.py:308
 "Not a regular expression: {reason}" = "Si usemi wa kawaida: {reason}"
-# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:127
+# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:139
 "a file of that name is already there" = "faili yenye jina hilo tayari ipo"
-# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:129 ...
+# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:141 ...
 "Could not rename {old}\nto {new}: {reason}" = "Haikuweza kubadilisha jina la {old}\nkuwa {new}: {reason}"
 # navigator/lib/file_ops/multirename.py:314
 "Cannot replace with {text}: {reason}" = "Haiwezi kubadilisha kwa {text}: {reason}"
 # navigator/lib/file_ops/multirename.py:544
 "{reason}; it is left as {name}" = "{reason}; imeachwa kama {name}"
-# navigator/lib/file_ops/splitfile.py:70
+# navigator/lib/file_ops/splitfile.py:71
 "A part must be at least one byte" = "Sehemu lazima iwe angalau baiti moja"
-# navigator/lib/file_ops/splitfile.py:345
+# navigator/lib/file_ops/splitfile.py:354
 "The parts cannot be combined over one of themselves" = "Sehemu haziwezi kuunganishwa juu ya mojawapo yake"
-# navigator/lib/file_ops/splitfile.py:65
+# navigator/lib/file_ops/splitfile.py:66
 "{text} is not a size: write it as 100M, 1.44M, 4G or in bytes" = "{text} si ukubwa: iandike kama 100M, 1.44M, 4G au kwa baiti"
-# navigator/lib/file_ops/splitfile.py:240
+# navigator/lib/file_ops/splitfile.py:244
 "{name} is no larger than one part" = "{name} si kubwa kuliko sehemu moja"
-# navigator/lib/file_ops/splitfile.py:310
+# navigator/lib/file_ops/splitfile.py:319
 "{name} is not a part of a split file" = "{name} si sehemu ya faili iliyogawanywa"
-# navigator/lib/file_ops/splitfile.py:326, navigator/lib/file_ops/splitfile.py:337
+# navigator/lib/file_ops/splitfile.py:335, navigator/lib/file_ops/splitfile.py:346
 "{name} is missing" = "{name} haipo"
-# navigator/lib/file_ops/splitfile.py:382
+# navigator/lib/file_ops/splitfile.py:394
 "{name} does not match {crc}: a part is damaged" = "{name} hailingani na {crc}: sehemu imeharibika"
-# navigator/lib/file_ops/splitfile.py:339
+# navigator/lib/file_ops/splitfile.py:348
 "The parts of {name} do not add up to the size {crc} says" = "Sehemu za {name} hazifikii ukubwa ambao {crc} inasema"
-# navigator/lib/file_ops/splitfile.py:277
+# navigator/lib/file_ops/splitfile.py:285
 "{name} ended before its size said" = "{name} iliisha kabla ya ukubwa wake uliosemwa"
 # navigator/lib/file_ops/trash.py:182
 "No trash on this file system" = "Hakuna pipa la taka kwenye mfumo huu wa faili"
@@ -3369,45 +3399,45 @@ flag = "KE"
 "Remove {name}, copied to {where}?" = "Ondoa {name}, iliyonakiliwa kwenda {where}?"
 # navigator/lib/file_ops/undo.py:158
 "Restore {name} from the Trash?" = "Rejesha {name} kutoka Pipa la taka?"
-# navigator/lib/file_ops/uucode.py:566
+# navigator/lib/file_ops/uucode.py:574
 "Duplicate section {number} of file {name}" = "Sehemu {number} ya faili {name} imerudiwa"
-# navigator/lib/file_ops/uucode.py:692
-"Can not interpret CheckSum format" = "Haiwezi kufasiri muundo wa CheckSum"
-# navigator/lib/file_ops/uucode.py:787
-"There is no UUCode stuff in this file" = "Hakuna maudhui ya UUCode katika faili hii"
-# navigator/lib/file_ops/uucode.py:601
-"Can not interpret section header" = "Haiwezi kufasiri kichwa cha sehemu"
-# navigator/lib/file_ops/uucode.py:638
-"File name expected" = "Jina la faili linatarajiwa"
-# navigator/lib/file_ops/uucode.py:662
-"Unexpected \"end\" encountered" = "\"end\" isiyotarajiwa imekutwa"
-# navigator/lib/file_ops/uucode.py:721
-"Section {ranges} of file {name} ({total}) is absent" = ["Sehemu {ranges} ya faili {name} ({total}) haipo", "Sehemu {ranges} za faili {name} ({total}) hazipo"]
-# navigator/lib/file_ops/uucode.py:724
-"Failed to decode completely {name}" = "Imeshindwa kusimbua {name} kikamilifu"
-# navigator/lib/file_ops/uucode.py:527
-"Failed to decode {name}" = "Imeshindwa kusimbua {name}"
-# navigator/lib/file_ops/uucode.py:610
-"Maximal section number mismatch" = "Namba ya juu ya sehemu hailingani"
-# navigator/lib/file_ops/uucode.py:628
-"Invalid filetime number" = "Namba ya saa ya faili batili"
-# navigator/lib/file_ops/uucode.py:645
-"Filenames of \"section\" and \"begin\" mismatch" = "Majina ya faili ya \"section\" na \"begin\" hayalingani"
 # navigator/lib/file_ops/uucode.py:700
+"Can not interpret CheckSum format" = "Haiwezi kufasiri muundo wa CheckSum"
+# navigator/lib/file_ops/uucode.py:806
+"There is no UUCode stuff in this file" = "Hakuna maudhui ya UUCode katika faili hii"
+# navigator/lib/file_ops/uucode.py:609
+"Can not interpret section header" = "Haiwezi kufasiri kichwa cha sehemu"
+# navigator/lib/file_ops/uucode.py:646
+"File name expected" = "Jina la faili linatarajiwa"
+# navigator/lib/file_ops/uucode.py:670
+"Unexpected \"end\" encountered" = "\"end\" isiyotarajiwa imekutwa"
+# navigator/lib/file_ops/uucode.py:735
+"Section {ranges} of file {name} ({total}) is absent" = ["Sehemu {ranges} ya faili {name} ({total}) haipo", "Sehemu {ranges} za faili {name} ({total}) hazipo"]
+# navigator/lib/file_ops/uucode.py:738
+"Failed to decode completely {name}" = "Imeshindwa kusimbua {name} kikamilifu"
+# navigator/lib/file_ops/uucode.py:535
+"Failed to decode {name}" = "Imeshindwa kusimbua {name}"
+# navigator/lib/file_ops/uucode.py:618
+"Maximal section number mismatch" = "Namba ya juu ya sehemu hailingani"
+# navigator/lib/file_ops/uucode.py:636
+"Invalid filetime number" = "Namba ya saa ya faili batili"
+# navigator/lib/file_ops/uucode.py:653
+"Filenames of \"section\" and \"begin\" mismatch" = "Majina ya faili ya \"section\" na \"begin\" hayalingani"
+# navigator/lib/file_ops/uucode.py:708
 "CRC error - {name}, Section {number}" = "Hitilafu ya CRC - {name}, Sehemu {number}"
-# navigator/lib/file_ops/uucode.py:702
+# navigator/lib/file_ops/uucode.py:710
 "Size mismatch - {name}, Section {number}" = "Ukubwa haulingani - {name}, Sehemu {number}"
-# navigator/lib/file_ops/uucode.py:726
+# navigator/lib/file_ops/uucode.py:740
 "File is not terminated ({name})" = "Faili haijakamilishwa ({name})"
-# navigator/lib/file_ops/uucode.py:731
+# navigator/lib/file_ops/uucode.py:745
 "Size mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "Ukubwa wa faili {name} haulingani, Ulioorodheshwa={listed}, Uliokokotolewa={calculated}"
-# navigator/lib/file_ops/uucode.py:742
+# navigator/lib/file_ops/uucode.py:756
 "Can not create {name}: {reason}" = "Haiwezi kuunda {name}: {reason}"
-# navigator/lib/file_ops/uucode.py:734
+# navigator/lib/file_ops/uucode.py:748
 "CRC mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "CRC ya faili {name} hailingani, Iliyoorodheshwa={listed}, Iliyokokotolewa={calculated}"
-# navigator/lib/highlight/__init__.py:353, navigator/lib/highlight/__init__.py:358
+# navigator/lib/highlight/__init__.py:372, navigator/lib/highlight/__init__.py:377
 "plain" = "tupu"
-# navigator/lib/highlight/__init__.py:357, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
+# navigator/lib/highlight/__init__.py:376, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
 "auto" = "otomatiki"
 # navigator/lib/system/desktop.py:160
 "xdg-open failed ({code})" = "xdg-open imeshindwa ({code})"
@@ -3435,7 +3465,7 @@ flag = "KE"
 "Size: ~not counted~" = "Ukubwa: ~haijahesabiwa~"
 # navigator/lib/system/diskinfo.py:249
 "Size: ~{n:,}~ byte" = ["Ukubwa: baiti ~{n:,}~", "Ukubwa: baiti ~{n:,}~"]
-# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1163
+# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1201
 "~{n:,}~ byte" = ["baiti ~{n:,}~", "baiti ~{n:,}~"]
 # navigator/lib/system/diskinfo.py:243
 "Name: ~{name}~" = "Jina: ~{name}~"
@@ -3465,7 +3495,7 @@ flag = "KE"
 "Links: ~{links}~, inode ~{inode}~" = "Viungo: ~{links}~, inode ~{inode}~"
 # navigator/lib/system/diskinfo.py:265
 "Link to: ~{target}~" = "Kiungo kwenda: ~{target}~"
-# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1161
+# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1199
 "No files in this directory" = "Hakuna faili katika folda hii"
 # navigator/lib/system/diskinfo.py:331
 "~{n:,}~ file with {total}" = ["Faili ~{n:,}~ yenye {total}", "Faili ~{n:,}~ zenye {total}"]
@@ -3553,7 +3583,7 @@ flag = "KE"
 "The process has ended" = "Mchakato umeisha"
 # navigator/lib/system/processes.py:401
 "Process" = "Mchakato"
-# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:495 ...
+# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Jina"
 # navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
 "Command" = "Amri"
@@ -3737,61 +3767,61 @@ flag = "KE"
 "Pictures other than PNG need Pillow: pip install {extra}" = "Picha zisizo PNG zinahitaji Pillow: pip install {extra}"
 # navigator/lib/viewer/pdf.py:70
 "Page {page} of {pages}" = "Ukurasa {page} kati ya {pages}"
-# navigator/settings.py:271
+# navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "Mwonekano -- chaguo za --theme, --palette, --colors, --glyphs, --marks na --dim-modal"
-# navigator/settings.py:311
+# navigator/settings.py:323
 "Options > Configuration > System Setup (DN's dlgSystemSetup)" = "Chaguo > Usanidi > Usanidi wa mfumo (dlgSystemSetup ya DN)"
-# navigator/settings.py:394
+# navigator/settings.py:406
 "Options > Configuration > Startup (DN's dlgStartupSetup)" = "Chaguo > Usanidi > Kuanza (dlgStartupSetup ya DN)"
-# navigator/settings.py:420
+# navigator/settings.py:432
 "Options > Configuration > Interface (DN's dlgInterfaceSetup)" = "Chaguo > Usanidi > Kiolesura (dlgInterfaceSetup ya DN)"
-# navigator/settings.py:508
+# navigator/settings.py:520
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "Chaguo > Usanidi > Uthibitisho (dlgConfirmations ya DN)"
-# navigator/settings.py:536
+# navigator/settings.py:548
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "Chaguo > Usanidi > Kihariri/Kitazamaji -- kihariri (dlgEditorDefaults ya DN)"
-# navigator/settings.py:627
+# navigator/settings.py:641
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "Chaguo > Usanidi > Kihariri/Kitazamaji -- kitazamaji (dlgEditorDefaults ya DN)"
-# navigator/settings.py:713
+# navigator/settings.py:727
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "Chaguo > Kidhibiti faili > Usanidi (dlgFMSetup ya DN)"
-# navigator/settings.py:801
+# navigator/settings.py:815
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "Chaguo > Kidhibiti faili > Chaguo-msingi za kidhibiti kipya (dlgFMDefaults ya DN)"
-# navigator/settings.py:855
+# navigator/settings.py:869
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "Chaguo > Kidhibiti faili > Paneli ya taarifa (dlgDriveInfoSetup ya DN)"
-# navigator/settings.py:894
+# navigator/settings.py:908
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "Chaguo > Kidhibiti faili > Chaguo-msingi za safu wima (dlgColumnsDefaults ya DN)"
-# navigator/settings.py:942
+# navigator/settings.py:956
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "Chaguo > Kidhibiti faili > Vikundi vya kuangazia (dlgHighlightGroups ya DN)"
-# navigator/settings.py:957
+# navigator/settings.py:971
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "Chaguo > Usanidi > Viokoa skrini (TSaversDialog ya DN)"
-# navigator/settings.py:989
+# navigator/settings.py:1003
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "Chaguo > Usanidi > Mipangilio ya nchi (dlgCountrySetup ya DN)"
-# navigator/settings.py:1040
+# navigator/settings.py:1054
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > Mchezo > Usanidi (dlgGameSetup ya DN)"
-# navigator/settings.py:1056
+# navigator/settings.py:1070
 "Utilities > Calculator (not DN's)" = "Huduma > Kikokotoo (si cha DN)"
-# navigator/settings.py:1077
+# navigator/settings.py:1091
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "Faili > Simba UU / Simbua UU (dlgUUEncode, dlgUUDecode ya DN)"
-# navigator/settings.py:1105
+# navigator/settings.py:1119
 "File > Split/combine (DN's dlgSplitFile)" = "Faili > Gawanya/unganisha (dlgSplitFile ya DN)"
-# navigator/settings.py:1116
+# navigator/settings.py:1130
 "Make list file, Alt+L (DN's dlgMakeList)" = "Tengeneza faili ya orodha, Alt+L (dlgMakeList ya DN)"
-# navigator/settings.py:1127
+# navigator/settings.py:1141
 "File > Checksums > Calculate (not DN's)" = "Faili > Checksum > Kokotoa (si cha DN)"
-# navigator/settings.py:1142
+# navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Faili > Usimbaji > Badilisha maandishi (si cha DN)"
-# navigator/settings.py:1164
+# navigator/settings.py:1178
 "File > Encryption (not DN's)" = "Faili > Usimbaji fiche (si cha DN)"
-# navigator/settings.py:1184
+# navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Paneli > Linganisha folda > Sawazisha (si cha DN)"
-# navigator/settings.py:1202
+# navigator/settings.py:1216
 "Utilities > Process list (not DN's)" = "Huduma > Orodha ya michakato (si cha DN)"
-# navigator/settings.py:1212
+# navigator/settings.py:1226
 "Utilities > Services (not DN's)" = "Huduma > Huduma za mfumo (si cha DN)"
-# navigator/settings.py:1230
+# navigator/settings.py:1244
 "Utilities > System monitor (not DN's)" = "Huduma > Kifuatiliaji cha mfumo (si cha DN)"
-# navigator/settings.py:1242
+# navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Chaguo > Usanidi > Mawasiliano (cmSetupModem ya DN)"
-# navigator/settings.py:1481
+# navigator/settings.py:1544
 "Settings could not be saved to {path}: {error}. They stay for this session." = "Mipangilio haikuweza kuhifadhiwa kwenye {path}: {error}. Inabaki kwa kipindi hiki."
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "Mabadiliko ya {name} hayakuweza kuandikwa: {error}"
@@ -3809,25 +3839,27 @@ flag = "KE"
 "Archive password" = "Nenosiri la jalada"
 # navigator/widgets/drives/archives.py:96
 "{name} is not an archive Navigator can read" = "{name} si jalada ambalo Navigator inaweza kusoma"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:109
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
+"{protocol} link" = "Kiungo cha {protocol}"
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~S~hiriki/folda"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:113
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
 "~E~ndpoint" = "~E~ndpoint"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:114
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
 "~A~ccess key" = "~U~fikiaji (access key)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:115, navigator/widgets/drives/link_manager/link_manager.py:248
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
 "~B~ucket/dir" = "~B~ucket/folda"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:123
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "~K~ontena"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:128
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
 "~S~erial" = "~N~ambari tambulishi"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:132
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~R~imoti"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:74
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "Kiungo cha GVfs/KIO ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:75
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Hariri kiungo cha GVfs/KIO ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:116
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
 "Encrypt with ~T~LS (HTTPS)" = "Simba fiche kwa ~T~LS (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Hariri kiungo cha SSH (SFTP)"
@@ -3859,15 +3891,15 @@ flag = "KE"
 "rclone remote" = "Rimoti ya rclone"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "Edit rclone remote link" = "Hariri kiungo cha rimoti ya rclone"
-# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:226
+# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "Kiungo cha GVfs/KIO"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, webdav://, gdrive://...)" = "~U~RI (mtp://, webdav://, gdrive://...)"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, dav://, google-drive://...)" = "~U~RI (mtp://, dav://, google-drive://...)"
-# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:547
+# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:562
 "{uri} is no place KIO reaches. It knows {schemes}" = "{uri} si mahali ambapo KIO hufikia. Inajua {schemes}"
-# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:548
+# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:563
 "{uri} is no place GVfs reaches. It knows {schemes}" = "{uri} si mahali ambapo GVfs hufikia. Inajua {schemes}"
 # navigator/widgets/drives/disk_image.py:138
 "{n} file system mounted" = ["Mfumo {n} wa faili umepachikwa", "Mifumo {n} ya faili imepachikwa"]
@@ -3907,119 +3939,119 @@ flag = "KE"
 "~A~ccept" = "~K~ubali"
 # navigator/widgets/drives/host_key_query/host_key_query.py:20
 "The authenticity of host {host} can't be established.\n{type} key fingerprint is\n{fingerprint}" = "Uhalali wa mpangishi {host} hauwezi kuthibitishwa.\nAlama ya kidole ya ufunguo wa {type} ni\n{fingerprint}"
-# navigator/widgets/drives/link_manager/link_manager.py:233
+# navigator/widgets/drives/link_manager/link_manager.py:248
 "Added to Remote shell's ssh command, after Communications' own (-Y); SSH link's panel reads ~/.ssh/config alone" = "Huongezwa kwenye amri ya ssh ya Ganda la mbali, baada ya ile ya Mawasiliano (-Y); paneli ya kiungo cha SSH husoma ~/.ssh/config pekee"
-# navigator/widgets/drives/link_manager/link_manager.py:237
+# navigator/widgets/drives/link_manager/link_manager.py:252
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Uelekezaji wa milango (-L, -R, -D) hufunguliwa pamoja na muunganisho wa paneli na ssh ya Ganda la mbali"
-# navigator/widgets/drives/link_manager/link_manager.py:240
-"Put your public key on the server (ssh-copy-id), so no password is asked" = "Weka ufunguo wako wa umma kwenye seva (ssh-copy-id), ili nenosiri lisiulizwe"
-# navigator/widgets/drives/link_manager/link_manager.py:244
-"Sh~a~re/dir" = "~S~hiriki/folda"
-# navigator/widgets/drives/link_manager/link_manager.py:246
-"End~p~oint" = "~E~ndpoint"
-# navigator/widgets/drives/link_manager/link_manager.py:247
-"Access ~k~ey" = "~U~fikiaji (access key)"
-# navigator/widgets/drives/link_manager/link_manager.py:254
-"Cont~a~iner" = "~K~ontena"
 # navigator/widgets/drives/link_manager/link_manager.py:255
-"Use~r~" = "~M~tumiaji"
-# navigator/widgets/drives/link_manager/link_manager.py:258
-"Se~r~ial" = "~N~ambari tambulishi"
+"Put your public key on the server (ssh-copy-id), so no password is asked" = "Weka ufunguo wako wa umma kwenye seva (ssh-copy-id), ili nenosiri lisiulizwe"
+# navigator/widgets/drives/link_manager/link_manager.py:259
+"Sh~a~re/dir" = "~S~hiriki/folda"
 # navigator/widgets/drives/link_manager/link_manager.py:261
-"Empty: the container's working directory, or a device's /sdcard" = "Tupu: folda ya kazi ya kontena, au /sdcard ya kifaa"
-# navigator/widgets/drives/link_manager/link_manager.py:264
-"Re~m~ote" = "~R~imoti"
-# navigator/widgets/drives/link_manager/link_manager.py:265
-"A remote's name, as rclone config set it up" = "Jina la rimoti, kama rclone config ilivyoiweka"
-# navigator/widgets/drives/link_manager/link_manager.py:268
-"Empty: the remote's root" = "Tupu: mzizi wa rimoti"
+"End~p~oint" = "~E~ndpoint"
+# navigator/widgets/drives/link_manager/link_manager.py:262
+"Access ~k~ey" = "~U~fikiaji (access key)"
+# navigator/widgets/drives/link_manager/link_manager.py:269
+"Cont~a~iner" = "~K~ontena"
 # navigator/widgets/drives/link_manager/link_manager.py:270
-"Set up, change or remove remotes with rclone config, in a window" = "Weka, badilisha au ondoa rimoti kwa rclone config, kwenye dirisha"
-# navigator/widgets/drives/link_manager/link_manager.py:538
-"Type a host to connect to" = "Andika mpangishi wa kuunganisha"
-# navigator/widgets/drives/link_manager/link_manager.py:541
-"Type a URI to connect to" = "Andika URI ya kuunganisha"
-# navigator/widgets/drives/link_manager/link_manager.py:185
-"Remote shell" = "Ganda la mbali"
+"Use~r~" = "~M~tumiaji"
+# navigator/widgets/drives/link_manager/link_manager.py:273
+"Se~r~ial" = "~N~ambari tambulishi"
+# navigator/widgets/drives/link_manager/link_manager.py:276
+"Empty: the container's working directory, or a device's /sdcard" = "Tupu: folda ya kazi ya kontena, au /sdcard ya kifaa"
+# navigator/widgets/drives/link_manager/link_manager.py:279
+"Re~m~ote" = "~R~imoti"
+# navigator/widgets/drives/link_manager/link_manager.py:280
+"A remote's name, as rclone config set it up" = "Jina la rimoti, kama rclone config ilivyoiweka"
 # navigator/widgets/drives/link_manager/link_manager.py:283
-"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Kwa mfano mtp://Phone/, webdav://host/dir au gdrive://you@gmail.com/"
+"Empty: the remote's root" = "Tupu: mzizi wa rimoti"
 # navigator/widgets/drives/link_manager/link_manager.py:285
+"Set up, change or remove remotes with rclone config, in a window" = "Weka, badilisha au ondoa rimoti kwa rclone config, kwenye dirisha"
+# navigator/widgets/drives/link_manager/link_manager.py:553
+"Type a host to connect to" = "Andika mpangishi wa kuunganisha"
+# navigator/widgets/drives/link_manager/link_manager.py:556
+"Type a URI to connect to" = "Andika URI ya kuunganisha"
+# navigator/widgets/drives/link_manager/link_manager.py:200
+"Remote shell" = "Ganda la mbali"
+# navigator/widgets/drives/link_manager/link_manager.py:298
+"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Kwa mfano mtp://Phone/, webdav://host/dir au gdrive://you@gmail.com/"
+# navigator/widgets/drives/link_manager/link_manager.py:300
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "Kwa mfano mtp://Phone/, dav://host/dir au google-drive://you@gmail.com/"
-# navigator/widgets/drives/link_manager/link_manager.py:299
+# navigator/widgets/drives/link_manager/link_manager.py:314
 "New" = "Mpya"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
+# navigator/widgets/drives/link_manager/link_manager.py:314, navigator/widgets/editor/commands.py:762
 "Save" = "Hifadhi"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Inaendeshwa"
-# navigator/widgets/drives/link_manager/link_manager.py:389
+# navigator/widgets/drives/link_manager/link_manager.py:404
 "No device is attached (is USB debugging on?)" = "Hakuna kifaa kilichounganishwa (je, utatuzi wa USB umewashwa?)"
-# navigator/widgets/drives/link_manager/link_manager.py:533
+# navigator/widgets/drives/link_manager/link_manager.py:548
 "Type a device's serial, or choose one below" = "Andika nambari tambulishi ya kifaa, au chagua moja hapa chini"
-# navigator/widgets/drives/link_manager/link_manager.py:535
+# navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "Andika jina la rimoti, au chagua moja hapa chini"
-# navigator/widgets/drives/link_manager/link_manager.py:537
+# navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Andika jina la kontena, au chagua moja hapa chini"
-# navigator/widgets/drives/link_manager/link_manager.py:724
+# navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id haijasakinishwa (huja pamoja na mteja wa OpenSSH)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (HTTPS)" = "~S~imba fiche kwa TLS (HTTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "~S~imba fiche kwa TLS (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:390
+# navigator/widgets/drives/link_manager/link_manager.py:405
 "rclone has no remotes: Configure... sets one up" = "rclone haina rimoti: Sanidi... huweka moja"
-# navigator/widgets/drives/link_manager/link_manager.py:391
+# navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Hakuna kontena linaloendeshwa"
-# navigator/widgets/drives/link_manager/link_manager.py:632
+# navigator/widgets/drives/link_manager/link_manager.py:647
 "Type its URI, then New keeps it" = "Andika URI yake, kisha Mpya huihifadhi"
-# navigator/widgets/drives/link_manager/link_manager.py:642
+# navigator/widgets/drives/link_manager/link_manager.py:657
 "New connection" = "Muunganisho mpya"
-# navigator/widgets/drives/link_manager/link_manager.py:676
+# navigator/widgets/drives/link_manager/link_manager.py:691
 "\"{name}\" saved" = "\"{name}\" imehifadhiwa"
-# navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards ({n})..." = "~U~elekezaji ({n})..."
-# navigator/widgets/drives/link_manager/link_manager.py:778
+# navigator/widgets/drives/link_manager/link_manager.py:793
 "\"{name}\" deleted" = "\"{name}\" imefutwa"
-# navigator/widgets/drives/link_manager/link_manager.py:189
+# navigator/widgets/drives/link_manager/link_manager.py:204
 "Remote shell: {protocol}" = "Ganda la mbali: {protocol}"
-# navigator/widgets/drives/link_manager/link_manager.py:342
+# navigator/widgets/drives/link_manager/link_manager.py:357
 "Changed — Save keeps it" = "Imebadilishwa — Hifadhi huiweka"
-# navigator/widgets/drives/link_manager/link_manager.py:360, navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Imeunganishwa"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375
 "Configured" = "Imesanidiwa"
-# navigator/widgets/drives/link_manager/link_manager.py:667
+# navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "Muunganisho mwingine unaitwa \"{name}\""
-# navigator/widgets/drives/link_manager/link_manager.py:344
+# navigator/widgets/drives/link_manager/link_manager.py:359
 "Not saved — New keeps it" = "Haijahifadhiwa — Mpya huiweka"
-# navigator/widgets/drives/link_manager/link_manager.py:574
+# navigator/widgets/drives/link_manager/link_manager.py:589
 "Save changes" = "Hifadhi mabadiliko"
-# navigator/widgets/drives/link_manager/link_manager.py:760
+# navigator/widgets/drives/link_manager/link_manager.py:775
 "Key to copy" = "Ufunguo wa kunakili"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "Copy key" = "Nakili ufunguo"
-# navigator/widgets/drives/link_manager/link_manager.py:575
+# navigator/widgets/drives/link_manager/link_manager.py:590
 "Save changes to \"{name}\"?" = "Hifadhi mabadiliko kwenye \"{name}\"?"
-# navigator/widgets/drives/link_manager/link_manager.py:771, navigator/widgets/drives/links_dialog/links_dialog.py:165
+# navigator/widgets/drives/link_manager/link_manager.py:786, navigator/widgets/drives/links_dialog/links_dialog.py:177
 "Delete the link \"{name}\"?" = "Futa kiungo \"{name}\"?"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "There is no public key in {directory}. Make {key} (ed25519) and copy it?" = "Hakuna ufunguo wa umma katika {directory}. Unda {key} (ed25519) na uunakili?"
-# navigator/widgets/drives/links_dialog/links_dialog.py:117, navigator/widgets/manager/manager/helpers.py:316
+# navigator/widgets/drives/links_dialog/links_dialog.py:126, navigator/widgets/manager/manager/helpers.py:343
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Kiungo kipya cha ~G~Vfs/KIO (MTP, WebDAV...)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "Kiungo kipya cha ~S~SH (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "New ~F~TP link..." = "Kiungo kipya cha ~F~TP..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Kiungo kipya cha S~M~B (kushiriki kwa Windows)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~3~ link (Amazon S3)..." = "Kiungo kipya cha S~3~ (Amazon S3)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:300
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Kiungo kipya cha kontena la ~D~ocker..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:301
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
 "New ~P~odman container link..." = "Kiungo kipya cha kontena la ~P~odman..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:302
+# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
 "New ~A~ndroid device link (adb)..." = "Kiungo kipya cha kifaa cha ~A~ndroid (adb)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:124
+# navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Kiungo kipya"
 # navigator/widgets/drives/use_file.py:137
 "{n} file was changed. Upload it back?" = ["Faili {n} ilibadilishwa. Ipakie tena?", "Faili {n} zilibadilishwa. Zipakie tena?"]
@@ -4029,9 +4061,9 @@ flag = "KE"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} imebadilika huko tangu ilipoletwa. Iandike juu?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} ilibadilishwa. Ipakie tena kwenye {place}?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:778, navigator/widgets/editor/edit_window/edit_window.py:1332 ...
 "Warning" = "Onyo"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:417 ...
 "Cannot write {path}: {error}" = "Haiwezi kuandika {path}: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "Pakia"
@@ -4047,7 +4079,7 @@ flag = "KE"
 "Copy block" = "Nakili kipande"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "Hamisha kipande"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:104
 "Indent" = "Jongeza"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "Rudisha ujongezaji"
@@ -4189,8 +4221,6 @@ flag = "KE"
 "Save all" = "Hifadhi zote"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Mti wa mradi"
-# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Seva ya lugha"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Tatizo linalofuata"
 # navigator/widgets/editor/commands.py:799
@@ -4209,63 +4239,63 @@ flag = "KE"
 "Complete" = "Kamilisha"
 # navigator/widgets/editor/commands.py:853
 "Parameter info" = "Taarifa za vigezo"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:203
+# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
 "Rename symbol" = "Badilisha jina la alama"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:268
+# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
 "Code actions" = "Vitendo vya msimbo"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) kwenye mstari {line} haiwezi kuandikwa katika {encoding}"
-# navigator/widgets/editor/edit_window/edit_window.py:571
+# navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "Si kwa SmartPad"
-# navigator/widgets/editor/edit_window/edit_window.py:573
+# navigator/widgets/editor/edit_window/edit_window.py:586
 "Only for Markdown and HTML files" = "Kwa faili za Markdown na HTML pekee"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "Bila jina"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
+# navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "Hakuna kipande kilichowekwa alama"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "Copy block to" = "Nakili kipande kwenda"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "File ~N~ame" = "~J~ina faili"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "Paste from File" = "Bandika kutoka faili"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "~P~aste from" = "~B~andika kutoka"
-# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542
 "Open a File" = "Fungua faili"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "Hifadhi faili kama"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "~H~ifadhi faili kama"
 # navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:618
+# navigator/widgets/editor/edit_window/edit_window.py:631
 "Drag to resize the preview" = "Buruta ili kubadilisha ukubwa wa onyesho"
-# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+# navigator/widgets/editor/edit_window/edit_window.py:631, navigator/widgets/manager/manager/sides.py:280
 "Double-click to split them evenly" = "Bofya mara mbili ili kuyagawanya sawasawa"
 # navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "Hariri - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:779, navigator/widgets/manager/manager/encoding.py:552, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "Faili {name}\ntayari ipo.\nIandike juu yake?"
-# navigator/widgets/editor/edit_window/edit_window.py:1121
+# navigator/widgets/editor/edit_window/edit_window.py:1141
 "Print {n} line?" = ["Chapisha mstari {n}?", "Chapisha mistari {n}?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1129
+# navigator/widgets/editor/edit_window/edit_window.py:1149
 "Cannot print: {error}" = "Haiwezi kuchapisha: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:395
+# navigator/widgets/editor/edit_window/edit_window.py:399
 "Confirm file save" = "Thibitisha kuhifadhi faili"
-# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "Maandishi ya kutafuta hayakupatikana"
-# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1062, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Taarifa"
-# navigator/widgets/editor/edit_window/edit_window.py:1042
+# navigator/widgets/editor/edit_window/edit_window.py:1062
 "{n} replace made" = ["Ubadilishaji {n} umefanywa", "Ubadilishaji {n} umefanywa"]
-# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1206, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "Haiwezi kufungua {path}: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:793
+# navigator/widgets/editor/edit_window/edit_window.py:806
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "Faili {name}\nimewekwa kuwa ya kusoma pekee.\nIbadilishe hata hivyo?"
-# navigator/widgets/editor/edit_window/edit_window.py:1313
+# navigator/widgets/editor/edit_window/edit_window.py:1333
 "File {name} was modified. Save?" = "Faili {name} ilibadilishwa. Ihifadhi?"
-# navigator/widgets/editor/edit_window/edit_window.py:396
+# navigator/widgets/editor/edit_window/edit_window.py:400
 "Save file {name}?" = "Hifadhi faili {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Operesheni hii inahitaji vipande wima"
@@ -4335,15 +4365,15 @@ flag = "KE"
 "Sa~v~e" = "~H~ifadhi"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "Baadhi ya mabadiliko hayakufanywa: faili za kuunda, kubadilisha jina au kufuta"
-# navigator/widgets/editor/file_editor/refactoring.py:161
+# navigator/widgets/editor/file_editor/refactoring.py:165
 "Formatting changed nothing" = "Upangaji haukubadilisha chochote"
-# navigator/widgets/editor/file_editor/refactoring.py:200, navigator/widgets/editor/file_editor/refactoring.py:195
+# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
 "This cannot be renamed" = "Hiki hakiwezi kubadilishwa jina"
-# navigator/widgets/editor/file_editor/refactoring.py:202, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
+# navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "Jina ~j~ipya"
-# navigator/widgets/editor/file_editor/refactoring.py:212
+# navigator/widgets/editor/file_editor/refactoring.py:216
 "Nothing was renamed" = "Hakuna kilichobadilishwa jina"
-# navigator/widgets/editor/file_editor/refactoring.py:248
+# navigator/widgets/editor/file_editor/refactoring.py:252
 "The language server offers nothing to do here" = "Seva ya lugha haipendekezi chochote cha kufanya hapa"
 # navigator/widgets/editor/file_editor/symbols.py:113
 "This text is not open on a language server" = "Maandishi haya hayajafunguliwa kwenye seva ya lugha"
@@ -4393,63 +4423,63 @@ flag = "KE"
 "~S~ave with encoding" = "~H~ifadhi kwa usimbaji"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "Inaandika faili"
-# navigator/widgets/editor/option_items.py:133
+# navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:128
+# navigator/widgets/editor/option_items.py:129
 "Img" = "Picha"
-# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:132
+# navigator/widgets/editor/option_items.py:133
 "RST" = "RST"
-# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+# navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "Andiko"
-# navigator/widgets/editor/option_items.py:101
-"Insert or overwrite" = "Ingiza au andika juu"
-# navigator/widgets/editor/option_items.py:103
-"Indent new lines automatically" = "Jongeza mistari mipya otomatiki"
-# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
-"Wrap" = "Kunja"
-# navigator/widgets/editor/option_items.py:108
-"Wrap lines at the right margin" = "Kunja mistari kwenye pambizo la kulia"
-# navigator/widgets/editor/option_items.py:109
-"Brk" = "Mab"
-# navigator/widgets/editor/option_items.py:109
-"Close brackets automatically" = "Funga mabano otomatiki"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Hi" = "Ang"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Highlight the syntax" = "Angazia sintaksia"
-# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
-"Show hidden characters" = "Onyesha herufi fiche"
-# navigator/widgets/editor/option_items.py:150, navigator/settings.py
-"Wrap long lines" = "Kunja mistari mirefu"
-# navigator/widgets/editor/option_items.py:100
-"Ovr" = "Juu"
-# navigator/widgets/editor/option_items.py:100
-"Ins" = "Ing"
 # navigator/widgets/editor/option_items.py:102
+"Insert or overwrite" = "Ingiza au andika juu"
+# navigator/widgets/editor/option_items.py:104
+"Indent new lines automatically" = "Jongeza mistari mipya otomatiki"
+# navigator/widgets/editor/option_items.py:109, navigator/widgets/editor/option_items.py:154
+"Wrap" = "Kunja"
+# navigator/widgets/editor/option_items.py:109
+"Wrap lines at the right margin" = "Kunja mistari kwenye pambizo la kulia"
+# navigator/widgets/editor/option_items.py:110
+"Brk" = "Mab"
+# navigator/widgets/editor/option_items.py:110
+"Close brackets automatically" = "Funga mabano otomatiki"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Hi" = "Ang"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Highlight the syntax" = "Angazia sintaksia"
+# navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156
+"Show hidden characters" = "Onyesha herufi fiche"
+# navigator/widgets/editor/option_items.py:154, navigator/settings.py
+"Wrap long lines" = "Kunja mistari mirefu"
+# navigator/widgets/editor/option_items.py:101
+"Ovr" = "Juu"
+# navigator/widgets/editor/option_items.py:101
+"Ins" = "Ing"
+# navigator/widgets/editor/option_items.py:103
 "Line or column blocks" = "Vipande vya mistari au safu wima"
-# navigator/widgets/editor/option_items.py:107
+# navigator/widgets/editor/option_items.py:108
 "Tab types tab characters" = "Tab huandika herufi za kichupo"
-# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+# navigator/widgets/editor/option_items.py:119, navigator/widgets/editor/option_items.py:159
 "File type for highlighting" = "Aina ya faili kwa kuangazia"
-# navigator/widgets/editor/option_items.py:149
-"View as text, hex or dump" = "Tazama kama maandishi, hex au dump"
 # navigator/widgets/editor/option_items.py:153
+"View as text, hex or dump" = "Tazama kama maandishi, hex au dump"
+# navigator/widgets/editor/option_items.py:157
 "Character encoding" = "Usimbaji wa herufi"
-# navigator/widgets/editor/option_items.py:159
+# navigator/widgets/editor/option_items.py:163
 "Show the markup rendered" = "Onyesha markup ikiwa imetolewa"
-# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:115
+# navigator/widgets/editor/option_items.py:116
 "Split" = "Gaw"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Hex" = "Hex"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Dump" = "Dump"
-# navigator/widgets/editor/preview_view/preview_view.py:138
+# navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Kubwa mno kuonyeshwa"
 # navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "Mradi - {name}"
@@ -4611,7 +4641,7 @@ flag = "KE"
 "Speed {n:,} file/s" = ["Kasi faili {n:,}/s", "Kasi faili {n:,}/s"]
 # navigator/widgets/file_ops/delete_progress/delete_progress.py:40
 "{done:,} of {total:,} ({percent}%)" = "{done:,} kati ya {total:,} ({percent}%)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:804
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Funguo"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
 "Name at least one recipient." = "Taja angalau mpokeaji mmoja."
@@ -4753,11 +4783,11 @@ flag = "KE"
 "This is the first page" = "Huu ni ukurasa wa kwanza"
 # navigator/widgets/help/help_window/help_window.py:139
 "No link is selected" = "Hakuna kiungo kilichochaguliwa"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~O~riginal size" = "Ukubwa ~h~alisi"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "Pa~c~ked size" = "Ukubwa ~u~libanwa"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~R~atio" = "~U~wiano"
 # navigator/widgets/manager/commands.py:29
 "View" = "Tazama"
@@ -4767,7 +4797,7 @@ flag = "KE"
 "Ren" = "Jina"
 # navigator/widgets/manager/commands.py:91
 "SymLnk" = "Kiungo"
-# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:499
+# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:539
 "Attr" = "Sifa"
 # navigator/widgets/manager/commands.py:145
 "MkDir" = "Unda"
@@ -4811,7 +4841,7 @@ flag = "KE"
 "Testing {name}" = "Inajaribu {name}"
 # navigator/widgets/manager/manager/archives.py:250
 "No errors found in {name}" = "Hakuna hitilafu zilizopatikana katika {name}"
-# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:535, navigator/widgets/manager/manager/encoding.py:786 ...
+# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:565, navigator/widgets/manager/manager/encoding.py:848 ...
 "and {n} more" = ["na {n} zaidi", "na {n} zaidi"]
 # navigator/widgets/manager/manager/archives.py:255
 "{n} error found in {name}:" = ["Hitilafu {n} imepatikana katika {name}:", "Hitilafu {n} zimepatikana katika {name}:"]
@@ -4825,203 +4855,203 @@ flag = "KE"
 "Comparing files" = "Inalinganisha faili"
 # navigator/widgets/manager/manager/compare.py:91
 "Both panels show the same directory." = "Paneli zote mbili zinaonyesha folda moja."
-# navigator/widgets/manager/manager/copying.py:261
+# navigator/widgets/manager/manager/copying.py:263
 "To {path}" = "Kwenda {path}"
-# navigator/widgets/manager/manager/copying.py:66
+# navigator/widgets/manager/manager/copying.py:68
 "Print {n} file?" = ["Chapisha faili {n}?", "Chapisha faili {n}?"]
-# navigator/widgets/manager/manager/copying.py:250
-"~C~opy here" = "~N~akili hapa"
-# navigator/widgets/manager/manager/copying.py:251
-"~M~ove here" = "~H~amisha hapa"
 # navigator/widgets/manager/manager/copying.py:252
-"~S~ymlink here" = "~K~iungo ishara hapa"
+"~C~opy here" = "~N~akili hapa"
 # navigator/widgets/manager/manager/copying.py:253
+"~M~ove here" = "~H~amisha hapa"
+# navigator/widgets/manager/manager/copying.py:254
+"~S~ymlink here" = "~K~iungo ishara hapa"
+# navigator/widgets/manager/manager/copying.py:255
 "~R~elative symlink here" = "Kiungo ishara ~h~usianishi hapa"
-# navigator/widgets/manager/manager/copying.py:225
+# navigator/widgets/manager/manager/copying.py:227
 "Do you wish to move {n} file to the Trash?" = ["Unataka kuhamisha faili {n} kwenye Pipa la taka?", "Unataka kuhamisha faili {n} kwenye Pipa la taka?"]
-# navigator/widgets/manager/manager/copying.py:230
+# navigator/widgets/manager/manager/copying.py:232
 "Do you wish to delete {n} file?" = ["Unataka kufuta faili {n}?", "Unataka kufuta faili {n}?"]
-# navigator/widgets/manager/manager/copying.py:64
+# navigator/widgets/manager/manager/copying.py:66
 "Print file {name}?" = "Chapisha faili {name}?"
-# navigator/widgets/manager/manager/copying.py:381
+# navigator/widgets/manager/manager/copying.py:404
 "Times, permissions or owner were not kept on {n} file: {path}: {reason}" = ["Nyakati, ruhusa au mmiliki havikuhifadhiwa kwenye faili {n}: {path}: {reason}", "Nyakati, ruhusa au mmiliki havikuhifadhiwa kwenye faili {n}: {path}: {reason}"]
-# navigator/widgets/manager/manager/copying.py:223
+# navigator/widgets/manager/manager/copying.py:225
 "Do you wish to move {name} to the Trash?" = "Unataka kuhamisha {name} kwenye Pipa la taka?"
-# navigator/widgets/manager/manager/copying.py:228
+# navigator/widgets/manager/manager/copying.py:230
 "Do you wish to delete {name}?" = "Unataka kufuta {name}?"
-# navigator/widgets/manager/manager/copying.py:483, navigator/lib/appearance/palette.py
+# navigator/widgets/manager/manager/copying.py:514, navigator/lib/appearance/palette.py
 "Navigator" = "Navigator"
-# navigator/widgets/manager/manager/copying.py:584, navigator/widgets/manager/manager/copying.py:594
+# navigator/widgets/manager/manager/copying.py:622, navigator/widgets/manager/manager/copying.py:632
 "Finished" = "Imekamilika"
-# navigator/widgets/manager/manager/copying.py:594, navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:632, navigator/widgets/manager/manager/copying.py:624
 "Stopped" = "Imesimamishwa"
-# navigator/widgets/manager/manager/copying.py:516
+# navigator/widgets/manager/manager/copying.py:547
 "Waiting for an answer" = "Inasubiri jibu"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:44
 "Failed" = "Imeshindwa"
-# navigator/widgets/manager/manager/copying.py:584
+# navigator/widgets/manager/manager/copying.py:622
 "Finished: {what}" = "Imekamilika: {what}"
-# navigator/widgets/manager/manager/copying.py:615, navigator/widgets/manager/manager/links.py:115
+# navigator/widgets/manager/manager/copying.py:653, navigator/widgets/manager/manager/links.py:124
 "Would you like to create directory {path}?" = "Ungependa kuunda folda {path}?"
-# navigator/widgets/manager/manager/copying.py:621
+# navigator/widgets/manager/manager/copying.py:659
 "There is not enough room\non {drive} to copy\nfile {name}. Copy other files?" = "Hakuna nafasi ya kutosha\nkwenye {drive} kunakili\nfaili {name}. Nakili faili nyingine?"
-# navigator/widgets/manager/manager/copying.py:515
+# navigator/widgets/manager/manager/copying.py:546
 "Waiting for an answer: {what}" = "Inasubiri jibu: {what}"
-# navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:624
 "Stopped: {what}" = "Imesimamishwa: {what}"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626
 "Failed: {what}" = "Imeshindwa: {what}"
-# navigator/widgets/manager/manager/copying.py:551
+# navigator/widgets/manager/manager/copying.py:582
 "Abort operation?" = "Katiza operesheni?"
-# navigator/widgets/manager/manager/copying.py:93
+# navigator/widgets/manager/manager/copying.py:95
 "Cannot print {name}: {reason}" = "Haiwezi kuchapisha {name}: {reason}"
-# navigator/widgets/manager/manager/encoding.py:388
+# navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Inakokotoa checksum"
-# navigator/widgets/manager/manager/encoding.py:572
+# navigator/widgets/manager/manager/encoding.py:602
 "Encrypting" = "Inasimba fiche"
-# navigator/widgets/manager/manager/encoding.py:631
+# navigator/widgets/manager/manager/encoding.py:685
 "Decrypting" = "Inasimbua"
-# navigator/widgets/manager/manager/encoding.py:725
+# navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Inabadilisha"
-# navigator/widgets/manager/manager/encoding.py:830
+# navigator/widgets/manager/manager/encoding.py:892
 "{n} file already exists.\nOK to overwrite it?" = ["Faili {n} tayari ipo.\nIandike juu yake?", "Faili {n} tayari zipo.\nZiandike juu yake?"]
-# navigator/widgets/manager/manager/encoding.py:537
+# navigator/widgets/manager/manager/encoding.py:567
 "{n} file could not be read:" = ["Faili {n} haikuweza kusomwa:", "Faili {n} hazikuweza kusomwa:"]
-# navigator/widgets/manager/manager/encoding.py:812
+# navigator/widgets/manager/manager/encoding.py:874
 "{n} file converted" = ["Faili {n} imebadilishwa", "Faili {n} zimebadilishwa"]
-# navigator/widgets/manager/manager/encoding.py:813
+# navigator/widgets/manager/manager/encoding.py:875
 "{n} file already so" = ["Faili {n} tayari iko hivyo", "Faili {n} tayari ziko hivyo"]
-# navigator/widgets/manager/manager/encoding.py:825
+# navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Badilisha maandishi"
-# navigator/widgets/manager/manager/encoding.py:848
+# navigator/widgets/manager/manager/encoding.py:910
 "wrong passphrase" = "kaulisiri si sahihi"
-# navigator/widgets/manager/manager/encoding.py:850
+# navigator/widgets/manager/manager/encoding.py:912
 "no secret key for it" = "hakuna ufunguo wa siri kwa ajili yake"
-# navigator/widgets/manager/manager/encoding.py:60
+# navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Inasimba {name}"
-# navigator/widgets/manager/manager/encoding.py:113
+# navigator/widgets/manager/manager/encoding.py:119
 "Decoding {name}" = "Inasimbua {name}"
-# navigator/widgets/manager/manager/encoding.py:764
+# navigator/widgets/manager/manager/encoding.py:826
 "Convert them as root?" = "Zibadilishe kama root?"
-# navigator/widgets/manager/manager/encoding.py:787
+# navigator/widgets/manager/manager/encoding.py:849
 "{n} file was refused permission:" = ["Faili {n} ilinyimwa ruhusa:", "Faili {n} zilinyimwa ruhusa:"]
-# navigator/widgets/manager/manager/encoding.py:806
+# navigator/widgets/manager/manager/encoding.py:868
 "looks binary" = "inaonekana kuwa ya binary"
-# navigator/widgets/manager/manager/encoding.py:807
+# navigator/widgets/manager/manager/encoding.py:869
 "not UTF-8, and no encoding was chosen to read it as" = "si UTF-8, na hakuna usimbaji uliochaguliwa wa kuisoma"
-# navigator/widgets/manager/manager/encoding.py:810
+# navigator/widgets/manager/manager/encoding.py:872
 "too large" = "kubwa mno"
-# navigator/widgets/manager/manager/encoding.py:816
+# navigator/widgets/manager/manager/encoding.py:878
 "{n} file left alone:" = ["Faili {n} imeachwa ilivyo:", "Faili {n} zimeachwa zilivyo:"]
-# navigator/widgets/manager/manager/encoding.py:817
+# navigator/widgets/manager/manager/encoding.py:879
 "{n} file could not be converted:" = ["Faili {n} haikuweza kubadilishwa:", "Faili {n} hazikuweza kubadilishwa:"]
-# navigator/widgets/manager/manager/encoding.py:279
+# navigator/widgets/manager/manager/encoding.py:298
 "The input file is too small to UU-Encode." = "Faili ya kuingiza ni ndogo mno kusimbwa kwa UU."
-# navigator/widgets/manager/manager/encoding.py:431
+# navigator/widgets/manager/manager/encoding.py:457
 "{n} checksum file already exists.\nOK to overwrite it?" = ["Faili {n} ya checksum tayari ipo.\nIandike juu yake?", "Faili {n} za checksum tayari zipo.\nZiandike juu yake?"]
-# navigator/widgets/manager/manager/encoding.py:458
+# navigator/widgets/manager/manager/encoding.py:488
 "{n} checksum file could not be written:" = ["Faili {n} ya checksum haikuweza kuandikwa:", "Faili {n} za checksum hazikuweza kuandikwa:"]
-# navigator/widgets/manager/manager/encoding.py:486
+# navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Inathibitisha checksum"
-# navigator/widgets/manager/manager/encoding.py:589
+# navigator/widgets/manager/manager/encoding.py:621
 "Encrypt them as root?" = "Zisimbe fiche kama root?"
-# navigator/widgets/manager/manager/encoding.py:600
+# navigator/widgets/manager/manager/encoding.py:640
 "{n} file could not be encrypted:" = ["Faili {n} haikuweza kusimbwa fiche:", "Faili {n} hazikuweza kusimbwa fiche:"]
-# navigator/widgets/manager/manager/encoding.py:660
+# navigator/widgets/manager/manager/encoding.py:716
 "Decrypt them as root?" = "Zisimbue kama root?"
-# navigator/widgets/manager/manager/encoding.py:664
+# navigator/widgets/manager/manager/encoding.py:720
 "The passphrase is wrong. Type it again:" = "Kaulisiri si sahihi. Iandike tena:"
-# navigator/widgets/manager/manager/encoding.py:666
+# navigator/widgets/manager/manager/encoding.py:722
 "{n} file needs a passphrase:" = ["Faili {n} inahitaji kaulisiri:", "Faili {n} zinahitaji kaulisiri:"]
-# navigator/widgets/manager/manager/encoding.py:693
+# navigator/widgets/manager/manager/encoding.py:750
 "{n} file could not be decrypted:" = ["Faili {n} haikuweza kusimbuliwa:", "Faili {n} hazikuweza kusimbuliwa:"]
-# navigator/widgets/manager/manager/encoding.py:352
+# navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Inagawanya {name}"
-# navigator/widgets/manager/manager/encoding.py:442
+# navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Andika faili zao za checksum kama root?"
-# navigator/widgets/manager/manager/encoding.py:667
+# navigator/widgets/manager/manager/encoding.py:723
 "Passphrase" = "Kaulisiri"
-# navigator/widgets/manager/manager/encoding.py:808
+# navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "usimbaji hauwezi kuandika herufi katika {place}"
-# navigator/widgets/manager/manager/encoding.py:337
+# navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Inaunganisha {name}"
-# navigator/widgets/manager/manager/encoding.py:639, navigator/widgets/manager/manager/manager.py:527
+# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
 "No encrypted file is tagged or at the cursor" = "Hakuna faili iliyosimbwa fiche iliyowekwa alama au iliyo kwenye kishale"
-# navigator/widgets/manager/manager/erasing.py:113
-"OK to move {n} file to the Trash?" = ["Hamisha faili {n} kwenye Pipa la taka?", "Hamisha faili {n} kwenye Pipa la taka?"]
 # navigator/widgets/manager/manager/erasing.py:115
+"OK to move {n} file to the Trash?" = ["Hamisha faili {n} kwenye Pipa la taka?", "Hamisha faili {n} kwenye Pipa la taka?"]
+# navigator/widgets/manager/manager/erasing.py:117
 "OK to delete {n} file?" = ["Futa faili {n}?", "Futa faili {n}?"]
-# navigator/widgets/manager/manager/helpers.py:97
+# navigator/widgets/manager/manager/helpers.py:115
 "Copy {n} file to {target}" = ["Nakili faili {n} kwenda {target}", "Nakili faili {n} kwenda {target}"]
-# navigator/widgets/manager/manager/helpers.py:238
+# navigator/widgets/manager/manager/helpers.py:256
 "Only on the local disk" = "Kwenye diski ya ndani pekee"
 # navigator/widgets/manager/manager/helpers.py:38
 "T~y~pe" = "~A~ina"
-# navigator/widgets/manager/manager/helpers.py:94
+# navigator/widgets/manager/manager/helpers.py:112
 "Erase {n} file" = ["Futa faili {n}", "Futa faili {n}"]
-# navigator/widgets/manager/manager/helpers.py:96
+# navigator/widgets/manager/manager/helpers.py:114
 "Move {n} file to {target}" = ["Hamisha faili {n} kwenda {target}", "Hamisha faili {n} kwenda {target}"]
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
 "Simple" = "Rahisi"
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29
 "Detailed" = "Kina"
-# navigator/widgets/manager/manager/helpers.py:237
+# navigator/widgets/manager/manager/helpers.py:255
 "Not as root: the command runs as you" = "Si kama root: amri inaendeshwa kama wewe"
-# navigator/widgets/manager/manager/helpers.py:274
+# navigator/widgets/manager/manager/helpers.py:292
 "~L~ink" = "~K~iungo"
-# navigator/widgets/manager/manager/helpers.py:320
+# navigator/widgets/manager/manager/helpers.py:347
 "Needs the desktop's gio or KDE's kioclient command" = "Inahitaji amri ya gio ya eneo-kazi au kioclient ya KDE"
-# navigator/widgets/manager/manager/helpers.py:138
+# navigator/widgets/manager/manager/helpers.py:156
 "Hidden files are not shown" = "Faili fiche hazionyeshwi"
-# navigator/widgets/manager/manager/helpers.py:140
+# navigator/widgets/manager/manager/helpers.py:158
 "The directories below are shown the same way" = "Folda zilizo chini zinaonyeshwa kwa njia ileile"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~R~emove this folder" = "~O~ndoa folda hii"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~A~dd this folder" = "~O~ngeza folda hii"
-# navigator/widgets/manager/manager/helpers.py:91
+# navigator/widgets/manager/manager/helpers.py:109
 "Copy {name} to {target}" = "Nakili {name} kwenda {target}"
-# navigator/widgets/manager/manager/helpers.py:117
+# navigator/widgets/manager/manager/helpers.py:135
 "Erasing the file" = "Inafuta faili"
-# navigator/widgets/manager/manager/helpers.py:118
+# navigator/widgets/manager/manager/helpers.py:136
 "Erasing the directory" = "Inafuta folda"
-# navigator/widgets/manager/manager/helpers.py:119
+# navigator/widgets/manager/manager/helpers.py:137
 "Moving to the Trash" = "Inahamisha kwenye Pipa la taka"
-# navigator/widgets/manager/manager/helpers.py:120
+# navigator/widgets/manager/manager/helpers.py:138
 "Changing attributes of" = "Inabadilisha sifa za"
-# navigator/widgets/manager/manager/helpers.py:134
+# navigator/widgets/manager/manager/helpers.py:152
 "View mode: {mode}" = "Hali ya mwonekano: {mode}"
-# navigator/widgets/manager/manager/helpers.py:186
+# navigator/widgets/manager/manager/helpers.py:204
 "Mounted now, not a bookmark" = "Imepachikwa sasa, si alamisho"
-# navigator/widgets/manager/manager/helpers.py:188
+# navigator/widgets/manager/manager/helpers.py:206
 "Not there now" = "Haipo sasa"
-# navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/manager/manager/helpers.py:308
 "Not connected" = "Haijaunganishwa"
-# navigator/widgets/manager/manager/helpers.py:88
+# navigator/widgets/manager/manager/helpers.py:106
 "Erase {name}" = "Futa {name}"
-# navigator/widgets/manager/manager/helpers.py:90
+# navigator/widgets/manager/manager/helpers.py:108
 "Move {name} to {target}" = "Hamisha {name} kwenda {target}"
-# navigator/widgets/manager/manager/helpers.py:131
+# navigator/widgets/manager/manager/helpers.py:149
 "Sorted by {mode}, reversed" = "Imepangwa kwa {mode}, kinyume"
-# navigator/widgets/manager/manager/helpers.py:132
+# navigator/widgets/manager/manager/helpers.py:150
 "Sorted by {mode}" = "Imepangwa kwa {mode}"
-# navigator/widgets/manager/manager/helpers.py:136, navigator/widgets/manager/panel/modes.py:222
+# navigator/widgets/manager/manager/helpers.py:154, navigator/widgets/manager/panel/modes.py:223
 "Only files matching {mask} are shown" = "Faili zinazolingana na {mask} pekee ndizo zinaonyeshwa"
-# navigator/widgets/manager/manager/helpers.py:325
+# navigator/widgets/manager/manager/helpers.py:352
 "~E~dit links..." = "~H~ariri viungo..."
-# navigator/widgets/manager/manager/helpers.py:311
+# navigator/widgets/manager/manager/helpers.py:329, navigator/widgets/manager/manager/helpers.py:338
 "Install {extra}" = "Sakinisha {extra}"
-# navigator/widgets/manager/manager/links.py:190
+# navigator/widgets/manager/manager/links.py:201
 "Find hard links" = "Tafuta viungo vigumu"
-# navigator/widgets/manager/manager/links.py:321
+# navigator/widgets/manager/manager/links.py:332
 "{n} link was left as it was:" = ["Kiungo {n} kiliachwa kilivyokuwa:", "Viungo {n} viliachwa vilivyokuwa:"]
-# navigator/widgets/manager/manager/links.py:203, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
+# navigator/widgets/manager/manager/links.py:214, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
 "Cancel search?" = "Ghairi utafutaji?"
-# navigator/widgets/manager/manager/links.py:216, navigator/widgets/manager/manager/links.py:222
+# navigator/widgets/manager/manager/links.py:227, navigator/widgets/manager/manager/links.py:233
 "Links: {name}" = "Viungo: {name}"
-# navigator/widgets/manager/manager/links.py:221
+# navigator/widgets/manager/manager/links.py:232
 "{found} of {count} names found" = "Majina {found} kati ya {count} yamepatikana"
-# navigator/widgets/manager/manager/links.py:307
+# navigator/widgets/manager/manager/links.py:318
 "a link on the way would lead elsewhere" = "kiungo kilicho njiani kingeelekeza kwingine"
 # navigator/widgets/manager/manager/listings.py:113
 "Panelize" = "Weka kwenye paneli"
@@ -5055,7 +5085,7 @@ flag = "KE"
 "Only in a file panel, not beside it" = "Kwenye paneli ya faili pekee, si kando yake"
 # navigator/widgets/manager/manager/manager.py:484
 "No files are tagged, and the cursor is on none" = "Hakuna faili zilizowekwa alama, na kishale hakiko kwenye yoyote"
-# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:398
+# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:416
 "The command line holds text: the key edits it" = "Mstari wa amri una maandishi: kitufe kinayahariri"
 # navigator/widgets/manager/manager/manager.py:486
 "This drive cannot be written to" = "Hifadhi hii haiwezi kuandikiwa"
@@ -5081,7 +5111,7 @@ flag = "KE"
 "fzf is not installed, or the shell is not bash or zsh" = "fzf haijasakinishwa, au ganda si bash wala zsh"
 # navigator/widgets/manager/manager/manager.py:513, navigator/widgets/manager/manager/manager.py:713, navigator/widgets/manager/manager/manager.py:740
 "The cursor is not on a file" = "Kishale hakiko kwenye faili"
-# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:381
+# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:399
 "Neither GIO nor KIO is installed" = "Wala GIO wala KIO haijasakinishwa"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Hakuna eneo-kazi la michoro la kuifungulia"
@@ -5117,7 +5147,7 @@ flag = "KE"
 "The file clipboard is empty" = "Ubao wa kunakili wa faili ni mtupu"
 # navigator/widgets/manager/manager/manager.py:669
 "File Manager Setup's Del erases is off" = "Del hufuta katika Usanidi wa kidhibiti faili imezimwa"
-# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:339
+# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:349
 "The cursor is on no file" = "Kishale hakiko kwenye faili yoyote"
 # navigator/widgets/manager/manager/manager.py:688
 "Not inside an archive" = "Si ndani ya jalada"
@@ -5139,15 +5169,15 @@ flag = "KE"
 "Remembered directories" = "Folda zilizokumbukwa"
 # navigator/widgets/manager/manager/navigation.py:220
 "~C~lose tree" = "~F~unga mti"
-# navigator/widgets/manager/manager/navigation.py:354
+# navigator/widgets/manager/manager/navigation.py:362
 "Bookmarks" = "Alamisho"
 # navigator/widgets/manager/manager/navigation.py:131
 "Store this directory\nas bookmark {slot}?" = "Hifadhi folda hii\nkama alamisho {slot}?"
-# navigator/widgets/manager/manager/navigation.py:339
+# navigator/widgets/manager/manager/navigation.py:340
 "A place inside an archive cannot be bookmarked" = "Mahali ndani ya jalada hapawezi kuwekwa alamisho"
 # navigator/widgets/manager/manager/navigation.py:178
 "and below" = "na chini yake"
-# navigator/widgets/manager/manager/navigation.py:357
+# navigator/widgets/manager/manager/navigation.py:365
 "Label" = "Lebo"
 # navigator/widgets/manager/manager/navigation.py:186
 "Forget" = "Sahau"
@@ -5157,41 +5187,41 @@ flag = "KE"
 "No directory has settings of its own" = "Hakuna folda yenye mipangilio yake yenyewe"
 # navigator/widgets/manager/manager/navigation.py:77
 "Directory {place} is not there" = "Folda {place} haipo"
-# navigator/widgets/manager/manager/opening.py:448
+# navigator/widgets/manager/manager/opening.py:469
 "~I~nternal editor" = "Kihariri cha ~n~dani"
-# navigator/widgets/manager/manager/opening.py:543, navigator/widgets/manager/manager/opening.py:592
+# navigator/widgets/manager/manager/opening.py:564, navigator/widgets/manager/manager/opening.py:613
 "No such directory" = "Hakuna folda kama hiyo"
-# navigator/widgets/manager/manager/opening.py:606
+# navigator/widgets/manager/manager/opening.py:627
 "$EDITOR edits a file on another drive only once it is there" = "$EDITOR huhariri faili kwenye hifadhi nyingine tu ikishafika hapa"
-# navigator/widgets/manager/manager/opening.py:450
+# navigator/widgets/manager/manager/opening.py:471
 "Choose editor" = "Chagua kihariri"
-# navigator/widgets/manager/manager/opening.py:74
+# navigator/widgets/manager/manager/opening.py:76
 "Reading file attributes" = "Inasoma sifa za faili"
-# navigator/widgets/manager/manager/opening.py:349, navigator/widgets/manager/manager/opening.py:279, navigator/widgets/manager/manager/opening.py:297 ...
+# navigator/widgets/manager/manager/opening.py:370, navigator/widgets/manager/manager/opening.py:300, navigator/widgets/manager/manager/opening.py:318 ...
 "Cannot view file" = "Haiwezi kutazama faili"
-# navigator/widgets/manager/manager/opening.py:298, navigator/widgets/manager/manager/opening.py:273, navigator/widgets/manager/manager/opening.py:312
+# navigator/widgets/manager/manager/opening.py:319, navigator/widgets/manager/manager/opening.py:294, navigator/widgets/manager/manager/opening.py:333
 "{name}: not a dBase or SQLite file" = "{name}: si faili ya dBase wala SQLite"
 # navigator/widgets/manager/manager/panel_options.py:97
 "Branch: {path}" = "Tawi: {path}"
-# navigator/widgets/manager/manager/renaming.py:248
+# navigator/widgets/manager/manager/renaming.py:269, navigator/widgets/manager/manager/renaming.py:240, navigator/widgets/manager/manager/renaming.py:104
 "Rename" = "Pa jina"
-# navigator/widgets/manager/manager/renaming.py:100
+# navigator/widgets/manager/manager/renaming.py:112
 "a name cannot hold a /" = "jina haliwezi kuwa na /"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "Buruta ili kubadilisha ukubwa wa paneli"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "Kidhibiti faili {left},{right}"
-# navigator/widgets/manager/manager/undo_trash.py:300
+# navigator/widgets/manager/manager/undo_trash.py:348
 "Do you wish to empty the Trash?\n{n} item will be erased for good." = ["Unataka kumwaga Pipa la taka?\nKipengee {n} kitafutwa kabisa.", "Unataka kumwaga Pipa la taka?\nVipengee {n} vitafutwa kabisa."]
-# navigator/widgets/manager/manager/undo_trash.py:133
+# navigator/widgets/manager/manager/undo_trash.py:161
 "{n} entry changed since the copy, kept:" = ["Kipengee {n} kimebadilika tangu kunakiliwa, kimebaki:", "Vipengee {n} vimebadilika tangu kunakiliwa, vimebaki:"]
-# navigator/widgets/manager/manager/undo_trash.py:217
+# navigator/widgets/manager/manager/undo_trash.py:250
 "{name} is not empty any more" = "{name} si tupu tena"
-# navigator/widgets/manager/manager/undo_trash.py:219
+# navigator/widgets/manager/manager/undo_trash.py:252
 "Cannot remove directory {name}: {error}" = "Haiwezi kuondoa folda {name}: {error}"
-# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:651
+# navigator/widgets/manager/manager/undo_trash.py:346, navigator/widgets/manager/manager/undo_trash.py:350, navigator/widgets/shell/commands.py:651
 "Empty Trash" = "Mwaga Pipa la taka"
-# navigator/widgets/manager/manager/undo_trash.py:298
+# navigator/widgets/manager/manager/undo_trash.py:346
 "The Trash is empty" = "Pipa la taka ni tupu"
 # navigator/widgets/manager/panel/drag.py:80
 "{n} selected file" = ["Faili {n} iliyochaguliwa", "Faili {n} zilizochaguliwa"]
@@ -5201,7 +5231,7 @@ flag = "KE"
 "No files selected" = "Hakuna faili zilizochaguliwa"
 # navigator/widgets/manager/panel/info_lines.py:59
 "~{n:,}({packed:,})~ byte" = ["baiti ~{n:,}({packed:,})~", "baiti ~{n:,}({packed:,})~"]
-# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1173
+# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1211
 "~{n:,}~ free byte on ~{mount}" = ["baiti ~{n:,}~ huru kwenye ~{mount}", "baiti ~{n:,}~ huru kwenye ~{mount}"]
 # navigator/widgets/manager/panel/info_lines.py:137
 "~Packed:~ {packed} ~Ratio:~ {ratio}" = "~Imebanwa:~ {packed} ~Uwiano:~ {ratio}"
@@ -5211,37 +5241,37 @@ flag = "KE"
 "an unknown place" = "mahali pasipojulikana"
 # navigator/widgets/manager/panel/info_lines.py:157, navigator/widgets/manager/panel/info_lines.py:226
 "From {path}, deleted {when}" = "Kutoka {path}, ilifutwa {when}"
-# navigator/widgets/manager/panel/modes.py:213
+# navigator/widgets/manager/panel/modes.py:214
 "A read-only file system: nothing here can be changed" = "Mfumo wa faili wa kusoma pekee: hakuna kinachoweza kubadilishwa hapa"
-# navigator/widgets/manager/panel/modes.py:284
-"The file's name" = "Jina faili"
-# navigator/widgets/manager/panel/modes.py:285
-"The file's size" = "Ukubwa wa faili"
-# navigator/widgets/manager/panel/modes.py:286
-"The size packed in the archive" = "Ukubwa uliobanwa katika jalada"
-# navigator/widgets/manager/panel/modes.py:287
-"The packed size as a percentage of the original" = "Ukubwa uliobanwa kama asilimia ya ule halisi"
 # navigator/widgets/manager/panel/modes.py:288
-"Permissions: the owner's, the group's and others'" = "Ruhusa: za mmiliki, za kikundi na za wengine"
+"The file's name" = "Jina faili"
 # navigator/widgets/manager/panel/modes.py:289
-"How many names the file has: its hard links" = "Faili ina majina mangapi: viungo vyake vigumu"
+"The file's size" = "Ukubwa wa faili"
 # navigator/widgets/manager/panel/modes.py:290
-"The owner and group" = "Mmiliki na kikundi"
+"The size packed in the archive" = "Ukubwa uliobanwa katika jalada"
 # navigator/widgets/manager/panel/modes.py:291
+"The packed size as a percentage of the original" = "Ukubwa uliobanwa kama asilimia ya ule halisi"
+# navigator/widgets/manager/panel/modes.py:292
+"Permissions: the owner's, the group's and others'" = "Ruhusa: za mmiliki, za kikundi na za wengine"
+# navigator/widgets/manager/panel/modes.py:293
+"How many names the file has: its hard links" = "Faili ina majina mangapi: viungo vyake vigumu"
+# navigator/widgets/manager/panel/modes.py:294
+"The owner and group" = "Mmiliki na kikundi"
+# navigator/widgets/manager/panel/modes.py:295
 "When the file was last modified" = "Faili ilipobadilishwa mara ya mwisho"
-# navigator/widgets/manager/panel/modes.py:216
+# navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "Folda hii inaweka mpangilio wake wa kupanga, mwonekano na kinyago cha faili"
-# navigator/widgets/manager/panel/modes.py:233
+# navigator/widgets/manager/panel/modes.py:234
 "{n} commit ahead of its upstream" = ["Commit {n} mbele ya upstream yake", "Commit {n} mbele ya upstream yake"]
-# navigator/widgets/manager/panel/modes.py:235
+# navigator/widgets/manager/panel/modes.py:236
 "{n} commit behind its upstream" = ["Commit {n} nyuma ya upstream yake", "Commit {n} nyuma ya upstream yake"]
-# navigator/widgets/manager/panel/modes.py:174
+# navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "Kubofya hupanga kwa {order}"
-# navigator/widgets/manager/panel/modes.py:218
+# navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "Inaonyeshwa kwa mipangilio iliyokumbukwa kwa {path} na chini yake"
-# navigator/widgets/manager/panel/modes.py:229
+# navigator/widgets/manager/panel/modes.py:230
 "Git work tree, HEAD detached at {commit}" = "Mti wa kazi wa Git, HEAD imetenganishwa kwenye {commit}"
-# navigator/widgets/manager/panel/modes.py:231
+# navigator/widgets/manager/panel/modes.py:232
 "Git work tree, on {branch}" = "Mti wa kazi wa Git, kwenye {branch}"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "Bandika kutoka ~u~bao wa kunakili"
@@ -5289,21 +5319,21 @@ flag = "KE"
 "View mode: simple, detailed or list" = "Hali ya mwonekano: rahisi, kina au orodha"
 # navigator/widgets/manager/panel/option_items.py:57
 "Sort order" = "Mpangilio wa kupanga"
-# navigator/widgets/manager/panel/painting.py:192
+# navigator/widgets/manager/panel/painting.py:215
 "R/O" = "R/O"
-# navigator/widgets/manager/panel/painting.py:466
+# navigator/widgets/manager/panel/painting.py:503
 "Reading directory..." = "Inasoma folda..."
-# navigator/widgets/manager/panel/painting.py:497, navigator/lib/drives/base.py
+# navigator/widgets/manager/panel/painting.py:537, navigator/lib/drives/base.py
 "Packed" = "Imebanwa"
-# navigator/widgets/manager/panel/painting.py:498
+# navigator/widgets/manager/panel/painting.py:538
 "%" = "%"
-# navigator/widgets/manager/panel/panel.py:1154
+# navigator/widgets/manager/panel/panel.py:1192
 "Clipboard: ~{n}~ file to move" = ["Ubao wa kunakili: faili ~{n}~ ya kuhamisha", "Ubao wa kunakili: faili ~{n}~ za kuhamisha"]
-# navigator/widgets/manager/panel/panel.py:1156
+# navigator/widgets/manager/panel/panel.py:1194
 "Clipboard: ~{n}~ file to copy" = ["Ubao wa kunakili: faili ~{n}~ ya kunakili", "Ubao wa kunakili: faili ~{n}~ za kunakili"]
-# navigator/widgets/manager/panel/panel.py:1164
+# navigator/widgets/manager/panel/panel.py:1202
 "Total: ~{n:,}~ file with {total}" = ["Jumla: faili ~{n:,}~ yenye {total}", "Jumla: faili ~{n:,}~ zenye {total}"]
-# navigator/widgets/manager/panel/panel.py:1175
+# navigator/widgets/manager/panel/panel.py:1213
 "~{size}~ free on ~{mount}" = "~{size}~ huru kwenye ~{mount}"
 # navigator/widgets/manager/panel/quick_search.py:106
 "Search:" = "Tafuta:"
@@ -5441,6 +5471,38 @@ flag = "KE"
 "Cannot make {path}: {error}" = "Haiwezi kuunda {path}: {error}"
 # navigator/widgets/setup/key_bindings_dialog/key_bindings_dialog.py:160
 "{key} is the global key for {command}, which is\nlooked at first. Bind it here anyway?" = "{key} ni kitufe cha jumla cha {command}, ambacho\nhutazamwa kwanza. Kiweke hapa hata hivyo?"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:59, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:75
+"No plugins" = "Hakuna programu-jalizi"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:76
+"No release of it is for this Navigator, Python or machine." = "Hakuna toleo lake kwa Navigator hii, Python au mashine hii."
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:52
+"(installed: {version})" = "(imesakinishwa: {version})"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:34
+"Removed after a restart" = "Itafutwa ikianza upya"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:36
+"Off after a restart" = "Itazimwa ikianza upya"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:38
+"On after a restart" = "Itawashwa ikianza upya"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:46
+"Not for this Navigator" = "Si ya Navigator hii"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:169
+"{source} comes from no plugin index, and a plugin runs with your rights. Install it?" = "{source} haitoki kwenye faharasa yoyote ya programu-jalizi, na programu-jalizi huendeshwa kwa haki zako. Isakinishwe?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:77
+"Changes take effect when Navigator restarts." = "Mabadiliko yataanza kufanya kazi Navigator itakapoanzishwa upya."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:40
+"{version} after a restart" = "{version} ikianza upya"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:183
+"Reading the plugin index" = "Inasoma faharasa ya programu-jalizi"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:162, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:170
+"Install plugin" = "Sakinisha programu-jalizi"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:163
+"~W~heel, zip or https:// address" = "~W~heel, zip au anwani ya https://"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:198
+"Installing {name}" = "Inasakinisha {name}"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:149
+"Also remove its settings, tables and files?" = "Ondoa pia mipangilio, majedwali na faili zake?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:145
+"Remove {name}?" = "Ondoa {name}?"
 # navigator/widgets/setup/savers_page/savers_page.py:33
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Viokoa skrini vinavyopokezana skrini ikipumzika; Ondoa huondoa kilicho kwenye kishale"
 # navigator/widgets/setup/savers_page/savers_page.py:34
@@ -5497,7 +5559,7 @@ flag = "KE"
 "Open project" = "Fungua mradi"
 # navigator/widgets/shell/commands.py:168
 "Open recent project" = "Fungua mradi wa karibuni"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:477, navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
 "Projects" = "Miradi"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Pachika"
@@ -5549,65 +5611,65 @@ flag = "KE"
 "Screen Rest" = "Pumziko la Skrini"
 # navigator/widgets/shell/commands.py:784
 "System Setup" = "Usanidi wa Mfumo"
-# navigator/widgets/shell/commands.py:825
+# navigator/widgets/shell/commands.py:833
 "File Manager Setup" = "Usanidi wa Kidhibiti Faili"
-# navigator/widgets/shell/commands.py:831
+# navigator/widgets/shell/commands.py:839
 "Information Panel" = "Paneli ya Taarifa"
-# navigator/widgets/shell/commands.py:837
+# navigator/widgets/shell/commands.py:845
 "Column Defaults" = "Chaguo-msingi za Safu Wima"
-# navigator/widgets/shell/commands.py:843
+# navigator/widgets/shell/commands.py:851
 "Highlight Groups" = "Vikundi vya Kuangazia"
-# navigator/widgets/shell/commands.py:849
+# navigator/widgets/shell/commands.py:857
 "Quick Run File" = "Faili ya Kuendesha Haraka"
-# navigator/widgets/shell/commands.py:855
+# navigator/widgets/shell/commands.py:863
 "Extension File" = "Faili ya Viendelezi"
-# navigator/widgets/shell/commands.py:861
-"Highlight File" = "Faili ya Kuangazia"
 # navigator/widgets/shell/commands.py:869
-"Language Servers File" = "Faili ya Seva za Lugha"
+"Highlight File" = "Faili ya Kuangazia"
 # navigator/widgets/shell/commands.py:877
+"Language Servers File" = "Faili ya Seva za Lugha"
+# navigator/widgets/shell/commands.py:885
 "Macro File" = "Faili ya Makro"
-# navigator/widgets/shell/commands.py:883
+# navigator/widgets/shell/commands.py:891
 "Viewers" = "Vitazamaji"
-# navigator/widgets/shell/commands.py:889
+# navigator/widgets/shell/commands.py:897
 "Editors" = "Vihariri"
-# navigator/widgets/shell/commands.py:907
+# navigator/widgets/shell/commands.py:915
 "Panel Defaults" = "Chaguo-msingi za Paneli"
-# navigator/widgets/shell/commands.py:917
+# navigator/widgets/shell/commands.py:925
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:929
-"Term" = "Kituo"
 # navigator/widgets/shell/commands.py:937
+"Term" = "Kituo"
+# navigator/widgets/shell/commands.py:945
 "Docker shell" = "Ganda la Docker"
-# navigator/widgets/shell/commands.py:944
-"Podman shell" = "Ganda la Podman"
 # navigator/widgets/shell/commands.py:952
+"Podman shell" = "Ganda la Podman"
+# navigator/widgets/shell/commands.py:960
 "adb shell" = "Ganda la adb"
-# navigator/widgets/shell/commands.py:961
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:968
-"Podman" = "Podman"
-# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
-"Android" = "Android"
 # navigator/widgets/shell/commands.py:987
+"Docker" = "Docker"
+# navigator/widgets/shell/commands.py:994
+"Podman" = "Podman"
+# navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
+"Android" = "Android"
+# navigator/widgets/shell/commands.py:1013
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:996
+# navigator/widgets/shell/commands.py:1022
 "Discon" = "Tenga"
-# navigator/widgets/shell/commands.py:1005
+# navigator/widgets/shell/commands.py:1031
 "Unroot" = "-Root"
-# navigator/widgets/shell/commands.py:1014
+# navigator/widgets/shell/commands.py:1040
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1029
+# navigator/widgets/shell/commands.py:1055
 "Comms" = "Mawas."
-# navigator/widgets/shell/commands.py:1037
+# navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1046
+# navigator/widgets/shell/commands.py:1072
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1058
+# navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1066
+# navigator/widgets/shell/commands.py:1092
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1077
+# navigator/widgets/shell/commands.py:1103
 "Backgr" = "Nyuma"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Ganda la root: amri zinaendeshwa kama root hadi ufikiaji wa root ufungwe"
@@ -5695,7 +5757,7 @@ flag = "KE"
 "It closes after {n} idle minute" = ["Hufungwa baada ya dakika {n} ya kutotumika", "Hufungwa baada ya dakika {n} za kutotumika"]
 # navigator/widgets/shell/root_mark.py:60
 "Click, or {menu}, to close it now" = "Bofya, au {menu}, kuufunga sasa"
-# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:544
+# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "Funga ufikiaji wa ~r~oot"
 # navigator/widgets/shell/service_list/service_list.py:46
 "Unit" = "Kipashio"
@@ -5775,111 +5837,109 @@ flag = "KE"
 "Not a palette:\n{error}" = "Si paleti:\n{error}"
 # navigator/widgets/shell/shell/console_keys.py:75
 "Use arrows to move area\nUse Shift-Arrows to change area size\n\nAfter selecting press Enter to place\narea image into the clipboard" = "Tumia mishale kusogeza eneo\nTumia Shift-Mishale kubadilisha ukubwa wa eneo\n\nBaada ya kuchagua bonyeza Enter kuweka\npicha ya eneo kwenye ubao wa kunakili"
-# navigator/widgets/shell/shell/links.py:471, navigator/widgets/shell/shell/links.py:464
+# navigator/widgets/shell/shell/links.py:485, navigator/widgets/shell/shell/links.py:478
 "Disconnect" = "Tenganisha"
-# navigator/widgets/shell/shell/links.py:545
+# navigator/widgets/shell/shell/links.py:559
 "End root access now; the console goes back to your own shell" = "Maliza ufikiaji wa root sasa; koni inarudi kwenye ganda lako mwenyewe"
-# navigator/widgets/shell/shell/links.py:227, navigator/widgets/shell/shell/links.py:509
-"{protocol} link" = "Kiungo cha {protocol}"
-# navigator/widgets/shell/shell/links.py:462
+# navigator/widgets/shell/shell/links.py:476
 "Close the {protocol} connection to {host}?" = "Funga muunganisho wa {protocol} kwa {host}?"
-# navigator/widgets/shell/shell/links.py:504
+# navigator/widgets/shell/shell/links.py:518
 "Remote drive {name} is not accessible: {reason}" = "Hifadhi ya mbali {name} haifikiki: {reason}"
-# navigator/widgets/shell/shell/links.py:260
+# navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Nenosiri halikuhifadhiwa kwenye keyring: {reason}"
-# navigator/widgets/shell/shell/links.py:281
+# navigator/widgets/shell/shell/links.py:295
 "Wrong password for rclone's configuration. Try again:" = "Nenosiri si sahihi kwa usanidi wa rclone. Jaribu tena:"
-# navigator/widgets/shell/shell/links.py:282
+# navigator/widgets/shell/shell/links.py:296
 "Password for rclone's configuration:" = "Nenosiri la usanidi wa rclone:"
-# navigator/widgets/shell/shell/links.py:293
+# navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "Kaulisiri si sahihi kwa {key}. Jaribu tena:"
-# navigator/widgets/shell/shell/links.py:294
+# navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "Kaulisiri ya {key}:"
-# navigator/widgets/shell/shell/links.py:276
+# navigator/widgets/shell/shell/links.py:290
 "Wrong secret key for {who}. Try again:" = "Ufunguo wa siri si sahihi kwa {who}. Jaribu tena:"
-# navigator/widgets/shell/shell/links.py:277
+# navigator/widgets/shell/shell/links.py:291
 "Secret key for {who}:" = "Ufunguo wa siri wa {who}:"
-# navigator/widgets/shell/shell/links.py:252
+# navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "Inaunganisha na {host} kupitia {protocol}"
-# navigator/widgets/shell/shell/links.py:284
+# navigator/widgets/shell/shell/links.py:298
 "Wrong {protocol} password for {who}. Try again:" = "Nenosiri la {protocol} si sahihi kwa {who}. Jaribu tena:"
-# navigator/widgets/shell/shell/links.py:285
+# navigator/widgets/shell/shell/links.py:299
 "{protocol} password for {who}:" = "Nenosiri la {protocol} la {who}:"
-# navigator/widgets/shell/shell/links.py:577
+# navigator/widgets/shell/shell/links.py:591
 "The console could not be made root's: {reason}" = "Koni haikuweza kufanywa ya root: {reason}"
 # navigator/widgets/shell/shell/running.py:237
 "Elapsed time: {time}" = "Muda uliopita: {time}"
 # navigator/widgets/shell/shell/running.py:197
 "No file manager is open to panelize into" = "Hakuna kidhibiti faili kilicho wazi cha kuweka kwenye paneli"
-# navigator/widgets/shell/shell/shell.py:309
+# navigator/widgets/shell/shell/shell.py:319
 "Interface Setup hides the command line" = "Usanidi wa Kiolesura huficha mstari wa amri"
-# navigator/widgets/shell/shell/shell.py:310
+# navigator/widgets/shell/shell/shell.py:320
 "No file panels are open" = "Hakuna paneli za faili zilizo wazi"
-# navigator/widgets/shell/shell/shell.py:348
+# navigator/widgets/shell/shell/shell.py:358
 "No connection is open" = "Hakuna muunganisho ulio wazi"
-# navigator/widgets/shell/shell/shell.py:363
+# navigator/widgets/shell/shell/shell.py:381
 "No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "Hakuna njia ya root: Ufikiaji wa root katika Usanidi wa Mfumo unasema Usitoe kamwe, au hakuna sudo wala pkexec"
-# navigator/widgets/shell/shell/shell.py:413
+# navigator/widgets/shell/shell/shell.py:431
 "A command is still running" = "Amri bado inaendeshwa"
-# navigator/widgets/shell/shell/shell.py:308
+# navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Kihariri pekee kina mionekano"
-# navigator/widgets/shell/shell/shell.py:314
+# navigator/widgets/shell/shell/shell.py:324
 "There is no /proc to read processes from" = "Hakuna /proc ya kusoma michakato"
-# navigator/widgets/shell/shell/shell.py:322
+# navigator/widgets/shell/shell/shell.py:332
 "There is no /proc/stat to read the processors from" = "Hakuna /proc/stat ya kusoma vichakataji"
-# navigator/widgets/shell/shell/shell.py:357
+# navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Hakuna ufikiaji wa root ulio wazi"
-# navigator/widgets/shell/shell/shell.py:362
+# navigator/widgets/shell/shell/shell.py:380
 "Navigator runs as root already" = "Navigator tayari inaendeshwa kama root"
-# navigator/widgets/shell/shell/shell.py:367
+# navigator/widgets/shell/shell/shell.py:385
 "Nothing is running in the background" = "Hakuna kinachoendeshwa chinichini"
-# navigator/widgets/shell/shell/shell.py:387
+# navigator/widgets/shell/shell/shell.py:405
 "Only in a file panel or the console" = "Katika paneli ya faili au koni tu"
-# navigator/widgets/shell/shell/shell.py:395
+# navigator/widgets/shell/shell/shell.py:413
 "File Manager Setup's Space toggles is off" = "Space hubadilisha katika Usanidi wa Kidhibiti Faili imezimwa"
-# navigator/widgets/shell/shell/shell.py:408
+# navigator/widgets/shell/shell/shell.py:426
 "The command line is empty" = "Mstari wa amri ni tupu"
-# navigator/widgets/shell/shell/shell.py:412
+# navigator/widgets/shell/shell/shell.py:430
 "File Manager Setup's Use arrows is off" = "Tumia mishale katika Usanidi wa Kidhibiti Faili imezimwa"
-# navigator/widgets/shell/shell/shell.py:354
+# navigator/widgets/shell/shell/shell.py:372
 "The {command} command is not installed" = "Amri {command} haijasakinishwa"
-# navigator/widgets/shell/shell/shell.py:419
+# navigator/widgets/shell/shell/shell.py:437
 "The shell cannot complete" = "Ganda haliwezi kukamilisha"
-# navigator/widgets/shell/shell/shell.py:197
+# navigator/widgets/shell/shell/shell.py:199
 "No desktop has been saved" = "Hakuna eneo-kazi lililohifadhiwa"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "User menu (global)" = "Menyu ya mtumiaji (ya jumla)"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "Local menu" = "Menyu ya ndani"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "User menu (local)" = "Menyu ya mtumiaji (ya ndani)"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "Global menu" = "Menyu ya jumla"
 # navigator/widgets/shell/shell/user_menu.py:111
 "Cannot edit {path}: {error}" = "Haiwezi kuhariri {path}: {error}"
 # navigator/widgets/shell/shell/user_menu.py:138
 "File {name} not found" = "Faili {name} haikupatikana"
-# navigator/widgets/shell/shell/user_menu.py:293
+# navigator/widgets/shell/shell/user_menu.py:295
 "Cannot write the menu's script: {error}" = "Haiwezi kuandika hati ya menyu: {error}"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File View History" = "Historia ya Kutazama Faili"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File Edit History" = "Historia ya Kuhariri Faili"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track viewing history" = "Fuatilia historia ya kutazama"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Fuatilia historia ya kuhariri"
-# navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/shell/utilities.py:502
 "No project has been opened yet" = "Hakuna mradi uliofunguliwa bado"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Tazama faili"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "Edit file" = "Hariri faili"
-# navigator/widgets/shell/shell/utilities.py:415
+# navigator/widgets/shell/shell/utilities.py:443
 "Set the interface option\n\"{option}\" ON first" = "Washa kwanza chaguo la kiolesura\n\"{option}\""
-# navigator/widgets/shell/shell/utilities.py:282
+# navigator/widgets/shell/shell/utilities.py:308
 "Cannot save the key bindings: {error}" = "Haiwezi kuhifadhi njia za mkato: {error}"
-# navigator/widgets/shell/shell/utilities.py:387
+# navigator/widgets/shell/shell/utilities.py:415
 "Cannot save the settings: {error}" = "Haiwezi kuhifadhi mipangilio: {error}"
 # navigator/widgets/shell/terminal_window/terminal_window.py:30
 "exit status {status}" = "hali ya kutoka {status}"
@@ -6137,21 +6197,21 @@ flag = "KE"
 "{shown} of {lines} lines" = "Mistari {shown} kati ya {lines}"
 # navigator/widgets/viewer/file_viewer/file_viewer.py:239
 "Lines: {pattern}" = "Mistari: {pattern}"
-# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:438
 "No lines match" = "Hakuna mistari inayolingana"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"Markdown" = "Markdown"
-# navigator/widgets/viewer/file_viewer/markup_view.py:98
+# navigator/widgets/viewer/file_viewer/markup_view.py:100
 "Not a markup file, or too big to render" = "Si faili ya markup, au ni kubwa mno kuonyeshwa"
-# navigator/widgets/viewer/file_viewer/markup_view.py:66, navigator/widgets/viewer/file_viewer/markup_view.py:228, navigator/lib/drives/base.py
+# navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "Picha"
-# navigator/widgets/viewer/file_viewer/markup_view.py:72
+# navigator/widgets/viewer/file_viewer/markup_view.py:73
 "reST" = "reST"
-# navigator/widgets/viewer/file_viewer/markup_view.py:94
-"This terminal draws no pictures" = "Kituo hiki hakichori picha"
+# navigator/widgets/viewer/file_viewer/markup_view.py:75
+"Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
+"This terminal draws no pictures" = "Kituo hiki hakichori picha"
+# navigator/widgets/viewer/file_viewer/markup_view.py:98
 "Too big to show as a picture" = "Ni kubwa mno kuonyeshwa kama picha"
-# navigator/widgets/viewer/file_viewer/markup_view.py:227
+# navigator/widgets/viewer/file_viewer/markup_view.py:229
 "{format} {width}×{height}" = "{format} {width}×{height}"
 # navigator/widgets/viewer/file_viewer/painting.py:311, navigator/widgets/viewer/file_viewer/painting.py:300
 "Reading..." = "Inasoma..."
@@ -6161,33 +6221,33 @@ flag = "KE"
 "Byte {hex}, decimal {decimal}, octal {octal}, binary {binary}" = "Baiti {hex}, desimali {decimal}, oktali {octal}, binari {binary}"
 # navigator/widgets/viewer/file_viewer/painting.py:278
 "Character {char}" = "Herufi {char}"
-# navigator/widgets/viewer/file_window/file_window.py:598, navigator/widgets/viewer/viewer_host.py:296
+# navigator/widgets/viewer/file_window/file_window.py:606, navigator/widgets/viewer/viewer_host.py:305
 "Only in the text view" = "Katika mwonekano wa maandishi tu"
-# navigator/widgets/viewer/file_window/file_window.py:326
+# navigator/widgets/viewer/file_window/file_window.py:334
 "This file has no size to follow" = "Faili hii haina ukubwa wa kufuata"
-# navigator/widgets/viewer/file_window/file_window.py:328
+# navigator/widgets/viewer/file_window/file_window.py:336
 "Not for a copy fetched from elsewhere" = "Si kwa nakala iliyoletwa kutoka kwingine"
-# navigator/widgets/viewer/file_window/file_window.py:330
+# navigator/widgets/viewer/file_window/file_window.py:338
 "Not while bytes typed over are not stored" = "Si wakati baiti zilizoandikwa juu hazijahifadhiwa"
-# navigator/widgets/viewer/file_window/file_window.py:332, navigator/widgets/viewer/file_window/file_window.py:622, navigator/widgets/viewer/file_window/file_window.py:617 ...
+# navigator/widgets/viewer/file_window/file_window.py:340, navigator/widgets/viewer/file_window/file_window.py:630, navigator/widgets/viewer/file_window/file_window.py:625 ...
 "Not while the markup is rendered" = "Si wakati markup inaonyeshwa"
-# navigator/widgets/viewer/file_window/file_window.py:600, navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/viewer_host.py:300
+# navigator/widgets/viewer/file_window/file_window.py:608, navigator/widgets/viewer/file_window/file_window.py:628, navigator/widgets/viewer/viewer_host.py:309
 "Not while lines are filtered" = "Si wakati mistari imechujwa"
 # navigator/widgets/viewer/file_window/file_window.py:85
 "View - {path}" = "Tazama - {path}"
-# navigator/widgets/viewer/file_window/file_window.py:595
+# navigator/widgets/viewer/file_window/file_window.py:603
 "Nothing has been typed over in hex" = "Hakuna kilichoandikwa juu katika hex"
-# navigator/widgets/viewer/file_window/file_window.py:611
+# navigator/widgets/viewer/file_window/file_window.py:619
 "Not for a file read across a network" = "Si kwa faili iliyosomwa kupitia mtandao"
-# navigator/widgets/viewer/file_window/file_window.py:612, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
+# navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
 "Nothing is open" = "Hakuna kilicho wazi"
 # navigator/widgets/viewer/file_window/file_window.py:229
 "Information was modified. Save changes?" = "Taarifa zimebadilishwa. Hifadhi mabadiliko?"
-# navigator/widgets/viewer/file_window/file_window.py:267, navigator/widgets/viewer/file_window/file_window.py:279
+# navigator/widgets/viewer/file_window/file_window.py:274, navigator/widgets/viewer/file_window/file_window.py:286
 "Could not write to file {path}: {error}" = "Haikuweza kuandika kwenye faili {path}: {error}"
-# navigator/widgets/viewer/file_window/file_window.py:508
+# navigator/widgets/viewer/file_window/file_window.py:516
 "Not a tree" = "Si mti"
-# navigator/widgets/viewer/file_window/file_window.py:274
+# navigator/widgets/viewer/file_window/file_window.py:281
 "{path} has changed since it was opened. Nothing was written." = "{path} imebadilika tangu ilipofunguliwa. Hakuna kilichoandikwa."
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.py:41
 "Not a regular expression: {error}" = "Si usemi wa kawaida (regex): {error}"
@@ -6199,7 +6259,7 @@ flag = "KE"
 "Nothing is under the cursor" = "Hakuna kitu chini ya kishale"
 # navigator/widgets/viewer/struct_window/struct_window.py:56
 "{format} View - {path}" = "Mwonekano wa {format} - {path}"
-# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:306
+# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:315
 "Nothing has been searched for yet" = "Hakuna kilichotafutwa bado"
 # navigator/widgets/viewer/struct_window/struct_window.py:210
 "Line {line}, column {column}: {message}" = "Mstari {line}, safu wima {column}: {message}"
@@ -6207,7 +6267,7 @@ flag = "KE"
 "Too many nodes to open at once: open the branches one by one" = "Nodi nyingi mno kufunguliwa kwa mara moja: fungua matawi moja moja"
 # navigator/widgets/viewer/struct_window/struct_window.py:190
 "Too big to show as a tree: more than {size} MiB" = "Ni kubwa mno kuonyeshwa kama mti: zaidi ya MiB {size}"
-# navigator/widgets/viewer/viewer_host.py:298
+# navigator/widgets/viewer/viewer_host.py:307
 "Only in the hex and dump views" = "Katika mionekano ya hex na dump tu"
 # navigator/widgets/viewer/viewer_host.py:122
 "Save the file translated\nfrom {encoding} to UTF-8?" = "Hifadhi faili ikiwa imetafsiriwa\nkutoka {encoding} hadi UTF-8?"

@@ -59,7 +59,7 @@ flag = "FI"
 "~U~RI" = "~U~RI"
 # navigator/widgets/drives/link_manager/link_manager.nml:146
 "ssh opt~i~ons" = "~s~sh-valinnat"
-# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards..." = "Oh~j~aukset..."
 # navigator/widgets/drives/link_manager/link_manager.nml:168
 "Copy ~k~ey..." = "Kopioi ~a~vain..."
@@ -131,7 +131,7 @@ flag = "FI"
 "Save ~a~s..." = "Tallenna ~n~imellä..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "Tallenna ~k~aikki..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:593
 "New ~v~iew" = "~U~usi näkymä"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "Avaa tähän tekstiin vielä yksi ikkuna"
@@ -391,15 +391,15 @@ flag = "FI"
 "Auto~i~ndent" = "Aut~o~maattinen sisennys"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
 "~A~uto wrap" = "~A~utomaattinen rivitys"
-# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~J~ustify on wrap" = "~T~asaus rivityksessä"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
 "Widen a wrapped line to the margin" = "Levitä rivitetty rivi reunukseen asti"
-# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~V~ertical blocks" = "Pysty~l~ohkot"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
 "Mark column blocks instead of line ones" = "Merkitse sarakelohkoja rivilohkojen sijaan"
-# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Opti~m~al fill" = "O~p~timaalinen täyttö"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
 "Write blanks as tabs where they reach a tab stop" = "Kirjoita välilyönnit sarkaimina, kun ne ulottuvat sarkainkohtaan"
@@ -413,7 +413,7 @@ flag = "FI"
 "Show long lines wrapped at the edge, the text unchanged" = "Näytä pitkät rivit reunalla rivitettyinä, teksti muuttumatta"
 # navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "~J~aettu esikatselu"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
 "Show a Markdown or HTML text rendered beside itself" = "Näytä Markdown- tai HTML-teksti esitettynä itsensä vieressä"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "~R~ivinumerot"
@@ -477,9 +477,9 @@ flag = "FI"
 "~L~ine number" = "~R~ivi"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:13
 "Format Margins" = "Reunukset"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:70
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:72
 "~L~eft margin" = "Vas. mar~g~inaali"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:82
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:84
 "~R~ight margin" = "Oik. marg~i~naali"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:40
 "~P~aragraph" = "Ka~p~pale"
@@ -571,7 +571,7 @@ flag = "FI"
 "File system flags, such as immutable and append-only" = "Tiedostojärjestelmän liput, kuten muuttumaton ja vain lisäys"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:77
 "Mode" = "Tila"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:35 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:43 ...
 "O~w~ner" = "~O~mistaja"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:100
 "Others" = "Muut"
@@ -591,11 +591,11 @@ flag = "FI"
 "In a directory, only a file's owner may delete or rename it" = "Hakemistossa vain tiedoston omistaja voi poistaa tai nimetä sen uudelleen"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:125
 "~O~ctal" = "Ok~t~aali"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:124
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:135
 "~U~ser" = "~K~äyttäjä"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:154, navigator/widgets/setup/colors_dialog/colors_dialog.nml:30
 "~G~roup" = "~R~yhmä"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:35
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:43
 "~D~ate" = "~P~äivämäärä"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:179, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/setup/country_page/country_page.nml:49 ...
 "~T~ime" = "~A~ika"
@@ -737,7 +737,7 @@ flag = "FI"
 "C~R~ (classic Mac)" = "CR (~k~lassinen Mac)"
 # navigator/widgets/file_ops/convert_text_dialog/convert_text_dialog.nml:68
 "Keep file ~t~imes" = "Säilytä ~a~jat"
-# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:421
+# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:452
 "Rename/move" = "Nimeä/siirrä"
 # navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:69
 "~O~verwrite all existing files" = "~K~orvaa kaikki olemassa olevat"
@@ -767,7 +767,7 @@ flag = "FI"
 "Delete the originals once copied: a move" = "Poista alkuperäiset kopioinnin jälkeen: siirto"
 # navigator/widgets/file_ops/count_progress/count_progress.nml:15
 "Counting directory length" = "Hakemiston koon laskenta"
-# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:299 ...
+# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:314 ...
 "Delete" = "Poisto"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:28
 "Do you wish to move to the Trash" = "Haluatko siirtää roskakoriin"
@@ -777,7 +777,7 @@ flag = "FI"
 "~R~ecursive delete" = "~R~ekursiivinen poisto"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:48
 "Delete directories with everything in them" = "Poista hakemistot kaikkine sisältöineen"
-# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/erasing.py:161
+# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Poista"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
 "Encrypt Files" = "Tiedostojen salaus"
@@ -789,7 +789,7 @@ flag = "FI"
 "ag~e~" = "ag~e~"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
 "Encrypt ~t~o" = "Salaa ~k~enelle"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:669
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
 "~P~assphrase" = "~S~alalause"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
 "~R~ecipients' keys" = "~V~astaanottajien avaimet"
@@ -823,7 +823,7 @@ flag = "FI"
 "Make the archive's directories; off, every file goes straight into the target" = "Luo arkiston hakemistot; pois päältä jokainen tiedosto menee suoraan kohteeseen"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:60
 "Check the archive for errors, writing nothing" = "Tarkista arkisto virheiden varalta kirjoittamatta mitään"
-# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21
+# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21, navigator/widgets/manager/manager/links.py:87
 "Create link" = "Luo linkki"
 # navigator/widgets/file_ops/link_dialog/link_dialog.nml:63, navigator/widgets/manager/advanced_search_dialog/advanced_search_dialog.nml:76
 "S~y~mbolic link" = "Sy~m~bolinen linkki"
@@ -839,7 +839,7 @@ flag = "FI"
 "Point the link at a path relative to it, so the two can be moved together" = "Linkki osoittaa itseensä nähden suhteelliseen polkuun, jotta ne voi siirtää yhdessä"
 # navigator/widgets/file_ops/link_target_dialog/link_target_dialog.nml:15
 "Edit link target" = "Muokkaa linkin kohdetta"
-# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20
+# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20, navigator/widgets/file_ops/make_directory.py:110
 "Make directory" = "Luo hakemisto"
 # navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:37
 "~D~irectory name" = "Hakemiston ~n~imi"
@@ -893,7 +893,7 @@ flag = "FI"
 "Give this answer for every file that is already there" = "Anna tämä vastaus jokaiselle jo olemassa olevalle tiedostolle"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "K~o~rvaa"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:783, navigator/widgets/manager/manager/encoding.py:554 ...
 "A~p~pend" = "~L~iitä"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "~N~imeä"
@@ -1053,11 +1053,11 @@ flag = "FI"
 "~L~abel" = "~N~imiö"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "Sarakkeiden asetukset"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156 ...
 "Show" = "Näytä"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "~K~oko"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:34, navigator/widgets/manager/manager/helpers.py:38
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:42, navigator/widgets/manager/manager/helpers.py:38
 "~A~ttributes" = "~M~ääritteet"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38
 "L~i~nks" = "~L~inkit"
@@ -1471,7 +1471,7 @@ flag = "FI"
 "R~e~verse" = "~N~egatiivi"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:25
 "~D~isk Drive" = "~L~evyasema"
-# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:500
+# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:540
 "Links" = "Linkit"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:69 ...
 "Owner" = "Omistaja"
@@ -1607,55 +1607,57 @@ flag = "FI"
 "Memory for ~N~avigator" = "Mui~s~ti Navigatorille"
 # navigator/widgets/setup/drive_info_page/drive_info_page.nml:33
 "~I~nformation file" = "~T~ietotiedosto"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:34
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:36
 "Editor options" = "Muokkain"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~C~reate backup files" = "Var~m~uuskopiot"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~B~ackspace unindents" = "Ba~c~kspace poistaa sisennystä"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Au~t~oBrackets" = "Aut~o~sulkeet"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~A~uto indent" = "Automaattinen ~s~isennys"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "A~u~towrap" = "A~u~tomaattinen rivitys"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~H~ighlight line" = "Korosta ~r~ivi"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "H~i~ghlight column" = "Korosta sarak~e~"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~P~ersistent blocks" = "P~y~syvät lohkot"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~O~verwrite blocks" = "Ylikir~j~oita lohkot"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Lock ~f~ile" = "Lukitse tie~d~osto"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Tab ~k~ey inserts tabs" = "Ta~b~-näppäin lisää sarkaimen"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Rivinumerot"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
+"Language server" = "Kielipalvelin"
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "~V~alintapalkki"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:52
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
 "Viewer options" = "Katselin"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "He~x~ mode" = "He~x~-tila"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
 "~W~rap lines" = "Rivit~ä~ rivit"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "Optio~n~ strip" = "Vali~n~tapalkki"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:94
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:96
 "Para~g~raph" = "K~a~ppale"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:106
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:108
 "Tab si~z~e" = "Sarkaimen ~k~oko"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:117
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:119
 "Line ~d~ivisor (editor)" = "Rivinvai~h~to (muokkain)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "LF" = "LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR+LF" = "CR+LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR" = "CR"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:138
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:140
 "Fallback ~e~ncoding" = "Varamerkist~ö~"
 # navigator/widgets/setup/fm_defaults_page/fm_defaults_page.nml:78
 "Left panel in new Manager will be..." = "Uuden hallinnan vasen paneeli on..."
@@ -1721,7 +1723,7 @@ flag = "FI"
 "Conte~x~t menu" = "~P~ikavalikko"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:106
 "Se~l~ect files" = "~V~alitse tiedostoja"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158
+# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:47
 "Off" = "Pois"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125
 "Marked directories" = "Merkityt hakemistot"
@@ -1823,6 +1825,30 @@ flag = "FI"
 "~P~review palette" = "Paletin ~e~sikatselu"
 # navigator/widgets/setup/palette_file_dialog/palette_file_dialog.nml:25
 "Paint the palette under the cursor in the box beside the list" = "Piirrä kohdistimen paletti luettelon viereiseen ruutuun"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:15
+"Plugin catalogue" = "Laajennusluettelo"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:26
+"~F~ind" = "~E~tsi"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:66
+"~I~nstall" = "~A~senna"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:15, navigator/lib/help/pages.py:109, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:118 ...
+"Plugins" = "Laajennukset"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:29
+"~P~lugins" = "Laa~j~ennukset"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~E~nable" = "~O~ta käyttöön"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~D~isable" = "Pois ~k~äytöstä"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:69
+"~R~emove..." = "~P~oista..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:78
+"~I~nstall..." = "~A~senna..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:87
+"Ca~t~alogue..." = "~L~uettelo..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:96
+"~S~ettings..." = "Ase~t~ukset..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:105
+"Restart ~n~ow" = "Käynnistä ~n~yt"
 # navigator/widgets/setup/savers_page/savers_page.nml:30
 "~S~elected savers" = "~V~alitut"
 # navigator/widgets/setup/savers_page/savers_page.nml:45
@@ -1843,7 +1869,7 @@ flag = "FI"
 "1~0~ minutes" = "1~0~ minuuttia"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "Kutsu ~h~iirellä"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1551, navigator/widgets/shell/commands.py:778
 "Settings" = "Asetukset"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Sisäinen muokkain ja katselin, leikepöytä, väliaikaistiedostot, virheet ja root-oikeudet"
@@ -1863,13 +1889,13 @@ flag = "FI"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "Mitkä tiedostot F3 näyttää esitettyinä: sivuna, kuvana, taulukkona, puuna tai tietokantana"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Miten tiedostopaneelit toimivat ja näyttävät"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:525
 "What the information panel (Ctrl+L) shows" = "Mitä tietopaneeli (Ctrl+L) näyttää"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:528
 "How a new file manager's panels start" = "Miten uuden tiedostonhallinnan paneelit alkavat"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Sarakkeet, jotka paneeli näyttää levyllä, Etsi:-luettelossa ja arkistossa"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:534
 "Which files the panels show in which colour" = "Mitkä tiedostot paneelit näyttävät millä värillä"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Etäyhteydet: keep-alive, aikakatkaisut, käyttämättömät yhteydet ja muuttuneet tiedostot"
@@ -1881,13 +1907,13 @@ flag = "FI"
 "Startup" = "Käynnistys"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:796
 "Interface" = "Käyttöliittymä"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:810
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:818
 "Confirmations" = "Vahvistukset"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:88
 "Savers" = "Säästäjät"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:664
 "Country" = "Maa"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:816
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:824
 "Editor/Viewer" = "Muokkain/katselin"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:97
 "Viewer types" = "Katselutyypit"
@@ -2185,7 +2211,7 @@ flag = "FI"
 "Navigator?" = "Navigatorin?"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "Lopeta tästä lähtien kysymättä (Valinnat > Vahvistukset)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542 ...
 "~O~pen" = "~A~vaa"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "Tietoja, näytönsäästäjä, SmartPad, roskakori ja peli"
@@ -2261,7 +2287,7 @@ flag = "FI"
 "Pro~j~ects" = "Projektit"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Avaa kansio projektina: sen puu, ja sen tiedostot välilehdillä"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "~L~uettelo..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Aiemmin avatut projektit, uusin ensin"
@@ -2423,7 +2449,7 @@ flag = "FI"
 "Directory ~s~izes" = "Hakemistojen ~k~oot"
 # navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "Mikä vie tilaa paneelin hakemiston alla, suurimmat ensin"
-# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~R~oskakori"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "T~y~hjennä roskakori"
@@ -2499,9 +2525,9 @@ flag = "FI"
 "~D~isconnect" = "~K~atkaise yhteys"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "Sulje yhteys; sen paneelit palaavat levylle"
-# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:561
 "Elevate ~r~oot access" = "Avaa ~r~oot-oikeudet"
-# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:562
 "Open root access now: the console's shell and a step refused permission run as root" = "Avaa root-oikeudet nyt: konsolin komentotulkki ja estetty askel suoritetaan rootina"
 # navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "Talle~n~netut yhteydet..."
@@ -2556,126 +2582,130 @@ flag = "FI"
 # navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "Kaikki asetussivut yhdessä ruudussa välilehdillä"
 # navigator/widgets/shell/main_menu/main_menu.nml:491
-"~C~onfiguration" = "~M~ääritykset"
+"~P~lugins..." = "Laa~j~ennukset..."
 # navigator/widgets/shell/main_menu/main_menu.nml:493
-"S~y~stem Setup..." = "~J~ärjestelmän asetukset..."
+"Enable, disable, install and remove plugins" = "Ota laajennuksia käyttöön ja pois käytöstä, asenna ja poista niitä"
 # navigator/widgets/shell/main_menu/main_menu.nml:495
-"~S~tartup..." = "~K~äynnistys..."
+"~C~onfiguration" = "~M~ääritykset"
 # navigator/widgets/shell/main_menu/main_menu.nml:497
-"~I~nterface..." = "Käyttö~l~iittymä..."
+"S~y~stem Setup..." = "~J~ärjestelmän asetukset..."
 # navigator/widgets/shell/main_menu/main_menu.nml:499
+"~S~tartup..." = "~K~äynnistys..."
+# navigator/widgets/shell/main_menu/main_menu.nml:501
+"~I~nterface..." = "Käyttö~l~iittymä..."
+# navigator/widgets/shell/main_menu/main_menu.nml:503
 "~C~onfirmations..." = "~V~ahvistukset..."
-# navigator/widgets/shell/main_menu/main_menu.nml:502
-"Screen sa~v~ers..." = "Näytön~s~äästäjät..."
-# navigator/widgets/shell/main_menu/main_menu.nml:504
-"C~o~untry support..." = "~M~aa-asetukset..."
 # navigator/widgets/shell/main_menu/main_menu.nml:506
-"Comm~u~nications..." = "~T~ietoliikenne..."
+"Screen sa~v~ers..." = "Näytön~s~äästäjät..."
 # navigator/widgets/shell/main_menu/main_menu.nml:508
-"Settings for remote connections" = "Etäyhteyksien asetukset"
+"C~o~untry support..." = "~M~aa-asetukset..."
 # navigator/widgets/shell/main_menu/main_menu.nml:510
+"Comm~u~nications..." = "~T~ietoliikenne..."
+# navigator/widgets/shell/main_menu/main_menu.nml:512
+"Settings for remote connections" = "Etäyhteyksien asetukset"
+# navigator/widgets/shell/main_menu/main_menu.nml:514
 "~E~ditor/Viewer..." = "M~u~okkain/katselin..."
-# navigator/widgets/shell/main_menu/main_menu.nml:513
-"~K~ey bindings..." = "~N~äppäinsidokset..."
-# navigator/widgets/shell/main_menu/main_menu.nml:515
-"~F~ile Manager" = "~T~iedostonhallinta"
 # navigator/widgets/shell/main_menu/main_menu.nml:517
-"~S~etup..." = "~A~setukset..."
+"~K~ey bindings..." = "~N~äppäinsidokset..."
 # navigator/widgets/shell/main_menu/main_menu.nml:519
+"~F~ile Manager" = "~T~iedostonhallinta"
+# navigator/widgets/shell/main_menu/main_menu.nml:521
+"~S~etup..." = "~A~setukset..."
+# navigator/widgets/shell/main_menu/main_menu.nml:523
 "~I~nformation panel..." = "~T~ietopaneeli..."
-# navigator/widgets/shell/main_menu/main_menu.nml:522
+# navigator/widgets/shell/main_menu/main_menu.nml:526
 "New Manager ~d~efaults..." = "Uuden hallinnan ~o~letukset..."
-# navigator/widgets/shell/main_menu/main_menu.nml:525
+# navigator/widgets/shell/main_menu/main_menu.nml:529
 "~C~olumn defaults..." = "~S~arakkeiden oletukset..."
-# navigator/widgets/shell/main_menu/main_menu.nml:527
-"The columns a new panel shows" = "Sarakkeet, jotka uusi paneeli näyttää"
-# navigator/widgets/shell/main_menu/main_menu.nml:528
-"~H~ighlight groups..." = "~K~orostusryhmät..."
 # navigator/widgets/shell/main_menu/main_menu.nml:531
-"A~r~chives" = "Ar~k~istot"
-# navigator/widgets/shell/main_menu/main_menu.nml:533
-"Current archiver..." = "Nykyinen arkistoija..."
+"The columns a new panel shows" = "Sarakkeet, jotka uusi paneeli näyttää"
+# navigator/widgets/shell/main_menu/main_menu.nml:532
+"~H~ighlight groups..." = "~K~orostusryhmät..."
 # navigator/widgets/shell/main_menu/main_menu.nml:535
-"~Q~uick run file edit..." = "Muokkaa ~Q~uick run -tiedostoa..."
+"A~r~chives" = "Ar~k~istot"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Muokkaa quickrun.ini: komennot, jotka Ctrl+Shift+F1–F10 suorittavat"
-# navigator/widgets/shell/main_menu/main_menu.nml:538
-"E~x~tension file edit..." = "Mu~o~kkaa tarkennetiedostoa..."
-# navigator/widgets/shell/main_menu/main_menu.nml:540
-"Edit extensions.ini: what Enter runs for each kind of file" = "Muokkaa extensions.ini: mitä Enter suorittaa kullekin tiedostotyypille"
+"Current archiver..." = "Nykyinen arkistoija..."
+# navigator/widgets/shell/main_menu/main_menu.nml:539
+"~Q~uick run file edit..." = "Muokkaa ~Q~uick run -tiedostoa..."
 # navigator/widgets/shell/main_menu/main_menu.nml:541
-"~H~ighlight file edit..." = "Muokkaa ko~r~ostustiedostoa..."
-# navigator/widgets/shell/main_menu/main_menu.nml:543
-"Edit highlight.ini: which syntax colours which file" = "Muokkaa highlight.ini: mikä syntaksi värittää minkä tiedoston"
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Muokkaa quickrun.ini: komennot, jotka Ctrl+Shift+F1–F10 suorittavat"
+# navigator/widgets/shell/main_menu/main_menu.nml:542
+"E~x~tension file edit..." = "Mu~o~kkaa tarkennetiedostoa..."
 # navigator/widgets/shell/main_menu/main_menu.nml:544
-"Macro file e~d~it..." = "Muokkaa makrot~i~edostoa..."
-# navigator/widgets/shell/main_menu/main_menu.nml:546
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Muokkaa macros.ini: muokkaimen makrot, joita Ctrl+J 0 tarjoaa"
+"Edit extensions.ini: what Enter runs for each kind of file" = "Muokkaa extensions.ini: mitä Enter suorittaa kullekin tiedostotyypille"
+# navigator/widgets/shell/main_menu/main_menu.nml:545
+"~H~ighlight file edit..." = "Muokkaa ko~r~ostustiedostoa..."
+# navigator/widgets/shell/main_menu/main_menu.nml:547
+"Edit highlight.ini: which syntax colours which file" = "Muokkaa highlight.ini: mikä syntaksi värittää minkä tiedoston"
 # navigator/widgets/shell/main_menu/main_menu.nml:548
-"Lang~u~age servers file edit..." = "Muokkaa kielipalvelintie~d~ostoa..."
+"Macro file e~d~it..." = "Muokkaa makrot~i~edostoa..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Edit lsp.ini: which language server the editor uses for which file" = "Muokkaa lsp.ini: mitä kielipalvelinta muokkain käyttää millekin tiedostolle"
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"~G~lobal menu definition..." = "~Y~leisen valikon määritys..."
-# navigator/widgets/shell/main_menu/main_menu.nml:553
-"Edit the F2 user menu used everywhere" = "Muokkaa kaikkialla käytettävää F2-käyttäjävalikkoa"
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Muokkaa macros.ini: muokkaimen makrot, joita Ctrl+J 0 tarjoaa"
+# navigator/widgets/shell/main_menu/main_menu.nml:552
+"Lang~u~age servers file edit..." = "Muokkaa kielipalvelintie~d~ostoa..."
 # navigator/widgets/shell/main_menu/main_menu.nml:554
-"Local ~m~enu definition..." = "~P~aikallisen valikon määritys..."
-# navigator/widgets/shell/main_menu/main_menu.nml:556
-"Edit this directory's own F2 user menu" = "Muokkaa tämän hakemiston omaa F2-käyttäjävalikkoa"
+"Edit lsp.ini: which language server the editor uses for which file" = "Muokkaa lsp.ini: mitä kielipalvelinta muokkain käyttää millekin tiedostolle"
+# navigator/widgets/shell/main_menu/main_menu.nml:555
+"~G~lobal menu definition..." = "~Y~leisen valikon määritys..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
-"~V~iewers..." = "Kat~s~elimet..."
-# navigator/widgets/shell/main_menu/main_menu.nml:559
-"Edit viewers.ini: the external viewer for each kind of file" = "Muokkaa viewers.ini: ulkoinen katselin kullekin tiedostotyypille"
+"Edit the F2 user menu used everywhere" = "Muokkaa kaikkialla käytettävää F2-käyttäjävalikkoa"
+# navigator/widgets/shell/main_menu/main_menu.nml:558
+"Local ~m~enu definition..." = "~P~aikallisen valikon määritys..."
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~E~ditors..." = "M~u~okkaimet..."
-# navigator/widgets/shell/main_menu/main_menu.nml:562
-"Edit editors.ini: the external editor for each kind of file" = "Muokkaa editors.ini: ulkoinen muokkain kullekin tiedostotyypille"
+"Edit this directory's own F2 user menu" = "Muokkaa tämän hakemiston omaa F2-käyttäjävalikkoa"
+# navigator/widgets/shell/main_menu/main_menu.nml:561
+"~V~iewers..." = "Kat~s~elimet..."
+# navigator/widgets/shell/main_menu/main_menu.nml:563
+"Edit viewers.ini: the external viewer for each kind of file" = "Muokkaa viewers.ini: ulkoinen katselin kullekin tiedostotyypille"
 # navigator/widgets/shell/main_menu/main_menu.nml:564
-"~S~ave desktop" = "Tall~e~nna työpöytä"
+"~E~ditors..." = "M~u~okkaimet..."
 # navigator/widgets/shell/main_menu/main_menu.nml:566
+"Edit editors.ini: the external editor for each kind of file" = "Muokkaa editors.ini: ulkoinen muokkain kullekin tiedostotyypille"
+# navigator/widgets/shell/main_menu/main_menu.nml:568
+"~S~ave desktop" = "Tall~e~nna työpöytä"
+# navigator/widgets/shell/main_menu/main_menu.nml:570
 "Keep the open windows, to have them back later" = "Säilytä avoimet ikkunat, jotta ne saa myöhemmin takaisin"
-# navigator/widgets/shell/main_menu/main_menu.nml:567
-"~L~oad desktop" = "Lataa ty~ö~pöytä"
-# navigator/widgets/shell/main_menu/main_menu.nml:569
-"Replace these windows with the ones last saved" = "Korvaa nämä ikkunat viimeksi tallennetuilla"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"C~o~lors..." = "~V~ärit..."
+"~L~oad desktop" = "Lataa ty~ö~pöytä"
 # navigator/widgets/shell/main_menu/main_menu.nml:573
-"S~t~ore palette" = "Talle~n~na paletti"
+"Replace these windows with the ones last saved" = "Korvaa nämä ikkunat viimeksi tallennetuilla"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"Save the colours as a theme of your own" = "Tallenna värit omaksi teemaksi"
-# navigator/widgets/shell/main_menu/main_menu.nml:576
-"Lo~a~d palette" = "~L~ataa paletti"
-# navigator/widgets/shell/main_menu/main_menu.nml:578
-"Use colours saved in a file" = "Käytä tiedostoon tallennettuja värejä"
+"C~o~lors..." = "~V~ärit..."
+# navigator/widgets/shell/main_menu/main_menu.nml:577
+"S~t~ore palette" = "Talle~n~na paletti"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
-"~W~indow" = "~I~kkuna"
+"Save the colours as a theme of your own" = "Tallenna värit omaksi teemaksi"
+# navigator/widgets/shell/main_menu/main_menu.nml:580
+"Lo~a~d palette" = "~L~ataa paletti"
 # navigator/widgets/shell/main_menu/main_menu.nml:582
-"Arrange, switch between and close windows" = "Järjestä, vaihda ja sulje ikkunoita"
+"Use colours saved in a file" = "Käytä tiedostoon tallennettuja värejä"
 # navigator/widgets/shell/main_menu/main_menu.nml:583
+"~W~indow" = "~I~kkuna"
+# navigator/widgets/shell/main_menu/main_menu.nml:586
+"Arrange, switch between and close windows" = "Järjestä, vaihda ja sulje ikkunoita"
+# navigator/widgets/shell/main_menu/main_menu.nml:587
 "~T~ile" = "~V~ierekkäin"
-# navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/shell/main_menu/main_menu.nml:589
 "C~a~scade" = "L~i~mittäin"
-# navigator/widgets/shell/main_menu/main_menu.nml:591
-"Open another window on this editor's text" = "Avaa tämän muokkaimen tekstiin vielä yksi ikkuna"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Cl~o~se all" = "Sulje ~k~aikki"
 # navigator/widgets/shell/main_menu/main_menu.nml:595
+"Open another window on this editor's text" = "Avaa tämän muokkaimen tekstiin vielä yksi ikkuna"
+# navigator/widgets/shell/main_menu/main_menu.nml:596
+"Cl~o~se all" = "Sulje ~k~aikki"
+# navigator/widgets/shell/main_menu/main_menu.nml:599
 "~S~ize/Move" = "K~o~ko/siirto"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:601
 "Move and size the window with the keyboard" = "Siirrä ja muuta ikkunan kokoa näppäimistöllä"
-# navigator/widgets/shell/main_menu/main_menu.nml:598
-"~Z~oom" = "Suure~n~na"
-# navigator/widgets/shell/main_menu/main_menu.nml:600
-"~N~ext" = "Seu~r~aava"
 # navigator/widgets/shell/main_menu/main_menu.nml:602
+"~Z~oom" = "Suure~n~na"
+# navigator/widgets/shell/main_menu/main_menu.nml:604
+"~N~ext" = "Seu~r~aava"
+# navigator/widgets/shell/main_menu/main_menu.nml:606
 "~P~revious" = "~E~dellinen"
-# navigator/widgets/shell/main_menu/main_menu.nml:609
-"All the windows, to switch to one or close it" = "Kaikki ikkunat, siirtymistä tai sulkemista varten"
-# navigator/widgets/shell/main_menu/main_menu.nml:611
-"~B~ackground operation..." = "~T~austatoiminto..."
 # navigator/widgets/shell/main_menu/main_menu.nml:613
+"All the windows, to switch to one or close it" = "Kaikki ikkunat, siirtymistä tai sulkemista varten"
+# navigator/widgets/shell/main_menu/main_menu.nml:615
+"~B~ackground operation..." = "~T~austatoiminto..."
+# navigator/widgets/shell/main_menu/main_menu.nml:617
 "Bring back the progress box of a copy or an erase running in the background" = "Tuo takaisin taustalla käynnissä olevan kopioinnin tai poiston edistymisruutu"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Valikon parametrit"
@@ -2993,7 +3023,7 @@ flag = "FI"
 "Encod~i~ng..." = "Me~r~kistö..."
 # navigator/widgets/viewer/file_window/file_window.nml:247
 "The code page the file is read in" = "Koodisivu, jolla tiedosto luetaan"
-# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:438
 "Filter lines" = "Suodata rivit"
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:21
 "~S~how lines containing" = "~N~äytä rivit, joissa on"
@@ -3055,27 +3085,27 @@ flag = "FI"
 "~F~irst row is a header" = "Ensimmäinen ~r~ivi on otsikko"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~x~"
-# navigator/__main__.py:758
+# navigator/__main__.py:826
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Työpöydän leikepöytää ei voitu lukea, joten Navigator liitti oman viimeisimmän kopionsa. Asenna xclip tai xsel (X11) tai wl-clipboard (Wayland) jakaaksesi leikepöydän muiden ohjelmien kanssa."
-# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:614, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:311
 "A program in the console has the keys" = "Konsolin ohjelmalla on näppäimet"
-# navigator/__main__.py:562
+# navigator/__main__.py:616
 "The console is over the windows: Alt-X is the program's" = "Konsoli on ikkunoiden päällä: Alt-X kuuluu ohjelmalle"
-# navigator/__main__.py:674
+# navigator/__main__.py:741
 "{n} operation is running in the background. Stop it and quit?" = ["{n} toiminto on käynnissä taustalla. Pysäytetäänkö se ja lopetetaan?", "{n} toimintoa on käynnissä taustalla. Pysäytetäänkö ne ja lopetetaan?"]
-# navigator/__main__.py:220
+# navigator/__main__.py:253
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "tmuxin sisällä Navigator ei voi poistaa päätteen omaa oikealta vasemmalle -käsittelyä. Jos heprea tai arabia näkyy takaperin, poista se päätteen asetuksista."
-# navigator/__main__.py:565
+# navigator/__main__.py:619
 "The command line is hidden" = "Komentorivi on piilotettu"
-# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:622, navigator/widgets/shell/shell/shell.py:347
 "The editor has the keys" = "Muokkaimella on näppäimet"
-# navigator/__main__.py:222
+# navigator/__main__.py:255
 "Right-to-left text" = "Oikealta vasemmalle -teksti"
-# navigator/__main__.py:1161
+# navigator/__main__.py:1307
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: {n} siivousvaihe epäonnistui lopetettaessa; katso {log}", "nav: {n} siivousvaihetta epäonnistui lopetettaessa; katso {log}"]
-# navigator/__main__.py:763
+# navigator/__main__.py:831
 "Clipboard" = "Leikepöytä"
-# navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
+# navigator/__main__.py:286, navigator/widgets/manager/manager/opening.py:580, navigator/widgets/manager/manager/opening.py:635 ...
 "Cannot edit file" = "Tiedostoa ei voi muokata"
 # navigator/commands.py:30
 "Record" = "Nauhoita"
@@ -3129,11 +3159,11 @@ flag = "FI"
 "Last used {time}" = "Viimeksi käytetty {time}"
 # navigator/lib/config/file_history.py:168, navigator/widgets/editor/loading.py:71
 "Reading file" = "Luetaan tiedostoa"
-# navigator/lib/config/usermenu.py:401
+# navigator/lib/config/usermenu.py:440
 "Asks for parameters first" = "Kysyy ensin parametrit"
-# navigator/lib/config/usermenu.py:403
+# navigator/lib/config/usermenu.py:442
 "Its output becomes the active panel's listing" = "Sen tulosteesta tulee aktiivisen paneelin luettelo"
-# navigator/lib/config/usermenu.py:405
+# navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Suoritetaan omassa ikkunassaan"
 # navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
 "adb: command not found" = "adb: komentoa ei löydy"
@@ -3151,7 +3181,7 @@ flag = "FI"
 "{kind} archives need 7-Zip: install 7zip (7zz) or p7zip (7z)" = "{kind}-arkistot tarvitsevat 7-Zipin: asenna 7zip (7zz) tai p7zip (7z)"
 # navigator/lib/drives/arctool.py:467
 "rar exited with {returncode}" = "rar päättyi koodilla {returncode}"
-# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:507
+# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:521
 "Remote drive {name} is not accessible" = "Etäasema {name} ei ole käytettävissä"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "On hakemisto"
@@ -3177,11 +3207,11 @@ flag = "FI"
 "Not on this GVfs mount" = "Ei tässä GVfs-liitoksessa"
 # navigator/lib/drives/gvfs.py:48
 "GVfs's FUSE bridge (gvfsd-fuse) is not running" = "GVfs:n FUSE-silta (gvfsd-fuse) ei ole käynnissä"
-# navigator/lib/drives/listing.py:125, navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:129, navigator/lib/drives/listing.py:252
 "UP--DIR" = "YLÖS"
-# navigator/lib/drives/listing.py:125, navigator/widgets/manager/sync_list/sync_list.py:314
+# navigator/lib/drives/listing.py:129, navigator/widgets/manager/sync_list/sync_list.py:314
 "DIR" = "HAK"
-# navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:252
 "SUB-DIR" = "ALIHAK"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Arkisto päättyy ennen tätä jäsentä"
@@ -3207,7 +3237,7 @@ flag = "FI"
 "Cannot reach {host}: {reason}" = "{host} ei ole tavoitettavissa: {reason}"
 # navigator/lib/drives/s3.py:628
 "{host} refused the AWS credentials: {strerror}" = "{host} hylkäsi AWS-tunnukset: {strerror}"
-# navigator/lib/drives/sessions.py:220
+# navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Mikään asema ei puhu {scheme}://"
 # navigator/lib/drives/sftp.py:243
 "Cannot reach {host} through {via}: {reason}" = "{host} ei ole tavoitettavissa kautta {via}: {reason}"
@@ -3219,7 +3249,7 @@ flag = "FI"
 "Not a regular file" = "Ei tavallinen tiedosto"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "toisen ohjelman lukitsema"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:849
+# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
 "no age identity file: set one in Options > Settings > Tools" = "ei age-identiteettitiedostoa: aseta se kohdassa Valinnat > Asetukset > Työkalut"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} ei ole asennettu"
@@ -3253,7 +3283,7 @@ flag = "FI"
 "Disk full\n{path}" = "Levy täynnä\n{path}"
 # navigator/lib/file_ops/filecopy.py:1237
 "Could not rename file {path}\nto {to}\n{reason}" = "Tiedostoa {path} ei voitu nimetä\nnimelle {to}\n{reason}"
-# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:35
+# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:37
 "Could not create the directory {path}\n{reason}" = "Hakemistoa {path} ei voitu luoda\n{reason}"
 # navigator/lib/file_ops/filecopy.py:1239
 "Could not erase the file {path}\n{reason}" = "Tiedostoa {path} ei voitu poistaa\n{reason}"
@@ -3269,7 +3299,7 @@ flag = "FI"
 "Can not overwrite {name} with a directory" = "Kohdetta {name} ei voi korvata hakemistolla"
 # navigator/lib/file_ops/filecopy.py:975, navigator/lib/file_ops/filecopy.py:855
 "{name} can not be copied to itself" = "Kohdetta {name} ei voi kopioida itseensä"
-# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:208
+# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:210
 "Cannot copy directory {name} into itself" = "Hakemistoa {name} ei voi kopioida itsensä sisään"
 # navigator/lib/file_ops/filecopy.py:860
 "Can not append to {name}: it is a link" = "Kohteeseen {name} ei voi liittää: se on linkki"
@@ -3299,31 +3329,31 @@ flag = "FI"
 "[{token}] is not a placeholder" = "[{token}] ei ole paikkamerkki"
 # navigator/lib/file_ops/multirename.py:308
 "Not a regular expression: {reason}" = "Ei säännöllinen lauseke: {reason}"
-# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:127
+# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:139
 "a file of that name is already there" = "samanniminen tiedosto on jo olemassa"
-# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:129 ...
+# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:141 ...
 "Could not rename {old}\nto {new}: {reason}" = "Kohdetta {old} ei voitu nimetä\nnimelle {new}: {reason}"
 # navigator/lib/file_ops/multirename.py:314
 "Cannot replace with {text}: {reason}" = "Ei voi korvata tekstillä {text}: {reason}"
 # navigator/lib/file_ops/multirename.py:544
 "{reason}; it is left as {name}" = "{reason}; se jää nimelle {name}"
-# navigator/lib/file_ops/splitfile.py:70
+# navigator/lib/file_ops/splitfile.py:71
 "A part must be at least one byte" = "Osan on oltava vähintään yksi tavu"
-# navigator/lib/file_ops/splitfile.py:345
+# navigator/lib/file_ops/splitfile.py:354
 "The parts cannot be combined over one of themselves" = "Osia ei voi yhdistää yhden niistä päälle"
-# navigator/lib/file_ops/splitfile.py:65
+# navigator/lib/file_ops/splitfile.py:66
 "{text} is not a size: write it as 100M, 1.44M, 4G or in bytes" = "{text} ei ole koko: kirjoita se muodossa 100M, 1.44M, 4G tai tavuina"
-# navigator/lib/file_ops/splitfile.py:240
+# navigator/lib/file_ops/splitfile.py:244
 "{name} is no larger than one part" = "{name} ei ole yhtä osaa suurempi"
-# navigator/lib/file_ops/splitfile.py:310
+# navigator/lib/file_ops/splitfile.py:319
 "{name} is not a part of a split file" = "{name} ei ole jaetun tiedoston osa"
-# navigator/lib/file_ops/splitfile.py:326, navigator/lib/file_ops/splitfile.py:337
+# navigator/lib/file_ops/splitfile.py:335, navigator/lib/file_ops/splitfile.py:346
 "{name} is missing" = "{name} puuttuu"
-# navigator/lib/file_ops/splitfile.py:382
+# navigator/lib/file_ops/splitfile.py:394
 "{name} does not match {crc}: a part is damaged" = "{name} ei vastaa tiedostoa {crc}: osa on vioittunut"
-# navigator/lib/file_ops/splitfile.py:339
+# navigator/lib/file_ops/splitfile.py:348
 "The parts of {name} do not add up to the size {crc} says" = "Tiedoston {name} osat eivät tee kokoa, jonka {crc} ilmoittaa"
-# navigator/lib/file_ops/splitfile.py:277
+# navigator/lib/file_ops/splitfile.py:285
 "{name} ended before its size said" = "{name} loppui ennen kokoaan"
 # navigator/lib/file_ops/trash.py:182
 "No trash on this file system" = "Tässä tiedostojärjestelmässä ei ole roskakoria"
@@ -3369,45 +3399,45 @@ flag = "FI"
 "Remove {name}, copied to {where}?" = "Poistetaanko {name}, joka kopioitiin kohteeseen {where}?"
 # navigator/lib/file_ops/undo.py:158
 "Restore {name} from the Trash?" = "Palautetaanko {name} roskakorista?"
-# navigator/lib/file_ops/uucode.py:566
+# navigator/lib/file_ops/uucode.py:574
 "Duplicate section {number} of file {name}" = "Tiedoston {name} osio {number} kahdesti"
-# navigator/lib/file_ops/uucode.py:692
-"Can not interpret CheckSum format" = "Tarkistussumman muotoa ei voi tulkita"
-# navigator/lib/file_ops/uucode.py:787
-"There is no UUCode stuff in this file" = "Tässä tiedostossa ei ole UUCode-sisältöä"
-# navigator/lib/file_ops/uucode.py:601
-"Can not interpret section header" = "Osion otsikkoa ei voi tulkita"
-# navigator/lib/file_ops/uucode.py:638
-"File name expected" = "Odotettiin tiedostonimeä"
-# navigator/lib/file_ops/uucode.py:662
-"Unexpected \"end\" encountered" = "Odottamaton \"end\""
-# navigator/lib/file_ops/uucode.py:721
-"Section {ranges} of file {name} ({total}) is absent" = ["Tiedoston {name} ({total}) osio {ranges} puuttuu", "Tiedoston {name} ({total}) osiot {ranges} puuttuvat"]
-# navigator/lib/file_ops/uucode.py:724
-"Failed to decode completely {name}" = "Tiedostoa {name} ei voitu purkaa kokonaan"
-# navigator/lib/file_ops/uucode.py:527
-"Failed to decode {name}" = "Tiedostoa {name} ei voitu purkaa"
-# navigator/lib/file_ops/uucode.py:610
-"Maximal section number mismatch" = "Osion enimmäisnumero ei täsmää"
-# navigator/lib/file_ops/uucode.py:628
-"Invalid filetime number" = "Virheellinen tiedoston aikaleima"
-# navigator/lib/file_ops/uucode.py:645
-"Filenames of \"section\" and \"begin\" mismatch" = "\"section\"- ja \"begin\"-tiedostonimet eivät täsmää"
 # navigator/lib/file_ops/uucode.py:700
+"Can not interpret CheckSum format" = "Tarkistussumman muotoa ei voi tulkita"
+# navigator/lib/file_ops/uucode.py:806
+"There is no UUCode stuff in this file" = "Tässä tiedostossa ei ole UUCode-sisältöä"
+# navigator/lib/file_ops/uucode.py:609
+"Can not interpret section header" = "Osion otsikkoa ei voi tulkita"
+# navigator/lib/file_ops/uucode.py:646
+"File name expected" = "Odotettiin tiedostonimeä"
+# navigator/lib/file_ops/uucode.py:670
+"Unexpected \"end\" encountered" = "Odottamaton \"end\""
+# navigator/lib/file_ops/uucode.py:735
+"Section {ranges} of file {name} ({total}) is absent" = ["Tiedoston {name} ({total}) osio {ranges} puuttuu", "Tiedoston {name} ({total}) osiot {ranges} puuttuvat"]
+# navigator/lib/file_ops/uucode.py:738
+"Failed to decode completely {name}" = "Tiedostoa {name} ei voitu purkaa kokonaan"
+# navigator/lib/file_ops/uucode.py:535
+"Failed to decode {name}" = "Tiedostoa {name} ei voitu purkaa"
+# navigator/lib/file_ops/uucode.py:618
+"Maximal section number mismatch" = "Osion enimmäisnumero ei täsmää"
+# navigator/lib/file_ops/uucode.py:636
+"Invalid filetime number" = "Virheellinen tiedoston aikaleima"
+# navigator/lib/file_ops/uucode.py:653
+"Filenames of \"section\" and \"begin\" mismatch" = "\"section\"- ja \"begin\"-tiedostonimet eivät täsmää"
+# navigator/lib/file_ops/uucode.py:708
 "CRC error - {name}, Section {number}" = "CRC-virhe - {name}, osio {number}"
-# navigator/lib/file_ops/uucode.py:702
+# navigator/lib/file_ops/uucode.py:710
 "Size mismatch - {name}, Section {number}" = "Koko ei täsmää - {name}, osio {number}"
-# navigator/lib/file_ops/uucode.py:726
+# navigator/lib/file_ops/uucode.py:740
 "File is not terminated ({name})" = "Tiedosto ei pääty ({name})"
-# navigator/lib/file_ops/uucode.py:731
+# navigator/lib/file_ops/uucode.py:745
 "Size mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "Tiedoston {name} koko ei täsmää, ilmoitettu={listed}, laskettu={calculated}"
-# navigator/lib/file_ops/uucode.py:742
+# navigator/lib/file_ops/uucode.py:756
 "Can not create {name}: {reason}" = "Tiedostoa {name} ei voi luoda: {reason}"
-# navigator/lib/file_ops/uucode.py:734
+# navigator/lib/file_ops/uucode.py:748
 "CRC mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "Tiedoston {name} CRC ei täsmää, ilmoitettu={listed}, laskettu={calculated}"
-# navigator/lib/highlight/__init__.py:353, navigator/lib/highlight/__init__.py:358
+# navigator/lib/highlight/__init__.py:372, navigator/lib/highlight/__init__.py:377
 "plain" = "pelkkä"
-# navigator/lib/highlight/__init__.py:357, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
+# navigator/lib/highlight/__init__.py:376, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
 "auto" = "auto"
 # navigator/lib/system/desktop.py:160
 "xdg-open failed ({code})" = "xdg-open epäonnistui ({code})"
@@ -3435,7 +3465,7 @@ flag = "FI"
 "Size: ~not counted~" = "Koko: ~ei laskettu~"
 # navigator/lib/system/diskinfo.py:249
 "Size: ~{n:,}~ byte" = ["Koko: ~{n:,}~ tavu", "Koko: ~{n:,}~ tavua"]
-# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1163
+# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1201
 "~{n:,}~ byte" = ["~{n:,}~ tavu", "~{n:,}~ tavua"]
 # navigator/lib/system/diskinfo.py:243
 "Name: ~{name}~" = "Nimi: ~{name}~"
@@ -3465,7 +3495,7 @@ flag = "FI"
 "Links: ~{links}~, inode ~{inode}~" = "Linkit: ~{links}~, i-solmu ~{inode}~"
 # navigator/lib/system/diskinfo.py:265
 "Link to: ~{target}~" = "Linkki: ~{target}~"
-# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1161
+# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1199
 "No files in this directory" = "Tässä hakemistossa ei ole tiedostoja"
 # navigator/lib/system/diskinfo.py:331
 "~{n:,}~ file with {total}" = ["~{n:,}~ tiedosto, {total}", "~{n:,}~ tiedostoa, {total}"]
@@ -3553,7 +3583,7 @@ flag = "FI"
 "The process has ended" = "Prosessi on päättynyt"
 # navigator/lib/system/processes.py:401
 "Process" = "Prosessi"
-# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:495 ...
+# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Nimi"
 # navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
 "Command" = "Komento"
@@ -3737,61 +3767,61 @@ flag = "FI"
 "Pictures other than PNG need Pillow: pip install {extra}" = "Muut kuvat kuin PNG tarvitsevat Pillow'n: pip install {extra}"
 # navigator/lib/viewer/pdf.py:70
 "Page {page} of {pages}" = "Sivu {page}/{pages}"
-# navigator/settings.py:271
+# navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "Ulkoasu -- valitsimet --theme, --palette, --colors, --glyphs, --marks ja --dim-modal"
-# navigator/settings.py:311
+# navigator/settings.py:323
 "Options > Configuration > System Setup (DN's dlgSystemSetup)" = "Valinnat > Määritykset > Järjestelmän asetukset (DN:n dlgSystemSetup)"
-# navigator/settings.py:394
+# navigator/settings.py:406
 "Options > Configuration > Startup (DN's dlgStartupSetup)" = "Valinnat > Määritykset > Käynnistys (DN:n dlgStartupSetup)"
-# navigator/settings.py:420
+# navigator/settings.py:432
 "Options > Configuration > Interface (DN's dlgInterfaceSetup)" = "Valinnat > Määritykset > Käyttöliittymä (DN:n dlgInterfaceSetup)"
-# navigator/settings.py:508
+# navigator/settings.py:520
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "Valinnat > Määritykset > Vahvistukset (DN:n dlgConfirmations)"
-# navigator/settings.py:536
+# navigator/settings.py:548
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "Valinnat > Määritykset > Muokkain/katselin -- muokkain (DN:n dlgEditorDefaults)"
-# navigator/settings.py:627
+# navigator/settings.py:641
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "Valinnat > Määritykset > Muokkain/katselin -- katselin (DN:n dlgEditorDefaults)"
-# navigator/settings.py:713
+# navigator/settings.py:727
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "Valinnat > Tiedostonhallinta > Asetukset (DN:n dlgFMSetup)"
-# navigator/settings.py:801
+# navigator/settings.py:815
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "Valinnat > Tiedostonhallinta > Uuden hallinnan oletukset (DN:n dlgFMDefaults)"
-# navigator/settings.py:855
+# navigator/settings.py:869
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "Valinnat > Tiedostonhallinta > Tietopaneeli (DN:n dlgDriveInfoSetup)"
-# navigator/settings.py:894
+# navigator/settings.py:908
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "Valinnat > Tiedostonhallinta > Sarakkeiden oletukset (DN:n dlgColumnsDefaults)"
-# navigator/settings.py:942
+# navigator/settings.py:956
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "Valinnat > Tiedostonhallinta > Korostusryhmät (DN:n dlgHighlightGroups)"
-# navigator/settings.py:957
+# navigator/settings.py:971
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "Valinnat > Määritykset > Näytönsäästäjät (DN:n TSaversDialog)"
-# navigator/settings.py:989
+# navigator/settings.py:1003
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "Valinnat > Määritykset > Maa-asetukset (DN:n dlgCountrySetup)"
-# navigator/settings.py:1040
+# navigator/settings.py:1054
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > Peli > Asetukset (DN:n dlgGameSetup)"
-# navigator/settings.py:1056
+# navigator/settings.py:1070
 "Utilities > Calculator (not DN's)" = "Työkalut > Laskin (ei DN:stä)"
-# navigator/settings.py:1077
+# navigator/settings.py:1091
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "Tiedosto > UU-koodaus / UU-purku (DN:n dlgUUEncode, dlgUUDecode)"
-# navigator/settings.py:1105
+# navigator/settings.py:1119
 "File > Split/combine (DN's dlgSplitFile)" = "Tiedosto > Jaa/yhdistä (DN:n dlgSplitFile)"
-# navigator/settings.py:1116
+# navigator/settings.py:1130
 "Make list file, Alt+L (DN's dlgMakeList)" = "Luo luettelotiedosto, Alt+L (DN:n dlgMakeList)"
-# navigator/settings.py:1127
+# navigator/settings.py:1141
 "File > Checksums > Calculate (not DN's)" = "Tiedosto > Tarkistussummat > Laske (ei DN:stä)"
-# navigator/settings.py:1142
+# navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Tiedosto > Koodaus > Muunna teksti (ei DN:stä)"
-# navigator/settings.py:1164
+# navigator/settings.py:1178
 "File > Encryption (not DN's)" = "Tiedosto > Salaus (ei DN:stä)"
-# navigator/settings.py:1184
+# navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Paneeli > Vertaa hakemistoja > Synkronoi (ei DN:stä)"
-# navigator/settings.py:1202
+# navigator/settings.py:1216
 "Utilities > Process list (not DN's)" = "Työkalut > Prosessiluettelo (ei DN:stä)"
-# navigator/settings.py:1212
+# navigator/settings.py:1226
 "Utilities > Services (not DN's)" = "Työkalut > Palvelut (ei DN:stä)"
-# navigator/settings.py:1230
+# navigator/settings.py:1244
 "Utilities > System monitor (not DN's)" = "Työkalut > Järjestelmänvalvonta (ei DN:stä)"
-# navigator/settings.py:1242
+# navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Valinnat > Määritykset > Tietoliikenne (DN:n cmSetupModem)"
-# navigator/settings.py:1481
+# navigator/settings.py:1544
 "Settings could not be saved to {path}: {error}. They stay for this session." = "Asetuksia ei voitu tallentaa tiedostoon {path}: {error}. Ne ovat voimassa tämän istunnon."
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "Kohteen {name} muutoksia ei voitu kirjoittaa: {error}"
@@ -3809,25 +3839,27 @@ flag = "FI"
 "Archive password" = "Arkiston salasana"
 # navigator/widgets/drives/archives.py:96
 "{name} is not an archive Navigator can read" = "{name} ei ole arkisto, jota Navigator osaa lukea"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:109
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
+"{protocol} link" = "{protocol}-yhteys"
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~J~ako/hak."
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:113
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
 "~E~ndpoint" = "~P~äätepiste"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:114
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
 "~A~ccess key" = "~K~äyttöavain"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:115, navigator/widgets/drives/link_manager/link_manager.py:248
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
 "~B~ucket/dir" = "~B~ucket/hak."
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:123
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "~S~äiliö"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:128
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
 "~S~erial" = "~S~arjanumero"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:132
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~E~täkohde"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:74
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "GVfs/KIO-yhteys ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:75
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Muokkaa GVfs/KIO-yhteyttä ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:116
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
 "Encrypt with ~T~LS (HTTPS)" = "Salaa ~T~LS:llä (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Muokkaa SSH-yhteyttä (SFTP)"
@@ -3859,15 +3891,15 @@ flag = "FI"
 "rclone remote" = "rclone-etäkohde"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "Edit rclone remote link" = "Muokkaa rclone-etäkohteen yhteyttä"
-# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:226
+# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "GVfs/KIO-yhteys"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, webdav://, gdrive://...)" = "~U~RI (mtp://, webdav://, gdrive://...)"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, dav://, google-drive://...)" = "~U~RI (mtp://, dav://, google-drive://...)"
-# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:547
+# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:562
 "{uri} is no place KIO reaches. It knows {schemes}" = "{uri} ei ole paikka, johon KIO ylettyy. Se tuntee {schemes}"
-# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:548
+# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:563
 "{uri} is no place GVfs reaches. It knows {schemes}" = "{uri} ei ole paikka, johon GVfs ylettyy. Se tuntee {schemes}"
 # navigator/widgets/drives/disk_image.py:138
 "{n} file system mounted" = ["{n} tiedostojärjestelmä liitetty", "{n} tiedostojärjestelmää liitetty"]
@@ -3907,119 +3939,119 @@ flag = "FI"
 "~A~ccept" = "~H~yväksy"
 # navigator/widgets/drives/host_key_query/host_key_query.py:20
 "The authenticity of host {host} can't be established.\n{type} key fingerprint is\n{fingerprint}" = "Palvelimen {host} aitoutta ei voida varmistaa.\n{type}-avaimen sormenjälki on\n{fingerprint}"
-# navigator/widgets/drives/link_manager/link_manager.py:233
+# navigator/widgets/drives/link_manager/link_manager.py:248
 "Added to Remote shell's ssh command, after Communications' own (-Y); SSH link's panel reads ~/.ssh/config alone" = "Lisätään etäkomentotulkin ssh-komentoon Tietoliikenteen omien (-Y) jälkeen; SSH-yhteyden paneeli lukee vain tiedoston ~/.ssh/config"
-# navigator/widgets/drives/link_manager/link_manager.py:237
+# navigator/widgets/drives/link_manager/link_manager.py:252
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Porttiohjaukset (-L, -R, -D), jotka avataan paneelin yhteyden ja etäkomentotulkin ssh:n mukana"
-# navigator/widgets/drives/link_manager/link_manager.py:240
-"Put your public key on the server (ssh-copy-id), so no password is asked" = "Laita julkinen avaimesi palvelimelle (ssh-copy-id), jottei salasanaa kysytä"
-# navigator/widgets/drives/link_manager/link_manager.py:244
-"Sh~a~re/dir" = "J~a~ko/hak."
-# navigator/widgets/drives/link_manager/link_manager.py:246
-"End~p~oint" = "Pää~t~episte"
-# navigator/widgets/drives/link_manager/link_manager.py:247
-"Access ~k~ey" = "Käyttö~a~vain"
-# navigator/widgets/drives/link_manager/link_manager.py:254
-"Cont~a~iner" = "S~ä~iliö"
 # navigator/widgets/drives/link_manager/link_manager.py:255
-"Use~r~" = "Kä~y~ttäjä"
-# navigator/widgets/drives/link_manager/link_manager.py:258
-"Se~r~ial" = "Sarja~n~umero"
+"Put your public key on the server (ssh-copy-id), so no password is asked" = "Laita julkinen avaimesi palvelimelle (ssh-copy-id), jottei salasanaa kysytä"
+# navigator/widgets/drives/link_manager/link_manager.py:259
+"Sh~a~re/dir" = "J~a~ko/hak."
 # navigator/widgets/drives/link_manager/link_manager.py:261
-"Empty: the container's working directory, or a device's /sdcard" = "Tyhjä: säiliön työhakemisto tai laitteen /sdcard"
-# navigator/widgets/drives/link_manager/link_manager.py:264
-"Re~m~ote" = "Et~ä~kohde"
-# navigator/widgets/drives/link_manager/link_manager.py:265
-"A remote's name, as rclone config set it up" = "Etäkohteen nimi, kuten rclone config sen määritti"
-# navigator/widgets/drives/link_manager/link_manager.py:268
-"Empty: the remote's root" = "Tyhjä: etäkohteen juuri"
+"End~p~oint" = "Pää~t~episte"
+# navigator/widgets/drives/link_manager/link_manager.py:262
+"Access ~k~ey" = "Käyttö~a~vain"
+# navigator/widgets/drives/link_manager/link_manager.py:269
+"Cont~a~iner" = "S~ä~iliö"
 # navigator/widgets/drives/link_manager/link_manager.py:270
-"Set up, change or remove remotes with rclone config, in a window" = "Määritä, muuta tai poista etäkohteita rclone configilla, ikkunassa"
-# navigator/widgets/drives/link_manager/link_manager.py:538
-"Type a host to connect to" = "Kirjoita palvelin, johon yhdistetään"
-# navigator/widgets/drives/link_manager/link_manager.py:541
-"Type a URI to connect to" = "Kirjoita URI, johon yhdistetään"
-# navigator/widgets/drives/link_manager/link_manager.py:185
-"Remote shell" = "Etäkomentotulkki"
+"Use~r~" = "Kä~y~ttäjä"
+# navigator/widgets/drives/link_manager/link_manager.py:273
+"Se~r~ial" = "Sarja~n~umero"
+# navigator/widgets/drives/link_manager/link_manager.py:276
+"Empty: the container's working directory, or a device's /sdcard" = "Tyhjä: säiliön työhakemisto tai laitteen /sdcard"
+# navigator/widgets/drives/link_manager/link_manager.py:279
+"Re~m~ote" = "Et~ä~kohde"
+# navigator/widgets/drives/link_manager/link_manager.py:280
+"A remote's name, as rclone config set it up" = "Etäkohteen nimi, kuten rclone config sen määritti"
 # navigator/widgets/drives/link_manager/link_manager.py:283
-"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Esimerkiksi mtp://Phone/, webdav://host/dir tai gdrive://you@gmail.com/"
+"Empty: the remote's root" = "Tyhjä: etäkohteen juuri"
 # navigator/widgets/drives/link_manager/link_manager.py:285
+"Set up, change or remove remotes with rclone config, in a window" = "Määritä, muuta tai poista etäkohteita rclone configilla, ikkunassa"
+# navigator/widgets/drives/link_manager/link_manager.py:553
+"Type a host to connect to" = "Kirjoita palvelin, johon yhdistetään"
+# navigator/widgets/drives/link_manager/link_manager.py:556
+"Type a URI to connect to" = "Kirjoita URI, johon yhdistetään"
+# navigator/widgets/drives/link_manager/link_manager.py:200
+"Remote shell" = "Etäkomentotulkki"
+# navigator/widgets/drives/link_manager/link_manager.py:298
+"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Esimerkiksi mtp://Phone/, webdav://host/dir tai gdrive://you@gmail.com/"
+# navigator/widgets/drives/link_manager/link_manager.py:300
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "Esimerkiksi mtp://Phone/, dav://host/dir tai google-drive://you@gmail.com/"
-# navigator/widgets/drives/link_manager/link_manager.py:299
+# navigator/widgets/drives/link_manager/link_manager.py:314
 "New" = "Uusi"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
+# navigator/widgets/drives/link_manager/link_manager.py:314, navigator/widgets/editor/commands.py:762
 "Save" = "Tallenna"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Käynnissä"
-# navigator/widgets/drives/link_manager/link_manager.py:389
+# navigator/widgets/drives/link_manager/link_manager.py:404
 "No device is attached (is USB debugging on?)" = "Laitetta ei ole liitetty (onko USB-virheenjäljitys päällä?)"
-# navigator/widgets/drives/link_manager/link_manager.py:533
+# navigator/widgets/drives/link_manager/link_manager.py:548
 "Type a device's serial, or choose one below" = "Kirjoita laitteen sarjanumero tai valitse alta"
-# navigator/widgets/drives/link_manager/link_manager.py:535
+# navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "Kirjoita etäkohteen nimi tai valitse alta"
-# navigator/widgets/drives/link_manager/link_manager.py:537
+# navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Kirjoita säiliön nimi tai valitse alta"
-# navigator/widgets/drives/link_manager/link_manager.py:724
+# navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id ei ole asennettu (se tulee OpenSSH-asiakkaan mukana)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (HTTPS)" = "Sal~a~a TLS:llä (HTTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "Sal~a~a TLS:llä (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:390
+# navigator/widgets/drives/link_manager/link_manager.py:405
 "rclone has no remotes: Configure... sets one up" = "rclonella ei ole etäkohteita: Määritä... luo sellaisen"
-# navigator/widgets/drives/link_manager/link_manager.py:391
+# navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Yksikään säiliö ei ole käynnissä"
-# navigator/widgets/drives/link_manager/link_manager.py:632
+# navigator/widgets/drives/link_manager/link_manager.py:647
 "Type its URI, then New keeps it" = "Kirjoita sen URI, sitten Uusi säilyttää sen"
-# navigator/widgets/drives/link_manager/link_manager.py:642
+# navigator/widgets/drives/link_manager/link_manager.py:657
 "New connection" = "Uusi yhteys"
-# navigator/widgets/drives/link_manager/link_manager.py:676
+# navigator/widgets/drives/link_manager/link_manager.py:691
 "\"{name}\" saved" = "”{name}” tallennettu"
-# navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards ({n})..." = "~O~hjaukset ({n})..."
-# navigator/widgets/drives/link_manager/link_manager.py:778
+# navigator/widgets/drives/link_manager/link_manager.py:793
 "\"{name}\" deleted" = "”{name}” poistettu"
-# navigator/widgets/drives/link_manager/link_manager.py:189
+# navigator/widgets/drives/link_manager/link_manager.py:204
 "Remote shell: {protocol}" = "Etäkomentotulkki: {protocol}"
-# navigator/widgets/drives/link_manager/link_manager.py:342
+# navigator/widgets/drives/link_manager/link_manager.py:357
 "Changed — Save keeps it" = "Muutettu — Tallenna säilyttää sen"
-# navigator/widgets/drives/link_manager/link_manager.py:360, navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Yhdistetty"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375
 "Configured" = "Määritetty"
-# navigator/widgets/drives/link_manager/link_manager.py:667
+# navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "Toisen yhteyden nimi on ”{name}”"
-# navigator/widgets/drives/link_manager/link_manager.py:344
+# navigator/widgets/drives/link_manager/link_manager.py:359
 "Not saved — New keeps it" = "Tallentamatta — Uusi säilyttää sen"
-# navigator/widgets/drives/link_manager/link_manager.py:574
+# navigator/widgets/drives/link_manager/link_manager.py:589
 "Save changes" = "Tallenna muutokset"
-# navigator/widgets/drives/link_manager/link_manager.py:760
+# navigator/widgets/drives/link_manager/link_manager.py:775
 "Key to copy" = "Kopioitava avain"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "Copy key" = "Kopioi avain"
-# navigator/widgets/drives/link_manager/link_manager.py:575
+# navigator/widgets/drives/link_manager/link_manager.py:590
 "Save changes to \"{name}\"?" = "Tallennetaanko muutokset yhteyteen ”{name}”?"
-# navigator/widgets/drives/link_manager/link_manager.py:771, navigator/widgets/drives/links_dialog/links_dialog.py:165
+# navigator/widgets/drives/link_manager/link_manager.py:786, navigator/widgets/drives/links_dialog/links_dialog.py:177
 "Delete the link \"{name}\"?" = "Poistetaanko yhteys ”{name}”?"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "There is no public key in {directory}. Make {key} (ed25519) and copy it?" = "Hakemistossa {directory} ei ole julkista avainta. Luodaanko {key} (ed25519) ja kopioidaanko se?"
-# navigator/widgets/drives/links_dialog/links_dialog.py:117, navigator/widgets/manager/manager/helpers.py:316
+# navigator/widgets/drives/links_dialog/links_dialog.py:126, navigator/widgets/manager/manager/helpers.py:343
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Uusi ~G~Vfs/KIO-yhteys (MTP, WebDAV...)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "~U~usi SSH-yhteys (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "New ~F~TP link..." = "Uusi ~F~TP-yhteys..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Uusi S~M~B-yhteys (Windows-jako)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~3~ link (Amazon S3)..." = "Uusi S~3~-yhteys (Amazon S3)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:300
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Uusi ~D~ocker-säiliön yhteys..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:301
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
 "New ~P~odman container link..." = "Uusi ~P~odman-säiliön yhteys..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:302
+# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
 "New ~A~ndroid device link (adb)..." = "Uusi ~A~ndroid-laitteen yhteys (adb)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:124
+# navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Uusi yhteys"
 # navigator/widgets/drives/use_file.py:137
 "{n} file was changed. Upload it back?" = ["{n} tiedosto muutettiin. Lähetetäänkö se takaisin?", "{n} tiedostoa muutettiin. Lähetetäänkö ne takaisin?"]
@@ -4029,9 +4061,9 @@ flag = "FI"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} muuttui siellä noudon jälkeen. Korvataanko se?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} muutettiin. Lähetetäänkö se takaisin kohteeseen {place}?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:778, navigator/widgets/editor/edit_window/edit_window.py:1332 ...
 "Warning" = "Varoitus"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:417 ...
 "Cannot write {path}: {error}" = "Kohdetta {path} ei voi kirjoittaa: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "Lähetä"
@@ -4047,7 +4079,7 @@ flag = "FI"
 "Copy block" = "Kop.lohk"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "Siir.lohk"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:104
 "Indent" = "Sisennä"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "Sisennä-"
@@ -4189,8 +4221,6 @@ flag = "FI"
 "Save all" = "Tall.kaik"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Projektipuu"
-# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Kielipalvelin"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Seuraava ongelma"
 # navigator/widgets/editor/commands.py:799
@@ -4209,63 +4239,63 @@ flag = "FI"
 "Complete" = "Täydennä"
 # navigator/widgets/editor/commands.py:853
 "Parameter info" = "Parametritiedot"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:203
+# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
 "Rename symbol" = "Nimeä symboli uudelleen"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:268
+# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
 "Code actions" = "Kooditoiminnot"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "Merkkiä {char} (U+{code:04X}) rivillä {line} ei voi kirjoittaa merkistöllä {encoding}"
-# navigator/widgets/editor/edit_window/edit_window.py:571
+# navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "Ei SmartPadille"
-# navigator/widgets/editor/edit_window/edit_window.py:573
+# navigator/widgets/editor/edit_window/edit_window.py:586
 "Only for Markdown and HTML files" = "Vain Markdown- ja HTML-tiedostoille"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "Nimetön"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
+# navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "Lohkoa ei ole merkitty"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "Copy block to" = "Kopioi lohko tiedostoon"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "File ~N~ame" = "Tiedosto~n~imi"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "Paste from File" = "Liitä tiedostosta"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "~P~aste from" = "~L~iitä tiedostosta"
-# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542
 "Open a File" = "Avaa tiedosto"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "Tallenna tiedosto nimellä"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "~T~allenna tiedosto nimellä"
 # navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:618
+# navigator/widgets/editor/edit_window/edit_window.py:631
 "Drag to resize the preview" = "Muuta esikatselun kokoa vetämällä"
-# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+# navigator/widgets/editor/edit_window/edit_window.py:631, navigator/widgets/manager/manager/sides.py:280
 "Double-click to split them evenly" = "Kaksoisnapsauta jakaaksesi tasan"
 # navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "Muokkaus - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:779, navigator/widgets/manager/manager/encoding.py:552, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "Tiedosto {name}\non jo olemassa.\nKorvataanko se?"
-# navigator/widgets/editor/edit_window/edit_window.py:1121
+# navigator/widgets/editor/edit_window/edit_window.py:1141
 "Print {n} line?" = ["Tulostetaanko {n} rivi?", "Tulostetaanko {n} riviä?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1129
+# navigator/widgets/editor/edit_window/edit_window.py:1149
 "Cannot print: {error}" = "Ei voi tulostaa: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:395
+# navigator/widgets/editor/edit_window/edit_window.py:399
 "Confirm file save" = "Vahvista tallennus"
-# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "Hakumerkkijonoa ei löytynyt"
-# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1062, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Tieto"
-# navigator/widgets/editor/edit_window/edit_window.py:1042
+# navigator/widgets/editor/edit_window/edit_window.py:1062
 "{n} replace made" = ["Tehtiin {n} korvaus", "Tehtiin {n} korvausta"]
-# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1206, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "Kohdetta {path} ei voi avata: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:793
+# navigator/widgets/editor/edit_window/edit_window.py:806
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "Tiedosto {name}\non merkitty vain luku -tilaan.\nMuokataanko silti?"
-# navigator/widgets/editor/edit_window/edit_window.py:1313
+# navigator/widgets/editor/edit_window/edit_window.py:1333
 "File {name} was modified. Save?" = "Tiedostoa {name} on muutettu. Tallennetaanko?"
-# navigator/widgets/editor/edit_window/edit_window.py:396
+# navigator/widgets/editor/edit_window/edit_window.py:400
 "Save file {name}?" = "Tallennetaanko tiedosto {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Tämä toiminto tarvitsee pystylohkoja"
@@ -4335,15 +4365,15 @@ flag = "FI"
 "Sa~v~e" = "~T~allenna"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "Osa muutoksista jäi tekemättä: luotavia, uudelleennimettäviä tai poistettavia tiedostoja"
-# navigator/widgets/editor/file_editor/refactoring.py:161
+# navigator/widgets/editor/file_editor/refactoring.py:165
 "Formatting changed nothing" = "Muotoilu ei muuttanut mitään"
-# navigator/widgets/editor/file_editor/refactoring.py:200, navigator/widgets/editor/file_editor/refactoring.py:195
+# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
 "This cannot be renamed" = "Tätä ei voi nimetä uudelleen"
-# navigator/widgets/editor/file_editor/refactoring.py:202, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
+# navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~U~usi nimi"
-# navigator/widgets/editor/file_editor/refactoring.py:212
+# navigator/widgets/editor/file_editor/refactoring.py:216
 "Nothing was renamed" = "Mitään ei nimetty uudelleen"
-# navigator/widgets/editor/file_editor/refactoring.py:248
+# navigator/widgets/editor/file_editor/refactoring.py:252
 "The language server offers nothing to do here" = "Kielipalvelin ei tarjoa tässä mitään tehtävää"
 # navigator/widgets/editor/file_editor/symbols.py:113
 "This text is not open on a language server" = "Tätä tekstiä ei ole avattu kielipalvelimelle"
@@ -4393,63 +4423,63 @@ flag = "FI"
 "~S~ave with encoding" = "~T~allenna merkistöllä"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "Kirjoitetaan tiedostoa"
-# navigator/widgets/editor/option_items.py:133
+# navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:128
+# navigator/widgets/editor/option_items.py:129
 "Img" = "Kuva"
-# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:132
+# navigator/widgets/editor/option_items.py:133
 "RST" = "RST"
-# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+# navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "Teksti"
-# navigator/widgets/editor/option_items.py:101
-"Insert or overwrite" = "Lisäys tai korvaus"
-# navigator/widgets/editor/option_items.py:103
-"Indent new lines automatically" = "Sisennä uudet rivit automaattisesti"
-# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
-"Wrap" = "Riv"
-# navigator/widgets/editor/option_items.py:108
-"Wrap lines at the right margin" = "Rivitä rivit oikeaan reunukseen"
-# navigator/widgets/editor/option_items.py:109
-"Brk" = "Sul"
-# navigator/widgets/editor/option_items.py:109
-"Close brackets automatically" = "Sulje sulkeet automaattisesti"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Hi" = "Syn"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Highlight the syntax" = "Korosta syntaksi"
-# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
-"Show hidden characters" = "Näytä piilomerkit"
-# navigator/widgets/editor/option_items.py:150, navigator/settings.py
-"Wrap long lines" = "Rivitä pitkät rivit"
-# navigator/widgets/editor/option_items.py:100
-"Ovr" = "Kor"
-# navigator/widgets/editor/option_items.py:100
-"Ins" = "Lis"
 # navigator/widgets/editor/option_items.py:102
+"Insert or overwrite" = "Lisäys tai korvaus"
+# navigator/widgets/editor/option_items.py:104
+"Indent new lines automatically" = "Sisennä uudet rivit automaattisesti"
+# navigator/widgets/editor/option_items.py:109, navigator/widgets/editor/option_items.py:154
+"Wrap" = "Riv"
+# navigator/widgets/editor/option_items.py:109
+"Wrap lines at the right margin" = "Rivitä rivit oikeaan reunukseen"
+# navigator/widgets/editor/option_items.py:110
+"Brk" = "Sul"
+# navigator/widgets/editor/option_items.py:110
+"Close brackets automatically" = "Sulje sulkeet automaattisesti"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Hi" = "Syn"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Highlight the syntax" = "Korosta syntaksi"
+# navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156
+"Show hidden characters" = "Näytä piilomerkit"
+# navigator/widgets/editor/option_items.py:154, navigator/settings.py
+"Wrap long lines" = "Rivitä pitkät rivit"
+# navigator/widgets/editor/option_items.py:101
+"Ovr" = "Kor"
+# navigator/widgets/editor/option_items.py:101
+"Ins" = "Lis"
+# navigator/widgets/editor/option_items.py:103
 "Line or column blocks" = "Rivi- tai sarakelohkot"
-# navigator/widgets/editor/option_items.py:107
+# navigator/widgets/editor/option_items.py:108
 "Tab types tab characters" = "Tab kirjoittaa sarkainmerkkejä"
-# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+# navigator/widgets/editor/option_items.py:119, navigator/widgets/editor/option_items.py:159
 "File type for highlighting" = "Tiedostotyyppi korostusta varten"
-# navigator/widgets/editor/option_items.py:149
-"View as text, hex or dump" = "Katsele tekstinä, heksana tai vedoksena"
 # navigator/widgets/editor/option_items.py:153
+"View as text, hex or dump" = "Katsele tekstinä, heksana tai vedoksena"
+# navigator/widgets/editor/option_items.py:157
 "Character encoding" = "Merkistökoodaus"
-# navigator/widgets/editor/option_items.py:159
+# navigator/widgets/editor/option_items.py:163
 "Show the markup rendered" = "Näytä merkintä esitettynä"
-# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:115
+# navigator/widgets/editor/option_items.py:116
 "Split" = "Jako"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Hex" = "Heksa"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Dump" = "Vedos"
-# navigator/widgets/editor/preview_view/preview_view.py:138
+# navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Liian suuri esitettäväksi"
 # navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "Projekti - {name}"
@@ -4611,7 +4641,7 @@ flag = "FI"
 "Speed {n:,} file/s" = ["Nopeus {n:,} tiedosto/s", "Nopeus {n:,} tiedostoa/s"]
 # navigator/widgets/file_ops/delete_progress/delete_progress.py:40
 "{done:,} of {total:,} ({percent}%)" = "{done:,}/{total:,} ({percent}%)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:804
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Avaimet"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
 "Name at least one recipient." = "Nimeä vähintään yksi vastaanottaja."
@@ -4753,11 +4783,11 @@ flag = "FI"
 "This is the first page" = "Tämä on ensimmäinen sivu"
 # navigator/widgets/help/help_window/help_window.py:139
 "No link is selected" = "Linkkiä ei ole valittu"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~O~riginal size" = "~A~lkup. koko"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "Pa~c~ked size" = "~P~akattu koko"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~R~atio" = "~S~uhde"
 # navigator/widgets/manager/commands.py:29
 "View" = "Katso"
@@ -4767,7 +4797,7 @@ flag = "FI"
 "Ren" = "Nimeä"
 # navigator/widgets/manager/commands.py:91
 "SymLnk" = "SymLnk"
-# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:499
+# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:539
 "Attr" = "Määr"
 # navigator/widgets/manager/commands.py:145
 "MkDir" = "UHak"
@@ -4811,7 +4841,7 @@ flag = "FI"
 "Testing {name}" = "Testataan: {name}"
 # navigator/widgets/manager/manager/archives.py:250
 "No errors found in {name}" = "Kohteesta {name} ei löytynyt virheitä"
-# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:535, navigator/widgets/manager/manager/encoding.py:786 ...
+# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:565, navigator/widgets/manager/manager/encoding.py:848 ...
 "and {n} more" = ["ja {n} muu", "ja {n} muuta"]
 # navigator/widgets/manager/manager/archives.py:255
 "{n} error found in {name}:" = ["Kohteesta {name} löytyi {n} virhe:", "Kohteesta {name} löytyi {n} virhettä:"]
@@ -4825,203 +4855,203 @@ flag = "FI"
 "Comparing files" = "Vertaillaan tiedostoja"
 # navigator/widgets/manager/manager/compare.py:91
 "Both panels show the same directory." = "Molemmat paneelit näyttävät saman hakemiston."
-# navigator/widgets/manager/manager/copying.py:261
+# navigator/widgets/manager/manager/copying.py:263
 "To {path}" = "Kohteeseen {path}"
-# navigator/widgets/manager/manager/copying.py:66
+# navigator/widgets/manager/manager/copying.py:68
 "Print {n} file?" = ["Tulostetaanko {n} tiedosto?", "Tulostetaanko {n} tiedostoa?"]
-# navigator/widgets/manager/manager/copying.py:250
-"~C~opy here" = "~K~opioi tähän"
-# navigator/widgets/manager/manager/copying.py:251
-"~M~ove here" = "~S~iirrä tähän"
 # navigator/widgets/manager/manager/copying.py:252
-"~S~ymlink here" = "~S~ymbolinen linkki tähän"
+"~C~opy here" = "~K~opioi tähän"
 # navigator/widgets/manager/manager/copying.py:253
+"~M~ove here" = "~S~iirrä tähän"
+# navigator/widgets/manager/manager/copying.py:254
+"~S~ymlink here" = "~S~ymbolinen linkki tähän"
+# navigator/widgets/manager/manager/copying.py:255
 "~R~elative symlink here" = "S~u~hteellinen linkki tähän"
-# navigator/widgets/manager/manager/copying.py:225
+# navigator/widgets/manager/manager/copying.py:227
 "Do you wish to move {n} file to the Trash?" = ["Haluatko siirtää {n} tiedoston roskakoriin?", "Haluatko siirtää {n} tiedostoa roskakoriin?"]
-# navigator/widgets/manager/manager/copying.py:230
+# navigator/widgets/manager/manager/copying.py:232
 "Do you wish to delete {n} file?" = ["Haluatko poistaa {n} tiedoston?", "Haluatko poistaa {n} tiedostoa?"]
-# navigator/widgets/manager/manager/copying.py:64
+# navigator/widgets/manager/manager/copying.py:66
 "Print file {name}?" = "Tulostetaanko tiedosto {name}?"
-# navigator/widgets/manager/manager/copying.py:381
+# navigator/widgets/manager/manager/copying.py:404
 "Times, permissions or owner were not kept on {n} file: {path}: {reason}" = ["Aikoja, oikeuksia tai omistajaa ei säilytetty {n} tiedostossa: {path}: {reason}", "Aikoja, oikeuksia tai omistajaa ei säilytetty {n} tiedostossa: {path}: {reason}"]
-# navigator/widgets/manager/manager/copying.py:223
+# navigator/widgets/manager/manager/copying.py:225
 "Do you wish to move {name} to the Trash?" = "Haluatko siirtää kohteen {name} roskakoriin?"
-# navigator/widgets/manager/manager/copying.py:228
+# navigator/widgets/manager/manager/copying.py:230
 "Do you wish to delete {name}?" = "Haluatko poistaa kohteen {name}?"
-# navigator/widgets/manager/manager/copying.py:483, navigator/lib/appearance/palette.py
+# navigator/widgets/manager/manager/copying.py:514, navigator/lib/appearance/palette.py
 "Navigator" = "Navigator"
-# navigator/widgets/manager/manager/copying.py:584, navigator/widgets/manager/manager/copying.py:594
+# navigator/widgets/manager/manager/copying.py:622, navigator/widgets/manager/manager/copying.py:632
 "Finished" = "Valmis"
-# navigator/widgets/manager/manager/copying.py:594, navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:632, navigator/widgets/manager/manager/copying.py:624
 "Stopped" = "Pysäytetty"
-# navigator/widgets/manager/manager/copying.py:516
+# navigator/widgets/manager/manager/copying.py:547
 "Waiting for an answer" = "Odottaa vastausta"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:44
 "Failed" = "Epäonnistui"
-# navigator/widgets/manager/manager/copying.py:584
+# navigator/widgets/manager/manager/copying.py:622
 "Finished: {what}" = "Valmis: {what}"
-# navigator/widgets/manager/manager/copying.py:615, navigator/widgets/manager/manager/links.py:115
+# navigator/widgets/manager/manager/copying.py:653, navigator/widgets/manager/manager/links.py:124
 "Would you like to create directory {path}?" = "Haluatko luoda hakemiston {path}?"
-# navigator/widgets/manager/manager/copying.py:621
+# navigator/widgets/manager/manager/copying.py:659
 "There is not enough room\non {drive} to copy\nfile {name}. Copy other files?" = "Asemalla {drive} ei ole tarpeeksi\ntilaa tiedoston {name}\nkopiointiin. Kopioidaanko muut tiedostot?"
-# navigator/widgets/manager/manager/copying.py:515
+# navigator/widgets/manager/manager/copying.py:546
 "Waiting for an answer: {what}" = "Odottaa vastausta: {what}"
-# navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:624
 "Stopped: {what}" = "Pysäytetty: {what}"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626
 "Failed: {what}" = "Epäonnistui: {what}"
-# navigator/widgets/manager/manager/copying.py:551
+# navigator/widgets/manager/manager/copying.py:582
 "Abort operation?" = "Keskeytetäänkö toiminto?"
-# navigator/widgets/manager/manager/copying.py:93
+# navigator/widgets/manager/manager/copying.py:95
 "Cannot print {name}: {reason}" = "Kohdetta {name} ei voi tulostaa: {reason}"
-# navigator/widgets/manager/manager/encoding.py:388
+# navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Lasketaan tarkistussummia"
-# navigator/widgets/manager/manager/encoding.py:572
+# navigator/widgets/manager/manager/encoding.py:602
 "Encrypting" = "Salataan"
-# navigator/widgets/manager/manager/encoding.py:631
+# navigator/widgets/manager/manager/encoding.py:685
 "Decrypting" = "Puretaan salausta"
-# navigator/widgets/manager/manager/encoding.py:725
+# navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Muunnetaan"
-# navigator/widgets/manager/manager/encoding.py:830
+# navigator/widgets/manager/manager/encoding.py:892
 "{n} file already exists.\nOK to overwrite it?" = ["{n} tiedosto on jo olemassa.\nKorvataanko se?", "{n} tiedostoa on jo olemassa.\nKorvataanko ne?"]
-# navigator/widgets/manager/manager/encoding.py:537
+# navigator/widgets/manager/manager/encoding.py:567
 "{n} file could not be read:" = ["{n} tiedostoa ei voitu lukea:", "{n} tiedostoa ei voitu lukea:"]
-# navigator/widgets/manager/manager/encoding.py:812
+# navigator/widgets/manager/manager/encoding.py:874
 "{n} file converted" = ["{n} tiedosto muunnettu", "{n} tiedostoa muunnettu"]
-# navigator/widgets/manager/manager/encoding.py:813
+# navigator/widgets/manager/manager/encoding.py:875
 "{n} file already so" = ["{n} tiedosto oli jo valmiiksi", "{n} tiedostoa oli jo valmiiksi"]
-# navigator/widgets/manager/manager/encoding.py:825
+# navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Muunna teksti"
-# navigator/widgets/manager/manager/encoding.py:848
+# navigator/widgets/manager/manager/encoding.py:910
 "wrong passphrase" = "väärä salalause"
-# navigator/widgets/manager/manager/encoding.py:850
+# navigator/widgets/manager/manager/encoding.py:912
 "no secret key for it" = "sille ei ole salaista avainta"
-# navigator/widgets/manager/manager/encoding.py:60
+# navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Koodataan: {name}"
-# navigator/widgets/manager/manager/encoding.py:113
+# navigator/widgets/manager/manager/encoding.py:119
 "Decoding {name}" = "Puretaan: {name}"
-# navigator/widgets/manager/manager/encoding.py:764
+# navigator/widgets/manager/manager/encoding.py:826
 "Convert them as root?" = "Muunnetaanko ne rootina?"
-# navigator/widgets/manager/manager/encoding.py:787
+# navigator/widgets/manager/manager/encoding.py:849
 "{n} file was refused permission:" = ["{n} tiedostolta evättiin oikeus:", "{n} tiedostolta evättiin oikeus:"]
-# navigator/widgets/manager/manager/encoding.py:806
+# navigator/widgets/manager/manager/encoding.py:868
 "looks binary" = "näyttää binääriltä"
-# navigator/widgets/manager/manager/encoding.py:807
+# navigator/widgets/manager/manager/encoding.py:869
 "not UTF-8, and no encoding was chosen to read it as" = "ei UTF-8, eikä lukemiseen ole valittu merkistöä"
-# navigator/widgets/manager/manager/encoding.py:810
+# navigator/widgets/manager/manager/encoding.py:872
 "too large" = "liian suuri"
-# navigator/widgets/manager/manager/encoding.py:816
+# navigator/widgets/manager/manager/encoding.py:878
 "{n} file left alone:" = ["{n} tiedosto jätettiin ennalleen:", "{n} tiedostoa jätettiin ennalleen:"]
-# navigator/widgets/manager/manager/encoding.py:817
+# navigator/widgets/manager/manager/encoding.py:879
 "{n} file could not be converted:" = ["{n} tiedostoa ei voitu muuntaa:", "{n} tiedostoa ei voitu muuntaa:"]
-# navigator/widgets/manager/manager/encoding.py:279
+# navigator/widgets/manager/manager/encoding.py:298
 "The input file is too small to UU-Encode." = "Syötetiedosto on liian pieni UU-koodaukseen."
-# navigator/widgets/manager/manager/encoding.py:431
+# navigator/widgets/manager/manager/encoding.py:457
 "{n} checksum file already exists.\nOK to overwrite it?" = ["{n} tarkistussummatiedosto on jo olemassa.\nKorvataanko se?", "{n} tarkistussummatiedostoa on jo olemassa.\nKorvataanko ne?"]
-# navigator/widgets/manager/manager/encoding.py:458
+# navigator/widgets/manager/manager/encoding.py:488
 "{n} checksum file could not be written:" = ["{n} tarkistussummatiedostoa ei voitu kirjoittaa:", "{n} tarkistussummatiedostoa ei voitu kirjoittaa:"]
-# navigator/widgets/manager/manager/encoding.py:486
+# navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Tarkistetaan tarkistussummia"
-# navigator/widgets/manager/manager/encoding.py:589
+# navigator/widgets/manager/manager/encoding.py:621
 "Encrypt them as root?" = "Salataanko ne rootina?"
-# navigator/widgets/manager/manager/encoding.py:600
+# navigator/widgets/manager/manager/encoding.py:640
 "{n} file could not be encrypted:" = ["{n} tiedostoa ei voitu salata:", "{n} tiedostoa ei voitu salata:"]
-# navigator/widgets/manager/manager/encoding.py:660
+# navigator/widgets/manager/manager/encoding.py:716
 "Decrypt them as root?" = "Puretaanko niiden salaus rootina?"
-# navigator/widgets/manager/manager/encoding.py:664
+# navigator/widgets/manager/manager/encoding.py:720
 "The passphrase is wrong. Type it again:" = "Salalause on väärä. Kirjoita se uudelleen:"
-# navigator/widgets/manager/manager/encoding.py:666
+# navigator/widgets/manager/manager/encoding.py:722
 "{n} file needs a passphrase:" = ["{n} tiedosto tarvitsee salalauseen:", "{n} tiedostoa tarvitsee salalauseen:"]
-# navigator/widgets/manager/manager/encoding.py:693
+# navigator/widgets/manager/manager/encoding.py:750
 "{n} file could not be decrypted:" = ["{n} tiedoston salausta ei voitu purkaa:", "{n} tiedoston salausta ei voitu purkaa:"]
-# navigator/widgets/manager/manager/encoding.py:352
+# navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Jaetaan: {name}"
-# navigator/widgets/manager/manager/encoding.py:442
+# navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Kirjoitetaanko niiden tarkistussummatiedostot rootina?"
-# navigator/widgets/manager/manager/encoding.py:667
+# navigator/widgets/manager/manager/encoding.py:723
 "Passphrase" = "Salalause"
-# navigator/widgets/manager/manager/encoding.py:808
+# navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "merkistö ei voi kirjoittaa merkkiä kohdassa {place}"
-# navigator/widgets/manager/manager/encoding.py:337
+# navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Yhdistetään: {name}"
-# navigator/widgets/manager/manager/encoding.py:639, navigator/widgets/manager/manager/manager.py:527
+# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
 "No encrypted file is tagged or at the cursor" = "Yhtään salattua tiedostoa ei ole merkitty tai kohdistimen alla"
-# navigator/widgets/manager/manager/erasing.py:113
-"OK to move {n} file to the Trash?" = ["Siirretäänkö {n} tiedosto roskakoriin?", "Siirretäänkö {n} tiedostoa roskakoriin?"]
 # navigator/widgets/manager/manager/erasing.py:115
+"OK to move {n} file to the Trash?" = ["Siirretäänkö {n} tiedosto roskakoriin?", "Siirretäänkö {n} tiedostoa roskakoriin?"]
+# navigator/widgets/manager/manager/erasing.py:117
 "OK to delete {n} file?" = ["Poistetaanko {n} tiedosto?", "Poistetaanko {n} tiedostoa?"]
-# navigator/widgets/manager/manager/helpers.py:97
+# navigator/widgets/manager/manager/helpers.py:115
 "Copy {n} file to {target}" = ["Kopioi {n} tiedosto kohteeseen {target}", "Kopioi {n} tiedostoa kohteeseen {target}"]
-# navigator/widgets/manager/manager/helpers.py:238
+# navigator/widgets/manager/manager/helpers.py:256
 "Only on the local disk" = "Vain paikallisella levyllä"
 # navigator/widgets/manager/manager/helpers.py:38
 "T~y~pe" = "T~y~yppi"
-# navigator/widgets/manager/manager/helpers.py:94
+# navigator/widgets/manager/manager/helpers.py:112
 "Erase {n} file" = ["Poista {n} tiedosto", "Poista {n} tiedostoa"]
-# navigator/widgets/manager/manager/helpers.py:96
+# navigator/widgets/manager/manager/helpers.py:114
 "Move {n} file to {target}" = ["Siirrä {n} tiedosto kohteeseen {target}", "Siirrä {n} tiedostoa kohteeseen {target}"]
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
 "Simple" = "Yksinkertainen"
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29
 "Detailed" = "Yksityiskohtainen"
-# navigator/widgets/manager/manager/helpers.py:237
+# navigator/widgets/manager/manager/helpers.py:255
 "Not as root: the command runs as you" = "Ei rootina: komento suoritetaan sinuna"
-# navigator/widgets/manager/manager/helpers.py:274
+# navigator/widgets/manager/manager/helpers.py:292
 "~L~ink" = "~Y~hteys"
-# navigator/widgets/manager/manager/helpers.py:320
+# navigator/widgets/manager/manager/helpers.py:347
 "Needs the desktop's gio or KDE's kioclient command" = "Tarvitsee työpöydän gio-komennon tai KDE:n kioclientin"
-# navigator/widgets/manager/manager/helpers.py:138
+# navigator/widgets/manager/manager/helpers.py:156
 "Hidden files are not shown" = "Piilotiedostoja ei näytetä"
-# navigator/widgets/manager/manager/helpers.py:140
+# navigator/widgets/manager/manager/helpers.py:158
 "The directories below are shown the same way" = "Alla olevat hakemistot näytetään samoin"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~R~emove this folder" = "~P~oista tämä kansio"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~A~dd this folder" = "~L~isää tämä kansio"
-# navigator/widgets/manager/manager/helpers.py:91
+# navigator/widgets/manager/manager/helpers.py:109
 "Copy {name} to {target}" = "Kopioi {name} kohteeseen {target}"
-# navigator/widgets/manager/manager/helpers.py:117
+# navigator/widgets/manager/manager/helpers.py:135
 "Erasing the file" = "Poistetaan tiedostoa"
-# navigator/widgets/manager/manager/helpers.py:118
+# navigator/widgets/manager/manager/helpers.py:136
 "Erasing the directory" = "Poistetaan hakemistoa"
-# navigator/widgets/manager/manager/helpers.py:119
+# navigator/widgets/manager/manager/helpers.py:137
 "Moving to the Trash" = "Siirretään roskakoriin"
-# navigator/widgets/manager/manager/helpers.py:120
+# navigator/widgets/manager/manager/helpers.py:138
 "Changing attributes of" = "Muutetaan määritteitä:"
-# navigator/widgets/manager/manager/helpers.py:134
+# navigator/widgets/manager/manager/helpers.py:152
 "View mode: {mode}" = "Näkymätila: {mode}"
-# navigator/widgets/manager/manager/helpers.py:186
+# navigator/widgets/manager/manager/helpers.py:204
 "Mounted now, not a bookmark" = "Nyt liitetty, ei kirjanmerkki"
-# navigator/widgets/manager/manager/helpers.py:188
+# navigator/widgets/manager/manager/helpers.py:206
 "Not there now" = "Ei nyt paikalla"
-# navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/manager/manager/helpers.py:308
 "Not connected" = "Ei yhdistetty"
-# navigator/widgets/manager/manager/helpers.py:88
+# navigator/widgets/manager/manager/helpers.py:106
 "Erase {name}" = "Poista {name}"
-# navigator/widgets/manager/manager/helpers.py:90
+# navigator/widgets/manager/manager/helpers.py:108
 "Move {name} to {target}" = "Siirrä {name} kohteeseen {target}"
-# navigator/widgets/manager/manager/helpers.py:131
+# navigator/widgets/manager/manager/helpers.py:149
 "Sorted by {mode}, reversed" = "Lajiteltu: {mode}, käänteinen"
-# navigator/widgets/manager/manager/helpers.py:132
+# navigator/widgets/manager/manager/helpers.py:150
 "Sorted by {mode}" = "Lajiteltu: {mode}"
-# navigator/widgets/manager/manager/helpers.py:136, navigator/widgets/manager/panel/modes.py:222
+# navigator/widgets/manager/manager/helpers.py:154, navigator/widgets/manager/panel/modes.py:223
 "Only files matching {mask} are shown" = "Näytetään vain maskiin {mask} täsmäävät tiedostot"
-# navigator/widgets/manager/manager/helpers.py:325
+# navigator/widgets/manager/manager/helpers.py:352
 "~E~dit links..." = "~M~uokkaa linkkejä..."
-# navigator/widgets/manager/manager/helpers.py:311
+# navigator/widgets/manager/manager/helpers.py:329, navigator/widgets/manager/manager/helpers.py:338
 "Install {extra}" = "Asenna {extra}"
-# navigator/widgets/manager/manager/links.py:190
+# navigator/widgets/manager/manager/links.py:201
 "Find hard links" = "Etsi kovat linkit"
-# navigator/widgets/manager/manager/links.py:321
+# navigator/widgets/manager/manager/links.py:332
 "{n} link was left as it was:" = ["{n} linkki jäi ennalleen:", "{n} linkkiä jäi ennalleen:"]
-# navigator/widgets/manager/manager/links.py:203, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
+# navigator/widgets/manager/manager/links.py:214, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
 "Cancel search?" = "Peruutetaanko haku?"
-# navigator/widgets/manager/manager/links.py:216, navigator/widgets/manager/manager/links.py:222
+# navigator/widgets/manager/manager/links.py:227, navigator/widgets/manager/manager/links.py:233
 "Links: {name}" = "Links: {name}"
-# navigator/widgets/manager/manager/links.py:221
+# navigator/widgets/manager/manager/links.py:232
 "{found} of {count} names found" = "Löytyi {found}/{count} nimeä"
-# navigator/widgets/manager/manager/links.py:307
+# navigator/widgets/manager/manager/links.py:318
 "a link on the way would lead elsewhere" = "matkan varrella oleva linkki veisi muualle"
 # navigator/widgets/manager/manager/listings.py:113
 "Panelize" = "Paneeliin"
@@ -5055,7 +5085,7 @@ flag = "FI"
 "Only in a file panel, not beside it" = "Vain tiedostopaneelissa, ei sen vieressä"
 # navigator/widgets/manager/manager/manager.py:484
 "No files are tagged, and the cursor is on none" = "Tiedostoja ei ole merkitty, eikä kohdistin ole minkään kohdalla"
-# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:398
+# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:416
 "The command line holds text: the key edits it" = "Komentorivillä on tekstiä: näppäin muokkaa sitä"
 # navigator/widgets/manager/manager/manager.py:486
 "This drive cannot be written to" = "Tälle asemalle ei voi kirjoittaa"
@@ -5081,7 +5111,7 @@ flag = "FI"
 "fzf is not installed, or the shell is not bash or zsh" = "fzf ei ole asennettu tai komentotulkki ei ole bash tai zsh"
 # navigator/widgets/manager/manager/manager.py:513, navigator/widgets/manager/manager/manager.py:713, navigator/widgets/manager/manager/manager.py:740
 "The cursor is not on a file" = "Kohdistin ei ole tiedostossa"
-# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:381
+# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:399
 "Neither GIO nor KIO is installed" = "Kumpaakaan GIO:ta tai KIO:ta ei ole asennettu"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Ei graafista työpöytää avaamiseen"
@@ -5117,7 +5147,7 @@ flag = "FI"
 "The file clipboard is empty" = "Tiedostoleikepöytä on tyhjä"
 # navigator/widgets/manager/manager/manager.py:669
 "File Manager Setup's Del erases is off" = "Tiedostonhallinnan asetusten DEL poistaa on pois päältä"
-# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:339
+# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:349
 "The cursor is on no file" = "Kohdistin ei ole minkään tiedoston kohdalla"
 # navigator/widgets/manager/manager/manager.py:688
 "Not inside an archive" = "Ei arkiston sisällä"
@@ -5139,15 +5169,15 @@ flag = "FI"
 "Remembered directories" = "Muistetut hakemistot"
 # navigator/widgets/manager/manager/navigation.py:220
 "~C~lose tree" = "~S~ulje puu"
-# navigator/widgets/manager/manager/navigation.py:354
+# navigator/widgets/manager/manager/navigation.py:362
 "Bookmarks" = "Kirjanmerkit"
 # navigator/widgets/manager/manager/navigation.py:131
 "Store this directory\nas bookmark {slot}?" = "Tallennetaanko tämä hakemisto\nkirjanmerkiksi {slot}?"
-# navigator/widgets/manager/manager/navigation.py:339
+# navigator/widgets/manager/manager/navigation.py:340
 "A place inside an archive cannot be bookmarked" = "Arkiston sisäistä paikkaa ei voi lisätä kirjanmerkiksi"
 # navigator/widgets/manager/manager/navigation.py:178
 "and below" = "ja alempana"
-# navigator/widgets/manager/manager/navigation.py:357
+# navigator/widgets/manager/manager/navigation.py:365
 "Label" = "Nimiö"
 # navigator/widgets/manager/manager/navigation.py:186
 "Forget" = "Unohda"
@@ -5157,41 +5187,41 @@ flag = "FI"
 "No directory has settings of its own" = "Millään hakemistolla ei ole omia asetuksia"
 # navigator/widgets/manager/manager/navigation.py:77
 "Directory {place} is not there" = "Hakemistoa {place} ei ole"
-# navigator/widgets/manager/manager/opening.py:448
+# navigator/widgets/manager/manager/opening.py:469
 "~I~nternal editor" = "~S~isäinen muokkain"
-# navigator/widgets/manager/manager/opening.py:543, navigator/widgets/manager/manager/opening.py:592
+# navigator/widgets/manager/manager/opening.py:564, navigator/widgets/manager/manager/opening.py:613
 "No such directory" = "Hakemistoa ei ole"
-# navigator/widgets/manager/manager/opening.py:606
+# navigator/widgets/manager/manager/opening.py:627
 "$EDITOR edits a file on another drive only once it is there" = "$EDITOR muokkaa toisen aseman tiedostoa vasta, kun se on täällä"
-# navigator/widgets/manager/manager/opening.py:450
+# navigator/widgets/manager/manager/opening.py:471
 "Choose editor" = "Valitse muokkain"
-# navigator/widgets/manager/manager/opening.py:74
+# navigator/widgets/manager/manager/opening.py:76
 "Reading file attributes" = "Luetaan tiedoston määritteitä"
-# navigator/widgets/manager/manager/opening.py:349, navigator/widgets/manager/manager/opening.py:279, navigator/widgets/manager/manager/opening.py:297 ...
+# navigator/widgets/manager/manager/opening.py:370, navigator/widgets/manager/manager/opening.py:300, navigator/widgets/manager/manager/opening.py:318 ...
 "Cannot view file" = "Tiedostoa ei voi katsella"
-# navigator/widgets/manager/manager/opening.py:298, navigator/widgets/manager/manager/opening.py:273, navigator/widgets/manager/manager/opening.py:312
+# navigator/widgets/manager/manager/opening.py:319, navigator/widgets/manager/manager/opening.py:294, navigator/widgets/manager/manager/opening.py:333
 "{name}: not a dBase or SQLite file" = "{name}: ei dBase- tai SQLite-tiedosto"
 # navigator/widgets/manager/manager/panel_options.py:97
 "Branch: {path}" = "Haara: {path}"
-# navigator/widgets/manager/manager/renaming.py:248
+# navigator/widgets/manager/manager/renaming.py:269, navigator/widgets/manager/manager/renaming.py:240, navigator/widgets/manager/manager/renaming.py:104
 "Rename" = "Nimeä uudelleen"
-# navigator/widgets/manager/manager/renaming.py:100
+# navigator/widgets/manager/manager/renaming.py:112
 "a name cannot hold a /" = "nimessä ei voi olla /"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "Muuta paneelien kokoa vetämällä"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "Tiedostonhallinta {left},{right}"
-# navigator/widgets/manager/manager/undo_trash.py:300
+# navigator/widgets/manager/manager/undo_trash.py:348
 "Do you wish to empty the Trash?\n{n} item will be erased for good." = ["Haluatko tyhjentää roskakorin?\n{n} kohde poistetaan pysyvästi.", "Haluatko tyhjentää roskakorin?\n{n} kohdetta poistetaan pysyvästi."]
-# navigator/widgets/manager/manager/undo_trash.py:133
+# navigator/widgets/manager/manager/undo_trash.py:161
 "{n} entry changed since the copy, kept:" = ["{n} kohde muuttui kopioinnin jälkeen, säilytetty:", "{n} kohdetta muuttui kopioinnin jälkeen, säilytetty:"]
-# navigator/widgets/manager/manager/undo_trash.py:217
+# navigator/widgets/manager/manager/undo_trash.py:250
 "{name} is not empty any more" = "{name} ei ole enää tyhjä"
-# navigator/widgets/manager/manager/undo_trash.py:219
+# navigator/widgets/manager/manager/undo_trash.py:252
 "Cannot remove directory {name}: {error}" = "Hakemistoa {name} ei voi poistaa: {error}"
-# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:651
+# navigator/widgets/manager/manager/undo_trash.py:346, navigator/widgets/manager/manager/undo_trash.py:350, navigator/widgets/shell/commands.py:651
 "Empty Trash" = "Tyhjennä roskakori"
-# navigator/widgets/manager/manager/undo_trash.py:298
+# navigator/widgets/manager/manager/undo_trash.py:346
 "The Trash is empty" = "Roskakori on tyhjä"
 # navigator/widgets/manager/panel/drag.py:80
 "{n} selected file" = ["{n} valittu tiedosto", "{n} valittua tiedostoa"]
@@ -5201,7 +5231,7 @@ flag = "FI"
 "No files selected" = "Tiedostoja ei valittu"
 # navigator/widgets/manager/panel/info_lines.py:59
 "~{n:,}({packed:,})~ byte" = ["~{n:,}({packed:,})~ tavu", "~{n:,}({packed:,})~ tavua"]
-# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1173
+# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1211
 "~{n:,}~ free byte on ~{mount}" = ["~{n:,}~ vapaa tavu: ~{mount}", "~{n:,}~ vapaata tavua: ~{mount}"]
 # navigator/widgets/manager/panel/info_lines.py:137
 "~Packed:~ {packed} ~Ratio:~ {ratio}" = "~Pakattu:~ {packed} ~Suhde:~ {ratio}"
@@ -5211,37 +5241,37 @@ flag = "FI"
 "an unknown place" = "tuntematon paikka"
 # navigator/widgets/manager/panel/info_lines.py:157, navigator/widgets/manager/panel/info_lines.py:226
 "From {path}, deleted {when}" = "Kohteesta {path}, poistettu {when}"
-# navigator/widgets/manager/panel/modes.py:213
+# navigator/widgets/manager/panel/modes.py:214
 "A read-only file system: nothing here can be changed" = "Vain luku -tiedostojärjestelmä: täällä ei voi muuttaa mitään"
-# navigator/widgets/manager/panel/modes.py:284
-"The file's name" = "Tiedoston nimi"
-# navigator/widgets/manager/panel/modes.py:285
-"The file's size" = "Tiedoston koko"
-# navigator/widgets/manager/panel/modes.py:286
-"The size packed in the archive" = "Pakattu koko arkistossa"
-# navigator/widgets/manager/panel/modes.py:287
-"The packed size as a percentage of the original" = "Pakattu koko prosentteina alkuperäisestä"
 # navigator/widgets/manager/panel/modes.py:288
-"Permissions: the owner's, the group's and others'" = "Oikeudet: omistajan, ryhmän ja muiden"
+"The file's name" = "Tiedoston nimi"
 # navigator/widgets/manager/panel/modes.py:289
-"How many names the file has: its hard links" = "Kuinka monta nimeä tiedostolla on: sen kovat linkit"
+"The file's size" = "Tiedoston koko"
 # navigator/widgets/manager/panel/modes.py:290
-"The owner and group" = "Omistaja ja ryhmä"
+"The size packed in the archive" = "Pakattu koko arkistossa"
 # navigator/widgets/manager/panel/modes.py:291
+"The packed size as a percentage of the original" = "Pakattu koko prosentteina alkuperäisestä"
+# navigator/widgets/manager/panel/modes.py:292
+"Permissions: the owner's, the group's and others'" = "Oikeudet: omistajan, ryhmän ja muiden"
+# navigator/widgets/manager/panel/modes.py:293
+"How many names the file has: its hard links" = "Kuinka monta nimeä tiedostolla on: sen kovat linkit"
+# navigator/widgets/manager/panel/modes.py:294
+"The owner and group" = "Omistaja ja ryhmä"
+# navigator/widgets/manager/panel/modes.py:295
 "When the file was last modified" = "Milloin tiedostoa viimeksi muokattiin"
-# navigator/widgets/manager/panel/modes.py:216
+# navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "Tämä hakemisto säilyttää oman järjestyksensä, näkymänsä ja tiedostomaskinsa"
-# navigator/widgets/manager/panel/modes.py:233
+# navigator/widgets/manager/panel/modes.py:234
 "{n} commit ahead of its upstream" = ["{n} commit upstreamia edellä", "{n} committia upstreamia edellä"]
-# navigator/widgets/manager/panel/modes.py:235
+# navigator/widgets/manager/panel/modes.py:236
 "{n} commit behind its upstream" = ["{n} commit upstreamia jäljessä", "{n} committia upstreamia jäljessä"]
-# navigator/widgets/manager/panel/modes.py:174
+# navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "Napsautus lajittelee: {order}"
-# navigator/widgets/manager/panel/modes.py:218
+# navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "Näytetään kohteelle {path} ja alemmille muistetuilla asetuksilla"
-# navigator/widgets/manager/panel/modes.py:229
+# navigator/widgets/manager/panel/modes.py:230
 "Git work tree, HEAD detached at {commit}" = "Git-työpuu, HEAD irrallaan kohdassa {commit}"
-# navigator/widgets/manager/panel/modes.py:231
+# navigator/widgets/manager/panel/modes.py:232
 "Git work tree, on {branch}" = "Git-työpuu, haarassa {branch}"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "Liitä ~l~eikepöydältä"
@@ -5289,21 +5319,21 @@ flag = "FI"
 "View mode: simple, detailed or list" = "Näkymätila: yksinkertainen, yksityiskohtainen tai luettelo"
 # navigator/widgets/manager/panel/option_items.py:57
 "Sort order" = "Lajittelujärjestys"
-# navigator/widgets/manager/panel/painting.py:192
+# navigator/widgets/manager/panel/painting.py:215
 "R/O" = "R/O"
-# navigator/widgets/manager/panel/painting.py:466
+# navigator/widgets/manager/panel/painting.py:503
 "Reading directory..." = "Luetaan hakemistoa..."
-# navigator/widgets/manager/panel/painting.py:497, navigator/lib/drives/base.py
+# navigator/widgets/manager/panel/painting.py:537, navigator/lib/drives/base.py
 "Packed" = "Pakattu"
-# navigator/widgets/manager/panel/painting.py:498
+# navigator/widgets/manager/panel/painting.py:538
 "%" = "%"
-# navigator/widgets/manager/panel/panel.py:1154
+# navigator/widgets/manager/panel/panel.py:1192
 "Clipboard: ~{n}~ file to move" = ["Leikepöytä: ~{n}~ siirrettävä tiedosto", "Leikepöytä: ~{n}~ siirrettävää tiedostoa"]
-# navigator/widgets/manager/panel/panel.py:1156
+# navigator/widgets/manager/panel/panel.py:1194
 "Clipboard: ~{n}~ file to copy" = ["Leikepöytä: ~{n}~ kopioitava tiedosto", "Leikepöytä: ~{n}~ kopioitavaa tiedostoa"]
-# navigator/widgets/manager/panel/panel.py:1164
+# navigator/widgets/manager/panel/panel.py:1202
 "Total: ~{n:,}~ file with {total}" = ["Yhteensä: ~{n:,}~ tiedosto, {total}", "Yhteensä: ~{n:,}~ tiedostoa, {total}"]
-# navigator/widgets/manager/panel/panel.py:1175
+# navigator/widgets/manager/panel/panel.py:1213
 "~{size}~ free on ~{mount}" = "~{size}~ vapaana: ~{mount}"
 # navigator/widgets/manager/panel/quick_search.py:106
 "Search:" = "Etsi:"
@@ -5441,6 +5471,38 @@ flag = "FI"
 "Cannot make {path}: {error}" = "Kohdetta {path} ei voi luoda: {error}"
 # navigator/widgets/setup/key_bindings_dialog/key_bindings_dialog.py:160
 "{key} is the global key for {command}, which is\nlooked at first. Bind it here anyway?" = "{key} on komennon {command} yleinen näppäin, joka\ntarkistetaan ensin. Sidotaanko se tähän silti?"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:59, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:75
+"No plugins" = "Ei laajennuksia"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:76
+"No release of it is for this Navigator, Python or machine." = "Siitä ei ole julkaisua tälle Navigatorille, Pythonille tai koneelle."
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:52
+"(installed: {version})" = "(asennettu: {version})"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:34
+"Removed after a restart" = "Poistuu käynnistyksessä"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:36
+"Off after a restart" = "Pois käynnistyksessä"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:38
+"On after a restart" = "Päällä käynnistyksessä"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:46
+"Not for this Navigator" = "Ei tälle Navigatorille"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:169
+"{source} comes from no plugin index, and a plugin runs with your rights. Install it?" = "{source} ei ole mistään laajennushakemistosta, ja laajennus toimii sinun oikeuksillasi. Asennetaanko se?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:77
+"Changes take effect when Navigator restarts." = "Muutokset tulevat voimaan, kun Navigator käynnistetään uudelleen."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:40
+"{version} after a restart" = "{version} käynnistyksessä"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:183
+"Reading the plugin index" = "Luetaan laajennushakemistoa"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:162, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:170
+"Install plugin" = "Asenna laajennus"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:163
+"~W~heel, zip or https:// address" = "~W~heel, zip tai https://-osoite"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:198
+"Installing {name}" = "Asennetaan {name}"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:149
+"Also remove its settings, tables and files?" = "Poistetaanko myös sen asetukset, taulut ja tiedostot?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:145
+"Remove {name}?" = "Poistetaanko {name}?"
 # navigator/widgets/setup/savers_page/savers_page.py:33
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Säästäjät, jotka vuorottelevat näytön levätessä; Poista poistaa kohdistimen kohdalla olevan"
 # navigator/widgets/setup/savers_page/savers_page.py:34
@@ -5497,7 +5559,7 @@ flag = "FI"
 "Open project" = "Avaa projekti"
 # navigator/widgets/shell/commands.py:168
 "Open recent project" = "Avaa viimeaikainen projekti"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:477, navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
 "Projects" = "Projektit"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Liitä"
@@ -5549,65 +5611,65 @@ flag = "FI"
 "Screen Rest" = "Lepo"
 # navigator/widgets/shell/commands.py:784
 "System Setup" = "Järjestelmän asetukset"
-# navigator/widgets/shell/commands.py:825
+# navigator/widgets/shell/commands.py:833
 "File Manager Setup" = "Tiedostonhallinnan asetukset"
-# navigator/widgets/shell/commands.py:831
+# navigator/widgets/shell/commands.py:839
 "Information Panel" = "Tietopaneeli"
-# navigator/widgets/shell/commands.py:837
+# navigator/widgets/shell/commands.py:845
 "Column Defaults" = "Sarakkeiden oletukset"
-# navigator/widgets/shell/commands.py:843
+# navigator/widgets/shell/commands.py:851
 "Highlight Groups" = "Korostusryhmät"
-# navigator/widgets/shell/commands.py:849
+# navigator/widgets/shell/commands.py:857
 "Quick Run File" = "Quick run -tiedosto"
-# navigator/widgets/shell/commands.py:855
+# navigator/widgets/shell/commands.py:863
 "Extension File" = "Tarkennetiedosto"
-# navigator/widgets/shell/commands.py:861
-"Highlight File" = "Korostustiedosto"
 # navigator/widgets/shell/commands.py:869
-"Language Servers File" = "Kielipalvelintiedosto"
+"Highlight File" = "Korostustiedosto"
 # navigator/widgets/shell/commands.py:877
+"Language Servers File" = "Kielipalvelintiedosto"
+# navigator/widgets/shell/commands.py:885
 "Macro File" = "Makrotiedosto"
-# navigator/widgets/shell/commands.py:883
+# navigator/widgets/shell/commands.py:891
 "Viewers" = "Katselimet"
-# navigator/widgets/shell/commands.py:889
+# navigator/widgets/shell/commands.py:897
 "Editors" = "Muokkaimet"
-# navigator/widgets/shell/commands.py:907
+# navigator/widgets/shell/commands.py:915
 "Panel Defaults" = "Paneelioletukset"
-# navigator/widgets/shell/commands.py:917
+# navigator/widgets/shell/commands.py:925
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:929
-"Term" = "Pääte"
 # navigator/widgets/shell/commands.py:937
+"Term" = "Pääte"
+# navigator/widgets/shell/commands.py:945
 "Docker shell" = "Docker-komentotulkki"
-# navigator/widgets/shell/commands.py:944
-"Podman shell" = "Podman-komentotulkki"
 # navigator/widgets/shell/commands.py:952
+"Podman shell" = "Podman-komentotulkki"
+# navigator/widgets/shell/commands.py:960
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:961
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:968
-"Podman" = "Podman"
-# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
-"Android" = "Android"
 # navigator/widgets/shell/commands.py:987
+"Docker" = "Docker"
+# navigator/widgets/shell/commands.py:994
+"Podman" = "Podman"
+# navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
+"Android" = "Android"
+# navigator/widgets/shell/commands.py:1013
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:996
+# navigator/widgets/shell/commands.py:1022
 "Discon" = "Katkaise"
-# navigator/widgets/shell/commands.py:1005
+# navigator/widgets/shell/commands.py:1031
 "Unroot" = "Unroot"
-# navigator/widgets/shell/commands.py:1014
+# navigator/widgets/shell/commands.py:1040
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1029
+# navigator/widgets/shell/commands.py:1055
 "Comms" = "Yhteys"
-# navigator/widgets/shell/commands.py:1037
+# navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1046
+# navigator/widgets/shell/commands.py:1072
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1058
+# navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1066
+# navigator/widgets/shell/commands.py:1092
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1077
+# navigator/widgets/shell/commands.py:1103
 "Backgr" = "Tausta"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Root-komentotulkki: komennot suoritetaan rootina, kunnes root-oikeudet suljetaan"
@@ -5695,7 +5757,7 @@ flag = "FI"
 "It closes after {n} idle minute" = ["Sulkeutuu {n} minuutin joutoajan jälkeen", "Sulkeutuu {n} minuutin joutoajan jälkeen"]
 # navigator/widgets/shell/root_mark.py:60
 "Click, or {menu}, to close it now" = "Napsauta tai {menu} sulkeaksesi sen nyt"
-# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:544
+# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "Sulje ~r~oot-oikeudet"
 # navigator/widgets/shell/service_list/service_list.py:46
 "Unit" = "Yksikkö"
@@ -5775,111 +5837,109 @@ flag = "FI"
 "Not a palette:\n{error}" = "Ei paletti:\n{error}"
 # navigator/widgets/shell/shell/console_keys.py:75
 "Use arrows to move area\nUse Shift-Arrows to change area size\n\nAfter selecting press Enter to place\narea image into the clipboard" = "Siirrä aluetta nuolilla\nMuuta alueen kokoa Shift-nuolilla\n\nPaina valinnan jälkeen Enter\nviedäksesi alueen kuvan leikepöydälle"
-# navigator/widgets/shell/shell/links.py:471, navigator/widgets/shell/shell/links.py:464
+# navigator/widgets/shell/shell/links.py:485, navigator/widgets/shell/shell/links.py:478
 "Disconnect" = "Katkaise yhteys"
-# navigator/widgets/shell/shell/links.py:545
+# navigator/widgets/shell/shell/links.py:559
 "End root access now; the console goes back to your own shell" = "Lopeta root-oikeudet nyt; konsoli palaa omaan komentotulkkiisi"
-# navigator/widgets/shell/shell/links.py:227, navigator/widgets/shell/shell/links.py:509
-"{protocol} link" = "{protocol}-yhteys"
-# navigator/widgets/shell/shell/links.py:462
+# navigator/widgets/shell/shell/links.py:476
 "Close the {protocol} connection to {host}?" = "Suljetaanko {protocol}-yhteys palvelimeen {host}?"
-# navigator/widgets/shell/shell/links.py:504
+# navigator/widgets/shell/shell/links.py:518
 "Remote drive {name} is not accessible: {reason}" = "Etäasema {name} ei ole käytettävissä: {reason}"
-# navigator/widgets/shell/shell/links.py:260
+# navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Salasanaa ei tallennettu avainnippuun: {reason}"
-# navigator/widgets/shell/shell/links.py:281
+# navigator/widgets/shell/shell/links.py:295
 "Wrong password for rclone's configuration. Try again:" = "Väärä salasana rclonen asetuksille. Yritä uudelleen:"
-# navigator/widgets/shell/shell/links.py:282
+# navigator/widgets/shell/shell/links.py:296
 "Password for rclone's configuration:" = "rclonen asetusten salasana:"
-# navigator/widgets/shell/shell/links.py:293
+# navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "Väärä salalause avaimelle {key}. Yritä uudelleen:"
-# navigator/widgets/shell/shell/links.py:294
+# navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "Avaimen {key} salalause:"
-# navigator/widgets/shell/shell/links.py:276
+# navigator/widgets/shell/shell/links.py:290
 "Wrong secret key for {who}. Try again:" = "Väärä salainen avain käyttäjälle {who}. Yritä uudelleen:"
-# navigator/widgets/shell/shell/links.py:277
+# navigator/widgets/shell/shell/links.py:291
 "Secret key for {who}:" = "Käyttäjän {who} salainen avain:"
-# navigator/widgets/shell/shell/links.py:252
+# navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "Yhdistetään palvelimeen {host} protokollalla {protocol}"
-# navigator/widgets/shell/shell/links.py:284
+# navigator/widgets/shell/shell/links.py:298
 "Wrong {protocol} password for {who}. Try again:" = "Väärä {protocol}-salasana käyttäjälle {who}. Yritä uudelleen:"
-# navigator/widgets/shell/shell/links.py:285
+# navigator/widgets/shell/shell/links.py:299
 "{protocol} password for {who}:" = "Käyttäjän {who} {protocol}-salasana:"
-# navigator/widgets/shell/shell/links.py:577
+# navigator/widgets/shell/shell/links.py:591
 "The console could not be made root's: {reason}" = "Konsolia ei voitu antaa rootille: {reason}"
 # navigator/widgets/shell/shell/running.py:237
 "Elapsed time: {time}" = "Kulunut aika: {time}"
 # navigator/widgets/shell/shell/running.py:197
 "No file manager is open to panelize into" = "Tiedostonhallintaa ei ole auki paneeliin vientiä varten"
-# navigator/widgets/shell/shell/shell.py:309
+# navigator/widgets/shell/shell/shell.py:319
 "Interface Setup hides the command line" = "Käyttöliittymän asetukset piilottavat komentorivin"
-# navigator/widgets/shell/shell/shell.py:310
+# navigator/widgets/shell/shell/shell.py:320
 "No file panels are open" = "Tiedostopaneeleja ei ole auki"
-# navigator/widgets/shell/shell/shell.py:348
+# navigator/widgets/shell/shell/shell.py:358
 "No connection is open" = "Yhteyttä ei ole auki"
-# navigator/widgets/shell/shell/shell.py:363
+# navigator/widgets/shell/shell/shell.py:381
 "No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "Ei tietä rootiksi: Järjestelmän asetusten Root-oikeudet on Älä tarjoa koskaan, tai sudo tai pkexec puuttuu"
-# navigator/widgets/shell/shell/shell.py:413
+# navigator/widgets/shell/shell/shell.py:431
 "A command is still running" = "Komento on vielä käynnissä"
-# navigator/widgets/shell/shell/shell.py:308
+# navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Vain muokkaimella on näkymiä"
-# navigator/widgets/shell/shell/shell.py:314
+# navigator/widgets/shell/shell/shell.py:324
 "There is no /proc to read processes from" = "Ei /proc-hakemistoa prosessien lukemiseen"
-# navigator/widgets/shell/shell/shell.py:322
+# navigator/widgets/shell/shell/shell.py:332
 "There is no /proc/stat to read the processors from" = "Ei /proc/stat-tiedostoa suorittimien lukemiseen"
-# navigator/widgets/shell/shell/shell.py:357
+# navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Root-oikeuksia ei ole auki"
-# navigator/widgets/shell/shell/shell.py:362
+# navigator/widgets/shell/shell/shell.py:380
 "Navigator runs as root already" = "Navigator toimii jo rootina"
-# navigator/widgets/shell/shell/shell.py:367
+# navigator/widgets/shell/shell/shell.py:385
 "Nothing is running in the background" = "Taustalla ei ole mitään käynnissä"
-# navigator/widgets/shell/shell/shell.py:387
+# navigator/widgets/shell/shell/shell.py:405
 "Only in a file panel or the console" = "Vain tiedostopaneelissa tai konsolissa"
-# navigator/widgets/shell/shell/shell.py:395
+# navigator/widgets/shell/shell/shell.py:413
 "File Manager Setup's Space toggles is off" = "Tiedostonhallinnan asetusten SPACE vaihtaa valintaa on pois päältä"
-# navigator/widgets/shell/shell/shell.py:408
+# navigator/widgets/shell/shell/shell.py:426
 "The command line is empty" = "Komentorivi on tyhjä"
-# navigator/widgets/shell/shell/shell.py:412
+# navigator/widgets/shell/shell/shell.py:430
 "File Manager Setup's Use arrows is off" = "Tiedostonhallinnan asetusten ←/→-näppäimet on pois päältä"
-# navigator/widgets/shell/shell/shell.py:354
+# navigator/widgets/shell/shell/shell.py:372
 "The {command} command is not installed" = "Komentoa {command} ei ole asennettu"
-# navigator/widgets/shell/shell/shell.py:419
+# navigator/widgets/shell/shell/shell.py:437
 "The shell cannot complete" = "Komentotulkki ei pysty täydentämään"
-# navigator/widgets/shell/shell/shell.py:197
+# navigator/widgets/shell/shell/shell.py:199
 "No desktop has been saved" = "Työpöytää ei ole tallennettu"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "User menu (global)" = "Käyttäjävalikko (yleinen)"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "Local menu" = "Paikallinen valikko"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "User menu (local)" = "Käyttäjävalikko (paikallinen)"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "Global menu" = "Yleinen valikko"
 # navigator/widgets/shell/shell/user_menu.py:111
 "Cannot edit {path}: {error}" = "Kohdetta {path} ei voi muokata: {error}"
 # navigator/widgets/shell/shell/user_menu.py:138
 "File {name} not found" = "Tiedostoa {name} ei löytynyt"
-# navigator/widgets/shell/shell/user_menu.py:293
+# navigator/widgets/shell/shell/user_menu.py:295
 "Cannot write the menu's script: {error}" = "Valikon skriptiä ei voi kirjoittaa: {error}"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File View History" = "Tiedostojen katseluhistoria"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File Edit History" = "Tiedostojen muokkaushistoria"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track viewing history" = "Katseluhistoria"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Muokkaushistoria"
-# navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/shell/utilities.py:502
 "No project has been opened yet" = "Yhtään projektia ei ole vielä avattu"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Katsele tiedostoa"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "Edit file" = "Muokkaa tiedostoa"
-# navigator/widgets/shell/shell/utilities.py:415
+# navigator/widgets/shell/shell/utilities.py:443
 "Set the interface option\n\"{option}\" ON first" = "Ota ensin käyttöön käyttöliittymän valinta\n\"{option}\""
-# navigator/widgets/shell/shell/utilities.py:282
+# navigator/widgets/shell/shell/utilities.py:308
 "Cannot save the key bindings: {error}" = "Näppäinsidoksia ei voi tallentaa: {error}"
-# navigator/widgets/shell/shell/utilities.py:387
+# navigator/widgets/shell/shell/utilities.py:415
 "Cannot save the settings: {error}" = "Asetuksia ei voi tallentaa: {error}"
 # navigator/widgets/shell/terminal_window/terminal_window.py:30
 "exit status {status}" = "paluuarvo {status}"
@@ -6137,21 +6197,21 @@ flag = "FI"
 "{shown} of {lines} lines" = "{shown}/{lines} riviä"
 # navigator/widgets/viewer/file_viewer/file_viewer.py:239
 "Lines: {pattern}" = "Rivit: {pattern}"
-# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:438
 "No lines match" = "Mikään rivi ei täsmää"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"Markdown" = "Markdown"
-# navigator/widgets/viewer/file_viewer/markup_view.py:98
+# navigator/widgets/viewer/file_viewer/markup_view.py:100
 "Not a markup file, or too big to render" = "Ei merkintätiedosto, tai liian suuri esitettäväksi"
-# navigator/widgets/viewer/file_viewer/markup_view.py:66, navigator/widgets/viewer/file_viewer/markup_view.py:228, navigator/lib/drives/base.py
+# navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "Kuva"
-# navigator/widgets/viewer/file_viewer/markup_view.py:72
+# navigator/widgets/viewer/file_viewer/markup_view.py:73
 "reST" = "reST"
-# navigator/widgets/viewer/file_viewer/markup_view.py:94
-"This terminal draws no pictures" = "Tämä pääte ei piirrä kuvia"
+# navigator/widgets/viewer/file_viewer/markup_view.py:75
+"Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
+"This terminal draws no pictures" = "Tämä pääte ei piirrä kuvia"
+# navigator/widgets/viewer/file_viewer/markup_view.py:98
 "Too big to show as a picture" = "Liian suuri näytettäväksi kuvana"
-# navigator/widgets/viewer/file_viewer/markup_view.py:227
+# navigator/widgets/viewer/file_viewer/markup_view.py:229
 "{format} {width}×{height}" = "{format} {width}×{height}"
 # navigator/widgets/viewer/file_viewer/painting.py:311, navigator/widgets/viewer/file_viewer/painting.py:300
 "Reading..." = "Luetaan..."
@@ -6161,33 +6221,33 @@ flag = "FI"
 "Byte {hex}, decimal {decimal}, octal {octal}, binary {binary}" = "Tavu {hex}, desimaali {decimal}, oktaali {octal}, binääri {binary}"
 # navigator/widgets/viewer/file_viewer/painting.py:278
 "Character {char}" = "Merkki {char}"
-# navigator/widgets/viewer/file_window/file_window.py:598, navigator/widgets/viewer/viewer_host.py:296
+# navigator/widgets/viewer/file_window/file_window.py:606, navigator/widgets/viewer/viewer_host.py:305
 "Only in the text view" = "Vain tekstinäkymässä"
-# navigator/widgets/viewer/file_window/file_window.py:326
+# navigator/widgets/viewer/file_window/file_window.py:334
 "This file has no size to follow" = "Tällä tiedostolla ei ole seurattavaa kokoa"
-# navigator/widgets/viewer/file_window/file_window.py:328
+# navigator/widgets/viewer/file_window/file_window.py:336
 "Not for a copy fetched from elsewhere" = "Ei muualta haetulle kopiolle"
-# navigator/widgets/viewer/file_window/file_window.py:330
+# navigator/widgets/viewer/file_window/file_window.py:338
 "Not while bytes typed over are not stored" = "Ei, kun päälle kirjoitettuja tavuja ei ole tallennettu"
-# navigator/widgets/viewer/file_window/file_window.py:332, navigator/widgets/viewer/file_window/file_window.py:622, navigator/widgets/viewer/file_window/file_window.py:617 ...
+# navigator/widgets/viewer/file_window/file_window.py:340, navigator/widgets/viewer/file_window/file_window.py:630, navigator/widgets/viewer/file_window/file_window.py:625 ...
 "Not while the markup is rendered" = "Ei, kun merkintä on esitetty"
-# navigator/widgets/viewer/file_window/file_window.py:600, navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/viewer_host.py:300
+# navigator/widgets/viewer/file_window/file_window.py:608, navigator/widgets/viewer/file_window/file_window.py:628, navigator/widgets/viewer/viewer_host.py:309
 "Not while lines are filtered" = "Ei, kun rivejä suodatetaan"
 # navigator/widgets/viewer/file_window/file_window.py:85
 "View - {path}" = "Katselu - {path}"
-# navigator/widgets/viewer/file_window/file_window.py:595
+# navigator/widgets/viewer/file_window/file_window.py:603
 "Nothing has been typed over in hex" = "Heksana ei ole kirjoitettu mitään"
-# navigator/widgets/viewer/file_window/file_window.py:611
+# navigator/widgets/viewer/file_window/file_window.py:619
 "Not for a file read across a network" = "Ei verkon yli luetulle tiedostolle"
-# navigator/widgets/viewer/file_window/file_window.py:612, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
+# navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
 "Nothing is open" = "Mitään ei ole auki"
 # navigator/widgets/viewer/file_window/file_window.py:229
 "Information was modified. Save changes?" = "Tietoja on muutettu. Tallennetaanko muutokset?"
-# navigator/widgets/viewer/file_window/file_window.py:267, navigator/widgets/viewer/file_window/file_window.py:279
+# navigator/widgets/viewer/file_window/file_window.py:274, navigator/widgets/viewer/file_window/file_window.py:286
 "Could not write to file {path}: {error}" = "Tiedostoon {path} ei voitu kirjoittaa: {error}"
-# navigator/widgets/viewer/file_window/file_window.py:508
+# navigator/widgets/viewer/file_window/file_window.py:516
 "Not a tree" = "Ei puu"
-# navigator/widgets/viewer/file_window/file_window.py:274
+# navigator/widgets/viewer/file_window/file_window.py:281
 "{path} has changed since it was opened. Nothing was written." = "{path} on muuttunut avaamisen jälkeen. Mitään ei kirjoitettu."
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.py:41
 "Not a regular expression: {error}" = "Ei säännöllinen lauseke: {error}"
@@ -6199,7 +6259,7 @@ flag = "FI"
 "Nothing is under the cursor" = "Kohdistimen alla ei ole mitään"
 # navigator/widgets/viewer/struct_window/struct_window.py:56
 "{format} View - {path}" = "{format}-näkymä - {path}"
-# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:306
+# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:315
 "Nothing has been searched for yet" = "Mitään ei ole vielä haettu"
 # navigator/widgets/viewer/struct_window/struct_window.py:210
 "Line {line}, column {column}: {message}" = "Rivi {line}, sarake {column}: {message}"
@@ -6207,7 +6267,7 @@ flag = "FI"
 "Too many nodes to open at once: open the branches one by one" = "Liian monta solmua avattavaksi kerralla: avaa haarat yksi kerrallaan"
 # navigator/widgets/viewer/struct_window/struct_window.py:190
 "Too big to show as a tree: more than {size} MiB" = "Liian suuri näytettäväksi puuna: yli {size} MiB"
-# navigator/widgets/viewer/viewer_host.py:298
+# navigator/widgets/viewer/viewer_host.py:307
 "Only in the hex and dump views" = "Vain heksa- ja vedosnäkymissä"
 # navigator/widgets/viewer/viewer_host.py:122
 "Save the file translated\nfrom {encoding} to UTF-8?" = "Tallennetaanko tiedosto käännettynä\nmerkistöstä {encoding} UTF-8:aan?"

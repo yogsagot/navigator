@@ -59,7 +59,7 @@ flag = "IT"
 "~U~RI" = "~U~RI"
 # navigator/widgets/drives/link_manager/link_manager.nml:146
 "ssh opt~i~ons" = "Op~z~ioni ssh"
-# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards..." = "~I~noltri..."
 # navigator/widgets/drives/link_manager/link_manager.nml:168
 "Copy ~k~ey..." = "~C~opia chiave..."
@@ -131,7 +131,7 @@ flag = "IT"
 "Save ~a~s..." = "Salva con ~n~ome..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "Salva ~t~utto..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:593
 "New ~v~iew" = "Nuova ~v~ista"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "Apre un'altra finestra su questo testo"
@@ -391,15 +391,15 @@ flag = "IT"
 "Auto~i~ndent" = "R~i~entro auto"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
 "~A~uto wrap" = "~A~ capo auto"
-# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~J~ustify on wrap" = "~G~iustifica a capo"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
 "Widen a wrapped line to the margin" = "Allarga fino al margine una riga andata a capo"
-# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~V~ertical blocks" = "Blocchi ~v~erticali"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
 "Mark column blocks instead of line ones" = "Segna blocchi verticali invece che di righe"
-# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Opti~m~al fill" = "Riem~p~imento ottimale"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
 "Write blanks as tabs where they reach a tab stop" = "Scrive gli spazi come tabulazioni dove arrivano a un punto di tabulazione"
@@ -413,7 +413,7 @@ flag = "IT"
 "Show long lines wrapped at the edge, the text unchanged" = "Mostra le righe lunghe a capo sul bordo, senza cambiare il testo"
 # navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "Anteprima a~f~fiancata"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
 "Show a Markdown or HTML text rendered beside itself" = "Mostra un testo Markdown o HTML reso accanto a sé"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "~N~umeri di riga"
@@ -477,9 +477,9 @@ flag = "IT"
 "~L~ine number" = "~N~umero riga"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:13
 "Format Margins" = "Margini"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:70
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:72
 "~L~eft margin" = "~M~arg. sinistro"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:82
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:84
 "~R~ight margin" = "Margi~n~e destro"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:40
 "~P~aragraph" = "~P~aragrafo"
@@ -571,7 +571,7 @@ flag = "IT"
 "File system flags, such as immutable and append-only" = "Flag del file system, come immutabile e solo aggiunta"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:77
 "Mode" = "Modo"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:35 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:43 ...
 "O~w~ner" = "~P~roprietario"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:100
 "Others" = "Altri"
@@ -591,11 +591,11 @@ flag = "IT"
 "In a directory, only a file's owner may delete or rename it" = "In una directory solo il proprietario di un file può eliminarlo o rinominarlo"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:125
 "~O~ctal" = "~O~ttale"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:124
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:135
 "~U~ser" = "~U~tente"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:154, navigator/widgets/setup/colors_dialog/colors_dialog.nml:30
 "~G~roup" = "~G~ruppo"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:35
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:43
 "~D~ate" = "~D~ata"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:179, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/setup/country_page/country_page.nml:49 ...
 "~T~ime" = "O~r~a"
@@ -737,7 +737,7 @@ flag = "IT"
 "C~R~ (classic Mac)" = "CR (Mac c~l~assico)"
 # navigator/widgets/file_ops/convert_text_dialog/convert_text_dialog.nml:68
 "Keep file ~t~imes" = "Mantieni ~d~ate dei file"
-# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:421
+# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:452
 "Rename/move" = "Rinomina/sposta"
 # navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:69
 "~O~verwrite all existing files" = "~S~ovrascrivi tutti i file esistenti"
@@ -767,7 +767,7 @@ flag = "IT"
 "Delete the originals once copied: a move" = "Elimina gli originali dopo la copia: uno spostamento"
 # navigator/widgets/file_ops/count_progress/count_progress.nml:15
 "Counting directory length" = "Calcolo dimensione directory"
-# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:299 ...
+# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:314 ...
 "Delete" = "Elimina"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:28
 "Do you wish to move to the Trash" = "Spostare nel Cestino"
@@ -777,7 +777,7 @@ flag = "IT"
 "~R~ecursive delete" = "Elimina ~r~icorsivo"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:48
 "Delete directories with everything in them" = "Elimina le directory con tutto il contenuto"
-# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/erasing.py:161
+# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Eliminazione"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
 "Encrypt Files" = "Cifra file"
@@ -789,7 +789,7 @@ flag = "IT"
 "ag~e~" = "ag~e~"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
 "Encrypt ~t~o" = "Ci~f~ra con"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:669
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
 "~P~assphrase" = "~P~assphrase"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
 "~R~ecipients' keys" = "~C~hiavi dei destinatari"
@@ -823,7 +823,7 @@ flag = "IT"
 "Make the archive's directories; off, every file goes straight into the target" = "Crea le directory dell'archivio; se spento, ogni file va direttamente nella destinazione"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:60
 "Check the archive for errors, writing nothing" = "Verifica errori nell'archivio senza scrivere nulla"
-# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21
+# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21, navigator/widgets/manager/manager/links.py:87
 "Create link" = "Crea collegamento"
 # navigator/widgets/file_ops/link_dialog/link_dialog.nml:63, navigator/widgets/manager/advanced_search_dialog/advanced_search_dialog.nml:76
 "S~y~mbolic link" = "Link ~s~imbolico"
@@ -839,7 +839,7 @@ flag = "IT"
 "Point the link at a path relative to it, so the two can be moved together" = "Punta a un percorso relativo, così i due si possono spostare insieme"
 # navigator/widgets/file_ops/link_target_dialog/link_target_dialog.nml:15
 "Edit link target" = "Modifica destinazione collegamento"
-# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20
+# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20, navigator/widgets/file_ops/make_directory.py:110
 "Make directory" = "Crea directory"
 # navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:37
 "~D~irectory name" = "Nome ~d~irectory"
@@ -893,7 +893,7 @@ flag = "IT"
 "Give this answer for every file that is already there" = "Dà questa risposta per ogni file già presente"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "~S~ovrascrivi"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:783, navigator/widgets/manager/manager/encoding.py:554 ...
 "A~p~pend" = "A~c~coda"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "~R~inomina"
@@ -1053,11 +1053,11 @@ flag = "IT"
 "~L~abel" = "~N~ome"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "Impostazione colonne"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156 ...
 "Show" = "Mostra"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "Dimen~s~ione"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:34, navigator/widgets/manager/manager/helpers.py:38
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:42, navigator/widgets/manager/manager/helpers.py:38
 "~A~ttributes" = "~A~ttributi"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38
 "L~i~nks" = "~C~ollegamenti"
@@ -1471,7 +1471,7 @@ flag = "IT"
 "R~e~verse" = "~I~nverso"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:25
 "~D~isk Drive" = "~D~isco"
-# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:500
+# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:540
 "Links" = "Coll."
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:69 ...
 "Owner" = "Proprietario"
@@ -1607,55 +1607,57 @@ flag = "IT"
 "Memory for ~N~avigator" = "Memoria per ~N~avigator"
 # navigator/widgets/setup/drive_info_page/drive_info_page.nml:33
 "~I~nformation file" = "~F~ile informazioni"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:34
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:36
 "Editor options" = "Opzioni editor"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~C~reate backup files" = "~C~rea file di backup"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~B~ackspace unindents" = "Bac~k~space riduce rientro"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Au~t~oBrackets" = "Parentes~i~ auto"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~A~uto indent" = "~R~ientro automatico"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "A~u~towrap" = "A capo a~u~tomatico"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~H~ighlight line" = "~E~videnzia riga"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "H~i~ghlight column" = "Evidenzia c~o~lonna"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~P~ersistent blocks" = "~B~locchi persistenti"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~O~verwrite blocks" = "~S~ovrascrivi blocchi"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Lock ~f~ile" = "B~l~occa file"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Tab ~k~ey inserts tabs" = "~T~asto Tab inserisce tab"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Numeri di riga"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
+"Language server" = "Language server"
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Barra ~d~elle opzioni"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:52
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
 "Viewer options" = "Opzioni visore"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "He~x~ mode" = "Modo he~x~"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
 "~W~rap lines" = "~A~ capo"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "Optio~n~ strip" = "Ri~q~uadro opzioni"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:94
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:96
 "Para~g~raph" = "Rientro ~1~ª riga"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:106
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:108
 "Tab si~z~e" = "Ampie~z~za tab"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:117
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:119
 "Line ~d~ivisor (editor)" = "~F~ine riga (editor)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "LF" = "LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR+LF" = "CR+LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR" = "CR"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:138
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:140
 "Fallback ~e~ncoding" = "C~h~arset di riserva"
 # navigator/widgets/setup/fm_defaults_page/fm_defaults_page.nml:78
 "Left panel in new Manager will be..." = "Pannello sinistro nel nuovo Manager..."
@@ -1721,7 +1723,7 @@ flag = "IT"
 "Conte~x~t menu" = "Menu contestua~l~e"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:106
 "Se~l~ect files" = "Sele~z~iona file"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158
+# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:47
 "Off" = "No"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125
 "Marked directories" = "Directory marcate"
@@ -1823,6 +1825,30 @@ flag = "IT"
 "~P~review palette" = "~A~nteprima tavolozza"
 # navigator/widgets/setup/palette_file_dialog/palette_file_dialog.nml:25
 "Paint the palette under the cursor in the box beside the list" = "Mostra la tavolozza al cursore nel riquadro accanto all'elenco"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:15
+"Plugin catalogue" = "Catalogo dei plugin"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:26
+"~F~ind" = "~T~rova"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:66
+"~I~nstall" = "~I~nstalla"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:15, navigator/lib/help/pages.py:109, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:118 ...
+"Plugins" = "Plugin"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:29
+"~P~lugins" = "~P~lugin"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~E~nable" = "~A~bilita"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~D~isable" = "~D~isabilita"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:69
+"~R~emove..." = "~R~imuovi..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:78
+"~I~nstall..." = "~I~nstalla..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:87
+"Ca~t~alogue..." = "Ca~t~alogo..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:96
+"~S~ettings..." = "~O~pzioni..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:105
+"Restart ~n~ow" = "Ria~v~via"
 # navigator/widgets/setup/savers_page/savers_page.nml:30
 "~S~elected savers" = "~S~celti"
 # navigator/widgets/setup/savers_page/savers_page.nml:45
@@ -1843,7 +1869,7 @@ flag = "IT"
 "1~0~ minutes" = "1~0~ minuti"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "Avvio col mo~u~se"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1551, navigator/widgets/shell/commands.py:778
 "Settings" = "Impostazioni"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Editor e visualizzatore interni, appunti, file temporanei, errori e accesso root"
@@ -1863,13 +1889,13 @@ flag = "IT"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "Quali file F3 mostra resi: come pagina, immagine, tabella, albero o database"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Comportamento e aspetto dei pannelli file"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:525
 "What the information panel (Ctrl+L) shows" = "Cosa mostra il pannello informazioni (Ctrl+L)"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:528
 "How a new file manager's panels start" = "Come partono i pannelli di un nuovo file manager"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Le colonne di un pannello su disco, in un elenco Find: e in un archivio"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:534
 "Which files the panels show in which colour" = "Quali file i pannelli mostrano in quale colore"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Connessioni remote: keep-alive, timeout, collegamenti inattivi e file modificati"
@@ -1881,13 +1907,13 @@ flag = "IT"
 "Startup" = "Avvio"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:796
 "Interface" = "Interfaccia"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:810
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:818
 "Confirmations" = "Conferme"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:88
 "Savers" = "Salvaschermi"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:664
 "Country" = "Paese"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:816
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:824
 "Editor/Viewer" = "Editor/Visore"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:97
 "Viewer types" = "Tipi di visore"
@@ -2185,7 +2211,7 @@ flag = "IT"
 "Navigator?" = "Navigator?"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "D'ora in poi esci senza chiedere (Opzioni > Conferme)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542 ...
 "~O~pen" = "~A~pri"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "Informazioni, salvaschermo, SmartPad, Cestino e gioco"
@@ -2261,7 +2287,7 @@ flag = "IT"
 "Pro~j~ects" = "Ge~s~tione progetti"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Apri una cartella come progetto: il suo albero e i suoi file in schede"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "~E~lenco..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "I progetti aperti in precedenza, i più recenti prima"
@@ -2423,7 +2449,7 @@ flag = "IT"
 "Directory ~s~izes" = "~D~imensioni directory"
 # navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "Cosa occupa spazio nella directory del pannello, i più grandi prima"
-# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~C~estino"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "Sv~u~ota Cestino"
@@ -2499,9 +2525,9 @@ flag = "IT"
 "~D~isconnect" = "~D~isconnetti"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "Chiude una connessione; i suoi pannelli tornano al disco"
-# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:561
 "Elevate ~r~oot access" = "Accesso r~o~ot"
-# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:562
 "Open root access now: the console's shell and a step refused permission run as root" = "Apre ora l'accesso root: la shell della console e le operazioni negate per permessi girano come root"
 # navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "Collegamenti s~a~lvati..."
@@ -2556,126 +2582,130 @@ flag = "IT"
 # navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "Tutte le pagine di impostazione in una finestra, a schede"
 # navigator/widgets/shell/main_menu/main_menu.nml:491
-"~C~onfiguration" = "~C~onfigurazione"
+"~P~lugins..." = "Plugi~n~..."
 # navigator/widgets/shell/main_menu/main_menu.nml:493
-"S~y~stem Setup..." = "~S~istema..."
+"Enable, disable, install and remove plugins" = "Abilita, disabilita, installa e rimuovi plugin"
 # navigator/widgets/shell/main_menu/main_menu.nml:495
-"~S~tartup..." = "~A~vvio..."
+"~C~onfiguration" = "~C~onfigurazione"
 # navigator/widgets/shell/main_menu/main_menu.nml:497
-"~I~nterface..." = "~I~nterfaccia..."
+"S~y~stem Setup..." = "~S~istema..."
 # navigator/widgets/shell/main_menu/main_menu.nml:499
+"~S~tartup..." = "~A~vvio..."
+# navigator/widgets/shell/main_menu/main_menu.nml:501
+"~I~nterface..." = "~I~nterfaccia..."
+# navigator/widgets/shell/main_menu/main_menu.nml:503
 "~C~onfirmations..." = "~C~onferme..."
-# navigator/widgets/shell/main_menu/main_menu.nml:502
-"Screen sa~v~ers..." = "Sal~v~aschermi..."
-# navigator/widgets/shell/main_menu/main_menu.nml:504
-"C~o~untry support..." = "~P~aese..."
 # navigator/widgets/shell/main_menu/main_menu.nml:506
-"Comm~u~nications..." = "Co~m~unicazioni..."
+"Screen sa~v~ers..." = "Sal~v~aschermi..."
 # navigator/widgets/shell/main_menu/main_menu.nml:508
-"Settings for remote connections" = "Impostazioni delle connessioni remote"
+"C~o~untry support..." = "~P~aese..."
 # navigator/widgets/shell/main_menu/main_menu.nml:510
+"Comm~u~nications..." = "Co~m~unicazioni..."
+# navigator/widgets/shell/main_menu/main_menu.nml:512
+"Settings for remote connections" = "Impostazioni delle connessioni remote"
+# navigator/widgets/shell/main_menu/main_menu.nml:514
 "~E~ditor/Viewer..." = "~E~ditor/Visore..."
-# navigator/widgets/shell/main_menu/main_menu.nml:513
-"~K~ey bindings..." = "Assegnazione ~t~asti..."
-# navigator/widgets/shell/main_menu/main_menu.nml:515
-"~F~ile Manager" = "~F~ile manager"
 # navigator/widgets/shell/main_menu/main_menu.nml:517
-"~S~etup..." = "~I~mpostazioni..."
+"~K~ey bindings..." = "Assegnazione ~t~asti..."
 # navigator/widgets/shell/main_menu/main_menu.nml:519
+"~F~ile Manager" = "~F~ile manager"
+# navigator/widgets/shell/main_menu/main_menu.nml:521
+"~S~etup..." = "~I~mpostazioni..."
+# navigator/widgets/shell/main_menu/main_menu.nml:523
 "~I~nformation panel..." = "Pannello i~n~fo..."
-# navigator/widgets/shell/main_menu/main_menu.nml:522
+# navigator/widgets/shell/main_menu/main_menu.nml:526
 "New Manager ~d~efaults..." = "~P~redefiniti nuovo pannello..."
-# navigator/widgets/shell/main_menu/main_menu.nml:525
+# navigator/widgets/shell/main_menu/main_menu.nml:529
 "~C~olumn defaults..." = "~C~olonne predefinite..."
-# navigator/widgets/shell/main_menu/main_menu.nml:527
-"The columns a new panel shows" = "Le colonne che mostra un nuovo pannello"
-# navigator/widgets/shell/main_menu/main_menu.nml:528
-"~H~ighlight groups..." = "~G~ruppi di evidenziazione..."
 # navigator/widgets/shell/main_menu/main_menu.nml:531
-"A~r~chives" = "Arc~h~ivi"
-# navigator/widgets/shell/main_menu/main_menu.nml:533
-"Current archiver..." = "Archiviatore corrente..."
+"The columns a new panel shows" = "Le colonne che mostra un nuovo pannello"
+# navigator/widgets/shell/main_menu/main_menu.nml:532
+"~H~ighlight groups..." = "~G~ruppi di evidenziazione..."
 # navigator/widgets/shell/main_menu/main_menu.nml:535
-"~Q~uick run file edit..." = "Esecu~z~ione rapida..."
+"A~r~chives" = "Arc~h~ivi"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Modifica quickrun.ini: i comandi eseguiti da Ctrl+Shift+F1..F10"
-# navigator/widgets/shell/main_menu/main_menu.nml:538
-"E~x~tension file edit..." = "~E~stensioni..."
-# navigator/widgets/shell/main_menu/main_menu.nml:540
-"Edit extensions.ini: what Enter runs for each kind of file" = "Modifica extensions.ini: cosa esegue Enter per ogni tipo di file"
+"Current archiver..." = "Archiviatore corrente..."
+# navigator/widgets/shell/main_menu/main_menu.nml:539
+"~Q~uick run file edit..." = "Esecu~z~ione rapida..."
 # navigator/widgets/shell/main_menu/main_menu.nml:541
-"~H~ighlight file edit..." = "E~v~idenziazione..."
-# navigator/widgets/shell/main_menu/main_menu.nml:543
-"Edit highlight.ini: which syntax colours which file" = "Modifica highlight.ini: quale sintassi colora quale file"
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Modifica quickrun.ini: i comandi eseguiti da Ctrl+Shift+F1..F10"
+# navigator/widgets/shell/main_menu/main_menu.nml:542
+"E~x~tension file edit..." = "~E~stensioni..."
 # navigator/widgets/shell/main_menu/main_menu.nml:544
-"Macro file e~d~it..." = "~M~acro..."
-# navigator/widgets/shell/main_menu/main_menu.nml:546
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Modifica macros.ini: le macro dell'editor, offerte da Ctrl+J 0"
+"Edit extensions.ini: what Enter runs for each kind of file" = "Modifica extensions.ini: cosa esegue Enter per ogni tipo di file"
+# navigator/widgets/shell/main_menu/main_menu.nml:545
+"~H~ighlight file edit..." = "E~v~idenziazione..."
+# navigator/widgets/shell/main_menu/main_menu.nml:547
+"Edit highlight.ini: which syntax colours which file" = "Modifica highlight.ini: quale sintassi colora quale file"
 # navigator/widgets/shell/main_menu/main_menu.nml:548
-"Lang~u~age servers file edit..." = "Lang~u~age server..."
+"Macro file e~d~it..." = "~M~acro..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Edit lsp.ini: which language server the editor uses for which file" = "Modifica lsp.ini: quale language server usa l'editor per quale file"
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"~G~lobal menu definition..." = "Menu ~g~lobale..."
-# navigator/widgets/shell/main_menu/main_menu.nml:553
-"Edit the F2 user menu used everywhere" = "Modifica il menu utente F2 usato ovunque"
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Modifica macros.ini: le macro dell'editor, offerte da Ctrl+J 0"
+# navigator/widgets/shell/main_menu/main_menu.nml:552
+"Lang~u~age servers file edit..." = "Lang~u~age server..."
 # navigator/widgets/shell/main_menu/main_menu.nml:554
-"Local ~m~enu definition..." = "Menu ~l~ocale..."
-# navigator/widgets/shell/main_menu/main_menu.nml:556
-"Edit this directory's own F2 user menu" = "Modifica il menu utente F2 proprio di questa directory"
+"Edit lsp.ini: which language server the editor uses for which file" = "Modifica lsp.ini: quale language server usa l'editor per quale file"
+# navigator/widgets/shell/main_menu/main_menu.nml:555
+"~G~lobal menu definition..." = "Menu ~g~lobale..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
-"~V~iewers..." = "Vis~o~ri..."
-# navigator/widgets/shell/main_menu/main_menu.nml:559
-"Edit viewers.ini: the external viewer for each kind of file" = "Modifica viewers.ini: il visore esterno per ogni tipo di file"
+"Edit the F2 user menu used everywhere" = "Modifica il menu utente F2 usato ovunque"
+# navigator/widgets/shell/main_menu/main_menu.nml:558
+"Local ~m~enu definition..." = "Menu ~l~ocale..."
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~E~ditors..." = "E~d~itor..."
-# navigator/widgets/shell/main_menu/main_menu.nml:562
-"Edit editors.ini: the external editor for each kind of file" = "Modifica editors.ini: l'editor esterno per ogni tipo di file"
+"Edit this directory's own F2 user menu" = "Modifica il menu utente F2 proprio di questa directory"
+# navigator/widgets/shell/main_menu/main_menu.nml:561
+"~V~iewers..." = "Vis~o~ri..."
+# navigator/widgets/shell/main_menu/main_menu.nml:563
+"Edit viewers.ini: the external viewer for each kind of file" = "Modifica viewers.ini: il visore esterno per ogni tipo di file"
 # navigator/widgets/shell/main_menu/main_menu.nml:564
-"~S~ave desktop" = "~S~alva desktop"
+"~E~ditors..." = "E~d~itor..."
 # navigator/widgets/shell/main_menu/main_menu.nml:566
+"Edit editors.ini: the external editor for each kind of file" = "Modifica editors.ini: l'editor esterno per ogni tipo di file"
+# navigator/widgets/shell/main_menu/main_menu.nml:568
+"~S~ave desktop" = "~S~alva desktop"
+# navigator/widgets/shell/main_menu/main_menu.nml:570
 "Keep the open windows, to have them back later" = "Conserva le finestre aperte, per riaverle in seguito"
-# navigator/widgets/shell/main_menu/main_menu.nml:567
-"~L~oad desktop" = "Carica deskto~p~"
-# navigator/widgets/shell/main_menu/main_menu.nml:569
-"Replace these windows with the ones last saved" = "Sostituisce queste finestre con le ultime salvate"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"C~o~lors..." = "Colo~r~i..."
+"~L~oad desktop" = "Carica deskto~p~"
 # navigator/widgets/shell/main_menu/main_menu.nml:573
-"S~t~ore palette" = "Salva ~t~avolozza"
+"Replace these windows with the ones last saved" = "Sostituisce queste finestre con le ultime salvate"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"Save the colours as a theme of your own" = "Salva i colori come un tuo tema"
-# navigator/widgets/shell/main_menu/main_menu.nml:576
-"Lo~a~d palette" = "Caric~a~ tavolozza"
-# navigator/widgets/shell/main_menu/main_menu.nml:578
-"Use colours saved in a file" = "Usa colori salvati in un file"
+"C~o~lors..." = "Colo~r~i..."
+# navigator/widgets/shell/main_menu/main_menu.nml:577
+"S~t~ore palette" = "Salva ~t~avolozza"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
-"~W~indow" = "Fi~n~estra"
+"Save the colours as a theme of your own" = "Salva i colori come un tuo tema"
+# navigator/widgets/shell/main_menu/main_menu.nml:580
+"Lo~a~d palette" = "Caric~a~ tavolozza"
 # navigator/widgets/shell/main_menu/main_menu.nml:582
-"Arrange, switch between and close windows" = "Disponi, passa da una all'altra e chiudi le finestre"
+"Use colours saved in a file" = "Usa colori salvati in un file"
 # navigator/widgets/shell/main_menu/main_menu.nml:583
+"~W~indow" = "Fi~n~estra"
+# navigator/widgets/shell/main_menu/main_menu.nml:586
+"Arrange, switch between and close windows" = "Disponi, passa da una all'altra e chiudi le finestre"
+# navigator/widgets/shell/main_menu/main_menu.nml:587
 "~T~ile" = "A~f~fianca"
-# navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/shell/main_menu/main_menu.nml:589
 "C~a~scade" = "C~a~scata"
-# navigator/widgets/shell/main_menu/main_menu.nml:591
-"Open another window on this editor's text" = "Apre un'altra finestra sul testo di questo editor"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Cl~o~se all" = "Chiudi ~t~utte"
 # navigator/widgets/shell/main_menu/main_menu.nml:595
+"Open another window on this editor's text" = "Apre un'altra finestra sul testo di questo editor"
+# navigator/widgets/shell/main_menu/main_menu.nml:596
+"Cl~o~se all" = "Chiudi ~t~utte"
+# navigator/widgets/shell/main_menu/main_menu.nml:599
 "~S~ize/Move" = "~D~imensione/Sposta"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:601
 "Move and size the window with the keyboard" = "Sposta e ridimensiona la finestra con la tastiera"
-# navigator/widgets/shell/main_menu/main_menu.nml:598
-"~Z~oom" = "~Z~oom"
-# navigator/widgets/shell/main_menu/main_menu.nml:600
-"~N~ext" = "~S~uccessiva"
 # navigator/widgets/shell/main_menu/main_menu.nml:602
+"~Z~oom" = "~Z~oom"
+# navigator/widgets/shell/main_menu/main_menu.nml:604
+"~N~ext" = "~S~uccessiva"
+# navigator/widgets/shell/main_menu/main_menu.nml:606
 "~P~revious" = "~P~recedente"
-# navigator/widgets/shell/main_menu/main_menu.nml:609
-"All the windows, to switch to one or close it" = "Tutte le finestre, per passare a una o chiuderla"
-# navigator/widgets/shell/main_menu/main_menu.nml:611
-"~B~ackground operation..." = "Operazione in ~b~ackground..."
 # navigator/widgets/shell/main_menu/main_menu.nml:613
+"All the windows, to switch to one or close it" = "Tutte le finestre, per passare a una o chiuderla"
+# navigator/widgets/shell/main_menu/main_menu.nml:615
+"~B~ackground operation..." = "Operazione in ~b~ackground..."
+# navigator/widgets/shell/main_menu/main_menu.nml:617
 "Bring back the progress box of a copy or an erase running in the background" = "Riporta la finestra di avanzamento di una copia o eliminazione in background"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Parametri menu"
@@ -2993,7 +3023,7 @@ flag = "IT"
 "Encod~i~ng..." = "Co~d~ifica..."
 # navigator/widgets/viewer/file_window/file_window.nml:247
 "The code page the file is read in" = "La codifica con cui si legge il file"
-# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:438
 "Filter lines" = "Filtra righe"
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:21
 "~S~how lines containing" = "Mostra ~r~ighe contenenti"
@@ -3055,27 +3085,27 @@ flag = "IT"
 "~F~irst row is a header" = "P~r~ima riga d'intestazione"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~x~"
-# navigator/__main__.py:758
+# navigator/__main__.py:826
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Impossibile leggere gli appunti del desktop, quindi Navigator ha incollato la sua ultima copia. Installa xclip o xsel (X11), oppure wl-clipboard (Wayland), per condividere gli appunti con altri programmi."
-# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:614, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:311
 "A program in the console has the keys" = "I tasti sono di un programma nella console"
-# navigator/__main__.py:562
+# navigator/__main__.py:616
 "The console is over the windows: Alt-X is the program's" = "La console è sopra le finestre: Alt-X è del programma"
-# navigator/__main__.py:674
+# navigator/__main__.py:741
 "{n} operation is running in the background. Stop it and quit?" = ["{n} operazione è in corso in background. Fermarla e uscire?", "{n} operazioni sono in corso in background. Fermarle e uscire?"]
-# navigator/__main__.py:220
+# navigator/__main__.py:253
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "Dentro tmux Navigator non può disattivare la gestione da destra a sinistra del terminale. Se l'ebraico o l'arabo appaiono al contrario, disattivala nelle impostazioni del terminale."
-# navigator/__main__.py:565
+# navigator/__main__.py:619
 "The command line is hidden" = "La riga di comando è nascosta"
-# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:622, navigator/widgets/shell/shell/shell.py:347
 "The editor has the keys" = "I tasti sono dell'editor"
-# navigator/__main__.py:222
+# navigator/__main__.py:255
 "Right-to-left text" = "Testo da destra a sinistra"
-# navigator/__main__.py:1161
+# navigator/__main__.py:1307
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: {n} passo di chiusura non riuscito all'uscita; vedi {log}", "nav: {n} passi di chiusura non riusciti all'uscita; vedi {log}"]
-# navigator/__main__.py:763
+# navigator/__main__.py:831
 "Clipboard" = "Appunti"
-# navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
+# navigator/__main__.py:286, navigator/widgets/manager/manager/opening.py:580, navigator/widgets/manager/manager/opening.py:635 ...
 "Cannot edit file" = "Impossibile modificare il file"
 # navigator/commands.py:30
 "Record" = "Registra"
@@ -3129,11 +3159,11 @@ flag = "IT"
 "Last used {time}" = "Ultimo uso {time}"
 # navigator/lib/config/file_history.py:168, navigator/widgets/editor/loading.py:71
 "Reading file" = "Lettura file"
-# navigator/lib/config/usermenu.py:401
+# navigator/lib/config/usermenu.py:440
 "Asks for parameters first" = "Chiede prima i parametri"
-# navigator/lib/config/usermenu.py:403
+# navigator/lib/config/usermenu.py:442
 "Its output becomes the active panel's listing" = "Il suo output diventa l'elenco del pannello attivo"
-# navigator/lib/config/usermenu.py:405
+# navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Gira in una finestra propria"
 # navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
 "adb: command not found" = "adb: comando non trovato"
@@ -3151,7 +3181,7 @@ flag = "IT"
 "{kind} archives need 7-Zip: install 7zip (7zz) or p7zip (7z)" = "Gli archivi {kind} richiedono 7-Zip: installa 7zip (7zz) o p7zip (7z)"
 # navigator/lib/drives/arctool.py:467
 "rar exited with {returncode}" = "rar è uscito con {returncode}"
-# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:507
+# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:521
 "Remote drive {name} is not accessible" = "L'unità remota {name} non è accessibile"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "È una directory"
@@ -3177,11 +3207,11 @@ flag = "IT"
 "Not on this GVfs mount" = "Non su questo mount GVfs"
 # navigator/lib/drives/gvfs.py:48
 "GVfs's FUSE bridge (gvfsd-fuse) is not running" = "Il ponte FUSE di GVfs (gvfsd-fuse) non è in esecuzione"
-# navigator/lib/drives/listing.py:125, navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:129, navigator/lib/drives/listing.py:252
 "UP--DIR" = "SU--DIR"
-# navigator/lib/drives/listing.py:125, navigator/widgets/manager/sync_list/sync_list.py:314
+# navigator/lib/drives/listing.py:129, navigator/widgets/manager/sync_list/sync_list.py:314
 "DIR" = "DIR"
-# navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:252
 "SUB-DIR" = "SOTTODIR"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "L'archivio finisce prima di questo elemento"
@@ -3207,7 +3237,7 @@ flag = "IT"
 "Cannot reach {host}: {reason}" = "Impossibile raggiungere {host}: {reason}"
 # navigator/lib/drives/s3.py:628
 "{host} refused the AWS credentials: {strerror}" = "{host} ha rifiutato le credenziali AWS: {strerror}"
-# navigator/lib/drives/sessions.py:220
+# navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Nessuna unità gestisce {scheme}://"
 # navigator/lib/drives/sftp.py:243
 "Cannot reach {host} through {via}: {reason}" = "Impossibile raggiungere {host} tramite {via}: {reason}"
@@ -3219,7 +3249,7 @@ flag = "IT"
 "Not a regular file" = "Non è un file normale"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "bloccato da un altro programma"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:849
+# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
 "no age identity file: set one in Options > Settings > Tools" = "nessun file di identità age: impostalo in Opzioni > Impostazioni > Strumenti"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} non è installato"
@@ -3253,7 +3283,7 @@ flag = "IT"
 "Disk full\n{path}" = "Disco pieno\n{path}"
 # navigator/lib/file_ops/filecopy.py:1237
 "Could not rename file {path}\nto {to}\n{reason}" = "Impossibile rinominare il file {path}\nin {to}\n{reason}"
-# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:35
+# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:37
 "Could not create the directory {path}\n{reason}" = "Impossibile creare la directory {path}\n{reason}"
 # navigator/lib/file_ops/filecopy.py:1239
 "Could not erase the file {path}\n{reason}" = "Impossibile eliminare il file {path}\n{reason}"
@@ -3269,7 +3299,7 @@ flag = "IT"
 "Can not overwrite {name} with a directory" = "Impossibile sovrascrivere {name} con una directory"
 # navigator/lib/file_ops/filecopy.py:975, navigator/lib/file_ops/filecopy.py:855
 "{name} can not be copied to itself" = "{name} non può essere copiato su se stesso"
-# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:208
+# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:210
 "Cannot copy directory {name} into itself" = "Impossibile copiare la directory {name} in se stessa"
 # navigator/lib/file_ops/filecopy.py:860
 "Can not append to {name}: it is a link" = "Impossibile accodare a {name}: è un collegamento"
@@ -3299,31 +3329,31 @@ flag = "IT"
 "[{token}] is not a placeholder" = "[{token}] non è un segnaposto"
 # navigator/lib/file_ops/multirename.py:308
 "Not a regular expression: {reason}" = "Non è un'espressione regolare: {reason}"
-# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:127
+# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:139
 "a file of that name is already there" = "esiste già un file con quel nome"
-# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:129 ...
+# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:141 ...
 "Could not rename {old}\nto {new}: {reason}" = "Impossibile rinominare {old}\nin {new}: {reason}"
 # navigator/lib/file_ops/multirename.py:314
 "Cannot replace with {text}: {reason}" = "Impossibile sostituire con {text}: {reason}"
 # navigator/lib/file_ops/multirename.py:544
 "{reason}; it is left as {name}" = "{reason}; resta come {name}"
-# navigator/lib/file_ops/splitfile.py:70
+# navigator/lib/file_ops/splitfile.py:71
 "A part must be at least one byte" = "Una parte deve essere di almeno un byte"
-# navigator/lib/file_ops/splitfile.py:345
+# navigator/lib/file_ops/splitfile.py:354
 "The parts cannot be combined over one of themselves" = "Le parti non possono essere unite sopra una di esse"
-# navigator/lib/file_ops/splitfile.py:65
+# navigator/lib/file_ops/splitfile.py:66
 "{text} is not a size: write it as 100M, 1.44M, 4G or in bytes" = "{text} non è una dimensione: scrivila come 100M, 1.44M, 4G o in byte"
-# navigator/lib/file_ops/splitfile.py:240
+# navigator/lib/file_ops/splitfile.py:244
 "{name} is no larger than one part" = "{name} non è più grande di una parte"
-# navigator/lib/file_ops/splitfile.py:310
+# navigator/lib/file_ops/splitfile.py:319
 "{name} is not a part of a split file" = "{name} non è parte di un file diviso"
-# navigator/lib/file_ops/splitfile.py:326, navigator/lib/file_ops/splitfile.py:337
+# navigator/lib/file_ops/splitfile.py:335, navigator/lib/file_ops/splitfile.py:346
 "{name} is missing" = "Manca {name}"
-# navigator/lib/file_ops/splitfile.py:382
+# navigator/lib/file_ops/splitfile.py:394
 "{name} does not match {crc}: a part is damaged" = "{name} non corrisponde a {crc}: una parte è danneggiata"
-# navigator/lib/file_ops/splitfile.py:339
+# navigator/lib/file_ops/splitfile.py:348
 "The parts of {name} do not add up to the size {crc} says" = "Le parti di {name} non raggiungono la dimensione indicata da {crc}"
-# navigator/lib/file_ops/splitfile.py:277
+# navigator/lib/file_ops/splitfile.py:285
 "{name} ended before its size said" = "{name} è finito prima di quanto indicato dalla dimensione"
 # navigator/lib/file_ops/trash.py:182
 "No trash on this file system" = "Nessun cestino su questo file system"
@@ -3369,45 +3399,45 @@ flag = "IT"
 "Remove {name}, copied to {where}?" = "Rimuovere {name}, copiato in {where}?"
 # navigator/lib/file_ops/undo.py:158
 "Restore {name} from the Trash?" = "Ripristinare {name} dal Cestino?"
-# navigator/lib/file_ops/uucode.py:566
+# navigator/lib/file_ops/uucode.py:574
 "Duplicate section {number} of file {name}" = "Sezione {number} del file {name} duplicata"
-# navigator/lib/file_ops/uucode.py:692
-"Can not interpret CheckSum format" = "Formato CheckSum non interpretabile"
-# navigator/lib/file_ops/uucode.py:787
-"There is no UUCode stuff in this file" = "Nessun dato UUCode in questo file"
-# navigator/lib/file_ops/uucode.py:601
-"Can not interpret section header" = "Intestazione di sezione non interpretabile"
-# navigator/lib/file_ops/uucode.py:638
-"File name expected" = "Atteso un nome di file"
-# navigator/lib/file_ops/uucode.py:662
-"Unexpected \"end\" encountered" = "\"end\" inatteso"
-# navigator/lib/file_ops/uucode.py:721
-"Section {ranges} of file {name} ({total}) is absent" = ["Manca la sezione {ranges} del file {name} ({total})", "Mancano le sezioni {ranges} del file {name} ({total})"]
-# navigator/lib/file_ops/uucode.py:724
-"Failed to decode completely {name}" = "Decodifica incompleta di {name}"
-# navigator/lib/file_ops/uucode.py:527
-"Failed to decode {name}" = "Impossibile decodificare {name}"
-# navigator/lib/file_ops/uucode.py:610
-"Maximal section number mismatch" = "Numero massimo di sezioni non corrispondente"
-# navigator/lib/file_ops/uucode.py:628
-"Invalid filetime number" = "Data del file non valida"
-# navigator/lib/file_ops/uucode.py:645
-"Filenames of \"section\" and \"begin\" mismatch" = "I nomi di file di \"section\" e \"begin\" non corrispondono"
 # navigator/lib/file_ops/uucode.py:700
+"Can not interpret CheckSum format" = "Formato CheckSum non interpretabile"
+# navigator/lib/file_ops/uucode.py:806
+"There is no UUCode stuff in this file" = "Nessun dato UUCode in questo file"
+# navigator/lib/file_ops/uucode.py:609
+"Can not interpret section header" = "Intestazione di sezione non interpretabile"
+# navigator/lib/file_ops/uucode.py:646
+"File name expected" = "Atteso un nome di file"
+# navigator/lib/file_ops/uucode.py:670
+"Unexpected \"end\" encountered" = "\"end\" inatteso"
+# navigator/lib/file_ops/uucode.py:735
+"Section {ranges} of file {name} ({total}) is absent" = ["Manca la sezione {ranges} del file {name} ({total})", "Mancano le sezioni {ranges} del file {name} ({total})"]
+# navigator/lib/file_ops/uucode.py:738
+"Failed to decode completely {name}" = "Decodifica incompleta di {name}"
+# navigator/lib/file_ops/uucode.py:535
+"Failed to decode {name}" = "Impossibile decodificare {name}"
+# navigator/lib/file_ops/uucode.py:618
+"Maximal section number mismatch" = "Numero massimo di sezioni non corrispondente"
+# navigator/lib/file_ops/uucode.py:636
+"Invalid filetime number" = "Data del file non valida"
+# navigator/lib/file_ops/uucode.py:653
+"Filenames of \"section\" and \"begin\" mismatch" = "I nomi di file di \"section\" e \"begin\" non corrispondono"
+# navigator/lib/file_ops/uucode.py:708
 "CRC error - {name}, Section {number}" = "Errore CRC - {name}, sezione {number}"
-# navigator/lib/file_ops/uucode.py:702
+# navigator/lib/file_ops/uucode.py:710
 "Size mismatch - {name}, Section {number}" = "Dimensione errata - {name}, sezione {number}"
-# navigator/lib/file_ops/uucode.py:726
+# navigator/lib/file_ops/uucode.py:740
 "File is not terminated ({name})" = "File non terminato ({name})"
-# navigator/lib/file_ops/uucode.py:731
+# navigator/lib/file_ops/uucode.py:745
 "Size mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "Dimensione del file {name} errata, Indicata={listed}, Calcolata={calculated}"
-# navigator/lib/file_ops/uucode.py:742
+# navigator/lib/file_ops/uucode.py:756
 "Can not create {name}: {reason}" = "Impossibile creare {name}: {reason}"
-# navigator/lib/file_ops/uucode.py:734
+# navigator/lib/file_ops/uucode.py:748
 "CRC mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "CRC del file {name} errato, Indicato={listed}, Calcolato={calculated}"
-# navigator/lib/highlight/__init__.py:353, navigator/lib/highlight/__init__.py:358
+# navigator/lib/highlight/__init__.py:372, navigator/lib/highlight/__init__.py:377
 "plain" = "testo"
-# navigator/lib/highlight/__init__.py:357, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
+# navigator/lib/highlight/__init__.py:376, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
 "auto" = "auto"
 # navigator/lib/system/desktop.py:160
 "xdg-open failed ({code})" = "xdg-open non riuscito ({code})"
@@ -3435,7 +3465,7 @@ flag = "IT"
 "Size: ~not counted~" = "Dimensione: ~non calcolata~"
 # navigator/lib/system/diskinfo.py:249
 "Size: ~{n:,}~ byte" = ["Dimensione: ~{n:,}~ byte", "Dimensione: ~{n:,}~ byte"]
-# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1163
+# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1201
 "~{n:,}~ byte" = ["~{n:,}~ byte", "~{n:,}~ byte"]
 # navigator/lib/system/diskinfo.py:243
 "Name: ~{name}~" = "Nome: ~{name}~"
@@ -3465,7 +3495,7 @@ flag = "IT"
 "Links: ~{links}~, inode ~{inode}~" = "Collegamenti: ~{links}~, inode ~{inode}~"
 # navigator/lib/system/diskinfo.py:265
 "Link to: ~{target}~" = "Collegamento a: ~{target}~"
-# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1161
+# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1199
 "No files in this directory" = "Nessun file in questa directory"
 # navigator/lib/system/diskinfo.py:331
 "~{n:,}~ file with {total}" = ["~{n:,}~ file con {total}", "~{n:,}~ file con {total}"]
@@ -3553,7 +3583,7 @@ flag = "IT"
 "The process has ended" = "Il processo è terminato"
 # navigator/lib/system/processes.py:401
 "Process" = "Processo"
-# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:495 ...
+# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Nome"
 # navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
 "Command" = "Comando"
@@ -3737,61 +3767,61 @@ flag = "IT"
 "Pictures other than PNG need Pillow: pip install {extra}" = "Le immagini diverse da PNG richiedono Pillow: pip install {extra}"
 # navigator/lib/viewer/pdf.py:70
 "Page {page} of {pages}" = "Pagina {page} di {pages}"
-# navigator/settings.py:271
+# navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "Aspetto -- le opzioni --theme, --palette, --colors, --glyphs, --marks e --dim-modal"
-# navigator/settings.py:311
+# navigator/settings.py:323
 "Options > Configuration > System Setup (DN's dlgSystemSetup)" = "Opzioni > Configurazione > Sistema (dlgSystemSetup di DN)"
-# navigator/settings.py:394
+# navigator/settings.py:406
 "Options > Configuration > Startup (DN's dlgStartupSetup)" = "Opzioni > Configurazione > Avvio (dlgStartupSetup di DN)"
-# navigator/settings.py:420
+# navigator/settings.py:432
 "Options > Configuration > Interface (DN's dlgInterfaceSetup)" = "Opzioni > Configurazione > Interfaccia (dlgInterfaceSetup di DN)"
-# navigator/settings.py:508
+# navigator/settings.py:520
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "Opzioni > Configurazione > Conferme (dlgConfirmations di DN)"
-# navigator/settings.py:536
+# navigator/settings.py:548
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "Opzioni > Configurazione > Editor/Visore -- l'editor (dlgEditorDefaults di DN)"
-# navigator/settings.py:627
+# navigator/settings.py:641
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "Opzioni > Configurazione > Editor/Visore -- il visore (dlgEditorDefaults di DN)"
-# navigator/settings.py:713
+# navigator/settings.py:727
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "Opzioni > File manager > Impostazioni (dlgFMSetup di DN)"
-# navigator/settings.py:801
+# navigator/settings.py:815
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "Opzioni > File manager > Predefiniti nuovo pannello (dlgFMDefaults di DN)"
-# navigator/settings.py:855
+# navigator/settings.py:869
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "Opzioni > File manager > Pannello info (dlgDriveInfoSetup di DN)"
-# navigator/settings.py:894
+# navigator/settings.py:908
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "Opzioni > File manager > Colonne predefinite (dlgColumnsDefaults di DN)"
-# navigator/settings.py:942
+# navigator/settings.py:956
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "Opzioni > File manager > Gruppi di evidenziazione (dlgHighlightGroups di DN)"
-# navigator/settings.py:957
+# navigator/settings.py:971
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "Opzioni > Configurazione > Salvaschermi (TSaversDialog di DN)"
-# navigator/settings.py:989
+# navigator/settings.py:1003
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "Opzioni > Configurazione > Paese (dlgCountrySetup di DN)"
-# navigator/settings.py:1040
+# navigator/settings.py:1054
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > Gioco > Impostazioni (dlgGameSetup di DN)"
-# navigator/settings.py:1056
+# navigator/settings.py:1070
 "Utilities > Calculator (not DN's)" = "Utilità > Calcolatrice (non di DN)"
-# navigator/settings.py:1077
+# navigator/settings.py:1091
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "File > Codifica UU / Decodifica UU (dlgUUEncode, dlgUUDecode di DN)"
-# navigator/settings.py:1105
+# navigator/settings.py:1119
 "File > Split/combine (DN's dlgSplitFile)" = "File > Spezza/unisci (dlgSplitFile di DN)"
-# navigator/settings.py:1116
+# navigator/settings.py:1130
 "Make list file, Alt+L (DN's dlgMakeList)" = "Crea file elenco, Alt+L (dlgMakeList di DN)"
-# navigator/settings.py:1127
+# navigator/settings.py:1141
 "File > Checksums > Calculate (not DN's)" = "File > Checksum > Calcola (non di DN)"
-# navigator/settings.py:1142
+# navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "File > Codifica > Converti testo (non di DN)"
-# navigator/settings.py:1164
+# navigator/settings.py:1178
 "File > Encryption (not DN's)" = "File > Cifratura (non di DN)"
-# navigator/settings.py:1184
+# navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Pannello > Confronta directory > Sincronizza (non di DN)"
-# navigator/settings.py:1202
+# navigator/settings.py:1216
 "Utilities > Process list (not DN's)" = "Utilità > Elenco processi (non di DN)"
-# navigator/settings.py:1212
+# navigator/settings.py:1226
 "Utilities > Services (not DN's)" = "Utilità > Servizi (non di DN)"
-# navigator/settings.py:1230
+# navigator/settings.py:1244
 "Utilities > System monitor (not DN's)" = "Utilità > Monitor di sistema (non di DN)"
-# navigator/settings.py:1242
+# navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Opzioni > Configurazione > Comunicazioni (cmSetupModem di DN)"
-# navigator/settings.py:1481
+# navigator/settings.py:1544
 "Settings could not be saved to {path}: {error}. They stay for this session." = "Impossibile salvare le impostazioni in {path}: {error}. Restano valide per questa sessione."
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "Impossibile scrivere le modifiche a {name}: {error}"
@@ -3809,25 +3839,27 @@ flag = "IT"
 "Archive password" = "Password archivio"
 # navigator/widgets/drives/archives.py:96
 "{name} is not an archive Navigator can read" = "{name} non è un archivio che Navigator sappia leggere"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:109
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
+"{protocol} link" = "Collegamento {protocol}"
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~C~ondivisione/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:113
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
 "~E~ndpoint" = "~E~ndpoint"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:114
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
 "~A~ccess key" = "Chiave di ~a~ccesso"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:115, navigator/widgets/drives/link_manager/link_manager.py:248
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
 "~B~ucket/dir" = "~B~ucket/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:123
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "~C~ontainer"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:128
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
 "~S~erial" = "~S~eriale"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:132
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~R~emoto"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:74
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "Collegamento GVfs/KIO ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:75
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Modifica collegamento GVfs/KIO ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:116
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
 "Encrypt with ~T~LS (HTTPS)" = "Cifra con ~T~LS (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Modifica collegamento SSH (SFTP)"
@@ -3859,15 +3891,15 @@ flag = "IT"
 "rclone remote" = "Remoto rclone"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "Edit rclone remote link" = "Modifica collegamento remoto rclone"
-# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:226
+# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "Collegamento GVfs/KIO"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, webdav://, gdrive://...)" = "~U~RI (mtp://, webdav://, gdrive://...)"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, dav://, google-drive://...)" = "~U~RI (mtp://, dav://, google-drive://...)"
-# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:547
+# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:562
 "{uri} is no place KIO reaches. It knows {schemes}" = "{uri} non è un luogo raggiungibile da KIO. Conosce {schemes}"
-# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:548
+# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:563
 "{uri} is no place GVfs reaches. It knows {schemes}" = "{uri} non è un luogo raggiungibile da GVfs. Conosce {schemes}"
 # navigator/widgets/drives/disk_image.py:138
 "{n} file system mounted" = ["{n} file system montato", "{n} file system montati"]
@@ -3907,119 +3939,119 @@ flag = "IT"
 "~A~ccept" = "~A~ccetta"
 # navigator/widgets/drives/host_key_query/host_key_query.py:20
 "The authenticity of host {host} can't be established.\n{type} key fingerprint is\n{fingerprint}" = "Impossibile verificare l'autenticità dell'host {host}.\nL'impronta della chiave {type} è\n{fingerprint}"
-# navigator/widgets/drives/link_manager/link_manager.py:233
+# navigator/widgets/drives/link_manager/link_manager.py:248
 "Added to Remote shell's ssh command, after Communications' own (-Y); SSH link's panel reads ~/.ssh/config alone" = "Aggiunte al comando ssh della shell remota, dopo quelle di Comunicazioni (-Y); il pannello del collegamento SSH legge solo ~/.ssh/config"
-# navigator/widgets/drives/link_manager/link_manager.py:237
+# navigator/widgets/drives/link_manager/link_manager.py:252
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Inoltri di porta (-L, -R, -D) aperti con la connessione del pannello e con l'ssh della shell remota"
-# navigator/widgets/drives/link_manager/link_manager.py:240
-"Put your public key on the server (ssh-copy-id), so no password is asked" = "Mette la tua chiave pubblica sul server (ssh-copy-id), così non si chiede la password"
-# navigator/widgets/drives/link_manager/link_manager.py:244
-"Sh~a~re/dir" = "Condivisio~n~e/dir"
-# navigator/widgets/drives/link_manager/link_manager.py:246
-"End~p~oint" = "End~p~oint"
-# navigator/widgets/drives/link_manager/link_manager.py:247
-"Access ~k~ey" = "Chiave di ~a~ccesso"
-# navigator/widgets/drives/link_manager/link_manager.py:254
-"Cont~a~iner" = "Cont~a~iner"
 # navigator/widgets/drives/link_manager/link_manager.py:255
-"Use~r~" = "Ute~n~te"
-# navigator/widgets/drives/link_manager/link_manager.py:258
-"Se~r~ial" = "Se~r~iale"
+"Put your public key on the server (ssh-copy-id), so no password is asked" = "Mette la tua chiave pubblica sul server (ssh-copy-id), così non si chiede la password"
+# navigator/widgets/drives/link_manager/link_manager.py:259
+"Sh~a~re/dir" = "Condivisio~n~e/dir"
 # navigator/widgets/drives/link_manager/link_manager.py:261
-"Empty: the container's working directory, or a device's /sdcard" = "Vuoto: la directory di lavoro del container, o /sdcard del dispositivo"
-# navigator/widgets/drives/link_manager/link_manager.py:264
-"Re~m~ote" = "Re~m~oto"
-# navigator/widgets/drives/link_manager/link_manager.py:265
-"A remote's name, as rclone config set it up" = "Il nome di un remoto, come impostato da rclone config"
-# navigator/widgets/drives/link_manager/link_manager.py:268
-"Empty: the remote's root" = "Vuoto: la radice del remoto"
+"End~p~oint" = "End~p~oint"
+# navigator/widgets/drives/link_manager/link_manager.py:262
+"Access ~k~ey" = "Chiave di ~a~ccesso"
+# navigator/widgets/drives/link_manager/link_manager.py:269
+"Cont~a~iner" = "Cont~a~iner"
 # navigator/widgets/drives/link_manager/link_manager.py:270
-"Set up, change or remove remotes with rclone config, in a window" = "Configura, modifica o rimuove remoti con rclone config, in una finestra"
-# navigator/widgets/drives/link_manager/link_manager.py:538
-"Type a host to connect to" = "Indica un host a cui connettersi"
-# navigator/widgets/drives/link_manager/link_manager.py:541
-"Type a URI to connect to" = "Indica un URI a cui connettersi"
-# navigator/widgets/drives/link_manager/link_manager.py:185
-"Remote shell" = "Shell remota"
+"Use~r~" = "Ute~n~te"
+# navigator/widgets/drives/link_manager/link_manager.py:273
+"Se~r~ial" = "Se~r~iale"
+# navigator/widgets/drives/link_manager/link_manager.py:276
+"Empty: the container's working directory, or a device's /sdcard" = "Vuoto: la directory di lavoro del container, o /sdcard del dispositivo"
+# navigator/widgets/drives/link_manager/link_manager.py:279
+"Re~m~ote" = "Re~m~oto"
+# navigator/widgets/drives/link_manager/link_manager.py:280
+"A remote's name, as rclone config set it up" = "Il nome di un remoto, come impostato da rclone config"
 # navigator/widgets/drives/link_manager/link_manager.py:283
-"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Per esempio mtp://Phone/, webdav://host/dir o gdrive://tu@gmail.com/"
+"Empty: the remote's root" = "Vuoto: la radice del remoto"
 # navigator/widgets/drives/link_manager/link_manager.py:285
+"Set up, change or remove remotes with rclone config, in a window" = "Configura, modifica o rimuove remoti con rclone config, in una finestra"
+# navigator/widgets/drives/link_manager/link_manager.py:553
+"Type a host to connect to" = "Indica un host a cui connettersi"
+# navigator/widgets/drives/link_manager/link_manager.py:556
+"Type a URI to connect to" = "Indica un URI a cui connettersi"
+# navigator/widgets/drives/link_manager/link_manager.py:200
+"Remote shell" = "Shell remota"
+# navigator/widgets/drives/link_manager/link_manager.py:298
+"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Per esempio mtp://Phone/, webdav://host/dir o gdrive://tu@gmail.com/"
+# navigator/widgets/drives/link_manager/link_manager.py:300
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "Per esempio mtp://Phone/, dav://host/dir o google-drive://tu@gmail.com/"
-# navigator/widgets/drives/link_manager/link_manager.py:299
+# navigator/widgets/drives/link_manager/link_manager.py:314
 "New" = "Nuovo"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
+# navigator/widgets/drives/link_manager/link_manager.py:314, navigator/widgets/editor/commands.py:762
 "Save" = "Salva"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "In esecuzione"
-# navigator/widgets/drives/link_manager/link_manager.py:389
+# navigator/widgets/drives/link_manager/link_manager.py:404
 "No device is attached (is USB debugging on?)" = "Nessun dispositivo collegato (il debug USB è attivo?)"
-# navigator/widgets/drives/link_manager/link_manager.py:533
+# navigator/widgets/drives/link_manager/link_manager.py:548
 "Type a device's serial, or choose one below" = "Indica il seriale di un dispositivo, o sceglilo sotto"
-# navigator/widgets/drives/link_manager/link_manager.py:535
+# navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "Indica il nome di un remoto, o sceglilo sotto"
-# navigator/widgets/drives/link_manager/link_manager.py:537
+# navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Indica il nome di un container, o sceglilo sotto"
-# navigator/widgets/drives/link_manager/link_manager.py:724
+# navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id non è installato (fa parte del client OpenSSH)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (HTTPS)" = "Cif~r~a con TLS (HTTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "Cif~r~a con TLS (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:390
+# navigator/widgets/drives/link_manager/link_manager.py:405
 "rclone has no remotes: Configure... sets one up" = "rclone non ha remoti: Configura... ne imposta uno"
-# navigator/widgets/drives/link_manager/link_manager.py:391
+# navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Nessun container in esecuzione"
-# navigator/widgets/drives/link_manager/link_manager.py:632
+# navigator/widgets/drives/link_manager/link_manager.py:647
 "Type its URI, then New keeps it" = "Indica l'URI, poi Nuovo lo salva"
-# navigator/widgets/drives/link_manager/link_manager.py:642
+# navigator/widgets/drives/link_manager/link_manager.py:657
 "New connection" = "Nuova connessione"
-# navigator/widgets/drives/link_manager/link_manager.py:676
+# navigator/widgets/drives/link_manager/link_manager.py:691
 "\"{name}\" saved" = "\"{name}\" salvato"
-# navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards ({n})..." = "~I~noltri ({n})..."
-# navigator/widgets/drives/link_manager/link_manager.py:778
+# navigator/widgets/drives/link_manager/link_manager.py:793
 "\"{name}\" deleted" = "\"{name}\" eliminato"
-# navigator/widgets/drives/link_manager/link_manager.py:189
+# navigator/widgets/drives/link_manager/link_manager.py:204
 "Remote shell: {protocol}" = "Shell remota: {protocol}"
-# navigator/widgets/drives/link_manager/link_manager.py:342
+# navigator/widgets/drives/link_manager/link_manager.py:357
 "Changed — Save keeps it" = "Modificato — Salva lo conserva"
-# navigator/widgets/drives/link_manager/link_manager.py:360, navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Connesso"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375
 "Configured" = "Configurati"
-# navigator/widgets/drives/link_manager/link_manager.py:667
+# navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "Un'altra connessione si chiama \"{name}\""
-# navigator/widgets/drives/link_manager/link_manager.py:344
+# navigator/widgets/drives/link_manager/link_manager.py:359
 "Not saved — New keeps it" = "Non salvato — Nuovo lo conserva"
-# navigator/widgets/drives/link_manager/link_manager.py:574
+# navigator/widgets/drives/link_manager/link_manager.py:589
 "Save changes" = "Salva modifiche"
-# navigator/widgets/drives/link_manager/link_manager.py:760
+# navigator/widgets/drives/link_manager/link_manager.py:775
 "Key to copy" = "Chiave da copiare"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "Copy key" = "Copia chiave"
-# navigator/widgets/drives/link_manager/link_manager.py:575
+# navigator/widgets/drives/link_manager/link_manager.py:590
 "Save changes to \"{name}\"?" = "Salvare le modifiche a \"{name}\"?"
-# navigator/widgets/drives/link_manager/link_manager.py:771, navigator/widgets/drives/links_dialog/links_dialog.py:165
+# navigator/widgets/drives/link_manager/link_manager.py:786, navigator/widgets/drives/links_dialog/links_dialog.py:177
 "Delete the link \"{name}\"?" = "Eliminare il collegamento \"{name}\"?"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "There is no public key in {directory}. Make {key} (ed25519) and copy it?" = "Nessuna chiave pubblica in {directory}. Creare {key} (ed25519) e copiarla?"
-# navigator/widgets/drives/links_dialog/links_dialog.py:117, navigator/widgets/manager/manager/helpers.py:316
+# navigator/widgets/drives/links_dialog/links_dialog.py:126, navigator/widgets/manager/manager/helpers.py:343
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Nuovo collegamento ~G~Vfs/KIO (MTP, WebDAV...)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "~N~uovo collegamento SSH (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "New ~F~TP link..." = "Nuovo collegamento ~F~TP..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Nuovo collegamento S~M~B (condivisione Windows)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~3~ link (Amazon S3)..." = "Nuovo collegamento S~3~ (Amazon S3)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:300
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Nuovo collegamento container ~D~ocker..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:301
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
 "New ~P~odman container link..." = "Nuovo collegamento container ~P~odman..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:302
+# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
 "New ~A~ndroid device link (adb)..." = "Nuovo collegamento dispositivo ~A~ndroid (adb)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:124
+# navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Nuovo collegamento"
 # navigator/widgets/drives/use_file.py:137
 "{n} file was changed. Upload it back?" = ["{n} file è stato modificato. Rimandarlo indietro?", "{n} file sono stati modificati. Rimandarli indietro?"]
@@ -4029,9 +4061,9 @@ flag = "IT"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} è cambiato là da quando è stato scaricato. Sovrascriverlo?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} è stato modificato. Rimandarlo su {place}?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:778, navigator/widgets/editor/edit_window/edit_window.py:1332 ...
 "Warning" = "Attenzione"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:417 ...
 "Cannot write {path}: {error}" = "Impossibile scrivere {path}: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "Caricamento"
@@ -4047,7 +4079,7 @@ flag = "IT"
 "Copy block" = "Copia bl."
 # navigator/widgets/editor/commands.py:214
 "Move block" = "Sposta bl."
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:104
 "Indent" = "Rientro"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "-Rientro"
@@ -4189,8 +4221,6 @@ flag = "IT"
 "Save all" = "Salva tutto"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Albero del progetto"
-# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Language server"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Problema successivo"
 # navigator/widgets/editor/commands.py:799
@@ -4209,63 +4239,63 @@ flag = "IT"
 "Complete" = "Completa"
 # navigator/widgets/editor/commands.py:853
 "Parameter info" = "Info parametri"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:203
+# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
 "Rename symbol" = "Rinomina simbolo"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:268
+# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
 "Code actions" = "Azioni sul codice"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) alla riga {line} non può essere scritto in {encoding}"
-# navigator/widgets/editor/edit_window/edit_window.py:571
+# navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "Non per SmartPad"
-# navigator/widgets/editor/edit_window/edit_window.py:573
+# navigator/widgets/editor/edit_window/edit_window.py:586
 "Only for Markdown and HTML files" = "Solo per file Markdown e HTML"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "Senza nome"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
+# navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "Nessun blocco segnato"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "Copy block to" = "Copia blocco in"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "File ~N~ame" = "~N~ome file"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "Paste from File" = "Incolla da file"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "~P~aste from" = "~I~ncolla da"
-# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542
 "Open a File" = "Apri un file"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "Salva file come"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "~S~alva file come"
 # navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:618
+# navigator/widgets/editor/edit_window/edit_window.py:631
 "Drag to resize the preview" = "Trascina per ridimensionare l'anteprima"
-# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+# navigator/widgets/editor/edit_window/edit_window.py:631, navigator/widgets/manager/manager/sides.py:280
 "Double-click to split them evenly" = "Doppio clic per dividerli a metà"
 # navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "Modifica - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:779, navigator/widgets/manager/manager/encoding.py:552, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "Il file {name}\nesiste già.\nSovrascriverlo?"
-# navigator/widgets/editor/edit_window/edit_window.py:1121
+# navigator/widgets/editor/edit_window/edit_window.py:1141
 "Print {n} line?" = ["Stampare {n} riga?", "Stampare {n} righe?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1129
+# navigator/widgets/editor/edit_window/edit_window.py:1149
 "Cannot print: {error}" = "Impossibile stampare: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:395
+# navigator/widgets/editor/edit_window/edit_window.py:399
 "Confirm file save" = "Conferma salvataggio"
-# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "Stringa non trovata"
-# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1062, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Informazione"
-# navigator/widgets/editor/edit_window/edit_window.py:1042
+# navigator/widgets/editor/edit_window/edit_window.py:1062
 "{n} replace made" = ["{n} sostituzione effettuata", "{n} sostituzioni effettuate"]
-# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1206, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "Impossibile aprire {path}: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:793
+# navigator/widgets/editor/edit_window/edit_window.py:806
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "Il file {name}\nè di sola lettura.\nModificarlo comunque?"
-# navigator/widgets/editor/edit_window/edit_window.py:1313
+# navigator/widgets/editor/edit_window/edit_window.py:1333
 "File {name} was modified. Save?" = "Il file {name} è stato modificato. Salvare?"
-# navigator/widgets/editor/edit_window/edit_window.py:396
+# navigator/widgets/editor/edit_window/edit_window.py:400
 "Save file {name}?" = "Salvare il file {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Questa operazione richiede blocchi verticali"
@@ -4335,15 +4365,15 @@ flag = "IT"
 "Sa~v~e" = "~S~alva"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "Alcune modifiche non sono state fatte: file da creare, rinominare o eliminare"
-# navigator/widgets/editor/file_editor/refactoring.py:161
+# navigator/widgets/editor/file_editor/refactoring.py:165
 "Formatting changed nothing" = "La formattazione non ha cambiato nulla"
-# navigator/widgets/editor/file_editor/refactoring.py:200, navigator/widgets/editor/file_editor/refactoring.py:195
+# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
 "This cannot be renamed" = "Questo non può essere rinominato"
-# navigator/widgets/editor/file_editor/refactoring.py:202, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
+# navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~N~uovo nome"
-# navigator/widgets/editor/file_editor/refactoring.py:212
+# navigator/widgets/editor/file_editor/refactoring.py:216
 "Nothing was renamed" = "Non è stato rinominato nulla"
-# navigator/widgets/editor/file_editor/refactoring.py:248
+# navigator/widgets/editor/file_editor/refactoring.py:252
 "The language server offers nothing to do here" = "Il language server non propone nulla da fare qui"
 # navigator/widgets/editor/file_editor/symbols.py:113
 "This text is not open on a language server" = "Questo testo non è aperto su un language server"
@@ -4393,63 +4423,63 @@ flag = "IT"
 "~S~ave with encoding" = "~S~alva con codifica"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "Scrittura file"
-# navigator/widgets/editor/option_items.py:133
+# navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:128
+# navigator/widgets/editor/option_items.py:129
 "Img" = "Img"
-# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:132
+# navigator/widgets/editor/option_items.py:133
 "RST" = "RST"
-# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+# navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "Testo"
-# navigator/widgets/editor/option_items.py:101
-"Insert or overwrite" = "Inserimento o sovrascrittura"
-# navigator/widgets/editor/option_items.py:103
-"Indent new lines automatically" = "Rientra automaticamente le nuove righe"
-# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
-"Wrap" = "A capo"
-# navigator/widgets/editor/option_items.py:108
-"Wrap lines at the right margin" = "Manda a capo le righe al margine destro"
-# navigator/widgets/editor/option_items.py:109
-"Brk" = "Par"
-# navigator/widgets/editor/option_items.py:109
-"Close brackets automatically" = "Chiude automaticamente le parentesi"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Hi" = "Ev"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Highlight the syntax" = "Evidenzia la sintassi"
-# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
-"Show hidden characters" = "Mostra caratteri nascosti"
-# navigator/widgets/editor/option_items.py:150, navigator/settings.py
-"Wrap long lines" = "A capo le righe lunghe"
-# navigator/widgets/editor/option_items.py:100
-"Ovr" = "Sov"
-# navigator/widgets/editor/option_items.py:100
-"Ins" = "Ins"
 # navigator/widgets/editor/option_items.py:102
+"Insert or overwrite" = "Inserimento o sovrascrittura"
+# navigator/widgets/editor/option_items.py:104
+"Indent new lines automatically" = "Rientra automaticamente le nuove righe"
+# navigator/widgets/editor/option_items.py:109, navigator/widgets/editor/option_items.py:154
+"Wrap" = "A capo"
+# navigator/widgets/editor/option_items.py:109
+"Wrap lines at the right margin" = "Manda a capo le righe al margine destro"
+# navigator/widgets/editor/option_items.py:110
+"Brk" = "Par"
+# navigator/widgets/editor/option_items.py:110
+"Close brackets automatically" = "Chiude automaticamente le parentesi"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Hi" = "Ev"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Highlight the syntax" = "Evidenzia la sintassi"
+# navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156
+"Show hidden characters" = "Mostra caratteri nascosti"
+# navigator/widgets/editor/option_items.py:154, navigator/settings.py
+"Wrap long lines" = "A capo le righe lunghe"
+# navigator/widgets/editor/option_items.py:101
+"Ovr" = "Sov"
+# navigator/widgets/editor/option_items.py:101
+"Ins" = "Ins"
+# navigator/widgets/editor/option_items.py:103
 "Line or column blocks" = "Blocchi di righe o verticali"
-# navigator/widgets/editor/option_items.py:107
+# navigator/widgets/editor/option_items.py:108
 "Tab types tab characters" = "Tab inserisce caratteri di tabulazione"
-# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+# navigator/widgets/editor/option_items.py:119, navigator/widgets/editor/option_items.py:159
 "File type for highlighting" = "Tipo di file per l'evidenziazione"
-# navigator/widgets/editor/option_items.py:149
-"View as text, hex or dump" = "Visualizza come testo, hex o dump"
 # navigator/widgets/editor/option_items.py:153
+"View as text, hex or dump" = "Visualizza come testo, hex o dump"
+# navigator/widgets/editor/option_items.py:157
 "Character encoding" = "Codifica dei caratteri"
-# navigator/widgets/editor/option_items.py:159
+# navigator/widgets/editor/option_items.py:163
 "Show the markup rendered" = "Mostra il markup reso"
-# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:115
+# navigator/widgets/editor/option_items.py:116
 "Split" = "Div"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Hex" = "Hex"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Dump" = "Dump"
-# navigator/widgets/editor/preview_view/preview_view.py:138
+# navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Troppo grande per essere reso"
 # navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "Progetto - {name}"
@@ -4611,7 +4641,7 @@ flag = "IT"
 "Speed {n:,} file/s" = ["Velocità {n:,} file/s", "Velocità {n:,} file/s"]
 # navigator/widgets/file_ops/delete_progress/delete_progress.py:40
 "{done:,} of {total:,} ({percent}%)" = "{done:,} di {total:,} ({percent}%)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:804
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Chiavi"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
 "Name at least one recipient." = "Indica almeno un destinatario."
@@ -4753,11 +4783,11 @@ flag = "IT"
 "This is the first page" = "Questa è la prima pagina"
 # navigator/widgets/help/help_window/help_window.py:139
 "No link is selected" = "Nessun collegamento selezionato"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~O~riginal size" = "Dim. ~o~riginale"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "Pa~c~ked size" = "Dim. ~c~ompressa"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~R~atio" = "~R~apporto"
 # navigator/widgets/manager/commands.py:29
 "View" = "Vedi"
@@ -4767,7 +4797,7 @@ flag = "IT"
 "Ren" = "RinSp"
 # navigator/widgets/manager/commands.py:91
 "SymLnk" = "Link"
-# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:499
+# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:539
 "Attr" = "Attr"
 # navigator/widgets/manager/commands.py:145
 "MkDir" = "CreaDr"
@@ -4811,7 +4841,7 @@ flag = "IT"
 "Testing {name}" = "Verifica di {name}"
 # navigator/widgets/manager/manager/archives.py:250
 "No errors found in {name}" = "Nessun errore in {name}"
-# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:535, navigator/widgets/manager/manager/encoding.py:786 ...
+# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:565, navigator/widgets/manager/manager/encoding.py:848 ...
 "and {n} more" = ["e {n} altro", "e altri {n}"]
 # navigator/widgets/manager/manager/archives.py:255
 "{n} error found in {name}:" = ["{n} errore in {name}:", "{n} errori in {name}:"]
@@ -4825,203 +4855,203 @@ flag = "IT"
 "Comparing files" = "Confronto file"
 # navigator/widgets/manager/manager/compare.py:91
 "Both panels show the same directory." = "I due pannelli mostrano la stessa directory."
-# navigator/widgets/manager/manager/copying.py:261
+# navigator/widgets/manager/manager/copying.py:263
 "To {path}" = "In {path}"
-# navigator/widgets/manager/manager/copying.py:66
+# navigator/widgets/manager/manager/copying.py:68
 "Print {n} file?" = ["Stampare {n} file?", "Stampare {n} file?"]
-# navigator/widgets/manager/manager/copying.py:250
-"~C~opy here" = "~C~opia qui"
-# navigator/widgets/manager/manager/copying.py:251
-"~M~ove here" = "~S~posta qui"
 # navigator/widgets/manager/manager/copying.py:252
-"~S~ymlink here" = "C~o~llegamento qui"
+"~C~opy here" = "~C~opia qui"
 # navigator/widgets/manager/manager/copying.py:253
+"~M~ove here" = "~S~posta qui"
+# navigator/widgets/manager/manager/copying.py:254
+"~S~ymlink here" = "C~o~llegamento qui"
+# navigator/widgets/manager/manager/copying.py:255
 "~R~elative symlink here" = "Collegamento ~r~elativo qui"
-# navigator/widgets/manager/manager/copying.py:225
+# navigator/widgets/manager/manager/copying.py:227
 "Do you wish to move {n} file to the Trash?" = ["Spostare {n} file nel Cestino?", "Spostare {n} file nel Cestino?"]
-# navigator/widgets/manager/manager/copying.py:230
+# navigator/widgets/manager/manager/copying.py:232
 "Do you wish to delete {n} file?" = ["Eliminare {n} file?", "Eliminare {n} file?"]
-# navigator/widgets/manager/manager/copying.py:64
+# navigator/widgets/manager/manager/copying.py:66
 "Print file {name}?" = "Stampare il file {name}?"
-# navigator/widgets/manager/manager/copying.py:381
+# navigator/widgets/manager/manager/copying.py:404
 "Times, permissions or owner were not kept on {n} file: {path}: {reason}" = ["Date, permessi o proprietario non mantenuti su {n} file: {path}: {reason}", "Date, permessi o proprietario non mantenuti su {n} file, il primo {path}: {reason}"]
-# navigator/widgets/manager/manager/copying.py:223
+# navigator/widgets/manager/manager/copying.py:225
 "Do you wish to move {name} to the Trash?" = "Spostare {name} nel Cestino?"
-# navigator/widgets/manager/manager/copying.py:228
+# navigator/widgets/manager/manager/copying.py:230
 "Do you wish to delete {name}?" = "Eliminare {name}?"
-# navigator/widgets/manager/manager/copying.py:483, navigator/lib/appearance/palette.py
+# navigator/widgets/manager/manager/copying.py:514, navigator/lib/appearance/palette.py
 "Navigator" = "Navigator"
-# navigator/widgets/manager/manager/copying.py:584, navigator/widgets/manager/manager/copying.py:594
+# navigator/widgets/manager/manager/copying.py:622, navigator/widgets/manager/manager/copying.py:632
 "Finished" = "Terminato"
-# navigator/widgets/manager/manager/copying.py:594, navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:632, navigator/widgets/manager/manager/copying.py:624
 "Stopped" = "Fermato"
-# navigator/widgets/manager/manager/copying.py:516
+# navigator/widgets/manager/manager/copying.py:547
 "Waiting for an answer" = "In attesa di risposta"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:44
 "Failed" = "Non riuscito"
-# navigator/widgets/manager/manager/copying.py:584
+# navigator/widgets/manager/manager/copying.py:622
 "Finished: {what}" = "Terminato: {what}"
-# navigator/widgets/manager/manager/copying.py:615, navigator/widgets/manager/manager/links.py:115
+# navigator/widgets/manager/manager/copying.py:653, navigator/widgets/manager/manager/links.py:124
 "Would you like to create directory {path}?" = "Creare la directory {path}?"
-# navigator/widgets/manager/manager/copying.py:621
+# navigator/widgets/manager/manager/copying.py:659
 "There is not enough room\non {drive} to copy\nfile {name}. Copy other files?" = "Spazio insufficiente\nsu {drive} per copiare\nil file {name}. Copiare gli altri file?"
-# navigator/widgets/manager/manager/copying.py:515
+# navigator/widgets/manager/manager/copying.py:546
 "Waiting for an answer: {what}" = "In attesa di risposta: {what}"
-# navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:624
 "Stopped: {what}" = "Fermato: {what}"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626
 "Failed: {what}" = "Non riuscito: {what}"
-# navigator/widgets/manager/manager/copying.py:551
+# navigator/widgets/manager/manager/copying.py:582
 "Abort operation?" = "Interrompere l'operazione?"
-# navigator/widgets/manager/manager/copying.py:93
+# navigator/widgets/manager/manager/copying.py:95
 "Cannot print {name}: {reason}" = "Impossibile stampare {name}: {reason}"
-# navigator/widgets/manager/manager/encoding.py:388
+# navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Calcolo checksum"
-# navigator/widgets/manager/manager/encoding.py:572
+# navigator/widgets/manager/manager/encoding.py:602
 "Encrypting" = "Cifratura"
-# navigator/widgets/manager/manager/encoding.py:631
+# navigator/widgets/manager/manager/encoding.py:685
 "Decrypting" = "Decifratura"
-# navigator/widgets/manager/manager/encoding.py:725
+# navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Conversione"
-# navigator/widgets/manager/manager/encoding.py:830
+# navigator/widgets/manager/manager/encoding.py:892
 "{n} file already exists.\nOK to overwrite it?" = ["{n} file esiste già.\nSovrascriverlo?", "{n} file esistono già.\nSovrascriverli?"]
-# navigator/widgets/manager/manager/encoding.py:537
+# navigator/widgets/manager/manager/encoding.py:567
 "{n} file could not be read:" = ["Impossibile leggere {n} file:", "Impossibile leggere {n} file:"]
-# navigator/widgets/manager/manager/encoding.py:812
+# navigator/widgets/manager/manager/encoding.py:874
 "{n} file converted" = ["{n} file convertito", "{n} file convertiti"]
-# navigator/widgets/manager/manager/encoding.py:813
+# navigator/widgets/manager/manager/encoding.py:875
 "{n} file already so" = ["{n} file era già così", "{n} file erano già così"]
-# navigator/widgets/manager/manager/encoding.py:825
+# navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Converti testo"
-# navigator/widgets/manager/manager/encoding.py:848
+# navigator/widgets/manager/manager/encoding.py:910
 "wrong passphrase" = "passphrase errata"
-# navigator/widgets/manager/manager/encoding.py:850
+# navigator/widgets/manager/manager/encoding.py:912
 "no secret key for it" = "nessuna chiave segreta"
-# navigator/widgets/manager/manager/encoding.py:60
+# navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Codifica di {name}"
-# navigator/widgets/manager/manager/encoding.py:113
+# navigator/widgets/manager/manager/encoding.py:119
 "Decoding {name}" = "Decodifica di {name}"
-# navigator/widgets/manager/manager/encoding.py:764
+# navigator/widgets/manager/manager/encoding.py:826
 "Convert them as root?" = "Convertirli come root?"
-# navigator/widgets/manager/manager/encoding.py:787
+# navigator/widgets/manager/manager/encoding.py:849
 "{n} file was refused permission:" = ["A {n} file è stato negato il permesso:", "A {n} file è stato negato il permesso:"]
-# navigator/widgets/manager/manager/encoding.py:806
+# navigator/widgets/manager/manager/encoding.py:868
 "looks binary" = "sembra binario"
-# navigator/widgets/manager/manager/encoding.py:807
+# navigator/widgets/manager/manager/encoding.py:869
 "not UTF-8, and no encoding was chosen to read it as" = "non è UTF-8, e non è stata scelta una codifica per leggerlo"
-# navigator/widgets/manager/manager/encoding.py:810
+# navigator/widgets/manager/manager/encoding.py:872
 "too large" = "troppo grande"
-# navigator/widgets/manager/manager/encoding.py:816
+# navigator/widgets/manager/manager/encoding.py:878
 "{n} file left alone:" = ["{n} file lasciato com'è:", "{n} file lasciati come sono:"]
-# navigator/widgets/manager/manager/encoding.py:817
+# navigator/widgets/manager/manager/encoding.py:879
 "{n} file could not be converted:" = ["Impossibile convertire {n} file:", "Impossibile convertire {n} file:"]
-# navigator/widgets/manager/manager/encoding.py:279
+# navigator/widgets/manager/manager/encoding.py:298
 "The input file is too small to UU-Encode." = "Il file è troppo piccolo per la codifica UU."
-# navigator/widgets/manager/manager/encoding.py:431
+# navigator/widgets/manager/manager/encoding.py:457
 "{n} checksum file already exists.\nOK to overwrite it?" = ["{n} file di checksum esiste già.\nSovrascriverlo?", "{n} file di checksum esistono già.\nSovrascriverli?"]
-# navigator/widgets/manager/manager/encoding.py:458
+# navigator/widgets/manager/manager/encoding.py:488
 "{n} checksum file could not be written:" = ["Impossibile scrivere {n} file di checksum:", "Impossibile scrivere {n} file di checksum:"]
-# navigator/widgets/manager/manager/encoding.py:486
+# navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Verifica checksum"
-# navigator/widgets/manager/manager/encoding.py:589
+# navigator/widgets/manager/manager/encoding.py:621
 "Encrypt them as root?" = "Cifrarli come root?"
-# navigator/widgets/manager/manager/encoding.py:600
+# navigator/widgets/manager/manager/encoding.py:640
 "{n} file could not be encrypted:" = ["Impossibile cifrare {n} file:", "Impossibile cifrare {n} file:"]
-# navigator/widgets/manager/manager/encoding.py:660
+# navigator/widgets/manager/manager/encoding.py:716
 "Decrypt them as root?" = "Decifrarli come root?"
-# navigator/widgets/manager/manager/encoding.py:664
+# navigator/widgets/manager/manager/encoding.py:720
 "The passphrase is wrong. Type it again:" = "La passphrase è errata. Digitala di nuovo:"
-# navigator/widgets/manager/manager/encoding.py:666
+# navigator/widgets/manager/manager/encoding.py:722
 "{n} file needs a passphrase:" = ["{n} file richiede una passphrase:", "{n} file richiedono una passphrase:"]
-# navigator/widgets/manager/manager/encoding.py:693
+# navigator/widgets/manager/manager/encoding.py:750
 "{n} file could not be decrypted:" = ["Impossibile decifrare {n} file:", "Impossibile decifrare {n} file:"]
-# navigator/widgets/manager/manager/encoding.py:352
+# navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Divisione di {name}"
-# navigator/widgets/manager/manager/encoding.py:442
+# navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Scrivere i loro file di checksum come root?"
-# navigator/widgets/manager/manager/encoding.py:667
+# navigator/widgets/manager/manager/encoding.py:723
 "Passphrase" = "Passphrase"
-# navigator/widgets/manager/manager/encoding.py:808
+# navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "la codifica non può scrivere un carattere in {place}"
-# navigator/widgets/manager/manager/encoding.py:337
+# navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Unione di {name}"
-# navigator/widgets/manager/manager/encoding.py:639, navigator/widgets/manager/manager/manager.py:527
+# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
 "No encrypted file is tagged or at the cursor" = "Nessun file cifrato marcato o al cursore"
-# navigator/widgets/manager/manager/erasing.py:113
-"OK to move {n} file to the Trash?" = ["Spostare davvero {n} file nel Cestino?", "Spostare davvero {n} file nel Cestino?"]
 # navigator/widgets/manager/manager/erasing.py:115
+"OK to move {n} file to the Trash?" = ["Spostare davvero {n} file nel Cestino?", "Spostare davvero {n} file nel Cestino?"]
+# navigator/widgets/manager/manager/erasing.py:117
 "OK to delete {n} file?" = ["Eliminare davvero {n} file?", "Eliminare davvero {n} file?"]
-# navigator/widgets/manager/manager/helpers.py:97
+# navigator/widgets/manager/manager/helpers.py:115
 "Copy {n} file to {target}" = ["Copia {n} file in {target}", "Copia {n} file in {target}"]
-# navigator/widgets/manager/manager/helpers.py:238
+# navigator/widgets/manager/manager/helpers.py:256
 "Only on the local disk" = "Solo sul disco locale"
 # navigator/widgets/manager/manager/helpers.py:38
 "T~y~pe" = "~T~ipo"
-# navigator/widgets/manager/manager/helpers.py:94
+# navigator/widgets/manager/manager/helpers.py:112
 "Erase {n} file" = ["Elimina {n} file", "Elimina {n} file"]
-# navigator/widgets/manager/manager/helpers.py:96
+# navigator/widgets/manager/manager/helpers.py:114
 "Move {n} file to {target}" = ["Sposta {n} file in {target}", "Sposta {n} file in {target}"]
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
 "Simple" = "Semplice"
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29
 "Detailed" = "Dettagliato"
-# navigator/widgets/manager/manager/helpers.py:237
+# navigator/widgets/manager/manager/helpers.py:255
 "Not as root: the command runs as you" = "Non come root: il comando gira col tuo utente"
-# navigator/widgets/manager/manager/helpers.py:274
+# navigator/widgets/manager/manager/helpers.py:292
 "~L~ink" = "~C~ollegamento"
-# navigator/widgets/manager/manager/helpers.py:320
+# navigator/widgets/manager/manager/helpers.py:347
 "Needs the desktop's gio or KDE's kioclient command" = "Richiede il comando gio del desktop o kioclient di KDE"
-# navigator/widgets/manager/manager/helpers.py:138
+# navigator/widgets/manager/manager/helpers.py:156
 "Hidden files are not shown" = "I file nascosti non sono mostrati"
-# navigator/widgets/manager/manager/helpers.py:140
+# navigator/widgets/manager/manager/helpers.py:158
 "The directories below are shown the same way" = "Le directory sottostanti sono mostrate allo stesso modo"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~R~emove this folder" = "~R~imuovi questa cartella"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~A~dd this folder" = "~A~ggiungi questa cartella"
-# navigator/widgets/manager/manager/helpers.py:91
+# navigator/widgets/manager/manager/helpers.py:109
 "Copy {name} to {target}" = "Copia {name} in {target}"
-# navigator/widgets/manager/manager/helpers.py:117
+# navigator/widgets/manager/manager/helpers.py:135
 "Erasing the file" = "Eliminazione del file"
-# navigator/widgets/manager/manager/helpers.py:118
+# navigator/widgets/manager/manager/helpers.py:136
 "Erasing the directory" = "Eliminazione della directory"
-# navigator/widgets/manager/manager/helpers.py:119
+# navigator/widgets/manager/manager/helpers.py:137
 "Moving to the Trash" = "Spostamento nel Cestino"
-# navigator/widgets/manager/manager/helpers.py:120
+# navigator/widgets/manager/manager/helpers.py:138
 "Changing attributes of" = "Modifica attributi di"
-# navigator/widgets/manager/manager/helpers.py:134
+# navigator/widgets/manager/manager/helpers.py:152
 "View mode: {mode}" = "Modo vista: {mode}"
-# navigator/widgets/manager/manager/helpers.py:186
+# navigator/widgets/manager/manager/helpers.py:204
 "Mounted now, not a bookmark" = "Montato ora, non è un segnalibro"
-# navigator/widgets/manager/manager/helpers.py:188
+# navigator/widgets/manager/manager/helpers.py:206
 "Not there now" = "Ora non presente"
-# navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/manager/manager/helpers.py:308
 "Not connected" = "Non connesso"
-# navigator/widgets/manager/manager/helpers.py:88
+# navigator/widgets/manager/manager/helpers.py:106
 "Erase {name}" = "Elimina {name}"
-# navigator/widgets/manager/manager/helpers.py:90
+# navigator/widgets/manager/manager/helpers.py:108
 "Move {name} to {target}" = "Sposta {name} in {target}"
-# navigator/widgets/manager/manager/helpers.py:131
+# navigator/widgets/manager/manager/helpers.py:149
 "Sorted by {mode}, reversed" = "Ordinato per {mode}, inverso"
-# navigator/widgets/manager/manager/helpers.py:132
+# navigator/widgets/manager/manager/helpers.py:150
 "Sorted by {mode}" = "Ordinato per {mode}"
-# navigator/widgets/manager/manager/helpers.py:136, navigator/widgets/manager/panel/modes.py:222
+# navigator/widgets/manager/manager/helpers.py:154, navigator/widgets/manager/panel/modes.py:223
 "Only files matching {mask} are shown" = "Sono mostrati solo i file che corrispondono a {mask}"
-# navigator/widgets/manager/manager/helpers.py:325
+# navigator/widgets/manager/manager/helpers.py:352
 "~E~dit links..." = "~M~odifica collegamenti..."
-# navigator/widgets/manager/manager/helpers.py:311
+# navigator/widgets/manager/manager/helpers.py:329, navigator/widgets/manager/manager/helpers.py:338
 "Install {extra}" = "Installa {extra}"
-# navigator/widgets/manager/manager/links.py:190
+# navigator/widgets/manager/manager/links.py:201
 "Find hard links" = "Trova collegamenti fisici"
-# navigator/widgets/manager/manager/links.py:321
+# navigator/widgets/manager/manager/links.py:332
 "{n} link was left as it was:" = ["{n} collegamento lasciato com'era:", "{n} collegamenti lasciati com'erano:"]
-# navigator/widgets/manager/manager/links.py:203, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
+# navigator/widgets/manager/manager/links.py:214, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
 "Cancel search?" = "Annullare la ricerca?"
-# navigator/widgets/manager/manager/links.py:216, navigator/widgets/manager/manager/links.py:222
+# navigator/widgets/manager/manager/links.py:227, navigator/widgets/manager/manager/links.py:233
 "Links: {name}" = "Collegamenti: {name}"
-# navigator/widgets/manager/manager/links.py:221
+# navigator/widgets/manager/manager/links.py:232
 "{found} of {count} names found" = "Trovati {found} nomi su {count}"
-# navigator/widgets/manager/manager/links.py:307
+# navigator/widgets/manager/manager/links.py:318
 "a link on the way would lead elsewhere" = "un collegamento lungo il percorso porterebbe altrove"
 # navigator/widgets/manager/manager/listings.py:113
 "Panelize" = "Nel pannello"
@@ -5055,7 +5085,7 @@ flag = "IT"
 "Only in a file panel, not beside it" = "Solo in un pannello file, non accanto"
 # navigator/widgets/manager/manager/manager.py:484
 "No files are tagged, and the cursor is on none" = "Nessun file marcato, e il cursore non è su un file"
-# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:398
+# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:416
 "The command line holds text: the key edits it" = "La riga di comando contiene testo: il tasto la modifica"
 # navigator/widgets/manager/manager/manager.py:486
 "This drive cannot be written to" = "Su questa unità non si può scrivere"
@@ -5081,7 +5111,7 @@ flag = "IT"
 "fzf is not installed, or the shell is not bash or zsh" = "fzf non è installato, o la shell non è bash o zsh"
 # navigator/widgets/manager/manager/manager.py:513, navigator/widgets/manager/manager/manager.py:713, navigator/widgets/manager/manager/manager.py:740
 "The cursor is not on a file" = "Il cursore non è su un file"
-# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:381
+# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:399
 "Neither GIO nor KIO is installed" = "Non è installato né GIO né KIO"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Nessun desktop grafico su cui aprirlo"
@@ -5117,7 +5147,7 @@ flag = "IT"
 "The file clipboard is empty" = "Gli appunti dei file sono vuoti"
 # navigator/widgets/manager/manager/manager.py:669
 "File Manager Setup's Del erases is off" = "In Impostazioni file manager, DEL elimina è spento"
-# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:339
+# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:349
 "The cursor is on no file" = "Il cursore non è su nessun file"
 # navigator/widgets/manager/manager/manager.py:688
 "Not inside an archive" = "Non dentro un archivio"
@@ -5139,15 +5169,15 @@ flag = "IT"
 "Remembered directories" = "Directory memorizzate"
 # navigator/widgets/manager/manager/navigation.py:220
 "~C~lose tree" = "~C~hiudi albero"
-# navigator/widgets/manager/manager/navigation.py:354
+# navigator/widgets/manager/manager/navigation.py:362
 "Bookmarks" = "Segnalibri"
 # navigator/widgets/manager/manager/navigation.py:131
 "Store this directory\nas bookmark {slot}?" = "Memorizzare questa directory\ncome segnalibro {slot}?"
-# navigator/widgets/manager/manager/navigation.py:339
+# navigator/widgets/manager/manager/navigation.py:340
 "A place inside an archive cannot be bookmarked" = "Un luogo dentro un archivio non può diventare segnalibro"
 # navigator/widgets/manager/manager/navigation.py:178
 "and below" = "e sotto"
-# navigator/widgets/manager/manager/navigation.py:357
+# navigator/widgets/manager/manager/navigation.py:365
 "Label" = "Etichetta"
 # navigator/widgets/manager/manager/navigation.py:186
 "Forget" = "Dimentica"
@@ -5157,41 +5187,41 @@ flag = "IT"
 "No directory has settings of its own" = "Nessuna directory ha impostazioni proprie"
 # navigator/widgets/manager/manager/navigation.py:77
 "Directory {place} is not there" = "La directory {place} non esiste"
-# navigator/widgets/manager/manager/opening.py:448
+# navigator/widgets/manager/manager/opening.py:469
 "~I~nternal editor" = "Editor ~i~nterno"
-# navigator/widgets/manager/manager/opening.py:543, navigator/widgets/manager/manager/opening.py:592
+# navigator/widgets/manager/manager/opening.py:564, navigator/widgets/manager/manager/opening.py:613
 "No such directory" = "Directory inesistente"
-# navigator/widgets/manager/manager/opening.py:606
+# navigator/widgets/manager/manager/opening.py:627
 "$EDITOR edits a file on another drive only once it is there" = "$EDITOR modifica un file su un'altra unità solo quando c'è già"
-# navigator/widgets/manager/manager/opening.py:450
+# navigator/widgets/manager/manager/opening.py:471
 "Choose editor" = "Scegli editor"
-# navigator/widgets/manager/manager/opening.py:74
+# navigator/widgets/manager/manager/opening.py:76
 "Reading file attributes" = "Lettura attributi file"
-# navigator/widgets/manager/manager/opening.py:349, navigator/widgets/manager/manager/opening.py:279, navigator/widgets/manager/manager/opening.py:297 ...
+# navigator/widgets/manager/manager/opening.py:370, navigator/widgets/manager/manager/opening.py:300, navigator/widgets/manager/manager/opening.py:318 ...
 "Cannot view file" = "Impossibile visualizzare il file"
-# navigator/widgets/manager/manager/opening.py:298, navigator/widgets/manager/manager/opening.py:273, navigator/widgets/manager/manager/opening.py:312
+# navigator/widgets/manager/manager/opening.py:319, navigator/widgets/manager/manager/opening.py:294, navigator/widgets/manager/manager/opening.py:333
 "{name}: not a dBase or SQLite file" = "{name}: non è un file dBase o SQLite"
 # navigator/widgets/manager/manager/panel_options.py:97
 "Branch: {path}" = "Ramo: {path}"
-# navigator/widgets/manager/manager/renaming.py:248
+# navigator/widgets/manager/manager/renaming.py:269, navigator/widgets/manager/manager/renaming.py:240, navigator/widgets/manager/manager/renaming.py:104
 "Rename" = "Rinomina"
-# navigator/widgets/manager/manager/renaming.py:100
+# navigator/widgets/manager/manager/renaming.py:112
 "a name cannot hold a /" = "un nome non può contenere /"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "Trascina per ridimensionare i pannelli"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "File manager {left},{right}"
-# navigator/widgets/manager/manager/undo_trash.py:300
+# navigator/widgets/manager/manager/undo_trash.py:348
 "Do you wish to empty the Trash?\n{n} item will be erased for good." = ["Svuotare il Cestino?\n{n} elemento sarà eliminato per sempre.", "Svuotare il Cestino?\n{n} elementi saranno eliminati per sempre."]
-# navigator/widgets/manager/manager/undo_trash.py:133
+# navigator/widgets/manager/manager/undo_trash.py:161
 "{n} entry changed since the copy, kept:" = ["{n} elemento cambiato dopo la copia, conservato:", "{n} elementi cambiati dopo la copia, conservati:"]
-# navigator/widgets/manager/manager/undo_trash.py:217
+# navigator/widgets/manager/manager/undo_trash.py:250
 "{name} is not empty any more" = "{name} non è più vuota"
-# navigator/widgets/manager/manager/undo_trash.py:219
+# navigator/widgets/manager/manager/undo_trash.py:252
 "Cannot remove directory {name}: {error}" = "Impossibile rimuovere la directory {name}: {error}"
-# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:651
+# navigator/widgets/manager/manager/undo_trash.py:346, navigator/widgets/manager/manager/undo_trash.py:350, navigator/widgets/shell/commands.py:651
 "Empty Trash" = "Svuota Cestino"
-# navigator/widgets/manager/manager/undo_trash.py:298
+# navigator/widgets/manager/manager/undo_trash.py:346
 "The Trash is empty" = "Il Cestino è vuoto"
 # navigator/widgets/manager/panel/drag.py:80
 "{n} selected file" = ["{n} file selezionato", "{n} file selezionati"]
@@ -5201,7 +5231,7 @@ flag = "IT"
 "No files selected" = "Nessun file selezionato"
 # navigator/widgets/manager/panel/info_lines.py:59
 "~{n:,}({packed:,})~ byte" = ["~{n:,}({packed:,})~ byte", "~{n:,}({packed:,})~ byte"]
-# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1173
+# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1211
 "~{n:,}~ free byte on ~{mount}" = ["~{n:,}~ byte liberi su ~{mount}", "~{n:,}~ byte liberi su ~{mount}"]
 # navigator/widgets/manager/panel/info_lines.py:137
 "~Packed:~ {packed} ~Ratio:~ {ratio}" = "~Compresso:~ {packed} ~Rapporto:~ {ratio}"
@@ -5211,37 +5241,37 @@ flag = "IT"
 "an unknown place" = "un luogo sconosciuto"
 # navigator/widgets/manager/panel/info_lines.py:157, navigator/widgets/manager/panel/info_lines.py:226
 "From {path}, deleted {when}" = "Da {path}, eliminato {when}"
-# navigator/widgets/manager/panel/modes.py:213
+# navigator/widgets/manager/panel/modes.py:214
 "A read-only file system: nothing here can be changed" = "File system di sola lettura: qui non si può modificare nulla"
-# navigator/widgets/manager/panel/modes.py:284
-"The file's name" = "Il nome del file"
-# navigator/widgets/manager/panel/modes.py:285
-"The file's size" = "La dimensione del file"
-# navigator/widgets/manager/panel/modes.py:286
-"The size packed in the archive" = "La dimensione compressa nell'archivio"
-# navigator/widgets/manager/panel/modes.py:287
-"The packed size as a percentage of the original" = "La dimensione compressa in percentuale dell'originale"
 # navigator/widgets/manager/panel/modes.py:288
-"Permissions: the owner's, the group's and others'" = "Permessi: del proprietario, del gruppo e degli altri"
+"The file's name" = "Il nome del file"
 # navigator/widgets/manager/panel/modes.py:289
-"How many names the file has: its hard links" = "Quanti nomi ha il file: i suoi collegamenti fisici"
+"The file's size" = "La dimensione del file"
 # navigator/widgets/manager/panel/modes.py:290
-"The owner and group" = "Il proprietario e il gruppo"
+"The size packed in the archive" = "La dimensione compressa nell'archivio"
 # navigator/widgets/manager/panel/modes.py:291
+"The packed size as a percentage of the original" = "La dimensione compressa in percentuale dell'originale"
+# navigator/widgets/manager/panel/modes.py:292
+"Permissions: the owner's, the group's and others'" = "Permessi: del proprietario, del gruppo e degli altri"
+# navigator/widgets/manager/panel/modes.py:293
+"How many names the file has: its hard links" = "Quanti nomi ha il file: i suoi collegamenti fisici"
+# navigator/widgets/manager/panel/modes.py:294
+"The owner and group" = "Il proprietario e il gruppo"
+# navigator/widgets/manager/panel/modes.py:295
 "When the file was last modified" = "Quando il file è stato modificato l'ultima volta"
-# navigator/widgets/manager/panel/modes.py:216
+# navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "Questa directory ha ordinamento, vista e maschera file propri"
-# navigator/widgets/manager/panel/modes.py:233
+# navigator/widgets/manager/panel/modes.py:234
 "{n} commit ahead of its upstream" = ["{n} commit avanti rispetto all'upstream", "{n} commit avanti rispetto all'upstream"]
-# navigator/widgets/manager/panel/modes.py:235
+# navigator/widgets/manager/panel/modes.py:236
 "{n} commit behind its upstream" = ["{n} commit indietro rispetto all'upstream", "{n} commit indietro rispetto all'upstream"]
-# navigator/widgets/manager/panel/modes.py:174
+# navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "Un clic ordina per {order}"
-# navigator/widgets/manager/panel/modes.py:218
+# navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "Mostrata con le impostazioni memorizzate per {path} e sotto"
-# navigator/widgets/manager/panel/modes.py:229
+# navigator/widgets/manager/panel/modes.py:230
 "Git work tree, HEAD detached at {commit}" = "Albero di lavoro Git, HEAD staccato su {commit}"
-# navigator/widgets/manager/panel/modes.py:231
+# navigator/widgets/manager/panel/modes.py:232
 "Git work tree, on {branch}" = "Albero di lavoro Git, su {branch}"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "Incolla dagli appun~t~i"
@@ -5289,21 +5319,21 @@ flag = "IT"
 "View mode: simple, detailed or list" = "Modo vista: semplice, dettagliato o elenco"
 # navigator/widgets/manager/panel/option_items.py:57
 "Sort order" = "Ordinamento"
-# navigator/widgets/manager/panel/painting.py:192
+# navigator/widgets/manager/panel/painting.py:215
 "R/O" = "S/L"
-# navigator/widgets/manager/panel/painting.py:466
+# navigator/widgets/manager/panel/painting.py:503
 "Reading directory..." = "Lettura directory..."
-# navigator/widgets/manager/panel/painting.py:497, navigator/lib/drives/base.py
+# navigator/widgets/manager/panel/painting.py:537, navigator/lib/drives/base.py
 "Packed" = "Compr."
-# navigator/widgets/manager/panel/painting.py:498
+# navigator/widgets/manager/panel/painting.py:538
 "%" = "%"
-# navigator/widgets/manager/panel/panel.py:1154
+# navigator/widgets/manager/panel/panel.py:1192
 "Clipboard: ~{n}~ file to move" = ["Appunti: ~{n}~ file da spostare", "Appunti: ~{n}~ file da spostare"]
-# navigator/widgets/manager/panel/panel.py:1156
+# navigator/widgets/manager/panel/panel.py:1194
 "Clipboard: ~{n}~ file to copy" = ["Appunti: ~{n}~ file da copiare", "Appunti: ~{n}~ file da copiare"]
-# navigator/widgets/manager/panel/panel.py:1164
+# navigator/widgets/manager/panel/panel.py:1202
 "Total: ~{n:,}~ file with {total}" = ["Totale: ~{n:,}~ file con {total}", "Totale: ~{n:,}~ file con {total}"]
-# navigator/widgets/manager/panel/panel.py:1175
+# navigator/widgets/manager/panel/panel.py:1213
 "~{size}~ free on ~{mount}" = "~{size}~ liberi su ~{mount}"
 # navigator/widgets/manager/panel/quick_search.py:106
 "Search:" = "Cerca:"
@@ -5441,6 +5471,38 @@ flag = "IT"
 "Cannot make {path}: {error}" = "Impossibile creare {path}: {error}"
 # navigator/widgets/setup/key_bindings_dialog/key_bindings_dialog.py:160
 "{key} is the global key for {command}, which is\nlooked at first. Bind it here anyway?" = "{key} è il tasto globale per {command}, che è\nvalutato per primo. Assegnarlo qui comunque?"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:59, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:75
+"No plugins" = "Nessun plugin"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:76
+"No release of it is for this Navigator, Python or machine." = "Nessuna versione è adatta a questo Navigator, a questo Python o a questa macchina."
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:52
+"(installed: {version})" = "(installato: {version})"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:34
+"Removed after a restart" = "Rimosso al riavvio"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:36
+"Off after a restart" = "Disabilitato al riavvio"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:38
+"On after a restart" = "Abilitato al riavvio"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:46
+"Not for this Navigator" = "Per un altro Navigator"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:169
+"{source} comes from no plugin index, and a plugin runs with your rights. Install it?" = "{source} non proviene da alcun indice dei plugin, e un plugin viene eseguito con i tuoi diritti. Installarlo?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:77
+"Changes take effect when Navigator restarts." = "Le modifiche avranno effetto al riavvio di Navigator."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:40
+"{version} after a restart" = "{version} al riavvio"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:183
+"Reading the plugin index" = "Lettura dell'indice dei plugin"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:162, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:170
+"Install plugin" = "Installa plugin"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:163
+"~W~heel, zip or https:// address" = "~W~heel, zip o indirizzo https://"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:198
+"Installing {name}" = "Installazione di {name}"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:149
+"Also remove its settings, tables and files?" = "Rimuovere anche le sue impostazioni, tabelle e file?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:145
+"Remove {name}?" = "Rimuovere {name}?"
 # navigator/widgets/setup/savers_page/savers_page.py:33
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "I salvaschermi che si alternano quando lo schermo riposa; Rimuovi toglie quello al cursore"
 # navigator/widgets/setup/savers_page/savers_page.py:34
@@ -5497,7 +5559,7 @@ flag = "IT"
 "Open project" = "Apri progetto"
 # navigator/widgets/shell/commands.py:168
 "Open recent project" = "Apri progetto recente"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:477, navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
 "Projects" = "Progetti"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Monta"
@@ -5549,65 +5611,65 @@ flag = "IT"
 "Screen Rest" = "Riposo"
 # navigator/widgets/shell/commands.py:784
 "System Setup" = "Impostazioni sistema"
-# navigator/widgets/shell/commands.py:825
+# navigator/widgets/shell/commands.py:833
 "File Manager Setup" = "Impostazioni file manager"
-# navigator/widgets/shell/commands.py:831
+# navigator/widgets/shell/commands.py:839
 "Information Panel" = "Pannello informazioni"
-# navigator/widgets/shell/commands.py:837
+# navigator/widgets/shell/commands.py:845
 "Column Defaults" = "Colonne predefinite"
-# navigator/widgets/shell/commands.py:843
+# navigator/widgets/shell/commands.py:851
 "Highlight Groups" = "Gruppi evidenz."
-# navigator/widgets/shell/commands.py:849
+# navigator/widgets/shell/commands.py:857
 "Quick Run File" = "File esecuzione rapida"
-# navigator/widgets/shell/commands.py:855
+# navigator/widgets/shell/commands.py:863
 "Extension File" = "File estensioni"
-# navigator/widgets/shell/commands.py:861
-"Highlight File" = "File evidenziazione"
 # navigator/widgets/shell/commands.py:869
-"Language Servers File" = "File language server"
+"Highlight File" = "File evidenziazione"
 # navigator/widgets/shell/commands.py:877
+"Language Servers File" = "File language server"
+# navigator/widgets/shell/commands.py:885
 "Macro File" = "File macro"
-# navigator/widgets/shell/commands.py:883
+# navigator/widgets/shell/commands.py:891
 "Viewers" = "Visori"
-# navigator/widgets/shell/commands.py:889
+# navigator/widgets/shell/commands.py:897
 "Editors" = "Editor"
-# navigator/widgets/shell/commands.py:907
+# navigator/widgets/shell/commands.py:915
 "Panel Defaults" = "Pannelli predefiniti"
-# navigator/widgets/shell/commands.py:917
+# navigator/widgets/shell/commands.py:925
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:929
-"Term" = "Term"
 # navigator/widgets/shell/commands.py:937
+"Term" = "Term"
+# navigator/widgets/shell/commands.py:945
 "Docker shell" = "Shell Docker"
-# navigator/widgets/shell/commands.py:944
-"Podman shell" = "Shell Podman"
 # navigator/widgets/shell/commands.py:952
+"Podman shell" = "Shell Podman"
+# navigator/widgets/shell/commands.py:960
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:961
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:968
-"Podman" = "Podman"
-# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
-"Android" = "Android"
 # navigator/widgets/shell/commands.py:987
+"Docker" = "Docker"
+# navigator/widgets/shell/commands.py:994
+"Podman" = "Podman"
+# navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
+"Android" = "Android"
+# navigator/widgets/shell/commands.py:1013
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:996
+# navigator/widgets/shell/commands.py:1022
 "Discon" = "Discon"
-# navigator/widgets/shell/commands.py:1005
+# navigator/widgets/shell/commands.py:1031
 "Unroot" = "No root"
-# navigator/widgets/shell/commands.py:1014
+# navigator/widgets/shell/commands.py:1040
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1029
+# navigator/widgets/shell/commands.py:1055
 "Comms" = "Comun."
-# navigator/widgets/shell/commands.py:1037
+# navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1046
+# navigator/widgets/shell/commands.py:1072
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1058
+# navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1066
+# navigator/widgets/shell/commands.py:1092
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1077
+# navigator/widgets/shell/commands.py:1103
 "Backgr" = "Backgr"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Shell root: i comandi girano come root finché l'accesso root non è chiuso"
@@ -5695,7 +5757,7 @@ flag = "IT"
 "It closes after {n} idle minute" = ["Si chiude dopo {n} minuto di inattività", "Si chiude dopo {n} minuti di inattività"]
 # navigator/widgets/shell/root_mark.py:60
 "Click, or {menu}, to close it now" = "Clic, o {menu}, per chiuderlo ora"
-# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:544
+# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "Chiudi accesso ~r~oot"
 # navigator/widgets/shell/service_list/service_list.py:46
 "Unit" = "Unità"
@@ -5775,111 +5837,109 @@ flag = "IT"
 "Not a palette:\n{error}" = "Non è una tavolozza:\n{error}"
 # navigator/widgets/shell/shell/console_keys.py:75
 "Use arrows to move area\nUse Shift-Arrows to change area size\n\nAfter selecting press Enter to place\narea image into the clipboard" = "Le frecce spostano l'area\nShift-frecce ne cambiano la dimensione\n\nDopo la selezione premi Enter per mettere\nl'immagine dell'area negli appunti"
-# navigator/widgets/shell/shell/links.py:471, navigator/widgets/shell/shell/links.py:464
+# navigator/widgets/shell/shell/links.py:485, navigator/widgets/shell/shell/links.py:478
 "Disconnect" = "Disconnetti"
-# navigator/widgets/shell/shell/links.py:545
+# navigator/widgets/shell/shell/links.py:559
 "End root access now; the console goes back to your own shell" = "Termina ora l'accesso root; la console torna alla tua shell"
-# navigator/widgets/shell/shell/links.py:227, navigator/widgets/shell/shell/links.py:509
-"{protocol} link" = "Collegamento {protocol}"
-# navigator/widgets/shell/shell/links.py:462
+# navigator/widgets/shell/shell/links.py:476
 "Close the {protocol} connection to {host}?" = "Chiudere la connessione {protocol} con {host}?"
-# navigator/widgets/shell/shell/links.py:504
+# navigator/widgets/shell/shell/links.py:518
 "Remote drive {name} is not accessible: {reason}" = "L'unità remota {name} non è accessibile: {reason}"
-# navigator/widgets/shell/shell/links.py:260
+# navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "La password non è stata salvata nel portachiavi: {reason}"
-# navigator/widgets/shell/shell/links.py:281
+# navigator/widgets/shell/shell/links.py:295
 "Wrong password for rclone's configuration. Try again:" = "Password errata per la configurazione di rclone. Riprova:"
-# navigator/widgets/shell/shell/links.py:282
+# navigator/widgets/shell/shell/links.py:296
 "Password for rclone's configuration:" = "Password della configurazione di rclone:"
-# navigator/widgets/shell/shell/links.py:293
+# navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "Passphrase errata per {key}. Riprova:"
-# navigator/widgets/shell/shell/links.py:294
+# navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "Passphrase per {key}:"
-# navigator/widgets/shell/shell/links.py:276
+# navigator/widgets/shell/shell/links.py:290
 "Wrong secret key for {who}. Try again:" = "Chiave segreta errata per {who}. Riprova:"
-# navigator/widgets/shell/shell/links.py:277
+# navigator/widgets/shell/shell/links.py:291
 "Secret key for {who}:" = "Chiave segreta per {who}:"
-# navigator/widgets/shell/shell/links.py:252
+# navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "Connessione a {host} via {protocol}"
-# navigator/widgets/shell/shell/links.py:284
+# navigator/widgets/shell/shell/links.py:298
 "Wrong {protocol} password for {who}. Try again:" = "Password {protocol} errata per {who}. Riprova:"
-# navigator/widgets/shell/shell/links.py:285
+# navigator/widgets/shell/shell/links.py:299
 "{protocol} password for {who}:" = "Password {protocol} per {who}:"
-# navigator/widgets/shell/shell/links.py:577
+# navigator/widgets/shell/shell/links.py:591
 "The console could not be made root's: {reason}" = "Impossibile rendere la console di root: {reason}"
 # navigator/widgets/shell/shell/running.py:237
 "Elapsed time: {time}" = "Tempo trascorso: {time}"
 # navigator/widgets/shell/shell/running.py:197
 "No file manager is open to panelize into" = "Nessun file manager aperto in cui mostrare l'output"
-# navigator/widgets/shell/shell/shell.py:309
+# navigator/widgets/shell/shell/shell.py:319
 "Interface Setup hides the command line" = "Le impostazioni dell'interfaccia nascondono la riga di comando"
-# navigator/widgets/shell/shell/shell.py:310
+# navigator/widgets/shell/shell/shell.py:320
 "No file panels are open" = "Nessun pannello file aperto"
-# navigator/widgets/shell/shell/shell.py:348
+# navigator/widgets/shell/shell/shell.py:358
 "No connection is open" = "Nessuna connessione aperta"
-# navigator/widgets/shell/shell/shell.py:363
+# navigator/widgets/shell/shell/shell.py:381
 "No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "Nessuna via per root: in Impostazioni sistema l'accesso root è Non offrire, o mancano sudo e pkexec"
-# navigator/widgets/shell/shell/shell.py:413
+# navigator/widgets/shell/shell/shell.py:431
 "A command is still running" = "Un comando è ancora in esecuzione"
-# navigator/widgets/shell/shell/shell.py:308
+# navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Solo un editor ha viste"
-# navigator/widgets/shell/shell/shell.py:314
+# navigator/widgets/shell/shell/shell.py:324
 "There is no /proc to read processes from" = "Manca /proc da cui leggere i processi"
-# navigator/widgets/shell/shell/shell.py:322
+# navigator/widgets/shell/shell/shell.py:332
 "There is no /proc/stat to read the processors from" = "Manca /proc/stat da cui leggere i processori"
-# navigator/widgets/shell/shell/shell.py:357
+# navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Nessun accesso root aperto"
-# navigator/widgets/shell/shell/shell.py:362
+# navigator/widgets/shell/shell/shell.py:380
 "Navigator runs as root already" = "Navigator gira già come root"
-# navigator/widgets/shell/shell/shell.py:367
+# navigator/widgets/shell/shell/shell.py:385
 "Nothing is running in the background" = "Nulla è in esecuzione in background"
-# navigator/widgets/shell/shell/shell.py:387
+# navigator/widgets/shell/shell/shell.py:405
 "Only in a file panel or the console" = "Solo in un pannello file o nella console"
-# navigator/widgets/shell/shell/shell.py:395
+# navigator/widgets/shell/shell/shell.py:413
 "File Manager Setup's Space toggles is off" = "In Impostazioni file manager, SPAZIO alterna è spento"
-# navigator/widgets/shell/shell/shell.py:408
+# navigator/widgets/shell/shell/shell.py:426
 "The command line is empty" = "La riga di comando è vuota"
-# navigator/widgets/shell/shell/shell.py:412
+# navigator/widgets/shell/shell/shell.py:430
 "File Manager Setup's Use arrows is off" = "In Impostazioni file manager, Usa tasti ←/→ è spento"
-# navigator/widgets/shell/shell/shell.py:354
+# navigator/widgets/shell/shell/shell.py:372
 "The {command} command is not installed" = "Il comando {command} non è installato"
-# navigator/widgets/shell/shell/shell.py:419
+# navigator/widgets/shell/shell/shell.py:437
 "The shell cannot complete" = "La shell non può completare"
-# navigator/widgets/shell/shell/shell.py:197
+# navigator/widgets/shell/shell/shell.py:199
 "No desktop has been saved" = "Nessun desktop è stato salvato"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "User menu (global)" = "Menu utente (globale)"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "Local menu" = "Menu locale"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "User menu (local)" = "Menu utente (locale)"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "Global menu" = "Menu globale"
 # navigator/widgets/shell/shell/user_menu.py:111
 "Cannot edit {path}: {error}" = "Impossibile modificare {path}: {error}"
 # navigator/widgets/shell/shell/user_menu.py:138
 "File {name} not found" = "File {name} non trovato"
-# navigator/widgets/shell/shell/user_menu.py:293
+# navigator/widgets/shell/shell/user_menu.py:295
 "Cannot write the menu's script: {error}" = "Impossibile scrivere lo script del menu: {error}"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File View History" = "Cronologia file visti"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File Edit History" = "Cronologia file modificati"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track viewing history" = "Cronologia file visti"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Cronologia file modificati"
-# navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/shell/utilities.py:502
 "No project has been opened yet" = "Nessun progetto è stato ancora aperto"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Visualizza file"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "Edit file" = "Modifica file"
-# navigator/widgets/shell/shell/utilities.py:415
+# navigator/widgets/shell/shell/utilities.py:443
 "Set the interface option\n\"{option}\" ON first" = "Attiva prima l'opzione dell'interfaccia\n\"{option}\""
-# navigator/widgets/shell/shell/utilities.py:282
+# navigator/widgets/shell/shell/utilities.py:308
 "Cannot save the key bindings: {error}" = "Impossibile salvare l'assegnazione tasti: {error}"
-# navigator/widgets/shell/shell/utilities.py:387
+# navigator/widgets/shell/shell/utilities.py:415
 "Cannot save the settings: {error}" = "Impossibile salvare le impostazioni: {error}"
 # navigator/widgets/shell/terminal_window/terminal_window.py:30
 "exit status {status}" = "stato di uscita {status}"
@@ -6137,21 +6197,21 @@ flag = "IT"
 "{shown} of {lines} lines" = "{shown} di {lines} righe"
 # navigator/widgets/viewer/file_viewer/file_viewer.py:239
 "Lines: {pattern}" = "Righe: {pattern}"
-# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:438
 "No lines match" = "Nessuna riga corrisponde"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"Markdown" = "Markdown"
-# navigator/widgets/viewer/file_viewer/markup_view.py:98
+# navigator/widgets/viewer/file_viewer/markup_view.py:100
 "Not a markup file, or too big to render" = "Non è un file di markup, o è troppo grande da rendere"
-# navigator/widgets/viewer/file_viewer/markup_view.py:66, navigator/widgets/viewer/file_viewer/markup_view.py:228, navigator/lib/drives/base.py
+# navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "Immagine"
-# navigator/widgets/viewer/file_viewer/markup_view.py:72
+# navigator/widgets/viewer/file_viewer/markup_view.py:73
 "reST" = "reST"
-# navigator/widgets/viewer/file_viewer/markup_view.py:94
-"This terminal draws no pictures" = "Questo terminale non disegna immagini"
+# navigator/widgets/viewer/file_viewer/markup_view.py:75
+"Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
+"This terminal draws no pictures" = "Questo terminale non disegna immagini"
+# navigator/widgets/viewer/file_viewer/markup_view.py:98
 "Too big to show as a picture" = "Troppo grande da mostrare come immagine"
-# navigator/widgets/viewer/file_viewer/markup_view.py:227
+# navigator/widgets/viewer/file_viewer/markup_view.py:229
 "{format} {width}×{height}" = "{format} {width}×{height}"
 # navigator/widgets/viewer/file_viewer/painting.py:311, navigator/widgets/viewer/file_viewer/painting.py:300
 "Reading..." = "Lettura..."
@@ -6161,33 +6221,33 @@ flag = "IT"
 "Byte {hex}, decimal {decimal}, octal {octal}, binary {binary}" = "Byte {hex}, decimale {decimal}, ottale {octal}, binario {binary}"
 # navigator/widgets/viewer/file_viewer/painting.py:278
 "Character {char}" = "Carattere {char}"
-# navigator/widgets/viewer/file_window/file_window.py:598, navigator/widgets/viewer/viewer_host.py:296
+# navigator/widgets/viewer/file_window/file_window.py:606, navigator/widgets/viewer/viewer_host.py:305
 "Only in the text view" = "Solo nella vista testo"
-# navigator/widgets/viewer/file_window/file_window.py:326
+# navigator/widgets/viewer/file_window/file_window.py:334
 "This file has no size to follow" = "Questo file non ha una dimensione da seguire"
-# navigator/widgets/viewer/file_window/file_window.py:328
+# navigator/widgets/viewer/file_window/file_window.py:336
 "Not for a copy fetched from elsewhere" = "Non per una copia presa altrove"
-# navigator/widgets/viewer/file_window/file_window.py:330
+# navigator/widgets/viewer/file_window/file_window.py:338
 "Not while bytes typed over are not stored" = "Non finché i byte modificati non sono registrati"
-# navigator/widgets/viewer/file_window/file_window.py:332, navigator/widgets/viewer/file_window/file_window.py:622, navigator/widgets/viewer/file_window/file_window.py:617 ...
+# navigator/widgets/viewer/file_window/file_window.py:340, navigator/widgets/viewer/file_window/file_window.py:630, navigator/widgets/viewer/file_window/file_window.py:625 ...
 "Not while the markup is rendered" = "Non mentre il markup è reso"
-# navigator/widgets/viewer/file_window/file_window.py:600, navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/viewer_host.py:300
+# navigator/widgets/viewer/file_window/file_window.py:608, navigator/widgets/viewer/file_window/file_window.py:628, navigator/widgets/viewer/viewer_host.py:309
 "Not while lines are filtered" = "Non mentre le righe sono filtrate"
 # navigator/widgets/viewer/file_window/file_window.py:85
 "View - {path}" = "Visualizza - {path}"
-# navigator/widgets/viewer/file_window/file_window.py:595
+# navigator/widgets/viewer/file_window/file_window.py:603
 "Nothing has been typed over in hex" = "Nulla è stato modificato in hex"
-# navigator/widgets/viewer/file_window/file_window.py:611
+# navigator/widgets/viewer/file_window/file_window.py:619
 "Not for a file read across a network" = "Non per un file letto via rete"
-# navigator/widgets/viewer/file_window/file_window.py:612, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
+# navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
 "Nothing is open" = "Nulla è aperto"
 # navigator/widgets/viewer/file_window/file_window.py:229
 "Information was modified. Save changes?" = "Le informazioni sono state modificate. Salvare?"
-# navigator/widgets/viewer/file_window/file_window.py:267, navigator/widgets/viewer/file_window/file_window.py:279
+# navigator/widgets/viewer/file_window/file_window.py:274, navigator/widgets/viewer/file_window/file_window.py:286
 "Could not write to file {path}: {error}" = "Impossibile scrivere nel file {path}: {error}"
-# navigator/widgets/viewer/file_window/file_window.py:508
+# navigator/widgets/viewer/file_window/file_window.py:516
 "Not a tree" = "Non è un albero"
-# navigator/widgets/viewer/file_window/file_window.py:274
+# navigator/widgets/viewer/file_window/file_window.py:281
 "{path} has changed since it was opened. Nothing was written." = "{path} è cambiato dall'apertura. Non è stato scritto nulla."
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.py:41
 "Not a regular expression: {error}" = "Non è un'espressione regolare: {error}"
@@ -6199,7 +6259,7 @@ flag = "IT"
 "Nothing is under the cursor" = "Nulla sotto il cursore"
 # navigator/widgets/viewer/struct_window/struct_window.py:56
 "{format} View - {path}" = "Vista {format} - {path}"
-# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:306
+# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:315
 "Nothing has been searched for yet" = "Non è stato ancora cercato nulla"
 # navigator/widgets/viewer/struct_window/struct_window.py:210
 "Line {line}, column {column}: {message}" = "Riga {line}, colonna {column}: {message}"
@@ -6207,7 +6267,7 @@ flag = "IT"
 "Too many nodes to open at once: open the branches one by one" = "Troppi nodi da aprire insieme: apri i rami uno per uno"
 # navigator/widgets/viewer/struct_window/struct_window.py:190
 "Too big to show as a tree: more than {size} MiB" = "Troppo grande da mostrare ad albero: oltre {size} MiB"
-# navigator/widgets/viewer/viewer_host.py:298
+# navigator/widgets/viewer/viewer_host.py:307
 "Only in the hex and dump views" = "Solo nelle viste hex e dump"
 # navigator/widgets/viewer/viewer_host.py:122
 "Save the file translated\nfrom {encoding} to UTF-8?" = "Salvare il file convertito\nda {encoding} a UTF-8?"

@@ -59,7 +59,7 @@ flag = "VN"
 "~U~RI" = "~U~RI"
 # navigator/widgets/drives/link_manager/link_manager.nml:146
 "ssh opt~i~ons" = "Tùy chọn ~s~sh"
-# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards..." = "Chuyển t~i~ếp..."
 # navigator/widgets/drives/link_manager/link_manager.nml:168
 "Copy ~k~ey..." = "Chép khó~a~..."
@@ -131,7 +131,7 @@ flag = "VN"
 "Save ~a~s..." = "Lưu ~n~hư..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "Lư~u~ tất cả..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:593
 "New ~v~iew" = "K~h~ung nhìn mới"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "Mở thêm một cửa sổ cho văn bản này"
@@ -391,15 +391,15 @@ flag = "VN"
 "Auto~i~ndent" = "Tự động ~t~hụt lề"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
 "~A~uto wrap" = "Tự động ~x~uống dòng"
-# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~J~ustify on wrap" = "Căn đều khi xuống dòn~g~"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
 "Widen a wrapped line to the margin" = "Kéo dãn dòng đã ngắt tới lề"
-# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~V~ertical blocks" = "Khối ~d~ọc"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
 "Mark column blocks instead of line ones" = "Đánh dấu khối cột thay vì khối dòng"
-# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Opti~m~al fill" = "Điề~n~ tối ưu"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
 "Write blanks as tabs where they reach a tab stop" = "Ghi khoảng trắng thành tab khi chạm điểm dừng tab"
@@ -413,7 +413,7 @@ flag = "VN"
 "Show long lines wrapped at the edge, the text unchanged" = "Hiện dòng dài ngắt ở mép, văn bản không đổi"
 # navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "X~e~m trước song song"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
 "Show a Markdown or HTML text rendered beside itself" = "Hiện văn bản Markdown hoặc HTML đã kết xuất bên cạnh"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "~S~ố dòng"
@@ -477,9 +477,9 @@ flag = "VN"
 "~L~ine number" = "~S~ố dòng"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:13
 "Format Margins" = "Lề định dạng"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:70
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:72
 "~L~eft margin" = "Lề t~r~ái"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:82
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:84
 "~R~ight margin" = "Lề ~p~hải"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:40
 "~P~aragraph" = "Đoạn ~v~ăn"
@@ -571,7 +571,7 @@ flag = "VN"
 "File system flags, such as immutable and append-only" = "Cờ hệ thống tệp, như bất biến và chỉ nối thêm"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:77
 "Mode" = "Chế độ"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:35 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:43 ...
 "O~w~ner" = "Chủ ~s~ở hữu"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:100
 "Others" = "Người khác"
@@ -591,11 +591,11 @@ flag = "VN"
 "In a directory, only a file's owner may delete or rename it" = "Trong thư mục, chỉ chủ sở hữu tệp mới được xóa hoặc đổi tên tệp"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:125
 "~O~ctal" = "~B~át phân"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:124
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:135
 "~U~ser" = "Người ~d~ùng"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:154, navigator/widgets/setup/colors_dialog/colors_dialog.nml:30
 "~G~roup" = "N~h~óm"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:35
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:43
 "~D~ate" = "~N~gày"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:179, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/setup/country_page/country_page.nml:49 ...
 "~T~ime" = "~G~iờ"
@@ -737,7 +737,7 @@ flag = "VN"
 "C~R~ (classic Mac)" = "C~R~ (Mac cũ)"
 # navigator/widgets/file_ops/convert_text_dialog/convert_text_dialog.nml:68
 "Keep file ~t~imes" = "Giữ ~t~hời gian tệp"
-# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:421
+# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:452
 "Rename/move" = "Đổi tên/di chuyển"
 # navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:69
 "~O~verwrite all existing files" = "~G~hi đè mọi tệp đã có"
@@ -767,7 +767,7 @@ flag = "VN"
 "Delete the originals once copied: a move" = "Xóa bản gốc sau khi chép: tức là di chuyển"
 # navigator/widgets/file_ops/count_progress/count_progress.nml:15
 "Counting directory length" = "Đang đếm dung lượng thư mục"
-# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:299 ...
+# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:314 ...
 "Delete" = "Xóa"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:28
 "Do you wish to move to the Trash" = "Bạn có muốn chuyển vào Thùng rác"
@@ -777,7 +777,7 @@ flag = "VN"
 "~R~ecursive delete" = "Xóa đệ ~q~uy"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:48
 "Delete directories with everything in them" = "Xóa thư mục cùng mọi thứ bên trong"
-# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/erasing.py:161
+# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Xóa"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
 "Encrypt Files" = "Mã hóa tệp"
@@ -789,7 +789,7 @@ flag = "VN"
 "ag~e~" = "ag~e~"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
 "Encrypt ~t~o" = "Mã hóa ~t~heo"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:669
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
 "~P~assphrase" = "Cụm ~m~ật khẩu"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
 "~R~ecipients' keys" = "~K~hóa người nhận"
@@ -823,7 +823,7 @@ flag = "VN"
 "Make the archive's directories; off, every file goes straight into the target" = "Tạo các thư mục của tệp nén; tắt thì mọi tệp vào thẳng đích"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:60
 "Check the archive for errors, writing nothing" = "Kiểm tra lỗi tệp nén, không ghi gì"
-# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21
+# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21, navigator/widgets/manager/manager/links.py:87
 "Create link" = "Tạo liên kết"
 # navigator/widgets/file_ops/link_dialog/link_dialog.nml:63, navigator/widgets/manager/advanced_search_dialog/advanced_search_dialog.nml:76
 "S~y~mbolic link" = "Liên kết tượn~g~ trưng"
@@ -839,7 +839,7 @@ flag = "VN"
 "Point the link at a path relative to it, so the two can be moved together" = "Trỏ liên kết tới đường dẫn tương đối với nó, để có thể di chuyển cả hai cùng lúc"
 # navigator/widgets/file_ops/link_target_dialog/link_target_dialog.nml:15
 "Edit link target" = "Sửa đích liên kết"
-# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20
+# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20, navigator/widgets/file_ops/make_directory.py:110
 "Make directory" = "Tạo thư mục"
 # navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:37
 "~D~irectory name" = "Tên ~t~hư mục"
@@ -893,7 +893,7 @@ flag = "VN"
 "Give this answer for every file that is already there" = "Dùng câu trả lời này cho mọi tệp đã có"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "~G~hi đè"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:783, navigator/widgets/manager/manager/encoding.py:554 ...
 "A~p~pend" = "~N~ối thêm"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "Đổi ~t~ên"
@@ -1053,11 +1053,11 @@ flag = "VN"
 "~L~abel" = "~N~hãn"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "Thiết lập cột"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156 ...
 "Show" = "Hiện"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "~K~ích thước"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:34, navigator/widgets/manager/manager/helpers.py:38
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:42, navigator/widgets/manager/manager/helpers.py:38
 "~A~ttributes" = "~T~huộc tính"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38
 "L~i~nks" = "~L~iên kết"
@@ -1471,7 +1471,7 @@ flag = "VN"
 "R~e~verse" = "Đả~o~ ngược"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:25
 "~D~isk Drive" = "Ổ đĩa (~d~)"
-# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:500
+# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:540
 "Links" = "Liên kết"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:69 ...
 "Owner" = "Chủ sở hữu"
@@ -1607,55 +1607,57 @@ flag = "VN"
 "Memory for ~N~avigator" = "Bộ nhớ cho ~N~avigator"
 # navigator/widgets/setup/drive_info_page/drive_info_page.nml:33
 "~I~nformation file" = "Tệp thông t~i~n"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:34
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:36
 "Editor options" = "Soạn thảo"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~C~reate backup files" = "Tạo tệp ~b~ackup (.bak)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~B~ackspace unindents" = "Backspac~e~ thụt ra"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Au~t~oBrackets" = "Tự đóng ngoặc (~t~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~A~uto indent" = "Tự động thụt lề (~a~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "A~u~towrap" = "Tự động xuống dòng (~u~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~H~ighlight line" = "Tô ~s~áng dòng"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "H~i~ghlight column" = "Tô sáng ~c~ột"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~P~ersistent blocks" = "Khối giữ ~l~ại"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~O~verwrite blocks" = "Ghi đè khối (~o~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Lock ~f~ile" = "~K~hóa tệp"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Tab ~k~ey inserts tabs" = "P~h~ím Tab chèn tab"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Số dòng"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
+"Language server" = "Máy chủ ngôn ngữ"
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Dải tù~y~ chọn"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:52
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
 "Viewer options" = "Trình xem"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "He~x~ mode" = "Chế độ he~x~"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
 "~W~rap lines" = "Ngắt dòng (~w~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "Optio~n~ strip" = "Dả~i~ tùy chọn"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:94
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:96
 "Para~g~raph" = "Đoạn ~v~ăn"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:106
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:108
 "Tab si~z~e" = "Cỡ tab (~z~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:117
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:119
 "Line ~d~ivisor (editor)" = "Xuống dòng (~j~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "LF" = "LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR+LF" = "CR+LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR" = "CR"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:138
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:140
 "Fallback ~e~ncoding" = "Bảng ~m~ã dự phòng"
 # navigator/widgets/setup/fm_defaults_page/fm_defaults_page.nml:78
 "Left panel in new Manager will be..." = "Panel trái của Trình quản lý mới..."
@@ -1721,7 +1723,7 @@ flag = "VN"
 "Conte~x~t menu" = "Menu ngữ cảnh (~x~)"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:106
 "Se~l~ect files" = "Chọn tệp (~l~)"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158
+# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:47
 "Off" = "Tắt"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125
 "Marked directories" = "Thư mục được đánh dấu"
@@ -1823,6 +1825,30 @@ flag = "VN"
 "~P~review palette" = "~X~em trước bảng màu"
 # navigator/widgets/setup/palette_file_dialog/palette_file_dialog.nml:25
 "Paint the palette under the cursor in the box beside the list" = "Vẽ bảng màu tại con trỏ trong ô bên cạnh danh sách"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:15
+"Plugin catalogue" = "Danh mục plugin"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:26
+"~F~ind" = "~T~ìm"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:66
+"~I~nstall" = "~C~ài đặt"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:15, navigator/lib/help/pages.py:109, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:118 ...
+"Plugins" = "Plugin"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:29
+"~P~lugins" = "Các ~p~lugin"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~E~nable" = "~B~ật"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~D~isable" = "~T~ắt"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:69
+"~R~emove..." = "~X~óa..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:78
+"~I~nstall..." = "~C~ài đặt..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:87
+"Ca~t~alogue..." = "~D~anh mục..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:96
+"~S~ettings..." = "Thiết ~l~ập..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:105
+"Restart ~n~ow" = "Khởi độ~n~g lại"
 # navigator/widgets/setup/savers_page/savers_page.nml:30
 "~S~elected savers" = "Đã ~c~họn"
 # navigator/widgets/setup/savers_page/savers_page.nml:45
@@ -1843,7 +1869,7 @@ flag = "VN"
 "1~0~ minutes" = "1~0~ phút"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "Gọi bằng chuột (~m~)"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1551, navigator/widgets/shell/commands.py:778
 "Settings" = "Cài đặt"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Trình soạn thảo và trình xem tích hợp, bộ nhớ tạm, tệp tạm, lỗi và quyền root"
@@ -1863,13 +1889,13 @@ flag = "VN"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "Những tệp F3 hiện đã kết xuất: dạng trang, ảnh, bảng, cây hoặc cơ sở dữ liệu"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Hành vi và giao diện của panel tệp"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:525
 "What the information panel (Ctrl+L) shows" = "Những gì panel thông tin (Ctrl+L) hiện"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:528
 "How a new file manager's panels start" = "Cách các panel của trình quản lý tệp mới bắt đầu"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Các cột một panel hiện trên đĩa, trong danh sách Tìm: và trong tệp nén"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:534
 "Which files the panels show in which colour" = "Panel hiện tệp nào bằng màu nào"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Kết nối từ xa: keep-alive, thời gian chờ, liên kết nhàn rỗi và tệp bị đổi"
@@ -1881,13 +1907,13 @@ flag = "VN"
 "Startup" = "Khởi động"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:796
 "Interface" = "Giao diện"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:810
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:818
 "Confirmations" = "Xác nhận"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:88
 "Savers" = "Bảo vệ MH"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:664
 "Country" = "Quốc gia"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:816
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:824
 "Editor/Viewer" = "Soạn thảo/Xem"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:97
 "Viewer types" = "Kiểu xem"
@@ -2185,7 +2211,7 @@ flag = "VN"
 "Navigator?" = "Navigator?"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "Thoát mà không hỏi từ nay (Tùy chọn > Xác nhận)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542 ...
 "~O~pen" = "~M~ở"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "Giới thiệu, bảo vệ màn hình, SmartPad, Thùng rác và trò chơi"
@@ -2261,7 +2287,7 @@ flag = "VN"
 "Pro~j~ects" = "Dự án (~j~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Mở một thư mục làm dự án: cây thư mục và các tệp trong thẻ"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "~D~anh sách..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Các dự án đã mở trước đây, mới nhất trước"
@@ -2423,7 +2449,7 @@ flag = "VN"
 "Directory ~s~izes" = "Dung lượng thư mục (~s~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "Những gì chiếm chỗ bên dưới thư mục của panel, lớn nhất trước"
-# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "Thùng ~r~ác"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "~D~ọn sạch Thùng rác"
@@ -2499,9 +2525,9 @@ flag = "VN"
 "~D~isconnect" = "N~g~ắt kết nối"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "Đóng một kết nối; các panel của nó quay về đĩa"
-# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:561
 "Elevate ~r~oot access" = "Nâng quyền ~r~oot"
-# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:562
 "Open root access now: the console's shell and a step refused permission run as root" = "Mở quyền root ngay: shell của console và bước bị từ chối quyền chạy với quyền root"
 # navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "L~i~ên kết đã lưu..."
@@ -2556,126 +2582,130 @@ flag = "VN"
 # navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "Mọi trang thiết lập trong một hộp, sau các thẻ"
 # navigator/widgets/shell/main_menu/main_menu.nml:491
-"~C~onfiguration" = "~C~ấu hình"
+"~P~lugins..." = "~P~lugin..."
 # navigator/widgets/shell/main_menu/main_menu.nml:493
-"S~y~stem Setup..." = "Thiết lập hệ thống (~y~)..."
+"Enable, disable, install and remove plugins" = "Bật, tắt, cài đặt và xóa plugin"
 # navigator/widgets/shell/main_menu/main_menu.nml:495
-"~S~tartup..." = "~K~hởi động..."
+"~C~onfiguration" = "~C~ấu hình"
 # navigator/widgets/shell/main_menu/main_menu.nml:497
-"~I~nterface..." = "Giao d~i~ện..."
+"S~y~stem Setup..." = "Thiết lập hệ thống (~y~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:499
+"~S~tartup..." = "~K~hởi động..."
+# navigator/widgets/shell/main_menu/main_menu.nml:501
+"~I~nterface..." = "Giao d~i~ện..."
+# navigator/widgets/shell/main_menu/main_menu.nml:503
 "~C~onfirmations..." = "~X~ác nhận..."
-# navigator/widgets/shell/main_menu/main_menu.nml:502
-"Screen sa~v~ers..." = "Bảo vệ màn hình (~v~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:504
-"C~o~untry support..." = "Hỗ trợ quốc gia (~o~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:506
-"Comm~u~nications..." = "Kết nối (~u~)..."
+"Screen sa~v~ers..." = "Bảo vệ màn hình (~v~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:508
-"Settings for remote connections" = "Cài đặt cho kết nối từ xa"
+"C~o~untry support..." = "Hỗ trợ quốc gia (~o~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:510
+"Comm~u~nications..." = "Kết nối (~u~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:512
+"Settings for remote connections" = "Cài đặt cho kết nối từ xa"
+# navigator/widgets/shell/main_menu/main_menu.nml:514
 "~E~ditor/Viewer..." = "~S~oạn thảo/Xem..."
-# navigator/widgets/shell/main_menu/main_menu.nml:513
-"~K~ey bindings..." = "~P~hím tắt..."
-# navigator/widgets/shell/main_menu/main_menu.nml:515
-"~F~ile Manager" = "Trình quản lý ~t~ệp"
 # navigator/widgets/shell/main_menu/main_menu.nml:517
-"~S~etup..." = "~T~hiết lập..."
+"~K~ey bindings..." = "~P~hím tắt..."
 # navigator/widgets/shell/main_menu/main_menu.nml:519
+"~F~ile Manager" = "Trình quản lý ~t~ệp"
+# navigator/widgets/shell/main_menu/main_menu.nml:521
+"~S~etup..." = "~T~hiết lập..."
+# navigator/widgets/shell/main_menu/main_menu.nml:523
 "~I~nformation panel..." = "Panel thông t~i~n..."
-# navigator/widgets/shell/main_menu/main_menu.nml:522
+# navigator/widgets/shell/main_menu/main_menu.nml:526
 "New Manager ~d~efaults..." = "Mặc định của Trình quản lý mới (~d~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:525
+# navigator/widgets/shell/main_menu/main_menu.nml:529
 "~C~olumn defaults..." = "Mặc định ~c~ột..."
-# navigator/widgets/shell/main_menu/main_menu.nml:527
-"The columns a new panel shows" = "Các cột một panel mới hiện"
-# navigator/widgets/shell/main_menu/main_menu.nml:528
-"~H~ighlight groups..." = "Nhóm tô sáng (~h~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:531
-"A~r~chives" = "Tệp nén (~r~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:533
-"Current archiver..." = "Trình nén hiện tại..."
+"The columns a new panel shows" = "Các cột một panel mới hiện"
+# navigator/widgets/shell/main_menu/main_menu.nml:532
+"~H~ighlight groups..." = "Nhóm tô sáng (~h~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:535
-"~Q~uick run file edit..." = "Sửa tệp ~q~uick run..."
+"A~r~chives" = "Tệp nén (~r~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Sửa quickrun.ini: các lệnh mà Ctrl+Shift+F1 đến F10 chạy"
-# navigator/widgets/shell/main_menu/main_menu.nml:538
-"E~x~tension file edit..." = "Sửa tệp đuôi tệp (~x~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:540
-"Edit extensions.ini: what Enter runs for each kind of file" = "Sửa extensions.ini: Enter chạy gì cho mỗi loại tệp"
+"Current archiver..." = "Trình nén hiện tại..."
+# navigator/widgets/shell/main_menu/main_menu.nml:539
+"~Q~uick run file edit..." = "Sửa tệp ~q~uick run..."
 # navigator/widgets/shell/main_menu/main_menu.nml:541
-"~H~ighlight file edit..." = "Sửa tệp tô sáng (~h~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:543
-"Edit highlight.ini: which syntax colours which file" = "Sửa highlight.ini: cú pháp nào tô màu tệp nào"
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Sửa quickrun.ini: các lệnh mà Ctrl+Shift+F1 đến F10 chạy"
+# navigator/widgets/shell/main_menu/main_menu.nml:542
+"E~x~tension file edit..." = "Sửa tệp đuôi tệp (~x~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:544
-"Macro file e~d~it..." = "Sửa tệp macro (~d~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:546
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Sửa macros.ini: macro của trình soạn thảo, mở bằng Ctrl+J 0"
+"Edit extensions.ini: what Enter runs for each kind of file" = "Sửa extensions.ini: Enter chạy gì cho mỗi loại tệp"
+# navigator/widgets/shell/main_menu/main_menu.nml:545
+"~H~ighlight file edit..." = "Sửa tệp tô sáng (~h~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:547
+"Edit highlight.ini: which syntax colours which file" = "Sửa highlight.ini: cú pháp nào tô màu tệp nào"
 # navigator/widgets/shell/main_menu/main_menu.nml:548
-"Lang~u~age servers file edit..." = "Sửa tệp máy chủ ngôn ngữ (~u~)..."
+"Macro file e~d~it..." = "Sửa tệp macro (~d~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Edit lsp.ini: which language server the editor uses for which file" = "Sửa lsp.ini: trình soạn thảo dùng máy chủ ngôn ngữ nào cho tệp nào"
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"~G~lobal menu definition..." = "Định n~g~hĩa menu toàn cục..."
-# navigator/widgets/shell/main_menu/main_menu.nml:553
-"Edit the F2 user menu used everywhere" = "Sửa menu người dùng F2 dùng ở mọi nơi"
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Sửa macros.ini: macro của trình soạn thảo, mở bằng Ctrl+J 0"
+# navigator/widgets/shell/main_menu/main_menu.nml:552
+"Lang~u~age servers file edit..." = "Sửa tệp máy chủ ngôn ngữ (~u~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:554
-"Local ~m~enu definition..." = "Định nghĩa menu cục bộ (~m~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:556
-"Edit this directory's own F2 user menu" = "Sửa menu người dùng F2 riêng của thư mục này"
+"Edit lsp.ini: which language server the editor uses for which file" = "Sửa lsp.ini: trình soạn thảo dùng máy chủ ngôn ngữ nào cho tệp nào"
+# navigator/widgets/shell/main_menu/main_menu.nml:555
+"~G~lobal menu definition..." = "Định n~g~hĩa menu toàn cục..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
-"~V~iewers..." = "Trình x~e~m..."
-# navigator/widgets/shell/main_menu/main_menu.nml:559
-"Edit viewers.ini: the external viewer for each kind of file" = "Sửa viewers.ini: trình xem bên ngoài cho mỗi loại tệp"
+"Edit the F2 user menu used everywhere" = "Sửa menu người dùng F2 dùng ở mọi nơi"
+# navigator/widgets/shell/main_menu/main_menu.nml:558
+"Local ~m~enu definition..." = "Định nghĩa menu cục bộ (~m~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~E~ditors..." = "Trình ~s~oạn thảo..."
-# navigator/widgets/shell/main_menu/main_menu.nml:562
-"Edit editors.ini: the external editor for each kind of file" = "Sửa editors.ini: trình soạn thảo bên ngoài cho mỗi loại tệp"
+"Edit this directory's own F2 user menu" = "Sửa menu người dùng F2 riêng của thư mục này"
+# navigator/widgets/shell/main_menu/main_menu.nml:561
+"~V~iewers..." = "Trình x~e~m..."
+# navigator/widgets/shell/main_menu/main_menu.nml:563
+"Edit viewers.ini: the external viewer for each kind of file" = "Sửa viewers.ini: trình xem bên ngoài cho mỗi loại tệp"
 # navigator/widgets/shell/main_menu/main_menu.nml:564
-"~S~ave desktop" = "~L~ưu desktop"
+"~E~ditors..." = "Trình ~s~oạn thảo..."
 # navigator/widgets/shell/main_menu/main_menu.nml:566
+"Edit editors.ini: the external editor for each kind of file" = "Sửa editors.ini: trình soạn thảo bên ngoài cho mỗi loại tệp"
+# navigator/widgets/shell/main_menu/main_menu.nml:568
+"~S~ave desktop" = "~L~ưu desktop"
+# navigator/widgets/shell/main_menu/main_menu.nml:570
 "Keep the open windows, to have them back later" = "Giữ các cửa sổ đang mở, để mở lại sau"
-# navigator/widgets/shell/main_menu/main_menu.nml:567
-"~L~oad desktop" = "~N~ạp desktop"
-# navigator/widgets/shell/main_menu/main_menu.nml:569
-"Replace these windows with the ones last saved" = "Thay các cửa sổ này bằng những cửa sổ đã lưu gần nhất"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"C~o~lors..." = "Màu sắc (~o~)..."
+"~L~oad desktop" = "~N~ạp desktop"
 # navigator/widgets/shell/main_menu/main_menu.nml:573
-"S~t~ore palette" = "Lưu ~b~ảng màu"
+"Replace these windows with the ones last saved" = "Thay các cửa sổ này bằng những cửa sổ đã lưu gần nhất"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"Save the colours as a theme of your own" = "Lưu màu sắc thành chủ đề của riêng bạn"
-# navigator/widgets/shell/main_menu/main_menu.nml:576
-"Lo~a~d palette" = "Nạp bảng màu (~a~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:578
-"Use colours saved in a file" = "Dùng màu đã lưu trong một tệp"
+"C~o~lors..." = "Màu sắc (~o~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:577
+"S~t~ore palette" = "Lưu ~b~ảng màu"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
-"~W~indow" = "Cửa ~s~ổ"
+"Save the colours as a theme of your own" = "Lưu màu sắc thành chủ đề của riêng bạn"
+# navigator/widgets/shell/main_menu/main_menu.nml:580
+"Lo~a~d palette" = "Nạp bảng màu (~a~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:582
-"Arrange, switch between and close windows" = "Sắp xếp, chuyển giữa và đóng các cửa sổ"
+"Use colours saved in a file" = "Dùng màu đã lưu trong một tệp"
 # navigator/widgets/shell/main_menu/main_menu.nml:583
+"~W~indow" = "Cửa ~s~ổ"
+# navigator/widgets/shell/main_menu/main_menu.nml:586
+"Arrange, switch between and close windows" = "Sắp xếp, chuyển giữa và đóng các cửa sổ"
+# navigator/widgets/shell/main_menu/main_menu.nml:587
 "~T~ile" = "~L~át gạch"
-# navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/shell/main_menu/main_menu.nml:589
 "C~a~scade" = "Xếp ~c~hồng"
-# navigator/widgets/shell/main_menu/main_menu.nml:591
-"Open another window on this editor's text" = "Mở thêm một cửa sổ cho văn bản của trình soạn thảo này"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Cl~o~se all" = "Đóng tất cả (~o~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:595
+"Open another window on this editor's text" = "Mở thêm một cửa sổ cho văn bản của trình soạn thảo này"
+# navigator/widgets/shell/main_menu/main_menu.nml:596
+"Cl~o~se all" = "Đóng tất cả (~o~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:599
 "~S~ize/Move" = "Kích thước/Di chuyển (~s~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:601
 "Move and size the window with the keyboard" = "Di chuyển và đổi kích thước cửa sổ bằng bàn phím"
-# navigator/widgets/shell/main_menu/main_menu.nml:598
-"~Z~oom" = "Phóng to (~z~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:600
-"~N~ext" = "~T~iếp"
 # navigator/widgets/shell/main_menu/main_menu.nml:602
+"~Z~oom" = "Phóng to (~z~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:604
+"~N~ext" = "~T~iếp"
+# navigator/widgets/shell/main_menu/main_menu.nml:606
 "~P~revious" = "T~r~ước"
-# navigator/widgets/shell/main_menu/main_menu.nml:609
-"All the windows, to switch to one or close it" = "Mọi cửa sổ, để chuyển tới một cái hoặc đóng nó"
-# navigator/widgets/shell/main_menu/main_menu.nml:611
-"~B~ackground operation..." = "Thao tác chạy ~n~ền..."
 # navigator/widgets/shell/main_menu/main_menu.nml:613
+"All the windows, to switch to one or close it" = "Mọi cửa sổ, để chuyển tới một cái hoặc đóng nó"
+# navigator/widgets/shell/main_menu/main_menu.nml:615
+"~B~ackground operation..." = "Thao tác chạy ~n~ền..."
+# navigator/widgets/shell/main_menu/main_menu.nml:617
 "Bring back the progress box of a copy or an erase running in the background" = "Mang lại hộp tiến độ của một lần chép hay xóa đang chạy nền"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Tham số menu"
@@ -2993,7 +3023,7 @@ flag = "VN"
 "Encod~i~ng..." = "Bảng mã (~i~)..."
 # navigator/widgets/viewer/file_window/file_window.nml:247
 "The code page the file is read in" = "Trang mã dùng để đọc tệp"
-# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:438
 "Filter lines" = "Lọc dòng"
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:21
 "~S~how lines containing" = "~H~iện dòng chứa"
@@ -3055,27 +3085,27 @@ flag = "VN"
 "~F~irst row is a header" = "Hàng đầu là tiêu đề (~f~)"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~x~"
-# navigator/__main__.py:758
+# navigator/__main__.py:826
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Không đọc được bộ nhớ tạm của desktop, nên Navigator đã dán bản chép gần nhất của chính nó. Cài xclip hoặc xsel (X11), hoặc wl-clipboard (Wayland), để dùng chung bộ nhớ tạm với các chương trình khác."
-# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:614, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:311
 "A program in the console has the keys" = "Một chương trình trong console đang giữ bàn phím"
-# navigator/__main__.py:562
+# navigator/__main__.py:616
 "The console is over the windows: Alt-X is the program's" = "Console đang ở trên các cửa sổ: Alt-X thuộc về chương trình"
-# navigator/__main__.py:674
+# navigator/__main__.py:741
 "{n} operation is running in the background. Stop it and quit?" = ["{n} thao tác đang chạy nền. Dừng lại và thoát?"]
-# navigator/__main__.py:220
+# navigator/__main__.py:253
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "Trong tmux, Navigator không thể tắt cơ chế phải-sang-trái riêng của terminal. Nếu tiếng Do Thái hoặc tiếng Ả Rập hiện ngược, hãy tắt nó trong cài đặt của terminal."
-# navigator/__main__.py:565
+# navigator/__main__.py:619
 "The command line is hidden" = "Dòng lệnh đang ẩn"
-# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:622, navigator/widgets/shell/shell/shell.py:347
 "The editor has the keys" = "Trình soạn thảo đang giữ bàn phím"
-# navigator/__main__.py:222
+# navigator/__main__.py:255
 "Right-to-left text" = "Văn bản phải-sang-trái"
-# navigator/__main__.py:1161
+# navigator/__main__.py:1307
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: {n} bước dọn dẹp bị lỗi khi thoát; xem {log}"]
-# navigator/__main__.py:763
+# navigator/__main__.py:831
 "Clipboard" = "Bộ nhớ tạm"
-# navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
+# navigator/__main__.py:286, navigator/widgets/manager/manager/opening.py:580, navigator/widgets/manager/manager/opening.py:635 ...
 "Cannot edit file" = "Không thể sửa tệp"
 # navigator/commands.py:30
 "Record" = "Ghi"
@@ -3129,11 +3159,11 @@ flag = "VN"
 "Last used {time}" = "Dùng lần cuối {time}"
 # navigator/lib/config/file_history.py:168, navigator/widgets/editor/loading.py:71
 "Reading file" = "Đang đọc tệp"
-# navigator/lib/config/usermenu.py:401
+# navigator/lib/config/usermenu.py:440
 "Asks for parameters first" = "Hỏi tham số trước"
-# navigator/lib/config/usermenu.py:403
+# navigator/lib/config/usermenu.py:442
 "Its output becomes the active panel's listing" = "Kết quả của nó thành danh sách của panel đang hoạt động"
-# navigator/lib/config/usermenu.py:405
+# navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Chạy trong cửa sổ riêng"
 # navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
 "adb: command not found" = "adb: không tìm thấy lệnh"
@@ -3151,7 +3181,7 @@ flag = "VN"
 "{kind} archives need 7-Zip: install 7zip (7zz) or p7zip (7z)" = "Tệp nén {kind} cần 7-Zip: hãy cài 7zip (7zz) hoặc p7zip (7z)"
 # navigator/lib/drives/arctool.py:467
 "rar exited with {returncode}" = "rar thoát với mã {returncode}"
-# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:507
+# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:521
 "Remote drive {name} is not accessible" = "Không truy cập được ổ từ xa {name}"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "Là một thư mục"
@@ -3177,11 +3207,11 @@ flag = "VN"
 "Not on this GVfs mount" = "Không nằm trên điểm gắn GVfs này"
 # navigator/lib/drives/gvfs.py:48
 "GVfs's FUSE bridge (gvfsd-fuse) is not running" = "Cầu nối FUSE của GVfs (gvfsd-fuse) không chạy"
-# navigator/lib/drives/listing.py:125, navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:129, navigator/lib/drives/listing.py:252
 "UP--DIR" = "UP--DIR"
-# navigator/lib/drives/listing.py:125, navigator/widgets/manager/sync_list/sync_list.py:314
+# navigator/lib/drives/listing.py:129, navigator/widgets/manager/sync_list/sync_list.py:314
 "DIR" = "DIR"
-# navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:252
 "SUB-DIR" = "SUB-DIR"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Tệp nén kết thúc trước khi thành phần này kết thúc"
@@ -3207,7 +3237,7 @@ flag = "VN"
 "Cannot reach {host}: {reason}" = "Không thể tới {host}: {reason}"
 # navigator/lib/drives/s3.py:628
 "{host} refused the AWS credentials: {strerror}" = "{host} từ chối thông tin xác thực AWS: {strerror}"
-# navigator/lib/drives/sessions.py:220
+# navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Không có ổ nào hỗ trợ {scheme}://"
 # navigator/lib/drives/sftp.py:243
 "Cannot reach {host} through {via}: {reason}" = "Không thể tới {host} qua {via}: {reason}"
@@ -3219,7 +3249,7 @@ flag = "VN"
 "Not a regular file" = "Không phải tệp thường"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "bị chương trình khác khóa"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:849
+# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
 "no age identity file: set one in Options > Settings > Tools" = "không có tệp định danh age: hãy đặt trong Tùy chọn > Cài đặt > Công cụ"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} chưa được cài"
@@ -3253,7 +3283,7 @@ flag = "VN"
 "Disk full\n{path}" = "Đĩa đầy\n{path}"
 # navigator/lib/file_ops/filecopy.py:1237
 "Could not rename file {path}\nto {to}\n{reason}" = "Không thể đổi tên tệp {path}\nthành {to}\n{reason}"
-# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:35
+# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:37
 "Could not create the directory {path}\n{reason}" = "Không thể tạo thư mục {path}\n{reason}"
 # navigator/lib/file_ops/filecopy.py:1239
 "Could not erase the file {path}\n{reason}" = "Không thể xóa tệp {path}\n{reason}"
@@ -3269,7 +3299,7 @@ flag = "VN"
 "Can not overwrite {name} with a directory" = "Không thể ghi đè {name} bằng một thư mục"
 # navigator/lib/file_ops/filecopy.py:975, navigator/lib/file_ops/filecopy.py:855
 "{name} can not be copied to itself" = "Không thể chép {name} vào chính nó"
-# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:208
+# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:210
 "Cannot copy directory {name} into itself" = "Không thể chép thư mục {name} vào bên trong chính nó"
 # navigator/lib/file_ops/filecopy.py:860
 "Can not append to {name}: it is a link" = "Không thể nối vào {name}: đó là một liên kết"
@@ -3299,31 +3329,31 @@ flag = "VN"
 "[{token}] is not a placeholder" = "[{token}] không phải phần giữ chỗ"
 # navigator/lib/file_ops/multirename.py:308
 "Not a regular expression: {reason}" = "Không phải biểu thức chính quy: {reason}"
-# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:127
+# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:139
 "a file of that name is already there" = "đã có một tệp tên đó"
-# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:129 ...
+# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:141 ...
 "Could not rename {old}\nto {new}: {reason}" = "Không thể đổi tên {old}\nthành {new}: {reason}"
 # navigator/lib/file_ops/multirename.py:314
 "Cannot replace with {text}: {reason}" = "Không thể thay bằng {text}: {reason}"
 # navigator/lib/file_ops/multirename.py:544
 "{reason}; it is left as {name}" = "{reason}; giữ nguyên là {name}"
-# navigator/lib/file_ops/splitfile.py:70
+# navigator/lib/file_ops/splitfile.py:71
 "A part must be at least one byte" = "Một phần phải có ít nhất một byte"
-# navigator/lib/file_ops/splitfile.py:345
+# navigator/lib/file_ops/splitfile.py:354
 "The parts cannot be combined over one of themselves" = "Không thể ghép các phần đè lên một phần trong số đó"
-# navigator/lib/file_ops/splitfile.py:65
+# navigator/lib/file_ops/splitfile.py:66
 "{text} is not a size: write it as 100M, 1.44M, 4G or in bytes" = "{text} không phải kích thước: hãy viết như 100M, 1.44M, 4G hoặc số byte"
-# navigator/lib/file_ops/splitfile.py:240
+# navigator/lib/file_ops/splitfile.py:244
 "{name} is no larger than one part" = "{name} không lớn hơn một phần"
-# navigator/lib/file_ops/splitfile.py:310
+# navigator/lib/file_ops/splitfile.py:319
 "{name} is not a part of a split file" = "{name} không phải một phần của tệp đã chia"
-# navigator/lib/file_ops/splitfile.py:326, navigator/lib/file_ops/splitfile.py:337
+# navigator/lib/file_ops/splitfile.py:335, navigator/lib/file_ops/splitfile.py:346
 "{name} is missing" = "Thiếu {name}"
-# navigator/lib/file_ops/splitfile.py:382
+# navigator/lib/file_ops/splitfile.py:394
 "{name} does not match {crc}: a part is damaged" = "{name} không khớp {crc}: có một phần bị hỏng"
-# navigator/lib/file_ops/splitfile.py:339
+# navigator/lib/file_ops/splitfile.py:348
 "The parts of {name} do not add up to the size {crc} says" = "Các phần của {name} không cộng lại bằng kích thước {crc} nêu"
-# navigator/lib/file_ops/splitfile.py:277
+# navigator/lib/file_ops/splitfile.py:285
 "{name} ended before its size said" = "{name} kết thúc trước kích thước đã nêu"
 # navigator/lib/file_ops/trash.py:182
 "No trash on this file system" = "Hệ thống tệp này không có thùng rác"
@@ -3369,45 +3399,45 @@ flag = "VN"
 "Remove {name}, copied to {where}?" = "Xóa {name}, đã chép vào {where}?"
 # navigator/lib/file_ops/undo.py:158
 "Restore {name} from the Trash?" = "Khôi phục {name} từ Thùng rác?"
-# navigator/lib/file_ops/uucode.py:566
+# navigator/lib/file_ops/uucode.py:574
 "Duplicate section {number} of file {name}" = "Phần {number} của tệp {name} bị trùng"
-# navigator/lib/file_ops/uucode.py:692
-"Can not interpret CheckSum format" = "Không hiểu định dạng CheckSum"
-# navigator/lib/file_ops/uucode.py:787
-"There is no UUCode stuff in this file" = "Tệp này không có nội dung UUCode"
-# navigator/lib/file_ops/uucode.py:601
-"Can not interpret section header" = "Không hiểu tiêu đề phần"
-# navigator/lib/file_ops/uucode.py:638
-"File name expected" = "Cần tên tệp"
-# navigator/lib/file_ops/uucode.py:662
-"Unexpected \"end\" encountered" = "Gặp \"end\" không mong đợi"
-# navigator/lib/file_ops/uucode.py:721
-"Section {ranges} of file {name} ({total}) is absent" = ["Thiếu phần {ranges} của tệp {name} ({total})"]
-# navigator/lib/file_ops/uucode.py:724
-"Failed to decode completely {name}" = "Không giải mã trọn vẹn được {name}"
-# navigator/lib/file_ops/uucode.py:527
-"Failed to decode {name}" = "Không giải mã được {name}"
-# navigator/lib/file_ops/uucode.py:610
-"Maximal section number mismatch" = "Số phần tối đa không khớp"
-# navigator/lib/file_ops/uucode.py:628
-"Invalid filetime number" = "Số filetime không hợp lệ"
-# navigator/lib/file_ops/uucode.py:645
-"Filenames of \"section\" and \"begin\" mismatch" = "Tên tệp của \"section\" và \"begin\" không khớp"
 # navigator/lib/file_ops/uucode.py:700
+"Can not interpret CheckSum format" = "Không hiểu định dạng CheckSum"
+# navigator/lib/file_ops/uucode.py:806
+"There is no UUCode stuff in this file" = "Tệp này không có nội dung UUCode"
+# navigator/lib/file_ops/uucode.py:609
+"Can not interpret section header" = "Không hiểu tiêu đề phần"
+# navigator/lib/file_ops/uucode.py:646
+"File name expected" = "Cần tên tệp"
+# navigator/lib/file_ops/uucode.py:670
+"Unexpected \"end\" encountered" = "Gặp \"end\" không mong đợi"
+# navigator/lib/file_ops/uucode.py:735
+"Section {ranges} of file {name} ({total}) is absent" = ["Thiếu phần {ranges} của tệp {name} ({total})"]
+# navigator/lib/file_ops/uucode.py:738
+"Failed to decode completely {name}" = "Không giải mã trọn vẹn được {name}"
+# navigator/lib/file_ops/uucode.py:535
+"Failed to decode {name}" = "Không giải mã được {name}"
+# navigator/lib/file_ops/uucode.py:618
+"Maximal section number mismatch" = "Số phần tối đa không khớp"
+# navigator/lib/file_ops/uucode.py:636
+"Invalid filetime number" = "Số filetime không hợp lệ"
+# navigator/lib/file_ops/uucode.py:653
+"Filenames of \"section\" and \"begin\" mismatch" = "Tên tệp của \"section\" và \"begin\" không khớp"
+# navigator/lib/file_ops/uucode.py:708
 "CRC error - {name}, Section {number}" = "Lỗi CRC - {name}, Phần {number}"
-# navigator/lib/file_ops/uucode.py:702
+# navigator/lib/file_ops/uucode.py:710
 "Size mismatch - {name}, Section {number}" = "Kích thước không khớp - {name}, Phần {number}"
-# navigator/lib/file_ops/uucode.py:726
+# navigator/lib/file_ops/uucode.py:740
 "File is not terminated ({name})" = "Tệp không có phần kết ({name})"
-# navigator/lib/file_ops/uucode.py:731
+# navigator/lib/file_ops/uucode.py:745
 "Size mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "Kích thước tệp {name} không khớp, Ghi={listed}, Tính={calculated}"
-# navigator/lib/file_ops/uucode.py:742
+# navigator/lib/file_ops/uucode.py:756
 "Can not create {name}: {reason}" = "Không thể tạo {name}: {reason}"
-# navigator/lib/file_ops/uucode.py:734
+# navigator/lib/file_ops/uucode.py:748
 "CRC mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "CRC của tệp {name} không khớp, Ghi={listed}, Tính={calculated}"
-# navigator/lib/highlight/__init__.py:353, navigator/lib/highlight/__init__.py:358
+# navigator/lib/highlight/__init__.py:372, navigator/lib/highlight/__init__.py:377
 "plain" = "plain"
-# navigator/lib/highlight/__init__.py:357, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
+# navigator/lib/highlight/__init__.py:376, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
 "auto" = "tự động"
 # navigator/lib/system/desktop.py:160
 "xdg-open failed ({code})" = "xdg-open thất bại ({code})"
@@ -3435,7 +3465,7 @@ flag = "VN"
 "Size: ~not counted~" = "Kích thước: ~chưa đếm~"
 # navigator/lib/system/diskinfo.py:249
 "Size: ~{n:,}~ byte" = ["Kích thước: ~{n:,}~ byte"]
-# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1163
+# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1201
 "~{n:,}~ byte" = ["~{n:,}~ byte"]
 # navigator/lib/system/diskinfo.py:243
 "Name: ~{name}~" = "Tên: ~{name}~"
@@ -3465,7 +3495,7 @@ flag = "VN"
 "Links: ~{links}~, inode ~{inode}~" = "Liên kết: ~{links}~, inode ~{inode}~"
 # navigator/lib/system/diskinfo.py:265
 "Link to: ~{target}~" = "Liên kết tới: ~{target}~"
-# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1161
+# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1199
 "No files in this directory" = "Không có tệp nào trong thư mục này"
 # navigator/lib/system/diskinfo.py:331
 "~{n:,}~ file with {total}" = ["~{n:,}~ tệp, {total}"]
@@ -3553,7 +3583,7 @@ flag = "VN"
 "The process has ended" = "Tiến trình đã kết thúc"
 # navigator/lib/system/processes.py:401
 "Process" = "Tiến trình"
-# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:495 ...
+# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Tên"
 # navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
 "Command" = "Lệnh"
@@ -3737,61 +3767,61 @@ flag = "VN"
 "Pictures other than PNG need Pillow: pip install {extra}" = "Ảnh không phải PNG cần Pillow: pip install {extra}"
 # navigator/lib/viewer/pdf.py:70
 "Page {page} of {pages}" = "Trang {page}/{pages}"
-# navigator/settings.py:271
+# navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "Giao diện -- các cờ --theme, --palette, --colors, --glyphs, --marks và --dim-modal"
-# navigator/settings.py:311
+# navigator/settings.py:323
 "Options > Configuration > System Setup (DN's dlgSystemSetup)" = "Tùy chọn > Cấu hình > Thiết lập hệ thống (dlgSystemSetup của DN)"
-# navigator/settings.py:394
+# navigator/settings.py:406
 "Options > Configuration > Startup (DN's dlgStartupSetup)" = "Tùy chọn > Cấu hình > Khởi động (dlgStartupSetup của DN)"
-# navigator/settings.py:420
+# navigator/settings.py:432
 "Options > Configuration > Interface (DN's dlgInterfaceSetup)" = "Tùy chọn > Cấu hình > Giao diện (dlgInterfaceSetup của DN)"
-# navigator/settings.py:508
+# navigator/settings.py:520
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "Tùy chọn > Cấu hình > Xác nhận (dlgConfirmations của DN)"
-# navigator/settings.py:536
+# navigator/settings.py:548
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "Tùy chọn > Cấu hình > Soạn thảo/Xem -- trình soạn thảo (dlgEditorDefaults của DN)"
-# navigator/settings.py:627
+# navigator/settings.py:641
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "Tùy chọn > Cấu hình > Soạn thảo/Xem -- trình xem (dlgEditorDefaults của DN)"
-# navigator/settings.py:713
+# navigator/settings.py:727
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "Tùy chọn > Trình quản lý tệp > Thiết lập (dlgFMSetup của DN)"
-# navigator/settings.py:801
+# navigator/settings.py:815
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "Tùy chọn > Trình quản lý tệp > Mặc định của Trình quản lý mới (dlgFMDefaults của DN)"
-# navigator/settings.py:855
+# navigator/settings.py:869
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "Tùy chọn > Trình quản lý tệp > Panel thông tin (dlgDriveInfoSetup của DN)"
-# navigator/settings.py:894
+# navigator/settings.py:908
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "Tùy chọn > Trình quản lý tệp > Mặc định cột (dlgColumnsDefaults của DN)"
-# navigator/settings.py:942
+# navigator/settings.py:956
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "Tùy chọn > Trình quản lý tệp > Nhóm tô sáng (dlgHighlightGroups của DN)"
-# navigator/settings.py:957
+# navigator/settings.py:971
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "Tùy chọn > Cấu hình > Bảo vệ màn hình (TSaversDialog của DN)"
-# navigator/settings.py:989
+# navigator/settings.py:1003
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "Tùy chọn > Cấu hình > Hỗ trợ quốc gia (dlgCountrySetup của DN)"
-# navigator/settings.py:1040
+# navigator/settings.py:1054
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > Trò chơi > Thiết lập (dlgGameSetup của DN)"
-# navigator/settings.py:1056
+# navigator/settings.py:1070
 "Utilities > Calculator (not DN's)" = "Tiện ích > Máy tính (không có trong DN)"
-# navigator/settings.py:1077
+# navigator/settings.py:1091
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "Tệp > Mã hóa UU / Giải mã UU (dlgUUEncode, dlgUUDecode của DN)"
-# navigator/settings.py:1105
+# navigator/settings.py:1119
 "File > Split/combine (DN's dlgSplitFile)" = "Tệp > Chia/ghép (dlgSplitFile của DN)"
-# navigator/settings.py:1116
+# navigator/settings.py:1130
 "Make list file, Alt+L (DN's dlgMakeList)" = "Tạo tệp danh sách, Alt+L (dlgMakeList của DN)"
-# navigator/settings.py:1127
+# navigator/settings.py:1141
 "File > Checksums > Calculate (not DN's)" = "Tệp > Tổng kiểm tra > Tính (không có trong DN)"
-# navigator/settings.py:1142
+# navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Tệp > Mã hóa > Chuyển đổi văn bản (không có trong DN)"
-# navigator/settings.py:1164
+# navigator/settings.py:1178
 "File > Encryption (not DN's)" = "Tệp > Mật mã (không có trong DN)"
-# navigator/settings.py:1184
+# navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Panel > So sánh thư mục > Đồng bộ (không có trong DN)"
-# navigator/settings.py:1202
+# navigator/settings.py:1216
 "Utilities > Process list (not DN's)" = "Tiện ích > Danh sách tiến trình (không có trong DN)"
-# navigator/settings.py:1212
+# navigator/settings.py:1226
 "Utilities > Services (not DN's)" = "Tiện ích > Dịch vụ (không có trong DN)"
-# navigator/settings.py:1230
+# navigator/settings.py:1244
 "Utilities > System monitor (not DN's)" = "Tiện ích > Giám sát hệ thống (không có trong DN)"
-# navigator/settings.py:1242
+# navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Tùy chọn > Cấu hình > Kết nối (cmSetupModem của DN)"
-# navigator/settings.py:1481
+# navigator/settings.py:1544
 "Settings could not be saved to {path}: {error}. They stay for this session." = "Không thể lưu cài đặt vào {path}: {error}. Chúng vẫn có hiệu lực trong phiên này."
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "Không thể ghi các thay đổi của {name}: {error}"
@@ -3809,25 +3839,27 @@ flag = "VN"
 "Archive password" = "Mật khẩu tệp nén"
 # navigator/widgets/drives/archives.py:96
 "{name} is not an archive Navigator can read" = "{name} không phải tệp nén mà Navigator đọc được"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:109
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
+"{protocol} link" = "Liên kết {protocol}"
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~S~hare/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:113
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
 "~E~ndpoint" = "~E~ndpoint"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:114
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
 "~A~ccess key" = "~A~ccess key"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:115, navigator/widgets/drives/link_manager/link_manager.py:248
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
 "~B~ucket/dir" = "~B~ucket/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:123
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "~C~ontainer"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:128
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
 "~S~erial" = "~S~erial"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:132
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~R~emote"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:74
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "Liên kết GVfs/KIO ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:75
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Sửa liên kết GVfs/KIO ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:116
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
 "Encrypt with ~T~LS (HTTPS)" = "Mã hóa bằng ~T~LS (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Sửa liên kết SSH (SFTP)"
@@ -3859,15 +3891,15 @@ flag = "VN"
 "rclone remote" = "Remote rclone"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "Edit rclone remote link" = "Sửa liên kết remote rclone"
-# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:226
+# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "Liên kết GVfs/KIO"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, webdav://, gdrive://...)" = "~U~RI (mtp://, webdav://, gdrive://...)"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, dav://, google-drive://...)" = "~U~RI (mtp://, dav://, google-drive://...)"
-# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:547
+# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:562
 "{uri} is no place KIO reaches. It knows {schemes}" = "KIO không tới được {uri}. Nó biết {schemes}"
-# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:548
+# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:563
 "{uri} is no place GVfs reaches. It knows {schemes}" = "GVfs không tới được {uri}. Nó biết {schemes}"
 # navigator/widgets/drives/disk_image.py:138
 "{n} file system mounted" = ["Đã gắn {n} hệ thống tệp"]
@@ -3907,119 +3939,119 @@ flag = "VN"
 "~A~ccept" = "~C~hấp nhận"
 # navigator/widgets/drives/host_key_query/host_key_query.py:20
 "The authenticity of host {host} can't be established.\n{type} key fingerprint is\n{fingerprint}" = "Không thể xác minh máy chủ {host}.\nDấu vân tay khóa {type} là\n{fingerprint}"
-# navigator/widgets/drives/link_manager/link_manager.py:233
+# navigator/widgets/drives/link_manager/link_manager.py:248
 "Added to Remote shell's ssh command, after Communications' own (-Y); SSH link's panel reads ~/.ssh/config alone" = "Thêm vào lệnh ssh của Shell từ xa, sau của Kết nối (-Y); panel liên kết SSH chỉ đọc ~/.ssh/config"
-# navigator/widgets/drives/link_manager/link_manager.py:237
+# navigator/widgets/drives/link_manager/link_manager.py:252
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Chuyển tiếp cổng (-L, -R, -D) mở cùng kết nối của panel và ssh của Shell từ xa"
-# navigator/widgets/drives/link_manager/link_manager.py:240
-"Put your public key on the server (ssh-copy-id), so no password is asked" = "Đặt khóa công khai của bạn lên máy chủ (ssh-copy-id), để không phải nhập mật khẩu"
-# navigator/widgets/drives/link_manager/link_manager.py:244
-"Sh~a~re/dir" = "Sh~a~re/thư mục"
-# navigator/widgets/drives/link_manager/link_manager.py:246
-"End~p~oint" = "End~p~oint"
-# navigator/widgets/drives/link_manager/link_manager.py:247
-"Access ~k~ey" = "Access ~k~ey"
-# navigator/widgets/drives/link_manager/link_manager.py:254
-"Cont~a~iner" = "Cont~a~iner"
 # navigator/widgets/drives/link_manager/link_manager.py:255
-"Use~r~" = "Người dùng (~r~)"
-# navigator/widgets/drives/link_manager/link_manager.py:258
-"Se~r~ial" = "Se~r~ial"
+"Put your public key on the server (ssh-copy-id), so no password is asked" = "Đặt khóa công khai của bạn lên máy chủ (ssh-copy-id), để không phải nhập mật khẩu"
+# navigator/widgets/drives/link_manager/link_manager.py:259
+"Sh~a~re/dir" = "Sh~a~re/thư mục"
 # navigator/widgets/drives/link_manager/link_manager.py:261
-"Empty: the container's working directory, or a device's /sdcard" = "Trống: thư mục làm việc của container, hoặc /sdcard của thiết bị"
-# navigator/widgets/drives/link_manager/link_manager.py:264
-"Re~m~ote" = "Re~m~ote"
-# navigator/widgets/drives/link_manager/link_manager.py:265
-"A remote's name, as rclone config set it up" = "Tên một remote, như rclone config đã đặt"
-# navigator/widgets/drives/link_manager/link_manager.py:268
-"Empty: the remote's root" = "Trống: gốc của remote"
+"End~p~oint" = "End~p~oint"
+# navigator/widgets/drives/link_manager/link_manager.py:262
+"Access ~k~ey" = "Access ~k~ey"
+# navigator/widgets/drives/link_manager/link_manager.py:269
+"Cont~a~iner" = "Cont~a~iner"
 # navigator/widgets/drives/link_manager/link_manager.py:270
-"Set up, change or remove remotes with rclone config, in a window" = "Thiết lập, đổi hoặc xóa remote bằng rclone config, trong một cửa sổ"
-# navigator/widgets/drives/link_manager/link_manager.py:538
-"Type a host to connect to" = "Gõ máy chủ để kết nối"
-# navigator/widgets/drives/link_manager/link_manager.py:541
-"Type a URI to connect to" = "Gõ URI để kết nối"
-# navigator/widgets/drives/link_manager/link_manager.py:185
-"Remote shell" = "Shell từ xa"
+"Use~r~" = "Người dùng (~r~)"
+# navigator/widgets/drives/link_manager/link_manager.py:273
+"Se~r~ial" = "Se~r~ial"
+# navigator/widgets/drives/link_manager/link_manager.py:276
+"Empty: the container's working directory, or a device's /sdcard" = "Trống: thư mục làm việc của container, hoặc /sdcard của thiết bị"
+# navigator/widgets/drives/link_manager/link_manager.py:279
+"Re~m~ote" = "Re~m~ote"
+# navigator/widgets/drives/link_manager/link_manager.py:280
+"A remote's name, as rclone config set it up" = "Tên một remote, như rclone config đã đặt"
 # navigator/widgets/drives/link_manager/link_manager.py:283
-"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Ví dụ mtp://Phone/, webdav://host/dir hoặc gdrive://ban@gmail.com/"
+"Empty: the remote's root" = "Trống: gốc của remote"
 # navigator/widgets/drives/link_manager/link_manager.py:285
+"Set up, change or remove remotes with rclone config, in a window" = "Thiết lập, đổi hoặc xóa remote bằng rclone config, trong một cửa sổ"
+# navigator/widgets/drives/link_manager/link_manager.py:553
+"Type a host to connect to" = "Gõ máy chủ để kết nối"
+# navigator/widgets/drives/link_manager/link_manager.py:556
+"Type a URI to connect to" = "Gõ URI để kết nối"
+# navigator/widgets/drives/link_manager/link_manager.py:200
+"Remote shell" = "Shell từ xa"
+# navigator/widgets/drives/link_manager/link_manager.py:298
+"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Ví dụ mtp://Phone/, webdav://host/dir hoặc gdrive://ban@gmail.com/"
+# navigator/widgets/drives/link_manager/link_manager.py:300
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "Ví dụ mtp://Phone/, dav://host/dir hoặc google-drive://ban@gmail.com/"
-# navigator/widgets/drives/link_manager/link_manager.py:299
+# navigator/widgets/drives/link_manager/link_manager.py:314
 "New" = "Mới"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
+# navigator/widgets/drives/link_manager/link_manager.py:314, navigator/widgets/editor/commands.py:762
 "Save" = "Lưu"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Đang chạy"
-# navigator/widgets/drives/link_manager/link_manager.py:389
+# navigator/widgets/drives/link_manager/link_manager.py:404
 "No device is attached (is USB debugging on?)" = "Chưa có thiết bị nào kết nối (USB debugging đã bật chưa?)"
-# navigator/widgets/drives/link_manager/link_manager.py:533
+# navigator/widgets/drives/link_manager/link_manager.py:548
 "Type a device's serial, or choose one below" = "Gõ serial của thiết bị, hoặc chọn bên dưới"
-# navigator/widgets/drives/link_manager/link_manager.py:535
+# navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "Gõ tên một remote, hoặc chọn bên dưới"
-# navigator/widgets/drives/link_manager/link_manager.py:537
+# navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Gõ tên một container, hoặc chọn bên dưới"
-# navigator/widgets/drives/link_manager/link_manager.py:724
+# navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "Chưa cài ssh-copy-id (nó đi kèm OpenSSH client)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (HTTPS)" = "Mã hóa bằng TLS (HTTPS) (~y~)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "Mã hóa bằng TLS (FTPS) (~y~)"
-# navigator/widgets/drives/link_manager/link_manager.py:390
+# navigator/widgets/drives/link_manager/link_manager.py:405
 "rclone has no remotes: Configure... sets one up" = "rclone chưa có remote: Cấu hình... sẽ tạo một cái"
-# navigator/widgets/drives/link_manager/link_manager.py:391
+# navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Không có container nào đang chạy"
-# navigator/widgets/drives/link_manager/link_manager.py:632
+# navigator/widgets/drives/link_manager/link_manager.py:647
 "Type its URI, then New keeps it" = "Gõ URI của nó, rồi Mới sẽ giữ lại"
-# navigator/widgets/drives/link_manager/link_manager.py:642
+# navigator/widgets/drives/link_manager/link_manager.py:657
 "New connection" = "Kết nối mới"
-# navigator/widgets/drives/link_manager/link_manager.py:676
+# navigator/widgets/drives/link_manager/link_manager.py:691
 "\"{name}\" saved" = "Đã lưu \"{name}\""
-# navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards ({n})..." = "~C~huyển tiếp ({n})..."
-# navigator/widgets/drives/link_manager/link_manager.py:778
+# navigator/widgets/drives/link_manager/link_manager.py:793
 "\"{name}\" deleted" = "Đã xóa \"{name}\""
-# navigator/widgets/drives/link_manager/link_manager.py:189
+# navigator/widgets/drives/link_manager/link_manager.py:204
 "Remote shell: {protocol}" = "Shell từ xa: {protocol}"
-# navigator/widgets/drives/link_manager/link_manager.py:342
+# navigator/widgets/drives/link_manager/link_manager.py:357
 "Changed — Save keeps it" = "Đã đổi — Lưu để giữ"
-# navigator/widgets/drives/link_manager/link_manager.py:360, navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Đã kết nối"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375
 "Configured" = "Đã cấu hình"
-# navigator/widgets/drives/link_manager/link_manager.py:667
+# navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "Một kết nối khác tên là \"{name}\""
-# navigator/widgets/drives/link_manager/link_manager.py:344
+# navigator/widgets/drives/link_manager/link_manager.py:359
 "Not saved — New keeps it" = "Chưa lưu — Mới để giữ"
-# navigator/widgets/drives/link_manager/link_manager.py:574
+# navigator/widgets/drives/link_manager/link_manager.py:589
 "Save changes" = "Lưu thay đổi"
-# navigator/widgets/drives/link_manager/link_manager.py:760
+# navigator/widgets/drives/link_manager/link_manager.py:775
 "Key to copy" = "Khóa cần chép"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "Copy key" = "Chép khóa"
-# navigator/widgets/drives/link_manager/link_manager.py:575
+# navigator/widgets/drives/link_manager/link_manager.py:590
 "Save changes to \"{name}\"?" = "Lưu thay đổi của \"{name}\"?"
-# navigator/widgets/drives/link_manager/link_manager.py:771, navigator/widgets/drives/links_dialog/links_dialog.py:165
+# navigator/widgets/drives/link_manager/link_manager.py:786, navigator/widgets/drives/links_dialog/links_dialog.py:177
 "Delete the link \"{name}\"?" = "Xóa liên kết \"{name}\"?"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "There is no public key in {directory}. Make {key} (ed25519) and copy it?" = "Không có khóa công khai trong {directory}. Tạo {key} (ed25519) và chép nó?"
-# navigator/widgets/drives/links_dialog/links_dialog.py:117, navigator/widgets/manager/manager/helpers.py:316
+# navigator/widgets/drives/links_dialog/links_dialog.py:126, navigator/widgets/manager/manager/helpers.py:343
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Liên kết ~G~Vfs/KIO mới (MTP, WebDAV...)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "Liên kết SSH mới (SFTP) (~n~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "New ~F~TP link..." = "Liên kết ~F~TP mới..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Liên kết S~M~B mới (chia sẻ Windows)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~3~ link (Amazon S3)..." = "Liên kết S~3~ mới (Amazon S3)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:300
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Liên kết container ~D~ocker mới..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:301
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
 "New ~P~odman container link..." = "Liên kết container ~P~odman mới..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:302
+# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
 "New ~A~ndroid device link (adb)..." = "Liên kết thiết bị ~A~ndroid mới (adb)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:124
+# navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Liên kết mới"
 # navigator/widgets/drives/use_file.py:137
 "{n} file was changed. Upload it back?" = ["{n} tệp đã bị sửa. Tải lên lại?"]
@@ -4029,9 +4061,9 @@ flag = "VN"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} đã thay đổi ở đó từ khi tải về. Ghi đè?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} đã bị sửa. Tải lên lại {place}?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:778, navigator/widgets/editor/edit_window/edit_window.py:1332 ...
 "Warning" = "Cảnh báo"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:417 ...
 "Cannot write {path}: {error}" = "Không thể ghi {path}: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "Tải lên"
@@ -4047,7 +4079,7 @@ flag = "VN"
 "Copy block" = "Chép khối"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "Dời khối"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:104
 "Indent" = "Thụt vào"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "Thụt ra"
@@ -4189,8 +4221,6 @@ flag = "VN"
 "Save all" = "Lưu hết"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Cây dự án"
-# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Máy chủ ngôn ngữ"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Vấn đề tiếp"
 # navigator/widgets/editor/commands.py:799
@@ -4209,63 +4239,63 @@ flag = "VN"
 "Complete" = "Hoàn thành"
 # navigator/widgets/editor/commands.py:853
 "Parameter info" = "Thông tin tham số"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:203
+# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
 "Rename symbol" = "Đổi tên ký hiệu"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:268
+# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
 "Code actions" = "Hành động mã"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "Không thể ghi {char} (U+{code:04X}) ở dòng {line} bằng {encoding}"
-# navigator/widgets/editor/edit_window/edit_window.py:571
+# navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "Không dùng cho SmartPad"
-# navigator/widgets/editor/edit_window/edit_window.py:573
+# navigator/widgets/editor/edit_window/edit_window.py:586
 "Only for Markdown and HTML files" = "Chỉ dành cho tệp Markdown và HTML"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "Không tên"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
+# navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "Chưa đánh dấu khối nào"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "Copy block to" = "Chép khối tới"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "File ~N~ame" = "~T~ên tệp"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "Paste from File" = "Dán từ tệp"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "~P~aste from" = "~D~án từ"
-# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542
 "Open a File" = "Mở tệp"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "Lưu tệp như"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "~L~ưu tệp như"
 # navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:618
+# navigator/widgets/editor/edit_window/edit_window.py:631
 "Drag to resize the preview" = "Kéo để đổi độ rộng phần xem trước"
-# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+# navigator/widgets/editor/edit_window/edit_window.py:631, navigator/widgets/manager/manager/sides.py:280
 "Double-click to split them evenly" = "Nhấp đúp để chia đều"
 # navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "Sửa - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:779, navigator/widgets/manager/manager/encoding.py:552, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "Tệp {name}\nđã tồn tại.\nGhi đè?"
-# navigator/widgets/editor/edit_window/edit_window.py:1121
+# navigator/widgets/editor/edit_window/edit_window.py:1141
 "Print {n} line?" = ["In {n} dòng?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1129
+# navigator/widgets/editor/edit_window/edit_window.py:1149
 "Cannot print: {error}" = "Không thể in: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:395
+# navigator/widgets/editor/edit_window/edit_window.py:399
 "Confirm file save" = "Xác nhận lưu tệp"
-# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "Không tìm thấy chuỗi cần tìm"
-# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1062, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Thông tin"
-# navigator/widgets/editor/edit_window/edit_window.py:1042
+# navigator/widgets/editor/edit_window/edit_window.py:1062
 "{n} replace made" = ["Đã thay {n} chỗ"]
-# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1206, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "Không thể mở {path}: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:793
+# navigator/widgets/editor/edit_window/edit_window.py:806
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "Tệp {name}\nđược đánh dấu Chỉ đọc.\nVẫn sửa?"
-# navigator/widgets/editor/edit_window/edit_window.py:1313
+# navigator/widgets/editor/edit_window/edit_window.py:1333
 "File {name} was modified. Save?" = "Tệp {name} đã bị sửa. Lưu?"
-# navigator/widgets/editor/edit_window/edit_window.py:396
+# navigator/widgets/editor/edit_window/edit_window.py:400
 "Save file {name}?" = "Lưu tệp {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Thao tác này cần khối dọc"
@@ -4335,15 +4365,15 @@ flag = "VN"
 "Sa~v~e" = "~L~ưu"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "Một số thay đổi chưa được thực hiện: các tệp cần tạo, đổi tên hoặc xóa"
-# navigator/widgets/editor/file_editor/refactoring.py:161
+# navigator/widgets/editor/file_editor/refactoring.py:165
 "Formatting changed nothing" = "Định dạng không thay đổi gì"
-# navigator/widgets/editor/file_editor/refactoring.py:200, navigator/widgets/editor/file_editor/refactoring.py:195
+# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
 "This cannot be renamed" = "Không thể đổi tên mục này"
-# navigator/widgets/editor/file_editor/refactoring.py:202, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
+# navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "Tên ~m~ới"
-# navigator/widgets/editor/file_editor/refactoring.py:212
+# navigator/widgets/editor/file_editor/refactoring.py:216
 "Nothing was renamed" = "Không có gì được đổi tên"
-# navigator/widgets/editor/file_editor/refactoring.py:248
+# navigator/widgets/editor/file_editor/refactoring.py:252
 "The language server offers nothing to do here" = "Máy chủ ngôn ngữ không đề xuất việc gì để làm tại đây"
 # navigator/widgets/editor/file_editor/symbols.py:113
 "This text is not open on a language server" = "Văn bản này chưa được mở trên máy chủ ngôn ngữ"
@@ -4393,63 +4423,63 @@ flag = "VN"
 "~S~ave with encoding" = "~L~ưu với bảng mã"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "Đang ghi tệp"
-# navigator/widgets/editor/option_items.py:133
+# navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:128
+# navigator/widgets/editor/option_items.py:129
 "Img" = "Img"
-# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:132
+# navigator/widgets/editor/option_items.py:133
 "RST" = "RST"
-# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+# navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "Văn bản"
-# navigator/widgets/editor/option_items.py:101
-"Insert or overwrite" = "Chèn hoặc ghi đè"
-# navigator/widgets/editor/option_items.py:103
-"Indent new lines automatically" = "Tự thụt lề dòng mới"
-# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
-"Wrap" = "Ngắt"
-# navigator/widgets/editor/option_items.py:108
-"Wrap lines at the right margin" = "Xuống dòng ở lề phải"
-# navigator/widgets/editor/option_items.py:109
-"Brk" = "Ngặc"
-# navigator/widgets/editor/option_items.py:109
-"Close brackets automatically" = "Tự đóng ngoặc"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Hi" = "Tô"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Highlight the syntax" = "Tô sáng cú pháp"
-# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
-"Show hidden characters" = "Hiện ký tự ẩn"
-# navigator/widgets/editor/option_items.py:150, navigator/settings.py
-"Wrap long lines" = "Ngắt dòng dài"
-# navigator/widgets/editor/option_items.py:100
-"Ovr" = "Đè"
-# navigator/widgets/editor/option_items.py:100
-"Ins" = "Chèn"
 # navigator/widgets/editor/option_items.py:102
+"Insert or overwrite" = "Chèn hoặc ghi đè"
+# navigator/widgets/editor/option_items.py:104
+"Indent new lines automatically" = "Tự thụt lề dòng mới"
+# navigator/widgets/editor/option_items.py:109, navigator/widgets/editor/option_items.py:154
+"Wrap" = "Ngắt"
+# navigator/widgets/editor/option_items.py:109
+"Wrap lines at the right margin" = "Xuống dòng ở lề phải"
+# navigator/widgets/editor/option_items.py:110
+"Brk" = "Ngặc"
+# navigator/widgets/editor/option_items.py:110
+"Close brackets automatically" = "Tự đóng ngoặc"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Hi" = "Tô"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Highlight the syntax" = "Tô sáng cú pháp"
+# navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156
+"Show hidden characters" = "Hiện ký tự ẩn"
+# navigator/widgets/editor/option_items.py:154, navigator/settings.py
+"Wrap long lines" = "Ngắt dòng dài"
+# navigator/widgets/editor/option_items.py:101
+"Ovr" = "Đè"
+# navigator/widgets/editor/option_items.py:101
+"Ins" = "Chèn"
+# navigator/widgets/editor/option_items.py:103
 "Line or column blocks" = "Khối dòng hoặc khối cột"
-# navigator/widgets/editor/option_items.py:107
+# navigator/widgets/editor/option_items.py:108
 "Tab types tab characters" = "Tab gõ ký tự tab"
-# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+# navigator/widgets/editor/option_items.py:119, navigator/widgets/editor/option_items.py:159
 "File type for highlighting" = "Loại tệp để tô sáng"
-# navigator/widgets/editor/option_items.py:149
-"View as text, hex or dump" = "Xem dạng văn bản, hex hoặc dump"
 # navigator/widgets/editor/option_items.py:153
+"View as text, hex or dump" = "Xem dạng văn bản, hex hoặc dump"
+# navigator/widgets/editor/option_items.py:157
 "Character encoding" = "Bảng mã ký tự"
-# navigator/widgets/editor/option_items.py:159
+# navigator/widgets/editor/option_items.py:163
 "Show the markup rendered" = "Hiện markup đã kết xuất"
-# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:115
+# navigator/widgets/editor/option_items.py:116
 "Split" = "Chia"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Hex" = "Hex"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Dump" = "Dump"
-# navigator/widgets/editor/preview_view/preview_view.py:138
+# navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Quá lớn để kết xuất"
 # navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "Dự án - {name}"
@@ -4611,7 +4641,7 @@ flag = "VN"
 "Speed {n:,} file/s" = ["Tốc độ {n:,} tệp/s"]
 # navigator/widgets/file_ops/delete_progress/delete_progress.py:40
 "{done:,} of {total:,} ({percent}%)" = "{done:,}/{total:,} ({percent}%)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:804
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Khóa"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
 "Name at least one recipient." = "Hãy nêu ít nhất một người nhận."
@@ -4753,11 +4783,11 @@ flag = "VN"
 "This is the first page" = "Đây là trang đầu tiên"
 # navigator/widgets/help/help_window/help_window.py:139
 "No link is selected" = "Chưa chọn liên kết nào"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~O~riginal size" = "Kích thước ~g~ốc"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "Pa~c~ked size" = "Kích thước ~n~én"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~R~atio" = "~T~ỉ lệ"
 # navigator/widgets/manager/commands.py:29
 "View" = "Xem"
@@ -4767,7 +4797,7 @@ flag = "VN"
 "Ren" = "Đổi tên"
 # navigator/widgets/manager/commands.py:91
 "SymLnk" = "SymLnk"
-# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:499
+# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:539
 "Attr" = "Thuộc"
 # navigator/widgets/manager/commands.py:145
 "MkDir" = "TạoTM"
@@ -4811,7 +4841,7 @@ flag = "VN"
 "Testing {name}" = "Đang kiểm tra {name}"
 # navigator/widgets/manager/manager/archives.py:250
 "No errors found in {name}" = "Không có lỗi trong {name}"
-# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:535, navigator/widgets/manager/manager/encoding.py:786 ...
+# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:565, navigator/widgets/manager/manager/encoding.py:848 ...
 "and {n} more" = ["và {n} nữa"]
 # navigator/widgets/manager/manager/archives.py:255
 "{n} error found in {name}:" = ["Tìm thấy {n} lỗi trong {name}:"]
@@ -4825,203 +4855,203 @@ flag = "VN"
 "Comparing files" = "Đang so sánh tệp"
 # navigator/widgets/manager/manager/compare.py:91
 "Both panels show the same directory." = "Hai panel đang hiện cùng một thư mục."
-# navigator/widgets/manager/manager/copying.py:261
+# navigator/widgets/manager/manager/copying.py:263
 "To {path}" = "Tới {path}"
-# navigator/widgets/manager/manager/copying.py:66
+# navigator/widgets/manager/manager/copying.py:68
 "Print {n} file?" = ["In {n} tệp?"]
-# navigator/widgets/manager/manager/copying.py:250
-"~C~opy here" = "~C~hép vào đây"
-# navigator/widgets/manager/manager/copying.py:251
-"~M~ove here" = "~D~i chuyển vào đây"
 # navigator/widgets/manager/manager/copying.py:252
-"~S~ymlink here" = "~S~ymlink ở đây"
+"~C~opy here" = "~C~hép vào đây"
 # navigator/widgets/manager/manager/copying.py:253
+"~M~ove here" = "~D~i chuyển vào đây"
+# navigator/widgets/manager/manager/copying.py:254
+"~S~ymlink here" = "~S~ymlink ở đây"
+# navigator/widgets/manager/manager/copying.py:255
 "~R~elative symlink here" = "Symlink tương đối ở đây (~r~)"
-# navigator/widgets/manager/manager/copying.py:225
+# navigator/widgets/manager/manager/copying.py:227
 "Do you wish to move {n} file to the Trash?" = ["Bạn có muốn chuyển {n} tệp vào Thùng rác?"]
-# navigator/widgets/manager/manager/copying.py:230
+# navigator/widgets/manager/manager/copying.py:232
 "Do you wish to delete {n} file?" = ["Bạn có muốn xóa {n} tệp?"]
-# navigator/widgets/manager/manager/copying.py:64
+# navigator/widgets/manager/manager/copying.py:66
 "Print file {name}?" = "In tệp {name}?"
-# navigator/widgets/manager/manager/copying.py:381
+# navigator/widgets/manager/manager/copying.py:404
 "Times, permissions or owner were not kept on {n} file: {path}: {reason}" = ["Không giữ được thời gian, quyền hoặc chủ sở hữu trên {n} tệp: {path}: {reason}"]
-# navigator/widgets/manager/manager/copying.py:223
+# navigator/widgets/manager/manager/copying.py:225
 "Do you wish to move {name} to the Trash?" = "Bạn có muốn chuyển {name} vào Thùng rác?"
-# navigator/widgets/manager/manager/copying.py:228
+# navigator/widgets/manager/manager/copying.py:230
 "Do you wish to delete {name}?" = "Bạn có muốn xóa {name}?"
-# navigator/widgets/manager/manager/copying.py:483, navigator/lib/appearance/palette.py
+# navigator/widgets/manager/manager/copying.py:514, navigator/lib/appearance/palette.py
 "Navigator" = "Navigator"
-# navigator/widgets/manager/manager/copying.py:584, navigator/widgets/manager/manager/copying.py:594
+# navigator/widgets/manager/manager/copying.py:622, navigator/widgets/manager/manager/copying.py:632
 "Finished" = "Đã xong"
-# navigator/widgets/manager/manager/copying.py:594, navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:632, navigator/widgets/manager/manager/copying.py:624
 "Stopped" = "Đã dừng"
-# navigator/widgets/manager/manager/copying.py:516
+# navigator/widgets/manager/manager/copying.py:547
 "Waiting for an answer" = "Đang chờ trả lời"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:44
 "Failed" = "Thất bại"
-# navigator/widgets/manager/manager/copying.py:584
+# navigator/widgets/manager/manager/copying.py:622
 "Finished: {what}" = "Đã xong: {what}"
-# navigator/widgets/manager/manager/copying.py:615, navigator/widgets/manager/manager/links.py:115
+# navigator/widgets/manager/manager/copying.py:653, navigator/widgets/manager/manager/links.py:124
 "Would you like to create directory {path}?" = "Bạn có muốn tạo thư mục {path}?"
-# navigator/widgets/manager/manager/copying.py:621
+# navigator/widgets/manager/manager/copying.py:659
 "There is not enough room\non {drive} to copy\nfile {name}. Copy other files?" = "Không đủ chỗ\ntrên {drive} để chép\ntệp {name}. Chép các tệp khác?"
-# navigator/widgets/manager/manager/copying.py:515
+# navigator/widgets/manager/manager/copying.py:546
 "Waiting for an answer: {what}" = "Đang chờ trả lời: {what}"
-# navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:624
 "Stopped: {what}" = "Đã dừng: {what}"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626
 "Failed: {what}" = "Thất bại: {what}"
-# navigator/widgets/manager/manager/copying.py:551
+# navigator/widgets/manager/manager/copying.py:582
 "Abort operation?" = "Hủy thao tác?"
-# navigator/widgets/manager/manager/copying.py:93
+# navigator/widgets/manager/manager/copying.py:95
 "Cannot print {name}: {reason}" = "Không thể in {name}: {reason}"
-# navigator/widgets/manager/manager/encoding.py:388
+# navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Đang tính tổng kiểm tra"
-# navigator/widgets/manager/manager/encoding.py:572
+# navigator/widgets/manager/manager/encoding.py:602
 "Encrypting" = "Đang mã hóa"
-# navigator/widgets/manager/manager/encoding.py:631
+# navigator/widgets/manager/manager/encoding.py:685
 "Decrypting" = "Đang giải mã"
-# navigator/widgets/manager/manager/encoding.py:725
+# navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Đang chuyển đổi"
-# navigator/widgets/manager/manager/encoding.py:830
+# navigator/widgets/manager/manager/encoding.py:892
 "{n} file already exists.\nOK to overwrite it?" = ["{n} tệp đã tồn tại.\nGhi đè?"]
-# navigator/widgets/manager/manager/encoding.py:537
+# navigator/widgets/manager/manager/encoding.py:567
 "{n} file could not be read:" = ["{n} tệp không đọc được:"]
-# navigator/widgets/manager/manager/encoding.py:812
+# navigator/widgets/manager/manager/encoding.py:874
 "{n} file converted" = ["Đã chuyển đổi {n} tệp"]
-# navigator/widgets/manager/manager/encoding.py:813
+# navigator/widgets/manager/manager/encoding.py:875
 "{n} file already so" = ["{n} tệp vốn đã như vậy"]
-# navigator/widgets/manager/manager/encoding.py:825
+# navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Chuyển đổi văn bản"
-# navigator/widgets/manager/manager/encoding.py:848
+# navigator/widgets/manager/manager/encoding.py:910
 "wrong passphrase" = "sai cụm mật khẩu"
-# navigator/widgets/manager/manager/encoding.py:850
+# navigator/widgets/manager/manager/encoding.py:912
 "no secret key for it" = "không có khóa bí mật cho nó"
-# navigator/widgets/manager/manager/encoding.py:60
+# navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Đang mã hóa {name}"
-# navigator/widgets/manager/manager/encoding.py:113
+# navigator/widgets/manager/manager/encoding.py:119
 "Decoding {name}" = "Đang giải mã {name}"
-# navigator/widgets/manager/manager/encoding.py:764
+# navigator/widgets/manager/manager/encoding.py:826
 "Convert them as root?" = "Chuyển đổi chúng với quyền root?"
-# navigator/widgets/manager/manager/encoding.py:787
+# navigator/widgets/manager/manager/encoding.py:849
 "{n} file was refused permission:" = ["{n} tệp bị từ chối quyền:"]
-# navigator/widgets/manager/manager/encoding.py:806
+# navigator/widgets/manager/manager/encoding.py:868
 "looks binary" = "có vẻ là nhị phân"
-# navigator/widgets/manager/manager/encoding.py:807
+# navigator/widgets/manager/manager/encoding.py:869
 "not UTF-8, and no encoding was chosen to read it as" = "không phải UTF-8, và chưa chọn bảng mã để đọc"
-# navigator/widgets/manager/manager/encoding.py:810
+# navigator/widgets/manager/manager/encoding.py:872
 "too large" = "quá lớn"
-# navigator/widgets/manager/manager/encoding.py:816
+# navigator/widgets/manager/manager/encoding.py:878
 "{n} file left alone:" = ["{n} tệp được để nguyên:"]
-# navigator/widgets/manager/manager/encoding.py:817
+# navigator/widgets/manager/manager/encoding.py:879
 "{n} file could not be converted:" = ["{n} tệp không chuyển đổi được:"]
-# navigator/widgets/manager/manager/encoding.py:279
+# navigator/widgets/manager/manager/encoding.py:298
 "The input file is too small to UU-Encode." = "Tệp đầu vào quá nhỏ để mã hóa UU."
-# navigator/widgets/manager/manager/encoding.py:431
+# navigator/widgets/manager/manager/encoding.py:457
 "{n} checksum file already exists.\nOK to overwrite it?" = ["{n} tệp tổng kiểm tra đã tồn tại.\nGhi đè?"]
-# navigator/widgets/manager/manager/encoding.py:458
+# navigator/widgets/manager/manager/encoding.py:488
 "{n} checksum file could not be written:" = ["{n} tệp tổng kiểm tra không ghi được:"]
-# navigator/widgets/manager/manager/encoding.py:486
+# navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Đang xác minh tổng kiểm tra"
-# navigator/widgets/manager/manager/encoding.py:589
+# navigator/widgets/manager/manager/encoding.py:621
 "Encrypt them as root?" = "Mã hóa chúng với quyền root?"
-# navigator/widgets/manager/manager/encoding.py:600
+# navigator/widgets/manager/manager/encoding.py:640
 "{n} file could not be encrypted:" = ["{n} tệp không mã hóa được:"]
-# navigator/widgets/manager/manager/encoding.py:660
+# navigator/widgets/manager/manager/encoding.py:716
 "Decrypt them as root?" = "Giải mã chúng với quyền root?"
-# navigator/widgets/manager/manager/encoding.py:664
+# navigator/widgets/manager/manager/encoding.py:720
 "The passphrase is wrong. Type it again:" = "Sai cụm mật khẩu. Gõ lại:"
-# navigator/widgets/manager/manager/encoding.py:666
+# navigator/widgets/manager/manager/encoding.py:722
 "{n} file needs a passphrase:" = ["{n} tệp cần cụm mật khẩu:"]
-# navigator/widgets/manager/manager/encoding.py:693
+# navigator/widgets/manager/manager/encoding.py:750
 "{n} file could not be decrypted:" = ["{n} tệp không giải mã được:"]
-# navigator/widgets/manager/manager/encoding.py:352
+# navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Đang chia {name}"
-# navigator/widgets/manager/manager/encoding.py:442
+# navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Ghi các tệp tổng kiểm tra với quyền root?"
-# navigator/widgets/manager/manager/encoding.py:667
+# navigator/widgets/manager/manager/encoding.py:723
 "Passphrase" = "Cụm mật khẩu"
-# navigator/widgets/manager/manager/encoding.py:808
+# navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "bảng mã không ghi được một ký tự tại {place}"
-# navigator/widgets/manager/manager/encoding.py:337
+# navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Đang ghép {name}"
-# navigator/widgets/manager/manager/encoding.py:639, navigator/widgets/manager/manager/manager.py:527
+# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
 "No encrypted file is tagged or at the cursor" = "Không có tệp mã hóa nào được đánh dấu hoặc ở con trỏ"
-# navigator/widgets/manager/manager/erasing.py:113
-"OK to move {n} file to the Trash?" = ["Chuyển {n} tệp vào Thùng rác?"]
 # navigator/widgets/manager/manager/erasing.py:115
+"OK to move {n} file to the Trash?" = ["Chuyển {n} tệp vào Thùng rác?"]
+# navigator/widgets/manager/manager/erasing.py:117
 "OK to delete {n} file?" = ["Xóa {n} tệp?"]
-# navigator/widgets/manager/manager/helpers.py:97
+# navigator/widgets/manager/manager/helpers.py:115
 "Copy {n} file to {target}" = ["Chép {n} tệp tới {target}"]
-# navigator/widgets/manager/manager/helpers.py:238
+# navigator/widgets/manager/manager/helpers.py:256
 "Only on the local disk" = "Chỉ trên đĩa cục bộ"
 # navigator/widgets/manager/manager/helpers.py:38
 "T~y~pe" = "~L~oại"
-# navigator/widgets/manager/manager/helpers.py:94
+# navigator/widgets/manager/manager/helpers.py:112
 "Erase {n} file" = ["Xóa {n} tệp"]
-# navigator/widgets/manager/manager/helpers.py:96
+# navigator/widgets/manager/manager/helpers.py:114
 "Move {n} file to {target}" = ["Di chuyển {n} tệp tới {target}"]
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
 "Simple" = "Đơn giản"
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29
 "Detailed" = "Chi tiết"
-# navigator/widgets/manager/manager/helpers.py:237
+# navigator/widgets/manager/manager/helpers.py:255
 "Not as root: the command runs as you" = "Không phải root: lệnh chạy với quyền của bạn"
-# navigator/widgets/manager/manager/helpers.py:274
+# navigator/widgets/manager/manager/helpers.py:292
 "~L~ink" = "~L~iên kết"
-# navigator/widgets/manager/manager/helpers.py:320
+# navigator/widgets/manager/manager/helpers.py:347
 "Needs the desktop's gio or KDE's kioclient command" = "Cần lệnh gio của desktop hoặc kioclient của KDE"
-# navigator/widgets/manager/manager/helpers.py:138
+# navigator/widgets/manager/manager/helpers.py:156
 "Hidden files are not shown" = "Không hiện tệp ẩn"
-# navigator/widgets/manager/manager/helpers.py:140
+# navigator/widgets/manager/manager/helpers.py:158
 "The directories below are shown the same way" = "Các thư mục bên dưới cũng hiện như vậy"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~R~emove this folder" = "~B~ỏ thư mục này"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~A~dd this folder" = "~T~hêm thư mục này"
-# navigator/widgets/manager/manager/helpers.py:91
+# navigator/widgets/manager/manager/helpers.py:109
 "Copy {name} to {target}" = "Chép {name} tới {target}"
-# navigator/widgets/manager/manager/helpers.py:117
+# navigator/widgets/manager/manager/helpers.py:135
 "Erasing the file" = "Đang xóa tệp"
-# navigator/widgets/manager/manager/helpers.py:118
+# navigator/widgets/manager/manager/helpers.py:136
 "Erasing the directory" = "Đang xóa thư mục"
-# navigator/widgets/manager/manager/helpers.py:119
+# navigator/widgets/manager/manager/helpers.py:137
 "Moving to the Trash" = "Đang chuyển vào Thùng rác"
-# navigator/widgets/manager/manager/helpers.py:120
+# navigator/widgets/manager/manager/helpers.py:138
 "Changing attributes of" = "Đang đổi thuộc tính của"
-# navigator/widgets/manager/manager/helpers.py:134
+# navigator/widgets/manager/manager/helpers.py:152
 "View mode: {mode}" = "Chế độ xem: {mode}"
-# navigator/widgets/manager/manager/helpers.py:186
+# navigator/widgets/manager/manager/helpers.py:204
 "Mounted now, not a bookmark" = "Đang được gắn, không phải dấu trang"
-# navigator/widgets/manager/manager/helpers.py:188
+# navigator/widgets/manager/manager/helpers.py:206
 "Not there now" = "Hiện không có ở đó"
-# navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/manager/manager/helpers.py:308
 "Not connected" = "Chưa kết nối"
-# navigator/widgets/manager/manager/helpers.py:88
+# navigator/widgets/manager/manager/helpers.py:106
 "Erase {name}" = "Xóa {name}"
-# navigator/widgets/manager/manager/helpers.py:90
+# navigator/widgets/manager/manager/helpers.py:108
 "Move {name} to {target}" = "Di chuyển {name} tới {target}"
-# navigator/widgets/manager/manager/helpers.py:131
+# navigator/widgets/manager/manager/helpers.py:149
 "Sorted by {mode}, reversed" = "Sắp theo {mode}, đảo ngược"
-# navigator/widgets/manager/manager/helpers.py:132
+# navigator/widgets/manager/manager/helpers.py:150
 "Sorted by {mode}" = "Sắp theo {mode}"
-# navigator/widgets/manager/manager/helpers.py:136, navigator/widgets/manager/panel/modes.py:222
+# navigator/widgets/manager/manager/helpers.py:154, navigator/widgets/manager/panel/modes.py:223
 "Only files matching {mask} are shown" = "Chỉ hiện các tệp khớp {mask}"
-# navigator/widgets/manager/manager/helpers.py:325
+# navigator/widgets/manager/manager/helpers.py:352
 "~E~dit links..." = "~S~ửa liên kết..."
-# navigator/widgets/manager/manager/helpers.py:311
+# navigator/widgets/manager/manager/helpers.py:329, navigator/widgets/manager/manager/helpers.py:338
 "Install {extra}" = "Cài {extra}"
-# navigator/widgets/manager/manager/links.py:190
+# navigator/widgets/manager/manager/links.py:201
 "Find hard links" = "Tìm liên kết cứng"
-# navigator/widgets/manager/manager/links.py:321
+# navigator/widgets/manager/manager/links.py:332
 "{n} link was left as it was:" = ["{n} liên kết được giữ nguyên:"]
-# navigator/widgets/manager/manager/links.py:203, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
+# navigator/widgets/manager/manager/links.py:214, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
 "Cancel search?" = "Hủy tìm kiếm?"
-# navigator/widgets/manager/manager/links.py:216, navigator/widgets/manager/manager/links.py:222
+# navigator/widgets/manager/manager/links.py:227, navigator/widgets/manager/manager/links.py:233
 "Links: {name}" = "Liên kết: {name}"
-# navigator/widgets/manager/manager/links.py:221
+# navigator/widgets/manager/manager/links.py:232
 "{found} of {count} names found" = "Tìm thấy {found}/{count} tên"
-# navigator/widgets/manager/manager/links.py:307
+# navigator/widgets/manager/manager/links.py:318
 "a link on the way would lead elsewhere" = "một liên kết trên đường đi sẽ dẫn sang nơi khác"
 # navigator/widgets/manager/manager/listings.py:113
 "Panelize" = "Vào panel"
@@ -5055,7 +5085,7 @@ flag = "VN"
 "Only in a file panel, not beside it" = "Chỉ trong panel tệp, không phải bên cạnh"
 # navigator/widgets/manager/manager/manager.py:484
 "No files are tagged, and the cursor is on none" = "Không có tệp nào được đánh dấu, và con trỏ không ở trên tệp nào"
-# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:398
+# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:416
 "The command line holds text: the key edits it" = "Dòng lệnh đang có chữ: phím này sửa nó"
 # navigator/widgets/manager/manager/manager.py:486
 "This drive cannot be written to" = "Không thể ghi vào ổ này"
@@ -5081,7 +5111,7 @@ flag = "VN"
 "fzf is not installed, or the shell is not bash or zsh" = "Chưa cài fzf, hoặc shell không phải bash hay zsh"
 # navigator/widgets/manager/manager/manager.py:513, navigator/widgets/manager/manager/manager.py:713, navigator/widgets/manager/manager/manager.py:740
 "The cursor is not on a file" = "Con trỏ không ở trên tệp"
-# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:381
+# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:399
 "Neither GIO nor KIO is installed" = "Chưa cài cả GIO lẫn KIO"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Không có desktop đồ họa để mở"
@@ -5117,7 +5147,7 @@ flag = "VN"
 "The file clipboard is empty" = "Bộ nhớ tạm tệp trống"
 # navigator/widgets/manager/manager/manager.py:669
 "File Manager Setup's Del erases is off" = "DEL xóa tệp trong Thiết lập trình quản lý tệp đang tắt"
-# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:339
+# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:349
 "The cursor is on no file" = "Con trỏ không ở trên tệp nào"
 # navigator/widgets/manager/manager/manager.py:688
 "Not inside an archive" = "Không ở bên trong tệp nén"
@@ -5139,15 +5169,15 @@ flag = "VN"
 "Remembered directories" = "Thư mục đã nhớ"
 # navigator/widgets/manager/manager/navigation.py:220
 "~C~lose tree" = "Đó~n~g cây"
-# navigator/widgets/manager/manager/navigation.py:354
+# navigator/widgets/manager/manager/navigation.py:362
 "Bookmarks" = "Dấu trang"
 # navigator/widgets/manager/manager/navigation.py:131
 "Store this directory\nas bookmark {slot}?" = "Lưu thư mục này\nlàm dấu trang {slot}?"
-# navigator/widgets/manager/manager/navigation.py:339
+# navigator/widgets/manager/manager/navigation.py:340
 "A place inside an archive cannot be bookmarked" = "Không thể đặt dấu trang cho vị trí bên trong tệp nén"
 # navigator/widgets/manager/manager/navigation.py:178
 "and below" = "và bên dưới"
-# navigator/widgets/manager/manager/navigation.py:357
+# navigator/widgets/manager/manager/navigation.py:365
 "Label" = "Nhãn"
 # navigator/widgets/manager/manager/navigation.py:186
 "Forget" = "Quên"
@@ -5157,41 +5187,41 @@ flag = "VN"
 "No directory has settings of its own" = "Không có thư mục nào có cài đặt riêng"
 # navigator/widgets/manager/manager/navigation.py:77
 "Directory {place} is not there" = "Thư mục {place} không có ở đó"
-# navigator/widgets/manager/manager/opening.py:448
+# navigator/widgets/manager/manager/opening.py:469
 "~I~nternal editor" = "Trình soạn thảo tích ~h~ợp"
-# navigator/widgets/manager/manager/opening.py:543, navigator/widgets/manager/manager/opening.py:592
+# navigator/widgets/manager/manager/opening.py:564, navigator/widgets/manager/manager/opening.py:613
 "No such directory" = "Không có thư mục đó"
-# navigator/widgets/manager/manager/opening.py:606
+# navigator/widgets/manager/manager/opening.py:627
 "$EDITOR edits a file on another drive only once it is there" = "$EDITOR chỉ sửa tệp trên ổ khác khi tệp đã ở đó"
-# navigator/widgets/manager/manager/opening.py:450
+# navigator/widgets/manager/manager/opening.py:471
 "Choose editor" = "Chọn trình soạn thảo"
-# navigator/widgets/manager/manager/opening.py:74
+# navigator/widgets/manager/manager/opening.py:76
 "Reading file attributes" = "Đang đọc thuộc tính tệp"
-# navigator/widgets/manager/manager/opening.py:349, navigator/widgets/manager/manager/opening.py:279, navigator/widgets/manager/manager/opening.py:297 ...
+# navigator/widgets/manager/manager/opening.py:370, navigator/widgets/manager/manager/opening.py:300, navigator/widgets/manager/manager/opening.py:318 ...
 "Cannot view file" = "Không thể xem tệp"
-# navigator/widgets/manager/manager/opening.py:298, navigator/widgets/manager/manager/opening.py:273, navigator/widgets/manager/manager/opening.py:312
+# navigator/widgets/manager/manager/opening.py:319, navigator/widgets/manager/manager/opening.py:294, navigator/widgets/manager/manager/opening.py:333
 "{name}: not a dBase or SQLite file" = "{name}: không phải tệp dBase hay SQLite"
 # navigator/widgets/manager/manager/panel_options.py:97
 "Branch: {path}" = "Nhánh: {path}"
-# navigator/widgets/manager/manager/renaming.py:248
+# navigator/widgets/manager/manager/renaming.py:269, navigator/widgets/manager/manager/renaming.py:240, navigator/widgets/manager/manager/renaming.py:104
 "Rename" = "Đổi tên"
-# navigator/widgets/manager/manager/renaming.py:100
+# navigator/widgets/manager/manager/renaming.py:112
 "a name cannot hold a /" = "tên không được chứa /"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "Kéo để đổi kích thước panel"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "Trình quản lý tệp {left},{right}"
-# navigator/widgets/manager/manager/undo_trash.py:300
+# navigator/widgets/manager/manager/undo_trash.py:348
 "Do you wish to empty the Trash?\n{n} item will be erased for good." = ["Bạn có muốn dọn sạch Thùng rác?\n{n} mục sẽ bị xóa vĩnh viễn."]
-# navigator/widgets/manager/manager/undo_trash.py:133
+# navigator/widgets/manager/manager/undo_trash.py:161
 "{n} entry changed since the copy, kept:" = ["{n} mục đã thay đổi từ khi chép, được giữ lại:"]
-# navigator/widgets/manager/manager/undo_trash.py:217
+# navigator/widgets/manager/manager/undo_trash.py:250
 "{name} is not empty any more" = "{name} không còn trống"
-# navigator/widgets/manager/manager/undo_trash.py:219
+# navigator/widgets/manager/manager/undo_trash.py:252
 "Cannot remove directory {name}: {error}" = "Không thể xóa thư mục {name}: {error}"
-# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:651
+# navigator/widgets/manager/manager/undo_trash.py:346, navigator/widgets/manager/manager/undo_trash.py:350, navigator/widgets/shell/commands.py:651
 "Empty Trash" = "Dọn sạch Thùng rác"
-# navigator/widgets/manager/manager/undo_trash.py:298
+# navigator/widgets/manager/manager/undo_trash.py:346
 "The Trash is empty" = "Thùng rác trống"
 # navigator/widgets/manager/panel/drag.py:80
 "{n} selected file" = ["{n} tệp đã chọn"]
@@ -5201,7 +5231,7 @@ flag = "VN"
 "No files selected" = "Chưa chọn tệp nào"
 # navigator/widgets/manager/panel/info_lines.py:59
 "~{n:,}({packed:,})~ byte" = ["~{n:,}({packed:,})~ byte"]
-# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1173
+# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1211
 "~{n:,}~ free byte on ~{mount}" = ["~{n:,}~ byte trống trên ~{mount}"]
 # navigator/widgets/manager/panel/info_lines.py:137
 "~Packed:~ {packed} ~Ratio:~ {ratio}" = "~Đã nén:~ {packed} ~Tỉ lệ:~ {ratio}"
@@ -5211,37 +5241,37 @@ flag = "VN"
 "an unknown place" = "một nơi không rõ"
 # navigator/widgets/manager/panel/info_lines.py:157, navigator/widgets/manager/panel/info_lines.py:226
 "From {path}, deleted {when}" = "Từ {path}, đã xóa {when}"
-# navigator/widgets/manager/panel/modes.py:213
+# navigator/widgets/manager/panel/modes.py:214
 "A read-only file system: nothing here can be changed" = "Hệ thống tệp chỉ đọc: không thể đổi gì ở đây"
-# navigator/widgets/manager/panel/modes.py:284
-"The file's name" = "Tên tệp"
-# navigator/widgets/manager/panel/modes.py:285
-"The file's size" = "Kích thước tệp"
-# navigator/widgets/manager/panel/modes.py:286
-"The size packed in the archive" = "Kích thước nén trong tệp nén"
-# navigator/widgets/manager/panel/modes.py:287
-"The packed size as a percentage of the original" = "Kích thước nén theo phần trăm của bản gốc"
 # navigator/widgets/manager/panel/modes.py:288
-"Permissions: the owner's, the group's and others'" = "Quyền: của chủ sở hữu, của nhóm và của người khác"
+"The file's name" = "Tên tệp"
 # navigator/widgets/manager/panel/modes.py:289
-"How many names the file has: its hard links" = "Tệp có bao nhiêu tên: các liên kết cứng của nó"
+"The file's size" = "Kích thước tệp"
 # navigator/widgets/manager/panel/modes.py:290
-"The owner and group" = "Chủ sở hữu và nhóm"
+"The size packed in the archive" = "Kích thước nén trong tệp nén"
 # navigator/widgets/manager/panel/modes.py:291
+"The packed size as a percentage of the original" = "Kích thước nén theo phần trăm của bản gốc"
+# navigator/widgets/manager/panel/modes.py:292
+"Permissions: the owner's, the group's and others'" = "Quyền: của chủ sở hữu, của nhóm và của người khác"
+# navigator/widgets/manager/panel/modes.py:293
+"How many names the file has: its hard links" = "Tệp có bao nhiêu tên: các liên kết cứng của nó"
+# navigator/widgets/manager/panel/modes.py:294
+"The owner and group" = "Chủ sở hữu và nhóm"
+# navigator/widgets/manager/panel/modes.py:295
 "When the file was last modified" = "Thời điểm tệp được sửa lần cuối"
-# navigator/widgets/manager/panel/modes.py:216
+# navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "Thư mục này giữ thứ tự, kiểu xem và mẫu tệp riêng"
-# navigator/widgets/manager/panel/modes.py:233
+# navigator/widgets/manager/panel/modes.py:234
 "{n} commit ahead of its upstream" = ["Đi trước upstream {n} commit"]
-# navigator/widgets/manager/panel/modes.py:235
+# navigator/widgets/manager/panel/modes.py:236
 "{n} commit behind its upstream" = ["Đi sau upstream {n} commit"]
-# navigator/widgets/manager/panel/modes.py:174
+# navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "Nhấp để sắp theo {order}"
-# navigator/widgets/manager/panel/modes.py:218
+# navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "Hiện với cài đặt đã nhớ cho {path} và bên dưới"
-# navigator/widgets/manager/panel/modes.py:229
+# navigator/widgets/manager/panel/modes.py:230
 "Git work tree, HEAD detached at {commit}" = "Cây làm việc git, HEAD tách tại {commit}"
-# navigator/widgets/manager/panel/modes.py:231
+# navigator/widgets/manager/panel/modes.py:232
 "Git work tree, on {branch}" = "Cây làm việc git, trên {branch}"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "Dán từ bộ nhớ tạm (~b~)"
@@ -5289,21 +5319,21 @@ flag = "VN"
 "View mode: simple, detailed or list" = "Chế độ xem: đơn giản, chi tiết hoặc danh sách"
 # navigator/widgets/manager/panel/option_items.py:57
 "Sort order" = "Thứ tự"
-# navigator/widgets/manager/panel/painting.py:192
+# navigator/widgets/manager/panel/painting.py:215
 "R/O" = "R/O"
-# navigator/widgets/manager/panel/painting.py:466
+# navigator/widgets/manager/panel/painting.py:503
 "Reading directory..." = "Đang đọc thư mục..."
-# navigator/widgets/manager/panel/painting.py:497, navigator/lib/drives/base.py
+# navigator/widgets/manager/panel/painting.py:537, navigator/lib/drives/base.py
 "Packed" = "Nén"
-# navigator/widgets/manager/panel/painting.py:498
+# navigator/widgets/manager/panel/painting.py:538
 "%" = "%"
-# navigator/widgets/manager/panel/panel.py:1154
+# navigator/widgets/manager/panel/panel.py:1192
 "Clipboard: ~{n}~ file to move" = ["Bộ nhớ tạm: ~{n}~ tệp để di chuyển"]
-# navigator/widgets/manager/panel/panel.py:1156
+# navigator/widgets/manager/panel/panel.py:1194
 "Clipboard: ~{n}~ file to copy" = ["Bộ nhớ tạm: ~{n}~ tệp để chép"]
-# navigator/widgets/manager/panel/panel.py:1164
+# navigator/widgets/manager/panel/panel.py:1202
 "Total: ~{n:,}~ file with {total}" = ["Tổng: ~{n:,}~ tệp, {total}"]
-# navigator/widgets/manager/panel/panel.py:1175
+# navigator/widgets/manager/panel/panel.py:1213
 "~{size}~ free on ~{mount}" = "~{size}~ trống trên ~{mount}"
 # navigator/widgets/manager/panel/quick_search.py:106
 "Search:" = "Tìm:"
@@ -5441,6 +5471,38 @@ flag = "VN"
 "Cannot make {path}: {error}" = "Không thể tạo {path}: {error}"
 # navigator/widgets/setup/key_bindings_dialog/key_bindings_dialog.py:160
 "{key} is the global key for {command}, which is\nlooked at first. Bind it here anyway?" = "{key} là phím chung cho {command}, được\nxét trước. Vẫn gán ở đây?"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:59, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:75
+"No plugins" = "Không có plugin"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:76
+"No release of it is for this Navigator, Python or machine." = "Không có bản phát hành nào cho Navigator, Python hoặc máy này."
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:52
+"(installed: {version})" = "(đã cài: {version})"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:34
+"Removed after a restart" = "Xóa sau khởi động lại"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:36
+"Off after a restart" = "Tắt sau khởi động lại"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:38
+"On after a restart" = "Bật sau khởi động lại"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:46
+"Not for this Navigator" = "Không hợp Navigator này"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:169
+"{source} comes from no plugin index, and a plugin runs with your rights. Install it?" = "{source} không đến từ chỉ mục plugin nào, và plugin chạy với quyền của bạn. Cài đặt?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:77
+"Changes take effect when Navigator restarts." = "Thay đổi có hiệu lực khi Navigator khởi động lại."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:40
+"{version} after a restart" = "{version} sau khởi động lại"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:183
+"Reading the plugin index" = "Đang đọc chỉ mục plugin"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:162, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:170
+"Install plugin" = "Cài đặt plugin"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:163
+"~W~heel, zip or https:// address" = "Tệp ~w~heel, zip hoặc địa chỉ https://"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:198
+"Installing {name}" = "Đang cài đặt {name}"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:149
+"Also remove its settings, tables and files?" = "Xóa cả cài đặt, bảng và tệp của nó?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:145
+"Remove {name}?" = "Xóa {name}?"
 # navigator/widgets/setup/savers_page/savers_page.py:33
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Các trình bảo vệ thay phiên khi màn hình nghỉ; Bỏ sẽ gỡ cái ở con trỏ"
 # navigator/widgets/setup/savers_page/savers_page.py:34
@@ -5497,7 +5559,7 @@ flag = "VN"
 "Open project" = "Mở dự án"
 # navigator/widgets/shell/commands.py:168
 "Open recent project" = "Mở dự án gần đây"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:477, navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
 "Projects" = "Dự án"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Gắn"
@@ -5549,65 +5611,65 @@ flag = "VN"
 "Screen Rest" = "Nghỉ màn hình"
 # navigator/widgets/shell/commands.py:784
 "System Setup" = "Thiết lập hệ thống"
-# navigator/widgets/shell/commands.py:825
+# navigator/widgets/shell/commands.py:833
 "File Manager Setup" = "Thiết lập trình quản lý tệp"
-# navigator/widgets/shell/commands.py:831
+# navigator/widgets/shell/commands.py:839
 "Information Panel" = "Panel thông tin"
-# navigator/widgets/shell/commands.py:837
+# navigator/widgets/shell/commands.py:845
 "Column Defaults" = "Mặc định cột"
-# navigator/widgets/shell/commands.py:843
+# navigator/widgets/shell/commands.py:851
 "Highlight Groups" = "Nhóm tô sáng"
-# navigator/widgets/shell/commands.py:849
+# navigator/widgets/shell/commands.py:857
 "Quick Run File" = "Tệp Quick Run"
-# navigator/widgets/shell/commands.py:855
+# navigator/widgets/shell/commands.py:863
 "Extension File" = "Tệp đuôi tệp"
-# navigator/widgets/shell/commands.py:861
-"Highlight File" = "Tệp tô sáng"
 # navigator/widgets/shell/commands.py:869
-"Language Servers File" = "Tệp máy chủ ngôn ngữ"
+"Highlight File" = "Tệp tô sáng"
 # navigator/widgets/shell/commands.py:877
+"Language Servers File" = "Tệp máy chủ ngôn ngữ"
+# navigator/widgets/shell/commands.py:885
 "Macro File" = "Tệp macro"
-# navigator/widgets/shell/commands.py:883
+# navigator/widgets/shell/commands.py:891
 "Viewers" = "Trình xem"
-# navigator/widgets/shell/commands.py:889
+# navigator/widgets/shell/commands.py:897
 "Editors" = "Trình soạn thảo"
-# navigator/widgets/shell/commands.py:907
+# navigator/widgets/shell/commands.py:915
 "Panel Defaults" = "Mặc định panel"
-# navigator/widgets/shell/commands.py:917
+# navigator/widgets/shell/commands.py:925
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:929
-"Term" = "Term"
 # navigator/widgets/shell/commands.py:937
+"Term" = "Term"
+# navigator/widgets/shell/commands.py:945
 "Docker shell" = "Docker shell"
-# navigator/widgets/shell/commands.py:944
-"Podman shell" = "Podman shell"
 # navigator/widgets/shell/commands.py:952
+"Podman shell" = "Podman shell"
+# navigator/widgets/shell/commands.py:960
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:961
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:968
-"Podman" = "Podman"
-# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
-"Android" = "Android"
 # navigator/widgets/shell/commands.py:987
+"Docker" = "Docker"
+# navigator/widgets/shell/commands.py:994
+"Podman" = "Podman"
+# navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
+"Android" = "Android"
+# navigator/widgets/shell/commands.py:1013
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:996
+# navigator/widgets/shell/commands.py:1022
 "Discon" = "Ngắt"
-# navigator/widgets/shell/commands.py:1005
+# navigator/widgets/shell/commands.py:1031
 "Unroot" = "Bỏ root"
-# navigator/widgets/shell/commands.py:1014
+# navigator/widgets/shell/commands.py:1040
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1029
+# navigator/widgets/shell/commands.py:1055
 "Comms" = "KNối"
-# navigator/widgets/shell/commands.py:1037
+# navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1046
+# navigator/widgets/shell/commands.py:1072
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1058
+# navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1066
+# navigator/widgets/shell/commands.py:1092
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1077
+# navigator/widgets/shell/commands.py:1103
 "Backgr" = "Nền"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Shell root: lệnh chạy với quyền root cho đến khi quyền root đóng"
@@ -5695,7 +5757,7 @@ flag = "VN"
 "It closes after {n} idle minute" = ["Đóng sau {n} phút nhàn rỗi"]
 # navigator/widgets/shell/root_mark.py:60
 "Click, or {menu}, to close it now" = "Nhấp, hoặc {menu}, để đóng ngay"
-# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:544
+# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "Đóng quyền ~r~oot"
 # navigator/widgets/shell/service_list/service_list.py:46
 "Unit" = "Unit"
@@ -5775,111 +5837,109 @@ flag = "VN"
 "Not a palette:\n{error}" = "Không phải bảng màu:\n{error}"
 # navigator/widgets/shell/shell/console_keys.py:75
 "Use arrows to move area\nUse Shift-Arrows to change area size\n\nAfter selecting press Enter to place\narea image into the clipboard" = "Dùng phím mũi tên để di chuyển vùng\nDùng Shift-mũi tên để đổi kích thước vùng\n\nChọn xong nhấn Enter để đặt\nảnh của vùng vào bộ nhớ tạm"
-# navigator/widgets/shell/shell/links.py:471, navigator/widgets/shell/shell/links.py:464
+# navigator/widgets/shell/shell/links.py:485, navigator/widgets/shell/shell/links.py:478
 "Disconnect" = "Ngắt kết nối"
-# navigator/widgets/shell/shell/links.py:545
+# navigator/widgets/shell/shell/links.py:559
 "End root access now; the console goes back to your own shell" = "Kết thúc quyền root ngay; console quay về shell của bạn"
-# navigator/widgets/shell/shell/links.py:227, navigator/widgets/shell/shell/links.py:509
-"{protocol} link" = "Liên kết {protocol}"
-# navigator/widgets/shell/shell/links.py:462
+# navigator/widgets/shell/shell/links.py:476
 "Close the {protocol} connection to {host}?" = "Đóng kết nối {protocol} tới {host}?"
-# navigator/widgets/shell/shell/links.py:504
+# navigator/widgets/shell/shell/links.py:518
 "Remote drive {name} is not accessible: {reason}" = "Không truy cập được ổ từ xa {name}: {reason}"
-# navigator/widgets/shell/shell/links.py:260
+# navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Mật khẩu không được lưu vào keyring: {reason}"
-# navigator/widgets/shell/shell/links.py:281
+# navigator/widgets/shell/shell/links.py:295
 "Wrong password for rclone's configuration. Try again:" = "Sai mật khẩu cấu hình rclone. Thử lại:"
-# navigator/widgets/shell/shell/links.py:282
+# navigator/widgets/shell/shell/links.py:296
 "Password for rclone's configuration:" = "Mật khẩu cấu hình rclone:"
-# navigator/widgets/shell/shell/links.py:293
+# navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "Sai cụm mật khẩu cho {key}. Thử lại:"
-# navigator/widgets/shell/shell/links.py:294
+# navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "Cụm mật khẩu cho {key}:"
-# navigator/widgets/shell/shell/links.py:276
+# navigator/widgets/shell/shell/links.py:290
 "Wrong secret key for {who}. Try again:" = "Sai khóa bí mật cho {who}. Thử lại:"
-# navigator/widgets/shell/shell/links.py:277
+# navigator/widgets/shell/shell/links.py:291
 "Secret key for {who}:" = "Khóa bí mật cho {who}:"
-# navigator/widgets/shell/shell/links.py:252
+# navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "Đang kết nối tới {host} qua {protocol}"
-# navigator/widgets/shell/shell/links.py:284
+# navigator/widgets/shell/shell/links.py:298
 "Wrong {protocol} password for {who}. Try again:" = "Sai mật khẩu {protocol} cho {who}. Thử lại:"
-# navigator/widgets/shell/shell/links.py:285
+# navigator/widgets/shell/shell/links.py:299
 "{protocol} password for {who}:" = "Mật khẩu {protocol} cho {who}:"
-# navigator/widgets/shell/shell/links.py:577
+# navigator/widgets/shell/shell/links.py:591
 "The console could not be made root's: {reason}" = "Không thể chuyển console sang root: {reason}"
 # navigator/widgets/shell/shell/running.py:237
 "Elapsed time: {time}" = "Thời gian đã qua: {time}"
 # navigator/widgets/shell/shell/running.py:197
 "No file manager is open to panelize into" = "Không có trình quản lý tệp nào đang mở để đưa vào panel"
-# navigator/widgets/shell/shell/shell.py:309
+# navigator/widgets/shell/shell/shell.py:319
 "Interface Setup hides the command line" = "Thiết lập giao diện đang ẩn dòng lệnh"
-# navigator/widgets/shell/shell/shell.py:310
+# navigator/widgets/shell/shell/shell.py:320
 "No file panels are open" = "Không có panel tệp nào đang mở"
-# navigator/widgets/shell/shell/shell.py:348
+# navigator/widgets/shell/shell/shell.py:358
 "No connection is open" = "Không có kết nối nào đang mở"
-# navigator/widgets/shell/shell/shell.py:363
+# navigator/widgets/shell/shell/shell.py:381
 "No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "Không có đường tới root: Quyền root trong Thiết lập hệ thống là Không bao giờ đề nghị, hoặc không có sudo hay pkexec"
-# navigator/widgets/shell/shell/shell.py:413
+# navigator/widgets/shell/shell/shell.py:431
 "A command is still running" = "Một lệnh vẫn đang chạy"
-# navigator/widgets/shell/shell/shell.py:308
+# navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Chỉ trình soạn thảo mới có khung nhìn"
-# navigator/widgets/shell/shell/shell.py:314
+# navigator/widgets/shell/shell/shell.py:324
 "There is no /proc to read processes from" = "Không có /proc để đọc tiến trình"
-# navigator/widgets/shell/shell/shell.py:322
+# navigator/widgets/shell/shell/shell.py:332
 "There is no /proc/stat to read the processors from" = "Không có /proc/stat để đọc bộ xử lý"
-# navigator/widgets/shell/shell/shell.py:357
+# navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Không có quyền root nào đang mở"
-# navigator/widgets/shell/shell/shell.py:362
+# navigator/widgets/shell/shell/shell.py:380
 "Navigator runs as root already" = "Navigator đã chạy với quyền root"
-# navigator/widgets/shell/shell/shell.py:367
+# navigator/widgets/shell/shell/shell.py:385
 "Nothing is running in the background" = "Không có gì đang chạy nền"
-# navigator/widgets/shell/shell/shell.py:387
+# navigator/widgets/shell/shell/shell.py:405
 "Only in a file panel or the console" = "Chỉ trong panel tệp hoặc console"
-# navigator/widgets/shell/shell/shell.py:395
+# navigator/widgets/shell/shell/shell.py:413
 "File Manager Setup's Space toggles is off" = "SPACE bật/tắt chọn trong Thiết lập trình quản lý tệp đang tắt"
-# navigator/widgets/shell/shell/shell.py:408
+# navigator/widgets/shell/shell/shell.py:426
 "The command line is empty" = "Dòng lệnh trống"
-# navigator/widgets/shell/shell/shell.py:412
+# navigator/widgets/shell/shell/shell.py:430
 "File Manager Setup's Use arrows is off" = "Dùng phím ←/→ trong Thiết lập trình quản lý tệp đang tắt"
-# navigator/widgets/shell/shell/shell.py:354
+# navigator/widgets/shell/shell/shell.py:372
 "The {command} command is not installed" = "Chưa cài lệnh {command}"
-# navigator/widgets/shell/shell/shell.py:419
+# navigator/widgets/shell/shell/shell.py:437
 "The shell cannot complete" = "Shell không thể hoàn thành"
-# navigator/widgets/shell/shell/shell.py:197
+# navigator/widgets/shell/shell/shell.py:199
 "No desktop has been saved" = "Chưa lưu desktop nào"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "User menu (global)" = "Menu người dùng (chung)"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "Local menu" = "Menu cục bộ"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "User menu (local)" = "Menu người dùng (cục bộ)"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "Global menu" = "Menu chung"
 # navigator/widgets/shell/shell/user_menu.py:111
 "Cannot edit {path}: {error}" = "Không thể sửa {path}: {error}"
 # navigator/widgets/shell/shell/user_menu.py:138
 "File {name} not found" = "Không tìm thấy tệp {name}"
-# navigator/widgets/shell/shell/user_menu.py:293
+# navigator/widgets/shell/shell/user_menu.py:295
 "Cannot write the menu's script: {error}" = "Không thể ghi script của menu: {error}"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File View History" = "Lịch sử xem tệp"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File Edit History" = "Lịch sử sửa tệp"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track viewing history" = "Theo dõi lịch sử xem"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Theo dõi lịch sử sửa"
-# navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/shell/utilities.py:502
 "No project has been opened yet" = "Chưa mở dự án nào"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Xem tệp"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "Edit file" = "Sửa tệp"
-# navigator/widgets/shell/shell/utilities.py:415
+# navigator/widgets/shell/shell/utilities.py:443
 "Set the interface option\n\"{option}\" ON first" = "Hãy BẬT trước tùy chọn giao diện\n\"{option}\""
-# navigator/widgets/shell/shell/utilities.py:282
+# navigator/widgets/shell/shell/utilities.py:308
 "Cannot save the key bindings: {error}" = "Không thể lưu phím tắt: {error}"
-# navigator/widgets/shell/shell/utilities.py:387
+# navigator/widgets/shell/shell/utilities.py:415
 "Cannot save the settings: {error}" = "Không thể lưu cài đặt: {error}"
 # navigator/widgets/shell/terminal_window/terminal_window.py:30
 "exit status {status}" = "mã thoát {status}"
@@ -6137,21 +6197,21 @@ flag = "VN"
 "{shown} of {lines} lines" = "{shown}/{lines} dòng"
 # navigator/widgets/viewer/file_viewer/file_viewer.py:239
 "Lines: {pattern}" = "Dòng: {pattern}"
-# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:438
 "No lines match" = "Không có dòng nào khớp"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"Markdown" = "Markdown"
-# navigator/widgets/viewer/file_viewer/markup_view.py:98
+# navigator/widgets/viewer/file_viewer/markup_view.py:100
 "Not a markup file, or too big to render" = "Không phải tệp markup, hoặc quá lớn để kết xuất"
-# navigator/widgets/viewer/file_viewer/markup_view.py:66, navigator/widgets/viewer/file_viewer/markup_view.py:228, navigator/lib/drives/base.py
+# navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "Ảnh"
-# navigator/widgets/viewer/file_viewer/markup_view.py:72
+# navigator/widgets/viewer/file_viewer/markup_view.py:73
 "reST" = "reST"
-# navigator/widgets/viewer/file_viewer/markup_view.py:94
-"This terminal draws no pictures" = "Terminal này không vẽ được ảnh"
+# navigator/widgets/viewer/file_viewer/markup_view.py:75
+"Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
+"This terminal draws no pictures" = "Terminal này không vẽ được ảnh"
+# navigator/widgets/viewer/file_viewer/markup_view.py:98
 "Too big to show as a picture" = "Quá lớn để hiện dạng ảnh"
-# navigator/widgets/viewer/file_viewer/markup_view.py:227
+# navigator/widgets/viewer/file_viewer/markup_view.py:229
 "{format} {width}×{height}" = "{format} {width}×{height}"
 # navigator/widgets/viewer/file_viewer/painting.py:311, navigator/widgets/viewer/file_viewer/painting.py:300
 "Reading..." = "Đang đọc..."
@@ -6161,33 +6221,33 @@ flag = "VN"
 "Byte {hex}, decimal {decimal}, octal {octal}, binary {binary}" = "Byte {hex}, thập phân {decimal}, bát phân {octal}, nhị phân {binary}"
 # navigator/widgets/viewer/file_viewer/painting.py:278
 "Character {char}" = "Ký tự {char}"
-# navigator/widgets/viewer/file_window/file_window.py:598, navigator/widgets/viewer/viewer_host.py:296
+# navigator/widgets/viewer/file_window/file_window.py:606, navigator/widgets/viewer/viewer_host.py:305
 "Only in the text view" = "Chỉ trong kiểu xem văn bản"
-# navigator/widgets/viewer/file_window/file_window.py:326
+# navigator/widgets/viewer/file_window/file_window.py:334
 "This file has no size to follow" = "Tệp này không có kích thước để theo dõi"
-# navigator/widgets/viewer/file_window/file_window.py:328
+# navigator/widgets/viewer/file_window/file_window.py:336
 "Not for a copy fetched from elsewhere" = "Không dùng cho bản sao lấy từ nơi khác"
-# navigator/widgets/viewer/file_window/file_window.py:330
+# navigator/widgets/viewer/file_window/file_window.py:338
 "Not while bytes typed over are not stored" = "Không được khi các byte gõ đè chưa được lưu"
-# navigator/widgets/viewer/file_window/file_window.py:332, navigator/widgets/viewer/file_window/file_window.py:622, navigator/widgets/viewer/file_window/file_window.py:617 ...
+# navigator/widgets/viewer/file_window/file_window.py:340, navigator/widgets/viewer/file_window/file_window.py:630, navigator/widgets/viewer/file_window/file_window.py:625 ...
 "Not while the markup is rendered" = "Không được khi markup đang được kết xuất"
-# navigator/widgets/viewer/file_window/file_window.py:600, navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/viewer_host.py:300
+# navigator/widgets/viewer/file_window/file_window.py:608, navigator/widgets/viewer/file_window/file_window.py:628, navigator/widgets/viewer/viewer_host.py:309
 "Not while lines are filtered" = "Không được khi các dòng đang được lọc"
 # navigator/widgets/viewer/file_window/file_window.py:85
 "View - {path}" = "Xem - {path}"
-# navigator/widgets/viewer/file_window/file_window.py:595
+# navigator/widgets/viewer/file_window/file_window.py:603
 "Nothing has been typed over in hex" = "Chưa gõ đè gì ở dạng hex"
-# navigator/widgets/viewer/file_window/file_window.py:611
+# navigator/widgets/viewer/file_window/file_window.py:619
 "Not for a file read across a network" = "Không dùng cho tệp đọc qua mạng"
-# navigator/widgets/viewer/file_window/file_window.py:612, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
+# navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
 "Nothing is open" = "Không có gì đang mở"
 # navigator/widgets/viewer/file_window/file_window.py:229
 "Information was modified. Save changes?" = "Thông tin đã bị sửa. Lưu thay đổi?"
-# navigator/widgets/viewer/file_window/file_window.py:267, navigator/widgets/viewer/file_window/file_window.py:279
+# navigator/widgets/viewer/file_window/file_window.py:274, navigator/widgets/viewer/file_window/file_window.py:286
 "Could not write to file {path}: {error}" = "Không thể ghi vào tệp {path}: {error}"
-# navigator/widgets/viewer/file_window/file_window.py:508
+# navigator/widgets/viewer/file_window/file_window.py:516
 "Not a tree" = "Không phải cây"
-# navigator/widgets/viewer/file_window/file_window.py:274
+# navigator/widgets/viewer/file_window/file_window.py:281
 "{path} has changed since it was opened. Nothing was written." = "{path} đã thay đổi từ khi mở. Không ghi gì cả."
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.py:41
 "Not a regular expression: {error}" = "Không phải biểu thức chính quy: {error}"
@@ -6199,7 +6259,7 @@ flag = "VN"
 "Nothing is under the cursor" = "Không có gì dưới con trỏ"
 # navigator/widgets/viewer/struct_window/struct_window.py:56
 "{format} View - {path}" = "Xem {format} - {path}"
-# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:306
+# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:315
 "Nothing has been searched for yet" = "Chưa tìm gì"
 # navigator/widgets/viewer/struct_window/struct_window.py:210
 "Line {line}, column {column}: {message}" = "Dòng {line}, cột {column}: {message}"
@@ -6207,7 +6267,7 @@ flag = "VN"
 "Too many nodes to open at once: open the branches one by one" = "Quá nhiều nút để mở cùng lúc: hãy mở từng nhánh"
 # navigator/widgets/viewer/struct_window/struct_window.py:190
 "Too big to show as a tree: more than {size} MiB" = "Quá lớn để hiện dạng cây: hơn {size} MiB"
-# navigator/widgets/viewer/viewer_host.py:298
+# navigator/widgets/viewer/viewer_host.py:307
 "Only in the hex and dump views" = "Chỉ trong kiểu xem hex và dump"
 # navigator/widgets/viewer/viewer_host.py:122
 "Save the file translated\nfrom {encoding} to UTF-8?" = "Lưu tệp đã chuyển\ntừ {encoding} sang UTF-8?"

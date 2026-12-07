@@ -59,7 +59,7 @@ flag = "RO"
 "~U~RI" = "~U~RI"
 # navigator/widgets/drives/link_manager/link_manager.nml:146
 "ssh opt~i~ons" = "Opțiuni ss~h~"
-# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards..." = "~R~edirecționări..."
 # navigator/widgets/drives/link_manager/link_manager.nml:168
 "Copy ~k~ey..." = "Cop~i~ere cheie..."
@@ -131,7 +131,7 @@ flag = "RO"
 "Save ~a~s..." = "Salvare ~c~a..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "Salvare ~t~oate..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:593
 "New ~v~iew" = "Vedere ~n~ouă"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "Deschiderea încă unei ferestre pe acest text"
@@ -391,15 +391,15 @@ flag = "RO"
 "Auto~i~ndent" = "~I~ndentare automată"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
 "~A~uto wrap" = "Încadrare ~a~utomată"
-# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~J~ustify on wrap" = "~J~ustificare la încadrare"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
 "Widen a wrapped line to the margin" = "Lărgirea liniei încadrate până la margine"
-# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~V~ertical blocks" = "Blocuri ~v~erticale"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
 "Mark column blocks instead of line ones" = "Marcarea blocurilor de coloane în loc de blocuri de linii"
-# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Opti~m~al fill" = "Umplere ~o~ptimă"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
 "Write blanks as tabs where they reach a tab stop" = "Scrierea spațiilor ca tabulatori acolo unde ating o oprire de tab"
@@ -413,7 +413,7 @@ flag = "RO"
 "Show long lines wrapped at the edge, the text unchanged" = "Afișarea liniilor lungi încadrate la margine, textul neschimbat"
 # navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "Previ~z~ualizare alăturată"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
 "Show a Markdown or HTML text rendered beside itself" = "Afișarea unui text Markdown sau HTML randat alături de el"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "~N~umere de linie"
@@ -477,9 +477,9 @@ flag = "RO"
 "~L~ine number" = "~L~inia"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:13
 "Format Margins" = "Margini"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:70
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:72
 "~L~eft margin" = "Marg. ~s~tângă"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:82
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:84
 "~R~ight margin" = "Marg. ~d~reaptă"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:40
 "~P~aragraph" = "~P~aragraf"
@@ -571,7 +571,7 @@ flag = "RO"
 "File system flags, such as immutable and append-only" = "Indicatori ai sistemului de fișiere, ca imutabil și doar adăugare"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:77
 "Mode" = "Mod"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:35 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:43 ...
 "O~w~ner" = "~P~roprietar"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:100
 "Others" = "Alții"
@@ -591,11 +591,11 @@ flag = "RO"
 "In a directory, only a file's owner may delete or rename it" = "Într-un director doar proprietarul unui fișier îl poate șterge sau redenumi"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:125
 "~O~ctal" = "~O~ctal"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:124
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:135
 "~U~ser" = "~U~tilizator"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:154, navigator/widgets/setup/colors_dialog/colors_dialog.nml:30
 "~G~roup" = "~G~rup"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:35
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:43
 "~D~ate" = "~D~ată"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:179, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/setup/country_page/country_page.nml:49 ...
 "~T~ime" = "O~r~ă"
@@ -737,7 +737,7 @@ flag = "RO"
 "C~R~ (classic Mac)" = "C~R~ (Mac clasic)"
 # navigator/widgets/file_ops/convert_text_dialog/convert_text_dialog.nml:68
 "Keep file ~t~imes" = "Păstrare ~m~omente"
-# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:421
+# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:452
 "Rename/move" = "Redenumire/mutare"
 # navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:69
 "~O~verwrite all existing files" = "~S~uprascriere toate fișierele existente"
@@ -767,7 +767,7 @@ flag = "RO"
 "Delete the originals once copied: a move" = "Ștergerea originalelor după copiere: o mutare"
 # navigator/widgets/file_ops/count_progress/count_progress.nml:15
 "Counting directory length" = "Calculare mărime director"
-# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:299 ...
+# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:314 ...
 "Delete" = "Ștergere"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:28
 "Do you wish to move to the Trash" = "Doriți să mutați la coș"
@@ -777,7 +777,7 @@ flag = "RO"
 "~R~ecursive delete" = "Ștergere ~r~ecursivă"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:48
 "Delete directories with everything in them" = "Ștergerea directoarelor cu tot ce conțin"
-# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/erasing.py:161
+# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Ștergere"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
 "Encrypt Files" = "Criptare fișiere"
@@ -789,7 +789,7 @@ flag = "RO"
 "ag~e~" = "ag~e~"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
 "Encrypt ~t~o" = "Criptare ~p~entru"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:669
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
 "~P~assphrase" = "Paro~l~ă"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
 "~R~ecipients' keys" = "~C~hei ale destinatarilor"
@@ -823,7 +823,7 @@ flag = "RO"
 "Make the archive's directories; off, every file goes straight into the target" = "Crearea directoarelor arhivei; oprit, fiecare fișier merge direct în țintă"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:60
 "Check the archive for errors, writing nothing" = "Verificarea arhivei de erori, fără a scrie nimic"
-# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21
+# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21, navigator/widgets/manager/manager/links.py:87
 "Create link" = "Creare legătură"
 # navigator/widgets/file_ops/link_dialog/link_dialog.nml:63, navigator/widgets/manager/advanced_search_dialog/advanced_search_dialog.nml:76
 "S~y~mbolic link" = "Legă~t~ură simbolică"
@@ -839,7 +839,7 @@ flag = "RO"
 "Point the link at a path relative to it, so the two can be moved together" = "Legătura indică o cale relativă la ea, ca să poată fi mutate împreună"
 # navigator/widgets/file_ops/link_target_dialog/link_target_dialog.nml:15
 "Edit link target" = "Editare țintă legătură"
-# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20
+# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20, navigator/widgets/file_ops/make_directory.py:110
 "Make directory" = "Creare director"
 # navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:37
 "~D~irectory name" = "Nume ~d~irector"
@@ -893,7 +893,7 @@ flag = "RO"
 "Give this answer for every file that is already there" = "Același răspuns pentru fiecare fișier care există deja"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "~S~uprascriere"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:783, navigator/widgets/manager/manager/encoding.py:554 ...
 "A~p~pend" = "~A~dăugare"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "~R~edenumire"
@@ -1053,11 +1053,11 @@ flag = "RO"
 "~L~abel" = "~E~tichetă"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "Configurare coloane"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156 ...
 "Show" = "Arată"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "~M~ărime"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:34, navigator/widgets/manager/manager/helpers.py:38
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:42, navigator/widgets/manager/manager/helpers.py:38
 "~A~ttributes" = "~A~tribute"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38
 "L~i~nks" = "~L~egături"
@@ -1471,7 +1471,7 @@ flag = "RO"
 "R~e~verse" = "In~v~ers"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:25
 "~D~isk Drive" = "~U~nitate"
-# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:500
+# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:540
 "Links" = "Legături"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:69 ...
 "Owner" = "Proprietar"
@@ -1607,55 +1607,57 @@ flag = "RO"
 "Memory for ~N~avigator" = "Memorie pentru ~N~avigator"
 # navigator/widgets/setup/drive_info_page/drive_info_page.nml:33
 "~I~nformation file" = "~F~ișier de informații"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:34
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:36
 "Editor options" = "Editor"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~C~reate backup files" = "~C~opii de rezervă"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~B~ackspace unindents" = "Bac~k~space deindentează"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Au~t~oBrackets" = "~P~aranteze automate"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~A~uto indent" = "~I~ndentare automată"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "A~u~towrap" = "Încadrare ~a~utomată"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~H~ighlight line" = "~E~vidențiere linie"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "H~i~ghlight column" = "Evidențiere co~l~oană"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~P~ersistent blocks" = "Bloc~u~ri persistente"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~O~verwrite blocks" = "Suprascriere ~b~locuri"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Lock ~f~ile" = "Blocare ~f~ișier"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Tab ~k~ey inserts tabs" = "Tasta Tab inserează ~t~ab"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Numere de linie"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
+"Language server" = "Server de limbaj"
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Band~ă~ de opțiuni"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:52
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
 "Viewer options" = "Vizualizator"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "He~x~ mode" = "Mod ~h~ex"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
 "~W~rap lines" = "~Î~ncadrare linii"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "Optio~n~ strip" = "Bandă de op~ț~iuni"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:94
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:96
 "Para~g~raph" = "Para~g~raf"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:106
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:108
 "Tab si~z~e" = "~M~ărime tab"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:117
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:119
 "Line ~d~ivisor (editor)" = "Sf~â~rșit linie (editor)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "LF" = "LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR+LF" = "CR+LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR" = "CR"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:138
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:140
 "Fallback ~e~ncoding" = "Codificare de ~r~ezervă"
 # navigator/widgets/setup/fm_defaults_page/fm_defaults_page.nml:78
 "Left panel in new Manager will be..." = "Panoul stâng în noul Manager va fi..."
@@ -1721,7 +1723,7 @@ flag = "RO"
 "Conte~x~t menu" = "Meniu conte~x~tual"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:106
 "Se~l~ect files" = "Selectare fi~ș~iere"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158
+# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:47
 "Off" = "Oprit"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125
 "Marked directories" = "Directoare marcate"
@@ -1823,6 +1825,30 @@ flag = "RO"
 "~P~review palette" = "~P~revizualizare paletă"
 # navigator/widgets/setup/palette_file_dialog/palette_file_dialog.nml:25
 "Paint the palette under the cursor in the box beside the list" = "Desenarea paletei de la cursor în caseta de lângă listă"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:15
+"Plugin catalogue" = "Catalog de pluginuri"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:26
+"~F~ind" = "~C~ăutare"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:66
+"~I~nstall" = "~I~nstalare"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:15, navigator/lib/help/pages.py:109, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:118 ...
+"Plugins" = "Pluginuri"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:29
+"~P~lugins" = "~P~luginuri"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~E~nable" = "~A~ctivare"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~D~isable" = "~D~ezactivare"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:69
+"~R~emove..." = "~E~liminare..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:78
+"~I~nstall..." = "~I~nstalare..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:87
+"Ca~t~alogue..." = "Ca~t~alog..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:96
+"~S~ettings..." = "~S~etări..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:105
+"Restart ~n~ow" = "~R~epornire"
 # navigator/widgets/setup/savers_page/savers_page.nml:30
 "~S~elected savers" = "~S~electate"
 # navigator/widgets/setup/savers_page/savers_page.nml:45
@@ -1843,7 +1869,7 @@ flag = "RO"
 "1~0~ minutes" = "1~0~ minute"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "Apelare cu ~m~ouse-ul"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1551, navigator/widgets/shell/commands.py:778
 "Settings" = "Setări"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Editorul și vizualizatorul interne, clipboardul, fișierele temporare, eșecurile și accesul root"
@@ -1863,13 +1889,13 @@ flag = "RO"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "Ce fișiere arată F3 randate: ca pagină, imagine, tabel, arbore sau bază de date"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Cum se comportă și arată panourile de fișiere"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:525
 "What the information panel (Ctrl+L) shows" = "Ce arată panoul de informații (Ctrl+L)"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:528
 "How a new file manager's panels start" = "Cum pornesc panourile unui nou manager de fișiere"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Coloanele unui panou pe disc, într-o listare Căutare: și într-o arhivă"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:534
 "Which files the panels show in which colour" = "Ce fișiere arată panourile în ce culoare"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Conexiuni la distanță: keep-alive, timpi de așteptare, legături inactive și fișiere modificate"
@@ -1881,13 +1907,13 @@ flag = "RO"
 "Startup" = "Pornire"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:796
 "Interface" = "Interfață"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:810
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:818
 "Confirmations" = "Confirmări"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:88
 "Savers" = "Protecții"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:664
 "Country" = "Țară"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:816
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:824
 "Editor/Viewer" = "Editor/vizualizator"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:97
 "Viewer types" = "Tipuri vizualizare"
@@ -2185,7 +2211,7 @@ flag = "RO"
 "Navigator?" = "Navigator?"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "Ieșire fără întrebare de acum (Opțiuni > Confirmări)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542 ...
 "~O~pen" = "~D~eschide"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "Despre, protecția de ecran, SmartPad, coșul și jocul"
@@ -2261,7 +2287,7 @@ flag = "RO"
 "Pro~j~ects" = "Proiecte"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Deschide un director ca proiect: arborele lui și fișierele în file"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "~L~istă..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Proiectele deschise anterior, cele mai noi primele"
@@ -2423,7 +2449,7 @@ flag = "RO"
 "Directory ~s~izes" = "Mă~r~imi directoare"
 # navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "Ce ocupă spațiul sub directorul panoului, cele mai mari întâi"
-# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~C~oș"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "~G~olire coș"
@@ -2499,9 +2525,9 @@ flag = "RO"
 "~D~isconnect" = "Dec~o~nectare"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "Închiderea unei conexiuni; panourile ei revin la disc"
-# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:561
 "Elevate ~r~oot access" = "Desc~h~idere acces root"
-# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:562
 "Open root access now: the console's shell and a step refused permission run as root" = "Deschiderea accesului root acum: shellul consolei și un pas refuzat rulează ca root"
 # navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "Le~g~ături salvate..."
@@ -2556,126 +2582,130 @@ flag = "RO"
 # navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "Fiecare pagină de configurare într-o casetă, pe file"
 # navigator/widgets/shell/main_menu/main_menu.nml:491
-"~C~onfiguration" = "~C~onfigurare"
+"~P~lugins..." = "~P~luginuri..."
 # navigator/widgets/shell/main_menu/main_menu.nml:493
-"S~y~stem Setup..." = "Configurare ~s~istem..."
+"Enable, disable, install and remove plugins" = "Activare, dezactivare, instalare și eliminare de pluginuri"
 # navigator/widgets/shell/main_menu/main_menu.nml:495
-"~S~tartup..." = "~P~ornire..."
+"~C~onfiguration" = "~C~onfigurare"
 # navigator/widgets/shell/main_menu/main_menu.nml:497
-"~I~nterface..." = "~I~nterfață..."
+"S~y~stem Setup..." = "Configurare ~s~istem..."
 # navigator/widgets/shell/main_menu/main_menu.nml:499
+"~S~tartup..." = "~P~ornire..."
+# navigator/widgets/shell/main_menu/main_menu.nml:501
+"~I~nterface..." = "~I~nterfață..."
+# navigator/widgets/shell/main_menu/main_menu.nml:503
 "~C~onfirmations..." = "~C~onfirmări..."
-# navigator/widgets/shell/main_menu/main_menu.nml:502
-"Screen sa~v~ers..." = "Protecții de ~e~cran..."
-# navigator/widgets/shell/main_menu/main_menu.nml:504
-"C~o~untry support..." = "Suport ~ț~ară..."
 # navigator/widgets/shell/main_menu/main_menu.nml:506
-"Comm~u~nications..." = "Com~u~nicații..."
+"Screen sa~v~ers..." = "Protecții de ~e~cran..."
 # navigator/widgets/shell/main_menu/main_menu.nml:508
-"Settings for remote connections" = "Setări pentru conexiunile la distanță"
+"C~o~untry support..." = "Suport ~ț~ară..."
 # navigator/widgets/shell/main_menu/main_menu.nml:510
+"Comm~u~nications..." = "Com~u~nicații..."
+# navigator/widgets/shell/main_menu/main_menu.nml:512
+"Settings for remote connections" = "Setări pentru conexiunile la distanță"
+# navigator/widgets/shell/main_menu/main_menu.nml:514
 "~E~ditor/Viewer..." = "Editor/~v~izualizator..."
-# navigator/widgets/shell/main_menu/main_menu.nml:513
-"~K~ey bindings..." = "Atribuire ~t~aste..."
-# navigator/widgets/shell/main_menu/main_menu.nml:515
-"~F~ile Manager" = "Manager de ~f~ișiere"
 # navigator/widgets/shell/main_menu/main_menu.nml:517
-"~S~etup..." = "~C~onfigurare..."
+"~K~ey bindings..." = "Atribuire ~t~aste..."
 # navigator/widgets/shell/main_menu/main_menu.nml:519
+"~F~ile Manager" = "Manager de ~f~ișiere"
+# navigator/widgets/shell/main_menu/main_menu.nml:521
+"~S~etup..." = "~C~onfigurare..."
+# navigator/widgets/shell/main_menu/main_menu.nml:523
 "~I~nformation panel..." = "Panou de ~i~nformații..."
-# navigator/widgets/shell/main_menu/main_menu.nml:522
+# navigator/widgets/shell/main_menu/main_menu.nml:526
 "New Manager ~d~efaults..." = "~V~alori implicite Manager nou..."
-# navigator/widgets/shell/main_menu/main_menu.nml:525
+# navigator/widgets/shell/main_menu/main_menu.nml:529
 "~C~olumn defaults..." = "C~o~loane implicite..."
-# navigator/widgets/shell/main_menu/main_menu.nml:527
-"The columns a new panel shows" = "Coloanele pe care le arată un panou nou"
-# navigator/widgets/shell/main_menu/main_menu.nml:528
-"~H~ighlight groups..." = "Grupuri de ~e~vidențiere..."
 # navigator/widgets/shell/main_menu/main_menu.nml:531
-"A~r~chives" = "A~r~hive"
-# navigator/widgets/shell/main_menu/main_menu.nml:533
-"Current archiver..." = "Arhivatorul curent..."
+"The columns a new panel shows" = "Coloanele pe care le arată un panou nou"
+# navigator/widgets/shell/main_menu/main_menu.nml:532
+"~H~ighlight groups..." = "Grupuri de ~e~vidențiere..."
 # navigator/widgets/shell/main_menu/main_menu.nml:535
-"~Q~uick run file edit..." = "Editare fișier ~Q~uick run..."
+"A~r~chives" = "A~r~hive"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Editarea quickrun.ini: comenzile rulate de Ctrl+Shift+F1 până la F10"
-# navigator/widgets/shell/main_menu/main_menu.nml:538
-"E~x~tension file edit..." = "Editare fișier e~x~tensii..."
-# navigator/widgets/shell/main_menu/main_menu.nml:540
-"Edit extensions.ini: what Enter runs for each kind of file" = "Editarea extensions.ini: ce rulează Enter pentru fiecare tip de fișier"
+"Current archiver..." = "Arhivatorul curent..."
+# navigator/widgets/shell/main_menu/main_menu.nml:539
+"~Q~uick run file edit..." = "Editare fișier ~Q~uick run..."
 # navigator/widgets/shell/main_menu/main_menu.nml:541
-"~H~ighlight file edit..." = "Editare fișier ~e~vidențiere..."
-# navigator/widgets/shell/main_menu/main_menu.nml:543
-"Edit highlight.ini: which syntax colours which file" = "Editarea highlight.ini: ce sintaxă colorează ce fișier"
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Editarea quickrun.ini: comenzile rulate de Ctrl+Shift+F1 până la F10"
+# navigator/widgets/shell/main_menu/main_menu.nml:542
+"E~x~tension file edit..." = "Editare fișier e~x~tensii..."
 # navigator/widgets/shell/main_menu/main_menu.nml:544
-"Macro file e~d~it..." = "Editare fișier ~m~acro..."
-# navigator/widgets/shell/main_menu/main_menu.nml:546
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Editarea macros.ini: macrourile editorului, oferite de Ctrl+J 0"
+"Edit extensions.ini: what Enter runs for each kind of file" = "Editarea extensions.ini: ce rulează Enter pentru fiecare tip de fișier"
+# navigator/widgets/shell/main_menu/main_menu.nml:545
+"~H~ighlight file edit..." = "Editare fișier ~e~vidențiere..."
+# navigator/widgets/shell/main_menu/main_menu.nml:547
+"Edit highlight.ini: which syntax colours which file" = "Editarea highlight.ini: ce sintaxă colorează ce fișier"
 # navigator/widgets/shell/main_menu/main_menu.nml:548
-"Lang~u~age servers file edit..." = "Editare fișier servere de lim~b~aj..."
+"Macro file e~d~it..." = "Editare fișier ~m~acro..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Edit lsp.ini: which language server the editor uses for which file" = "Editarea lsp.ini: ce server de limbaj folosește editorul pentru ce fișier"
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"~G~lobal menu definition..." = "Definire meniu ~g~lobal..."
-# navigator/widgets/shell/main_menu/main_menu.nml:553
-"Edit the F2 user menu used everywhere" = "Editarea meniului utilizator F2 folosit peste tot"
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Editarea macros.ini: macrourile editorului, oferite de Ctrl+J 0"
+# navigator/widgets/shell/main_menu/main_menu.nml:552
+"Lang~u~age servers file edit..." = "Editare fișier servere de lim~b~aj..."
 # navigator/widgets/shell/main_menu/main_menu.nml:554
-"Local ~m~enu definition..." = "Definire meniu ~l~ocal..."
-# navigator/widgets/shell/main_menu/main_menu.nml:556
-"Edit this directory's own F2 user menu" = "Editarea meniului utilizator F2 propriu al acestui director"
+"Edit lsp.ini: which language server the editor uses for which file" = "Editarea lsp.ini: ce server de limbaj folosește editorul pentru ce fișier"
+# navigator/widgets/shell/main_menu/main_menu.nml:555
+"~G~lobal menu definition..." = "Definire meniu ~g~lobal..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
-"~V~iewers..." = "~V~izualizatoare..."
-# navigator/widgets/shell/main_menu/main_menu.nml:559
-"Edit viewers.ini: the external viewer for each kind of file" = "Editarea viewers.ini: vizualizatorul extern pentru fiecare tip de fișier"
+"Edit the F2 user menu used everywhere" = "Editarea meniului utilizator F2 folosit peste tot"
+# navigator/widgets/shell/main_menu/main_menu.nml:558
+"Local ~m~enu definition..." = "Definire meniu ~l~ocal..."
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~E~ditors..." = "Ed~i~toare..."
-# navigator/widgets/shell/main_menu/main_menu.nml:562
-"Edit editors.ini: the external editor for each kind of file" = "Editarea editors.ini: editorul extern pentru fiecare tip de fișier"
+"Edit this directory's own F2 user menu" = "Editarea meniului utilizator F2 propriu al acestui director"
+# navigator/widgets/shell/main_menu/main_menu.nml:561
+"~V~iewers..." = "~V~izualizatoare..."
+# navigator/widgets/shell/main_menu/main_menu.nml:563
+"Edit viewers.ini: the external viewer for each kind of file" = "Editarea viewers.ini: vizualizatorul extern pentru fiecare tip de fișier"
 # navigator/widgets/shell/main_menu/main_menu.nml:564
-"~S~ave desktop" = "Salvare des~k~top"
+"~E~ditors..." = "Ed~i~toare..."
 # navigator/widgets/shell/main_menu/main_menu.nml:566
+"Edit editors.ini: the external editor for each kind of file" = "Editarea editors.ini: editorul extern pentru fiecare tip de fișier"
+# navigator/widgets/shell/main_menu/main_menu.nml:568
+"~S~ave desktop" = "Salvare des~k~top"
+# navigator/widgets/shell/main_menu/main_menu.nml:570
 "Keep the open windows, to have them back later" = "Păstrarea ferestrelor deschise, pentru a le avea înapoi mai târziu"
-# navigator/widgets/shell/main_menu/main_menu.nml:567
-"~L~oad desktop" = "Încărcare ~d~esktop"
-# navigator/widgets/shell/main_menu/main_menu.nml:569
-"Replace these windows with the ones last saved" = "Înlocuirea acestor ferestre cu cele salvate ultima dată"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"C~o~lors..." = "C~u~lori..."
+"~L~oad desktop" = "Încărcare ~d~esktop"
 # navigator/widgets/shell/main_menu/main_menu.nml:573
-"S~t~ore palette" = "S~t~ocare paletă"
+"Replace these windows with the ones last saved" = "Înlocuirea acestor ferestre cu cele salvate ultima dată"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"Save the colours as a theme of your own" = "Salvarea culorilor ca temă proprie"
-# navigator/widgets/shell/main_menu/main_menu.nml:576
-"Lo~a~d palette" = "Încărc~a~re paletă"
-# navigator/widgets/shell/main_menu/main_menu.nml:578
-"Use colours saved in a file" = "Folosirea culorilor salvate într-un fișier"
+"C~o~lors..." = "C~u~lori..."
+# navigator/widgets/shell/main_menu/main_menu.nml:577
+"S~t~ore palette" = "S~t~ocare paletă"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
-"~W~indow" = "F~e~reastră"
+"Save the colours as a theme of your own" = "Salvarea culorilor ca temă proprie"
+# navigator/widgets/shell/main_menu/main_menu.nml:580
+"Lo~a~d palette" = "Încărc~a~re paletă"
 # navigator/widgets/shell/main_menu/main_menu.nml:582
-"Arrange, switch between and close windows" = "Aranjarea, comutarea și închiderea ferestrelor"
+"Use colours saved in a file" = "Folosirea culorilor salvate într-un fișier"
 # navigator/widgets/shell/main_menu/main_menu.nml:583
+"~W~indow" = "F~e~reastră"
+# navigator/widgets/shell/main_menu/main_menu.nml:586
+"Arrange, switch between and close windows" = "Aranjarea, comutarea și închiderea ferestrelor"
+# navigator/widgets/shell/main_menu/main_menu.nml:587
 "~T~ile" = "~M~ozaic"
-# navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/shell/main_menu/main_menu.nml:589
 "C~a~scade" = "C~a~scadă"
-# navigator/widgets/shell/main_menu/main_menu.nml:591
-"Open another window on this editor's text" = "Deschiderea încă unei ferestre pe textul acestui editor"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Cl~o~se all" = "Închide ~t~oate"
 # navigator/widgets/shell/main_menu/main_menu.nml:595
+"Open another window on this editor's text" = "Deschiderea încă unei ferestre pe textul acestui editor"
+# navigator/widgets/shell/main_menu/main_menu.nml:596
+"Cl~o~se all" = "Închide ~t~oate"
+# navigator/widgets/shell/main_menu/main_menu.nml:599
 "~S~ize/Move" = "~D~imensionare/mutare"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:601
 "Move and size the window with the keyboard" = "Mutarea și dimensionarea ferestrei cu tastatura"
-# navigator/widgets/shell/main_menu/main_menu.nml:598
-"~Z~oom" = "Mă~r~ire"
-# navigator/widgets/shell/main_menu/main_menu.nml:600
-"~N~ext" = "~U~rmătoarea"
 # navigator/widgets/shell/main_menu/main_menu.nml:602
+"~Z~oom" = "Mă~r~ire"
+# navigator/widgets/shell/main_menu/main_menu.nml:604
+"~N~ext" = "~U~rmătoarea"
+# navigator/widgets/shell/main_menu/main_menu.nml:606
 "~P~revious" = "Ant~e~rioara"
-# navigator/widgets/shell/main_menu/main_menu.nml:609
-"All the windows, to switch to one or close it" = "Toate ferestrele, pentru a comuta la una sau a o închide"
-# navigator/widgets/shell/main_menu/main_menu.nml:611
-"~B~ackground operation..." = "Operație în ~f~undal..."
 # navigator/widgets/shell/main_menu/main_menu.nml:613
+"All the windows, to switch to one or close it" = "Toate ferestrele, pentru a comuta la una sau a o închide"
+# navigator/widgets/shell/main_menu/main_menu.nml:615
+"~B~ackground operation..." = "Operație în ~f~undal..."
+# navigator/widgets/shell/main_menu/main_menu.nml:617
 "Bring back the progress box of a copy or an erase running in the background" = "Readucerea casetei de progres a unei copieri sau ștergeri care rulează în fundal"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Parametri meniu"
@@ -2993,7 +3023,7 @@ flag = "RO"
 "Encod~i~ng..." = "C~o~dificare..."
 # navigator/widgets/viewer/file_window/file_window.nml:247
 "The code page the file is read in" = "Pagina de cod în care se citește fișierul"
-# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:438
 "Filter lines" = "Filtrare linii"
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:21
 "~S~how lines containing" = "~A~fișare linii care conțin"
@@ -3055,27 +3085,27 @@ flag = "RO"
 "~F~irst row is a header" = "Primul rând ~e~ antet"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~x~"
-# navigator/__main__.py:758
+# navigator/__main__.py:826
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Clipboardul desktopului nu a putut fi citit, așa că Navigator a lipit propria ultimă copie. Instalați xclip sau xsel (X11), sau wl-clipboard (Wayland), pentru a partaja clipboardul cu alte programe."
-# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:614, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:311
 "A program in the console has the keys" = "Un program din consolă are tastele"
-# navigator/__main__.py:562
+# navigator/__main__.py:616
 "The console is over the windows: Alt-X is the program's" = "Consola e peste ferestre: Alt-X e al programului"
-# navigator/__main__.py:674
+# navigator/__main__.py:741
 "{n} operation is running in the background. Stop it and quit?" = ["{n} operație rulează în fundal. O opriți și ieșiți?", "{n} operații rulează în fundal. Le opriți și ieșiți?", "{n} de operații rulează în fundal. Le opriți și ieșiți?"]
-# navigator/__main__.py:220
+# navigator/__main__.py:253
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "În tmux, Navigator nu poate opri gestionarea textului de la dreapta la stânga a terminalului. Dacă ebraica sau araba se citesc invers, opriți-o în setările terminalului."
-# navigator/__main__.py:565
+# navigator/__main__.py:619
 "The command line is hidden" = "Linia de comandă e ascunsă"
-# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:622, navigator/widgets/shell/shell/shell.py:347
 "The editor has the keys" = "Editorul are tastele"
-# navigator/__main__.py:222
+# navigator/__main__.py:255
 "Right-to-left text" = "Text de la dreapta la stânga"
-# navigator/__main__.py:1161
+# navigator/__main__.py:1307
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: {n} pas de curățare a eșuat la ieșire; vedeți {log}", "nav: {n} pași de curățare au eșuat la ieșire; vedeți {log}", "nav: {n} de pași de curățare au eșuat la ieșire; vedeți {log}"]
-# navigator/__main__.py:763
+# navigator/__main__.py:831
 "Clipboard" = "Clipboard"
-# navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
+# navigator/__main__.py:286, navigator/widgets/manager/manager/opening.py:580, navigator/widgets/manager/manager/opening.py:635 ...
 "Cannot edit file" = "Fișierul nu poate fi editat"
 # navigator/commands.py:30
 "Record" = "Înregistrare"
@@ -3129,11 +3159,11 @@ flag = "RO"
 "Last used {time}" = "Folosit ultima dată {time}"
 # navigator/lib/config/file_history.py:168, navigator/widgets/editor/loading.py:71
 "Reading file" = "Citire fișier"
-# navigator/lib/config/usermenu.py:401
+# navigator/lib/config/usermenu.py:440
 "Asks for parameters first" = "Cere mai întâi parametri"
-# navigator/lib/config/usermenu.py:403
+# navigator/lib/config/usermenu.py:442
 "Its output becomes the active panel's listing" = "Ieșirea lui devine listarea panoului activ"
-# navigator/lib/config/usermenu.py:405
+# navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Rulează într-o fereastră proprie"
 # navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
 "adb: command not found" = "adb: comandă negăsită"
@@ -3151,7 +3181,7 @@ flag = "RO"
 "{kind} archives need 7-Zip: install 7zip (7zz) or p7zip (7z)" = "Arhivele {kind} au nevoie de 7-Zip: instalați 7zip (7zz) sau p7zip (7z)"
 # navigator/lib/drives/arctool.py:467
 "rar exited with {returncode}" = "rar a ieșit cu {returncode}"
-# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:507
+# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:521
 "Remote drive {name} is not accessible" = "Unitatea la distanță {name} nu este accesibilă"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "Este un director"
@@ -3177,11 +3207,11 @@ flag = "RO"
 "Not on this GVfs mount" = "Nu e pe această montare GVfs"
 # navigator/lib/drives/gvfs.py:48
 "GVfs's FUSE bridge (gvfsd-fuse) is not running" = "Puntea FUSE a GVfs (gvfsd-fuse) nu rulează"
-# navigator/lib/drives/listing.py:125, navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:129, navigator/lib/drives/listing.py:252
 "UP--DIR" = "SUS--DIR"
-# navigator/lib/drives/listing.py:125, navigator/widgets/manager/sync_list/sync_list.py:314
+# navigator/lib/drives/listing.py:129, navigator/widgets/manager/sync_list/sync_list.py:314
 "DIR" = "DIR"
-# navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:252
 "SUB-DIR" = "SUB-DIR"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Arhiva se termină înaintea acestui membru"
@@ -3207,7 +3237,7 @@ flag = "RO"
 "Cannot reach {host}: {reason}" = "{host} nu poate fi atins: {reason}"
 # navigator/lib/drives/s3.py:628
 "{host} refused the AWS credentials: {strerror}" = "{host} a refuzat acreditările AWS: {strerror}"
-# navigator/lib/drives/sessions.py:220
+# navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Nicio unitate nu vorbește {scheme}://"
 # navigator/lib/drives/sftp.py:243
 "Cannot reach {host} through {via}: {reason}" = "{host} nu poate fi atins prin {via}: {reason}"
@@ -3219,7 +3249,7 @@ flag = "RO"
 "Not a regular file" = "Nu este un fișier obișnuit"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "blocat de alt program"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:849
+# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
 "no age identity file: set one in Options > Settings > Tools" = "niciun fișier de identitate age: setați unul în Opțiuni > Setări > Unelte"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} nu este instalat"
@@ -3253,7 +3283,7 @@ flag = "RO"
 "Disk full\n{path}" = "Disc plin\n{path}"
 # navigator/lib/file_ops/filecopy.py:1237
 "Could not rename file {path}\nto {to}\n{reason}" = "Fișierul {path} nu a putut fi redenumit\nîn {to}\n{reason}"
-# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:35
+# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:37
 "Could not create the directory {path}\n{reason}" = "Directorul {path} nu a putut fi creat\n{reason}"
 # navigator/lib/file_ops/filecopy.py:1239
 "Could not erase the file {path}\n{reason}" = "Fișierul {path} nu a putut fi șters\n{reason}"
@@ -3269,7 +3299,7 @@ flag = "RO"
 "Can not overwrite {name} with a directory" = "{name} nu poate fi suprascris cu un director"
 # navigator/lib/file_ops/filecopy.py:975, navigator/lib/file_ops/filecopy.py:855
 "{name} can not be copied to itself" = "{name} nu poate fi copiat în sine"
-# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:208
+# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:210
 "Cannot copy directory {name} into itself" = "Directorul {name} nu poate fi copiat în sine"
 # navigator/lib/file_ops/filecopy.py:860
 "Can not append to {name}: it is a link" = "Nu se poate adăuga la {name}: este o legătură"
@@ -3299,31 +3329,31 @@ flag = "RO"
 "[{token}] is not a placeholder" = "[{token}] nu este un substituent"
 # navigator/lib/file_ops/multirename.py:308
 "Not a regular expression: {reason}" = "Nu este o expresie regulată: {reason}"
-# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:127
+# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:139
 "a file of that name is already there" = "un fișier cu acest nume există deja"
-# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:129 ...
+# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:141 ...
 "Could not rename {old}\nto {new}: {reason}" = "{old} nu a putut fi redenumit\nîn {new}: {reason}"
 # navigator/lib/file_ops/multirename.py:314
 "Cannot replace with {text}: {reason}" = "Nu se poate înlocui cu {text}: {reason}"
 # navigator/lib/file_ops/multirename.py:544
 "{reason}; it is left as {name}" = "{reason}; e lăsat ca {name}"
-# navigator/lib/file_ops/splitfile.py:70
+# navigator/lib/file_ops/splitfile.py:71
 "A part must be at least one byte" = "O parte trebuie să aibă cel puțin un octet"
-# navigator/lib/file_ops/splitfile.py:345
+# navigator/lib/file_ops/splitfile.py:354
 "The parts cannot be combined over one of themselves" = "Părțile nu pot fi combinate peste una dintre ele"
-# navigator/lib/file_ops/splitfile.py:65
+# navigator/lib/file_ops/splitfile.py:66
 "{text} is not a size: write it as 100M, 1.44M, 4G or in bytes" = "{text} nu este o mărime: scrieți-o ca 100M, 1.44M, 4G sau în octeți"
-# navigator/lib/file_ops/splitfile.py:240
+# navigator/lib/file_ops/splitfile.py:244
 "{name} is no larger than one part" = "{name} nu e mai mare decât o parte"
-# navigator/lib/file_ops/splitfile.py:310
+# navigator/lib/file_ops/splitfile.py:319
 "{name} is not a part of a split file" = "{name} nu e o parte a unui fișier împărțit"
-# navigator/lib/file_ops/splitfile.py:326, navigator/lib/file_ops/splitfile.py:337
+# navigator/lib/file_ops/splitfile.py:335, navigator/lib/file_ops/splitfile.py:346
 "{name} is missing" = "{name} lipsește"
-# navigator/lib/file_ops/splitfile.py:382
+# navigator/lib/file_ops/splitfile.py:394
 "{name} does not match {crc}: a part is damaged" = "{name} nu se potrivește cu {crc}: o parte e deteriorată"
-# navigator/lib/file_ops/splitfile.py:339
+# navigator/lib/file_ops/splitfile.py:348
 "The parts of {name} do not add up to the size {crc} says" = "Părțile lui {name} nu dau mărimea indicată de {crc}"
-# navigator/lib/file_ops/splitfile.py:277
+# navigator/lib/file_ops/splitfile.py:285
 "{name} ended before its size said" = "{name} s-a terminat înainte de mărimea sa"
 # navigator/lib/file_ops/trash.py:182
 "No trash on this file system" = "Niciun coș pe acest sistem de fișiere"
@@ -3369,45 +3399,45 @@ flag = "RO"
 "Remove {name}, copied to {where}?" = "Eliminați {name}, copiat în {where}?"
 # navigator/lib/file_ops/undo.py:158
 "Restore {name} from the Trash?" = "Restaurați {name} din coș?"
-# navigator/lib/file_ops/uucode.py:566
+# navigator/lib/file_ops/uucode.py:574
 "Duplicate section {number} of file {name}" = "Secțiune duplicată {number} a fișierului {name}"
-# navigator/lib/file_ops/uucode.py:692
-"Can not interpret CheckSum format" = "Formatul sumei de control nu poate fi interpretat"
-# navigator/lib/file_ops/uucode.py:787
-"There is no UUCode stuff in this file" = "Nu există conținut UUCode în acest fișier"
-# navigator/lib/file_ops/uucode.py:601
-"Can not interpret section header" = "Antetul secțiunii nu poate fi interpretat"
-# navigator/lib/file_ops/uucode.py:638
-"File name expected" = "Se aștepta un nume de fișier"
-# navigator/lib/file_ops/uucode.py:662
-"Unexpected \"end\" encountered" = "\"end\" neașteptat"
-# navigator/lib/file_ops/uucode.py:721
-"Section {ranges} of file {name} ({total}) is absent" = ["Secțiunea {ranges} a fișierului {name} ({total}) lipsește", "Secțiunile {ranges} ale fișierului {name} ({total}) lipsesc", "Secțiunile {ranges} ale fișierului {name} ({total}) lipsesc"]
-# navigator/lib/file_ops/uucode.py:724
-"Failed to decode completely {name}" = "{name} nu a putut fi decodat complet"
-# navigator/lib/file_ops/uucode.py:527
-"Failed to decode {name}" = "{name} nu a putut fi decodat"
-# navigator/lib/file_ops/uucode.py:610
-"Maximal section number mismatch" = "Nepotrivire a numărului maxim de secțiune"
-# navigator/lib/file_ops/uucode.py:628
-"Invalid filetime number" = "Număr de moment al fișierului nevalid"
-# navigator/lib/file_ops/uucode.py:645
-"Filenames of \"section\" and \"begin\" mismatch" = "Numele de fișier din \"section\" și \"begin\" nu se potrivesc"
 # navigator/lib/file_ops/uucode.py:700
+"Can not interpret CheckSum format" = "Formatul sumei de control nu poate fi interpretat"
+# navigator/lib/file_ops/uucode.py:806
+"There is no UUCode stuff in this file" = "Nu există conținut UUCode în acest fișier"
+# navigator/lib/file_ops/uucode.py:609
+"Can not interpret section header" = "Antetul secțiunii nu poate fi interpretat"
+# navigator/lib/file_ops/uucode.py:646
+"File name expected" = "Se aștepta un nume de fișier"
+# navigator/lib/file_ops/uucode.py:670
+"Unexpected \"end\" encountered" = "\"end\" neașteptat"
+# navigator/lib/file_ops/uucode.py:735
+"Section {ranges} of file {name} ({total}) is absent" = ["Secțiunea {ranges} a fișierului {name} ({total}) lipsește", "Secțiunile {ranges} ale fișierului {name} ({total}) lipsesc", "Secțiunile {ranges} ale fișierului {name} ({total}) lipsesc"]
+# navigator/lib/file_ops/uucode.py:738
+"Failed to decode completely {name}" = "{name} nu a putut fi decodat complet"
+# navigator/lib/file_ops/uucode.py:535
+"Failed to decode {name}" = "{name} nu a putut fi decodat"
+# navigator/lib/file_ops/uucode.py:618
+"Maximal section number mismatch" = "Nepotrivire a numărului maxim de secțiune"
+# navigator/lib/file_ops/uucode.py:636
+"Invalid filetime number" = "Număr de moment al fișierului nevalid"
+# navigator/lib/file_ops/uucode.py:653
+"Filenames of \"section\" and \"begin\" mismatch" = "Numele de fișier din \"section\" și \"begin\" nu se potrivesc"
+# navigator/lib/file_ops/uucode.py:708
 "CRC error - {name}, Section {number}" = "Eroare CRC - {name}, secțiunea {number}"
-# navigator/lib/file_ops/uucode.py:702
+# navigator/lib/file_ops/uucode.py:710
 "Size mismatch - {name}, Section {number}" = "Nepotrivire de mărime - {name}, secțiunea {number}"
-# navigator/lib/file_ops/uucode.py:726
+# navigator/lib/file_ops/uucode.py:740
 "File is not terminated ({name})" = "Fișierul nu este terminat ({name})"
-# navigator/lib/file_ops/uucode.py:731
+# navigator/lib/file_ops/uucode.py:745
 "Size mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "Nepotrivire de mărime a fișierului {name}, listat={listed}, calculat={calculated}"
-# navigator/lib/file_ops/uucode.py:742
+# navigator/lib/file_ops/uucode.py:756
 "Can not create {name}: {reason}" = "{name} nu poate fi creat: {reason}"
-# navigator/lib/file_ops/uucode.py:734
+# navigator/lib/file_ops/uucode.py:748
 "CRC mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "Nepotrivire CRC a fișierului {name}, listat={listed}, calculat={calculated}"
-# navigator/lib/highlight/__init__.py:353, navigator/lib/highlight/__init__.py:358
+# navigator/lib/highlight/__init__.py:372, navigator/lib/highlight/__init__.py:377
 "plain" = "simplu"
-# navigator/lib/highlight/__init__.py:357, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
+# navigator/lib/highlight/__init__.py:376, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
 "auto" = "auto"
 # navigator/lib/system/desktop.py:160
 "xdg-open failed ({code})" = "xdg-open a eșuat ({code})"
@@ -3435,7 +3465,7 @@ flag = "RO"
 "Size: ~not counted~" = "Mărime: ~nenumărată~"
 # navigator/lib/system/diskinfo.py:249
 "Size: ~{n:,}~ byte" = ["Mărime: ~{n:,}~ octet", "Mărime: ~{n:,}~ octeți", "Mărime: ~{n:,}~ de octeți"]
-# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1163
+# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1201
 "~{n:,}~ byte" = ["~{n:,}~ octet", "~{n:,}~ octeți", "~{n:,}~ de octeți"]
 # navigator/lib/system/diskinfo.py:243
 "Name: ~{name}~" = "Nume: ~{name}~"
@@ -3465,7 +3495,7 @@ flag = "RO"
 "Links: ~{links}~, inode ~{inode}~" = "Legături: ~{links}~, inode ~{inode}~"
 # navigator/lib/system/diskinfo.py:265
 "Link to: ~{target}~" = "Legătură spre: ~{target}~"
-# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1161
+# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1199
 "No files in this directory" = "Niciun fișier în acest director"
 # navigator/lib/system/diskinfo.py:331
 "~{n:,}~ file with {total}" = ["~{n:,}~ fișier cu {total}", "~{n:,}~ fișiere cu {total}", "~{n:,}~ de fișiere cu {total}"]
@@ -3553,7 +3583,7 @@ flag = "RO"
 "The process has ended" = "Procesul s-a încheiat"
 # navigator/lib/system/processes.py:401
 "Process" = "Proces"
-# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:495 ...
+# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Nume"
 # navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
 "Command" = "Comandă"
@@ -3737,61 +3767,61 @@ flag = "RO"
 "Pictures other than PNG need Pillow: pip install {extra}" = "Imaginile care nu sunt PNG au nevoie de Pillow: pip install {extra}"
 # navigator/lib/viewer/pdf.py:70
 "Page {page} of {pages}" = "Pagina {page} din {pages}"
-# navigator/settings.py:271
+# navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "Aspect -- opțiunile --theme, --palette, --colors, --glyphs, --marks și --dim-modal"
-# navigator/settings.py:311
+# navigator/settings.py:323
 "Options > Configuration > System Setup (DN's dlgSystemSetup)" = "Opțiuni > Configurare > Configurare sistem (dlgSystemSetup din DN)"
-# navigator/settings.py:394
+# navigator/settings.py:406
 "Options > Configuration > Startup (DN's dlgStartupSetup)" = "Opțiuni > Configurare > Pornire (dlgStartupSetup din DN)"
-# navigator/settings.py:420
+# navigator/settings.py:432
 "Options > Configuration > Interface (DN's dlgInterfaceSetup)" = "Opțiuni > Configurare > Interfață (dlgInterfaceSetup din DN)"
-# navigator/settings.py:508
+# navigator/settings.py:520
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "Opțiuni > Configurare > Confirmări (dlgConfirmations din DN)"
-# navigator/settings.py:536
+# navigator/settings.py:548
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "Opțiuni > Configurare > Editor/vizualizator -- editorul (dlgEditorDefaults din DN)"
-# navigator/settings.py:627
+# navigator/settings.py:641
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "Opțiuni > Configurare > Editor/vizualizator -- vizualizatorul (dlgEditorDefaults din DN)"
-# navigator/settings.py:713
+# navigator/settings.py:727
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "Opțiuni > Manager de fișiere > Configurare (dlgFMSetup din DN)"
-# navigator/settings.py:801
+# navigator/settings.py:815
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "Opțiuni > Manager de fișiere > Valori implicite Manager nou (dlgFMDefaults din DN)"
-# navigator/settings.py:855
+# navigator/settings.py:869
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "Opțiuni > Manager de fișiere > Panou de informații (dlgDriveInfoSetup din DN)"
-# navigator/settings.py:894
+# navigator/settings.py:908
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "Opțiuni > Manager de fișiere > Coloane implicite (dlgColumnsDefaults din DN)"
-# navigator/settings.py:942
+# navigator/settings.py:956
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "Opțiuni > Manager de fișiere > Grupuri de evidențiere (dlgHighlightGroups din DN)"
-# navigator/settings.py:957
+# navigator/settings.py:971
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "Opțiuni > Configurare > Protecții de ecran (TSaversDialog din DN)"
-# navigator/settings.py:989
+# navigator/settings.py:1003
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "Opțiuni > Configurare > Suport țară (dlgCountrySetup din DN)"
-# navigator/settings.py:1040
+# navigator/settings.py:1054
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > Joc > Configurare (dlgGameSetup din DN)"
-# navigator/settings.py:1056
+# navigator/settings.py:1070
 "Utilities > Calculator (not DN's)" = "Utilitare > Calculator (nu din DN)"
-# navigator/settings.py:1077
+# navigator/settings.py:1091
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "Fișier > Codare UU / Decodare UU (dlgUUEncode, dlgUUDecode din DN)"
-# navigator/settings.py:1105
+# navigator/settings.py:1119
 "File > Split/combine (DN's dlgSplitFile)" = "Fișier > Împărțire/combinare (dlgSplitFile din DN)"
-# navigator/settings.py:1116
+# navigator/settings.py:1130
 "Make list file, Alt+L (DN's dlgMakeList)" = "Creare fișier listă, Alt+L (dlgMakeList din DN)"
-# navigator/settings.py:1127
+# navigator/settings.py:1141
 "File > Checksums > Calculate (not DN's)" = "Fișier > Sume de control > Calculare (nu din DN)"
-# navigator/settings.py:1142
+# navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Fișier > Codificare > Conversie text (nu din DN)"
-# navigator/settings.py:1164
+# navigator/settings.py:1178
 "File > Encryption (not DN's)" = "Fișier > Criptare (nu din DN)"
-# navigator/settings.py:1184
+# navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Panou > Comparare directoare > Sincronizare (nu din DN)"
-# navigator/settings.py:1202
+# navigator/settings.py:1216
 "Utilities > Process list (not DN's)" = "Utilitare > Listă de procese (nu din DN)"
-# navigator/settings.py:1212
+# navigator/settings.py:1226
 "Utilities > Services (not DN's)" = "Utilitare > Servicii (nu din DN)"
-# navigator/settings.py:1230
+# navigator/settings.py:1244
 "Utilities > System monitor (not DN's)" = "Utilitare > Monitor de sistem (nu din DN)"
-# navigator/settings.py:1242
+# navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Opțiuni > Configurare > Comunicații (cmSetupModem din DN)"
-# navigator/settings.py:1481
+# navigator/settings.py:1544
 "Settings could not be saved to {path}: {error}. They stay for this session." = "Setările nu au putut fi salvate în {path}: {error}. Rămân pentru această sesiune."
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "Modificările din {name} nu au putut fi scrise: {error}"
@@ -3809,25 +3839,27 @@ flag = "RO"
 "Archive password" = "Parola arhivei"
 # navigator/widgets/drives/archives.py:96
 "{name} is not an archive Navigator can read" = "{name} nu e o arhivă pe care Navigator o poate citi"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:109
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
+"{protocol} link" = "Legătură {protocol}"
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~P~artajare/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:113
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
 "~E~ndpoint" = "~E~ndpoint"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:114
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
 "~A~ccess key" = "Cheie de ~a~cces"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:115, navigator/widgets/drives/link_manager/link_manager.py:248
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
 "~B~ucket/dir" = "~B~ucket/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:123
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "~C~ontainer"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:128
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
 "~S~erial" = "~S~erie"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:132
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~D~istanță"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:74
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "Legătură GVfs/KIO ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:75
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Editare legătură GVfs/KIO ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:116
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
 "Encrypt with ~T~LS (HTTPS)" = "Criptare cu ~T~LS (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Editare legătură SSH (SFTP)"
@@ -3859,15 +3891,15 @@ flag = "RO"
 "rclone remote" = "Distanță rclone"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "Edit rclone remote link" = "Editare legătură distanță rclone"
-# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:226
+# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "Legătură GVfs/KIO"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, webdav://, gdrive://...)" = "~U~RI (mtp://, webdav://, gdrive://...)"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, dav://, google-drive://...)" = "~U~RI (mtp://, dav://, google-drive://...)"
-# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:547
+# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:562
 "{uri} is no place KIO reaches. It knows {schemes}" = "{uri} nu e un loc la care ajunge KIO. Cunoaște {schemes}"
-# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:548
+# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:563
 "{uri} is no place GVfs reaches. It knows {schemes}" = "{uri} nu e un loc la care ajunge GVfs. Cunoaște {schemes}"
 # navigator/widgets/drives/disk_image.py:138
 "{n} file system mounted" = ["{n} sistem de fișiere montat", "{n} sisteme de fișiere montate", "{n} de sisteme de fișiere montate"]
@@ -3907,119 +3939,119 @@ flag = "RO"
 "~A~ccept" = "~A~cceptare"
 # navigator/widgets/drives/host_key_query/host_key_query.py:20
 "The authenticity of host {host} can't be established.\n{type} key fingerprint is\n{fingerprint}" = "Autenticitatea gazdei {host} nu poate fi stabilită.\nAmprenta cheii {type} este\n{fingerprint}"
-# navigator/widgets/drives/link_manager/link_manager.py:233
+# navigator/widgets/drives/link_manager/link_manager.py:248
 "Added to Remote shell's ssh command, after Communications' own (-Y); SSH link's panel reads ~/.ssh/config alone" = "Adăugate la comanda ssh a shellului la distanță, după cele din Comunicații (-Y); panoul legăturii SSH citește doar ~/.ssh/config"
-# navigator/widgets/drives/link_manager/link_manager.py:237
+# navigator/widgets/drives/link_manager/link_manager.py:252
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Redirecționări de port (-L, -R, -D) deschise cu conexiunea panoului și ssh-ul shellului la distanță"
-# navigator/widgets/drives/link_manager/link_manager.py:240
-"Put your public key on the server (ssh-copy-id), so no password is asked" = "Punerea cheii publice pe server (ssh-copy-id), ca să nu se ceară parolă"
-# navigator/widgets/drives/link_manager/link_manager.py:244
-"Sh~a~re/dir" = "P~a~rtajare/dir"
-# navigator/widgets/drives/link_manager/link_manager.py:246
-"End~p~oint" = "End~p~oint"
-# navigator/widgets/drives/link_manager/link_manager.py:247
-"Access ~k~ey" = "Cheie de a~c~ces"
-# navigator/widgets/drives/link_manager/link_manager.py:254
-"Cont~a~iner" = "Cont~a~iner"
 # navigator/widgets/drives/link_manager/link_manager.py:255
-"Use~r~" = "Utiliz~a~tor"
-# navigator/widgets/drives/link_manager/link_manager.py:258
-"Se~r~ial" = "Se~r~ie"
+"Put your public key on the server (ssh-copy-id), so no password is asked" = "Punerea cheii publice pe server (ssh-copy-id), ca să nu se ceară parolă"
+# navigator/widgets/drives/link_manager/link_manager.py:259
+"Sh~a~re/dir" = "P~a~rtajare/dir"
 # navigator/widgets/drives/link_manager/link_manager.py:261
-"Empty: the container's working directory, or a device's /sdcard" = "Gol: directorul de lucru al containerului, sau /sdcard al unui dispozitiv"
-# navigator/widgets/drives/link_manager/link_manager.py:264
-"Re~m~ote" = "Dis~t~anță"
-# navigator/widgets/drives/link_manager/link_manager.py:265
-"A remote's name, as rclone config set it up" = "Numele unei distanțe, așa cum l-a configurat rclone config"
-# navigator/widgets/drives/link_manager/link_manager.py:268
-"Empty: the remote's root" = "Gol: rădăcina distanței"
+"End~p~oint" = "End~p~oint"
+# navigator/widgets/drives/link_manager/link_manager.py:262
+"Access ~k~ey" = "Cheie de a~c~ces"
+# navigator/widgets/drives/link_manager/link_manager.py:269
+"Cont~a~iner" = "Cont~a~iner"
 # navigator/widgets/drives/link_manager/link_manager.py:270
-"Set up, change or remove remotes with rclone config, in a window" = "Configurarea, schimbarea sau eliminarea distanțelor cu rclone config, într-o fereastră"
-# navigator/widgets/drives/link_manager/link_manager.py:538
-"Type a host to connect to" = "Tastați o gazdă la care să vă conectați"
-# navigator/widgets/drives/link_manager/link_manager.py:541
-"Type a URI to connect to" = "Tastați un URI la care să vă conectați"
-# navigator/widgets/drives/link_manager/link_manager.py:185
-"Remote shell" = "Shell la distanță"
+"Use~r~" = "Utiliz~a~tor"
+# navigator/widgets/drives/link_manager/link_manager.py:273
+"Se~r~ial" = "Se~r~ie"
+# navigator/widgets/drives/link_manager/link_manager.py:276
+"Empty: the container's working directory, or a device's /sdcard" = "Gol: directorul de lucru al containerului, sau /sdcard al unui dispozitiv"
+# navigator/widgets/drives/link_manager/link_manager.py:279
+"Re~m~ote" = "Dis~t~anță"
+# navigator/widgets/drives/link_manager/link_manager.py:280
+"A remote's name, as rclone config set it up" = "Numele unei distanțe, așa cum l-a configurat rclone config"
 # navigator/widgets/drives/link_manager/link_manager.py:283
-"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "De exemplu mtp://Phone/, webdav://host/dir sau gdrive://you@gmail.com/"
+"Empty: the remote's root" = "Gol: rădăcina distanței"
 # navigator/widgets/drives/link_manager/link_manager.py:285
+"Set up, change or remove remotes with rclone config, in a window" = "Configurarea, schimbarea sau eliminarea distanțelor cu rclone config, într-o fereastră"
+# navigator/widgets/drives/link_manager/link_manager.py:553
+"Type a host to connect to" = "Tastați o gazdă la care să vă conectați"
+# navigator/widgets/drives/link_manager/link_manager.py:556
+"Type a URI to connect to" = "Tastați un URI la care să vă conectați"
+# navigator/widgets/drives/link_manager/link_manager.py:200
+"Remote shell" = "Shell la distanță"
+# navigator/widgets/drives/link_manager/link_manager.py:298
+"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "De exemplu mtp://Phone/, webdav://host/dir sau gdrive://you@gmail.com/"
+# navigator/widgets/drives/link_manager/link_manager.py:300
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "De exemplu mtp://Phone/, dav://host/dir sau google-drive://you@gmail.com/"
-# navigator/widgets/drives/link_manager/link_manager.py:299
+# navigator/widgets/drives/link_manager/link_manager.py:314
 "New" = "Nou"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
+# navigator/widgets/drives/link_manager/link_manager.py:314, navigator/widgets/editor/commands.py:762
 "Save" = "Salvare"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Rulează"
-# navigator/widgets/drives/link_manager/link_manager.py:389
+# navigator/widgets/drives/link_manager/link_manager.py:404
 "No device is attached (is USB debugging on?)" = "Niciun dispozitiv atașat (e pornită depanarea USB?)"
-# navigator/widgets/drives/link_manager/link_manager.py:533
+# navigator/widgets/drives/link_manager/link_manager.py:548
 "Type a device's serial, or choose one below" = "Tastați seria unui dispozitiv, sau alegeți unul mai jos"
-# navigator/widgets/drives/link_manager/link_manager.py:535
+# navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "Tastați numele unei distanțe, sau alegeți una mai jos"
-# navigator/widgets/drives/link_manager/link_manager.py:537
+# navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Tastați numele unui container, sau alegeți unul mai jos"
-# navigator/widgets/drives/link_manager/link_manager.py:724
+# navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id nu este instalat (vine cu clientul OpenSSH)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (HTTPS)" = "Cr~i~ptare cu TLS (HTTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "Cr~i~ptare cu TLS (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:390
+# navigator/widgets/drives/link_manager/link_manager.py:405
 "rclone has no remotes: Configure... sets one up" = "rclone nu are distanțe: Configurare... creează una"
-# navigator/widgets/drives/link_manager/link_manager.py:391
+# navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Niciun container nu rulează"
-# navigator/widgets/drives/link_manager/link_manager.py:632
+# navigator/widgets/drives/link_manager/link_manager.py:647
 "Type its URI, then New keeps it" = "Tastați URI-ul, apoi Nou îl păstrează"
-# navigator/widgets/drives/link_manager/link_manager.py:642
+# navigator/widgets/drives/link_manager/link_manager.py:657
 "New connection" = "Conexiune nouă"
-# navigator/widgets/drives/link_manager/link_manager.py:676
+# navigator/widgets/drives/link_manager/link_manager.py:691
 "\"{name}\" saved" = "\"{name}\" salvată"
-# navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards ({n})..." = "~R~edirecționări ({n})..."
-# navigator/widgets/drives/link_manager/link_manager.py:778
+# navigator/widgets/drives/link_manager/link_manager.py:793
 "\"{name}\" deleted" = "\"{name}\" ștearsă"
-# navigator/widgets/drives/link_manager/link_manager.py:189
+# navigator/widgets/drives/link_manager/link_manager.py:204
 "Remote shell: {protocol}" = "Shell la distanță: {protocol}"
-# navigator/widgets/drives/link_manager/link_manager.py:342
+# navigator/widgets/drives/link_manager/link_manager.py:357
 "Changed — Save keeps it" = "Modificat — Salvare îl păstrează"
-# navigator/widgets/drives/link_manager/link_manager.py:360, navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Conectate"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375
 "Configured" = "Configurate"
-# navigator/widgets/drives/link_manager/link_manager.py:667
+# navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "O altă conexiune se numește \"{name}\""
-# navigator/widgets/drives/link_manager/link_manager.py:344
+# navigator/widgets/drives/link_manager/link_manager.py:359
 "Not saved — New keeps it" = "Nesalvat — Nou îl păstrează"
-# navigator/widgets/drives/link_manager/link_manager.py:574
+# navigator/widgets/drives/link_manager/link_manager.py:589
 "Save changes" = "Salvare modificări"
-# navigator/widgets/drives/link_manager/link_manager.py:760
+# navigator/widgets/drives/link_manager/link_manager.py:775
 "Key to copy" = "Cheia de copiat"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "Copy key" = "Copiere cheie"
-# navigator/widgets/drives/link_manager/link_manager.py:575
+# navigator/widgets/drives/link_manager/link_manager.py:590
 "Save changes to \"{name}\"?" = "Salvați modificările în \"{name}\"?"
-# navigator/widgets/drives/link_manager/link_manager.py:771, navigator/widgets/drives/links_dialog/links_dialog.py:165
+# navigator/widgets/drives/link_manager/link_manager.py:786, navigator/widgets/drives/links_dialog/links_dialog.py:177
 "Delete the link \"{name}\"?" = "Ștergeți legătura \"{name}\"?"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "There is no public key in {directory}. Make {key} (ed25519) and copy it?" = "Nu există nicio cheie publică în {directory}. Creați {key} (ed25519) și o copiați?"
-# navigator/widgets/drives/links_dialog/links_dialog.py:117, navigator/widgets/manager/manager/helpers.py:316
+# navigator/widgets/drives/links_dialog/links_dialog.py:126, navigator/widgets/manager/manager/helpers.py:343
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Legătură ~G~Vfs/KIO nouă (MTP, WebDAV...)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "Legătură SSH ~n~ouă (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "New ~F~TP link..." = "Legătură ~F~TP nouă..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Legătură S~M~B nouă (partajare Windows)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~3~ link (Amazon S3)..." = "Legătură S~3~ nouă (Amazon S3)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:300
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Legătură container ~D~ocker nouă..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:301
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
 "New ~P~odman container link..." = "Legătură container ~P~odman nouă..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:302
+# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
 "New ~A~ndroid device link (adb)..." = "Legătură dispozitiv ~A~ndroid nouă (adb)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:124
+# navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Legătură nouă"
 # navigator/widgets/drives/use_file.py:137
 "{n} file was changed. Upload it back?" = ["{n} fișier a fost modificat. Îl trimiteți înapoi?", "{n} fișiere au fost modificate. Le trimiteți înapoi?", "{n} de fișiere au fost modificate. Le trimiteți înapoi?"]
@@ -4029,9 +4061,9 @@ flag = "RO"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} s-a schimbat acolo de când a fost adus. Îl suprascrieți?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} a fost modificat. Îl trimiteți înapoi pe {place}?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:778, navigator/widgets/editor/edit_window/edit_window.py:1332 ...
 "Warning" = "Avertisment"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:417 ...
 "Cannot write {path}: {error}" = "{path} nu poate fi scris: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "Trimitere"
@@ -4047,7 +4079,7 @@ flag = "RO"
 "Copy block" = "Cop.bloc"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "Mut.bloc"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:104
 "Indent" = "Indent"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "Deindent"
@@ -4189,8 +4221,6 @@ flag = "RO"
 "Save all" = "Salv.tot"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Arborele proiectului"
-# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Server de limbaj"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Problema următoare"
 # navigator/widgets/editor/commands.py:799
@@ -4209,63 +4239,63 @@ flag = "RO"
 "Complete" = "Completare"
 # navigator/widgets/editor/commands.py:853
 "Parameter info" = "Informații despre parametri"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:203
+# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
 "Rename symbol" = "Redenumire simbol"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:268
+# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
 "Code actions" = "Acțiuni de cod"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) de pe linia {line} nu poate fi scris în {encoding}"
-# navigator/widgets/editor/edit_window/edit_window.py:571
+# navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "Nu pentru SmartPad"
-# navigator/widgets/editor/edit_window/edit_window.py:573
+# navigator/widgets/editor/edit_window/edit_window.py:586
 "Only for Markdown and HTML files" = "Doar pentru fișiere Markdown și HTML"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "Fără titlu"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
+# navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "Niciun bloc nu este marcat"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "Copy block to" = "Copiere bloc în"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "File ~N~ame" = "~N~ume fișier"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "Paste from File" = "Lipire din fișier"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "~P~aste from" = "~L~ipire din"
-# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542
 "Open a File" = "Deschidere fișier"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "Salvare fișier ca"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "~S~alvare fișier ca"
 # navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:618
+# navigator/widgets/editor/edit_window/edit_window.py:631
 "Drag to resize the preview" = "Trageți pentru a redimensiona previzualizarea"
-# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+# navigator/widgets/editor/edit_window/edit_window.py:631, navigator/widgets/manager/manager/sides.py:280
 "Double-click to split them evenly" = "Dublu clic pentru a le împărți egal"
 # navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "Editare - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:779, navigator/widgets/manager/manager/encoding.py:552, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "Fișierul {name}\nexistă deja.\nÎl suprascrieți?"
-# navigator/widgets/editor/edit_window/edit_window.py:1121
+# navigator/widgets/editor/edit_window/edit_window.py:1141
 "Print {n} line?" = ["Imprimați {n} linie?", "Imprimați {n} linii?", "Imprimați {n} de linii?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1129
+# navigator/widgets/editor/edit_window/edit_window.py:1149
 "Cannot print: {error}" = "Nu se poate imprima: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:395
+# navigator/widgets/editor/edit_window/edit_window.py:399
 "Confirm file save" = "Confirmare salvare fișier"
-# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "Șirul căutat nu a fost găsit"
-# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1062, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Informație"
-# navigator/widgets/editor/edit_window/edit_window.py:1042
+# navigator/widgets/editor/edit_window/edit_window.py:1062
 "{n} replace made" = ["S-a făcut {n} înlocuire", "S-au făcut {n} înlocuiri", "S-au făcut {n} de înlocuiri"]
-# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1206, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "{path} nu poate fi deschis: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:793
+# navigator/widgets/editor/edit_window/edit_window.py:806
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "Fișierul {name}\neste marcat doar citire.\nÎl modificați oricum?"
-# navigator/widgets/editor/edit_window/edit_window.py:1313
+# navigator/widgets/editor/edit_window/edit_window.py:1333
 "File {name} was modified. Save?" = "Fișierul {name} a fost modificat. Îl salvați?"
-# navigator/widgets/editor/edit_window/edit_window.py:396
+# navigator/widgets/editor/edit_window/edit_window.py:400
 "Save file {name}?" = "Salvați fișierul {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Această operație are nevoie de blocuri verticale"
@@ -4335,15 +4365,15 @@ flag = "RO"
 "Sa~v~e" = "~S~alvare"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "Unele modificări nu au fost făcute: fișiere de creat, redenumit sau șters"
-# navigator/widgets/editor/file_editor/refactoring.py:161
+# navigator/widgets/editor/file_editor/refactoring.py:165
 "Formatting changed nothing" = "Formatarea nu a schimbat nimic"
-# navigator/widgets/editor/file_editor/refactoring.py:200, navigator/widgets/editor/file_editor/refactoring.py:195
+# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
 "This cannot be renamed" = "Acesta nu poate fi redenumit"
-# navigator/widgets/editor/file_editor/refactoring.py:202, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
+# navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~N~ume nou"
-# navigator/widgets/editor/file_editor/refactoring.py:212
+# navigator/widgets/editor/file_editor/refactoring.py:216
 "Nothing was renamed" = "Nimic nu a fost redenumit"
-# navigator/widgets/editor/file_editor/refactoring.py:248
+# navigator/widgets/editor/file_editor/refactoring.py:252
 "The language server offers nothing to do here" = "Serverul de limbaj nu oferă nimic de făcut aici"
 # navigator/widgets/editor/file_editor/symbols.py:113
 "This text is not open on a language server" = "Acest text nu este deschis pe un server de limbaj"
@@ -4393,63 +4423,63 @@ flag = "RO"
 "~S~ave with encoding" = "~S~alvare cu codificare"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "Scriere fișier"
-# navigator/widgets/editor/option_items.py:133
+# navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:128
+# navigator/widgets/editor/option_items.py:129
 "Img" = "Img"
-# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:132
+# navigator/widgets/editor/option_items.py:133
 "RST" = "RST"
-# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+# navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "Text"
-# navigator/widgets/editor/option_items.py:101
-"Insert or overwrite" = "Inserare sau suprascriere"
-# navigator/widgets/editor/option_items.py:103
-"Indent new lines automatically" = "Indentarea automată a liniilor noi"
-# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
-"Wrap" = "Înc"
-# navigator/widgets/editor/option_items.py:108
-"Wrap lines at the right margin" = "Încadrarea liniilor la marginea dreaptă"
-# navigator/widgets/editor/option_items.py:109
-"Brk" = "Par"
-# navigator/widgets/editor/option_items.py:109
-"Close brackets automatically" = "Închiderea automată a parantezelor"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Hi" = "Sin"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Highlight the syntax" = "Evidențierea sintaxei"
-# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
-"Show hidden characters" = "Afișarea caracterelor ascunse"
-# navigator/widgets/editor/option_items.py:150, navigator/settings.py
-"Wrap long lines" = "Încadrarea liniilor lungi"
-# navigator/widgets/editor/option_items.py:100
-"Ovr" = "Sup"
-# navigator/widgets/editor/option_items.py:100
-"Ins" = "Ins"
 # navigator/widgets/editor/option_items.py:102
+"Insert or overwrite" = "Inserare sau suprascriere"
+# navigator/widgets/editor/option_items.py:104
+"Indent new lines automatically" = "Indentarea automată a liniilor noi"
+# navigator/widgets/editor/option_items.py:109, navigator/widgets/editor/option_items.py:154
+"Wrap" = "Înc"
+# navigator/widgets/editor/option_items.py:109
+"Wrap lines at the right margin" = "Încadrarea liniilor la marginea dreaptă"
+# navigator/widgets/editor/option_items.py:110
+"Brk" = "Par"
+# navigator/widgets/editor/option_items.py:110
+"Close brackets automatically" = "Închiderea automată a parantezelor"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Hi" = "Sin"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Highlight the syntax" = "Evidențierea sintaxei"
+# navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156
+"Show hidden characters" = "Afișarea caracterelor ascunse"
+# navigator/widgets/editor/option_items.py:154, navigator/settings.py
+"Wrap long lines" = "Încadrarea liniilor lungi"
+# navigator/widgets/editor/option_items.py:101
+"Ovr" = "Sup"
+# navigator/widgets/editor/option_items.py:101
+"Ins" = "Ins"
+# navigator/widgets/editor/option_items.py:103
 "Line or column blocks" = "Blocuri de linii sau de coloane"
-# navigator/widgets/editor/option_items.py:107
+# navigator/widgets/editor/option_items.py:108
 "Tab types tab characters" = "Tab scrie tabulatori"
-# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+# navigator/widgets/editor/option_items.py:119, navigator/widgets/editor/option_items.py:159
 "File type for highlighting" = "Tip de fișier pentru evidențiere"
-# navigator/widgets/editor/option_items.py:149
-"View as text, hex or dump" = "Vizualizare ca text, hex sau dump"
 # navigator/widgets/editor/option_items.py:153
+"View as text, hex or dump" = "Vizualizare ca text, hex sau dump"
+# navigator/widgets/editor/option_items.py:157
 "Character encoding" = "Codificarea caracterelor"
-# navigator/widgets/editor/option_items.py:159
+# navigator/widgets/editor/option_items.py:163
 "Show the markup rendered" = "Afișarea markupului randat"
-# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:115
+# navigator/widgets/editor/option_items.py:116
 "Split" = "Împ"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Hex" = "Hex"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Dump" = "Dump"
-# navigator/widgets/editor/preview_view/preview_view.py:138
+# navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Prea mare pentru randare"
 # navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "Proiect - {name}"
@@ -4611,7 +4641,7 @@ flag = "RO"
 "Speed {n:,} file/s" = ["Viteză {n:,} fișier/s", "Viteză {n:,} fișiere/s", "Viteză {n:,} de fișiere/s"]
 # navigator/widgets/file_ops/delete_progress/delete_progress.py:40
 "{done:,} of {total:,} ({percent}%)" = "{done:,} din {total:,} ({percent}%)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:804
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Chei"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
 "Name at least one recipient." = "Numiți cel puțin un destinatar."
@@ -4753,11 +4783,11 @@ flag = "RO"
 "This is the first page" = "Aceasta e prima pagină"
 # navigator/widgets/help/help_window/help_window.py:139
 "No link is selected" = "Nicio legătură nu este selectată"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~O~riginal size" = "Mărime ~o~riginală"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "Pa~c~ked size" = "Mărime ~c~ompr."
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~R~atio" = "~R~aport"
 # navigator/widgets/manager/commands.py:29
 "View" = "Vizual"
@@ -4767,7 +4797,7 @@ flag = "RO"
 "Ren" = "Redn"
 # navigator/widgets/manager/commands.py:91
 "SymLnk" = "SimLeg"
-# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:499
+# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:539
 "Attr" = "Atr"
 # navigator/widgets/manager/commands.py:145
 "MkDir" = "DirNou"
@@ -4811,7 +4841,7 @@ flag = "RO"
 "Testing {name}" = "Testare {name}"
 # navigator/widgets/manager/manager/archives.py:250
 "No errors found in {name}" = "Nicio eroare găsită în {name}"
-# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:535, navigator/widgets/manager/manager/encoding.py:786 ...
+# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:565, navigator/widgets/manager/manager/encoding.py:848 ...
 "and {n} more" = ["și încă {n}", "și încă {n}", "și încă {n}"]
 # navigator/widgets/manager/manager/archives.py:255
 "{n} error found in {name}:" = ["S-a găsit {n} eroare în {name}:", "S-au găsit {n} erori în {name}:", "S-au găsit {n} de erori în {name}:"]
@@ -4825,203 +4855,203 @@ flag = "RO"
 "Comparing files" = "Comparare fișiere"
 # navigator/widgets/manager/manager/compare.py:91
 "Both panels show the same directory." = "Ambele panouri arată același director."
-# navigator/widgets/manager/manager/copying.py:261
+# navigator/widgets/manager/manager/copying.py:263
 "To {path}" = "În {path}"
-# navigator/widgets/manager/manager/copying.py:66
+# navigator/widgets/manager/manager/copying.py:68
 "Print {n} file?" = ["Imprimați {n} fișier?", "Imprimați {n} fișiere?", "Imprimați {n} de fișiere?"]
-# navigator/widgets/manager/manager/copying.py:250
-"~C~opy here" = "~C~opiere aici"
-# navigator/widgets/manager/manager/copying.py:251
-"~M~ove here" = "~M~utare aici"
 # navigator/widgets/manager/manager/copying.py:252
-"~S~ymlink here" = "Legătură ~s~imbolică aici"
+"~C~opy here" = "~C~opiere aici"
 # navigator/widgets/manager/manager/copying.py:253
+"~M~ove here" = "~M~utare aici"
+# navigator/widgets/manager/manager/copying.py:254
+"~S~ymlink here" = "Legătură ~s~imbolică aici"
+# navigator/widgets/manager/manager/copying.py:255
 "~R~elative symlink here" = "Legătură simbolică ~r~elativă aici"
-# navigator/widgets/manager/manager/copying.py:225
+# navigator/widgets/manager/manager/copying.py:227
 "Do you wish to move {n} file to the Trash?" = ["Doriți să mutați {n} fișier la coș?", "Doriți să mutați {n} fișiere la coș?", "Doriți să mutați {n} de fișiere la coș?"]
-# navigator/widgets/manager/manager/copying.py:230
+# navigator/widgets/manager/manager/copying.py:232
 "Do you wish to delete {n} file?" = ["Doriți să ștergeți {n} fișier?", "Doriți să ștergeți {n} fișiere?", "Doriți să ștergeți {n} de fișiere?"]
-# navigator/widgets/manager/manager/copying.py:64
+# navigator/widgets/manager/manager/copying.py:66
 "Print file {name}?" = "Imprimați fișierul {name}?"
-# navigator/widgets/manager/manager/copying.py:381
+# navigator/widgets/manager/manager/copying.py:404
 "Times, permissions or owner were not kept on {n} file: {path}: {reason}" = ["Momentele, permisiunile sau proprietarul nu au fost păstrate pe {n} fișier: {path}: {reason}", "Momentele, permisiunile sau proprietarul nu au fost păstrate pe {n} fișiere: {path}: {reason}", "Momentele, permisiunile sau proprietarul nu au fost păstrate pe {n} de fișiere: {path}: {reason}"]
-# navigator/widgets/manager/manager/copying.py:223
+# navigator/widgets/manager/manager/copying.py:225
 "Do you wish to move {name} to the Trash?" = "Doriți să mutați {name} la coș?"
-# navigator/widgets/manager/manager/copying.py:228
+# navigator/widgets/manager/manager/copying.py:230
 "Do you wish to delete {name}?" = "Doriți să ștergeți {name}?"
-# navigator/widgets/manager/manager/copying.py:483, navigator/lib/appearance/palette.py
+# navigator/widgets/manager/manager/copying.py:514, navigator/lib/appearance/palette.py
 "Navigator" = "Navigator"
-# navigator/widgets/manager/manager/copying.py:584, navigator/widgets/manager/manager/copying.py:594
+# navigator/widgets/manager/manager/copying.py:622, navigator/widgets/manager/manager/copying.py:632
 "Finished" = "Terminat"
-# navigator/widgets/manager/manager/copying.py:594, navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:632, navigator/widgets/manager/manager/copying.py:624
 "Stopped" = "Oprit"
-# navigator/widgets/manager/manager/copying.py:516
+# navigator/widgets/manager/manager/copying.py:547
 "Waiting for an answer" = "Așteaptă un răspuns"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:44
 "Failed" = "Eșuat"
-# navigator/widgets/manager/manager/copying.py:584
+# navigator/widgets/manager/manager/copying.py:622
 "Finished: {what}" = "Terminat: {what}"
-# navigator/widgets/manager/manager/copying.py:615, navigator/widgets/manager/manager/links.py:115
+# navigator/widgets/manager/manager/copying.py:653, navigator/widgets/manager/manager/links.py:124
 "Would you like to create directory {path}?" = "Doriți să creați directorul {path}?"
-# navigator/widgets/manager/manager/copying.py:621
+# navigator/widgets/manager/manager/copying.py:659
 "There is not enough room\non {drive} to copy\nfile {name}. Copy other files?" = "Nu există destul spațiu\npe {drive} pentru a copia\nfișierul {name}. Copiați celelalte fișiere?"
-# navigator/widgets/manager/manager/copying.py:515
+# navigator/widgets/manager/manager/copying.py:546
 "Waiting for an answer: {what}" = "Așteaptă un răspuns: {what}"
-# navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:624
 "Stopped: {what}" = "Oprit: {what}"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626
 "Failed: {what}" = "Eșuat: {what}"
-# navigator/widgets/manager/manager/copying.py:551
+# navigator/widgets/manager/manager/copying.py:582
 "Abort operation?" = "Abandonați operația?"
-# navigator/widgets/manager/manager/copying.py:93
+# navigator/widgets/manager/manager/copying.py:95
 "Cannot print {name}: {reason}" = "{name} nu poate fi imprimat: {reason}"
-# navigator/widgets/manager/manager/encoding.py:388
+# navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Calculare sume de control"
-# navigator/widgets/manager/manager/encoding.py:572
+# navigator/widgets/manager/manager/encoding.py:602
 "Encrypting" = "Criptare"
-# navigator/widgets/manager/manager/encoding.py:631
+# navigator/widgets/manager/manager/encoding.py:685
 "Decrypting" = "Decriptare"
-# navigator/widgets/manager/manager/encoding.py:725
+# navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Conversie"
-# navigator/widgets/manager/manager/encoding.py:830
+# navigator/widgets/manager/manager/encoding.py:892
 "{n} file already exists.\nOK to overwrite it?" = ["{n} fișier există deja.\nÎl suprascrieți?", "{n} fișiere există deja.\nLe suprascrieți?", "{n} de fișiere există deja.\nLe suprascrieți?"]
-# navigator/widgets/manager/manager/encoding.py:537
+# navigator/widgets/manager/manager/encoding.py:567
 "{n} file could not be read:" = ["{n} fișier nu a putut fi citit:", "{n} fișiere nu au putut fi citite:", "{n} de fișiere nu au putut fi citite:"]
-# navigator/widgets/manager/manager/encoding.py:812
+# navigator/widgets/manager/manager/encoding.py:874
 "{n} file converted" = ["{n} fișier convertit", "{n} fișiere convertite", "{n} de fișiere convertite"]
-# navigator/widgets/manager/manager/encoding.py:813
+# navigator/widgets/manager/manager/encoding.py:875
 "{n} file already so" = ["{n} fișier deja așa", "{n} fișiere deja așa", "{n} de fișiere deja așa"]
-# navigator/widgets/manager/manager/encoding.py:825
+# navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Conversie text"
-# navigator/widgets/manager/manager/encoding.py:848
+# navigator/widgets/manager/manager/encoding.py:910
 "wrong passphrase" = "frază de acces greșită"
-# navigator/widgets/manager/manager/encoding.py:850
+# navigator/widgets/manager/manager/encoding.py:912
 "no secret key for it" = "nicio cheie secretă pentru el"
-# navigator/widgets/manager/manager/encoding.py:60
+# navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Codare {name}"
-# navigator/widgets/manager/manager/encoding.py:113
+# navigator/widgets/manager/manager/encoding.py:119
 "Decoding {name}" = "Decodare {name}"
-# navigator/widgets/manager/manager/encoding.py:764
+# navigator/widgets/manager/manager/encoding.py:826
 "Convert them as root?" = "Le convertiți ca root?"
-# navigator/widgets/manager/manager/encoding.py:787
+# navigator/widgets/manager/manager/encoding.py:849
 "{n} file was refused permission:" = ["{n} fișier a fost refuzat:", "{n} fișiere au fost refuzate:", "{n} de fișiere au fost refuzate:"]
-# navigator/widgets/manager/manager/encoding.py:806
+# navigator/widgets/manager/manager/encoding.py:868
 "looks binary" = "pare binar"
-# navigator/widgets/manager/manager/encoding.py:807
+# navigator/widgets/manager/manager/encoding.py:869
 "not UTF-8, and no encoding was chosen to read it as" = "nu e UTF-8, și nu s-a ales nicio codificare pentru citire"
-# navigator/widgets/manager/manager/encoding.py:810
+# navigator/widgets/manager/manager/encoding.py:872
 "too large" = "prea mare"
-# navigator/widgets/manager/manager/encoding.py:816
+# navigator/widgets/manager/manager/encoding.py:878
 "{n} file left alone:" = ["{n} fișier lăsat în pace:", "{n} fișiere lăsate în pace:", "{n} de fișiere lăsate în pace:"]
-# navigator/widgets/manager/manager/encoding.py:817
+# navigator/widgets/manager/manager/encoding.py:879
 "{n} file could not be converted:" = ["{n} fișier nu a putut fi convertit:", "{n} fișiere nu au putut fi convertite:", "{n} de fișiere nu au putut fi convertite:"]
-# navigator/widgets/manager/manager/encoding.py:279
+# navigator/widgets/manager/manager/encoding.py:298
 "The input file is too small to UU-Encode." = "Fișierul de intrare e prea mic pentru codare UU."
-# navigator/widgets/manager/manager/encoding.py:431
+# navigator/widgets/manager/manager/encoding.py:457
 "{n} checksum file already exists.\nOK to overwrite it?" = ["{n} fișier de sume de control există deja.\nÎl suprascrieți?", "{n} fișiere de sume de control există deja.\nLe suprascrieți?", "{n} de fișiere de sume de control există deja.\nLe suprascrieți?"]
-# navigator/widgets/manager/manager/encoding.py:458
+# navigator/widgets/manager/manager/encoding.py:488
 "{n} checksum file could not be written:" = ["{n} fișier de sume de control nu a putut fi scris:", "{n} fișiere de sume de control nu au putut fi scrise:", "{n} de fișiere de sume de control nu au putut fi scrise:"]
-# navigator/widgets/manager/manager/encoding.py:486
+# navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Verificare sume de control"
-# navigator/widgets/manager/manager/encoding.py:589
+# navigator/widgets/manager/manager/encoding.py:621
 "Encrypt them as root?" = "Le criptați ca root?"
-# navigator/widgets/manager/manager/encoding.py:600
+# navigator/widgets/manager/manager/encoding.py:640
 "{n} file could not be encrypted:" = ["{n} fișier nu a putut fi criptat:", "{n} fișiere nu au putut fi criptate:", "{n} de fișiere nu au putut fi criptate:"]
-# navigator/widgets/manager/manager/encoding.py:660
+# navigator/widgets/manager/manager/encoding.py:716
 "Decrypt them as root?" = "Le decriptați ca root?"
-# navigator/widgets/manager/manager/encoding.py:664
+# navigator/widgets/manager/manager/encoding.py:720
 "The passphrase is wrong. Type it again:" = "Fraza de acces e greșită. Tastați-o din nou:"
-# navigator/widgets/manager/manager/encoding.py:666
+# navigator/widgets/manager/manager/encoding.py:722
 "{n} file needs a passphrase:" = ["{n} fișier are nevoie de o frază de acces:", "{n} fișiere au nevoie de o frază de acces:", "{n} de fișiere au nevoie de o frază de acces:"]
-# navigator/widgets/manager/manager/encoding.py:693
+# navigator/widgets/manager/manager/encoding.py:750
 "{n} file could not be decrypted:" = ["{n} fișier nu a putut fi decriptat:", "{n} fișiere nu au putut fi decriptate:", "{n} de fișiere nu au putut fi decriptate:"]
-# navigator/widgets/manager/manager/encoding.py:352
+# navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Împărțire {name}"
-# navigator/widgets/manager/manager/encoding.py:442
+# navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Scrieți fișierele lor de sume de control ca root?"
-# navigator/widgets/manager/manager/encoding.py:667
+# navigator/widgets/manager/manager/encoding.py:723
 "Passphrase" = "Frază de acces"
-# navigator/widgets/manager/manager/encoding.py:808
+# navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "codificarea nu poate scrie un caracter la {place}"
-# navigator/widgets/manager/manager/encoding.py:337
+# navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Combinare {name}"
-# navigator/widgets/manager/manager/encoding.py:639, navigator/widgets/manager/manager/manager.py:527
+# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
 "No encrypted file is tagged or at the cursor" = "Niciun fișier criptat nu e marcat sau la cursor"
-# navigator/widgets/manager/manager/erasing.py:113
-"OK to move {n} file to the Trash?" = ["Mutați {n} fișier la coș?", "Mutați {n} fișiere la coș?", "Mutați {n} de fișiere la coș?"]
 # navigator/widgets/manager/manager/erasing.py:115
+"OK to move {n} file to the Trash?" = ["Mutați {n} fișier la coș?", "Mutați {n} fișiere la coș?", "Mutați {n} de fișiere la coș?"]
+# navigator/widgets/manager/manager/erasing.py:117
 "OK to delete {n} file?" = ["Ștergeți {n} fișier?", "Ștergeți {n} fișiere?", "Ștergeți {n} de fișiere?"]
-# navigator/widgets/manager/manager/helpers.py:97
+# navigator/widgets/manager/manager/helpers.py:115
 "Copy {n} file to {target}" = ["Copiere {n} fișier în {target}", "Copiere {n} fișiere în {target}", "Copiere {n} de fișiere în {target}"]
-# navigator/widgets/manager/manager/helpers.py:238
+# navigator/widgets/manager/manager/helpers.py:256
 "Only on the local disk" = "Doar pe discul local"
 # navigator/widgets/manager/manager/helpers.py:38
 "T~y~pe" = "Ti~p~"
-# navigator/widgets/manager/manager/helpers.py:94
+# navigator/widgets/manager/manager/helpers.py:112
 "Erase {n} file" = ["Ștergere {n} fișier", "Ștergere {n} fișiere", "Ștergere {n} de fișiere"]
-# navigator/widgets/manager/manager/helpers.py:96
+# navigator/widgets/manager/manager/helpers.py:114
 "Move {n} file to {target}" = ["Mutare {n} fișier în {target}", "Mutare {n} fișiere în {target}", "Mutare {n} de fișiere în {target}"]
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
 "Simple" = "Simplu"
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29
 "Detailed" = "Detaliat"
-# navigator/widgets/manager/manager/helpers.py:237
+# navigator/widgets/manager/manager/helpers.py:255
 "Not as root: the command runs as you" = "Nu ca root: comanda rulează ca dumneavoastră"
-# navigator/widgets/manager/manager/helpers.py:274
+# navigator/widgets/manager/manager/helpers.py:292
 "~L~ink" = "~L~egătură"
-# navigator/widgets/manager/manager/helpers.py:320
+# navigator/widgets/manager/manager/helpers.py:347
 "Needs the desktop's gio or KDE's kioclient command" = "Are nevoie de comanda gio a desktopului sau de kioclient din KDE"
-# navigator/widgets/manager/manager/helpers.py:138
+# navigator/widgets/manager/manager/helpers.py:156
 "Hidden files are not shown" = "Fișierele ascunse nu sunt afișate"
-# navigator/widgets/manager/manager/helpers.py:140
+# navigator/widgets/manager/manager/helpers.py:158
 "The directories below are shown the same way" = "Directoarele de dedesubt sunt afișate la fel"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~R~emove this folder" = "~E~liminare acest dosar"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~A~dd this folder" = "~A~dăugare acest dosar"
-# navigator/widgets/manager/manager/helpers.py:91
+# navigator/widgets/manager/manager/helpers.py:109
 "Copy {name} to {target}" = "Copiere {name} în {target}"
-# navigator/widgets/manager/manager/helpers.py:117
+# navigator/widgets/manager/manager/helpers.py:135
 "Erasing the file" = "Ștergerea fișierului"
-# navigator/widgets/manager/manager/helpers.py:118
+# navigator/widgets/manager/manager/helpers.py:136
 "Erasing the directory" = "Ștergerea directorului"
-# navigator/widgets/manager/manager/helpers.py:119
+# navigator/widgets/manager/manager/helpers.py:137
 "Moving to the Trash" = "Mutare la coș"
-# navigator/widgets/manager/manager/helpers.py:120
+# navigator/widgets/manager/manager/helpers.py:138
 "Changing attributes of" = "Schimbarea atributelor pentru"
-# navigator/widgets/manager/manager/helpers.py:134
+# navigator/widgets/manager/manager/helpers.py:152
 "View mode: {mode}" = "Mod de afișare: {mode}"
-# navigator/widgets/manager/manager/helpers.py:186
+# navigator/widgets/manager/manager/helpers.py:204
 "Mounted now, not a bookmark" = "Montat acum, nu e un marcaj"
-# navigator/widgets/manager/manager/helpers.py:188
+# navigator/widgets/manager/manager/helpers.py:206
 "Not there now" = "Nu e acolo acum"
-# navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/manager/manager/helpers.py:308
 "Not connected" = "Neconectat"
-# navigator/widgets/manager/manager/helpers.py:88
+# navigator/widgets/manager/manager/helpers.py:106
 "Erase {name}" = "Ștergere {name}"
-# navigator/widgets/manager/manager/helpers.py:90
+# navigator/widgets/manager/manager/helpers.py:108
 "Move {name} to {target}" = "Mutare {name} în {target}"
-# navigator/widgets/manager/manager/helpers.py:131
+# navigator/widgets/manager/manager/helpers.py:149
 "Sorted by {mode}, reversed" = "Sortat după {mode}, invers"
-# navigator/widgets/manager/manager/helpers.py:132
+# navigator/widgets/manager/manager/helpers.py:150
 "Sorted by {mode}" = "Sortat după {mode}"
-# navigator/widgets/manager/manager/helpers.py:136, navigator/widgets/manager/panel/modes.py:222
+# navigator/widgets/manager/manager/helpers.py:154, navigator/widgets/manager/panel/modes.py:223
 "Only files matching {mask} are shown" = "Sunt afișate doar fișierele care se potrivesc cu {mask}"
-# navigator/widgets/manager/manager/helpers.py:325
+# navigator/widgets/manager/manager/helpers.py:352
 "~E~dit links..." = "~E~ditare legături..."
-# navigator/widgets/manager/manager/helpers.py:311
+# navigator/widgets/manager/manager/helpers.py:329, navigator/widgets/manager/manager/helpers.py:338
 "Install {extra}" = "Instalați {extra}"
-# navigator/widgets/manager/manager/links.py:190
+# navigator/widgets/manager/manager/links.py:201
 "Find hard links" = "Găsire legături fizice"
-# navigator/widgets/manager/manager/links.py:321
+# navigator/widgets/manager/manager/links.py:332
 "{n} link was left as it was:" = ["{n} legătură a rămas cum era:", "{n} legături au rămas cum erau:", "{n} de legături au rămas cum erau:"]
-# navigator/widgets/manager/manager/links.py:203, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
+# navigator/widgets/manager/manager/links.py:214, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
 "Cancel search?" = "Anulați căutarea?"
-# navigator/widgets/manager/manager/links.py:216, navigator/widgets/manager/manager/links.py:222
+# navigator/widgets/manager/manager/links.py:227, navigator/widgets/manager/manager/links.py:233
 "Links: {name}" = "Links: {name}"
-# navigator/widgets/manager/manager/links.py:221
+# navigator/widgets/manager/manager/links.py:232
 "{found} of {count} names found" = "S-au găsit {found} din {count} nume"
-# navigator/widgets/manager/manager/links.py:307
+# navigator/widgets/manager/manager/links.py:318
 "a link on the way would lead elsewhere" = "o legătură de pe drum ar duce în altă parte"
 # navigator/widgets/manager/manager/listings.py:113
 "Panelize" = "În panou"
@@ -5055,7 +5085,7 @@ flag = "RO"
 "Only in a file panel, not beside it" = "Doar într-un panou de fișiere, nu lângă el"
 # navigator/widgets/manager/manager/manager.py:484
 "No files are tagged, and the cursor is on none" = "Niciun fișier nu e marcat, iar cursorul nu e pe niciunul"
-# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:398
+# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:416
 "The command line holds text: the key edits it" = "Linia de comandă conține text: tasta o editează"
 # navigator/widgets/manager/manager/manager.py:486
 "This drive cannot be written to" = "Pe această unitate nu se poate scrie"
@@ -5081,7 +5111,7 @@ flag = "RO"
 "fzf is not installed, or the shell is not bash or zsh" = "fzf nu este instalat, sau shellul nu e bash sau zsh"
 # navigator/widgets/manager/manager/manager.py:513, navigator/widgets/manager/manager/manager.py:713, navigator/widgets/manager/manager/manager.py:740
 "The cursor is not on a file" = "Cursorul nu e pe un fișier"
-# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:381
+# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:399
 "Neither GIO nor KIO is installed" = "Nici GIO, nici KIO nu este instalat"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Niciun desktop grafic pe care să-l deschidă"
@@ -5117,7 +5147,7 @@ flag = "RO"
 "The file clipboard is empty" = "Clipboardul de fișiere e gol"
 # navigator/widgets/manager/manager/manager.py:669
 "File Manager Setup's Del erases is off" = "DEL șterge din Configurare manager de fișiere e oprit"
-# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:339
+# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:349
 "The cursor is on no file" = "Cursorul nu e pe niciun fișier"
 # navigator/widgets/manager/manager/manager.py:688
 "Not inside an archive" = "Nu într-o arhivă"
@@ -5139,15 +5169,15 @@ flag = "RO"
 "Remembered directories" = "Directoare memorate"
 # navigator/widgets/manager/manager/navigation.py:220
 "~C~lose tree" = "Î~n~chidere arbore"
-# navigator/widgets/manager/manager/navigation.py:354
+# navigator/widgets/manager/manager/navigation.py:362
 "Bookmarks" = "Marcaje"
 # navigator/widgets/manager/manager/navigation.py:131
 "Store this directory\nas bookmark {slot}?" = "Stocați acest director\nca marcajul {slot}?"
-# navigator/widgets/manager/manager/navigation.py:339
+# navigator/widgets/manager/manager/navigation.py:340
 "A place inside an archive cannot be bookmarked" = "Un loc dintr-o arhivă nu poate fi marcat"
 # navigator/widgets/manager/manager/navigation.py:178
 "and below" = "și dedesubt"
-# navigator/widgets/manager/manager/navigation.py:357
+# navigator/widgets/manager/manager/navigation.py:365
 "Label" = "Etichetă"
 # navigator/widgets/manager/manager/navigation.py:186
 "Forget" = "Uitare"
@@ -5157,41 +5187,41 @@ flag = "RO"
 "No directory has settings of its own" = "Niciun director nu are setări proprii"
 # navigator/widgets/manager/manager/navigation.py:77
 "Directory {place} is not there" = "Directorul {place} nu există"
-# navigator/widgets/manager/manager/opening.py:448
+# navigator/widgets/manager/manager/opening.py:469
 "~I~nternal editor" = "Editor ~i~ntern"
-# navigator/widgets/manager/manager/opening.py:543, navigator/widgets/manager/manager/opening.py:592
+# navigator/widgets/manager/manager/opening.py:564, navigator/widgets/manager/manager/opening.py:613
 "No such directory" = "Nu există un astfel de director"
-# navigator/widgets/manager/manager/opening.py:606
+# navigator/widgets/manager/manager/opening.py:627
 "$EDITOR edits a file on another drive only once it is there" = "$EDITOR editează un fișier de pe altă unitate doar odată ce e aici"
-# navigator/widgets/manager/manager/opening.py:450
+# navigator/widgets/manager/manager/opening.py:471
 "Choose editor" = "Alegere editor"
-# navigator/widgets/manager/manager/opening.py:74
+# navigator/widgets/manager/manager/opening.py:76
 "Reading file attributes" = "Citire atribute fișier"
-# navigator/widgets/manager/manager/opening.py:349, navigator/widgets/manager/manager/opening.py:279, navigator/widgets/manager/manager/opening.py:297 ...
+# navigator/widgets/manager/manager/opening.py:370, navigator/widgets/manager/manager/opening.py:300, navigator/widgets/manager/manager/opening.py:318 ...
 "Cannot view file" = "Fișierul nu poate fi vizualizat"
-# navigator/widgets/manager/manager/opening.py:298, navigator/widgets/manager/manager/opening.py:273, navigator/widgets/manager/manager/opening.py:312
+# navigator/widgets/manager/manager/opening.py:319, navigator/widgets/manager/manager/opening.py:294, navigator/widgets/manager/manager/opening.py:333
 "{name}: not a dBase or SQLite file" = "{name}: nu e un fișier dBase sau SQLite"
 # navigator/widgets/manager/manager/panel_options.py:97
 "Branch: {path}" = "Ramură: {path}"
-# navigator/widgets/manager/manager/renaming.py:248
+# navigator/widgets/manager/manager/renaming.py:269, navigator/widgets/manager/manager/renaming.py:240, navigator/widgets/manager/manager/renaming.py:104
 "Rename" = "Redenumire"
-# navigator/widgets/manager/manager/renaming.py:100
+# navigator/widgets/manager/manager/renaming.py:112
 "a name cannot hold a /" = "un nume nu poate conține /"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "Trageți pentru a redimensiona panourile"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "Manager de fișiere {left},{right}"
-# navigator/widgets/manager/manager/undo_trash.py:300
+# navigator/widgets/manager/manager/undo_trash.py:348
 "Do you wish to empty the Trash?\n{n} item will be erased for good." = ["Doriți să goliți coșul?\n{n} element va fi șters definitiv.", "Doriți să goliți coșul?\n{n} elemente vor fi șterse definitiv.", "Doriți să goliți coșul?\n{n} de elemente vor fi șterse definitiv."]
-# navigator/widgets/manager/manager/undo_trash.py:133
+# navigator/widgets/manager/manager/undo_trash.py:161
 "{n} entry changed since the copy, kept:" = ["{n} intrare s-a schimbat de la copiere, păstrată:", "{n} intrări s-au schimbat de la copiere, păstrate:", "{n} de intrări s-au schimbat de la copiere, păstrate:"]
-# navigator/widgets/manager/manager/undo_trash.py:217
+# navigator/widgets/manager/manager/undo_trash.py:250
 "{name} is not empty any more" = "{name} nu mai este gol"
-# navigator/widgets/manager/manager/undo_trash.py:219
+# navigator/widgets/manager/manager/undo_trash.py:252
 "Cannot remove directory {name}: {error}" = "Directorul {name} nu poate fi eliminat: {error}"
-# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:651
+# navigator/widgets/manager/manager/undo_trash.py:346, navigator/widgets/manager/manager/undo_trash.py:350, navigator/widgets/shell/commands.py:651
 "Empty Trash" = "Golire coș"
-# navigator/widgets/manager/manager/undo_trash.py:298
+# navigator/widgets/manager/manager/undo_trash.py:346
 "The Trash is empty" = "Coșul e gol"
 # navigator/widgets/manager/panel/drag.py:80
 "{n} selected file" = ["{n} fișier selectat", "{n} fișiere selectate", "{n} de fișiere selectate"]
@@ -5201,7 +5231,7 @@ flag = "RO"
 "No files selected" = "Niciun fișier selectat"
 # navigator/widgets/manager/panel/info_lines.py:59
 "~{n:,}({packed:,})~ byte" = ["~{n:,}({packed:,})~ octet", "~{n:,}({packed:,})~ octeți", "~{n:,}({packed:,})~ de octeți"]
-# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1173
+# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1211
 "~{n:,}~ free byte on ~{mount}" = ["~{n:,}~ octet liber pe ~{mount}", "~{n:,}~ octeți liberi pe ~{mount}", "~{n:,}~ de octeți liberi pe ~{mount}"]
 # navigator/widgets/manager/panel/info_lines.py:137
 "~Packed:~ {packed} ~Ratio:~ {ratio}" = "~Comprimat:~ {packed} ~Raport:~ {ratio}"
@@ -5211,37 +5241,37 @@ flag = "RO"
 "an unknown place" = "un loc necunoscut"
 # navigator/widgets/manager/panel/info_lines.py:157, navigator/widgets/manager/panel/info_lines.py:226
 "From {path}, deleted {when}" = "Din {path}, șters {when}"
-# navigator/widgets/manager/panel/modes.py:213
+# navigator/widgets/manager/panel/modes.py:214
 "A read-only file system: nothing here can be changed" = "Un sistem de fișiere doar citire: nimic de aici nu poate fi schimbat"
-# navigator/widgets/manager/panel/modes.py:284
-"The file's name" = "Numele fișierului"
-# navigator/widgets/manager/panel/modes.py:285
-"The file's size" = "Mărimea fișierului"
-# navigator/widgets/manager/panel/modes.py:286
-"The size packed in the archive" = "Mărimea comprimată în arhivă"
-# navigator/widgets/manager/panel/modes.py:287
-"The packed size as a percentage of the original" = "Mărimea comprimată ca procent din cea originală"
 # navigator/widgets/manager/panel/modes.py:288
-"Permissions: the owner's, the group's and others'" = "Permisiuni: ale proprietarului, ale grupului și ale altora"
+"The file's name" = "Numele fișierului"
 # navigator/widgets/manager/panel/modes.py:289
-"How many names the file has: its hard links" = "Câte nume are fișierul: legăturile lui fizice"
+"The file's size" = "Mărimea fișierului"
 # navigator/widgets/manager/panel/modes.py:290
-"The owner and group" = "Proprietarul și grupul"
+"The size packed in the archive" = "Mărimea comprimată în arhivă"
 # navigator/widgets/manager/panel/modes.py:291
+"The packed size as a percentage of the original" = "Mărimea comprimată ca procent din cea originală"
+# navigator/widgets/manager/panel/modes.py:292
+"Permissions: the owner's, the group's and others'" = "Permisiuni: ale proprietarului, ale grupului și ale altora"
+# navigator/widgets/manager/panel/modes.py:293
+"How many names the file has: its hard links" = "Câte nume are fișierul: legăturile lui fizice"
+# navigator/widgets/manager/panel/modes.py:294
+"The owner and group" = "Proprietarul și grupul"
+# navigator/widgets/manager/panel/modes.py:295
 "When the file was last modified" = "Când a fost modificat ultima dată fișierul"
-# navigator/widgets/manager/panel/modes.py:216
+# navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "Acest director își păstrează ordinea, vederea și masca de fișiere proprii"
-# navigator/widgets/manager/panel/modes.py:233
+# navigator/widgets/manager/panel/modes.py:234
 "{n} commit ahead of its upstream" = ["{n} commit înaintea upstreamului", "{n} commituri înaintea upstreamului", "{n} de commituri înaintea upstreamului"]
-# navigator/widgets/manager/panel/modes.py:235
+# navigator/widgets/manager/panel/modes.py:236
 "{n} commit behind its upstream" = ["{n} commit în urma upstreamului", "{n} commituri în urma upstreamului", "{n} de commituri în urma upstreamului"]
-# navigator/widgets/manager/panel/modes.py:174
+# navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "Un clic sortează după {order}"
-# navigator/widgets/manager/panel/modes.py:218
+# navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "Afișat cu setările memorate pentru {path} și dedesubt"
-# navigator/widgets/manager/panel/modes.py:229
+# navigator/widgets/manager/panel/modes.py:230
 "Git work tree, HEAD detached at {commit}" = "Arbore de lucru Git, HEAD detașat la {commit}"
-# navigator/widgets/manager/panel/modes.py:231
+# navigator/widgets/manager/panel/modes.py:232
 "Git work tree, on {branch}" = "Arbore de lucru Git, pe {branch}"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "Lipire din clip~b~oard"
@@ -5289,21 +5319,21 @@ flag = "RO"
 "View mode: simple, detailed or list" = "Mod de afișare: simplu, detaliat sau listă"
 # navigator/widgets/manager/panel/option_items.py:57
 "Sort order" = "Ordine de sortare"
-# navigator/widgets/manager/panel/painting.py:192
+# navigator/widgets/manager/panel/painting.py:215
 "R/O" = "R/O"
-# navigator/widgets/manager/panel/painting.py:466
+# navigator/widgets/manager/panel/painting.py:503
 "Reading directory..." = "Citire director..."
-# navigator/widgets/manager/panel/painting.py:497, navigator/lib/drives/base.py
+# navigator/widgets/manager/panel/painting.py:537, navigator/lib/drives/base.py
 "Packed" = "Comprim."
-# navigator/widgets/manager/panel/painting.py:498
+# navigator/widgets/manager/panel/painting.py:538
 "%" = "%"
-# navigator/widgets/manager/panel/panel.py:1154
+# navigator/widgets/manager/panel/panel.py:1192
 "Clipboard: ~{n}~ file to move" = ["Clipboard: ~{n}~ fișier de mutat", "Clipboard: ~{n}~ fișiere de mutat", "Clipboard: ~{n}~ de fișiere de mutat"]
-# navigator/widgets/manager/panel/panel.py:1156
+# navigator/widgets/manager/panel/panel.py:1194
 "Clipboard: ~{n}~ file to copy" = ["Clipboard: ~{n}~ fișier de copiat", "Clipboard: ~{n}~ fișiere de copiat", "Clipboard: ~{n}~ de fișiere de copiat"]
-# navigator/widgets/manager/panel/panel.py:1164
+# navigator/widgets/manager/panel/panel.py:1202
 "Total: ~{n:,}~ file with {total}" = ["Total: ~{n:,}~ fișier cu {total}", "Total: ~{n:,}~ fișiere cu {total}", "Total: ~{n:,}~ de fișiere cu {total}"]
-# navigator/widgets/manager/panel/panel.py:1175
+# navigator/widgets/manager/panel/panel.py:1213
 "~{size}~ free on ~{mount}" = "~{size}~ liber pe ~{mount}"
 # navigator/widgets/manager/panel/quick_search.py:106
 "Search:" = "Căutare:"
@@ -5441,6 +5471,38 @@ flag = "RO"
 "Cannot make {path}: {error}" = "{path} nu poate fi creat: {error}"
 # navigator/widgets/setup/key_bindings_dialog/key_bindings_dialog.py:160
 "{key} is the global key for {command}, which is\nlooked at first. Bind it here anyway?" = "{key} e tasta globală pentru {command}, care\ne verificată prima. O atribuiți aici oricum?"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:59, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:75
+"No plugins" = "Niciun plugin"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:76
+"No release of it is for this Navigator, Python or machine." = "Nicio versiune nu este pentru acest Navigator, acest Python sau această mașină."
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:52
+"(installed: {version})" = "(instalat: {version})"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:34
+"Removed after a restart" = "Eliminat la repornire"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:36
+"Off after a restart" = "Oprit la repornire"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:38
+"On after a restart" = "Pornit la repornire"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:46
+"Not for this Navigator" = "Pentru alt Navigator"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:169
+"{source} comes from no plugin index, and a plugin runs with your rights. Install it?" = "{source} nu provine din niciun index de pluginuri, iar un plugin rulează cu drepturile dumneavoastră. Îl instalați?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:77
+"Changes take effect when Navigator restarts." = "Modificările intră în vigoare când Navigator repornește."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:40
+"{version} after a restart" = "{version} la repornire"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:183
+"Reading the plugin index" = "Citire index de pluginuri"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:162, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:170
+"Install plugin" = "Instalare plugin"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:163
+"~W~heel, zip or https:// address" = "~W~heel, zip sau adresă https://"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:198
+"Installing {name}" = "Instalare {name}"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:149
+"Also remove its settings, tables and files?" = "Eliminați și setările, tabelele și fișierele sale?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:145
+"Remove {name}?" = "Eliminați {name}?"
 # navigator/widgets/setup/savers_page/savers_page.py:33
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Protecțiile care se alternează când ecranul se odihnește; Eliminare scoate pe cea de la cursor"
 # navigator/widgets/setup/savers_page/savers_page.py:34
@@ -5497,7 +5559,7 @@ flag = "RO"
 "Open project" = "Deschide proiect"
 # navigator/widgets/shell/commands.py:168
 "Open recent project" = "Deschide proiect recent"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:477, navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
 "Projects" = "Proiecte"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Montare"
@@ -5549,65 +5611,65 @@ flag = "RO"
 "Screen Rest" = "Odihnă"
 # navigator/widgets/shell/commands.py:784
 "System Setup" = "Configurare sistem"
-# navigator/widgets/shell/commands.py:825
+# navigator/widgets/shell/commands.py:833
 "File Manager Setup" = "Configurare manager de fișiere"
-# navigator/widgets/shell/commands.py:831
+# navigator/widgets/shell/commands.py:839
 "Information Panel" = "Panou de informații"
-# navigator/widgets/shell/commands.py:837
+# navigator/widgets/shell/commands.py:845
 "Column Defaults" = "Coloane implicite"
-# navigator/widgets/shell/commands.py:843
+# navigator/widgets/shell/commands.py:851
 "Highlight Groups" = "Grupuri de evidențiere"
-# navigator/widgets/shell/commands.py:849
+# navigator/widgets/shell/commands.py:857
 "Quick Run File" = "Fișier Quick run"
-# navigator/widgets/shell/commands.py:855
+# navigator/widgets/shell/commands.py:863
 "Extension File" = "Fișier extensii"
-# navigator/widgets/shell/commands.py:861
-"Highlight File" = "Fișier evidențiere"
 # navigator/widgets/shell/commands.py:869
-"Language Servers File" = "Fișier servere de limbaj"
+"Highlight File" = "Fișier evidențiere"
 # navigator/widgets/shell/commands.py:877
+"Language Servers File" = "Fișier servere de limbaj"
+# navigator/widgets/shell/commands.py:885
 "Macro File" = "Fișier macro"
-# navigator/widgets/shell/commands.py:883
+# navigator/widgets/shell/commands.py:891
 "Viewers" = "Vizualizatoare"
-# navigator/widgets/shell/commands.py:889
+# navigator/widgets/shell/commands.py:897
 "Editors" = "Editoare"
-# navigator/widgets/shell/commands.py:907
+# navigator/widgets/shell/commands.py:915
 "Panel Defaults" = "Panouri implicite"
-# navigator/widgets/shell/commands.py:917
+# navigator/widgets/shell/commands.py:925
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:929
-"Term" = "Term"
 # navigator/widgets/shell/commands.py:937
+"Term" = "Term"
+# navigator/widgets/shell/commands.py:945
 "Docker shell" = "Shell Docker"
-# navigator/widgets/shell/commands.py:944
-"Podman shell" = "Shell Podman"
 # navigator/widgets/shell/commands.py:952
+"Podman shell" = "Shell Podman"
+# navigator/widgets/shell/commands.py:960
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:961
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:968
-"Podman" = "Podman"
-# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
-"Android" = "Android"
 # navigator/widgets/shell/commands.py:987
+"Docker" = "Docker"
+# navigator/widgets/shell/commands.py:994
+"Podman" = "Podman"
+# navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
+"Android" = "Android"
+# navigator/widgets/shell/commands.py:1013
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:996
+# navigator/widgets/shell/commands.py:1022
 "Discon" = "Deconect"
-# navigator/widgets/shell/commands.py:1005
+# navigator/widgets/shell/commands.py:1031
 "Unroot" = "Unroot"
-# navigator/widgets/shell/commands.py:1014
+# navigator/widgets/shell/commands.py:1040
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1029
+# navigator/widgets/shell/commands.py:1055
 "Comms" = "Comun"
-# navigator/widgets/shell/commands.py:1037
+# navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1046
+# navigator/widgets/shell/commands.py:1072
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1058
+# navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1066
+# navigator/widgets/shell/commands.py:1092
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1077
+# navigator/widgets/shell/commands.py:1103
 "Backgr" = "Fundal"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Shell root: comenzile rulează ca root până se închide accesul root"
@@ -5695,7 +5757,7 @@ flag = "RO"
 "It closes after {n} idle minute" = ["Se închide după {n} minut de inactivitate", "Se închide după {n} minute de inactivitate", "Se închide după {n} de minute de inactivitate"]
 # navigator/widgets/shell/root_mark.py:60
 "Click, or {menu}, to close it now" = "Clic, sau {menu}, pentru a-l închide acum"
-# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:544
+# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "Închidere acces ~r~oot"
 # navigator/widgets/shell/service_list/service_list.py:46
 "Unit" = "Unitate"
@@ -5775,111 +5837,109 @@ flag = "RO"
 "Not a palette:\n{error}" = "Nu e o paletă:\n{error}"
 # navigator/widgets/shell/shell/console_keys.py:75
 "Use arrows to move area\nUse Shift-Arrows to change area size\n\nAfter selecting press Enter to place\narea image into the clipboard" = "Folosiți săgețile pentru a muta zona\nFolosiți Shift-săgeți pentru a-i schimba mărimea\n\nDupă selectare apăsați Enter pentru a\npune imaginea zonei în clipboard"
-# navigator/widgets/shell/shell/links.py:471, navigator/widgets/shell/shell/links.py:464
+# navigator/widgets/shell/shell/links.py:485, navigator/widgets/shell/shell/links.py:478
 "Disconnect" = "Deconectare"
-# navigator/widgets/shell/shell/links.py:545
+# navigator/widgets/shell/shell/links.py:559
 "End root access now; the console goes back to your own shell" = "Încheierea accesului root acum; consola revine la propriul shell"
-# navigator/widgets/shell/shell/links.py:227, navigator/widgets/shell/shell/links.py:509
-"{protocol} link" = "Legătură {protocol}"
-# navigator/widgets/shell/shell/links.py:462
+# navigator/widgets/shell/shell/links.py:476
 "Close the {protocol} connection to {host}?" = "Închideți conexiunea {protocol} la {host}?"
-# navigator/widgets/shell/shell/links.py:504
+# navigator/widgets/shell/shell/links.py:518
 "Remote drive {name} is not accessible: {reason}" = "Unitatea la distanță {name} nu este accesibilă: {reason}"
-# navigator/widgets/shell/shell/links.py:260
+# navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Parola nu a fost salvată în portchei: {reason}"
-# navigator/widgets/shell/shell/links.py:281
+# navigator/widgets/shell/shell/links.py:295
 "Wrong password for rclone's configuration. Try again:" = "Parolă greșită pentru configurația rclone. Încercați din nou:"
-# navigator/widgets/shell/shell/links.py:282
+# navigator/widgets/shell/shell/links.py:296
 "Password for rclone's configuration:" = "Parola configurației rclone:"
-# navigator/widgets/shell/shell/links.py:293
+# navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "Frază de acces greșită pentru {key}. Încercați din nou:"
-# navigator/widgets/shell/shell/links.py:294
+# navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "Fraza de acces pentru {key}:"
-# navigator/widgets/shell/shell/links.py:276
+# navigator/widgets/shell/shell/links.py:290
 "Wrong secret key for {who}. Try again:" = "Cheie secretă greșită pentru {who}. Încercați din nou:"
-# navigator/widgets/shell/shell/links.py:277
+# navigator/widgets/shell/shell/links.py:291
 "Secret key for {who}:" = "Cheia secretă pentru {who}:"
-# navigator/widgets/shell/shell/links.py:252
+# navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "Conectare la {host} prin {protocol}"
-# navigator/widgets/shell/shell/links.py:284
+# navigator/widgets/shell/shell/links.py:298
 "Wrong {protocol} password for {who}. Try again:" = "Parolă {protocol} greșită pentru {who}. Încercați din nou:"
-# navigator/widgets/shell/shell/links.py:285
+# navigator/widgets/shell/shell/links.py:299
 "{protocol} password for {who}:" = "Parola {protocol} pentru {who}:"
-# navigator/widgets/shell/shell/links.py:577
+# navigator/widgets/shell/shell/links.py:591
 "The console could not be made root's: {reason}" = "Consola nu a putut fi făcută a lui root: {reason}"
 # navigator/widgets/shell/shell/running.py:237
 "Elapsed time: {time}" = "Timp scurs: {time}"
 # navigator/widgets/shell/shell/running.py:197
 "No file manager is open to panelize into" = "Niciun manager de fișiere deschis în care să se pună panoul"
-# navigator/widgets/shell/shell/shell.py:309
+# navigator/widgets/shell/shell/shell.py:319
 "Interface Setup hides the command line" = "Configurarea interfeței ascunde linia de comandă"
-# navigator/widgets/shell/shell/shell.py:310
+# navigator/widgets/shell/shell/shell.py:320
 "No file panels are open" = "Niciun panou de fișiere nu e deschis"
-# navigator/widgets/shell/shell/shell.py:348
+# navigator/widgets/shell/shell/shell.py:358
 "No connection is open" = "Nicio conexiune nu e deschisă"
-# navigator/widgets/shell/shell/shell.py:363
+# navigator/widgets/shell/shell/shell.py:381
 "No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "Nicio cale spre root: Acces root din Configurare sistem spune Niciodată, sau nu există sudo sau pkexec"
-# navigator/widgets/shell/shell/shell.py:413
+# navigator/widgets/shell/shell/shell.py:431
 "A command is still running" = "O comandă încă rulează"
-# navigator/widgets/shell/shell/shell.py:308
+# navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Doar un editor are vederi"
-# navigator/widgets/shell/shell/shell.py:314
+# navigator/widgets/shell/shell/shell.py:324
 "There is no /proc to read processes from" = "Nu există /proc din care să se citească procesele"
-# navigator/widgets/shell/shell/shell.py:322
+# navigator/widgets/shell/shell/shell.py:332
 "There is no /proc/stat to read the processors from" = "Nu există /proc/stat din care să se citească procesoarele"
-# navigator/widgets/shell/shell/shell.py:357
+# navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Niciun acces root nu e deschis"
-# navigator/widgets/shell/shell/shell.py:362
+# navigator/widgets/shell/shell/shell.py:380
 "Navigator runs as root already" = "Navigator rulează deja ca root"
-# navigator/widgets/shell/shell/shell.py:367
+# navigator/widgets/shell/shell/shell.py:385
 "Nothing is running in the background" = "Nimic nu rulează în fundal"
-# navigator/widgets/shell/shell/shell.py:387
+# navigator/widgets/shell/shell/shell.py:405
 "Only in a file panel or the console" = "Doar într-un panou de fișiere sau în consolă"
-# navigator/widgets/shell/shell/shell.py:395
+# navigator/widgets/shell/shell/shell.py:413
 "File Manager Setup's Space toggles is off" = "SPACE comută selecția din Configurare manager de fișiere e oprit"
-# navigator/widgets/shell/shell/shell.py:408
+# navigator/widgets/shell/shell/shell.py:426
 "The command line is empty" = "Linia de comandă e goală"
-# navigator/widgets/shell/shell/shell.py:412
+# navigator/widgets/shell/shell/shell.py:430
 "File Manager Setup's Use arrows is off" = "Tastele ←/→ din Configurare manager de fișiere e oprit"
-# navigator/widgets/shell/shell/shell.py:354
+# navigator/widgets/shell/shell/shell.py:372
 "The {command} command is not installed" = "Comanda {command} nu este instalată"
-# navigator/widgets/shell/shell/shell.py:419
+# navigator/widgets/shell/shell/shell.py:437
 "The shell cannot complete" = "Shellul nu poate completa"
-# navigator/widgets/shell/shell/shell.py:197
+# navigator/widgets/shell/shell/shell.py:199
 "No desktop has been saved" = "Niciun desktop nu a fost salvat"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "User menu (global)" = "Meniu utilizator (global)"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "Local menu" = "Meniu local"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "User menu (local)" = "Meniu utilizator (local)"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "Global menu" = "Meniu global"
 # navigator/widgets/shell/shell/user_menu.py:111
 "Cannot edit {path}: {error}" = "{path} nu poate fi editat: {error}"
 # navigator/widgets/shell/shell/user_menu.py:138
 "File {name} not found" = "Fișierul {name} nu a fost găsit"
-# navigator/widgets/shell/shell/user_menu.py:293
+# navigator/widgets/shell/shell/user_menu.py:295
 "Cannot write the menu's script: {error}" = "Scriptul meniului nu poate fi scris: {error}"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File View History" = "Istoric vizualizare fișiere"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File Edit History" = "Istoric editare fișiere"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track viewing history" = "Istoric vizualizare"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Istoric editare"
-# navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/shell/utilities.py:502
 "No project has been opened yet" = "Nu a fost deschis încă niciun proiect"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Vizualizare fișier"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "Edit file" = "Editare fișier"
-# navigator/widgets/shell/shell/utilities.py:415
+# navigator/widgets/shell/shell/utilities.py:443
 "Set the interface option\n\"{option}\" ON first" = "Porniți mai întâi opțiunea de interfață\n\"{option}\""
-# navigator/widgets/shell/shell/utilities.py:282
+# navigator/widgets/shell/shell/utilities.py:308
 "Cannot save the key bindings: {error}" = "Atribuirea tastelor nu poate fi salvată: {error}"
-# navigator/widgets/shell/shell/utilities.py:387
+# navigator/widgets/shell/shell/utilities.py:415
 "Cannot save the settings: {error}" = "Setările nu pot fi salvate: {error}"
 # navigator/widgets/shell/terminal_window/terminal_window.py:30
 "exit status {status}" = "cod de ieșire {status}"
@@ -6137,21 +6197,21 @@ flag = "RO"
 "{shown} of {lines} lines" = "{shown} din {lines} linii"
 # navigator/widgets/viewer/file_viewer/file_viewer.py:239
 "Lines: {pattern}" = "Linii: {pattern}"
-# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:438
 "No lines match" = "Nicio linie nu se potrivește"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"Markdown" = "Markdown"
-# navigator/widgets/viewer/file_viewer/markup_view.py:98
+# navigator/widgets/viewer/file_viewer/markup_view.py:100
 "Not a markup file, or too big to render" = "Nu e un fișier markup, sau e prea mare pentru randare"
-# navigator/widgets/viewer/file_viewer/markup_view.py:66, navigator/widgets/viewer/file_viewer/markup_view.py:228, navigator/lib/drives/base.py
+# navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "Imagine"
-# navigator/widgets/viewer/file_viewer/markup_view.py:72
+# navigator/widgets/viewer/file_viewer/markup_view.py:73
 "reST" = "reST"
-# navigator/widgets/viewer/file_viewer/markup_view.py:94
-"This terminal draws no pictures" = "Acest terminal nu desenează imagini"
+# navigator/widgets/viewer/file_viewer/markup_view.py:75
+"Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
+"This terminal draws no pictures" = "Acest terminal nu desenează imagini"
+# navigator/widgets/viewer/file_viewer/markup_view.py:98
 "Too big to show as a picture" = "Prea mare pentru a fi afișat ca imagine"
-# navigator/widgets/viewer/file_viewer/markup_view.py:227
+# navigator/widgets/viewer/file_viewer/markup_view.py:229
 "{format} {width}×{height}" = "{format} {width}×{height}"
 # navigator/widgets/viewer/file_viewer/painting.py:311, navigator/widgets/viewer/file_viewer/painting.py:300
 "Reading..." = "Citire..."
@@ -6161,33 +6221,33 @@ flag = "RO"
 "Byte {hex}, decimal {decimal}, octal {octal}, binary {binary}" = "Octet {hex}, zecimal {decimal}, octal {octal}, binar {binary}"
 # navigator/widgets/viewer/file_viewer/painting.py:278
 "Character {char}" = "Caracter {char}"
-# navigator/widgets/viewer/file_window/file_window.py:598, navigator/widgets/viewer/viewer_host.py:296
+# navigator/widgets/viewer/file_window/file_window.py:606, navigator/widgets/viewer/viewer_host.py:305
 "Only in the text view" = "Doar în vederea text"
-# navigator/widgets/viewer/file_window/file_window.py:326
+# navigator/widgets/viewer/file_window/file_window.py:334
 "This file has no size to follow" = "Acest fișier nu are mărime de urmărit"
-# navigator/widgets/viewer/file_window/file_window.py:328
+# navigator/widgets/viewer/file_window/file_window.py:336
 "Not for a copy fetched from elsewhere" = "Nu pentru o copie adusă din altă parte"
-# navigator/widgets/viewer/file_window/file_window.py:330
+# navigator/widgets/viewer/file_window/file_window.py:338
 "Not while bytes typed over are not stored" = "Nu cât timp octeții tastați peste nu sunt stocați"
-# navigator/widgets/viewer/file_window/file_window.py:332, navigator/widgets/viewer/file_window/file_window.py:622, navigator/widgets/viewer/file_window/file_window.py:617 ...
+# navigator/widgets/viewer/file_window/file_window.py:340, navigator/widgets/viewer/file_window/file_window.py:630, navigator/widgets/viewer/file_window/file_window.py:625 ...
 "Not while the markup is rendered" = "Nu cât timp markupul e randat"
-# navigator/widgets/viewer/file_window/file_window.py:600, navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/viewer_host.py:300
+# navigator/widgets/viewer/file_window/file_window.py:608, navigator/widgets/viewer/file_window/file_window.py:628, navigator/widgets/viewer/viewer_host.py:309
 "Not while lines are filtered" = "Nu cât timp liniile sunt filtrate"
 # navigator/widgets/viewer/file_window/file_window.py:85
 "View - {path}" = "Vizualizare - {path}"
-# navigator/widgets/viewer/file_window/file_window.py:595
+# navigator/widgets/viewer/file_window/file_window.py:603
 "Nothing has been typed over in hex" = "Nimic nu a fost tastat peste în hex"
-# navigator/widgets/viewer/file_window/file_window.py:611
+# navigator/widgets/viewer/file_window/file_window.py:619
 "Not for a file read across a network" = "Nu pentru un fișier citit prin rețea"
-# navigator/widgets/viewer/file_window/file_window.py:612, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
+# navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
 "Nothing is open" = "Nimic nu e deschis"
 # navigator/widgets/viewer/file_window/file_window.py:229
 "Information was modified. Save changes?" = "Informațiile au fost modificate. Salvați modificările?"
-# navigator/widgets/viewer/file_window/file_window.py:267, navigator/widgets/viewer/file_window/file_window.py:279
+# navigator/widgets/viewer/file_window/file_window.py:274, navigator/widgets/viewer/file_window/file_window.py:286
 "Could not write to file {path}: {error}" = "Nu s-a putut scrie în fișierul {path}: {error}"
-# navigator/widgets/viewer/file_window/file_window.py:508
+# navigator/widgets/viewer/file_window/file_window.py:516
 "Not a tree" = "Nu e un arbore"
-# navigator/widgets/viewer/file_window/file_window.py:274
+# navigator/widgets/viewer/file_window/file_window.py:281
 "{path} has changed since it was opened. Nothing was written." = "{path} s-a schimbat de când a fost deschis. Nu s-a scris nimic."
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.py:41
 "Not a regular expression: {error}" = "Nu e o expresie regulată: {error}"
@@ -6199,7 +6259,7 @@ flag = "RO"
 "Nothing is under the cursor" = "Nimic sub cursor"
 # navigator/widgets/viewer/struct_window/struct_window.py:56
 "{format} View - {path}" = "Vizualizare {format} - {path}"
-# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:306
+# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:315
 "Nothing has been searched for yet" = "Nimic nu a fost căutat încă"
 # navigator/widgets/viewer/struct_window/struct_window.py:210
 "Line {line}, column {column}: {message}" = "Linia {line}, coloana {column}: {message}"
@@ -6207,7 +6267,7 @@ flag = "RO"
 "Too many nodes to open at once: open the branches one by one" = "Prea multe noduri de deschis deodată: deschideți ramurile pe rând"
 # navigator/widgets/viewer/struct_window/struct_window.py:190
 "Too big to show as a tree: more than {size} MiB" = "Prea mare pentru a fi afișat ca arbore: mai mult de {size} MiB"
-# navigator/widgets/viewer/viewer_host.py:298
+# navigator/widgets/viewer/viewer_host.py:307
 "Only in the hex and dump views" = "Doar în vederile hex și dump"
 # navigator/widgets/viewer/viewer_host.py:122
 "Save the file translated\nfrom {encoding} to UTF-8?" = "Salvați fișierul tradus\ndin {encoding} în UTF-8?"

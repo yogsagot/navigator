@@ -59,7 +59,7 @@ flag = "PH"
 "~U~RI" = "~U~RI"
 # navigator/widgets/drives/link_manager/link_manager.nml:146
 "ssh opt~i~ons" = "Opsyon ng ~s~sh"
-# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards..." = "Mga ~f~orward..."
 # navigator/widgets/drives/link_manager/link_manager.nml:168
 "Copy ~k~ey..." = "Kopya ng ~k~ey..."
@@ -131,7 +131,7 @@ flag = "PH"
 "Save ~a~s..." = "I-save ~b~ilang..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "I-sa~v~e lahat..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:593
 "New ~v~iew" = "Ba~g~ong tanaw"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "Magbukas ng isa pang window sa tekstong ito"
@@ -391,15 +391,15 @@ flag = "PH"
 "Auto~i~ndent" = "Awtomatikong ~i~ndent"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
 "~A~uto wrap" = "~A~wtomatikong wrap"
-# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~J~ustify on wrap" = "I-~j~ustify sa wrap"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
 "Widen a wrapped line to the margin" = "Palaparin ang na-wrap na linya hanggang sa margin"
-# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~V~ertical blocks" = "Mga ~v~ertical na block"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
 "Mark column blocks instead of line ones" = "Markahan ang mga column block sa halip na mga linya"
-# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Opti~m~al fill" = "Optimal na pa~g~puno"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
 "Write blanks as tabs where they reach a tab stop" = "Isulat ang mga blangko bilang tab kung umaabot sa tab stop"
@@ -413,7 +413,7 @@ flag = "PH"
 "Show long lines wrapped at the edge, the text unchanged" = "Ipakita ang mahahabang linya na naka-wrap sa gilid, hindi binabago ang teksto"
 # navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "~H~ating silip"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
 "Show a Markdown or HTML text rendered beside itself" = "Ipakita nang naka-render ang Markdown o HTML na teksto sa tabi nito"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "Mga ~n~umero ng linya"
@@ -477,9 +477,9 @@ flag = "PH"
 "~L~ine number" = "~L~inya blg."
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:13
 "Format Margins" = "Mga Margin ng Format"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:70
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:72
 "~L~eft margin" = "~K~aliwang margin"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:82
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:84
 "~R~ight margin" = "Kanang ~m~argin"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:40
 "~P~aragraph" = "~T~alata"
@@ -571,7 +571,7 @@ flag = "PH"
 "File system flags, such as immutable and append-only" = "Mga flag ng file system, gaya ng immutable at append-only"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:77
 "Mode" = "Mode"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:35 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:43 ...
 "O~w~ner" = "May-~a~ri"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:100
 "Others" = "Iba pa"
@@ -591,11 +591,11 @@ flag = "PH"
 "In a directory, only a file's owner may delete or rename it" = "Sa direktoryo, ang may-ari lamang ng file ang maaaring magbura o magpalit ng pangalan nito"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:125
 "~O~ctal" = "O~c~tal"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:124
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:135
 "~U~ser" = "~U~ser"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:154, navigator/widgets/setup/colors_dialog/colors_dialog.nml:30
 "~G~roup" = "~G~rupo"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:35
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:43
 "~D~ate" = "~P~etsa"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:179, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/setup/country_page/country_page.nml:49 ...
 "~T~ime" = "~O~ras"
@@ -737,7 +737,7 @@ flag = "PH"
 "C~R~ (classic Mac)" = "C~R~ (lumang Mac)"
 # navigator/widgets/file_ops/convert_text_dialog/convert_text_dialog.nml:68
 "Keep file ~t~imes" = "Panatilihin ang ~o~ras ng file"
-# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:421
+# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:452
 "Rename/move" = "Palitan ang pangalan/ilipat"
 # navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:69
 "~O~verwrite all existing files" = "~P~atungan lahat ng umiiral na file"
@@ -767,7 +767,7 @@ flag = "PH"
 "Delete the originals once copied: a move" = "Burahin ang mga orihinal pagkatapos kopyahin: paglipat"
 # navigator/widgets/file_ops/count_progress/count_progress.nml:15
 "Counting directory length" = "Binibilang ang laki ng direktoryo"
-# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:299 ...
+# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:314 ...
 "Delete" = "Burahin"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:28
 "Do you wish to move to the Trash" = "Gusto mo bang ilipat sa Basurahan"
@@ -777,7 +777,7 @@ flag = "PH"
 "~R~ecursive delete" = "~R~ecursive na pagbura"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:48
 "Delete directories with everything in them" = "Burahin ang mga direktoryo kasama ang lahat ng laman"
-# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/erasing.py:161
+# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Pagbura"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
 "Encrypt Files" = "I-encrypt ang mga File"
@@ -789,7 +789,7 @@ flag = "PH"
 "ag~e~" = "ag~e~"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
 "Encrypt ~t~o" = "I-encrypt ~s~a"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:669
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
 "~P~assphrase" = "~P~assphrase"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
 "~R~ecipients' keys" = "Mga key ng ~t~atanggap"
@@ -823,7 +823,7 @@ flag = "PH"
 "Make the archive's directories; off, every file goes straight into the target" = "Gawin ang mga direktoryo ng archive; kung patay, diretso sa pupuntahan ang bawat file"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:60
 "Check the archive for errors, writing nothing" = "Suriin ang archive kung may error, nang walang isinusulat"
-# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21
+# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21, navigator/widgets/manager/manager/links.py:87
 "Create link" = "Gumawa ng link"
 # navigator/widgets/file_ops/link_dialog/link_dialog.nml:63, navigator/widgets/manager/advanced_search_dialog/advanced_search_dialog.nml:76
 "S~y~mbolic link" = "S~y~mbolic link"
@@ -839,7 +839,7 @@ flag = "PH"
 "Point the link at a path relative to it, so the two can be moved together" = "Ituro ang link sa path na relative dito, para mailipat nang magkasama ang dalawa"
 # navigator/widgets/file_ops/link_target_dialog/link_target_dialog.nml:15
 "Edit link target" = "I-edit ang target ng link"
-# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20
+# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20, navigator/widgets/file_ops/make_directory.py:110
 "Make directory" = "Gumawa ng direktoryo"
 # navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:37
 "~D~irectory name" = "~P~angalan ng dir"
@@ -893,7 +893,7 @@ flag = "PH"
 "Give this answer for every file that is already there" = "Ibigay ang sagot na ito para sa bawat file na naroon na"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "~P~atungan"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:783, navigator/widgets/manager/manager/encoding.py:554 ...
 "A~p~pend" = "I~d~ugtong"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "~P~angalan"
@@ -1053,11 +1053,11 @@ flag = "PH"
 "~L~abel" = "~L~abel"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "Ayos ng mga Column"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156 ...
 "Show" = "Pakita"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "~L~aki"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:34, navigator/widgets/manager/manager/helpers.py:38
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:42, navigator/widgets/manager/manager/helpers.py:38
 "~A~ttributes" = "Mga ~a~ttribute"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38
 "L~i~nks" = "Mga l~i~nk"
@@ -1471,7 +1471,7 @@ flag = "PH"
 "R~e~verse" = "~B~aligtad"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:25
 "~D~isk Drive" = "~D~isk drive"
-# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:500
+# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:540
 "Links" = "Mga link"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:69 ...
 "Owner" = "May-ari"
@@ -1607,55 +1607,57 @@ flag = "PH"
 "Memory for ~N~avigator" = "Memory para sa ~N~avigator"
 # navigator/widgets/setup/drive_info_page/drive_info_page.nml:33
 "~I~nformation file" = "~F~ile ng impormasyon"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:34
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:36
 "Editor options" = "Opsyon ng editor"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~C~reate backup files" = "Gumawa ng ~b~ackup (.bak)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~B~ackspace unindents" = "Nag-a-unindent ang Backs~p~ace"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Au~t~oBrackets" = "~A~wtomatikong bracket"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~A~uto indent" = "Awtomatikong in~d~ent"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "A~u~towrap" = "A~w~tomatikong wrap"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~H~ighlight line" = "I-~h~ighlight ang linya"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "H~i~ghlight column" = "I-highlight ang ~c~olumn"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~P~ersistent blocks" = "Pe~r~manenteng block"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~O~verwrite blocks" = "Pinapat~u~ngan ang block"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Lock ~f~ile" = "I-lock ang ~f~ile"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Tab ~k~ey inserts tabs" = "Nag~s~isingit ng tab ang Tab key"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Mga numero ng linya"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
+"Language server" = "Language server"
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Strip ng ~o~psyon"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:52
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
 "Viewer options" = "Opsyon ng viewer"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "He~x~ mode" = "He~x~ mode"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
 "~W~rap lines" = "~I~-wrap ang linya"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "Optio~n~ strip" = "Strip ng opsyo~n~"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:94
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:96
 "Para~g~raph" = "~T~alata"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:106
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:108
 "Tab si~z~e" = "~L~aki ng tab"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:117
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:119
 "Line ~d~ivisor (editor)" = "Dulo ng lin~y~a (editor)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "LF" = "LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR+LF" = "CR+LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR" = "CR"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:138
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:140
 "Fallback ~e~ncoding" = "Fallback na ~e~ncoding"
 # navigator/widgets/setup/fm_defaults_page/fm_defaults_page.nml:78
 "Left panel in new Manager will be..." = "Kaliwang panel sa bagong Manager ay..."
@@ -1721,7 +1723,7 @@ flag = "PH"
 "Conte~x~t menu" = "Conte~x~t menu"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:106
 "Se~l~ect files" = "Pumili ng fi~l~e"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158
+# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:47
 "Off" = "Patay"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125
 "Marked directories" = "Minarkahang direktoryo"
@@ -1823,6 +1825,30 @@ flag = "PH"
 "~P~review palette" = "~S~ilipin ang palette"
 # navigator/widgets/setup/palette_file_dialog/palette_file_dialog.nml:25
 "Paint the palette under the cursor in the box beside the list" = "Iguhit ang palette sa cursor sa kahon sa tabi ng listahan"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:15
+"Plugin catalogue" = "Katalogo ng plugin"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:26
+"~F~ind" = "~H~anapin"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:66
+"~I~nstall" = "~I~-install"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:15, navigator/lib/help/pages.py:109, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:118 ...
+"Plugins" = "Mga Plugin"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:29
+"~P~lugins" = "Mga ~p~lugin"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~E~nable" = "I-~e~nable"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~D~isable" = "I-~d~isable"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:69
+"~R~emove..." = "~A~lisin..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:78
+"~I~nstall..." = "~I~-install..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:87
+"Ca~t~alogue..." = "~K~atalogo..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:96
+"~S~ettings..." = "~S~etting..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:105
+"Restart ~n~ow" = "I-~r~estart"
 # navigator/widgets/setup/savers_page/savers_page.nml:30
 "~S~elected savers" = "~N~apili"
 # navigator/widgets/setup/savers_page/savers_page.nml:45
@@ -1843,7 +1869,7 @@ flag = "PH"
 "1~0~ minutes" = "1~0~ minuto"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "Tawagin gamit ang ~m~ouse"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1551, navigator/widgets/shell/commands.py:778
 "Settings" = "Mga Setting"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Ang internal na editor at viewer, ang clipboard, pansamantalang file, mga pagkabigo at root access"
@@ -1863,13 +1889,13 @@ flag = "PH"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "Aling mga file ang ipinapakita ng F3 nang naka-render: bilang pahina, larawan, talahanayan, puno o database"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Gawi at hitsura ng mga file panel"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:525
 "What the information panel (Ctrl+L) shows" = "Ang ipinapakita ng information panel (Ctrl+L)"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:528
 "How a new file manager's panels start" = "Paano nagsisimula ang mga panel ng bagong file manager"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Ang mga column na ipinapakita ng panel sa disk, sa listahan ng Hanapin: at sa archive"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:534
 "Which files the panels show in which colour" = "Aling mga file ang ipinapakita ng panel sa aling kulay"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Mga remote na koneksyon: keep-alive, timeout, idle na link at binagong file"
@@ -1881,13 +1907,13 @@ flag = "PH"
 "Startup" = "Pagsisimula"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:796
 "Interface" = "Interface"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:810
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:818
 "Confirmations" = "Mga Kumpirmasyon"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:88
 "Savers" = "Mga saver"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:664
 "Country" = "Bansa"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:816
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:824
 "Editor/Viewer" = "Editor/Viewer"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:97
 "Viewer types" = "Uri ng viewer"
@@ -2185,7 +2211,7 @@ flag = "PH"
 "Navigator?" = "Navigator?"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "Lumabas nang hindi nagtatanong mula ngayon (Mga Opsyon > Mga Kumpirmasyon)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542 ...
 "~O~pen" = "~B~uksan"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "Tungkol, ang screen saver, SmartPad, ang Basurahan at ang laro"
@@ -2261,7 +2287,7 @@ flag = "PH"
 "Pro~j~ects" = "Mga proyekto"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Buksan ang folder bilang proyekto: ang puno nito, at ang mga file nito sa mga tab"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "Lista~h~an..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Ang mga proyektong binuksan dati, pinakabago muna"
@@ -2423,7 +2449,7 @@ flag = "PH"
 "Directory ~s~izes" = "~L~aki ng mga direktoryo"
 # navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "Ang kumukuha ng espasyo sa ilalim ng direktoryo ng panel, pinakamalaki muna"
-# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~B~asurahan"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "~T~anggalin ang laman ng Basurahan"
@@ -2499,9 +2525,9 @@ flag = "PH"
 "~D~isconnect" = "~D~iskonekta"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "Isara ang koneksyon; babalik sa disk ang mga panel nito"
-# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:561
 "Elevate ~r~oot access" = "Buksan ang ~r~oot access"
-# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:562
 "Open root access now: the console's shell and a step refused permission run as root" = "Buksan ngayon ang root access: tatakbo bilang root ang shell ng console at ang hakbang na tinanggihan"
 # navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "Mga naka-save na l~i~nk..."
@@ -2556,126 +2582,130 @@ flag = "PH"
 # navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "Lahat ng pahina ng setting sa iisang kahon, sa likod ng mga tab"
 # navigator/widgets/shell/main_menu/main_menu.nml:491
-"~C~onfiguration" = "~C~onfiguration"
+"~P~lugins..." = "~K~ontrol ng mga plugin..."
 # navigator/widgets/shell/main_menu/main_menu.nml:493
-"S~y~stem Setup..." = "S~y~stem Setup..."
+"Enable, disable, install and remove plugins" = "I-enable, i-disable, i-install at alisin ang mga plugin"
 # navigator/widgets/shell/main_menu/main_menu.nml:495
-"~S~tartup..." = "~P~agsisimula..."
+"~C~onfiguration" = "~C~onfiguration"
 # navigator/widgets/shell/main_menu/main_menu.nml:497
-"~I~nterface..." = "~I~nterface..."
+"S~y~stem Setup..." = "S~y~stem Setup..."
 # navigator/widgets/shell/main_menu/main_menu.nml:499
+"~S~tartup..." = "~P~agsisimula..."
+# navigator/widgets/shell/main_menu/main_menu.nml:501
+"~I~nterface..." = "~I~nterface..."
+# navigator/widgets/shell/main_menu/main_menu.nml:503
 "~C~onfirmations..." = "Mga ~K~umpirmasyon..."
-# navigator/widgets/shell/main_menu/main_menu.nml:502
-"Screen sa~v~ers..." = "Mga screen sa~v~er..."
-# navigator/widgets/shell/main_menu/main_menu.nml:504
-"C~o~untry support..." = "Suporta sa ~b~ansa..."
 # navigator/widgets/shell/main_menu/main_menu.nml:506
-"Comm~u~nications..." = "Komu~n~ikasyon..."
+"Screen sa~v~ers..." = "Mga screen sa~v~er..."
 # navigator/widgets/shell/main_menu/main_menu.nml:508
-"Settings for remote connections" = "Mga setting para sa remote na koneksyon"
+"C~o~untry support..." = "Suporta sa ~b~ansa..."
 # navigator/widgets/shell/main_menu/main_menu.nml:510
+"Comm~u~nications..." = "Komu~n~ikasyon..."
+# navigator/widgets/shell/main_menu/main_menu.nml:512
+"Settings for remote connections" = "Mga setting para sa remote na koneksyon"
+# navigator/widgets/shell/main_menu/main_menu.nml:514
 "~E~ditor/Viewer..." = "~E~ditor/Viewer..."
-# navigator/widgets/shell/main_menu/main_menu.nml:513
-"~K~ey bindings..." = "~M~ga key binding..."
-# navigator/widgets/shell/main_menu/main_menu.nml:515
-"~F~ile Manager" = "~F~ile Manager"
 # navigator/widgets/shell/main_menu/main_menu.nml:517
-"~S~etup..." = "~A~yusin..."
+"~K~ey bindings..." = "~M~ga key binding..."
 # navigator/widgets/shell/main_menu/main_menu.nml:519
+"~F~ile Manager" = "~F~ile Manager"
+# navigator/widgets/shell/main_menu/main_menu.nml:521
+"~S~etup..." = "~A~yusin..."
+# navigator/widgets/shell/main_menu/main_menu.nml:523
 "~I~nformation panel..." = "~I~nformation panel..."
-# navigator/widgets/shell/main_menu/main_menu.nml:522
+# navigator/widgets/shell/main_menu/main_menu.nml:526
 "New Manager ~d~efaults..." = "Mga ~d~efault ng bagong Manager..."
-# navigator/widgets/shell/main_menu/main_menu.nml:525
+# navigator/widgets/shell/main_menu/main_menu.nml:529
 "~C~olumn defaults..." = "Mga default ng ~c~olumn..."
-# navigator/widgets/shell/main_menu/main_menu.nml:527
-"The columns a new panel shows" = "Ang mga column na ipinapakita ng bagong panel"
-# navigator/widgets/shell/main_menu/main_menu.nml:528
-"~H~ighlight groups..." = "Mga grupo ng ~h~ighlight..."
 # navigator/widgets/shell/main_menu/main_menu.nml:531
-"A~r~chives" = "Mga a~r~chive"
-# navigator/widgets/shell/main_menu/main_menu.nml:533
-"Current archiver..." = "Kasalukuyang archiver..."
+"The columns a new panel shows" = "Ang mga column na ipinapakita ng bagong panel"
+# navigator/widgets/shell/main_menu/main_menu.nml:532
+"~H~ighlight groups..." = "Mga grupo ng ~h~ighlight..."
 # navigator/widgets/shell/main_menu/main_menu.nml:535
-"~Q~uick run file edit..." = "I-edit ang ~q~uick run file..."
+"A~r~chives" = "Mga a~r~chive"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "I-edit ang quickrun.ini: ang mga utos na pinapatakbo ng Ctrl+Shift+F1 hanggang F10"
-# navigator/widgets/shell/main_menu/main_menu.nml:538
-"E~x~tension file edit..." = "I-edit ang e~x~tension file..."
-# navigator/widgets/shell/main_menu/main_menu.nml:540
-"Edit extensions.ini: what Enter runs for each kind of file" = "I-edit ang extensions.ini: ang pinapatakbo ng Enter para sa bawat uri ng file"
+"Current archiver..." = "Kasalukuyang archiver..."
+# navigator/widgets/shell/main_menu/main_menu.nml:539
+"~Q~uick run file edit..." = "I-edit ang ~q~uick run file..."
 # navigator/widgets/shell/main_menu/main_menu.nml:541
-"~H~ighlight file edit..." = "I-edit ang ~h~ighlight file..."
-# navigator/widgets/shell/main_menu/main_menu.nml:543
-"Edit highlight.ini: which syntax colours which file" = "I-edit ang highlight.ini: aling syntax ang nagkukulay sa aling file"
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "I-edit ang quickrun.ini: ang mga utos na pinapatakbo ng Ctrl+Shift+F1 hanggang F10"
+# navigator/widgets/shell/main_menu/main_menu.nml:542
+"E~x~tension file edit..." = "I-edit ang e~x~tension file..."
 # navigator/widgets/shell/main_menu/main_menu.nml:544
-"Macro file e~d~it..." = "I-edit ang ~m~acro file..."
-# navigator/widgets/shell/main_menu/main_menu.nml:546
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "I-edit ang macros.ini: ang mga macro ng editor, inaalok ng Ctrl+J 0"
+"Edit extensions.ini: what Enter runs for each kind of file" = "I-edit ang extensions.ini: ang pinapatakbo ng Enter para sa bawat uri ng file"
+# navigator/widgets/shell/main_menu/main_menu.nml:545
+"~H~ighlight file edit..." = "I-edit ang ~h~ighlight file..."
+# navigator/widgets/shell/main_menu/main_menu.nml:547
+"Edit highlight.ini: which syntax colours which file" = "I-edit ang highlight.ini: aling syntax ang nagkukulay sa aling file"
 # navigator/widgets/shell/main_menu/main_menu.nml:548
-"Lang~u~age servers file edit..." = "I-edit ang la~n~guage servers file..."
+"Macro file e~d~it..." = "I-edit ang ~m~acro file..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Edit lsp.ini: which language server the editor uses for which file" = "I-edit ang lsp.ini: aling language server ang ginagamit ng editor para sa aling file"
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"~G~lobal menu definition..." = "Depinisyon ng ~g~lobal menu..."
-# navigator/widgets/shell/main_menu/main_menu.nml:553
-"Edit the F2 user menu used everywhere" = "I-edit ang F2 user menu na ginagamit kahit saan"
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "I-edit ang macros.ini: ang mga macro ng editor, inaalok ng Ctrl+J 0"
+# navigator/widgets/shell/main_menu/main_menu.nml:552
+"Lang~u~age servers file edit..." = "I-edit ang la~n~guage servers file..."
 # navigator/widgets/shell/main_menu/main_menu.nml:554
-"Local ~m~enu definition..." = "Depinisyon ng ~l~okal menu..."
-# navigator/widgets/shell/main_menu/main_menu.nml:556
-"Edit this directory's own F2 user menu" = "I-edit ang sariling F2 user menu ng direktoryong ito"
+"Edit lsp.ini: which language server the editor uses for which file" = "I-edit ang lsp.ini: aling language server ang ginagamit ng editor para sa aling file"
+# navigator/widgets/shell/main_menu/main_menu.nml:555
+"~G~lobal menu definition..." = "Depinisyon ng ~g~lobal menu..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
-"~V~iewers..." = "Mga ~v~iewer..."
-# navigator/widgets/shell/main_menu/main_menu.nml:559
-"Edit viewers.ini: the external viewer for each kind of file" = "I-edit ang viewers.ini: ang external viewer para sa bawat uri ng file"
+"Edit the F2 user menu used everywhere" = "I-edit ang F2 user menu na ginagamit kahit saan"
+# navigator/widgets/shell/main_menu/main_menu.nml:558
+"Local ~m~enu definition..." = "Depinisyon ng ~l~okal menu..."
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~E~ditors..." = "Mga ~e~ditor..."
-# navigator/widgets/shell/main_menu/main_menu.nml:562
-"Edit editors.ini: the external editor for each kind of file" = "I-edit ang editors.ini: ang external editor para sa bawat uri ng file"
+"Edit this directory's own F2 user menu" = "I-edit ang sariling F2 user menu ng direktoryong ito"
+# navigator/widgets/shell/main_menu/main_menu.nml:561
+"~V~iewers..." = "Mga ~v~iewer..."
+# navigator/widgets/shell/main_menu/main_menu.nml:563
+"Edit viewers.ini: the external viewer for each kind of file" = "I-edit ang viewers.ini: ang external viewer para sa bawat uri ng file"
 # navigator/widgets/shell/main_menu/main_menu.nml:564
-"~S~ave desktop" = "~I~-save ang desktop"
+"~E~ditors..." = "Mga ~e~ditor..."
 # navigator/widgets/shell/main_menu/main_menu.nml:566
+"Edit editors.ini: the external editor for each kind of file" = "I-edit ang editors.ini: ang external editor para sa bawat uri ng file"
+# navigator/widgets/shell/main_menu/main_menu.nml:568
+"~S~ave desktop" = "~I~-save ang desktop"
+# navigator/widgets/shell/main_menu/main_menu.nml:570
 "Keep the open windows, to have them back later" = "Itago ang mga bukas na window, para maibalik mamaya"
-# navigator/widgets/shell/main_menu/main_menu.nml:567
-"~L~oad desktop" = "I-load ang ~d~esktop"
-# navigator/widgets/shell/main_menu/main_menu.nml:569
-"Replace these windows with the ones last saved" = "Palitan ang mga window na ito ng huling na-save"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"C~o~lors..." = "Mga k~u~lay..."
+"~L~oad desktop" = "I-load ang ~d~esktop"
 # navigator/widgets/shell/main_menu/main_menu.nml:573
-"S~t~ore palette" = "I-save ang ~p~alette"
+"Replace these windows with the ones last saved" = "Palitan ang mga window na ito ng huling na-save"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"Save the colours as a theme of your own" = "I-save ang mga kulay bilang sarili mong tema"
-# navigator/widgets/shell/main_menu/main_menu.nml:576
-"Lo~a~d palette" = "I-lo~a~d ang palette"
-# navigator/widgets/shell/main_menu/main_menu.nml:578
-"Use colours saved in a file" = "Gamitin ang mga kulay na naka-save sa isang file"
+"C~o~lors..." = "Mga k~u~lay..."
+# navigator/widgets/shell/main_menu/main_menu.nml:577
+"S~t~ore palette" = "I-save ang ~p~alette"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
-"~W~indow" = "~W~indow"
+"Save the colours as a theme of your own" = "I-save ang mga kulay bilang sarili mong tema"
+# navigator/widgets/shell/main_menu/main_menu.nml:580
+"Lo~a~d palette" = "I-lo~a~d ang palette"
 # navigator/widgets/shell/main_menu/main_menu.nml:582
-"Arrange, switch between and close windows" = "Ayusin, lumipat at isara ang mga window"
+"Use colours saved in a file" = "Gamitin ang mga kulay na naka-save sa isang file"
 # navigator/widgets/shell/main_menu/main_menu.nml:583
+"~W~indow" = "~W~indow"
+# navigator/widgets/shell/main_menu/main_menu.nml:586
+"Arrange, switch between and close windows" = "Ayusin, lumipat at isara ang mga window"
+# navigator/widgets/shell/main_menu/main_menu.nml:587
 "~T~ile" = "I-~t~ile"
-# navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/shell/main_menu/main_menu.nml:589
 "C~a~scade" = "I-c~a~scade"
-# navigator/widgets/shell/main_menu/main_menu.nml:591
-"Open another window on this editor's text" = "Magbukas ng isa pang window sa teksto ng editor na ito"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Cl~o~se all" = "~I~sara lahat"
 # navigator/widgets/shell/main_menu/main_menu.nml:595
+"Open another window on this editor's text" = "Magbukas ng isa pang window sa teksto ng editor na ito"
+# navigator/widgets/shell/main_menu/main_menu.nml:596
+"Cl~o~se all" = "~I~sara lahat"
+# navigator/widgets/shell/main_menu/main_menu.nml:599
 "~S~ize/Move" = "~L~aki/Ilipat"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:601
 "Move and size the window with the keyboard" = "Ilipat at baguhin ang laki ng window gamit ang keyboard"
-# navigator/widgets/shell/main_menu/main_menu.nml:598
-"~Z~oom" = "I-~z~oom"
-# navigator/widgets/shell/main_menu/main_menu.nml:600
-"~N~ext" = "S~u~sunod"
 # navigator/widgets/shell/main_menu/main_menu.nml:602
+"~Z~oom" = "I-~z~oom"
+# navigator/widgets/shell/main_menu/main_menu.nml:604
+"~N~ext" = "S~u~sunod"
+# navigator/widgets/shell/main_menu/main_menu.nml:606
 "~P~revious" = "~N~akaraan"
-# navigator/widgets/shell/main_menu/main_menu.nml:609
-"All the windows, to switch to one or close it" = "Lahat ng window, para lumipat sa isa o isara ito"
-# navigator/widgets/shell/main_menu/main_menu.nml:611
-"~B~ackground operation..." = "Operasyon sa ~b~ackground..."
 # navigator/widgets/shell/main_menu/main_menu.nml:613
+"All the windows, to switch to one or close it" = "Lahat ng window, para lumipat sa isa o isara ito"
+# navigator/widgets/shell/main_menu/main_menu.nml:615
+"~B~ackground operation..." = "Operasyon sa ~b~ackground..."
+# navigator/widgets/shell/main_menu/main_menu.nml:617
 "Bring back the progress box of a copy or an erase running in the background" = "Ibalik ang progress box ng kopya o pagburang tumatakbo sa background"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Mga Parameter ng Menu"
@@ -2993,7 +3023,7 @@ flag = "PH"
 "Encod~i~ng..." = "~E~ncoding..."
 # navigator/widgets/viewer/file_window/file_window.nml:247
 "The code page the file is read in" = "Ang code page na binabasa ang file"
-# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:438
 "Filter lines" = "I-filter ang mga linya"
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:21
 "~S~how lines containing" = "~I~pakita ang linyang may"
@@ -3055,27 +3085,27 @@ flag = "PH"
 "~F~irst row is a header" = "~H~eader ang unang hilera"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~x~"
-# navigator/__main__.py:758
+# navigator/__main__.py:826
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Hindi mabasa ang clipboard ng desktop, kaya idinikit ng Navigator ang sarili nitong huling kopya. Mag-install ng xclip o xsel (X11), o wl-clipboard (Wayland), para makibahagi sa clipboard ng ibang programa."
-# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:614, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:311
 "A program in the console has the keys" = "May programa sa console na humahawak sa mga key"
-# navigator/__main__.py:562
+# navigator/__main__.py:616
 "The console is over the windows: Alt-X is the program's" = "Nasa ibabaw ng mga window ang console: sa programa ang Alt-X"
-# navigator/__main__.py:674
+# navigator/__main__.py:741
 "{n} operation is running in the background. Stop it and quit?" = ["{n} operasyon ang tumatakbo sa background. Ihinto ito at lumabas?", "{n} operasyon ang tumatakbo sa background. Ihinto ang mga ito at lumabas?"]
-# navigator/__main__.py:220
+# navigator/__main__.py:253
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "Sa loob ng tmux hindi maisasara ng Navigator ang sariling paghawak ng terminal sa right-to-left. Kung pabaligtad ang Hebreo o Arabe, isara ito sa mga setting ng terminal."
-# navigator/__main__.py:565
+# navigator/__main__.py:619
 "The command line is hidden" = "Nakatago ang command line"
-# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:622, navigator/widgets/shell/shell/shell.py:347
 "The editor has the keys" = "Hawak ng editor ang mga key"
-# navigator/__main__.py:222
+# navigator/__main__.py:255
 "Right-to-left text" = "Tekstong right-to-left"
-# navigator/__main__.py:1161
+# navigator/__main__.py:1307
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: {n} hakbang sa paglilinis ang nabigo sa paglabas; tingnan ang {log}", "nav: {n} hakbang sa paglilinis ang nabigo sa paglabas; tingnan ang {log}"]
-# navigator/__main__.py:763
+# navigator/__main__.py:831
 "Clipboard" = "Clipboard"
-# navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
+# navigator/__main__.py:286, navigator/widgets/manager/manager/opening.py:580, navigator/widgets/manager/manager/opening.py:635 ...
 "Cannot edit file" = "Hindi ma-edit ang file"
 # navigator/commands.py:30
 "Record" = "I-record"
@@ -3129,11 +3159,11 @@ flag = "PH"
 "Last used {time}" = "Huling ginamit {time}"
 # navigator/lib/config/file_history.py:168, navigator/widgets/editor/loading.py:71
 "Reading file" = "Binabasa ang file"
-# navigator/lib/config/usermenu.py:401
+# navigator/lib/config/usermenu.py:440
 "Asks for parameters first" = "Nagtatanong muna ng mga parameter"
-# navigator/lib/config/usermenu.py:403
+# navigator/lib/config/usermenu.py:442
 "Its output becomes the active panel's listing" = "Nagiging listahan ng aktibong panel ang output nito"
-# navigator/lib/config/usermenu.py:405
+# navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Tumatakbo sa sariling window"
 # navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
 "adb: command not found" = "adb: hindi nahanap ang utos"
@@ -3151,7 +3181,7 @@ flag = "PH"
 "{kind} archives need 7-Zip: install 7zip (7zz) or p7zip (7z)" = "Kailangan ng 7-Zip ang mga {kind} archive: i-install ang 7zip (7zz) o p7zip (7z)"
 # navigator/lib/drives/arctool.py:467
 "rar exited with {returncode}" = "Lumabas ang rar nang may {returncode}"
-# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:507
+# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:521
 "Remote drive {name} is not accessible" = "Hindi ma-access ang remote drive na {name}"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "Isa itong direktoryo"
@@ -3177,11 +3207,11 @@ flag = "PH"
 "Not on this GVfs mount" = "Wala sa GVfs mount na ito"
 # navigator/lib/drives/gvfs.py:48
 "GVfs's FUSE bridge (gvfsd-fuse) is not running" = "Hindi tumatakbo ang FUSE bridge ng GVfs (gvfsd-fuse)"
-# navigator/lib/drives/listing.py:125, navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:129, navigator/lib/drives/listing.py:252
 "UP--DIR" = "UP--DIR"
-# navigator/lib/drives/listing.py:125, navigator/widgets/manager/sync_list/sync_list.py:314
+# navigator/lib/drives/listing.py:129, navigator/widgets/manager/sync_list/sync_list.py:314
 "DIR" = "DIR"
-# navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:252
 "SUB-DIR" = "SUB-DIR"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Natapos ang archive bago matapos ang member na ito"
@@ -3207,7 +3237,7 @@ flag = "PH"
 "Cannot reach {host}: {reason}" = "Hindi maabot ang {host}: {reason}"
 # navigator/lib/drives/s3.py:628
 "{host} refused the AWS credentials: {strerror}" = "Tinanggihan ng {host} ang AWS credential: {strerror}"
-# navigator/lib/drives/sessions.py:220
+# navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Walang drive na nagsasalita ng {scheme}://"
 # navigator/lib/drives/sftp.py:243
 "Cannot reach {host} through {via}: {reason}" = "Hindi maabot ang {host} sa pamamagitan ng {via}: {reason}"
@@ -3219,7 +3249,7 @@ flag = "PH"
 "Not a regular file" = "Hindi ordinaryong file"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "naka-lock ng ibang programa"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:849
+# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
 "no age identity file: set one in Options > Settings > Tools" = "walang age identity file: magtakda nito sa Mga Opsyon > Mga Setting > Mga tool"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "Hindi naka-install ang {name}"
@@ -3253,7 +3283,7 @@ flag = "PH"
 "Disk full\n{path}" = "Puno na ang disk\n{path}"
 # navigator/lib/file_ops/filecopy.py:1237
 "Could not rename file {path}\nto {to}\n{reason}" = "Hindi mapalitan ang pangalan ng file na {path}\nng {to}\n{reason}"
-# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:35
+# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:37
 "Could not create the directory {path}\n{reason}" = "Hindi magawa ang direktoryong {path}\n{reason}"
 # navigator/lib/file_ops/filecopy.py:1239
 "Could not erase the file {path}\n{reason}" = "Hindi mabura ang file na {path}\n{reason}"
@@ -3269,7 +3299,7 @@ flag = "PH"
 "Can not overwrite {name} with a directory" = "Hindi mapatungan ang {name} ng direktoryo"
 # navigator/lib/file_ops/filecopy.py:975, navigator/lib/file_ops/filecopy.py:855
 "{name} can not be copied to itself" = "Hindi makokopya ang {name} sa sarili nito"
-# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:208
+# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:210
 "Cannot copy directory {name} into itself" = "Hindi makokopya ang direktoryong {name} sa loob ng sarili nito"
 # navigator/lib/file_ops/filecopy.py:860
 "Can not append to {name}: it is a link" = "Hindi madudugtungan ang {name}: link ito"
@@ -3299,31 +3329,31 @@ flag = "PH"
 "[{token}] is not a placeholder" = "Hindi placeholder ang [{token}]"
 # navigator/lib/file_ops/multirename.py:308
 "Not a regular expression: {reason}" = "Hindi regular expression: {reason}"
-# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:127
+# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:139
 "a file of that name is already there" = "may file na sa pangalang iyon"
-# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:129 ...
+# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:141 ...
 "Could not rename {old}\nto {new}: {reason}" = "Hindi mapalitan ang pangalan ng {old}\nng {new}: {reason}"
 # navigator/lib/file_ops/multirename.py:314
 "Cannot replace with {text}: {reason}" = "Hindi mapalitan ng {text}: {reason}"
 # navigator/lib/file_ops/multirename.py:544
 "{reason}; it is left as {name}" = "{reason}; iniwan ito bilang {name}"
-# navigator/lib/file_ops/splitfile.py:70
+# navigator/lib/file_ops/splitfile.py:71
 "A part must be at least one byte" = "Dapat hindi bababa sa isang byte ang bahagi"
-# navigator/lib/file_ops/splitfile.py:345
+# navigator/lib/file_ops/splitfile.py:354
 "The parts cannot be combined over one of themselves" = "Hindi mapagsasama ang mga bahagi sa ibabaw ng isa sa kanila"
-# navigator/lib/file_ops/splitfile.py:65
+# navigator/lib/file_ops/splitfile.py:66
 "{text} is not a size: write it as 100M, 1.44M, 4G or in bytes" = "Hindi laki ang {text}: isulat bilang 100M, 1.44M, 4G o sa byte"
-# navigator/lib/file_ops/splitfile.py:240
+# navigator/lib/file_ops/splitfile.py:244
 "{name} is no larger than one part" = "Hindi mas malaki ang {name} sa isang bahagi"
-# navigator/lib/file_ops/splitfile.py:310
+# navigator/lib/file_ops/splitfile.py:319
 "{name} is not a part of a split file" = "Hindi bahagi ng hinating file ang {name}"
-# navigator/lib/file_ops/splitfile.py:326, navigator/lib/file_ops/splitfile.py:337
+# navigator/lib/file_ops/splitfile.py:335, navigator/lib/file_ops/splitfile.py:346
 "{name} is missing" = "Nawawala ang {name}"
-# navigator/lib/file_ops/splitfile.py:382
+# navigator/lib/file_ops/splitfile.py:394
 "{name} does not match {crc}: a part is damaged" = "Hindi tugma ang {name} sa {crc}: may sirang bahagi"
-# navigator/lib/file_ops/splitfile.py:339
+# navigator/lib/file_ops/splitfile.py:348
 "The parts of {name} do not add up to the size {crc} says" = "Hindi umaabot sa laking sinasabi ng {crc} ang mga bahagi ng {name}"
-# navigator/lib/file_ops/splitfile.py:277
+# navigator/lib/file_ops/splitfile.py:285
 "{name} ended before its size said" = "Natapos ang {name} bago ang laking sinabi nito"
 # navigator/lib/file_ops/trash.py:182
 "No trash on this file system" = "Walang basurahan sa file system na ito"
@@ -3369,45 +3399,45 @@ flag = "PH"
 "Remove {name}, copied to {where}?" = "Alisin ang {name}, na kinopya sa {where}?"
 # navigator/lib/file_ops/undo.py:158
 "Restore {name} from the Trash?" = "Ibalik ang {name} mula sa Basurahan?"
-# navigator/lib/file_ops/uucode.py:566
+# navigator/lib/file_ops/uucode.py:574
 "Duplicate section {number} of file {name}" = "Dobleng seksyon {number} ng file na {name}"
-# navigator/lib/file_ops/uucode.py:692
-"Can not interpret CheckSum format" = "Hindi maintindihan ang format ng CheckSum"
-# navigator/lib/file_ops/uucode.py:787
-"There is no UUCode stuff in this file" = "Walang UUCode sa file na ito"
-# navigator/lib/file_ops/uucode.py:601
-"Can not interpret section header" = "Hindi maintindihan ang header ng seksyon"
-# navigator/lib/file_ops/uucode.py:638
-"File name expected" = "Inaasahan ang pangalan ng file"
-# navigator/lib/file_ops/uucode.py:662
-"Unexpected \"end\" encountered" = "May di-inaasahang \"end\""
-# navigator/lib/file_ops/uucode.py:721
-"Section {ranges} of file {name} ({total}) is absent" = ["Wala ang seksyon {ranges} ng file na {name} ({total})", "Wala ang mga seksyon {ranges} ng file na {name} ({total})"]
-# navigator/lib/file_ops/uucode.py:724
-"Failed to decode completely {name}" = "Hindi ganap na na-decode ang {name}"
-# navigator/lib/file_ops/uucode.py:527
-"Failed to decode {name}" = "Hindi na-decode ang {name}"
-# navigator/lib/file_ops/uucode.py:610
-"Maximal section number mismatch" = "Hindi tugma ang pinakamataas na numero ng seksyon"
-# navigator/lib/file_ops/uucode.py:628
-"Invalid filetime number" = "Di-wastong numero ng filetime"
-# navigator/lib/file_ops/uucode.py:645
-"Filenames of \"section\" and \"begin\" mismatch" = "Hindi tugma ang pangalan ng file sa \"section\" at \"begin\""
 # navigator/lib/file_ops/uucode.py:700
+"Can not interpret CheckSum format" = "Hindi maintindihan ang format ng CheckSum"
+# navigator/lib/file_ops/uucode.py:806
+"There is no UUCode stuff in this file" = "Walang UUCode sa file na ito"
+# navigator/lib/file_ops/uucode.py:609
+"Can not interpret section header" = "Hindi maintindihan ang header ng seksyon"
+# navigator/lib/file_ops/uucode.py:646
+"File name expected" = "Inaasahan ang pangalan ng file"
+# navigator/lib/file_ops/uucode.py:670
+"Unexpected \"end\" encountered" = "May di-inaasahang \"end\""
+# navigator/lib/file_ops/uucode.py:735
+"Section {ranges} of file {name} ({total}) is absent" = ["Wala ang seksyon {ranges} ng file na {name} ({total})", "Wala ang mga seksyon {ranges} ng file na {name} ({total})"]
+# navigator/lib/file_ops/uucode.py:738
+"Failed to decode completely {name}" = "Hindi ganap na na-decode ang {name}"
+# navigator/lib/file_ops/uucode.py:535
+"Failed to decode {name}" = "Hindi na-decode ang {name}"
+# navigator/lib/file_ops/uucode.py:618
+"Maximal section number mismatch" = "Hindi tugma ang pinakamataas na numero ng seksyon"
+# navigator/lib/file_ops/uucode.py:636
+"Invalid filetime number" = "Di-wastong numero ng filetime"
+# navigator/lib/file_ops/uucode.py:653
+"Filenames of \"section\" and \"begin\" mismatch" = "Hindi tugma ang pangalan ng file sa \"section\" at \"begin\""
+# navigator/lib/file_ops/uucode.py:708
 "CRC error - {name}, Section {number}" = "CRC error - {name}, Seksyon {number}"
-# navigator/lib/file_ops/uucode.py:702
+# navigator/lib/file_ops/uucode.py:710
 "Size mismatch - {name}, Section {number}" = "Hindi tugma ang laki - {name}, Seksyon {number}"
-# navigator/lib/file_ops/uucode.py:726
+# navigator/lib/file_ops/uucode.py:740
 "File is not terminated ({name})" = "Hindi natapos ang file ({name})"
-# navigator/lib/file_ops/uucode.py:731
+# navigator/lib/file_ops/uucode.py:745
 "Size mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "Hindi tugma ang laki ng file na {name}, Nakalista={listed}, Kinuwenta={calculated}"
-# navigator/lib/file_ops/uucode.py:742
+# navigator/lib/file_ops/uucode.py:756
 "Can not create {name}: {reason}" = "Hindi magawa ang {name}: {reason}"
-# navigator/lib/file_ops/uucode.py:734
+# navigator/lib/file_ops/uucode.py:748
 "CRC mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "Hindi tugma ang CRC ng file na {name}, Nakalista={listed}, Kinuwenta={calculated}"
-# navigator/lib/highlight/__init__.py:353, navigator/lib/highlight/__init__.py:358
+# navigator/lib/highlight/__init__.py:372, navigator/lib/highlight/__init__.py:377
 "plain" = "plain"
-# navigator/lib/highlight/__init__.py:357, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
+# navigator/lib/highlight/__init__.py:376, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
 "auto" = "auto"
 # navigator/lib/system/desktop.py:160
 "xdg-open failed ({code})" = "Nabigo ang xdg-open ({code})"
@@ -3435,7 +3465,7 @@ flag = "PH"
 "Size: ~not counted~" = "Laki: ~hindi binilang~"
 # navigator/lib/system/diskinfo.py:249
 "Size: ~{n:,}~ byte" = ["Laki: ~{n:,}~ byte", "Laki: ~{n:,}~ byte"]
-# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1163
+# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1201
 "~{n:,}~ byte" = ["~{n:,}~ byte", "~{n:,}~ byte"]
 # navigator/lib/system/diskinfo.py:243
 "Name: ~{name}~" = "Pangalan: ~{name}~"
@@ -3465,7 +3495,7 @@ flag = "PH"
 "Links: ~{links}~, inode ~{inode}~" = "Mga link: ~{links}~, inode ~{inode}~"
 # navigator/lib/system/diskinfo.py:265
 "Link to: ~{target}~" = "Link sa: ~{target}~"
-# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1161
+# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1199
 "No files in this directory" = "Walang file sa direktoryong ito"
 # navigator/lib/system/diskinfo.py:331
 "~{n:,}~ file with {total}" = ["~{n:,}~ file na may {total}", "~{n:,}~ file na may {total}"]
@@ -3553,7 +3583,7 @@ flag = "PH"
 "The process has ended" = "Natapos na ang proseso"
 # navigator/lib/system/processes.py:401
 "Process" = "Proseso"
-# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:495 ...
+# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Pangalan"
 # navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
 "Command" = "Utos"
@@ -3737,61 +3767,61 @@ flag = "PH"
 "Pictures other than PNG need Pillow: pip install {extra}" = "Kailangan ng Pillow ang mga larawang hindi PNG: pip install {extra}"
 # navigator/lib/viewer/pdf.py:70
 "Page {page} of {pages}" = "Pahina {page} sa {pages}"
-# navigator/settings.py:271
+# navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "Hitsura -- ang mga flag na --theme, --palette, --colors, --glyphs, --marks at --dim-modal"
-# navigator/settings.py:311
+# navigator/settings.py:323
 "Options > Configuration > System Setup (DN's dlgSystemSetup)" = "Mga Opsyon > Configuration > System Setup (dlgSystemSetup ng DN)"
-# navigator/settings.py:394
+# navigator/settings.py:406
 "Options > Configuration > Startup (DN's dlgStartupSetup)" = "Mga Opsyon > Configuration > Pagsisimula (dlgStartupSetup ng DN)"
-# navigator/settings.py:420
+# navigator/settings.py:432
 "Options > Configuration > Interface (DN's dlgInterfaceSetup)" = "Mga Opsyon > Configuration > Interface (dlgInterfaceSetup ng DN)"
-# navigator/settings.py:508
+# navigator/settings.py:520
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "Mga Opsyon > Configuration > Mga Kumpirmasyon (dlgConfirmations ng DN)"
-# navigator/settings.py:536
+# navigator/settings.py:548
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "Mga Opsyon > Configuration > Editor/Viewer -- ang editor (dlgEditorDefaults ng DN)"
-# navigator/settings.py:627
+# navigator/settings.py:641
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "Mga Opsyon > Configuration > Editor/Viewer -- ang viewer (dlgEditorDefaults ng DN)"
-# navigator/settings.py:713
+# navigator/settings.py:727
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "Mga Opsyon > File Manager > Ayusin (dlgFMSetup ng DN)"
-# navigator/settings.py:801
+# navigator/settings.py:815
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "Mga Opsyon > File Manager > Mga default ng bagong Manager (dlgFMDefaults ng DN)"
-# navigator/settings.py:855
+# navigator/settings.py:869
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "Mga Opsyon > File Manager > Information panel (dlgDriveInfoSetup ng DN)"
-# navigator/settings.py:894
+# navigator/settings.py:908
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "Mga Opsyon > File Manager > Mga default ng column (dlgColumnsDefaults ng DN)"
-# navigator/settings.py:942
+# navigator/settings.py:956
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "Mga Opsyon > File Manager > Mga grupo ng highlight (dlgHighlightGroups ng DN)"
-# navigator/settings.py:957
+# navigator/settings.py:971
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "Mga Opsyon > Configuration > Mga screen saver (TSaversDialog ng DN)"
-# navigator/settings.py:989
+# navigator/settings.py:1003
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "Mga Opsyon > Configuration > Suporta sa bansa (dlgCountrySetup ng DN)"
-# navigator/settings.py:1040
+# navigator/settings.py:1054
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > Laro > Ayusin (dlgGameSetup ng DN)"
-# navigator/settings.py:1056
+# navigator/settings.py:1070
 "Utilities > Calculator (not DN's)" = "Mga Utility > Calculator (hindi sa DN)"
-# navigator/settings.py:1077
+# navigator/settings.py:1091
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "File > UU Encode / UU Decode (dlgUUEncode, dlgUUDecode ng DN)"
-# navigator/settings.py:1105
+# navigator/settings.py:1119
 "File > Split/combine (DN's dlgSplitFile)" = "File > Hatiin/pagsamahin (dlgSplitFile ng DN)"
-# navigator/settings.py:1116
+# navigator/settings.py:1130
 "Make list file, Alt+L (DN's dlgMakeList)" = "Gumawa ng list file, Alt+L (dlgMakeList ng DN)"
-# navigator/settings.py:1127
+# navigator/settings.py:1141
 "File > Checksums > Calculate (not DN's)" = "File > Mga checksum > Kuwentahin (hindi sa DN)"
-# navigator/settings.py:1142
+# navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "File > Encoding > I-convert ang teksto (hindi sa DN)"
-# navigator/settings.py:1164
+# navigator/settings.py:1178
 "File > Encryption (not DN's)" = "File > Encryption (hindi sa DN)"
-# navigator/settings.py:1184
+# navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Panel > Ihambing ang mga direktoryo > I-sync (hindi sa DN)"
-# navigator/settings.py:1202
+# navigator/settings.py:1216
 "Utilities > Process list (not DN's)" = "Mga Utility > Process list (hindi sa DN)"
-# navigator/settings.py:1212
+# navigator/settings.py:1226
 "Utilities > Services (not DN's)" = "Mga Utility > Mga service (hindi sa DN)"
-# navigator/settings.py:1230
+# navigator/settings.py:1244
 "Utilities > System monitor (not DN's)" = "Mga Utility > System monitor (hindi sa DN)"
-# navigator/settings.py:1242
+# navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Mga Opsyon > Configuration > Komunikasyon (cmSetupModem ng DN)"
-# navigator/settings.py:1481
+# navigator/settings.py:1544
 "Settings could not be saved to {path}: {error}. They stay for this session." = "Hindi ma-save ang mga setting sa {path}: {error}. Mananatili ang mga ito sa session na ito."
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "Hindi maisulat ang mga pagbabago sa {name}: {error}"
@@ -3809,25 +3839,27 @@ flag = "PH"
 "Archive password" = "Password ng archive"
 # navigator/widgets/drives/archives.py:96
 "{name} is not an archive Navigator can read" = "Hindi archive na kayang basahin ng Navigator ang {name}"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:109
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
+"{protocol} link" = "{protocol} link"
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~S~hare/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:113
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
 "~E~ndpoint" = "~E~ndpoint"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:114
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
 "~A~ccess key" = "~A~ccess key"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:115, navigator/widgets/drives/link_manager/link_manager.py:248
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
 "~B~ucket/dir" = "~B~ucket/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:123
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "~C~ontainer"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:128
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
 "~S~erial" = "~S~erial"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:132
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~R~emote"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:74
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "GVfs/KIO link ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:75
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "I-edit ang GVfs/KIO link ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:116
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
 "Encrypt with ~T~LS (HTTPS)" = "I-encrypt gamit ang ~T~LS (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "I-edit ang SSH link (SFTP)"
@@ -3859,15 +3891,15 @@ flag = "PH"
 "rclone remote" = "rclone remote"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "Edit rclone remote link" = "I-edit ang link ng rclone remote"
-# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:226
+# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "GVfs/KIO link"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, webdav://, gdrive://...)" = "~U~RI (mtp://, webdav://, gdrive://...)"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, dav://, google-drive://...)" = "~U~RI (mtp://, dav://, google-drive://...)"
-# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:547
+# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:562
 "{uri} is no place KIO reaches. It knows {schemes}" = "Hindi naaabot ng KIO ang {uri}. Ang kilala nito ay {schemes}"
-# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:548
+# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:563
 "{uri} is no place GVfs reaches. It knows {schemes}" = "Hindi naaabot ng GVfs ang {uri}. Ang kilala nito ay {schemes}"
 # navigator/widgets/drives/disk_image.py:138
 "{n} file system mounted" = ["{n} file system ang na-mount", "{n} file system ang na-mount"]
@@ -3907,119 +3939,119 @@ flag = "PH"
 "~A~ccept" = "~T~anggapin"
 # navigator/widgets/drives/host_key_query/host_key_query.py:20
 "The authenticity of host {host} can't be established.\n{type} key fingerprint is\n{fingerprint}" = "Hindi matiyak ang pagiging tunay ng host na {host}.\nAng fingerprint ng {type} key ay\n{fingerprint}"
-# navigator/widgets/drives/link_manager/link_manager.py:233
+# navigator/widgets/drives/link_manager/link_manager.py:248
 "Added to Remote shell's ssh command, after Communications' own (-Y); SSH link's panel reads ~/.ssh/config alone" = "Idinadagdag sa ssh command ng Remote shell, pagkatapos ng sa Komunikasyon (-Y); ~/.ssh/config lamang ang binabasa ng panel ng SSH link"
-# navigator/widgets/drives/link_manager/link_manager.py:237
+# navigator/widgets/drives/link_manager/link_manager.py:252
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Mga port forward (-L, -R, -D) na binubuksan kasabay ng koneksyon ng panel at ng ssh ng Remote shell"
-# navigator/widgets/drives/link_manager/link_manager.py:240
-"Put your public key on the server (ssh-copy-id), so no password is asked" = "Ilagay ang public key mo sa server (ssh-copy-id), para hindi na itanong ang password"
-# navigator/widgets/drives/link_manager/link_manager.py:244
-"Sh~a~re/dir" = "Sh~a~re/dir"
-# navigator/widgets/drives/link_manager/link_manager.py:246
-"End~p~oint" = "End~p~oint"
-# navigator/widgets/drives/link_manager/link_manager.py:247
-"Access ~k~ey" = "Access ~k~ey"
-# navigator/widgets/drives/link_manager/link_manager.py:254
-"Cont~a~iner" = "Cont~a~iner"
 # navigator/widgets/drives/link_manager/link_manager.py:255
-"Use~r~" = "Use~r~"
-# navigator/widgets/drives/link_manager/link_manager.py:258
-"Se~r~ial" = "Se~r~ial"
+"Put your public key on the server (ssh-copy-id), so no password is asked" = "Ilagay ang public key mo sa server (ssh-copy-id), para hindi na itanong ang password"
+# navigator/widgets/drives/link_manager/link_manager.py:259
+"Sh~a~re/dir" = "Sh~a~re/dir"
 # navigator/widgets/drives/link_manager/link_manager.py:261
-"Empty: the container's working directory, or a device's /sdcard" = "Walang laman: ang working directory ng container, o ang /sdcard ng device"
-# navigator/widgets/drives/link_manager/link_manager.py:264
-"Re~m~ote" = "Re~m~ote"
-# navigator/widgets/drives/link_manager/link_manager.py:265
-"A remote's name, as rclone config set it up" = "Pangalan ng remote, gaya ng itinakda ng rclone config"
-# navigator/widgets/drives/link_manager/link_manager.py:268
-"Empty: the remote's root" = "Walang laman: ang root ng remote"
+"End~p~oint" = "End~p~oint"
+# navigator/widgets/drives/link_manager/link_manager.py:262
+"Access ~k~ey" = "Access ~k~ey"
+# navigator/widgets/drives/link_manager/link_manager.py:269
+"Cont~a~iner" = "Cont~a~iner"
 # navigator/widgets/drives/link_manager/link_manager.py:270
-"Set up, change or remove remotes with rclone config, in a window" = "Mag-set up, magbago o mag-alis ng remote gamit ang rclone config, sa isang window"
-# navigator/widgets/drives/link_manager/link_manager.py:538
-"Type a host to connect to" = "I-type ang host na kokonektahan"
-# navigator/widgets/drives/link_manager/link_manager.py:541
-"Type a URI to connect to" = "I-type ang URI na kokonektahan"
-# navigator/widgets/drives/link_manager/link_manager.py:185
-"Remote shell" = "Remote shell"
+"Use~r~" = "Use~r~"
+# navigator/widgets/drives/link_manager/link_manager.py:273
+"Se~r~ial" = "Se~r~ial"
+# navigator/widgets/drives/link_manager/link_manager.py:276
+"Empty: the container's working directory, or a device's /sdcard" = "Walang laman: ang working directory ng container, o ang /sdcard ng device"
+# navigator/widgets/drives/link_manager/link_manager.py:279
+"Re~m~ote" = "Re~m~ote"
+# navigator/widgets/drives/link_manager/link_manager.py:280
+"A remote's name, as rclone config set it up" = "Pangalan ng remote, gaya ng itinakda ng rclone config"
 # navigator/widgets/drives/link_manager/link_manager.py:283
-"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Halimbawa mtp://Phone/, webdav://host/dir o gdrive://ikaw@gmail.com/"
+"Empty: the remote's root" = "Walang laman: ang root ng remote"
 # navigator/widgets/drives/link_manager/link_manager.py:285
+"Set up, change or remove remotes with rclone config, in a window" = "Mag-set up, magbago o mag-alis ng remote gamit ang rclone config, sa isang window"
+# navigator/widgets/drives/link_manager/link_manager.py:553
+"Type a host to connect to" = "I-type ang host na kokonektahan"
+# navigator/widgets/drives/link_manager/link_manager.py:556
+"Type a URI to connect to" = "I-type ang URI na kokonektahan"
+# navigator/widgets/drives/link_manager/link_manager.py:200
+"Remote shell" = "Remote shell"
+# navigator/widgets/drives/link_manager/link_manager.py:298
+"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Halimbawa mtp://Phone/, webdav://host/dir o gdrive://ikaw@gmail.com/"
+# navigator/widgets/drives/link_manager/link_manager.py:300
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "Halimbawa mtp://Phone/, dav://host/dir o google-drive://ikaw@gmail.com/"
-# navigator/widgets/drives/link_manager/link_manager.py:299
+# navigator/widgets/drives/link_manager/link_manager.py:314
 "New" = "Bago"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
+# navigator/widgets/drives/link_manager/link_manager.py:314, navigator/widgets/editor/commands.py:762
 "Save" = "I-save"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Tumatakbo"
-# navigator/widgets/drives/link_manager/link_manager.py:389
+# navigator/widgets/drives/link_manager/link_manager.py:404
 "No device is attached (is USB debugging on?)" = "Walang nakakabit na device (naka-on ba ang USB debugging?)"
-# navigator/widgets/drives/link_manager/link_manager.py:533
+# navigator/widgets/drives/link_manager/link_manager.py:548
 "Type a device's serial, or choose one below" = "I-type ang serial ng device, o pumili sa ibaba"
-# navigator/widgets/drives/link_manager/link_manager.py:535
+# navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "I-type ang pangalan ng remote, o pumili sa ibaba"
-# navigator/widgets/drives/link_manager/link_manager.py:537
+# navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "I-type ang pangalan ng container, o pumili sa ibaba"
-# navigator/widgets/drives/link_manager/link_manager.py:724
+# navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "Hindi naka-install ang ssh-copy-id (kasama ito ng OpenSSH client)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (HTTPS)" = "I-encr~y~pt gamit ang TLS (HTTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "I-encr~y~pt gamit ang TLS (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:390
+# navigator/widgets/drives/link_manager/link_manager.py:405
 "rclone has no remotes: Configure... sets one up" = "Walang remote ang rclone: gumagawa ng isa ang I-configure..."
-# navigator/widgets/drives/link_manager/link_manager.py:391
+# navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Walang tumatakbong container"
-# navigator/widgets/drives/link_manager/link_manager.py:632
+# navigator/widgets/drives/link_manager/link_manager.py:647
 "Type its URI, then New keeps it" = "I-type ang URI nito, saka itatago ito ng Bago"
-# navigator/widgets/drives/link_manager/link_manager.py:642
+# navigator/widgets/drives/link_manager/link_manager.py:657
 "New connection" = "Bagong koneksyon"
-# navigator/widgets/drives/link_manager/link_manager.py:676
+# navigator/widgets/drives/link_manager/link_manager.py:691
 "\"{name}\" saved" = "Na-save ang \"{name}\""
-# navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards ({n})..." = "Mga ~f~orward ({n})..."
-# navigator/widgets/drives/link_manager/link_manager.py:778
+# navigator/widgets/drives/link_manager/link_manager.py:793
 "\"{name}\" deleted" = "Binura ang \"{name}\""
-# navigator/widgets/drives/link_manager/link_manager.py:189
+# navigator/widgets/drives/link_manager/link_manager.py:204
 "Remote shell: {protocol}" = "Remote shell: {protocol}"
-# navigator/widgets/drives/link_manager/link_manager.py:342
+# navigator/widgets/drives/link_manager/link_manager.py:357
 "Changed — Save keeps it" = "Binago — itatago ito ng I-save"
-# navigator/widgets/drives/link_manager/link_manager.py:360, navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Nakakonekta"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375
 "Configured" = "Naka-configure"
-# navigator/widgets/drives/link_manager/link_manager.py:667
+# navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "May ibang koneksyong nagngangalang \"{name}\""
-# navigator/widgets/drives/link_manager/link_manager.py:344
+# navigator/widgets/drives/link_manager/link_manager.py:359
 "Not saved — New keeps it" = "Hindi naka-save — itatago ito ng Bago"
-# navigator/widgets/drives/link_manager/link_manager.py:574
+# navigator/widgets/drives/link_manager/link_manager.py:589
 "Save changes" = "I-save ang mga pagbabago"
-# navigator/widgets/drives/link_manager/link_manager.py:760
+# navigator/widgets/drives/link_manager/link_manager.py:775
 "Key to copy" = "Key na kokopyahin"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "Copy key" = "Kopyahin ang key"
-# navigator/widgets/drives/link_manager/link_manager.py:575
+# navigator/widgets/drives/link_manager/link_manager.py:590
 "Save changes to \"{name}\"?" = "I-save ang mga pagbabago sa \"{name}\"?"
-# navigator/widgets/drives/link_manager/link_manager.py:771, navigator/widgets/drives/links_dialog/links_dialog.py:165
+# navigator/widgets/drives/link_manager/link_manager.py:786, navigator/widgets/drives/links_dialog/links_dialog.py:177
 "Delete the link \"{name}\"?" = "Burahin ang link na \"{name}\"?"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "There is no public key in {directory}. Make {key} (ed25519) and copy it?" = "Walang public key sa {directory}. Gumawa ng {key} (ed25519) at kopyahin ito?"
-# navigator/widgets/drives/links_dialog/links_dialog.py:117, navigator/widgets/manager/manager/helpers.py:316
+# navigator/widgets/drives/links_dialog/links_dialog.py:126, navigator/widgets/manager/manager/helpers.py:343
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Bagong ~G~Vfs/KIO link (MTP, WebDAV...)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "~B~agong SSH link (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "New ~F~TP link..." = "Bagong ~F~TP link..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Bagong S~M~B link (Windows share)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~3~ link (Amazon S3)..." = "Bagong S~3~ link (Amazon S3)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:300
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Bagong link ng ~D~ocker container..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:301
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
 "New ~P~odman container link..." = "Bagong link ng ~P~odman container..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:302
+# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
 "New ~A~ndroid device link (adb)..." = "Bagong link ng ~A~ndroid device (adb)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:124
+# navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Bagong link"
 # navigator/widgets/drives/use_file.py:137
 "{n} file was changed. Upload it back?" = ["{n} file ang binago. I-upload pabalik?", "{n} file ang binago. I-upload pabalik?"]
@@ -4029,9 +4061,9 @@ flag = "PH"
 "{names} changed there since it was fetched. Overwrite it?" = "Nagbago doon ang {names} mula nang kunin ito. Patungan ito?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "Binago ang {name}. I-upload pabalik sa {place}?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:778, navigator/widgets/editor/edit_window/edit_window.py:1332 ...
 "Warning" = "Babala"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:417 ...
 "Cannot write {path}: {error}" = "Hindi maisulat ang {path}: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "I-upload"
@@ -4047,7 +4079,7 @@ flag = "PH"
 "Copy block" = "Kopyahin ang block"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "Ilipat ang block"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:104
 "Indent" = "I-indent"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "Alisin ang indent"
@@ -4189,8 +4221,6 @@ flag = "PH"
 "Save all" = "Save lahat"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Puno ng proyekto"
-# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Language server"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Susunod na problema"
 # navigator/widgets/editor/commands.py:799
@@ -4209,63 +4239,63 @@ flag = "PH"
 "Complete" = "Kumpletuhin"
 # navigator/widgets/editor/commands.py:853
 "Parameter info" = "Impormasyon ng parameter"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:203
+# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
 "Rename symbol" = "Palitan ang pangalan ng simbolo"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:268
+# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
 "Code actions" = "Mga aksiyon sa code"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "Hindi maisusulat sa {encoding} ang {char} (U+{code:04X}) sa linya {line}"
-# navigator/widgets/editor/edit_window/edit_window.py:571
+# navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "Hindi para sa SmartPad"
-# navigator/widgets/editor/edit_window/edit_window.py:573
+# navigator/widgets/editor/edit_window/edit_window.py:586
 "Only for Markdown and HTML files" = "Para lang sa mga Markdown at HTML file"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "Walang pamagat"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
+# navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "Walang minarkahang block"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "Copy block to" = "Kopyahin ang block sa"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "File ~N~ame" = "Pa~n~galan ng file"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "Paste from File" = "I-paste mula sa File"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "~P~aste from" = "I-~p~aste mula sa"
-# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542
 "Open a File" = "Magbukas ng File"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "I-save ang File Bilang"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "I-~s~ave ang file bilang"
 # navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:618
+# navigator/widgets/editor/edit_window/edit_window.py:631
 "Drag to resize the preview" = "I-drag para baguhin ang laki ng silip"
-# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+# navigator/widgets/editor/edit_window/edit_window.py:631, navigator/widgets/manager/manager/sides.py:280
 "Double-click to split them evenly" = "Double-click para hatiin nang pantay"
 # navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "I-edit - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:779, navigator/widgets/manager/manager/encoding.py:552, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "Umiiral na ang file na {name}.\nPatungan ito?"
-# navigator/widgets/editor/edit_window/edit_window.py:1121
+# navigator/widgets/editor/edit_window/edit_window.py:1141
 "Print {n} line?" = ["I-print ang {n} linya?", "I-print ang {n} linya?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1129
+# navigator/widgets/editor/edit_window/edit_window.py:1149
 "Cannot print: {error}" = "Hindi ma-print: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:395
+# navigator/widgets/editor/edit_window/edit_window.py:399
 "Confirm file save" = "Kumpirmahin ang pag-save ng file"
-# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "Hindi nahanap ang hinahanap"
-# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1062, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Impormasyon"
-# navigator/widgets/editor/edit_window/edit_window.py:1042
+# navigator/widgets/editor/edit_window/edit_window.py:1062
 "{n} replace made" = ["{n} pagpapalit ang ginawa", "{n} pagpapalit ang ginawa"]
-# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1206, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "Hindi mabuksan ang {path}: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:793
+# navigator/widgets/editor/edit_window/edit_window.py:806
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "Ang file na {name}\nay naka-markang Read-Only.\nBaguhin pa rin?"
-# navigator/widgets/editor/edit_window/edit_window.py:1313
+# navigator/widgets/editor/edit_window/edit_window.py:1333
 "File {name} was modified. Save?" = "Binago ang file na {name}. I-save?"
-# navigator/widgets/editor/edit_window/edit_window.py:396
+# navigator/widgets/editor/edit_window/edit_window.py:400
 "Save file {name}?" = "I-save ang file na {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Kailangan ng vertical na block para sa operasyong ito"
@@ -4335,15 +4365,15 @@ flag = "PH"
 "Sa~v~e" = "I-sa~v~e"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "Hindi nagawa ang ilan sa mga pagbabago: mga file na lilikhain, papalitan ng pangalan o buburahin"
-# navigator/widgets/editor/file_editor/refactoring.py:161
+# navigator/widgets/editor/file_editor/refactoring.py:165
 "Formatting changed nothing" = "Walang binago ang pag-format"
-# navigator/widgets/editor/file_editor/refactoring.py:200, navigator/widgets/editor/file_editor/refactoring.py:195
+# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
 "This cannot be renamed" = "Hindi ito mapapalitan ng pangalan"
-# navigator/widgets/editor/file_editor/refactoring.py:202, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
+# navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~B~agong pangalan"
-# navigator/widgets/editor/file_editor/refactoring.py:212
+# navigator/widgets/editor/file_editor/refactoring.py:216
 "Nothing was renamed" = "Walang napalitan ng pangalan"
-# navigator/widgets/editor/file_editor/refactoring.py:248
+# navigator/widgets/editor/file_editor/refactoring.py:252
 "The language server offers nothing to do here" = "Walang inaalok na gawin ang language server dito"
 # navigator/widgets/editor/file_editor/symbols.py:113
 "This text is not open on a language server" = "Hindi bukas ang tekstong ito sa isang language server"
@@ -4393,63 +4423,63 @@ flag = "PH"
 "~S~ave with encoding" = "I-~s~ave gamit ang encoding"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "Isinusulat ang file"
-# navigator/widgets/editor/option_items.py:133
+# navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:128
+# navigator/widgets/editor/option_items.py:129
 "Img" = "Img"
-# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:132
+# navigator/widgets/editor/option_items.py:133
 "RST" = "RST"
-# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+# navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "Teksto"
-# navigator/widgets/editor/option_items.py:101
-"Insert or overwrite" = "Insert o overwrite"
-# navigator/widgets/editor/option_items.py:103
-"Indent new lines automatically" = "Kusang i-indent ang bagong linya"
-# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
-"Wrap" = "Wrap"
-# navigator/widgets/editor/option_items.py:108
-"Wrap lines at the right margin" = "I-wrap ang linya sa kanang margin"
-# navigator/widgets/editor/option_items.py:109
-"Brk" = "Brk"
-# navigator/widgets/editor/option_items.py:109
-"Close brackets automatically" = "Kusang isara ang mga bracket"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Hi" = "Hi"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Highlight the syntax" = "I-highlight ang syntax"
-# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
-"Show hidden characters" = "Ipakita ang nakatagong karakter"
-# navigator/widgets/editor/option_items.py:150, navigator/settings.py
-"Wrap long lines" = "I-wrap ang mahahabang linya"
-# navigator/widgets/editor/option_items.py:100
-"Ovr" = "Ovr"
-# navigator/widgets/editor/option_items.py:100
-"Ins" = "Ins"
 # navigator/widgets/editor/option_items.py:102
+"Insert or overwrite" = "Insert o overwrite"
+# navigator/widgets/editor/option_items.py:104
+"Indent new lines automatically" = "Kusang i-indent ang bagong linya"
+# navigator/widgets/editor/option_items.py:109, navigator/widgets/editor/option_items.py:154
+"Wrap" = "Wrap"
+# navigator/widgets/editor/option_items.py:109
+"Wrap lines at the right margin" = "I-wrap ang linya sa kanang margin"
+# navigator/widgets/editor/option_items.py:110
+"Brk" = "Brk"
+# navigator/widgets/editor/option_items.py:110
+"Close brackets automatically" = "Kusang isara ang mga bracket"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Hi" = "Hi"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Highlight the syntax" = "I-highlight ang syntax"
+# navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156
+"Show hidden characters" = "Ipakita ang nakatagong karakter"
+# navigator/widgets/editor/option_items.py:154, navigator/settings.py
+"Wrap long lines" = "I-wrap ang mahahabang linya"
+# navigator/widgets/editor/option_items.py:101
+"Ovr" = "Ovr"
+# navigator/widgets/editor/option_items.py:101
+"Ins" = "Ins"
+# navigator/widgets/editor/option_items.py:103
 "Line or column blocks" = "Line o column block"
-# navigator/widgets/editor/option_items.py:107
+# navigator/widgets/editor/option_items.py:108
 "Tab types tab characters" = "Nagta-type ng tab ang Tab"
-# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+# navigator/widgets/editor/option_items.py:119, navigator/widgets/editor/option_items.py:159
 "File type for highlighting" = "Uri ng file para sa highlight"
-# navigator/widgets/editor/option_items.py:149
-"View as text, hex or dump" = "Tingnan bilang teksto, hex o dump"
 # navigator/widgets/editor/option_items.py:153
+"View as text, hex or dump" = "Tingnan bilang teksto, hex o dump"
+# navigator/widgets/editor/option_items.py:157
 "Character encoding" = "Encoding ng karakter"
-# navigator/widgets/editor/option_items.py:159
+# navigator/widgets/editor/option_items.py:163
 "Show the markup rendered" = "Ipakita ang naka-render na markup"
-# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:115
+# navigator/widgets/editor/option_items.py:116
 "Split" = "Hati"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Hex" = "Hex"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Dump" = "Dump"
-# navigator/widgets/editor/preview_view/preview_view.py:138
+# navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Masyadong malaki para i-render"
 # navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "Proyekto - {name}"
@@ -4611,7 +4641,7 @@ flag = "PH"
 "Speed {n:,} file/s" = ["Bilis {n:,} file/s", "Bilis {n:,} file/s"]
 # navigator/widgets/file_ops/delete_progress/delete_progress.py:40
 "{done:,} of {total:,} ({percent}%)" = "{done:,} sa {total:,} ({percent}%)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:804
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Mga key"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
 "Name at least one recipient." = "Pangalanan ang kahit isang tatanggap."
@@ -4753,11 +4783,11 @@ flag = "PH"
 "This is the first page" = "Ito ang unang pahina"
 # navigator/widgets/help/help_window/help_window.py:139
 "No link is selected" = "Walang napiling link"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~O~riginal size" = "~O~rihinal na laki"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "Pa~c~ked size" = "Laking naka-pa~c~k"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~R~atio" = "~R~atio"
 # navigator/widgets/manager/commands.py:29
 "View" = "Tingnan"
@@ -4767,7 +4797,7 @@ flag = "PH"
 "Ren" = "Pngln"
 # navigator/widgets/manager/commands.py:91
 "SymLnk" = "SymLnk"
-# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:499
+# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:539
 "Attr" = "Attr"
 # navigator/widgets/manager/commands.py:145
 "MkDir" = "MkDir"
@@ -4811,7 +4841,7 @@ flag = "PH"
 "Testing {name}" = "Sinusubok ang {name}"
 # navigator/widgets/manager/manager/archives.py:250
 "No errors found in {name}" = "Walang error sa {name}"
-# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:535, navigator/widgets/manager/manager/encoding.py:786 ...
+# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:565, navigator/widgets/manager/manager/encoding.py:848 ...
 "and {n} more" = ["at {n} pa", "at {n} pa"]
 # navigator/widgets/manager/manager/archives.py:255
 "{n} error found in {name}:" = ["{n} error ang nakita sa {name}:", "{n} error ang nakita sa {name}:"]
@@ -4825,203 +4855,203 @@ flag = "PH"
 "Comparing files" = "Inihahambing ang mga file"
 # navigator/widgets/manager/manager/compare.py:91
 "Both panels show the same directory." = "Parehong direktoryo ang ipinapakita ng dalawang panel."
-# navigator/widgets/manager/manager/copying.py:261
+# navigator/widgets/manager/manager/copying.py:263
 "To {path}" = "Sa {path}"
-# navigator/widgets/manager/manager/copying.py:66
+# navigator/widgets/manager/manager/copying.py:68
 "Print {n} file?" = ["I-print ang {n} file?", "I-print ang {n} file?"]
-# navigator/widgets/manager/manager/copying.py:250
-"~C~opy here" = "~K~opyahin dito"
-# navigator/widgets/manager/manager/copying.py:251
-"~M~ove here" = "~I~lipat dito"
 # navigator/widgets/manager/manager/copying.py:252
-"~S~ymlink here" = "~S~ymlink dito"
+"~C~opy here" = "~K~opyahin dito"
 # navigator/widgets/manager/manager/copying.py:253
+"~M~ove here" = "~I~lipat dito"
+# navigator/widgets/manager/manager/copying.py:254
+"~S~ymlink here" = "~S~ymlink dito"
+# navigator/widgets/manager/manager/copying.py:255
 "~R~elative symlink here" = "~R~elative na symlink dito"
-# navigator/widgets/manager/manager/copying.py:225
+# navigator/widgets/manager/manager/copying.py:227
 "Do you wish to move {n} file to the Trash?" = ["Gusto mo bang ilipat sa Basurahan ang {n} file?", "Gusto mo bang ilipat sa Basurahan ang {n} file?"]
-# navigator/widgets/manager/manager/copying.py:230
+# navigator/widgets/manager/manager/copying.py:232
 "Do you wish to delete {n} file?" = ["Gusto mo bang burahin ang {n} file?", "Gusto mo bang burahin ang {n} file?"]
-# navigator/widgets/manager/manager/copying.py:64
+# navigator/widgets/manager/manager/copying.py:66
 "Print file {name}?" = "I-print ang file na {name}?"
-# navigator/widgets/manager/manager/copying.py:381
+# navigator/widgets/manager/manager/copying.py:404
 "Times, permissions or owner were not kept on {n} file: {path}: {reason}" = ["Hindi napanatili ang oras, pahintulot o may-ari sa {n} file: {path}: {reason}", "Hindi napanatili ang oras, pahintulot o may-ari sa {n} file: {path}: {reason}"]
-# navigator/widgets/manager/manager/copying.py:223
+# navigator/widgets/manager/manager/copying.py:225
 "Do you wish to move {name} to the Trash?" = "Gusto mo bang ilipat sa Basurahan ang {name}?"
-# navigator/widgets/manager/manager/copying.py:228
+# navigator/widgets/manager/manager/copying.py:230
 "Do you wish to delete {name}?" = "Gusto mo bang burahin ang {name}?"
-# navigator/widgets/manager/manager/copying.py:483, navigator/lib/appearance/palette.py
+# navigator/widgets/manager/manager/copying.py:514, navigator/lib/appearance/palette.py
 "Navigator" = "Navigator"
-# navigator/widgets/manager/manager/copying.py:584, navigator/widgets/manager/manager/copying.py:594
+# navigator/widgets/manager/manager/copying.py:622, navigator/widgets/manager/manager/copying.py:632
 "Finished" = "Tapos"
-# navigator/widgets/manager/manager/copying.py:594, navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:632, navigator/widgets/manager/manager/copying.py:624
 "Stopped" = "Nakahinto"
-# navigator/widgets/manager/manager/copying.py:516
+# navigator/widgets/manager/manager/copying.py:547
 "Waiting for an answer" = "Naghihintay ng sagot"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:44
 "Failed" = "Nabigo"
-# navigator/widgets/manager/manager/copying.py:584
+# navigator/widgets/manager/manager/copying.py:622
 "Finished: {what}" = "Tapos: {what}"
-# navigator/widgets/manager/manager/copying.py:615, navigator/widgets/manager/manager/links.py:115
+# navigator/widgets/manager/manager/copying.py:653, navigator/widgets/manager/manager/links.py:124
 "Would you like to create directory {path}?" = "Gusto mo bang gawin ang direktoryong {path}?"
-# navigator/widgets/manager/manager/copying.py:621
+# navigator/widgets/manager/manager/copying.py:659
 "There is not enough room\non {drive} to copy\nfile {name}. Copy other files?" = "Kulang ang espasyo\nsa {drive} para kopyahin\nang file na {name}. Kopyahin ang ibang file?"
-# navigator/widgets/manager/manager/copying.py:515
+# navigator/widgets/manager/manager/copying.py:546
 "Waiting for an answer: {what}" = "Naghihintay ng sagot: {what}"
-# navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:624
 "Stopped: {what}" = "Nakahinto: {what}"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626
 "Failed: {what}" = "Nabigo: {what}"
-# navigator/widgets/manager/manager/copying.py:551
+# navigator/widgets/manager/manager/copying.py:582
 "Abort operation?" = "Itigil ang operasyon?"
-# navigator/widgets/manager/manager/copying.py:93
+# navigator/widgets/manager/manager/copying.py:95
 "Cannot print {name}: {reason}" = "Hindi ma-print ang {name}: {reason}"
-# navigator/widgets/manager/manager/encoding.py:388
+# navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Kinukuwenta ang mga checksum"
-# navigator/widgets/manager/manager/encoding.py:572
+# navigator/widgets/manager/manager/encoding.py:602
 "Encrypting" = "Ine-encrypt"
-# navigator/widgets/manager/manager/encoding.py:631
+# navigator/widgets/manager/manager/encoding.py:685
 "Decrypting" = "Dine-decrypt"
-# navigator/widgets/manager/manager/encoding.py:725
+# navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Kinokonvert"
-# navigator/widgets/manager/manager/encoding.py:830
+# navigator/widgets/manager/manager/encoding.py:892
 "{n} file already exists.\nOK to overwrite it?" = ["Umiiral na ang {n} file.\nPatungan ito?", "Umiiral na ang {n} file.\nPatungan ang mga ito?"]
-# navigator/widgets/manager/manager/encoding.py:537
+# navigator/widgets/manager/manager/encoding.py:567
 "{n} file could not be read:" = ["{n} file ang hindi mabasa:", "{n} file ang hindi mabasa:"]
-# navigator/widgets/manager/manager/encoding.py:812
+# navigator/widgets/manager/manager/encoding.py:874
 "{n} file converted" = ["{n} file ang na-convert", "{n} file ang na-convert"]
-# navigator/widgets/manager/manager/encoding.py:813
+# navigator/widgets/manager/manager/encoding.py:875
 "{n} file already so" = ["{n} file ang ganoon na", "{n} file ang ganoon na"]
-# navigator/widgets/manager/manager/encoding.py:825
+# navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "I-convert ang teksto"
-# navigator/widgets/manager/manager/encoding.py:848
+# navigator/widgets/manager/manager/encoding.py:910
 "wrong passphrase" = "maling passphrase"
-# navigator/widgets/manager/manager/encoding.py:850
+# navigator/widgets/manager/manager/encoding.py:912
 "no secret key for it" = "walang secret key para dito"
-# navigator/widgets/manager/manager/encoding.py:60
+# navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Ine-encode ang {name}"
-# navigator/widgets/manager/manager/encoding.py:113
+# navigator/widgets/manager/manager/encoding.py:119
 "Decoding {name}" = "Dine-decode ang {name}"
-# navigator/widgets/manager/manager/encoding.py:764
+# navigator/widgets/manager/manager/encoding.py:826
 "Convert them as root?" = "I-convert ang mga ito bilang root?"
-# navigator/widgets/manager/manager/encoding.py:787
+# navigator/widgets/manager/manager/encoding.py:849
 "{n} file was refused permission:" = ["{n} file ang tinanggihan ng pahintulot:", "{n} file ang tinanggihan ng pahintulot:"]
-# navigator/widgets/manager/manager/encoding.py:806
+# navigator/widgets/manager/manager/encoding.py:868
 "looks binary" = "mukhang binary"
-# navigator/widgets/manager/manager/encoding.py:807
+# navigator/widgets/manager/manager/encoding.py:869
 "not UTF-8, and no encoding was chosen to read it as" = "hindi UTF-8, at walang napiling encoding para basahin ito"
-# navigator/widgets/manager/manager/encoding.py:810
+# navigator/widgets/manager/manager/encoding.py:872
 "too large" = "masyadong malaki"
-# navigator/widgets/manager/manager/encoding.py:816
+# navigator/widgets/manager/manager/encoding.py:878
 "{n} file left alone:" = ["{n} file ang hinayaan:", "{n} file ang hinayaan:"]
-# navigator/widgets/manager/manager/encoding.py:817
+# navigator/widgets/manager/manager/encoding.py:879
 "{n} file could not be converted:" = ["{n} file ang hindi ma-convert:", "{n} file ang hindi ma-convert:"]
-# navigator/widgets/manager/manager/encoding.py:279
+# navigator/widgets/manager/manager/encoding.py:298
 "The input file is too small to UU-Encode." = "Masyadong maliit ang input file para i-UU-Encode."
-# navigator/widgets/manager/manager/encoding.py:431
+# navigator/widgets/manager/manager/encoding.py:457
 "{n} checksum file already exists.\nOK to overwrite it?" = ["Umiiral na ang {n} checksum file.\nPatungan ito?", "Umiiral na ang {n} checksum file.\nPatungan ang mga ito?"]
-# navigator/widgets/manager/manager/encoding.py:458
+# navigator/widgets/manager/manager/encoding.py:488
 "{n} checksum file could not be written:" = ["{n} checksum file ang hindi maisulat:", "{n} checksum file ang hindi maisulat:"]
-# navigator/widgets/manager/manager/encoding.py:486
+# navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Sinusuri ang mga checksum"
-# navigator/widgets/manager/manager/encoding.py:589
+# navigator/widgets/manager/manager/encoding.py:621
 "Encrypt them as root?" = "I-encrypt ang mga ito bilang root?"
-# navigator/widgets/manager/manager/encoding.py:600
+# navigator/widgets/manager/manager/encoding.py:640
 "{n} file could not be encrypted:" = ["{n} file ang hindi ma-encrypt:", "{n} file ang hindi ma-encrypt:"]
-# navigator/widgets/manager/manager/encoding.py:660
+# navigator/widgets/manager/manager/encoding.py:716
 "Decrypt them as root?" = "I-decrypt ang mga ito bilang root?"
-# navigator/widgets/manager/manager/encoding.py:664
+# navigator/widgets/manager/manager/encoding.py:720
 "The passphrase is wrong. Type it again:" = "Mali ang passphrase. I-type muli:"
-# navigator/widgets/manager/manager/encoding.py:666
+# navigator/widgets/manager/manager/encoding.py:722
 "{n} file needs a passphrase:" = ["{n} file ang kailangan ng passphrase:", "{n} file ang kailangan ng passphrase:"]
-# navigator/widgets/manager/manager/encoding.py:693
+# navigator/widgets/manager/manager/encoding.py:750
 "{n} file could not be decrypted:" = ["{n} file ang hindi ma-decrypt:", "{n} file ang hindi ma-decrypt:"]
-# navigator/widgets/manager/manager/encoding.py:352
+# navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Hinahati ang {name}"
-# navigator/widgets/manager/manager/encoding.py:442
+# navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Isulat ang mga checksum file bilang root?"
-# navigator/widgets/manager/manager/encoding.py:667
+# navigator/widgets/manager/manager/encoding.py:723
 "Passphrase" = "Passphrase"
-# navigator/widgets/manager/manager/encoding.py:808
+# navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "hindi maisulat ng encoding ang isang karakter sa {place}"
-# navigator/widgets/manager/manager/encoding.py:337
+# navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Pinagsasama ang {name}"
-# navigator/widgets/manager/manager/encoding.py:639, navigator/widgets/manager/manager/manager.py:527
+# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
 "No encrypted file is tagged or at the cursor" = "Walang naka-encrypt na file na minarkahan o nasa cursor"
-# navigator/widgets/manager/manager/erasing.py:113
-"OK to move {n} file to the Trash?" = ["Ilipat sa Basurahan ang {n} file?", "Ilipat sa Basurahan ang {n} file?"]
 # navigator/widgets/manager/manager/erasing.py:115
+"OK to move {n} file to the Trash?" = ["Ilipat sa Basurahan ang {n} file?", "Ilipat sa Basurahan ang {n} file?"]
+# navigator/widgets/manager/manager/erasing.py:117
 "OK to delete {n} file?" = ["Burahin ang {n} file?", "Burahin ang {n} file?"]
-# navigator/widgets/manager/manager/helpers.py:97
+# navigator/widgets/manager/manager/helpers.py:115
 "Copy {n} file to {target}" = ["Kopyahin ang {n} file sa {target}", "Kopyahin ang {n} file sa {target}"]
-# navigator/widgets/manager/manager/helpers.py:238
+# navigator/widgets/manager/manager/helpers.py:256
 "Only on the local disk" = "Sa lokal na disk lamang"
 # navigator/widgets/manager/manager/helpers.py:38
 "T~y~pe" = "~U~ri"
-# navigator/widgets/manager/manager/helpers.py:94
+# navigator/widgets/manager/manager/helpers.py:112
 "Erase {n} file" = ["Burahin ang {n} file", "Burahin ang {n} file"]
-# navigator/widgets/manager/manager/helpers.py:96
+# navigator/widgets/manager/manager/helpers.py:114
 "Move {n} file to {target}" = ["Ilipat ang {n} file sa {target}", "Ilipat ang {n} file sa {target}"]
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
 "Simple" = "Simple"
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29
 "Detailed" = "Detalyado"
-# navigator/widgets/manager/manager/helpers.py:237
+# navigator/widgets/manager/manager/helpers.py:255
 "Not as root: the command runs as you" = "Hindi bilang root: tumatakbo ang utos bilang ikaw"
-# navigator/widgets/manager/manager/helpers.py:274
+# navigator/widgets/manager/manager/helpers.py:292
 "~L~ink" = "~L~ink"
-# navigator/widgets/manager/manager/helpers.py:320
+# navigator/widgets/manager/manager/helpers.py:347
 "Needs the desktop's gio or KDE's kioclient command" = "Kailangan ang gio command ng desktop o ang kioclient ng KDE"
-# navigator/widgets/manager/manager/helpers.py:138
+# navigator/widgets/manager/manager/helpers.py:156
 "Hidden files are not shown" = "Hindi ipinapakita ang mga nakatagong file"
-# navigator/widgets/manager/manager/helpers.py:140
+# navigator/widgets/manager/manager/helpers.py:158
 "The directories below are shown the same way" = "Ganoon din ipinapakita ang mga direktoryo sa ilalim"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~R~emove this folder" = "~A~lisin ang folder na ito"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~A~dd this folder" = "~I~dagdag ang folder na ito"
-# navigator/widgets/manager/manager/helpers.py:91
+# navigator/widgets/manager/manager/helpers.py:109
 "Copy {name} to {target}" = "Kopyahin ang {name} sa {target}"
-# navigator/widgets/manager/manager/helpers.py:117
+# navigator/widgets/manager/manager/helpers.py:135
 "Erasing the file" = "Binubura ang file"
-# navigator/widgets/manager/manager/helpers.py:118
+# navigator/widgets/manager/manager/helpers.py:136
 "Erasing the directory" = "Binubura ang direktoryo"
-# navigator/widgets/manager/manager/helpers.py:119
+# navigator/widgets/manager/manager/helpers.py:137
 "Moving to the Trash" = "Inililipat sa Basurahan"
-# navigator/widgets/manager/manager/helpers.py:120
+# navigator/widgets/manager/manager/helpers.py:138
 "Changing attributes of" = "Binabago ang mga attribute ng"
-# navigator/widgets/manager/manager/helpers.py:134
+# navigator/widgets/manager/manager/helpers.py:152
 "View mode: {mode}" = "Mode ng tanaw: {mode}"
-# navigator/widgets/manager/manager/helpers.py:186
+# navigator/widgets/manager/manager/helpers.py:204
 "Mounted now, not a bookmark" = "Naka-mount ngayon, hindi bookmark"
-# navigator/widgets/manager/manager/helpers.py:188
+# navigator/widgets/manager/manager/helpers.py:206
 "Not there now" = "Wala roon ngayon"
-# navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/manager/manager/helpers.py:308
 "Not connected" = "Hindi nakakonekta"
-# navigator/widgets/manager/manager/helpers.py:88
+# navigator/widgets/manager/manager/helpers.py:106
 "Erase {name}" = "Burahin ang {name}"
-# navigator/widgets/manager/manager/helpers.py:90
+# navigator/widgets/manager/manager/helpers.py:108
 "Move {name} to {target}" = "Ilipat ang {name} sa {target}"
-# navigator/widgets/manager/manager/helpers.py:131
+# navigator/widgets/manager/manager/helpers.py:149
 "Sorted by {mode}, reversed" = "Ayon sa {mode}, pabaligtad"
-# navigator/widgets/manager/manager/helpers.py:132
+# navigator/widgets/manager/manager/helpers.py:150
 "Sorted by {mode}" = "Ayon sa {mode}"
-# navigator/widgets/manager/manager/helpers.py:136, navigator/widgets/manager/panel/modes.py:222
+# navigator/widgets/manager/manager/helpers.py:154, navigator/widgets/manager/panel/modes.py:223
 "Only files matching {mask} are shown" = "Ang mga file lamang na tumutugma sa {mask} ang ipinapakita"
-# navigator/widgets/manager/manager/helpers.py:325
+# navigator/widgets/manager/manager/helpers.py:352
 "~E~dit links..." = "I-~e~dit ang mga link..."
-# navigator/widgets/manager/manager/helpers.py:311
+# navigator/widgets/manager/manager/helpers.py:329, navigator/widgets/manager/manager/helpers.py:338
 "Install {extra}" = "I-install ang {extra}"
-# navigator/widgets/manager/manager/links.py:190
+# navigator/widgets/manager/manager/links.py:201
 "Find hard links" = "Hanapin ang mga hard link"
-# navigator/widgets/manager/manager/links.py:321
+# navigator/widgets/manager/manager/links.py:332
 "{n} link was left as it was:" = ["{n} link ang iniwan nang ganoon:", "{n} link ang iniwan nang ganoon:"]
-# navigator/widgets/manager/manager/links.py:203, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
+# navigator/widgets/manager/manager/links.py:214, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
 "Cancel search?" = "Kanselahin ang paghahanap?"
-# navigator/widgets/manager/manager/links.py:216, navigator/widgets/manager/manager/links.py:222
+# navigator/widgets/manager/manager/links.py:227, navigator/widgets/manager/manager/links.py:233
 "Links: {name}" = "Mga link: {name}"
-# navigator/widgets/manager/manager/links.py:221
+# navigator/widgets/manager/manager/links.py:232
 "{found} of {count} names found" = "{found} sa {count} pangalan ang nakita"
-# navigator/widgets/manager/manager/links.py:307
+# navigator/widgets/manager/manager/links.py:318
 "a link on the way would lead elsewhere" = "dadalhin sa ibang lugar ng isang link sa daan"
 # navigator/widgets/manager/manager/listings.py:113
 "Panelize" = "Sa panel"
@@ -5055,7 +5085,7 @@ flag = "PH"
 "Only in a file panel, not beside it" = "Sa file panel lamang, hindi sa tabi nito"
 # navigator/widgets/manager/manager/manager.py:484
 "No files are tagged, and the cursor is on none" = "Walang minarkahang file, at walang file sa cursor"
-# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:398
+# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:416
 "The command line holds text: the key edits it" = "May teksto ang command line: ine-edit ito ng key"
 # navigator/widgets/manager/manager/manager.py:486
 "This drive cannot be written to" = "Hindi masusulatan ang drive na ito"
@@ -5081,7 +5111,7 @@ flag = "PH"
 "fzf is not installed, or the shell is not bash or zsh" = "Hindi naka-install ang fzf, o hindi bash o zsh ang shell"
 # navigator/widgets/manager/manager/manager.py:513, navigator/widgets/manager/manager/manager.py:713, navigator/widgets/manager/manager/manager.py:740
 "The cursor is not on a file" = "Wala sa file ang cursor"
-# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:381
+# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:399
 "Neither GIO nor KIO is installed" = "Hindi naka-install ang GIO o KIO"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Walang graphical desktop na mapagbubuksan"
@@ -5117,7 +5147,7 @@ flag = "PH"
 "The file clipboard is empty" = "Walang laman ang clipboard ng file"
 # navigator/widgets/manager/manager/manager.py:669
 "File Manager Setup's Del erases is off" = "Patay ang Nagbubura ang DEL sa File Manager Setup"
-# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:339
+# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:349
 "The cursor is on no file" = "Walang file sa cursor"
 # navigator/widgets/manager/manager/manager.py:688
 "Not inside an archive" = "Wala sa loob ng archive"
@@ -5139,15 +5169,15 @@ flag = "PH"
 "Remembered directories" = "Mga tinandaang direktoryo"
 # navigator/widgets/manager/manager/navigation.py:220
 "~C~lose tree" = "~I~sara ang puno"
-# navigator/widgets/manager/manager/navigation.py:354
+# navigator/widgets/manager/manager/navigation.py:362
 "Bookmarks" = "Mga bookmark"
 # navigator/widgets/manager/manager/navigation.py:131
 "Store this directory\nas bookmark {slot}?" = "Itago ang direktoryong ito\nbilang bookmark {slot}?"
-# navigator/widgets/manager/manager/navigation.py:339
+# navigator/widgets/manager/manager/navigation.py:340
 "A place inside an archive cannot be bookmarked" = "Hindi maibo-bookmark ang lugar sa loob ng archive"
 # navigator/widgets/manager/manager/navigation.py:178
 "and below" = "at sa ilalim"
-# navigator/widgets/manager/manager/navigation.py:357
+# navigator/widgets/manager/manager/navigation.py:365
 "Label" = "Label"
 # navigator/widgets/manager/manager/navigation.py:186
 "Forget" = "Kalimutan"
@@ -5157,41 +5187,41 @@ flag = "PH"
 "No directory has settings of its own" = "Walang direktoryong may sariling setting"
 # navigator/widgets/manager/manager/navigation.py:77
 "Directory {place} is not there" = "Wala roon ang direktoryong {place}"
-# navigator/widgets/manager/manager/opening.py:448
+# navigator/widgets/manager/manager/opening.py:469
 "~I~nternal editor" = "~I~nternal na editor"
-# navigator/widgets/manager/manager/opening.py:543, navigator/widgets/manager/manager/opening.py:592
+# navigator/widgets/manager/manager/opening.py:564, navigator/widgets/manager/manager/opening.py:613
 "No such directory" = "Walang ganoong direktoryo"
-# navigator/widgets/manager/manager/opening.py:606
+# navigator/widgets/manager/manager/opening.py:627
 "$EDITOR edits a file on another drive only once it is there" = "Ine-edit lamang ng $EDITOR ang file sa ibang drive kapag naroon na ito"
-# navigator/widgets/manager/manager/opening.py:450
+# navigator/widgets/manager/manager/opening.py:471
 "Choose editor" = "Pumili ng editor"
-# navigator/widgets/manager/manager/opening.py:74
+# navigator/widgets/manager/manager/opening.py:76
 "Reading file attributes" = "Binabasa ang mga attribute ng file"
-# navigator/widgets/manager/manager/opening.py:349, navigator/widgets/manager/manager/opening.py:279, navigator/widgets/manager/manager/opening.py:297 ...
+# navigator/widgets/manager/manager/opening.py:370, navigator/widgets/manager/manager/opening.py:300, navigator/widgets/manager/manager/opening.py:318 ...
 "Cannot view file" = "Hindi matingnan ang file"
-# navigator/widgets/manager/manager/opening.py:298, navigator/widgets/manager/manager/opening.py:273, navigator/widgets/manager/manager/opening.py:312
+# navigator/widgets/manager/manager/opening.py:319, navigator/widgets/manager/manager/opening.py:294, navigator/widgets/manager/manager/opening.py:333
 "{name}: not a dBase or SQLite file" = "{name}: hindi dBase o SQLite file"
 # navigator/widgets/manager/manager/panel_options.py:97
 "Branch: {path}" = "Sanga: {path}"
-# navigator/widgets/manager/manager/renaming.py:248
+# navigator/widgets/manager/manager/renaming.py:269, navigator/widgets/manager/manager/renaming.py:240, navigator/widgets/manager/manager/renaming.py:104
 "Rename" = "Palitan ang pangalan"
-# navigator/widgets/manager/manager/renaming.py:100
+# navigator/widgets/manager/manager/renaming.py:112
 "a name cannot hold a /" = "hindi maaaring may / ang pangalan"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "I-drag para baguhin ang laki ng mga panel"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "File Manager {left},{right}"
-# navigator/widgets/manager/manager/undo_trash.py:300
+# navigator/widgets/manager/manager/undo_trash.py:348
 "Do you wish to empty the Trash?\n{n} item will be erased for good." = ["Gusto mo bang tanggalin ang laman ng Basurahan?\n{n} item ang tuluyang buburahin.", "Gusto mo bang tanggalin ang laman ng Basurahan?\n{n} item ang tuluyang buburahin."]
-# navigator/widgets/manager/manager/undo_trash.py:133
+# navigator/widgets/manager/manager/undo_trash.py:161
 "{n} entry changed since the copy, kept:" = ["{n} entry ang nagbago mula sa kopya, itinago:", "{n} entry ang nagbago mula sa kopya, itinago:"]
-# navigator/widgets/manager/manager/undo_trash.py:217
+# navigator/widgets/manager/manager/undo_trash.py:250
 "{name} is not empty any more" = "May laman na ang {name}"
-# navigator/widgets/manager/manager/undo_trash.py:219
+# navigator/widgets/manager/manager/undo_trash.py:252
 "Cannot remove directory {name}: {error}" = "Hindi maalis ang direktoryong {name}: {error}"
-# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:651
+# navigator/widgets/manager/manager/undo_trash.py:346, navigator/widgets/manager/manager/undo_trash.py:350, navigator/widgets/shell/commands.py:651
 "Empty Trash" = "Tanggalin ang laman ng Basurahan"
-# navigator/widgets/manager/manager/undo_trash.py:298
+# navigator/widgets/manager/manager/undo_trash.py:346
 "The Trash is empty" = "Walang laman ang Basurahan"
 # navigator/widgets/manager/panel/drag.py:80
 "{n} selected file" = ["{n} napiling file", "{n} napiling file"]
@@ -5201,7 +5231,7 @@ flag = "PH"
 "No files selected" = "Walang napiling file"
 # navigator/widgets/manager/panel/info_lines.py:59
 "~{n:,}({packed:,})~ byte" = ["~{n:,}({packed:,})~ byte", "~{n:,}({packed:,})~ byte"]
-# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1173
+# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1211
 "~{n:,}~ free byte on ~{mount}" = ["~{n:,}~ bakanteng byte sa ~{mount}", "~{n:,}~ bakanteng byte sa ~{mount}"]
 # navigator/widgets/manager/panel/info_lines.py:137
 "~Packed:~ {packed} ~Ratio:~ {ratio}" = "~Naka-pack:~ {packed} ~Ratio:~ {ratio}"
@@ -5211,37 +5241,37 @@ flag = "PH"
 "an unknown place" = "isang di-kilalang lugar"
 # navigator/widgets/manager/panel/info_lines.py:157, navigator/widgets/manager/panel/info_lines.py:226
 "From {path}, deleted {when}" = "Mula sa {path}, binura {when}"
-# navigator/widgets/manager/panel/modes.py:213
+# navigator/widgets/manager/panel/modes.py:214
 "A read-only file system: nothing here can be changed" = "Read-only na file system: walang mababago dito"
-# navigator/widgets/manager/panel/modes.py:284
-"The file's name" = "Ang pangalan ng file"
-# navigator/widgets/manager/panel/modes.py:285
-"The file's size" = "Ang laki ng file"
-# navigator/widgets/manager/panel/modes.py:286
-"The size packed in the archive" = "Ang laking naka-pack sa archive"
-# navigator/widgets/manager/panel/modes.py:287
-"The packed size as a percentage of the original" = "Ang laking naka-pack bilang porsyento ng orihinal"
 # navigator/widgets/manager/panel/modes.py:288
-"Permissions: the owner's, the group's and others'" = "Mga pahintulot: sa may-ari, sa grupo at sa iba"
+"The file's name" = "Ang pangalan ng file"
 # navigator/widgets/manager/panel/modes.py:289
-"How many names the file has: its hard links" = "Ilang pangalan ang file: ang mga hard link nito"
+"The file's size" = "Ang laki ng file"
 # navigator/widgets/manager/panel/modes.py:290
-"The owner and group" = "Ang may-ari at grupo"
+"The size packed in the archive" = "Ang laking naka-pack sa archive"
 # navigator/widgets/manager/panel/modes.py:291
+"The packed size as a percentage of the original" = "Ang laking naka-pack bilang porsyento ng orihinal"
+# navigator/widgets/manager/panel/modes.py:292
+"Permissions: the owner's, the group's and others'" = "Mga pahintulot: sa may-ari, sa grupo at sa iba"
+# navigator/widgets/manager/panel/modes.py:293
+"How many names the file has: its hard links" = "Ilang pangalan ang file: ang mga hard link nito"
+# navigator/widgets/manager/panel/modes.py:294
+"The owner and group" = "Ang may-ari at grupo"
+# navigator/widgets/manager/panel/modes.py:295
 "When the file was last modified" = "Kailan huling binago ang file"
-# navigator/widgets/manager/panel/modes.py:216
+# navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "May sariling pagkakasunod, tanaw at mask ng file ang direktoryong ito"
-# navigator/widgets/manager/panel/modes.py:233
+# navigator/widgets/manager/panel/modes.py:234
 "{n} commit ahead of its upstream" = ["{n} commit na nauuna sa upstream nito", "{n} commit na nauuna sa upstream nito"]
-# navigator/widgets/manager/panel/modes.py:235
+# navigator/widgets/manager/panel/modes.py:236
 "{n} commit behind its upstream" = ["{n} commit na nahuhuli sa upstream nito", "{n} commit na nahuhuli sa upstream nito"]
-# navigator/widgets/manager/panel/modes.py:174
+# navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "Inaayos ng click ayon sa {order}"
-# navigator/widgets/manager/panel/modes.py:218
+# navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "Ipinapakita gamit ang mga setting na tinandaan para sa {path} at sa ilalim"
-# navigator/widgets/manager/panel/modes.py:229
+# navigator/widgets/manager/panel/modes.py:230
 "Git work tree, HEAD detached at {commit}" = "Git work tree, nakahiwalay ang HEAD sa {commit}"
-# navigator/widgets/manager/panel/modes.py:231
+# navigator/widgets/manager/panel/modes.py:232
 "Git work tree, on {branch}" = "Git work tree, sa {branch}"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "I-paste mula sa clip~b~oard"
@@ -5289,21 +5319,21 @@ flag = "PH"
 "View mode: simple, detailed or list" = "Mode ng tanaw: simple, detalyado o listahan"
 # navigator/widgets/manager/panel/option_items.py:57
 "Sort order" = "Pagkakasunod"
-# navigator/widgets/manager/panel/painting.py:192
+# navigator/widgets/manager/panel/painting.py:215
 "R/O" = "R/O"
-# navigator/widgets/manager/panel/painting.py:466
+# navigator/widgets/manager/panel/painting.py:503
 "Reading directory..." = "Binabasa ang direktoryo..."
-# navigator/widgets/manager/panel/painting.py:497, navigator/lib/drives/base.py
+# navigator/widgets/manager/panel/painting.py:537, navigator/lib/drives/base.py
 "Packed" = "Pack"
-# navigator/widgets/manager/panel/painting.py:498
+# navigator/widgets/manager/panel/painting.py:538
 "%" = "%"
-# navigator/widgets/manager/panel/panel.py:1154
+# navigator/widgets/manager/panel/panel.py:1192
 "Clipboard: ~{n}~ file to move" = ["Clipboard: ~{n}~ file na ililipat", "Clipboard: ~{n}~ file na ililipat"]
-# navigator/widgets/manager/panel/panel.py:1156
+# navigator/widgets/manager/panel/panel.py:1194
 "Clipboard: ~{n}~ file to copy" = ["Clipboard: ~{n}~ file na kokopyahin", "Clipboard: ~{n}~ file na kokopyahin"]
-# navigator/widgets/manager/panel/panel.py:1164
+# navigator/widgets/manager/panel/panel.py:1202
 "Total: ~{n:,}~ file with {total}" = ["Kabuuan: ~{n:,}~ file na may {total}", "Kabuuan: ~{n:,}~ file na may {total}"]
-# navigator/widgets/manager/panel/panel.py:1175
+# navigator/widgets/manager/panel/panel.py:1213
 "~{size}~ free on ~{mount}" = "~{size}~ bakante sa ~{mount}"
 # navigator/widgets/manager/panel/quick_search.py:106
 "Search:" = "Hanapin:"
@@ -5441,6 +5471,38 @@ flag = "PH"
 "Cannot make {path}: {error}" = "Hindi magawa ang {path}: {error}"
 # navigator/widgets/setup/key_bindings_dialog/key_bindings_dialog.py:160
 "{key} is the global key for {command}, which is\nlooked at first. Bind it here anyway?" = "Ang {key} ay ang global key para sa {command}, na\nunang tinitingnan. I-bind pa rin dito?"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:59, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:75
+"No plugins" = "Walang plugin"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:76
+"No release of it is for this Navigator, Python or machine." = "Walang release nito para sa Navigator, Python o makinang ito."
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:52
+"(installed: {version})" = "(naka-install: {version})"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:34
+"Removed after a restart" = "Aalisin pagka-restart"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:36
+"Off after a restart" = "Patay pagka-restart"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:38
+"On after a restart" = "Bukas pagka-restart"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:46
+"Not for this Navigator" = "Para sa ibang Navigator"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:169
+"{source} comes from no plugin index, and a plugin runs with your rights. Install it?" = "Ang {source} ay hindi galing sa anumang plugin index, at tumatakbo ang plugin gamit ang iyong mga karapatan. I-install ito?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:77
+"Changes take effect when Navigator restarts." = "Magkakabisa ang mga pagbabago kapag nag-restart ang Navigator."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:40
+"{version} after a restart" = "{version} pagka-restart"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:183
+"Reading the plugin index" = "Binabasa ang plugin index"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:162, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:170
+"Install plugin" = "I-install ang plugin"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:163
+"~W~heel, zip or https:// address" = "~W~heel, zip o https:// na address"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:198
+"Installing {name}" = "Ini-install ang {name}"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:149
+"Also remove its settings, tables and files?" = "Alisin din ang mga setting, table at file nito?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:145
+"Remove {name}?" = "Alisin ang {name}?"
 # navigator/widgets/setup/savers_page/savers_page.py:33
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Ang mga saver na naghahalinhinan kapag nagpapahinga ang screen; inaalis ng Alisin ang nasa cursor"
 # navigator/widgets/setup/savers_page/savers_page.py:34
@@ -5497,7 +5559,7 @@ flag = "PH"
 "Open project" = "Buksan ang proyekto"
 # navigator/widgets/shell/commands.py:168
 "Open recent project" = "Buksan ang kamakailang proyekto"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:477, navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
 "Projects" = "Mga proyekto"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "I-mount"
@@ -5549,65 +5611,65 @@ flag = "PH"
 "Screen Rest" = "Pahinga ng Screen"
 # navigator/widgets/shell/commands.py:784
 "System Setup" = "System Setup"
-# navigator/widgets/shell/commands.py:825
+# navigator/widgets/shell/commands.py:833
 "File Manager Setup" = "File Manager Setup"
-# navigator/widgets/shell/commands.py:831
+# navigator/widgets/shell/commands.py:839
 "Information Panel" = "Information Panel"
-# navigator/widgets/shell/commands.py:837
+# navigator/widgets/shell/commands.py:845
 "Column Defaults" = "Mga Default ng Column"
-# navigator/widgets/shell/commands.py:843
+# navigator/widgets/shell/commands.py:851
 "Highlight Groups" = "Mga Grupo ng Highlight"
-# navigator/widgets/shell/commands.py:849
+# navigator/widgets/shell/commands.py:857
 "Quick Run File" = "Quick Run File"
-# navigator/widgets/shell/commands.py:855
+# navigator/widgets/shell/commands.py:863
 "Extension File" = "Extension File"
-# navigator/widgets/shell/commands.py:861
-"Highlight File" = "Highlight File"
 # navigator/widgets/shell/commands.py:869
-"Language Servers File" = "Language Servers File"
+"Highlight File" = "Highlight File"
 # navigator/widgets/shell/commands.py:877
+"Language Servers File" = "Language Servers File"
+# navigator/widgets/shell/commands.py:885
 "Macro File" = "Macro File"
-# navigator/widgets/shell/commands.py:883
+# navigator/widgets/shell/commands.py:891
 "Viewers" = "Mga viewer"
-# navigator/widgets/shell/commands.py:889
+# navigator/widgets/shell/commands.py:897
 "Editors" = "Mga editor"
-# navigator/widgets/shell/commands.py:907
+# navigator/widgets/shell/commands.py:915
 "Panel Defaults" = "Mga Default ng Panel"
-# navigator/widgets/shell/commands.py:917
+# navigator/widgets/shell/commands.py:925
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:929
-"Term" = "Term"
 # navigator/widgets/shell/commands.py:937
+"Term" = "Term"
+# navigator/widgets/shell/commands.py:945
 "Docker shell" = "Docker shell"
-# navigator/widgets/shell/commands.py:944
-"Podman shell" = "Podman shell"
 # navigator/widgets/shell/commands.py:952
+"Podman shell" = "Podman shell"
+# navigator/widgets/shell/commands.py:960
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:961
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:968
-"Podman" = "Podman"
-# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
-"Android" = "Android"
 # navigator/widgets/shell/commands.py:987
+"Docker" = "Docker"
+# navigator/widgets/shell/commands.py:994
+"Podman" = "Podman"
+# navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
+"Android" = "Android"
+# navigator/widgets/shell/commands.py:1013
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:996
+# navigator/widgets/shell/commands.py:1022
 "Discon" = "Diskonek"
-# navigator/widgets/shell/commands.py:1005
+# navigator/widgets/shell/commands.py:1031
 "Unroot" = "Unroot"
-# navigator/widgets/shell/commands.py:1014
+# navigator/widgets/shell/commands.py:1040
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1029
+# navigator/widgets/shell/commands.py:1055
 "Comms" = "Komun"
-# navigator/widgets/shell/commands.py:1037
+# navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1046
+# navigator/widgets/shell/commands.py:1072
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1058
+# navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1066
+# navigator/widgets/shell/commands.py:1092
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1077
+# navigator/widgets/shell/commands.py:1103
 "Backgr" = "Backgr"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Root shell: tumatakbo bilang root ang mga utos hanggang isara ang root access"
@@ -5695,7 +5757,7 @@ flag = "PH"
 "It closes after {n} idle minute" = ["Magsasara pagkatapos ng {n} minutong idle", "Magsasara pagkatapos ng {n} minutong idle"]
 # navigator/widgets/shell/root_mark.py:60
 "Click, or {menu}, to close it now" = "I-click, o {menu}, para isara ito ngayon"
-# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:544
+# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "Isara ang ~r~oot access"
 # navigator/widgets/shell/service_list/service_list.py:46
 "Unit" = "Unit"
@@ -5775,111 +5837,109 @@ flag = "PH"
 "Not a palette:\n{error}" = "Hindi palette:\n{error}"
 # navigator/widgets/shell/shell/console_keys.py:75
 "Use arrows to move area\nUse Shift-Arrows to change area size\n\nAfter selecting press Enter to place\narea image into the clipboard" = "Gamitin ang mga arrow para ilipat ang area\nGamitin ang Shift-Arrow para baguhin ang laki\n\nPagkapili pindutin ang Enter para ilagay\nang larawan ng area sa clipboard"
-# navigator/widgets/shell/shell/links.py:471, navigator/widgets/shell/shell/links.py:464
+# navigator/widgets/shell/shell/links.py:485, navigator/widgets/shell/shell/links.py:478
 "Disconnect" = "Diskonekta"
-# navigator/widgets/shell/shell/links.py:545
+# navigator/widgets/shell/shell/links.py:559
 "End root access now; the console goes back to your own shell" = "Tapusin ngayon ang root access; babalik ang console sa sarili mong shell"
-# navigator/widgets/shell/shell/links.py:227, navigator/widgets/shell/shell/links.py:509
-"{protocol} link" = "{protocol} link"
-# navigator/widgets/shell/shell/links.py:462
+# navigator/widgets/shell/shell/links.py:476
 "Close the {protocol} connection to {host}?" = "Isara ang {protocol} na koneksyon sa {host}?"
-# navigator/widgets/shell/shell/links.py:504
+# navigator/widgets/shell/shell/links.py:518
 "Remote drive {name} is not accessible: {reason}" = "Hindi ma-access ang remote drive na {name}: {reason}"
-# navigator/widgets/shell/shell/links.py:260
+# navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Hindi na-save sa keyring ang password: {reason}"
-# navigator/widgets/shell/shell/links.py:281
+# navigator/widgets/shell/shell/links.py:295
 "Wrong password for rclone's configuration. Try again:" = "Maling password para sa configuration ng rclone. Subukan muli:"
-# navigator/widgets/shell/shell/links.py:282
+# navigator/widgets/shell/shell/links.py:296
 "Password for rclone's configuration:" = "Password para sa configuration ng rclone:"
-# navigator/widgets/shell/shell/links.py:293
+# navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "Maling passphrase para sa {key}. Subukan muli:"
-# navigator/widgets/shell/shell/links.py:294
+# navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "Passphrase para sa {key}:"
-# navigator/widgets/shell/shell/links.py:276
+# navigator/widgets/shell/shell/links.py:290
 "Wrong secret key for {who}. Try again:" = "Maling secret key para sa {who}. Subukan muli:"
-# navigator/widgets/shell/shell/links.py:277
+# navigator/widgets/shell/shell/links.py:291
 "Secret key for {who}:" = "Secret key para sa {who}:"
-# navigator/widgets/shell/shell/links.py:252
+# navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "Kumokonekta sa {host} sa pamamagitan ng {protocol}"
-# navigator/widgets/shell/shell/links.py:284
+# navigator/widgets/shell/shell/links.py:298
 "Wrong {protocol} password for {who}. Try again:" = "Maling {protocol} password para sa {who}. Subukan muli:"
-# navigator/widgets/shell/shell/links.py:285
+# navigator/widgets/shell/shell/links.py:299
 "{protocol} password for {who}:" = "{protocol} password para sa {who}:"
-# navigator/widgets/shell/shell/links.py:577
+# navigator/widgets/shell/shell/links.py:591
 "The console could not be made root's: {reason}" = "Hindi magawang sa root ang console: {reason}"
 # navigator/widgets/shell/shell/running.py:237
 "Elapsed time: {time}" = "Lumipas na oras: {time}"
 # navigator/widgets/shell/shell/running.py:197
 "No file manager is open to panelize into" = "Walang bukas na file manager na paglalagyan"
-# navigator/widgets/shell/shell/shell.py:309
+# navigator/widgets/shell/shell/shell.py:319
 "Interface Setup hides the command line" = "Itinatago ng Interface Setup ang command line"
-# navigator/widgets/shell/shell/shell.py:310
+# navigator/widgets/shell/shell/shell.py:320
 "No file panels are open" = "Walang bukas na file panel"
-# navigator/widgets/shell/shell/shell.py:348
+# navigator/widgets/shell/shell/shell.py:358
 "No connection is open" = "Walang bukas na koneksyon"
-# navigator/widgets/shell/shell/shell.py:363
+# navigator/widgets/shell/shell/shell.py:381
 "No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "Walang daan sa root: Huwag ialok ang Root access sa System Setup, o walang sudo o pkexec"
-# navigator/widgets/shell/shell/shell.py:413
+# navigator/widgets/shell/shell/shell.py:431
 "A command is still running" = "May utos pang tumatakbo"
-# navigator/widgets/shell/shell/shell.py:308
+# navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Editor lamang ang may mga tanaw"
-# navigator/widgets/shell/shell/shell.py:314
+# navigator/widgets/shell/shell/shell.py:324
 "There is no /proc to read processes from" = "Walang /proc na mababasahan ng mga proseso"
-# navigator/widgets/shell/shell/shell.py:322
+# navigator/widgets/shell/shell/shell.py:332
 "There is no /proc/stat to read the processors from" = "Walang /proc/stat na mababasahan ng mga processor"
-# navigator/widgets/shell/shell/shell.py:357
+# navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Walang bukas na root access"
-# navigator/widgets/shell/shell/shell.py:362
+# navigator/widgets/shell/shell/shell.py:380
 "Navigator runs as root already" = "Tumatakbo na bilang root ang Navigator"
-# navigator/widgets/shell/shell/shell.py:367
+# navigator/widgets/shell/shell/shell.py:385
 "Nothing is running in the background" = "Walang tumatakbo sa background"
-# navigator/widgets/shell/shell/shell.py:387
+# navigator/widgets/shell/shell/shell.py:405
 "Only in a file panel or the console" = "Sa file panel o sa console lamang"
-# navigator/widgets/shell/shell/shell.py:395
+# navigator/widgets/shell/shell/shell.py:413
 "File Manager Setup's Space toggles is off" = "Patay ang Pinipili ng SPACE sa File Manager Setup"
-# navigator/widgets/shell/shell/shell.py:408
+# navigator/widgets/shell/shell/shell.py:426
 "The command line is empty" = "Walang laman ang command line"
-# navigator/widgets/shell/shell/shell.py:412
+# navigator/widgets/shell/shell/shell.py:430
 "File Manager Setup's Use arrows is off" = "Patay ang Gamitin ang arrow sa File Manager Setup"
-# navigator/widgets/shell/shell/shell.py:354
+# navigator/widgets/shell/shell/shell.py:372
 "The {command} command is not installed" = "Hindi naka-install ang utos na {command}"
-# navigator/widgets/shell/shell/shell.py:419
+# navigator/widgets/shell/shell/shell.py:437
 "The shell cannot complete" = "Hindi makakumpleto ang shell"
-# navigator/widgets/shell/shell/shell.py:197
+# navigator/widgets/shell/shell/shell.py:199
 "No desktop has been saved" = "Wala pang na-save na desktop"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "User menu (global)" = "User menu (global)"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "Local menu" = "Lokal na menu"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "User menu (local)" = "User menu (lokal)"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "Global menu" = "Global na menu"
 # navigator/widgets/shell/shell/user_menu.py:111
 "Cannot edit {path}: {error}" = "Hindi ma-edit ang {path}: {error}"
 # navigator/widgets/shell/shell/user_menu.py:138
 "File {name} not found" = "Hindi nahanap ang file na {name}"
-# navigator/widgets/shell/shell/user_menu.py:293
+# navigator/widgets/shell/shell/user_menu.py:295
 "Cannot write the menu's script: {error}" = "Hindi maisulat ang script ng menu: {error}"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File View History" = "History ng View ng File"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File Edit History" = "History ng Edit ng File"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track viewing history" = "Subaybayan ang pag-view"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Subaybayan ang pag-edit"
-# navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/shell/utilities.py:502
 "No project has been opened yet" = "Wala pang proyektong nabuksan"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Tingnan ang file"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "Edit file" = "I-edit ang file"
-# navigator/widgets/shell/shell/utilities.py:415
+# navigator/widgets/shell/shell/utilities.py:443
 "Set the interface option\n\"{option}\" ON first" = "I-ON muna ang opsyon ng interface\n\"{option}\""
-# navigator/widgets/shell/shell/utilities.py:282
+# navigator/widgets/shell/shell/utilities.py:308
 "Cannot save the key bindings: {error}" = "Hindi ma-save ang mga key binding: {error}"
-# navigator/widgets/shell/shell/utilities.py:387
+# navigator/widgets/shell/shell/utilities.py:415
 "Cannot save the settings: {error}" = "Hindi ma-save ang mga setting: {error}"
 # navigator/widgets/shell/terminal_window/terminal_window.py:30
 "exit status {status}" = "exit status {status}"
@@ -6137,21 +6197,21 @@ flag = "PH"
 "{shown} of {lines} lines" = "{shown} sa {lines} linya"
 # navigator/widgets/viewer/file_viewer/file_viewer.py:239
 "Lines: {pattern}" = "Linya: {pattern}"
-# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:438
 "No lines match" = "Walang tumutugmang linya"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"Markdown" = "Markdown"
-# navigator/widgets/viewer/file_viewer/markup_view.py:98
+# navigator/widgets/viewer/file_viewer/markup_view.py:100
 "Not a markup file, or too big to render" = "Hindi markup file, o masyadong malaki para i-render"
-# navigator/widgets/viewer/file_viewer/markup_view.py:66, navigator/widgets/viewer/file_viewer/markup_view.py:228, navigator/lib/drives/base.py
+# navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "Larawan"
-# navigator/widgets/viewer/file_viewer/markup_view.py:72
+# navigator/widgets/viewer/file_viewer/markup_view.py:73
 "reST" = "reST"
-# navigator/widgets/viewer/file_viewer/markup_view.py:94
-"This terminal draws no pictures" = "Hindi gumuguhit ng larawan ang terminal na ito"
+# navigator/widgets/viewer/file_viewer/markup_view.py:75
+"Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
+"This terminal draws no pictures" = "Hindi gumuguhit ng larawan ang terminal na ito"
+# navigator/widgets/viewer/file_viewer/markup_view.py:98
 "Too big to show as a picture" = "Masyadong malaki para ipakita bilang larawan"
-# navigator/widgets/viewer/file_viewer/markup_view.py:227
+# navigator/widgets/viewer/file_viewer/markup_view.py:229
 "{format} {width}×{height}" = "{format} {width}×{height}"
 # navigator/widgets/viewer/file_viewer/painting.py:311, navigator/widgets/viewer/file_viewer/painting.py:300
 "Reading..." = "Nagbabasa..."
@@ -6161,33 +6221,33 @@ flag = "PH"
 "Byte {hex}, decimal {decimal}, octal {octal}, binary {binary}" = "Byte {hex}, decimal {decimal}, octal {octal}, binary {binary}"
 # navigator/widgets/viewer/file_viewer/painting.py:278
 "Character {char}" = "Karakter {char}"
-# navigator/widgets/viewer/file_window/file_window.py:598, navigator/widgets/viewer/viewer_host.py:296
+# navigator/widgets/viewer/file_window/file_window.py:606, navigator/widgets/viewer/viewer_host.py:305
 "Only in the text view" = "Sa tanaw na teksto lamang"
-# navigator/widgets/viewer/file_window/file_window.py:326
+# navigator/widgets/viewer/file_window/file_window.py:334
 "This file has no size to follow" = "Walang laking masusundan ang file na ito"
-# navigator/widgets/viewer/file_window/file_window.py:328
+# navigator/widgets/viewer/file_window/file_window.py:336
 "Not for a copy fetched from elsewhere" = "Hindi para sa kopyang kinuha mula sa ibang lugar"
-# navigator/widgets/viewer/file_window/file_window.py:330
+# navigator/widgets/viewer/file_window/file_window.py:338
 "Not while bytes typed over are not stored" = "Hindi habang hindi pa naitatago ang mga byte na tinype"
-# navigator/widgets/viewer/file_window/file_window.py:332, navigator/widgets/viewer/file_window/file_window.py:622, navigator/widgets/viewer/file_window/file_window.py:617 ...
+# navigator/widgets/viewer/file_window/file_window.py:340, navigator/widgets/viewer/file_window/file_window.py:630, navigator/widgets/viewer/file_window/file_window.py:625 ...
 "Not while the markup is rendered" = "Hindi habang naka-render ang markup"
-# navigator/widgets/viewer/file_window/file_window.py:600, navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/viewer_host.py:300
+# navigator/widgets/viewer/file_window/file_window.py:608, navigator/widgets/viewer/file_window/file_window.py:628, navigator/widgets/viewer/viewer_host.py:309
 "Not while lines are filtered" = "Hindi habang naka-filter ang mga linya"
 # navigator/widgets/viewer/file_window/file_window.py:85
 "View - {path}" = "Tingnan - {path}"
-# navigator/widgets/viewer/file_window/file_window.py:595
+# navigator/widgets/viewer/file_window/file_window.py:603
 "Nothing has been typed over in hex" = "Walang tinype sa hex"
-# navigator/widgets/viewer/file_window/file_window.py:611
+# navigator/widgets/viewer/file_window/file_window.py:619
 "Not for a file read across a network" = "Hindi para sa file na binasa sa network"
-# navigator/widgets/viewer/file_window/file_window.py:612, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
+# navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
 "Nothing is open" = "Walang nakabukas"
 # navigator/widgets/viewer/file_window/file_window.py:229
 "Information was modified. Save changes?" = "Binago ang impormasyon. I-save ang mga pagbabago?"
-# navigator/widgets/viewer/file_window/file_window.py:267, navigator/widgets/viewer/file_window/file_window.py:279
+# navigator/widgets/viewer/file_window/file_window.py:274, navigator/widgets/viewer/file_window/file_window.py:286
 "Could not write to file {path}: {error}" = "Hindi maisulat sa file na {path}: {error}"
-# navigator/widgets/viewer/file_window/file_window.py:508
+# navigator/widgets/viewer/file_window/file_window.py:516
 "Not a tree" = "Hindi puno"
-# navigator/widgets/viewer/file_window/file_window.py:274
+# navigator/widgets/viewer/file_window/file_window.py:281
 "{path} has changed since it was opened. Nothing was written." = "Nagbago ang {path} mula nang buksan. Walang naisulat."
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.py:41
 "Not a regular expression: {error}" = "Hindi regular expression: {error}"
@@ -6199,7 +6259,7 @@ flag = "PH"
 "Nothing is under the cursor" = "Walang nasa ilalim ng cursor"
 # navigator/widgets/viewer/struct_window/struct_window.py:56
 "{format} View - {path}" = "Tanaw na {format} - {path}"
-# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:306
+# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:315
 "Nothing has been searched for yet" = "Wala pang hinanap"
 # navigator/widgets/viewer/struct_window/struct_window.py:210
 "Line {line}, column {column}: {message}" = "Linya {line}, column {column}: {message}"
@@ -6207,7 +6267,7 @@ flag = "PH"
 "Too many nodes to open at once: open the branches one by one" = "Masyadong maraming node para buksan nang sabay: buksan isa-isa ang mga sanga"
 # navigator/widgets/viewer/struct_window/struct_window.py:190
 "Too big to show as a tree: more than {size} MiB" = "Masyadong malaki para ipakita bilang puno: higit sa {size} MiB"
-# navigator/widgets/viewer/viewer_host.py:298
+# navigator/widgets/viewer/viewer_host.py:307
 "Only in the hex and dump views" = "Sa tanaw na hex at dump lamang"
 # navigator/widgets/viewer/viewer_host.py:122
 "Save the file translated\nfrom {encoding} to UTF-8?" = "I-save ang file na isinalin\nmula {encoding} patungong UTF-8?"

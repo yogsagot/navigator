@@ -22,15 +22,15 @@ PluginCatalogueDialog(Dialog):
         id: find_caption
         x: 2
         y: 1
-        width: 8
+        width: 14
         text: "~F~ind"
         link: find.entry
 
     Field:
         id: find
-        x: 10
+        x: 16
         y: 1
-        width: 48
+        width: 42
         label_text: ""
         label_width: 0
         history_id: "plugin_find"

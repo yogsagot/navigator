@@ -81,7 +81,7 @@ class PluginsDialog(Dialog, _Component):
 
         self.plugins_caption.x = 2    # plugins_dialog.nml:26
         self.plugins_caption.y = 1    # plugins_dialog.nml:27
-        self.plugins_caption.width = 12    # plugins_dialog.nml:28
+        self.plugins_caption.width = 40    # plugins_dialog.nml:28
         self.plugins_caption.text = _bind(    # plugins_dialog.nml:29
             lambda _o: _tr('~P~lugins'),
             yielding=True,
@@ -102,7 +102,7 @@ class PluginsDialog(Dialog, _Component):
 
         self.waiting.x = 2    # plugins_dialog.nml:52
         self.waiting.y = 18    # plugins_dialog.nml:53
-        self.waiting.width = 56    # plugins_dialog.nml:54
+        self.waiting.width = 72    # plugins_dialog.nml:54
         self.waiting.height = 1    # plugins_dialog.nml:55
         self.waiting.text = ''    # plugins_dialog.nml:56
 

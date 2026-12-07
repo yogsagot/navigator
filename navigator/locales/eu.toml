@@ -59,7 +59,7 @@ flag = "ES"
 "~U~RI" = "~U~RI"
 # navigator/widgets/drives/link_manager/link_manager.nml:146
 "ssh opt~i~ons" = "~s~sh aukerak"
-# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards..." = "~B~irbideratzeak..."
 # navigator/widgets/drives/link_manager/link_manager.nml:168
 "Copy ~k~ey..." = "Ko~p~iatu gakoa..."
@@ -131,7 +131,7 @@ flag = "ES"
 "Save ~a~s..." = "Gorde ~h~onela..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "Gorde ~d~enak..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:593
 "New ~v~iew" = "Ik~u~spegi berria"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "Ireki beste leiho bat testu honetan"
@@ -391,15 +391,15 @@ flag = "ES"
 "Auto~i~ndent" = "~K~oska automatikoa"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
 "~A~uto wrap" = "~E~gokitze automatikoa"
-# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~J~ustify on wrap" = "~J~ustifikatu egokitzean"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
 "Widen a wrapped line to the margin" = "Zabaldu egokitutako lerroa marjinaraino"
-# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~V~ertical blocks" = "Bl~o~ke bertikalak"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
 "Mark column blocks instead of line ones" = "Markatu zutabe-blokeak lerro-blokeen ordez"
-# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Opti~m~al fill" = "Bete opt~i~moa"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
 "Write blanks as tabs where they reach a tab stop" = "Idatzi zuriuneak tabulazio gisa tabulazio-geldialdira iristen direnean"
@@ -413,7 +413,7 @@ flag = "ES"
 "Show long lines wrapped at the edge, the text unchanged" = "Erakutsi lerro luzeak ertzean egokituta, testua aldatu gabe"
 # navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "Aurrebista zatit~u~a"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
 "Show a Markdown or HTML text rendered beside itself" = "Erakutsi Markdown edo HTML testua landuta bere ondoan"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "Lerro-~z~enbakiak"
@@ -477,9 +477,9 @@ flag = "ES"
 "~L~ine number" = "Lerro-~z~enb."
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:13
 "Format Margins" = "Formatu marjinak"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:70
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:72
 "~L~eft margin" = "~E~zker-marjina"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:82
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:84
 "~R~ight margin" = "E~s~kuin-marjina"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:40
 "~P~aragraph" = "~P~aragrafoa"
@@ -571,7 +571,7 @@ flag = "ES"
 "File system flags, such as immutable and append-only" = "Fitxategi-sistemaren banderak, adibidez aldaezina eta gehitze soilik"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:77
 "Mode" = "Modua"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:35 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:43 ...
 "O~w~ner" = "~J~abea"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:100
 "Others" = "Besteak"
@@ -591,11 +591,11 @@ flag = "ES"
 "In a directory, only a file's owner may delete or rename it" = "Karpeta batean, fitxategiaren jabeak bakarrik ezaba edo berrizenda dezake"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:125
 "~O~ctal" = "~Z~ortzitarra"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:124
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:135
 "~U~ser" = "~E~rabiltz."
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:154, navigator/widgets/setup/colors_dialog/colors_dialog.nml:30
 "~G~roup" = "~T~aldea"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:35
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:43
 "~D~ate" = "~D~ata"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:179, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/setup/country_page/country_page.nml:49 ...
 "~T~ime" = "~O~rdua"
@@ -737,7 +737,7 @@ flag = "ES"
 "C~R~ (classic Mac)" = "C~R~ (Mac klasikoa)"
 # navigator/widgets/file_ops/convert_text_dialog/convert_text_dialog.nml:68
 "Keep file ~t~imes" = "Gorde ~o~rduak"
-# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:421
+# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:452
 "Rename/move" = "Berrizendatu/mugitu"
 # navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:69
 "~O~verwrite all existing files" = "~G~ainidatzi lehendik daudenak"
@@ -767,7 +767,7 @@ flag = "ES"
 "Delete the originals once copied: a move" = "Ezabatu jatorrizkoak kopiatu ondoren: mugitzea"
 # navigator/widgets/file_ops/count_progress/count_progress.nml:15
 "Counting directory length" = "Karpetaren tamaina zenbatzen"
-# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:299 ...
+# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:314 ...
 "Delete" = "Ezabatu"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:28
 "Do you wish to move to the Trash" = "Zakarrontzira eraman nahi duzu"
@@ -777,7 +777,7 @@ flag = "ES"
 "~R~ecursive delete" = "~A~zpikoak"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:48
 "Delete directories with everything in them" = "Ezabatu karpetak barruko guztiarekin"
-# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/erasing.py:161
+# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Ezabatzea"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
 "Encrypt Files" = "Zifratu fitxategiak"
@@ -789,7 +789,7 @@ flag = "ES"
 "ag~e~" = "ag~e~"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
 "Encrypt ~t~o" = "~N~ori zifratu"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:669
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
 "~P~assphrase" = "Pa~s~aesaldia"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
 "~R~ecipients' keys" = "~H~artzaileen gakoak"
@@ -823,7 +823,7 @@ flag = "ES"
 "Make the archive's directories; off, every file goes straight into the target" = "Sortu artxiboaren karpetak; desaktibatuta, fitxategi bakoitza zuzenean helburura"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:60
 "Check the archive for errors, writing nothing" = "Egiaztatu artxiboak errorerik duen, ezer idatzi gabe"
-# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21
+# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21, navigator/widgets/manager/manager/links.py:87
 "Create link" = "Sortu esteka"
 # navigator/widgets/file_ops/link_dialog/link_dialog.nml:63, navigator/widgets/manager/advanced_search_dialog/advanced_search_dialog.nml:76
 "S~y~mbolic link" = "Esteka ~s~inbolikoa"
@@ -839,7 +839,7 @@ flag = "ES"
 "Point the link at a path relative to it, so the two can be moved together" = "Esteka berarekiko bide-izen erlatibora seinalatu, biak batera mugitu ahal izateko"
 # navigator/widgets/file_ops/link_target_dialog/link_target_dialog.nml:15
 "Edit link target" = "Editatu estekaren helburua"
-# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20
+# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20, navigator/widgets/file_ops/make_directory.py:110
 "Make directory" = "Sortu karpeta"
 # navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:37
 "~D~irectory name" = "Karpetaren ~i~zena"
@@ -893,7 +893,7 @@ flag = "ES"
 "Give this answer for every file that is already there" = "Eman erantzun hau lehendik dagoen fitxategi bakoitzari"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "~G~ainidatzi"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:783, navigator/widgets/manager/manager/encoding.py:554 ...
 "A~p~pend" = "~E~rantsi"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "~I~zendatu"
@@ -1053,11 +1053,11 @@ flag = "ES"
 "~L~abel" = "~E~tiketa"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "Zutabeen ezarpenak"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156 ...
 "Show" = "Ikusi"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "~T~amaina"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:34, navigator/widgets/manager/manager/helpers.py:38
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:42, navigator/widgets/manager/manager/helpers.py:38
 "~A~ttributes" = "~A~tributuak"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38
 "L~i~nks" = "~E~stekak"
@@ -1471,7 +1471,7 @@ flag = "ES"
 "R~e~verse" = "Al~d~erantz"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:25
 "~D~isk Drive" = "~D~iskoa"
-# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:500
+# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:540
 "Links" = "Estekak"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:69 ...
 "Owner" = "Jabea"
@@ -1607,55 +1607,57 @@ flag = "ES"
 "Memory for ~N~avigator" = "~N~avigatorren memoria"
 # navigator/widgets/setup/drive_info_page/drive_info_page.nml:33
 "~I~nformation file" = "Inform~a~zio-fitxategia"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:34
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:36
 "Editor options" = "Editorea"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~C~reate backup files" = "Sortu ~b~abeskopiak"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~B~ackspace unindents" = "Ba~c~kspace-k koska kentzen du"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Au~t~oBrackets" = "Pare~n~tesi automatikoak"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~A~uto indent" = "~K~oska automatikoa"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "A~u~towrap" = "Egokitze auto~m~atikoa"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~H~ighlight line" = "Nabarmen~d~u lerroa"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "H~i~ghlight column" = "Nabarmendu zutabea"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~P~ersistent blocks" = "Bloke i~r~aunkorrak"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~O~verwrite blocks" = "~G~ainidatzi blokeak"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Lock ~f~ile" = "Blokeatu ~f~itxategia"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Tab ~k~ey inserts tabs" = "Tab-ek tabulazioak t~x~ertatu"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Lerro-zenbakiak"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
+"Language server" = "Hizkuntza-zerbitzaria"
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "A~u~kera-barra"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:52
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
 "Viewer options" = "Ikustailea"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "He~x~ mode" = "~H~ex modua"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
 "~W~rap lines" = "Egokitu ~l~erroak"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "Optio~n~ strip" = "Aukera-barr~a~"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:94
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:96
 "Para~g~raph" = "~P~aragrafoa"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:106
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:108
 "Tab si~z~e" = "Tab ~t~amaina"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:117
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:119
 "Line ~d~ivisor (editor)" = "Lerro-~z~atitzailea"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "LF" = "LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR+LF" = "CR+LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR" = "CR"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:138
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:140
 "Fallback ~e~ncoding" = "UTF-~8~ ez bada"
 # navigator/widgets/setup/fm_defaults_page/fm_defaults_page.nml:78
 "Left panel in new Manager will be..." = "Kudeatzaile berriko ezkerreko panela..."
@@ -1721,7 +1723,7 @@ flag = "ES"
 "Conte~x~t menu" = "Te~s~tuinguru-menua"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:106
 "Se~l~ect files" = "~H~autatu fitxategiak"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158
+# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:47
 "Off" = "Desaktibatuta"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125
 "Marked directories" = "Markatutako karpetak"
@@ -1823,6 +1825,30 @@ flag = "ES"
 "~P~review palette" = "~A~urreikusi paleta"
 # navigator/widgets/setup/palette_file_dialog/palette_file_dialog.nml:25
 "Paint the palette under the cursor in the box beside the list" = "Margotu kurtsoreko paleta zerrendaren ondoko laukian"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:15
+"Plugin catalogue" = "Osagarrien katalogoa"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:26
+"~F~ind" = "~B~ilatu"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:66
+"~I~nstall" = "~I~nstalatu"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:15, navigator/lib/help/pages.py:109, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:118 ...
+"Plugins" = "Osagarriak"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:29
+"~P~lugins" = "~O~sagarriak"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~E~nable" = "~G~aitu"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~D~isable" = "~D~esgaitu"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:69
+"~R~emove..." = "Ke~n~du..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:78
+"~I~nstall..." = "~I~nstalatu..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:87
+"Ca~t~alogue..." = "Kat~a~logoa..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:96
+"~S~ettings..." = "~E~zarpenak..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:105
+"Restart ~n~ow" = "Be~r~rabiarazi"
 # navigator/widgets/setup/savers_page/savers_page.nml:30
 "~S~elected savers" = "~H~autatuak"
 # navigator/widgets/setup/savers_page/savers_page.nml:45
@@ -1843,7 +1869,7 @@ flag = "ES"
 "1~0~ minutes" = "1~0~ minutu"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "Deitu ~s~aguarekin"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1551, navigator/widgets/shell/commands.py:778
 "Settings" = "Ezarpenak"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Barneko editorea eta ikustailea, arbela, aldi baterako fitxategiak, hutsegiteak eta root sarbidea"
@@ -1863,13 +1889,13 @@ flag = "ES"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "Zein fitxategi erakusten dituen F3-k landuta: orri, irudi, taula, zuhaitz edo datu-base gisa"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Fitxategi-panelak nola jokatzen eta ikusten diren"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:525
 "What the information panel (Ctrl+L) shows" = "Informazio-panelak (Ctrl+L) zer erakusten duen"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:528
 "How a new file manager's panels start" = "Fitxategi-kudeatzaile berri baten panelak nola hasten diren"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Panel batek diskoan, bilaketa-zerrenda batean eta artxibo batean erakusten dituen zutabeak"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:534
 "Which files the panels show in which colour" = "Panelek zein fitxategi zein koloretan erakusten dituzten"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Urruneko konexioak: keep-alive, itxaronaldiak, esteka inaktiboak eta aldatutako fitxategiak"
@@ -1881,13 +1907,13 @@ flag = "ES"
 "Startup" = "Abiaraztea"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:796
 "Interface" = "Interfazea"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:810
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:818
 "Confirmations" = "Berrespenak"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:88
 "Savers" = "Babesleak"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:664
 "Country" = "Herrialdea"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:816
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:824
 "Editor/Viewer" = "Editorea/Ikustailea"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:97
 "Viewer types" = "Ikustaile-motak"
@@ -2185,7 +2211,7 @@ flag = "ES"
 "Navigator?" = "Navigatorretik?"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "Irten galdetu gabe hemendik aurrera (Aukerak > Berrespenak)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542 ...
 "~O~pen" = "~I~reki"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "Honi buruz, pantaila-babeslea, SmartPad, zakarrontzia eta jokoa"
@@ -2261,7 +2287,7 @@ flag = "ES"
 "Pro~j~ects" = "Proiektuak"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Ireki karpeta bat proiektu gisa: bere zuhaitza, eta bere fitxategiak fitxetan"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "~Z~errenda..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Lehenago irekitako proiektuak, berriena lehenik"
@@ -2423,7 +2449,7 @@ flag = "ES"
 "Directory ~s~izes" = "Karpeten ~t~amainak"
 # navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "Panelaren karpetaren azpian lekua zerk hartzen duen, handiena lehenik"
-# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~Z~akarrontzia"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "~H~ustu zakarrontzia"
@@ -2499,9 +2525,9 @@ flag = "ES"
 "~D~isconnect" = "~D~eskonektatu"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "Itxi konexio bat; bere panelak diskora itzultzen dira"
-# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:561
 "Elevate ~r~oot access" = "Ireki ~r~oot sarbidea"
-# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:562
 "Open root access now: the console's shell and a step refused permission run as root" = "Ireki root sarbidea orain: kontsolaren shell-a eta baimena ukatutako urratsa root gisa exekutatzen dira"
 # navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "G~o~rdetako estekak..."
@@ -2556,126 +2582,130 @@ flag = "ES"
 # navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "Ezarpen-orri guztiak lauki bakarrean, fitxen atzean"
 # navigator/widgets/shell/main_menu/main_menu.nml:491
-"~C~onfiguration" = "Konfigura~z~ioa"
+"~P~lugins..." = "O~s~agarriak..."
 # navigator/widgets/shell/main_menu/main_menu.nml:493
-"S~y~stem Setup..." = "~S~istema..."
+"Enable, disable, install and remove plugins" = "Gaitu, desgaitu, instalatu eta kendu osagarriak"
 # navigator/widgets/shell/main_menu/main_menu.nml:495
-"~S~tartup..." = "~A~biaraztea..."
+"~C~onfiguration" = "Konfigura~z~ioa"
 # navigator/widgets/shell/main_menu/main_menu.nml:497
-"~I~nterface..." = "~I~nterfazea..."
+"S~y~stem Setup..." = "~S~istema..."
 # navigator/widgets/shell/main_menu/main_menu.nml:499
+"~S~tartup..." = "~A~biaraztea..."
+# navigator/widgets/shell/main_menu/main_menu.nml:501
+"~I~nterface..." = "~I~nterfazea..."
+# navigator/widgets/shell/main_menu/main_menu.nml:503
 "~C~onfirmations..." = "~B~errespenak..."
-# navigator/widgets/shell/main_menu/main_menu.nml:502
-"Screen sa~v~ers..." = "~P~antaila-babesleak..."
-# navigator/widgets/shell/main_menu/main_menu.nml:504
-"C~o~untry support..." = "~H~errialdea..."
 # navigator/widgets/shell/main_menu/main_menu.nml:506
-"Comm~u~nications..." = "Ko~m~unikazioak..."
+"Screen sa~v~ers..." = "~P~antaila-babesleak..."
 # navigator/widgets/shell/main_menu/main_menu.nml:508
-"Settings for remote connections" = "Urruneko konexioen ezarpenak"
+"C~o~untry support..." = "~H~errialdea..."
 # navigator/widgets/shell/main_menu/main_menu.nml:510
+"Comm~u~nications..." = "Ko~m~unikazioak..."
+# navigator/widgets/shell/main_menu/main_menu.nml:512
+"Settings for remote connections" = "Urruneko konexioen ezarpenak"
+# navigator/widgets/shell/main_menu/main_menu.nml:514
 "~E~ditor/Viewer..." = "~E~ditorea/Ikustailea..."
-# navigator/widgets/shell/main_menu/main_menu.nml:513
-"~K~ey bindings..." = "~L~aster-teklak..."
-# navigator/widgets/shell/main_menu/main_menu.nml:515
-"~F~ile Manager" = "~F~itxategi-kudeatzailea"
 # navigator/widgets/shell/main_menu/main_menu.nml:517
-"~S~etup..." = "~K~onfiguratu..."
+"~K~ey bindings..." = "~L~aster-teklak..."
 # navigator/widgets/shell/main_menu/main_menu.nml:519
+"~F~ile Manager" = "~F~itxategi-kudeatzailea"
+# navigator/widgets/shell/main_menu/main_menu.nml:521
+"~S~etup..." = "~K~onfiguratu..."
+# navigator/widgets/shell/main_menu/main_menu.nml:523
 "~I~nformation panel..." = "~I~nformazio-panela..."
-# navigator/widgets/shell/main_menu/main_menu.nml:522
+# navigator/widgets/shell/main_menu/main_menu.nml:526
 "New Manager ~d~efaults..." = "Kudeatzaile berriaren ~l~ehenetsiak..."
-# navigator/widgets/shell/main_menu/main_menu.nml:525
+# navigator/widgets/shell/main_menu/main_menu.nml:529
 "~C~olumn defaults..." = "~Z~utabe lehenetsiak..."
-# navigator/widgets/shell/main_menu/main_menu.nml:527
-"The columns a new panel shows" = "Panel berri batek erakusten dituen zutabeak"
-# navigator/widgets/shell/main_menu/main_menu.nml:528
-"~H~ighlight groups..." = "~N~abarmentze-taldeak..."
 # navigator/widgets/shell/main_menu/main_menu.nml:531
-"A~r~chives" = "~A~rtxiboak"
-# navigator/widgets/shell/main_menu/main_menu.nml:533
-"Current archiver..." = "Uneko artxibatzailea..."
+"The columns a new panel shows" = "Panel berri batek erakusten dituen zutabeak"
+# navigator/widgets/shell/main_menu/main_menu.nml:532
+"~H~ighlight groups..." = "~N~abarmentze-taldeak..."
 # navigator/widgets/shell/main_menu/main_menu.nml:535
-"~Q~uick run file edit..." = "E~d~itatu abio azkarreko fitxategia..."
+"A~r~chives" = "~A~rtxiboak"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Editatu quickrun.ini: Ctrl+Shift+F1etik F10era exekutatzen diren komandoak"
-# navigator/widgets/shell/main_menu/main_menu.nml:538
-"E~x~tension file edit..." = "Editatu ~l~uzapen-fitxategia..."
-# navigator/widgets/shell/main_menu/main_menu.nml:540
-"Edit extensions.ini: what Enter runs for each kind of file" = "Editatu extensions.ini: fitxategi-mota bakoitzerako Enter-ek exekutatzen duena"
+"Current archiver..." = "Uneko artxibatzailea..."
+# navigator/widgets/shell/main_menu/main_menu.nml:539
+"~Q~uick run file edit..." = "E~d~itatu abio azkarreko fitxategia..."
 # navigator/widgets/shell/main_menu/main_menu.nml:541
-"~H~ighlight file edit..." = "Editatu ~n~abarmentze-fitxategia..."
-# navigator/widgets/shell/main_menu/main_menu.nml:543
-"Edit highlight.ini: which syntax colours which file" = "Editatu highlight.ini: zein sintaxik koloreztatzen duen fitxategi bakoitza"
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Editatu quickrun.ini: Ctrl+Shift+F1etik F10era exekutatzen diren komandoak"
+# navigator/widgets/shell/main_menu/main_menu.nml:542
+"E~x~tension file edit..." = "Editatu ~l~uzapen-fitxategia..."
 # navigator/widgets/shell/main_menu/main_menu.nml:544
-"Macro file e~d~it..." = "Editatu ~m~akro-fitxategia..."
-# navigator/widgets/shell/main_menu/main_menu.nml:546
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Editatu macros.ini: editorearen makroak, Ctrl+J 0-k eskainiak"
+"Edit extensions.ini: what Enter runs for each kind of file" = "Editatu extensions.ini: fitxategi-mota bakoitzerako Enter-ek exekutatzen duena"
+# navigator/widgets/shell/main_menu/main_menu.nml:545
+"~H~ighlight file edit..." = "Editatu ~n~abarmentze-fitxategia..."
+# navigator/widgets/shell/main_menu/main_menu.nml:547
+"Edit highlight.ini: which syntax colours which file" = "Editatu highlight.ini: zein sintaxik koloreztatzen duen fitxategi bakoitza"
 # navigator/widgets/shell/main_menu/main_menu.nml:548
-"Lang~u~age servers file edit..." = "Editatu hizkuntza-zer~b~itzarien fitxategia..."
+"Macro file e~d~it..." = "Editatu ~m~akro-fitxategia..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Edit lsp.ini: which language server the editor uses for which file" = "Editatu lsp.ini: editoreak zein hizkuntza-zerbitzari erabiltzen duen fitxategi bakoitzerako"
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"~G~lobal menu definition..." = "Menu ~g~lobalaren definizioa..."
-# navigator/widgets/shell/main_menu/main_menu.nml:553
-"Edit the F2 user menu used everywhere" = "Editatu leku guztietan erabiltzen den F2 erabiltzaile-menua"
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Editatu macros.ini: editorearen makroak, Ctrl+J 0-k eskainiak"
+# navigator/widgets/shell/main_menu/main_menu.nml:552
+"Lang~u~age servers file edit..." = "Editatu hizkuntza-zer~b~itzarien fitxategia..."
 # navigator/widgets/shell/main_menu/main_menu.nml:554
-"Local ~m~enu definition..." = "Men~u~ lokalaren definizioa..."
-# navigator/widgets/shell/main_menu/main_menu.nml:556
-"Edit this directory's own F2 user menu" = "Editatu karpeta honen F2 erabiltzaile-menu propioa"
+"Edit lsp.ini: which language server the editor uses for which file" = "Editatu lsp.ini: editoreak zein hizkuntza-zerbitzari erabiltzen duen fitxategi bakoitzerako"
+# navigator/widgets/shell/main_menu/main_menu.nml:555
+"~G~lobal menu definition..." = "Menu ~g~lobalaren definizioa..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
-"~V~iewers..." = "~I~kustaileak..."
-# navigator/widgets/shell/main_menu/main_menu.nml:559
-"Edit viewers.ini: the external viewer for each kind of file" = "Editatu viewers.ini: fitxategi-mota bakoitzaren kanpoko ikustailea"
+"Edit the F2 user menu used everywhere" = "Editatu leku guztietan erabiltzen den F2 erabiltzaile-menua"
+# navigator/widgets/shell/main_menu/main_menu.nml:558
+"Local ~m~enu definition..." = "Men~u~ lokalaren definizioa..."
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~E~ditors..." = "Edito~r~eak..."
-# navigator/widgets/shell/main_menu/main_menu.nml:562
-"Edit editors.ini: the external editor for each kind of file" = "Editatu editors.ini: fitxategi-mota bakoitzaren kanpoko editorea"
+"Edit this directory's own F2 user menu" = "Editatu karpeta honen F2 erabiltzaile-menu propioa"
+# navigator/widgets/shell/main_menu/main_menu.nml:561
+"~V~iewers..." = "~I~kustaileak..."
+# navigator/widgets/shell/main_menu/main_menu.nml:563
+"Edit viewers.ini: the external viewer for each kind of file" = "Editatu viewers.ini: fitxategi-mota bakoitzaren kanpoko ikustailea"
 # navigator/widgets/shell/main_menu/main_menu.nml:564
-"~S~ave desktop" = "Gorde ma~h~aigaina"
+"~E~ditors..." = "Edito~r~eak..."
 # navigator/widgets/shell/main_menu/main_menu.nml:566
+"Edit editors.ini: the external editor for each kind of file" = "Editatu editors.ini: fitxategi-mota bakoitzaren kanpoko editorea"
+# navigator/widgets/shell/main_menu/main_menu.nml:568
+"~S~ave desktop" = "Gorde ma~h~aigaina"
+# navigator/widgets/shell/main_menu/main_menu.nml:570
 "Keep the open windows, to have them back later" = "Gorde irekitako leihoak, gero berreskuratzeko"
-# navigator/widgets/shell/main_menu/main_menu.nml:567
-"~L~oad desktop" = "~K~argatu mahaigaina"
-# navigator/widgets/shell/main_menu/main_menu.nml:569
-"Replace these windows with the ones last saved" = "Ordeztu leiho hauek azken aldiz gordetakoekin"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"C~o~lors..." = "K~o~loreak..."
+"~L~oad desktop" = "~K~argatu mahaigaina"
 # navigator/widgets/shell/main_menu/main_menu.nml:573
-"S~t~ore palette" = "Gorde ~p~aleta"
+"Replace these windows with the ones last saved" = "Ordeztu leiho hauek azken aldiz gordetakoekin"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"Save the colours as a theme of your own" = "Gorde koloreak zure gai propio gisa"
-# navigator/widgets/shell/main_menu/main_menu.nml:576
-"Lo~a~d palette" = "Kargatu pale~t~a"
-# navigator/widgets/shell/main_menu/main_menu.nml:578
-"Use colours saved in a file" = "Erabili fitxategi batean gordetako koloreak"
+"C~o~lors..." = "K~o~loreak..."
+# navigator/widgets/shell/main_menu/main_menu.nml:577
+"S~t~ore palette" = "Gorde ~p~aleta"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
-"~W~indow" = "~L~eihoa"
+"Save the colours as a theme of your own" = "Gorde koloreak zure gai propio gisa"
+# navigator/widgets/shell/main_menu/main_menu.nml:580
+"Lo~a~d palette" = "Kargatu pale~t~a"
 # navigator/widgets/shell/main_menu/main_menu.nml:582
-"Arrange, switch between and close windows" = "Antolatu, aldatu eta itxi leihoak"
+"Use colours saved in a file" = "Erabili fitxategi batean gordetako koloreak"
 # navigator/widgets/shell/main_menu/main_menu.nml:583
+"~W~indow" = "~L~eihoa"
+# navigator/widgets/shell/main_menu/main_menu.nml:586
+"Arrange, switch between and close windows" = "Antolatu, aldatu eta itxi leihoak"
+# navigator/widgets/shell/main_menu/main_menu.nml:587
 "~T~ile" = "~L~auza"
-# navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/shell/main_menu/main_menu.nml:589
 "C~a~scade" = "~K~askada"
-# navigator/widgets/shell/main_menu/main_menu.nml:591
-"Open another window on this editor's text" = "Ireki beste leiho bat editore honen testuan"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Cl~o~se all" = "Itxi ~d~enak"
 # navigator/widgets/shell/main_menu/main_menu.nml:595
+"Open another window on this editor's text" = "Ireki beste leiho bat editore honen testuan"
+# navigator/widgets/shell/main_menu/main_menu.nml:596
+"Cl~o~se all" = "Itxi ~d~enak"
+# navigator/widgets/shell/main_menu/main_menu.nml:599
 "~S~ize/Move" = "Tamaina/~m~ugitu"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:601
 "Move and size the window with the keyboard" = "Mugitu leihoa eta aldatu tamaina teklatuarekin"
-# navigator/widgets/shell/main_menu/main_menu.nml:598
-"~Z~oom" = "~H~anditu"
-# navigator/widgets/shell/main_menu/main_menu.nml:600
-"~N~ext" = "Hu~r~rengoa"
 # navigator/widgets/shell/main_menu/main_menu.nml:602
+"~Z~oom" = "~H~anditu"
+# navigator/widgets/shell/main_menu/main_menu.nml:604
+"~N~ext" = "Hu~r~rengoa"
+# navigator/widgets/shell/main_menu/main_menu.nml:606
 "~P~revious" = "~A~urrekoa"
-# navigator/widgets/shell/main_menu/main_menu.nml:609
-"All the windows, to switch to one or close it" = "Leiho guztiak, batera aldatzeko edo ixteko"
-# navigator/widgets/shell/main_menu/main_menu.nml:611
-"~B~ackground operation..." = "Atzeko ~p~lanoko eragiketa..."
 # navigator/widgets/shell/main_menu/main_menu.nml:613
+"All the windows, to switch to one or close it" = "Leiho guztiak, batera aldatzeko edo ixteko"
+# navigator/widgets/shell/main_menu/main_menu.nml:615
+"~B~ackground operation..." = "Atzeko ~p~lanoko eragiketa..."
+# navigator/widgets/shell/main_menu/main_menu.nml:617
 "Bring back the progress box of a copy or an erase running in the background" = "Ekarri atzeko planoan doan kopia edo ezabatze baten aurrerapen-laukia"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Menuaren parametroak"
@@ -2993,7 +3023,7 @@ flag = "ES"
 "Encod~i~ng..." = "K~o~deketa..."
 # navigator/widgets/viewer/file_window/file_window.nml:247
 "The code page the file is read in" = "Fitxategia irakurtzeko kode-orria"
-# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:438
 "Filter lines" = "Iragazi lerroak"
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:21
 "~S~how lines containing" = "~E~rakutsi hau duten lerroak"
@@ -3055,27 +3085,27 @@ flag = "ES"
 "~F~irst row is a header" = "~L~ehen errenkada goiburua da"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~x~"
-# navigator/__main__.py:758
+# navigator/__main__.py:826
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Ezin izan da mahaigaineko arbela irakurri, beraz Navigatorrek bere azken kopia itsatsi du. Instalatu xclip edo xsel (X11), edo wl-clipboard (Wayland), arbela beste programekin partekatzeko."
-# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:614, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:311
 "A program in the console has the keys" = "Kontsolako programa batek ditu teklak"
-# navigator/__main__.py:562
+# navigator/__main__.py:616
 "The console is over the windows: Alt-X is the program's" = "Kontsola leihoen gainean dago: Alt-X programarena da"
-# navigator/__main__.py:674
+# navigator/__main__.py:741
 "{n} operation is running in the background. Stop it and quit?" = ["Eragiketa {n} ari da atzeko planoan. Gelditu eta irten?", "{n} eragiketa ari dira atzeko planoan. Gelditu eta irten?"]
-# navigator/__main__.py:220
+# navigator/__main__.py:253
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "tmux barruan Navigatorrek ezin du terminalaren eskuinetik ezkerrerako tratamendua desaktibatu. Hebreera edo arabiera alderantziz irakurtzen bada, desaktibatu terminalaren ezarpenetan."
-# navigator/__main__.py:565
+# navigator/__main__.py:619
 "The command line is hidden" = "Komando-lerroa ezkutatuta dago"
-# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:622, navigator/widgets/shell/shell/shell.py:347
 "The editor has the keys" = "Editoreak ditu teklak"
-# navigator/__main__.py:222
+# navigator/__main__.py:255
 "Right-to-left text" = "Eskuinetik ezkerrerako testua"
-# navigator/__main__.py:1161
+# navigator/__main__.py:1307
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: garbiketa-urrats {n} huts egin du irtetean; ikus {log}", "nav: {n} garbiketa-urratsek huts egin dute irtetean; ikus {log}"]
-# navigator/__main__.py:763
+# navigator/__main__.py:831
 "Clipboard" = "Arbela"
-# navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
+# navigator/__main__.py:286, navigator/widgets/manager/manager/opening.py:580, navigator/widgets/manager/manager/opening.py:635 ...
 "Cannot edit file" = "Ezin da fitxategia editatu"
 # navigator/commands.py:30
 "Record" = "Grabatu"
@@ -3129,11 +3159,11 @@ flag = "ES"
 "Last used {time}" = "Azkenekoz erabilia: {time}"
 # navigator/lib/config/file_history.py:168, navigator/widgets/editor/loading.py:71
 "Reading file" = "Fitxategia irakurtzen"
-# navigator/lib/config/usermenu.py:401
+# navigator/lib/config/usermenu.py:440
 "Asks for parameters first" = "Lehenik parametroak eskatzen ditu"
-# navigator/lib/config/usermenu.py:403
+# navigator/lib/config/usermenu.py:442
 "Its output becomes the active panel's listing" = "Bere irteera panel aktiboaren zerrenda bihurtzen da"
-# navigator/lib/config/usermenu.py:405
+# navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Bere leihoan exekutatzen da"
 # navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
 "adb: command not found" = "adb: ez da komandoa aurkitu"
@@ -3151,7 +3181,7 @@ flag = "ES"
 "{kind} archives need 7-Zip: install 7zip (7zz) or p7zip (7z)" = "{kind} artxiboek 7-Zip behar dute: instalatu 7zip (7zz) edo p7zip (7z)"
 # navigator/lib/drives/arctool.py:467
 "rar exited with {returncode}" = "rar {returncode} kodearekin irten da"
-# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:507
+# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:521
 "Remote drive {name} is not accessible" = "{name} urruneko unitatea ez dago eskuragarri"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "Karpeta bat da"
@@ -3177,11 +3207,11 @@ flag = "ES"
 "Not on this GVfs mount" = "Ez dago GVfs muntaketa honetan"
 # navigator/lib/drives/gvfs.py:48
 "GVfs's FUSE bridge (gvfsd-fuse) is not running" = "GVfs-en FUSE zubia (gvfsd-fuse) ez dago martxan"
-# navigator/lib/drives/listing.py:125, navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:129, navigator/lib/drives/listing.py:252
 "UP--DIR" = "UP--DIR"
-# navigator/lib/drives/listing.py:125, navigator/widgets/manager/sync_list/sync_list.py:314
+# navigator/lib/drives/listing.py:129, navigator/widgets/manager/sync_list/sync_list.py:314
 "DIR" = "DIR"
-# navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:252
 "SUB-DIR" = "SUB-DIR"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Artxiboa kide hau baino lehen amaitzen da"
@@ -3207,7 +3237,7 @@ flag = "ES"
 "Cannot reach {host}: {reason}" = "Ezin da {host} atzitu: {reason}"
 # navigator/lib/drives/s3.py:628
 "{host} refused the AWS credentials: {strerror}" = "{host}(e)k AWS kredentzialak baztertu ditu: {strerror}"
-# navigator/lib/drives/sessions.py:220
+# navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Ez dago {scheme}:// erabiltzen duen unitaterik"
 # navigator/lib/drives/sftp.py:243
 "Cannot reach {host} through {via}: {reason}" = "Ezin da {host} atzitu {via} bidez: {reason}"
@@ -3219,7 +3249,7 @@ flag = "ES"
 "Not a regular file" = "Ez da fitxategi arrunta"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "beste programa batek blokeatua"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:849
+# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
 "no age identity file: set one in Options > Settings > Tools" = "ez dago age nortasun-fitxategirik: ezarri bat Aukerak > Ezarpenak > Tresnak atalean"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} ez dago instalatuta"
@@ -3253,7 +3283,7 @@ flag = "ES"
 "Disk full\n{path}" = "Diskoa beteta\n{path}"
 # navigator/lib/file_ops/filecopy.py:1237
 "Could not rename file {path}\nto {to}\n{reason}" = "Ezin izan da {path} fitxategia\n{to} gisa berrizendatu\n{reason}"
-# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:35
+# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:37
 "Could not create the directory {path}\n{reason}" = "Ezin izan da {path} karpeta sortu\n{reason}"
 # navigator/lib/file_ops/filecopy.py:1239
 "Could not erase the file {path}\n{reason}" = "Ezin izan da {path} fitxategia ezabatu\n{reason}"
@@ -3269,7 +3299,7 @@ flag = "ES"
 "Can not overwrite {name} with a directory" = "Ezin da {name} karpeta batekin gainidatzi"
 # navigator/lib/file_ops/filecopy.py:975, navigator/lib/file_ops/filecopy.py:855
 "{name} can not be copied to itself" = "{name} ezin da bere buruan kopiatu"
-# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:208
+# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:210
 "Cannot copy directory {name} into itself" = "Ezin da {name} karpeta bere barruan kopiatu"
 # navigator/lib/file_ops/filecopy.py:860
 "Can not append to {name}: it is a link" = "Ezin zaio {name}(r)i gehitu: esteka bat da"
@@ -3299,31 +3329,31 @@ flag = "ES"
 "[{token}] is not a placeholder" = "[{token}] ez da leku-marka bat"
 # navigator/lib/file_ops/multirename.py:308
 "Not a regular expression: {reason}" = "Ez da espresio erregularra: {reason}"
-# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:127
+# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:139
 "a file of that name is already there" = "izen hori duen fitxategi bat badago jada"
-# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:129 ...
+# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:141 ...
 "Could not rename {old}\nto {new}: {reason}" = "Ezin izan da {old}\n{new} gisa berrizendatu: {reason}"
 # navigator/lib/file_ops/multirename.py:314
 "Cannot replace with {text}: {reason}" = "Ezin da {text}(e)kin ordeztu: {reason}"
 # navigator/lib/file_ops/multirename.py:544
 "{reason}; it is left as {name}" = "{reason}; {name} gisa uzten da"
-# navigator/lib/file_ops/splitfile.py:70
+# navigator/lib/file_ops/splitfile.py:71
 "A part must be at least one byte" = "Zati batek byte bat izan behar du gutxienez"
-# navigator/lib/file_ops/splitfile.py:345
+# navigator/lib/file_ops/splitfile.py:354
 "The parts cannot be combined over one of themselves" = "Zatiak ezin dira beren artean bat baten gainean batu"
-# navigator/lib/file_ops/splitfile.py:65
+# navigator/lib/file_ops/splitfile.py:66
 "{text} is not a size: write it as 100M, 1.44M, 4G or in bytes" = "{text} ez da tamaina bat: idatzi 100M, 1.44M, 4G gisa edo bytetan"
-# navigator/lib/file_ops/splitfile.py:240
+# navigator/lib/file_ops/splitfile.py:244
 "{name} is no larger than one part" = "{name} ez da zati bat baino handiagoa"
-# navigator/lib/file_ops/splitfile.py:310
+# navigator/lib/file_ops/splitfile.py:319
 "{name} is not a part of a split file" = "{name} ez da zatitutako fitxategi baten zatia"
-# navigator/lib/file_ops/splitfile.py:326, navigator/lib/file_ops/splitfile.py:337
+# navigator/lib/file_ops/splitfile.py:335, navigator/lib/file_ops/splitfile.py:346
 "{name} is missing" = "{name} falta da"
-# navigator/lib/file_ops/splitfile.py:382
+# navigator/lib/file_ops/splitfile.py:394
 "{name} does not match {crc}: a part is damaged" = "{name} ez dator bat {crc}(r)ekin: zati bat hondatuta dago"
-# navigator/lib/file_ops/splitfile.py:339
+# navigator/lib/file_ops/splitfile.py:348
 "The parts of {name} do not add up to the size {crc} says" = "{name}(r)en zatiek ez dute {crc}(e)k dioen tamaina osatzen"
-# navigator/lib/file_ops/splitfile.py:277
+# navigator/lib/file_ops/splitfile.py:285
 "{name} ended before its size said" = "{name} bere tamainak zioena baino lehen amaitu da"
 # navigator/lib/file_ops/trash.py:182
 "No trash on this file system" = "Ez dago zakarrontzirik fitxategi-sistema honetan"
@@ -3369,45 +3399,45 @@ flag = "ES"
 "Remove {name}, copied to {where}?" = "{name} kendu, {where}(e)ra kopiatua?"
 # navigator/lib/file_ops/undo.py:158
 "Restore {name} from the Trash?" = "{name} leheneratu zakarrontzitik?"
-# navigator/lib/file_ops/uucode.py:566
+# navigator/lib/file_ops/uucode.py:574
 "Duplicate section {number} of file {name}" = "{name} fitxategiaren {number}. atala bikoiztuta"
-# navigator/lib/file_ops/uucode.py:692
-"Can not interpret CheckSum format" = "Ezin da CheckSum formatua interpretatu"
-# navigator/lib/file_ops/uucode.py:787
-"There is no UUCode stuff in this file" = "Fitxategi honetan ez dago UU kodeketarik"
-# navigator/lib/file_ops/uucode.py:601
-"Can not interpret section header" = "Ezin da atalaren goiburua interpretatu"
-# navigator/lib/file_ops/uucode.py:638
-"File name expected" = "Fitxategi-izena espero zen"
-# navigator/lib/file_ops/uucode.py:662
-"Unexpected \"end\" encountered" = "Ustekabeko \"end\" bat aurkitu da"
-# navigator/lib/file_ops/uucode.py:721
-"Section {ranges} of file {name} ({total}) is absent" = ["{name} fitxategiaren {ranges} atala ({total}) falta da", "{name} fitxategiaren {ranges} atalak ({total}) falta dira"]
-# navigator/lib/file_ops/uucode.py:724
-"Failed to decode completely {name}" = "Ezin izan da {name} osorik deskodetu"
-# navigator/lib/file_ops/uucode.py:527
-"Failed to decode {name}" = "Ezin izan da {name} deskodetu"
-# navigator/lib/file_ops/uucode.py:610
-"Maximal section number mismatch" = "Atal-zenbaki maximoa ez dator bat"
-# navigator/lib/file_ops/uucode.py:628
-"Invalid filetime number" = "Fitxategi-ordu zenbaki baliogabea"
-# navigator/lib/file_ops/uucode.py:645
-"Filenames of \"section\" and \"begin\" mismatch" = "\"section\" eta \"begin\"-en fitxategi-izenak ez datoz bat"
 # navigator/lib/file_ops/uucode.py:700
+"Can not interpret CheckSum format" = "Ezin da CheckSum formatua interpretatu"
+# navigator/lib/file_ops/uucode.py:806
+"There is no UUCode stuff in this file" = "Fitxategi honetan ez dago UU kodeketarik"
+# navigator/lib/file_ops/uucode.py:609
+"Can not interpret section header" = "Ezin da atalaren goiburua interpretatu"
+# navigator/lib/file_ops/uucode.py:646
+"File name expected" = "Fitxategi-izena espero zen"
+# navigator/lib/file_ops/uucode.py:670
+"Unexpected \"end\" encountered" = "Ustekabeko \"end\" bat aurkitu da"
+# navigator/lib/file_ops/uucode.py:735
+"Section {ranges} of file {name} ({total}) is absent" = ["{name} fitxategiaren {ranges} atala ({total}) falta da", "{name} fitxategiaren {ranges} atalak ({total}) falta dira"]
+# navigator/lib/file_ops/uucode.py:738
+"Failed to decode completely {name}" = "Ezin izan da {name} osorik deskodetu"
+# navigator/lib/file_ops/uucode.py:535
+"Failed to decode {name}" = "Ezin izan da {name} deskodetu"
+# navigator/lib/file_ops/uucode.py:618
+"Maximal section number mismatch" = "Atal-zenbaki maximoa ez dator bat"
+# navigator/lib/file_ops/uucode.py:636
+"Invalid filetime number" = "Fitxategi-ordu zenbaki baliogabea"
+# navigator/lib/file_ops/uucode.py:653
+"Filenames of \"section\" and \"begin\" mismatch" = "\"section\" eta \"begin\"-en fitxategi-izenak ez datoz bat"
+# navigator/lib/file_ops/uucode.py:708
 "CRC error - {name}, Section {number}" = "CRC errorea - {name}, {number}. atala"
-# navigator/lib/file_ops/uucode.py:702
+# navigator/lib/file_ops/uucode.py:710
 "Size mismatch - {name}, Section {number}" = "Tamaina ez dator bat - {name}, {number}. atala"
-# navigator/lib/file_ops/uucode.py:726
+# navigator/lib/file_ops/uucode.py:740
 "File is not terminated ({name})" = "Fitxategia ez dago amaituta ({name})"
-# navigator/lib/file_ops/uucode.py:731
+# navigator/lib/file_ops/uucode.py:745
 "Size mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "{name} fitxategiaren tamaina ez dator bat, Zerrendatua={listed}, Kalkulatua={calculated}"
-# navigator/lib/file_ops/uucode.py:742
+# navigator/lib/file_ops/uucode.py:756
 "Can not create {name}: {reason}" = "Ezin da {name} sortu: {reason}"
-# navigator/lib/file_ops/uucode.py:734
+# navigator/lib/file_ops/uucode.py:748
 "CRC mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "{name} fitxategiaren CRCa ez dator bat, Zerrendatua={listed}, Kalkulatua={calculated}"
-# navigator/lib/highlight/__init__.py:353, navigator/lib/highlight/__init__.py:358
+# navigator/lib/highlight/__init__.py:372, navigator/lib/highlight/__init__.py:377
 "plain" = "testua"
-# navigator/lib/highlight/__init__.py:357, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
+# navigator/lib/highlight/__init__.py:376, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
 "auto" = "auto"
 # navigator/lib/system/desktop.py:160
 "xdg-open failed ({code})" = "xdg-open-ek huts egin du ({code})"
@@ -3435,7 +3465,7 @@ flag = "ES"
 "Size: ~not counted~" = "Tamaina: ~zenbatu gabe~"
 # navigator/lib/system/diskinfo.py:249
 "Size: ~{n:,}~ byte" = ["Tamaina: ~{n:,}~ byte", "Tamaina: ~{n:,}~ byte"]
-# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1163
+# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1201
 "~{n:,}~ byte" = ["~{n:,}~ byte", "~{n:,}~ byte"]
 # navigator/lib/system/diskinfo.py:243
 "Name: ~{name}~" = "Izena: ~{name}~"
@@ -3465,7 +3495,7 @@ flag = "ES"
 "Links: ~{links}~, inode ~{inode}~" = "Estekak: ~{links}~, inode ~{inode}~"
 # navigator/lib/system/diskinfo.py:265
 "Link to: ~{target}~" = "Esteka honi: ~{target}~"
-# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1161
+# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1199
 "No files in this directory" = "Ez dago fitxategirik karpeta honetan"
 # navigator/lib/system/diskinfo.py:331
 "~{n:,}~ file with {total}" = ["Fitxategi ~{n:,}~, {total}", "~{n:,}~ fitxategi, {total}"]
@@ -3553,7 +3583,7 @@ flag = "ES"
 "The process has ended" = "Prozesua amaitu da"
 # navigator/lib/system/processes.py:401
 "Process" = "Prozesua"
-# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:495 ...
+# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Izena"
 # navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
 "Command" = "Komandoa"
@@ -3737,61 +3767,61 @@ flag = "ES"
 "Pictures other than PNG need Pillow: pip install {extra}" = "PNG ez diren irudiek Pillow behar dute: pip install {extra}"
 # navigator/lib/viewer/pdf.py:70
 "Page {page} of {pages}" = "{page}/{pages} orria"
-# navigator/settings.py:271
+# navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "Itxura -- --theme, --palette, --colors, --glyphs, --marks eta --dim-modal aukerak"
-# navigator/settings.py:311
+# navigator/settings.py:323
 "Options > Configuration > System Setup (DN's dlgSystemSetup)" = "Aukerak > Konfigurazioa > Sistema (DNren dlgSystemSetup)"
-# navigator/settings.py:394
+# navigator/settings.py:406
 "Options > Configuration > Startup (DN's dlgStartupSetup)" = "Aukerak > Konfigurazioa > Abiaraztea (DNren dlgStartupSetup)"
-# navigator/settings.py:420
+# navigator/settings.py:432
 "Options > Configuration > Interface (DN's dlgInterfaceSetup)" = "Aukerak > Konfigurazioa > Interfazea (DNren dlgInterfaceSetup)"
-# navigator/settings.py:508
+# navigator/settings.py:520
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "Aukerak > Konfigurazioa > Berrespenak (DNren dlgConfirmations)"
-# navigator/settings.py:536
+# navigator/settings.py:548
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "Aukerak > Konfigurazioa > Editorea/Ikustailea -- editorea (DNren dlgEditorDefaults)"
-# navigator/settings.py:627
+# navigator/settings.py:641
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "Aukerak > Konfigurazioa > Editorea/Ikustailea -- ikustailea (DNren dlgEditorDefaults)"
-# navigator/settings.py:713
+# navigator/settings.py:727
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "Aukerak > Fitxategi-kudeatzailea > Konfiguratu (DNren dlgFMSetup)"
-# navigator/settings.py:801
+# navigator/settings.py:815
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "Aukerak > Fitxategi-kudeatzailea > Kudeatzaile berriaren lehenetsiak (DNren dlgFMDefaults)"
-# navigator/settings.py:855
+# navigator/settings.py:869
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "Aukerak > Fitxategi-kudeatzailea > Informazio-panela (DNren dlgDriveInfoSetup)"
-# navigator/settings.py:894
+# navigator/settings.py:908
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "Aukerak > Fitxategi-kudeatzailea > Zutabe lehenetsiak (DNren dlgColumnsDefaults)"
-# navigator/settings.py:942
+# navigator/settings.py:956
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "Aukerak > Fitxategi-kudeatzailea > Nabarmentze-taldeak (DNren dlgHighlightGroups)"
-# navigator/settings.py:957
+# navigator/settings.py:971
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "Aukerak > Konfigurazioa > Pantaila-babesleak (DNren TSaversDialog)"
-# navigator/settings.py:989
+# navigator/settings.py:1003
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "Aukerak > Konfigurazioa > Herrialdea (DNren dlgCountrySetup)"
-# navigator/settings.py:1040
+# navigator/settings.py:1054
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > Jokoa > Ezarpenak (DNren dlgGameSetup)"
-# navigator/settings.py:1056
+# navigator/settings.py:1070
 "Utilities > Calculator (not DN's)" = "Tresnak > Kalkulagailua (ez DNrena)"
-# navigator/settings.py:1077
+# navigator/settings.py:1091
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "Fitxategia > UU kodetu / UU deskodetu (DNren dlgUUEncode, dlgUUDecode)"
-# navigator/settings.py:1105
+# navigator/settings.py:1119
 "File > Split/combine (DN's dlgSplitFile)" = "Fitxategia > Zatitu/batu (DNren dlgSplitFile)"
-# navigator/settings.py:1116
+# navigator/settings.py:1130
 "Make list file, Alt+L (DN's dlgMakeList)" = "Sortu zerrenda-fitxategia, Alt+L (DNren dlgMakeList)"
-# navigator/settings.py:1127
+# navigator/settings.py:1141
 "File > Checksums > Calculate (not DN's)" = "Fitxategia > Kontrol-baturak > Kalkulatu (ez DNrena)"
-# navigator/settings.py:1142
+# navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Fitxategia > Kodeketa > Bihurtu testua (ez DNrena)"
-# navigator/settings.py:1164
+# navigator/settings.py:1178
 "File > Encryption (not DN's)" = "Fitxategia > Zifratzea (ez DNrena)"
-# navigator/settings.py:1184
+# navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Panela > Konparatu karpetak > Sinkronizatu (ez DNrena)"
-# navigator/settings.py:1202
+# navigator/settings.py:1216
 "Utilities > Process list (not DN's)" = "Tresnak > Prozesu-zerrenda (ez DNrena)"
-# navigator/settings.py:1212
+# navigator/settings.py:1226
 "Utilities > Services (not DN's)" = "Tresnak > Zerbitzuak (ez DNrena)"
-# navigator/settings.py:1230
+# navigator/settings.py:1244
 "Utilities > System monitor (not DN's)" = "Tresnak > Sistema-monitorea (ez DNrena)"
-# navigator/settings.py:1242
+# navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Aukerak > Konfigurazioa > Komunikazioak (DNren cmSetupModem)"
-# navigator/settings.py:1481
+# navigator/settings.py:1544
 "Settings could not be saved to {path}: {error}. They stay for this session." = "Ezin izan dira ezarpenak {path}(e)n gorde: {error}. Saio honetarako mantentzen dira."
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "Ezin izan dira {name}(r)en aldaketak idatzi: {error}"
@@ -3809,25 +3839,27 @@ flag = "ES"
 "Archive password" = "Artxiboaren pasahitza"
 # navigator/widgets/drives/archives.py:96
 "{name} is not an archive Navigator can read" = "{name} ez da Navigatorrek irakur dezakeen artxibo bat"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:109
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
+"{protocol} link" = "{protocol} esteka"
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~P~artekatzea/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:113
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
 "~E~ndpoint" = "~E~ndpoint"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:114
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
 "~A~ccess key" = "~S~arbide-gakoa"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:115, navigator/widgets/drives/link_manager/link_manager.py:248
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
 "~B~ucket/dir" = "~B~ucket/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:123
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "~E~dukiontzia"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:128
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
 "~S~erial" = "~S~erie-zenbakia"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:132
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~U~rrunekoa"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:74
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "GVfs/KIO esteka ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:75
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Editatu GVfs/KIO esteka ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:116
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
 "Encrypt with ~T~LS (HTTPS)" = "Zifratu ~T~LS bidez (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Editatu SSH esteka (SFTP)"
@@ -3859,15 +3891,15 @@ flag = "ES"
 "rclone remote" = "rclone urrunekoa"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "Edit rclone remote link" = "Editatu rclone urrunekoaren esteka"
-# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:226
+# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "GVfs/KIO esteka"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, webdav://, gdrive://...)" = "~U~RIa (mtp://, webdav://, gdrive://...)"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, dav://, google-drive://...)" = "~U~RIa (mtp://, dav://, google-drive://...)"
-# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:547
+# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:562
 "{uri} is no place KIO reaches. It knows {schemes}" = "{uri} ez da KIOk iristen den lekua. Hauek ezagutzen ditu: {schemes}"
-# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:548
+# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:563
 "{uri} is no place GVfs reaches. It knows {schemes}" = "{uri} ez da GVfs iristen den lekua. Hauek ezagutzen ditu: {schemes}"
 # navigator/widgets/drives/disk_image.py:138
 "{n} file system mounted" = ["Fitxategi-sistema {n} muntatuta", "{n} fitxategi-sistema muntatuta"]
@@ -3907,119 +3939,119 @@ flag = "ES"
 "~A~ccept" = "~O~nartu"
 # navigator/widgets/drives/host_key_query/host_key_query.py:20
 "The authenticity of host {host} can't be established.\n{type} key fingerprint is\n{fingerprint}" = "Ezin da {host} ostalariaren benetakotasuna egiaztatu.\n{type} gakoaren hatz-marka hau da:\n{fingerprint}"
-# navigator/widgets/drives/link_manager/link_manager.py:233
+# navigator/widgets/drives/link_manager/link_manager.py:248
 "Added to Remote shell's ssh command, after Communications' own (-Y); SSH link's panel reads ~/.ssh/config alone" = "Urruneko shell-aren ssh komandoari gehitua, Komunikazioena (-Y) ondoren; SSH estekaren panelak ~/.ssh/config bakarrik irakurtzen du"
-# navigator/widgets/drives/link_manager/link_manager.py:237
+# navigator/widgets/drives/link_manager/link_manager.py:252
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Ataka-birbideratzeak (-L, -R, -D), panelaren konexioarekin eta Urruneko shell-aren ssh-rekin irekiak"
-# navigator/widgets/drives/link_manager/link_manager.py:240
-"Put your public key on the server (ssh-copy-id), so no password is asked" = "Jarri zure gako publikoa zerbitzarian (ssh-copy-id), pasahitzik eska ez dezan"
-# navigator/widgets/drives/link_manager/link_manager.py:244
-"Sh~a~re/dir" = "P~a~rtekatzea/dir"
-# navigator/widgets/drives/link_manager/link_manager.py:246
-"End~p~oint" = "End~p~oint"
-# navigator/widgets/drives/link_manager/link_manager.py:247
-"Access ~k~ey" = "Sarbide-~g~akoa"
-# navigator/widgets/drives/link_manager/link_manager.py:254
-"Cont~a~iner" = "~E~dukiontzia"
 # navigator/widgets/drives/link_manager/link_manager.py:255
-"Use~r~" = "Erabiltzai~l~ea"
-# navigator/widgets/drives/link_manager/link_manager.py:258
-"Se~r~ial" = "Se~r~ie-zenb."
+"Put your public key on the server (ssh-copy-id), so no password is asked" = "Jarri zure gako publikoa zerbitzarian (ssh-copy-id), pasahitzik eska ez dezan"
+# navigator/widgets/drives/link_manager/link_manager.py:259
+"Sh~a~re/dir" = "P~a~rtekatzea/dir"
 # navigator/widgets/drives/link_manager/link_manager.py:261
-"Empty: the container's working directory, or a device's /sdcard" = "Hutsik: edukiontziaren laneko karpeta, edo gailu baten /sdcard"
-# navigator/widgets/drives/link_manager/link_manager.py:264
-"Re~m~ote" = "Urr~u~nekoa"
-# navigator/widgets/drives/link_manager/link_manager.py:265
-"A remote's name, as rclone config set it up" = "Urruneko baten izena, rclone config-ek ezarri bezala"
-# navigator/widgets/drives/link_manager/link_manager.py:268
-"Empty: the remote's root" = "Hutsik: urrunekoaren erroa"
+"End~p~oint" = "End~p~oint"
+# navigator/widgets/drives/link_manager/link_manager.py:262
+"Access ~k~ey" = "Sarbide-~g~akoa"
+# navigator/widgets/drives/link_manager/link_manager.py:269
+"Cont~a~iner" = "~E~dukiontzia"
 # navigator/widgets/drives/link_manager/link_manager.py:270
-"Set up, change or remove remotes with rclone config, in a window" = "Ezarri, aldatu edo kendu urrunekoak rclone config bidez, leiho batean"
-# navigator/widgets/drives/link_manager/link_manager.py:538
-"Type a host to connect to" = "Idatzi konektatzeko ostalari bat"
-# navigator/widgets/drives/link_manager/link_manager.py:541
-"Type a URI to connect to" = "Idatzi konektatzeko URI bat"
-# navigator/widgets/drives/link_manager/link_manager.py:185
-"Remote shell" = "Urruneko shell-a"
+"Use~r~" = "Erabiltzai~l~ea"
+# navigator/widgets/drives/link_manager/link_manager.py:273
+"Se~r~ial" = "Se~r~ie-zenb."
+# navigator/widgets/drives/link_manager/link_manager.py:276
+"Empty: the container's working directory, or a device's /sdcard" = "Hutsik: edukiontziaren laneko karpeta, edo gailu baten /sdcard"
+# navigator/widgets/drives/link_manager/link_manager.py:279
+"Re~m~ote" = "Urr~u~nekoa"
+# navigator/widgets/drives/link_manager/link_manager.py:280
+"A remote's name, as rclone config set it up" = "Urruneko baten izena, rclone config-ek ezarri bezala"
 # navigator/widgets/drives/link_manager/link_manager.py:283
-"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Adibidez mtp://Phone/, webdav://host/dir edo gdrive://you@gmail.com/"
+"Empty: the remote's root" = "Hutsik: urrunekoaren erroa"
 # navigator/widgets/drives/link_manager/link_manager.py:285
+"Set up, change or remove remotes with rclone config, in a window" = "Ezarri, aldatu edo kendu urrunekoak rclone config bidez, leiho batean"
+# navigator/widgets/drives/link_manager/link_manager.py:553
+"Type a host to connect to" = "Idatzi konektatzeko ostalari bat"
+# navigator/widgets/drives/link_manager/link_manager.py:556
+"Type a URI to connect to" = "Idatzi konektatzeko URI bat"
+# navigator/widgets/drives/link_manager/link_manager.py:200
+"Remote shell" = "Urruneko shell-a"
+# navigator/widgets/drives/link_manager/link_manager.py:298
+"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Adibidez mtp://Phone/, webdav://host/dir edo gdrive://you@gmail.com/"
+# navigator/widgets/drives/link_manager/link_manager.py:300
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "Adibidez mtp://Phone/, dav://host/dir edo google-drive://you@gmail.com/"
-# navigator/widgets/drives/link_manager/link_manager.py:299
+# navigator/widgets/drives/link_manager/link_manager.py:314
 "New" = "Berria"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
+# navigator/widgets/drives/link_manager/link_manager.py:314, navigator/widgets/editor/commands.py:762
 "Save" = "Gorde"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Martxan"
-# navigator/widgets/drives/link_manager/link_manager.py:389
+# navigator/widgets/drives/link_manager/link_manager.py:404
 "No device is attached (is USB debugging on?)" = "Ez dago gailurik konektatuta (USB arazketa aktibatuta al dago?)"
-# navigator/widgets/drives/link_manager/link_manager.py:533
+# navigator/widgets/drives/link_manager/link_manager.py:548
 "Type a device's serial, or choose one below" = "Idatzi gailu baten serie-zenbakia, edo aukeratu bat behean"
-# navigator/widgets/drives/link_manager/link_manager.py:535
+# navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "Idatzi urruneko baten izena, edo aukeratu bat behean"
-# navigator/widgets/drives/link_manager/link_manager.py:537
+# navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Idatzi edukiontzi baten izena, edo aukeratu bat behean"
-# navigator/widgets/drives/link_manager/link_manager.py:724
+# navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id ez dago instalatuta (OpenSSH bezeroarekin dator)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (HTTPS)" = "Zifratu TLS ~b~idez (HTTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "Zifratu TLS ~b~idez (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:390
+# navigator/widgets/drives/link_manager/link_manager.py:405
 "rclone has no remotes: Configure... sets one up" = "rclone-k ez du urrunekorik: Konfiguratu...-k bat ezartzen du"
-# navigator/widgets/drives/link_manager/link_manager.py:391
+# navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Ez dago edukiontzirik martxan"
-# navigator/widgets/drives/link_manager/link_manager.py:632
+# navigator/widgets/drives/link_manager/link_manager.py:647
 "Type its URI, then New keeps it" = "Idatzi bere URIa, gero Berria-k gordetzen du"
-# navigator/widgets/drives/link_manager/link_manager.py:642
+# navigator/widgets/drives/link_manager/link_manager.py:657
 "New connection" = "Konexio berria"
-# navigator/widgets/drives/link_manager/link_manager.py:676
+# navigator/widgets/drives/link_manager/link_manager.py:691
 "\"{name}\" saved" = "\"{name}\" gordeta"
-# navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards ({n})..." = "~B~irbideratzeak ({n})..."
-# navigator/widgets/drives/link_manager/link_manager.py:778
+# navigator/widgets/drives/link_manager/link_manager.py:793
 "\"{name}\" deleted" = "\"{name}\" ezabatuta"
-# navigator/widgets/drives/link_manager/link_manager.py:189
+# navigator/widgets/drives/link_manager/link_manager.py:204
 "Remote shell: {protocol}" = "Urruneko shell-a: {protocol}"
-# navigator/widgets/drives/link_manager/link_manager.py:342
+# navigator/widgets/drives/link_manager/link_manager.py:357
 "Changed — Save keeps it" = "Aldatuta — Gorde-k gordetzen du"
-# navigator/widgets/drives/link_manager/link_manager.py:360, navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Konektatuta"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375
 "Configured" = "Konfiguratuta"
-# navigator/widgets/drives/link_manager/link_manager.py:667
+# navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "Beste konexio batek \"{name}\" du izena"
-# navigator/widgets/drives/link_manager/link_manager.py:344
+# navigator/widgets/drives/link_manager/link_manager.py:359
 "Not saved — New keeps it" = "Gorde gabe — Berria-k gordetzen du"
-# navigator/widgets/drives/link_manager/link_manager.py:574
+# navigator/widgets/drives/link_manager/link_manager.py:589
 "Save changes" = "Gorde aldaketak"
-# navigator/widgets/drives/link_manager/link_manager.py:760
+# navigator/widgets/drives/link_manager/link_manager.py:775
 "Key to copy" = "Kopiatzeko gakoa"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "Copy key" = "Kopiatu gakoa"
-# navigator/widgets/drives/link_manager/link_manager.py:575
+# navigator/widgets/drives/link_manager/link_manager.py:590
 "Save changes to \"{name}\"?" = "\"{name}\"(r)en aldaketak gorde?"
-# navigator/widgets/drives/link_manager/link_manager.py:771, navigator/widgets/drives/links_dialog/links_dialog.py:165
+# navigator/widgets/drives/link_manager/link_manager.py:786, navigator/widgets/drives/links_dialog/links_dialog.py:177
 "Delete the link \"{name}\"?" = "\"{name}\" esteka ezabatu?"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "There is no public key in {directory}. Make {key} (ed25519) and copy it?" = "Ez dago gako publikorik {directory}(e)n. Sortu {key} (ed25519) eta kopiatu?"
-# navigator/widgets/drives/links_dialog/links_dialog.py:117, navigator/widgets/manager/manager/helpers.py:316
+# navigator/widgets/drives/links_dialog/links_dialog.py:126, navigator/widgets/manager/manager/helpers.py:343
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "~G~Vfs/KIO esteka berria (MTP, WebDAV...)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "SSH esteka ~b~erria (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "New ~F~TP link..." = "~F~TP esteka berria..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "S~M~B esteka berria (Windows partekatzea)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~3~ link (Amazon S3)..." = "S~3~ esteka berria (Amazon S3)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:300
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "~D~ocker edukiontzi-esteka berria..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:301
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
 "New ~P~odman container link..." = "~P~odman edukiontzi-esteka berria..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:302
+# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
 "New ~A~ndroid device link (adb)..." = "~A~ndroid gailu-esteka berria (adb)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:124
+# navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Esteka berria"
 # navigator/widgets/drives/use_file.py:137
 "{n} file was changed. Upload it back?" = ["Fitxategi {n} aldatu da. Igo berriro?", "{n} fitxategi aldatu dira. Igo berriro?"]
@@ -4029,9 +4061,9 @@ flag = "ES"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} aldatu egin da han eskuratu zenetik. Gainidatzi?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} aldatu da. Igo berriro {place}(e)ra?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:778, navigator/widgets/editor/edit_window/edit_window.py:1332 ...
 "Warning" = "Abisua"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:417 ...
 "Cannot write {path}: {error}" = "Ezin da {path} idatzi: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "Igo"
@@ -4047,7 +4079,7 @@ flag = "ES"
 "Copy block" = "Kopiatu blokea"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "Mugitu blokea"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:104
 "Indent" = "Koska"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "Kendu koska"
@@ -4189,8 +4221,6 @@ flag = "ES"
 "Save all" = "Gorde denak"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Proiektuaren zuhaitza"
-# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Hizkuntza-zerbitzaria"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Hurrengo arazoa"
 # navigator/widgets/editor/commands.py:799
@@ -4209,63 +4239,63 @@ flag = "ES"
 "Complete" = "Osatu"
 # navigator/widgets/editor/commands.py:853
 "Parameter info" = "Parametroen informazioa"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:203
+# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
 "Rename symbol" = "Berrizendatu ikurra"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:268
+# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
 "Code actions" = "Kode-ekintzak"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{line}. lerroko {char} (U+{code:04X}) ezin da {encoding}(e)n idatzi"
-# navigator/widgets/editor/edit_window/edit_window.py:571
+# navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "Ez SmartPad-erako"
-# navigator/widgets/editor/edit_window/edit_window.py:573
+# navigator/widgets/editor/edit_window/edit_window.py:586
 "Only for Markdown and HTML files" = "Markdown eta HTML fitxategietarako soilik"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "Izengabea"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
+# navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "Ez dago blokerik markatuta"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "Copy block to" = "Kopiatu blokea hona"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "File ~N~ame" = "Fitxategi-~i~zena"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "Paste from File" = "Itsatsi fitxategitik"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "~P~aste from" = "~I~tsatsi hemendik"
-# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542
 "Open a File" = "Ireki fitxategi bat"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "Gorde fitxategia honela"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "~G~orde fitxategia honela"
 # navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:618
+# navigator/widgets/editor/edit_window/edit_window.py:631
 "Drag to resize the preview" = "Arrastatu aurrebistaren tamaina aldatzeko"
-# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+# navigator/widgets/editor/edit_window/edit_window.py:631, navigator/widgets/manager/manager/sides.py:280
 "Double-click to split them evenly" = "Klik bikoitza berdin banatzeko"
 # navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "Editatu - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:779, navigator/widgets/manager/manager/encoding.py:552, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "{name} fitxategia\nbadago jada.\nGainidatzi?"
-# navigator/widgets/editor/edit_window/edit_window.py:1121
+# navigator/widgets/editor/edit_window/edit_window.py:1141
 "Print {n} line?" = ["Lerro {n} inprimatu?", "{n} lerro inprimatu?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1129
+# navigator/widgets/editor/edit_window/edit_window.py:1149
 "Cannot print: {error}" = "Ezin da inprimatu: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:395
+# navigator/widgets/editor/edit_window/edit_window.py:399
 "Confirm file save" = "Berretsi fitxategia gordetzea"
-# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "Ez da bilaketa-katea aurkitu"
-# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1062, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Informazioa"
-# navigator/widgets/editor/edit_window/edit_window.py:1042
+# navigator/widgets/editor/edit_window/edit_window.py:1062
 "{n} replace made" = ["Ordezte {n} egin da", "{n} ordezte egin dira"]
-# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1206, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "Ezin da {path} ireki: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:793
+# navigator/widgets/editor/edit_window/edit_window.py:806
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "{name} fitxategia\nirakurtzeko soilik gisa markatuta dago.\nAldatu hala ere?"
-# navigator/widgets/editor/edit_window/edit_window.py:1313
+# navigator/widgets/editor/edit_window/edit_window.py:1333
 "File {name} was modified. Save?" = "{name} fitxategia aldatu da. Gorde?"
-# navigator/widgets/editor/edit_window/edit_window.py:396
+# navigator/widgets/editor/edit_window/edit_window.py:400
 "Save file {name}?" = "{name} fitxategia gorde?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Eragiketa honek bloke bertikalak behar ditu"
@@ -4335,15 +4365,15 @@ flag = "ES"
 "Sa~v~e" = "~G~orde"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "Aldaketetako batzuk ez dira egin: sortu, berrizendatu edo ezabatu beharreko fitxategiak"
-# navigator/widgets/editor/file_editor/refactoring.py:161
+# navigator/widgets/editor/file_editor/refactoring.py:165
 "Formatting changed nothing" = "Formateatzeak ez du ezer aldatu"
-# navigator/widgets/editor/file_editor/refactoring.py:200, navigator/widgets/editor/file_editor/refactoring.py:195
+# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
 "This cannot be renamed" = "Hau ezin da berrizendatu"
-# navigator/widgets/editor/file_editor/refactoring.py:202, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
+# navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "Izen ~b~erria"
-# navigator/widgets/editor/file_editor/refactoring.py:212
+# navigator/widgets/editor/file_editor/refactoring.py:216
 "Nothing was renamed" = "Ez da ezer berrizendatu"
-# navigator/widgets/editor/file_editor/refactoring.py:248
+# navigator/widgets/editor/file_editor/refactoring.py:252
 "The language server offers nothing to do here" = "Hizkuntza-zerbitzariak ez du hemen ezer egiteko eskaintzen"
 # navigator/widgets/editor/file_editor/symbols.py:113
 "This text is not open on a language server" = "Testu hau ez dago hizkuntza-zerbitzari batean irekita"
@@ -4393,63 +4423,63 @@ flag = "ES"
 "~S~ave with encoding" = "~G~orde kodeketarekin"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "Fitxategia idazten"
-# navigator/widgets/editor/option_items.py:133
+# navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:128
+# navigator/widgets/editor/option_items.py:129
 "Img" = "Img"
-# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:132
+# navigator/widgets/editor/option_items.py:133
 "RST" = "RST"
-# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+# navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "Testua"
-# navigator/widgets/editor/option_items.py:101
-"Insert or overwrite" = "Txertatu edo gainidatzi"
-# navigator/widgets/editor/option_items.py:103
-"Indent new lines automatically" = "Koskatu lerro berriak automatikoki"
-# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
-"Wrap" = "Egok"
-# navigator/widgets/editor/option_items.py:108
-"Wrap lines at the right margin" = "Egokitu lerroak eskuineko marjinan"
-# navigator/widgets/editor/option_items.py:109
-"Brk" = "Par"
-# navigator/widgets/editor/option_items.py:109
-"Close brackets automatically" = "Itxi parentesiak automatikoki"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Hi" = "Nab"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Highlight the syntax" = "Nabarmendu sintaxia"
-# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
-"Show hidden characters" = "Erakutsi ezkutuko karaktereak"
-# navigator/widgets/editor/option_items.py:150, navigator/settings.py
-"Wrap long lines" = "Egokitu lerro luzeak"
-# navigator/widgets/editor/option_items.py:100
-"Ovr" = "Gain"
-# navigator/widgets/editor/option_items.py:100
-"Ins" = "Ins"
 # navigator/widgets/editor/option_items.py:102
+"Insert or overwrite" = "Txertatu edo gainidatzi"
+# navigator/widgets/editor/option_items.py:104
+"Indent new lines automatically" = "Koskatu lerro berriak automatikoki"
+# navigator/widgets/editor/option_items.py:109, navigator/widgets/editor/option_items.py:154
+"Wrap" = "Egok"
+# navigator/widgets/editor/option_items.py:109
+"Wrap lines at the right margin" = "Egokitu lerroak eskuineko marjinan"
+# navigator/widgets/editor/option_items.py:110
+"Brk" = "Par"
+# navigator/widgets/editor/option_items.py:110
+"Close brackets automatically" = "Itxi parentesiak automatikoki"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Hi" = "Nab"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Highlight the syntax" = "Nabarmendu sintaxia"
+# navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156
+"Show hidden characters" = "Erakutsi ezkutuko karaktereak"
+# navigator/widgets/editor/option_items.py:154, navigator/settings.py
+"Wrap long lines" = "Egokitu lerro luzeak"
+# navigator/widgets/editor/option_items.py:101
+"Ovr" = "Gain"
+# navigator/widgets/editor/option_items.py:101
+"Ins" = "Ins"
+# navigator/widgets/editor/option_items.py:103
 "Line or column blocks" = "Lerro- edo zutabe-blokeak"
-# navigator/widgets/editor/option_items.py:107
+# navigator/widgets/editor/option_items.py:108
 "Tab types tab characters" = "Tab-ek tabulazioak idazten ditu"
-# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+# navigator/widgets/editor/option_items.py:119, navigator/widgets/editor/option_items.py:159
 "File type for highlighting" = "Nabarmentzeko fitxategi-mota"
-# navigator/widgets/editor/option_items.py:149
-"View as text, hex or dump" = "Ikusi testu, hex edo dump gisa"
 # navigator/widgets/editor/option_items.py:153
+"View as text, hex or dump" = "Ikusi testu, hex edo dump gisa"
+# navigator/widgets/editor/option_items.py:157
 "Character encoding" = "Karaktere-kodeketa"
-# navigator/widgets/editor/option_items.py:159
+# navigator/widgets/editor/option_items.py:163
 "Show the markup rendered" = "Erakutsi markaketa landuta"
-# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:115
+# navigator/widgets/editor/option_items.py:116
 "Split" = "Zatit"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Hex" = "Hex"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Dump" = "Dump"
-# navigator/widgets/editor/preview_view/preview_view.py:138
+# navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Handiegia lantzeko"
 # navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "Proiektua - {name}"
@@ -4611,7 +4641,7 @@ flag = "ES"
 "Speed {n:,} file/s" = ["Abiadura {n:,} fitxategi/s", "Abiadura {n:,} fitxategi/s"]
 # navigator/widgets/file_ops/delete_progress/delete_progress.py:40
 "{done:,} of {total:,} ({percent}%)" = "{done:,}/{total:,} (%{percent})"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:804
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Gakoak"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
 "Name at least one recipient." = "Izendatu hartzaile bat gutxienez."
@@ -4753,11 +4783,11 @@ flag = "ES"
 "This is the first page" = "Hau lehen orria da"
 # navigator/widgets/help/help_window/help_window.py:139
 "No link is selected" = "Ez dago estekarik hautatuta"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~O~riginal size" = "~J~atorrizko tamaina"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "Pa~c~ked size" = "Tamaina ~k~onprimatua"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~R~atio" = "~R~atioa"
 # navigator/widgets/manager/commands.py:29
 "View" = "Ikusi"
@@ -4767,7 +4797,7 @@ flag = "ES"
 "Ren" = "Izena"
 # navigator/widgets/manager/commands.py:91
 "SymLnk" = "SymEst"
-# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:499
+# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:539
 "Attr" = "Atrib"
 # navigator/widgets/manager/commands.py:145
 "MkDir" = "MkDir"
@@ -4811,7 +4841,7 @@ flag = "ES"
 "Testing {name}" = "{name} probatzen"
 # navigator/widgets/manager/manager/archives.py:250
 "No errors found in {name}" = "Ez da errorerik aurkitu {name}(e)n"
-# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:535, navigator/widgets/manager/manager/encoding.py:786 ...
+# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:565, navigator/widgets/manager/manager/encoding.py:848 ...
 "and {n} more" = ["eta {n} gehiago", "eta {n} gehiago"]
 # navigator/widgets/manager/manager/archives.py:255
 "{n} error found in {name}:" = ["Errore {n} aurkitu da {name}(e)n:", "{n} errore aurkitu dira {name}(e)n:"]
@@ -4825,203 +4855,203 @@ flag = "ES"
 "Comparing files" = "Fitxategiak konparatzen"
 # navigator/widgets/manager/manager/compare.py:91
 "Both panels show the same directory." = "Bi panelek karpeta bera erakusten dute."
-# navigator/widgets/manager/manager/copying.py:261
+# navigator/widgets/manager/manager/copying.py:263
 "To {path}" = "Hona: {path}"
-# navigator/widgets/manager/manager/copying.py:66
+# navigator/widgets/manager/manager/copying.py:68
 "Print {n} file?" = ["Fitxategi {n} inprimatu?", "{n} fitxategi inprimatu?"]
-# navigator/widgets/manager/manager/copying.py:250
-"~C~opy here" = "~K~opiatu hemen"
-# navigator/widgets/manager/manager/copying.py:251
-"~M~ove here" = "~M~ugitu hona"
 # navigator/widgets/manager/manager/copying.py:252
-"~S~ymlink here" = "Esteka ~s~inbolikoa hemen"
+"~C~opy here" = "~K~opiatu hemen"
 # navigator/widgets/manager/manager/copying.py:253
+"~M~ove here" = "~M~ugitu hona"
+# navigator/widgets/manager/manager/copying.py:254
+"~S~ymlink here" = "Esteka ~s~inbolikoa hemen"
+# navigator/widgets/manager/manager/copying.py:255
 "~R~elative symlink here" = "Esteka sinboliko ~e~rlatiboa hemen"
-# navigator/widgets/manager/manager/copying.py:225
+# navigator/widgets/manager/manager/copying.py:227
 "Do you wish to move {n} file to the Trash?" = ["Fitxategi {n} zakarrontzira eraman nahi duzu?", "{n} fitxategi zakarrontzira eraman nahi dituzu?"]
-# navigator/widgets/manager/manager/copying.py:230
+# navigator/widgets/manager/manager/copying.py:232
 "Do you wish to delete {n} file?" = ["Fitxategi {n} ezabatu nahi duzu?", "{n} fitxategi ezabatu nahi dituzu?"]
-# navigator/widgets/manager/manager/copying.py:64
+# navigator/widgets/manager/manager/copying.py:66
 "Print file {name}?" = "{name} fitxategia inprimatu?"
-# navigator/widgets/manager/manager/copying.py:381
+# navigator/widgets/manager/manager/copying.py:404
 "Times, permissions or owner were not kept on {n} file: {path}: {reason}" = ["Orduak, baimenak edo jabea ez dira gorde fitxategi {n}(e)an: {path}: {reason}", "Orduak, baimenak edo jabea ez dira gorde {n} fitxategitan: {path}: {reason}"]
-# navigator/widgets/manager/manager/copying.py:223
+# navigator/widgets/manager/manager/copying.py:225
 "Do you wish to move {name} to the Trash?" = "{name} zakarrontzira eraman nahi duzu?"
-# navigator/widgets/manager/manager/copying.py:228
+# navigator/widgets/manager/manager/copying.py:230
 "Do you wish to delete {name}?" = "{name} ezabatu nahi duzu?"
-# navigator/widgets/manager/manager/copying.py:483, navigator/lib/appearance/palette.py
+# navigator/widgets/manager/manager/copying.py:514, navigator/lib/appearance/palette.py
 "Navigator" = "Navigator"
-# navigator/widgets/manager/manager/copying.py:584, navigator/widgets/manager/manager/copying.py:594
+# navigator/widgets/manager/manager/copying.py:622, navigator/widgets/manager/manager/copying.py:632
 "Finished" = "Amaituta"
-# navigator/widgets/manager/manager/copying.py:594, navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:632, navigator/widgets/manager/manager/copying.py:624
 "Stopped" = "Geldituta"
-# navigator/widgets/manager/manager/copying.py:516
+# navigator/widgets/manager/manager/copying.py:547
 "Waiting for an answer" = "Erantzunaren zain"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:44
 "Failed" = "Huts egin du"
-# navigator/widgets/manager/manager/copying.py:584
+# navigator/widgets/manager/manager/copying.py:622
 "Finished: {what}" = "Amaituta: {what}"
-# navigator/widgets/manager/manager/copying.py:615, navigator/widgets/manager/manager/links.py:115
+# navigator/widgets/manager/manager/copying.py:653, navigator/widgets/manager/manager/links.py:124
 "Would you like to create directory {path}?" = "{path} karpeta sortu nahi duzu?"
-# navigator/widgets/manager/manager/copying.py:621
+# navigator/widgets/manager/manager/copying.py:659
 "There is not enough room\non {drive} to copy\nfile {name}. Copy other files?" = "Ez dago leku nahikorik\n{drive}(e)n {name}\nfitxategia kopiatzeko. Beste fitxategiak kopiatu?"
-# navigator/widgets/manager/manager/copying.py:515
+# navigator/widgets/manager/manager/copying.py:546
 "Waiting for an answer: {what}" = "Erantzunaren zain: {what}"
-# navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:624
 "Stopped: {what}" = "Geldituta: {what}"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626
 "Failed: {what}" = "Huts egin du: {what}"
-# navigator/widgets/manager/manager/copying.py:551
+# navigator/widgets/manager/manager/copying.py:582
 "Abort operation?" = "Eragiketa bertan behera utzi?"
-# navigator/widgets/manager/manager/copying.py:93
+# navigator/widgets/manager/manager/copying.py:95
 "Cannot print {name}: {reason}" = "Ezin da {name} inprimatu: {reason}"
-# navigator/widgets/manager/manager/encoding.py:388
+# navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Kontrol-baturak kalkulatzen"
-# navigator/widgets/manager/manager/encoding.py:572
+# navigator/widgets/manager/manager/encoding.py:602
 "Encrypting" = "Zifratzen"
-# navigator/widgets/manager/manager/encoding.py:631
+# navigator/widgets/manager/manager/encoding.py:685
 "Decrypting" = "Deszifratzen"
-# navigator/widgets/manager/manager/encoding.py:725
+# navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Bihurtzen"
-# navigator/widgets/manager/manager/encoding.py:830
+# navigator/widgets/manager/manager/encoding.py:892
 "{n} file already exists.\nOK to overwrite it?" = ["Fitxategi {n} badago jada.\nGainidatzi?", "{n} fitxategi badaude jada.\nGainidatzi?"]
-# navigator/widgets/manager/manager/encoding.py:537
+# navigator/widgets/manager/manager/encoding.py:567
 "{n} file could not be read:" = ["Ezin izan da fitxategi {n} irakurri:", "Ezin izan dira {n} fitxategi irakurri:"]
-# navigator/widgets/manager/manager/encoding.py:812
+# navigator/widgets/manager/manager/encoding.py:874
 "{n} file converted" = ["Fitxategi {n} bihurtuta", "{n} fitxategi bihurtuta"]
-# navigator/widgets/manager/manager/encoding.py:813
+# navigator/widgets/manager/manager/encoding.py:875
 "{n} file already so" = ["Fitxategi {n} jada horrela", "{n} fitxategi jada horrela"]
-# navigator/widgets/manager/manager/encoding.py:825
+# navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Bihurtu testua"
-# navigator/widgets/manager/manager/encoding.py:848
+# navigator/widgets/manager/manager/encoding.py:910
 "wrong passphrase" = "pasaesaldi okerra"
-# navigator/widgets/manager/manager/encoding.py:850
+# navigator/widgets/manager/manager/encoding.py:912
 "no secret key for it" = "ez dago gako sekreturik horretarako"
-# navigator/widgets/manager/manager/encoding.py:60
+# navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "{name} kodetzen"
-# navigator/widgets/manager/manager/encoding.py:113
+# navigator/widgets/manager/manager/encoding.py:119
 "Decoding {name}" = "{name} deskodetzen"
-# navigator/widgets/manager/manager/encoding.py:764
+# navigator/widgets/manager/manager/encoding.py:826
 "Convert them as root?" = "Root gisa bihurtu?"
-# navigator/widgets/manager/manager/encoding.py:787
+# navigator/widgets/manager/manager/encoding.py:849
 "{n} file was refused permission:" = ["Fitxategi {n}(e)ri baimena ukatu zaio:", "{n} fitxategiri baimena ukatu zaie:"]
-# navigator/widgets/manager/manager/encoding.py:806
+# navigator/widgets/manager/manager/encoding.py:868
 "looks binary" = "bitarra dirudi"
-# navigator/widgets/manager/manager/encoding.py:807
+# navigator/widgets/manager/manager/encoding.py:869
 "not UTF-8, and no encoding was chosen to read it as" = "ez da UTF-8, eta ez da irakurtzeko kodeketarik aukeratu"
-# navigator/widgets/manager/manager/encoding.py:810
+# navigator/widgets/manager/manager/encoding.py:872
 "too large" = "handiegia"
-# navigator/widgets/manager/manager/encoding.py:816
+# navigator/widgets/manager/manager/encoding.py:878
 "{n} file left alone:" = ["Fitxategi {n} bere horretan utzita:", "{n} fitxategi bere horretan utzita:"]
-# navigator/widgets/manager/manager/encoding.py:817
+# navigator/widgets/manager/manager/encoding.py:879
 "{n} file could not be converted:" = ["Ezin izan da fitxategi {n} bihurtu:", "Ezin izan dira {n} fitxategi bihurtu:"]
-# navigator/widgets/manager/manager/encoding.py:279
+# navigator/widgets/manager/manager/encoding.py:298
 "The input file is too small to UU-Encode." = "Sarrera-fitxategia txikiegia da UU kodetzeko."
-# navigator/widgets/manager/manager/encoding.py:431
+# navigator/widgets/manager/manager/encoding.py:457
 "{n} checksum file already exists.\nOK to overwrite it?" = ["Kontrol-baturen fitxategi {n} badago jada.\nGainidatzi?", "{n} kontrol-baturen fitxategi badaude jada.\nGainidatzi?"]
-# navigator/widgets/manager/manager/encoding.py:458
+# navigator/widgets/manager/manager/encoding.py:488
 "{n} checksum file could not be written:" = ["Ezin izan da kontrol-baturen fitxategi {n} idatzi:", "Ezin izan dira {n} kontrol-baturen fitxategi idatzi:"]
-# navigator/widgets/manager/manager/encoding.py:486
+# navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Kontrol-baturak egiaztatzen"
-# navigator/widgets/manager/manager/encoding.py:589
+# navigator/widgets/manager/manager/encoding.py:621
 "Encrypt them as root?" = "Root gisa zifratu?"
-# navigator/widgets/manager/manager/encoding.py:600
+# navigator/widgets/manager/manager/encoding.py:640
 "{n} file could not be encrypted:" = ["Ezin izan da fitxategi {n} zifratu:", "Ezin izan dira {n} fitxategi zifratu:"]
-# navigator/widgets/manager/manager/encoding.py:660
+# navigator/widgets/manager/manager/encoding.py:716
 "Decrypt them as root?" = "Root gisa deszifratu?"
-# navigator/widgets/manager/manager/encoding.py:664
+# navigator/widgets/manager/manager/encoding.py:720
 "The passphrase is wrong. Type it again:" = "Pasaesaldia okerra da. Idatzi berriro:"
-# navigator/widgets/manager/manager/encoding.py:666
+# navigator/widgets/manager/manager/encoding.py:722
 "{n} file needs a passphrase:" = ["Fitxategi {n}(e)k pasaesaldi bat behar du:", "{n} fitxategik pasaesaldi bat behar dute:"]
-# navigator/widgets/manager/manager/encoding.py:693
+# navigator/widgets/manager/manager/encoding.py:750
 "{n} file could not be decrypted:" = ["Ezin izan da fitxategi {n} deszifratu:", "Ezin izan dira {n} fitxategi deszifratu:"]
-# navigator/widgets/manager/manager/encoding.py:352
+# navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "{name} zatitzen"
-# navigator/widgets/manager/manager/encoding.py:442
+# navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Root gisa idatzi beren kontrol-baturen fitxategiak?"
-# navigator/widgets/manager/manager/encoding.py:667
+# navigator/widgets/manager/manager/encoding.py:723
 "Passphrase" = "Pasaesaldia"
-# navigator/widgets/manager/manager/encoding.py:808
+# navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "kodeketak ezin du karaktere bat idatzi {place}(e)n"
-# navigator/widgets/manager/manager/encoding.py:337
+# navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "{name} batzen"
-# navigator/widgets/manager/manager/encoding.py:639, navigator/widgets/manager/manager/manager.py:527
+# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
 "No encrypted file is tagged or at the cursor" = "Ez dago fitxategi zifraturik markatuta edo kurtsorean"
-# navigator/widgets/manager/manager/erasing.py:113
-"OK to move {n} file to the Trash?" = ["Fitxategi {n} zakarrontzira eraman?", "{n} fitxategi zakarrontzira eraman?"]
 # navigator/widgets/manager/manager/erasing.py:115
+"OK to move {n} file to the Trash?" = ["Fitxategi {n} zakarrontzira eraman?", "{n} fitxategi zakarrontzira eraman?"]
+# navigator/widgets/manager/manager/erasing.py:117
 "OK to delete {n} file?" = ["Fitxategi {n} ezabatu?", "{n} fitxategi ezabatu?"]
-# navigator/widgets/manager/manager/helpers.py:97
+# navigator/widgets/manager/manager/helpers.py:115
 "Copy {n} file to {target}" = ["Kopiatu fitxategi {n} {target}(e)ra", "Kopiatu {n} fitxategi {target}(e)ra"]
-# navigator/widgets/manager/manager/helpers.py:238
+# navigator/widgets/manager/manager/helpers.py:256
 "Only on the local disk" = "Disko lokalean soilik"
 # navigator/widgets/manager/manager/helpers.py:38
 "T~y~pe" = "~M~ota"
-# navigator/widgets/manager/manager/helpers.py:94
+# navigator/widgets/manager/manager/helpers.py:112
 "Erase {n} file" = ["Ezabatu fitxategi {n}", "Ezabatu {n} fitxategi"]
-# navigator/widgets/manager/manager/helpers.py:96
+# navigator/widgets/manager/manager/helpers.py:114
 "Move {n} file to {target}" = ["Mugitu fitxategi {n} {target}(e)ra", "Mugitu {n} fitxategi {target}(e)ra"]
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
 "Simple" = "Sinplea"
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29
 "Detailed" = "Xehatua"
-# navigator/widgets/manager/manager/helpers.py:237
+# navigator/widgets/manager/manager/helpers.py:255
 "Not as root: the command runs as you" = "Ez root gisa: komandoa zu bezala exekutatzen da"
-# navigator/widgets/manager/manager/helpers.py:274
+# navigator/widgets/manager/manager/helpers.py:292
 "~L~ink" = "~E~steka"
-# navigator/widgets/manager/manager/helpers.py:320
+# navigator/widgets/manager/manager/helpers.py:347
 "Needs the desktop's gio or KDE's kioclient command" = "Mahaigaineko gio edo KDEren kioclient komandoa behar du"
-# navigator/widgets/manager/manager/helpers.py:138
+# navigator/widgets/manager/manager/helpers.py:156
 "Hidden files are not shown" = "Fitxategi ezkutuak ez dira erakusten"
-# navigator/widgets/manager/manager/helpers.py:140
+# navigator/widgets/manager/manager/helpers.py:158
 "The directories below are shown the same way" = "Azpiko karpetak modu berean erakusten dira"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~R~emove this folder" = "~K~endu karpeta hau"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~A~dd this folder" = "~G~ehitu karpeta hau"
-# navigator/widgets/manager/manager/helpers.py:91
+# navigator/widgets/manager/manager/helpers.py:109
 "Copy {name} to {target}" = "Kopiatu {name} {target}(e)ra"
-# navigator/widgets/manager/manager/helpers.py:117
+# navigator/widgets/manager/manager/helpers.py:135
 "Erasing the file" = "Fitxategia ezabatzen"
-# navigator/widgets/manager/manager/helpers.py:118
+# navigator/widgets/manager/manager/helpers.py:136
 "Erasing the directory" = "Karpeta ezabatzen"
-# navigator/widgets/manager/manager/helpers.py:119
+# navigator/widgets/manager/manager/helpers.py:137
 "Moving to the Trash" = "Zakarrontzira eramaten"
-# navigator/widgets/manager/manager/helpers.py:120
+# navigator/widgets/manager/manager/helpers.py:138
 "Changing attributes of" = "Atributuak aldatzen:"
-# navigator/widgets/manager/manager/helpers.py:134
+# navigator/widgets/manager/manager/helpers.py:152
 "View mode: {mode}" = "Ikuspegi-modua: {mode}"
-# navigator/widgets/manager/manager/helpers.py:186
+# navigator/widgets/manager/manager/helpers.py:204
 "Mounted now, not a bookmark" = "Orain muntatuta, ez laster-marka"
-# navigator/widgets/manager/manager/helpers.py:188
+# navigator/widgets/manager/manager/helpers.py:206
 "Not there now" = "Orain ez dago han"
-# navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/manager/manager/helpers.py:308
 "Not connected" = "Konektatu gabe"
-# navigator/widgets/manager/manager/helpers.py:88
+# navigator/widgets/manager/manager/helpers.py:106
 "Erase {name}" = "Ezabatu {name}"
-# navigator/widgets/manager/manager/helpers.py:90
+# navigator/widgets/manager/manager/helpers.py:108
 "Move {name} to {target}" = "Mugitu {name} {target}(e)ra"
-# navigator/widgets/manager/manager/helpers.py:131
+# navigator/widgets/manager/manager/helpers.py:149
 "Sorted by {mode}, reversed" = "Ordenatuta: {mode}, alderantziz"
-# navigator/widgets/manager/manager/helpers.py:132
+# navigator/widgets/manager/manager/helpers.py:150
 "Sorted by {mode}" = "Ordenatuta: {mode}"
-# navigator/widgets/manager/manager/helpers.py:136, navigator/widgets/manager/panel/modes.py:222
+# navigator/widgets/manager/manager/helpers.py:154, navigator/widgets/manager/panel/modes.py:223
 "Only files matching {mask} are shown" = "{mask}(r)ekin bat datozen fitxategiak soilik erakusten dira"
-# navigator/widgets/manager/manager/helpers.py:325
+# navigator/widgets/manager/manager/helpers.py:352
 "~E~dit links..." = "~E~ditatu estekak..."
-# navigator/widgets/manager/manager/helpers.py:311
+# navigator/widgets/manager/manager/helpers.py:329, navigator/widgets/manager/manager/helpers.py:338
 "Install {extra}" = "Instalatu {extra}"
-# navigator/widgets/manager/manager/links.py:190
+# navigator/widgets/manager/manager/links.py:201
 "Find hard links" = "Bilatu esteka gogorrak"
-# navigator/widgets/manager/manager/links.py:321
+# navigator/widgets/manager/manager/links.py:332
 "{n} link was left as it was:" = ["Esteka {n} zegoen bezala utzi da:", "{n} esteka zeuden bezala utzi dira:"]
-# navigator/widgets/manager/manager/links.py:203, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
+# navigator/widgets/manager/manager/links.py:214, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
 "Cancel search?" = "Bilaketa bertan behera utzi?"
-# navigator/widgets/manager/manager/links.py:216, navigator/widgets/manager/manager/links.py:222
+# navigator/widgets/manager/manager/links.py:227, navigator/widgets/manager/manager/links.py:233
 "Links: {name}" = "Estekak: {name}"
-# navigator/widgets/manager/manager/links.py:221
+# navigator/widgets/manager/manager/links.py:232
 "{found} of {count} names found" = "{count} izenetatik {found} aurkitu dira"
-# navigator/widgets/manager/manager/links.py:307
+# navigator/widgets/manager/manager/links.py:318
 "a link on the way would lead elsewhere" = "bideko esteka batek beste nonbait eramango luke"
 # navigator/widgets/manager/manager/listings.py:113
 "Panelize" = "Panelera"
@@ -5055,7 +5085,7 @@ flag = "ES"
 "Only in a file panel, not beside it" = "Fitxategi-panel batean soilik, ez bere ondoan"
 # navigator/widgets/manager/manager/manager.py:484
 "No files are tagged, and the cursor is on none" = "Ez dago fitxategirik markatuta, eta kurtsorea ez dago batean ere"
-# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:398
+# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:416
 "The command line holds text: the key edits it" = "Komando-lerroak testua du: teklak hura editatzen du"
 # navigator/widgets/manager/manager/manager.py:486
 "This drive cannot be written to" = "Unitate honetan ezin da idatzi"
@@ -5081,7 +5111,7 @@ flag = "ES"
 "fzf is not installed, or the shell is not bash or zsh" = "fzf ez dago instalatuta, edo shell-a ez da bash edo zsh"
 # navigator/widgets/manager/manager/manager.py:513, navigator/widgets/manager/manager/manager.py:713, navigator/widgets/manager/manager/manager.py:740
 "The cursor is not on a file" = "Kurtsorea ez dago fitxategi batean"
-# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:381
+# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:399
 "Neither GIO nor KIO is installed" = "Ez GIO ez KIO ez daude instalatuta"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Ez dago mahaigain grafikorik irekitzeko"
@@ -5117,7 +5147,7 @@ flag = "ES"
 "The file clipboard is empty" = "Fitxategi-arbela hutsik dago"
 # navigator/widgets/manager/manager/manager.py:669
 "File Manager Setup's Del erases is off" = "Fitxategi-kudeatzailearen DEL-ek ezabatzen du desaktibatuta dago"
-# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:339
+# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:349
 "The cursor is on no file" = "Kurtsorea ez dago fitxategi batean"
 # navigator/widgets/manager/manager/manager.py:688
 "Not inside an archive" = "Ez artxibo baten barruan"
@@ -5139,15 +5169,15 @@ flag = "ES"
 "Remembered directories" = "Gogoratutako karpetak"
 # navigator/widgets/manager/manager/navigation.py:220
 "~C~lose tree" = "~I~txi zuhaitza"
-# navigator/widgets/manager/manager/navigation.py:354
+# navigator/widgets/manager/manager/navigation.py:362
 "Bookmarks" = "Laster-markak"
 # navigator/widgets/manager/manager/navigation.py:131
 "Store this directory\nas bookmark {slot}?" = "Gorde karpeta hau\n{slot}. laster-marka gisa?"
-# navigator/widgets/manager/manager/navigation.py:339
+# navigator/widgets/manager/manager/navigation.py:340
 "A place inside an archive cannot be bookmarked" = "Artxibo baten barruko leku bat ezin da laster-markatu"
 # navigator/widgets/manager/manager/navigation.py:178
 "and below" = "eta azpikoak"
-# navigator/widgets/manager/manager/navigation.py:357
+# navigator/widgets/manager/manager/navigation.py:365
 "Label" = "Etiketa"
 # navigator/widgets/manager/manager/navigation.py:186
 "Forget" = "Ahaztu"
@@ -5157,41 +5187,41 @@ flag = "ES"
 "No directory has settings of its own" = "Ez dago ezarpen propioak dituen karpetarik"
 # navigator/widgets/manager/manager/navigation.py:77
 "Directory {place} is not there" = "{place} karpeta ez dago han"
-# navigator/widgets/manager/manager/opening.py:448
+# navigator/widgets/manager/manager/opening.py:469
 "~I~nternal editor" = "~B~arneko editorea"
-# navigator/widgets/manager/manager/opening.py:543, navigator/widgets/manager/manager/opening.py:592
+# navigator/widgets/manager/manager/opening.py:564, navigator/widgets/manager/manager/opening.py:613
 "No such directory" = "Ez dago karpeta hori"
-# navigator/widgets/manager/manager/opening.py:606
+# navigator/widgets/manager/manager/opening.py:627
 "$EDITOR edits a file on another drive only once it is there" = "$EDITOR-ek beste unitate bateko fitxategi bat hemen dagoenean soilik editatzen du"
-# navigator/widgets/manager/manager/opening.py:450
+# navigator/widgets/manager/manager/opening.py:471
 "Choose editor" = "Aukeratu editorea"
-# navigator/widgets/manager/manager/opening.py:74
+# navigator/widgets/manager/manager/opening.py:76
 "Reading file attributes" = "Fitxategi-atributuak irakurtzen"
-# navigator/widgets/manager/manager/opening.py:349, navigator/widgets/manager/manager/opening.py:279, navigator/widgets/manager/manager/opening.py:297 ...
+# navigator/widgets/manager/manager/opening.py:370, navigator/widgets/manager/manager/opening.py:300, navigator/widgets/manager/manager/opening.py:318 ...
 "Cannot view file" = "Ezin da fitxategia ikusi"
-# navigator/widgets/manager/manager/opening.py:298, navigator/widgets/manager/manager/opening.py:273, navigator/widgets/manager/manager/opening.py:312
+# navigator/widgets/manager/manager/opening.py:319, navigator/widgets/manager/manager/opening.py:294, navigator/widgets/manager/manager/opening.py:333
 "{name}: not a dBase or SQLite file" = "{name}: ez da dBase edo SQLite fitxategia"
 # navigator/widgets/manager/manager/panel_options.py:97
 "Branch: {path}" = "Adarra: {path}"
-# navigator/widgets/manager/manager/renaming.py:248
+# navigator/widgets/manager/manager/renaming.py:269, navigator/widgets/manager/manager/renaming.py:240, navigator/widgets/manager/manager/renaming.py:104
 "Rename" = "Izendatu"
-# navigator/widgets/manager/manager/renaming.py:100
+# navigator/widgets/manager/manager/renaming.py:112
 "a name cannot hold a /" = "izen batek ezin du / izan"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "Arrastatu panelen tamaina aldatzeko"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "Fitxategi-kudeatzailea {left},{right}"
-# navigator/widgets/manager/manager/undo_trash.py:300
+# navigator/widgets/manager/manager/undo_trash.py:348
 "Do you wish to empty the Trash?\n{n} item will be erased for good." = ["Zakarrontzia hustu nahi duzu?\nElementu {n} betiko ezabatuko da.", "Zakarrontzia hustu nahi duzu?\n{n} elementu betiko ezabatuko dira."]
-# navigator/widgets/manager/manager/undo_trash.py:133
+# navigator/widgets/manager/manager/undo_trash.py:161
 "{n} entry changed since the copy, kept:" = ["Sarrera {n} aldatu da kopiaz geroztik, mantenduta:", "{n} sarrera aldatu dira kopiaz geroztik, mantenduta:"]
-# navigator/widgets/manager/manager/undo_trash.py:217
+# navigator/widgets/manager/manager/undo_trash.py:250
 "{name} is not empty any more" = "{name} ez dago hutsik jada"
-# navigator/widgets/manager/manager/undo_trash.py:219
+# navigator/widgets/manager/manager/undo_trash.py:252
 "Cannot remove directory {name}: {error}" = "Ezin da {name} karpeta kendu: {error}"
-# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:651
+# navigator/widgets/manager/manager/undo_trash.py:346, navigator/widgets/manager/manager/undo_trash.py:350, navigator/widgets/shell/commands.py:651
 "Empty Trash" = "Hustu zakarrontzia"
-# navigator/widgets/manager/manager/undo_trash.py:298
+# navigator/widgets/manager/manager/undo_trash.py:346
 "The Trash is empty" = "Zakarrontzia hutsik dago"
 # navigator/widgets/manager/panel/drag.py:80
 "{n} selected file" = ["Hautatutako fitxategi {n}", "Hautatutako {n} fitxategi"]
@@ -5201,7 +5231,7 @@ flag = "ES"
 "No files selected" = "Ez dago fitxategirik hautatuta"
 # navigator/widgets/manager/panel/info_lines.py:59
 "~{n:,}({packed:,})~ byte" = ["~{n:,}({packed:,})~ byte", "~{n:,}({packed:,})~ byte"]
-# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1173
+# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1211
 "~{n:,}~ free byte on ~{mount}" = ["~{n:,}~ byte libre ~{mount}-en", "~{n:,}~ byte libre ~{mount}-en"]
 # navigator/widgets/manager/panel/info_lines.py:137
 "~Packed:~ {packed} ~Ratio:~ {ratio}" = "~Konprim.:~ {packed} ~Ratioa:~ {ratio}"
@@ -5211,37 +5241,37 @@ flag = "ES"
 "an unknown place" = "leku ezezagun bat"
 # navigator/widgets/manager/panel/info_lines.py:157, navigator/widgets/manager/panel/info_lines.py:226
 "From {path}, deleted {when}" = "Hemendik: {path}, ezabatua {when}"
-# navigator/widgets/manager/panel/modes.py:213
+# navigator/widgets/manager/panel/modes.py:214
 "A read-only file system: nothing here can be changed" = "Irakurtzeko soilik den fitxategi-sistema: hemen ezin da ezer aldatu"
-# navigator/widgets/manager/panel/modes.py:284
-"The file's name" = "Fitxategiaren izena"
-# navigator/widgets/manager/panel/modes.py:285
-"The file's size" = "Fitxategiaren tamaina"
-# navigator/widgets/manager/panel/modes.py:286
-"The size packed in the archive" = "Artxiboan konprimatutako tamaina"
-# navigator/widgets/manager/panel/modes.py:287
-"The packed size as a percentage of the original" = "Tamaina konprimatua jatorrizkoaren ehuneko gisa"
 # navigator/widgets/manager/panel/modes.py:288
-"Permissions: the owner's, the group's and others'" = "Baimenak: jabearenak, taldearenak eta besteenak"
+"The file's name" = "Fitxategiaren izena"
 # navigator/widgets/manager/panel/modes.py:289
-"How many names the file has: its hard links" = "Fitxategiak zenbat izen dituen: bere esteka gogorrak"
+"The file's size" = "Fitxategiaren tamaina"
 # navigator/widgets/manager/panel/modes.py:290
-"The owner and group" = "Jabea eta taldea"
+"The size packed in the archive" = "Artxiboan konprimatutako tamaina"
 # navigator/widgets/manager/panel/modes.py:291
+"The packed size as a percentage of the original" = "Tamaina konprimatua jatorrizkoaren ehuneko gisa"
+# navigator/widgets/manager/panel/modes.py:292
+"Permissions: the owner's, the group's and others'" = "Baimenak: jabearenak, taldearenak eta besteenak"
+# navigator/widgets/manager/panel/modes.py:293
+"How many names the file has: its hard links" = "Fitxategiak zenbat izen dituen: bere esteka gogorrak"
+# navigator/widgets/manager/panel/modes.py:294
+"The owner and group" = "Jabea eta taldea"
+# navigator/widgets/manager/panel/modes.py:295
 "When the file was last modified" = "Fitxategia azken aldiz noiz aldatu zen"
-# navigator/widgets/manager/panel/modes.py:216
+# navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "Karpeta honek bere ordena, ikuspegia eta fitxategi-maskara gordetzen ditu"
-# navigator/widgets/manager/panel/modes.py:233
+# navigator/widgets/manager/panel/modes.py:234
 "{n} commit ahead of its upstream" = ["Commit {n} aurrerago bere upstream-a baino", "{n} commit aurrerago bere upstream-a baino"]
-# navigator/widgets/manager/panel/modes.py:235
+# navigator/widgets/manager/panel/modes.py:236
 "{n} commit behind its upstream" = ["Commit {n} atzerago bere upstream-a baino", "{n} commit atzerago bere upstream-a baino"]
-# navigator/widgets/manager/panel/modes.py:174
+# navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "Klik batek {order}(r)en arabera ordenatzen du"
-# navigator/widgets/manager/panel/modes.py:218
+# navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "{path} eta azpikoentzat gogoratutako ezarpenekin erakutsia"
-# navigator/widgets/manager/panel/modes.py:229
+# navigator/widgets/manager/panel/modes.py:230
 "Git work tree, HEAD detached at {commit}" = "Git lan-zuhaitza, HEAD {commit}(e)n askatuta"
-# navigator/widgets/manager/panel/modes.py:231
+# navigator/widgets/manager/panel/modes.py:232
 "Git work tree, on {branch}" = "Git lan-zuhaitza, {branch} adarrean"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "Itsatsi ~a~rbeletik"
@@ -5289,21 +5319,21 @@ flag = "ES"
 "View mode: simple, detailed or list" = "Ikuspegi-modua: sinplea, xehatua edo zerrenda"
 # navigator/widgets/manager/panel/option_items.py:57
 "Sort order" = "Ordena"
-# navigator/widgets/manager/panel/painting.py:192
+# navigator/widgets/manager/panel/painting.py:215
 "R/O" = "I/S"
-# navigator/widgets/manager/panel/painting.py:466
+# navigator/widgets/manager/panel/painting.py:503
 "Reading directory..." = "Karpeta irakurtzen..."
-# navigator/widgets/manager/panel/painting.py:497, navigator/lib/drives/base.py
+# navigator/widgets/manager/panel/painting.py:537, navigator/lib/drives/base.py
 "Packed" = "Konpr."
-# navigator/widgets/manager/panel/painting.py:498
+# navigator/widgets/manager/panel/painting.py:538
 "%" = "%"
-# navigator/widgets/manager/panel/panel.py:1154
+# navigator/widgets/manager/panel/panel.py:1192
 "Clipboard: ~{n}~ file to move" = ["Arbela: mugitzeko ~{n}~ fitxategi", "Arbela: mugitzeko ~{n}~ fitxategi"]
-# navigator/widgets/manager/panel/panel.py:1156
+# navigator/widgets/manager/panel/panel.py:1194
 "Clipboard: ~{n}~ file to copy" = ["Arbela: kopiatzeko ~{n}~ fitxategi", "Arbela: kopiatzeko ~{n}~ fitxategi"]
-# navigator/widgets/manager/panel/panel.py:1164
+# navigator/widgets/manager/panel/panel.py:1202
 "Total: ~{n:,}~ file with {total}" = ["Guztira: ~{n:,}~ fitxategi, {total}", "Guztira: ~{n:,}~ fitxategi, {total}"]
-# navigator/widgets/manager/panel/panel.py:1175
+# navigator/widgets/manager/panel/panel.py:1213
 "~{size}~ free on ~{mount}" = "~{size}~ libre ~{mount}-en"
 # navigator/widgets/manager/panel/quick_search.py:106
 "Search:" = "Bilatu:"
@@ -5441,6 +5471,38 @@ flag = "ES"
 "Cannot make {path}: {error}" = "Ezin da {path} sortu: {error}"
 # navigator/widgets/setup/key_bindings_dialog/key_bindings_dialog.py:160
 "{key} is the global key for {command}, which is\nlooked at first. Bind it here anyway?" = "{key} {command}(r)en tekla globala da, eta\nhori begiratzen da lehenik. Lotu hemen hala ere?"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:59, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:75
+"No plugins" = "Ez dago osagarririk"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:76
+"No release of it is for this Navigator, Python or machine." = "Ez dago bertsiorik Navigator, Python edo makina honetarako."
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:52
+"(installed: {version})" = "(instalatuta: {version})"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:34
+"Removed after a restart" = "Berrabiaraztean kendu"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:36
+"Off after a restart" = "Berrabiaraztean itzali"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:38
+"On after a restart" = "Berrabiaraztean piztu"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:46
+"Not for this Navigator" = "Ez Navigator honetarako"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:169
+"{source} comes from no plugin index, and a plugin runs with your rights. Install it?" = "{source} ez dator inongo osagarri-indizetik, eta osagarri bat zure eskubideekin exekutatzen da. Instalatu?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:77
+"Changes take effect when Navigator restarts." = "Aldaketek Navigator berrabiaraztean izango dute eragina."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:40
+"{version} after a restart" = "{version} berrabiaraztean"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:183
+"Reading the plugin index" = "Osagarrien indizea irakurtzen"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:162, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:170
+"Install plugin" = "Instalatu osagarria"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:163
+"~W~heel, zip or https:// address" = "~W~heel, zip edo https:// helbidea"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:198
+"Installing {name}" = "{name} instalatzen"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:149
+"Also remove its settings, tables and files?" = "Haren ezarpenak, taulak eta fitxategiak ere kendu?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:145
+"Remove {name}?" = "{name} kendu?"
 # navigator/widgets/setup/savers_page/savers_page.py:33
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Pantaila atseden hartzean txandaka aritzen diren babesleak; Kendu-k kurtsorekoa ateratzen du"
 # navigator/widgets/setup/savers_page/savers_page.py:34
@@ -5497,7 +5559,7 @@ flag = "ES"
 "Open project" = "Ireki proiektua"
 # navigator/widgets/shell/commands.py:168
 "Open recent project" = "Ireki azken proiektua"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:477, navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
 "Projects" = "Proiektuak"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Muntatu"
@@ -5549,65 +5611,65 @@ flag = "ES"
 "Screen Rest" = "Atsedena"
 # navigator/widgets/shell/commands.py:784
 "System Setup" = "Sistema"
-# navigator/widgets/shell/commands.py:825
+# navigator/widgets/shell/commands.py:833
 "File Manager Setup" = "Fitxategi-kudeatzailearen ezarpenak"
-# navigator/widgets/shell/commands.py:831
+# navigator/widgets/shell/commands.py:839
 "Information Panel" = "Informazio-panela"
-# navigator/widgets/shell/commands.py:837
+# navigator/widgets/shell/commands.py:845
 "Column Defaults" = "Zutabe lehenetsiak"
-# navigator/widgets/shell/commands.py:843
+# navigator/widgets/shell/commands.py:851
 "Highlight Groups" = "Nabarmentze-taldeak"
-# navigator/widgets/shell/commands.py:849
+# navigator/widgets/shell/commands.py:857
 "Quick Run File" = "AbioAzk"
-# navigator/widgets/shell/commands.py:855
+# navigator/widgets/shell/commands.py:863
 "Extension File" = "Luzapenak"
-# navigator/widgets/shell/commands.py:861
-"Highlight File" = "Nabarm."
 # navigator/widgets/shell/commands.py:869
-"Language Servers File" = "Hizkuntza-zerbitzarien fitxategia"
+"Highlight File" = "Nabarm."
 # navigator/widgets/shell/commands.py:877
+"Language Servers File" = "Hizkuntza-zerbitzarien fitxategia"
+# navigator/widgets/shell/commands.py:885
 "Macro File" = "Makro-fitxategia"
-# navigator/widgets/shell/commands.py:883
+# navigator/widgets/shell/commands.py:891
 "Viewers" = "Ikustaileak"
-# navigator/widgets/shell/commands.py:889
+# navigator/widgets/shell/commands.py:897
 "Editors" = "Editoreak"
-# navigator/widgets/shell/commands.py:907
+# navigator/widgets/shell/commands.py:915
 "Panel Defaults" = "Panel berriak"
-# navigator/widgets/shell/commands.py:917
+# navigator/widgets/shell/commands.py:925
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:929
-"Term" = "Term"
 # navigator/widgets/shell/commands.py:937
+"Term" = "Term"
+# navigator/widgets/shell/commands.py:945
 "Docker shell" = "Docker shell-a"
-# navigator/widgets/shell/commands.py:944
-"Podman shell" = "Podman shell-a"
 # navigator/widgets/shell/commands.py:952
+"Podman shell" = "Podman shell-a"
+# navigator/widgets/shell/commands.py:960
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:961
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:968
-"Podman" = "Podman"
-# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
-"Android" = "Android"
 # navigator/widgets/shell/commands.py:987
+"Docker" = "Docker"
+# navigator/widgets/shell/commands.py:994
+"Podman" = "Podman"
+# navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
+"Android" = "Android"
+# navigator/widgets/shell/commands.py:1013
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:996
+# navigator/widgets/shell/commands.py:1022
 "Discon" = "Deskon"
-# navigator/widgets/shell/commands.py:1005
+# navigator/widgets/shell/commands.py:1031
 "Unroot" = "Rootgabe"
-# navigator/widgets/shell/commands.py:1014
+# navigator/widgets/shell/commands.py:1040
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1029
+# navigator/widgets/shell/commands.py:1055
 "Comms" = "Komun"
-# navigator/widgets/shell/commands.py:1037
+# navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1046
+# navigator/widgets/shell/commands.py:1072
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1058
+# navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1066
+# navigator/widgets/shell/commands.py:1092
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1077
+# navigator/widgets/shell/commands.py:1103
 "Backgr" = "Atzeko"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Root shell-a: komandoak root gisa exekutatzen dira root sarbidea itxi arte"
@@ -5695,7 +5757,7 @@ flag = "ES"
 "It closes after {n} idle minute" = ["Minutu {n} geldirik egon ondoren ixten da", "{n} minutu geldirik egon ondoren ixten da"]
 # navigator/widgets/shell/root_mark.py:60
 "Click, or {menu}, to close it now" = "Egin klik, edo {menu}, orain ixteko"
-# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:544
+# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "Itxi ~r~oot sarbidea"
 # navigator/widgets/shell/service_list/service_list.py:46
 "Unit" = "Unitatea"
@@ -5775,111 +5837,109 @@ flag = "ES"
 "Not a palette:\n{error}" = "Ez da paleta bat:\n{error}"
 # navigator/widgets/shell/shell/console_keys.py:75
 "Use arrows to move area\nUse Shift-Arrows to change area size\n\nAfter selecting press Enter to place\narea image into the clipboard" = "Erabili geziak eremua mugitzeko\nErabili Shift-Geziak eremuaren tamaina aldatzeko\n\nHautatu ondoren sakatu Enter\neremuaren irudia arbelean jartzeko"
-# navigator/widgets/shell/shell/links.py:471, navigator/widgets/shell/shell/links.py:464
+# navigator/widgets/shell/shell/links.py:485, navigator/widgets/shell/shell/links.py:478
 "Disconnect" = "Deskonektatu"
-# navigator/widgets/shell/shell/links.py:545
+# navigator/widgets/shell/shell/links.py:559
 "End root access now; the console goes back to your own shell" = "Amaitu root sarbidea orain; kontsola zure shell-era itzultzen da"
-# navigator/widgets/shell/shell/links.py:227, navigator/widgets/shell/shell/links.py:509
-"{protocol} link" = "{protocol} esteka"
-# navigator/widgets/shell/shell/links.py:462
+# navigator/widgets/shell/shell/links.py:476
 "Close the {protocol} connection to {host}?" = "Itxi {host}(e)rako {protocol} konexioa?"
-# navigator/widgets/shell/shell/links.py:504
+# navigator/widgets/shell/shell/links.py:518
 "Remote drive {name} is not accessible: {reason}" = "{name} urruneko unitatea ez dago eskuragarri: {reason}"
-# navigator/widgets/shell/shell/links.py:260
+# navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Pasahitza ez da gako-sortan gorde: {reason}"
-# navigator/widgets/shell/shell/links.py:281
+# navigator/widgets/shell/shell/links.py:295
 "Wrong password for rclone's configuration. Try again:" = "rclone-ren konfigurazioaren pasahitz okerra. Saiatu berriro:"
-# navigator/widgets/shell/shell/links.py:282
+# navigator/widgets/shell/shell/links.py:296
 "Password for rclone's configuration:" = "rclone-ren konfigurazioaren pasahitza:"
-# navigator/widgets/shell/shell/links.py:293
+# navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "{key}(r)en pasaesaldi okerra. Saiatu berriro:"
-# navigator/widgets/shell/shell/links.py:294
+# navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "{key}(r)en pasaesaldia:"
-# navigator/widgets/shell/shell/links.py:276
+# navigator/widgets/shell/shell/links.py:290
 "Wrong secret key for {who}. Try again:" = "{who}(r)en gako sekretu okerra. Saiatu berriro:"
-# navigator/widgets/shell/shell/links.py:277
+# navigator/widgets/shell/shell/links.py:291
 "Secret key for {who}:" = "{who}(r)en gako sekretua:"
-# navigator/widgets/shell/shell/links.py:252
+# navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "{host}(e)ra konektatzen {protocol} bidez"
-# navigator/widgets/shell/shell/links.py:284
+# navigator/widgets/shell/shell/links.py:298
 "Wrong {protocol} password for {who}. Try again:" = "{who}(r)en {protocol} pasahitz okerra. Saiatu berriro:"
-# navigator/widgets/shell/shell/links.py:285
+# navigator/widgets/shell/shell/links.py:299
 "{protocol} password for {who}:" = "{who}(r)en {protocol} pasahitza:"
-# navigator/widgets/shell/shell/links.py:577
+# navigator/widgets/shell/shell/links.py:591
 "The console could not be made root's: {reason}" = "Kontsola ezin izan da root-en bihurtu: {reason}"
 # navigator/widgets/shell/shell/running.py:237
 "Elapsed time: {time}" = "Igarotako denbora: {time}"
 # navigator/widgets/shell/shell/running.py:197
 "No file manager is open to panelize into" = "Ez dago fitxategi-kudeatzailerik irekita panelera eramateko"
-# navigator/widgets/shell/shell/shell.py:309
+# navigator/widgets/shell/shell/shell.py:319
 "Interface Setup hides the command line" = "Interfazearen ezarpenek komando-lerroa ezkutatzen dute"
-# navigator/widgets/shell/shell/shell.py:310
+# navigator/widgets/shell/shell/shell.py:320
 "No file panels are open" = "Ez dago fitxategi-panelik irekita"
-# navigator/widgets/shell/shell/shell.py:348
+# navigator/widgets/shell/shell/shell.py:358
 "No connection is open" = "Ez dago konexiorik irekita"
-# navigator/widgets/shell/shell/shell.py:363
+# navigator/widgets/shell/shell/shell.py:381
 "No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "Ez dago root-erako biderik: Sistemaren Root sarbidea Inoiz ez eskaini da, edo ez dago sudo edo pkexec-ik"
-# navigator/widgets/shell/shell/shell.py:413
+# navigator/widgets/shell/shell/shell.py:431
 "A command is still running" = "Komando bat exekutatzen ari da oraindik"
-# navigator/widgets/shell/shell/shell.py:308
+# navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Editore batek soilik ditu ikuspegiak"
-# navigator/widgets/shell/shell/shell.py:314
+# navigator/widgets/shell/shell/shell.py:324
 "There is no /proc to read processes from" = "Ez dago /proc-ik prozesuak irakurtzeko"
-# navigator/widgets/shell/shell/shell.py:322
+# navigator/widgets/shell/shell/shell.py:332
 "There is no /proc/stat to read the processors from" = "Ez dago /proc/stat-ik prozesadoreak irakurtzeko"
-# navigator/widgets/shell/shell/shell.py:357
+# navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Ez dago root sarbiderik irekita"
-# navigator/widgets/shell/shell/shell.py:362
+# navigator/widgets/shell/shell/shell.py:380
 "Navigator runs as root already" = "Navigator root gisa exekutatzen ari da jada"
-# navigator/widgets/shell/shell/shell.py:367
+# navigator/widgets/shell/shell/shell.py:385
 "Nothing is running in the background" = "Ez dago ezer atzeko planoan exekutatzen"
-# navigator/widgets/shell/shell/shell.py:387
+# navigator/widgets/shell/shell/shell.py:405
 "Only in a file panel or the console" = "Fitxategi-panel batean edo kontsolan soilik"
-# navigator/widgets/shell/shell/shell.py:395
+# navigator/widgets/shell/shell/shell.py:413
 "File Manager Setup's Space toggles is off" = "Fitxategi-kudeatzailearen SPACE-k hautapena aldatzen du desaktibatuta dago"
-# navigator/widgets/shell/shell/shell.py:408
+# navigator/widgets/shell/shell/shell.py:426
 "The command line is empty" = "Komando-lerroa hutsik dago"
-# navigator/widgets/shell/shell/shell.py:412
+# navigator/widgets/shell/shell/shell.py:430
 "File Manager Setup's Use arrows is off" = "Fitxategi-kudeatzailearen Erabili ←/→ teklak desaktibatuta dago"
-# navigator/widgets/shell/shell/shell.py:354
+# navigator/widgets/shell/shell/shell.py:372
 "The {command} command is not installed" = "{command} komandoa ez dago instalatuta"
-# navigator/widgets/shell/shell/shell.py:419
+# navigator/widgets/shell/shell/shell.py:437
 "The shell cannot complete" = "Shell-ak ezin du osatu"
-# navigator/widgets/shell/shell/shell.py:197
+# navigator/widgets/shell/shell/shell.py:199
 "No desktop has been saved" = "Ez da mahaigainik gorde"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "User menu (global)" = "Erabiltzaile-menua (globala)"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "Local menu" = "Menu lokala"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "User menu (local)" = "Erabiltzaile-menua (lokala)"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "Global menu" = "Menu globala"
 # navigator/widgets/shell/shell/user_menu.py:111
 "Cannot edit {path}: {error}" = "Ezin da {path} editatu: {error}"
 # navigator/widgets/shell/shell/user_menu.py:138
 "File {name} not found" = "Ez da {name} fitxategia aurkitu"
-# navigator/widgets/shell/shell/user_menu.py:293
+# navigator/widgets/shell/shell/user_menu.py:295
 "Cannot write the menu's script: {error}" = "Ezin da menuaren scripta idatzi: {error}"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File View History" = "Ikuspen-historia"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File Edit History" = "Edizio-historia"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track viewing history" = "Ikuspen-historia jarraitu"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Edizio-historia jarraitu"
-# navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/shell/utilities.py:502
 "No project has been opened yet" = "Ez da proiekturik ireki oraindik"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Ikusi fitxategia"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "Edit file" = "Editatu fitxategia"
-# navigator/widgets/shell/shell/utilities.py:415
+# navigator/widgets/shell/shell/utilities.py:443
 "Set the interface option\n\"{option}\" ON first" = "Aktibatu lehenik interfazearen\n\"{option}\" aukera"
-# navigator/widgets/shell/shell/utilities.py:282
+# navigator/widgets/shell/shell/utilities.py:308
 "Cannot save the key bindings: {error}" = "Ezin dira laster-teklak gorde: {error}"
-# navigator/widgets/shell/shell/utilities.py:387
+# navigator/widgets/shell/shell/utilities.py:415
 "Cannot save the settings: {error}" = "Ezin dira ezarpenak gorde: {error}"
 # navigator/widgets/shell/terminal_window/terminal_window.py:30
 "exit status {status}" = "irteera-egoera {status}"
@@ -6137,21 +6197,21 @@ flag = "ES"
 "{shown} of {lines} lines" = "{lines} lerrotik {shown}"
 # navigator/widgets/viewer/file_viewer/file_viewer.py:239
 "Lines: {pattern}" = "Lerroak: {pattern}"
-# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:438
 "No lines match" = "Ez dago bat datorren lerrorik"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"Markdown" = "Markdown"
-# navigator/widgets/viewer/file_viewer/markup_view.py:98
+# navigator/widgets/viewer/file_viewer/markup_view.py:100
 "Not a markup file, or too big to render" = "Ez da markaketa-fitxategia, edo handiegia da lantzeko"
-# navigator/widgets/viewer/file_viewer/markup_view.py:66, navigator/widgets/viewer/file_viewer/markup_view.py:228, navigator/lib/drives/base.py
+# navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "Irudia"
-# navigator/widgets/viewer/file_viewer/markup_view.py:72
+# navigator/widgets/viewer/file_viewer/markup_view.py:73
 "reST" = "reST"
-# navigator/widgets/viewer/file_viewer/markup_view.py:94
-"This terminal draws no pictures" = "Terminal honek ez du irudirik marrazten"
+# navigator/widgets/viewer/file_viewer/markup_view.py:75
+"Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
+"This terminal draws no pictures" = "Terminal honek ez du irudirik marrazten"
+# navigator/widgets/viewer/file_viewer/markup_view.py:98
 "Too big to show as a picture" = "Handiegia irudi gisa erakusteko"
-# navigator/widgets/viewer/file_viewer/markup_view.py:227
+# navigator/widgets/viewer/file_viewer/markup_view.py:229
 "{format} {width}×{height}" = "{format} {width}×{height}"
 # navigator/widgets/viewer/file_viewer/painting.py:311, navigator/widgets/viewer/file_viewer/painting.py:300
 "Reading..." = "Irakurtzen..."
@@ -6161,33 +6221,33 @@ flag = "ES"
 "Byte {hex}, decimal {decimal}, octal {octal}, binary {binary}" = "Bytea {hex}, hamartarra {decimal}, zortzitarra {octal}, bitarra {binary}"
 # navigator/widgets/viewer/file_viewer/painting.py:278
 "Character {char}" = "{char} karakterea"
-# navigator/widgets/viewer/file_window/file_window.py:598, navigator/widgets/viewer/viewer_host.py:296
+# navigator/widgets/viewer/file_window/file_window.py:606, navigator/widgets/viewer/viewer_host.py:305
 "Only in the text view" = "Testu-ikuspegian soilik"
-# navigator/widgets/viewer/file_window/file_window.py:326
+# navigator/widgets/viewer/file_window/file_window.py:334
 "This file has no size to follow" = "Fitxategi honek ez du jarraitzeko tamainarik"
-# navigator/widgets/viewer/file_window/file_window.py:328
+# navigator/widgets/viewer/file_window/file_window.py:336
 "Not for a copy fetched from elsewhere" = "Ez beste nonbaitetik ekarritako kopia batentzat"
-# navigator/widgets/viewer/file_window/file_window.py:330
+# navigator/widgets/viewer/file_window/file_window.py:338
 "Not while bytes typed over are not stored" = "Ez gainidatzitako byteak gorde gabe dauden bitartean"
-# navigator/widgets/viewer/file_window/file_window.py:332, navigator/widgets/viewer/file_window/file_window.py:622, navigator/widgets/viewer/file_window/file_window.py:617 ...
+# navigator/widgets/viewer/file_window/file_window.py:340, navigator/widgets/viewer/file_window/file_window.py:630, navigator/widgets/viewer/file_window/file_window.py:625 ...
 "Not while the markup is rendered" = "Ez markaketa landuta dagoen bitartean"
-# navigator/widgets/viewer/file_window/file_window.py:600, navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/viewer_host.py:300
+# navigator/widgets/viewer/file_window/file_window.py:608, navigator/widgets/viewer/file_window/file_window.py:628, navigator/widgets/viewer/viewer_host.py:309
 "Not while lines are filtered" = "Ez lerroak iragazita dauden bitartean"
 # navigator/widgets/viewer/file_window/file_window.py:85
 "View - {path}" = "Ikusi - {path}"
-# navigator/widgets/viewer/file_window/file_window.py:595
+# navigator/widgets/viewer/file_window/file_window.py:603
 "Nothing has been typed over in hex" = "Ez da ezer gainidatzi hex-ean"
-# navigator/widgets/viewer/file_window/file_window.py:611
+# navigator/widgets/viewer/file_window/file_window.py:619
 "Not for a file read across a network" = "Ez sare batean zehar irakurritako fitxategi batentzat"
-# navigator/widgets/viewer/file_window/file_window.py:612, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
+# navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
 "Nothing is open" = "Ez dago ezer irekita"
 # navigator/widgets/viewer/file_window/file_window.py:229
 "Information was modified. Save changes?" = "Informazioa aldatu da. Aldaketak gorde?"
-# navigator/widgets/viewer/file_window/file_window.py:267, navigator/widgets/viewer/file_window/file_window.py:279
+# navigator/widgets/viewer/file_window/file_window.py:274, navigator/widgets/viewer/file_window/file_window.py:286
 "Could not write to file {path}: {error}" = "Ezin izan da {path} fitxategian idatzi: {error}"
-# navigator/widgets/viewer/file_window/file_window.py:508
+# navigator/widgets/viewer/file_window/file_window.py:516
 "Not a tree" = "Ez da zuhaitza"
-# navigator/widgets/viewer/file_window/file_window.py:274
+# navigator/widgets/viewer/file_window/file_window.py:281
 "{path} has changed since it was opened. Nothing was written." = "{path} aldatu egin da ireki zenetik. Ez da ezer idatzi."
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.py:41
 "Not a regular expression: {error}" = "Ez da espresio erregularra: {error}"
@@ -6199,7 +6259,7 @@ flag = "ES"
 "Nothing is under the cursor" = "Ez dago ezer kurtsorearen azpian"
 # navigator/widgets/viewer/struct_window/struct_window.py:56
 "{format} View - {path}" = "{format} ikuspegia - {path}"
-# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:306
+# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:315
 "Nothing has been searched for yet" = "Oraindik ez da ezer bilatu"
 # navigator/widgets/viewer/struct_window/struct_window.py:210
 "Line {line}, column {column}: {message}" = "{line}. lerroa, {column}. zutabea: {message}"
@@ -6207,7 +6267,7 @@ flag = "ES"
 "Too many nodes to open at once: open the branches one by one" = "Nodo gehiegi aldi berean irekitzeko: ireki adarrak banan-banan"
 # navigator/widgets/viewer/struct_window/struct_window.py:190
 "Too big to show as a tree: more than {size} MiB" = "Handiegia zuhaitz gisa erakusteko: {size} MiB baino gehiago"
-# navigator/widgets/viewer/viewer_host.py:298
+# navigator/widgets/viewer/viewer_host.py:307
 "Only in the hex and dump views" = "Hex eta dump ikuspegietan soilik"
 # navigator/widgets/viewer/viewer_host.py:122
 "Save the file translated\nfrom {encoding} to UTF-8?" = "Gorde fitxategia {encoding}(e)tik\nUTF-8ra itzulita?"

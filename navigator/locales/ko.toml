@@ -59,7 +59,7 @@ flag = "KR"
 "~U~RI" = "URI(~U~)"
 # navigator/widgets/drives/link_manager/link_manager.nml:146
 "ssh opt~i~ons" = "ssh 옵션(~I~)"
-# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards..." = "포워딩(~F~)..."
 # navigator/widgets/drives/link_manager/link_manager.nml:168
 "Copy ~k~ey..." = "키 복사(~K~)..."
@@ -131,7 +131,7 @@ flag = "KR"
 "Save ~a~s..." = "다른 이름으로 저장(~A~)..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "모두 저장(~L~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:593
 "New ~v~iew" = "새 보기(~V~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "이 텍스트를 다른 창에서도 엽니다"
@@ -391,15 +391,15 @@ flag = "KR"
 "Auto~i~ndent" = "자동 들여쓰기(~I~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
 "~A~uto wrap" = "자동 줄 바꿈(~A~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~J~ustify on wrap" = "줄 바꿈 시 양쪽 맞춤(~J~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
 "Widen a wrapped line to the margin" = "줄 바꿈된 줄을 여백까지 넓힙니다"
-# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~V~ertical blocks" = "세로 블록(~V~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
 "Mark column blocks instead of line ones" = "줄 블록 대신 열 블록을 표시합니다"
-# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Opti~m~al fill" = "최적 채우기(~M~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
 "Write blanks as tabs where they reach a tab stop" = "탭 위치에 닿는 공백을 탭으로 씁니다"
@@ -413,7 +413,7 @@ flag = "KR"
 "Show long lines wrapped at the edge, the text unchanged" = "긴 줄을 가장자리에서 줄 바꿈해 표시 (텍스트는 그대로)"
 # navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "분할 미리 보기(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
 "Show a Markdown or HTML text rendered beside itself" = "Markdown 또는 HTML 텍스트를 렌더링하여 옆에 표시"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "줄 번호(~N~)"
@@ -477,9 +477,9 @@ flag = "KR"
 "~L~ine number" = "줄 번호(~L~)"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:13
 "Format Margins" = "여백 설정"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:70
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:72
 "~L~eft margin" = "왼쪽 여백(~L~)"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:82
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:84
 "~R~ight margin" = "오른쪽 여백(~R~)"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:40
 "~P~aragraph" = "문단(~P~)"
@@ -571,7 +571,7 @@ flag = "KR"
 "File system flags, such as immutable and append-only" = "변경 불가, 추가 전용 같은 파일 시스템 플래그"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:77
 "Mode" = "모드"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:35 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:43 ...
 "O~w~ner" = "소유자(~W~)"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:100
 "Others" = "기타"
@@ -591,11 +591,11 @@ flag = "KR"
 "In a directory, only a file's owner may delete or rename it" = "디렉터리 안에서 파일 소유자만 삭제·이름 변경 가능"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:125
 "~O~ctal" = "8진수(~O~)"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:124
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:135
 "~U~ser" = "사용자(~U~)"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:154, navigator/widgets/setup/colors_dialog/colors_dialog.nml:30
 "~G~roup" = "그룹(~G~)"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:35
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:43
 "~D~ate" = "날짜(~D~)"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:179, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/setup/country_page/country_page.nml:49 ...
 "~T~ime" = "시간(~T~)"
@@ -737,7 +737,7 @@ flag = "KR"
 "C~R~ (classic Mac)" = "C~R~ (구형 Mac)"
 # navigator/widgets/file_ops/convert_text_dialog/convert_text_dialog.nml:68
 "Keep file ~t~imes" = "파일 시각 유지(~T~)"
-# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:421
+# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:452
 "Rename/move" = "이름 변경/이동"
 # navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:69
 "~O~verwrite all existing files" = "기존 파일 모두 덮어쓰기(~O~)"
@@ -767,7 +767,7 @@ flag = "KR"
 "Delete the originals once copied: a move" = "복사 후 원본 삭제: 이동"
 # navigator/widgets/file_ops/count_progress/count_progress.nml:15
 "Counting directory length" = "디렉터리 크기 계산 중"
-# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:299 ...
+# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:314 ...
 "Delete" = "삭제"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:28
 "Do you wish to move to the Trash" = "다음을 휴지통으로 옮기시겠습니까?"
@@ -777,7 +777,7 @@ flag = "KR"
 "~R~ecursive delete" = "하위까지 삭제(~R~)"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:48
 "Delete directories with everything in them" = "디렉터리를 내용과 함께 삭제합니다"
-# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/erasing.py:161
+# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "삭제"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
 "Encrypt Files" = "파일 암호화"
@@ -789,7 +789,7 @@ flag = "KR"
 "ag~e~" = "ag~e~"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
 "Encrypt ~t~o" = "암호화 방식(~T~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:669
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
 "~P~assphrase" = "암호문(~P~)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
 "~R~ecipients' keys" = "받는 사람 키(~R~)"
@@ -823,7 +823,7 @@ flag = "KR"
 "Make the archive's directories; off, every file goes straight into the target" = "압축 파일의 디렉터리를 만듭니다. 끄면 모든 파일이 대상에 바로 들어갑니다"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:60
 "Check the archive for errors, writing nothing" = "아무것도 쓰지 않고 압축 파일의 오류를 검사합니다"
-# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21
+# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21, navigator/widgets/manager/manager/links.py:87
 "Create link" = "링크 만들기"
 # navigator/widgets/file_ops/link_dialog/link_dialog.nml:63, navigator/widgets/manager/advanced_search_dialog/advanced_search_dialog.nml:76
 "S~y~mbolic link" = "심볼릭 링크(~Y~)"
@@ -839,7 +839,7 @@ flag = "KR"
 "Point the link at a path relative to it, so the two can be moved together" = "링크가 상대 경로를 가리키게 하여 둘을 함께 옮길 수 있게 합니다"
 # navigator/widgets/file_ops/link_target_dialog/link_target_dialog.nml:15
 "Edit link target" = "링크 대상 편집"
-# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20
+# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20, navigator/widgets/file_ops/make_directory.py:110
 "Make directory" = "디렉터리 만들기"
 # navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:37
 "~D~irectory name" = "디렉터리 이름(~D~)"
@@ -893,7 +893,7 @@ flag = "KR"
 "Give this answer for every file that is already there" = "이미 있는 모든 파일에 이 답을 적용합니다"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "덮어쓰기(~O~)"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:783, navigator/widgets/manager/manager/encoding.py:554 ...
 "A~p~pend" = "추가(~P~)"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "변경(~R~)"
@@ -1053,11 +1053,11 @@ flag = "KR"
 "~L~abel" = "이름(~L~)"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "열 설정"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156 ...
 "Show" = "표시"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "크기(~S~)"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:34, navigator/widgets/manager/manager/helpers.py:38
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:42, navigator/widgets/manager/manager/helpers.py:38
 "~A~ttributes" = "속성(~A~)"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38
 "L~i~nks" = "링크 수(~I~)"
@@ -1471,7 +1471,7 @@ flag = "KR"
 "R~e~verse" = "반전(~E~)"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:25
 "~D~isk Drive" = "디스크(~D~)"
-# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:500
+# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:540
 "Links" = "링크 수"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:69 ...
 "Owner" = "소유자"
@@ -1607,55 +1607,57 @@ flag = "KR"
 "Memory for ~N~avigator" = "Navigator 메모리(~N~)"
 # navigator/widgets/setup/drive_info_page/drive_info_page.nml:33
 "~I~nformation file" = "정보 파일(~I~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:34
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:36
 "Editor options" = "편집기 옵션"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~C~reate backup files" = "백업 파일 만들기(~C~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~B~ackspace unindents" = "Backspace 내어쓰기(~B~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Au~t~oBrackets" = "괄호 자동 닫기(~T~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~A~uto indent" = "자동 들여쓰기(~A~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "A~u~towrap" = "자동 줄 바꿈(~U~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~H~ighlight line" = "줄 강조(~H~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "H~i~ghlight column" = "열 강조(~I~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~P~ersistent blocks" = "블록 유지(~P~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~O~verwrite blocks" = "블록 덮어쓰기(~O~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Lock ~f~ile" = "파일 잠금(~F~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Tab ~k~ey inserts tabs" = "Tab 키로 탭 삽입(~K~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "줄 번호"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
+"Language server" = "언어 서버"
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "옵션 막대(~S~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:52
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
 "Viewer options" = "뷰어 옵션"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "He~x~ mode" = "16진 모드(~X~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
 "~W~rap lines" = "줄 바꿈(~W~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "Optio~n~ strip" = "옵션 막대(~N~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:94
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:96
 "Para~g~raph" = "문단(~G~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:106
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:108
 "Tab si~z~e" = "탭 크기(~Z~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:117
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:119
 "Line ~d~ivisor (editor)" = "줄 끝 (편집기)(~D~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "LF" = "LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR+LF" = "CR+LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR" = "CR"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:138
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:140
 "Fallback ~e~ncoding" = "대체 인코딩(~E~)"
 # navigator/widgets/setup/fm_defaults_page/fm_defaults_page.nml:78
 "Left panel in new Manager will be..." = "새 관리자의 왼쪽 패널..."
@@ -1721,7 +1723,7 @@ flag = "KR"
 "Conte~x~t menu" = "상황 메뉴(~X~)"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:106
 "Se~l~ect files" = "파일 선택(~L~)"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158
+# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:47
 "Off" = "끔"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125
 "Marked directories" = "표시한 디렉터리"
@@ -1823,6 +1825,30 @@ flag = "KR"
 "~P~review palette" = "팔레트 미리 보기(~P~)"
 # navigator/widgets/setup/palette_file_dialog/palette_file_dialog.nml:25
 "Paint the palette under the cursor in the box beside the list" = "커서의 팔레트를 목록 옆 상자에 그립니다"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:15
+"Plugin catalogue" = "플러그인 카탈로그"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:26
+"~F~ind" = "찾기(~F~)"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:66
+"~I~nstall" = "설치(~I~)"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:15, navigator/lib/help/pages.py:109, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:118 ...
+"Plugins" = "플러그인"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:29
+"~P~lugins" = "플러그인(~P~)"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~E~nable" = "활성(~E~)"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~D~isable" = "비활성(~D~)"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:69
+"~R~emove..." = "제거(~R~)..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:78
+"~I~nstall..." = "설치(~I~)..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:87
+"Ca~t~alogue..." = "목록(~T~)..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:96
+"~S~ettings..." = "설정(~S~)..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:105
+"Restart ~n~ow" = "다시 시작(~N~)"
 # navigator/widgets/setup/savers_page/savers_page.nml:30
 "~S~elected savers" = "선택한 보호기(~S~)"
 # navigator/widgets/setup/savers_page/savers_page.nml:45
@@ -1843,7 +1869,7 @@ flag = "KR"
 "1~0~ minutes" = "1~0~분"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "마우스로 보호기 호출(~M~)"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1551, navigator/widgets/shell/commands.py:778
 "Settings" = "설정"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "내장 편집기와 뷰어, 클립보드, 임시 파일, 오류, root 권한"
@@ -1863,13 +1889,13 @@ flag = "KR"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "F3이 렌더링해 보여 줄 파일: 페이지, 그림, 표, 트리, 데이터베이스"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "파일 패널의 동작과 모양"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:525
 "What the information panel (Ctrl+L) shows" = "정보 패널(Ctrl+L)이 보여 주는 것"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:528
 "How a new file manager's panels start" = "새 파일 관리자의 패널 시작 상태"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "디스크, Find: 목록, 압축 파일에서 패널이 보여 주는 열"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:534
 "Which files the panels show in which colour" = "패널이 어떤 파일을 어떤 색으로 보여 줄지"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "원격 연결: 연결 유지, 시간 제한, 유휴 연결, 바뀐 파일"
@@ -1881,13 +1907,13 @@ flag = "KR"
 "Startup" = "시작"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:796
 "Interface" = "인터페이스"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:810
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:818
 "Confirmations" = "확인"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:88
 "Savers" = "화면 보호기"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:664
 "Country" = "국가"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:816
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:824
 "Editor/Viewer" = "편집기/뷰어"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:97
 "Viewer types" = "뷰어 종류"
@@ -2185,7 +2211,7 @@ flag = "KR"
 "Navigator?" = "Navigator"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "이제부터 묻지 않고 끝냅니다 (옵션 > 확인)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542 ...
 "~O~pen" = "열기(~O~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "정보, 화면 보호기, SmartPad, 휴지통, 게임"
@@ -2261,7 +2287,7 @@ flag = "KR"
 "Pro~j~ects" = "프로젝트(~J~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "폴더를 프로젝트로 열기: 트리와 탭으로 여는 파일"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "목록(~L~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "이전에 연 프로젝트, 최신순"
@@ -2423,7 +2449,7 @@ flag = "KR"
 "Directory ~s~izes" = "디렉터리 크기(~S~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "패널 디렉터리 아래 공간을 차지하는 것, 큰 것부터"
-# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "휴지통(~T~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "휴지통 비우기(~E~)"
@@ -2499,9 +2525,9 @@ flag = "KR"
 "~D~isconnect" = "연결 끊기(~D~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "연결을 닫습니다. 그 패널은 디스크로 돌아갑니다"
-# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:561
 "Elevate ~r~oot access" = "root 권한 얻기(~R~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:562
 "Open root access now: the console's shell and a step refused permission run as root" = "지금 root 권한을 엽니다: 콘솔 셸과 권한이 거부된 작업을 root로 실행"
 # navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "저장된 링크(~I~)..."
@@ -2556,126 +2582,130 @@ flag = "KR"
 # navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "모든 설정 페이지를 탭으로 한 상자에"
 # navigator/widgets/shell/main_menu/main_menu.nml:491
-"~C~onfiguration" = "구성(~C~)"
+"~P~lugins..." = "플러그인(~P~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:493
-"S~y~stem Setup..." = "시스템 설정(~Y~)..."
+"Enable, disable, install and remove plugins" = "플러그인 활성화, 비활성화, 설치 및 제거"
 # navigator/widgets/shell/main_menu/main_menu.nml:495
-"~S~tartup..." = "시작(~S~)..."
+"~C~onfiguration" = "구성(~C~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:497
-"~I~nterface..." = "인터페이스(~I~)..."
+"S~y~stem Setup..." = "시스템 설정(~Y~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:499
+"~S~tartup..." = "시작(~S~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:501
+"~I~nterface..." = "인터페이스(~I~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:503
 "~C~onfirmations..." = "확인(~C~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:502
-"Screen sa~v~ers..." = "화면 보호기(~V~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:504
-"C~o~untry support..." = "국가 설정(~O~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:506
-"Comm~u~nications..." = "통신(~U~)..."
+"Screen sa~v~ers..." = "화면 보호기(~V~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:508
-"Settings for remote connections" = "원격 연결 설정"
+"C~o~untry support..." = "국가 설정(~O~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:510
+"Comm~u~nications..." = "통신(~U~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:512
+"Settings for remote connections" = "원격 연결 설정"
+# navigator/widgets/shell/main_menu/main_menu.nml:514
 "~E~ditor/Viewer..." = "편집기/뷰어(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:513
-"~K~ey bindings..." = "키 바인딩(~K~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:515
-"~F~ile Manager" = "파일 관리자(~F~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:517
-"~S~etup..." = "설정(~S~)..."
+"~K~ey bindings..." = "키 바인딩(~K~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:519
+"~F~ile Manager" = "파일 관리자(~F~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:521
+"~S~etup..." = "설정(~S~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:523
 "~I~nformation panel..." = "정보 패널(~I~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:522
+# navigator/widgets/shell/main_menu/main_menu.nml:526
 "New Manager ~d~efaults..." = "새 관리자 기본값(~D~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:525
+# navigator/widgets/shell/main_menu/main_menu.nml:529
 "~C~olumn defaults..." = "열 기본값(~C~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:527
-"The columns a new panel shows" = "새 패널이 보여 줄 열"
-# navigator/widgets/shell/main_menu/main_menu.nml:528
-"~H~ighlight groups..." = "강조 그룹(~H~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:531
-"A~r~chives" = "압축(~R~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:533
-"Current archiver..." = "현재 압축 프로그램..."
+"The columns a new panel shows" = "새 패널이 보여 줄 열"
+# navigator/widgets/shell/main_menu/main_menu.nml:532
+"~H~ighlight groups..." = "강조 그룹(~H~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:535
-"~Q~uick run file edit..." = "빠른 실행 파일 편집(~Q~)..."
+"A~r~chives" = "압축(~R~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "quickrun.ini 편집: Ctrl+Shift+F1..F10이 실행할 명령"
-# navigator/widgets/shell/main_menu/main_menu.nml:538
-"E~x~tension file edit..." = "확장자 파일 편집(~X~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:540
-"Edit extensions.ini: what Enter runs for each kind of file" = "extensions.ini 편집: 파일 종류마다 Enter가 실행할 것"
+"Current archiver..." = "현재 압축 프로그램..."
+# navigator/widgets/shell/main_menu/main_menu.nml:539
+"~Q~uick run file edit..." = "빠른 실행 파일 편집(~Q~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:541
-"~H~ighlight file edit..." = "강조 파일 편집(~H~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:543
-"Edit highlight.ini: which syntax colours which file" = "highlight.ini 편집: 어떤 구문으로 어떤 파일을 색칠할지"
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "quickrun.ini 편집: Ctrl+Shift+F1..F10이 실행할 명령"
+# navigator/widgets/shell/main_menu/main_menu.nml:542
+"E~x~tension file edit..." = "확장자 파일 편집(~X~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:544
-"Macro file e~d~it..." = "매크로 파일 편집(~D~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:546
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini 편집: Ctrl+J 0으로 쓰는 편집기 매크로"
+"Edit extensions.ini: what Enter runs for each kind of file" = "extensions.ini 편집: 파일 종류마다 Enter가 실행할 것"
+# navigator/widgets/shell/main_menu/main_menu.nml:545
+"~H~ighlight file edit..." = "강조 파일 편집(~H~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:547
+"Edit highlight.ini: which syntax colours which file" = "highlight.ini 편집: 어떤 구문으로 어떤 파일을 색칠할지"
 # navigator/widgets/shell/main_menu/main_menu.nml:548
-"Lang~u~age servers file edit..." = "언어 서버 파일 편집(~U~)..."
+"Macro file e~d~it..." = "매크로 파일 편집(~D~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini 편집: 편집기가 어떤 파일에 어떤 언어 서버를 쓸지"
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"~G~lobal menu definition..." = "전역 메뉴 정의(~G~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:553
-"Edit the F2 user menu used everywhere" = "어디서나 쓰는 F2 사용자 메뉴를 편집합니다"
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini 편집: Ctrl+J 0으로 쓰는 편집기 매크로"
+# navigator/widgets/shell/main_menu/main_menu.nml:552
+"Lang~u~age servers file edit..." = "언어 서버 파일 편집(~U~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:554
-"Local ~m~enu definition..." = "지역 메뉴 정의(~M~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:556
-"Edit this directory's own F2 user menu" = "이 디렉터리 전용 F2 사용자 메뉴를 편집합니다"
+"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini 편집: 편집기가 어떤 파일에 어떤 언어 서버를 쓸지"
+# navigator/widgets/shell/main_menu/main_menu.nml:555
+"~G~lobal menu definition..." = "전역 메뉴 정의(~G~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
-"~V~iewers..." = "뷰어(~V~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:559
-"Edit viewers.ini: the external viewer for each kind of file" = "viewers.ini 편집: 파일 종류별 외부 뷰어"
+"Edit the F2 user menu used everywhere" = "어디서나 쓰는 F2 사용자 메뉴를 편집합니다"
+# navigator/widgets/shell/main_menu/main_menu.nml:558
+"Local ~m~enu definition..." = "지역 메뉴 정의(~M~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~E~ditors..." = "편집기(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:562
-"Edit editors.ini: the external editor for each kind of file" = "editors.ini 편집: 파일 종류별 외부 편집기"
+"Edit this directory's own F2 user menu" = "이 디렉터리 전용 F2 사용자 메뉴를 편집합니다"
+# navigator/widgets/shell/main_menu/main_menu.nml:561
+"~V~iewers..." = "뷰어(~V~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:563
+"Edit viewers.ini: the external viewer for each kind of file" = "viewers.ini 편집: 파일 종류별 외부 뷰어"
 # navigator/widgets/shell/main_menu/main_menu.nml:564
-"~S~ave desktop" = "데스크톱 저장(~S~)"
+"~E~ditors..." = "편집기(~E~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:566
+"Edit editors.ini: the external editor for each kind of file" = "editors.ini 편집: 파일 종류별 외부 편집기"
+# navigator/widgets/shell/main_menu/main_menu.nml:568
+"~S~ave desktop" = "데스크톱 저장(~S~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:570
 "Keep the open windows, to have them back later" = "열린 창을 기억해 나중에 되돌립니다"
-# navigator/widgets/shell/main_menu/main_menu.nml:567
-"~L~oad desktop" = "데스크톱 불러오기(~L~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:569
-"Replace these windows with the ones last saved" = "지금 창을 마지막에 저장한 것으로 바꿉니다"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"C~o~lors..." = "색(~O~)..."
+"~L~oad desktop" = "데스크톱 불러오기(~L~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:573
-"S~t~ore palette" = "팔레트 저장(~T~)"
+"Replace these windows with the ones last saved" = "지금 창을 마지막에 저장한 것으로 바꿉니다"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"Save the colours as a theme of your own" = "색을 나만의 테마로 저장합니다"
-# navigator/widgets/shell/main_menu/main_menu.nml:576
-"Lo~a~d palette" = "팔레트 불러오기(~A~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:578
-"Use colours saved in a file" = "파일에 저장한 색을 씁니다"
+"C~o~lors..." = "색(~O~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:577
+"S~t~ore palette" = "팔레트 저장(~T~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
-"~W~indow" = "창(~W~)"
+"Save the colours as a theme of your own" = "색을 나만의 테마로 저장합니다"
+# navigator/widgets/shell/main_menu/main_menu.nml:580
+"Lo~a~d palette" = "팔레트 불러오기(~A~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:582
-"Arrange, switch between and close windows" = "창 정렬, 전환, 닫기"
+"Use colours saved in a file" = "파일에 저장한 색을 씁니다"
 # navigator/widgets/shell/main_menu/main_menu.nml:583
+"~W~indow" = "창(~W~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:586
+"Arrange, switch between and close windows" = "창 정렬, 전환, 닫기"
+# navigator/widgets/shell/main_menu/main_menu.nml:587
 "~T~ile" = "바둑판식(~T~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/shell/main_menu/main_menu.nml:589
 "C~a~scade" = "계단식(~A~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:591
-"Open another window on this editor's text" = "이 편집기의 텍스트를 다른 창에서도 엽니다"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Cl~o~se all" = "모두 닫기(~O~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:595
+"Open another window on this editor's text" = "이 편집기의 텍스트를 다른 창에서도 엽니다"
+# navigator/widgets/shell/main_menu/main_menu.nml:596
+"Cl~o~se all" = "모두 닫기(~O~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:599
 "~S~ize/Move" = "크기/이동(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:601
 "Move and size the window with the keyboard" = "키보드로 창을 옮기고 크기를 바꿉니다"
-# navigator/widgets/shell/main_menu/main_menu.nml:598
-"~Z~oom" = "최대화(~Z~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:600
-"~N~ext" = "다음(~N~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:602
+"~Z~oom" = "최대화(~Z~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:604
+"~N~ext" = "다음(~N~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:606
 "~P~revious" = "이전(~P~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:609
-"All the windows, to switch to one or close it" = "모든 창: 전환하거나 닫기"
-# navigator/widgets/shell/main_menu/main_menu.nml:611
-"~B~ackground operation..." = "백그라운드 작업(~B~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:613
+"All the windows, to switch to one or close it" = "모든 창: 전환하거나 닫기"
+# navigator/widgets/shell/main_menu/main_menu.nml:615
+"~B~ackground operation..." = "백그라운드 작업(~B~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:617
 "Bring back the progress box of a copy or an erase running in the background" = "백그라운드에서 실행 중인 복사나 삭제의 진행 상자를 다시 불러옵니다"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "메뉴 매개변수"
@@ -2993,7 +3023,7 @@ flag = "KR"
 "Encod~i~ng..." = "인코딩(~I~)..."
 # navigator/widgets/viewer/file_window/file_window.nml:247
 "The code page the file is read in" = "파일을 읽는 코드 페이지"
-# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:438
 "Filter lines" = "줄 거르기"
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:21
 "~S~how lines containing" = "포함하는 줄 표시(~S~)"
@@ -3055,27 +3085,27 @@ flag = "KR"
 "~F~irst row is a header" = "첫 행은 머리글(~F~)"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "16진(~X~)"
-# navigator/__main__.py:758
+# navigator/__main__.py:826
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "데스크톱 클립보드를 읽을 수 없어 Navigator가 자신이 마지막으로 복사한 것을 붙여 넣었습니다. 다른 프로그램과 클립보드를 공유하려면 xclip이나 xsel(X11) 또는 wl-clipboard(Wayland)를 설치하십시오."
-# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:614, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:311
 "A program in the console has the keys" = "콘솔의 프로그램이 키를 받고 있습니다"
-# navigator/__main__.py:562
+# navigator/__main__.py:616
 "The console is over the windows: Alt-X is the program's" = "콘솔이 창 위에 있습니다: Alt-X는 프로그램으로 갑니다"
-# navigator/__main__.py:674
+# navigator/__main__.py:741
 "{n} operation is running in the background. Stop it and quit?" = ["작업 {n}개가 백그라운드에서 실행 중입니다. 중지하고 끝내시겠습니까?"]
-# navigator/__main__.py:220
+# navigator/__main__.py:253
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "tmux 안에서는 Navigator가 터미널 자체의 오른쪽에서 왼쪽 처리를 끌 수 없습니다. 히브리어나 아랍어가 거꾸로 보이면 터미널 설정에서 끄십시오."
-# navigator/__main__.py:565
+# navigator/__main__.py:619
 "The command line is hidden" = "명령줄이 숨겨져 있습니다"
-# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:622, navigator/widgets/shell/shell/shell.py:347
 "The editor has the keys" = "편집기가 키를 받고 있습니다"
-# navigator/__main__.py:222
+# navigator/__main__.py:255
 "Right-to-left text" = "오른쪽에서 왼쪽 텍스트"
-# navigator/__main__.py:1161
+# navigator/__main__.py:1307
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: 종료하면서 정리 단계 {n}개가 실패했습니다. {log}을(를) 보십시오"]
-# navigator/__main__.py:763
+# navigator/__main__.py:831
 "Clipboard" = "클립보드"
-# navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
+# navigator/__main__.py:286, navigator/widgets/manager/manager/opening.py:580, navigator/widgets/manager/manager/opening.py:635 ...
 "Cannot edit file" = "파일을 편집할 수 없습니다"
 # navigator/commands.py:30
 "Record" = "녹화"
@@ -3129,11 +3159,11 @@ flag = "KR"
 "Last used {time}" = "마지막 사용 {time}"
 # navigator/lib/config/file_history.py:168, navigator/widgets/editor/loading.py:71
 "Reading file" = "파일 읽는 중"
-# navigator/lib/config/usermenu.py:401
+# navigator/lib/config/usermenu.py:440
 "Asks for parameters first" = "먼저 매개변수를 묻습니다"
-# navigator/lib/config/usermenu.py:403
+# navigator/lib/config/usermenu.py:442
 "Its output becomes the active panel's listing" = "출력이 활성 패널의 목록이 됩니다"
-# navigator/lib/config/usermenu.py:405
+# navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "별도 창에서 실행합니다"
 # navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
 "adb: command not found" = "adb: 명령을 찾을 수 없습니다"
@@ -3151,7 +3181,7 @@ flag = "KR"
 "{kind} archives need 7-Zip: install 7zip (7zz) or p7zip (7z)" = "{kind} 압축 파일에는 7-Zip이 필요합니다: 7zip (7zz) 또는 p7zip (7z)을 설치하십시오"
 # navigator/lib/drives/arctool.py:467
 "rar exited with {returncode}" = "rar가 {returncode}(으)로 끝났습니다"
-# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:507
+# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:521
 "Remote drive {name} is not accessible" = "원격 드라이브 {name}에 접근할 수 없습니다"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "디렉터리입니다"
@@ -3177,11 +3207,11 @@ flag = "KR"
 "Not on this GVfs mount" = "이 GVfs 마운트에 없습니다"
 # navigator/lib/drives/gvfs.py:48
 "GVfs's FUSE bridge (gvfsd-fuse) is not running" = "GVfs의 FUSE 브리지(gvfsd-fuse)가 실행 중이 아닙니다"
-# navigator/lib/drives/listing.py:125, navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:129, navigator/lib/drives/listing.py:252
 "UP--DIR" = "UP--DIR"
-# navigator/lib/drives/listing.py:125, navigator/widgets/manager/sync_list/sync_list.py:314
+# navigator/lib/drives/listing.py:129, navigator/widgets/manager/sync_list/sync_list.py:314
 "DIR" = "DIR"
-# navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:252
 "SUB-DIR" = "SUB-DIR"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "이 멤버가 끝나기 전에 압축 파일이 끝납니다"
@@ -3207,7 +3237,7 @@ flag = "KR"
 "Cannot reach {host}: {reason}" = "{host}에 닿을 수 없습니다: {reason}"
 # navigator/lib/drives/s3.py:628
 "{host} refused the AWS credentials: {strerror}" = "{host}이(가) AWS 자격 증명을 거부했습니다: {strerror}"
-# navigator/lib/drives/sessions.py:220
+# navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "{scheme}://를 다루는 드라이브가 없습니다"
 # navigator/lib/drives/sftp.py:243
 "Cannot reach {host} through {via}: {reason}" = "{via}를 거쳐 {host}에 닿을 수 없습니다: {reason}"
@@ -3219,7 +3249,7 @@ flag = "KR"
 "Not a regular file" = "일반 파일이 아닙니다"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "다른 프로그램이 잠갔습니다"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:849
+# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
 "no age identity file: set one in Options > Settings > Tools" = "age 신원 파일 없음: 옵션 > 설정 > 도구에서 지정하십시오"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name}이(가) 설치되어 있지 않습니다"
@@ -3253,7 +3283,7 @@ flag = "KR"
 "Disk full\n{path}" = "디스크가 가득 찼습니다\n{path}"
 # navigator/lib/file_ops/filecopy.py:1237
 "Could not rename file {path}\nto {to}\n{reason}" = "파일 {path}의 이름을\n{to}(으)로 바꿀 수 없습니다\n{reason}"
-# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:35
+# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:37
 "Could not create the directory {path}\n{reason}" = "디렉터리 {path}을(를) 만들 수 없습니다\n{reason}"
 # navigator/lib/file_ops/filecopy.py:1239
 "Could not erase the file {path}\n{reason}" = "파일 {path}을(를) 지울 수 없습니다\n{reason}"
@@ -3269,7 +3299,7 @@ flag = "KR"
 "Can not overwrite {name} with a directory" = "{name}을(를) 디렉터리로 덮어쓸 수 없습니다"
 # navigator/lib/file_ops/filecopy.py:975, navigator/lib/file_ops/filecopy.py:855
 "{name} can not be copied to itself" = "{name}을(를) 자기 자신에게 복사할 수 없습니다"
-# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:208
+# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:210
 "Cannot copy directory {name} into itself" = "디렉터리 {name}을(를) 자기 안으로 복사할 수 없습니다"
 # navigator/lib/file_ops/filecopy.py:860
 "Can not append to {name}: it is a link" = "{name}에 덧붙일 수 없습니다: 링크입니다"
@@ -3299,31 +3329,31 @@ flag = "KR"
 "[{token}] is not a placeholder" = "[{token}]은(는) 자리 표시자가 아닙니다"
 # navigator/lib/file_ops/multirename.py:308
 "Not a regular expression: {reason}" = "정규식이 아닙니다: {reason}"
-# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:127
+# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:139
 "a file of that name is already there" = "그 이름의 파일이 이미 있습니다"
-# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:129 ...
+# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:141 ...
 "Could not rename {old}\nto {new}: {reason}" = "{old}의 이름을\n{new}(으)로 바꿀 수 없습니다: {reason}"
 # navigator/lib/file_ops/multirename.py:314
 "Cannot replace with {text}: {reason}" = "{text}(으)로 바꿀 수 없습니다: {reason}"
 # navigator/lib/file_ops/multirename.py:544
 "{reason}; it is left as {name}" = "{reason}. {name}(으)로 두었습니다"
-# navigator/lib/file_ops/splitfile.py:70
+# navigator/lib/file_ops/splitfile.py:71
 "A part must be at least one byte" = "조각은 최소 1바이트여야 합니다"
-# navigator/lib/file_ops/splitfile.py:345
+# navigator/lib/file_ops/splitfile.py:354
 "The parts cannot be combined over one of themselves" = "조각 중 하나 위에 합칠 수는 없습니다"
-# navigator/lib/file_ops/splitfile.py:65
+# navigator/lib/file_ops/splitfile.py:66
 "{text} is not a size: write it as 100M, 1.44M, 4G or in bytes" = "{text}은(는) 크기가 아닙니다: 100M, 1.44M, 4G 또는 바이트로 쓰십시오"
-# navigator/lib/file_ops/splitfile.py:240
+# navigator/lib/file_ops/splitfile.py:244
 "{name} is no larger than one part" = "{name}은(는) 한 조각보다 크지 않습니다"
-# navigator/lib/file_ops/splitfile.py:310
+# navigator/lib/file_ops/splitfile.py:319
 "{name} is not a part of a split file" = "{name}은(는) 나눈 파일의 조각이 아닙니다"
-# navigator/lib/file_ops/splitfile.py:326, navigator/lib/file_ops/splitfile.py:337
+# navigator/lib/file_ops/splitfile.py:335, navigator/lib/file_ops/splitfile.py:346
 "{name} is missing" = "{name}이(가) 없습니다"
-# navigator/lib/file_ops/splitfile.py:382
+# navigator/lib/file_ops/splitfile.py:394
 "{name} does not match {crc}: a part is damaged" = "{name}이(가) {crc}와 맞지 않습니다: 조각이 손상되었습니다"
-# navigator/lib/file_ops/splitfile.py:339
+# navigator/lib/file_ops/splitfile.py:348
 "The parts of {name} do not add up to the size {crc} says" = "{name}의 조각 합계가 {crc}의 크기와 맞지 않습니다"
-# navigator/lib/file_ops/splitfile.py:277
+# navigator/lib/file_ops/splitfile.py:285
 "{name} ended before its size said" = "{name}이(가) 크기보다 일찍 끝났습니다"
 # navigator/lib/file_ops/trash.py:182
 "No trash on this file system" = "이 파일 시스템에는 휴지통이 없습니다"
@@ -3369,45 +3399,45 @@ flag = "KR"
 "Remove {name}, copied to {where}?" = "{where}에 복사한 {name}을(를) 제거하시겠습니까?"
 # navigator/lib/file_ops/undo.py:158
 "Restore {name} from the Trash?" = "{name}을(를) 휴지통에서 복원하시겠습니까?"
-# navigator/lib/file_ops/uucode.py:566
+# navigator/lib/file_ops/uucode.py:574
 "Duplicate section {number} of file {name}" = "파일 {name}의 구역 {number}이(가) 중복됩니다"
-# navigator/lib/file_ops/uucode.py:692
-"Can not interpret CheckSum format" = "CheckSum 형식을 해석할 수 없습니다"
-# navigator/lib/file_ops/uucode.py:787
-"There is no UUCode stuff in this file" = "이 파일에 UUCode 데이터가 없습니다"
-# navigator/lib/file_ops/uucode.py:601
-"Can not interpret section header" = "구역 머리글을 해석할 수 없습니다"
-# navigator/lib/file_ops/uucode.py:638
-"File name expected" = "파일 이름이 필요합니다"
-# navigator/lib/file_ops/uucode.py:662
-"Unexpected \"end\" encountered" = "예기치 않은 \"end\"가 있습니다"
-# navigator/lib/file_ops/uucode.py:721
-"Section {ranges} of file {name} ({total}) is absent" = ["파일 {name} ({total})의 구역 {ranges}이(가) 없습니다"]
-# navigator/lib/file_ops/uucode.py:724
-"Failed to decode completely {name}" = "{name}을(를) 완전히 디코드하지 못했습니다"
-# navigator/lib/file_ops/uucode.py:527
-"Failed to decode {name}" = "{name}을(를) 디코드하지 못했습니다"
-# navigator/lib/file_ops/uucode.py:610
-"Maximal section number mismatch" = "최대 구역 번호가 맞지 않습니다"
-# navigator/lib/file_ops/uucode.py:628
-"Invalid filetime number" = "잘못된 파일 시각 숫자"
-# navigator/lib/file_ops/uucode.py:645
-"Filenames of \"section\" and \"begin\" mismatch" = "\"section\"과 \"begin\"의 파일 이름이 맞지 않습니다"
 # navigator/lib/file_ops/uucode.py:700
+"Can not interpret CheckSum format" = "CheckSum 형식을 해석할 수 없습니다"
+# navigator/lib/file_ops/uucode.py:806
+"There is no UUCode stuff in this file" = "이 파일에 UUCode 데이터가 없습니다"
+# navigator/lib/file_ops/uucode.py:609
+"Can not interpret section header" = "구역 머리글을 해석할 수 없습니다"
+# navigator/lib/file_ops/uucode.py:646
+"File name expected" = "파일 이름이 필요합니다"
+# navigator/lib/file_ops/uucode.py:670
+"Unexpected \"end\" encountered" = "예기치 않은 \"end\"가 있습니다"
+# navigator/lib/file_ops/uucode.py:735
+"Section {ranges} of file {name} ({total}) is absent" = ["파일 {name} ({total})의 구역 {ranges}이(가) 없습니다"]
+# navigator/lib/file_ops/uucode.py:738
+"Failed to decode completely {name}" = "{name}을(를) 완전히 디코드하지 못했습니다"
+# navigator/lib/file_ops/uucode.py:535
+"Failed to decode {name}" = "{name}을(를) 디코드하지 못했습니다"
+# navigator/lib/file_ops/uucode.py:618
+"Maximal section number mismatch" = "최대 구역 번호가 맞지 않습니다"
+# navigator/lib/file_ops/uucode.py:636
+"Invalid filetime number" = "잘못된 파일 시각 숫자"
+# navigator/lib/file_ops/uucode.py:653
+"Filenames of \"section\" and \"begin\" mismatch" = "\"section\"과 \"begin\"의 파일 이름이 맞지 않습니다"
+# navigator/lib/file_ops/uucode.py:708
 "CRC error - {name}, Section {number}" = "CRC 오류 - {name}, 구역 {number}"
-# navigator/lib/file_ops/uucode.py:702
+# navigator/lib/file_ops/uucode.py:710
 "Size mismatch - {name}, Section {number}" = "크기 불일치 - {name}, 구역 {number}"
-# navigator/lib/file_ops/uucode.py:726
+# navigator/lib/file_ops/uucode.py:740
 "File is not terminated ({name})" = "파일이 끝나지 않았습니다 ({name})"
-# navigator/lib/file_ops/uucode.py:731
+# navigator/lib/file_ops/uucode.py:745
 "Size mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "파일 {name}의 크기 불일치, 기재={listed}, 계산={calculated}"
-# navigator/lib/file_ops/uucode.py:742
+# navigator/lib/file_ops/uucode.py:756
 "Can not create {name}: {reason}" = "{name}을(를) 만들 수 없습니다: {reason}"
-# navigator/lib/file_ops/uucode.py:734
+# navigator/lib/file_ops/uucode.py:748
 "CRC mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "파일 {name}의 CRC 불일치, 기재={listed}, 계산={calculated}"
-# navigator/lib/highlight/__init__.py:353, navigator/lib/highlight/__init__.py:358
+# navigator/lib/highlight/__init__.py:372, navigator/lib/highlight/__init__.py:377
 "plain" = "없음"
-# navigator/lib/highlight/__init__.py:357, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
+# navigator/lib/highlight/__init__.py:376, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
 "auto" = "자동"
 # navigator/lib/system/desktop.py:160
 "xdg-open failed ({code})" = "xdg-open 실패 ({code})"
@@ -3435,7 +3465,7 @@ flag = "KR"
 "Size: ~not counted~" = "크기: ~세지 않음~"
 # navigator/lib/system/diskinfo.py:249
 "Size: ~{n:,}~ byte" = ["크기: ~{n:,}~바이트"]
-# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1163
+# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1201
 "~{n:,}~ byte" = ["~{n:,}~바이트"]
 # navigator/lib/system/diskinfo.py:243
 "Name: ~{name}~" = "이름: ~{name}~"
@@ -3465,7 +3495,7 @@ flag = "KR"
 "Links: ~{links}~, inode ~{inode}~" = "링크: ~{links}~, inode ~{inode}~"
 # navigator/lib/system/diskinfo.py:265
 "Link to: ~{target}~" = "링크 대상: ~{target}~"
-# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1161
+# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1199
 "No files in this directory" = "이 디렉터리에 파일이 없습니다"
 # navigator/lib/system/diskinfo.py:331
 "~{n:,}~ file with {total}" = ["파일 ~{n:,}~개, {total}"]
@@ -3553,7 +3583,7 @@ flag = "KR"
 "The process has ended" = "프로세스가 끝났습니다"
 # navigator/lib/system/processes.py:401
 "Process" = "프로세스"
-# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:495 ...
+# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "이름"
 # navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
 "Command" = "명령"
@@ -3737,61 +3767,61 @@ flag = "KR"
 "Pictures other than PNG need Pillow: pip install {extra}" = "PNG 외의 그림에는 Pillow가 필요합니다: pip install {extra}"
 # navigator/lib/viewer/pdf.py:70
 "Page {page} of {pages}" = "{page} / {pages} 페이지"
-# navigator/settings.py:271
+# navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "모양 -- --theme, --palette, --colors, --glyphs, --marks, --dim-modal 플래그"
-# navigator/settings.py:311
+# navigator/settings.py:323
 "Options > Configuration > System Setup (DN's dlgSystemSetup)" = "옵션 > 구성 > 시스템 설정 (DN의 dlgSystemSetup)"
-# navigator/settings.py:394
+# navigator/settings.py:406
 "Options > Configuration > Startup (DN's dlgStartupSetup)" = "옵션 > 구성 > 시작 (DN의 dlgStartupSetup)"
-# navigator/settings.py:420
+# navigator/settings.py:432
 "Options > Configuration > Interface (DN's dlgInterfaceSetup)" = "옵션 > 구성 > 인터페이스 (DN의 dlgInterfaceSetup)"
-# navigator/settings.py:508
+# navigator/settings.py:520
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "옵션 > 구성 > 확인 (DN의 dlgConfirmations)"
-# navigator/settings.py:536
+# navigator/settings.py:548
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "옵션 > 구성 > 편집기/뷰어 -- 편집기 (DN의 dlgEditorDefaults)"
-# navigator/settings.py:627
+# navigator/settings.py:641
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "옵션 > 구성 > 편집기/뷰어 -- 뷰어 (DN의 dlgEditorDefaults)"
-# navigator/settings.py:713
+# navigator/settings.py:727
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "옵션 > 파일 관리자 > 설정 (DN의 dlgFMSetup)"
-# navigator/settings.py:801
+# navigator/settings.py:815
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "옵션 > 파일 관리자 > 새 관리자 기본값 (DN의 dlgFMDefaults)"
-# navigator/settings.py:855
+# navigator/settings.py:869
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "옵션 > 파일 관리자 > 정보 패널 (DN의 dlgDriveInfoSetup)"
-# navigator/settings.py:894
+# navigator/settings.py:908
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "옵션 > 파일 관리자 > 열 기본값 (DN의 dlgColumnsDefaults)"
-# navigator/settings.py:942
+# navigator/settings.py:956
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "옵션 > 파일 관리자 > 강조 그룹 (DN의 dlgHighlightGroups)"
-# navigator/settings.py:957
+# navigator/settings.py:971
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "옵션 > 구성 > 화면 보호기 (DN의 TSaversDialog)"
-# navigator/settings.py:989
+# navigator/settings.py:1003
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "옵션 > 구성 > 국가 설정 (DN의 dlgCountrySetup)"
-# navigator/settings.py:1040
+# navigator/settings.py:1054
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > 게임 > 설정 (DN의 dlgGameSetup)"
-# navigator/settings.py:1056
+# navigator/settings.py:1070
 "Utilities > Calculator (not DN's)" = "도구 > 계산기 (DN에 없음)"
-# navigator/settings.py:1077
+# navigator/settings.py:1091
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "파일 > UU 인코드 / UU 디코드 (DN의 dlgUUEncode, dlgUUDecode)"
-# navigator/settings.py:1105
+# navigator/settings.py:1119
 "File > Split/combine (DN's dlgSplitFile)" = "파일 > 나누기/합치기 (DN의 dlgSplitFile)"
-# navigator/settings.py:1116
+# navigator/settings.py:1130
 "Make list file, Alt+L (DN's dlgMakeList)" = "목록 파일 만들기, Alt+L (DN의 dlgMakeList)"
-# navigator/settings.py:1127
+# navigator/settings.py:1141
 "File > Checksums > Calculate (not DN's)" = "파일 > 체크섬 > 계산 (DN에 없음)"
-# navigator/settings.py:1142
+# navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "파일 > 인코딩 > 텍스트 변환 (DN에 없음)"
-# navigator/settings.py:1164
+# navigator/settings.py:1178
 "File > Encryption (not DN's)" = "파일 > 암호화 (DN에 없음)"
-# navigator/settings.py:1184
+# navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "패널 > 디렉터리 비교 > 동기화 (DN에 없음)"
-# navigator/settings.py:1202
+# navigator/settings.py:1216
 "Utilities > Process list (not DN's)" = "도구 > 프로세스 목록 (DN에 없음)"
-# navigator/settings.py:1212
+# navigator/settings.py:1226
 "Utilities > Services (not DN's)" = "도구 > 서비스 (DN에 없음)"
-# navigator/settings.py:1230
+# navigator/settings.py:1244
 "Utilities > System monitor (not DN's)" = "도구 > 시스템 모니터 (DN에 없음)"
-# navigator/settings.py:1242
+# navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "옵션 > 구성 > 통신 (DN의 cmSetupModem)"
-# navigator/settings.py:1481
+# navigator/settings.py:1544
 "Settings could not be saved to {path}: {error}. They stay for this session." = "설정을 {path}에 저장할 수 없습니다: {error}. 이번 세션에는 유지됩니다."
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "{name}의 변경 사항을 쓸 수 없습니다: {error}"
@@ -3809,25 +3839,27 @@ flag = "KR"
 "Archive password" = "압축 파일 암호"
 # navigator/widgets/drives/archives.py:96
 "{name} is not an archive Navigator can read" = "{name}은(는) Navigator가 읽을 수 있는 압축 파일이 아닙니다"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:109
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
+"{protocol} link" = "{protocol} 링크"
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "공유/디렉터리(~S~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:113
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
 "~E~ndpoint" = "엔드포인트(~E~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:114
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
 "~A~ccess key" = "액세스 키(~A~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:115, navigator/widgets/drives/link_manager/link_manager.py:248
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
 "~B~ucket/dir" = "버킷/디렉터리(~B~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:123
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "컨테이너(~C~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:128
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
 "~S~erial" = "시리얼(~S~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:132
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "원격(~R~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:74
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "GVfs/KIO 링크 ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:75
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "GVfs/KIO 링크 편집 ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:116
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
 "Encrypt with ~T~LS (HTTPS)" = "TLS로 암호화 (HTTPS)(~T~)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "SSH 링크 편집 (SFTP)"
@@ -3859,15 +3891,15 @@ flag = "KR"
 "rclone remote" = "rclone 원격"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "Edit rclone remote link" = "rclone 원격 링크 편집"
-# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:226
+# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "GVfs/KIO 링크"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, webdav://, gdrive://...)" = "URI(~U~) (mtp://, webdav://, gdrive://...)"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, dav://, google-drive://...)" = "URI(~U~) (mtp://, dav://, google-drive://...)"
-# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:547
+# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:562
 "{uri} is no place KIO reaches. It knows {schemes}" = "{uri}은(는) KIO가 닿을 수 없는 곳입니다. 아는 것: {schemes}"
-# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:548
+# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:563
 "{uri} is no place GVfs reaches. It knows {schemes}" = "{uri}은(는) GVfs가 닿을 수 없는 곳입니다. 아는 것: {schemes}"
 # navigator/widgets/drives/disk_image.py:138
 "{n} file system mounted" = ["파일 시스템 {n}개를 마운트했습니다"]
@@ -3907,119 +3939,119 @@ flag = "KR"
 "~A~ccept" = "수락(~A~)"
 # navigator/widgets/drives/host_key_query/host_key_query.py:20
 "The authenticity of host {host} can't be established.\n{type} key fingerprint is\n{fingerprint}" = "호스트 {host}의 진위를 확인할 수 없습니다.\n{type} 키 지문:\n{fingerprint}"
-# navigator/widgets/drives/link_manager/link_manager.py:233
+# navigator/widgets/drives/link_manager/link_manager.py:248
 "Added to Remote shell's ssh command, after Communications' own (-Y); SSH link's panel reads ~/.ssh/config alone" = "원격 셸의 ssh 명령에 통신 설정 옵션(-Y) 뒤로 추가됩니다. SSH 링크 패널은 ~/.ssh/config만 읽습니다"
-# navigator/widgets/drives/link_manager/link_manager.py:237
+# navigator/widgets/drives/link_manager/link_manager.py:252
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "패널 연결과 원격 셸의 ssh로 여는 포트 포워딩 (-L, -R, -D)"
-# navigator/widgets/drives/link_manager/link_manager.py:240
-"Put your public key on the server (ssh-copy-id), so no password is asked" = "공개 키를 서버에 둡니다 (ssh-copy-id). 그러면 암호를 묻지 않습니다"
-# navigator/widgets/drives/link_manager/link_manager.py:244
-"Sh~a~re/dir" = "공유/디렉터리(~A~)"
-# navigator/widgets/drives/link_manager/link_manager.py:246
-"End~p~oint" = "엔드포인트(~P~)"
-# navigator/widgets/drives/link_manager/link_manager.py:247
-"Access ~k~ey" = "액세스 키(~K~)"
-# navigator/widgets/drives/link_manager/link_manager.py:254
-"Cont~a~iner" = "컨테이너(~A~)"
 # navigator/widgets/drives/link_manager/link_manager.py:255
-"Use~r~" = "사용자(~R~)"
-# navigator/widgets/drives/link_manager/link_manager.py:258
-"Se~r~ial" = "시리얼(~R~)"
+"Put your public key on the server (ssh-copy-id), so no password is asked" = "공개 키를 서버에 둡니다 (ssh-copy-id). 그러면 암호를 묻지 않습니다"
+# navigator/widgets/drives/link_manager/link_manager.py:259
+"Sh~a~re/dir" = "공유/디렉터리(~A~)"
 # navigator/widgets/drives/link_manager/link_manager.py:261
-"Empty: the container's working directory, or a device's /sdcard" = "비우면: 컨테이너의 작업 디렉터리, 또는 기기의 /sdcard"
-# navigator/widgets/drives/link_manager/link_manager.py:264
-"Re~m~ote" = "원격(~M~)"
-# navigator/widgets/drives/link_manager/link_manager.py:265
-"A remote's name, as rclone config set it up" = "rclone config로 설정한 원격 이름"
-# navigator/widgets/drives/link_manager/link_manager.py:268
-"Empty: the remote's root" = "비우면: 원격의 루트"
+"End~p~oint" = "엔드포인트(~P~)"
+# navigator/widgets/drives/link_manager/link_manager.py:262
+"Access ~k~ey" = "액세스 키(~K~)"
+# navigator/widgets/drives/link_manager/link_manager.py:269
+"Cont~a~iner" = "컨테이너(~A~)"
 # navigator/widgets/drives/link_manager/link_manager.py:270
-"Set up, change or remove remotes with rclone config, in a window" = "rclone config로 원격을 설정, 변경, 제거 (창에서)"
-# navigator/widgets/drives/link_manager/link_manager.py:538
-"Type a host to connect to" = "연결할 호스트를 입력하십시오"
-# navigator/widgets/drives/link_manager/link_manager.py:541
-"Type a URI to connect to" = "연결할 URI를 입력하십시오"
-# navigator/widgets/drives/link_manager/link_manager.py:185
-"Remote shell" = "원격 셸"
+"Use~r~" = "사용자(~R~)"
+# navigator/widgets/drives/link_manager/link_manager.py:273
+"Se~r~ial" = "시리얼(~R~)"
+# navigator/widgets/drives/link_manager/link_manager.py:276
+"Empty: the container's working directory, or a device's /sdcard" = "비우면: 컨테이너의 작업 디렉터리, 또는 기기의 /sdcard"
+# navigator/widgets/drives/link_manager/link_manager.py:279
+"Re~m~ote" = "원격(~M~)"
+# navigator/widgets/drives/link_manager/link_manager.py:280
+"A remote's name, as rclone config set it up" = "rclone config로 설정한 원격 이름"
 # navigator/widgets/drives/link_manager/link_manager.py:283
-"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "예: mtp://Phone/, webdav://host/dir, gdrive://you@gmail.com/"
+"Empty: the remote's root" = "비우면: 원격의 루트"
 # navigator/widgets/drives/link_manager/link_manager.py:285
+"Set up, change or remove remotes with rclone config, in a window" = "rclone config로 원격을 설정, 변경, 제거 (창에서)"
+# navigator/widgets/drives/link_manager/link_manager.py:553
+"Type a host to connect to" = "연결할 호스트를 입력하십시오"
+# navigator/widgets/drives/link_manager/link_manager.py:556
+"Type a URI to connect to" = "연결할 URI를 입력하십시오"
+# navigator/widgets/drives/link_manager/link_manager.py:200
+"Remote shell" = "원격 셸"
+# navigator/widgets/drives/link_manager/link_manager.py:298
+"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "예: mtp://Phone/, webdav://host/dir, gdrive://you@gmail.com/"
+# navigator/widgets/drives/link_manager/link_manager.py:300
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "예: mtp://Phone/, dav://host/dir, google-drive://you@gmail.com/"
-# navigator/widgets/drives/link_manager/link_manager.py:299
+# navigator/widgets/drives/link_manager/link_manager.py:314
 "New" = "새로"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
+# navigator/widgets/drives/link_manager/link_manager.py:314, navigator/widgets/editor/commands.py:762
 "Save" = "저장"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "실행 중"
-# navigator/widgets/drives/link_manager/link_manager.py:389
+# navigator/widgets/drives/link_manager/link_manager.py:404
 "No device is attached (is USB debugging on?)" = "연결된 기기가 없습니다 (USB 디버깅이 켜져 있습니까?)"
-# navigator/widgets/drives/link_manager/link_manager.py:533
+# navigator/widgets/drives/link_manager/link_manager.py:548
 "Type a device's serial, or choose one below" = "기기 시리얼을 입력하거나 아래에서 고르십시오"
-# navigator/widgets/drives/link_manager/link_manager.py:535
+# navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "원격 이름을 입력하거나 아래에서 고르십시오"
-# navigator/widgets/drives/link_manager/link_manager.py:537
+# navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "컨테이너 이름을 입력하거나 아래에서 고르십시오"
-# navigator/widgets/drives/link_manager/link_manager.py:724
+# navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id가 설치되어 있지 않습니다 (OpenSSH 클라이언트에 포함)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (HTTPS)" = "TLS로 암호화 (HTTPS)(~Y~)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "TLS로 암호화 (FTPS)(~Y~)"
-# navigator/widgets/drives/link_manager/link_manager.py:390
+# navigator/widgets/drives/link_manager/link_manager.py:405
 "rclone has no remotes: Configure... sets one up" = "rclone에 원격이 없습니다: 설정...으로 만드십시오"
-# navigator/widgets/drives/link_manager/link_manager.py:391
+# navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "실행 중인 컨테이너가 없습니다"
-# navigator/widgets/drives/link_manager/link_manager.py:632
+# navigator/widgets/drives/link_manager/link_manager.py:647
 "Type its URI, then New keeps it" = "URI를 입력한 뒤 새로를 누르면 보관합니다"
-# navigator/widgets/drives/link_manager/link_manager.py:642
+# navigator/widgets/drives/link_manager/link_manager.py:657
 "New connection" = "새 연결"
-# navigator/widgets/drives/link_manager/link_manager.py:676
+# navigator/widgets/drives/link_manager/link_manager.py:691
 "\"{name}\" saved" = "\"{name}\" 저장됨"
-# navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards ({n})..." = "포워딩 ({n})(~F~)..."
-# navigator/widgets/drives/link_manager/link_manager.py:778
+# navigator/widgets/drives/link_manager/link_manager.py:793
 "\"{name}\" deleted" = "\"{name}\" 삭제됨"
-# navigator/widgets/drives/link_manager/link_manager.py:189
+# navigator/widgets/drives/link_manager/link_manager.py:204
 "Remote shell: {protocol}" = "원격 셸: {protocol}"
-# navigator/widgets/drives/link_manager/link_manager.py:342
+# navigator/widgets/drives/link_manager/link_manager.py:357
 "Changed — Save keeps it" = "바뀜 — 저장하면 보관합니다"
-# navigator/widgets/drives/link_manager/link_manager.py:360, navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "연결됨"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375
 "Configured" = "설정됨"
-# navigator/widgets/drives/link_manager/link_manager.py:667
+# navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "\"{name}\"이라는 연결이 이미 있습니다"
-# navigator/widgets/drives/link_manager/link_manager.py:344
+# navigator/widgets/drives/link_manager/link_manager.py:359
 "Not saved — New keeps it" = "저장 안 됨 — 새로를 누르면 보관합니다"
-# navigator/widgets/drives/link_manager/link_manager.py:574
+# navigator/widgets/drives/link_manager/link_manager.py:589
 "Save changes" = "변경 사항 저장"
-# navigator/widgets/drives/link_manager/link_manager.py:760
+# navigator/widgets/drives/link_manager/link_manager.py:775
 "Key to copy" = "복사할 키"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "Copy key" = "키 복사"
-# navigator/widgets/drives/link_manager/link_manager.py:575
+# navigator/widgets/drives/link_manager/link_manager.py:590
 "Save changes to \"{name}\"?" = "\"{name}\"의 변경 사항을 저장하시겠습니까?"
-# navigator/widgets/drives/link_manager/link_manager.py:771, navigator/widgets/drives/links_dialog/links_dialog.py:165
+# navigator/widgets/drives/link_manager/link_manager.py:786, navigator/widgets/drives/links_dialog/links_dialog.py:177
 "Delete the link \"{name}\"?" = "링크 \"{name}\"을(를) 삭제하시겠습니까?"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "There is no public key in {directory}. Make {key} (ed25519) and copy it?" = "{directory}에 공개 키가 없습니다. {key} (ed25519)를 만들어 복사하시겠습니까?"
-# navigator/widgets/drives/links_dialog/links_dialog.py:117, navigator/widgets/manager/manager/helpers.py:316
+# navigator/widgets/drives/links_dialog/links_dialog.py:126, navigator/widgets/manager/manager/helpers.py:343
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "새 GVfs/KIO 링크 (MTP, WebDAV...)(~G~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "새 SSH 링크 (SFTP)(~N~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "New ~F~TP link..." = "새 FTP 링크(~F~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "새 SMB 링크 (Windows 공유)(~M~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~3~ link (Amazon S3)..." = "새 S3 링크 (Amazon S3)(~3~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:300
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "새 Docker 컨테이너 링크(~D~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:301
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
 "New ~P~odman container link..." = "새 Podman 컨테이너 링크(~P~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:302
+# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
 "New ~A~ndroid device link (adb)..." = "새 Android 기기 링크 (adb)(~A~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:124
+# navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "새 링크"
 # navigator/widgets/drives/use_file.py:137
 "{n} file was changed. Upload it back?" = ["파일 {n}개가 바뀌었습니다. 다시 올리시겠습니까?"]
@@ -4029,9 +4061,9 @@ flag = "KR"
 "{names} changed there since it was fetched. Overwrite it?" = "{names}이(가) 가져온 뒤 저쪽에서 바뀌었습니다. 덮어쓰시겠습니까?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name}이(가) 바뀌었습니다. {place}에 다시 올리시겠습니까?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:778, navigator/widgets/editor/edit_window/edit_window.py:1332 ...
 "Warning" = "경고"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:417 ...
 "Cannot write {path}: {error}" = "{path}에 쓸 수 없습니다: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "올리기"
@@ -4047,7 +4079,7 @@ flag = "KR"
 "Copy block" = "블록 복사"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "블록 이동"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:104
 "Indent" = "들여쓰기"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "내어쓰기"
@@ -4189,8 +4221,6 @@ flag = "KR"
 "Save all" = "모두 저장"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "프로젝트 트리"
-# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "언어 서버"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "다음 문제"
 # navigator/widgets/editor/commands.py:799
@@ -4209,63 +4239,63 @@ flag = "KR"
 "Complete" = "완성"
 # navigator/widgets/editor/commands.py:853
 "Parameter info" = "매개변수 정보"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:203
+# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
 "Rename symbol" = "심볼 이름 바꾸기"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:268
+# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
 "Code actions" = "코드 작업"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{line}번 줄의 {char} (U+{code:04X})는 {encoding}(으)로 쓸 수 없습니다"
-# navigator/widgets/editor/edit_window/edit_window.py:571
+# navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "SmartPad에서는 안 됩니다"
-# navigator/widgets/editor/edit_window/edit_window.py:573
+# navigator/widgets/editor/edit_window/edit_window.py:586
 "Only for Markdown and HTML files" = "Markdown 및 HTML 파일 전용"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "제목 없음"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
+# navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "표시한 블록이 없습니다"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "Copy block to" = "블록 복사 위치"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "File ~N~ame" = "파일 이름(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "Paste from File" = "파일에서 붙여넣기"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "~P~aste from" = "붙여넣을 파일(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542
 "Open a File" = "파일 열기"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "다른 이름으로 저장"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "다른 이름으로 저장(~S~)"
 # navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:618
+# navigator/widgets/editor/edit_window/edit_window.py:631
 "Drag to resize the preview" = "드래그하여 미리 보기 크기 조절"
-# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+# navigator/widgets/editor/edit_window/edit_window.py:631, navigator/widgets/manager/manager/sides.py:280
 "Double-click to split them evenly" = "더블 클릭하면 균등하게 나눕니다"
 # navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "편집 - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:779, navigator/widgets/manager/manager/encoding.py:552, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "파일 {name}이(가)\n이미 있습니다.\n덮어쓰시겠습니까?"
-# navigator/widgets/editor/edit_window/edit_window.py:1121
+# navigator/widgets/editor/edit_window/edit_window.py:1141
 "Print {n} line?" = ["{n}줄을 인쇄하시겠습니까?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1129
+# navigator/widgets/editor/edit_window/edit_window.py:1149
 "Cannot print: {error}" = "인쇄할 수 없습니다: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:395
+# navigator/widgets/editor/edit_window/edit_window.py:399
 "Confirm file save" = "파일 저장 확인"
-# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "검색 문자열을 찾을 수 없습니다"
-# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1062, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "정보"
-# navigator/widgets/editor/edit_window/edit_window.py:1042
+# navigator/widgets/editor/edit_window/edit_window.py:1062
 "{n} replace made" = ["{n}개 바꿨습니다"]
-# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1206, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "{path}을(를) 열 수 없습니다: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:793
+# navigator/widgets/editor/edit_window/edit_window.py:806
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "파일 {name}은(는)\n읽기 전용입니다.\n그래도 수정하시겠습니까?"
-# navigator/widgets/editor/edit_window/edit_window.py:1313
+# navigator/widgets/editor/edit_window/edit_window.py:1333
 "File {name} was modified. Save?" = "파일 {name}이(가) 수정되었습니다. 저장하시겠습니까?"
-# navigator/widgets/editor/edit_window/edit_window.py:396
+# navigator/widgets/editor/edit_window/edit_window.py:400
 "Save file {name}?" = "파일 {name}을(를) 저장하시겠습니까?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "이 작업에는 세로 블록이 필요합니다"
@@ -4335,15 +4365,15 @@ flag = "KR"
 "Sa~v~e" = "저장(~V~)"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "일부 변경은 적용되지 않았습니다: 만들거나 이름을 바꾸거나 지울 파일"
-# navigator/widgets/editor/file_editor/refactoring.py:161
+# navigator/widgets/editor/file_editor/refactoring.py:165
 "Formatting changed nothing" = "서식 지정으로 바뀐 것이 없습니다"
-# navigator/widgets/editor/file_editor/refactoring.py:200, navigator/widgets/editor/file_editor/refactoring.py:195
+# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
 "This cannot be renamed" = "이것은 이름을 바꿀 수 없습니다"
-# navigator/widgets/editor/file_editor/refactoring.py:202, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
+# navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "새 이름(~N~)"
-# navigator/widgets/editor/file_editor/refactoring.py:212
+# navigator/widgets/editor/file_editor/refactoring.py:216
 "Nothing was renamed" = "이름을 바꾼 것이 없습니다"
-# navigator/widgets/editor/file_editor/refactoring.py:248
+# navigator/widgets/editor/file_editor/refactoring.py:252
 "The language server offers nothing to do here" = "언어 서버가 여기서 제안하는 작업이 없습니다"
 # navigator/widgets/editor/file_editor/symbols.py:113
 "This text is not open on a language server" = "이 텍스트는 언어 서버에서 열려 있지 않습니다"
@@ -4393,63 +4423,63 @@ flag = "KR"
 "~S~ave with encoding" = "인코딩 지정해 저장(~S~)"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "파일 쓰는 중"
-# navigator/widgets/editor/option_items.py:133
+# navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:128
+# navigator/widgets/editor/option_items.py:129
 "Img" = "그림"
-# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:132
+# navigator/widgets/editor/option_items.py:133
 "RST" = "RST"
-# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+# navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "텍스트"
-# navigator/widgets/editor/option_items.py:101
-"Insert or overwrite" = "삽입 또는 덮어쓰기"
-# navigator/widgets/editor/option_items.py:103
-"Indent new lines automatically" = "새 줄 자동 들여쓰기"
-# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
-"Wrap" = "줄"
-# navigator/widgets/editor/option_items.py:108
-"Wrap lines at the right margin" = "오른쪽 여백에서 줄 바꿈"
-# navigator/widgets/editor/option_items.py:109
-"Brk" = "괄호"
-# navigator/widgets/editor/option_items.py:109
-"Close brackets automatically" = "괄호 자동 닫기"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Hi" = "강조"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Highlight the syntax" = "구문 강조"
-# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
-"Show hidden characters" = "숨은 문자 표시"
-# navigator/widgets/editor/option_items.py:150, navigator/settings.py
-"Wrap long lines" = "긴 줄 바꿈"
-# navigator/widgets/editor/option_items.py:100
-"Ovr" = "덮어"
-# navigator/widgets/editor/option_items.py:100
-"Ins" = "삽입"
 # navigator/widgets/editor/option_items.py:102
+"Insert or overwrite" = "삽입 또는 덮어쓰기"
+# navigator/widgets/editor/option_items.py:104
+"Indent new lines automatically" = "새 줄 자동 들여쓰기"
+# navigator/widgets/editor/option_items.py:109, navigator/widgets/editor/option_items.py:154
+"Wrap" = "줄"
+# navigator/widgets/editor/option_items.py:109
+"Wrap lines at the right margin" = "오른쪽 여백에서 줄 바꿈"
+# navigator/widgets/editor/option_items.py:110
+"Brk" = "괄호"
+# navigator/widgets/editor/option_items.py:110
+"Close brackets automatically" = "괄호 자동 닫기"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Hi" = "강조"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Highlight the syntax" = "구문 강조"
+# navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156
+"Show hidden characters" = "숨은 문자 표시"
+# navigator/widgets/editor/option_items.py:154, navigator/settings.py
+"Wrap long lines" = "긴 줄 바꿈"
+# navigator/widgets/editor/option_items.py:101
+"Ovr" = "덮어"
+# navigator/widgets/editor/option_items.py:101
+"Ins" = "삽입"
+# navigator/widgets/editor/option_items.py:103
 "Line or column blocks" = "줄 또는 열 블록"
-# navigator/widgets/editor/option_items.py:107
+# navigator/widgets/editor/option_items.py:108
 "Tab types tab characters" = "Tab 키로 탭 문자 입력"
-# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+# navigator/widgets/editor/option_items.py:119, navigator/widgets/editor/option_items.py:159
 "File type for highlighting" = "강조용 파일 형식"
-# navigator/widgets/editor/option_items.py:149
-"View as text, hex or dump" = "텍스트, 16진, 덤프로 보기"
 # navigator/widgets/editor/option_items.py:153
+"View as text, hex or dump" = "텍스트, 16진, 덤프로 보기"
+# navigator/widgets/editor/option_items.py:157
 "Character encoding" = "문자 인코딩"
-# navigator/widgets/editor/option_items.py:159
+# navigator/widgets/editor/option_items.py:163
 "Show the markup rendered" = "마크업을 렌더링해 표시"
-# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "탭"
-# navigator/widgets/editor/option_items.py:115
+# navigator/widgets/editor/option_items.py:116
 "Split" = "분할"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Hex" = "16진"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Dump" = "덤프"
-# navigator/widgets/editor/preview_view/preview_view.py:138
+# navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "너무 커서 렌더링할 수 없음"
 # navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "프로젝트 - {name}"
@@ -4611,7 +4641,7 @@ flag = "KR"
 "Speed {n:,} file/s" = ["속도 {n:,}파일/s"]
 # navigator/widgets/file_ops/delete_progress/delete_progress.py:40
 "{done:,} of {total:,} ({percent}%)" = "{total:,} 중 {done:,} ({percent}%)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:804
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "키"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
 "Name at least one recipient." = "받는 사람을 하나 이상 지정하십시오."
@@ -4753,11 +4783,11 @@ flag = "KR"
 "This is the first page" = "첫 페이지입니다"
 # navigator/widgets/help/help_window/help_window.py:139
 "No link is selected" = "선택한 링크가 없습니다"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~O~riginal size" = "원래 크기(~O~)"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "Pa~c~ked size" = "압축 크기(~C~)"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~R~atio" = "압축률(~R~)"
 # navigator/widgets/manager/commands.py:29
 "View" = "보기"
@@ -4767,7 +4797,7 @@ flag = "KR"
 "Ren" = "이름"
 # navigator/widgets/manager/commands.py:91
 "SymLnk" = "링크"
-# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:499
+# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:539
 "Attr" = "속성"
 # navigator/widgets/manager/commands.py:145
 "MkDir" = "생성"
@@ -4811,7 +4841,7 @@ flag = "KR"
 "Testing {name}" = "{name} 검사 중"
 # navigator/widgets/manager/manager/archives.py:250
 "No errors found in {name}" = "{name}에서 오류를 찾지 못했습니다"
-# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:535, navigator/widgets/manager/manager/encoding.py:786 ...
+# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:565, navigator/widgets/manager/manager/encoding.py:848 ...
 "and {n} more" = ["외 {n}개"]
 # navigator/widgets/manager/manager/archives.py:255
 "{n} error found in {name}:" = ["{name}에서 오류 {n}개를 찾았습니다:"]
@@ -4825,203 +4855,203 @@ flag = "KR"
 "Comparing files" = "파일 비교 중"
 # navigator/widgets/manager/manager/compare.py:91
 "Both panels show the same directory." = "두 패널이 같은 디렉터리를 보여 줍니다."
-# navigator/widgets/manager/manager/copying.py:261
+# navigator/widgets/manager/manager/copying.py:263
 "To {path}" = "대상 {path}"
-# navigator/widgets/manager/manager/copying.py:66
+# navigator/widgets/manager/manager/copying.py:68
 "Print {n} file?" = ["파일 {n}개를 인쇄하시겠습니까?"]
-# navigator/widgets/manager/manager/copying.py:250
-"~C~opy here" = "여기에 복사(~C~)"
-# navigator/widgets/manager/manager/copying.py:251
-"~M~ove here" = "여기로 이동(~M~)"
 # navigator/widgets/manager/manager/copying.py:252
-"~S~ymlink here" = "여기에 심볼릭 링크(~S~)"
+"~C~opy here" = "여기에 복사(~C~)"
 # navigator/widgets/manager/manager/copying.py:253
+"~M~ove here" = "여기로 이동(~M~)"
+# navigator/widgets/manager/manager/copying.py:254
+"~S~ymlink here" = "여기에 심볼릭 링크(~S~)"
+# navigator/widgets/manager/manager/copying.py:255
 "~R~elative symlink here" = "여기에 상대 심볼릭 링크(~R~)"
-# navigator/widgets/manager/manager/copying.py:225
+# navigator/widgets/manager/manager/copying.py:227
 "Do you wish to move {n} file to the Trash?" = ["파일 {n}개를 휴지통으로 옮기시겠습니까?"]
-# navigator/widgets/manager/manager/copying.py:230
+# navigator/widgets/manager/manager/copying.py:232
 "Do you wish to delete {n} file?" = ["파일 {n}개를 삭제하시겠습니까?"]
-# navigator/widgets/manager/manager/copying.py:64
+# navigator/widgets/manager/manager/copying.py:66
 "Print file {name}?" = "파일 {name}을(를) 인쇄하시겠습니까?"
-# navigator/widgets/manager/manager/copying.py:381
+# navigator/widgets/manager/manager/copying.py:404
 "Times, permissions or owner were not kept on {n} file: {path}: {reason}" = ["파일 {n}개에 시각, 권한, 소유자를 유지하지 못했습니다: {path}: {reason}"]
-# navigator/widgets/manager/manager/copying.py:223
+# navigator/widgets/manager/manager/copying.py:225
 "Do you wish to move {name} to the Trash?" = "{name}을(를) 휴지통으로 옮기시겠습니까?"
-# navigator/widgets/manager/manager/copying.py:228
+# navigator/widgets/manager/manager/copying.py:230
 "Do you wish to delete {name}?" = "{name}을(를) 삭제하시겠습니까?"
-# navigator/widgets/manager/manager/copying.py:483, navigator/lib/appearance/palette.py
+# navigator/widgets/manager/manager/copying.py:514, navigator/lib/appearance/palette.py
 "Navigator" = "Navigator"
-# navigator/widgets/manager/manager/copying.py:584, navigator/widgets/manager/manager/copying.py:594
+# navigator/widgets/manager/manager/copying.py:622, navigator/widgets/manager/manager/copying.py:632
 "Finished" = "끝났습니다"
-# navigator/widgets/manager/manager/copying.py:594, navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:632, navigator/widgets/manager/manager/copying.py:624
 "Stopped" = "중지했습니다"
-# navigator/widgets/manager/manager/copying.py:516
+# navigator/widgets/manager/manager/copying.py:547
 "Waiting for an answer" = "응답 대기 중"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:44
 "Failed" = "실패했습니다"
-# navigator/widgets/manager/manager/copying.py:584
+# navigator/widgets/manager/manager/copying.py:622
 "Finished: {what}" = "끝남: {what}"
-# navigator/widgets/manager/manager/copying.py:615, navigator/widgets/manager/manager/links.py:115
+# navigator/widgets/manager/manager/copying.py:653, navigator/widgets/manager/manager/links.py:124
 "Would you like to create directory {path}?" = "디렉터리 {path}을(를) 만드시겠습니까?"
-# navigator/widgets/manager/manager/copying.py:621
+# navigator/widgets/manager/manager/copying.py:659
 "There is not enough room\non {drive} to copy\nfile {name}. Copy other files?" = "{drive}에\n파일 {name}을(를) 복사할\n공간이 부족합니다. 다른 파일을 복사하시겠습니까?"
-# navigator/widgets/manager/manager/copying.py:515
+# navigator/widgets/manager/manager/copying.py:546
 "Waiting for an answer: {what}" = "응답 대기 중: {what}"
-# navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:624
 "Stopped: {what}" = "중지됨: {what}"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626
 "Failed: {what}" = "실패: {what}"
-# navigator/widgets/manager/manager/copying.py:551
+# navigator/widgets/manager/manager/copying.py:582
 "Abort operation?" = "작업을 중단하시겠습니까?"
-# navigator/widgets/manager/manager/copying.py:93
+# navigator/widgets/manager/manager/copying.py:95
 "Cannot print {name}: {reason}" = "{name}을(를) 인쇄할 수 없습니다: {reason}"
-# navigator/widgets/manager/manager/encoding.py:388
+# navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "체크섬 계산 중"
-# navigator/widgets/manager/manager/encoding.py:572
+# navigator/widgets/manager/manager/encoding.py:602
 "Encrypting" = "암호화 중"
-# navigator/widgets/manager/manager/encoding.py:631
+# navigator/widgets/manager/manager/encoding.py:685
 "Decrypting" = "복호화 중"
-# navigator/widgets/manager/manager/encoding.py:725
+# navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "변환 중"
-# navigator/widgets/manager/manager/encoding.py:830
+# navigator/widgets/manager/manager/encoding.py:892
 "{n} file already exists.\nOK to overwrite it?" = ["파일 {n}개가 이미 있습니다.\n덮어쓰시겠습니까?"]
-# navigator/widgets/manager/manager/encoding.py:537
+# navigator/widgets/manager/manager/encoding.py:567
 "{n} file could not be read:" = ["파일 {n}개를 읽을 수 없습니다:"]
-# navigator/widgets/manager/manager/encoding.py:812
+# navigator/widgets/manager/manager/encoding.py:874
 "{n} file converted" = ["파일 {n}개 변환됨"]
-# navigator/widgets/manager/manager/encoding.py:813
+# navigator/widgets/manager/manager/encoding.py:875
 "{n} file already so" = ["파일 {n}개는 이미 그러함"]
-# navigator/widgets/manager/manager/encoding.py:825
+# navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "텍스트 변환"
-# navigator/widgets/manager/manager/encoding.py:848
+# navigator/widgets/manager/manager/encoding.py:910
 "wrong passphrase" = "암호문이 틀림"
-# navigator/widgets/manager/manager/encoding.py:850
+# navigator/widgets/manager/manager/encoding.py:912
 "no secret key for it" = "그에 맞는 비밀 키 없음"
-# navigator/widgets/manager/manager/encoding.py:60
+# navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "{name} 인코딩 중"
-# navigator/widgets/manager/manager/encoding.py:113
+# navigator/widgets/manager/manager/encoding.py:119
 "Decoding {name}" = "{name} 디코딩 중"
-# navigator/widgets/manager/manager/encoding.py:764
+# navigator/widgets/manager/manager/encoding.py:826
 "Convert them as root?" = "root로 변환하시겠습니까?"
-# navigator/widgets/manager/manager/encoding.py:787
+# navigator/widgets/manager/manager/encoding.py:849
 "{n} file was refused permission:" = ["파일 {n}개의 권한이 거부되었습니다:"]
-# navigator/widgets/manager/manager/encoding.py:806
+# navigator/widgets/manager/manager/encoding.py:868
 "looks binary" = "바이너리로 보임"
-# navigator/widgets/manager/manager/encoding.py:807
+# navigator/widgets/manager/manager/encoding.py:869
 "not UTF-8, and no encoding was chosen to read it as" = "UTF-8이 아니고, 읽을 인코딩도 고르지 않았음"
-# navigator/widgets/manager/manager/encoding.py:810
+# navigator/widgets/manager/manager/encoding.py:872
 "too large" = "너무 큼"
-# navigator/widgets/manager/manager/encoding.py:816
+# navigator/widgets/manager/manager/encoding.py:878
 "{n} file left alone:" = ["파일 {n}개는 그대로 두었습니다:"]
-# navigator/widgets/manager/manager/encoding.py:817
+# navigator/widgets/manager/manager/encoding.py:879
 "{n} file could not be converted:" = ["파일 {n}개를 변환할 수 없습니다:"]
-# navigator/widgets/manager/manager/encoding.py:279
+# navigator/widgets/manager/manager/encoding.py:298
 "The input file is too small to UU-Encode." = "입력 파일이 너무 작아 UU 인코딩할 수 없습니다."
-# navigator/widgets/manager/manager/encoding.py:431
+# navigator/widgets/manager/manager/encoding.py:457
 "{n} checksum file already exists.\nOK to overwrite it?" = ["체크섬 파일 {n}개가 이미 있습니다.\n덮어쓰시겠습니까?"]
-# navigator/widgets/manager/manager/encoding.py:458
+# navigator/widgets/manager/manager/encoding.py:488
 "{n} checksum file could not be written:" = ["체크섬 파일 {n}개를 쓸 수 없습니다:"]
-# navigator/widgets/manager/manager/encoding.py:486
+# navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "체크섬 검증 중"
-# navigator/widgets/manager/manager/encoding.py:589
+# navigator/widgets/manager/manager/encoding.py:621
 "Encrypt them as root?" = "root로 암호화하시겠습니까?"
-# navigator/widgets/manager/manager/encoding.py:600
+# navigator/widgets/manager/manager/encoding.py:640
 "{n} file could not be encrypted:" = ["파일 {n}개를 암호화할 수 없습니다:"]
-# navigator/widgets/manager/manager/encoding.py:660
+# navigator/widgets/manager/manager/encoding.py:716
 "Decrypt them as root?" = "root로 복호화하시겠습니까?"
-# navigator/widgets/manager/manager/encoding.py:664
+# navigator/widgets/manager/manager/encoding.py:720
 "The passphrase is wrong. Type it again:" = "암호문이 틀렸습니다. 다시 입력:"
-# navigator/widgets/manager/manager/encoding.py:666
+# navigator/widgets/manager/manager/encoding.py:722
 "{n} file needs a passphrase:" = ["파일 {n}개에 암호문이 필요합니다:"]
-# navigator/widgets/manager/manager/encoding.py:693
+# navigator/widgets/manager/manager/encoding.py:750
 "{n} file could not be decrypted:" = ["파일 {n}개를 복호화할 수 없습니다:"]
-# navigator/widgets/manager/manager/encoding.py:352
+# navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "{name} 나누는 중"
-# navigator/widgets/manager/manager/encoding.py:442
+# navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "체크섬 파일을 root로 쓰시겠습니까?"
-# navigator/widgets/manager/manager/encoding.py:667
+# navigator/widgets/manager/manager/encoding.py:723
 "Passphrase" = "암호문"
-# navigator/widgets/manager/manager/encoding.py:808
+# navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "인코딩이 {place}의 문자를 쓸 수 없음"
-# navigator/widgets/manager/manager/encoding.py:337
+# navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "{name} 합치는 중"
-# navigator/widgets/manager/manager/encoding.py:639, navigator/widgets/manager/manager/manager.py:527
+# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
 "No encrypted file is tagged or at the cursor" = "표시했거나 커서에 있는 암호화 파일이 없습니다"
-# navigator/widgets/manager/manager/erasing.py:113
-"OK to move {n} file to the Trash?" = ["파일 {n}개를 휴지통으로 옮겨도 됩니까?"]
 # navigator/widgets/manager/manager/erasing.py:115
+"OK to move {n} file to the Trash?" = ["파일 {n}개를 휴지통으로 옮겨도 됩니까?"]
+# navigator/widgets/manager/manager/erasing.py:117
 "OK to delete {n} file?" = ["파일 {n}개를 삭제해도 됩니까?"]
-# navigator/widgets/manager/manager/helpers.py:97
+# navigator/widgets/manager/manager/helpers.py:115
 "Copy {n} file to {target}" = ["파일 {n}개를 {target}에 복사"]
-# navigator/widgets/manager/manager/helpers.py:238
+# navigator/widgets/manager/manager/helpers.py:256
 "Only on the local disk" = "로컬 디스크에서만"
 # navigator/widgets/manager/manager/helpers.py:38
 "T~y~pe" = "종류(~Y~)"
-# navigator/widgets/manager/manager/helpers.py:94
+# navigator/widgets/manager/manager/helpers.py:112
 "Erase {n} file" = ["파일 {n}개 지우기"]
-# navigator/widgets/manager/manager/helpers.py:96
+# navigator/widgets/manager/manager/helpers.py:114
 "Move {n} file to {target}" = ["파일 {n}개를 {target}(으)로 이동"]
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
 "Simple" = "간단히"
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29
 "Detailed" = "자세히"
-# navigator/widgets/manager/manager/helpers.py:237
+# navigator/widgets/manager/manager/helpers.py:255
 "Not as root: the command runs as you" = "root가 아님: 명령은 현재 사용자로 실행됩니다"
-# navigator/widgets/manager/manager/helpers.py:274
+# navigator/widgets/manager/manager/helpers.py:292
 "~L~ink" = "링크(~L~)"
-# navigator/widgets/manager/manager/helpers.py:320
+# navigator/widgets/manager/manager/helpers.py:347
 "Needs the desktop's gio or KDE's kioclient command" = "데스크톱의 gio나 KDE의 kioclient 명령이 필요합니다"
-# navigator/widgets/manager/manager/helpers.py:138
+# navigator/widgets/manager/manager/helpers.py:156
 "Hidden files are not shown" = "숨김 파일을 표시하지 않음"
-# navigator/widgets/manager/manager/helpers.py:140
+# navigator/widgets/manager/manager/helpers.py:158
 "The directories below are shown the same way" = "아래 디렉터리도 같게 표시"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~R~emove this folder" = "이 폴더 제거(~R~)"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~A~dd this folder" = "이 폴더 추가(~A~)"
-# navigator/widgets/manager/manager/helpers.py:91
+# navigator/widgets/manager/manager/helpers.py:109
 "Copy {name} to {target}" = "{name}을(를) {target}에 복사"
-# navigator/widgets/manager/manager/helpers.py:117
+# navigator/widgets/manager/manager/helpers.py:135
 "Erasing the file" = "파일 지우는 중"
-# navigator/widgets/manager/manager/helpers.py:118
+# navigator/widgets/manager/manager/helpers.py:136
 "Erasing the directory" = "디렉터리 지우는 중"
-# navigator/widgets/manager/manager/helpers.py:119
+# navigator/widgets/manager/manager/helpers.py:137
 "Moving to the Trash" = "휴지통으로 옮기는 중"
-# navigator/widgets/manager/manager/helpers.py:120
+# navigator/widgets/manager/manager/helpers.py:138
 "Changing attributes of" = "속성 바꾸는 중:"
-# navigator/widgets/manager/manager/helpers.py:134
+# navigator/widgets/manager/manager/helpers.py:152
 "View mode: {mode}" = "보기 방식: {mode}"
-# navigator/widgets/manager/manager/helpers.py:186
+# navigator/widgets/manager/manager/helpers.py:204
 "Mounted now, not a bookmark" = "지금 마운트됨, 책갈피 아님"
-# navigator/widgets/manager/manager/helpers.py:188
+# navigator/widgets/manager/manager/helpers.py:206
 "Not there now" = "지금은 없음"
-# navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/manager/manager/helpers.py:308
 "Not connected" = "연결 안 됨"
-# navigator/widgets/manager/manager/helpers.py:88
+# navigator/widgets/manager/manager/helpers.py:106
 "Erase {name}" = "{name} 지우기"
-# navigator/widgets/manager/manager/helpers.py:90
+# navigator/widgets/manager/manager/helpers.py:108
 "Move {name} to {target}" = "{name}을(를) {target}(으)로 이동"
-# navigator/widgets/manager/manager/helpers.py:131
+# navigator/widgets/manager/manager/helpers.py:149
 "Sorted by {mode}, reversed" = "정렬: {mode}, 역순"
-# navigator/widgets/manager/manager/helpers.py:132
+# navigator/widgets/manager/manager/helpers.py:150
 "Sorted by {mode}" = "정렬: {mode}"
-# navigator/widgets/manager/manager/helpers.py:136, navigator/widgets/manager/panel/modes.py:222
+# navigator/widgets/manager/manager/helpers.py:154, navigator/widgets/manager/panel/modes.py:223
 "Only files matching {mask} are shown" = "{mask}와 일치하는 파일만 표시"
-# navigator/widgets/manager/manager/helpers.py:325
+# navigator/widgets/manager/manager/helpers.py:352
 "~E~dit links..." = "링크 편집(~E~)..."
-# navigator/widgets/manager/manager/helpers.py:311
+# navigator/widgets/manager/manager/helpers.py:329, navigator/widgets/manager/manager/helpers.py:338
 "Install {extra}" = "{extra} 설치"
-# navigator/widgets/manager/manager/links.py:190
+# navigator/widgets/manager/manager/links.py:201
 "Find hard links" = "하드 링크 찾기"
-# navigator/widgets/manager/manager/links.py:321
+# navigator/widgets/manager/manager/links.py:332
 "{n} link was left as it was:" = ["링크 {n}개는 그대로 두었습니다:"]
-# navigator/widgets/manager/manager/links.py:203, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
+# navigator/widgets/manager/manager/links.py:214, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
 "Cancel search?" = "검색을 취소하시겠습니까?"
-# navigator/widgets/manager/manager/links.py:216, navigator/widgets/manager/manager/links.py:222
+# navigator/widgets/manager/manager/links.py:227, navigator/widgets/manager/manager/links.py:233
 "Links: {name}" = "링크: {name}"
-# navigator/widgets/manager/manager/links.py:221
+# navigator/widgets/manager/manager/links.py:232
 "{found} of {count} names found" = "이름 {count}개 중 {found}개 찾음"
-# navigator/widgets/manager/manager/links.py:307
+# navigator/widgets/manager/manager/links.py:318
 "a link on the way would lead elsewhere" = "도중의 링크가 다른 곳으로 이어집니다"
 # navigator/widgets/manager/manager/listings.py:113
 "Panelize" = "명령 결과를 패널로"
@@ -5055,7 +5085,7 @@ flag = "KR"
 "Only in a file panel, not beside it" = "파일 패널 안에서만, 옆에서는 안 됨"
 # navigator/widgets/manager/manager/manager.py:484
 "No files are tagged, and the cursor is on none" = "표시한 파일이 없고 커서도 파일 위에 없습니다"
-# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:398
+# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:416
 "The command line holds text: the key edits it" = "명령줄에 텍스트가 있습니다: 이 키는 그것을 편집합니다"
 # navigator/widgets/manager/manager/manager.py:486
 "This drive cannot be written to" = "이 드라이브에는 쓸 수 없습니다"
@@ -5081,7 +5111,7 @@ flag = "KR"
 "fzf is not installed, or the shell is not bash or zsh" = "fzf가 설치되지 않았거나 셸이 bash나 zsh가 아닙니다"
 # navigator/widgets/manager/manager/manager.py:513, navigator/widgets/manager/manager/manager.py:713, navigator/widgets/manager/manager/manager.py:740
 "The cursor is not on a file" = "커서가 파일 위에 없습니다"
-# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:381
+# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:399
 "Neither GIO nor KIO is installed" = "GIO도 KIO도 설치되어 있지 않습니다"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "열 그래픽 데스크톱이 없습니다"
@@ -5117,7 +5147,7 @@ flag = "KR"
 "The file clipboard is empty" = "파일 클립보드가 비어 있습니다"
 # navigator/widgets/manager/manager/manager.py:669
 "File Manager Setup's Del erases is off" = "파일 관리자 설정의 Del로 삭제가 꺼져 있습니다"
-# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:339
+# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:349
 "The cursor is on no file" = "커서가 파일 위에 없습니다"
 # navigator/widgets/manager/manager/manager.py:688
 "Not inside an archive" = "압축 파일 안이 아닙니다"
@@ -5139,15 +5169,15 @@ flag = "KR"
 "Remembered directories" = "기억한 디렉터리"
 # navigator/widgets/manager/manager/navigation.py:220
 "~C~lose tree" = "트리 닫기(~C~)"
-# navigator/widgets/manager/manager/navigation.py:354
+# navigator/widgets/manager/manager/navigation.py:362
 "Bookmarks" = "책갈피"
 # navigator/widgets/manager/manager/navigation.py:131
 "Store this directory\nas bookmark {slot}?" = "이 디렉터리를\n책갈피 {slot}(으)로 저장하시겠습니까?"
-# navigator/widgets/manager/manager/navigation.py:339
+# navigator/widgets/manager/manager/navigation.py:340
 "A place inside an archive cannot be bookmarked" = "압축 파일 안의 위치는 책갈피할 수 없습니다"
 # navigator/widgets/manager/manager/navigation.py:178
 "and below" = "하위 포함"
-# navigator/widgets/manager/manager/navigation.py:357
+# navigator/widgets/manager/manager/navigation.py:365
 "Label" = "이름"
 # navigator/widgets/manager/manager/navigation.py:186
 "Forget" = "잊기"
@@ -5157,41 +5187,41 @@ flag = "KR"
 "No directory has settings of its own" = "자체 설정이 있는 디렉터리가 없습니다"
 # navigator/widgets/manager/manager/navigation.py:77
 "Directory {place} is not there" = "디렉터리 {place}이(가) 없습니다"
-# navigator/widgets/manager/manager/opening.py:448
+# navigator/widgets/manager/manager/opening.py:469
 "~I~nternal editor" = "내장 편집기(~I~)"
-# navigator/widgets/manager/manager/opening.py:543, navigator/widgets/manager/manager/opening.py:592
+# navigator/widgets/manager/manager/opening.py:564, navigator/widgets/manager/manager/opening.py:613
 "No such directory" = "그런 디렉터리가 없습니다"
-# navigator/widgets/manager/manager/opening.py:606
+# navigator/widgets/manager/manager/opening.py:627
 "$EDITOR edits a file on another drive only once it is there" = "$EDITOR는 다른 드라이브의 파일을 여기로 가져온 뒤에만 편집합니다"
-# navigator/widgets/manager/manager/opening.py:450
+# navigator/widgets/manager/manager/opening.py:471
 "Choose editor" = "편집기 선택"
-# navigator/widgets/manager/manager/opening.py:74
+# navigator/widgets/manager/manager/opening.py:76
 "Reading file attributes" = "파일 속성 읽는 중"
-# navigator/widgets/manager/manager/opening.py:349, navigator/widgets/manager/manager/opening.py:279, navigator/widgets/manager/manager/opening.py:297 ...
+# navigator/widgets/manager/manager/opening.py:370, navigator/widgets/manager/manager/opening.py:300, navigator/widgets/manager/manager/opening.py:318 ...
 "Cannot view file" = "파일을 볼 수 없습니다"
-# navigator/widgets/manager/manager/opening.py:298, navigator/widgets/manager/manager/opening.py:273, navigator/widgets/manager/manager/opening.py:312
+# navigator/widgets/manager/manager/opening.py:319, navigator/widgets/manager/manager/opening.py:294, navigator/widgets/manager/manager/opening.py:333
 "{name}: not a dBase or SQLite file" = "{name}: dBase나 SQLite 파일이 아닙니다"
 # navigator/widgets/manager/manager/panel_options.py:97
 "Branch: {path}" = "가지: {path}"
-# navigator/widgets/manager/manager/renaming.py:248
+# navigator/widgets/manager/manager/renaming.py:269, navigator/widgets/manager/manager/renaming.py:240, navigator/widgets/manager/manager/renaming.py:104
 "Rename" = "이름 바꾸기"
-# navigator/widgets/manager/manager/renaming.py:100
+# navigator/widgets/manager/manager/renaming.py:112
 "a name cannot hold a /" = "이름에 /를 넣을 수 없습니다"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "드래그하여 패널 크기 조절"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "파일 관리자 {left},{right}"
-# navigator/widgets/manager/manager/undo_trash.py:300
+# navigator/widgets/manager/manager/undo_trash.py:348
 "Do you wish to empty the Trash?\n{n} item will be erased for good." = ["휴지통을 비우시겠습니까?\n항목 {n}개가 완전히 지워집니다."]
-# navigator/widgets/manager/manager/undo_trash.py:133
+# navigator/widgets/manager/manager/undo_trash.py:161
 "{n} entry changed since the copy, kept:" = ["복사 후 바뀐 항목 {n}개는 남겨 두었습니다:"]
-# navigator/widgets/manager/manager/undo_trash.py:217
+# navigator/widgets/manager/manager/undo_trash.py:250
 "{name} is not empty any more" = "{name}이(가) 더 이상 비어 있지 않습니다"
-# navigator/widgets/manager/manager/undo_trash.py:219
+# navigator/widgets/manager/manager/undo_trash.py:252
 "Cannot remove directory {name}: {error}" = "디렉터리 {name}을(를) 제거할 수 없습니다: {error}"
-# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:651
+# navigator/widgets/manager/manager/undo_trash.py:346, navigator/widgets/manager/manager/undo_trash.py:350, navigator/widgets/shell/commands.py:651
 "Empty Trash" = "휴지통 비우기"
-# navigator/widgets/manager/manager/undo_trash.py:298
+# navigator/widgets/manager/manager/undo_trash.py:346
 "The Trash is empty" = "휴지통이 비어 있습니다"
 # navigator/widgets/manager/panel/drag.py:80
 "{n} selected file" = ["선택한 파일 {n}개"]
@@ -5201,7 +5231,7 @@ flag = "KR"
 "No files selected" = "선택한 파일이 없습니다"
 # navigator/widgets/manager/panel/info_lines.py:59
 "~{n:,}({packed:,})~ byte" = ["~{n:,}({packed:,})~바이트"]
-# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1173
+# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1211
 "~{n:,}~ free byte on ~{mount}" = ["~{mount}에 ~{n:,}~바이트 여유"]
 # navigator/widgets/manager/panel/info_lines.py:137
 "~Packed:~ {packed} ~Ratio:~ {ratio}" = "~압축:~ {packed} ~압축률:~ {ratio}"
@@ -5211,37 +5241,37 @@ flag = "KR"
 "an unknown place" = "알 수 없는 곳"
 # navigator/widgets/manager/panel/info_lines.py:157, navigator/widgets/manager/panel/info_lines.py:226
 "From {path}, deleted {when}" = "출처 {path}, 삭제 {when}"
-# navigator/widgets/manager/panel/modes.py:213
+# navigator/widgets/manager/panel/modes.py:214
 "A read-only file system: nothing here can be changed" = "읽기 전용 파일 시스템: 여기서는 아무것도 바꿀 수 없습니다"
-# navigator/widgets/manager/panel/modes.py:284
-"The file's name" = "파일 이름"
-# navigator/widgets/manager/panel/modes.py:285
-"The file's size" = "파일 크기"
-# navigator/widgets/manager/panel/modes.py:286
-"The size packed in the archive" = "압축 파일 안의 압축 크기"
-# navigator/widgets/manager/panel/modes.py:287
-"The packed size as a percentage of the original" = "원래 크기에 대한 압축 크기 비율"
 # navigator/widgets/manager/panel/modes.py:288
-"Permissions: the owner's, the group's and others'" = "권한: 소유자, 그룹, 기타"
+"The file's name" = "파일 이름"
 # navigator/widgets/manager/panel/modes.py:289
-"How many names the file has: its hard links" = "파일 이름의 수: 하드 링크"
+"The file's size" = "파일 크기"
 # navigator/widgets/manager/panel/modes.py:290
-"The owner and group" = "소유자와 그룹"
+"The size packed in the archive" = "압축 파일 안의 압축 크기"
 # navigator/widgets/manager/panel/modes.py:291
+"The packed size as a percentage of the original" = "원래 크기에 대한 압축 크기 비율"
+# navigator/widgets/manager/panel/modes.py:292
+"Permissions: the owner's, the group's and others'" = "권한: 소유자, 그룹, 기타"
+# navigator/widgets/manager/panel/modes.py:293
+"How many names the file has: its hard links" = "파일 이름의 수: 하드 링크"
+# navigator/widgets/manager/panel/modes.py:294
+"The owner and group" = "소유자와 그룹"
+# navigator/widgets/manager/panel/modes.py:295
 "When the file was last modified" = "마지막 수정 시각"
-# navigator/widgets/manager/panel/modes.py:216
+# navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "이 디렉터리는 자체 정렬, 보기, 파일 마스크를 유지합니다"
-# navigator/widgets/manager/panel/modes.py:233
+# navigator/widgets/manager/panel/modes.py:234
 "{n} commit ahead of its upstream" = ["업스트림보다 커밋 {n}개 앞섬"]
-# navigator/widgets/manager/panel/modes.py:235
+# navigator/widgets/manager/panel/modes.py:236
 "{n} commit behind its upstream" = ["업스트림보다 커밋 {n}개 뒤처짐"]
-# navigator/widgets/manager/panel/modes.py:174
+# navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "클릭하면 {order}순 정렬"
-# navigator/widgets/manager/panel/modes.py:218
+# navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "{path} 이하에 기억된 설정으로 표시 중"
-# navigator/widgets/manager/panel/modes.py:229
+# navigator/widgets/manager/panel/modes.py:230
 "Git work tree, HEAD detached at {commit}" = "Git 작업 트리, HEAD가 {commit}에서 분리됨"
-# navigator/widgets/manager/panel/modes.py:231
+# navigator/widgets/manager/panel/modes.py:232
 "Git work tree, on {branch}" = "Git 작업 트리, {branch} 브랜치"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "클립보드에서 붙여넣기(~B~)"
@@ -5289,21 +5319,21 @@ flag = "KR"
 "View mode: simple, detailed or list" = "보기 방식: 간단히, 자세히, 목록"
 # navigator/widgets/manager/panel/option_items.py:57
 "Sort order" = "정렬 순서"
-# navigator/widgets/manager/panel/painting.py:192
+# navigator/widgets/manager/panel/painting.py:215
 "R/O" = "읽기전용"
-# navigator/widgets/manager/panel/painting.py:466
+# navigator/widgets/manager/panel/painting.py:503
 "Reading directory..." = "디렉터리 읽는 중..."
-# navigator/widgets/manager/panel/painting.py:497, navigator/lib/drives/base.py
+# navigator/widgets/manager/panel/painting.py:537, navigator/lib/drives/base.py
 "Packed" = "압축"
-# navigator/widgets/manager/panel/painting.py:498
+# navigator/widgets/manager/panel/painting.py:538
 "%" = "%"
-# navigator/widgets/manager/panel/panel.py:1154
+# navigator/widgets/manager/panel/panel.py:1192
 "Clipboard: ~{n}~ file to move" = ["클립보드: 이동할 파일 ~{n}~개"]
-# navigator/widgets/manager/panel/panel.py:1156
+# navigator/widgets/manager/panel/panel.py:1194
 "Clipboard: ~{n}~ file to copy" = ["클립보드: 복사할 파일 ~{n}~개"]
-# navigator/widgets/manager/panel/panel.py:1164
+# navigator/widgets/manager/panel/panel.py:1202
 "Total: ~{n:,}~ file with {total}" = ["전체: 파일 ~{n:,}~개, {total}"]
-# navigator/widgets/manager/panel/panel.py:1175
+# navigator/widgets/manager/panel/panel.py:1213
 "~{size}~ free on ~{mount}" = "~{mount}에 ~{size}~ 여유"
 # navigator/widgets/manager/panel/quick_search.py:106
 "Search:" = "검색:"
@@ -5441,6 +5471,38 @@ flag = "KR"
 "Cannot make {path}: {error}" = "{path}을(를) 만들 수 없습니다: {error}"
 # navigator/widgets/setup/key_bindings_dialog/key_bindings_dialog.py:160
 "{key} is the global key for {command}, which is\nlooked at first. Bind it here anyway?" = "{key}는 먼저 확인되는 {command}의\n전역 키입니다. 그래도 여기에 바인딩하시겠습니까?"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:59, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:75
+"No plugins" = "플러그인 없음"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:76
+"No release of it is for this Navigator, Python or machine." = "이 Navigator, Python 또는 컴퓨터에 맞는 릴리스가 없습니다."
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:52
+"(installed: {version})" = "(설치됨: {version})"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:34
+"Removed after a restart" = "다시 시작 후 제거"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:36
+"Off after a restart" = "다시 시작 후 끔"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:38
+"On after a restart" = "다시 시작 후 켬"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:46
+"Not for this Navigator" = "이 Navigator용 아님"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:169
+"{source} comes from no plugin index, and a plugin runs with your rights. Install it?" = "{source}은(는) 어떤 플러그인 인덱스에도 없으며, 플러그인은 사용자 권한으로 실행됩니다. 설치하시겠습니까?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:77
+"Changes take effect when Navigator restarts." = "변경 사항은 Navigator를 다시 시작하면 적용됩니다."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:40
+"{version} after a restart" = "다시 시작 후 {version}"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:183
+"Reading the plugin index" = "플러그인 인덱스 읽는 중"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:162, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:170
+"Install plugin" = "플러그인 설치"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:163
+"~W~heel, zip or https:// address" = "wheel, zip 또는 https:// 주소(~W~)"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:198
+"Installing {name}" = "{name} 설치 중"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:149
+"Also remove its settings, tables and files?" = "설정, 테이블, 파일도 함께 제거하시겠습니까?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:145
+"Remove {name}?" = "{name}을(를) 제거하시겠습니까?"
 # navigator/widgets/setup/savers_page/savers_page.py:33
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "화면 휴식 때 번갈아 나오는 보호기. 제거는 커서의 것을 뺍니다"
 # navigator/widgets/setup/savers_page/savers_page.py:34
@@ -5497,7 +5559,7 @@ flag = "KR"
 "Open project" = "프로젝트 열기"
 # navigator/widgets/shell/commands.py:168
 "Open recent project" = "최근 프로젝트 열기"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:477, navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
 "Projects" = "프로젝트"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "마운트"
@@ -5549,65 +5611,65 @@ flag = "KR"
 "Screen Rest" = "화면 휴식"
 # navigator/widgets/shell/commands.py:784
 "System Setup" = "시스템 설정"
-# navigator/widgets/shell/commands.py:825
+# navigator/widgets/shell/commands.py:833
 "File Manager Setup" = "파일 관리자 설정"
-# navigator/widgets/shell/commands.py:831
+# navigator/widgets/shell/commands.py:839
 "Information Panel" = "정보 패널"
-# navigator/widgets/shell/commands.py:837
+# navigator/widgets/shell/commands.py:845
 "Column Defaults" = "열 기본값"
-# navigator/widgets/shell/commands.py:843
+# navigator/widgets/shell/commands.py:851
 "Highlight Groups" = "강조 그룹"
-# navigator/widgets/shell/commands.py:849
+# navigator/widgets/shell/commands.py:857
 "Quick Run File" = "빠른 실행 파일"
-# navigator/widgets/shell/commands.py:855
+# navigator/widgets/shell/commands.py:863
 "Extension File" = "확장자 파일"
-# navigator/widgets/shell/commands.py:861
-"Highlight File" = "강조 파일"
 # navigator/widgets/shell/commands.py:869
-"Language Servers File" = "언어 서버 파일"
+"Highlight File" = "강조 파일"
 # navigator/widgets/shell/commands.py:877
+"Language Servers File" = "언어 서버 파일"
+# navigator/widgets/shell/commands.py:885
 "Macro File" = "매크로 파일"
-# navigator/widgets/shell/commands.py:883
+# navigator/widgets/shell/commands.py:891
 "Viewers" = "뷰어"
-# navigator/widgets/shell/commands.py:889
+# navigator/widgets/shell/commands.py:897
 "Editors" = "편집기"
-# navigator/widgets/shell/commands.py:907
+# navigator/widgets/shell/commands.py:915
 "Panel Defaults" = "패널 기본값"
-# navigator/widgets/shell/commands.py:917
+# navigator/widgets/shell/commands.py:925
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:929
-"Term" = "터미널"
 # navigator/widgets/shell/commands.py:937
+"Term" = "터미널"
+# navigator/widgets/shell/commands.py:945
 "Docker shell" = "Docker 셸"
-# navigator/widgets/shell/commands.py:944
-"Podman shell" = "Podman 셸"
 # navigator/widgets/shell/commands.py:952
+"Podman shell" = "Podman 셸"
+# navigator/widgets/shell/commands.py:960
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:961
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:968
-"Podman" = "Podman"
-# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
-"Android" = "Android"
 # navigator/widgets/shell/commands.py:987
+"Docker" = "Docker"
+# navigator/widgets/shell/commands.py:994
+"Podman" = "Podman"
+# navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
+"Android" = "Android"
+# navigator/widgets/shell/commands.py:1013
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:996
+# navigator/widgets/shell/commands.py:1022
 "Discon" = "끊기"
-# navigator/widgets/shell/commands.py:1005
+# navigator/widgets/shell/commands.py:1031
 "Unroot" = "root끔"
-# navigator/widgets/shell/commands.py:1014
+# navigator/widgets/shell/commands.py:1040
 "Root" = "root"
-# navigator/widgets/shell/commands.py:1029
+# navigator/widgets/shell/commands.py:1055
 "Comms" = "통신"
-# navigator/widgets/shell/commands.py:1037
+# navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1046
+# navigator/widgets/shell/commands.py:1072
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1058
+# navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1066
+# navigator/widgets/shell/commands.py:1092
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1077
+# navigator/widgets/shell/commands.py:1103
 "Backgr" = "작업"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "root 셸: root 권한을 닫을 때까지 명령이 root로 실행됩니다"
@@ -5695,7 +5757,7 @@ flag = "KR"
 "It closes after {n} idle minute" = ["{n}분 동안 쓰지 않으면 닫힙니다"]
 # navigator/widgets/shell/root_mark.py:60
 "Click, or {menu}, to close it now" = "클릭하거나 {menu}(으)로 지금 닫습니다"
-# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:544
+# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "root 권한 닫기(~R~)"
 # navigator/widgets/shell/service_list/service_list.py:46
 "Unit" = "유닛"
@@ -5775,111 +5837,109 @@ flag = "KR"
 "Not a palette:\n{error}" = "팔레트가 아닙니다:\n{error}"
 # navigator/widgets/shell/shell/console_keys.py:75
 "Use arrows to move area\nUse Shift-Arrows to change area size\n\nAfter selecting press Enter to place\narea image into the clipboard" = "화살표로 영역 이동\nShift+화살표로 영역 크기 변경\n\n선택 후 Enter를 누르면\n영역 이미지를 클립보드에 넣습니다"
-# navigator/widgets/shell/shell/links.py:471, navigator/widgets/shell/shell/links.py:464
+# navigator/widgets/shell/shell/links.py:485, navigator/widgets/shell/shell/links.py:478
 "Disconnect" = "연결 끊기"
-# navigator/widgets/shell/shell/links.py:545
+# navigator/widgets/shell/shell/links.py:559
 "End root access now; the console goes back to your own shell" = "지금 root 권한을 끝냅니다. 콘솔은 내 셸로 돌아갑니다"
-# navigator/widgets/shell/shell/links.py:227, navigator/widgets/shell/shell/links.py:509
-"{protocol} link" = "{protocol} 링크"
-# navigator/widgets/shell/shell/links.py:462
+# navigator/widgets/shell/shell/links.py:476
 "Close the {protocol} connection to {host}?" = "{host}에 대한 {protocol} 연결을 닫으시겠습니까?"
-# navigator/widgets/shell/shell/links.py:504
+# navigator/widgets/shell/shell/links.py:518
 "Remote drive {name} is not accessible: {reason}" = "원격 드라이브 {name}에 접근할 수 없습니다: {reason}"
-# navigator/widgets/shell/shell/links.py:260
+# navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "암호를 키링에 저장하지 못했습니다: {reason}"
-# navigator/widgets/shell/shell/links.py:281
+# navigator/widgets/shell/shell/links.py:295
 "Wrong password for rclone's configuration. Try again:" = "rclone 설정 암호가 틀렸습니다. 다시 입력:"
-# navigator/widgets/shell/shell/links.py:282
+# navigator/widgets/shell/shell/links.py:296
 "Password for rclone's configuration:" = "rclone 설정 암호:"
-# navigator/widgets/shell/shell/links.py:293
+# navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "{key}의 암호문이 틀렸습니다. 다시 입력:"
-# navigator/widgets/shell/shell/links.py:294
+# navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "{key}의 암호문:"
-# navigator/widgets/shell/shell/links.py:276
+# navigator/widgets/shell/shell/links.py:290
 "Wrong secret key for {who}. Try again:" = "{who}의 비밀 키가 틀렸습니다. 다시 입력:"
-# navigator/widgets/shell/shell/links.py:277
+# navigator/widgets/shell/shell/links.py:291
 "Secret key for {who}:" = "{who}의 비밀 키:"
-# navigator/widgets/shell/shell/links.py:252
+# navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "{protocol}(으)로 {host}에 연결 중"
-# navigator/widgets/shell/shell/links.py:284
+# navigator/widgets/shell/shell/links.py:298
 "Wrong {protocol} password for {who}. Try again:" = "{who}의 {protocol} 암호가 틀렸습니다. 다시 입력:"
-# navigator/widgets/shell/shell/links.py:285
+# navigator/widgets/shell/shell/links.py:299
 "{protocol} password for {who}:" = "{who}의 {protocol} 암호:"
-# navigator/widgets/shell/shell/links.py:577
+# navigator/widgets/shell/shell/links.py:591
 "The console could not be made root's: {reason}" = "콘솔을 root로 만들 수 없습니다: {reason}"
 # navigator/widgets/shell/shell/running.py:237
 "Elapsed time: {time}" = "경과 시간: {time}"
 # navigator/widgets/shell/shell/running.py:197
 "No file manager is open to panelize into" = "패널로 만들 파일 관리자가 열려 있지 않습니다"
-# navigator/widgets/shell/shell/shell.py:309
+# navigator/widgets/shell/shell/shell.py:319
 "Interface Setup hides the command line" = "인터페이스 설정이 명령줄을 숨깁니다"
-# navigator/widgets/shell/shell/shell.py:310
+# navigator/widgets/shell/shell/shell.py:320
 "No file panels are open" = "열린 파일 패널이 없습니다"
-# navigator/widgets/shell/shell/shell.py:348
+# navigator/widgets/shell/shell/shell.py:358
 "No connection is open" = "열린 연결이 없습니다"
-# navigator/widgets/shell/shell/shell.py:363
+# navigator/widgets/shell/shell/shell.py:381
 "No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "root가 될 방법이 없습니다: 시스템 설정의 root 권한이 제안 안 함이거나 sudo나 pkexec가 없습니다"
-# navigator/widgets/shell/shell/shell.py:413
+# navigator/widgets/shell/shell/shell.py:431
 "A command is still running" = "명령이 아직 실행 중입니다"
-# navigator/widgets/shell/shell/shell.py:308
+# navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "편집기만 보기를 가집니다"
-# navigator/widgets/shell/shell/shell.py:314
+# navigator/widgets/shell/shell/shell.py:324
 "There is no /proc to read processes from" = "프로세스를 읽을 /proc가 없습니다"
-# navigator/widgets/shell/shell/shell.py:322
+# navigator/widgets/shell/shell/shell.py:332
 "There is no /proc/stat to read the processors from" = "프로세서를 읽을 /proc/stat가 없습니다"
-# navigator/widgets/shell/shell/shell.py:357
+# navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "열린 root 권한이 없습니다"
-# navigator/widgets/shell/shell/shell.py:362
+# navigator/widgets/shell/shell/shell.py:380
 "Navigator runs as root already" = "Navigator가 이미 root로 실행 중입니다"
-# navigator/widgets/shell/shell/shell.py:367
+# navigator/widgets/shell/shell/shell.py:385
 "Nothing is running in the background" = "백그라운드에서 실행 중인 것이 없습니다"
-# navigator/widgets/shell/shell/shell.py:387
+# navigator/widgets/shell/shell/shell.py:405
 "Only in a file panel or the console" = "파일 패널이나 콘솔에서만"
-# navigator/widgets/shell/shell/shell.py:395
+# navigator/widgets/shell/shell/shell.py:413
 "File Manager Setup's Space toggles is off" = "파일 관리자 설정의 Space로 선택 전환이 꺼져 있습니다"
-# navigator/widgets/shell/shell/shell.py:408
+# navigator/widgets/shell/shell/shell.py:426
 "The command line is empty" = "명령줄이 비어 있습니다"
-# navigator/widgets/shell/shell/shell.py:412
+# navigator/widgets/shell/shell/shell.py:430
 "File Manager Setup's Use arrows is off" = "파일 관리자 설정의 ←/→ 키 사용이 꺼져 있습니다"
-# navigator/widgets/shell/shell/shell.py:354
+# navigator/widgets/shell/shell/shell.py:372
 "The {command} command is not installed" = "{command} 명령이 설치되어 있지 않습니다"
-# navigator/widgets/shell/shell/shell.py:419
+# navigator/widgets/shell/shell/shell.py:437
 "The shell cannot complete" = "셸이 완성할 수 없습니다"
-# navigator/widgets/shell/shell/shell.py:197
+# navigator/widgets/shell/shell/shell.py:199
 "No desktop has been saved" = "저장된 데스크톱이 없습니다"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "User menu (global)" = "사용자 메뉴 (전역)"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "Local menu" = "지역 메뉴"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "User menu (local)" = "사용자 메뉴 (지역)"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "Global menu" = "전역 메뉴"
 # navigator/widgets/shell/shell/user_menu.py:111
 "Cannot edit {path}: {error}" = "{path}을(를) 편집할 수 없습니다: {error}"
 # navigator/widgets/shell/shell/user_menu.py:138
 "File {name} not found" = "파일 {name}을(를) 찾을 수 없습니다"
-# navigator/widgets/shell/shell/user_menu.py:293
+# navigator/widgets/shell/shell/user_menu.py:295
 "Cannot write the menu's script: {error}" = "메뉴 스크립트를 쓸 수 없습니다: {error}"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File View History" = "파일 보기 기록"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File Edit History" = "파일 편집 기록"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track viewing history" = "보기 기록 남기기"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "편집 기록 남기기"
-# navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/shell/utilities.py:502
 "No project has been opened yet" = "아직 연 프로젝트가 없습니다"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "View file" = "파일 보기"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "Edit file" = "파일 편집"
-# navigator/widgets/shell/shell/utilities.py:415
+# navigator/widgets/shell/shell/utilities.py:443
 "Set the interface option\n\"{option}\" ON first" = "먼저 인터페이스 옵션\n\"{option}\"을(를) 켜십시오"
-# navigator/widgets/shell/shell/utilities.py:282
+# navigator/widgets/shell/shell/utilities.py:308
 "Cannot save the key bindings: {error}" = "키 바인딩을 저장할 수 없습니다: {error}"
-# navigator/widgets/shell/shell/utilities.py:387
+# navigator/widgets/shell/shell/utilities.py:415
 "Cannot save the settings: {error}" = "설정을 저장할 수 없습니다: {error}"
 # navigator/widgets/shell/terminal_window/terminal_window.py:30
 "exit status {status}" = "종료 상태 {status}"
@@ -6137,21 +6197,21 @@ flag = "KR"
 "{shown} of {lines} lines" = "{lines}줄 중 {shown}줄"
 # navigator/widgets/viewer/file_viewer/file_viewer.py:239
 "Lines: {pattern}" = "줄: {pattern}"
-# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:438
 "No lines match" = "일치하는 줄이 없습니다"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"Markdown" = "Markdown"
-# navigator/widgets/viewer/file_viewer/markup_view.py:98
+# navigator/widgets/viewer/file_viewer/markup_view.py:100
 "Not a markup file, or too big to render" = "마크업 파일이 아니거나 렌더링하기에 너무 큽니다"
-# navigator/widgets/viewer/file_viewer/markup_view.py:66, navigator/widgets/viewer/file_viewer/markup_view.py:228, navigator/lib/drives/base.py
+# navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "그림"
-# navigator/widgets/viewer/file_viewer/markup_view.py:72
+# navigator/widgets/viewer/file_viewer/markup_view.py:73
 "reST" = "reST"
-# navigator/widgets/viewer/file_viewer/markup_view.py:94
-"This terminal draws no pictures" = "이 터미널은 그림을 그리지 못합니다"
+# navigator/widgets/viewer/file_viewer/markup_view.py:75
+"Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
+"This terminal draws no pictures" = "이 터미널은 그림을 그리지 못합니다"
+# navigator/widgets/viewer/file_viewer/markup_view.py:98
 "Too big to show as a picture" = "그림으로 보이기에 너무 큽니다"
-# navigator/widgets/viewer/file_viewer/markup_view.py:227
+# navigator/widgets/viewer/file_viewer/markup_view.py:229
 "{format} {width}×{height}" = "{format} {width}×{height}"
 # navigator/widgets/viewer/file_viewer/painting.py:311, navigator/widgets/viewer/file_viewer/painting.py:300
 "Reading..." = "읽는 중..."
@@ -6161,33 +6221,33 @@ flag = "KR"
 "Byte {hex}, decimal {decimal}, octal {octal}, binary {binary}" = "바이트 {hex}, 10진 {decimal}, 8진 {octal}, 2진 {binary}"
 # navigator/widgets/viewer/file_viewer/painting.py:278
 "Character {char}" = "문자 {char}"
-# navigator/widgets/viewer/file_window/file_window.py:598, navigator/widgets/viewer/viewer_host.py:296
+# navigator/widgets/viewer/file_window/file_window.py:606, navigator/widgets/viewer/viewer_host.py:305
 "Only in the text view" = "텍스트 보기에서만"
-# navigator/widgets/viewer/file_window/file_window.py:326
+# navigator/widgets/viewer/file_window/file_window.py:334
 "This file has no size to follow" = "이 파일에는 따라갈 크기가 없습니다"
-# navigator/widgets/viewer/file_window/file_window.py:328
+# navigator/widgets/viewer/file_window/file_window.py:336
 "Not for a copy fetched from elsewhere" = "다른 곳에서 가져온 사본에는 안 됨"
-# navigator/widgets/viewer/file_window/file_window.py:330
+# navigator/widgets/viewer/file_window/file_window.py:338
 "Not while bytes typed over are not stored" = "덮어쓴 바이트를 저장하지 않은 동안은 안 됨"
-# navigator/widgets/viewer/file_window/file_window.py:332, navigator/widgets/viewer/file_window/file_window.py:622, navigator/widgets/viewer/file_window/file_window.py:617 ...
+# navigator/widgets/viewer/file_window/file_window.py:340, navigator/widgets/viewer/file_window/file_window.py:630, navigator/widgets/viewer/file_window/file_window.py:625 ...
 "Not while the markup is rendered" = "마크업 렌더링 중에는 안 됨"
-# navigator/widgets/viewer/file_window/file_window.py:600, navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/viewer_host.py:300
+# navigator/widgets/viewer/file_window/file_window.py:608, navigator/widgets/viewer/file_window/file_window.py:628, navigator/widgets/viewer/viewer_host.py:309
 "Not while lines are filtered" = "줄을 거르는 동안은 안 됨"
 # navigator/widgets/viewer/file_window/file_window.py:85
 "View - {path}" = "보기 - {path}"
-# navigator/widgets/viewer/file_window/file_window.py:595
+# navigator/widgets/viewer/file_window/file_window.py:603
 "Nothing has been typed over in hex" = "16진으로 덮어쓴 것이 없습니다"
-# navigator/widgets/viewer/file_window/file_window.py:611
+# navigator/widgets/viewer/file_window/file_window.py:619
 "Not for a file read across a network" = "네트워크로 읽는 파일에는 안 됨"
-# navigator/widgets/viewer/file_window/file_window.py:612, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
+# navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
 "Nothing is open" = "열린 것이 없습니다"
 # navigator/widgets/viewer/file_window/file_window.py:229
 "Information was modified. Save changes?" = "내용이 바뀌었습니다. 변경 사항을 저장하시겠습니까?"
-# navigator/widgets/viewer/file_window/file_window.py:267, navigator/widgets/viewer/file_window/file_window.py:279
+# navigator/widgets/viewer/file_window/file_window.py:274, navigator/widgets/viewer/file_window/file_window.py:286
 "Could not write to file {path}: {error}" = "파일 {path}에 쓸 수 없습니다: {error}"
-# navigator/widgets/viewer/file_window/file_window.py:508
+# navigator/widgets/viewer/file_window/file_window.py:516
 "Not a tree" = "트리가 아닙니다"
-# navigator/widgets/viewer/file_window/file_window.py:274
+# navigator/widgets/viewer/file_window/file_window.py:281
 "{path} has changed since it was opened. Nothing was written." = "{path}이(가) 연 뒤에 바뀌었습니다. 아무것도 쓰지 않았습니다."
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.py:41
 "Not a regular expression: {error}" = "정규식이 아닙니다: {error}"
@@ -6199,7 +6259,7 @@ flag = "KR"
 "Nothing is under the cursor" = "커서 아래에 아무것도 없습니다"
 # navigator/widgets/viewer/struct_window/struct_window.py:56
 "{format} View - {path}" = "{format} 보기 - {path}"
-# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:306
+# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:315
 "Nothing has been searched for yet" = "아직 검색한 것이 없습니다"
 # navigator/widgets/viewer/struct_window/struct_window.py:210
 "Line {line}, column {column}: {message}" = "{line}줄 {column}열: {message}"
@@ -6207,7 +6267,7 @@ flag = "KR"
 "Too many nodes to open at once: open the branches one by one" = "한 번에 열기에는 노드가 너무 많습니다: 가지를 하나씩 여십시오"
 # navigator/widgets/viewer/struct_window/struct_window.py:190
 "Too big to show as a tree: more than {size} MiB" = "트리로 보이기에 너무 큽니다: {size} MiB 초과"
-# navigator/widgets/viewer/viewer_host.py:298
+# navigator/widgets/viewer/viewer_host.py:307
 "Only in the hex and dump views" = "16진과 덤프 보기에서만"
 # navigator/widgets/viewer/viewer_host.py:122
 "Save the file translated\nfrom {encoding} to UTF-8?" = "파일을 {encoding}에서\nUTF-8로 변환해 저장하시겠습니까?"

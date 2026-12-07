@@ -59,7 +59,7 @@ flag = "NP"
 "~U~RI" = "~U~RI"
 # navigator/widgets/drives/link_manager/link_manager.nml:146
 "ssh opt~i~ons" = "ssh विकल्पहरू(~I~)"
-# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards..." = "फर्वार्डहरू(~F~)..."
 # navigator/widgets/drives/link_manager/link_manager.nml:168
 "Copy ~k~ey..." = "कुञ्जी प्रति(~K~)..."
@@ -131,7 +131,7 @@ flag = "NP"
 "Save ~a~s..." = "यस रूपमा सुरक्षित(~A~)..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "सबै सुरक्षित(~L~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:593
 "New ~v~iew" = "नयाँ दृश्य(~V~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "यही पाठमा अर्को विन्डो खोल्नुहोस्"
@@ -391,15 +391,15 @@ flag = "NP"
 "Auto~i~ndent" = "स्वत: इन्डेन्ट(~I~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
 "~A~uto wrap" = "स्वत: र्याप(~A~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~J~ustify on wrap" = "र्यापमा मिलाउनुहोस्(~J~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
 "Widen a wrapped line to the margin" = "र्याप भएको लाइन किनारासम्म फैलाउनुहोस्"
-# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~V~ertical blocks" = "ठाडो ब्लकहरू(~V~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
 "Mark column blocks instead of line ones" = "लाइन ब्लकको सट्टा स्तम्भ ब्लक चिन्हित गर्नुहोस्"
-# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Opti~m~al fill" = "उत्तम भराइ(~M~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
 "Write blanks as tabs where they reach a tab stop" = "ट्याब स्टपसम्म पुग्ने खाली ठाउँलाई ट्याबको रूपमा लेख्नुहोस्"
@@ -413,7 +413,7 @@ flag = "NP"
 "Show long lines wrapped at the edge, the text unchanged" = "लामो लाइन किनारामा र्याप गरेर देखाउनुहोस्, पाठ नबदली"
 # navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "विभाजित पूर्वावलोकन(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
 "Show a Markdown or HTML text rendered beside itself" = "Markdown वा HTML पाठलाई रेन्डर गरेर छेउमै देखाउनुहोस्"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "लाइन नम्बर(~N~)"
@@ -477,9 +477,9 @@ flag = "NP"
 "~L~ine number" = "लाइन नम्बर(~L~)"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:13
 "Format Margins" = "ढाँचा किनाराहरू"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:70
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:72
 "~L~eft margin" = "बायाँ किनारा(~L~)"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:82
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:84
 "~R~ight margin" = "दायाँ किनारा(~R~)"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:40
 "~P~aragraph" = "अनुच्छेद(~P~)"
@@ -571,7 +571,7 @@ flag = "NP"
 "File system flags, such as immutable and append-only" = "फाइल प्रणालीका फ्ल्यागहरू, जस्तै अपरिवर्तनीय र थप्ने मात्र"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:77
 "Mode" = "मोड"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:35 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:43 ...
 "O~w~ner" = "मालिक(~W~)"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:100
 "Others" = "अरू"
@@ -591,11 +591,11 @@ flag = "NP"
 "In a directory, only a file's owner may delete or rename it" = "फोल्डरमा फाइलको मालिकले मात्र त्यसलाई मेटाउन वा नाम फेर्न सक्छ"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:125
 "~O~ctal" = "अक्टल(~O~)"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:124
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:135
 "~U~ser" = "प्रयोग.(~U~)"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:154, navigator/widgets/setup/colors_dialog/colors_dialog.nml:30
 "~G~roup" = "समूह(~G~)"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:35
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:43
 "~D~ate" = "मिति(~D~)"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:179, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/setup/country_page/country_page.nml:49 ...
 "~T~ime" = "समय(~T~)"
@@ -737,7 +737,7 @@ flag = "NP"
 "C~R~ (classic Mac)" = "CR (पुरानो Mac)(~R~)"
 # navigator/widgets/file_ops/convert_text_dialog/convert_text_dialog.nml:68
 "Keep file ~t~imes" = "फाइल समय राख्नुहोस्(~T~)"
-# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:421
+# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:452
 "Rename/move" = "नाम फेर्नुहोस्/सार्नुहोस्"
 # navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:69
 "~O~verwrite all existing files" = "सबै भएका फाइल अधिलेखन(~O~)"
@@ -767,7 +767,7 @@ flag = "NP"
 "Delete the originals once copied: a move" = "प्रतिलिपिपछि मूल मेटाउनुहोस्: सार्ने"
 # navigator/widgets/file_ops/count_progress/count_progress.nml:15
 "Counting directory length" = "फोल्डरको आकार गनिँदैछ"
-# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:299 ...
+# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:314 ...
 "Delete" = "मेटाउनुहोस्"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:28
 "Do you wish to move to the Trash" = "रद्दीटोकरीमा सार्ने हो"
@@ -777,7 +777,7 @@ flag = "NP"
 "~R~ecursive delete" = "पुनरावर्ती मेटाइ(~R~)"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:48
 "Delete directories with everything in them" = "फोल्डरहरू भित्रका सबै कुरासहित मेटाउनुहोस्"
-# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/erasing.py:161
+# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "मेटाइ"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
 "Encrypt Files" = "फाइल इन्क्रिप्ट"
@@ -789,7 +789,7 @@ flag = "NP"
 "ag~e~" = "ag~e~"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
 "Encrypt ~t~o" = "यसमा इन्क्रिप्ट(~T~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:669
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
 "~P~assphrase" = "पासफ्रेज(~P~)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
 "~R~ecipients' keys" = "प्राप्तकर्ताका कुञ्जी(~R~)"
@@ -823,7 +823,7 @@ flag = "NP"
 "Make the archive's directories; off, every file goes straight into the target" = "संग्रहका फोल्डरहरू बनाउनुहोस्; बन्द भए हरेक फाइल सिधै गन्तव्यमा जान्छ"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:60
 "Check the archive for errors, writing nothing" = "केही नलेखी संग्रहमा त्रुटि जाँच्नुहोस्"
-# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21
+# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21, navigator/widgets/manager/manager/links.py:87
 "Create link" = "लिङ्क बनाउनुहोस्"
 # navigator/widgets/file_ops/link_dialog/link_dialog.nml:63, navigator/widgets/manager/advanced_search_dialog/advanced_search_dialog.nml:76
 "S~y~mbolic link" = "सिम्बोलिक लिङ्क(~Y~)"
@@ -839,7 +839,7 @@ flag = "NP"
 "Point the link at a path relative to it, so the two can be moved together" = "लिङ्कलाई यसबाट सापेक्ष बाटो दिनुहोस्, ताकि दुवै सँगै सार्न सकियोस्"
 # navigator/widgets/file_ops/link_target_dialog/link_target_dialog.nml:15
 "Edit link target" = "लिङ्क लक्ष्य सम्पादन"
-# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20
+# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20, navigator/widgets/file_ops/make_directory.py:110
 "Make directory" = "फोल्डर बनाउनुहोस्"
 # navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:37
 "~D~irectory name" = "फोल्डरको नाम(~D~)"
@@ -893,7 +893,7 @@ flag = "NP"
 "Give this answer for every file that is already there" = "पहिले नै भएका हरेक फाइलका लागि यही उत्तर दिनुहोस्"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "अधिलेखन(~O~)"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:783, navigator/widgets/manager/manager/encoding.py:554 ...
 "A~p~pend" = "थप्नुहोस्(~P~)"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "नाम फेर(~R~)"
@@ -1053,11 +1053,11 @@ flag = "NP"
 "~L~abel" = "लेबल(~L~)"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "स्तम्भ सेटअप"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156 ...
 "Show" = "देखाउने"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "आकार(~S~)"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:34, navigator/widgets/manager/manager/helpers.py:38
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:42, navigator/widgets/manager/manager/helpers.py:38
 "~A~ttributes" = "विशेषता(~A~)"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38
 "L~i~nks" = "लिङ्क(~I~)"
@@ -1471,7 +1471,7 @@ flag = "NP"
 "R~e~verse" = "उल्टो(~E~)"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:25
 "~D~isk Drive" = "डिस्क(~D~)"
-# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:500
+# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:540
 "Links" = "लिङ्क"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:69 ...
 "Owner" = "मालिक"
@@ -1607,55 +1607,57 @@ flag = "NP"
 "Memory for ~N~avigator" = "Navigator का लागि मेमोरी(~N~)"
 # navigator/widgets/setup/drive_info_page/drive_info_page.nml:33
 "~I~nformation file" = "जानकारी फाइल(~I~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:34
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:36
 "Editor options" = "सम्पादक विकल्प"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~C~reate backup files" = "ब्याकअप फाइल बनाउने(~C~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~B~ackspace unindents" = "Backspace ले इन्डेन्ट हटाउँछ(~B~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Au~t~oBrackets" = "स्वत: कोष्ठक(~T~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~A~uto indent" = "स्वत: इन्डेन्ट(~A~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "A~u~towrap" = "स्वत: र्याप(~U~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~H~ighlight line" = "लाइन हाइलाइट(~H~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "H~i~ghlight column" = "स्तम्भ हाइलाइट(~I~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~P~ersistent blocks" = "स्थायी ब्लक(~P~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~O~verwrite blocks" = "ब्लक अधिलेखन(~O~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Lock ~f~ile" = "फाइल लक(~F~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Tab ~k~ey inserts tabs" = "Tab कुञ्जीले ट्याब घुसाउँछ(~K~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "लाइन नम्बर"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
+"Language server" = "भाषा सर्भर"
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "विकल्प पट्टी(~S~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:52
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
 "Viewer options" = "दर्शक विकल्प"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "He~x~ mode" = "Hex मोड(~X~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
 "~W~rap lines" = "लाइन र्याप(~W~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "Optio~n~ strip" = "विकल्प पट्टी(~N~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:94
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:96
 "Para~g~raph" = "अनुच्छेद(~G~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:106
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:108
 "Tab si~z~e" = "ट्याब आकार(~Z~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:117
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:119
 "Line ~d~ivisor (editor)" = "लाइन विभाजक (सम्पादक)(~D~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "LF" = "LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR+LF" = "CR+LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR" = "CR"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:138
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:140
 "Fallback ~e~ncoding" = "विकल्प इन्कोडिङ(~E~)"
 # navigator/widgets/setup/fm_defaults_page/fm_defaults_page.nml:78
 "Left panel in new Manager will be..." = "नयाँ व्यवस्थापकको बायाँ प्यानल:"
@@ -1721,7 +1723,7 @@ flag = "NP"
 "Conte~x~t menu" = "सन्दर्भ मेनु(~X~)"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:106
 "Se~l~ect files" = "फाइल छान्नुहोस्(~L~)"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158
+# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:47
 "Off" = "बन्द"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125
 "Marked directories" = "चिन्हित फोल्डरहरू"
@@ -1823,6 +1825,30 @@ flag = "NP"
 "~P~review palette" = "प्यालेट पूर्वावलोकन(~P~)"
 # navigator/widgets/setup/palette_file_dialog/palette_file_dialog.nml:25
 "Paint the palette under the cursor in the box beside the list" = "कर्सरको प्यालेट सूचीको छेउको बाकसमा देखाउनुहोस्"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:15
+"Plugin catalogue" = "प्लगइन क्याटलग"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:26
+"~F~ind" = "खोज्नुहोस्(~F~)"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:66
+"~I~nstall" = "स्थापना(~I~)"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:15, navigator/lib/help/pages.py:109, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:118 ...
+"Plugins" = "प्लगइनहरू"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:29
+"~P~lugins" = "प्लगइनहरू(~P~)"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~E~nable" = "सक्षम(~E~)"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~D~isable" = "असक्षम(~D~)"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:69
+"~R~emove..." = "हटाउने(~R~)..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:78
+"~I~nstall..." = "स्थापना(~I~)..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:87
+"Ca~t~alogue..." = "क्याटलग(~T~)..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:96
+"~S~ettings..." = "सेटिङहरू(~S~)..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:105
+"Restart ~n~ow" = "पुन: सुरु(~N~)"
 # navigator/widgets/setup/savers_page/savers_page.nml:30
 "~S~elected savers" = "छानिएका सेभर(~S~)"
 # navigator/widgets/setup/savers_page/savers_page.nml:45
@@ -1843,7 +1869,7 @@ flag = "NP"
 "1~0~ minutes" = "1~0~ मिनेट"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "माउसले सेभर बोलाउने(~M~)"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1551, navigator/widgets/shell/commands.py:778
 "Settings" = "सेटिङहरू"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "भित्री सम्पादक र दर्शक, क्लिपबोर्ड, अस्थायी फाइल, त्रुटि र root पहुँच"
@@ -1863,13 +1889,13 @@ flag = "NP"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "F3 ले कुन फाइल रेन्डर गरेर देखाउँछ: पेज, तस्बिर, तालिका, रूख वा डाटाबेसको रूपमा"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "फाइल प्यानल कसरी चल्छन् र देखिन्छन्"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:525
 "What the information panel (Ctrl+L) shows" = "जानकारी प्यानल (Ctrl+L) ले के देखाउँछ"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:528
 "How a new file manager's panels start" = "नयाँ फाइल व्यवस्थापकका प्यानल कसरी सुरु हुन्छन्"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "प्यानलले डिस्कमा, Find: सूचीमा र संग्रहमा देखाउने स्तम्भहरू"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:534
 "Which files the panels show in which colour" = "प्यानलले कुन फाइल कुन रङमा देखाउँछ"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "रिमोट जडान: जीवित राख्ने, समयसीमा, निष्क्रिय लिङ्क र बदलिएका फाइल"
@@ -1881,13 +1907,13 @@ flag = "NP"
 "Startup" = "सुरुआत"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:796
 "Interface" = "इन्टरफेस"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:810
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:818
 "Confirmations" = "पुष्टिहरू"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:88
 "Savers" = "सेभर"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:664
 "Country" = "देश"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:816
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:824
 "Editor/Viewer" = "सम्पादक/दर्शक"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:97
 "Viewer types" = "दर्शक प्रकार"
@@ -2185,7 +2211,7 @@ flag = "NP"
 "Navigator?" = "Navigator?"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "अबदेखि नसोधी बाहिरिनुहोस् (विकल्प > पुष्टिहरू)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542 ...
 "~O~pen" = "खोल(~O~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "बारेमा, स्क्रिन सेभर, SmartPad, रद्दीटोकरी र खेल"
@@ -2261,7 +2287,7 @@ flag = "NP"
 "Pro~j~ects" = "परियोजनाहरू(~J~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "फोल्डरलाई परियोजनाको रूपमा खोल्नुहोस्: यसको रूख, र ट्याबमा यसका फाइलहरू"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "सूची(~L~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "पहिले खोलिएका परियोजनाहरू, नयाँ पहिले"
@@ -2423,7 +2449,7 @@ flag = "NP"
 "Directory ~s~izes" = "फोल्डर आकारहरू(~S~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "प्यानलको फोल्डरमुनि के ले ठाउँ लिन्छ, ठूलो पहिले"
-# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "रद्दीटोकरी(~T~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "रद्दीटोकरी खाली(~E~)"
@@ -2499,9 +2525,9 @@ flag = "NP"
 "~D~isconnect" = "विच्छेद(~D~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "जडान बन्द गर्नुहोस्; यसका प्यानल डिस्कमा फर्कन्छन्"
-# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:561
 "Elevate ~r~oot access" = "root पहुँच लिनुहोस्(~R~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:562
 "Open root access now: the console's shell and a step refused permission run as root" = "अहिले root पहुँच खोल्नुहोस्: कन्सोलको शेल र अनुमति नपाएको कदम root को रूपमा चल्छन्"
 # navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "सुरक्षित लिङ्क(~I~)..."
@@ -2556,126 +2582,130 @@ flag = "NP"
 # navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "सबै सेटअप पेज एउटै बाकसमा, ट्याबमा"
 # navigator/widgets/shell/main_menu/main_menu.nml:491
-"~C~onfiguration" = "कन्फिगरेसन(~C~)"
+"~P~lugins..." = "प्लगइनहरू(~P~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:493
-"S~y~stem Setup..." = "प्रणाली सेटअप(~Y~)..."
+"Enable, disable, install and remove plugins" = "प्लगइनहरू सक्षम, असक्षम, स्थापना र हटाउनुहोस्"
 # navigator/widgets/shell/main_menu/main_menu.nml:495
-"~S~tartup..." = "सुरुआत(~S~)..."
+"~C~onfiguration" = "कन्फिगरेसन(~C~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:497
-"~I~nterface..." = "इन्टरफेस(~I~)..."
+"S~y~stem Setup..." = "प्रणाली सेटअप(~Y~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:499
+"~S~tartup..." = "सुरुआत(~S~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:501
+"~I~nterface..." = "इन्टरफेस(~I~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:503
 "~C~onfirmations..." = "पुष्टिहरू(~C~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:502
-"Screen sa~v~ers..." = "स्क्रिन सेभर(~V~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:504
-"C~o~untry support..." = "देश समर्थन(~O~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:506
-"Comm~u~nications..." = "सञ्चार(~U~)..."
+"Screen sa~v~ers..." = "स्क्रिन सेभर(~V~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:508
-"Settings for remote connections" = "रिमोट जडानका सेटिङ"
+"C~o~untry support..." = "देश समर्थन(~O~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:510
+"Comm~u~nications..." = "सञ्चार(~U~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:512
+"Settings for remote connections" = "रिमोट जडानका सेटिङ"
+# navigator/widgets/shell/main_menu/main_menu.nml:514
 "~E~ditor/Viewer..." = "सम्पादक/दर्शक(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:513
-"~K~ey bindings..." = "कुञ्जी बाइन्डिङ(~K~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:515
-"~F~ile Manager" = "फाइल व्यवस्थापक(~F~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:517
-"~S~etup..." = "सेटअप(~S~)..."
+"~K~ey bindings..." = "कुञ्जी बाइन्डिङ(~K~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:519
+"~F~ile Manager" = "फाइल व्यवस्थापक(~F~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:521
+"~S~etup..." = "सेटअप(~S~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:523
 "~I~nformation panel..." = "जानकारी प्यानल(~I~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:522
+# navigator/widgets/shell/main_menu/main_menu.nml:526
 "New Manager ~d~efaults..." = "प्यानल पूर्वनिर्धारित(~D~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:525
+# navigator/widgets/shell/main_menu/main_menu.nml:529
 "~C~olumn defaults..." = "स्तम्भ पूर्वनिर्धारित(~C~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:527
-"The columns a new panel shows" = "नयाँ प्यानलले देखाउने स्तम्भ"
-# navigator/widgets/shell/main_menu/main_menu.nml:528
-"~H~ighlight groups..." = "हाइलाइट समूह(~H~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:531
-"A~r~chives" = "संग्रह(~R~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:533
-"Current archiver..." = "हालको संग्राहक..."
+"The columns a new panel shows" = "नयाँ प्यानलले देखाउने स्तम्भ"
+# navigator/widgets/shell/main_menu/main_menu.nml:532
+"~H~ighlight groups..." = "हाइलाइट समूह(~H~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:535
-"~Q~uick run file edit..." = "छिटो चलाउने फाइल(~Q~)..."
+"A~r~chives" = "संग्रह(~R~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "quickrun.ini सम्पादन: Ctrl+Shift+F1 देखि F10 ले चलाउने आदेश"
-# navigator/widgets/shell/main_menu/main_menu.nml:538
-"E~x~tension file edit..." = "एक्सटेन्सन फाइल(~X~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:540
-"Edit extensions.ini: what Enter runs for each kind of file" = "extensions.ini सम्पादन: हरेक फाइल प्रकारका लागि Enter ले के चलाउँछ"
+"Current archiver..." = "हालको संग्राहक..."
+# navigator/widgets/shell/main_menu/main_menu.nml:539
+"~Q~uick run file edit..." = "छिटो चलाउने फाइल(~Q~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:541
-"~H~ighlight file edit..." = "हाइलाइट फाइल(~H~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:543
-"Edit highlight.ini: which syntax colours which file" = "highlight.ini सम्पादन: कुन सिन्ट्याक्सले कुन फाइल रङ्गाउँछ"
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "quickrun.ini सम्पादन: Ctrl+Shift+F1 देखि F10 ले चलाउने आदेश"
+# navigator/widgets/shell/main_menu/main_menu.nml:542
+"E~x~tension file edit..." = "एक्सटेन्सन फाइल(~X~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:544
-"Macro file e~d~it..." = "म्याक्रो फाइल(~D~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:546
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini सम्पादन: सम्पादकका म्याक्रो, Ctrl+J 0 ले प्रस्ताव गर्छ"
+"Edit extensions.ini: what Enter runs for each kind of file" = "extensions.ini सम्पादन: हरेक फाइल प्रकारका लागि Enter ले के चलाउँछ"
+# navigator/widgets/shell/main_menu/main_menu.nml:545
+"~H~ighlight file edit..." = "हाइलाइट फाइल(~H~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:547
+"Edit highlight.ini: which syntax colours which file" = "highlight.ini सम्पादन: कुन सिन्ट्याक्सले कुन फाइल रङ्गाउँछ"
 # navigator/widgets/shell/main_menu/main_menu.nml:548
-"Lang~u~age servers file edit..." = "भाषा सर्भर फाइल(~U~)..."
+"Macro file e~d~it..." = "म्याक्रो फाइल(~D~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini सम्पादन: सम्पादकले कुन फाइलका लागि कुन भाषा सर्भर प्रयोग गर्छ"
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"~G~lobal menu definition..." = "विश्वव्यापी मेनु(~G~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:553
-"Edit the F2 user menu used everywhere" = "सबैतिर प्रयोग हुने F2 प्रयोगकर्ता मेनु सम्पादन"
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini सम्पादन: सम्पादकका म्याक्रो, Ctrl+J 0 ले प्रस्ताव गर्छ"
+# navigator/widgets/shell/main_menu/main_menu.nml:552
+"Lang~u~age servers file edit..." = "भाषा सर्भर फाइल(~U~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:554
-"Local ~m~enu definition..." = "स्थानीय मेनु(~M~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:556
-"Edit this directory's own F2 user menu" = "यो फोल्डरको आफ्नै F2 प्रयोगकर्ता मेनु सम्पादन"
+"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini सम्पादन: सम्पादकले कुन फाइलका लागि कुन भाषा सर्भर प्रयोग गर्छ"
+# navigator/widgets/shell/main_menu/main_menu.nml:555
+"~G~lobal menu definition..." = "विश्वव्यापी मेनु(~G~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
-"~V~iewers..." = "दर्शकहरू(~V~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:559
-"Edit viewers.ini: the external viewer for each kind of file" = "viewers.ini सम्पादन: हरेक फाइल प्रकारका लागि बाहिरी दर्शक"
+"Edit the F2 user menu used everywhere" = "सबैतिर प्रयोग हुने F2 प्रयोगकर्ता मेनु सम्पादन"
+# navigator/widgets/shell/main_menu/main_menu.nml:558
+"Local ~m~enu definition..." = "स्थानीय मेनु(~M~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~E~ditors..." = "सम्पादकहरू(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:562
-"Edit editors.ini: the external editor for each kind of file" = "editors.ini सम्पादन: हरेक फाइल प्रकारका लागि बाहिरी सम्पादक"
+"Edit this directory's own F2 user menu" = "यो फोल्डरको आफ्नै F2 प्रयोगकर्ता मेनु सम्पादन"
+# navigator/widgets/shell/main_menu/main_menu.nml:561
+"~V~iewers..." = "दर्शकहरू(~V~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:563
+"Edit viewers.ini: the external viewer for each kind of file" = "viewers.ini सम्पादन: हरेक फाइल प्रकारका लागि बाहिरी दर्शक"
 # navigator/widgets/shell/main_menu/main_menu.nml:564
-"~S~ave desktop" = "डेस्कटप सुरक्षित(~S~)"
+"~E~ditors..." = "सम्पादकहरू(~E~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:566
+"Edit editors.ini: the external editor for each kind of file" = "editors.ini सम्पादन: हरेक फाइल प्रकारका लागि बाहिरी सम्पादक"
+# navigator/widgets/shell/main_menu/main_menu.nml:568
+"~S~ave desktop" = "डेस्कटप सुरक्षित(~S~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:570
 "Keep the open windows, to have them back later" = "खुला विन्डोहरू पछि फर्काउन राख्नुहोस्"
-# navigator/widgets/shell/main_menu/main_menu.nml:567
-"~L~oad desktop" = "डेस्कटप लोड(~L~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:569
-"Replace these windows with the ones last saved" = "यी विन्डोलाई अन्तिम सुरक्षित भएकाले बदल्नुहोस्"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"C~o~lors..." = "रङहरू(~O~)..."
+"~L~oad desktop" = "डेस्कटप लोड(~L~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:573
-"S~t~ore palette" = "प्यालेट सुरक्षित(~T~)"
+"Replace these windows with the ones last saved" = "यी विन्डोलाई अन्तिम सुरक्षित भएकाले बदल्नुहोस्"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"Save the colours as a theme of your own" = "रङलाई आफ्नै थिमको रूपमा सुरक्षित गर्नुहोस्"
-# navigator/widgets/shell/main_menu/main_menu.nml:576
-"Lo~a~d palette" = "प्यालेट लोड(~A~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:578
-"Use colours saved in a file" = "फाइलमा सुरक्षित रङ प्रयोग गर्नुहोस्"
+"C~o~lors..." = "रङहरू(~O~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:577
+"S~t~ore palette" = "प्यालेट सुरक्षित(~T~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
-"~W~indow" = "विन्डो(~W~)"
+"Save the colours as a theme of your own" = "रङलाई आफ्नै थिमको रूपमा सुरक्षित गर्नुहोस्"
+# navigator/widgets/shell/main_menu/main_menu.nml:580
+"Lo~a~d palette" = "प्यालेट लोड(~A~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:582
-"Arrange, switch between and close windows" = "विन्डो मिलाउने, साट्ने र बन्द गर्ने"
+"Use colours saved in a file" = "फाइलमा सुरक्षित रङ प्रयोग गर्नुहोस्"
 # navigator/widgets/shell/main_menu/main_menu.nml:583
+"~W~indow" = "विन्डो(~W~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:586
+"Arrange, switch between and close windows" = "विन्डो मिलाउने, साट्ने र बन्द गर्ने"
+# navigator/widgets/shell/main_menu/main_menu.nml:587
 "~T~ile" = "छेउछेउ(~T~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/shell/main_menu/main_menu.nml:589
 "C~a~scade" = "खुड्किलो(~A~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:591
-"Open another window on this editor's text" = "यो सम्पादकको पाठमा अर्को विन्डो खोल्नुहोस्"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Cl~o~se all" = "सबै बन्द(~O~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:595
+"Open another window on this editor's text" = "यो सम्पादकको पाठमा अर्को विन्डो खोल्नुहोस्"
+# navigator/widgets/shell/main_menu/main_menu.nml:596
+"Cl~o~se all" = "सबै बन्द(~O~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:599
 "~S~ize/Move" = "आकार/सार्ने(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:601
 "Move and size the window with the keyboard" = "कुञ्जीपाटीले विन्डो सार्नुहोस् र आकार बदल्नुहोस्"
-# navigator/widgets/shell/main_menu/main_menu.nml:598
-"~Z~oom" = "ठूलो(~Z~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:600
-"~N~ext" = "अर्को(~N~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:602
+"~Z~oom" = "ठूलो(~Z~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:604
+"~N~ext" = "अर्को(~N~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:606
 "~P~revious" = "अघिल्लो(~P~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:609
-"All the windows, to switch to one or close it" = "सबै विन्डो, एउटामा जान वा बन्द गर्न"
-# navigator/widgets/shell/main_menu/main_menu.nml:611
-"~B~ackground operation..." = "पृष्ठभूमि कार्य(~B~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:613
+"All the windows, to switch to one or close it" = "सबै विन्डो, एउटामा जान वा बन्द गर्न"
+# navigator/widgets/shell/main_menu/main_menu.nml:615
+"~B~ackground operation..." = "पृष्ठभूमि कार्य(~B~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:617
 "Bring back the progress box of a copy or an erase running in the background" = "पृष्ठभूमिमा चलिरहेको प्रतिलिपि वा मेटाइको प्रगति बाकस फर्काउनुहोस्"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "मेनु प्यारामिटर"
@@ -2993,7 +3023,7 @@ flag = "NP"
 "Encod~i~ng..." = "इन्कोडिङ(~I~)..."
 # navigator/widgets/viewer/file_window/file_window.nml:247
 "The code page the file is read in" = "फाइल पढिने कोड पेज"
-# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:438
 "Filter lines" = "लाइन फिल्टर"
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:21
 "~S~how lines containing" = "भएका लाइन देखाउनुहोस्(~S~)"
@@ -3055,27 +3085,27 @@ flag = "NP"
 "~F~irst row is a header" = "पहिलो पङ्क्ति हेडर हो(~F~)"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "Hex(~X~)"
-# navigator/__main__.py:758
+# navigator/__main__.py:826
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "डेस्कटपको क्लिपबोर्ड पढ्न सकिएन, त्यसैले Navigator ले आफ्नै अन्तिम प्रतिलिपि टाँस्यो। अरू प्रोग्रामसँग क्लिपबोर्ड बाँड्न xclip वा xsel (X11), वा wl-clipboard (Wayland) स्थापना गर्नुहोस्।"
-# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:614, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:311
 "A program in the console has the keys" = "कुञ्जीहरू कन्सोलको प्रोग्रामसँग छन्"
-# navigator/__main__.py:562
+# navigator/__main__.py:616
 "The console is over the windows: Alt-X is the program's" = "कन्सोल विन्डोमाथि छ: Alt-X प्रोग्रामको हो"
-# navigator/__main__.py:674
+# navigator/__main__.py:741
 "{n} operation is running in the background. Stop it and quit?" = ["{n} कार्य पृष्ठभूमिमा चलिरहेको छ। रोकेर बाहिरिने?", "{n} कार्य पृष्ठभूमिमा चलिरहेका छन्। रोकेर बाहिरिने?"]
-# navigator/__main__.py:220
+# navigator/__main__.py:253
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "tmux भित्र Navigator ले टर्मिनलको आफ्नै दायाँ-देखि-बायाँ ह्यान्डलिङ बन्द गर्न सक्दैन। हिब्रू वा अरबी उल्टो देखिए, टर्मिनलको सेटिङमा बन्द गर्नुहोस्।"
-# navigator/__main__.py:565
+# navigator/__main__.py:619
 "The command line is hidden" = "आदेश लाइन लुकेको छ"
-# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:622, navigator/widgets/shell/shell/shell.py:347
 "The editor has the keys" = "कुञ्जीहरू सम्पादकसँग छन्"
-# navigator/__main__.py:222
+# navigator/__main__.py:255
 "Right-to-left text" = "दायाँबाट बायाँ पाठ"
-# navigator/__main__.py:1161
+# navigator/__main__.py:1307
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: बाहिरिँदा {n} सफाइ चरण असफल भयो; {log} हेर्नुहोस्", "nav: बाहिरिँदा {n} सफाइ चरण असफल भए; {log} हेर्नुहोस्"]
-# navigator/__main__.py:763
+# navigator/__main__.py:831
 "Clipboard" = "क्लिपबोर्ड"
-# navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
+# navigator/__main__.py:286, navigator/widgets/manager/manager/opening.py:580, navigator/widgets/manager/manager/opening.py:635 ...
 "Cannot edit file" = "फाइल सम्पादन गर्न सकिँदैन"
 # navigator/commands.py:30
 "Record" = "रेकर्ड"
@@ -3129,11 +3159,11 @@ flag = "NP"
 "Last used {time}" = "अन्तिम प्रयोग {time}"
 # navigator/lib/config/file_history.py:168, navigator/widgets/editor/loading.py:71
 "Reading file" = "फाइल पढिँदै"
-# navigator/lib/config/usermenu.py:401
+# navigator/lib/config/usermenu.py:440
 "Asks for parameters first" = "पहिले प्यारामिटर सोध्छ"
-# navigator/lib/config/usermenu.py:403
+# navigator/lib/config/usermenu.py:442
 "Its output becomes the active panel's listing" = "यसको आउटपुट सक्रिय प्यानलको सूची बन्छ"
-# navigator/lib/config/usermenu.py:405
+# navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "आफ्नै विन्डोमा चल्छ"
 # navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
 "adb: command not found" = "adb: आदेश भेटिएन"
@@ -3151,7 +3181,7 @@ flag = "NP"
 "{kind} archives need 7-Zip: install 7zip (7zz) or p7zip (7z)" = "{kind} संग्रहलाई 7-Zip चाहिन्छ: 7zip (7zz) वा p7zip (7z) स्थापना गर्नुहोस्"
 # navigator/lib/drives/arctool.py:467
 "rar exited with {returncode}" = "rar {returncode} ले बाहिरियो"
-# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:507
+# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:521
 "Remote drive {name} is not accessible" = "रिमोट ड्राइभ {name} पहुँचयोग्य छैन"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "फोल्डर हो"
@@ -3177,11 +3207,11 @@ flag = "NP"
 "Not on this GVfs mount" = "यो GVfs माउन्टमा होइन"
 # navigator/lib/drives/gvfs.py:48
 "GVfs's FUSE bridge (gvfsd-fuse) is not running" = "GVfs को FUSE पुल (gvfsd-fuse) चलिरहेको छैन"
-# navigator/lib/drives/listing.py:125, navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:129, navigator/lib/drives/listing.py:252
 "UP--DIR" = "माथि"
-# navigator/lib/drives/listing.py:125, navigator/widgets/manager/sync_list/sync_list.py:314
+# navigator/lib/drives/listing.py:129, navigator/widgets/manager/sync_list/sync_list.py:314
 "DIR" = "फोल्डर"
-# navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:252
 "SUB-DIR" = "सबफोल्डर"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "यो सदस्य सकिनुअघि नै संग्रह सकिन्छ"
@@ -3207,7 +3237,7 @@ flag = "NP"
 "Cannot reach {host}: {reason}" = "{host} पुग्न सकिँदैन: {reason}"
 # navigator/lib/drives/s3.py:628
 "{host} refused the AWS credentials: {strerror}" = "{host} ले AWS प्रमाणपत्र अस्वीकार गर्यो: {strerror}"
-# navigator/lib/drives/sessions.py:220
+# navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "कुनै ड्राइभले {scheme}:// बुझ्दैन"
 # navigator/lib/drives/sftp.py:243
 "Cannot reach {host} through {via}: {reason}" = "{via} मार्फत {host} पुग्न सकिँदैन: {reason}"
@@ -3219,7 +3249,7 @@ flag = "NP"
 "Not a regular file" = "सामान्य फाइल होइन"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "अर्को प्रोग्रामले लक गरेको"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:849
+# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
 "no age identity file: set one in Options > Settings > Tools" = "age पहिचान फाइल छैन: विकल्प > सेटिङ > उपकरणमा सेट गर्नुहोस्"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} स्थापना गरिएको छैन"
@@ -3253,7 +3283,7 @@ flag = "NP"
 "Disk full\n{path}" = "डिस्क भरियो\n{path}"
 # navigator/lib/file_ops/filecopy.py:1237
 "Could not rename file {path}\nto {to}\n{reason}" = "फाइल {path} को नाम\n{to} मा फेर्न सकिएन\n{reason}"
-# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:35
+# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:37
 "Could not create the directory {path}\n{reason}" = "फोल्डर {path} बनाउन सकिएन\n{reason}"
 # navigator/lib/file_ops/filecopy.py:1239
 "Could not erase the file {path}\n{reason}" = "फाइल {path} मेटाउन सकिएन\n{reason}"
@@ -3269,7 +3299,7 @@ flag = "NP"
 "Can not overwrite {name} with a directory" = "{name} लाई फोल्डरले अधिलेखन गर्न सकिँदैन"
 # navigator/lib/file_ops/filecopy.py:975, navigator/lib/file_ops/filecopy.py:855
 "{name} can not be copied to itself" = "{name} आफैंमा प्रतिलिपि गर्न सकिँदैन"
-# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:208
+# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:210
 "Cannot copy directory {name} into itself" = "फोल्डर {name} लाई आफैंभित्र प्रतिलिपि गर्न सकिँदैन"
 # navigator/lib/file_ops/filecopy.py:860
 "Can not append to {name}: it is a link" = "{name} मा थप्न सकिँदैन: यो लिङ्क हो"
@@ -3299,31 +3329,31 @@ flag = "NP"
 "[{token}] is not a placeholder" = "[{token}] प्लेसहोल्डर होइन"
 # navigator/lib/file_ops/multirename.py:308
 "Not a regular expression: {reason}" = "रेगुलर एक्सप्रेसन होइन: {reason}"
-# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:127
+# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:139
 "a file of that name is already there" = "त्यस नामको फाइल पहिले नै छ"
-# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:129 ...
+# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:141 ...
 "Could not rename {old}\nto {new}: {reason}" = "{old} को नाम\n{new} मा फेर्न सकिएन: {reason}"
 # navigator/lib/file_ops/multirename.py:314
 "Cannot replace with {text}: {reason}" = "{text} ले बदल्न सकिँदैन: {reason}"
 # navigator/lib/file_ops/multirename.py:544
 "{reason}; it is left as {name}" = "{reason}; यसलाई {name} नै छोडियो"
-# navigator/lib/file_ops/splitfile.py:70
+# navigator/lib/file_ops/splitfile.py:71
 "A part must be at least one byte" = "भाग कम्तीमा एक बाइटको हुनुपर्छ"
-# navigator/lib/file_ops/splitfile.py:345
+# navigator/lib/file_ops/splitfile.py:354
 "The parts cannot be combined over one of themselves" = "भागहरूलाई तीमध्ये एकमाथि जोड्न सकिँदैन"
-# navigator/lib/file_ops/splitfile.py:65
+# navigator/lib/file_ops/splitfile.py:66
 "{text} is not a size: write it as 100M, 1.44M, 4G or in bytes" = "{text} आकार होइन: 100M, 1.44M, 4G वा बाइटमा लेख्नुहोस्"
-# navigator/lib/file_ops/splitfile.py:240
+# navigator/lib/file_ops/splitfile.py:244
 "{name} is no larger than one part" = "{name} एक भागभन्दा ठूलो छैन"
-# navigator/lib/file_ops/splitfile.py:310
+# navigator/lib/file_ops/splitfile.py:319
 "{name} is not a part of a split file" = "{name} टुक्रिएको फाइलको भाग होइन"
-# navigator/lib/file_ops/splitfile.py:326, navigator/lib/file_ops/splitfile.py:337
+# navigator/lib/file_ops/splitfile.py:335, navigator/lib/file_ops/splitfile.py:346
 "{name} is missing" = "{name} हराएको छ"
-# navigator/lib/file_ops/splitfile.py:382
+# navigator/lib/file_ops/splitfile.py:394
 "{name} does not match {crc}: a part is damaged" = "{name} {crc} सँग मिल्दैन: एउटा भाग बिग्रेको छ"
-# navigator/lib/file_ops/splitfile.py:339
+# navigator/lib/file_ops/splitfile.py:348
 "The parts of {name} do not add up to the size {crc} says" = "{name} का भागहरू {crc} ले भनेको आकारसँग मिल्दैनन्"
-# navigator/lib/file_ops/splitfile.py:277
+# navigator/lib/file_ops/splitfile.py:285
 "{name} ended before its size said" = "{name} आफ्नो आकारभन्दा अघि सकियो"
 # navigator/lib/file_ops/trash.py:182
 "No trash on this file system" = "यो फाइल प्रणालीमा रद्दीटोकरी छैन"
@@ -3369,45 +3399,45 @@ flag = "NP"
 "Remove {name}, copied to {where}?" = "{where} मा प्रतिलिपि भएको {name} हटाउने?"
 # navigator/lib/file_ops/undo.py:158
 "Restore {name} from the Trash?" = "{name} रद्दीटोकरीबाट फर्काउने?"
-# navigator/lib/file_ops/uucode.py:566
+# navigator/lib/file_ops/uucode.py:574
 "Duplicate section {number} of file {name}" = "फाइल {name} को खण्ड {number} दोहोरियो"
-# navigator/lib/file_ops/uucode.py:692
-"Can not interpret CheckSum format" = "चेकसम ढाँचा बुझ्न सकिँदैन"
-# navigator/lib/file_ops/uucode.py:787
-"There is no UUCode stuff in this file" = "यो फाइलमा UUCode सामग्री छैन"
-# navigator/lib/file_ops/uucode.py:601
-"Can not interpret section header" = "खण्ड हेडर बुझ्न सकिँदैन"
-# navigator/lib/file_ops/uucode.py:638
-"File name expected" = "फाइल नाम अपेक्षित"
-# navigator/lib/file_ops/uucode.py:662
-"Unexpected \"end\" encountered" = "अप्रत्याशित \"end\" भेटियो"
-# navigator/lib/file_ops/uucode.py:721
-"Section {ranges} of file {name} ({total}) is absent" = ["फाइल {name} ({total}) को खण्ड {ranges} छैन", "फाइल {name} ({total}) का खण्ड {ranges} छैनन्"]
-# navigator/lib/file_ops/uucode.py:724
-"Failed to decode completely {name}" = "{name} पूरै डिकोड गर्न सकिएन"
-# navigator/lib/file_ops/uucode.py:527
-"Failed to decode {name}" = "{name} डिकोड गर्न सकिएन"
-# navigator/lib/file_ops/uucode.py:610
-"Maximal section number mismatch" = "अधिकतम खण्ड सङ्ख्या मिलेन"
-# navigator/lib/file_ops/uucode.py:628
-"Invalid filetime number" = "अमान्य फाइल-समय सङ्ख्या"
-# navigator/lib/file_ops/uucode.py:645
-"Filenames of \"section\" and \"begin\" mismatch" = "\"section\" र \"begin\" का फाइल नाम मिलेनन्"
 # navigator/lib/file_ops/uucode.py:700
+"Can not interpret CheckSum format" = "चेकसम ढाँचा बुझ्न सकिँदैन"
+# navigator/lib/file_ops/uucode.py:806
+"There is no UUCode stuff in this file" = "यो फाइलमा UUCode सामग्री छैन"
+# navigator/lib/file_ops/uucode.py:609
+"Can not interpret section header" = "खण्ड हेडर बुझ्न सकिँदैन"
+# navigator/lib/file_ops/uucode.py:646
+"File name expected" = "फाइल नाम अपेक्षित"
+# navigator/lib/file_ops/uucode.py:670
+"Unexpected \"end\" encountered" = "अप्रत्याशित \"end\" भेटियो"
+# navigator/lib/file_ops/uucode.py:735
+"Section {ranges} of file {name} ({total}) is absent" = ["फाइल {name} ({total}) को खण्ड {ranges} छैन", "फाइल {name} ({total}) का खण्ड {ranges} छैनन्"]
+# navigator/lib/file_ops/uucode.py:738
+"Failed to decode completely {name}" = "{name} पूरै डिकोड गर्न सकिएन"
+# navigator/lib/file_ops/uucode.py:535
+"Failed to decode {name}" = "{name} डिकोड गर्न सकिएन"
+# navigator/lib/file_ops/uucode.py:618
+"Maximal section number mismatch" = "अधिकतम खण्ड सङ्ख्या मिलेन"
+# navigator/lib/file_ops/uucode.py:636
+"Invalid filetime number" = "अमान्य फाइल-समय सङ्ख्या"
+# navigator/lib/file_ops/uucode.py:653
+"Filenames of \"section\" and \"begin\" mismatch" = "\"section\" र \"begin\" का फाइल नाम मिलेनन्"
+# navigator/lib/file_ops/uucode.py:708
 "CRC error - {name}, Section {number}" = "CRC त्रुटि - {name}, खण्ड {number}"
-# navigator/lib/file_ops/uucode.py:702
+# navigator/lib/file_ops/uucode.py:710
 "Size mismatch - {name}, Section {number}" = "आकार मिलेन - {name}, खण्ड {number}"
-# navigator/lib/file_ops/uucode.py:726
+# navigator/lib/file_ops/uucode.py:740
 "File is not terminated ({name})" = "फाइल समाप्त भएको छैन ({name})"
-# navigator/lib/file_ops/uucode.py:731
+# navigator/lib/file_ops/uucode.py:745
 "Size mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "फाइल {name} को आकार मिलेन, सूचीमा={listed}, गणना={calculated}"
-# navigator/lib/file_ops/uucode.py:742
+# navigator/lib/file_ops/uucode.py:756
 "Can not create {name}: {reason}" = "{name} बनाउन सकिँदैन: {reason}"
-# navigator/lib/file_ops/uucode.py:734
+# navigator/lib/file_ops/uucode.py:748
 "CRC mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "फाइल {name} को CRC मिलेन, सूचीमा={listed}, गणना={calculated}"
-# navigator/lib/highlight/__init__.py:353, navigator/lib/highlight/__init__.py:358
+# navigator/lib/highlight/__init__.py:372, navigator/lib/highlight/__init__.py:377
 "plain" = "सादा"
-# navigator/lib/highlight/__init__.py:357, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
+# navigator/lib/highlight/__init__.py:376, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
 "auto" = "auto"
 # navigator/lib/system/desktop.py:160
 "xdg-open failed ({code})" = "xdg-open असफल ({code})"
@@ -3435,7 +3465,7 @@ flag = "NP"
 "Size: ~not counted~" = "आकार: ~गनिएको छैन~"
 # navigator/lib/system/diskinfo.py:249
 "Size: ~{n:,}~ byte" = ["आकार: ~{n:,}~ बाइट", "आकार: ~{n:,}~ बाइट"]
-# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1163
+# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1201
 "~{n:,}~ byte" = ["~{n:,}~ बाइट", "~{n:,}~ बाइट"]
 # navigator/lib/system/diskinfo.py:243
 "Name: ~{name}~" = "नाम: ~{name}~"
@@ -3465,7 +3495,7 @@ flag = "NP"
 "Links: ~{links}~, inode ~{inode}~" = "लिङ्क: ~{links}~, inode ~{inode}~"
 # navigator/lib/system/diskinfo.py:265
 "Link to: ~{target}~" = "लिङ्क: ~{target}~"
-# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1161
+# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1199
 "No files in this directory" = "यो फोल्डरमा फाइल छैन"
 # navigator/lib/system/diskinfo.py:331
 "~{n:,}~ file with {total}" = ["~{n:,}~ फाइल, {total}", "~{n:,}~ फाइल, {total}"]
@@ -3553,7 +3583,7 @@ flag = "NP"
 "The process has ended" = "प्रक्रिया सकियो"
 # navigator/lib/system/processes.py:401
 "Process" = "Process"
-# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:495 ...
+# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "नाम"
 # navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
 "Command" = "आदेश"
@@ -3737,61 +3767,61 @@ flag = "NP"
 "Pictures other than PNG need Pillow: pip install {extra}" = "PNG बाहेकका तस्बिरलाई Pillow चाहिन्छ: pip install {extra}"
 # navigator/lib/viewer/pdf.py:70
 "Page {page} of {pages}" = "{pages} मध्ये पेज {page}"
-# navigator/settings.py:271
+# navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "रूप -- --theme, --palette, --colors, --glyphs, --marks र --dim-modal फ्ल्याग"
-# navigator/settings.py:311
+# navigator/settings.py:323
 "Options > Configuration > System Setup (DN's dlgSystemSetup)" = "विकल्प > कन्फिगरेसन > प्रणाली सेटअप (DN को dlgSystemSetup)"
-# navigator/settings.py:394
+# navigator/settings.py:406
 "Options > Configuration > Startup (DN's dlgStartupSetup)" = "विकल्प > कन्फिगरेसन > सुरुआत (DN को dlgStartupSetup)"
-# navigator/settings.py:420
+# navigator/settings.py:432
 "Options > Configuration > Interface (DN's dlgInterfaceSetup)" = "विकल्प > कन्फिगरेसन > इन्टरफेस (DN को dlgInterfaceSetup)"
-# navigator/settings.py:508
+# navigator/settings.py:520
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "विकल्प > कन्फिगरेसन > पुष्टिहरू (DN को dlgConfirmations)"
-# navigator/settings.py:536
+# navigator/settings.py:548
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "विकल्प > कन्फिगरेसन > सम्पादक/दर्शक -- सम्पादक (DN को dlgEditorDefaults)"
-# navigator/settings.py:627
+# navigator/settings.py:641
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "विकल्प > कन्फिगरेसन > सम्पादक/दर्शक -- दर्शक (DN को dlgEditorDefaults)"
-# navigator/settings.py:713
+# navigator/settings.py:727
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "विकल्प > फाइल व्यवस्थापक > सेटअप (DN को dlgFMSetup)"
-# navigator/settings.py:801
+# navigator/settings.py:815
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "विकल्प > फाइल व्यवस्थापक > प्यानल पूर्वनिर्धारित (DN को dlgFMDefaults)"
-# navigator/settings.py:855
+# navigator/settings.py:869
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "विकल्प > फाइल व्यवस्थापक > जानकारी प्यानल (DN को dlgDriveInfoSetup)"
-# navigator/settings.py:894
+# navigator/settings.py:908
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "विकल्प > फाइल व्यवस्थापक > स्तम्भ पूर्वनिर्धारित (DN को dlgColumnsDefaults)"
-# navigator/settings.py:942
+# navigator/settings.py:956
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "विकल्प > फाइल व्यवस्थापक > हाइलाइट समूह (DN को dlgHighlightGroups)"
-# navigator/settings.py:957
+# navigator/settings.py:971
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "विकल्प > कन्फिगरेसन > स्क्रिन सेभर (DN को TSaversDialog)"
-# navigator/settings.py:989
+# navigator/settings.py:1003
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "विकल्प > कन्फिगरेसन > देश समर्थन (DN को dlgCountrySetup)"
-# navigator/settings.py:1040
+# navigator/settings.py:1054
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > खेल > सेटअप (DN को dlgGameSetup)"
-# navigator/settings.py:1056
+# navigator/settings.py:1070
 "Utilities > Calculator (not DN's)" = "उपकरण > क्यालकुलेटर (DN को होइन)"
-# navigator/settings.py:1077
+# navigator/settings.py:1091
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "फाइल > UU इन्कोड / UU डिकोड (DN को dlgUUEncode, dlgUUDecode)"
-# navigator/settings.py:1105
+# navigator/settings.py:1119
 "File > Split/combine (DN's dlgSplitFile)" = "फाइल > टुक्र्याउने/जोड्ने (DN को dlgSplitFile)"
-# navigator/settings.py:1116
+# navigator/settings.py:1130
 "Make list file, Alt+L (DN's dlgMakeList)" = "सूची फाइल बनाउने, Alt+L (DN को dlgMakeList)"
-# navigator/settings.py:1127
+# navigator/settings.py:1141
 "File > Checksums > Calculate (not DN's)" = "फाइल > चेकसम > गणना (DN को होइन)"
-# navigator/settings.py:1142
+# navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "फाइल > इन्कोडिङ > पाठ रूपान्तरण (DN को होइन)"
-# navigator/settings.py:1164
+# navigator/settings.py:1178
 "File > Encryption (not DN's)" = "फाइल > इन्क्रिप्सन (DN को होइन)"
-# navigator/settings.py:1184
+# navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "प्यानल > फोल्डर तुलना > सिङ्क्रोनाइज (DN को होइन)"
-# navigator/settings.py:1202
+# navigator/settings.py:1216
 "Utilities > Process list (not DN's)" = "उपकरण > प्रक्रिया सूची (DN को होइन)"
-# navigator/settings.py:1212
+# navigator/settings.py:1226
 "Utilities > Services (not DN's)" = "उपकरण > सेवाहरू (DN को होइन)"
-# navigator/settings.py:1230
+# navigator/settings.py:1244
 "Utilities > System monitor (not DN's)" = "उपकरण > प्रणाली मनिटर (DN को होइन)"
-# navigator/settings.py:1242
+# navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "विकल्प > कन्फिगरेसन > सञ्चार (DN को cmSetupModem)"
-# navigator/settings.py:1481
+# navigator/settings.py:1544
 "Settings could not be saved to {path}: {error}. They stay for this session." = "सेटिङ {path} मा सुरक्षित गर्न सकिएन: {error}। यो सत्रका लागि रहन्छन्।"
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "{name} का परिवर्तन लेख्न सकिएन: {error}"
@@ -3809,25 +3839,27 @@ flag = "NP"
 "Archive password" = "संग्रह पासवर्ड"
 # navigator/widgets/drives/archives.py:96
 "{name} is not an archive Navigator can read" = "{name} Navigator ले पढ्न सक्ने संग्रह होइन"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:109
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
+"{protocol} link" = "{protocol} लिङ्क"
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "सेयर/फोल्डर(~S~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:113
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
 "~E~ndpoint" = "इन्डपोइन्ट(~E~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:114
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
 "~A~ccess key" = "पहुँच कुञ्जी(~A~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:115, navigator/widgets/drives/link_manager/link_manager.py:248
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
 "~B~ucket/dir" = "बकेट/फोल्डर(~B~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:123
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "कन्टेनर(~C~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:128
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
 "~S~erial" = "सिरियल(~S~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:132
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "रिमोट(~R~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:74
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "GVfs/KIO लिङ्क ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:75
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "GVfs/KIO लिङ्क सम्पादन ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:116
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
 "Encrypt with ~T~LS (HTTPS)" = "TLS (HTTPS) ले इन्क्रिप्ट(~T~)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "SSH लिङ्क सम्पादन (SFTP)"
@@ -3859,15 +3891,15 @@ flag = "NP"
 "rclone remote" = "rclone रिमोट"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "Edit rclone remote link" = "rclone रिमोट लिङ्क सम्पादन"
-# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:226
+# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "GVfs/KIO लिङ्क"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, webdav://, gdrive://...)" = "~U~RI (mtp://, webdav://, gdrive://...)"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, dav://, google-drive://...)" = "~U~RI (mtp://, dav://, google-drive://...)"
-# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:547
+# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:562
 "{uri} is no place KIO reaches. It knows {schemes}" = "{uri} KIO पुग्ने ठाउँ होइन। यसले {schemes} चिन्छ"
-# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:548
+# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:563
 "{uri} is no place GVfs reaches. It knows {schemes}" = "{uri} GVfs पुग्ने ठाउँ होइन। यसले {schemes} चिन्छ"
 # navigator/widgets/drives/disk_image.py:138
 "{n} file system mounted" = ["{n} फाइल प्रणाली माउन्ट भयो", "{n} फाइल प्रणाली माउन्ट भए"]
@@ -3907,119 +3939,119 @@ flag = "NP"
 "~A~ccept" = "स्वीकार(~A~)"
 # navigator/widgets/drives/host_key_query/host_key_query.py:20
 "The authenticity of host {host} can't be established.\n{type} key fingerprint is\n{fingerprint}" = "होस्ट {host} को प्रामाणिकता स्थापित गर्न सकिँदैन।\n{type} कुञ्जीको फिङ्गरप्रिन्ट\n{fingerprint}"
-# navigator/widgets/drives/link_manager/link_manager.py:233
+# navigator/widgets/drives/link_manager/link_manager.py:248
 "Added to Remote shell's ssh command, after Communications' own (-Y); SSH link's panel reads ~/.ssh/config alone" = "रिमोट शेलको ssh आदेशमा, सञ्चारकै (-Y) पछि थपिन्छ; SSH लिङ्कको प्यानलले ~/.ssh/config मात्र पढ्छ"
-# navigator/widgets/drives/link_manager/link_manager.py:237
+# navigator/widgets/drives/link_manager/link_manager.py:252
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "प्यानलको जडान र रिमोट शेलको ssh सँग खुल्ने पोर्ट फर्वार्ड (-L, -R, -D)"
-# navigator/widgets/drives/link_manager/link_manager.py:240
-"Put your public key on the server (ssh-copy-id), so no password is asked" = "तपाईंको सार्वजनिक कुञ्जी सर्भरमा राख्नुहोस् (ssh-copy-id), ताकि पासवर्ड नसोधियोस्"
-# navigator/widgets/drives/link_manager/link_manager.py:244
-"Sh~a~re/dir" = "सेयर/फोल्डर(~A~)"
-# navigator/widgets/drives/link_manager/link_manager.py:246
-"End~p~oint" = "इन्डपोइन्ट(~P~)"
-# navigator/widgets/drives/link_manager/link_manager.py:247
-"Access ~k~ey" = "पहुँच कुञ्जी(~K~)"
-# navigator/widgets/drives/link_manager/link_manager.py:254
-"Cont~a~iner" = "कन्टेनर(~A~)"
 # navigator/widgets/drives/link_manager/link_manager.py:255
-"Use~r~" = "प्रयोगकर्ता(~R~)"
-# navigator/widgets/drives/link_manager/link_manager.py:258
-"Se~r~ial" = "सिरियल(~R~)"
+"Put your public key on the server (ssh-copy-id), so no password is asked" = "तपाईंको सार्वजनिक कुञ्जी सर्भरमा राख्नुहोस् (ssh-copy-id), ताकि पासवर्ड नसोधियोस्"
+# navigator/widgets/drives/link_manager/link_manager.py:259
+"Sh~a~re/dir" = "सेयर/फोल्डर(~A~)"
 # navigator/widgets/drives/link_manager/link_manager.py:261
-"Empty: the container's working directory, or a device's /sdcard" = "खाली: कन्टेनरको काम गर्ने फोल्डर, वा उपकरणको /sdcard"
-# navigator/widgets/drives/link_manager/link_manager.py:264
-"Re~m~ote" = "रिमोट(~M~)"
-# navigator/widgets/drives/link_manager/link_manager.py:265
-"A remote's name, as rclone config set it up" = "rclone config ले सेट गरेअनुसार रिमोटको नाम"
-# navigator/widgets/drives/link_manager/link_manager.py:268
-"Empty: the remote's root" = "खाली: रिमोटको जरा"
+"End~p~oint" = "इन्डपोइन्ट(~P~)"
+# navigator/widgets/drives/link_manager/link_manager.py:262
+"Access ~k~ey" = "पहुँच कुञ्जी(~K~)"
+# navigator/widgets/drives/link_manager/link_manager.py:269
+"Cont~a~iner" = "कन्टेनर(~A~)"
 # navigator/widgets/drives/link_manager/link_manager.py:270
-"Set up, change or remove remotes with rclone config, in a window" = "rclone config ले रिमोट सेट, परिवर्तन वा हटाउनुहोस्, विन्डोमा"
-# navigator/widgets/drives/link_manager/link_manager.py:538
-"Type a host to connect to" = "जोडिने होस्ट टाइप गर्नुहोस्"
-# navigator/widgets/drives/link_manager/link_manager.py:541
-"Type a URI to connect to" = "जोडिने URI टाइप गर्नुहोस्"
-# navigator/widgets/drives/link_manager/link_manager.py:185
-"Remote shell" = "रिमोट शेल"
+"Use~r~" = "प्रयोगकर्ता(~R~)"
+# navigator/widgets/drives/link_manager/link_manager.py:273
+"Se~r~ial" = "सिरियल(~R~)"
+# navigator/widgets/drives/link_manager/link_manager.py:276
+"Empty: the container's working directory, or a device's /sdcard" = "खाली: कन्टेनरको काम गर्ने फोल्डर, वा उपकरणको /sdcard"
+# navigator/widgets/drives/link_manager/link_manager.py:279
+"Re~m~ote" = "रिमोट(~M~)"
+# navigator/widgets/drives/link_manager/link_manager.py:280
+"A remote's name, as rclone config set it up" = "rclone config ले सेट गरेअनुसार रिमोटको नाम"
 # navigator/widgets/drives/link_manager/link_manager.py:283
-"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "जस्तै mtp://Phone/, webdav://host/dir वा gdrive://you@gmail.com/"
+"Empty: the remote's root" = "खाली: रिमोटको जरा"
 # navigator/widgets/drives/link_manager/link_manager.py:285
+"Set up, change or remove remotes with rclone config, in a window" = "rclone config ले रिमोट सेट, परिवर्तन वा हटाउनुहोस्, विन्डोमा"
+# navigator/widgets/drives/link_manager/link_manager.py:553
+"Type a host to connect to" = "जोडिने होस्ट टाइप गर्नुहोस्"
+# navigator/widgets/drives/link_manager/link_manager.py:556
+"Type a URI to connect to" = "जोडिने URI टाइप गर्नुहोस्"
+# navigator/widgets/drives/link_manager/link_manager.py:200
+"Remote shell" = "रिमोट शेल"
+# navigator/widgets/drives/link_manager/link_manager.py:298
+"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "जस्तै mtp://Phone/, webdav://host/dir वा gdrive://you@gmail.com/"
+# navigator/widgets/drives/link_manager/link_manager.py:300
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "जस्तै mtp://Phone/, dav://host/dir वा google-drive://you@gmail.com/"
-# navigator/widgets/drives/link_manager/link_manager.py:299
+# navigator/widgets/drives/link_manager/link_manager.py:314
 "New" = "नयाँ"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
+# navigator/widgets/drives/link_manager/link_manager.py:314, navigator/widgets/editor/commands.py:762
 "Save" = "सुरक्षित"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "चलिरहेको"
-# navigator/widgets/drives/link_manager/link_manager.py:389
+# navigator/widgets/drives/link_manager/link_manager.py:404
 "No device is attached (is USB debugging on?)" = "कुनै उपकरण जोडिएको छैन (USB डिबगिङ खुला छ?)"
-# navigator/widgets/drives/link_manager/link_manager.py:533
+# navigator/widgets/drives/link_manager/link_manager.py:548
 "Type a device's serial, or choose one below" = "उपकरणको सिरियल टाइप गर्नुहोस्, वा तलबाट छान्नुहोस्"
-# navigator/widgets/drives/link_manager/link_manager.py:535
+# navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "रिमोटको नाम टाइप गर्नुहोस्, वा तलबाट छान्नुहोस्"
-# navigator/widgets/drives/link_manager/link_manager.py:537
+# navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "कन्टेनरको नाम टाइप गर्नुहोस्, वा तलबाट छान्नुहोस्"
-# navigator/widgets/drives/link_manager/link_manager.py:724
+# navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id स्थापना गरिएको छैन (OpenSSH क्लाइन्टसँग आउँछ)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (HTTPS)" = "TLS (HTTPS) ले इन्क्रिप्ट(~Y~)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "TLS (FTPS) ले इन्क्रिप्ट(~Y~)"
-# navigator/widgets/drives/link_manager/link_manager.py:390
+# navigator/widgets/drives/link_manager/link_manager.py:405
 "rclone has no remotes: Configure... sets one up" = "rclone मा रिमोट छैन: कन्फिगर... ले एउटा सेट गर्छ"
-# navigator/widgets/drives/link_manager/link_manager.py:391
+# navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "कुनै कन्टेनर चलिरहेको छैन"
-# navigator/widgets/drives/link_manager/link_manager.py:632
+# navigator/widgets/drives/link_manager/link_manager.py:647
 "Type its URI, then New keeps it" = "यसको URI टाइप गर्नुहोस्, त्यसपछि नयाँ ले राख्छ"
-# navigator/widgets/drives/link_manager/link_manager.py:642
+# navigator/widgets/drives/link_manager/link_manager.py:657
 "New connection" = "नयाँ जडान"
-# navigator/widgets/drives/link_manager/link_manager.py:676
+# navigator/widgets/drives/link_manager/link_manager.py:691
 "\"{name}\" saved" = "\"{name}\" सुरक्षित भयो"
-# navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards ({n})..." = "फर्वार्डहरू ({n})(~F~)..."
-# navigator/widgets/drives/link_manager/link_manager.py:778
+# navigator/widgets/drives/link_manager/link_manager.py:793
 "\"{name}\" deleted" = "\"{name}\" मेटियो"
-# navigator/widgets/drives/link_manager/link_manager.py:189
+# navigator/widgets/drives/link_manager/link_manager.py:204
 "Remote shell: {protocol}" = "रिमोट शेल: {protocol}"
-# navigator/widgets/drives/link_manager/link_manager.py:342
+# navigator/widgets/drives/link_manager/link_manager.py:357
 "Changed — Save keeps it" = "बदलियो — सुरक्षित ले राख्छ"
-# navigator/widgets/drives/link_manager/link_manager.py:360, navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "जोडिएको"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375
 "Configured" = "कन्फिगर गरिएको"
-# navigator/widgets/drives/link_manager/link_manager.py:667
+# navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "अर्को जडानको नाम \"{name}\" छ"
-# navigator/widgets/drives/link_manager/link_manager.py:344
+# navigator/widgets/drives/link_manager/link_manager.py:359
 "Not saved — New keeps it" = "सुरक्षित भएन — नयाँ ले राख्छ"
-# navigator/widgets/drives/link_manager/link_manager.py:574
+# navigator/widgets/drives/link_manager/link_manager.py:589
 "Save changes" = "परिवर्तन सुरक्षित"
-# navigator/widgets/drives/link_manager/link_manager.py:760
+# navigator/widgets/drives/link_manager/link_manager.py:775
 "Key to copy" = "प्रतिलिपि गर्ने कुञ्जी"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "Copy key" = "कुञ्जी प्रतिलिपि"
-# navigator/widgets/drives/link_manager/link_manager.py:575
+# navigator/widgets/drives/link_manager/link_manager.py:590
 "Save changes to \"{name}\"?" = "\"{name}\" का परिवर्तन सुरक्षित गर्ने?"
-# navigator/widgets/drives/link_manager/link_manager.py:771, navigator/widgets/drives/links_dialog/links_dialog.py:165
+# navigator/widgets/drives/link_manager/link_manager.py:786, navigator/widgets/drives/links_dialog/links_dialog.py:177
 "Delete the link \"{name}\"?" = "लिङ्क \"{name}\" मेटाउने?"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "There is no public key in {directory}. Make {key} (ed25519) and copy it?" = "{directory} मा सार्वजनिक कुञ्जी छैन। {key} (ed25519) बनाएर प्रतिलिपि गर्ने?"
-# navigator/widgets/drives/links_dialog/links_dialog.py:117, navigator/widgets/manager/manager/helpers.py:316
+# navigator/widgets/drives/links_dialog/links_dialog.py:126, navigator/widgets/manager/manager/helpers.py:343
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "नयाँ GVfs/KIO लिङ्क (MTP, WebDAV...)(~G~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "नयाँ SSH लिङ्क (SFTP)(~N~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "New ~F~TP link..." = "नयाँ FTP लिङ्क(~F~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "नयाँ SMB लिङ्क (Windows सेयर)(~M~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~3~ link (Amazon S3)..." = "नयाँ S3 लिङ्क (Amazon S3)(~3~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:300
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "नयाँ Docker कन्टेनर लिङ्क(~D~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:301
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
 "New ~P~odman container link..." = "नयाँ Podman कन्टेनर लिङ्क(~P~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:302
+# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
 "New ~A~ndroid device link (adb)..." = "नयाँ Android उपकरण लिङ्क (adb)(~A~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:124
+# navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "नयाँ लिङ्क"
 # navigator/widgets/drives/use_file.py:137
 "{n} file was changed. Upload it back?" = ["{n} फाइल बदलियो। फिर्ता अपलोड गर्ने?", "{n} फाइल बदलिए। फिर्ता अपलोड गर्ने?"]
@@ -4029,9 +4061,9 @@ flag = "NP"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} ल्याएपछि त्यहाँ बदलियो। अधिलेखन गर्ने?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} बदलियो। {place} मा फिर्ता अपलोड गर्ने?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:778, navigator/widgets/editor/edit_window/edit_window.py:1332 ...
 "Warning" = "चेतावनी"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:417 ...
 "Cannot write {path}: {error}" = "{path} लेख्न सकिँदैन: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "अपलोड"
@@ -4047,7 +4079,7 @@ flag = "NP"
 "Copy block" = "ब्लक प्रतिलिपि"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "ब्लक सार"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:104
 "Indent" = "इन्डेन्ट"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "इन्डेन्ट हटाउ"
@@ -4189,8 +4221,6 @@ flag = "NP"
 "Save all" = "सबै सुरक्षित"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "परियोजना रूख"
-# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "भाषा सर्भर"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "अर्को समस्या"
 # navigator/widgets/editor/commands.py:799
@@ -4209,63 +4239,63 @@ flag = "NP"
 "Complete" = "पूरा गर्नुहोस्"
 # navigator/widgets/editor/commands.py:853
 "Parameter info" = "प्यारामिटर जानकारी"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:203
+# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
 "Rename symbol" = "प्रतीकको नाम फेर्नुहोस्"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:268
+# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
 "Code actions" = "कोड कार्यहरू"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "लाइन {line} को {char} (U+{code:04X}) {encoding} मा लेख्न सकिँदैन"
-# navigator/widgets/editor/edit_window/edit_window.py:571
+# navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "SmartPad का लागि होइन"
-# navigator/widgets/editor/edit_window/edit_window.py:573
+# navigator/widgets/editor/edit_window/edit_window.py:586
 "Only for Markdown and HTML files" = "Markdown र HTML फाइलका लागि मात्र"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "शीर्षकविहीन"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
+# navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "कुनै ब्लक चिन्हित छैन"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "Copy block to" = "ब्लक यसमा प्रतिलिपि"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "File ~N~ame" = "फाइलको नाम(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "Paste from File" = "फाइलबाट टाँस्नुहोस्"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "~P~aste from" = "यसबाट टाँस्नुहोस्(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542
 "Open a File" = "फाइल खोल्नुहोस्"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "फाइल यस रूपमा सुरक्षित"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "फाइल यस रूपमा सुरक्षित(~S~)"
 # navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:618
+# navigator/widgets/editor/edit_window/edit_window.py:631
 "Drag to resize the preview" = "पूर्वावलोकनको आकार बदल्न तान्नुहोस्"
-# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+# navigator/widgets/editor/edit_window/edit_window.py:631, navigator/widgets/manager/manager/sides.py:280
 "Double-click to split them evenly" = "बराबर बाँड्न डबल-क्लिक गर्नुहोस्"
 # navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "सम्पादन - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:779, navigator/widgets/manager/manager/encoding.py:552, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "फाइल {name}\nपहिले नै छ।\nअधिलेखन गर्ने?"
-# navigator/widgets/editor/edit_window/edit_window.py:1121
+# navigator/widgets/editor/edit_window/edit_window.py:1141
 "Print {n} line?" = ["{n} लाइन छाप्ने?", "{n} लाइन छाप्ने?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1129
+# navigator/widgets/editor/edit_window/edit_window.py:1149
 "Cannot print: {error}" = "छाप्न सकिएन: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:395
+# navigator/widgets/editor/edit_window/edit_window.py:399
 "Confirm file save" = "फाइल सुरक्षित पुष्टि"
-# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "खोजेको पाठ भेटिएन"
-# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1062, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "जानकारी"
-# navigator/widgets/editor/edit_window/edit_window.py:1042
+# navigator/widgets/editor/edit_window/edit_window.py:1062
 "{n} replace made" = ["{n} बदलाइ गरियो", "{n} बदलाइ गरिए"]
-# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1206, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "{path} खोल्न सकिएन: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:793
+# navigator/widgets/editor/edit_window/edit_window.py:806
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "फाइल {name}\nपढ्न मात्र भनी चिन्हित छ।\nतैपनि बदल्ने?"
-# navigator/widgets/editor/edit_window/edit_window.py:1313
+# navigator/widgets/editor/edit_window/edit_window.py:1333
 "File {name} was modified. Save?" = "फाइल {name} बदलियो। सुरक्षित गर्ने?"
-# navigator/widgets/editor/edit_window/edit_window.py:396
+# navigator/widgets/editor/edit_window/edit_window.py:400
 "Save file {name}?" = "फाइल {name} सुरक्षित गर्ने?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "यो कार्यलाई ठाडो ब्लक चाहिन्छ"
@@ -4335,15 +4365,15 @@ flag = "NP"
 "Sa~v~e" = "सुरक्षित(~V~)"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "केही परिवर्तनहरू गरिएनन्: बनाउनुपर्ने, नाम फेर्नुपर्ने वा मेटाउनुपर्ने फाइलहरू"
-# navigator/widgets/editor/file_editor/refactoring.py:161
+# navigator/widgets/editor/file_editor/refactoring.py:165
 "Formatting changed nothing" = "ढाँचा मिलाउँदा केही परिवर्तन भएन"
-# navigator/widgets/editor/file_editor/refactoring.py:200, navigator/widgets/editor/file_editor/refactoring.py:195
+# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
 "This cannot be renamed" = "यसको नाम फेर्न मिल्दैन"
-# navigator/widgets/editor/file_editor/refactoring.py:202, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
+# navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "नयाँ नाम(~N~)"
-# navigator/widgets/editor/file_editor/refactoring.py:212
+# navigator/widgets/editor/file_editor/refactoring.py:216
 "Nothing was renamed" = "कुनै नाम फेरिएन"
-# navigator/widgets/editor/file_editor/refactoring.py:248
+# navigator/widgets/editor/file_editor/refactoring.py:252
 "The language server offers nothing to do here" = "भाषा सर्भरले यहाँ गर्न केही प्रस्ताव गर्दैन"
 # navigator/widgets/editor/file_editor/symbols.py:113
 "This text is not open on a language server" = "यो पाठ कुनै भाषा सर्भरमा खोलिएको छैन"
@@ -4393,63 +4423,63 @@ flag = "NP"
 "~S~ave with encoding" = "इन्कोडिङसहित सुरक्षित(~S~)"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "फाइल लेखिँदै"
-# navigator/widgets/editor/option_items.py:133
+# navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:128
+# navigator/widgets/editor/option_items.py:129
 "Img" = "Img"
-# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:132
+# navigator/widgets/editor/option_items.py:133
 "RST" = "RST"
-# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+# navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "पाठ"
-# navigator/widgets/editor/option_items.py:101
-"Insert or overwrite" = "घुसाउने वा अधिलेखन"
-# navigator/widgets/editor/option_items.py:103
-"Indent new lines automatically" = "नयाँ लाइन स्वत: इन्डेन्ट गर्नुहोस्"
-# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
-"Wrap" = "र्याप"
-# navigator/widgets/editor/option_items.py:108
-"Wrap lines at the right margin" = "दायाँ किनारामा लाइन र्याप गर्नुहोस्"
-# navigator/widgets/editor/option_items.py:109
-"Brk" = "कोष्ठ"
-# navigator/widgets/editor/option_items.py:109
-"Close brackets automatically" = "कोष्ठक स्वत: बन्द गर्नुहोस्"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Hi" = "हाइ"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Highlight the syntax" = "सिन्ट्याक्स हाइलाइट गर्नुहोस्"
-# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
-"Show hidden characters" = "लुकेका अक्षर देखाउनुहोस्"
-# navigator/widgets/editor/option_items.py:150, navigator/settings.py
-"Wrap long lines" = "लामो लाइन र्याप गर्नुहोस्"
-# navigator/widgets/editor/option_items.py:100
-"Ovr" = "अधि"
-# navigator/widgets/editor/option_items.py:100
-"Ins" = "घुसा"
 # navigator/widgets/editor/option_items.py:102
+"Insert or overwrite" = "घुसाउने वा अधिलेखन"
+# navigator/widgets/editor/option_items.py:104
+"Indent new lines automatically" = "नयाँ लाइन स्वत: इन्डेन्ट गर्नुहोस्"
+# navigator/widgets/editor/option_items.py:109, navigator/widgets/editor/option_items.py:154
+"Wrap" = "र्याप"
+# navigator/widgets/editor/option_items.py:109
+"Wrap lines at the right margin" = "दायाँ किनारामा लाइन र्याप गर्नुहोस्"
+# navigator/widgets/editor/option_items.py:110
+"Brk" = "कोष्ठ"
+# navigator/widgets/editor/option_items.py:110
+"Close brackets automatically" = "कोष्ठक स्वत: बन्द गर्नुहोस्"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Hi" = "हाइ"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Highlight the syntax" = "सिन्ट्याक्स हाइलाइट गर्नुहोस्"
+# navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156
+"Show hidden characters" = "लुकेका अक्षर देखाउनुहोस्"
+# navigator/widgets/editor/option_items.py:154, navigator/settings.py
+"Wrap long lines" = "लामो लाइन र्याप गर्नुहोस्"
+# navigator/widgets/editor/option_items.py:101
+"Ovr" = "अधि"
+# navigator/widgets/editor/option_items.py:101
+"Ins" = "घुसा"
+# navigator/widgets/editor/option_items.py:103
 "Line or column blocks" = "लाइन वा स्तम्भ ब्लक"
-# navigator/widgets/editor/option_items.py:107
+# navigator/widgets/editor/option_items.py:108
 "Tab types tab characters" = "Tab ले ट्याब अक्षर टाइप गर्छ"
-# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+# navigator/widgets/editor/option_items.py:119, navigator/widgets/editor/option_items.py:159
 "File type for highlighting" = "हाइलाइटका लागि फाइल प्रकार"
-# navigator/widgets/editor/option_items.py:149
-"View as text, hex or dump" = "पाठ, hex वा dump को रूपमा हेर्नुहोस्"
 # navigator/widgets/editor/option_items.py:153
+"View as text, hex or dump" = "पाठ, hex वा dump को रूपमा हेर्नुहोस्"
+# navigator/widgets/editor/option_items.py:157
 "Character encoding" = "अक्षर इन्कोडिङ"
-# navigator/widgets/editor/option_items.py:159
+# navigator/widgets/editor/option_items.py:163
 "Show the markup rendered" = "मार्कअप रेन्डर गरेर देखाउनुहोस्"
-# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:115
+# navigator/widgets/editor/option_items.py:116
 "Split" = "विभाजन"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Hex" = "Hex"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Dump" = "Dump"
-# navigator/widgets/editor/preview_view/preview_view.py:138
+# navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "रेन्डर गर्न धेरै ठूलो"
 # navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "परियोजना - {name}"
@@ -4611,7 +4641,7 @@ flag = "NP"
 "Speed {n:,} file/s" = ["गति {n:,} फाइल/s", "गति {n:,} फाइल/s"]
 # navigator/widgets/file_ops/delete_progress/delete_progress.py:40
 "{done:,} of {total:,} ({percent}%)" = "{total:,} मध्ये {done:,} ({percent}%)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:804
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "कुञ्जीहरू"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
 "Name at least one recipient." = "कम्तीमा एक प्राप्तकर्ता दिनुहोस्।"
@@ -4753,11 +4783,11 @@ flag = "NP"
 "This is the first page" = "यो पहिलो पेज हो"
 # navigator/widgets/help/help_window/help_window.py:139
 "No link is selected" = "कुनै लिङ्क छानिएको छैन"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~O~riginal size" = "मूल आकार(~O~)"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "Pa~c~ked size" = "प्याक आकार(~C~)"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~R~atio" = "अनुपात(~R~)"
 # navigator/widgets/manager/commands.py:29
 "View" = "हेर"
@@ -4767,7 +4797,7 @@ flag = "NP"
 "Ren" = "नाम"
 # navigator/widgets/manager/commands.py:91
 "SymLnk" = "SymLnk"
-# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:499
+# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:539
 "Attr" = "विशे."
 # navigator/widgets/manager/commands.py:145
 "MkDir" = "फोल्डर"
@@ -4811,7 +4841,7 @@ flag = "NP"
 "Testing {name}" = "{name} जाँचिँदै"
 # navigator/widgets/manager/manager/archives.py:250
 "No errors found in {name}" = "{name} मा कुनै त्रुटि भेटिएन"
-# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:535, navigator/widgets/manager/manager/encoding.py:786 ...
+# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:565, navigator/widgets/manager/manager/encoding.py:848 ...
 "and {n} more" = ["र {n} अरू", "र {n} अरू"]
 # navigator/widgets/manager/manager/archives.py:255
 "{n} error found in {name}:" = ["{name} मा {n} त्रुटि भेटियो:", "{name} मा {n} त्रुटि भेटिए:"]
@@ -4825,203 +4855,203 @@ flag = "NP"
 "Comparing files" = "फाइलहरू तुलना हुँदैछन्"
 # navigator/widgets/manager/manager/compare.py:91
 "Both panels show the same directory." = "दुवै प्यानलले एउटै फोल्डर देखाउँछन्।"
-# navigator/widgets/manager/manager/copying.py:261
+# navigator/widgets/manager/manager/copying.py:263
 "To {path}" = "{path} मा"
-# navigator/widgets/manager/manager/copying.py:66
+# navigator/widgets/manager/manager/copying.py:68
 "Print {n} file?" = ["{n} फाइल छाप्ने?", "{n} फाइल छाप्ने?"]
-# navigator/widgets/manager/manager/copying.py:250
-"~C~opy here" = "यहाँ प्रतिलिपि(~C~)"
-# navigator/widgets/manager/manager/copying.py:251
-"~M~ove here" = "यहाँ सार्नुहोस्(~M~)"
 # navigator/widgets/manager/manager/copying.py:252
-"~S~ymlink here" = "यहाँ symlink(~S~)"
+"~C~opy here" = "यहाँ प्रतिलिपि(~C~)"
 # navigator/widgets/manager/manager/copying.py:253
+"~M~ove here" = "यहाँ सार्नुहोस्(~M~)"
+# navigator/widgets/manager/manager/copying.py:254
+"~S~ymlink here" = "यहाँ symlink(~S~)"
+# navigator/widgets/manager/manager/copying.py:255
 "~R~elative symlink here" = "यहाँ सापेक्ष symlink(~R~)"
-# navigator/widgets/manager/manager/copying.py:225
+# navigator/widgets/manager/manager/copying.py:227
 "Do you wish to move {n} file to the Trash?" = ["{n} फाइल रद्दीटोकरीमा सार्ने हो?", "{n} फाइल रद्दीटोकरीमा सार्ने हो?"]
-# navigator/widgets/manager/manager/copying.py:230
+# navigator/widgets/manager/manager/copying.py:232
 "Do you wish to delete {n} file?" = ["{n} फाइल मेटाउने हो?", "{n} फाइल मेटाउने हो?"]
-# navigator/widgets/manager/manager/copying.py:64
+# navigator/widgets/manager/manager/copying.py:66
 "Print file {name}?" = "फाइल {name} छाप्ने?"
-# navigator/widgets/manager/manager/copying.py:381
+# navigator/widgets/manager/manager/copying.py:404
 "Times, permissions or owner were not kept on {n} file: {path}: {reason}" = ["{n} फाइलमा समय, अनुमति वा मालिक राखिएन: {path}: {reason}", "{n} फाइलमा समय, अनुमति वा मालिक राखिएन: {path}: {reason}"]
-# navigator/widgets/manager/manager/copying.py:223
+# navigator/widgets/manager/manager/copying.py:225
 "Do you wish to move {name} to the Trash?" = "{name} रद्दीटोकरीमा सार्ने हो?"
-# navigator/widgets/manager/manager/copying.py:228
+# navigator/widgets/manager/manager/copying.py:230
 "Do you wish to delete {name}?" = "{name} मेटाउने हो?"
-# navigator/widgets/manager/manager/copying.py:483, navigator/lib/appearance/palette.py
+# navigator/widgets/manager/manager/copying.py:514, navigator/lib/appearance/palette.py
 "Navigator" = "Navigator"
-# navigator/widgets/manager/manager/copying.py:584, navigator/widgets/manager/manager/copying.py:594
+# navigator/widgets/manager/manager/copying.py:622, navigator/widgets/manager/manager/copying.py:632
 "Finished" = "सकियो"
-# navigator/widgets/manager/manager/copying.py:594, navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:632, navigator/widgets/manager/manager/copying.py:624
 "Stopped" = "रोकियो"
-# navigator/widgets/manager/manager/copying.py:516
+# navigator/widgets/manager/manager/copying.py:547
 "Waiting for an answer" = "उत्तरको पर्खाइ"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:44
 "Failed" = "असफल"
-# navigator/widgets/manager/manager/copying.py:584
+# navigator/widgets/manager/manager/copying.py:622
 "Finished: {what}" = "सकियो: {what}"
-# navigator/widgets/manager/manager/copying.py:615, navigator/widgets/manager/manager/links.py:115
+# navigator/widgets/manager/manager/copying.py:653, navigator/widgets/manager/manager/links.py:124
 "Would you like to create directory {path}?" = "फोल्डर {path} बनाउने हो?"
-# navigator/widgets/manager/manager/copying.py:621
+# navigator/widgets/manager/manager/copying.py:659
 "There is not enough room\non {drive} to copy\nfile {name}. Copy other files?" = "{drive} मा फाइल {name}\nप्रतिलिपि गर्न पर्याप्त\nठाउँ छैन। अरू फाइल प्रतिलिपि गर्ने?"
-# navigator/widgets/manager/manager/copying.py:515
+# navigator/widgets/manager/manager/copying.py:546
 "Waiting for an answer: {what}" = "उत्तरको पर्खाइ: {what}"
-# navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:624
 "Stopped: {what}" = "रोकियो: {what}"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626
 "Failed: {what}" = "असफल: {what}"
-# navigator/widgets/manager/manager/copying.py:551
+# navigator/widgets/manager/manager/copying.py:582
 "Abort operation?" = "कार्य रद्द गर्ने?"
-# navigator/widgets/manager/manager/copying.py:93
+# navigator/widgets/manager/manager/copying.py:95
 "Cannot print {name}: {reason}" = "{name} छाप्न सकिएन: {reason}"
-# navigator/widgets/manager/manager/encoding.py:388
+# navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "चेकसम गणना हुँदैछ"
-# navigator/widgets/manager/manager/encoding.py:572
+# navigator/widgets/manager/manager/encoding.py:602
 "Encrypting" = "इन्क्रिप्ट हुँदैछ"
-# navigator/widgets/manager/manager/encoding.py:631
+# navigator/widgets/manager/manager/encoding.py:685
 "Decrypting" = "डिक्रिप्ट हुँदैछ"
-# navigator/widgets/manager/manager/encoding.py:725
+# navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "रूपान्तरण हुँदैछ"
-# navigator/widgets/manager/manager/encoding.py:830
+# navigator/widgets/manager/manager/encoding.py:892
 "{n} file already exists.\nOK to overwrite it?" = ["{n} फाइल पहिले नै छ।\nअधिलेखन गर्ने?", "{n} फाइल पहिले नै छन्।\nअधिलेखन गर्ने?"]
-# navigator/widgets/manager/manager/encoding.py:537
+# navigator/widgets/manager/manager/encoding.py:567
 "{n} file could not be read:" = ["{n} फाइल पढ्न सकिएन:", "{n} फाइल पढ्न सकिएनन्:"]
-# navigator/widgets/manager/manager/encoding.py:812
+# navigator/widgets/manager/manager/encoding.py:874
 "{n} file converted" = ["{n} फाइल रूपान्तरण भयो", "{n} फाइल रूपान्तरण भए"]
-# navigator/widgets/manager/manager/encoding.py:813
+# navigator/widgets/manager/manager/encoding.py:875
 "{n} file already so" = ["{n} फाइल पहिले नै त्यस्तै छ", "{n} फाइल पहिले नै त्यस्तै छन्"]
-# navigator/widgets/manager/manager/encoding.py:825
+# navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "पाठ रूपान्तरण"
-# navigator/widgets/manager/manager/encoding.py:848
+# navigator/widgets/manager/manager/encoding.py:910
 "wrong passphrase" = "गलत पासफ्रेज"
-# navigator/widgets/manager/manager/encoding.py:850
+# navigator/widgets/manager/manager/encoding.py:912
 "no secret key for it" = "यसको गोप्य कुञ्जी छैन"
-# navigator/widgets/manager/manager/encoding.py:60
+# navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "{name} इन्कोड हुँदैछ"
-# navigator/widgets/manager/manager/encoding.py:113
+# navigator/widgets/manager/manager/encoding.py:119
 "Decoding {name}" = "{name} डिकोड हुँदैछ"
-# navigator/widgets/manager/manager/encoding.py:764
+# navigator/widgets/manager/manager/encoding.py:826
 "Convert them as root?" = "यिनलाई root को रूपमा रूपान्तरण गर्ने?"
-# navigator/widgets/manager/manager/encoding.py:787
+# navigator/widgets/manager/manager/encoding.py:849
 "{n} file was refused permission:" = ["{n} फाइललाई अनुमति अस्वीकृत:", "{n} फाइललाई अनुमति अस्वीकृत:"]
-# navigator/widgets/manager/manager/encoding.py:806
+# navigator/widgets/manager/manager/encoding.py:868
 "looks binary" = "बाइनरी जस्तो देखिन्छ"
-# navigator/widgets/manager/manager/encoding.py:807
+# navigator/widgets/manager/manager/encoding.py:869
 "not UTF-8, and no encoding was chosen to read it as" = "UTF-8 होइन, र पढ्ने इन्कोडिङ छानिएको छैन"
-# navigator/widgets/manager/manager/encoding.py:810
+# navigator/widgets/manager/manager/encoding.py:872
 "too large" = "धेरै ठूलो"
-# navigator/widgets/manager/manager/encoding.py:816
+# navigator/widgets/manager/manager/encoding.py:878
 "{n} file left alone:" = ["{n} फाइल छोडियो:", "{n} फाइल छोडिए:"]
-# navigator/widgets/manager/manager/encoding.py:817
+# navigator/widgets/manager/manager/encoding.py:879
 "{n} file could not be converted:" = ["{n} फाइल रूपान्तरण गर्न सकिएन:", "{n} फाइल रूपान्तरण गर्न सकिएनन्:"]
-# navigator/widgets/manager/manager/encoding.py:279
+# navigator/widgets/manager/manager/encoding.py:298
 "The input file is too small to UU-Encode." = "इनपुट फाइल UU-इन्कोडका लागि धेरै सानो छ।"
-# navigator/widgets/manager/manager/encoding.py:431
+# navigator/widgets/manager/manager/encoding.py:457
 "{n} checksum file already exists.\nOK to overwrite it?" = ["{n} चेकसम फाइल पहिले नै छ।\nअधिलेखन गर्ने?", "{n} चेकसम फाइल पहिले नै छन्।\nअधिलेखन गर्ने?"]
-# navigator/widgets/manager/manager/encoding.py:458
+# navigator/widgets/manager/manager/encoding.py:488
 "{n} checksum file could not be written:" = ["{n} चेकसम फाइल लेख्न सकिएन:", "{n} चेकसम फाइल लेख्न सकिएनन्:"]
-# navigator/widgets/manager/manager/encoding.py:486
+# navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "चेकसम जाँचिँदै"
-# navigator/widgets/manager/manager/encoding.py:589
+# navigator/widgets/manager/manager/encoding.py:621
 "Encrypt them as root?" = "यिनलाई root को रूपमा इन्क्रिप्ट गर्ने?"
-# navigator/widgets/manager/manager/encoding.py:600
+# navigator/widgets/manager/manager/encoding.py:640
 "{n} file could not be encrypted:" = ["{n} फाइल इन्क्रिप्ट गर्न सकिएन:", "{n} फाइल इन्क्रिप्ट गर्न सकिएनन्:"]
-# navigator/widgets/manager/manager/encoding.py:660
+# navigator/widgets/manager/manager/encoding.py:716
 "Decrypt them as root?" = "यिनलाई root को रूपमा डिक्रिप्ट गर्ने?"
-# navigator/widgets/manager/manager/encoding.py:664
+# navigator/widgets/manager/manager/encoding.py:720
 "The passphrase is wrong. Type it again:" = "पासफ्रेज गलत छ। फेरि टाइप गर्नुहोस्:"
-# navigator/widgets/manager/manager/encoding.py:666
+# navigator/widgets/manager/manager/encoding.py:722
 "{n} file needs a passphrase:" = ["{n} फाइललाई पासफ्रेज चाहिन्छ:", "{n} फाइललाई पासफ्रेज चाहिन्छ:"]
-# navigator/widgets/manager/manager/encoding.py:693
+# navigator/widgets/manager/manager/encoding.py:750
 "{n} file could not be decrypted:" = ["{n} फाइल डिक्रिप्ट गर्न सकिएन:", "{n} फाइल डिक्रिप्ट गर्न सकिएनन्:"]
-# navigator/widgets/manager/manager/encoding.py:352
+# navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "{name} टुक्रिँदैछ"
-# navigator/widgets/manager/manager/encoding.py:442
+# navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "यिनका चेकसम फाइल root को रूपमा लेख्ने?"
-# navigator/widgets/manager/manager/encoding.py:667
+# navigator/widgets/manager/manager/encoding.py:723
 "Passphrase" = "पासफ्रेज"
-# navigator/widgets/manager/manager/encoding.py:808
+# navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "इन्कोडिङले {place} मा एउटा अक्षर लेख्न सक्दैन"
-# navigator/widgets/manager/manager/encoding.py:337
+# navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "{name} जोडिँदैछ"
-# navigator/widgets/manager/manager/encoding.py:639, navigator/widgets/manager/manager/manager.py:527
+# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
 "No encrypted file is tagged or at the cursor" = "कुनै इन्क्रिप्टेड फाइल चिन्हित वा कर्सरमा छैन"
-# navigator/widgets/manager/manager/erasing.py:113
-"OK to move {n} file to the Trash?" = ["{n} फाइल रद्दीटोकरीमा सार्ने?", "{n} फाइल रद्दीटोकरीमा सार्ने?"]
 # navigator/widgets/manager/manager/erasing.py:115
+"OK to move {n} file to the Trash?" = ["{n} फाइल रद्दीटोकरीमा सार्ने?", "{n} फाइल रद्दीटोकरीमा सार्ने?"]
+# navigator/widgets/manager/manager/erasing.py:117
 "OK to delete {n} file?" = ["{n} फाइल मेटाउने?", "{n} फाइल मेटाउने?"]
-# navigator/widgets/manager/manager/helpers.py:97
+# navigator/widgets/manager/manager/helpers.py:115
 "Copy {n} file to {target}" = ["{n} फाइल {target} मा प्रतिलिपि", "{n} फाइल {target} मा प्रतिलिपि"]
-# navigator/widgets/manager/manager/helpers.py:238
+# navigator/widgets/manager/manager/helpers.py:256
 "Only on the local disk" = "स्थानीय डिस्कमा मात्र"
 # navigator/widgets/manager/manager/helpers.py:38
 "T~y~pe" = "प्रकार(~Y~)"
-# navigator/widgets/manager/manager/helpers.py:94
+# navigator/widgets/manager/manager/helpers.py:112
 "Erase {n} file" = ["{n} फाइल मेटाउनुहोस्", "{n} फाइल मेटाउनुहोस्"]
-# navigator/widgets/manager/manager/helpers.py:96
+# navigator/widgets/manager/manager/helpers.py:114
 "Move {n} file to {target}" = ["{n} फाइल {target} मा सार्नुहोस्", "{n} फाइल {target} मा सार्नुहोस्"]
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
 "Simple" = "सरल"
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29
 "Detailed" = "विस्तृत"
-# navigator/widgets/manager/manager/helpers.py:237
+# navigator/widgets/manager/manager/helpers.py:255
 "Not as root: the command runs as you" = "root को रूपमा होइन: आदेश तपाईंकै रूपमा चल्छ"
-# navigator/widgets/manager/manager/helpers.py:274
+# navigator/widgets/manager/manager/helpers.py:292
 "~L~ink" = "लिङ्क(~L~)"
-# navigator/widgets/manager/manager/helpers.py:320
+# navigator/widgets/manager/manager/helpers.py:347
 "Needs the desktop's gio or KDE's kioclient command" = "डेस्कटपको gio वा KDE को kioclient आदेश चाहिन्छ"
-# navigator/widgets/manager/manager/helpers.py:138
+# navigator/widgets/manager/manager/helpers.py:156
 "Hidden files are not shown" = "लुकेका फाइल देखाइएका छैनन्"
-# navigator/widgets/manager/manager/helpers.py:140
+# navigator/widgets/manager/manager/helpers.py:158
 "The directories below are shown the same way" = "तलका फोल्डरहरू पनि यसरी नै देखिन्छन्"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~R~emove this folder" = "यो फोल्डर हटाउनुहोस्(~R~)"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~A~dd this folder" = "यो फोल्डर थप्नुहोस्(~A~)"
-# navigator/widgets/manager/manager/helpers.py:91
+# navigator/widgets/manager/manager/helpers.py:109
 "Copy {name} to {target}" = "{name} {target} मा प्रतिलिपि"
-# navigator/widgets/manager/manager/helpers.py:117
+# navigator/widgets/manager/manager/helpers.py:135
 "Erasing the file" = "फाइल मेटिँदै"
-# navigator/widgets/manager/manager/helpers.py:118
+# navigator/widgets/manager/manager/helpers.py:136
 "Erasing the directory" = "फोल्डर मेटिँदै"
-# navigator/widgets/manager/manager/helpers.py:119
+# navigator/widgets/manager/manager/helpers.py:137
 "Moving to the Trash" = "रद्दीटोकरीमा सारिँदै"
-# navigator/widgets/manager/manager/helpers.py:120
+# navigator/widgets/manager/manager/helpers.py:138
 "Changing attributes of" = "विशेषता बदलिँदै:"
-# navigator/widgets/manager/manager/helpers.py:134
+# navigator/widgets/manager/manager/helpers.py:152
 "View mode: {mode}" = "दृश्य मोड: {mode}"
-# navigator/widgets/manager/manager/helpers.py:186
+# navigator/widgets/manager/manager/helpers.py:204
 "Mounted now, not a bookmark" = "अहिले माउन्ट भएको, बुकमार्क होइन"
-# navigator/widgets/manager/manager/helpers.py:188
+# navigator/widgets/manager/manager/helpers.py:206
 "Not there now" = "अहिले त्यहाँ छैन"
-# navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/manager/manager/helpers.py:308
 "Not connected" = "जोडिएको छैन"
-# navigator/widgets/manager/manager/helpers.py:88
+# navigator/widgets/manager/manager/helpers.py:106
 "Erase {name}" = "{name} मेटाउनुहोस्"
-# navigator/widgets/manager/manager/helpers.py:90
+# navigator/widgets/manager/manager/helpers.py:108
 "Move {name} to {target}" = "{name} {target} मा सार्नुहोस्"
-# navigator/widgets/manager/manager/helpers.py:131
+# navigator/widgets/manager/manager/helpers.py:149
 "Sorted by {mode}, reversed" = "{mode} अनुसार क्रम, उल्टो"
-# navigator/widgets/manager/manager/helpers.py:132
+# navigator/widgets/manager/manager/helpers.py:150
 "Sorted by {mode}" = "{mode} अनुसार क्रम"
-# navigator/widgets/manager/manager/helpers.py:136, navigator/widgets/manager/panel/modes.py:222
+# navigator/widgets/manager/manager/helpers.py:154, navigator/widgets/manager/panel/modes.py:223
 "Only files matching {mask} are shown" = "{mask} सँग मिल्ने फाइल मात्र देखाइएका छन्"
-# navigator/widgets/manager/manager/helpers.py:325
+# navigator/widgets/manager/manager/helpers.py:352
 "~E~dit links..." = "लिङ्क सम्पादन(~E~)..."
-# navigator/widgets/manager/manager/helpers.py:311
+# navigator/widgets/manager/manager/helpers.py:329, navigator/widgets/manager/manager/helpers.py:338
 "Install {extra}" = "{extra} स्थापना गर्नुहोस्"
-# navigator/widgets/manager/manager/links.py:190
+# navigator/widgets/manager/manager/links.py:201
 "Find hard links" = "हार्ड लिङ्क खोज्नुहोस्"
-# navigator/widgets/manager/manager/links.py:321
+# navigator/widgets/manager/manager/links.py:332
 "{n} link was left as it was:" = ["{n} लिङ्क जस्तो थियो त्यस्तै छोडियो:", "{n} लिङ्क जस्ता थिए त्यस्तै छोडिए:"]
-# navigator/widgets/manager/manager/links.py:203, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
+# navigator/widgets/manager/manager/links.py:214, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
 "Cancel search?" = "खोज रद्द गर्ने?"
-# navigator/widgets/manager/manager/links.py:216, navigator/widgets/manager/manager/links.py:222
+# navigator/widgets/manager/manager/links.py:227, navigator/widgets/manager/manager/links.py:233
 "Links: {name}" = "लिङ्क: {name}"
-# navigator/widgets/manager/manager/links.py:221
+# navigator/widgets/manager/manager/links.py:232
 "{found} of {count} names found" = "{count} मध्ये {found} नाम भेटिए"
-# navigator/widgets/manager/manager/links.py:307
+# navigator/widgets/manager/manager/links.py:318
 "a link on the way would lead elsewhere" = "बाटोको एउटा लिङ्कले अन्तै लैजान्छ"
 # navigator/widgets/manager/manager/listings.py:113
 "Panelize" = "प्यानलमा"
@@ -5055,7 +5085,7 @@ flag = "NP"
 "Only in a file panel, not beside it" = "फाइल प्यानलमा मात्र, यसको छेउमा होइन"
 # navigator/widgets/manager/manager/manager.py:484
 "No files are tagged, and the cursor is on none" = "कुनै फाइल चिन्हित छैन, र कर्सर कुनैमा छैन"
-# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:398
+# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:416
 "The command line holds text: the key edits it" = "आदेश लाइनमा पाठ छ: कुञ्जीले त्यसैलाई सम्पादन गर्छ"
 # navigator/widgets/manager/manager/manager.py:486
 "This drive cannot be written to" = "यो ड्राइभमा लेख्न सकिँदैन"
@@ -5081,7 +5111,7 @@ flag = "NP"
 "fzf is not installed, or the shell is not bash or zsh" = "fzf स्थापना गरिएको छैन, वा शेल bash वा zsh होइन"
 # navigator/widgets/manager/manager/manager.py:513, navigator/widgets/manager/manager/manager.py:713, navigator/widgets/manager/manager/manager.py:740
 "The cursor is not on a file" = "कर्सर फाइलमा छैन"
-# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:381
+# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:399
 "Neither GIO nor KIO is installed" = "न GIO स्थापना छ न KIO"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "यसलाई खोल्ने ग्राफिकल डेस्कटप छैन"
@@ -5117,7 +5147,7 @@ flag = "NP"
 "The file clipboard is empty" = "फाइल क्लिपबोर्ड खाली छ"
 # navigator/widgets/manager/manager/manager.py:669
 "File Manager Setup's Del erases is off" = "फाइल व्यवस्थापक सेटअपको DEL ले मेटाउँछ बन्द छ"
-# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:339
+# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:349
 "The cursor is on no file" = "कर्सर कुनै फाइलमा छैन"
 # navigator/widgets/manager/manager/manager.py:688
 "Not inside an archive" = "संग्रहभित्र होइन"
@@ -5139,15 +5169,15 @@ flag = "NP"
 "Remembered directories" = "सम्झिएका फोल्डर"
 # navigator/widgets/manager/manager/navigation.py:220
 "~C~lose tree" = "रूख बन्द(~C~)"
-# navigator/widgets/manager/manager/navigation.py:354
+# navigator/widgets/manager/manager/navigation.py:362
 "Bookmarks" = "बुकमार्क"
 # navigator/widgets/manager/manager/navigation.py:131
 "Store this directory\nas bookmark {slot}?" = "यो फोल्डर\nबुकमार्क {slot} को रूपमा राख्ने?"
-# navigator/widgets/manager/manager/navigation.py:339
+# navigator/widgets/manager/manager/navigation.py:340
 "A place inside an archive cannot be bookmarked" = "संग्रहभित्रको ठाउँ बुकमार्क गर्न सकिँदैन"
 # navigator/widgets/manager/manager/navigation.py:178
 "and below" = "र तल"
-# navigator/widgets/manager/manager/navigation.py:357
+# navigator/widgets/manager/manager/navigation.py:365
 "Label" = "लेबल"
 # navigator/widgets/manager/manager/navigation.py:186
 "Forget" = "बिर्सनुहोस्"
@@ -5157,41 +5187,41 @@ flag = "NP"
 "No directory has settings of its own" = "कुनै फोल्डरको आफ्नै सेटिङ छैन"
 # navigator/widgets/manager/manager/navigation.py:77
 "Directory {place} is not there" = "फोल्डर {place} त्यहाँ छैन"
-# navigator/widgets/manager/manager/opening.py:448
+# navigator/widgets/manager/manager/opening.py:469
 "~I~nternal editor" = "भित्री सम्पादक(~I~)"
-# navigator/widgets/manager/manager/opening.py:543, navigator/widgets/manager/manager/opening.py:592
+# navigator/widgets/manager/manager/opening.py:564, navigator/widgets/manager/manager/opening.py:613
 "No such directory" = "यस्तो फोल्डर छैन"
-# navigator/widgets/manager/manager/opening.py:606
+# navigator/widgets/manager/manager/opening.py:627
 "$EDITOR edits a file on another drive only once it is there" = "$EDITOR ले अर्को ड्राइभको फाइल त्यहाँ आइपुगेपछि मात्र सम्पादन गर्छ"
-# navigator/widgets/manager/manager/opening.py:450
+# navigator/widgets/manager/manager/opening.py:471
 "Choose editor" = "सम्पादक छान्नुहोस्"
-# navigator/widgets/manager/manager/opening.py:74
+# navigator/widgets/manager/manager/opening.py:76
 "Reading file attributes" = "फाइल विशेषता पढिँदै"
-# navigator/widgets/manager/manager/opening.py:349, navigator/widgets/manager/manager/opening.py:279, navigator/widgets/manager/manager/opening.py:297 ...
+# navigator/widgets/manager/manager/opening.py:370, navigator/widgets/manager/manager/opening.py:300, navigator/widgets/manager/manager/opening.py:318 ...
 "Cannot view file" = "फाइल हेर्न सकिँदैन"
-# navigator/widgets/manager/manager/opening.py:298, navigator/widgets/manager/manager/opening.py:273, navigator/widgets/manager/manager/opening.py:312
+# navigator/widgets/manager/manager/opening.py:319, navigator/widgets/manager/manager/opening.py:294, navigator/widgets/manager/manager/opening.py:333
 "{name}: not a dBase or SQLite file" = "{name}: dBase वा SQLite फाइल होइन"
 # navigator/widgets/manager/manager/panel_options.py:97
 "Branch: {path}" = "शाखा: {path}"
-# navigator/widgets/manager/manager/renaming.py:248
+# navigator/widgets/manager/manager/renaming.py:269, navigator/widgets/manager/manager/renaming.py:240, navigator/widgets/manager/manager/renaming.py:104
 "Rename" = "नाम फेर्नुहोस्"
-# navigator/widgets/manager/manager/renaming.py:100
+# navigator/widgets/manager/manager/renaming.py:112
 "a name cannot hold a /" = "नाममा / हुन सक्दैन"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "प्यानलको आकार बदल्न तान्नुहोस्"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "फाइल व्यवस्थापक {left},{right}"
-# navigator/widgets/manager/manager/undo_trash.py:300
+# navigator/widgets/manager/manager/undo_trash.py:348
 "Do you wish to empty the Trash?\n{n} item will be erased for good." = ["रद्दीटोकरी खाली गर्ने हो?\n{n} वस्तु सधैंका लागि मेटिन्छ।", "रद्दीटोकरी खाली गर्ने हो?\n{n} वस्तु सधैंका लागि मेटिन्छन्।"]
-# navigator/widgets/manager/manager/undo_trash.py:133
+# navigator/widgets/manager/manager/undo_trash.py:161
 "{n} entry changed since the copy, kept:" = ["प्रतिलिपिपछि बदलिएको {n} प्रविष्टि, राखियो:", "प्रतिलिपिपछि बदलिएका {n} प्रविष्टि, राखिए:"]
-# navigator/widgets/manager/manager/undo_trash.py:217
+# navigator/widgets/manager/manager/undo_trash.py:250
 "{name} is not empty any more" = "{name} अब खाली छैन"
-# navigator/widgets/manager/manager/undo_trash.py:219
+# navigator/widgets/manager/manager/undo_trash.py:252
 "Cannot remove directory {name}: {error}" = "फोल्डर {name} हटाउन सकिएन: {error}"
-# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:651
+# navigator/widgets/manager/manager/undo_trash.py:346, navigator/widgets/manager/manager/undo_trash.py:350, navigator/widgets/shell/commands.py:651
 "Empty Trash" = "रद्दीटोकरी खाली"
-# navigator/widgets/manager/manager/undo_trash.py:298
+# navigator/widgets/manager/manager/undo_trash.py:346
 "The Trash is empty" = "रद्दीटोकरी खाली छ"
 # navigator/widgets/manager/panel/drag.py:80
 "{n} selected file" = ["{n} छानिएको फाइल", "{n} छानिएका फाइल"]
@@ -5201,7 +5231,7 @@ flag = "NP"
 "No files selected" = "कुनै फाइल छानिएको छैन"
 # navigator/widgets/manager/panel/info_lines.py:59
 "~{n:,}({packed:,})~ byte" = ["~{n:,}({packed:,})~ बाइट", "~{n:,}({packed:,})~ बाइट"]
-# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1173
+# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1211
 "~{n:,}~ free byte on ~{mount}" = ["~{n:,}~ बाइट खाली, ~{mount}", "~{n:,}~ बाइट खाली, ~{mount}"]
 # navigator/widgets/manager/panel/info_lines.py:137
 "~Packed:~ {packed} ~Ratio:~ {ratio}" = "~प्याक:~ {packed} ~अनुपात:~ {ratio}"
@@ -5211,37 +5241,37 @@ flag = "NP"
 "an unknown place" = "अज्ञात ठाउँ"
 # navigator/widgets/manager/panel/info_lines.py:157, navigator/widgets/manager/panel/info_lines.py:226
 "From {path}, deleted {when}" = "{path} बाट, {when} मा मेटिएको"
-# navigator/widgets/manager/panel/modes.py:213
+# navigator/widgets/manager/panel/modes.py:214
 "A read-only file system: nothing here can be changed" = "पढ्न मात्र फाइल प्रणाली: यहाँ केही बदल्न सकिँदैन"
-# navigator/widgets/manager/panel/modes.py:284
-"The file's name" = "फाइलको नाम"
-# navigator/widgets/manager/panel/modes.py:285
-"The file's size" = "फाइलको आकार"
-# navigator/widgets/manager/panel/modes.py:286
-"The size packed in the archive" = "संग्रहमा प्याक गरिएको आकार"
-# navigator/widgets/manager/panel/modes.py:287
-"The packed size as a percentage of the original" = "मूलको प्रतिशतको रूपमा प्याक आकार"
 # navigator/widgets/manager/panel/modes.py:288
-"Permissions: the owner's, the group's and others'" = "अनुमति: मालिकको, समूहको र अरूको"
+"The file's name" = "फाइलको नाम"
 # navigator/widgets/manager/panel/modes.py:289
-"How many names the file has: its hard links" = "फाइलका कति नाम छन्: यसका हार्ड लिङ्क"
+"The file's size" = "फाइलको आकार"
 # navigator/widgets/manager/panel/modes.py:290
-"The owner and group" = "मालिक र समूह"
+"The size packed in the archive" = "संग्रहमा प्याक गरिएको आकार"
 # navigator/widgets/manager/panel/modes.py:291
+"The packed size as a percentage of the original" = "मूलको प्रतिशतको रूपमा प्याक आकार"
+# navigator/widgets/manager/panel/modes.py:292
+"Permissions: the owner's, the group's and others'" = "अनुमति: मालिकको, समूहको र अरूको"
+# navigator/widgets/manager/panel/modes.py:293
+"How many names the file has: its hard links" = "फाइलका कति नाम छन्: यसका हार्ड लिङ्क"
+# navigator/widgets/manager/panel/modes.py:294
+"The owner and group" = "मालिक र समूह"
+# navigator/widgets/manager/panel/modes.py:295
 "When the file was last modified" = "फाइल अन्तिम पटक कहिले बदलियो"
-# navigator/widgets/manager/panel/modes.py:216
+# navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "यो फोल्डरले आफ्नै क्रम, दृश्य र फाइल मास्क राख्छ"
-# navigator/widgets/manager/panel/modes.py:233
+# navigator/widgets/manager/panel/modes.py:234
 "{n} commit ahead of its upstream" = ["upstream भन्दा {n} commit अगाडि", "upstream भन्दा {n} commit अगाडि"]
-# navigator/widgets/manager/panel/modes.py:235
+# navigator/widgets/manager/panel/modes.py:236
 "{n} commit behind its upstream" = ["upstream भन्दा {n} commit पछाडि", "upstream भन्दा {n} commit पछाडि"]
-# navigator/widgets/manager/panel/modes.py:174
+# navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "क्लिकले {order} अनुसार क्रम मिलाउँछ"
-# navigator/widgets/manager/panel/modes.py:218
+# navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "{path} र तलका लागि सम्झिएको सेटिङले देखाइएको"
-# navigator/widgets/manager/panel/modes.py:229
+# navigator/widgets/manager/panel/modes.py:230
 "Git work tree, HEAD detached at {commit}" = "Git work tree, HEAD {commit} मा छुट्टिएको"
-# navigator/widgets/manager/panel/modes.py:231
+# navigator/widgets/manager/panel/modes.py:232
 "Git work tree, on {branch}" = "Git work tree, {branch} मा"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "क्लिपबोर्डबाट टाँस्नुहोस्(~B~)"
@@ -5289,21 +5319,21 @@ flag = "NP"
 "View mode: simple, detailed or list" = "दृश्य मोड: सरल, विस्तृत वा सूची"
 # navigator/widgets/manager/panel/option_items.py:57
 "Sort order" = "क्रम"
-# navigator/widgets/manager/panel/painting.py:192
+# navigator/widgets/manager/panel/painting.py:215
 "R/O" = "R/O"
-# navigator/widgets/manager/panel/painting.py:466
+# navigator/widgets/manager/panel/painting.py:503
 "Reading directory..." = "फोल्डर पढिँदै..."
-# navigator/widgets/manager/panel/painting.py:497, navigator/lib/drives/base.py
+# navigator/widgets/manager/panel/painting.py:537, navigator/lib/drives/base.py
 "Packed" = "प्याक"
-# navigator/widgets/manager/panel/painting.py:498
+# navigator/widgets/manager/panel/painting.py:538
 "%" = "%"
-# navigator/widgets/manager/panel/panel.py:1154
+# navigator/widgets/manager/panel/panel.py:1192
 "Clipboard: ~{n}~ file to move" = ["क्लिपबोर्ड: सार्ने ~{n}~ फाइल", "क्लिपबोर्ड: सार्ने ~{n}~ फाइल"]
-# navigator/widgets/manager/panel/panel.py:1156
+# navigator/widgets/manager/panel/panel.py:1194
 "Clipboard: ~{n}~ file to copy" = ["क्लिपबोर्ड: प्रतिलिपि गर्ने ~{n}~ फाइल", "क्लिपबोर्ड: प्रतिलिपि गर्ने ~{n}~ फाइल"]
-# navigator/widgets/manager/panel/panel.py:1164
+# navigator/widgets/manager/panel/panel.py:1202
 "Total: ~{n:,}~ file with {total}" = ["जम्मा: ~{n:,}~ फाइल, {total}", "जम्मा: ~{n:,}~ फाइल, {total}"]
-# navigator/widgets/manager/panel/panel.py:1175
+# navigator/widgets/manager/panel/panel.py:1213
 "~{size}~ free on ~{mount}" = "~{size}~ खाली, ~{mount}"
 # navigator/widgets/manager/panel/quick_search.py:106
 "Search:" = "खोज:"
@@ -5441,6 +5471,38 @@ flag = "NP"
 "Cannot make {path}: {error}" = "{path} बनाउन सकिएन: {error}"
 # navigator/widgets/setup/key_bindings_dialog/key_bindings_dialog.py:160
 "{key} is the global key for {command}, which is\nlooked at first. Bind it here anyway?" = "{key} {command} को विश्वव्यापी कुञ्जी हो, जुन\nपहिले हेरिन्छ। तैपनि यहाँ बाँध्ने?"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:59, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:75
+"No plugins" = "प्लगइन छैन"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:76
+"No release of it is for this Navigator, Python or machine." = "यस Navigator, Python वा मेसिनका लागि यसको कुनै रिलिज छैन।"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:52
+"(installed: {version})" = "(स्थापित: {version})"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:34
+"Removed after a restart" = "पुन: सुरुपछि हटिन्छ"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:36
+"Off after a restart" = "पुन: सुरुपछि बन्द"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:38
+"On after a restart" = "पुन: सुरुपछि सक्रिय"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:46
+"Not for this Navigator" = "यो Navigator को होइन"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:169
+"{source} comes from no plugin index, and a plugin runs with your rights. Install it?" = "{source} कुनै प्लगइन सूचकबाट आएको होइन, र प्लगइन तपाईंको अधिकारले चल्छ। स्थापना गर्ने?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:77
+"Changes take effect when Navigator restarts." = "Navigator पुन: सुरु हुँदा परिवर्तनहरू लागू हुन्छन्।"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:40
+"{version} after a restart" = "{version} पुन: सुरुपछि"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:183
+"Reading the plugin index" = "प्लगइन सूचक पढ्दै"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:162, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:170
+"Install plugin" = "प्लगइन स्थापना"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:163
+"~W~heel, zip or https:// address" = "wheel, zip वा https:// ठेगाना(~W~)"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:198
+"Installing {name}" = "{name} स्थापना गर्दै"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:149
+"Also remove its settings, tables and files?" = "यसका सेटिङ, तालिका र फाइलहरू पनि हटाउने?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:145
+"Remove {name}?" = "{name} हटाउने?"
 # navigator/widgets/setup/savers_page/savers_page.py:33
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "स्क्रिन विश्राम गर्दा पालैपालो आउने सेभर; हटाउनुहोस् ले कर्सरको निकाल्छ"
 # navigator/widgets/setup/savers_page/savers_page.py:34
@@ -5497,7 +5559,7 @@ flag = "NP"
 "Open project" = "परियोजना खोल्नुहोस्"
 # navigator/widgets/shell/commands.py:168
 "Open recent project" = "हालको परियोजना खोल्नुहोस्"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:477, navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
 "Projects" = "परियोजनाहरू"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "माउन्ट"
@@ -5549,65 +5611,65 @@ flag = "NP"
 "Screen Rest" = "स्क्रिन विश्राम"
 # navigator/widgets/shell/commands.py:784
 "System Setup" = "प्रणाली सेटअप"
-# navigator/widgets/shell/commands.py:825
+# navigator/widgets/shell/commands.py:833
 "File Manager Setup" = "फाइल व्यवस्थापक सेटअप"
-# navigator/widgets/shell/commands.py:831
+# navigator/widgets/shell/commands.py:839
 "Information Panel" = "जानकारी प्यानल"
-# navigator/widgets/shell/commands.py:837
+# navigator/widgets/shell/commands.py:845
 "Column Defaults" = "स्तम्भ पूर्वनिर्धारित"
-# navigator/widgets/shell/commands.py:843
+# navigator/widgets/shell/commands.py:851
 "Highlight Groups" = "हाइलाइट समूह"
-# navigator/widgets/shell/commands.py:849
+# navigator/widgets/shell/commands.py:857
 "Quick Run File" = "छिटो चलाउने फाइल"
-# navigator/widgets/shell/commands.py:855
+# navigator/widgets/shell/commands.py:863
 "Extension File" = "एक्सटेन्सन फाइल"
-# navigator/widgets/shell/commands.py:861
-"Highlight File" = "हाइलाइट फाइल"
 # navigator/widgets/shell/commands.py:869
-"Language Servers File" = "भाषा सर्भर फाइल"
+"Highlight File" = "हाइलाइट फाइल"
 # navigator/widgets/shell/commands.py:877
+"Language Servers File" = "भाषा सर्भर फाइल"
+# navigator/widgets/shell/commands.py:885
 "Macro File" = "म्याक्रो फाइल"
-# navigator/widgets/shell/commands.py:883
+# navigator/widgets/shell/commands.py:891
 "Viewers" = "दर्शकहरू"
-# navigator/widgets/shell/commands.py:889
+# navigator/widgets/shell/commands.py:897
 "Editors" = "सम्पादकहरू"
-# navigator/widgets/shell/commands.py:907
+# navigator/widgets/shell/commands.py:915
 "Panel Defaults" = "प्यानल पूर्वनिर्धारित"
-# navigator/widgets/shell/commands.py:917
+# navigator/widgets/shell/commands.py:925
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:929
-"Term" = "टर्म"
 # navigator/widgets/shell/commands.py:937
+"Term" = "टर्म"
+# navigator/widgets/shell/commands.py:945
 "Docker shell" = "Docker shell"
-# navigator/widgets/shell/commands.py:944
-"Podman shell" = "Podman shell"
 # navigator/widgets/shell/commands.py:952
+"Podman shell" = "Podman shell"
+# navigator/widgets/shell/commands.py:960
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:961
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:968
-"Podman" = "Podman"
-# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
-"Android" = "Android"
 # navigator/widgets/shell/commands.py:987
+"Docker" = "Docker"
+# navigator/widgets/shell/commands.py:994
+"Podman" = "Podman"
+# navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
+"Android" = "Android"
+# navigator/widgets/shell/commands.py:1013
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:996
+# navigator/widgets/shell/commands.py:1022
 "Discon" = "विच्छेद"
-# navigator/widgets/shell/commands.py:1005
+# navigator/widgets/shell/commands.py:1031
 "Unroot" = "Unroot"
-# navigator/widgets/shell/commands.py:1014
+# navigator/widgets/shell/commands.py:1040
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1029
+# navigator/widgets/shell/commands.py:1055
 "Comms" = "सञ्चार"
-# navigator/widgets/shell/commands.py:1037
+# navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1046
+# navigator/widgets/shell/commands.py:1072
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1058
+# navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1066
+# navigator/widgets/shell/commands.py:1092
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1077
+# navigator/widgets/shell/commands.py:1103
 "Backgr" = "पृष्ठ"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "root शेल: root पहुँच बन्द नभएसम्म आदेशहरू root को रूपमा चल्छन्"
@@ -5695,7 +5757,7 @@ flag = "NP"
 "It closes after {n} idle minute" = ["{n} मिनेट निष्क्रियतापछि बन्द हुन्छ", "{n} मिनेट निष्क्रियतापछि बन्द हुन्छ"]
 # navigator/widgets/shell/root_mark.py:60
 "Click, or {menu}, to close it now" = "अहिले बन्द गर्न क्लिक गर्नुहोस्, वा {menu}"
-# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:544
+# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "root पहुँच बन्द(~R~)"
 # navigator/widgets/shell/service_list/service_list.py:46
 "Unit" = "युनिट"
@@ -5775,111 +5837,109 @@ flag = "NP"
 "Not a palette:\n{error}" = "प्यालेट होइन:\n{error}"
 # navigator/widgets/shell/shell/console_keys.py:75
 "Use arrows to move area\nUse Shift-Arrows to change area size\n\nAfter selecting press Enter to place\narea image into the clipboard" = "क्षेत्र सार्न तीर प्रयोग गर्नुहोस्\nआकार बदल्न Shift-तीर प्रयोग गर्नुहोस्\n\nछानेपछि Enter थिच्नुहोस्, र\nक्षेत्रको चित्र क्लिपबोर्डमा जान्छ"
-# navigator/widgets/shell/shell/links.py:471, navigator/widgets/shell/shell/links.py:464
+# navigator/widgets/shell/shell/links.py:485, navigator/widgets/shell/shell/links.py:478
 "Disconnect" = "विच्छेद"
-# navigator/widgets/shell/shell/links.py:545
+# navigator/widgets/shell/shell/links.py:559
 "End root access now; the console goes back to your own shell" = "अहिले root पहुँच अन्त्य गर्नुहोस्; कन्सोल आफ्नै शेलमा फर्कन्छ"
-# navigator/widgets/shell/shell/links.py:227, navigator/widgets/shell/shell/links.py:509
-"{protocol} link" = "{protocol} लिङ्क"
-# navigator/widgets/shell/shell/links.py:462
+# navigator/widgets/shell/shell/links.py:476
 "Close the {protocol} connection to {host}?" = "{host} सँगको {protocol} जडान बन्द गर्ने?"
-# navigator/widgets/shell/shell/links.py:504
+# navigator/widgets/shell/shell/links.py:518
 "Remote drive {name} is not accessible: {reason}" = "रिमोट ड्राइभ {name} पहुँचयोग्य छैन: {reason}"
-# navigator/widgets/shell/shell/links.py:260
+# navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "पासवर्ड किरिङमा सुरक्षित भएन: {reason}"
-# navigator/widgets/shell/shell/links.py:281
+# navigator/widgets/shell/shell/links.py:295
 "Wrong password for rclone's configuration. Try again:" = "rclone को कन्फिगरेसनको पासवर्ड गलत। फेरि प्रयास गर्नुहोस्:"
-# navigator/widgets/shell/shell/links.py:282
+# navigator/widgets/shell/shell/links.py:296
 "Password for rclone's configuration:" = "rclone को कन्फिगरेसनको पासवर्ड:"
-# navigator/widgets/shell/shell/links.py:293
+# navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "{key} को पासफ्रेज गलत। फेरि प्रयास गर्नुहोस्:"
-# navigator/widgets/shell/shell/links.py:294
+# navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "{key} को पासफ्रेज:"
-# navigator/widgets/shell/shell/links.py:276
+# navigator/widgets/shell/shell/links.py:290
 "Wrong secret key for {who}. Try again:" = "{who} को गोप्य कुञ्जी गलत। फेरि प्रयास गर्नुहोस्:"
-# navigator/widgets/shell/shell/links.py:277
+# navigator/widgets/shell/shell/links.py:291
 "Secret key for {who}:" = "{who} को गोप्य कुञ्जी:"
-# navigator/widgets/shell/shell/links.py:252
+# navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "{protocol} मार्फत {host} मा जोडिँदै"
-# navigator/widgets/shell/shell/links.py:284
+# navigator/widgets/shell/shell/links.py:298
 "Wrong {protocol} password for {who}. Try again:" = "{who} को {protocol} पासवर्ड गलत। फेरि प्रयास गर्नुहोस्:"
-# navigator/widgets/shell/shell/links.py:285
+# navigator/widgets/shell/shell/links.py:299
 "{protocol} password for {who}:" = "{who} को {protocol} पासवर्ड:"
-# navigator/widgets/shell/shell/links.py:577
+# navigator/widgets/shell/shell/links.py:591
 "The console could not be made root's: {reason}" = "कन्सोल root को बनाउन सकिएन: {reason}"
 # navigator/widgets/shell/shell/running.py:237
 "Elapsed time: {time}" = "बितेको समय: {time}"
 # navigator/widgets/shell/shell/running.py:197
 "No file manager is open to panelize into" = "प्यानलमा राख्न कुनै फाइल व्यवस्थापक खुला छैन"
-# navigator/widgets/shell/shell/shell.py:309
+# navigator/widgets/shell/shell/shell.py:319
 "Interface Setup hides the command line" = "इन्टरफेस सेटअपले आदेश लाइन लुकाउँछ"
-# navigator/widgets/shell/shell/shell.py:310
+# navigator/widgets/shell/shell/shell.py:320
 "No file panels are open" = "कुनै फाइल प्यानल खुला छैन"
-# navigator/widgets/shell/shell/shell.py:348
+# navigator/widgets/shell/shell/shell.py:358
 "No connection is open" = "कुनै जडान खुला छैन"
-# navigator/widgets/shell/shell/shell.py:363
+# navigator/widgets/shell/shell/shell.py:381
 "No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "root सम्म पुग्ने बाटो छैन: प्रणाली सेटअपको root पहुँचमा कहिल्यै प्रस्ताव नगर्ने छ, वा sudo वा pkexec छैन"
-# navigator/widgets/shell/shell/shell.py:413
+# navigator/widgets/shell/shell/shell.py:431
 "A command is still running" = "एउटा आदेश अझै चलिरहेको छ"
-# navigator/widgets/shell/shell/shell.py:308
+# navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "सम्पादकका मात्र दृश्य हुन्छन्"
-# navigator/widgets/shell/shell/shell.py:314
+# navigator/widgets/shell/shell/shell.py:324
 "There is no /proc to read processes from" = "प्रक्रिया पढ्ने /proc छैन"
-# navigator/widgets/shell/shell/shell.py:322
+# navigator/widgets/shell/shell/shell.py:332
 "There is no /proc/stat to read the processors from" = "प्रोसेसर पढ्ने /proc/stat छैन"
-# navigator/widgets/shell/shell/shell.py:357
+# navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "कुनै root पहुँच खुला छैन"
-# navigator/widgets/shell/shell/shell.py:362
+# navigator/widgets/shell/shell/shell.py:380
 "Navigator runs as root already" = "Navigator पहिले नै root को रूपमा चलिरहेको छ"
-# navigator/widgets/shell/shell/shell.py:367
+# navigator/widgets/shell/shell/shell.py:385
 "Nothing is running in the background" = "पृष्ठभूमिमा केही चलिरहेको छैन"
-# navigator/widgets/shell/shell/shell.py:387
+# navigator/widgets/shell/shell/shell.py:405
 "Only in a file panel or the console" = "फाइल प्यानल वा कन्सोलमा मात्र"
-# navigator/widgets/shell/shell/shell.py:395
+# navigator/widgets/shell/shell/shell.py:413
 "File Manager Setup's Space toggles is off" = "फाइल व्यवस्थापक सेटअपको SPACE ले छनोट टगल बन्द छ"
-# navigator/widgets/shell/shell/shell.py:408
+# navigator/widgets/shell/shell/shell.py:426
 "The command line is empty" = "आदेश लाइन खाली छ"
-# navigator/widgets/shell/shell/shell.py:412
+# navigator/widgets/shell/shell/shell.py:430
 "File Manager Setup's Use arrows is off" = "फाइल व्यवस्थापक सेटअपको तीर कुञ्जी प्रयोग बन्द छ"
-# navigator/widgets/shell/shell/shell.py:354
+# navigator/widgets/shell/shell/shell.py:372
 "The {command} command is not installed" = "{command} आदेश स्थापना गरिएको छैन"
-# navigator/widgets/shell/shell/shell.py:419
+# navigator/widgets/shell/shell/shell.py:437
 "The shell cannot complete" = "शेलले पूरा गर्न सक्दैन"
-# navigator/widgets/shell/shell/shell.py:197
+# navigator/widgets/shell/shell/shell.py:199
 "No desktop has been saved" = "कुनै डेस्कटप सुरक्षित गरिएको छैन"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "User menu (global)" = "प्रयोगकर्ता मेनु (विश्वव्यापी)"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "Local menu" = "स्थानीय मेनु"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "User menu (local)" = "प्रयोगकर्ता मेनु (स्थानीय)"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "Global menu" = "विश्वव्यापी मेनु"
 # navigator/widgets/shell/shell/user_menu.py:111
 "Cannot edit {path}: {error}" = "{path} सम्पादन गर्न सकिएन: {error}"
 # navigator/widgets/shell/shell/user_menu.py:138
 "File {name} not found" = "फाइल {name} भेटिएन"
-# navigator/widgets/shell/shell/user_menu.py:293
+# navigator/widgets/shell/shell/user_menu.py:295
 "Cannot write the menu's script: {error}" = "मेनुको स्क्रिप्ट लेख्न सकिएन: {error}"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File View History" = "फाइल हेराइ इतिहास"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File Edit History" = "फाइल सम्पादन इतिहास"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track viewing history" = "हेराइ इतिहास राख्ने"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "सम्पादन इतिहास राख्ने"
-# navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/shell/utilities.py:502
 "No project has been opened yet" = "अहिलेसम्म कुनै परियोजना खोलिएको छैन"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "View file" = "फाइल हेर्नुहोस्"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "Edit file" = "फाइल सम्पादन"
-# navigator/widgets/shell/shell/utilities.py:415
+# navigator/widgets/shell/shell/utilities.py:443
 "Set the interface option\n\"{option}\" ON first" = "पहिले इन्टरफेस विकल्प\n\"{option}\" खोल्नुहोस्"
-# navigator/widgets/shell/shell/utilities.py:282
+# navigator/widgets/shell/shell/utilities.py:308
 "Cannot save the key bindings: {error}" = "कुञ्जी बाइन्डिङ सुरक्षित गर्न सकिएन: {error}"
-# navigator/widgets/shell/shell/utilities.py:387
+# navigator/widgets/shell/shell/utilities.py:415
 "Cannot save the settings: {error}" = "सेटिङ सुरक्षित गर्न सकिएन: {error}"
 # navigator/widgets/shell/terminal_window/terminal_window.py:30
 "exit status {status}" = "निकास स्थिति {status}"
@@ -6137,21 +6197,21 @@ flag = "NP"
 "{shown} of {lines} lines" = "{lines} मध्ये {shown} लाइन"
 # navigator/widgets/viewer/file_viewer/file_viewer.py:239
 "Lines: {pattern}" = "लाइन: {pattern}"
-# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:438
 "No lines match" = "कुनै लाइन मिलेन"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"Markdown" = "Markdown"
-# navigator/widgets/viewer/file_viewer/markup_view.py:98
+# navigator/widgets/viewer/file_viewer/markup_view.py:100
 "Not a markup file, or too big to render" = "मार्कअप फाइल होइन, वा रेन्डर गर्न धेरै ठूलो"
-# navigator/widgets/viewer/file_viewer/markup_view.py:66, navigator/widgets/viewer/file_viewer/markup_view.py:228, navigator/lib/drives/base.py
+# navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "चित्र"
-# navigator/widgets/viewer/file_viewer/markup_view.py:72
+# navigator/widgets/viewer/file_viewer/markup_view.py:73
 "reST" = "reST"
-# navigator/widgets/viewer/file_viewer/markup_view.py:94
-"This terminal draws no pictures" = "यो टर्मिनलले चित्र कोर्दैन"
+# navigator/widgets/viewer/file_viewer/markup_view.py:75
+"Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
+"This terminal draws no pictures" = "यो टर्मिनलले चित्र कोर्दैन"
+# navigator/widgets/viewer/file_viewer/markup_view.py:98
 "Too big to show as a picture" = "चित्रको रूपमा देखाउन धेरै ठूलो"
-# navigator/widgets/viewer/file_viewer/markup_view.py:227
+# navigator/widgets/viewer/file_viewer/markup_view.py:229
 "{format} {width}×{height}" = "{format} {width}×{height}"
 # navigator/widgets/viewer/file_viewer/painting.py:311, navigator/widgets/viewer/file_viewer/painting.py:300
 "Reading..." = "पढिँदै..."
@@ -6161,33 +6221,33 @@ flag = "NP"
 "Byte {hex}, decimal {decimal}, octal {octal}, binary {binary}" = "बाइट {hex}, दशमलव {decimal}, अक्टल {octal}, बाइनरी {binary}"
 # navigator/widgets/viewer/file_viewer/painting.py:278
 "Character {char}" = "अक्षर {char}"
-# navigator/widgets/viewer/file_window/file_window.py:598, navigator/widgets/viewer/viewer_host.py:296
+# navigator/widgets/viewer/file_window/file_window.py:606, navigator/widgets/viewer/viewer_host.py:305
 "Only in the text view" = "पाठ दृश्यमा मात्र"
-# navigator/widgets/viewer/file_window/file_window.py:326
+# navigator/widgets/viewer/file_window/file_window.py:334
 "This file has no size to follow" = "यो फाइलको पछ्याउने आकार छैन"
-# navigator/widgets/viewer/file_window/file_window.py:328
+# navigator/widgets/viewer/file_window/file_window.py:336
 "Not for a copy fetched from elsewhere" = "अन्तैबाट ल्याइएको प्रतिलिपिका लागि होइन"
-# navigator/widgets/viewer/file_window/file_window.py:330
+# navigator/widgets/viewer/file_window/file_window.py:338
 "Not while bytes typed over are not stored" = "माथि टाइप गरिएका बाइट भण्डार नभएसम्म होइन"
-# navigator/widgets/viewer/file_window/file_window.py:332, navigator/widgets/viewer/file_window/file_window.py:622, navigator/widgets/viewer/file_window/file_window.py:617 ...
+# navigator/widgets/viewer/file_window/file_window.py:340, navigator/widgets/viewer/file_window/file_window.py:630, navigator/widgets/viewer/file_window/file_window.py:625 ...
 "Not while the markup is rendered" = "मार्कअप रेन्डर भइरहँदा होइन"
-# navigator/widgets/viewer/file_window/file_window.py:600, navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/viewer_host.py:300
+# navigator/widgets/viewer/file_window/file_window.py:608, navigator/widgets/viewer/file_window/file_window.py:628, navigator/widgets/viewer/viewer_host.py:309
 "Not while lines are filtered" = "लाइन फिल्टर भइरहँदा होइन"
 # navigator/widgets/viewer/file_window/file_window.py:85
 "View - {path}" = "हेराइ - {path}"
-# navigator/widgets/viewer/file_window/file_window.py:595
+# navigator/widgets/viewer/file_window/file_window.py:603
 "Nothing has been typed over in hex" = "hex मा माथि केही टाइप गरिएको छैन"
-# navigator/widgets/viewer/file_window/file_window.py:611
+# navigator/widgets/viewer/file_window/file_window.py:619
 "Not for a file read across a network" = "नेटवर्कबाट पढिएको फाइलका लागि होइन"
-# navigator/widgets/viewer/file_window/file_window.py:612, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
+# navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
 "Nothing is open" = "केही खुला छैन"
 # navigator/widgets/viewer/file_window/file_window.py:229
 "Information was modified. Save changes?" = "जानकारी बदलियो। परिवर्तन सुरक्षित गर्ने?"
-# navigator/widgets/viewer/file_window/file_window.py:267, navigator/widgets/viewer/file_window/file_window.py:279
+# navigator/widgets/viewer/file_window/file_window.py:274, navigator/widgets/viewer/file_window/file_window.py:286
 "Could not write to file {path}: {error}" = "फाइल {path} मा लेख्न सकिएन: {error}"
-# navigator/widgets/viewer/file_window/file_window.py:508
+# navigator/widgets/viewer/file_window/file_window.py:516
 "Not a tree" = "रूख होइन"
-# navigator/widgets/viewer/file_window/file_window.py:274
+# navigator/widgets/viewer/file_window/file_window.py:281
 "{path} has changed since it was opened. Nothing was written." = "{path} खोलेपछि बदलियो। केही लेखिएन।"
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.py:41
 "Not a regular expression: {error}" = "रेगुलर एक्सप्रेसन होइन: {error}"
@@ -6199,7 +6259,7 @@ flag = "NP"
 "Nothing is under the cursor" = "कर्सरमुनि केही छैन"
 # navigator/widgets/viewer/struct_window/struct_window.py:56
 "{format} View - {path}" = "{format} दृश्य - {path}"
-# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:306
+# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:315
 "Nothing has been searched for yet" = "अहिलेसम्म केही खोजिएको छैन"
 # navigator/widgets/viewer/struct_window/struct_window.py:210
 "Line {line}, column {column}: {message}" = "लाइन {line}, स्तम्भ {column}: {message}"
@@ -6207,7 +6267,7 @@ flag = "NP"
 "Too many nodes to open at once: open the branches one by one" = "एकैचोटि खोल्न धेरै नोड: शाखाहरू एक-एक गरी खोल्नुहोस्"
 # navigator/widgets/viewer/struct_window/struct_window.py:190
 "Too big to show as a tree: more than {size} MiB" = "रूखको रूपमा देखाउन धेरै ठूलो: {size} MiB भन्दा बढी"
-# navigator/widgets/viewer/viewer_host.py:298
+# navigator/widgets/viewer/viewer_host.py:307
 "Only in the hex and dump views" = "hex र डम्प दृश्यमा मात्र"
 # navigator/widgets/viewer/viewer_host.py:122
 "Save the file translated\nfrom {encoding} to UTF-8?" = "{encoding} बाट UTF-8 मा\nअनुवाद गरिएको फाइल सुरक्षित गर्ने?"

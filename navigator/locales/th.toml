@@ -59,7 +59,7 @@ flag = "TH"
 "~U~RI" = "URI(~U~)"
 # navigator/widgets/drives/link_manager/link_manager.nml:146
 "ssh opt~i~ons" = "ตัวเลือก ssh(~I~)"
-# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards..." = "การส่งต่อ(~F~)..."
 # navigator/widgets/drives/link_manager/link_manager.nml:168
 "Copy ~k~ey..." = "คัดลอกคีย์(~K~)..."
@@ -131,7 +131,7 @@ flag = "TH"
 "Save ~a~s..." = "บันทึกเป็น(~A~)..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "บันทึกทั้งหมด(~L~)..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:593
 "New ~v~iew" = "มุมมองใหม่(~V~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "เปิดอีกหน้าต่างสำหรับข้อความนี้"
@@ -391,15 +391,15 @@ flag = "TH"
 "Auto~i~ndent" = "เยื้องอัตโนมัติ(~I~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
 "~A~uto wrap" = "ตัดบรรทัดอัตโนมัติ(~A~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~J~ustify on wrap" = "จัดเต็มแนวเมื่อตัดบรรทัด(~J~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
 "Widen a wrapped line to the margin" = "ขยายบรรทัดที่ตัดแล้วให้ถึงขอบ"
-# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~V~ertical blocks" = "บล็อกแนวตั้ง(~V~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
 "Mark column blocks instead of line ones" = "ทำเครื่องหมายบล็อกคอลัมน์แทนบล็อกบรรทัด"
-# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Opti~m~al fill" = "เติมอย่างเหมาะสม(~M~)"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
 "Write blanks as tabs where they reach a tab stop" = "เขียนช่องว่างเป็นแท็บเมื่อถึงจุดหยุดแท็บ"
@@ -413,7 +413,7 @@ flag = "TH"
 "Show long lines wrapped at the edge, the text unchanged" = "แสดงบรรทัดยาวแบบตัดที่ขอบ ข้อความไม่เปลี่ยน"
 # navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "ดูตัวอย่างข้างกัน(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
 "Show a Markdown or HTML text rendered beside itself" = "แสดงข้อความ Markdown หรือ HTML แบบเรนเดอร์ไว้ข้างกัน"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "เลขบรรทัด(~N~)"
@@ -477,9 +477,9 @@ flag = "TH"
 "~L~ine number" = "เลขบรรทัด(~L~)"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:13
 "Format Margins" = "ขอบสำหรับจัดรูปแบบ"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:70
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:72
 "~L~eft margin" = "ขอบซ้าย(~L~)"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:82
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:84
 "~R~ight margin" = "ขอบขวา(~R~)"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:40
 "~P~aragraph" = "ย่อหน้า(~P~)"
@@ -571,7 +571,7 @@ flag = "TH"
 "File system flags, such as immutable and append-only" = "แฟล็กของระบบไฟล์ เช่น ห้ามแก้ไข และเพิ่มต่อท้ายเท่านั้น"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:77
 "Mode" = "โหมด"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:35 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:43 ...
 "O~w~ner" = "เจ้าของ(~W~)"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:100
 "Others" = "ผู้อื่น"
@@ -591,11 +591,11 @@ flag = "TH"
 "In a directory, only a file's owner may delete or rename it" = "ในไดเรกทอรี เฉพาะเจ้าของไฟล์ที่ลบหรือเปลี่ยนชื่อไฟล์ได้"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:125
 "~O~ctal" = "ฐานแปด(~O~)"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:124
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:135
 "~U~ser" = "ผู้ใช้(~U~)"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:154, navigator/widgets/setup/colors_dialog/colors_dialog.nml:30
 "~G~roup" = "กลุ่ม(~G~)"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:35
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:43
 "~D~ate" = "วันที่(~D~)"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:179, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/setup/country_page/country_page.nml:49 ...
 "~T~ime" = "เวลา(~T~)"
@@ -737,7 +737,7 @@ flag = "TH"
 "C~R~ (classic Mac)" = "CR (Mac รุ่นเก่า)(~R~)"
 # navigator/widgets/file_ops/convert_text_dialog/convert_text_dialog.nml:68
 "Keep file ~t~imes" = "คงเวลาของไฟล์(~T~)"
-# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:421
+# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:452
 "Rename/move" = "เปลี่ยนชื่อ/ย้าย"
 # navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:69
 "~O~verwrite all existing files" = "เขียนทับไฟล์ที่มีอยู่ทั้งหมด(~O~)"
@@ -767,7 +767,7 @@ flag = "TH"
 "Delete the originals once copied: a move" = "ลบต้นฉบับเมื่อคัดลอกแล้ว: คือการย้าย"
 # navigator/widgets/file_ops/count_progress/count_progress.nml:15
 "Counting directory length" = "กำลังนับขนาดไดเรกทอรี"
-# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:299 ...
+# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:314 ...
 "Delete" = "ลบ"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:28
 "Do you wish to move to the Trash" = "ต้องการย้ายไปถังขยะ"
@@ -777,7 +777,7 @@ flag = "TH"
 "~R~ecursive delete" = "ลบแบบเรียกซ้ำ(~R~)"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:48
 "Delete directories with everything in them" = "ลบไดเรกทอรีพร้อมทุกอย่างข้างใน"
-# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/erasing.py:161
+# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "ลบ"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
 "Encrypt Files" = "เข้ารหัสไฟล์"
@@ -789,7 +789,7 @@ flag = "TH"
 "ag~e~" = "ag~e~"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
 "Encrypt ~t~o" = "เข้ารหัสสำหรับ(~T~)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:669
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
 "~P~assphrase" = "วลีรหัสผ่าน(~P~)"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
 "~R~ecipients' keys" = "คีย์ของผู้รับ(~R~)"
@@ -823,7 +823,7 @@ flag = "TH"
 "Make the archive's directories; off, every file goes straight into the target" = "สร้างไดเรกทอรีของไฟล์บีบอัด ถ้าปิด ทุกไฟล์จะไปที่ปลายทางโดยตรง"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:60
 "Check the archive for errors, writing nothing" = "ตรวจหาข้อผิดพลาดในไฟล์บีบอัด โดยไม่เขียนอะไร"
-# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21
+# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21, navigator/widgets/manager/manager/links.py:87
 "Create link" = "สร้างลิงก์"
 # navigator/widgets/file_ops/link_dialog/link_dialog.nml:63, navigator/widgets/manager/advanced_search_dialog/advanced_search_dialog.nml:76
 "S~y~mbolic link" = "ลิงก์สัญลักษณ์(~Y~)"
@@ -839,7 +839,7 @@ flag = "TH"
 "Point the link at a path relative to it, so the two can be moved together" = "ชี้ลิงก์ไปยังพาธที่สัมพัทธ์กับตัวลิงก์ เพื่อย้ายทั้งสองไปด้วยกันได้"
 # navigator/widgets/file_ops/link_target_dialog/link_target_dialog.nml:15
 "Edit link target" = "แก้ไขเป้าหมายของลิงก์"
-# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20
+# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20, navigator/widgets/file_ops/make_directory.py:110
 "Make directory" = "สร้างไดเรกทอรี"
 # navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:37
 "~D~irectory name" = "ชื่อไดเรกทอรี(~D~)"
@@ -893,7 +893,7 @@ flag = "TH"
 "Give this answer for every file that is already there" = "ใช้คำตอบนี้กับทุกไฟล์ที่มีอยู่แล้ว"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "เขียนทับ(~O~)"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:783, navigator/widgets/manager/manager/encoding.py:554 ...
 "A~p~pend" = "ต่อท้าย(~P~)"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "เปลี่ยนชื่อ(~R~)"
@@ -1053,11 +1053,11 @@ flag = "TH"
 "~L~abel" = "ป้าย(~L~)"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "ตั้งค่าคอลัมน์"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156 ...
 "Show" = "แสดง"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "ขนาด(~S~)"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:34, navigator/widgets/manager/manager/helpers.py:38
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:42, navigator/widgets/manager/manager/helpers.py:38
 "~A~ttributes" = "แอตทริบิวต์(~A~)"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38
 "L~i~nks" = "ลิงก์(~I~)"
@@ -1471,7 +1471,7 @@ flag = "TH"
 "R~e~verse" = "กลับ(~E~)"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:25
 "~D~isk Drive" = "ดิสก์ไดรฟ์(~D~)"
-# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:500
+# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:540
 "Links" = "ลิงก์"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:69 ...
 "Owner" = "เจ้าของ"
@@ -1607,55 +1607,57 @@ flag = "TH"
 "Memory for ~N~avigator" = "หน่วยความจำสำหรับ Navigator(~N~)"
 # navigator/widgets/setup/drive_info_page/drive_info_page.nml:33
 "~I~nformation file" = "ไฟล์ข้อมูล(~I~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:34
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:36
 "Editor options" = "ตัวเลือกตัวแก้ไข"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~C~reate backup files" = "สร้างไฟล์สำรอง(~C~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~B~ackspace unindents" = "Backspace เยื้องออก(~B~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Au~t~oBrackets" = "ปิดวงเล็บอัตโนมัติ(~T~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~A~uto indent" = "เยื้องอัตโนมัติ(~A~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "A~u~towrap" = "ตัดบรรทัดอัตโนมัติ(~U~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~H~ighlight line" = "เน้นบรรทัด(~H~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "H~i~ghlight column" = "เน้นคอลัมน์(~I~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~P~ersistent blocks" = "บล็อกคงอยู่(~P~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~O~verwrite blocks" = "เขียนทับบล็อก(~O~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Lock ~f~ile" = "ล็อกไฟล์(~F~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Tab ~k~ey inserts tabs" = "ปุ่ม Tab แทรกแท็บ(~K~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "เลขบรรทัด"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
+"Language server" = "เซิร์ฟเวอร์ภาษา"
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "แถบตัวเลือก(~S~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:52
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
 "Viewer options" = "ตัวเลือกตัวดู"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "He~x~ mode" = "โหมดฐานสิบหก(~X~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
 "~W~rap lines" = "ตัดบรรทัด(~W~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "Optio~n~ strip" = "แถบตัวเลือก(~N~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:94
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:96
 "Para~g~raph" = "ย่อหน้า(~G~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:106
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:108
 "Tab si~z~e" = "ขนาดแท็บ(~Z~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:117
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:119
 "Line ~d~ivisor (editor)" = "การขึ้นบรรทัด (ตัวแก้ไข)(~D~)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "LF" = "LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR+LF" = "CR+LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR" = "CR"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:138
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:140
 "Fallback ~e~ncoding" = "การเข้ารหัสสำรอง(~E~)"
 # navigator/widgets/setup/fm_defaults_page/fm_defaults_page.nml:78
 "Left panel in new Manager will be..." = "พาเนลซ้ายในตัวจัดการใหม่จะเป็น..."
@@ -1721,7 +1723,7 @@ flag = "TH"
 "Conte~x~t menu" = "เมนูบริบท(~X~)"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:106
 "Se~l~ect files" = "เลือกไฟล์(~L~)"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158
+# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:47
 "Off" = "ปิด"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125
 "Marked directories" = "ไดเรกทอรีที่ทำเครื่องหมาย"
@@ -1823,6 +1825,30 @@ flag = "TH"
 "~P~review palette" = "ดูตัวอย่างชุดสี(~P~)"
 # navigator/widgets/setup/palette_file_dialog/palette_file_dialog.nml:25
 "Paint the palette under the cursor in the box beside the list" = "วาดชุดสีที่เคอร์เซอร์ในกล่องข้างรายการ"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:15
+"Plugin catalogue" = "แคตตาล็อกปลั๊กอิน"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:26
+"~F~ind" = "ค้นหา(~F~)"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:66
+"~I~nstall" = "ติดตั้ง(~I~)"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:15, navigator/lib/help/pages.py:109, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:118 ...
+"Plugins" = "ปลั๊กอิน"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:29
+"~P~lugins" = "ปลั๊กอิน(~P~)"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~E~nable" = "เปิดใช้(~E~)"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~D~isable" = "ปิดใช้(~D~)"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:69
+"~R~emove..." = "ลบ(~R~)..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:78
+"~I~nstall..." = "ติดตั้ง(~I~)..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:87
+"Ca~t~alogue..." = "คลัง(~T~)..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:96
+"~S~ettings..." = "ตั้งค่า(~S~)..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:105
+"Restart ~n~ow" = "เริ่มใหม่(~N~)"
 # navigator/widgets/setup/savers_page/savers_page.nml:30
 "~S~elected savers" = "ที่เลือก(~S~)"
 # navigator/widgets/setup/savers_page/savers_page.nml:45
@@ -1843,7 +1869,7 @@ flag = "TH"
 "1~0~ minutes" = "10 นาที(~0~)"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "เรียกด้วยเมาส์(~M~)"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1551, navigator/widgets/shell/commands.py:778
 "Settings" = "การตั้งค่า"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "ตัวแก้ไขและตัวดูในตัว คลิปบอร์ด ไฟล์ชั่วคราว ความผิดพลาด และสิทธิ์ root"
@@ -1863,13 +1889,13 @@ flag = "TH"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "ไฟล์ที่ F3 แสดงแบบเรนเดอร์: เป็นหน้า รูปภาพ ตาราง ต้นไม้ หรือฐานข้อมูล"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "พฤติกรรมและหน้าตาของพาเนลไฟล์"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:525
 "What the information panel (Ctrl+L) shows" = "สิ่งที่พาเนลข้อมูล (Ctrl+L) แสดง"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:528
 "How a new file manager's panels start" = "พาเนลของตัวจัดการไฟล์ใหม่เริ่มต้นอย่างไร"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "คอลัมน์ที่พาเนลแสดงบนดิสก์ ในรายการค้นหา: และในไฟล์บีบอัด"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:534
 "Which files the panels show in which colour" = "พาเนลแสดงไฟล์ใดด้วยสีใด"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "การเชื่อมต่อระยะไกล: keep-alive เวลารอ ลิงก์ที่ว่าง และไฟล์ที่เปลี่ยน"
@@ -1881,13 +1907,13 @@ flag = "TH"
 "Startup" = "การเริ่มต้น"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:796
 "Interface" = "ส่วนติดต่อ"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:810
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:818
 "Confirmations" = "การยืนยัน"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:88
 "Savers" = "พักหน้าจอ"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:664
 "Country" = "ประเทศ"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:816
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:824
 "Editor/Viewer" = "ตัวแก้ไข/ตัวดู"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:97
 "Viewer types" = "ชนิดตัวดู"
@@ -2185,7 +2211,7 @@ flag = "TH"
 "Navigator?" = "Navigator หรือไม่"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "ออกโดยไม่ถามตั้งแต่นี้ (ตัวเลือก > การยืนยัน)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542 ...
 "~O~pen" = "เปิด(~O~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "เกี่ยวกับ โปรแกรมพักหน้าจอ SmartPad ถังขยะ และเกม"
@@ -2261,7 +2287,7 @@ flag = "TH"
 "Pro~j~ects" = "โปรเจกต์(~J~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "เปิดโฟลเดอร์เป็นโปรเจกต์: ต้นไม้ของโฟลเดอร์ และไฟล์ในแท็บ"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "รายการ(~L~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "โปรเจกต์ที่เปิดก่อนหน้า ล่าสุดก่อน"
@@ -2423,7 +2449,7 @@ flag = "TH"
 "Directory ~s~izes" = "ขนาดไดเรกทอรี(~S~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "สิ่งที่ใช้พื้นที่ใต้ไดเรกทอรีของพาเนล ใหญ่สุดก่อน"
-# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "ถังขยะ(~T~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "ล้างถังขยะ(~E~)"
@@ -2499,9 +2525,9 @@ flag = "TH"
 "~D~isconnect" = "ตัดการเชื่อมต่อ(~D~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "ปิดการเชื่อมต่อ พาเนลของมันกลับไปที่ดิสก์"
-# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:561
 "Elevate ~r~oot access" = "ยกระดับสิทธิ์ root(~R~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:562
 "Open root access now: the console's shell and a step refused permission run as root" = "เปิดสิทธิ์ root ตอนนี้: เชลล์ของคอนโซลและขั้นตอนที่ถูกปฏิเสธสิทธิ์จะรันในฐานะ root"
 # navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "ลิงก์ที่บันทึกไว้(~I~)..."
@@ -2556,126 +2582,130 @@ flag = "TH"
 # navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "ทุกหน้าการตั้งค่าในกล่องเดียว หลังแท็บ"
 # navigator/widgets/shell/main_menu/main_menu.nml:491
-"~C~onfiguration" = "การกำหนดค่า(~C~)"
+"~P~lugins..." = "ปลั๊กอิน(~P~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:493
-"S~y~stem Setup..." = "ตั้งค่าระบบ(~Y~)..."
+"Enable, disable, install and remove plugins" = "เปิดใช้ ปิดใช้ ติดตั้ง และลบปลั๊กอิน"
 # navigator/widgets/shell/main_menu/main_menu.nml:495
-"~S~tartup..." = "การเริ่มต้น(~S~)..."
+"~C~onfiguration" = "การกำหนดค่า(~C~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:497
-"~I~nterface..." = "ส่วนติดต่อ(~I~)..."
+"S~y~stem Setup..." = "ตั้งค่าระบบ(~Y~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:499
+"~S~tartup..." = "การเริ่มต้น(~S~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:501
+"~I~nterface..." = "ส่วนติดต่อ(~I~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:503
 "~C~onfirmations..." = "การยืนยัน(~C~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:502
-"Screen sa~v~ers..." = "โปรแกรมพักหน้าจอ(~V~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:504
-"C~o~untry support..." = "การรองรับประเทศ(~O~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:506
-"Comm~u~nications..." = "การสื่อสาร(~U~)..."
+"Screen sa~v~ers..." = "โปรแกรมพักหน้าจอ(~V~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:508
-"Settings for remote connections" = "การตั้งค่าการเชื่อมต่อระยะไกล"
+"C~o~untry support..." = "การรองรับประเทศ(~O~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:510
+"Comm~u~nications..." = "การสื่อสาร(~U~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:512
+"Settings for remote connections" = "การตั้งค่าการเชื่อมต่อระยะไกล"
+# navigator/widgets/shell/main_menu/main_menu.nml:514
 "~E~ditor/Viewer..." = "ตัวแก้ไข/ตัวดู(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:513
-"~K~ey bindings..." = "ปุ่มลัด(~K~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:515
-"~F~ile Manager" = "ตัวจัดการไฟล์(~F~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:517
-"~S~etup..." = "ตั้งค่า(~S~)..."
+"~K~ey bindings..." = "ปุ่มลัด(~K~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:519
+"~F~ile Manager" = "ตัวจัดการไฟล์(~F~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:521
+"~S~etup..." = "ตั้งค่า(~S~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:523
 "~I~nformation panel..." = "พาเนลข้อมูล(~I~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:522
+# navigator/widgets/shell/main_menu/main_menu.nml:526
 "New Manager ~d~efaults..." = "ค่าเริ่มต้นของตัวจัดการใหม่(~D~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:525
+# navigator/widgets/shell/main_menu/main_menu.nml:529
 "~C~olumn defaults..." = "ค่าเริ่มต้นคอลัมน์(~C~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:527
-"The columns a new panel shows" = "คอลัมน์ที่พาเนลใหม่แสดง"
-# navigator/widgets/shell/main_menu/main_menu.nml:528
-"~H~ighlight groups..." = "กลุ่มการเน้น(~H~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:531
-"A~r~chives" = "ไฟล์บีบอัด(~R~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:533
-"Current archiver..." = "ตัวบีบอัดปัจจุบัน..."
+"The columns a new panel shows" = "คอลัมน์ที่พาเนลใหม่แสดง"
+# navigator/widgets/shell/main_menu/main_menu.nml:532
+"~H~ighlight groups..." = "กลุ่มการเน้น(~H~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:535
-"~Q~uick run file edit..." = "แก้ไขไฟล์ quick run(~Q~)..."
+"A~r~chives" = "ไฟล์บีบอัด(~R~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "แก้ไข quickrun.ini: คำสั่งที่ Ctrl+Shift+F1 ถึง F10 รัน"
-# navigator/widgets/shell/main_menu/main_menu.nml:538
-"E~x~tension file edit..." = "แก้ไขไฟล์นามสกุล(~X~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:540
-"Edit extensions.ini: what Enter runs for each kind of file" = "แก้ไข extensions.ini: สิ่งที่ Enter รันสำหรับไฟล์แต่ละชนิด"
+"Current archiver..." = "ตัวบีบอัดปัจจุบัน..."
+# navigator/widgets/shell/main_menu/main_menu.nml:539
+"~Q~uick run file edit..." = "แก้ไขไฟล์ quick run(~Q~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:541
-"~H~ighlight file edit..." = "แก้ไขไฟล์การเน้น(~H~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:543
-"Edit highlight.ini: which syntax colours which file" = "แก้ไข highlight.ini: ไวยากรณ์ใดระบายสีไฟล์ใด"
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "แก้ไข quickrun.ini: คำสั่งที่ Ctrl+Shift+F1 ถึง F10 รัน"
+# navigator/widgets/shell/main_menu/main_menu.nml:542
+"E~x~tension file edit..." = "แก้ไขไฟล์นามสกุล(~X~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:544
-"Macro file e~d~it..." = "แก้ไขไฟล์มาโคร(~D~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:546
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "แก้ไข macros.ini: มาโครของตัวแก้ไข ที่ Ctrl+J 0 เสนอ"
+"Edit extensions.ini: what Enter runs for each kind of file" = "แก้ไข extensions.ini: สิ่งที่ Enter รันสำหรับไฟล์แต่ละชนิด"
+# navigator/widgets/shell/main_menu/main_menu.nml:545
+"~H~ighlight file edit..." = "แก้ไขไฟล์การเน้น(~H~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:547
+"Edit highlight.ini: which syntax colours which file" = "แก้ไข highlight.ini: ไวยากรณ์ใดระบายสีไฟล์ใด"
 # navigator/widgets/shell/main_menu/main_menu.nml:548
-"Lang~u~age servers file edit..." = "แก้ไขไฟล์เซิร์ฟเวอร์ภาษา(~U~)..."
+"Macro file e~d~it..." = "แก้ไขไฟล์มาโคร(~D~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Edit lsp.ini: which language server the editor uses for which file" = "แก้ไข lsp.ini: ตัวแก้ไขใช้เซิร์ฟเวอร์ภาษาใดกับไฟล์ใด"
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"~G~lobal menu definition..." = "กำหนดเมนูส่วนกลาง(~G~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:553
-"Edit the F2 user menu used everywhere" = "แก้ไขเมนูผู้ใช้ F2 ที่ใช้ทุกที่"
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "แก้ไข macros.ini: มาโครของตัวแก้ไข ที่ Ctrl+J 0 เสนอ"
+# navigator/widgets/shell/main_menu/main_menu.nml:552
+"Lang~u~age servers file edit..." = "แก้ไขไฟล์เซิร์ฟเวอร์ภาษา(~U~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:554
-"Local ~m~enu definition..." = "กำหนดเมนูเฉพาะที่(~M~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:556
-"Edit this directory's own F2 user menu" = "แก้ไขเมนูผู้ใช้ F2 ของไดเรกทอรีนี้"
+"Edit lsp.ini: which language server the editor uses for which file" = "แก้ไข lsp.ini: ตัวแก้ไขใช้เซิร์ฟเวอร์ภาษาใดกับไฟล์ใด"
+# navigator/widgets/shell/main_menu/main_menu.nml:555
+"~G~lobal menu definition..." = "กำหนดเมนูส่วนกลาง(~G~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
-"~V~iewers..." = "ตัวดู(~V~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:559
-"Edit viewers.ini: the external viewer for each kind of file" = "แก้ไข viewers.ini: ตัวดูภายนอกสำหรับไฟล์แต่ละชนิด"
+"Edit the F2 user menu used everywhere" = "แก้ไขเมนูผู้ใช้ F2 ที่ใช้ทุกที่"
+# navigator/widgets/shell/main_menu/main_menu.nml:558
+"Local ~m~enu definition..." = "กำหนดเมนูเฉพาะที่(~M~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~E~ditors..." = "ตัวแก้ไข(~E~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:562
-"Edit editors.ini: the external editor for each kind of file" = "แก้ไข editors.ini: ตัวแก้ไขภายนอกสำหรับไฟล์แต่ละชนิด"
+"Edit this directory's own F2 user menu" = "แก้ไขเมนูผู้ใช้ F2 ของไดเรกทอรีนี้"
+# navigator/widgets/shell/main_menu/main_menu.nml:561
+"~V~iewers..." = "ตัวดู(~V~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:563
+"Edit viewers.ini: the external viewer for each kind of file" = "แก้ไข viewers.ini: ตัวดูภายนอกสำหรับไฟล์แต่ละชนิด"
 # navigator/widgets/shell/main_menu/main_menu.nml:564
-"~S~ave desktop" = "บันทึกเดสก์ท็อป(~S~)"
+"~E~ditors..." = "ตัวแก้ไข(~E~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:566
+"Edit editors.ini: the external editor for each kind of file" = "แก้ไข editors.ini: ตัวแก้ไขภายนอกสำหรับไฟล์แต่ละชนิด"
+# navigator/widgets/shell/main_menu/main_menu.nml:568
+"~S~ave desktop" = "บันทึกเดสก์ท็อป(~S~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:570
 "Keep the open windows, to have them back later" = "เก็บหน้าต่างที่เปิดอยู่ไว้เปิดคืนภายหลัง"
-# navigator/widgets/shell/main_menu/main_menu.nml:567
-"~L~oad desktop" = "โหลดเดสก์ท็อป(~L~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:569
-"Replace these windows with the ones last saved" = "แทนหน้าต่างเหล่านี้ด้วยที่บันทึกล่าสุด"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"C~o~lors..." = "สี(~O~)..."
+"~L~oad desktop" = "โหลดเดสก์ท็อป(~L~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:573
-"S~t~ore palette" = "บันทึกชุดสี(~T~)"
+"Replace these windows with the ones last saved" = "แทนหน้าต่างเหล่านี้ด้วยที่บันทึกล่าสุด"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"Save the colours as a theme of your own" = "บันทึกสีเป็นธีมของคุณเอง"
-# navigator/widgets/shell/main_menu/main_menu.nml:576
-"Lo~a~d palette" = "โหลดชุดสี(~A~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:578
-"Use colours saved in a file" = "ใช้สีที่บันทึกในไฟล์"
+"C~o~lors..." = "สี(~O~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:577
+"S~t~ore palette" = "บันทึกชุดสี(~T~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
-"~W~indow" = "หน้าต่าง(~W~)"
+"Save the colours as a theme of your own" = "บันทึกสีเป็นธีมของคุณเอง"
+# navigator/widgets/shell/main_menu/main_menu.nml:580
+"Lo~a~d palette" = "โหลดชุดสี(~A~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:582
-"Arrange, switch between and close windows" = "จัด สลับ และปิดหน้าต่าง"
+"Use colours saved in a file" = "ใช้สีที่บันทึกในไฟล์"
 # navigator/widgets/shell/main_menu/main_menu.nml:583
+"~W~indow" = "หน้าต่าง(~W~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:586
+"Arrange, switch between and close windows" = "จัด สลับ และปิดหน้าต่าง"
+# navigator/widgets/shell/main_menu/main_menu.nml:587
 "~T~ile" = "เรียงต่อกัน(~T~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/shell/main_menu/main_menu.nml:589
 "C~a~scade" = "ซ้อนเหลื่อม(~A~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:591
-"Open another window on this editor's text" = "เปิดอีกหน้าต่างสำหรับข้อความของตัวแก้ไขนี้"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Cl~o~se all" = "ปิดทั้งหมด(~O~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:595
+"Open another window on this editor's text" = "เปิดอีกหน้าต่างสำหรับข้อความของตัวแก้ไขนี้"
+# navigator/widgets/shell/main_menu/main_menu.nml:596
+"Cl~o~se all" = "ปิดทั้งหมด(~O~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:599
 "~S~ize/Move" = "ขนาด/ย้าย(~S~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:601
 "Move and size the window with the keyboard" = "ย้ายและปรับขนาดหน้าต่างด้วยแป้นพิมพ์"
-# navigator/widgets/shell/main_menu/main_menu.nml:598
-"~Z~oom" = "ขยาย(~Z~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:600
-"~N~ext" = "ถัดไป(~N~)"
 # navigator/widgets/shell/main_menu/main_menu.nml:602
+"~Z~oom" = "ขยาย(~Z~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:604
+"~N~ext" = "ถัดไป(~N~)"
+# navigator/widgets/shell/main_menu/main_menu.nml:606
 "~P~revious" = "ก่อนหน้า(~P~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:609
-"All the windows, to switch to one or close it" = "ทุกหน้าต่าง เพื่อสลับไปหรือปิด"
-# navigator/widgets/shell/main_menu/main_menu.nml:611
-"~B~ackground operation..." = "งานเบื้องหลัง(~B~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:613
+"All the windows, to switch to one or close it" = "ทุกหน้าต่าง เพื่อสลับไปหรือปิด"
+# navigator/widgets/shell/main_menu/main_menu.nml:615
+"~B~ackground operation..." = "งานเบื้องหลัง(~B~)..."
+# navigator/widgets/shell/main_menu/main_menu.nml:617
 "Bring back the progress box of a copy or an erase running in the background" = "นำกล่องความคืบหน้าของการคัดลอกหรือการลบที่ทำงานเบื้องหลังกลับมา"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "พารามิเตอร์เมนู"
@@ -2993,7 +3023,7 @@ flag = "TH"
 "Encod~i~ng..." = "การเข้ารหัสอักขระ(~I~)..."
 # navigator/widgets/viewer/file_window/file_window.nml:247
 "The code page the file is read in" = "โค้ดเพจที่ใช้อ่านไฟล์"
-# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:438
 "Filter lines" = "กรองบรรทัด"
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:21
 "~S~how lines containing" = "แสดงบรรทัดที่มี(~S~)"
@@ -3055,27 +3085,27 @@ flag = "TH"
 "~F~irst row is a header" = "แถวแรกเป็นส่วนหัว(~F~)"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~x~"
-# navigator/__main__.py:758
+# navigator/__main__.py:826
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "อ่านคลิปบอร์ดของเดสก์ท็อปไม่ได้ Navigator จึงวางสำเนาล่าสุดของตัวเอง ติดตั้ง xclip หรือ xsel (X11) หรือ wl-clipboard (Wayland) เพื่อใช้คลิปบอร์ดร่วมกับโปรแกรมอื่น"
-# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:614, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:311
 "A program in the console has the keys" = "โปรแกรมในคอนโซลถือแป้นพิมพ์อยู่"
-# navigator/__main__.py:562
+# navigator/__main__.py:616
 "The console is over the windows: Alt-X is the program's" = "คอนโซลอยู่เหนือหน้าต่าง: Alt-X เป็นของโปรแกรม"
-# navigator/__main__.py:674
+# navigator/__main__.py:741
 "{n} operation is running in the background. Stop it and quit?" = ["มีงาน {n} งานทำงานเบื้องหลัง หยุดแล้วออกหรือไม่"]
-# navigator/__main__.py:220
+# navigator/__main__.py:253
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "ใน tmux Navigator ปิดการจัดการข้อความขวาไปซ้ายของเทอร์มินัลไม่ได้ ถ้าภาษาฮีบรูหรืออาหรับแสดงกลับด้าน ให้ปิดในการตั้งค่าของเทอร์มินัล"
-# navigator/__main__.py:565
+# navigator/__main__.py:619
 "The command line is hidden" = "บรรทัดคำสั่งถูกซ่อน"
-# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:622, navigator/widgets/shell/shell/shell.py:347
 "The editor has the keys" = "ตัวแก้ไขถือแป้นพิมพ์อยู่"
-# navigator/__main__.py:222
+# navigator/__main__.py:255
 "Right-to-left text" = "ข้อความขวาไปซ้าย"
-# navigator/__main__.py:1161
+# navigator/__main__.py:1307
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: ขั้นตอนการเก็บกวาด {n} ขั้นล้มเหลวขณะออก ดู {log}"]
-# navigator/__main__.py:763
+# navigator/__main__.py:831
 "Clipboard" = "คลิปบอร์ด"
-# navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
+# navigator/__main__.py:286, navigator/widgets/manager/manager/opening.py:580, navigator/widgets/manager/manager/opening.py:635 ...
 "Cannot edit file" = "แก้ไขไฟล์ไม่ได้"
 # navigator/commands.py:30
 "Record" = "บันทึก"
@@ -3129,11 +3159,11 @@ flag = "TH"
 "Last used {time}" = "ใช้ล่าสุด {time}"
 # navigator/lib/config/file_history.py:168, navigator/widgets/editor/loading.py:71
 "Reading file" = "กำลังอ่านไฟล์"
-# navigator/lib/config/usermenu.py:401
+# navigator/lib/config/usermenu.py:440
 "Asks for parameters first" = "ถามพารามิเตอร์ก่อน"
-# navigator/lib/config/usermenu.py:403
+# navigator/lib/config/usermenu.py:442
 "Its output becomes the active panel's listing" = "ผลลัพธ์จะกลายเป็นรายการของพาเนลที่ใช้งาน"
-# navigator/lib/config/usermenu.py:405
+# navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "รันในหน้าต่างของตัวเอง"
 # navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
 "adb: command not found" = "adb: ไม่พบคำสั่ง"
@@ -3151,7 +3181,7 @@ flag = "TH"
 "{kind} archives need 7-Zip: install 7zip (7zz) or p7zip (7z)" = "ไฟล์บีบอัด {kind} ต้องใช้ 7-Zip: ติดตั้ง 7zip (7zz) หรือ p7zip (7z)"
 # navigator/lib/drives/arctool.py:467
 "rar exited with {returncode}" = "rar จบด้วยรหัส {returncode}"
-# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:507
+# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:521
 "Remote drive {name} is not accessible" = "เข้าถึงไดรฟ์ระยะไกล {name} ไม่ได้"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "เป็นไดเรกทอรี"
@@ -3177,11 +3207,11 @@ flag = "TH"
 "Not on this GVfs mount" = "ไม่ได้อยู่บนจุดเมานต์ GVfs นี้"
 # navigator/lib/drives/gvfs.py:48
 "GVfs's FUSE bridge (gvfsd-fuse) is not running" = "บริดจ์ FUSE ของ GVfs (gvfsd-fuse) ไม่ได้ทำงาน"
-# navigator/lib/drives/listing.py:125, navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:129, navigator/lib/drives/listing.py:252
 "UP--DIR" = "UP--DIR"
-# navigator/lib/drives/listing.py:125, navigator/widgets/manager/sync_list/sync_list.py:314
+# navigator/lib/drives/listing.py:129, navigator/widgets/manager/sync_list/sync_list.py:314
 "DIR" = "DIR"
-# navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:252
 "SUB-DIR" = "SUB-DIR"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "ไฟล์บีบอัดจบก่อนสมาชิกนี้จะจบ"
@@ -3207,7 +3237,7 @@ flag = "TH"
 "Cannot reach {host}: {reason}" = "ติดต่อ {host} ไม่ได้: {reason}"
 # navigator/lib/drives/s3.py:628
 "{host} refused the AWS credentials: {strerror}" = "{host} ปฏิเสธข้อมูลรับรอง AWS: {strerror}"
-# navigator/lib/drives/sessions.py:220
+# navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "ไม่มีไดรฟ์ที่รองรับ {scheme}://"
 # navigator/lib/drives/sftp.py:243
 "Cannot reach {host} through {via}: {reason}" = "ติดต่อ {host} ผ่าน {via} ไม่ได้: {reason}"
@@ -3219,7 +3249,7 @@ flag = "TH"
 "Not a regular file" = "ไม่ใช่ไฟล์ธรรมดา"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "ถูกล็อกโดยโปรแกรมอื่น"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:849
+# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
 "no age identity file: set one in Options > Settings > Tools" = "ไม่มีไฟล์ข้อมูลประจำตัว age: ตั้งใน ตัวเลือก > การตั้งค่า > เครื่องมือ"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "ไม่ได้ติดตั้ง {name}"
@@ -3253,7 +3283,7 @@ flag = "TH"
 "Disk full\n{path}" = "ดิสก์เต็ม\n{path}"
 # navigator/lib/file_ops/filecopy.py:1237
 "Could not rename file {path}\nto {to}\n{reason}" = "เปลี่ยนชื่อไฟล์ {path}\nเป็น {to} ไม่ได้\n{reason}"
-# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:35
+# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:37
 "Could not create the directory {path}\n{reason}" = "สร้างไดเรกทอรี {path} ไม่ได้\n{reason}"
 # navigator/lib/file_ops/filecopy.py:1239
 "Could not erase the file {path}\n{reason}" = "ลบไฟล์ {path} ไม่ได้\n{reason}"
@@ -3269,7 +3299,7 @@ flag = "TH"
 "Can not overwrite {name} with a directory" = "เขียนทับ {name} ด้วยไดเรกทอรีไม่ได้"
 # navigator/lib/file_ops/filecopy.py:975, navigator/lib/file_ops/filecopy.py:855
 "{name} can not be copied to itself" = "คัดลอก {name} ไปที่ตัวเองไม่ได้"
-# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:208
+# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:210
 "Cannot copy directory {name} into itself" = "คัดลอกไดเรกทอรี {name} ไปไว้ในตัวเองไม่ได้"
 # navigator/lib/file_ops/filecopy.py:860
 "Can not append to {name}: it is a link" = "ต่อท้าย {name} ไม่ได้: มันเป็นลิงก์"
@@ -3299,31 +3329,31 @@ flag = "TH"
 "[{token}] is not a placeholder" = "[{token}] ไม่ใช่ตัวยึดตำแหน่ง"
 # navigator/lib/file_ops/multirename.py:308
 "Not a regular expression: {reason}" = "ไม่ใช่นิพจน์ปกติ: {reason}"
-# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:127
+# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:139
 "a file of that name is already there" = "มีไฟล์ชื่อนั้นอยู่แล้ว"
-# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:129 ...
+# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:141 ...
 "Could not rename {old}\nto {new}: {reason}" = "เปลี่ยนชื่อ {old}\nเป็น {new} ไม่ได้: {reason}"
 # navigator/lib/file_ops/multirename.py:314
 "Cannot replace with {text}: {reason}" = "แทนที่ด้วย {text} ไม่ได้: {reason}"
 # navigator/lib/file_ops/multirename.py:544
 "{reason}; it is left as {name}" = "{reason} จึงคงไว้เป็น {name}"
-# navigator/lib/file_ops/splitfile.py:70
+# navigator/lib/file_ops/splitfile.py:71
 "A part must be at least one byte" = "แต่ละส่วนต้องมีอย่างน้อยหนึ่งไบต์"
-# navigator/lib/file_ops/splitfile.py:345
+# navigator/lib/file_ops/splitfile.py:354
 "The parts cannot be combined over one of themselves" = "รวมส่วนต่างๆ ทับลงบนส่วนใดส่วนหนึ่งไม่ได้"
-# navigator/lib/file_ops/splitfile.py:65
+# navigator/lib/file_ops/splitfile.py:66
 "{text} is not a size: write it as 100M, 1.44M, 4G or in bytes" = "{text} ไม่ใช่ขนาด: เขียนเป็น 100M, 1.44M, 4G หรือเป็นไบต์"
-# navigator/lib/file_ops/splitfile.py:240
+# navigator/lib/file_ops/splitfile.py:244
 "{name} is no larger than one part" = "{name} ไม่ได้ใหญ่กว่าหนึ่งส่วน"
-# navigator/lib/file_ops/splitfile.py:310
+# navigator/lib/file_ops/splitfile.py:319
 "{name} is not a part of a split file" = "{name} ไม่ใช่ส่วนของไฟล์ที่แยก"
-# navigator/lib/file_ops/splitfile.py:326, navigator/lib/file_ops/splitfile.py:337
+# navigator/lib/file_ops/splitfile.py:335, navigator/lib/file_ops/splitfile.py:346
 "{name} is missing" = "ไม่มี {name}"
-# navigator/lib/file_ops/splitfile.py:382
+# navigator/lib/file_ops/splitfile.py:394
 "{name} does not match {crc}: a part is damaged" = "{name} ไม่ตรงกับ {crc}: มีส่วนที่เสีย"
-# navigator/lib/file_ops/splitfile.py:339
+# navigator/lib/file_ops/splitfile.py:348
 "The parts of {name} do not add up to the size {crc} says" = "ส่วนต่างๆ ของ {name} รวมกันไม่เท่าขนาดที่ {crc} ระบุ"
-# navigator/lib/file_ops/splitfile.py:277
+# navigator/lib/file_ops/splitfile.py:285
 "{name} ended before its size said" = "{name} จบก่อนขนาดที่ระบุ"
 # navigator/lib/file_ops/trash.py:182
 "No trash on this file system" = "ระบบไฟล์นี้ไม่มีถังขยะ"
@@ -3369,45 +3399,45 @@ flag = "TH"
 "Remove {name}, copied to {where}?" = "ลบ {name} ที่คัดลอกไปที่ {where} หรือไม่"
 # navigator/lib/file_ops/undo.py:158
 "Restore {name} from the Trash?" = "กู้คืน {name} จากถังขยะหรือไม่"
-# navigator/lib/file_ops/uucode.py:566
+# navigator/lib/file_ops/uucode.py:574
 "Duplicate section {number} of file {name}" = "ส่วนที่ {number} ของไฟล์ {name} ซ้ำ"
-# navigator/lib/file_ops/uucode.py:692
-"Can not interpret CheckSum format" = "ตีความรูปแบบ CheckSum ไม่ได้"
-# navigator/lib/file_ops/uucode.py:787
-"There is no UUCode stuff in this file" = "ไม่มีข้อมูล UUCode ในไฟล์นี้"
-# navigator/lib/file_ops/uucode.py:601
-"Can not interpret section header" = "ตีความส่วนหัวของส่วนไม่ได้"
-# navigator/lib/file_ops/uucode.py:638
-"File name expected" = "ต้องการชื่อไฟล์"
-# navigator/lib/file_ops/uucode.py:662
-"Unexpected \"end\" encountered" = "พบ \"end\" ที่ไม่คาดคิด"
-# navigator/lib/file_ops/uucode.py:721
-"Section {ranges} of file {name} ({total}) is absent" = ["ไม่มีส่วน {ranges} ของไฟล์ {name} ({total})"]
-# navigator/lib/file_ops/uucode.py:724
-"Failed to decode completely {name}" = "ถอดรหัส {name} ได้ไม่ครบ"
-# navigator/lib/file_ops/uucode.py:527
-"Failed to decode {name}" = "ถอดรหัส {name} ไม่สำเร็จ"
-# navigator/lib/file_ops/uucode.py:610
-"Maximal section number mismatch" = "หมายเลขส่วนสูงสุดไม่ตรงกัน"
-# navigator/lib/file_ops/uucode.py:628
-"Invalid filetime number" = "หมายเลข filetime ไม่ถูกต้อง"
-# navigator/lib/file_ops/uucode.py:645
-"Filenames of \"section\" and \"begin\" mismatch" = "ชื่อไฟล์ของ \"section\" และ \"begin\" ไม่ตรงกัน"
 # navigator/lib/file_ops/uucode.py:700
+"Can not interpret CheckSum format" = "ตีความรูปแบบ CheckSum ไม่ได้"
+# navigator/lib/file_ops/uucode.py:806
+"There is no UUCode stuff in this file" = "ไม่มีข้อมูล UUCode ในไฟล์นี้"
+# navigator/lib/file_ops/uucode.py:609
+"Can not interpret section header" = "ตีความส่วนหัวของส่วนไม่ได้"
+# navigator/lib/file_ops/uucode.py:646
+"File name expected" = "ต้องการชื่อไฟล์"
+# navigator/lib/file_ops/uucode.py:670
+"Unexpected \"end\" encountered" = "พบ \"end\" ที่ไม่คาดคิด"
+# navigator/lib/file_ops/uucode.py:735
+"Section {ranges} of file {name} ({total}) is absent" = ["ไม่มีส่วน {ranges} ของไฟล์ {name} ({total})"]
+# navigator/lib/file_ops/uucode.py:738
+"Failed to decode completely {name}" = "ถอดรหัส {name} ได้ไม่ครบ"
+# navigator/lib/file_ops/uucode.py:535
+"Failed to decode {name}" = "ถอดรหัส {name} ไม่สำเร็จ"
+# navigator/lib/file_ops/uucode.py:618
+"Maximal section number mismatch" = "หมายเลขส่วนสูงสุดไม่ตรงกัน"
+# navigator/lib/file_ops/uucode.py:636
+"Invalid filetime number" = "หมายเลข filetime ไม่ถูกต้อง"
+# navigator/lib/file_ops/uucode.py:653
+"Filenames of \"section\" and \"begin\" mismatch" = "ชื่อไฟล์ของ \"section\" และ \"begin\" ไม่ตรงกัน"
+# navigator/lib/file_ops/uucode.py:708
 "CRC error - {name}, Section {number}" = "ข้อผิดพลาด CRC - {name} ส่วน {number}"
-# navigator/lib/file_ops/uucode.py:702
+# navigator/lib/file_ops/uucode.py:710
 "Size mismatch - {name}, Section {number}" = "ขนาดไม่ตรง - {name} ส่วน {number}"
-# navigator/lib/file_ops/uucode.py:726
+# navigator/lib/file_ops/uucode.py:740
 "File is not terminated ({name})" = "ไฟล์ไม่มีส่วนจบ ({name})"
-# navigator/lib/file_ops/uucode.py:731
+# navigator/lib/file_ops/uucode.py:745
 "Size mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "ขนาดไฟล์ {name} ไม่ตรง ระบุ={listed} คำนวณ={calculated}"
-# navigator/lib/file_ops/uucode.py:742
+# navigator/lib/file_ops/uucode.py:756
 "Can not create {name}: {reason}" = "สร้าง {name} ไม่ได้: {reason}"
-# navigator/lib/file_ops/uucode.py:734
+# navigator/lib/file_ops/uucode.py:748
 "CRC mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "CRC ของไฟล์ {name} ไม่ตรง ระบุ={listed} คำนวณ={calculated}"
-# navigator/lib/highlight/__init__.py:353, navigator/lib/highlight/__init__.py:358
+# navigator/lib/highlight/__init__.py:372, navigator/lib/highlight/__init__.py:377
 "plain" = "plain"
-# navigator/lib/highlight/__init__.py:357, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
+# navigator/lib/highlight/__init__.py:376, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
 "auto" = "อัตโนมัติ"
 # navigator/lib/system/desktop.py:160
 "xdg-open failed ({code})" = "xdg-open ล้มเหลว ({code})"
@@ -3435,7 +3465,7 @@ flag = "TH"
 "Size: ~not counted~" = "ขนาด: ~ยังไม่นับ~"
 # navigator/lib/system/diskinfo.py:249
 "Size: ~{n:,}~ byte" = ["ขนาด: ~{n:,}~ ไบต์"]
-# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1163
+# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1201
 "~{n:,}~ byte" = ["~{n:,}~ ไบต์"]
 # navigator/lib/system/diskinfo.py:243
 "Name: ~{name}~" = "ชื่อ: ~{name}~"
@@ -3465,7 +3495,7 @@ flag = "TH"
 "Links: ~{links}~, inode ~{inode}~" = "ลิงก์: ~{links}~ inode ~{inode}~"
 # navigator/lib/system/diskinfo.py:265
 "Link to: ~{target}~" = "ลิงก์ไปยัง: ~{target}~"
-# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1161
+# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1199
 "No files in this directory" = "ไม่มีไฟล์ในไดเรกทอรีนี้"
 # navigator/lib/system/diskinfo.py:331
 "~{n:,}~ file with {total}" = ["~{n:,}~ ไฟล์ {total}"]
@@ -3553,7 +3583,7 @@ flag = "TH"
 "The process has ended" = "โปรเซสจบแล้ว"
 # navigator/lib/system/processes.py:401
 "Process" = "โปรเซส"
-# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:495 ...
+# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "ชื่อ"
 # navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
 "Command" = "คำสั่ง"
@@ -3737,61 +3767,61 @@ flag = "TH"
 "Pictures other than PNG need Pillow: pip install {extra}" = "รูปภาพที่ไม่ใช่ PNG ต้องใช้ Pillow: pip install {extra}"
 # navigator/lib/viewer/pdf.py:70
 "Page {page} of {pages}" = "หน้า {page} จาก {pages}"
-# navigator/settings.py:271
+# navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "หน้าตา -- แฟล็ก --theme, --palette, --colors, --glyphs, --marks และ --dim-modal"
-# navigator/settings.py:311
+# navigator/settings.py:323
 "Options > Configuration > System Setup (DN's dlgSystemSetup)" = "ตัวเลือก > การกำหนดค่า > ตั้งค่าระบบ (dlgSystemSetup ของ DN)"
-# navigator/settings.py:394
+# navigator/settings.py:406
 "Options > Configuration > Startup (DN's dlgStartupSetup)" = "ตัวเลือก > การกำหนดค่า > การเริ่มต้น (dlgStartupSetup ของ DN)"
-# navigator/settings.py:420
+# navigator/settings.py:432
 "Options > Configuration > Interface (DN's dlgInterfaceSetup)" = "ตัวเลือก > การกำหนดค่า > ส่วนติดต่อ (dlgInterfaceSetup ของ DN)"
-# navigator/settings.py:508
+# navigator/settings.py:520
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "ตัวเลือก > การกำหนดค่า > การยืนยัน (dlgConfirmations ของ DN)"
-# navigator/settings.py:536
+# navigator/settings.py:548
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "ตัวเลือก > การกำหนดค่า > ตัวแก้ไข/ตัวดู -- ตัวแก้ไข (dlgEditorDefaults ของ DN)"
-# navigator/settings.py:627
+# navigator/settings.py:641
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "ตัวเลือก > การกำหนดค่า > ตัวแก้ไข/ตัวดู -- ตัวดู (dlgEditorDefaults ของ DN)"
-# navigator/settings.py:713
+# navigator/settings.py:727
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "ตัวเลือก > ตัวจัดการไฟล์ > ตั้งค่า (dlgFMSetup ของ DN)"
-# navigator/settings.py:801
+# navigator/settings.py:815
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "ตัวเลือก > ตัวจัดการไฟล์ > ค่าเริ่มต้นของตัวจัดการใหม่ (dlgFMDefaults ของ DN)"
-# navigator/settings.py:855
+# navigator/settings.py:869
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "ตัวเลือก > ตัวจัดการไฟล์ > พาเนลข้อมูล (dlgDriveInfoSetup ของ DN)"
-# navigator/settings.py:894
+# navigator/settings.py:908
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "ตัวเลือก > ตัวจัดการไฟล์ > ค่าเริ่มต้นคอลัมน์ (dlgColumnsDefaults ของ DN)"
-# navigator/settings.py:942
+# navigator/settings.py:956
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "ตัวเลือก > ตัวจัดการไฟล์ > กลุ่มการเน้น (dlgHighlightGroups ของ DN)"
-# navigator/settings.py:957
+# navigator/settings.py:971
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "ตัวเลือก > การกำหนดค่า > โปรแกรมพักหน้าจอ (TSaversDialog ของ DN)"
-# navigator/settings.py:989
+# navigator/settings.py:1003
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "ตัวเลือก > การกำหนดค่า > การรองรับประเทศ (dlgCountrySetup ของ DN)"
-# navigator/settings.py:1040
+# navigator/settings.py:1054
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > เกม > ตั้งค่า (dlgGameSetup ของ DN)"
-# navigator/settings.py:1056
+# navigator/settings.py:1070
 "Utilities > Calculator (not DN's)" = "ยูทิลิตี > เครื่องคิดเลข (ไม่มีใน DN)"
-# navigator/settings.py:1077
+# navigator/settings.py:1091
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "ไฟล์ > เข้ารหัส UU / ถอดรหัส UU (dlgUUEncode, dlgUUDecode ของ DN)"
-# navigator/settings.py:1105
+# navigator/settings.py:1119
 "File > Split/combine (DN's dlgSplitFile)" = "ไฟล์ > แยก/รวม (dlgSplitFile ของ DN)"
-# navigator/settings.py:1116
+# navigator/settings.py:1130
 "Make list file, Alt+L (DN's dlgMakeList)" = "สร้างไฟล์รายการ Alt+L (dlgMakeList ของ DN)"
-# navigator/settings.py:1127
+# navigator/settings.py:1141
 "File > Checksums > Calculate (not DN's)" = "ไฟล์ > Checksum > คำนวณ (ไม่มีใน DN)"
-# navigator/settings.py:1142
+# navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "ไฟล์ > การเข้ารหัส > แปลงข้อความ (ไม่มีใน DN)"
-# navigator/settings.py:1164
+# navigator/settings.py:1178
 "File > Encryption (not DN's)" = "ไฟล์ > การเข้ารหัสลับ (ไม่มีใน DN)"
-# navigator/settings.py:1184
+# navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "พาเนล > เปรียบเทียบไดเรกทอรี > ซิงค์ (ไม่มีใน DN)"
-# navigator/settings.py:1202
+# navigator/settings.py:1216
 "Utilities > Process list (not DN's)" = "ยูทิลิตี > รายการโปรเซส (ไม่มีใน DN)"
-# navigator/settings.py:1212
+# navigator/settings.py:1226
 "Utilities > Services (not DN's)" = "ยูทิลิตี > บริการ (ไม่มีใน DN)"
-# navigator/settings.py:1230
+# navigator/settings.py:1244
 "Utilities > System monitor (not DN's)" = "ยูทิลิตี > ตัวเฝ้าดูระบบ (ไม่มีใน DN)"
-# navigator/settings.py:1242
+# navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "ตัวเลือก > การกำหนดค่า > การสื่อสาร (cmSetupModem ของ DN)"
-# navigator/settings.py:1481
+# navigator/settings.py:1544
 "Settings could not be saved to {path}: {error}. They stay for this session." = "บันทึกการตั้งค่าไปที่ {path} ไม่ได้: {error} ยังมีผลในเซสชันนี้"
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "เขียนการเปลี่ยนแปลงของ {name} ไม่ได้: {error}"
@@ -3809,25 +3839,27 @@ flag = "TH"
 "Archive password" = "รหัสผ่านไฟล์บีบอัด"
 # navigator/widgets/drives/archives.py:96
 "{name} is not an archive Navigator can read" = "{name} ไม่ใช่ไฟล์บีบอัดที่ Navigator อ่านได้"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:109
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
+"{protocol} link" = "ลิงก์ {protocol}"
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~S~hare/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:113
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
 "~E~ndpoint" = "~E~ndpoint"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:114
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
 "~A~ccess key" = "~A~ccess key"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:115, navigator/widgets/drives/link_manager/link_manager.py:248
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
 "~B~ucket/dir" = "~B~ucket/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:123
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "คอนเทนเนอร์(~C~)"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:128
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
 "~S~erial" = "~S~erial"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:132
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~R~emote"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:74
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "ลิงก์ GVfs/KIO ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:75
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "แก้ไขลิงก์ GVfs/KIO ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:116
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
 "Encrypt with ~T~LS (HTTPS)" = "เข้ารหัสด้วย TLS (HTTPS)(~T~)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "แก้ไขลิงก์ SSH (SFTP)"
@@ -3859,15 +3891,15 @@ flag = "TH"
 "rclone remote" = "รีโมต rclone"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "Edit rclone remote link" = "แก้ไขลิงก์รีโมต rclone"
-# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:226
+# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "ลิงก์ GVfs/KIO"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, webdav://, gdrive://...)" = "URI (mtp://, webdav://, gdrive://...)(~U~)"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, dav://, google-drive://...)" = "URI (mtp://, dav://, google-drive://...)(~U~)"
-# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:547
+# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:562
 "{uri} is no place KIO reaches. It knows {schemes}" = "KIO ไปไม่ถึง {uri} ที่มันรู้จักคือ {schemes}"
-# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:548
+# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:563
 "{uri} is no place GVfs reaches. It knows {schemes}" = "GVfs ไปไม่ถึง {uri} ที่มันรู้จักคือ {schemes}"
 # navigator/widgets/drives/disk_image.py:138
 "{n} file system mounted" = ["เมานต์ระบบไฟล์ {n} ระบบแล้ว"]
@@ -3907,119 +3939,119 @@ flag = "TH"
 "~A~ccept" = "ยอมรับ(~A~)"
 # navigator/widgets/drives/host_key_query/host_key_query.py:20
 "The authenticity of host {host} can't be established.\n{type} key fingerprint is\n{fingerprint}" = "ยืนยันความถูกต้องของโฮสต์ {host} ไม่ได้\nลายนิ้วมือคีย์ {type} คือ\n{fingerprint}"
-# navigator/widgets/drives/link_manager/link_manager.py:233
+# navigator/widgets/drives/link_manager/link_manager.py:248
 "Added to Remote shell's ssh command, after Communications' own (-Y); SSH link's panel reads ~/.ssh/config alone" = "เพิ่มต่อท้ายคำสั่ง ssh ของเชลล์ระยะไกล หลังของการสื่อสาร (-Y) พาเนลของลิงก์ SSH อ่านแค่ ~/.ssh/config"
-# navigator/widgets/drives/link_manager/link_manager.py:237
+# navigator/widgets/drives/link_manager/link_manager.py:252
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "การส่งต่อพอร์ต (-L, -R, -D) ที่เปิดพร้อมการเชื่อมต่อของพาเนลและ ssh ของเชลล์ระยะไกล"
-# navigator/widgets/drives/link_manager/link_manager.py:240
-"Put your public key on the server (ssh-copy-id), so no password is asked" = "วางคีย์สาธารณะของคุณบนเซิร์ฟเวอร์ (ssh-copy-id) จะได้ไม่ต้องถามรหัสผ่าน"
-# navigator/widgets/drives/link_manager/link_manager.py:244
-"Sh~a~re/dir" = "Sh~a~re/dir"
-# navigator/widgets/drives/link_manager/link_manager.py:246
-"End~p~oint" = "End~p~oint"
-# navigator/widgets/drives/link_manager/link_manager.py:247
-"Access ~k~ey" = "Access ~k~ey"
-# navigator/widgets/drives/link_manager/link_manager.py:254
-"Cont~a~iner" = "คอนเทนเนอร์(~A~)"
 # navigator/widgets/drives/link_manager/link_manager.py:255
-"Use~r~" = "ผู้ใช้(~R~)"
-# navigator/widgets/drives/link_manager/link_manager.py:258
-"Se~r~ial" = "Se~r~ial"
+"Put your public key on the server (ssh-copy-id), so no password is asked" = "วางคีย์สาธารณะของคุณบนเซิร์ฟเวอร์ (ssh-copy-id) จะได้ไม่ต้องถามรหัสผ่าน"
+# navigator/widgets/drives/link_manager/link_manager.py:259
+"Sh~a~re/dir" = "Sh~a~re/dir"
 # navigator/widgets/drives/link_manager/link_manager.py:261
-"Empty: the container's working directory, or a device's /sdcard" = "ว่าง: ไดเรกทอรีทำงานของคอนเทนเนอร์ หรือ /sdcard ของอุปกรณ์"
-# navigator/widgets/drives/link_manager/link_manager.py:264
-"Re~m~ote" = "Re~m~ote"
-# navigator/widgets/drives/link_manager/link_manager.py:265
-"A remote's name, as rclone config set it up" = "ชื่อรีโมต ตามที่ rclone config ตั้งไว้"
-# navigator/widgets/drives/link_manager/link_manager.py:268
-"Empty: the remote's root" = "ว่าง: ราก (root) ของรีโมต"
+"End~p~oint" = "End~p~oint"
+# navigator/widgets/drives/link_manager/link_manager.py:262
+"Access ~k~ey" = "Access ~k~ey"
+# navigator/widgets/drives/link_manager/link_manager.py:269
+"Cont~a~iner" = "คอนเทนเนอร์(~A~)"
 # navigator/widgets/drives/link_manager/link_manager.py:270
-"Set up, change or remove remotes with rclone config, in a window" = "ตั้งค่า เปลี่ยน หรือลบรีโมตด้วย rclone config ในหน้าต่าง"
-# navigator/widgets/drives/link_manager/link_manager.py:538
-"Type a host to connect to" = "พิมพ์โฮสต์ที่จะเชื่อมต่อ"
-# navigator/widgets/drives/link_manager/link_manager.py:541
-"Type a URI to connect to" = "พิมพ์ URI ที่จะเชื่อมต่อ"
-# navigator/widgets/drives/link_manager/link_manager.py:185
-"Remote shell" = "เชลล์ระยะไกล"
+"Use~r~" = "ผู้ใช้(~R~)"
+# navigator/widgets/drives/link_manager/link_manager.py:273
+"Se~r~ial" = "Se~r~ial"
+# navigator/widgets/drives/link_manager/link_manager.py:276
+"Empty: the container's working directory, or a device's /sdcard" = "ว่าง: ไดเรกทอรีทำงานของคอนเทนเนอร์ หรือ /sdcard ของอุปกรณ์"
+# navigator/widgets/drives/link_manager/link_manager.py:279
+"Re~m~ote" = "Re~m~ote"
+# navigator/widgets/drives/link_manager/link_manager.py:280
+"A remote's name, as rclone config set it up" = "ชื่อรีโมต ตามที่ rclone config ตั้งไว้"
 # navigator/widgets/drives/link_manager/link_manager.py:283
-"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "เช่น mtp://Phone/, webdav://host/dir หรือ gdrive://you@gmail.com/"
+"Empty: the remote's root" = "ว่าง: ราก (root) ของรีโมต"
 # navigator/widgets/drives/link_manager/link_manager.py:285
+"Set up, change or remove remotes with rclone config, in a window" = "ตั้งค่า เปลี่ยน หรือลบรีโมตด้วย rclone config ในหน้าต่าง"
+# navigator/widgets/drives/link_manager/link_manager.py:553
+"Type a host to connect to" = "พิมพ์โฮสต์ที่จะเชื่อมต่อ"
+# navigator/widgets/drives/link_manager/link_manager.py:556
+"Type a URI to connect to" = "พิมพ์ URI ที่จะเชื่อมต่อ"
+# navigator/widgets/drives/link_manager/link_manager.py:200
+"Remote shell" = "เชลล์ระยะไกล"
+# navigator/widgets/drives/link_manager/link_manager.py:298
+"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "เช่น mtp://Phone/, webdav://host/dir หรือ gdrive://you@gmail.com/"
+# navigator/widgets/drives/link_manager/link_manager.py:300
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "เช่น mtp://Phone/, dav://host/dir หรือ google-drive://you@gmail.com/"
-# navigator/widgets/drives/link_manager/link_manager.py:299
+# navigator/widgets/drives/link_manager/link_manager.py:314
 "New" = "ใหม่"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
+# navigator/widgets/drives/link_manager/link_manager.py:314, navigator/widgets/editor/commands.py:762
 "Save" = "บันทึก"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "กำลังทำงาน"
-# navigator/widgets/drives/link_manager/link_manager.py:389
+# navigator/widgets/drives/link_manager/link_manager.py:404
 "No device is attached (is USB debugging on?)" = "ไม่มีอุปกรณ์เชื่อมต่อ (เปิด USB debugging หรือยัง)"
-# navigator/widgets/drives/link_manager/link_manager.py:533
+# navigator/widgets/drives/link_manager/link_manager.py:548
 "Type a device's serial, or choose one below" = "พิมพ์ serial ของอุปกรณ์ หรือเลือกด้านล่าง"
-# navigator/widgets/drives/link_manager/link_manager.py:535
+# navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "พิมพ์ชื่อรีโมต หรือเลือกด้านล่าง"
-# navigator/widgets/drives/link_manager/link_manager.py:537
+# navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "พิมพ์ชื่อคอนเทนเนอร์ หรือเลือกด้านล่าง"
-# navigator/widgets/drives/link_manager/link_manager.py:724
+# navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ไม่ได้ติดตั้ง ssh-copy-id (มากับไคลเอนต์ OpenSSH)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (HTTPS)" = "เข้ารหัสด้วย TLS (HTTPS)(~Y~)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "เข้ารหัสด้วย TLS (FTPS)(~Y~)"
-# navigator/widgets/drives/link_manager/link_manager.py:390
+# navigator/widgets/drives/link_manager/link_manager.py:405
 "rclone has no remotes: Configure... sets one up" = "rclone ยังไม่มีรีโมต: กำหนดค่า... จะสร้างให้"
-# navigator/widgets/drives/link_manager/link_manager.py:391
+# navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "ไม่มีคอนเทนเนอร์ที่ทำงานอยู่"
-# navigator/widgets/drives/link_manager/link_manager.py:632
+# navigator/widgets/drives/link_manager/link_manager.py:647
 "Type its URI, then New keeps it" = "พิมพ์ URI แล้ว ใหม่ จะเก็บไว้"
-# navigator/widgets/drives/link_manager/link_manager.py:642
+# navigator/widgets/drives/link_manager/link_manager.py:657
 "New connection" = "การเชื่อมต่อใหม่"
-# navigator/widgets/drives/link_manager/link_manager.py:676
+# navigator/widgets/drives/link_manager/link_manager.py:691
 "\"{name}\" saved" = "บันทึก \"{name}\" แล้ว"
-# navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards ({n})..." = "การส่งต่อ ({n})(~F~)..."
-# navigator/widgets/drives/link_manager/link_manager.py:778
+# navigator/widgets/drives/link_manager/link_manager.py:793
 "\"{name}\" deleted" = "ลบ \"{name}\" แล้ว"
-# navigator/widgets/drives/link_manager/link_manager.py:189
+# navigator/widgets/drives/link_manager/link_manager.py:204
 "Remote shell: {protocol}" = "เชลล์ระยะไกล: {protocol}"
-# navigator/widgets/drives/link_manager/link_manager.py:342
+# navigator/widgets/drives/link_manager/link_manager.py:357
 "Changed — Save keeps it" = "มีการเปลี่ยน — บันทึก เพื่อเก็บ"
-# navigator/widgets/drives/link_manager/link_manager.py:360, navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "เชื่อมต่อแล้ว"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375
 "Configured" = "กำหนดค่าแล้ว"
-# navigator/widgets/drives/link_manager/link_manager.py:667
+# navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "มีการเชื่อมต่ออื่นชื่อ \"{name}\""
-# navigator/widgets/drives/link_manager/link_manager.py:344
+# navigator/widgets/drives/link_manager/link_manager.py:359
 "Not saved — New keeps it" = "ยังไม่บันทึก — ใหม่ เพื่อเก็บ"
-# navigator/widgets/drives/link_manager/link_manager.py:574
+# navigator/widgets/drives/link_manager/link_manager.py:589
 "Save changes" = "บันทึกการเปลี่ยนแปลง"
-# navigator/widgets/drives/link_manager/link_manager.py:760
+# navigator/widgets/drives/link_manager/link_manager.py:775
 "Key to copy" = "คีย์ที่จะคัดลอก"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "Copy key" = "คัดลอกคีย์"
-# navigator/widgets/drives/link_manager/link_manager.py:575
+# navigator/widgets/drives/link_manager/link_manager.py:590
 "Save changes to \"{name}\"?" = "บันทึกการเปลี่ยนแปลงของ \"{name}\" หรือไม่"
-# navigator/widgets/drives/link_manager/link_manager.py:771, navigator/widgets/drives/links_dialog/links_dialog.py:165
+# navigator/widgets/drives/link_manager/link_manager.py:786, navigator/widgets/drives/links_dialog/links_dialog.py:177
 "Delete the link \"{name}\"?" = "ลบลิงก์ \"{name}\" หรือไม่"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "There is no public key in {directory}. Make {key} (ed25519) and copy it?" = "ไม่มีคีย์สาธารณะใน {directory} สร้าง {key} (ed25519) แล้วคัดลอกหรือไม่"
-# navigator/widgets/drives/links_dialog/links_dialog.py:117, navigator/widgets/manager/manager/helpers.py:316
+# navigator/widgets/drives/links_dialog/links_dialog.py:126, navigator/widgets/manager/manager/helpers.py:343
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "ลิงก์ GVfs/KIO ใหม่ (MTP, WebDAV...)(~G~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "ลิงก์ SSH ใหม่ (SFTP)(~N~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "New ~F~TP link..." = "ลิงก์ FTP ใหม่(~F~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "ลิงก์ SMB ใหม่ (แชร์ Windows)(~M~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~3~ link (Amazon S3)..." = "ลิงก์ S3 ใหม่ (Amazon S3)(~3~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:300
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "ลิงก์คอนเทนเนอร์ Docker ใหม่(~D~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:301
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
 "New ~P~odman container link..." = "ลิงก์คอนเทนเนอร์ Podman ใหม่(~P~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:302
+# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
 "New ~A~ndroid device link (adb)..." = "ลิงก์อุปกรณ์ Android ใหม่ (adb)(~A~)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:124
+# navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "ลิงก์ใหม่"
 # navigator/widgets/drives/use_file.py:137
 "{n} file was changed. Upload it back?" = ["มีการเปลี่ยน {n} ไฟล์ อัปโหลดกลับหรือไม่"]
@@ -4029,9 +4061,9 @@ flag = "TH"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} เปลี่ยนไปที่นั่นตั้งแต่ดึงมา เขียนทับหรือไม่"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} มีการเปลี่ยน อัปโหลดกลับไปที่ {place} หรือไม่"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:778, navigator/widgets/editor/edit_window/edit_window.py:1332 ...
 "Warning" = "คำเตือน"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:417 ...
 "Cannot write {path}: {error}" = "เขียน {path} ไม่ได้: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "อัปโหลด"
@@ -4047,7 +4079,7 @@ flag = "TH"
 "Copy block" = "คัดลอกบล็อก"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "ย้ายบล็อก"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:104
 "Indent" = "เยื้องเข้า"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "เยื้องออก"
@@ -4189,8 +4221,6 @@ flag = "TH"
 "Save all" = "บันทึกหมด"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "ต้นไม้โปรเจกต์"
-# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "เซิร์ฟเวอร์ภาษา"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "ปัญหาถัดไป"
 # navigator/widgets/editor/commands.py:799
@@ -4209,63 +4239,63 @@ flag = "TH"
 "Complete" = "เติมคำ"
 # navigator/widgets/editor/commands.py:853
 "Parameter info" = "ข้อมูลพารามิเตอร์"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:203
+# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
 "Rename symbol" = "เปลี่ยนชื่อสัญลักษณ์"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:268
+# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
 "Code actions" = "การดำเนินการกับโค้ด"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) บรรทัด {line} เขียนด้วย {encoding} ไม่ได้"
-# navigator/widgets/editor/edit_window/edit_window.py:571
+# navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "ไม่ใช่สำหรับ SmartPad"
-# navigator/widgets/editor/edit_window/edit_window.py:573
+# navigator/widgets/editor/edit_window/edit_window.py:586
 "Only for Markdown and HTML files" = "สำหรับไฟล์ Markdown และ HTML เท่านั้น"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "ไม่มีชื่อ"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
+# navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "ยังไม่ได้ทำเครื่องหมายบล็อก"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "Copy block to" = "คัดลอกบล็อกไปที่"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "File ~N~ame" = "ชื่อไฟล์(~N~)"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "Paste from File" = "วางจากไฟล์"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "~P~aste from" = "วางจาก(~P~)"
-# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542
 "Open a File" = "เปิดไฟล์"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "บันทึกไฟล์เป็น"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "บันทึกไฟล์เป็น(~S~)"
 # navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:618
+# navigator/widgets/editor/edit_window/edit_window.py:631
 "Drag to resize the preview" = "ลากเพื่อปรับขนาดตัวอย่าง"
-# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+# navigator/widgets/editor/edit_window/edit_window.py:631, navigator/widgets/manager/manager/sides.py:280
 "Double-click to split them evenly" = "ดับเบิลคลิกเพื่อแบ่งเท่ากัน"
 # navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "แก้ไข - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:779, navigator/widgets/manager/manager/encoding.py:552, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "มีไฟล์ {name}\nอยู่แล้ว\nเขียนทับหรือไม่"
-# navigator/widgets/editor/edit_window/edit_window.py:1121
+# navigator/widgets/editor/edit_window/edit_window.py:1141
 "Print {n} line?" = ["พิมพ์ {n} บรรทัดหรือไม่"]
-# navigator/widgets/editor/edit_window/edit_window.py:1129
+# navigator/widgets/editor/edit_window/edit_window.py:1149
 "Cannot print: {error}" = "พิมพ์ไม่ได้: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:395
+# navigator/widgets/editor/edit_window/edit_window.py:399
 "Confirm file save" = "ยืนยันการบันทึกไฟล์"
-# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "ไม่พบข้อความที่ค้นหา"
-# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1062, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "ข้อมูล"
-# navigator/widgets/editor/edit_window/edit_window.py:1042
+# navigator/widgets/editor/edit_window/edit_window.py:1062
 "{n} replace made" = ["แทนที่ไป {n} ที่"]
-# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1206, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "เปิด {path} ไม่ได้: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:793
+# navigator/widgets/editor/edit_window/edit_window.py:806
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "ไฟล์ {name}\nถูกทำเครื่องหมายว่าอ่านอย่างเดียว\nแก้ไขต่อหรือไม่"
-# navigator/widgets/editor/edit_window/edit_window.py:1313
+# navigator/widgets/editor/edit_window/edit_window.py:1333
 "File {name} was modified. Save?" = "ไฟล์ {name} ถูกแก้ไข บันทึกหรือไม่"
-# navigator/widgets/editor/edit_window/edit_window.py:396
+# navigator/widgets/editor/edit_window/edit_window.py:400
 "Save file {name}?" = "บันทึกไฟล์ {name} หรือไม่"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "การกระทำนี้ต้องใช้บล็อกแนวตั้ง"
@@ -4335,15 +4365,15 @@ flag = "TH"
 "Sa~v~e" = "บันทึก(~V~)"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "การเปลี่ยนแปลงบางอย่างไม่ได้ทำ: ไฟล์ที่ต้องสร้าง เปลี่ยนชื่อ หรือลบ"
-# navigator/widgets/editor/file_editor/refactoring.py:161
+# navigator/widgets/editor/file_editor/refactoring.py:165
 "Formatting changed nothing" = "การจัดรูปแบบไม่ได้เปลี่ยนแปลงอะไร"
-# navigator/widgets/editor/file_editor/refactoring.py:200, navigator/widgets/editor/file_editor/refactoring.py:195
+# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
 "This cannot be renamed" = "สิ่งนี้เปลี่ยนชื่อไม่ได้"
-# navigator/widgets/editor/file_editor/refactoring.py:202, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
+# navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "ชื่อใหม่(~N~)"
-# navigator/widgets/editor/file_editor/refactoring.py:212
+# navigator/widgets/editor/file_editor/refactoring.py:216
 "Nothing was renamed" = "ไม่มีสิ่งใดถูกเปลี่ยนชื่อ"
-# navigator/widgets/editor/file_editor/refactoring.py:248
+# navigator/widgets/editor/file_editor/refactoring.py:252
 "The language server offers nothing to do here" = "เซิร์ฟเวอร์ภาษาไม่มีสิ่งใดเสนอให้ทำตรงนี้"
 # navigator/widgets/editor/file_editor/symbols.py:113
 "This text is not open on a language server" = "ข้อความนี้ไม่ได้เปิดบนเซิร์ฟเวอร์ภาษา"
@@ -4393,63 +4423,63 @@ flag = "TH"
 "~S~ave with encoding" = "บันทึกด้วยการเข้ารหัส(~S~)"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "กำลังเขียนไฟล์"
-# navigator/widgets/editor/option_items.py:133
+# navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:128
+# navigator/widgets/editor/option_items.py:129
 "Img" = "Img"
-# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:132
+# navigator/widgets/editor/option_items.py:133
 "RST" = "RST"
-# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+# navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "ข้อความ"
-# navigator/widgets/editor/option_items.py:101
-"Insert or overwrite" = "แทรกหรือเขียนทับ"
-# navigator/widgets/editor/option_items.py:103
-"Indent new lines automatically" = "เยื้องบรรทัดใหม่อัตโนมัติ"
-# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
-"Wrap" = "ตัด"
-# navigator/widgets/editor/option_items.py:108
-"Wrap lines at the right margin" = "ตัดบรรทัดที่ขอบขวา"
-# navigator/widgets/editor/option_items.py:109
-"Brk" = "วงล"
-# navigator/widgets/editor/option_items.py:109
-"Close brackets automatically" = "ปิดวงเล็บอัตโนมัติ"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Hi" = "เน้น"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Highlight the syntax" = "เน้นไวยากรณ์"
-# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
-"Show hidden characters" = "แสดงอักขระที่ซ่อน"
-# navigator/widgets/editor/option_items.py:150, navigator/settings.py
-"Wrap long lines" = "ตัดบรรทัดยาว"
-# navigator/widgets/editor/option_items.py:100
-"Ovr" = "ทับ"
-# navigator/widgets/editor/option_items.py:100
-"Ins" = "แทรก"
 # navigator/widgets/editor/option_items.py:102
+"Insert or overwrite" = "แทรกหรือเขียนทับ"
+# navigator/widgets/editor/option_items.py:104
+"Indent new lines automatically" = "เยื้องบรรทัดใหม่อัตโนมัติ"
+# navigator/widgets/editor/option_items.py:109, navigator/widgets/editor/option_items.py:154
+"Wrap" = "ตัด"
+# navigator/widgets/editor/option_items.py:109
+"Wrap lines at the right margin" = "ตัดบรรทัดที่ขอบขวา"
+# navigator/widgets/editor/option_items.py:110
+"Brk" = "วงล"
+# navigator/widgets/editor/option_items.py:110
+"Close brackets automatically" = "ปิดวงเล็บอัตโนมัติ"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Hi" = "เน้น"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Highlight the syntax" = "เน้นไวยากรณ์"
+# navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156
+"Show hidden characters" = "แสดงอักขระที่ซ่อน"
+# navigator/widgets/editor/option_items.py:154, navigator/settings.py
+"Wrap long lines" = "ตัดบรรทัดยาว"
+# navigator/widgets/editor/option_items.py:101
+"Ovr" = "ทับ"
+# navigator/widgets/editor/option_items.py:101
+"Ins" = "แทรก"
+# navigator/widgets/editor/option_items.py:103
 "Line or column blocks" = "บล็อกบรรทัดหรือคอลัมน์"
-# navigator/widgets/editor/option_items.py:107
+# navigator/widgets/editor/option_items.py:108
 "Tab types tab characters" = "Tab พิมพ์อักขระแท็บ"
-# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+# navigator/widgets/editor/option_items.py:119, navigator/widgets/editor/option_items.py:159
 "File type for highlighting" = "ชนิดไฟล์สำหรับการเน้น"
-# navigator/widgets/editor/option_items.py:149
-"View as text, hex or dump" = "ดูเป็นข้อความ ฐานสิบหก หรือ dump"
 # navigator/widgets/editor/option_items.py:153
+"View as text, hex or dump" = "ดูเป็นข้อความ ฐานสิบหก หรือ dump"
+# navigator/widgets/editor/option_items.py:157
 "Character encoding" = "การเข้ารหัสอักขระ"
-# navigator/widgets/editor/option_items.py:159
+# navigator/widgets/editor/option_items.py:163
 "Show the markup rendered" = "แสดงมาร์กอัปแบบเรนเดอร์"
-# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:115
+# navigator/widgets/editor/option_items.py:116
 "Split" = "แยก"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Hex" = "Hex"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Dump" = "Dump"
-# navigator/widgets/editor/preview_view/preview_view.py:138
+# navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "ใหญ่เกินกว่าจะเรนเดอร์"
 # navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "โปรเจกต์ - {name}"
@@ -4611,7 +4641,7 @@ flag = "TH"
 "Speed {n:,} file/s" = ["ความเร็ว {n:,} ไฟล์/วินาที"]
 # navigator/widgets/file_ops/delete_progress/delete_progress.py:40
 "{done:,} of {total:,} ({percent}%)" = "{done:,} จาก {total:,} ({percent}%)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:804
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "คีย์"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
 "Name at least one recipient." = "ระบุผู้รับอย่างน้อยหนึ่งคน"
@@ -4753,11 +4783,11 @@ flag = "TH"
 "This is the first page" = "นี่คือหน้าแรก"
 # navigator/widgets/help/help_window/help_window.py:139
 "No link is selected" = "ไม่ได้เลือกลิงก์"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~O~riginal size" = "ขนาดเดิม(~O~)"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "Pa~c~ked size" = "ขนาดบีบอัด(~C~)"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~R~atio" = "อัตราส่วน(~R~)"
 # navigator/widgets/manager/commands.py:29
 "View" = "ดู"
@@ -4767,7 +4797,7 @@ flag = "TH"
 "Ren" = "ชื่อ"
 # navigator/widgets/manager/commands.py:91
 "SymLnk" = "SymLnk"
-# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:499
+# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:539
 "Attr" = "แอตทริ"
 # navigator/widgets/manager/commands.py:145
 "MkDir" = "MkDir"
@@ -4811,7 +4841,7 @@ flag = "TH"
 "Testing {name}" = "กำลังทดสอบ {name}"
 # navigator/widgets/manager/manager/archives.py:250
 "No errors found in {name}" = "ไม่พบข้อผิดพลาดใน {name}"
-# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:535, navigator/widgets/manager/manager/encoding.py:786 ...
+# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:565, navigator/widgets/manager/manager/encoding.py:848 ...
 "and {n} more" = ["และอีก {n}"]
 # navigator/widgets/manager/manager/archives.py:255
 "{n} error found in {name}:" = ["พบข้อผิดพลาด {n} รายการใน {name}:"]
@@ -4825,203 +4855,203 @@ flag = "TH"
 "Comparing files" = "กำลังเปรียบเทียบไฟล์"
 # navigator/widgets/manager/manager/compare.py:91
 "Both panels show the same directory." = "ทั้งสองพาเนลแสดงไดเรกทอรีเดียวกัน"
-# navigator/widgets/manager/manager/copying.py:261
+# navigator/widgets/manager/manager/copying.py:263
 "To {path}" = "ไปที่ {path}"
-# navigator/widgets/manager/manager/copying.py:66
+# navigator/widgets/manager/manager/copying.py:68
 "Print {n} file?" = ["พิมพ์ {n} ไฟล์หรือไม่"]
-# navigator/widgets/manager/manager/copying.py:250
-"~C~opy here" = "คัดลอกมาที่นี่(~C~)"
-# navigator/widgets/manager/manager/copying.py:251
-"~M~ove here" = "ย้ายมาที่นี่(~M~)"
 # navigator/widgets/manager/manager/copying.py:252
-"~S~ymlink here" = "Symlink ที่นี่(~S~)"
+"~C~opy here" = "คัดลอกมาที่นี่(~C~)"
 # navigator/widgets/manager/manager/copying.py:253
+"~M~ove here" = "ย้ายมาที่นี่(~M~)"
+# navigator/widgets/manager/manager/copying.py:254
+"~S~ymlink here" = "Symlink ที่นี่(~S~)"
+# navigator/widgets/manager/manager/copying.py:255
 "~R~elative symlink here" = "Symlink แบบสัมพัทธ์ที่นี่(~R~)"
-# navigator/widgets/manager/manager/copying.py:225
+# navigator/widgets/manager/manager/copying.py:227
 "Do you wish to move {n} file to the Trash?" = ["ต้องการย้าย {n} ไฟล์ไปถังขยะหรือไม่"]
-# navigator/widgets/manager/manager/copying.py:230
+# navigator/widgets/manager/manager/copying.py:232
 "Do you wish to delete {n} file?" = ["ต้องการลบ {n} ไฟล์หรือไม่"]
-# navigator/widgets/manager/manager/copying.py:64
+# navigator/widgets/manager/manager/copying.py:66
 "Print file {name}?" = "พิมพ์ไฟล์ {name} หรือไม่"
-# navigator/widgets/manager/manager/copying.py:381
+# navigator/widgets/manager/manager/copying.py:404
 "Times, permissions or owner were not kept on {n} file: {path}: {reason}" = ["เวลา สิทธิ์ หรือเจ้าของไม่ถูกคงไว้ใน {n} ไฟล์: {path}: {reason}"]
-# navigator/widgets/manager/manager/copying.py:223
+# navigator/widgets/manager/manager/copying.py:225
 "Do you wish to move {name} to the Trash?" = "ต้องการย้าย {name} ไปถังขยะหรือไม่"
-# navigator/widgets/manager/manager/copying.py:228
+# navigator/widgets/manager/manager/copying.py:230
 "Do you wish to delete {name}?" = "ต้องการลบ {name} หรือไม่"
-# navigator/widgets/manager/manager/copying.py:483, navigator/lib/appearance/palette.py
+# navigator/widgets/manager/manager/copying.py:514, navigator/lib/appearance/palette.py
 "Navigator" = "Navigator"
-# navigator/widgets/manager/manager/copying.py:584, navigator/widgets/manager/manager/copying.py:594
+# navigator/widgets/manager/manager/copying.py:622, navigator/widgets/manager/manager/copying.py:632
 "Finished" = "เสร็จแล้ว"
-# navigator/widgets/manager/manager/copying.py:594, navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:632, navigator/widgets/manager/manager/copying.py:624
 "Stopped" = "หยุดแล้ว"
-# navigator/widgets/manager/manager/copying.py:516
+# navigator/widgets/manager/manager/copying.py:547
 "Waiting for an answer" = "รอคำตอบ"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:44
 "Failed" = "ล้มเหลว"
-# navigator/widgets/manager/manager/copying.py:584
+# navigator/widgets/manager/manager/copying.py:622
 "Finished: {what}" = "เสร็จแล้ว: {what}"
-# navigator/widgets/manager/manager/copying.py:615, navigator/widgets/manager/manager/links.py:115
+# navigator/widgets/manager/manager/copying.py:653, navigator/widgets/manager/manager/links.py:124
 "Would you like to create directory {path}?" = "ต้องการสร้างไดเรกทอรี {path} หรือไม่"
-# navigator/widgets/manager/manager/copying.py:621
+# navigator/widgets/manager/manager/copying.py:659
 "There is not enough room\non {drive} to copy\nfile {name}. Copy other files?" = "ที่ว่างไม่พอ\nบน {drive} สำหรับคัดลอก\nไฟล์ {name} คัดลอกไฟล์อื่นหรือไม่"
-# navigator/widgets/manager/manager/copying.py:515
+# navigator/widgets/manager/manager/copying.py:546
 "Waiting for an answer: {what}" = "รอคำตอบ: {what}"
-# navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:624
 "Stopped: {what}" = "หยุดแล้ว: {what}"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626
 "Failed: {what}" = "ล้มเหลว: {what}"
-# navigator/widgets/manager/manager/copying.py:551
+# navigator/widgets/manager/manager/copying.py:582
 "Abort operation?" = "ยกเลิกการทำงานหรือไม่"
-# navigator/widgets/manager/manager/copying.py:93
+# navigator/widgets/manager/manager/copying.py:95
 "Cannot print {name}: {reason}" = "พิมพ์ {name} ไม่ได้: {reason}"
-# navigator/widgets/manager/manager/encoding.py:388
+# navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "กำลังคำนวณ checksum"
-# navigator/widgets/manager/manager/encoding.py:572
+# navigator/widgets/manager/manager/encoding.py:602
 "Encrypting" = "กำลังเข้ารหัส"
-# navigator/widgets/manager/manager/encoding.py:631
+# navigator/widgets/manager/manager/encoding.py:685
 "Decrypting" = "กำลังถอดรหัส"
-# navigator/widgets/manager/manager/encoding.py:725
+# navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "กำลังแปลง"
-# navigator/widgets/manager/manager/encoding.py:830
+# navigator/widgets/manager/manager/encoding.py:892
 "{n} file already exists.\nOK to overwrite it?" = ["มี {n} ไฟล์อยู่แล้ว\nเขียนทับหรือไม่"]
-# navigator/widgets/manager/manager/encoding.py:537
+# navigator/widgets/manager/manager/encoding.py:567
 "{n} file could not be read:" = ["อ่าน {n} ไฟล์ไม่ได้:"]
-# navigator/widgets/manager/manager/encoding.py:812
+# navigator/widgets/manager/manager/encoding.py:874
 "{n} file converted" = ["แปลงแล้ว {n} ไฟล์"]
-# navigator/widgets/manager/manager/encoding.py:813
+# navigator/widgets/manager/manager/encoding.py:875
 "{n} file already so" = ["{n} ไฟล์เป็นแบบนั้นอยู่แล้ว"]
-# navigator/widgets/manager/manager/encoding.py:825
+# navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "แปลงข้อความ"
-# navigator/widgets/manager/manager/encoding.py:848
+# navigator/widgets/manager/manager/encoding.py:910
 "wrong passphrase" = "วลีรหัสผ่านผิด"
-# navigator/widgets/manager/manager/encoding.py:850
+# navigator/widgets/manager/manager/encoding.py:912
 "no secret key for it" = "ไม่มีคีย์ลับสำหรับไฟล์นี้"
-# navigator/widgets/manager/manager/encoding.py:60
+# navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "กำลังเข้ารหัส {name}"
-# navigator/widgets/manager/manager/encoding.py:113
+# navigator/widgets/manager/manager/encoding.py:119
 "Decoding {name}" = "กำลังถอดรหัส {name}"
-# navigator/widgets/manager/manager/encoding.py:764
+# navigator/widgets/manager/manager/encoding.py:826
 "Convert them as root?" = "แปลงในฐานะ root หรือไม่"
-# navigator/widgets/manager/manager/encoding.py:787
+# navigator/widgets/manager/manager/encoding.py:849
 "{n} file was refused permission:" = ["{n} ไฟล์ถูกปฏิเสธสิทธิ์:"]
-# navigator/widgets/manager/manager/encoding.py:806
+# navigator/widgets/manager/manager/encoding.py:868
 "looks binary" = "ดูเหมือนเป็นไบนารี"
-# navigator/widgets/manager/manager/encoding.py:807
+# navigator/widgets/manager/manager/encoding.py:869
 "not UTF-8, and no encoding was chosen to read it as" = "ไม่ใช่ UTF-8 และไม่ได้เลือกการเข้ารหัสสำหรับอ่าน"
-# navigator/widgets/manager/manager/encoding.py:810
+# navigator/widgets/manager/manager/encoding.py:872
 "too large" = "ใหญ่เกินไป"
-# navigator/widgets/manager/manager/encoding.py:816
+# navigator/widgets/manager/manager/encoding.py:878
 "{n} file left alone:" = ["{n} ไฟล์ถูกปล่อยไว้:"]
-# navigator/widgets/manager/manager/encoding.py:817
+# navigator/widgets/manager/manager/encoding.py:879
 "{n} file could not be converted:" = ["แปลง {n} ไฟล์ไม่ได้:"]
-# navigator/widgets/manager/manager/encoding.py:279
+# navigator/widgets/manager/manager/encoding.py:298
 "The input file is too small to UU-Encode." = "ไฟล์ขาเข้าเล็กเกินกว่าจะเข้ารหัส UU"
-# navigator/widgets/manager/manager/encoding.py:431
+# navigator/widgets/manager/manager/encoding.py:457
 "{n} checksum file already exists.\nOK to overwrite it?" = ["มีไฟล์ checksum {n} ไฟล์อยู่แล้ว\nเขียนทับหรือไม่"]
-# navigator/widgets/manager/manager/encoding.py:458
+# navigator/widgets/manager/manager/encoding.py:488
 "{n} checksum file could not be written:" = ["เขียนไฟล์ checksum {n} ไฟล์ไม่ได้:"]
-# navigator/widgets/manager/manager/encoding.py:486
+# navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "กำลังตรวจสอบ checksum"
-# navigator/widgets/manager/manager/encoding.py:589
+# navigator/widgets/manager/manager/encoding.py:621
 "Encrypt them as root?" = "เข้ารหัสในฐานะ root หรือไม่"
-# navigator/widgets/manager/manager/encoding.py:600
+# navigator/widgets/manager/manager/encoding.py:640
 "{n} file could not be encrypted:" = ["เข้ารหัส {n} ไฟล์ไม่ได้:"]
-# navigator/widgets/manager/manager/encoding.py:660
+# navigator/widgets/manager/manager/encoding.py:716
 "Decrypt them as root?" = "ถอดรหัสในฐานะ root หรือไม่"
-# navigator/widgets/manager/manager/encoding.py:664
+# navigator/widgets/manager/manager/encoding.py:720
 "The passphrase is wrong. Type it again:" = "วลีรหัสผ่านผิด พิมพ์อีกครั้ง:"
-# navigator/widgets/manager/manager/encoding.py:666
+# navigator/widgets/manager/manager/encoding.py:722
 "{n} file needs a passphrase:" = ["{n} ไฟล์ต้องใช้วลีรหัสผ่าน:"]
-# navigator/widgets/manager/manager/encoding.py:693
+# navigator/widgets/manager/manager/encoding.py:750
 "{n} file could not be decrypted:" = ["ถอดรหัส {n} ไฟล์ไม่ได้:"]
-# navigator/widgets/manager/manager/encoding.py:352
+# navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "กำลังแยก {name}"
-# navigator/widgets/manager/manager/encoding.py:442
+# navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "เขียนไฟล์ checksum ในฐานะ root หรือไม่"
-# navigator/widgets/manager/manager/encoding.py:667
+# navigator/widgets/manager/manager/encoding.py:723
 "Passphrase" = "วลีรหัสผ่าน"
-# navigator/widgets/manager/manager/encoding.py:808
+# navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "การเข้ารหัสเขียนอักขระที่ {place} ไม่ได้"
-# navigator/widgets/manager/manager/encoding.py:337
+# navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "กำลังรวม {name}"
-# navigator/widgets/manager/manager/encoding.py:639, navigator/widgets/manager/manager/manager.py:527
+# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
 "No encrypted file is tagged or at the cursor" = "ไม่มีไฟล์ที่เข้ารหัสที่ติดป้ายหรืออยู่ที่เคอร์เซอร์"
-# navigator/widgets/manager/manager/erasing.py:113
-"OK to move {n} file to the Trash?" = ["ย้าย {n} ไฟล์ไปถังขยะหรือไม่"]
 # navigator/widgets/manager/manager/erasing.py:115
+"OK to move {n} file to the Trash?" = ["ย้าย {n} ไฟล์ไปถังขยะหรือไม่"]
+# navigator/widgets/manager/manager/erasing.py:117
 "OK to delete {n} file?" = ["ลบ {n} ไฟล์หรือไม่"]
-# navigator/widgets/manager/manager/helpers.py:97
+# navigator/widgets/manager/manager/helpers.py:115
 "Copy {n} file to {target}" = ["คัดลอก {n} ไฟล์ไปที่ {target}"]
-# navigator/widgets/manager/manager/helpers.py:238
+# navigator/widgets/manager/manager/helpers.py:256
 "Only on the local disk" = "บนดิสก์ในเครื่องเท่านั้น"
 # navigator/widgets/manager/manager/helpers.py:38
 "T~y~pe" = "ชนิด(~Y~)"
-# navigator/widgets/manager/manager/helpers.py:94
+# navigator/widgets/manager/manager/helpers.py:112
 "Erase {n} file" = ["ลบ {n} ไฟล์"]
-# navigator/widgets/manager/manager/helpers.py:96
+# navigator/widgets/manager/manager/helpers.py:114
 "Move {n} file to {target}" = ["ย้าย {n} ไฟล์ไปที่ {target}"]
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
 "Simple" = "แบบง่าย"
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29
 "Detailed" = "ละเอียด"
-# navigator/widgets/manager/manager/helpers.py:237
+# navigator/widgets/manager/manager/helpers.py:255
 "Not as root: the command runs as you" = "ไม่ใช่ root: คำสั่งรันในฐานะคุณ"
-# navigator/widgets/manager/manager/helpers.py:274
+# navigator/widgets/manager/manager/helpers.py:292
 "~L~ink" = "ลิงก์(~L~)"
-# navigator/widgets/manager/manager/helpers.py:320
+# navigator/widgets/manager/manager/helpers.py:347
 "Needs the desktop's gio or KDE's kioclient command" = "ต้องใช้คำสั่ง gio ของเดสก์ท็อปหรือ kioclient ของ KDE"
-# navigator/widgets/manager/manager/helpers.py:138
+# navigator/widgets/manager/manager/helpers.py:156
 "Hidden files are not shown" = "ไม่แสดงไฟล์ซ่อน"
-# navigator/widgets/manager/manager/helpers.py:140
+# navigator/widgets/manager/manager/helpers.py:158
 "The directories below are shown the same way" = "ไดเรกทอรีข้างใต้แสดงแบบเดียวกัน"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~R~emove this folder" = "เอาโฟลเดอร์นี้ออก(~R~)"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~A~dd this folder" = "เพิ่มโฟลเดอร์นี้(~A~)"
-# navigator/widgets/manager/manager/helpers.py:91
+# navigator/widgets/manager/manager/helpers.py:109
 "Copy {name} to {target}" = "คัดลอก {name} ไปที่ {target}"
-# navigator/widgets/manager/manager/helpers.py:117
+# navigator/widgets/manager/manager/helpers.py:135
 "Erasing the file" = "กำลังลบไฟล์"
-# navigator/widgets/manager/manager/helpers.py:118
+# navigator/widgets/manager/manager/helpers.py:136
 "Erasing the directory" = "กำลังลบไดเรกทอรี"
-# navigator/widgets/manager/manager/helpers.py:119
+# navigator/widgets/manager/manager/helpers.py:137
 "Moving to the Trash" = "กำลังย้ายไปถังขยะ"
-# navigator/widgets/manager/manager/helpers.py:120
+# navigator/widgets/manager/manager/helpers.py:138
 "Changing attributes of" = "กำลังเปลี่ยนแอตทริบิวต์ของ"
-# navigator/widgets/manager/manager/helpers.py:134
+# navigator/widgets/manager/manager/helpers.py:152
 "View mode: {mode}" = "โหมดมุมมอง: {mode}"
-# navigator/widgets/manager/manager/helpers.py:186
+# navigator/widgets/manager/manager/helpers.py:204
 "Mounted now, not a bookmark" = "เมานต์อยู่ตอนนี้ ไม่ใช่ที่คั่นหน้า"
-# navigator/widgets/manager/manager/helpers.py:188
+# navigator/widgets/manager/manager/helpers.py:206
 "Not there now" = "ตอนนี้ไม่มีอยู่"
-# navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/manager/manager/helpers.py:308
 "Not connected" = "ยังไม่เชื่อมต่อ"
-# navigator/widgets/manager/manager/helpers.py:88
+# navigator/widgets/manager/manager/helpers.py:106
 "Erase {name}" = "ลบ {name}"
-# navigator/widgets/manager/manager/helpers.py:90
+# navigator/widgets/manager/manager/helpers.py:108
 "Move {name} to {target}" = "ย้าย {name} ไปที่ {target}"
-# navigator/widgets/manager/manager/helpers.py:131
+# navigator/widgets/manager/manager/helpers.py:149
 "Sorted by {mode}, reversed" = "เรียงตาม {mode} แบบย้อนกลับ"
-# navigator/widgets/manager/manager/helpers.py:132
+# navigator/widgets/manager/manager/helpers.py:150
 "Sorted by {mode}" = "เรียงตาม {mode}"
-# navigator/widgets/manager/manager/helpers.py:136, navigator/widgets/manager/panel/modes.py:222
+# navigator/widgets/manager/manager/helpers.py:154, navigator/widgets/manager/panel/modes.py:223
 "Only files matching {mask} are shown" = "แสดงเฉพาะไฟล์ที่ตรงกับ {mask}"
-# navigator/widgets/manager/manager/helpers.py:325
+# navigator/widgets/manager/manager/helpers.py:352
 "~E~dit links..." = "แก้ไขลิงก์(~E~)..."
-# navigator/widgets/manager/manager/helpers.py:311
+# navigator/widgets/manager/manager/helpers.py:329, navigator/widgets/manager/manager/helpers.py:338
 "Install {extra}" = "ติดตั้ง {extra}"
-# navigator/widgets/manager/manager/links.py:190
+# navigator/widgets/manager/manager/links.py:201
 "Find hard links" = "หาฮาร์ดลิงก์"
-# navigator/widgets/manager/manager/links.py:321
+# navigator/widgets/manager/manager/links.py:332
 "{n} link was left as it was:" = ["{n} ลิงก์ถูกคงไว้ตามเดิม:"]
-# navigator/widgets/manager/manager/links.py:203, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
+# navigator/widgets/manager/manager/links.py:214, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
 "Cancel search?" = "ยกเลิกการค้นหาหรือไม่"
-# navigator/widgets/manager/manager/links.py:216, navigator/widgets/manager/manager/links.py:222
+# navigator/widgets/manager/manager/links.py:227, navigator/widgets/manager/manager/links.py:233
 "Links: {name}" = "ลิงก์: {name}"
-# navigator/widgets/manager/manager/links.py:221
+# navigator/widgets/manager/manager/links.py:232
 "{found} of {count} names found" = "พบ {found} จาก {count} ชื่อ"
-# navigator/widgets/manager/manager/links.py:307
+# navigator/widgets/manager/manager/links.py:318
 "a link on the way would lead elsewhere" = "ลิงก์ระหว่างทางจะพาไปที่อื่น"
 # navigator/widgets/manager/manager/listings.py:113
 "Panelize" = "ลงพาเนล"
@@ -5055,7 +5085,7 @@ flag = "TH"
 "Only in a file panel, not beside it" = "ในพาเนลไฟล์เท่านั้น ไม่ใช่ข้างๆ"
 # navigator/widgets/manager/manager/manager.py:484
 "No files are tagged, and the cursor is on none" = "ไม่มีไฟล์ที่ติดป้าย และเคอร์เซอร์ไม่ได้อยู่บนไฟล์"
-# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:398
+# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:416
 "The command line holds text: the key edits it" = "บรรทัดคำสั่งมีข้อความ: ปุ่มนี้แก้ไขมัน"
 # navigator/widgets/manager/manager/manager.py:486
 "This drive cannot be written to" = "เขียนลงไดรฟ์นี้ไม่ได้"
@@ -5081,7 +5111,7 @@ flag = "TH"
 "fzf is not installed, or the shell is not bash or zsh" = "ไม่ได้ติดตั้ง fzf หรือเชลล์ไม่ใช่ bash หรือ zsh"
 # navigator/widgets/manager/manager/manager.py:513, navigator/widgets/manager/manager/manager.py:713, navigator/widgets/manager/manager/manager.py:740
 "The cursor is not on a file" = "เคอร์เซอร์ไม่ได้อยู่บนไฟล์"
-# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:381
+# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:399
 "Neither GIO nor KIO is installed" = "ไม่ได้ติดตั้งทั้ง GIO และ KIO"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "ไม่มีเดสก์ท็อปกราฟิกที่จะเปิด"
@@ -5117,7 +5147,7 @@ flag = "TH"
 "The file clipboard is empty" = "คลิปบอร์ดไฟล์ว่าง"
 # navigator/widgets/manager/manager/manager.py:669
 "File Manager Setup's Del erases is off" = "DEL ลบไฟล์ในตั้งค่าตัวจัดการไฟล์ปิดอยู่"
-# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:339
+# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:349
 "The cursor is on no file" = "เคอร์เซอร์ไม่ได้อยู่บนไฟล์"
 # navigator/widgets/manager/manager/manager.py:688
 "Not inside an archive" = "ไม่ได้อยู่ภายในไฟล์บีบอัด"
@@ -5139,15 +5169,15 @@ flag = "TH"
 "Remembered directories" = "ไดเรกทอรีที่จำไว้"
 # navigator/widgets/manager/manager/navigation.py:220
 "~C~lose tree" = "ปิดต้นไม้(~C~)"
-# navigator/widgets/manager/manager/navigation.py:354
+# navigator/widgets/manager/manager/navigation.py:362
 "Bookmarks" = "ที่คั่นหน้า"
 # navigator/widgets/manager/manager/navigation.py:131
 "Store this directory\nas bookmark {slot}?" = "เก็บไดเรกทอรีนี้\nเป็นที่คั่นหน้า {slot} หรือไม่"
-# navigator/widgets/manager/manager/navigation.py:339
+# navigator/widgets/manager/manager/navigation.py:340
 "A place inside an archive cannot be bookmarked" = "คั่นหน้าตำแหน่งภายในไฟล์บีบอัดไม่ได้"
 # navigator/widgets/manager/manager/navigation.py:178
 "and below" = "และข้างใต้"
-# navigator/widgets/manager/manager/navigation.py:357
+# navigator/widgets/manager/manager/navigation.py:365
 "Label" = "ป้าย"
 # navigator/widgets/manager/manager/navigation.py:186
 "Forget" = "ลืม"
@@ -5157,41 +5187,41 @@ flag = "TH"
 "No directory has settings of its own" = "ไม่มีไดเรกทอรีที่มีการตั้งค่าของตัวเอง"
 # navigator/widgets/manager/manager/navigation.py:77
 "Directory {place} is not there" = "ไม่มีไดเรกทอรี {place}"
-# navigator/widgets/manager/manager/opening.py:448
+# navigator/widgets/manager/manager/opening.py:469
 "~I~nternal editor" = "ตัวแก้ไขในตัว(~I~)"
-# navigator/widgets/manager/manager/opening.py:543, navigator/widgets/manager/manager/opening.py:592
+# navigator/widgets/manager/manager/opening.py:564, navigator/widgets/manager/manager/opening.py:613
 "No such directory" = "ไม่มีไดเรกทอรีนั้น"
-# navigator/widgets/manager/manager/opening.py:606
+# navigator/widgets/manager/manager/opening.py:627
 "$EDITOR edits a file on another drive only once it is there" = "$EDITOR แก้ไขไฟล์บนไดรฟ์อื่นได้เมื่อไฟล์อยู่ที่นั่นแล้วเท่านั้น"
-# navigator/widgets/manager/manager/opening.py:450
+# navigator/widgets/manager/manager/opening.py:471
 "Choose editor" = "เลือกตัวแก้ไข"
-# navigator/widgets/manager/manager/opening.py:74
+# navigator/widgets/manager/manager/opening.py:76
 "Reading file attributes" = "กำลังอ่านแอตทริบิวต์ไฟล์"
-# navigator/widgets/manager/manager/opening.py:349, navigator/widgets/manager/manager/opening.py:279, navigator/widgets/manager/manager/opening.py:297 ...
+# navigator/widgets/manager/manager/opening.py:370, navigator/widgets/manager/manager/opening.py:300, navigator/widgets/manager/manager/opening.py:318 ...
 "Cannot view file" = "ดูไฟล์ไม่ได้"
-# navigator/widgets/manager/manager/opening.py:298, navigator/widgets/manager/manager/opening.py:273, navigator/widgets/manager/manager/opening.py:312
+# navigator/widgets/manager/manager/opening.py:319, navigator/widgets/manager/manager/opening.py:294, navigator/widgets/manager/manager/opening.py:333
 "{name}: not a dBase or SQLite file" = "{name}: ไม่ใช่ไฟล์ dBase หรือ SQLite"
 # navigator/widgets/manager/manager/panel_options.py:97
 "Branch: {path}" = "กิ่ง: {path}"
-# navigator/widgets/manager/manager/renaming.py:248
+# navigator/widgets/manager/manager/renaming.py:269, navigator/widgets/manager/manager/renaming.py:240, navigator/widgets/manager/manager/renaming.py:104
 "Rename" = "เปลี่ยนชื่อ"
-# navigator/widgets/manager/manager/renaming.py:100
+# navigator/widgets/manager/manager/renaming.py:112
 "a name cannot hold a /" = "ชื่อมี / ไม่ได้"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "ลากเพื่อปรับขนาดพาเนล"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "ตัวจัดการไฟล์ {left},{right}"
-# navigator/widgets/manager/manager/undo_trash.py:300
+# navigator/widgets/manager/manager/undo_trash.py:348
 "Do you wish to empty the Trash?\n{n} item will be erased for good." = ["ต้องการล้างถังขยะหรือไม่\n{n} รายการจะถูกลบอย่างถาวร"]
-# navigator/widgets/manager/manager/undo_trash.py:133
+# navigator/widgets/manager/manager/undo_trash.py:161
 "{n} entry changed since the copy, kept:" = ["{n} รายการเปลี่ยนไปตั้งแต่คัดลอก จึงเก็บไว้:"]
-# navigator/widgets/manager/manager/undo_trash.py:217
+# navigator/widgets/manager/manager/undo_trash.py:250
 "{name} is not empty any more" = "{name} ไม่ว่างแล้ว"
-# navigator/widgets/manager/manager/undo_trash.py:219
+# navigator/widgets/manager/manager/undo_trash.py:252
 "Cannot remove directory {name}: {error}" = "ลบไดเรกทอรี {name} ไม่ได้: {error}"
-# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:651
+# navigator/widgets/manager/manager/undo_trash.py:346, navigator/widgets/manager/manager/undo_trash.py:350, navigator/widgets/shell/commands.py:651
 "Empty Trash" = "ล้างถังขยะ"
-# navigator/widgets/manager/manager/undo_trash.py:298
+# navigator/widgets/manager/manager/undo_trash.py:346
 "The Trash is empty" = "ถังขยะว่าง"
 # navigator/widgets/manager/panel/drag.py:80
 "{n} selected file" = ["{n} ไฟล์ที่เลือก"]
@@ -5201,7 +5231,7 @@ flag = "TH"
 "No files selected" = "ไม่ได้เลือกไฟล์"
 # navigator/widgets/manager/panel/info_lines.py:59
 "~{n:,}({packed:,})~ byte" = ["~{n:,}({packed:,})~ ไบต์"]
-# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1173
+# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1211
 "~{n:,}~ free byte on ~{mount}" = ["~{n:,}~ ไบต์ว่างบน ~{mount}"]
 # navigator/widgets/manager/panel/info_lines.py:137
 "~Packed:~ {packed} ~Ratio:~ {ratio}" = "~บีบอัด:~ {packed} ~อัตราส่วน:~ {ratio}"
@@ -5211,37 +5241,37 @@ flag = "TH"
 "an unknown place" = "ที่ที่ไม่ทราบ"
 # navigator/widgets/manager/panel/info_lines.py:157, navigator/widgets/manager/panel/info_lines.py:226
 "From {path}, deleted {when}" = "จาก {path} ลบเมื่อ {when}"
-# navigator/widgets/manager/panel/modes.py:213
+# navigator/widgets/manager/panel/modes.py:214
 "A read-only file system: nothing here can be changed" = "ระบบไฟล์อ่านอย่างเดียว: เปลี่ยนอะไรที่นี่ไม่ได้"
-# navigator/widgets/manager/panel/modes.py:284
-"The file's name" = "ชื่อไฟล์"
-# navigator/widgets/manager/panel/modes.py:285
-"The file's size" = "ขนาดไฟล์"
-# navigator/widgets/manager/panel/modes.py:286
-"The size packed in the archive" = "ขนาดที่บีบอัดในไฟล์บีบอัด"
-# navigator/widgets/manager/panel/modes.py:287
-"The packed size as a percentage of the original" = "ขนาดที่บีบอัดเป็นร้อยละของขนาดเดิม"
 # navigator/widgets/manager/panel/modes.py:288
-"Permissions: the owner's, the group's and others'" = "สิทธิ์: ของเจ้าของ ของกลุ่ม และของผู้อื่น"
+"The file's name" = "ชื่อไฟล์"
 # navigator/widgets/manager/panel/modes.py:289
-"How many names the file has: its hard links" = "ไฟล์มีกี่ชื่อ: ฮาร์ดลิงก์ของมัน"
+"The file's size" = "ขนาดไฟล์"
 # navigator/widgets/manager/panel/modes.py:290
-"The owner and group" = "เจ้าของและกลุ่ม"
+"The size packed in the archive" = "ขนาดที่บีบอัดในไฟล์บีบอัด"
 # navigator/widgets/manager/panel/modes.py:291
+"The packed size as a percentage of the original" = "ขนาดที่บีบอัดเป็นร้อยละของขนาดเดิม"
+# navigator/widgets/manager/panel/modes.py:292
+"Permissions: the owner's, the group's and others'" = "สิทธิ์: ของเจ้าของ ของกลุ่ม และของผู้อื่น"
+# navigator/widgets/manager/panel/modes.py:293
+"How many names the file has: its hard links" = "ไฟล์มีกี่ชื่อ: ฮาร์ดลิงก์ของมัน"
+# navigator/widgets/manager/panel/modes.py:294
+"The owner and group" = "เจ้าของและกลุ่ม"
+# navigator/widgets/manager/panel/modes.py:295
 "When the file was last modified" = "เวลาที่ไฟล์ถูกแก้ไขล่าสุด"
-# navigator/widgets/manager/panel/modes.py:216
+# navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "ไดเรกทอรีนี้เก็บลำดับ มุมมอง และรูปแบบไฟล์ของตัวเอง"
-# navigator/widgets/manager/panel/modes.py:233
+# navigator/widgets/manager/panel/modes.py:234
 "{n} commit ahead of its upstream" = ["นำหน้า upstream {n} commit"]
-# navigator/widgets/manager/panel/modes.py:235
+# navigator/widgets/manager/panel/modes.py:236
 "{n} commit behind its upstream" = ["ตามหลัง upstream {n} commit"]
-# navigator/widgets/manager/panel/modes.py:174
+# navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "คลิกเพื่อเรียงตาม {order}"
-# navigator/widgets/manager/panel/modes.py:218
+# navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "แสดงด้วยการตั้งค่าที่จำไว้สำหรับ {path} และข้างใต้"
-# navigator/widgets/manager/panel/modes.py:229
+# navigator/widgets/manager/panel/modes.py:230
 "Git work tree, HEAD detached at {commit}" = "work tree ของ git, HEAD แยกที่ {commit}"
-# navigator/widgets/manager/panel/modes.py:231
+# navigator/widgets/manager/panel/modes.py:232
 "Git work tree, on {branch}" = "work tree ของ git บน {branch}"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "วางจากคลิปบอร์ด(~B~)"
@@ -5289,21 +5319,21 @@ flag = "TH"
 "View mode: simple, detailed or list" = "โหมดมุมมอง: แบบง่าย ละเอียด หรือรายการ"
 # navigator/widgets/manager/panel/option_items.py:57
 "Sort order" = "ลำดับ"
-# navigator/widgets/manager/panel/painting.py:192
+# navigator/widgets/manager/panel/painting.py:215
 "R/O" = "R/O"
-# navigator/widgets/manager/panel/painting.py:466
+# navigator/widgets/manager/panel/painting.py:503
 "Reading directory..." = "กำลังอ่านไดเรกทอรี..."
-# navigator/widgets/manager/panel/painting.py:497, navigator/lib/drives/base.py
+# navigator/widgets/manager/panel/painting.py:537, navigator/lib/drives/base.py
 "Packed" = "บีบอัด"
-# navigator/widgets/manager/panel/painting.py:498
+# navigator/widgets/manager/panel/painting.py:538
 "%" = "%"
-# navigator/widgets/manager/panel/panel.py:1154
+# navigator/widgets/manager/panel/panel.py:1192
 "Clipboard: ~{n}~ file to move" = ["คลิปบอร์ด: ~{n}~ ไฟล์ที่จะย้าย"]
-# navigator/widgets/manager/panel/panel.py:1156
+# navigator/widgets/manager/panel/panel.py:1194
 "Clipboard: ~{n}~ file to copy" = ["คลิปบอร์ด: ~{n}~ ไฟล์ที่จะคัดลอก"]
-# navigator/widgets/manager/panel/panel.py:1164
+# navigator/widgets/manager/panel/panel.py:1202
 "Total: ~{n:,}~ file with {total}" = ["รวม: ~{n:,}~ ไฟล์ {total}"]
-# navigator/widgets/manager/panel/panel.py:1175
+# navigator/widgets/manager/panel/panel.py:1213
 "~{size}~ free on ~{mount}" = "~{size}~ ว่างบน ~{mount}"
 # navigator/widgets/manager/panel/quick_search.py:106
 "Search:" = "ค้นหา:"
@@ -5441,6 +5471,38 @@ flag = "TH"
 "Cannot make {path}: {error}" = "สร้าง {path} ไม่ได้: {error}"
 # navigator/widgets/setup/key_bindings_dialog/key_bindings_dialog.py:160
 "{key} is the global key for {command}, which is\nlooked at first. Bind it here anyway?" = "{key} เป็นปุ่มส่วนกลางของ {command} ซึ่ง\nถูกตรวจก่อน ผูกที่นี่ต่อหรือไม่"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:59, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:75
+"No plugins" = "ไม่มีปลั๊กอิน"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:76
+"No release of it is for this Navigator, Python or machine." = "ไม่มีรุ่นที่ใช้ได้กับ Navigator, Python หรือเครื่องนี้"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:52
+"(installed: {version})" = "(ติดตั้งแล้ว: {version})"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:34
+"Removed after a restart" = "ลบหลังเริ่มใหม่"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:36
+"Off after a restart" = "ปิดหลังเริ่มใหม่"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:38
+"On after a restart" = "เปิดหลังเริ่มใหม่"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:46
+"Not for this Navigator" = "ไม่รองรับ Navigator นี้"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:169
+"{source} comes from no plugin index, and a plugin runs with your rights. Install it?" = "{source} ไม่ได้มาจากดัชนีปลั๊กอินใด และปลั๊กอินจะทำงานด้วยสิทธิ์ของคุณ ติดตั้งหรือไม่"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:77
+"Changes take effect when Navigator restarts." = "การเปลี่ยนแปลงจะมีผลเมื่อ Navigator เริ่มใหม่"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:40
+"{version} after a restart" = "{version} หลังเริ่มใหม่"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:183
+"Reading the plugin index" = "กำลังอ่านดัชนีปลั๊กอิน"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:162, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:170
+"Install plugin" = "ติดตั้งปลั๊กอิน"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:163
+"~W~heel, zip or https:// address" = "ไฟล์ wheel, zip หรือที่อยู่ https://(~W~)"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:198
+"Installing {name}" = "กำลังติดตั้ง {name}"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:149
+"Also remove its settings, tables and files?" = "ลบการตั้งค่า ตาราง และไฟล์ของปลั๊กอินด้วยหรือไม่"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:145
+"Remove {name}?" = "ลบ {name} หรือไม่"
 # navigator/widgets/setup/savers_page/savers_page.py:33
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "โปรแกรมพักหน้าจอที่ผลัดกันเมื่อหน้าจอพัก เอาออก จะนำตัวที่เคอร์เซอร์ออก"
 # navigator/widgets/setup/savers_page/savers_page.py:34
@@ -5497,7 +5559,7 @@ flag = "TH"
 "Open project" = "เปิดโปรเจกต์"
 # navigator/widgets/shell/commands.py:168
 "Open recent project" = "เปิดโปรเจกต์ล่าสุด"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:477, navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
 "Projects" = "โปรเจกต์"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "เมานต์"
@@ -5549,65 +5611,65 @@ flag = "TH"
 "Screen Rest" = "พักหน้าจอ"
 # navigator/widgets/shell/commands.py:784
 "System Setup" = "ตั้งค่าระบบ"
-# navigator/widgets/shell/commands.py:825
+# navigator/widgets/shell/commands.py:833
 "File Manager Setup" = "ตั้งค่าตัวจัดการไฟล์"
-# navigator/widgets/shell/commands.py:831
+# navigator/widgets/shell/commands.py:839
 "Information Panel" = "พาเนลข้อมูล"
-# navigator/widgets/shell/commands.py:837
+# navigator/widgets/shell/commands.py:845
 "Column Defaults" = "ค่าเริ่มต้นคอลัมน์"
-# navigator/widgets/shell/commands.py:843
+# navigator/widgets/shell/commands.py:851
 "Highlight Groups" = "กลุ่มการเน้น"
-# navigator/widgets/shell/commands.py:849
+# navigator/widgets/shell/commands.py:857
 "Quick Run File" = "ไฟล์ Quick Run"
-# navigator/widgets/shell/commands.py:855
+# navigator/widgets/shell/commands.py:863
 "Extension File" = "ไฟล์นามสกุล"
-# navigator/widgets/shell/commands.py:861
-"Highlight File" = "ไฟล์การเน้น"
 # navigator/widgets/shell/commands.py:869
-"Language Servers File" = "ไฟล์เซิร์ฟเวอร์ภาษา"
+"Highlight File" = "ไฟล์การเน้น"
 # navigator/widgets/shell/commands.py:877
+"Language Servers File" = "ไฟล์เซิร์ฟเวอร์ภาษา"
+# navigator/widgets/shell/commands.py:885
 "Macro File" = "ไฟล์มาโคร"
-# navigator/widgets/shell/commands.py:883
+# navigator/widgets/shell/commands.py:891
 "Viewers" = "ตัวดู"
-# navigator/widgets/shell/commands.py:889
+# navigator/widgets/shell/commands.py:897
 "Editors" = "ตัวแก้ไข"
-# navigator/widgets/shell/commands.py:907
+# navigator/widgets/shell/commands.py:915
 "Panel Defaults" = "ค่าเริ่มต้นพาเนล"
-# navigator/widgets/shell/commands.py:917
+# navigator/widgets/shell/commands.py:925
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:929
-"Term" = "เทอม"
 # navigator/widgets/shell/commands.py:937
+"Term" = "เทอม"
+# navigator/widgets/shell/commands.py:945
 "Docker shell" = "Docker shell"
-# navigator/widgets/shell/commands.py:944
-"Podman shell" = "Podman shell"
 # navigator/widgets/shell/commands.py:952
+"Podman shell" = "Podman shell"
+# navigator/widgets/shell/commands.py:960
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:961
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:968
-"Podman" = "Podman"
-# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
-"Android" = "Android"
 # navigator/widgets/shell/commands.py:987
+"Docker" = "Docker"
+# navigator/widgets/shell/commands.py:994
+"Podman" = "Podman"
+# navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
+"Android" = "Android"
+# navigator/widgets/shell/commands.py:1013
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:996
+# navigator/widgets/shell/commands.py:1022
 "Discon" = "ตัดเชื่อม"
-# navigator/widgets/shell/commands.py:1005
+# navigator/widgets/shell/commands.py:1031
 "Unroot" = "เลิก root"
-# navigator/widgets/shell/commands.py:1014
+# navigator/widgets/shell/commands.py:1040
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1029
+# navigator/widgets/shell/commands.py:1055
 "Comms" = "สื่อสาร"
-# navigator/widgets/shell/commands.py:1037
+# navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1046
+# navigator/widgets/shell/commands.py:1072
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1058
+# navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1066
+# navigator/widgets/shell/commands.py:1092
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1077
+# navigator/widgets/shell/commands.py:1103
 "Backgr" = "เบื้องหลัง"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "เชลล์ root: คำสั่งรันในฐานะ root จนกว่าจะปิดสิทธิ์ root"
@@ -5695,7 +5757,7 @@ flag = "TH"
 "It closes after {n} idle minute" = ["ปิดหลังว่าง {n} นาที"]
 # navigator/widgets/shell/root_mark.py:60
 "Click, or {menu}, to close it now" = "คลิก หรือ {menu} เพื่อปิดตอนนี้"
-# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:544
+# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "ปิดสิทธิ์ root(~R~)"
 # navigator/widgets/shell/service_list/service_list.py:46
 "Unit" = "Unit"
@@ -5775,111 +5837,109 @@ flag = "TH"
 "Not a palette:\n{error}" = "ไม่ใช่ชุดสี:\n{error}"
 # navigator/widgets/shell/shell/console_keys.py:75
 "Use arrows to move area\nUse Shift-Arrows to change area size\n\nAfter selecting press Enter to place\narea image into the clipboard" = "ใช้ลูกศรเพื่อย้ายพื้นที่\nใช้ Shift-ลูกศรเพื่อเปลี่ยนขนาดพื้นที่\n\nเลือกแล้วกด Enter เพื่อวาง\nภาพของพื้นที่ลงคลิปบอร์ด"
-# navigator/widgets/shell/shell/links.py:471, navigator/widgets/shell/shell/links.py:464
+# navigator/widgets/shell/shell/links.py:485, navigator/widgets/shell/shell/links.py:478
 "Disconnect" = "ตัดการเชื่อมต่อ"
-# navigator/widgets/shell/shell/links.py:545
+# navigator/widgets/shell/shell/links.py:559
 "End root access now; the console goes back to your own shell" = "จบสิทธิ์ root ตอนนี้ คอนโซลกลับไปเชลล์ของคุณ"
-# navigator/widgets/shell/shell/links.py:227, navigator/widgets/shell/shell/links.py:509
-"{protocol} link" = "ลิงก์ {protocol}"
-# navigator/widgets/shell/shell/links.py:462
+# navigator/widgets/shell/shell/links.py:476
 "Close the {protocol} connection to {host}?" = "ปิดการเชื่อมต่อ {protocol} ไปยัง {host} หรือไม่"
-# navigator/widgets/shell/shell/links.py:504
+# navigator/widgets/shell/shell/links.py:518
 "Remote drive {name} is not accessible: {reason}" = "เข้าถึงไดรฟ์ระยะไกล {name} ไม่ได้: {reason}"
-# navigator/widgets/shell/shell/links.py:260
+# navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "ไม่ได้บันทึกรหัสผ่านใน keyring: {reason}"
-# navigator/widgets/shell/shell/links.py:281
+# navigator/widgets/shell/shell/links.py:295
 "Wrong password for rclone's configuration. Try again:" = "รหัสผ่านการกำหนดค่าของ rclone ผิด ลองอีกครั้ง:"
-# navigator/widgets/shell/shell/links.py:282
+# navigator/widgets/shell/shell/links.py:296
 "Password for rclone's configuration:" = "รหัสผ่านการกำหนดค่าของ rclone:"
-# navigator/widgets/shell/shell/links.py:293
+# navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "วลีรหัสผ่านของ {key} ผิด ลองอีกครั้ง:"
-# navigator/widgets/shell/shell/links.py:294
+# navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "วลีรหัสผ่านของ {key}:"
-# navigator/widgets/shell/shell/links.py:276
+# navigator/widgets/shell/shell/links.py:290
 "Wrong secret key for {who}. Try again:" = "คีย์ลับของ {who} ผิด ลองอีกครั้ง:"
-# navigator/widgets/shell/shell/links.py:277
+# navigator/widgets/shell/shell/links.py:291
 "Secret key for {who}:" = "คีย์ลับของ {who}:"
-# navigator/widgets/shell/shell/links.py:252
+# navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "กำลังเชื่อมต่อ {host} ผ่าน {protocol}"
-# navigator/widgets/shell/shell/links.py:284
+# navigator/widgets/shell/shell/links.py:298
 "Wrong {protocol} password for {who}. Try again:" = "รหัสผ่าน {protocol} ของ {who} ผิด ลองอีกครั้ง:"
-# navigator/widgets/shell/shell/links.py:285
+# navigator/widgets/shell/shell/links.py:299
 "{protocol} password for {who}:" = "รหัสผ่าน {protocol} ของ {who}:"
-# navigator/widgets/shell/shell/links.py:577
+# navigator/widgets/shell/shell/links.py:591
 "The console could not be made root's: {reason}" = "ทำให้คอนโซลเป็นของ root ไม่ได้: {reason}"
 # navigator/widgets/shell/shell/running.py:237
 "Elapsed time: {time}" = "เวลาที่ผ่านไป: {time}"
 # navigator/widgets/shell/shell/running.py:197
 "No file manager is open to panelize into" = "ไม่มีตัวจัดการไฟล์ที่เปิดอยู่ให้ลงพาเนล"
-# navigator/widgets/shell/shell/shell.py:309
+# navigator/widgets/shell/shell/shell.py:319
 "Interface Setup hides the command line" = "ตั้งค่าส่วนติดต่อซ่อนบรรทัดคำสั่งไว้"
-# navigator/widgets/shell/shell/shell.py:310
+# navigator/widgets/shell/shell/shell.py:320
 "No file panels are open" = "ไม่มีพาเนลไฟล์ที่เปิดอยู่"
-# navigator/widgets/shell/shell/shell.py:348
+# navigator/widgets/shell/shell/shell.py:358
 "No connection is open" = "ไม่มีการเชื่อมต่อที่เปิดอยู่"
-# navigator/widgets/shell/shell/shell.py:363
+# navigator/widgets/shell/shell/shell.py:381
 "No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "ไม่มีทางไป root: สิทธิ์ root ในตั้งค่าระบบเป็น ไม่เสนอเลย หรือไม่มี sudo หรือ pkexec"
-# navigator/widgets/shell/shell/shell.py:413
+# navigator/widgets/shell/shell/shell.py:431
 "A command is still running" = "คำสั่งยังทำงานอยู่"
-# navigator/widgets/shell/shell/shell.py:308
+# navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "เฉพาะตัวแก้ไขที่มีมุมมอง"
-# navigator/widgets/shell/shell/shell.py:314
+# navigator/widgets/shell/shell/shell.py:324
 "There is no /proc to read processes from" = "ไม่มี /proc สำหรับอ่านโปรเซส"
-# navigator/widgets/shell/shell/shell.py:322
+# navigator/widgets/shell/shell/shell.py:332
 "There is no /proc/stat to read the processors from" = "ไม่มี /proc/stat สำหรับอ่านโปรเซสเซอร์"
-# navigator/widgets/shell/shell/shell.py:357
+# navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "ไม่มีสิทธิ์ root ที่เปิดอยู่"
-# navigator/widgets/shell/shell/shell.py:362
+# navigator/widgets/shell/shell/shell.py:380
 "Navigator runs as root already" = "Navigator ทำงานในฐานะ root อยู่แล้ว"
-# navigator/widgets/shell/shell/shell.py:367
+# navigator/widgets/shell/shell/shell.py:385
 "Nothing is running in the background" = "ไม่มีอะไรทำงานเบื้องหลัง"
-# navigator/widgets/shell/shell/shell.py:387
+# navigator/widgets/shell/shell/shell.py:405
 "Only in a file panel or the console" = "ในพาเนลไฟล์หรือคอนโซลเท่านั้น"
-# navigator/widgets/shell/shell/shell.py:395
+# navigator/widgets/shell/shell/shell.py:413
 "File Manager Setup's Space toggles is off" = "SPACE สลับการเลือกในตั้งค่าตัวจัดการไฟล์ปิดอยู่"
-# navigator/widgets/shell/shell/shell.py:408
+# navigator/widgets/shell/shell/shell.py:426
 "The command line is empty" = "บรรทัดคำสั่งว่าง"
-# navigator/widgets/shell/shell/shell.py:412
+# navigator/widgets/shell/shell/shell.py:430
 "File Manager Setup's Use arrows is off" = "ใช้ปุ่ม ←/→ ในตั้งค่าตัวจัดการไฟล์ปิดอยู่"
-# navigator/widgets/shell/shell/shell.py:354
+# navigator/widgets/shell/shell/shell.py:372
 "The {command} command is not installed" = "ไม่ได้ติดตั้งคำสั่ง {command}"
-# navigator/widgets/shell/shell/shell.py:419
+# navigator/widgets/shell/shell/shell.py:437
 "The shell cannot complete" = "เชลล์เติมคำให้ไม่ได้"
-# navigator/widgets/shell/shell/shell.py:197
+# navigator/widgets/shell/shell/shell.py:199
 "No desktop has been saved" = "ยังไม่ได้บันทึกเดสก์ท็อป"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "User menu (global)" = "เมนูผู้ใช้ (ส่วนกลาง)"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "Local menu" = "เมนูเฉพาะที่"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "User menu (local)" = "เมนูผู้ใช้ (เฉพาะที่)"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "Global menu" = "เมนูส่วนกลาง"
 # navigator/widgets/shell/shell/user_menu.py:111
 "Cannot edit {path}: {error}" = "แก้ไข {path} ไม่ได้: {error}"
 # navigator/widgets/shell/shell/user_menu.py:138
 "File {name} not found" = "ไม่พบไฟล์ {name}"
-# navigator/widgets/shell/shell/user_menu.py:293
+# navigator/widgets/shell/shell/user_menu.py:295
 "Cannot write the menu's script: {error}" = "เขียนสคริปต์ของเมนูไม่ได้: {error}"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File View History" = "ประวัติการดูไฟล์"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File Edit History" = "ประวัติการแก้ไขไฟล์"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track viewing history" = "ติดตามประวัติการดู"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "ติดตามประวัติการแก้ไข"
-# navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/shell/utilities.py:502
 "No project has been opened yet" = "ยังไม่เคยเปิดโปรเจกต์ใด"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "View file" = "ดูไฟล์"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "Edit file" = "แก้ไขไฟล์"
-# navigator/widgets/shell/shell/utilities.py:415
+# navigator/widgets/shell/shell/utilities.py:443
 "Set the interface option\n\"{option}\" ON first" = "เปิดตัวเลือกส่วนติดต่อ\n\"{option}\" ก่อน"
-# navigator/widgets/shell/shell/utilities.py:282
+# navigator/widgets/shell/shell/utilities.py:308
 "Cannot save the key bindings: {error}" = "บันทึกปุ่มลัดไม่ได้: {error}"
-# navigator/widgets/shell/shell/utilities.py:387
+# navigator/widgets/shell/shell/utilities.py:415
 "Cannot save the settings: {error}" = "บันทึกการตั้งค่าไม่ได้: {error}"
 # navigator/widgets/shell/terminal_window/terminal_window.py:30
 "exit status {status}" = "สถานะออก {status}"
@@ -6137,21 +6197,21 @@ flag = "TH"
 "{shown} of {lines} lines" = "{shown} จาก {lines} บรรทัด"
 # navigator/widgets/viewer/file_viewer/file_viewer.py:239
 "Lines: {pattern}" = "บรรทัด: {pattern}"
-# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:438
 "No lines match" = "ไม่มีบรรทัดที่ตรง"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"Markdown" = "Markdown"
-# navigator/widgets/viewer/file_viewer/markup_view.py:98
+# navigator/widgets/viewer/file_viewer/markup_view.py:100
 "Not a markup file, or too big to render" = "ไม่ใช่ไฟล์มาร์กอัป หรือใหญ่เกินจะเรนเดอร์"
-# navigator/widgets/viewer/file_viewer/markup_view.py:66, navigator/widgets/viewer/file_viewer/markup_view.py:228, navigator/lib/drives/base.py
+# navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "รูปภาพ"
-# navigator/widgets/viewer/file_viewer/markup_view.py:72
+# navigator/widgets/viewer/file_viewer/markup_view.py:73
 "reST" = "reST"
-# navigator/widgets/viewer/file_viewer/markup_view.py:94
-"This terminal draws no pictures" = "เทอร์มินัลนี้วาดรูปภาพไม่ได้"
+# navigator/widgets/viewer/file_viewer/markup_view.py:75
+"Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
+"This terminal draws no pictures" = "เทอร์มินัลนี้วาดรูปภาพไม่ได้"
+# navigator/widgets/viewer/file_viewer/markup_view.py:98
 "Too big to show as a picture" = "ใหญ่เกินจะแสดงเป็นรูปภาพ"
-# navigator/widgets/viewer/file_viewer/markup_view.py:227
+# navigator/widgets/viewer/file_viewer/markup_view.py:229
 "{format} {width}×{height}" = "{format} {width}×{height}"
 # navigator/widgets/viewer/file_viewer/painting.py:311, navigator/widgets/viewer/file_viewer/painting.py:300
 "Reading..." = "กำลังอ่าน..."
@@ -6161,33 +6221,33 @@ flag = "TH"
 "Byte {hex}, decimal {decimal}, octal {octal}, binary {binary}" = "ไบต์ {hex} ฐานสิบ {decimal} ฐานแปด {octal} ฐานสอง {binary}"
 # navigator/widgets/viewer/file_viewer/painting.py:278
 "Character {char}" = "อักขระ {char}"
-# navigator/widgets/viewer/file_window/file_window.py:598, navigator/widgets/viewer/viewer_host.py:296
+# navigator/widgets/viewer/file_window/file_window.py:606, navigator/widgets/viewer/viewer_host.py:305
 "Only in the text view" = "ในมุมมองข้อความเท่านั้น"
-# navigator/widgets/viewer/file_window/file_window.py:326
+# navigator/widgets/viewer/file_window/file_window.py:334
 "This file has no size to follow" = "ไฟล์นี้ไม่มีขนาดให้ติดตาม"
-# navigator/widgets/viewer/file_window/file_window.py:328
+# navigator/widgets/viewer/file_window/file_window.py:336
 "Not for a copy fetched from elsewhere" = "ไม่ใช่สำหรับสำเนาที่ดึงมาจากที่อื่น"
-# navigator/widgets/viewer/file_window/file_window.py:330
+# navigator/widgets/viewer/file_window/file_window.py:338
 "Not while bytes typed over are not stored" = "ไม่ได้ขณะที่ไบต์ที่พิมพ์ทับยังไม่ได้เก็บ"
-# navigator/widgets/viewer/file_window/file_window.py:332, navigator/widgets/viewer/file_window/file_window.py:622, navigator/widgets/viewer/file_window/file_window.py:617 ...
+# navigator/widgets/viewer/file_window/file_window.py:340, navigator/widgets/viewer/file_window/file_window.py:630, navigator/widgets/viewer/file_window/file_window.py:625 ...
 "Not while the markup is rendered" = "ไม่ได้ขณะที่มาร์กอัปกำลังเรนเดอร์"
-# navigator/widgets/viewer/file_window/file_window.py:600, navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/viewer_host.py:300
+# navigator/widgets/viewer/file_window/file_window.py:608, navigator/widgets/viewer/file_window/file_window.py:628, navigator/widgets/viewer/viewer_host.py:309
 "Not while lines are filtered" = "ไม่ได้ขณะที่กรองบรรทัดอยู่"
 # navigator/widgets/viewer/file_window/file_window.py:85
 "View - {path}" = "ดู - {path}"
-# navigator/widgets/viewer/file_window/file_window.py:595
+# navigator/widgets/viewer/file_window/file_window.py:603
 "Nothing has been typed over in hex" = "ยังไม่ได้พิมพ์ทับในฐานสิบหก"
-# navigator/widgets/viewer/file_window/file_window.py:611
+# navigator/widgets/viewer/file_window/file_window.py:619
 "Not for a file read across a network" = "ไม่ใช่สำหรับไฟล์ที่อ่านผ่านเครือข่าย"
-# navigator/widgets/viewer/file_window/file_window.py:612, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
+# navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
 "Nothing is open" = "ไม่มีอะไรเปิดอยู่"
 # navigator/widgets/viewer/file_window/file_window.py:229
 "Information was modified. Save changes?" = "ข้อมูลถูกแก้ไข บันทึกการเปลี่ยนแปลงหรือไม่"
-# navigator/widgets/viewer/file_window/file_window.py:267, navigator/widgets/viewer/file_window/file_window.py:279
+# navigator/widgets/viewer/file_window/file_window.py:274, navigator/widgets/viewer/file_window/file_window.py:286
 "Could not write to file {path}: {error}" = "เขียนลงไฟล์ {path} ไม่ได้: {error}"
-# navigator/widgets/viewer/file_window/file_window.py:508
+# navigator/widgets/viewer/file_window/file_window.py:516
 "Not a tree" = "ไม่ใช่ต้นไม้"
-# navigator/widgets/viewer/file_window/file_window.py:274
+# navigator/widgets/viewer/file_window/file_window.py:281
 "{path} has changed since it was opened. Nothing was written." = "{path} เปลี่ยนไปตั้งแต่เปิด ไม่ได้เขียนอะไร"
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.py:41
 "Not a regular expression: {error}" = "ไม่ใช่นิพจน์ปกติ: {error}"
@@ -6199,7 +6259,7 @@ flag = "TH"
 "Nothing is under the cursor" = "ไม่มีอะไรใต้เคอร์เซอร์"
 # navigator/widgets/viewer/struct_window/struct_window.py:56
 "{format} View - {path}" = "มุมมอง {format} - {path}"
-# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:306
+# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:315
 "Nothing has been searched for yet" = "ยังไม่ได้ค้นหาอะไร"
 # navigator/widgets/viewer/struct_window/struct_window.py:210
 "Line {line}, column {column}: {message}" = "บรรทัด {line} คอลัมน์ {column}: {message}"
@@ -6207,7 +6267,7 @@ flag = "TH"
 "Too many nodes to open at once: open the branches one by one" = "โหนดมากเกินจะเปิดพร้อมกัน: เปิดกิ่งทีละกิ่ง"
 # navigator/widgets/viewer/struct_window/struct_window.py:190
 "Too big to show as a tree: more than {size} MiB" = "ใหญ่เกินจะแสดงเป็นต้นไม้: เกิน {size} MiB"
-# navigator/widgets/viewer/viewer_host.py:298
+# navigator/widgets/viewer/viewer_host.py:307
 "Only in the hex and dump views" = "ในมุมมองฐานสิบหกและ dump เท่านั้น"
 # navigator/widgets/viewer/viewer_host.py:122
 "Save the file translated\nfrom {encoding} to UTF-8?" = "บันทึกไฟล์ที่แปลง\nจาก {encoding} เป็น UTF-8 หรือไม่"

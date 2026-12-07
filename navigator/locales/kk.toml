@@ -59,7 +59,7 @@ flag = "KZ"
 "~U~RI" = "~U~RI"
 # navigator/widgets/drives/link_manager/link_manager.nml:146
 "ssh opt~i~ons" = "~s~sh баптауы"
-# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards..." = "Бағ~ы~ттаулар..."
 # navigator/widgets/drives/link_manager/link_manager.nml:168
 "Copy ~k~ey..." = "~К~ілтті көшіру..."
@@ -131,7 +131,7 @@ flag = "KZ"
 "Save ~a~s..." = "~Б~асқаша сақтау..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "Ба~р~лығын сақтау..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:593
 "New ~v~iew" = "Жаңа ~к~өрініс"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "Бұл мәтінге басқа терезе ашу"
@@ -391,15 +391,15 @@ flag = "KZ"
 "Auto~i~ndent" = "Авто~ш~егініс"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
 "~A~uto wrap" = "~А~вто тасымалдау"
-# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~J~ustify on wrap" = "Тасымал~д~ауда туралау"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
 "Widen a wrapped line to the margin" = "Тасымалданған жолды шетке дейін кеңейту"
-# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~V~ertical blocks" = "Тік блокта~р~"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
 "Mark column blocks instead of line ones" = "Жол орнына баған блоктарын белгілеу"
-# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Opti~m~al fill" = "~О~ңтайлы толтыру"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
 "Write blanks as tabs where they reach a tab stop" = "Таб аялдамасына жеткен бос орындарды таб ретінде жазу"
@@ -413,7 +413,7 @@ flag = "KZ"
 "Show long lines wrapped at the edge, the text unchanged" = "Ұзын жолдарды шетте тасымалданған күйде көрсету, мәтін өзгермейді"
 # navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "Б~ө~лінген алдын ала көру"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
 "Show a Markdown or HTML text rendered beside itself" = "Markdown немесе HTML мәтінін өңделген күйде қасында көрсету"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "Жол ~н~өмірлері"
@@ -477,9 +477,9 @@ flag = "KZ"
 "~L~ine number" = "~Ж~ол нөмірі"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:13
 "Format Margins" = "Шеттерді пішімдеу"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:70
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:72
 "~L~eft margin" = "Сол ~ш~ет"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:82
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:84
 "~R~ight margin" = "О~ң~ шет"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:40
 "~P~aragraph" = "~А~зат жол"
@@ -571,7 +571,7 @@ flag = "KZ"
 "File system flags, such as immutable and append-only" = "Файл жүйесі жалаушалары, мысалы өзгермейтін және тек қосылатын"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:77
 "Mode" = "Режим"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:35 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:43 ...
 "O~w~ner" = "~И~есі"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:100
 "Others" = "Басқалар"
@@ -591,11 +591,11 @@ flag = "KZ"
 "In a directory, only a file's owner may delete or rename it" = "Бумада файлды тек оның иесі жоя немесе атын өзгерте алады"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:125
 "~O~ctal" = "~С~егіздік"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:124
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:135
 "~U~ser" = "И~е~"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:154, navigator/widgets/setup/colors_dialog/colors_dialog.nml:30
 "~G~roup" = "~Т~оп"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:35
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:43
 "~D~ate" = "~К~үні"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:179, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/setup/country_page/country_page.nml:49 ...
 "~T~ime" = "~У~ақыты"
@@ -737,7 +737,7 @@ flag = "KZ"
 "C~R~ (classic Mac)" = "C~R~ (классикалық Mac)"
 # navigator/widgets/file_ops/convert_text_dialog/convert_text_dialog.nml:68
 "Keep file ~t~imes" = "Файл ~у~ақыттарын сақтау"
-# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:421
+# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:452
 "Rename/move" = "Атын өзгерту/жылжыту"
 # navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:69
 "~O~verwrite all existing files" = "Барлық бар файлдарды ~қ~айта жазу"
@@ -767,7 +767,7 @@ flag = "KZ"
 "Delete the originals once copied: a move" = "Көшірілген соң түпнұсқаларды жою: жылжыту"
 # navigator/widgets/file_ops/count_progress/count_progress.nml:15
 "Counting directory length" = "Бума өлшемі есептелуде"
-# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:299 ...
+# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:314 ...
 "Delete" = "Жою"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:28
 "Do you wish to move to the Trash" = "Себетке жылжытқыңыз келе ме"
@@ -777,7 +777,7 @@ flag = "KZ"
 "~R~ecursive delete" = "~Р~екурсивті жою"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:48
 "Delete directories with everything in them" = "Бумаларды ішіндегісімен бірге жою"
-# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/erasing.py:161
+# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Жою"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
 "Encrypt Files" = "Файлдарды шифрлау"
@@ -789,7 +789,7 @@ flag = "KZ"
 "ag~e~" = "ag~e~"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
 "Encrypt ~t~o" = "~К~імге шифрлау"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:669
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
 "~P~assphrase" = "~Қ~ұпия фраза"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
 "~R~ecipients' keys" = "~А~лушылардың кілттері"
@@ -823,7 +823,7 @@ flag = "KZ"
 "Make the archive's directories; off, every file goes straight into the target" = "Мұрағат бумаларын жасау; өшік болса, әр файл тікелей мақсатқа түседі"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:60
 "Check the archive for errors, writing nothing" = "Мұрағатты қателерге тексеру, ештеңе жазбай"
-# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21
+# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21, navigator/widgets/manager/manager/links.py:87
 "Create link" = "Сілтеме жасау"
 # navigator/widgets/file_ops/link_dialog/link_dialog.nml:63, navigator/widgets/manager/advanced_search_dialog/advanced_search_dialog.nml:76
 "S~y~mbolic link" = "~С~имволдық сілтеме"
@@ -839,7 +839,7 @@ flag = "KZ"
 "Point the link at a path relative to it, so the two can be moved together" = "Сілтемені оған қатысты жолға бағыттау, екеуін бірге жылжыту үшін"
 # navigator/widgets/file_ops/link_target_dialog/link_target_dialog.nml:15
 "Edit link target" = "Сілтеме мақсатын түзету"
-# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20
+# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20, navigator/widgets/file_ops/make_directory.py:110
 "Make directory" = "Бума жасау"
 # navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:37
 "~D~irectory name" = "Бума ~а~ты"
@@ -893,7 +893,7 @@ flag = "KZ"
 "Give this answer for every file that is already there" = "Бұрыннан бар әр файлға осы жауапты беру"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "~Қ~айта жазу"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:783, navigator/widgets/manager/manager/encoding.py:554 ...
 "A~p~pend" = "Қ~о~су"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "Қайта ата~у~"
@@ -1053,11 +1053,11 @@ flag = "KZ"
 "~L~abel" = "~Б~елгі"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "Бағандарды баптау"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156 ...
 "Show" = "Көрсет"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "Ө~л~шем"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:34, navigator/widgets/manager/manager/helpers.py:38
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:42, navigator/widgets/manager/manager/helpers.py:38
 "~A~ttributes" = "~А~трибуттар"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38
 "L~i~nks" = "~С~ілтемелер"
@@ -1471,7 +1471,7 @@ flag = "KZ"
 "R~e~verse" = "К~е~рі"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:25
 "~D~isk Drive" = "~Д~иск"
-# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:500
+# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:540
 "Links" = "Сілтемелер"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:69 ...
 "Owner" = "Иесі"
@@ -1607,55 +1607,57 @@ flag = "KZ"
 "Memory for ~N~avigator" = "~N~avigator жады"
 # navigator/widgets/setup/drive_info_page/drive_info_page.nml:33
 "~I~nformation file" = "~А~қпарат файлы"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:34
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:36
 "Editor options" = "Редактор"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~C~reate backup files" = "Сақтық фа~й~лдар жасау"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~B~ackspace unindents" = "~B~ackspace шегіністі азайтады"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Au~t~oBrackets" = "Авто~ж~ақшалар"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~A~uto indent" = "~А~вто шегініс"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "A~u~towrap" = "А~в~то тасымалдау"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~H~ighlight line" = "Жолд~ы~ бөлектеу"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "H~i~ghlight column" = "~Б~ағанды бөлектеу"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~P~ersistent blocks" = "Т~ұ~рақты блоктар"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~O~verwrite blocks" = "Блоктарды ~қ~айта жазу"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Lock ~f~ile" = "~Ф~айлды құлыптау"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Tab ~k~ey inserts tabs" = "Tab ~п~ернесі таб жазады"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Жол нөмірлері"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
+"Language server" = "Тіл сервері"
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Пара~м~етрлер жолағы"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:52
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
 "Viewer options" = "Қарау құралы"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "He~x~ mode" = "He~x~ режимі"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
 "~W~rap lines" = "Жолдарды ~т~асымалдау"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "Optio~n~ strip" = "Парам~е~трлер жолағы"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:94
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:96
 "Para~g~raph" = "А~з~ат жол"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:106
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:108
 "Tab si~z~e" = "Таб ө~л~шемі"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:117
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:119
 "Line ~d~ivisor (editor)" = "Жол ~с~оңы (редактор)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "LF" = "LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR+LF" = "CR+LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR" = "CR"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:138
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:140
 "Fallback ~e~ncoding" = "Қосалқы ~к~одтау"
 # navigator/widgets/setup/fm_defaults_page/fm_defaults_page.nml:78
 "Left panel in new Manager will be..." = "Жаңа басқарушыда сол панель болады..."
@@ -1721,7 +1723,7 @@ flag = "KZ"
 "Conte~x~t menu" = "К~о~нтекст мәзірі"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:106
 "Se~l~ect files" = "Фа~й~лдарды таңдау"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158
+# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:47
 "Off" = "Өшік"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125
 "Marked directories" = "Белгіленген бумалар"
@@ -1823,6 +1825,30 @@ flag = "KZ"
 "~P~review palette" = "Палитраны ~а~лдын ала көру"
 # navigator/widgets/setup/palette_file_dialog/palette_file_dialog.nml:25
 "Paint the palette under the cursor in the box beside the list" = "Курсордағы палитраны тізім жанындағы қорапта салу"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:15
+"Plugin catalogue" = "Плагиндер каталогы"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:26
+"~F~ind" = "~Т~абу"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:66
+"~I~nstall" = "~О~рнату"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:15, navigator/lib/help/pages.py:109, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:118 ...
+"Plugins" = "Плагиндер"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:29
+"~P~lugins" = "~П~лагиндер"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~E~nable" = "~Қ~осу"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~D~isable" = "~Ө~шіру"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:69
+"~R~emove..." = "~Ж~ою..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:78
+"~I~nstall..." = "~О~рнату..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:87
+"Ca~t~alogue..." = "~К~аталог..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:96
+"~S~ettings..." = "~Б~аптаулар..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:105
+"Restart ~n~ow" = "Қа~й~та қосу"
 # navigator/widgets/setup/savers_page/savers_page.nml:30
 "~S~elected savers" = "~Т~аңдалғандар"
 # navigator/widgets/setup/savers_page/savers_page.nml:45
@@ -1843,7 +1869,7 @@ flag = "KZ"
 "1~0~ minutes" = "1~0~ минут"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "Тінтуірмен ~ш~ақыру"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1551, navigator/widgets/shell/commands.py:778
 "Settings" = "Баптаулар"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Ішкі редактор мен қарау құралы, алмасу буфері, уақытша файлдар, ақаулар және root қатынауы"
@@ -1863,13 +1889,13 @@ flag = "KZ"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "F3 қай файлдарды өңделген күйде көрсетеді: бет, сурет, кесте, ағаш немесе дерекқор ретінде"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Файл панельдері қалай жұмыс істейді және көрінеді"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:525
 "What the information panel (Ctrl+L) shows" = "Ақпарат панелі (Ctrl+L) не көрсетеді"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:528
 "How a new file manager's panels start" = "Жаңа файл басқарушысының панельдері қалай басталады"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Панель дискіде, Табу: тізімінде және мұрағатта көрсететін бағандар"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:534
 "Which files the panels show in which colour" = "Панельдер қай файлды қай түспен көрсетеді"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Қашықтағы байланыстар: keep-alive, күту уақыттары, бос сілтемелер және өзгерген файлдар"
@@ -1881,13 +1907,13 @@ flag = "KZ"
 "Startup" = "Іске қосу"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:796
 "Interface" = "Интерфейс"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:810
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:818
 "Confirmations" = "Растаулар"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:88
 "Savers" = "Сақтағыштар"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:664
 "Country" = "Ел"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:816
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:824
 "Editor/Viewer" = "Редактор/Қарау"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:97
 "Viewer types" = "Қарау түрлері"
@@ -2185,7 +2211,7 @@ flag = "KZ"
 "Navigator?" = "Navigator-дан?"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "Бұдан былай сұрамай шығу (Параметрлер > Растаулар)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542 ...
 "~O~pen" = "~А~шу"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "Бағдарлама туралы, экран сақтағышы, SmartPad, Себет және ойын"
@@ -2261,7 +2287,7 @@ flag = "KZ"
 "Pro~j~ects" = "Жобалармен ж~ұ~мыс"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Буманы жоба ретінде ашу: оның ағашы және беттердегі файлдары"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "~Т~ізім..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Бұрын ашылған жобалар, ең жаңасы бірінші"
@@ -2423,7 +2449,7 @@ flag = "KZ"
 "Directory ~s~izes" = "Бума ~ө~лшемдері"
 # navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "Панель бумасы астында орын алатындар, ең үлкені бірінші"
-# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~С~ебет"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "С~е~бетті босату"
@@ -2499,9 +2525,9 @@ flag = "KZ"
 "~D~isconnect" = "А~ж~ырату"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "Байланысты жабу; оның панельдері дискіге қайтады"
-# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:561
 "Elevate ~r~oot access" = "~R~oot қатынауын көтеру"
-# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:562
 "Open root access now: the console's shell and a step refused permission run as root" = "Root қатынауын қазір ашу: консоль shell-і және рұқсат берілмеген қадам root ретінде орындалады"
 # navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "~С~ақталған байланыстар..."
@@ -2556,126 +2582,130 @@ flag = "KZ"
 # navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "Барлық баптау беттері бір қорапта, беттер артында"
 # navigator/widgets/shell/main_menu/main_menu.nml:491
-"~C~onfiguration" = "~К~онфигурация"
+"~P~lugins..." = "Пла~г~индер..."
 # navigator/widgets/shell/main_menu/main_menu.nml:493
-"S~y~stem Setup..." = "~Ж~үйені баптау..."
+"Enable, disable, install and remove plugins" = "Плагиндерді қосу, өшіру, орнату және жою"
 # navigator/widgets/shell/main_menu/main_menu.nml:495
-"~S~tartup..." = "~І~ске қосу..."
+"~C~onfiguration" = "~К~онфигурация"
 # navigator/widgets/shell/main_menu/main_menu.nml:497
-"~I~nterface..." = "И~н~терфейс..."
+"S~y~stem Setup..." = "~Ж~үйені баптау..."
 # navigator/widgets/shell/main_menu/main_menu.nml:499
+"~S~tartup..." = "~І~ске қосу..."
+# navigator/widgets/shell/main_menu/main_menu.nml:501
+"~I~nterface..." = "И~н~терфейс..."
+# navigator/widgets/shell/main_menu/main_menu.nml:503
 "~C~onfirmations..." = "~Р~астаулар..."
-# navigator/widgets/shell/main_menu/main_menu.nml:502
-"Screen sa~v~ers..." = "Экран ~с~ақтағыштары..."
-# navigator/widgets/shell/main_menu/main_menu.nml:504
-"C~o~untry support..." = "~Е~л..."
 # navigator/widgets/shell/main_menu/main_menu.nml:506
-"Comm~u~nications..." = "Б~а~йланыс..."
+"Screen sa~v~ers..." = "Экран ~с~ақтағыштары..."
 # navigator/widgets/shell/main_menu/main_menu.nml:508
-"Settings for remote connections" = "Қашықтағы байланыстар баптаулары"
+"C~o~untry support..." = "~Е~л..."
 # navigator/widgets/shell/main_menu/main_menu.nml:510
+"Comm~u~nications..." = "Б~а~йланыс..."
+# navigator/widgets/shell/main_menu/main_menu.nml:512
+"Settings for remote connections" = "Қашықтағы байланыстар баптаулары"
+# navigator/widgets/shell/main_menu/main_menu.nml:514
 "~E~ditor/Viewer..." = "Ре~д~актор/Қарау..."
-# navigator/widgets/shell/main_menu/main_menu.nml:513
-"~K~ey bindings..." = "~П~ерне тағайындаулары..."
-# navigator/widgets/shell/main_menu/main_menu.nml:515
-"~F~ile Manager" = "~Ф~айл басқарушысы"
 # navigator/widgets/shell/main_menu/main_menu.nml:517
-"~S~etup..." = "~Б~аптау..."
+"~K~ey bindings..." = "~П~ерне тағайындаулары..."
 # navigator/widgets/shell/main_menu/main_menu.nml:519
+"~F~ile Manager" = "~Ф~айл басқарушысы"
+# navigator/widgets/shell/main_menu/main_menu.nml:521
+"~S~etup..." = "~Б~аптау..."
+# navigator/widgets/shell/main_menu/main_menu.nml:523
 "~I~nformation panel..." = "~А~қпарат панелі..."
-# navigator/widgets/shell/main_menu/main_menu.nml:522
+# navigator/widgets/shell/main_menu/main_menu.nml:526
 "New Manager ~d~efaults..." = "Жаңа басқарушы ~ә~депкілері..."
-# navigator/widgets/shell/main_menu/main_menu.nml:525
+# navigator/widgets/shell/main_menu/main_menu.nml:529
 "~C~olumn defaults..." = "Баға~н~ әдепкілері..."
-# navigator/widgets/shell/main_menu/main_menu.nml:527
-"The columns a new panel shows" = "Жаңа панель көрсететін бағандар"
-# navigator/widgets/shell/main_menu/main_menu.nml:528
-"~H~ighlight groups..." = "Бөлектеу ~т~оптары..."
 # navigator/widgets/shell/main_menu/main_menu.nml:531
-"A~r~chives" = "~М~ұрағаттар"
-# navigator/widgets/shell/main_menu/main_menu.nml:533
-"Current archiver..." = "Ағымдағы мұрағаттаушы..."
+"The columns a new panel shows" = "Жаңа панель көрсететін бағандар"
+# navigator/widgets/shell/main_menu/main_menu.nml:532
+"~H~ighlight groups..." = "Бөлектеу ~т~оптары..."
 # navigator/widgets/shell/main_menu/main_menu.nml:535
-"~Q~uick run file edit..." = "~Ж~ылдам іске қосу файлын түзету..."
+"A~r~chives" = "~М~ұрағаттар"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "quickrun.ini түзету: Ctrl+Shift+F1-ден F10-ға дейін іске қосатын пәрмендер"
-# navigator/widgets/shell/main_menu/main_menu.nml:538
-"E~x~tension file edit..." = "Кеңейтімдер файлын ~т~үзету..."
-# navigator/widgets/shell/main_menu/main_menu.nml:540
-"Edit extensions.ini: what Enter runs for each kind of file" = "extensions.ini түзету: Enter әр файл түрі үшін не іске қосады"
+"Current archiver..." = "Ағымдағы мұрағаттаушы..."
+# navigator/widgets/shell/main_menu/main_menu.nml:539
+"~Q~uick run file edit..." = "~Ж~ылдам іске қосу файлын түзету..."
 # navigator/widgets/shell/main_menu/main_menu.nml:541
-"~H~ighlight file edit..." = "Бө~л~ектеу файлын түзету..."
-# navigator/widgets/shell/main_menu/main_menu.nml:543
-"Edit highlight.ini: which syntax colours which file" = "highlight.ini түзету: қай синтаксис қай файлды бояйды"
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "quickrun.ini түзету: Ctrl+Shift+F1-ден F10-ға дейін іске қосатын пәрмендер"
+# navigator/widgets/shell/main_menu/main_menu.nml:542
+"E~x~tension file edit..." = "Кеңейтімдер файлын ~т~үзету..."
 # navigator/widgets/shell/main_menu/main_menu.nml:544
-"Macro file e~d~it..." = "Макро~с~ файлын түзету..."
-# navigator/widgets/shell/main_menu/main_menu.nml:546
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini түзету: редактор макростары, Ctrl+J 0 арқылы ұсынылады"
+"Edit extensions.ini: what Enter runs for each kind of file" = "extensions.ini түзету: Enter әр файл түрі үшін не іске қосады"
+# navigator/widgets/shell/main_menu/main_menu.nml:545
+"~H~ighlight file edit..." = "Бө~л~ектеу файлын түзету..."
+# navigator/widgets/shell/main_menu/main_menu.nml:547
+"Edit highlight.ini: which syntax colours which file" = "highlight.ini түзету: қай синтаксис қай файлды бояйды"
 # navigator/widgets/shell/main_menu/main_menu.nml:548
-"Lang~u~age servers file edit..." = "Т~і~л серверлері файлын түзету..."
+"Macro file e~d~it..." = "Макро~с~ файлын түзету..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini түзету: редактор қай файл үшін қай тіл серверін қолданады"
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"~G~lobal menu definition..." = "Жал~п~ы мәзір анықтамасы..."
-# navigator/widgets/shell/main_menu/main_menu.nml:553
-"Edit the F2 user menu used everywhere" = "Барлық жерде қолданылатын F2 пайдаланушы мәзірін түзету"
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini түзету: редактор макростары, Ctrl+J 0 арқылы ұсынылады"
+# navigator/widgets/shell/main_menu/main_menu.nml:552
+"Lang~u~age servers file edit..." = "Т~і~л серверлері файлын түзету..."
 # navigator/widgets/shell/main_menu/main_menu.nml:554
-"Local ~m~enu definition..." = "Ж~е~ргілікті мәзір анықтамасы..."
-# navigator/widgets/shell/main_menu/main_menu.nml:556
-"Edit this directory's own F2 user menu" = "Осы буманың өз F2 пайдаланушы мәзірін түзету"
+"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini түзету: редактор қай файл үшін қай тіл серверін қолданады"
+# navigator/widgets/shell/main_menu/main_menu.nml:555
+"~G~lobal menu definition..." = "Жал~п~ы мәзір анықтамасы..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
-"~V~iewers..." = "~Қ~арау құралдары..."
-# navigator/widgets/shell/main_menu/main_menu.nml:559
-"Edit viewers.ini: the external viewer for each kind of file" = "viewers.ini түзету: әр файл түрі үшін сыртқы қарау құралы"
+"Edit the F2 user menu used everywhere" = "Барлық жерде қолданылатын F2 пайдаланушы мәзірін түзету"
+# navigator/widgets/shell/main_menu/main_menu.nml:558
+"Local ~m~enu definition..." = "Ж~е~ргілікті мәзір анықтамасы..."
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~E~ditors..." = "~Р~едакторлар..."
-# navigator/widgets/shell/main_menu/main_menu.nml:562
-"Edit editors.ini: the external editor for each kind of file" = "editors.ini түзету: әр файл түрі үшін сыртқы редактор"
+"Edit this directory's own F2 user menu" = "Осы буманың өз F2 пайдаланушы мәзірін түзету"
+# navigator/widgets/shell/main_menu/main_menu.nml:561
+"~V~iewers..." = "~Қ~арау құралдары..."
+# navigator/widgets/shell/main_menu/main_menu.nml:563
+"Edit viewers.ini: the external viewer for each kind of file" = "viewers.ini түзету: әр файл түрі үшін сыртқы қарау құралы"
 # navigator/widgets/shell/main_menu/main_menu.nml:564
-"~S~ave desktop" = "Жұм~ы~с үстелін сақтау"
+"~E~ditors..." = "~Р~едакторлар..."
 # navigator/widgets/shell/main_menu/main_menu.nml:566
+"Edit editors.ini: the external editor for each kind of file" = "editors.ini түзету: әр файл түрі үшін сыртқы редактор"
+# navigator/widgets/shell/main_menu/main_menu.nml:568
+"~S~ave desktop" = "Жұм~ы~с үстелін сақтау"
+# navigator/widgets/shell/main_menu/main_menu.nml:570
 "Keep the open windows, to have them back later" = "Ашық терезелерді сақтау, кейін қайтару үшін"
-# navigator/widgets/shell/main_menu/main_menu.nml:567
-"~L~oad desktop" = "Жұмыс үстелі~н~ жүктеу"
-# navigator/widgets/shell/main_menu/main_menu.nml:569
-"Replace these windows with the ones last saved" = "Бұл терезелерді соңғы сақталғандармен ауыстыру"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"C~o~lors..." = "Т~ү~стер..."
+"~L~oad desktop" = "Жұмыс үстелі~н~ жүктеу"
 # navigator/widgets/shell/main_menu/main_menu.nml:573
-"S~t~ore palette" = "Палитраны с~а~қтау"
+"Replace these windows with the ones last saved" = "Бұл терезелерді соңғы сақталғандармен ауыстыру"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"Save the colours as a theme of your own" = "Түстерді өз тақырыбыңыз ретінде сақтау"
-# navigator/widgets/shell/main_menu/main_menu.nml:576
-"Lo~a~d palette" = "Пал~и~траны жүктеу"
-# navigator/widgets/shell/main_menu/main_menu.nml:578
-"Use colours saved in a file" = "Файлда сақталған түстерді қолдану"
+"C~o~lors..." = "Т~ү~стер..."
+# navigator/widgets/shell/main_menu/main_menu.nml:577
+"S~t~ore palette" = "Палитраны с~а~қтау"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
-"~W~indow" = "~Т~ерезе"
+"Save the colours as a theme of your own" = "Түстерді өз тақырыбыңыз ретінде сақтау"
+# navigator/widgets/shell/main_menu/main_menu.nml:580
+"Lo~a~d palette" = "Пал~и~траны жүктеу"
 # navigator/widgets/shell/main_menu/main_menu.nml:582
-"Arrange, switch between and close windows" = "Терезелерді орналастыру, ауыстыру және жабу"
+"Use colours saved in a file" = "Файлда сақталған түстерді қолдану"
 # navigator/widgets/shell/main_menu/main_menu.nml:583
+"~W~indow" = "~Т~ерезе"
+# navigator/widgets/shell/main_menu/main_menu.nml:586
+"Arrange, switch between and close windows" = "Терезелерді орналастыру, ауыстыру және жабу"
+# navigator/widgets/shell/main_menu/main_menu.nml:587
 "~T~ile" = "~Қ~атар"
-# navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/shell/main_menu/main_menu.nml:589
 "C~a~scade" = "~Б~аспалдақ"
-# navigator/widgets/shell/main_menu/main_menu.nml:591
-"Open another window on this editor's text" = "Бұл редактор мәтініне басқа терезе ашу"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Cl~o~se all" = "Б~а~рлығын жабу"
 # navigator/widgets/shell/main_menu/main_menu.nml:595
+"Open another window on this editor's text" = "Бұл редактор мәтініне басқа терезе ашу"
+# navigator/widgets/shell/main_menu/main_menu.nml:596
+"Cl~o~se all" = "Б~а~рлығын жабу"
+# navigator/widgets/shell/main_menu/main_menu.nml:599
 "~S~ize/Move" = "Ө~л~шем/Жылжыту"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:601
 "Move and size the window with the keyboard" = "Терезені пернетақтамен жылжыту және өлшемін өзгерту"
-# navigator/widgets/shell/main_menu/main_menu.nml:598
-"~Z~oom" = "~Ү~лкейту"
-# navigator/widgets/shell/main_menu/main_menu.nml:600
-"~N~ext" = "К~е~лесі"
 # navigator/widgets/shell/main_menu/main_menu.nml:602
+"~Z~oom" = "~Ү~лкейту"
+# navigator/widgets/shell/main_menu/main_menu.nml:604
+"~N~ext" = "К~е~лесі"
+# navigator/widgets/shell/main_menu/main_menu.nml:606
 "~P~revious" = "Ал~д~ыңғы"
-# navigator/widgets/shell/main_menu/main_menu.nml:609
-"All the windows, to switch to one or close it" = "Барлық терезелер, біреуіне өту немесе жабу үшін"
-# navigator/widgets/shell/main_menu/main_menu.nml:611
-"~B~ackground operation..." = "~Ф~ондық әрекет..."
 # navigator/widgets/shell/main_menu/main_menu.nml:613
+"All the windows, to switch to one or close it" = "Барлық терезелер, біреуіне өту немесе жабу үшін"
+# navigator/widgets/shell/main_menu/main_menu.nml:615
+"~B~ackground operation..." = "~Ф~ондық әрекет..."
+# navigator/widgets/shell/main_menu/main_menu.nml:617
 "Bring back the progress box of a copy or an erase running in the background" = "Фонда жүріп жатқан көшірудің немесе жоюдың барыс қорабын қайтару"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Мәзір параметрлері"
@@ -2993,7 +3023,7 @@ flag = "KZ"
 "Encod~i~ng..." = "К~о~дтау..."
 # navigator/widgets/viewer/file_window/file_window.nml:247
 "The code page the file is read in" = "Файл оқылатын код беті"
-# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:438
 "Filter lines" = "Жолдарды сүзу"
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:21
 "~S~how lines containing" = "~О~сыны қамтитындар"
@@ -3055,27 +3085,27 @@ flag = "KZ"
 "~F~irst row is a header" = "Бірінші ~ж~ол — тақырып"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~x~"
-# navigator/__main__.py:758
+# navigator/__main__.py:826
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Жұмыс үстелінің алмасу буферін оқу мүмкін болмады, сондықтан Navigator өзінің соңғы көшірмесін қойды. Алмасу буферін басқа бағдарламалармен бөлісу үшін xclip немесе xsel (X11), не wl-clipboard (Wayland) орнатыңыз."
-# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:614, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:311
 "A program in the console has the keys" = "Консольдағы бағдарлама пернелерді ұстап тұр"
-# navigator/__main__.py:562
+# navigator/__main__.py:616
 "The console is over the windows: Alt-X is the program's" = "Консоль терезелердің үстінде: Alt-X бағдарламанікі"
-# navigator/__main__.py:674
+# navigator/__main__.py:741
 "{n} operation is running in the background. Stop it and quit?" = ["Фонда {n} әрекет жүріп жатыр. Тоқтатып шығу керек пе?", "Фонда {n} әрекет жүріп жатыр. Тоқтатып шығу керек пе?"]
-# navigator/__main__.py:220
+# navigator/__main__.py:253
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "tmux ішінде Navigator терминалдың оңнан-солға өңдеуін өшіре алмайды. Иврит немесе араб мәтіні кері оқылса, оны терминал баптауларында өшіріңіз."
-# navigator/__main__.py:565
+# navigator/__main__.py:619
 "The command line is hidden" = "Пәрмен жолы жасырын"
-# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:622, navigator/widgets/shell/shell/shell.py:347
 "The editor has the keys" = "Пернелер редакторда"
-# navigator/__main__.py:222
+# navigator/__main__.py:255
 "Right-to-left text" = "Оңнан солға мәтін"
-# navigator/__main__.py:1161
+# navigator/__main__.py:1307
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: шығарда {n} тазалау қадамы орындалмады; қараңыз {log}", "nav: шығарда {n} тазалау қадамы орындалмады; қараңыз {log}"]
-# navigator/__main__.py:763
+# navigator/__main__.py:831
 "Clipboard" = "Алмасу буфері"
-# navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
+# navigator/__main__.py:286, navigator/widgets/manager/manager/opening.py:580, navigator/widgets/manager/manager/opening.py:635 ...
 "Cannot edit file" = "Файлды өңдеу мүмкін емес"
 # navigator/commands.py:30
 "Record" = "Жазу"
@@ -3129,11 +3159,11 @@ flag = "KZ"
 "Last used {time}" = "Соңғы қолданылған {time}"
 # navigator/lib/config/file_history.py:168, navigator/widgets/editor/loading.py:71
 "Reading file" = "Файл оқылуда"
-# navigator/lib/config/usermenu.py:401
+# navigator/lib/config/usermenu.py:440
 "Asks for parameters first" = "Алдымен параметрлерді сұрайды"
-# navigator/lib/config/usermenu.py:403
+# navigator/lib/config/usermenu.py:442
 "Its output becomes the active panel's listing" = "Оның шығысы белсенді панель тізіміне айналады"
-# navigator/lib/config/usermenu.py:405
+# navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Өз терезесінде орындалады"
 # navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
 "adb: command not found" = "adb: пәрмен табылмады"
@@ -3151,7 +3181,7 @@ flag = "KZ"
 "{kind} archives need 7-Zip: install 7zip (7zz) or p7zip (7z)" = "{kind} мұрағаттарына 7-Zip қажет: 7zip (7zz) немесе p7zip (7z) орнатыңыз"
 # navigator/lib/drives/arctool.py:467
 "rar exited with {returncode}" = "rar {returncode} кодымен аяқталды"
-# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:507
+# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:521
 "Remote drive {name} is not accessible" = "{name} қашықтағы дискісіне қатынау жоқ"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "Бұл бума"
@@ -3177,11 +3207,11 @@ flag = "KZ"
 "Not on this GVfs mount" = "Бұл GVfs тіркеуінде емес"
 # navigator/lib/drives/gvfs.py:48
 "GVfs's FUSE bridge (gvfsd-fuse) is not running" = "GVfs FUSE көпірі (gvfsd-fuse) жұмыс істемейді"
-# navigator/lib/drives/listing.py:125, navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:129, navigator/lib/drives/listing.py:252
 "UP--DIR" = "UP--DIR"
-# navigator/lib/drives/listing.py:125, navigator/widgets/manager/sync_list/sync_list.py:314
+# navigator/lib/drives/listing.py:129, navigator/widgets/manager/sync_list/sync_list.py:314
 "DIR" = "DIR"
-# navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:252
 "SUB-DIR" = "SUB-DIR"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Мұрағат бұл мүше аяқталмай тұрып аяқталады"
@@ -3207,7 +3237,7 @@ flag = "KZ"
 "Cannot reach {host}: {reason}" = "{host} хостына жету мүмкін емес: {reason}"
 # navigator/lib/drives/s3.py:628
 "{host} refused the AWS credentials: {strerror}" = "{host} AWS тіркелгі деректерін қабылдамады: {strerror}"
-# navigator/lib/drives/sessions.py:220
+# navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Ешбір диск {scheme}:// білмейді"
 # navigator/lib/drives/sftp.py:243
 "Cannot reach {host} through {via}: {reason}" = "{host} хостына {via} арқылы жету мүмкін емес: {reason}"
@@ -3219,7 +3249,7 @@ flag = "KZ"
 "Not a regular file" = "Қарапайым файл емес"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "басқа бағдарлама құлыптаған"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:849
+# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
 "no age identity file: set one in Options > Settings > Tools" = "age сәйкестендіру файлы жоқ: оны Параметрлер > Баптаулар > Құралдар ішінде орнатыңыз"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} орнатылмаған"
@@ -3253,7 +3283,7 @@ flag = "KZ"
 "Disk full\n{path}" = "Диск толы\n{path}"
 # navigator/lib/file_ops/filecopy.py:1237
 "Could not rename file {path}\nto {to}\n{reason}" = "{path} файлын\n{to} деп атау мүмкін болмады\n{reason}"
-# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:35
+# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:37
 "Could not create the directory {path}\n{reason}" = "{path} бумасын жасау мүмкін болмады\n{reason}"
 # navigator/lib/file_ops/filecopy.py:1239
 "Could not erase the file {path}\n{reason}" = "{path} файлын жою мүмкін болмады\n{reason}"
@@ -3269,7 +3299,7 @@ flag = "KZ"
 "Can not overwrite {name} with a directory" = "{name} үстінен буманы жазу мүмкін емес"
 # navigator/lib/file_ops/filecopy.py:975, navigator/lib/file_ops/filecopy.py:855
 "{name} can not be copied to itself" = "{name} өзіне көшірілмейді"
-# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:208
+# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:210
 "Cannot copy directory {name} into itself" = "{name} бумасын өз ішіне көшіру мүмкін емес"
 # navigator/lib/file_ops/filecopy.py:860
 "Can not append to {name}: it is a link" = "{name} файлына қосу мүмкін емес: ол сілтеме"
@@ -3299,31 +3329,31 @@ flag = "KZ"
 "[{token}] is not a placeholder" = "[{token}] толтырғыш емес"
 # navigator/lib/file_ops/multirename.py:308
 "Not a regular expression: {reason}" = "Регуляр өрнек емес: {reason}"
-# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:127
+# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:139
 "a file of that name is already there" = "мұндай атты файл бар"
-# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:129 ...
+# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:141 ...
 "Could not rename {old}\nto {new}: {reason}" = "{old} атын\n{new} деп өзгерту мүмкін болмады: {reason}"
 # navigator/lib/file_ops/multirename.py:314
 "Cannot replace with {text}: {reason}" = "{text} арқылы ауыстыру мүмкін емес: {reason}"
 # navigator/lib/file_ops/multirename.py:544
 "{reason}; it is left as {name}" = "{reason}; {name} ретінде қалдырылды"
-# navigator/lib/file_ops/splitfile.py:70
+# navigator/lib/file_ops/splitfile.py:71
 "A part must be at least one byte" = "Бөлік кемінде бір байт болуы керек"
-# navigator/lib/file_ops/splitfile.py:345
+# navigator/lib/file_ops/splitfile.py:354
 "The parts cannot be combined over one of themselves" = "Бөліктерді олардың біреуінің үстіне біріктіру мүмкін емес"
-# navigator/lib/file_ops/splitfile.py:65
+# navigator/lib/file_ops/splitfile.py:66
 "{text} is not a size: write it as 100M, 1.44M, 4G or in bytes" = "{text} өлшем емес: 100M, 1.44M, 4G немесе байтпен жазыңыз"
-# navigator/lib/file_ops/splitfile.py:240
+# navigator/lib/file_ops/splitfile.py:244
 "{name} is no larger than one part" = "{name} бір бөліктен үлкен емес"
-# navigator/lib/file_ops/splitfile.py:310
+# navigator/lib/file_ops/splitfile.py:319
 "{name} is not a part of a split file" = "{name} бөлінген файлдың бөлігі емес"
-# navigator/lib/file_ops/splitfile.py:326, navigator/lib/file_ops/splitfile.py:337
+# navigator/lib/file_ops/splitfile.py:335, navigator/lib/file_ops/splitfile.py:346
 "{name} is missing" = "{name} жоқ"
-# navigator/lib/file_ops/splitfile.py:382
+# navigator/lib/file_ops/splitfile.py:394
 "{name} does not match {crc}: a part is damaged" = "{name} {crc} сәйкес емес: бөлік зақымдалған"
-# navigator/lib/file_ops/splitfile.py:339
+# navigator/lib/file_ops/splitfile.py:348
 "The parts of {name} do not add up to the size {crc} says" = "{name} бөліктері {crc} айтқан өлшемге жетпейді"
-# navigator/lib/file_ops/splitfile.py:277
+# navigator/lib/file_ops/splitfile.py:285
 "{name} ended before its size said" = "{name} өз өлшемінен бұрын аяқталды"
 # navigator/lib/file_ops/trash.py:182
 "No trash on this file system" = "Бұл файл жүйесінде себет жоқ"
@@ -3369,45 +3399,45 @@ flag = "KZ"
 "Remove {name}, copied to {where}?" = "{where} орнына көшірілген {name} алу керек пе?"
 # navigator/lib/file_ops/undo.py:158
 "Restore {name} from the Trash?" = "{name} Себеттен қалпына келтіру керек пе?"
-# navigator/lib/file_ops/uucode.py:566
+# navigator/lib/file_ops/uucode.py:574
 "Duplicate section {number} of file {name}" = "{name} файлының {number}-бөлімі қайталанады"
-# navigator/lib/file_ops/uucode.py:692
-"Can not interpret CheckSum format" = "CheckSum пішімін түсіну мүмкін емес"
-# navigator/lib/file_ops/uucode.py:787
-"There is no UUCode stuff in this file" = "Бұл файлда UUCode жоқ"
-# navigator/lib/file_ops/uucode.py:601
-"Can not interpret section header" = "Бөлім тақырыбын түсіну мүмкін емес"
-# navigator/lib/file_ops/uucode.py:638
-"File name expected" = "Файл аты күтілуде"
-# navigator/lib/file_ops/uucode.py:662
-"Unexpected \"end\" encountered" = "Күтпеген \"end\" кездесті"
-# navigator/lib/file_ops/uucode.py:721
-"Section {ranges} of file {name} ({total}) is absent" = ["{name} ({total}) файлының {ranges}-бөлімі жоқ", "{name} ({total}) файлының {ranges}-бөлімдері жоқ"]
-# navigator/lib/file_ops/uucode.py:724
-"Failed to decode completely {name}" = "{name} толық декодталмады"
-# navigator/lib/file_ops/uucode.py:527
-"Failed to decode {name}" = "{name} декодталмады"
-# navigator/lib/file_ops/uucode.py:610
-"Maximal section number mismatch" = "Ең үлкен бөлім нөмірі сәйкес емес"
-# navigator/lib/file_ops/uucode.py:628
-"Invalid filetime number" = "Жарамсыз filetime нөмірі"
-# navigator/lib/file_ops/uucode.py:645
-"Filenames of \"section\" and \"begin\" mismatch" = "\"section\" және \"begin\" файл аттары сәйкес емес"
 # navigator/lib/file_ops/uucode.py:700
+"Can not interpret CheckSum format" = "CheckSum пішімін түсіну мүмкін емес"
+# navigator/lib/file_ops/uucode.py:806
+"There is no UUCode stuff in this file" = "Бұл файлда UUCode жоқ"
+# navigator/lib/file_ops/uucode.py:609
+"Can not interpret section header" = "Бөлім тақырыбын түсіну мүмкін емес"
+# navigator/lib/file_ops/uucode.py:646
+"File name expected" = "Файл аты күтілуде"
+# navigator/lib/file_ops/uucode.py:670
+"Unexpected \"end\" encountered" = "Күтпеген \"end\" кездесті"
+# navigator/lib/file_ops/uucode.py:735
+"Section {ranges} of file {name} ({total}) is absent" = ["{name} ({total}) файлының {ranges}-бөлімі жоқ", "{name} ({total}) файлының {ranges}-бөлімдері жоқ"]
+# navigator/lib/file_ops/uucode.py:738
+"Failed to decode completely {name}" = "{name} толық декодталмады"
+# navigator/lib/file_ops/uucode.py:535
+"Failed to decode {name}" = "{name} декодталмады"
+# navigator/lib/file_ops/uucode.py:618
+"Maximal section number mismatch" = "Ең үлкен бөлім нөмірі сәйкес емес"
+# navigator/lib/file_ops/uucode.py:636
+"Invalid filetime number" = "Жарамсыз filetime нөмірі"
+# navigator/lib/file_ops/uucode.py:653
+"Filenames of \"section\" and \"begin\" mismatch" = "\"section\" және \"begin\" файл аттары сәйкес емес"
+# navigator/lib/file_ops/uucode.py:708
 "CRC error - {name}, Section {number}" = "CRC қатесі - {name}, {number}-бөлім"
-# navigator/lib/file_ops/uucode.py:702
+# navigator/lib/file_ops/uucode.py:710
 "Size mismatch - {name}, Section {number}" = "Өлшем сәйкес емес - {name}, {number}-бөлім"
-# navigator/lib/file_ops/uucode.py:726
+# navigator/lib/file_ops/uucode.py:740
 "File is not terminated ({name})" = "Файл аяқталмаған ({name})"
-# navigator/lib/file_ops/uucode.py:731
+# navigator/lib/file_ops/uucode.py:745
 "Size mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "{name} файлының өлшемі сәйкес емес, көрсетілген={listed}, есептелген={calculated}"
-# navigator/lib/file_ops/uucode.py:742
+# navigator/lib/file_ops/uucode.py:756
 "Can not create {name}: {reason}" = "{name} жасау мүмкін емес: {reason}"
-# navigator/lib/file_ops/uucode.py:734
+# navigator/lib/file_ops/uucode.py:748
 "CRC mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "{name} файлының CRC сәйкес емес, көрсетілген={listed}, есептелген={calculated}"
-# navigator/lib/highlight/__init__.py:353, navigator/lib/highlight/__init__.py:358
+# navigator/lib/highlight/__init__.py:372, navigator/lib/highlight/__init__.py:377
 "plain" = "plain"
-# navigator/lib/highlight/__init__.py:357, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
+# navigator/lib/highlight/__init__.py:376, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
 "auto" = "auto"
 # navigator/lib/system/desktop.py:160
 "xdg-open failed ({code})" = "xdg-open орындалмады ({code})"
@@ -3435,7 +3465,7 @@ flag = "KZ"
 "Size: ~not counted~" = "Өлшемі: ~есептелмеген~"
 # navigator/lib/system/diskinfo.py:249
 "Size: ~{n:,}~ byte" = ["Өлшемі: ~{n:,}~ байт", "Өлшемі: ~{n:,}~ байт"]
-# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1163
+# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1201
 "~{n:,}~ byte" = ["~{n:,}~ байт", "~{n:,}~ байт"]
 # navigator/lib/system/diskinfo.py:243
 "Name: ~{name}~" = "Аты: ~{name}~"
@@ -3465,7 +3495,7 @@ flag = "KZ"
 "Links: ~{links}~, inode ~{inode}~" = "Сілтемелер: ~{links}~, inode ~{inode}~"
 # navigator/lib/system/diskinfo.py:265
 "Link to: ~{target}~" = "Сілтеме: ~{target}~"
-# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1161
+# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1199
 "No files in this directory" = "Бұл бумада файл жоқ"
 # navigator/lib/system/diskinfo.py:331
 "~{n:,}~ file with {total}" = ["~{n:,}~ файл, {total}", "~{n:,}~ файл, {total}"]
@@ -3553,7 +3583,7 @@ flag = "KZ"
 "The process has ended" = "Процесс аяқталды"
 # navigator/lib/system/processes.py:401
 "Process" = "Процесс"
-# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:495 ...
+# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Аты"
 # navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
 "Command" = "Пәрмен"
@@ -3737,61 +3767,61 @@ flag = "KZ"
 "Pictures other than PNG need Pillow: pip install {extra}" = "PNG-ден басқа суреттерге Pillow қажет: pip install {extra}"
 # navigator/lib/viewer/pdf.py:70
 "Page {page} of {pages}" = "Бет {page} / {pages}"
-# navigator/settings.py:271
+# navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "Сыртқы түр -- --theme, --palette, --colors, --glyphs, --marks және --dim-modal жалаушалары"
-# navigator/settings.py:311
+# navigator/settings.py:323
 "Options > Configuration > System Setup (DN's dlgSystemSetup)" = "Параметрлер > Конфигурация > Жүйені баптау (DN dlgSystemSetup)"
-# navigator/settings.py:394
+# navigator/settings.py:406
 "Options > Configuration > Startup (DN's dlgStartupSetup)" = "Параметрлер > Конфигурация > Іске қосу (DN dlgStartupSetup)"
-# navigator/settings.py:420
+# navigator/settings.py:432
 "Options > Configuration > Interface (DN's dlgInterfaceSetup)" = "Параметрлер > Конфигурация > Интерфейс (DN dlgInterfaceSetup)"
-# navigator/settings.py:508
+# navigator/settings.py:520
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "Параметрлер > Конфигурация > Растаулар (DN dlgConfirmations)"
-# navigator/settings.py:536
+# navigator/settings.py:548
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "Параметрлер > Конфигурация > Редактор/Қарау -- редактор (DN dlgEditorDefaults)"
-# navigator/settings.py:627
+# navigator/settings.py:641
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "Параметрлер > Конфигурация > Редактор/Қарау -- қарау құралы (DN dlgEditorDefaults)"
-# navigator/settings.py:713
+# navigator/settings.py:727
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "Параметрлер > Файл басқарушысы > Баптау (DN dlgFMSetup)"
-# navigator/settings.py:801
+# navigator/settings.py:815
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "Параметрлер > Файл басқарушысы > Жаңа басқарушы әдепкілері (DN dlgFMDefaults)"
-# navigator/settings.py:855
+# navigator/settings.py:869
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "Параметрлер > Файл басқарушысы > Ақпарат панелі (DN dlgDriveInfoSetup)"
-# navigator/settings.py:894
+# navigator/settings.py:908
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "Параметрлер > Файл басқарушысы > Баған әдепкілері (DN dlgColumnsDefaults)"
-# navigator/settings.py:942
+# navigator/settings.py:956
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "Параметрлер > Файл басқарушысы > Бөлектеу топтары (DN dlgHighlightGroups)"
-# navigator/settings.py:957
+# navigator/settings.py:971
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "Параметрлер > Конфигурация > Экран сақтағыштары (DN TSaversDialog)"
-# navigator/settings.py:989
+# navigator/settings.py:1003
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "Параметрлер > Конфигурация > Ел (DN dlgCountrySetup)"
-# navigator/settings.py:1040
+# navigator/settings.py:1054
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > Ойын > Баптау (DN dlgGameSetup)"
-# navigator/settings.py:1056
+# navigator/settings.py:1070
 "Utilities > Calculator (not DN's)" = "Утилиталар > Калькулятор (DN-де жоқ)"
-# navigator/settings.py:1077
+# navigator/settings.py:1091
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "Файл > UU кодтау / UU декодтау (DN dlgUUEncode, dlgUUDecode)"
-# navigator/settings.py:1105
+# navigator/settings.py:1119
 "File > Split/combine (DN's dlgSplitFile)" = "Файл > Бөлу/біріктіру (DN dlgSplitFile)"
-# navigator/settings.py:1116
+# navigator/settings.py:1130
 "Make list file, Alt+L (DN's dlgMakeList)" = "Тізім файлын жасау, Alt+L (DN dlgMakeList)"
-# navigator/settings.py:1127
+# navigator/settings.py:1141
 "File > Checksums > Calculate (not DN's)" = "Файл > Бақылау қосындылары > Есептеу (DN-де жоқ)"
-# navigator/settings.py:1142
+# navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Файл > Кодтау > Мәтінді түрлендіру (DN-де жоқ)"
-# navigator/settings.py:1164
+# navigator/settings.py:1178
 "File > Encryption (not DN's)" = "Файл > Шифрлау (DN-де жоқ)"
-# navigator/settings.py:1184
+# navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Панель > Бумаларды салыстыру > Синхрондау (DN-де жоқ)"
-# navigator/settings.py:1202
+# navigator/settings.py:1216
 "Utilities > Process list (not DN's)" = "Утилиталар > Процестер тізімі (DN-де жоқ)"
-# navigator/settings.py:1212
+# navigator/settings.py:1226
 "Utilities > Services (not DN's)" = "Утилиталар > Қызметтер (DN-де жоқ)"
-# navigator/settings.py:1230
+# navigator/settings.py:1244
 "Utilities > System monitor (not DN's)" = "Утилиталар > Жүйе мониторы (DN-де жоқ)"
-# navigator/settings.py:1242
+# navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Параметрлер > Конфигурация > Байланыс (DN cmSetupModem)"
-# navigator/settings.py:1481
+# navigator/settings.py:1544
 "Settings could not be saved to {path}: {error}. They stay for this session." = "Баптауларды {path} ішіне сақтау мүмкін болмады: {error}. Олар осы сеансқа қалады."
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "{name} өзгерістерін жазу мүмкін болмады: {error}"
@@ -3809,25 +3839,27 @@ flag = "KZ"
 "Archive password" = "Мұрағат құпиясөзі"
 # navigator/widgets/drives/archives.py:96
 "{name} is not an archive Navigator can read" = "{name} Navigator оқи алатын мұрағат емес"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:109
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
+"{protocol} link" = "{protocol} байланысы"
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~О~ртақ бума"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:113
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
 "~E~ndpoint" = "~E~ndpoint"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:114
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
 "~A~ccess key" = "~A~ccess key"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:115, navigator/widgets/drives/link_manager/link_manager.py:248
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
 "~B~ucket/dir" = "~B~ucket/бума"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:123
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "~К~онтейнер"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:128
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
 "~S~erial" = "~S~erial"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:132
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~R~emote"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:74
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "GVfs/KIO байланысы ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:75
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "GVfs/KIO байланысын түзету ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:116
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
 "Encrypt with ~T~LS (HTTPS)" = "~T~LS арқылы шифрлау (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "SSH байланысын түзету (SFTP)"
@@ -3859,15 +3891,15 @@ flag = "KZ"
 "rclone remote" = "rclone қашықтағы орны"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "Edit rclone remote link" = "rclone қашықтағы орны байланысын түзету"
-# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:226
+# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "GVfs/KIO байланысы"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, webdav://, gdrive://...)" = "~U~RI (mtp://, webdav://, gdrive://...)"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, dav://, google-drive://...)" = "~U~RI (mtp://, dav://, google-drive://...)"
-# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:547
+# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:562
 "{uri} is no place KIO reaches. It knows {schemes}" = "{uri} KIO жететін орын емес. Ол біледі: {schemes}"
-# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:548
+# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:563
 "{uri} is no place GVfs reaches. It knows {schemes}" = "{uri} GVfs жететін орын емес. Ол біледі: {schemes}"
 # navigator/widgets/drives/disk_image.py:138
 "{n} file system mounted" = ["{n} файл жүйесі тіркелді", "{n} файл жүйесі тіркелді"]
@@ -3907,119 +3939,119 @@ flag = "KZ"
 "~A~ccept" = "~Қ~абылдау"
 # navigator/widgets/drives/host_key_query/host_key_query.py:20
 "The authenticity of host {host} can't be established.\n{type} key fingerprint is\n{fingerprint}" = "{host} хостының түпнұсқалығын анықтау мүмкін емес.\n{type} кілтінің саусақ ізі\n{fingerprint}"
-# navigator/widgets/drives/link_manager/link_manager.py:233
+# navigator/widgets/drives/link_manager/link_manager.py:248
 "Added to Remote shell's ssh command, after Communications' own (-Y); SSH link's panel reads ~/.ssh/config alone" = "Қашықтағы shell ssh пәрменіне, Байланыстың өзінікінен (-Y) кейін қосылады; SSH байланысының панелі тек ~/.ssh/config оқиды"
-# navigator/widgets/drives/link_manager/link_manager.py:237
+# navigator/widgets/drives/link_manager/link_manager.py:252
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Панель байланысымен және Қашықтағы shell ssh-ымен ашылатын порт бағыттаулары (-L, -R, -D)"
-# navigator/widgets/drives/link_manager/link_manager.py:240
-"Put your public key on the server (ssh-copy-id), so no password is asked" = "Ашық кілтіңізді серверге қойыңыз (ssh-copy-id), құпиясөз сұралмас үшін"
-# navigator/widgets/drives/link_manager/link_manager.py:244
-"Sh~a~re/dir" = "О~р~тақ бума"
-# navigator/widgets/drives/link_manager/link_manager.py:246
-"End~p~oint" = "End~p~oint"
-# navigator/widgets/drives/link_manager/link_manager.py:247
-"Access ~k~ey" = "Access ~k~ey"
-# navigator/widgets/drives/link_manager/link_manager.py:254
-"Cont~a~iner" = "Кон~т~ейнер"
 # navigator/widgets/drives/link_manager/link_manager.py:255
-"Use~r~" = "Па~й~даланушы"
-# navigator/widgets/drives/link_manager/link_manager.py:258
-"Se~r~ial" = "Se~r~ial"
+"Put your public key on the server (ssh-copy-id), so no password is asked" = "Ашық кілтіңізді серверге қойыңыз (ssh-copy-id), құпиясөз сұралмас үшін"
+# navigator/widgets/drives/link_manager/link_manager.py:259
+"Sh~a~re/dir" = "О~р~тақ бума"
 # navigator/widgets/drives/link_manager/link_manager.py:261
-"Empty: the container's working directory, or a device's /sdcard" = "Бос: контейнердің жұмыс бумасы немесе құрылғының /sdcard-ы"
-# navigator/widgets/drives/link_manager/link_manager.py:264
-"Re~m~ote" = "Re~m~ote"
-# navigator/widgets/drives/link_manager/link_manager.py:265
-"A remote's name, as rclone config set it up" = "rclone config баптаған қашықтағы орын аты"
-# navigator/widgets/drives/link_manager/link_manager.py:268
-"Empty: the remote's root" = "Бос: қашықтағы орын түбірі"
+"End~p~oint" = "End~p~oint"
+# navigator/widgets/drives/link_manager/link_manager.py:262
+"Access ~k~ey" = "Access ~k~ey"
+# navigator/widgets/drives/link_manager/link_manager.py:269
+"Cont~a~iner" = "Кон~т~ейнер"
 # navigator/widgets/drives/link_manager/link_manager.py:270
-"Set up, change or remove remotes with rclone config, in a window" = "rclone config арқылы қашықтағы орындарды баптау, өзгерту немесе алу, терезеде"
-# navigator/widgets/drives/link_manager/link_manager.py:538
-"Type a host to connect to" = "Қосылу үшін хост жазыңыз"
-# navigator/widgets/drives/link_manager/link_manager.py:541
-"Type a URI to connect to" = "Қосылу үшін URI жазыңыз"
-# navigator/widgets/drives/link_manager/link_manager.py:185
-"Remote shell" = "Қашықтағы shell"
+"Use~r~" = "Па~й~даланушы"
+# navigator/widgets/drives/link_manager/link_manager.py:273
+"Se~r~ial" = "Se~r~ial"
+# navigator/widgets/drives/link_manager/link_manager.py:276
+"Empty: the container's working directory, or a device's /sdcard" = "Бос: контейнердің жұмыс бумасы немесе құрылғының /sdcard-ы"
+# navigator/widgets/drives/link_manager/link_manager.py:279
+"Re~m~ote" = "Re~m~ote"
+# navigator/widgets/drives/link_manager/link_manager.py:280
+"A remote's name, as rclone config set it up" = "rclone config баптаған қашықтағы орын аты"
 # navigator/widgets/drives/link_manager/link_manager.py:283
-"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Мысалы mtp://Phone/, webdav://host/dir немесе gdrive://you@gmail.com/"
+"Empty: the remote's root" = "Бос: қашықтағы орын түбірі"
 # navigator/widgets/drives/link_manager/link_manager.py:285
+"Set up, change or remove remotes with rclone config, in a window" = "rclone config арқылы қашықтағы орындарды баптау, өзгерту немесе алу, терезеде"
+# navigator/widgets/drives/link_manager/link_manager.py:553
+"Type a host to connect to" = "Қосылу үшін хост жазыңыз"
+# navigator/widgets/drives/link_manager/link_manager.py:556
+"Type a URI to connect to" = "Қосылу үшін URI жазыңыз"
+# navigator/widgets/drives/link_manager/link_manager.py:200
+"Remote shell" = "Қашықтағы shell"
+# navigator/widgets/drives/link_manager/link_manager.py:298
+"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Мысалы mtp://Phone/, webdav://host/dir немесе gdrive://you@gmail.com/"
+# navigator/widgets/drives/link_manager/link_manager.py:300
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "Мысалы mtp://Phone/, dav://host/dir немесе google-drive://you@gmail.com/"
-# navigator/widgets/drives/link_manager/link_manager.py:299
+# navigator/widgets/drives/link_manager/link_manager.py:314
 "New" = "Жаңа"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
+# navigator/widgets/drives/link_manager/link_manager.py:314, navigator/widgets/editor/commands.py:762
 "Save" = "Сақтау"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Жұмыс істеуде"
-# navigator/widgets/drives/link_manager/link_manager.py:389
+# navigator/widgets/drives/link_manager/link_manager.py:404
 "No device is attached (is USB debugging on?)" = "Қосылған құрылғы жоқ (USB жөндеу қосулы ма?)"
-# navigator/widgets/drives/link_manager/link_manager.py:533
+# navigator/widgets/drives/link_manager/link_manager.py:548
 "Type a device's serial, or choose one below" = "Құрылғының сериялық нөмірін жазыңыз немесе төменнен таңдаңыз"
-# navigator/widgets/drives/link_manager/link_manager.py:535
+# navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "Қашықтағы орын атын жазыңыз немесе төменнен таңдаңыз"
-# navigator/widgets/drives/link_manager/link_manager.py:537
+# navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Контейнер атын жазыңыз немесе төменнен таңдаңыз"
-# navigator/widgets/drives/link_manager/link_manager.py:724
+# navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id орнатылмаған (ол OpenSSH клиентімен бірге келеді)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (HTTPS)" = "TLS арқылы ~ш~ифрлау (HTTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "TLS арқылы ~ш~ифрлау (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:390
+# navigator/widgets/drives/link_manager/link_manager.py:405
 "rclone has no remotes: Configure... sets one up" = "rclone-да қашықтағы орын жоқ: Баптау... біреуін баптайды"
-# navigator/widgets/drives/link_manager/link_manager.py:391
+# navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Ешбір контейнер жұмыс істемейді"
-# navigator/widgets/drives/link_manager/link_manager.py:632
+# navigator/widgets/drives/link_manager/link_manager.py:647
 "Type its URI, then New keeps it" = "URI жазыңыз, содан кейін Жаңа оны сақтайды"
-# navigator/widgets/drives/link_manager/link_manager.py:642
+# navigator/widgets/drives/link_manager/link_manager.py:657
 "New connection" = "Жаңа байланыс"
-# navigator/widgets/drives/link_manager/link_manager.py:676
+# navigator/widgets/drives/link_manager/link_manager.py:691
 "\"{name}\" saved" = "\"{name}\" сақталды"
-# navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards ({n})..." = "~Б~ағыттаулар ({n})..."
-# navigator/widgets/drives/link_manager/link_manager.py:778
+# navigator/widgets/drives/link_manager/link_manager.py:793
 "\"{name}\" deleted" = "\"{name}\" жойылды"
-# navigator/widgets/drives/link_manager/link_manager.py:189
+# navigator/widgets/drives/link_manager/link_manager.py:204
 "Remote shell: {protocol}" = "Қашықтағы shell: {protocol}"
-# navigator/widgets/drives/link_manager/link_manager.py:342
+# navigator/widgets/drives/link_manager/link_manager.py:357
 "Changed — Save keeps it" = "Өзгерген — Сақтау оны сақтайды"
-# navigator/widgets/drives/link_manager/link_manager.py:360, navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Қосылған"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375
 "Configured" = "Бапталған"
-# navigator/widgets/drives/link_manager/link_manager.py:667
+# navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "Басқа байланыстың аты \"{name}\""
-# navigator/widgets/drives/link_manager/link_manager.py:344
+# navigator/widgets/drives/link_manager/link_manager.py:359
 "Not saved — New keeps it" = "Сақталмаған — Жаңа оны сақтайды"
-# navigator/widgets/drives/link_manager/link_manager.py:574
+# navigator/widgets/drives/link_manager/link_manager.py:589
 "Save changes" = "Өзгерістерді сақтау"
-# navigator/widgets/drives/link_manager/link_manager.py:760
+# navigator/widgets/drives/link_manager/link_manager.py:775
 "Key to copy" = "Көшірілетін кілт"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "Copy key" = "Кілтті көшіру"
-# navigator/widgets/drives/link_manager/link_manager.py:575
+# navigator/widgets/drives/link_manager/link_manager.py:590
 "Save changes to \"{name}\"?" = "\"{name}\" өзгерістерін сақтау керек пе?"
-# navigator/widgets/drives/link_manager/link_manager.py:771, navigator/widgets/drives/links_dialog/links_dialog.py:165
+# navigator/widgets/drives/link_manager/link_manager.py:786, navigator/widgets/drives/links_dialog/links_dialog.py:177
 "Delete the link \"{name}\"?" = "\"{name}\" байланысын жою керек пе?"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "There is no public key in {directory}. Make {key} (ed25519) and copy it?" = "{directory} ішінде ашық кілт жоқ. {key} (ed25519) жасап, көшіру керек пе?"
-# navigator/widgets/drives/links_dialog/links_dialog.py:117, navigator/widgets/manager/manager/helpers.py:316
+# navigator/widgets/drives/links_dialog/links_dialog.py:126, navigator/widgets/manager/manager/helpers.py:343
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Жаңа ~G~Vfs/KIO байланысы (MTP, WebDAV...)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "Жаңа SSH ~б~айланысы (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "New ~F~TP link..." = "Жаңа ~F~TP байланысы..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Жаңа S~M~B байланысы (Windows ортақ бумасы)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~3~ link (Amazon S3)..." = "Жаңа S~3~ байланысы (Amazon S3)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:300
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Жаңа ~D~ocker контейнері байланысы..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:301
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
 "New ~P~odman container link..." = "Жаңа ~P~odman контейнері байланысы..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:302
+# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
 "New ~A~ndroid device link (adb)..." = "Жаңа ~A~ndroid құрылғысы байланысы (adb)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:124
+# navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Жаңа байланыс"
 # navigator/widgets/drives/use_file.py:137
 "{n} file was changed. Upload it back?" = ["{n} файл өзгертілді. Қайта жүктеу керек пе?", "{n} файл өзгертілді. Қайта жүктеу керек пе?"]
@@ -4029,9 +4061,9 @@ flag = "KZ"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} алынғаннан бері сонда өзгерді. Қайта жазу керек пе?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} өзгертілді. {place} ішіне қайта жүктеу керек пе?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:778, navigator/widgets/editor/edit_window/edit_window.py:1332 ...
 "Warning" = "Ескерту"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:417 ...
 "Cannot write {path}: {error}" = "{path} жазу мүмкін емес: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "Жүктеу"
@@ -4047,7 +4079,7 @@ flag = "KZ"
 "Copy block" = "Блокты көшіру"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "Блокты жылжыту"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:104
 "Indent" = "Шегініс"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "Шегіністі азайту"
@@ -4189,8 +4221,6 @@ flag = "KZ"
 "Save all" = "Бәрін"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Жоба ағашы"
-# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Тіл сервері"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Келесі мәселе"
 # navigator/widgets/editor/commands.py:799
@@ -4209,63 +4239,63 @@ flag = "KZ"
 "Complete" = "Толықтыру"
 # navigator/widgets/editor/commands.py:853
 "Parameter info" = "Параметрлер туралы ақпарат"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:203
+# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
 "Rename symbol" = "Таңба атын өзгерту"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:268
+# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
 "Code actions" = "Код әрекеттері"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{line}-жолдағы {char} (U+{code:04X}) {encoding} ішінде жазылмайды"
-# navigator/widgets/editor/edit_window/edit_window.py:571
+# navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "SmartPad үшін емес"
-# navigator/widgets/editor/edit_window/edit_window.py:573
+# navigator/widgets/editor/edit_window/edit_window.py:586
 "Only for Markdown and HTML files" = "Тек Markdown және HTML файлдары үшін"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "Атаусыз"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
+# navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "Ешбір блок белгіленбеген"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "Copy block to" = "Блокты көшіру орны"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "File ~N~ame" = "Файл ~а~ты"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "Paste from File" = "Файлдан қою"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "~P~aste from" = "~Қ~айдан қою"
-# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542
 "Open a File" = "Файлды ашу"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "Файлды басқаша сақтау"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "Файлды басқаша ~с~ақтау"
 # navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:618
+# navigator/widgets/editor/edit_window/edit_window.py:631
 "Drag to resize the preview" = "Алдын ала көру өлшемін өзгерту үшін сүйреңіз"
-# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+# navigator/widgets/editor/edit_window/edit_window.py:631, navigator/widgets/manager/manager/sides.py:280
 "Double-click to split them evenly" = "Тең бөлу үшін қос шертіңіз"
 # navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "Өңдеу - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:779, navigator/widgets/manager/manager/encoding.py:552, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "{name} файлы\nбұрыннан бар.\nҚайта жазу керек пе?"
-# navigator/widgets/editor/edit_window/edit_window.py:1121
+# navigator/widgets/editor/edit_window/edit_window.py:1141
 "Print {n} line?" = ["{n} жолды басып шығару керек пе?", "{n} жолды басып шығару керек пе?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1129
+# navigator/widgets/editor/edit_window/edit_window.py:1149
 "Cannot print: {error}" = "Басып шығару мүмкін емес: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:395
+# navigator/widgets/editor/edit_window/edit_window.py:399
 "Confirm file save" = "Файлды сақтауды растау"
-# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "Ізделген жол табылмады"
-# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1062, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Ақпарат"
-# navigator/widgets/editor/edit_window/edit_window.py:1042
+# navigator/widgets/editor/edit_window/edit_window.py:1062
 "{n} replace made" = ["{n} ауыстыру жасалды", "{n} ауыстыру жасалды"]
-# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1206, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "{path} ашу мүмкін емес: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:793
+# navigator/widgets/editor/edit_window/edit_window.py:806
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "{name} файлы\nтек оқуға деп белгіленген.\nБәрібір өзгерту керек пе?"
-# navigator/widgets/editor/edit_window/edit_window.py:1313
+# navigator/widgets/editor/edit_window/edit_window.py:1333
 "File {name} was modified. Save?" = "{name} файлы өзгертілді. Сақтау керек пе?"
-# navigator/widgets/editor/edit_window/edit_window.py:396
+# navigator/widgets/editor/edit_window/edit_window.py:400
 "Save file {name}?" = "{name} файлын сақтау керек пе?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Бұл әрекетке тік блоктар қажет"
@@ -4335,15 +4365,15 @@ flag = "KZ"
 "Sa~v~e" = "С~а~қтау"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "Кейбір өзгерістер жасалмады: жасалатын, аты өзгертілетін не жойылатын файлдар"
-# navigator/widgets/editor/file_editor/refactoring.py:161
+# navigator/widgets/editor/file_editor/refactoring.py:165
 "Formatting changed nothing" = "Пішімдеу ештеңе өзгертпеді"
-# navigator/widgets/editor/file_editor/refactoring.py:200, navigator/widgets/editor/file_editor/refactoring.py:195
+# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
 "This cannot be renamed" = "Мұның атын өзгерту мүмкін емес"
-# navigator/widgets/editor/file_editor/refactoring.py:202, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
+# navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~Ж~аңа ат"
-# navigator/widgets/editor/file_editor/refactoring.py:212
+# navigator/widgets/editor/file_editor/refactoring.py:216
 "Nothing was renamed" = "Ештеңенің аты өзгертілмеді"
-# navigator/widgets/editor/file_editor/refactoring.py:248
+# navigator/widgets/editor/file_editor/refactoring.py:252
 "The language server offers nothing to do here" = "Тіл сервері мұнда ештеңе ұсынбайды"
 # navigator/widgets/editor/file_editor/symbols.py:113
 "This text is not open on a language server" = "Бұл мәтін тіл серверінде ашылмаған"
@@ -4393,63 +4423,63 @@ flag = "KZ"
 "~S~ave with encoding" = "Кодтаумен ~с~ақтау"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "Файл жазылуда"
-# navigator/widgets/editor/option_items.py:133
+# navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:128
+# navigator/widgets/editor/option_items.py:129
 "Img" = "Img"
-# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:132
+# navigator/widgets/editor/option_items.py:133
 "RST" = "RST"
-# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+# navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "Мәтін"
-# navigator/widgets/editor/option_items.py:101
-"Insert or overwrite" = "Кірістіру немесе қайта жазу"
-# navigator/widgets/editor/option_items.py:103
-"Indent new lines automatically" = "Жаңа жолдарға автоматты шегініс беру"
-# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
-"Wrap" = "Тасм"
-# navigator/widgets/editor/option_items.py:108
-"Wrap lines at the right margin" = "Жолдарды оң шетте тасымалдау"
-# navigator/widgets/editor/option_items.py:109
-"Brk" = "Жақ"
-# navigator/widgets/editor/option_items.py:109
-"Close brackets automatically" = "Жақшаларды автоматты жабу"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Hi" = "Бояу"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Highlight the syntax" = "Синтаксисті бояу"
-# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
-"Show hidden characters" = "Жасырын таңбаларды көрсету"
-# navigator/widgets/editor/option_items.py:150, navigator/settings.py
-"Wrap long lines" = "Ұзын жолдарды тасымалдау"
-# navigator/widgets/editor/option_items.py:100
-"Ovr" = "Үст"
-# navigator/widgets/editor/option_items.py:100
-"Ins" = "Кір"
 # navigator/widgets/editor/option_items.py:102
+"Insert or overwrite" = "Кірістіру немесе қайта жазу"
+# navigator/widgets/editor/option_items.py:104
+"Indent new lines automatically" = "Жаңа жолдарға автоматты шегініс беру"
+# navigator/widgets/editor/option_items.py:109, navigator/widgets/editor/option_items.py:154
+"Wrap" = "Тасм"
+# navigator/widgets/editor/option_items.py:109
+"Wrap lines at the right margin" = "Жолдарды оң шетте тасымалдау"
+# navigator/widgets/editor/option_items.py:110
+"Brk" = "Жақ"
+# navigator/widgets/editor/option_items.py:110
+"Close brackets automatically" = "Жақшаларды автоматты жабу"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Hi" = "Бояу"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Highlight the syntax" = "Синтаксисті бояу"
+# navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156
+"Show hidden characters" = "Жасырын таңбаларды көрсету"
+# navigator/widgets/editor/option_items.py:154, navigator/settings.py
+"Wrap long lines" = "Ұзын жолдарды тасымалдау"
+# navigator/widgets/editor/option_items.py:101
+"Ovr" = "Үст"
+# navigator/widgets/editor/option_items.py:101
+"Ins" = "Кір"
+# navigator/widgets/editor/option_items.py:103
 "Line or column blocks" = "Жол немесе баған блоктары"
-# navigator/widgets/editor/option_items.py:107
+# navigator/widgets/editor/option_items.py:108
 "Tab types tab characters" = "Tab таб таңбасын жазады"
-# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+# navigator/widgets/editor/option_items.py:119, navigator/widgets/editor/option_items.py:159
 "File type for highlighting" = "Бояу үшін файл түрі"
-# navigator/widgets/editor/option_items.py:149
-"View as text, hex or dump" = "Мәтін, hex немесе dump ретінде қарау"
 # navigator/widgets/editor/option_items.py:153
+"View as text, hex or dump" = "Мәтін, hex немесе dump ретінде қарау"
+# navigator/widgets/editor/option_items.py:157
 "Character encoding" = "Таңба кодтауы"
-# navigator/widgets/editor/option_items.py:159
+# navigator/widgets/editor/option_items.py:163
 "Show the markup rendered" = "Белгілеуді өңделген күйде көрсету"
-# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:115
+# navigator/widgets/editor/option_items.py:116
 "Split" = "Бөл"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Hex" = "Hex"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Dump" = "Dump"
-# navigator/widgets/editor/preview_view/preview_view.py:138
+# navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Өңдеу үшін тым үлкен"
 # navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "Жоба - {name}"
@@ -4611,7 +4641,7 @@ flag = "KZ"
 "Speed {n:,} file/s" = ["Жылдамдық {n:,} файл/s", "Жылдамдық {n:,} файл/s"]
 # navigator/widgets/file_ops/delete_progress/delete_progress.py:40
 "{done:,} of {total:,} ({percent}%)" = "{total:,} ішінен {done:,} ({percent}%)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:804
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Кілттер"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
 "Name at least one recipient." = "Кемінде бір алушыны көрсетіңіз."
@@ -4753,11 +4783,11 @@ flag = "KZ"
 "This is the first page" = "Бұл бірінші бет"
 # navigator/widgets/help/help_window/help_window.py:139
 "No link is selected" = "Ешбір сілтеме таңдалмаған"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~O~riginal size" = "~Б~астапқы өлшем"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "Pa~c~ked size" = "С~ы~ғылған өлшем"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~R~atio" = "~А~рақатынас"
 # navigator/widgets/manager/commands.py:29
 "View" = "Қарау"
@@ -4767,7 +4797,7 @@ flag = "KZ"
 "Ren" = "Ат"
 # navigator/widgets/manager/commands.py:91
 "SymLnk" = "СимСіл"
-# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:499
+# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:539
 "Attr" = "Атр"
 # navigator/widgets/manager/commands.py:145
 "MkDir" = "MkDir"
@@ -4811,7 +4841,7 @@ flag = "KZ"
 "Testing {name}" = "{name} тексерілуде"
 # navigator/widgets/manager/manager/archives.py:250
 "No errors found in {name}" = "{name} ішінде қате табылмады"
-# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:535, navigator/widgets/manager/manager/encoding.py:786 ...
+# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:565, navigator/widgets/manager/manager/encoding.py:848 ...
 "and {n} more" = ["және тағы {n}", "және тағы {n}"]
 # navigator/widgets/manager/manager/archives.py:255
 "{n} error found in {name}:" = ["{name} ішінде {n} қате табылды:", "{name} ішінде {n} қате табылды:"]
@@ -4825,203 +4855,203 @@ flag = "KZ"
 "Comparing files" = "Файлдар салыстырылуда"
 # navigator/widgets/manager/manager/compare.py:91
 "Both panels show the same directory." = "Екі панель де бір буманы көрсетуде."
-# navigator/widgets/manager/manager/copying.py:261
+# navigator/widgets/manager/manager/copying.py:263
 "To {path}" = "{path} ішіне"
-# navigator/widgets/manager/manager/copying.py:66
+# navigator/widgets/manager/manager/copying.py:68
 "Print {n} file?" = ["{n} файлды басып шығару керек пе?", "{n} файлды басып шығару керек пе?"]
-# navigator/widgets/manager/manager/copying.py:250
-"~C~opy here" = "Осында ~к~өшіру"
-# navigator/widgets/manager/manager/copying.py:251
-"~M~ove here" = "Осында ~ж~ылжыту"
 # navigator/widgets/manager/manager/copying.py:252
-"~S~ymlink here" = "Осында ~с~имволдық сілтеме"
+"~C~opy here" = "Осында ~к~өшіру"
 # navigator/widgets/manager/manager/copying.py:253
+"~M~ove here" = "Осында ~ж~ылжыту"
+# navigator/widgets/manager/manager/copying.py:254
+"~S~ymlink here" = "Осында ~с~имволдық сілтеме"
+# navigator/widgets/manager/manager/copying.py:255
 "~R~elative symlink here" = "Осында с~а~лыстырмалы сілтеме"
-# navigator/widgets/manager/manager/copying.py:225
+# navigator/widgets/manager/manager/copying.py:227
 "Do you wish to move {n} file to the Trash?" = ["{n} файлды Себетке жылжытқыңыз келе ме?", "{n} файлды Себетке жылжытқыңыз келе ме?"]
-# navigator/widgets/manager/manager/copying.py:230
+# navigator/widgets/manager/manager/copying.py:232
 "Do you wish to delete {n} file?" = ["{n} файлды жойғыңыз келе ме?", "{n} файлды жойғыңыз келе ме?"]
-# navigator/widgets/manager/manager/copying.py:64
+# navigator/widgets/manager/manager/copying.py:66
 "Print file {name}?" = "{name} файлын басып шығару керек пе?"
-# navigator/widgets/manager/manager/copying.py:381
+# navigator/widgets/manager/manager/copying.py:404
 "Times, permissions or owner were not kept on {n} file: {path}: {reason}" = ["{n} файлда уақыттар, рұқсаттар немесе иесі сақталмады: {path}: {reason}", "{n} файлда уақыттар, рұқсаттар немесе иесі сақталмады: {path}: {reason}"]
-# navigator/widgets/manager/manager/copying.py:223
+# navigator/widgets/manager/manager/copying.py:225
 "Do you wish to move {name} to the Trash?" = "{name} Себетке жылжытқыңыз келе ме?"
-# navigator/widgets/manager/manager/copying.py:228
+# navigator/widgets/manager/manager/copying.py:230
 "Do you wish to delete {name}?" = "{name} жойғыңыз келе ме?"
-# navigator/widgets/manager/manager/copying.py:483, navigator/lib/appearance/palette.py
+# navigator/widgets/manager/manager/copying.py:514, navigator/lib/appearance/palette.py
 "Navigator" = "Navigator"
-# navigator/widgets/manager/manager/copying.py:584, navigator/widgets/manager/manager/copying.py:594
+# navigator/widgets/manager/manager/copying.py:622, navigator/widgets/manager/manager/copying.py:632
 "Finished" = "Аяқталды"
-# navigator/widgets/manager/manager/copying.py:594, navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:632, navigator/widgets/manager/manager/copying.py:624
 "Stopped" = "Тоқтатылды"
-# navigator/widgets/manager/manager/copying.py:516
+# navigator/widgets/manager/manager/copying.py:547
 "Waiting for an answer" = "Жауап күтілуде"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:44
 "Failed" = "Орындалмады"
-# navigator/widgets/manager/manager/copying.py:584
+# navigator/widgets/manager/manager/copying.py:622
 "Finished: {what}" = "Аяқталды: {what}"
-# navigator/widgets/manager/manager/copying.py:615, navigator/widgets/manager/manager/links.py:115
+# navigator/widgets/manager/manager/copying.py:653, navigator/widgets/manager/manager/links.py:124
 "Would you like to create directory {path}?" = "{path} бумасын жасағыңыз келе ме?"
-# navigator/widgets/manager/manager/copying.py:621
+# navigator/widgets/manager/manager/copying.py:659
 "There is not enough room\non {drive} to copy\nfile {name}. Copy other files?" = "{drive} ішінде {name}\nфайлын көшіруге\nорын жеткіліксіз. Басқа файлдарды көшіру керек пе?"
-# navigator/widgets/manager/manager/copying.py:515
+# navigator/widgets/manager/manager/copying.py:546
 "Waiting for an answer: {what}" = "Жауап күтілуде: {what}"
-# navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:624
 "Stopped: {what}" = "Тоқтатылды: {what}"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626
 "Failed: {what}" = "Орындалмады: {what}"
-# navigator/widgets/manager/manager/copying.py:551
+# navigator/widgets/manager/manager/copying.py:582
 "Abort operation?" = "Әрекетті тоқтату керек пе?"
-# navigator/widgets/manager/manager/copying.py:93
+# navigator/widgets/manager/manager/copying.py:95
 "Cannot print {name}: {reason}" = "{name} басып шығару мүмкін емес: {reason}"
-# navigator/widgets/manager/manager/encoding.py:388
+# navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Бақылау қосындылары есептелуде"
-# navigator/widgets/manager/manager/encoding.py:572
+# navigator/widgets/manager/manager/encoding.py:602
 "Encrypting" = "Шифрлануда"
-# navigator/widgets/manager/manager/encoding.py:631
+# navigator/widgets/manager/manager/encoding.py:685
 "Decrypting" = "Шифр шешілуде"
-# navigator/widgets/manager/manager/encoding.py:725
+# navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Түрлендірілуде"
-# navigator/widgets/manager/manager/encoding.py:830
+# navigator/widgets/manager/manager/encoding.py:892
 "{n} file already exists.\nOK to overwrite it?" = ["{n} файл бұрыннан бар.\nҚайта жазу керек пе?", "{n} файл бұрыннан бар.\nҚайта жазу керек пе?"]
-# navigator/widgets/manager/manager/encoding.py:537
+# navigator/widgets/manager/manager/encoding.py:567
 "{n} file could not be read:" = ["{n} файлды оқу мүмкін болмады:", "{n} файлды оқу мүмкін болмады:"]
-# navigator/widgets/manager/manager/encoding.py:812
+# navigator/widgets/manager/manager/encoding.py:874
 "{n} file converted" = ["{n} файл түрлендірілді", "{n} файл түрлендірілді"]
-# navigator/widgets/manager/manager/encoding.py:813
+# navigator/widgets/manager/manager/encoding.py:875
 "{n} file already so" = ["{n} файл бұрыннан солай", "{n} файл бұрыннан солай"]
-# navigator/widgets/manager/manager/encoding.py:825
+# navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Мәтінді түрлендіру"
-# navigator/widgets/manager/manager/encoding.py:848
+# navigator/widgets/manager/manager/encoding.py:910
 "wrong passphrase" = "құпия фраза қате"
-# navigator/widgets/manager/manager/encoding.py:850
+# navigator/widgets/manager/manager/encoding.py:912
 "no secret key for it" = "оған құпия кілт жоқ"
-# navigator/widgets/manager/manager/encoding.py:60
+# navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "{name} кодталуда"
-# navigator/widgets/manager/manager/encoding.py:113
+# navigator/widgets/manager/manager/encoding.py:119
 "Decoding {name}" = "{name} декодталуда"
-# navigator/widgets/manager/manager/encoding.py:764
+# navigator/widgets/manager/manager/encoding.py:826
 "Convert them as root?" = "Оларды root ретінде түрлендіру керек пе?"
-# navigator/widgets/manager/manager/encoding.py:787
+# navigator/widgets/manager/manager/encoding.py:849
 "{n} file was refused permission:" = ["{n} файлға рұқсат берілмеді:", "{n} файлға рұқсат берілмеді:"]
-# navigator/widgets/manager/manager/encoding.py:806
+# navigator/widgets/manager/manager/encoding.py:868
 "looks binary" = "екілік сияқты"
-# navigator/widgets/manager/manager/encoding.py:807
+# navigator/widgets/manager/manager/encoding.py:869
 "not UTF-8, and no encoding was chosen to read it as" = "UTF-8 емес және оқу үшін кодтау таңдалмаған"
-# navigator/widgets/manager/manager/encoding.py:810
+# navigator/widgets/manager/manager/encoding.py:872
 "too large" = "тым үлкен"
-# navigator/widgets/manager/manager/encoding.py:816
+# navigator/widgets/manager/manager/encoding.py:878
 "{n} file left alone:" = ["{n} файлға тиіспеді:", "{n} файлға тиіспеді:"]
-# navigator/widgets/manager/manager/encoding.py:817
+# navigator/widgets/manager/manager/encoding.py:879
 "{n} file could not be converted:" = ["{n} файлды түрлендіру мүмкін болмады:", "{n} файлды түрлендіру мүмкін болмады:"]
-# navigator/widgets/manager/manager/encoding.py:279
+# navigator/widgets/manager/manager/encoding.py:298
 "The input file is too small to UU-Encode." = "Кіріс файлы UU-кодтау үшін тым кішкентай."
-# navigator/widgets/manager/manager/encoding.py:431
+# navigator/widgets/manager/manager/encoding.py:457
 "{n} checksum file already exists.\nOK to overwrite it?" = ["{n} бақылау қосындысы файлы бұрыннан бар.\nҚайта жазу керек пе?", "{n} бақылау қосындысы файлы бұрыннан бар.\nҚайта жазу керек пе?"]
-# navigator/widgets/manager/manager/encoding.py:458
+# navigator/widgets/manager/manager/encoding.py:488
 "{n} checksum file could not be written:" = ["{n} бақылау қосындысы файлын жазу мүмкін болмады:", "{n} бақылау қосындысы файлын жазу мүмкін болмады:"]
-# navigator/widgets/manager/manager/encoding.py:486
+# navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Бақылау қосындылары тексерілуде"
-# navigator/widgets/manager/manager/encoding.py:589
+# navigator/widgets/manager/manager/encoding.py:621
 "Encrypt them as root?" = "Оларды root ретінде шифрлау керек пе?"
-# navigator/widgets/manager/manager/encoding.py:600
+# navigator/widgets/manager/manager/encoding.py:640
 "{n} file could not be encrypted:" = ["{n} файлды шифрлау мүмкін болмады:", "{n} файлды шифрлау мүмкін болмады:"]
-# navigator/widgets/manager/manager/encoding.py:660
+# navigator/widgets/manager/manager/encoding.py:716
 "Decrypt them as root?" = "Олардың шифрын root ретінде шешу керек пе?"
-# navigator/widgets/manager/manager/encoding.py:664
+# navigator/widgets/manager/manager/encoding.py:720
 "The passphrase is wrong. Type it again:" = "Құпия фраза қате. Қайта жазыңыз:"
-# navigator/widgets/manager/manager/encoding.py:666
+# navigator/widgets/manager/manager/encoding.py:722
 "{n} file needs a passphrase:" = ["{n} файлға құпия фраза қажет:", "{n} файлға құпия фраза қажет:"]
-# navigator/widgets/manager/manager/encoding.py:693
+# navigator/widgets/manager/manager/encoding.py:750
 "{n} file could not be decrypted:" = ["{n} файлдың шифрын шешу мүмкін болмады:", "{n} файлдың шифрын шешу мүмкін болмады:"]
-# navigator/widgets/manager/manager/encoding.py:352
+# navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "{name} бөлінуде"
-# navigator/widgets/manager/manager/encoding.py:442
+# navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Олардың бақылау қосындысы файлдарын root ретінде жазу керек пе?"
-# navigator/widgets/manager/manager/encoding.py:667
+# navigator/widgets/manager/manager/encoding.py:723
 "Passphrase" = "Құпия фраза"
-# navigator/widgets/manager/manager/encoding.py:808
+# navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "кодтау {place} орнындағы таңбаны жаза алмайды"
-# navigator/widgets/manager/manager/encoding.py:337
+# navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "{name} біріктірілуде"
-# navigator/widgets/manager/manager/encoding.py:639, navigator/widgets/manager/manager/manager.py:527
+# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
 "No encrypted file is tagged or at the cursor" = "Ешбір шифрланған файл белгіленбеген немесе курсорда емес"
-# navigator/widgets/manager/manager/erasing.py:113
-"OK to move {n} file to the Trash?" = ["{n} файлды Себетке жылжыту керек пе?", "{n} файлды Себетке жылжыту керек пе?"]
 # navigator/widgets/manager/manager/erasing.py:115
+"OK to move {n} file to the Trash?" = ["{n} файлды Себетке жылжыту керек пе?", "{n} файлды Себетке жылжыту керек пе?"]
+# navigator/widgets/manager/manager/erasing.py:117
 "OK to delete {n} file?" = ["{n} файлды жою керек пе?", "{n} файлды жою керек пе?"]
-# navigator/widgets/manager/manager/helpers.py:97
+# navigator/widgets/manager/manager/helpers.py:115
 "Copy {n} file to {target}" = ["{n} файлды {target} ішіне көшіру", "{n} файлды {target} ішіне көшіру"]
-# navigator/widgets/manager/manager/helpers.py:238
+# navigator/widgets/manager/manager/helpers.py:256
 "Only on the local disk" = "Тек жергілікті дискіде"
 # navigator/widgets/manager/manager/helpers.py:38
 "T~y~pe" = "~Т~үрі"
-# navigator/widgets/manager/manager/helpers.py:94
+# navigator/widgets/manager/manager/helpers.py:112
 "Erase {n} file" = ["{n} файлды жою", "{n} файлды жою"]
-# navigator/widgets/manager/manager/helpers.py:96
+# navigator/widgets/manager/manager/helpers.py:114
 "Move {n} file to {target}" = ["{n} файлды {target} ішіне жылжыту", "{n} файлды {target} ішіне жылжыту"]
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
 "Simple" = "Қарапайым"
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29
 "Detailed" = "Толық"
-# navigator/widgets/manager/manager/helpers.py:237
+# navigator/widgets/manager/manager/helpers.py:255
 "Not as root: the command runs as you" = "Root ретінде емес: пәрмен сіздің атыңыздан орындалады"
-# navigator/widgets/manager/manager/helpers.py:274
+# navigator/widgets/manager/manager/helpers.py:292
 "~L~ink" = "~С~ілтеме"
-# navigator/widgets/manager/manager/helpers.py:320
+# navigator/widgets/manager/manager/helpers.py:347
 "Needs the desktop's gio or KDE's kioclient command" = "Жұмыс үстелінің gio немесе KDE kioclient пәрмені қажет"
-# navigator/widgets/manager/manager/helpers.py:138
+# navigator/widgets/manager/manager/helpers.py:156
 "Hidden files are not shown" = "Жасырын файлдар көрсетілмейді"
-# navigator/widgets/manager/manager/helpers.py:140
+# navigator/widgets/manager/manager/helpers.py:158
 "The directories below are shown the same way" = "Төмендегі бумалар дәл солай көрсетіледі"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~R~emove this folder" = "Бұл буманы ~а~лу"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~A~dd this folder" = "Бұл буманы ~қ~осу"
-# navigator/widgets/manager/manager/helpers.py:91
+# navigator/widgets/manager/manager/helpers.py:109
 "Copy {name} to {target}" = "{name} файлын {target} ішіне көшіру"
-# navigator/widgets/manager/manager/helpers.py:117
+# navigator/widgets/manager/manager/helpers.py:135
 "Erasing the file" = "Файл жойылуда"
-# navigator/widgets/manager/manager/helpers.py:118
+# navigator/widgets/manager/manager/helpers.py:136
 "Erasing the directory" = "Бума жойылуда"
-# navigator/widgets/manager/manager/helpers.py:119
+# navigator/widgets/manager/manager/helpers.py:137
 "Moving to the Trash" = "Себетке жылжытылуда"
-# navigator/widgets/manager/manager/helpers.py:120
+# navigator/widgets/manager/manager/helpers.py:138
 "Changing attributes of" = "Атрибуттары өзгертілуде:"
-# navigator/widgets/manager/manager/helpers.py:134
+# navigator/widgets/manager/manager/helpers.py:152
 "View mode: {mode}" = "Көрініс режимі: {mode}"
-# navigator/widgets/manager/manager/helpers.py:186
+# navigator/widgets/manager/manager/helpers.py:204
 "Mounted now, not a bookmark" = "Қазір тіркелген, бетбелгі емес"
-# navigator/widgets/manager/manager/helpers.py:188
+# navigator/widgets/manager/manager/helpers.py:206
 "Not there now" = "Қазір онда жоқ"
-# navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/manager/manager/helpers.py:308
 "Not connected" = "Қосылмаған"
-# navigator/widgets/manager/manager/helpers.py:88
+# navigator/widgets/manager/manager/helpers.py:106
 "Erase {name}" = "{name} жою"
-# navigator/widgets/manager/manager/helpers.py:90
+# navigator/widgets/manager/manager/helpers.py:108
 "Move {name} to {target}" = "{name} файлын {target} ішіне жылжыту"
-# navigator/widgets/manager/manager/helpers.py:131
+# navigator/widgets/manager/manager/helpers.py:149
 "Sorted by {mode}, reversed" = "{mode} бойынша сұрыпталған, кері"
-# navigator/widgets/manager/manager/helpers.py:132
+# navigator/widgets/manager/manager/helpers.py:150
 "Sorted by {mode}" = "{mode} бойынша сұрыпталған"
-# navigator/widgets/manager/manager/helpers.py:136, navigator/widgets/manager/panel/modes.py:222
+# navigator/widgets/manager/manager/helpers.py:154, navigator/widgets/manager/panel/modes.py:223
 "Only files matching {mask} are shown" = "Тек {mask} сәйкес файлдар көрсетіледі"
-# navigator/widgets/manager/manager/helpers.py:325
+# navigator/widgets/manager/manager/helpers.py:352
 "~E~dit links..." = "Сілтемелерді ~т~үзету..."
-# navigator/widgets/manager/manager/helpers.py:311
+# navigator/widgets/manager/manager/helpers.py:329, navigator/widgets/manager/manager/helpers.py:338
 "Install {extra}" = "{extra} орнатыңыз"
-# navigator/widgets/manager/manager/links.py:190
+# navigator/widgets/manager/manager/links.py:201
 "Find hard links" = "Қатты сілтемелерді табу"
-# navigator/widgets/manager/manager/links.py:321
+# navigator/widgets/manager/manager/links.py:332
 "{n} link was left as it was:" = ["{n} сілтеме сол күйінде қалдырылды:", "{n} сілтеме сол күйінде қалдырылды:"]
-# navigator/widgets/manager/manager/links.py:203, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
+# navigator/widgets/manager/manager/links.py:214, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
 "Cancel search?" = "Іздеуді тоқтату керек пе?"
-# navigator/widgets/manager/manager/links.py:216, navigator/widgets/manager/manager/links.py:222
+# navigator/widgets/manager/manager/links.py:227, navigator/widgets/manager/manager/links.py:233
 "Links: {name}" = "Сілтемелер: {name}"
-# navigator/widgets/manager/manager/links.py:221
+# navigator/widgets/manager/manager/links.py:232
 "{found} of {count} names found" = "{count} атаудан {found} табылды"
-# navigator/widgets/manager/manager/links.py:307
+# navigator/widgets/manager/manager/links.py:318
 "a link on the way would lead elsewhere" = "жолдағы сілтеме басқа жерге апарар еді"
 # navigator/widgets/manager/manager/listings.py:113
 "Panelize" = "Панельге"
@@ -5055,7 +5085,7 @@ flag = "KZ"
 "Only in a file panel, not beside it" = "Тек файл панелінде, оның жанында емес"
 # navigator/widgets/manager/manager/manager.py:484
 "No files are tagged, and the cursor is on none" = "Ешбір файл белгіленбеген және курсор ешқайсысында емес"
-# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:398
+# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:416
 "The command line holds text: the key edits it" = "Пәрмен жолында мәтін бар: перне оны түзетеді"
 # navigator/widgets/manager/manager/manager.py:486
 "This drive cannot be written to" = "Бұл дискіге жазу мүмкін емес"
@@ -5081,7 +5111,7 @@ flag = "KZ"
 "fzf is not installed, or the shell is not bash or zsh" = "fzf орнатылмаған немесе shell bash не zsh емес"
 # navigator/widgets/manager/manager/manager.py:513, navigator/widgets/manager/manager/manager.py:713, navigator/widgets/manager/manager/manager.py:740
 "The cursor is not on a file" = "Курсор файлда емес"
-# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:381
+# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:399
 "Neither GIO nor KIO is installed" = "GIO да, KIO да орнатылмаған"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Ашатын графикалық жұмыс үстелі жоқ"
@@ -5117,7 +5147,7 @@ flag = "KZ"
 "The file clipboard is empty" = "Файл алмасу буфері бос"
 # navigator/widgets/manager/manager/manager.py:669
 "File Manager Setup's Del erases is off" = "Файл басқарушысы баптауында DEL файл(дар)ды жояды өшік"
-# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:339
+# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:349
 "The cursor is on no file" = "Курсор ешбір файлда емес"
 # navigator/widgets/manager/manager/manager.py:688
 "Not inside an archive" = "Мұрағат ішінде емес"
@@ -5139,15 +5169,15 @@ flag = "KZ"
 "Remembered directories" = "Есте сақталған бумалар"
 # navigator/widgets/manager/manager/navigation.py:220
 "~C~lose tree" = "Ағашты ~ж~абу"
-# navigator/widgets/manager/manager/navigation.py:354
+# navigator/widgets/manager/manager/navigation.py:362
 "Bookmarks" = "Бетбелгілер"
 # navigator/widgets/manager/manager/navigation.py:131
 "Store this directory\nas bookmark {slot}?" = "Бұл буманы\n{slot}-бетбелгі ретінде сақтау керек пе?"
-# navigator/widgets/manager/manager/navigation.py:339
+# navigator/widgets/manager/manager/navigation.py:340
 "A place inside an archive cannot be bookmarked" = "Мұрағат ішіндегі орынға бетбелгі қою мүмкін емес"
 # navigator/widgets/manager/manager/navigation.py:178
 "and below" = "және төмендегілер"
-# navigator/widgets/manager/manager/navigation.py:357
+# navigator/widgets/manager/manager/navigation.py:365
 "Label" = "Белгі"
 # navigator/widgets/manager/manager/navigation.py:186
 "Forget" = "Ұмыту"
@@ -5157,41 +5187,41 @@ flag = "KZ"
 "No directory has settings of its own" = "Ешбір буманың өз баптаулары жоқ"
 # navigator/widgets/manager/manager/navigation.py:77
 "Directory {place} is not there" = "{place} бумасы онда жоқ"
-# navigator/widgets/manager/manager/opening.py:448
+# navigator/widgets/manager/manager/opening.py:469
 "~I~nternal editor" = "~І~шкі редактор"
-# navigator/widgets/manager/manager/opening.py:543, navigator/widgets/manager/manager/opening.py:592
+# navigator/widgets/manager/manager/opening.py:564, navigator/widgets/manager/manager/opening.py:613
 "No such directory" = "Мұндай бума жоқ"
-# navigator/widgets/manager/manager/opening.py:606
+# navigator/widgets/manager/manager/opening.py:627
 "$EDITOR edits a file on another drive only once it is there" = "$EDITOR басқа дискідегі файлды тек ол осында келгеннен кейін түзетеді"
-# navigator/widgets/manager/manager/opening.py:450
+# navigator/widgets/manager/manager/opening.py:471
 "Choose editor" = "Редакторды таңдаңыз"
-# navigator/widgets/manager/manager/opening.py:74
+# navigator/widgets/manager/manager/opening.py:76
 "Reading file attributes" = "Файл атрибуттары оқылуда"
-# navigator/widgets/manager/manager/opening.py:349, navigator/widgets/manager/manager/opening.py:279, navigator/widgets/manager/manager/opening.py:297 ...
+# navigator/widgets/manager/manager/opening.py:370, navigator/widgets/manager/manager/opening.py:300, navigator/widgets/manager/manager/opening.py:318 ...
 "Cannot view file" = "Файлды қарау мүмкін емес"
-# navigator/widgets/manager/manager/opening.py:298, navigator/widgets/manager/manager/opening.py:273, navigator/widgets/manager/manager/opening.py:312
+# navigator/widgets/manager/manager/opening.py:319, navigator/widgets/manager/manager/opening.py:294, navigator/widgets/manager/manager/opening.py:333
 "{name}: not a dBase or SQLite file" = "{name}: dBase немесе SQLite файлы емес"
 # navigator/widgets/manager/manager/panel_options.py:97
 "Branch: {path}" = "Тармақ: {path}"
-# navigator/widgets/manager/manager/renaming.py:248
+# navigator/widgets/manager/manager/renaming.py:269, navigator/widgets/manager/manager/renaming.py:240, navigator/widgets/manager/manager/renaming.py:104
 "Rename" = "Қайта атау"
-# navigator/widgets/manager/manager/renaming.py:100
+# navigator/widgets/manager/manager/renaming.py:112
 "a name cannot hold a /" = "атта / болмауы керек"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "Панельдер өлшемін өзгерту үшін сүйреңіз"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "Файл басқарушысы {left},{right}"
-# navigator/widgets/manager/manager/undo_trash.py:300
+# navigator/widgets/manager/manager/undo_trash.py:348
 "Do you wish to empty the Trash?\n{n} item will be erased for good." = ["Себетті босатқыңыз келе ме?\n{n} элемент біржола жойылады.", "Себетті босатқыңыз келе ме?\n{n} элемент біржола жойылады."]
-# navigator/widgets/manager/manager/undo_trash.py:133
+# navigator/widgets/manager/manager/undo_trash.py:161
 "{n} entry changed since the copy, kept:" = ["Көшіруден кейін {n} жазба өзгерді, сақталды:", "Көшіруден кейін {n} жазба өзгерді, сақталды:"]
-# navigator/widgets/manager/manager/undo_trash.py:217
+# navigator/widgets/manager/manager/undo_trash.py:250
 "{name} is not empty any more" = "{name} енді бос емес"
-# navigator/widgets/manager/manager/undo_trash.py:219
+# navigator/widgets/manager/manager/undo_trash.py:252
 "Cannot remove directory {name}: {error}" = "{name} бумасын алу мүмкін емес: {error}"
-# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:651
+# navigator/widgets/manager/manager/undo_trash.py:346, navigator/widgets/manager/manager/undo_trash.py:350, navigator/widgets/shell/commands.py:651
 "Empty Trash" = "Себетті босату"
-# navigator/widgets/manager/manager/undo_trash.py:298
+# navigator/widgets/manager/manager/undo_trash.py:346
 "The Trash is empty" = "Себет бос"
 # navigator/widgets/manager/panel/drag.py:80
 "{n} selected file" = ["{n} таңдалған файл", "{n} таңдалған файл"]
@@ -5201,7 +5231,7 @@ flag = "KZ"
 "No files selected" = "Ешбір файл таңдалмаған"
 # navigator/widgets/manager/panel/info_lines.py:59
 "~{n:,}({packed:,})~ byte" = ["~{n:,}({packed:,})~ байт", "~{n:,}({packed:,})~ байт"]
-# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1173
+# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1211
 "~{n:,}~ free byte on ~{mount}" = ["~{n:,}~ байт бос, ~{mount}", "~{n:,}~ байт бос, ~{mount}"]
 # navigator/widgets/manager/panel/info_lines.py:137
 "~Packed:~ {packed} ~Ratio:~ {ratio}" = "~Сығылған:~ {packed} ~Арақатынас:~ {ratio}"
@@ -5211,37 +5241,37 @@ flag = "KZ"
 "an unknown place" = "белгісіз орын"
 # navigator/widgets/manager/panel/info_lines.py:157, navigator/widgets/manager/panel/info_lines.py:226
 "From {path}, deleted {when}" = "{path} ішінен, жойылған {when}"
-# navigator/widgets/manager/panel/modes.py:213
+# navigator/widgets/manager/panel/modes.py:214
 "A read-only file system: nothing here can be changed" = "Тек оқуға арналған файл жүйесі: мұнда ештеңені өзгерту мүмкін емес"
-# navigator/widgets/manager/panel/modes.py:284
-"The file's name" = "Файл аты"
-# navigator/widgets/manager/panel/modes.py:285
-"The file's size" = "Файл өлшемі"
-# navigator/widgets/manager/panel/modes.py:286
-"The size packed in the archive" = "Мұрағаттағы сығылған өлшем"
-# navigator/widgets/manager/panel/modes.py:287
-"The packed size as a percentage of the original" = "Сығылған өлшем бастапқысының пайызы ретінде"
 # navigator/widgets/manager/panel/modes.py:288
-"Permissions: the owner's, the group's and others'" = "Рұқсаттар: иесінікі, топтікі және басқалардікі"
+"The file's name" = "Файл аты"
 # navigator/widgets/manager/panel/modes.py:289
-"How many names the file has: its hard links" = "Файлдың неше аты бар: оның қатты сілтемелері"
+"The file's size" = "Файл өлшемі"
 # navigator/widgets/manager/panel/modes.py:290
-"The owner and group" = "Иесі және топ"
+"The size packed in the archive" = "Мұрағаттағы сығылған өлшем"
 # navigator/widgets/manager/panel/modes.py:291
+"The packed size as a percentage of the original" = "Сығылған өлшем бастапқысының пайызы ретінде"
+# navigator/widgets/manager/panel/modes.py:292
+"Permissions: the owner's, the group's and others'" = "Рұқсаттар: иесінікі, топтікі және басқалардікі"
+# navigator/widgets/manager/panel/modes.py:293
+"How many names the file has: its hard links" = "Файлдың неше аты бар: оның қатты сілтемелері"
+# navigator/widgets/manager/panel/modes.py:294
+"The owner and group" = "Иесі және топ"
+# navigator/widgets/manager/panel/modes.py:295
 "When the file was last modified" = "Файл соңғы рет қашан өзгертілді"
-# navigator/widgets/manager/panel/modes.py:216
+# navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "Бұл бума өз сұрыптауын, көрінісін және файл маскасын сақтайды"
-# navigator/widgets/manager/panel/modes.py:233
+# navigator/widgets/manager/panel/modes.py:234
 "{n} commit ahead of its upstream" = ["upstream-нан {n} commit алда", "upstream-нан {n} commit алда"]
-# navigator/widgets/manager/panel/modes.py:235
+# navigator/widgets/manager/panel/modes.py:236
 "{n} commit behind its upstream" = ["upstream-нан {n} commit артта", "upstream-нан {n} commit артта"]
-# navigator/widgets/manager/panel/modes.py:174
+# navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "Шерту {order} бойынша сұрыптайды"
-# navigator/widgets/manager/panel/modes.py:218
+# navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "{path} және төмендегілер үшін есте сақталған баптаулармен көрсетілген"
-# navigator/widgets/manager/panel/modes.py:229
+# navigator/widgets/manager/panel/modes.py:230
 "Git work tree, HEAD detached at {commit}" = "Git жұмыс ағашы, HEAD {commit} ішінде бөлінген"
-# navigator/widgets/manager/panel/modes.py:231
+# navigator/widgets/manager/panel/modes.py:232
 "Git work tree, on {branch}" = "Git жұмыс ағашы, {branch} ішінде"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "Алмасу ~б~уферінен қою"
@@ -5289,21 +5319,21 @@ flag = "KZ"
 "View mode: simple, detailed or list" = "Көрініс режимі: қарапайым, толық немесе тізім"
 # navigator/widgets/manager/panel/option_items.py:57
 "Sort order" = "Сұрыптау"
-# navigator/widgets/manager/panel/painting.py:192
+# navigator/widgets/manager/panel/painting.py:215
 "R/O" = "R/O"
-# navigator/widgets/manager/panel/painting.py:466
+# navigator/widgets/manager/panel/painting.py:503
 "Reading directory..." = "Бума оқылуда..."
-# navigator/widgets/manager/panel/painting.py:497, navigator/lib/drives/base.py
+# navigator/widgets/manager/panel/painting.py:537, navigator/lib/drives/base.py
 "Packed" = "Сығылған"
-# navigator/widgets/manager/panel/painting.py:498
+# navigator/widgets/manager/panel/painting.py:538
 "%" = "%"
-# navigator/widgets/manager/panel/panel.py:1154
+# navigator/widgets/manager/panel/panel.py:1192
 "Clipboard: ~{n}~ file to move" = ["Буфер: жылжытылатын ~{n}~ файл", "Буфер: жылжытылатын ~{n}~ файл"]
-# navigator/widgets/manager/panel/panel.py:1156
+# navigator/widgets/manager/panel/panel.py:1194
 "Clipboard: ~{n}~ file to copy" = ["Буфер: көшірілетін ~{n}~ файл", "Буфер: көшірілетін ~{n}~ файл"]
-# navigator/widgets/manager/panel/panel.py:1164
+# navigator/widgets/manager/panel/panel.py:1202
 "Total: ~{n:,}~ file with {total}" = ["Барлығы: ~{n:,}~ файл, {total}", "Барлығы: ~{n:,}~ файл, {total}"]
-# navigator/widgets/manager/panel/panel.py:1175
+# navigator/widgets/manager/panel/panel.py:1213
 "~{size}~ free on ~{mount}" = "~{size}~ бос, ~{mount}"
 # navigator/widgets/manager/panel/quick_search.py:106
 "Search:" = "Іздеу:"
@@ -5441,6 +5471,38 @@ flag = "KZ"
 "Cannot make {path}: {error}" = "{path} жасау мүмкін емес: {error}"
 # navigator/widgets/setup/key_bindings_dialog/key_bindings_dialog.py:160
 "{key} is the global key for {command}, which is\nlooked at first. Bind it here anyway?" = "{key} {command} үшін жалпы перне және\nалдымен тексеріледі. Бәрібір осында тағайындау керек пе?"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:59, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:75
+"No plugins" = "Плагиндер жоқ"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:76
+"No release of it is for this Navigator, Python or machine." = "Бұл Navigator, Python немесе машина үшін шығарылымы жоқ."
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:52
+"(installed: {version})" = "(орнатылған: {version})"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:34
+"Removed after a restart" = "Қайта қосқанда жойылады"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:36
+"Off after a restart" = "Қайта қосқанда өшеді"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:38
+"On after a restart" = "Қайта қосқанда қосылады"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:46
+"Not for this Navigator" = "Бұл Navigator үшін емес"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:169
+"{source} comes from no plugin index, and a plugin runs with your rights. Install it?" = "{source} плагиндер каталогынан емес, ал плагин сіздің құқықтарыңызбен жұмыс істейді. Орнату керек пе?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:77
+"Changes take effect when Navigator restarts." = "Өзгерістер Navigator қайта іске қосылғанда күшіне енеді."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:40
+"{version} after a restart" = "Қайта қосқанда {version}"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:183
+"Reading the plugin index" = "Плагиндер каталогын оқу"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:162, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:170
+"Install plugin" = "Плагинді орнату"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:163
+"~W~heel, zip or https:// address" = "Wheel, zip ~ф~айлы немесе https:// мекенжайы"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:198
+"Installing {name}" = "{name} орнатылуда"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:149
+"Also remove its settings, tables and files?" = "Оның баптаулары, кестелері мен файлдары да жойылсын ба?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:145
+"Remove {name}?" = "{name} жойылсын ба?"
 # navigator/widgets/setup/savers_page/savers_page.py:33
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Экран демалғанда кезекпен жұмыс істейтін сақтағыштар; Алу курсордағыны алады"
 # navigator/widgets/setup/savers_page/savers_page.py:34
@@ -5497,7 +5559,7 @@ flag = "KZ"
 "Open project" = "Жобаны ашу"
 # navigator/widgets/shell/commands.py:168
 "Open recent project" = "Соңғы жобаны ашу"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:477, navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
 "Projects" = "Жобалар"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Тіркеу"
@@ -5549,65 +5611,65 @@ flag = "KZ"
 "Screen Rest" = "Экран демалысы"
 # navigator/widgets/shell/commands.py:784
 "System Setup" = "Жүйені баптау"
-# navigator/widgets/shell/commands.py:825
+# navigator/widgets/shell/commands.py:833
 "File Manager Setup" = "Файл басқарушысын баптау"
-# navigator/widgets/shell/commands.py:831
+# navigator/widgets/shell/commands.py:839
 "Information Panel" = "Ақпарат панелі"
-# navigator/widgets/shell/commands.py:837
+# navigator/widgets/shell/commands.py:845
 "Column Defaults" = "Баған әдепкілері"
-# navigator/widgets/shell/commands.py:843
+# navigator/widgets/shell/commands.py:851
 "Highlight Groups" = "Бөлектеу топтары"
-# navigator/widgets/shell/commands.py:849
+# navigator/widgets/shell/commands.py:857
 "Quick Run File" = "Quick Run файлы"
-# navigator/widgets/shell/commands.py:855
+# navigator/widgets/shell/commands.py:863
 "Extension File" = "Кеңейтімдер файлы"
-# navigator/widgets/shell/commands.py:861
-"Highlight File" = "Бөлектеу файлы"
 # navigator/widgets/shell/commands.py:869
-"Language Servers File" = "Тіл серверлері файлы"
+"Highlight File" = "Бөлектеу файлы"
 # navigator/widgets/shell/commands.py:877
+"Language Servers File" = "Тіл серверлері файлы"
+# navigator/widgets/shell/commands.py:885
 "Macro File" = "Макрос файлы"
-# navigator/widgets/shell/commands.py:883
+# navigator/widgets/shell/commands.py:891
 "Viewers" = "Қарау құралдары"
-# navigator/widgets/shell/commands.py:889
+# navigator/widgets/shell/commands.py:897
 "Editors" = "Редакторлар"
-# navigator/widgets/shell/commands.py:907
+# navigator/widgets/shell/commands.py:915
 "Panel Defaults" = "Панель әдепкілері"
-# navigator/widgets/shell/commands.py:917
+# navigator/widgets/shell/commands.py:925
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:929
-"Term" = "Term"
 # navigator/widgets/shell/commands.py:937
+"Term" = "Term"
+# navigator/widgets/shell/commands.py:945
 "Docker shell" = "Docker shell"
-# navigator/widgets/shell/commands.py:944
-"Podman shell" = "Podman shell"
 # navigator/widgets/shell/commands.py:952
+"Podman shell" = "Podman shell"
+# navigator/widgets/shell/commands.py:960
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:961
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:968
-"Podman" = "Podman"
-# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
-"Android" = "Android"
 # navigator/widgets/shell/commands.py:987
+"Docker" = "Docker"
+# navigator/widgets/shell/commands.py:994
+"Podman" = "Podman"
+# navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
+"Android" = "Android"
+# navigator/widgets/shell/commands.py:1013
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:996
+# navigator/widgets/shell/commands.py:1022
 "Discon" = "Ажырату"
-# navigator/widgets/shell/commands.py:1005
+# navigator/widgets/shell/commands.py:1031
 "Unroot" = "Unroot"
-# navigator/widgets/shell/commands.py:1014
+# navigator/widgets/shell/commands.py:1040
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1029
+# navigator/widgets/shell/commands.py:1055
 "Comms" = "Байланыс"
-# navigator/widgets/shell/commands.py:1037
+# navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1046
+# navigator/widgets/shell/commands.py:1072
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1058
+# navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1066
+# navigator/widgets/shell/commands.py:1092
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1077
+# navigator/widgets/shell/commands.py:1103
 "Backgr" = "Фон"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Root shell: root қатынауы жабылғанша пәрмендер root ретінде орындалады"
@@ -5695,7 +5757,7 @@ flag = "KZ"
 "It closes after {n} idle minute" = ["{n} минут бос тұрғаннан кейін жабылады", "{n} минут бос тұрғаннан кейін жабылады"]
 # navigator/widgets/shell/root_mark.py:60
 "Click, or {menu}, to close it now" = "Қазір жабу үшін шертіңіз немесе {menu}"
-# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:544
+# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "~R~oot қатынауын жабу"
 # navigator/widgets/shell/service_list/service_list.py:46
 "Unit" = "Бірлік"
@@ -5775,111 +5837,109 @@ flag = "KZ"
 "Not a palette:\n{error}" = "Палитра емес:\n{error}"
 # navigator/widgets/shell/shell/console_keys.py:75
 "Use arrows to move area\nUse Shift-Arrows to change area size\n\nAfter selecting press Enter to place\narea image into the clipboard" = "Аймақты жылжыту үшін бағыттауыштарды қолданыңыз\nӨлшемді өзгерту үшін Shift-бағыттауыштарды қолданыңыз\n\nТаңдағаннан кейін аймақ суретін\nалмасу буферіне қою үшін Enter басыңыз"
-# navigator/widgets/shell/shell/links.py:471, navigator/widgets/shell/shell/links.py:464
+# navigator/widgets/shell/shell/links.py:485, navigator/widgets/shell/shell/links.py:478
 "Disconnect" = "Ажырату"
-# navigator/widgets/shell/shell/links.py:545
+# navigator/widgets/shell/shell/links.py:559
 "End root access now; the console goes back to your own shell" = "Root қатынауын қазір аяқтау; консоль өз shell-іңізге қайтады"
-# navigator/widgets/shell/shell/links.py:227, navigator/widgets/shell/shell/links.py:509
-"{protocol} link" = "{protocol} байланысы"
-# navigator/widgets/shell/shell/links.py:462
+# navigator/widgets/shell/shell/links.py:476
 "Close the {protocol} connection to {host}?" = "{host} хостымен {protocol} байланысын жабу керек пе?"
-# navigator/widgets/shell/shell/links.py:504
+# navigator/widgets/shell/shell/links.py:518
 "Remote drive {name} is not accessible: {reason}" = "{name} қашықтағы дискісіне қатынау жоқ: {reason}"
-# navigator/widgets/shell/shell/links.py:260
+# navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Құпиясөз кілттер қоймасында сақталмады: {reason}"
-# navigator/widgets/shell/shell/links.py:281
+# navigator/widgets/shell/shell/links.py:295
 "Wrong password for rclone's configuration. Try again:" = "rclone конфигурациясының құпиясөзі қате. Қайталаңыз:"
-# navigator/widgets/shell/shell/links.py:282
+# navigator/widgets/shell/shell/links.py:296
 "Password for rclone's configuration:" = "rclone конфигурациясының құпиясөзі:"
-# navigator/widgets/shell/shell/links.py:293
+# navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "{key} үшін құпия фраза қате. Қайталаңыз:"
-# navigator/widgets/shell/shell/links.py:294
+# navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "{key} үшін құпия фраза:"
-# navigator/widgets/shell/shell/links.py:276
+# navigator/widgets/shell/shell/links.py:290
 "Wrong secret key for {who}. Try again:" = "{who} үшін құпия кілт қате. Қайталаңыз:"
-# navigator/widgets/shell/shell/links.py:277
+# navigator/widgets/shell/shell/links.py:291
 "Secret key for {who}:" = "{who} үшін құпия кілт:"
-# navigator/widgets/shell/shell/links.py:252
+# navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "{protocol} арқылы {host} хостына қосылуда"
-# navigator/widgets/shell/shell/links.py:284
+# navigator/widgets/shell/shell/links.py:298
 "Wrong {protocol} password for {who}. Try again:" = "{who} үшін {protocol} құпиясөзі қате. Қайталаңыз:"
-# navigator/widgets/shell/shell/links.py:285
+# navigator/widgets/shell/shell/links.py:299
 "{protocol} password for {who}:" = "{who} үшін {protocol} құпиясөзі:"
-# navigator/widgets/shell/shell/links.py:577
+# navigator/widgets/shell/shell/links.py:591
 "The console could not be made root's: {reason}" = "Консольді root-тікі ету мүмкін болмады: {reason}"
 # navigator/widgets/shell/shell/running.py:237
 "Elapsed time: {time}" = "Өткен уақыт: {time}"
 # navigator/widgets/shell/shell/running.py:197
 "No file manager is open to panelize into" = "Панельге шығару үшін ашық файл басқарушысы жоқ"
-# navigator/widgets/shell/shell/shell.py:309
+# navigator/widgets/shell/shell/shell.py:319
 "Interface Setup hides the command line" = "Интерфейс баптауы пәрмен жолын жасырады"
-# navigator/widgets/shell/shell/shell.py:310
+# navigator/widgets/shell/shell/shell.py:320
 "No file panels are open" = "Ашық файл панельдері жоқ"
-# navigator/widgets/shell/shell/shell.py:348
+# navigator/widgets/shell/shell/shell.py:358
 "No connection is open" = "Ашық байланыс жоқ"
-# navigator/widgets/shell/shell/shell.py:363
+# navigator/widgets/shell/shell/shell.py:381
 "No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "Root-қа жол жоқ: Жүйені баптаудағы Root қатынауы Ұсынбау дейді, немесе sudo мен pkexec жоқ"
-# navigator/widgets/shell/shell/shell.py:413
+# navigator/widgets/shell/shell/shell.py:431
 "A command is still running" = "Пәрмен әлі орындалуда"
-# navigator/widgets/shell/shell/shell.py:308
+# navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Көріністер тек редакторда бар"
-# navigator/widgets/shell/shell/shell.py:314
+# navigator/widgets/shell/shell/shell.py:324
 "There is no /proc to read processes from" = "Процестерді оқу үшін /proc жоқ"
-# navigator/widgets/shell/shell/shell.py:322
+# navigator/widgets/shell/shell/shell.py:332
 "There is no /proc/stat to read the processors from" = "Процессорларды оқу үшін /proc/stat жоқ"
-# navigator/widgets/shell/shell/shell.py:357
+# navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Ашық root қатынауы жоқ"
-# navigator/widgets/shell/shell/shell.py:362
+# navigator/widgets/shell/shell/shell.py:380
 "Navigator runs as root already" = "Navigator бұрыннан root ретінде жұмыс істеуде"
-# navigator/widgets/shell/shell/shell.py:367
+# navigator/widgets/shell/shell/shell.py:385
 "Nothing is running in the background" = "Фонда ештеңе жұмыс істемейді"
-# navigator/widgets/shell/shell/shell.py:387
+# navigator/widgets/shell/shell/shell.py:405
 "Only in a file panel or the console" = "Тек файл панелінде немесе консольде"
-# navigator/widgets/shell/shell/shell.py:395
+# navigator/widgets/shell/shell/shell.py:413
 "File Manager Setup's Space toggles is off" = "Файл басқарушысы баптауында SPACE таңдауды ауыстырады өшік"
-# navigator/widgets/shell/shell/shell.py:408
+# navigator/widgets/shell/shell/shell.py:426
 "The command line is empty" = "Пәрмен жолы бос"
-# navigator/widgets/shell/shell/shell.py:412
+# navigator/widgets/shell/shell/shell.py:430
 "File Manager Setup's Use arrows is off" = "Файл басқарушысы баптауында ←/→ пернелерін қолдану өшік"
-# navigator/widgets/shell/shell/shell.py:354
+# navigator/widgets/shell/shell/shell.py:372
 "The {command} command is not installed" = "{command} пәрмені орнатылмаған"
-# navigator/widgets/shell/shell/shell.py:419
+# navigator/widgets/shell/shell/shell.py:437
 "The shell cannot complete" = "Shell толықтыра алмайды"
-# navigator/widgets/shell/shell/shell.py:197
+# navigator/widgets/shell/shell/shell.py:199
 "No desktop has been saved" = "Ешбір жұмыс үстелі сақталмаған"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "User menu (global)" = "Пайдаланушы мәзірі (жалпы)"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "Local menu" = "Жергілікті мәзір"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "User menu (local)" = "Пайдаланушы мәзірі (жергілікті)"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "Global menu" = "Жалпы мәзір"
 # navigator/widgets/shell/shell/user_menu.py:111
 "Cannot edit {path}: {error}" = "{path} түзету мүмкін емес: {error}"
 # navigator/widgets/shell/shell/user_menu.py:138
 "File {name} not found" = "{name} файлы табылмады"
-# navigator/widgets/shell/shell/user_menu.py:293
+# navigator/widgets/shell/shell/user_menu.py:295
 "Cannot write the menu's script: {error}" = "Мәзір скриптін жазу мүмкін емес: {error}"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File View History" = "Файлдарды қарау тарихы"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File Edit History" = "Файлдарды өңдеу тарихы"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track viewing history" = "Қарау тарихын бақылау"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Өңдеу тарихын бақылау"
-# navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/shell/utilities.py:502
 "No project has been opened yet" = "Әлі ешбір жоба ашылмаған"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Файлды қарау"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "Edit file" = "Файлды өңдеу"
-# navigator/widgets/shell/shell/utilities.py:415
+# navigator/widgets/shell/shell/utilities.py:443
 "Set the interface option\n\"{option}\" ON first" = "Алдымен интерфейс параметрін\n\"{option}\" ҚОСЫҢЫЗ"
-# navigator/widgets/shell/shell/utilities.py:282
+# navigator/widgets/shell/shell/utilities.py:308
 "Cannot save the key bindings: {error}" = "Перне тағайындауларын сақтау мүмкін емес: {error}"
-# navigator/widgets/shell/shell/utilities.py:387
+# navigator/widgets/shell/shell/utilities.py:415
 "Cannot save the settings: {error}" = "Баптауларды сақтау мүмкін емес: {error}"
 # navigator/widgets/shell/terminal_window/terminal_window.py:30
 "exit status {status}" = "шығу күйі {status}"
@@ -6137,21 +6197,21 @@ flag = "KZ"
 "{shown} of {lines} lines" = "{lines} жолдан {shown}"
 # navigator/widgets/viewer/file_viewer/file_viewer.py:239
 "Lines: {pattern}" = "Жолдар: {pattern}"
-# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:438
 "No lines match" = "Ешбір жол сәйкес емес"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"Markdown" = "Markdown"
-# navigator/widgets/viewer/file_viewer/markup_view.py:98
+# navigator/widgets/viewer/file_viewer/markup_view.py:100
 "Not a markup file, or too big to render" = "Белгілеу файлы емес немесе өңдеуге тым үлкен"
-# navigator/widgets/viewer/file_viewer/markup_view.py:66, navigator/widgets/viewer/file_viewer/markup_view.py:228, navigator/lib/drives/base.py
+# navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "Сурет"
-# navigator/widgets/viewer/file_viewer/markup_view.py:72
+# navigator/widgets/viewer/file_viewer/markup_view.py:73
 "reST" = "reST"
-# navigator/widgets/viewer/file_viewer/markup_view.py:94
-"This terminal draws no pictures" = "Бұл терминал сурет салмайды"
+# navigator/widgets/viewer/file_viewer/markup_view.py:75
+"Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
+"This terminal draws no pictures" = "Бұл терминал сурет салмайды"
+# navigator/widgets/viewer/file_viewer/markup_view.py:98
 "Too big to show as a picture" = "Сурет ретінде көрсетуге тым үлкен"
-# navigator/widgets/viewer/file_viewer/markup_view.py:227
+# navigator/widgets/viewer/file_viewer/markup_view.py:229
 "{format} {width}×{height}" = "{format} {width}×{height}"
 # navigator/widgets/viewer/file_viewer/painting.py:311, navigator/widgets/viewer/file_viewer/painting.py:300
 "Reading..." = "Оқылуда..."
@@ -6161,33 +6221,33 @@ flag = "KZ"
 "Byte {hex}, decimal {decimal}, octal {octal}, binary {binary}" = "Байт {hex}, ондық {decimal}, сегіздік {octal}, екілік {binary}"
 # navigator/widgets/viewer/file_viewer/painting.py:278
 "Character {char}" = "Таңба {char}"
-# navigator/widgets/viewer/file_window/file_window.py:598, navigator/widgets/viewer/viewer_host.py:296
+# navigator/widgets/viewer/file_window/file_window.py:606, navigator/widgets/viewer/viewer_host.py:305
 "Only in the text view" = "Тек мәтін көрінісінде"
-# navigator/widgets/viewer/file_window/file_window.py:326
+# navigator/widgets/viewer/file_window/file_window.py:334
 "This file has no size to follow" = "Бұл файлдың бақылайтын өлшемі жоқ"
-# navigator/widgets/viewer/file_window/file_window.py:328
+# navigator/widgets/viewer/file_window/file_window.py:336
 "Not for a copy fetched from elsewhere" = "Басқа жерден алынған көшірме үшін емес"
-# navigator/widgets/viewer/file_window/file_window.py:330
+# navigator/widgets/viewer/file_window/file_window.py:338
 "Not while bytes typed over are not stored" = "Үстінен жазылған байттар сақталмайынша емес"
-# navigator/widgets/viewer/file_window/file_window.py:332, navigator/widgets/viewer/file_window/file_window.py:622, navigator/widgets/viewer/file_window/file_window.py:617 ...
+# navigator/widgets/viewer/file_window/file_window.py:340, navigator/widgets/viewer/file_window/file_window.py:630, navigator/widgets/viewer/file_window/file_window.py:625 ...
 "Not while the markup is rendered" = "Белгілеу өңделген күйде емес"
-# navigator/widgets/viewer/file_window/file_window.py:600, navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/viewer_host.py:300
+# navigator/widgets/viewer/file_window/file_window.py:608, navigator/widgets/viewer/file_window/file_window.py:628, navigator/widgets/viewer/viewer_host.py:309
 "Not while lines are filtered" = "Жолдар сүзілгенде емес"
 # navigator/widgets/viewer/file_window/file_window.py:85
 "View - {path}" = "Қарау - {path}"
-# navigator/widgets/viewer/file_window/file_window.py:595
+# navigator/widgets/viewer/file_window/file_window.py:603
 "Nothing has been typed over in hex" = "Hex-те ештеңе үстінен жазылмаған"
-# navigator/widgets/viewer/file_window/file_window.py:611
+# navigator/widgets/viewer/file_window/file_window.py:619
 "Not for a file read across a network" = "Желі арқылы оқылған файл үшін емес"
-# navigator/widgets/viewer/file_window/file_window.py:612, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
+# navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
 "Nothing is open" = "Ештеңе ашық емес"
 # navigator/widgets/viewer/file_window/file_window.py:229
 "Information was modified. Save changes?" = "Ақпарат өзгертілді. Өзгерістерді сақтау керек пе?"
-# navigator/widgets/viewer/file_window/file_window.py:267, navigator/widgets/viewer/file_window/file_window.py:279
+# navigator/widgets/viewer/file_window/file_window.py:274, navigator/widgets/viewer/file_window/file_window.py:286
 "Could not write to file {path}: {error}" = "{path} файлына жазу мүмкін болмады: {error}"
-# navigator/widgets/viewer/file_window/file_window.py:508
+# navigator/widgets/viewer/file_window/file_window.py:516
 "Not a tree" = "Ағаш емес"
-# navigator/widgets/viewer/file_window/file_window.py:274
+# navigator/widgets/viewer/file_window/file_window.py:281
 "{path} has changed since it was opened. Nothing was written." = "{path} ашылғаннан бері өзгерді. Ештеңе жазылмады."
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.py:41
 "Not a regular expression: {error}" = "Регуляр өрнек емес: {error}"
@@ -6199,7 +6259,7 @@ flag = "KZ"
 "Nothing is under the cursor" = "Курсор астында ештеңе жоқ"
 # navigator/widgets/viewer/struct_window/struct_window.py:56
 "{format} View - {path}" = "{format} көрінісі - {path}"
-# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:306
+# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:315
 "Nothing has been searched for yet" = "Әлі ештеңе ізделмеген"
 # navigator/widgets/viewer/struct_window/struct_window.py:210
 "Line {line}, column {column}: {message}" = "{line}-жол, {column}-баған: {message}"
@@ -6207,7 +6267,7 @@ flag = "KZ"
 "Too many nodes to open at once: open the branches one by one" = "Бірден ашуға түйіндер тым көп: тармақтарды бір-бірлеп ашыңыз"
 # navigator/widgets/viewer/struct_window/struct_window.py:190
 "Too big to show as a tree: more than {size} MiB" = "Ағаш ретінде көрсетуге тым үлкен: {size} MiB-тан көп"
-# navigator/widgets/viewer/viewer_host.py:298
+# navigator/widgets/viewer/viewer_host.py:307
 "Only in the hex and dump views" = "Тек hex және dump көріністерінде"
 # navigator/widgets/viewer/viewer_host.py:122
 "Save the file translated\nfrom {encoding} to UTF-8?" = "Файлды {encoding} кодтауынан UTF-8-ге\nтүрлендіріп сақтау керек пе?"

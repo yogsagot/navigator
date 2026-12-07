@@ -59,7 +59,7 @@ flag = "GR"
 "~U~RI" = "~U~RI"
 # navigator/widgets/drives/link_manager/link_manager.nml:146
 "ssh opt~i~ons" = "Επιλογές ss~h~"
-# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards..." = "Πρ~ο~ωθήσεις..."
 # navigator/widgets/drives/link_manager/link_manager.nml:168
 "Copy ~k~ey..." = "Αντιγρ. ~κ~λειδιού"
@@ -131,7 +131,7 @@ flag = "GR"
 "Save ~a~s..." = "Αποθήκευση ~ω~ς..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "Αποθήκευση ό~λ~ων..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:593
 "New ~v~iew" = "Νέα πρ~ο~βολή"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "Άνοιγμα ενός ακόμη παραθύρου σε αυτό το κείμενο"
@@ -391,15 +391,15 @@ flag = "GR"
 "Auto~i~ndent" = "Αυτόματη ~ε~σοχή"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
 "~A~uto wrap" = "Αυτόματη ~α~λλαγή γραμμής"
-# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~J~ustify on wrap" = "~Σ~τοίχιση στην αλλαγή"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
 "Widen a wrapped line to the margin" = "Επέκταση της γραμμής που αναδιπλώθηκε ως το περιθώριο"
-# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~V~ertical blocks" = "~Κ~άθετα μπλοκ"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
 "Mark column blocks instead of line ones" = "Σήμανση μπλοκ στηλών αντί για μπλοκ γραμμών"
-# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Opti~m~al fill" = "~Β~έλτιστο γέμισμα"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
 "Write blanks as tabs where they reach a tab stop" = "Εγγραφή κενών ως tab όπου φτάνουν σε στάση tab"
@@ -413,7 +413,7 @@ flag = "GR"
 "Show long lines wrapped at the edge, the text unchanged" = "Εμφάνιση μεγάλων γραμμών αναδιπλωμένων στην άκρη, το κείμενο αμετάβλητο"
 # navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "~Δ~ιαιρεμένη προεπισκόπηση"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
 "Show a Markdown or HTML text rendered beside itself" = "Εμφάνιση κειμένου Markdown ή HTML αποδοσμένου δίπλα στον εαυτό του"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "Α~ρ~ιθμοί γραμμών"
@@ -477,9 +477,9 @@ flag = "GR"
 "~L~ine number" = "~Γ~ραμμή"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:13
 "Format Margins" = "Περιθώρια"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:70
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:72
 "~L~eft margin" = "Αρ. περι~θ~ώριο"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:82
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:84
 "~R~ight margin" = "~Δ~εξί περιθώριο"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:40
 "~P~aragraph" = "Π~α~ράγραφος"
@@ -571,7 +571,7 @@ flag = "GR"
 "File system flags, such as immutable and append-only" = "Σημαίες συστήματος αρχείων, όπως αμετάβλητο και μόνο προσθήκη"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:77
 "Mode" = "Λειτουργία"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:35 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:43 ...
 "O~w~ner" = "~Κ~άτοχος"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:100
 "Others" = "Άλλοι"
@@ -591,11 +591,11 @@ flag = "GR"
 "In a directory, only a file's owner may delete or rename it" = "Σε κατάλογο μόνο ο κάτοχος ενός αρχείου μπορεί να το διαγράψει ή να το μετονομάσει"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:125
 "~O~ctal" = "~Ο~κταδικό"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:124
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:135
 "~U~ser" = "~Χ~ρήστης"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:154, navigator/widgets/setup/colors_dialog/colors_dialog.nml:30
 "~G~roup" = "Ο~μ~άδα"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:35
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:43
 "~D~ate" = "~Η~μερομηνία"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:179, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/setup/country_page/country_page.nml:49 ...
 "~T~ime" = "Ώ~ρ~α"
@@ -737,7 +737,7 @@ flag = "GR"
 "C~R~ (classic Mac)" = "C~R~ (κλασικό Mac)"
 # navigator/widgets/file_ops/convert_text_dialog/convert_text_dialog.nml:68
 "Keep file ~t~imes" = "Διατήρηση ~χ~ρόνων"
-# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:421
+# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:452
 "Rename/move" = "Μετονομασία/μετακίνηση"
 # navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:69
 "~O~verwrite all existing files" = "~Α~ντικατάσταση όλων των υπαρχόντων"
@@ -767,7 +767,7 @@ flag = "GR"
 "Delete the originals once copied: a move" = "Διαγραφή των αρχικών μετά την αντιγραφή: μια μετακίνηση"
 # navigator/widgets/file_ops/count_progress/count_progress.nml:15
 "Counting directory length" = "Υπολογισμός μεγέθους καταλόγου"
-# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:299 ...
+# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:314 ...
 "Delete" = "Διαγραφή"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:28
 "Do you wish to move to the Trash" = "Θέλετε να μετακινήσετε στον κάδο"
@@ -777,7 +777,7 @@ flag = "GR"
 "~R~ecursive delete" = "~Α~ναδρομική διαγραφή"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:48
 "Delete directories with everything in them" = "Διαγραφή καταλόγων με ό,τι περιέχουν"
-# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/erasing.py:161
+# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Διαγραφή"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
 "Encrypt Files" = "Κρυπτογράφηση αρχείων"
@@ -789,7 +789,7 @@ flag = "GR"
 "ag~e~" = "ag~e~"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
 "Encrypt ~t~o" = "~Μ~έθοδος"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:669
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
 "~P~assphrase" = "~Φ~ράση πρόσβασης"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
 "~R~ecipients' keys" = "~Κ~λειδιά παραληπτών"
@@ -823,7 +823,7 @@ flag = "GR"
 "Make the archive's directories; off, every file goes straight into the target" = "Δημιουργία των καταλόγων της αρχειοθήκης· ανενεργό, κάθε αρχείο πάει κατευθείαν στον προορισμό"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:60
 "Check the archive for errors, writing nothing" = "Έλεγχος της αρχειοθήκης για σφάλματα χωρίς εγγραφή"
-# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21
+# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21, navigator/widgets/manager/manager/links.py:87
 "Create link" = "Δημιουργία συνδέσμου"
 # navigator/widgets/file_ops/link_dialog/link_dialog.nml:63, navigator/widgets/manager/advanced_search_dialog/advanced_search_dialog.nml:76
 "S~y~mbolic link" = "~Σ~υμβολικός σύνδεσμος"
@@ -839,7 +839,7 @@ flag = "GR"
 "Point the link at a path relative to it, so the two can be moved together" = "Ο σύνδεσμος δείχνει σε διαδρομή σχετική με αυτόν, ώστε να μετακινούνται μαζί"
 # navigator/widgets/file_ops/link_target_dialog/link_target_dialog.nml:15
 "Edit link target" = "Επεξεργασία στόχου συνδέσμου"
-# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20
+# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20, navigator/widgets/file_ops/make_directory.py:110
 "Make directory" = "Δημιουργία καταλόγου"
 # navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:37
 "~D~irectory name" = "Όνομα ~κ~αταλόγου"
@@ -893,7 +893,7 @@ flag = "GR"
 "Give this answer for every file that is already there" = "Δώστε αυτή την απάντηση για κάθε αρχείο που υπάρχει ήδη"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "~Α~ντικατ."
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:783, navigator/widgets/manager/manager/encoding.py:554 ...
 "A~p~pend" = "~Π~ροσάρτηση"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "Μ~ε~τονομ."
@@ -1053,11 +1053,11 @@ flag = "GR"
 "~L~abel" = "~Ε~τικέτα"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "Ρύθμιση στηλών"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156 ...
 "Show" = "Εμφάν."
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "Μέ~γ~εθος"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:34, navigator/widgets/manager/manager/helpers.py:38
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:42, navigator/widgets/manager/manager/helpers.py:38
 "~A~ttributes" = "~Χ~αρακτηρ."
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38
 "L~i~nks" = "~Σ~ύνδεσμοι"
@@ -1471,7 +1471,7 @@ flag = "GR"
 "R~e~verse" = "Α~ν~τιστροφή"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:25
 "~D~isk Drive" = "~Μ~ονάδα"
-# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:500
+# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:540
 "Links" = "Σύνδεσμοι"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:69 ...
 "Owner" = "Κάτοχος"
@@ -1607,55 +1607,57 @@ flag = "GR"
 "Memory for ~N~avigator" = "Μνήμη για ~N~avigator"
 # navigator/widgets/setup/drive_info_page/drive_info_page.nml:33
 "~I~nformation file" = "~Α~ρχείο πληροφοριών"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:34
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:36
 "Editor options" = "Επεξεργαστής"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~C~reate backup files" = "~Α~ντίγραφα ασφαλείας"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~B~ackspace unindents" = "Το ~B~ackspace αφαιρεί εσοχή"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Au~t~oBrackets" = "Αυτ. ~π~αρενθέσεις"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~A~uto indent" = "Αυτόματη ~ε~σοχή"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "A~u~towrap" = "Α~υ~τ. αλλαγή γραμμής"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~H~ighlight line" = "Επισήμανση ~γ~ραμμής"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "H~i~ghlight column" = "Επ~ι~σήμανση στήλης"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~P~ersistent blocks" = "Μόνιμα ~μ~πλοκ"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~O~verwrite blocks" = "Αντικατάστασ~η~ μπλοκ"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Lock ~f~ile" = "Κ~λ~είδωμα αρχείου"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Tab ~k~ey inserts tabs" = "Το πλήκτρο Tab βάζει ~t~ab"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Αριθμοί γραμμών"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
+"Language server" = "Διακομιστής γλώσσας"
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Λ~ω~ρίδα επιλογών"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:52
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
 "Viewer options" = "Προβολέας"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "He~x~ mode" = "Λειτουργία ~h~ex"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
 "~W~rap lines" = "Α~ν~αδίπλωση γραμμών"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "Optio~n~ strip" = "Λω~ρ~ίδα επιλογών"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:94
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:96
 "Para~g~raph" = "Παράγρα~φ~ος"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:106
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:108
 "Tab si~z~e" = "Μέγεθος t~a~b"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:117
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:119
 "Line ~d~ivisor (editor)" = "~Τ~έλος γραμμής (επεξ.)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "LF" = "LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR+LF" = "CR+LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR" = "CR"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:138
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:140
 "Fallback ~e~ncoding" = "Εφεδρική κωδικ~ο~ποίηση"
 # navigator/widgets/setup/fm_defaults_page/fm_defaults_page.nml:78
 "Left panel in new Manager will be..." = "Αριστερό πλαίσιο νέου Διαχειριστή:"
@@ -1721,7 +1723,7 @@ flag = "GR"
 "Conte~x~t menu" = "Μεν~ο~ύ περιβάλλοντος"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:106
 "Se~l~ect files" = "Επ~ι~λογή αρχείων"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158
+# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:47
 "Off" = "Ανενεργό"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125
 "Marked directories" = "Επισημασμένοι κατάλογοι"
@@ -1823,6 +1825,30 @@ flag = "GR"
 "~P~review palette" = "~Π~ροεπισκόπηση παλέτας"
 # navigator/widgets/setup/palette_file_dialog/palette_file_dialog.nml:25
 "Paint the palette under the cursor in the box beside the list" = "Σχεδίαση της παλέτας του δρομέα στο πλαίσιο δίπλα στη λίστα"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:15
+"Plugin catalogue" = "Κατάλογος πρόσθετων"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:26
+"~F~ind" = "~Α~ναζήτηση"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:66
+"~I~nstall" = "~Ε~γκατάσταση"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:15, navigator/lib/help/pages.py:109, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:118 ...
+"Plugins" = "Πρόσθετα"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:29
+"~P~lugins" = "~Π~ρόσθετα"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~E~nable" = "~Ε~νεργοποίηση"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~D~isable" = "Α~δ~ρανοποίηση"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:69
+"~R~emove..." = "~Α~φαίρεση..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:78
+"~I~nstall..." = "Προσ~θ~ήκη..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:87
+"Ca~t~alogue..." = "Κα~τ~άλογος..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:96
+"~S~ettings..." = "~Ρ~υθμίσεις..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:105
+"Restart ~n~ow" = "Επα~ν~εκκίνηση"
 # navigator/widgets/setup/savers_page/savers_page.nml:30
 "~S~elected savers" = "~Ε~πιλεγμένες"
 # navigator/widgets/setup/savers_page/savers_page.nml:45
@@ -1843,7 +1869,7 @@ flag = "GR"
 "1~0~ minutes" = "1~0~ λεπτά"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "~Κ~λήση με το ποντίκι"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1551, navigator/widgets/shell/commands.py:778
 "Settings" = "Ρυθμίσεις"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Ο εσωτερικός επεξεργαστής και προβολέας, το πρόχειρο, προσωρινά αρχεία, αποτυχίες και πρόσβαση root"
@@ -1863,13 +1889,13 @@ flag = "GR"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "Ποια αρχεία δείχνει το F3 αποδοσμένα: ως σελίδα, εικόνα, πίνακα, δέντρο ή βάση δεδομένων"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Πώς συμπεριφέρονται και φαίνονται τα πλαίσια αρχείων"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:525
 "What the information panel (Ctrl+L) shows" = "Τι δείχνει το πλαίσιο πληροφοριών (Ctrl+L)"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:528
 "How a new file manager's panels start" = "Πώς ξεκινούν τα πλαίσια ενός νέου διαχειριστή αρχείων"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Οι στήλες ενός πλαισίου στον δίσκο, σε λίστα Αναζήτησης: και σε αρχειοθήκη"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:534
 "Which files the panels show in which colour" = "Ποια αρχεία δείχνουν τα πλαίσια με ποιο χρώμα"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Απομακρυσμένες συνδέσεις: keep-alive, χρονικά όρια, ανενεργές συνδέσεις και αλλαγμένα αρχεία"
@@ -1881,13 +1907,13 @@ flag = "GR"
 "Startup" = "Εκκίνηση"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:796
 "Interface" = "Διεπαφή"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:810
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:818
 "Confirmations" = "Επιβεβαιώσεις"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:88
 "Savers" = "Προφυλάξεις"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:664
 "Country" = "Χώρα"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:816
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:824
 "Editor/Viewer" = "Επεξεργ./προβολή"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:97
 "Viewer types" = "Τύποι προβολής"
@@ -2185,7 +2211,7 @@ flag = "GR"
 "Navigator?" = "Navigator;"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "Έξοδος χωρίς ερώτηση από τώρα (Επιλογές > Επιβεβαιώσεις)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542 ...
 "~O~pen" = "Ά~ν~οιγμα"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "Πληροφορίες, προφύλαξη οθόνης, SmartPad, κάδος και το παιχνίδι"
@@ -2261,7 +2287,7 @@ flag = "GR"
 "Pro~j~ects" = "Έργα"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Άνοιγμα φακέλου ως έργο: το δέντρο του, και τα αρχεία του σε καρτέλες"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "Λί~σ~τα..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Τα έργα που ανοίχτηκαν πριν, πρώτα τα νεότερα"
@@ -2423,7 +2449,7 @@ flag = "GR"
 "Directory ~s~izes" = "Μεγέθη ~κ~αταλόγων"
 # navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "Τι καταλαμβάνει χώρο κάτω από τον κατάλογο του πλαισίου, τα μεγαλύτερα πρώτα"
-# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "Κάδ~ο~ς"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "Άδ~ε~ιασμα κάδου"
@@ -2499,9 +2525,9 @@ flag = "GR"
 "~D~isconnect" = "Αποσύ~ν~δεση"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "Κλείσιμο σύνδεσης· τα πλαίσιά της επιστρέφουν στον δίσκο"
-# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:561
 "Elevate ~r~oot access" = "Άνοιγμα πρόσβασης ~r~oot"
-# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:562
 "Open root access now: the console's shell and a step refused permission run as root" = "Άνοιγμα πρόσβασης root τώρα: το κέλυφος της κονσόλας και ένα βήμα που απορρίφθηκε τρέχουν ως root"
 # navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "Απο~θ~ηκευμένες συνδέσεις..."
@@ -2556,126 +2582,130 @@ flag = "GR"
 # navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "Κάθε σελίδα ρυθμίσεων σε ένα πλαίσιο, σε καρτέλες"
 # navigator/widgets/shell/main_menu/main_menu.nml:491
-"~C~onfiguration" = "~Δ~ιαμόρφωση"
+"~P~lugins..." = "Πρό~σ~θετα..."
 # navigator/widgets/shell/main_menu/main_menu.nml:493
-"S~y~stem Setup..." = "Ρύθμιση ~σ~υστήματος..."
+"Enable, disable, install and remove plugins" = "Ενεργοποίηση, απενεργοποίηση, εγκατάσταση και αφαίρεση πρόσθετων"
 # navigator/widgets/shell/main_menu/main_menu.nml:495
-"~S~tartup..." = "~Ε~κκίνηση..."
+"~C~onfiguration" = "~Δ~ιαμόρφωση"
 # navigator/widgets/shell/main_menu/main_menu.nml:497
-"~I~nterface..." = "Δ~ι~επαφή..."
+"S~y~stem Setup..." = "Ρύθμιση ~σ~υστήματος..."
 # navigator/widgets/shell/main_menu/main_menu.nml:499
+"~S~tartup..." = "~Ε~κκίνηση..."
+# navigator/widgets/shell/main_menu/main_menu.nml:501
+"~I~nterface..." = "Δ~ι~επαφή..."
+# navigator/widgets/shell/main_menu/main_menu.nml:503
 "~C~onfirmations..." = "Ε~π~ιβεβαιώσεις..."
-# navigator/widgets/shell/main_menu/main_menu.nml:502
-"Screen sa~v~ers..." = "Π~ρ~οφυλάξεις οθόνης..."
-# navigator/widgets/shell/main_menu/main_menu.nml:504
-"C~o~untry support..." = "Ρυθμίσεις ~χ~ώρας..."
 # navigator/widgets/shell/main_menu/main_menu.nml:506
-"Comm~u~nications..." = "Επι~κ~οινωνίες..."
+"Screen sa~v~ers..." = "Π~ρ~οφυλάξεις οθόνης..."
 # navigator/widgets/shell/main_menu/main_menu.nml:508
-"Settings for remote connections" = "Ρυθμίσεις για απομακρυσμένες συνδέσεις"
+"C~o~untry support..." = "Ρυθμίσεις ~χ~ώρας..."
 # navigator/widgets/shell/main_menu/main_menu.nml:510
+"Comm~u~nications..." = "Επι~κ~οινωνίες..."
+# navigator/widgets/shell/main_menu/main_menu.nml:512
+"Settings for remote connections" = "Ρυθμίσεις για απομακρυσμένες συνδέσεις"
+# navigator/widgets/shell/main_menu/main_menu.nml:514
 "~E~ditor/Viewer..." = "Επε~ξ~εργαστής/προβολέας..."
-# navigator/widgets/shell/main_menu/main_menu.nml:513
-"~K~ey bindings..." = "~Α~ντιστοιχίσεις πλήκτρων..."
-# navigator/widgets/shell/main_menu/main_menu.nml:515
-"~F~ile Manager" = "Διαχειριστής ~α~ρχείων"
 # navigator/widgets/shell/main_menu/main_menu.nml:517
-"~S~etup..." = "~Ρ~ύθμιση..."
+"~K~ey bindings..." = "~Α~ντιστοιχίσεις πλήκτρων..."
 # navigator/widgets/shell/main_menu/main_menu.nml:519
+"~F~ile Manager" = "Διαχειριστής ~α~ρχείων"
+# navigator/widgets/shell/main_menu/main_menu.nml:521
+"~S~etup..." = "~Ρ~ύθμιση..."
+# navigator/widgets/shell/main_menu/main_menu.nml:523
 "~I~nformation panel..." = "Πλαίσιο ~π~ληροφοριών..."
-# navigator/widgets/shell/main_menu/main_menu.nml:522
+# navigator/widgets/shell/main_menu/main_menu.nml:526
 "New Manager ~d~efaults..." = "Προεπιλογές ~ν~έου Διαχειριστή..."
-# navigator/widgets/shell/main_menu/main_menu.nml:525
+# navigator/widgets/shell/main_menu/main_menu.nml:529
 "~C~olumn defaults..." = "Προεπιλογές ~σ~τηλών..."
-# navigator/widgets/shell/main_menu/main_menu.nml:527
-"The columns a new panel shows" = "Οι στήλες που δείχνει ένα νέο πλαίσιο"
-# navigator/widgets/shell/main_menu/main_menu.nml:528
-"~H~ighlight groups..." = "Ομάδες ~ε~πισήμανσης..."
 # navigator/widgets/shell/main_menu/main_menu.nml:531
-"A~r~chives" = "Αρχειο~θ~ήκες"
-# navigator/widgets/shell/main_menu/main_menu.nml:533
-"Current archiver..." = "Τρέχων αρχειοθέτης..."
+"The columns a new panel shows" = "Οι στήλες που δείχνει ένα νέο πλαίσιο"
+# navigator/widgets/shell/main_menu/main_menu.nml:532
+"~H~ighlight groups..." = "Ομάδες ~ε~πισήμανσης..."
 # navigator/widgets/shell/main_menu/main_menu.nml:535
-"~Q~uick run file edit..." = "Επεξεργασία αρχείου ~Q~uick run..."
+"A~r~chives" = "Αρχειο~θ~ήκες"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Επεξεργασία του quickrun.ini: οι εντολές που τρέχουν τα Ctrl+Shift+F1 ως F10"
-# navigator/widgets/shell/main_menu/main_menu.nml:538
-"E~x~tension file edit..." = "Επεξεργασία αρχείου ε~π~εκτάσεων..."
-# navigator/widgets/shell/main_menu/main_menu.nml:540
-"Edit extensions.ini: what Enter runs for each kind of file" = "Επεξεργασία του extensions.ini: τι τρέχει το Enter για κάθε είδος αρχείου"
+"Current archiver..." = "Τρέχων αρχειοθέτης..."
+# navigator/widgets/shell/main_menu/main_menu.nml:539
+"~Q~uick run file edit..." = "Επεξεργασία αρχείου ~Q~uick run..."
 # navigator/widgets/shell/main_menu/main_menu.nml:541
-"~H~ighlight file edit..." = "Επε~ξ~εργασία αρχείου επισήμανσης..."
-# navigator/widgets/shell/main_menu/main_menu.nml:543
-"Edit highlight.ini: which syntax colours which file" = "Επεξεργασία του highlight.ini: ποια σύνταξη χρωματίζει ποιο αρχείο"
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Επεξεργασία του quickrun.ini: οι εντολές που τρέχουν τα Ctrl+Shift+F1 ως F10"
+# navigator/widgets/shell/main_menu/main_menu.nml:542
+"E~x~tension file edit..." = "Επεξεργασία αρχείου ε~π~εκτάσεων..."
 # navigator/widgets/shell/main_menu/main_menu.nml:544
-"Macro file e~d~it..." = "Επεξεργασία αρχείου ~μ~ακροεντολών..."
-# navigator/widgets/shell/main_menu/main_menu.nml:546
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Επεξεργασία του macros.ini: οι μακροεντολές του επεξεργαστή, που προσφέρει το Ctrl+J 0"
+"Edit extensions.ini: what Enter runs for each kind of file" = "Επεξεργασία του extensions.ini: τι τρέχει το Enter για κάθε είδος αρχείου"
+# navigator/widgets/shell/main_menu/main_menu.nml:545
+"~H~ighlight file edit..." = "Επε~ξ~εργασία αρχείου επισήμανσης..."
+# navigator/widgets/shell/main_menu/main_menu.nml:547
+"Edit highlight.ini: which syntax colours which file" = "Επεξεργασία του highlight.ini: ποια σύνταξη χρωματίζει ποιο αρχείο"
 # navigator/widgets/shell/main_menu/main_menu.nml:548
-"Lang~u~age servers file edit..." = "Επεξεργασία αρχείου διακομιστών γ~λ~ώσσας..."
+"Macro file e~d~it..." = "Επεξεργασία αρχείου ~μ~ακροεντολών..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Edit lsp.ini: which language server the editor uses for which file" = "Επεξεργασία του lsp.ini: ποιον διακομιστή γλώσσας χρησιμοποιεί ο επεξεργαστής για ποιο αρχείο"
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"~G~lobal menu definition..." = "Ορισμός ~κ~αθολικού μενού..."
-# navigator/widgets/shell/main_menu/main_menu.nml:553
-"Edit the F2 user menu used everywhere" = "Επεξεργασία του μενού χρήστη F2 που χρησιμοποιείται παντού"
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Επεξεργασία του macros.ini: οι μακροεντολές του επεξεργαστή, που προσφέρει το Ctrl+J 0"
+# navigator/widgets/shell/main_menu/main_menu.nml:552
+"Lang~u~age servers file edit..." = "Επεξεργασία αρχείου διακομιστών γ~λ~ώσσας..."
 # navigator/widgets/shell/main_menu/main_menu.nml:554
-"Local ~m~enu definition..." = "Ορισμός ~τ~οπικού μενού..."
-# navigator/widgets/shell/main_menu/main_menu.nml:556
-"Edit this directory's own F2 user menu" = "Επεξεργασία του δικού του μενού χρήστη F2 αυτού του καταλόγου"
+"Edit lsp.ini: which language server the editor uses for which file" = "Επεξεργασία του lsp.ini: ποιον διακομιστή γλώσσας χρησιμοποιεί ο επεξεργαστής για ποιο αρχείο"
+# navigator/widgets/shell/main_menu/main_menu.nml:555
+"~G~lobal menu definition..." = "Ορισμός ~κ~αθολικού μενού..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
-"~V~iewers..." = "Πρ~ο~βολείς..."
-# navigator/widgets/shell/main_menu/main_menu.nml:559
-"Edit viewers.ini: the external viewer for each kind of file" = "Επεξεργασία του viewers.ini: ο εξωτερικός προβολέας για κάθε είδος αρχείου"
+"Edit the F2 user menu used everywhere" = "Επεξεργασία του μενού χρήστη F2 που χρησιμοποιείται παντού"
+# navigator/widgets/shell/main_menu/main_menu.nml:558
+"Local ~m~enu definition..." = "Ορισμός ~τ~οπικού μενού..."
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~E~ditors..." = "Επεξερ~γ~αστές..."
-# navigator/widgets/shell/main_menu/main_menu.nml:562
-"Edit editors.ini: the external editor for each kind of file" = "Επεξεργασία του editors.ini: ο εξωτερικός επεξεργαστής για κάθε είδος αρχείου"
+"Edit this directory's own F2 user menu" = "Επεξεργασία του δικού του μενού χρήστη F2 αυτού του καταλόγου"
+# navigator/widgets/shell/main_menu/main_menu.nml:561
+"~V~iewers..." = "Πρ~ο~βολείς..."
+# navigator/widgets/shell/main_menu/main_menu.nml:563
+"Edit viewers.ini: the external viewer for each kind of file" = "Επεξεργασία του viewers.ini: ο εξωτερικός προβολέας για κάθε είδος αρχείου"
 # navigator/widgets/shell/main_menu/main_menu.nml:564
-"~S~ave desktop" = "Αποθήκευση ~ε~πιφάνειας"
+"~E~ditors..." = "Επεξερ~γ~αστές..."
 # navigator/widgets/shell/main_menu/main_menu.nml:566
+"Edit editors.ini: the external editor for each kind of file" = "Επεξεργασία του editors.ini: ο εξωτερικός επεξεργαστής για κάθε είδος αρχείου"
+# navigator/widgets/shell/main_menu/main_menu.nml:568
+"~S~ave desktop" = "Αποθήκευση ~ε~πιφάνειας"
+# navigator/widgets/shell/main_menu/main_menu.nml:570
 "Keep the open windows, to have them back later" = "Διατήρηση των ανοιχτών παραθύρων, για να επιστρέψουν αργότερα"
-# navigator/widgets/shell/main_menu/main_menu.nml:567
-"~L~oad desktop" = "Φόρτ~ω~ση επιφάνειας"
-# navigator/widgets/shell/main_menu/main_menu.nml:569
-"Replace these windows with the ones last saved" = "Αντικατάσταση αυτών των παραθύρων με τα τελευταία αποθηκευμένα"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"C~o~lors..." = "~Χ~ρώματα..."
+"~L~oad desktop" = "Φόρτ~ω~ση επιφάνειας"
 # navigator/widgets/shell/main_menu/main_menu.nml:573
-"S~t~ore palette" = "Αποθήκε~υ~ση παλέτας"
+"Replace these windows with the ones last saved" = "Αντικατάσταση αυτών των παραθύρων με τα τελευταία αποθηκευμένα"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"Save the colours as a theme of your own" = "Αποθήκευση των χρωμάτων ως δικό σας θέμα"
-# navigator/widgets/shell/main_menu/main_menu.nml:576
-"Lo~a~d palette" = "~Φ~όρτωση παλέτας"
-# navigator/widgets/shell/main_menu/main_menu.nml:578
-"Use colours saved in a file" = "Χρήση χρωμάτων αποθηκευμένων σε αρχείο"
+"C~o~lors..." = "~Χ~ρώματα..."
+# navigator/widgets/shell/main_menu/main_menu.nml:577
+"S~t~ore palette" = "Αποθήκε~υ~ση παλέτας"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
-"~W~indow" = "~Π~αράθυρο"
+"Save the colours as a theme of your own" = "Αποθήκευση των χρωμάτων ως δικό σας θέμα"
+# navigator/widgets/shell/main_menu/main_menu.nml:580
+"Lo~a~d palette" = "~Φ~όρτωση παλέτας"
 # navigator/widgets/shell/main_menu/main_menu.nml:582
-"Arrange, switch between and close windows" = "Διάταξη, εναλλαγή και κλείσιμο παραθύρων"
+"Use colours saved in a file" = "Χρήση χρωμάτων αποθηκευμένων σε αρχείο"
 # navigator/widgets/shell/main_menu/main_menu.nml:583
+"~W~indow" = "~Π~αράθυρο"
+# navigator/widgets/shell/main_menu/main_menu.nml:586
+"Arrange, switch between and close windows" = "Διάταξη, εναλλαγή και κλείσιμο παραθύρων"
+# navigator/widgets/shell/main_menu/main_menu.nml:587
 "~T~ile" = "Π~α~ράθεση"
-# navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/shell/main_menu/main_menu.nml:589
 "C~a~scade" = "~Δ~ιαδοχή"
-# navigator/widgets/shell/main_menu/main_menu.nml:591
-"Open another window on this editor's text" = "Άνοιγμα ενός ακόμη παραθύρου στο κείμενο αυτού του επεξεργαστή"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Cl~o~se all" = "Κλείσιμο ό~λ~ων"
 # navigator/widgets/shell/main_menu/main_menu.nml:595
+"Open another window on this editor's text" = "Άνοιγμα ενός ακόμη παραθύρου στο κείμενο αυτού του επεξεργαστή"
+# navigator/widgets/shell/main_menu/main_menu.nml:596
+"Cl~o~se all" = "Κλείσιμο ό~λ~ων"
+# navigator/widgets/shell/main_menu/main_menu.nml:599
 "~S~ize/Move" = "~Μ~έγεθος/μετακίνηση"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:601
 "Move and size the window with the keyboard" = "Μετακίνηση και αλλαγή μεγέθους του παραθύρου με το πληκτρολόγιο"
-# navigator/widgets/shell/main_menu/main_menu.nml:598
-"~Z~oom" = "Μεγέ~θ~υνση"
-# navigator/widgets/shell/main_menu/main_menu.nml:600
-"~N~ext" = "~Ε~πόμενο"
 # navigator/widgets/shell/main_menu/main_menu.nml:602
+"~Z~oom" = "Μεγέ~θ~υνση"
+# navigator/widgets/shell/main_menu/main_menu.nml:604
+"~N~ext" = "~Ε~πόμενο"
+# navigator/widgets/shell/main_menu/main_menu.nml:606
 "~P~revious" = "Π~ρ~οηγούμενο"
-# navigator/widgets/shell/main_menu/main_menu.nml:609
-"All the windows, to switch to one or close it" = "Όλα τα παράθυρα, για μετάβαση σε ένα ή κλείσιμό του"
-# navigator/widgets/shell/main_menu/main_menu.nml:611
-"~B~ackground operation..." = "Λειτουργία στο ~π~αρασκήνιο..."
 # navigator/widgets/shell/main_menu/main_menu.nml:613
+"All the windows, to switch to one or close it" = "Όλα τα παράθυρα, για μετάβαση σε ένα ή κλείσιμό του"
+# navigator/widgets/shell/main_menu/main_menu.nml:615
+"~B~ackground operation..." = "Λειτουργία στο ~π~αρασκήνιο..."
+# navigator/widgets/shell/main_menu/main_menu.nml:617
 "Bring back the progress box of a copy or an erase running in the background" = "Επαναφορά του πλαισίου προόδου μιας αντιγραφής ή διαγραφής που τρέχει στο παρασκήνιο"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Παράμετροι μενού"
@@ -2993,7 +3023,7 @@ flag = "GR"
 "Encod~i~ng..." = "Κωδικοποί~η~ση..."
 # navigator/widgets/viewer/file_window/file_window.nml:247
 "The code page the file is read in" = "Η κωδικοσελίδα με την οποία διαβάζεται το αρχείο"
-# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:438
 "Filter lines" = "Φιλτράρισμα γραμμών"
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:21
 "~S~how lines containing" = "~Γ~ραμμές που περιέχουν"
@@ -3055,27 +3085,27 @@ flag = "GR"
 "~F~irst row is a header" = "~Π~ρώτη γραμμή κεφαλίδα"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~x~"
-# navigator/__main__.py:758
+# navigator/__main__.py:826
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Το πρόχειρο της επιφάνειας εργασίας δεν διαβάστηκε, γι' αυτό ο Navigator επικόλλησε το δικό του τελευταίο αντίγραφο. Εγκαταστήστε xclip ή xsel (X11), ή wl-clipboard (Wayland), για κοινό πρόχειρο με άλλα προγράμματα."
-# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:614, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:311
 "A program in the console has the keys" = "Ένα πρόγραμμα στην κονσόλα έχει τα πλήκτρα"
-# navigator/__main__.py:562
+# navigator/__main__.py:616
 "The console is over the windows: Alt-X is the program's" = "Η κονσόλα είναι πάνω από τα παράθυρα: το Alt-X ανήκει στο πρόγραμμα"
-# navigator/__main__.py:674
+# navigator/__main__.py:741
 "{n} operation is running in the background. Stop it and quit?" = ["{n} λειτουργία τρέχει στο παρασκήνιο. Διακοπή και έξοδος;", "{n} λειτουργίες τρέχουν στο παρασκήνιο. Διακοπή και έξοδος;"]
-# navigator/__main__.py:220
+# navigator/__main__.py:253
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "Μέσα στο tmux ο Navigator δεν μπορεί να απενεργοποιήσει τον χειρισμό κειμένου από δεξιά προς αριστερά του τερματικού. Αν τα εβραϊκά ή αραβικά διαβάζονται ανάποδα, απενεργοποιήστε τον στις ρυθμίσεις του τερματικού."
-# navigator/__main__.py:565
+# navigator/__main__.py:619
 "The command line is hidden" = "Η γραμμή εντολών είναι κρυφή"
-# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:622, navigator/widgets/shell/shell/shell.py:347
 "The editor has the keys" = "Ο επεξεργαστής έχει τα πλήκτρα"
-# navigator/__main__.py:222
+# navigator/__main__.py:255
 "Right-to-left text" = "Κείμενο από δεξιά προς αριστερά"
-# navigator/__main__.py:1161
+# navigator/__main__.py:1307
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: {n} βήμα καθαρισμού απέτυχε κατά την έξοδο· δείτε {log}", "nav: {n} βήματα καθαρισμού απέτυχαν κατά την έξοδο· δείτε {log}"]
-# navigator/__main__.py:763
+# navigator/__main__.py:831
 "Clipboard" = "Πρόχειρο"
-# navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
+# navigator/__main__.py:286, navigator/widgets/manager/manager/opening.py:580, navigator/widgets/manager/manager/opening.py:635 ...
 "Cannot edit file" = "Δεν είναι δυνατή η επεξεργασία του αρχείου"
 # navigator/commands.py:30
 "Record" = "Εγγραφή"
@@ -3129,11 +3159,11 @@ flag = "GR"
 "Last used {time}" = "Τελευταία χρήση {time}"
 # navigator/lib/config/file_history.py:168, navigator/widgets/editor/loading.py:71
 "Reading file" = "Ανάγνωση αρχείου"
-# navigator/lib/config/usermenu.py:401
+# navigator/lib/config/usermenu.py:440
 "Asks for parameters first" = "Ζητά πρώτα παραμέτρους"
-# navigator/lib/config/usermenu.py:403
+# navigator/lib/config/usermenu.py:442
 "Its output becomes the active panel's listing" = "Η έξοδός του γίνεται η λίστα του ενεργού πλαισίου"
-# navigator/lib/config/usermenu.py:405
+# navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Τρέχει σε δικό του παράθυρο"
 # navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
 "adb: command not found" = "adb: η εντολή δεν βρέθηκε"
@@ -3151,7 +3181,7 @@ flag = "GR"
 "{kind} archives need 7-Zip: install 7zip (7zz) or p7zip (7z)" = "Οι αρχειοθήκες {kind} χρειάζονται το 7-Zip: εγκαταστήστε 7zip (7zz) ή p7zip (7z)"
 # navigator/lib/drives/arctool.py:467
 "rar exited with {returncode}" = "Το rar τερμάτισε με {returncode}"
-# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:507
+# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:521
 "Remote drive {name} is not accessible" = "Η απομακρυσμένη μονάδα {name} δεν είναι προσβάσιμη"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "Είναι κατάλογος"
@@ -3177,11 +3207,11 @@ flag = "GR"
 "Not on this GVfs mount" = "Όχι σε αυτή την προσάρτηση GVfs"
 # navigator/lib/drives/gvfs.py:48
 "GVfs's FUSE bridge (gvfsd-fuse) is not running" = "Η γέφυρα FUSE του GVfs (gvfsd-fuse) δεν τρέχει"
-# navigator/lib/drives/listing.py:125, navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:129, navigator/lib/drives/listing.py:252
 "UP--DIR" = "ΠΑΝΩ"
-# navigator/lib/drives/listing.py:125, navigator/widgets/manager/sync_list/sync_list.py:314
+# navigator/lib/drives/listing.py:129, navigator/widgets/manager/sync_list/sync_list.py:314
 "DIR" = "ΚΑΤ"
-# navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:252
 "SUB-DIR" = "ΥΠΟΚΑΤ"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Η αρχειοθήκη τελειώνει πριν από αυτό το μέλος"
@@ -3207,7 +3237,7 @@ flag = "GR"
 "Cannot reach {host}: {reason}" = "Το {host} δεν είναι προσβάσιμο: {reason}"
 # navigator/lib/drives/s3.py:628
 "{host} refused the AWS credentials: {strerror}" = "Το {host} απέρριψε τα διαπιστευτήρια AWS: {strerror}"
-# navigator/lib/drives/sessions.py:220
+# navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Καμία μονάδα δεν μιλά {scheme}://"
 # navigator/lib/drives/sftp.py:243
 "Cannot reach {host} through {via}: {reason}" = "Το {host} δεν είναι προσβάσιμο μέσω {via}: {reason}"
@@ -3219,7 +3249,7 @@ flag = "GR"
 "Not a regular file" = "Δεν είναι κανονικό αρχείο"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "κλειδωμένο από άλλο πρόγραμμα"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:849
+# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
 "no age identity file: set one in Options > Settings > Tools" = "κανένα αρχείο ταυτότητας age: ορίστε ένα στο Επιλογές > Ρυθμίσεις > Εργαλεία"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "Το {name} δεν είναι εγκατεστημένο"
@@ -3253,7 +3283,7 @@ flag = "GR"
 "Disk full\n{path}" = "Ο δίσκος είναι γεμάτος\n{path}"
 # navigator/lib/file_ops/filecopy.py:1237
 "Could not rename file {path}\nto {to}\n{reason}" = "Δεν ήταν δυνατή η μετονομασία του αρχείου {path}\nσε {to}\n{reason}"
-# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:35
+# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:37
 "Could not create the directory {path}\n{reason}" = "Δεν ήταν δυνατή η δημιουργία του καταλόγου {path}\n{reason}"
 # navigator/lib/file_ops/filecopy.py:1239
 "Could not erase the file {path}\n{reason}" = "Δεν ήταν δυνατή η διαγραφή του αρχείου {path}\n{reason}"
@@ -3269,7 +3299,7 @@ flag = "GR"
 "Can not overwrite {name} with a directory" = "Το {name} δεν μπορεί να αντικατασταθεί με κατάλογο"
 # navigator/lib/file_ops/filecopy.py:975, navigator/lib/file_ops/filecopy.py:855
 "{name} can not be copied to itself" = "Το {name} δεν μπορεί να αντιγραφεί στον εαυτό του"
-# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:208
+# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:210
 "Cannot copy directory {name} into itself" = "Ο κατάλογος {name} δεν μπορεί να αντιγραφεί μέσα στον εαυτό του"
 # navigator/lib/file_ops/filecopy.py:860
 "Can not append to {name}: it is a link" = "Δεν είναι δυνατή η προσάρτηση στο {name}: είναι σύνδεσμος"
@@ -3299,31 +3329,31 @@ flag = "GR"
 "[{token}] is not a placeholder" = "Το [{token}] δεν είναι σύμβολο κράτησης θέσης"
 # navigator/lib/file_ops/multirename.py:308
 "Not a regular expression: {reason}" = "Δεν είναι κανονική έκφραση: {reason}"
-# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:127
+# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:139
 "a file of that name is already there" = "υπάρχει ήδη αρχείο με αυτό το όνομα"
-# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:129 ...
+# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:141 ...
 "Could not rename {old}\nto {new}: {reason}" = "Δεν ήταν δυνατή η μετονομασία του {old}\nσε {new}: {reason}"
 # navigator/lib/file_ops/multirename.py:314
 "Cannot replace with {text}: {reason}" = "Δεν είναι δυνατή η αντικατάσταση με {text}: {reason}"
 # navigator/lib/file_ops/multirename.py:544
 "{reason}; it is left as {name}" = "{reason}· μένει ως {name}"
-# navigator/lib/file_ops/splitfile.py:70
+# navigator/lib/file_ops/splitfile.py:71
 "A part must be at least one byte" = "Ένα τμήμα πρέπει να είναι τουλάχιστον ένα byte"
-# navigator/lib/file_ops/splitfile.py:345
+# navigator/lib/file_ops/splitfile.py:354
 "The parts cannot be combined over one of themselves" = "Τα τμήματα δεν μπορούν να συνενωθούν πάνω σε ένα από αυτά"
-# navigator/lib/file_ops/splitfile.py:65
+# navigator/lib/file_ops/splitfile.py:66
 "{text} is not a size: write it as 100M, 1.44M, 4G or in bytes" = "Το {text} δεν είναι μέγεθος: γράψτε το ως 100M, 1.44M, 4G ή σε byte"
-# navigator/lib/file_ops/splitfile.py:240
+# navigator/lib/file_ops/splitfile.py:244
 "{name} is no larger than one part" = "Το {name} δεν είναι μεγαλύτερο από ένα τμήμα"
-# navigator/lib/file_ops/splitfile.py:310
+# navigator/lib/file_ops/splitfile.py:319
 "{name} is not a part of a split file" = "Το {name} δεν είναι τμήμα διαιρεμένου αρχείου"
-# navigator/lib/file_ops/splitfile.py:326, navigator/lib/file_ops/splitfile.py:337
+# navigator/lib/file_ops/splitfile.py:335, navigator/lib/file_ops/splitfile.py:346
 "{name} is missing" = "Το {name} λείπει"
-# navigator/lib/file_ops/splitfile.py:382
+# navigator/lib/file_ops/splitfile.py:394
 "{name} does not match {crc}: a part is damaged" = "Το {name} δεν ταιριάζει με το {crc}: ένα τμήμα είναι κατεστραμμένο"
-# navigator/lib/file_ops/splitfile.py:339
+# navigator/lib/file_ops/splitfile.py:348
 "The parts of {name} do not add up to the size {crc} says" = "Τα τμήματα του {name} δεν αθροίζουν το μέγεθος που λέει το {crc}"
-# navigator/lib/file_ops/splitfile.py:277
+# navigator/lib/file_ops/splitfile.py:285
 "{name} ended before its size said" = "Το {name} τελείωσε πριν από το μέγεθός του"
 # navigator/lib/file_ops/trash.py:182
 "No trash on this file system" = "Κανένας κάδος σε αυτό το σύστημα αρχείων"
@@ -3369,45 +3399,45 @@ flag = "GR"
 "Remove {name}, copied to {where}?" = "Αφαίρεση του {name}, που αντιγράφηκε στο {where};"
 # navigator/lib/file_ops/undo.py:158
 "Restore {name} from the Trash?" = "Επαναφορά του {name} από τον κάδο;"
-# navigator/lib/file_ops/uucode.py:566
+# navigator/lib/file_ops/uucode.py:574
 "Duplicate section {number} of file {name}" = "Διπλή ενότητα {number} του αρχείου {name}"
-# navigator/lib/file_ops/uucode.py:692
-"Can not interpret CheckSum format" = "Δεν είναι δυνατή η ερμηνεία της μορφής αθροίσματος ελέγχου"
-# navigator/lib/file_ops/uucode.py:787
-"There is no UUCode stuff in this file" = "Δεν υπάρχει περιεχόμενο UUCode σε αυτό το αρχείο"
-# navigator/lib/file_ops/uucode.py:601
-"Can not interpret section header" = "Δεν είναι δυνατή η ερμηνεία της κεφαλίδας ενότητας"
-# navigator/lib/file_ops/uucode.py:638
-"File name expected" = "Αναμενόταν όνομα αρχείου"
-# navigator/lib/file_ops/uucode.py:662
-"Unexpected \"end\" encountered" = "Απρόσμενο \"end\""
-# navigator/lib/file_ops/uucode.py:721
-"Section {ranges} of file {name} ({total}) is absent" = ["Η ενότητα {ranges} του αρχείου {name} ({total}) λείπει", "Οι ενότητες {ranges} του αρχείου {name} ({total}) λείπουν"]
-# navigator/lib/file_ops/uucode.py:724
-"Failed to decode completely {name}" = "Η πλήρης αποκωδικοποίηση του {name} απέτυχε"
-# navigator/lib/file_ops/uucode.py:527
-"Failed to decode {name}" = "Η αποκωδικοποίηση του {name} απέτυχε"
-# navigator/lib/file_ops/uucode.py:610
-"Maximal section number mismatch" = "Αναντιστοιχία μέγιστου αριθμού ενότητας"
-# navigator/lib/file_ops/uucode.py:628
-"Invalid filetime number" = "Μη έγκυρος αριθμός χρόνου αρχείου"
-# navigator/lib/file_ops/uucode.py:645
-"Filenames of \"section\" and \"begin\" mismatch" = "Τα ονόματα αρχείων των \"section\" και \"begin\" δεν ταιριάζουν"
 # navigator/lib/file_ops/uucode.py:700
+"Can not interpret CheckSum format" = "Δεν είναι δυνατή η ερμηνεία της μορφής αθροίσματος ελέγχου"
+# navigator/lib/file_ops/uucode.py:806
+"There is no UUCode stuff in this file" = "Δεν υπάρχει περιεχόμενο UUCode σε αυτό το αρχείο"
+# navigator/lib/file_ops/uucode.py:609
+"Can not interpret section header" = "Δεν είναι δυνατή η ερμηνεία της κεφαλίδας ενότητας"
+# navigator/lib/file_ops/uucode.py:646
+"File name expected" = "Αναμενόταν όνομα αρχείου"
+# navigator/lib/file_ops/uucode.py:670
+"Unexpected \"end\" encountered" = "Απρόσμενο \"end\""
+# navigator/lib/file_ops/uucode.py:735
+"Section {ranges} of file {name} ({total}) is absent" = ["Η ενότητα {ranges} του αρχείου {name} ({total}) λείπει", "Οι ενότητες {ranges} του αρχείου {name} ({total}) λείπουν"]
+# navigator/lib/file_ops/uucode.py:738
+"Failed to decode completely {name}" = "Η πλήρης αποκωδικοποίηση του {name} απέτυχε"
+# navigator/lib/file_ops/uucode.py:535
+"Failed to decode {name}" = "Η αποκωδικοποίηση του {name} απέτυχε"
+# navigator/lib/file_ops/uucode.py:618
+"Maximal section number mismatch" = "Αναντιστοιχία μέγιστου αριθμού ενότητας"
+# navigator/lib/file_ops/uucode.py:636
+"Invalid filetime number" = "Μη έγκυρος αριθμός χρόνου αρχείου"
+# navigator/lib/file_ops/uucode.py:653
+"Filenames of \"section\" and \"begin\" mismatch" = "Τα ονόματα αρχείων των \"section\" και \"begin\" δεν ταιριάζουν"
+# navigator/lib/file_ops/uucode.py:708
 "CRC error - {name}, Section {number}" = "Σφάλμα CRC - {name}, ενότητα {number}"
-# navigator/lib/file_ops/uucode.py:702
+# navigator/lib/file_ops/uucode.py:710
 "Size mismatch - {name}, Section {number}" = "Αναντιστοιχία μεγέθους - {name}, ενότητα {number}"
-# navigator/lib/file_ops/uucode.py:726
+# navigator/lib/file_ops/uucode.py:740
 "File is not terminated ({name})" = "Το αρχείο δεν ολοκληρώθηκε ({name})"
-# navigator/lib/file_ops/uucode.py:731
+# navigator/lib/file_ops/uucode.py:745
 "Size mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "Αναντιστοιχία μεγέθους του αρχείου {name}, δηλωμένο={listed}, υπολογισμένο={calculated}"
-# navigator/lib/file_ops/uucode.py:742
+# navigator/lib/file_ops/uucode.py:756
 "Can not create {name}: {reason}" = "Δεν είναι δυνατή η δημιουργία του {name}: {reason}"
-# navigator/lib/file_ops/uucode.py:734
+# navigator/lib/file_ops/uucode.py:748
 "CRC mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "Αναντιστοιχία CRC του αρχείου {name}, δηλωμένο={listed}, υπολογισμένο={calculated}"
-# navigator/lib/highlight/__init__.py:353, navigator/lib/highlight/__init__.py:358
+# navigator/lib/highlight/__init__.py:372, navigator/lib/highlight/__init__.py:377
 "plain" = "απλό"
-# navigator/lib/highlight/__init__.py:357, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
+# navigator/lib/highlight/__init__.py:376, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
 "auto" = "αυτόματο"
 # navigator/lib/system/desktop.py:160
 "xdg-open failed ({code})" = "Το xdg-open απέτυχε ({code})"
@@ -3435,7 +3465,7 @@ flag = "GR"
 "Size: ~not counted~" = "Μέγεθος: ~δεν μετρήθηκε~"
 # navigator/lib/system/diskinfo.py:249
 "Size: ~{n:,}~ byte" = ["Μέγεθος: ~{n:,}~ byte", "Μέγεθος: ~{n:,}~ byte"]
-# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1163
+# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1201
 "~{n:,}~ byte" = ["~{n:,}~ byte", "~{n:,}~ byte"]
 # navigator/lib/system/diskinfo.py:243
 "Name: ~{name}~" = "Όνομα: ~{name}~"
@@ -3465,7 +3495,7 @@ flag = "GR"
 "Links: ~{links}~, inode ~{inode}~" = "Σύνδεσμοι: ~{links}~, inode ~{inode}~"
 # navigator/lib/system/diskinfo.py:265
 "Link to: ~{target}~" = "Σύνδεσμος προς: ~{target}~"
-# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1161
+# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1199
 "No files in this directory" = "Δεν υπάρχουν αρχεία σε αυτόν τον κατάλογο"
 # navigator/lib/system/diskinfo.py:331
 "~{n:,}~ file with {total}" = ["~{n:,}~ αρχείο με {total}", "~{n:,}~ αρχεία με {total}"]
@@ -3553,7 +3583,7 @@ flag = "GR"
 "The process has ended" = "Η διεργασία τερματίστηκε"
 # navigator/lib/system/processes.py:401
 "Process" = "Διεργασία"
-# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:495 ...
+# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Όνομα"
 # navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
 "Command" = "Εντολή"
@@ -3737,61 +3767,61 @@ flag = "GR"
 "Pictures other than PNG need Pillow: pip install {extra}" = "Εικόνες εκτός PNG χρειάζονται το Pillow: pip install {extra}"
 # navigator/lib/viewer/pdf.py:70
 "Page {page} of {pages}" = "Σελίδα {page} από {pages}"
-# navigator/settings.py:271
+# navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "Εμφάνιση -- οι σημαίες --theme, --palette, --colors, --glyphs, --marks και --dim-modal"
-# navigator/settings.py:311
+# navigator/settings.py:323
 "Options > Configuration > System Setup (DN's dlgSystemSetup)" = "Επιλογές > Διαμόρφωση > Ρύθμιση συστήματος (dlgSystemSetup του DN)"
-# navigator/settings.py:394
+# navigator/settings.py:406
 "Options > Configuration > Startup (DN's dlgStartupSetup)" = "Επιλογές > Διαμόρφωση > Εκκίνηση (dlgStartupSetup του DN)"
-# navigator/settings.py:420
+# navigator/settings.py:432
 "Options > Configuration > Interface (DN's dlgInterfaceSetup)" = "Επιλογές > Διαμόρφωση > Διεπαφή (dlgInterfaceSetup του DN)"
-# navigator/settings.py:508
+# navigator/settings.py:520
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "Επιλογές > Διαμόρφωση > Επιβεβαιώσεις (dlgConfirmations του DN)"
-# navigator/settings.py:536
+# navigator/settings.py:548
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "Επιλογές > Διαμόρφωση > Επεξεργαστής/προβολέας -- ο επεξεργαστής (dlgEditorDefaults του DN)"
-# navigator/settings.py:627
+# navigator/settings.py:641
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "Επιλογές > Διαμόρφωση > Επεξεργαστής/προβολέας -- ο προβολέας (dlgEditorDefaults του DN)"
-# navigator/settings.py:713
+# navigator/settings.py:727
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "Επιλογές > Διαχειριστής αρχείων > Ρύθμιση (dlgFMSetup του DN)"
-# navigator/settings.py:801
+# navigator/settings.py:815
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "Επιλογές > Διαχειριστής αρχείων > Προεπιλογές νέου Διαχειριστή (dlgFMDefaults του DN)"
-# navigator/settings.py:855
+# navigator/settings.py:869
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "Επιλογές > Διαχειριστής αρχείων > Πλαίσιο πληροφοριών (dlgDriveInfoSetup του DN)"
-# navigator/settings.py:894
+# navigator/settings.py:908
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "Επιλογές > Διαχειριστής αρχείων > Προεπιλογές στηλών (dlgColumnsDefaults του DN)"
-# navigator/settings.py:942
+# navigator/settings.py:956
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "Επιλογές > Διαχειριστής αρχείων > Ομάδες επισήμανσης (dlgHighlightGroups του DN)"
-# navigator/settings.py:957
+# navigator/settings.py:971
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "Επιλογές > Διαμόρφωση > Προφυλάξεις οθόνης (TSaversDialog του DN)"
-# navigator/settings.py:989
+# navigator/settings.py:1003
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "Επιλογές > Διαμόρφωση > Ρυθμίσεις χώρας (dlgCountrySetup του DN)"
-# navigator/settings.py:1040
+# navigator/settings.py:1054
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > Παιχνίδι > Ρύθμιση (dlgGameSetup του DN)"
-# navigator/settings.py:1056
+# navigator/settings.py:1070
 "Utilities > Calculator (not DN's)" = "Εργαλεία > Αριθμομηχανή (όχι του DN)"
-# navigator/settings.py:1077
+# navigator/settings.py:1091
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "Αρχείο > Κωδικοποίηση UU / Αποκωδικοποίηση UU (dlgUUEncode, dlgUUDecode του DN)"
-# navigator/settings.py:1105
+# navigator/settings.py:1119
 "File > Split/combine (DN's dlgSplitFile)" = "Αρχείο > Διαίρεση/συνένωση (dlgSplitFile του DN)"
-# navigator/settings.py:1116
+# navigator/settings.py:1130
 "Make list file, Alt+L (DN's dlgMakeList)" = "Δημιουργία αρχείου λίστας, Alt+L (dlgMakeList του DN)"
-# navigator/settings.py:1127
+# navigator/settings.py:1141
 "File > Checksums > Calculate (not DN's)" = "Αρχείο > Αθροίσματα ελέγχου > Υπολογισμός (όχι του DN)"
-# navigator/settings.py:1142
+# navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Αρχείο > Κωδικοποίηση > Μετατροπή κειμένου (όχι του DN)"
-# navigator/settings.py:1164
+# navigator/settings.py:1178
 "File > Encryption (not DN's)" = "Αρχείο > Κρυπτογράφηση (όχι του DN)"
-# navigator/settings.py:1184
+# navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Πλαίσιο > Σύγκριση καταλόγων > Συγχρονισμός (όχι του DN)"
-# navigator/settings.py:1202
+# navigator/settings.py:1216
 "Utilities > Process list (not DN's)" = "Εργαλεία > Λίστα διεργασιών (όχι του DN)"
-# navigator/settings.py:1212
+# navigator/settings.py:1226
 "Utilities > Services (not DN's)" = "Εργαλεία > Υπηρεσίες (όχι του DN)"
-# navigator/settings.py:1230
+# navigator/settings.py:1244
 "Utilities > System monitor (not DN's)" = "Εργαλεία > Παρακολούθηση συστήματος (όχι του DN)"
-# navigator/settings.py:1242
+# navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Επιλογές > Διαμόρφωση > Επικοινωνίες (cmSetupModem του DN)"
-# navigator/settings.py:1481
+# navigator/settings.py:1544
 "Settings could not be saved to {path}: {error}. They stay for this session." = "Οι ρυθμίσεις δεν αποθηκεύτηκαν στο {path}: {error}. Ισχύουν για αυτή τη συνεδρία."
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "Οι αλλαγές στο {name} δεν γράφτηκαν: {error}"
@@ -3809,25 +3839,27 @@ flag = "GR"
 "Archive password" = "Κωδικός αρχειοθήκης"
 # navigator/widgets/drives/archives.py:96
 "{name} is not an archive Navigator can read" = "Το {name} δεν είναι αρχειοθήκη που μπορεί να διαβάσει ο Navigator"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:109
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
+"{protocol} link" = "Σύνδεση {protocol}"
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~Κ~οινόχρηστο/κατ."
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:113
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
 "~E~ndpoint" = "~Τ~ελικό σημείο"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:114
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
 "~A~ccess key" = "~Κ~λειδί πρόσβασης"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:115, navigator/widgets/drives/link_manager/link_manager.py:248
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
 "~B~ucket/dir" = "~B~ucket/κατ."
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:123
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "~C~ontainer"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:128
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
 "~S~erial" = "~Σ~ειριακός"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:132
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~Α~πομακρυσμένο"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:74
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "Σύνδεση GVfs/KIO ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:75
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Επεξεργασία σύνδεσης GVfs/KIO ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:116
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
 "Encrypt with ~T~LS (HTTPS)" = "Κρυπτογράφηση με ~T~LS (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Επεξεργασία σύνδεσης SSH (SFTP)"
@@ -3859,15 +3891,15 @@ flag = "GR"
 "rclone remote" = "Απομακρυσμένο rclone"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "Edit rclone remote link" = "Επεξεργασία σύνδεσης απομακρυσμένου rclone"
-# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:226
+# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "Σύνδεση GVfs/KIO"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, webdav://, gdrive://...)" = "~U~RI (mtp://, webdav://, gdrive://...)"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, dav://, google-drive://...)" = "~U~RI (mtp://, dav://, google-drive://...)"
-# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:547
+# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:562
 "{uri} is no place KIO reaches. It knows {schemes}" = "Το {uri} δεν είναι μέρος που φτάνει το KIO. Γνωρίζει {schemes}"
-# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:548
+# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:563
 "{uri} is no place GVfs reaches. It knows {schemes}" = "Το {uri} δεν είναι μέρος που φτάνει το GVfs. Γνωρίζει {schemes}"
 # navigator/widgets/drives/disk_image.py:138
 "{n} file system mounted" = ["{n} σύστημα αρχείων προσαρτήθηκε", "{n} συστήματα αρχείων προσαρτήθηκαν"]
@@ -3907,119 +3939,119 @@ flag = "GR"
 "~A~ccept" = "~Α~ποδοχή"
 # navigator/widgets/drives/host_key_query/host_key_query.py:20
 "The authenticity of host {host} can't be established.\n{type} key fingerprint is\n{fingerprint}" = "Η αυθεντικότητα του υπολογιστή {host} δεν μπορεί να εξακριβωθεί.\nΤο αποτύπωμα κλειδιού {type} είναι\n{fingerprint}"
-# navigator/widgets/drives/link_manager/link_manager.py:233
+# navigator/widgets/drives/link_manager/link_manager.py:248
 "Added to Remote shell's ssh command, after Communications' own (-Y); SSH link's panel reads ~/.ssh/config alone" = "Προστίθενται στην εντολή ssh του απομακρυσμένου κελύφους, μετά από αυτά των Επικοινωνιών (-Y)· το πλαίσιο σύνδεσης SSH διαβάζει μόνο το ~/.ssh/config"
-# navigator/widgets/drives/link_manager/link_manager.py:237
+# navigator/widgets/drives/link_manager/link_manager.py:252
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Προωθήσεις θυρών (-L, -R, -D) που ανοίγουν με τη σύνδεση του πλαισίου και το ssh του απομακρυσμένου κελύφους"
-# navigator/widgets/drives/link_manager/link_manager.py:240
-"Put your public key on the server (ssh-copy-id), so no password is asked" = "Τοποθέτηση του δημόσιου κλειδιού σας στον διακομιστή (ssh-copy-id), ώστε να μη ζητείται κωδικός"
-# navigator/widgets/drives/link_manager/link_manager.py:244
-"Sh~a~re/dir" = "Κ~ο~ινόχρηστο/κατ."
-# navigator/widgets/drives/link_manager/link_manager.py:246
-"End~p~oint" = "Τελικό ~σ~ημείο"
-# navigator/widgets/drives/link_manager/link_manager.py:247
-"Access ~k~ey" = "Κλειδί ~π~ρόσβασης"
-# navigator/widgets/drives/link_manager/link_manager.py:254
-"Cont~a~iner" = "Cont~a~iner"
 # navigator/widgets/drives/link_manager/link_manager.py:255
-"Use~r~" = "Χ~ρ~ήστης"
-# navigator/widgets/drives/link_manager/link_manager.py:258
-"Se~r~ial" = "Σ~ε~ιριακός"
+"Put your public key on the server (ssh-copy-id), so no password is asked" = "Τοποθέτηση του δημόσιου κλειδιού σας στον διακομιστή (ssh-copy-id), ώστε να μη ζητείται κωδικός"
+# navigator/widgets/drives/link_manager/link_manager.py:259
+"Sh~a~re/dir" = "Κ~ο~ινόχρηστο/κατ."
 # navigator/widgets/drives/link_manager/link_manager.py:261
-"Empty: the container's working directory, or a device's /sdcard" = "Κενό: ο κατάλογος εργασίας του container, ή το /sdcard μιας συσκευής"
-# navigator/widgets/drives/link_manager/link_manager.py:264
-"Re~m~ote" = "Απομα~κ~ρυσμένο"
-# navigator/widgets/drives/link_manager/link_manager.py:265
-"A remote's name, as rclone config set it up" = "Το όνομα ενός απομακρυσμένου, όπως το ρύθμισε το rclone config"
-# navigator/widgets/drives/link_manager/link_manager.py:268
-"Empty: the remote's root" = "Κενό: η ρίζα του απομακρυσμένου"
+"End~p~oint" = "Τελικό ~σ~ημείο"
+# navigator/widgets/drives/link_manager/link_manager.py:262
+"Access ~k~ey" = "Κλειδί ~π~ρόσβασης"
+# navigator/widgets/drives/link_manager/link_manager.py:269
+"Cont~a~iner" = "Cont~a~iner"
 # navigator/widgets/drives/link_manager/link_manager.py:270
-"Set up, change or remove remotes with rclone config, in a window" = "Ρύθμιση, αλλαγή ή αφαίρεση απομακρυσμένων με το rclone config, σε παράθυρο"
-# navigator/widgets/drives/link_manager/link_manager.py:538
-"Type a host to connect to" = "Πληκτρολογήστε υπολογιστή για σύνδεση"
-# navigator/widgets/drives/link_manager/link_manager.py:541
-"Type a URI to connect to" = "Πληκτρολογήστε URI για σύνδεση"
-# navigator/widgets/drives/link_manager/link_manager.py:185
-"Remote shell" = "Απομακρυσμένο κέλυφος"
+"Use~r~" = "Χ~ρ~ήστης"
+# navigator/widgets/drives/link_manager/link_manager.py:273
+"Se~r~ial" = "Σ~ε~ιριακός"
+# navigator/widgets/drives/link_manager/link_manager.py:276
+"Empty: the container's working directory, or a device's /sdcard" = "Κενό: ο κατάλογος εργασίας του container, ή το /sdcard μιας συσκευής"
+# navigator/widgets/drives/link_manager/link_manager.py:279
+"Re~m~ote" = "Απομα~κ~ρυσμένο"
+# navigator/widgets/drives/link_manager/link_manager.py:280
+"A remote's name, as rclone config set it up" = "Το όνομα ενός απομακρυσμένου, όπως το ρύθμισε το rclone config"
 # navigator/widgets/drives/link_manager/link_manager.py:283
-"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Για παράδειγμα mtp://Phone/, webdav://host/dir ή gdrive://you@gmail.com/"
+"Empty: the remote's root" = "Κενό: η ρίζα του απομακρυσμένου"
 # navigator/widgets/drives/link_manager/link_manager.py:285
+"Set up, change or remove remotes with rclone config, in a window" = "Ρύθμιση, αλλαγή ή αφαίρεση απομακρυσμένων με το rclone config, σε παράθυρο"
+# navigator/widgets/drives/link_manager/link_manager.py:553
+"Type a host to connect to" = "Πληκτρολογήστε υπολογιστή για σύνδεση"
+# navigator/widgets/drives/link_manager/link_manager.py:556
+"Type a URI to connect to" = "Πληκτρολογήστε URI για σύνδεση"
+# navigator/widgets/drives/link_manager/link_manager.py:200
+"Remote shell" = "Απομακρυσμένο κέλυφος"
+# navigator/widgets/drives/link_manager/link_manager.py:298
+"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Για παράδειγμα mtp://Phone/, webdav://host/dir ή gdrive://you@gmail.com/"
+# navigator/widgets/drives/link_manager/link_manager.py:300
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "Για παράδειγμα mtp://Phone/, dav://host/dir ή google-drive://you@gmail.com/"
-# navigator/widgets/drives/link_manager/link_manager.py:299
+# navigator/widgets/drives/link_manager/link_manager.py:314
 "New" = "Νέα"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
+# navigator/widgets/drives/link_manager/link_manager.py:314, navigator/widgets/editor/commands.py:762
 "Save" = "Αποθήκευση"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Τρέχουν"
-# navigator/widgets/drives/link_manager/link_manager.py:389
+# navigator/widgets/drives/link_manager/link_manager.py:404
 "No device is attached (is USB debugging on?)" = "Καμία συνδεδεμένη συσκευή (είναι ενεργή η αποσφαλμάτωση USB;)"
-# navigator/widgets/drives/link_manager/link_manager.py:533
+# navigator/widgets/drives/link_manager/link_manager.py:548
 "Type a device's serial, or choose one below" = "Πληκτρολογήστε τον σειριακό μιας συσκευής, ή επιλέξτε από κάτω"
-# navigator/widgets/drives/link_manager/link_manager.py:535
+# navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "Πληκτρολογήστε το όνομα ενός απομακρυσμένου, ή επιλέξτε από κάτω"
-# navigator/widgets/drives/link_manager/link_manager.py:537
+# navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Πληκτρολογήστε το όνομα ενός container, ή επιλέξτε από κάτω"
-# navigator/widgets/drives/link_manager/link_manager.py:724
+# navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "Το ssh-copy-id δεν είναι εγκατεστημένο (έρχεται με τον πελάτη OpenSSH)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (HTTPS)" = "Κ~ρ~υπτογράφηση με TLS (HTTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "Κ~ρ~υπτογράφηση με TLS (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:390
+# navigator/widgets/drives/link_manager/link_manager.py:405
 "rclone has no remotes: Configure... sets one up" = "Το rclone δεν έχει απομακρυσμένα: το Ρύθμιση... δημιουργεί ένα"
-# navigator/widgets/drives/link_manager/link_manager.py:391
+# navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Κανένα container δεν τρέχει"
-# navigator/widgets/drives/link_manager/link_manager.py:632
+# navigator/widgets/drives/link_manager/link_manager.py:647
 "Type its URI, then New keeps it" = "Πληκτρολογήστε το URI του, έπειτα το Νέα το κρατά"
-# navigator/widgets/drives/link_manager/link_manager.py:642
+# navigator/widgets/drives/link_manager/link_manager.py:657
 "New connection" = "Νέα σύνδεση"
-# navigator/widgets/drives/link_manager/link_manager.py:676
+# navigator/widgets/drives/link_manager/link_manager.py:691
 "\"{name}\" saved" = "«{name}» αποθηκεύτηκε"
-# navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards ({n})..." = "~Π~ροωθήσεις ({n})..."
-# navigator/widgets/drives/link_manager/link_manager.py:778
+# navigator/widgets/drives/link_manager/link_manager.py:793
 "\"{name}\" deleted" = "«{name}» διαγράφηκε"
-# navigator/widgets/drives/link_manager/link_manager.py:189
+# navigator/widgets/drives/link_manager/link_manager.py:204
 "Remote shell: {protocol}" = "Απομακρυσμένο κέλυφος: {protocol}"
-# navigator/widgets/drives/link_manager/link_manager.py:342
+# navigator/widgets/drives/link_manager/link_manager.py:357
 "Changed — Save keeps it" = "Άλλαξε — η Αποθήκευση το κρατά"
-# navigator/widgets/drives/link_manager/link_manager.py:360, navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Συνδεδεμένα"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375
 "Configured" = "Ρυθμισμένα"
-# navigator/widgets/drives/link_manager/link_manager.py:667
+# navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "Μια άλλη σύνδεση ονομάζεται «{name}»"
-# navigator/widgets/drives/link_manager/link_manager.py:344
+# navigator/widgets/drives/link_manager/link_manager.py:359
 "Not saved — New keeps it" = "Δεν αποθηκεύτηκε — το Νέα το κρατά"
-# navigator/widgets/drives/link_manager/link_manager.py:574
+# navigator/widgets/drives/link_manager/link_manager.py:589
 "Save changes" = "Αποθήκευση αλλαγών"
-# navigator/widgets/drives/link_manager/link_manager.py:760
+# navigator/widgets/drives/link_manager/link_manager.py:775
 "Key to copy" = "Κλειδί για αντιγραφή"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "Copy key" = "Αντιγραφή κλειδιού"
-# navigator/widgets/drives/link_manager/link_manager.py:575
+# navigator/widgets/drives/link_manager/link_manager.py:590
 "Save changes to \"{name}\"?" = "Αποθήκευση αλλαγών στο «{name}»;"
-# navigator/widgets/drives/link_manager/link_manager.py:771, navigator/widgets/drives/links_dialog/links_dialog.py:165
+# navigator/widgets/drives/link_manager/link_manager.py:786, navigator/widgets/drives/links_dialog/links_dialog.py:177
 "Delete the link \"{name}\"?" = "Διαγραφή της σύνδεσης «{name}»;"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "There is no public key in {directory}. Make {key} (ed25519) and copy it?" = "Δεν υπάρχει δημόσιο κλειδί στο {directory}. Δημιουργία του {key} (ed25519) και αντιγραφή του;"
-# navigator/widgets/drives/links_dialog/links_dialog.py:117, navigator/widgets/manager/manager/helpers.py:316
+# navigator/widgets/drives/links_dialog/links_dialog.py:126, navigator/widgets/manager/manager/helpers.py:343
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Νέα σύνδεση ~G~Vfs/KIO (MTP, WebDAV...)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "~Ν~έα σύνδεση SSH (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "New ~F~TP link..." = "Νέα σύνδεση ~F~TP..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Νέα σύνδεση S~M~B (κοινόχρηστο Windows)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~3~ link (Amazon S3)..." = "Νέα σύνδεση S~3~ (Amazon S3)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:300
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Νέα σύνδεση container ~D~ocker..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:301
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
 "New ~P~odman container link..." = "Νέα σύνδεση container ~P~odman..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:302
+# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
 "New ~A~ndroid device link (adb)..." = "Νέα σύνδεση συσκευής ~A~ndroid (adb)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:124
+# navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Νέα σύνδεση"
 # navigator/widgets/drives/use_file.py:137
 "{n} file was changed. Upload it back?" = ["{n} αρχείο άλλαξε. Να αποσταλεί πίσω;", "{n} αρχεία άλλαξαν. Να αποσταλούν πίσω;"]
@@ -4029,9 +4061,9 @@ flag = "GR"
 "{names} changed there since it was fetched. Overwrite it?" = "Το {names} άλλαξε εκεί από τότε που λήφθηκε. Αντικατάσταση;"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "Το {name} άλλαξε. Να αποσταλεί πίσω στο {place};"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:778, navigator/widgets/editor/edit_window/edit_window.py:1332 ...
 "Warning" = "Προειδοποίηση"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:417 ...
 "Cannot write {path}: {error}" = "Δεν είναι δυνατή η εγγραφή του {path}: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "Αποστολή"
@@ -4047,7 +4079,7 @@ flag = "GR"
 "Copy block" = "Αντ.μπλ"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "Μετ.μπλ"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:104
 "Indent" = "Εσοχή"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "Εσοχή-"
@@ -4189,8 +4221,6 @@ flag = "GR"
 "Save all" = "Αποθ.όλα"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Δέντρο έργου"
-# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Διακομιστής γλώσσας"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Επόμενο πρόβλημα"
 # navigator/widgets/editor/commands.py:799
@@ -4209,63 +4239,63 @@ flag = "GR"
 "Complete" = "Συμπλήρωση"
 # navigator/widgets/editor/commands.py:853
 "Parameter info" = "Πληροφορίες παραμέτρων"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:203
+# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
 "Rename symbol" = "Μετονομασία συμβόλου"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:268
+# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
 "Code actions" = "Ενέργειες κώδικα"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "Το {char} (U+{code:04X}) στη γραμμή {line} δεν μπορεί να γραφτεί σε {encoding}"
-# navigator/widgets/editor/edit_window/edit_window.py:571
+# navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "Όχι για το SmartPad"
-# navigator/widgets/editor/edit_window/edit_window.py:573
+# navigator/widgets/editor/edit_window/edit_window.py:586
 "Only for Markdown and HTML files" = "Μόνο για αρχεία Markdown και HTML"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "Χωρίς τίτλο"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
+# navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "Κανένα μπλοκ δεν είναι σημειωμένο"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "Copy block to" = "Αντιγραφή μπλοκ σε"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "File ~N~ame" = "Όνομα ~α~ρχείου"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "Paste from File" = "Επικόλληση από αρχείο"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "~P~aste from" = "~Ε~πικόλληση από"
-# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542
 "Open a File" = "Άνοιγμα αρχείου"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "Αποθήκευση αρχείου ως"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "~Α~ποθήκευση αρχείου ως"
 # navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:618
+# navigator/widgets/editor/edit_window/edit_window.py:631
 "Drag to resize the preview" = "Σύρετε για αλλαγή πλάτους της προεπισκόπησης"
-# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+# navigator/widgets/editor/edit_window/edit_window.py:631, navigator/widgets/manager/manager/sides.py:280
 "Double-click to split them evenly" = "Διπλό κλικ για ίση διαίρεση"
 # navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "Επεξεργασία - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:779, navigator/widgets/manager/manager/encoding.py:552, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "Το αρχείο {name}\nυπάρχει ήδη.\nΝα αντικατασταθεί;"
-# navigator/widgets/editor/edit_window/edit_window.py:1121
+# navigator/widgets/editor/edit_window/edit_window.py:1141
 "Print {n} line?" = ["Εκτύπωση {n} γραμμής;", "Εκτύπωση {n} γραμμών;"]
-# navigator/widgets/editor/edit_window/edit_window.py:1129
+# navigator/widgets/editor/edit_window/edit_window.py:1149
 "Cannot print: {error}" = "Δεν είναι δυνατή η εκτύπωση: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:395
+# navigator/widgets/editor/edit_window/edit_window.py:399
 "Confirm file save" = "Επιβεβαίωση αποθήκευσης αρχείου"
-# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "Η συμβολοσειρά αναζήτησης δεν βρέθηκε"
-# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1062, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Πληροφορία"
-# navigator/widgets/editor/edit_window/edit_window.py:1042
+# navigator/widgets/editor/edit_window/edit_window.py:1062
 "{n} replace made" = ["Έγινε {n} αντικατάσταση", "Έγιναν {n} αντικαταστάσεις"]
-# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1206, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "Δεν είναι δυνατό το άνοιγμα του {path}: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:793
+# navigator/widgets/editor/edit_window/edit_window.py:806
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "Το αρχείο {name}\nείναι μόνο για ανάγνωση.\nΝα τροποποιηθεί παρ' όλα αυτά;"
-# navigator/widgets/editor/edit_window/edit_window.py:1313
+# navigator/widgets/editor/edit_window/edit_window.py:1333
 "File {name} was modified. Save?" = "Το αρχείο {name} τροποποιήθηκε. Αποθήκευση;"
-# navigator/widgets/editor/edit_window/edit_window.py:396
+# navigator/widgets/editor/edit_window/edit_window.py:400
 "Save file {name}?" = "Αποθήκευση του αρχείου {name};"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Αυτή η λειτουργία χρειάζεται κάθετα μπλοκ"
@@ -4335,15 +4365,15 @@ flag = "GR"
 "Sa~v~e" = "Α~π~οθήκευση"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "Ορισμένες αλλαγές δεν έγιναν: αρχεία προς δημιουργία, μετονομασία ή διαγραφή"
-# navigator/widgets/editor/file_editor/refactoring.py:161
+# navigator/widgets/editor/file_editor/refactoring.py:165
 "Formatting changed nothing" = "Η μορφοποίηση δεν άλλαξε τίποτα"
-# navigator/widgets/editor/file_editor/refactoring.py:200, navigator/widgets/editor/file_editor/refactoring.py:195
+# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
 "This cannot be renamed" = "Αυτό δεν μπορεί να μετονομαστεί"
-# navigator/widgets/editor/file_editor/refactoring.py:202, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
+# navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~Ν~έο όνομα"
-# navigator/widgets/editor/file_editor/refactoring.py:212
+# navigator/widgets/editor/file_editor/refactoring.py:216
 "Nothing was renamed" = "Δεν μετονομάστηκε τίποτα"
-# navigator/widgets/editor/file_editor/refactoring.py:248
+# navigator/widgets/editor/file_editor/refactoring.py:252
 "The language server offers nothing to do here" = "Ο διακομιστής γλώσσας δεν προσφέρει τίποτα να γίνει εδώ"
 # navigator/widgets/editor/file_editor/symbols.py:113
 "This text is not open on a language server" = "Αυτό το κείμενο δεν είναι ανοιχτό σε διακομιστή γλώσσας"
@@ -4393,63 +4423,63 @@ flag = "GR"
 "~S~ave with encoding" = "Α~π~οθήκευση με κωδικοποίηση"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "Εγγραφή αρχείου"
-# navigator/widgets/editor/option_items.py:133
+# navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:128
+# navigator/widgets/editor/option_items.py:129
 "Img" = "Εικ"
-# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:132
+# navigator/widgets/editor/option_items.py:133
 "RST" = "RST"
-# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+# navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "Κείμενο"
-# navigator/widgets/editor/option_items.py:101
-"Insert or overwrite" = "Εισαγωγή ή αντικατάσταση"
-# navigator/widgets/editor/option_items.py:103
-"Indent new lines automatically" = "Αυτόματη εσοχή νέων γραμμών"
-# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
-"Wrap" = "Αναδ"
-# navigator/widgets/editor/option_items.py:108
-"Wrap lines at the right margin" = "Αναδίπλωση γραμμών στο δεξί περιθώριο"
-# navigator/widgets/editor/option_items.py:109
-"Brk" = "Παρ"
-# navigator/widgets/editor/option_items.py:109
-"Close brackets automatically" = "Αυτόματο κλείσιμο παρενθέσεων"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Hi" = "Σύν"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Highlight the syntax" = "Επισήμανση της σύνταξης"
-# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
-"Show hidden characters" = "Εμφάνιση κρυφών χαρακτήρων"
-# navigator/widgets/editor/option_items.py:150, navigator/settings.py
-"Wrap long lines" = "Αναδίπλωση μεγάλων γραμμών"
-# navigator/widgets/editor/option_items.py:100
-"Ovr" = "Αντ"
-# navigator/widgets/editor/option_items.py:100
-"Ins" = "Εισ"
 # navigator/widgets/editor/option_items.py:102
+"Insert or overwrite" = "Εισαγωγή ή αντικατάσταση"
+# navigator/widgets/editor/option_items.py:104
+"Indent new lines automatically" = "Αυτόματη εσοχή νέων γραμμών"
+# navigator/widgets/editor/option_items.py:109, navigator/widgets/editor/option_items.py:154
+"Wrap" = "Αναδ"
+# navigator/widgets/editor/option_items.py:109
+"Wrap lines at the right margin" = "Αναδίπλωση γραμμών στο δεξί περιθώριο"
+# navigator/widgets/editor/option_items.py:110
+"Brk" = "Παρ"
+# navigator/widgets/editor/option_items.py:110
+"Close brackets automatically" = "Αυτόματο κλείσιμο παρενθέσεων"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Hi" = "Σύν"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Highlight the syntax" = "Επισήμανση της σύνταξης"
+# navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156
+"Show hidden characters" = "Εμφάνιση κρυφών χαρακτήρων"
+# navigator/widgets/editor/option_items.py:154, navigator/settings.py
+"Wrap long lines" = "Αναδίπλωση μεγάλων γραμμών"
+# navigator/widgets/editor/option_items.py:101
+"Ovr" = "Αντ"
+# navigator/widgets/editor/option_items.py:101
+"Ins" = "Εισ"
+# navigator/widgets/editor/option_items.py:103
 "Line or column blocks" = "Μπλοκ γραμμών ή στηλών"
-# navigator/widgets/editor/option_items.py:107
+# navigator/widgets/editor/option_items.py:108
 "Tab types tab characters" = "Το Tab γράφει χαρακτήρες tab"
-# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+# navigator/widgets/editor/option_items.py:119, navigator/widgets/editor/option_items.py:159
 "File type for highlighting" = "Τύπος αρχείου για επισήμανση"
-# navigator/widgets/editor/option_items.py:149
-"View as text, hex or dump" = "Προβολή ως κείμενο, hex ή dump"
 # navigator/widgets/editor/option_items.py:153
+"View as text, hex or dump" = "Προβολή ως κείμενο, hex ή dump"
+# navigator/widgets/editor/option_items.py:157
 "Character encoding" = "Κωδικοποίηση χαρακτήρων"
-# navigator/widgets/editor/option_items.py:159
+# navigator/widgets/editor/option_items.py:163
 "Show the markup rendered" = "Εμφάνιση της σήμανσης αποδοσμένης"
-# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:115
+# navigator/widgets/editor/option_items.py:116
 "Split" = "Διαίρ"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Hex" = "Hex"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Dump" = "Dump"
-# navigator/widgets/editor/preview_view/preview_view.py:138
+# navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Πολύ μεγάλο για απόδοση"
 # navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "Έργο - {name}"
@@ -4611,7 +4641,7 @@ flag = "GR"
 "Speed {n:,} file/s" = ["Ταχύτητα {n:,} αρχείο/s", "Ταχύτητα {n:,} αρχεία/s"]
 # navigator/widgets/file_ops/delete_progress/delete_progress.py:40
 "{done:,} of {total:,} ({percent}%)" = "{done:,} από {total:,} ({percent}%)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:804
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Κλειδιά"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
 "Name at least one recipient." = "Ορίστε τουλάχιστον έναν παραλήπτη."
@@ -4753,11 +4783,11 @@ flag = "GR"
 "This is the first page" = "Αυτή είναι η πρώτη σελίδα"
 # navigator/widgets/help/help_window/help_window.py:139
 "No link is selected" = "Κανένας σύνδεσμος δεν είναι επιλεγμένος"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~O~riginal size" = "~Α~ρχικό μέγεθος"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "Pa~c~ked size" = "~Σ~υμπ. μέγεθος"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~R~atio" = "~Λ~όγος"
 # navigator/widgets/manager/commands.py:29
 "View" = "Προβ"
@@ -4767,7 +4797,7 @@ flag = "GR"
 "Ren" = "Μετον"
 # navigator/widgets/manager/commands.py:91
 "SymLnk" = "ΣυμΣυν"
-# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:499
+# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:539
 "Attr" = "Χαρ"
 # navigator/widgets/manager/commands.py:145
 "MkDir" = "ΝέοςΚ"
@@ -4811,7 +4841,7 @@ flag = "GR"
 "Testing {name}" = "Έλεγχος του {name}"
 # navigator/widgets/manager/manager/archives.py:250
 "No errors found in {name}" = "Δεν βρέθηκαν σφάλματα στο {name}"
-# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:535, navigator/widgets/manager/manager/encoding.py:786 ...
+# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:565, navigator/widgets/manager/manager/encoding.py:848 ...
 "and {n} more" = ["και {n} ακόμη", "και {n} ακόμη"]
 # navigator/widgets/manager/manager/archives.py:255
 "{n} error found in {name}:" = ["Βρέθηκε {n} σφάλμα στο {name}:", "Βρέθηκαν {n} σφάλματα στο {name}:"]
@@ -4825,203 +4855,203 @@ flag = "GR"
 "Comparing files" = "Σύγκριση αρχείων"
 # navigator/widgets/manager/manager/compare.py:91
 "Both panels show the same directory." = "Και τα δύο πλαίσια δείχνουν τον ίδιο κατάλογο."
-# navigator/widgets/manager/manager/copying.py:261
+# navigator/widgets/manager/manager/copying.py:263
 "To {path}" = "Προς {path}"
-# navigator/widgets/manager/manager/copying.py:66
+# navigator/widgets/manager/manager/copying.py:68
 "Print {n} file?" = ["Εκτύπωση {n} αρχείου;", "Εκτύπωση {n} αρχείων;"]
-# navigator/widgets/manager/manager/copying.py:250
-"~C~opy here" = "~Α~ντιγραφή εδώ"
-# navigator/widgets/manager/manager/copying.py:251
-"~M~ove here" = "~Μ~ετακίνηση εδώ"
 # navigator/widgets/manager/manager/copying.py:252
-"~S~ymlink here" = "~Σ~υμβολικός σύνδεσμος εδώ"
+"~C~opy here" = "~Α~ντιγραφή εδώ"
 # navigator/widgets/manager/manager/copying.py:253
+"~M~ove here" = "~Μ~ετακίνηση εδώ"
+# navigator/widgets/manager/manager/copying.py:254
+"~S~ymlink here" = "~Σ~υμβολικός σύνδεσμος εδώ"
+# navigator/widgets/manager/manager/copying.py:255
 "~R~elative symlink here" = "Σ~χ~ετικός συμβολικός σύνδεσμος εδώ"
-# navigator/widgets/manager/manager/copying.py:225
+# navigator/widgets/manager/manager/copying.py:227
 "Do you wish to move {n} file to the Trash?" = ["Θέλετε να μετακινήσετε {n} αρχείο στον κάδο;", "Θέλετε να μετακινήσετε {n} αρχεία στον κάδο;"]
-# navigator/widgets/manager/manager/copying.py:230
+# navigator/widgets/manager/manager/copying.py:232
 "Do you wish to delete {n} file?" = ["Θέλετε να διαγράψετε {n} αρχείο;", "Θέλετε να διαγράψετε {n} αρχεία;"]
-# navigator/widgets/manager/manager/copying.py:64
+# navigator/widgets/manager/manager/copying.py:66
 "Print file {name}?" = "Εκτύπωση του αρχείου {name};"
-# navigator/widgets/manager/manager/copying.py:381
+# navigator/widgets/manager/manager/copying.py:404
 "Times, permissions or owner were not kept on {n} file: {path}: {reason}" = ["Χρόνοι, δικαιώματα ή κάτοχος δεν διατηρήθηκαν σε {n} αρχείο: {path}: {reason}", "Χρόνοι, δικαιώματα ή κάτοχος δεν διατηρήθηκαν σε {n} αρχεία: {path}: {reason}"]
-# navigator/widgets/manager/manager/copying.py:223
+# navigator/widgets/manager/manager/copying.py:225
 "Do you wish to move {name} to the Trash?" = "Θέλετε να μετακινήσετε το {name} στον κάδο;"
-# navigator/widgets/manager/manager/copying.py:228
+# navigator/widgets/manager/manager/copying.py:230
 "Do you wish to delete {name}?" = "Θέλετε να διαγράψετε το {name};"
-# navigator/widgets/manager/manager/copying.py:483, navigator/lib/appearance/palette.py
+# navigator/widgets/manager/manager/copying.py:514, navigator/lib/appearance/palette.py
 "Navigator" = "Navigator"
-# navigator/widgets/manager/manager/copying.py:584, navigator/widgets/manager/manager/copying.py:594
+# navigator/widgets/manager/manager/copying.py:622, navigator/widgets/manager/manager/copying.py:632
 "Finished" = "Ολοκληρώθηκε"
-# navigator/widgets/manager/manager/copying.py:594, navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:632, navigator/widgets/manager/manager/copying.py:624
 "Stopped" = "Διακόπηκε"
-# navigator/widgets/manager/manager/copying.py:516
+# navigator/widgets/manager/manager/copying.py:547
 "Waiting for an answer" = "Αναμένει απάντηση"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:44
 "Failed" = "Απέτυχε"
-# navigator/widgets/manager/manager/copying.py:584
+# navigator/widgets/manager/manager/copying.py:622
 "Finished: {what}" = "Ολοκληρώθηκε: {what}"
-# navigator/widgets/manager/manager/copying.py:615, navigator/widgets/manager/manager/links.py:115
+# navigator/widgets/manager/manager/copying.py:653, navigator/widgets/manager/manager/links.py:124
 "Would you like to create directory {path}?" = "Θέλετε να δημιουργήσετε τον κατάλογο {path};"
-# navigator/widgets/manager/manager/copying.py:621
+# navigator/widgets/manager/manager/copying.py:659
 "There is not enough room\non {drive} to copy\nfile {name}. Copy other files?" = "Δεν υπάρχει αρκετός χώρος\nστο {drive} για αντιγραφή του\nαρχείου {name}. Αντιγραφή των άλλων αρχείων;"
-# navigator/widgets/manager/manager/copying.py:515
+# navigator/widgets/manager/manager/copying.py:546
 "Waiting for an answer: {what}" = "Αναμένει απάντηση: {what}"
-# navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:624
 "Stopped: {what}" = "Διακόπηκε: {what}"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626
 "Failed: {what}" = "Απέτυχε: {what}"
-# navigator/widgets/manager/manager/copying.py:551
+# navigator/widgets/manager/manager/copying.py:582
 "Abort operation?" = "Ματαίωση λειτουργίας;"
-# navigator/widgets/manager/manager/copying.py:93
+# navigator/widgets/manager/manager/copying.py:95
 "Cannot print {name}: {reason}" = "Δεν είναι δυνατή η εκτύπωση του {name}: {reason}"
-# navigator/widgets/manager/manager/encoding.py:388
+# navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Υπολογισμός αθροισμάτων ελέγχου"
-# navigator/widgets/manager/manager/encoding.py:572
+# navigator/widgets/manager/manager/encoding.py:602
 "Encrypting" = "Κρυπτογράφηση"
-# navigator/widgets/manager/manager/encoding.py:631
+# navigator/widgets/manager/manager/encoding.py:685
 "Decrypting" = "Αποκρυπτογράφηση"
-# navigator/widgets/manager/manager/encoding.py:725
+# navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Μετατροπή"
-# navigator/widgets/manager/manager/encoding.py:830
+# navigator/widgets/manager/manager/encoding.py:892
 "{n} file already exists.\nOK to overwrite it?" = ["{n} αρχείο υπάρχει ήδη.\nΑντικατάσταση;", "{n} αρχεία υπάρχουν ήδη.\nΑντικατάσταση;"]
-# navigator/widgets/manager/manager/encoding.py:537
+# navigator/widgets/manager/manager/encoding.py:567
 "{n} file could not be read:" = ["{n} αρχείο δεν διαβάστηκε:", "{n} αρχεία δεν διαβάστηκαν:"]
-# navigator/widgets/manager/manager/encoding.py:812
+# navigator/widgets/manager/manager/encoding.py:874
 "{n} file converted" = ["{n} αρχείο μετατράπηκε", "{n} αρχεία μετατράπηκαν"]
-# navigator/widgets/manager/manager/encoding.py:813
+# navigator/widgets/manager/manager/encoding.py:875
 "{n} file already so" = ["{n} αρχείο ήταν ήδη έτσι", "{n} αρχεία ήταν ήδη έτσι"]
-# navigator/widgets/manager/manager/encoding.py:825
+# navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Μετατροπή κειμένου"
-# navigator/widgets/manager/manager/encoding.py:848
+# navigator/widgets/manager/manager/encoding.py:910
 "wrong passphrase" = "λάθος φράση πρόσβασης"
-# navigator/widgets/manager/manager/encoding.py:850
+# navigator/widgets/manager/manager/encoding.py:912
 "no secret key for it" = "κανένα μυστικό κλειδί γι' αυτό"
-# navigator/widgets/manager/manager/encoding.py:60
+# navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Κωδικοποίηση {name}"
-# navigator/widgets/manager/manager/encoding.py:113
+# navigator/widgets/manager/manager/encoding.py:119
 "Decoding {name}" = "Αποκωδικοποίηση {name}"
-# navigator/widgets/manager/manager/encoding.py:764
+# navigator/widgets/manager/manager/encoding.py:826
 "Convert them as root?" = "Μετατροπή τους ως root;"
-# navigator/widgets/manager/manager/encoding.py:787
+# navigator/widgets/manager/manager/encoding.py:849
 "{n} file was refused permission:" = ["Σε {n} αρχείο απαγορεύτηκε η πρόσβαση:", "Σε {n} αρχεία απαγορεύτηκε η πρόσβαση:"]
-# navigator/widgets/manager/manager/encoding.py:806
+# navigator/widgets/manager/manager/encoding.py:868
 "looks binary" = "φαίνεται δυαδικό"
-# navigator/widgets/manager/manager/encoding.py:807
+# navigator/widgets/manager/manager/encoding.py:869
 "not UTF-8, and no encoding was chosen to read it as" = "δεν είναι UTF-8, και δεν επιλέχθηκε κωδικοποίηση ανάγνωσης"
-# navigator/widgets/manager/manager/encoding.py:810
+# navigator/widgets/manager/manager/encoding.py:872
 "too large" = "πολύ μεγάλο"
-# navigator/widgets/manager/manager/encoding.py:816
+# navigator/widgets/manager/manager/encoding.py:878
 "{n} file left alone:" = ["{n} αρχείο έμεινε ως είχε:", "{n} αρχεία έμειναν ως είχαν:"]
-# navigator/widgets/manager/manager/encoding.py:817
+# navigator/widgets/manager/manager/encoding.py:879
 "{n} file could not be converted:" = ["{n} αρχείο δεν μετατράπηκε:", "{n} αρχεία δεν μετατράπηκαν:"]
-# navigator/widgets/manager/manager/encoding.py:279
+# navigator/widgets/manager/manager/encoding.py:298
 "The input file is too small to UU-Encode." = "Το αρχείο εισόδου είναι πολύ μικρό για κωδικοποίηση UU."
-# navigator/widgets/manager/manager/encoding.py:431
+# navigator/widgets/manager/manager/encoding.py:457
 "{n} checksum file already exists.\nOK to overwrite it?" = ["{n} αρχείο αθροισμάτων υπάρχει ήδη.\nΑντικατάσταση;", "{n} αρχεία αθροισμάτων υπάρχουν ήδη.\nΑντικατάσταση;"]
-# navigator/widgets/manager/manager/encoding.py:458
+# navigator/widgets/manager/manager/encoding.py:488
 "{n} checksum file could not be written:" = ["{n} αρχείο αθροισμάτων δεν γράφτηκε:", "{n} αρχεία αθροισμάτων δεν γράφτηκαν:"]
-# navigator/widgets/manager/manager/encoding.py:486
+# navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Επαλήθευση αθροισμάτων ελέγχου"
-# navigator/widgets/manager/manager/encoding.py:589
+# navigator/widgets/manager/manager/encoding.py:621
 "Encrypt them as root?" = "Κρυπτογράφηση τους ως root;"
-# navigator/widgets/manager/manager/encoding.py:600
+# navigator/widgets/manager/manager/encoding.py:640
 "{n} file could not be encrypted:" = ["{n} αρχείο δεν κρυπτογραφήθηκε:", "{n} αρχεία δεν κρυπτογραφήθηκαν:"]
-# navigator/widgets/manager/manager/encoding.py:660
+# navigator/widgets/manager/manager/encoding.py:716
 "Decrypt them as root?" = "Αποκρυπτογράφηση τους ως root;"
-# navigator/widgets/manager/manager/encoding.py:664
+# navigator/widgets/manager/manager/encoding.py:720
 "The passphrase is wrong. Type it again:" = "Η φράση πρόσβασης είναι λάθος. Πληκτρολογήστε την ξανά:"
-# navigator/widgets/manager/manager/encoding.py:666
+# navigator/widgets/manager/manager/encoding.py:722
 "{n} file needs a passphrase:" = ["{n} αρχείο χρειάζεται φράση πρόσβασης:", "{n} αρχεία χρειάζονται φράση πρόσβασης:"]
-# navigator/widgets/manager/manager/encoding.py:693
+# navigator/widgets/manager/manager/encoding.py:750
 "{n} file could not be decrypted:" = ["{n} αρχείο δεν αποκρυπτογραφήθηκε:", "{n} αρχεία δεν αποκρυπτογραφήθηκαν:"]
-# navigator/widgets/manager/manager/encoding.py:352
+# navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Διαίρεση {name}"
-# navigator/widgets/manager/manager/encoding.py:442
+# navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Εγγραφή των αρχείων αθροισμάτων τους ως root;"
-# navigator/widgets/manager/manager/encoding.py:667
+# navigator/widgets/manager/manager/encoding.py:723
 "Passphrase" = "Φράση πρόσβασης"
-# navigator/widgets/manager/manager/encoding.py:808
+# navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "η κωδικοποίηση δεν μπορεί να γράψει χαρακτήρα στο {place}"
-# navigator/widgets/manager/manager/encoding.py:337
+# navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Συνένωση {name}"
-# navigator/widgets/manager/manager/encoding.py:639, navigator/widgets/manager/manager/manager.py:527
+# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
 "No encrypted file is tagged or at the cursor" = "Κανένα κρυπτογραφημένο αρχείο δεν είναι επισημασμένο ή στον δρομέα"
-# navigator/widgets/manager/manager/erasing.py:113
-"OK to move {n} file to the Trash?" = ["Μετακίνηση {n} αρχείου στον κάδο;", "Μετακίνηση {n} αρχείων στον κάδο;"]
 # navigator/widgets/manager/manager/erasing.py:115
+"OK to move {n} file to the Trash?" = ["Μετακίνηση {n} αρχείου στον κάδο;", "Μετακίνηση {n} αρχείων στον κάδο;"]
+# navigator/widgets/manager/manager/erasing.py:117
 "OK to delete {n} file?" = ["Διαγραφή {n} αρχείου;", "Διαγραφή {n} αρχείων;"]
-# navigator/widgets/manager/manager/helpers.py:97
+# navigator/widgets/manager/manager/helpers.py:115
 "Copy {n} file to {target}" = ["Αντιγραφή {n} αρχείου στο {target}", "Αντιγραφή {n} αρχείων στο {target}"]
-# navigator/widgets/manager/manager/helpers.py:238
+# navigator/widgets/manager/manager/helpers.py:256
 "Only on the local disk" = "Μόνο στον τοπικό δίσκο"
 # navigator/widgets/manager/manager/helpers.py:38
 "T~y~pe" = "Τύ~π~ος"
-# navigator/widgets/manager/manager/helpers.py:94
+# navigator/widgets/manager/manager/helpers.py:112
 "Erase {n} file" = ["Διαγραφή {n} αρχείου", "Διαγραφή {n} αρχείων"]
-# navigator/widgets/manager/manager/helpers.py:96
+# navigator/widgets/manager/manager/helpers.py:114
 "Move {n} file to {target}" = ["Μετακίνηση {n} αρχείου στο {target}", "Μετακίνηση {n} αρχείων στο {target}"]
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
 "Simple" = "Απλός"
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29
 "Detailed" = "Λεπτομερής"
-# navigator/widgets/manager/manager/helpers.py:237
+# navigator/widgets/manager/manager/helpers.py:255
 "Not as root: the command runs as you" = "Όχι ως root: η εντολή τρέχει ως εσείς"
-# navigator/widgets/manager/manager/helpers.py:274
+# navigator/widgets/manager/manager/helpers.py:292
 "~L~ink" = "~Σ~ύνδεση"
-# navigator/widgets/manager/manager/helpers.py:320
+# navigator/widgets/manager/manager/helpers.py:347
 "Needs the desktop's gio or KDE's kioclient command" = "Χρειάζεται την εντολή gio της επιφάνειας εργασίας ή το kioclient του KDE"
-# navigator/widgets/manager/manager/helpers.py:138
+# navigator/widgets/manager/manager/helpers.py:156
 "Hidden files are not shown" = "Τα κρυφά αρχεία δεν εμφανίζονται"
-# navigator/widgets/manager/manager/helpers.py:140
+# navigator/widgets/manager/manager/helpers.py:158
 "The directories below are shown the same way" = "Οι κατάλογοι από κάτω εμφανίζονται ίδια"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~R~emove this folder" = "~Α~φαίρεση αυτού του φακέλου"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~A~dd this folder" = "~Π~ροσθήκη αυτού του φακέλου"
-# navigator/widgets/manager/manager/helpers.py:91
+# navigator/widgets/manager/manager/helpers.py:109
 "Copy {name} to {target}" = "Αντιγραφή του {name} στο {target}"
-# navigator/widgets/manager/manager/helpers.py:117
+# navigator/widgets/manager/manager/helpers.py:135
 "Erasing the file" = "Διαγραφή του αρχείου"
-# navigator/widgets/manager/manager/helpers.py:118
+# navigator/widgets/manager/manager/helpers.py:136
 "Erasing the directory" = "Διαγραφή του καταλόγου"
-# navigator/widgets/manager/manager/helpers.py:119
+# navigator/widgets/manager/manager/helpers.py:137
 "Moving to the Trash" = "Μετακίνηση στον κάδο"
-# navigator/widgets/manager/manager/helpers.py:120
+# navigator/widgets/manager/manager/helpers.py:138
 "Changing attributes of" = "Αλλαγή χαρακτηριστικών του"
-# navigator/widgets/manager/manager/helpers.py:134
+# navigator/widgets/manager/manager/helpers.py:152
 "View mode: {mode}" = "Τρόπος προβολής: {mode}"
-# navigator/widgets/manager/manager/helpers.py:186
+# navigator/widgets/manager/manager/helpers.py:204
 "Mounted now, not a bookmark" = "Προσαρτημένο τώρα, όχι σελιδοδείκτης"
-# navigator/widgets/manager/manager/helpers.py:188
+# navigator/widgets/manager/manager/helpers.py:206
 "Not there now" = "Δεν υπάρχει τώρα"
-# navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/manager/manager/helpers.py:308
 "Not connected" = "Δεν είναι συνδεδεμένο"
-# navigator/widgets/manager/manager/helpers.py:88
+# navigator/widgets/manager/manager/helpers.py:106
 "Erase {name}" = "Διαγραφή {name}"
-# navigator/widgets/manager/manager/helpers.py:90
+# navigator/widgets/manager/manager/helpers.py:108
 "Move {name} to {target}" = "Μετακίνηση του {name} στο {target}"
-# navigator/widgets/manager/manager/helpers.py:131
+# navigator/widgets/manager/manager/helpers.py:149
 "Sorted by {mode}, reversed" = "Ταξινόμηση κατά {mode}, αντίστροφα"
-# navigator/widgets/manager/manager/helpers.py:132
+# navigator/widgets/manager/manager/helpers.py:150
 "Sorted by {mode}" = "Ταξινόμηση κατά {mode}"
-# navigator/widgets/manager/manager/helpers.py:136, navigator/widgets/manager/panel/modes.py:222
+# navigator/widgets/manager/manager/helpers.py:154, navigator/widgets/manager/panel/modes.py:223
 "Only files matching {mask} are shown" = "Εμφανίζονται μόνο αρχεία που ταιριάζουν με {mask}"
-# navigator/widgets/manager/manager/helpers.py:325
+# navigator/widgets/manager/manager/helpers.py:352
 "~E~dit links..." = "~Ε~πεξεργασία συνδέσμων..."
-# navigator/widgets/manager/manager/helpers.py:311
+# navigator/widgets/manager/manager/helpers.py:329, navigator/widgets/manager/manager/helpers.py:338
 "Install {extra}" = "Εγκαταστήστε το {extra}"
-# navigator/widgets/manager/manager/links.py:190
+# navigator/widgets/manager/manager/links.py:201
 "Find hard links" = "Εύρεση σκληρών συνδέσμων"
-# navigator/widgets/manager/manager/links.py:321
+# navigator/widgets/manager/manager/links.py:332
 "{n} link was left as it was:" = ["{n} σύνδεσμος έμεινε όπως ήταν:", "{n} σύνδεσμοι έμειναν όπως ήταν:"]
-# navigator/widgets/manager/manager/links.py:203, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
+# navigator/widgets/manager/manager/links.py:214, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
 "Cancel search?" = "Ακύρωση αναζήτησης;"
-# navigator/widgets/manager/manager/links.py:216, navigator/widgets/manager/manager/links.py:222
+# navigator/widgets/manager/manager/links.py:227, navigator/widgets/manager/manager/links.py:233
 "Links: {name}" = "Links: {name}"
-# navigator/widgets/manager/manager/links.py:221
+# navigator/widgets/manager/manager/links.py:232
 "{found} of {count} names found" = "Βρέθηκαν {found} από {count} ονόματα"
-# navigator/widgets/manager/manager/links.py:307
+# navigator/widgets/manager/manager/links.py:318
 "a link on the way would lead elsewhere" = "ένας σύνδεσμος στη διαδρομή θα οδηγούσε αλλού"
 # navigator/widgets/manager/manager/listings.py:113
 "Panelize" = "Στο πλαίσιο"
@@ -5055,7 +5085,7 @@ flag = "GR"
 "Only in a file panel, not beside it" = "Μόνο σε πλαίσιο αρχείων, όχι δίπλα του"
 # navigator/widgets/manager/manager/manager.py:484
 "No files are tagged, and the cursor is on none" = "Κανένα αρχείο δεν είναι επισημασμένο, και ο δρομέας δεν είναι σε κάποιο"
-# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:398
+# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:416
 "The command line holds text: the key edits it" = "Η γραμμή εντολών έχει κείμενο: το πλήκτρο το επεξεργάζεται"
 # navigator/widgets/manager/manager/manager.py:486
 "This drive cannot be written to" = "Δεν είναι δυνατή η εγγραφή σε αυτή τη μονάδα"
@@ -5081,7 +5111,7 @@ flag = "GR"
 "fzf is not installed, or the shell is not bash or zsh" = "Το fzf δεν είναι εγκατεστημένο, ή το κέλυφος δεν είναι bash ή zsh"
 # navigator/widgets/manager/manager/manager.py:513, navigator/widgets/manager/manager/manager.py:713, navigator/widgets/manager/manager/manager.py:740
 "The cursor is not on a file" = "Ο δρομέας δεν είναι σε αρχείο"
-# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:381
+# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:399
 "Neither GIO nor KIO is installed" = "Ούτε το GIO ούτε το KIO είναι εγκατεστημένο"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Δεν υπάρχει γραφική επιφάνεια εργασίας για άνοιγμα"
@@ -5117,7 +5147,7 @@ flag = "GR"
 "The file clipboard is empty" = "Το πρόχειρο αρχείων είναι κενό"
 # navigator/widgets/manager/manager/manager.py:669
 "File Manager Setup's Del erases is off" = "Το DEL διαγράφει της Ρύθμισης Διαχειριστή αρχείων είναι ανενεργό"
-# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:339
+# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:349
 "The cursor is on no file" = "Ο δρομέας δεν είναι σε κανένα αρχείο"
 # navigator/widgets/manager/manager/manager.py:688
 "Not inside an archive" = "Όχι μέσα σε αρχειοθήκη"
@@ -5139,15 +5169,15 @@ flag = "GR"
 "Remembered directories" = "Απομνημονευμένοι κατάλογοι"
 # navigator/widgets/manager/manager/navigation.py:220
 "~C~lose tree" = "~Κ~λείσιμο δέντρου"
-# navigator/widgets/manager/manager/navigation.py:354
+# navigator/widgets/manager/manager/navigation.py:362
 "Bookmarks" = "Σελιδοδείκτες"
 # navigator/widgets/manager/manager/navigation.py:131
 "Store this directory\nas bookmark {slot}?" = "Αποθήκευση αυτού του καταλόγου\nως σελιδοδείκτη {slot};"
-# navigator/widgets/manager/manager/navigation.py:339
+# navigator/widgets/manager/manager/navigation.py:340
 "A place inside an archive cannot be bookmarked" = "Μια θέση μέσα σε αρχειοθήκη δεν μπορεί να γίνει σελιδοδείκτης"
 # navigator/widgets/manager/manager/navigation.py:178
 "and below" = "και από κάτω"
-# navigator/widgets/manager/manager/navigation.py:357
+# navigator/widgets/manager/manager/navigation.py:365
 "Label" = "Ετικέτα"
 # navigator/widgets/manager/manager/navigation.py:186
 "Forget" = "Λήθη"
@@ -5157,41 +5187,41 @@ flag = "GR"
 "No directory has settings of its own" = "Κανένας κατάλογος δεν έχει δικές του ρυθμίσεις"
 # navigator/widgets/manager/manager/navigation.py:77
 "Directory {place} is not there" = "Ο κατάλογος {place} δεν υπάρχει"
-# navigator/widgets/manager/manager/opening.py:448
+# navigator/widgets/manager/manager/opening.py:469
 "~I~nternal editor" = "Εσωτερικός ~ε~πεξεργαστής"
-# navigator/widgets/manager/manager/opening.py:543, navigator/widgets/manager/manager/opening.py:592
+# navigator/widgets/manager/manager/opening.py:564, navigator/widgets/manager/manager/opening.py:613
 "No such directory" = "Δεν υπάρχει τέτοιος κατάλογος"
-# navigator/widgets/manager/manager/opening.py:606
+# navigator/widgets/manager/manager/opening.py:627
 "$EDITOR edits a file on another drive only once it is there" = "Το $EDITOR επεξεργάζεται ένα αρχείο άλλης μονάδας μόνο αφού έρθει εδώ"
-# navigator/widgets/manager/manager/opening.py:450
+# navigator/widgets/manager/manager/opening.py:471
 "Choose editor" = "Επιλογή επεξεργαστή"
-# navigator/widgets/manager/manager/opening.py:74
+# navigator/widgets/manager/manager/opening.py:76
 "Reading file attributes" = "Ανάγνωση χαρακτηριστικών αρχείου"
-# navigator/widgets/manager/manager/opening.py:349, navigator/widgets/manager/manager/opening.py:279, navigator/widgets/manager/manager/opening.py:297 ...
+# navigator/widgets/manager/manager/opening.py:370, navigator/widgets/manager/manager/opening.py:300, navigator/widgets/manager/manager/opening.py:318 ...
 "Cannot view file" = "Δεν είναι δυνατή η προβολή του αρχείου"
-# navigator/widgets/manager/manager/opening.py:298, navigator/widgets/manager/manager/opening.py:273, navigator/widgets/manager/manager/opening.py:312
+# navigator/widgets/manager/manager/opening.py:319, navigator/widgets/manager/manager/opening.py:294, navigator/widgets/manager/manager/opening.py:333
 "{name}: not a dBase or SQLite file" = "{name}: δεν είναι αρχείο dBase ή SQLite"
 # navigator/widgets/manager/manager/panel_options.py:97
 "Branch: {path}" = "Κλάδος: {path}"
-# navigator/widgets/manager/manager/renaming.py:248
+# navigator/widgets/manager/manager/renaming.py:269, navigator/widgets/manager/manager/renaming.py:240, navigator/widgets/manager/manager/renaming.py:104
 "Rename" = "Μετονομασία"
-# navigator/widgets/manager/manager/renaming.py:100
+# navigator/widgets/manager/manager/renaming.py:112
 "a name cannot hold a /" = "ένα όνομα δεν μπορεί να περιέχει /"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "Σύρετε για αλλαγή μεγέθους των πλαισίων"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "Διαχειριστής αρχείων {left},{right}"
-# navigator/widgets/manager/manager/undo_trash.py:300
+# navigator/widgets/manager/manager/undo_trash.py:348
 "Do you wish to empty the Trash?\n{n} item will be erased for good." = ["Θέλετε να αδειάσετε τον κάδο;\n{n} στοιχείο θα διαγραφεί οριστικά.", "Θέλετε να αδειάσετε τον κάδο;\n{n} στοιχεία θα διαγραφούν οριστικά."]
-# navigator/widgets/manager/manager/undo_trash.py:133
+# navigator/widgets/manager/manager/undo_trash.py:161
 "{n} entry changed since the copy, kept:" = ["{n} στοιχείο άλλαξε από την αντιγραφή, διατηρήθηκε:", "{n} στοιχεία άλλαξαν από την αντιγραφή, διατηρήθηκαν:"]
-# navigator/widgets/manager/manager/undo_trash.py:217
+# navigator/widgets/manager/manager/undo_trash.py:250
 "{name} is not empty any more" = "Το {name} δεν είναι πια κενό"
-# navigator/widgets/manager/manager/undo_trash.py:219
+# navigator/widgets/manager/manager/undo_trash.py:252
 "Cannot remove directory {name}: {error}" = "Δεν είναι δυνατή η αφαίρεση του καταλόγου {name}: {error}"
-# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:651
+# navigator/widgets/manager/manager/undo_trash.py:346, navigator/widgets/manager/manager/undo_trash.py:350, navigator/widgets/shell/commands.py:651
 "Empty Trash" = "Άδειασμα κάδου"
-# navigator/widgets/manager/manager/undo_trash.py:298
+# navigator/widgets/manager/manager/undo_trash.py:346
 "The Trash is empty" = "Ο κάδος είναι άδειος"
 # navigator/widgets/manager/panel/drag.py:80
 "{n} selected file" = ["{n} επιλεγμένο αρχείο", "{n} επιλεγμένα αρχεία"]
@@ -5201,7 +5231,7 @@ flag = "GR"
 "No files selected" = "Κανένα επιλεγμένο αρχείο"
 # navigator/widgets/manager/panel/info_lines.py:59
 "~{n:,}({packed:,})~ byte" = ["~{n:,}({packed:,})~ byte", "~{n:,}({packed:,})~ byte"]
-# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1173
+# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1211
 "~{n:,}~ free byte on ~{mount}" = ["~{n:,}~ ελεύθερο byte στο ~{mount}", "~{n:,}~ ελεύθερα byte στο ~{mount}"]
 # navigator/widgets/manager/panel/info_lines.py:137
 "~Packed:~ {packed} ~Ratio:~ {ratio}" = "~Συμπιεσμένο:~ {packed} ~Λόγος:~ {ratio}"
@@ -5211,37 +5241,37 @@ flag = "GR"
 "an unknown place" = "άγνωστη θέση"
 # navigator/widgets/manager/panel/info_lines.py:157, navigator/widgets/manager/panel/info_lines.py:226
 "From {path}, deleted {when}" = "Από {path}, διαγράφηκε {when}"
-# navigator/widgets/manager/panel/modes.py:213
+# navigator/widgets/manager/panel/modes.py:214
 "A read-only file system: nothing here can be changed" = "Σύστημα αρχείων μόνο ανάγνωσης: τίποτα δεν αλλάζει εδώ"
-# navigator/widgets/manager/panel/modes.py:284
-"The file's name" = "Το όνομα του αρχείου"
-# navigator/widgets/manager/panel/modes.py:285
-"The file's size" = "Το μέγεθος του αρχείου"
-# navigator/widgets/manager/panel/modes.py:286
-"The size packed in the archive" = "Το συμπιεσμένο μέγεθος στην αρχειοθήκη"
-# navigator/widgets/manager/panel/modes.py:287
-"The packed size as a percentage of the original" = "Το συμπιεσμένο μέγεθος ως ποσοστό του αρχικού"
 # navigator/widgets/manager/panel/modes.py:288
-"Permissions: the owner's, the group's and others'" = "Δικαιώματα: του κατόχου, της ομάδας και των άλλων"
+"The file's name" = "Το όνομα του αρχείου"
 # navigator/widgets/manager/panel/modes.py:289
-"How many names the file has: its hard links" = "Πόσα ονόματα έχει το αρχείο: οι σκληροί σύνδεσμοί του"
+"The file's size" = "Το μέγεθος του αρχείου"
 # navigator/widgets/manager/panel/modes.py:290
-"The owner and group" = "Ο κάτοχος και η ομάδα"
+"The size packed in the archive" = "Το συμπιεσμένο μέγεθος στην αρχειοθήκη"
 # navigator/widgets/manager/panel/modes.py:291
+"The packed size as a percentage of the original" = "Το συμπιεσμένο μέγεθος ως ποσοστό του αρχικού"
+# navigator/widgets/manager/panel/modes.py:292
+"Permissions: the owner's, the group's and others'" = "Δικαιώματα: του κατόχου, της ομάδας και των άλλων"
+# navigator/widgets/manager/panel/modes.py:293
+"How many names the file has: its hard links" = "Πόσα ονόματα έχει το αρχείο: οι σκληροί σύνδεσμοί του"
+# navigator/widgets/manager/panel/modes.py:294
+"The owner and group" = "Ο κάτοχος και η ομάδα"
+# navigator/widgets/manager/panel/modes.py:295
 "When the file was last modified" = "Πότε τροποποιήθηκε τελευταία το αρχείο"
-# navigator/widgets/manager/panel/modes.py:216
+# navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "Αυτός ο κατάλογος κρατά τη δική του σειρά, προβολή και μάσκα αρχείων"
-# navigator/widgets/manager/panel/modes.py:233
+# navigator/widgets/manager/panel/modes.py:234
 "{n} commit ahead of its upstream" = ["{n} commit μπροστά από το upstream", "{n} commit μπροστά από το upstream"]
-# navigator/widgets/manager/panel/modes.py:235
+# navigator/widgets/manager/panel/modes.py:236
 "{n} commit behind its upstream" = ["{n} commit πίσω από το upstream", "{n} commit πίσω από το upstream"]
-# navigator/widgets/manager/panel/modes.py:174
+# navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "Ένα κλικ ταξινομεί κατά {order}"
-# navigator/widgets/manager/panel/modes.py:218
+# navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "Εμφανίζεται με τις ρυθμίσεις που απομνημονεύτηκαν για το {path} και από κάτω"
-# navigator/widgets/manager/panel/modes.py:229
+# navigator/widgets/manager/panel/modes.py:230
 "Git work tree, HEAD detached at {commit}" = "Δέντρο εργασίας Git, HEAD αποκομμένο στο {commit}"
-# navigator/widgets/manager/panel/modes.py:231
+# navigator/widgets/manager/panel/modes.py:232
 "Git work tree, on {branch}" = "Δέντρο εργασίας Git, στο {branch}"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "Επικόλληση από το ~π~ρόχειρο"
@@ -5289,21 +5319,21 @@ flag = "GR"
 "View mode: simple, detailed or list" = "Τρόπος προβολής: απλός, λεπτομερής ή λίστα"
 # navigator/widgets/manager/panel/option_items.py:57
 "Sort order" = "Σειρά ταξινόμησης"
-# navigator/widgets/manager/panel/painting.py:192
+# navigator/widgets/manager/panel/painting.py:215
 "R/O" = "R/O"
-# navigator/widgets/manager/panel/painting.py:466
+# navigator/widgets/manager/panel/painting.py:503
 "Reading directory..." = "Ανάγνωση καταλόγου..."
-# navigator/widgets/manager/panel/painting.py:497, navigator/lib/drives/base.py
+# navigator/widgets/manager/panel/painting.py:537, navigator/lib/drives/base.py
 "Packed" = "Συμπ."
-# navigator/widgets/manager/panel/painting.py:498
+# navigator/widgets/manager/panel/painting.py:538
 "%" = "%"
-# navigator/widgets/manager/panel/panel.py:1154
+# navigator/widgets/manager/panel/panel.py:1192
 "Clipboard: ~{n}~ file to move" = ["Πρόχειρο: ~{n}~ αρχείο για μετακίνηση", "Πρόχειρο: ~{n}~ αρχεία για μετακίνηση"]
-# navigator/widgets/manager/panel/panel.py:1156
+# navigator/widgets/manager/panel/panel.py:1194
 "Clipboard: ~{n}~ file to copy" = ["Πρόχειρο: ~{n}~ αρχείο για αντιγραφή", "Πρόχειρο: ~{n}~ αρχεία για αντιγραφή"]
-# navigator/widgets/manager/panel/panel.py:1164
+# navigator/widgets/manager/panel/panel.py:1202
 "Total: ~{n:,}~ file with {total}" = ["Σύνολο: ~{n:,}~ αρχείο με {total}", "Σύνολο: ~{n:,}~ αρχεία με {total}"]
-# navigator/widgets/manager/panel/panel.py:1175
+# navigator/widgets/manager/panel/panel.py:1213
 "~{size}~ free on ~{mount}" = "~{size}~ ελεύθερα στο ~{mount}"
 # navigator/widgets/manager/panel/quick_search.py:106
 "Search:" = "Αναζήτηση:"
@@ -5441,6 +5471,38 @@ flag = "GR"
 "Cannot make {path}: {error}" = "Δεν είναι δυνατή η δημιουργία του {path}: {error}"
 # navigator/widgets/setup/key_bindings_dialog/key_bindings_dialog.py:160
 "{key} is the global key for {command}, which is\nlooked at first. Bind it here anyway?" = "Το {key} είναι το καθολικό πλήκτρο για το {command}, που\nεξετάζεται πρώτο. Αντιστοίχιση εδώ παρ' όλα αυτά;"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:59, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:75
+"No plugins" = "Κανένα πρόσθετο"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:76
+"No release of it is for this Navigator, Python or machine." = "Δεν υπάρχει έκδοσή του για αυτόν τον Navigator, την Python ή αυτό το μηχάνημα."
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:52
+"(installed: {version})" = "(εγκατεστημένο: {version})"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:34
+"Removed after a restart" = "Αφαίρεση με επανέναρξη"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:36
+"Off after a restart" = "Ανενεργό με επανέναρξη"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:38
+"On after a restart" = "Ενεργό με επανέναρξη"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:46
+"Not for this Navigator" = "Για άλλον Navigator"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:169
+"{source} comes from no plugin index, and a plugin runs with your rights. Install it?" = "Το {source} δεν προέρχεται από ευρετήριο πρόσθετων, και ένα πρόσθετο εκτελείται με τα δικαιώματά σας. Να εγκατασταθεί;"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:77
+"Changes take effect when Navigator restarts." = "Οι αλλαγές ισχύουν μετά την επανεκκίνηση του Navigator."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:40
+"{version} after a restart" = "{version} με επανέναρξη"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:183
+"Reading the plugin index" = "Ανάγνωση ευρετηρίου πρόσθετων"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:162, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:170
+"Install plugin" = "Εγκατάσταση πρόσθετου"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:163
+"~W~heel, zip or https:// address" = "Wheel, zip ή ~δ~ιεύθυνση https://"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:198
+"Installing {name}" = "Εγκατάσταση του {name}"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:149
+"Also remove its settings, tables and files?" = "Να αφαιρεθούν και οι ρυθμίσεις, οι πίνακες και τα αρχεία του;"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:145
+"Remove {name}?" = "Αφαίρεση του {name};"
 # navigator/widgets/setup/savers_page/savers_page.py:33
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Οι προφυλάξεις που εναλλάσσονται όταν η οθόνη ξεκουράζεται· η Αφαίρεση βγάζει αυτήν του δρομέα"
 # navigator/widgets/setup/savers_page/savers_page.py:34
@@ -5497,7 +5559,7 @@ flag = "GR"
 "Open project" = "Άνοιγμα έργου"
 # navigator/widgets/shell/commands.py:168
 "Open recent project" = "Άνοιγμα πρόσφατου έργου"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:477, navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
 "Projects" = "Έργα"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Προσάρ"
@@ -5549,65 +5611,65 @@ flag = "GR"
 "Screen Rest" = "Ξεκούραση"
 # navigator/widgets/shell/commands.py:784
 "System Setup" = "Ρύθμιση συστήματος"
-# navigator/widgets/shell/commands.py:825
+# navigator/widgets/shell/commands.py:833
 "File Manager Setup" = "Ρύθμιση Διαχειριστή αρχείων"
-# navigator/widgets/shell/commands.py:831
+# navigator/widgets/shell/commands.py:839
 "Information Panel" = "Πλαίσιο πληροφοριών"
-# navigator/widgets/shell/commands.py:837
+# navigator/widgets/shell/commands.py:845
 "Column Defaults" = "Προεπιλογές στηλών"
-# navigator/widgets/shell/commands.py:843
+# navigator/widgets/shell/commands.py:851
 "Highlight Groups" = "Ομάδες επισήμανσης"
-# navigator/widgets/shell/commands.py:849
+# navigator/widgets/shell/commands.py:857
 "Quick Run File" = "Αρχείο Quick run"
-# navigator/widgets/shell/commands.py:855
+# navigator/widgets/shell/commands.py:863
 "Extension File" = "Αρχείο επεκτάσεων"
-# navigator/widgets/shell/commands.py:861
-"Highlight File" = "Αρχείο επισήμανσης"
 # navigator/widgets/shell/commands.py:869
-"Language Servers File" = "Αρχείο διακομιστών γλώσσας"
+"Highlight File" = "Αρχείο επισήμανσης"
 # navigator/widgets/shell/commands.py:877
+"Language Servers File" = "Αρχείο διακομιστών γλώσσας"
+# navigator/widgets/shell/commands.py:885
 "Macro File" = "Αρχείο μακροεντολών"
-# navigator/widgets/shell/commands.py:883
+# navigator/widgets/shell/commands.py:891
 "Viewers" = "Προβολείς"
-# navigator/widgets/shell/commands.py:889
+# navigator/widgets/shell/commands.py:897
 "Editors" = "Επεξεργαστές"
-# navigator/widgets/shell/commands.py:907
+# navigator/widgets/shell/commands.py:915
 "Panel Defaults" = "Προεπιλογές πλαισίων"
-# navigator/widgets/shell/commands.py:917
+# navigator/widgets/shell/commands.py:925
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:929
-"Term" = "Τερμ"
 # navigator/widgets/shell/commands.py:937
+"Term" = "Τερμ"
+# navigator/widgets/shell/commands.py:945
 "Docker shell" = "Κέλυφος Docker"
-# navigator/widgets/shell/commands.py:944
-"Podman shell" = "Κέλυφος Podman"
 # navigator/widgets/shell/commands.py:952
+"Podman shell" = "Κέλυφος Podman"
+# navigator/widgets/shell/commands.py:960
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:961
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:968
-"Podman" = "Podman"
-# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
-"Android" = "Android"
 # navigator/widgets/shell/commands.py:987
+"Docker" = "Docker"
+# navigator/widgets/shell/commands.py:994
+"Podman" = "Podman"
+# navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
+"Android" = "Android"
+# navigator/widgets/shell/commands.py:1013
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:996
+# navigator/widgets/shell/commands.py:1022
 "Discon" = "Αποσυν"
-# navigator/widgets/shell/commands.py:1005
+# navigator/widgets/shell/commands.py:1031
 "Unroot" = "Unroot"
-# navigator/widgets/shell/commands.py:1014
+# navigator/widgets/shell/commands.py:1040
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1029
+# navigator/widgets/shell/commands.py:1055
 "Comms" = "Επικ"
-# navigator/widgets/shell/commands.py:1037
+# navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1046
+# navigator/widgets/shell/commands.py:1072
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1058
+# navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1066
+# navigator/widgets/shell/commands.py:1092
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1077
+# navigator/widgets/shell/commands.py:1103
 "Backgr" = "Παρασκ"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Κέλυφος root: οι εντολές τρέχουν ως root ώσπου να κλείσει η πρόσβαση root"
@@ -5695,7 +5757,7 @@ flag = "GR"
 "It closes after {n} idle minute" = ["Κλείνει μετά από {n} λεπτό αδράνειας", "Κλείνει μετά από {n} λεπτά αδράνειας"]
 # navigator/widgets/shell/root_mark.py:60
 "Click, or {menu}, to close it now" = "Κλικ, ή {menu}, για να κλείσει τώρα"
-# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:544
+# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "Κλείσιμο πρόσβασης ~r~oot"
 # navigator/widgets/shell/service_list/service_list.py:46
 "Unit" = "Μονάδα"
@@ -5775,111 +5837,109 @@ flag = "GR"
 "Not a palette:\n{error}" = "Δεν είναι παλέτα:\n{error}"
 # navigator/widgets/shell/shell/console_keys.py:75
 "Use arrows to move area\nUse Shift-Arrows to change area size\n\nAfter selecting press Enter to place\narea image into the clipboard" = "Με τα βέλη μετακινήστε την περιοχή\nΜε Shift-βέλη αλλάξτε το μέγεθός της\n\nΜετά την επιλογή πατήστε Enter για να\nμπει η εικόνα της περιοχής στο πρόχειρο"
-# navigator/widgets/shell/shell/links.py:471, navigator/widgets/shell/shell/links.py:464
+# navigator/widgets/shell/shell/links.py:485, navigator/widgets/shell/shell/links.py:478
 "Disconnect" = "Αποσύνδεση"
-# navigator/widgets/shell/shell/links.py:545
+# navigator/widgets/shell/shell/links.py:559
 "End root access now; the console goes back to your own shell" = "Τέλος της πρόσβασης root τώρα· η κονσόλα επιστρέφει στο δικό σας κέλυφος"
-# navigator/widgets/shell/shell/links.py:227, navigator/widgets/shell/shell/links.py:509
-"{protocol} link" = "Σύνδεση {protocol}"
-# navigator/widgets/shell/shell/links.py:462
+# navigator/widgets/shell/shell/links.py:476
 "Close the {protocol} connection to {host}?" = "Κλείσιμο της σύνδεσης {protocol} με το {host};"
-# navigator/widgets/shell/shell/links.py:504
+# navigator/widgets/shell/shell/links.py:518
 "Remote drive {name} is not accessible: {reason}" = "Η απομακρυσμένη μονάδα {name} δεν είναι προσβάσιμη: {reason}"
-# navigator/widgets/shell/shell/links.py:260
+# navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Ο κωδικός δεν αποθηκεύτηκε στην κλειδοθήκη: {reason}"
-# navigator/widgets/shell/shell/links.py:281
+# navigator/widgets/shell/shell/links.py:295
 "Wrong password for rclone's configuration. Try again:" = "Λάθος κωδικός για τη διαμόρφωση του rclone. Δοκιμάστε ξανά:"
-# navigator/widgets/shell/shell/links.py:282
+# navigator/widgets/shell/shell/links.py:296
 "Password for rclone's configuration:" = "Κωδικός για τη διαμόρφωση του rclone:"
-# navigator/widgets/shell/shell/links.py:293
+# navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "Λάθος φράση πρόσβασης για το {key}. Δοκιμάστε ξανά:"
-# navigator/widgets/shell/shell/links.py:294
+# navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "Φράση πρόσβασης για το {key}:"
-# navigator/widgets/shell/shell/links.py:276
+# navigator/widgets/shell/shell/links.py:290
 "Wrong secret key for {who}. Try again:" = "Λάθος μυστικό κλειδί για τον {who}. Δοκιμάστε ξανά:"
-# navigator/widgets/shell/shell/links.py:277
+# navigator/widgets/shell/shell/links.py:291
 "Secret key for {who}:" = "Μυστικό κλειδί για τον {who}:"
-# navigator/widgets/shell/shell/links.py:252
+# navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "Σύνδεση στο {host} μέσω {protocol}"
-# navigator/widgets/shell/shell/links.py:284
+# navigator/widgets/shell/shell/links.py:298
 "Wrong {protocol} password for {who}. Try again:" = "Λάθος κωδικός {protocol} για τον {who}. Δοκιμάστε ξανά:"
-# navigator/widgets/shell/shell/links.py:285
+# navigator/widgets/shell/shell/links.py:299
 "{protocol} password for {who}:" = "Κωδικός {protocol} για τον {who}:"
-# navigator/widgets/shell/shell/links.py:577
+# navigator/widgets/shell/shell/links.py:591
 "The console could not be made root's: {reason}" = "Η κονσόλα δεν μπόρεσε να γίνει του root: {reason}"
 # navigator/widgets/shell/shell/running.py:237
 "Elapsed time: {time}" = "Χρόνος που πέρασε: {time}"
 # navigator/widgets/shell/shell/running.py:197
 "No file manager is open to panelize into" = "Κανένας διαχειριστής αρχείων ανοιχτός για εισαγωγή σε πλαίσιο"
-# navigator/widgets/shell/shell/shell.py:309
+# navigator/widgets/shell/shell/shell.py:319
 "Interface Setup hides the command line" = "Η Ρύθμιση διεπαφής κρύβει τη γραμμή εντολών"
-# navigator/widgets/shell/shell/shell.py:310
+# navigator/widgets/shell/shell/shell.py:320
 "No file panels are open" = "Κανένα πλαίσιο αρχείων δεν είναι ανοιχτό"
-# navigator/widgets/shell/shell/shell.py:348
+# navigator/widgets/shell/shell/shell.py:358
 "No connection is open" = "Καμία σύνδεση δεν είναι ανοιχτή"
-# navigator/widgets/shell/shell/shell.py:363
+# navigator/widgets/shell/shell/shell.py:381
 "No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "Κανένας δρόμος προς τον root: η Πρόσβαση root της Ρύθμισης συστήματος λέει Να μην προσφέρεται, ή δεν υπάρχει sudo ή pkexec"
-# navigator/widgets/shell/shell/shell.py:413
+# navigator/widgets/shell/shell/shell.py:431
 "A command is still running" = "Μια εντολή τρέχει ακόμη"
-# navigator/widgets/shell/shell/shell.py:308
+# navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Μόνο ένας επεξεργαστής έχει προβολές"
-# navigator/widgets/shell/shell/shell.py:314
+# navigator/widgets/shell/shell/shell.py:324
 "There is no /proc to read processes from" = "Δεν υπάρχει /proc για ανάγνωση διεργασιών"
-# navigator/widgets/shell/shell/shell.py:322
+# navigator/widgets/shell/shell/shell.py:332
 "There is no /proc/stat to read the processors from" = "Δεν υπάρχει /proc/stat για ανάγνωση των επεξεργαστών"
-# navigator/widgets/shell/shell/shell.py:357
+# navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Καμία πρόσβαση root δεν είναι ανοιχτή"
-# navigator/widgets/shell/shell/shell.py:362
+# navigator/widgets/shell/shell/shell.py:380
 "Navigator runs as root already" = "Ο Navigator τρέχει ήδη ως root"
-# navigator/widgets/shell/shell/shell.py:367
+# navigator/widgets/shell/shell/shell.py:385
 "Nothing is running in the background" = "Τίποτα δεν τρέχει στο παρασκήνιο"
-# navigator/widgets/shell/shell/shell.py:387
+# navigator/widgets/shell/shell/shell.py:405
 "Only in a file panel or the console" = "Μόνο σε πλαίσιο αρχείων ή στην κονσόλα"
-# navigator/widgets/shell/shell/shell.py:395
+# navigator/widgets/shell/shell/shell.py:413
 "File Manager Setup's Space toggles is off" = "Το SPACE εναλλάσσει της Ρύθμισης Διαχειριστή αρχείων είναι ανενεργό"
-# navigator/widgets/shell/shell/shell.py:408
+# navigator/widgets/shell/shell/shell.py:426
 "The command line is empty" = "Η γραμμή εντολών είναι κενή"
-# navigator/widgets/shell/shell/shell.py:412
+# navigator/widgets/shell/shell/shell.py:430
 "File Manager Setup's Use arrows is off" = "Τα πλήκτρα ←/→ της Ρύθμισης Διαχειριστή αρχείων είναι ανενεργά"
-# navigator/widgets/shell/shell/shell.py:354
+# navigator/widgets/shell/shell/shell.py:372
 "The {command} command is not installed" = "Η εντολή {command} δεν είναι εγκατεστημένη"
-# navigator/widgets/shell/shell/shell.py:419
+# navigator/widgets/shell/shell/shell.py:437
 "The shell cannot complete" = "Το κέλυφος δεν μπορεί να συμπληρώσει"
-# navigator/widgets/shell/shell/shell.py:197
+# navigator/widgets/shell/shell/shell.py:199
 "No desktop has been saved" = "Δεν έχει αποθηκευτεί επιφάνεια εργασίας"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "User menu (global)" = "Μενού χρήστη (καθολικό)"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "Local menu" = "Τοπικό μενού"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "User menu (local)" = "Μενού χρήστη (τοπικό)"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "Global menu" = "Καθολικό μενού"
 # navigator/widgets/shell/shell/user_menu.py:111
 "Cannot edit {path}: {error}" = "Δεν είναι δυνατή η επεξεργασία του {path}: {error}"
 # navigator/widgets/shell/shell/user_menu.py:138
 "File {name} not found" = "Το αρχείο {name} δεν βρέθηκε"
-# navigator/widgets/shell/shell/user_menu.py:293
+# navigator/widgets/shell/shell/user_menu.py:295
 "Cannot write the menu's script: {error}" = "Δεν είναι δυνατή η εγγραφή του σεναρίου του μενού: {error}"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File View History" = "Ιστορικό προβολής αρχείων"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File Edit History" = "Ιστορικό επεξεργασίας αρχείων"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track viewing history" = "Ιστορικό προβολής"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Ιστορικό επεξεργασίας"
-# navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/shell/utilities.py:502
 "No project has been opened yet" = "Δεν έχει ανοιχτεί ακόμη κανένα έργο"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Προβολή αρχείου"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "Edit file" = "Επεξεργασία αρχείου"
-# navigator/widgets/shell/shell/utilities.py:415
+# navigator/widgets/shell/shell/utilities.py:443
 "Set the interface option\n\"{option}\" ON first" = "Ενεργοποιήστε πρώτα την επιλογή διεπαφής\n\"{option}\""
-# navigator/widgets/shell/shell/utilities.py:282
+# navigator/widgets/shell/shell/utilities.py:308
 "Cannot save the key bindings: {error}" = "Δεν είναι δυνατή η αποθήκευση των αντιστοιχίσεων πλήκτρων: {error}"
-# navigator/widgets/shell/shell/utilities.py:387
+# navigator/widgets/shell/shell/utilities.py:415
 "Cannot save the settings: {error}" = "Δεν είναι δυνατή η αποθήκευση των ρυθμίσεων: {error}"
 # navigator/widgets/shell/terminal_window/terminal_window.py:30
 "exit status {status}" = "κατάσταση εξόδου {status}"
@@ -6137,21 +6197,21 @@ flag = "GR"
 "{shown} of {lines} lines" = "{shown} από {lines} γραμμές"
 # navigator/widgets/viewer/file_viewer/file_viewer.py:239
 "Lines: {pattern}" = "Γραμμές: {pattern}"
-# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:438
 "No lines match" = "Καμία γραμμή δεν ταιριάζει"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"Markdown" = "Markdown"
-# navigator/widgets/viewer/file_viewer/markup_view.py:98
+# navigator/widgets/viewer/file_viewer/markup_view.py:100
 "Not a markup file, or too big to render" = "Δεν είναι αρχείο σήμανσης, ή είναι πολύ μεγάλο για απόδοση"
-# navigator/widgets/viewer/file_viewer/markup_view.py:66, navigator/widgets/viewer/file_viewer/markup_view.py:228, navigator/lib/drives/base.py
+# navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "Εικόνα"
-# navigator/widgets/viewer/file_viewer/markup_view.py:72
+# navigator/widgets/viewer/file_viewer/markup_view.py:73
 "reST" = "reST"
-# navigator/widgets/viewer/file_viewer/markup_view.py:94
-"This terminal draws no pictures" = "Αυτό το τερματικό δεν σχεδιάζει εικόνες"
+# navigator/widgets/viewer/file_viewer/markup_view.py:75
+"Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
+"This terminal draws no pictures" = "Αυτό το τερματικό δεν σχεδιάζει εικόνες"
+# navigator/widgets/viewer/file_viewer/markup_view.py:98
 "Too big to show as a picture" = "Πολύ μεγάλο για εμφάνιση ως εικόνα"
-# navigator/widgets/viewer/file_viewer/markup_view.py:227
+# navigator/widgets/viewer/file_viewer/markup_view.py:229
 "{format} {width}×{height}" = "{format} {width}×{height}"
 # navigator/widgets/viewer/file_viewer/painting.py:311, navigator/widgets/viewer/file_viewer/painting.py:300
 "Reading..." = "Ανάγνωση..."
@@ -6161,33 +6221,33 @@ flag = "GR"
 "Byte {hex}, decimal {decimal}, octal {octal}, binary {binary}" = "Byte {hex}, δεκαδικό {decimal}, οκταδικό {octal}, δυαδικό {binary}"
 # navigator/widgets/viewer/file_viewer/painting.py:278
 "Character {char}" = "Χαρακτήρας {char}"
-# navigator/widgets/viewer/file_window/file_window.py:598, navigator/widgets/viewer/viewer_host.py:296
+# navigator/widgets/viewer/file_window/file_window.py:606, navigator/widgets/viewer/viewer_host.py:305
 "Only in the text view" = "Μόνο στην προβολή κειμένου"
-# navigator/widgets/viewer/file_window/file_window.py:326
+# navigator/widgets/viewer/file_window/file_window.py:334
 "This file has no size to follow" = "Αυτό το αρχείο δεν έχει μέγεθος για παρακολούθηση"
-# navigator/widgets/viewer/file_window/file_window.py:328
+# navigator/widgets/viewer/file_window/file_window.py:336
 "Not for a copy fetched from elsewhere" = "Όχι για αντίγραφο που ήρθε από αλλού"
-# navigator/widgets/viewer/file_window/file_window.py:330
+# navigator/widgets/viewer/file_window/file_window.py:338
 "Not while bytes typed over are not stored" = "Όχι όσο τα byte που πληκτρολογήθηκαν δεν έχουν αποθηκευτεί"
-# navigator/widgets/viewer/file_window/file_window.py:332, navigator/widgets/viewer/file_window/file_window.py:622, navigator/widgets/viewer/file_window/file_window.py:617 ...
+# navigator/widgets/viewer/file_window/file_window.py:340, navigator/widgets/viewer/file_window/file_window.py:630, navigator/widgets/viewer/file_window/file_window.py:625 ...
 "Not while the markup is rendered" = "Όχι όσο η σήμανση είναι αποδοσμένη"
-# navigator/widgets/viewer/file_window/file_window.py:600, navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/viewer_host.py:300
+# navigator/widgets/viewer/file_window/file_window.py:608, navigator/widgets/viewer/file_window/file_window.py:628, navigator/widgets/viewer/viewer_host.py:309
 "Not while lines are filtered" = "Όχι όσο οι γραμμές είναι φιλτραρισμένες"
 # navigator/widgets/viewer/file_window/file_window.py:85
 "View - {path}" = "Προβολή - {path}"
-# navigator/widgets/viewer/file_window/file_window.py:595
+# navigator/widgets/viewer/file_window/file_window.py:603
 "Nothing has been typed over in hex" = "Δεν πληκτρολογήθηκε τίποτα σε hex"
-# navigator/widgets/viewer/file_window/file_window.py:611
+# navigator/widgets/viewer/file_window/file_window.py:619
 "Not for a file read across a network" = "Όχι για αρχείο που διαβάζεται μέσω δικτύου"
-# navigator/widgets/viewer/file_window/file_window.py:612, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
+# navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
 "Nothing is open" = "Τίποτα δεν είναι ανοιχτό"
 # navigator/widgets/viewer/file_window/file_window.py:229
 "Information was modified. Save changes?" = "Οι πληροφορίες τροποποιήθηκαν. Αποθήκευση αλλαγών;"
-# navigator/widgets/viewer/file_window/file_window.py:267, navigator/widgets/viewer/file_window/file_window.py:279
+# navigator/widgets/viewer/file_window/file_window.py:274, navigator/widgets/viewer/file_window/file_window.py:286
 "Could not write to file {path}: {error}" = "Δεν ήταν δυνατή η εγγραφή στο αρχείο {path}: {error}"
-# navigator/widgets/viewer/file_window/file_window.py:508
+# navigator/widgets/viewer/file_window/file_window.py:516
 "Not a tree" = "Δεν είναι δέντρο"
-# navigator/widgets/viewer/file_window/file_window.py:274
+# navigator/widgets/viewer/file_window/file_window.py:281
 "{path} has changed since it was opened. Nothing was written." = "Το {path} άλλαξε από τότε που ανοίχτηκε. Δεν γράφτηκε τίποτα."
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.py:41
 "Not a regular expression: {error}" = "Δεν είναι κανονική έκφραση: {error}"
@@ -6199,7 +6259,7 @@ flag = "GR"
 "Nothing is under the cursor" = "Τίποτα κάτω από τον δρομέα"
 # navigator/widgets/viewer/struct_window/struct_window.py:56
 "{format} View - {path}" = "Προβολή {format} - {path}"
-# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:306
+# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:315
 "Nothing has been searched for yet" = "Δεν έχει γίνει ακόμη αναζήτηση"
 # navigator/widgets/viewer/struct_window/struct_window.py:210
 "Line {line}, column {column}: {message}" = "Γραμμή {line}, στήλη {column}: {message}"
@@ -6207,7 +6267,7 @@ flag = "GR"
 "Too many nodes to open at once: open the branches one by one" = "Πάρα πολλοί κόμβοι για άνοιγμα μονομιάς: ανοίξτε τους κλάδους έναν έναν"
 # navigator/widgets/viewer/struct_window/struct_window.py:190
 "Too big to show as a tree: more than {size} MiB" = "Πολύ μεγάλο για εμφάνιση ως δέντρο: πάνω από {size} MiB"
-# navigator/widgets/viewer/viewer_host.py:298
+# navigator/widgets/viewer/viewer_host.py:307
 "Only in the hex and dump views" = "Μόνο στις προβολές hex και dump"
 # navigator/widgets/viewer/viewer_host.py:122
 "Save the file translated\nfrom {encoding} to UTF-8?" = "Αποθήκευση του αρχείου μεταφρασμένου\nαπό {encoding} σε UTF-8;"

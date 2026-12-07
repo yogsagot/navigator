@@ -59,7 +59,7 @@ flag = "AL"
 "~U~RI" = "~U~RI"
 # navigator/widgets/drives/link_manager/link_manager.nml:146
 "ssh opt~i~ons" = "Ops~i~one ssh"
-# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards..." = "Për~c~jellje..."
 # navigator/widgets/drives/link_manager/link_manager.nml:168
 "Copy ~k~ey..." = "Kopjo ~ç~elësin..."
@@ -131,7 +131,7 @@ flag = "AL"
 "Save ~a~s..." = "Ruaj ~s~i..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "Ruaj ~t~ë gjitha..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:593
 "New ~v~iew" = "Pamje ~e~ re"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "Hap një dritare tjetër mbi këtë tekst"
@@ -391,15 +391,15 @@ flag = "AL"
 "Auto~i~ndent" = "Dhëmbëzim ~a~utomatik"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
 "~A~uto wrap" = "~M~bështjellje automatike"
-# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~J~ustify on wrap" = "~J~ustifiko kur mbështjell"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
 "Widen a wrapped line to the margin" = "Zgjeroje deri te kufiri një rresht të mbështjellë"
-# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~V~ertical blocks" = "Blloqe ~v~ertikale"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
 "Mark column blocks instead of line ones" = "Shëno blloqe kolone në vend të rreshtave"
-# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Opti~m~al fill" = "Mbushje ~o~ptimale"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
 "Write blanks as tabs where they reach a tab stop" = "Shkruaji hapësirat si tabulime ku arrijnë një ndalesë"
@@ -413,7 +413,7 @@ flag = "AL"
 "Show long lines wrapped at the edge, the text unchanged" = "Shfaq rreshtat e gjatë të mbështjellë në skaj, pa e ndryshuar tekstin"
 # navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "~P~arapamje anësore"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
 "Show a Markdown or HTML text rendered beside itself" = "Shfaq një tekst Markdown ose HTML të përpunuar pranë tij"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "~N~umrat e rreshtave"
@@ -477,9 +477,9 @@ flag = "AL"
 "~L~ine number" = "Nr. ~r~reshti"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:13
 "Format Margins" = "Formato kufijtë"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:70
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:72
 "~L~eft margin" = "K~u~firi i majtë"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:82
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:84
 "~R~ight margin" = "Kufiri ~d~jathtas"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:40
 "~P~aragraph" = "~P~aragrafi"
@@ -571,7 +571,7 @@ flag = "AL"
 "File system flags, such as immutable and append-only" = "Flamuj të sistemit të skedarëve, si i pandryshueshëm dhe vetëm shtim"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:77
 "Mode" = "Mënyra"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:35 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:43 ...
 "O~w~ner" = "P~r~onari"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:100
 "Others" = "Të tjerët"
@@ -591,11 +591,11 @@ flag = "AL"
 "In a directory, only a file's owner may delete or rename it" = "Në dosje, vetëm pronari i skedarit mund ta fshijë ose riemërtojë"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:125
 "~O~ctal" = "O~k~tal"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:124
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:135
 "~U~ser" = "~P~ërdoruesi"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:154, navigator/widgets/setup/colors_dialog/colors_dialog.nml:30
 "~G~roup" = "~G~rupi"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:35
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:43
 "~D~ate" = "~D~ata"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:179, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/setup/country_page/country_page.nml:49 ...
 "~T~ime" = "~O~ra"
@@ -737,7 +737,7 @@ flag = "AL"
 "C~R~ (classic Mac)" = "CR (~M~ac klasik)"
 # navigator/widgets/file_ops/convert_text_dialog/convert_text_dialog.nml:68
 "Keep file ~t~imes" = "M~b~aj kohët"
-# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:421
+# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:452
 "Rename/move" = "Riemërto/zhvendos"
 # navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:69
 "~O~verwrite all existing files" = "~M~bishkruaj të gjithë ekzistuesit"
@@ -767,7 +767,7 @@ flag = "AL"
 "Delete the originals once copied: a move" = "Fshi origjinalet pasi kopjohen: një zhvendosje"
 # navigator/widgets/file_ops/count_progress/count_progress.nml:15
 "Counting directory length" = "Po numërohet madhësia e dosjes"
-# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:299 ...
+# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:314 ...
 "Delete" = "Fshi"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:28
 "Do you wish to move to the Trash" = "Doni t'i çoni në kosh"
@@ -777,7 +777,7 @@ flag = "AL"
 "~R~ecursive delete" = "Fshirje ~r~ekursive"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:48
 "Delete directories with everything in them" = "Fshi dosjet me gjithçka që kanë brenda"
-# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/erasing.py:161
+# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Fshirje"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
 "Encrypt Files" = "Enkripto skedarët"
@@ -789,7 +789,7 @@ flag = "AL"
 "ag~e~" = "ag~e~"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
 "Encrypt ~t~o" = "Enkripto ~p~ër"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:669
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
 "~P~assphrase" = "~F~raza-kalim"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
 "~R~ecipients' keys" = "Çelësat e ~m~arrësve"
@@ -823,7 +823,7 @@ flag = "AL"
 "Make the archive's directories; off, every file goes straight into the target" = "Krijo dosjet e arkivit; e çaktivizuar, çdo skedar shkon drejt e në destinacion"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:60
 "Check the archive for errors, writing nothing" = "Kontrollo arkivin për gabime, pa shkruar asgjë"
-# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21
+# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21, navigator/widgets/manager/manager/links.py:87
 "Create link" = "Krijo lidhje"
 # navigator/widgets/file_ops/link_dialog/link_dialog.nml:63, navigator/widgets/manager/advanced_search_dialog/advanced_search_dialog.nml:76
 "S~y~mbolic link" = "Lidhje ~s~imbolike"
@@ -839,7 +839,7 @@ flag = "AL"
 "Point the link at a path relative to it, so the two can be moved together" = "Bëje lidhjen të tregojë një shteg relativ ndaj saj, që të zhvendosen bashkë"
 # navigator/widgets/file_ops/link_target_dialog/link_target_dialog.nml:15
 "Edit link target" = "Redakto objektivin e lidhjes"
-# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20
+# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20, navigator/widgets/file_ops/make_directory.py:110
 "Make directory" = "Krijo dosje"
 # navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:37
 "~D~irectory name" = "Emri i ~d~osjes"
@@ -893,7 +893,7 @@ flag = "AL"
 "Give this answer for every file that is already there" = "Jepe këtë përgjigje për çdo skedar që ekziston tashmë"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "~M~bishkruaj"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:783, navigator/widgets/manager/manager/encoding.py:554 ...
 "A~p~pend" = "~S~hto"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "~R~iemërto"
@@ -1053,11 +1053,11 @@ flag = "AL"
 "~L~abel" = "~E~tiketa"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "Cilësimi i kolonave"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156 ...
 "Show" = "Shfaq"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "~M~adhësia"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:34, navigator/widgets/manager/manager/helpers.py:38
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:42, navigator/widgets/manager/manager/helpers.py:38
 "~A~ttributes" = "~A~tributet"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38
 "L~i~nks" = "~L~idhjet"
@@ -1471,7 +1471,7 @@ flag = "AL"
 "R~e~verse" = "K~u~ndërt"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:25
 "~D~isk Drive" = "~D~isku"
-# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:500
+# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:540
 "Links" = "Lidhjet"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:69 ...
 "Owner" = "Pronari"
@@ -1607,55 +1607,57 @@ flag = "AL"
 "Memory for ~N~avigator" = "Kujtesa për ~N~avigator"
 # navigator/widgets/setup/drive_info_page/drive_info_page.nml:33
 "~I~nformation file" = "Skedari i ~i~nformacionit"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:34
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:36
 "Editor options" = "Redaktuesi"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~C~reate backup files" = "~K~rijo kopje rezervë"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~B~ackspace unindents" = "~B~ackspace heq dhëmbëzimin"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Au~t~oBrackets" = "K~l~lapa automatike"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~A~uto indent" = "Dhëmbë~z~im automatik"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "A~u~towrap" = "~M~bështjellje automatike"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~H~ighlight line" = "T~h~ekso rreshtin"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "H~i~ghlight column" = "Th~e~kso kolonën"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~P~ersistent blocks" = "Blloqe të ~q~ëndrueshme"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~O~verwrite blocks" = "Mb~i~shkruaj blloqet"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Lock ~f~ile" = "K~y~ç skedarin"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Tab ~k~ey inserts tabs" = "Tasti Tab ~f~ut tabulime"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Numrat e rreshtave"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
+"Language server" = "Serveri i gjuhës"
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "~S~hiriti i opsioneve"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:52
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
 "Viewer options" = "Shikuesi"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "He~x~ mode" = "Mënyra he~x~"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
 "~W~rap lines" = "Mb~ë~shtill rreshtat"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "Optio~n~ strip" = "Shiriti i opsio~n~eve"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:94
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:96
 "Para~g~raph" = "~P~aragrafi"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:106
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:108
 "Tab si~z~e" = "Madhësia e ~t~ab"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:117
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:119
 "Line ~d~ivisor (editor)" = "Nd~a~rësi (redaktues)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "LF" = "LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR+LF" = "CR+LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR" = "CR"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:138
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:140
 "Fallback ~e~ncoding" = "Kodimi ~r~ezervë"
 # navigator/widgets/setup/fm_defaults_page/fm_defaults_page.nml:78
 "Left panel in new Manager will be..." = "Paneli i majtë në menaxher të ri..."
@@ -1721,7 +1723,7 @@ flag = "AL"
 "Conte~x~t menu" = "Men~y~ja e kontekstit"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:106
 "Se~l~ect files" = "~P~ërzgjidh skedarë"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158
+# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:47
 "Off" = "Joaktiv"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125
 "Marked directories" = "Dosjet e shënuara"
@@ -1823,6 +1825,30 @@ flag = "AL"
 "~P~review palette" = "~P~arapamja e paletës"
 # navigator/widgets/setup/palette_file_dialog/palette_file_dialog.nml:25
 "Paint the palette under the cursor in the box beside the list" = "Ngjyros paletën e kursorit në kutinë pranë listës"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:15
+"Plugin catalogue" = "Katalogu i shtojcave"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:26
+"~F~ind" = "~G~jej"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:66
+"~I~nstall" = "~I~nstalo"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:15, navigator/lib/help/pages.py:109, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:118 ...
+"Plugins" = "Shtojcat"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:29
+"~P~lugins" = "~S~htojcat"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~E~nable" = "~A~ktivizo"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~D~isable" = "~Ç~aktivizo"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:69
+"~R~emove..." = "~H~iq..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:78
+"~I~nstall..." = "~I~nstalo..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:87
+"Ca~t~alogue..." = "~K~atalogu..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:96
+"~S~ettings..." = "~C~ilësimet..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:105
+"Restart ~n~ow" = "~R~inis tani"
 # navigator/widgets/setup/savers_page/savers_page.nml:30
 "~S~elected savers" = "Të ~z~gjedhurat"
 # navigator/widgets/setup/savers_page/savers_page.nml:45
@@ -1843,7 +1869,7 @@ flag = "AL"
 "1~0~ minutes" = "1~0~ minuta"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "Përdor ~m~iun për ta thirrur"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1551, navigator/widgets/shell/commands.py:778
 "Settings" = "Cilësimet"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Redaktuesi dhe shikuesi i brendshëm, kujtesa, skedarët e përkohshëm, dështimet dhe aksesi root"
@@ -1863,13 +1889,13 @@ flag = "AL"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "Cilët skedarë i shfaq F3 të përpunuar: si faqe, figurë, tabelë, pemë ose bazë të dhënash"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Si sillen dhe duken panelet e skedarëve"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:525
 "What the information panel (Ctrl+L) shows" = "Çfarë shfaq paneli i informacionit (Ctrl+L)"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:528
 "How a new file manager's panels start" = "Si nisin panelet e një menaxheri të ri skedarësh"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Kolonat që shfaq një panel në disk, në një listë kërkimi dhe në një arkiv"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:534
 "Which files the panels show in which colour" = "Cilët skedarë shfaqin panelet dhe me çfarë ngjyre"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Lidhjet e largëta: keep-alive, kohë pritjeje, lidhje pasive dhe skedarë të ndryshuar"
@@ -1881,13 +1907,13 @@ flag = "AL"
 "Startup" = "Nisja"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:796
 "Interface" = "Ndërfaqja"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:810
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:818
 "Confirmations" = "Konfirmimet"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:88
 "Savers" = "Mbrojtësit"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:664
 "Country" = "Vendi"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:816
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:824
 "Editor/Viewer" = "Redaktues/Shikues"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:97
 "Viewer types" = "Llojet e shikuesit"
@@ -2185,7 +2211,7 @@ flag = "AL"
 "Navigator?" = "Navigator?"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "Dil pa pyetur që tani (Opsione > Konfirmimet)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542 ...
 "~O~pen" = "~H~ap"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "Rreth, mbrojtësi i ekranit, SmartPad, koshi dhe loja"
@@ -2261,7 +2287,7 @@ flag = "AL"
 "Pro~j~ects" = "~P~rojektet"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Hap një dosje si projekt: pemën e saj dhe skedarët në skeda"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "~L~ista..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Projektet e hapura më parë, më të rejat së pari"
@@ -2423,7 +2449,7 @@ flag = "AL"
 "Directory ~s~izes" = "Madhësia e ~d~osjeve"
 # navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "Çfarë zë vend nën dosjen e panelit, më e madhja së pari"
-# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~K~oshi"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "~Z~braz koshin"
@@ -2499,9 +2525,9 @@ flag = "AL"
 "~D~isconnect" = "Shkëp~u~tu"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "Mbyll një lidhje; panelet e saj kthehen te disku"
-# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:561
 "Elevate ~r~oot access" = "Ngri në akses ~r~oot"
-# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:562
 "Open root access now: the console's shell and a step refused permission run as root" = "Hap tani aksesin root: guaska e konsolës dhe një hap pa leje ekzekutohen si root"
 # navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "Lidhjet ~e~ ruajtura..."
@@ -2556,126 +2582,130 @@ flag = "AL"
 # navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "Çdo faqe cilësimesh në një kuti, pas skedave"
 # navigator/widgets/shell/main_menu/main_menu.nml:491
-"~C~onfiguration" = "~K~onfigurimi"
+"~P~lugins..." = "Mena~x~ho shtojcat..."
 # navigator/widgets/shell/main_menu/main_menu.nml:493
-"S~y~stem Setup..." = "~S~istemi..."
+"Enable, disable, install and remove plugins" = "Aktivizo, çaktivizo, instalo dhe hiq shtojca"
 # navigator/widgets/shell/main_menu/main_menu.nml:495
-"~S~tartup..." = "~N~isja..."
+"~C~onfiguration" = "~K~onfigurimi"
 # navigator/widgets/shell/main_menu/main_menu.nml:497
-"~I~nterface..." = "Ndë~r~faqja..."
+"S~y~stem Setup..." = "~S~istemi..."
 # navigator/widgets/shell/main_menu/main_menu.nml:499
+"~S~tartup..." = "~N~isja..."
+# navigator/widgets/shell/main_menu/main_menu.nml:501
+"~I~nterface..." = "Ndë~r~faqja..."
+# navigator/widgets/shell/main_menu/main_menu.nml:503
 "~C~onfirmations..." = "~K~onfirmimet..."
-# navigator/widgets/shell/main_menu/main_menu.nml:502
-"Screen sa~v~ers..." = "~M~brojtësit e ekranit..."
-# navigator/widgets/shell/main_menu/main_menu.nml:504
-"C~o~untry support..." = "~V~endi..."
 # navigator/widgets/shell/main_menu/main_menu.nml:506
-"Comm~u~nications..." = "K~o~munikimet..."
+"Screen sa~v~ers..." = "~M~brojtësit e ekranit..."
 # navigator/widgets/shell/main_menu/main_menu.nml:508
-"Settings for remote connections" = "Cilësimet e lidhjeve të largëta"
+"C~o~untry support..." = "~V~endi..."
 # navigator/widgets/shell/main_menu/main_menu.nml:510
+"Comm~u~nications..." = "K~o~munikimet..."
+# navigator/widgets/shell/main_menu/main_menu.nml:512
+"Settings for remote connections" = "Cilësimet e lidhjeve të largëta"
+# navigator/widgets/shell/main_menu/main_menu.nml:514
 "~E~ditor/Viewer..." = "R~e~daktues/Shikues..."
-# navigator/widgets/shell/main_menu/main_menu.nml:513
-"~K~ey bindings..." = "~T~astet e shkurtra..."
-# navigator/widgets/shell/main_menu/main_menu.nml:515
-"~F~ile Manager" = "Menaxheri i ~s~kedarëve"
 # navigator/widgets/shell/main_menu/main_menu.nml:517
-"~S~etup..." = "~C~ilësime..."
+"~K~ey bindings..." = "~T~astet e shkurtra..."
 # navigator/widgets/shell/main_menu/main_menu.nml:519
+"~F~ile Manager" = "Menaxheri i ~s~kedarëve"
+# navigator/widgets/shell/main_menu/main_menu.nml:521
+"~S~etup..." = "~C~ilësime..."
+# navigator/widgets/shell/main_menu/main_menu.nml:523
 "~I~nformation panel..." = "Paneli i ~i~nformacionit..."
-# navigator/widgets/shell/main_menu/main_menu.nml:522
+# navigator/widgets/shell/main_menu/main_menu.nml:526
 "New Manager ~d~efaults..." = "~P~arazgjedhjet e menaxherit të ri..."
-# navigator/widgets/shell/main_menu/main_menu.nml:525
+# navigator/widgets/shell/main_menu/main_menu.nml:529
 "~C~olumn defaults..." = "Parazgjedhjet e ~k~olonave..."
-# navigator/widgets/shell/main_menu/main_menu.nml:527
-"The columns a new panel shows" = "Kolonat që shfaq një panel i ri"
-# navigator/widgets/shell/main_menu/main_menu.nml:528
-"~H~ighlight groups..." = "Grupet e ~t~heksimit..."
 # navigator/widgets/shell/main_menu/main_menu.nml:531
-"A~r~chives" = "~A~rkivat"
-# navigator/widgets/shell/main_menu/main_menu.nml:533
-"Current archiver..." = "Arkivuesi aktual..."
+"The columns a new panel shows" = "Kolonat që shfaq një panel i ri"
+# navigator/widgets/shell/main_menu/main_menu.nml:532
+"~H~ighlight groups..." = "Grupet e ~t~heksimit..."
 # navigator/widgets/shell/main_menu/main_menu.nml:535
-"~Q~uick run file edit..." = "Redakto skedarin ~e~ ekzekutimit të shpejtë..."
+"A~r~chives" = "~A~rkivat"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Redakto quickrun.ini: komandat që ekzekutojnë Ctrl+Shift+F1 deri F10"
-# navigator/widgets/shell/main_menu/main_menu.nml:538
-"E~x~tension file edit..." = "Redakto skedarin e ~p~rapashtesave..."
-# navigator/widgets/shell/main_menu/main_menu.nml:540
-"Edit extensions.ini: what Enter runs for each kind of file" = "Redakto extensions.ini: çfarë ekzekuton Enter për çdo lloj skedari"
+"Current archiver..." = "Arkivuesi aktual..."
+# navigator/widgets/shell/main_menu/main_menu.nml:539
+"~Q~uick run file edit..." = "Redakto skedarin ~e~ ekzekutimit të shpejtë..."
 # navigator/widgets/shell/main_menu/main_menu.nml:541
-"~H~ighlight file edit..." = "Redakto skedarin e ~t~heksimit..."
-# navigator/widgets/shell/main_menu/main_menu.nml:543
-"Edit highlight.ini: which syntax colours which file" = "Redakto highlight.ini: cila sintaksë ngjyros cilin skedar"
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Redakto quickrun.ini: komandat që ekzekutojnë Ctrl+Shift+F1 deri F10"
+# navigator/widgets/shell/main_menu/main_menu.nml:542
+"E~x~tension file edit..." = "Redakto skedarin e ~p~rapashtesave..."
 # navigator/widgets/shell/main_menu/main_menu.nml:544
-"Macro file e~d~it..." = "Redakto skedarin e ~m~akrove..."
-# navigator/widgets/shell/main_menu/main_menu.nml:546
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Redakto macros.ini: makrot e redaktuesit, të ofruara nga Ctrl+J 0"
+"Edit extensions.ini: what Enter runs for each kind of file" = "Redakto extensions.ini: çfarë ekzekuton Enter për çdo lloj skedari"
+# navigator/widgets/shell/main_menu/main_menu.nml:545
+"~H~ighlight file edit..." = "Redakto skedarin e ~t~heksimit..."
+# navigator/widgets/shell/main_menu/main_menu.nml:547
+"Edit highlight.ini: which syntax colours which file" = "Redakto highlight.ini: cila sintaksë ngjyros cilin skedar"
 # navigator/widgets/shell/main_menu/main_menu.nml:548
-"Lang~u~age servers file edit..." = "Redakto skedarin e ser~v~erëve të gjuhës..."
+"Macro file e~d~it..." = "Redakto skedarin e ~m~akrove..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Edit lsp.ini: which language server the editor uses for which file" = "Redakto lsp.ini: cilin server gjuhe përdor redaktuesi për cilin skedar"
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"~G~lobal menu definition..." = "Përcaktimi i menysë ~g~lobale..."
-# navigator/widgets/shell/main_menu/main_menu.nml:553
-"Edit the F2 user menu used everywhere" = "Redakto menynë e përdoruesit F2 që përdoret kudo"
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Redakto macros.ini: makrot e redaktuesit, të ofruara nga Ctrl+J 0"
+# navigator/widgets/shell/main_menu/main_menu.nml:552
+"Lang~u~age servers file edit..." = "Redakto skedarin e ser~v~erëve të gjuhës..."
 # navigator/widgets/shell/main_menu/main_menu.nml:554
-"Local ~m~enu definition..." = "Përcaktimi i menysë ~l~okale..."
-# navigator/widgets/shell/main_menu/main_menu.nml:556
-"Edit this directory's own F2 user menu" = "Redakto menynë e përdoruesit F2 të kësaj dosjeje"
+"Edit lsp.ini: which language server the editor uses for which file" = "Redakto lsp.ini: cilin server gjuhe përdor redaktuesi për cilin skedar"
+# navigator/widgets/shell/main_menu/main_menu.nml:555
+"~G~lobal menu definition..." = "Përcaktimi i menysë ~g~lobale..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
-"~V~iewers..." = "S~h~ikuesit..."
-# navigator/widgets/shell/main_menu/main_menu.nml:559
-"Edit viewers.ini: the external viewer for each kind of file" = "Redakto viewers.ini: shikuesi i jashtëm për çdo lloj skedari"
+"Edit the F2 user menu used everywhere" = "Redakto menynë e përdoruesit F2 që përdoret kudo"
+# navigator/widgets/shell/main_menu/main_menu.nml:558
+"Local ~m~enu definition..." = "Përcaktimi i menysë ~l~okale..."
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~E~ditors..." = "~R~edaktuesit..."
-# navigator/widgets/shell/main_menu/main_menu.nml:562
-"Edit editors.ini: the external editor for each kind of file" = "Redakto editors.ini: redaktuesi i jashtëm për çdo lloj skedari"
+"Edit this directory's own F2 user menu" = "Redakto menynë e përdoruesit F2 të kësaj dosjeje"
+# navigator/widgets/shell/main_menu/main_menu.nml:561
+"~V~iewers..." = "S~h~ikuesit..."
+# navigator/widgets/shell/main_menu/main_menu.nml:563
+"Edit viewers.ini: the external viewer for each kind of file" = "Redakto viewers.ini: shikuesi i jashtëm për çdo lloj skedari"
 # navigator/widgets/shell/main_menu/main_menu.nml:564
-"~S~ave desktop" = "Ruaj ~d~esktopin"
+"~E~ditors..." = "~R~edaktuesit..."
 # navigator/widgets/shell/main_menu/main_menu.nml:566
+"Edit editors.ini: the external editor for each kind of file" = "Redakto editors.ini: redaktuesi i jashtëm për çdo lloj skedari"
+# navigator/widgets/shell/main_menu/main_menu.nml:568
+"~S~ave desktop" = "Ruaj ~d~esktopin"
+# navigator/widgets/shell/main_menu/main_menu.nml:570
 "Keep the open windows, to have them back later" = "Mbaj dritaret e hapura, për t'i rikthyer më vonë"
-# navigator/widgets/shell/main_menu/main_menu.nml:567
-"~L~oad desktop" = "~N~garko desktopin"
-# navigator/widgets/shell/main_menu/main_menu.nml:569
-"Replace these windows with the ones last saved" = "Zëvendëso këto dritare me të ruajturat e fundit"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"C~o~lors..." = "Ng~j~yrat..."
+"~L~oad desktop" = "~N~garko desktopin"
 # navigator/widgets/shell/main_menu/main_menu.nml:573
-"S~t~ore palette" = "R~u~aj paletën"
+"Replace these windows with the ones last saved" = "Zëvendëso këto dritare me të ruajturat e fundit"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"Save the colours as a theme of your own" = "Ruaj ngjyrat si temë të vetën"
-# navigator/widgets/shell/main_menu/main_menu.nml:576
-"Lo~a~d palette" = "Ngark~o~ paletën"
-# navigator/widgets/shell/main_menu/main_menu.nml:578
-"Use colours saved in a file" = "Përdor ngjyra të ruajtura në një skedar"
+"C~o~lors..." = "Ng~j~yrat..."
+# navigator/widgets/shell/main_menu/main_menu.nml:577
+"S~t~ore palette" = "R~u~aj paletën"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
-"~W~indow" = "D~r~itarja"
+"Save the colours as a theme of your own" = "Ruaj ngjyrat si temë të vetën"
+# navigator/widgets/shell/main_menu/main_menu.nml:580
+"Lo~a~d palette" = "Ngark~o~ paletën"
 # navigator/widgets/shell/main_menu/main_menu.nml:582
-"Arrange, switch between and close windows" = "Rregullo, ndërro dhe mbyll dritaret"
+"Use colours saved in a file" = "Përdor ngjyra të ruajtura në një skedar"
 # navigator/widgets/shell/main_menu/main_menu.nml:583
+"~W~indow" = "D~r~itarja"
+# navigator/widgets/shell/main_menu/main_menu.nml:586
+"Arrange, switch between and close windows" = "Rregullo, ndërro dhe mbyll dritaret"
+# navigator/widgets/shell/main_menu/main_menu.nml:587
 "~T~ile" = "~P~llaka"
-# navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/shell/main_menu/main_menu.nml:589
 "C~a~scade" = "~K~askadë"
-# navigator/widgets/shell/main_menu/main_menu.nml:591
-"Open another window on this editor's text" = "Hap një dritare tjetër mbi tekstin e këtij redaktuesi"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Cl~o~se all" = "~M~byll të gjitha"
 # navigator/widgets/shell/main_menu/main_menu.nml:595
+"Open another window on this editor's text" = "Hap një dritare tjetër mbi tekstin e këtij redaktuesi"
+# navigator/widgets/shell/main_menu/main_menu.nml:596
+"Cl~o~se all" = "~M~byll të gjitha"
+# navigator/widgets/shell/main_menu/main_menu.nml:599
 "~S~ize/Move" = "M~a~dhësia/Zhvendos"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:601
 "Move and size the window with the keyboard" = "Zhvendos dhe ndrysho madhësinë e dritares me tastierë"
-# navigator/widgets/shell/main_menu/main_menu.nml:598
-"~Z~oom" = "~Z~madho"
-# navigator/widgets/shell/main_menu/main_menu.nml:600
-"~N~ext" = "~T~jetra"
 # navigator/widgets/shell/main_menu/main_menu.nml:602
+"~Z~oom" = "~Z~madho"
+# navigator/widgets/shell/main_menu/main_menu.nml:604
+"~N~ext" = "~T~jetra"
+# navigator/widgets/shell/main_menu/main_menu.nml:606
 "~P~revious" = "E mëpa~r~shmja"
-# navigator/widgets/shell/main_menu/main_menu.nml:609
-"All the windows, to switch to one or close it" = "Të gjitha dritaret, për të kaluar te njëra ose për ta mbyllur"
-# navigator/widgets/shell/main_menu/main_menu.nml:611
-"~B~ackground operation..." = "Veprim në ~s~fond..."
 # navigator/widgets/shell/main_menu/main_menu.nml:613
+"All the windows, to switch to one or close it" = "Të gjitha dritaret, për të kaluar te njëra ose për ta mbyllur"
+# navigator/widgets/shell/main_menu/main_menu.nml:615
+"~B~ackground operation..." = "Veprim në ~s~fond..."
+# navigator/widgets/shell/main_menu/main_menu.nml:617
 "Bring back the progress box of a copy or an erase running in the background" = "Rikthe kutinë e përparimit të një kopjimi ose fshirjeje në sfond"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Parametrat e menysë"
@@ -2993,7 +3023,7 @@ flag = "AL"
 "Encod~i~ng..." = "K~o~dimi..."
 # navigator/widgets/viewer/file_window/file_window.nml:247
 "The code page the file is read in" = "Faqja e kodit me të cilën lexohet skedari"
-# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:438
 "Filter lines" = "Filtro rreshtat"
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:21
 "~S~how lines containing" = "~S~hfaq rreshtat që kanë"
@@ -3055,27 +3085,27 @@ flag = "AL"
 "~F~irst row is a header" = "~R~reshti i parë është krye"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~x~"
-# navigator/__main__.py:758
+# navigator/__main__.py:826
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Kujtesa e desktopit nuk u lexua, ndaj Navigator ngjiti kopjen e vet të fundit. Instaloni xclip ose xsel (X11), ose wl-clipboard (Wayland), për ta ndarë kujtesën me programe të tjera."
-# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:614, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:311
 "A program in the console has the keys" = "Një program në konsolë i ka tastet"
-# navigator/__main__.py:562
+# navigator/__main__.py:616
 "The console is over the windows: Alt-X is the program's" = "Konsola është mbi dritaret: Alt-X i përket programit"
-# navigator/__main__.py:674
+# navigator/__main__.py:741
 "{n} operation is running in the background. Stop it and quit?" = ["{n} veprim po punon në sfond. Ta ndal dhe të dal?", "{n} veprime po punojnë në sfond. T'i ndal dhe të dal?"]
-# navigator/__main__.py:220
+# navigator/__main__.py:253
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "Brenda tmux, Navigator nuk mund ta çaktivizojë trajtimin djathtas-majtas të vetë terminalit. Nëse hebraishtja ose arabishtja lexohen së prapthi, çaktivizojeni në cilësimet e terminalit."
-# navigator/__main__.py:565
+# navigator/__main__.py:619
 "The command line is hidden" = "Rreshti i komandave është i fshehur"
-# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:622, navigator/widgets/shell/shell/shell.py:347
 "The editor has the keys" = "Redaktuesi i ka tastet"
-# navigator/__main__.py:222
+# navigator/__main__.py:255
 "Right-to-left text" = "Tekst djathtas-majtas"
-# navigator/__main__.py:1161
+# navigator/__main__.py:1307
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: {n} hap pastrimi dështoi gjatë daljes; shihni {log}", "nav: {n} hapa pastrimi dështuan gjatë daljes; shihni {log}"]
-# navigator/__main__.py:763
+# navigator/__main__.py:831
 "Clipboard" = "Kujtesa"
-# navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
+# navigator/__main__.py:286, navigator/widgets/manager/manager/opening.py:580, navigator/widgets/manager/manager/opening.py:635 ...
 "Cannot edit file" = "Skedari nuk mund të redaktohet"
 # navigator/commands.py:30
 "Record" = "Regjistro"
@@ -3129,11 +3159,11 @@ flag = "AL"
 "Last used {time}" = "Përdorur së fundi {time}"
 # navigator/lib/config/file_history.py:168, navigator/widgets/editor/loading.py:71
 "Reading file" = "Po lexohet skedari"
-# navigator/lib/config/usermenu.py:401
+# navigator/lib/config/usermenu.py:440
 "Asks for parameters first" = "Pyet së pari për parametrat"
-# navigator/lib/config/usermenu.py:403
+# navigator/lib/config/usermenu.py:442
 "Its output becomes the active panel's listing" = "Dalja e tij bëhet lista e panelit aktiv"
-# navigator/lib/config/usermenu.py:405
+# navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Punon në një dritare të vetën"
 # navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
 "adb: command not found" = "adb: komanda nuk u gjet"
@@ -3151,7 +3181,7 @@ flag = "AL"
 "{kind} archives need 7-Zip: install 7zip (7zz) or p7zip (7z)" = "Arkivat {kind} kërkojnë 7-Zip: instaloni 7zip (7zz) ose p7zip (7z)"
 # navigator/lib/drives/arctool.py:467
 "rar exited with {returncode}" = "rar doli me {returncode}"
-# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:507
+# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:521
 "Remote drive {name} is not accessible" = "Disku i largët {name} nuk është i arritshëm"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "Është dosje"
@@ -3177,11 +3207,11 @@ flag = "AL"
 "Not on this GVfs mount" = "Nuk është në këtë montim GVfs"
 # navigator/lib/drives/gvfs.py:48
 "GVfs's FUSE bridge (gvfsd-fuse) is not running" = "Ura FUSE e GVfs (gvfsd-fuse) nuk po punon"
-# navigator/lib/drives/listing.py:125, navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:129, navigator/lib/drives/listing.py:252
 "UP--DIR" = "UP--DIR"
-# navigator/lib/drives/listing.py:125, navigator/widgets/manager/sync_list/sync_list.py:314
+# navigator/lib/drives/listing.py:129, navigator/widgets/manager/sync_list/sync_list.py:314
 "DIR" = "DIR"
-# navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:252
 "SUB-DIR" = "SUB-DIR"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Arkivi mbaron para këtij anëtari"
@@ -3207,7 +3237,7 @@ flag = "AL"
 "Cannot reach {host}: {reason}" = "{host} nuk arrihet: {reason}"
 # navigator/lib/drives/s3.py:628
 "{host} refused the AWS credentials: {strerror}" = "{host} refuzoi kredencialet AWS: {strerror}"
-# navigator/lib/drives/sessions.py:220
+# navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Asnjë disk nuk flet {scheme}://"
 # navigator/lib/drives/sftp.py:243
 "Cannot reach {host} through {via}: {reason}" = "{host} nuk arrihet përmes {via}: {reason}"
@@ -3219,7 +3249,7 @@ flag = "AL"
 "Not a regular file" = "Nuk është skedar i zakonshëm"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "i kyçur nga një program tjetër"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:849
+# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
 "no age identity file: set one in Options > Settings > Tools" = "nuk ka skedar identiteti age: caktoni një te Opsione > Cilësimet > Mjetet"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} nuk është i instaluar"
@@ -3253,7 +3283,7 @@ flag = "AL"
 "Disk full\n{path}" = "Disku është plot\n{path}"
 # navigator/lib/file_ops/filecopy.py:1237
 "Could not rename file {path}\nto {to}\n{reason}" = "Skedari {path} nuk u riemërtua\nsi {to}\n{reason}"
-# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:35
+# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:37
 "Could not create the directory {path}\n{reason}" = "Dosja {path} nuk u krijua\n{reason}"
 # navigator/lib/file_ops/filecopy.py:1239
 "Could not erase the file {path}\n{reason}" = "Skedari {path} nuk u fshi\n{reason}"
@@ -3269,7 +3299,7 @@ flag = "AL"
 "Can not overwrite {name} with a directory" = "{name} nuk mund të mbishkruhet me një dosje"
 # navigator/lib/file_ops/filecopy.py:975, navigator/lib/file_ops/filecopy.py:855
 "{name} can not be copied to itself" = "{name} nuk mund të kopjohet mbi vetveten"
-# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:208
+# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:210
 "Cannot copy directory {name} into itself" = "Dosja {name} nuk mund të kopjohet brenda vetes"
 # navigator/lib/file_ops/filecopy.py:860
 "Can not append to {name}: it is a link" = "Nuk mund t'i shtohet {name}: është lidhje"
@@ -3299,31 +3329,31 @@ flag = "AL"
 "[{token}] is not a placeholder" = "[{token}] nuk është zëvendësues"
 # navigator/lib/file_ops/multirename.py:308
 "Not a regular expression: {reason}" = "Nuk është shprehje e rregullt: {reason}"
-# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:127
+# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:139
 "a file of that name is already there" = "ka tashmë një skedar me këtë emër"
-# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:129 ...
+# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:141 ...
 "Could not rename {old}\nto {new}: {reason}" = "{old} nuk u riemërtua\nsi {new}: {reason}"
 # navigator/lib/file_ops/multirename.py:314
 "Cannot replace with {text}: {reason}" = "Nuk mund të zëvendësohet me {text}: {reason}"
 # navigator/lib/file_ops/multirename.py:544
 "{reason}; it is left as {name}" = "{reason}; mbetet si {name}"
-# navigator/lib/file_ops/splitfile.py:70
+# navigator/lib/file_ops/splitfile.py:71
 "A part must be at least one byte" = "Një pjesë duhet të ketë të paktën një bajt"
-# navigator/lib/file_ops/splitfile.py:345
+# navigator/lib/file_ops/splitfile.py:354
 "The parts cannot be combined over one of themselves" = "Pjesët nuk mund të bashkohen mbi njërën prej tyre"
-# navigator/lib/file_ops/splitfile.py:65
+# navigator/lib/file_ops/splitfile.py:66
 "{text} is not a size: write it as 100M, 1.44M, 4G or in bytes" = "{text} nuk është madhësi: shkruajeni si 100M, 1.44M, 4G ose në bajte"
-# navigator/lib/file_ops/splitfile.py:240
+# navigator/lib/file_ops/splitfile.py:244
 "{name} is no larger than one part" = "{name} nuk është më i madh se një pjesë"
-# navigator/lib/file_ops/splitfile.py:310
+# navigator/lib/file_ops/splitfile.py:319
 "{name} is not a part of a split file" = "{name} nuk është pjesë e një skedari të ndarë"
-# navigator/lib/file_ops/splitfile.py:326, navigator/lib/file_ops/splitfile.py:337
+# navigator/lib/file_ops/splitfile.py:335, navigator/lib/file_ops/splitfile.py:346
 "{name} is missing" = "{name} mungon"
-# navigator/lib/file_ops/splitfile.py:382
+# navigator/lib/file_ops/splitfile.py:394
 "{name} does not match {crc}: a part is damaged" = "{name} nuk përputhet me {crc}: një pjesë është e dëmtuar"
-# navigator/lib/file_ops/splitfile.py:339
+# navigator/lib/file_ops/splitfile.py:348
 "The parts of {name} do not add up to the size {crc} says" = "Pjesët e {name} nuk arrijnë madhësinë që thotë {crc}"
-# navigator/lib/file_ops/splitfile.py:277
+# navigator/lib/file_ops/splitfile.py:285
 "{name} ended before its size said" = "{name} mbaroi para madhësisë së thënë"
 # navigator/lib/file_ops/trash.py:182
 "No trash on this file system" = "Nuk ka kosh në këtë sistem skedarësh"
@@ -3369,45 +3399,45 @@ flag = "AL"
 "Remove {name}, copied to {where}?" = "Të hiqet {name}, e kopjuar te {where}?"
 # navigator/lib/file_ops/undo.py:158
 "Restore {name} from the Trash?" = "Të rikthehet {name} nga koshi?"
-# navigator/lib/file_ops/uucode.py:566
+# navigator/lib/file_ops/uucode.py:574
 "Duplicate section {number} of file {name}" = "Seksion {number} i dyfishuar i skedarit {name}"
-# navigator/lib/file_ops/uucode.py:692
-"Can not interpret CheckSum format" = "Formati CheckSum nuk kuptohet"
-# navigator/lib/file_ops/uucode.py:787
-"There is no UUCode stuff in this file" = "Në këtë skedar nuk ka material UUCode"
-# navigator/lib/file_ops/uucode.py:601
-"Can not interpret section header" = "Kreu i seksionit nuk kuptohet"
-# navigator/lib/file_ops/uucode.py:638
-"File name expected" = "Pritej një emër skedari"
-# navigator/lib/file_ops/uucode.py:662
-"Unexpected \"end\" encountered" = "U gjet një \"end\" i papritur"
-# navigator/lib/file_ops/uucode.py:721
-"Section {ranges} of file {name} ({total}) is absent" = ["Mungon seksioni {ranges} i skedarit {name} ({total})", "Mungojnë seksionet {ranges} të skedarit {name} ({total})"]
-# navigator/lib/file_ops/uucode.py:724
-"Failed to decode completely {name}" = "{name} nuk u dekodua plotësisht"
-# navigator/lib/file_ops/uucode.py:527
-"Failed to decode {name}" = "{name} nuk u dekodua"
-# navigator/lib/file_ops/uucode.py:610
-"Maximal section number mismatch" = "Numri maksimal i seksionit nuk përputhet"
-# navigator/lib/file_ops/uucode.py:628
-"Invalid filetime number" = "Numër filetime i pavlefshëm"
-# navigator/lib/file_ops/uucode.py:645
-"Filenames of \"section\" and \"begin\" mismatch" = "Emrat e skedarëve të \"section\" dhe \"begin\" nuk përputhen"
 # navigator/lib/file_ops/uucode.py:700
+"Can not interpret CheckSum format" = "Formati CheckSum nuk kuptohet"
+# navigator/lib/file_ops/uucode.py:806
+"There is no UUCode stuff in this file" = "Në këtë skedar nuk ka material UUCode"
+# navigator/lib/file_ops/uucode.py:609
+"Can not interpret section header" = "Kreu i seksionit nuk kuptohet"
+# navigator/lib/file_ops/uucode.py:646
+"File name expected" = "Pritej një emër skedari"
+# navigator/lib/file_ops/uucode.py:670
+"Unexpected \"end\" encountered" = "U gjet një \"end\" i papritur"
+# navigator/lib/file_ops/uucode.py:735
+"Section {ranges} of file {name} ({total}) is absent" = ["Mungon seksioni {ranges} i skedarit {name} ({total})", "Mungojnë seksionet {ranges} të skedarit {name} ({total})"]
+# navigator/lib/file_ops/uucode.py:738
+"Failed to decode completely {name}" = "{name} nuk u dekodua plotësisht"
+# navigator/lib/file_ops/uucode.py:535
+"Failed to decode {name}" = "{name} nuk u dekodua"
+# navigator/lib/file_ops/uucode.py:618
+"Maximal section number mismatch" = "Numri maksimal i seksionit nuk përputhet"
+# navigator/lib/file_ops/uucode.py:636
+"Invalid filetime number" = "Numër filetime i pavlefshëm"
+# navigator/lib/file_ops/uucode.py:653
+"Filenames of \"section\" and \"begin\" mismatch" = "Emrat e skedarëve të \"section\" dhe \"begin\" nuk përputhen"
+# navigator/lib/file_ops/uucode.py:708
 "CRC error - {name}, Section {number}" = "Gabim CRC - {name}, seksioni {number}"
-# navigator/lib/file_ops/uucode.py:702
+# navigator/lib/file_ops/uucode.py:710
 "Size mismatch - {name}, Section {number}" = "Madhësia nuk përputhet - {name}, seksioni {number}"
-# navigator/lib/file_ops/uucode.py:726
+# navigator/lib/file_ops/uucode.py:740
 "File is not terminated ({name})" = "Skedari nuk është mbyllur ({name})"
-# navigator/lib/file_ops/uucode.py:731
+# navigator/lib/file_ops/uucode.py:745
 "Size mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "Madhësia e skedarit {name} nuk përputhet, listuar={listed}, llogaritur={calculated}"
-# navigator/lib/file_ops/uucode.py:742
+# navigator/lib/file_ops/uucode.py:756
 "Can not create {name}: {reason}" = "{name} nuk mund të krijohet: {reason}"
-# navigator/lib/file_ops/uucode.py:734
+# navigator/lib/file_ops/uucode.py:748
 "CRC mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "CRC e skedarit {name} nuk përputhet, listuar={listed}, llogaritur={calculated}"
-# navigator/lib/highlight/__init__.py:353, navigator/lib/highlight/__init__.py:358
+# navigator/lib/highlight/__init__.py:372, navigator/lib/highlight/__init__.py:377
 "plain" = "plain"
-# navigator/lib/highlight/__init__.py:357, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
+# navigator/lib/highlight/__init__.py:376, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
 "auto" = "auto"
 # navigator/lib/system/desktop.py:160
 "xdg-open failed ({code})" = "xdg-open dështoi ({code})"
@@ -3435,7 +3465,7 @@ flag = "AL"
 "Size: ~not counted~" = "Madhësia: ~pa numëruar~"
 # navigator/lib/system/diskinfo.py:249
 "Size: ~{n:,}~ byte" = ["Madhësia: ~{n:,}~ bajt", "Madhësia: ~{n:,}~ bajte"]
-# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1163
+# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1201
 "~{n:,}~ byte" = ["~{n:,}~ bajt", "~{n:,}~ bajte"]
 # navigator/lib/system/diskinfo.py:243
 "Name: ~{name}~" = "Emri: ~{name}~"
@@ -3465,7 +3495,7 @@ flag = "AL"
 "Links: ~{links}~, inode ~{inode}~" = "Lidhjet: ~{links}~, inode ~{inode}~"
 # navigator/lib/system/diskinfo.py:265
 "Link to: ~{target}~" = "Lidhje te: ~{target}~"
-# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1161
+# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1199
 "No files in this directory" = "Nuk ka skedarë në këtë dosje"
 # navigator/lib/system/diskinfo.py:331
 "~{n:,}~ file with {total}" = ["~{n:,}~ skedar me {total}", "~{n:,}~ skedarë me {total}"]
@@ -3553,7 +3583,7 @@ flag = "AL"
 "The process has ended" = "Procesi ka mbaruar"
 # navigator/lib/system/processes.py:401
 "Process" = "Procesi"
-# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:495 ...
+# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Emri"
 # navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
 "Command" = "Komanda"
@@ -3737,61 +3767,61 @@ flag = "AL"
 "Pictures other than PNG need Pillow: pip install {extra}" = "Figurat jo PNG kërkojnë Pillow: pip install {extra}"
 # navigator/lib/viewer/pdf.py:70
 "Page {page} of {pages}" = "Faqja {page} nga {pages}"
-# navigator/settings.py:271
+# navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "Pamja -- flamujt --theme, --palette, --colors, --glyphs, --marks dhe --dim-modal"
-# navigator/settings.py:311
+# navigator/settings.py:323
 "Options > Configuration > System Setup (DN's dlgSystemSetup)" = "Opsione > Konfigurimi > Sistemi (dlgSystemSetup i DN)"
-# navigator/settings.py:394
+# navigator/settings.py:406
 "Options > Configuration > Startup (DN's dlgStartupSetup)" = "Opsione > Konfigurimi > Nisja (dlgStartupSetup i DN)"
-# navigator/settings.py:420
+# navigator/settings.py:432
 "Options > Configuration > Interface (DN's dlgInterfaceSetup)" = "Opsione > Konfigurimi > Ndërfaqja (dlgInterfaceSetup i DN)"
-# navigator/settings.py:508
+# navigator/settings.py:520
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "Opsione > Konfigurimi > Konfirmimet (dlgConfirmations i DN)"
-# navigator/settings.py:536
+# navigator/settings.py:548
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "Opsione > Konfigurimi > Redaktues/Shikues -- redaktuesi (dlgEditorDefaults i DN)"
-# navigator/settings.py:627
+# navigator/settings.py:641
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "Opsione > Konfigurimi > Redaktues/Shikues -- shikuesi (dlgEditorDefaults i DN)"
-# navigator/settings.py:713
+# navigator/settings.py:727
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "Opsione > Menaxheri i skedarëve > Cilësime (dlgFMSetup i DN)"
-# navigator/settings.py:801
+# navigator/settings.py:815
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "Opsione > Menaxheri i skedarëve > Parazgjedhjet e menaxherit të ri (dlgFMDefaults i DN)"
-# navigator/settings.py:855
+# navigator/settings.py:869
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "Opsione > Menaxheri i skedarëve > Paneli i informacionit (dlgDriveInfoSetup i DN)"
-# navigator/settings.py:894
+# navigator/settings.py:908
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "Opsione > Menaxheri i skedarëve > Parazgjedhjet e kolonave (dlgColumnsDefaults i DN)"
-# navigator/settings.py:942
+# navigator/settings.py:956
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "Opsione > Menaxheri i skedarëve > Grupet e theksimit (dlgHighlightGroups i DN)"
-# navigator/settings.py:957
+# navigator/settings.py:971
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "Opsione > Konfigurimi > Mbrojtësit e ekranit (TSaversDialog i DN)"
-# navigator/settings.py:989
+# navigator/settings.py:1003
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "Opsione > Konfigurimi > Vendi (dlgCountrySetup i DN)"
-# navigator/settings.py:1040
+# navigator/settings.py:1054
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > Loja > Cilësime (dlgGameSetup i DN)"
-# navigator/settings.py:1056
+# navigator/settings.py:1070
 "Utilities > Calculator (not DN's)" = "Mjetet > Kalkulatori (jo i DN)"
-# navigator/settings.py:1077
+# navigator/settings.py:1091
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "Skedari > Kodo UU / Dekodo UU (dlgUUEncode, dlgUUDecode të DN)"
-# navigator/settings.py:1105
+# navigator/settings.py:1119
 "File > Split/combine (DN's dlgSplitFile)" = "Skedari > Ndaj/bashko (dlgSplitFile i DN)"
-# navigator/settings.py:1116
+# navigator/settings.py:1130
 "Make list file, Alt+L (DN's dlgMakeList)" = "Krijo skedar liste, Alt+L (dlgMakeList i DN)"
-# navigator/settings.py:1127
+# navigator/settings.py:1141
 "File > Checksums > Calculate (not DN's)" = "Skedari > Shumat e kontrollit > Llogarit (jo i DN)"
-# navigator/settings.py:1142
+# navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Skedari > Kodimi > Konverto tekstin (jo i DN)"
-# navigator/settings.py:1164
+# navigator/settings.py:1178
 "File > Encryption (not DN's)" = "Skedari > Enkriptimi (jo i DN)"
-# navigator/settings.py:1184
+# navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Paneli > Krahaso dosjet > Sinkronizo (jo i DN)"
-# navigator/settings.py:1202
+# navigator/settings.py:1216
 "Utilities > Process list (not DN's)" = "Mjetet > Lista e proceseve (jo i DN)"
-# navigator/settings.py:1212
+# navigator/settings.py:1226
 "Utilities > Services (not DN's)" = "Mjetet > Shërbimet (jo i DN)"
-# navigator/settings.py:1230
+# navigator/settings.py:1244
 "Utilities > System monitor (not DN's)" = "Mjetet > Monitori i sistemit (jo i DN)"
-# navigator/settings.py:1242
+# navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Opsione > Konfigurimi > Komunikimet (cmSetupModem i DN)"
-# navigator/settings.py:1481
+# navigator/settings.py:1544
 "Settings could not be saved to {path}: {error}. They stay for this session." = "Cilësimet nuk u ruajtën në {path}: {error}. Mbeten për këtë seancë."
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "Ndryshimet në {name} nuk u shkruan: {error}"
@@ -3809,25 +3839,27 @@ flag = "AL"
 "Archive password" = "Fjalëkalimi i arkivit"
 # navigator/widgets/drives/archives.py:96
 "{name} is not an archive Navigator can read" = "{name} nuk është arkiv që Navigator mund të lexojë"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:109
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
+"{protocol} link" = "Lidhje {protocol}"
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~N~darja/dosja"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:113
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
 "~E~ndpoint" = "~E~ndpoint"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:114
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
 "~A~ccess key" = "~A~ccess key"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:115, navigator/widgets/drives/link_manager/link_manager.py:248
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
 "~B~ucket/dir" = "~B~ucket/dosja"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:123
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "~K~ontejneri"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:128
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
 "~S~erial" = "~S~erial"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:132
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~R~emote"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:74
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "Lidhje GVfs/KIO ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:75
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Redakto lidhjen GVfs/KIO ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:116
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
 "Encrypt with ~T~LS (HTTPS)" = "Enkripto me ~T~LS (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Redakto lidhjen SSH (SFTP)"
@@ -3859,15 +3891,15 @@ flag = "AL"
 "rclone remote" = "E largët rclone"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "Edit rclone remote link" = "Redakto lidhjen rclone"
-# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:226
+# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "Lidhje GVfs/KIO"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, webdav://, gdrive://...)" = "~U~RI (mtp://, webdav://, gdrive://...)"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, dav://, google-drive://...)" = "~U~RI (mtp://, dav://, google-drive://...)"
-# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:547
+# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:562
 "{uri} is no place KIO reaches. It knows {schemes}" = "{uri} nuk është vend ku arrin KIO. Ai njeh {schemes}"
-# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:548
+# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:563
 "{uri} is no place GVfs reaches. It knows {schemes}" = "{uri} nuk është vend ku arrin GVfs. Ai njeh {schemes}"
 # navigator/widgets/drives/disk_image.py:138
 "{n} file system mounted" = ["U montua {n} sistem skedarësh", "U montuan {n} sisteme skedarësh"]
@@ -3907,119 +3939,119 @@ flag = "AL"
 "~A~ccept" = "~P~rano"
 # navigator/widgets/drives/host_key_query/host_key_query.py:20
 "The authenticity of host {host} can't be established.\n{type} key fingerprint is\n{fingerprint}" = "Vërtetësia e hostit {host} nuk mund të vërtetohet.\nGjurma e çelësit {type} është\n{fingerprint}"
-# navigator/widgets/drives/link_manager/link_manager.py:233
+# navigator/widgets/drives/link_manager/link_manager.py:248
 "Added to Remote shell's ssh command, after Communications' own (-Y); SSH link's panel reads ~/.ssh/config alone" = "Shtohet në komandën ssh të guaskës së largët, pas atyre të Komunikimeve (-Y); paneli i lidhjes SSH lexon vetëm ~/.ssh/config"
-# navigator/widgets/drives/link_manager/link_manager.py:237
+# navigator/widgets/drives/link_manager/link_manager.py:252
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Përcjelljet e portave (-L, -R, -D) të hapura me lidhjen e panelit dhe ssh-në e guaskës së largët"
-# navigator/widgets/drives/link_manager/link_manager.py:240
-"Put your public key on the server (ssh-copy-id), so no password is asked" = "Vendosni çelësin tuaj publik në server (ssh-copy-id), që të mos kërkohet fjalëkalim"
-# navigator/widgets/drives/link_manager/link_manager.py:244
-"Sh~a~re/dir" = "~N~darja/dosja"
-# navigator/widgets/drives/link_manager/link_manager.py:246
-"End~p~oint" = "End~p~oint"
-# navigator/widgets/drives/link_manager/link_manager.py:247
-"Access ~k~ey" = "Access ~k~ey"
-# navigator/widgets/drives/link_manager/link_manager.py:254
-"Cont~a~iner" = "~K~ontejneri"
 # navigator/widgets/drives/link_manager/link_manager.py:255
-"Use~r~" = "~P~ërdoruesi"
-# navigator/widgets/drives/link_manager/link_manager.py:258
-"Se~r~ial" = "Se~r~ial"
+"Put your public key on the server (ssh-copy-id), so no password is asked" = "Vendosni çelësin tuaj publik në server (ssh-copy-id), që të mos kërkohet fjalëkalim"
+# navigator/widgets/drives/link_manager/link_manager.py:259
+"Sh~a~re/dir" = "~N~darja/dosja"
 # navigator/widgets/drives/link_manager/link_manager.py:261
-"Empty: the container's working directory, or a device's /sdcard" = "Bosh: dosja e punës e kontejnerit, ose /sdcard i pajisjes"
-# navigator/widgets/drives/link_manager/link_manager.py:264
-"Re~m~ote" = "Re~m~ote"
-# navigator/widgets/drives/link_manager/link_manager.py:265
-"A remote's name, as rclone config set it up" = "Emri i një të largëti, siç e cilësoi rclone config"
-# navigator/widgets/drives/link_manager/link_manager.py:268
-"Empty: the remote's root" = "Bosh: rrënja e të largëtit"
+"End~p~oint" = "End~p~oint"
+# navigator/widgets/drives/link_manager/link_manager.py:262
+"Access ~k~ey" = "Access ~k~ey"
+# navigator/widgets/drives/link_manager/link_manager.py:269
+"Cont~a~iner" = "~K~ontejneri"
 # navigator/widgets/drives/link_manager/link_manager.py:270
-"Set up, change or remove remotes with rclone config, in a window" = "Cilëso, ndrysho ose hiq të largëtit me rclone config, në një dritare"
-# navigator/widgets/drives/link_manager/link_manager.py:538
-"Type a host to connect to" = "Shkruani një host për t'u lidhur"
-# navigator/widgets/drives/link_manager/link_manager.py:541
-"Type a URI to connect to" = "Shkruani një URI për t'u lidhur"
-# navigator/widgets/drives/link_manager/link_manager.py:185
-"Remote shell" = "Guaskë e largët"
+"Use~r~" = "~P~ërdoruesi"
+# navigator/widgets/drives/link_manager/link_manager.py:273
+"Se~r~ial" = "Se~r~ial"
+# navigator/widgets/drives/link_manager/link_manager.py:276
+"Empty: the container's working directory, or a device's /sdcard" = "Bosh: dosja e punës e kontejnerit, ose /sdcard i pajisjes"
+# navigator/widgets/drives/link_manager/link_manager.py:279
+"Re~m~ote" = "Re~m~ote"
+# navigator/widgets/drives/link_manager/link_manager.py:280
+"A remote's name, as rclone config set it up" = "Emri i një të largëti, siç e cilësoi rclone config"
 # navigator/widgets/drives/link_manager/link_manager.py:283
-"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Për shembull mtp://Telefoni/, webdav://host/dosje ose gdrive://ju@gmail.com/"
+"Empty: the remote's root" = "Bosh: rrënja e të largëtit"
 # navigator/widgets/drives/link_manager/link_manager.py:285
+"Set up, change or remove remotes with rclone config, in a window" = "Cilëso, ndrysho ose hiq të largëtit me rclone config, në një dritare"
+# navigator/widgets/drives/link_manager/link_manager.py:553
+"Type a host to connect to" = "Shkruani një host për t'u lidhur"
+# navigator/widgets/drives/link_manager/link_manager.py:556
+"Type a URI to connect to" = "Shkruani një URI për t'u lidhur"
+# navigator/widgets/drives/link_manager/link_manager.py:200
+"Remote shell" = "Guaskë e largët"
+# navigator/widgets/drives/link_manager/link_manager.py:298
+"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Për shembull mtp://Telefoni/, webdav://host/dosje ose gdrive://ju@gmail.com/"
+# navigator/widgets/drives/link_manager/link_manager.py:300
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "Për shembull mtp://Telefoni/, dav://host/dosje ose google-drive://ju@gmail.com/"
-# navigator/widgets/drives/link_manager/link_manager.py:299
+# navigator/widgets/drives/link_manager/link_manager.py:314
 "New" = "E re"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
+# navigator/widgets/drives/link_manager/link_manager.py:314, navigator/widgets/editor/commands.py:762
 "Save" = "Ruaj"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Po punon"
-# navigator/widgets/drives/link_manager/link_manager.py:389
+# navigator/widgets/drives/link_manager/link_manager.py:404
 "No device is attached (is USB debugging on?)" = "Nuk ka pajisje të lidhur (a është aktiv korrigjimi USB?)"
-# navigator/widgets/drives/link_manager/link_manager.py:533
+# navigator/widgets/drives/link_manager/link_manager.py:548
 "Type a device's serial, or choose one below" = "Shkruani numrin serial të një pajisjeje, ose zgjidhni një më poshtë"
-# navigator/widgets/drives/link_manager/link_manager.py:535
+# navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "Shkruani emrin e një të largëti, ose zgjidhni një më poshtë"
-# navigator/widgets/drives/link_manager/link_manager.py:537
+# navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Shkruani emrin e një kontejneri, ose zgjidhni një më poshtë"
-# navigator/widgets/drives/link_manager/link_manager.py:724
+# navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id nuk është i instaluar (vjen me klientin OpenSSH)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (HTTPS)" = "~E~nkripto me TLS (HTTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "~E~nkripto me TLS (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:390
+# navigator/widgets/drives/link_manager/link_manager.py:405
 "rclone has no remotes: Configure... sets one up" = "rclone nuk ka të largët: Konfiguro... krijon një"
-# navigator/widgets/drives/link_manager/link_manager.py:391
+# navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Nuk po punon asnjë kontejner"
-# navigator/widgets/drives/link_manager/link_manager.py:632
+# navigator/widgets/drives/link_manager/link_manager.py:647
 "Type its URI, then New keeps it" = "Shkruani URI-në e tij, pastaj E re e mban"
-# navigator/widgets/drives/link_manager/link_manager.py:642
+# navigator/widgets/drives/link_manager/link_manager.py:657
 "New connection" = "Lidhje e re"
-# navigator/widgets/drives/link_manager/link_manager.py:676
+# navigator/widgets/drives/link_manager/link_manager.py:691
 "\"{name}\" saved" = "\"{name}\" u ruajt"
-# navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards ({n})..." = "~P~ërcjelljet ({n})..."
-# navigator/widgets/drives/link_manager/link_manager.py:778
+# navigator/widgets/drives/link_manager/link_manager.py:793
 "\"{name}\" deleted" = "\"{name}\" u fshi"
-# navigator/widgets/drives/link_manager/link_manager.py:189
+# navigator/widgets/drives/link_manager/link_manager.py:204
 "Remote shell: {protocol}" = "Guaskë e largët: {protocol}"
-# navigator/widgets/drives/link_manager/link_manager.py:342
+# navigator/widgets/drives/link_manager/link_manager.py:357
 "Changed — Save keeps it" = "Ndryshuar — Ruaj e mban"
-# navigator/widgets/drives/link_manager/link_manager.py:360, navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "E lidhur"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375
 "Configured" = "E cilësuar"
-# navigator/widgets/drives/link_manager/link_manager.py:667
+# navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "Një lidhje tjetër quhet \"{name}\""
-# navigator/widgets/drives/link_manager/link_manager.py:344
+# navigator/widgets/drives/link_manager/link_manager.py:359
 "Not saved — New keeps it" = "Pa ruajtur — E re e mban"
-# navigator/widgets/drives/link_manager/link_manager.py:574
+# navigator/widgets/drives/link_manager/link_manager.py:589
 "Save changes" = "Ruaj ndryshimet"
-# navigator/widgets/drives/link_manager/link_manager.py:760
+# navigator/widgets/drives/link_manager/link_manager.py:775
 "Key to copy" = "Çelësi për kopjim"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "Copy key" = "Kopjo çelësin"
-# navigator/widgets/drives/link_manager/link_manager.py:575
+# navigator/widgets/drives/link_manager/link_manager.py:590
 "Save changes to \"{name}\"?" = "Të ruhen ndryshimet te \"{name}\"?"
-# navigator/widgets/drives/link_manager/link_manager.py:771, navigator/widgets/drives/links_dialog/links_dialog.py:165
+# navigator/widgets/drives/link_manager/link_manager.py:786, navigator/widgets/drives/links_dialog/links_dialog.py:177
 "Delete the link \"{name}\"?" = "Të fshihet lidhja \"{name}\"?"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "There is no public key in {directory}. Make {key} (ed25519) and copy it?" = "Nuk ka çelës publik në {directory}. Të krijohet {key} (ed25519) dhe të kopjohet?"
-# navigator/widgets/drives/links_dialog/links_dialog.py:117, navigator/widgets/manager/manager/helpers.py:316
+# navigator/widgets/drives/links_dialog/links_dialog.py:126, navigator/widgets/manager/manager/helpers.py:343
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Lidhje e re ~G~Vfs/KIO (MTP, WebDAV...)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "Lidhje e re ~S~SH (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "New ~F~TP link..." = "Lidhje e re ~F~TP..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Lidhje e re S~M~B (ndarje Windows)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~3~ link (Amazon S3)..." = "Lidhje e re S~3~ (Amazon S3)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:300
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Lidhje e re kontejneri ~D~ocker..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:301
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
 "New ~P~odman container link..." = "Lidhje e re kontejneri ~P~odman..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:302
+# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
 "New ~A~ndroid device link (adb)..." = "Lidhje e re pajisjeje ~A~ndroid (adb)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:124
+# navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Lidhje e re"
 # navigator/widgets/drives/use_file.py:137
 "{n} file was changed. Upload it back?" = ["{n} skedar u ndryshua. Ta ngarkoj mbrapsht?", "{n} skedarë u ndryshuan. T'i ngarkoj mbrapsht?"]
@@ -4029,9 +4061,9 @@ flag = "AL"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} ndryshoi atje pasi u soll. Ta mbishkruaj?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} u ndryshua. Ta ngarkoj mbrapsht te {place}?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:778, navigator/widgets/editor/edit_window/edit_window.py:1332 ...
 "Warning" = "Paralajmërim"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:417 ...
 "Cannot write {path}: {error}" = "{path} nuk shkruhet: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "Ngarko"
@@ -4047,7 +4079,7 @@ flag = "AL"
 "Copy block" = "Kopjo bllokun"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "Zhvendos bllokun"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:104
 "Indent" = "Dhëmbëzo"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "Hiq dhëmbëzimin"
@@ -4189,8 +4221,6 @@ flag = "AL"
 "Save all" = "Ruaj të gjitha"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Pema e projektit"
-# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Serveri i gjuhës"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Problemi pasues"
 # navigator/widgets/editor/commands.py:799
@@ -4209,63 +4239,63 @@ flag = "AL"
 "Complete" = "Plotëso"
 # navigator/widgets/editor/commands.py:853
 "Parameter info" = "Informacion për parametrat"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:203
+# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
 "Rename symbol" = "Riemërto simbolin"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:268
+# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
 "Code actions" = "Veprimet e kodit"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) në rreshtin {line} nuk mund të shkruhet në {encoding}"
-# navigator/widgets/editor/edit_window/edit_window.py:571
+# navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "Jo për SmartPad"
-# navigator/widgets/editor/edit_window/edit_window.py:573
+# navigator/widgets/editor/edit_window/edit_window.py:586
 "Only for Markdown and HTML files" = "Vetëm për skedarë Markdown dhe HTML"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "Pa titull"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
+# navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "Nuk ka bllok të shënuar"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "Copy block to" = "Kopjo bllokun te"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "File ~N~ame" = "~E~mri i skedarit"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "Paste from File" = "Ngjit nga skedari"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "~P~aste from" = "~N~gjit nga"
-# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542
 "Open a File" = "Hap një skedar"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "Ruaj skedarin si"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "~R~uaj skedarin si"
 # navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:618
+# navigator/widgets/editor/edit_window/edit_window.py:631
 "Drag to resize the preview" = "Tërhiqni për të ndryshuar gjerësinë e parapamjes"
-# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+# navigator/widgets/editor/edit_window/edit_window.py:631, navigator/widgets/manager/manager/sides.py:280
 "Double-click to split them evenly" = "Klikim i dyfishtë për t'i ndarë barabar"
 # navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "Redakto - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:779, navigator/widgets/manager/manager/encoding.py:552, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "Skedari {name}\nekziston tashmë.\nTa mbishkruaj?"
-# navigator/widgets/editor/edit_window/edit_window.py:1121
+# navigator/widgets/editor/edit_window/edit_window.py:1141
 "Print {n} line?" = ["Të shtypet {n} rresht?", "Të shtypen {n} rreshta?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1129
+# navigator/widgets/editor/edit_window/edit_window.py:1149
 "Cannot print: {error}" = "Nuk mund të shtypet: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:395
+# navigator/widgets/editor/edit_window/edit_window.py:399
 "Confirm file save" = "Konfirmo ruajtjen"
-# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "Teksti i kërkuar nuk u gjet"
-# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1062, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Informacion"
-# navigator/widgets/editor/edit_window/edit_window.py:1042
+# navigator/widgets/editor/edit_window/edit_window.py:1062
 "{n} replace made" = ["U bë {n} zëvendësim", "U bënë {n} zëvendësime"]
-# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1206, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "{path} nuk hapet: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:793
+# navigator/widgets/editor/edit_window/edit_window.py:806
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "Skedari {name}\nështë vetëm për lexim.\nTa ndryshoj gjithsesi?"
-# navigator/widgets/editor/edit_window/edit_window.py:1313
+# navigator/widgets/editor/edit_window/edit_window.py:1333
 "File {name} was modified. Save?" = "Skedari {name} u ndryshua. Ta ruaj?"
-# navigator/widgets/editor/edit_window/edit_window.py:396
+# navigator/widgets/editor/edit_window/edit_window.py:400
 "Save file {name}?" = "Të ruhet skedari {name}?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Ky veprim kërkon blloqe vertikale"
@@ -4335,15 +4365,15 @@ flag = "AL"
 "Sa~v~e" = "~R~uaj"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "Disa ndryshime nuk u bënë: skedarë për t'u krijuar, riemërtuar ose fshirë"
-# navigator/widgets/editor/file_editor/refactoring.py:161
+# navigator/widgets/editor/file_editor/refactoring.py:165
 "Formatting changed nothing" = "Formatimi nuk ndryshoi asgjë"
-# navigator/widgets/editor/file_editor/refactoring.py:200, navigator/widgets/editor/file_editor/refactoring.py:195
+# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
 "This cannot be renamed" = "Ky nuk mund të riemërtohet"
-# navigator/widgets/editor/file_editor/refactoring.py:202, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
+# navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "Emri i ~r~i"
-# navigator/widgets/editor/file_editor/refactoring.py:212
+# navigator/widgets/editor/file_editor/refactoring.py:216
 "Nothing was renamed" = "Asgjë nuk u riemërtua"
-# navigator/widgets/editor/file_editor/refactoring.py:248
+# navigator/widgets/editor/file_editor/refactoring.py:252
 "The language server offers nothing to do here" = "Serveri i gjuhës nuk ofron asgjë për të bërë këtu"
 # navigator/widgets/editor/file_editor/symbols.py:113
 "This text is not open on a language server" = "Ky tekst nuk është i hapur në një server të gjuhës"
@@ -4393,63 +4423,63 @@ flag = "AL"
 "~S~ave with encoding" = "Ruaj ~m~e kodim"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "Po shkruhet skedari"
-# navigator/widgets/editor/option_items.py:133
+# navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:128
+# navigator/widgets/editor/option_items.py:129
 "Img" = "Img"
-# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:132
+# navigator/widgets/editor/option_items.py:133
 "RST" = "RST"
-# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+# navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "Tekst"
-# navigator/widgets/editor/option_items.py:101
-"Insert or overwrite" = "Fut ose mbishkruaj"
-# navigator/widgets/editor/option_items.py:103
-"Indent new lines automatically" = "Dhëmbëzo vetë rreshtat e rinj"
-# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
-"Wrap" = "Mbështj"
-# navigator/widgets/editor/option_items.py:108
-"Wrap lines at the right margin" = "Mbështill rreshtat te kufiri i djathtë"
-# navigator/widgets/editor/option_items.py:109
-"Brk" = "Kllp"
-# navigator/widgets/editor/option_items.py:109
-"Close brackets automatically" = "Mbyll vetë kllapat"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Hi" = "Ngjyr"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Highlight the syntax" = "Ngjyros sintaksën"
-# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
-"Show hidden characters" = "Shfaq shenjat e fshehura"
-# navigator/widgets/editor/option_items.py:150, navigator/settings.py
-"Wrap long lines" = "Mbështill rreshtat e gjatë"
-# navigator/widgets/editor/option_items.py:100
-"Ovr" = "Mbish"
-# navigator/widgets/editor/option_items.py:100
-"Ins" = "Fut"
 # navigator/widgets/editor/option_items.py:102
+"Insert or overwrite" = "Fut ose mbishkruaj"
+# navigator/widgets/editor/option_items.py:104
+"Indent new lines automatically" = "Dhëmbëzo vetë rreshtat e rinj"
+# navigator/widgets/editor/option_items.py:109, navigator/widgets/editor/option_items.py:154
+"Wrap" = "Mbështj"
+# navigator/widgets/editor/option_items.py:109
+"Wrap lines at the right margin" = "Mbështill rreshtat te kufiri i djathtë"
+# navigator/widgets/editor/option_items.py:110
+"Brk" = "Kllp"
+# navigator/widgets/editor/option_items.py:110
+"Close brackets automatically" = "Mbyll vetë kllapat"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Hi" = "Ngjyr"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Highlight the syntax" = "Ngjyros sintaksën"
+# navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156
+"Show hidden characters" = "Shfaq shenjat e fshehura"
+# navigator/widgets/editor/option_items.py:154, navigator/settings.py
+"Wrap long lines" = "Mbështill rreshtat e gjatë"
+# navigator/widgets/editor/option_items.py:101
+"Ovr" = "Mbish"
+# navigator/widgets/editor/option_items.py:101
+"Ins" = "Fut"
+# navigator/widgets/editor/option_items.py:103
 "Line or column blocks" = "Blloqe rreshtash ose kolonash"
-# navigator/widgets/editor/option_items.py:107
+# navigator/widgets/editor/option_items.py:108
 "Tab types tab characters" = "Tab shkruan tabulime"
-# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+# navigator/widgets/editor/option_items.py:119, navigator/widgets/editor/option_items.py:159
 "File type for highlighting" = "Lloji i skedarit për ngjyrosje"
-# navigator/widgets/editor/option_items.py:149
-"View as text, hex or dump" = "Shiko si tekst, hex ose dump"
 # navigator/widgets/editor/option_items.py:153
+"View as text, hex or dump" = "Shiko si tekst, hex ose dump"
+# navigator/widgets/editor/option_items.py:157
 "Character encoding" = "Kodimi i shenjave"
-# navigator/widgets/editor/option_items.py:159
+# navigator/widgets/editor/option_items.py:163
 "Show the markup rendered" = "Shfaq shënimin të përpunuar"
-# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:115
+# navigator/widgets/editor/option_items.py:116
 "Split" = "Ndarë"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Hex" = "Hex"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Dump" = "Dump"
-# navigator/widgets/editor/preview_view/preview_view.py:138
+# navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Shumë i madh për t'u përpunuar"
 # navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "Projekti - {name}"
@@ -4611,7 +4641,7 @@ flag = "AL"
 "Speed {n:,} file/s" = ["Shpejtësia {n:,} skedar/s", "Shpejtësia {n:,} skedarë/s"]
 # navigator/widgets/file_ops/delete_progress/delete_progress.py:40
 "{done:,} of {total:,} ({percent}%)" = "{done:,} nga {total:,} ({percent}%)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:804
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Çelësat"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
 "Name at least one recipient." = "Emërtoni të paktën një marrës."
@@ -4753,11 +4783,11 @@ flag = "AL"
 "This is the first page" = "Kjo është faqja e parë"
 # navigator/widgets/help/help_window/help_window.py:139
 "No link is selected" = "Nuk është përzgjedhur asnjë lidhje"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~O~riginal size" = "Madhësia ~o~rigjinale"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "Pa~c~ked size" = "Madhësia e ~n~gjeshur"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~R~atio" = "~R~aporti"
 # navigator/widgets/manager/commands.py:29
 "View" = "Shiko"
@@ -4767,7 +4797,7 @@ flag = "AL"
 "Ren" = "Riemër"
 # navigator/widgets/manager/commands.py:91
 "SymLnk" = "SymLnk"
-# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:499
+# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:539
 "Attr" = "Atrib"
 # navigator/widgets/manager/commands.py:145
 "MkDir" = "MkDir"
@@ -4811,7 +4841,7 @@ flag = "AL"
 "Testing {name}" = "Po testohet {name}"
 # navigator/widgets/manager/manager/archives.py:250
 "No errors found in {name}" = "Nuk u gjetën gabime në {name}"
-# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:535, navigator/widgets/manager/manager/encoding.py:786 ...
+# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:565, navigator/widgets/manager/manager/encoding.py:848 ...
 "and {n} more" = ["dhe {n} tjetër", "dhe {n} të tjera"]
 # navigator/widgets/manager/manager/archives.py:255
 "{n} error found in {name}:" = ["U gjet {n} gabim në {name}:", "U gjetën {n} gabime në {name}:"]
@@ -4825,203 +4855,203 @@ flag = "AL"
 "Comparing files" = "Po krahasohen skedarët"
 # navigator/widgets/manager/manager/compare.py:91
 "Both panels show the same directory." = "Të dy panelet shfaqin të njëjtën dosje."
-# navigator/widgets/manager/manager/copying.py:261
+# navigator/widgets/manager/manager/copying.py:263
 "To {path}" = "Te {path}"
-# navigator/widgets/manager/manager/copying.py:66
+# navigator/widgets/manager/manager/copying.py:68
 "Print {n} file?" = ["Të shtypet {n} skedar?", "Të shtypen {n} skedarë?"]
-# navigator/widgets/manager/manager/copying.py:250
-"~C~opy here" = "~K~opjo këtu"
-# navigator/widgets/manager/manager/copying.py:251
-"~M~ove here" = "~Z~hvendos këtu"
 # navigator/widgets/manager/manager/copying.py:252
-"~S~ymlink here" = "Lidhje ~s~imbolike këtu"
+"~C~opy here" = "~K~opjo këtu"
 # navigator/widgets/manager/manager/copying.py:253
+"~M~ove here" = "~Z~hvendos këtu"
+# navigator/widgets/manager/manager/copying.py:254
+"~S~ymlink here" = "Lidhje ~s~imbolike këtu"
+# navigator/widgets/manager/manager/copying.py:255
 "~R~elative symlink here" = "Lidhje simbolike ~r~elative këtu"
-# navigator/widgets/manager/manager/copying.py:225
+# navigator/widgets/manager/manager/copying.py:227
 "Do you wish to move {n} file to the Trash?" = ["Doni ta çoni {n} skedar në kosh?", "Doni t'i çoni {n} skedarë në kosh?"]
-# navigator/widgets/manager/manager/copying.py:230
+# navigator/widgets/manager/manager/copying.py:232
 "Do you wish to delete {n} file?" = ["Doni të fshini {n} skedar?", "Doni të fshini {n} skedarë?"]
-# navigator/widgets/manager/manager/copying.py:64
+# navigator/widgets/manager/manager/copying.py:66
 "Print file {name}?" = "Të shtypet skedari {name}?"
-# navigator/widgets/manager/manager/copying.py:381
+# navigator/widgets/manager/manager/copying.py:404
 "Times, permissions or owner were not kept on {n} file: {path}: {reason}" = ["Kohët, lejet ose pronari nuk u ruajtën në {n} skedar: {path}: {reason}", "Kohët, lejet ose pronari nuk u ruajtën në {n} skedarë: {path}: {reason}"]
-# navigator/widgets/manager/manager/copying.py:223
+# navigator/widgets/manager/manager/copying.py:225
 "Do you wish to move {name} to the Trash?" = "Doni ta çoni {name} në kosh?"
-# navigator/widgets/manager/manager/copying.py:228
+# navigator/widgets/manager/manager/copying.py:230
 "Do you wish to delete {name}?" = "Doni të fshini {name}?"
-# navigator/widgets/manager/manager/copying.py:483, navigator/lib/appearance/palette.py
+# navigator/widgets/manager/manager/copying.py:514, navigator/lib/appearance/palette.py
 "Navigator" = "Navigator"
-# navigator/widgets/manager/manager/copying.py:584, navigator/widgets/manager/manager/copying.py:594
+# navigator/widgets/manager/manager/copying.py:622, navigator/widgets/manager/manager/copying.py:632
 "Finished" = "Përfundoi"
-# navigator/widgets/manager/manager/copying.py:594, navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:632, navigator/widgets/manager/manager/copying.py:624
 "Stopped" = "U ndal"
-# navigator/widgets/manager/manager/copying.py:516
+# navigator/widgets/manager/manager/copying.py:547
 "Waiting for an answer" = "Po pritet përgjigje"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:44
 "Failed" = "Dështoi"
-# navigator/widgets/manager/manager/copying.py:584
+# navigator/widgets/manager/manager/copying.py:622
 "Finished: {what}" = "Përfundoi: {what}"
-# navigator/widgets/manager/manager/copying.py:615, navigator/widgets/manager/manager/links.py:115
+# navigator/widgets/manager/manager/copying.py:653, navigator/widgets/manager/manager/links.py:124
 "Would you like to create directory {path}?" = "Doni të krijoni dosjen {path}?"
-# navigator/widgets/manager/manager/copying.py:621
+# navigator/widgets/manager/manager/copying.py:659
 "There is not enough room\non {drive} to copy\nfile {name}. Copy other files?" = "Nuk ka vend të mjaftueshëm\nnë {drive} për të kopjuar\nskedarin {name}. Të kopjohen skedarët e tjerë?"
-# navigator/widgets/manager/manager/copying.py:515
+# navigator/widgets/manager/manager/copying.py:546
 "Waiting for an answer: {what}" = "Po pritet përgjigje: {what}"
-# navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:624
 "Stopped: {what}" = "U ndal: {what}"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626
 "Failed: {what}" = "Dështoi: {what}"
-# navigator/widgets/manager/manager/copying.py:551
+# navigator/widgets/manager/manager/copying.py:582
 "Abort operation?" = "Të ndërpritet veprimi?"
-# navigator/widgets/manager/manager/copying.py:93
+# navigator/widgets/manager/manager/copying.py:95
 "Cannot print {name}: {reason}" = "{name} nuk mund të shtypet: {reason}"
-# navigator/widgets/manager/manager/encoding.py:388
+# navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Po llogariten shumat e kontrollit"
-# navigator/widgets/manager/manager/encoding.py:572
+# navigator/widgets/manager/manager/encoding.py:602
 "Encrypting" = "Po enkriptohet"
-# navigator/widgets/manager/manager/encoding.py:631
+# navigator/widgets/manager/manager/encoding.py:685
 "Decrypting" = "Po dekriptohet"
-# navigator/widgets/manager/manager/encoding.py:725
+# navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Po konvertohet"
-# navigator/widgets/manager/manager/encoding.py:830
+# navigator/widgets/manager/manager/encoding.py:892
 "{n} file already exists.\nOK to overwrite it?" = ["{n} skedar ekziston tashmë.\nTa mbishkruaj?", "{n} skedarë ekzistojnë tashmë.\nT'i mbishkruaj?"]
-# navigator/widgets/manager/manager/encoding.py:537
+# navigator/widgets/manager/manager/encoding.py:567
 "{n} file could not be read:" = ["{n} skedar nuk u lexua:", "{n} skedarë nuk u lexuan:"]
-# navigator/widgets/manager/manager/encoding.py:812
+# navigator/widgets/manager/manager/encoding.py:874
 "{n} file converted" = ["{n} skedar u konvertua", "{n} skedarë u konvertuan"]
-# navigator/widgets/manager/manager/encoding.py:813
+# navigator/widgets/manager/manager/encoding.py:875
 "{n} file already so" = ["{n} skedar ishte tashmë i tillë", "{n} skedarë ishin tashmë të tillë"]
-# navigator/widgets/manager/manager/encoding.py:825
+# navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Konverto tekstin"
-# navigator/widgets/manager/manager/encoding.py:848
+# navigator/widgets/manager/manager/encoding.py:910
 "wrong passphrase" = "frazë-kalim e gabuar"
-# navigator/widgets/manager/manager/encoding.py:850
+# navigator/widgets/manager/manager/encoding.py:912
 "no secret key for it" = "nuk ka çelës sekret për të"
-# navigator/widgets/manager/manager/encoding.py:60
+# navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "Po kodohet {name}"
-# navigator/widgets/manager/manager/encoding.py:113
+# navigator/widgets/manager/manager/encoding.py:119
 "Decoding {name}" = "Po dekodohet {name}"
-# navigator/widgets/manager/manager/encoding.py:764
+# navigator/widgets/manager/manager/encoding.py:826
 "Convert them as root?" = "T'i konvertoj si root?"
-# navigator/widgets/manager/manager/encoding.py:787
+# navigator/widgets/manager/manager/encoding.py:849
 "{n} file was refused permission:" = ["{n} skedarit iu refuzua leja:", "{n} skedarëve iu refuzua leja:"]
-# navigator/widgets/manager/manager/encoding.py:806
+# navigator/widgets/manager/manager/encoding.py:868
 "looks binary" = "duket binar"
-# navigator/widgets/manager/manager/encoding.py:807
+# navigator/widgets/manager/manager/encoding.py:869
 "not UTF-8, and no encoding was chosen to read it as" = "nuk është UTF-8, dhe nuk u zgjodh kodim për ta lexuar"
-# navigator/widgets/manager/manager/encoding.py:810
+# navigator/widgets/manager/manager/encoding.py:872
 "too large" = "shumë i madh"
-# navigator/widgets/manager/manager/encoding.py:816
+# navigator/widgets/manager/manager/encoding.py:878
 "{n} file left alone:" = ["{n} skedar u la i paprekur:", "{n} skedarë u lanë të paprekur:"]
-# navigator/widgets/manager/manager/encoding.py:817
+# navigator/widgets/manager/manager/encoding.py:879
 "{n} file could not be converted:" = ["{n} skedar nuk u konvertua:", "{n} skedarë nuk u konvertuan:"]
-# navigator/widgets/manager/manager/encoding.py:279
+# navigator/widgets/manager/manager/encoding.py:298
 "The input file is too small to UU-Encode." = "Skedari hyrës është shumë i vogël për kodim UU."
-# navigator/widgets/manager/manager/encoding.py:431
+# navigator/widgets/manager/manager/encoding.py:457
 "{n} checksum file already exists.\nOK to overwrite it?" = ["{n} skedar kontrolli ekziston tashmë.\nTa mbishkruaj?", "{n} skedarë kontrolli ekzistojnë tashmë.\nT'i mbishkruaj?"]
-# navigator/widgets/manager/manager/encoding.py:458
+# navigator/widgets/manager/manager/encoding.py:488
 "{n} checksum file could not be written:" = ["{n} skedar kontrolli nuk u shkrua:", "{n} skedarë kontrolli nuk u shkruan:"]
-# navigator/widgets/manager/manager/encoding.py:486
+# navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Po verifikohen shumat"
-# navigator/widgets/manager/manager/encoding.py:589
+# navigator/widgets/manager/manager/encoding.py:621
 "Encrypt them as root?" = "T'i enkriptoj si root?"
-# navigator/widgets/manager/manager/encoding.py:600
+# navigator/widgets/manager/manager/encoding.py:640
 "{n} file could not be encrypted:" = ["{n} skedar nuk u enkriptua:", "{n} skedarë nuk u enkriptuan:"]
-# navigator/widgets/manager/manager/encoding.py:660
+# navigator/widgets/manager/manager/encoding.py:716
 "Decrypt them as root?" = "T'i dekriptoj si root?"
-# navigator/widgets/manager/manager/encoding.py:664
+# navigator/widgets/manager/manager/encoding.py:720
 "The passphrase is wrong. Type it again:" = "Fraza-kalim është e gabuar. Shkruajeni sërish:"
-# navigator/widgets/manager/manager/encoding.py:666
+# navigator/widgets/manager/manager/encoding.py:722
 "{n} file needs a passphrase:" = ["{n} skedar kërkon frazë-kalim:", "{n} skedarë kërkojnë frazë-kalim:"]
-# navigator/widgets/manager/manager/encoding.py:693
+# navigator/widgets/manager/manager/encoding.py:750
 "{n} file could not be decrypted:" = ["{n} skedar nuk u dekriptua:", "{n} skedarë nuk u dekriptuan:"]
-# navigator/widgets/manager/manager/encoding.py:352
+# navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "Po ndahet {name}"
-# navigator/widgets/manager/manager/encoding.py:442
+# navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Të shkruhen skedarët e kontrollit si root?"
-# navigator/widgets/manager/manager/encoding.py:667
+# navigator/widgets/manager/manager/encoding.py:723
 "Passphrase" = "Fraza-kalim"
-# navigator/widgets/manager/manager/encoding.py:808
+# navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "kodimi nuk mund të shkruajë një shenjë në {place}"
-# navigator/widgets/manager/manager/encoding.py:337
+# navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "Po bashkohet {name}"
-# navigator/widgets/manager/manager/encoding.py:639, navigator/widgets/manager/manager/manager.py:527
+# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
 "No encrypted file is tagged or at the cursor" = "Nuk ka skedar të enkriptuar të shënuar ose te kursori"
-# navigator/widgets/manager/manager/erasing.py:113
-"OK to move {n} file to the Trash?" = ["Të çohet {n} skedar në kosh?", "Të çohen {n} skedarë në kosh?"]
 # navigator/widgets/manager/manager/erasing.py:115
+"OK to move {n} file to the Trash?" = ["Të çohet {n} skedar në kosh?", "Të çohen {n} skedarë në kosh?"]
+# navigator/widgets/manager/manager/erasing.py:117
 "OK to delete {n} file?" = ["Të fshihet {n} skedar?", "Të fshihen {n} skedarë?"]
-# navigator/widgets/manager/manager/helpers.py:97
+# navigator/widgets/manager/manager/helpers.py:115
 "Copy {n} file to {target}" = ["Kopjo {n} skedar në {target}", "Kopjo {n} skedarë në {target}"]
-# navigator/widgets/manager/manager/helpers.py:238
+# navigator/widgets/manager/manager/helpers.py:256
 "Only on the local disk" = "Vetëm në diskun lokal"
 # navigator/widgets/manager/manager/helpers.py:38
 "T~y~pe" = "~L~loji"
-# navigator/widgets/manager/manager/helpers.py:94
+# navigator/widgets/manager/manager/helpers.py:112
 "Erase {n} file" = ["Fshi {n} skedar", "Fshi {n} skedarë"]
-# navigator/widgets/manager/manager/helpers.py:96
+# navigator/widgets/manager/manager/helpers.py:114
 "Move {n} file to {target}" = ["Zhvendos {n} skedar në {target}", "Zhvendos {n} skedarë në {target}"]
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
 "Simple" = "E thjeshtë"
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29
 "Detailed" = "E detajuar"
-# navigator/widgets/manager/manager/helpers.py:237
+# navigator/widgets/manager/manager/helpers.py:255
 "Not as root: the command runs as you" = "Jo si root: komanda ekzekutohet si ju"
-# navigator/widgets/manager/manager/helpers.py:274
+# navigator/widgets/manager/manager/helpers.py:292
 "~L~ink" = "~L~idhja"
-# navigator/widgets/manager/manager/helpers.py:320
+# navigator/widgets/manager/manager/helpers.py:347
 "Needs the desktop's gio or KDE's kioclient command" = "Kërkon komandën gio të desktopit ose kioclient të KDE"
-# navigator/widgets/manager/manager/helpers.py:138
+# navigator/widgets/manager/manager/helpers.py:156
 "Hidden files are not shown" = "Skedarët e fshehur nuk shfaqen"
-# navigator/widgets/manager/manager/helpers.py:140
+# navigator/widgets/manager/manager/helpers.py:158
 "The directories below are shown the same way" = "Dosjet më poshtë shfaqen njësoj"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~R~emove this folder" = "~H~iq këtë dosje"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~A~dd this folder" = "~S~hto këtë dosje"
-# navigator/widgets/manager/manager/helpers.py:91
+# navigator/widgets/manager/manager/helpers.py:109
 "Copy {name} to {target}" = "Kopjo {name} në {target}"
-# navigator/widgets/manager/manager/helpers.py:117
+# navigator/widgets/manager/manager/helpers.py:135
 "Erasing the file" = "Po fshihet skedari"
-# navigator/widgets/manager/manager/helpers.py:118
+# navigator/widgets/manager/manager/helpers.py:136
 "Erasing the directory" = "Po fshihet dosja"
-# navigator/widgets/manager/manager/helpers.py:119
+# navigator/widgets/manager/manager/helpers.py:137
 "Moving to the Trash" = "Po çohet në kosh"
-# navigator/widgets/manager/manager/helpers.py:120
+# navigator/widgets/manager/manager/helpers.py:138
 "Changing attributes of" = "Po ndryshohen atributet e"
-# navigator/widgets/manager/manager/helpers.py:134
+# navigator/widgets/manager/manager/helpers.py:152
 "View mode: {mode}" = "Mënyra e pamjes: {mode}"
-# navigator/widgets/manager/manager/helpers.py:186
+# navigator/widgets/manager/manager/helpers.py:204
 "Mounted now, not a bookmark" = "I montuar tani, jo faqerojtës"
-# navigator/widgets/manager/manager/helpers.py:188
+# navigator/widgets/manager/manager/helpers.py:206
 "Not there now" = "Nuk është aty tani"
-# navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/manager/manager/helpers.py:308
 "Not connected" = "Pa lidhje"
-# navigator/widgets/manager/manager/helpers.py:88
+# navigator/widgets/manager/manager/helpers.py:106
 "Erase {name}" = "Fshi {name}"
-# navigator/widgets/manager/manager/helpers.py:90
+# navigator/widgets/manager/manager/helpers.py:108
 "Move {name} to {target}" = "Zhvendos {name} në {target}"
-# navigator/widgets/manager/manager/helpers.py:131
+# navigator/widgets/manager/manager/helpers.py:149
 "Sorted by {mode}, reversed" = "Renditur sipas {mode}, së prapthi"
-# navigator/widgets/manager/manager/helpers.py:132
+# navigator/widgets/manager/manager/helpers.py:150
 "Sorted by {mode}" = "Renditur sipas {mode}"
-# navigator/widgets/manager/manager/helpers.py:136, navigator/widgets/manager/panel/modes.py:222
+# navigator/widgets/manager/manager/helpers.py:154, navigator/widgets/manager/panel/modes.py:223
 "Only files matching {mask} are shown" = "Shfaqen vetëm skedarët që përputhen me {mask}"
-# navigator/widgets/manager/manager/helpers.py:325
+# navigator/widgets/manager/manager/helpers.py:352
 "~E~dit links..." = "~R~edakto lidhjet..."
-# navigator/widgets/manager/manager/helpers.py:311
+# navigator/widgets/manager/manager/helpers.py:329, navigator/widgets/manager/manager/helpers.py:338
 "Install {extra}" = "Instaloni {extra}"
-# navigator/widgets/manager/manager/links.py:190
+# navigator/widgets/manager/manager/links.py:201
 "Find hard links" = "Gjej lidhjet e forta"
-# navigator/widgets/manager/manager/links.py:321
+# navigator/widgets/manager/manager/links.py:332
 "{n} link was left as it was:" = ["{n} lidhje mbeti siç ishte:", "{n} lidhje mbetën siç ishin:"]
-# navigator/widgets/manager/manager/links.py:203, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
+# navigator/widgets/manager/manager/links.py:214, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
 "Cancel search?" = "Të anulohet kërkimi?"
-# navigator/widgets/manager/manager/links.py:216, navigator/widgets/manager/manager/links.py:222
+# navigator/widgets/manager/manager/links.py:227, navigator/widgets/manager/manager/links.py:233
 "Links: {name}" = "Lidhjet: {name}"
-# navigator/widgets/manager/manager/links.py:221
+# navigator/widgets/manager/manager/links.py:232
 "{found} of {count} names found" = "U gjetën {found} nga {count} emra"
-# navigator/widgets/manager/manager/links.py:307
+# navigator/widgets/manager/manager/links.py:318
 "a link on the way would lead elsewhere" = "një lidhje gjatë rrugës do të çonte gjetkë"
 # navigator/widgets/manager/manager/listings.py:113
 "Panelize" = "Në panel"
@@ -5055,7 +5085,7 @@ flag = "AL"
 "Only in a file panel, not beside it" = "Vetëm në një panel skedarësh, jo pranë tij"
 # navigator/widgets/manager/manager/manager.py:484
 "No files are tagged, and the cursor is on none" = "Nuk ka skedarë të shënuar dhe kursori nuk është mbi asnjë"
-# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:398
+# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:416
 "The command line holds text: the key edits it" = "Rreshti i komandave ka tekst: tasti e redakton atë"
 # navigator/widgets/manager/manager/manager.py:486
 "This drive cannot be written to" = "Në këtë disk nuk mund të shkruhet"
@@ -5081,7 +5111,7 @@ flag = "AL"
 "fzf is not installed, or the shell is not bash or zsh" = "fzf nuk është i instaluar, ose guaska nuk është bash ose zsh"
 # navigator/widgets/manager/manager/manager.py:513, navigator/widgets/manager/manager/manager.py:713, navigator/widgets/manager/manager/manager.py:740
 "The cursor is not on a file" = "Kursori nuk është mbi skedar"
-# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:381
+# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:399
 "Neither GIO nor KIO is installed" = "As GIO as KIO nuk janë të instaluar"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Nuk ka desktop grafik ku ta hapë"
@@ -5117,7 +5147,7 @@ flag = "AL"
 "The file clipboard is empty" = "Kujtesa e skedarëve është bosh"
 # navigator/widgets/manager/manager/manager.py:669
 "File Manager Setup's Del erases is off" = "DEL fshin është joaktiv në cilësimet e menaxherit"
-# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:339
+# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:349
 "The cursor is on no file" = "Kursori nuk është mbi asnjë skedar"
 # navigator/widgets/manager/manager/manager.py:688
 "Not inside an archive" = "Jo brenda një arkivi"
@@ -5139,15 +5169,15 @@ flag = "AL"
 "Remembered directories" = "Dosjet e mbajtura mend"
 # navigator/widgets/manager/manager/navigation.py:220
 "~C~lose tree" = "~M~byll pemën"
-# navigator/widgets/manager/manager/navigation.py:354
+# navigator/widgets/manager/manager/navigation.py:362
 "Bookmarks" = "Faqerojtësit"
 # navigator/widgets/manager/manager/navigation.py:131
 "Store this directory\nas bookmark {slot}?" = "Të ruhet kjo dosje\nsi faqerojtësi {slot}?"
-# navigator/widgets/manager/manager/navigation.py:339
+# navigator/widgets/manager/manager/navigation.py:340
 "A place inside an archive cannot be bookmarked" = "Një vend brenda arkivit nuk mund të shënohet"
 # navigator/widgets/manager/manager/navigation.py:178
 "and below" = "dhe më poshtë"
-# navigator/widgets/manager/manager/navigation.py:357
+# navigator/widgets/manager/manager/navigation.py:365
 "Label" = "Etiketa"
 # navigator/widgets/manager/manager/navigation.py:186
 "Forget" = "Harro"
@@ -5157,41 +5187,41 @@ flag = "AL"
 "No directory has settings of its own" = "Asnjë dosje nuk ka cilësimet e veta"
 # navigator/widgets/manager/manager/navigation.py:77
 "Directory {place} is not there" = "Dosja {place} nuk është aty"
-# navigator/widgets/manager/manager/opening.py:448
+# navigator/widgets/manager/manager/opening.py:469
 "~I~nternal editor" = "Redaktuesi i ~b~rendshëm"
-# navigator/widgets/manager/manager/opening.py:543, navigator/widgets/manager/manager/opening.py:592
+# navigator/widgets/manager/manager/opening.py:564, navigator/widgets/manager/manager/opening.py:613
 "No such directory" = "Nuk ka dosje të tillë"
-# navigator/widgets/manager/manager/opening.py:606
+# navigator/widgets/manager/manager/opening.py:627
 "$EDITOR edits a file on another drive only once it is there" = "$EDITOR redakton një skedar nga një disk tjetër vetëm pasi të jetë këtu"
-# navigator/widgets/manager/manager/opening.py:450
+# navigator/widgets/manager/manager/opening.py:471
 "Choose editor" = "Zgjidhni redaktuesin"
-# navigator/widgets/manager/manager/opening.py:74
+# navigator/widgets/manager/manager/opening.py:76
 "Reading file attributes" = "Po lexohen atributet e skedarit"
-# navigator/widgets/manager/manager/opening.py:349, navigator/widgets/manager/manager/opening.py:279, navigator/widgets/manager/manager/opening.py:297 ...
+# navigator/widgets/manager/manager/opening.py:370, navigator/widgets/manager/manager/opening.py:300, navigator/widgets/manager/manager/opening.py:318 ...
 "Cannot view file" = "Skedari nuk mund të shihet"
-# navigator/widgets/manager/manager/opening.py:298, navigator/widgets/manager/manager/opening.py:273, navigator/widgets/manager/manager/opening.py:312
+# navigator/widgets/manager/manager/opening.py:319, navigator/widgets/manager/manager/opening.py:294, navigator/widgets/manager/manager/opening.py:333
 "{name}: not a dBase or SQLite file" = "{name}: nuk është skedar dBase ose SQLite"
 # navigator/widgets/manager/manager/panel_options.py:97
 "Branch: {path}" = "Dega: {path}"
-# navigator/widgets/manager/manager/renaming.py:248
+# navigator/widgets/manager/manager/renaming.py:269, navigator/widgets/manager/manager/renaming.py:240, navigator/widgets/manager/manager/renaming.py:104
 "Rename" = "Riemërto"
-# navigator/widgets/manager/manager/renaming.py:100
+# navigator/widgets/manager/manager/renaming.py:112
 "a name cannot hold a /" = "një emër nuk mund të ketë /"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "Tërhiqni për të ndryshuar madhësinë e paneleve"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "Menaxheri i skedarëve {left},{right}"
-# navigator/widgets/manager/manager/undo_trash.py:300
+# navigator/widgets/manager/manager/undo_trash.py:348
 "Do you wish to empty the Trash?\n{n} item will be erased for good." = ["Doni ta zbrazni koshin?\n{n} element do të fshihet përgjithmonë.", "Doni ta zbrazni koshin?\n{n} elemente do të fshihen përgjithmonë."]
-# navigator/widgets/manager/manager/undo_trash.py:133
+# navigator/widgets/manager/manager/undo_trash.py:161
 "{n} entry changed since the copy, kept:" = ["{n} hyrje ndryshoi pas kopjimit, u mbajt:", "{n} hyrje ndryshuan pas kopjimit, u mbajtën:"]
-# navigator/widgets/manager/manager/undo_trash.py:217
+# navigator/widgets/manager/manager/undo_trash.py:250
 "{name} is not empty any more" = "{name} nuk është më bosh"
-# navigator/widgets/manager/manager/undo_trash.py:219
+# navigator/widgets/manager/manager/undo_trash.py:252
 "Cannot remove directory {name}: {error}" = "Dosja {name} nuk mund të hiqet: {error}"
-# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:651
+# navigator/widgets/manager/manager/undo_trash.py:346, navigator/widgets/manager/manager/undo_trash.py:350, navigator/widgets/shell/commands.py:651
 "Empty Trash" = "Zbraz koshin"
-# navigator/widgets/manager/manager/undo_trash.py:298
+# navigator/widgets/manager/manager/undo_trash.py:346
 "The Trash is empty" = "Koshi është bosh"
 # navigator/widgets/manager/panel/drag.py:80
 "{n} selected file" = ["{n} skedar i përzgjedhur", "{n} skedarë të përzgjedhur"]
@@ -5201,7 +5231,7 @@ flag = "AL"
 "No files selected" = "Nuk ka skedarë të përzgjedhur"
 # navigator/widgets/manager/panel/info_lines.py:59
 "~{n:,}({packed:,})~ byte" = ["~{n:,}({packed:,})~ bajt", "~{n:,}({packed:,})~ bajte"]
-# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1173
+# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1211
 "~{n:,}~ free byte on ~{mount}" = ["~{n:,}~ bajt i lirë në ~{mount}", "~{n:,}~ bajte të lira në ~{mount}"]
 # navigator/widgets/manager/panel/info_lines.py:137
 "~Packed:~ {packed} ~Ratio:~ {ratio}" = "~Ngjeshur:~ {packed} ~Raporti:~ {ratio}"
@@ -5211,37 +5241,37 @@ flag = "AL"
 "an unknown place" = "një vend i panjohur"
 # navigator/widgets/manager/panel/info_lines.py:157, navigator/widgets/manager/panel/info_lines.py:226
 "From {path}, deleted {when}" = "Nga {path}, fshirë {when}"
-# navigator/widgets/manager/panel/modes.py:213
+# navigator/widgets/manager/panel/modes.py:214
 "A read-only file system: nothing here can be changed" = "Sistem skedarësh vetëm për lexim: këtu nuk mund të ndryshohet asgjë"
-# navigator/widgets/manager/panel/modes.py:284
-"The file's name" = "Emri i skedarit"
-# navigator/widgets/manager/panel/modes.py:285
-"The file's size" = "Madhësia e skedarit"
-# navigator/widgets/manager/panel/modes.py:286
-"The size packed in the archive" = "Madhësia e ngjeshur në arkiv"
-# navigator/widgets/manager/panel/modes.py:287
-"The packed size as a percentage of the original" = "Madhësia e ngjeshur si përqindje e origjinalit"
 # navigator/widgets/manager/panel/modes.py:288
-"Permissions: the owner's, the group's and others'" = "Lejet: të pronarit, të grupit dhe të të tjerëve"
+"The file's name" = "Emri i skedarit"
 # navigator/widgets/manager/panel/modes.py:289
-"How many names the file has: its hard links" = "Sa emra ka skedari: lidhjet e tij të forta"
+"The file's size" = "Madhësia e skedarit"
 # navigator/widgets/manager/panel/modes.py:290
-"The owner and group" = "Pronari dhe grupi"
+"The size packed in the archive" = "Madhësia e ngjeshur në arkiv"
 # navigator/widgets/manager/panel/modes.py:291
+"The packed size as a percentage of the original" = "Madhësia e ngjeshur si përqindje e origjinalit"
+# navigator/widgets/manager/panel/modes.py:292
+"Permissions: the owner's, the group's and others'" = "Lejet: të pronarit, të grupit dhe të të tjerëve"
+# navigator/widgets/manager/panel/modes.py:293
+"How many names the file has: its hard links" = "Sa emra ka skedari: lidhjet e tij të forta"
+# navigator/widgets/manager/panel/modes.py:294
+"The owner and group" = "Pronari dhe grupi"
+# navigator/widgets/manager/panel/modes.py:295
 "When the file was last modified" = "Kur u ndryshua skedari për herë të fundit"
-# navigator/widgets/manager/panel/modes.py:216
+# navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "Kjo dosje mban renditjen, pamjen dhe maskën e vet"
-# navigator/widgets/manager/panel/modes.py:233
+# navigator/widgets/manager/panel/modes.py:234
 "{n} commit ahead of its upstream" = ["{n} commit përpara upstream-it", "{n} commit-e përpara upstream-it"]
-# navigator/widgets/manager/panel/modes.py:235
+# navigator/widgets/manager/panel/modes.py:236
 "{n} commit behind its upstream" = ["{n} commit pas upstream-it", "{n} commit-e pas upstream-it"]
-# navigator/widgets/manager/panel/modes.py:174
+# navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "Një klikim rendit sipas {order}"
-# navigator/widgets/manager/panel/modes.py:218
+# navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "Shfaqur me cilësimet e mbajtura mend për {path} dhe më poshtë"
-# navigator/widgets/manager/panel/modes.py:229
+# navigator/widgets/manager/panel/modes.py:230
 "Git work tree, HEAD detached at {commit}" = "Pemë pune Git, HEAD i shkëputur në {commit}"
-# navigator/widgets/manager/panel/modes.py:231
+# navigator/widgets/manager/panel/modes.py:232
 "Git work tree, on {branch}" = "Pemë pune Git, në {branch}"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "Ngjit nga ~k~ujtesa"
@@ -5289,21 +5319,21 @@ flag = "AL"
 "View mode: simple, detailed or list" = "Mënyra e pamjes: e thjeshtë, e detajuar ose listë"
 # navigator/widgets/manager/panel/option_items.py:57
 "Sort order" = "Renditja"
-# navigator/widgets/manager/panel/painting.py:192
+# navigator/widgets/manager/panel/painting.py:215
 "R/O" = "R/O"
-# navigator/widgets/manager/panel/painting.py:466
+# navigator/widgets/manager/panel/painting.py:503
 "Reading directory..." = "Po lexohet dosja..."
-# navigator/widgets/manager/panel/painting.py:497, navigator/lib/drives/base.py
+# navigator/widgets/manager/panel/painting.py:537, navigator/lib/drives/base.py
 "Packed" = "Ngjesh."
-# navigator/widgets/manager/panel/painting.py:498
+# navigator/widgets/manager/panel/painting.py:538
 "%" = "%"
-# navigator/widgets/manager/panel/panel.py:1154
+# navigator/widgets/manager/panel/panel.py:1192
 "Clipboard: ~{n}~ file to move" = ["Kujtesa: ~{n}~ skedar për zhvendosje", "Kujtesa: ~{n}~ skedarë për zhvendosje"]
-# navigator/widgets/manager/panel/panel.py:1156
+# navigator/widgets/manager/panel/panel.py:1194
 "Clipboard: ~{n}~ file to copy" = ["Kujtesa: ~{n}~ skedar për kopjim", "Kujtesa: ~{n}~ skedarë për kopjim"]
-# navigator/widgets/manager/panel/panel.py:1164
+# navigator/widgets/manager/panel/panel.py:1202
 "Total: ~{n:,}~ file with {total}" = ["Gjithsej: ~{n:,}~ skedar me {total}", "Gjithsej: ~{n:,}~ skedarë me {total}"]
-# navigator/widgets/manager/panel/panel.py:1175
+# navigator/widgets/manager/panel/panel.py:1213
 "~{size}~ free on ~{mount}" = "~{size}~ të lira në ~{mount}"
 # navigator/widgets/manager/panel/quick_search.py:106
 "Search:" = "Kërko:"
@@ -5441,6 +5471,38 @@ flag = "AL"
 "Cannot make {path}: {error}" = "{path} nuk mund të krijohet: {error}"
 # navigator/widgets/setup/key_bindings_dialog/key_bindings_dialog.py:160
 "{key} is the global key for {command}, which is\nlooked at first. Bind it here anyway?" = "{key} është tasti global i {command}, që\nshikohet i pari. Ta lidh këtu gjithsesi?"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:59, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:75
+"No plugins" = "Nuk ka shtojca"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:76
+"No release of it is for this Navigator, Python or machine." = "Nuk ka version të saj për këtë Navigator, Python ose makinë."
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:52
+"(installed: {version})" = "(e instaluar: {version})"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:34
+"Removed after a restart" = "Hiqet pas rinisjes"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:36
+"Off after a restart" = "Joaktive pas rinisjes"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:38
+"On after a restart" = "Aktive pas rinisjes"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:46
+"Not for this Navigator" = "Jo për këtë Navigator"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:169
+"{source} comes from no plugin index, and a plugin runs with your rights. Install it?" = "{source} nuk vjen nga asnjë katalog shtojcash, dhe një shtojcë ekzekutohet me të drejtat tuaja. Të instalohet?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:77
+"Changes take effect when Navigator restarts." = "Ndryshimet hyjnë në fuqi kur Navigator riniset."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:40
+"{version} after a restart" = "{version} pas rinisjes"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:183
+"Reading the plugin index" = "Po lexohet katalogu i shtojcave"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:162, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:170
+"Install plugin" = "Instalo shtojcë"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:163
+"~W~heel, zip or https:// address" = "~W~heel, zip ose adresë https://"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:198
+"Installing {name}" = "Po instalohet {name}"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:149
+"Also remove its settings, tables and files?" = "Të hiqen edhe cilësimet, tabelat dhe skedarët e saj?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:145
+"Remove {name}?" = "Të hiqet {name}?"
 # navigator/widgets/setup/savers_page/savers_page.py:33
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Mbrojtësit që alternohen kur ekrani pushon; Hiq nxjerr atë te kursori"
 # navigator/widgets/setup/savers_page/savers_page.py:34
@@ -5497,7 +5559,7 @@ flag = "AL"
 "Open project" = "Hap projektin"
 # navigator/widgets/shell/commands.py:168
 "Open recent project" = "Hap projektin e fundit"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:477, navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
 "Projects" = "Projektet"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Monto"
@@ -5549,65 +5611,65 @@ flag = "AL"
 "Screen Rest" = "Pushimi i ekranit"
 # navigator/widgets/shell/commands.py:784
 "System Setup" = "Cilësimet e sistemit"
-# navigator/widgets/shell/commands.py:825
+# navigator/widgets/shell/commands.py:833
 "File Manager Setup" = "Cilësimet e menaxherit të skedarëve"
-# navigator/widgets/shell/commands.py:831
+# navigator/widgets/shell/commands.py:839
 "Information Panel" = "Paneli i informacionit"
-# navigator/widgets/shell/commands.py:837
+# navigator/widgets/shell/commands.py:845
 "Column Defaults" = "Parazgjedhjet e kolonave"
-# navigator/widgets/shell/commands.py:843
+# navigator/widgets/shell/commands.py:851
 "Highlight Groups" = "Grupet e theksimit"
-# navigator/widgets/shell/commands.py:849
+# navigator/widgets/shell/commands.py:857
 "Quick Run File" = "Skedari i ekzekutimit të shpejtë"
-# navigator/widgets/shell/commands.py:855
+# navigator/widgets/shell/commands.py:863
 "Extension File" = "Skedari i prapashtesave"
-# navigator/widgets/shell/commands.py:861
-"Highlight File" = "Skedari i theksimit"
 # navigator/widgets/shell/commands.py:869
-"Language Servers File" = "Skedari i serverëve të gjuhës"
+"Highlight File" = "Skedari i theksimit"
 # navigator/widgets/shell/commands.py:877
+"Language Servers File" = "Skedari i serverëve të gjuhës"
+# navigator/widgets/shell/commands.py:885
 "Macro File" = "Skedari i makrove"
-# navigator/widgets/shell/commands.py:883
+# navigator/widgets/shell/commands.py:891
 "Viewers" = "Shikuesit"
-# navigator/widgets/shell/commands.py:889
+# navigator/widgets/shell/commands.py:897
 "Editors" = "Redaktuesit"
-# navigator/widgets/shell/commands.py:907
+# navigator/widgets/shell/commands.py:915
 "Panel Defaults" = "Parazgjedhjet e panelit"
-# navigator/widgets/shell/commands.py:917
+# navigator/widgets/shell/commands.py:925
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:929
-"Term" = "Term"
 # navigator/widgets/shell/commands.py:937
+"Term" = "Term"
+# navigator/widgets/shell/commands.py:945
 "Docker shell" = "Docker shell"
-# navigator/widgets/shell/commands.py:944
-"Podman shell" = "Podman shell"
 # navigator/widgets/shell/commands.py:952
+"Podman shell" = "Podman shell"
+# navigator/widgets/shell/commands.py:960
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:961
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:968
-"Podman" = "Podman"
-# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
-"Android" = "Android"
 # navigator/widgets/shell/commands.py:987
+"Docker" = "Docker"
+# navigator/widgets/shell/commands.py:994
+"Podman" = "Podman"
+# navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
+"Android" = "Android"
+# navigator/widgets/shell/commands.py:1013
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:996
+# navigator/widgets/shell/commands.py:1022
 "Discon" = "Shkëp"
-# navigator/widgets/shell/commands.py:1005
+# navigator/widgets/shell/commands.py:1031
 "Unroot" = "Unroot"
-# navigator/widgets/shell/commands.py:1014
+# navigator/widgets/shell/commands.py:1040
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1029
+# navigator/widgets/shell/commands.py:1055
 "Comms" = "Komun"
-# navigator/widgets/shell/commands.py:1037
+# navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1046
+# navigator/widgets/shell/commands.py:1072
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1058
+# navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1066
+# navigator/widgets/shell/commands.py:1092
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1077
+# navigator/widgets/shell/commands.py:1103
 "Backgr" = "Sfond"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Guaskë root: komandat ekzekutohen si root derisa të mbyllet aksesi root"
@@ -5695,7 +5757,7 @@ flag = "AL"
 "It closes after {n} idle minute" = ["Mbyllet pas {n} minute pasiviteti", "Mbyllet pas {n} minutash pasiviteti"]
 # navigator/widgets/shell/root_mark.py:60
 "Click, or {menu}, to close it now" = "Klikoni, ose {menu}, për ta mbyllur tani"
-# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:544
+# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "Mbyll aksesin ~r~oot"
 # navigator/widgets/shell/service_list/service_list.py:46
 "Unit" = "Njësia"
@@ -5775,111 +5837,109 @@ flag = "AL"
 "Not a palette:\n{error}" = "Nuk është paletë:\n{error}"
 # navigator/widgets/shell/shell/console_keys.py:75
 "Use arrows to move area\nUse Shift-Arrows to change area size\n\nAfter selecting press Enter to place\narea image into the clipboard" = "Përdorni shigjetat për të lëvizur zonën\nPërdorni Shift+shigjetat për madhësinë\n\nPas përzgjedhjes shtypni Enter për të vendosur\nimazhin e zonës në kujtesë"
-# navigator/widgets/shell/shell/links.py:471, navigator/widgets/shell/shell/links.py:464
+# navigator/widgets/shell/shell/links.py:485, navigator/widgets/shell/shell/links.py:478
 "Disconnect" = "Shkëputu"
-# navigator/widgets/shell/shell/links.py:545
+# navigator/widgets/shell/shell/links.py:559
 "End root access now; the console goes back to your own shell" = "Mbaro tani aksesin root; konsola kthehet te guaska juaj"
-# navigator/widgets/shell/shell/links.py:227, navigator/widgets/shell/shell/links.py:509
-"{protocol} link" = "Lidhje {protocol}"
-# navigator/widgets/shell/shell/links.py:462
+# navigator/widgets/shell/shell/links.py:476
 "Close the {protocol} connection to {host}?" = "Të mbyllet lidhja {protocol} me {host}?"
-# navigator/widgets/shell/shell/links.py:504
+# navigator/widgets/shell/shell/links.py:518
 "Remote drive {name} is not accessible: {reason}" = "Disku i largët {name} nuk është i arritshëm: {reason}"
-# navigator/widgets/shell/shell/links.py:260
+# navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Fjalëkalimi nuk u ruajt në mbajtësen e çelësave: {reason}"
-# navigator/widgets/shell/shell/links.py:281
+# navigator/widgets/shell/shell/links.py:295
 "Wrong password for rclone's configuration. Try again:" = "Fjalëkalim i gabuar për konfigurimin e rclone. Provoni sërish:"
-# navigator/widgets/shell/shell/links.py:282
+# navigator/widgets/shell/shell/links.py:296
 "Password for rclone's configuration:" = "Fjalëkalimi i konfigurimit të rclone:"
-# navigator/widgets/shell/shell/links.py:293
+# navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "Frazë-kalim e gabuar për {key}. Provoni sërish:"
-# navigator/widgets/shell/shell/links.py:294
+# navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "Fraza-kalim për {key}:"
-# navigator/widgets/shell/shell/links.py:276
+# navigator/widgets/shell/shell/links.py:290
 "Wrong secret key for {who}. Try again:" = "Çelës sekret i gabuar për {who}. Provoni sërish:"
-# navigator/widgets/shell/shell/links.py:277
+# navigator/widgets/shell/shell/links.py:291
 "Secret key for {who}:" = "Çelësi sekret për {who}:"
-# navigator/widgets/shell/shell/links.py:252
+# navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "Po lidhet me {host} përmes {protocol}"
-# navigator/widgets/shell/shell/links.py:284
+# navigator/widgets/shell/shell/links.py:298
 "Wrong {protocol} password for {who}. Try again:" = "Fjalëkalim {protocol} i gabuar për {who}. Provoni sërish:"
-# navigator/widgets/shell/shell/links.py:285
+# navigator/widgets/shell/shell/links.py:299
 "{protocol} password for {who}:" = "Fjalëkalimi {protocol} për {who}:"
-# navigator/widgets/shell/shell/links.py:577
+# navigator/widgets/shell/shell/links.py:591
 "The console could not be made root's: {reason}" = "Konsola nuk u bë e root: {reason}"
 # navigator/widgets/shell/shell/running.py:237
 "Elapsed time: {time}" = "Koha e kaluar: {time}"
 # navigator/widgets/shell/shell/running.py:197
 "No file manager is open to panelize into" = "Nuk ka menaxher skedarësh të hapur ku të çohet dalja"
-# navigator/widgets/shell/shell/shell.py:309
+# navigator/widgets/shell/shell/shell.py:319
 "Interface Setup hides the command line" = "Cilësimet e ndërfaqes e fshehin rreshtin e komandave"
-# navigator/widgets/shell/shell/shell.py:310
+# navigator/widgets/shell/shell/shell.py:320
 "No file panels are open" = "Nuk ka panele skedarësh të hapur"
-# navigator/widgets/shell/shell/shell.py:348
+# navigator/widgets/shell/shell/shell.py:358
 "No connection is open" = "Nuk ka lidhje të hapur"
-# navigator/widgets/shell/shell/shell.py:363
+# navigator/widgets/shell/shell/shell.py:381
 "No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "Nuk ka rrugë drejt root: aksesi root i cilësimeve të sistemit thotë Mos e ofro, ose nuk ka sudo ose pkexec"
-# navigator/widgets/shell/shell/shell.py:413
+# navigator/widgets/shell/shell/shell.py:431
 "A command is still running" = "Një komandë po punon ende"
-# navigator/widgets/shell/shell/shell.py:308
+# navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Vetëm redaktuesi ka pamje"
-# navigator/widgets/shell/shell/shell.py:314
+# navigator/widgets/shell/shell/shell.py:324
 "There is no /proc to read processes from" = "Nuk ka /proc nga ku të lexohen proceset"
-# navigator/widgets/shell/shell/shell.py:322
+# navigator/widgets/shell/shell/shell.py:332
 "There is no /proc/stat to read the processors from" = "Nuk ka /proc/stat nga ku të lexohen procesorët"
-# navigator/widgets/shell/shell/shell.py:357
+# navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Nuk ka akses root të hapur"
-# navigator/widgets/shell/shell/shell.py:362
+# navigator/widgets/shell/shell/shell.py:380
 "Navigator runs as root already" = "Navigator punon tashmë si root"
-# navigator/widgets/shell/shell/shell.py:367
+# navigator/widgets/shell/shell/shell.py:385
 "Nothing is running in the background" = "Asgjë nuk punon në sfond"
-# navigator/widgets/shell/shell/shell.py:387
+# navigator/widgets/shell/shell/shell.py:405
 "Only in a file panel or the console" = "Vetëm në një panel skedarësh ose në konsolë"
-# navigator/widgets/shell/shell/shell.py:395
+# navigator/widgets/shell/shell/shell.py:413
 "File Manager Setup's Space toggles is off" = "SPACE ndërron zgjedhjen është joaktiv në cilësimet e menaxherit"
-# navigator/widgets/shell/shell/shell.py:408
+# navigator/widgets/shell/shell/shell.py:426
 "The command line is empty" = "Rreshti i komandave është bosh"
-# navigator/widgets/shell/shell/shell.py:412
+# navigator/widgets/shell/shell/shell.py:430
 "File Manager Setup's Use arrows is off" = "Përdor tastet ←/→ është joaktiv në cilësimet e menaxherit"
-# navigator/widgets/shell/shell/shell.py:354
+# navigator/widgets/shell/shell/shell.py:372
 "The {command} command is not installed" = "Komanda {command} nuk është e instaluar"
-# navigator/widgets/shell/shell/shell.py:419
+# navigator/widgets/shell/shell/shell.py:437
 "The shell cannot complete" = "Guaska nuk mund të plotësojë"
-# navigator/widgets/shell/shell/shell.py:197
+# navigator/widgets/shell/shell/shell.py:199
 "No desktop has been saved" = "Nuk është ruajtur asnjë desktop"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "User menu (global)" = "Menyja e përdoruesit (globale)"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "Local menu" = "Menyja lokale"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "User menu (local)" = "Menyja e përdoruesit (lokale)"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "Global menu" = "Menyja globale"
 # navigator/widgets/shell/shell/user_menu.py:111
 "Cannot edit {path}: {error}" = "{path} nuk mund të redaktohet: {error}"
 # navigator/widgets/shell/shell/user_menu.py:138
 "File {name} not found" = "Skedari {name} nuk u gjet"
-# navigator/widgets/shell/shell/user_menu.py:293
+# navigator/widgets/shell/shell/user_menu.py:295
 "Cannot write the menu's script: {error}" = "Skripti i menysë nuk mund të shkruhet: {error}"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File View History" = "Historiku i shikimit"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File Edit History" = "Historiku i redaktimit"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track viewing history" = "Ndiq historikun e shikimit"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Ndiq historikun e redaktimit"
-# navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/shell/utilities.py:502
 "No project has been opened yet" = "Ende nuk është hapur asnjë projekt"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Shiko skedarin"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "Edit file" = "Redakto skedarin"
-# navigator/widgets/shell/shell/utilities.py:415
+# navigator/widgets/shell/shell/utilities.py:443
 "Set the interface option\n\"{option}\" ON first" = "Aktivizoni së pari opsionin e ndërfaqes\n\"{option}\""
-# navigator/widgets/shell/shell/utilities.py:282
+# navigator/widgets/shell/shell/utilities.py:308
 "Cannot save the key bindings: {error}" = "Tastet e shkurtra nuk mund të ruhen: {error}"
-# navigator/widgets/shell/shell/utilities.py:387
+# navigator/widgets/shell/shell/utilities.py:415
 "Cannot save the settings: {error}" = "Cilësimet nuk mund të ruhen: {error}"
 # navigator/widgets/shell/terminal_window/terminal_window.py:30
 "exit status {status}" = "gjendja e daljes {status}"
@@ -6137,21 +6197,21 @@ flag = "AL"
 "{shown} of {lines} lines" = "{shown} nga {lines} rreshta"
 # navigator/widgets/viewer/file_viewer/file_viewer.py:239
 "Lines: {pattern}" = "Rreshtat: {pattern}"
-# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:438
 "No lines match" = "Asnjë rresht nuk përputhet"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"Markdown" = "Markdown"
-# navigator/widgets/viewer/file_viewer/markup_view.py:98
+# navigator/widgets/viewer/file_viewer/markup_view.py:100
 "Not a markup file, or too big to render" = "Nuk është skedar shënimi, ose është shumë i madh për t'u përpunuar"
-# navigator/widgets/viewer/file_viewer/markup_view.py:66, navigator/widgets/viewer/file_viewer/markup_view.py:228, navigator/lib/drives/base.py
+# navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "Figurë"
-# navigator/widgets/viewer/file_viewer/markup_view.py:72
+# navigator/widgets/viewer/file_viewer/markup_view.py:73
 "reST" = "reST"
-# navigator/widgets/viewer/file_viewer/markup_view.py:94
-"This terminal draws no pictures" = "Ky terminal nuk vizaton figura"
+# navigator/widgets/viewer/file_viewer/markup_view.py:75
+"Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
+"This terminal draws no pictures" = "Ky terminal nuk vizaton figura"
+# navigator/widgets/viewer/file_viewer/markup_view.py:98
 "Too big to show as a picture" = "Shumë i madh për t'u shfaqur si figurë"
-# navigator/widgets/viewer/file_viewer/markup_view.py:227
+# navigator/widgets/viewer/file_viewer/markup_view.py:229
 "{format} {width}×{height}" = "{format} {width}×{height}"
 # navigator/widgets/viewer/file_viewer/painting.py:311, navigator/widgets/viewer/file_viewer/painting.py:300
 "Reading..." = "Po lexohet..."
@@ -6161,33 +6221,33 @@ flag = "AL"
 "Byte {hex}, decimal {decimal}, octal {octal}, binary {binary}" = "Bajti {hex}, dhjetor {decimal}, oktal {octal}, binar {binary}"
 # navigator/widgets/viewer/file_viewer/painting.py:278
 "Character {char}" = "Shenja {char}"
-# navigator/widgets/viewer/file_window/file_window.py:598, navigator/widgets/viewer/viewer_host.py:296
+# navigator/widgets/viewer/file_window/file_window.py:606, navigator/widgets/viewer/viewer_host.py:305
 "Only in the text view" = "Vetëm në pamjen e tekstit"
-# navigator/widgets/viewer/file_window/file_window.py:326
+# navigator/widgets/viewer/file_window/file_window.py:334
 "This file has no size to follow" = "Ky skedar nuk ka madhësi për t'u ndjekur"
-# navigator/widgets/viewer/file_window/file_window.py:328
+# navigator/widgets/viewer/file_window/file_window.py:336
 "Not for a copy fetched from elsewhere" = "Jo për një kopje të sjellë nga gjetkë"
-# navigator/widgets/viewer/file_window/file_window.py:330
+# navigator/widgets/viewer/file_window/file_window.py:338
 "Not while bytes typed over are not stored" = "Jo ndërsa bajtet e mbishkruara nuk janë ruajtur"
-# navigator/widgets/viewer/file_window/file_window.py:332, navigator/widgets/viewer/file_window/file_window.py:622, navigator/widgets/viewer/file_window/file_window.py:617 ...
+# navigator/widgets/viewer/file_window/file_window.py:340, navigator/widgets/viewer/file_window/file_window.py:630, navigator/widgets/viewer/file_window/file_window.py:625 ...
 "Not while the markup is rendered" = "Jo ndërsa shënimi është i përpunuar"
-# navigator/widgets/viewer/file_window/file_window.py:600, navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/viewer_host.py:300
+# navigator/widgets/viewer/file_window/file_window.py:608, navigator/widgets/viewer/file_window/file_window.py:628, navigator/widgets/viewer/viewer_host.py:309
 "Not while lines are filtered" = "Jo ndërsa rreshtat janë të filtruar"
 # navigator/widgets/viewer/file_window/file_window.py:85
 "View - {path}" = "Shiko - {path}"
-# navigator/widgets/viewer/file_window/file_window.py:595
+# navigator/widgets/viewer/file_window/file_window.py:603
 "Nothing has been typed over in hex" = "Asgjë nuk është mbishkruar në hex"
-# navigator/widgets/viewer/file_window/file_window.py:611
+# navigator/widgets/viewer/file_window/file_window.py:619
 "Not for a file read across a network" = "Jo për një skedar të lexuar përmes rrjetit"
-# navigator/widgets/viewer/file_window/file_window.py:612, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
+# navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
 "Nothing is open" = "Asgjë nuk është e hapur"
 # navigator/widgets/viewer/file_window/file_window.py:229
 "Information was modified. Save changes?" = "Informacioni u ndryshua. Të ruhen ndryshimet?"
-# navigator/widgets/viewer/file_window/file_window.py:267, navigator/widgets/viewer/file_window/file_window.py:279
+# navigator/widgets/viewer/file_window/file_window.py:274, navigator/widgets/viewer/file_window/file_window.py:286
 "Could not write to file {path}: {error}" = "Nuk u shkrua në skedarin {path}: {error}"
-# navigator/widgets/viewer/file_window/file_window.py:508
+# navigator/widgets/viewer/file_window/file_window.py:516
 "Not a tree" = "Nuk është pemë"
-# navigator/widgets/viewer/file_window/file_window.py:274
+# navigator/widgets/viewer/file_window/file_window.py:281
 "{path} has changed since it was opened. Nothing was written." = "{path} ka ndryshuar pasi u hap. Nuk u shkrua asgjë."
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.py:41
 "Not a regular expression: {error}" = "Nuk është shprehje e rregullt: {error}"
@@ -6199,7 +6259,7 @@ flag = "AL"
 "Nothing is under the cursor" = "Nuk ka asgjë nën kursor"
 # navigator/widgets/viewer/struct_window/struct_window.py:56
 "{format} View - {path}" = "Pamje {format} - {path}"
-# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:306
+# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:315
 "Nothing has been searched for yet" = "Ende s'është kërkuar asgjë"
 # navigator/widgets/viewer/struct_window/struct_window.py:210
 "Line {line}, column {column}: {message}" = "Rreshti {line}, kolona {column}: {message}"
@@ -6207,7 +6267,7 @@ flag = "AL"
 "Too many nodes to open at once: open the branches one by one" = "Shumë nyje për t'u hapur njëherësh: hapni degët një nga një"
 # navigator/widgets/viewer/struct_window/struct_window.py:190
 "Too big to show as a tree: more than {size} MiB" = "Shumë i madh për t'u shfaqur si pemë: më shumë se {size} MiB"
-# navigator/widgets/viewer/viewer_host.py:298
+# navigator/widgets/viewer/viewer_host.py:307
 "Only in the hex and dump views" = "Vetëm në pamjet hex dhe dump"
 # navigator/widgets/viewer/viewer_host.py:122
 "Save the file translated\nfrom {encoding} to UTF-8?" = "Të ruhet skedari i konvertuar\nnga {encoding} në UTF-8?"

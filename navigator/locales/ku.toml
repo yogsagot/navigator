@@ -58,7 +58,7 @@ name = "Kurmancî"
 "~U~RI" = "~U~RI"
 # navigator/widgets/drives/link_manager/link_manager.nml:146
 "ssh opt~i~ons" = "Vebijarkên ~s~sh"
-# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards..." = "Ş~a~ndin..."
 # navigator/widgets/drives/link_manager/link_manager.nml:168
 "Copy ~k~ey..." = "~K~ilîtê kopî..."
@@ -130,7 +130,7 @@ name = "Kurmancî"
 "Save ~a~s..." = "~W~ekî ... tomar bike..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "Hemûyan t~o~mar bike..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:593
 "New ~v~iew" = "Dîtina ~n~û"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "Bi vê nivîsê paceyeke din veke"
@@ -390,15 +390,15 @@ name = "Kurmancî"
 "Auto~i~ndent" = "V~e~kişandina xweber"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
 "~A~uto wrap" = "~P~êçana xweber"
-# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~J~ustify on wrap" = "Di pêçanê de ~r~ast bike"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
 "Widen a wrapped line to the margin" = "Rêza pêçayî heta kenarê fireh bike"
-# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~V~ertical blocks" = "Blokên ~s~tûnî"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
 "Mark column blocks instead of line ones" = "Li şûna blokên rêzan blokên stûnan nîşan bike"
-# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Opti~m~al fill" = "D~a~girtina baştirîn"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
 "Write blanks as tabs where they reach a tab stop" = "Valahiyên ku digihêjin rawestgeha tabê wekî tab binivîse"
@@ -412,7 +412,7 @@ name = "Kurmancî"
 "Show long lines wrapped at the edge, the text unchanged" = "Rêzên dirêj li kenarê pêçayî nîşan bide, nivîs naguhere"
 # navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "Pêş~d~îtina parvekirî"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
 "Show a Markdown or HTML text rendered beside itself" = "Nivîsa Markdown an HTML amadekirî li kêleka xwe nîşan bide"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "~H~ejmarên rêzan"
@@ -476,9 +476,9 @@ name = "Kurmancî"
 "~L~ine number" = "~H~ejmara rêzê"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:13
 "Format Margins" = "Kenarên formatê"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:70
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:72
 "~L~eft margin" = "Kenarê ~ç~epê"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:82
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:84
 "~R~ight margin" = "~K~enarê rastê"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:40
 "~P~aragraph" = "~P~aragraf"
@@ -570,7 +570,7 @@ name = "Kurmancî"
 "File system flags, such as immutable and append-only" = "Alayên pergala pelan, wek neguherbar û tenê-lêzêdekirin"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:77
 "Mode" = "Awa"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:35 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:43 ...
 "O~w~ner" = "~X~wedî"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:100
 "Others" = "Yên din"
@@ -590,11 +590,11 @@ name = "Kurmancî"
 "In a directory, only a file's owner may delete or rename it" = "Di peldankê de tenê xwediyê pelê dikare wê jê bibe an navê wê biguherîne"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:125
 "~O~ctal" = "~H~eştî"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:124
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:135
 "~U~ser" = "~B~ikarhêner"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:154, navigator/widgets/setup/colors_dialog/colors_dialog.nml:30
 "~G~roup" = "~K~om"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:35
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:43
 "~D~ate" = "~D~îrok"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:179, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/setup/country_page/country_page.nml:49 ...
 "~T~ime" = "D~e~m"
@@ -736,7 +736,7 @@ name = "Kurmancî"
 "C~R~ (classic Mac)" = "CR (~M~ac-a kevn)"
 # navigator/widgets/file_ops/convert_text_dialog/convert_text_dialog.nml:68
 "Keep file ~t~imes" = "~D~emên pelan bihêle"
-# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:421
+# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:452
 "Rename/move" = "Nav biguherîne/bar bike"
 # navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:69
 "~O~verwrite all existing files" = "Li ser hemûyan ~b~inivîse"
@@ -766,7 +766,7 @@ name = "Kurmancî"
 "Delete the originals once copied: a move" = "Piştî kopîkirinê eslan jê bibe: barkirin"
 # navigator/widgets/file_ops/count_progress/count_progress.nml:15
 "Counting directory length" = "Mezinahiya peldankê tê hejmartin"
-# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:299 ...
+# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:314 ...
 "Delete" = "Jê bibe"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:28
 "Do you wish to move to the Trash" = "Ma tu dixwazî bibî selika çopê"
@@ -776,7 +776,7 @@ name = "Kurmancî"
 "~R~ecursive delete" = "Jêbirina ~r~ekursîf"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:48
 "Delete directories with everything in them" = "Peldankan bi hemû tiştên tê de jê bibe"
-# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/erasing.py:161
+# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Jêbirin"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
 "Encrypt Files" = "Pelan şîfre bike"
@@ -788,7 +788,7 @@ name = "Kurmancî"
 "ag~e~" = "ag~e~"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
 "Encrypt ~t~o" = "~Ş~îfre bike bi"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:669
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
 "~P~assphrase" = "~R~ista şîfreyê"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
 "~R~ecipients' keys" = "~K~ilîtên wergiran"
@@ -822,7 +822,7 @@ name = "Kurmancî"
 "Make the archive's directories; off, every file goes straight into the target" = "Peldankên arşîvê biafirîne; girtî be, her pel rasterast diçe armancê"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:60
 "Check the archive for errors, writing nothing" = "Arşîvê bêyî nivîsandina tiştekî ji bo çewtiyan kontrol bike"
-# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21
+# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21, navigator/widgets/manager/manager/links.py:87
 "Create link" = "Girêdanê biafirîne"
 # navigator/widgets/file_ops/link_dialog/link_dialog.nml:63, navigator/widgets/manager/advanced_search_dialog/advanced_search_dialog.nml:76
 "S~y~mbolic link" = "Girêdana ~s~embolîk"
@@ -838,7 +838,7 @@ name = "Kurmancî"
 "Point the link at a path relative to it, so the two can be moved together" = "Rêçeke rêjeyî bide girêdanê, da ku herdu bi hev re bên barkirin"
 # navigator/widgets/file_ops/link_target_dialog/link_target_dialog.nml:15
 "Edit link target" = "Armanca girêdanê biguherîne"
-# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20
+# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20, navigator/widgets/file_ops/make_directory.py:110
 "Make directory" = "Peldankê biafirîne"
 # navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:37
 "~D~irectory name" = "Navê ~p~eldankê"
@@ -892,7 +892,7 @@ name = "Kurmancî"
 "Give this answer for every file that is already there" = "Vê bersivê ji bo her pelê heyî bide"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "~S~er binivîse"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:783, navigator/widgets/manager/manager/encoding.py:554 ...
 "A~p~pend" = "~Z~êde bike"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "N~a~vê nû"
@@ -1052,11 +1052,11 @@ name = "Kurmancî"
 "~L~abel" = "~N~av"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "Rêkxistina stûnan"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156 ...
 "Show" = "Nîşan"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "~M~ezinahî"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:34, navigator/widgets/manager/manager/helpers.py:38
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:42, navigator/widgets/manager/manager/helpers.py:38
 "~A~ttributes" = "~T~aybetî"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38
 "L~i~nks" = "~G~irêdan"
@@ -1470,7 +1470,7 @@ name = "Kurmancî"
 "R~e~verse" = "B~e~revajî"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:25
 "~D~isk Drive" = "~D~îsk"
-# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:500
+# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:540
 "Links" = "Girêdan"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:69 ...
 "Owner" = "Xwedî"
@@ -1606,55 +1606,57 @@ name = "Kurmancî"
 "Memory for ~N~avigator" = "Bî~r~ ji bo Navigator"
 # navigator/widgets/setup/drive_info_page/drive_info_page.nml:33
 "~I~nformation file" = "Pelê ~a~gahiyê"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:34
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:36
 "Editor options" = "Edîtor"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~C~reate backup files" = "~P~aşkopiyan biafirîne"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~B~ackspace unindents" = "Backspace ~v~ekişandinê radike"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Au~t~oBrackets" = "Kevanên ~x~weber"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~A~uto indent" = "Vekişandina x~w~eber"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "A~u~towrap" = "Pêçana xw~e~ber"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~H~ighlight line" = "Rê~z~ê ronî bike"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "H~i~ghlight column" = "Stûnê r~o~nî bike"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~P~ersistent blocks" = "Blokên ~d~omdar"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~O~verwrite blocks" = "Li ser blokan ~b~inivîse"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Lock ~f~ile" = "Pe~l~ê kilît bike"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Tab ~k~ey inserts tabs" = "Bişkoka ~T~ab tabê dinivîse"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Hejmarên rêzan"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
+"Language server" = "Pêşkêşkarê zimên"
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Be~n~da vebijarkan"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:52
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
 "Viewer options" = "Nîşander"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "He~x~ mode" = "Awayê ~H~ex"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
 "~W~rap lines" = "R~ê~zan pêçe"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "Optio~n~ strip" = "Benda veb~i~jarkan"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:94
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:96
 "Para~g~raph" = "Para~g~raf"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:106
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:108
 "Tab si~z~e" = "~M~ezinahiya tabê"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:117
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:119
 "Line ~d~ivisor (editor)" = "Dawiya rêzê (ed~î~tor)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "LF" = "LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR+LF" = "CR+LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR" = "CR"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:138
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:140
 "Fallback ~e~ncoding" = "Kodkirina ~y~edek"
 # navigator/widgets/setup/fm_defaults_page/fm_defaults_page.nml:78
 "Left panel in new Manager will be..." = "Panela çepê ya rêveberê nû:"
@@ -1720,7 +1722,7 @@ name = "Kurmancî"
 "Conte~x~t menu" = "~M~enûya çarçoveyê"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:106
 "Se~l~ect files" = "Pelan ~h~ilbijêre"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158
+# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:47
 "Off" = "Girtî"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125
 "Marked directories" = "Peldankên nîşankirî"
@@ -1822,6 +1824,30 @@ name = "Kurmancî"
 "~P~review palette" = "Paletê ~p~êşdîtin bike"
 # navigator/widgets/setup/palette_file_dialog/palette_file_dialog.nml:25
 "Paint the palette under the cursor in the box beside the list" = "Paleta li cem nîşankerê di qutiya kêleka lîsteyê de nîşan bide"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:15
+"Plugin catalogue" = "Kataloga pêvekan"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:26
+"~F~ind" = "~B~ibîne"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:66
+"~I~nstall" = "~S~az bike"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:15, navigator/lib/help/pages.py:109, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:118 ...
+"Plugins" = "Pêvek"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:29
+"~P~lugins" = "~P~êvek"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~E~nable" = "~Ç~alak bike"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~D~isable" = "~N~eçalak bike"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:69
+"~R~emove..." = "~R~ake..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:78
+"~I~nstall..." = "~S~az bike..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:87
+"Ca~t~alogue..." = "~K~atalog..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:96
+"~S~ettings..." = "~M~îheng..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:105
+"Restart ~n~ow" = "~J~i nû ve veke"
 # navigator/widgets/setup/savers_page/savers_page.nml:30
 "~S~elected savers" = "~H~ilbijartî"
 # navigator/widgets/setup/savers_page/savers_page.nml:45
@@ -1842,7 +1868,7 @@ name = "Kurmancî"
 "1~0~ minutes" = "1~0~ deqe"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "Parastinê bi ~m~işkê bang bike"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1551, navigator/widgets/shell/commands.py:778
 "Settings" = "Mîheng"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Edîtor û nîşandera hundirîn, pano, pelên demkî, çewtî û gihîştina root"
@@ -1862,13 +1888,13 @@ name = "Kurmancî"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "F3 kîjan pelan amadekirî nîşan dide: wekî rûpel, wêne, tablo, dar an danegeh"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Panelên pelan çawa dixebitin û xuya dikin"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:525
 "What the information panel (Ctrl+L) shows" = "Panela agahiyê (Ctrl+L) çi nîşan dide"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:528
 "How a new file manager's panels start" = "Panelên rêveberekî nû yê pelan çawa dest pê dikin"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Stûnên ku panel li dîskê, di lîsteya Find: û di arşîvê de nîşan dide"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:534
 "Which files the panels show in which colour" = "Panel kîjan pelan bi kîjan rengî nîşan didin"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Girêdanên dûr: hiştin, dema li bendê, girêdanên bêkar û pelên guhertî"
@@ -1880,13 +1906,13 @@ name = "Kurmancî"
 "Startup" = "Destpêk"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:796
 "Interface" = "Navrû"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:810
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:818
 "Confirmations" = "Piştrastkirin"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:88
 "Savers" = "Parastin"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:664
 "Country" = "Welat"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:816
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:824
 "Editor/Viewer" = "Edîtor/Nîşander"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:97
 "Viewer types" = "Cureyên nîşanderê"
@@ -2184,7 +2210,7 @@ name = "Kurmancî"
 "Navigator?" = "Navigator?"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "Ji niha ve bêyî pirsînê derkeve (Vebijark > Piştrastkirin)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542 ...
 "~O~pen" = "~V~eke"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "Derbarê, parastina dîmenderê, SmartPad, selika çopê û lîstik"
@@ -2260,7 +2286,7 @@ name = "Kurmancî"
 "Pro~j~ects" = "Proje"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Peldankekê wek proje veke: dara wê û pelên wê di rûpelan de"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "~L~îste..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Projeyên berê vekirî, ya herî nû pêşî"
@@ -2422,7 +2448,7 @@ name = "Kurmancî"
 "Directory ~s~izes" = "Mezinahiya ~p~eldankan"
 # navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "Çi cih di bin peldanka panelê de digire, mezintirîn pêşî"
-# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~S~elika çopê"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "Çopê vala ~b~ike"
@@ -2498,9 +2524,9 @@ name = "Kurmancî"
 "~D~isconnect" = "~Q~et bike"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "Girêdanekê bigire; panelên wê vedigerin dîskê"
-# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:561
 "Elevate ~r~oot access" = "Gihîştina ~r~oot bistîne"
-# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:562
 "Open root access now: the console's shell and a step refused permission run as root" = "Gihîştina root niha veke: şêla konsolê û gava ku destûr jê re nehatiye dayîn wek root dixebitin"
 # navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "G~i~rêdanên tomarkirî..."
@@ -2555,126 +2581,130 @@ name = "Kurmancî"
 # navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "Hemû rûpelên mîhengan di qutiyekê de, di tabaxan de"
 # navigator/widgets/shell/main_menu/main_menu.nml:491
-"~C~onfiguration" = "~V~eavakirin"
+"~P~lugins..." = "Rêveberi~y~a pêvekan..."
 # navigator/widgets/shell/main_menu/main_menu.nml:493
-"S~y~stem Setup..." = "~P~ergal..."
+"Enable, disable, install and remove plugins" = "Pêvekan çalak bike, neçalak bike, saz bike û rake"
 # navigator/widgets/shell/main_menu/main_menu.nml:495
-"~S~tartup..." = "~D~estpêk..."
+"~C~onfiguration" = "~V~eavakirin"
 # navigator/widgets/shell/main_menu/main_menu.nml:497
-"~I~nterface..." = "~N~avrû..."
+"S~y~stem Setup..." = "~P~ergal..."
 # navigator/widgets/shell/main_menu/main_menu.nml:499
+"~S~tartup..." = "~D~estpêk..."
+# navigator/widgets/shell/main_menu/main_menu.nml:501
+"~I~nterface..." = "~N~avrû..."
+# navigator/widgets/shell/main_menu/main_menu.nml:503
 "~C~onfirmations..." = "P~i~ştrastkirin..."
-# navigator/widgets/shell/main_menu/main_menu.nml:502
-"Screen sa~v~ers..." = "Pa~r~astinên dîmenderê..."
-# navigator/widgets/shell/main_menu/main_menu.nml:504
-"C~o~untry support..." = "~W~elat..."
 # navigator/widgets/shell/main_menu/main_menu.nml:506
-"Comm~u~nications..." = "R~a~gihandin..."
+"Screen sa~v~ers..." = "Pa~r~astinên dîmenderê..."
 # navigator/widgets/shell/main_menu/main_menu.nml:508
-"Settings for remote connections" = "Mîhengên girêdanên dûr"
+"C~o~untry support..." = "~W~elat..."
 # navigator/widgets/shell/main_menu/main_menu.nml:510
+"Comm~u~nications..." = "R~a~gihandin..."
+# navigator/widgets/shell/main_menu/main_menu.nml:512
+"Settings for remote connections" = "Mîhengên girêdanên dûr"
+# navigator/widgets/shell/main_menu/main_menu.nml:514
 "~E~ditor/Viewer..." = "~E~dîtor/Nîşander..."
-# navigator/widgets/shell/main_menu/main_menu.nml:513
-"~K~ey bindings..." = "Girêdanên ~b~işkokan..."
-# navigator/widgets/shell/main_menu/main_menu.nml:515
-"~F~ile Manager" = "Rêveberê ~p~elan"
 # navigator/widgets/shell/main_menu/main_menu.nml:517
-"~S~etup..." = "~R~êk bixe..."
+"~K~ey bindings..." = "Girêdanên ~b~işkokan..."
 # navigator/widgets/shell/main_menu/main_menu.nml:519
+"~F~ile Manager" = "Rêveberê ~p~elan"
+# navigator/widgets/shell/main_menu/main_menu.nml:521
+"~S~etup..." = "~R~êk bixe..."
+# navigator/widgets/shell/main_menu/main_menu.nml:523
 "~I~nformation panel..." = "Panela ~a~gahiyê..."
-# navigator/widgets/shell/main_menu/main_menu.nml:522
+# navigator/widgets/shell/main_menu/main_menu.nml:526
 "New Manager ~d~efaults..." = "Pêşdanasînên ~p~anelê..."
-# navigator/widgets/shell/main_menu/main_menu.nml:525
+# navigator/widgets/shell/main_menu/main_menu.nml:529
 "~C~olumn defaults..." = "Pêşdanasînên ~s~tûnan..."
-# navigator/widgets/shell/main_menu/main_menu.nml:527
-"The columns a new panel shows" = "Stûnên ku panelek nû nîşan dide"
-# navigator/widgets/shell/main_menu/main_menu.nml:528
-"~H~ighlight groups..." = "~K~omên ronîkirinê..."
 # navigator/widgets/shell/main_menu/main_menu.nml:531
-"A~r~chives" = "~A~rşîv"
-# navigator/widgets/shell/main_menu/main_menu.nml:533
-"Current archiver..." = "Arşîvkerê heyî..."
+"The columns a new panel shows" = "Stûnên ku panelek nû nîşan dide"
+# navigator/widgets/shell/main_menu/main_menu.nml:532
+"~H~ighlight groups..." = "~K~omên ronîkirinê..."
 # navigator/widgets/shell/main_menu/main_menu.nml:535
-"~Q~uick run file edit..." = "Pelê xebitandina ~b~ilez..."
+"A~r~chives" = "~A~rşîv"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "quickrun.ini biguherîne: fermanên ku Ctrl+Shift+F1 heta F10 dixebitînin"
-# navigator/widgets/shell/main_menu/main_menu.nml:538
-"E~x~tension file edit..." = "Pe~l~ê paşgiran..."
-# navigator/widgets/shell/main_menu/main_menu.nml:540
-"Edit extensions.ini: what Enter runs for each kind of file" = "extensions.ini biguherîne: Enter ji bo her cureyê pelê çi dixebitîne"
+"Current archiver..." = "Arşîvkerê heyî..."
+# navigator/widgets/shell/main_menu/main_menu.nml:539
+"~Q~uick run file edit..." = "Pelê xebitandina ~b~ilez..."
 # navigator/widgets/shell/main_menu/main_menu.nml:541
-"~H~ighlight file edit..." = "Pelê r~o~nîkirinê..."
-# navigator/widgets/shell/main_menu/main_menu.nml:543
-"Edit highlight.ini: which syntax colours which file" = "highlight.ini biguherîne: kîjan hevoksazî kîjan pelî reng dike"
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "quickrun.ini biguherîne: fermanên ku Ctrl+Shift+F1 heta F10 dixebitînin"
+# navigator/widgets/shell/main_menu/main_menu.nml:542
+"E~x~tension file edit..." = "Pe~l~ê paşgiran..."
 # navigator/widgets/shell/main_menu/main_menu.nml:544
-"Macro file e~d~it..." = "Pelê ma~k~royan..."
-# navigator/widgets/shell/main_menu/main_menu.nml:546
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini biguherîne: makroyên edîtorê, ku Ctrl+J 0 pêşkêş dike"
+"Edit extensions.ini: what Enter runs for each kind of file" = "extensions.ini biguherîne: Enter ji bo her cureyê pelê çi dixebitîne"
+# navigator/widgets/shell/main_menu/main_menu.nml:545
+"~H~ighlight file edit..." = "Pelê r~o~nîkirinê..."
+# navigator/widgets/shell/main_menu/main_menu.nml:547
+"Edit highlight.ini: which syntax colours which file" = "highlight.ini biguherîne: kîjan hevoksazî kîjan pelî reng dike"
 # navigator/widgets/shell/main_menu/main_menu.nml:548
-"Lang~u~age servers file edit..." = "Pelê pê~ş~kêşkarên zimên..."
+"Macro file e~d~it..." = "Pelê ma~k~royan..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini biguherîne: edîtor ji bo kîjan pelî kîjan pêşkêşkarê zimên bi kar tîne"
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"~G~lobal menu definition..." = "Menûya ~g~iştî..."
-# navigator/widgets/shell/main_menu/main_menu.nml:553
-"Edit the F2 user menu used everywhere" = "Menûya bikarhêner a F2 ya ku li her derê tê bikaranîn biguherîne"
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini biguherîne: makroyên edîtorê, ku Ctrl+J 0 pêşkêş dike"
+# navigator/widgets/shell/main_menu/main_menu.nml:552
+"Lang~u~age servers file edit..." = "Pelê pê~ş~kêşkarên zimên..."
 # navigator/widgets/shell/main_menu/main_menu.nml:554
-"Local ~m~enu definition..." = "Menûya ~h~eremî..."
-# navigator/widgets/shell/main_menu/main_menu.nml:556
-"Edit this directory's own F2 user menu" = "Menûya bikarhêner a F2 ya vê peldankê biguherîne"
+"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini biguherîne: edîtor ji bo kîjan pelî kîjan pêşkêşkarê zimên bi kar tîne"
+# navigator/widgets/shell/main_menu/main_menu.nml:555
+"~G~lobal menu definition..." = "Menûya ~g~iştî..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
-"~V~iewers..." = "~N~îşander..."
-# navigator/widgets/shell/main_menu/main_menu.nml:559
-"Edit viewers.ini: the external viewer for each kind of file" = "viewers.ini biguherîne: nîşandera derve ji bo her cureyê pelê"
+"Edit the F2 user menu used everywhere" = "Menûya bikarhêner a F2 ya ku li her derê tê bikaranîn biguherîne"
+# navigator/widgets/shell/main_menu/main_menu.nml:558
+"Local ~m~enu definition..." = "Menûya ~h~eremî..."
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~E~ditors..." = "~E~dîtor..."
-# navigator/widgets/shell/main_menu/main_menu.nml:562
-"Edit editors.ini: the external editor for each kind of file" = "editors.ini biguherîne: edîtora derve ji bo her cureyê pelê"
+"Edit this directory's own F2 user menu" = "Menûya bikarhêner a F2 ya vê peldankê biguherîne"
+# navigator/widgets/shell/main_menu/main_menu.nml:561
+"~V~iewers..." = "~N~îşander..."
+# navigator/widgets/shell/main_menu/main_menu.nml:563
+"Edit viewers.ini: the external viewer for each kind of file" = "viewers.ini biguherîne: nîşandera derve ji bo her cureyê pelê"
 # navigator/widgets/shell/main_menu/main_menu.nml:564
-"~S~ave desktop" = "Sermaseyê ~t~omar bike"
+"~E~ditors..." = "~E~dîtor..."
 # navigator/widgets/shell/main_menu/main_menu.nml:566
+"Edit editors.ini: the external editor for each kind of file" = "editors.ini biguherîne: edîtora derve ji bo her cureyê pelê"
+# navigator/widgets/shell/main_menu/main_menu.nml:568
+"~S~ave desktop" = "Sermaseyê ~t~omar bike"
+# navigator/widgets/shell/main_menu/main_menu.nml:570
 "Keep the open windows, to have them back later" = "Paceyên vekirî bihêle, da ku paşê vegerin"
-# navigator/widgets/shell/main_menu/main_menu.nml:567
-"~L~oad desktop" = "~S~ermaseyê bar bike"
-# navigator/widgets/shell/main_menu/main_menu.nml:569
-"Replace these windows with the ones last saved" = "Van paceyan bi yên dawî hatine tomarkirin biguherîne"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"C~o~lors..." = "~R~eng..."
+"~L~oad desktop" = "~S~ermaseyê bar bike"
 # navigator/widgets/shell/main_menu/main_menu.nml:573
-"S~t~ore palette" = "Paletê tomar b~i~ke"
+"Replace these windows with the ones last saved" = "Van paceyan bi yên dawî hatine tomarkirin biguherîne"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"Save the colours as a theme of your own" = "Rengan wekî rûkara xwe tomar bike"
-# navigator/widgets/shell/main_menu/main_menu.nml:576
-"Lo~a~d palette" = "Palet~ê~ bar bike"
-# navigator/widgets/shell/main_menu/main_menu.nml:578
-"Use colours saved in a file" = "Rengên di pelekê de tomarkirî bi kar bîne"
+"C~o~lors..." = "~R~eng..."
+# navigator/widgets/shell/main_menu/main_menu.nml:577
+"S~t~ore palette" = "Paletê tomar b~i~ke"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
-"~W~indow" = "Pa~c~e"
+"Save the colours as a theme of your own" = "Rengan wekî rûkara xwe tomar bike"
+# navigator/widgets/shell/main_menu/main_menu.nml:580
+"Lo~a~d palette" = "Palet~ê~ bar bike"
 # navigator/widgets/shell/main_menu/main_menu.nml:582
-"Arrange, switch between and close windows" = "Paceyan rêz bike, di navbera wan de biçe û bigire"
+"Use colours saved in a file" = "Rengên di pelekê de tomarkirî bi kar bîne"
 # navigator/widgets/shell/main_menu/main_menu.nml:583
+"~W~indow" = "Pa~c~e"
+# navigator/widgets/shell/main_menu/main_menu.nml:586
+"Arrange, switch between and close windows" = "Paceyan rêz bike, di navbera wan de biçe û bigire"
+# navigator/widgets/shell/main_menu/main_menu.nml:587
 "~T~ile" = "~K~êlek bi kêlek"
-# navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/shell/main_menu/main_menu.nml:589
 "C~a~scade" = "~P~êlik"
-# navigator/widgets/shell/main_menu/main_menu.nml:591
-"Open another window on this editor's text" = "Bi nivîsa vê edîtorê paceyeke din veke"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Cl~o~se all" = "Hemûyan ~b~igire"
 # navigator/widgets/shell/main_menu/main_menu.nml:595
+"Open another window on this editor's text" = "Bi nivîsa vê edîtorê paceyeke din veke"
+# navigator/widgets/shell/main_menu/main_menu.nml:596
+"Cl~o~se all" = "Hemûyan ~b~igire"
+# navigator/widgets/shell/main_menu/main_menu.nml:599
 "~S~ize/Move" = "~M~ezinahî/Cih"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:601
 "Move and size the window with the keyboard" = "Paceyê bi klavyeyê bar bike û mezinahiya wê biguherîne"
-# navigator/widgets/shell/main_menu/main_menu.nml:598
-"~Z~oom" = "Me~z~in bike"
-# navigator/widgets/shell/main_menu/main_menu.nml:600
-"~N~ext" = "P~ê~ş"
 # navigator/widgets/shell/main_menu/main_menu.nml:602
+"~Z~oom" = "Me~z~in bike"
+# navigator/widgets/shell/main_menu/main_menu.nml:604
+"~N~ext" = "P~ê~ş"
+# navigator/widgets/shell/main_menu/main_menu.nml:606
 "~P~revious" = "Pa~ş~"
-# navigator/widgets/shell/main_menu/main_menu.nml:609
-"All the windows, to switch to one or close it" = "Hemû pace, ji bo derbasbûna yekê an girtina wê"
-# navigator/widgets/shell/main_menu/main_menu.nml:611
-"~B~ackground operation..." = "K~a~ra paşperdeyê..."
 # navigator/widgets/shell/main_menu/main_menu.nml:613
+"All the windows, to switch to one or close it" = "Hemû pace, ji bo derbasbûna yekê an girtina wê"
+# navigator/widgets/shell/main_menu/main_menu.nml:615
+"~B~ackground operation..." = "K~a~ra paşperdeyê..."
+# navigator/widgets/shell/main_menu/main_menu.nml:617
 "Bring back the progress box of a copy or an erase running in the background" = "Qutiya pêşveçûnê ya kopî an jêbirineke di paşperdeyê de vegerîne"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Parametreyên menûyê"
@@ -2992,7 +3022,7 @@ name = "Kurmancî"
 "Encod~i~ng..." = "~K~odkirin..."
 # navigator/widgets/viewer/file_window/file_window.nml:247
 "The code page the file is read in" = "Rûpela kodê ya ku pel pê tê xwendin"
-# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:438
 "Filter lines" = "Rêzan parzûn bike"
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:21
 "~S~how lines containing" = "Rêzên ~d~ihewînin nîşan bide"
@@ -3054,27 +3084,27 @@ name = "Kurmancî"
 "~F~irst row is a header" = "~R~êza yekem sernav e"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~x~"
-# navigator/__main__.py:758
+# navigator/__main__.py:826
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Panoya sermaseyê nehat xwendin, ji ber vê Navigator kopiya xwe ya dawî pê ve kir. Ji bo parvekirina panoyê bi bernameyên din re xclip an xsel (X11), an wl-clipboard (Wayland) saz bike."
-# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:614, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:311
 "A program in the console has the keys" = "Bişkok yên bernameya di konsolê de ne"
-# navigator/__main__.py:562
+# navigator/__main__.py:616
 "The console is over the windows: Alt-X is the program's" = "Konsol li ser paceyan e: Alt-X yê bernameyê ye"
-# navigator/__main__.py:674
+# navigator/__main__.py:741
 "{n} operation is running in the background. Stop it and quit?" = ["{n} kar di paşperdeyê de dixebite. Wî rawestîne û derkeve?", "{n} kar di paşperdeyê de dixebitin. Wan rawestîne û derkeve?"]
-# navigator/__main__.py:220
+# navigator/__main__.py:253
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "Di nav tmux de Navigator nikare desthilatdariya rast-ber-çep a termînalê bi xwe bigire. Heke nivîsa îbranî an erebî berevajî tê xwendin, wê di mîhengên termînalê de bigire."
-# navigator/__main__.py:565
+# navigator/__main__.py:619
 "The command line is hidden" = "Rêza fermanê veşartî ye"
-# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:622, navigator/widgets/shell/shell/shell.py:347
 "The editor has the keys" = "Bişkok yên edîtorê ne"
-# navigator/__main__.py:222
+# navigator/__main__.py:255
 "Right-to-left text" = "Nivîsa ji rastê ber bi çepê"
-# navigator/__main__.py:1161
+# navigator/__main__.py:1307
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: di derketinê de {n} gava paqijkirinê bi ser neket; li {log} binêre", "nav: di derketinê de {n} gavên paqijkirinê bi ser neketin; li {log} binêre"]
-# navigator/__main__.py:763
+# navigator/__main__.py:831
 "Clipboard" = "Pano"
-# navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
+# navigator/__main__.py:286, navigator/widgets/manager/manager/opening.py:580, navigator/widgets/manager/manager/opening.py:635 ...
 "Cannot edit file" = "Pel nayê guhertin"
 # navigator/commands.py:30
 "Record" = "Tomar"
@@ -3128,11 +3158,11 @@ name = "Kurmancî"
 "Last used {time}" = "Cara dawî hat bikaranîn {time}"
 # navigator/lib/config/file_history.py:168, navigator/widgets/editor/loading.py:71
 "Reading file" = "Pel tê xwendin"
-# navigator/lib/config/usermenu.py:401
+# navigator/lib/config/usermenu.py:440
 "Asks for parameters first" = "Pêşî parametreyan dipirse"
-# navigator/lib/config/usermenu.py:403
+# navigator/lib/config/usermenu.py:442
 "Its output becomes the active panel's listing" = "Derketina wê dibe lîsteya panela çalak"
-# navigator/lib/config/usermenu.py:405
+# navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Di paceya xwe de dixebite"
 # navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
 "adb: command not found" = "adb: ferman nehat dîtin"
@@ -3150,7 +3180,7 @@ name = "Kurmancî"
 "{kind} archives need 7-Zip: install 7zip (7zz) or p7zip (7z)" = "Arşîvên {kind} 7-Zip dixwazin: 7zip (7zz) an p7zip (7z) saz bike"
 # navigator/lib/drives/arctool.py:467
 "rar exited with {returncode}" = "rar bi koda {returncode} derket"
-# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:507
+# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:521
 "Remote drive {name} is not accessible" = "Dîska dûr {name} nayê gihîştin"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "Peldank e"
@@ -3176,11 +3206,11 @@ name = "Kurmancî"
 "Not on this GVfs mount" = "Ne li ser vê girêdana GVfs"
 # navigator/lib/drives/gvfs.py:48
 "GVfs's FUSE bridge (gvfsd-fuse) is not running" = "Pira FUSE ya GVfs (gvfsd-fuse) naxebite"
-# navigator/lib/drives/listing.py:125, navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:129, navigator/lib/drives/listing.py:252
 "UP--DIR" = "JOR"
-# navigator/lib/drives/listing.py:125, navigator/widgets/manager/sync_list/sync_list.py:314
+# navigator/lib/drives/listing.py:129, navigator/widgets/manager/sync_list/sync_list.py:314
 "DIR" = "PELDANK"
-# navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:252
 "SUB-DIR" = "BINPELD."
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Arşîv berî ku ev endam biqede diqede"
@@ -3206,7 +3236,7 @@ name = "Kurmancî"
 "Cannot reach {host}: {reason}" = "Nikare bigihêje {host}: {reason}"
 # navigator/lib/drives/s3.py:628
 "{host} refused the AWS credentials: {strerror}" = "{host} pêbaweriyên AWS red kirin: {strerror}"
-# navigator/lib/drives/sessions.py:220
+# navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Tu dîsk {scheme}:// nizane"
 # navigator/lib/drives/sftp.py:243
 "Cannot reach {host} through {via}: {reason}" = "Nikare bi {via} bigihêje {host}: {reason}"
@@ -3218,7 +3248,7 @@ name = "Kurmancî"
 "Not a regular file" = "Ne pelekî asayî ye"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "ji aliyê bernameyeke din ve hatiye kilîtkirin"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:849
+# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
 "no age identity file: set one in Options > Settings > Tools" = "pelê nasnameyê yê age tune: wî di Vebijark > Mîheng > Amûr de saz bike"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} ne sazkirî ye"
@@ -3252,7 +3282,7 @@ name = "Kurmancî"
 "Disk full\n{path}" = "Dîsk tije ye\n{path}"
 # navigator/lib/file_ops/filecopy.py:1237
 "Could not rename file {path}\nto {to}\n{reason}" = "Navê pelê {path}\nnebû {to}\n{reason}"
-# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:35
+# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:37
 "Could not create the directory {path}\n{reason}" = "Peldanka {path} nehat afirandin\n{reason}"
 # navigator/lib/file_ops/filecopy.py:1239
 "Could not erase the file {path}\n{reason}" = "Pelê {path} jê nebû\n{reason}"
@@ -3268,7 +3298,7 @@ name = "Kurmancî"
 "Can not overwrite {name} with a directory" = "Nikare bi peldankekê li ser {name} binivîse"
 # navigator/lib/file_ops/filecopy.py:975, navigator/lib/file_ops/filecopy.py:855
 "{name} can not be copied to itself" = "{name} nikare li xwe bê kopîkirin"
-# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:208
+# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:210
 "Cannot copy directory {name} into itself" = "Peldanka {name} nikare li nav xwe bê kopîkirin"
 # navigator/lib/file_ops/filecopy.py:860
 "Can not append to {name}: it is a link" = "Nikare li {name} zêde bike: ew girêdan e"
@@ -3298,31 +3328,31 @@ name = "Kurmancî"
 "[{token}] is not a placeholder" = "[{token}] ne cihgir e"
 # navigator/lib/file_ops/multirename.py:308
 "Not a regular expression: {reason}" = "Ne bêjeyeke birêkûpêk e: {reason}"
-# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:127
+# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:139
 "a file of that name is already there" = "pelek bi vî navî jixwe heye"
-# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:129 ...
+# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:141 ...
 "Could not rename {old}\nto {new}: {reason}" = "Navê {old}\nnebû {new}: {reason}"
 # navigator/lib/file_ops/multirename.py:314
 "Cannot replace with {text}: {reason}" = "Nikare bi {text} biguherîne: {reason}"
 # navigator/lib/file_ops/multirename.py:544
 "{reason}; it is left as {name}" = "{reason}; wekî {name} hat hiştin"
-# navigator/lib/file_ops/splitfile.py:70
+# navigator/lib/file_ops/splitfile.py:71
 "A part must be at least one byte" = "Parçeyek divê herî kêm baytek be"
-# navigator/lib/file_ops/splitfile.py:345
+# navigator/lib/file_ops/splitfile.py:354
 "The parts cannot be combined over one of themselves" = "Parçe nikarin li ser yekê ji xwe bên yekkirin"
-# navigator/lib/file_ops/splitfile.py:65
+# navigator/lib/file_ops/splitfile.py:66
 "{text} is not a size: write it as 100M, 1.44M, 4G or in bytes" = "{text} ne mezinahî ye: wekî 100M, 1.44M, 4G an bi baytan binivîse"
-# navigator/lib/file_ops/splitfile.py:240
+# navigator/lib/file_ops/splitfile.py:244
 "{name} is no larger than one part" = "{name} ji parçeyekê ne mezintir e"
-# navigator/lib/file_ops/splitfile.py:310
+# navigator/lib/file_ops/splitfile.py:319
 "{name} is not a part of a split file" = "{name} ne parçeyeke pelekî parçekirî ye"
-# navigator/lib/file_ops/splitfile.py:326, navigator/lib/file_ops/splitfile.py:337
+# navigator/lib/file_ops/splitfile.py:335, navigator/lib/file_ops/splitfile.py:346
 "{name} is missing" = "{name} tune"
-# navigator/lib/file_ops/splitfile.py:382
+# navigator/lib/file_ops/splitfile.py:394
 "{name} does not match {crc}: a part is damaged" = "{name} li {crc} nayê: parçeyek xirab e"
-# navigator/lib/file_ops/splitfile.py:339
+# navigator/lib/file_ops/splitfile.py:348
 "The parts of {name} do not add up to the size {crc} says" = "Parçeyên {name} nagihêjin mezinahiya ku {crc} dibêje"
-# navigator/lib/file_ops/splitfile.py:277
+# navigator/lib/file_ops/splitfile.py:285
 "{name} ended before its size said" = "{name} berî mezinahiya xwe qediya"
 # navigator/lib/file_ops/trash.py:182
 "No trash on this file system" = "Li ser vê pergala pelan selika çopê tune"
@@ -3368,45 +3398,45 @@ name = "Kurmancî"
 "Remove {name}, copied to {where}?" = "{name} ya ku bo {where} hatiye kopîkirin rake?"
 # navigator/lib/file_ops/undo.py:158
 "Restore {name} from the Trash?" = "{name} ji selika çopê vegerîne?"
-# navigator/lib/file_ops/uucode.py:566
+# navigator/lib/file_ops/uucode.py:574
 "Duplicate section {number} of file {name}" = "Beşa {number} ya pelê {name} dubare dibe"
-# navigator/lib/file_ops/uucode.py:692
-"Can not interpret CheckSum format" = "Formata kontrolê nayê fêmkirin"
-# navigator/lib/file_ops/uucode.py:787
-"There is no UUCode stuff in this file" = "Di vî pelî de daneya UUCode tune"
-# navigator/lib/file_ops/uucode.py:601
-"Can not interpret section header" = "Sernavê beşê nayê fêmkirin"
-# navigator/lib/file_ops/uucode.py:638
-"File name expected" = "Navê pelê dihat hêvîkirin"
-# navigator/lib/file_ops/uucode.py:662
-"Unexpected \"end\" encountered" = "\"end\" a neçaverêkirî"
-# navigator/lib/file_ops/uucode.py:721
-"Section {ranges} of file {name} ({total}) is absent" = ["Beşa {ranges} ya pelê {name} ({total}) tune", "Beşên {ranges} yên pelê {name} ({total}) tune"]
-# navigator/lib/file_ops/uucode.py:724
-"Failed to decode completely {name}" = "{name} bi temamî venebû"
-# navigator/lib/file_ops/uucode.py:527
-"Failed to decode {name}" = "{name} venebû"
-# navigator/lib/file_ops/uucode.py:610
-"Maximal section number mismatch" = "Hejmara herî zêde ya beşan li hev nayê"
-# navigator/lib/file_ops/uucode.py:628
-"Invalid filetime number" = "Hejmara dema pelê nederbasdar"
-# navigator/lib/file_ops/uucode.py:645
-"Filenames of \"section\" and \"begin\" mismatch" = "Navên pelan ên \"section\" û \"begin\" li hev nayên"
 # navigator/lib/file_ops/uucode.py:700
+"Can not interpret CheckSum format" = "Formata kontrolê nayê fêmkirin"
+# navigator/lib/file_ops/uucode.py:806
+"There is no UUCode stuff in this file" = "Di vî pelî de daneya UUCode tune"
+# navigator/lib/file_ops/uucode.py:609
+"Can not interpret section header" = "Sernavê beşê nayê fêmkirin"
+# navigator/lib/file_ops/uucode.py:646
+"File name expected" = "Navê pelê dihat hêvîkirin"
+# navigator/lib/file_ops/uucode.py:670
+"Unexpected \"end\" encountered" = "\"end\" a neçaverêkirî"
+# navigator/lib/file_ops/uucode.py:735
+"Section {ranges} of file {name} ({total}) is absent" = ["Beşa {ranges} ya pelê {name} ({total}) tune", "Beşên {ranges} yên pelê {name} ({total}) tune"]
+# navigator/lib/file_ops/uucode.py:738
+"Failed to decode completely {name}" = "{name} bi temamî venebû"
+# navigator/lib/file_ops/uucode.py:535
+"Failed to decode {name}" = "{name} venebû"
+# navigator/lib/file_ops/uucode.py:618
+"Maximal section number mismatch" = "Hejmara herî zêde ya beşan li hev nayê"
+# navigator/lib/file_ops/uucode.py:636
+"Invalid filetime number" = "Hejmara dema pelê nederbasdar"
+# navigator/lib/file_ops/uucode.py:653
+"Filenames of \"section\" and \"begin\" mismatch" = "Navên pelan ên \"section\" û \"begin\" li hev nayên"
+# navigator/lib/file_ops/uucode.py:708
 "CRC error - {name}, Section {number}" = "Çewtiya CRC - {name}, beşa {number}"
-# navigator/lib/file_ops/uucode.py:702
+# navigator/lib/file_ops/uucode.py:710
 "Size mismatch - {name}, Section {number}" = "Mezinahî li hev nayê - {name}, beşa {number}"
-# navigator/lib/file_ops/uucode.py:726
+# navigator/lib/file_ops/uucode.py:740
 "File is not terminated ({name})" = "Pel neqediyaye ({name})"
-# navigator/lib/file_ops/uucode.py:731
+# navigator/lib/file_ops/uucode.py:745
 "Size mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "Mezinahiya pelê {name} li hev nayê, Di lîsteyê de={listed}, Hesabkirî={calculated}"
-# navigator/lib/file_ops/uucode.py:742
+# navigator/lib/file_ops/uucode.py:756
 "Can not create {name}: {reason}" = "{name} nayê afirandin: {reason}"
-# navigator/lib/file_ops/uucode.py:734
+# navigator/lib/file_ops/uucode.py:748
 "CRC mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "CRC ya pelê {name} li hev nayê, Di lîsteyê de={listed}, Hesabkirî={calculated}"
-# navigator/lib/highlight/__init__.py:353, navigator/lib/highlight/__init__.py:358
+# navigator/lib/highlight/__init__.py:372, navigator/lib/highlight/__init__.py:377
 "plain" = "sade"
-# navigator/lib/highlight/__init__.py:357, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
+# navigator/lib/highlight/__init__.py:376, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
 "auto" = "auto"
 # navigator/lib/system/desktop.py:160
 "xdg-open failed ({code})" = "xdg-open bi ser neket ({code})"
@@ -3434,7 +3464,7 @@ name = "Kurmancî"
 "Size: ~not counted~" = "Mezinahî: ~nehatiye hejmartin~"
 # navigator/lib/system/diskinfo.py:249
 "Size: ~{n:,}~ byte" = ["Mezinahî: ~{n:,}~ bayt", "Mezinahî: ~{n:,}~ bayt"]
-# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1163
+# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1201
 "~{n:,}~ byte" = ["~{n:,}~ bayt", "~{n:,}~ bayt"]
 # navigator/lib/system/diskinfo.py:243
 "Name: ~{name}~" = "Nav: ~{name}~"
@@ -3464,7 +3494,7 @@ name = "Kurmancî"
 "Links: ~{links}~, inode ~{inode}~" = "Girêdan: ~{links}~, inode ~{inode}~"
 # navigator/lib/system/diskinfo.py:265
 "Link to: ~{target}~" = "Girêdan bo: ~{target}~"
-# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1161
+# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1199
 "No files in this directory" = "Di vê peldankê de pel tune"
 # navigator/lib/system/diskinfo.py:331
 "~{n:,}~ file with {total}" = ["~{n:,}~ pel bi {total}", "~{n:,}~ pel bi {total}"]
@@ -3552,7 +3582,7 @@ name = "Kurmancî"
 "The process has ended" = "Proses qediya"
 # navigator/lib/system/processes.py:401
 "Process" = "Process"
-# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:495 ...
+# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Nav"
 # navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
 "Command" = "Ferman"
@@ -3736,61 +3766,61 @@ name = "Kurmancî"
 "Pictures other than PNG need Pillow: pip install {extra}" = "Wêneyên ji bilî PNG Pillow dixwazin: pip install {extra}"
 # navigator/lib/viewer/pdf.py:70
 "Page {page} of {pages}" = "Rûpela {page} ji {pages}"
-# navigator/settings.py:271
+# navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "Xuyang -- alayên --theme, --palette, --colors, --glyphs, --marks û --dim-modal"
-# navigator/settings.py:311
+# navigator/settings.py:323
 "Options > Configuration > System Setup (DN's dlgSystemSetup)" = "Vebijark > Veavakirin > Pergal (dlgSystemSetup a DN)"
-# navigator/settings.py:394
+# navigator/settings.py:406
 "Options > Configuration > Startup (DN's dlgStartupSetup)" = "Vebijark > Veavakirin > Destpêk (dlgStartupSetup a DN)"
-# navigator/settings.py:420
+# navigator/settings.py:432
 "Options > Configuration > Interface (DN's dlgInterfaceSetup)" = "Vebijark > Veavakirin > Navrû (dlgInterfaceSetup a DN)"
-# navigator/settings.py:508
+# navigator/settings.py:520
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "Vebijark > Veavakirin > Piştrastkirin (dlgConfirmations a DN)"
-# navigator/settings.py:536
+# navigator/settings.py:548
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "Vebijark > Veavakirin > Edîtor/Nîşander -- edîtor (dlgEditorDefaults a DN)"
-# navigator/settings.py:627
+# navigator/settings.py:641
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "Vebijark > Veavakirin > Edîtor/Nîşander -- nîşander (dlgEditorDefaults a DN)"
-# navigator/settings.py:713
+# navigator/settings.py:727
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "Vebijark > Rêveberê pelan > Rêkxistin (dlgFMSetup a DN)"
-# navigator/settings.py:801
+# navigator/settings.py:815
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "Vebijark > Rêveberê pelan > Pêşdanasînên panelê (dlgFMDefaults a DN)"
-# navigator/settings.py:855
+# navigator/settings.py:869
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "Vebijark > Rêveberê pelan > Panela agahiyê (dlgDriveInfoSetup a DN)"
-# navigator/settings.py:894
+# navigator/settings.py:908
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "Vebijark > Rêveberê pelan > Pêşdanasînên stûnan (dlgColumnsDefaults a DN)"
-# navigator/settings.py:942
+# navigator/settings.py:956
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "Vebijark > Rêveberê pelan > Komên ronîkirinê (dlgHighlightGroups a DN)"
-# navigator/settings.py:957
+# navigator/settings.py:971
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "Vebijark > Veavakirin > Parastinên dîmenderê (TSaversDialog a DN)"
-# navigator/settings.py:989
+# navigator/settings.py:1003
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "Vebijark > Veavakirin > Welat (dlgCountrySetup a DN)"
-# navigator/settings.py:1040
+# navigator/settings.py:1054
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > Lîstik > Rêkxistin (dlgGameSetup a DN)"
-# navigator/settings.py:1056
+# navigator/settings.py:1070
 "Utilities > Calculator (not DN's)" = "Amûr > Hesabker (ne ya DN)"
-# navigator/settings.py:1077
+# navigator/settings.py:1091
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "Pel > Kodkirina UU / Vekirina UU (dlgUUEncode, dlgUUDecode a DN)"
-# navigator/settings.py:1105
+# navigator/settings.py:1119
 "File > Split/combine (DN's dlgSplitFile)" = "Pel > Parçe/yek bike (dlgSplitFile a DN)"
-# navigator/settings.py:1116
+# navigator/settings.py:1130
 "Make list file, Alt+L (DN's dlgMakeList)" = "Pelê lîsteyê biafirîne, Alt+L (dlgMakeList a DN)"
-# navigator/settings.py:1127
+# navigator/settings.py:1141
 "File > Checksums > Calculate (not DN's)" = "Pel > Kontrolên hesabê > Hesab bike (ne ya DN)"
-# navigator/settings.py:1142
+# navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Pel > Kodkirin > Nivîsê veguherîne (ne ya DN)"
-# navigator/settings.py:1164
+# navigator/settings.py:1178
 "File > Encryption (not DN's)" = "Pel > Şîfrekirin (ne ya DN)"
-# navigator/settings.py:1184
+# navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Panel > Peldankan berhev bike > Hevdem bike (ne ya DN)"
-# navigator/settings.py:1202
+# navigator/settings.py:1216
 "Utilities > Process list (not DN's)" = "Amûr > Lîsteya proseyan (ne ya DN)"
-# navigator/settings.py:1212
+# navigator/settings.py:1226
 "Utilities > Services (not DN's)" = "Amûr > Xizmet (ne ya DN)"
-# navigator/settings.py:1230
+# navigator/settings.py:1244
 "Utilities > System monitor (not DN's)" = "Amûr > Çavdêriya pergalê (ne ya DN)"
-# navigator/settings.py:1242
+# navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Vebijark > Veavakirin > Ragihandin (cmSetupModem a DN)"
-# navigator/settings.py:1481
+# navigator/settings.py:1544
 "Settings could not be saved to {path}: {error}. They stay for this session." = "Mîheng li {path} nehatin tomarkirin: {error}. Ji bo vê danişînê dimînin."
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "Guhertinên {name} nehatin nivîsandin: {error}"
@@ -3808,25 +3838,27 @@ name = "Kurmancî"
 "Archive password" = "Şîfreya arşîvê"
 # navigator/widgets/drives/archives.py:96
 "{name} is not an archive Navigator can read" = "{name} ne arşîveke ku Navigator dikare bixwîne ye"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:109
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
+"{protocol} link" = "Girêdana {protocol}"
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~P~arvekirin/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:113
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
 "~E~ndpoint" = "~X~ala dawî"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:114
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
 "~A~ccess key" = "~K~ilîta gihîştinê"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:115, navigator/widgets/drives/link_manager/link_manager.py:248
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
 "~B~ucket/dir" = "~S~etil/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:123
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "~K~onteyner"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:128
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
 "~S~erial" = "~H~ejmara rêzê"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:132
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~D~epoya dûr"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:74
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "Girêdana GVfs/KIO ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:75
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Girêdana GVfs/KIO biguherîne ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:116
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
 "Encrypt with ~T~LS (HTTPS)" = "Bi ~T~LS şîfre bike (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Girêdana SSH biguherîne (SFTP)"
@@ -3858,15 +3890,15 @@ name = "Kurmancî"
 "rclone remote" = "Depoya dûr a rclone"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "Edit rclone remote link" = "Girêdana depoya rclone biguherîne"
-# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:226
+# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "Girêdana GVfs/KIO"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, webdav://, gdrive://...)" = "~U~RI (mtp://, webdav://, gdrive://...)"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, dav://, google-drive://...)" = "~U~RI (mtp://, dav://, google-drive://...)"
-# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:547
+# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:562
 "{uri} is no place KIO reaches. It knows {schemes}" = "{uri} ne cihekî ku KIO digihêjê ye. Ew {schemes} nas dike"
-# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:548
+# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:563
 "{uri} is no place GVfs reaches. It knows {schemes}" = "{uri} ne cihekî ku GVfs digihêjê ye. Ew {schemes} nas dike"
 # navigator/widgets/drives/disk_image.py:138
 "{n} file system mounted" = ["{n} pergala pelan hat girêdan", "{n} pergalên pelan hatin girêdan"]
@@ -3906,119 +3938,119 @@ name = "Kurmancî"
 "~A~ccept" = "~P~ejirîne"
 # navigator/widgets/drives/host_key_query/host_key_query.py:20
 "The authenticity of host {host} can't be established.\n{type} key fingerprint is\n{fingerprint}" = "Rastiya mêvandarê {host} nayê piştrastkirin.\nŞopa tiliyê ya kilîta {type}:\n{fingerprint}"
-# navigator/widgets/drives/link_manager/link_manager.py:233
+# navigator/widgets/drives/link_manager/link_manager.py:248
 "Added to Remote shell's ssh command, after Communications' own (-Y); SSH link's panel reads ~/.ssh/config alone" = "Li fermana ssh ya şêla dûr tê zêdekirin, piştî yên Ragihandinê (-Y); panela girêdana SSH tenê ~/.ssh/config dixwîne"
-# navigator/widgets/drives/link_manager/link_manager.py:237
+# navigator/widgets/drives/link_manager/link_manager.py:252
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Şandinên portê (-L, -R, -D) yên bi girêdana panelê û ssh ya şêla dûr vedibin"
-# navigator/widgets/drives/link_manager/link_manager.py:240
-"Put your public key on the server (ssh-copy-id), so no password is asked" = "Kilîta xwe ya giştî li ser pêşkêşkar deyne (ssh-copy-id), da ku şîfre neyê pirsîn"
-# navigator/widgets/drives/link_manager/link_manager.py:244
-"Sh~a~re/dir" = "Pa~r~vekirin/dir"
-# navigator/widgets/drives/link_manager/link_manager.py:246
-"End~p~oint" = "Xala ~d~awî"
-# navigator/widgets/drives/link_manager/link_manager.py:247
-"Access ~k~ey" = "Kilîta ~g~ihîştinê"
-# navigator/widgets/drives/link_manager/link_manager.py:254
-"Cont~a~iner" = "K~o~nteyner"
 # navigator/widgets/drives/link_manager/link_manager.py:255
-"Use~r~" = "Bi~k~arhêner"
-# navigator/widgets/drives/link_manager/link_manager.py:258
-"Se~r~ial" = "Hejmara r~ê~zê"
+"Put your public key on the server (ssh-copy-id), so no password is asked" = "Kilîta xwe ya giştî li ser pêşkêşkar deyne (ssh-copy-id), da ku şîfre neyê pirsîn"
+# navigator/widgets/drives/link_manager/link_manager.py:259
+"Sh~a~re/dir" = "Pa~r~vekirin/dir"
 # navigator/widgets/drives/link_manager/link_manager.py:261
-"Empty: the container's working directory, or a device's /sdcard" = "Vala: peldanka xebatê ya konteynerê an /sdcard a amûrê"
-# navigator/widgets/drives/link_manager/link_manager.py:264
-"Re~m~ote" = "Depoya d~û~r"
-# navigator/widgets/drives/link_manager/link_manager.py:265
-"A remote's name, as rclone config set it up" = "Navê depoyeke dûr, wekî ku rclone config saz kiriye"
-# navigator/widgets/drives/link_manager/link_manager.py:268
-"Empty: the remote's root" = "Vala: koka depoyê"
+"End~p~oint" = "Xala ~d~awî"
+# navigator/widgets/drives/link_manager/link_manager.py:262
+"Access ~k~ey" = "Kilîta ~g~ihîştinê"
+# navigator/widgets/drives/link_manager/link_manager.py:269
+"Cont~a~iner" = "K~o~nteyner"
 # navigator/widgets/drives/link_manager/link_manager.py:270
-"Set up, change or remove remotes with rclone config, in a window" = "Depoyan bi rclone config di paceyekê de saz bike, biguherîne an rake"
-# navigator/widgets/drives/link_manager/link_manager.py:538
-"Type a host to connect to" = "Mêvandarê ji bo girêdanê binivîse"
-# navigator/widgets/drives/link_manager/link_manager.py:541
-"Type a URI to connect to" = "URI ya ji bo girêdanê binivîse"
-# navigator/widgets/drives/link_manager/link_manager.py:185
-"Remote shell" = "Şêla dûr"
+"Use~r~" = "Bi~k~arhêner"
+# navigator/widgets/drives/link_manager/link_manager.py:273
+"Se~r~ial" = "Hejmara r~ê~zê"
+# navigator/widgets/drives/link_manager/link_manager.py:276
+"Empty: the container's working directory, or a device's /sdcard" = "Vala: peldanka xebatê ya konteynerê an /sdcard a amûrê"
+# navigator/widgets/drives/link_manager/link_manager.py:279
+"Re~m~ote" = "Depoya d~û~r"
+# navigator/widgets/drives/link_manager/link_manager.py:280
+"A remote's name, as rclone config set it up" = "Navê depoyeke dûr, wekî ku rclone config saz kiriye"
 # navigator/widgets/drives/link_manager/link_manager.py:283
-"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Mînak mtp://Phone/, webdav://host/dir an gdrive://you@gmail.com/"
+"Empty: the remote's root" = "Vala: koka depoyê"
 # navigator/widgets/drives/link_manager/link_manager.py:285
+"Set up, change or remove remotes with rclone config, in a window" = "Depoyan bi rclone config di paceyekê de saz bike, biguherîne an rake"
+# navigator/widgets/drives/link_manager/link_manager.py:553
+"Type a host to connect to" = "Mêvandarê ji bo girêdanê binivîse"
+# navigator/widgets/drives/link_manager/link_manager.py:556
+"Type a URI to connect to" = "URI ya ji bo girêdanê binivîse"
+# navigator/widgets/drives/link_manager/link_manager.py:200
+"Remote shell" = "Şêla dûr"
+# navigator/widgets/drives/link_manager/link_manager.py:298
+"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Mînak mtp://Phone/, webdav://host/dir an gdrive://you@gmail.com/"
+# navigator/widgets/drives/link_manager/link_manager.py:300
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "Mînak mtp://Phone/, dav://host/dir an google-drive://you@gmail.com/"
-# navigator/widgets/drives/link_manager/link_manager.py:299
+# navigator/widgets/drives/link_manager/link_manager.py:314
 "New" = "Nû"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
+# navigator/widgets/drives/link_manager/link_manager.py:314, navigator/widgets/editor/commands.py:762
 "Save" = "Tomar"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Dixebite"
-# navigator/widgets/drives/link_manager/link_manager.py:389
+# navigator/widgets/drives/link_manager/link_manager.py:404
 "No device is attached (is USB debugging on?)" = "Tu amûr ne girêdayî ye (USB debugging vekirî ye?)"
-# navigator/widgets/drives/link_manager/link_manager.py:533
+# navigator/widgets/drives/link_manager/link_manager.py:548
 "Type a device's serial, or choose one below" = "Hejmara rêzê ya amûrê binivîse, an ji jêr hilbijêre"
-# navigator/widgets/drives/link_manager/link_manager.py:535
+# navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "Navê depoyê binivîse, an ji jêr hilbijêre"
-# navigator/widgets/drives/link_manager/link_manager.py:537
+# navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Navê konteynerê binivîse, an ji jêr hilbijêre"
-# navigator/widgets/drives/link_manager/link_manager.py:724
+# navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id ne sazkirî ye (bi klîentê OpenSSH re tê)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (HTTPS)" = "Bi TLS ~ş~îfre bike (HTTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "Bi TLS ~ş~îfre bike (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:390
+# navigator/widgets/drives/link_manager/link_manager.py:405
 "rclone has no remotes: Configure... sets one up" = "rclone depoyên dûr tune: Rêk bixe... yekê saz dike"
-# navigator/widgets/drives/link_manager/link_manager.py:391
+# navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Tu konteyner naxebite"
-# navigator/widgets/drives/link_manager/link_manager.py:632
+# navigator/widgets/drives/link_manager/link_manager.py:647
 "Type its URI, then New keeps it" = "URI ya wê binivîse, paşê Nû wê dihêle"
-# navigator/widgets/drives/link_manager/link_manager.py:642
+# navigator/widgets/drives/link_manager/link_manager.py:657
 "New connection" = "Girêdana nû"
-# navigator/widgets/drives/link_manager/link_manager.py:676
+# navigator/widgets/drives/link_manager/link_manager.py:691
 "\"{name}\" saved" = "\"{name}\" hat tomarkirin"
-# navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards ({n})..." = "Şa~n~din ({n})..."
-# navigator/widgets/drives/link_manager/link_manager.py:778
+# navigator/widgets/drives/link_manager/link_manager.py:793
 "\"{name}\" deleted" = "\"{name}\" hat jêbirin"
-# navigator/widgets/drives/link_manager/link_manager.py:189
+# navigator/widgets/drives/link_manager/link_manager.py:204
 "Remote shell: {protocol}" = "Şêla dûr: {protocol}"
-# navigator/widgets/drives/link_manager/link_manager.py:342
+# navigator/widgets/drives/link_manager/link_manager.py:357
 "Changed — Save keeps it" = "Guherî — Tomar bike wê dihêle"
-# navigator/widgets/drives/link_manager/link_manager.py:360, navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Girêdayî"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375
 "Configured" = "Sazkirî"
-# navigator/widgets/drives/link_manager/link_manager.py:667
+# navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "Girêdaneke din bi navê \"{name}\" heye"
-# navigator/widgets/drives/link_manager/link_manager.py:344
+# navigator/widgets/drives/link_manager/link_manager.py:359
 "Not saved — New keeps it" = "Nehat tomarkirin — Nû wê dihêle"
-# navigator/widgets/drives/link_manager/link_manager.py:574
+# navigator/widgets/drives/link_manager/link_manager.py:589
 "Save changes" = "Guhertinan tomar bike"
-# navigator/widgets/drives/link_manager/link_manager.py:760
+# navigator/widgets/drives/link_manager/link_manager.py:775
 "Key to copy" = "Kilîta kopîkirinê"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "Copy key" = "Kilîtê kopî bike"
-# navigator/widgets/drives/link_manager/link_manager.py:575
+# navigator/widgets/drives/link_manager/link_manager.py:590
 "Save changes to \"{name}\"?" = "Guhertinên \"{name}\" tomar bike?"
-# navigator/widgets/drives/link_manager/link_manager.py:771, navigator/widgets/drives/links_dialog/links_dialog.py:165
+# navigator/widgets/drives/link_manager/link_manager.py:786, navigator/widgets/drives/links_dialog/links_dialog.py:177
 "Delete the link \"{name}\"?" = "Girêdana \"{name}\" jê bibe?"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "There is no public key in {directory}. Make {key} (ed25519) and copy it?" = "Di {directory} de kilîta giştî tune. {key} (ed25519) çêke û kopî bike?"
-# navigator/widgets/drives/links_dialog/links_dialog.py:117, navigator/widgets/manager/manager/helpers.py:316
+# navigator/widgets/drives/links_dialog/links_dialog.py:126, navigator/widgets/manager/manager/helpers.py:343
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Girêdana nû ya ~G~Vfs/KIO (MTP, WebDAV...)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "Girêdana ~n~û ya SSH (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "New ~F~TP link..." = "Girêdana nû ya ~F~TP..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Girêdana nû ya S~M~B (parvekirina Windows)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~3~ link (Amazon S3)..." = "Girêdana nû ya S~3~ (Amazon S3)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:300
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Girêdana nû ya konteynera ~D~ocker..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:301
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
 "New ~P~odman container link..." = "Girêdana nû ya konteynera ~P~odman..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:302
+# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
 "New ~A~ndroid device link (adb)..." = "Girêdana nû ya amûra ~A~ndroid (adb)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:124
+# navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Girêdana nû"
 # navigator/widgets/drives/use_file.py:137
 "{n} file was changed. Upload it back?" = ["{n} pel hat guhertin. Paşve bar bike?", "{n} pel hatin guhertin. Paşve bar bike?"]
@@ -4028,9 +4060,9 @@ name = "Kurmancî"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} ji dema anîna wê ve li wir guherî. Li ser binivîse?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} hat guhertin. Paşve bar bike bo {place}?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:778, navigator/widgets/editor/edit_window/edit_window.py:1332 ...
 "Warning" = "Hişyarî"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:417 ...
 "Cannot write {path}: {error}" = "{path} nayê nivîsandin: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "Barkirin"
@@ -4046,7 +4078,7 @@ name = "Kurmancî"
 "Copy block" = "Blokê kopî bike"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "Blokê bar bike"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:104
 "Indent" = "Vekişîne"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "Vekişandinê rake"
@@ -4188,8 +4220,6 @@ name = "Kurmancî"
 "Save all" = "Hemû"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Dara projeyê"
-# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Pêşkêşkarê zimên"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Pirsgirêka paşê"
 # navigator/widgets/editor/commands.py:799
@@ -4208,63 +4238,63 @@ name = "Kurmancî"
 "Complete" = "Temam bike"
 # navigator/widgets/editor/commands.py:853
 "Parameter info" = "Agahiyên parametreyan"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:203
+# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
 "Rename symbol" = "Navê sembolê biguherîne"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:268
+# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
 "Code actions" = "Kiryarên kodê"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char} (U+{code:04X}) li ser rêza {line} bi {encoding} nayê nivîsandin"
-# navigator/widgets/editor/edit_window/edit_window.py:571
+# navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "Ne ji bo SmartPad"
-# navigator/widgets/editor/edit_window/edit_window.py:573
+# navigator/widgets/editor/edit_window/edit_window.py:586
 "Only for Markdown and HTML files" = "Tenê ji bo pelên Markdown û HTML"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "Bênav"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
+# navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "Tu blok nehatiye nîşankirin"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "Copy block to" = "Blokê kopî bike bo"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "File ~N~ame" = "~N~avê pelê"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "Paste from File" = "Ji pelê pê ve bike"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "~P~aste from" = "~P~ê ve bike ji"
-# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542
 "Open a File" = "Pelekî veke"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "Pelê wekî tomar bike"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "Pelê ~w~ekî tomar bike"
 # navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:618
+# navigator/widgets/editor/edit_window/edit_window.py:631
 "Drag to resize the preview" = "Ji bo guhertina mezinahiya pêşdîtinê bikişîne"
-# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+# navigator/widgets/editor/edit_window/edit_window.py:631, navigator/widgets/manager/manager/sides.py:280
 "Double-click to split them evenly" = "Ji bo parvekirina wekhev du caran bitikîne"
 # navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "Guhertin - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:779, navigator/widgets/manager/manager/encoding.py:552, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "Pelê {name}\njixwe heye.\nLi ser binivîse?"
-# navigator/widgets/editor/edit_window/edit_window.py:1121
+# navigator/widgets/editor/edit_window/edit_window.py:1141
 "Print {n} line?" = ["{n} rêzê çap bike?", "{n} rêzan çap bike?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1129
+# navigator/widgets/editor/edit_window/edit_window.py:1149
 "Cannot print: {error}" = "Nayê çapkirin: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:395
+# navigator/widgets/editor/edit_window/edit_window.py:399
 "Confirm file save" = "Tomarkirina pelê piştrast bike"
-# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "Rêzika lêgerînê nehat dîtin"
-# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1062, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Agahî"
-# navigator/widgets/editor/edit_window/edit_window.py:1042
+# navigator/widgets/editor/edit_window/edit_window.py:1062
 "{n} replace made" = ["{n} guhertin hat kirin", "{n} guhertin hatin kirin"]
-# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1206, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "{path} venabe: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:793
+# navigator/widgets/editor/edit_window/edit_window.py:806
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "Pelê {name}\nwekî tenê-xwendinê hatiye nîşankirin.\nDîsa jî biguherîne?"
-# navigator/widgets/editor/edit_window/edit_window.py:1313
+# navigator/widgets/editor/edit_window/edit_window.py:1333
 "File {name} was modified. Save?" = "Pelê {name} hat guhertin. Tomar bike?"
-# navigator/widgets/editor/edit_window/edit_window.py:396
+# navigator/widgets/editor/edit_window/edit_window.py:400
 "Save file {name}?" = "Pelê {name} tomar bike?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Ji bo vê karê blokên stûnî pêwîst in"
@@ -4334,15 +4364,15 @@ name = "Kurmancî"
 "Sa~v~e" = "~T~omar bike"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "Hin guhertin nehatin kirin: pelên ku divê bên afirandin, navên wan bên guhertin an bên jêbirin"
-# navigator/widgets/editor/file_editor/refactoring.py:161
+# navigator/widgets/editor/file_editor/refactoring.py:165
 "Formatting changed nothing" = "Formatkirinê tiştek neguherand"
-# navigator/widgets/editor/file_editor/refactoring.py:200, navigator/widgets/editor/file_editor/refactoring.py:195
+# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
 "This cannot be renamed" = "Navê vê nayê guhertin"
-# navigator/widgets/editor/file_editor/refactoring.py:202, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
+# navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "Navê ~n~û"
-# navigator/widgets/editor/file_editor/refactoring.py:212
+# navigator/widgets/editor/file_editor/refactoring.py:216
 "Nothing was renamed" = "Navê tiştekî nehat guhertin"
-# navigator/widgets/editor/file_editor/refactoring.py:248
+# navigator/widgets/editor/file_editor/refactoring.py:252
 "The language server offers nothing to do here" = "Pêşkêşkarê zimên li vir tiştekî pêşniyar nake"
 # navigator/widgets/editor/file_editor/symbols.py:113
 "This text is not open on a language server" = "Ev nivîs li ser pêşkêşkarê zimên ne vekirî ye"
@@ -4392,63 +4422,63 @@ name = "Kurmancî"
 "~S~ave with encoding" = "Bi kodkirinê ~t~omar bike"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "Pel tê nivîsandin"
-# navigator/widgets/editor/option_items.py:133
+# navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:128
+# navigator/widgets/editor/option_items.py:129
 "Img" = "Wên"
-# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:132
+# navigator/widgets/editor/option_items.py:133
 "RST" = "RST"
-# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+# navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "Nivîs"
-# navigator/widgets/editor/option_items.py:101
-"Insert or overwrite" = "Têxe an li ser binivîse"
-# navigator/widgets/editor/option_items.py:103
-"Indent new lines automatically" = "Rêzên nû xweber vekişîne"
-# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
-"Wrap" = "Pêç"
-# navigator/widgets/editor/option_items.py:108
-"Wrap lines at the right margin" = "Rêzan li kenarê rastê bipêçe"
-# navigator/widgets/editor/option_items.py:109
-"Brk" = "Kev"
-# navigator/widgets/editor/option_items.py:109
-"Close brackets automatically" = "Kevanan xweber bigire"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Hi" = "Ron"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Highlight the syntax" = "Hevoksaziyê reng bike"
-# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
-"Show hidden characters" = "Tîpên veşartî nîşan bide"
-# navigator/widgets/editor/option_items.py:150, navigator/settings.py
-"Wrap long lines" = "Rêzên dirêj bipêçe"
-# navigator/widgets/editor/option_items.py:100
-"Ovr" = "Ser"
-# navigator/widgets/editor/option_items.py:100
-"Ins" = "Têx"
 # navigator/widgets/editor/option_items.py:102
+"Insert or overwrite" = "Têxe an li ser binivîse"
+# navigator/widgets/editor/option_items.py:104
+"Indent new lines automatically" = "Rêzên nû xweber vekişîne"
+# navigator/widgets/editor/option_items.py:109, navigator/widgets/editor/option_items.py:154
+"Wrap" = "Pêç"
+# navigator/widgets/editor/option_items.py:109
+"Wrap lines at the right margin" = "Rêzan li kenarê rastê bipêçe"
+# navigator/widgets/editor/option_items.py:110
+"Brk" = "Kev"
+# navigator/widgets/editor/option_items.py:110
+"Close brackets automatically" = "Kevanan xweber bigire"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Hi" = "Ron"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Highlight the syntax" = "Hevoksaziyê reng bike"
+# navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156
+"Show hidden characters" = "Tîpên veşartî nîşan bide"
+# navigator/widgets/editor/option_items.py:154, navigator/settings.py
+"Wrap long lines" = "Rêzên dirêj bipêçe"
+# navigator/widgets/editor/option_items.py:101
+"Ovr" = "Ser"
+# navigator/widgets/editor/option_items.py:101
+"Ins" = "Têx"
+# navigator/widgets/editor/option_items.py:103
 "Line or column blocks" = "Blokên rêz an stûnan"
-# navigator/widgets/editor/option_items.py:107
+# navigator/widgets/editor/option_items.py:108
 "Tab types tab characters" = "Tab tîpên tabê dinivîse"
-# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+# navigator/widgets/editor/option_items.py:119, navigator/widgets/editor/option_items.py:159
 "File type for highlighting" = "Cureyê pelê ji bo ronîkirinê"
-# navigator/widgets/editor/option_items.py:149
-"View as text, hex or dump" = "Wekî nivîs, hex an dump bibîne"
 # navigator/widgets/editor/option_items.py:153
+"View as text, hex or dump" = "Wekî nivîs, hex an dump bibîne"
+# navigator/widgets/editor/option_items.py:157
 "Character encoding" = "Kodkirina tîpan"
-# navigator/widgets/editor/option_items.py:159
+# navigator/widgets/editor/option_items.py:163
 "Show the markup rendered" = "Nîşankirinê amadekirî nîşan bide"
-# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:115
+# navigator/widgets/editor/option_items.py:116
 "Split" = "Parç"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Hex" = "Hex"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Dump" = "Dump"
-# navigator/widgets/editor/preview_view/preview_view.py:138
+# navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Ji bo amadekirinê pir mezin e"
 # navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "Proje - {name}"
@@ -4610,7 +4640,7 @@ name = "Kurmancî"
 "Speed {n:,} file/s" = ["Lez {n:,} pel/s", "Lez {n:,} pel/s"]
 # navigator/widgets/file_ops/delete_progress/delete_progress.py:40
 "{done:,} of {total:,} ({percent}%)" = "{done:,} ji {total:,} ({percent}%)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:804
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Kilît"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
 "Name at least one recipient." = "Herî kêm wergirekî bi nav bike."
@@ -4752,11 +4782,11 @@ name = "Kurmancî"
 "This is the first page" = "Ev rûpela yekem e"
 # navigator/widgets/help/help_window/help_window.py:139
 "No link is selected" = "Tu girêdan nehatiye hilbijartin"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~O~riginal size" = "Mezinahiya ~e~sl"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "Pa~c~ked size" = "Mezin. ~g~ivaştî"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~R~atio" = "Rê~j~e"
 # navigator/widgets/manager/commands.py:29
 "View" = "Dîtin"
@@ -4766,7 +4796,7 @@ name = "Kurmancî"
 "Ren" = "Nav"
 # navigator/widgets/manager/commands.py:91
 "SymLnk" = "SemGir"
-# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:499
+# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:539
 "Attr" = "Taybet"
 # navigator/widgets/manager/commands.py:145
 "MkDir" = "Peld."
@@ -4810,7 +4840,7 @@ name = "Kurmancî"
 "Testing {name}" = "{name} tê ceribandin"
 # navigator/widgets/manager/manager/archives.py:250
 "No errors found in {name}" = "Di {name} de tu çewtî nehat dîtin"
-# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:535, navigator/widgets/manager/manager/encoding.py:786 ...
+# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:565, navigator/widgets/manager/manager/encoding.py:848 ...
 "and {n} more" = ["û {n} din", "û {n} din"]
 # navigator/widgets/manager/manager/archives.py:255
 "{n} error found in {name}:" = ["Di {name} de {n} çewtî hat dîtin:", "Di {name} de {n} çewtî hatin dîtin:"]
@@ -4824,203 +4854,203 @@ name = "Kurmancî"
 "Comparing files" = "Pel tên berhevkirin"
 # navigator/widgets/manager/manager/compare.py:91
 "Both panels show the same directory." = "Herdu panel heman peldankê nîşan didin."
-# navigator/widgets/manager/manager/copying.py:261
+# navigator/widgets/manager/manager/copying.py:263
 "To {path}" = "Bo {path}"
-# navigator/widgets/manager/manager/copying.py:66
+# navigator/widgets/manager/manager/copying.py:68
 "Print {n} file?" = ["{n} pel çap bike?", "{n} pel çap bike?"]
-# navigator/widgets/manager/manager/copying.py:250
-"~C~opy here" = "Li vir ~k~opî bike"
-# navigator/widgets/manager/manager/copying.py:251
-"~M~ove here" = "Li vir ~b~ar bike"
 # navigator/widgets/manager/manager/copying.py:252
-"~S~ymlink here" = "Li vir girêdana ~s~embolîk"
+"~C~opy here" = "Li vir ~k~opî bike"
 # navigator/widgets/manager/manager/copying.py:253
+"~M~ove here" = "Li vir ~b~ar bike"
+# navigator/widgets/manager/manager/copying.py:254
+"~S~ymlink here" = "Li vir girêdana ~s~embolîk"
+# navigator/widgets/manager/manager/copying.py:255
 "~R~elative symlink here" = "Li vir girêdana sembolîk a ~r~êjeyî"
-# navigator/widgets/manager/manager/copying.py:225
+# navigator/widgets/manager/manager/copying.py:227
 "Do you wish to move {n} file to the Trash?" = ["Ma tu dixwazî {n} pelî bibî selika çopê?", "Ma tu dixwazî {n} pelan bibî selika çopê?"]
-# navigator/widgets/manager/manager/copying.py:230
+# navigator/widgets/manager/manager/copying.py:232
 "Do you wish to delete {n} file?" = ["Ma tu dixwazî {n} pelî jê bibî?", "Ma tu dixwazî {n} pelan jê bibî?"]
-# navigator/widgets/manager/manager/copying.py:64
+# navigator/widgets/manager/manager/copying.py:66
 "Print file {name}?" = "Pelê {name} çap bike?"
-# navigator/widgets/manager/manager/copying.py:381
+# navigator/widgets/manager/manager/copying.py:404
 "Times, permissions or owner were not kept on {n} file: {path}: {reason}" = ["Dem, destûr an xwedî li ser {n} pelî nehatin parastin: {path}: {reason}", "Dem, destûr an xwedî li ser {n} pelan nehatin parastin, yê yekem {path}: {reason}"]
-# navigator/widgets/manager/manager/copying.py:223
+# navigator/widgets/manager/manager/copying.py:225
 "Do you wish to move {name} to the Trash?" = "Ma tu dixwazî {name} bibî selika çopê?"
-# navigator/widgets/manager/manager/copying.py:228
+# navigator/widgets/manager/manager/copying.py:230
 "Do you wish to delete {name}?" = "Ma tu dixwazî {name} jê bibî?"
-# navigator/widgets/manager/manager/copying.py:483, navigator/lib/appearance/palette.py
+# navigator/widgets/manager/manager/copying.py:514, navigator/lib/appearance/palette.py
 "Navigator" = "Navigator"
-# navigator/widgets/manager/manager/copying.py:584, navigator/widgets/manager/manager/copying.py:594
+# navigator/widgets/manager/manager/copying.py:622, navigator/widgets/manager/manager/copying.py:632
 "Finished" = "Qediya"
-# navigator/widgets/manager/manager/copying.py:594, navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:632, navigator/widgets/manager/manager/copying.py:624
 "Stopped" = "Hat rawestandin"
-# navigator/widgets/manager/manager/copying.py:516
+# navigator/widgets/manager/manager/copying.py:547
 "Waiting for an answer" = "Li benda bersivê"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:44
 "Failed" = "Bi ser neket"
-# navigator/widgets/manager/manager/copying.py:584
+# navigator/widgets/manager/manager/copying.py:622
 "Finished: {what}" = "Qediya: {what}"
-# navigator/widgets/manager/manager/copying.py:615, navigator/widgets/manager/manager/links.py:115
+# navigator/widgets/manager/manager/copying.py:653, navigator/widgets/manager/manager/links.py:124
 "Would you like to create directory {path}?" = "Ma tu dixwazî peldanka {path} biafirînî?"
-# navigator/widgets/manager/manager/copying.py:621
+# navigator/widgets/manager/manager/copying.py:659
 "There is not enough room\non {drive} to copy\nfile {name}. Copy other files?" = "Li {drive} ji bo kopîkirina\npelê {name} cih têrê\nnake. Pelên din kopî bike?"
-# navigator/widgets/manager/manager/copying.py:515
+# navigator/widgets/manager/manager/copying.py:546
 "Waiting for an answer: {what}" = "Li benda bersivê: {what}"
-# navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:624
 "Stopped: {what}" = "Hat rawestandin: {what}"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626
 "Failed: {what}" = "Bi ser neket: {what}"
-# navigator/widgets/manager/manager/copying.py:551
+# navigator/widgets/manager/manager/copying.py:582
 "Abort operation?" = "Karê rawestîne?"
-# navigator/widgets/manager/manager/copying.py:93
+# navigator/widgets/manager/manager/copying.py:95
 "Cannot print {name}: {reason}" = "{name} nayê çapkirin: {reason}"
-# navigator/widgets/manager/manager/encoding.py:388
+# navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Kontrolên hesabê tên hesabkirin"
-# navigator/widgets/manager/manager/encoding.py:572
+# navigator/widgets/manager/manager/encoding.py:602
 "Encrypting" = "Şîfrekirin"
-# navigator/widgets/manager/manager/encoding.py:631
+# navigator/widgets/manager/manager/encoding.py:685
 "Decrypting" = "Vekirina şîfreyê"
-# navigator/widgets/manager/manager/encoding.py:725
+# navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Veguherandin"
-# navigator/widgets/manager/manager/encoding.py:830
+# navigator/widgets/manager/manager/encoding.py:892
 "{n} file already exists.\nOK to overwrite it?" = ["{n} pel jixwe heye.\nLi ser binivîse?", "{n} pel jixwe hene.\nLi ser binivîse?"]
-# navigator/widgets/manager/manager/encoding.py:537
+# navigator/widgets/manager/manager/encoding.py:567
 "{n} file could not be read:" = ["{n} pel nehat xwendin:", "{n} pel nehatin xwendin:"]
-# navigator/widgets/manager/manager/encoding.py:812
+# navigator/widgets/manager/manager/encoding.py:874
 "{n} file converted" = ["{n} pel hat veguherandin", "{n} pel hatin veguherandin"]
-# navigator/widgets/manager/manager/encoding.py:813
+# navigator/widgets/manager/manager/encoding.py:875
 "{n} file already so" = ["{n} pel jixwe wisa ye", "{n} pel jixwe wisa ne"]
-# navigator/widgets/manager/manager/encoding.py:825
+# navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Nivîsê veguherîne"
-# navigator/widgets/manager/manager/encoding.py:848
+# navigator/widgets/manager/manager/encoding.py:910
 "wrong passphrase" = "rista şîfreyê çewt e"
-# navigator/widgets/manager/manager/encoding.py:850
+# navigator/widgets/manager/manager/encoding.py:912
 "no secret key for it" = "kilîta wê ya veşartî tune"
-# navigator/widgets/manager/manager/encoding.py:60
+# navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "{name} tê kodkirin"
-# navigator/widgets/manager/manager/encoding.py:113
+# navigator/widgets/manager/manager/encoding.py:119
 "Decoding {name}" = "{name} tê vekirin"
-# navigator/widgets/manager/manager/encoding.py:764
+# navigator/widgets/manager/manager/encoding.py:826
 "Convert them as root?" = "Wan wek root veguherîne?"
-# navigator/widgets/manager/manager/encoding.py:787
+# navigator/widgets/manager/manager/encoding.py:849
 "{n} file was refused permission:" = ["Destûr ji {n} pelî re nehat dayîn:", "Destûr ji {n} pelan re nehat dayîn:"]
-# navigator/widgets/manager/manager/encoding.py:806
+# navigator/widgets/manager/manager/encoding.py:868
 "looks binary" = "dudoyî xuya dike"
-# navigator/widgets/manager/manager/encoding.py:807
+# navigator/widgets/manager/manager/encoding.py:869
 "not UTF-8, and no encoding was chosen to read it as" = "ne UTF-8 ye, û tu kodkirin ji bo xwendina wê nehatiye hilbijartin"
-# navigator/widgets/manager/manager/encoding.py:810
+# navigator/widgets/manager/manager/encoding.py:872
 "too large" = "pir mezin"
-# navigator/widgets/manager/manager/encoding.py:816
+# navigator/widgets/manager/manager/encoding.py:878
 "{n} file left alone:" = ["{n} pel wekî xwe hat hiştin:", "{n} pel wekî xwe hatin hiştin:"]
-# navigator/widgets/manager/manager/encoding.py:817
+# navigator/widgets/manager/manager/encoding.py:879
 "{n} file could not be converted:" = ["{n} pel nehat veguherandin:", "{n} pel nehatin veguherandin:"]
-# navigator/widgets/manager/manager/encoding.py:279
+# navigator/widgets/manager/manager/encoding.py:298
 "The input file is too small to UU-Encode." = "Pelê têketinê ji bo kodkirina UU pir biçûk e."
-# navigator/widgets/manager/manager/encoding.py:431
+# navigator/widgets/manager/manager/encoding.py:457
 "{n} checksum file already exists.\nOK to overwrite it?" = ["{n} pelê kontrolê jixwe heye.\nLi ser binivîse?", "{n} pelên kontrolê jixwe hene.\nLi ser binivîse?"]
-# navigator/widgets/manager/manager/encoding.py:458
+# navigator/widgets/manager/manager/encoding.py:488
 "{n} checksum file could not be written:" = ["{n} pelê kontrolê nehat nivîsandin:", "{n} pelên kontrolê nehatin nivîsandin:"]
-# navigator/widgets/manager/manager/encoding.py:486
+# navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Kontrolên hesabê tên kontrolkirin"
-# navigator/widgets/manager/manager/encoding.py:589
+# navigator/widgets/manager/manager/encoding.py:621
 "Encrypt them as root?" = "Wan wek root şîfre bike?"
-# navigator/widgets/manager/manager/encoding.py:600
+# navigator/widgets/manager/manager/encoding.py:640
 "{n} file could not be encrypted:" = ["{n} pel nehat şîfrekirin:", "{n} pel nehatin şîfrekirin:"]
-# navigator/widgets/manager/manager/encoding.py:660
+# navigator/widgets/manager/manager/encoding.py:716
 "Decrypt them as root?" = "Şîfreya wan wek root veke?"
-# navigator/widgets/manager/manager/encoding.py:664
+# navigator/widgets/manager/manager/encoding.py:720
 "The passphrase is wrong. Type it again:" = "Rista şîfreyê çewt e. Dîsa binivîse:"
-# navigator/widgets/manager/manager/encoding.py:666
+# navigator/widgets/manager/manager/encoding.py:722
 "{n} file needs a passphrase:" = ["{n} pel rista şîfreyê dixwaze:", "{n} pel rista şîfreyê dixwazin:"]
-# navigator/widgets/manager/manager/encoding.py:693
+# navigator/widgets/manager/manager/encoding.py:750
 "{n} file could not be decrypted:" = ["Şîfreya {n} pelî venebû:", "Şîfreya {n} pelan venebû:"]
-# navigator/widgets/manager/manager/encoding.py:352
+# navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "{name} tê parçekirin"
-# navigator/widgets/manager/manager/encoding.py:442
+# navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Pelên kontrolê yên wan wek root binivîse?"
-# navigator/widgets/manager/manager/encoding.py:667
+# navigator/widgets/manager/manager/encoding.py:723
 "Passphrase" = "Rista şîfreyê"
-# navigator/widgets/manager/manager/encoding.py:808
+# navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "kodkirin nikare tîpa li {place} binivîse"
-# navigator/widgets/manager/manager/encoding.py:337
+# navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "{name} tê yekkirin"
-# navigator/widgets/manager/manager/encoding.py:639, navigator/widgets/manager/manager/manager.py:527
+# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
 "No encrypted file is tagged or at the cursor" = "Tu pelê şîfrekirî nehatiye nîşankirin an li cem nîşankerê nîne"
-# navigator/widgets/manager/manager/erasing.py:113
-"OK to move {n} file to the Trash?" = ["Bi rastî {n} pelî bibe selika çopê?", "Bi rastî {n} pelan bibe selika çopê?"]
 # navigator/widgets/manager/manager/erasing.py:115
+"OK to move {n} file to the Trash?" = ["Bi rastî {n} pelî bibe selika çopê?", "Bi rastî {n} pelan bibe selika çopê?"]
+# navigator/widgets/manager/manager/erasing.py:117
 "OK to delete {n} file?" = ["Bi rastî {n} pelî jê bibe?", "Bi rastî {n} pelan jê bibe?"]
-# navigator/widgets/manager/manager/helpers.py:97
+# navigator/widgets/manager/manager/helpers.py:115
 "Copy {n} file to {target}" = ["{n} pelî kopî bike bo {target}", "{n} pelan kopî bike bo {target}"]
-# navigator/widgets/manager/manager/helpers.py:238
+# navigator/widgets/manager/manager/helpers.py:256
 "Only on the local disk" = "Tenê li ser dîska herêmî"
 # navigator/widgets/manager/manager/helpers.py:38
 "T~y~pe" = "~C~ure"
-# navigator/widgets/manager/manager/helpers.py:94
+# navigator/widgets/manager/manager/helpers.py:112
 "Erase {n} file" = ["{n} pelî jê bibe", "{n} pelan jê bibe"]
-# navigator/widgets/manager/manager/helpers.py:96
+# navigator/widgets/manager/manager/helpers.py:114
 "Move {n} file to {target}" = ["{n} pelî bar bike bo {target}", "{n} pelan bar bike bo {target}"]
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
 "Simple" = "Sade"
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29
 "Detailed" = "Hûrgilî"
-# navigator/widgets/manager/manager/helpers.py:237
+# navigator/widgets/manager/manager/helpers.py:255
 "Not as root: the command runs as you" = "Ne wek root: ferman wek te dixebite"
-# navigator/widgets/manager/manager/helpers.py:274
+# navigator/widgets/manager/manager/helpers.py:292
 "~L~ink" = "~G~irêdan"
-# navigator/widgets/manager/manager/helpers.py:320
+# navigator/widgets/manager/manager/helpers.py:347
 "Needs the desktop's gio or KDE's kioclient command" = "Fermana gio ya sermaseyê an kioclient a KDE pêwîst e"
-# navigator/widgets/manager/manager/helpers.py:138
+# navigator/widgets/manager/manager/helpers.py:156
 "Hidden files are not shown" = "Pelên veşartî nayên nîşandan"
-# navigator/widgets/manager/manager/helpers.py:140
+# navigator/widgets/manager/manager/helpers.py:158
 "The directories below are shown the same way" = "Peldankên jêrîn bi heman awayî tên nîşandan"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~R~emove this folder" = "Vê peldankê ~r~ake"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~A~dd this folder" = "Vê peldankê ~z~êde bike"
-# navigator/widgets/manager/manager/helpers.py:91
+# navigator/widgets/manager/manager/helpers.py:109
 "Copy {name} to {target}" = "{name} kopî bike bo {target}"
-# navigator/widgets/manager/manager/helpers.py:117
+# navigator/widgets/manager/manager/helpers.py:135
 "Erasing the file" = "Pel tê jêbirin"
-# navigator/widgets/manager/manager/helpers.py:118
+# navigator/widgets/manager/manager/helpers.py:136
 "Erasing the directory" = "Peldank tê jêbirin"
-# navigator/widgets/manager/manager/helpers.py:119
+# navigator/widgets/manager/manager/helpers.py:137
 "Moving to the Trash" = "Diçe selika çopê"
-# navigator/widgets/manager/manager/helpers.py:120
+# navigator/widgets/manager/manager/helpers.py:138
 "Changing attributes of" = "Taybetiyên tên guhertin ên"
-# navigator/widgets/manager/manager/helpers.py:134
+# navigator/widgets/manager/manager/helpers.py:152
 "View mode: {mode}" = "Awayê dîtinê: {mode}"
-# navigator/widgets/manager/manager/helpers.py:186
+# navigator/widgets/manager/manager/helpers.py:204
 "Mounted now, not a bookmark" = "Niha girêdayî, ne nîşan"
-# navigator/widgets/manager/manager/helpers.py:188
+# navigator/widgets/manager/manager/helpers.py:206
 "Not there now" = "Niha ne li wir e"
-# navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/manager/manager/helpers.py:308
 "Not connected" = "Ne girêdayî"
-# navigator/widgets/manager/manager/helpers.py:88
+# navigator/widgets/manager/manager/helpers.py:106
 "Erase {name}" = "{name} jê bibe"
-# navigator/widgets/manager/manager/helpers.py:90
+# navigator/widgets/manager/manager/helpers.py:108
 "Move {name} to {target}" = "{name} bar bike bo {target}"
-# navigator/widgets/manager/manager/helpers.py:131
+# navigator/widgets/manager/manager/helpers.py:149
 "Sorted by {mode}, reversed" = "Li gorî {mode} rêzkirî, berevajî"
-# navigator/widgets/manager/manager/helpers.py:132
+# navigator/widgets/manager/manager/helpers.py:150
 "Sorted by {mode}" = "Li gorî {mode} rêzkirî"
-# navigator/widgets/manager/manager/helpers.py:136, navigator/widgets/manager/panel/modes.py:222
+# navigator/widgets/manager/manager/helpers.py:154, navigator/widgets/manager/panel/modes.py:223
 "Only files matching {mask} are shown" = "Tenê pelên li {mask} tên tên nîşandan"
-# navigator/widgets/manager/manager/helpers.py:325
+# navigator/widgets/manager/manager/helpers.py:352
 "~E~dit links..." = "~G~irêdanan biguherîne..."
-# navigator/widgets/manager/manager/helpers.py:311
+# navigator/widgets/manager/manager/helpers.py:329, navigator/widgets/manager/manager/helpers.py:338
 "Install {extra}" = "{extra} saz bike"
-# navigator/widgets/manager/manager/links.py:190
+# navigator/widgets/manager/manager/links.py:201
 "Find hard links" = "Li girêdanên hişk bigere"
-# navigator/widgets/manager/manager/links.py:321
+# navigator/widgets/manager/manager/links.py:332
 "{n} link was left as it was:" = ["{n} girêdan wekî xwe hat hiştin:", "{n} girêdan wekî xwe hatin hiştin:"]
-# navigator/widgets/manager/manager/links.py:203, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
+# navigator/widgets/manager/manager/links.py:214, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
 "Cancel search?" = "Lêgerînê betal bike?"
-# navigator/widgets/manager/manager/links.py:216, navigator/widgets/manager/manager/links.py:222
+# navigator/widgets/manager/manager/links.py:227, navigator/widgets/manager/manager/links.py:233
 "Links: {name}" = "Girêdan: {name}"
-# navigator/widgets/manager/manager/links.py:221
+# navigator/widgets/manager/manager/links.py:232
 "{found} of {count} names found" = "{found} ji {count} navan hatin dîtin"
-# navigator/widgets/manager/manager/links.py:307
+# navigator/widgets/manager/manager/links.py:318
 "a link on the way would lead elsewhere" = "girêdaneke li ser rê dê bibira derekî din"
 # navigator/widgets/manager/manager/listings.py:113
 "Panelize" = "Bike panel"
@@ -5054,7 +5084,7 @@ name = "Kurmancî"
 "Only in a file panel, not beside it" = "Tenê di panela pelan de, ne li kêleka wê"
 # navigator/widgets/manager/manager/manager.py:484
 "No files are tagged, and the cursor is on none" = "Tu pel nehatine nîşankirin, û nîşanker li ser tu pelî nîne"
-# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:398
+# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:416
 "The command line holds text: the key edits it" = "Rêza fermanê nivîs dihewîne: bişkok wê diguherîne"
 # navigator/widgets/manager/manager/manager.py:486
 "This drive cannot be written to" = "Li ser vê dîskê nayê nivîsandin"
@@ -5080,7 +5110,7 @@ name = "Kurmancî"
 "fzf is not installed, or the shell is not bash or zsh" = "fzf ne sazkirî ye, an şêl ne bash an zsh e"
 # navigator/widgets/manager/manager/manager.py:513, navigator/widgets/manager/manager/manager.py:713, navigator/widgets/manager/manager/manager.py:740
 "The cursor is not on a file" = "Nîşanker ne li ser pelekî ye"
-# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:381
+# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:399
 "Neither GIO nor KIO is installed" = "Ne GIO û ne jî KIO sazkirî ye"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Sermaseyeke grafîkî ji bo vekirina wê tune"
@@ -5116,7 +5146,7 @@ name = "Kurmancî"
 "The file clipboard is empty" = "Panoya pelan vala ye"
 # navigator/widgets/manager/manager/manager.py:669
 "File Manager Setup's Del erases is off" = "Di Rêkxistina Rêveberê pelan de Del jê dibe girtî ye"
-# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:339
+# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:349
 "The cursor is on no file" = "Nîşanker li ser tu pelî nîne"
 # navigator/widgets/manager/manager/manager.py:688
 "Not inside an archive" = "Ne di nav arşîvê de"
@@ -5138,15 +5168,15 @@ name = "Kurmancî"
 "Remembered directories" = "Peldankên di bîrê de"
 # navigator/widgets/manager/manager/navigation.py:220
 "~C~lose tree" = "Darê ~b~igire"
-# navigator/widgets/manager/manager/navigation.py:354
+# navigator/widgets/manager/manager/navigation.py:362
 "Bookmarks" = "Nîşan"
 # navigator/widgets/manager/manager/navigation.py:131
 "Store this directory\nas bookmark {slot}?" = "Vê peldankê\nwekî nîşana {slot} tomar bike?"
-# navigator/widgets/manager/manager/navigation.py:339
+# navigator/widgets/manager/manager/navigation.py:340
 "A place inside an archive cannot be bookmarked" = "Cihek di nav arşîvê de nabe nîşan"
 # navigator/widgets/manager/manager/navigation.py:178
 "and below" = "û jêr"
-# navigator/widgets/manager/manager/navigation.py:357
+# navigator/widgets/manager/manager/navigation.py:365
 "Label" = "Nav"
 # navigator/widgets/manager/manager/navigation.py:186
 "Forget" = "Ji bîr bike"
@@ -5156,41 +5186,41 @@ name = "Kurmancî"
 "No directory has settings of its own" = "Tu peldank mîhengên xwe tune"
 # navigator/widgets/manager/manager/navigation.py:77
 "Directory {place} is not there" = "Peldanka {place} tune"
-# navigator/widgets/manager/manager/opening.py:448
+# navigator/widgets/manager/manager/opening.py:469
 "~I~nternal editor" = "~E~dîtora hundirîn"
-# navigator/widgets/manager/manager/opening.py:543, navigator/widgets/manager/manager/opening.py:592
+# navigator/widgets/manager/manager/opening.py:564, navigator/widgets/manager/manager/opening.py:613
 "No such directory" = "Peldankeke wiha tune"
-# navigator/widgets/manager/manager/opening.py:606
+# navigator/widgets/manager/manager/opening.py:627
 "$EDITOR edits a file on another drive only once it is there" = "$EDITOR pelekî li ser dîskeke din tenê dema ew li wir e diguherîne"
-# navigator/widgets/manager/manager/opening.py:450
+# navigator/widgets/manager/manager/opening.py:471
 "Choose editor" = "Edîtorê hilbijêre"
-# navigator/widgets/manager/manager/opening.py:74
+# navigator/widgets/manager/manager/opening.py:76
 "Reading file attributes" = "Taybetiyên pelan tên xwendin"
-# navigator/widgets/manager/manager/opening.py:349, navigator/widgets/manager/manager/opening.py:279, navigator/widgets/manager/manager/opening.py:297 ...
+# navigator/widgets/manager/manager/opening.py:370, navigator/widgets/manager/manager/opening.py:300, navigator/widgets/manager/manager/opening.py:318 ...
 "Cannot view file" = "Pel nayê dîtin"
-# navigator/widgets/manager/manager/opening.py:298, navigator/widgets/manager/manager/opening.py:273, navigator/widgets/manager/manager/opening.py:312
+# navigator/widgets/manager/manager/opening.py:319, navigator/widgets/manager/manager/opening.py:294, navigator/widgets/manager/manager/opening.py:333
 "{name}: not a dBase or SQLite file" = "{name}: ne pelê dBase an SQLite e"
 # navigator/widgets/manager/manager/panel_options.py:97
 "Branch: {path}" = "Şax: {path}"
-# navigator/widgets/manager/manager/renaming.py:248
+# navigator/widgets/manager/manager/renaming.py:269, navigator/widgets/manager/manager/renaming.py:240, navigator/widgets/manager/manager/renaming.py:104
 "Rename" = "Nav biguherîne"
-# navigator/widgets/manager/manager/renaming.py:100
+# navigator/widgets/manager/manager/renaming.py:112
 "a name cannot hold a /" = "nav nikare / bihewîne"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "Ji bo guhertina mezinahiya panelan bikişîne"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "Rêveberê pelan {left},{right}"
-# navigator/widgets/manager/manager/undo_trash.py:300
+# navigator/widgets/manager/manager/undo_trash.py:348
 "Do you wish to empty the Trash?\n{n} item will be erased for good." = ["Ma tu dixwazî selika çopê vala bikî?\n{n} tişt dê bi temamî bê jêbirin.", "Ma tu dixwazî selika çopê vala bikî?\n{n} tişt dê bi temamî bên jêbirin."]
-# navigator/widgets/manager/manager/undo_trash.py:133
+# navigator/widgets/manager/manager/undo_trash.py:161
 "{n} entry changed since the copy, kept:" = ["{n} tomar ji kopîkirinê ve guherî, hat hiştin:", "{n} tomar ji kopîkirinê ve guherîn, hatin hiştin:"]
-# navigator/widgets/manager/manager/undo_trash.py:217
+# navigator/widgets/manager/manager/undo_trash.py:250
 "{name} is not empty any more" = "{name} êdî ne vala ye"
-# navigator/widgets/manager/manager/undo_trash.py:219
+# navigator/widgets/manager/manager/undo_trash.py:252
 "Cannot remove directory {name}: {error}" = "Peldanka {name} nayê rakirin: {error}"
-# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:651
+# navigator/widgets/manager/manager/undo_trash.py:346, navigator/widgets/manager/manager/undo_trash.py:350, navigator/widgets/shell/commands.py:651
 "Empty Trash" = "Selika çopê vala bike"
-# navigator/widgets/manager/manager/undo_trash.py:298
+# navigator/widgets/manager/manager/undo_trash.py:346
 "The Trash is empty" = "Selika çopê vala ye"
 # navigator/widgets/manager/panel/drag.py:80
 "{n} selected file" = ["{n} pelê hilbijartî", "{n} pelên hilbijartî"]
@@ -5200,7 +5230,7 @@ name = "Kurmancî"
 "No files selected" = "Tu pel nehatine hilbijartin"
 # navigator/widgets/manager/panel/info_lines.py:59
 "~{n:,}({packed:,})~ byte" = ["~{n:,}({packed:,})~ bayt", "~{n:,}({packed:,})~ bayt"]
-# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1173
+# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1211
 "~{n:,}~ free byte on ~{mount}" = ["~{n:,}~ bayt vala li ser ~{mount}", "~{n:,}~ bayt vala li ser ~{mount}"]
 # navigator/widgets/manager/panel/info_lines.py:137
 "~Packed:~ {packed} ~Ratio:~ {ratio}" = "~Givaştî:~ {packed} ~Rêje:~ {ratio}"
@@ -5210,37 +5240,37 @@ name = "Kurmancî"
 "an unknown place" = "cihekî nenas"
 # navigator/widgets/manager/panel/info_lines.py:157, navigator/widgets/manager/panel/info_lines.py:226
 "From {path}, deleted {when}" = "Ji {path}, jêbirî {when}"
-# navigator/widgets/manager/panel/modes.py:213
+# navigator/widgets/manager/panel/modes.py:214
 "A read-only file system: nothing here can be changed" = "Pergaleke pelan a tenê-xwendinê: li vir tu tişt nayê guhertin"
-# navigator/widgets/manager/panel/modes.py:284
-"The file's name" = "Navê pelê"
-# navigator/widgets/manager/panel/modes.py:285
-"The file's size" = "Mezinahiya pelê"
-# navigator/widgets/manager/panel/modes.py:286
-"The size packed in the archive" = "Mezinahiya givaştî di arşîvê de"
-# navigator/widgets/manager/panel/modes.py:287
-"The packed size as a percentage of the original" = "Mezinahiya givaştî wekî rêjeya ya esl"
 # navigator/widgets/manager/panel/modes.py:288
-"Permissions: the owner's, the group's and others'" = "Destûr: yên xwedî, kom û yên din"
+"The file's name" = "Navê pelê"
 # navigator/widgets/manager/panel/modes.py:289
-"How many names the file has: its hard links" = "Pel çend navan heye: girêdanên wê yên hişk"
+"The file's size" = "Mezinahiya pelê"
 # navigator/widgets/manager/panel/modes.py:290
-"The owner and group" = "Xwedî û kom"
+"The size packed in the archive" = "Mezinahiya givaştî di arşîvê de"
 # navigator/widgets/manager/panel/modes.py:291
+"The packed size as a percentage of the original" = "Mezinahiya givaştî wekî rêjeya ya esl"
+# navigator/widgets/manager/panel/modes.py:292
+"Permissions: the owner's, the group's and others'" = "Destûr: yên xwedî, kom û yên din"
+# navigator/widgets/manager/panel/modes.py:293
+"How many names the file has: its hard links" = "Pel çend navan heye: girêdanên wê yên hişk"
+# navigator/widgets/manager/panel/modes.py:294
+"The owner and group" = "Xwedî û kom"
+# navigator/widgets/manager/panel/modes.py:295
 "When the file was last modified" = "Pel cara dawî kengî hat guhertin"
-# navigator/widgets/manager/panel/modes.py:216
+# navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "Ev peldank rêzkirin, dîtin û maska pelê ya xwe dihêle"
-# navigator/widgets/manager/panel/modes.py:233
+# navigator/widgets/manager/panel/modes.py:234
 "{n} commit ahead of its upstream" = ["{n} commit li pêşiya jor", "{n} commit li pêşiya jor"]
-# navigator/widgets/manager/panel/modes.py:235
+# navigator/widgets/manager/panel/modes.py:236
 "{n} commit behind its upstream" = ["{n} commit li paş jor", "{n} commit li paş jor"]
-# navigator/widgets/manager/panel/modes.py:174
+# navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "Tikandin li gorî {order} rêz dike"
-# navigator/widgets/manager/panel/modes.py:218
+# navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "Bi mîhengên ji bo {path} û jêr hatine bîranîn tê nîşandan"
-# navigator/widgets/manager/panel/modes.py:229
+# navigator/widgets/manager/panel/modes.py:230
 "Git work tree, HEAD detached at {commit}" = "Dara xebatê ya Git, HEAD li {commit} veqetandî"
-# navigator/widgets/manager/panel/modes.py:231
+# navigator/widgets/manager/panel/modes.py:232
 "Git work tree, on {branch}" = "Dara xebatê ya Git, li ser {branch}"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "Ji ~p~anoyê pê ve bike"
@@ -5288,21 +5318,21 @@ name = "Kurmancî"
 "View mode: simple, detailed or list" = "Awayê dîtinê: sade, hûrgilî an lîste"
 # navigator/widgets/manager/panel/option_items.py:57
 "Sort order" = "Rêzkirin"
-# navigator/widgets/manager/panel/painting.py:192
+# navigator/widgets/manager/panel/painting.py:215
 "R/O" = "R/O"
-# navigator/widgets/manager/panel/painting.py:466
+# navigator/widgets/manager/panel/painting.py:503
 "Reading directory..." = "Peldank tê xwendin..."
-# navigator/widgets/manager/panel/painting.py:497, navigator/lib/drives/base.py
+# navigator/widgets/manager/panel/painting.py:537, navigator/lib/drives/base.py
 "Packed" = "Givaştî"
-# navigator/widgets/manager/panel/painting.py:498
+# navigator/widgets/manager/panel/painting.py:538
 "%" = "%"
-# navigator/widgets/manager/panel/panel.py:1154
+# navigator/widgets/manager/panel/panel.py:1192
 "Clipboard: ~{n}~ file to move" = ["Pano: ~{n}~ pel ji bo barkirinê", "Pano: ~{n}~ pel ji bo barkirinê"]
-# navigator/widgets/manager/panel/panel.py:1156
+# navigator/widgets/manager/panel/panel.py:1194
 "Clipboard: ~{n}~ file to copy" = ["Pano: ~{n}~ pel ji bo kopîkirinê", "Pano: ~{n}~ pel ji bo kopîkirinê"]
-# navigator/widgets/manager/panel/panel.py:1164
+# navigator/widgets/manager/panel/panel.py:1202
 "Total: ~{n:,}~ file with {total}" = ["Giştî: ~{n:,}~ pel bi {total}", "Giştî: ~{n:,}~ pel bi {total}"]
-# navigator/widgets/manager/panel/panel.py:1175
+# navigator/widgets/manager/panel/panel.py:1213
 "~{size}~ free on ~{mount}" = "~{size}~ vala li ser ~{mount}"
 # navigator/widgets/manager/panel/quick_search.py:106
 "Search:" = "Lê bigere:"
@@ -5440,6 +5470,38 @@ name = "Kurmancî"
 "Cannot make {path}: {error}" = "{path} nayê çêkirin: {error}"
 # navigator/widgets/setup/key_bindings_dialog/key_bindings_dialog.py:160
 "{key} is the global key for {command}, which is\nlooked at first. Bind it here anyway?" = "{key} bişkoka giştî ya {command} e, ku\npêşî lê tê nêrîn. Dîsa jî li vir girê bide?"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:59, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:75
+"No plugins" = "Pêvek tune"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:76
+"No release of it is for this Navigator, Python or machine." = "Ji bo vî Navigatorî, Python an makîneyê weşanek wê tune."
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:52
+"(installed: {version})" = "(sazkirî: {version})"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:34
+"Removed after a restart" = "Bi vekirina nû jê diçe"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:36
+"Off after a restart" = "Bi vekirina nû girtî"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:38
+"On after a restart" = "Bi vekirina nû çalak"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:46
+"Not for this Navigator" = "Ne ji bo vî Navigatorî"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:169
+"{source} comes from no plugin index, and a plugin runs with your rights. Install it?" = "{source} ne ji pêristeke pêvekan tê, û pêvek bi mafên te dixebite. Saz bike?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:77
+"Changes take effect when Navigator restarts." = "Guhertin dema Navigator ji nû ve were vekirin bi bandor dibin."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:40
+"{version} after a restart" = "{version} bi vekirina nû"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:183
+"Reading the plugin index" = "Pêristeya pêvekan tê xwendin"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:162, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:170
+"Install plugin" = "Pêvekê saz bike"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:163
+"~W~heel, zip or https:// address" = "~P~elê wheel, zip an navnîşana https://"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:198
+"Installing {name}" = "{name} tê sazkirin"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:149
+"Also remove its settings, tables and files?" = "Mîheng, tablo û pelên wê jî rake?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:145
+"Remove {name}?" = "{name} rake?"
 # navigator/widgets/setup/savers_page/savers_page.py:33
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Parastinên ku dema dîmender bêhna xwe vedide dor digirin; Rake ya li cem nîşankerê derdixe"
 # navigator/widgets/setup/savers_page/savers_page.py:34
@@ -5496,7 +5558,7 @@ name = "Kurmancî"
 "Open project" = "Projeyê veke"
 # navigator/widgets/shell/commands.py:168
 "Open recent project" = "Projeya dawî veke"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:477, navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
 "Projects" = "Proje"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Girê bide"
@@ -5548,65 +5610,65 @@ name = "Kurmancî"
 "Screen Rest" = "Bêhnvedana dîmenderê"
 # navigator/widgets/shell/commands.py:784
 "System Setup" = "Rêkxistina pergalê"
-# navigator/widgets/shell/commands.py:825
+# navigator/widgets/shell/commands.py:833
 "File Manager Setup" = "Rêkxistina rêveberê pelan"
-# navigator/widgets/shell/commands.py:831
+# navigator/widgets/shell/commands.py:839
 "Information Panel" = "Panela agahiyê"
-# navigator/widgets/shell/commands.py:837
+# navigator/widgets/shell/commands.py:845
 "Column Defaults" = "Pêşdanasînên stûnan"
-# navigator/widgets/shell/commands.py:843
+# navigator/widgets/shell/commands.py:851
 "Highlight Groups" = "Komên ronîkirinê"
-# navigator/widgets/shell/commands.py:849
+# navigator/widgets/shell/commands.py:857
 "Quick Run File" = "Pelê xebitandina bilez"
-# navigator/widgets/shell/commands.py:855
+# navigator/widgets/shell/commands.py:863
 "Extension File" = "Pelê paşgiran"
-# navigator/widgets/shell/commands.py:861
-"Highlight File" = "Pelê ronîkirinê"
 # navigator/widgets/shell/commands.py:869
-"Language Servers File" = "Pelê pêşkêşkarên zimên"
+"Highlight File" = "Pelê ronîkirinê"
 # navigator/widgets/shell/commands.py:877
+"Language Servers File" = "Pelê pêşkêşkarên zimên"
+# navigator/widgets/shell/commands.py:885
 "Macro File" = "Pelê makroyan"
-# navigator/widgets/shell/commands.py:883
+# navigator/widgets/shell/commands.py:891
 "Viewers" = "Nîşander"
-# navigator/widgets/shell/commands.py:889
+# navigator/widgets/shell/commands.py:897
 "Editors" = "Edîtor"
-# navigator/widgets/shell/commands.py:907
+# navigator/widgets/shell/commands.py:915
 "Panel Defaults" = "Pêşdanasînên panelê"
-# navigator/widgets/shell/commands.py:917
+# navigator/widgets/shell/commands.py:925
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:929
-"Term" = "Term"
 # navigator/widgets/shell/commands.py:937
+"Term" = "Term"
+# navigator/widgets/shell/commands.py:945
 "Docker shell" = "Şêla Docker"
-# navigator/widgets/shell/commands.py:944
-"Podman shell" = "Şêla Podman"
 # navigator/widgets/shell/commands.py:952
+"Podman shell" = "Şêla Podman"
+# navigator/widgets/shell/commands.py:960
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:961
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:968
-"Podman" = "Podman"
-# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
-"Android" = "Android"
 # navigator/widgets/shell/commands.py:987
+"Docker" = "Docker"
+# navigator/widgets/shell/commands.py:994
+"Podman" = "Podman"
+# navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
+"Android" = "Android"
+# navigator/widgets/shell/commands.py:1013
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:996
+# navigator/widgets/shell/commands.py:1022
 "Discon" = "Qet bike"
-# navigator/widgets/shell/commands.py:1005
+# navigator/widgets/shell/commands.py:1031
 "Unroot" = "Bê root"
-# navigator/widgets/shell/commands.py:1014
+# navigator/widgets/shell/commands.py:1040
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1029
+# navigator/widgets/shell/commands.py:1055
 "Comms" = "Ragihandin"
-# navigator/widgets/shell/commands.py:1037
+# navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1046
+# navigator/widgets/shell/commands.py:1072
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1058
+# navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1066
+# navigator/widgets/shell/commands.py:1092
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1077
+# navigator/widgets/shell/commands.py:1103
 "Backgr" = "Paşperde"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Şêla root: ferman wek root dixebitin heta ku gihîştina root bê girtin"
@@ -5694,7 +5756,7 @@ name = "Kurmancî"
 "It closes after {n} idle minute" = ["Piştî {n} deqe bêkarî tê girtin", "Piştî {n} deqe bêkarî tê girtin"]
 # navigator/widgets/shell/root_mark.py:60
 "Click, or {menu}, to close it now" = "Ji bo niha girtinê bitikîne, an {menu}"
-# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:544
+# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "Gihîştina ~r~oot bigire"
 # navigator/widgets/shell/service_list/service_list.py:46
 "Unit" = "Yeke"
@@ -5774,111 +5836,109 @@ name = "Kurmancî"
 "Not a palette:\n{error}" = "Ne palet e:\n{error}"
 # navigator/widgets/shell/shell/console_keys.py:75
 "Use arrows to move area\nUse Shift-Arrows to change area size\n\nAfter selecting press Enter to place\narea image into the clipboard" = "Ji bo barkirina qadê tîran bi kar bîne\nJi bo guhertina mezinahiya qadê Shift-tîran\n\nPiştî hilbijartinê Enter bitikîne da ku\nwêneyê qadê bikeve panoyê"
-# navigator/widgets/shell/shell/links.py:471, navigator/widgets/shell/shell/links.py:464
+# navigator/widgets/shell/shell/links.py:485, navigator/widgets/shell/shell/links.py:478
 "Disconnect" = "Qet bike"
-# navigator/widgets/shell/shell/links.py:545
+# navigator/widgets/shell/shell/links.py:559
 "End root access now; the console goes back to your own shell" = "Gihîştina root niha biqedîne; konsol vedigere şêla te"
-# navigator/widgets/shell/shell/links.py:227, navigator/widgets/shell/shell/links.py:509
-"{protocol} link" = "Girêdana {protocol}"
-# navigator/widgets/shell/shell/links.py:462
+# navigator/widgets/shell/shell/links.py:476
 "Close the {protocol} connection to {host}?" = "Girêdana {protocol} bi {host} re bigire?"
-# navigator/widgets/shell/shell/links.py:504
+# navigator/widgets/shell/shell/links.py:518
 "Remote drive {name} is not accessible: {reason}" = "Dîska dûr {name} nayê gihîştin: {reason}"
-# navigator/widgets/shell/shell/links.py:260
+# navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Şîfre di kilîtdankê de nehat tomarkirin: {reason}"
-# navigator/widgets/shell/shell/links.py:281
+# navigator/widgets/shell/shell/links.py:295
 "Wrong password for rclone's configuration. Try again:" = "Şîfreya veavakirina rclone çewt e. Dîsa biceribîne:"
-# navigator/widgets/shell/shell/links.py:282
+# navigator/widgets/shell/shell/links.py:296
 "Password for rclone's configuration:" = "Şîfreya veavakirina rclone:"
-# navigator/widgets/shell/shell/links.py:293
+# navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "Rista şîfreyê ya {key} çewt e. Dîsa biceribîne:"
-# navigator/widgets/shell/shell/links.py:294
+# navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "Rista şîfreyê ya {key}:"
-# navigator/widgets/shell/shell/links.py:276
+# navigator/widgets/shell/shell/links.py:290
 "Wrong secret key for {who}. Try again:" = "Kilîta veşartî ya {who} çewt e. Dîsa biceribîne:"
-# navigator/widgets/shell/shell/links.py:277
+# navigator/widgets/shell/shell/links.py:291
 "Secret key for {who}:" = "Kilîta veşartî ya {who}:"
-# navigator/widgets/shell/shell/links.py:252
+# navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "Bi {protocol} bi {host} ve tê girêdan"
-# navigator/widgets/shell/shell/links.py:284
+# navigator/widgets/shell/shell/links.py:298
 "Wrong {protocol} password for {who}. Try again:" = "Şîfreya {protocol} ya {who} çewt e. Dîsa biceribîne:"
-# navigator/widgets/shell/shell/links.py:285
+# navigator/widgets/shell/shell/links.py:299
 "{protocol} password for {who}:" = "Şîfreya {protocol} ya {who}:"
-# navigator/widgets/shell/shell/links.py:577
+# navigator/widgets/shell/shell/links.py:591
 "The console could not be made root's: {reason}" = "Konsol nebû ya root: {reason}"
 # navigator/widgets/shell/shell/running.py:237
 "Elapsed time: {time}" = "Dema derbasbûyî: {time}"
 # navigator/widgets/shell/shell/running.py:197
 "No file manager is open to panelize into" = "Tu rêveberê pelan ji bo panelkirinê vekirî nîne"
-# navigator/widgets/shell/shell/shell.py:309
+# navigator/widgets/shell/shell/shell.py:319
 "Interface Setup hides the command line" = "Rêkxistina Navrûyê rêza fermanê vedişêre"
-# navigator/widgets/shell/shell/shell.py:310
+# navigator/widgets/shell/shell/shell.py:320
 "No file panels are open" = "Tu panelên pelan vekirî nînin"
-# navigator/widgets/shell/shell/shell.py:348
+# navigator/widgets/shell/shell/shell.py:358
 "No connection is open" = "Tu girêdan vekirî nîne"
-# navigator/widgets/shell/shell/shell.py:363
+# navigator/widgets/shell/shell/shell.py:381
 "No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "Rê bo root tune: di Rêkxistina pergalê de Gihîştina root Qet pêşkêş neke ye, an sudo û pkexec tune"
-# navigator/widgets/shell/shell/shell.py:413
+# navigator/widgets/shell/shell/shell.py:431
 "A command is still running" = "Fermanek hê dixebite"
-# navigator/widgets/shell/shell/shell.py:308
+# navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Tenê edîtor dîtinan heye"
-# navigator/widgets/shell/shell/shell.py:314
+# navigator/widgets/shell/shell/shell.py:324
 "There is no /proc to read processes from" = "/proc ji bo xwendina proseyan tune"
-# navigator/widgets/shell/shell/shell.py:322
+# navigator/widgets/shell/shell/shell.py:332
 "There is no /proc/stat to read the processors from" = "/proc/stat ji bo xwendina pêvajoyan tune"
-# navigator/widgets/shell/shell/shell.py:357
+# navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Tu gihîştina root vekirî nîne"
-# navigator/widgets/shell/shell/shell.py:362
+# navigator/widgets/shell/shell/shell.py:380
 "Navigator runs as root already" = "Navigator jixwe wek root dixebite"
-# navigator/widgets/shell/shell/shell.py:367
+# navigator/widgets/shell/shell/shell.py:385
 "Nothing is running in the background" = "Di paşperdeyê de tiştek naxebite"
-# navigator/widgets/shell/shell/shell.py:387
+# navigator/widgets/shell/shell/shell.py:405
 "Only in a file panel or the console" = "Tenê di panela pelan an konsolê de"
-# navigator/widgets/shell/shell/shell.py:395
+# navigator/widgets/shell/shell/shell.py:413
 "File Manager Setup's Space toggles is off" = "Di Rêkxistina Rêveberê pelan de Space diguherîne girtî ye"
-# navigator/widgets/shell/shell/shell.py:408
+# navigator/widgets/shell/shell/shell.py:426
 "The command line is empty" = "Rêza fermanê vala ye"
-# navigator/widgets/shell/shell/shell.py:412
+# navigator/widgets/shell/shell/shell.py:430
 "File Manager Setup's Use arrows is off" = "Di Rêkxistina Rêveberê pelan de Tîran bikar bîne girtî ye"
-# navigator/widgets/shell/shell/shell.py:354
+# navigator/widgets/shell/shell/shell.py:372
 "The {command} command is not installed" = "Fermana {command} ne sazkirî ye"
-# navigator/widgets/shell/shell/shell.py:419
+# navigator/widgets/shell/shell/shell.py:437
 "The shell cannot complete" = "Şêl nikare temam bike"
-# navigator/widgets/shell/shell/shell.py:197
+# navigator/widgets/shell/shell/shell.py:199
 "No desktop has been saved" = "Tu sermase nehatiye tomarkirin"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "User menu (global)" = "Menûya bikarhêner (giştî)"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "Local menu" = "Menûya herêmî"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "User menu (local)" = "Menûya bikarhêner (herêmî)"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "Global menu" = "Menûya giştî"
 # navigator/widgets/shell/shell/user_menu.py:111
 "Cannot edit {path}: {error}" = "{path} nayê guhertin: {error}"
 # navigator/widgets/shell/shell/user_menu.py:138
 "File {name} not found" = "Pelê {name} nehat dîtin"
-# navigator/widgets/shell/shell/user_menu.py:293
+# navigator/widgets/shell/shell/user_menu.py:295
 "Cannot write the menu's script: {error}" = "Skrîpta menûyê nayê nivîsandin: {error}"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File View History" = "Dîroka dîtina pelan"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File Edit History" = "Dîroka guhertina pelan"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track viewing history" = "Dîroka dîtinê bişopîne"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Dîroka guhertinê bişopîne"
-# navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/shell/utilities.py:502
 "No project has been opened yet" = "Hîn tu proje nehatiye vekirin"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Pelê bibîne"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "Edit file" = "Pelê biguherîne"
-# navigator/widgets/shell/shell/utilities.py:415
+# navigator/widgets/shell/shell/utilities.py:443
 "Set the interface option\n\"{option}\" ON first" = "Pêşî vebijarka navrûyê\n\"{option}\" veke"
-# navigator/widgets/shell/shell/utilities.py:282
+# navigator/widgets/shell/shell/utilities.py:308
 "Cannot save the key bindings: {error}" = "Girêdanên bişkojkan nayên tomarkirin: {error}"
-# navigator/widgets/shell/shell/utilities.py:387
+# navigator/widgets/shell/shell/utilities.py:415
 "Cannot save the settings: {error}" = "Mîheng nayên tomarkirin: {error}"
 # navigator/widgets/shell/terminal_window/terminal_window.py:30
 "exit status {status}" = "rewşa derketinê {status}"
@@ -6136,21 +6196,21 @@ name = "Kurmancî"
 "{shown} of {lines} lines" = "{shown} ji {lines} rêzan"
 # navigator/widgets/viewer/file_viewer/file_viewer.py:239
 "Lines: {pattern}" = "Rêz: {pattern}"
-# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:438
 "No lines match" = "Tu rêz li hev nayê"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"Markdown" = "Markdown"
-# navigator/widgets/viewer/file_viewer/markup_view.py:98
+# navigator/widgets/viewer/file_viewer/markup_view.py:100
 "Not a markup file, or too big to render" = "Ne pelê nîşankirinê ye, an ji bo amadekirinê pir mezin e"
-# navigator/widgets/viewer/file_viewer/markup_view.py:66, navigator/widgets/viewer/file_viewer/markup_view.py:228, navigator/lib/drives/base.py
+# navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "Wêne"
-# navigator/widgets/viewer/file_viewer/markup_view.py:72
+# navigator/widgets/viewer/file_viewer/markup_view.py:73
 "reST" = "reST"
-# navigator/widgets/viewer/file_viewer/markup_view.py:94
-"This terminal draws no pictures" = "Ev termînal wêneyan xêz nake"
+# navigator/widgets/viewer/file_viewer/markup_view.py:75
+"Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
+"This terminal draws no pictures" = "Ev termînal wêneyan xêz nake"
+# navigator/widgets/viewer/file_viewer/markup_view.py:98
 "Too big to show as a picture" = "Ji bo nîşandana wekî wêne pir mezin e"
-# navigator/widgets/viewer/file_viewer/markup_view.py:227
+# navigator/widgets/viewer/file_viewer/markup_view.py:229
 "{format} {width}×{height}" = "{format} {width}×{height}"
 # navigator/widgets/viewer/file_viewer/painting.py:311, navigator/widgets/viewer/file_viewer/painting.py:300
 "Reading..." = "Tê xwendin..."
@@ -6160,33 +6220,33 @@ name = "Kurmancî"
 "Byte {hex}, decimal {decimal}, octal {octal}, binary {binary}" = "Bayt {hex}, dehî {decimal}, heştî {octal}, dudoyî {binary}"
 # navigator/widgets/viewer/file_viewer/painting.py:278
 "Character {char}" = "Tîp {char}"
-# navigator/widgets/viewer/file_window/file_window.py:598, navigator/widgets/viewer/viewer_host.py:296
+# navigator/widgets/viewer/file_window/file_window.py:606, navigator/widgets/viewer/viewer_host.py:305
 "Only in the text view" = "Tenê di dîtina nivîsê de"
-# navigator/widgets/viewer/file_window/file_window.py:326
+# navigator/widgets/viewer/file_window/file_window.py:334
 "This file has no size to follow" = "Ev pel mezinahiyeke ji bo şopandinê tune"
-# navigator/widgets/viewer/file_window/file_window.py:328
+# navigator/widgets/viewer/file_window/file_window.py:336
 "Not for a copy fetched from elsewhere" = "Ne ji bo kopiyeke ji derekî din anî"
-# navigator/widgets/viewer/file_window/file_window.py:330
+# navigator/widgets/viewer/file_window/file_window.py:338
 "Not while bytes typed over are not stored" = "Ne dema baytên li ser hatine nivîsandin nehatine tomarkirin"
-# navigator/widgets/viewer/file_window/file_window.py:332, navigator/widgets/viewer/file_window/file_window.py:622, navigator/widgets/viewer/file_window/file_window.py:617 ...
+# navigator/widgets/viewer/file_window/file_window.py:340, navigator/widgets/viewer/file_window/file_window.py:630, navigator/widgets/viewer/file_window/file_window.py:625 ...
 "Not while the markup is rendered" = "Ne dema nîşankirin amade ye"
-# navigator/widgets/viewer/file_window/file_window.py:600, navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/viewer_host.py:300
+# navigator/widgets/viewer/file_window/file_window.py:608, navigator/widgets/viewer/file_window/file_window.py:628, navigator/widgets/viewer/viewer_host.py:309
 "Not while lines are filtered" = "Ne dema rêz tên parzûnkirin"
 # navigator/widgets/viewer/file_window/file_window.py:85
 "View - {path}" = "Dîtin - {path}"
-# navigator/widgets/viewer/file_window/file_window.py:595
+# navigator/widgets/viewer/file_window/file_window.py:603
 "Nothing has been typed over in hex" = "Di hex de tiştek li ser nehatiye nivîsandin"
-# navigator/widgets/viewer/file_window/file_window.py:611
+# navigator/widgets/viewer/file_window/file_window.py:619
 "Not for a file read across a network" = "Ne ji bo pelekî ku di torê re tê xwendin"
-# navigator/widgets/viewer/file_window/file_window.py:612, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
+# navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
 "Nothing is open" = "Tiştek vekirî nîne"
 # navigator/widgets/viewer/file_window/file_window.py:229
 "Information was modified. Save changes?" = "Agahî hat guhertin. Guhertinan tomar bike?"
-# navigator/widgets/viewer/file_window/file_window.py:267, navigator/widgets/viewer/file_window/file_window.py:279
+# navigator/widgets/viewer/file_window/file_window.py:274, navigator/widgets/viewer/file_window/file_window.py:286
 "Could not write to file {path}: {error}" = "Li pelê {path} nehat nivîsandin: {error}"
-# navigator/widgets/viewer/file_window/file_window.py:508
+# navigator/widgets/viewer/file_window/file_window.py:516
 "Not a tree" = "Ne dar e"
-# navigator/widgets/viewer/file_window/file_window.py:274
+# navigator/widgets/viewer/file_window/file_window.py:281
 "{path} has changed since it was opened. Nothing was written." = "{path} ji vekirinê ve guheriye. Tiştek nehat nivîsandin."
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.py:41
 "Not a regular expression: {error}" = "Ne bêjeyeke birêkûpêk e: {error}"
@@ -6198,7 +6258,7 @@ name = "Kurmancî"
 "Nothing is under the cursor" = "Li bin nîşankerê tiştek tune"
 # navigator/widgets/viewer/struct_window/struct_window.py:56
 "{format} View - {path}" = "Dîtina {format} - {path}"
-# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:306
+# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:315
 "Nothing has been searched for yet" = "Hê li tiştekî nehatiye gerîn"
 # navigator/widgets/viewer/struct_window/struct_window.py:210
 "Line {line}, column {column}: {message}" = "Rêza {line}, stûna {column}: {message}"
@@ -6206,7 +6266,7 @@ name = "Kurmancî"
 "Too many nodes to open at once: open the branches one by one" = "Ji bo yekcarî vekirinê pir girêk hene: şaxan yek bi yek veke"
 # navigator/widgets/viewer/struct_window/struct_window.py:190
 "Too big to show as a tree: more than {size} MiB" = "Ji bo nîşandana wekî dar pir mezin e: zêdetirî {size} MiB"
-# navigator/widgets/viewer/viewer_host.py:298
+# navigator/widgets/viewer/viewer_host.py:307
 "Only in the hex and dump views" = "Tenê di dîtinên hex û dump de"
 # navigator/widgets/viewer/viewer_host.py:122
 "Save the file translated\nfrom {encoding} to UTF-8?" = "Pelê ji {encoding}\nbo UTF-8 wergerandî tomar bike?"

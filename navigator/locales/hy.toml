@@ -59,7 +59,7 @@ flag = "AM"
 "~U~RI" = "~U~RI"
 # navigator/widgets/drives/link_manager/link_manager.nml:146
 "ssh opt~i~ons" = "ssh ~ը~նտրանքներ"
-# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards..." = "~Վ~երահասցեներ..."
 # navigator/widgets/drives/link_manager/link_manager.nml:168
 "Copy ~k~ey..." = "~Բ~անալու պատճեն..."
@@ -131,7 +131,7 @@ flag = "AM"
 "Save ~a~s..." = "Պահել ~ո~րպես..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "Պ~ա~հել բոլորը..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:593
 "New ~v~iew" = "Նոր ~տ~եսք"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "Բացել այլ պատուհան այս տեքստի վրա"
@@ -391,15 +391,15 @@ flag = "AM"
 "Auto~i~ndent" = "Ավտո~ն~ահանջ"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
 "~A~uto wrap" = "~Ա~վտոփաթաթում"
-# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~J~ustify on wrap" = "Փաթաթելիս ~հ~ավասարեցնել"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
 "Widen a wrapped line to the margin" = "Լայնացնել փաթաթված տողը մինչև լուսանցքը"
-# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~V~ertical blocks" = "~Ո~ւղղահայաց բլոկներ"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
 "Mark column blocks instead of line ones" = "Նշել սյունակային բլոկներ՝ տողայինի փոխարեն"
-# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Opti~m~al fill" = "~Օ~պտիմալ լրացում"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
 "Write blanks as tabs where they reach a tab stop" = "Գրել բացատները որպես tab, որտեղ հասնում են tab-ի կանգառին"
@@ -413,7 +413,7 @@ flag = "AM"
 "Show long lines wrapped at the edge, the text unchanged" = "Ցույց տալ երկար տողերը եզրին փաթաթված, տեքստն անփոփոխ"
 # navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "~Բ~աժանված նախադիտում"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
 "Show a Markdown or HTML text rendered beside itself" = "Ցույց տալ Markdown կամ HTML տեքստը մշակված՝ իր կողքին"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "Տո~ղ~ի համարներ"
@@ -477,9 +477,9 @@ flag = "AM"
 "~L~ine number" = "Տողի ~հ~ամար"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:13
 "Format Margins" = "Լուսանցքների ձևաչափ"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:70
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:72
 "~L~eft margin" = "~Ձ~ախ լուսանցք"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:82
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:84
 "~R~ight margin" = "Աջ ~լ~ուսանցք"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:40
 "~P~aragraph" = "~Պ~արբերություն"
@@ -571,7 +571,7 @@ flag = "AM"
 "File system flags, such as immutable and append-only" = "Ֆայլային համակարգի դրոշակներ, օրինակ՝ անփոփոխ և միայն ավելացվող"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:77
 "Mode" = "Ռեժիմ"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:35 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:43 ...
 "O~w~ner" = "~Տ~եր"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:100
 "Others" = "Այլք"
@@ -591,11 +591,11 @@ flag = "AM"
 "In a directory, only a file's owner may delete or rename it" = "Թղթապանակում ֆայլը կարող է ջնջել կամ վերանվանել միայն դրա տերը"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:125
 "~O~ctal" = "~Ո~ւթական"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:124
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:135
 "~U~ser" = "~Տ~եր"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:154, navigator/widgets/setup/colors_dialog/colors_dialog.nml:30
 "~G~roup" = "~Խ~ումբ"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:35
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:43
 "~D~ate" = "Ա~մ~սաթիվ"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:179, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/setup/country_page/country_page.nml:49 ...
 "~T~ime" = "~Ժ~ամ"
@@ -737,7 +737,7 @@ flag = "AM"
 "C~R~ (classic Mac)" = "C~R~ (դասական Mac)"
 # navigator/widgets/file_ops/convert_text_dialog/convert_text_dialog.nml:68
 "Keep file ~t~imes" = "Պահել ֆայլի ~ժ~ամերը"
-# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:421
+# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:452
 "Rename/move" = "Վերանվանել/տեղափոխել"
 # navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:69
 "~O~verwrite all existing files" = "~Վ~երագրել բոլորը"
@@ -767,7 +767,7 @@ flag = "AM"
 "Delete the originals once copied: a move" = "Պատճենելուց հետո ջնջել բնօրինակները՝ տեղափոխում"
 # navigator/widgets/file_ops/count_progress/count_progress.nml:15
 "Counting directory length" = "Թղթապանակի չափի հաշվում"
-# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:299 ...
+# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:314 ...
 "Delete" = "Ջնջել"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:28
 "Do you wish to move to the Trash" = "Ցանկանո՞ւմ եք տեղափոխել Աղբարկղ"
@@ -777,7 +777,7 @@ flag = "AM"
 "~R~ecursive delete" = "~Ռ~եկուրսիվ ջնջում"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:48
 "Delete directories with everything in them" = "Ջնջել թղթապանակներն ամբողջ պարունակությամբ"
-# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/erasing.py:161
+# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Ջնջել"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
 "Encrypt Files" = "Գաղտնագրել ֆայլերը"
@@ -789,7 +789,7 @@ flag = "AM"
 "ag~e~" = "ag~e~"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
 "Encrypt ~t~o" = "~Ո~ւմ համար"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:669
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
 "~P~assphrase" = "~Գ~աղտնաֆրազ"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
 "~R~ecipients' keys" = "~Ս~տացողների բանալիներ"
@@ -823,7 +823,7 @@ flag = "AM"
 "Make the archive's directories; off, every file goes straight into the target" = "Ստեղծել արխիվի թղթապանակները, անջատված՝ ամեն ֆայլ ուղիղ նպատակին"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:60
 "Check the archive for errors, writing nothing" = "Ստուգել արխիվը սխալների համար՝ ոչինչ չգրելով"
-# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21
+# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21, navigator/widgets/manager/manager/links.py:87
 "Create link" = "Ստեղծել հղում"
 # navigator/widgets/file_ops/link_dialog/link_dialog.nml:63, navigator/widgets/manager/advanced_search_dialog/advanced_search_dialog.nml:76
 "S~y~mbolic link" = "~Ս~իմվոլիկ հղում"
@@ -839,7 +839,7 @@ flag = "AM"
 "Point the link at a path relative to it, so the two can be moved together" = "Ուղղել հղումը իրեն հարաբերական ուղու, որ երկուսը միասին տեղափոխվեն"
 # navigator/widgets/file_ops/link_target_dialog/link_target_dialog.nml:15
 "Edit link target" = "Խմբագրել հղման նպատակը"
-# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20
+# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20, navigator/widgets/file_ops/make_directory.py:110
 "Make directory" = "Ստեղծել թղթապանակ"
 # navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:37
 "~D~irectory name" = "Թղթապանակի ~ա~նուն"
@@ -893,7 +893,7 @@ flag = "AM"
 "Give this answer for every file that is already there" = "Տալ այս պատասխանը յուրաքանչյուր արդեն եղած ֆայլի համար"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "~Վ~երագրել"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:783, navigator/widgets/manager/manager/encoding.py:554 ...
 "A~p~pend" = "Ավ~ե~լացնել"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "~Վ~երանվանել"
@@ -1053,11 +1053,11 @@ flag = "AM"
 "~L~abel" = "~Պ~իտակ"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "Սյունակների կարգավորում"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156 ...
 "Show" = "Ցույց"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "~Չ~ափ"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:34, navigator/widgets/manager/manager/helpers.py:38
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:42, navigator/widgets/manager/manager/helpers.py:38
 "~A~ttributes" = "~Ա~տրիբուտներ"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38
 "L~i~nks" = "Հ~ղ~ումներ"
@@ -1471,7 +1471,7 @@ flag = "AM"
 "R~e~verse" = "Շ~ր~ջված"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:25
 "~D~isk Drive" = "~Ս~կավառակ"
-# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:500
+# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:540
 "Links" = "Հղումներ"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:69 ...
 "Owner" = "Տեր"
@@ -1607,55 +1607,57 @@ flag = "AM"
 "Memory for ~N~avigator" = "~N~avigator-ի հիշողություն"
 # navigator/widgets/setup/drive_info_page/drive_info_page.nml:33
 "~I~nformation file" = "~Տ~եղեկատվական ֆայլ"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:34
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:36
 "Editor options" = "Խմբագրիչ"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~C~reate backup files" = "Ստեղծել ~պ~ահուստներ"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~B~ackspace unindents" = "~B~ackspace-ը հանում է նահանջը"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Au~t~oBrackets" = "Ավտո~փ~ակագծեր"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~A~uto indent" = "~Ա~վտոնահանջ"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "A~u~towrap" = "Ավտոփա~թ~աթում"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~H~ighlight line" = "~Տ~ողի ընդգծում"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "H~i~ghlight column" = "~Ս~յունակի ընդգծում"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~P~ersistent blocks" = "~Մ~շտական բլոկներ"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~O~verwrite blocks" = "Բլոկների ~վ~երագրում"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Lock ~f~ile" = "~Կ~ողպել ֆայլը"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Tab ~k~ey inserts tabs" = "~T~ab ստեղնը գրում է tab"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Տողի համարներ"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
+"Language server" = "Լեզվի սերվեր"
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Ընտրանքների ~գ~ոտի"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:52
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
 "Viewer options" = "Դիտիչ"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "He~x~ mode" = "He~x~ ռեժիմ"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
 "~W~rap lines" = "Փաթաթ~ե~լ տողերը"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "Optio~n~ strip" = "Ընտրանքների ~գ~ոտի"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:94
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:96
 "Para~g~raph" = "Պա~ր~բերություն"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:106
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:108
 "Tab si~z~e" = "Tab-ի ~չ~ափ"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:117
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:119
 "Line ~d~ivisor (editor)" = "Տողի վերջ (~խ~մբագրիչ)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "LF" = "LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR+LF" = "CR+LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR" = "CR"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:138
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:140
 "Fallback ~e~ncoding" = "Պահեստա~յ~ին կոդավորում"
 # navigator/widgets/setup/fm_defaults_page/fm_defaults_page.nml:78
 "Left panel in new Manager will be..." = "Նոր կառավարիչում ձախ վահանակը կլինի..."
@@ -1721,7 +1723,7 @@ flag = "AM"
 "Conte~x~t menu" = "Համատեքստային ~մ~ենյու"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:106
 "Se~l~ect files" = "~Ը~նտրել ֆայլեր"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158
+# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:47
 "Off" = "Անջատ"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125
 "Marked directories" = "Նշված թղթապանակներ"
@@ -1823,6 +1825,30 @@ flag = "AM"
 "~P~review palette" = "~Ն~ախադիտել գունապնակը"
 # navigator/widgets/setup/palette_file_dialog/palette_file_dialog.nml:25
 "Paint the palette under the cursor in the box beside the list" = "Նկարել կուրսորի գունապնակը ցանկի կողքի տուփում"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:15
+"Plugin catalogue" = "Հավելումների կատալոգ"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:26
+"~F~ind" = "~Գ~տնել"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:66
+"~I~nstall" = "~Տ~եղադրել"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:15, navigator/lib/help/pages.py:109, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:118 ...
+"Plugins" = "Հավելումներ"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:29
+"~P~lugins" = "~Հ~ավելումներ"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~E~nable" = "~Մ~իացնել"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~D~isable" = "~Ա~նջատել"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:69
+"~R~emove..." = "Հ~ե~ռացնել..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:78
+"~I~nstall..." = "~Տ~եղադրել..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:87
+"Ca~t~alogue..." = "~Կ~ատալոգ..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:96
+"~S~ettings..." = "~Պ~արամետրեր..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:105
+"Restart ~n~ow" = "~Վ~երագործարկել"
 # navigator/widgets/setup/savers_page/savers_page.nml:30
 "~S~elected savers" = "~Ը~նտրվածներ"
 # navigator/widgets/setup/savers_page/savers_page.nml:45
@@ -1843,7 +1869,7 @@ flag = "AM"
 "1~0~ minutes" = "1~0~ րոպե"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "Կանչել ~մ~կնիկով"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1551, navigator/widgets/shell/commands.py:778
 "Settings" = "Կարգավորումներ"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Ներքին խմբագրիչ և դիտիչ, սեղմատախտակ, ժամանակավոր ֆայլեր, ձախողումներ և root մուտք"
@@ -1863,13 +1889,13 @@ flag = "AM"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "Որ ֆայլերն է F3-ը ցույց տալիս մշակված՝ որպես էջ, պատկեր, աղյուսակ, ծառ կամ տվյալների բազա"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Ինչպես են ֆայլերի վահանակներն աշխատում և երևում"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:525
 "What the information panel (Ctrl+L) shows" = "Ինչ է ցույց տալիս տեղեկությունների վահանակը (Ctrl+L)"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:528
 "How a new file manager's panels start" = "Ինչպես են սկսվում նոր ֆայլերի կառավարչի վահանակները"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Սյունակները, որ վահանակը ցույց է տալիս սկավառակում, որոնման ցանկում և արխիվում"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:534
 "Which files the panels show in which colour" = "Որ ֆայլերն են վահանակները ցույց տալիս որ գույնով"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Հեռավոր կապեր՝ keep-alive, սպասում, անգործուն հղումներ և փոխված ֆայլեր"
@@ -1881,13 +1907,13 @@ flag = "AM"
 "Startup" = "Մեկնարկ"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:796
 "Interface" = "Միջերես"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:810
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:818
 "Confirmations" = "Հաստատումներ"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:88
 "Savers" = "Էկրանապահներ"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:664
 "Country" = "Երկիր"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:816
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:824
 "Editor/Viewer" = "Խմբագրիչ/Դիտիչ"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:97
 "Viewer types" = "Դիտման տեսակներ"
@@ -2185,7 +2211,7 @@ flag = "AM"
 "Navigator?" = "Navigator-ից"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "Այսուհետ դուրս գալ առանց հարցնելու (Ընտրանքներ > Հաստատումներ)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542 ...
 "~O~pen" = "~Բ~ացել"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "Ծրագրի մասին, էկրանապահ, SmartPad, Աղբարկղ և խաղ"
@@ -2261,7 +2287,7 @@ flag = "AM"
 "Pro~j~ects" = "~Ն~ախագծեր"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Բացել թղթապանակը որպես նախագիծ՝ նրա ծառը, և ֆայլերը ներդիրներում"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "Ց~ո~ւցակ..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Նախկինում բացված նախագծերը, նորագույնը առաջինը"
@@ -2423,7 +2449,7 @@ flag = "AM"
 "Directory ~s~izes" = "Թղթապանակների ~չ~ափեր"
 # navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "Ինչն է տեղ զբաղեցնում վահանակի թղթապանակի տակ, մեծը առաջինը"
-# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "Ա~ղ~բարկղ"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "~Դ~ատարկել Աղբարկղը"
@@ -2499,9 +2525,9 @@ flag = "AM"
 "~D~isconnect" = "~Ա~նջատել"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "Փակել կապը, նրա վահանակները վերադառնում են սկավառակին"
-# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:561
 "Elevate ~r~oot access" = "Բարձրացնել ~r~oot մուտքը"
-# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:562
 "Open root access now: the console's shell and a step refused permission run as root" = "Բացել root մուտքը հիմա՝ կոնսոլի shell-ը և մերժված քայլը կատարվում են root-ով"
 # navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "Պահ~վ~ած կապեր..."
@@ -2556,126 +2582,130 @@ flag = "AM"
 # navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "Կարգավորման բոլոր էջերը մեկ տուփում, ներդիրների հետևում"
 # navigator/widgets/shell/main_menu/main_menu.nml:491
-"~C~onfiguration" = "Կա~զ~մաձևում"
+"~P~lugins..." = "Հա~վ~ելումներ..."
 # navigator/widgets/shell/main_menu/main_menu.nml:493
-"S~y~stem Setup..." = "~Հ~ամակարգ..."
+"Enable, disable, install and remove plugins" = "Միացնել, անջատել, տեղադրել և հեռացնել հավելումներ"
 # navigator/widgets/shell/main_menu/main_menu.nml:495
-"~S~tartup..." = "~Մ~եկնարկ..."
+"~C~onfiguration" = "Կա~զ~մաձևում"
 # navigator/widgets/shell/main_menu/main_menu.nml:497
-"~I~nterface..." = "Մ~ի~ջերես..."
+"S~y~stem Setup..." = "~Հ~ամակարգ..."
 # navigator/widgets/shell/main_menu/main_menu.nml:499
+"~S~tartup..." = "~Մ~եկնարկ..."
+# navigator/widgets/shell/main_menu/main_menu.nml:501
+"~I~nterface..." = "Մ~ի~ջերես..."
+# navigator/widgets/shell/main_menu/main_menu.nml:503
 "~C~onfirmations..." = "Հաս~տ~ատումներ..."
-# navigator/widgets/shell/main_menu/main_menu.nml:502
-"Screen sa~v~ers..." = "~Է~կրանապահներ..."
-# navigator/widgets/shell/main_menu/main_menu.nml:504
-"C~o~untry support..." = "~Ե~րկիր..."
 # navigator/widgets/shell/main_menu/main_menu.nml:506
-"Comm~u~nications..." = "Կ~ա~պ..."
+"Screen sa~v~ers..." = "~Է~կրանապահներ..."
 # navigator/widgets/shell/main_menu/main_menu.nml:508
-"Settings for remote connections" = "Հեռավոր կապերի կարգավորումներ"
+"C~o~untry support..." = "~Ե~րկիր..."
 # navigator/widgets/shell/main_menu/main_menu.nml:510
+"Comm~u~nications..." = "Կ~ա~պ..."
+# navigator/widgets/shell/main_menu/main_menu.nml:512
+"Settings for remote connections" = "Հեռավոր կապերի կարգավորումներ"
+# navigator/widgets/shell/main_menu/main_menu.nml:514
 "~E~ditor/Viewer..." = "~Խ~մբագրիչ/Դիտիչ..."
-# navigator/widgets/shell/main_menu/main_menu.nml:513
-"~K~ey bindings..." = "~Ս~տեղների կցումներ..."
-# navigator/widgets/shell/main_menu/main_menu.nml:515
-"~F~ile Manager" = "~Ֆ~այլերի կառավարիչ"
 # navigator/widgets/shell/main_menu/main_menu.nml:517
-"~S~etup..." = "~Կ~արգավորում..."
+"~K~ey bindings..." = "~Ս~տեղների կցումներ..."
 # navigator/widgets/shell/main_menu/main_menu.nml:519
+"~F~ile Manager" = "~Ֆ~այլերի կառավարիչ"
+# navigator/widgets/shell/main_menu/main_menu.nml:521
+"~S~etup..." = "~Կ~արգավորում..."
+# navigator/widgets/shell/main_menu/main_menu.nml:523
 "~I~nformation panel..." = "~Տ~եղեկ. վահանակ..."
-# navigator/widgets/shell/main_menu/main_menu.nml:522
+# navigator/widgets/shell/main_menu/main_menu.nml:526
 "New Manager ~d~efaults..." = "Նոր կառավարչի ~լ~ռելյայններ..."
-# navigator/widgets/shell/main_menu/main_menu.nml:525
+# navigator/widgets/shell/main_menu/main_menu.nml:529
 "~C~olumn defaults..." = "~Ս~յունակների լռելյայններ..."
-# navigator/widgets/shell/main_menu/main_menu.nml:527
-"The columns a new panel shows" = "Սյունակները, որ ցույց է տալիս նոր վահանակը"
-# navigator/widgets/shell/main_menu/main_menu.nml:528
-"~H~ighlight groups..." = "Ընդգծման ~խ~մբեր..."
 # navigator/widgets/shell/main_menu/main_menu.nml:531
-"A~r~chives" = "~Ա~րխիվներ"
-# navigator/widgets/shell/main_menu/main_menu.nml:533
-"Current archiver..." = "Ընթացիկ արխիվատոր..."
+"The columns a new panel shows" = "Սյունակները, որ ցույց է տալիս նոր վահանակը"
+# navigator/widgets/shell/main_menu/main_menu.nml:532
+"~H~ighlight groups..." = "Ընդգծման ~խ~մբեր..."
 # navigator/widgets/shell/main_menu/main_menu.nml:535
-"~Q~uick run file edit..." = "Ա~ր~ագ գործարկման ֆայլ..."
+"A~r~chives" = "~Ա~րխիվներ"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Խմբագրել quickrun.ini-ն՝ Ctrl+Shift+F1-ից F10 հրամանները"
-# navigator/widgets/shell/main_menu/main_menu.nml:538
-"E~x~tension file edit..." = "~Ը~նդլայնումների ֆայլ..."
-# navigator/widgets/shell/main_menu/main_menu.nml:540
-"Edit extensions.ini: what Enter runs for each kind of file" = "Խմբագրել extensions.ini-ն՝ ինչ է Enter-ը գործարկում ամեն տեսակի ֆայլի համար"
+"Current archiver..." = "Ընթացիկ արխիվատոր..."
+# navigator/widgets/shell/main_menu/main_menu.nml:539
+"~Q~uick run file edit..." = "Ա~ր~ագ գործարկման ֆայլ..."
 # navigator/widgets/shell/main_menu/main_menu.nml:541
-"~H~ighlight file edit..." = "Ը~ն~դգծման ֆայլ..."
-# navigator/widgets/shell/main_menu/main_menu.nml:543
-"Edit highlight.ini: which syntax colours which file" = "Խմբագրել highlight.ini-ն՝ որ շարահյուսությունն է որ ֆայլը գունավորում"
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "Խմբագրել quickrun.ini-ն՝ Ctrl+Shift+F1-ից F10 հրամանները"
+# navigator/widgets/shell/main_menu/main_menu.nml:542
+"E~x~tension file edit..." = "~Ը~նդլայնումների ֆայլ..."
 # navigator/widgets/shell/main_menu/main_menu.nml:544
-"Macro file e~d~it..." = "~Մ~ակրոների ֆայլ..."
-# navigator/widgets/shell/main_menu/main_menu.nml:546
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Խմբագրել macros.ini-ն՝ խմբագրիչի մակրոները, Ctrl+J 0-ով"
+"Edit extensions.ini: what Enter runs for each kind of file" = "Խմբագրել extensions.ini-ն՝ ինչ է Enter-ը գործարկում ամեն տեսակի ֆայլի համար"
+# navigator/widgets/shell/main_menu/main_menu.nml:545
+"~H~ighlight file edit..." = "Ը~ն~դգծման ֆայլ..."
+# navigator/widgets/shell/main_menu/main_menu.nml:547
+"Edit highlight.ini: which syntax colours which file" = "Խմբագրել highlight.ini-ն՝ որ շարահյուսությունն է որ ֆայլը գունավորում"
 # navigator/widgets/shell/main_menu/main_menu.nml:548
-"Lang~u~age servers file edit..." = "Լեզվի ~ս~երվերների ֆայլ..."
+"Macro file e~d~it..." = "~Մ~ակրոների ֆայլ..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Edit lsp.ini: which language server the editor uses for which file" = "Խմբագրել lsp.ini-ն՝ որ լեզվի սերվերն է խմբագրիչը օգտագործում որ ֆայլի համար"
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"~G~lobal menu definition..." = "~Գ~լոբալ մենյու..."
-# navigator/widgets/shell/main_menu/main_menu.nml:553
-"Edit the F2 user menu used everywhere" = "Խմբագրել ամենուր օգտագործվող F2 օգտատիրոջ մենյուն"
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "Խմբագրել macros.ini-ն՝ խմբագրիչի մակրոները, Ctrl+J 0-ով"
+# navigator/widgets/shell/main_menu/main_menu.nml:552
+"Lang~u~age servers file edit..." = "Լեզվի ~ս~երվերների ֆայլ..."
 # navigator/widgets/shell/main_menu/main_menu.nml:554
-"Local ~m~enu definition..." = "~Տ~եղային մենյու..."
-# navigator/widgets/shell/main_menu/main_menu.nml:556
-"Edit this directory's own F2 user menu" = "Խմբագրել այս թղթապանակի սեփական F2 մենյուն"
+"Edit lsp.ini: which language server the editor uses for which file" = "Խմբագրել lsp.ini-ն՝ որ լեզվի սերվերն է խմբագրիչը օգտագործում որ ֆայլի համար"
+# navigator/widgets/shell/main_menu/main_menu.nml:555
+"~G~lobal menu definition..." = "~Գ~լոբալ մենյու..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
-"~V~iewers..." = "~Դ~իտիչներ..."
-# navigator/widgets/shell/main_menu/main_menu.nml:559
-"Edit viewers.ini: the external viewer for each kind of file" = "Խմբագրել viewers.ini-ն՝ արտաքին դիտիչ ամեն տեսակի ֆայլի համար"
+"Edit the F2 user menu used everywhere" = "Խմբագրել ամենուր օգտագործվող F2 օգտատիրոջ մենյուն"
+# navigator/widgets/shell/main_menu/main_menu.nml:558
+"Local ~m~enu definition..." = "~Տ~եղային մենյու..."
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~E~ditors..." = "~Խ~մբագրիչներ..."
-# navigator/widgets/shell/main_menu/main_menu.nml:562
-"Edit editors.ini: the external editor for each kind of file" = "Խմբագրել editors.ini-ն՝ արտաքին խմբագրիչ ամեն տեսակի ֆայլի համար"
+"Edit this directory's own F2 user menu" = "Խմբագրել այս թղթապանակի սեփական F2 մենյուն"
+# navigator/widgets/shell/main_menu/main_menu.nml:561
+"~V~iewers..." = "~Դ~իտիչներ..."
+# navigator/widgets/shell/main_menu/main_menu.nml:563
+"Edit viewers.ini: the external viewer for each kind of file" = "Խմբագրել viewers.ini-ն՝ արտաքին դիտիչ ամեն տեսակի ֆայլի համար"
 # navigator/widgets/shell/main_menu/main_menu.nml:564
-"~S~ave desktop" = "~Պ~ահել աշխատասեղանը"
+"~E~ditors..." = "~Խ~մբագրիչներ..."
 # navigator/widgets/shell/main_menu/main_menu.nml:566
+"Edit editors.ini: the external editor for each kind of file" = "Խմբագրել editors.ini-ն՝ արտաքին խմբագրիչ ամեն տեսակի ֆայլի համար"
+# navigator/widgets/shell/main_menu/main_menu.nml:568
+"~S~ave desktop" = "~Պ~ահել աշխատասեղանը"
+# navigator/widgets/shell/main_menu/main_menu.nml:570
 "Keep the open windows, to have them back later" = "Պահել բաց պատուհանները՝ հետո վերադարձնելու համար"
-# navigator/widgets/shell/main_menu/main_menu.nml:567
-"~L~oad desktop" = "~Բ~եռնել աշխատասեղանը"
-# navigator/widgets/shell/main_menu/main_menu.nml:569
-"Replace these windows with the ones last saved" = "Փոխարինել այս պատուհանները վերջին պահվածներով"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"C~o~lors..." = "Գ~ո~ւյներ..."
+"~L~oad desktop" = "~Բ~եռնել աշխատասեղանը"
 # navigator/widgets/shell/main_menu/main_menu.nml:573
-"S~t~ore palette" = "Պա~հ~ել գունապնակը"
+"Replace these windows with the ones last saved" = "Փոխարինել այս պատուհանները վերջին պահվածներով"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"Save the colours as a theme of your own" = "Պահել գույները որպես սեփական թեմա"
-# navigator/widgets/shell/main_menu/main_menu.nml:576
-"Lo~a~d palette" = "Բ~ե~ռնել գունապնակը"
-# navigator/widgets/shell/main_menu/main_menu.nml:578
-"Use colours saved in a file" = "Օգտագործել ֆայլում պահված գույները"
+"C~o~lors..." = "Գ~ո~ւյներ..."
+# navigator/widgets/shell/main_menu/main_menu.nml:577
+"S~t~ore palette" = "Պա~հ~ել գունապնակը"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
-"~W~indow" = "~Պ~ատուհան"
+"Save the colours as a theme of your own" = "Պահել գույները որպես սեփական թեմա"
+# navigator/widgets/shell/main_menu/main_menu.nml:580
+"Lo~a~d palette" = "Բ~ե~ռնել գունապնակը"
 # navigator/widgets/shell/main_menu/main_menu.nml:582
-"Arrange, switch between and close windows" = "Դասավորել, փոխանջատել և փակել պատուհանները"
+"Use colours saved in a file" = "Օգտագործել ֆայլում պահված գույները"
 # navigator/widgets/shell/main_menu/main_menu.nml:583
+"~W~indow" = "~Պ~ատուհան"
+# navigator/widgets/shell/main_menu/main_menu.nml:586
+"Arrange, switch between and close windows" = "Դասավորել, փոխանջատել և փակել պատուհանները"
+# navigator/widgets/shell/main_menu/main_menu.nml:587
 "~T~ile" = "~Կ~ողք կողքի"
-# navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/shell/main_menu/main_menu.nml:589
 "C~a~scade" = "Կ~ա~սկադ"
-# navigator/widgets/shell/main_menu/main_menu.nml:591
-"Open another window on this editor's text" = "Բացել այլ պատուհան այս խմբագրիչի տեքստի վրա"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Cl~o~se all" = "Փակել ~բ~ոլորը"
 # navigator/widgets/shell/main_menu/main_menu.nml:595
+"Open another window on this editor's text" = "Բացել այլ պատուհան այս խմբագրիչի տեքստի վրա"
+# navigator/widgets/shell/main_menu/main_menu.nml:596
+"Cl~o~se all" = "Փակել ~բ~ոլորը"
+# navigator/widgets/shell/main_menu/main_menu.nml:599
 "~S~ize/Move" = "~Չ~ափ/Տեղափոխում"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:601
 "Move and size the window with the keyboard" = "Տեղափոխել և չափափոխել պատուհանը ստեղնաշարով"
-# navigator/widgets/shell/main_menu/main_menu.nml:598
-"~Z~oom" = "~Մ~եծացնել"
-# navigator/widgets/shell/main_menu/main_menu.nml:600
-"~N~ext" = "~Հ~աջորդ"
 # navigator/widgets/shell/main_menu/main_menu.nml:602
+"~Z~oom" = "~Մ~եծացնել"
+# navigator/widgets/shell/main_menu/main_menu.nml:604
+"~N~ext" = "~Հ~աջորդ"
+# navigator/widgets/shell/main_menu/main_menu.nml:606
 "~P~revious" = "~Ն~ախորդ"
-# navigator/widgets/shell/main_menu/main_menu.nml:609
-"All the windows, to switch to one or close it" = "Բոլոր պատուհանները՝ մեկին անցնելու կամ փակելու համար"
-# navigator/widgets/shell/main_menu/main_menu.nml:611
-"~B~ackground operation..." = "~Ֆ~ոնային գործողություն..."
 # navigator/widgets/shell/main_menu/main_menu.nml:613
+"All the windows, to switch to one or close it" = "Բոլոր պատուհանները՝ մեկին անցնելու կամ փակելու համար"
+# navigator/widgets/shell/main_menu/main_menu.nml:615
+"~B~ackground operation..." = "~Ֆ~ոնային գործողություն..."
+# navigator/widgets/shell/main_menu/main_menu.nml:617
 "Bring back the progress box of a copy or an erase running in the background" = "Վերադարձնել ֆոնում ընթացող պատճենման կամ ջնջման առաջընթացի տուփը"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Մենյուի պարամետրեր"
@@ -2993,7 +3023,7 @@ flag = "AM"
 "Encod~i~ng..." = "~Կ~ոդավորում..."
 # navigator/widgets/viewer/file_window/file_window.nml:247
 "The code page the file is read in" = "Կոդային էջը, որով կարդացվում է ֆայլը"
-# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:438
 "Filter lines" = "Զտել տողերը"
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:21
 "~S~how lines containing" = "~Պ~արունակողները"
@@ -3055,27 +3085,27 @@ flag = "AM"
 "~F~irst row is a header" = "Առաջին ~տ~ողը վերնագիր է"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~x~"
-# navigator/__main__.py:758
+# navigator/__main__.py:826
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Աշխատասեղանի սեղմատախտակը հնարավոր չեղավ կարդալ, ուստի Navigator-ը տեղադրեց իր վերջին պատճենը։ Սեղմատախտակը այլ ծրագրերի հետ կիսելու համար տեղադրեք xclip կամ xsel (X11), կամ wl-clipboard (Wayland)։"
-# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:614, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:311
 "A program in the console has the keys" = "Ստեղները կոնսոլի ծրագրինն են"
-# navigator/__main__.py:562
+# navigator/__main__.py:616
 "The console is over the windows: Alt-X is the program's" = "Կոնսոլը պատուհանների վրա է՝ Alt-X-ը ծրագրինն է"
-# navigator/__main__.py:674
+# navigator/__main__.py:741
 "{n} operation is running in the background. Stop it and quit?" = ["Ֆոնում ընթանում է {n} գործողություն։ Կանգնեցնե՞լ և դուրս գալ։", "Ֆոնում ընթանում է {n} գործողություն։ Կանգնեցնե՞լ և դուրս գալ։"]
-# navigator/__main__.py:220
+# navigator/__main__.py:253
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "tmux-ի ներսում Navigator-ը չի կարող անջատել տերմինալի աջից ձախ մշակումը։ Եթե եբրայերենը կամ արաբերենը հակառակ է կարդացվում, անջատեք այն տերմինալի կարգավորումներում։"
-# navigator/__main__.py:565
+# navigator/__main__.py:619
 "The command line is hidden" = "Հրամանի տողը թաքնված է"
-# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:622, navigator/widgets/shell/shell/shell.py:347
 "The editor has the keys" = "Ստեղները խմբագրիչինն են"
-# navigator/__main__.py:222
+# navigator/__main__.py:255
 "Right-to-left text" = "Աջից ձախ տեքստ"
-# navigator/__main__.py:1161
+# navigator/__main__.py:1307
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: դուրս գալիս {n} մաքրման քայլ ձախողվեց, տես {log}", "nav: դուրս գալիս {n} մաքրման քայլ ձախողվեց, տես {log}"]
-# navigator/__main__.py:763
+# navigator/__main__.py:831
 "Clipboard" = "Սեղմատախտակ"
-# navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
+# navigator/__main__.py:286, navigator/widgets/manager/manager/opening.py:580, navigator/widgets/manager/manager/opening.py:635 ...
 "Cannot edit file" = "Ֆայլը հնարավոր չէ խմբագրել"
 # navigator/commands.py:30
 "Record" = "Ձայնագրել"
@@ -3129,11 +3159,11 @@ flag = "AM"
 "Last used {time}" = "Վերջին օգտագործումը՝ {time}"
 # navigator/lib/config/file_history.py:168, navigator/widgets/editor/loading.py:71
 "Reading file" = "Ֆայլի ընթերցում"
-# navigator/lib/config/usermenu.py:401
+# navigator/lib/config/usermenu.py:440
 "Asks for parameters first" = "Նախ հարցնում է պարամետրերը"
-# navigator/lib/config/usermenu.py:403
+# navigator/lib/config/usermenu.py:442
 "Its output becomes the active panel's listing" = "Նրա ելքը դառնում է ակտիվ վահանակի ցանկը"
-# navigator/lib/config/usermenu.py:405
+# navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Աշխատում է իր պատուհանում"
 # navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
 "adb: command not found" = "adb. հրամանը չգտնվեց"
@@ -3151,7 +3181,7 @@ flag = "AM"
 "{kind} archives need 7-Zip: install 7zip (7zz) or p7zip (7z)" = "{kind} արխիվներին պետք է 7-Zip՝ տեղադրեք 7zip (7zz) կամ p7zip (7z)"
 # navigator/lib/drives/arctool.py:467
 "rar exited with {returncode}" = "rar-ն ավարտվեց {returncode} կոդով"
-# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:507
+# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:521
 "Remote drive {name} is not accessible" = "{name} հեռավոր սկավառակը հասանելի չէ"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "Թղթապանակ է"
@@ -3177,11 +3207,11 @@ flag = "AM"
 "Not on this GVfs mount" = "Այս GVfs միացման վրա չէ"
 # navigator/lib/drives/gvfs.py:48
 "GVfs's FUSE bridge (gvfsd-fuse) is not running" = "GVfs-ի FUSE կամուրջը (gvfsd-fuse) չի աշխատում"
-# navigator/lib/drives/listing.py:125, navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:129, navigator/lib/drives/listing.py:252
 "UP--DIR" = "UP--DIR"
-# navigator/lib/drives/listing.py:125, navigator/widgets/manager/sync_list/sync_list.py:314
+# navigator/lib/drives/listing.py:129, navigator/widgets/manager/sync_list/sync_list.py:314
 "DIR" = "DIR"
-# navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:252
 "SUB-DIR" = "SUB-DIR"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Արխիվն ավարտվում է նախքան այս անդամը"
@@ -3207,7 +3237,7 @@ flag = "AM"
 "Cannot reach {host}: {reason}" = "Հնարավոր չէ հասնել {host}-ին՝ {reason}"
 # navigator/lib/drives/s3.py:628
 "{host} refused the AWS credentials: {strerror}" = "{host}-ը մերժեց AWS տվյալները՝ {strerror}"
-# navigator/lib/drives/sessions.py:220
+# navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Ոչ մի սկավառակ չի խոսում {scheme}://"
 # navigator/lib/drives/sftp.py:243
 "Cannot reach {host} through {via}: {reason}" = "Հնարավոր չէ հասնել {host}-ին {via}-ով՝ {reason}"
@@ -3219,7 +3249,7 @@ flag = "AM"
 "Not a regular file" = "Սովորական ֆայլ չէ"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "կողպված է այլ ծրագրի կողմից"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:849
+# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
 "no age identity file: set one in Options > Settings > Tools" = "age ինքնության ֆայլ չկա՝ նշեք այն Ընտրանքներ > Կարգավորումներ > Միջոցներում"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name}-ը տեղադրված չէ"
@@ -3253,7 +3283,7 @@ flag = "AM"
 "Disk full\n{path}" = "Սկավառակը լի է\n{path}"
 # navigator/lib/file_ops/filecopy.py:1237
 "Could not rename file {path}\nto {to}\n{reason}" = "Հնարավոր չեղավ վերանվանել {path} ֆայլը\n{to}-ի\n{reason}"
-# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:35
+# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:37
 "Could not create the directory {path}\n{reason}" = "Հնարավոր չեղավ ստեղծել {path} թղթապանակը\n{reason}"
 # navigator/lib/file_ops/filecopy.py:1239
 "Could not erase the file {path}\n{reason}" = "Հնարավոր չեղավ ջնջել {path} ֆայլը\n{reason}"
@@ -3269,7 +3299,7 @@ flag = "AM"
 "Can not overwrite {name} with a directory" = "Հնարավոր չէ վերագրել {name}-ը թղթապանակով"
 # navigator/lib/file_ops/filecopy.py:975, navigator/lib/file_ops/filecopy.py:855
 "{name} can not be copied to itself" = "{name}-ը հնարավոր չէ պատճենել ինքն իր վրա"
-# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:208
+# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:210
 "Cannot copy directory {name} into itself" = "Հնարավոր չէ պատճենել {name} թղթապանակը ինքն իր մեջ"
 # navigator/lib/file_ops/filecopy.py:860
 "Can not append to {name}: it is a link" = "Հնարավոր չէ ավելացնել {name}-ին՝ այն հղում է"
@@ -3299,31 +3329,31 @@ flag = "AM"
 "[{token}] is not a placeholder" = "[{token}]-ը տեղապահ չէ"
 # navigator/lib/file_ops/multirename.py:308
 "Not a regular expression: {reason}" = "Ռեգուլյար արտահայտություն չէ՝ {reason}"
-# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:127
+# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:139
 "a file of that name is already there" = "այդ անունով ֆայլ արդեն կա"
-# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:129 ...
+# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:141 ...
 "Could not rename {old}\nto {new}: {reason}" = "Հնարավոր չեղավ վերանվանել {old}-ը\n{new}-ի՝ {reason}"
 # navigator/lib/file_ops/multirename.py:314
 "Cannot replace with {text}: {reason}" = "Հնարավոր չէ փոխարինել {text}-ով՝ {reason}"
 # navigator/lib/file_ops/multirename.py:544
 "{reason}; it is left as {name}" = "{reason}, թողնված է որպես {name}"
-# navigator/lib/file_ops/splitfile.py:70
+# navigator/lib/file_ops/splitfile.py:71
 "A part must be at least one byte" = "Մասը պետք է լինի առնվազն մեկ բայթ"
-# navigator/lib/file_ops/splitfile.py:345
+# navigator/lib/file_ops/splitfile.py:354
 "The parts cannot be combined over one of themselves" = "Մասերը հնարավոր չէ միավորել դրանցից մեկի վրա"
-# navigator/lib/file_ops/splitfile.py:65
+# navigator/lib/file_ops/splitfile.py:66
 "{text} is not a size: write it as 100M, 1.44M, 4G or in bytes" = "{text}-ը չափ չէ՝ գրեք որպես 100M, 1.44M, 4G կամ բայթերով"
-# navigator/lib/file_ops/splitfile.py:240
+# navigator/lib/file_ops/splitfile.py:244
 "{name} is no larger than one part" = "{name}-ը մեկ մասից մեծ չէ"
-# navigator/lib/file_ops/splitfile.py:310
+# navigator/lib/file_ops/splitfile.py:319
 "{name} is not a part of a split file" = "{name}-ը բաժանված ֆայլի մաս չէ"
-# navigator/lib/file_ops/splitfile.py:326, navigator/lib/file_ops/splitfile.py:337
+# navigator/lib/file_ops/splitfile.py:335, navigator/lib/file_ops/splitfile.py:346
 "{name} is missing" = "{name}-ը բացակայում է"
-# navigator/lib/file_ops/splitfile.py:382
+# navigator/lib/file_ops/splitfile.py:394
 "{name} does not match {crc}: a part is damaged" = "{name}-ը չի համընկնում {crc}-ին՝ մասը վնասված է"
-# navigator/lib/file_ops/splitfile.py:339
+# navigator/lib/file_ops/splitfile.py:348
 "The parts of {name} do not add up to the size {crc} says" = "{name}-ի մասերը չեն հասնում {crc}-ի նշած չափին"
-# navigator/lib/file_ops/splitfile.py:277
+# navigator/lib/file_ops/splitfile.py:285
 "{name} ended before its size said" = "{name}-ն ավարտվեց իր նշված չափից առաջ"
 # navigator/lib/file_ops/trash.py:182
 "No trash on this file system" = "Այս ֆայլային համակարգում աղբարկղ չկա"
@@ -3369,45 +3399,45 @@ flag = "AM"
 "Remove {name}, copied to {where}?" = "Հեռացնե՞լ {where} պատճենված {name}-ը"
 # navigator/lib/file_ops/undo.py:158
 "Restore {name} from the Trash?" = "Վերականգնե՞լ {name}-ը Աղբարկղից"
-# navigator/lib/file_ops/uucode.py:566
+# navigator/lib/file_ops/uucode.py:574
 "Duplicate section {number} of file {name}" = "{name} ֆայլի {number} բաժինը կրկնվում է"
-# navigator/lib/file_ops/uucode.py:692
-"Can not interpret CheckSum format" = "Հնարավոր չէ մեկնաբանել CheckSum ձևաչափը"
-# navigator/lib/file_ops/uucode.py:787
-"There is no UUCode stuff in this file" = "Այս ֆայլում UUCode չկա"
-# navigator/lib/file_ops/uucode.py:601
-"Can not interpret section header" = "Հնարավոր չէ մեկնաբանել բաժնի վերնագիրը"
-# navigator/lib/file_ops/uucode.py:638
-"File name expected" = "Սպասվում է ֆայլի անուն"
-# navigator/lib/file_ops/uucode.py:662
-"Unexpected \"end\" encountered" = "Հանդիպեց անսպասելի \"end\""
-# navigator/lib/file_ops/uucode.py:721
-"Section {ranges} of file {name} ({total}) is absent" = ["{name} ֆայլի ({total}) {ranges} բաժինը բացակայում է", "{name} ֆայլի ({total}) {ranges} բաժինները բացակայում են"]
-# navigator/lib/file_ops/uucode.py:724
-"Failed to decode completely {name}" = "Չհաջողվեց ամբողջությամբ ապակոդավորել {name}-ը"
-# navigator/lib/file_ops/uucode.py:527
-"Failed to decode {name}" = "Չհաջողվեց ապակոդավորել {name}-ը"
-# navigator/lib/file_ops/uucode.py:610
-"Maximal section number mismatch" = "Բաժնի առավելագույն համարը չի համընկնում"
-# navigator/lib/file_ops/uucode.py:628
-"Invalid filetime number" = "Անվավեր filetime համար"
-# navigator/lib/file_ops/uucode.py:645
-"Filenames of \"section\" and \"begin\" mismatch" = "\"section\"-ի և \"begin\"-ի ֆայլերի անունները չեն համընկնում"
 # navigator/lib/file_ops/uucode.py:700
+"Can not interpret CheckSum format" = "Հնարավոր չէ մեկնաբանել CheckSum ձևաչափը"
+# navigator/lib/file_ops/uucode.py:806
+"There is no UUCode stuff in this file" = "Այս ֆայլում UUCode չկա"
+# navigator/lib/file_ops/uucode.py:609
+"Can not interpret section header" = "Հնարավոր չէ մեկնաբանել բաժնի վերնագիրը"
+# navigator/lib/file_ops/uucode.py:646
+"File name expected" = "Սպասվում է ֆայլի անուն"
+# navigator/lib/file_ops/uucode.py:670
+"Unexpected \"end\" encountered" = "Հանդիպեց անսպասելի \"end\""
+# navigator/lib/file_ops/uucode.py:735
+"Section {ranges} of file {name} ({total}) is absent" = ["{name} ֆայլի ({total}) {ranges} բաժինը բացակայում է", "{name} ֆայլի ({total}) {ranges} բաժինները բացակայում են"]
+# navigator/lib/file_ops/uucode.py:738
+"Failed to decode completely {name}" = "Չհաջողվեց ամբողջությամբ ապակոդավորել {name}-ը"
+# navigator/lib/file_ops/uucode.py:535
+"Failed to decode {name}" = "Չհաջողվեց ապակոդավորել {name}-ը"
+# navigator/lib/file_ops/uucode.py:618
+"Maximal section number mismatch" = "Բաժնի առավելագույն համարը չի համընկնում"
+# navigator/lib/file_ops/uucode.py:636
+"Invalid filetime number" = "Անվավեր filetime համար"
+# navigator/lib/file_ops/uucode.py:653
+"Filenames of \"section\" and \"begin\" mismatch" = "\"section\"-ի և \"begin\"-ի ֆայլերի անունները չեն համընկնում"
+# navigator/lib/file_ops/uucode.py:708
 "CRC error - {name}, Section {number}" = "CRC սխալ - {name}, բաժին {number}"
-# navigator/lib/file_ops/uucode.py:702
+# navigator/lib/file_ops/uucode.py:710
 "Size mismatch - {name}, Section {number}" = "Չափի անհամապատասխանություն - {name}, բաժին {number}"
-# navigator/lib/file_ops/uucode.py:726
+# navigator/lib/file_ops/uucode.py:740
 "File is not terminated ({name})" = "Ֆայլն ավարտված չէ ({name})"
-# navigator/lib/file_ops/uucode.py:731
+# navigator/lib/file_ops/uucode.py:745
 "Size mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "{name} ֆայլի չափը չի համընկնում, նշված={listed}, հաշված={calculated}"
-# navigator/lib/file_ops/uucode.py:742
+# navigator/lib/file_ops/uucode.py:756
 "Can not create {name}: {reason}" = "Հնարավոր չէ ստեղծել {name}-ը՝ {reason}"
-# navigator/lib/file_ops/uucode.py:734
+# navigator/lib/file_ops/uucode.py:748
 "CRC mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "{name} ֆայլի CRC-ն չի համընկնում, նշված={listed}, հաշված={calculated}"
-# navigator/lib/highlight/__init__.py:353, navigator/lib/highlight/__init__.py:358
+# navigator/lib/highlight/__init__.py:372, navigator/lib/highlight/__init__.py:377
 "plain" = "plain"
-# navigator/lib/highlight/__init__.py:357, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
+# navigator/lib/highlight/__init__.py:376, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
 "auto" = "auto"
 # navigator/lib/system/desktop.py:160
 "xdg-open failed ({code})" = "xdg-open-ը ձախողվեց ({code})"
@@ -3435,7 +3465,7 @@ flag = "AM"
 "Size: ~not counted~" = "Չափ՝ ~չհաշված~"
 # navigator/lib/system/diskinfo.py:249
 "Size: ~{n:,}~ byte" = ["Չափ՝ ~{n:,}~ բայթ", "Չափ՝ ~{n:,}~ բայթ"]
-# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1163
+# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1201
 "~{n:,}~ byte" = ["~{n:,}~ բայթ", "~{n:,}~ բայթ"]
 # navigator/lib/system/diskinfo.py:243
 "Name: ~{name}~" = "Անուն՝ ~{name}~"
@@ -3465,7 +3495,7 @@ flag = "AM"
 "Links: ~{links}~, inode ~{inode}~" = "Հղումներ՝ ~{links}~, inode ~{inode}~"
 # navigator/lib/system/diskinfo.py:265
 "Link to: ~{target}~" = "Հղում՝ ~{target}~"
-# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1161
+# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1199
 "No files in this directory" = "Այս թղթապանակում ֆայլեր չկան"
 # navigator/lib/system/diskinfo.py:331
 "~{n:,}~ file with {total}" = ["~{n:,}~ ֆայլ, {total}", "~{n:,}~ ֆայլ, {total}"]
@@ -3553,7 +3583,7 @@ flag = "AM"
 "The process has ended" = "Պրոցեսն ավարտվել է"
 # navigator/lib/system/processes.py:401
 "Process" = "Պրոցես"
-# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:495 ...
+# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Անուն"
 # navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
 "Command" = "Հրաման"
@@ -3737,61 +3767,61 @@ flag = "AM"
 "Pictures other than PNG need Pillow: pip install {extra}" = "PNG-ից բացի պատկերներին պետք է Pillow՝ pip install {extra}"
 # navigator/lib/viewer/pdf.py:70
 "Page {page} of {pages}" = "Էջ {page} / {pages}"
-# navigator/settings.py:271
+# navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "Տեսք -- --theme, --palette, --colors, --glyphs, --marks և --dim-modal դրոշակները"
-# navigator/settings.py:311
+# navigator/settings.py:323
 "Options > Configuration > System Setup (DN's dlgSystemSetup)" = "Ընտրանքներ > Կազմաձևում > Համակարգ (DN-ի dlgSystemSetup)"
-# navigator/settings.py:394
+# navigator/settings.py:406
 "Options > Configuration > Startup (DN's dlgStartupSetup)" = "Ընտրանքներ > Կազմաձևում > Մեկնարկ (DN-ի dlgStartupSetup)"
-# navigator/settings.py:420
+# navigator/settings.py:432
 "Options > Configuration > Interface (DN's dlgInterfaceSetup)" = "Ընտրանքներ > Կազմաձևում > Միջերես (DN-ի dlgInterfaceSetup)"
-# navigator/settings.py:508
+# navigator/settings.py:520
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "Ընտրանքներ > Կազմաձևում > Հաստատումներ (DN-ի dlgConfirmations)"
-# navigator/settings.py:536
+# navigator/settings.py:548
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "Ընտրանքներ > Կազմաձևում > Խմբագրիչ/Դիտիչ -- խմբագրիչ (DN-ի dlgEditorDefaults)"
-# navigator/settings.py:627
+# navigator/settings.py:641
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "Ընտրանքներ > Կազմաձևում > Խմբագրիչ/Դիտիչ -- դիտիչ (DN-ի dlgEditorDefaults)"
-# navigator/settings.py:713
+# navigator/settings.py:727
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "Ընտրանքներ > Ֆայլերի կառավարիչ > Կարգավորում (DN-ի dlgFMSetup)"
-# navigator/settings.py:801
+# navigator/settings.py:815
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "Ընտրանքներ > Ֆայլերի կառավարիչ > Նոր կառավարչի լռելյայններ (DN-ի dlgFMDefaults)"
-# navigator/settings.py:855
+# navigator/settings.py:869
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "Ընտրանքներ > Ֆայլերի կառավարիչ > Տեղեկ. վահանակ (DN-ի dlgDriveInfoSetup)"
-# navigator/settings.py:894
+# navigator/settings.py:908
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "Ընտրանքներ > Ֆայլերի կառավարիչ > Սյունակների լռելյայններ (DN-ի dlgColumnsDefaults)"
-# navigator/settings.py:942
+# navigator/settings.py:956
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "Ընտրանքներ > Ֆայլերի կառավարիչ > Ընդգծման խմբեր (DN-ի dlgHighlightGroups)"
-# navigator/settings.py:957
+# navigator/settings.py:971
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "Ընտրանքներ > Կազմաձևում > Էկրանապահներ (DN-ի TSaversDialog)"
-# navigator/settings.py:989
+# navigator/settings.py:1003
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "Ընտրանքներ > Կազմաձևում > Երկիր (DN-ի dlgCountrySetup)"
-# navigator/settings.py:1040
+# navigator/settings.py:1054
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > Խաղ > Կարգավորում (DN-ի dlgGameSetup)"
-# navigator/settings.py:1056
+# navigator/settings.py:1070
 "Utilities > Calculator (not DN's)" = "Գործիքներ > Հաշվիչ (DN-ում չկար)"
-# navigator/settings.py:1077
+# navigator/settings.py:1091
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "Ֆայլ > UU կոդավորել / UU ապակոդավորել (DN-ի dlgUUEncode, dlgUUDecode)"
-# navigator/settings.py:1105
+# navigator/settings.py:1119
 "File > Split/combine (DN's dlgSplitFile)" = "Ֆայլ > Բաժանել/միավորել (DN-ի dlgSplitFile)"
-# navigator/settings.py:1116
+# navigator/settings.py:1130
 "Make list file, Alt+L (DN's dlgMakeList)" = "Ստեղծել ցանկի ֆայլ, Alt+L (DN-ի dlgMakeList)"
-# navigator/settings.py:1127
+# navigator/settings.py:1141
 "File > Checksums > Calculate (not DN's)" = "Ֆայլ > Ստուգիչ գումարներ > Հաշվել (DN-ում չկար)"
-# navigator/settings.py:1142
+# navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Ֆայլ > Կոդավորում > Փոխակերպել տեքստը (DN-ում չկար)"
-# navigator/settings.py:1164
+# navigator/settings.py:1178
 "File > Encryption (not DN's)" = "Ֆայլ > Գաղտնագրում (DN-ում չկար)"
-# navigator/settings.py:1184
+# navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Վահանակ > Համեմատել թղթապանակները > Համաժամեցնել (DN-ում չկար)"
-# navigator/settings.py:1202
+# navigator/settings.py:1216
 "Utilities > Process list (not DN's)" = "Գործիքներ > Պրոցեսների ցանկ (DN-ում չկար)"
-# navigator/settings.py:1212
+# navigator/settings.py:1226
 "Utilities > Services (not DN's)" = "Գործիքներ > Ծառայություններ (DN-ում չկար)"
-# navigator/settings.py:1230
+# navigator/settings.py:1244
 "Utilities > System monitor (not DN's)" = "Գործիքներ > Համակարգի մոնիտոր (DN-ում չկար)"
-# navigator/settings.py:1242
+# navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Ընտրանքներ > Կազմաձևում > Կապ (DN-ի cmSetupModem)"
-# navigator/settings.py:1481
+# navigator/settings.py:1544
 "Settings could not be saved to {path}: {error}. They stay for this session." = "Կարգավորումները հնարավոր չեղավ պահել {path}-ում՝ {error}։ Դրանք մնում են այս աշխատաշրջանի համար։"
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "{name}-ի փոփոխությունները հնարավոր չեղավ գրել՝ {error}"
@@ -3809,25 +3839,27 @@ flag = "AM"
 "Archive password" = "Արխիվի գաղտնաբառ"
 # navigator/widgets/drives/archives.py:96
 "{name} is not an archive Navigator can read" = "{name}-ը Navigator-ի կողմից ընթեռնելի արխիվ չէ"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:109
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
+"{protocol} link" = "{protocol} հղում"
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~Հ~ամօգտ./թղթ."
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:113
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
 "~E~ndpoint" = "~E~ndpoint"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:114
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
 "~A~ccess key" = "~A~ccess key"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:115, navigator/widgets/drives/link_manager/link_manager.py:248
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
 "~B~ucket/dir" = "~B~ucket/թղթ."
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:123
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "~Կ~ոնտեյներ"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:128
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
 "~S~erial" = "~S~erial"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:132
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~R~emote"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:74
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "GVfs/KIO հղում ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:75
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "Խմբագրել GVfs/KIO հղումը ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:116
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
 "Encrypt with ~T~LS (HTTPS)" = "Գաղտնագրել ~T~LS-ով (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "Խմբագրել SSH հղումը (SFTP)"
@@ -3859,15 +3891,15 @@ flag = "AM"
 "rclone remote" = "rclone հեռավոր"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "Edit rclone remote link" = "Խմբագրել rclone հեռավորի հղումը"
-# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:226
+# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "GVfs/KIO հղում"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, webdav://, gdrive://...)" = "~U~RI (mtp://, webdav://, gdrive://...)"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, dav://, google-drive://...)" = "~U~RI (mtp://, dav://, google-drive://...)"
-# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:547
+# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:562
 "{uri} is no place KIO reaches. It knows {schemes}" = "{uri}-ը KIO-ի հասանելի տեղ չէ։ Այն գիտի {schemes}"
-# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:548
+# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:563
 "{uri} is no place GVfs reaches. It knows {schemes}" = "{uri}-ը GVfs-ի հասանելի տեղ չէ։ Այն գիտի {schemes}"
 # navigator/widgets/drives/disk_image.py:138
 "{n} file system mounted" = ["Միացվեց {n} ֆայլային համակարգ", "Միացվեց {n} ֆայլային համակարգ"]
@@ -3907,119 +3939,119 @@ flag = "AM"
 "~A~ccept" = "~Ը~նդունել"
 # navigator/widgets/drives/host_key_query/host_key_query.py:20
 "The authenticity of host {host} can't be established.\n{type} key fingerprint is\n{fingerprint}" = "Հնարավոր չէ հաստատել {host} հոսթի իսկությունը։\n{type} բանալու մատնահետքը\n{fingerprint}"
-# navigator/widgets/drives/link_manager/link_manager.py:233
+# navigator/widgets/drives/link_manager/link_manager.py:248
 "Added to Remote shell's ssh command, after Communications' own (-Y); SSH link's panel reads ~/.ssh/config alone" = "Ավելանում է հեռավոր shell-ի ssh հրամանին՝ Կապի սեփականից (-Y) հետո, SSH հղման վահանակը կարդում է միայն ~/.ssh/config-ը"
-# navigator/widgets/drives/link_manager/link_manager.py:237
+# navigator/widgets/drives/link_manager/link_manager.py:252
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Պորտի վերահասցեավորումներ (-L, -R, -D), որոնք բացվում են վահանակի կապի և հեռավոր shell-ի ssh-ի հետ"
-# navigator/widgets/drives/link_manager/link_manager.py:240
-"Put your public key on the server (ssh-copy-id), so no password is asked" = "Դրեք ձեր հանրային բանալին սերվերում (ssh-copy-id), որ գաղտնաբառ չհարցնի"
-# navigator/widgets/drives/link_manager/link_manager.py:244
-"Sh~a~re/dir" = "Հ~ա~մօգտ./թղթ."
-# navigator/widgets/drives/link_manager/link_manager.py:246
-"End~p~oint" = "End~p~oint"
-# navigator/widgets/drives/link_manager/link_manager.py:247
-"Access ~k~ey" = "Access ~k~ey"
-# navigator/widgets/drives/link_manager/link_manager.py:254
-"Cont~a~iner" = "Կոն~տ~եյներ"
 # navigator/widgets/drives/link_manager/link_manager.py:255
-"Use~r~" = "Օ~գ~տատեր"
-# navigator/widgets/drives/link_manager/link_manager.py:258
-"Se~r~ial" = "Se~r~ial"
+"Put your public key on the server (ssh-copy-id), so no password is asked" = "Դրեք ձեր հանրային բանալին սերվերում (ssh-copy-id), որ գաղտնաբառ չհարցնի"
+# navigator/widgets/drives/link_manager/link_manager.py:259
+"Sh~a~re/dir" = "Հ~ա~մօգտ./թղթ."
 # navigator/widgets/drives/link_manager/link_manager.py:261
-"Empty: the container's working directory, or a device's /sdcard" = "Դատարկ՝ կոնտեյների աշխատանքային թղթապանակը, կամ սարքի /sdcard-ը"
-# navigator/widgets/drives/link_manager/link_manager.py:264
-"Re~m~ote" = "Re~m~ote"
-# navigator/widgets/drives/link_manager/link_manager.py:265
-"A remote's name, as rclone config set it up" = "Հեռավորի անունը, ինչպես կարգավորել է rclone config-ը"
-# navigator/widgets/drives/link_manager/link_manager.py:268
-"Empty: the remote's root" = "Դատարկ՝ հեռավորի արմատը"
+"End~p~oint" = "End~p~oint"
+# navigator/widgets/drives/link_manager/link_manager.py:262
+"Access ~k~ey" = "Access ~k~ey"
+# navigator/widgets/drives/link_manager/link_manager.py:269
+"Cont~a~iner" = "Կոն~տ~եյներ"
 # navigator/widgets/drives/link_manager/link_manager.py:270
-"Set up, change or remove remotes with rclone config, in a window" = "Կարգավորել, փոխել կամ հեռացնել հեռավորներ rclone config-ով՝ պատուհանում"
-# navigator/widgets/drives/link_manager/link_manager.py:538
-"Type a host to connect to" = "Մուտքագրեք միանալու հոսթ"
-# navigator/widgets/drives/link_manager/link_manager.py:541
-"Type a URI to connect to" = "Մուտքագրեք միանալու URI"
-# navigator/widgets/drives/link_manager/link_manager.py:185
-"Remote shell" = "Հեռավոր shell"
+"Use~r~" = "Օ~գ~տատեր"
+# navigator/widgets/drives/link_manager/link_manager.py:273
+"Se~r~ial" = "Se~r~ial"
+# navigator/widgets/drives/link_manager/link_manager.py:276
+"Empty: the container's working directory, or a device's /sdcard" = "Դատարկ՝ կոնտեյների աշխատանքային թղթապանակը, կամ սարքի /sdcard-ը"
+# navigator/widgets/drives/link_manager/link_manager.py:279
+"Re~m~ote" = "Re~m~ote"
+# navigator/widgets/drives/link_manager/link_manager.py:280
+"A remote's name, as rclone config set it up" = "Հեռավորի անունը, ինչպես կարգավորել է rclone config-ը"
 # navigator/widgets/drives/link_manager/link_manager.py:283
-"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Օրինակ՝ mtp://Phone/, webdav://host/dir կամ gdrive://you@gmail.com/"
+"Empty: the remote's root" = "Դատարկ՝ հեռավորի արմատը"
 # navigator/widgets/drives/link_manager/link_manager.py:285
+"Set up, change or remove remotes with rclone config, in a window" = "Կարգավորել, փոխել կամ հեռացնել հեռավորներ rclone config-ով՝ պատուհանում"
+# navigator/widgets/drives/link_manager/link_manager.py:553
+"Type a host to connect to" = "Մուտքագրեք միանալու հոսթ"
+# navigator/widgets/drives/link_manager/link_manager.py:556
+"Type a URI to connect to" = "Մուտքագրեք միանալու URI"
+# navigator/widgets/drives/link_manager/link_manager.py:200
+"Remote shell" = "Հեռավոր shell"
+# navigator/widgets/drives/link_manager/link_manager.py:298
+"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Օրինակ՝ mtp://Phone/, webdav://host/dir կամ gdrive://you@gmail.com/"
+# navigator/widgets/drives/link_manager/link_manager.py:300
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "Օրինակ՝ mtp://Phone/, dav://host/dir կամ google-drive://you@gmail.com/"
-# navigator/widgets/drives/link_manager/link_manager.py:299
+# navigator/widgets/drives/link_manager/link_manager.py:314
 "New" = "Նոր"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
+# navigator/widgets/drives/link_manager/link_manager.py:314, navigator/widgets/editor/commands.py:762
 "Save" = "Պահել"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Աշխատում է"
-# navigator/widgets/drives/link_manager/link_manager.py:389
+# navigator/widgets/drives/link_manager/link_manager.py:404
 "No device is attached (is USB debugging on?)" = "Միացված սարք չկա (USB վրիպազերծումը միացված է՞)"
-# navigator/widgets/drives/link_manager/link_manager.py:533
+# navigator/widgets/drives/link_manager/link_manager.py:548
 "Type a device's serial, or choose one below" = "Մուտքագրեք սարքի սերիական համարը, կամ ընտրեք ստորև"
-# navigator/widgets/drives/link_manager/link_manager.py:535
+# navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "Մուտքագրեք հեռավորի անունը, կամ ընտրեք ստորև"
-# navigator/widgets/drives/link_manager/link_manager.py:537
+# navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Մուտքագրեք կոնտեյների անունը, կամ ընտրեք ստորև"
-# navigator/widgets/drives/link_manager/link_manager.py:724
+# navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id-ը տեղադրված չէ (գալիս է OpenSSH հաճախորդի հետ)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (HTTPS)" = "~Գ~աղտնագրել TLS-ով (HTTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "~Գ~աղտնագրել TLS-ով (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:390
+# navigator/widgets/drives/link_manager/link_manager.py:405
 "rclone has no remotes: Configure... sets one up" = "rclone-ը հեռավորներ չունի՝ Կարգավորել...-ը կստեղծի"
-# navigator/widgets/drives/link_manager/link_manager.py:391
+# navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Ոչ մի կոնտեյներ չի աշխատում"
-# navigator/widgets/drives/link_manager/link_manager.py:632
+# navigator/widgets/drives/link_manager/link_manager.py:647
 "Type its URI, then New keeps it" = "Մուտքագրեք նրա URI-ն, ապա Նոր-ը կպահի"
-# navigator/widgets/drives/link_manager/link_manager.py:642
+# navigator/widgets/drives/link_manager/link_manager.py:657
 "New connection" = "Նոր կապ"
-# navigator/widgets/drives/link_manager/link_manager.py:676
+# navigator/widgets/drives/link_manager/link_manager.py:691
 "\"{name}\" saved" = "\"{name}\"-ը պահված է"
-# navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards ({n})..." = "~Վ~երահասցեավորումներ ({n})..."
-# navigator/widgets/drives/link_manager/link_manager.py:778
+# navigator/widgets/drives/link_manager/link_manager.py:793
 "\"{name}\" deleted" = "\"{name}\"-ը ջնջված է"
-# navigator/widgets/drives/link_manager/link_manager.py:189
+# navigator/widgets/drives/link_manager/link_manager.py:204
 "Remote shell: {protocol}" = "Հեռավոր shell՝ {protocol}"
-# navigator/widgets/drives/link_manager/link_manager.py:342
+# navigator/widgets/drives/link_manager/link_manager.py:357
 "Changed — Save keeps it" = "Փոխված է — Պահելը կպահի"
-# navigator/widgets/drives/link_manager/link_manager.py:360, navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Միացված է"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375
 "Configured" = "Կարգավորված է"
-# navigator/widgets/drives/link_manager/link_manager.py:667
+# navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "Մեկ այլ կապ կոչվում է \"{name}\""
-# navigator/widgets/drives/link_manager/link_manager.py:344
+# navigator/widgets/drives/link_manager/link_manager.py:359
 "Not saved — New keeps it" = "Պահված չէ — Նոր-ը կպահի"
-# navigator/widgets/drives/link_manager/link_manager.py:574
+# navigator/widgets/drives/link_manager/link_manager.py:589
 "Save changes" = "Պահել փոփոխությունները"
-# navigator/widgets/drives/link_manager/link_manager.py:760
+# navigator/widgets/drives/link_manager/link_manager.py:775
 "Key to copy" = "Պատճենվող բանալի"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "Copy key" = "Պատճենել բանալին"
-# navigator/widgets/drives/link_manager/link_manager.py:575
+# navigator/widgets/drives/link_manager/link_manager.py:590
 "Save changes to \"{name}\"?" = "Պահե՞լ \"{name}\"-ի փոփոխությունները"
-# navigator/widgets/drives/link_manager/link_manager.py:771, navigator/widgets/drives/links_dialog/links_dialog.py:165
+# navigator/widgets/drives/link_manager/link_manager.py:786, navigator/widgets/drives/links_dialog/links_dialog.py:177
 "Delete the link \"{name}\"?" = "Ջնջե՞լ \"{name}\" հղումը"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "There is no public key in {directory}. Make {key} (ed25519) and copy it?" = "{directory}-ում հանրային բանալի չկա։ Ստեղծե՞լ {key} (ed25519) և պատճենել"
-# navigator/widgets/drives/links_dialog/links_dialog.py:117, navigator/widgets/manager/manager/helpers.py:316
+# navigator/widgets/drives/links_dialog/links_dialog.py:126, navigator/widgets/manager/manager/helpers.py:343
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Նոր ~G~Vfs/KIO հղում (MTP, WebDAV...)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "Նոր SSH ~հ~ղում (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "New ~F~TP link..." = "Նոր ~F~TP հղում..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Նոր S~M~B հղում (Windows համօգտագործում)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~3~ link (Amazon S3)..." = "Նոր S~3~ հղում (Amazon S3)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:300
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Նոր ~D~ocker կոնտեյների հղում..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:301
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
 "New ~P~odman container link..." = "Նոր ~P~odman կոնտեյների հղում..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:302
+# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
 "New ~A~ndroid device link (adb)..." = "Նոր ~A~ndroid սարքի հղում (adb)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:124
+# navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Նոր հղում"
 # navigator/widgets/drives/use_file.py:137
 "{n} file was changed. Upload it back?" = ["{n} ֆայլ փոխվել է։ Վերբեռնե՞լ հետ", "{n} ֆայլ փոխվել է։ Վերբեռնե՞լ հետ"]
@@ -4029,9 +4061,9 @@ flag = "AM"
 "{names} changed there since it was fetched. Overwrite it?" = "{names}-ը փոխվել է այնտեղ բերելուց հետո։ Վերագրե՞լ"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name}-ը փոխվել է։ Վերբեռնե՞լ հետ {place}"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:778, navigator/widgets/editor/edit_window/edit_window.py:1332 ...
 "Warning" = "Զգուշացում"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:417 ...
 "Cannot write {path}: {error}" = "Հնարավոր չէ գրել {path}-ը՝ {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "Վերբեռնել"
@@ -4047,7 +4079,7 @@ flag = "AM"
 "Copy block" = "Պատճենել բլոկը"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "Տեղափոխել բլոկը"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:104
 "Indent" = "Նահանջ"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "Հանել նահանջը"
@@ -4189,8 +4221,6 @@ flag = "AM"
 "Save all" = "Բոլորը"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Նախագծի ծառ"
-# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Լեզվի սերվեր"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Հաջորդ խնդիր"
 # navigator/widgets/editor/commands.py:799
@@ -4209,63 +4239,63 @@ flag = "AM"
 "Complete" = "Լրացնել"
 # navigator/widgets/editor/commands.py:853
 "Parameter info" = "Պարամետրերի տեղեկություն"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:203
+# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
 "Rename symbol" = "Վերանվանել սիմվոլը"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:268
+# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
 "Code actions" = "Կոդի գործողություններ"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{char}-ը (U+{code:04X}) {line} տողում հնարավոր չէ գրել {encoding}-ով"
-# navigator/widgets/editor/edit_window/edit_window.py:571
+# navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "SmartPad-ի համար չէ"
-# navigator/widgets/editor/edit_window/edit_window.py:573
+# navigator/widgets/editor/edit_window/edit_window.py:586
 "Only for Markdown and HTML files" = "Միայն Markdown և HTML ֆայլերի համար"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "Անանուն"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
+# navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "Բլոկ նշված չէ"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "Copy block to" = "Պատճենել բլոկը"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "File ~N~ame" = "~Ա~նուն"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "Paste from File" = "Տեղադրել ֆայլից"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "~P~aste from" = "~Տ~եղադրել"
-# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542
 "Open a File" = "Բացել ֆայլ"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "Պահել ֆայլը որպես"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "~Պ~ահել ֆայլը որպես"
 # navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:618
+# navigator/widgets/editor/edit_window/edit_window.py:631
 "Drag to resize the preview" = "Քաշեք՝ նախադիտման չափը փոխելու համար"
-# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+# navigator/widgets/editor/edit_window/edit_window.py:631, navigator/widgets/manager/manager/sides.py:280
 "Double-click to split them evenly" = "Կրկնակի սեղմեք՝ հավասար բաժանելու համար"
 # navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "Խմբագրում - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:779, navigator/widgets/manager/manager/encoding.py:552, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "{name} ֆայլը\nարդեն կա։\nՎերագրե՞լ"
-# navigator/widgets/editor/edit_window/edit_window.py:1121
+# navigator/widgets/editor/edit_window/edit_window.py:1141
 "Print {n} line?" = ["Տպե՞լ {n} տող", "Տպե՞լ {n} տող"]
-# navigator/widgets/editor/edit_window/edit_window.py:1129
+# navigator/widgets/editor/edit_window/edit_window.py:1149
 "Cannot print: {error}" = "Հնարավոր չէ տպել՝ {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:395
+# navigator/widgets/editor/edit_window/edit_window.py:399
 "Confirm file save" = "Ֆայլի պահման հաստատում"
-# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "Որոնելի տողը չգտնվեց"
-# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1062, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Տեղեկություն"
-# navigator/widgets/editor/edit_window/edit_window.py:1042
+# navigator/widgets/editor/edit_window/edit_window.py:1062
 "{n} replace made" = ["Կատարվեց {n} փոխարինում", "Կատարվեց {n} փոխարինում"]
-# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1206, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "Հնարավոր չէ բացել {path}-ը՝ {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:793
+# navigator/widgets/editor/edit_window/edit_window.py:806
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "{name} ֆայլը\nնշված է որպես միայն ընթերցվող։\nՓոխե՞լ այնուամենայնիվ"
-# navigator/widgets/editor/edit_window/edit_window.py:1313
+# navigator/widgets/editor/edit_window/edit_window.py:1333
 "File {name} was modified. Save?" = "{name} ֆայլը փոխվել է։ Պահե՞լ"
-# navigator/widgets/editor/edit_window/edit_window.py:396
+# navigator/widgets/editor/edit_window/edit_window.py:400
 "Save file {name}?" = "Պահե՞լ {name} ֆայլը"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Այս գործողությանը պետք են ուղղահայաց բլոկներ"
@@ -4335,15 +4365,15 @@ flag = "AM"
 "Sa~v~e" = "Պ~ա~հել"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "Փոփոխություններից մի քանիսը չեն կատարվել. ստեղծվելիք, վերանվանվելիք կամ ջնջվելիք ֆայլեր"
-# navigator/widgets/editor/file_editor/refactoring.py:161
+# navigator/widgets/editor/file_editor/refactoring.py:165
 "Formatting changed nothing" = "Ձևաչափումը ոչինչ չփոխեց"
-# navigator/widgets/editor/file_editor/refactoring.py:200, navigator/widgets/editor/file_editor/refactoring.py:195
+# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
 "This cannot be renamed" = "Սա հնարավոր չէ վերանվանել"
-# navigator/widgets/editor/file_editor/refactoring.py:202, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
+# navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~Ն~որ անուն"
-# navigator/widgets/editor/file_editor/refactoring.py:212
+# navigator/widgets/editor/file_editor/refactoring.py:216
 "Nothing was renamed" = "Ոչինչ չվերանվանվեց"
-# navigator/widgets/editor/file_editor/refactoring.py:248
+# navigator/widgets/editor/file_editor/refactoring.py:252
 "The language server offers nothing to do here" = "Լեզվի սերվերն այստեղ անելու ոչինչ չի առաջարկում"
 # navigator/widgets/editor/file_editor/symbols.py:113
 "This text is not open on a language server" = "Այս տեքստը բացված չէ լեզվի սերվերում"
@@ -4393,63 +4423,63 @@ flag = "AM"
 "~S~ave with encoding" = "~Պ~ահել կոդավորմամբ"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "Ֆայլի գրում"
-# navigator/widgets/editor/option_items.py:133
+# navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:128
+# navigator/widgets/editor/option_items.py:129
 "Img" = "Img"
-# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:132
+# navigator/widgets/editor/option_items.py:133
 "RST" = "RST"
-# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+# navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "Տեքստ"
-# navigator/widgets/editor/option_items.py:101
-"Insert or overwrite" = "Տեղադրում կամ վերագրում"
-# navigator/widgets/editor/option_items.py:103
-"Indent new lines automatically" = "Ավտոմատ նահանջել նոր տողերը"
-# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
-"Wrap" = "Փաթ"
-# navigator/widgets/editor/option_items.py:108
-"Wrap lines at the right margin" = "Փաթաթել տողերը աջ լուսանցքում"
-# navigator/widgets/editor/option_items.py:109
-"Brk" = "Փակ"
-# navigator/widgets/editor/option_items.py:109
-"Close brackets automatically" = "Ավտոմատ փակել փակագծերը"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Hi" = "Գույն"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Highlight the syntax" = "Գունավորել շարահյուսությունը"
-# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
-"Show hidden characters" = "Ցույց տալ թաքնված նիշերը"
-# navigator/widgets/editor/option_items.py:150, navigator/settings.py
-"Wrap long lines" = "Փաթաթել երկար տողերը"
-# navigator/widgets/editor/option_items.py:100
-"Ovr" = "Վեր"
-# navigator/widgets/editor/option_items.py:100
-"Ins" = "Տեղ"
 # navigator/widgets/editor/option_items.py:102
+"Insert or overwrite" = "Տեղադրում կամ վերագրում"
+# navigator/widgets/editor/option_items.py:104
+"Indent new lines automatically" = "Ավտոմատ նահանջել նոր տողերը"
+# navigator/widgets/editor/option_items.py:109, navigator/widgets/editor/option_items.py:154
+"Wrap" = "Փաթ"
+# navigator/widgets/editor/option_items.py:109
+"Wrap lines at the right margin" = "Փաթաթել տողերը աջ լուսանցքում"
+# navigator/widgets/editor/option_items.py:110
+"Brk" = "Փակ"
+# navigator/widgets/editor/option_items.py:110
+"Close brackets automatically" = "Ավտոմատ փակել փակագծերը"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Hi" = "Գույն"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Highlight the syntax" = "Գունավորել շարահյուսությունը"
+# navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156
+"Show hidden characters" = "Ցույց տալ թաքնված նիշերը"
+# navigator/widgets/editor/option_items.py:154, navigator/settings.py
+"Wrap long lines" = "Փաթաթել երկար տողերը"
+# navigator/widgets/editor/option_items.py:101
+"Ovr" = "Վեր"
+# navigator/widgets/editor/option_items.py:101
+"Ins" = "Տեղ"
+# navigator/widgets/editor/option_items.py:103
 "Line or column blocks" = "Տողային կամ սյունակային բլոկներ"
-# navigator/widgets/editor/option_items.py:107
+# navigator/widgets/editor/option_items.py:108
 "Tab types tab characters" = "Tab-ը գրում է tab նիշ"
-# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+# navigator/widgets/editor/option_items.py:119, navigator/widgets/editor/option_items.py:159
 "File type for highlighting" = "Ֆայլի տեսակը գունավորման համար"
-# navigator/widgets/editor/option_items.py:149
-"View as text, hex or dump" = "Դիտել որպես տեքստ, hex կամ dump"
 # navigator/widgets/editor/option_items.py:153
+"View as text, hex or dump" = "Դիտել որպես տեքստ, hex կամ dump"
+# navigator/widgets/editor/option_items.py:157
 "Character encoding" = "Նիշերի կոդավորում"
-# navigator/widgets/editor/option_items.py:159
+# navigator/widgets/editor/option_items.py:163
 "Show the markup rendered" = "Ցույց տալ նիշագրումը մշակված"
-# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:115
+# navigator/widgets/editor/option_items.py:116
 "Split" = "Բաժ"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Hex" = "Hex"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Dump" = "Dump"
-# navigator/widgets/editor/preview_view/preview_view.py:138
+# navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Չափազանց մեծ է մշակելու համար"
 # navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "Նախագիծ - {name}"
@@ -4611,7 +4641,7 @@ flag = "AM"
 "Speed {n:,} file/s" = ["Արագություն {n:,} ֆայլ/s", "Արագություն {n:,} ֆայլ/s"]
 # navigator/widgets/file_ops/delete_progress/delete_progress.py:40
 "{done:,} of {total:,} ({percent}%)" = "{done:,}-ը {total:,}-ից ({percent}%)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:804
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Բանալիներ"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
 "Name at least one recipient." = "Նշեք առնվազն մեկ ստացող։"
@@ -4753,11 +4783,11 @@ flag = "AM"
 "This is the first page" = "Սա առաջին էջն է"
 # navigator/widgets/help/help_window/help_window.py:139
 "No link is selected" = "Հղում ընտրված չէ"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~O~riginal size" = "~Ս~կզբնական չափ"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "Pa~c~ked size" = "Սեղ~մ~ված չափ"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~R~atio" = "~Հ~արաբերություն"
 # navigator/widgets/manager/commands.py:29
 "View" = "Դիտել"
@@ -4767,7 +4797,7 @@ flag = "AM"
 "Ren" = "Անուն"
 # navigator/widgets/manager/commands.py:91
 "SymLnk" = "SymLnk"
-# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:499
+# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:539
 "Attr" = "Ատր"
 # navigator/widgets/manager/commands.py:145
 "MkDir" = "MkDir"
@@ -4811,7 +4841,7 @@ flag = "AM"
 "Testing {name}" = "{name}-ի ստուգում"
 # navigator/widgets/manager/manager/archives.py:250
 "No errors found in {name}" = "{name}-ում սխալներ չգտնվեցին"
-# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:535, navigator/widgets/manager/manager/encoding.py:786 ...
+# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:565, navigator/widgets/manager/manager/encoding.py:848 ...
 "and {n} more" = ["և ևս {n}", "և ևս {n}"]
 # navigator/widgets/manager/manager/archives.py:255
 "{n} error found in {name}:" = ["{name}-ում գտնվեց {n} սխալ՝", "{name}-ում գտնվեց {n} սխալ՝"]
@@ -4825,203 +4855,203 @@ flag = "AM"
 "Comparing files" = "Ֆայլերի համեմատում"
 # navigator/widgets/manager/manager/compare.py:91
 "Both panels show the same directory." = "Երկու վահանակները ցույց են տալիս նույն թղթապանակը։"
-# navigator/widgets/manager/manager/copying.py:261
+# navigator/widgets/manager/manager/copying.py:263
 "To {path}" = "{path}"
-# navigator/widgets/manager/manager/copying.py:66
+# navigator/widgets/manager/manager/copying.py:68
 "Print {n} file?" = ["Տպե՞լ {n} ֆայլ", "Տպե՞լ {n} ֆայլ"]
-# navigator/widgets/manager/manager/copying.py:250
-"~C~opy here" = "~Պ~ատճենել այստեղ"
-# navigator/widgets/manager/manager/copying.py:251
-"~M~ove here" = "~Տ~եղափոխել այստեղ"
 # navigator/widgets/manager/manager/copying.py:252
-"~S~ymlink here" = "~Ս~իմվոլիկ հղում այստեղ"
+"~C~opy here" = "~Պ~ատճենել այստեղ"
 # navigator/widgets/manager/manager/copying.py:253
+"~M~ove here" = "~Տ~եղափոխել այստեղ"
+# navigator/widgets/manager/manager/copying.py:254
+"~S~ymlink here" = "~Ս~իմվոլիկ հղում այստեղ"
+# navigator/widgets/manager/manager/copying.py:255
 "~R~elative symlink here" = "~Հ~արաբերական հղում այստեղ"
-# navigator/widgets/manager/manager/copying.py:225
+# navigator/widgets/manager/manager/copying.py:227
 "Do you wish to move {n} file to the Trash?" = ["Ցանկանո՞ւմ եք {n} ֆայլը տեղափոխել Աղբարկղ", "Ցանկանո՞ւմ եք {n} ֆայլը տեղափոխել Աղբարկղ"]
-# navigator/widgets/manager/manager/copying.py:230
+# navigator/widgets/manager/manager/copying.py:232
 "Do you wish to delete {n} file?" = ["Ցանկանո՞ւմ եք ջնջել {n} ֆայլ", "Ցանկանո՞ւմ եք ջնջել {n} ֆայլ"]
-# navigator/widgets/manager/manager/copying.py:64
+# navigator/widgets/manager/manager/copying.py:66
 "Print file {name}?" = "Տպե՞լ {name} ֆայլը"
-# navigator/widgets/manager/manager/copying.py:381
+# navigator/widgets/manager/manager/copying.py:404
 "Times, permissions or owner were not kept on {n} file: {path}: {reason}" = ["{n} ֆայլում ժամերը, թույլտվությունները կամ տերը չպահպանվեցին՝ {path}: {reason}", "{n} ֆայլում ժամերը, թույլտվությունները կամ տերը չպահպանվեցին՝ {path}: {reason}"]
-# navigator/widgets/manager/manager/copying.py:223
+# navigator/widgets/manager/manager/copying.py:225
 "Do you wish to move {name} to the Trash?" = "Ցանկանո՞ւմ եք {name}-ը տեղափոխել Աղբարկղ"
-# navigator/widgets/manager/manager/copying.py:228
+# navigator/widgets/manager/manager/copying.py:230
 "Do you wish to delete {name}?" = "Ցանկանո՞ւմ եք ջնջել {name}-ը"
-# navigator/widgets/manager/manager/copying.py:483, navigator/lib/appearance/palette.py
+# navigator/widgets/manager/manager/copying.py:514, navigator/lib/appearance/palette.py
 "Navigator" = "Navigator"
-# navigator/widgets/manager/manager/copying.py:584, navigator/widgets/manager/manager/copying.py:594
+# navigator/widgets/manager/manager/copying.py:622, navigator/widgets/manager/manager/copying.py:632
 "Finished" = "Ավարտված"
-# navigator/widgets/manager/manager/copying.py:594, navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:632, navigator/widgets/manager/manager/copying.py:624
 "Stopped" = "Կանգնեցված"
-# navigator/widgets/manager/manager/copying.py:516
+# navigator/widgets/manager/manager/copying.py:547
 "Waiting for an answer" = "Սպասում է պատասխանի"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:44
 "Failed" = "Ձախողված"
-# navigator/widgets/manager/manager/copying.py:584
+# navigator/widgets/manager/manager/copying.py:622
 "Finished: {what}" = "Ավարտված՝ {what}"
-# navigator/widgets/manager/manager/copying.py:615, navigator/widgets/manager/manager/links.py:115
+# navigator/widgets/manager/manager/copying.py:653, navigator/widgets/manager/manager/links.py:124
 "Would you like to create directory {path}?" = "Ցանկանո՞ւմ եք ստեղծել {path} թղթապանակը"
-# navigator/widgets/manager/manager/copying.py:621
+# navigator/widgets/manager/manager/copying.py:659
 "There is not enough room\non {drive} to copy\nfile {name}. Copy other files?" = "{drive}-ում բավարար տեղ չկա\n{name} ֆայլը\nպատճենելու համար։ Պատճենե՞լ այլ ֆայլերը"
-# navigator/widgets/manager/manager/copying.py:515
+# navigator/widgets/manager/manager/copying.py:546
 "Waiting for an answer: {what}" = "Սպասում է պատասխանի՝ {what}"
-# navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:624
 "Stopped: {what}" = "Կանգնեցված՝ {what}"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626
 "Failed: {what}" = "Ձախողված՝ {what}"
-# navigator/widgets/manager/manager/copying.py:551
+# navigator/widgets/manager/manager/copying.py:582
 "Abort operation?" = "Ընդհատե՞լ գործողությունը"
-# navigator/widgets/manager/manager/copying.py:93
+# navigator/widgets/manager/manager/copying.py:95
 "Cannot print {name}: {reason}" = "Հնարավոր չէ տպել {name}-ը՝ {reason}"
-# navigator/widgets/manager/manager/encoding.py:388
+# navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Ստուգիչ գումարների հաշվարկ"
-# navigator/widgets/manager/manager/encoding.py:572
+# navigator/widgets/manager/manager/encoding.py:602
 "Encrypting" = "Գաղտնագրում"
-# navigator/widgets/manager/manager/encoding.py:631
+# navigator/widgets/manager/manager/encoding.py:685
 "Decrypting" = "Վերծանում"
-# navigator/widgets/manager/manager/encoding.py:725
+# navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Փոխակերպում"
-# navigator/widgets/manager/manager/encoding.py:830
+# navigator/widgets/manager/manager/encoding.py:892
 "{n} file already exists.\nOK to overwrite it?" = ["{n} ֆայլ արդեն կա։\nՎերագրե՞լ", "{n} ֆայլ արդեն կա։\nՎերագրե՞լ"]
-# navigator/widgets/manager/manager/encoding.py:537
+# navigator/widgets/manager/manager/encoding.py:567
 "{n} file could not be read:" = ["{n} ֆայլ հնարավոր չեղավ կարդալ՝", "{n} ֆայլ հնարավոր չեղավ կարդալ՝"]
-# navigator/widgets/manager/manager/encoding.py:812
+# navigator/widgets/manager/manager/encoding.py:874
 "{n} file converted" = ["{n} ֆայլ փոխակերպվեց", "{n} ֆայլ փոխակերպվեց"]
-# navigator/widgets/manager/manager/encoding.py:813
+# navigator/widgets/manager/manager/encoding.py:875
 "{n} file already so" = ["{n} ֆայլ արդեն այդպես է", "{n} ֆայլ արդեն այդպես է"]
-# navigator/widgets/manager/manager/encoding.py:825
+# navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Փոխակերպել տեքստը"
-# navigator/widgets/manager/manager/encoding.py:848
+# navigator/widgets/manager/manager/encoding.py:910
 "wrong passphrase" = "սխալ գաղտնաֆրազ"
-# navigator/widgets/manager/manager/encoding.py:850
+# navigator/widgets/manager/manager/encoding.py:912
 "no secret key for it" = "դրա համար գաղտնի բանալի չկա"
-# navigator/widgets/manager/manager/encoding.py:60
+# navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "{name}-ի կոդավորում"
-# navigator/widgets/manager/manager/encoding.py:113
+# navigator/widgets/manager/manager/encoding.py:119
 "Decoding {name}" = "{name}-ի ապակոդավորում"
-# navigator/widgets/manager/manager/encoding.py:764
+# navigator/widgets/manager/manager/encoding.py:826
 "Convert them as root?" = "Փոխակերպե՞լ դրանք root-ով"
-# navigator/widgets/manager/manager/encoding.py:787
+# navigator/widgets/manager/manager/encoding.py:849
 "{n} file was refused permission:" = ["{n} ֆայլի մերժվեց թույլտվություն՝", "{n} ֆայլի մերժվեց թույլտվություն՝"]
-# navigator/widgets/manager/manager/encoding.py:806
+# navigator/widgets/manager/manager/encoding.py:868
 "looks binary" = "երկուական է թվում"
-# navigator/widgets/manager/manager/encoding.py:807
+# navigator/widgets/manager/manager/encoding.py:869
 "not UTF-8, and no encoding was chosen to read it as" = "UTF-8 չէ, և կարդալու կոդավորում ընտրված չէ"
-# navigator/widgets/manager/manager/encoding.py:810
+# navigator/widgets/manager/manager/encoding.py:872
 "too large" = "չափազանց մեծ"
-# navigator/widgets/manager/manager/encoding.py:816
+# navigator/widgets/manager/manager/encoding.py:878
 "{n} file left alone:" = ["{n} ֆայլ թողնվեց անփոփոխ՝", "{n} ֆայլ թողնվեց անփոփոխ՝"]
-# navigator/widgets/manager/manager/encoding.py:817
+# navigator/widgets/manager/manager/encoding.py:879
 "{n} file could not be converted:" = ["{n} ֆայլ հնարավոր չեղավ փոխակերպել՝", "{n} ֆայլ հնարավոր չեղավ փոխակերպել՝"]
-# navigator/widgets/manager/manager/encoding.py:279
+# navigator/widgets/manager/manager/encoding.py:298
 "The input file is too small to UU-Encode." = "Մուտքային ֆայլը չափազանց փոքր է UU-կոդավորման համար։"
-# navigator/widgets/manager/manager/encoding.py:431
+# navigator/widgets/manager/manager/encoding.py:457
 "{n} checksum file already exists.\nOK to overwrite it?" = ["{n} ստուգիչ ֆայլ արդեն կա։\nՎերագրե՞լ", "{n} ստուգիչ ֆայլ արդեն կա։\nՎերագրե՞լ"]
-# navigator/widgets/manager/manager/encoding.py:458
+# navigator/widgets/manager/manager/encoding.py:488
 "{n} checksum file could not be written:" = ["{n} ստուգիչ ֆայլ հնարավոր չեղավ գրել՝", "{n} ստուգիչ ֆայլ հնարավոր չեղավ գրել՝"]
-# navigator/widgets/manager/manager/encoding.py:486
+# navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Ստուգիչ գումարների ստուգում"
-# navigator/widgets/manager/manager/encoding.py:589
+# navigator/widgets/manager/manager/encoding.py:621
 "Encrypt them as root?" = "Գաղտնագրե՞լ դրանք root-ով"
-# navigator/widgets/manager/manager/encoding.py:600
+# navigator/widgets/manager/manager/encoding.py:640
 "{n} file could not be encrypted:" = ["{n} ֆայլ հնարավոր չեղավ գաղտնագրել՝", "{n} ֆայլ հնարավոր չեղավ գաղտնագրել՝"]
-# navigator/widgets/manager/manager/encoding.py:660
+# navigator/widgets/manager/manager/encoding.py:716
 "Decrypt them as root?" = "Վերծանե՞լ դրանք root-ով"
-# navigator/widgets/manager/manager/encoding.py:664
+# navigator/widgets/manager/manager/encoding.py:720
 "The passphrase is wrong. Type it again:" = "Գաղտնաֆրազը սխալ է։ Մուտքագրեք կրկին՝"
-# navigator/widgets/manager/manager/encoding.py:666
+# navigator/widgets/manager/manager/encoding.py:722
 "{n} file needs a passphrase:" = ["{n} ֆայլին պետք է գաղտնաֆրազ՝", "{n} ֆայլին պետք է գաղտնաֆրազ՝"]
-# navigator/widgets/manager/manager/encoding.py:693
+# navigator/widgets/manager/manager/encoding.py:750
 "{n} file could not be decrypted:" = ["{n} ֆայլ հնարավոր չեղավ վերծանել՝", "{n} ֆայլ հնարավոր չեղավ վերծանել՝"]
-# navigator/widgets/manager/manager/encoding.py:352
+# navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "{name}-ի բաժանում"
-# navigator/widgets/manager/manager/encoding.py:442
+# navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Գրե՞լ դրանց ստուգիչ ֆայլերը root-ով"
-# navigator/widgets/manager/manager/encoding.py:667
+# navigator/widgets/manager/manager/encoding.py:723
 "Passphrase" = "Գաղտնաֆրազ"
-# navigator/widgets/manager/manager/encoding.py:808
+# navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "կոդավորումը չի կարող գրել նիշը {place}-ում"
-# navigator/widgets/manager/manager/encoding.py:337
+# navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "{name}-ի միավորում"
-# navigator/widgets/manager/manager/encoding.py:639, navigator/widgets/manager/manager/manager.py:527
+# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
 "No encrypted file is tagged or at the cursor" = "Գաղտնագրված ֆայլ նշված չէ կամ կուրսորում չէ"
-# navigator/widgets/manager/manager/erasing.py:113
-"OK to move {n} file to the Trash?" = ["Տեղափոխե՞լ {n} ֆայլ Աղբարկղ", "Տեղափոխե՞լ {n} ֆայլ Աղբարկղ"]
 # navigator/widgets/manager/manager/erasing.py:115
+"OK to move {n} file to the Trash?" = ["Տեղափոխե՞լ {n} ֆայլ Աղբարկղ", "Տեղափոխե՞լ {n} ֆայլ Աղբարկղ"]
+# navigator/widgets/manager/manager/erasing.py:117
 "OK to delete {n} file?" = ["Ջնջե՞լ {n} ֆայլ", "Ջնջե՞լ {n} ֆայլ"]
-# navigator/widgets/manager/manager/helpers.py:97
+# navigator/widgets/manager/manager/helpers.py:115
 "Copy {n} file to {target}" = ["Պատճենել {n} ֆայլ {target}", "Պատճենել {n} ֆայլ {target}"]
-# navigator/widgets/manager/manager/helpers.py:238
+# navigator/widgets/manager/manager/helpers.py:256
 "Only on the local disk" = "Միայն տեղային սկավառակում"
 # navigator/widgets/manager/manager/helpers.py:38
 "T~y~pe" = "~Տ~եսակ"
-# navigator/widgets/manager/manager/helpers.py:94
+# navigator/widgets/manager/manager/helpers.py:112
 "Erase {n} file" = ["Ջնջել {n} ֆայլ", "Ջնջել {n} ֆայլ"]
-# navigator/widgets/manager/manager/helpers.py:96
+# navigator/widgets/manager/manager/helpers.py:114
 "Move {n} file to {target}" = ["Տեղափոխել {n} ֆայլ {target}", "Տեղափոխել {n} ֆայլ {target}"]
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
 "Simple" = "Պարզ"
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29
 "Detailed" = "Մանրամասն"
-# navigator/widgets/manager/manager/helpers.py:237
+# navigator/widgets/manager/manager/helpers.py:255
 "Not as root: the command runs as you" = "Ոչ root-ով՝ հրամանը աշխատում է ձեր անունից"
-# navigator/widgets/manager/manager/helpers.py:274
+# navigator/widgets/manager/manager/helpers.py:292
 "~L~ink" = "~Հ~ղում"
-# navigator/widgets/manager/manager/helpers.py:320
+# navigator/widgets/manager/manager/helpers.py:347
 "Needs the desktop's gio or KDE's kioclient command" = "Պետք է աշխատասեղանի gio կամ KDE-ի kioclient հրամանը"
-# navigator/widgets/manager/manager/helpers.py:138
+# navigator/widgets/manager/manager/helpers.py:156
 "Hidden files are not shown" = "Թաքնված ֆայլերը ցույց չեն տրվում"
-# navigator/widgets/manager/manager/helpers.py:140
+# navigator/widgets/manager/manager/helpers.py:158
 "The directories below are shown the same way" = "Ներքևի թղթապանակները նույնպես են ցույց տրվում"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~R~emove this folder" = "~Հ~անել այս թղթապանակը"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~A~dd this folder" = "~Ա~վելացնել այս թղթապանակը"
-# navigator/widgets/manager/manager/helpers.py:91
+# navigator/widgets/manager/manager/helpers.py:109
 "Copy {name} to {target}" = "Պատճենել {name}-ը {target}"
-# navigator/widgets/manager/manager/helpers.py:117
+# navigator/widgets/manager/manager/helpers.py:135
 "Erasing the file" = "Ֆայլի ջնջում"
-# navigator/widgets/manager/manager/helpers.py:118
+# navigator/widgets/manager/manager/helpers.py:136
 "Erasing the directory" = "Թղթապանակի ջնջում"
-# navigator/widgets/manager/manager/helpers.py:119
+# navigator/widgets/manager/manager/helpers.py:137
 "Moving to the Trash" = "Տեղափոխում Աղբարկղ"
-# navigator/widgets/manager/manager/helpers.py:120
+# navigator/widgets/manager/manager/helpers.py:138
 "Changing attributes of" = "Ատրիբուտների փոփոխում՝"
-# navigator/widgets/manager/manager/helpers.py:134
+# navigator/widgets/manager/manager/helpers.py:152
 "View mode: {mode}" = "Դիտման ռեժիմ՝ {mode}"
-# navigator/widgets/manager/manager/helpers.py:186
+# navigator/widgets/manager/manager/helpers.py:204
 "Mounted now, not a bookmark" = "Հիմա միացված է, էջանիշ չէ"
-# navigator/widgets/manager/manager/helpers.py:188
+# navigator/widgets/manager/manager/helpers.py:206
 "Not there now" = "Հիմա այնտեղ չէ"
-# navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/manager/manager/helpers.py:308
 "Not connected" = "Միացված չէ"
-# navigator/widgets/manager/manager/helpers.py:88
+# navigator/widgets/manager/manager/helpers.py:106
 "Erase {name}" = "Ջնջել {name}-ը"
-# navigator/widgets/manager/manager/helpers.py:90
+# navigator/widgets/manager/manager/helpers.py:108
 "Move {name} to {target}" = "Տեղափոխել {name}-ը {target}"
-# navigator/widgets/manager/manager/helpers.py:131
+# navigator/widgets/manager/manager/helpers.py:149
 "Sorted by {mode}, reversed" = "Տեսակավորված ըստ {mode}, հակառակ"
-# navigator/widgets/manager/manager/helpers.py:132
+# navigator/widgets/manager/manager/helpers.py:150
 "Sorted by {mode}" = "Տեսակավորված ըստ {mode}"
-# navigator/widgets/manager/manager/helpers.py:136, navigator/widgets/manager/panel/modes.py:222
+# navigator/widgets/manager/manager/helpers.py:154, navigator/widgets/manager/panel/modes.py:223
 "Only files matching {mask} are shown" = "Ցույց են տրվում միայն {mask}-ին համընկնող ֆայլերը"
-# navigator/widgets/manager/manager/helpers.py:325
+# navigator/widgets/manager/manager/helpers.py:352
 "~E~dit links..." = "~Խ~մբագրել հղումները..."
-# navigator/widgets/manager/manager/helpers.py:311
+# navigator/widgets/manager/manager/helpers.py:329, navigator/widgets/manager/manager/helpers.py:338
 "Install {extra}" = "Տեղադրեք {extra}"
-# navigator/widgets/manager/manager/links.py:190
+# navigator/widgets/manager/manager/links.py:201
 "Find hard links" = "Գտնել կոշտ հղումները"
-# navigator/widgets/manager/manager/links.py:321
+# navigator/widgets/manager/manager/links.py:332
 "{n} link was left as it was:" = ["{n} հղում թողնվեց ինչպես կար՝", "{n} հղում թողնվեց ինչպես կար՝"]
-# navigator/widgets/manager/manager/links.py:203, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
+# navigator/widgets/manager/manager/links.py:214, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
 "Cancel search?" = "Չեղարկե՞լ որոնումը"
-# navigator/widgets/manager/manager/links.py:216, navigator/widgets/manager/manager/links.py:222
+# navigator/widgets/manager/manager/links.py:227, navigator/widgets/manager/manager/links.py:233
 "Links: {name}" = "Հղումներ՝ {name}"
-# navigator/widgets/manager/manager/links.py:221
+# navigator/widgets/manager/manager/links.py:232
 "{found} of {count} names found" = "Գտնվեց {found} անուն {count}-ից"
-# navigator/widgets/manager/manager/links.py:307
+# navigator/widgets/manager/manager/links.py:318
 "a link on the way would lead elsewhere" = "ճանապարհի հղումը այլ տեղ կտաներ"
 # navigator/widgets/manager/manager/listings.py:113
 "Panelize" = "Վահանակում"
@@ -5055,7 +5085,7 @@ flag = "AM"
 "Only in a file panel, not beside it" = "Միայն ֆայլերի վահանակում, ոչ դրա կողքին"
 # navigator/widgets/manager/manager/manager.py:484
 "No files are tagged, and the cursor is on none" = "Ոչ մի ֆայլ նշված չէ, և կուրսորը ոչ մեկի վրա չէ"
-# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:398
+# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:416
 "The command line holds text: the key edits it" = "Հրամանի տողում տեքստ կա՝ ստեղնը խմբագրում է այն"
 # navigator/widgets/manager/manager/manager.py:486
 "This drive cannot be written to" = "Այս սկավառակում հնարավոր չէ գրել"
@@ -5081,7 +5111,7 @@ flag = "AM"
 "fzf is not installed, or the shell is not bash or zsh" = "fzf-ը տեղադրված չէ, կամ shell-ը bash կամ zsh չէ"
 # navigator/widgets/manager/manager/manager.py:513, navigator/widgets/manager/manager/manager.py:713, navigator/widgets/manager/manager/manager.py:740
 "The cursor is not on a file" = "Կուրսորը ֆայլի վրա չէ"
-# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:381
+# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:399
 "Neither GIO nor KIO is installed" = "Ոչ GIO, ոչ KIO տեղադրված չեն"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Բացելու գրաֆիկական աշխատասեղան չկա"
@@ -5117,7 +5147,7 @@ flag = "AM"
 "The file clipboard is empty" = "Ֆայլերի սեղմատախտակը դատարկ է"
 # navigator/widgets/manager/manager/manager.py:669
 "File Manager Setup's Del erases is off" = "Ֆայլերի կառավարչի կարգավորման DEL-ը ջնջում է ֆայլեր անջատված է"
-# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:339
+# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:349
 "The cursor is on no file" = "Կուրսորը ոչ մի ֆայլի վրա չէ"
 # navigator/widgets/manager/manager/manager.py:688
 "Not inside an archive" = "Արխիվի ներսում չէ"
@@ -5139,15 +5169,15 @@ flag = "AM"
 "Remembered directories" = "Հիշված թղթապանակներ"
 # navigator/widgets/manager/manager/navigation.py:220
 "~C~lose tree" = "~Փ~ակել ծառը"
-# navigator/widgets/manager/manager/navigation.py:354
+# navigator/widgets/manager/manager/navigation.py:362
 "Bookmarks" = "Էջանիշներ"
 # navigator/widgets/manager/manager/navigation.py:131
 "Store this directory\nas bookmark {slot}?" = "Պահե՞լ այս թղթապանակը\nորպես էջանիշ {slot}"
-# navigator/widgets/manager/manager/navigation.py:339
+# navigator/widgets/manager/manager/navigation.py:340
 "A place inside an archive cannot be bookmarked" = "Արխիվի ներսի տեղը հնարավոր չէ էջանշել"
 # navigator/widgets/manager/manager/navigation.py:178
 "and below" = "և ներքև"
-# navigator/widgets/manager/manager/navigation.py:357
+# navigator/widgets/manager/manager/navigation.py:365
 "Label" = "Պիտակ"
 # navigator/widgets/manager/manager/navigation.py:186
 "Forget" = "Մոռանալ"
@@ -5157,41 +5187,41 @@ flag = "AM"
 "No directory has settings of its own" = "Ոչ մի թղթապանակ սեփական կարգավորումներ չունի"
 # navigator/widgets/manager/manager/navigation.py:77
 "Directory {place} is not there" = "{place} թղթապանակը այնտեղ չէ"
-# navigator/widgets/manager/manager/opening.py:448
+# navigator/widgets/manager/manager/opening.py:469
 "~I~nternal editor" = "~Ն~երքին խմբագրիչ"
-# navigator/widgets/manager/manager/opening.py:543, navigator/widgets/manager/manager/opening.py:592
+# navigator/widgets/manager/manager/opening.py:564, navigator/widgets/manager/manager/opening.py:613
 "No such directory" = "Այդպիսի թղթապանակ չկա"
-# navigator/widgets/manager/manager/opening.py:606
+# navigator/widgets/manager/manager/opening.py:627
 "$EDITOR edits a file on another drive only once it is there" = "$EDITOR-ը այլ սկավառակի ֆայլը խմբագրում է միայն այստեղ գալուց հետո"
-# navigator/widgets/manager/manager/opening.py:450
+# navigator/widgets/manager/manager/opening.py:471
 "Choose editor" = "Ընտրել խմբագրիչը"
-# navigator/widgets/manager/manager/opening.py:74
+# navigator/widgets/manager/manager/opening.py:76
 "Reading file attributes" = "Ֆայլի ատրիբուտների ընթերցում"
-# navigator/widgets/manager/manager/opening.py:349, navigator/widgets/manager/manager/opening.py:279, navigator/widgets/manager/manager/opening.py:297 ...
+# navigator/widgets/manager/manager/opening.py:370, navigator/widgets/manager/manager/opening.py:300, navigator/widgets/manager/manager/opening.py:318 ...
 "Cannot view file" = "Ֆայլը հնարավոր չէ դիտել"
-# navigator/widgets/manager/manager/opening.py:298, navigator/widgets/manager/manager/opening.py:273, navigator/widgets/manager/manager/opening.py:312
+# navigator/widgets/manager/manager/opening.py:319, navigator/widgets/manager/manager/opening.py:294, navigator/widgets/manager/manager/opening.py:333
 "{name}: not a dBase or SQLite file" = "{name}՝ dBase կամ SQLite ֆայլ չէ"
 # navigator/widgets/manager/manager/panel_options.py:97
 "Branch: {path}" = "Ճյուղ՝ {path}"
-# navigator/widgets/manager/manager/renaming.py:248
+# navigator/widgets/manager/manager/renaming.py:269, navigator/widgets/manager/manager/renaming.py:240, navigator/widgets/manager/manager/renaming.py:104
 "Rename" = "Վերանվանել"
-# navigator/widgets/manager/manager/renaming.py:100
+# navigator/widgets/manager/manager/renaming.py:112
 "a name cannot hold a /" = "անունը չի կարող պարունակել /"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "Քաշեք՝ վահանակների չափը փոխելու համար"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "Ֆայլերի կառավարիչ {left},{right}"
-# navigator/widgets/manager/manager/undo_trash.py:300
+# navigator/widgets/manager/manager/undo_trash.py:348
 "Do you wish to empty the Trash?\n{n} item will be erased for good." = ["Ցանկանո՞ւմ եք դատարկել Աղբարկղը\n{n} տարր կջնջվի ընդմիշտ։", "Ցանկանո՞ւմ եք դատարկել Աղբարկղը\n{n} տարր կջնջվի ընդմիշտ։"]
-# navigator/widgets/manager/manager/undo_trash.py:133
+# navigator/widgets/manager/manager/undo_trash.py:161
 "{n} entry changed since the copy, kept:" = ["Պատճենումից հետո փոխվել է {n} գրառում, պահված է՝", "Պատճենումից հետո փոխվել է {n} գրառում, պահված է՝"]
-# navigator/widgets/manager/manager/undo_trash.py:217
+# navigator/widgets/manager/manager/undo_trash.py:250
 "{name} is not empty any more" = "{name}-ը այլևս դատարկ չէ"
-# navigator/widgets/manager/manager/undo_trash.py:219
+# navigator/widgets/manager/manager/undo_trash.py:252
 "Cannot remove directory {name}: {error}" = "Հնարավոր չէ հեռացնել {name} թղթապանակը՝ {error}"
-# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:651
+# navigator/widgets/manager/manager/undo_trash.py:346, navigator/widgets/manager/manager/undo_trash.py:350, navigator/widgets/shell/commands.py:651
 "Empty Trash" = "Դատարկել Աղբարկղը"
-# navigator/widgets/manager/manager/undo_trash.py:298
+# navigator/widgets/manager/manager/undo_trash.py:346
 "The Trash is empty" = "Աղբարկղը դատարկ է"
 # navigator/widgets/manager/panel/drag.py:80
 "{n} selected file" = ["{n} ընտրված ֆայլ", "{n} ընտրված ֆայլ"]
@@ -5201,7 +5231,7 @@ flag = "AM"
 "No files selected" = "Ֆայլեր ընտրված չեն"
 # navigator/widgets/manager/panel/info_lines.py:59
 "~{n:,}({packed:,})~ byte" = ["~{n:,}({packed:,})~ բայթ", "~{n:,}({packed:,})~ բայթ"]
-# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1173
+# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1211
 "~{n:,}~ free byte on ~{mount}" = ["~{n:,}~ ազատ բայթ, ~{mount}", "~{n:,}~ ազատ բայթ, ~{mount}"]
 # navigator/widgets/manager/panel/info_lines.py:137
 "~Packed:~ {packed} ~Ratio:~ {ratio}" = "~Սեղմված՝~ {packed} ~Հարաբ.՝~ {ratio}"
@@ -5211,37 +5241,37 @@ flag = "AM"
 "an unknown place" = "անհայտ տեղ"
 # navigator/widgets/manager/panel/info_lines.py:157, navigator/widgets/manager/panel/info_lines.py:226
 "From {path}, deleted {when}" = "{path}-ից, ջնջված՝ {when}"
-# navigator/widgets/manager/panel/modes.py:213
+# navigator/widgets/manager/panel/modes.py:214
 "A read-only file system: nothing here can be changed" = "Միայն ընթերցվող ֆայլային համակարգ՝ այստեղ ոչինչ հնարավոր չէ փոխել"
-# navigator/widgets/manager/panel/modes.py:284
-"The file's name" = "Ֆայլի անունը"
-# navigator/widgets/manager/panel/modes.py:285
-"The file's size" = "Ֆայլի չափը"
-# navigator/widgets/manager/panel/modes.py:286
-"The size packed in the archive" = "Արխիվում սեղմված չափը"
-# navigator/widgets/manager/panel/modes.py:287
-"The packed size as a percentage of the original" = "Սեղմված չափը սկզբնականի տոկոսով"
 # navigator/widgets/manager/panel/modes.py:288
-"Permissions: the owner's, the group's and others'" = "Թույլտվություններ՝ տիրոջ, խմբի և այլոց"
+"The file's name" = "Ֆայլի անունը"
 # navigator/widgets/manager/panel/modes.py:289
-"How many names the file has: its hard links" = "Քանի անուն ունի ֆայլը՝ նրա կոշտ հղումները"
+"The file's size" = "Ֆայլի չափը"
 # navigator/widgets/manager/panel/modes.py:290
-"The owner and group" = "Տերը և խումբը"
+"The size packed in the archive" = "Արխիվում սեղմված չափը"
 # navigator/widgets/manager/panel/modes.py:291
+"The packed size as a percentage of the original" = "Սեղմված չափը սկզբնականի տոկոսով"
+# navigator/widgets/manager/panel/modes.py:292
+"Permissions: the owner's, the group's and others'" = "Թույլտվություններ՝ տիրոջ, խմբի և այլոց"
+# navigator/widgets/manager/panel/modes.py:293
+"How many names the file has: its hard links" = "Քանի անուն ունի ֆայլը՝ նրա կոշտ հղումները"
+# navigator/widgets/manager/panel/modes.py:294
+"The owner and group" = "Տերը և խումբը"
+# navigator/widgets/manager/panel/modes.py:295
 "When the file was last modified" = "Երբ է ֆայլը վերջին անգամ փոխվել"
-# navigator/widgets/manager/panel/modes.py:216
+# navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "Այս թղթապանակը պահում է իր տեսակավորումը, տեսքը և դիմակը"
-# navigator/widgets/manager/panel/modes.py:233
+# navigator/widgets/manager/panel/modes.py:234
 "{n} commit ahead of its upstream" = ["{n} commit առաջ upstream-ից", "{n} commit առաջ upstream-ից"]
-# navigator/widgets/manager/panel/modes.py:235
+# navigator/widgets/manager/panel/modes.py:236
 "{n} commit behind its upstream" = ["{n} commit հետ upstream-ից", "{n} commit հետ upstream-ից"]
-# navigator/widgets/manager/panel/modes.py:174
+# navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "Սեղմումը տեսակավորում է ըստ {order}"
-# navigator/widgets/manager/panel/modes.py:218
+# navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "Ցույց է տրված {path}-ի և ներքևի համար հիշված կարգավորումներով"
-# navigator/widgets/manager/panel/modes.py:229
+# navigator/widgets/manager/panel/modes.py:230
 "Git work tree, HEAD detached at {commit}" = "Git աշխատանքային ծառ, HEAD-ը անջատված է {commit}-ում"
-# navigator/widgets/manager/panel/modes.py:231
+# navigator/widgets/manager/panel/modes.py:232
 "Git work tree, on {branch}" = "Git աշխատանքային ծառ, {branch}-ում"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "Տեղադրել ~ս~եղմատախտակից"
@@ -5289,21 +5319,21 @@ flag = "AM"
 "View mode: simple, detailed or list" = "Դիտման ռեժիմ՝ պարզ, մանրամասն կամ ցանկ"
 # navigator/widgets/manager/panel/option_items.py:57
 "Sort order" = "Տեսակավորում"
-# navigator/widgets/manager/panel/painting.py:192
+# navigator/widgets/manager/panel/painting.py:215
 "R/O" = "R/O"
-# navigator/widgets/manager/panel/painting.py:466
+# navigator/widgets/manager/panel/painting.py:503
 "Reading directory..." = "Թղթապանակի ընթերցում..."
-# navigator/widgets/manager/panel/painting.py:497, navigator/lib/drives/base.py
+# navigator/widgets/manager/panel/painting.py:537, navigator/lib/drives/base.py
 "Packed" = "Սեղմված"
-# navigator/widgets/manager/panel/painting.py:498
+# navigator/widgets/manager/panel/painting.py:538
 "%" = "%"
-# navigator/widgets/manager/panel/panel.py:1154
+# navigator/widgets/manager/panel/panel.py:1192
 "Clipboard: ~{n}~ file to move" = ["Սեղմատախտակ՝ ~{n}~ ֆայլ տեղափոխելու", "Սեղմատախտակ՝ ~{n}~ ֆայլ տեղափոխելու"]
-# navigator/widgets/manager/panel/panel.py:1156
+# navigator/widgets/manager/panel/panel.py:1194
 "Clipboard: ~{n}~ file to copy" = ["Սեղմատախտակ՝ ~{n}~ ֆայլ պատճենելու", "Սեղմատախտակ՝ ~{n}~ ֆայլ պատճենելու"]
-# navigator/widgets/manager/panel/panel.py:1164
+# navigator/widgets/manager/panel/panel.py:1202
 "Total: ~{n:,}~ file with {total}" = ["Ընդամենը՝ ~{n:,}~ ֆայլ, {total}", "Ընդամենը՝ ~{n:,}~ ֆայլ, {total}"]
-# navigator/widgets/manager/panel/panel.py:1175
+# navigator/widgets/manager/panel/panel.py:1213
 "~{size}~ free on ~{mount}" = "~{size}~ ազատ, ~{mount}"
 # navigator/widgets/manager/panel/quick_search.py:106
 "Search:" = "Որոնում՝"
@@ -5441,6 +5471,38 @@ flag = "AM"
 "Cannot make {path}: {error}" = "Հնարավոր չէ ստեղծել {path}-ը՝ {error}"
 # navigator/widgets/setup/key_bindings_dialog/key_bindings_dialog.py:160
 "{key} is the global key for {command}, which is\nlooked at first. Bind it here anyway?" = "{key}-ը {command}-ի գլոբալ ստեղնն է, որը\nստուգվում է առաջինը։ Կցե՞լ այստեղ այնուամենայնիվ"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:59, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:75
+"No plugins" = "Հավելումներ չկան"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:76
+"No release of it is for this Navigator, Python or machine." = "Դրա թողարկում չկա այս Navigator-ի, Python-ի կամ մեքենայի համար։"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:52
+"(installed: {version})" = "(տեղադրված՝ {version})"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:34
+"Removed after a restart" = "Կհեռացվի ռեստարտից հետո"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:36
+"Off after a restart" = "Կանջատվի ռեստարտից հետո"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:38
+"On after a restart" = "Կմիանա ռեստարտից հետո"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:46
+"Not for this Navigator" = "Այլ Navigator-ի համար"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:169
+"{source} comes from no plugin index, and a plugin runs with your rights. Install it?" = "{source}-ը չի գալիս որևէ հավելումների կատալոգից, իսկ հավելումն աշխատում է ձեր իրավունքներով։ Տեղադրե՞լ"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:77
+"Changes take effect when Navigator restarts." = "Փոփոխություններն ուժի մեջ կմտնեն Navigator-ի վերագործարկումից հետո։"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:40
+"{version} after a restart" = "{version} ռեստարտից հետո"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:183
+"Reading the plugin index" = "Հավելումների կատալոգի ընթերցում"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:162, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:170
+"Install plugin" = "Հավելման տեղադրում"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:163
+"~W~heel, zip or https:// address" = "Wheel, zip կամ https:// ~հ~ասցե"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:198
+"Installing {name}" = "{name}-ի տեղադրում"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:149
+"Also remove its settings, tables and files?" = "Հեռացնե՞լ նաև դրա կարգավորումները, աղյուսակները և ֆայլերը"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:145
+"Remove {name}?" = "Հեռացնե՞լ {name}-ը"
 # navigator/widgets/setup/savers_page/savers_page.py:33
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Էկրանապահները, որոնք հերթափոխվում են էկրանի հանգստի ժամանակ, Հանելը հանում է կուրսորինը"
 # navigator/widgets/setup/savers_page/savers_page.py:34
@@ -5497,7 +5559,7 @@ flag = "AM"
 "Open project" = "Բացել նախագիծ"
 # navigator/widgets/shell/commands.py:168
 "Open recent project" = "Բացել վերջին նախագիծը"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:477, navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
 "Projects" = "Նախագծեր"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Միացնել"
@@ -5549,65 +5611,65 @@ flag = "AM"
 "Screen Rest" = "Էկրանի հանգիստ"
 # navigator/widgets/shell/commands.py:784
 "System Setup" = "Համակարգի կարգավորում"
-# navigator/widgets/shell/commands.py:825
+# navigator/widgets/shell/commands.py:833
 "File Manager Setup" = "Ֆայլերի կառավարչի կարգավորում"
-# navigator/widgets/shell/commands.py:831
+# navigator/widgets/shell/commands.py:839
 "Information Panel" = "Տեղեկ. վահանակ"
-# navigator/widgets/shell/commands.py:837
+# navigator/widgets/shell/commands.py:845
 "Column Defaults" = "Սյունակների լռելյայններ"
-# navigator/widgets/shell/commands.py:843
+# navigator/widgets/shell/commands.py:851
 "Highlight Groups" = "Ընդգծման խմբեր"
-# navigator/widgets/shell/commands.py:849
+# navigator/widgets/shell/commands.py:857
 "Quick Run File" = "Quick Run ֆայլ"
-# navigator/widgets/shell/commands.py:855
+# navigator/widgets/shell/commands.py:863
 "Extension File" = "Ընդլայնումների ֆայլ"
-# navigator/widgets/shell/commands.py:861
-"Highlight File" = "Ընդգծման ֆայլ"
 # navigator/widgets/shell/commands.py:869
-"Language Servers File" = "Լեզվի սերվերների ֆայլ"
+"Highlight File" = "Ընդգծման ֆայլ"
 # navigator/widgets/shell/commands.py:877
+"Language Servers File" = "Լեզվի սերվերների ֆայլ"
+# navigator/widgets/shell/commands.py:885
 "Macro File" = "Մակրոների ֆայլ"
-# navigator/widgets/shell/commands.py:883
+# navigator/widgets/shell/commands.py:891
 "Viewers" = "Դիտիչներ"
-# navigator/widgets/shell/commands.py:889
+# navigator/widgets/shell/commands.py:897
 "Editors" = "Խմբագրիչներ"
-# navigator/widgets/shell/commands.py:907
+# navigator/widgets/shell/commands.py:915
 "Panel Defaults" = "Վահանակի լռելյայններ"
-# navigator/widgets/shell/commands.py:917
+# navigator/widgets/shell/commands.py:925
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:929
-"Term" = "Term"
 # navigator/widgets/shell/commands.py:937
+"Term" = "Term"
+# navigator/widgets/shell/commands.py:945
 "Docker shell" = "Docker shell"
-# navigator/widgets/shell/commands.py:944
-"Podman shell" = "Podman shell"
 # navigator/widgets/shell/commands.py:952
+"Podman shell" = "Podman shell"
+# navigator/widgets/shell/commands.py:960
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:961
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:968
-"Podman" = "Podman"
-# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
-"Android" = "Android"
 # navigator/widgets/shell/commands.py:987
+"Docker" = "Docker"
+# navigator/widgets/shell/commands.py:994
+"Podman" = "Podman"
+# navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
+"Android" = "Android"
+# navigator/widgets/shell/commands.py:1013
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:996
+# navigator/widgets/shell/commands.py:1022
 "Discon" = "Անջատ."
-# navigator/widgets/shell/commands.py:1005
+# navigator/widgets/shell/commands.py:1031
 "Unroot" = "Unroot"
-# navigator/widgets/shell/commands.py:1014
+# navigator/widgets/shell/commands.py:1040
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1029
+# navigator/widgets/shell/commands.py:1055
 "Comms" = "Կապ"
-# navigator/widgets/shell/commands.py:1037
+# navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1046
+# navigator/widgets/shell/commands.py:1072
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1058
+# navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1066
+# navigator/widgets/shell/commands.py:1092
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1077
+# navigator/widgets/shell/commands.py:1103
 "Backgr" = "Ֆոն"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Root shell՝ հրամանները աշխատում են root-ով մինչև root մուտքի փակումը"
@@ -5695,7 +5757,7 @@ flag = "AM"
 "It closes after {n} idle minute" = ["Փակվում է {n} րոպե անգործությունից հետո", "Փակվում է {n} րոպե անգործությունից հետո"]
 # navigator/widgets/shell/root_mark.py:60
 "Click, or {menu}, to close it now" = "Սեղմեք, կամ {menu}, որ փակեք հիմա"
-# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:544
+# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "Փակել ~r~oot մուտքը"
 # navigator/widgets/shell/service_list/service_list.py:46
 "Unit" = "Միավոր"
@@ -5775,111 +5837,109 @@ flag = "AM"
 "Not a palette:\n{error}" = "Գունապնակ չէ՝\n{error}"
 # navigator/widgets/shell/shell/console_keys.py:75
 "Use arrows to move area\nUse Shift-Arrows to change area size\n\nAfter selecting press Enter to place\narea image into the clipboard" = "Սլաքներով տեղափոխեք տարածքը\nShift-սլաքներով փոխեք չափը\n\nԸնտրելուց հետո սեղմեք Enter՝\nտարածքի պատկերը սեղմատախտակին դնելու համար"
-# navigator/widgets/shell/shell/links.py:471, navigator/widgets/shell/shell/links.py:464
+# navigator/widgets/shell/shell/links.py:485, navigator/widgets/shell/shell/links.py:478
 "Disconnect" = "Անջատել"
-# navigator/widgets/shell/shell/links.py:545
+# navigator/widgets/shell/shell/links.py:559
 "End root access now; the console goes back to your own shell" = "Ավարտել root մուտքը հիմա, կոնսոլը վերադառնում է ձեր shell-ին"
-# navigator/widgets/shell/shell/links.py:227, navigator/widgets/shell/shell/links.py:509
-"{protocol} link" = "{protocol} հղում"
-# navigator/widgets/shell/shell/links.py:462
+# navigator/widgets/shell/shell/links.py:476
 "Close the {protocol} connection to {host}?" = "Փակե՞լ {protocol} կապը {host}-ի հետ"
-# navigator/widgets/shell/shell/links.py:504
+# navigator/widgets/shell/shell/links.py:518
 "Remote drive {name} is not accessible: {reason}" = "{name} հեռավոր սկավառակը հասանելի չէ՝ {reason}"
-# navigator/widgets/shell/shell/links.py:260
+# navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Գաղտնաբառը չպահվեց բանալիների պահոցում՝ {reason}"
-# navigator/widgets/shell/shell/links.py:281
+# navigator/widgets/shell/shell/links.py:295
 "Wrong password for rclone's configuration. Try again:" = "rclone-ի կազմաձևի գաղտնաբառը սխալ է։ Կրկին փորձեք՝"
-# navigator/widgets/shell/shell/links.py:282
+# navigator/widgets/shell/shell/links.py:296
 "Password for rclone's configuration:" = "rclone-ի կազմաձևի գաղտնաբառը՝"
-# navigator/widgets/shell/shell/links.py:293
+# navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "{key}-ի գաղտնաֆրազը սխալ է։ Կրկին փորձեք՝"
-# navigator/widgets/shell/shell/links.py:294
+# navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "{key}-ի գաղտնաֆրազը՝"
-# navigator/widgets/shell/shell/links.py:276
+# navigator/widgets/shell/shell/links.py:290
 "Wrong secret key for {who}. Try again:" = "{who}-ի գաղտնի բանալին սխալ է։ Կրկին փորձեք՝"
-# navigator/widgets/shell/shell/links.py:277
+# navigator/widgets/shell/shell/links.py:291
 "Secret key for {who}:" = "{who}-ի գաղտնի բանալին՝"
-# navigator/widgets/shell/shell/links.py:252
+# navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "Միացում {host}-ին {protocol}-ով"
-# navigator/widgets/shell/shell/links.py:284
+# navigator/widgets/shell/shell/links.py:298
 "Wrong {protocol} password for {who}. Try again:" = "{who}-ի {protocol} գաղտնաբառը սխալ է։ Կրկին փորձեք՝"
-# navigator/widgets/shell/shell/links.py:285
+# navigator/widgets/shell/shell/links.py:299
 "{protocol} password for {who}:" = "{who}-ի {protocol} գաղտնաբառը՝"
-# navigator/widgets/shell/shell/links.py:577
+# navigator/widgets/shell/shell/links.py:591
 "The console could not be made root's: {reason}" = "Կոնսոլը հնարավոր չեղավ դարձնել root-ինը՝ {reason}"
 # navigator/widgets/shell/shell/running.py:237
 "Elapsed time: {time}" = "Անցած ժամանակ՝ {time}"
 # navigator/widgets/shell/shell/running.py:197
 "No file manager is open to panelize into" = "Վահանակում ցույց տալու համար ֆայլերի կառավարիչ բաց չէ"
-# navigator/widgets/shell/shell/shell.py:309
+# navigator/widgets/shell/shell/shell.py:319
 "Interface Setup hides the command line" = "Միջերեսի կարգավորումը թաքցնում է հրամանի տողը"
-# navigator/widgets/shell/shell/shell.py:310
+# navigator/widgets/shell/shell/shell.py:320
 "No file panels are open" = "Ֆայլերի վահանակներ բաց չեն"
-# navigator/widgets/shell/shell/shell.py:348
+# navigator/widgets/shell/shell/shell.py:358
 "No connection is open" = "Կապ բաց չէ"
-# navigator/widgets/shell/shell/shell.py:363
+# navigator/widgets/shell/shell/shell.py:381
 "No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "Root-ին ճանապարհ չկա՝ Համակարգի կարգավորման Root մուտքը ասում է Չառաջարկել, կամ sudo և pkexec չկան"
-# navigator/widgets/shell/shell/shell.py:413
+# navigator/widgets/shell/shell/shell.py:431
 "A command is still running" = "Հրամանը դեռ աշխատում է"
-# navigator/widgets/shell/shell/shell.py:308
+# navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Տեսքեր ունի միայն խմբագրիչը"
-# navigator/widgets/shell/shell/shell.py:314
+# navigator/widgets/shell/shell/shell.py:324
 "There is no /proc to read processes from" = "Պրոցեսները կարդալու համար /proc չկա"
-# navigator/widgets/shell/shell/shell.py:322
+# navigator/widgets/shell/shell/shell.py:332
 "There is no /proc/stat to read the processors from" = "Պրոցեսորները կարդալու համար /proc/stat չկա"
-# navigator/widgets/shell/shell/shell.py:357
+# navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Root մուտք բաց չէ"
-# navigator/widgets/shell/shell/shell.py:362
+# navigator/widgets/shell/shell/shell.py:380
 "Navigator runs as root already" = "Navigator-ը արդեն աշխատում է root-ով"
-# navigator/widgets/shell/shell/shell.py:367
+# navigator/widgets/shell/shell/shell.py:385
 "Nothing is running in the background" = "Ֆոնում ոչինչ չի աշխատում"
-# navigator/widgets/shell/shell/shell.py:387
+# navigator/widgets/shell/shell/shell.py:405
 "Only in a file panel or the console" = "Միայն ֆայլերի վահանակում կամ կոնսոլում"
-# navigator/widgets/shell/shell/shell.py:395
+# navigator/widgets/shell/shell/shell.py:413
 "File Manager Setup's Space toggles is off" = "Ֆայլերի կառավարչի կարգավորման SPACE-ը փոխում է ընտրությունը անջատված է"
-# navigator/widgets/shell/shell/shell.py:408
+# navigator/widgets/shell/shell/shell.py:426
 "The command line is empty" = "Հրամանի տողը դատարկ է"
-# navigator/widgets/shell/shell/shell.py:412
+# navigator/widgets/shell/shell/shell.py:430
 "File Manager Setup's Use arrows is off" = "Ֆայլերի կառավարչի կարգավորման ←/→ ստեղներ անջատված է"
-# navigator/widgets/shell/shell/shell.py:354
+# navigator/widgets/shell/shell/shell.py:372
 "The {command} command is not installed" = "{command} հրամանը տեղադրված չէ"
-# navigator/widgets/shell/shell/shell.py:419
+# navigator/widgets/shell/shell/shell.py:437
 "The shell cannot complete" = "Shell-ը չի կարող լրացնել"
-# navigator/widgets/shell/shell/shell.py:197
+# navigator/widgets/shell/shell/shell.py:199
 "No desktop has been saved" = "Աշխատասեղան պահված չէ"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "User menu (global)" = "Օգտատիրոջ մենյու (գլոբալ)"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "Local menu" = "Տեղային մենյու"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "User menu (local)" = "Օգտատիրոջ մենյու (տեղային)"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "Global menu" = "Գլոբալ մենյու"
 # navigator/widgets/shell/shell/user_menu.py:111
 "Cannot edit {path}: {error}" = "Հնարավոր չէ խմբագրել {path}-ը՝ {error}"
 # navigator/widgets/shell/shell/user_menu.py:138
 "File {name} not found" = "{name} ֆայլը չգտնվեց"
-# navigator/widgets/shell/shell/user_menu.py:293
+# navigator/widgets/shell/shell/user_menu.py:295
 "Cannot write the menu's script: {error}" = "Հնարավոր չէ գրել մենյուի սկրիպտը՝ {error}"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File View History" = "Ֆայլերի դիտման պատմություն"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File Edit History" = "Ֆայլերի խմբագրման պատմություն"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track viewing history" = "Հետևել դիտման պատմությանը"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Հետևել խմբագրման պատմությանը"
-# navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/shell/utilities.py:502
 "No project has been opened yet" = "Դեռ ոչ մի նախագիծ չի բացվել"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Դիտել ֆայլը"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "Edit file" = "Խմբագրել ֆայլը"
-# navigator/widgets/shell/shell/utilities.py:415
+# navigator/widgets/shell/shell/utilities.py:443
 "Set the interface option\n\"{option}\" ON first" = "Նախ միացրեք միջերեսի ընտրանքը\n\"{option}\""
-# navigator/widgets/shell/shell/utilities.py:282
+# navigator/widgets/shell/shell/utilities.py:308
 "Cannot save the key bindings: {error}" = "Հնարավոր չէ պահել ստեղների կցումները՝ {error}"
-# navigator/widgets/shell/shell/utilities.py:387
+# navigator/widgets/shell/shell/utilities.py:415
 "Cannot save the settings: {error}" = "Հնարավոր չէ պահել կարգավորումները՝ {error}"
 # navigator/widgets/shell/terminal_window/terminal_window.py:30
 "exit status {status}" = "ելքի կարգավիճակ {status}"
@@ -6137,21 +6197,21 @@ flag = "AM"
 "{shown} of {lines} lines" = "{shown}-ը {lines} տողից"
 # navigator/widgets/viewer/file_viewer/file_viewer.py:239
 "Lines: {pattern}" = "Տողեր՝ {pattern}"
-# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:438
 "No lines match" = "Ոչ մի տող չի համընկնում"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"Markdown" = "Markdown"
-# navigator/widgets/viewer/file_viewer/markup_view.py:98
+# navigator/widgets/viewer/file_viewer/markup_view.py:100
 "Not a markup file, or too big to render" = "Նիշագրման ֆայլ չէ, կամ չափազանց մեծ է մշակելու համար"
-# navigator/widgets/viewer/file_viewer/markup_view.py:66, navigator/widgets/viewer/file_viewer/markup_view.py:228, navigator/lib/drives/base.py
+# navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "Պատկեր"
-# navigator/widgets/viewer/file_viewer/markup_view.py:72
+# navigator/widgets/viewer/file_viewer/markup_view.py:73
 "reST" = "reST"
-# navigator/widgets/viewer/file_viewer/markup_view.py:94
-"This terminal draws no pictures" = "Այս տերմինալը պատկերներ չի նկարում"
+# navigator/widgets/viewer/file_viewer/markup_view.py:75
+"Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
+"This terminal draws no pictures" = "Այս տերմինալը պատկերներ չի նկարում"
+# navigator/widgets/viewer/file_viewer/markup_view.py:98
 "Too big to show as a picture" = "Չափազանց մեծ է պատկեր ցույց տալու համար"
-# navigator/widgets/viewer/file_viewer/markup_view.py:227
+# navigator/widgets/viewer/file_viewer/markup_view.py:229
 "{format} {width}×{height}" = "{format} {width}×{height}"
 # navigator/widgets/viewer/file_viewer/painting.py:311, navigator/widgets/viewer/file_viewer/painting.py:300
 "Reading..." = "Ընթերցում..."
@@ -6161,33 +6221,33 @@ flag = "AM"
 "Byte {hex}, decimal {decimal}, octal {octal}, binary {binary}" = "Բայթ {hex}, տասական {decimal}, ութական {octal}, երկուական {binary}"
 # navigator/widgets/viewer/file_viewer/painting.py:278
 "Character {char}" = "Նիշ {char}"
-# navigator/widgets/viewer/file_window/file_window.py:598, navigator/widgets/viewer/viewer_host.py:296
+# navigator/widgets/viewer/file_window/file_window.py:606, navigator/widgets/viewer/viewer_host.py:305
 "Only in the text view" = "Միայն տեքստային տեսքում"
-# navigator/widgets/viewer/file_window/file_window.py:326
+# navigator/widgets/viewer/file_window/file_window.py:334
 "This file has no size to follow" = "Այս ֆայլը հետևելու չափ չունի"
-# navigator/widgets/viewer/file_window/file_window.py:328
+# navigator/widgets/viewer/file_window/file_window.py:336
 "Not for a copy fetched from elsewhere" = "Ոչ այլ տեղից բերված պատճենի համար"
-# navigator/widgets/viewer/file_window/file_window.py:330
+# navigator/widgets/viewer/file_window/file_window.py:338
 "Not while bytes typed over are not stored" = "Ոչ, քանի դեռ վերագրված բայթերը պահված չեն"
-# navigator/widgets/viewer/file_window/file_window.py:332, navigator/widgets/viewer/file_window/file_window.py:622, navigator/widgets/viewer/file_window/file_window.py:617 ...
+# navigator/widgets/viewer/file_window/file_window.py:340, navigator/widgets/viewer/file_window/file_window.py:630, navigator/widgets/viewer/file_window/file_window.py:625 ...
 "Not while the markup is rendered" = "Ոչ, քանի դեռ նիշագրումը մշակված է"
-# navigator/widgets/viewer/file_window/file_window.py:600, navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/viewer_host.py:300
+# navigator/widgets/viewer/file_window/file_window.py:608, navigator/widgets/viewer/file_window/file_window.py:628, navigator/widgets/viewer/viewer_host.py:309
 "Not while lines are filtered" = "Ոչ, քանի դեռ տողերը զտված են"
 # navigator/widgets/viewer/file_window/file_window.py:85
 "View - {path}" = "Դիտում - {path}"
-# navigator/widgets/viewer/file_window/file_window.py:595
+# navigator/widgets/viewer/file_window/file_window.py:603
 "Nothing has been typed over in hex" = "Hex-ում ոչինչ վերագրված չէ"
-# navigator/widgets/viewer/file_window/file_window.py:611
+# navigator/widgets/viewer/file_window/file_window.py:619
 "Not for a file read across a network" = "Ոչ ցանցով կարդացված ֆայլի համար"
-# navigator/widgets/viewer/file_window/file_window.py:612, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
+# navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
 "Nothing is open" = "Ոչինչ բաց չէ"
 # navigator/widgets/viewer/file_window/file_window.py:229
 "Information was modified. Save changes?" = "Տեղեկությունը փոխվել է։ Պահե՞լ փոփոխությունները"
-# navigator/widgets/viewer/file_window/file_window.py:267, navigator/widgets/viewer/file_window/file_window.py:279
+# navigator/widgets/viewer/file_window/file_window.py:274, navigator/widgets/viewer/file_window/file_window.py:286
 "Could not write to file {path}: {error}" = "Հնարավոր չեղավ գրել {path} ֆայլում՝ {error}"
-# navigator/widgets/viewer/file_window/file_window.py:508
+# navigator/widgets/viewer/file_window/file_window.py:516
 "Not a tree" = "Ծառ չէ"
-# navigator/widgets/viewer/file_window/file_window.py:274
+# navigator/widgets/viewer/file_window/file_window.py:281
 "{path} has changed since it was opened. Nothing was written." = "{path}-ը փոխվել է բացելուց հետո։ Ոչինչ չգրվեց։"
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.py:41
 "Not a regular expression: {error}" = "Ռեգուլյար արտահայտություն չէ՝ {error}"
@@ -6199,7 +6259,7 @@ flag = "AM"
 "Nothing is under the cursor" = "Կուրսորի տակ ոչինչ չկա"
 # navigator/widgets/viewer/struct_window/struct_window.py:56
 "{format} View - {path}" = "{format} դիտում - {path}"
-# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:306
+# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:315
 "Nothing has been searched for yet" = "Դեռ ոչինչ չի որոնվել"
 # navigator/widgets/viewer/struct_window/struct_window.py:210
 "Line {line}, column {column}: {message}" = "Տող {line}, սյունակ {column}՝ {message}"
@@ -6207,7 +6267,7 @@ flag = "AM"
 "Too many nodes to open at once: open the branches one by one" = "Միանգամից բացելու համար չափազանց շատ հանգույցներ՝ բացեք ճյուղերը մեկ առ մեկ"
 # navigator/widgets/viewer/struct_window/struct_window.py:190
 "Too big to show as a tree: more than {size} MiB" = "Չափազանց մեծ է ծառ ցույց տալու համար՝ {size} MiB-ից ավելի"
-# navigator/widgets/viewer/viewer_host.py:298
+# navigator/widgets/viewer/viewer_host.py:307
 "Only in the hex and dump views" = "Միայն hex և dump տեսքերում"
 # navigator/widgets/viewer/viewer_host.py:122
 "Save the file translated\nfrom {encoding} to UTF-8?" = "Պահե՞լ ֆայլը փոխակերպված\n{encoding}-ից UTF-8"

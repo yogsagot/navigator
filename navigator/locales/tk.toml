@@ -59,7 +59,7 @@ flag = "TM"
 "~U~RI" = "~U~RI"
 # navigator/widgets/drives/link_manager/link_manager.nml:146
 "ssh opt~i~ons" = "ss~h~ param."
-# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.nml:156, navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards..." = "U~g~rukdyrmalar..."
 # navigator/widgets/drives/link_manager/link_manager.nml:168
 "Copy ~k~ey..." = "Aça~r~y göçürmek..."
@@ -131,7 +131,7 @@ flag = "TM"
 "Save ~a~s..." = "~B~aşgaça ýazmak..."
 # navigator/widgets/editor/edit_window/edit_window.nml:304
 "Save a~l~l..." = "Hemmesini ýaz~m~ak..."
-# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:589
+# navigator/widgets/editor/edit_window/edit_window.nml:306, navigator/widgets/shell/main_menu/main_menu.nml:593
 "New ~v~iew" = "Täze ~g~örnüş"
 # navigator/widgets/editor/edit_window/edit_window.nml:307
 "Open another window on this text" = "Şu tekst bilen ýene bir penjire açmak"
@@ -391,15 +391,15 @@ flag = "TM"
 "Auto~i~ndent" = "~A~wtoiçerik"
 # navigator/widgets/editor/edit_window/edit_window.nml:506
 "~A~uto wrap" = "Awto~g~eçirme"
-# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:507, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~J~ustify on wrap" = "Geçirende ~d~eňlemek"
 # navigator/widgets/editor/edit_window/edit_window.nml:508
 "Widen a wrapped line to the margin" = "Geçirilen setiri gyra çenli giňeltmek"
-# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:509, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~V~ertical blocks" = "~W~ertikal bloklar"
 # navigator/widgets/editor/edit_window/edit_window.nml:510
 "Mark column blocks instead of line ones" = "Setir bloklarynyň ýerine sütün bloklaryny bellemek"
-# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/editor/edit_window/edit_window.nml:511, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Opti~m~al fill" = "~O~ptimal doldurma"
 # navigator/widgets/editor/edit_window/edit_window.nml:512
 "Write blanks as tabs where they reach a tab stop" = "Tab duralgasyna ýetýän boşluklary tab hökmünde ýazmak"
@@ -413,7 +413,7 @@ flag = "TM"
 "Show long lines wrapped at the edge, the text unchanged" = "Uzyn setirleri gyrada geçirip görkezmek, tekst üýtgemeýär"
 # navigator/widgets/editor/edit_window/edit_window.nml:520
 "Split ~p~review" = "D~e~slapky görnüş ýanynda"
-# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:116
+# navigator/widgets/editor/edit_window/edit_window.nml:521, navigator/widgets/editor/option_items.py:117
 "Show a Markdown or HTML text rendered beside itself" = "Markdown ýa-da HTML tekstini işlenen görnüşde ýanynda görkezmek"
 # navigator/widgets/editor/edit_window/edit_window.nml:523
 "Line ~n~umbers" = "Setir ~b~elgileri"
@@ -477,9 +477,9 @@ flag = "TM"
 "~L~ine number" = "~S~etir belgisi"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:13
 "Format Margins" = "Formatlaýyş gyralary"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:70
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:24, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:72
 "~L~eft margin" = "~Ç~ep gyra"
-# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:82
+# navigator/widgets/editor/margins_dialog/margins_dialog.nml:32, navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:84
 "~R~ight margin" = "Sag g~y~ra"
 # navigator/widgets/editor/margins_dialog/margins_dialog.nml:40
 "~P~aragraph" = "~A~bzas"
@@ -571,7 +571,7 @@ flag = "TM"
 "File system flags, such as immutable and append-only" = "Faýl ulgamynyň baýdaklary, mysal üçin üýtgemeýän we diňe goşmak"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:77
 "Mode" = "Tertip"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:35 ...
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:87, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/columns_dialog/columns_dialog.py:43 ...
 "O~w~ner" = "~E~ýesi"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:100
 "Others" = "Beýlekiler"
@@ -591,11 +591,11 @@ flag = "TM"
 "In a directory, only a file's owner may delete or rename it" = "Bukjada faýly diňe onuň eýesi pozup ýa-da adyny üýtgedip biler"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:125
 "~O~ctal" = "~S~ekizlik"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:124
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:145, navigator/widgets/drives/connect_dialog/connect_dialog.py:135
 "~U~ser" = "~U~lanyjy"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:154, navigator/widgets/setup/colors_dialog/colors_dialog.nml:30
 "~G~roup" = "~T~opar"
-# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:35
+# navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:170, navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:43
 "~D~ate" = "Se~n~e"
 # navigator/widgets/file_ops/attr_dialog/attr_dialog.nml:179, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/setup/country_page/country_page.nml:49 ...
 "~T~ime" = "~W~agt"
@@ -737,7 +737,7 @@ flag = "TM"
 "C~R~ (classic Mac)" = "C~R~ (köne Mac)"
 # navigator/widgets/file_ops/convert_text_dialog/convert_text_dialog.nml:68
 "Keep file ~t~imes" = "Faýllaryň ~w~agtyny saklamak"
-# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:421
+# navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:26, navigator/widgets/file_ops/copy_progress/copy_progress.nml:31, navigator/widgets/manager/manager/copying.py:452
 "Rename/move" = "Adyny üýtgetmek/süýşürmek"
 # navigator/widgets/file_ops/copy_dialog/copy_dialog.nml:69
 "~O~verwrite all existing files" = "Bar bolan ähli faýllaryň ü~s~tünden ýazmak"
@@ -767,7 +767,7 @@ flag = "TM"
 "Delete the originals once copied: a move" = "Göçürilenden soň asyl nusgalary pozmak: süýşürmek"
 # navigator/widgets/file_ops/count_progress/count_progress.nml:15
 "Counting directory length" = "Bukjanyň ölçegi hasaplanýar"
-# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:299 ...
+# navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:17, navigator/widgets/drives/forwards_dialog/forwards_dialog.py:30, navigator/widgets/drives/link_manager/link_manager.py:314 ...
 "Delete" = "Pozmak"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:28
 "Do you wish to move to the Trash" = "Sebede süýşürmelimi"
@@ -777,7 +777,7 @@ flag = "TM"
 "~R~ecursive delete" = "~R~ekursiw pozmak"
 # navigator/widgets/file_ops/delete_dialog/delete_dialog.nml:48
 "Delete directories with everything in them" = "Bukjalary içindäkileri bilen bilelikde pozmak"
-# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/erasing.py:161
+# navigator/widgets/file_ops/delete_progress/delete_progress.nml:18, navigator/widgets/manager/manager/encoding.py:626, navigator/widgets/manager/manager/erasing.py:148 ...
 "Erase" = "Pozmak"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:18
 "Encrypt Files" = "Faýllary şifrlemek"
@@ -789,7 +789,7 @@ flag = "TM"
 "ag~e~" = "ag~e~"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:46
 "Encrypt ~t~o" = "~Ş~ifrlemek usuly"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:669
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56, navigator/widgets/manager/manager/encoding.py:725
 "~P~assphrase" = "Pa~r~ol sözlemi"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.nml:56
 "~R~ecipients' keys" = "~A~lyjylaryň açarlary"
@@ -823,7 +823,7 @@ flag = "TM"
 "Make the archive's directories; off, every file goes straight into the target" = "Arhiwiň bukjalaryny döretmek; öçük bolsa, her faýl göni maksada düşýär"
 # navigator/widgets/file_ops/extract_dialog/extract_dialog.nml:60
 "Check the archive for errors, writing nothing" = "Hiç zat ýazman, arhiwi ýalňyşlyklara barlamak"
-# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21
+# navigator/widgets/file_ops/link_dialog/link_dialog.nml:21, navigator/widgets/manager/manager/links.py:87
 "Create link" = "Baglanyşyk döretmek"
 # navigator/widgets/file_ops/link_dialog/link_dialog.nml:63, navigator/widgets/manager/advanced_search_dialog/advanced_search_dialog.nml:76
 "S~y~mbolic link" = "Simwoliki ~b~aglanyşyk"
@@ -839,7 +839,7 @@ flag = "TM"
 "Point the link at a path relative to it, so the two can be moved together" = "Baglanyşyga ondan otnositel ýoly görkezmek, ikisini bile süýşürip bolar ýaly"
 # navigator/widgets/file_ops/link_target_dialog/link_target_dialog.nml:15
 "Edit link target" = "Baglanyşygyň maksadyny üýtgetmek"
-# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20
+# navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:20, navigator/widgets/file_ops/make_directory.py:110
 "Make directory" = "Bukja döretmek"
 # navigator/widgets/file_ops/mkdir_dialog/mkdir_dialog.nml:37
 "~D~irectory name" = "~B~ukjanyň ady"
@@ -893,7 +893,7 @@ flag = "TM"
 "Give this answer for every file that is already there" = "Eýýäm bar bolan her faýl üçin şu jogaby bermek"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:46
 "~O~verwrite" = "Ü~s~tüne ýaz"
-# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:770, navigator/widgets/manager/manager/encoding.py:524 ...
+# navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:65, navigator/widgets/editor/edit_window/edit_window.py:783, navigator/widgets/manager/manager/encoding.py:554 ...
 "A~p~pend" = "~G~oşmak"
 # navigator/widgets/file_ops/overwrite_query/overwrite_query.nml:70, navigator/widgets/shell/environment_dialog/environment_dialog.nml:63
 "~R~ename" = "~A~t çalyş"
@@ -1053,11 +1053,11 @@ flag = "TM"
 "~L~abel" = "~A~dy"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:18
 "Columns Setup" = "Sütünleri sazlamak"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152 ...
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:29, navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156 ...
 "Show" = "Görkez"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/panel_setup_dialog/panel_setup_dialog.nml:53, navigator/widgets/manager/manager/helpers.py:38 ...
 "~S~ize" = "~Ö~lçeg"
-# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:34, navigator/widgets/manager/manager/helpers.py:38
+# navigator/widgets/manager/columns_dialog/columns_dialog.nml:38, navigator/widgets/manager/columns_dialog/columns_dialog.py:42, navigator/widgets/manager/manager/helpers.py:38
 "~A~ttributes" = "~A~tributlar"
 # navigator/widgets/manager/columns_dialog/columns_dialog.nml:38
 "L~i~nks" = "~B~aglanyşyklar"
@@ -1471,7 +1471,7 @@ flag = "TM"
 "R~e~verse" = "Ter~s~"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:25
 "~D~isk Drive" = "~D~isk"
-# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:500
+# navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/manager/panel/painting.py:540
 "Links" = "Baglanyşyklar"
 # navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:35, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:52, navigator/widgets/setup/column_defaults_page/column_defaults_page.nml:69 ...
 "Owner" = "Eýesi"
@@ -1607,55 +1607,57 @@ flag = "TM"
 "Memory for ~N~avigator" = "Navigator üçin ý~a~t"
 # navigator/widgets/setup/drive_info_page/drive_info_page.nml:33
 "~I~nformation file" = "Maglumat ~f~aýly"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:34
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:36
 "Editor options" = "Redaktor"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~C~reate backup files" = "~Ä~tiýaçlyk nusgalar"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~B~ackspace unindents" = "Ba~c~kspace içerigi aýyrýar"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Au~t~oBrackets" = "Awto~ý~aýlar"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~A~uto indent" = "Awto~i~çerik"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "A~u~towrap" = "Awto~g~eçirme"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~H~ighlight line" = "~S~etiri bölmek"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "H~i~ghlight column" = "S~ü~tüni bölmek"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~P~ersistent blocks" = "~H~emişelik bloklar"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "~O~verwrite blocks" = "~B~loklaryň üstünden ýazmak"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Lock ~f~ile" = "~F~aýly gulplamak"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Tab ~k~ey inserts tabs" = "~T~ab düwmesi tab ýazýar"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:465, navigator/lib/appearance/palette.py
 "Line numbers" = "Setir belgileri"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:45
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47, navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
+"Language server" = "Dil serweri"
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:47
 "Option ~s~trip" = "Parametr ~z~olagy"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:52
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:54
 "Viewer options" = "Görüji"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "He~x~ mode" = "He~x~ tertibi"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64, navigator/widgets/viewer/file_window/file_window.nml:201, navigator/widgets/viewer/file_viewer/painting.py:137
 "~W~rap lines" = "S~e~tirleri geçirmek"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:62
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:64
 "Optio~n~ strip" = "Parametr zo~l~agy"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:94
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:96
 "Para~g~raph" = "~A~bzas"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:106
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:108
 "Tab si~z~e" = "Tab ~ö~lçegi"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:117
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:119
 "Line ~d~ivisor (editor)" = "Setir soňy (~r~edaktor)"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "LF" = "LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR+LF" = "CR+LF"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:127
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:129
 "CR" = "CR"
-# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:138
+# navigator/widgets/setup/editor_defaults_page/editor_defaults_page.nml:140
 "Fallback ~e~ncoding" = "Ätiýaç ~k~odirowka"
 # navigator/widgets/setup/fm_defaults_page/fm_defaults_page.nml:78
 "Left panel in new Manager will be..." = "Täze dolandyryjynyň çep paneli:"
@@ -1721,7 +1723,7 @@ flag = "TM"
 "Conte~x~t menu" = "K~o~ntekst menýusy"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:106
 "Se~l~ect files" = "Faýllary ~s~aýlamak"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158
+# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125, navigator/widgets/setup/interface_page/interface_page.nml:158, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:47
 "Off" = "Öçük"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:125
 "Marked directories" = "Bellenen bukjalar"
@@ -1823,6 +1825,30 @@ flag = "TM"
 "~P~review palette" = "Palitrany ~d~eslapky görmek"
 # navigator/widgets/setup/palette_file_dialog/palette_file_dialog.nml:25
 "Paint the palette under the cursor in the box beside the list" = "Kursordaky palitrany sanawyň gapdalyndaky gutuda görkezmek"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:15
+"Plugin catalogue" = "Plaginleriň katalogy"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:26
+"~F~ind" = "~G~özlemek"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml:66
+"~I~nstall" = "Gu~r~namak"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:15, navigator/lib/help/pages.py:109, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:118 ...
+"Plugins" = "Plaginler"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:29
+"~P~lugins" = "~P~laginler"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~E~nable" = "~A~çmak"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:60
+"~D~isable" = "~Ö~çürmek"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:69
+"~R~emove..." = "Aý~y~rmak..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:78
+"~I~nstall..." = "~G~urnamak..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:87
+"Ca~t~alogue..." = "~K~atalog..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:96
+"~S~ettings..." = "~S~azlamalar..."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.nml:105
+"Restart ~n~ow" = "~T~äzeden aç"
 # navigator/widgets/setup/savers_page/savers_page.nml:30
 "~S~elected savers" = "~S~aýlananlar"
 # navigator/widgets/setup/savers_page/savers_page.nml:45
@@ -1843,7 +1869,7 @@ flag = "TM"
 "1~0~ minutes" = "1~0~ minut"
 # navigator/widgets/setup/savers_page/savers_page.nml:101
 "Use ~m~ouse to call saver" = "Goragçyny syçan ~b~ilen çagyrmak"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1488, navigator/widgets/shell/commands.py:778
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:36, navigator/settings.py:1551, navigator/widgets/shell/commands.py:778
 "Settings" = "Sazlamalar"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The internal editor and viewer, the clipboard, temporary files, failures and root access" = "Içki redaktor we görüji, bufer, wagtlaýyn faýllar, ýalňyşlyklar we root girişi"
@@ -1863,13 +1889,13 @@ flag = "TM"
 "Which files F3 shows rendered: as a page, a picture, a table, a tree or a database" = "F3 haýsy faýllary işläp görkezýär: sahypa, surat, tablisa, agaç ýa-da maglumat bazasy hökmünde"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "How the file panels behave and look" = "Faýl panelleri nähili işleýär we görünýär"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:521
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:525
 "What the information panel (Ctrl+L) shows" = "Maglumat paneli (Ctrl+L) näme görkezýär"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:524
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:528
 "How a new file manager's panels start" = "Täze faýl dolandyryjysynyň panelleri nähili başlaýar"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "The columns a panel shows on the disk, in a Find: listing and in an archive" = "Paneliň diskde, Find: sanawynda we arhiwde görkezýän sütünleri"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:530
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:51, navigator/widgets/shell/main_menu/main_menu.nml:534
 "Which files the panels show in which colour" = "Paneller haýsy faýllary haýsy reňkde görkezýär"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:51
 "Remote connections: keep-alive, timeouts, idle links and changed files" = "Uzak baglanyşyklar: saklamak, garaşmak wagty, boş baglanyşyklar we üýtgän faýllar"
@@ -1881,13 +1907,13 @@ flag = "TM"
 "Startup" = "Başlamak"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:82, navigator/widgets/shell/commands.py:796
 "Interface" = "Interfeýs"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:810
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:85, navigator/widgets/shell/commands.py:818
 "Confirmations" = "Tassyklamalar"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:88
 "Savers" = "Goragçylar"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:91, navigator/widgets/shell/commands.py:664
 "Country" = "Ýurt"
-# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:816
+# navigator/widgets/setup/settings_dialog/settings_dialog.nml:94, navigator/widgets/shell/commands.py:824
 "Editor/Viewer" = "Redaktor/Görüji"
 # navigator/widgets/setup/settings_dialog/settings_dialog.nml:97
 "Viewer types" = "Görüji görnüşleri"
@@ -2185,7 +2211,7 @@ flag = "TM"
 "Navigator?" = "Navigator?"
 # navigator/widgets/shell/exit_dialog/exit_dialog.nml:46
 "Quit without asking from now on (Options > Confirmations)" = "Mundan beýläk soramazdan çykmak (Parametrler > Tassyklamalar)"
-# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521 ...
+# navigator/widgets/shell/file_history_dialog/file_history_dialog.nml:32, navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542 ...
 "~O~pen" = "~A~çmak"
 # navigator/widgets/shell/main_menu/main_menu.nml:60
 "About, the screen saver, SmartPad, the Trashcan and the game" = "Programma barada, ekran goragçysy, SmartPad, sebet we oýun"
@@ -2261,7 +2287,7 @@ flag = "TM"
 "Pro~j~ects" = "Taslamalar"
 # navigator/widgets/shell/main_menu/main_menu.nml:144
 "Open a folder as a project: its tree, and its files in tabs" = "Bukjany taslama hökmünde açmak: onuň agajy we faýllary bölümlerde"
-# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:607
+# navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "~S~anaw..."
 # navigator/widgets/shell/main_menu/main_menu.nml:147
 "The projects opened before, newest first" = "Öň açylan taslamalar, iň täzesi birinji"
@@ -2423,7 +2449,7 @@ flag = "TM"
 "Directory ~s~izes" = "Bukjalaryň ~ö~lçegleri"
 # navigator/widgets/shell/main_menu/main_menu.nml:338
 "What takes the room under the panel's directory, biggest first" = "Paneliň bukjasynyň aşagynda ýeri näme eýeleýär, iň ulusy birinji"
-# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:335
+# navigator/widgets/shell/main_menu/main_menu.nml:342, navigator/widgets/manager/manager/navigation.py:336
 "~T~rash" = "~S~ebet"
 # navigator/widgets/shell/main_menu/main_menu.nml:344
 "~E~mpty Trash" = "S~e~bedi boşatmak"
@@ -2499,9 +2525,9 @@ flag = "TM"
 "~D~isconnect" = "~A~ýyrmak"
 # navigator/widgets/shell/main_menu/main_menu.nml:429
 "Close a connection; its panels go back to the disk" = "Baglanyşygy ýapmak; onuň panelleri diske gaýdýar"
-# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:547
+# navigator/widgets/shell/main_menu/main_menu.nml:432, navigator/widgets/shell/shell/links.py:561
 "Elevate ~r~oot access" = "~R~oot girişini almak"
-# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:548
+# navigator/widgets/shell/main_menu/main_menu.nml:435, navigator/widgets/shell/shell/links.py:562
 "Open root access now: the console's shell and a step refused permission run as root" = "Root girişini häzir açmak: konsolyň gabygy we rugsat berilmedik ädim root hökmünde işleýär"
 # navigator/widgets/shell/main_menu/main_menu.nml:436
 "Saved l~i~nks..." = "Ýa~z~ylan baglanyşyklar..."
@@ -2556,126 +2582,130 @@ flag = "TM"
 # navigator/widgets/shell/main_menu/main_menu.nml:489
 "Every setup page in one box, behind tabs" = "Ähli sazlama sahypalary bir gutuda, bölümlerde"
 # navigator/widgets/shell/main_menu/main_menu.nml:491
-"~C~onfiguration" = "~K~onfigurasiýa"
+"~P~lugins..." = "Plagi~n~ler..."
 # navigator/widgets/shell/main_menu/main_menu.nml:493
-"S~y~stem Setup..." = "~U~lgam..."
+"Enable, disable, install and remove plugins" = "Plaginleri açmak, öçürmek, gurnamak we aýyrmak"
 # navigator/widgets/shell/main_menu/main_menu.nml:495
-"~S~tartup..." = "~B~aşlamak..."
+"~C~onfiguration" = "~K~onfigurasiýa"
 # navigator/widgets/shell/main_menu/main_menu.nml:497
-"~I~nterface..." = "~I~nterfeýs..."
+"S~y~stem Setup..." = "~U~lgam..."
 # navigator/widgets/shell/main_menu/main_menu.nml:499
+"~S~tartup..." = "~B~aşlamak..."
+# navigator/widgets/shell/main_menu/main_menu.nml:501
+"~I~nterface..." = "~I~nterfeýs..."
+# navigator/widgets/shell/main_menu/main_menu.nml:503
 "~C~onfirmations..." = "~T~assyklamalar..."
-# navigator/widgets/shell/main_menu/main_menu.nml:502
-"Screen sa~v~ers..." = "Ekran ~g~oragçylary..."
-# navigator/widgets/shell/main_menu/main_menu.nml:504
-"C~o~untry support..." = "Ýurt ~s~azlamalary..."
 # navigator/widgets/shell/main_menu/main_menu.nml:506
-"Comm~u~nications..." = "A~r~agatnaşyk..."
+"Screen sa~v~ers..." = "Ekran ~g~oragçylary..."
 # navigator/widgets/shell/main_menu/main_menu.nml:508
-"Settings for remote connections" = "Uzak baglanyşyklaryň sazlamalary"
+"C~o~untry support..." = "Ýurt ~s~azlamalary..."
 # navigator/widgets/shell/main_menu/main_menu.nml:510
+"Comm~u~nications..." = "A~r~agatnaşyk..."
+# navigator/widgets/shell/main_menu/main_menu.nml:512
+"Settings for remote connections" = "Uzak baglanyşyklaryň sazlamalary"
+# navigator/widgets/shell/main_menu/main_menu.nml:514
 "~E~ditor/Viewer..." = "R~e~daktor/Görüji..."
-# navigator/widgets/shell/main_menu/main_menu.nml:513
-"~K~ey bindings..." = "~D~üwme baglamalary..."
-# navigator/widgets/shell/main_menu/main_menu.nml:515
-"~F~ile Manager" = "~F~aýl dolandyryjysy"
 # navigator/widgets/shell/main_menu/main_menu.nml:517
-"~S~etup..." = "~S~azlamak..."
+"~K~ey bindings..." = "~D~üwme baglamalary..."
 # navigator/widgets/shell/main_menu/main_menu.nml:519
+"~F~ile Manager" = "~F~aýl dolandyryjysy"
+# navigator/widgets/shell/main_menu/main_menu.nml:521
+"~S~etup..." = "~S~azlamak..."
+# navigator/widgets/shell/main_menu/main_menu.nml:523
 "~I~nformation panel..." = "~M~aglumat paneli..."
-# navigator/widgets/shell/main_menu/main_menu.nml:522
+# navigator/widgets/shell/main_menu/main_menu.nml:526
 "New Manager ~d~efaults..." = "Täze dolandyryjynyň ~d~eslapkylary..."
-# navigator/widgets/shell/main_menu/main_menu.nml:525
+# navigator/widgets/shell/main_menu/main_menu.nml:529
 "~C~olumn defaults..." = "Sütü~n~ deslapkylary..."
-# navigator/widgets/shell/main_menu/main_menu.nml:527
-"The columns a new panel shows" = "Täze paneliň görkezýän sütünleri"
-# navigator/widgets/shell/main_menu/main_menu.nml:528
-"~H~ighlight groups..." = "Bölmek ~t~oparlary..."
 # navigator/widgets/shell/main_menu/main_menu.nml:531
-"A~r~chives" = "~A~rhiwler"
-# navigator/widgets/shell/main_menu/main_menu.nml:533
-"Current archiver..." = "Häzirki arhiwator..."
+"The columns a new panel shows" = "Täze paneliň görkezýän sütünleri"
+# navigator/widgets/shell/main_menu/main_menu.nml:532
+"~H~ighlight groups..." = "Bölmek ~t~oparlary..."
 # navigator/widgets/shell/main_menu/main_menu.nml:535
-"~Q~uick run file edit..." = "~Ç~alt işletme faýlyny düzetmek..."
+"A~r~chives" = "~A~rhiwler"
 # navigator/widgets/shell/main_menu/main_menu.nml:537
-"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "quickrun.ini düzetmek: Ctrl+Shift+F1 - F10 işledýän buýruklar"
-# navigator/widgets/shell/main_menu/main_menu.nml:538
-"E~x~tension file edit..." = "~G~iňeltmeler faýlyny düzetmek..."
-# navigator/widgets/shell/main_menu/main_menu.nml:540
-"Edit extensions.ini: what Enter runs for each kind of file" = "extensions.ini düzetmek: Enter her faýl görnüşi üçin näme işledýär"
+"Current archiver..." = "Häzirki arhiwator..."
+# navigator/widgets/shell/main_menu/main_menu.nml:539
+"~Q~uick run file edit..." = "~Ç~alt işletme faýlyny düzetmek..."
 # navigator/widgets/shell/main_menu/main_menu.nml:541
-"~H~ighlight file edit..." = "~B~ölmek faýlyny düzetmek..."
-# navigator/widgets/shell/main_menu/main_menu.nml:543
-"Edit highlight.ini: which syntax colours which file" = "highlight.ini düzetmek: haýsy sintaksis haýsy faýly reňkleýär"
+"Edit quickrun.ini: the commands Ctrl+Shift+F1 to F10 run" = "quickrun.ini düzetmek: Ctrl+Shift+F1 - F10 işledýän buýruklar"
+# navigator/widgets/shell/main_menu/main_menu.nml:542
+"E~x~tension file edit..." = "~G~iňeltmeler faýlyny düzetmek..."
 # navigator/widgets/shell/main_menu/main_menu.nml:544
-"Macro file e~d~it..." = "~M~akro faýlyny düzetmek..."
-# navigator/widgets/shell/main_menu/main_menu.nml:546
-"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini düzetmek: redaktoryň makroslary, Ctrl+J 0 teklip edýär"
+"Edit extensions.ini: what Enter runs for each kind of file" = "extensions.ini düzetmek: Enter her faýl görnüşi üçin näme işledýär"
+# navigator/widgets/shell/main_menu/main_menu.nml:545
+"~H~ighlight file edit..." = "~B~ölmek faýlyny düzetmek..."
+# navigator/widgets/shell/main_menu/main_menu.nml:547
+"Edit highlight.ini: which syntax colours which file" = "highlight.ini düzetmek: haýsy sintaksis haýsy faýly reňkleýär"
 # navigator/widgets/shell/main_menu/main_menu.nml:548
-"Lang~u~age servers file edit..." = "~D~il serwerleri faýlyny düzetmek..."
+"Macro file e~d~it..." = "~M~akro faýlyny düzetmek..."
 # navigator/widgets/shell/main_menu/main_menu.nml:550
-"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini düzetmek: redaktor haýsy faýl üçin haýsy dil serwerini ulanýar"
-# navigator/widgets/shell/main_menu/main_menu.nml:551
-"~G~lobal menu definition..." = "~U~mumy menýuny kesgitlemek..."
-# navigator/widgets/shell/main_menu/main_menu.nml:553
-"Edit the F2 user menu used everywhere" = "Hemme ýerde ulanylýan F2 ulanyjy menýusyny düzetmek"
+"Edit macros.ini: the editor's macros, offered by Ctrl+J 0" = "macros.ini düzetmek: redaktoryň makroslary, Ctrl+J 0 teklip edýär"
+# navigator/widgets/shell/main_menu/main_menu.nml:552
+"Lang~u~age servers file edit..." = "~D~il serwerleri faýlyny düzetmek..."
 # navigator/widgets/shell/main_menu/main_menu.nml:554
-"Local ~m~enu definition..." = "~Ý~erli menýuny kesgitlemek..."
-# navigator/widgets/shell/main_menu/main_menu.nml:556
-"Edit this directory's own F2 user menu" = "Bu bukjanyň öz F2 ulanyjy menýusyny düzetmek"
+"Edit lsp.ini: which language server the editor uses for which file" = "lsp.ini düzetmek: redaktor haýsy faýl üçin haýsy dil serwerini ulanýar"
+# navigator/widgets/shell/main_menu/main_menu.nml:555
+"~G~lobal menu definition..." = "~U~mumy menýuny kesgitlemek..."
 # navigator/widgets/shell/main_menu/main_menu.nml:557
-"~V~iewers..." = "Görü~j~iler..."
-# navigator/widgets/shell/main_menu/main_menu.nml:559
-"Edit viewers.ini: the external viewer for each kind of file" = "viewers.ini düzetmek: her faýl görnüşi üçin daşky görüji"
+"Edit the F2 user menu used everywhere" = "Hemme ýerde ulanylýan F2 ulanyjy menýusyny düzetmek"
+# navigator/widgets/shell/main_menu/main_menu.nml:558
+"Local ~m~enu definition..." = "~Ý~erli menýuny kesgitlemek..."
 # navigator/widgets/shell/main_menu/main_menu.nml:560
-"~E~ditors..." = "~R~edaktorlar..."
-# navigator/widgets/shell/main_menu/main_menu.nml:562
-"Edit editors.ini: the external editor for each kind of file" = "editors.ini düzetmek: her faýl görnüşi üçin daşky redaktor"
+"Edit this directory's own F2 user menu" = "Bu bukjanyň öz F2 ulanyjy menýusyny düzetmek"
+# navigator/widgets/shell/main_menu/main_menu.nml:561
+"~V~iewers..." = "Görü~j~iler..."
+# navigator/widgets/shell/main_menu/main_menu.nml:563
+"Edit viewers.ini: the external viewer for each kind of file" = "viewers.ini düzetmek: her faýl görnüşi üçin daşky görüji"
 # navigator/widgets/shell/main_menu/main_menu.nml:564
-"~S~ave desktop" = "~I~ş stoluny ýazmak"
+"~E~ditors..." = "~R~edaktorlar..."
 # navigator/widgets/shell/main_menu/main_menu.nml:566
+"Edit editors.ini: the external editor for each kind of file" = "editors.ini düzetmek: her faýl görnüşi üçin daşky redaktor"
+# navigator/widgets/shell/main_menu/main_menu.nml:568
+"~S~ave desktop" = "~I~ş stoluny ýazmak"
+# navigator/widgets/shell/main_menu/main_menu.nml:570
 "Keep the open windows, to have them back later" = "Açyk penjireleri soňra gaýtadan almak üçin saklamak"
-# navigator/widgets/shell/main_menu/main_menu.nml:567
-"~L~oad desktop" = "Iş stoluny ý~ü~klemek"
-# navigator/widgets/shell/main_menu/main_menu.nml:569
-"Replace these windows with the ones last saved" = "Bu penjireleri soňky ýazylanlar bilen çalyşmak"
 # navigator/widgets/shell/main_menu/main_menu.nml:571
-"C~o~lors..." = "R~e~ňkler..."
+"~L~oad desktop" = "Iş stoluny ý~ü~klemek"
 # navigator/widgets/shell/main_menu/main_menu.nml:573
-"S~t~ore palette" = "~P~alitrany ýazmak"
+"Replace these windows with the ones last saved" = "Bu penjireleri soňky ýazylanlar bilen çalyşmak"
 # navigator/widgets/shell/main_menu/main_menu.nml:575
-"Save the colours as a theme of your own" = "Reňkleri öz temaňyz hökmünde ýazmak"
-# navigator/widgets/shell/main_menu/main_menu.nml:576
-"Lo~a~d palette" = "Pa~l~itrany ýüklemek"
-# navigator/widgets/shell/main_menu/main_menu.nml:578
-"Use colours saved in a file" = "Faýlda ýazylan reňkleri ulanmak"
+"C~o~lors..." = "R~e~ňkler..."
+# navigator/widgets/shell/main_menu/main_menu.nml:577
+"S~t~ore palette" = "~P~alitrany ýazmak"
 # navigator/widgets/shell/main_menu/main_menu.nml:579
-"~W~indow" = "P~e~njire"
+"Save the colours as a theme of your own" = "Reňkleri öz temaňyz hökmünde ýazmak"
+# navigator/widgets/shell/main_menu/main_menu.nml:580
+"Lo~a~d palette" = "Pa~l~itrany ýüklemek"
 # navigator/widgets/shell/main_menu/main_menu.nml:582
-"Arrange, switch between and close windows" = "Penjireleri ýerleşdirmek, çalyşmak we ýapmak"
+"Use colours saved in a file" = "Faýlda ýazylan reňkleri ulanmak"
 # navigator/widgets/shell/main_menu/main_menu.nml:583
+"~W~indow" = "P~e~njire"
+# navigator/widgets/shell/main_menu/main_menu.nml:586
+"Arrange, switch between and close windows" = "Penjireleri ýerleşdirmek, çalyşmak we ýapmak"
+# navigator/widgets/shell/main_menu/main_menu.nml:587
 "~T~ile" = "Ý~a~naşyk"
-# navigator/widgets/shell/main_menu/main_menu.nml:585
+# navigator/widgets/shell/main_menu/main_menu.nml:589
 "C~a~scade" = "~B~asgançak"
-# navigator/widgets/shell/main_menu/main_menu.nml:591
-"Open another window on this editor's text" = "Bu redaktoryň teksti bilen ýene bir penjire açmak"
-# navigator/widgets/shell/main_menu/main_menu.nml:592
-"Cl~o~se all" = "~H~emmesini ýapmak"
 # navigator/widgets/shell/main_menu/main_menu.nml:595
+"Open another window on this editor's text" = "Bu redaktoryň teksti bilen ýene bir penjire açmak"
+# navigator/widgets/shell/main_menu/main_menu.nml:596
+"Cl~o~se all" = "~H~emmesini ýapmak"
+# navigator/widgets/shell/main_menu/main_menu.nml:599
 "~S~ize/Move" = "Ölçeg/~O~rny"
-# navigator/widgets/shell/main_menu/main_menu.nml:597
+# navigator/widgets/shell/main_menu/main_menu.nml:601
 "Move and size the window with the keyboard" = "Penjiräni klawiatura bilen süýşürmek we ölçegini üýtgetmek"
-# navigator/widgets/shell/main_menu/main_menu.nml:598
-"~Z~oom" = "~U~laltmak"
-# navigator/widgets/shell/main_menu/main_menu.nml:600
-"~N~ext" = "~I~ndiki"
 # navigator/widgets/shell/main_menu/main_menu.nml:602
+"~Z~oom" = "~U~laltmak"
+# navigator/widgets/shell/main_menu/main_menu.nml:604
+"~N~ext" = "~I~ndiki"
+# navigator/widgets/shell/main_menu/main_menu.nml:606
 "~P~revious" = "Ö~ň~ki"
-# navigator/widgets/shell/main_menu/main_menu.nml:609
-"All the windows, to switch to one or close it" = "Ähli penjireler, birine geçmek ýa-da ony ýapmak üçin"
-# navigator/widgets/shell/main_menu/main_menu.nml:611
-"~B~ackground operation..." = "~F~ondaky iş..."
 # navigator/widgets/shell/main_menu/main_menu.nml:613
+"All the windows, to switch to one or close it" = "Ähli penjireler, birine geçmek ýa-da ony ýapmak üçin"
+# navigator/widgets/shell/main_menu/main_menu.nml:615
+"~B~ackground operation..." = "~F~ondaky iş..."
+# navigator/widgets/shell/main_menu/main_menu.nml:617
 "Bring back the progress box of a copy or an erase running in the background" = "Fonda işleýän göçürmäniň ýa-da pozmagyň gidiş gutusyny gaýtarmak"
 # navigator/widgets/shell/menu_params_dialog/menu_params_dialog.nml:15
 "Menu Parameters" = "Menýunyň parametrleri"
@@ -2993,7 +3023,7 @@ flag = "TM"
 "Encod~i~ng..." = "~K~odirowka..."
 # navigator/widgets/viewer/file_window/file_window.nml:247
 "The code page the file is read in" = "Faýlyň okalýan kod sahypasy"
-# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:13, navigator/widgets/viewer/file_window/file_window.py:438
 "Filter lines" = "Setirleri süzmek"
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.nml:21
 "~S~how lines containing" = "~S~aklaýan setirleri görkezmek"
@@ -3055,27 +3085,27 @@ flag = "TM"
 "~F~irst row is a header" = "~I~lkinji setir - sözbaşy"
 # navigator/widgets/viewer/viewer_find_dialog/viewer_find_dialog.nml:52
 "He~x~" = "He~x~"
-# navigator/__main__.py:758
+# navigator/__main__.py:826
 "The desktop's clipboard could not be read, so Navigator pasted its own last copy. Install xclip or xsel (X11), or wl-clipboard (Wayland), to share the clipboard with other programs." = "Iş stolunyň buferini okap bolmady, şonuň üçin Navigator öz soňky nusgasyny goýdy. Buferi beýleki programmalar bilen paýlaşmak üçin xclip ýa-da xsel (X11), ýa-da wl-clipboard (Wayland) guruň."
-# navigator/__main__.py:560, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:301
+# navigator/__main__.py:614, navigator/widgets/shell/shell/fuzzy.py:39, navigator/widgets/shell/shell/shell.py:311
 "A program in the console has the keys" = "Düwmeler konsoldaky programma degişli"
-# navigator/__main__.py:562
+# navigator/__main__.py:616
 "The console is over the windows: Alt-X is the program's" = "Konsol penjireleriň üstünde: Alt-X programma degişli"
-# navigator/__main__.py:674
+# navigator/__main__.py:741
 "{n} operation is running in the background. Stop it and quit?" = ["{n} iş fonda işleýär. Ony duruzyp çykmalymy?", "{n} iş fonda işleýär. Olary duruzyp çykmalymy?"]
-# navigator/__main__.py:220
+# navigator/__main__.py:253
 "Inside tmux Navigator cannot turn off the terminal's own right-to-left handling. If Hebrew or Arabic reads backwards, turn it off in the terminal's settings." = "tmux içinde Navigator terminalyň sagdan çepe işleýşini öçürip bilmeýär. Iwrit ýa-da arap teksti ters okalýan bolsa, ony terminalyň sazlamalarynda öçüriň."
-# navigator/__main__.py:565
+# navigator/__main__.py:619
 "The command line is hidden" = "Buýruk setiri gizlenen"
-# navigator/__main__.py:568, navigator/widgets/shell/shell/shell.py:337
+# navigator/__main__.py:622, navigator/widgets/shell/shell/shell.py:347
 "The editor has the keys" = "Düwmeler redaktora degişli"
-# navigator/__main__.py:222
+# navigator/__main__.py:255
 "Right-to-left text" = "Sagdan çepe tekst"
-# navigator/__main__.py:1161
+# navigator/__main__.py:1307
 "nav: {n} clean-up step failed on the way out; see {log}" = ["nav: çykanda {n} arassalaýyş ädimi başa barmady; {log} serediň", "nav: çykanda {n} arassalaýyş ädimi başa barmady; {log} serediň"]
-# navigator/__main__.py:763
+# navigator/__main__.py:831
 "Clipboard" = "Bufer"
-# navigator/__main__.py:253, navigator/widgets/manager/manager/opening.py:559, navigator/widgets/manager/manager/opening.py:614 ...
+# navigator/__main__.py:286, navigator/widgets/manager/manager/opening.py:580, navigator/widgets/manager/manager/opening.py:635 ...
 "Cannot edit file" = "Faýly düzedip bolmaýar"
 # navigator/commands.py:30
 "Record" = "Ýazgy"
@@ -3129,11 +3159,11 @@ flag = "TM"
 "Last used {time}" = "Soňky ulanylan {time}"
 # navigator/lib/config/file_history.py:168, navigator/widgets/editor/loading.py:71
 "Reading file" = "Faýl okalýar"
-# navigator/lib/config/usermenu.py:401
+# navigator/lib/config/usermenu.py:440
 "Asks for parameters first" = "Ilki parametrleri soraýar"
-# navigator/lib/config/usermenu.py:403
+# navigator/lib/config/usermenu.py:442
 "Its output becomes the active panel's listing" = "Onuň çykyşy işjeň paneliň sanawy bolýar"
-# navigator/lib/config/usermenu.py:405
+# navigator/lib/config/usermenu.py:444
 "Runs in a window of its own" = "Öz penjiresinde işleýär"
 # navigator/lib/drives/adb.py:148, navigator/lib/drives/adb.py:205
 "adb: command not found" = "adb: buýruk tapylmady"
@@ -3151,7 +3181,7 @@ flag = "TM"
 "{kind} archives need 7-Zip: install 7zip (7zz) or p7zip (7z)" = "{kind} arhiwleri üçin 7-Zip gerek: 7zip (7zz) ýa-da p7zip (7z) guruň"
 # navigator/lib/drives/arctool.py:467
 "rar exited with {returncode}" = "rar {returncode} kody bilen gutardy"
-# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:507
+# navigator/lib/drives/base.py:73, navigator/widgets/shell/shell/links.py:521
 "Remote drive {name} is not accessible" = "{name} uzak diskine girip bolmaýar"
 # navigator/lib/drives/cpio.py:150, navigator/lib/drives/debpkg.py:176, navigator/lib/drives/squashfs.py:144 ...
 "Is a directory" = "Bu bukja"
@@ -3177,11 +3207,11 @@ flag = "TM"
 "Not on this GVfs mount" = "Bu GVfs birikdirmesinde däl"
 # navigator/lib/drives/gvfs.py:48
 "GVfs's FUSE bridge (gvfsd-fuse) is not running" = "GVfs FUSE köprüsi (gvfsd-fuse) işlemeýär"
-# navigator/lib/drives/listing.py:125, navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:129, navigator/lib/drives/listing.py:252
 "UP--DIR" = "ÝOKARY"
-# navigator/lib/drives/listing.py:125, navigator/widgets/manager/sync_list/sync_list.py:314
+# navigator/lib/drives/listing.py:129, navigator/widgets/manager/sync_list/sync_list.py:314
 "DIR" = "BUKJA"
-# navigator/lib/drives/listing.py:248
+# navigator/lib/drives/listing.py:252
 "SUB-DIR" = "IÇKI"
 # navigator/lib/drives/members.py:72
 "The archive ends before this member does" = "Arhiw bu agzadan öň gutarýar"
@@ -3207,7 +3237,7 @@ flag = "TM"
 "Cannot reach {host}: {reason}" = "{host} ýetip bolmaýar: {reason}"
 # navigator/lib/drives/s3.py:628
 "{host} refused the AWS credentials: {strerror}" = "{host} AWS hasap maglumatlaryny ret etdi: {strerror}"
-# navigator/lib/drives/sessions.py:220
+# navigator/lib/drives/sessions.py:328
 "No drive speaks {scheme}://" = "Hiç bir disk {scheme}:// düşünmeýär"
 # navigator/lib/drives/sftp.py:243
 "Cannot reach {host} through {via}: {reason}" = "{host} serwerine {via} arkaly ýetip bolmaýar: {reason}"
@@ -3219,7 +3249,7 @@ flag = "TM"
 "Not a regular file" = "Adaty faýl däl"
 # navigator/lib/editor/lock.py:101
 "locked by another program" = "başga programma tarapyndan gulplanan"
-# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:849
+# navigator/lib/file_ops/encrypt.py:67, navigator/widgets/manager/manager/encoding.py:911
 "no age identity file: set one in Options > Settings > Tools" = "age şahsyýet faýly ýok: ony Parametrler > Sazlamalar > Gurallar içinde goýuň"
 # navigator/lib/file_ops/encrypt.py:635, navigator/lib/file_ops/encrypt.py:662, navigator/lib/system/kio.py:122 ...
 "{name} is not installed" = "{name} gurnalmadyk"
@@ -3253,7 +3283,7 @@ flag = "TM"
 "Disk full\n{path}" = "Disk doly\n{path}"
 # navigator/lib/file_ops/filecopy.py:1237
 "Could not rename file {path}\nto {to}\n{reason}" = "{path} faýlynyň adyny\n{to} edip üýtgedip bolmady\n{reason}"
-# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:35
+# navigator/lib/file_ops/filecopy.py:1238, navigator/widgets/file_ops/make_directory.py:37
 "Could not create the directory {path}\n{reason}" = "{path} bukjasyny döredip bolmady\n{reason}"
 # navigator/lib/file_ops/filecopy.py:1239
 "Could not erase the file {path}\n{reason}" = "{path} faýlyny pozup bolmady\n{reason}"
@@ -3269,7 +3299,7 @@ flag = "TM"
 "Can not overwrite {name} with a directory" = "{name} faýlynyň üstünden bukja ýazyp bolmaýar"
 # navigator/lib/file_ops/filecopy.py:975, navigator/lib/file_ops/filecopy.py:855
 "{name} can not be copied to itself" = "{name} özüne göçürilip bilinmez"
-# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:208
+# navigator/lib/file_ops/filecopy.py:749, navigator/widgets/manager/manager/copying.py:210
 "Cannot copy directory {name} into itself" = "{name} bukjasyny öz içine göçürip bolmaýar"
 # navigator/lib/file_ops/filecopy.py:860
 "Can not append to {name}: it is a link" = "{name} faýlyna goşup bolmaýar: ol baglanyşyk"
@@ -3299,31 +3329,31 @@ flag = "TM"
 "[{token}] is not a placeholder" = "[{token}] ýer tutujy däl"
 # navigator/lib/file_ops/multirename.py:308
 "Not a regular expression: {reason}" = "Regulýar aňlatma däl: {reason}"
-# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:127
+# navigator/lib/file_ops/multirename.py:510, navigator/widgets/manager/manager/renaming.py:139
 "a file of that name is already there" = "şeýle atly faýl eýýäm bar"
-# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:129 ...
+# navigator/lib/file_ops/multirename.py:546, navigator/lib/file_ops/multirename.py:521, navigator/widgets/manager/manager/renaming.py:141 ...
 "Could not rename {old}\nto {new}: {reason}" = "{old} adyny\n{new} edip üýtgedip bolmady: {reason}"
 # navigator/lib/file_ops/multirename.py:314
 "Cannot replace with {text}: {reason}" = "{text} bilen çalşyp bolmaýar: {reason}"
 # navigator/lib/file_ops/multirename.py:544
 "{reason}; it is left as {name}" = "{reason}; ol {name} bolup galdyryldy"
-# navigator/lib/file_ops/splitfile.py:70
+# navigator/lib/file_ops/splitfile.py:71
 "A part must be at least one byte" = "Bölek iň bolmanda bir baýt bolmaly"
-# navigator/lib/file_ops/splitfile.py:345
+# navigator/lib/file_ops/splitfile.py:354
 "The parts cannot be combined over one of themselves" = "Bölekleri olaryň biriniň üstünden birleşdirip bolmaýar"
-# navigator/lib/file_ops/splitfile.py:65
+# navigator/lib/file_ops/splitfile.py:66
 "{text} is not a size: write it as 100M, 1.44M, 4G or in bytes" = "{text} ölçeg däl: 100M, 1.44M, 4G ýa-da baýt bilen ýazyň"
-# navigator/lib/file_ops/splitfile.py:240
+# navigator/lib/file_ops/splitfile.py:244
 "{name} is no larger than one part" = "{name} bir bölekden uly däl"
-# navigator/lib/file_ops/splitfile.py:310
+# navigator/lib/file_ops/splitfile.py:319
 "{name} is not a part of a split file" = "{name} bölünen faýlyň bölegi däl"
-# navigator/lib/file_ops/splitfile.py:326, navigator/lib/file_ops/splitfile.py:337
+# navigator/lib/file_ops/splitfile.py:335, navigator/lib/file_ops/splitfile.py:346
 "{name} is missing" = "{name} ýok"
-# navigator/lib/file_ops/splitfile.py:382
+# navigator/lib/file_ops/splitfile.py:394
 "{name} does not match {crc}: a part is damaged" = "{name} {crc} bilen gabat gelmeýär: bir bölek zaýa"
-# navigator/lib/file_ops/splitfile.py:339
+# navigator/lib/file_ops/splitfile.py:348
 "The parts of {name} do not add up to the size {crc} says" = "{name} bölekleriniň jemi {crc} aýdýan ölçege deň däl"
-# navigator/lib/file_ops/splitfile.py:277
+# navigator/lib/file_ops/splitfile.py:285
 "{name} ended before its size said" = "{name} ölçeginiň aýdyşyndan öň gutardy"
 # navigator/lib/file_ops/trash.py:182
 "No trash on this file system" = "Bu faýl ulgamynda sebet ýok"
@@ -3369,45 +3399,45 @@ flag = "TM"
 "Remove {name}, copied to {where}?" = "{where} ýerine göçürilen {name} aýyrmalymy?"
 # navigator/lib/file_ops/undo.py:158
 "Restore {name} from the Trash?" = "{name} sebetden dikeltmelimi?"
-# navigator/lib/file_ops/uucode.py:566
+# navigator/lib/file_ops/uucode.py:574
 "Duplicate section {number} of file {name}" = "{name} faýlynyň {number}-nji bölümi gaýtalanýar"
-# navigator/lib/file_ops/uucode.py:692
-"Can not interpret CheckSum format" = "Barlag jeminiň formatyna düşünip bolmaýar"
-# navigator/lib/file_ops/uucode.py:787
-"There is no UUCode stuff in this file" = "Bu faýlda UUCode maglumaty ýok"
-# navigator/lib/file_ops/uucode.py:601
-"Can not interpret section header" = "Bölümiň sözbaşysyna düşünip bolmaýar"
-# navigator/lib/file_ops/uucode.py:638
-"File name expected" = "Faýlyň ady garaşyldy"
-# navigator/lib/file_ops/uucode.py:662
-"Unexpected \"end\" encountered" = "Garaşylmadyk \"end\" duşdy"
-# navigator/lib/file_ops/uucode.py:721
-"Section {ranges} of file {name} ({total}) is absent" = ["{name} ({total}) faýlynyň {ranges} bölümi ýok", "{name} ({total}) faýlynyň {ranges} bölümleri ýok"]
-# navigator/lib/file_ops/uucode.py:724
-"Failed to decode completely {name}" = "{name} doly açylmady"
-# navigator/lib/file_ops/uucode.py:527
-"Failed to decode {name}" = "{name} açylmady"
-# navigator/lib/file_ops/uucode.py:610
-"Maximal section number mismatch" = "Bölümleriň iň köp sany gabat gelmeýär"
-# navigator/lib/file_ops/uucode.py:628
-"Invalid filetime number" = "Faýl wagtynyň sany nädogry"
-# navigator/lib/file_ops/uucode.py:645
-"Filenames of \"section\" and \"begin\" mismatch" = "\"section\" we \"begin\" faýl atlary gabat gelmeýär"
 # navigator/lib/file_ops/uucode.py:700
+"Can not interpret CheckSum format" = "Barlag jeminiň formatyna düşünip bolmaýar"
+# navigator/lib/file_ops/uucode.py:806
+"There is no UUCode stuff in this file" = "Bu faýlda UUCode maglumaty ýok"
+# navigator/lib/file_ops/uucode.py:609
+"Can not interpret section header" = "Bölümiň sözbaşysyna düşünip bolmaýar"
+# navigator/lib/file_ops/uucode.py:646
+"File name expected" = "Faýlyň ady garaşyldy"
+# navigator/lib/file_ops/uucode.py:670
+"Unexpected \"end\" encountered" = "Garaşylmadyk \"end\" duşdy"
+# navigator/lib/file_ops/uucode.py:735
+"Section {ranges} of file {name} ({total}) is absent" = ["{name} ({total}) faýlynyň {ranges} bölümi ýok", "{name} ({total}) faýlynyň {ranges} bölümleri ýok"]
+# navigator/lib/file_ops/uucode.py:738
+"Failed to decode completely {name}" = "{name} doly açylmady"
+# navigator/lib/file_ops/uucode.py:535
+"Failed to decode {name}" = "{name} açylmady"
+# navigator/lib/file_ops/uucode.py:618
+"Maximal section number mismatch" = "Bölümleriň iň köp sany gabat gelmeýär"
+# navigator/lib/file_ops/uucode.py:636
+"Invalid filetime number" = "Faýl wagtynyň sany nädogry"
+# navigator/lib/file_ops/uucode.py:653
+"Filenames of \"section\" and \"begin\" mismatch" = "\"section\" we \"begin\" faýl atlary gabat gelmeýär"
+# navigator/lib/file_ops/uucode.py:708
 "CRC error - {name}, Section {number}" = "CRC ýalňyşlygy - {name}, bölüm {number}"
-# navigator/lib/file_ops/uucode.py:702
+# navigator/lib/file_ops/uucode.py:710
 "Size mismatch - {name}, Section {number}" = "Ölçeg gabat gelmeýär - {name}, bölüm {number}"
-# navigator/lib/file_ops/uucode.py:726
+# navigator/lib/file_ops/uucode.py:740
 "File is not terminated ({name})" = "Faýl gutarylmadyk ({name})"
-# navigator/lib/file_ops/uucode.py:731
+# navigator/lib/file_ops/uucode.py:745
 "Size mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "{name} faýlynyň ölçegi gabat gelmeýär, Sanawda={listed}, Hasaplanan={calculated}"
-# navigator/lib/file_ops/uucode.py:742
+# navigator/lib/file_ops/uucode.py:756
 "Can not create {name}: {reason}" = "{name} döredip bolmaýar: {reason}"
-# navigator/lib/file_ops/uucode.py:734
+# navigator/lib/file_ops/uucode.py:748
 "CRC mismatch of file {name}, Listed={listed}, Calculated={calculated}" = "{name} faýlynyň CRC gabat gelmeýär, Sanawda={listed}, Hasaplanan={calculated}"
-# navigator/lib/highlight/__init__.py:353, navigator/lib/highlight/__init__.py:358
+# navigator/lib/highlight/__init__.py:372, navigator/lib/highlight/__init__.py:377
 "plain" = "ýönekeý"
-# navigator/lib/highlight/__init__.py:357, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
+# navigator/lib/highlight/__init__.py:376, navigator/widgets/file_ops/attr_dialog/attr_dialog.py:474
 "auto" = "auto"
 # navigator/lib/system/desktop.py:160
 "xdg-open failed ({code})" = "xdg-open başa barmady ({code})"
@@ -3435,7 +3465,7 @@ flag = "TM"
 "Size: ~not counted~" = "Ölçegi: ~hasaplanmady~"
 # navigator/lib/system/diskinfo.py:249
 "Size: ~{n:,}~ byte" = ["Ölçegi: ~{n:,}~ baýt", "Ölçegi: ~{n:,}~ baýt"]
-# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1163
+# navigator/lib/system/diskinfo.py:330, navigator/widgets/manager/panel/info_lines.py:61, navigator/widgets/manager/panel/panel.py:1201
 "~{n:,}~ byte" = ["~{n:,}~ baýt", "~{n:,}~ baýt"]
 # navigator/lib/system/diskinfo.py:243
 "Name: ~{name}~" = "Ady: ~{name}~"
@@ -3465,7 +3495,7 @@ flag = "TM"
 "Links: ~{links}~, inode ~{inode}~" = "Baglanyşyklar: ~{links}~, inode ~{inode}~"
 # navigator/lib/system/diskinfo.py:265
 "Link to: ~{target}~" = "Baglanyşyk: ~{target}~"
-# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1161
+# navigator/lib/system/diskinfo.py:327, navigator/widgets/manager/panel/panel.py:1199
 "No files in this directory" = "Bu bukjada faýl ýok"
 # navigator/lib/system/diskinfo.py:331
 "~{n:,}~ file with {total}" = ["~{n:,}~ faýl, {total}", "~{n:,}~ faýl, {total}"]
@@ -3553,7 +3583,7 @@ flag = "TM"
 "The process has ended" = "Proses gutardy"
 # navigator/lib/system/processes.py:401
 "Process" = "Process"
-# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:495 ...
+# navigator/lib/system/processes.py:402, navigator/widgets/game/top_ten_dialog/top_ten_dialog.py:24, navigator/widgets/manager/panel/painting.py:535 ...
 "Name" = "Ady"
 # navigator/lib/system/processes.py:403, navigator/widgets/shell/commands.py:322, navigator/widgets/shell/process_list/process_list.py:236
 "Command" = "Buýruk"
@@ -3737,61 +3767,61 @@ flag = "TM"
 "Pictures other than PNG need Pillow: pip install {extra}" = "PNG däl suratlar üçin Pillow gerek: pip install {extra}"
 # navigator/lib/viewer/pdf.py:70
 "Page {page} of {pages}" = "{pages} sahypadan {page}-nji"
-# navigator/settings.py:271
+# navigator/settings.py:283
 "Appearance -- the --theme, --palette, --colors, --glyphs, --marks and --dim-modal flags" = "Görnüş -- --theme, --palette, --colors, --glyphs, --marks we --dim-modal baýdaklary"
-# navigator/settings.py:311
+# navigator/settings.py:323
 "Options > Configuration > System Setup (DN's dlgSystemSetup)" = "Parametrler > Konfigurasiýa > Ulgam (DN-iň dlgSystemSetup)"
-# navigator/settings.py:394
+# navigator/settings.py:406
 "Options > Configuration > Startup (DN's dlgStartupSetup)" = "Parametrler > Konfigurasiýa > Başlamak (DN-iň dlgStartupSetup)"
-# navigator/settings.py:420
+# navigator/settings.py:432
 "Options > Configuration > Interface (DN's dlgInterfaceSetup)" = "Parametrler > Konfigurasiýa > Interfeýs (DN-iň dlgInterfaceSetup)"
-# navigator/settings.py:508
+# navigator/settings.py:520
 "Options > Configuration > Confirmations (DN's dlgConfirmations)" = "Parametrler > Konfigurasiýa > Tassyklamalar (DN-iň dlgConfirmations)"
-# navigator/settings.py:536
+# navigator/settings.py:548
 "Options > Configuration > Editor/Viewer -- the editor (DN's dlgEditorDefaults)" = "Parametrler > Konfigurasiýa > Redaktor/Görüji -- redaktor (DN-iň dlgEditorDefaults)"
-# navigator/settings.py:627
+# navigator/settings.py:641
 "Options > Configuration > Editor/Viewer -- the viewer (DN's dlgEditorDefaults)" = "Parametrler > Konfigurasiýa > Redaktor/Görüji -- görüji (DN-iň dlgEditorDefaults)"
-# navigator/settings.py:713
+# navigator/settings.py:727
 "Options > File Manager > Setup (DN's dlgFMSetup)" = "Parametrler > Faýl dolandyryjysy > Sazlamak (DN-iň dlgFMSetup)"
-# navigator/settings.py:801
+# navigator/settings.py:815
 "Options > File Manager > New Manager defaults (DN's dlgFMDefaults)" = "Parametrler > Faýl dolandyryjysy > Täze dolandyryjynyň deslapkylary (DN-iň dlgFMDefaults)"
-# navigator/settings.py:855
+# navigator/settings.py:869
 "Options > File Manager > Information panel (DN's dlgDriveInfoSetup)" = "Parametrler > Faýl dolandyryjysy > Maglumat paneli (DN-iň dlgDriveInfoSetup)"
-# navigator/settings.py:894
+# navigator/settings.py:908
 "Options > File Manager > Column defaults (DN's dlgColumnsDefaults)" = "Parametrler > Faýl dolandyryjysy > Sütün deslapkylary (DN-iň dlgColumnsDefaults)"
-# navigator/settings.py:942
+# navigator/settings.py:956
 "Options > File Manager > Highlight groups (DN's dlgHighlightGroups)" = "Parametrler > Faýl dolandyryjysy > Bölmek toparlary (DN-iň dlgHighlightGroups)"
-# navigator/settings.py:957
+# navigator/settings.py:971
 "Options > Configuration > Screen savers (DN's TSaversDialog)" = "Parametrler > Konfigurasiýa > Ekran goragçylary (DN-iň TSaversDialog)"
-# navigator/settings.py:989
+# navigator/settings.py:1003
 "Options > Configuration > Country support (DN's dlgCountrySetup)" = "Parametrler > Konfigurasiýa > Ýurt sazlamalary (DN-iň dlgCountrySetup)"
-# navigator/settings.py:1040
+# navigator/settings.py:1054
 "≡ > Game > Setup (DN's dlgGameSetup)" = "≡ > Oýun > Sazlamak (DN-iň dlgGameSetup)"
-# navigator/settings.py:1056
+# navigator/settings.py:1070
 "Utilities > Calculator (not DN's)" = "Gurallar > Kalkulýator (DN-de ýok)"
-# navigator/settings.py:1077
+# navigator/settings.py:1091
 "File > UU Encode / UU Decode (DN's dlgUUEncode, dlgUUDecode)" = "Faýl > UU kodlamak / UU açmak (DN-iň dlgUUEncode, dlgUUDecode)"
-# navigator/settings.py:1105
+# navigator/settings.py:1119
 "File > Split/combine (DN's dlgSplitFile)" = "Faýl > Bölmek/birleşdirmek (DN-iň dlgSplitFile)"
-# navigator/settings.py:1116
+# navigator/settings.py:1130
 "Make list file, Alt+L (DN's dlgMakeList)" = "Sanaw faýlyny döretmek, Alt+L (DN-iň dlgMakeList)"
-# navigator/settings.py:1127
+# navigator/settings.py:1141
 "File > Checksums > Calculate (not DN's)" = "Faýl > Barlag jemleri > Hasaplamak (DN-de ýok)"
-# navigator/settings.py:1142
+# navigator/settings.py:1156
 "File > Encoding > Convert text (not DN's)" = "Faýl > Kodlamak > Teksti öwürmek (DN-de ýok)"
-# navigator/settings.py:1164
+# navigator/settings.py:1178
 "File > Encryption (not DN's)" = "Faýl > Şifrlemek (DN-de ýok)"
-# navigator/settings.py:1184
+# navigator/settings.py:1198
 "Panel > Compare directories > Synchronize (not DN's)" = "Panel > Bukjalary deňeşdirmek > Sinhronlamak (DN-de ýok)"
-# navigator/settings.py:1202
+# navigator/settings.py:1216
 "Utilities > Process list (not DN's)" = "Gurallar > Prosesler sanawy (DN-de ýok)"
-# navigator/settings.py:1212
+# navigator/settings.py:1226
 "Utilities > Services (not DN's)" = "Gurallar > Hyzmatlar (DN-de ýok)"
-# navigator/settings.py:1230
+# navigator/settings.py:1244
 "Utilities > System monitor (not DN's)" = "Gurallar > Ulgam monitory (DN-de ýok)"
-# navigator/settings.py:1242
+# navigator/settings.py:1256
 "Options > Configuration > Communications (DN's cmSetupModem)" = "Parametrler > Konfigurasiýa > Aragatnaşyk (DN-iň cmSetupModem)"
-# navigator/settings.py:1481
+# navigator/settings.py:1544
 "Settings could not be saved to {path}: {error}. They stay for this session." = "Sazlamalary {path} içine ýazyp bolmady: {error}. Olar bu sessiýada galýar."
 # navigator/widgets/drives/archive_finish.py:66
 "The changes to {name} could not be written: {error}" = "{name} üýtgeşmelerini ýazyp bolmady: {error}"
@@ -3809,25 +3839,27 @@ flag = "TM"
 "Archive password" = "Arhiwiň paroly"
 # navigator/widgets/drives/archives.py:96
 "{name} is not an archive Navigator can read" = "{name} Navigator-yň okap bilýän arhiwi däl"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:109
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:76, navigator/widgets/shell/shell/links.py:241, navigator/widgets/shell/shell/links.py:523
+"{protocol} link" = "{protocol} baglanyşygy"
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:120
 "~S~hare/dir" = "~U~mumy bukja/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:113
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:124
 "~E~ndpoint" = "~N~okat"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:114
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:125
 "~A~ccess key" = "~G~iriş açary"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:115, navigator/widgets/drives/link_manager/link_manager.py:248
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:126, navigator/widgets/drives/link_manager/link_manager.py:263
 "~B~ucket/dir" = "~S~egment/dir"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:123
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:134
 "~C~ontainer" = "~K~onteýner"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:128
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:139
 "~S~erial" = "~S~eriýa belgisi"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:132
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:143
 "~R~emote" = "~U~zak ammar"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:74
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:85
 "GVfs/KIO link ({protocol})" = "GVfs/KIO baglanyşygy ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:75
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:86
 "Edit GVfs/KIO link ({protocol})" = "GVfs/KIO baglanyşygyny düzetmek ({protocol})"
-# navigator/widgets/drives/connect_dialog/connect_dialog.py:116
+# navigator/widgets/drives/connect_dialog/connect_dialog.py:127
 "Encrypt with ~T~LS (HTTPS)" = "TLS bilen ~ş~ifrlemek (HTTPS)"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:58
 "Edit SSH link (SFTP)" = "SSH baglanyşygyny düzetmek (SFTP)"
@@ -3859,15 +3891,15 @@ flag = "TM"
 "rclone remote" = "rclone uzak ammary"
 # navigator/widgets/drives/connect_dialog/connect_dialog.py:65
 "Edit rclone remote link" = "rclone uzak ammar baglanyşygyny düzetmek"
-# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:226
+# navigator/widgets/drives/desktop_link.py:32, navigator/widgets/drives/link_manager/link_manager.py:241
 "GVfs/KIO link" = "GVfs/KIO baglanyşygy"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, webdav://, gdrive://...)" = "~U~RI (mtp://, webdav://, gdrive://...)"
 # navigator/widgets/drives/desktop_link.py:30
 "~U~RI (mtp://, dav://, google-drive://...)" = "~U~RI (mtp://, dav://, google-drive://...)"
-# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:547
+# navigator/widgets/drives/desktop_link.py:44, navigator/widgets/drives/link_manager/link_manager.py:562
 "{uri} is no place KIO reaches. It knows {schemes}" = "{uri} KIO-nyň ýetýän ýeri däl. Ol {schemes} bilýär"
-# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:548
+# navigator/widgets/drives/desktop_link.py:45, navigator/widgets/drives/link_manager/link_manager.py:563
 "{uri} is no place GVfs reaches. It knows {schemes}" = "{uri} GVfs-iň ýetýän ýeri däl. Ol {schemes} bilýär"
 # navigator/widgets/drives/disk_image.py:138
 "{n} file system mounted" = ["{n} faýl ulgamy birikdirildi", "{n} faýl ulgamy birikdirildi"]
@@ -3907,119 +3939,119 @@ flag = "TM"
 "~A~ccept" = "~K~abul etmek"
 # navigator/widgets/drives/host_key_query/host_key_query.py:20
 "The authenticity of host {host} can't be established.\n{type} key fingerprint is\n{fingerprint}" = "{host} hostunyň hakykylygyny tassyklap bolmaýar.\n{type} açarynyň barmak yzy:\n{fingerprint}"
-# navigator/widgets/drives/link_manager/link_manager.py:233
+# navigator/widgets/drives/link_manager/link_manager.py:248
 "Added to Remote shell's ssh command, after Communications' own (-Y); SSH link's panel reads ~/.ssh/config alone" = "Uzak gabygyň ssh buýrugyna, Aragatnaşygyňkydan (-Y) soň goşulýar; SSH baglanyşyk paneli diňe ~/.ssh/config okaýar"
-# navigator/widgets/drives/link_manager/link_manager.py:237
+# navigator/widgets/drives/link_manager/link_manager.py:252
 "Port forwards (-L, -R, -D) opened with the panel's connection and Remote shell's ssh" = "Paneliň baglanyşygy we Uzak gabygyň ssh bilen açylýan port ugrukdyrmalary (-L, -R, -D)"
-# navigator/widgets/drives/link_manager/link_manager.py:240
-"Put your public key on the server (ssh-copy-id), so no password is asked" = "Açyk açaryňyzy serwere goýmak (ssh-copy-id), parol soralmaz ýaly"
-# navigator/widgets/drives/link_manager/link_manager.py:244
-"Sh~a~re/dir" = "Umumy ~b~ukja/dir"
-# navigator/widgets/drives/link_manager/link_manager.py:246
-"End~p~oint" = "N~o~kat"
-# navigator/widgets/drives/link_manager/link_manager.py:247
-"Access ~k~ey" = "Giriş ~a~çary"
-# navigator/widgets/drives/link_manager/link_manager.py:254
-"Cont~a~iner" = "K~o~nteýner"
 # navigator/widgets/drives/link_manager/link_manager.py:255
-"Use~r~" = "Ula~n~yjy"
-# navigator/widgets/drives/link_manager/link_manager.py:258
-"Se~r~ial" = "Seriýa ~b~elgisi"
+"Put your public key on the server (ssh-copy-id), so no password is asked" = "Açyk açaryňyzy serwere goýmak (ssh-copy-id), parol soralmaz ýaly"
+# navigator/widgets/drives/link_manager/link_manager.py:259
+"Sh~a~re/dir" = "Umumy ~b~ukja/dir"
 # navigator/widgets/drives/link_manager/link_manager.py:261
-"Empty: the container's working directory, or a device's /sdcard" = "Boş: konteýneriň iş bukjasy ýa-da enjamyň /sdcard"
-# navigator/widgets/drives/link_manager/link_manager.py:264
-"Re~m~ote" = "U~z~ak ammar"
-# navigator/widgets/drives/link_manager/link_manager.py:265
-"A remote's name, as rclone config set it up" = "rclone config-iň sazlaýşy ýaly uzak ammaryň ady"
-# navigator/widgets/drives/link_manager/link_manager.py:268
-"Empty: the remote's root" = "Boş: uzak ammaryň köki"
+"End~p~oint" = "N~o~kat"
+# navigator/widgets/drives/link_manager/link_manager.py:262
+"Access ~k~ey" = "Giriş ~a~çary"
+# navigator/widgets/drives/link_manager/link_manager.py:269
+"Cont~a~iner" = "K~o~nteýner"
 # navigator/widgets/drives/link_manager/link_manager.py:270
-"Set up, change or remove remotes with rclone config, in a window" = "Uzak ammarlary rclone config bilen penjirede sazlamak, üýtgetmek ýa-da aýyrmak"
-# navigator/widgets/drives/link_manager/link_manager.py:538
-"Type a host to connect to" = "Birikjek hosty ýazyň"
-# navigator/widgets/drives/link_manager/link_manager.py:541
-"Type a URI to connect to" = "Birikjek URI ýazyň"
-# navigator/widgets/drives/link_manager/link_manager.py:185
-"Remote shell" = "Uzak gabyk"
+"Use~r~" = "Ula~n~yjy"
+# navigator/widgets/drives/link_manager/link_manager.py:273
+"Se~r~ial" = "Seriýa ~b~elgisi"
+# navigator/widgets/drives/link_manager/link_manager.py:276
+"Empty: the container's working directory, or a device's /sdcard" = "Boş: konteýneriň iş bukjasy ýa-da enjamyň /sdcard"
+# navigator/widgets/drives/link_manager/link_manager.py:279
+"Re~m~ote" = "U~z~ak ammar"
+# navigator/widgets/drives/link_manager/link_manager.py:280
+"A remote's name, as rclone config set it up" = "rclone config-iň sazlaýşy ýaly uzak ammaryň ady"
 # navigator/widgets/drives/link_manager/link_manager.py:283
-"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Mysal üçin mtp://Phone/, webdav://host/dir ýa-da gdrive://you@gmail.com/"
+"Empty: the remote's root" = "Boş: uzak ammaryň köki"
 # navigator/widgets/drives/link_manager/link_manager.py:285
+"Set up, change or remove remotes with rclone config, in a window" = "Uzak ammarlary rclone config bilen penjirede sazlamak, üýtgetmek ýa-da aýyrmak"
+# navigator/widgets/drives/link_manager/link_manager.py:553
+"Type a host to connect to" = "Birikjek hosty ýazyň"
+# navigator/widgets/drives/link_manager/link_manager.py:556
+"Type a URI to connect to" = "Birikjek URI ýazyň"
+# navigator/widgets/drives/link_manager/link_manager.py:200
+"Remote shell" = "Uzak gabyk"
+# navigator/widgets/drives/link_manager/link_manager.py:298
+"For example mtp://Phone/, webdav://host/dir or gdrive://you@gmail.com/" = "Mysal üçin mtp://Phone/, webdav://host/dir ýa-da gdrive://you@gmail.com/"
+# navigator/widgets/drives/link_manager/link_manager.py:300
 "For example mtp://Phone/, dav://host/dir or google-drive://you@gmail.com/" = "Mysal üçin mtp://Phone/, dav://host/dir ýa-da google-drive://you@gmail.com/"
-# navigator/widgets/drives/link_manager/link_manager.py:299
+# navigator/widgets/drives/link_manager/link_manager.py:314
 "New" = "Täze"
-# navigator/widgets/drives/link_manager/link_manager.py:299, navigator/widgets/editor/commands.py:762
+# navigator/widgets/drives/link_manager/link_manager.py:314, navigator/widgets/editor/commands.py:762
 "Save" = "Ýaz"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:42
 "Running" = "Işleýär"
-# navigator/widgets/drives/link_manager/link_manager.py:389
+# navigator/widgets/drives/link_manager/link_manager.py:404
 "No device is attached (is USB debugging on?)" = "Enjam birikdirilmedik (USB sazlama açykmy?)"
-# navigator/widgets/drives/link_manager/link_manager.py:533
+# navigator/widgets/drives/link_manager/link_manager.py:548
 "Type a device's serial, or choose one below" = "Enjamyň seriýa belgisini ýazyň ýa-da aşakdan saýlaň"
-# navigator/widgets/drives/link_manager/link_manager.py:535
+# navigator/widgets/drives/link_manager/link_manager.py:550
 "Type a remote's name, or choose one below" = "Uzak ammaryň adyny ýazyň ýa-da aşakdan saýlaň"
-# navigator/widgets/drives/link_manager/link_manager.py:537
+# navigator/widgets/drives/link_manager/link_manager.py:552
 "Type a container's name, or choose one below" = "Konteýneriň adyny ýazyň ýa-da aşakdan saýlaň"
-# navigator/widgets/drives/link_manager/link_manager.py:724
+# navigator/widgets/drives/link_manager/link_manager.py:739
 "ssh-copy-id is not installed (it comes with the OpenSSH client)" = "ssh-copy-id gurnalmadyk (ol OpenSSH müşderisi bilen gelýär)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (HTTPS)" = "TLS bilen ~ş~ifrlemek (HTTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:251
+# navigator/widgets/drives/link_manager/link_manager.py:266
 "Encr~y~pt with TLS (FTPS)" = "TLS bilen ~ş~ifrlemek (FTPS)"
-# navigator/widgets/drives/link_manager/link_manager.py:390
+# navigator/widgets/drives/link_manager/link_manager.py:405
 "rclone has no remotes: Configure... sets one up" = "rclone-da uzak ammar ýok: Sazlamak... birini döredýär"
-# navigator/widgets/drives/link_manager/link_manager.py:391
+# navigator/widgets/drives/link_manager/link_manager.py:406
 "No container is running" = "Hiç bir konteýner işlemeýär"
-# navigator/widgets/drives/link_manager/link_manager.py:632
+# navigator/widgets/drives/link_manager/link_manager.py:647
 "Type its URI, then New keeps it" = "Onuň URI-ni ýazyň, soň Täze ony saklaýar"
-# navigator/widgets/drives/link_manager/link_manager.py:642
+# navigator/widgets/drives/link_manager/link_manager.py:657
 "New connection" = "Täze baglanyşyk"
-# navigator/widgets/drives/link_manager/link_manager.py:676
+# navigator/widgets/drives/link_manager/link_manager.py:691
 "\"{name}\" saved" = "\"{name}\" ýazyldy"
-# navigator/widgets/drives/link_manager/link_manager.py:687
+# navigator/widgets/drives/link_manager/link_manager.py:702
 "~F~orwards ({n})..." = "~U~grukdyrmalar ({n})..."
-# navigator/widgets/drives/link_manager/link_manager.py:778
+# navigator/widgets/drives/link_manager/link_manager.py:793
 "\"{name}\" deleted" = "\"{name}\" pozuldy"
-# navigator/widgets/drives/link_manager/link_manager.py:189
+# navigator/widgets/drives/link_manager/link_manager.py:204
 "Remote shell: {protocol}" = "Uzak gabyk: {protocol}"
-# navigator/widgets/drives/link_manager/link_manager.py:342
+# navigator/widgets/drives/link_manager/link_manager.py:357
 "Changed — Save keeps it" = "Üýtgedildi — Ýazmak ony saklaýar"
-# navigator/widgets/drives/link_manager/link_manager.py:360, navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/drives/link_manager/link_manager.py:375, navigator/widgets/manager/manager/helpers.py:308
 "Connected" = "Birikdi"
-# navigator/widgets/drives/link_manager/link_manager.py:360
+# navigator/widgets/drives/link_manager/link_manager.py:375
 "Configured" = "Sazlanan"
-# navigator/widgets/drives/link_manager/link_manager.py:667
+# navigator/widgets/drives/link_manager/link_manager.py:682
 "Another connection is named \"{name}\"" = "Başga baglanyşygyň ady \"{name}\""
-# navigator/widgets/drives/link_manager/link_manager.py:344
+# navigator/widgets/drives/link_manager/link_manager.py:359
 "Not saved — New keeps it" = "Ýazylmady — Täze ony saklaýar"
-# navigator/widgets/drives/link_manager/link_manager.py:574
+# navigator/widgets/drives/link_manager/link_manager.py:589
 "Save changes" = "Üýtgeşmeleri ýazmak"
-# navigator/widgets/drives/link_manager/link_manager.py:760
+# navigator/widgets/drives/link_manager/link_manager.py:775
 "Key to copy" = "Göçüriljek açar"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "Copy key" = "Açary göçürmek"
-# navigator/widgets/drives/link_manager/link_manager.py:575
+# navigator/widgets/drives/link_manager/link_manager.py:590
 "Save changes to \"{name}\"?" = "\"{name}\" üýtgeşmelerini ýazmalymy?"
-# navigator/widgets/drives/link_manager/link_manager.py:771, navigator/widgets/drives/links_dialog/links_dialog.py:165
+# navigator/widgets/drives/link_manager/link_manager.py:786, navigator/widgets/drives/links_dialog/links_dialog.py:177
 "Delete the link \"{name}\"?" = "\"{name}\" baglanyşygyny pozmalymy?"
-# navigator/widgets/drives/link_manager/link_manager.py:730
+# navigator/widgets/drives/link_manager/link_manager.py:745
 "There is no public key in {directory}. Make {key} (ed25519) and copy it?" = "{directory} içinde açyk açar ýok. {key} (ed25519) döredip, ony göçürmelimi?"
-# navigator/widgets/drives/links_dialog/links_dialog.py:117, navigator/widgets/manager/manager/helpers.py:316
+# navigator/widgets/drives/links_dialog/links_dialog.py:126, navigator/widgets/manager/manager/helpers.py:343
 "New ~G~Vfs/KIO link (MTP, WebDAV...)..." = "Täze ~G~Vfs/KIO baglanyşygy (MTP, WebDAV...)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "~N~ew SSH link (SFTP)..." = "Täze SSH ~b~aglanyşygy (SFTP)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:298
+# navigator/widgets/drives/links_dialog/links_dialog.py:112, navigator/widgets/manager/manager/helpers.py:316
 "New ~F~TP link..." = "Täze FTP b~a~glanyşygy..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~M~B link (Windows share)..." = "Täze SMB ba~g~lanyşygy (Windows umumy bukjasy)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:299
+# navigator/widgets/drives/links_dialog/links_dialog.py:113, navigator/widgets/manager/manager/helpers.py:317
 "New S~3~ link (Amazon S3)..." = "Täze S~3~ baglanyşygy (Amazon S3)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:300
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:318
 "New ~D~ocker container link..." = "Täze Docker ~k~onteýner baglanyşygy..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:301
+# navigator/widgets/drives/links_dialog/links_dialog.py:114, navigator/widgets/manager/manager/helpers.py:319
 "New ~P~odman container link..." = "Täze Podman k~o~nteýner baglanyşygy..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:302
+# navigator/widgets/drives/links_dialog/links_dialog.py:115, navigator/widgets/manager/manager/helpers.py:320
 "New ~A~ndroid device link (adb)..." = "Täze Android ~e~njam baglanyşygy (adb)..."
-# navigator/widgets/drives/links_dialog/links_dialog.py:124
+# navigator/widgets/drives/links_dialog/links_dialog.py:133
 "New link" = "Täze baglanyşyk"
 # navigator/widgets/drives/use_file.py:137
 "{n} file was changed. Upload it back?" = ["{n} faýl üýtgedildi. Ony yzyna ýüklemelimi?", "{n} faýl üýtgedildi. Olary yzyna ýüklemelimi?"]
@@ -4029,9 +4061,9 @@ flag = "TM"
 "{names} changed there since it was fetched. Overwrite it?" = "{names} alnandan bäri ol ýerde üýtgedi. Üstünden ýazmalymy?"
 # navigator/widgets/drives/use_file.py:133
 "{name} was changed. Upload it back to {place}?" = "{name} üýtgedildi. Ony {place} ýerine yzyna ýüklemelimi?"
-# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:765, navigator/widgets/editor/edit_window/edit_window.py:1312 ...
+# navigator/widgets/drives/use_file.py:173, navigator/widgets/editor/edit_window/edit_window.py:778, navigator/widgets/editor/edit_window/edit_window.py:1332 ...
 "Warning" = "Duýduryş"
-# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:413 ...
+# navigator/widgets/drives/use_file.py:144, navigator/widgets/drives/use_file.py:156, navigator/widgets/editor/edit_window/edit_window.py:417 ...
 "Cannot write {path}: {error}" = "{path} ýazyp bolmaýar: {error}"
 # navigator/widgets/drives/use_file.py:139, navigator/widgets/drives/use_file.py:151
 "Upload" = "Ýüklemek"
@@ -4047,7 +4079,7 @@ flag = "TM"
 "Copy block" = "Bloky göçür"
 # navigator/widgets/editor/commands.py:214
 "Move block" = "Bloky süýşür"
-# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:103
+# navigator/widgets/editor/commands.py:224, navigator/widgets/editor/option_items.py:104
 "Indent" = "Içerik"
 # navigator/widgets/editor/commands.py:236
 "Unindent" = "Içerigi aýyr"
@@ -4189,8 +4221,6 @@ flag = "TM"
 "Save all" = "Hemmesi"
 # navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
 "Project tree" = "Taslama agajy"
-# navigator/widgets/editor/commands.py:785, navigator/widgets/editor/file_editor/language.py:134
-"Language server" = "Dil serweri"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Indiki mesele"
 # navigator/widgets/editor/commands.py:799
@@ -4209,63 +4239,63 @@ flag = "TM"
 "Complete" = "Doldurmak"
 # navigator/widgets/editor/commands.py:853
 "Parameter info" = "Parametr maglumaty"
-# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:203
+# navigator/widgets/editor/commands.py:869, navigator/widgets/editor/file_editor/refactoring.py:207
 "Rename symbol" = "Simwolyň adyny üýtgetmek"
-# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:268
+# navigator/widgets/editor/commands.py:877, navigator/widgets/editor/file_editor/refactoring.py:272
 "Code actions" = "Kod hereketleri"
 # navigator/widgets/editor/edit_window/edit_window.py:68, navigator/widgets/editor/file_editor/line_format.py:99
 "{char} (U+{code:04X}) on line {line} cannot be written in {encoding}" = "{line}-nji setirdäki {char} (U+{code:04X}) nyşanyny {encoding} kodirowkasynda ýazyp bolmaýar"
-# navigator/widgets/editor/edit_window/edit_window.py:571
+# navigator/widgets/editor/edit_window/edit_window.py:584
 "Not for SmartPad" = "SmartPad üçin däl"
-# navigator/widgets/editor/edit_window/edit_window.py:573
+# navigator/widgets/editor/edit_window/edit_window.py:586
 "Only for Markdown and HTML files" = "Diňe Markdown we HTML faýllary üçin"
-# navigator/widgets/editor/edit_window/edit_window.py:1310
+# navigator/widgets/editor/edit_window/edit_window.py:1330
 "Untitled" = "Atsyz"
-# navigator/widgets/editor/edit_window/edit_window.py:569, navigator/widgets/editor/file_editor/file_editor.py:877
+# navigator/widgets/editor/edit_window/edit_window.py:582, navigator/widgets/editor/file_editor/file_editor.py:877
 "No block is marked" = "Hiç bir blok bellenmedik"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "Copy block to" = "Bloky göçürmeli ýeri"
-# navigator/widgets/editor/edit_window/edit_window.py:825
+# navigator/widgets/editor/edit_window/edit_window.py:838
 "File ~N~ame" = "Faýlyň ~a~dy"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "Paste from File" = "Faýldan goýmak"
-# navigator/widgets/editor/edit_window/edit_window.py:900
+# navigator/widgets/editor/edit_window/edit_window.py:920
 "~P~aste from" = "~G~oýuljak faýl"
-# navigator/widgets/editor/edit_window/edit_window.py:1178, navigator/widgets/manager/manager/opening.py:521
+# navigator/widgets/editor/edit_window/edit_window.py:1198, navigator/widgets/manager/manager/opening.py:542
 "Open a File" = "Faýl açmak"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "Save File As" = "Faýly başgaça ýazmak"
-# navigator/widgets/editor/edit_window/edit_window.py:1223, navigator/widgets/viewer/viewer_host.py:129
+# navigator/widgets/editor/edit_window/edit_window.py:1243, navigator/widgets/viewer/viewer_host.py:129
 "~S~ave File As" = "Faýly ~b~aşgaça ýazmak"
 # navigator/widgets/editor/edit_window/edit_window.py:187
 "SmartPad(TM) - {path}" = "SmartPad(TM) - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:618
+# navigator/widgets/editor/edit_window/edit_window.py:631
 "Drag to resize the preview" = "Deslapky görnüşiň inini üýtgetmek üçin süýräň"
-# navigator/widgets/editor/edit_window/edit_window.py:618, navigator/widgets/manager/manager/sides.py:280
+# navigator/widgets/editor/edit_window/edit_window.py:631, navigator/widgets/manager/manager/sides.py:280
 "Double-click to split them evenly" = "Olary deň bölmek üçin iki gezek basyň"
 # navigator/widgets/editor/edit_window/edit_window.py:189, navigator/widgets/editor/edit_window/edit_window.py:191
 "Edit - {path}" = "Düzetmek - {path}"
-# navigator/widgets/editor/edit_window/edit_window.py:766, navigator/widgets/manager/manager/encoding.py:522, navigator/widgets/manager/manager/listings.py:418 ...
+# navigator/widgets/editor/edit_window/edit_window.py:779, navigator/widgets/manager/manager/encoding.py:552, navigator/widgets/manager/manager/listings.py:418 ...
 "File {name}\nalready exists.\nOK to overwrite it?" = "{name} faýly\neýýäm bar.\nÜstünden ýazmalymy?"
-# navigator/widgets/editor/edit_window/edit_window.py:1121
+# navigator/widgets/editor/edit_window/edit_window.py:1141
 "Print {n} line?" = ["{n} setiri çap etmelimi?", "{n} setiri çap etmelimi?"]
-# navigator/widgets/editor/edit_window/edit_window.py:1129
+# navigator/widgets/editor/edit_window/edit_window.py:1149
 "Cannot print: {error}" = "Çap edip bolmaýar: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:395
+# navigator/widgets/editor/edit_window/edit_window.py:399
 "Confirm file save" = "Faýly ýazmagy tassyklamak"
-# navigator/widgets/editor/edit_window/edit_window.py:1036, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1056, navigator/widgets/viewer/db_window/db_window.py:689, navigator/widgets/viewer/struct_window/struct_window.py:136 ...
 "Search string not found" = "Gözlenýän setir tapylmady"
-# navigator/widgets/editor/edit_window/edit_window.py:1042, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
+# navigator/widgets/editor/edit_window/edit_window.py:1062, navigator/widgets/game/game_window/game_window.py:82, navigator/widgets/manager/info_panel/info_panel.py:310 ...
 "Information" = "Maglumat"
-# navigator/widgets/editor/edit_window/edit_window.py:1042
+# navigator/widgets/editor/edit_window/edit_window.py:1062
 "{n} replace made" = ["{n} çalyşma edildi", "{n} çalyşma edildi"]
-# navigator/widgets/editor/edit_window/edit_window.py:1186, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
+# navigator/widgets/editor/edit_window/edit_window.py:1206, navigator/widgets/editor/project_window/project_window.py:257, navigator/widgets/shell/shell/associations.py:72
 "Cannot open {path}: {error}" = "{path} açyp bolmaýar: {error}"
-# navigator/widgets/editor/edit_window/edit_window.py:793
+# navigator/widgets/editor/edit_window/edit_window.py:806
 "File {name}\nis marked as Read-Only.\nModify it anyway?" = "{name} faýly\ndiňe okamak üçin bellenen.\nBarybir üýtgetmelimi?"
-# navigator/widgets/editor/edit_window/edit_window.py:1313
+# navigator/widgets/editor/edit_window/edit_window.py:1333
 "File {name} was modified. Save?" = "{name} faýly üýtgedildi. Ýazmalymy?"
-# navigator/widgets/editor/edit_window/edit_window.py:396
+# navigator/widgets/editor/edit_window/edit_window.py:400
 "Save file {name}?" = "{name} faýlyny ýazmalymy?"
 # navigator/widgets/editor/file_editor/block.py:775, navigator/widgets/editor/file_editor/block.py:814
 "Vertical blocks need for this operation" = "Bu hereket üçin dik bloklar gerek"
@@ -4335,15 +4365,15 @@ flag = "TM"
 "Sa~v~e" = "~Ý~azmak"
 # navigator/widgets/editor/file_editor/refactoring.py:115
 "Some of the changes were not made: files to create, rename or delete" = "Käbir üýtgeşmeler edilmedi: dörediljek, ady üýtgediljek ýa-da pozuljak faýllar"
-# navigator/widgets/editor/file_editor/refactoring.py:161
+# navigator/widgets/editor/file_editor/refactoring.py:165
 "Formatting changed nothing" = "Formatlamak hiç zady üýtgetmedi"
-# navigator/widgets/editor/file_editor/refactoring.py:200, navigator/widgets/editor/file_editor/refactoring.py:195
+# navigator/widgets/editor/file_editor/refactoring.py:204, navigator/widgets/editor/file_editor/refactoring.py:199
 "This cannot be renamed" = "Munuň adyny üýtgedip bolmaýar"
-# navigator/widgets/editor/file_editor/refactoring.py:202, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
+# navigator/widgets/editor/file_editor/refactoring.py:206, navigator/widgets/file_ops/overwrite_query/overwrite_query.py:74, navigator/widgets/shell/environment_dialog/environment_dialog.py:86
 "~N~ew name" = "~T~äze at"
-# navigator/widgets/editor/file_editor/refactoring.py:212
+# navigator/widgets/editor/file_editor/refactoring.py:216
 "Nothing was renamed" = "Hiç zadyň ady üýtgedilmedi"
-# navigator/widgets/editor/file_editor/refactoring.py:248
+# navigator/widgets/editor/file_editor/refactoring.py:252
 "The language server offers nothing to do here" = "Dil serweri şu ýerde etmek üçin hiç zat hödürlemeýär"
 # navigator/widgets/editor/file_editor/symbols.py:113
 "This text is not open on a language server" = "Bu tekst dil serwerinde açylmadyk"
@@ -4393,63 +4423,63 @@ flag = "TM"
 "~S~ave with encoding" = "Kodirowka bilen ~ý~azmak"
 # navigator/widgets/editor/loading.py:123
 "Writing file" = "Faýl ýazylýar"
-# navigator/widgets/editor/option_items.py:133
+# navigator/widgets/editor/option_items.py:137
 "MD" = "MD"
-# navigator/widgets/editor/option_items.py:126, navigator/widgets/viewer/file_viewer/markup_view.py:68
+# navigator/widgets/editor/option_items.py:127, navigator/widgets/viewer/file_viewer/markup_view.py:69
 "PDF" = "PDF"
-# navigator/widgets/editor/option_items.py:128
+# navigator/widgets/editor/option_items.py:129
 "Img" = "Sur"
-# navigator/widgets/editor/option_items.py:130, navigator/widgets/viewer/file_viewer/markup_view.py:70
+# navigator/widgets/editor/option_items.py:131, navigator/widgets/viewer/file_viewer/markup_view.py:71
 "HTML" = "HTML"
-# navigator/widgets/editor/option_items.py:132
+# navigator/widgets/editor/option_items.py:133
 "RST" = "RST"
-# navigator/widgets/editor/option_items.py:143, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
+# navigator/widgets/editor/option_items.py:147, navigator/widgets/viewer/commands.py:184, navigator/widgets/viewer/commands.py:248
 "Text" = "Tekst"
-# navigator/widgets/editor/option_items.py:101
-"Insert or overwrite" = "Goýmak ýa-da üstünden ýazmak"
-# navigator/widgets/editor/option_items.py:103
-"Indent new lines automatically" = "Täze setirleri awtomatik içeriklemek"
-# navigator/widgets/editor/option_items.py:108, navigator/widgets/editor/option_items.py:150
-"Wrap" = "Geçir"
-# navigator/widgets/editor/option_items.py:108
-"Wrap lines at the right margin" = "Setirleri sag gyrada geçirmek"
-# navigator/widgets/editor/option_items.py:109
-"Brk" = "Ýaý"
-# navigator/widgets/editor/option_items.py:109
-"Close brackets automatically" = "Ýaýlary awtomatik ýapmak"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Hi" = "Böl"
-# navigator/widgets/editor/option_items.py:110, navigator/widgets/editor/option_items.py:151
-"Highlight the syntax" = "Sintaksisi bölmek"
-# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:152
-"Show hidden characters" = "Gizlin nyşanlary görkezmek"
-# navigator/widgets/editor/option_items.py:150, navigator/settings.py
-"Wrap long lines" = "Uzyn setirleri geçirmek"
-# navigator/widgets/editor/option_items.py:100
-"Ovr" = "Üst"
-# navigator/widgets/editor/option_items.py:100
-"Ins" = "Goý"
 # navigator/widgets/editor/option_items.py:102
+"Insert or overwrite" = "Goýmak ýa-da üstünden ýazmak"
+# navigator/widgets/editor/option_items.py:104
+"Indent new lines automatically" = "Täze setirleri awtomatik içeriklemek"
+# navigator/widgets/editor/option_items.py:109, navigator/widgets/editor/option_items.py:154
+"Wrap" = "Geçir"
+# navigator/widgets/editor/option_items.py:109
+"Wrap lines at the right margin" = "Setirleri sag gyrada geçirmek"
+# navigator/widgets/editor/option_items.py:110
+"Brk" = "Ýaý"
+# navigator/widgets/editor/option_items.py:110
+"Close brackets automatically" = "Ýaýlary awtomatik ýapmak"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Hi" = "Böl"
+# navigator/widgets/editor/option_items.py:111, navigator/widgets/editor/option_items.py:155
+"Highlight the syntax" = "Sintaksisi bölmek"
+# navigator/widgets/editor/option_items.py:112, navigator/widgets/editor/option_items.py:156
+"Show hidden characters" = "Gizlin nyşanlary görkezmek"
+# navigator/widgets/editor/option_items.py:154, navigator/settings.py
+"Wrap long lines" = "Uzyn setirleri geçirmek"
+# navigator/widgets/editor/option_items.py:101
+"Ovr" = "Üst"
+# navigator/widgets/editor/option_items.py:101
+"Ins" = "Goý"
+# navigator/widgets/editor/option_items.py:103
 "Line or column blocks" = "Setir ýa-da sütün bloklary"
-# navigator/widgets/editor/option_items.py:107
+# navigator/widgets/editor/option_items.py:108
 "Tab types tab characters" = "Tab tab nyşanyny ýazýar"
-# navigator/widgets/editor/option_items.py:118, navigator/widgets/editor/option_items.py:155
+# navigator/widgets/editor/option_items.py:119, navigator/widgets/editor/option_items.py:159
 "File type for highlighting" = "Bölmek üçin faýlyň görnüşi"
-# navigator/widgets/editor/option_items.py:149
-"View as text, hex or dump" = "Tekst, hex ýa-da damp hökmünde görmek"
 # navigator/widgets/editor/option_items.py:153
+"View as text, hex or dump" = "Tekst, hex ýa-da damp hökmünde görmek"
+# navigator/widgets/editor/option_items.py:157
 "Character encoding" = "Nyşan kodirowkasy"
-# navigator/widgets/editor/option_items.py:159
+# navigator/widgets/editor/option_items.py:163
 "Show the markup rendered" = "Belligi işläp görkezmek"
-# navigator/widgets/editor/option_items.py:106, navigator/widgets/viewer/db_window/db_window.py:446
+# navigator/widgets/editor/option_items.py:107, navigator/widgets/viewer/db_window/db_window.py:446
 "Tab" = "Tab"
-# navigator/widgets/editor/option_items.py:115
+# navigator/widgets/editor/option_items.py:116
 "Split" = "Böl"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Hex" = "Hex"
-# navigator/widgets/editor/option_items.py:143
+# navigator/widgets/editor/option_items.py:147
 "Dump" = "Dump"
-# navigator/widgets/editor/preview_view/preview_view.py:138
+# navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Işlemek üçin örän uly"
 # navigator/widgets/editor/project_window/project_window.py:113
 "Project - {name}" = "Taslama - {name}"
@@ -4611,7 +4641,7 @@ flag = "TM"
 "Speed {n:,} file/s" = ["Tizlik {n:,} faýl/s", "Tizlik {n:,} faýl/s"]
 # navigator/widgets/file_ops/delete_progress/delete_progress.py:40
 "{done:,} of {total:,} ({percent}%)" = "{total:,}-dan {done:,} ({percent}%)"
-# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:804
+# navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:101, navigator/widgets/shell/commands.py:812
 "Keys" = "Açarlar"
 # navigator/widgets/file_ops/encrypt_dialog/encrypt_dialog.py:57
 "Name at least one recipient." = "Iň bolmanda bir alyjyny atlandyryň."
@@ -4753,11 +4783,11 @@ flag = "TM"
 "This is the first page" = "Bu ilkinji sahypa"
 # navigator/widgets/help/help_window/help_window.py:139
 "No link is selected" = "Hiç bir salgylanma saýlanmady"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~O~riginal size" = "~A~syl ölçeg"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "Pa~c~ked size" = "~G~ysylan ölçeg"
-# navigator/widgets/manager/columns_dialog/columns_dialog.py:34
+# navigator/widgets/manager/columns_dialog/columns_dialog.py:42
 "~R~atio" = "G~a~tnaşyk"
 # navigator/widgets/manager/commands.py:29
 "View" = "Gör"
@@ -4767,7 +4797,7 @@ flag = "TM"
 "Ren" = "At"
 # navigator/widgets/manager/commands.py:91
 "SymLnk" = "SimBag"
-# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:499
+# navigator/widgets/manager/commands.py:141, navigator/widgets/manager/panel/painting.py:539
 "Attr" = "Atr"
 # navigator/widgets/manager/commands.py:145
 "MkDir" = "Bukja"
@@ -4811,7 +4841,7 @@ flag = "TM"
 "Testing {name}" = "{name} barlanýar"
 # navigator/widgets/manager/manager/archives.py:250
 "No errors found in {name}" = "{name} içinde ýalňyşlyk tapylmady"
-# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:535, navigator/widgets/manager/manager/encoding.py:786 ...
+# navigator/widgets/manager/manager/archives.py:254, navigator/widgets/manager/manager/encoding.py:565, navigator/widgets/manager/manager/encoding.py:848 ...
 "and {n} more" = ["we ýene {n}", "we ýene {n}"]
 # navigator/widgets/manager/manager/archives.py:255
 "{n} error found in {name}:" = ["{name} içinde {n} ýalňyşlyk tapyldy:", "{name} içinde {n} ýalňyşlyk tapyldy:"]
@@ -4825,203 +4855,203 @@ flag = "TM"
 "Comparing files" = "Faýllar deňeşdirilýär"
 # navigator/widgets/manager/manager/compare.py:91
 "Both panels show the same directory." = "Iki panel hem şol bir bukjany görkezýär."
-# navigator/widgets/manager/manager/copying.py:261
+# navigator/widgets/manager/manager/copying.py:263
 "To {path}" = "{path} ýerine"
-# navigator/widgets/manager/manager/copying.py:66
+# navigator/widgets/manager/manager/copying.py:68
 "Print {n} file?" = ["{n} faýly çap etmelimi?", "{n} faýly çap etmelimi?"]
-# navigator/widgets/manager/manager/copying.py:250
-"~C~opy here" = "Şu ýere ~g~öçürmek"
-# navigator/widgets/manager/manager/copying.py:251
-"~M~ove here" = "Şu ýere ~s~üýşürmek"
 # navigator/widgets/manager/manager/copying.py:252
-"~S~ymlink here" = "Şu ýere ~s~imwoliki baglanyşyk"
+"~C~opy here" = "Şu ýere ~g~öçürmek"
 # navigator/widgets/manager/manager/copying.py:253
+"~M~ove here" = "Şu ýere ~s~üýşürmek"
+# navigator/widgets/manager/manager/copying.py:254
+"~S~ymlink here" = "Şu ýere ~s~imwoliki baglanyşyk"
+# navigator/widgets/manager/manager/copying.py:255
 "~R~elative symlink here" = "Şu ýere ~o~tnositel baglanyşyk"
-# navigator/widgets/manager/manager/copying.py:225
+# navigator/widgets/manager/manager/copying.py:227
 "Do you wish to move {n} file to the Trash?" = ["{n} faýly sebede süýşürmelimi?", "{n} faýly sebede süýşürmelimi?"]
-# navigator/widgets/manager/manager/copying.py:230
+# navigator/widgets/manager/manager/copying.py:232
 "Do you wish to delete {n} file?" = ["{n} faýly pozmalymy?", "{n} faýly pozmalymy?"]
-# navigator/widgets/manager/manager/copying.py:64
+# navigator/widgets/manager/manager/copying.py:66
 "Print file {name}?" = "{name} faýlyny çap etmelimi?"
-# navigator/widgets/manager/manager/copying.py:381
+# navigator/widgets/manager/manager/copying.py:404
 "Times, permissions or owner were not kept on {n} file: {path}: {reason}" = ["{n} faýlda wagt, rugsatlar ýa-da eýesi saklanmady: {path}: {reason}", "{n} faýlda wagt, rugsatlar ýa-da eýesi saklanmady, birinjisi {path}: {reason}"]
-# navigator/widgets/manager/manager/copying.py:223
+# navigator/widgets/manager/manager/copying.py:225
 "Do you wish to move {name} to the Trash?" = "{name} sebede süýşürmelimi?"
-# navigator/widgets/manager/manager/copying.py:228
+# navigator/widgets/manager/manager/copying.py:230
 "Do you wish to delete {name}?" = "{name} pozmalymy?"
-# navigator/widgets/manager/manager/copying.py:483, navigator/lib/appearance/palette.py
+# navigator/widgets/manager/manager/copying.py:514, navigator/lib/appearance/palette.py
 "Navigator" = "Navigator"
-# navigator/widgets/manager/manager/copying.py:584, navigator/widgets/manager/manager/copying.py:594
+# navigator/widgets/manager/manager/copying.py:622, navigator/widgets/manager/manager/copying.py:632
 "Finished" = "Gutardy"
-# navigator/widgets/manager/manager/copying.py:594, navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:632, navigator/widgets/manager/manager/copying.py:624
 "Stopped" = "Duruzyldy"
-# navigator/widgets/manager/manager/copying.py:516
+# navigator/widgets/manager/manager/copying.py:547
 "Waiting for an answer" = "Jogaba garaşylýar"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:44
 "Failed" = "Başa barmady"
-# navigator/widgets/manager/manager/copying.py:584
+# navigator/widgets/manager/manager/copying.py:622
 "Finished: {what}" = "Gutardy: {what}"
-# navigator/widgets/manager/manager/copying.py:615, navigator/widgets/manager/manager/links.py:115
+# navigator/widgets/manager/manager/copying.py:653, navigator/widgets/manager/manager/links.py:124
 "Would you like to create directory {path}?" = "{path} bukjasyny döretmelimi?"
-# navigator/widgets/manager/manager/copying.py:621
+# navigator/widgets/manager/manager/copying.py:659
 "There is not enough room\non {drive} to copy\nfile {name}. Copy other files?" = "{drive} içinde {name}\nfaýlyny göçürmek üçin\nýer ýetmeýär. Beýleki faýllary göçürmelimi?"
-# navigator/widgets/manager/manager/copying.py:515
+# navigator/widgets/manager/manager/copying.py:546
 "Waiting for an answer: {what}" = "Jogaba garaşylýar: {what}"
-# navigator/widgets/manager/manager/copying.py:586
+# navigator/widgets/manager/manager/copying.py:624
 "Stopped: {what}" = "Duruzyldy: {what}"
-# navigator/widgets/manager/manager/copying.py:588
+# navigator/widgets/manager/manager/copying.py:626
 "Failed: {what}" = "Başa barmady: {what}"
-# navigator/widgets/manager/manager/copying.py:551
+# navigator/widgets/manager/manager/copying.py:582
 "Abort operation?" = "Işi duruzmalymy?"
-# navigator/widgets/manager/manager/copying.py:93
+# navigator/widgets/manager/manager/copying.py:95
 "Cannot print {name}: {reason}" = "{name} çap edip bolmaýar: {reason}"
-# navigator/widgets/manager/manager/encoding.py:388
+# navigator/widgets/manager/manager/encoding.py:412
 "Calculating checksums" = "Barlag jemleri hasaplanýar"
-# navigator/widgets/manager/manager/encoding.py:572
+# navigator/widgets/manager/manager/encoding.py:602
 "Encrypting" = "Şifrlemek"
-# navigator/widgets/manager/manager/encoding.py:631
+# navigator/widgets/manager/manager/encoding.py:685
 "Decrypting" = "Şifri açmak"
-# navigator/widgets/manager/manager/encoding.py:725
+# navigator/widgets/manager/manager/encoding.py:782
 "Converting" = "Öwürmek"
-# navigator/widgets/manager/manager/encoding.py:830
+# navigator/widgets/manager/manager/encoding.py:892
 "{n} file already exists.\nOK to overwrite it?" = ["{n} faýl eýýäm bar.\nÜstünden ýazmalymy?", "{n} faýl eýýäm bar.\nÜstünden ýazmalymy?"]
-# navigator/widgets/manager/manager/encoding.py:537
+# navigator/widgets/manager/manager/encoding.py:567
 "{n} file could not be read:" = ["{n} faýly okap bolmady:", "{n} faýly okap bolmady:"]
-# navigator/widgets/manager/manager/encoding.py:812
+# navigator/widgets/manager/manager/encoding.py:874
 "{n} file converted" = ["{n} faýl öwrüldi", "{n} faýl öwrüldi"]
-# navigator/widgets/manager/manager/encoding.py:813
+# navigator/widgets/manager/manager/encoding.py:875
 "{n} file already so" = ["{n} faýl eýýäm şeýle", "{n} faýl eýýäm şeýle"]
-# navigator/widgets/manager/manager/encoding.py:825
+# navigator/widgets/manager/manager/encoding.py:887
 "Convert text" = "Teksti öwürmek"
-# navigator/widgets/manager/manager/encoding.py:848
+# navigator/widgets/manager/manager/encoding.py:910
 "wrong passphrase" = "parol sözlemi nädogry"
-# navigator/widgets/manager/manager/encoding.py:850
+# navigator/widgets/manager/manager/encoding.py:912
 "no secret key for it" = "onuň gizlin açary ýok"
-# navigator/widgets/manager/manager/encoding.py:60
+# navigator/widgets/manager/manager/encoding.py:62
 "Encoding {name}" = "{name} kodlanýar"
-# navigator/widgets/manager/manager/encoding.py:113
+# navigator/widgets/manager/manager/encoding.py:119
 "Decoding {name}" = "{name} açylýar"
-# navigator/widgets/manager/manager/encoding.py:764
+# navigator/widgets/manager/manager/encoding.py:826
 "Convert them as root?" = "Olary root hökmünde öwürmelimi?"
-# navigator/widgets/manager/manager/encoding.py:787
+# navigator/widgets/manager/manager/encoding.py:849
 "{n} file was refused permission:" = ["{n} faýla rugsat berilmedi:", "{n} faýla rugsat berilmedi:"]
-# navigator/widgets/manager/manager/encoding.py:806
+# navigator/widgets/manager/manager/encoding.py:868
 "looks binary" = "ikilik ýaly"
-# navigator/widgets/manager/manager/encoding.py:807
+# navigator/widgets/manager/manager/encoding.py:869
 "not UTF-8, and no encoding was chosen to read it as" = "UTF-8 däl we ony okamak üçin kodirowka saýlanmady"
-# navigator/widgets/manager/manager/encoding.py:810
+# navigator/widgets/manager/manager/encoding.py:872
 "too large" = "örän uly"
-# navigator/widgets/manager/manager/encoding.py:816
+# navigator/widgets/manager/manager/encoding.py:878
 "{n} file left alone:" = ["{n} faýla degilmedi:", "{n} faýla degilmedi:"]
-# navigator/widgets/manager/manager/encoding.py:817
+# navigator/widgets/manager/manager/encoding.py:879
 "{n} file could not be converted:" = ["{n} faýly öwrüp bolmady:", "{n} faýly öwrüp bolmady:"]
-# navigator/widgets/manager/manager/encoding.py:279
+# navigator/widgets/manager/manager/encoding.py:298
 "The input file is too small to UU-Encode." = "Giriş faýly UU kodlamak üçin örän kiçi."
-# navigator/widgets/manager/manager/encoding.py:431
+# navigator/widgets/manager/manager/encoding.py:457
 "{n} checksum file already exists.\nOK to overwrite it?" = ["{n} barlag jemi faýly eýýäm bar.\nÜstünden ýazmalymy?", "{n} barlag jemi faýly eýýäm bar.\nÜstünden ýazmalymy?"]
-# navigator/widgets/manager/manager/encoding.py:458
+# navigator/widgets/manager/manager/encoding.py:488
 "{n} checksum file could not be written:" = ["{n} barlag jemi faýlyny ýazyp bolmady:", "{n} barlag jemi faýlyny ýazyp bolmady:"]
-# navigator/widgets/manager/manager/encoding.py:486
+# navigator/widgets/manager/manager/encoding.py:516
 "Verifying checksums" = "Barlag jemleri barlanýar"
-# navigator/widgets/manager/manager/encoding.py:589
+# navigator/widgets/manager/manager/encoding.py:621
 "Encrypt them as root?" = "Olary root hökmünde şifrlemelimi?"
-# navigator/widgets/manager/manager/encoding.py:600
+# navigator/widgets/manager/manager/encoding.py:640
 "{n} file could not be encrypted:" = ["{n} faýly şifräp bolmady:", "{n} faýly şifräp bolmady:"]
-# navigator/widgets/manager/manager/encoding.py:660
+# navigator/widgets/manager/manager/encoding.py:716
 "Decrypt them as root?" = "Olaryň şifrini root hökmünde açmalymy?"
-# navigator/widgets/manager/manager/encoding.py:664
+# navigator/widgets/manager/manager/encoding.py:720
 "The passphrase is wrong. Type it again:" = "Parol sözlemi nädogry. Ony täzeden ýazyň:"
-# navigator/widgets/manager/manager/encoding.py:666
+# navigator/widgets/manager/manager/encoding.py:722
 "{n} file needs a passphrase:" = ["{n} faýla parol sözlemi gerek:", "{n} faýla parol sözlemi gerek:"]
-# navigator/widgets/manager/manager/encoding.py:693
+# navigator/widgets/manager/manager/encoding.py:750
 "{n} file could not be decrypted:" = ["{n} faýlyň şifrini açyp bolmady:", "{n} faýlyň şifrini açyp bolmady:"]
-# navigator/widgets/manager/manager/encoding.py:352
+# navigator/widgets/manager/manager/encoding.py:376
 "Splitting {name}" = "{name} bölünýär"
-# navigator/widgets/manager/manager/encoding.py:442
+# navigator/widgets/manager/manager/encoding.py:471
 "Write their checksum files as root?" = "Olaryň barlag jemi faýllaryny root hökmünde ýazmalymy?"
-# navigator/widgets/manager/manager/encoding.py:667
+# navigator/widgets/manager/manager/encoding.py:723
 "Passphrase" = "Parol sözlemi"
-# navigator/widgets/manager/manager/encoding.py:808
+# navigator/widgets/manager/manager/encoding.py:870
 "the encoding cannot write a character at {place}" = "kodirowka {place} ýerindäki nyşany ýazyp bilmeýär"
-# navigator/widgets/manager/manager/encoding.py:337
+# navigator/widgets/manager/manager/encoding.py:359
 "Combining {name}" = "{name} birleşdirilýär"
-# navigator/widgets/manager/manager/encoding.py:639, navigator/widgets/manager/manager/manager.py:527
+# navigator/widgets/manager/manager/encoding.py:693, navigator/widgets/manager/manager/manager.py:527
 "No encrypted file is tagged or at the cursor" = "Şifrlenen faýl bellenmedik ýa-da kursorda ýok"
-# navigator/widgets/manager/manager/erasing.py:113
-"OK to move {n} file to the Trash?" = ["{n} faýly sebede süýşürmelimi?", "{n} faýly sebede süýşürmelimi?"]
 # navigator/widgets/manager/manager/erasing.py:115
+"OK to move {n} file to the Trash?" = ["{n} faýly sebede süýşürmelimi?", "{n} faýly sebede süýşürmelimi?"]
+# navigator/widgets/manager/manager/erasing.py:117
 "OK to delete {n} file?" = ["{n} faýly pozmalymy?", "{n} faýly pozmalymy?"]
-# navigator/widgets/manager/manager/helpers.py:97
+# navigator/widgets/manager/manager/helpers.py:115
 "Copy {n} file to {target}" = ["{n} faýly {target} ýerine göçürmek", "{n} faýly {target} ýerine göçürmek"]
-# navigator/widgets/manager/manager/helpers.py:238
+# navigator/widgets/manager/manager/helpers.py:256
 "Only on the local disk" = "Diňe ýerli diskde"
 # navigator/widgets/manager/manager/helpers.py:38
 "T~y~pe" = "~G~örnüşi"
-# navigator/widgets/manager/manager/helpers.py:94
+# navigator/widgets/manager/manager/helpers.py:112
 "Erase {n} file" = ["{n} faýly pozmak", "{n} faýly pozmak"]
-# navigator/widgets/manager/manager/helpers.py:96
+# navigator/widgets/manager/manager/helpers.py:114
 "Move {n} file to {target}" = ["{n} faýly {target} ýerine süýşürmek", "{n} faýly {target} ýerine süýşürmek"]
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29, navigator/widgets/shell/calculator_window/commands.py:14
 "Simple" = "Ýönekeý"
-# navigator/widgets/manager/manager/helpers.py:133, navigator/widgets/manager/panel/option_items.py:29
+# navigator/widgets/manager/manager/helpers.py:151, navigator/widgets/manager/panel/option_items.py:29
 "Detailed" = "Doly"
-# navigator/widgets/manager/manager/helpers.py:237
+# navigator/widgets/manager/manager/helpers.py:255
 "Not as root: the command runs as you" = "Root hökmünde däl: buýruk siz hökmünde işleýär"
-# navigator/widgets/manager/manager/helpers.py:274
+# navigator/widgets/manager/manager/helpers.py:292
 "~L~ink" = "~B~aglanyşyk"
-# navigator/widgets/manager/manager/helpers.py:320
+# navigator/widgets/manager/manager/helpers.py:347
 "Needs the desktop's gio or KDE's kioclient command" = "Iş stolunyň gio ýa-da KDE-niň kioclient buýrugy gerek"
-# navigator/widgets/manager/manager/helpers.py:138
+# navigator/widgets/manager/manager/helpers.py:156
 "Hidden files are not shown" = "Gizlin faýllar görkezilmeýär"
-# navigator/widgets/manager/manager/helpers.py:140
+# navigator/widgets/manager/manager/helpers.py:158
 "The directories below are shown the same way" = "Aşakdaky bukjalar şeýle görkezilýär"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~R~emove this folder" = "Bu bukjany ~a~ýyrmak"
-# navigator/widgets/manager/manager/helpers.py:192
+# navigator/widgets/manager/manager/helpers.py:210
 "~A~dd this folder" = "Bu bukjany ~g~oşmak"
-# navigator/widgets/manager/manager/helpers.py:91
+# navigator/widgets/manager/manager/helpers.py:109
 "Copy {name} to {target}" = "{name} faýlyny {target} ýerine göçürmek"
-# navigator/widgets/manager/manager/helpers.py:117
+# navigator/widgets/manager/manager/helpers.py:135
 "Erasing the file" = "Faýl pozulýar"
-# navigator/widgets/manager/manager/helpers.py:118
+# navigator/widgets/manager/manager/helpers.py:136
 "Erasing the directory" = "Bukja pozulýar"
-# navigator/widgets/manager/manager/helpers.py:119
+# navigator/widgets/manager/manager/helpers.py:137
 "Moving to the Trash" = "Sebede süýşürilýär"
-# navigator/widgets/manager/manager/helpers.py:120
+# navigator/widgets/manager/manager/helpers.py:138
 "Changing attributes of" = "Atributlary üýtgedilýär:"
-# navigator/widgets/manager/manager/helpers.py:134
+# navigator/widgets/manager/manager/helpers.py:152
 "View mode: {mode}" = "Görnüş tertibi: {mode}"
-# navigator/widgets/manager/manager/helpers.py:186
+# navigator/widgets/manager/manager/helpers.py:204
 "Mounted now, not a bookmark" = "Häzir birikdirilen, bellik däl"
-# navigator/widgets/manager/manager/helpers.py:188
+# navigator/widgets/manager/manager/helpers.py:206
 "Not there now" = "Häzir ýok"
-# navigator/widgets/manager/manager/helpers.py:290
+# navigator/widgets/manager/manager/helpers.py:308
 "Not connected" = "Birikdirilmedik"
-# navigator/widgets/manager/manager/helpers.py:88
+# navigator/widgets/manager/manager/helpers.py:106
 "Erase {name}" = "{name} pozmak"
-# navigator/widgets/manager/manager/helpers.py:90
+# navigator/widgets/manager/manager/helpers.py:108
 "Move {name} to {target}" = "{name} faýlyny {target} ýerine süýşürmek"
-# navigator/widgets/manager/manager/helpers.py:131
+# navigator/widgets/manager/manager/helpers.py:149
 "Sorted by {mode}, reversed" = "{mode} boýunça tertiplenen, ters"
-# navigator/widgets/manager/manager/helpers.py:132
+# navigator/widgets/manager/manager/helpers.py:150
 "Sorted by {mode}" = "{mode} boýunça tertiplenen"
-# navigator/widgets/manager/manager/helpers.py:136, navigator/widgets/manager/panel/modes.py:222
+# navigator/widgets/manager/manager/helpers.py:154, navigator/widgets/manager/panel/modes.py:223
 "Only files matching {mask} are shown" = "Diňe {mask} gabat gelýän faýllar görkezilýär"
-# navigator/widgets/manager/manager/helpers.py:325
+# navigator/widgets/manager/manager/helpers.py:352
 "~E~dit links..." = "~B~aglanyşyklary düzetmek..."
-# navigator/widgets/manager/manager/helpers.py:311
+# navigator/widgets/manager/manager/helpers.py:329, navigator/widgets/manager/manager/helpers.py:338
 "Install {extra}" = "{extra} guruň"
-# navigator/widgets/manager/manager/links.py:190
+# navigator/widgets/manager/manager/links.py:201
 "Find hard links" = "Gaty baglanyşyklary gözlemek"
-# navigator/widgets/manager/manager/links.py:321
+# navigator/widgets/manager/manager/links.py:332
 "{n} link was left as it was:" = ["{n} baglanyşyk şol durşuna galdyryldy:", "{n} baglanyşyk şol durşuna galdyryldy:"]
-# navigator/widgets/manager/manager/links.py:203, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
+# navigator/widgets/manager/manager/links.py:214, navigator/widgets/manager/manager/listings.py:287, navigator/widgets/manager/manager/listings.py:351
 "Cancel search?" = "Gözlegi duruzmalymy?"
-# navigator/widgets/manager/manager/links.py:216, navigator/widgets/manager/manager/links.py:222
+# navigator/widgets/manager/manager/links.py:227, navigator/widgets/manager/manager/links.py:233
 "Links: {name}" = "Baglanyşyklar: {name}"
-# navigator/widgets/manager/manager/links.py:221
+# navigator/widgets/manager/manager/links.py:232
 "{found} of {count} names found" = "{count} atdan {found} tapyldy"
-# navigator/widgets/manager/manager/links.py:307
+# navigator/widgets/manager/manager/links.py:318
 "a link on the way would lead elsewhere" = "ýoldaky baglanyşyk başga ýere eltjekdi"
 # navigator/widgets/manager/manager/listings.py:113
 "Panelize" = "Panele çykarmak"
@@ -5055,7 +5085,7 @@ flag = "TM"
 "Only in a file panel, not beside it" = "Diňe faýl panelinde, onuň gapdalynda däl"
 # navigator/widgets/manager/manager/manager.py:484
 "No files are tagged, and the cursor is on none" = "Bellenen faýl ýok, kursor hem hiç bir faýlda däl"
-# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:398
+# navigator/widgets/manager/manager/manager.py:485, navigator/widgets/shell/shell/shell.py:416
 "The command line holds text: the key edits it" = "Buýruk setirinde tekst bar: düwme ony düzedýär"
 # navigator/widgets/manager/manager/manager.py:486
 "This drive cannot be written to" = "Bu diske ýazyp bolmaýar"
@@ -5081,7 +5111,7 @@ flag = "TM"
 "fzf is not installed, or the shell is not bash or zsh" = "fzf gurnalmadyk, ýa-da gabyk bash ýa-da zsh däl"
 # navigator/widgets/manager/manager/manager.py:513, navigator/widgets/manager/manager/manager.py:713, navigator/widgets/manager/manager/manager.py:740
 "The cursor is not on a file" = "Kursor faýlda däl"
-# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:381
+# navigator/widgets/manager/manager/manager.py:515, navigator/widgets/shell/shell/shell.py:399
 "Neither GIO nor KIO is installed" = "GIO hem, KIO hem gurnalmadyk"
 # navigator/widgets/manager/manager/manager.py:516
 "No graphical desktop to open it on" = "Ony açjak grafiki iş stoly ýok"
@@ -5117,7 +5147,7 @@ flag = "TM"
 "The file clipboard is empty" = "Faýl buferi boş"
 # navigator/widgets/manager/manager/manager.py:669
 "File Manager Setup's Del erases is off" = "Faýl dolandyryjysynyň sazlamasynda Del pozýar öçük"
-# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:339
+# navigator/widgets/manager/manager/manager.py:676, navigator/widgets/manager/manager/manager.py:723, navigator/widgets/shell/shell/shell.py:349
 "The cursor is on no file" = "Kursor hiç bir faýlda däl"
 # navigator/widgets/manager/manager/manager.py:688
 "Not inside an archive" = "Arhiwiň içinde däl"
@@ -5139,15 +5169,15 @@ flag = "TM"
 "Remembered directories" = "Ýatda saklanan bukjalar"
 # navigator/widgets/manager/manager/navigation.py:220
 "~C~lose tree" = "Agajy ~ý~apmak"
-# navigator/widgets/manager/manager/navigation.py:354
+# navigator/widgets/manager/manager/navigation.py:362
 "Bookmarks" = "Bellikler"
 # navigator/widgets/manager/manager/navigation.py:131
 "Store this directory\nas bookmark {slot}?" = "Bu bukjany\n{slot}-nji bellik hökmünde saklamalymy?"
-# navigator/widgets/manager/manager/navigation.py:339
+# navigator/widgets/manager/manager/navigation.py:340
 "A place inside an archive cannot be bookmarked" = "Arhiwiň içindäki ýeri bellige goşup bolmaýar"
 # navigator/widgets/manager/manager/navigation.py:178
 "and below" = "we aşagy"
-# navigator/widgets/manager/manager/navigation.py:357
+# navigator/widgets/manager/manager/navigation.py:365
 "Label" = "Ady"
 # navigator/widgets/manager/manager/navigation.py:186
 "Forget" = "Ýatdan çykarmak"
@@ -5157,41 +5187,41 @@ flag = "TM"
 "No directory has settings of its own" = "Hiç bir bukjanyň öz sazlamalary ýok"
 # navigator/widgets/manager/manager/navigation.py:77
 "Directory {place} is not there" = "{place} bukjasy ýok"
-# navigator/widgets/manager/manager/opening.py:448
+# navigator/widgets/manager/manager/opening.py:469
 "~I~nternal editor" = "~I~çki redaktor"
-# navigator/widgets/manager/manager/opening.py:543, navigator/widgets/manager/manager/opening.py:592
+# navigator/widgets/manager/manager/opening.py:564, navigator/widgets/manager/manager/opening.py:613
 "No such directory" = "Beýle bukja ýok"
-# navigator/widgets/manager/manager/opening.py:606
+# navigator/widgets/manager/manager/opening.py:627
 "$EDITOR edits a file on another drive only once it is there" = "$EDITOR başga diskdäki faýly diňe ol şol ýere düşende düzedýär"
-# navigator/widgets/manager/manager/opening.py:450
+# navigator/widgets/manager/manager/opening.py:471
 "Choose editor" = "Redaktor saýlamak"
-# navigator/widgets/manager/manager/opening.py:74
+# navigator/widgets/manager/manager/opening.py:76
 "Reading file attributes" = "Faýlyň atributlary okalýar"
-# navigator/widgets/manager/manager/opening.py:349, navigator/widgets/manager/manager/opening.py:279, navigator/widgets/manager/manager/opening.py:297 ...
+# navigator/widgets/manager/manager/opening.py:370, navigator/widgets/manager/manager/opening.py:300, navigator/widgets/manager/manager/opening.py:318 ...
 "Cannot view file" = "Faýly görüp bolmaýar"
-# navigator/widgets/manager/manager/opening.py:298, navigator/widgets/manager/manager/opening.py:273, navigator/widgets/manager/manager/opening.py:312
+# navigator/widgets/manager/manager/opening.py:319, navigator/widgets/manager/manager/opening.py:294, navigator/widgets/manager/manager/opening.py:333
 "{name}: not a dBase or SQLite file" = "{name}: dBase ýa-da SQLite faýly däl"
 # navigator/widgets/manager/manager/panel_options.py:97
 "Branch: {path}" = "Şaha: {path}"
-# navigator/widgets/manager/manager/renaming.py:248
+# navigator/widgets/manager/manager/renaming.py:269, navigator/widgets/manager/manager/renaming.py:240, navigator/widgets/manager/manager/renaming.py:104
 "Rename" = "Adyny üýtgetmek"
-# navigator/widgets/manager/manager/renaming.py:100
+# navigator/widgets/manager/manager/renaming.py:112
 "a name cannot hold a /" = "atda / bolup bilmez"
 # navigator/widgets/manager/manager/sides.py:274
 "Drag to resize the panels" = "Panelleriň ölçegini üýtgetmek üçin süýräň"
 # navigator/widgets/manager/manager/sides.py:92
 "File Manager {left},{right}" = "Faýl dolandyryjysy {left},{right}"
-# navigator/widgets/manager/manager/undo_trash.py:300
+# navigator/widgets/manager/manager/undo_trash.py:348
 "Do you wish to empty the Trash?\n{n} item will be erased for good." = ["Sebedi boşatmalymy?\n{n} element bütinleý pozular.", "Sebedi boşatmalymy?\n{n} element bütinleý pozular."]
-# navigator/widgets/manager/manager/undo_trash.py:133
+# navigator/widgets/manager/manager/undo_trash.py:161
 "{n} entry changed since the copy, kept:" = ["Göçürmeden bäri {n} ýazgy üýtgedi, saklandy:", "Göçürmeden bäri {n} ýazgy üýtgedi, saklandy:"]
-# navigator/widgets/manager/manager/undo_trash.py:217
+# navigator/widgets/manager/manager/undo_trash.py:250
 "{name} is not empty any more" = "{name} indi boş däl"
-# navigator/widgets/manager/manager/undo_trash.py:219
+# navigator/widgets/manager/manager/undo_trash.py:252
 "Cannot remove directory {name}: {error}" = "{name} bukjasyny aýyryp bolmaýar: {error}"
-# navigator/widgets/manager/manager/undo_trash.py:298, navigator/widgets/manager/manager/undo_trash.py:302, navigator/widgets/shell/commands.py:651
+# navigator/widgets/manager/manager/undo_trash.py:346, navigator/widgets/manager/manager/undo_trash.py:350, navigator/widgets/shell/commands.py:651
 "Empty Trash" = "Sebedi boşatmak"
-# navigator/widgets/manager/manager/undo_trash.py:298
+# navigator/widgets/manager/manager/undo_trash.py:346
 "The Trash is empty" = "Sebet boş"
 # navigator/widgets/manager/panel/drag.py:80
 "{n} selected file" = ["{n} saýlanan faýl", "{n} saýlanan faýl"]
@@ -5201,7 +5231,7 @@ flag = "TM"
 "No files selected" = "Saýlanan faýl ýok"
 # navigator/widgets/manager/panel/info_lines.py:59
 "~{n:,}({packed:,})~ byte" = ["~{n:,}({packed:,})~ baýt", "~{n:,}({packed:,})~ baýt"]
-# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1173
+# navigator/widgets/manager/panel/info_lines.py:197, navigator/widgets/manager/panel/panel.py:1211
 "~{n:,}~ free byte on ~{mount}" = ["~{n:,}~ boş baýt: ~{mount}", "~{n:,}~ boş baýt: ~{mount}"]
 # navigator/widgets/manager/panel/info_lines.py:137
 "~Packed:~ {packed} ~Ratio:~ {ratio}" = "~Gysylan:~ {packed} ~Gatnaşyk:~ {ratio}"
@@ -5211,37 +5241,37 @@ flag = "TM"
 "an unknown place" = "näbelli ýer"
 # navigator/widgets/manager/panel/info_lines.py:157, navigator/widgets/manager/panel/info_lines.py:226
 "From {path}, deleted {when}" = "{path} ýerinden, {when} pozulan"
-# navigator/widgets/manager/panel/modes.py:213
+# navigator/widgets/manager/panel/modes.py:214
 "A read-only file system: nothing here can be changed" = "Diňe okamak üçin faýl ulgamy: bu ýerde hiç zat üýtgedilmeýär"
-# navigator/widgets/manager/panel/modes.py:284
-"The file's name" = "Faýlyň ady"
-# navigator/widgets/manager/panel/modes.py:285
-"The file's size" = "Faýlyň ölçegi"
-# navigator/widgets/manager/panel/modes.py:286
-"The size packed in the archive" = "Arhiwdäki gysylan ölçeg"
-# navigator/widgets/manager/panel/modes.py:287
-"The packed size as a percentage of the original" = "Gysylan ölçeg asylynyň göterimi hökmünde"
 # navigator/widgets/manager/panel/modes.py:288
-"Permissions: the owner's, the group's and others'" = "Rugsatlar: eýesiniňki, toparyňky we beýlekileriňki"
+"The file's name" = "Faýlyň ady"
 # navigator/widgets/manager/panel/modes.py:289
-"How many names the file has: its hard links" = "Faýlyň näçe ady bar: onuň gaty baglanyşyklary"
+"The file's size" = "Faýlyň ölçegi"
 # navigator/widgets/manager/panel/modes.py:290
-"The owner and group" = "Eýesi we topary"
+"The size packed in the archive" = "Arhiwdäki gysylan ölçeg"
 # navigator/widgets/manager/panel/modes.py:291
+"The packed size as a percentage of the original" = "Gysylan ölçeg asylynyň göterimi hökmünde"
+# navigator/widgets/manager/panel/modes.py:292
+"Permissions: the owner's, the group's and others'" = "Rugsatlar: eýesiniňki, toparyňky we beýlekileriňki"
+# navigator/widgets/manager/panel/modes.py:293
+"How many names the file has: its hard links" = "Faýlyň näçe ady bar: onuň gaty baglanyşyklary"
+# navigator/widgets/manager/panel/modes.py:294
+"The owner and group" = "Eýesi we topary"
+# navigator/widgets/manager/panel/modes.py:295
 "When the file was last modified" = "Faýl soňky gezek haçan üýtgedilen"
-# navigator/widgets/manager/panel/modes.py:216
+# navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "Bu bukja öz tertibini, görnüşini we faýl maskasyny saklaýar"
-# navigator/widgets/manager/panel/modes.py:233
+# navigator/widgets/manager/panel/modes.py:234
 "{n} commit ahead of its upstream" = ["Ýokarky şahadan {n} kommit öňde", "Ýokarky şahadan {n} kommit öňde"]
-# navigator/widgets/manager/panel/modes.py:235
+# navigator/widgets/manager/panel/modes.py:236
 "{n} commit behind its upstream" = ["Ýokarky şahadan {n} kommit yzda", "Ýokarky şahadan {n} kommit yzda"]
-# navigator/widgets/manager/panel/modes.py:174
+# navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "Basmak {order} boýunça tertipleýär"
-# navigator/widgets/manager/panel/modes.py:218
+# navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "{path} we aşagy üçin ýatda saklanan sazlamalar bilen görkezildi"
-# navigator/widgets/manager/panel/modes.py:229
+# navigator/widgets/manager/panel/modes.py:230
 "Git work tree, HEAD detached at {commit}" = "Git iş agajy, HEAD {commit} ýerinde aýrylan"
-# navigator/widgets/manager/panel/modes.py:231
+# navigator/widgets/manager/panel/modes.py:232
 "Git work tree, on {branch}" = "Git iş agajy, {branch} şahasynda"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "~B~uferden goýmak"
@@ -5289,21 +5319,21 @@ flag = "TM"
 "View mode: simple, detailed or list" = "Görnüş tertibi: ýönekeý, doly ýa-da sanaw"
 # navigator/widgets/manager/panel/option_items.py:57
 "Sort order" = "Tertipleýiş"
-# navigator/widgets/manager/panel/painting.py:192
+# navigator/widgets/manager/panel/painting.py:215
 "R/O" = "R/O"
-# navigator/widgets/manager/panel/painting.py:466
+# navigator/widgets/manager/panel/painting.py:503
 "Reading directory..." = "Bukja okalýar..."
-# navigator/widgets/manager/panel/painting.py:497, navigator/lib/drives/base.py
+# navigator/widgets/manager/panel/painting.py:537, navigator/lib/drives/base.py
 "Packed" = "Gysylan"
-# navigator/widgets/manager/panel/painting.py:498
+# navigator/widgets/manager/panel/painting.py:538
 "%" = "%"
-# navigator/widgets/manager/panel/panel.py:1154
+# navigator/widgets/manager/panel/panel.py:1192
 "Clipboard: ~{n}~ file to move" = ["Bufer: süýşüriljek ~{n}~ faýl", "Bufer: süýşüriljek ~{n}~ faýl"]
-# navigator/widgets/manager/panel/panel.py:1156
+# navigator/widgets/manager/panel/panel.py:1194
 "Clipboard: ~{n}~ file to copy" = ["Bufer: göçüriljek ~{n}~ faýl", "Bufer: göçüriljek ~{n}~ faýl"]
-# navigator/widgets/manager/panel/panel.py:1164
+# navigator/widgets/manager/panel/panel.py:1202
 "Total: ~{n:,}~ file with {total}" = ["Jemi: ~{n:,}~ faýl, {total}", "Jemi: ~{n:,}~ faýl, {total}"]
-# navigator/widgets/manager/panel/panel.py:1175
+# navigator/widgets/manager/panel/panel.py:1213
 "~{size}~ free on ~{mount}" = "~{size}~ boş: ~{mount}"
 # navigator/widgets/manager/panel/quick_search.py:106
 "Search:" = "Gözleg:"
@@ -5441,6 +5471,38 @@ flag = "TM"
 "Cannot make {path}: {error}" = "{path} döredip bolmaýar: {error}"
 # navigator/widgets/setup/key_bindings_dialog/key_bindings_dialog.py:160
 "{key} is the global key for {command}, which is\nlooked at first. Bind it here anyway?" = "{key} — {command} üçin umumy düwme, ol\nilki seredilýär. Barybir şu ýere baglamalymy?"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:59, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:75
+"No plugins" = "Plagin ýok"
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:76
+"No release of it is for this Navigator, Python or machine." = "Onuň bu Navigator, Python ýa-da maşyn üçin wersiýasy ýok."
+# navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py:52
+"(installed: {version})" = "(gurnalan: {version})"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:34
+"Removed after a restart" = "Täzeden açylanda ýok"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:36
+"Off after a restart" = "Täzeden açylanda öçük"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:38
+"On after a restart" = "Täzeden açylanda açyk"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:46
+"Not for this Navigator" = "Bu Navigator üçin däl"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:169
+"{source} comes from no plugin index, and a plugin runs with your rights. Install it?" = "{source} hiç bir plagin katalogyndan gelmeýär, plagin bolsa siziň hukuklaryňyz bilen işleýär. Gurnalsynmy?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:77
+"Changes take effect when Navigator restarts." = "Üýtgeşmeler Navigator täzeden açylanda güýje girýär."
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:40
+"{version} after a restart" = "Täzeden açylanda {version}"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:183
+"Reading the plugin index" = "Plagin katalogy okalýar"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:162, navigator/widgets/setup/plugins_dialog/plugins_dialog.py:170
+"Install plugin" = "Plagin gurnamak"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:163
+"~W~heel, zip or https:// address" = "~W~heel, zip ýa-da https:// salgy"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:198
+"Installing {name}" = "{name} gurnalýar"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:149
+"Also remove its settings, tables and files?" = "Onuň sazlamalaryny, tablisalaryny we faýllaryny hem aýyrmalymy?"
+# navigator/widgets/setup/plugins_dialog/plugins_dialog.py:145
+"Remove {name}?" = "{name} aýyrmalymy?"
 # navigator/widgets/setup/savers_page/savers_page.py:33
 "The savers that take turns when the screen rests; Remove takes the one at the cursor out" = "Ekran dynç alanda nobatlaşýan goragçylar; Aýyrmak kursordakyny çykarýar"
 # navigator/widgets/setup/savers_page/savers_page.py:34
@@ -5497,7 +5559,7 @@ flag = "TM"
 "Open project" = "Taslamany açmak"
 # navigator/widgets/shell/commands.py:168
 "Open recent project" = "Soňky taslamany açmak"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:477, navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
 "Projects" = "Taslamalar"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Birikdirmek"
@@ -5549,65 +5611,65 @@ flag = "TM"
 "Screen Rest" = "Ekrana dynç bermek"
 # navigator/widgets/shell/commands.py:784
 "System Setup" = "Ulgamy sazlamak"
-# navigator/widgets/shell/commands.py:825
+# navigator/widgets/shell/commands.py:833
 "File Manager Setup" = "Faýl dolandyryjysyny sazlamak"
-# navigator/widgets/shell/commands.py:831
+# navigator/widgets/shell/commands.py:839
 "Information Panel" = "Maglumat paneli"
-# navigator/widgets/shell/commands.py:837
+# navigator/widgets/shell/commands.py:845
 "Column Defaults" = "Sütün deslapkylary"
-# navigator/widgets/shell/commands.py:843
+# navigator/widgets/shell/commands.py:851
 "Highlight Groups" = "Bölmek toparlary"
-# navigator/widgets/shell/commands.py:849
+# navigator/widgets/shell/commands.py:857
 "Quick Run File" = "Çalt işletme faýly"
-# navigator/widgets/shell/commands.py:855
+# navigator/widgets/shell/commands.py:863
 "Extension File" = "Giňeltmeler faýly"
-# navigator/widgets/shell/commands.py:861
-"Highlight File" = "Bölmek faýly"
 # navigator/widgets/shell/commands.py:869
-"Language Servers File" = "Dil serwerleri faýly"
+"Highlight File" = "Bölmek faýly"
 # navigator/widgets/shell/commands.py:877
+"Language Servers File" = "Dil serwerleri faýly"
+# navigator/widgets/shell/commands.py:885
 "Macro File" = "Makro faýly"
-# navigator/widgets/shell/commands.py:883
+# navigator/widgets/shell/commands.py:891
 "Viewers" = "Görüjiler"
-# navigator/widgets/shell/commands.py:889
+# navigator/widgets/shell/commands.py:897
 "Editors" = "Redaktorlar"
-# navigator/widgets/shell/commands.py:907
+# navigator/widgets/shell/commands.py:915
 "Panel Defaults" = "Panel deslapkylary"
-# navigator/widgets/shell/commands.py:917
+# navigator/widgets/shell/commands.py:925
 "SSH" = "SSH"
-# navigator/widgets/shell/commands.py:929
-"Term" = "Term"
 # navigator/widgets/shell/commands.py:937
+"Term" = "Term"
+# navigator/widgets/shell/commands.py:945
 "Docker shell" = "Docker gabygy"
-# navigator/widgets/shell/commands.py:944
-"Podman shell" = "Podman gabygy"
 # navigator/widgets/shell/commands.py:952
+"Podman shell" = "Podman gabygy"
+# navigator/widgets/shell/commands.py:960
 "adb shell" = "adb shell"
-# navigator/widgets/shell/commands.py:961
-"Docker" = "Docker"
-# navigator/widgets/shell/commands.py:968
-"Podman" = "Podman"
-# navigator/widgets/shell/commands.py:977, navigator/lib/drives/base.py
-"Android" = "Android"
 # navigator/widgets/shell/commands.py:987
+"Docker" = "Docker"
+# navigator/widgets/shell/commands.py:994
+"Podman" = "Podman"
+# navigator/widgets/shell/commands.py:1003, navigator/lib/drives/base.py
+"Android" = "Android"
+# navigator/widgets/shell/commands.py:1013
 "rclone" = "rclone"
-# navigator/widgets/shell/commands.py:996
+# navigator/widgets/shell/commands.py:1022
 "Discon" = "Aýyr"
-# navigator/widgets/shell/commands.py:1005
+# navigator/widgets/shell/commands.py:1031
 "Unroot" = "Rootsyz"
-# navigator/widgets/shell/commands.py:1014
+# navigator/widgets/shell/commands.py:1040
 "Root" = "Root"
-# navigator/widgets/shell/commands.py:1029
+# navigator/widgets/shell/commands.py:1055
 "Comms" = "Aragatnaşyk"
-# navigator/widgets/shell/commands.py:1037
+# navigator/widgets/shell/commands.py:1063
 "FTP" = "FTP"
-# navigator/widgets/shell/commands.py:1046
+# navigator/widgets/shell/commands.py:1072
 "S3" = "S3"
-# navigator/widgets/shell/commands.py:1058
+# navigator/widgets/shell/commands.py:1084
 "GVfs" = "GVfs"
-# navigator/widgets/shell/commands.py:1066
+# navigator/widgets/shell/commands.py:1092
 "SMB" = "SMB"
-# navigator/widgets/shell/commands.py:1077
+# navigator/widgets/shell/commands.py:1103
 "Backgr" = "Fon"
 # navigator/widgets/shell/console/console.py:232
 "Root shell: commands run as root until root access is closed" = "Root gabygy: root girişi ýapylýança buýruklar root hökmünde işleýär"
@@ -5695,7 +5757,7 @@ flag = "TM"
 "It closes after {n} idle minute" = ["Ol {n} minut boş durandan soň ýapylýar", "Ol {n} minut boş durandan soň ýapylýar"]
 # navigator/widgets/shell/root_mark.py:60
 "Click, or {menu}, to close it now" = "Ony häzir ýapmak üçin basyň ýa-da {menu}"
-# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:544
+# navigator/widgets/shell/root_mark.py:59, navigator/widgets/shell/shell/links.py:558
 "Close ~r~oot access" = "Root ~g~irişini ýapmak"
 # navigator/widgets/shell/service_list/service_list.py:46
 "Unit" = "Birlik"
@@ -5775,111 +5837,109 @@ flag = "TM"
 "Not a palette:\n{error}" = "Palitra däl:\n{error}"
 # navigator/widgets/shell/shell/console_keys.py:75
 "Use arrows to move area\nUse Shift-Arrows to change area size\n\nAfter selecting press Enter to place\narea image into the clipboard" = "Meýdany süýşürmek üçin peýkamlary ulanyň\nMeýdanyň ölçegini üýtgetmek üçin Shift-peýkamlary\n\nSaýlandan soň meýdanyň keşbini\nbufere goýmak üçin Enter basyň"
-# navigator/widgets/shell/shell/links.py:471, navigator/widgets/shell/shell/links.py:464
+# navigator/widgets/shell/shell/links.py:485, navigator/widgets/shell/shell/links.py:478
 "Disconnect" = "Aýyrmak"
-# navigator/widgets/shell/shell/links.py:545
+# navigator/widgets/shell/shell/links.py:559
 "End root access now; the console goes back to your own shell" = "Root girişini häzir gutarmak; konsol öz gabygyňyza gaýdýar"
-# navigator/widgets/shell/shell/links.py:227, navigator/widgets/shell/shell/links.py:509
-"{protocol} link" = "{protocol} baglanyşygy"
-# navigator/widgets/shell/shell/links.py:462
+# navigator/widgets/shell/shell/links.py:476
 "Close the {protocol} connection to {host}?" = "{host} bilen {protocol} baglanyşygyny ýapmalymy?"
-# navigator/widgets/shell/shell/links.py:504
+# navigator/widgets/shell/shell/links.py:518
 "Remote drive {name} is not accessible: {reason}" = "{name} uzak diskine girip bolmaýar: {reason}"
-# navigator/widgets/shell/shell/links.py:260
+# navigator/widgets/shell/shell/links.py:274
 "The password was not saved in the keyring: {reason}" = "Parol açarlar toplumyna ýazylmady: {reason}"
-# navigator/widgets/shell/shell/links.py:281
+# navigator/widgets/shell/shell/links.py:295
 "Wrong password for rclone's configuration. Try again:" = "rclone konfigurasiýasynyň paroly nädogry. Täzeden synanyşyň:"
-# navigator/widgets/shell/shell/links.py:282
+# navigator/widgets/shell/shell/links.py:296
 "Password for rclone's configuration:" = "rclone konfigurasiýasynyň paroly:"
-# navigator/widgets/shell/shell/links.py:293
+# navigator/widgets/shell/shell/links.py:307
 "Wrong passphrase for {key}. Try again:" = "{key} üçin parol sözlemi nädogry. Täzeden synanyşyň:"
-# navigator/widgets/shell/shell/links.py:294
+# navigator/widgets/shell/shell/links.py:308
 "Passphrase for {key}:" = "{key} üçin parol sözlemi:"
-# navigator/widgets/shell/shell/links.py:276
+# navigator/widgets/shell/shell/links.py:290
 "Wrong secret key for {who}. Try again:" = "{who} üçin gizlin açar nädogry. Täzeden synanyşyň:"
-# navigator/widgets/shell/shell/links.py:277
+# navigator/widgets/shell/shell/links.py:291
 "Secret key for {who}:" = "{who} üçin gizlin açar:"
-# navigator/widgets/shell/shell/links.py:252
+# navigator/widgets/shell/shell/links.py:266
 "Connecting to {host} over {protocol}" = "{host} serwerine {protocol} arkaly birikmek"
-# navigator/widgets/shell/shell/links.py:284
+# navigator/widgets/shell/shell/links.py:298
 "Wrong {protocol} password for {who}. Try again:" = "{who} üçin {protocol} paroly nädogry. Täzeden synanyşyň:"
-# navigator/widgets/shell/shell/links.py:285
+# navigator/widgets/shell/shell/links.py:299
 "{protocol} password for {who}:" = "{who} üçin {protocol} paroly:"
-# navigator/widgets/shell/shell/links.py:577
+# navigator/widgets/shell/shell/links.py:591
 "The console could not be made root's: {reason}" = "Konsoly root-a öwrüp bolmady: {reason}"
 # navigator/widgets/shell/shell/running.py:237
 "Elapsed time: {time}" = "Geçen wagt: {time}"
 # navigator/widgets/shell/shell/running.py:197
 "No file manager is open to panelize into" = "Panele çykarjak faýl dolandyryjysy açyk däl"
-# navigator/widgets/shell/shell/shell.py:309
+# navigator/widgets/shell/shell/shell.py:319
 "Interface Setup hides the command line" = "Interfeýs sazlamasy buýruk setirini gizleýär"
-# navigator/widgets/shell/shell/shell.py:310
+# navigator/widgets/shell/shell/shell.py:320
 "No file panels are open" = "Hiç bir faýl paneli açyk däl"
-# navigator/widgets/shell/shell/shell.py:348
+# navigator/widgets/shell/shell/shell.py:358
 "No connection is open" = "Hiç bir baglanyşyk açyk däl"
-# navigator/widgets/shell/shell/shell.py:363
+# navigator/widgets/shell/shell/shell.py:381
 "No way to root: System Setup's Root access says Never offer, or there is no sudo or pkexec" = "Root-a ýol ýok: Ulgam sazlamasynda Root girişi Hiç haçan teklip etmezlik diýip dur, ýa-da sudo hem, pkexec hem ýok"
-# navigator/widgets/shell/shell/shell.py:413
+# navigator/widgets/shell/shell/shell.py:431
 "A command is still running" = "Buýruk entek işleýär"
-# navigator/widgets/shell/shell/shell.py:308
+# navigator/widgets/shell/shell/shell.py:318
 "Only an editor has views" = "Görnüşler diňe redaktorda bar"
-# navigator/widgets/shell/shell/shell.py:314
+# navigator/widgets/shell/shell/shell.py:324
 "There is no /proc to read processes from" = "Prosesleri okamak üçin /proc ýok"
-# navigator/widgets/shell/shell/shell.py:322
+# navigator/widgets/shell/shell/shell.py:332
 "There is no /proc/stat to read the processors from" = "Prosessorlary okamak üçin /proc/stat ýok"
-# navigator/widgets/shell/shell/shell.py:357
+# navigator/widgets/shell/shell/shell.py:375
 "No root access is open" = "Root girişi açyk däl"
-# navigator/widgets/shell/shell/shell.py:362
+# navigator/widgets/shell/shell/shell.py:380
 "Navigator runs as root already" = "Navigator eýýäm root hökmünde işleýär"
-# navigator/widgets/shell/shell/shell.py:367
+# navigator/widgets/shell/shell/shell.py:385
 "Nothing is running in the background" = "Fonda hiç zat işlemeýär"
-# navigator/widgets/shell/shell/shell.py:387
+# navigator/widgets/shell/shell/shell.py:405
 "Only in a file panel or the console" = "Diňe faýl panelinde ýa-da konsolda"
-# navigator/widgets/shell/shell/shell.py:395
+# navigator/widgets/shell/shell/shell.py:413
 "File Manager Setup's Space toggles is off" = "Faýl dolandyryjysynyň sazlamasynda Space çalyşýar öçük"
-# navigator/widgets/shell/shell/shell.py:408
+# navigator/widgets/shell/shell/shell.py:426
 "The command line is empty" = "Buýruk setiri boş"
-# navigator/widgets/shell/shell/shell.py:412
+# navigator/widgets/shell/shell/shell.py:430
 "File Manager Setup's Use arrows is off" = "Faýl dolandyryjysynyň sazlamasynda Peýkamlary ulanmak öçük"
-# navigator/widgets/shell/shell/shell.py:354
+# navigator/widgets/shell/shell/shell.py:372
 "The {command} command is not installed" = "{command} buýrugy gurnalmadyk"
-# navigator/widgets/shell/shell/shell.py:419
+# navigator/widgets/shell/shell/shell.py:437
 "The shell cannot complete" = "Gabyk dolduryp bilmeýär"
-# navigator/widgets/shell/shell/shell.py:197
+# navigator/widgets/shell/shell/shell.py:199
 "No desktop has been saved" = "Hiç bir iş stoly ýazylmady"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "User menu (global)" = "Ulanyjy menýusy (umumy)"
-# navigator/widgets/shell/shell/user_menu.py:176
+# navigator/widgets/shell/shell/user_menu.py:178
 "Local menu" = "Ýerli menýu"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "User menu (local)" = "Ulanyjy menýusy (ýerli)"
-# navigator/widgets/shell/shell/user_menu.py:178
+# navigator/widgets/shell/shell/user_menu.py:180
 "Global menu" = "Umumy menýu"
 # navigator/widgets/shell/shell/user_menu.py:111
 "Cannot edit {path}: {error}" = "{path} düzedip bolmaýar: {error}"
 # navigator/widgets/shell/shell/user_menu.py:138
 "File {name} not found" = "{name} faýly tapylmady"
-# navigator/widgets/shell/shell/user_menu.py:293
+# navigator/widgets/shell/shell/user_menu.py:295
 "Cannot write the menu's script: {error}" = "Menýunyň skriptini ýazyp bolmaýar: {error}"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File View History" = "Faýllary göriş taryhy"
-# navigator/widgets/shell/shell/utilities.py:422
+# navigator/widgets/shell/shell/utilities.py:450
 "File Edit History" = "Faýllary düzediş taryhy"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track viewing history" = "Göriş taryhyny ýöretmek"
-# navigator/widgets/shell/shell/utilities.py:412
+# navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Düzediş taryhyny ýöretmek"
-# navigator/widgets/shell/shell/utilities.py:474
+# navigator/widgets/shell/shell/utilities.py:502
 "No project has been opened yet" = "Entek hiç bir taslama açylmady"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Faýly görmek"
-# navigator/widgets/shell/shell/utilities.py:520
+# navigator/widgets/shell/shell/utilities.py:548
 "Edit file" = "Faýly düzetmek"
-# navigator/widgets/shell/shell/utilities.py:415
+# navigator/widgets/shell/shell/utilities.py:443
 "Set the interface option\n\"{option}\" ON first" = "Ilki interfeýsiň\n\"{option}\" parametrini açyň"
-# navigator/widgets/shell/shell/utilities.py:282
+# navigator/widgets/shell/shell/utilities.py:308
 "Cannot save the key bindings: {error}" = "Düwme baglamalaryny ýazyp bolmaýar: {error}"
-# navigator/widgets/shell/shell/utilities.py:387
+# navigator/widgets/shell/shell/utilities.py:415
 "Cannot save the settings: {error}" = "Sazlamalary ýazyp bolmaýar: {error}"
 # navigator/widgets/shell/terminal_window/terminal_window.py:30
 "exit status {status}" = "çykyş ýagdaýy {status}"
@@ -6137,21 +6197,21 @@ flag = "TM"
 "{shown} of {lines} lines" = "{lines} setirden {shown}"
 # navigator/widgets/viewer/file_viewer/file_viewer.py:239
 "Lines: {pattern}" = "Setirler: {pattern}"
-# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:430
+# navigator/widgets/viewer/file_viewer/lines.py:166, navigator/widgets/viewer/file_window/file_window.py:438
 "No lines match" = "Hiç bir setir gabat gelmeýär"
-# navigator/widgets/viewer/file_viewer/markup_view.py:73
-"Markdown" = "Markdown"
-# navigator/widgets/viewer/file_viewer/markup_view.py:98
+# navigator/widgets/viewer/file_viewer/markup_view.py:100
 "Not a markup file, or too big to render" = "Bellik faýly däl, ýa-da işlemek üçin örän uly"
-# navigator/widgets/viewer/file_viewer/markup_view.py:66, navigator/widgets/viewer/file_viewer/markup_view.py:228, navigator/lib/drives/base.py
+# navigator/widgets/viewer/file_viewer/markup_view.py:67, navigator/widgets/viewer/file_viewer/markup_view.py:230, navigator/lib/drives/base.py
 "Image" = "Surat"
-# navigator/widgets/viewer/file_viewer/markup_view.py:72
+# navigator/widgets/viewer/file_viewer/markup_view.py:73
 "reST" = "reST"
-# navigator/widgets/viewer/file_viewer/markup_view.py:94
-"This terminal draws no pictures" = "Bu terminal surat çekmeýär"
+# navigator/widgets/viewer/file_viewer/markup_view.py:75
+"Markdown" = "Markdown"
 # navigator/widgets/viewer/file_viewer/markup_view.py:96
+"This terminal draws no pictures" = "Bu terminal surat çekmeýär"
+# navigator/widgets/viewer/file_viewer/markup_view.py:98
 "Too big to show as a picture" = "Surat hökmünde görkezmek üçin örän uly"
-# navigator/widgets/viewer/file_viewer/markup_view.py:227
+# navigator/widgets/viewer/file_viewer/markup_view.py:229
 "{format} {width}×{height}" = "{format} {width}×{height}"
 # navigator/widgets/viewer/file_viewer/painting.py:311, navigator/widgets/viewer/file_viewer/painting.py:300
 "Reading..." = "Okalýar..."
@@ -6161,33 +6221,33 @@ flag = "TM"
 "Byte {hex}, decimal {decimal}, octal {octal}, binary {binary}" = "Baýt {hex}, onluk {decimal}, sekizlik {octal}, ikilik {binary}"
 # navigator/widgets/viewer/file_viewer/painting.py:278
 "Character {char}" = "Nyşan {char}"
-# navigator/widgets/viewer/file_window/file_window.py:598, navigator/widgets/viewer/viewer_host.py:296
+# navigator/widgets/viewer/file_window/file_window.py:606, navigator/widgets/viewer/viewer_host.py:305
 "Only in the text view" = "Diňe tekst görnüşinde"
-# navigator/widgets/viewer/file_window/file_window.py:326
+# navigator/widgets/viewer/file_window/file_window.py:334
 "This file has no size to follow" = "Bu faýlyň eýerer ýaly ölçegi ýok"
-# navigator/widgets/viewer/file_window/file_window.py:328
+# navigator/widgets/viewer/file_window/file_window.py:336
 "Not for a copy fetched from elsewhere" = "Başga ýerden alnan nusga üçin däl"
-# navigator/widgets/viewer/file_window/file_window.py:330
+# navigator/widgets/viewer/file_window/file_window.py:338
 "Not while bytes typed over are not stored" = "Üstünden ýazylan baýtlar ýazylmadyka däl"
-# navigator/widgets/viewer/file_window/file_window.py:332, navigator/widgets/viewer/file_window/file_window.py:622, navigator/widgets/viewer/file_window/file_window.py:617 ...
+# navigator/widgets/viewer/file_window/file_window.py:340, navigator/widgets/viewer/file_window/file_window.py:630, navigator/widgets/viewer/file_window/file_window.py:625 ...
 "Not while the markup is rendered" = "Bellik işlenip durka däl"
-# navigator/widgets/viewer/file_window/file_window.py:600, navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/viewer_host.py:300
+# navigator/widgets/viewer/file_window/file_window.py:608, navigator/widgets/viewer/file_window/file_window.py:628, navigator/widgets/viewer/viewer_host.py:309
 "Not while lines are filtered" = "Setirler süzülip durka däl"
 # navigator/widgets/viewer/file_window/file_window.py:85
 "View - {path}" = "Görmek - {path}"
-# navigator/widgets/viewer/file_window/file_window.py:595
+# navigator/widgets/viewer/file_window/file_window.py:603
 "Nothing has been typed over in hex" = "Hex tertibinde hiç zat ýazylmady"
-# navigator/widgets/viewer/file_window/file_window.py:611
+# navigator/widgets/viewer/file_window/file_window.py:619
 "Not for a file read across a network" = "Tor arkaly okalýan faýl üçin däl"
-# navigator/widgets/viewer/file_window/file_window.py:612, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
+# navigator/widgets/viewer/file_window/file_window.py:620, navigator/widgets/viewer/quick_viewer/quick_viewer.py:163
 "Nothing is open" = "Hiç zat açyk däl"
 # navigator/widgets/viewer/file_window/file_window.py:229
 "Information was modified. Save changes?" = "Maglumat üýtgedildi. Üýtgeşmeleri ýazmalymy?"
-# navigator/widgets/viewer/file_window/file_window.py:267, navigator/widgets/viewer/file_window/file_window.py:279
+# navigator/widgets/viewer/file_window/file_window.py:274, navigator/widgets/viewer/file_window/file_window.py:286
 "Could not write to file {path}: {error}" = "{path} faýlyna ýazyp bolmady: {error}"
-# navigator/widgets/viewer/file_window/file_window.py:508
+# navigator/widgets/viewer/file_window/file_window.py:516
 "Not a tree" = "Agaç däl"
-# navigator/widgets/viewer/file_window/file_window.py:274
+# navigator/widgets/viewer/file_window/file_window.py:281
 "{path} has changed since it was opened. Nothing was written." = "{path} açylandan bäri üýtgedi. Hiç zat ýazylmady."
 # navigator/widgets/viewer/filter_lines_dialog/filter_lines_dialog.py:41
 "Not a regular expression: {error}" = "Regulýar aňlatma däl: {error}"
@@ -6199,7 +6259,7 @@ flag = "TM"
 "Nothing is under the cursor" = "Kursorda hiç zat ýok"
 # navigator/widgets/viewer/struct_window/struct_window.py:56
 "{format} View - {path}" = "{format} görnüşi - {path}"
-# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:306
+# navigator/widgets/viewer/struct_window/struct_window.py:179, navigator/widgets/viewer/viewer_host.py:315
 "Nothing has been searched for yet" = "Entek hiç zat gözlenmedi"
 # navigator/widgets/viewer/struct_window/struct_window.py:210
 "Line {line}, column {column}: {message}" = "{line}-nji setir, {column}-nji sütün: {message}"
@@ -6207,7 +6267,7 @@ flag = "TM"
 "Too many nodes to open at once: open the branches one by one" = "Bir wagtda açmak üçin örän köp düwün: şahalary birlikde açyň"
 # navigator/widgets/viewer/struct_window/struct_window.py:190
 "Too big to show as a tree: more than {size} MiB" = "Agaç hökmünde görkezmek üçin örän uly: {size} MiB-dan köp"
-# navigator/widgets/viewer/viewer_host.py:298
+# navigator/widgets/viewer/viewer_host.py:307
 "Only in the hex and dump views" = "Diňe hex we damp görnüşlerinde"
 # navigator/widgets/viewer/viewer_host.py:122
 "Save the file translated\nfrom {encoding} to UTF-8?" = "Faýly {encoding} kodirowkasyndan\nUTF-8-e öwrüp ýazmalymy?"
