@@ -80,6 +80,21 @@ FAMILIES: dict[str, Family] = {
 }
 
 
+def add_family(scheme: str, owner: str = "") -> Family:
+    """A plugin's protocol's manager (``sessions.register_scheme(manager=True)``):
+    the generic one -- host, login, port, directory -- listing and writing the
+    *scheme*'s saved links, its lines' histories its own.  Taken away by
+    :func:`remove_family`."""
+    if scheme in FAMILIES:
+        raise ValueError(f"there is a link manager for {scheme!r} already")
+    FAMILIES[scheme] = Family(scheme, (scheme,), history=f"plugin_{scheme}")
+    return FAMILIES[scheme]
+
+
+def remove_family(scheme: str) -> None:
+    FAMILIES.pop(scheme, None)
+
+
 def live_targets(family: str) -> list[tuple[str, Entry]]:
     """What *family* can connect to now -- the containers running, the
     devices attached -- each as its row's caption and the lines it fills.

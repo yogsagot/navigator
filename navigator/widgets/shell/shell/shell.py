@@ -33,6 +33,8 @@ from navigator.commands import AsciiTable
 from navigator.lib.system.subshell import CompletionsReady
 from navigator.widgets.manager.commands import HideLeft, HideRight, ToggleMark
 from navigator.widgets.shell.commands import (
+    PluginLink,
+    PluginShell,
     S3Link,
     GvfsLink,
     DockerLink,
@@ -219,6 +221,14 @@ class Shell(Colors, ConsoleMixin, Fuzzy, CommandLineMixin, Completion, Running, 
         from navigator.lib.config.projects import fill_menu
 
         self.menu.file_projects.filler = fill_menu
+        # Utilities > Link and Remote shell: the plugins' protocols, as they open
+        # -- and once now, for the command palette, which opens no menu.
+        from navigator.widgets.shell.shell.links import fill_link_menu, fill_shell_menu
+
+        self.menu.utilities_link.filler = fill_link_menu
+        self.menu.utilities_shell.filler = fill_shell_menu
+        fill_link_menu(self.menu.utilities_link)
+        fill_shell_menu(self.menu.utilities_shell)
         from navigator.lib.drives.sessions import SESSIONS
 
         SESSIONS.add_listener(self._heard_closed)
@@ -346,6 +356,14 @@ class Shell(Colors, ConsoleMixin, Fuzzy, CommandLineMixin, Completion, Running, 
             if any(sessions.is_connection(drive.site.scheme) for drive in mounted()):
                 return ""
             return tr("No connection is open")
+        if isinstance(command, (PluginLink, PluginShell)):
+            # A plugin's protocol: there while its plugin is, and its own reason not.
+            from navigator.lib.drives import sessions
+
+            if self.active_manager is None and isinstance(command, PluginLink):
+                return no_manager
+            # Its plugin gone, ``available`` says the scheme is not supported.
+            return sessions.available(command.scheme) or ""
         if isinstance(command, (Terminal, DockerShell, PodmanShell, AdbShell)):
             from navigator.lib.drives import remote_shell
 

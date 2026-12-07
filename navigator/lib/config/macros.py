@@ -226,6 +226,9 @@ class MacroSection:
 
     masks: list[str]
     macros: list[EditMacro] = field(default_factory=list)
+    #: A plugin's (``associations.add_layer``), read after the user's file:
+    #: its macros give way to the user's of the same name.
+    layer: bool = False
 
     def matches(self, name: str) -> bool:
         name = name.lower()
@@ -349,11 +352,14 @@ def parse(text: str) -> tuple[list[MacroSection], list[str]]:
 
 def macros_for(sections: list[MacroSection], name: str) -> list[EditMacro]:
     """The macros for a file called *name*: every section whose masks match,
-    in the file's order -- ``[*]`` among them."""
+    in the file's order -- ``[*]`` among them.  A plugin's layered macro whose
+    name one of the user's own already has is left out: the user's wins."""
+    matching = [section for section in sections if section.matches(name)]
+    own = {macro.name for section in matching if not section.layer for macro in section.macros if macro.steps}
     found: list[EditMacro] = []
-    for section in sections:
-        if section.matches(name):
-            found.extend(macro for macro in section.macros if macro.steps)
+    for section in matching:
+        found.extend(macro for macro in section.macros
+                     if macro.steps and not (section.layer and macro.name in own))
     return found
 
 
@@ -370,7 +376,16 @@ def read() -> list[MacroSection]:
         text = associations.path_of(associations.MACROS).read_text(encoding="utf-8", errors="replace")
     except OSError:
         text = associations.TEMPLATES[associations.MACROS]
-    return parse(text)[0]
+    sections = parse(text)[0]
+    # The plugins' layers, after the user's own; a layer's problems reported.
+    for source, layer in associations.layer_texts(associations.MACROS):
+        added, problems = parse(layer)
+        if problems:
+            associations._report(ValueError("; ".join(str(problem) for problem in problems)), source)
+        for section in added:
+            section.layer = True
+        sections.extend(added)
+    return sections
 
 
 # -- command names ---------------------------------------------------------------------

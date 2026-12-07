@@ -74,11 +74,12 @@ def values(panel: Any) -> dict[str, Any]:
 
 def assign(panel: Any, kept: dict[str, Any]) -> None:
     """*kept* (:func:`values`' shape) onto *panel*, what it is not refused."""
-    from navigator.widgets.manager.panel.panel import SORT_MODES
+    from navigator.lib.appearance import panel_extras
 
     if kept.get("view_mode") in panel.VIEW_MODES:
         panel.view_mode = kept["view_mode"]
-    if kept.get("sort_mode") in SORT_MODES:
+    # A plugin's order too, while its plugin is away (listed by name meanwhile).
+    if isinstance(kept.get("sort_mode"), str) and panel_extras.known_sort(kept["sort_mode"]):
         panel.sort_mode = kept["sort_mode"]
     panel.sort_reverse = bool(kept.get("sort_reverse")) and panel.sort_mode != "unsorted"
     panel.file_mask = kept.get("file_mask") or panel.file_mask

@@ -21,7 +21,7 @@ from typing import Any
 from navkit.bidi import fit_cells, pad_cells
 from navkit.i18n import tr
 
-from navigator.lib.appearance import filetypes
+from navigator.lib.appearance import filetypes, panel_extras
 from navigator.lib.config import country
 from navigator.lib.system.users import group_name, user_name
 
@@ -49,7 +49,7 @@ class DirEntry:
     """
 
     __slots__ = ("name", "is_dir", "size", "mode", "mtime", "is_link", "link_target", "uid", "gid",
-                 "counted", "directory", "owner", "packed", "trashed", "nlink")
+                 "counted", "directory", "owner", "packed", "trashed", "nlink", "extra")
 
     def __init__(self, name: str, is_dir: bool, size: int, mode: int = 0, mtime: float = 0.0,
                  is_link: bool = False, link_target: str | None = None,
@@ -83,6 +83,10 @@ class DirEntry:
         #: link, as ``mode`` is): the *Links* column's; 0 where the drive
         #: does not say.
         self.nlink = nlink
+        #: What plugins know of it (``panel_extras`` annotators), by their
+        #: own keys: None until one puts something.  Made again with every
+        #: read, as the entry is.
+        self.extra: dict[str, Any] | None = None
 
     @property
     def key(self) -> str:
@@ -331,9 +335,19 @@ def order_entries(
         # The directories are *Group*'s first rank, so they lead as before.
         group = lambda entry: (not entry.is_dir,)
         value = lambda entry: (_group_rank(entry), *first(entry), *by_name(entry))
+    elif sort in panel_extras.SORTS:
+        # A plugin's (``panel_extras.register_sort``): its value, None last,
+        # then the name.  Its group is the name's.
+        added = panel_extras.SORTS[sort]
+        value = lambda entry: (panel_extras.sort_value(added, entry), *by_name(entry))
     else:
+        # By name -- and so a plugin's mode while its plugin is not loaded.
         value = by_name
-    rest.sort(key=value, reverse=reverse)
+    try:
+        rest.sort(key=value, reverse=reverse)
+    except TypeError:
+        # A plugin's values that do not compare with each other: by name.
+        rest.sort(key=by_name, reverse=reverse)
     rest.sort(key=group)
     return up + rest
 
@@ -427,6 +441,10 @@ def restat_found(entries: list[DirEntry], show_hidden: bool, sort: str = "name",
         found.append(fresh)
     if dir_length:
         _count_found(found, job)
+    if panel_extras.ANNOTATORS:
+        # A listing's entries are from many directories: each says its own
+        # (``entry.directory``), so the annotators are given no one place.
+        panel_extras.annotate(None, found)
     return order_entries(found, sort, executables_first=executables_first,
                          archives_first=archives_first, reverse=reverse), None
 

@@ -112,36 +112,53 @@ PROTOCOLS: dict[str, tuple[str, str]] = {
 
 @dataclass(frozen=True)
 class LinkEntry:
-    """A *New ... link* in the Alt+F1 box's *Link* that a plugin added: its
-    caption (with its ``~hotkey~``, translated by the plugin), the scheme it
-    stands for, and ``connect(shell, panel)`` -- an ``async def`` that asks
-    what it needs, connects through ``shell.go_remote(panel, Location(...))`` and
-    answers whether the panel got there."""
+    """A plugin's protocol where Navigator lists its own (:func:`register_scheme`):
+    a *New ... link* in the Alt+F1 box's *Link* and an item in Utilities >
+    *Link*, both called *caption* (with its ``~hotkey~``, translated by the
+    plugin), for *scheme*.
+
+    What choosing it does: ``connect(shell, panel)`` -- an ``async def`` that
+    asks what it needs, connects through ``shell.go_remote(panel,
+    Location(...))`` and answers whether the panel got there -- or, without
+    one, the generic link manager *manager* gave the scheme.  *edit* -- ``async
+    edit(app, entry | None) -> profiles.Entry | None`` -- is the plugin's own
+    box for a saved link (Saved links' *Add* and *Edit*, F2 in the Alt+F1
+    box); without one the generic box is.  *shell* -- ``shell(location) ->
+    argv`` -- makes Utilities > *Remote shell* list it too, the place picked in
+    its link manager."""
 
     scheme: str
     caption: str
-    connect: Callable[..., Any]
+    connect: Callable[..., Any] | None = None
     owner: str = ""
+    edit: Callable[..., Any] | None = None
+    shell: Callable[[Any], list[str]] | None = None
+    manager: bool = False
 
 
-#: The links plugins add to the Alt+F1 box, in the order registered.
+#: The plugins' protocols where Navigator lists its own, in the order registered.
 LINK_ENTRIES: list[LinkEntry] = []
 
 
 def register_scheme(scheme: str, module: str, *, sign: str = "", name: str = "", hint: str = "",
                     as_written: bool = False, caption: str = "",
-                    connect: Callable[..., Any] | None = None, owner: str = "") -> None:
+                    connect: Callable[..., Any] | None = None, owner: str = "",
+                    edit: Callable[..., Any] | None = None, shell: Callable[[Any], list[str]] | None = None,
+                    manager: bool = False) -> None:
     """Make *scheme* a connection: ``scheme://...`` places go to *module*
     (a module name, importable: ``available() -> str | None`` and ``connect(site,
     answers) -> Drive``, as :data:`SCHEMES` says), named *name* in boxes and
     *sign* in a panel's title; *hint* is what to install when ``available()``
     says no.  *as_written*: the host is a name, kept in its case and
-    percent-encoded (``location.AS_WRITTEN``).  With *caption* and *connect*
-    (:class:`LinkEntry`) the Alt+F1 box's *Link* lists a *New ... link* that
-    runs it -- a plugin's own box, since Navigator's are made for its own
-    protocols.  ``ValueError`` for a scheme that is not one, or one that is
-    spoken already (Navigator's, GVfs's, KIO's, the Trash's).  Undone by
-    :func:`unregister_scheme`."""
+    percent-encoded (``location.AS_WRITTEN``).
+
+    With a *caption* it is listed where Navigator's protocols are
+    (:class:`LinkEntry`): it needs its own *connect* or *manager* -- a link
+    manager of Navigator's, generic (host, login, port, directory), whose
+    saved links are the scheme's -- and may give *edit* and, with *manager*,
+    *shell*.  ``ValueError`` for a scheme that is not one, one that is spoken
+    already (Navigator's, GVfs's, KIO's, the Trash's), or a link entry
+    missing what it needs.  Undone by :func:`unregister_scheme`."""
     from navigator.lib.drives import location
     from navigator.lib.system.gio import GVFS_SCHEMES
     from navigator.lib.system.kio import KIO_SCHEMES
@@ -150,18 +167,27 @@ def register_scheme(scheme: str, module: str, *, sign: str = "", name: str = "",
         raise ValueError(f"{scheme!r} is not a URL scheme")
     if scheme in SCHEMES or scheme in GVFS_SCHEMES or scheme in KIO_SCHEMES or scheme in ("trash", "file", "arc"):
         raise ValueError(f"{scheme}:// is spoken already")
-    if bool(caption) != (connect is not None):
-        raise ValueError("a link entry needs both a caption and a connect function")
-    if connect is not None and not asyncio.iscoroutinefunction(connect):
-        raise TypeError(f"connect for {scheme}:// must be `async def`")
+    if caption and connect is None and not manager:
+        raise ValueError("a link entry needs a connect function or a link manager")
+    if not caption and (connect is not None or edit is not None or shell is not None or manager):
+        raise ValueError("a link entry needs a caption")
+    if shell is not None and not manager:
+        raise ValueError("a remote shell needs the link manager to pick the place in")
+    for function, what in ((connect, "connect"), (edit, "edit")):
+        if function is not None and not asyncio.iscoroutinefunction(function):
+            raise TypeError(f"{what} for {scheme}:// must be `async def`")
     SCHEMES[scheme] = module
     PROTOCOLS[scheme] = (sign or scheme.upper(), name or sign or scheme.upper())
     if hint:
         EXTRA_HINT[scheme] = hint
     if as_written:
         location.AS_WRITTEN.add(scheme)
-    if connect is not None:
-        LINK_ENTRIES.append(LinkEntry(scheme, caption, connect, owner))
+    if caption:
+        LINK_ENTRIES.append(LinkEntry(scheme, caption, connect, owner, edit, shell, manager))
+    if manager:
+        from navigator.widgets.drives.link_manager.link_manager import add_family
+
+        add_family(scheme, owner)
 
 
 def unregister_scheme(scheme: str) -> None:
@@ -176,6 +202,10 @@ def unregister_scheme(scheme: str) -> None:
     for table in (SCHEMES, PROTOCOLS, EXTRA_HINT):
         table.pop(scheme, None)
     location.AS_WRITTEN.discard(scheme)
+    if any(entry.scheme == scheme and entry.manager for entry in LINK_ENTRIES):
+        from navigator.widgets.drives.link_manager.link_manager import remove_family
+
+        remove_family(scheme)
     LINK_ENTRIES[:] = [entry for entry in LINK_ENTRIES if entry.scheme != scheme]
 
 

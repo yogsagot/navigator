@@ -178,23 +178,23 @@ A window of your own needs no registration: `app.shell.desktop.open(MyWindow(...
 
 | Method | What it does |
 |---|---|
-| `register_scheme(scheme, module, sign=, name=, hint=, caption=, connect=)` | Makes `scheme://` a connection. `module` has `available() -> str or None` and `connect(site, answers) -> Drive`; subclass `navigator.lib.drives.base.Drive` and declare its `capabilities`. With `caption` and `async connect(shell, panel)`, the Alt+F1 box gets a *New ... link* that runs your own box, which connects through `await shell.go_remote(panel, Location(Site(scheme, user, host), path))` |
+| `register_scheme(scheme, module, sign=, name=, hint=, caption=, connect=, edit=, shell=, manager=)` | Makes `scheme://` a connection. `module` has `available() -> str or None` and `connect(site, answers) -> Drive`; subclass `navigator.lib.drives.base.Drive` and declare its `capabilities`. With a `caption` the protocol is listed where Navigator's are: Utilities > Link, the Alt+F1 box's *Link* and Saved links' *Add*. Choosing it runs `async connect(shell, panel) -> bool`, your own box, which connects through `await shell.go_remote(panel, Location(Site(scheme, user, host), path))`; or, with `manager=True` and no `connect`, Navigator's generic link manager (host, login, port, directory) keeping the scheme's saved links. `async edit(app, entry or None) -> profiles.Entry or None` is your box for a saved link (Saved links' *Add* and *Edit*, F2 in the Alt+F1 box). `shell(location) -> argv`, with `manager=True` to pick the place, adds it to Utilities > Remote shell |
 | `register_archive_reader(kind, sniff(path, head), open(path, job), masks=)` | Enter goes inside files `sniff` recognises. `open` returns a `navigator.lib.drives.members.ListedArchive`, read-only. `masks` mark such names as archives in the panel |
 | `register_viewer(masks, async open(manager, place) -> bool)` | F3 on a matching file is offered to `open` first; returning False passes it on |
 | `register_markup_format(name, masks, render, label=)` | Lets F3's Markup view render a new format: `render(data, width, *, codec, unicode)` returns a `Layout`, laid out on a thread |
-| `add_config_layer(file, text or Path)` | Adds sections to `extensions.ini`, `viewers.ini`, `editors.ini`, `quickrun.ini`, `highlight.ini` or `lsp.ini`, after the user's own, so the user's always win |
-| `register_panel_column(key, heading, width, text(entry))` | Adds a column to the detailed view; it is the first to go when the panel is narrow. `text` must be quick, since it runs on the loop for each row painted |
+| `add_config_layer(file, text or Path)` | Adds sections to `extensions.ini`, `viewers.ini`, `editors.ini`, `quickrun.ini`, `highlight.ini`, `lsp.ini` or `macros.ini`, after the user's own, so the user's always win (a layered macro loses to the user's of the same name) |
+| `register_panel_column(key, heading, width, text(entry), default=, caption=)` | Adds a column to the detailed view; it is the first to go when the panel is narrow. *Columns Setup* lists it as `caption` (else `heading`): shown unless unticked, or with `default=False` hidden until ticked, kept per panel and directory. `text` must be quick, since it runs on the loop for each row painted |
+| `register_panel_sort(name, caption, key(entry), column=)` | An order the panels can be sorted in, listed in Alt+B as `caption`; `key` gives each entry's value, None last, names breaking ties. With `column` (a key `register_panel_column` returned), clicking that column's title sorts by it |
+| `register_panel_annotator(name, annotate(location, entries))` | Runs on the thread that read a directory, before the panel shows it: put your data in `entry.extra` (`entry.extra = entry.extra or {}`, under your own key) for your columns and orders. It holds up the listing, so keep it quick; for slow data keep your own cache and call `request_repaint()` |
+| `request_repaint()` | Paints the panels again, for data your plugin keeps itself and has just changed |
 | `register_panel_decoration(key, mark(panel, entry) -> (char, class), when=)` | Adds a one-cell mark at the end of each name, beside the git letter |
+| `push_undo(entry)` | Puts what your plugin did on File > Undo's history (Ctrl+Z). `entry` is your own frozen dataclass subclassing `navigator.lib.file_ops.undo.PluginEntry`, with `owner` your plugin's name, `description` the question Ctrl+Z asks, `done` what a toast says afterwards (empty for nothing), and `async undo(manager, panel)` returning what could not be taken back as another record, or None. Your records leave the history when the plugin stops |
 
 Syntax highlighting needs no host call: install a Pygments lexer through Pygments' own `pygments.lexers` entry point,
 and name it in a `highlight.ini` layer.
 
 ## Not yet possible
 
-- Sorting by a plugin's panel column, or hiding it in *Columns Setup*.
-- Adding a plugin's protocol to Utilities > Link, the Saved links editor or Remote shell.
-- New fields on a directory entry.
-- Undo for a plugin's own operations.
 - Help pages of a plugin in the contents page.
 
 The design notes are in `.claude/skills/navigator-plugins/SKILL.md`.

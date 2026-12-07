@@ -153,6 +153,8 @@ class Host:
         #: The application, once ``start`` is called; None before.
         self.app: Any = None
         self._closers: list[Callable[[], object]] = []
+        #: Whether this plugin has pushed an undo record (so its closer drops them).
+        self._undoes = False
 
     def on(self, hook: str, fn: Handler, *, phase: str = "after", priority: int = 0) -> Subscription:
         """*fn* subscribed to *hook*'s *phase* (``navkit.hooks``): ``before``
@@ -324,18 +326,30 @@ class Host:
     # -- what a plugin adds to the domains: drives, archives, F3, panels, ini data ----------
 
     def register_scheme(self, scheme: str, module: Any, *, sign: str = "", name: str = "", hint: str = "",
-                        as_written: bool = False, caption: str = "", connect: Callable[..., Any] | None = None) -> None:
+                        as_written: bool = False, caption: str = "", connect: Callable[..., Any] | None = None,
+                        edit: Callable[..., Any] | None = None, shell: Callable[[Any], list[str]] | None = None,
+                        manager: bool = False) -> None:
         """``scheme://`` places are connections made by *module* (its name, or
         the module: ``available() -> str | None`` and ``connect(site, answers) ->
-        Drive``).  With *caption* and *connect* -- ``async def connect(shell,
-        panel) -> bool``, which asks what it needs and goes there through
-        ``shell.go_remote(panel, Location(Site(...), path))`` -- the Alt+F1 box's *Link*
-        has a *New ... link* for it.  The scheme is global (``ValueError`` for
-        one in use); see :func:`navigator.lib.drives.sessions.register_scheme`."""
+        Drive``).  The scheme is global (``ValueError`` for one in use).
+
+        With a *caption* it is listed where Navigator's protocols are: Utilities
+        > *Link* and the Alt+F1 box's *Link* (*New ... link*), and Saved links'
+        *Add*.  Choosing it runs ``async connect(shell, panel) -> bool`` -- which
+        asks what it needs and goes there through ``shell.go_remote(panel,
+        Location(Site(...), path))`` -- or, with *manager* and no *connect*, a
+        link manager of Navigator's for the scheme (host, login, port,
+        directory) whose saved links are its own.  ``async edit(app, entry) ->
+        profiles.Entry | None`` is the plugin's box for a saved link, *entry*
+        None for a new one; without it the generic box edits it.
+        ``shell(location) -> argv`` (with *manager*, which picks the place)
+        lists it under Utilities > *Remote shell* too.  See
+        :func:`navigator.lib.drives.sessions.register_scheme`."""
         from navigator.lib.drives import sessions
 
         sessions.register_scheme(scheme, getattr(module, "__name__", module), sign=sign, name=name, hint=hint,
-                                 as_written=as_written, caption=caption, connect=connect, owner=self.name)
+                                 as_written=as_written, caption=caption, connect=connect, owner=self.name,
+                                 edit=edit, shell=shell, manager=manager)
         self.on_close(lambda: sessions.unregister_scheme(scheme))
 
     def register_archive_reader(self, kind: str, sniff: Callable[[Any, bytes], bool],
@@ -372,9 +386,24 @@ class Host:
         self.on_close(lambda: registry.unregister_markup_format(full))
         return full
 
+    def push_undo(self, entry: Any) -> None:
+        """*entry* -- a ``navigator.lib.file_ops.undo.PluginEntry`` whose
+        ``owner`` is this plugin's name -- on File > Undo's history, newest:
+        Ctrl+Z asks its ``question()`` and awaits its ``undo``.  The plugin's
+        records leave the history when it stops."""
+        from navigator.lib.file_ops.undo import UNDO
+
+        if getattr(entry, "owner", None) != self.name:
+            raise ValueError(f"plugin {self.name}: an undo record's owner is {self.name!r}")
+        UNDO.push(entry)
+        if not self._undoes:
+            self._undoes = True
+            self.on_close(lambda: UNDO.drop_owner(self.name))
+
     def add_config_layer(self, file_name: str, source: Any) -> None:
         """Sections for ``extensions.ini``, ``viewers.ini``, ``editors.ini``,
-        ``quickrun.ini``, ``highlight.ini`` or ``lsp.ini`` -- *source* the text or a
+        ``quickrun.ini``, ``highlight.ini``, ``lsp.ini`` or ``macros.ini`` (the
+        editor's, by name: the user's own of a name win) -- *source* the text or a
         ``Path`` -- read **after** the user's own, so the user's always win.  Call
         it in ``register``: a lexer or server already looked up is not looked up again."""
         from navigator.lib.config import associations
@@ -383,17 +412,63 @@ class Host:
         self.on_close(lambda: associations.remove_layers(self.name))
 
     def register_panel_column(self, key: str, heading: str, width: int, text: Callable[[Any], str], *,
-                              description: str = "") -> str:
-        """A column in every panel's detailed view, shown while the plugin is
-        loaded, dropped first when the panel is narrow, sorting nothing:
-        ``text(entry)`` for a ``DirEntry``, quick, on the loop.  The column's
-        key, :meth:`own` of (*key*)."""
+                              description: str = "", default: bool = True, caption: str = "") -> str:
+        """A column in every panel's detailed view: ``text(entry)`` for a
+        ``DirEntry``, quick, on the loop (what an annotator put in
+        ``entry.extra`` is there to read).  Listed in *Columns Setup* (as
+        *caption*, its ``~hotkey~`` the plugin's, else *heading*), shown unless
+        unticked there -- or, with *default* False, hidden until ticked; the
+        choice is kept per panel and directory as Navigator's columns' are.
+        Dropped first when the panel is narrow.  To sort by it,
+        :meth:`register_panel_sort` with ``column=``.  The column's key,
+        :meth:`own` of (*key*)."""
         from navigator.lib.appearance import panel_extras
 
         full = self.own(key)
-        panel_extras.register_column(full, heading, width, text, description=description, owner=self.name)
+        panel_extras.register_column(full, heading, width, text, description=description, owner=self.name,
+                                     default=default, caption=caption)
         self.on_close(lambda: panel_extras.unregister_column(full))
         return full
+
+    def register_panel_sort(self, name: str, caption: str, key: Callable[[Any], Any], *,
+                            column: str = "") -> str:
+        """An order the panels can be sorted in: ``key(entry)`` -- quick, on the
+        reading thread and the loop -- each entry's value, None last, names
+        breaking ties.  Alt+B lists it as *caption*; with *column* (a key
+        :meth:`register_panel_column` returned), a click on that column's
+        title sorts by it.  A panel sorted by it keeps the order while the
+        plugin is away, listing by name meanwhile.  The mode, :meth:`own` of
+        (*name*)."""
+        from navigator.lib.appearance import panel_extras
+
+        mode = self.own(name)
+        panel_extras.register_sort(mode, caption, key, column=column, owner=self.name)
+        self.on_close(lambda: panel_extras.unregister_sort(mode))
+        return mode
+
+    def register_panel_annotator(self, name: str, annotate: Callable[[Any, list[Any]], None]) -> str:
+        """``annotate(location, entries)``, run on the thread that read a
+        panel's directory -- every drive's, and a *Find:* listing's (then
+        *location* is None and each entry's ``directory`` says where it is)
+        -- before the panel shows it: put what the plugin knows of each entry
+        in ``entry.extra`` (``entry.extra = entry.extra or {}``) under the
+        plugin's own key, for its columns and orders.  It holds up the listing:
+        keep it to what the file system answers quickly; for slow data keep a
+        cache of your own and call :meth:`request_repaint`.  Its key, :meth:`own`
+        of (*name*)."""
+        from navigator.lib.appearance import panel_extras
+
+        full = self.own(name)
+        panel_extras.register_annotator(full, annotate, owner=self.name)
+        self.on_close(lambda: panel_extras.unregister_annotator(full))
+        return full
+
+    def request_repaint(self) -> None:
+        """The panels painted again -- for data the plugin keeps itself and has
+        just updated (from the loop)."""
+        from navigator.lib.appearance import panel_extras
+
+        panel_extras.request_repaint()
 
     def register_panel_decoration(self, key: str, mark: Callable[[Any, Any], tuple[str, str] | None], *,
                                   when: Callable[[Any], bool] | None = None) -> str:

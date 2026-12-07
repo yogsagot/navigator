@@ -100,6 +100,16 @@ def _read_location(location: Location, show_hidden: bool, sort: str, *, free: bo
         entries, error, free_space = drive_of(location).scan(location, show_hidden, sort, free=free, **options)
     except OSError as error:
         return [], error.strerror or str(error), None, False
+    if error is None and entries:
+        # The plugins' annotators, here on the reading thread for every drive,
+        # then a plugin's order again: a drive sorts inside its own scan --
+        # the root helper in another process -- before the annotators ran.
+        if panel_extras.ANNOTATORS:
+            panel_extras.annotate(location, entries)
+        if sort in panel_extras.SORTS:
+            entries = order_entries(entries, sort, executables_first=options.get("executables_first", False),
+                                    archives_first=options.get("archives_first", False),
+                                    reverse=options.get("reverse", False))
     return entries, error, free_space, error is None and _is_read_only(location)
 
 
@@ -1046,7 +1056,8 @@ class Panel(Places, Tagging, Modes, QuickSearching, Mouse, InfoLines, Painting, 
         # The plugins' columns, after Navigator's and the first to go.
         _ = panel_extras.REVISION.n  # read for the dependency
         added = panel_extras.COLUMNS
-        shown += list(added)
+        # Each as *Columns Setup* has it: ticked, or shown by default and not unticked.
+        shown += [key for key, column in added.items() if panel_extras.column_shown(column, wanted)]
         widths = {key: width for key, (_, width, _) in self.DETAIL_COLUMNS.items()}
         widths.update({key: column.width for key, column in added.items()})
         widths["owner"] = self._owner_width()

@@ -24,10 +24,8 @@ import shutil
 from navigator.lib.drives.location import Location, Site
 from navigator.lib.system.which import which as _which
 
-#: The schemes a shell can be opened on: SSH's, the containers', a device's.
-SCHEMES = frozenset({"sftp", "docker", "podman", "adb"})
-
-#: The command each scheme's shell is run by.
+#: The command each scheme's shell is run by -- SSH's, the containers', a
+#: device's; a plugin's protocol gives its own (``LinkEntry.shell``).
 PROGRAMS = {"sftp": "ssh", "docker": "docker", "podman": "podman", "adb": "adb"}
 
 
@@ -80,6 +78,11 @@ def title(site: Site) -> str:
         from navigator.lib.drives.adb import serial_of
 
         return f"adb shell {serial_of(site)}".rstrip()
+    if site.scheme != "sftp":
+        # A plugin's protocol: its sign, as a panel's title shows it.
+        from navigator.lib.drives.sessions import protocol_sign
+
+        return f"{protocol_sign(site.scheme).lower()} {login(site)}"
     return f"ssh {login(site)}"
 
 
@@ -120,6 +123,10 @@ def command(location: Location, options: str = "", forwards: list = ()) -> str:
     site = location.site
     if site.scheme in ("docker", "podman", "adb"):
         return _exec_command(location)
+    plugin = _plugin_shell(site.scheme)
+    if plugin is not None:
+        # A plugin's protocol: the words its ``LinkEntry.shell`` gives.
+        return shlex.join(plugin(location))
     remote = 'exec "${SHELL:-/bin/sh}" -l'
     if str(location.path) not in ("", "."):
         remote = f"cd {shlex.quote(str(location.path))} 2>/dev/null; {remote}"
@@ -130,6 +137,14 @@ def command(location: Location, options: str = "", forwards: list = ()) -> str:
         words += ["-l", site.user]
     words += ["--", site.host, remote]
     return shlex.join(words)
+
+
+def _plugin_shell(scheme: str):
+    """The shell a plugin's protocol gives (``LinkEntry.shell``), or None."""
+    from navigator.lib.drives import sessions
+
+    added = sessions.link_entry(scheme)
+    return added.shell if added is not None else None
 
 
 #: What puts a public key on a server: OpenSSH's own script.

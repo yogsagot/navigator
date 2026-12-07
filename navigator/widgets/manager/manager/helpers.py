@@ -62,15 +62,33 @@ def _radio_captions() -> tuple[str, ...]:
 
 def sort_orders() -> list[tuple[str, bool]]:
     """Alt+B's entries as ``(mode, reverse)``: each of :data:`SORT_MODES` in
-    its own direction and then reversed, *Unsorted* once (it has none)."""
-    return [(mode, reverse) for mode in SORT_MODES
-            for reverse in ((False,) if mode == "unsorted" else (False, True))]
+    its own direction and then reversed, *Unsorted* once (it has none) --
+    then the plugins' orders (``panel_extras.SORTS``), each both ways."""
+    from navigator.lib.appearance import panel_extras
+
+    return [*((mode, reverse) for mode in SORT_MODES
+              for reverse in ((False,) if mode == "unsorted" else (False, True))),
+            *((mode, reverse) for mode in panel_extras.SORTS for reverse in (False, True))]
+
+
+def all_sort_captions() -> dict[str, str]:
+    """Every order's caption by mode, Navigator's (:func:`sort_captions`) and
+    the plugins' -- these in their own words."""
+    from navigator.lib.appearance import panel_extras
+
+    return {**dict(zip(SORT_MODES, sort_captions())),
+            **{mode: sort.caption for mode, sort in panel_extras.SORTS.items()}}
+
+
+def sort_caption(mode: str) -> str:
+    """*mode*'s caption; a plugin's not loaded now is its mode as stored."""
+    return all_sort_captions().get(mode, mode)
 
 
 def sort_order_captions() -> list[str]:
     """:func:`sort_captions` for :func:`sort_orders`: a reversed entry's caption
     without its hot key, so the letter chooses the mode's own direction."""
-    captions = dict(zip(SORT_MODES, sort_captions()))
+    captions = all_sort_captions()
     return [captions[mode].replace("~", "") if reverse else captions[mode]
             for mode, reverse in sort_orders()]
 

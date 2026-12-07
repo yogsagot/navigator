@@ -953,6 +953,24 @@ class AdbShell(Command):
     scheme = "adb"
 
 
+@dataclass(frozen=True, slots=True)
+class PluginLink(Command):
+    """Utilities > *Link* > a plugin's protocol (``sessions.register_scheme``
+    with a caption): its connect box, or its link manager.  Listed by a
+    filler as the menu opens (``fill_link_menu``), not in the markup."""
+
+    scheme: str = ""
+
+
+@dataclass(frozen=True, slots=True)
+class PluginShell(Command):
+    """Utilities > *Remote shell* > a plugin's protocol that gives a shell
+    (``LinkEntry.shell``): the place picked in its link manager, the
+    plugin's command run there in a command window."""
+
+    scheme: str = ""
+
+
 class DockerLink(Command):
     """Utilities > *Link* > *Docker container*: a running container's files,
     through ``docker exec`` (:mod:`navigator.lib.drives.docker`), and the

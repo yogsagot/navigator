@@ -113,6 +113,15 @@ class LinksDialog(Dialog):
             (tr("New S~M~B link (Windows share)..."), "smb"), (tr("New S~3~ link (Amazon S3)..."), "s3"),
             (tr("New ~D~ocker container link..."), "docker"), (tr("New ~P~odman container link..."), "podman"),
             (tr("New ~A~ndroid device link (adb)..."), "adb"))}
+        # The plugins' protocols (``sessions.register_scheme``), before GVfs/KIO's, which stays last.
+        from navigator.lib.drives import sessions
+
+        for added in sessions.LINK_ENTRIES:
+            item = menu.add_item(added.caption)
+            why = sessions.available(added.scheme)
+            if why is not None:
+                item.disabled, item.tooltip = True, why
+            schemes[id(item)] = added.scheme
         # Whatever the desktop's GVfs or KIO reaches: its URI first, then the box to name it.
         desktop_item = menu.add_item(tr("New ~G~Vfs/KIO link (MTP, WebDAV...)..."))
         if desktop.program() is None:
@@ -145,6 +154,9 @@ class LinksDialog(Dialog):
     async def _ask(self, entry: Entry | None, scheme: str) -> Entry | None:
         from navigator.widgets.drives.connect_dialog import ConnectDialog, ConnectRequest
 
+        plugin = await ask_plugin_profile(self.application, entry, scheme)
+        if plugin is not NO_PLUGIN_BOX:
+            return plugin
         request = None
         if entry is not None:
             request = ConnectRequest(entry.scheme, entry.host, entry.user, entry.port, entry.path, entry.name, True)
@@ -178,3 +190,26 @@ class LinksDialog(Dialog):
         entries[index], entries[index + by] = entries[index + by], entries[index]
         self.entries = entries
         self._refresh(index + by)
+
+
+#: What :func:`ask_plugin_profile` answers for a scheme whose plugin gave no box.
+NO_PLUGIN_BOX: Any = object()
+
+
+async def ask_plugin_profile(app: Any, entry: Entry | None, scheme: str) -> Any:
+    """A saved link of a plugin's protocol in the plugin's own box
+    (``LinkEntry.edit``): its answer, a ``profiles.Entry`` or None for Cancel
+    -- or :data:`NO_PLUGIN_BOX` when the scheme has none, for the caller's
+    own.  What the box raises is reported, and counts as Cancel."""
+    from navigator.lib.drives import sessions
+
+    added = sessions.link_entry(scheme)
+    if added is None or added.edit is None:
+        return NO_PLUGIN_BOX
+    try:
+        return await added.edit(app, entry)
+    except Exception as error:
+        from navkit.hooks import HOOKS
+
+        HOOKS.report(error, f"plugin {added.owner or 'unnamed'}: editing a {scheme} link")
+        return None

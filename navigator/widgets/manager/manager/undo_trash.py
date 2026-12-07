@@ -66,6 +66,8 @@ class UndoTrash(_Base):
                 left = await self._undo_trash(panel, entry)
             elif isinstance(entry, undo_history.MadeDirectory):
                 left = await self._undo_mkdir(panel, entry)
+            elif callable(getattr(entry, "undo", None)):
+                left = await self._undo_plugin(panel, entry)
         finally:
             landing = self._undo_landing
             for side in (self.left, self.right):
@@ -77,8 +79,32 @@ class UndoTrash(_Base):
             UNDO.push(left)
             return
         toast = getattr(getattr(app, "root", None), "toast", None)
-        if toast is not None and app.is_running:
-            toast(entry.undone(), title=tr("Undo"))
+        done = entry.undone()
+        if toast is not None and app.is_running and done:
+            toast(done, title=tr("Undo"))
+
+    @property
+    def undo_landing(self) -> Any:
+        """Where what an Undo put back now is, a ``Location``: the panel
+        showing its directory lands on it.  A plugin's record (``PluginEntry``)
+        sets it from its ``undo``."""
+        return self._undo_landing
+
+    @undo_landing.setter
+    def undo_landing(self, location: Any) -> None:
+        self._undo_landing = location
+
+    async def _undo_plugin(self, panel: Panel, entry: Any) -> Any:
+        """A plugin's record taken back by its own ``undo``.  What it raises is
+        reported and the record dropped -- pushed back, a broken one would
+        stand in front of every earlier operation for good."""
+        try:
+            return await entry.undo(self, panel)
+        except Exception as error:
+            from navkit.hooks import HOOKS
+
+            HOOKS.report(error, f"plugin {getattr(entry, 'owner', '') or 'unnamed'}: undo")
+            return None
 
     async def _undo_renames(self, panel: Panel, entry: Any) -> Any:
         """The names put back (:meth:`_run_renames`); what was not, as an entry."""

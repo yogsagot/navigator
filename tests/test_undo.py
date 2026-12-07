@@ -399,3 +399,84 @@ def test_ctrl_z_erases_a_copy_on_another_drive_for_good(place, tmp_path):
         unmount(drive.site)
     assert not (tmp_path / "data" / "Trash" / "files").exists()
     assert (place / "a.txt").exists()
+
+
+# -- a plugin's records (undo.PluginEntry, Host.push_undo) -----------------------------------------
+
+
+from dataclasses import dataclass as _dataclass  # noqa: E402
+
+from navigator.lib.file_ops.undo import PluginEntry  # noqa: E402
+
+
+@_dataclass(frozen=True)
+class Tagged(PluginEntry):
+    """A plugin's record: a file it wrote, taken back by removing it --
+    except a name it is told to keep, which is pushed back."""
+
+    path: Path = Path("/nonexistent")
+    keep: bool = False
+
+    async def undo(self, manager, panel):
+        if self.keep:
+            return Tagged(self.owner, self.description, self.done, self.path, keep=False)
+        self.path.unlink()
+        manager.undo_landing = Location.of(self.path.parent / "b.txt")
+        return None
+
+
+def test_a_plugins_record_is_asked_about_undone_and_said(place):
+    made = place / "made.txt"
+    made.write_text("x")
+    UNDO.push(Tagged("p", "Remove made.txt?", "Removed", made))
+    seen, toasts = {}, []
+
+    def watch(a):
+        a.shell.toast = lambda text, title="", **kw: toasts.append((title, text))
+
+    run_app(navigator(place), [listed("made.txt"), watch, KeyEvent("z", ctrl=True), Until(asked),
+                               lambda a: seen.update(question=a.modal.prompt), KeyEvent("enter"),
+                               Until(lambda a: not made.exists()), Until(lambda a: toasts),
+                               Until(lambda a: a.manager.left.selected.name == "b.txt")])
+    assert seen["question"] == "Remove made.txt?"
+    assert toasts == [("Undo", "Removed")] and not UNDO
+
+
+def test_what_a_plugins_record_could_not_undo_is_pushed_back(place):
+    UNDO.push(Tagged("p", "Undo it?", path=place / "a.txt", keep=True))
+    run_app(navigator(place), [listed("a.txt"), *ctrl_z(), Until(lambda a: UNDO.peek() is not None
+                                                                 and not UNDO.peek().keep)])
+    assert (place / "a.txt").exists() and len(UNDO) == 1
+
+
+def test_a_record_that_raises_is_reported_and_dropped(place, monkeypatch):
+    from navigator.lib.system import errorlog
+
+    reported = []
+    monkeypatch.setattr(errorlog, "append", lambda error, context="": reported.append(context))
+    UNDO.push(Tagged("broken", "Undo it?", path=place / "missing.txt"))
+    run_app(navigator(place), [listed("a.txt"), *ctrl_z(), Until(lambda a: reported)])
+    assert not UNDO and any("plugin broken: undo" in context for context in reported)
+
+
+def test_a_plugins_records_go_when_it_stops(tmp_path):
+    import asyncio
+
+    from navigator.lib.plugins import Plugins
+
+    folder = tmp_path / "plugins"
+    folder.mkdir()
+    (folder / "rec.py").write_text(
+        "from navigator.lib.file_ops.undo import PluginEntry\n"
+        "def register(host):\n"
+        "    host.push_undo(PluginEntry('rec', 'Undo the plugin?'))\n"
+        "    try:\n"
+        "        host.push_undo(PluginEntry('someone-else', 'x'))\n"
+        "    except ValueError:\n"
+        "        host.refused_foreign = True\n")
+    UNDO.push(Renamed(((Location.of(tmp_path), "a", "b"),)))
+    found = Plugins.discover(folder=folder, entry_points=[])
+    found.register(folder)
+    assert found.get("rec").host.refused_foreign and len(UNDO) == 2
+    asyncio.run(found.stop(object()))
+    assert len(UNDO) == 1 and isinstance(UNDO.peek(), Renamed)

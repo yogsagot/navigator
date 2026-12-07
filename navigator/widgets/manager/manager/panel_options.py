@@ -67,7 +67,7 @@ class PanelOptions(_Base):
         A choice is the panel's own, as ``ShowFlags`` was.
         """
         from navigator.widgets.manager.columns_dialog import ColumnsDialog
-        from navigator.widgets.manager.columns_dialog.columns_dialog import ALL_COLUMNS
+        from navigator.widgets.manager.columns_dialog.columns_dialog import full_columns
 
         answer = await ColumnsDialog(panel.shown_columns, panel.found is not None,
                                      archive=panel.location.outer is not None).execute(self.application)
@@ -77,7 +77,7 @@ class PanelOptions(_Base):
             panel.view_mode = "list"
             return
         if answer[0] == "full":
-            panel.shown_columns = ALL_COLUMNS
+            panel.shown_columns = full_columns()
             panel.view_mode = "detailed"
             return
         columns = answer[1]

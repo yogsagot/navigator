@@ -37,25 +37,28 @@ _RENDER = Background("nav-edit-preview", workers=1)
 #: Seconds after the last change before the text is rendered again.
 SETTLE = 0.15
 
-#: The formats a preview renders.
-FORMATS = ("markdown", "html")
+#: Navigator's formats a preview renders: text laid out from the text alone.
+#: Not ``pdf`` nor ``image``, which want the file's bytes as written or the
+#: terminal's graphics.  A plugin's (``navigator.lib.viewer.registry``) too.
+FORMATS = ("markdown", "html", "rst")
 
 
 def preview_format(path: Any) -> str:
-    """``markdown`` or ``html`` for a file the preview renders, else ""."""
+    """The format the preview renders a file in -- one of :data:`FORMATS` or a
+    plugin's Markup format -- else ""."""
+    from navigator.lib.viewer import registry
     from navigator.widgets.viewer.file_viewer.markup_view import MarkupView
 
     found = MarkupView.format_by_name(path)
-    return found if found in FORMATS else ""
+    return found if found in FORMATS or found in registry.MARKUP_FORMATS else ""
 
 
 def _render(format: str, data: bytes, width: int, unicode: bool) -> Any:
-    """On a thread: *data* laid out *width* columns wide."""
-    if format == "html":
-        from navigator.lib.viewer import html as renderer
-    else:
-        from navigator.lib.viewer import markdown as renderer  # type: ignore[no-redef]
-    return renderer.render(data, width, codec="utf-8", unicode=unicode)
+    """On a thread: *data* laid out *width* columns wide, by F3's Markup view's
+    own renderer for *format* (``file_viewer.helpers._renderer``)."""
+    from navigator.widgets.viewer.file_viewer.helpers import _renderer
+
+    return _renderer(format)(data, width, codec="utf-8", unicode=unicode)
 
 
 class PreviewView(Widget):

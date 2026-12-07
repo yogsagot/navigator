@@ -386,13 +386,13 @@ def _remote(kept: dict[str, Any]) -> Any:
 
 
 def _seed_panel(panel: Any, kept: dict[str, Any]) -> None:
-    from navigator.widgets.manager.panel.panel import SORT_MODES
+    from navigator.lib.appearance import panel_extras
 
     # Onto the panel's own settings, and the directory's record over them again.
     panel.drop_directory_settings()
     if kept.get("view_mode") in ("simple", "detailed", "list"):
         panel.view_mode = kept["view_mode"]
-    if kept.get("sort_mode") in SORT_MODES:
+    if isinstance(kept.get("sort_mode"), str) and panel_extras.known_sort(kept["sort_mode"]):
         panel.sort_mode = kept["sort_mode"]
     panel.sort_reverse = bool(kept.get("sort_reverse", panel.sort_reverse)) and panel.sort_mode != "unsorted"
     panel.show_hidden = bool(kept.get("show_hidden", panel.show_hidden))

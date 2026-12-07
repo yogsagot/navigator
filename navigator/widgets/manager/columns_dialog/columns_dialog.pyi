@@ -14,6 +14,7 @@ from navml.widgets.dialog.label import Label
 
 from typing import Any
 from navkit.i18n import tr
+from navigator.lib.appearance import panel_extras
 
 
 class ColumnsDialog(Dialog, _Component):
@@ -26,5 +27,7 @@ class ColumnsDialog(Dialog, _Component):
     def __init__(self, columns: frozenset[str] = ..., listing: bool = ..., archive: bool = ..., **kwargs: Any) -> None: ...
     async def on_abandon_click(self, event: _Event) -> bool: ...
     def accept(self) -> tuple[str, frozenset[str]]: ...
+    _plugin_columns: _Any
     _kept: _Any
+    _own: _Any
     keys_shown: _Any

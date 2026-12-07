@@ -17,6 +17,8 @@ from navml.widgets.dialog.dialog import Dialog
 
 from navigator.lib.drives import DriveGone, Location, Site, drive_of
 from navigator.widgets.shell.commands import (
+    PluginLink,
+    PluginShell,
     EditLinks,
     S3Link,
     GvfsLink,
@@ -69,6 +71,13 @@ class Links(_Base):
     async def on_rclone_link(self, event: RcloneLink) -> bool:
         return self._link_command("rclone")
 
+    async def on_plugin_link(self, event: PluginLink) -> bool:
+        return self._link_command(event.scheme)
+
+    async def on_plugin_shell(self, event: PluginShell) -> bool:
+        self.spawn(self.open_remote_shell(event.scheme))
+        return True
+
     def _link_command(self, scheme: str) -> bool:
         manager = self.active_manager
         if manager is not None:
@@ -88,8 +97,9 @@ class Links(_Base):
         if scheme == "gvfs":
             return await self.gvfs_link(panel)
         added = sessions.link_entry(scheme)
-        if added is not None and request is None:
+        if added is not None and added.connect is not None and request is None:
             # A plugin's protocol: its own box, which connects through go_remote.
+            # Without one, its link manager, as Navigator's own protocols have.
             return bool(await added.connect(self, panel))
         if request is None:
             # Every protocol's menu item, and the Link box's *New ... link*:
@@ -608,3 +618,40 @@ class Links(_Base):
         idle = SETTINGS.remote.idle_disconnect * 60
         if idle > 0:
             await asyncio.to_thread(SESSIONS.reap, self.connections_in_use(), idle)
+
+
+#: What ``fill_link_menu`` added to each menu last, to take it out again.
+_FILLED: dict[int, list[Any]] = {}
+
+
+def fill_plugin_menu(menu: Any, shells: bool) -> None:
+    """Utilities > *Link* (or, *shells*, *Remote shell*) as it opens: the
+    plugins' protocols (``sessions.LINK_ENTRIES``; for *Remote shell* those
+    giving a shell) after Navigator's own, under a line, each greyed with why
+    where it cannot be had.  Nothing -- not even the line -- while no plugin
+    has one; what it added before is taken out first, as File > Projects'
+    filler does."""
+    from navigator.lib.drives import sessions
+
+    for entry in _FILLED.pop(id(menu), []):
+        if entry.parent is menu:
+            menu.remove_entry(entry)
+    entries = [each for each in sessions.LINK_ENTRIES if not shells or each.shell is not None]
+    if not entries:
+        return
+    added = [menu.add_line()]
+    for each in entries:
+        item = menu.add_item(each.caption, PluginShell(each.scheme) if shells else PluginLink(each.scheme))
+        why = sessions.available(each.scheme)
+        if why is not None:
+            item.tooltip = why
+        added.append(item)
+    _FILLED[id(menu)] = added
+
+
+def fill_link_menu(menu: Any) -> None:
+    fill_plugin_menu(menu, shells=False)
+
+
+def fill_shell_menu(menu: Any) -> None:
+    fill_plugin_menu(menu, shells=True)

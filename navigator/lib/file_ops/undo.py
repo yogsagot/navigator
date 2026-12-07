@@ -180,7 +180,37 @@ class MadeDirectory:
         return tr("Directory removed")
 
 
-Entry = Renamed | Copied | Moved | Trashed | MadeDirectory
+@dataclass(frozen=True)
+class PluginEntry:
+    """What a plugin did and can take back (``Host.push_undo``): File > Undo
+    asks :meth:`question`, then awaits :meth:`undo`.
+
+    A plugin subclasses it (a frozen dataclass of its own fields) and writes
+    :meth:`undo`; *description* is the question, in the user's language -- the
+    plugin's to translate.  *done* is said in a toast once all of it was taken
+    back; empty, nothing is.  Its records go when the plugin does
+    (:meth:`History.drop_owner`): their code is gone with it.
+    """
+
+    owner: str
+    description: str
+    done: str = ""
+
+    def question(self) -> str:
+        return self.description
+
+    def undone(self) -> str:
+        return self.done
+
+    async def undo(self, manager: Any, panel: Any) -> "PluginEntry | None":
+        """Take it back -- on the loop, starting dialogs and threads as any
+        handler does.  What could not be, as a record to push back for
+        another Ctrl+Z, or None.  ``manager.undo_landing`` (a ``Location``)
+        puts the panels' cursor on it."""
+        raise NotImplementedError
+
+
+Entry = Renamed | Copied | Moved | Trashed | MadeDirectory | PluginEntry
 
 
 class History:
@@ -203,6 +233,13 @@ class History:
     def clear(self) -> None:
         self._entries.clear()
 
+    def drop_owner(self, owner: str) -> int:
+        """Every record *owner* (a plugin) pushed, gone; how many."""
+        kept = [entry for entry in self._entries if getattr(entry, "owner", None) != owner]
+        gone = len(self._entries) - len(kept)
+        self._entries = kept
+        return gone
+
     def __len__(self) -> int:
         return len(self._entries)
 
@@ -214,4 +251,5 @@ class History:
 UNDO = History()
 
 
-__all__ = ["LIMIT", "UNDO", "Copied", "Entry", "History", "MadeDirectory", "Moved", "Renamed", "Trashed"]
+__all__ = ["LIMIT", "UNDO", "Copied", "Entry", "History", "MadeDirectory", "Moved", "PluginEntry", "Renamed",
+           "Trashed"]

@@ -187,3 +187,28 @@ def test_the_bottom_frame_toggles_the_split_for_markup_alone(place):
                   lambda a: seen.update(plain=item_of(a))])
     assert seen["label"] and seen["on"] is True
     assert seen["plain"] is None
+
+
+def test_a_plugins_markup_format_is_rendered_in_the_preview_and_rst_too(place):
+    from navigator.lib.viewer import registry
+    from navigator.lib.viewer.markdown import render as markdown
+
+    def render(data, width, *, codec="utf-8", unicode=True):
+        return markdown(b"# " + data.upper(), width, codec=codec, unicode=unicode)
+
+    registry.register_markup_format("plugin_p_shout", "*.shout", render, label="Shout", owner="p")
+    (place / "notes.shout").write_text("quiet words\n")
+    (place / "notes.rst").write_text("Title\n=====\n\nBody.\n")
+    app = navigator(place)
+    seen = {}
+
+    def on(app):
+        window(app).switch_preview()
+
+    run_app(app, [editing(place / "notes.shout"), IDLE, on, RENDERED,
+                  lambda a: seen.update(shout=rendered_text(a)[0])])
+    assert seen["shout"] == "QUIET WORDS"
+    from navigator.widgets.editor.preview_view import preview_format
+
+    assert preview_format(place / "notes.rst") == "rst"
+    assert preview_format(place / "notes.txt") == ""

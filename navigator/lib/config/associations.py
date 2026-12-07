@@ -112,7 +112,8 @@ LAYERABLE = ()  # set below, once the names are all there
 
 def add_layer(file_name: str, source: str | Path, owner: str = "") -> None:
     """Sections for *file_name* (``extensions.ini``, ``viewers.ini``,
-    ``editors.ini``, ``quickrun.ini``, ``highlight.ini`` or ``lsp.ini``), as
+    ``editors.ini``, ``quickrun.ini``, ``highlight.ini``, ``lsp.ini`` or
+    ``macros.ini``), as
     that file spells them -- *source* its text or a ``Path`` to it -- read
     after the user's own.  A layer that does not parse is left out and
     reported.  ``ValueError`` for another file.  Taken back by :func:`remove_layers`."""
@@ -317,4 +318,4 @@ def seed_all() -> list[str]:
     return problems
 
 
-LAYERABLE = (EXTENSIONS, VIEWERS, EDITORS, QUICK_RUN, HIGHLIGHT, LSP)
+LAYERABLE = (EXTENSIONS, VIEWERS, EDITORS, QUICK_RUN, HIGHLIGHT, LSP, MACROS)

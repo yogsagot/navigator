@@ -19,7 +19,7 @@ from navigator.lib.config import directory_settings
 from navigator.lib.drives import Location
 from navigator.settings import SETTINGS
 from navigator.widgets.manager.commands import AdvancedFilter
-from navigator.widgets.manager.panel.helpers import SORT_MODES, direction_arrow, text_width
+from navigator.widgets.manager.panel.helpers import direction_arrow, text_width
 
 if TYPE_CHECKING:
     from navigator.widgets.manager.panel.panel import Panel as _Base
@@ -65,7 +65,7 @@ class Modes(_Base):
         """Alt+S's answer (DN's ``Setup``): this panel's order and its
         direction, *Display* boxes and file mask, and one re-read keeping the
         cursor on its entry."""
-        if sort not in SORT_MODES:
+        if not panel_extras.known_sort(sort):
             raise ValueError(f"unknown sort mode {sort!r}")
         entry = self.selected
         if entry is not None:
@@ -92,7 +92,7 @@ class Modes(_Base):
         A re-read, as DN's ``RereadDir`` was, keeping the cursor on its entry;
         the order it already has changes nothing.
         """
-        if mode not in SORT_MODES:
+        if not panel_extras.known_sort(mode):
             raise ValueError(f"unknown sort mode {mode!r}")
         if mode == "unsorted":
             reverse = False
@@ -135,7 +135,8 @@ class Modes(_Base):
     def next_column_sort(self, key: str) -> tuple[str, bool] | None:
         """``(mode, reverse)`` a click on column *key*'s title sorts by next,
         or None for a column that sorts nothing."""
-        modes = self.COLUMN_SORTS.get(key)
+        # A plugin's column sorts by the plugin's orders that name it.
+        modes = self.COLUMN_SORTS.get(key) or panel_extras.sorts_for_column(key) or None
         if modes is None:
             return None
         steps = [(mode, reverse) for mode in modes for reverse in (False, True)]
@@ -166,10 +167,10 @@ class Modes(_Base):
         step = self.next_column_sort(key)
         if step is None:
             return text
-        from navigator.widgets.manager.manager.helpers import sort_captions
+        from navigator.widgets.manager.manager.helpers import sort_caption
 
         mode, reverse = step
-        caption = dict(zip(SORT_MODES, sort_captions()))[mode].replace("~", "")
+        caption = sort_caption(mode).replace("~", "")
         order = f"{caption} {self.direction_arrow(mode, reverse)}".rstrip()
         return f"{text}\n{tr('A click sorts by {order}').format(order=order)}"
 
@@ -299,7 +300,7 @@ class Modes(_Base):
         ``↓`` descending (``^``/``v`` in ASCII), else nothing; ``.`` before
         the arrow on the name's when it is the extension that sorts."""
         mode = self.sort_mode
-        if mode not in self.COLUMN_SORTS.get(key, ()):
+        if mode not in (self.COLUMN_SORTS.get(key) or panel_extras.sorts_for_column(key)):
             return ""
         return ("." if mode == "extension" else "") + self.direction_arrow(mode, self.sort_reverse)
 

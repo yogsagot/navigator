@@ -15,7 +15,7 @@ from navkit.events import Event
 from navkit import glyphs as glyphs_module
 from navkit.screen import char_width
 
-from navigator.lib.appearance import filetypes
+from navigator.lib.appearance import filetypes, panel_extras
 from navigator.lib.drives import Location, drive_of
 from navigator.lib.drives.listing import DirEntry
 from navigator.settings import PanelDefaultsData
@@ -194,9 +194,12 @@ def _archive_file(entry: Any) -> bool:
 def direction_arrow(mode: str, reverse: bool, glyphs: int) -> str:
     """``↑`` where *mode* (*reverse* or not) runs ascending, ``↓`` descending
     -- ``^``/``v`` at the ASCII *glyphs* tier -- and nothing for *Unsorted*."""
-    if mode not in SORT_ASCENDS:
+    if mode in SORT_ASCENDS:
+        ascending = SORT_ASCENDS[mode] != reverse
+    elif mode in panel_extras.SORTS:
+        ascending = not reverse  # a plugin's order runs as its key says: ascending
+    else:
         return ""
-    ascending = SORT_ASCENDS[mode] != reverse
     if glyphs <= glyphs_module.GLYPHS_ASCII:
         return "^" if ascending else "v"
     return "\u2191" if ascending else "\u2193"

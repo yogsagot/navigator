@@ -63,7 +63,18 @@ def titles(scheme: str) -> tuple[str, str]:
         "podman": (tr("Podman container"), tr("Edit Podman container link")),
         "adb": (tr("Android device (adb)"), tr("Edit Android device link (adb)")),
         "rclone": (tr("rclone remote"), tr("Edit rclone remote link")),
-    }.get(family) or _desktop_titles(scheme)
+    }.get(family) or _plugin_titles(scheme) or _desktop_titles(scheme)
+
+
+def _plugin_titles(scheme: str) -> tuple[str, str] | None:
+    """A plugin's protocol's titles (``sessions.register_scheme``): its name,
+    connecting and editing alike; None for any other scheme."""
+    from navigator.lib.drives.sessions import SCHEMES, protocol_name
+
+    if scheme not in SCHEMES:
+        return None
+    title = tr("{protocol} link").format(protocol=protocol_name(scheme))
+    return title, title
 
 
 def _desktop_titles(scheme: str) -> tuple[str, str]:

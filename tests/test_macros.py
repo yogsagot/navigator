@@ -285,3 +285,31 @@ ENDMACRO
         lambda a: seen.update(text=editor_window(a).editor.document.encode().decode()),
     ], timeout=10)
     assert seen["text"] == ">>one two !three\nfour\nfive\nend\n"
+
+
+def test_a_plugins_layer_adds_macros_and_loses_a_name_to_the_users(tmp_path, monkeypatch):
+    from navigator.lib.config import associations
+
+    monkeypatch.setattr(associations, "path_of", lambda name: tmp_path / name)
+    (tmp_path / associations.MACROS).write_text("[*]\nMACRO mine\n  PRINT 'u'\nENDMACRO\n")
+    associations.add_layer(associations.MACROS, "[*.txt]\nMACRO mine\n  PRINT 'p'\nENDMACRO\n"
+                                                "MACRO theirs\n  PRINT 't'\nENDMACRO\n", "p")
+    found = macros.macros_for(macros.read(), "a.txt")
+    assert [(m.name, m.steps[0].text) for m in found] == [("mine", "u"), ("theirs", "t")]
+    associations.remove_layers("p")
+    assert [m.name for m in macros.macros_for(macros.read(), "a.txt")] == ["mine"]
+
+
+def test_a_broken_layer_is_reported_and_the_rest_read(tmp_path, monkeypatch):
+    from navigator.lib.config import associations
+    from navigator.lib.system import errorlog
+    from navkit.hooks import HOOKS
+
+    reported = []
+    monkeypatch.setattr(errorlog, "append", lambda error, context="": reported.append(context))
+    HOOKS.error_sink = errorlog.append
+    monkeypatch.setattr(associations, "path_of", lambda name: tmp_path / name)
+    (tmp_path / associations.MACROS).write_text("")
+    associations.add_layer(associations.MACROS, "stray\nMACRO ok\n  PRINT 'x'\nENDMACRO\n", "p")
+    assert [m.name for m in macros.macros_for(macros.read(), "a.txt")] == ["ok"]
+    assert reported and "macros.ini" in reported[0]

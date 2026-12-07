@@ -50,6 +50,27 @@ class PanelColumn:
     #: A sentence for the title's tooltip.
     description: str = ""
     owner: str = ""
+    #: Shown until the user unticks it in *Columns Setup*; False, hidden until ticked.
+    default: bool = True
+    #: Its line in *Columns Setup*, with its ``~hotkey~``; the heading when not given.
+    caption: str = ""
+
+
+def column_shown(column: PanelColumn, wanted: frozenset[str] | set[str]) -> bool:
+    """Whether *column* is shown by a panel whose column set is *wanted*: ticked
+    (its key there), or shown by default and not unticked (``-key`` there).
+    Both are kept in the same set as Navigator's own column names, so the
+    desktop and each directory's settings keep them -- also while the plugin is
+    not loaded."""
+    return column.key in wanted or (column.default and f"-{column.key}" not in wanted)
+
+
+def column_choice(column: PanelColumn, ticked: bool) -> set[str]:
+    """What a panel's column set holds for *column* ticked or not: its key, its
+    ``-key``, or nothing (its default)."""
+    if ticked:
+        return set() if column.default else {column.key}
+    return {f"-{column.key}"} if column.default else set()
 
 
 @dataclass(frozen=True)
@@ -69,14 +90,15 @@ DECORATIONS: dict[str, Decoration] = {}
 
 
 def register_column(key: str, heading: str, width: int, text: Callable[[Any], str], *,
-                    description: str = "", owner: str = "") -> PanelColumn:
+                    description: str = "", owner: str = "", default: bool = True,
+                    caption: str = "") -> PanelColumn:
     """A column added.  *key* may not be one of Navigator's; ``ValueError``
     for one in use or a width under 1."""
     from navigator.widgets.manager.panel.painting import Painting
 
     if key in COLUMNS or key in Painting.DETAIL_COLUMNS or key == "name" or width < 1:
         raise ValueError(f"cannot add a panel column called {key!r} of width {width}")
-    COLUMNS[key] = PanelColumn(key, heading, width, text, description, owner)
+    COLUMNS[key] = PanelColumn(key, heading, width, text, description, owner, default, caption)
     _changed()
     return COLUMNS[key]
 
@@ -99,6 +121,122 @@ def register_decoration(key: str, mark: Callable[[Any, Any], tuple[str, str] | N
 def unregister_decoration(key: str) -> None:
     if DECORATIONS.pop(key, None) is not None:
         _changed()
+
+
+# -- sorting by what a plugin knows -----------------------------------------------------------
+
+
+@dataclass(frozen=True)
+class PanelSort:
+    """An order a panel can be sorted in (Alt+B, a column's title): *key(entry)*
+    gives each entry's value, None sorting last and names breaking ties."""
+
+    mode: str
+    #: Its line in the Alt+B box, in the user's language: the plugin translates.
+    caption: str
+    key: Callable[[Any], Any]
+    #: The plugin column whose title sorts by it, or "".
+    column: str = ""
+    owner: str = ""
+
+
+#: The plugins' orders, by mode.
+SORTS: dict[str, PanelSort] = {}
+
+#: What every plugin's mode begins with (``Host.own``): a panel keeps such a
+#: mode while its plugin is not loaded -- listed by name meanwhile -- so the
+#: order is back with the plugin.
+PLUGIN_PREFIX = "plugin_"
+
+
+def register_sort(mode: str, caption: str, key: Callable[[Any], Any], *, column: str = "",
+                  owner: str = "") -> PanelSort:
+    """An order added; ``ValueError`` for a mode in use or one of Navigator's."""
+    from navigator.widgets.manager.panel.helpers import SORT_MODES
+
+    if mode in SORTS or mode in SORT_MODES or not mode:
+        raise ValueError(f"there is a sort mode called {mode!r} already")
+    SORTS[mode] = PanelSort(mode, caption, key, column, owner)
+    _changed()
+    return SORTS[mode]
+
+
+def unregister_sort(mode: str) -> None:
+    if SORTS.pop(mode, None) is not None:
+        _changed()
+
+
+def known_sort(mode: str) -> bool:
+    """Whether a panel may be sorted by *mode*: one of Navigator's, a plugin's,
+    or a plugin's not loaded now (``plugin_…``), kept for when it is."""
+    from navigator.widgets.manager.panel.helpers import SORT_MODES
+
+    return mode in SORT_MODES or mode in SORTS or mode.startswith(PLUGIN_PREFIX)
+
+
+def sorts_for_column(column: str) -> tuple[str, ...]:
+    """The plugin orders a click on *column*'s title steps through."""
+    return tuple(sort.mode for sort in SORTS.values() if sort.column == column)
+
+
+def sort_value(sort: PanelSort, entry: Any) -> tuple[bool, Any]:
+    """*entry*'s value under *sort*, as a key that puts None last; what the
+    plugin raises is reported and counts as None."""
+    try:
+        value = sort.key(entry)
+    except Exception as error:
+        _report(error, f"panel sort {sort.mode}", sort.owner)
+        value = None
+    return (value is None, value if value is not None else 0)
+
+
+# -- what a plugin knows of each entry ------------------------------------------------------------
+
+
+@dataclass(frozen=True)
+class Annotator:
+    """``annotate(location, entries)``, run on the thread that read the
+    directory, after the read: it puts what it knows into ``entry.extra``
+    (a dict, made when first needed) for its columns and orders to read."""
+
+    key: str
+    annotate: Callable[[Any, list[Any]], None]
+    owner: str = ""
+
+
+#: The plugins' annotators, in the order registered.
+ANNOTATORS: dict[str, Annotator] = {}
+
+
+def register_annotator(key: str, annotate: Callable[[Any, list[Any]], None], *, owner: str = "") -> Annotator:
+    """An annotator added; ``ValueError`` for a key in use."""
+    if key in ANNOTATORS:
+        raise ValueError(f"there is a panel annotator called {key!r} already")
+    ANNOTATORS[key] = Annotator(key, annotate, owner)
+    _changed()
+    return ANNOTATORS[key]
+
+
+def unregister_annotator(key: str) -> None:
+    if ANNOTATORS.pop(key, None) is not None:
+        _changed()
+
+
+def annotate(location: Any, entries: list[Any]) -> None:
+    """Every annotator over *entries*, read at *location* -- on the reading
+    thread.  One that raises is reported, and the others still run."""
+    for each in list(ANNOTATORS.values()):
+        try:
+            each.annotate(location, entries)
+        except Exception as error:
+            _report(error, f"panel annotator {each.key}", each.owner)
+
+
+def request_repaint() -> None:
+    """Every panel painted again: what a plugin calls when data it keeps
+    itself (filled on a thread of its own, as git's status is) has changed.
+    From the loop."""
+    _changed()
 
 
 def _report(error: BaseException, what: str, owner: str) -> None:

@@ -24,7 +24,11 @@ class PanelSetupDialog(Dialog):
         if panel is not None:
             # Each order's caption ends in the way it runs, following the box.
             self.sort_by.items = bind(lambda _o: sort_radio_captions(bool(self.reverse.value), panel.glyphs))
-            self.sort_by.value = PanelDefaultsData.SORT_BY.index(panel.sort_mode)
+            # A plugin's order is none of the radios: they stand on *Name*, and
+            # the plugin's order stays unless one is chosen (:meth:`accept`).
+            own = panel.sort_mode in PanelDefaultsData.SORT_BY
+            self.sort_by.value = PanelDefaultsData.SORT_BY.index(panel.sort_mode) if own else 0
+            self._kept_sort = None if own else panel.sort_mode
             self.reverse.value = 1 if panel.sort_reverse else 0
             self.display.value = sum(
                 1 << index for index, name in enumerate(PanelDefaultsData.DISPLAY) if panel.shows(name)
@@ -42,5 +46,8 @@ class PanelSetupDialog(Dialog):
             name for index, name in enumerate(PanelDefaultsData.DISPLAY)
             if self.display.value & (1 << index)
         )
-        return (PanelDefaultsData.SORT_BY[self.sort_by.value], shown, self.mask.value,
-                bool(self.reverse.value))
+        sort = PanelDefaultsData.SORT_BY[self.sort_by.value]
+        kept = getattr(self, "_kept_sort", None)
+        if kept is not None and self.sort_by.value == 0:
+            sort = kept  # the panel's plugin order, the radios left as they opened
+        return (sort, shown, self.mask.value, bool(self.reverse.value))

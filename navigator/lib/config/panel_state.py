@@ -39,7 +39,7 @@ def remember(manager: Any, side: str) -> None:
 def recall(manager: Any) -> None:
     """*manager*'s panels seeded from what each side was left showing."""
     from navigator.models.panel_state import PanelState
-    from navigator.widgets.manager.panel.panel import SORT_MODES
+    from navigator.lib.appearance import panel_extras
 
     for side in SIDES:
         row = PanelState.get(side=side)
@@ -52,7 +52,7 @@ def recall(manager: Any) -> None:
         panel.show_info = bool(row.show_info)
         if row.view_mode in panel.VIEW_MODES:
             panel.view_mode = row.view_mode
-        if row.sort_mode in SORT_MODES:
+        if panel_extras.known_sort(row.sort_mode or ""):
             panel.sort_mode = row.sort_mode
             panel.sort_reverse = bool(row.sort_reverse) and row.sort_mode != "unsorted"
         panel.settle_directory()

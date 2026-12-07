@@ -480,7 +480,15 @@ class Navigation(_Base):
             return index
         if key == LABEL_BOOKMARK_KEY:
             from navigator.widgets.drives.connect_dialog import ConnectDialog, ConnectRequest
+            from navigator.widgets.drives.links_dialog.links_dialog import NO_PLUGIN_BOX, ask_plugin_profile
 
+            # A plugin's protocol in the plugin's own box, when it gave one.
+            edited = await ask_plugin_profile(self.application, profile, profile.scheme)
+            if edited is not NO_PLUGIN_BOX:
+                if edited is not None:
+                    await asyncio.to_thread(profiles.replace, profile.name, edited.name or profile.name,
+                                            edited.scheme, edited.host, edited.user, edited.port, edited.path)
+                return index
             request = ConnectRequest(profile.scheme, profile.host, profile.user, profile.port, profile.path,
                                      profile.name, True)
             # Kept, not connected: no need of the protocol's package to edit one.
