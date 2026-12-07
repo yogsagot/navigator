@@ -81,21 +81,36 @@ Navigator runs.
 ## Installing plugins
 
 Navigator installs plugins itself, without pip: the `.deb` and `.rpm` packages often have none, and a system Python
-refuses `pip install` anyway. A plugin is installed from its wheel (or a `.zip` of its package), with the wheels of the
-libraries it needs:
+refuses `pip install` anyway. The usual way is by id, from the **plugin index**, the list of reviewed plugins:
+
+```
+nav plugin search git               # what the index has, with every word given
+nav plugin install git              # its newest release for this Navigator, Python and machine (git==1.2.0: that one)
+nav plugin update [git]             # newer releases of what the index installed
+nav plugin list
+nav plugin info git
+nav plugin disable git              # enable, likewise: [plugins] disabled in navigator.ini
+nav plugin remove git               # --purge: with its settings, key bindings, tables and files
+```
+
+A wheel (or a `.zip` of a plugin's package) can also be installed from a file or an `https://` address, with the
+wheels of the libraries it needs:
 
 ```
 nav plugin install navigator_plugin_protect-1.0.0-py3-none-any.whl [DEPENDENCY.whl ...]
 nav plugin install https://example.org/navigator_plugin_protect-1.0.0-py3-none-any.whl
-nav plugin list
-nav plugin info protect
-nav plugin disable protect          # enable, likewise: [plugins] disabled in navigator.ini
-nav plugin remove protect           # --purge: with its settings, key bindings, tables and files
 ```
 
-**Every change takes effect when Navigator next starts**; nothing is loaded or unloaded while it runs. A source that
-no plugin index vouches for -- every file and address, until the index exists -- is asked about first, as a plugin runs
-with the user's rights; `--yes` answers for a script.
+**Every change takes effect when Navigator next starts**; nothing is loaded or unloaded while it runs. A file or an
+address is a source no index vouches for, so it is asked about first, as a plugin runs with the user's rights; `--yes`
+answers for a script.
+
+**The index** names each release's wheel (on PyPI or the author's GitHub releases) by address and sha256, and the exact
+dependency wheels for each supported Python version and machine, resolved by its CI against Navigator's own
+requirements. Navigator downloads them, refuses any whose sha256 differs, and unpacks them. It reads
+`https://yogsagot.github.io/navigator-plugins/index.json`, then navigatorfm.org's copy; `index = URL, URL` under
+`[plugins]` in `navigator.ini` (or `nav plugin --index URL`) names others, `file://` included, for a mirror. The index is
+signed; Navigator checks the signature with `gpg` when it is installed, and refuses an index that does not match.
 
 - **The wheel is checked before anything is written**: every file against the sha256 its `RECORD` gives, nothing
   outside the plugin's directory, and its tags against this Python and machine. `scripts`, `headers` and `data` in a
@@ -295,6 +310,26 @@ A window of your own needs no registration: `app.shell.desktop.open(MyWindow(...
 
 Syntax highlighting needs no host call: install a Pygments lexer through Pygments' own `pygments.lexers` entry point,
 and name it in a `highlight.ini` layer.
+
+## Publishing a plugin
+
+1. Build its wheel (`python -m build` in its project) and publish it: on PyPI (`twine upload`, the distribution named
+   `navigator-plugin-<id>` by convention), or as an asset of a GitHub release.
+2. Open a pull request on the plugin index's repository adding `entries/<id>.toml`:
+
+   ```toml
+   source = "pypi:navigator-plugin-<id>"        # or "github:<owner>/<repo>"
+   maintainers = ["Your Name <you@example.org>"]
+   reviewed = "1.0.0"                           # the release the index's maintainers read
+   ```
+
+   Its CI checks the wheel and prints a report: the manifest names the id and the version, the generated markup is
+   current, the plugin does not require Navigator itself, and its dependencies install beside Navigator's own.
+   Once a maintainer has read the code and merged the request, the release is in the index by the next build.
+3. A later release is listed once a pull request raises `reviewed` to it.
+
+Do not list `navigator-fm` among a plugin's dependencies: a plugin runs inside Navigator, and the index refuses one
+that would install a second copy.
 
 ## Not yet possible
 

@@ -1,0 +1,16 @@
+# One reviewed plugin. Copy to entries/<id>.toml, where <id> is the id in the plugin's plugin.toml.
+# A pull request adding or changing an entry is what the index's maintainers review.
+
+# Where its releases are: "pypi:<distribution>" (its wheels on PyPI), or "github:<owner>/<repo>" (the .whl assets of
+# its GitHub releases).
+source = "pypi:navigator-plugin-git"
+
+# Who answers for it.
+maintainers = ["Ann Author <ann@example.org>"]
+
+# Optional: else the plugin.toml's homepage.
+homepage = "https://github.com/ann/navigator-plugin-git"
+
+# The newest release a maintainer of the index has read. Later releases wait until this is raised by a reviewed pull
+# request; "*" lists every release unreviewed, for a plugin the index's maintainers write themselves.
+reviewed = "1.2.0"

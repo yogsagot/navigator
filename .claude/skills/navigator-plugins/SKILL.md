@@ -75,6 +75,38 @@ expanded in `store._satisfies`).
   `path_entry` is the version's `lib/`. Tests pass `store=` explicitly (the default is none), and
   `tests/test_plugin_store.py` builds wheels with its own `make_wheel` under per-test XDG directories.
 
+## The plugin index (phase 3)
+
+The client is `navigator/lib/plugins/index.py`; the index repository's template is `tools/plugin_index/`
+(`build_index.py`, `entries/example.toml.sample`, `workflows/build.yml`, a README on setting it up, signing and
+reviewing). The repository itself does not exist yet: creating it, its Pages and its signing key are the
+maintainer's, outward-facing steps.
+
+- **Schema 1** is in `index.py`'s docstring. A release's `locks` hold exact dependency wheels per `(python, platform)`.
+  The builder's `collapse` makes one `any` lock per Python when every machine's list is the same pure wheels. The
+  client never resolves: `Release.lock_for` (the machine's own lock, else `any`); `Entry.usable` keeps a release only
+  when it speaks the API, fits the `navigator` range and has a lock here.
+- **Fetching**: `addresses()` reads `[plugins] index` (extras, comma-separated), else `DEFAULT_INDEXES`. Only
+  `https://` and `file://` are fetched; `http://` is refused, since the index says what code to run. Responses are
+  cached by ETag under `cache_dir()/plugin-index/`, and the next address is tried when one fails. **A bad signature
+  is a failure, not a fallback.**
+- **Signing**: `verify` checks with `gpg` in a throwaway `--homedir` (GOODSIG and VALIDSIG) against
+  `navigator/assets/plugin-index-key.asc` (`*.asc` is in the package data). That key is not committed yet: until it
+  is, and wherever there is no gpg, the index is used on HTTPS and its sha256 pins, with a note saying so.
+- **Install by id** (`index.install`): every wheel goes through `download(url, sha256)`, cached by hash and refused on
+  a mismatch. A locked dependency Navigator already has at that version is skipped. Then `store.install_wheels(...,
+  source="index:<id>", unreviewed=False)`. `updates()` offers only plugins the index installed. The CLI asks before
+  file and URL installs, never for an id.
+- **The builder** takes `Sources` (PyPI JSON / GitHub releases) and a `Locker` (`pip install --dry-run --report`, with
+  Navigator's own requirements as constraints and excluded from the lock) as arguments, so its tests inject fakes.
+  `--previous` reuses releases whose wheel address and sha256 are unchanged. A release is left out, with a line in
+  `report.txt`, when:
+  - its manifest's id or version differs from the entry's;
+  - its markup is stale (`navml build --check` in a subprocess on the unpacked wheel; verified by hand);
+  - it requires `navigator-fm`;
+  - it has no lock anywhere;
+  - it is newer than the entry's `reviewed`.
+
 ## Rules
 
 - **`[plugins]` is not a typed settings section** on purpose: a `Section` needs a `doc` and `title` per setting, each a

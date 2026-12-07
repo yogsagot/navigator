@@ -4,14 +4,19 @@
 
     nav plugin list
     nav plugin info ID
+    nav plugin search [WORDS...]
+    nav plugin install ID[==VERSION]
     nav plugin install [--yes] PLUGIN.whl|PLUGIN.zip|https://... [DEPENDENCY.whl|URL ...]
+    nav plugin update [ID]
     nav plugin remove [--purge] ID
     nav plugin enable ID
     nav plugin disable ID
 
-Every change takes effect when Navigator next starts (:mod:`.store`).  A file
-or an address is a source no index vouched for: installing from one is asked
-first (``--yes`` answers for a script), as it runs code with the user's rights.
+Every change takes effect when Navigator next starts (:mod:`.store`).  An id
+is installed from the plugin index (:mod:`.index`), which reviewed it and pins
+every wheel by sha256.  A file or an address is a source no index vouched
+for: installing from one is asked first (``--yes`` answers for a script), as
+it runs code with the user's rights.
 The messages are English, as the command line's help is.
 """
 
@@ -19,16 +24,19 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import re
 import sys
 import urllib.parse
 import urllib.request
 from pathlib import Path
 from typing import Any, Callable, TextIO
 
-from navigator.lib.plugins import store
+from navigator.lib.plugins import index, store
 
 #: The words after ``nav plugin`` this module answers; anything else is a directory to open.
-VERBS = ("list", "info", "install", "remove", "enable", "disable")
+VERBS = ("list", "info", "search", "install", "update", "remove", "enable", "disable")
+#: An install by id from the index: ``git`` or ``git==1.2.0``.
+BY_ID = re.compile(r"(?P<id>[a-z][a-z0-9]*)(==(?P<version>[0-9][\w.+!-]*))?\Z")
 #: The most a download may be.
 MAX_DOWNLOAD = 512 * 1024 * 1024
 #: Seconds a download may stall.
@@ -47,16 +55,24 @@ def parser() -> argparse.ArgumentParser:
                                   + NEXT_START)
     top.add_argument("--config", metavar="PATH", type=Path, default=None,
                      help="the navigator.ini whose [plugins] section enable/disable/list read and write")
+    top.add_argument("--index", metavar="URL", action="append", default=None,
+                     help="the plugin index to use (https:// or file://), instead of [plugins] index "
+                          "or the published one; may be given more than once")
     verbs = top.add_subparsers(dest="verb", required=True)
     verbs.add_parser("list", help="every plugin found, where it came from and its state")
     info = verbs.add_parser("info", help="what one plugin's plugin.toml says, and where it is")
     info.add_argument("id")
-    install = verbs.add_parser("install", help="a plugin's wheel or zip, from a file or an https address, "
-                                               "with the wheels of what it needs")
+    search = verbs.add_parser("search", help="the plugin index's plugins, those with every word given")
+    search.add_argument("words", nargs="*")
+    install = verbs.add_parser("install", help="a plugin from the plugin index by its id (ID or ID==VERSION), "
+                                               "or its wheel or zip from a file or an https address with the "
+                                               "wheels of what it needs")
     install.add_argument("source")
     install.add_argument("dependencies", nargs="*", metavar="dependency")
     install.add_argument("--yes", "-y", action="store_true",
                          help="do not ask before installing from a source no index vouched for")
+    update = verbs.add_parser("update", help="the plugins installed from the index that it has newer releases of")
+    update.add_argument("id", nargs="?")
     remove = verbs.add_parser("remove", help="a plugin Navigator installed")
     remove.add_argument("id")
     remove.add_argument("--purge", action="store_true",
@@ -81,8 +97,12 @@ def _main(argv: list[str], out: TextIO, ask: Callable[[str], bool]) -> int:
             return _list(settings_path, out)
         if args.verb == "info":
             return _info(args.id, settings_path, out)
+        if args.verb == "search":
+            return _search(args, settings_path, out)
         if args.verb == "install":
-            return _install(args, out, ask)
+            return _install(args, settings_path, out, ask)
+        if args.verb == "update":
+            return _update(args, settings_path, out)
         if args.verb == "remove":
             record = store.mark_removal(args.id, purge=args.purge)
             print(f"{record.id} {record.version} will be removed"
@@ -92,7 +112,7 @@ def _main(argv: list[str], out: TextIO, ask: Callable[[str], bool]) -> int:
         state = "enabled" if args.verb == "enable" else "disabled"
         print(f"{args.id} is {state}" + (". " + NEXT_START if changed else " already."), file=out)
         return 0
-    except store.StoreError as error:
+    except (store.StoreError, index.IndexError_) as error:
         print(f"nav plugin: {error}", file=sys.stderr)
         return 1
 
@@ -168,7 +188,69 @@ def _info(plugin_id: str, settings_path: Path, out: TextIO) -> int:
     return 0
 
 
-def _install(args: argparse.Namespace, out: TextIO, ask: Callable[[str], bool]) -> int:
+def _index(args: argparse.Namespace, settings_path: Path, out: TextIO) -> index.Index:
+    """The plugin index: ``--index``, else ``[plugins] index``, else the published one; its notes said."""
+    from navigator.settings import Settings
+
+    where = args.index
+    if not where:
+        file = Settings()
+        if settings_path.exists():
+            file.load(settings_path)
+        where = index.addresses(file)
+    found = index.fetch(where)
+    for note in found.notes:
+        print(f"  {note}", file=out)
+    return found
+
+
+def _search(args: argparse.Namespace, settings_path: Path, out: TextIO) -> int:
+    found = _index(args, settings_path, out)
+    have = {each.id: each.version for each in store.installed()}
+    entries = found.search(" ".join(args.words))
+    if not entries:
+        print("Nothing in the plugin index has " + (" ".join(args.words) or "any plugin") + ".", file=out)
+        return 0
+    for entry in entries:
+        usable = entry.usable()
+        newest = usable[0].version if usable else "-"
+        mark = f"  (installed: {have[entry.id]})" if entry.id in have else ""
+        print(f"{entry.id:16} {newest:10} {entry.name}{mark}", file=out)
+        if entry.description:
+            print(f"{'':16} {'':10} {entry.description}", file=out)
+        if not usable:
+            print(f"{'':16} {'':10} (no release for this Navigator, Python or machine)", file=out)
+    return 0
+
+
+def _update(args: argparse.Namespace, settings_path: Path, out: TextIO) -> int:
+    found = _index(args, settings_path, out)
+    pending = [(record, release) for record, release in index.updates(found)
+               if args.id is None or record.id == args.id]
+    if not pending:
+        print(("No newer release of " + args.id if args.id else "Every plugin from the index is up to date")
+              + ".", file=out)
+        return 0
+    for record, release in pending:
+        outcome = index.install(found, record.id, release.version, out=out)
+        for note in outcome.notes:
+            print(f"  {note}", file=out)
+        print(f"{record.id} {record.version} -> {release.version}. " + NEXT_START, file=out)
+    return 0
+
+
+def _install(args: argparse.Namespace, settings_path: Path, out: TextIO, ask: Callable[[str], bool]) -> int:
+    by_id = BY_ID.match(args.source)
+    if by_id is not None and not args.dependencies and not Path(args.source).exists():
+        found = _index(args, settings_path, out)
+        outcome = index.install(found, by_id["id"], by_id["version"], out=out)
+        for note in outcome.notes:
+            print(f"  {note}", file=out)
+        record = outcome.record
+        needs = ", ".join(f"{name} {version}" for name, version in record.dependencies)
+        print(f"{record.id} {record.version} installed from the plugin index" + (f" with {needs}" if needs else "")
+              + ". " + NEXT_START, file=out)
+        return 0
     sources = [args.source, *args.dependencies]
     if not args.yes and not ask(f"Install {args.source}?  It comes from no plugin index, and a plugin runs "
                                 f"with your rights"):
