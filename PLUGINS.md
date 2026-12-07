@@ -23,7 +23,7 @@ navigator_plugin_protect/
 ```
 
 ```toml
-id = "protect"                                   # lower-case letters, digits, _: owns plugin_protect*
+id = "protect"                                   # lower-case letters and digits (no _): owns plugin_protect*
 name = "Protect"
 version = "1.0.0"
 api = 1                                          # navigator.plugin.API_VERSION it was written for
@@ -63,8 +63,9 @@ In this order; the first plugin of an id wins, and the others are said and left 
    imported by its own name.
 2. **`nav --plugin-dev DIR`**: the same, for one session, for a plugin being written. The example runs with
    `nav --plugin-dev examples/plugins/protect`.
-3. **Installed packages** naming an entry point in the `navigator.plugins` group: a `pip install` into Navigator's own
-   environment. Its `plugin.toml` is found at the root of the package the entry point names.
+3. **The plugins Navigator installed** (`nav plugin install`, below), in `~/.local/share/navigator/plugins/`.
+4. **Installed packages** naming an entry point in the `navigator.plugins` group: a `pip install` into Navigator's own
+   environment, the developer's way. Its `plugin.toml` is found at the root of the package the entry point names.
 
 `nav --no-plugins` starts without any plugin. In `navigator.ini`, `enabled = no` under a `[plugins]` section does the
 same, and `disabled = id, id` leaves particular plugins out:
@@ -76,6 +77,38 @@ disabled = protect
 
 Installing, removing, enabling and disabling take effect when Navigator next starts: a plugin is never unloaded while
 Navigator runs.
+
+## Installing plugins
+
+Navigator installs plugins itself, without pip: the `.deb` and `.rpm` packages often have none, and a system Python
+refuses `pip install` anyway. A plugin is installed from its wheel (or a `.zip` of its package), with the wheels of the
+libraries it needs:
+
+```
+nav plugin install navigator_plugin_protect-1.0.0-py3-none-any.whl [DEPENDENCY.whl ...]
+nav plugin install https://example.org/navigator_plugin_protect-1.0.0-py3-none-any.whl
+nav plugin list
+nav plugin info protect
+nav plugin disable protect          # enable, likewise: [plugins] disabled in navigator.ini
+nav plugin remove protect           # --purge: with its settings, key bindings, tables and files
+```
+
+**Every change takes effect when Navigator next starts**; nothing is loaded or unloaded while it runs. A source that
+no plugin index vouches for -- every file and address, until the index exists -- is asked about first, as a plugin runs
+with the user's rights; `--yes` answers for a script.
+
+- **The wheel is checked before anything is written**: every file against the sha256 its `RECORD` gives, nothing
+  outside the plugin's directory, and its tags against this Python and machine. `scripts`, `headers` and `data` in a
+  wheel are left out: a plugin runs inside Navigator, nothing of it goes on `PATH`.
+- **Dependencies are unpacked beside the plugin**, each from its wheel given on the command line. A need Navigator's
+  own Python meets is not installed again; a version Navigator does not have, or one that differs from what another
+  plugin brought, is refused: one Python holds one version of a module. A need only for an *extra* is ignored, and one
+  with an environment marker is said and not checked.
+- **Removing with `--purge`** deletes what the manifest's `[data]` allows, without running the plugin: its
+  `[plugin_<id>*]` sections of `navigator.ini` and `keybindings.ini`, its `plugin_<id>_*` tables, and always its data
+  and cache directories.
+- **The store must be the user's own.** A plugin directory another user can write to is refused, as ssh refuses such a
+  `~/.ssh`; Navigator run as root with a user's `XDG_DATA_HOME` loads none of that user's plugins.
 
 **A plugin never stops Navigator.** If it fails to import, or raises in one of its methods or a hook handler, the error
 goes to `errors.log` beside the database. Before the screen is up the problem is also printed; once the screen is up it

@@ -673,10 +673,11 @@ class Plugins:
     @classmethod
     def discover(cls, *, folder: Path | None = None, folders: Sequence[Path] = (), disabled: tuple[str, ...] = (),
                  entry_points: list[Any] | None = None, cache: Path | None = None,
-                 version: str | None = None) -> Plugins:
+                 version: str | None = None, store: Sequence[Any] = ()) -> Plugins:
         """The plugins there are, each's ``plugin.toml`` read and nothing
         imported: *folder*'s (:func:`directory` unless given), then each of
-        *folders* (``--plugin-dev``), then *entry_points* (the group's when not
+        *folders* (``--plugin-dev``), then *store*'s (``store.active()``: what
+        Navigator installed), then *entry_points* (the group's when not
         given: :func:`installed`, kept in *cache* between starts).  A plugin
         named in *disabled*, or written for another API or Navigator
         (*version*, this one's unless given), is listed and left out."""
@@ -729,6 +730,15 @@ class Plugins:
                     # A plugin of the first preparation step: a module with functions.
                     found.problems.append(f"plugins: {path} has no {FILE}; a plugin is a package with "
                                           f"one now (PLUGINS.md), so it is left out")
+        for each in store:
+            record = Record(each.id, f"installed {each.id} {each.version} ({each.source})",
+                            path_entry=str(each.lib))
+            add(record, each.manifest_path)
+            if record.manifest is not None and (record.manifest.id != each.id
+                                                or record.manifest.package != each.package):
+                record.state = "failed"
+                record.error = f"its plugin.toml is not the one installed as {each.id} ({each.package})"
+                found.problems.append(f"plugin {record.name}: {record.error}; it is left out")
         points = installed(cache) if entry_points is None else entry_points
         for point in sorted(points, key=lambda each: each.name):
             record = Record(point.name, f"entry point {point.name} = {point.value}", point=point)

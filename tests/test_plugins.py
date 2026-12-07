@@ -112,14 +112,14 @@ def test_a_plugin_that_fails_to_load_is_left_out_and_the_rest_run(folder, tmp_pa
     from navigator.lib.system import errorlog
 
     monkeypatch.setattr(errorlog, "PATH", tmp_path / "errors.log")
-    write(folder, "a_bad", "raise RuntimeError('cannot load')")
-    write(folder, "b_good", "def register(host): host.on('file.saved', lambda call: None)")
+    write(folder, "abad", "raise RuntimeError('cannot load')")
+    write(folder, "bgood", "def register(host): host.on('file.saved', lambda call: None)")
     found = Plugins.discover(folder=folder, entry_points=[])
     found.register()
-    assert found.get("a_bad").state == "failed"
-    assert "cannot load" in found.get("a_bad").error
-    assert found.get("b_good").state == "registered"
-    assert any("a_bad" in problem and "left out" in problem for problem in found.problems)
+    assert found.get("abad").state == "failed"
+    assert "cannot load" in found.get("abad").error
+    assert found.get("bgood").state == "registered"
+    assert any("abad" in problem and "left out" in problem for problem in found.problems)
     assert "cannot load" in (tmp_path / "errors.log").read_text()
 
 
@@ -142,9 +142,9 @@ def test_a_plugin_failing_in_start_or_stop_does_not_stop_the_others(folder, tmp_
     from navigator.lib.system import errorlog
 
     monkeypatch.setattr(errorlog, "PATH", tmp_path / "errors.log")
-    write(folder, "a_starts_badly", "def start(app): raise RuntimeError('no start')")
-    write(folder, "b_fine", "seen = []\ndef start(app): seen.append('start')\ndef stop(app): seen.append('stop')")
-    write(folder, "c_stops_badly", "def stop(app): raise RuntimeError('no stop')")
+    write(folder, "astartsbadly", "def start(app): raise RuntimeError('no start')")
+    write(folder, "bfine", "seen = []\ndef start(app): seen.append('start')\ndef stop(app): seen.append('stop')")
+    write(folder, "cstopsbadly", "def stop(app): raise RuntimeError('no stop')")
     found = Plugins.discover(folder=folder, entry_points=[])
     found.register()
 
@@ -153,9 +153,9 @@ def test_a_plugin_failing_in_start_or_stop_does_not_stop_the_others(folder, tmp_
         await found.stop(object())
 
     asyncio.run(go())
-    assert found.get("a_starts_badly").state == "failed"
-    assert found.get("b_fine").module.seen == ["start", "stop"]
-    assert found.get("c_stops_badly").state == "failed"
+    assert found.get("astartsbadly").state == "failed"
+    assert found.get("bfine").module.seen == ["start", "stop"]
+    assert found.get("cstopsbadly").state == "failed"
     assert len(found.problems) == 2
 
 

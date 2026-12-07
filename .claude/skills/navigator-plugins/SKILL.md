@@ -46,6 +46,35 @@ Install, remove, enable and disable **take effect at the next start**: nothing i
 cannot reliably drop a module widgets still reference). The `_plugin_registries` fixture now snapshots `sys.path` and
 drops the modules imported from directories a test added.
 
+## The store and `nav plugin` (phase 2)
+
+`navigator/lib/plugins/store.py` (layout in its docstring: `<id>/active`, `<id>/<version>/lib/` and `INSTALLED.json`,
+`pending.json`), `wheel.py` (stdlib-only wheel reader and unpacker) and `cli.py` (`nav plugin ...`, dispatched at the
+top of `main()` only when a verb follows `plugin`). **Nothing ever needs pip**: the `.deb` runs `python3 -sP`, often with
+no pip, and PEP 668 refuses it anyway; nothing imports `packaging` either (version ranges are `manifest.matches`, `~=`
+expanded in `store._satisfies`).
+
+- **Restart semantics**: install writes a version directory (staged as `.installing-*`, renamed into place once
+  `INSTALLED.json` is in it) and rewrites `active`; removal goes into `pending.json`. `main()` calls
+  `apply_plugin_removals()` **after `load_settings` and before `load_keybindings`/`open_database`** -- the purge edits
+  `keybindings.ini` and drops tables on the database file, whose schema fingerprints `Database.open` caches -- and
+  reloads `SETTINGS` only when a purge edited `navigator.ini` (start-up cost). It also prunes versions that are not
+  active and unfinished installs.
+- **Purge is declarative**: the manifest's `[data]` is copied into `pending.json` at `mark_removal`, so no plugin code
+  runs. Sections are cut from the ini text (header to next header), tables matched by `plugin_<id>_` prefix -- which is
+  why ids have no `_`.
+- **Dependencies** (`store.resolve`): `Requires-Dist` of the plugin wheel and, recursively, of each dependency wheel
+  given; met by `environment()` (`importlib.metadata.distributions()`, which sees the `.deb`'s vendored
+  dist-infos), else by a given wheel; a version different from Navigator's, or from another installed plugin's
+  (`_others`, from the `INSTALLED.json` records), refuses. Extras-only needs skipped; markers noted, not evaluated --
+  the index (phase 3) locks dependencies per platform instead. Two wheels writing one file refuse.
+- **`check_safe`**: the store and its parent owned by the euid, not world-writable, group-writable only for the user's
+  private group (Ubuntu's `umask 002`); the store makes its directories `0755` (`_make`). `store.active()` raises;
+  `load_plugins` turns it into a problem line and loads no store plugin.
+- Discovery: `Plugins.discover(store=store.active())` after `--plugin-dev`, before entry points; the record's
+  `path_entry` is the version's `lib/`. Tests pass `store=` explicitly (the default is none), and
+  `tests/test_plugin_store.py` builds wheels with its own `make_wheel` under per-test XDG directories.
+
 ## Rules
 
 - **`[plugins]` is not a typed settings section** on purpose: a `Section` needs a `doc` and `title` per setting, each a
@@ -65,6 +94,8 @@ drops the modules imported from directories a test added.
   First frame on a pty measured against the commit before the plugin work: 267-283 ms before, 269-280 ms after
   (medians of 9, noise ~15 ms).
   A cached entry point is loaded by `_Point.load` (`module:attr`), without `importlib.metadata`.
+- **An id is `[a-z][a-z0-9]*`, no `_`** (`manifest.ID`): with one, `pro` would own `plugin_pro_x...`, what `pro_x`
+  names, and *Remove with its data* of `pro` would drop `pro_x`'s sections and tables. Found when the purge was written.
 - **Every name a plugin owns is `Host.prefix` (`plugin_<slug>`) or `plugin_<slug>_<x>`** (`Host.own`, `Host._named`):
   settings section, key table, window kind, stylesheet, help root, column, decoration, Markup format, Settings page.
   One rule, so none can take Navigator's names or another plugin's; changed from seven patterns in the review, while no

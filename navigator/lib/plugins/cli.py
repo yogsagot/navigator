@@ -1,0 +1,231 @@
+"""``nav plugin ...``: the plugins from the command line, without a screen.
+
+::
+
+    nav plugin list
+    nav plugin info ID
+    nav plugin install [--yes] PLUGIN.whl|PLUGIN.zip|https://... [DEPENDENCY.whl|URL ...]
+    nav plugin remove [--purge] ID
+    nav plugin enable ID
+    nav plugin disable ID
+
+Every change takes effect when Navigator next starts (:mod:`.store`).  A file
+or an address is a source no index vouched for: installing from one is asked
+first (``--yes`` answers for a script), as it runs code with the user's rights.
+The messages are English, as the command line's help is.
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import sys
+import urllib.parse
+import urllib.request
+from pathlib import Path
+from typing import Any, Callable, TextIO
+
+from navigator.lib.plugins import store
+
+#: The words after ``nav plugin`` this module answers; anything else is a directory to open.
+VERBS = ("list", "info", "install", "remove", "enable", "disable")
+#: The most a download may be.
+MAX_DOWNLOAD = 512 * 1024 * 1024
+#: Seconds a download may stall.
+TIMEOUT = 30
+#: What :func:`main` says after a change.
+NEXT_START = "It takes effect when Navigator next starts."
+
+
+def wants(argv: list[str]) -> bool:
+    """Whether *argv* is ``plugin VERB ...``: a plugin command, not a directory called *plugin*."""
+    return len(argv) >= 2 and argv[0] == "plugin" and (argv[1] in VERBS or argv[1] in ("-h", "--help", "--config"))
+
+
+def parser() -> argparse.ArgumentParser:
+    top = argparse.ArgumentParser(prog="nav plugin", description="Install, remove, enable and disable plugins. "
+                                  + NEXT_START)
+    top.add_argument("--config", metavar="PATH", type=Path, default=None,
+                     help="the navigator.ini whose [plugins] section enable/disable/list read and write")
+    verbs = top.add_subparsers(dest="verb", required=True)
+    verbs.add_parser("list", help="every plugin found, where it came from and its state")
+    info = verbs.add_parser("info", help="what one plugin's plugin.toml says, and where it is")
+    info.add_argument("id")
+    install = verbs.add_parser("install", help="a plugin's wheel or zip, from a file or an https address, "
+                                               "with the wheels of what it needs")
+    install.add_argument("source")
+    install.add_argument("dependencies", nargs="*", metavar="dependency")
+    install.add_argument("--yes", "-y", action="store_true",
+                         help="do not ask before installing from a source no index vouched for")
+    remove = verbs.add_parser("remove", help="a plugin Navigator installed")
+    remove.add_argument("id")
+    remove.add_argument("--purge", action="store_true",
+                        help="with its settings, key bindings, tables and files")
+    for verb in ("enable", "disable"):
+        verbs.add_parser(verb, help=f"{verb} a plugin, however it was installed").add_argument("id")
+    return top
+
+
+def main(argv: list[str], *, out: TextIO | None = None, ask: Callable[[str], bool] | None = None) -> int:
+    """``nav plugin`` *argv* (after ``plugin``); its exit status."""
+    return _main(argv, sys.stdout if out is None else out, ask or _ask)
+
+
+def _main(argv: list[str], out: TextIO, ask: Callable[[str], bool]) -> int:
+    args = parser().parse_args(argv)
+    from navigator.settings import config_path
+
+    settings_path = args.config or config_path()
+    try:
+        if args.verb == "list":
+            return _list(settings_path, out)
+        if args.verb == "info":
+            return _info(args.id, settings_path, out)
+        if args.verb == "install":
+            return _install(args, out, ask)
+        if args.verb == "remove":
+            record = store.mark_removal(args.id, purge=args.purge)
+            print(f"{record.id} {record.version} will be removed"
+                  + (" with its settings and data" if args.purge else "") + ". " + NEXT_START, file=out)
+            return 0
+        changed = store.set_enabled(args.id, args.verb == "enable", settings_path)
+        state = "enabled" if args.verb == "enable" else "disabled"
+        print(f"{args.id} is {state}" + (". " + NEXT_START if changed else " already."), file=out)
+        return 0
+    except store.StoreError as error:
+        print(f"nav plugin: {error}", file=sys.stderr)
+        return 1
+
+
+def _ask(question: str) -> bool:
+    if not sys.stdin.isatty():
+        print(f"nav plugin: {question} -- not asked, there is no terminal; --yes answers", file=sys.stderr)
+        return False
+    return input(f"{question} [y/N] ").strip().lower() in ("y", "yes")
+
+
+def _found(settings_path: Path) -> Any:
+    """Every plugin there is, as the next start will find them, nothing imported."""
+    from navigator.lib.plugins import Plugins, configured
+    from navigator.settings import Settings, cache_dir
+
+    file = Settings()
+    if settings_path.exists():
+        file.load(settings_path)
+    _, disabled = configured(file.extras.get("plugins", {}))
+    installed = store.installed()
+    try:
+        store.check_safe(store.base())
+    except store.StoreError as error:
+        print(f"nav plugin: {error}", file=sys.stderr)
+    return Plugins.discover(disabled=disabled, cache=cache_dir() / "plugins.json", store=installed)
+
+
+def _list(settings_path: Path, out: TextIO) -> int:
+    found = _found(settings_path)
+    removing = {each.id for each in store.installed() if each.removing}
+    if not found.items:
+        print(f"No plugins.  Installed ones go in {store.base()}; see `nav plugin install`.", file=out)
+        return 0
+    rows = []
+    for record in found:
+        version = record.manifest.version if record.manifest is not None else "?"
+        state = "remove at next start" if record.name in removing else _state(record.state)
+        if record.error:
+            state += f": {record.error}"
+        rows.append((record.name, version, state, record.source))
+    widths = [max(len(row[column]) for row in rows) for column in range(3)]
+    for row in rows:
+        print("  ".join(cell.ljust(width) for cell, width in zip(row[:3], widths)) + "  " + row[3], file=out)
+    for problem in found.problems:
+        print(f"  {problem}", file=out)
+    return 0
+
+
+def _state(state: str) -> str:
+    """A loader's state as the next start sees it: ``found`` is what will load."""
+    return "enabled" if state == "found" else state
+
+
+def _info(plugin_id: str, settings_path: Path, out: TextIO) -> int:
+    record = _found(settings_path).get(plugin_id)
+    if record is None or record.manifest is None:
+        raise store.StoreError(f"there is no plugin {plugin_id}" if record is None else record.error)
+    manifest = record.manifest
+    lines = [("id", manifest.id), ("name", manifest.name), ("version", manifest.version),
+             ("description", manifest.description), ("homepage", manifest.homepage), ("license", manifest.license),
+             ("plugin API", str(manifest.api)), ("Navigator", manifest.navigator or "any"),
+             ("state", _state(record.state) + (f": {record.error}" if record.error else "")),
+             ("from", record.source),
+             ("package", str(manifest.root))]
+    installed = store.find(plugin_id)
+    if installed is not None:
+        lines += [("sha256", installed.sha256), ("reviewed", "no" if installed.unreviewed else "yes"),
+                  ("needs", ", ".join(f"{name} {version}" for name, version in installed.dependencies) or "nothing")]
+    for key, value in lines:
+        if value:
+            print(f"{key + ':':13} {value}", file=out)
+    return 0
+
+
+def _install(args: argparse.Namespace, out: TextIO, ask: Callable[[str], bool]) -> int:
+    sources = [args.source, *args.dependencies]
+    if not args.yes and not ask(f"Install {args.source}?  It comes from no plugin index, and a plugin runs "
+                                f"with your rights"):
+        print("Not installed.", file=out)
+        return 1
+    paths = [_fetch(source, out) for source in sources]
+    plugin, dependencies = paths[0], paths[1:]
+    origin = args.source if "://" in args.source else f"file:{plugin.resolve()}"
+    if plugin.suffix == ".zip":
+        if dependencies:
+            raise store.StoreError("a zip brings no dependencies; a wheel can")
+        outcome = store.install_zip(plugin, source=origin)
+    else:
+        outcome = store.install_wheels(plugin, dependencies, source=origin)
+    for note in outcome.notes:
+        print(f"  {note}", file=out)
+    record = outcome.record
+    needs = ", ".join(f"{name} {version}" for name, version in record.dependencies)
+    print(f"{record.id} {record.version} installed" + (f" with {needs}" if needs else "") + ". " + NEXT_START,
+          file=out)
+    return 0
+
+
+def _fetch(source: str, out: TextIO) -> Path:
+    """*source* as a file: itself, or what an ``https://`` address gives,
+    downloaded into the cache (kept, by the address, for the next time)."""
+    if "://" not in source:
+        path = Path(source).expanduser()
+        if not path.is_file():
+            raise store.StoreError(f"{source}: no such file")
+        return path
+    address = urllib.parse.urlsplit(source)
+    if address.scheme != "https":
+        raise store.StoreError(f"{source}: only https:// addresses are fetched")
+    name = Path(urllib.parse.unquote(address.path)).name
+    if not name.endswith((".whl", ".zip")):
+        raise store.StoreError(f"{source}: the address does not end in a .whl or .zip file's name")
+    from navigator.settings import cache_dir
+
+    folder = cache_dir() / "plugin-downloads" / hashlib.sha256(source.encode()).hexdigest()[:16]
+    target = folder / name
+    if target.is_file():
+        return target
+    folder.mkdir(parents=True, exist_ok=True)
+    partial = folder / (name + ".part")
+    print(f"Fetching {source}", file=out)
+    try:
+        request = urllib.request.Request(source, headers={"User-Agent": "navigator-plugin-installer"})
+        with urllib.request.urlopen(request, timeout=TIMEOUT) as response, partial.open("wb") as file:
+            total = 0
+            while block := response.read(1 << 16):
+                total += len(block)
+                if total > MAX_DOWNLOAD:
+                    raise store.StoreError(f"{source} is more than {MAX_DOWNLOAD >> 20} MB")
+                file.write(block)
+    except (OSError, ValueError) as error:
+        partial.unlink(missing_ok=True)
+        raise store.StoreError(f"{source}: {getattr(error, 'reason', None) or error}") from error
+    partial.replace(target)
+    return target

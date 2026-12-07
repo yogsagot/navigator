@@ -957,13 +957,40 @@ def load_plugins(disabled: bool = False, dev_folders: Sequence[Path] = ()) -> An
     enabled, left_out = configured(SETTINGS.extras.get("plugins", {}))
     if disabled or not enabled:
         return Plugins()
+    from navigator.lib.plugins import store
+
+    problems = []
+    try:
+        installed = store.active()
+    except store.StoreError as error:
+        installed, problems = [], [f"plugins: {error}"]
     # The installed ones' entry points, kept between starts (``plugins.installed``).
     plugins = Plugins.discover(folders=list(dev_folders), disabled=left_out,
-                               cache=cache_dir() / "plugins.json")
+                               cache=cache_dir() / "plugins.json", store=installed)
+    plugins.problems[:0] = problems
     plugins.register()
     for problem in plugins.problems:
         print(f"nav: {problem}", file=sys.stderr)
     return plugins
+
+
+def apply_plugin_removals(database: Path | None = None) -> None:
+    """``nav plugin remove`` (or Options > Plugins) since the last start:
+    done now, before any plugin is imported (``store.apply_pending``)."""
+    from navigator.lib.config import keybindings
+    from navigator.lib.plugins import store
+
+    places = store.Places(SETTINGS.path or config_path(), keybindings.path(),
+                          database if database is not None else database_path())
+    try:
+        said = store.apply_pending(places)
+    except OSError as error:
+        said = [f"plugins: {error}"]
+    for line in said:
+        print(f"nav: {line}", file=sys.stderr)
+    # What a purge took out of navigator.ini, gone from this session too.
+    if any(line.startswith(places.settings.name + ":") for line in said) and places.settings.exists():
+        SETTINGS.load(places.settings)
 
 
 def open_database(path: Path | None = None) -> None:
@@ -982,7 +1009,16 @@ def open_database(path: Path | None = None) -> None:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(prog="nav", description=__doc__)
+    arguments = sys.argv[1:] if argv is None else argv
+    # ``nav plugin VERB ...`` -- not ``nav plugin``, a directory of that name.
+    if arguments[:1] == ["plugin"]:
+        from navigator.lib.plugins import cli
+
+        if cli.wants(arguments):
+            return cli.main(arguments[1:])
+    parser = argparse.ArgumentParser(prog="nav", description=__doc__,
+                                     epilog="nav plugin {list,info,install,remove,enable,disable} ... manages "
+                                            "plugins: nav plugin --help")
     parser.add_argument("left", nargs="?", help="the directory the left panel opens")
     parser.add_argument("right", nargs="?", help="the directory the right panel opens")
     parser.add_argument(
@@ -1127,6 +1163,10 @@ def main(argv: list[str] | None = None) -> int:
     # navigator.ini is.
     for problem in seed_associations():
         print(f"nav: {problem}", file=sys.stderr)
+    # Plugins removed since the last start, with their data when asked: on
+    # the files, before the key bindings and the database are read.
+    if not args.no_plugins:
+        apply_plugin_removals(args.database)
     load_keybindings()
     open_database(args.database)
     try:

@@ -51,6 +51,7 @@ def test_a_manifest_reads_and_checks_what_it_must_have():
     assert manifest.data.tables is False and manifest.data.settings is True
     for text, why in (('name = "x"', "id is missing"),
                       ('id = "Git"\nname = "x"\nversion = "1"\napi = 1\nentry = "a:B"', "is not lower-case"),
+                      ('id = "my_tool"\nname = "x"\nversion = "1"\napi = 1\nentry = "a:B"', "is not lower-case"),
                       ('id = "g"\nname = "x"\nversion = "1"\napi = "1"\nentry = "a:B"', "api"),
                       ('id = "g"\nname = "x"\nversion = "1"\napi = 1\nentry = "a.B"', "package.module:Class"),
                       ('id = "g"\nname = "x"\nversion = "1"\napi = 1\nentry = "a:B"\nnavigator = "~=1"', "range"),

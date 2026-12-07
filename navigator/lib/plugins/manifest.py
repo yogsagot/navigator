@@ -2,7 +2,7 @@
 
 Every plugin package has one at its root, beside its ``__init__.py``::
 
-    id = "git"                        # [a-z][a-z0-9_]*: owns plugin_git, plugin_git_*
+    id = "git"                        # [a-z][a-z0-9]*: owns plugin_git, plugin_git_*
     name = "Git status"
     version = "1.2.0"
     api = 1                           # navigator.plugin.API_VERSION it was written for
@@ -35,8 +35,11 @@ __all__ = ["FILE", "DataPolicy", "Manifest", "ManifestError", "compatible", "mat
 #: The manifest's name, at the root of the plugin's package.
 FILE = "plugin.toml"
 
-#: What an id may be: a Python name in lower case, as ``plugin_<id>`` must be one.
-ID = re.compile(r"[a-z][a-z0-9_]*\Z")
+#: What an id may be: lower-case letters and digits, a letter first.  No
+#: ``_``: a plugin owns ``plugin_<id>`` and ``plugin_<id>_<name>``, and with
+#: one, ``pro`` would own what ``pro_x`` names -- its sections, its tables,
+#: which removing ``pro`` with its data would delete.
+ID = re.compile(r"[a-z][a-z0-9]*\Z")
 #: An ``entry``: ``package.module:Class``.
 ENTRY = re.compile(r"[A-Za-z_]\w*(\.[A-Za-z_]\w*)*:[A-Za-z_]\w*(\.[A-Za-z_]\w*)*\Z")
 #: One clause of a version range.
@@ -120,7 +123,7 @@ def parse(text: str, path: Path | None = None) -> Manifest:
 
     plugin_id = text_of("id", required=True)
     if not ID.match(plugin_id):
-        raise ManifestError(f"{where}id {plugin_id!r} is not lower-case letters, digits and _ starting with a letter")
+        raise ManifestError(f"{where}id {plugin_id!r} is not lower-case letters and digits, a letter first")
     api = table.get("api")
     if not isinstance(api, int) or isinstance(api, bool):
         raise ManifestError(f"{where}api is missing or not a whole number")
