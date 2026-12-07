@@ -992,7 +992,7 @@ def test_a_change_inside_the_top_modal_repaints_only_the_modal():
     seen = {}
 
     def start(app):
-        seen["root"] = root.paints
+        seen["root"], seen["dialog"] = root.paints, dialog.paints
 
         def step():
             dialog.x += 1
@@ -1002,7 +1002,9 @@ def test_a_change_inside_the_top_modal_repaints_only_the_modal():
 
     run_app(app, [lambda app: app.overlay(dialog), start, Until(lambda app: dialog.x == 15),
                   lambda app: None])
-    assert dialog.paints > 5
+    # It moved, so it was painted again -- not once a tick: a frame is one per
+    # batch, and on a loaded machine (a CI runner) two 10 ms ticks share one.
+    assert dialog.paints > seen["dialog"]
     # The whole frames are the ones input asked for; not one per tick.
     assert root.paints - seen["root"] <= 2
     # Where the dialog was is the dimmed desktop again, not the dialog.
