@@ -1458,6 +1458,54 @@ def write_atomically(target: Path, text: str) -> None:
 SETTINGS = Settings()
 
 
+def register_section(cls: type[Section]) -> list[str]:
+    """Make *cls* a section of ``navigator.ini``, as a plugin's own (the
+    ``navigator-plugins`` skill): ``SETTINGS.<name>`` is an instance of it,
+    read from what the file held under ``[name]`` -- kept as extras until
+    now -- and written with the others from the next save.  The warnings,
+    one per value that would not parse (it keeps its default), as
+    :meth:`Settings.load` gives them.
+
+    ``ValueError`` for a name another section or a :class:`Settings`
+    attribute has, or one that is not an identifier.  The section is not in
+    a setup dialog: a plugin makes its own.  Undone by
+    :func:`unregister_section`.
+    """
+    global SECTIONS
+    if not cls.name.isidentifier() or any(each.name == cls.name for each in SECTIONS) or hasattr(SETTINGS, cls.name):
+        raise ValueError(f"{cls.name!r} cannot be the name of a settings section")
+    SECTIONS = (*SECTIONS, cls)
+    section = cls()
+    setattr(SETTINGS, cls.name, section)
+    warnings: list[str] = []
+    held = SETTINGS.extras.pop(cls.name, {})
+    for key, text in held.items():
+        field = cls.field(key)
+        if field is None:
+            SETTINGS.extras.setdefault(cls.name, {})[key] = text
+            continue
+        try:
+            setattr(section, key, field.parse(text))
+        except ValueError as error:
+            warnings.append(f"[{cls.name}] {key}: {error}; using {field.format(field.default)}")
+    return warnings
+
+
+def unregister_section(cls: type[Section]) -> None:
+    """*cls* no longer a section.  What it held goes back to the file's extras
+    as text, so the next save keeps it for when the plugin is back."""
+    global SECTIONS
+    if cls not in SECTIONS:
+        return
+    section = getattr(SETTINGS, cls.name)
+    SECTIONS = tuple(each for each in SECTIONS if each is not cls)
+    delattr(SETTINGS, cls.name)
+    SETTINGS.extras[cls.name] = {
+        **{field.name: field.format(getattr(section, field.name)) for field in cls.fields()},
+        **SETTINGS.extras.get(cls.name, {}),
+    }
+
+
 #: ``(file, errno)`` of the saves that failed and were said, this session.
 _SAID: set[tuple[str, int | None]] = set()
 

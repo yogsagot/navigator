@@ -77,6 +77,54 @@ def theme_path(theme: str) -> Path:
     raise LookupError(f"no theme {theme!r}; there is " + ", ".join(theme_names()))
 
 
+#: Sheets plugins add, by name: a ``Path`` is read when the scheme is, any
+#: text is the sheet itself.  Loaded after the theme and before *extra*'s
+#: (the user's palette), so a rule of theirs is a theme's to restyle and a
+#: palette's variable still wins.
+PLUGIN_SHEETS: dict[str, str | Path] = {}
+
+#: What was wrong with a plugin's sheet, one line each; the sheet is gone.
+SHEET_PROBLEMS: list[str] = []
+
+
+def register_sheet(name: str, source: str | Path) -> None:
+    """Add a plugin's ``.nss`` -- *source* a ``Path`` to read, or the text --
+    to every scheme loaded from now on.  *name* is what an error calls it.
+    **Before the scheme is loaded** (``register``, not ``start``): a scheme
+    already made is not made again.  A sheet that cannot be read or parsed
+    is left out, said in :data:`SHEET_PROBLEMS` and ``errors.log``, and the
+    rest load.  ``ValueError`` for a name in use."""
+    if name in PLUGIN_SHEETS:
+        raise ValueError(f"there is a stylesheet called {name!r} already")
+    PLUGIN_SHEETS[name] = source
+
+
+def unregister_sheet(name: str) -> None:
+    PLUGIN_SHEETS.pop(name, None)
+
+
+def plugin_sources() -> list[tuple[str, str]]:
+    """The plugins' sheets as ``(name, text)``; one that cannot be read is dropped."""
+    found: list[tuple[str, str]] = []
+    for name, source in list(PLUGIN_SHEETS.items()):
+        if isinstance(source, Path):
+            try:
+                found.append((name, source.read_text(encoding="utf-8")))
+            except OSError as error:
+                _drop_sheet(name, error)
+        else:
+            found.append((name, source))
+    return found
+
+
+def _drop_sheet(name: str, error: BaseException) -> None:
+    from navigator.lib.system import errorlog
+
+    PLUGIN_SHEETS.pop(name, None)
+    SHEET_PROBLEMS.append(f"stylesheet {name}: {error}; it is left out (see errors.log)")
+    errorlog.append(error, f"stylesheet {name}")
+
+
 def load_scheme(theme: str = DEFAULT_THEME, *extra) -> Stylesheet:
     """The rules, with *theme*'s palette merged over them.
 
@@ -98,11 +146,19 @@ def load_scheme(theme: str = DEFAULT_THEME, *extra) -> Stylesheet:
     catching a misspelled property at its ``.nss`` line.
     """
     _import_widgets()
-    if CACHE_DIR is None:
-        return read(SCHEME_PATH, ATTRIBUTES_PATH, theme_path(theme), *extra)
-    # The sheets are read either way: they are the cache's key.
-    sources = [_source(item) for item in (SCHEME_PATH, ATTRIBUTES_PATH, theme_path(theme), *extra)]
-    return load_cached(sources, CACHE_DIR)
+    while True:
+        plugins = plugin_sources()
+        try:
+            if CACHE_DIR is None:
+                return read(SCHEME_PATH, ATTRIBUTES_PATH, theme_path(theme), *plugins, *extra)
+            # The sheets are read either way: they are the cache's key.
+            sources = [_source(item) for item in (SCHEME_PATH, ATTRIBUTES_PATH, theme_path(theme), *plugins, *extra)]
+            return load_cached(sources, CACHE_DIR)
+        except StylesheetError as error:
+            # A plugin's sheet that will not parse costs that sheet, not the scheme.
+            if error.filename not in PLUGIN_SHEETS:
+                raise
+            _drop_sheet(error.filename, error)
 
 
 #: Where :func:`load_scheme` keeps the sheet it parsed for the next start
@@ -138,8 +194,8 @@ def theme_sources(theme: str = DEFAULT_THEME) -> list[tuple[str, str]]:
     parses.  The disk half of :func:`load_scheme`, for a caller that parses
     the same three again and again -- Options > Colors, at every change --
     and reads them once, on a thread.  Raises ``OSError`` and ``LookupError``."""
-    return [(str(path), path.read_text(encoding="utf-8"))
-            for path in (SCHEME_PATH, ATTRIBUTES_PATH, theme_path(theme))]
+    return [*((str(path), path.read_text(encoding="utf-8"))
+              for path in (SCHEME_PATH, ATTRIBUTES_PATH, theme_path(theme))), *plugin_sources()]
 
 
 def scheme_from(sources: list[tuple[str, str]], *extra: tuple[str, str]) -> Stylesheet:

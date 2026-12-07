@@ -135,6 +135,57 @@ TABLES: tuple[tuple[str, str, str | None], ...] = (
     ("game", "Game", "navigator.widgets.game.game_window:GameWindow"),
 )
 
+#: What a plugin's section is called in the file begins with: the file is
+#: Navigator's, and a plugin that is not there this time must not be a warning.
+PLUGIN_PREFIX = "plugin_"
+
+
+def register_table(name: str, title: str, cls: type) -> list[str]:
+    """Make *cls*'s key table a section of ``keybindings.ini`` and of Options >
+    Key bindings, as a plugin's own (the ``navigator-plugins`` skill), and
+    bind what the file already says of it.  The warnings, one per line that
+    will not do.
+
+    *name* begins with ``plugin_`` and *cls* is importable as
+    ``module:Class`` (a class at the top of its module): ``ValueError``
+    for either not, or a name in use.  Undone by :func:`unregister_table`.
+    Written to the file whole with the others the next time the dialog saves;
+    **a plugin that is absent then loses its section** -- the keys the user
+    chose for it.
+    """
+    global TABLES
+    if not name.startswith(PLUGIN_PREFIX) or not name.replace("_", "").isalnum():
+        raise ValueError(f"a plugin's key table is called plugin_NAME, not {name!r}")
+    if any(known == name for known, _, _ in TABLES):
+        raise ValueError(f"there is a key table called {name!r} already")
+    if "." in cls.__qualname__ or "<" in cls.__qualname__:
+        raise ValueError(f"{cls.__qualname__} is not at the top of its module")
+    TABLES = (*TABLES, (name, title, f"{cls.__module__}:{cls.__qualname__}"))
+    warnings: list[str] = []
+    file = path()
+    if file.exists():
+        section = Section(name, title, cls)
+        try:
+            assignments, warnings = read(file, [section], skip=[
+                each for each in _parse(file).sections() if each != name])
+            apply([section], assignments)
+        except (OSError, configparser.Error, KeyTableError) as error:
+            warnings = [f"{file}: [{name}]: {error}"]
+    return warnings
+
+
+def unregister_table(name: str) -> None:
+    """*name*'s section gone, and its class's keys the code's own again."""
+    global TABLES
+    for known, _, where in TABLES:
+        if known == name:
+            module, _, attribute = where.partition(":")
+            cls = getattr(sys.modules.get(module), attribute, None)
+            if cls is not None:
+                restore_keys(cls)
+    TABLES = tuple(each for each in TABLES if each[0] != name)
+
+
 #: What a section's keys are, by command name: ``{"copy": ("f5",)}``.
 Assignment = dict[str, tuple[str, ...]]
 
@@ -453,7 +504,8 @@ def read(file: Path, found: Iterable[Section], *,
             continue
         section = by_name.get(name)
         if section is None:
-            warnings.append(f"{file}: [{name}]: no such section")
+            if not name.startswith(PLUGIN_PREFIX):
+                warnings.append(f"{file}: [{name}]: no such section")
             continue
         assignment: Assignment = {}
         for option, text in parser.items(name):

@@ -43,11 +43,12 @@ import asyncio
 import importlib
 import importlib.metadata
 import importlib.util
+import re
 import sys
 import types
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Any, Callable, Iterator
+from typing import Any, Callable, Iterator, Mapping
 
 from navkit.hooks import HOOKS, Handler, Subscription
 
@@ -110,6 +111,133 @@ class Host:
             module = f"{package}.locales"
             if importlib.util.find_spec(module) is not None:
                 i18n.register_package(module)
+
+    # -- what a plugin adds, each taken away with it -----------------------------------------
+
+    @property
+    def slug(self) -> str:
+        """The name as a settings section or key table may begin: letters,
+        digits and underscores."""
+        return re.sub(r"\W", "_", self.name)
+
+    @property
+    def help_prefix(self) -> str:
+        """What the plugin's help pages are named under: ``plugin-NAME``, so
+        ``plugin-NAME/intro.md#heading`` is a topic id for ``help_topic``."""
+        return f"plugin-{self.name}"
+
+    def _named(self, name: str, what: str, prefix: str = "") -> None:
+        """``ValueError`` unless *name* is the plugin's own: *prefix* and the
+        slug, or those and ``_`` and more -- another plugin's, or Navigator's, is not."""
+        own = f"{prefix}{self.slug}"
+        if name != own and not name.startswith(own + "_"):
+            raise ValueError(f"plugin {self.name}: a {what} is called {own} or {own}_NAME, not {name!r}")
+
+    def register_section(self, cls: Any) -> list[str]:
+        """*cls* (a :class:`navigator.settings.Section`) a section of
+        ``navigator.ini``, ``SETTINGS.<name>``, read from what the file
+        held.  Its ``name`` is the plugin's slug or begins with it and ``_``.
+        The warnings for values that would not parse.  Not in a setup
+        dialog."""
+        from navigator import settings
+
+        self._named(cls.name, "settings section")
+        warnings = settings.register_section(cls)
+        self.on_close(lambda: settings.unregister_section(cls))
+        return warnings
+
+    def register_keys(self, cls: type, table: Mapping[str, Any]) -> list[str]:
+        """Keys *table* maps to commands, bound on *cls* as well --
+        ``host.register_keys(Manager, {"alt+z": Zip})``.  **Fills free keys
+        only** (``KeyTableError`` for one taken), and the user's own bindings
+        win; not in Options > Key bindings -- see :meth:`register_key_table`
+        for keys the user can change."""
+        from navkit import commands
+
+        added = commands.add_keys(cls, table, owner=self.name)
+        self.on_close(lambda: commands.remove_keys(self.name, cls))
+        return added
+
+    def register_key_table(self, name: str, title: str, cls: type) -> list[str]:
+        """*cls*'s own ``keys`` a section of Options > Key bindings and of
+        ``keybindings.ini`` -- the user can rebind them.  *name* is
+        ``plugin_NAME`` or begins with that and ``_``; *cls* is at the top of
+        its module.  The warnings for lines of the file that would not do."""
+        from navigator.lib.config import keybindings
+
+        self._named(name, "key table", keybindings.PLUGIN_PREFIX)
+        warnings = keybindings.register_table(name, title, cls)
+        self.on_close(lambda: keybindings.unregister_table(name))
+        return warnings
+
+    def register_command(self, command: type, handler: Callable[..., Any], *,
+                         enables: Callable[..., bool] | None = None,
+                         refusal: Callable[..., str] | None = None,
+                         checks: Callable[..., bool | None] | None = None) -> None:
+        """*handler* -- ``async def handler(app, command)`` -- runs *command*
+        for a menu item, a key or the command palette, greyed out as
+        ``enables(app, command)`` or a non-empty ``refusal(app, command)`` (its
+        reason, a tooltip) say, and ticked as ``checks(app, command)`` says.
+        A command a widget handles itself is that widget's, not this."""
+        from navkit import commands
+
+        commands.extend(command, handler, enables=enables, refusal=refusal, checks=checks, owner=self.name)
+        self.on_close(lambda: commands.unextend(command, self.name))
+
+    def register_window_kind(self, name: str, cls: type, save: Callable[[Any], dict[str, Any] | None],
+                             make: Callable[[Any, dict[str, Any]], Any]) -> None:
+        """Windows of *cls* are kept on the saved desktop and made again with
+        the desktop: ``save(window) -> dict | None`` (JSON values),
+        ``make(desktop, state) -> Window | None`` (not yet on the desktop; may be
+        ``async``).  Call it in ``register``, which runs before the desktop
+        is restored."""
+        from navigator.lib.config import desktop_state
+
+        kind = f"plugin:{self.name}:{name}"
+        desktop_state.register_kind(kind, cls, save, make, owner=self.name)
+        self.on_close(lambda: desktop_state.unregister_kind(kind))
+
+    def register_stylesheet(self, name: str, source: Any) -> None:
+        """A ``.nss`` -- a ``Path`` to read, or the text -- loaded with the
+        theme, under the user's palette.  Call it in ``register``: a scheme
+        already made is not made again."""
+        from navigator.lib.appearance import scheme
+
+        key = f"{self.name}:{name}"
+        scheme.register_sheet(key, source)
+        self.on_close(lambda: scheme.unregister_sheet(key))
+
+    def register_help(self, base: Any) -> str:
+        """Help pages from *base* (a ``Path``, or ``importlib.resources.files(pkg) /
+        "docs"``): a directory per language, as ``docs/`` has, English the
+        fallback.  The prefix they are named under, :attr:`help_prefix`."""
+        from navigator.lib.help import pages
+
+        pages.register_root(self.help_prefix, base)
+        self.on_close(lambda: pages.unregister_root(self.help_prefix))
+        return self.help_prefix
+
+    def add_menu_item(self, menu: Any, text: str, command: Any = None, key: str = "", *,
+                      before: Any = None, after: Any = None) -> Any:
+        """``menu.add_item(...)`` (a menu bar or a submenu, found as
+        ``app.shell.menu.file``), the item taken out again when the plugin goes."""
+        return self._added(menu, menu.add_item(text, command, key, before=before, after=after))
+
+    def add_menu_submenu(self, menu: Any, text: str, *, before: Any = None, after: Any = None) -> Any:
+        """``menu.add_submenu(...)``, taken out again when the plugin goes."""
+        return self._added(menu, menu.add_submenu(text, before=before, after=after))
+
+    def add_menu_line(self, menu: Any, *, before: Any = None, after: Any = None) -> Any:
+        """``menu.add_line(...)``, taken out again when the plugin goes."""
+        return self._added(menu, menu.add_line(before=before, after=after))
+
+    def _added(self, menu: Any, entry: Any) -> Any:
+        def remove() -> None:
+            if entry.parent is menu:
+                menu.remove_entry(entry)
+
+        self.on_close(remove)
+        return entry
 
     def on_close(self, undo: Callable[[], None]) -> None:
         """*undo* called when the plugin is taken away -- after ``stop``, or

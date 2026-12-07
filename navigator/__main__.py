@@ -405,12 +405,14 @@ class Navigator(Application):
         running."""
         for name, step in (
             ("stopping the stall watchdog", self._stop_watchdog),
-            # Before the desktop is saved and the shell stopped: a plugin
-            # that added windows or menu items takes them away while they are there.
-            ("stopping the plugins", lambda: self.plugins.stop(self)),
             ("saving the desktop", self._autosave_desktop),
             ("recording the open viewers and editors", lambda: remember_windows(self.shell.desktop)),
             ("keeping the last editor rectangle", save_edit_bounds),
+            # After the desktop is saved -- its plugin windows are kept by
+            # kinds the plugin registered, which stopping takes away -- and
+            # before the shell goes, so a plugin stops with its menu items
+            # and windows still there.
+            ("stopping the plugins", lambda: self.plugins.stop(self)),
             # The shell would otherwise outlive the terminal it was talking
             # to, and so would a command in a window of its own.
             ("stopping the console's shell", self.shell.console.stop),

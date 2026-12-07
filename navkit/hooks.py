@@ -340,7 +340,11 @@ class Hooks:
 
     def _failed(self, sub: Subscription, error: BaseException) -> None:
         sub.errors += 1
-        context = f"hook {sub.name} ({sub.phase}) handler of {sub.owner or 'unnamed'}"
+        self.report(error, f"hook {sub.name} ({sub.phase}) handler of {sub.owner or 'unnamed'}")
+
+    def report(self, error: BaseException, context: str) -> None:
+        """*error*, which an outside party's code raised, told to
+        :attr:`error_sink` (``errors.log``), or logged: never raised on."""
         sink = self.error_sink
         if sink is not None:
             try:

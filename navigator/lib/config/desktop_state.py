@@ -48,7 +48,10 @@ the way out and restores it at the next start (``Navigator``).
 
 from __future__ import annotations
 
+import inspect
 import json
+from collections.abc import Callable
+from dataclasses import dataclass
 from pathlib import Path
 from types import SimpleNamespace
 from typing import Any
@@ -58,6 +61,77 @@ DEFAULT = "default"
 
 #: The version of the dict's shape; a desktop of another is not read.
 VERSION = 1
+
+
+# -- windows of other code ----------------------------------------------------------------
+
+
+@dataclass(frozen=True)
+class Kind:
+    """A window a plugin keeps on the saved desktop (:func:`register_kind`)."""
+
+    #: ``plugin:NAME`` as the file stores it.
+    name: str
+    #: What is a window of this kind.
+    cls: type
+    #: ``save(window)``: what to keep, a ``dict`` of JSON values -- or None to keep nothing.
+    save: Callable[[Any], dict[str, Any] | None]
+    #: ``make(desktop, state)``: the window kept as *state* said, **not yet
+    #: on the desktop**, or None when it cannot be made now.  May be ``async``.
+    make: Callable[[Any, dict[str, Any]], Any]
+    owner: str = ""
+
+
+#: The windows plugins keep, by kind name.
+KINDS: dict[str, Kind] = {}
+
+
+def register_kind(name: str, cls: type, save: Callable[[Any], dict[str, Any] | None],
+                  make: Callable[[Any, dict[str, Any]], Any], *, owner: str = "") -> Kind:
+    """Keep every window of *cls* on the saved desktop (Save desktop,
+    *Autosave desktop*) and make it again when the desktop is restored.
+
+    *name* is the kind as the file stores it and starts with ``plugin:``;
+    ``ValueError`` for another or one in use.  *save* and *make* are
+    :class:`Kind`'s: what either raises is reported (``errors.log``) and
+    costs that one window, not the desktop.  Both run on the loop.  A
+    desktop saved while the plugin is not loaded has no windows of it, and
+    the next save does not bring them back.  Undone by :func:`unregister_kind`.
+    """
+    if not name.startswith("plugin:") or len(name) == len("plugin:"):
+        raise ValueError(f"a plugin's window kind is called plugin:NAME, not {name!r}")
+    if name in KINDS:
+        raise ValueError(f"there is a window kind called {name!r} already")
+    KINDS[name] = Kind(name, cls, save, make, owner)
+    return KINDS[name]
+
+
+def unregister_kind(name: str) -> None:
+    KINDS.pop(name, None)
+
+
+def _report(error: BaseException, kind: Kind, what: str) -> None:
+    from navkit.hooks import HOOKS
+
+    HOOKS.report(error, f"{what} a {kind.name} window on the saved desktop")
+
+
+def _kept_by_plugin(window: Any, kept: dict[str, Any]) -> dict[str, Any] | None | bool:
+    """*kept* filled in for *window* when a plugin's kind owns it, None to
+    leave it out, or False when none does."""
+    for kind in KINDS.values():
+        if isinstance(window, kind.cls):
+            try:
+                state = kind.save(window)
+                if state is None:
+                    return None
+                json.dumps(state)
+            except Exception as error:
+                _report(error, kind, "keeping")
+                return None
+            kept.update(kind=kind.name, plugin=state)
+            return kept
+    return False
 
 
 # -- what is kept --------------------------------------------------------------------------
@@ -184,6 +258,10 @@ def _window(window: Any) -> dict[str, Any] | None:
     from navigator.widgets.viewer.file_window import FileWindow
 
     kept: dict[str, Any] = {"rect": window_values(window)}
+    if KINDS:
+        found = _kept_by_plugin(window, kept)
+        if found is not False:
+            return found
     if isinstance(window, Manager):
         replacement = window.replacement
         kept.update(
@@ -383,6 +461,8 @@ def _manager(desktop: Any, kept: dict[str, Any], dirs: tuple[Path, Path] | None)
 async def _make(desktop: Any, kept: dict[str, Any], dirs: tuple[Path, Path] | None) -> Any:
     """One window from *kept*, opened on *desktop*; None if it cannot be."""
     kind = kept.get("kind")
+    if isinstance(kind, str) and kind.startswith("plugin:"):
+        return await _plugin_window(desktop, kept, kind)
     if kind == "manager":
         return _manager(desktop, kept, dirs)
     if kind == "project":
@@ -444,6 +524,23 @@ async def _make(desktop: Any, kept: dict[str, Any], dirs: tuple[Path, Path] | No
 
         return desktop.open(VolumesWindow(show_all=bool(kept.get("all")), show_free=bool(kept.get("free"))))
     return None
+
+
+async def _plugin_window(desktop: Any, kept: dict[str, Any], name: str) -> Any:
+    """A window of a plugin's kind from *kept*, opened on *desktop*; None
+    when no plugin has the kind now, or it could not be made."""
+    kind = KINDS.get(name)
+    state = kept.get("plugin")
+    if kind is None or not isinstance(state, dict):
+        return None
+    try:
+        window = kind.make(desktop, state)
+        if inspect.isawaitable(window):
+            window = await window
+        return desktop.open(window) if window is not None else None
+    except Exception as error:
+        _report(error, kind, "making")
+        return None
 
 
 async def _database(desktop: Any, kept: dict[str, Any]) -> Any:

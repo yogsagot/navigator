@@ -71,6 +71,28 @@ def root() -> Traversable:
     return Path(str(package)).parent / "docs"
 
 
+#: Pages that are not Navigator's, by the first part of their name: a plugin's
+#: ``plugin-NAME`` maps to a directory laid out as ``docs/`` is, one directory a
+#: language (:func:`register_root`).
+ROOTS: dict[str, Traversable] = {}
+
+
+def register_root(prefix: str, base: Traversable | Path) -> None:
+    """Pages named ``PREFIX/...`` are read from *base*, which holds a
+    directory per language -- ``en/intro.md``, ``lv/intro.md`` -- as ``docs/``
+    does, English the fallback.  A topic id ``PREFIX/intro.md#heading`` names
+    one for a window's ``help_topic``; a link between the plugin's pages is
+    relative, and so stays inside.  ``ValueError`` for a prefix in use or one
+    that is not a single name."""
+    if not prefix or "/" in prefix or prefix in (".", "..") or prefix in ROOTS:
+        raise ValueError(f"{prefix!r} cannot be the prefix of a help root")
+    ROOTS[prefix] = base
+
+
+def unregister_root(prefix: str) -> None:
+    ROOTS.pop(prefix, None)
+
+
 def split(topic: str) -> tuple[str, str]:
     """A topic id as its page and its anchor (``""`` for the top)."""
     name, _, anchor = topic.partition("#")
@@ -109,6 +131,10 @@ def _find(name: str, language: str) -> tuple[Traversable, str] | None:
     if not name or parts[0] in ("..", "", "."):
         return None
     base = root()
+    if parts[0] in ROOTS:
+        base, parts = ROOTS[parts[0]], parts[1:]
+        if not parts:
+            return None
     for code in _languages(language):
         found = base.joinpath(code, *parts)
         if found.is_file():

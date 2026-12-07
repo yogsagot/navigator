@@ -41,8 +41,9 @@ way it did.
 
 from __future__ import annotations
 
+import asyncio
 import sys
-from collections.abc import Callable, Iterable, Mapping
+from collections.abc import Awaitable, Callable, Iterable, Mapping
 from dataclasses import dataclass
 from typing import TYPE_CHECKING, Any, ClassVar
 
@@ -271,6 +272,53 @@ def own_keys(cls: type, base: type) -> dict[str, Binding]:
     return default_keys(cls, base)
 
 
+#: Keys added to a class from outside -- a plugin's -- as ``{cls: {key:
+#: (binding, owner)}}``.  They fill keys the class leaves free and **never take
+#: one**: what the class binds, or the user rebinds (:func:`override_keys`), wins.
+_ADDED: dict[type, dict[str, tuple[Binding, str]]] = {}
+
+
+def add_keys(cls: type, table: Mapping[str, Binding], *, owner: str = "") -> list[str]:
+    """Bind *table*'s keys on *cls* as well, for *owner*: the canonical keys added.
+
+    For code that is not the class's -- a plugin giving a file panel a key.
+    Refused with :class:`KeyTableError`, and nothing added, for a key *cls*
+    binds already (its own, an ancestor's or a rebinding's: the first holder
+    keeps it) or a table :func:`check_table` refuses; the user's keys always
+    win, since an addition only fills what is free.  Taken back with
+    :func:`remove_keys`.  Not listed in Options > Key bindings, which shows
+    what a class declares.
+    """
+    added = check_table(f"{cls.__name__} (added)", table)
+    current = key_table(cls)
+    taken = [key for key in added if key in current]
+    if taken:
+        raise KeyTableError(
+            f"{cls.__name__}: {', '.join(repr(key) for key in taken)} "
+            f"{'is' if len(taken) == 1 else 'are'} bound already"
+        )
+    check_table(cls.__name__, {**current, **added})
+    kept = _ADDED.setdefault(cls, {})
+    for key, binding in added.items():
+        kept[key] = (binding, owner)
+    return list(added)
+
+
+def remove_keys(owner: str, cls: type | None = None) -> int:
+    """Every key *owner* added (:func:`add_keys`), to *cls* alone if given, gone; how many."""
+    gone = 0
+    for klass in [cls] if cls is not None else list(_ADDED):
+        kept = _ADDED.get(klass)
+        if not kept:
+            continue
+        for key in [key for key, (_, who) in kept.items() if who == owner]:
+            del kept[key]
+            gone += 1
+        if not kept:
+            del _ADDED[klass]
+    return gone
+
+
 def key_table(cls: type) -> dict[str, Binding]:
     """Every key *cls* binds, with a subclass's binding winning over its base's.
 
@@ -287,9 +335,11 @@ def key_table(cls: type) -> dict[str, Binding]:
         if override is not None:
             base, table = override
             merged = key_table(base) | table
-            continue
-        for spec, binding in vars(klass).get("keys", {}).items():
-            merged[_normal_spec(spec)] = binding
+        else:
+            for spec, binding in vars(klass).get("keys", {}).items():
+                merged[_normal_spec(spec)] = binding
+        for key, (binding, _owner) in _ADDED.get(klass, {}).items():
+            merged.setdefault(key, binding)
     return merged
 
 
@@ -336,17 +386,131 @@ def chain(app: Application, start: Widget | None = None) -> Iterable[Any]:
     yield app
 
 
+# -- commands from outside --------------------------------------------------------
+
+
+@dataclass(frozen=True, eq=False)
+class Extension:
+    """A command somebody outside the widget tree runs -- a plugin's -- with
+    the three answers a widget gives for one: whether it can run now
+    (*enables*, and *refusal* for the reason), and whether it is a toggle that
+    is on (*checks*).  Each is called with ``(app, command)``; *handler* is an
+    ``async def`` that does the work and returns whether it did."""
+
+    command: type[Command]
+    handler: Callable[[Application, Command], Awaitable[Any]]
+    enables: Callable[[Application, Command], bool] | None = None
+    refusal: Callable[[Application, Command], str] | None = None
+    checks: Callable[[Application, Command], bool | None] | None = None
+    owner: str = ""
+
+
+#: The commands run from outside, by class.
+EXTENSIONS: dict[type, Extension] = {}
+
+
+def extend(command: type[Command], handler: Callable[[Application, Command], Awaitable[Any]], *,
+           enables: Callable[[Application, Command], bool] | None = None,
+           refusal: Callable[[Application, Command], str] | None = None,
+           checks: Callable[[Application, Command], bool | None] | None = None,
+           owner: str = "") -> Extension:
+    """Have *handler* run *command*, wherever it is asked for.
+
+    For a command no widget handles: a menu item, a key (:func:`add_keys`) or
+    the command palette asks for it like any other, and it is greyed out like
+    any other.  **A widget on the way from the focus that has the command's own
+    handler is asked first and decides** (see :func:`target`), so this cannot
+    take over a command Navigator runs.  *handler* is held to ``async def``,
+    as every handler is; one that raises is reported (``navkit.hooks``) and
+    counts as run.  Undone by :func:`unextend`.
+    """
+    if not (isinstance(command, type) and issubclass(command, Command)):
+        raise TypeError(f"{command!r} is not a Command class")
+    if not asyncio.iscoroutinefunction(handler):
+        raise TypeError(f"the handler of {command.__name__} must be `async def`; every handler is awaited")
+    if command in EXTENSIONS:
+        taken = EXTENSIONS[command].owner
+        raise ValueError(f"{command.__name__} is run already" + (f" by {taken}" if taken else ""))
+    found = EXTENSIONS[command] = Extension(command, handler, enables, refusal, checks, owner)
+    return found
+
+
+def unextend(command: type[Command], owner: str | None = None) -> bool:
+    """*command* no longer run from outside (only if *owner* is the one that
+    extended it, when given); whether it was."""
+    found = EXTENSIONS.get(command)
+    if found is None or (owner is not None and found.owner != owner):
+        return False
+    del EXTENSIONS[command]
+    return True
+
+
+def remove_extensions(owner: str) -> int:
+    """Every command *owner* extended, taken back; how many."""
+    mine = [found.command for found in EXTENSIONS.values() if found.owner == owner]
+    for command in mine:
+        del EXTENSIONS[command]
+    return len(mine)
+
+
+class _Runner:
+    """What :func:`target` answers with for an :class:`Extension`: the same
+    three questions a widget answers, and the work.  What the extension's
+    functions raise is reported and means *no*, *nothing* or *done*, never a
+    failure of the paint that asked."""
+
+    def __init__(self, app: Application, extension: Extension) -> None:
+        self.app = app
+        self.extension = extension
+
+    def _ask(self, function: Callable[..., Any] | None, command: Command, default: Any) -> Any:
+        if function is None:
+            return default
+        try:
+            return function(self.app, command)
+        except Exception as error:
+            from navkit.hooks import HOOKS
+
+            HOOKS.report(error, f"{self.extension.command.__name__} of {self.extension.owner or 'unnamed'}")
+            return None
+
+    def refusal(self, command: Command) -> str:
+        return str(self._ask(self.extension.refusal, command, "") or "")
+
+    def enables(self, command: Command) -> bool:
+        if self.refusal(command):
+            return False
+        return bool(self._ask(self.extension.enables, command, True))
+
+    def checks(self, command: Command) -> bool | None:
+        return self._ask(self.extension.checks, command, None)
+
+    async def run(self, command: Command) -> bool:
+        try:
+            await self.extension.handler(self.app, command)
+        except Exception as error:
+            from navkit.hooks import HOOKS
+
+            HOOKS.report(error, f"{self.extension.command.__name__} of {self.extension.owner or 'unnamed'}")
+        return True
+
+
 def target(app: Application, command: Command, start: Widget | None = None) -> Any:
     """Whoever would run *command* now, or None if it is disabled.
 
     The nearest object on :func:`chain` with a handler decides: it runs the
     command unless its ``enables`` says no, and a no from it is final.  Asking
     further out would let a distant handler answer for a command the nearer
-    one has just declared impossible here.
+    one has just declared impossible here.  A command no one on the chain
+    handles falls to :func:`extend`'s, when it has one.
     """
     for candidate in chain(app, start):
         if getattr(candidate, command.handler, None) is not None:
             return candidate if candidate.enables(command) else None
+    extension = EXTENSIONS.get(type(command))
+    if extension is not None:
+        runner = _Runner(app, extension)
+        return runner if runner.enables(command) else None
     return None
 
 
@@ -371,6 +535,9 @@ def disabled_reason(
                 return ""
             refusal = getattr(candidate, "refusal", None)
             return refusal(command) if refusal is not None else ""
+    extension = EXTENSIONS.get(type(command))
+    if extension is not None:
+        return _Runner(app, extension).refusal(command)
     return ""
 
 
@@ -395,8 +562,11 @@ async def run(
     event.
     """
     command = command_of(binding)
-    if target(app, command, start) is None:
+    runner = target(app, command, start)
+    if runner is None:
         return False
+    if isinstance(runner, _Runner):
+        return await runner.run(command)
     first = origin(app, start)
     if first is not None:
         return await first.emit(command)

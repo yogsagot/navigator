@@ -1,14 +1,14 @@
 ---
 name: navigator-plugins
-description: Plugins and hooks -- navkit/hooks.py (HOOKS, declare, Hooks.on/before/after/fire, Call, Veto, Subscription, owners, phases), navml/hooks.py and navigator/lib/plugins/hooks.py (every hook declared and its payload), navigator/lib/plugins/__init__.py (Plugins.discover/register/start/stop, Host, the navigator.plugins entry-point group, plugins/ beside navigator.ini, navigator_plugins.NAME), the `[plugins]` section (`enabled`, `disabled`, read by `configured()` from `SETTINGS.extras`) and --no-plugins, main()'s load_plugins and Navigator.on_start/on_stop, and where each hook is fired (copy/move/erase/mkdir/rename pipelines, Panel._apply, Desktop, Settings.save, SESSIONS). Use when adding a hook point, a Host method, or anything a plugin needs from Navigator.
+description: Plugins and hooks -- navkit/hooks.py (HOOKS, declare, Hooks.on/before/after/fire, Call, Veto, Subscription, owners, phases), navml/hooks.py and navigator/lib/plugins/hooks.py (every hook declared and its payload), navigator/lib/plugins/__init__.py (Plugins.discover/register/start/stop, Host, the navigator.plugins entry-point group, plugins/ beside navigator.ini, navigator_plugins.NAME), the `[plugins]` section (`enabled`, `disabled`, read by `configured()` from `SETTINGS.extras`) and --no-plugins, main()'s load_plugins and Navigator.on_start/on_stop, where each hook is fired (copy/move/erase/mkdir/rename pipelines, Panel._apply, Desktop, Settings.save, SESSIONS), and the Host.register_* registries: navkit.commands extend/add_keys, settings.register_section, keybindings.register_table, desktop_state.register_kind, scheme.register_sheet, pages.register_root, menu items. Use when adding a hook point, a Host method, a registry, or anything a plugin needs from Navigator.
 ---
 
 # Plugins and hooks
 
-Not DN's: DOS Navigator had none. **Step 1 and 2 of the plugin work are here** (loader and hook bus); the registries a plugin
-also needs (settings sections, key-binding tables, desktop-state kinds, link protocols, archive readers, viewer modes,
-panel columns, popup contributions) are still hard-coded -- see the evaluation in `~/.claude/plans/` and the table in
-*What is still closed* below.
+Not DN's: DOS Navigator had none. **Steps 1-3 of the plugin work are here**: the loader, the hook bus and the first
+registries (commands, keys, settings sections, key tables, desktop-state kinds, stylesheets, help roots, menu items). The
+domain registries (link protocols, archive readers, viewer modes, panel columns, popup contributions, Settings dialog
+pages) are still hard-coded -- see *What is still closed* below.
 
 ## The contract with a plugin author
 
@@ -46,6 +46,27 @@ group or in `plugins/` beside `navigator.ini` (`name.py` or `name/__init__.py`, 
   A test waiting for a file to exist must wait for the **`after` hook** when it asserts on it, or `NAVIGATOR_SLOW_THREADS`
   makes it fail.
 
+## Registering (step 3): `Host` methods and the module functions under them
+
+Every `Host.register_*` records its undo, so `Plugins.stop` (or a failed `register`/`start`) takes it all away; each
+checks that the name is the plugin's own (`Host._named`: the slug -- its name with non-word characters as `_` -- or the
+slug and `_NAME`).
+
+| Host method | Registry | Notes |
+|---|---|---|
+| `register_command(cmd, async handler(app, command), enables=, refusal=, checks=)` | `navkit.commands.extend` / `EXTENSIONS` | Consulted by `commands.target` **only when no widget on the chain has the command's handler**, so it cannot take over a command Navigator runs. `target` answers with a `_Runner`; `run`, `checked` and `disabled_reason` know it. What the functions raise is reported (`HOOKS.report`) and means no / nothing / done. Menu items, keys and the palette find it like any command |
+| `register_keys(cls, {key: cmd})` | `commands.add_keys` / `_ADDED` | **Fills free keys only** (`KeyTableError` otherwise); `key_table` applies `_ADDED` with `setdefault` after a class's own or overridden table, so a user's rebinding and `keybindings.ini` always win. Not in Options > Key bindings |
+| `register_key_table(name, title, cls)` | `keybindings.register_table` / `TABLES` | `name` is `plugin_<slug>[_x]`, `cls` at the top of its module; applies that section of the file at once. `read()` stays silent about an unknown `plugin_*` section; **a plugin absent when the dialog saves loses its section** |
+| `register_section(cls)` | `settings.register_section` / `SECTIONS` | rebinds the module's `SECTIONS`, `setattr`s `SETTINGS`, replays `SETTINGS.extras[name]`; `unregister_section` puts the values back into extras as text. Not in a setup dialog |
+| `register_window_kind(name, cls, save, make)` | `desktop_state.register_kind` / `KINDS` | kind stored as `plugin:<plugin>:<name>`, state under `"plugin"` (must be JSON; checked with `json.dumps` when saved). `make(desktop, state)` returns an **unopened** window, may be `async`; `_plugin_window` opens it. Errors cost that window only. **`Navigator.on_stop` saves the desktop before stopping the plugins**, because stopping unregisters the kinds. A window of a plugin that is not loaded is dropped, and the next save does not bring it back |
+| `register_stylesheet(name, Path or text)` | `scheme.register_sheet` / `PLUGIN_SHEETS` | loaded after the theme and before the user's palette, in `load_scheme` and `theme_sources` (Options > Colors). **Call it in `register`**: a scheme already made is not made again. A sheet that will not read or parse (`StylesheetError.filename` names it) is dropped into `SHEET_PROBLEMS` and `errors.log`, the rest load |
+| `register_help(base)` | `pages.register_root` / `ROOTS` | pages named `plugin-<name>/...` read from `base/<lang>/...`, English the fallback; topic ids and screenshots work; the contents page does not list them |
+| `add_menu_item/submenu/line(menu, ...)` | `MenuContainer.add_*` | removed again when the plugin goes; call from `start` (the menu exists) |
+| `register_package(pkg)` | `navml.register` + `i18n.register_package` | step 1 |
+
+There is deliberately **no window-by-name registry**: `app.shell.desktop.open(window)` already opens a plugin window, and
+`register_window_kind`'s `make` covers restoring one.
+
 ## Where each hook fires
 
 | Hook | Fired from |
@@ -64,6 +85,6 @@ group or in `plugins/` beside `navigator.ini` (`name.py` or `name/__init__.py`, 
 
 ## What is still closed (later steps)
 
-Settings `SECTIONS` and the Settings dialog's pages, `keybindings.TABLES`, `desktop_state` (plugin windows are dropped
-on save), window opening by name, help roots, extra stylesheets, `SCHEMES`/`FAMILIES`/the Link menu and connect dialog,
-archive readers, F3's dispatch, panel columns and `DirEntry`, undo record types, popup menus, layered `.ini` data.
+The Settings dialog's pages, `SCHEMES`/`FAMILIES`/the Link menu and connect dialog, archive readers, F3's dispatch,
+panel columns and `DirEntry`, undo record types, popup menus (panel context menu, bookmarks box, F2 user menu), layered
+`.ini` data (highlight/lsp/extensions/viewers).
