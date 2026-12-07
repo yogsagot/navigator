@@ -213,8 +213,11 @@ class Navigator(Application):
         if SETTINGS.startup.auto_user_menu:
             self.shell.spawn(self.shell.user_menu())
         # Last, so a plugin finds the whole desktop -- the menu, the panels,
-        # what a saved desktop brought back -- and a slow one holds up nothing before it.
-        await self._start_plugins()
+        # what a saved desktop brought back.  Started, not awaited: ``on_start``
+        # runs before the frame loop, so awaiting here would hold the first
+        # frame for as long as the slowest plugin's ``start`` -- and one that
+        # waited on the loop (a dialog, a progress box) would wait for ever.
+        self.shell.spawn(self._start_plugins())
 
     async def _start_plugins(self) -> None:
         """Every registered plugin's ``start(app)``; what failed is said in a
@@ -953,7 +956,8 @@ def load_plugins(disabled: bool = False) -> Any:
     enabled, left_out = configured(SETTINGS.extras.get("plugins", {}))
     if disabled or not enabled:
         return Plugins()
-    plugins = Plugins.discover(disabled=left_out)
+    # The installed ones' entry points, kept between starts (``plugins.installed``).
+    plugins = Plugins.discover(disabled=left_out, cache=cache_dir() / "plugins.json")
     plugins.register()
     for problem in plugins.problems:
         print(f"nav: {problem}", file=sys.stderr)
@@ -1157,6 +1161,9 @@ def main(argv: list[str] | None = None) -> int:
     scheme, problem = user_scheme(theme, unmarked=appearance.theme)
     if problem is not None:
         print(f"nav: {problem}; the palette is left out", file=sys.stderr)
+    # A plugin's stylesheet that would not load (``scheme.register_sheet``).
+    for problem in scheme_module.SHEET_PROBLEMS:
+        print(f"nav: {problem}", file=sys.stderr)
 
     # A theme that names its colours is transcribing a palette that left the
     # VGA registers alone, so `blue' means the value that adapter held and not

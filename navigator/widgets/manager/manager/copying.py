@@ -16,7 +16,7 @@ from navkit.i18n import tr, tr_n
 
 from navml.widgets.dialog.dialog import Dialog
 
-from navigator.lib.plugins import hooks as _hooks  # noqa: F401 -- declares file.copy, file.move
+from navigator.lib.plugins.hooks import refusal_text
 from navigator.widgets.manager.commands import Copy, Delete
 from navigator.widgets.manager.panel import Panel
 from navigator.widgets.manager.panel.drag import Dropped, label_for
@@ -327,18 +327,20 @@ class Copying(_Base):
 
         app = self.application
         hook = "file.move" if move else "file.copy"
-        # A plugin's say, once the dialog is answered (not for Undo's own run,
-        # which takes back what was allowed): it may refuse, or change what is
-        # copied and where.  A request of *pairs* (Synchronize) names its own.
+        # A request of *pairs* (Synchronize, Undo) names each source's own
+        # destination: the plugins are told them, and may not change them.
+        pairs = list(request.pairs) if request.pairs is not None else None
+        # A plugin's say, once the dialog is answered -- not for Undo's own
+        # run (*record* false), which takes back what was allowed: it may
+        # refuse, or change what is copied and where.
         if record:
-            paired = request.pairs is not None
             asked = await HOOKS.before(
-                hook, panel=panel, target=request.target,
-                sources=[source for source, _ in request.pairs] if paired else list(request.sources))
+                hook, panel=panel, target=request.target, pairs=pairs,
+                sources=[source for source, _ in pairs] if pairs is not None else list(request.sources))
             if asked.vetoed:
                 self._refused(asked, tr("Move") if move else tr("Copy"))
                 return False
-            if not paired:
+            if pairs is None:
                 request.sources, request.target = list(asked["sources"]), asked["target"]
         job = filecopy.CopyJob()
         work = asyncio.ensure_future(asyncio.to_thread(filecopy.run, request, job, here))
@@ -360,9 +362,11 @@ class Copying(_Base):
                     UNDO.push(undo_history.Copied(tuple(job.copied), job.overwritten))
         if done_into is not None:
             done_into.extend(done)
-        if record:
-            await HOOKS.after(hook, panel=panel, target=request.target, sources=list(request.sources),
-                              done=list(done), stopped=job.stopped)
+        # Told, not awaited: an observer does not hold up the panels' update.
+        # Undo's run too (``undo``), which an observer has to hear of.
+        HOOKS.fire(hook, panel=panel, target=request.target, pairs=pairs,
+                   sources=[source for source, _ in pairs] if pairs is not None else list(request.sources),
+                   done=list(done), stopped=job.stopped, undo=not record)
         # The window may have closed while the copy was in the background.
         # A panel showing where the first source went lands on it there --
         # or, packed into an archive (Shift+F1), on the archive.
@@ -408,10 +412,11 @@ class Copying(_Base):
 
     def _refused(self, call: Any, title: str) -> None:
         """What a plugin's refusal (``call``, a vetoed ``before``) says, in a
-        toast under *title* -- the plugin's own words; none, nothing."""
+        toast under *title*: the plugin's own words, or its name when it gave
+        none -- a refusal is never silent."""
         toast = getattr(getattr(self.application, "root", None), "toast", None)
-        if call.reason and toast is not None:
-            toast(call.reason, title=title)
+        if toast is not None:
+            toast(refusal_text(call), title=title)
 
     async def _watch_copy(self, work: asyncio.Future[Any], job: Any, move: bool, *,
                           subject: str = "", base: str = "") -> None:

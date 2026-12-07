@@ -169,8 +169,9 @@ class Erasing(_Base):
                                   background=lambda: (job.done, max(1, job.total), relative_to(job.path, base)),
                                   title=tr("Erase"), subject=job_subject("erase", request.sources))
             done = await work
-            if record:
-                await HOOKS.after("file.erase", sources=list(request.sources), trash=request.trash, done=list(done))
+            # Told, not awaited -- and Undo's run too (``undo``).
+            HOOKS.fire("file.erase", sources=list(request.sources), trash=request.trash, done=list(done),
+                       undo=not record)
             return done
         finally:
             if not work.done():

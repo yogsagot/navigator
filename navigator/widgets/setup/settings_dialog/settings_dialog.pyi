@@ -22,17 +22,13 @@ from navigator.widgets.setup.system_setup_page import SystemSetupPage
 from navigator.widgets.setup.tools_page import ToolsPage
 from navigator.widgets.setup.viewer_types_page import ViewerTypesPage
 
-from collections.abc import Callable
-from dataclasses import dataclass
 from typing import Any
 from navkit.reactive import bind, unbind
 from navkit.widget import Widget
 from navkit.events import Event
 from navml.widgets.dialog.commands import Help
 from navigator.settings import SETTINGS
-
-
-class AddedPage(object): ...
+from navigator.widgets.setup.added_pages import ADDED_PAGES, report as _report
 
 
 class SettingsDialog(Dialog, _Component):

@@ -150,7 +150,15 @@ async def save_as(host: Any) -> None:
 
     target: Any = place.local if place.is_local else place
     append = False
-    if await asyncio.to_thread(there):
+    exists = await asyncio.to_thread(there)
+    from navigator.lib.plugins.hooks import ask_write, refusal_text, told_written
+
+    # A plugin's say (``file.write``), before the overwrite question.
+    asked = await ask_write(target, "viewer", exists=exists)
+    if asked.vetoed:
+        await Dialog(title=tr("Error"), prompt=refusal_text(asked), buttons="ok").execute(app)
+        return
+    if exists:
         query = Dialog(title=tr("Warning"),
                        prompt=tr("File {name}\nalready exists.\nOK to overwrite it?").format(name=target.name),
                        buttons="yes-no-cancel")
@@ -190,6 +198,7 @@ async def save_as(host: Any) -> None:
             from navigator.lib.drives import archive
 
             await asyncio.to_thread(archive.release_unheld, place.outer)
+    told_written(target, "viewer", exists)
     from navigator.widgets.editor.edit_window.edit_window import FileSaved
 
     await host.emit(FileSaved(target))

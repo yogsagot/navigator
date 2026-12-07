@@ -96,20 +96,22 @@ class Renaming(_Base):
         app = self.application
         old = entry.name
         here = Location.of(entry.directory) if entry.directory is not None else panel.location
+        if "/" not in new:
+            # A plugin's say: refuse, or give the file another name -- which
+            # is held to the same rule below as the user's.
+            asked = await HOOKS.before("file.rename", pairs=[(here, old, new)])
+            if asked.vetoed:
+                self._refused(asked, tr("Rename"))
+                return
+            if not asked["pairs"]:
+                return
+            here, old, new = asked["pairs"][0]
         if "/" in new:
             await Dialog(title=tr("Error"),
                          prompt=tr("Could not rename {old}\nto {new}: {reason}").format(
                              old=old, new=new, reason=tr("a name cannot hold a /")),
                          buttons="ok").execute(app)
             return
-        # A plugin's say: refuse, or give the file another name.
-        asked = await HOOKS.before("file.rename", pairs=[(here, old, new)])
-        if asked.vetoed:
-            self._refused(asked, tr("Rename"))
-            return
-        if not asked["pairs"]:
-            return
-        here, old, new = asked["pairs"][0]
         taken = "a file of that name is already there"
         as_root = False
 
@@ -152,7 +154,7 @@ class Renaming(_Base):
             return
 
     async def _after_renames(self, panel: Panel, renamed: Sequence[tuple[Location, str, str]],
-                             at: tuple[Location, str] | None = None) -> None:
+                             at: tuple[Location, str] | None = None, *, undo: bool = False) -> None:
         """What *panel* knows of files renamed, ``(place, old, new)`` each: a
         listing's entries and the tags take the new names, an editor holding
         one hears of it, and the panel -- the cursor on *at* if given -- and
@@ -189,7 +191,8 @@ class Renaming(_Base):
                 cursor_key = key(None, at[1])
         if marked != panel.marked:
             panel.marked = frozenset(marked)
-        await HOOKS.after("file.rename", pairs=list(renamed))
+        # Told, not awaited; *undo* when this was Undo putting names back.
+        HOOKS.fire("file.rename", pairs=list(renamed), undo=undo)
         for place, _old, new in renamed:
             if place.is_local:
                 await self.emit(FileSaved(place.local / new))

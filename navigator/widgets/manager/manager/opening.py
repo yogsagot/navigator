@@ -13,6 +13,7 @@ import shlex
 from pathlib import Path
 from typing import TYPE_CHECKING, Any
 
+from navkit.hooks import HOOKS
 from navkit.i18n import tr
 
 from navml.widgets.dialog.dialog import Dialog
@@ -22,6 +23,7 @@ from navigator.lib.config.file_history import open_editor, open_viewer
 from navigator.lib.config.associations import EDITORS, VIEWERS
 from navigator.lib.drives import Location, drive_of
 from navigator.lib.drives.location import shown
+from navigator.lib.plugins import hooks as _hooks  # noqa: F401 -- declares file.attributes
 from navigator.settings import SETTINGS
 from navigator.widgets.manager.manager.helpers import action_caption
 
@@ -79,6 +81,11 @@ class Opening(_Base):
         request = await AttrDialog(entries=entries, here=here, facts=facts).execute(app)
         if request is None:
             return
+        # A plugin's say: it may refuse (the request says what would change).
+        asked = await HOOKS.before("file.attributes", sources=list(request.sources), request=request)
+        if asked.vetoed:
+            self._refused(asked, tr("Attributes"))
+            return
         job = fileattr.AttrJob()
         work = asyncio.ensure_future(asyncio.to_thread(fileattr.run, request, job))
 
@@ -97,6 +104,7 @@ class Opening(_Base):
         try:
             await self._watch_job(work, job, make_box, refresh, self._answer_erase_question)
             done = await work
+            HOOKS.fire("file.attributes", sources=list(request.sources), request=request, done=list(done))
         finally:
             if not work.done():
                 job.stop()

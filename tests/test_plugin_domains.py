@@ -13,45 +13,8 @@ import pytest
 from navkit.hooks import HOOKS
 
 from navigator.__main__ import Navigator
-from navigator.lib.plugins import PACKAGE, Plugins
+from navigator.lib.plugins import Plugins
 from tests.conftest import FakeTerminal, Until, run_app
-
-
-@pytest.fixture(autouse=True)
-def _clean():
-    """Nothing a test registers outlives it."""
-    from navigator.lib.appearance import filetypes, panel_extras
-    from navigator.lib.config import associations
-    from navigator.lib.drives import archive, location, sessions
-    from navigator.lib.viewer import registry
-
-    before = {
-        "schemes": dict(sessions.SCHEMES), "protocols": dict(sessions.PROTOCOLS), "hints": dict(sessions.EXTRA_HINT),
-        "links": list(sessions.LINK_ENTRIES), "as_written": set(location.AS_WRITTEN),
-        "readers": list(archive.READERS), "read_only": list(archive.READ_ONLY_KINDS),
-        "extras": dict(filetypes._archive_extras), "layers": {k: list(v) for k, v in associations.LAYERS.items()},
-        "viewers": list(registry.VIEWERS), "formats": dict(registry.MARKUP_FORMATS),
-        "columns": dict(panel_extras.COLUMNS), "decorations": dict(panel_extras.DECORATIONS),
-    }
-    yield
-    sessions.SCHEMES.clear(), sessions.SCHEMES.update(before["schemes"])
-    sessions.PROTOCOLS.clear(), sessions.PROTOCOLS.update(before["protocols"])
-    sessions.EXTRA_HINT.clear(), sessions.EXTRA_HINT.update(before["hints"])
-    sessions.LINK_ENTRIES[:] = before["links"]
-    location.AS_WRITTEN.clear(), location.AS_WRITTEN.update(before["as_written"])
-    archive.READERS[:] = before["readers"]
-    archive.READ_ONLY_KINDS[:] = before["read_only"]
-    filetypes._archive_extras.clear(), filetypes._archive_extras.update(before["extras"])
-    filetypes._reindex_archives()
-    associations.LAYERS.clear(), associations.LAYERS.update(before["layers"])
-    associations.layer_revision += 1
-    registry.VIEWERS[:] = before["viewers"]
-    registry.MARKUP_FORMATS.clear(), registry.MARKUP_FORMATS.update(before["formats"])
-    panel_extras.COLUMNS.clear(), panel_extras.COLUMNS.update(before["columns"])
-    panel_extras.DECORATIONS.clear(), panel_extras.DECORATIONS.update(before["decorations"])
-    archive.close_all()
-    for name in [n for n in sys.modules if n == PACKAGE or n.startswith(PACKAGE + ".")]:
-        del sys.modules[name]
 
 
 def navigator(path: Path) -> Navigator:
@@ -484,7 +447,8 @@ def test_a_decoration_takes_a_cell_where_it_applies_and_draws_its_mark(tmp_path)
         panel_extras.unregister_decoration("plugin_p_flag")
 
     run_app(app, [Until(lambda a: a.manager.left.items), look, lambda a: seen.update(after=a.manager.left.git_cells)])
-    assert seen["cells"] == seen["decoration"] == 1 and seen["marks"] == [("!", "modified"), None]
+    # Its cell and, with no git letter there, a blank before the divider.
+    assert seen["cells"] == seen["decoration"] == 2 and seen["marks"] == [("!", "modified"), None]
     assert seen["after"] == 0
 
 

@@ -21,8 +21,8 @@ software developer's manual, which does not exist yet. Until it does, `PLUGINS.m
 ## The contract with a plugin author
 
 A plugin is a module or package with up to three optional functions: `register(host)` (before any screen -- subscribe,
-add catalogues), `start(app)` (desktop up -- add menu items, commands, windows; sync or `async`) and `stop(app)` (first
-on the way out, desktop still there). **A plugin with `.nml` ships its generated `*_nml.py` and `.pyi`**
+add catalogues), `start(app)` (desktop up -- add menu items, commands, windows; sync or `async`) and `stop(app)` (on the
+way out, after the desktop is saved, the desktop still there). **A plugin with `.nml` ships its generated `*_nml.py` and `.pyi`**
 (`python -m navml build`); Navigator never compiles markup at load time. Found in the `navigator.plugins` entry-point
 group or in `plugins/` beside `navigator.ini` (`name.py` or `name/__init__.py`, imported as `navigator_plugins.name`).
 
@@ -35,6 +35,20 @@ group or in `plugins/` beside `navigator.ini` (`name.py` or `name/__init__.py`, 
 - **A plugin never stops Navigator**: every call into one (`import`, `register`, `start`, `stop`, a hook handler) is
   caught, written to `errors.log` and the plugin dropped (its hooks too, `Host.close`). Before the screen is up the
   problem is also printed; after, `Navigator._start_plugins` toasts it.
+- **`start` is spawned, never awaited in `on_start`**: `Application.run_async` awaits `on_start()` *before*
+  `_main_loop()`, so awaiting there held the first frame for the slowest plugin and deadlocked one that waited on the
+  loop (a dialog). A test: `test_a_slow_async_start_does_not_hold_up_the_first_frame`.
+- **Discovery costs nothing at a warm start**: `importlib.metadata` is never imported at module level (~6.5 ms; `__main__`
+  avoids it too) and `plugins.installed()` keeps the entry points in `cache_dir()/plugins.json`, keyed on the
+  mtime of each `site-packages`/`dist-packages` directory on `sys.path` (installing or removing a package changes it;
+  the current directory `python -m` puts first is left out, or every `cd` would miss). Warm: ~0.1 ms; cold ~11 ms.
+  First frame on a pty measured against the commit before the plugin work: 267-283 ms before, 269-280 ms after
+  (medians of 9, noise ~15 ms).
+  A cached entry point is loaded by `_Point.load` (`module:attr`), without `importlib.metadata`.
+- **Every name a plugin owns is `Host.prefix` (`plugin_<slug>`) or `plugin_<slug>_<x>`** (`Host.own`, `Host._named`):
+  settings section, key table, window kind, stylesheet, help root, column, decoration, Markup format, Settings page.
+  One rule, so none can take Navigator's names or another plugin's; changed from seven patterns in the review, while no
+  outside plugin existed.
 - **Hooks are declared** (`navkit.hooks.declare`, positional-only `name, doc`, so a payload key may be called `name`);
   subscribing to or firing an undeclared name raises `LookupError` with near matches. Declare in the layer that fires
   it: navml's in `navml/hooks.py`, Navigator's in `navigator/lib/plugins/hooks.py`, and **the module that fires a hook
@@ -42,33 +56,41 @@ group or in `plugins/` beside `navigator.ini` (`name.py` or `name/__init__.py`, 
   A test fails a hook with no doc or no payload.
 - **`before` phase = `veto=True` only.** `await HOOKS.before(name, **data)` -> `Call`; `call.vetoed`, `.reason`, `.by`;
   handlers may change `call.data` and the caller **reads it back** (`request.sources = list(asked["sources"])`). A
-  veto with a reason is shown by `Manager._refused` / the mkdir wrapper as a toast in the plugin's own words (no new
-  `tr()` string, so no catalogue gap). **`after` phase**: `await HOOKS.after(...)` where the caller can wait,
-  `HOOKS.fire(...)` where it cannot (effect, callback, thread).
+  refusal is **never silent**: `hooks.refusal_text(call)` is the reason, else the owner's name, else the hook's --
+  shown by `Manager._refused` (a toast) or the editor's and viewer's error box, all under existing `tr()` titles (no
+  catalogue gap). **The file operations tell `after` with `HOOKS.fire`**, not `await HOOKS.after`, so an observer never
+  holds up the panels' update.
 - **Handlers run on the loop and outside reactive tracking** (`untracked()` in `Hooks._invoke`): a hook fired inside an
   effect (`Panel._apply` from `_rescan`) must not make that effect depend on what a plugin reads. `fire` from another
   thread is handed to `HOOKS.loop` (set in `Navigator.on_start`); `error_sink` is `errorlog.append`.
 - **`before`/`after`/`fire`/`declare` take `name` positionally** (`/`), because `file.mkdir`'s payload has a `name`.
-- **Undo's own re-runs do not fire the file hooks** (`record=False`): a guard plugin allowed the original.
-- Tests: an autouse fixture (`_no_hook_subscribers`) clears subscribers, `HOOKS.loop` and the sink after every test.
-  A test waiting for a file to exist must wait for the **`after` hook** when it asserts on it, or `NAVIGATOR_SLOW_THREADS`
-  makes it fail.
+- **Undo is told, never asked**: `record=False` (which means exactly *Undo's run*) skips `before` -- a guard allowed
+  the original -- but `after` fires with `undo=True` (`_run_copy`, `_run_erase`, `_after_renames(undo=True)`, Undo of a
+  Trash move as `file.move`, Undo of F7 as `file.erase`), so an observer sees every change.
+- **A request of pairs** (Synchronize, Undo of a move, Restore from Trash) gives `pairs=[(source, destination)]` in both
+  phases, and its sources cannot be changed.
+- **Plugin window kinds are consulted after Navigator's** (`desktop_state._window`'s last branch): a kind for a base
+  class (`Window`) must not take a file manager.
+- Tests: `_no_hook_subscribers` clears subscribers, `HOOKS.loop` and the sink, and **`_plugin_registries`** (both in
+  `tests/conftest.py`) puts every registry back in place after every test -- add a new registry to its list. A test
+  waiting for a file to exist must wait for the **`after` hook** when it asserts on it, or `NAVIGATOR_SLOW_THREADS` makes
+  it fail.
 
 ## Registering (step 3): `Host` methods and the module functions under them
 
 Every `Host.register_*` records its undo, so `Plugins.stop` (or a failed `register`/`start`) takes it all away; each
-checks that the name is the plugin's own (`Host._named`: the slug -- its name with non-word characters as `_` -- or the
-slug and `_NAME`).
+checks that the name is the plugin's own (`Host._named`, `Host.own`: `plugin_<slug>` or `plugin_<slug>_<x>`, the slug
+being the name with non-word characters as `_`).
 
 | Host method | Registry | Notes |
 |---|---|---|
 | `register_command(cmd, async handler(app, command), enables=, refusal=, checks=)` | `navkit.commands.extend` / `EXTENSIONS` | Consulted by `commands.target` **only when no widget on the chain has the command's handler**, so it cannot take over a command Navigator runs. `target` answers with a `_Runner`; `run`, `checked` and `disabled_reason` know it. What the functions raise is reported (`HOOKS.report`) and means no / nothing / done. Menu items, keys and the palette find it like any command |
 | `register_keys(cls, {key: cmd})` | `commands.add_keys` / `_ADDED` | **Fills free keys only** (`KeyTableError` otherwise); `key_table` applies `_ADDED` with `setdefault` after a class's own or overridden table, so a user's rebinding and `keybindings.ini` always win. Not in Options > Key bindings |
-| `register_key_table(name, title, cls)` | `keybindings.register_table` / `TABLES` | `name` is `plugin_<slug>[_x]`, `cls` at the top of its module; applies that section of the file at once. `read()` stays silent about an unknown `plugin_*` section; **a plugin absent when the dialog saves loses its section** |
+| `register_key_table(title, cls, name="")` | `keybindings.register_table` / `TABLES` | section `own(name)`, `cls` at the top of its module; applies that section of the file at once. `read()` stays silent about an unknown `plugin_*` section, and `write()` keeps one as it was (`_absent_plugins`), so a plugin absent when the dialog saves keeps its keys |
 | `register_section(cls)` | `settings.register_section` / `SECTIONS` | rebinds the module's `SECTIONS`, `setattr`s `SETTINGS`, replays `SETTINGS.extras[name]`; `unregister_section` puts the values back into extras as text. Not in a setup dialog |
-| `register_window_kind(name, cls, save, make)` | `desktop_state.register_kind` / `KINDS` | kind stored as `plugin:<plugin>:<name>`, state under `"plugin"` (must be JSON; checked with `json.dumps` when saved). `make(desktop, state)` returns an **unopened** window, may be `async`; `_plugin_window` opens it. Errors cost that window only. **`Navigator.on_stop` saves the desktop before stopping the plugins**, because stopping unregisters the kinds. A window of a plugin that is not loaded is dropped, and the next save does not bring it back |
+| `register_window_kind(name, cls, save, make)` | `desktop_state.register_kind` / `KINDS` | kind stored as `own(name)` (`plugin_` required), consulted only for a window no built-in kind is, state under `"plugin"` (must be JSON; checked with `json.dumps` when saved). `make(desktop, state)` returns an **unopened** window, may be `async`; `_plugin_window` opens it. Errors cost that window only. **`Navigator.on_stop` saves the desktop before stopping the plugins**, because stopping unregisters the kinds. A window of a plugin that is not loaded is dropped, and the next save does not bring it back |
 | `register_stylesheet(name, Path or text)` | `scheme.register_sheet` / `PLUGIN_SHEETS` | loaded after the theme and before the user's palette, in `load_scheme` and `theme_sources` (Options > Colors). **Call it in `register`**: a scheme already made is not made again. A sheet that will not read or parse (`StylesheetError.filename` names it) is dropped into `SHEET_PROBLEMS` and `errors.log`, the rest load |
-| `register_help(base)` | `pages.register_root` / `ROOTS` | pages named `plugin-<name>/...` read from `base/<lang>/...`, English the fallback; topic ids and screenshots work; the contents page does not list them |
+| `register_help(base)` | `pages.register_root` / `ROOTS` | pages named `plugin_<slug>/...` read from `base/<lang>/...`, English the fallback; topic ids and screenshots work; the contents page does not list them |
 | `add_menu_item/submenu/line(menu, ...)` | `MenuContainer.add_*` | removed again when the plugin goes; call from `start` (the menu exists) |
 | `register_package(pkg)` | `navml.register` + `i18n.register_package` | step 1 |
 
@@ -79,7 +101,7 @@ slug and `_NAME`).
 | `register_scheme(scheme, module, sign=, name=, hint=, as_written=, caption=, connect=)` | `sessions.register_scheme`: `SCHEMES`, `PROTOCOLS`, `EXTRA_HINT`, `location.AS_WRITTEN` (now a `set`), `LINK_ENTRIES` | `module` has `available()` and `connect(site, answers)`. **Navigator's link boxes are made for its own protocols** (`FAMILIES`, `ConnectDialog`'s if-chains, the Link menu's `.nml`), so a plugin brings its own box: `caption` + `async connect(shell, panel)` add a *New ... link* to the Alt+F1 box's *Link* (`link_section`) and `Shell.navy_link(panel, scheme=)` calls it; it connects through `shell.go_remote(panel, Location(...))`, which asks the generic password/passphrase/host-key questions. The Utilities > Link menu, the Saved links editor and Remote shell are not extended; a plugin may add a menu item and `profiles.save` for itself. `unregister_scheme` closes that scheme's open connections |
 | `register_archive_reader(kind, sniff(path, head512), open(path, job), masks=)` | `archive.register_reader`: `READERS`, `READ_ONLY_KINDS` (now a `list`), `filetypes.add_archive_masks` | asked **first**, in `archive._open`; `open` returns a `members.ListedArchive` (read-only, so the plugin gets listing, reading, extract and test for free); a failing `sniff` is "no", a failing `open` is `NotAnArchive`; `masks` extend the `archive` file type so Enter goes inside |
 | `register_viewer(masks, async open(manager, place) -> bool)` | `navigator.lib.viewer.registry.VIEWERS` | asked at the top of `Manager.view` (not Alt+F3, not an asked-for mode); False or a raise passes the file on |
-| `register_markup_format(name, masks, render, label=, short=)` | `registry.MARKUP_FORMATS` | name becomes `plugin_<slug>_<name>`; found by `MarkupView.format_by_name` **after** the five built-ins; `helpers._renderer`, `format_label` and the Options label know it. Not in the editor's preview |
+| `register_markup_format(name, masks, render, label=, short=)` | `registry.MARKUP_FORMATS` | name becomes `own(name)`; found by `MarkupView.format_by_name` **after** the five built-ins; `helpers._renderer`, `format_label` and the Options label know it. Not in the editor's preview |
 | `add_config_layer(file, text or Path)` | `associations.add_layer` / `LAYERS` | for `extensions.ini`, `viewers.ini`, `editors.ini`, `quickrun.ini` (through `associations.read`), `highlight.ini` (`read_rules`) and `lsp.ini` (`config.read`): sections **after** the user's, so theirs win; `layer_revision` is part of those two readers' cache stamps. A layer that will not parse or read is reported and left out |
 | `register_panel_column(key, heading, width, text(entry))` | `panel_extras.COLUMNS` | always shown while loaded, dropped first, sorts nothing; `Painting.column_text` is the one place a row, the info panel and the tooltips ask; `REVISION` is a reactive the `detail_columns` computed reads so a late add repaints |
 | `register_panel_decoration(key, mark(panel, entry) -> (char, class), when=)` | `panel_extras.DECORATIONS` | one cell each, left of the git letter, painted in `Panel::git` with the class; counted in `Painting.git_cells` (which now means *all* cells at a name's end), so every layout that reserved the git letter reserves them |
@@ -91,7 +113,7 @@ slug and `_NAME`).
 | `contribute_context_menu(host_cls, add(host, menu))` | navml's `context_menu.contribute` / `CONTRIBUTIONS` | **one point for every right-click menu**: `open_context` (both `open_on_click` and `open_on_key` go through it) runs the contributions whose class the host is, after the host built its menu, so `after=`/`before=` may anchor on the host's own entries -- which differ with what is under the cursor (a panel on `..` has no *Copy...*: an anchor that is not there raises `LookupError`, reported, and that contribution's entries are taken out). What was added is removed **when the box closes**, because `ContextMenuHost.context_menu` returns a child the host keeps. The chosen command runs from the host, so a `register_command` extension works anywhere. A host that builds its own popup without `open_context` (none found) would not get them |
 | `register_places(provider() -> [(caption, place)])` | `bookmarks.register_places` / `PLACE_PROVIDERS` | called **on the thread** `choose_bookmark`'s `look` runs on; items go above *Link*, captions as written (their `~hotkey~` the plugin's, not escaped); chosen, the panel goes there as a bookmark does (`_go_to` for `scheme://`) |
 | `add_user_menu(text or Path)` | `usermenu.add_layer` / `LAYERS` | `usermenu.layered(menu)` appends the items after the file's own, a line between, on a thread in `Shell.user_menu` -- local or global file alike. Not when neither file exists (that is still *File not found*) |
-| `register_settings_page(id, make(), sections)` | `settings_dialog.register_page` / `ADDED_PAGES` | id `plugin_<slug>[_id]`; `SettingsDialog.__init__` builds each with `make()` and `tabs.add`s it after Navigator's (tab caption = the page's `title`; no tooltip -- `TabView.tooltips` is a bound live caption list); `page()`/`accept()` know them; `Shell.settings` saves `all_sections()`, and `Shell.setup` skips a section no page answered (a page that failed to build). A page that raises in `accept` costs its own values |
+| `register_settings_page(id, make(), sections)` | `navigator/widgets/setup/added_pages.py` (`register_page`, `ADDED_PAGES`, `all_sections`) -- not in `settings_dialog.py`, a component half whose generated `.pyi` hides module functions | id `own(id)`; `SettingsDialog.__init__` builds each with `make()` and `tabs.add`s it after Navigator's (tab caption = the page's `title`; no tooltip -- `TabView.tooltips` is a bound live caption list); `page()`/`accept()` know them; `Shell.settings` saves `all_sections()`, and `Shell.setup` skips a section no page answered (a page that failed to build). A page that raises in `accept` costs its own values |
 
 There is deliberately **no window-by-name registry**: `app.shell.desktop.open(window)` already opens a plugin window, and
 `register_window_kind`'s `make` covers restoring one.
@@ -100,20 +122,26 @@ There is deliberately **no window-by-name registry**: `app.shell.desktop.open(wi
 
 | Hook | Fired from |
 |---|---|
-| `file.copy` / `file.move` (veto) | `Copying._run_copy`, `record` only; a Synchronize request lists its pairs' sources and cannot change them |
-| `file.erase` (veto) | `Erasing._run_erase`, `record` only |
+| `file.copy` / `file.move` (veto) | `Copying._run_copy` (before when `record`; after always, `undo=not record`); `file.move` also from `UndoTrash.restore_trash` (before and after) and `_undo_trash` (after, `undo`) through `_told_restored` |
+| `file.erase` (veto) | `Erasing._run_erase` (before when `record`, after always); `_undo_mkdir` (after, `undo`) |
 | `file.mkdir` (veto) | `make_directory_in` (wrapper over `_make_directory_in`); a veto returns None, as a declined *As root* does |
-| `file.rename` (veto) | `Renaming._rename_entry` and `multi_rename` (before), `_after_renames` (after) |
+| `file.rename` (veto) | `Renaming._rename_entry` (before the `/` rule, so a plugin's name is held to it) and `multi_rename` (before); `_after_renames` (after, `undo` from `_undo_renames`) |
+| `file.link` (veto) | `Links.link_entries`, after the dialog (before), its `finally` (after) |
+| `file.attributes` (veto) | `Opening.change_attributes`, after the dialog (before) and the job (after); payload `request` is the `AttrRequest` |
+| `file.write` (veto) | `hooks.ask_write` / `told_written`: `EditWindow._write_or_root` (F2, Save as), `write_block` (^K W), `FileWindow.store` (hex edits), `viewer_host` Save as. Not UU, split/combine, encryption, text conversion, checksum files -- each its own writer, still open |
 | `file.saved` | `Shell.on_file_saved` |
 | `job.finished` | end of `Copying._watch_job` |
 | `panel.directory_changed` | `Panel._apply`, only when the listing differs from the last (`where != previous`) |
 | `panel.selection_changed` | `Panel._announce_selection`, an effect on `marked` |
 | `settings.saved` | `Settings.save` |
 | `drive.connected` / `drive.lost` | `SessionManager.connect` / `close` (threads: handed to the loop) |
-| `window.opened` / `window.closed` | `Desktop.open` / `close_window` |
+| `window.opened` / `window.closed` | `Desktop.open` / `close_window` (every way off the desktop) |
+| `dialog.opened` / `dialog.closed` | `navml` `Dialog.execute`, before `overlay` and in its `finally`; every modal `Dialog`, not `PopupMenu` (a plain widget). `Host.each_window` / `each_dialog` are built on these two |
 
 ## What is still closed (later steps)
 
 The Utilities > Link menu / Saved links editor / Remote shell for a plugin's protocol, sorting by a plugin column and
 choosing which plugin columns show (*Columns Setup*), new fields on `DirEntry`, undo record types, a Markup format in the
-editor's preview, layering `macros.ini`, a tooltip on a plugin's Settings tab.
+editor's preview, layering `macros.ini`, a tooltip on a plugin's Settings tab, `file.write` for UU/split/encryption/text
+conversion/checksum writers. Deliberately left: the single-slot `CLIP.listener` / `BACKGROUND.listener` /
+`input_tap`, replacing Navigator's widget classes.

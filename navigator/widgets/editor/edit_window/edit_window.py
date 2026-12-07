@@ -457,12 +457,21 @@ class EditWindow(Window):
         :mod:`navigator.lib.system.elevate`) and is tried again through the
         root helper, as the editor writes a file there.
         """
+        from navigator.lib.plugins.hooks import ask_write, refusal_text, told_written
         from navigator.lib.system.elevate import ELEVATION, refused
 
+        # A plugin's say (``file.write``): a refusal is said as a failure is.
+        asked = await ask_write(path, "editor")
+        if asked.vetoed:
+            await self._say(refusal_text(asked))
+            return None
         as_root = False
         while True:
             try:
-                return await self._write(path, backup=backup, as_root=as_root)
+                written = await self._write(path, backup=backup, as_root=as_root)
+                if written:
+                    told_written(path, "editor", asked.get("exists"))
+                return written
             except OSError as error:
                 message = tr("Cannot write {path}: {error}").format(path=path, error=error.strerror or error)
                 if (not as_root and refused(error) and self.use_set is None
@@ -832,6 +841,12 @@ class EditWindow(Window):
         answer = await self._check_for_over(path, append=True)
         if answer is None:
             return
+        from navigator.lib.plugins.hooks import ask_write, refusal_text, told_written
+
+        asked = await ask_write(path, "editor block")
+        if asked.vetoed:
+            await self._say(refusal_text(asked))
+            return
         append, restore = answer
         # In the text's own encoding; a new file starts with its mark.
         try:
@@ -897,6 +912,7 @@ class EditWindow(Window):
                     pass
         if not written:
             return
+        told_written(path, "editor block", asked.get("exists"))
         await self.emit(FileSaved(path))
 
     async def read_block(self) -> None:

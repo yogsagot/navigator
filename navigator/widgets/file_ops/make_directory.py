@@ -26,7 +26,7 @@ from navkit.hooks import HOOKS
 from navkit.i18n import tr
 
 from navigator.lib.drives import Location, drive_of
-from navigator.lib.plugins import hooks as _hooks  # noqa: F401 -- declares file.mkdir
+from navigator.lib.plugins.hooks import refusal_text  # and declares file.mkdir
 from navigator.lib.file_ops import undo as undo_history
 from navigator.lib.file_ops.undo import UNDO
 
@@ -106,13 +106,12 @@ async def make_directory_in(app: Any, base: Path | Location, name: str) -> Made 
     asked = await HOOKS.before("file.mkdir", base=Location.of(base), name=name)
     if asked.vetoed:
         toast = getattr(getattr(app, "root", None), "toast", None)
-        if asked.reason and toast is not None:
-            toast(asked.reason, title=tr("Make directory"))
+        if toast is not None:
+            toast(refusal_text(asked), title=tr("Make directory"))
         return None
     made = await _make_directory_in(app, asked["base"], asked["name"])
     if made is not None:
-        await HOOKS.after("file.mkdir", base=Location.of(asked["base"]), name=asked["name"],
-                          made=list(made.made))
+        HOOKS.fire("file.mkdir", base=Location.of(asked["base"]), name=asked["name"], made=list(made.made))
     return made
 
 

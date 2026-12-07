@@ -220,7 +220,7 @@ class Utilities(_Base):
         that OK changed is applied and saved, as :meth:`setup` does."""
         from navigator.lib.config import language
         from navigator.widgets.setup.settings_dialog import SettingsDialog
-        from navigator.widgets.setup.settings_dialog.settings_dialog import all_sections
+        from navigator.widgets.setup.added_pages import all_sections
 
         before = SETTINGS.interface.language
         direction = SETTINGS.interface.direction

@@ -398,6 +398,61 @@ def _no_hook_subscribers():
 
 
 @pytest.fixture(autouse=True)
+def _plugin_registries():
+    """Nothing a test registers -- a plugin's command, keys, section, window
+    kind, scheme, reader, column... -- outlives it, and no plugin module it
+    imported is found by the next (``navigator-plugins`` skill).  Each registry
+    is put back as it was, in place: other modules hold the same objects."""
+    import copy
+    import sys
+
+    from navkit import commands
+    from navml.widgets.menu.context_menu import context_menu
+    from navigator import settings
+    from navigator.lib.appearance import filetypes, panel_extras, scheme
+    from navigator.lib.config import associations, bookmarks, desktop_state, keybindings, usermenu
+    from navigator.lib.drives import archive, location, sessions
+    from navigator.lib.help import pages
+    from navigator.lib.plugins import PACKAGE
+    from navigator.lib.viewer import registry
+    from navigator.widgets.setup import added_pages
+
+    held = [
+        commands.EXTENSIONS, commands._ADDED, desktop_state.KINDS, scheme.PLUGIN_SHEETS, scheme.SHEET_PROBLEMS,
+        pages.ROOTS, sessions.SCHEMES, sessions.PROTOCOLS, sessions.EXTRA_HINT, sessions.LINK_ENTRIES,
+        location.AS_WRITTEN, archive.READERS, archive.READ_ONLY_KINDS, filetypes._archive_extras,
+        associations.LAYERS, registry.VIEWERS, registry.MARKUP_FORMATS, panel_extras.COLUMNS,
+        panel_extras.DECORATIONS, context_menu.CONTRIBUTIONS, bookmarks.PLACE_PROVIDERS, usermenu.LAYERS,
+        added_pages.ADDED_PAGES,
+    ]
+    # A level deeper where a registry holds containers of its own (``_ADDED``, ``LAYERS``).
+    kept = [copy.deepcopy(each) if each is commands._ADDED or each is associations.LAYERS else copy.copy(each)
+            for each in held]
+    sections, tables = settings.SECTIONS, keybindings.TABLES
+    modules = {name for name in sys.modules if name == PACKAGE or name.startswith(PACKAGE + ".")}
+    yield
+    for each, was in zip(held, kept):
+        if isinstance(each, dict):
+            each.clear()
+            each.update(was)
+        elif isinstance(each, list):
+            each[:] = was
+        else:
+            each.clear()
+            each.update(was)
+    for cls in settings.SECTIONS:
+        if cls not in sections and hasattr(settings.SETTINGS, cls.name):
+            delattr(settings.SETTINGS, cls.name)
+    settings.SECTIONS, keybindings.TABLES = sections, tables
+    filetypes._reindex_archives()
+    associations.layer_revision += 1
+    panel_extras._changed()
+    for name in [name for name in sys.modules if (name == PACKAGE or name.startswith(PACKAGE + "."))
+                 and name not in modules]:
+        del sys.modules[name]
+
+
+@pytest.fixture(autouse=True)
 def _quiet_scheduler():
     """Keep one test's queued effects out of the next one."""
     SCHEDULER.clear()

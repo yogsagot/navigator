@@ -150,8 +150,7 @@ def register_table(name: str, title: str, cls: type) -> list[str]:
     ``module:Class`` (a class at the top of its module): ``ValueError``
     for either not, or a name in use.  Undone by :func:`unregister_table`.
     Written to the file whole with the others the next time the dialog saves;
-    **a plugin that is absent then loses its section** -- the keys the user
-    chose for it.
+    the section of a plugin absent then is kept as it was (:func:`write`).
     """
     global TABLES
     if not name.startswith(PLUGIN_PREFIX) or not name.replace("_", "").isalnum():
@@ -178,7 +177,7 @@ def unregister_table(name: str) -> None:
     """*name*'s section gone, and its class's keys the code's own again."""
     global TABLES
     for known, _, where in TABLES:
-        if known == name:
+        if known == name and where is not None:
             module, _, attribute = where.partition(":")
             cls = getattr(sys.modules.get(module), attribute, None)
             if cls is not None:
@@ -680,5 +679,28 @@ def write(found: Iterable[Section], assignments: Mapping[str, Assignment],
     then still leaves the session with what was asked for.
     """
     file = file or path()
-    write_atomically(file, render(found, assignments))
+    found = list(found)
+    write_atomically(file, render(found, assignments) + _absent_plugins(file, {section.name for section in found}))
     return file
+
+
+def _absent_plugins(file: Path, written: set[str]) -> str:
+    """The ``plugin_*`` sections *file* holds that are not being written --
+    a plugin not loaded this time -- as they are, so its keys are there when
+    it is back.  ``""`` for none, or for a file that cannot be read."""
+    try:
+        parser = _parse(file)
+    except (OSError, configparser.Error):
+        return ""
+    coder = Coder("ini")
+    kept = False
+    for name in parser.sections():
+        if not name.startswith(PLUGIN_PREFIX) or name in written:
+            continue
+        kept = True
+        coder.new_line()
+        coder.add(0, f"[{name}]")
+        coder.comment(0, "A plugin's, not loaded when this was written: kept as it was.")
+        for option, text in parser.items(name):
+            coder.add(0, f"{option} = {text}".rstrip())
+    return coder.render() if kept else ""

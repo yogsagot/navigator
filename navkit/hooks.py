@@ -29,9 +29,12 @@ There are two **phases**:
 A handler is ``fn(call)``, plain or ``async def`` (an ``async`` one is awaited
 by ``before``/``after`` and scheduled by ``fire``).  A handler that raises
 anything but :class:`Veto` is logged through :attr:`Hooks.error_sink` and
-skipped; the others still run.  **Handlers run on the event loop**: ``fire`` is
-safe from another thread (it is handed to the loop :attr:`Hooks.loop` names),
-but a handler is never called on that thread.
+skipped; the others still run.  **Handlers run on the event loop** while one
+runs: ``fire`` from another thread is handed to the loop :attr:`Hooks.loop`
+names (Navigator sets it as it starts).  With no loop running -- before the
+start, after the end, a test driving a model -- there is nowhere to hand it, and
+the handlers run in the thread that fired: Navigator fires nothing from a
+thread then, but a test may.
 """
 
 from __future__ import annotations

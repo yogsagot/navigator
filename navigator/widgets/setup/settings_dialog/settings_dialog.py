@@ -2,8 +2,6 @@
 
 from __future__ import annotations
 
-from collections.abc import Callable
-from dataclasses import dataclass
 from typing import Any
 
 from navkit.reactive import bind, unbind
@@ -13,6 +11,7 @@ from navml.widgets.dialog.commands import Help
 from navml.widgets.dialog.dialog import Dialog
 
 from navigator.settings import SETTINGS
+from navigator.widgets.setup.added_pages import ADDED_PAGES, report as _report
 
 #: Each page by its id, and the ``navigator.ini`` sections it answers for.
 #: One section's page answers its values; *Editor/Viewer*'s answers two,
@@ -48,53 +47,6 @@ SIMPLE_HEIGHT = 23
 SECTIONS: tuple[str, ...] = tuple(dict.fromkeys(name for names in PAGES.values() for name in names))
 
 
-@dataclass(frozen=True)
-class AddedPage:
-    """A page a plugin adds after Navigator's: ``make()`` builds it each time
-    the dialog opens -- a widget with a ``title`` (its tab's caption) and an
-    ``accept()`` answering its sections' values, as a
-    :class:`~navigator.widgets.setup.settings_page.SettingsPage` does -- and
-    *sections* are the ``navigator.ini`` sections it answers for, one (``accept()``
-    gives its values) or several (``accept()`` gives them by section name)."""
-
-    id: str
-    make: Callable[[], Widget]
-    sections: tuple[str, ...]
-    owner: str = ""
-
-
-#: The plugins' pages, by id, in the order added.
-ADDED_PAGES: dict[str, AddedPage] = {}
-
-
-def register_page(id: str, make: Callable[[], Widget], sections: tuple[str, ...] | list[str], *,
-                  owner: str = "") -> AddedPage:
-    """A page for Options > Settings (:class:`AddedPage`), opened by
-    ``Shell.settings(tab=id)`` too.  ``ValueError`` for an id in use or no
-    sections.  Taken back by :func:`unregister_page`."""
-    if id in PAGES or id in ADDED_PAGES or not id.isidentifier():
-        raise ValueError(f"{id!r} cannot be a settings page's id")
-    if not sections:
-        raise ValueError(f"settings page {id!r} answers for no section")
-    ADDED_PAGES[id] = AddedPage(id, make, tuple(sections), owner)
-    return ADDED_PAGES[id]
-
-
-def unregister_page(id: str) -> None:
-    ADDED_PAGES.pop(id, None)
-
-
-def all_sections() -> tuple[str, ...]:
-    """:data:`SECTIONS` and the plugins' pages' sections: what OK may save."""
-    return tuple(dict.fromkeys([*SECTIONS, *(name for page in ADDED_PAGES.values() for name in page.sections)]))
-
-
-def _report(error: BaseException, page: AddedPage, what: str) -> None:
-    from navkit.hooks import HOOKS
-
-    HOOKS.report(error, f"settings page {page.id} of {page.owner or 'unnamed'}: {what}")
-
-
 class SettingsDialog(Dialog):
     """Every setup page, opened on the one named by *tab*."""
 
@@ -115,6 +67,7 @@ class SettingsDialog(Dialog):
         #: The plugins' pages, after Navigator's; one that cannot be built is
         #: reported and left out.
         self._added: dict[str, Widget] = {}
+        tabs = self.tabs
         for added in list(ADDED_PAGES.values()):
             try:
                 page = added.make()
@@ -122,8 +75,8 @@ class SettingsDialog(Dialog):
                 _report(error, added, "building it")
                 continue
             self._added[added.id] = page
-            self.tabs.add(page)
-        self.tabs.select(self.tabs.index_of(self.page(tab)))
+            tabs.add(page)
+        tabs.select(tabs.index_of(self.page(tab)))
 
     def _buttons_under_pages(self) -> None:
         """OK and Cancel centred under the pages rather than the whole box,

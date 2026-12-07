@@ -379,3 +379,47 @@ def test_watching_a_place_in_the_trash_reads_no_trash_info_on_the_loop(place, ho
         Until(lambda a: a.manager.active_panel._watch is not None, timeout=5),
     ])
     assert on_loop == []
+
+
+def test_restore_is_asked_of_the_plugins_and_told_as_a_move(place, home):
+    """Restore from Trash is a move back: ``file.move`` before (which may
+    refuse) and after, with the Trash path and the origin as a pair."""
+    from navkit.hooks import HOOKS
+
+    trash.move(place / "a.txt")
+    trash.move(place / "b.txt")
+    seen = []
+    HOOKS.on("file.move", lambda call: seen.append(("before", [p.name for p in call["sources"]])), phase="before")
+    HOOKS.on("file.move", lambda call: seen.append(
+        ("after", call["undo"], [(src.name, dst) for src, dst in call["pairs"]], [p.name for p in call["done"]])))
+    run_app(navigator(place), [
+        lambda a: a.spawn(a.run_command(OpenTrash)),
+        Until(lambda a: trash_drive.is_trash(a.manager.active_panel.location)
+              and len(a.manager.active_panel.items) == 3),
+        on("a.txt"), lambda a: a.spawn(a.run_command(RestoreTrash)),
+        Until(lambda a: any(each[0] == "after" for each in seen)),
+    ])
+    assert seen[0] == ("before", ["a.txt"])
+    assert seen[1] == ("after", False, [("a.txt", place / "a.txt")], ["a.txt"])
+    assert (place / "a.txt").exists()
+
+
+def test_a_plugin_can_refuse_a_restore(place, home):
+    from navkit.hooks import HOOKS
+
+    trash.move(place / "a.txt")
+    HOOKS.on("file.move", lambda call: call.veto("Stays in the Trash"), phase="before", owner="keeper")
+    toasts = []
+
+    def restore(a):
+        a.shell.toast = lambda text, title="", **kw: toasts.append((title, text))
+        a.spawn(a.run_command(RestoreTrash))
+
+    run_app(navigator(place), [
+        lambda a: a.spawn(a.run_command(OpenTrash)),
+        Until(lambda a: trash_drive.is_trash(a.manager.active_panel.location)
+              and len(a.manager.active_panel.items) == 2),
+        on("a.txt"), restore, Until(lambda a: toasts),
+    ])
+    assert toasts == [("Restore", "Stays in the Trash")]
+    assert not (place / "a.txt").exists()

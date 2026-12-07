@@ -14,7 +14,7 @@ from navml.widgets.dialog.dialog import Dialog
 from navml.widgets.menu.popup_menu import PopupMenu
 
 from navigator.__main__ import Navigator
-from navigator.lib.plugins import PACKAGE, Plugins
+from navigator.lib.plugins import Plugins
 from navigator.settings import SETTINGS
 from tests.conftest import FakeTerminal, Until, run_app
 
@@ -22,16 +22,9 @@ EXAMPLES = Path(__file__).resolve().parent.parent / "examples" / "plugins"
 
 
 @pytest.fixture(autouse=True)
-def _clean(monkeypatch, tmp_path):
-    from navigator import settings
-
+def _settings_file(monkeypatch, tmp_path):
+    """Where *Protect this name* saves: the test's own ``navigator.ini``."""
     monkeypatch.setattr(SETTINGS, "path", tmp_path / "navigator.ini")
-    yield
-    for cls in [cls for cls in settings.SECTIONS if cls.name == "protect"]:
-        settings.unregister_section(cls)
-    settings.SETTINGS.extras.pop("protect", None)
-    for name in [n for n in sys.modules if n == PACKAGE or n.startswith(PACKAGE + ".")]:
-        del sys.modules[name]
 
 
 def loaded(path: Path, width: int = 120) -> tuple[Navigator, object]:
@@ -112,9 +105,10 @@ def test_protect_this_name_from_the_panels_menu_saves_the_mask(tmp_path):
     run_app(app, [Until(started), Until(lambda a: a.manager.left.items), open_menu,
                   Until(lambda a: popup(a) is not None),
                   lambda a: seen.extend(parse_shortcut(e.text)[0] for e in popup(a).box.entries() if hasattr(e, "text")),
-                  KeyEvent("n", char="n"), Until(lambda a: "d.txt" in SETTINGS.protect.masks)])
+                  KeyEvent("n", char="n"), Until(lambda a: "d.txt" in SETTINGS.plugin_protect.masks)])
     assert "Protect this name" in seen
-    assert "masks = *.keep;d.txt" in (tmp_path / "navigator.ini").read_text()
+    text = (tmp_path / "navigator.ini").read_text()
+    assert "[plugin_protect]" in text and "masks = *.keep;d.txt" in text
 
 
 def test_a_copy_is_told_in_a_toast(tmp_path):
@@ -134,3 +128,26 @@ def test_a_copy_is_told_in_a_toast(tmp_path):
 
     run_app(app, [Until(started), Until(lambda a: a.manager.left.items), copy, Until(lambda a: toasts)])
     assert toasts == ["1 file copied"]
+
+
+def test_f2_over_a_protected_file_is_refused(tmp_path):
+    from navigator.lib.config.file_history import open_editor
+    from navigator.widgets.editor.edit_window import EditWindow
+
+    path = tmp_path / "f.keep"
+    path.write_text("as it was\n")
+    app, plugin = loaded(tmp_path)
+    results, prompts = [], []
+
+    def editor(a):
+        return next((w for w in a.shell.desktop.windows() if isinstance(w, EditWindow)), None)
+
+    async def save(a):
+        results.append(await editor(a).save())
+
+    run_app(app, [Until(started), lambda a: a.spawn(open_editor(a.shell.desktop, path)),
+                  Until(lambda a: editor(a) is not None and editor(a).editor.path == path),
+                  lambda a: a.spawn(save(a)), Until(lambda a: dialog(a) is not None),
+                  lambda a: prompts.append(dialog(a).prompt), KeyEvent("enter"), Until(lambda a: results)])
+    assert results == [False] and prompts == ["Protected: f.keep"]
+    assert path.read_text() == "as it was\n"

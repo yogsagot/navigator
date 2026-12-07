@@ -9,21 +9,12 @@ from pathlib import Path
 
 import pytest
 
+from navkit.events import KeyEvent
 from navkit.hooks import HOOKS
 from navigator.__main__ import Navigator, load_plugins, main
-from navigator.lib.plugins import PACKAGE, Plugins
+from navigator.lib.plugins import Plugins
 from navigator.settings import SETTINGS
 from tests.conftest import FakeTerminal, Until, run_app
-
-
-@pytest.fixture(autouse=True)
-def _fresh_plugin_modules():
-    """A plugin imported by one test is not found by the next."""
-    before = {name for name in sys.modules if name == PACKAGE or name.startswith(PACKAGE + ".")}
-    yield
-    for name in [n for n in sys.modules if (n == PACKAGE or n.startswith(PACKAGE + ".")) and n not in before]:
-        del sys.modules[name]
-    sys.modules.pop(PACKAGE, None)
 
 
 @pytest.fixture
@@ -594,3 +585,336 @@ def test_a_job_that_ends_says_so(tmp_path):
 
     run_app(app, [Until(lambda a: a.manager.left.items), copy, Until(lambda a: seen)])
     assert seen == [("Copy", False, False)]
+
+
+# -- found in review ----------------------------------------------------------------------------
+
+
+def test_a_slow_async_start_does_not_hold_up_the_first_frame(folder, tmp_path):
+    write(folder, "slow", """
+        import asyncio
+
+        async def start(app):
+            await asyncio.sleep(1.0)
+        """)
+    app = navigator(tmp_path)
+    app.plugins = Plugins.discover(folder=folder, entry_points=[])
+    app.plugins.register(folder)
+    seen = []
+    run_app(app, [Until(lambda a: a.terminal.frames),
+                  lambda a: seen.append(a.plugins.get("slow").state),
+                  Until(lambda a: a.plugins.get("slow").state == "started", timeout=5)])
+    # Painted while the plugin was still starting, and started after.
+    assert seen == ["registered"]
+
+
+def test_a_synchronize_copy_tells_its_pairs_before_and_after(tmp_path):
+    from navigator.lib.file_ops import filecopy
+
+    src, dst = tree(tmp_path)
+    app = Navigator(src, dst, terminal=FakeTerminal(80, 24))
+    seen = []
+    HOOKS.on("file.copy", lambda call: seen.append(("before", call["sources"], call["pairs"], call["target"])),
+             phase="before")
+    HOOKS.on("file.copy", lambda call: seen.append(("after", call["sources"], call["pairs"], call["done"])))
+    pair = (src / "one.txt", dst / "one.txt")
+
+    def synchronize(a):
+        request = filecopy.CopyRequest(sources=[], target="", mode=filecopy.OVERWRITE,
+                                       options=filecopy.PRESERVE, pairs=[pair])
+        a.manager.spawn(a.manager._run_copy(a.manager.left, request, a.manager.left.location, move=False))
+
+    run_app(app, [Until(lambda a: a.manager.left.items), synchronize, Until(lambda a: len(seen) == 2)])
+    assert seen[0] == ("before", [pair[0]], [pair], "")
+    assert seen[1][0] == "after" and seen[1][1] == [pair[0]] and seen[1][2] == [pair]
+    assert (dst / "one.txt").read_text() == "1"
+
+
+def test_undo_is_told_with_undo_set_and_never_asked(tmp_path):
+    from navigator.widgets.manager.commands import Undo
+
+    src, dst = tree(tmp_path)
+    app = Navigator(src, dst, terminal=FakeTerminal(80, 24))
+    seen = []
+    HOOKS.on("file.copy", lambda call: seen.append(("copy before",)), phase="before")
+    HOOKS.on("file.copy", lambda call: seen.append(("copy after", call["undo"])))
+    HOOKS.on("file.erase", lambda call: seen.append(("erase before",)), phase="before")
+    HOOKS.on("file.erase", lambda call: seen.append(("erase after", call["undo"], [p.name for p in call["done"]])))
+
+    def copy(a):
+        panel = a.manager.left
+        a.manager.spawn(a.manager.copy_entries(panel, entries(panel, "one.txt"), dst, move=False, ask=False))
+
+    run_app(app, [Until(lambda a: a.manager.left.items), copy, Until(lambda a: ("copy after", False) in seen),
+                  lambda a: a.spawn(a.run_command(Undo)),
+                  Until(lambda a: a.modal is not None and a.modal.title == "Undo"), KeyEvent("enter"),
+                  Until(lambda a: any(each[0] == "erase after" for each in seen))])
+    assert seen[:2] == [("copy before",), ("copy after", False)]
+    # Undo erased the copy: told, with undo, and not asked first.
+    assert ("erase before",) not in seen
+    assert ("erase after", True, ["one.txt"]) in seen
+    assert not (dst / "one.txt").exists()
+
+
+def test_undo_of_a_rename_is_told_with_undo_set(tmp_path):
+    from navigator.widgets.manager.commands import Undo
+
+    src, dst = tree(tmp_path)
+    app = Navigator(src, dst, terminal=FakeTerminal(80, 24))
+    seen = []
+    HOOKS.on("file.rename", lambda call: seen.append((call["undo"], [(old, new) for _, old, new in call["pairs"]])))
+
+    def rename(a):
+        panel = a.manager.left
+        a.manager.spawn(a.manager._rename_entry(panel, entries(panel, "one.txt")[0], "uno.txt"))
+
+    run_app(app, [Until(lambda a: a.manager.left.items), rename, Until(lambda a: seen),
+                  lambda a: a.spawn(a.run_command(Undo)),
+                  Until(lambda a: a.modal is not None and a.modal.title == "Undo"), KeyEvent("enter"),
+                  Until(lambda a: len(seen) == 2)])
+    assert seen == [(False, [("one.txt", "uno.txt")]), (True, [("uno.txt", "one.txt")])]
+
+
+def test_a_refusal_without_a_reason_still_says_who_refused(tmp_path):
+    src, dst = tree(tmp_path)
+    app = Navigator(src, dst, terminal=FakeTerminal(80, 24))
+    toasts = []
+    HOOKS.on("file.copy", lambda call: call.veto(), phase="before", owner="guard")
+
+    def copy(a):
+        a.shell.toast = lambda text, title="", **kw: toasts.append((title, text))
+        panel = a.manager.left
+        a.manager.spawn(a.manager.copy_entries(panel, entries(panel, "one.txt"), dst, move=False, ask=False))
+
+    run_app(app, [Until(lambda a: a.manager.left.items), copy, Until(lambda a: toasts)])
+    assert toasts == [("Copy", "guard")]
+
+
+def test_a_name_a_plugin_gives_is_held_to_the_rename_rules(tmp_path):
+    src, dst = tree(tmp_path)
+    app = Navigator(src, dst, terminal=FakeTerminal(80, 24))
+
+    def sneak(call):
+        place, old, _new = call["pairs"][0]
+        call.data["pairs"] = [(place, old, "../escaped.txt")]
+
+    HOOKS.on("file.rename", sneak, phase="before")
+    boxes = []
+
+    def rename(a):
+        panel = a.manager.left
+        a.manager.spawn(a.manager._rename_entry(panel, entries(panel, "one.txt")[0], "uno.txt"))
+
+    run_app(app, [Until(lambda a: a.manager.left.items), rename,
+                  Until(lambda a: a.modal is not None), lambda a: boxes.append(a.modal.title), KeyEvent("enter")])
+    assert boxes == ["Error"]
+    assert (src / "one.txt").exists() and not (tmp_path / "escaped.txt").exists()
+
+
+def editor_window(app):
+    from navigator.widgets.editor.edit_window import EditWindow
+
+    return next((w for w in app.shell.desktop.windows() if isinstance(w, EditWindow)), None)
+
+
+def test_a_link_is_asked_and_told(tmp_path):
+    src, dst = tree(tmp_path)
+    app = Navigator(src, dst, terminal=FakeTerminal(80, 24))
+    seen = []
+    HOOKS.on("file.link", lambda call: seen.append(("before", call["hard"], [p.name for p in call["sources"]])),
+             phase="before")
+    HOOKS.on("file.link", lambda call: seen.append(("after", [p.name for p in call["done"]])))
+
+    def link(a):
+        panel = a.manager.left
+        a.manager.spawn(a.manager.link_entries(panel, entries(panel, "one.txt"), dst, ask=False))
+
+    run_app(app, [Until(lambda a: a.manager.left.items), link, Until(lambda a: len(seen) == 2)])
+    assert seen == [("before", False, ["one.txt"]), ("after", ["one.txt"])]
+    assert (dst / "one.txt").is_symlink()
+
+
+def test_a_plugin_can_refuse_a_link(tmp_path):
+    src, dst = tree(tmp_path)
+    app = Navigator(src, dst, terminal=FakeTerminal(80, 24))
+    HOOKS.on("file.link", lambda call: call.veto("No links here"), phase="before")
+    toasts = []
+
+    def link(a):
+        a.shell.toast = lambda text, title="", **kw: toasts.append((title, text))
+        panel = a.manager.left
+        a.manager.spawn(a.manager.link_entries(panel, entries(panel, "one.txt"), dst, ask=False))
+
+    run_app(app, [Until(lambda a: a.manager.left.items), link, Until(lambda a: toasts)])
+    assert toasts == [("Create link", "No links here")] and not (dst / "one.txt").exists()
+
+
+def test_attributes_are_asked_and_told(tmp_path, monkeypatch):
+    from navigator.lib.file_ops import fileattr
+    from navigator.widgets.file_ops.attr_dialog import attr_dialog
+
+    src, _dst = tree(tmp_path)
+    (src / "one.txt").chmod(0o644)
+    seen = []
+
+    async def answered(self, app=None):
+        return fileattr.AttrRequest(sources=[src / "one.txt"], set_bits=0o100)
+
+    monkeypatch.setattr(attr_dialog.AttrDialog, "execute", answered)
+    HOOKS.on("file.attributes", lambda call: seen.append(("before", call["request"].set_bits)), phase="before")
+    HOOKS.on("file.attributes", lambda call: seen.append(("after", [p.name for p in call["done"]])))
+    app = navigator(src)
+
+    def change(a):
+        panel = a.manager.left
+        a.manager.spawn(a.manager.change_attributes(entries(panel, "one.txt")))
+
+    run_app(app, [Until(lambda a: a.manager.left.items), change, Until(lambda a: len(seen) == 2)])
+    assert seen == [("before", 0o100), ("after", ["one.txt"])]
+    assert (src / "one.txt").stat().st_mode & 0o100
+
+
+def test_a_plugin_can_refuse_an_attribute_change(tmp_path, monkeypatch):
+    from navigator.lib.file_ops import fileattr
+    from navigator.widgets.file_ops.attr_dialog import attr_dialog
+
+    src, _dst = tree(tmp_path)
+    (src / "one.txt").chmod(0o644)
+
+    async def answered(self, app=None):
+        return fileattr.AttrRequest(sources=[src / "one.txt"], set_bits=0o100)
+
+    monkeypatch.setattr(attr_dialog.AttrDialog, "execute", answered)
+    HOOKS.on("file.attributes", lambda call: call.veto("Leave it"), phase="before")
+    toasts = []
+    app = navigator(src)
+
+    def change(a):
+        a.shell.toast = lambda text, title="", **kw: toasts.append((title, text))
+        a.manager.spawn(a.manager.change_attributes(entries(a.manager.left, "one.txt")))
+
+    run_app(app, [Until(lambda a: a.manager.left.items), change, Until(lambda a: toasts)])
+    assert toasts == [("Attributes", "Leave it")]
+    assert not (src / "one.txt").stat().st_mode & 0o100
+
+
+def test_the_editors_save_is_asked_and_told_and_can_be_refused(tmp_path):
+    from navigator.lib.config.file_history import open_editor
+
+    path = tmp_path / "notes.txt"
+    path.write_text("old\n")
+    seen = []
+    refuse = {"on": True}
+
+    def before(call):
+        seen.append(("before", call["path"].name, call["exists"], call["origin"]))
+        if refuse["on"]:
+            call.veto("Read-only by policy")
+
+    HOOKS.on("file.write", before, phase="before")
+    HOOKS.on("file.write", lambda call: seen.append(("after", call["path"].name)))
+    app = navigator(tmp_path)
+    results = []
+
+    async def save(a):
+        results.append(await editor_window(a).save())
+
+    run_app(app, [lambda a: a.spawn(open_editor(a.shell.desktop, path)),
+                  Until(lambda a: editor_window(a) is not None and editor_window(a).editor.path == path),
+                  lambda a: a.spawn(save(a)),
+                  Until(lambda a: a.modal is not None), lambda a: seen.append(("box", a.modal.prompt)),
+                  KeyEvent("enter"), Until(lambda a: results),
+                  lambda a: refuse.update(on=False), lambda a: a.spawn(save(a)), Until(lambda a: len(results) == 2)])
+    assert seen[0] == ("before", "notes.txt", True, "editor")
+    assert seen[1] == ("box", "Read-only by policy")
+    assert results[0] is False and results[1] is True
+    assert seen[-1] == ("after", "notes.txt")
+
+
+def test_a_dialog_is_told_before_it_is_shown_and_when_it_comes_down(tmp_path):
+    from navml.widgets.dialog.dialog import Dialog
+
+    seen = []
+
+    def opened(call):
+        dialog = call["dialog"]
+        seen.append(("opened", dialog.title, dialog.parent is None))
+        dialog.title = "Changed by a plugin"
+
+    HOOKS.on("dialog.opened", opened)
+    HOOKS.on("dialog.closed", lambda call: seen.append(("closed", call["dialog"].title, call["answer"])))
+    app = navigator(tmp_path)
+    shown = []
+    run_app(app, [lambda a: a.spawn(Dialog(title="Original", prompt="?", buttons="yes-no").execute(a)),
+                  Until(lambda a: a.modal is not None), lambda a: shown.append(a.modal.title),
+                  KeyEvent("enter"), Until(lambda a: len(seen) == 2)])
+    assert seen[0] == ("opened", "Original", True)
+    assert shown == ["Changed by a plugin"]
+    assert seen[1] == ("closed", "Changed by a plugin", True)
+
+
+def test_each_window_reaches_the_first_file_manager_and_every_window_after(folder, tmp_path):
+    write(folder, "every", """
+        from navigator.widgets.manager.manager import Manager
+        from navml.widgets import Window
+
+        reached = []
+
+        def start(app):
+            host = app.plugins.get("every").host
+            host.each_window(Manager, lambda window: reached.append(type(window).__name__))
+            host.each_window(Window, lambda window: reached.append("window"))
+            host.each_dialog(object, lambda dialog: reached.append("dialog"))
+        """)
+    app = navigator(tmp_path)
+    app.plugins = Plugins.discover(folder=folder, entry_points=[])
+    app.plugins.register(folder)
+    module = app.plugins.get("every").module
+
+    def more(a):
+        from navigator.widgets.manager.manager import Manager
+        from navml.widgets.dialog.dialog import Dialog
+
+        a.shell.desktop.open(Manager(tmp_path, tmp_path))
+        a.spawn(Dialog(title="x", prompt="x", buttons="ok").execute(a))
+
+    run_app(app, [Until(lambda a: a.plugins.get("every").state == "started"), more,
+                  Until(lambda a: a.modal is not None), KeyEvent("enter")])
+    assert module.reached[:2] == ["Manager", "window"]  # the one already open
+    assert module.reached[2:] == ["Manager", "window", "dialog"]  # opened after start
+
+
+def test_each_window_before_start_says_so():
+    from navigator.lib.plugins import Host
+
+    with pytest.raises(RuntimeError, match="start"):
+        Host("early").each_window(object, lambda window: None)
+
+
+def test_installed_entry_points_are_kept_until_the_packages_change(tmp_path, monkeypatch):
+    import importlib.metadata
+
+    from navigator.lib import plugins
+
+    asked = []
+
+    class Point:
+        name, value = "sample", "json:dumps"
+
+    def entry_points(group):
+        asked.append(group)
+        return [Point()]
+
+    monkeypatch.setattr(importlib.metadata, "entry_points", entry_points)
+    cache = tmp_path / "plugins.json"
+    first = plugins.installed(cache)
+    second = plugins.installed(cache)
+    assert [(p.name, p.value) for p in first] == [("sample", "json:dumps")] == [(p.name, p.value) for p in second]
+    assert asked == [plugins.GROUP]  # the second came from the cache
+    import json
+
+    assert second[0].load() is json.dumps
+    # A package installed or removed changes a sys.path directory: asked again.
+    monkeypatch.setattr(plugins, "_stamp", lambda: [["elsewhere", 1]])
+    plugins.installed(cache)
+    assert asked == [plugins.GROUP, plugins.GROUP]

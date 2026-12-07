@@ -70,7 +70,7 @@ VERSION = 1
 class Kind:
     """A window a plugin keeps on the saved desktop (:func:`register_kind`)."""
 
-    #: ``plugin:NAME`` as the file stores it.
+    #: ``plugin_NAME`` as the file stores it.
     name: str
     #: What is a window of this kind.
     cls: type
@@ -91,15 +91,15 @@ def register_kind(name: str, cls: type, save: Callable[[Any], dict[str, Any] | N
     """Keep every window of *cls* on the saved desktop (Save desktop,
     *Autosave desktop*) and make it again when the desktop is restored.
 
-    *name* is the kind as the file stores it and starts with ``plugin:``;
+    *name* is the kind as the file stores it and starts with ``plugin_``;
     ``ValueError`` for another or one in use.  *save* and *make* are
     :class:`Kind`'s: what either raises is reported (``errors.log``) and
     costs that one window, not the desktop.  Both run on the loop.  A
     desktop saved while the plugin is not loaded has no windows of it, and
     the next save does not bring them back.  Undone by :func:`unregister_kind`.
     """
-    if not name.startswith("plugin:") or len(name) == len("plugin:"):
-        raise ValueError(f"a plugin's window kind is called plugin:NAME, not {name!r}")
+    if not name.startswith("plugin_") or len(name) == len("plugin_"):
+        raise ValueError(f"a plugin's window kind is called plugin_NAME, not {name!r}")
     if name in KINDS:
         raise ValueError(f"there is a window kind called {name!r} already")
     KINDS[name] = Kind(name, cls, save, make, owner)
@@ -116,22 +116,22 @@ def _report(error: BaseException, kind: Kind, what: str) -> None:
     HOOKS.report(error, f"{what} a {kind.name} window on the saved desktop")
 
 
-def _kept_by_plugin(window: Any, kept: dict[str, Any]) -> dict[str, Any] | None | bool:
-    """*kept* filled in for *window* when a plugin's kind owns it, None to
-    leave it out, or False when none does."""
+def _kept_by_plugin(window: Any, kept: dict[str, Any]) -> tuple[bool, dict[str, Any] | None]:
+    """Whether a plugin's kind owns *window*, and then *kept* filled in for
+    it -- or None to leave it out (its ``save`` said so, or failed)."""
     for kind in KINDS.values():
         if isinstance(window, kind.cls):
             try:
                 state = kind.save(window)
                 if state is None:
-                    return None
+                    return True, None
                 json.dumps(state)
             except Exception as error:
                 _report(error, kind, "keeping")
-                return None
+                return True, None
             kept.update(kind=kind.name, plugin=state)
-            return kept
-    return False
+            return True, kept
+    return False, None
 
 
 # -- what is kept --------------------------------------------------------------------------
@@ -258,10 +258,6 @@ def _window(window: Any) -> dict[str, Any] | None:
     from navigator.widgets.viewer.file_window import FileWindow
 
     kept: dict[str, Any] = {"rect": window_values(window)}
-    if KINDS:
-        found = _kept_by_plugin(window, kept)
-        if found is not False:
-            return found
     if isinstance(window, Manager):
         replacement = window.replacement
         kept.update(
@@ -309,7 +305,9 @@ def _window(window: Any) -> dict[str, Any] | None:
             return None
         kept.update(state, kind="database")
     else:
-        return None
+        # Only a window none of Navigator's kinds is: a plugin's kind for a
+        # base class (``Window``) must not take a file manager or an editor.
+        return _kept_by_plugin(window, kept)[1] if KINDS else None
     return kept
 
 
@@ -461,7 +459,7 @@ def _manager(desktop: Any, kept: dict[str, Any], dirs: tuple[Path, Path] | None)
 async def _make(desktop: Any, kept: dict[str, Any], dirs: tuple[Path, Path] | None) -> Any:
     """One window from *kept*, opened on *desktop*; None if it cannot be."""
     kind = kept.get("kind")
-    if isinstance(kind, str) and kind.startswith("plugin:"):
+    if isinstance(kind, str) and kind.startswith("plugin_"):
         return await _plugin_window(desktop, kept, kind)
     if kind == "manager":
         return _manager(desktop, kept, dirs)

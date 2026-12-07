@@ -2,9 +2,11 @@
 
 What it does, and which part of the plugin API each piece shows:
 
-* Files whose names match ``[protect] masks`` in ``navigator.ini`` cannot be
-  erased, moved or renamed: a ``before`` hook on ``file.erase``, ``file.move``
-  and ``file.rename`` refuses, with a reason Navigator shows in a toast.
+* Files whose names match ``[plugin_protect] masks`` in ``navigator.ini``
+  cannot be erased, moved, renamed, written over (F2 in the editor) or have
+  their attributes changed: a ``before`` hook on ``file.erase``, ``file.move``,
+  ``file.rename``, ``file.write`` and ``file.attributes`` refuses, with a reason
+  Navigator shows.
 * An *Age* column in the detailed view: days since the file changed
   (``host.register_panel_column``), read from the entry, so no disk on the loop.
 * Utilities > *Protected names...* (and Ctrl+Shift+K, a key nothing else
@@ -25,7 +27,7 @@ from __future__ import annotations
 import fnmatch
 import time
 from dataclasses import dataclass
-from typing import Any
+from typing import Any, cast
 
 from navkit.commands import Command
 
@@ -36,10 +38,11 @@ HOST: Any = None
 
 
 class ProtectData(Section):
-    """``[protect]`` in ``navigator.ini``: a section of the plugin's own, named
-    after it (``host.register_section`` refuses another plugin's name)."""
+    """``[plugin_protect]`` in ``navigator.ini``: a section of the plugin's own.
+    Every name a plugin owns begins ``plugin_<its name>`` (``host.prefix``):
+    ``host.register_section`` refuses another."""
 
-    name = "protect"
+    name = "plugin_protect"
     title = "Protect (a plugin)"
 
     masks: str = Setting("*.keep", doc="Names that cannot be erased, moved or renamed, separated by ;")
@@ -63,8 +66,14 @@ class ProtectName(Command):
 # -- what it decides --------------------------------------------------------------------------
 
 
+def settings() -> ProtectData:
+    """The section, once registered: ``SETTINGS.plugin_protect``.  An attribute
+    the plugin adds, so a type checker is told what it is."""
+    return cast(ProtectData, getattr(SETTINGS, ProtectData.name))
+
+
 def masks() -> list[str]:
-    return [mask.strip().lower() for mask in SETTINGS.protect.masks.split(";") if mask.strip()]
+    return [mask.strip().lower() for mask in settings().masks.split(";") if mask.strip()]
 
 
 def protected(name: str) -> bool:
@@ -86,6 +95,18 @@ def before_erase_or_move(call: Any) -> None:
 def before_rename(call: Any) -> None:
     """``file.rename``, before: pairs of ``(directory, old, new)``."""
     _refuse_protected([old for _, old, _ in call["pairs"]], call)
+
+
+def before_write(call: Any) -> None:
+    """``file.write``, before: the editor's F2, Save as, ^K W, the viewer's
+    store -- a protected file that is there already is not written over."""
+    if call["exists"]:
+        _refuse_protected([call["path"].name], call)
+
+
+def before_attributes(call: Any) -> None:
+    """``file.attributes``, before: Alt+E on protected files."""
+    _refuse_protected([source.name for source in call["sources"]], call)
 
 
 def age(entry: Any) -> str:
@@ -111,9 +132,9 @@ async def show_protected(app: Any, command: ShowProtected) -> None:
 async def protect_name(app: Any, command: ProtectName) -> None:
     if not command.name or protected(command.name):
         return
-    SETTINGS.protect.masks = ";".join([*masks(), command.name.lower()])
+    settings().masks = ";".join([*masks(), command.name.lower()])
     try:
-        SETTINGS.save(section="protect")
+        SETTINGS.save(section=ProtectData.name)
     except OSError as error:
         app.shell.toast(f"Not saved: {error.strerror or error}", title="Protect")
         return
@@ -151,10 +172,12 @@ def register(host: Any) -> None:
     host.on("file.erase", before_erase_or_move, phase="before")
     host.on("file.move", before_erase_or_move, phase="before")
     host.on("file.rename", before_rename, phase="before")
+    host.on("file.write", before_write, phase="before")
+    host.on("file.attributes", before_attributes, phase="before")
     host.on("file.copy", after_copy)
     host.register_command(ShowProtected, show_protected)
     host.register_command(ProtectName, protect_name)
-    if SETTINGS.protect.age_column:
+    if settings().age_column:
         host.register_panel_column("age", "Age", 6, age, description="Days since the file was last changed")
 
 

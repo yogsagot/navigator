@@ -19,3 +19,16 @@ declare(
     window="the Window, no longer on the desktop",
     desktop="the Desktop",
 )
+declare(
+    "dialog.opened",
+    "A dialog is about to be shown (``Dialog.execute``), built but not yet on the screen: a handler may change "
+    "its controls' values or add to it.  Every modal dialog, Navigator's boxes and questions among them.",
+    dialog="the Dialog",
+    app="the Application it is shown in",
+)
+declare(
+    "dialog.closed",
+    "A dialog came down (``Dialog.execute`` returned or was cancelled).",
+    dialog="the Dialog",
+    answer="what it answered: its ``accept()``'s value, or None for Cancel",
+)

@@ -11,6 +11,7 @@ import asyncio
 from pathlib import Path
 from typing import TYPE_CHECKING, Any, Sequence
 
+from navkit.hooks import HOOKS
 from navkit.i18n import tr, tr_n
 
 from navml.widgets.dialog.dialog import Dialog
@@ -18,6 +19,7 @@ from navml.widgets.dialog.dialog import Dialog
 from navigator.widgets.manager.panel import Panel
 from navigator.lib.drives import DriveGone, Location, drive_of
 from navigator.lib.drives.location import shown
+from navigator.lib.plugins import hooks as _hooks  # noqa: F401 -- declares file.link
 from navigator.settings import SETTINGS
 
 if TYPE_CHECKING:
@@ -78,6 +80,13 @@ class Links(_Base):
             )
         if request is None:
             return
+        # A plugin's say: refuse, or change what is linked and where.
+        asked = await HOOKS.before("file.link", sources=list(request.sources), target=request.target,
+                                   hard=request.hard, panel=panel)
+        if asked.vetoed:
+            self._refused(asked, tr("Create link"))
+            return
+        request.sources, request.target = list(asked["sources"]), asked["target"]
         from navigator.lib.system.elevate import ELEVATION, refused
 
         # On another drive every step is a round trip: on a thread.  So is
@@ -143,6 +152,8 @@ class Links(_Base):
         finally:
             if as_root:
                 await asyncio.to_thread(ELEVATION.release)
+            HOOKS.fire("file.link", sources=list(request.sources), target=request.target, hard=request.hard,
+                       panel=panel, done=list(linked))
             panel.untag_paths(linked)
             for each in (panel, *others):
                 there = first is not None and each.found is None and Location.of(each.location) == first.parent

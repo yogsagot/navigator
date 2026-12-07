@@ -41,8 +41,9 @@ from __future__ import annotations
 
 import asyncio
 import importlib
-import importlib.metadata
 import importlib.util
+import json
+import os
 import re
 import sys
 import types
@@ -81,6 +82,66 @@ def configured(section: dict[str, str]) -> tuple[bool, tuple[str, ...]]:
     return not off, names
 
 
+@dataclass(frozen=True)
+class _Point:
+    """An entry point as :func:`installed` keeps it: what ``load()`` needs,
+    without :mod:`importlib.metadata` (a hundredth of a second of every start
+    to import, and as much again to ask)."""
+
+    name: str
+    value: str
+
+    def load(self) -> Any:
+        module, _, attribute = self.value.partition(":")
+        found = importlib.import_module(module.strip())
+        for part in attribute.strip().split(".") if attribute.strip() else ():
+            found = getattr(found, part)
+        return found
+
+
+def _stamp() -> list[list[Any]]:
+    """What the installed packages are judged by: the modification time of
+    each ``site-packages`` / ``dist-packages`` directory on ``sys.path``, where
+    every package's ``.dist-info`` is -- an editable install's too.  Installing,
+    upgrading or removing one adds or removes that directory, which changes
+    it.  The others (the current directory under ``python -m``, the standard
+    library) hold no entry points, and would only miss the cache."""
+    stamp: list[list[Any]] = []
+    for entry in sys.path:
+        if os.path.basename(entry.rstrip(os.sep)) not in ("site-packages", "dist-packages"):
+            continue
+        try:
+            stamp.append([entry, os.stat(entry or ".").st_mtime_ns])
+        except OSError:
+            stamp.append([entry, None])
+    return stamp
+
+
+def installed(cache: Path | None = None) -> list[_Point]:
+    """The ``navigator.plugins`` entry points of the installed packages.
+    With *cache*, read from it while :func:`_stamp` is what it was, and
+    asked of :mod:`importlib.metadata` -- and kept there -- when it is not."""
+    stamp = _stamp()
+    if cache is not None:
+        try:
+            kept = json.loads(cache.read_text(encoding="utf-8"))
+            if kept.get("stamp") == stamp:
+                return [_Point(name, value) for name, value in kept["points"]]
+        except (OSError, ValueError, KeyError, TypeError):
+            pass
+    import importlib.metadata
+
+    points = [_Point(point.name, point.value) for point in importlib.metadata.entry_points(group=GROUP)]
+    if cache is not None:
+        try:
+            cache.parent.mkdir(parents=True, exist_ok=True)
+            cache.write_text(json.dumps({"stamp": stamp, "points": [[p.name, p.value] for p in points]}),
+                             encoding="utf-8")
+        except OSError:
+            pass  # a cache that cannot be written is asked again next time
+    return points
+
+
 class Host:
     """What a plugin is given: its way into Navigator.
 
@@ -91,13 +152,42 @@ class Host:
         self.name = name
         #: The application, once ``start`` is called; None before.
         self.app: Any = None
-        self._closers: list[Callable[[], None]] = []
+        self._closers: list[Callable[[], object]] = []
 
     def on(self, hook: str, fn: Handler, *, phase: str = "after", priority: int = 0) -> Subscription:
         """*fn* subscribed to *hook*'s *phase* (``navkit.hooks``): ``before``
         may refuse or change the work and exists only for a hook that can be
         vetoed; ``after`` is told it happened.  Lower *priority* runs first."""
         return HOOKS.on(hook, fn, phase=phase, owner=self.name, priority=priority)
+
+    def each_window(self, cls: type, fn: Callable[[Any], Any]) -> None:
+        """``fn(window)`` for every window of *cls* on the desktop now -- the
+        file manager the shell opened before any plugin started among them --
+        and for every one opened later (``window.opened``).  For changing
+        Navigator's windows: adding a menu of the window's own (a ``SubMenu``
+        child joins the bar while it is active), a key, a child widget.  From
+        ``start`` on: the desktop does not exist before.  What *fn* raises
+        for a window is reported, and the next still gets it."""
+        if self.app is None:
+            raise RuntimeError("each_window is for start(): there is no desktop before it")
+        for window in list(self.app.shell.desktop.windows()):
+            if isinstance(window, cls):
+                self._each(fn, window, "each_window")
+        self.on("window.opened", lambda call: self._each(fn, call["window"], "each_window")
+                if isinstance(call["window"], cls) else None)
+
+    def each_dialog(self, cls: type, fn: Callable[[Any], Any]) -> None:
+        """``fn(dialog)`` for every dialog of *cls* about to be shown
+        (``dialog.opened``): built, its values in, not yet on the screen -- a
+        plugin may change them, or add to it."""
+        self.on("dialog.opened", lambda call: self._each(fn, call["dialog"], "each_dialog")
+                if isinstance(call["dialog"], cls) else None)
+
+    def _each(self, fn: Callable[[Any], Any], widget: Any, what: str) -> None:
+        try:
+            fn(widget)
+        except Exception as error:
+            HOOKS.report(error, f"plugin {self.name}: {what} on {type(widget).__name__}")
 
     def register_package(self, package: str, *, locales: bool = True) -> None:
         """*package*'s ``.nml`` components findable by name (``navml.register``)
@@ -116,29 +206,42 @@ class Host:
 
     @property
     def slug(self) -> str:
-        """The name as a settings section or key table may begin: letters,
-        digits and underscores."""
+        """The plugin's name in letters, digits and underscores."""
         return re.sub(r"\W", "_", self.name)
 
     @property
-    def help_prefix(self) -> str:
-        """What the plugin's help pages are named under: ``plugin-NAME``, so
-        ``plugin-NAME/intro.md#heading`` is a topic id for ``help_topic``."""
-        return f"plugin-{self.name}"
+    def prefix(self) -> str:
+        """What every name the plugin owns begins with: ``plugin_<slug>``.  One
+        rule for all of them -- a settings section, a key table, a window
+        kind, a stylesheet, help pages, a column, a decoration, a Markup format,
+        a Settings page -- so none can take Navigator's, or another plugin's."""
+        return f"plugin_{self.slug}"
 
-    def _named(self, name: str, what: str, prefix: str = "") -> None:
-        """``ValueError`` unless *name* is the plugin's own: *prefix* and the
-        slug, or those and ``_`` and more -- another plugin's, or Navigator's, is not."""
-        own = f"{prefix}{self.slug}"
-        if name != own and not name.startswith(own + "_"):
-            raise ValueError(f"plugin {self.name}: a {what} is called {own} or {own}_NAME, not {name!r}")
+    def own(self, name: str = "") -> str:
+        """*name* as the plugin owns it: :attr:`prefix`, or ``<prefix>_<name>``.
+        A name that is the plugin's already is answered as it is."""
+        if not name or name == self.prefix:
+            return self.prefix
+        return name if name.startswith(self.prefix + "_") else f"{self.prefix}_{name}"
+
+    @property
+    def help_prefix(self) -> str:
+        """What the plugin's help pages are named under (:attr:`prefix`), so
+        ``plugin_<slug>/intro.md#heading`` is a topic id for ``help_topic``."""
+        return self.prefix
+
+    def _named(self, name: str, what: str) -> None:
+        """``ValueError`` unless *name* is the plugin's own (:meth:`own`)."""
+        if name != self.prefix and not name.startswith(self.prefix + "_"):
+            raise ValueError(f"plugin {self.name}: a {what} is called {self.prefix} or "
+                             f"{self.prefix}_NAME, not {name!r}")
 
     def register_section(self, cls: Any) -> list[str]:
         """*cls* (a :class:`navigator.settings.Section`) a section of
         ``navigator.ini``, ``SETTINGS.<name>``, read from what the file
-        held.  Its ``name`` is the plugin's slug or begins with it and ``_``.
-        The warnings for values that would not parse.  Not in a setup
-        dialog."""
+        held.  Its ``name`` is :attr:`prefix`, or that and ``_NAME``
+        (``plugin_protect``).  The warnings for values that would not parse.
+        Not in a setup dialog: see :meth:`register_settings_page`."""
         from navigator import settings
 
         self._named(cls.name, "settings section")
@@ -158,16 +261,16 @@ class Host:
         self.on_close(lambda: commands.remove_keys(self.name, cls))
         return added
 
-    def register_key_table(self, name: str, title: str, cls: type) -> list[str]:
+    def register_key_table(self, title: str, cls: type, name: str = "") -> list[str]:
         """*cls*'s own ``keys`` a section of Options > Key bindings and of
-        ``keybindings.ini`` -- the user can rebind them.  *name* is
-        ``plugin_NAME`` or begins with that and ``_``; *cls* is at the top of
-        its module.  The warnings for lines of the file that would not do."""
+        ``keybindings.ini``, called *title* -- the user can rebind them.  The
+        section is :meth:`own` of (*name*); *cls* is at the top of its module.
+        The warnings for lines of the file that would not do."""
         from navigator.lib.config import keybindings
 
-        self._named(name, "key table", keybindings.PLUGIN_PREFIX)
-        warnings = keybindings.register_table(name, title, cls)
-        self.on_close(lambda: keybindings.unregister_table(name))
+        full = self.own(name)
+        warnings = keybindings.register_table(full, title, cls)
+        self.on_close(lambda: keybindings.unregister_table(full))
         return warnings
 
     def register_command(self, command: type, handler: Callable[..., Any], *,
@@ -189,11 +292,12 @@ class Host:
         """Windows of *cls* are kept on the saved desktop and made again with
         the desktop: ``save(window) -> dict | None`` (JSON values),
         ``make(desktop, state) -> Window | None`` (not yet on the desktop; may be
-        ``async``).  Call it in ``register``, which runs before the desktop
-        is restored."""
+        ``async``).  Only a window none of Navigator's own kinds is.  The kind
+        is :meth:`own` of (*name*).  Call it in ``register``, which runs before
+        the desktop is restored."""
         from navigator.lib.config import desktop_state
 
-        kind = f"plugin:{self.name}:{name}"
+        kind = self.own(name)
         desktop_state.register_kind(kind, cls, save, make, owner=self.name)
         self.on_close(lambda: desktop_state.unregister_kind(kind))
 
@@ -203,7 +307,7 @@ class Host:
         already made is not made again."""
         from navigator.lib.appearance import scheme
 
-        key = f"{self.name}:{name}"
+        key = self.own(name)
         scheme.register_sheet(key, source)
         self.on_close(lambda: scheme.unregister_sheet(key))
 
@@ -260,10 +364,10 @@ class Host:
         """Markup view renders names matching *masks*, when none of Navigator's
         formats takes them, with ``render(data, width, *, codec, unicode)`` (on a
         thread) into a ``navigator.lib.viewer.layout.Layout``; *label* names it in
-        the mark.  The format's name, which is :attr:`slug`-prefixed."""
+        the mark.  The format's name, :meth:`own` of (*name*)."""
         from navigator.lib.viewer import registry
 
-        full = f"plugin_{self.slug}_{name}"
+        full = self.own(name)
         registry.register_markup_format(full, masks, render, label=label, short=short, owner=self.name)
         self.on_close(lambda: registry.unregister_markup_format(full))
         return full
@@ -283,10 +387,10 @@ class Host:
         """A column in every panel's detailed view, shown while the plugin is
         loaded, dropped first when the panel is narrow, sorting nothing:
         ``text(entry)`` for a ``DirEntry``, quick, on the loop.  The column's
-        key, :attr:`slug`-prefixed."""
+        key, :meth:`own` of (*key*)."""
         from navigator.lib.appearance import panel_extras
 
-        full = f"plugin_{self.slug}_{key}"
+        full = self.own(key)
         panel_extras.register_column(full, heading, width, text, description=description, owner=self.name)
         self.on_close(lambda: panel_extras.unregister_column(full))
         return full
@@ -295,10 +399,10 @@ class Host:
                                   when: Callable[[Any], bool] | None = None) -> str:
         """One cell at the end of every name in a panel where ``when(panel)`` is
         true: ``mark(panel, entry) -> (character, class) | None``, painted in
-        the ``Panel::git`` part with that class.  The key, :attr:`slug`-prefixed."""
+        the ``Panel::git`` part with that class.  The key, :meth:`own` of (*key*)."""
         from navigator.lib.appearance import panel_extras
 
-        full = f"plugin_{self.slug}_{key}"
+        full = self.own(key)
         panel_extras.register_decoration(full, mark, when=when, owner=self.name)
         self.on_close(lambda: panel_extras.unregister_decoration(full))
         return full
@@ -338,14 +442,14 @@ class Host:
         each time the dialog opens (a ``SettingsPage``: ``title`` the tab's
         caption, keyed controls, ``accept()``), answering for *sections* --
         the plugin's own (:meth:`register_section`).  OK saves those as it saves
-        Navigator's.  The id, ``plugin_<slug>[_id]``; ``app.shell.settings(tab=id)``
+        Navigator's.  The id, :meth:`own` of (*id*); ``app.shell.settings(tab=id)``
         opens on it."""
-        from navigator.widgets.setup.settings_dialog import settings_dialog
+        from navigator.widgets.setup import added_pages
 
-        full = f"plugin_{self.slug}" if id in ("", self.slug) else f"plugin_{self.slug}_{id}"
-        settings_dialog.register_page(full, make, tuple([sections] if isinstance(sections, str) else sections),
-                                      owner=self.name)
-        self.on_close(lambda: settings_dialog.unregister_page(full))
+        full = self.own(id)
+        added_pages.register_page(full, make, tuple([sections] if isinstance(sections, str) else sections),
+                                  owner=self.name)
+        self.on_close(lambda: added_pages.unregister_page(full))
         return full
 
     def add_menu_item(self, menu: Any, text: str, command: Any = None, key: str = "", *,
@@ -370,7 +474,7 @@ class Host:
         self.on_close(remove)
         return entry
 
-    def on_close(self, undo: Callable[[], None]) -> None:
+    def on_close(self, undo: Callable[[], object]) -> None:
         """*undo* called when the plugin is taken away -- after ``stop``, or
         when it failed -- last registered first.  For what a plugin adds that
         the host does not know how to remove."""
@@ -438,8 +542,9 @@ class Plugins:
 
     @classmethod
     def discover(cls, *, folder: Path | None = None, disabled: tuple[str, ...] = (),
-                 entry_points: list[Any] | None = None) -> Plugins:
-        """The plugins there are: *entry_points* (the group's, when not given),
+                 entry_points: list[Any] | None = None, cache: Path | None = None) -> Plugins:
+        """The plugins there are: *entry_points* (the group's, when not given:
+        :func:`installed`, kept in *cache* between starts),
         and *folder*'s (:func:`directory` unless given).  Nothing is imported
         yet.  A name found twice is loaded once, the entry point's."""
         found = cls()
@@ -456,7 +561,7 @@ class Plugins:
             found.items.append(plugin)
             return plugin
 
-        points = importlib.metadata.entry_points(group=GROUP) if entry_points is None else entry_points
+        points = installed(cache) if entry_points is None else entry_points
         for point in sorted(points, key=lambda each: each.name):
             plugin = add(point.name, f"entry point {point.name} = {point.value}")
             if plugin is not None:

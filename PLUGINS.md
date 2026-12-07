@@ -39,7 +39,7 @@ A plugin module may define any of these three functions:
 def register(host):        # at start, before any screen: subscribe, register
     ...
 
-def start(app):            # the desktop is up: add menu items, open windows (may be async)
+def start(app):            # after the first frame: add menu items, open windows (may be async)
     ...
 
 def stop(app):             # on the way out, the desktop still there (may be async)
@@ -47,8 +47,15 @@ def stop(app):             # on the way out, the desktop still there (may be asy
 ```
 
 `host` is the plugin's own `navigator.lib.plugins.Host`. **Everything registered through the host is taken away again
-when the plugin stops or fails**, so `stop` only has to undo what the plugin did by other means. An `async` `start` or
-`stop` is given 10 seconds.
+when the plugin stops or fails**, so `stop` only has to undo what the plugin did by other means. Navigator paints its
+first frame without waiting for any plugin's `start`, which runs on the loop right after, so an `async` `start` may
+wait on the network or show a dialog. An `async` `start` or `stop` is given 10 seconds.
+
+**Every name a plugin owns begins `plugin_<name>`** (`host.prefix`), the plugin's name with anything but letters, digits
+and `_` made `_`. That covers its settings section, key table, window kinds, stylesheets, help pages, panel columns and
+decorations, Markup formats and Settings pages. The host makes the full name from a short one (`host.own("age")` is
+`plugin_protect_age`) and refuses a name of Navigator's or another plugin's. A settings section's class names it whole:
+`name = "plugin_protect"`.
 
 `app` is the running `Navigator`:
 
@@ -85,26 +92,38 @@ def refuse_protected(call):
         call.veto("Protected")          # Navigator does not go on, and shows the reason in a toast
 ```
 
-A handler is `fn(call)`, plain or `async def`, and runs on the loop. `call["key"]` reads the payload. A `before`
-handler may also change `call.data`, and Navigator uses what it finds there. A handler that raises is logged and the
-other handlers still run. The `before` phase exists only for hooks that can be refused (marked *veto* below).
+A handler is `fn(call)`, plain or `async def`, and runs on the loop. `call["key"]` reads the payload, and `call.get("key")`
+reads a key only one phase has. A `before` handler may also change `call.data`, and Navigator uses what it finds there.
+A handler that raises is logged and the other handlers still run. The `before` phase exists only for hooks that can be
+refused (marked *veto* below). A refusal is always shown: the reason given to `call.veto`, or else the plugin's name.
+
+`after` handlers are told without Navigator waiting for them. Undo (Ctrl+Z) is never asked `before`, because it takes
+back what was allowed, but its runs are told `after` with `undo=True`, so a plugin keeping its own record (a sync, an
+index) sees every change.
 
 | Hook | When | Payload |
 |---|---|---|
-| `file.copy`, `file.move` *(veto)* | a copy or move, once its dialog was answered | `sources`, `target`, `panel`; after: `done`, `stopped` |
-| `file.erase` *(veto)* | an erase or a move to the Trash | `sources`, `trash`; after: `done` |
+| `file.copy`, `file.move` *(veto)* | a copy or move, once its dialog was answered; Synchronize; Restore from Trash (a move) | `sources`, `target`, `pairs` (`(source, destination)` when each has its own, else None), `panel`; after: `done`, `stopped`, `undo` |
+| `file.erase` *(veto)* | an erase or a move to the Trash | `sources`, `trash`; after: `done`, `undo` |
 | `file.mkdir` *(veto)* | a directory made | `base`, `name`; after: `made` |
-| `file.rename` *(veto)* | F6 on one file, Alt+A | `pairs`: `(directory, old, new)` |
+| `file.rename` *(veto)* | F6 on one file, Alt+A | `pairs`: `(directory, old, new)`; after: `undo` |
+| `file.link` *(veto)* | Shift+F5, a drop's *Link* | `sources`, `target`, `hard`, `panel`; after: `done` |
+| `file.attributes` *(veto)* | Alt+E | `sources`, `request` (what is to change); after: `done` |
+| `file.write` *(veto)* | the editor's F2, Save as and ^K W; the viewer's hex-edit store and Save as | `path`, `exists`, `origin` |
 | `file.saved` | a file Navigator wrote (the editor, a rename...) | `path` |
 | `job.finished` | a copy, move, erase or rename job ended | `title`, `subject`, `stopped`, `failed` |
 | `panel.directory_changed` | a panel came to a directory | `panel`, `location`, `previous`, `error` |
 | `panel.selection_changed` | the tagged files changed | `panel`, `marked` |
 | `window.opened`, `window.closed` | a window put on or taken off the desktop | `window`, `desktop` |
+| `dialog.opened` | a dialog built and about to be shown: it may be changed or added to | `dialog`, `app` |
+| `dialog.closed` | a dialog came down | `dialog`, `answer` |
 | `settings.saved` | a section of `navigator.ini` written | `section` |
 | `drive.connected`, `drive.lost` | a connection opened or ended | `site`; lost: `why` |
 
 The full descriptions are in `navigator/lib/plugins/hooks.py` and `navml/hooks.py`. A name that is not declared there
 raises an error as soon as the plugin uses it.
+
+What Navigator does outside these hooks is not seen: a command run in the console, a program started from the user menu.
 
 Navigator's reactive state can also be followed directly: `navkit.reactive.effect(panel, fn)` re-runs `fn` whenever
 what it read changes. This works for `panel.location`, `panel.marked`, `app.manager.active_panel` and
@@ -118,7 +137,7 @@ what it read changes. This works for `panel.location`, `panel.marked`, `app.mana
 |---|---|
 | `register_command(Command, async handler(app, command), enables=, refusal=, checks=)` | Runs a command that no widget handles. Menu items, keys and the command palette (`Alt+Shift+P`) find it like any other command. `enables(app, command)`, `refusal(...)` and `checks(...)` grey it out, explain why, and tick it |
 | `register_keys(WidgetClass, {"ctrl+shift+k": Command})` | Binds keys that are still free on a class (the application, `Manager`, `FileEditor`...). The user's own bindings always win |
-| `register_key_table("plugin_<name>", title, WidgetClass)` | Lists the class's own `keys` under Options > Key bindings, where the user can change them |
+| `register_key_table(title, WidgetClass, name="")` | Lists the class's own `keys` under Options > Key bindings, where the user can change them. Its section in `keybindings.ini` is kept while the plugin is not loaded |
 | `add_menu_item(menu, caption, Command, key, before=, after=)`, `add_menu_submenu`, `add_menu_line` | Adds to `app.shell.menu.file` and the other menus; the entries are removed again when the plugin stops. Call these from `start` |
 | `contribute_context_menu(WidgetClass, add(widget, menu))` | Adds entries to every right-click menu of a class (`Panel`, `FileEditor`, `FileViewer`...) after the widget has built its own. A command may carry fields, such as `ProtectName(entry.name)` |
 | `register_places(provider)` | Lists `[(caption, place)]` above *Link* in the Alt+F1/Alt+F2 box. `provider` runs on a thread |
@@ -139,14 +158,21 @@ class ShowProtected(Command):
 
 | Method | What it does |
 |---|---|
-| `register_section(SectionClass)` | Adds a `navigator.ini` section named after the plugin (`name` or `name_x`), readable as `SETTINGS.<name>`. Values already in the file are read as it registers |
+| `register_section(SectionClass)` | Adds a `navigator.ini` section, readable as `SETTINGS.plugin_<name>`. The class's `name` is `plugin_<name>` or `plugin_<name>_x`. Values already in the file are read as it registers |
 | `register_settings_page(id, make, sections)` | Adds a page after Navigator's in Options > Settings. `make()` returns a `navigator.widgets.setup.settings_page.SettingsPage`, and OK saves its sections |
-| `register_window_kind(name, WindowClass, save(window) -> dict, make(desktop, state) -> Window)` | The window is kept on a saved desktop and made again when the desktop is restored. Register it in `register` |
+| `register_window_kind(name, WindowClass, save(window) -> dict, make(desktop, state) -> Window)` | The window is kept on a saved desktop and made again when the desktop is restored. Only windows that are none of Navigator's own kinds, so a base class cannot take a file manager. Register it in `register` |
 | `register_stylesheet(name, Path or text)` | Adds a `.nss` sheet, loaded after the theme and under the user's palette. Register it in `register` |
-| `register_help(directory)` | Adds help pages laid out as `docs/` is (`en/intro.md`...), as topic `plugin-<name>/intro.md`. A window names one with `help_topic` |
+| `register_help(directory)` | Adds help pages laid out as `docs/` is (`en/intro.md`...), as topic `plugin_<name>/intro.md`. A window names one with `help_topic` |
 | `register_package("package")` | Makes the package's `.nml` components and its translations findable |
 
 A window of your own needs no registration: `app.shell.desktop.open(MyWindow(...))`.
+
+### Changing Navigator's own windows and dialogs
+
+| Method | What it does |
+|---|---|
+| `each_window(WindowClass, fn(window))` | Runs `fn` on every window of the class open now (the file manager the desktop starts with among them) and on each opened later. Use it to add a `SubMenu` of the window's own, which joins the menu bar while the window is active, a key or a child widget. From `start` |
+| `each_dialog(DialogClass, fn(dialog))` | Runs `fn` on every dialog of the class as it is about to be shown, built and filled in but not yet on the screen, to change its values or add to it |
 
 ### Drives, archives, the viewer and the panels
 
@@ -168,6 +194,8 @@ and name it in a `highlight.ini` layer.
 - Sorting by a plugin's panel column, or hiding it in *Columns Setup*.
 - Adding a plugin's protocol to Utilities > Link, the Saved links editor or Remote shell.
 - New fields on a directory entry.
+- Refusing what UU decode, split and combine, encryption, text conversion and checksum files write: they have no
+  `file.write` hook yet.
 - Undo for a plugin's own operations.
 - Help pages of a plugin in the contents page.
 

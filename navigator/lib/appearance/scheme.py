@@ -16,6 +16,7 @@ from __future__ import annotations
 from functools import cache
 from importlib.resources import files
 from pathlib import Path
+from typing import Any
 
 from navkit.stylesheet import Stylesheet, StylesheetError, load, load_cached, read
 
@@ -156,9 +157,35 @@ def load_scheme(theme: str = DEFAULT_THEME, *extra) -> Stylesheet:
             return load_cached(sources, CACHE_DIR)
         except StylesheetError as error:
             # A plugin's sheet that will not parse costs that sheet, not the scheme.
-            if error.filename not in PLUGIN_SHEETS:
+            if error.filename in PLUGIN_SHEETS:
+                _drop_sheet(error.filename, error)
+                continue
+            # One that breaks another sheet -- redefining a variable a rule
+            # of Navigator's reads -- is found by taking them one at a time.
+            if not plugins or not _drop_breaking(theme, plugins, extra):
                 raise
-            _drop_sheet(error.filename, error)
+
+
+def _drop_breaking(theme: str, plugins: list[tuple[str, str]], extra: tuple[Any, ...]) -> bool:
+    """The plugins' sheets added one at a time to the theme's; each one the
+    scheme will not parse with is dropped.  Whether any was."""
+    base = [_source(item) for item in (SCHEME_PATH, ATTRIBUTES_PATH, theme_path(theme))]
+    tail = [_source(item) for item in extra]
+    try:
+        load([*base, *tail])
+    except StylesheetError:
+        return False  # broken without any plugin's: none of them is to blame
+    kept: list[tuple[str, str]] = []
+    dropped = False
+    for sheet in plugins:
+        try:
+            load([*base, *kept, sheet, *tail])
+        except StylesheetError as error:
+            _drop_sheet(sheet[0], error)
+            dropped = True
+            continue
+        kept.append(sheet)
+    return dropped
 
 
 #: Where :func:`load_scheme` keeps the sheet it parsed for the next start

@@ -11,6 +11,7 @@ import asyncio
 import errno
 from typing import TYPE_CHECKING, Any
 
+from navkit.hooks import HOOKS
 from navkit.i18n import tr, tr_n
 
 from navml.widgets.dialog.dialog import Dialog
@@ -22,6 +23,7 @@ from navigator.lib.drives import trash as trash_drive
 from navigator.lib.file_ops import undo as undo_history
 from navigator.lib.file_ops.undo import UNDO
 from navigator.lib.drives.location import shown
+from navigator.lib.plugins import hooks as _hooks  # noqa: F401 -- declares file.move, file.erase
 
 if TYPE_CHECKING:
     from navigator.widgets.manager.manager import Manager as _Base
@@ -84,7 +86,7 @@ class UndoTrash(_Base):
         if done:
             place, _now, back_to = done[0]
             self._undo_landing = Location.of(place) / back_to
-            await self._after_renames(panel, done)
+            await self._after_renames(panel, done, undo=True)
         back = {(place, new) for place, new, _old in done}
         rest = tuple(pair for pair in entry.pairs if (pair[0], pair[2]) not in back)
         return undo_history.Renamed(rest) if rest else None
@@ -172,6 +174,7 @@ class UndoTrash(_Base):
                 job.stop()
             await self._release_if(job.as_root)
         back = {id(item) for item in job.done}
+        self._told_restored(panel, list(entry.items), job, undo=True)
         first = next((item.original for item in job.done if item.original is not None), None)
         if first is not None:
             self._undo_landing = Location.of(first)
@@ -185,6 +188,8 @@ class UndoTrash(_Base):
 
         place = entry.location
         as_root = False
+        #: What went, for the plugins (``file.erase`` with ``undo``).
+        gone: list[Location] = []
 
         def remove() -> None:
             if as_root:
@@ -195,6 +200,7 @@ class UndoTrash(_Base):
                 drive = drive_of(place)
             try:
                 drive.rmdir(place)
+                gone.append(place)
                 # The new ones above it, while each is empty still: one with
                 # something in it now is left, and so is all above it.
                 for each in entry.above:
@@ -202,6 +208,7 @@ class UndoTrash(_Base):
                         drive.rmdir(each)
                     except OSError:
                         break
+                    gone.append(each)
                 drive.finish()
             finally:
                 if as_root:
@@ -228,6 +235,7 @@ class UndoTrash(_Base):
                         return entry
                 await Dialog(title=tr("Error"), prompt=message, buttons="ok").execute(self.application)
                 return None if error.errno in (errno.ENOTEMPTY, errno.EEXIST) else entry
+            HOOKS.fire("file.erase", sources=[place, *entry.above], trash=False, done=list(gone), undo=True)
             return None
 
     # -- the Trash (not DN's: navigator.lib.drives.trash) ------------------------
@@ -255,6 +263,12 @@ class UndoTrash(_Base):
         if not chosen:
             return
         by_item = {id(item): trash_drive.location(name) for name, item in zip(names, found) if item is not None}
+        # A move back where each came from: a plugin may refuse it.
+        asked = await HOOKS.before("file.move", panel=panel, target="", pairs=_restore_pairs(chosen),
+                                   sources=[item.path for item in chosen])
+        if asked.vetoed:
+            self._refused(asked, tr("Restore"))
+            return
         job = trash.RestoreJob()
 
         def make_box() -> Any:
@@ -279,11 +293,19 @@ class UndoTrash(_Base):
             if not running.done():
                 job.stop()
             await self._release_if(job.as_root)
+            if running.done() and not running.cancelled():
+                self._told_restored(panel, chosen, job, undo=False)
             panel.untag_paths([by_item[id(item)] for item in job.done])
             first = next((Location.of(item.original) for item in job.done if item.original is not None), None)
             for side in (panel, self.right if panel is self.left else self.left):
                 there = first is not None and side.found is None and Location.of(side.location) == first.parent
                 side.reload(key=first.name if there else None)
+
+    def _told_restored(self, panel: Panel, items: list[Any], job: Any, *, undo: bool) -> None:
+        """``file.move``, after: *items* restored from the Trash, *job* the restore's."""
+        HOOKS.fire("file.move", panel=panel, target="", pairs=_restore_pairs(items),
+                   sources=[item.path for item in items], done=[item.path for item in job.done],
+                   stopped=job.stopped, undo=undo)
 
     async def empty_trash(self) -> None:
         """Disk > Empty Trash: asked, then everything in it erased through the
@@ -307,3 +329,9 @@ class UndoTrash(_Base):
         finally:
             self.left.reload()
             self.right.reload()
+
+
+def _restore_pairs(items: list[Any]) -> list[tuple[Any, Any]]:
+    """``[(where it is in the Trash, where it goes back)]`` for the plugins;
+    an item whose info file names no origin goes nowhere, and is left out."""
+    return [(item.path, item.original) for item in items if item.original is not None]

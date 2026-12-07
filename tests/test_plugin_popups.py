@@ -22,27 +22,8 @@ from navml.widgets.menu.context_menu.context_menu import (
 from navml.widgets.menu.popup_menu import PopupMenu
 
 from navigator.__main__ import Navigator
-from navigator.lib.plugins import PACKAGE, Plugins
+from navigator.lib.plugins import Plugins
 from tests.conftest import FakeTerminal, Until, run_app
-
-
-@pytest.fixture(autouse=True)
-def _clean():
-    from navigator.lib.config import bookmarks, usermenu
-    from navigator.widgets.setup.settings_dialog import settings_dialog
-
-    before = (list(CONTRIBUTIONS), list(bookmarks.PLACE_PROVIDERS), list(usermenu.LAYERS),
-              dict(settings_dialog.ADDED_PAGES), dict(commands.EXTENSIONS))
-    yield
-    CONTRIBUTIONS[:] = before[0]
-    bookmarks.PLACE_PROVIDERS[:] = before[1]
-    usermenu.LAYERS[:] = before[2]
-    settings_dialog.ADDED_PAGES.clear()
-    settings_dialog.ADDED_PAGES.update(before[3])
-    commands.EXTENSIONS.clear()
-    commands.EXTENSIONS.update(before[4])
-    for name in [n for n in sys.modules if n == PACKAGE or n.startswith(PACKAGE + ".")]:
-        del sys.modules[name]
 
 
 @dataclass(frozen=True, slots=True)
@@ -270,12 +251,13 @@ def plug_section():
 
 def test_a_plugins_settings_page_opens_and_ok_saves_its_section(tmp_path, monkeypatch, plug_section):
     from navigator.settings import SETTINGS
+    from navigator.widgets.setup import added_pages
     from navigator.widgets.setup.settings_dialog import settings_dialog
 
     monkeypatch.setattr(SETTINGS, "path", tmp_path / "navigator.ini")
     PlugPage = make_page_class()
-    settings_dialog.register_page("plugin_plug", PlugPage, ("plug",), owner="p")
-    assert "plug" in settings_dialog.all_sections()
+    added_pages.register_page("plugin_plug", PlugPage, ("plug",), owner="p")
+    assert "plug" in added_pages.all_sections()
     app = navigator(tmp_path, 100)
     seen = {}
 
@@ -298,6 +280,7 @@ def test_a_plugins_settings_page_opens_and_ok_saves_its_section(tmp_path, monkey
 
 def test_a_page_that_cannot_be_built_is_left_out_and_the_dialog_still_opens(tmp_path, monkeypatch, plug_section):
     from navigator.lib.system import errorlog
+    from navigator.widgets.setup import added_pages
     from navigator.widgets.setup.settings_dialog import settings_dialog
 
     reported = []
@@ -306,7 +289,7 @@ def test_a_page_that_cannot_be_built_is_left_out_and_the_dialog_still_opens(tmp_
     def broken():
         raise RuntimeError("no page")
 
-    settings_dialog.register_page("plugin_broken", broken, ("plug",), owner="bad")
+    added_pages.register_page("plugin_broken", broken, ("plug",), owner="bad")
     app = navigator(tmp_path, 100)
     seen = []
 
@@ -320,12 +303,13 @@ def test_a_page_that_cannot_be_built_is_left_out_and_the_dialog_still_opens(tmp_
 
 
 def test_a_page_id_must_be_new():
+    from navigator.widgets.setup import added_pages
     from navigator.widgets.setup.settings_dialog import settings_dialog
 
     with pytest.raises(ValueError):
-        settings_dialog.register_page("system", lambda: None, ("system",))
+        added_pages.register_page("system", lambda: None, ("system",))
     with pytest.raises(ValueError):
-        settings_dialog.register_page("plugin_x", lambda: None, ())
+        added_pages.register_page("plugin_x", lambda: None, ())
 
 
 # -- through the Host ----------------------------------------------------------------------------
@@ -333,6 +317,7 @@ def test_a_page_id_must_be_new():
 
 def test_the_host_adds_and_takes_away_its_popups_and_page(tmp_path):
     from navigator.lib.config import bookmarks, usermenu
+    from navigator.widgets.setup import added_pages
     from navigator.widgets.setup.settings_dialog import settings_dialog
 
     folder = tmp_path / "plugins"
@@ -350,12 +335,12 @@ def test_the_host_adds_and_takes_away_its_popups_and_page(tmp_path):
     found.register(folder)
     plugin = found.get("pop")
     assert plugin.state == "registered", plugin.error
-    assert plugin.host.page == "plugin_pop" and "plugin_pop" in settings_dialog.ADDED_PAGES
+    assert plugin.host.page == "plugin_pop" and "plugin_pop" in added_pages.ADDED_PAGES
     assert any(each.owner == "pop" for each in CONTRIBUTIONS)
     assert any(owner == "pop" for _, owner in bookmarks.PLACE_PROVIDERS)
     assert any(owner == "pop" for owner, _ in usermenu.LAYERS)
     asyncio.run(found.stop(object()))
-    assert "plugin_pop" not in settings_dialog.ADDED_PAGES
+    assert "plugin_pop" not in added_pages.ADDED_PAGES
     assert not any(each.owner == "pop" for each in CONTRIBUTIONS)
     assert not any(owner == "pop" for _, owner in bookmarks.PLACE_PROVIDERS)
     assert not any(owner == "pop" for owner, _ in usermenu.LAYERS)

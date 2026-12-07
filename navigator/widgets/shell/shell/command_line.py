@@ -204,9 +204,10 @@ class CommandLineMixin(_Base):
         from navigator.widgets.tree.directory_tree import DirectoryTree
         from navigator.widgets.viewer.file_viewer import FileViewer
 
-        HOOKS.fire("file.saved", path=event.path)
-        directory = event.path.parent
-        rules = event.path == associations.path_of(HIGHLIGHT)
+        saved = event.path
+        HOOKS.fire("file.saved", path=saved)
+        directory = saved.parent
+        rules = saved == associations.path_of(HIGHLIGHT)
         for window in self.desktop.windows():
             if isinstance(window, Manager):
                 for panel in window.all_panels:

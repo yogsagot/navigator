@@ -19,51 +19,8 @@ from navkit.hooks import HOOKS
 from navkit.widget import Widget
 
 from navigator.__main__ import Navigator
-from navigator.lib.plugins import PACKAGE, Plugins
+from navigator.lib.plugins import Plugins
 from tests.conftest import FakeTerminal, Until, run_app
-
-
-@pytest.fixture(autouse=True)
-def _clean(monkeypatch):
-    """Nothing a test registers outlives it."""
-    from navigator import settings
-    from navigator.lib.appearance import scheme
-    from navigator.lib.config import desktop_state, keybindings
-    from navigator.lib.help import pages
-
-    before = {
-        "added": {cls: dict(keys) for cls, keys in commands._ADDED.items()},
-        "extensions": dict(commands.EXTENSIONS),
-        "sections": settings.SECTIONS,
-        "extras": {name: dict(values) for name, values in settings.SETTINGS.extras.items()},
-        "tables": keybindings.TABLES,
-        "kinds": dict(desktop_state.KINDS),
-        "sheets": dict(scheme.PLUGIN_SHEETS),
-        "roots": dict(pages.ROOTS),
-        "overrides": dict(commands._OVERRIDES),
-    }
-    yield
-    commands._ADDED.clear()
-    commands._ADDED.update(before["added"])
-    commands.EXTENSIONS.clear()
-    commands.EXTENSIONS.update(before["extensions"])
-    for cls in [cls for cls in settings.SECTIONS if cls not in before["sections"]]:
-        if hasattr(settings.SETTINGS, cls.name):
-            delattr(settings.SETTINGS, cls.name)
-    settings.SECTIONS = before["sections"]
-    settings.SETTINGS.extras = before["extras"]
-    keybindings.TABLES = before["tables"]
-    desktop_state.KINDS.clear()
-    desktop_state.KINDS.update(before["kinds"])
-    scheme.PLUGIN_SHEETS.clear()
-    scheme.PLUGIN_SHEETS.update(before["sheets"])
-    scheme.SHEET_PROBLEMS.clear()
-    pages.ROOTS.clear()
-    pages.ROOTS.update(before["roots"])
-    commands._OVERRIDES.clear()
-    commands._OVERRIDES.update(before["overrides"])
-    for name in [n for n in sys.modules if n == PACKAGE or n.startswith(PACKAGE + ".")]:
-        del sys.modules[name]
 
 
 @dataclass(frozen=True, slots=True)
@@ -336,7 +293,7 @@ def test_a_plugin_window_is_kept_and_made_again_with_the_desktop(tmp_path):
     from navigator.lib.config import desktop_state
 
     cls = make_window_class()
-    desktop_state.register_kind("plugin:demo:note", cls,
+    desktop_state.register_kind("plugin_demo_note", cls,
                                 save=lambda window: {"text": window.text},
                                 make=lambda desktop, state: _made(cls, state))
     app = navigator(tmp_path)
@@ -349,7 +306,7 @@ def test_a_plugin_window_is_kept_and_made_again_with_the_desktop(tmp_path):
         kept.append(json.loads(json.dumps(desktop_state.snapshot(a.shell.desktop))))
 
     run_app(app, [save])
-    entries = [window for window in kept[0]["windows"] if window["kind"] == "plugin:demo:note"]
+    entries = [window for window in kept[0]["windows"] if window["kind"] == "plugin_demo_note"]
     assert entries and entries[0]["plugin"] == {"text": "kept text"}
 
     other = navigator(tmp_path)
@@ -379,7 +336,7 @@ def test_a_plugin_window_that_cannot_be_kept_or_made_costs_only_itself(tmp_path,
     def broken_save(window):
         raise RuntimeError("save")
 
-    desktop_state.register_kind("plugin:demo:bad", cls, save=broken_save, make=lambda d, s: None)
+    desktop_state.register_kind("plugin_demo_bad", cls, save=broken_save, make=lambda d, s: None)
     app = navigator(tmp_path)
     saved = []
 
@@ -388,20 +345,20 @@ def test_a_plugin_window_that_cannot_be_kept_or_made_costs_only_itself(tmp_path,
         saved.append(desktop_state.snapshot(a.shell.desktop))
 
     run_app(app, [save])
-    assert all(window["kind"] != "plugin:demo:bad" for window in saved[0]["windows"])
-    assert any("keeping a plugin:demo:bad" in context for context in reported)
+    assert all(window["kind"] != "plugin_demo_bad" for window in saved[0]["windows"])
+    assert any("keeping a plugin_demo_bad" in context for context in reported)
 
     # A state that is not JSON is dropped too; a missing kind or a make that raises, likewise.
-    desktop_state.unregister_kind("plugin:demo:bad")
-    desktop_state.register_kind("plugin:demo:odd", cls, save=lambda w: {"x": object()}, make=lambda d, s: 1 / 0)
+    desktop_state.unregister_kind("plugin_demo_bad")
+    desktop_state.register_kind("plugin_demo_odd", cls, save=lambda w: {"x": object()}, make=lambda d, s: 1 / 0)
     other = navigator(tmp_path)
     again = []
     run_app(other, [lambda a: (a.shell.desktop.open(cls(title="Note")),
                                again.append(desktop_state.snapshot(a.shell.desktop)))])
-    assert all(window["kind"] != "plugin:demo:odd" for window in again[0]["windows"])
+    assert all(window["kind"] != "plugin_demo_odd" for window in again[0]["windows"])
 
-    data = {"version": 1, "windows": [{"kind": "plugin:demo:odd", "plugin": {}, "rect": {}},
-                                      {"kind": "plugin:nobody:there", "plugin": {}, "rect": {}}], "front": None}
+    data = {"version": 1, "windows": [{"kind": "plugin_demo_odd", "plugin": {}, "rect": {}},
+                                      {"kind": "plugin_nobody_there", "plugin": {}, "rect": {}}], "front": None}
     third = navigator(tmp_path)
     made = []
 
@@ -418,9 +375,9 @@ def test_a_plugin_kind_is_named_plugin_something_and_only_once():
 
     with pytest.raises(ValueError):
         desktop_state.register_kind("manager", Note, lambda w: {}, lambda d, s: None)
-    desktop_state.register_kind("plugin:a:b", Note, lambda w: {}, lambda d, s: None)
+    desktop_state.register_kind("plugin_a_b", Note, lambda w: {}, lambda d, s: None)
     with pytest.raises(ValueError):
-        desktop_state.register_kind("plugin:a:b", Note, lambda w: {}, lambda d, s: None)
+        desktop_state.register_kind("plugin_a_b", Note, lambda w: {}, lambda d, s: None)
 
 
 # -- stylesheets and help ------------------------------------------------------------------------
@@ -503,7 +460,7 @@ def test_everything_a_plugin_registered_goes_when_it_stops(tmp_path):
             title = "Hello"
 
         class FullData(Section):
-            name = "full"
+            name = "plugin_full"
             title = "Full"
             level: int = Setting(1, doc="A level")
 
@@ -521,7 +478,7 @@ def test_everything_a_plugin_registered_goes_when_it_stops(tmp_path):
         def register(host):
             host.register_section(FullData)
             host.register_command(Hello, hello)
-            host.register_key_table("plugin_full", "Full", FullKeys)
+            host.register_key_table("Full", FullKeys)
             host.register_window_kind("w", FullWindow, lambda w: {}, lambda d, s: FullWindow(title="W"))
             host.register_stylesheet("sheet", "$plugin-full: #101010;")
             host.register_help(host_docs)
@@ -543,10 +500,10 @@ def test_everything_a_plugin_registered_goes_when_it_stops(tmp_path):
     plugin = app.plugins.get("full")
     assert plugin.state == "registered", plugin.error
     module = plugin.module
-    assert hasattr(settings.SETTINGS, "full") and module.Hello in commands.EXTENSIONS
+    assert hasattr(settings.SETTINGS, "plugin_full") and module.Hello in commands.EXTENSIONS
     assert "plugin_full" in {name for name, _, _ in keybindings.TABLES}
-    assert "plugin:full:w" in desktop_state.KINDS and "full:sheet" in scheme.PLUGIN_SHEETS
-    assert pages.exists("plugin-full/intro.md")
+    assert "plugin_full_w" in desktop_state.KINDS and "plugin_full_sheet" in scheme.PLUGIN_SHEETS
+    assert pages.exists("plugin_full/intro.md")
 
     seen = {}
 
@@ -559,10 +516,10 @@ def test_everything_a_plugin_registered_goes_when_it_stops(tmp_path):
     assert seen["item"] is not None and seen["key"] is module.Hello and module.ran == [1]
     # Stopped on the way out: all of it taken away again.
     assert plugin.state == "stopped"
-    assert not hasattr(settings.SETTINGS, "full") and module.Hello not in commands.EXTENSIONS
+    assert not hasattr(settings.SETTINGS, "plugin_full") and module.Hello not in commands.EXTENSIONS
     assert "plugin_full" not in {name for name, _, _ in keybindings.TABLES}
-    assert "plugin:full:w" not in desktop_state.KINDS and "full:sheet" not in scheme.PLUGIN_SHEETS
-    assert not pages.exists("plugin-full/intro.md")
+    assert "plugin_full_w" not in desktop_state.KINDS and "plugin_full_sheet" not in scheme.PLUGIN_SHEETS
+    assert not pages.exists("plugin_full/intro.md")
     assert "alt+shift+h" not in key_table(Navigator)
     assert app.shell.menu.file.item_for(module.Hello) is None
 
@@ -578,7 +535,7 @@ def test_a_plugin_may_register_only_under_its_own_name(tmp_path):
             x: int = Setting(1, doc="x")
 
         class Mine(Section):
-            name = "mine_things"
+            name = "plugin_mine_things"
             x: int = Setting(1, doc="x")
 
         def register(host):
@@ -588,5 +545,86 @@ def test_a_plugin_may_register_only_under_its_own_name(tmp_path):
     found = Plugins.discover(folder=folder, entry_points=[])
     found.register(folder)
     plugin = found.get("mine")
-    assert plugin.state == "failed" and "mine_things" not in {n for n in dir(__import__("navigator.settings").settings.SETTINGS)}
-    assert "mine or mine_NAME" in plugin.error
+    assert plugin.state == "failed" and "plugin_mine_things" not in {n for n in dir(__import__("navigator.settings").settings.SETTINGS)}
+    assert "plugin_mine or plugin_mine_NAME" in plugin.error
+
+
+# -- found in review ----------------------------------------------------------------------------
+
+
+def test_a_kind_for_a_base_class_does_not_take_navigators_own_windows(tmp_path):
+    from navigator.lib.config import desktop_state
+    from navml.widgets import Window
+
+    desktop_state.register_kind("plugin_greedy_any", Window, save=lambda window: {"greedy": True},
+                                make=lambda desktop, state: None)
+    app = navigator(tmp_path)
+    kept = []
+    run_app(app, [lambda a: kept.append(desktop_state.snapshot(a.shell.desktop))])
+    kinds = [window["kind"] for window in kept[0]["windows"]]
+    assert kinds == ["manager"]
+
+
+def test_a_refusal_or_enables_that_raises_disables_the_command(tmp_path, monkeypatch):
+    from navigator.lib.system import errorlog
+
+    monkeypatch.setattr(errorlog, "append", lambda error, context="": None)
+    extend(Ping, _noop, refusal=lambda app, command: 1 / 0, owner="shaky")
+    extend(Pong, _noop, enables=lambda app, command: 1 / 0, owner="shaky")
+    app = navigator(tmp_path)
+    assert not commands.enabled(app, Ping) and commands.disabled_reason(app, Ping) == "shaky"
+    assert not commands.enabled(app, Pong)
+
+
+def test_a_sheet_that_breaks_another_sheet_is_found_and_dropped(tmp_path, monkeypatch):
+    from navigator.lib.appearance import scheme
+    from navkit.stylesheet import StylesheetError, load as real_load
+
+    # A sheet whose error is reported against another sheet's line: here, a
+    # parse that fails whenever the culprit is in, naming the theme.
+    def load(sheets):
+        sheets = list(sheets)
+        if any(name == "culprit" for name, _ in sheets):
+            raise StylesheetError("a colour no rule can take", 1, str(scheme.SCHEME_PATH))
+        return real_load(sheets)
+
+    monkeypatch.setattr(scheme, "load", load)
+    monkeypatch.setattr(scheme, "read", lambda *sources: load([scheme._source(s) for s in sources]))
+    scheme.register_sheet("innocent", "$plugin-ok: #010101;")
+    scheme.register_sheet("culprit", "$plugin-bad: #020202;")
+    loaded = scheme.load_scheme()
+    assert "culprit" not in scheme.PLUGIN_SHEETS and "innocent" in scheme.PLUGIN_SHEETS
+    assert any(problem.startswith("stylesheet culprit:") for problem in scheme.SHEET_PROBLEMS)
+    assert any(name.lstrip("$") == "plugin-ok" for name in loaded.variables)
+
+
+def test_a_sheet_error_no_plugin_caused_is_raised_as_before(monkeypatch):
+    from navigator.lib.appearance import scheme
+    from navkit.stylesheet import StylesheetError
+
+    def load(sheets):
+        raise StylesheetError("broken theme", 1, "theme")
+
+    monkeypatch.setattr(scheme, "load", load)
+    monkeypatch.setattr(scheme, "read", lambda *sources: load(sources))
+    scheme.register_sheet("fine", "$plugin-fine: #030303;")
+    with pytest.raises(StylesheetError, match="broken theme"):
+        scheme.load_scheme()
+    assert "fine" in scheme.PLUGIN_SHEETS  # the theme is broken without it: not its fault
+
+
+def test_the_key_bindings_file_keeps_a_section_of_a_plugin_not_loaded(tmp_path, monkeypatch):
+    from navigator.lib.config import keybindings
+
+    monkeypatch.setenv("XDG_CONFIG_HOME", str(tmp_path))
+    (tmp_path / "navigator").mkdir()
+    file = tmp_path / "navigator" / "keybindings.ini"
+    file.write_text("[plugin_gone]\nzap = ctrl+shift+z\n[global]\n")
+    found = keybindings.sections(Navigator)
+    keybindings.write(found, {})
+    text = file.read_text()
+    assert "[plugin_gone]" in text and "zap = ctrl+shift+z" in text
+    assert "[global]" in text
+    # Loaded again, written again: still once.
+    keybindings.write(keybindings.sections(Navigator), {})
+    assert file.read_text().count("[plugin_gone]") == 1

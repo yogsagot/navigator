@@ -175,9 +175,13 @@ class Painting(_Base):
     def decoration_cells(self) -> int:
         """The cells plugins' decorations take before the git letter's:
         one each, while its ``when`` says this panel has it
-        (:mod:`navigator.lib.appearance.panel_extras`)."""
+        (:mod:`navigator.lib.appearance.panel_extras`), and without the git
+        letter a blank after them."""
         _ = panel_extras.REVISION.n  # read for the dependency: one is added or taken away
-        return len(panel_extras.active(self)) if panel_extras.DECORATIONS else 0
+        count = len(panel_extras.active(self)) if panel_extras.DECORATIONS else 0
+        # And a blank keeping them off the column divider, which the git
+        # letter's own cells keep when it is there.
+        return count + 1 if count and self.git is None else count
 
     @property
     def git_cells(self) -> int:
@@ -450,6 +454,8 @@ class Painting(_Base):
                     "git", classes=(gitstatus.CLASSES.get(mark, "modified"),))
                 surface.draw_text(tail - 2, y, mark, letter, 1)
                 tail -= self.GIT_CELLS
+            elif panel_extras.DECORATIONS:
+                tail -= 1  # the blank before the divider
             for each in reversed(panel_extras.active(self)) if panel_extras.DECORATIONS else ():
                 tail -= 1
                 found = panel_extras.mark_of(each, self, item)

@@ -27,11 +27,13 @@ from typing import Any
 
 from navkit.application import Application
 from navkit.commands import Command
+from navkit.hooks import HOOKS
 from navkit.events import ClickOutsideEvent, Event
 from navkit.i18n import tr
 from navkit.reactive import reactive
 from navkit.widget import Widget
 
+from navml import hooks as _hooks  # noqa: F401 -- declares dialog.opened, dialog.closed
 from navml.widgets.dialog.commands import Cancel, Default
 from navml.widgets.dialog.history import History
 from navml.widgets.dialog.modal import Modal
@@ -71,15 +73,20 @@ class Dialog(Modal):
         if self._pending is not None:
             raise RuntimeError(f"{type(self).__name__} is already showing")
         self._pending = asyncio.get_running_loop().create_future()
+        # Before it is shown: a plugin may change it, or add to it.
+        HOOKS.fire("dialog.opened", dialog=self, app=app)
+        answer: Any = None
         app.overlay(self)
         try:
-            return await self._pending
+            answer = await self._pending
+            return answer
         finally:
             self._pending = None
             # Guarded because the application may have stopped while this was
             # waiting, which is what cancels the task that started it.
             if self.parent is not None:
                 self.parent.remove(self)
+            HOOKS.fire("dialog.closed", dialog=self, answer=answer)
 
     def close(self, result: Any = None) -> None:
         """Answer with *result* and come down."""

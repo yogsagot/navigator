@@ -463,7 +463,8 @@ class _Runner:
         self.app = app
         self.extension = extension
 
-    def _ask(self, function: Callable[..., Any] | None, command: Command, default: Any) -> Any:
+    def _ask(self, function: Callable[..., Any] | None, command: Command, default: Any, failed: Any) -> Any:
+        """*function*'s answer, *default* without one, *failed* when it raises."""
         if function is None:
             return default
         try:
@@ -472,18 +473,19 @@ class _Runner:
             from navkit.hooks import HOOKS
 
             HOOKS.report(error, f"{self.extension.command.__name__} of {self.extension.owner or 'unnamed'}")
-            return None
+            return failed
 
     def refusal(self, command: Command) -> str:
-        return str(self._ask(self.extension.refusal, command, "") or "")
+        # Failing to say is a refusal: the owner's name is the tooltip's reason.
+        return str(self._ask(self.extension.refusal, command, "", self.extension.owner or "?") or "")
 
     def enables(self, command: Command) -> bool:
         if self.refusal(command):
             return False
-        return bool(self._ask(self.extension.enables, command, True))
+        return bool(self._ask(self.extension.enables, command, True, False))
 
     def checks(self, command: Command) -> bool | None:
-        return self._ask(self.extension.checks, command, None)
+        return self._ask(self.extension.checks, command, None, None)
 
     async def run(self, command: Command) -> bool:
         try:

@@ -251,6 +251,13 @@ class FileWindow(Window):
         edits = dict(source.edits)
         use = getattr(self, "use_set", None)
         place: Any = use.copies[0].origin if use is not None else getattr(source, "origin", source.path)
+        from navigator.lib.plugins.hooks import ask_write, refusal_text, told_written
+
+        # A plugin's say (``file.write``): the bytes go over a file that is there.
+        asked = await ask_write(place, "viewer", exists=True)
+        if asked.vetoed:
+            await Dialog(title=tr("Error"), prompt=refusal_text(asked), buttons="ok").execute(app)
+            return False
         try:
             try:
                 await asyncio.to_thread(viewer_model.store_edits, source, edits)
@@ -289,6 +296,7 @@ class FileWindow(Window):
             self.unsent = not await put_back(app, use, ask=False)
             if self.unsent:
                 return False
+        told_written(place, "viewer", True)
         from navigator.widgets.editor.edit_window.edit_window import FileSaved
 
         await self.emit(FileSaved(place))
