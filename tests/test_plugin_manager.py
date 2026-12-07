@@ -257,3 +257,24 @@ def test_a_plugins_help_is_listed_on_the_contents_page_by_its_name(tmp_path):
     data = pages.read(pages.CONTENTS, "en").data.decode()
     assert data.endswith("## Plugins\n\n- [Alpha tools](plugin_alpha/README.md)\n")
     assert pages.read("plugin_alpha/README.md", "en").data == b"# Alpha's help\n"
+
+
+def test_the_box_that_shows_while_a_read_takes_long_can_be_made(tmp_path):
+    """Its job is what ``loading.progress_box`` reads (``cancellable``): found by
+    a slow index, which the tests' file:// ones never were."""
+    import time
+
+    from navigator.widgets.setup.plugins_dialog import PluginsDialog
+
+    # 0.2 s outlasts PROGRESS_DELAY (about 0.11 s), so the box is made.
+    app = Navigator(tmp_path, tmp_path, terminal=FakeTerminal(100, 30))
+    done = []
+
+    dialog = PluginsDialog([])
+
+    async def slow(a):
+        done.append(await dialog._with_progress("Reading", lambda: time.sleep(0.2) or "read"))
+
+    run_app(app, [lambda a: a.spawn(dialog.execute(a)), Until(lambda a: a.modal is dialog),
+                  lambda a: a.spawn(slow(a)), Until(lambda a: done, timeout=5), lambda a: dialog.close(None)])
+    assert done == ["read"]

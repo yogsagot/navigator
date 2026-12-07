@@ -50,6 +50,8 @@ async def _run(app: Any, caption: str, work: Callable[[], Any]) -> Any:
 
     job = Job()
     job.position = job.total = 0
+    # The box's Cancel only hides it: the work (a download, a git command) has no stop to check.
+    job.cancellable = False
     return await run_with_progress(app, work, job, lambda: progress_box(job, caption))
 
 
