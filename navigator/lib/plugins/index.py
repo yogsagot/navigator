@@ -17,7 +17,7 @@ Schema 1::
         "maintainers": ["..."],
         "versions": [{
             "version": "1.2.0", "api": 1, "navigator": ">=0.3,<0.5",
-            "wheel": {"url": "https://files.pythonhosted.org/...whl", "sha256": "...", "size": 12345},
+            "wheel": {"url": "https://files.pythonhosted.org/...whl" or "wheels/...whl", "sha256": "...", "size": 1},
             "locks": [{"python": "3.12", "platform": "any",
                        "dependencies": [{"name": "...", "version": "...", "url": "...", "sha256": "..."}]}]
         }]}}}
@@ -174,6 +174,13 @@ def this_machine() -> str:
     return f"{sys.platform}_{_platform.machine().lower()}"
 
 
+def _absolute(url: str, address: str) -> str:
+    """*url* as the index wrote it -- absolute (PyPI's), or relative to the index
+    (``wheels/x.whl``, the plugins built with it) -- made absolute against
+    *address*, the index's own."""
+    return urllib.parse.urljoin(address, url) if address else url
+
+
 def parse(data: Any, address: str = "") -> Index:
     """*data*, ``index.json`` decoded, read into an :class:`Index`;
     :class:`IndexError_` for one of another schema or one that is not one.
@@ -192,11 +199,13 @@ def parse(data: Any, address: str = "") -> Index:
             for version in raw.get("versions", []):
                 wheel = version["wheel"]
                 locks = tuple(Lock(str(lock["python"]), str(lock["platform"]),
-                                   tuple(Dependency(str(each["name"]), str(each["version"]), str(each["url"]),
-                                                    str(each["sha256"])) for each in lock.get("dependencies", [])))
+                                   tuple(Dependency(str(each["name"]), str(each["version"]),
+                                                    _absolute(str(each["url"]), address), str(each["sha256"]))
+                                         for each in lock.get("dependencies", [])))
                               for lock in version.get("locks", []))
                 releases.append(Release(str(version["version"]), int(version["api"]), str(version.get("navigator", "")),
-                                        str(wheel["url"]), str(wheel["sha256"]), int(wheel.get("size", 0)), locks))
+                                        _absolute(str(wheel["url"]), address), str(wheel["sha256"]),
+                                        int(wheel.get("size", 0)), locks))
             index.plugins[plugin_id] = Entry(plugin_id, str(raw.get("name", plugin_id)), str(raw.get("description", "")),
                                              str(raw.get("homepage", "")), str(raw.get("license", "")),
                                              tuple(str(each) for each in raw.get("maintainers", [])), tuple(releases))
@@ -285,7 +294,7 @@ def fetch(where: list[str] | None = None, *, key: Path | None = None) -> Index:
 
 def load(path: Path) -> Index:
     """An ``index.json`` on disk (the builder's, a test's), unverified."""
-    return parse(json.loads(path.read_text(encoding="utf-8")), str(path))
+    return parse(json.loads(path.read_text(encoding="utf-8")), path.resolve().as_uri())
 
 
 # -- the signature ---------------------------------------------------------------------------------------

@@ -269,3 +269,20 @@ def test_the_index_is_navigatorfm_orgs_and_signed_with_the_release_key():
     keyring = ROOT / "packaging" / "linux" / "repo" / "navigator-fm-archive-keyring.asc"
     assert shipped.read_bytes() == keyring.read_bytes(), \
         "navigator/assets/plugin-index-key.asc must be a copy of the archive keyring: rotate both"
+
+
+def test_a_wheels_address_relative_to_the_index_is_resolved_against_where_it_was_read(tmp_path):
+    """The wheels the index's own workflow builds are named ``wheels/...``: the
+    index works on navigatorfm.org, GitHub Pages or a mirror on disk alike."""
+    entry_data = {"schema": 1, "plugins": {"alpha": entry({"version": "1.0", "api": 1, "navigator": "",
+                                                            "wheel": {"url": "wheels/a-1.0-py3-none-any.whl",
+                                                                      "sha256": "0" * 64}, "locks": []})}}
+    read = index.parse(entry_data, "https://yogsagot.github.io/navigator/plugins/index.json")
+    assert read.plugins["alpha"].releases[0].url == \
+        "https://yogsagot.github.io/navigator/plugins/wheels/a-1.0-py3-none-any.whl"
+    path = tmp_path / "plugins" / "index.json"
+    path.parent.mkdir()
+    path.write_text(json.dumps(entry_data))
+    assert index.load(path).plugins["alpha"].releases[0].url == (tmp_path / "plugins" / "wheels").as_uri() + \
+        "/a-1.0-py3-none-any.whl"
+

@@ -38,12 +38,14 @@ trap 'rm -rf "$WORK"' EXIT
 SITE="$WORK/site"
 mkdir "$SITE"
 
-# Every published file but the three the build writes afresh, with its sha256.
+# Every published file but the three the build writes afresh, as "SHA256  NAME"
+# lines -- sorted as whole lines, in the C locale, which is the order comm(1)
+# needs (sorting the names first, then putting the hashes in front, is not).
 kept() {
     (cd "$SITE" && find . -type f | sed 's|^\./||' \
-        | grep -Ev '^plugins/(index\.json|index\.json\.asc|report\.txt)$' | sort | while read -r file; do
+        | grep -Ev '^plugins/(index\.json|index\.json\.asc|report\.txt)$' | while read -r file; do
         printf '%s  %s\n' "$(sha256sum < "$file" | cut -d' ' -f1)" "$file"
-    done) || true
+    done | LC_ALL=C sort) || true
 }
 
 # 1. The published tree, and the commit it is.
@@ -81,19 +83,19 @@ fi
 
 # 4. Everything published before exactly as it was; anything new a wheel.
 kept > "$WORK/after"
-gone=$(comm -23 "$WORK/before" "$WORK/after")
+gone=$(LC_ALL=C comm -23 "$WORK/before" "$WORK/after")
 if [ -n "$gone" ]; then
     echo "error: published files changed or went missing; nothing is published:" >&2
     echo "$gone" >&2
     exit 1
 fi
-stray=$(comm -13 "$WORK/before" "$WORK/after" | cut -c67- | grep -Ev '^plugins/wheels/' || true)
+stray=$(LC_ALL=C comm -13 "$WORK/before" "$WORK/after" | cut -c67- | grep -Ev '^plugins/wheels/' || true)
 if [ -n "$stray" ]; then
     echo "error: new files outside plugins/wheels/; nothing is published:" >&2
     echo "$stray" >&2
     exit 1
 fi
-added=$(comm -13 "$WORK/before" "$WORK/after" | cut -c67-)
+added=$(LC_ALL=C comm -13 "$WORK/before" "$WORK/after" | cut -c67-)
 [ -n "$added" ] && echo "new: $added"
 
 # 5. One parentless commit of the whole tree.

@@ -97,8 +97,10 @@ def _get_json(url: str) -> Any:
         return json.load(response)
 
 
-#: Where ``repo:`` plugins' wheels are published, beside ``index.json``.
-WHEEL_BASE = "https://navigatorfm.org/plugins/wheels/"
+#: Where ``repo:`` plugins' wheels are, relative to ``index.json``: the client
+#: resolves it against the address it read the index from, so the index works
+#: wherever it is served -- navigatorfm.org, GitHub Pages, a mirror on disk.
+WHEEL_BASE = "wheels/"
 
 
 def source_digest(package: Path) -> str:
@@ -117,7 +119,7 @@ class Web:
 
     A ``repo:`` plugin has one release, the version its ``plugin.toml`` says.  Its
     wheel goes to *wheels* (the published ``plugins/wheels/``, restored before the
-    build) and is served from :data:`WHEEL_BASE`.  **A version's wheel is built
+    build) and is named by :data:`WHEEL_BASE`, relative to the index.  **A version's wheel is built
     once**: one already in *wheels* is used as it is, so its sha256 never changes
     under the index's pin.  Beside each, ``NAME.whl.source`` keeps the digest of the
     package it was built from; code changed without the version raised is said in
