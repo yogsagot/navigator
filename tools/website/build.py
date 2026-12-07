@@ -283,6 +283,9 @@ LANGUAGES = [
     Language("fa_AF", "دری", True, "فهرست", "نصب", "زبان", "راهنما", "قبلی", "بعدی",
              "این صفحه هنوز ترجمه نشده است؛ به انگلیسی نمایش داده می‌شود.",
              "قلم", "قلم هم‌عرض سیستم", "VGA 8x16"),
+    Language("ltg", "Latgaļu", False, "Saturs", "Instalešona", "Volūda", "Paleigs", "Īprīkšejais", "Nuokamais",
+             "Itei lopa vāl nav puorvārsta; tei ir radzama angliski.",
+             "Fonts", "Sistēmys vīnplatuma fonts", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
