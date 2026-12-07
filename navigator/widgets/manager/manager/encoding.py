@@ -417,6 +417,8 @@ class Encoding(_Base):
                 appending = await self._ask_over_list(target)
                 if appending is None:
                     return
+                if not await self._plugins_write([target], "checksum"):
+                    return
                 skip = target.normalized()
 
                 def calculate() -> list[tuple[Location, str]]:
@@ -456,6 +458,9 @@ class Encoding(_Base):
                                   "{n} checksum files already exist.\nOK to overwrite them?", there)
                     if not await Dialog(title=tr("Warning"), prompt=prompt, buttons="yes-no").execute(app):
                         return
+                if not await self._plugins_write(
+                        [location.parent / (location.name + extension) for location, _ in files], "checksum"):
+                    return
                 written = await self._run_checksums(lambda: checksum.write_each(files, algorithm, job), job, title)
 
                 async def as_root(refused: list[Any]) -> None:
@@ -468,6 +473,7 @@ class Encoding(_Base):
         except Stopped:
             return
         finally:
+            told_writes(list(written), "checksum")
             # One per directory: each re-reads every panel showing it, the
             # cursor on the first list written there, as F5's on what it made.
             first: dict[Any, Location] = {}
@@ -602,7 +608,7 @@ class Encoding(_Base):
             plans, there = await self._run_checksums(gather, job, title)
             if there and not await self._ask_over_targets(there):
                 return
-            if not await self._plugins_write(plans, "encrypt"):
+            if not await self._plugins_write([plan.target for plan in plans], "encrypt"):
                 return
             done = await self._run_checksums(lambda: encrypt.encrypt(plans, options, job), job, title)
 
@@ -633,14 +639,15 @@ class Encoding(_Base):
                 self._encryption_reasons(job.errors),
                 tr_n("{n} file could not be encrypted:", "{n} files could not be encrypted:", len(job.errors)))
 
-    async def _plugins_write(self, plans: list[Any], origin: str) -> bool:
-        """Whether the plugins let every one of *plans*' targets be written
+    async def _plugins_write(self, targets: list[Location], origin: str) -> bool:
+        """Whether the plugins let every one of *targets* be written
         (``file.write``, asked of each before any is); a refusal is said, and
-        nothing is done."""
+        nothing is done.  Whether each is there already is looked up on a
+        thread, and only when a plugin listens."""
         if not HOOKS.has("file.write", "before"):
             return True
-        exists = await asyncio.to_thread(lambda: [_there(plan.target) for plan in plans])
-        refusal = await ask_writes([(plan.target, there) for plan, there in zip(plans, exists)], origin)
+        exists = await asyncio.to_thread(lambda: [_there(target) for target in targets])
+        refusal = await ask_writes(list(zip(targets, exists)), origin)
         if refusal:
             await Dialog(title=tr("Error"), prompt=refusal, buttons="ok").execute(self.application)
             return False
@@ -688,7 +695,7 @@ class Encoding(_Base):
                 return
             if there and not await self._ask_over_targets(there):
                 return
-            if not await self._plugins_write(plans, "decrypt"):
+            if not await self._plugins_write([plan.target for plan in plans], "decrypt"):
                 return
             await self._run_checksums(lambda: encrypt.decrypt(plans, options, job), job, title)
             pending = list(job.needs_passphrase)
@@ -775,12 +782,17 @@ class Encoding(_Base):
         title = tr("Converting")
         try:
             files = await self._run_checksums(lambda: textconv.plan(sources, job), job, title)
+            # Each is rewritten in place: the plugins asked of every one, before
+            # any -- one that turns out to need nothing is asked of too.
+            if not await self._plugins_write([location for location, _ in files], "text conversion"):
+                return
             job.position = 0
             await self._run_checksums(lambda: textconv.convert(files, options, job), job, title)
             await self._convert_as_root(job, options, title)
         except Stopped:
             return
         finally:
+            told_writes(list(job.converted), "text conversion")
             self._reload_landing(self._converted_landing(panel, job.converted))
         self._untag_done(panel, entries, sources, job.errors)
         await self._say_conversion(job)

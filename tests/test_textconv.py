@@ -174,3 +174,54 @@ def test_cjk_encodings_both_ways(tmp_path):
     (tmp_path / "zh.txt").write_bytes("中文\n".encode())
     run([tmp_path / "zh.txt"], encoding="gb18030")
     assert (tmp_path / "zh.txt").read_bytes() == "中文\n".encode("gb18030")
+
+
+def test_a_plugin_is_asked_of_every_file_and_a_refusal_converts_none(tmp_path, quiet_console):
+    from navigator.__main__ import Navigator
+    from conftest import FakeTerminal
+    from navkit.hooks import HOOKS
+
+    for name in ("a.txt", "b.txt"):
+        (tmp_path / name).write_bytes(b"one\r\n")
+    SETTINGS.text_conversion.ending = "lf"
+    asked, prompts = [], []
+
+    def guard(call):
+        asked.append((call["path"].name, call["exists"], call["origin"]))
+        if call["path"].name == "b.txt":
+            call.veto("b.txt stays as it is")
+
+    HOOKS.on("file.write", guard, phase="before")
+    app = Navigator(tmp_path, tmp_path, terminal=FakeTerminal(80, 24))
+
+    def start(a):
+        a.manager.left.marked = frozenset({"a.txt", "b.txt"})
+        a.manager.spawn(a.manager.convert_text(a.manager.left))
+
+    run_app(app, [start, Until(lambda a: a.modal is not None), KeyEvent("enter"),
+                  Until(lambda a: a.modal is not None and a.modal.title == "Error"),
+                  lambda a: prompts.append(a.modal.prompt), KeyEvent("enter")])
+    assert asked == [("a.txt", True, "text conversion"), ("b.txt", True, "text conversion")]
+    assert prompts == ["b.txt stays as it is"]
+    assert (tmp_path / "a.txt").read_bytes() == b"one\r\n"  # neither converted
+
+
+def test_a_plugin_is_told_what_was_converted(tmp_path, quiet_console):
+    from navigator.__main__ import Navigator
+    from conftest import FakeTerminal
+    from navkit.hooks import HOOKS
+
+    (tmp_path / "a.txt").write_bytes(b"one\r\n")
+    (tmp_path / "b.txt").write_bytes(b"one\n")  # already so: not written, not told
+    SETTINGS.text_conversion.ending = "lf"
+    told = []
+    HOOKS.on("file.write", lambda call: told.append((call["path"].name, call["origin"])))
+    app = Navigator(tmp_path, tmp_path, terminal=FakeTerminal(80, 24))
+
+    def start(a):
+        a.manager.left.marked = frozenset({"a.txt", "b.txt"})
+        a.manager.spawn(a.manager.convert_text(a.manager.left))
+
+    run_app(app, [start, Until(lambda a: a.modal is not None), KeyEvent("enter"),
+                  Until(lambda a: told), Until(lambda a: a.modal is not None), KeyEvent("enter")])
+    assert told == [("a.txt", "text conversion")]

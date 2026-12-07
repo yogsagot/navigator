@@ -90,13 +90,14 @@ declare(
     "file.write",
     "Navigator is about to write a file (``before``, may refuse) / wrote it (``after``): the editor's save, "
     "Save as and ^K W, the viewer's hex-edit store and Save as, UU encode and decode, split and combine, "
-    "encrypt and decrypt.  Asked once for each file, before the first byte of any of them: a refusal "
-    "stops the whole operation, nothing written.  Not the operations above, which have their own hooks.",
+    "encrypt and decrypt, text conversion (each file rewritten in place) and checksum files.  Asked once "
+    "for each file, before the first byte of any of them: a refusal stops the whole operation, nothing "
+    "written.  Not the operations above, which have their own hooks.",
     veto=True,
     path="the Path (or Location, on another drive) written",
     exists="True when it is there already, so the write replaces it (None in an operation's ``after``)",
     origin="what writes it: ``editor``, ``editor block`` (^K W), ``viewer``, ``uu encode``, ``uu decode``, "
-           "``split``, ``combine``, ``encrypt`` or ``decrypt``",
+           "``split``, ``combine``, ``encrypt``, ``decrypt``, ``text conversion`` or ``checksum``",
 )
 declare(
     "file.saved",

@@ -270,3 +270,51 @@ def test_the_commands_wait_for_something_to_work_on(place):
 
     run_app(app, [look])
     assert seen == {"calculate": True, "verify": False}
+
+
+@pytest.mark.parametrize("mode, refused", [(0, "photos.sha256sum"), (1, "b.txt.sha256sum")])
+def test_a_plugin_can_refuse_a_checksum_file_and_none_is_written(place, mode, refused):
+    from navkit.hooks import HOOKS
+
+    asked, prompts = [], []
+
+    def guard(call):
+        asked.append((call["path"].name, call["origin"]))
+        if call["path"].name == refused:
+            call.veto("No lists here")
+
+    HOOKS.on("file.write", guard, phase="before")
+    app = navigator(place)
+
+    def start(a):
+        a.manager.left.marked = frozenset({"a.txt", "b.txt"})
+        a.manager.spawn(a.manager.calculate_checksums(a.manager.left))
+
+    def choose(a):
+        a.modal.mode.value = mode
+
+    run_app(app, [start, Until(lambda a: a.modal is not None), choose, KeyEvent("enter"),
+                  Until(lambda a: a.modal is not None and a.modal.title == "Error"),
+                  lambda a: prompts.append(a.modal.prompt), KeyEvent("enter")])
+    assert prompts == ["No lists here"] and all(origin == "checksum" for _, origin in asked)
+    assert refused in [name for name, _ in asked]
+    assert not list(place.glob("*.sha256sum"))
+
+
+def test_a_plugin_is_told_of_each_checksum_file(place):
+    from navkit.hooks import HOOKS
+
+    told = []
+    HOOKS.on("file.write", lambda call: told.append((call["path"].name, call["origin"])))
+    app = navigator(place)
+
+    def start(a):
+        a.manager.left.marked = frozenset({"a.txt", "b.txt"})
+        a.manager.spawn(a.manager.calculate_checksums(a.manager.left))
+
+    def each(a):
+        a.modal.mode.value = 1
+
+    run_app(app, [start, Until(lambda a: a.modal is not None), each, KeyEvent("enter"),
+                  Until(lambda a: len(told) == 2)])
+    assert sorted(told) == [("a.txt.sha256sum", "checksum"), ("b.txt.sha256sum", "checksum")]
