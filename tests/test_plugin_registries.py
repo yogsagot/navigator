@@ -21,6 +21,7 @@ from navkit.widget import Widget
 from navigator.__main__ import Navigator
 from navigator.lib.plugins import Plugins
 from tests.conftest import FakeTerminal, Until, run_app
+from tests.plugin_kit import write_plugin
 
 
 @dataclass(frozen=True, slots=True)
@@ -436,7 +437,7 @@ def test_a_plugins_help_pages_are_read_by_prefix_with_english_as_the_fallback(tm
 
 
 def write(folder: Path, name: str, source: str) -> None:
-    (folder / f"{name}.py").write_text(textwrap.dedent(source))
+    write_plugin(folder, name, source)
 
 
 def test_everything_a_plugin_registered_goes_when_it_stops(tmp_path):
@@ -491,12 +492,12 @@ def test_everything_a_plugin_registered_goes_when_it_stops(tmp_path):
     docs = tmp_path / "docs"
     (docs / "en").mkdir(parents=True)
     (docs / "en" / "intro.md").write_text("# Hi\n")
-    source = (folder / "full.py").read_text().replace("host_docs", f"__import__('pathlib').Path({str(docs)!r})")
-    (folder / "full.py").write_text(source)
+    source = (folder / "full" / "__init__.py").read_text().replace("host_docs", f"__import__('pathlib').Path({str(docs)!r})")
+    (folder / "full" / "__init__.py").write_text(source)
 
     app = navigator(tmp_path)
     app.plugins = Plugins.discover(folder=folder, entry_points=[])
-    app.plugins.register(folder)
+    app.plugins.register()
     plugin = app.plugins.get("full")
     assert plugin.state == "registered", plugin.error
     module = plugin.module
@@ -543,7 +544,7 @@ def test_a_plugin_may_register_only_under_its_own_name(tmp_path):
             host.register_section(Other)
         """)
     found = Plugins.discover(folder=folder, entry_points=[])
-    found.register(folder)
+    found.register()
     plugin = found.get("mine")
     assert plugin.state == "failed" and "plugin_mine_things" not in {n for n in dir(__import__("navigator.settings").settings.SETTINGS)}
     assert "plugin_mine or plugin_mine_NAME" in plugin.error

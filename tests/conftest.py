@@ -413,7 +413,6 @@ def _plugin_registries():
     from navigator.lib.config import associations, bookmarks, desktop_state, keybindings, usermenu
     from navigator.lib.drives import archive, location, sessions
     from navigator.lib.help import pages
-    from navigator.lib.plugins import PACKAGE
     from navigator.lib.viewer import registry
     from navigator.widgets.drives.link_manager import link_manager
     from navigator.widgets.setup import added_pages
@@ -430,7 +429,7 @@ def _plugin_registries():
     kept = [copy.deepcopy(each) if each is commands._ADDED or each is associations.LAYERS else copy.copy(each)
             for each in held]
     sections, tables = settings.SECTIONS, keybindings.TABLES
-    modules = {name for name in sys.modules if name == PACKAGE or name.startswith(PACKAGE + ".")}
+    paths = list(sys.path)
     yield
     for each, was in zip(held, kept):
         if isinstance(each, dict):
@@ -448,9 +447,13 @@ def _plugin_registries():
     filetypes._reindex_archives()
     associations.layer_revision += 1
     panel_extras._changed()
-    for name in [name for name in sys.modules if (name == PACKAGE or name.startswith(PACKAGE + "."))
-                 and name not in modules]:
-        del sys.modules[name]
+    # A test's plugins: the directories the loader put on ``sys.path``, and what was imported from them.
+    added = [entry for entry in sys.path if entry not in paths]
+    sys.path[:] = [entry for entry in sys.path if entry not in added]
+    for name, module in list(sys.modules.items()):
+        where = getattr(module, "__file__", None) or ""
+        if any(where.startswith(entry.rstrip("/") + "/") for entry in added):
+            del sys.modules[name]
 
 
 @pytest.fixture(autouse=True)

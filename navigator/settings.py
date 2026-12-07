@@ -112,6 +112,16 @@ def cache_dir() -> Path:
     return root / "navigator"
 
 
+def data_dir() -> Path:
+    """``$XDG_DATA_HOME/navigator``, or ``~/.local/share/navigator`` without
+    one: what Navigator keeps that is neither settings nor history -- the
+    plugins installed and their files.  The same rule as :func:`config_dir`
+    for an unset or relative variable."""
+    base = os.environ.get("XDG_DATA_HOME", "")
+    root = Path(base) if base and os.path.isabs(base) else Path.home() / ".local" / "share"
+    return root / "navigator"
+
+
 def database_path() -> Path:
     """Where the database lives unless ``--database`` says otherwise."""
     return state_dir() / DATABASE_NAME

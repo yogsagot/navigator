@@ -1,5 +1,6 @@
-"""examples/plugins/protect, loaded the way Navigator loads a plugin from its
-plugins/ directory, and used: the example PLUGINS.md points authors at stays working."""
+"""examples/plugins/protect, loaded the way Navigator loads a plugin from a
+plugins/ directory (its project directory holds the package), and used: the
+example PLUGINS.md points authors at stays working."""
 
 from __future__ import annotations
 
@@ -18,7 +19,7 @@ from navigator.lib.plugins import Plugins
 from navigator.settings import SETTINGS
 from tests.conftest import FakeTerminal, Until, run_app
 
-EXAMPLES = Path(__file__).resolve().parent.parent / "examples" / "plugins"
+EXAMPLES = Path(__file__).resolve().parent.parent / "examples" / "plugins" / "protect"
 
 
 @pytest.fixture(autouse=True)
@@ -30,7 +31,7 @@ def _settings_file(monkeypatch, tmp_path):
 def loaded(path: Path, width: int = 120) -> tuple[Navigator, object]:
     app = Navigator(path, path, terminal=FakeTerminal(width, 24))
     app.plugins = Plugins.discover(folder=EXAMPLES, entry_points=[])
-    app.plugins.register(EXAMPLES)
+    app.plugins.register()
     plugin = app.plugins.get("protect")
     assert plugin is not None and plugin.state == "registered", plugin and plugin.error
     return app, plugin
@@ -117,7 +118,7 @@ def test_a_copy_is_told_in_a_toast(tmp_path):
     (tmp_path / "src" / "e.txt").write_text("e")
     app = Navigator(tmp_path / "src", tmp_path / "dst", terminal=FakeTerminal(100, 24))
     app.plugins = Plugins.discover(folder=EXAMPLES, entry_points=[])
-    app.plugins.register(EXAMPLES)
+    app.plugins.register()
     toasts = []
 
     def copy(a):

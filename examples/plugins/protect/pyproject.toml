@@ -1,0 +1,21 @@
+# The example plugin as a distribution: `python -m build` here makes its wheel.
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "navigator-plugin-protect"
+version = "1.0.0"
+description = "An example Navigator plugin: protected names and an Age column."
+license = "MIT"
+requires-python = ">=3.12"
+
+# How a pip install into Navigator's own environment is found.
+[project.entry-points."navigator.plugins"]
+protect = "navigator_plugin_protect:ProtectPlugin"
+
+[tool.setuptools]
+packages = ["navigator_plugin_protect"]
+
+[tool.setuptools.package-data]
+navigator_plugin_protect = ["plugin.toml"]

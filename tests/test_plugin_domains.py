@@ -16,6 +16,7 @@ from navkit.hooks import HOOKS
 from navigator.__main__ import Navigator
 from navigator.lib.plugins import Plugins
 from tests.conftest import FakeTerminal, Until, run_app
+from tests.plugin_kit import write_plugin
 
 
 def navigator(path: Path) -> Navigator:
@@ -479,7 +480,7 @@ def test_the_host_registers_and_takes_all_of_it_away(tmp_path):
 
     folder = tmp_path / "plugins"
     folder.mkdir()
-    (folder / "dom.py").write_text(textwrap.dedent('''
+    write_plugin(folder, "dom", textwrap.dedent('''
         import io, sys
 
         async def connect(shell, panel):
@@ -503,7 +504,7 @@ def test_the_host_registers_and_takes_all_of_it_away(tmp_path):
         available = lambda: None
         '''))
     found = Plugins.discover(folder=folder, entry_points=[])
-    found.register(folder)
+    found.register()
     plugin = found.get("dom")
     assert plugin.state == "registered", plugin.error
     host = plugin.host

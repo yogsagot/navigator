@@ -24,7 +24,7 @@ import sqlite3
 import sys
 from dataclasses import replace
 from pathlib import Path
-from typing import Any
+from typing import Any, Sequence
 
 from navkit.application import Application
 from navkit.capabilities import VGA_PALETTE, TerminalInfo, depth_named
@@ -946,9 +946,10 @@ def clear_histories() -> None:
             model.delete_where(pinned=False)
 
 
-def load_plugins(disabled: bool = False) -> Any:
+def load_plugins(disabled: bool = False, dev_folders: Sequence[Path] = ()) -> Any:
     """The plugins found and registered (``navigator.lib.plugins``): none
-    with *disabled* (``--no-plugins``) or ``[plugins] enabled`` off.  What
+    with *disabled* (``--no-plugins``) or ``[plugins] enabled`` off;
+    *dev_folders* (``--plugin-dev``) searched after ``plugins/``.  What
     went wrong is said on the terminal -- the screen is not up yet -- and
     written to ``errors.log``; Navigator starts either way."""
     from navigator.lib.plugins import Plugins, configured
@@ -957,7 +958,8 @@ def load_plugins(disabled: bool = False) -> Any:
     if disabled or not enabled:
         return Plugins()
     # The installed ones' entry points, kept between starts (``plugins.installed``).
-    plugins = Plugins.discover(disabled=left_out, cache=cache_dir() / "plugins.json")
+    plugins = Plugins.discover(folders=list(dev_folders), disabled=left_out,
+                               cache=cache_dir() / "plugins.json")
     plugins.register()
     for problem in plugins.problems:
         print(f"nav: {problem}", file=sys.stderr)
@@ -1069,6 +1071,11 @@ def main(argv: list[str] | None = None) -> int:
              "entry points and the plugins/ directory beside navigator.ini)",
     )
     parser.add_argument(
+        "--plugin-dev", metavar="DIR", type=Path, action="append", default=[],
+        help="also load the plugins in DIR (each a package with a plugin.toml), "
+             "for this session: a plugin being written",
+    )
+    parser.add_argument(
         "--config", metavar="PATH", type=Path, default=None,
         help=f"the settings file to read and save (default: {config_path()})",
     )
@@ -1138,7 +1145,7 @@ def main(argv: list[str] | None = None) -> int:
     # After the catalogues, so a plugin's are over Navigator's; before the
     # language is applied, so they are read; and before the app, so what it
     # subscribes to is there when the first window opens.
-    plugins = load_plugins(disabled=args.no_plugins)
+    plugins = load_plugins(disabled=args.no_plugins, dev_folders=args.plugin_dev)
     language.apply(args.language if args.language is not None else SETTINGS.interface.language)
     appearance = SETTINGS.appearance
     if args.theme is not None:

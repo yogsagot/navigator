@@ -1,6 +1,6 @@
 ---
 name: navigator-plugins
-description: Plugins and hooks -- navkit/hooks.py (HOOKS, declare, Hooks.on/before/after/fire, Call, Veto, Subscription, owners, phases), navml/hooks.py and navigator/lib/plugins/hooks.py (every hook declared and its payload), navigator/lib/plugins/__init__.py (Plugins.discover/register/start/stop, Host, the navigator.plugins entry-point group, plugins/ beside navigator.ini, navigator_plugins.NAME), the `[plugins]` section (`enabled`, `disabled`, read by `configured()` from `SETTINGS.extras`) and --no-plugins, main()'s load_plugins and Navigator.on_start/on_stop, where each hook is fired (copy/move/erase/mkdir/rename pipelines, Panel._apply, Desktop, Settings.save, SESSIONS), and the Host.register_* registries: navkit.commands extend/add_keys, settings.register_section, keybindings.register_table, desktop_state.register_kind, scheme.register_sheet, pages.register_root, menu items. Use when adding a hook point, a Host method, a registry, or anything a plugin needs from Navigator.
+description: Plugins and hooks -- navkit/hooks.py (HOOKS, declare, Hooks.on/before/after/fire, Call, Veto, Subscription, owners, phases), navml/hooks.py and navigator/lib/plugins/hooks.py (every hook declared and its payload), navigator/lib/plugins/__init__.py (Plugins.discover/register/start/stop, Record, Host, the navigator.plugins entry-point group, plugins/ beside navigator.ini, --plugin-dev), navigator/plugin.py (the Plugin base class, API_VERSION) and navigator/lib/plugins/manifest.py (plugin.toml, version ranges), the `[plugins]` section (`enabled`, `disabled`, read by `configured()` from `SETTINGS.extras`) and --no-plugins, main()'s load_plugins and Navigator.on_start/on_stop, where each hook is fired (copy/move/erase/mkdir/rename pipelines, Panel._apply, Desktop, Settings.save, SESSIONS), and the Host.register_* registries: navkit.commands extend/add_keys, settings.register_section, keybindings.register_table, desktop_state.register_kind, scheme.register_sheet, pages.register_root, menu items. Use when adding a hook point, a Host method, a registry, or anything a plugin needs from Navigator.
 ---
 
 # Plugins and hooks
@@ -20,11 +20,31 @@ software developer's manual, which does not exist yet. Until it does, `PLUGINS.m
 
 ## The contract with a plugin author
 
-A plugin is a module or package with up to three optional functions: `register(host)` (before any screen -- subscribe,
-add catalogues), `start(app)` (desktop up -- add menu items, commands, windows; sync or `async`) and `stop(app)` (on the
-way out, after the desktop is saved, the desktop still there). **A plugin with `.nml` ships its generated `*_nml.py` and `.pyi`**
-(`python -m navml build`); Navigator never compiles markup at load time. Found in the `navigator.plugins` entry-point
-group or in `plugins/` beside `navigator.ini` (`name.py` or `name/__init__.py`, imported as `navigator_plugins.name`).
+A plugin is **a package with a `plugin.toml`** (`navigator/lib/plugins/manifest.py`: `id`, `name`, `version`, `api`,
+`entry`, optional `navigator` range, `[data]`) whose `entry` names a subclass of **`navigator.plugin.Plugin`**
+(`register()` before any screen, `async start(app)` with the desktop up, `async stop(app)` on the way out after the
+desktop is saved; each may be a plain `def`; `sections`/`models` class tuples; `self.host`, `self.settings`,
+`self.data_dir`, `self.cache_dir`, `self.log`). **A plugin with `.nml` ships its generated `*_nml.py` and `.pyi`**
+(`python -m navml build`); Navigator never compiles markup at load time. The first module-functions contract of the
+preparation steps is gone (no outside plugin existed); a `name.py` or a package without a manifest in `plugins/` is
+reported and left out. Tests write plugins the short way through `tests/plugin_kit.py`'s `write_plugin`, whose shim
+class calls module-level `register(host)`/`start(app)`/`stop(app)`; `tests/test_plugin_loader.py` and the example are
+the class as an author writes it.
+
+**Discovery reads manifests only** (`Plugins.discover`): `plugins/` beside `navigator.ini` (each subdirectory with a
+`plugin.toml` is the package; its `package` must be the directory's name), then `--plugin-dev` directories, then the
+entry points (`_point_manifest`: `find_spec` of the **top-level** name the value names, which runs nothing, and
+`plugin.toml` at its root; the entry point's name must be the manifest's id). The first of an id wins. `disabled`
+(`[plugins] disabled`) and `incompatible` (`manifest.compatible`: `api` not in `SUPPORTED_APIS`, or this version
+outside `navigator` -- an in-house `>=,<=,>,<,==,!=,==X.*` subset on release numbers, there being no `packaging` under
+the `.deb`) are listed and **never imported**. A directory plugin's parent goes at the **end** of `sys.path` (so it
+never hides a module Navigator imports); `_fresh` drops a cached package of the same name from elsewhere (tests reuse
+names). Register: import `entry`, check `issubclass(Plugin)`, make it with `(manifest, host)`, then `_assets` --
+`register_package`, `docs/` → `register_help`, `styles/*.nss` → `register_stylesheet(own(stem))`, `layers/*.ini` →
+`add_config_layer`, `sections`, `models` (`Host.register_models`: tables `plugin_<id>_*` only) -- then `register()`.
+Install, remove, enable and disable **take effect at the next start**: nothing is ever unloaded (a decision: Python
+cannot reliably drop a module widgets still reference). The `_plugin_registries` fixture now snapshots `sys.path` and
+drops the modules imported from directories a test added.
 
 ## Rules
 

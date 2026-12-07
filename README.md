@@ -230,12 +230,12 @@ Hebrew, Arabic, Japanese, Chinese, German, French, Spanish, Portuguese, Italian,
 
 ## Plugins
 
-Navigator loads plugins: Python packages installed with a `navigator.plugins` entry point, or modules in
-`~/.config/navigator/plugins/`. A plugin can add commands, menu items, keys, windows, settings and Settings pages, watch
+Navigator loads plugins: Python packages with a `plugin.toml`, installed with a `navigator.plugins` entry point or
+placed in `~/.config/navigator/plugins/`. A plugin can add commands, menu items, keys, windows, settings and Settings pages, watch
 or refuse copies, moves and erases, and teach Navigator new connections, archive formats, viewers and panel columns. One
 that fails is logged and left out; `nav --no-plugins` starts without any.
 [PLUGINS.md](https://github.com/yogsagot/navigator/blob/master/PLUGINS.md) is the guide, and
-[examples/plugins/protect](https://github.com/yogsagot/navigator/blob/master/examples/plugins/protect/__init__.py) a
+[examples/plugins/protect](https://github.com/yogsagot/navigator/blob/master/examples/plugins/protect/navigator_plugin_protect/__init__.py) a
 working example.
 
 ## How it's built

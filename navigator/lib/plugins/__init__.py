@@ -1,34 +1,29 @@
 """Plugins: code that is not Navigator's, loaded into it.
 
-Not DN's -- DOS Navigator had none.  A plugin is a Python module or package
-with up to three functions, each optional:
+Not DN's -- DOS Navigator had none.  A plugin is a Python package with a
+``plugin.toml`` at its root (:mod:`navigator.lib.plugins.manifest`) whose
+``entry`` names a subclass of :class:`navigator.plugin.Plugin`; the loader
+makes one, registers what the package holds (components, catalogues, help,
+styles, ``.ini`` layers, settings sections, models) and calls its
+``register()`` before the first screen, ``start(app)`` once the desktop is up
+and ``stop(app)`` on the way out.
 
-``register(host)``
-    Called once at start, before the first screen exists, with the
-    plugin's :class:`Host`.  Subscribe to hooks, add catalogues; nothing of the
-    application is built yet.
-``start(app)``
-    Called once the desktop is up (``Navigator.on_start``), sync or ``async``:
-    the menu, the desktop and the panels exist, and a plugin adds its menu
-    items, commands and windows here.
-``stop(app)``
-    Called first on the way out (``Navigator.on_stop``), sync or ``async``,
-    while the desktop is still there.  The plugin's hooks are taken away after.
-
-**Where they come from**: the ``navigator.plugins`` entry-point group (a
-pip-installed package: ``[project.entry-points."navigator.plugins"] name =
-"package"``), and ``plugins/`` beside ``navigator.ini`` -- each ``name.py`` or
-``name/__init__.py`` there, imported as ``navigator_plugins.name`` so that a
-package's own relative imports and ``navml.register`` work.  ``--no-plugins``
-loads none; so does ``enabled = no`` in a ``[plugins]`` section of
-``navigator.ini``, and ``disabled = name, name`` leaves some out (:func:`configured`).
-The section is not one of ``navigator.settings``' typed ones -- there is no
-dialog for it -- so the file keeps it as it is written (``SETTINGS.extras``).
+**Where they come from**, the first of an id winning: ``plugins/`` beside
+``navigator.ini`` (each directory there holding a ``plugin.toml``, the package
+itself), the ``--plugin-dev`` directories, then the ``navigator.plugins``
+entry-point group (a pip-installed package: ``[project.entry-points."navigator.plugins"]
+ID = "package:Class"``, the manifest at the package's root).  Manifests are
+read first and nothing is imported for a plugin that is disabled
+(``[plugins] disabled``) or written for another API or Navigator.
+``--no-plugins`` loads none; so does ``[plugins] enabled = no``
+(:func:`configured`).  The section is not one of ``navigator.settings``' typed
+ones -- there is no dialog for it -- so the file keeps it as it is written
+(``SETTINGS.extras``).
 
 **A plugin that fails never stops Navigator**: an error in loading, in one of
-the three functions, or in a hook handler is written to ``errors.log``, said on
+the three steps, or in a hook handler is written to ``errors.log``, said on
 the terminal if it happened before the screen was up, and the plugin is left out
-from there on (its hooks are taken away); the others run.
+from there on (what it registered is taken away); the others run.
 
 **A plugin with markup ships its generated files** (``*_nml.py`` and
 ``.pyi`` from ``python -m navml build``): Navigator never compiles ``.nml``
@@ -46,21 +41,19 @@ import json
 import os
 import re
 import sys
-import types
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Any, Callable, Iterator, Mapping
+from typing import Any, Callable, Iterator, Mapping, Sequence
 
 from navkit.hooks import HOOKS, Handler, Subscription
 
 from navigator.lib.plugins import hooks as _hooks  # noqa: F401 -- declares every hook
+from navigator.lib.plugins.manifest import FILE, Manifest, ManifestError
 
-__all__ = ["Host", "Plugin", "Plugins", "GROUP", "PACKAGE", "START_TIMEOUT", "configured", "directory"]
+__all__ = ["Host", "Record", "Plugins", "GROUP", "START_TIMEOUT", "configured", "directory"]
 
 #: The entry-point group a pip-installed plugin is named in.
 GROUP = "navigator.plugins"
-#: The package a plugin from ``plugins/`` beside ``navigator.ini`` is imported under.
-PACKAGE = "navigator_plugins"
 #: Seconds an ``async`` ``start`` or ``stop`` is given before it is abandoned.
 START_TIMEOUT = 10.0
 
@@ -386,6 +379,23 @@ class Host:
         self.on_close(lambda: registry.unregister_markup_format(full))
         return full
 
+    def register_models(self, *models: type) -> None:
+        """*models* (``navkit.database.Model`` classes) the plugin's: each
+        table named :attr:`prefix` ``_...`` -- ``ValueError`` for another, so a
+        plugin cannot write Navigator's tables or another plugin's.  Nothing
+        else is needed: a model's table is made, and migrated when its fields
+        change, the first time it is used.  :class:`navigator.plugin.Plugin`'s
+        ``models`` are registered through here."""
+        from navkit.database import Model
+
+        for model in models:
+            if not (isinstance(model, type) and issubclass(model, Model)):
+                raise TypeError(f"plugin {self.name}: {model!r} is not a navkit.database.Model")
+            table = getattr(model, "__table__", "")
+            if not table.startswith(self.prefix + "_"):
+                raise ValueError(f"plugin {self.name}: model {model.__name__}'s table is called "
+                                 f"{self.prefix}_NAME, not {table!r}")
+
     def push_undo(self, entry: Any) -> None:
         """*entry* -- a ``navigator.lib.file_ops.undo.PluginEntry`` whose
         ``owner`` is this plugin's name -- on File > Undo's history, newest:
@@ -568,19 +578,29 @@ class Host:
 
 
 @dataclass
-class Plugin:
+class Record:
     """One plugin found, and how far it got."""
 
     name: str
-    #: Where it came from: ``entry point NAME`` or its path.
+    #: Where it came from: ``entry point NAME`` or its directory.
     source: str
-    #: ``found`` -> ``registered`` -> ``started`` -> ``stopped``; or ``failed``
-    #: or ``disabled`` (named in ``[plugins] disabled``, never imported).
+    #: ``found`` -> ``registered`` -> ``started`` -> ``stopped``; or ``failed``,
+    #: ``disabled`` (named in ``[plugins] disabled``) or ``incompatible`` (its
+    #: ``api`` or ``navigator`` range): those two never imported.
     state: str = "found"
-    #: The module (or whatever the entry point named) once imported.
+    #: Its ``plugin.toml``, once read.
+    manifest: Manifest | None = None
+    #: The module ``entry`` names, once imported.
     module: Any = None
-    #: Why it failed, one line.
+    #: The :class:`navigator.plugin.Plugin` the loader made.
+    instance: Any = None
+    #: Why it failed or was left out, one line.
     error: str = ""
+    #: The directory to put on ``sys.path`` for it (a ``plugins/`` directory); None
+    #: for an installed package, importable already.
+    path_entry: str | None = None
+    #: An entry point's own ``value``, checked against the manifest.
+    point: Any = None
     host: Host = field(init=False)
 
     def __post_init__(self) -> None:
@@ -591,22 +611,57 @@ def _line(error: BaseException) -> str:
     return f"{type(error).__name__}: {error}".replace("\n", " ")
 
 
-class Plugins:
-    """The plugins of one run, in the order they are loaded: entry points by
-    name, then the directory's by name."""
+def _point_manifest(point: Any) -> Path:
+    """Where an entry point's ``plugin.toml`` is: the root of the top-level
+    package its value names, found without importing it (``find_spec`` of a
+    top-level name runs nothing).  ``ManifestError`` when there is none."""
+    top = str(point.value).partition(":")[0].strip().split(".")[0]
+    try:
+        spec = importlib.util.find_spec(top)
+    except (ImportError, ValueError) as error:
+        raise ManifestError(f"entry point {point.name}: {top}: {error}") from error
+    places = list(spec.submodule_search_locations or ()) if spec is not None else []
+    if not places:
+        raise ManifestError(f"entry point {point.name}: {top} is not an installed package")
+    for place in places:
+        candidate = Path(place) / FILE
+        if candidate.is_file():
+            return candidate
+    raise ManifestError(f"entry point {point.name}: {top} has no {FILE}")
 
-    def __init__(self, items: list[Plugin] | None = None) -> None:
-        self.items: list[Plugin] = list(items or [])
+
+def _fresh(top: str, where: Path) -> None:
+    """Forget an imported *top* package that is not the one at *where* -- a
+    plugin of the same name from another directory (a test's, a developer's)
+    -- so the one asked for is imported, not the one cached."""
+    module = sys.modules.get(top)
+    if module is None:
+        return
+    locations = [Path(place).resolve() for place in getattr(module, "__path__", ()) or ()]
+    if where.resolve() in locations:
+        return
+    for name in [name for name in sys.modules if name == top or name.startswith(top + ".")]:
+        del sys.modules[name]
+    importlib.invalidate_caches()
+
+
+class Plugins:
+    """The plugins of one run, in the order they are loaded: the directories'
+    (``plugins/`` beside ``navigator.ini``, then ``--plugin-dev`` ones) by name,
+    then the entry points' by name.  The first of an id wins."""
+
+    def __init__(self, items: list[Record] | None = None) -> None:
+        self.items: list[Record] = list(items or [])
         #: What went wrong, as lines for the terminal.
         self.problems: list[str] = []
 
-    def __iter__(self) -> Iterator[Plugin]:
+    def __iter__(self) -> Iterator[Record]:
         return iter(self.items)
 
     def __len__(self) -> int:
         return len(self.items)
 
-    def get(self, name: str) -> Plugin | None:
+    def get(self, name: str) -> Record | None:
         return next((plugin for plugin in self.items if plugin.name == name), None)
 
     @property
@@ -616,124 +671,180 @@ class Plugins:
     # -- finding -----------------------------------------------------------------------------
 
     @classmethod
-    def discover(cls, *, folder: Path | None = None, disabled: tuple[str, ...] = (),
-                 entry_points: list[Any] | None = None, cache: Path | None = None) -> Plugins:
-        """The plugins there are: *entry_points* (the group's, when not given:
-        :func:`installed`, kept in *cache* between starts),
-        and *folder*'s (:func:`directory` unless given).  Nothing is imported
-        yet.  A name found twice is loaded once, the entry point's."""
+    def discover(cls, *, folder: Path | None = None, folders: Sequence[Path] = (), disabled: tuple[str, ...] = (),
+                 entry_points: list[Any] | None = None, cache: Path | None = None,
+                 version: str | None = None) -> Plugins:
+        """The plugins there are, each's ``plugin.toml`` read and nothing
+        imported: *folder*'s (:func:`directory` unless given), then each of
+        *folders* (``--plugin-dev``), then *entry_points* (the group's when not
+        given: :func:`installed`, kept in *cache* between starts).  A plugin
+        named in *disabled*, or written for another API or Navigator
+        (*version*, this one's unless given), is listed and left out."""
+        from navigator.lib.plugins.manifest import compatible, read
+
         found = cls()
-        seen: set[str] = set()
+        seen: dict[str, str] = {}
 
-        def add(name: str, source: str) -> Plugin | None:
-            if name in seen:
-                found.problems.append(f"plugin {name}: {source} is left out, the name is taken")
-                return None
-            seen.add(name)
-            plugin = Plugin(name, source)
-            if name in disabled:
-                plugin.state = "disabled"
-            found.items.append(plugin)
-            return plugin
+        def add(record: Record, manifest_path: Path) -> None:
+            try:
+                manifest = read(manifest_path)
+            except ManifestError as error:
+                record.state, record.error = "failed", str(error)
+                found.problems.append(f"plugin {record.name}: {error}; it is left out")
+                found.items.append(record)
+                return
+            record.manifest = manifest
+            if manifest.id in seen:
+                found.problems.append(f"plugin {manifest.id}: {record.source} is left out, "
+                                      f"{seen[manifest.id]} has the id")
+                return
+            seen[manifest.id] = record.source
+            record.name, record.host = manifest.id, Host(manifest.id)
+            if manifest.id in disabled:
+                record.state = "disabled"
+            else:
+                why = compatible(manifest, version)
+                if why:
+                    record.state, record.error = "incompatible", why
+                    found.problems.append(f"plugin {manifest.id}: {why}; it is left out")
+            found.items.append(record)
 
+        for place in [directory() if folder is None else folder, *folders]:
+            try:
+                paths = sorted(place.iterdir()) if place.is_dir() else []
+            except OSError as error:
+                found.problems.append(f"plugins: {place}: {error.strerror or error}")
+                continue
+            for path in paths:
+                if path.name.startswith((".", "_")):
+                    continue
+                if path.is_dir() and (path / FILE).is_file():
+                    record = Record(path.name, str(path), path_entry=str(place))
+                    add(record, path / FILE)
+                    if record.manifest is not None and record.manifest.package != path.name:
+                        record.state = "failed"
+                        record.error = f"its entry {record.manifest.entry} is not in {path.name}/"
+                        found.problems.append(f"plugin {record.name}: {record.error}; it is left out")
+                elif (path.suffix == ".py" and path.is_file()) or (path / "__init__.py").is_file():
+                    # A plugin of the first preparation step: a module with functions.
+                    found.problems.append(f"plugins: {path} has no {FILE}; a plugin is a package with "
+                                          f"one now (PLUGINS.md), so it is left out")
         points = installed(cache) if entry_points is None else entry_points
         for point in sorted(points, key=lambda each: each.name):
-            plugin = add(point.name, f"entry point {point.name} = {point.value}")
-            if plugin is not None:
-                plugin.module = point
-        place = directory() if folder is None else folder
-        try:
-            names = sorted(place.iterdir()) if place.is_dir() else []
-        except OSError as error:
-            found.problems.append(f"plugins: {place}: {error.strerror or error}")
-            names = []
-        for path in names:
-            name = path.stem if path.is_file() else path.name
-            if name.startswith((".", "_")) or not name.isidentifier():
+            record = Record(point.name, f"entry point {point.name} = {point.value}", point=point)
+            try:
+                where = _point_manifest(point)
+            except ManifestError as error:
+                record.state, record.error = "failed", str(error)
+                found.problems.append(f"plugin {point.name}: {error}; it is left out")
+                found.items.append(record)
                 continue
-            if path.is_file() and path.suffix != ".py":
-                continue
-            if path.is_dir() and not (path / "__init__.py").is_file():
-                continue
-            plugin = add(name, str(path))
-            if plugin is not None and plugin.module is None:
-                plugin.module = path
+            add(record, where)
+            if record.manifest is not None and record.manifest.id != point.name and any(each is record for each in found.items):
+                record.state = "failed"
+                record.error = f"the entry point is named {point.name}, the manifest's id is {record.manifest.id}"
+                found.problems.append(f"plugin {record.name}: {record.error}; it is left out")
         return found
 
     # -- the three steps ---------------------------------------------------------------------
 
-    def register(self, folder: Path | None = None) -> None:
-        """Import each plugin and call its ``register(host)``.  *folder* is
-        where the directory plugins were found; :func:`directory` unless given."""
-        base = directory() if folder is None else folder
-        for plugin in self.items:
-            if plugin.state != "found":
+    def register(self) -> None:
+        """Import each plugin, make its :class:`navigator.plugin.Plugin`,
+        register what its package holds and call its ``register()``."""
+        for record in self.items:
+            if record.state != "found":
                 continue
             try:
-                plugin.module = self._import(plugin, base)
-                register = getattr(plugin.module, "register", None)
-                if register is not None:
-                    register(plugin.host)
-                plugin.state = "registered"
+                record.module, record.instance = self._import(record)
+                _assets(record)
+                record.instance.register()
+                record.state = "registered"
             except Exception as error:
-                self._fail(plugin, "loading", error)
+                self._fail(record, "loading", error)
 
-    def _import(self, plugin: Plugin, base: Path) -> Any:
-        wanted = plugin.module
-        if isinstance(wanted, Path):
-            parent = sys.modules.get(PACKAGE)
-            if parent is None or list(getattr(parent, "__path__", ())) != [str(base)]:
-                parent = types.ModuleType(PACKAGE)
-                parent.__path__ = [str(base)]  # type: ignore[attr-defined]
-                sys.modules[PACKAGE] = parent
+    def _import(self, record: Record) -> tuple[Any, Any]:
+        from navigator.plugin import Plugin
+
+        manifest = record.manifest
+        assert manifest is not None and manifest.root is not None
+        if record.path_entry is not None:
+            _fresh(manifest.package, manifest.root)
+            if record.path_entry not in sys.path:
+                # Last, so a plugin's name never hides a module Navigator imports.
+                sys.path.append(record.path_entry)
                 importlib.invalidate_caches()
-            return importlib.import_module(f"{PACKAGE}.{plugin.name}")
-        return wanted.load()
+        module = importlib.import_module(manifest.module)
+        found: Any = module
+        for part in manifest.entry.partition(":")[2].split("."):
+            found = getattr(found, part)
+        if not (isinstance(found, type) and issubclass(found, Plugin)):
+            raise TypeError(f"{manifest.entry} is not a navigator.plugin.Plugin subclass")
+        return module, found(manifest, record.host)
 
     async def start(self, app: Any) -> None:
         """Every registered plugin's ``start(app)``, in turn."""
-        for plugin in self.items:
-            if plugin.state != "registered":
+        for record in self.items:
+            if record.state != "registered":
                 continue
-            plugin.host.app = app
+            record.host.app = app
             try:
-                await _call(getattr(plugin.module, "start", None), app)
-                plugin.state = "started"
+                await _call(record.instance.start, app)
+                record.state = "started"
             except Exception as error:
-                self._fail(plugin, "starting", error)
+                self._fail(record, "starting", error)
 
     async def stop(self, app: Any) -> None:
         """Every started plugin's ``stop(app)``, last started first, then
         what it subscribed is taken away.  Each is stopped whatever the one
         before did."""
-        for plugin in reversed(self.items):
-            if plugin.state not in ("started", "registered"):
+        for record in reversed(self.items):
+            if record.state not in ("started", "registered"):
                 continue
             try:
-                if plugin.state == "started":
-                    await _call(getattr(plugin.module, "stop", None), app)
+                if record.state == "started":
+                    await _call(record.instance.stop, app)
             except Exception as error:
-                self._fail(plugin, "stopping", error)
+                self._fail(record, "stopping", error)
             else:
-                plugin.state = "stopped"
-            self._close(plugin)
+                record.state = "stopped"
+            self._close(record)
 
-    def _close(self, plugin: Plugin) -> None:
-        for error in plugin.host.close():
-            self._log(error, f"plugin {plugin.name}: taking it away")
+    def _close(self, record: Record) -> None:
+        for error in record.host.close():
+            self._log(error, f"plugin {record.name}: taking it away")
 
-    def _fail(self, plugin: Plugin, what: str, error: BaseException) -> None:
-        plugin.state = "failed"
-        plugin.error = f"{what}: {_line(error)}"
-        self._log(error, f"plugin {plugin.name}: {what}")
-        self.problems.append(f"plugin {plugin.name}: {plugin.error}; it is left out (see errors.log)")
-        self._close(plugin)
+    def _fail(self, record: Record, what: str, error: BaseException) -> None:
+        record.state = "failed"
+        record.error = f"{what}: {_line(error)}"
+        self._log(error, f"plugin {record.name}: {what}")
+        self.problems.append(f"plugin {record.name}: {record.error}; it is left out (see errors.log)")
+        self._close(record)
 
     @staticmethod
     def _log(error: BaseException, context: str) -> None:
         from navigator.lib.system import errorlog
 
         errorlog.append(error, context)
+
+
+def _assets(record: Record) -> None:
+    """What *record*'s package holds, registered by where it is: its
+    components and catalogues, ``docs/``, ``styles/*.nss``, ``layers/*.ini``,
+    then its class's ``sections`` and ``models``."""
+    manifest, host, plugin = record.manifest, record.host, record.instance
+    assert manifest is not None and manifest.root is not None
+    root = manifest.root
+    host.register_package(manifest.package)
+    if (root / "docs").is_dir():
+        host.register_help(root / "docs")
+    for sheet in sorted((root / "styles").glob("*.nss")) if (root / "styles").is_dir() else ():
+        host.register_stylesheet(host.own(sheet.stem), sheet)
+    for layer in sorted((root / "layers").glob("*.ini")) if (root / "layers").is_dir() else ():
+        host.add_config_layer(layer.name, layer)
+    for section in type(plugin).sections:
+        host.register_section(section)
+    if type(plugin).models:
+        host.register_models(*type(plugin).models)
 
 
 async def _call(function: Callable[[Any], Any] | None, app: Any) -> None:

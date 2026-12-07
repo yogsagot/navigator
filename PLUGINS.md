@@ -1,61 +1,131 @@
 # Writing a Navigator plugin
 
-A plugin is Python code that Navigator loads at start. It can add commands, menu items and keys, windows and settings,
-watch or refuse what the file manager does, and teach it new connections, archive formats, viewers and panel
-columns. [`examples/plugins/protect`](examples/plugins/protect/__init__.py) is a small working one that uses most of what
-follows; its test, `tests/test_example_plugin.py`, keeps it working.
+A plugin is a Python package that Navigator loads at start. It can add commands, menu items and keys, windows and
+settings, watch or refuse what the file manager does, and teach it new connections, archive formats, viewers and panel
+columns. [`examples/plugins/protect`](examples/plugins/protect/navigator_plugin_protect/__init__.py) is a small working
+one that uses most of what follows; its test, `tests/test_example_plugin.py`, keeps it working.
 
 Plugins are not part of DOS Navigator, which had none.
 
+## The package
+
+A plugin is one import package, named `navigator_plugin_<id>` by convention, with a `plugin.toml` at its root:
+
+```
+navigator_plugin_protect/
+  __init__.py          # the class plugin.toml's entry names
+  plugin.toml          # what the plugin is
+  locales/*.toml       # its translations (optional)
+  docs/<lang>/*.md     # its F1 help pages (optional)
+  styles/*.nss         # its stylesheets (optional)
+  layers/<file>.ini    # sections for extensions.ini, viewers.ini, macros.ini... (optional)
+  ...                  # its .nml components and their generated *_nml.py and .pyi, its modules
+```
+
+```toml
+id = "protect"                                   # lower-case letters, digits, _: owns plugin_protect*
+name = "Protect"
+version = "1.0.0"
+api = 1                                          # navigator.plugin.API_VERSION it was written for
+navigator = ">=0.3, <0.5"                        # Navigator versions it was tested with (optional)
+entry = "navigator_plugin_protect:ProtectPlugin"
+description = "..."
+homepage = "https://..."
+license = "MIT"
+
+[data]                                           # what removing it with its data deletes
+settings = true                                  # [plugin_protect*] in navigator.ini
+tables = false                                   # plugin_protect_* tables in navigator.db
+keybindings = false                              # [plugin_protect*] in keybindings.ini
+```
+
+Navigator reads the manifest **without importing the plugin**, so a disabled plugin, or one written for another plugin
+API or outside its `navigator` range, is listed and never runs. The range takes `>=`, `<=`, `>`, `<`, `==`, `!=`
+and `==0.4.*`, separated by commas, and compares release numbers only.
+
+The package's project (`pyproject.toml`, see the example's) builds it into a wheel and names it in the
+`navigator.plugins` entry-point group, under its id:
+
+```toml
+[project.entry-points."navigator.plugins"]
+protect = "navigator_plugin_protect:ProtectPlugin"
+
+[tool.setuptools.package-data]
+navigator_plugin_protect = ["plugin.toml"]
+```
+
 ## Where Navigator finds plugins
 
-- **Installed packages** that name an entry point in the `navigator.plugins` group:
+In this order; the first plugin of an id wins, and the others are said and left out:
 
-  ```toml
-  [project.entry-points."navigator.plugins"]
-  protect = "navigator_protect"
-  ```
-
-- **The `plugins/` directory** beside `navigator.ini` (`~/.config/navigator/plugins/`): each `name.py`, or each
-  `name/` with an `__init__.py`. It is imported as `navigator_plugins.name`, so a package's relative imports work.
+1. **The `plugins/` directory** beside `navigator.ini` (`~/.config/navigator/plugins/`): each directory there
+   holding a `plugin.toml` is a plugin package. The directory is put at the end of `sys.path`, so the package is
+   imported by its own name.
+2. **`nav --plugin-dev DIR`**: the same, for one session, for a plugin being written. The example runs with
+   `nav --plugin-dev examples/plugins/protect`.
+3. **Installed packages** naming an entry point in the `navigator.plugins` group: a `pip install` into Navigator's own
+   environment. Its `plugin.toml` is found at the root of the package the entry point names.
 
 `nav --no-plugins` starts without any plugin. In `navigator.ini`, `enabled = no` under a `[plugins]` section does the
-same, and `disabled = name, name` leaves particular plugins out:
+same, and `disabled = id, id` leaves particular plugins out:
 
 ```ini
 [plugins]
 disabled = protect
 ```
 
-**A plugin never stops Navigator.** If it fails to import, or raises in one of its functions or a hook handler, the error
+Installing, removing, enabling and disabling take effect when Navigator next starts: a plugin is never unloaded while
+Navigator runs.
+
+**A plugin never stops Navigator.** If it fails to import, or raises in one of its methods or a hook handler, the error
 goes to `errors.log` beside the database. Before the screen is up the problem is also printed; once the screen is up it
 is shown in a toast. The plugin is then left out, with everything it registered.
 
-## The three functions
+## The class
 
-A plugin module may define any of these three functions:
+`entry` names a subclass of `navigator.plugin.Plugin`:
 
 ```python
-def register(host):        # at start, before any screen: subscribe, register
-    ...
+from navigator.plugin import Plugin
 
-def start(app):            # after the first frame: add menu items, open windows (may be async)
-    ...
+class ProtectPlugin(Plugin):
+    sections = (ProtectData,)        # navigator.settings.Section classes: [plugin_protect]...
+    models = ()                      # navkit.database.Model classes: tables plugin_protect_*
 
-def stop(app):             # on the way out, the desktop still there (may be async)
-    ...
+    def register(self):              # at start, before any screen: subscribe, register
+        self.host.on("file.erase", refuse_protected, phase="before")
+
+    async def start(self, app):      # after the first frame: add menu items, open windows
+        self.host.add_menu_item(app.shell.menu.utilities, "Protected ~n~ames...", ShowProtected)
+
+    async def stop(self, app):       # on the way out, the desktop still there
+        ...
 ```
 
-`host` is the plugin's own `navigator.lib.plugins.Host`. **Everything registered through the host is taken away again
-when the plugin stops or fails**, so `stop` only has to undo what the plugin did by other means. Navigator paints its
-first frame without waiting for any plugin's `start`, which runs on the loop right after, so an `async` `start` may
+Each of the three is optional; `start` and `stop` may be plain `def`s. **Before `register` runs, what the package holds
+is registered for it**: its `.nml` components and `locales/` catalogues, `docs/` as its F1 help pages (topic
+`plugin_<id>/page.md`), each `styles/NAME.nss` as stylesheet `plugin_<id>_NAME`, each `layers/FILE.ini` as a layer of
+that file, and the class's `sections` and `models`. A model's table must be named `plugin_<id>_...`; it is made, and
+migrated when its fields change, the first time it is used.
+
+`self.host` is the plugin's own `navigator.lib.plugins.Host`. **Everything registered through the host is taken away
+again when the plugin stops or fails**, so `stop` only has to undo what the plugin did by other means. Navigator paints
+its first frame without waiting for any plugin's `start`, which runs on the loop right after, so an `async` `start` may
 wait on the network or show a dialog. An `async` `start` or `stop` is given 10 seconds.
 
-**Every name a plugin owns begins `plugin_<name>`** (`host.prefix`), the plugin's name with anything but letters, digits
-and `_` made `_`. That covers its settings section, key table, window kinds, stylesheets, help pages, panel columns and
-decorations, Markup formats and Settings pages. The host makes the full name from a short one (`host.own("age")` is
-`plugin_protect_age`) and refuses a name of Navigator's or another plugin's. A settings section's class names it whole:
-`name = "plugin_protect"`.
+The plugin also has `self.id`, `self.name`, `self.version`, `self.manifest`; `self.settings`, its first section's
+values; `self.data_dir` (`~/.local/share/navigator/plugin-data/<id>/`, deleted with its data) and `self.cache_dir`
+(`~/.cache/navigator/plugin-cache/<id>/`), each made when first asked for; and `self.log(error, context)`, which writes
+an error it caught to `errors.log`.
+
+**`navigator.plugin`, the `Host` and the declared hooks are the plugin API** that `api` numbers. A plugin may reach
+into any other part of Navigator, but that is not versioned: the manifest's `navigator` range says which releases it was
+tested with.
+
+**Every name a plugin owns begins `plugin_<id>`** (`host.prefix`). That covers its settings sections, key table, window
+kinds, stylesheets, help pages, tables, panel columns and decorations, Markup formats and Settings pages. The host makes
+the full name from a short one (`host.own("age")` is `plugin_protect_age`) and refuses a name of Navigator's or another
+plugin's. A settings section's class names it whole: `name = "plugin_protect"`.
 
 `app` is the running `Navigator`:
 
@@ -76,16 +146,16 @@ Navigator is one asyncio loop, so these come from how it is built:
   class.
 - **A plugin with `.nml` markup ships the generated files.** Build them with `python -m navml build <package>`, which
   writes `*_nml.py` and `.pyi`, and check them with `--check`. Navigator never compiles markup when it loads a plugin.
-  Call `host.register_package("your.package")` in `register` so its components and its `locales/*.toml` catalogues
-  are found.
+  Its components and its `locales/*.toml` catalogues are found by themselves; a second package of the plugin's
+  calls `host.register_package("its.name")`.
 - **Text the user reads is translated by the plugin**: ship catalogues and call `navkit.i18n.tr`.
 
 ## Hooks: watch or refuse what happens
 
 ```python
-def register(host):
-    host.on("file.erase", refuse_protected, phase="before")   # may refuse or change the payload
-    host.on("panel.directory_changed", follow)                # told afterwards ("after" is the default)
+def register(self):
+    self.host.on("file.erase", refuse_protected, phase="before")   # may refuse or change the payload
+    self.host.on("panel.directory_changed", follow)                # told afterwards ("after" is the default)
 
 def refuse_protected(call):
     if any(source.name.endswith(".keep") for source in call["sources"]):

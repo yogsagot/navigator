@@ -18,8 +18,12 @@ What it does, and which part of the plugin API each piece shows:
   a command carrying the name as a field).
 * After a copy, a toast says how many files went (an ``after`` hook).
 
-Install it by copying this directory to ``~/.config/navigator/plugins/protect``,
-or by packaging it with an entry point in the ``navigator.plugins`` group.
+The package is ``navigator_plugin_protect/``: ``plugin.toml`` says what it is
+(its id, version, the plugin API it was written for, and ``entry``, the class
+below); this ``pyproject.toml``'s directory is the project that builds it into
+a wheel (``python -m build``).  To try it without building, copy the package
+directory to ``~/.config/navigator/plugins/``, or start Navigator with
+``--plugin-dev examples/plugins/protect``.
 """
 
 from __future__ import annotations
@@ -31,16 +35,14 @@ from typing import Any, cast
 
 from navkit.commands import Command
 
+from navigator.plugin import Plugin
 from navigator.settings import SETTINGS, Section, Setting
-
-#: The host Navigator gave ``register``: kept for ``start``, which is given the application.
-HOST: Any = None
-
 
 class ProtectData(Section):
     """``[plugin_protect]`` in ``navigator.ini``: a section of the plugin's own.
-    Every name a plugin owns begins ``plugin_<its name>`` (``host.prefix``):
-    ``host.register_section`` refuses another."""
+    Every name a plugin owns begins ``plugin_<its id>`` (``host.prefix``):
+    ``host.register_section`` refuses another.  Listed in the plugin's
+    ``sections``, it is registered before ``register()`` runs."""
 
     name = "plugin_protect"
     title = "Protect (a plugin)"
@@ -161,39 +163,41 @@ async def after_copy(call: Any) -> None:
 APP: Any = None
 
 
-# -- the three functions Navigator calls -----------------------------------------------------------
+# -- the plugin: what Navigator makes from plugin.toml's entry ------------------------------------
 
 
-def register(host: Any) -> None:
-    """Before any screen: what has to be there when the desktop is made."""
-    global HOST
-    HOST = host
-    host.register_section(ProtectData)
-    host.on("file.erase", before_erase_or_move, phase="before")
-    host.on("file.move", before_erase_or_move, phase="before")
-    host.on("file.rename", before_rename, phase="before")
-    host.on("file.write", before_write, phase="before")
-    host.on("file.attributes", before_attributes, phase="before")
-    host.on("file.copy", after_copy)
-    host.register_command(ShowProtected, show_protected)
-    host.register_command(ProtectName, protect_name)
-    if settings().age_column:
-        host.register_panel_column("age", "Age", 6, age, description="Days since the file was last changed")
+class ProtectPlugin(Plugin):
+    """``entry = "navigator_plugin_protect:ProtectPlugin"`` in ``plugin.toml``.
+    ``sections`` is registered for it before :meth:`register`."""
 
+    sections = (ProtectData,)
 
-def start(app: Any) -> None:
-    """The desktop is up: the menu exists, so items can be added to it."""
-    global APP
-    APP = app
-    host = HOST
-    host.add_menu_item(app.shell.menu.utilities, "Protected ~n~ames...", ShowProtected, "Ctrl-Shift-K")
-    host.register_keys(type(app), {"ctrl+shift+k": ShowProtected})
-    from navigator.widgets.manager.panel import Panel
+    def register(self) -> None:
+        """Before any screen: what has to be there when the desktop is made."""
+        host = self.host
+        host.on("file.erase", before_erase_or_move, phase="before")
+        host.on("file.move", before_erase_or_move, phase="before")
+        host.on("file.rename", before_rename, phase="before")
+        host.on("file.write", before_write, phase="before")
+        host.on("file.attributes", before_attributes, phase="before")
+        host.on("file.copy", after_copy)
+        host.register_command(ShowProtected, show_protected)
+        host.register_command(ProtectName, protect_name)
+        if self.settings.age_column:
+            host.register_panel_column("age", "Age", 6, age, description="Days since the file was last changed")
 
-    host.contribute_context_menu(Panel, add_to_panel_menu)
+    async def start(self, app: Any) -> None:
+        """The desktop is up: the menu exists, so items can be added to it."""
+        global APP
+        APP = app
+        host = self.host
+        host.add_menu_item(app.shell.menu.utilities, "Protected ~n~ames...", ShowProtected, "Ctrl-Shift-K")
+        host.register_keys(type(app), {"ctrl+shift+k": ShowProtected})
+        from navigator.widgets.manager.panel import Panel
 
+        host.contribute_context_menu(Panel, add_to_panel_menu)
 
-def stop(app: Any) -> None:
-    """On the way out.  What ``host`` registered is taken away by Navigator."""
-    global APP
-    APP = None
+    async def stop(self, app: Any) -> None:
+        """On the way out.  What ``self.host`` registered is taken away by Navigator."""
+        global APP
+        APP = None

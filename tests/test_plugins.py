@@ -15,6 +15,7 @@ from navigator.__main__ import Navigator, load_plugins, main
 from navigator.lib.plugins import Plugins
 from navigator.settings import SETTINGS
 from tests.conftest import FakeTerminal, Until, run_app
+from tests.plugin_kit import write_plugin
 
 
 @pytest.fixture
@@ -25,37 +26,35 @@ def folder(tmp_path):
 
 
 def write(folder: Path, name: str, source: str) -> Path:
-    path = folder / (name if name.endswith(".py") else name + ".py")
-    path.write_text(textwrap.dedent(source))
-    return path
+    return write_plugin(folder, name, source)
 
 
 def test_plugins_are_found_in_the_directory_by_name_and_junk_is_left_alone(folder):
     write(folder, "beta", "")
     write(folder, "alpha", "")
     write(folder, "_private", "")
-    write(folder, "not-a-name", "")
     (folder / "notes.txt").write_text("x")
-    (folder / "pkg").mkdir()
-    (folder / "pkg" / "__init__.py").write_text("")
     (folder / "bare").mkdir()
     found = Plugins.discover(folder=folder, entry_points=[])
-    assert found.names == ["alpha", "beta", "pkg"]
+    assert found.names == ["alpha", "beta"]
     assert all(plugin.state == "found" for plugin in found)
 
 
-def test_a_name_taken_by_an_entry_point_is_not_loaded_twice(folder):
+def test_a_name_in_the_directory_wins_over_an_entry_point(folder, tmp_path, monkeypatch):
+    site = tmp_path / "site"
+    write(site, "alpha_pip", "raise AssertionError('not loaded here')")
+    (site / "alpha_pip" / "plugin.toml").write_text(
+        'id = "alpha"\nname = "a"\nversion = "1"\napi = 1\nentry = "alpha_pip:Entry"\n')
+    monkeypatch.syspath_prepend(str(site))
+
     class Point:
         name = "alpha"
-        value = "somewhere:alpha"
-
-        def load(self):
-            raise AssertionError("not loaded here")
+        value = "alpha_pip:Entry"
 
     write(folder, "alpha", "")
     found = Plugins.discover(folder=folder, entry_points=[Point()])
-    assert found.names == ["alpha"] and "entry point" in found.items[0].source
-    assert any("name is taken" in problem for problem in found.problems)
+    assert found.names == ["alpha"] and found.items[0].source == str(folder / "alpha")
+    assert any("entry point alpha" in problem and "left out" in problem for problem in found.problems)
 
 
 def test_a_plugin_goes_through_register_start_stop(folder):
@@ -72,7 +71,7 @@ def test_a_plugin_goes_through_register_start_stop(folder):
             steps.append(("stop", type(app).__name__))
         """)
     found = Plugins.discover(folder=folder, entry_points=[])
-    found.register(folder)
+    found.register()
     plugin = found.get("life")
     assert plugin.state == "registered"
     steps = plugin.module.steps
@@ -94,19 +93,17 @@ def test_a_plugin_goes_through_register_start_stop(folder):
 def test_a_plugin_needs_none_of_the_three_functions(folder):
     write(folder, "empty", "x = 1")
     found = Plugins.discover(folder=folder, entry_points=[])
-    found.register(folder)
+    found.register()
     asyncio.run(found.start(object()))
     asyncio.run(found.stop(object()))
     assert found.get("empty").state == "stopped" and not found.problems
 
 
 def test_a_package_plugin_can_import_its_own_modules_relatively(folder):
-    package = folder / "pack"
-    package.mkdir()
-    (package / "__init__.py").write_text("from .inner import VALUE\n")
+    package = write(folder, "pack", "from .inner import VALUE\n")
     (package / "inner.py").write_text("VALUE = 42\n")
     found = Plugins.discover(folder=folder, entry_points=[])
-    found.register(folder)
+    found.register()
     assert found.get("pack").state == "registered"
     assert found.get("pack").module.VALUE == 42
 
@@ -118,7 +115,7 @@ def test_a_plugin_that_fails_to_load_is_left_out_and_the_rest_run(folder, tmp_pa
     write(folder, "a_bad", "raise RuntimeError('cannot load')")
     write(folder, "b_good", "def register(host): host.on('file.saved', lambda call: None)")
     found = Plugins.discover(folder=folder, entry_points=[])
-    found.register(folder)
+    found.register()
     assert found.get("a_bad").state == "failed"
     assert "cannot load" in found.get("a_bad").error
     assert found.get("b_good").state == "registered"
@@ -136,7 +133,7 @@ def test_a_plugin_failing_in_register_loses_what_it_had_subscribed(folder, tmp_p
             raise RuntimeError("halfway")
         """)
     found = Plugins.discover(folder=folder, entry_points=[])
-    found.register(folder)
+    found.register()
     assert found.get("half").state == "failed"
     assert not HOOKS.has("file.saved")
 
@@ -149,7 +146,7 @@ def test_a_plugin_failing_in_start_or_stop_does_not_stop_the_others(folder, tmp_
     write(folder, "b_fine", "seen = []\ndef start(app): seen.append('start')\ndef stop(app): seen.append('stop')")
     write(folder, "c_stops_badly", "def stop(app): raise RuntimeError('no stop')")
     found = Plugins.discover(folder=folder, entry_points=[])
-    found.register(folder)
+    found.register()
 
     async def go():
         await found.start(object())
@@ -170,7 +167,7 @@ def test_an_async_start_that_never_ends_is_given_up_on(folder, tmp_path, monkeyp
     monkeypatch.setattr(plugins, "START_TIMEOUT", 0.05)
     write(folder, "slow", "import asyncio\nasync def start(app): await asyncio.sleep(60)")
     found = Plugins.discover(folder=folder, entry_points=[])
-    found.register(folder)
+    found.register()
     asyncio.run(found.start(object()))
     assert found.get("slow").state == "failed"
 
@@ -185,7 +182,7 @@ def test_stopping_takes_a_plugins_hooks_and_closers_away(folder):
             host.on_close(lambda: undone.append("second"))
         """)
     found = Plugins.discover(folder=folder, entry_points=[])
-    found.register(folder)
+    found.register()
     assert HOOKS.has("file.saved")
     asyncio.run(found.stop(object()))
     assert not HOOKS.has("file.saved")
@@ -195,7 +192,7 @@ def test_stopping_takes_a_plugins_hooks_and_closers_away(folder):
 def test_a_plugin_named_in_the_settings_is_never_imported(folder):
     write(folder, "off", "raise RuntimeError('imported')")
     found = Plugins.discover(folder=folder, disabled=("off",), entry_points=[])
-    found.register(folder)
+    found.register()
     assert found.get("off").state == "disabled" and not found.problems
 
 
@@ -203,7 +200,7 @@ def test_host_on_checks_the_hook_name_and_phase(folder):
     write(folder, "typo", "def register(host): host.on('file.savd', lambda call: None)")
     write(folder, "phase", "def register(host): host.on('file.saved', lambda call: None, phase='before')")
     found = Plugins.discover(folder=folder, entry_points=[])
-    found.register(folder)
+    found.register()
     assert found.get("typo").state == "failed" and "file.saved" in found.get("typo").error
     assert found.get("phase").state == "failed" and "cannot be vetoed" in found.get("phase").error
 
@@ -211,14 +208,12 @@ def test_host_on_checks_the_hook_name_and_phase(folder):
 def test_register_package_makes_markup_and_catalogues_findable(folder, monkeypatch):
     from navkit import i18n
 
-    package = folder / "withlocales"
-    (package / "locales").mkdir(parents=True)
-    (package / "__init__.py").write_text(
-        "def register(host):\n    host.register_package(__name__)\n")
+    package = write(folder, "withlocales", "")
+    (package / "locales").mkdir()
     (package / "locales" / "__init__.py").write_text("")
     (package / "locales" / "lv.toml").write_text('[meta]\nname = "Latviešu"\n[strings]\n"Plugin text" = "Spraudņa teksts"\n')
     found = Plugins.discover(folder=folder, entry_points=[])
-    found.register(folder)
+    found.register()
     assert found.get("withlocales").state == "registered"
     i18n.LOCALE.code = "lv"
     assert i18n.tr("Plugin text") == "Spraudņa teksts"
@@ -296,7 +291,7 @@ def test_started_with_the_desktop_a_plugin_adds_a_menu_item_and_stopped_before_i
         """)
     app = navigator(tmp_path)
     app.plugins = Plugins.discover(folder=folder, entry_points=[])
-    app.plugins.register(folder)
+    app.plugins.register()
     module = app.plugins.get("menu").module
     run_app(app, [Until(lambda a: ("start", 1) in module.log)])
     assert module.log[0] == ("start", 1)
@@ -312,7 +307,7 @@ def test_a_plugin_that_fails_to_start_is_said_in_a_toast_and_navigator_runs(fold
     write(folder, "bad", "def start(app): raise RuntimeError('nope')")
     app = navigator(tmp_path)
     app.plugins = Plugins.discover(folder=folder, entry_points=[])
-    app.plugins.register(folder)
+    app.plugins.register()
     said = []
     run_app(app, [Until(lambda a: app.plugins.get("bad").state == "failed"),
                   lambda a: said.extend(t for t in app.plugins.problems)])
@@ -599,7 +594,7 @@ def test_a_slow_async_start_does_not_hold_up_the_first_frame(folder, tmp_path):
         """)
     app = navigator(tmp_path)
     app.plugins = Plugins.discover(folder=folder, entry_points=[])
-    app.plugins.register(folder)
+    app.plugins.register()
     seen = []
     run_app(app, [Until(lambda a: a.terminal.frames),
                   lambda a: seen.append(a.plugins.get("slow").state),
@@ -868,7 +863,7 @@ def test_each_window_reaches_the_first_file_manager_and_every_window_after(folde
         """)
     app = navigator(tmp_path)
     app.plugins = Plugins.discover(folder=folder, entry_points=[])
-    app.plugins.register(folder)
+    app.plugins.register()
     module = app.plugins.get("every").module
 
     def more(a):

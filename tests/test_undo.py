@@ -9,6 +9,7 @@ from pathlib import Path
 import pytest
 
 from conftest import FakeTerminal, Until, run_app
+from tests.plugin_kit import write_plugin
 from navkit.events import KeyEvent
 
 from navigator.__main__ import Navigator
@@ -466,7 +467,7 @@ def test_a_plugins_records_go_when_it_stops(tmp_path):
 
     folder = tmp_path / "plugins"
     folder.mkdir()
-    (folder / "rec.py").write_text(
+    write_plugin(folder, "rec", 
         "from navigator.lib.file_ops.undo import PluginEntry\n"
         "def register(host):\n"
         "    host.push_undo(PluginEntry('rec', 'Undo the plugin?'))\n"
@@ -476,7 +477,7 @@ def test_a_plugins_records_go_when_it_stops(tmp_path):
         "        host.refused_foreign = True\n")
     UNDO.push(Renamed(((Location.of(tmp_path), "a", "b"),)))
     found = Plugins.discover(folder=folder, entry_points=[])
-    found.register(folder)
+    found.register()
     assert found.get("rec").host.refused_foreign and len(UNDO) == 2
     asyncio.run(found.stop(object()))
     assert len(UNDO) == 1 and isinstance(UNDO.peek(), Renamed)

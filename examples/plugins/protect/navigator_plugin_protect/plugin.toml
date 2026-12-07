@@ -1,0 +1,14 @@
+# What the plugin is, read by Navigator without importing its code.
+id = "protect"
+name = "Protect"
+version = "1.0.0"
+api = 1
+entry = "navigator_plugin_protect:ProtectPlugin"
+description = "Names that cannot be erased, moved, renamed or written over; an Age column."
+license = "MIT"
+
+# What removing it with its data deletes.
+[data]
+settings = true
+tables = false
+keybindings = false

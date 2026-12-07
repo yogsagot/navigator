@@ -24,6 +24,7 @@ from navml.widgets.menu.popup_menu import PopupMenu
 from navigator.__main__ import Navigator
 from navigator.lib.plugins import Plugins
 from tests.conftest import FakeTerminal, Until, run_app
+from tests.plugin_kit import write_plugin
 
 
 @dataclass(frozen=True, slots=True)
@@ -322,7 +323,7 @@ def test_the_host_adds_and_takes_away_its_popups_and_page(tmp_path):
 
     folder = tmp_path / "plugins"
     folder.mkdir()
-    (folder / "pop.py").write_text(textwrap.dedent('''
+    write_plugin(folder, "pop", textwrap.dedent('''
         from navigator.widgets.manager.panel import Panel
 
         def register(host):
@@ -332,7 +333,7 @@ def test_the_host_adds_and_takes_away_its_popups_and_page(tmp_path):
             host.page = host.register_settings_page("", lambda: None, "system")
         '''))
     found = Plugins.discover(folder=folder, entry_points=[])
-    found.register(folder)
+    found.register()
     plugin = found.get("pop")
     assert plugin.state == "registered", plugin.error
     assert plugin.host.page == "plugin_pop" and "plugin_pop" in added_pages.ADDED_PAGES
