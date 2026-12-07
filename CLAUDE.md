@@ -78,8 +78,10 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
 - Plugins from the command line: `./venv/bin/python -m navigator plugin {list,info,search,install,update,remove,enable,disable,new,check}`
   (`navigator/lib/plugins/cli.py`; only those verbs after `plugin`, so `nav plugin` alone still opens a directory of that
   name). Installs go into `$XDG_DATA_HOME/navigator/plugins/` and take effect at the next start; `install ID`,
-  `search` and `update` read the plugin index, whose repository's template (builder, CI workflow, README) is
-  `tools/plugin_index/` (`navigator-plugins`)
+  `search` and `update` read the plugin index: reviewed entries in `plugin-index/entries/`, built by
+  `tools/plugin_index/build_index.py` and published on `gh-pages` under `plugins/` by
+  `.github/workflows/plugin-index.yml` (`tools/plugin_index/publish-gh-pages.sh`), signed with the release's key
+  (`navigator-plugins`)
 - Run the file manager: `./venv/bin/python -m navigator [LEFT_DIR] [RIGHT_DIR] [--edit FILE]...` (`--edit`/`-e` opens a file in the editor at the start; Tab switches panels,
   arrows/PgUp/PgDn/Home/End move, Enter descends, typing goes to the command line and Enter runs it there, Ctrl+E/Ctrl+X
   recall commands, Ctrl+R rescans, Ctrl+O shows the console and Shift+PgUp/PgDn (Shift+Up/Down a line; idle, PgUp/PgDn and Home/End) scroll

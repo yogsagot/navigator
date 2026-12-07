@@ -153,9 +153,10 @@ answers for a script.
 **The index** names each release's wheel (on PyPI or the author's GitHub releases) by address and sha256, and the exact
 dependency wheels for each supported Python version and machine, resolved by its CI against Navigator's own
 requirements. Navigator downloads them, refuses any whose sha256 differs, and unpacks them. It reads
-`https://yogsagot.github.io/navigator-plugins/index.json`, then navigatorfm.org's copy; `index = URL, URL` under
+`https://navigatorfm.org/plugins/index.json`, then the same file's GitHub Pages address; `index = URL, URL` under
 `[plugins]` in `navigator.ini` (or `nav plugin --index URL`) names others, `file://` included, for a mirror. The index is
-signed; Navigator checks the signature with `gpg` when it is installed, and refuses an index that does not match.
+signed with the key the apt and dnf repositories are; Navigator checks the signature with `gpg` when it is installed, and
+refuses an index that does not match.
 
 - **The wheel is checked before anything is written**: every file against the sha256 its `RECORD` gives, nothing
   outside the plugin's directory, and its tags against this Python and machine. `scripts`, `headers` and `data` in a
@@ -360,7 +361,8 @@ and name it in a `highlight.ini` layer.
 
 1. Build its wheel (`python -m build` in its project) and publish it: on PyPI (`twine upload`, the distribution named
    `navigator-plugin-<id>` by convention), or as an asset of a GitHub release.
-2. Open a pull request on the plugin index's repository adding `entries/<id>.toml`:
+2. Open a pull request on Navigator's repository adding `plugin-index/entries/<id>.toml`
+   ([plugin-index/README.md](plugin-index/README.md) is the whole procedure):
 
    ```toml
    source = "pypi:navigator-plugin-<id>"        # or "github:<owner>/<repo>"
@@ -368,7 +370,7 @@ and name it in a `highlight.ini` layer.
    reviewed = "1.0.0"                           # the release the index's maintainers read
    ```
 
-   Its CI checks the wheel and prints a report: the manifest names the id and the version, the generated markup is
+   Its workflow checks the wheel and prints a report: the manifest names the id and the version, the generated markup is
    current, the plugin does not require Navigator itself, and its dependencies install beside Navigator's own.
    Once a maintainer has read the code and merged the request, the release is in the index by the next build.
 3. A later release is listed once a pull request raises `reviewed` to it.

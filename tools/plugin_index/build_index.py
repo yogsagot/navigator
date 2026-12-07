@@ -1,15 +1,16 @@
-"""Build the plugin index: ``entries/*.toml`` in, ``index.json`` (and its signature) out.
+"""Build the plugin index: ``plugin-index/entries/*.toml`` in, ``index.json`` (and its signature) out.
 
-The CI of the index repository runs this (``workflows/build.yml``); this
-directory of Navigator's repository is the template that repository is made
-from (``README.md`` says how).  Run by hand::
+``.github/workflows/plugin-index.yml`` runs this through ``publish-gh-pages.sh`` beside it, which publishes the
+result on ``gh-pages`` under ``plugins/`` (``plugin-index/README.md`` says how entries are added and reviewed).
+Run by hand from the repository root::
 
-    pip install navigator-fm            # the wheel reader and manifest checks it uses
-    python build_index.py --entries entries --out build [--previous build/index.json] [--sign KEYID]
+    pip install .                       # Navigator's metadata: its requirements, the wheel reader
+    python tools/plugin_index/build_index.py --entries plugin-index/entries --out build/plugin-index \
+        [--previous build/plugin-index/index.json] [--sign KEYID]
 
 An entry is one reviewed plugin, merged by a maintainer::
 
-    # entries/git.toml -- the file's name is the plugin's id
+    # plugin-index/entries/git.toml -- the file's name is the plugin's id
     source = "pypi:navigator-plugin-git"        # or "github:owner/repo" (its releases' .whl assets)
     maintainers = ["Ann Author <ann@example.org>"]
     homepage = "https://github.com/ann/navigator-plugin-git"    # else the manifest's
@@ -25,7 +26,7 @@ beside Navigator's own requirements, found with ``pip install --dry-run
 --report``.  A release already in ``--previous`` with the same wheel and
 sha256 is taken from it as it was: nightly runs fetch only what is new.
 
-A release that fails a check is left out and said in ``build/report.txt``;
+A release that fails a check is left out and said in ``report.txt`` beside the index;
 the rest of the index is built.
 """
 
@@ -344,11 +345,12 @@ def sign(path: Path, key: str) -> Path:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Build the plugin index from entries/*.toml.")
-    parser.add_argument("--entries", type=Path, default=Path("entries"))
-    parser.add_argument("--out", type=Path, default=Path("build"))
+    parser.add_argument("--entries", type=Path, default=Path("plugin-index/entries"))
+    parser.add_argument("--out", type=Path, default=Path("build/plugin-index"))
     parser.add_argument("--previous", default=None,
                         help="the index published before (a path or an https:// address): releases in it are reused")
-    parser.add_argument("--sign", metavar="KEYID", default=os.environ.get("INDEX_GPG_KEY_ID") or None)
+    parser.add_argument("--sign", metavar="KEYID", default=os.environ.get("GPG_KEY_ID") or None,
+                        help="sign index.json with this key (default: $GPG_KEY_ID, the release's signing subkey)")
     parser.add_argument("--python", action="append", default=None, help=f"default: {', '.join(PYTHONS)}")
     parser.add_argument("--platform", action="append", default=None, choices=sorted(PLATFORMS))
     args = parser.parse_args(argv)

@@ -1,0 +1,96 @@
+name: Plugin index
+
+# Builds the plugin index (plugin-index/README.md) from plugin-index/entries
+# with tools/plugin_index/build_index.py, and publishes it on gh-pages under
+# plugins/ -- https://navigatorfm.org/plugins/index.json -- signed with the
+# release's signing subkey, which Navigator ships the public half of.
+#
+# A pull request is built and its report printed, nothing signed or published:
+# pull requests get no secrets.  master (an entry merged), every night (new
+# releases of the listed plugins) and by hand are published.
+#
+# gh-pages also carries the website and the apt and dnf repositories;
+# tools/plugin_index/publish-gh-pages.sh replaces plugins/ alone and pushes
+# only over the commit it read, so a release or a site publish that lands
+# meanwhile wins and this run fails without having changed anything.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * *"
+  push:
+    branches: [master]
+    paths:
+      - "plugin-index/**"
+      - "tools/plugin_index/**"
+      - ".github/workflows/plugin-index.yml"
+  pull_request:
+    paths:
+      - "plugin-index/**"
+      - "tools/plugin_index/**"
+      - ".github/workflows/plugin-index.yml"
+
+# Not release.yml's group: GitHub cancels a *pending* run when another queues in
+# the same group, which could drop a queued release.  Index runs only replace
+# each other -- the newest entries win.
+concurrency:
+  group: publish-plugin-index-${{ github.event_name == 'pull_request' && github.ref || 'gh-pages' }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      # Navigator itself: its requirements (the locks are made beside them),
+      # the wheel reader and navml for the markup check.
+      - run: pip install .
+      - name: Build
+        run: python tools/plugin_index/build_index.py --entries plugin-index/entries --out build/plugin-index --previous https://navigatorfm.org/plugins/index.json
+      - name: Report
+        run: cat build/plugin-index/report.txt
+
+  publish:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install .
+
+      # A release writes the whole of gh-pages; publishing beside one would
+      # lose the race anyway (the lease), so wait for the next run rather than fail late.
+      - name: No release is publishing
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          busy=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow release.yml --limit 20 \
+                   --json status --jq '[.[] | select(.status != "completed")] | length')
+          if [ "$busy" != 0 ]; then
+            echo "::error::A release is running; the next run of this workflow publishes the index."
+            exit 1
+          fi
+
+      # The release's signing subkey, as release.yml imports it (its comments
+      # say why the subkey's fingerprint, and why no passphrase).
+      - uses: crazy-max/ghaction-import-gpg@v7
+        with:
+          gpg_private_key: ${{ secrets.GPG_PRIVATE_KEY }}
+          fingerprint: 6FB5EAB1EBEEC6199FD11932871C144D2ED782DE
+
+      - name: Build, sign and publish on gh-pages
+        env:
+          GPG_KEY_ID: ${{ vars.GPG_KEY_ID }}
+        run: ./tools/plugin_index/publish-gh-pages.sh origin

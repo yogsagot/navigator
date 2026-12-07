@@ -77,22 +77,41 @@ expanded in `store._satisfies`).
 
 ## The plugin index (phase 3)
 
-The client is `navigator/lib/plugins/index.py`; the index repository's template is `tools/plugin_index/`
-(`build_index.py`, `entries/example.toml.sample`, `workflows/build.yml`, a README on setting it up, signing and
-reviewing). The repository itself does not exist yet: creating it, its Pages and its signing key are the
-maintainer's, outward-facing steps.
+The client is `navigator/lib/plugins/index.py`. The index lives **in this repository**, a decision: a separate
+repository was the first template and was dropped, since nothing needed it.
+- **The entries** are in `plugin-index/entries/<id>.toml`, sent by plugin authors as pull requests;
+  `plugin-index/README.md` covers submitting and reviewing.
+- **The builder** is `tools/plugin_index/build_index.py`.
+- **`tools/plugin_index/publish-gh-pages.sh`** follows the website script's pattern for `plugins/` alone:
+  1. restore the live `gh-pages`;
+  2. build with `--previous` set to the published `plugins/index.json`;
+  3. sign with `GPG_KEY_ID`;
+  4. refuse if any file outside `plugins/` changed (sha256 per file);
+  5. make one parentless commit;
+  6. push with `--force-with-lease` on the commit read.
+- **`.github/workflows/plugin-index.yml`** has a PR job that builds and prints the report, with no secrets. The
+  publish job runs on `master`'s paths, nightly and by hand. It has its own concurrency group, the "no release running"
+  check from `site.yml`, and imports the key exactly as `release.yml` does.
+
+**Signed with the release's own subkey** (`secrets.GPG_PRIVATE_KEY`, `vars.GPG_KEY_ID`). Navigator ships the public
+half as `navigator/assets/plugin-index-key.asc`, a byte copy of `packaging/linux/repo/navigator-fm-archive-keyring.asc`,
+which a test keeps equal: rotating the release key means copying it there too. The release and site publishers keep
+`plugins/` as they keep everything that is not theirs (`plugins` is not among `build.py --own-names`). The publish
+script was dry-run against a local bare repository: only `plugins/` changes, and a release pushed mid-run makes the
+lease refuse ("stale info") with nothing changed.
 
 - **Schema 1** is in `index.py`'s docstring. A release's `locks` hold exact dependency wheels per `(python, platform)`.
   The builder's `collapse` makes one `any` lock per Python when every machine's list is the same pure wheels. The
   client never resolves: `Release.lock_for` (the machine's own lock, else `any`); `Entry.usable` keeps a release only
   when it speaks the API, fits the `navigator` range and has a lock here.
-- **Fetching**: `addresses()` reads `[plugins] index` (extras, comma-separated), else `DEFAULT_INDEXES`. Only
+- **Fetching**: `addresses()` reads `[plugins] index` (extras, comma-separated), else `DEFAULT_INDEXES`
+  (navigatorfm.org's `plugins/index.json`, then `yogsagot.github.io/navigator/plugins/index.json`, the same branch). Only
   `https://` and `file://` are fetched; `http://` is refused, since the index says what code to run. Responses are
   cached by ETag under `cache_dir()/plugin-index/`, and the next address is tried when one fails. **A bad signature
   is a failure, not a fallback.**
 - **Signing**: `verify` checks with `gpg` in a throwaway `--homedir` (GOODSIG and VALIDSIG) against
-  `navigator/assets/plugin-index-key.asc` (`*.asc` is in the package data). That key is not committed yet: until it
-  is, and wherever there is no gpg, the index is used on HTTPS and its sha256 pins, with a note saying so.
+  `navigator/assets/plugin-index-key.asc` (`*.asc` is in the package data). Where there is no gpg, the index is used
+  on HTTPS and its sha256 pins, with a note saying so.
 - **Install by id** (`index.install`): every wheel goes through `download(url, sha256)`, cached by hash and refused on
   a mismatch. A locked dependency Navigator already has at that version is skipped. Then `store.install_wheels(...,
   source="index:<id>", unreviewed=False)`. `updates()` offers only plugins the index installed. The CLI asks before

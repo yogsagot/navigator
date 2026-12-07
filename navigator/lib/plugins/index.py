@@ -1,10 +1,11 @@
 """The plugin index: the reviewed plugins, where their wheels are, and what each needs.
 
-The index is ``index.json``, built by the CI of a git repository of its own
-(``tools/plugin_index/`` in Navigator's is the template for it) from entries
-its maintainers merge, and published as static files -- GitHub Pages first,
-navigatorfm.org's copy after (:data:`DEFAULT_INDEXES`, else ``[plugins]
-index`` in ``navigator.ini``: addresses separated by commas, tried in turn).
+The index is ``index.json``, built from the reviewed entries in Navigator's
+own repository (``plugin-index/entries``) by ``.github/workflows/plugin-index.yml``
+-- when an entry changes, and every night -- and published on its ``gh-pages``
+beside the website: navigatorfm.org's address first, the same branch's GitHub
+Pages address after (:data:`DEFAULT_INDEXES`, else ``[plugins] index`` in
+``navigator.ini``: addresses separated by commas, tried in turn).
 The wheels themselves stay on PyPI or the author's GitHub releases; the index
 pins each by sha256, so a wheel that changed is refused.
 
@@ -56,8 +57,8 @@ __all__ = ["DEFAULT_INDEXES", "Index", "IndexError_", "Lock", "Release", "Entry"
 
 #: Where the index is published, tried in turn.
 DEFAULT_INDEXES = (
-    "https://yogsagot.github.io/navigator-plugins/index.json",
     "https://navigatorfm.org/plugins/index.json",
+    "https://yogsagot.github.io/navigator/plugins/index.json",
 )
 #: The schema this client reads.
 SCHEMA = 1
@@ -65,7 +66,10 @@ SCHEMA = 1
 TIMEOUT = 30
 #: The most a download may be.
 MAX_DOWNLOAD = 512 * 1024 * 1024
-#: The key the index is signed with, in Navigator's assets (``navigator/assets/``).
+#: The key the index is signed with, in Navigator's assets (``navigator/assets/``):
+#: the release's own signing key, a copy of
+#: ``packaging/linux/repo/navigator-fm-archive-keyring.asc`` (a test keeps the two
+#: the same), so the plugin index and the apt/dnf repositories are vouched for alike.
 KEY_ASSET = "plugin-index-key.asc"
 
 

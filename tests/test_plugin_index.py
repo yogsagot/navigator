@@ -18,6 +18,8 @@ from navigator.lib.plugins.wheel import sha256_of
 from tests.test_plugin_store import make_wheel, plugin_wheel
 
 ROOT = Path(__file__).resolve().parent.parent
+#: The real lookup, before the fixture puts "no key shipped" in its place.
+SHIPPED_KEY = index.shipped_key
 
 
 @pytest.fixture(autouse=True)
@@ -256,3 +258,14 @@ def test_locks_collapse_to_any_only_when_every_machine_has_the_same_pure_wheels(
     differ = [{"python": "3.12", "platform": "linux_x86_64", "dependencies": compiled},
               {"python": "3.12", "platform": "linux_aarch64", "dependencies": pure}]
     assert collapse(differ) == differ
+
+
+def test_the_index_is_navigatorfm_orgs_and_signed_with_the_release_key():
+    """The index is published beside the website (plugin-index.yml), and Navigator
+    checks it against the key the apt and dnf repositories are signed with."""
+    assert index.DEFAULT_INDEXES[0] == "https://navigatorfm.org/plugins/index.json"
+    shipped = SHIPPED_KEY()
+    assert shipped is not None
+    keyring = ROOT / "packaging" / "linux" / "repo" / "navigator-fm-archive-keyring.asc"
+    assert shipped.read_bytes() == keyring.read_bytes(), \
+        "navigator/assets/plugin-index-key.asc must be a copy of the archive keyring: rotate both"

@@ -84,7 +84,11 @@ leave a working `nav`.
 from a `v*` tag: tests, then PyPI, then the packages, then the site. The site's front is the website
 (`tools/website/build.py`, the `navigator-website` skill: Help's pages, the landing page and Install, which replaced
 the old one-page `packaging/linux/repo/index.html`), built in the same job and copied over everything but `deb/`,
-`rpm/` and the keys. Four things there are not obvious:
+`rpm/` and the keys. `gh-pages` also carries `plugins/`, the plugin index, which `.github/workflows/plugin-index.yml`
+writes (`navigator-plugins` skill) and the release and site publishers keep, as they keep everything that is not
+theirs. The index is signed with the same subkey, and Navigator checks it against `navigator/assets/plugin-index-key.asc`,
+a copy of `packaging/linux/repo/navigator-fm-archive-keyring.asc`: **rotating the key means copying the new keyring there
+too** (a test fails until it is). Four things there are not obvious:
 
 - **The repository scripts add to a published site, they do not build one.** apt indexes by scanning the pool and
   `createrepo_c` by scanning the directory, so the previously released files have to be *present* or the new index
