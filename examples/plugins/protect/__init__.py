@@ -3,8 +3,8 @@
 What it does, and which part of the plugin API each piece shows:
 
 * Files whose names match ``[plugin_protect] masks`` in ``navigator.ini``
-  cannot be erased, moved, renamed, written over (F2 in the editor) or have
-  their attributes changed: a ``before`` hook on ``file.erase``, ``file.move``,
+  cannot be erased, moved, renamed, written over (the editor's F2, a UU decode,
+  a split, a decrypt landing on one...) or have their attributes changed: a ``before`` hook on ``file.erase``, ``file.move``,
   ``file.rename``, ``file.write`` and ``file.attributes`` refuses, with a reason
   Navigator shows.
 * An *Age* column in the detailed view: days since the file changed

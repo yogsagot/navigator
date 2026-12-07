@@ -434,3 +434,58 @@ def test_decrypt_asks_the_passphrase_once_for_every_file(gnupg, place):
                   Until(lambda a: (place / "d" / "b.bin").exists() and not a.manager.left.marked, timeout=10)])
     assert seen == {"title": "Passphrase", "prompt": "2 files need a passphrase:"}
     assert (place / "a.txt").read_text() == "alpha\n" and (place / "a.txt.gpg").exists()
+
+
+# -- the plugins' say (``file.write``, and ``file.erase`` for *Delete originals*) -----------------
+
+
+@needs_gpg
+def test_a_plugin_can_refuse_what_encryption_would_write(gnupg, place):
+    from navkit.hooks import HOOKS
+
+    asked = []
+
+    def guard(call):
+        asked.append((call["path"].name, call["origin"]))
+        call.veto("Not encrypted here")
+
+    HOOKS.on("file.write", guard, phase="before")
+    app = navigator(place)
+    prompts = []
+
+    def start(a):
+        a.manager.left.marked = frozenset({"a.txt"})
+        a.manager.spawn(a.manager.encrypt_files(a.manager.left))
+
+    run_app(app, [start, Until(lambda a: a.modal is not None), _fill("pw"), KeyEvent("enter"),
+                  Until(lambda a: a.modal is not None and a.modal.title == "Error", timeout=10),
+                  lambda a: prompts.append(a.modal.prompt), KeyEvent("enter")])
+    assert asked == [("a.txt.gpg", "encrypt")] and prompts == ["Not encrypted here"]
+    assert not (place / "a.txt.gpg").exists()
+
+
+@needs_gpg
+def test_encryption_tells_what_it_wrote_and_delete_originals_is_an_erase(gnupg, place):
+    from navkit.hooks import HOOKS
+
+    told, erase = [], []
+    HOOKS.on("file.write", lambda call: told.append((call["path"].name, call["origin"])))
+    HOOKS.on("file.erase", lambda call: erase.append([p.name for p in call["sources"]]), phase="before")
+    HOOKS.on("file.erase", lambda call: call.veto("Keep the originals"), phase="before", priority=1)
+    app = navigator(place)
+    toasts = []
+
+    def start(a):
+        a.shell.toast = lambda text, title="", **kw: toasts.append((title, text))
+        a.manager.left.marked = frozenset({"a.txt"})
+        a.manager.spawn(a.manager.encrypt_files(a.manager.left))
+
+    def fill(a):
+        _fill("pw")(a)
+        a.modal.options.value |= 2  # *Delete originals*
+
+    run_app(app, [start, Until(lambda a: a.modal is not None), fill, KeyEvent("enter"),
+                  Until(lambda a: toasts, timeout=10)])
+    assert told == [("a.txt.gpg", "encrypt")]
+    assert erase == [["a.txt"]] and toasts == [("Erase", "Keep the originals")]
+    assert (place / "a.txt.gpg").exists() and (place / "a.txt").exists()

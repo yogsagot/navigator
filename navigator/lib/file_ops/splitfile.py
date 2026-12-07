@@ -31,6 +31,7 @@ import re
 import zlib
 from dataclasses import dataclass, field
 from pathlib import Path
+from collections.abc import Callable
 from typing import Any
 
 from navkit.i18n import tr
@@ -228,11 +229,14 @@ def _remove(drive: Any, locations: list[Location]) -> None:
 # -- split -------------------------------------------------------------------------------------
 
 
-def split(request: SplitRequest, job: Any, *, as_root: bool = False) -> Result:
+def split(request: SplitRequest, job: Any, *, as_root: bool = False,
+          ask_write: Callable[[list[Any], list[bool]], None] | None = None) -> Result:
     """Cut the file into ``base.001``, ``base.002`` ... and write
     ``base.crc``.  A Stop or a failure removes everything written.
     *as_root*: every step on the disk through the root helper -- *As root*,
-    after a refusal (a departure; ``navigator-elevation``)."""
+    after a refusal (a departure; ``navigator-elevation``).  *ask_write(parts,
+    exists)* -- the plugins' ``file.write`` -- is asked once, before a byte is
+    written, and raises to refuse."""
     source_drive = _drive(request.source, as_root)
     st = source_drive.stat(request.source)
     total = st.st_size
@@ -257,6 +261,10 @@ def split(request: SplitRequest, job: Any, *, as_root: bool = False) -> Result:
         # A ``.crc`` left from before would say the wrong thing of these parts.
         stale.append(crc_name)
     _ask_over([directory / name for name in existing + stale], job)
+    if ask_write is not None:
+        parts = [part_name(base, number) for number in range(1, count + 1)]
+        parts += [crc_name] if request.checksum else []
+        ask_write([directory / name for name in parts], [name in names for name in parts])
     job.total = total
     job.position = 0
     result = Result()
@@ -300,11 +308,12 @@ def split(request: SplitRequest, job: Any, *, as_root: bool = False) -> Result:
 # -- combine -----------------------------------------------------------------------------------
 
 
-def combine(request: CombineRequest, job: Any, *, as_root: bool = False) -> Result:
+def combine(request: CombineRequest, job: Any, *, as_root: bool = False,
+            ask_write: Callable[[list[Any], list[bool]], None] | None = None) -> Result:
     """Put ``base.001``, ``base.002`` ... back together, checking them
     against ``base.crc`` when it is there.  A Stop or a failure removes the
     file; a CRC that does not match keeps it and raises :class:`SplitError`.
-    *as_root* as :func:`split`'s."""
+    *as_root* and *ask_write* as :func:`split`'s."""
     base = base_of(request.part.name)
     if base is None:
         raise SplitError(tr("{name} is not a part of a split file").format(name=request.part.name))
@@ -344,9 +353,12 @@ def combine(request: CombineRequest, job: Any, *, as_root: bool = False) -> Resu
     if any(target == location for location, _ in parts) or target == here / crc_name:
         raise SplitError(tr("The parts cannot be combined over one of themselves"))
     drive = _drive(directory, as_root)
-    if drive.exists(target):
+    there = drive.exists(target)
+    if there:
         _ask_over([target], job)
-    elif not drive.exists(directory):
+    if ask_write is not None:
+        ask_write([target], [there])
+    if not there and not drive.exists(directory):
         drive.makedirs(directory)
     job.total = total
     job.position = 0

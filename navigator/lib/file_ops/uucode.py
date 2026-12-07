@@ -321,12 +321,16 @@ def target_names(source: Path, target: str, sections: int, here: Path) -> list[P
     return names
 
 
-def encode(request: EncodeRequest, job: Job, here: Path, *, now: float | None = None) -> list[Path]:
+def encode(request: EncodeRequest, job: Job, here: Path, *, now: float | None = None,
+           ask_write: Callable[[list[Any], list[bool]], None] | None = None) -> list[Path]:
     """``UuEncode``: the files written, all of them or none.
 
     ``OSError`` for a source that cannot be read or a target that cannot be
     written; ``ValueError`` (:data:`TOO_SMALL`) for a source under three
     bytes; :class:`~navigator.lib.system.job.Stopped` if a question was cancelled.
+    *ask_write(names, exists)* -- the plugins' ``file.write``
+    (``navigator.lib.plugins.hooks.asker``) -- is asked once, before a byte is
+    written, and raises to refuse.
     """
     source = request.source
     data = source.read_bytes()
@@ -348,6 +352,8 @@ def encode(request: EncodeRequest, job: Job, here: Path, *, now: float | None = 
                 asking = False
             elif answer != "yes":
                 raise Stopped
+    if ask_write is not None:
+        ask_write(list(names), [name.exists() for name in names])
     names[0].parent.mkdir(parents=True, exist_ok=True)
 
     entire_sum = sum_r(data) if entire else 0
@@ -491,6 +497,8 @@ class _Decoder:
         self.check_existing = check_existing
         self.display_errors = display_errors
         self.save_broken = save_broken
+        #: The plugins' ``file.write``, asked before the files are written (:meth:`finish`).
+        self.ask_write: Callable[[list[Any], list[bool]], None] | None = None
         self.result = DecodeResult()
         self.files: dict[str, _File] = {}
         self.current: _File | None = None
@@ -709,7 +717,13 @@ class _Decoder:
 
     def finish(self) -> None:
         """``FlushLeftSections``: every file put together, checked and written
-        -- a broken one only with *Save broken files*."""
+        -- a broken one only with *Save broken files*.  The plugins are asked
+        first (``ask_write``), of every file that would be written."""
+        if self.ask_write is not None:
+            # Which will be: a broken one is known only as it is put together,
+            # so every one not skipped is asked of -- more, never fewer.
+            targets = [self.out_dir / record.name for record in self.files.values() if not record.skip]
+            self.ask_write(targets, [target.exists() for target in targets])
         for record in self.files.values():
             if record.skip:
                 continue
@@ -766,13 +780,18 @@ def _ranges(numbers: list[int]) -> str:
 
 
 def decode(source: Path, out_dir: Path, job: Job, *, check_existing: bool = True,
-           display_errors: bool = True, save_broken: bool = False) -> DecodeResult:
+           display_errors: bool = True, save_broken: bool = False,
+           ask_write: Callable[[list[Any], list[bool]], None] | None = None) -> DecodeResult:
     """``UU_Decode``: every file *source* holds, decoded into *out_dir*.
 
     ``OSError`` for a source that cannot be read; ``Stopped`` if the job is.
+    *ask_write(names, exists)* -- the plugins' ``file.write`` -- is asked once,
+    when every file is put together and before any is written, and raises to
+    refuse.
     """
     out_dir.mkdir(parents=True, exist_ok=True)
     decoder = _Decoder(out_dir, job, check_existing, display_errors, save_broken)
+    decoder.ask_write = ask_write
     with open(source, encoding="latin-1", newline="") as text:
         for raw in text:
             job.wait_while_paused()

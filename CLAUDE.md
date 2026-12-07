@@ -223,9 +223,9 @@ Each was found by running something, not by reasoning; the owning skill has the 
   thread shares plain fields and a stop flag, never anything reactive. Single syscalls on a path just named stay
   (`navigator-file-ops` lists them).
 - **An operation that changes files goes through the `file.*` hooks** (`navigator/lib/plugins/hooks.py`): copy,
-  move, erase, mkdir, rename, link, attributes and the editor's and viewer's writes already do, Undo's runs with
-  `undo=True`. A new one asks `before` (a plugin may refuse) and tells `after`, or a guard plugin is bypassed
-  (`navigator-plugins`).
+  move, erase, mkdir, rename, link, attributes, the editor's and viewer's writes, UU, split/combine and encryption
+  already do, Undo's runs with `undo=True`. A new one asks `before` (a plugin may refuse) and tells `after` -- from a
+  worker thread through `hooks.asker(job, origin)` -- or a guard plugin is bypassed (`navigator-plugins`).
 - **Models are touched through their class** (`HistoryEntry.where(...)`), and the database is opened only in `main()`;
   tests get a fresh `:memory:` one each.
 - **After editing any `.nml`**, run `./venv/bin/python -m navml build navkit navml navigator` and check with `--check`.

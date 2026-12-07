@@ -109,7 +109,7 @@ index) sees every change.
 | `file.rename` *(veto)* | F6 on one file, Alt+A | `pairs`: `(directory, old, new)`; after: `undo` |
 | `file.link` *(veto)* | Shift+F5, a drop's *Link* | `sources`, `target`, `hard`, `panel`; after: `done` |
 | `file.attributes` *(veto)* | Alt+E | `sources`, `request` (what is to change); after: `done` |
-| `file.write` *(veto)* | the editor's F2, Save as and ^K W; the viewer's hex-edit store and Save as | `path`, `exists`, `origin` |
+| `file.write` *(veto)* | the editor's F2, Save as and ^K W; the viewer's hex-edit store and Save as; UU encode and decode; split and combine; encrypt and decrypt. Asked of every file before the first byte of any: one refusal stops the whole operation, nothing written | `path`, `exists`, `origin` (`editor`, `editor block`, `viewer`, `uu encode`, `uu decode`, `split`, `combine`, `encrypt`, `decrypt`) |
 | `file.saved` | a file Navigator wrote (the editor, a rename...) | `path` |
 | `job.finished` | a copy, move, erase or rename job ended | `title`, `subject`, `stopped`, `failed` |
 | `panel.directory_changed` | a panel came to a directory | `panel`, `location`, `previous`, `error` |
@@ -194,8 +194,7 @@ and name it in a `highlight.ini` layer.
 - Sorting by a plugin's panel column, or hiding it in *Columns Setup*.
 - Adding a plugin's protocol to Utilities > Link, the Saved links editor or Remote shell.
 - New fields on a directory entry.
-- Refusing what UU decode, split and combine, encryption, text conversion and checksum files write: they have no
-  `file.write` hook yet.
+- Refusing what text conversion and checksum files write: they have no `file.write` hook yet.
 - Undo for a plugin's own operations.
 - Help pages of a plugin in the contents page.
 

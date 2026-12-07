@@ -16,6 +16,8 @@ event loop**, whatever thread the work was on.  A keyword a phase does not use
 from __future__ import annotations
 
 import navml.hooks  # noqa: F401 -- window.opened, window.closed
+from collections.abc import Callable
+from dataclasses import dataclass
 from typing import Any
 
 from navkit.hooks import declare
@@ -86,13 +88,15 @@ declare(
 )
 declare(
     "file.write",
-    "Navigator is about to write a file the user is editing (``before``, may refuse) / wrote it (``after``): "
-    "the editor's save, Save as and ^K W, and the viewer's hex-edit save.  Not the operations above, which "
-    "have their own hooks.",
+    "Navigator is about to write a file (``before``, may refuse) / wrote it (``after``): the editor's save, "
+    "Save as and ^K W, the viewer's hex-edit store and Save as, UU encode and decode, split and combine, "
+    "encrypt and decrypt.  Asked once for each file, before the first byte of any of them: a refusal "
+    "stops the whole operation, nothing written.  Not the operations above, which have their own hooks.",
     veto=True,
-    path="the Path written",
-    exists="True when it is there already, so the write replaces it",
-    origin="what writes it: ``editor``, ``editor block`` (^K W) or ``viewer``",
+    path="the Path (or Location, on another drive) written",
+    exists="True when it is there already, so the write replaces it (None in an operation's ``after``)",
+    origin="what writes it: ``editor``, ``editor block`` (^K W), ``viewer``, ``uu encode``, ``uu decode``, "
+           "``split``, ``combine``, ``encrypt`` or ``decrypt``",
 )
 declare(
     "file.saved",
@@ -170,3 +174,70 @@ def told_written(path: Any, origin: str, exists: bool | None) -> None:
     from navkit.hooks import HOOKS
 
     HOOKS.fire("file.write", path=path, exists=exists, origin=origin)
+
+
+# -- asking from a worker thread -------------------------------------------------------------------
+
+
+class WriteRefused(ValueError):
+    """A plugin refused a ``file.write``: what a worker raises, before it has
+    written anything.  A ``ValueError``, which the operations already say in
+    an error box; its text is the refusal (:func:`refusal_text`)."""
+
+
+@dataclass(frozen=True)
+class WriteAsked:
+    """The question a worker puts (``Job.ask``) before it writes *paths*:
+    whether the plugins let it.  The loop answers with :func:`answer_write`."""
+
+    paths: tuple[Any, ...]
+    exists: tuple[bool, ...]
+    origin: str
+
+
+def asker(job: Any, origin: str) -> Callable[[list[Any], list[bool]], None] | None:
+    """What a worker calls -- ``ask(paths, exists)``, on its thread -- before
+    writing *paths*: it puts a :class:`WriteAsked` to the loop through *job* and
+    raises :class:`WriteRefused` when a plugin said no.  None when no plugin
+    listens to ``file.write`` (nothing to ask, and no round trip)."""
+    from navkit.hooks import HOOKS
+
+    if not HOOKS.has("file.write", "before"):
+        return None
+
+    def ask(paths: list[Any], exists: list[bool]) -> None:
+        if not paths:
+            return
+        answer = job.ask(WriteAsked(tuple(paths), tuple(exists), origin))
+        if answer:
+            raise WriteRefused(answer)
+
+    return ask
+
+
+async def answer_write(question: WriteAsked) -> str:
+    """The loop's answer to a :class:`WriteAsked`: ``file.write`` asked for each
+    path in turn; ``""`` when all may be written, else the first refusal's text."""
+    return await ask_writes(list(zip(question.paths, question.exists)), question.origin)
+
+
+async def ask_writes(targets: list[tuple[Any, bool]], origin: str) -> str:
+    """``file.write`` asked for each ``(path, exists)`` of *targets* (on the
+    loop); ``""`` when all may be written, else the first refusal's text."""
+    from navkit.hooks import HOOKS
+
+    if not HOOKS.has("file.write", "before"):
+        return ""
+    for path, exists in targets:
+        call = await HOOKS.before("file.write", path=path, exists=exists, origin=origin)
+        if call.vetoed:
+            return refusal_text(call)
+    return ""
+
+
+def told_writes(paths: list[Any], origin: str) -> None:
+    """``file.write``, after, for each of *paths* an operation wrote."""
+    from navkit.hooks import HOOKS
+
+    for path in paths:
+        HOOKS.fire("file.write", path=path, exists=None, origin=origin)

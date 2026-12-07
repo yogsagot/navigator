@@ -11,6 +11,7 @@ import os
 from pathlib import Path
 from typing import TYPE_CHECKING, Any, Awaitable, Callable
 
+from navkit.hooks import HOOKS
 from navkit.i18n import tr, tr_n
 
 from navml.widgets.dialog.dialog import Dialog
@@ -19,6 +20,7 @@ from navigator.widgets.manager.panel import Panel
 from navigator.widgets.tree.directory_tree.directory_tree import reread_trees
 from navigator.lib.drives import Location, drive_of
 from navigator.lib.drives.location import shown
+from navigator.lib.plugins.hooks import WriteAsked, answer_write, ask_writes, asker, told_writes
 from navigator.settings import SETTINGS
 
 if TYPE_CHECKING:
@@ -70,11 +72,12 @@ class Encoding(_Base):
                 return uucode.encode(request_for(local, str(staging) + "/"), job, staging), dest
             return uucode.encode(request_for(local, str(staging / dest.name)), job, staging), dest.parent
 
-        rooted = self._staged(place, as_root, uucode.ask_over_encoded, as_root=True)
+        rooted = self._staged(place, as_root, uucode.ask_over_encoded, as_root=True, origin="uu encode")
         if place.is_local and "://" not in target and "#/" not in target:
             request = request_for(source, target)
-            await self._run_uucode(panel, lambda job: uucode.encode(request, job, source.parent),
-                                   notice, beep_after=20, as_root=rooted)
+            await self._run_uucode(panel, lambda job: uucode.encode(request, job, source.parent,
+                                                                    ask_write=asker(job, "uu encode")),
+                                   notice, beep_after=20, as_root=rooted, origin="uu encode")
             return
 
         def elsewhere(job: Any, local: Path, staging: Path) -> Any:
@@ -82,11 +85,13 @@ class Encoding(_Base):
 
             dest = target_location(target, place.parent)
             if dest.is_local:
-                return uucode.encode(request_for(local, str(dest.local)), job, dest.local.parent)
+                return uucode.encode(request_for(local, str(dest.local)), job, dest.local.parent,
+                                     ask_write=asker(job, "uu encode"))
             return uucode.encode(request_for(local, str(staging / dest.name)), job, staging), dest.parent
 
-        await self._run_uucode(panel, self._staged(place, elsewhere, uucode.ask_over_encoded),
-                               notice, beep_after=20, as_root=rooted if place.is_local else None)
+        await self._run_uucode(panel, self._staged(place, elsewhere, uucode.ask_over_encoded, origin="uu encode"),
+                               notice, beep_after=20, as_root=rooted if place.is_local else None,
+                               origin="uu encode")
 
     async def uu_decode(self, panel: Panel) -> None:
         """Ctrl+F8: ``UuDecode`` -- *UU Decode* asks into which directory,
@@ -108,7 +113,8 @@ class Encoding(_Base):
 
         def decode(local: Path, out: Path, job: Any) -> Any:
             return uucode.decode(local, out, job, check_existing=section.check_existing,
-                                 display_errors=section.display_errors, save_broken=section.save_broken)
+                                 display_errors=section.display_errors, save_broken=section.save_broken,
+                                 ask_write=asker(job, "uu decode"))
 
         notice = tr("Decoding {name}").format(name=place.name)
 
@@ -125,13 +131,13 @@ class Encoding(_Base):
                                    display_errors=section.display_errors, save_broken=section.save_broken)
             return result, out
 
-        rooted = self._staged(place, as_root, ask, as_root=True)
+        rooted = self._staged(place, as_root, ask, as_root=True, origin="uu decode")
         if place.is_local and "://" not in text and "#/" not in text:
             source = place.local
             expanded = os.path.expanduser(text)
             out = source.parent / expanded if expanded else source.parent
             await self._run_uucode(panel, lambda job: decode(source, out, job), notice, beep_after=5,
-                                   as_root=rooted)
+                                   as_root=rooted, origin="uu decode")
             return
 
         def elsewhere(job: Any, local: Path, staging: Path) -> Any:
@@ -146,8 +152,8 @@ class Encoding(_Base):
                                    display_errors=section.display_errors, save_broken=section.save_broken)
             return result, out
 
-        await self._run_uucode(panel, self._staged(place, elsewhere, ask), notice, beep_after=5,
-                               as_root=rooted if place.is_local else None)
+        await self._run_uucode(panel, self._staged(place, elsewhere, ask, origin="uu decode"), notice,
+                               beep_after=5, as_root=rooted if place.is_local else None, origin="uu decode")
 
     @staticmethod
     def _uu_place(panel: Panel) -> Location | None:
@@ -159,7 +165,7 @@ class Encoding(_Base):
     @staticmethod
     def _staged(place: Location, work: Callable[[Any, Path, Path], Any],
                 ask: Callable[[list[Location], Any], set[Location]] | None = None, *,
-                as_root: bool = False) -> Callable[[Any], Any]:
+                as_root: bool = False, origin: str = "") -> Callable[[Any], Any]:
         """UU on another drive -- or into one: *place* fetched, *work* run on
         the copy with a staging directory for what it makes; when it answers
         ``(result, directory)`` the staged files go up into that directory on
@@ -168,7 +174,10 @@ class Encoding(_Base):
 
         *as_root* (a departure; :mod:`navigator.lib.system.elevate`): a local
         *place* is fetched, and the staged files put on the disk, through the
-        root helper, which is let go of after."""
+        root helper, which is let go of after.
+
+        With *origin*, the plugins' ``file.write`` is asked of the files where
+        they go -- not of the staging, which is nobody's -- before they go up."""
         def run(job: Any) -> Any:
             drive = None
             if as_root:
@@ -199,6 +208,10 @@ class Encoding(_Base):
                 if isinstance(answer, tuple) and len(answer) == 2 and isinstance(answer[1], Location):
                     result, directory = answer
                     files = sorted(path for path in staging.iterdir() if path.is_file())
+                    ask_write = asker(job, origin) if origin else None
+                    if ask_write is not None:
+                        targets = [directory / path.name for path in files]
+                        ask_write(targets, [_there(target) for target in targets])
                     usefile.put_files(files, directory, job,
                                       None if ask is None else lambda existing: ask(existing, job),
                                       drive=drive if directory.is_local else None)
@@ -243,7 +256,8 @@ class Encoding(_Base):
             save_or_say(name, app)
 
     async def _run_uucode(self, panel: Panel, work_on: Callable[[Any], Any], notice: str,
-                          beep_after: float, as_root: Callable[[Any], Any] | None = None) -> None:
+                          beep_after: float, as_root: Callable[[Any], Any] | None = None,
+                          origin: str = "") -> None:
         """*work_on(job)* on a thread under a box saying *notice*, its
         questions answered, its failure said, and the panels read again.
         *Beep after copy* rings for one that took longer than *beep_after*
@@ -252,7 +266,10 @@ class Encoding(_Base):
         is run instead (a departure; :mod:`navigator.lib.system.elevate`).
         What was written -- a result that is a list of files (UU encode's)
         or has ``written`` (UU decode's, Split/combine's) -- puts the cursor
-        of a panel showing the first one on it, as F5's on what it made."""
+        of a panel showing the first one on it, as F5's on what it made.
+        *origin* names the operation to the plugins' ``file.write``: what was
+        written is told them after; a refusal before (``WriteRefused``, a
+        ``ValueError``) is said as a failure is."""
         from navigator.lib.file_ops import uucode
         from navigator.lib.system.job import Stopped
         from navigator.widgets.editor.loading import FileJob, progress_box, refresh_box
@@ -271,6 +288,8 @@ class Encoding(_Base):
             written = result if isinstance(result, list) else getattr(result, "written", None)
             if written:
                 first = Location.of(written[0])
+                if origin:
+                    told_writes(list(written), origin)
         except Stopped:
             pass
         except ValueError as error:
@@ -281,7 +300,7 @@ class Encoding(_Base):
             where = f"{error.filename}: " if error.filename else ""
             problem = f"{where}{error.strerror or error}"
             if as_root is not None and await self._may_as_root(error, problem):
-                await self._run_uucode(panel, as_root, notice, beep_after)
+                await self._run_uucode(panel, as_root, notice, beep_after, origin=origin)
                 return
             if as_root is not None and self._as_root_declined:
                 problem = None
@@ -302,6 +321,8 @@ class Encoding(_Base):
         from navigator.widgets.file_ops.exists_query import ExistsQuery
 
         app = self.application
+        if isinstance(question, WriteAsked):
+            return await answer_write(question)
         if isinstance(question, uucode.FileExists):
             return await ExistsQuery(path=question.path).execute(app)
         if isinstance(question, uucode.DecodeError):
@@ -333,10 +354,12 @@ class Encoding(_Base):
                 return
             combine = splitfile.CombineRequest(place, answer["target"], cwd)
             # A refusal on the disk offers *As root*, as UU's does.
-            await self._run_uucode(panel, lambda job: splitfile.combine(combine, job),
-                                   tr("Combining {name}").format(name=place.name), beep_after=20,
-                                   as_root=(lambda job: splitfile.combine(combine, job, as_root=True))
-                                   if place.is_local else None)
+            await self._run_uucode(
+                panel, lambda job: splitfile.combine(combine, job, ask_write=asker(job, "combine")),
+                tr("Combining {name}").format(name=place.name), beep_after=20,
+                as_root=(lambda job: splitfile.combine(combine, job, as_root=True,
+                                                       ask_write=asker(job, "combine")))
+                if place.is_local else None, origin="combine")
             reread_trees(app)  # DN's ``cmRereadTree`` (``FBB.PAS:553``)
             return
         from navigator.widgets.file_ops.split_dialog import SplitDialog
@@ -348,10 +371,11 @@ class Encoding(_Base):
         self._keep_section("split", answer["split"], self.application)
         split = splitfile.SplitRequest(place, answer["target"], cwd, answer["size"],
                                        checksum=SETTINGS.split.checksum)
-        await self._run_uucode(panel, lambda job: splitfile.split(split, job),
-                               tr("Splitting {name}").format(name=place.name), beep_after=20,
-                               as_root=(lambda job: splitfile.split(split, job, as_root=True))
-                               if place.is_local else None)
+        await self._run_uucode(
+            panel, lambda job: splitfile.split(split, job, ask_write=asker(job, "split")),
+            tr("Splitting {name}").format(name=place.name), beep_after=20,
+            as_root=(lambda job: splitfile.split(split, job, as_root=True, ask_write=asker(job, "split")))
+            if place.is_local else None, origin="split")
         reread_trees(app)
 
     # -- Checksums (navigator.lib.file_ops.checksum): not DN's, a departure -------------------------
@@ -578,6 +602,8 @@ class Encoding(_Base):
             plans, there = await self._run_checksums(gather, job, title)
             if there and not await self._ask_over_targets(there):
                 return
+            if not await self._plugins_write(plans, "encrypt"):
+                return
             done = await self._run_checksums(lambda: encrypt.encrypt(plans, options, job), job, title)
 
             async def as_root(refused: list[Any]) -> None:
@@ -588,16 +614,37 @@ class Encoding(_Base):
 
             await self._again_as_root(job, tr("Encrypt them as root?"), as_root)
             if answer["delete_originals"] and done:
-                await self._run_checksums(lambda: encrypt.remove_originals(done, job), job, title)
+                # An erase like any other: a plugin may refuse it, and is told.
+                asked = await HOOKS.before("file.erase", sources=[plan.source for plan in done], trash=False)
+                if asked.vetoed:
+                    self._refused(asked, tr("Erase"))
+                else:
+                    removed = await self._run_checksums(lambda: encrypt.remove_originals(done, job), job, title)
+                    HOOKS.fire("file.erase", sources=[plan.source for plan in done], trash=False,
+                               done=[plan.source for plan in removed], undo=False)
         except Stopped:
             return
         finally:
+            told_writes(list(job.written), "encrypt")
             self._reload_landing(job.written[0] if job.written else None)
         self._untag_done(panel, entries, sources, job.errors)
         if job.errors:
             await self._say_checksum_errors(
                 self._encryption_reasons(job.errors),
                 tr_n("{n} file could not be encrypted:", "{n} files could not be encrypted:", len(job.errors)))
+
+    async def _plugins_write(self, plans: list[Any], origin: str) -> bool:
+        """Whether the plugins let every one of *plans*' targets be written
+        (``file.write``, asked of each before any is); a refusal is said, and
+        nothing is done."""
+        if not HOOKS.has("file.write", "before"):
+            return True
+        exists = await asyncio.to_thread(lambda: [_there(plan.target) for plan in plans])
+        refusal = await ask_writes([(plan.target, there) for plan, there in zip(plans, exists)], origin)
+        if refusal:
+            await Dialog(title=tr("Error"), prompt=refusal, buttons="ok").execute(self.application)
+            return False
+        return True
 
     def _reload_landing(self, landed: Location | None) -> None:
         """Every panel read again, one showing *landed*'s directory with its
@@ -640,6 +687,8 @@ class Encoding(_Base):
                              buttons="ok").execute(app)
                 return
             if there and not await self._ask_over_targets(there):
+                return
+            if not await self._plugins_write(plans, "decrypt"):
                 return
             await self._run_checksums(lambda: encrypt.decrypt(plans, options, job), job, title)
             pending = list(job.needs_passphrase)
@@ -685,6 +734,7 @@ class Encoding(_Base):
                 from navigator.lib.system.elevate import ELEVATION
 
                 await asyncio.to_thread(ELEVATION.release)
+            told_writes(list(job.written), "decrypt")
             self._reload_landing(job.written[0] if job.written else None)
         self._untag_done(panel, entries, sources, job.errors)
         if job.errors:
@@ -850,3 +900,12 @@ class Encoding(_Base):
             encrypt.NO_SECRET_KEY: tr("no secret key for it"),
         }
         return [(name, reasons.get(reason, reason)) for name, reason in errors]
+
+
+def _there(location: Location) -> bool:
+    """Whether *location* is there already, for the plugins' ``file.write``;
+    False when it cannot be told.  On a thread."""
+    try:
+        return drive_of(location).lexists(location)
+    except OSError:
+        return False

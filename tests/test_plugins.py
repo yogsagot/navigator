@@ -918,3 +918,141 @@ def test_installed_entry_points_are_kept_until_the_packages_change(tmp_path, mon
     monkeypatch.setattr(plugins, "_stamp", lambda: [["elsewhere", 1]])
     plugins.installed(cache)
     assert asked == [plugins.GROUP, plugins.GROUP]
+
+
+# -- file.write from the workers: UU, split and combine -------------------------------------------
+
+
+def _answer(monkeypatch, dialog_module: str, cls: str, answer: dict) -> None:
+    import importlib
+
+    module = importlib.import_module(dialog_module)
+
+    async def execute(self, app=None):
+        return answer
+
+    monkeypatch.setattr(getattr(module, cls), "execute", execute)
+
+
+def _on(name):
+    def act(a):
+        panel = a.manager.left
+        panel.cursor = [entry.name for entry in panel.items].index(name)
+    return act
+
+
+def _error_box(seen):
+    return [Until(lambda a: a.modal is not None and a.modal.title == "Error", timeout=10),
+            lambda a: seen.append(a.modal.prompt), KeyEvent("enter")]
+
+
+def test_split_asks_of_every_part_before_writing_and_a_refusal_writes_none(tmp_path, monkeypatch):
+    (tmp_path / "big.bin").write_bytes(b"x" * 2500)
+    _answer(monkeypatch, "navigator.widgets.file_ops.split_dialog.split_dialog", "SplitDialog",
+            {"target": "", "size": 1000, "split": {}})
+    asked, prompts = [], []
+
+    def guard(call):
+        asked.append((call["path"].name, call["exists"], call["origin"]))
+        if call["path"].name.endswith(".003"):
+            call.veto("No third part")  # the first refusal: the rest are not asked
+
+    HOOKS.on("file.write", guard, phase="before")
+    app = navigator(tmp_path)
+    run_app(app, [Until(lambda a: a.manager.left.items), _on("big.bin"),
+                  lambda a: a.manager.spawn(a.manager.split_combine(a.manager.left)), *_error_box(prompts)])
+    assert [name for name, _, _ in asked] == ["big.bin.001", "big.bin.002", "big.bin.003"]
+    assert all(origin == "split" and not exists for _, exists, origin in asked)
+    assert prompts == ["No third part"]
+    assert sorted(p.name for p in tmp_path.iterdir()) == ["big.bin"]  # nothing written
+
+
+def test_split_and_combine_tell_what_they_wrote(tmp_path, monkeypatch):
+    (tmp_path / "big.bin").write_bytes(b"x" * 2500)
+    _answer(monkeypatch, "navigator.widgets.file_ops.split_dialog.split_dialog", "SplitDialog",
+            {"target": "", "size": 1000, "split": {}})
+    told = []
+    HOOKS.on("file.write", lambda call: None, phase="before")  # someone listens: the workers ask
+    HOOKS.on("file.write", lambda call: told.append((call["path"].name, call["origin"])))
+    app = navigator(tmp_path)
+    run_app(app, [Until(lambda a: a.manager.left.items), _on("big.bin"),
+                  lambda a: a.manager.spawn(a.manager.split_combine(a.manager.left)),
+                  Until(lambda a: len(told) >= 4)])
+    assert told == [("big.bin.001", "split"), ("big.bin.002", "split"), ("big.bin.003", "split"),
+                    ("big.bin.crc", "split")]
+    # And back together, into another directory.
+    (tmp_path / "out").mkdir()
+    _answer(monkeypatch, "navigator.widgets.file_ops.combine_dialog.combine_dialog", "CombineDialog",
+            {"target": str(tmp_path / "out") + "/"})
+    told.clear()
+    app = navigator(tmp_path)
+    run_app(app, [Until(lambda a: "big.bin.001" in [e.name for e in a.manager.left.items]), _on("big.bin.001"),
+                  lambda a: a.manager.spawn(a.manager.split_combine(a.manager.left)), Until(lambda a: told)])
+    assert told == [("big.bin", "combine")]
+    assert (tmp_path / "out" / "big.bin").read_bytes() == b"x" * 2500
+
+
+def test_uu_encode_and_decode_ask_and_tell(tmp_path, monkeypatch):
+    (tmp_path / "data.bin").write_bytes(bytes(range(256)) * 4)
+    (tmp_path / "out").mkdir()
+    _answer(monkeypatch, "navigator.widgets.file_ops.uu_encode_dialog.uu_encode_dialog", "UUEncodeDialog",
+            {"target": "", "uucode": {}})
+    seen = []
+    refuse = {"origin": "uu decode"}
+
+    def guard(call):
+        seen.append(("before", call["path"].name, call["origin"]))
+        if call["origin"] == refuse["origin"]:
+            call.veto("Decoding is off")
+
+    HOOKS.on("file.write", guard, phase="before")
+    HOOKS.on("file.write", lambda call: seen.append(("after", call["path"].name, call["origin"])))
+    app = navigator(tmp_path)
+    run_app(app, [Until(lambda a: a.manager.left.items), _on("data.bin"),
+                  lambda a: a.manager.spawn(a.manager.uu_encode(a.manager.left)),
+                  Until(lambda a: any(each[0] == "after" for each in seen))])
+    encoded = [name for kind, name, origin in seen if kind == "after"]
+    assert encoded and all(origin == "uu encode" for _, _, origin in seen)
+    assert [name for kind, name, _ in seen if kind == "before"] == encoded
+    # Decoding it again is refused: nothing written in out/.
+    _answer(monkeypatch, "navigator.widgets.file_ops.uu_decode_dialog.uu_decode_dialog", "UUDecodeDialog",
+            {"target": str(tmp_path / "out"), "uucode": {}})
+    seen.clear()
+    prompts = []
+    app = navigator(tmp_path)
+    run_app(app, [Until(lambda a: encoded[0] in [e.name for e in a.manager.left.items]), _on(encoded[0]),
+                  lambda a: a.manager.spawn(a.manager.uu_decode(a.manager.left)), *_error_box(prompts)])
+    assert seen == [("before", "data.bin", "uu decode")] and prompts == ["Decoding is off"]
+    assert list((tmp_path / "out").iterdir()) == []
+
+
+def test_with_no_plugin_listening_the_workers_ask_nothing():
+    from navigator.lib.plugins.hooks import asker
+
+    class NoQuestions:
+        def ask(self, question):
+            raise AssertionError("asked")
+
+    assert asker(NoQuestions(), "split") is None
+
+
+def test_a_worker_refused_writes_nothing(tmp_path):
+    from navigator.lib.file_ops import uucode
+    from navigator.lib.plugins.hooks import WriteRefused
+
+    source = tmp_path / "data.bin"
+    source.write_bytes(b"abcdef" * 100)
+
+    class Job:
+        stopped = False
+
+        def wait_while_paused(self):
+            pass
+
+    def refuse(paths, exists):
+        raise WriteRefused("no")
+
+    with pytest.raises(WriteRefused):
+        uucode.encode(uucode.EncodeRequest(source, str(tmp_path / "out") + "/"), Job(), tmp_path,
+                      ask_write=refuse)
+    assert not (tmp_path / "out").exists()
