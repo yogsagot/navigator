@@ -9,7 +9,14 @@ Not DN's: DOS Navigator had none. **Steps 1-5 of the plugin work are here**: the
 registries (commands, keys, settings sections, key tables, desktop-state kinds, stylesheets, help roots, menu items), the
 domain ones (connection schemes, archive readers, F3 viewers and Markup formats, layered `.ini` data, panel columns and
 decorations) and the popups (every context menu, the bookmarks box, F2's user menu) with Settings pages. What is still
-closed is listed below; step 6 is documentation (README sketch, Help page) and an example plugin.
+closed is listed below.
+
+**The authors' guide is `PLUGINS.md`** at the top of the repository (linked from the README's *Plugins*, by absolute
+URL since PyPI shows the README): keep it in step with any `Host` method or hook added here. **The example is
+`examples/plugins/protect`**, loaded through the real loader by `tests/test_example_plugin.py`; it uses vetoes, an
+after hook, a section, a command with a menu item and a key, a context-menu entry carrying a field, and a column.
+There is **no F1 Help page** for plugins: `tests/test_help_docs.py` holds every language to English's tree, so a page
+means 65 translations -- a decision for the help translation batch, not one to slip in.
 
 ## The contract with a plugin author
 

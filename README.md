@@ -228,6 +228,16 @@ Hebrew, Arabic, Japanese, Chinese, German, French, Spanish, Portuguese, Italian,
 `F1` opens a help window on whatever you are doing. Its pages are Markdown files you can also read here:
 [docs/en](https://github.com/yogsagot/navigator/blob/master/docs/en/README.md).
 
+## Plugins
+
+Navigator loads plugins: Python packages installed with a `navigator.plugins` entry point, or modules in
+`~/.config/navigator/plugins/`. A plugin can add commands, menu items, keys, windows, settings and Settings pages, watch
+or refuse copies, moves and erases, and teach Navigator new connections, archive formats, viewers and panel columns. One
+that fails is logged and left out; `nav --no-plugins` starts without any.
+[PLUGINS.md](https://github.com/yogsagot/navigator/blob/master/PLUGINS.md) is the guide, and
+[examples/plugins/protect](https://github.com/yogsagot/navigator/blob/master/examples/plugins/protect/__init__.py) a
+working example.
+
 ## How it's built
 
 Navigator is pure Python in three layers, each depending only on the one below:
