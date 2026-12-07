@@ -277,6 +277,9 @@ LANGUAGES = [
     Language("ku", "Kurdî", False, "Naverok", "Sazkirin", "Ziman", "Alîkarî", "Berê", "Paşê",
              "Ev rûpel hê nehatiye wergerandin; bi îngilîzî tê nîşandan.",
              "Font", "Fonta pergalê ya bi firehiya sabît", "VGA 8x16"),
+    Language("ne", "नेपाली", False, "सामग्री", "स्थापना", "भाषा", "मद्दत", "अघिल्लो", "अर्को",
+             "यो पृष्ठ अझै अनुवाद गरिएको छैन; यो अङ्ग्रेजीमा देखाइएको छ।",
+             "फन्ट", "प्रणालीको मोनोस्पेस फन्ट", "VGA 8x16"),
 ]
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
