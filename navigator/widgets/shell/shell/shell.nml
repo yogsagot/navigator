@@ -19,7 +19,7 @@ from navigator.widgets.shell.commands import DriveInfoSetup, EditHistory, EditQu
 from navigator.widgets.shell.commands import ExecuteCommandLine, ExecuteOsCommand, ExtFileEdit, ExternalEditors
 from navigator.widgets.shell.commands import ExternalViewers, FileManagerDefaults, FileManagerSetup, FuzzyHistory
 from navigator.widgets.shell.commands import HangUp, HighlightGroups, HistoryList, InsertName, InsertPath
-from navigator.widgets.shell.commands import InterfaceSetup, KeyBindingsSetup, LoadColors, LoadDesktop
+from navigator.widgets.shell.commands import InterfaceSetup, KeyBindingsSetup, LoadColors, LoadDesktop, PluginManager
 from navigator.widgets.shell.commands import OpenCommandPalette, OpenEdit, OpenProject, OpenView, ProjectList, PodmanShell, SaversSetup
 from navigator.widgets.shell.commands import ScreenRest, Settings, SetupConfirmation, SetupLink, StartupSetup
 from navigator.widgets.shell.commands import StoreColors, SystemInfo, SystemSetup, Terminal, ToggleMarkBySpace
@@ -112,6 +112,7 @@ Shell(DockLayout):
         CloseRootAccess: root.spawn(root.close_root_access())
         ToggleRootAccess: root.spawn(root.close_root_access() if root.root_mark.open else root.open_root_access())
         KeyBindingsSetup: root.spawn(root.key_bindings())
+        PluginManager: root.spawn(root.plugin_manager())
         SetupConfirmation: root.spawn(root.settings('confirmations'))
         EditorDefaults: root.spawn(root.settings('editor_viewer'))
         FileManagerSetup: root.spawn(root.settings('file_manager'))

@@ -1,0 +1,259 @@
+"""Options > Plugins: what it lists (this run beside the next start), what its
+buttons write, the catalogue, *Restart now*, and plugins on F1's contents page."""
+
+from __future__ import annotations
+
+import json
+import os
+from pathlib import Path
+
+import pytest
+
+from navigator.__main__ import Navigator
+from navigator.lib.plugins import Plugins, index, overview, store
+from navigator.settings import SETTINGS
+from tests.conftest import FakeTerminal, Until, run_app
+from tests.plugin_kit import write_plugin
+from tests.test_plugin_store import plugin_wheel
+
+
+@pytest.fixture(autouse=True)
+def xdg(tmp_path, monkeypatch):
+    for name in ("DATA", "CONFIG", "CACHE", "STATE"):
+        monkeypatch.setenv(f"XDG_{name}_HOME", str(tmp_path / name.lower()))
+    monkeypatch.setattr(store, "environment", lambda: {})
+    monkeypatch.setattr(index, "shipped_key", lambda: None)
+    monkeypatch.setattr(SETTINGS, "path", tmp_path / "config" / "navigator" / "navigator.ini")
+    import navigator.lib.plugins as plugins_module
+
+    monkeypatch.setattr(plugins_module, "directory", lambda: tmp_path / "plugins")
+    monkeypatch.setattr(plugins_module, "installed", lambda cache=None: [])
+    (tmp_path / "plugins").mkdir()
+
+
+def loaded(tmp_path: Path) -> Plugins:
+    found = Plugins.discover(folder=tmp_path / "plugins", entry_points=[], store=store.active())
+    found.register()
+    return found
+
+
+def gather(running: Plugins) -> dict[str, overview.Row]:
+    rows = overview.gather(running, SETTINGS.path, entry_points=[])
+    return {row.id: row for row in rows}
+
+
+# -- what it lists -------------------------------------------------------------------------------------
+
+
+def test_rows_show_this_run_beside_what_the_next_start_does(tmp_path):
+    write_plugin(tmp_path / "plugins", "alpha")
+    write_plugin(tmp_path / "plugins", "beta")
+    store.install_wheels(plugin_wheel(tmp_path / "w1", "gamma", "1.0"), have={})
+    store.install_wheels(plugin_wheel(tmp_path / "w2", "delta", "1.0"), have={})
+    running = loaded(tmp_path)
+    rows = gather(running)
+    assert {row.id: (row.now, row.next, row.kind) for row in rows.values()} == {
+        "alpha": ("running", "on", "folder"), "beta": ("running", "on", "folder"),
+        "gamma": ("running", "on", "store"), "delta": ("running", "on", "store")}
+    assert not any(row.pending for row in rows.values())
+    store.set_enabled("alpha", False, SETTINGS.path)
+    store.mark_removal("gamma")
+    store.install_wheels(plugin_wheel(tmp_path / "w3", "delta", "1.1"), have={})
+    store.install_wheels(plugin_wheel(tmp_path / "w4", "epsilon", "1.0"), have={})
+    rows = gather(running)
+    assert rows["alpha"].pending == "off" and rows["alpha"].removable is False
+    assert rows["gamma"].pending == "removed" and rows["gamma"].next == "removed"
+    assert rows["delta"].pending == "version" and (rows["delta"].version, rows["delta"].running_version) == ("1.1",
+                                                                                                         "1.0")
+    assert rows["epsilon"].now == "absent" and rows["epsilon"].pending == "on" and rows["epsilon"].removable
+    assert rows["beta"].pending == ""
+
+
+def test_the_state_column_says_the_change_waiting_else_the_state_now():
+    from navigator.widgets.setup.plugins_dialog import state_text
+
+    def row(now, next_, version="1", running_version=""):
+        return overview.Row("x", "X", version, now, next_, "store", running_version=running_version)
+
+    assert state_text(row("running", "on")) == "Running"
+    assert state_text(row("running", "off")) == "Off after a restart"
+    assert state_text(row("off", "off")) == "Off"
+    assert state_text(row("absent", "on")) == "On after a restart"
+    assert state_text(row("running", "removed")) == "Removed after a restart"
+    assert state_text(row("running", "on", "2", "1")) == "2 after a restart"
+    assert state_text(row("failed", "failed")) == "Failed"
+    assert state_text(row("incompatible", "incompatible")) == "Not for this Navigator"
+
+
+# -- the box in a running Navigator --------------------------------------------------------------------
+
+
+def navigator(path: Path, running: Plugins) -> Navigator:
+    app = Navigator(path, path, terminal=FakeTerminal(100, 30))
+    app.plugins = running
+    return app
+
+
+def box(a):
+    from navigator.widgets.setup.plugins_dialog import PluginsDialog
+
+    return a.modal if isinstance(a.modal, PluginsDialog) else None
+
+
+def test_the_box_lists_the_plugins_and_disable_writes_the_settings_file(tmp_path):
+    from navigator.widgets.shell.commands import PluginManager
+
+    write_plugin(tmp_path / "plugins", "alpha")
+    app = navigator(tmp_path, loaded(tmp_path))
+    seen = {}
+
+    def look(a):
+        dialog = box(a)
+        seen["rows"] = list(dialog.plugins.items)
+        seen["toggle"] = dialog.toggle.text
+        seen["restart"] = dialog.restart.disabled
+        a.spawn(dialog.toggle_plugin())
+
+    def after(a):
+        dialog = box(a)
+        seen["after"] = list(dialog.plugins.items)
+        seen["toggle_after"] = dialog.toggle.text
+        seen["waiting"] = dialog.waiting.text
+        seen["restart_after"] = dialog.restart.disabled
+
+    run_app(app, [lambda a: a.spawn(a.run_command(PluginManager)), Until(lambda a: box(a) is not None), look,
+                  Until(lambda a: "after a restart" in box(a).plugins.items[0]), after])
+    assert "alpha" in seen["rows"][0] and "Running" in seen["rows"][0]
+    assert seen["toggle"] == "~D~isable" and seen["restart"] is True
+    assert "Off after a restart" in seen["after"][0] and seen["toggle_after"] == "~E~nable"
+    assert seen["waiting"] == "Changes take effect when Navigator restarts." and seen["restart_after"] is False
+    assert "disabled = alpha" in SETTINGS.path.read_text()
+    assert SETTINGS.extras["plugins"]["disabled"] == "alpha"
+
+
+def test_remove_asks_twice_and_marks_the_plugin_for_the_next_start(tmp_path):
+    from navkit.events import KeyEvent
+
+    from navigator.widgets.shell.commands import PluginManager
+
+    store.install_wheels(plugin_wheel(tmp_path / "w", "gamma"), have={})
+    app = navigator(tmp_path, loaded(tmp_path))
+    prompts = []
+
+    def remove(a):
+        a.spawn(box(a).remove_plugin())
+
+    def question(a):
+        return a.modal is not None and box(a) is None
+
+    def answer(key):
+        def act(a):
+            prompts.append(str(a.modal.prompt))
+            a.post_event(KeyEvent("enter"))
+        return act
+
+    run_app(app, [lambda a: a.spawn(a.run_command(PluginManager)), Until(lambda a: box(a) is not None), remove,
+                  Until(question), answer("y"), Until(lambda a: question(a) and "Also" in str(a.modal.prompt)),
+                  answer("y"), Until(lambda a: box(a) is not None and "Removed" in box(a).plugins.items[0])])
+    assert prompts == ["Remove gamma?", "Also remove its settings, tables and files?"]
+    record = store.find("gamma")
+    assert record.removing and record.purge
+
+
+def test_restart_now_closes_the_box_and_asks_navigator_to_restart(tmp_path, monkeypatch):
+    from navigator.widgets.shell.commands import PluginManager
+
+    write_plugin(tmp_path / "plugins", "alpha")
+    app = navigator(tmp_path, loaded(tmp_path))
+    asked = []
+
+    async def restart():
+        asked.append(True)
+
+    def press(a):
+        a.restart = restart
+        box(a).close(("restart",))
+
+    run_app(app, [lambda a: a.spawn(a.run_command(PluginManager)), Until(lambda a: box(a) is not None), press,
+                  Until(lambda a: asked)])
+    assert asked == [True]
+
+
+def test_restart_quits_keeps_the_desktop_in_its_own_slot_and_execs(tmp_path, monkeypatch):
+    import navigator.__main__ as main_module
+    from navigator.lib.config import desktop_state
+
+    app = navigator(tmp_path, Plugins())
+    run_app(app, [lambda a: a.spawn(a.restart()), Until(lambda a: not a.is_running)])
+    assert app.restart_requested is True
+    assert desktop_state.load(main_module.RESTART_DESKTOP) is not None
+    called = []
+    monkeypatch.setattr(os, "execve", lambda path, argv, env: called.append((path, argv, env.get("NAVIGATOR_RESTARTED"))))
+    main_module.restart_process()
+    assert called and called[0][2] == "1"
+    # The next one takes it back, once.
+    monkeypatch.setenv(main_module.RESTARTED, "1")
+    other = navigator(tmp_path, Plugins())
+    run_app(other, [Until(lambda a: os.environ.get(main_module.RESTARTED) is None)])
+    assert desktop_state.load(main_module.RESTART_DESKTOP) is None
+
+
+# -- the catalogue -------------------------------------------------------------------------------------
+
+
+def test_the_catalogue_filters_as_find_is_typed_and_answers_the_newest_usable_release(tmp_path):
+    from navigator.widgets.setup.plugin_catalogue_dialog import PluginCatalogueDialog
+
+    def entry(name, description, api=1):
+        locks = [{"python": python, "platform": "any", "dependencies": []} for python in ("3.12", "3.13", "3.14")]
+        return {"name": name, "description": description, "license": "MIT", "maintainers": ["A"],
+                "versions": [{"version": "1.0", "api": api, "navigator": "",
+                              "wheel": {"url": "https://x/a.whl", "sha256": "0" * 64}, "locks": locks},
+                             {"version": "2.0", "api": 99, "navigator": "",
+                              "wheel": {"url": "https://x/b.whl", "sha256": "0" * 64}, "locks": locks}]}
+
+    found = index.parse({"schema": 1, "plugins": {"git": entry("Git status", "Shows git"),
+                                                  "zip": entry("Zip tools", "More archives")}})
+    found.notes.append("the plugin index is not verified")
+    app = Navigator(tmp_path, tmp_path, terminal=FakeTerminal(100, 30))
+    seen = {}
+
+    def show(a):
+        a.spawn(PluginCatalogueDialog(found, {"git": "0.9"}).execute(a))
+
+    def look(a):
+        dialog = a.modal
+        seen["rows"] = list(dialog.entries.items)
+        seen["note"] = dialog.note.text
+        dialog.find.value = "archives"
+
+    def filtered(a):
+        dialog = a.modal
+        seen["filtered"] = list(dialog.entries.items)
+        seen["answer"] = dialog.accept()
+        dialog.close(None)
+
+    run_app(app, [show, Until(lambda a: a.modal is not None), look,
+                  Until(lambda a: len(a.modal.entries.items) == 1), filtered])
+    assert len(seen["rows"]) == 2 and "(installed: 0.9)" in seen["rows"][0] and "1.0" in seen["rows"][0]
+    assert seen["note"] == "the plugin index is not verified"
+    assert "zip" in seen["filtered"][0]
+    assert seen["answer"] == ("install", "zip", "1.0")
+
+
+# -- F1's contents -------------------------------------------------------------------------------------
+
+
+def test_a_plugins_help_is_listed_on_the_contents_page_by_its_name(tmp_path):
+    from navigator.lib.help import pages
+
+    docs = tmp_path / "docs" / "en"
+    docs.mkdir(parents=True)
+    (docs / "README.md").write_text("# Alpha's help\n")
+    before = pages.read(pages.CONTENTS, "en").data
+    assert b"## Plugins" not in before
+    pages.register_root("plugin_alpha", tmp_path / "docs", "Alpha tools")
+    pages.register_root("plugin_bare", tmp_path / "nothing", "Bare")
+    data = pages.read(pages.CONTENTS, "en").data.decode()
+    assert data.endswith("## Plugins\n\n- [Alpha tools](plugin_alpha/README.md)\n")
+    assert pages.read("plugin_alpha/README.md", "en").data == b"# Alpha's help\n"

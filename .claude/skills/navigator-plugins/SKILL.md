@@ -107,6 +107,33 @@ maintainer's, outward-facing steps.
   - it has no lock anywhere;
   - it is newer than the entry's `reviewed`.
 
+## Options > Plugins and *Restart now* (phase 4)
+
+- **`navigator/lib/plugins/overview.py`** builds the rows the box lists: `gather(running, settings_path)` (on a thread)
+  sets this run's records beside a fresh, import-free `Plugins.discover` of what the next start loads (`[plugins]`,
+  the store minus pending removals). `Row.now` (`running`/`off`/`failed`/`incompatible`/`absent`) and `Row.next`
+  (`on`/`off`/`failed`/`incompatible`/`removed`) give `Row.pending` (`on`/`off`/`removed`/`version`/""). Only `kind ==
+  "store"` is removable.
+- **`PluginsDialog`** (`widgets/setup/plugins_dialog/`, Saved links' layout): each button writes at once on a thread and
+  reads the rows again; the state column shows the change waiting, else the state now (`state_text`). It answers
+  `("settings", page)` (the plugin's `AddedPage`, found by `owner`) or `("restart",)`, which `Shell.plugin_manager`
+  does once the box is down. **Ids `close` and `remove` are taken** (`Dialog.close`, `Widget.remove`): the buttons are
+  `done` and `uninstall`. `PluginCatalogueDialog` filters `Index.search` as *Find* is typed (an effect over `find.value`
+  and the cursor) and answers `("install", id, newest usable version)`. Installs go through `cli.install_from` /
+  `index.install` inside `run_with_progress` with `loading.progress_box`. Store and index errors are shown as raised
+  -- **English**, like `nav plugin`'s messages: those are not yet `tr()` strings.
+- **`Navigator.restart()`** sets `restart_requested` and runs `_quit_asking(confirm=False)`, which now answers whether
+  it quit: unsaved texts, background work and pending archives are still asked about; *Exit confirmation* is not. A No
+  keeps it running, not restarted. `_autosave_desktop` saves the desktop in its own slot (`RESTART_DESKTOP =
+  "restart"`, whatever *Autosave desktop* says). `main()` calls `restart_process()` after `app.run()`:
+  `os.execve(sys.executable, [sys.executable, *sys.orig_argv[1:]])`, so `/usr/bin/nav`'s `-sP` survive, with
+  `NAVIGATOR_RESTARTED=1`. `_restore_desktop` pops that variable, restores the slot once and forgets it
+  (`desktop_state.forget`). `MARKER` is only in children's environment, so the already-running check passes.
+- **F1's contents**: `pages.register_root(prefix, base, title)`; `pages.read(CONTENTS)` appends `## Plugins` (the
+  dialog's title key) with a link to each root's `README.md` that exists, by its title. `_assets` passes the manifest's
+  name. `TITLES` is in the registries fixture. The user's page is `docs/en/plugins.md` (Options > Plugins, the
+  catalogue, `nav plugin`), linked from `docs/en/README.md`.
+
 ## Rules
 
 - **`[plugins]` is not a typed settings section** on purpose: a `Section` needs a `doc` and `title` per setting, each a

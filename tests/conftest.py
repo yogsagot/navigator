@@ -419,7 +419,7 @@ def _plugin_registries():
 
     held = [
         commands.EXTENSIONS, commands._ADDED, desktop_state.KINDS, scheme.PLUGIN_SHEETS, scheme.SHEET_PROBLEMS,
-        pages.ROOTS, sessions.SCHEMES, sessions.PROTOCOLS, sessions.EXTRA_HINT, sessions.LINK_ENTRIES,
+        pages.ROOTS, pages.TITLES, sessions.SCHEMES, sessions.PROTOCOLS, sessions.EXTRA_HINT, sessions.LINK_ENTRIES,
         location.AS_WRITTEN, archive.READERS, archive.READ_ONLY_KINDS, filetypes._archive_extras,
         associations.LAYERS, registry.VIEWERS, registry.MARKUP_FORMATS, panel_extras.COLUMNS,
         panel_extras.DECORATIONS, panel_extras.SORTS, panel_extras.ANNOTATORS, context_menu.CONTRIBUTIONS, bookmarks.PLACE_PROVIDERS, usermenu.LAYERS,

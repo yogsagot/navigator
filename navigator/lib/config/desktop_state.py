@@ -364,6 +364,13 @@ def load(name: str = DEFAULT) -> dict[str, Any] | None:
     return data if isinstance(data, dict) and data.get("version") == VERSION else None
 
 
+def forget(name: str) -> None:
+    """The desktop kept under *name* gone, if there was one."""
+    from navigator.models.saved_desktop import SavedDesktop
+
+    SavedDesktop.where(name=name).delete()
+
+
 # -- making it again ---------------------------------------------------------------------------
 
 

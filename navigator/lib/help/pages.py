@@ -75,9 +75,11 @@ def root() -> Traversable:
 #: ``plugin-NAME`` maps to a directory laid out as ``docs/`` is, one directory a
 #: language (:func:`register_root`).
 ROOTS: dict[str, Traversable] = {}
+#: What the contents page calls each root's pages: the plugin's name.
+TITLES: dict[str, str] = {}
 
 
-def register_root(prefix: str, base: Traversable | Path) -> None:
+def register_root(prefix: str, base: Traversable | Path, title: str = "") -> None:
     """Pages named ``PREFIX/...`` are read from *base*, which holds a
     directory per language -- ``en/intro.md``, ``lv/intro.md`` -- as ``docs/``
     does, English the fallback.  A topic id ``PREFIX/intro.md#heading`` names
@@ -87,10 +89,24 @@ def register_root(prefix: str, base: Traversable | Path) -> None:
     if not prefix or "/" in prefix or prefix in (".", "..") or prefix in ROOTS:
         raise ValueError(f"{prefix!r} cannot be the prefix of a help root")
     ROOTS[prefix] = base
+    TITLES[prefix] = title or prefix
 
 
 def unregister_root(prefix: str) -> None:
     ROOTS.pop(prefix, None)
+    TITLES.pop(prefix, None)
+
+
+def _plugins_section(language: str) -> bytes:
+    """The contents page's *Plugins*: a link to each plugin's own contents
+    (``PREFIX/README.md``), by its name -- for those that have one."""
+    from navkit.i18n import tr
+
+    links = [f"- [{TITLES.get(prefix, prefix)}]({prefix}/{CONTENTS})" for prefix in sorted(ROOTS, key=lambda each: TITLES.get(each, each))
+             if _find(f"{prefix}/{CONTENTS}", language) is not None]
+    if not links:
+        return b""
+    return ("\n\n## " + tr("Plugins") + "\n\n" + "\n".join(links) + "\n").encode("utf-8")
 
 
 def split(topic: str) -> tuple[str, str]:
@@ -151,7 +167,10 @@ def read(name: str, language: str) -> Page:
     if found is None:
         raise PageNotFound(name)
     file, code = found
-    return Page(posixpath.normpath(name), file.read_bytes(), code)
+    data = file.read_bytes()
+    if posixpath.normpath(name) == CONTENTS and ROOTS:
+        data = data.rstrip(b"\n") + _plugins_section(language)
+    return Page(posixpath.normpath(name), data, code)
 
 
 def aliases(english: list[str], translated: list[str]) -> dict[str, str]:

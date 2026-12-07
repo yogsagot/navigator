@@ -256,6 +256,32 @@ class Utilities(_Base):
         if SETTINGS.interface.direction != direction:
             self.application.direction = SETTINGS.interface.direction
 
+    async def plugin_manager(self) -> None:
+        """Options > Plugins: the plugins read on a thread (as this run has them
+        and the next start will), the box, and what it answers once it is
+        down -- the focused plugin's page of Options > Settings, or *Restart
+        now* (``Navigator.restart``)."""
+        import asyncio
+
+        from navigator.lib.plugins import overview
+        from navigator.settings import config_path
+        from navigator.widgets.setup.plugins_dialog import PluginsDialog
+
+        app = self.application
+        path = SETTINGS.path or config_path()
+
+        def gather() -> list[overview.Row]:
+            return overview.gather(app.plugins, path)
+
+        rows = await asyncio.to_thread(gather)
+        answer = await PluginsDialog(rows, gather, settings_path=path).execute(app)
+        if answer is None:
+            return
+        if answer[0] == "settings" and answer[1]:
+            await self.settings(answer[1])
+        elif answer[0] == "restart":
+            await app.restart()
+
     async def key_bindings(self) -> None:
         """Options > Configuration > Key bindings: the dialog over every key
         table as bound now; OK binds what it answers and writes

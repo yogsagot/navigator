@@ -796,6 +796,14 @@ class InterfaceSetup(Command):
     title = "Interface"
 
 
+class PluginManager(Command):
+    """Options > Plugins: every plugin, enabled, disabled, installed and
+    removed -- each change taking effect when Navigator restarts, which
+    *Restart now* does.  Not DN's, which had no plugins (``navigator.lib.plugins``)."""
+
+    title = "Plugins"
+
+
 class KeyBindingsSetup(Command):
     """Options > Configuration > Key bindings: every key table's keys, and
     ``keybindings.ini`` written with them.  Not DOS Navigator's, which had no

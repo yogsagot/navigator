@@ -84,6 +84,12 @@ from navigator.widgets.shell.console.console import WHEEL_LINES
 from navigator.widgets.shell.shell import Shell
 
 
+#: The saved desktop *Restart now* leaves for the Navigator it starts.
+RESTART_DESKTOP = "restart"
+#: In the environment of a Navigator *Restart now* started: take that desktop back.
+RESTARTED = "NAVIGATOR_RESTARTED"
+
+
 class Navigator(Application):
     """The file manager application."""
 
@@ -125,6 +131,9 @@ class Navigator(Application):
         #: The plugins found and registered by ``main()`` (``--no-plugins``:
         #: none); started in :meth:`on_start`, stopped first in :meth:`on_stop`.
         self.plugins = Plugins()
+        #: Options > Plugins' *Restart now* asked for: :func:`main` starts
+        #: Navigator again once this one is down (:meth:`restart`).
+        self.restart_requested = False
         self._given = (left, right) if given else None
         #: The directory Navigator started in, DOS's current one at the start.
         self._start = left
@@ -292,11 +301,22 @@ class Navigator(Application):
         time, in place of the file manager this one opened with -- DN read
         ``DN.DSK`` at every start; here only while the box is ticked."""
         from navigator.lib.config import desktop_state
+
+        # Started again by *Restart now*: the desktop it left, once.
+        if os.environ.pop(RESTARTED, None) is not None:
+            data = desktop_state.load(RESTART_DESKTOP)
+            desktop_state.forget(RESTART_DESKTOP)
+            if data and data.get("windows"):
+                await self._put_desktop(desktop_state, data)
+                return
         if not SETTINGS.startup.autosave_desktop:
             return
         data = desktop_state.load()
         if not data or not data.get("windows"):
             return
+        await self._put_desktop(desktop_state, data)
+
+    async def _put_desktop(self, desktop_state: Any, data: dict[str, Any]) -> None:
         desktop = self.shell.desktop
         first = list(desktop.windows())
         made = await desktop_state.restore(desktop, data, dirs=self._given, here=self._start)
@@ -449,9 +469,14 @@ class Navigator(Application):
 
     def _autosave_desktop(self) -> None:
         # Startup's *Autosave desktop*: ``SaveRealDsk`` on the way out.
+        from navigator.lib.config import desktop_state
+
         if SETTINGS.startup.autosave_desktop:
-            from navigator.lib.config import desktop_state
             desktop_state.save(self.shell.desktop)
+        # *Restart now* keeps the desktop whatever that box says, in a slot of
+        # its own: the user's saved desktop is the user's.
+        if self.restart_requested:
+            desktop_state.save(self.shell.desktop, RESTART_DESKTOP)
 
     def _stop_terminal_views(self) -> None:
         from navigator.widgets.shell.terminal_view import TerminalView
@@ -694,7 +719,20 @@ class Navigator(Application):
         self.exit()
         return True
 
-    async def _quit_asking(self) -> None:
+    async def restart(self) -> None:
+        """Options > Plugins' *Restart now*: Navigator started again, as it was
+        started, with the desktop it has -- the plugins installed, removed,
+        enabled or disabled since taking effect.  Quitting asks what it
+        always asks (unsaved texts, work in the background) but not *Exit
+        confirmation*: the user asked for this.  A No there keeps Navigator
+        running, not restarted.  :func:`main` does the ``exec`` once the
+        terminal is put back."""
+        self.restart_requested = True
+        if not await self._quit_asking(confirm=False):
+            self.restart_requested = False
+
+    async def _quit_asking(self, confirm: bool = True) -> bool:
+        """Every question quitting asks, then quit; whether it did."""
         if BACKGROUND.jobs:
             # Asked whatever *Exit confirmation* says: quitting stops them.
             from navml.widgets.dialog.dialog import Dialog
@@ -703,14 +741,14 @@ class Navigator(Application):
             prompt = tr_n("{n} operation is running in the background. Stop it and quit?",
                           "{n} operations are running in the background. Stop them and quit?", n)
             if await Dialog(title=tr("Confirm"), prompt=prompt, buttons="yes-no").execute(self) is not True:
-                return
+                return False
             BACKGROUND.stop_all()
-        elif SETTINGS.confirmations.exit:
+        elif confirm and SETTINGS.confirmations.exit:
             from navigator.widgets.shell.exit_dialog import ExitDialog
 
             answer = await ExitDialog().execute(self)
             if not answer:
-                return
+                return False
             if not answer["ask_again"]:
                 # *Don't ask again*: Confirmations' *Exit confirmation* off,
                 # and saved -- a file that cannot be written only means the
@@ -724,15 +762,16 @@ class Navigator(Application):
                 continue
             desktop.activate(window)
             if not await window.ask_to_close():
-                return
+                return False
         # And every archive whose changes a rewrite could not make: written
         # now, or asked about (a departure with the staging itself).
         from navigator.lib.drives import archive
         from navigator.widgets.drives.archive_finish import finish_pending
 
         if not await finish_pending(self, archive.pending()):
-            return
+            return False
         self.exit()
+        return True
 
     def _console_over_windows(self) -> bool:
         """Whether a program on the console has the keys, over the windows.
@@ -1269,7 +1308,20 @@ def main(argv: list[str] | None = None) -> int:
                    "nav: {n} clean-up steps failed on the way out; see {log}",
                    failures).format(n=failures, log=errorlog.PATH),
               file=sys.stderr)
+    if app.restart_requested:
+        restart_process()
     return 0
+
+
+def restart_process() -> None:
+    """Navigator again in this process, started as it was: the interpreter's
+    own arguments too (``/usr/bin/nav``'s ``-sP``), and :data:`RESTARTED` in
+    the environment, so the new one takes back the desktop this one left
+    (``Navigator._restore_desktop``).  Called once the terminal is put back."""
+    sys.stdout.flush()
+    sys.stderr.flush()
+    arguments = [sys.executable, *getattr(sys, "orig_argv", sys.argv)[1:]]
+    os.execve(sys.executable, arguments, {**os.environ, RESTARTED: "1"})
 
 
 def _start_directory(text: str) -> Any:

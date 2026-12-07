@@ -306,13 +306,15 @@ class Host:
         scheme.register_sheet(key, source)
         self.on_close(lambda: scheme.unregister_sheet(key))
 
-    def register_help(self, base: Any) -> str:
+    def register_help(self, base: Any, *, title: str = "") -> str:
         """Help pages from *base* (a ``Path``, or ``importlib.resources.files(pkg) /
         "docs"``): a directory per language, as ``docs/`` has, English the
-        fallback.  The prefix they are named under, :attr:`help_prefix`."""
+        fallback.  Its ``README.md`` is listed under *Plugins* on F1's contents
+        page, called *title* (the plugin's name, by default its id).  The
+        prefix they are named under, :attr:`help_prefix`."""
         from navigator.lib.help import pages
 
-        pages.register_root(self.help_prefix, base)
+        pages.register_root(self.help_prefix, base, title or self.name)
         self.on_close(lambda: pages.unregister_root(self.help_prefix))
         return self.help_prefix
 
@@ -846,7 +848,7 @@ def _assets(record: Record) -> None:
     root = manifest.root
     host.register_package(manifest.package)
     if (root / "docs").is_dir():
-        host.register_help(root / "docs")
+        host.register_help(root / "docs", title=manifest.name)
     for sheet in sorted((root / "styles").glob("*.nss")) if (root / "styles").is_dir() else ():
         host.register_stylesheet(host.own(sheet.stem), sheet)
     for layer in sorted((root / "layers").glob("*.ini")) if (root / "layers").is_dir() else ():

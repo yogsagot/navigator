@@ -24,6 +24,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import io
 import re
 import sys
 import urllib.parse
@@ -256,15 +257,7 @@ def _install(args: argparse.Namespace, settings_path: Path, out: TextIO, ask: Ca
                                 f"with your rights"):
         print("Not installed.", file=out)
         return 1
-    paths = [_fetch(source, out) for source in sources]
-    plugin, dependencies = paths[0], paths[1:]
-    origin = args.source if "://" in args.source else f"file:{plugin.resolve()}"
-    if plugin.suffix == ".zip":
-        if dependencies:
-            raise store.StoreError("a zip brings no dependencies; a wheel can")
-        outcome = store.install_zip(plugin, source=origin)
-    else:
-        outcome = store.install_wheels(plugin, dependencies, source=origin)
+    outcome = install_from(args.source, args.dependencies, out=out)
     for note in outcome.notes:
         print(f"  {note}", file=out)
     record = outcome.record
@@ -272,6 +265,21 @@ def _install(args: argparse.Namespace, settings_path: Path, out: TextIO, ask: Ca
     print(f"{record.id} {record.version} installed" + (f" with {needs}" if needs else "") + ". " + NEXT_START,
           file=out)
     return 0
+
+
+def install_from(source: str, dependencies: list[str] | tuple[str, ...] = (), *, out: TextIO | None = None) -> Any:
+    """*source* -- a wheel or zip, a file or an ``https://`` address -- and the
+    wheels of *dependencies*, installed as unreviewed (no index vouched for
+    them): the ``store.Outcome``.  Blocking: a thread's, in the box."""
+    out = io.StringIO() if out is None else out
+    paths = [_fetch(each, out) for each in (source, *dependencies)]
+    plugin, needed = paths[0], paths[1:]
+    origin = source if "://" in source else f"file:{plugin.resolve()}"
+    if plugin.suffix == ".zip":
+        if needed:
+            raise store.StoreError("a zip brings no dependencies; a wheel can")
+        return store.install_zip(plugin, source=origin)
+    return store.install_wheels(plugin, needed, source=origin)
 
 
 def _fetch(source: str, out: TextIO) -> Path:

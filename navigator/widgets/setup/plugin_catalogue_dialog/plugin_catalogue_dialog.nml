@@ -1,0 +1,81 @@
+from navml.widgets.dialog.button import Button
+from navml.widgets.dialog.dialog import Dialog
+from navml.widgets.dialog.field import Field
+from navml.widgets.dialog.label import Label
+from navml.widgets.dialog.list_viewer import ListViewer
+from navml.widgets.dialog.static_text import StaticText
+
+#: Options > Plugins > *Catalogue*: the plugin index's plugins, the ones with
+#: every word typed in *Find*, to install one.  Its answer is
+#: ``("install", id, version)`` -- the newest release for this Navigator,
+#: Python and machine -- or None.
+PluginCatalogueDialog(Dialog):
+    modal_width: 76
+    modal_height: 21
+    title: "Plugin catalogue"
+    help_topic: "plugins.md#the-catalogue"
+    buttons: "none"
+
+    buttons_row: (pick, done)
+
+    Label:
+        id: find_caption
+        x: 2
+        y: 1
+        width: 8
+        text: "~F~ind"
+        link: find.entry
+
+    Field:
+        id: find
+        x: 10
+        y: 1
+        width: 48
+        label_text: ""
+        label_width: 0
+        history_id: "plugin_find"
+
+    ListViewer:
+        id: entries
+        x: 2
+        y: 3
+        width: 56
+        height: 11
+
+    #: The focused plugin: its description, licence and maintainers.
+    StaticText:
+        id: about
+        x: 2
+        y: 15
+        width: 56
+        height: 3
+        text: ""
+        wrap: True
+
+    #: What the index said of itself: not verified, entries left out.
+    StaticText:
+        id: note
+        x: 2
+        y: 18
+        width: 72
+        height: 1
+        text: ""
+
+    Button:
+        id: pick
+        text: "~I~nstall"
+        default: True
+        x: 60
+        y: 3
+        width: 14
+        height: 2
+        on_click: root.close(root.accept())
+
+    Button:
+        id: done
+        text: "Close"
+        x: 60
+        y: 5
+        width: 14
+        height: 2
+        on_click: root.close(None)

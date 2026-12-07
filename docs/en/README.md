@@ -61,6 +61,7 @@ Working with Navigator:
 - [Settings](settings.md): every page of Options > Settings
 - [Keys and colours](customizing.md): key bindings, the colours of a theme
 - [The user menu and file associations](user-menu.md)
+- [Plugins](plugins.md): enabling, disabling, installing and removing them, the catalogue, `nav plugin`
 
 Tools:
 
