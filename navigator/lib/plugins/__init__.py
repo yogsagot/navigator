@@ -303,6 +303,51 @@ class Host:
         self.on_close(lambda: panel_extras.unregister_decoration(full))
         return full
 
+    # -- popups and the Settings dialog (step 5) --------------------------------------------
+
+    def contribute_context_menu(self, host: type, add: Callable[[Any, Any], None]) -> None:
+        """Every right-click menu of a *host* (a widget class: ``Panel``,
+        ``FileEditor``, ``FileViewer``...) gets what ``add(host, menu)`` adds with
+        ``menu.add_item(caption, Command, before=/after=)`` -- after the host built
+        its own, and taken out again when the box closes.  The command runs
+        from the host, as the host's own items do."""
+        from navml.widgets.menu.context_menu.context_menu import contribute, withdraw
+
+        found = contribute(host, add, owner=self.name)
+        self.on_close(lambda: withdraw(found))
+
+    def register_places(self, provider: Callable[[], list[tuple[str, str]]]) -> None:
+        """``provider() -> [(caption, place)]``, asked on a thread each time the
+        Alt+F1/Alt+F2 box opens: places listed above its *Link*, a directory's
+        path or a ``scheme://`` URL, gone to as a bookmark is."""
+        from navigator.lib.config import bookmarks
+
+        bookmarks.register_places(provider, owner=self.name)
+        self.on_close(lambda: bookmarks.unregister_places(provider))
+
+    def add_user_menu(self, source: Any) -> None:
+        """Items for F2's user menu in ``menu.ini``'s format -- the text, or a
+        ``Path`` -- after the file's own, under a line."""
+        from navigator.lib.config import usermenu
+
+        usermenu.add_layer(source, owner=self.name)
+        self.on_close(lambda: usermenu.remove_layers(self.name))
+
+    def register_settings_page(self, id: str, make: Callable[[], Any], sections: Any) -> str:
+        """A page after Navigator's in Options > Settings: ``make()`` builds it
+        each time the dialog opens (a ``SettingsPage``: ``title`` the tab's
+        caption, keyed controls, ``accept()``), answering for *sections* --
+        the plugin's own (:meth:`register_section`).  OK saves those as it saves
+        Navigator's.  The id, ``plugin_<slug>[_id]``; ``app.shell.settings(tab=id)``
+        opens on it."""
+        from navigator.widgets.setup.settings_dialog import settings_dialog
+
+        full = f"plugin_{self.slug}" if id in ("", self.slug) else f"plugin_{self.slug}_{id}"
+        settings_dialog.register_page(full, make, tuple([sections] if isinstance(sections, str) else sections),
+                                      owner=self.name)
+        self.on_close(lambda: settings_dialog.unregister_page(full))
+        return full
+
     def add_menu_item(self, menu: Any, text: str, command: Any = None, key: str = "", *,
                       before: Any = None, after: Any = None) -> Any:
         """``menu.add_item(...)`` (a menu bar or a submenu, found as

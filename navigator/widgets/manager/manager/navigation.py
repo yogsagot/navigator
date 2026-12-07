@@ -295,7 +295,7 @@ class Navigation(_Base):
 
         from navigator.lib.config.bookmarks import (
             add_bookmark, bookmarks, find_bookmark, key_of, label_bookmark, mounted_places,
-            move_bookmark, remove_bookmark,
+            move_bookmark, provided_places, remove_bookmark,
         )
         from navigator.widgets.manager.bookmark_label_dialog import BookmarkLabelDialog
 
@@ -315,17 +315,18 @@ class Navigation(_Base):
             rows = bookmarks()
             marked = {row.path for row in rows}
 
-            def look(rows: list[Any] = rows) -> tuple[list[Path], set[str]]:
+            def look(rows: list[Any] = rows) -> tuple[list[Path], set[str], list[tuple[str, str]]]:
                 # The mounts, and which places are there to go to, on a
                 # thread: a dead network mount answers ``is_dir`` in minutes.
+                # And the plugins' places, which may look at the disk too.
                 mounts = mounted_places()
                 places = [row.path for row in rows] + [str(path) for path in mounts]
                 # A place on another drive is not looked for: that would
                 # connect to it, for a box only opened to choose.
                 return mounts, {place for place in places
-                                if "://" in place or Path(place).is_dir()}
+                                if "://" in place or Path(place).is_dir()}, provided_places()
 
-            found, present = await asyncio.to_thread(look)
+            found, present, provided = await asyncio.to_thread(look)
             mounts = [path for path in found if key_of(path) not in marked]
             here = find_bookmark(panel.location)
             menu, toggle = bookmark_menu(rows, here is not None, mounts, present)
@@ -341,6 +342,13 @@ class Navigation(_Base):
                 # Which folder: the panel's, which the box does not otherwise name.
                 toggle.tooltip = str(panel.location)
             link_menu = next(entry for entry in menu.entries() if isinstance(entry, SubMenu))
+            # The plugins' places (``bookmarks.register_places``), above *Link*:
+            # a caption as a menu's, its ``~hotkey~`` the plugin's.
+            extra: dict[int, str] = {}
+            for caption, where in provided:
+                item = menu.add_item(caption, before=link_menu)
+                item.tooltip = where
+                extra[id(item)] = where
             # Entry by entry, where each one goes; None for a line and the toggle.
             places = [row.path for row in rows] + ([None] if rows and mounts else [])
             places += [key_of(path) for path in mounts]
@@ -424,7 +432,7 @@ class Navigation(_Base):
                 remove_bookmark(panel.location)
                 keep = min(current, max(0, len(rows) - 2))
                 continue
-            place = places[menu.entries().index(chosen)]
+            place = extra[id(chosen)] if id(chosen) in extra else places[menu.entries().index(chosen)]
             bring()
             if "://" in place:
                 await self._go_to(panel, place, focus=focus)

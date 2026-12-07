@@ -22,12 +22,17 @@ from navigator.widgets.setup.system_setup_page import SystemSetupPage
 from navigator.widgets.setup.tools_page import ToolsPage
 from navigator.widgets.setup.viewer_types_page import ViewerTypesPage
 
+from collections.abc import Callable
+from dataclasses import dataclass
 from typing import Any
 from navkit.reactive import bind, unbind
 from navkit.widget import Widget
 from navkit.events import Event
 from navml.widgets.dialog.commands import Help
 from navigator.settings import SETTINGS
+
+
+class AddedPage(object): ...
 
 
 class SettingsDialog(Dialog, _Component):
@@ -52,3 +57,4 @@ class SettingsDialog(Dialog, _Component):
     async def show_info(self, event: Event) -> None: ...
     def page(self, tab: str) -> Widget: ...
     def accept(self) -> dict[str, dict[str, Any]]: ...
+    _added: dict[str, Widget]

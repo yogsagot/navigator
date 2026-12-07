@@ -29,6 +29,7 @@ import getpass
 import os
 import re
 import shlex
+from collections.abc import Callable
 from pathlib import Path
 from typing import Any
 
@@ -50,6 +51,38 @@ USER_DIRS = (
     ("XDG_PICTURES_DIR", "Pictures"),
     ("XDG_VIDEOS_DIR", "Videos"),
 )
+
+
+#: What plugins add to the Alt+F1 box, below the bookmarks and the mounts:
+#: ``(provider, owner)``, each ``provider()`` answering ``[(caption, place)]``
+#: -- a place a directory's path or a ``scheme://`` URL.
+PLACE_PROVIDERS: list[tuple[Callable[[], list[tuple[str, str]]], str]] = []
+
+
+def register_places(provider: Callable[[], list[tuple[str, str]]], owner: str = "") -> None:
+    """*provider* asked each time the Alt+F1/Alt+F2 box opens, **on a thread**
+    (so it may look at the disk, never at anything reactive), for places to
+    list: ``[(caption, place)]``, the caption a menu's (``~X~`` its hotkey).  Choosing one sends the panel there as a
+    bookmark does.  Taken back by :func:`unregister_places`."""
+    PLACE_PROVIDERS.append((provider, owner))
+
+
+def unregister_places(provider: Callable[[], list[tuple[str, str]]]) -> None:
+    PLACE_PROVIDERS[:] = [each for each in PLACE_PROVIDERS if each[0] is not provider]
+
+
+def provided_places() -> list[tuple[str, str]]:
+    """Every provider's places, in order; one that raises is reported and
+    gives none.  Blocking: on a thread."""
+    found: list[tuple[str, str]] = []
+    for provider, owner in list(PLACE_PROVIDERS):
+        try:
+            found.extend((str(caption), str(place)) for caption, place in provider())
+        except Exception as error:
+            from navkit.hooks import HOOKS
+
+            HOOKS.report(error, f"bookmark places of {owner or 'unnamed'}")
+    return found
 
 
 def key_of(path: Any) -> str:

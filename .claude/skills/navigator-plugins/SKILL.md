@@ -5,10 +5,11 @@ description: Plugins and hooks -- navkit/hooks.py (HOOKS, declare, Hooks.on/befo
 
 # Plugins and hooks
 
-Not DN's: DOS Navigator had none. **Steps 1-4 of the plugin work are here**: the loader, the hook bus, the first
-registries (commands, keys, settings sections, key tables, desktop-state kinds, stylesheets, help roots, menu items) and
-the domain ones (connection schemes, archive readers, F3 viewers and Markup formats, layered `.ini` data, panel columns and
-decorations). Popup contributions and Settings dialog pages are still hard-coded -- see *What is still closed* below.
+Not DN's: DOS Navigator had none. **Steps 1-5 of the plugin work are here**: the loader, the hook bus, the first
+registries (commands, keys, settings sections, key tables, desktop-state kinds, stylesheets, help roots, menu items), the
+domain ones (connection schemes, archive readers, F3 viewers and Markup formats, layered `.ini` data, panel columns and
+decorations) and the popups (every context menu, the bookmarks box, F2's user menu) with Settings pages. What is still
+closed is listed below; step 6 is documentation (README sketch, Help page) and an example plugin.
 
 ## The contract with a plugin author
 
@@ -76,6 +77,15 @@ slug and `_NAME`).
 | `register_panel_column(key, heading, width, text(entry))` | `panel_extras.COLUMNS` | always shown while loaded, dropped first, sorts nothing; `Painting.column_text` is the one place a row, the info panel and the tooltips ask; `REVISION` is a reactive the `detail_columns` computed reads so a late add repaints |
 | `register_panel_decoration(key, mark(panel, entry) -> (char, class), when=)` | `panel_extras.DECORATIONS` | one cell each, left of the git letter, painted in `Panel::git` with the class; counted in `Painting.git_cells` (which now means *all* cells at a name's end), so every layout that reserved the git letter reserves them |
 
+### Popups and Settings pages (step 5)
+
+| Host method | Registry | Notes |
+|---|---|---|
+| `contribute_context_menu(host_cls, add(host, menu))` | navml's `context_menu.contribute` / `CONTRIBUTIONS` | **one point for every right-click menu**: `open_context` (both `open_on_click` and `open_on_key` go through it) runs the contributions whose class the host is, after the host built its menu, so `after=`/`before=` may anchor on the host's own entries -- which differ with what is under the cursor (a panel on `..` has no *Copy...*: an anchor that is not there raises `LookupError`, reported, and that contribution's entries are taken out). What was added is removed **when the box closes**, because `ContextMenuHost.context_menu` returns a child the host keeps. The chosen command runs from the host, so a `register_command` extension works anywhere. A host that builds its own popup without `open_context` (none found) would not get them |
+| `register_places(provider() -> [(caption, place)])` | `bookmarks.register_places` / `PLACE_PROVIDERS` | called **on the thread** `choose_bookmark`'s `look` runs on; items go above *Link*, captions as written (their `~hotkey~` the plugin's, not escaped); chosen, the panel goes there as a bookmark does (`_go_to` for `scheme://`) |
+| `add_user_menu(text or Path)` | `usermenu.add_layer` / `LAYERS` | `usermenu.layered(menu)` appends the items after the file's own, a line between, on a thread in `Shell.user_menu` -- local or global file alike. Not when neither file exists (that is still *File not found*) |
+| `register_settings_page(id, make(), sections)` | `settings_dialog.register_page` / `ADDED_PAGES` | id `plugin_<slug>[_id]`; `SettingsDialog.__init__` builds each with `make()` and `tabs.add`s it after Navigator's (tab caption = the page's `title`; no tooltip -- `TabView.tooltips` is a bound live caption list); `page()`/`accept()` know them; `Shell.settings` saves `all_sections()`, and `Shell.setup` skips a section no page answered (a page that failed to build). A page that raises in `accept` costs its own values |
+
 There is deliberately **no window-by-name registry**: `app.shell.desktop.open(window)` already opens a plugin window, and
 `register_window_kind`'s `make` covers restoring one.
 
@@ -97,7 +107,6 @@ There is deliberately **no window-by-name registry**: `app.shell.desktop.open(wi
 
 ## What is still closed (later steps)
 
-The Settings dialog's pages, the Utilities > Link menu / Saved links editor / Remote shell for a plugin's protocol,
-sorting by a plugin column and choosing which plugin columns show (*Columns Setup*), new fields on `DirEntry`, undo
-record types, popup menus (panel context menu, bookmarks box, F2 user menu), a Markup format in the editor's preview,
-layering `menu.ini` and `macros.ini`.
+The Utilities > Link menu / Saved links editor / Remote shell for a plugin's protocol, sorting by a plugin column and
+choosing which plugin columns show (*Columns Setup*), new fields on `DirEntry`, undo record types, a Markup format in the
+editor's preview, layering `macros.ini`, a tooltip on a plugin's Settings tab.

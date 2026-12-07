@@ -303,6 +303,45 @@ def _prune(entries: list[Entry]) -> list[Entry]:
     return kept
 
 
+#: What plugins add to F2's menu, whichever file it is read from: ``(owner,
+#: source)``, the text in ``menu.ini``'s own format or a ``Path`` to it.
+LAYERS: list[tuple[str, str | Path]] = []
+
+
+def add_layer(source: str | Path, owner: str = "") -> None:
+    """Items for F2's user menu, in ``menu.ini``'s format -- *source* the text
+    or a ``Path`` -- listed after the file's own, under a line.  A layer that
+    will not read or parse is reported and left out.  Taken back by
+    :func:`remove_layers`."""
+    LAYERS.append((owner, source))
+
+
+def remove_layers(owner: str) -> int:
+    """Every layer *owner* added, gone; how many."""
+    before = len(LAYERS)
+    LAYERS[:] = [layer for layer in LAYERS if layer[0] != owner]
+    return before - len(LAYERS)
+
+
+def layered(menu: Menu) -> Menu:
+    """*menu* with the plugins' items after its own, a line between.
+    Touches the disk for a layer given as a ``Path``: on a thread."""
+    extra: list[Entry] = []
+    for owner, source in list(LAYERS):
+        name = str(source) if isinstance(source, Path) else f"{owner or 'plugin'}:{GLOBAL_NAME}"
+        try:
+            text = source.read_text(encoding="utf-8", errors="replace") if isinstance(source, Path) else source
+            extra.extend(parse(text, Path(name), menu.is_global).items)
+        except (OSError, ValueError) as error:
+            from navkit.hooks import HOOKS
+
+            HOOKS.report(error, f"user menu layer {name}")
+    if not extra:
+        return menu
+    items = [*menu.items, Entry(is_line=True), *extra] if menu.items else extra
+    return Menu(menu.path, menu.is_global, items)
+
+
 def global_menu() -> Path:
     """The global ``menu.ini``: beside ``navigator.ini``."""
     return config_dir() / GLOBAL_NAME

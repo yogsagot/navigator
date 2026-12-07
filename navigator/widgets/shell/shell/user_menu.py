@@ -125,7 +125,7 @@ class UserMenu(_Base):
         from navml.widgets.menu.popup_menu import PopupMenu
         from navml.widgets.menu.sub_menu import SubMenu
 
-        from navigator.lib.config.usermenu import caption, find_menu, global_menu, parse, preview
+        from navigator.lib.config.usermenu import caption, find_menu, global_menu, layered, parse, preview
 
         app = self.application
         if app is None:
@@ -142,6 +142,8 @@ class UserMenu(_Base):
             try:
                 text = await asyncio.to_thread(path.read_text, encoding="utf-8", errors="replace")
                 menu = parse(text, path, is_global)
+                # The plugins' items after the file's own (``usermenu.add_layer``).
+                menu = await asyncio.to_thread(layered, menu)
             except (OSError, ValueError) as error:
                 reason = error.strerror if isinstance(error, OSError) and error.strerror else error
                 await Dialog(title=tr("Error"), prompt=tr("Cannot read {path}: {error}").format(path=path, error=reason),

@@ -40,6 +40,8 @@ returns; the choice is acted on once it closes.
 
 from __future__ import annotations
 
+from collections.abc import Callable
+from dataclasses import dataclass
 from typing import Any
 
 from navkit.events import ContextMenuEvent
@@ -145,33 +147,106 @@ def default_point(widget: Widget) -> tuple[int, int]:
     return 1, 1
 
 
+# -- what other code adds ----------------------------------------------------------
+
+
+@dataclass(frozen=True, eq=False)
+class Contribution:
+    """Entries added to the context menu of every host that is a *host*:
+    ``add(host, menu)`` calls ``menu.add_item(...)`` and its kin each time a
+    box opens -- after the host built its own, so it may anchor on one of
+    them (``after=Copy``) -- and what it added is taken out again once the box
+    closes, since a host's menu may be a child it keeps."""
+
+    host: type
+    add: Callable[[Any, SubMenu], None]
+    owner: str = ""
+
+
+#: The contributions, in the order made.
+CONTRIBUTIONS: list[Contribution] = []
+
+
+def contribute(host: type, add: Callable[[Any, SubMenu], None], *, owner: str = "") -> Contribution:
+    """Add to the context menu of every *host* (a class); see :class:`Contribution`.
+    Taken back by :func:`withdraw`."""
+    found = Contribution(host, add, owner)
+    CONTRIBUTIONS.append(found)
+    return found
+
+
+def withdraw(contribution: Contribution) -> None:
+    if contribution in CONTRIBUTIONS:
+        CONTRIBUTIONS.remove(contribution)
+
+
+def _contribute(host: Any, menu: SubMenu) -> list[Any]:
+    """Each contribution for *host* run on *menu*; the entries they added.
+    One that raises is reported (``navkit.hooks``) and what it added so far
+    taken out again; the rest still run."""
+    added: list[Any] = []
+    for each in list(CONTRIBUTIONS):
+        if not isinstance(host, each.host):
+            continue
+        before = list(menu.children)
+        try:
+            each.add(host, menu)
+        except Exception as error:
+            from navkit.hooks import HOOKS
+
+            HOOKS.report(error, f"context menu of {type(host).__name__} from {each.owner or 'unnamed'}")
+            _take_out(menu, [child for child in menu.children if child not in before])
+            continue
+        added.extend(child for child in menu.children if child not in before)
+    return added
+
+
+def _take_out(menu: SubMenu, entries: list[Any]) -> None:
+    for entry in entries:
+        if entry.parent is menu:
+            menu.remove(entry)
+
+
 def open_context(host: Widget, menu: SubMenu, x: int, y: int) -> None:
-    """Give *host* the keyboard, then start *menu*'s box at its local *x*, *y*.
+    """Give *host* the keyboard, then start *menu*'s box at its local *x*, *y*,
+    with what other code contributes to it (:func:`contribute`).
 
     Started, not awaited: the caller is an event handler.
     """
     if getattr(host, "context_focus", True) and host.can_focus and not host.focused:
         host.focus()
+    added = _contribute(host, menu) if CONTRIBUTIONS else []
     dx, dy = host.offset()
-    host.spawn(_run(host, menu, dx + host.x + x, dy + host.y + y))
+    host.spawn(_run(host, menu, dx + host.x + x, dy + host.y + y, added))
 
 
-async def _run(host: Widget, menu: SubMenu, x: int, y: int) -> None:
-    """Show the box, then run the command chosen from *host*."""
+async def _run(host: Widget, menu: SubMenu, x: int, y: int, added: list[Any] | None = None) -> None:
+    """Show the box, then run the command chosen from *host*; what was
+    contributed to it is taken out again once it closes."""
     app = host.application
     if app is None:
+        if added:
+            _take_out(menu, added)
         return
-    popup = PopupMenu(menu, x, y, behind=host, buttons=("left", "right"))
-    chosen = await popup.execute(app)
+    try:
+        popup = PopupMenu(menu, x, y, behind=host, buttons=("left", "right"))
+        chosen = await popup.execute(app)
+    finally:
+        if added:
+            _take_out(menu, added)
     if chosen is not None and chosen.command is not None and host.application is app:
         await app.run_command(chosen.command, start=host)
 
 
 __all__ = [
+    "CONTRIBUTIONS",
+    "Contribution",
     "ContextMenu",
     "ContextMenuHost",
+    "contribute",
     "default_point",
     "open_context",
     "open_on_click",
     "open_on_key",
+    "withdraw",
 ]

@@ -220,7 +220,7 @@ class Utilities(_Base):
         that OK changed is applied and saved, as :meth:`setup` does."""
         from navigator.lib.config import language
         from navigator.widgets.setup.settings_dialog import SettingsDialog
-        from navigator.widgets.setup.settings_dialog.settings_dialog import SECTIONS
+        from navigator.widgets.setup.settings_dialog.settings_dialog import all_sections
 
         before = SETTINGS.interface.language
         direction = SETTINGS.interface.direction
@@ -228,7 +228,7 @@ class Utilities(_Base):
         glyphs = SETTINGS.appearance.glyphs
         marks = SETTINGS.appearance.marks
         dim = SETTINGS.appearance.dim_modal
-        await self.setup(SettingsDialog(tab=tab), *SECTIONS)
+        await self.setup(SettingsDialog(tab=tab), *all_sections())
         # And *Dim behind dialogs*, over a session's --no-dim-modal: the next
         # dialog's background is painted as it says.
         if SETTINGS.appearance.dim_modal != dim:
@@ -370,9 +370,11 @@ class Utilities(_Base):
             return
         changes = answer if len(sections) > 1 else {sections[0]: answer}
         if len(sections) > 1:
+            # A section no page answered for (a plugin's page that could not
+            # be built) is left as it is.
             sections = tuple(
                 name for name in sections
-                if changes[name].items() - SETTINGS.section(name).values().items()
+                if name in changes and changes[name].items() - SETTINGS.section(name).values().items()
             )
         for name in sections:
             SETTINGS.section(name).update(changes[name])
