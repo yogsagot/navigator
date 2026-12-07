@@ -7,6 +7,51 @@ one that uses most of what follows; its test, `tests/test_example_plugin.py`, ke
 
 Plugins are not part of DOS Navigator, which had none.
 
+## Starting a plugin
+
+```
+nav plugin new hello --name "Hello world"     # a project in ./navigator-plugin-hello
+nav --plugin-dev navigator-plugin-hello       # Navigator with it loaded from there
+nav plugin check navigator-plugin-hello       # what would keep it out of Navigator or the plugin index
+```
+
+`nav plugin new` writes a project that builds, loads and passes its own test as it stands:
+
+- `pyproject.toml`, with the entry point and the package data a plugin needs;
+- the package, `navigator_plugin_hello/`, with its `plugin.toml`;
+- a `Plugin` with a settings section and a command in Utilities;
+- one `.nml` dialog, built, with its generated halves beside it;
+- `docs/en/README.md`, its F1 page;
+- an empty `locales/`;
+- `tests/test_plugin.py`.
+
+`nav plugin check` reports each problem on a line of its own: *error* for what stops the plugin loading or being listed,
+*warning* for the rest. It checks:
+
+- the manifest: its id, its `entry`, and this Navigator's API and version;
+- `pyproject.toml`'s entry point, and that it ships `plugin.toml`;
+- that every `.nml` has current generated halves;
+- each catalogue in `locales/` against the captions the code uses;
+- that the plugin loads with Navigator's own loader, which imports it, registers what its package holds, runs its
+  `register()`, then takes it away again. `--no-load` skips this.
+
+**Testing it**: `navigator.testing` has what Navigator's own tests use, without pytest:
+
+- `Sandbox(directory)` puts every XDG directory under `directory`, with the default settings, an empty in-memory
+  database, English and no hook subscribers, and puts everything back afterwards;
+- `plugin_app(package)` makes a Navigator on a fake terminal, with the plugin loaded by the real loader;
+- `run_app(app, actions)` runs it, posting events, calling functions and waiting on `Until(predicate)`. It stops the app
+  at the end, which stops the plugin as Navigator would.
+
+```python
+from navigator.testing import Sandbox, Until, plugin_app, run_app
+
+def test_it_starts(tmp_path):
+    with Sandbox(tmp_path):
+        app = plugin_app(PACKAGE)
+        run_app(app, [Until(lambda a: a.plugins.get("hello").state == "started")])
+```
+
 ## The package
 
 A plugin is one import package, named `navigator_plugin_<id>` by convention, with a `plugin.toml` at its root:

@@ -75,7 +75,7 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
   `tests/test_sftp.py`, `tests/test_ftp.py` and `tests/test_s3.py` run (else they are skipped). `nav
   sftp://user@host/dir` (or `ftp://`, `smb://host/share`, `s3://s3.amazonaws.com/bucket`) opens a side there
   (`navigator-drives` skill)
-- Plugins from the command line: `./venv/bin/python -m navigator plugin {list,info,search,install,update,remove,enable,disable}`
+- Plugins from the command line: `./venv/bin/python -m navigator plugin {list,info,search,install,update,remove,enable,disable,new,check}`
   (`navigator/lib/plugins/cli.py`; only those verbs after `plugin`, so `nav plugin` alone still opens a directory of that
   name). Installs go into `$XDG_DATA_HOME/navigator/plugins/` and take effect at the next start; `install ID`,
   `search` and `update` read the plugin index, whose repository's template (builder, CI workflow, README) is
@@ -174,7 +174,9 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
 
 ## Testing
 
-`tests/conftest.py` carries the three things every application test needs:
+`tests/conftest.py` carries the three things every application test needs (`FakeTerminal`, `run_app`, `settle`,
+with `Until`, `IDLE`, `LISTED` and the async waits, live in `navigator/testing.py`, which plugin authors use too, and
+which conftest re-exports):
 
 - `FakeTerminal` — stands in for the tty (`is_tty` false, so no reader or raw mode is installed) and records one
   `frames` entry per flush. `len(frames)` is therefore the number of repaints that produced actual output, while a

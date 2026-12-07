@@ -11,6 +11,8 @@
     nav plugin remove [--purge] ID
     nav plugin enable ID
     nav plugin disable ID
+    nav plugin new ID [--name NAME] [--dir DIR]
+    nav plugin check [PATH]
 
 Every change takes effect when Navigator next starts (:mod:`.store`).  An id
 is installed from the plugin index (:mod:`.index`), which reviewed it and pins
@@ -35,7 +37,7 @@ from typing import Any, Callable, TextIO
 from navigator.lib.plugins import index, store
 
 #: The words after ``nav plugin`` this module answers; anything else is a directory to open.
-VERBS = ("list", "info", "search", "install", "update", "remove", "enable", "disable")
+VERBS = ("list", "info", "search", "install", "update", "remove", "enable", "disable", "new", "check")
 #: An install by id from the index: ``git`` or ``git==1.2.0``.
 BY_ID = re.compile(r"(?P<id>[a-z][a-z0-9]*)(==(?P<version>[0-9][\w.+!-]*))?\Z")
 #: The most a download may be.
@@ -80,6 +82,13 @@ def parser() -> argparse.ArgumentParser:
                         help="with its settings, key bindings, tables and files")
     for verb in ("enable", "disable"):
         verbs.add_parser(verb, help=f"{verb} a plugin, however it was installed").add_argument("id")
+    new = verbs.add_parser("new", help="a new plugin's project: the package, its plugin.toml, a dialog, a test")
+    new.add_argument("id", help="lower-case letters and digits, a letter first")
+    new.add_argument("--name", default="", help="what it is called (default: the id, capitalised)")
+    new.add_argument("--dir", type=Path, default=None, help="where (default: ./navigator-plugin-ID)")
+    check = verbs.add_parser("check", help="what would keep a plugin out of Navigator or the plugin index")
+    check.add_argument("path", nargs="?", type=Path, default=Path("."), help="its project or package (default: .)")
+    check.add_argument("--no-load", action="store_true", help="do not import it")
     return top
 
 
@@ -98,6 +107,10 @@ def _main(argv: list[str], out: TextIO, ask: Callable[[str], bool]) -> int:
             return _list(settings_path, out)
         if args.verb == "info":
             return _info(args.id, settings_path, out)
+        if args.verb == "new":
+            return _new(args, out)
+        if args.verb == "check":
+            return _check(args, out)
         if args.verb == "search":
             return _search(args, settings_path, out)
         if args.verb == "install":
@@ -116,6 +129,33 @@ def _main(argv: list[str], out: TextIO, ask: Callable[[str], bool]) -> int:
     except (store.StoreError, index.IndexError_) as error:
         print(f"nav plugin: {error}", file=sys.stderr)
         return 1
+
+
+def _new(args: argparse.Namespace, out: TextIO) -> int:
+    from navigator.lib.plugins import authoring
+
+    where = args.dir or Path(f"navigator-plugin-{args.id}")
+    try:
+        authoring.new(args.id, where, name=args.name)
+    except ValueError as error:
+        raise store.StoreError(str(error)) from error
+    print(f"{where}: a plugin {args.id}.  Try it: nav --plugin-dev {where}; check it: nav plugin check {where}",
+          file=out)
+    return 0
+
+
+def _check(args: argparse.Namespace, out: TextIO) -> int:
+    from navigator.lib.plugins import authoring
+
+    report = authoring.check(args.path, load=not args.no_load)
+    for line in report.passed:
+        print(f"  ok       {line}", file=out)
+    for line in report.warnings:
+        print(f"  warning  {line}", file=out)
+    for line in report.errors:
+        print(f"  error    {line}", file=out)
+    print("Fit for Navigator." if report.ok else f"{len(report.errors)} error(s).", file=out)
+    return 0 if report.ok else 1
 
 
 def _ask(question: str) -> bool:

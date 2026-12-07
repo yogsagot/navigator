@@ -134,6 +134,30 @@ maintainer's, outward-facing steps.
   name. `TITLES` is in the registries fixture. The user's page is `docs/en/plugins.md` (Options > Plugins, the
   catalogue, `nav plugin`), linked from `docs/en/README.md`.
 
+## Author tooling (phase 5)
+
+- **`navigator/testing.py`** is where `FakeTerminal`, `Until`, `IDLE`, `LISTED`, `run_app`, `awaited`, `wait_until`,
+  `handled`, `started` and `settle` live now, moved verbatim from `tests/conftest.py`, which re-exports them so every
+  `from conftest import ...` works. It must not import pytest, since it ships. For plugin authors it adds:
+  - `Sandbox(base)`, the suite's isolation as a context manager: XDG directories, `SETTINGS.reset()` with
+    `on_error=crash` and `desktop_vfs=off`, an in-memory `DATABASE`, English, `HOOKS`/`UNDO` cleared, and modules
+    imported from `sys.path` entries added inside it dropped on exit;
+  - `plugin_app(package, strict=True)`: the real loader on the package's parent, filtered to that package, then a
+    `Navigator` on a `FakeTerminal`.
+
+  Neither snapshots the registries: `run_app` stops the app, which closes the plugin's `Host`.
+- **`navigator/lib/plugins/authoring.py`**: `new(id, where, name=)` writes `files_for(...)` (a project whose own test
+  passes) and runs `python -m navml build navigator_plugin_<id>` in a subprocess with the project on `PYTHONPATH`.
+  `check(path, load=True)` returns a `Report` of errors, warnings and passes:
+  - the manifest, and `compatible`;
+  - `pyproject.toml`: the entry point under the id naming the package, no `navigator-fm` dependency, `plugin.toml`
+    in package-data;
+  - `navml build --check` in a subprocess;
+  - `navml.translate.scan` against each `locales/*.toml` (gaps are warnings);
+  - a real load and stop.
+
+  CLI: `nav plugin new ID [--name] [--dir]`, `nav plugin check [PATH] [--no-load]`, which exits 1 on an error.
+
 ## Rules
 
 - **`[plugins]` is not a typed settings section** on purpose: a `Section` needs a `doc` and `title` per setting, each a
