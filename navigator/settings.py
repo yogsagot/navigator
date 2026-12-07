@@ -45,11 +45,13 @@ from collections.abc import Iterable, Mapping
 from pathlib import Path
 from typing import Any, ClassVar
 
+from navkit.hooks import HOOKS
 from navkit.i18n import tr
 from navkit.reactive import Reactive
 from navml.coder import Coder
 
 from navigator.lib.appearance import filetypes
+from navigator.lib.plugins import hooks as _hooks  # noqa: F401 -- declares settings.saved
 from navigator.lib.editor.encodings import CODECS as _CODECS, LEGACY as _LEGACY_ENCODINGS
 
 _ALL_ENCODINGS = tuple(key for key, _, _ in _CODECS)
@@ -1428,6 +1430,7 @@ class Settings:
             content.section(section).update(self.section(section).values())
         write_atomically(target, content.render())
         self.path = target
+        HOOKS.fire("settings.saved", section=section)
         return target
 
 

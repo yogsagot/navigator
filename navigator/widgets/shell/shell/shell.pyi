@@ -66,11 +66,13 @@ from navigator.lib.system import fuzzy
 from navigator.lib.system.subshell import HistoryReady, PickChosen
 from navigator.widgets.shell.command_line.command_line import HISTORY_ID
 from navigator.widgets.shell.shell.helpers import _escape
+from navkit.hooks import HOOKS
 from navkit.reactive import untracked
 from navigator.lib.drives import DriveGone, Location, drive_of
 from navigator.lib.system.title import window_title
 from navigator.lib.appearance import filetypes
 from navigator.lib.config.associations import HIGHLIGHT
+from navigator.lib.plugins import hooks as _hooks
 from navigator.widgets.editor.edit_window import FileSaved
 from navigator.lib.system.subshell import shell_word
 from navigator.widgets.shell.shell.helpers import MAX_COMPLETIONS

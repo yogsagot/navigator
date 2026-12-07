@@ -11,10 +11,12 @@ import errno
 import os
 from typing import TYPE_CHECKING, Any, Sequence
 
+from navkit.hooks import HOOKS
 from navkit.i18n import tr
 
 from navml.widgets.dialog.dialog import Dialog
 
+from navigator.lib.plugins import hooks as _hooks  # noqa: F401 -- declares file.rename
 from navigator.widgets.manager.panel import Panel
 from navigator.lib.drives import Location, drive_of
 from navigator.lib.file_ops import undo as undo_history
@@ -100,6 +102,14 @@ class Renaming(_Base):
                              old=old, new=new, reason=tr("a name cannot hold a /")),
                          buttons="ok").execute(app)
             return
+        # A plugin's say: refuse, or give the file another name.
+        asked = await HOOKS.before("file.rename", pairs=[(here, old, new)])
+        if asked.vetoed:
+            self._refused(asked, tr("Rename"))
+            return
+        if not asked["pairs"]:
+            return
+        here, old, new = asked["pairs"][0]
         taken = "a file of that name is already there"
         as_root = False
 
@@ -179,6 +189,7 @@ class Renaming(_Base):
                 cursor_key = key(None, at[1])
         if marked != panel.marked:
             panel.marked = frozenset(marked)
+        await HOOKS.after("file.rename", pairs=list(renamed))
         for place, _old, new in renamed:
             if place.is_local:
                 await self.emit(FileSaved(place.local / new))
@@ -221,6 +232,13 @@ class Renaming(_Base):
         if not rows:
             return
         pairs = [(row.item.place, row.item.name, row.new) for row in rows]
+        asked = await HOOKS.before("file.rename", pairs=pairs)
+        if asked.vetoed:
+            self._refused(asked, tr("Rename"))
+            return
+        pairs = list(asked["pairs"])
+        if not pairs:
+            return
         done = await self._run_renames(pairs)
         if done:
             UNDO.push(undo_history.Renamed(tuple(done)))

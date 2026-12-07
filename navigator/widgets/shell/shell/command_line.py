@@ -11,6 +11,7 @@ from pathlib import Path
 from typing import TYPE_CHECKING, Any
 
 from navkit.events import KeyEvent
+from navkit.hooks import HOOKS
 from navkit.reactive import untracked
 
 from navml.history import HISTORY
@@ -19,6 +20,7 @@ from navigator.lib.drives import DriveGone, Location, drive_of
 from navigator.lib.system.title import window_title
 from navigator.lib.appearance import filetypes
 from navigator.lib.config.associations import HIGHLIGHT
+from navigator.lib.plugins import hooks as _hooks  # noqa: F401 -- declares file.saved
 from navigator.settings import SETTINGS
 from navigator.widgets.manager.manager import Manager
 from navigator.widgets.shell.shell.helpers import _escape
@@ -202,6 +204,7 @@ class CommandLineMixin(_Base):
         from navigator.widgets.tree.directory_tree import DirectoryTree
         from navigator.widgets.viewer.file_viewer import FileViewer
 
+        HOOKS.fire("file.saved", path=event.path)
         directory = event.path.parent
         rules = event.path == associations.path_of(HIGHLIGHT)
         for window in self.desktop.windows():

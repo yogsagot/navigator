@@ -32,6 +32,7 @@ from navkit.commands import Command
 from navkit.database import DATABASE
 from navkit.events import Event, KeyEvent, MouseClickEvent, PasteEvent
 from navkit.glyphs import tier_named
+from navkit.hooks import HOOKS
 from navkit.i18n import tr, tr_n
 from navkit.process import MARKER
 from navkit.reactive import effect
@@ -48,6 +49,7 @@ from navigator.commands import AsciiTable, Help, OpenSmartpad, PlayMacro, Quit, 
 from navigator.commands import ShowUserScreen, ToggleConsole, ToggleTimerLine
 from navigator.lib.system.subshell import CommandFinished, CompletionsReady, HistoryChosen, HistoryReady, PickChosen
 from navigator.lib.system.title import window_title
+from navigator.lib.plugins import Plugins
 from navml.widgets.menu.commands import OpenMenu, ShowContextMenu
 from navigator.lib.appearance import scheme as scheme_module
 from navigator.lib.appearance.scheme import (
@@ -120,6 +122,9 @@ class Navigator(Application):
         #: The steps of :meth:`on_stop` that failed, each logged: ``main()``
         #: says how many once the terminal is the shell's again.
         self.shutdown_failures = 0
+        #: The plugins found and registered by ``main()`` (``--no-plugins``:
+        #: none); started in :meth:`on_start`, stopped first in :meth:`on_stop`.
+        self.plugins = Plugins()
         self._given = (left, right) if given else None
         #: The directory Navigator started in, DOS's current one at the start.
         self._start = left
@@ -163,6 +168,10 @@ class Navigator(Application):
         self.use_terminal_info(replace(terminal.info, glyphs=tier))
 
     async def on_start(self) -> None:
+        # Hooks fire from threads too (a connection made on one): the loop is
+        # told so they are handed to it, and a handler's failure goes to errors.log.
+        HOOKS.loop = asyncio.get_running_loop()
+        HOOKS.error_sink = errorlog.append
         # Started now rather than on the first command, because its prompt
         # is what the command line shows -- to somebody looking at a terminal.
         # Headless, nobody is, and the first command starts it as before.
@@ -203,6 +212,18 @@ class Navigator(Application):
         # once its desktop was in place (``RunMenu``).
         if SETTINGS.startup.auto_user_menu:
             self.shell.spawn(self.shell.user_menu())
+        # Last, so a plugin finds the whole desktop -- the menu, the panels,
+        # what a saved desktop brought back -- and a slow one holds up nothing before it.
+        await self._start_plugins()
+
+    async def _start_plugins(self) -> None:
+        """Every registered plugin's ``start(app)``; what failed is said in a
+        toast (and is in ``errors.log``): the screen is up, so the terminal
+        is no place for it."""
+        known = len(self.plugins.problems)
+        await self.plugins.start(self)
+        for problem in self.plugins.problems[known:]:
+            self.shell.toast(problem, title=tr("Error"))
 
     def _say_tmux_bidi(self) -> None:
         """Inside tmux, a right-to-left screen: say once that the terminal's own
@@ -384,6 +405,9 @@ class Navigator(Application):
         running."""
         for name, step in (
             ("stopping the stall watchdog", self._stop_watchdog),
+            # Before the desktop is saved and the shell stopped: a plugin
+            # that added windows or menu items takes them away while they are there.
+            ("stopping the plugins", lambda: self.plugins.stop(self)),
             ("saving the desktop", self._autosave_desktop),
             ("recording the open viewers and editors", lambda: remember_windows(self.shell.desktop)),
             ("keeping the last editor rectangle", save_edit_bounds),
@@ -917,6 +941,23 @@ def clear_histories() -> None:
             model.delete_where(pinned=False)
 
 
+def load_plugins(disabled: bool = False) -> Any:
+    """The plugins found and registered (``navigator.lib.plugins``): none
+    with *disabled* (``--no-plugins``) or ``[plugins] enabled`` off.  What
+    went wrong is said on the terminal -- the screen is not up yet -- and
+    written to ``errors.log``; Navigator starts either way."""
+    from navigator.lib.plugins import Plugins, configured
+
+    enabled, left_out = configured(SETTINGS.extras.get("plugins", {}))
+    if disabled or not enabled:
+        return Plugins()
+    plugins = Plugins.discover(disabled=left_out)
+    plugins.register()
+    for problem in plugins.problems:
+        print(f"nav: {problem}", file=sys.stderr)
+    return plugins
+
+
 def open_database(path: Path | None = None) -> None:
     """Open the database every model uses, or carry on in memory.
 
@@ -1017,6 +1058,11 @@ def main(argv: list[str] | None = None) -> int:
              "either way it is appended to errors.log beside the database",
     )
     parser.add_argument(
+        "--no-plugins", action="store_true",
+        help="start without any plugin (the ones named in the navigator.plugins "
+             "entry points and the plugins/ directory beside navigator.ini)",
+    )
+    parser.add_argument(
         "--config", metavar="PATH", type=Path, default=None,
         help=f"the settings file to read and save (default: {config_path()})",
     )
@@ -1083,6 +1129,10 @@ def main(argv: list[str] | None = None) -> int:
     # A flag is this session's alone: it wins over the settings file and is
     # never written back to it.
     language.install((SETTINGS.path or config_path()).parent)
+    # After the catalogues, so a plugin's are over Navigator's; before the
+    # language is applied, so they are read; and before the app, so what it
+    # subscribes to is there when the first window opens.
+    plugins = load_plugins(disabled=args.no_plugins)
     language.apply(args.language if args.language is not None else SETTINGS.interface.language)
     appearance = SETTINGS.appearance
     if args.theme is not None:
@@ -1153,6 +1203,7 @@ def main(argv: list[str] | None = None) -> int:
     dim_modal = appearance.dim_modal if args.dim_modal is None else args.dim_modal
     app = Navigator(left, right, scheme, terminal=terminal, dim_modal=dim_modal,
                     given=bool(args.left), theme=theme, on_error=args.on_error, edit=edit)
+    app.plugins = plugins
     app.marks = appearance.marks if args.marks is None else args.marks
     app.direction = args.direction if args.direction is not None else SETTINGS.interface.direction
     app.run()

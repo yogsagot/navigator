@@ -10,8 +10,10 @@ import asyncio
 from pathlib import Path
 from typing import TYPE_CHECKING, Any
 
+from navkit.hooks import HOOKS
 from navkit.i18n import tr, tr_n
 
+from navigator.lib.plugins import hooks as _hooks  # noqa: F401 -- declares file.erase
 from navigator.widgets.manager.commands import Delete
 from navigator.widgets.manager.panel import Panel
 from navigator.widgets.tree.directory_tree.directory_tree import reread_trees
@@ -139,6 +141,13 @@ class Erasing(_Base):
         from navigator.lib.system.progress import Rate
         from navigator.widgets.file_ops.delete_progress import DeleteProgress
 
+        # A plugin's say (not for Undo's own run): refuse, or change what goes.
+        if record:
+            asked = await HOOKS.before("file.erase", sources=list(request.sources), trash=request.trash)
+            if asked.vetoed:
+                self._refused(asked, tr("Erase"))
+                return []
+            request.sources = list(asked["sources"])
         job = fileerase.EraseJob()
         base = source_base(request.sources)
         work = asyncio.ensure_future(asyncio.to_thread(fileerase.run, request, job))
@@ -159,7 +168,10 @@ class Erasing(_Base):
                                   lambda question: self._answer_erase_question(question, quiet=quiet),
                                   background=lambda: (job.done, max(1, job.total), relative_to(job.path, base)),
                                   title=tr("Erase"), subject=job_subject("erase", request.sources))
-            return await work
+            done = await work
+            if record:
+                await HOOKS.after("file.erase", sources=list(request.sources), trash=request.trash, done=list(done))
+            return done
         finally:
             if not work.done():
                 job.stop()

@@ -36,6 +36,7 @@ from typing import Any
 
 from navkit.commands import Command
 from navkit.events import Event
+from navkit.hooks import HOOKS
 from navkit.i18n import tr
 from navkit.reactive import effect, reactive, untracked
 from navkit.widget import Widget
@@ -52,6 +53,7 @@ from navml.commands import (
     WindowManager,
     ZoomWindow,
 )
+from navml import hooks as _hooks  # noqa: F401 -- declares window.opened / window.closed
 from navml.widgets.window import Window
 
 
@@ -193,6 +195,7 @@ class Desktop(Widget):
         app = self.application
         if app is not None and app.is_running:
             self.spawn(self.emit(OpenedEvent()))
+        HOOKS.fire("window.opened", window=window, desktop=self)
         return window
 
     def activate(self, window: Window) -> None:
@@ -227,6 +230,10 @@ class Desktop(Widget):
         """Take *window* off, and give the keyboard to the one under it."""
         if window not in self.children:
             return
+        self._close(window)
+        HOOKS.fire("window.closed", window=window, desktop=self)
+
+    def _close(self, window: Window) -> None:
         was_active = window is self.active_window
         self.remove(window)
         # Its number is free for the next window, and must not come back with

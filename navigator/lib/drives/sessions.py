@@ -29,7 +29,9 @@ from collections.abc import Callable
 from dataclasses import dataclass, field
 from typing import Any
 
+from navkit.hooks import HOOKS
 from navkit.i18n import tr
+from navigator.lib.plugins import hooks as _hooks  # noqa: F401 -- declares drive.connected, drive.lost
 from navigator.lib.drives import Drive, DriveGone, mount, mounted, unmount
 from navigator.lib.drives.location import Site
 
@@ -287,7 +289,9 @@ class SessionManager:
         drive = scheme_module(site.scheme).connect(site, answers or Answers())
         drive.on_lost = lambda: self.close(site, "lost")
         self.touch(site)
-        return mount(drive)
+        mounted_drive = mount(drive)
+        HOOKS.fire("drive.connected", site=site)
+        return mounted_drive
 
     def touch(self, site: Site) -> None:
         self._used[site] = time.monotonic()
@@ -306,6 +310,7 @@ class SessionManager:
         except Exception:
             pass
         self._tell(site, why)
+        HOOKS.fire("drive.lost", site=site, why=why)
         return True
 
     def reason(self, site: Site) -> str:

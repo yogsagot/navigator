@@ -34,6 +34,7 @@ from typing import Any, Iterable
 from navkit.application import REPEAT_EVERY
 from navkit.bidi import display_width
 from navkit.events import KeyEvent, WakeEvent
+from navkit.hooks import HOOKS
 from navkit.i18n import tr, tr_n
 from navkit.reactive import Binding, Reactive, bind, computed, effect, peek, reactive, unbind, untracked
 from navkit.stylesheet import StyleProperty
@@ -54,6 +55,7 @@ from navigator.lib.drives.listing import (
     scan_directory,
     shown_in_listing,
 )
+from navigator.lib.plugins import hooks as _hooks  # noqa: F401 -- declares panel.directory_changed, panel.selection_changed
 from navigator.lib.system import dirwatch
 from navigator.settings import SETTINGS, PanelDefaultsData
 from navigator.widgets.manager.panel.drag import Dropped
@@ -351,6 +353,8 @@ class Panel(Places, Tagging, Modes, QuickSearching, Mouse, InfoLines, Painting, 
         #: record and the settings; None until its first look.  Its presence
         #: is also what tells :class:`_Arrival` the panel is ready.
         self._kept_dir: tuple[Location, str, dict[str, Any]] | None = None
+        #: The tags :meth:`_announce_selection` last told the hooks of.
+        self._announced_marked: frozenset[str] = frozenset()
         if path is not None:
             self.location = Location.of(path)
 
@@ -397,6 +401,14 @@ class Panel(Places, Tagging, Modes, QuickSearching, Mouse, InfoLines, Painting, 
         effect(self, Panel._follow_git)
         effect(self, Panel._watch_git)
         effect(self, Panel._keep_directory_settings)
+        effect(self, Panel._announce_selection)
+
+    def _announce_selection(self) -> None:
+        """``panel.selection_changed``, once per batch in which the tags changed."""
+        marked = self.marked
+        if marked != self._announced_marked:
+            self._announced_marked = marked
+            HOOKS.fire("panel.selection_changed", panel=self, marked=marked)
 
     def unmounting(self) -> None:
         self._stop_watching()
@@ -543,7 +555,15 @@ class Panel(Places, Tagging, Modes, QuickSearching, Mouse, InfoLines, Painting, 
         elif marked:
             marked &= {entry.key for entry in entries}
         self.marked = marked
-        self._listed = where
+        previous, self._listed = self._listed, where
+
+        def arrived() -> None:
+            # ``panel.directory_changed``: told once the cursor is placed, and
+            # only for a directory come to, not a re-read of the one listed.
+            if where != previous:
+                HOOKS.fire("panel.directory_changed", panel=self, location=path, error=error,
+                           previous=previous if isinstance(previous, Location) else None)
+
         target, keep = request.return_to, request.keep
         if keep is not None and keep[0] == path and target is None:
             # A re-read of the same directory: the cursor stays on its entry,
@@ -552,6 +572,7 @@ class Panel(Places, Tagging, Modes, QuickSearching, Mouse, InfoLines, Painting, 
             found = next((i for i, item in enumerate(entries) if item.key == key), None)
             self.cursor = found if found is not None else min(cursor, max(0, len(entries) - 1))
             self.scroll = scroll
+            arrived()
             return
         # By key first: a listing's entries may share a name (``a/README``,
         # ``b/README``), never a key; a directory's key is its name.
@@ -560,6 +581,7 @@ class Panel(Places, Tagging, Modes, QuickSearching, Mouse, InfoLines, Painting, 
             at = next((index for index, item in enumerate(entries) if item.name == target), 0)
         self.cursor = at
         self.scroll = 0
+        arrived()
 
     def _keep_counts(self, entries: list[DirEntry]) -> list[DirEntry]:
         """*entries*, a re-read of the directory listed, with the bytes Alt+G

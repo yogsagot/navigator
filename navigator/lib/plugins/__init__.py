@@ -1,0 +1,306 @@
+"""Plugins: code that is not Navigator's, loaded into it.
+
+Not DN's -- DOS Navigator had none.  A plugin is a Python module or package
+with up to three functions, each optional:
+
+``register(host)``
+    Called once at start, before the first screen exists, with the
+    plugin's :class:`Host`.  Subscribe to hooks, add catalogues; nothing of the
+    application is built yet.
+``start(app)``
+    Called once the desktop is up (``Navigator.on_start``), sync or ``async``:
+    the menu, the desktop and the panels exist, and a plugin adds its menu
+    items, commands and windows here.
+``stop(app)``
+    Called first on the way out (``Navigator.on_stop``), sync or ``async``,
+    while the desktop is still there.  The plugin's hooks are taken away after.
+
+**Where they come from**: the ``navigator.plugins`` entry-point group (a
+pip-installed package: ``[project.entry-points."navigator.plugins"] name =
+"package"``), and ``plugins/`` beside ``navigator.ini`` -- each ``name.py`` or
+``name/__init__.py`` there, imported as ``navigator_plugins.name`` so that a
+package's own relative imports and ``navml.register`` work.  ``--no-plugins``
+loads none; so does ``enabled = no`` in a ``[plugins]`` section of
+``navigator.ini``, and ``disabled = name, name`` leaves some out (:func:`configured`).
+The section is not one of ``navigator.settings``' typed ones -- there is no
+dialog for it -- so the file keeps it as it is written (``SETTINGS.extras``).
+
+**A plugin that fails never stops Navigator**: an error in loading, in one of
+the three functions, or in a hook handler is written to ``errors.log``, said on
+the terminal if it happened before the screen was up, and the plugin is left out
+from there on (its hooks are taken away); the others run.
+
+**A plugin with markup ships its generated files** (``*_nml.py`` and
+``.pyi`` from ``python -m navml build``): Navigator never compiles ``.nml``
+when it loads one.
+
+The hooks a plugin can subscribe to are declared in :mod:`navigator.lib.plugins.hooks`.
+"""
+
+from __future__ import annotations
+
+import asyncio
+import importlib
+import importlib.metadata
+import importlib.util
+import sys
+import types
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import Any, Callable, Iterator
+
+from navkit.hooks import HOOKS, Handler, Subscription
+
+from navigator.lib.plugins import hooks as _hooks  # noqa: F401 -- declares every hook
+
+__all__ = ["Host", "Plugin", "Plugins", "GROUP", "PACKAGE", "START_TIMEOUT", "configured", "directory"]
+
+#: The entry-point group a pip-installed plugin is named in.
+GROUP = "navigator.plugins"
+#: The package a plugin from ``plugins/`` beside ``navigator.ini`` is imported under.
+PACKAGE = "navigator_plugins"
+#: Seconds an ``async`` ``start`` or ``stop`` is given before it is abandoned.
+START_TIMEOUT = 10.0
+
+
+def directory() -> Path:
+    """``plugins/`` beside ``navigator.ini``."""
+    from navigator.settings import config_dir
+
+    return config_dir() / "plugins"
+
+
+def configured(section: dict[str, str]) -> tuple[bool, tuple[str, ...]]:
+    """``(enabled, disabled)`` from a ``[plugins]`` section's raw ``{key:
+    text}``: ``enabled = no`` (or ``off``, ``false``, ``0``) loads none, and
+    ``disabled`` is a comma-separated list of names to leave out.  Anything
+    unreadable counts as the default."""
+    off = section.get("enabled", "yes").strip().lower() in ("no", "off", "false", "0")
+    names = tuple(name.strip() for name in section.get("disabled", "").split(",") if name.strip())
+    return not off, names
+
+
+class Host:
+    """What a plugin is given: its way into Navigator.
+
+    Everything that can be undone is done through here, so that taking a
+    plugin away takes what it did with it."""
+
+    def __init__(self, name: str) -> None:
+        self.name = name
+        #: The application, once ``start`` is called; None before.
+        self.app: Any = None
+        self._closers: list[Callable[[], None]] = []
+
+    def on(self, hook: str, fn: Handler, *, phase: str = "after", priority: int = 0) -> Subscription:
+        """*fn* subscribed to *hook*'s *phase* (``navkit.hooks``): ``before``
+        may refuse or change the work and exists only for a hook that can be
+        vetoed; ``after`` is told it happened.  Lower *priority* runs first."""
+        return HOOKS.on(hook, fn, phase=phase, owner=self.name, priority=priority)
+
+    def register_package(self, package: str, *, locales: bool = True) -> None:
+        """*package*'s ``.nml`` components findable by name (``navml.register``)
+        and, with *locales*, its ``locales/*.toml`` catalogues added to the
+        languages (``navkit.i18n.register_package``) when it has any."""
+        import navml
+        from navkit import i18n
+
+        navml.register(package)
+        if locales:
+            module = f"{package}.locales"
+            if importlib.util.find_spec(module) is not None:
+                i18n.register_package(module)
+
+    def on_close(self, undo: Callable[[], None]) -> None:
+        """*undo* called when the plugin is taken away -- after ``stop``, or
+        when it failed -- last registered first.  For what a plugin adds that
+        the host does not know how to remove."""
+        self._closers.append(undo)
+
+    def close(self) -> list[BaseException]:
+        """Take away what the plugin subscribed and registered; what failed."""
+        HOOKS.remove_owner(self.name)
+        failures: list[BaseException] = []
+        while self._closers:
+            try:
+                self._closers.pop()()
+            except Exception as error:
+                failures.append(error)
+        return failures
+
+
+@dataclass
+class Plugin:
+    """One plugin found, and how far it got."""
+
+    name: str
+    #: Where it came from: ``entry point NAME`` or its path.
+    source: str
+    #: ``found`` -> ``registered`` -> ``started`` -> ``stopped``; or ``failed``
+    #: or ``disabled`` (named in ``[plugins] disabled``, never imported).
+    state: str = "found"
+    #: The module (or whatever the entry point named) once imported.
+    module: Any = None
+    #: Why it failed, one line.
+    error: str = ""
+    host: Host = field(init=False)
+
+    def __post_init__(self) -> None:
+        self.host = Host(self.name)
+
+
+def _line(error: BaseException) -> str:
+    return f"{type(error).__name__}: {error}".replace("\n", " ")
+
+
+class Plugins:
+    """The plugins of one run, in the order they are loaded: entry points by
+    name, then the directory's by name."""
+
+    def __init__(self, items: list[Plugin] | None = None) -> None:
+        self.items: list[Plugin] = list(items or [])
+        #: What went wrong, as lines for the terminal.
+        self.problems: list[str] = []
+
+    def __iter__(self) -> Iterator[Plugin]:
+        return iter(self.items)
+
+    def __len__(self) -> int:
+        return len(self.items)
+
+    def get(self, name: str) -> Plugin | None:
+        return next((plugin for plugin in self.items if plugin.name == name), None)
+
+    @property
+    def names(self) -> list[str]:
+        return [plugin.name for plugin in self.items]
+
+    # -- finding -----------------------------------------------------------------------------
+
+    @classmethod
+    def discover(cls, *, folder: Path | None = None, disabled: tuple[str, ...] = (),
+                 entry_points: list[Any] | None = None) -> Plugins:
+        """The plugins there are: *entry_points* (the group's, when not given),
+        and *folder*'s (:func:`directory` unless given).  Nothing is imported
+        yet.  A name found twice is loaded once, the entry point's."""
+        found = cls()
+        seen: set[str] = set()
+
+        def add(name: str, source: str) -> Plugin | None:
+            if name in seen:
+                found.problems.append(f"plugin {name}: {source} is left out, the name is taken")
+                return None
+            seen.add(name)
+            plugin = Plugin(name, source)
+            if name in disabled:
+                plugin.state = "disabled"
+            found.items.append(plugin)
+            return plugin
+
+        points = importlib.metadata.entry_points(group=GROUP) if entry_points is None else entry_points
+        for point in sorted(points, key=lambda each: each.name):
+            plugin = add(point.name, f"entry point {point.name} = {point.value}")
+            if plugin is not None:
+                plugin.module = point
+        place = directory() if folder is None else folder
+        try:
+            names = sorted(place.iterdir()) if place.is_dir() else []
+        except OSError as error:
+            found.problems.append(f"plugins: {place}: {error.strerror or error}")
+            names = []
+        for path in names:
+            name = path.stem if path.is_file() else path.name
+            if name.startswith((".", "_")) or not name.isidentifier():
+                continue
+            if path.is_file() and path.suffix != ".py":
+                continue
+            if path.is_dir() and not (path / "__init__.py").is_file():
+                continue
+            plugin = add(name, str(path))
+            if plugin is not None and plugin.module is None:
+                plugin.module = path
+        return found
+
+    # -- the three steps ---------------------------------------------------------------------
+
+    def register(self, folder: Path | None = None) -> None:
+        """Import each plugin and call its ``register(host)``.  *folder* is
+        where the directory plugins were found; :func:`directory` unless given."""
+        base = directory() if folder is None else folder
+        for plugin in self.items:
+            if plugin.state != "found":
+                continue
+            try:
+                plugin.module = self._import(plugin, base)
+                register = getattr(plugin.module, "register", None)
+                if register is not None:
+                    register(plugin.host)
+                plugin.state = "registered"
+            except Exception as error:
+                self._fail(plugin, "loading", error)
+
+    def _import(self, plugin: Plugin, base: Path) -> Any:
+        wanted = plugin.module
+        if isinstance(wanted, Path):
+            parent = sys.modules.get(PACKAGE)
+            if parent is None or list(getattr(parent, "__path__", ())) != [str(base)]:
+                parent = types.ModuleType(PACKAGE)
+                parent.__path__ = [str(base)]  # type: ignore[attr-defined]
+                sys.modules[PACKAGE] = parent
+                importlib.invalidate_caches()
+            return importlib.import_module(f"{PACKAGE}.{plugin.name}")
+        return wanted.load()
+
+    async def start(self, app: Any) -> None:
+        """Every registered plugin's ``start(app)``, in turn."""
+        for plugin in self.items:
+            if plugin.state != "registered":
+                continue
+            plugin.host.app = app
+            try:
+                await _call(getattr(plugin.module, "start", None), app)
+                plugin.state = "started"
+            except Exception as error:
+                self._fail(plugin, "starting", error)
+
+    async def stop(self, app: Any) -> None:
+        """Every started plugin's ``stop(app)``, last started first, then
+        what it subscribed is taken away.  Each is stopped whatever the one
+        before did."""
+        for plugin in reversed(self.items):
+            if plugin.state not in ("started", "registered"):
+                continue
+            try:
+                if plugin.state == "started":
+                    await _call(getattr(plugin.module, "stop", None), app)
+            except Exception as error:
+                self._fail(plugin, "stopping", error)
+            else:
+                plugin.state = "stopped"
+            self._close(plugin)
+
+    def _close(self, plugin: Plugin) -> None:
+        for error in plugin.host.close():
+            self._log(error, f"plugin {plugin.name}: taking it away")
+
+    def _fail(self, plugin: Plugin, what: str, error: BaseException) -> None:
+        plugin.state = "failed"
+        plugin.error = f"{what}: {_line(error)}"
+        self._log(error, f"plugin {plugin.name}: {what}")
+        self.problems.append(f"plugin {plugin.name}: {plugin.error}; it is left out (see errors.log)")
+        self._close(plugin)
+
+    @staticmethod
+    def _log(error: BaseException, context: str) -> None:
+        from navigator.lib.system import errorlog
+
+        errorlog.append(error, context)
+
+
+async def _call(function: Callable[[Any], Any] | None, app: Any) -> None:
+    """*function*(*app*), awaited when it is ``async``, within :data:`START_TIMEOUT`."""
+    if function is None:
+        return
+    result = function(app)
+    if asyncio.iscoroutine(result) or isinstance(result, asyncio.Future):
+        await asyncio.wait_for(result, START_TIMEOUT)

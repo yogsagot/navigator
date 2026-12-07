@@ -21,6 +21,7 @@ from typing import Any, Iterable
 from navkit.application import REPEAT_EVERY
 from navkit.bidi import display_width
 from navkit.events import KeyEvent, WakeEvent
+from navkit.hooks import HOOKS
 from navkit.i18n import tr, tr_n
 from navkit.reactive import Binding, Reactive, bind, computed, effect, peek, reactive, unbind, untracked
 from navkit.stylesheet import StyleProperty
@@ -29,6 +30,7 @@ from navigator.lib.config import country
 from navigator.lib.drives import Drive, DriveGone, Location, drive_of
 from navigator.lib.file_ops.clip import CLIP
 from navigator.lib.drives.listing import DirEntry, ScanJob, entry_at, make_entry, order_entries, restat_found, scan_directory, shown_in_listing
+from navigator.lib.plugins import hooks as _hooks
 from navigator.lib.system import dirwatch
 from navigator.settings import SETTINGS, PanelDefaultsData
 from navigator.widgets.manager.panel.drag import Dropped
@@ -276,6 +278,7 @@ class Panel(ListViewer, _Component):
     def drive(self) -> Drive: ...
     def entry_location(self, entry: DirEntry) -> Location: ...
     def mounted(self) -> None: ...
+    def _announce_selection(self) -> None: ...
     def unmounting(self) -> None: ...
     def _rescan(self) -> None: ...
     async def _await_scan(self, generation: int, request: _ScanRequest, future: concurrent.futures.Future[Any]) -> None: ...
@@ -345,3 +348,4 @@ class Panel(ListViewer, _Component):
     _generation: _Any
     _pending: _ScanRequest | None
     _scan_job: ScanJob | None
+    _announced_marked: frozenset[str]

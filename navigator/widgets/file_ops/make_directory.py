@@ -22,9 +22,11 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
+from navkit.hooks import HOOKS
 from navkit.i18n import tr
 
 from navigator.lib.drives import Location, drive_of
+from navigator.lib.plugins import hooks as _hooks  # noqa: F401 -- declares file.mkdir
 from navigator.lib.file_ops import undo as undo_history
 from navigator.lib.file_ops.undo import UNDO
 
@@ -97,9 +99,24 @@ async def make_directory_in(app: Any, base: Path | Location, name: str) -> Made 
     """*name* made in *base*, as DN's ``CreateDirInheritance``: each
     directory on the way that is not there made in turn, one there already
     accepted without a word.  What was done (:class:`Made`), or None when
-    *As root* was declined.  Any other failure is raised (``OSError``) --
-    what was made before it stays, as DN's did -- for the caller to say
-    with :func:`failure_text`."""
+    *As root* was declined -- or a plugin refused (``file.mkdir``, whose
+    reason, if it gave one, is said in a toast).  Any other failure is raised
+    (``OSError``) -- what was made before it stays, as DN's did -- for the
+    caller to say with :func:`failure_text`."""
+    asked = await HOOKS.before("file.mkdir", base=Location.of(base), name=name)
+    if asked.vetoed:
+        toast = getattr(getattr(app, "root", None), "toast", None)
+        if asked.reason and toast is not None:
+            toast(asked.reason, title=tr("Make directory"))
+        return None
+    made = await _make_directory_in(app, asked["base"], asked["name"])
+    if made is not None:
+        await HOOKS.after("file.mkdir", base=Location.of(asked["base"]), name=asked["name"],
+                          made=list(made.made))
+    return made
+
+
+async def _make_directory_in(app: Any, base: Path | Location, name: str) -> Made | None:
     from navigator.lib.drives.root import ROOT_DRIVE
     from navigator.lib.system.elevate import ELEVATION
 

@@ -11,10 +11,12 @@ from pathlib import Path
 from typing import TYPE_CHECKING, Any, Awaitable, Callable
 
 from navkit import glyphs as glyphs_module
+from navkit.hooks import HOOKS
 from navkit.i18n import tr, tr_n
 
 from navml.widgets.dialog.dialog import Dialog
 
+from navigator.lib.plugins import hooks as _hooks  # noqa: F401 -- declares file.copy, file.move
 from navigator.widgets.manager.commands import Copy, Delete
 from navigator.widgets.manager.panel import Panel
 from navigator.widgets.manager.panel.drag import Dropped, label_for
@@ -324,6 +326,20 @@ class Copying(_Base):
         from navigator.lib.file_ops import filecopy
 
         app = self.application
+        hook = "file.move" if move else "file.copy"
+        # A plugin's say, once the dialog is answered (not for Undo's own run,
+        # which takes back what was allowed): it may refuse, or change what is
+        # copied and where.  A request of *pairs* (Synchronize) names its own.
+        if record:
+            paired = request.pairs is not None
+            asked = await HOOKS.before(
+                hook, panel=panel, target=request.target,
+                sources=[source for source, _ in request.pairs] if paired else list(request.sources))
+            if asked.vetoed:
+                self._refused(asked, tr("Move") if move else tr("Copy"))
+                return False
+            if not paired:
+                request.sources, request.target = list(asked["sources"]), asked["target"]
         job = filecopy.CopyJob()
         work = asyncio.ensure_future(asyncio.to_thread(filecopy.run, request, job, here))
         try:
@@ -344,6 +360,9 @@ class Copying(_Base):
                     UNDO.push(undo_history.Copied(tuple(job.copied), job.overwritten))
         if done_into is not None:
             done_into.extend(done)
+        if record:
+            await HOOKS.after(hook, panel=panel, target=request.target, sources=list(request.sources),
+                              done=list(done), stopped=job.stopped)
         # The window may have closed while the copy was in the background.
         # A panel showing where the first source went lands on it there --
         # or, packed into an archive (Shift+F1), on the archive.
@@ -386,6 +405,13 @@ class Copying(_Base):
             # ``BeepAfterCopy``, after a copy that was not aborted.
             app.bell()
         return not job.stopped
+
+    def _refused(self, call: Any, title: str) -> None:
+        """What a plugin's refusal (``call``, a vetoed ``before``) says, in a
+        toast under *title* -- the plugin's own words; none, nothing."""
+        toast = getattr(getattr(self.application, "root", None), "toast", None)
+        if call.reason and toast is not None:
+            toast(call.reason, title=title)
 
     async def _watch_copy(self, work: asyncio.Future[Any], job: Any, move: bool, *,
                           subject: str = "", base: str = "") -> None:
@@ -575,6 +601,13 @@ class Copying(_Base):
                 # cancellation of this task is not swallowed with its own.
                 shown.cancel()
                 await asyncio.wait({shown})
+        if work.done() and not work.cancelled():
+            from navigator.lib.system.job import Stopped as _Stopped
+
+            problem = work.exception()
+            HOOKS.fire("job.finished", title=title or named, subject=subject,
+                       stopped=bool(job.stopped or isinstance(problem, _Stopped)),
+                       failed=problem is not None and not isinstance(problem, _Stopped))
         if seen and work.done() and not work.cancelled():
             from navigator.lib.system.job import Stopped
 

@@ -388,6 +388,16 @@ def _nothing_on_the_clip(monkeypatch, _first_find_answers):
 
 
 @pytest.fixture(autouse=True)
+def _no_hook_subscribers():
+    """No test's subscriber, loop or error sink is left to the next."""
+    from navkit.hooks import HOOKS
+
+    HOOKS.clear()
+    yield
+    HOOKS.clear()
+
+
+@pytest.fixture(autouse=True)
 def _quiet_scheduler():
     """Keep one test's queued effects out of the next one."""
     SCHEDULER.clear()
