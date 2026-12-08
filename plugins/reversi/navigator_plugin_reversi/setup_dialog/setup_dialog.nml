@@ -1,0 +1,56 @@
+from navml.widgets.dialog.dialog import Dialog
+from navml.widgets.dialog.label import Label
+from navml.widgets.dialog.radio_buttons import RadioButtons
+
+#: Reversi's *Setup*: who plays, how strong the computer is, and which side
+#: you take against it (dark moves first).  OK starts a new game.
+ReversiSetupDialog(Dialog):
+    modal_width: 52
+    modal_height: 14
+    title: "Setup"
+    help_topic: "plugin_reversi/README.md#setup"
+
+    Label:
+        x: 3
+        y: 2
+        width: 22
+        text: "~O~pponent"
+        link: opponents
+
+    RadioButtons:
+        id: opponents
+        x: 3
+        y: 3
+        width: 22
+        height: 2
+        items: ["The ~c~omputer", "~A~nother person"]
+
+    Label:
+        x: 27
+        y: 2
+        width: 22
+        text: "~S~trength"
+        link: strengths
+
+    RadioButtons:
+        id: strengths
+        x: 27
+        y: 3
+        width: 22
+        height: 3
+        items: ["~E~asy", "~N~ormal", "S~t~rong"]
+
+    Label:
+        x: 3
+        y: 7
+        width: 22
+        text: "~Y~ou play"
+        link: sides
+
+    RadioButtons:
+        id: sides
+        x: 3
+        y: 8
+        width: 30
+        height: 2
+        items: ["~D~ark (moves first)", "~L~ight"]

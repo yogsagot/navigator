@@ -1,0 +1,11 @@
+from navkit.database import Model
+
+#: The games played against the computer at one strength: won, lost, drawn.
+ReversiRecord(Model):
+    table: "plugin_reversi_record"
+    #: ``easy``, ``normal`` or ``strong``.
+    field kind: str
+    field wins: int
+    field losses: int
+    field draws: int
+    unique by_kind: kind

@@ -1,0 +1,72 @@
+from navigator_plugin_reversi.commands import NewReversi, ReversiRecordShow, ReversiSetup, ReversiUndo
+from navigator_plugin_reversi.reversi_window.board import ReversiBoard
+from navml.commands import CloseWindow
+from navml.widgets.dialog.static_text import StaticText
+from navml.widgets.menu.menu_item import MenuItem
+from navml.widgets.menu.menu_line import MenuLine
+from navml.widgets.menu.sub_menu import SubMenu
+from navml.widgets.window import Window
+
+#: ≡ > Reversi: the board, the discs counted over it, whose move it is (or
+#: who won) under it.  One at a time.
+ReversiWindow(Window):
+    title: "Reversi"
+    help_topic: "plugin_reversi/README.md"
+    zoomable: False
+    resizable: False
+    width: 38
+    height: 22
+
+    keys:
+        escape: CloseWindow
+        f2: NewReversi
+        f4: ReversiRecordShow
+        f5: ReversiSetup
+        ctrl+z: ReversiUndo
+        alt+backspace: ReversiUndo
+
+    commands:
+        NewReversi: root.new_game()
+        ReversiUndo: root.undo()
+        ReversiRecordShow: root.spawn(root.show_record())
+        ReversiSetup: root.spawn(root.setup())
+
+    local_menu: game_menu
+    first_focus: board
+
+    #: The discs of each side.
+    StaticText:
+        id: info
+        wrap: False
+        align: "center"
+        height: 1
+        anchors:
+            left: 2
+            right: 2
+            top: 1
+
+    ReversiBoard:
+        id: board
+        x: 3
+        y: 3
+
+    #: Whose move, a pass, the end.
+    StaticText:
+        id: said
+        wrap: False
+        align: "center"
+        height: 1
+        anchors:
+            left: 1
+            right: 1
+            bottom: 1
+
+    SubMenu: text='~G~ame', after='File'
+        id: game_menu
+        MenuItem: text='~N~ew', command=NewReversi, key='F2'
+        MenuItem: text='~U~ndo', command=ReversiUndo, key='Ctrl-Z'
+        MenuLine:
+        MenuItem: text='~R~ecord', command=ReversiRecordShow, key='F4'
+        MenuItem: text='~S~etup', command=ReversiSetup, key='F5'
+        MenuLine:
+        MenuItem: text='~C~lose', command=CloseWindow
