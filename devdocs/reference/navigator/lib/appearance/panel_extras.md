@@ -212,6 +212,26 @@ annotate: Callable[[Any, list[Any]], None]
 owner: str = ''
 ```
 
+#### `Annotator.needs`
+
+```python
+needs: tuple[str, ...] = ()
+```
+
+The columns and orders (their keys) its data is for: when given, it
+runs only for a panel showing one of the columns or sorted by one of
+the orders -- an annotator that opens each file (a picture's EXIF)
+costs nothing where nobody looks.  Empty: it always runs.
+
+#### `Annotator.wanted()`
+
+```python
+def wanted(columns: frozenset[str] | set[str] | None, sort: str | None) -> bool
+```
+
+Whether a panel showing *columns*, sorted by *sort*, wants this
+annotator's data; None for either means not known, so wanted.
+
 ## Functions
 
 ### `column_shown()`
@@ -310,13 +330,22 @@ def sort_value(sort: PanelSort, entry: Any) -> tuple[bool, Any]
 *entry*'s value under *sort*, as a key that puts None last; what the
 plugin raises is reported and counts as None.
 
+### `wants_columns()`
+
+```python
+def wants_columns() -> bool
+```
+
+Whether an annotator runs only for some columns or orders: a panel then
+reads again when its columns change, so a column just ticked gets its data.
+
 ### `register_annotator()`
 
 ```python
-def register_annotator(key: str, annotate: Callable[[Any, list[Any]], None], *, owner: str='') -> Annotator
+def register_annotator(key: str, annotate: Callable[[Any, list[Any]], None], *, owner: str='', needs: tuple[str, ...] | list[str]=()) -> Annotator
 ```
 
-An annotator added; `ValueError` for a key in use.
+An annotator added; `ValueError` for a key in use.  *needs*: see [`Annotator.needs`](#annotatorneeds).
 
 ### `unregister_annotator()`
 
@@ -329,11 +358,13 @@ Take back the annotator *key*, if there is one.
 ### `annotate()`
 
 ```python
-def annotate(location: Any, entries: list[Any]) -> None
+def annotate(location: Any, entries: list[Any], *, columns: frozenset[str] | set[str] | None=None, sort: str | None=None) -> None
 ```
 
 Every annotator over *entries*, read at *location* -- on the reading
-thread.  One that raises is reported, and the others still run.
+thread -- that a panel showing *columns*, sorted by *sort*, wants
+([`Annotator.wanted()`](#annotatorwanted); None: every one).  One that raises is
+reported, and the others still run.
 
 ### `request_repaint()`
 

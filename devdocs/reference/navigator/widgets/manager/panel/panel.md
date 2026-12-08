@@ -1060,7 +1060,7 @@ How many listing lines fit between the frames, the header and the info lines.
 ### `_read_location()`
 
 ```python
-def _read_location(location: Location, show_hidden: bool, sort: str, *, free: bool, **options: Any) -> tuple[list[DirEntry], str | None, tuple[int, str] | None, bool]
+def _read_location(location: Location, show_hidden: bool, sort: str, *, free: bool, columns: frozenset[str] | None=None, **options: Any) -> tuple[list[DirEntry], str | None, tuple[int, str] | None, bool]
 ```
 
 A panel's read of *location*, on its thread: its drive's `scan`,

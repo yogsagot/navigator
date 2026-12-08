@@ -392,7 +392,7 @@ plugin is away, listing by name meanwhile.  The mode, [`own()`](#hostown) of
 #### `Host.register_panel_annotator()`
 
 ```python
-def register_panel_annotator(name: str, annotate: Callable[[Any, list[Any]], None]) -> str
+def register_panel_annotator(name: str, annotate: Callable[[Any, list[Any]], None], *, needs: tuple[str, ...] | list[str]=()) -> str
 ```
 
 `annotate(location, entries)`, run on the thread that read a
@@ -402,8 +402,12 @@ panel's directory -- every drive's, and a *Find:* listing's (then
 in `entry.extra` (`entry.extra = entry.extra or {}`) under the
 plugin's own key, for its columns and orders.  It holds up the listing:
 keep it to what the file system answers quickly; for slow data keep a
-cache of your own and call [`request_repaint()`](#hostrequest_repaint).  Its key, [`own()`](#hostown)
-of (*name*).
+cache of your own and call [`request_repaint()`](#hostrequest_repaint).  *needs*: the
+column keys and sort modes (what [`register_panel_column()`](#hostregister_panel_column) and
+[`register_panel_sort()`](#hostregister_panel_sort) returned) its data is for -- it then runs
+only for a panel showing one of them or sorted by one, so an annotator
+that opens each file costs nothing where nobody looks.  Its key,
+[`own()`](#hostown) of (*name*).
 
 #### `Host.request_repaint()`
 

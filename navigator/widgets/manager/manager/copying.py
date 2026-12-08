@@ -452,6 +452,35 @@ class Copying(_Base):
             background=far, title=tr("Rename/move") if move else tr("Copy"), subject=subject,
         )
 
+    async def watch_job(
+        self,
+        work: asyncio.Future[Any],
+        job: Any,
+        make_box: Callable[[], Any],
+        refresh: Callable[[Any], None],
+        answer: Callable[[Any], Awaitable[Any]] | None = None,
+        *,
+        title: str = "",
+        abort: str | None = None,
+    ) -> None:
+        """A worker's box and questions until *work* ends, as Navigator's own
+        operations have them -- for a plugin's: *make_box* put up once the
+        work takes a while, *refresh* copying *job*'s fields into it each
+        tick, closing it asking *abort* (*Abort operation?*) before the job
+        stops.  A ``file.write`` question the worker puts through
+        ``navigator.lib.plugins.hooks.asker(job, origin)`` is answered here;
+        any other goes to *answer*, whose result the worker's ``job.ask``
+        returns (None without one).  ``run_with_progress`` is the plain
+        version, for work that asks nothing."""
+        from navigator.lib.plugins.hooks import WriteAsked, answer_write
+
+        async def answered(question: Any) -> Any:
+            if isinstance(question, WriteAsked):
+                return await answer_write(question)
+            return await answer(question) if answer is not None else None
+
+        await self._watch_job(work, job, make_box, refresh, answered, abort, title=title)
+
     async def _watch_job(
         self,
         work: asyncio.Future[Any],

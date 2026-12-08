@@ -15,7 +15,7 @@ from navkit.hooks import HOOKS
 
 from navigator.__main__ import Navigator
 from navigator.lib.plugins import Plugins
-from tests.conftest import FakeTerminal, Until, run_app
+from tests.conftest import LISTED, FakeTerminal, Until, run_app
 from tests.plugin_kit import write_plugin
 
 
@@ -710,6 +710,49 @@ def test_an_annotators_data_reaches_a_column_and_a_failing_one_costs_only_itself
     assert seen["text"] == "A"
     assert threads and "MainThread" not in threads
     assert any("plugin_q_broken" in context for context in reported)
+
+
+def test_an_annotator_with_needs_runs_only_for_a_panel_showing_its_column(tmp_path):
+    """An annotator that opens each file (a picture's EXIF) runs only where its column is ticked or its
+    order chosen; ticking the column reads the directory again, so the column gets its data."""
+    from navigator.lib.appearance import panel_extras
+
+    (tmp_path / "a.txt").write_text("hello")
+    calls = []
+
+    def annotate(location, entries):
+        calls.append(location)
+        for entry in entries:
+            entry.extra = entry.extra or {}
+            entry.extra["plugin_p_costly"] = "x"
+
+    panel_extras.register_column("plugin_p_costly", "Costly", 6,
+                                 lambda entry: (entry.extra or {}).get("plugin_p_costly", ""), owner="p",
+                                 default=False)
+    panel_extras.register_sort("plugin_p_costly_order", "Costly", lambda e: 0, owner="p")
+    panel_extras.register_annotator("plugin_p_costly", annotate, owner="p",
+                                    needs=("plugin_p_costly", "plugin_p_costly_order"))
+    annotator = panel_extras.ANNOTATORS["plugin_p_costly"]
+    assert not annotator.wanted(frozenset({"size"}), "name")
+    assert annotator.wanted(frozenset({"plugin_p_costly"}), "name")
+    assert annotator.wanted(frozenset(), "plugin_p_costly_order")
+    assert annotator.wanted(None, None)  # not known: run
+    app = wide(tmp_path)
+    seen = {}
+
+    def before(a):
+        seen["before"] = len(calls)
+        panel = a.manager.left
+        panel.shown_columns = panel.shown_columns | {"plugin_p_costly"}
+
+    def look(a):
+        entry = next(e for e in a.manager.left.items if e.name == "a.txt")
+        seen["text"] = a.manager.left.column_text("plugin_p_costly", entry)
+
+    run_app(app, [Until(lambda a: any(e.name == "a.txt" for e in a.manager.left.items)), before,
+                  Until(lambda a: len(calls) > seen["before"]), LISTED, look])
+    assert seen["before"] == 0
+    assert seen["text"] == "x"
 
 
 def test_a_sort_key_that_raises_or_does_not_compare_still_lists(tmp_path, monkeypatch):

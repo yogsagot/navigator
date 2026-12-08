@@ -418,7 +418,7 @@ def shown_in_listing(entry: DirEntry, show_hidden: bool, mask: str = filetypes.A
 def restat_found(entries: list[DirEntry], show_hidden: bool, sort: str = "name", *,
                  executables_first: bool = False, archives_first: bool = False, reverse: bool = False,
                  mask: str = filetypes.ALL_FILES, dir_length: bool = False,
-                 job: Any = None) -> tuple[list[DirEntry], str | None]:
+                 job: Any = None, columns: frozenset[str] | None = None) -> tuple[list[DirEntry], str | None]:
     """A *Find:* listing re-read (``DosReread``): each entry as it is now, the
     gone ones dropped, under a ``..`` that leads back.  A thread runs it.
 
@@ -444,7 +444,7 @@ def restat_found(entries: list[DirEntry], show_hidden: bool, sort: str = "name",
     if panel_extras.ANNOTATORS:
         # A listing's entries are from many directories: each says its own
         # (``entry.directory``), so the annotators are given no one place.
-        panel_extras.annotate(None, found)
+        panel_extras.annotate(None, found, columns=columns, sort=sort)
     return order_entries(found, sort, executables_first=executables_first,
                          archives_first=archives_first, reverse=reverse), None
 

@@ -182,6 +182,22 @@ async def _watch_copy(work: asyncio.Future[Any], job: Any, move: bool, *, subjec
 
 The copy's progress box, *Stop*, and the worker's questions, until *work* ends.
 
+#### `Copying.watch_job()`
+
+```python
+async def watch_job(work: asyncio.Future[Any], job: Any, make_box: Callable[[], Any], refresh: Callable[[Any], None], answer: Callable[[Any], Awaitable[Any]] | None=None, *, title: str='', abort: str | None=None) -> None
+```
+
+A worker's box and questions until *work* ends, as Navigator's own
+operations have them -- for a plugin's: *make_box* put up once the
+work takes a while, *refresh* copying *job*'s fields into it each
+tick, closing it asking *abort* (*Abort operation?*) before the job
+stops.  A `file.write` question the worker puts through
+`navigator.lib.plugins.hooks.asker(job, origin)` is answered here;
+any other goes to *answer*, whose result the worker's `job.ask`
+returns (None without one).  `run_with_progress` is the plain
+version, for work that asks nothing.
+
 #### `Copying._watch_job()`
 
 ```python

@@ -1,0 +1,76 @@
+from navml.widgets.dialog.check_boxes import CheckBoxes
+from navml.widgets.dialog.choice_field import ChoiceField
+from navml.widgets.dialog.dialog import Dialog
+from navml.widgets.dialog.field import Field
+from navml.widgets.dialog.label import Label
+from navml.widgets.dialog.radio_buttons import RadioButtons
+
+#: Utilities > Photos > Transform pictures: what to do to each selected
+#: picture -- turn it upright, make it smaller, strip its metadata, save it
+#: in another format -- and whether the result replaces it or goes beside it.
+TransformDialog(Dialog):
+    modal_width: 64
+    modal_height: 18
+    title: "Transform Pictures"
+    help_topic: "plugin_photos/README.md#transforming-pictures"
+    buttons: "ok-cancel"
+
+    CheckBoxes:
+        id: operations
+        x: 2
+        y: 1
+        width: 58
+        height: 4
+        items: ["~T~urn upright, as the camera recorded", "~M~ake smaller", "~S~trip metadata (EXIF, location, colour profile)", "~K~eep file times"]
+
+    Field:
+        id: longest
+        y: 6
+        anchors:
+            left: 2
+            right: 2
+        label_text: "~L~ongest side, in pixels"
+        label_width: 28
+
+    ChoiceField:
+        id: kind
+        y: 7
+        anchors:
+            left: 2
+            right: 2
+        label_text: "~F~ormat"
+        label_width: 28
+
+    Field:
+        id: quality
+        y: 8
+        anchors:
+            left: 2
+            right: 2
+        label_text: "JPEG and WebP ~q~uality"
+        label_width: 28
+
+    Label:
+        id: output_caption
+        x: 2
+        y: 10
+        width: 20
+        text: "~W~rite"
+        link: output
+
+    RadioButtons:
+        id: output
+        x: 2
+        y: 11
+        width: 58
+        height: 2
+        items: ["Over the ~o~riginals", "New files, the name with a s~u~ffix"]
+
+    Field:
+        id: suffix
+        y: 13
+        anchors:
+            left: 2
+            right: 2
+        label_text: "Suffi~x~"
+        label_width: 28

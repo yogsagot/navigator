@@ -18,6 +18,9 @@ class MultiRenameDialog(Dialog)
 ```
 
 *items* to rename, *taken* the names already in each of their places.
+*rule*: the rule to begin with instead of the session's last -- a
+caller's own (the photos plugin's *Rename by date taken*), which is then
+not kept as the session's when the box is accepted.
 
 Markup: [`multi_rename_dialog.nml`](https://github.com/yogsagot/navigator/blob/master/navigator/widgets/file_ops/multi_rename_dialog/multi_rename_dialog.nml)
 
@@ -40,7 +43,7 @@ Markup: [`multi_rename_dialog.nml`](https://github.com/yogsagot/navigator/blob/m
 #### `MultiRenameDialog.__init__()`
 
 ```python
-def __init__(items: Sequence[multirename.Item]=(), taken: dict[Hashable, set[str]] | None=None, **kwargs: Any) -> None
+def __init__(items: Sequence[multirename.Item]=(), taken: dict[Hashable, set[str]] | None=None, *, rule: multirename.Rule | None=None, **kwargs: Any) -> None
 ```
 
 #### `MultiRenameDialog.mounted()`
@@ -97,7 +100,7 @@ OK only for a rule that reads, with something renamed and nothing wrong.
 def accept() -> list[multirename.Row]
 ```
 
-The rows to rename, the rule kept for next time.
+The rows to rename, the rule kept for next time (unless it was a caller's preset).
 
 ## Data
 

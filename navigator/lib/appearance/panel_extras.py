@@ -211,17 +211,42 @@ class Annotator:
     key: str
     annotate: Callable[[Any, list[Any]], None]
     owner: str = ""
+    #: The columns and orders (their keys) its data is for: when given, it
+    #: runs only for a panel showing one of the columns or sorted by one of
+    #: the orders -- an annotator that opens each file (a picture's EXIF)
+    #: costs nothing where nobody looks.  Empty: it always runs.
+    needs: tuple[str, ...] = ()
+
+    def wanted(self, columns: frozenset[str] | set[str] | None, sort: str | None) -> bool:
+        """Whether a panel showing *columns*, sorted by *sort*, wants this
+        annotator's data; None for either means not known, so wanted."""
+        if not self.needs or columns is None:
+            return True
+        for need in self.needs:
+            if need == sort:
+                return True
+            column = COLUMNS.get(need)
+            if column is not None and column_shown(column, columns):
+                return True
+        return False
+
+
+def wants_columns() -> bool:
+    """Whether an annotator runs only for some columns or orders: a panel then
+    reads again when its columns change, so a column just ticked gets its data."""
+    return any(each.needs for each in ANNOTATORS.values())
 
 
 #: The plugins' annotators, in the order registered.
 ANNOTATORS: dict[str, Annotator] = {}
 
 
-def register_annotator(key: str, annotate: Callable[[Any, list[Any]], None], *, owner: str = "") -> Annotator:
-    """An annotator added; ``ValueError`` for a key in use."""
+def register_annotator(key: str, annotate: Callable[[Any, list[Any]], None], *, owner: str = "",
+                       needs: tuple[str, ...] | list[str] = ()) -> Annotator:
+    """An annotator added; ``ValueError`` for a key in use.  *needs*: see :attr:`Annotator.needs`."""
     if key in ANNOTATORS:
         raise ValueError(f"there is a panel annotator called {key!r} already")
-    ANNOTATORS[key] = Annotator(key, annotate, owner)
+    ANNOTATORS[key] = Annotator(key, annotate, owner, tuple(needs))
     _changed()
     return ANNOTATORS[key]
 
@@ -232,10 +257,15 @@ def unregister_annotator(key: str) -> None:
         _changed()
 
 
-def annotate(location: Any, entries: list[Any]) -> None:
+def annotate(location: Any, entries: list[Any], *, columns: frozenset[str] | set[str] | None = None,
+             sort: str | None = None) -> None:
     """Every annotator over *entries*, read at *location* -- on the reading
-    thread.  One that raises is reported, and the others still run."""
+    thread -- that a panel showing *columns*, sorted by *sort*, wants
+    (:meth:`Annotator.wanted`; None: every one).  One that raises is
+    reported, and the others still run."""
     for each in list(ANNOTATORS.values()):
+        if not each.wanted(columns, sort):
+            continue
         try:
             each.annotate(location, entries)
         except Exception as error:

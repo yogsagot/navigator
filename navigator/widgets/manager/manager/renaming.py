@@ -201,24 +201,34 @@ class Renaming(_Base):
         if other is not panel and other.found is None and other.location in {place for place, _, _ in renamed}:
             other.reload(key=at[1] if at is not None and at[0] == other.location else None)
 
-    async def multi_rename(self, panel: Panel) -> None:
+    async def multi_rename(self, panel: Panel, items: Sequence[Any] | None = None, rule: Any = None) -> None:
         """Alt+A: the tagged files -- or the one at the cursor -- renamed by
         a pattern, every new name previewed first
         (:mod:`navigator.lib.file_ops.multirename`), then renamed on a thread.
-        A departure: Total Commander's *Multi-Rename Tool*."""
+        A departure: Total Commander's *Multi-Rename Tool*.
+
+        *items* (``multirename.Item``s) instead of the selection, and *rule*
+        (a ``multirename.Rule``) to begin with instead of the last one used:
+        a plugin's own renaming -- the photos plugin gives each picture's
+        date taken as its ``mtime`` -- with the box's preview, its checks, the
+        ``file.rename`` hook and Undo as Alt+A has them."""
         from navigator.lib.file_ops import multirename
         from navigator.widgets.file_ops.multi_rename_dialog import MultiRenameDialog
 
         app = self.application
-        entries = self.selection(panel)
-        if app is None or not entries:
-            return
         here = panel.location
-        items = []
-        for entry in entries:
-            place = Location.of(entry.directory) if entry.directory is not None else here
-            items.append(multirename.Item(entry.name, place, entry.is_dir, entry.mtime,
-                                          place.name if not place.is_root else ""))
+        if items is None:
+            entries = self.selection(panel)
+            if app is None or not entries:
+                return
+            items = []
+            for entry in entries:
+                place = Location.of(entry.directory) if entry.directory is not None else here
+                items.append(multirename.Item(entry.name, place, entry.is_dir, entry.mtime,
+                                              place.name if not place.is_root else ""))
+        items = list(items)
+        if app is None or not items:
+            return
         places = {item.place for item in items}
 
         def taken() -> dict[Any, set[str]]:
@@ -231,7 +241,7 @@ class Renaming(_Base):
             return names
 
         known = await asyncio.to_thread(taken)
-        rows = await MultiRenameDialog(items, known).execute(app)
+        rows = await MultiRenameDialog(items, known, rule=rule).execute(app)
         if not rows:
             return
         pairs = [(row.item.place, row.item.name, row.new) for row in rows]

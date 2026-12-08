@@ -459,7 +459,8 @@ class Host:
         self.on_close(lambda: panel_extras.unregister_sort(mode))
         return mode
 
-    def register_panel_annotator(self, name: str, annotate: Callable[[Any, list[Any]], None]) -> str:
+    def register_panel_annotator(self, name: str, annotate: Callable[[Any, list[Any]], None], *,
+                                 needs: tuple[str, ...] | list[str] = ()) -> str:
         """``annotate(location, entries)``, run on the thread that read a
         panel's directory -- every drive's, and a *Find:* listing's (then
         *location* is None and each entry's ``directory`` says where it is)
@@ -467,12 +468,16 @@ class Host:
         in ``entry.extra`` (``entry.extra = entry.extra or {}``) under the
         plugin's own key, for its columns and orders.  It holds up the listing:
         keep it to what the file system answers quickly; for slow data keep a
-        cache of your own and call :meth:`request_repaint`.  Its key, :meth:`own`
-        of (*name*)."""
+        cache of your own and call :meth:`request_repaint`.  *needs*: the
+        column keys and sort modes (what :meth:`register_panel_column` and
+        :meth:`register_panel_sort` returned) its data is for -- it then runs
+        only for a panel showing one of them or sorted by one, so an annotator
+        that opens each file costs nothing where nobody looks.  Its key,
+        :meth:`own` of (*name*)."""
         from navigator.lib.appearance import panel_extras
 
         full = self.own(name)
-        panel_extras.register_annotator(full, annotate, owner=self.name)
+        panel_extras.register_annotator(full, annotate, owner=self.name, needs=needs)
         self.on_close(lambda: panel_extras.unregister_annotator(full))
         return full
 

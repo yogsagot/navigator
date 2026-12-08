@@ -84,3 +84,70 @@ def test_show_listing_puts_a_plugins_entries_in_a_find_listing_and_back(tmp_path
 
 async def _collect(work, into: list) -> None:
     into.append(await work)
+
+
+def test_watch_job_answers_a_workers_file_write_question_and_passes_the_rest_on(tmp_path):
+    import asyncio
+
+    from navigator.lib.plugins import hooks
+    from navigator.lib.system.job import Job
+    from navigator.widgets.manager.find_progress import FindProgress
+
+    target = tmp_path / "out.txt"
+    HOOKS.on("file.write", lambda call: call.veto("no writing here") if call.data["path"] == target else None,
+             phase="before")
+    results: dict = {}
+
+    def worker(job):
+        ask = hooks.asker(job, "test")
+        results["other"] = job.ask("anything else?")
+        try:
+            ask([target], [False])
+        except hooks.WriteRefused as refused:
+            results["refused"] = str(refused)
+            return
+        target.write_text("written")
+
+    async def answer(question):
+        return f"answered {question}"
+
+    def start(app):
+        job = Job()
+        work = asyncio.ensure_future(asyncio.to_thread(worker, job))
+        app.manager.spawn(app.manager.watch_job(work, job, FindProgress, lambda box: None, answer, title="Test"))
+
+    app = Navigator(tmp_path, tmp_path, terminal=FakeTerminal(80, 24))
+    run_app(app, [start, IDLE])
+    assert results == {"other": "answered anything else?", "refused": "no writing here"}
+    assert not target.exists()
+
+
+def test_multi_rename_takes_a_callers_items_and_rule_and_keeps_the_sessions(tmp_path):
+    from navigator.lib.drives import Location
+    from navigator.lib.file_ops import multirename
+    from navigator.widgets.file_ops.multi_rename_dialog import multi_rename_dialog as box_module
+    from navigator.widgets.file_ops.multi_rename_dialog import MultiRenameDialog
+
+    (tmp_path / "IMG_1.jpg").write_text("a")
+    before = box_module._session["rule"]
+    here = Location.of(tmp_path)
+    # 2026-01-02 03:04:05 local time: a date taken, given as the mtime.
+    import time
+
+    taken = time.mktime((2026, 1, 2, 3, 4, 5, 0, 0, -1))
+    items = [multirename.Item("IMG_1.jpg", here, False, taken, tmp_path.name)]
+    rule = multirename.Rule(name_mask="[Y]-[M]-[D]_[h][m][s]")
+    seen: dict = {}
+
+    def start(app):
+        app.manager.spawn(app.manager.multi_rename(app.manager.active_panel, items=items, rule=rule))
+
+    def look(app):
+        seen["mask"] = app.modal.name_mask.value
+
+    app = Navigator(tmp_path, tmp_path, terminal=FakeTerminal(100, 30))
+    run_app(app, [start, Until(lambda a: isinstance(a.modal, MultiRenameDialog)), look,
+                  lambda a: a.modal.close(a.modal.accept()), IDLE,
+                  Until(lambda a: (tmp_path / "2026-01-02_030405.jpg").exists())])
+    assert seen["mask"] == "[Y]-[M]-[D]_[h][m][s]"
+    assert box_module._session["rule"] is before

@@ -1,0 +1,15 @@
+# What the plugin is; Navigator reads it without importing the code.
+id = "photos"
+name = "Photos"
+version = "0.1.0"
+api = 1
+entry = "navigator_plugin_photos:PhotosPlugin"
+description = "Pictures' EXIF in the panels (date taken, camera, size), renaming by date taken, and transforming many pictures at once."
+homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/photos"
+license = "MIT"
+
+# What "remove with its data" deletes: nothing -- it keeps no settings, tables or keys.
+[data]
+settings = false
+tables = false
+keybindings = false

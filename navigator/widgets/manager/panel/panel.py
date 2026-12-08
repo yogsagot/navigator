@@ -92,6 +92,7 @@ SCAN_GRACE = 0.05
 
 
 def _read_location(location: Location, show_hidden: bool, sort: str, *, free: bool,
+                   columns: frozenset[str] | None = None,
                    **options: Any) -> tuple[list[DirEntry], str | None, tuple[int, str] | None, bool]:
     """A panel's read of *location*, on its thread: its drive's ``scan``,
     and a drive gone or failing as the panel's error line -- and whether the
@@ -105,7 +106,7 @@ def _read_location(location: Location, show_hidden: bool, sort: str, *, free: bo
         # then a plugin's order again: a drive sorts inside its own scan --
         # the root helper in another process -- before the annotators ran.
         if panel_extras.ANNOTATORS:
-            panel_extras.annotate(location, entries)
+            panel_extras.annotate(location, entries, columns=columns, sort=sort)
         if sort in panel_extras.SORTS:
             entries = order_entries(entries, sort, executables_first=options.get("executables_first", False),
                                     archives_first=options.get("archives_first", False),
@@ -462,6 +463,9 @@ class Panel(Places, Tagging, Modes, QuickSearching, Mouse, InfoLines, Painting, 
                      "reverse": reverse, "mask": mask}
             dir_length = self.shows("directory_length")
             free = self.shows("free_space")
+        # The columns, for an annotator that runs only for its own (a plugin's
+        # ``needs``) -- followed then, so a column ticked reads its data.
+        columns = self.shown_columns if panel_extras.wants_columns() else None
         if self._scan_job is not None:
             self._scan_job.stop()  # the counting of a read this one supersedes
         self._scan_job = None
@@ -493,11 +497,11 @@ class Panel(Places, Tagging, Modes, QuickSearching, Mouse, InfoLines, Painting, 
         if found is not None:
             job = self._scan_job = ScanJob() if dir_length else None
             future = _SCANNER.submit(restat_found, list(found.entries), show_hidden, sort,
-                                     dir_length=dir_length, job=job, **flags)
+                                     dir_length=dir_length, job=job, columns=columns, **flags)
         else:
             job = self._scan_job = ScanJob() if dir_length else None
             future = _scanner_for(path).submit(_read_location, path, show_hidden, sort, free=free,
-                                               dir_length=dir_length, job=job, **flags)
+                                               dir_length=dir_length, job=job, columns=columns, **flags)
         with untracked():
             app = self.application
         if app is None or not app.is_running:

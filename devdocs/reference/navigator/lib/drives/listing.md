@@ -295,7 +295,7 @@ panel's *mask* lets it through (a directory always).
 ### `restat_found()`
 
 ```python
-def restat_found(entries: list[DirEntry], show_hidden: bool, sort: str='name', *, executables_first: bool=False, archives_first: bool=False, reverse: bool=False, mask: str=filetypes.ALL_FILES, dir_length: bool=False, job: Any=None) -> tuple[list[DirEntry], str | None]
+def restat_found(entries: list[DirEntry], show_hidden: bool, sort: str='name', *, executables_first: bool=False, archives_first: bool=False, reverse: bool=False, mask: str=filetypes.ALL_FILES, dir_length: bool=False, job: Any=None, columns: frozenset[str] | None=None) -> tuple[list[DirEntry], str | None]
 ```
 
 A *Find:* listing re-read (`DosReread`): each entry as it is now, the

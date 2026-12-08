@@ -81,13 +81,19 @@ cursor on *at* too when it shows *at*'s directory (as F5/F6's).
 #### `Renaming.multi_rename()`
 
 ```python
-async def multi_rename(panel: Panel) -> None
+async def multi_rename(panel: Panel, items: Sequence[Any] | None=None, rule: Any=None) -> None
 ```
 
 Alt+A: the tagged files -- or the one at the cursor -- renamed by
 a pattern, every new name previewed first
 ([`navigator.lib.file_ops.multirename`](../../../lib/file_ops/multirename.md)), then renamed on a thread.
 A departure: Total Commander's *Multi-Rename Tool*.
+
+*items* (`multirename.Item`s) instead of the selection, and *rule*
+(a `multirename.Rule`) to begin with instead of the last one used:
+a plugin's own renaming -- the photos plugin gives each picture's
+date taken as its `mtime` -- with the box's preview, its checks, the
+`file.rename` hook and Undo as Alt+A has them.
 
 #### `Renaming._run_renames()`
 

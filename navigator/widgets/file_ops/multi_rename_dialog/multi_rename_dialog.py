@@ -23,16 +23,21 @@ _session: dict[str, Any] = {"rule": multirename.Rule()}
 
 
 class MultiRenameDialog(Dialog):
-    """*items* to rename, *taken* the names already in each of their places."""
+    """*items* to rename, *taken* the names already in each of their places.
+    *rule*: the rule to begin with instead of the session's last -- a
+    caller's own (the photos plugin's *Rename by date taken*), which is then
+    not kept as the session's when the box is accepted."""
 
     def __init__(self, items: Sequence[multirename.Item] = (), taken: dict[Hashable, set[str]] | None = None,
-                 **kwargs: Any) -> None:
+                 *, rule: multirename.Rule | None = None, **kwargs: Any) -> None:
         super().__init__(**kwargs)
         self.files = list(items)
         self.taken = taken or {}
         self.rows: list[multirename.Row] = []
         self.problem: str | None = None
-        rule = _session["rule"]
+        #: Whether the rule accepted becomes the session's: not for a caller's preset.
+        self.keeps_rule = rule is None
+        rule = _session["rule"] if rule is None else rule
         self.name_mask.value = rule.name_mask
         self.ext_mask.value = rule.ext_mask
         self.search.value = rule.search
@@ -97,6 +102,7 @@ class MultiRenameDialog(Dialog):
                 and not any(row.problem for row in self.rows))
 
     def accept(self) -> list[multirename.Row]:
-        """The rows to rename, the rule kept for next time."""
-        _session["rule"] = self.rule()
+        """The rows to rename, the rule kept for next time (unless it was a caller's preset)."""
+        if self.keeps_rule:
+            _session["rule"] = self.rule()
         return [row for row in self.rows if row.changed]
