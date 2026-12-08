@@ -597,3 +597,23 @@ def test_a_root_panel_is_told_why_a_disk_only_command_is_greyed(desk):
 
     run_app(app, [ask, Until(lambda a: len(a.manager.left.items) == 3), look])
     assert seen["panelize"] == "Only on the local disk"
+
+
+def test_a_host_kept_as_written_with_colons_round_trips():
+    """A plugin's host may be a name with colons (a restic repository, ``sftp:ann@host:/repo``): it is
+    percent-encoded, not bracketed as an IPv6 address -- which ``urlsplit`` refuses to read back."""
+    from pathlib import PurePosixPath
+
+    from navigator.lib.drives import location
+    from navigator.lib.drives.location import Location, Site
+
+    location.AS_WRITTEN.add("repo")
+    try:
+        place = Location(Site("repo", "", "sftp:ann@host:/srv/Backup"), PurePosixPath("/snap/a b"))
+        text = str(place)
+        assert text.startswith("repo://sftp%3Aann%40host%3A%2Fsrv%2FBackup/")
+        assert Location.parse(text) == place
+    finally:
+        location.AS_WRITTEN.discard("repo")
+    ipv6 = Location(Site("sftp", "", "fe80::1", 22), PurePosixPath("/"))
+    assert str(ipv6).startswith("sftp://[fe80::1]:22") and Location.parse(str(ipv6)).site == ipv6.site

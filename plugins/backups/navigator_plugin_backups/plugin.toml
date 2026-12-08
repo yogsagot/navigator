@@ -1,0 +1,15 @@
+# What the plugin is; Navigator reads it without importing the code.
+id = "backups"
+name = "Backups"
+version = "0.1.0"
+api = 1
+entry = "navigator_plugin_backups:BackupsPlugin"
+description = "restic and borg repositories as read-only panels: browse snapshots, view files, copy them out."
+homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/backups"
+license = "MIT"
+
+# What "remove with its data" deletes: nothing -- it keeps no settings, tables or keys.
+[data]
+settings = false
+tables = false
+keybindings = false

@@ -62,10 +62,13 @@ class Site:
             return ""
         user = f"{quote(self.user, safe='')}@" if self.user else ""
         port = f":{self.port}" if self.port else ""
-        if ":" in self.host:
-            host = f"[{self.host}]"
-        elif self.scheme in AS_WRITTEN:
+        if self.scheme in AS_WRITTEN:
+            # Before the IPv6 test: a name kept as written may hold colons of
+            # its own (a restic repository, ``sftp:user@host:/repo``), and
+            # percent-encoded it round-trips through ``_host`` as an address does.
             host = quote(self.host, safe="")
+        elif ":" in self.host:
+            host = f"[{self.host}]"
         else:
             host = self.host
         return f"{self.scheme}://{user}{host}{port}"
