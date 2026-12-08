@@ -1,0 +1,14 @@
+from navkit.database import Model
+
+#: The deals played and won, one or three drawn, and the best of those won.
+KlondikeRecord(Model):
+    table: "plugin_klondike_record"
+    #: ``draw1`` or ``draw3``.
+    field kind: str
+    field played: int
+    field won: int
+    #: The fastest deal won, in seconds (0: none yet).
+    field best: int
+    #: The fewest moves a deal was won in (0: none yet).
+    field fewest: int
+    unique by_kind: kind

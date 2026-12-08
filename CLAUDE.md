@@ -95,7 +95,7 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
   mutagen), `cron` (cron jobs and systemd timers in one window),
   `vaults` (gocryptfs/CryFS/VeraCrypt vaults opened in a panel), `share` (a temporary web share with a QR code;
   segno), `player` (music in the background through mpv's IPC, a queue window), and the games off ≡: `fifteen` (the sliding
-  puzzle), `snake`, `mines`, `sudoku`, `reversi`; their best scores are `navigator/lib/utilities/scores.py`. In this repository, **not** in Navigator's
+  puzzle), `snake`, `mines`, `sudoku`, `reversi`, `klondike`; their best scores are `navigator/lib/utilities/scores.py`. In this repository, **not** in Navigator's
   packages (`setup.py` takes `navigator*` only); their wheels are built by the index workflow (`repo:plugins/ID`).
   Tests, one plugin at a time (each has its own `conftest.py`): `./venv/bin/python -m pytest -o addopts="" plugins/ID/tests`;
   after editing its `.nml`, in `plugins/ID`: `PYTHONPATH=.:../.. ../../venv/bin/python -m navml build navigator_plugin_ID`;

@@ -1,0 +1,81 @@
+from navigator_plugin_klondike.commands import KlondikeFinish, KlondikeRecordShow, KlondikeSetup, KlondikeUndo, NewKlondike
+from navigator_plugin_klondike.klondike_window.table import KlondikeTable
+from navml.commands import CloseWindow
+from navml.widgets.dialog.static_text import StaticText
+from navml.widgets.menu.menu_item import MenuItem
+from navml.widgets.menu.menu_line import MenuLine
+from navml.widgets.menu.sub_menu import SubMenu
+from navml.widgets.timer import Timer
+from navml.widgets.window import Window
+
+#: ≡ > Klondike solitaire: the table, the moves and time over it, a line
+#: under it for what can be done next.  One at a time.
+KlondikeWindow(Window):
+    title: "Klondike"
+    help_topic: "plugin_klondike/README.md"
+    zoomable: False
+    resizable: False
+    width: 61
+    height: 21
+
+    keys:
+        escape: CloseWindow
+        f2: NewKlondike
+        f3: KlondikeFinish
+        f4: KlondikeRecordShow
+        f5: KlondikeSetup
+        ctrl+z: KlondikeUndo
+        alt+backspace: KlondikeUndo
+
+    commands:
+        NewKlondike: root.new_game()
+        KlondikeFinish: root.finish()
+        KlondikeUndo: root.undo()
+        KlondikeRecordShow: root.spawn(root.show_record())
+        KlondikeSetup: root.spawn(root.setup())
+
+    local_menu: game_menu
+    first_focus: table
+
+    #: The moves and the time.
+    StaticText:
+        id: info
+        wrap: False
+        height: 1
+        anchors:
+            left: 2
+            right: 2
+            top: 1
+
+    KlondikeTable:
+        id: table
+        x: 4
+        y: 2
+
+    #: What can be done next, or the end.
+    StaticText:
+        id: said
+        wrap: False
+        align: "center"
+        height: 1
+        anchors:
+            left: 2
+            right: 2
+            bottom: 1
+
+    SubMenu: text='~G~ame', after='File'
+        id: game_menu
+        MenuItem: text='~N~ew deal', command=NewKlondike, key='F2'
+        MenuItem: text='~P~lay off the rest', command=KlondikeFinish, key='F3'
+        MenuItem: text='~U~ndo', command=KlondikeUndo, key='Ctrl-Z'
+        MenuLine:
+        MenuItem: text='~R~ecord', command=KlondikeRecordShow, key='F4'
+        MenuItem: text='~S~etup', command=KlondikeSetup, key='F5'
+        MenuLine:
+        MenuItem: text='~C~lose', command=CloseWindow
+
+    #: The time, a second at a time, while a deal is being played and the window has the keyboard.
+    Timer:
+        id: clock
+        interval: 1000
+        on_timer: root.tick()

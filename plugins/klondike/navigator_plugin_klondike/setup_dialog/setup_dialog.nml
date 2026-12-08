@@ -1,0 +1,26 @@
+from navml.widgets.dialog.dialog import Dialog
+from navml.widgets.dialog.label import Label
+from navml.widgets.dialog.radio_buttons import RadioButtons
+
+#: Klondike's *Setup*: one card drawn from the stock at a time, or three.
+#: OK deals again.
+KlondikeSetupDialog(Dialog):
+    modal_width: 46
+    modal_height: 9
+    title: "Setup"
+    help_topic: "plugin_klondike/README.md#setup"
+
+    Label:
+        x: 3
+        y: 2
+        width: 20
+        text: "~D~raw"
+        link: draws
+
+    RadioButtons:
+        id: draws
+        x: 3
+        y: 3
+        width: 40
+        height: 2
+        items: ["~O~ne card at a time", "~T~hree cards at a time (harder)"]
