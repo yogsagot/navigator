@@ -1,0 +1,15 @@
+from navkit.database import Model
+
+#: The puzzle left unfinished when the window closed: one row at most, given
+#: back the next time it opens (``navigator_plugin_sudoku.game.Game.state``).
+SavedGame(Model):
+    table: "plugin_sudoku_saved"
+    #: The puzzle, the solution and what was entered: 81 digits each, 0 an empty cell.
+    field givens: str
+    field solution: str
+    field values: str
+    #: The pencil notes, a JSON list of 81 masks.
+    field notes: str
+    field difficulty: str
+    field seconds: int
+    field hints: int

@@ -1,0 +1,93 @@
+from navigator_plugin_sudoku.commands import NewSudoku, SudokuCheck, SudokuHint, SudokuPencil, SudokuRedo, SudokuScores, SudokuSetup, SudokuUndo
+from navigator_plugin_sudoku.sudoku_window.grid import SudokuGrid
+from navml.commands import CloseWindow
+from navml.widgets.dialog.static_text import StaticText
+from navml.widgets.menu.menu_item import MenuItem
+from navml.widgets.menu.menu_line import MenuLine
+from navml.widgets.menu.sub_menu import SubMenu
+from navml.widgets.timer import Timer
+from navml.widgets.window import Window
+
+#: ≡ > Sudoku: the grid, the difficulty and time over it, a line under it
+#: for the notes of the cell at the cursor, a hint, or the end.  One at a
+#: time; a game left unfinished comes back with the window.
+SudokuWindow(Window):
+    title: "Sudoku"
+    help_topic: "plugin_sudoku/README.md"
+    zoomable: False
+    resizable: False
+    width: 41
+    height: 18
+
+    keys:
+        escape: CloseWindow
+        f2: NewSudoku
+        f3: SudokuHint
+        f4: SudokuScores
+        f5: SudokuSetup
+        f6: SudokuCheck
+        ctrl+z: SudokuUndo
+        alt+backspace: SudokuUndo
+        ctrl+y: SudokuRedo
+        insert: SudokuPencil
+        p: SudokuPencil
+
+    commands:
+        NewSudoku: root.spawn(root.new_game())
+        SudokuHint: root.hint()
+        SudokuCheck: root.check()
+        SudokuUndo: root.undo()
+        SudokuRedo: root.redo()
+        SudokuPencil: root.toggle_pencil()
+        SudokuScores: root.spawn(root.show_scores())
+        SudokuSetup: root.spawn(root.setup())
+
+    local_menu: game_menu
+    first_focus: grid
+
+    #: The difficulty, the time, pencil mode.
+    StaticText:
+        id: info
+        wrap: False
+        height: 1
+        anchors:
+            left: 2
+            right: 2
+            top: 1
+
+    SudokuGrid:
+        id: grid
+        x: 5
+        y: 3
+
+    #: The cell's notes, a hint, the end.
+    StaticText:
+        id: said
+        wrap: False
+        align: "center"
+        height: 1
+        anchors:
+            left: 2
+            right: 2
+            bottom: 1
+
+    SubMenu: text='~G~ame', after='File'
+        id: game_menu
+        MenuItem: text='~N~ew puzzle', command=NewSudoku, key='F2'
+        MenuItem: text='~H~int', command=SudokuHint, key='F3'
+        MenuItem: text='Chec~k~', command=SudokuCheck, key='F6'
+        MenuLine:
+        MenuItem: text='~U~ndo', command=SudokuUndo, key='Ctrl-Z'
+        MenuItem: text='~R~edo', command=SudokuRedo, key='Ctrl-Y'
+        MenuItem: text='~P~encil mode', command=SudokuPencil, key='Ins'
+        MenuLine:
+        MenuItem: text='~B~est times', command=SudokuScores, key='F4'
+        MenuItem: text='~S~etup', command=SudokuSetup, key='F5'
+        MenuLine:
+        MenuItem: text='~C~lose', command=CloseWindow
+
+    #: The time, a second at a time, while a puzzle is being solved and the window has the keyboard.
+    Timer:
+        id: clock
+        interval: 1000
+        on_timer: root.tick()

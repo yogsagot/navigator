@@ -1,0 +1,28 @@
+# The sudoku plugin as a distribution: `python -m build --wheel` here makes its wheel.  Not part of Navigator's own
+# packages; .github/workflows/plugin-index.yml builds it and publishes it with the plugin index.
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "navigator-plugin-sudoku"
+version = "0.1.0"
+description = "Sudoku for Navigator: fresh puzzles at three difficulties"
+license = "MIT"
+requires-python = ">=3.12"
+# Never navigator-fm: a plugin runs inside Navigator.  Nothing else to install.
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/sudoku"
+
+# How Navigator finds it when it is pip-installed beside Navigator.
+[project.entry-points."navigator.plugins"]
+sudoku = "navigator_plugin_sudoku:SudokuPlugin"
+
+[tool.setuptools.packages.find]
+include = ["navigator_plugin_sudoku*"]
+
+# What is not Python: the manifest, the markup's halves, catalogues, help, styles.
+[tool.setuptools.package-data]
+"*" = ["plugin.toml", "*.nml", "*.pyi", "locales/*.toml", "docs/**/*.md", "styles/*.nss"]

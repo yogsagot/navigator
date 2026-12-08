@@ -1,0 +1,15 @@
+from navkit.database import Model
+
+#: One of Sudoku's best times (``navigator.lib.utilities.scores.Board``,
+#: lower is better), per difficulty; a puzzle solved with hints takes none.
+SudokuScore(Model):
+    table: "plugin_sudoku_scores"
+    #: ``easy``, ``medium`` or ``hard``.
+    field kind: str
+    #: The player's name, at most 30 characters.
+    field name: str
+    #: The time, in seconds: smaller is better.
+    field value: int
+    #: Larger is newer: the tie-break, older first.
+    field seq: int
+    index by_kind: kind, value
