@@ -5,7 +5,7 @@ focuses and removes widgets in code, and closes the rules that bite.
 
 ## Constructing
 
-Every [`Widget`](../reference/navkit/widget.md#widget) takes its geometry and `parent` as keywords. A component also
+Every [`Widget`](../../reference/navkit/widget.md#widget) takes its geometry and `parent` as keywords. A component also
 takes each property it declares:
 
 ```python
@@ -145,11 +145,11 @@ A widget's look is authored with `inline_style` or `merge_style()`; its `style` 
 
 ## Effects belong in `mounted()`
 
-An [`effect`](../reference/navkit/reactive.md#effect) runs a function now and again whenever what it read changes.
+An [`effect`](../../reference/navkit/reactive.md#effect) runs a function now and again whenever what it read changes.
 Removing a widget disposes its effects, so a widget that can be removed and put back (every dialog, every window)
-declares them in [`mounted()`](../reference/navkit/widget.md#widgetmounted), which runs on every attach. Release
+declares them in [`mounted()`](../../reference/navkit/widget.md#widgetmounted), which runs on every attach. Release
 anything outside the reactive graph (a timer, a process) in
-[`unmounting()`](../reference/navkit/widget.md#widgetunmounting).
+[`unmounting()`](../../reference/navkit/widget.md#widgetunmounting).
 
 <!-- test -->
 ```python
@@ -210,7 +210,7 @@ def find_all(widget, kind):
 
 ## Focus
 
-[`focus()`](../reference/navkit/widget.md#widgetfocus) gives a widget the keyboard and answers whether it could: it
+[`focus()`](../../reference/navkit/widget.md#widgetfocus) gives a widget the keyboard and answers whether it could: it
 must have `can_focus`, be visible, not disabled, attached, and inside the dialog on top if there is one.
 `app.focus_next()` and `app.focus_next(reverse=True)` are Tab and Shift+Tab.
 

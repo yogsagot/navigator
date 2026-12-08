@@ -1,11 +1,12 @@
-# Writing a plugin
+<!-- source: e62469c39342 -->
+# Spraudņa rakstīšana
 
-A plugin is a Python package with a `plugin.toml`, loaded when Navigator starts. This page builds one from nothing to
-a tested command; [PLUGINS.md](../../PLUGINS.md) is the full reference of what a plugin can register, and
-[`examples/plugins/protect`](../../examples/plugins/protect/navigator_plugin_protect/__init__.py) and
-[`plugins/git`](../../plugins/git/README.md) are working ones.
+Spraudnis ir Python pakotne ar `plugin.toml`, ko ielādē, kad Navigator startē. Šī lapa izveido spraudni no nekā līdz
+notestētai komandai; [PLUGINS.md](../../../PLUGINS.md) ir pilna rokasgrāmata par visu, ko spraudnis var reģistrēt, bet
+[`examples/plugins/protect`](../../../examples/plugins/protect/navigator_plugin_protect/__init__.py) un
+[`plugins/git`](../../../plugins/git/README.md) ir strādājoši spraudņi.
 
-## Start from the skeleton
+## Sākums no sagataves
 
 ```sh
 nav plugin new hello --name "Hello"     # writes ./navigator-plugin-hello, builds its markup
@@ -13,7 +14,7 @@ nav --plugin-dev navigator-plugin-hello # Navigator with it loaded from there
 nav plugin check navigator-plugin-hello # what would keep it out of Navigator or the plugin index
 ```
 
-From a checkout, `nav` is `./venv/bin/python -m navigator`. The project it writes:
+Repozitorija kopijā `nav` ir `./venv/bin/python -m navigator`. Projekts, ko tas uzraksta:
 
 ```
 navigator-plugin-hello/
@@ -29,7 +30,7 @@ navigator-plugin-hello/
 
 ## `plugin.toml`
 
-Navigator reads it without importing the plugin, so a disabled or incompatible plugin never runs.
+Navigator to nolasa, neimportējot spraudni, tāpēc atspējots vai nesaderīgs spraudnis nekad netiek palaists.
 
 ```toml
 id = "hello"                     # lower-case letters and digits: owns every name plugin_hello*
@@ -46,18 +47,18 @@ tables = false
 keybindings = false
 ```
 
-## The plugin class
+## Spraudņa klase
 
-`entry` names a [`Plugin`](../reference/navigator/plugin.md#plugin) subclass. All three methods are optional:
+`entry` nosauc [`Plugin`](../../reference/navigator/plugin.md#plugin) apakšklasi. Visas trīs metodes nav obligātas:
 
-- `register()` runs at start, before any screen: subscribe to hooks, register commands and window kinds.
-- `start(app)` runs once the desktop is painted: add menu items and keys.
-- `stop(app)` runs on the way out.
+- `register()` izpildās startējot, pirms jebkura ekrāna: abonējiet āķus, reģistrējiet komandas un logu veidus.
+- `start(app)` izpildās, kad darbvirsma ir uzzīmēta: pievienojiet izvēlnes vienumus un taustiņus.
+- `stop(app)` izpildās, programmai beidzot darbu.
 
-Everything done through `self.host` (a [`Host`](../reference/navigator/lib/plugins/README.md#host)) is undone
-when the plugin stops or fails, so `stop` rarely has work to do.
+Viss, kas izdarīts caur `self.host` ([`Host`](../../reference/navigator/lib/plugins/README.md#host)), tiek atsaukts,
+kad spraudnis apstājas vai kļūdās, tāpēc `stop` reti ir kas darāms.
 
-A plugin with a setting, a command on a menu item and a key, and a hook that refuses an erase:
+Spraudnis ar iestatījumu, komandu izvēlnes vienumā un uz taustiņa, un āķi, kas atsaka dzēšanu:
 
 ```python
 from __future__ import annotations
@@ -119,23 +120,26 @@ class HelloPlugin(Plugin):
         self.host.register_keys(type(app), {"ctrl+shift+h": ShowHello})
 ```
 
-Notes:
+Piezīmes:
 
-- `register_command` is for a command no widget handles; the handler is `async def handler(app, command)`. Pass
-  `refusal=lambda app, command: "..."` to grey it out with a reason.
-- `register_keys` fills only free keys, and the user's own bindings win. Bind on `type(app)` for a key that works
-  everywhere, or on a widget class (`Manager`, `FileEditor`) for one that works there.
-- Every name the plugin owns starts with `plugin_<id>`: settings sections, tables, stylesheets, window kinds.
-- Use `navkit.i18n.tr` for every caption and ship catalogues in `locales/`.
-- Hooks, their payloads and which ones can be vetoed are listed in [PLUGINS.md](../../PLUGINS.md#hooks-watch-or-refuse-what-happens).
+- `register_command` ir komandai, ko neapstrādā neviens logrīks; apstrādātājs ir `async def handler(app, command)`.
+  Nododiet `refusal=lambda app, command: "..."`, lai to pelēkotu ar iemeslu.
+- `register_keys` aizpilda tikai brīvos taustiņus, un lietotāja paša piesaistes ir noteicošās. Piesaistiet uz
+  `type(app)` taustiņam, kas darbojas visur, vai uz logrīka klases (`Manager`, `FileEditor`) taustiņam, kas darbojas
+  tur.
+- Katrs nosaukums, kas pieder spraudnim, sākas ar `plugin_<id>`: iestatījumu sadaļas, tabulas, stila lapas, logu
+  veidi.
+- Izmantojiet `navkit.i18n.tr` katram parakstam un piegādājiet katalogus direktorijā `locales/`.
+- Āķi, to dati un tas, kurus no tiem var vetot, ir uzskaitīti
+  [PLUGINS.md](../../../PLUGINS.md#hooks-watch-or-refuse-what-happens).
 
-The rules every handler keeps are Navigator's own: `async def` handlers, no disk or network on the loop
-(`asyncio.to_thread`), a dialog started with `spawn` rather than awaited.
+Noteikumi, kurus ievēro katrs apstrādātājs, ir paša Navigator noteikumi: `async def` apstrādātāji, nekāda diska vai
+tīkla darba ciklā (`asyncio.to_thread`), dialogs tiek palaists ar `spawn`, nevis gaidīts.
 
-## Markup
+## Iezīmēšana
 
-A plugin may hold `.nml` components (the skeleton's `hello_dialog/`). Navigator never compiles markup when it loads a
-plugin, so the generated halves ship with it:
+Spraudnī var būt `.nml` komponenti (sagataves `hello_dialog/`). Navigator nekad nekompilē iezīmēšanu, ielādējot
+spraudni, tāpēc ģenerētās puses tiek piegādātas kopā ar to:
 
 ```sh
 cd navigator-plugin-hello
@@ -143,36 +147,37 @@ python -m navml build navigator_plugin_hello          # after editing any .nml
 python -m navml build --check navigator_plugin_hello  # what nav plugin check runs
 ```
 
-## Loading it
+## Ielāde
 
 ```sh
 nav --plugin-dev navigator-plugin-hello   # this session only; repeatable
 nav --no-plugins                          # none at all
 ```
 
-Other places Navigator looks: `plugins/` beside `navigator.ini` (a directory per plugin package), the plugins
-`nav plugin install` put in `~/.local/share/navigator/plugins/`, and installed packages with a `navigator.plugins`
-entry point. A plugin that fails to import or raises is left out, with the error in `errors.log` and a toast; it
-never stops Navigator.
+Citas vietas, kur Navigator meklē: `plugins/` blakus `navigator.ini` (direktorija katrai spraudņa pakotnei), spraudņi,
+ko `nav plugin install` ievietojis `~/.local/share/navigator/plugins/`, un instalētas pakotnes ar `navigator.plugins`
+ieejas punktu. Spraudnis, ko neizdodas importēt vai kas izraisa izņēmumu, tiek izlaists, kļūda tiek ierakstīta
+`errors.log` un parādīta uznirstošā paziņojumā; tas nekad neaptur Navigator.
 
 ## `nav plugin check`
 
-Run it before every release; CI should too.
+Palaidiet to pirms katra laidiena; tāpat jādara CI.
 
 ```sh
 nav plugin check navigator-plugin-hello            # manifest, entry point, generated markup, catalogues, a real load
 nav plugin check --no-load navigator-plugin-hello  # without importing it
 ```
 
-Each problem is a line, *error* for what stops the plugin loading or being listed, *warning* for the rest; the exit
-status is 1 on an error.
+Katra problēma ir viena rinda: *error* tam, kas neļauj spraudnim ielādēties vai tikt iekļautam sarakstā, *warning*
+visam pārējam; kļūdas gadījumā izejas statuss ir 1.
 
-## Testing it
+## Testēšana
 
-[`navigator.testing`](../reference/navigator/testing.md) needs no pytest.
-[`Sandbox`](../reference/navigator/testing.md#sandbox) puts every XDG directory, the settings, the database and the
-hooks in a throwaway state, and [`plugin_app()`](../reference/navigator/testing.md#plugin_app) builds a Navigator on a
-fake terminal with the plugin loaded by the real loader. `run_app` starts the plugin and stops it at the end.
+[`navigator.testing`](../../reference/navigator/testing.md) neprasa pytest.
+[`Sandbox`](../../reference/navigator/testing.md#sandbox) pārceļ katru XDG direktoriju, iestatījumus, datubāzi un āķus
+vienreizējas lietošanas stāvoklī, bet [`plugin_app()`](../../reference/navigator/testing.md#plugin_app) izveido
+Navigator uz viltota termināļa ar spraudni, ko ielādējis īstais ielādētājs. `run_app` palaiž spraudni un beigās to
+aptur.
 
 ```python
 from pathlib import Path
@@ -202,7 +207,7 @@ def test_the_key_opens_the_box(tmp_path):
         assert app.plugins.get("hello").state == "stopped"
 ```
 
-The same, run against the example plugin: F8 on a protected file is refused, and the file stays.
+Tas pats ar piemēra spraudni: F8 uz aizsargāta faila tiek atteikts, un fails paliek.
 
 <!-- test -->
 ```python
@@ -241,10 +246,10 @@ assert toasts == ["Protected: notes.keep"]
 assert app.plugins.get("protect").state == "stopped"
 ```
 
-[Testing](16-testing.md) covers `run_app`, `Until` and the other waits.
+Nodaļa [Testēšana](16-testing.md) aptver `run_app`, `Until` un citus gaidīšanas veidus.
 
-## Publishing
+## Publicēšana
 
-Build the wheel (`python -m build`), publish it on PyPI or a GitHub release, and open a pull request adding
-`plugin-index/entries/<id>.toml`; then `nav plugin install <id>` finds it. The steps are in
-[PLUGINS.md](../../PLUGINS.md#publishing-a-plugin).
+Izveidojiet wheel pakotni (`python -m build`), publicējiet to PyPI vai GitHub laidienā un atveriet pull request, kas
+pievieno `plugin-index/entries/<id>.toml`; tad `nav plugin install <id>` to atradīs. Soļi aprakstīti
+[PLUGINS.md](../../../PLUGINS.md#publishing-a-plugin).

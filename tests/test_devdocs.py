@@ -1,7 +1,9 @@
 """The programming guides (``devdocs/guides/``) say nothing the code does not:
 every ``python`` block compiles, every ``nml`` block parses, every block
 marked ``<!-- test -->`` runs, and every link to another page -- a guide or
-the library reference -- lands on a page and a heading that exist (the
+the library reference -- lands on a page and a heading that exist.  A
+translation (``devdocs/guides/CODE/``) carries English's code blocks byte for
+byte, as many headings, and the ``source`` line ``tools/guides.py`` reads (the
 ``developer-docs`` skill)."""
 
 from __future__ import annotations
@@ -18,9 +20,14 @@ from navml.parser import parse
 from navigator.lib.viewer.layout import slug
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+
+import guides  # noqa: E402
+
 DEVDOCS = ROOT / "devdocs"
-GUIDES = sorted((DEVDOCS / "guides").glob("*.md"))
-PAGES = [DEVDOCS / "README.md", *GUIDES]
+GUIDES = sorted(guides.ENGLISH.glob("*.md"))
+TRANSLATED = sorted(page for code in guides.languages() for page in (guides.GUIDES / code).glob("*.md"))
+PAGES = [DEVDOCS / "README.md", *GUIDES, *TRANSLATED]
 
 _FENCE = re.compile(r"^(<!-- test -->\n)?```(\w*)[^\n]*\n(.*?)^```", re.M | re.S)
 _LINK = re.compile(r"\]\(([^)\s]+)\)")
@@ -92,3 +99,14 @@ def test_links_land(page):
         elif anchor and target.suffix == ".md" and anchor not in anchors(target):
             broken.append(href)
     assert not broken, f"{page.name}: links leading nowhere: {broken}"
+
+
+@pytest.mark.parametrize("page", TRANSLATED, ids=lambda p: f"{p.parent.name}/{p.name}")
+def test_a_translation_follows_its_english_page(page):
+    english = guides.ENGLISH / page.name
+    assert english.is_file(), f"{page}: no English page of that name"
+    text = page.read_text(encoding="utf-8")
+    assert guides.recorded(page), f"{page}: no <!-- source: HASH --> first line (tools/guides.py stamp)"
+    assert guides.blocks(text) == guides.blocks(english.read_text(encoding="utf-8")), (
+        f"{page}: its code blocks are not English's (tools/guides.py sync)")
+    assert len(guides.headings(page)) == len(guides.headings(english)), f"{page}: not as many headings as English"

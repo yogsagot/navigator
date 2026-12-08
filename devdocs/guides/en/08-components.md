@@ -23,9 +23,9 @@ The three shapes are interchangeable for whoever imports the component:
 
 | Shape | Example | When |
 |---|---|---|
-| markup only | [`Field`](../reference/navml/widgets/dialog/field/field.md#field) | it only declares and places children |
-| Python only | [`CheckBoxes`](../reference/navml/widgets/dialog/check_boxes/check_boxes.md#checkboxes) | it declares nothing markup would say better |
-| both | [`Label`](../reference/navml/widgets/dialog/label/label.md#label), [`Dialog`](../reference/navml/widgets/dialog/dialog/dialog.md#dialog) | it has children *and* paints, or needs methods |
+| markup only | [`Field`](../../reference/navml/widgets/dialog/field/field.md#field) | it only declares and places children |
+| Python only | [`CheckBoxes`](../../reference/navml/widgets/dialog/check_boxes/check_boxes.md#checkboxes) | it declares nothing markup would say better |
+| both | [`Label`](../../reference/navml/widgets/dialog/label/label.md#label), [`Dialog`](../../reference/navml/widgets/dialog/dialog/dialog.md#dialog) | it has children *and* paints, or needs methods |
 
 ## The two halves
 
@@ -61,7 +61,7 @@ class Label(Control):
 - A hand-written `__init__` calls `super().__init__(**kwargs)` first; every child with an `id` exists after it.
 - A component's declared properties arrive as keyword arguments: `Label(text="~N~ame", link=entry)`. An unknown
   keyword raises.
-- [`Component.built()`](../reference/navml/component.md#componentbuilt) runs once the whole tree, a derived document's
+- [`Component.built()`](../../reference/navml/component.md#componentbuilt) runs once the whole tree, a derived document's
   children included, exists. Override it for work that needs every child but not an application.
 - A property the markup's expressions read must be declared in the markup (`property`), not only in Python.
 
@@ -107,7 +107,7 @@ too: rebuild after that as well.
 - Never edit `*_nml.py` or `.pyi` by hand; the next build replaces them.
 - The bare `python -m navml build` builds only the installed `navml` package.
 
-The same build is a function, [`navml.build.build()`](../reference/navml/build.md#build). This builds a component in
+The same build is a function, [`navml.build.build()`](../../reference/navml/build.md#build). This builds a component in
 a throwaway package and uses it:
 
 <!-- test -->
@@ -231,7 +231,7 @@ class Meter(Widget):
 
 ## Splitting a big class into mixins
 
-A hand-written half too big for one file is split by feature into [`Mixin`](../reference/navkit/widget.md#mixin)
+A hand-written half too big for one file is split by feature into [`Mixin`](../../reference/navkit/widget.md#mixin)
 modules in the component directory. Each holds methods only; state, `keys` and `checks` stay in the class.
 
 ```text

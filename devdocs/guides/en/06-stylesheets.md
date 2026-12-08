@@ -19,7 +19,7 @@ Dialog Button.default { fg: white }
 MenuBar, KeyBar { fg: black; bg: cyan }
 ```
 
-Declarations are [`Style`](../reference/navkit/style.md#style)'s fields -- `fg`, `bg`, `bold`, `dim`, `italic`,
+Declarations are [`Style`](../../reference/navkit/style.md#style)'s fields -- `fg`, `bg`, `bold`, `dim`, `italic`,
 `underline`, `reverse`, `strike` -- or a property a widget declares (below). Values are literals:
 
 | Kind | Spelling |
@@ -48,16 +48,16 @@ An unknown property, an unreadable value or an undefined variable is an error na
 Specificity is CSS's: names, then classes and states, then types. A tie goes to the rule loaded later. There is no
 `!important`.
 
-`#name` matches the reactive [`Widget.name`](../reference/navkit/widget.md#widgetname), not a markup `id`. A widget a
+`#name` matches the reactive [`Widget.name`](../../reference/navkit/widget.md#widgetname), not a markup `id`. A widget a
 rule names needs `name: "clock"` in its markup.
 
 ## The cascade
 
-A widget's [`style`](../reference/navkit/widget.md#widgetstyle) is computed, in this order:
+A widget's [`style`](../../reference/navkit/widget.md#widgetstyle) is computed, in this order:
 
 1. the parent's style (every `Style` field inherits),
 2. the matching rules,
-3. the widget's own [`inline_style`](../reference/navkit/widget.md#widgetinline_style).
+3. the widget's own [`inline_style`](../../reference/navkit/widget.md#widgetinline_style).
 
 A widget the sheet says nothing about looks like its container. `style` cannot be assigned; restyle a single
 widget through its inline style, or by tagging it with a class:
@@ -120,7 +120,7 @@ assert names.part_style("row", classes=["py"]).fg == YELLOW
 ## Style properties
 
 A setting that is not a colour -- a border, a set of characters -- is a
-[`StyleProperty`](../reference/navkit/stylesheet.md#styleproperty) declared on the widget that reads it. The default
+[`StyleProperty`](../../reference/navkit/stylesheet.md#styleproperty) declared on the widget that reads it. The default
 gives the type; `values` limits a keyword to a vocabulary. These do not inherit.
 
 <!-- test -->
@@ -167,8 +167,8 @@ StatusLine(Widget):
 
 ## Loading sheets and themes
 
-[`parse(text)`](../reference/navkit/stylesheet.md#parse) reads one sheet;
-[`read(*paths)`](../reference/navkit/stylesheet.md#read) and [`load(pairs)`](../reference/navkit/stylesheet.md#load)
+[`parse(text)`](../../reference/navkit/stylesheet.md#parse) reads one sheet;
+[`read(*paths)`](../../reference/navkit/stylesheet.md#read) and [`load(pairs)`](../../reference/navkit/stylesheet.md#load)
 merge several in order. Variables from all of them are merged first, later ones winning, so a theme is a sheet of
 variable definitions loaded after the rules.
 
@@ -178,7 +178,7 @@ from navkit.stylesheet import read
 app.stylesheet = read("app.nss", "themes/dark.nss")  # reactive: the next frame repaints in the new colours
 ```
 
-A widget may bring its own sheet in [`stylesheet`](../reference/navkit/widget.md#widgetstylesheet), which then
+A widget may bring its own sheet in [`stylesheet`](../../reference/navkit/widget.md#widgetstylesheet), which then
 governs it and its subtree instead of the application's.
 
 Navigator's rules are `navigator/styles/navigator.nss` (with `attributes.nss`); each theme in

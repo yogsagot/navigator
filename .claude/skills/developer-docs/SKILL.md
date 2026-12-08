@@ -5,12 +5,13 @@ description: The developer documentation in devdocs/ -- the library reference to
 
 # Developer documentation
 
-English only, never in the wheel (`setup.py` packages `navkit*`, `navml*`, `navigator*` and `docs/` alone). Not F1
+The guides are translated into every interface language, the reference is English only; neither is in the wheel (`setup.py` packages `navkit*`, `navml*`, `navigator*` and `docs/` alone). Not F1
 Help: Help is for users and lives in `docs/`.
 
 ```
 devdocs/README.md            the front page: guides + reference
-devdocs/guides/NN-name.md    hand-written; README.md is their index
+devdocs/guides/en/NN-name.md hand-written English; README.md is their index
+devdocs/guides/CODE/...      translations: same file names, prose only
 devdocs/reference/...        GENERATED: one page per module, README.md per package
 ```
 
@@ -52,10 +53,26 @@ stating (blocks, runs on a thread, raises) gets its sentence.
 - A guide is numbered for reading order and listed in `guides/README.md`; the site's tree reads its title from the
   `#` heading.
 
+## Translations -- `tools/guides.py`
+
+- A translated page's **code blocks are English's, byte for byte**; only prose, headings and link captions are
+  translated (identifiers, API names and `tr()` keys stay English). Headings one for one with English.
+- First line `<!-- source: HASH -->`: the English page it follows (`guides.source_hash`). `guides.py status`
+  lists missing / stale / current per language; stale is never a test failure.
+- **After editing an English guide**: `guides.py sync` (copies the code blocks into every translation by
+  position), then `status` shows which prose is now stale. After translating a page: `guides.py anchors CODE`
+  (a translator writes English anchors; links into the reference keep them), then `guides.py stamp CODE [PAGE]`.
+- The test checks each translation: English page exists, `source` line, identical code blocks, as many headings,
+  links land. Run-marked blocks run once, in English.
+- The translation batch reuses Help's rules and glossaries (`~/.claude/plans/help-docs-tools/`).
+
 ## On the website
 
-`tools/website/build.py` writes `devdocs/` under `dev/` (English, `Page.dev`): `dev/guides/...`,
-`dev/reference/...`, with its own tree (`dev_tree_html`: guides always listed, the reference opened down to the
-current package) and *Guides*/*Reference* in the menu bar of every page. A link out of `devdocs/` (`../PLUGINS.md`)
+`tools/website/build.py` writes `devdocs/` under `dev/` (`Page.dev`): `dev/guides/CODE/...` for every language
+built (`guide_pages`: the translation, else English with the `untranslated` note; `outdated` note when stale; an
+English anchor into a translated page is mapped by `guide_anchor`), `dev/reference/...` once, in English. Its own
+tree (`dev_tree_html`: the language's guides, the reference opened down to the current package), and
+*Guides*/*Reference* in every page's menu bar, to the page's language. `Language` carries `guides`, `reference`,
+`developers`, `programming_guides`, `library_reference` and `outdated` (English defaults, filled per language). A link out of `devdocs/` (`../PLUGINS.md`)
 becomes a GitHub URL; ` ```nml `/` ```nss ` blocks use Navigator's own lexers (`OWN_LEXERS`). `site.yml` rebuilds on
 a change under `devdocs/`.

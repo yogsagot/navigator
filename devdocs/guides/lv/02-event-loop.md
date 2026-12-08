@@ -1,9 +1,11 @@
-# The event loop
+<!-- source: 211bd575d6ff -->
+# Notikumu cikls
 
-Everything runs on one asyncio loop, owned by [`Application`](../reference/navkit/application.md#application).
-Handlers, effects, timers and painting all take turns on it; only disk and network work goes to threads.
+Viss darbojas vienā asyncio ciklā, kas pieder [`Application`](../../reference/navkit/application.md#application).
+Apstrādātāji, efekti, taimeri un zīmēšana tajā izpildās pēc kārtas; tikai darbs ar disku un tīklu tiek nodots
+pavedieniem.
 
-## Starting and stopping
+## Palaišana un apturēšana
 
 ```python
 from navkit.application import Application
@@ -20,16 +22,17 @@ class MyApp(Application):
 result = MyApp(root_widget, title="My app").run()
 ```
 
-[`run()`](../reference/navkit/application.md#applicationrun) blocks until
-[`exit(result)`](../reference/navkit/application.md#applicationexit) is called and returns `result`.
-[`run_async()`](../reference/navkit/application.md#applicationrun_async) is the same as a coroutine, for a caller
-that already has a loop.
+[`run()`](../../reference/navkit/application.md#applicationrun) bloķē, līdz tiek izsaukts
+[`exit(result)`](../../reference/navkit/application.md#applicationexit), un atgriež `result`.
+[`run_async()`](../../reference/navkit/application.md#applicationrun_async) ir tas pats korutīnas veidā izsaucējam,
+kuram cikls jau ir.
 
-## One turn of the loop
+## Viens cikla apgrieziens
 
-Each turn takes **every event that is queued** (a batch), dispatches them one after another, runs the reactive
-effects they queued, and then paints **one** frame. The frame is diffed against the last one, so only changed cells
-are written. A paste or a mouse drag costs one repaint, not one per event.
+Katrā apgriezienā tiek paņemti **visi rindā esošie notikumi** (pakete), tie tiek nosūtīti cits pēc cita, tiek
+izpildīti to ierindotie reaktīvie efekti, un tad tiek uzzīmēts **viens** kadrs. Kadrs tiek salīdzināts ar iepriekšējo,
+tāpēc tiek izvadītas tikai mainītās šūnas. Ielīmēšana vai peles vilkšana maksā vienu pārzīmēšanu, nevis vienu katram
+notikumam.
 
 ```text
 wait for an event
@@ -38,8 +41,8 @@ wait for an event
   -> paint once, if anything asked for it                (render() runs)
 ```
 
-A widget asks for a repaint with [`invalidate()`](../reference/navkit/widget.md#widgetinvalidate); assigning one of
-its reactive attributes does it for you.
+Logrīks pieprasa pārzīmēšanu ar [`invalidate()`](../../reference/navkit/widget.md#widgetinvalidate); kāda tā
+reaktīvā atribūta piešķiršana to izdara jūsu vietā.
 
 <!-- test -->
 ```python
@@ -76,20 +79,21 @@ assert counter.keys_seen == 5
 assert counter.renders == 2  # the first frame, then one for the whole batch
 ```
 
-## Posting events
+## Notikumu sūtīšana
 
-[`post_event()`](../reference/navkit/app/focus.md#focuspost_event) queues an event as if the terminal had sent it.
-It joins the current batch. From another thread use
-[`call_from_thread()`](../reference/navkit/app/focus.md#focuscall_from_thread) instead.
+[`post_event()`](../../reference/navkit/app/focus.md#focuspost_event) ierindo notikumu tā, it kā to būtu sūtījis
+terminālis. Tas pievienojas pašreizējai paketei. No cita pavediena tā vietā lietojiet
+[`call_from_thread()`](../../reference/navkit/app/focus.md#focuscall_from_thread).
 
 ```python
 app.post_event(KeyEvent("f10"))
 app.call_from_thread(panel.reload)  # from a watcher thread: runs on the loop, then paints
 ```
 
-## Handlers are `async def`
+## Apstrādātāji ir `async def`
 
-Every `on_*` method is awaited, so it must be `async def`; a plain `def` is refused when the class is created.
+Katra `on_*` metode tiek gaidīta (await), tāpēc tai jābūt `async def`; parasts `def` tiek noraidīts jau klases
+izveides brīdī.
 
 ```python
 class Bad(Widget):
@@ -97,15 +101,15 @@ class Bad(Widget):
         return True
 ```
 
-Lifecycle hooks that cannot be awaited where they are called have no `on_` name:
-[`mounted()`](../reference/navkit/widget.md#widgetmounted) and
-[`unmounting()`](../reference/navkit/widget.md#widgetunmounting) are plain methods.
+Dzīves cikla āķiem, kurus to izsaukuma vietā nevar gaidīt, nav `on_` nosaukuma:
+[`mounted()`](../../reference/navkit/widget.md#widgetmounted) un
+[`unmounting()`](../../reference/navkit/widget.md#widgetunmounting) ir parastas metodes.
 
-## A handler starts work; it does not wait for it
+## Apstrādātājs darbu sāk, nevis to gaida
 
-The loop paints only after the handler returns. A handler that awaits something a later key press would resolve --
-a dialog's answer -- holds the loop: the dialog is never painted and the key never arrives. Start such work with
-[`spawn()`](../reference/navkit/widget.md#widgetspawn) and return.
+Cikls zīmē tikai pēc tam, kad apstrādātājs ir atgriezies. Apstrādātājs, kas gaida kaut ko, ko atrisinātu kāds vēlāks
+taustiņa nospiedums -- dialoga atbildi --, aiztur ciklu: dialogs nekad netiek uzzīmēts, un taustiņš nekad nepienāk.
+Sāciet šādu darbu ar [`spawn()`](../../reference/navkit/widget.md#widgetspawn) un atgriezieties.
 
 ```python
 class Panel(Widget):
@@ -120,8 +124,8 @@ class Panel(Widget):
             ...
 ```
 
-`Dialog.execute()` raises if it is awaited inside a handler, instead of hanging. A spawned task is kept by the
-application, cancelled when it stops, and an exception from it is reported like a handler's.
+`Dialog.execute()`, ja to gaida apstrādātājā, izraisa izņēmumu, nevis uzkaras. Palaisto uzdevumu glabā lietotne, tas
+tiek atcelts, kad lietotne apstājas, un izņēmums no tā tiek ziņots tāpat kā apstrādātāja izņēmums.
 
 <!-- test -->
 ```python
@@ -157,14 +161,14 @@ run_app(Application(widget, terminal=terminal),
 assert "working" in terminal.frames[1]  # painted while the task was still asleep
 ```
 
-## Timers
+## Taimeri
 
-[`call_every(seconds, callback)`](../reference/navkit/application.md#applicationcall_every) awaits an `async`
-callback every *seconds*; [`call_later()`](../reference/navkit/application.md#applicationcall_later) once. Both
-return a [`Repeat`](../reference/navkit/application.md#repeat) to `cancel()`. Each tick runs inside a batch like an
-event, so effects are flushed and one frame is painted after it.
+[`call_every(seconds, callback)`](../../reference/navkit/application.md#applicationcall_every) gaida `async` atzvanes
+funkciju ik pēc *seconds* sekundēm; [`call_later()`](../../reference/navkit/application.md#applicationcall_later) —
+vienreiz. Abas atgriež [`Repeat`](../../reference/navkit/application.md#repeat), ko var atcelt ar `cancel()`. Katrs
+tikšķis izpildās paketē tāpat kā notikums, tāpēc pēc tā tiek izpildīti efekti un uzzīmēts viens kadrs.
 
-Start a widget's timer in `mounted()` and cancel it in `unmounting()`:
+Logrīka taimeri palaidiet metodē `mounted()` un atceliet metodē `unmounting()`:
 
 <!-- test -->
 ```python
@@ -194,14 +198,14 @@ ticker = Ticker()
 run_app(Application(ticker, terminal=FakeTerminal()), [Until(lambda app: ticker.ticks >= 3)])
 ```
 
-## Nothing that can wait on a disk runs on the loop
+## Nekas, kas var gaidīt disku, neizpildās ciklā
 
-A slow disk or a dead network mount must not freeze the screen. Reading, writing and listing go to a thread; the
-loop only takes the answer. Single cheap syscalls on a path the user just named are the exception.
+Lēns disks vai miris tīkla montējums nedrīkst iesaldēt ekrānu. Lasīšana, rakstīšana un sarakstu iegūšana notiek
+pavedienā; cikls tikai saņem atbildi. Izņēmums ir atsevišķi lēti sistēmizsaukumi ceļam, ko lietotājs tikko nosauca.
 
-For a widget's small read, use [`navml.background.Background`](../reference/navml/background.md#background):
-`run(widget, func, *args, done=...)` calls `func(*args)` on a thread, then `done(outcome)` on the loop, and wakes the
-application so the change is painted. With no application running it answers at once.
+Logrīka nelielai nolasīšanai lietojiet [`navml.background.Background`](../../reference/navml/background.md#background):
+`run(widget, func, *args, done=...)` izsauc `func(*args)` pavedienā, tad `done(outcome)` ciklā un pamodina lietotni,
+lai izmaiņa tiktu uzzīmēta. Ja neviena lietotne nedarbojas, tas atbild uzreiz.
 
 <!-- test -->
 ```python
@@ -243,12 +247,12 @@ run_app(Application(preview, terminal=FakeTerminal()),
 assert preview.text == "first line"
 ```
 
-The thread may touch plain values only, never a reactive attribute or a widget: hand the result to `done`.
+Pavediens drīkst aiztikt tikai parastas vērtības, nekad reaktīvu atribūtu vai logrīku: nododiet rezultātu `done`.
 
-For a long operation with a progress box, Navigator has
-[`run_with_progress()`](../reference/navigator/lib/system/progress.md#run_with_progress). It runs `func` on a
-thread and opens the box only if the work takes longer than a moment; the box's Cancel stops the
-[`Job`](../reference/navigator/lib/system/job.md#job), which the worker checks.
+Ilgai operācijai ar progresa lodziņu Navigator ir
+[`run_with_progress()`](../../reference/navigator/lib/system/progress.md#run_with_progress). Tā izpilda `func`
+pavedienā un atver lodziņu tikai tad, ja darbs ilgst ilgāk par mirkli; lodziņa poga *Atcelt* aptur
+[`Job`](../../reference/navigator/lib/system/job.md#job), ko darba izpildītājs pārbauda.
 
 ```python
 from navigator.lib.system.job import Job, Stopped
@@ -276,12 +280,12 @@ async def _count_lines(self, path):  # spawned from a handler
     ...
 ```
 
-Inside a spawned task, `await asyncio.to_thread(func)` is the plain form when no box is wanted.
+Palaistā uzdevumā `await asyncio.to_thread(func)` ir vienkāršākais veids, ja lodziņš nav vajadzīgs.
 
-## When something fails
+## Kad kaut kas neizdodas
 
-An exception from a handler, an effect, a timer, a spawned task or a widget's `render()` goes to
-[`Application.fail()`](../reference/navkit/application.md#applicationfail). By default the application stops and
-[`run()`](../reference/navkit/application.md#applicationrun) raises the error once the terminal is restored. Override
-[`report_error()`](../reference/navkit/application.md#applicationreport_error) to show it and return `True` to carry
-on, as Navigator does with its error box.
+Izņēmums no apstrādātāja, efekta, taimera, palaista uzdevuma vai logrīka `render()` nonāk
+[`Application.fail()`](../../reference/navkit/application.md#applicationfail). Pēc noklusējuma lietotne apstājas, un
+[`run()`](../../reference/navkit/application.md#applicationrun) izraisa šo kļūdu, kad terminālis ir atjaunots.
+Pārdefinējiet [`report_error()`](../../reference/navkit/application.md#applicationreport_error), lai to parādītu, un
+atgrieziet `True`, lai turpinātu, kā Navigator to dara ar savu kļūdu lodziņu.

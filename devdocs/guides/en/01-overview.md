@@ -7,7 +7,7 @@ and each one can be used without the ones above it.
 
 | Package | What it is | Knows about |
 |---|---|---|
-| `navkit` | The application core: the asyncio loop, the tty, the screen buffer and its diffing renderer, reactive values, [`Widget`](../reference/navkit/widget.md#widget), events, commands and key tables, `.nss` stylesheets, the SQLite database, the console that runs programs on a pty | the standard library, `pyte` |
+| `navkit` | The application core: the asyncio loop, the tty, the screen buffer and its diffing renderer, reactive values, [`Widget`](../../reference/navkit/widget.md#widget), events, commands and key tables, `.nss` stylesheets, the SQLite database, the console that runs programs on a pty | the standard library, `pyte` |
 | `navml` | The `.nml` markup language, its code generator (`python -m navml build`) and a Turbo Vision-style widget library: dialogs, controls, layouts, windows, menus, trees | `navkit` |
 | `navigator` | The file manager (`nav`): panels, viewer, editor, file operations, drives, settings, plugins | `navml`, `navkit` |
 
@@ -68,7 +68,7 @@ Name all three packages to `navml build`: with no arguments it builds the instal
 ## A first application
 
 A widget paints itself in `render()` and handles keys in `async def on_key()`. An
-[`Application`](../reference/navkit/application.md#application) owns the loop, the terminal and the root widget.
+[`Application`](../../reference/navkit/application.md#application) owns the loop, the terminal and the root widget.
 
 ```python
 from navkit.application import Application
@@ -99,8 +99,8 @@ With nothing focused, a key goes to the root widget. Return `True` from a handle
 ## Running it headless
 
 Tests and these guides run an application against
-[`FakeTerminal`](../reference/navigator/testing.md#faketerminal), which records what would have been written, and
-drive it with [`run_app`](../reference/navigator/testing.md#run_app): each action is an event to post, a callable
+[`FakeTerminal`](../../reference/navigator/testing.md#faketerminal), which records what would have been written, and
+drive it with [`run_app`](../../reference/navigator/testing.md#run_app): each action is an event to post, a callable
 taking the application, or an `Until` to wait for.
 
 <!-- test -->

@@ -1,6 +1,6 @@
 # Widgets
 
-A [`Widget`](../reference/navkit/widget.md#widget) is a rectangle in a tree. It paints its own cells, may take the
+A [`Widget`](../../reference/navkit/widget.md#widget) is a rectangle in a tree. It paints its own cells, may take the
 keyboard, and receives the mouse events aimed at it. Everything on the screen, from a panel row's frame to the
 whole desktop, is one.
 
@@ -14,7 +14,7 @@ from navkit.widget import Widget
 box = Widget(x=2, y=1, width=30, height=8, name="box")
 ```
 
-The application calls [`layout(width, height)`](../reference/navkit/widget.md#widgetlayout) on the root at every
+The application calls [`layout(width, height)`](../../reference/navkit/widget.md#widgetlayout) on the root at every
 resize. By default a widget takes the whole area and hands it to its children, stepping around any side that
 carries a binding. So **a widget placed from Python binds its sides** instead of assigning them, or the first layout
 makes it as big as its parent:
@@ -28,9 +28,9 @@ status.height = bind(lambda w: 1)        # a size of its own ...
 status.pin_edges(left=0, right=0, bottom=0)  # ... and insets from the parent's edges
 ```
 
-[`pin_rect()`](../reference/navkit/widget.md#widgetpin_rect),
-[`fill_parent()`](../reference/navkit/widget.md#widgetfill_parent) and
-[`pin_edges()`](../reference/navkit/widget.md#widgetpin_edges) are shorthands for [bindings](04-reactive.md); any
+[`pin_rect()`](../../reference/navkit/widget.md#widgetpin_rect),
+[`fill_parent()`](../../reference/navkit/widget.md#widgetfill_parent) and
+[`pin_edges()`](../../reference/navkit/widget.md#widgetpin_edges) are shorthands for [bindings](04-reactive.md); any
 other shape is a `bind()` of your own:
 
 ```python
@@ -41,8 +41,8 @@ In markup, geometry is written as properties and `anchors:`, and all of it is bo
 
 ## Painting
 
-[`render(surface)`](../reference/navkit/widget.md#widgetrender) paints the widget but not its children. The
-[`Surface`](../reference/navkit/screen.md#surface) covers exactly the widget, so paint from `0, 0`; nothing outside
+[`render(surface)`](../../reference/navkit/widget.md#widgetrender) paints the widget but not its children. The
+[`Surface`](../../reference/navkit/screen.md#surface) covers exactly the widget, so paint from `0, 0`; nothing outside
 can be reached.
 
 ```python
@@ -58,12 +58,12 @@ class Frame(Widget):
         surface.draw_text((self.width - len(caption)) // 2, 0, caption, self.part_style("title"))
 ```
 
-- [`fill(x, y, w, h, char, style)`](../reference/navkit/screen.md#surfacefill) fills a rectangle.
-- [`draw_text(x, y, text, style, max_width)`](../reference/navkit/screen.md#surfacedraw_text) paints one string
+- [`fill(x, y, w, h, char, style)`](../../reference/navkit/screen.md#surfacefill) fills a rectangle.
+- [`draw_text(x, y, text, style, max_width)`](../../reference/navkit/screen.md#surfacedraw_text) paints one string
   and returns the cells used.
-- [`draw_runs(x, y, runs, max_width)`](../reference/navkit/screen.md#surfacedraw_runs) paints one string in several
+- [`draw_runs(x, y, runs, max_width)`](../../reference/navkit/screen.md#surfacedraw_runs) paints one string in several
   styles, given as `(text, style)` pairs.
-- [`draw_box(x, y, w, h, style, charset=, fill=)`](../reference/navkit/screen.md#surfacedraw_box) draws a frame.
+- [`draw_box(x, y, w, h, style, charset=, fill=)`](../../reference/navkit/screen.md#surfacedraw_box) draws a frame.
 
 **Paint text with `draw_text`/`draw_runs`, never one cell at a time.** They lay out Hebrew and Arabic, wide
 characters and combining marks, and mirror on a right-to-left screen. A caption with a highlighted letter is one
@@ -75,13 +75,13 @@ surface.draw_runs(1, 0, [("~", normal), ("C", hot), ("opy", normal)])
 
 Colours come from the stylesheet: `self.style` for the widget, `self.part_style("row", selected=True)` for a
 named part it paints (see [Stylesheets](06-stylesheets.md)).
-[`render_after()`](../reference/navkit/widget.md#widgetrender_after) paints over the children, for decoration that
+[`render_after()`](../../reference/navkit/widget.md#widgetrender_after) paints over the children, for decoration that
 must sit on top.
 
 ## The tree
 
-[`add(child)`](../reference/navkit/widget.md#widgetadd) appends and returns the child; the last child is on top.
-[`remove(child)`](../reference/navkit/widget.md#widgetremove) detaches it and everything under it. `parent` and
+[`add(child)`](../../reference/navkit/widget.md#widgetadd) appends and returns the child; the last child is on top.
+[`remove(child)`](../../reference/navkit/widget.md#widgetremove) detaches it and everything under it. `parent` and
 `children` are what they say.
 
 ```python
@@ -95,9 +95,9 @@ A child can also be given its parent in the constructor: `Label(parent=dialog)`.
 ## Lifecycle: `mounted()` and `unmounting()`
 
 A widget is *mounted* while it is in an application's tree
-([`is_mounted`](../reference/navkit/widget.md#widgetis_mounted)).
-[`mounted()`](../reference/navkit/widget.md#widgetmounted) is called once it joins (parents first);
-[`unmounting()`](../reference/navkit/widget.md#widgetunmounting) just before it leaves (children first). Both are
+([`is_mounted`](../../reference/navkit/widget.md#widgetis_mounted)).
+[`mounted()`](../../reference/navkit/widget.md#widgetmounted) is called once it joins (parents first);
+[`unmounting()`](../../reference/navkit/widget.md#widgetunmounting) just before it leaves (children first). Both are
 plain synchronous methods.
 
 ```python
@@ -118,9 +118,9 @@ Effects are created in `mounted()` too; `remove()` disposes them (see [Reactive 
 
 ## Focus
 
-Keys go to [`Application.focused`](../reference/navkit/application.md#applicationfocused). A widget that wants
-them sets `can_focus = True` and takes the keyboard with [`focus()`](../reference/navkit/widget.md#widgetfocus).
-[`focus_next()`](../reference/navkit/app/focus.md#focusfocus_next) moves along the tab order (visible, focusable
+Keys go to [`Application.focused`](../../reference/navkit/application.md#applicationfocused). A widget that wants
+them sets `can_focus = True` and takes the keyboard with [`focus()`](../../reference/navkit/widget.md#widgetfocus).
+[`focus_next()`](../../reference/navkit/app/focus.md#focusfocus_next) moves along the tab order (visible, focusable
 widgets in tree order).
 
 A key goes to the focused widget first, then to each of its ancestors, until a handler returns `True`. With
@@ -137,7 +137,7 @@ Set `can_focus` in `__init__` or with markup, never as a plain class attribute: 
 
 ## Keys and the mouse
 
-`on_key` gets a [`KeyEvent`](../reference/navkit/events.md#keyevent): `name` is the whole key (`"ctrl+shift+f6"`),
+`on_key` gets a [`KeyEvent`](../../reference/navkit/events.md#keyevent): `name` is the whole key (`"ctrl+shift+f6"`),
 `matches()` compares with specs, `char` is the text typed, `is_printable` says whether to insert it.
 
 ```python
@@ -151,7 +151,7 @@ async def on_key(self, event):
     return True
 ```
 
-`on_mouse_click` gets a [`MouseClickEvent`](../reference/navkit/events.md#mouseclickevent) in **the widget's own
+`on_mouse_click` gets a [`MouseClickEvent`](../../reference/navkit/events.md#mouseclickevent) in **the widget's own
 coordinates**. It is every mouse report, moves and wheel included, so check `action` and `button`.
 A double click arrives as a `DoubleClickEvent` (`on_double_click`) after its press; a paste as a `PasteEvent`
 (`on_paste`), offered to the focus path like a key.
@@ -172,7 +172,7 @@ Keys bound to commands are a better tool than a long `on_key`; see
 
 ## Modal widgets and overlays
 
-[`Application.overlay(widget)`](../reference/navkit/app/focus.md#focusoverlay) adds a widget as the root's last
+[`Application.overlay(widget)`](../../reference/navkit/app/focus.md#focusoverlay) adds a widget as the root's last
 child, on top of everything. A widget with `modal = True` takes all input while mounted: focus stays inside it,
 clicks outside reach nothing, and the application's own key table stands aside. Removing it hands the focus back.
 
@@ -238,8 +238,8 @@ as the popup's here.
 ## The cursor
 
 The terminal's cursor is shown only where a widget on the focus path asks for it.
-[`cursor_position()`](../reference/navkit/widget.md#widgetcursor_position) returns `(x, y)` in the widget's own
-coordinates, or `None`. Its shape is the [`caret`](../reference/navkit/widget.md#widgetcaret) style property.
+[`cursor_position()`](../../reference/navkit/widget.md#widgetcursor_position) returns `(x, y)` in the widget's own
+coordinates, or `None`. Its shape is the [`caret`](../../reference/navkit/widget.md#widgetcaret) style property.
 
 <!-- test -->
 ```python

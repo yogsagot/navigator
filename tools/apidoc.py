@@ -956,7 +956,7 @@ def write_index(modules: list[Module]) -> str:
     top = {m.name: m for m in modules}
     lines = [GENERATED, "", "# Library reference", "",
              "Every module of Navigator's source, with its classes, functions and data, generated from the "
-             "docstrings and the `.nml` markup by `tools/apidoc.py`. The [programming guides](../guides/README.md) "
+             "docstrings and the `.nml` markup by `tools/apidoc.py`. The [programming guides](../guides/en/README.md) "
              "explain how the pieces fit together.", ""]
     for _, dotted, description in SOURCES:
         module = top[dotted]

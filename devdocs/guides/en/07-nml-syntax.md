@@ -86,7 +86,7 @@ A document names its types with ordinary Python `from ... import ...` lines, cop
 module. `import *` and `from __future__` are refused.
 
 The root block's head names the class. `Name(Base):` derives from an imported class; a bare `Name:` derives from
-[`Widget`](../reference/navkit/widget.md#widget).
+[`Widget`](../../reference/navkit/widget.md#widget).
 
 ```nml
 from navml.widgets.window import Window

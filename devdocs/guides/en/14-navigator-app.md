@@ -7,12 +7,12 @@ walks through the changes most often made: a command, a setting, a file operatio
 
 | Path | What |
 |---|---|
-| `navigator/__main__.py` | `main()`, the command line, and [`Navigator`](../reference/navigator/__main__.md#navigator), the application |
-| `navigator/widgets/shell/shell/` | [`Shell`](../reference/navigator/widgets/shell/shell/shell.md#shell), the root widget: console, desktop, menu bar, command line, key bar |
-| `navigator/widgets/manager/manager/` | [`Manager`](../reference/navigator/widgets/manager/manager/manager.md#manager), the two-panel window, split into mixins by feature |
-| `navigator/widgets/manager/panel/` | [`Panel`](../reference/navigator/widgets/manager/panel/panel.md#panel), one file list |
+| `navigator/__main__.py` | `main()`, the command line, and [`Navigator`](../../reference/navigator/__main__.md#navigator), the application |
+| `navigator/widgets/shell/shell/` | [`Shell`](../../reference/navigator/widgets/shell/shell/shell.md#shell), the root widget: console, desktop, menu bar, command line, key bar |
+| `navigator/widgets/manager/manager/` | [`Manager`](../../reference/navigator/widgets/manager/manager/manager.md#manager), the two-panel window, split into mixins by feature |
+| `navigator/widgets/manager/panel/` | [`Panel`](../../reference/navigator/widgets/manager/panel/panel.md#panel), one file list |
 | `navigator/commands.py`, `navigator/widgets/*/commands.py` | the commands, grouped with the widgets that handle them |
-| `navigator/settings.py` | [`SETTINGS`](../reference/navigator/settings.md), every section of `navigator.ini` |
+| `navigator/settings.py` | [`SETTINGS`](../../reference/navigator/settings.md), every section of `navigator.ini` |
 | `navigator/lib/` | the models: drives, file operations, viewer, editor, configuration |
 | `navigator/models/` | the database tables, one model document each |
 
@@ -43,7 +43,7 @@ app.run()
 ```
 
 `Navigator.__init__` touches no disk, which is why a test can build one directly. It makes the `Shell`, which makes
-the menu bar, the desktop and the first `Manager`. [`Navigator.on_start()`](../reference/navigator/__main__.md#navigatoron_start)
+the menu bar, the desktop and the first `Manager`. [`Navigator.on_start()`](../../reference/navigator/__main__.md#navigatoron_start)
 then restores a saved desktop, starts the timers, and starts the plugins last, without waiting for them.
 
 From the application, the main objects are one attribute away:
@@ -58,7 +58,7 @@ app.manager.active_panel   # and .passive_panel, .left, .right
 
 ## Panels
 
-A panel shows one directory. Its place is [`Panel.location`](../reference/navigator/widgets/manager/panel/panel.md#panellocation),
+A panel shows one directory. Its place is [`Panel.location`](../../reference/navigator/widgets/manager/panel/panel.md#panellocation),
 a `Location`, which works for any drive; `Panel.path` is the same as a local `Path` and raises on any other drive.
 
 ```python
@@ -182,7 +182,7 @@ binding.
 
 ## Settings
 
-Every setting is a field of a [`Section`](../reference/navigator/settings.md#section) on the shared `SETTINGS`. A
+Every setting is a field of a [`Section`](../../reference/navigator/settings.md#section) on the shared `SETTINGS`. A
 value is reactive: code that reads it in an effect or a binding follows a change.
 
 ```python
@@ -194,7 +194,7 @@ if SETTINGS.file_manager.beep_after_copy:
 
 In markup, bind to it: `visible: SETTINGS.editor.show_options`.
 
-**Adding one** means a [`Setting`](../reference/navigator/settings.md#setting) on the section, with the code that
+**Adding one** means a [`Setting`](../../reference/navigator/settings.md#setting) on the section, with the code that
 reads it. The default's type decides how the file's text is parsed; `doc` is the comment in the file and the
 tooltip on the setup page.
 
@@ -246,8 +246,8 @@ that saves often, use `navigator.settings.save_or_say(section, app)`, which repo
 
 ## Drives and `Location`
 
-Files may be on the disk, on a server, in an archive or in memory. A [`Location`](../reference/navigator/lib/drives/location.md#location)
-says where; the [drive](../reference/navigator/lib/drives/base.md#drive) that `drive_of()` finds for it reads and
+Files may be on the disk, on a server, in an archive or in memory. A [`Location`](../../reference/navigator/lib/drives/location.md#location)
+says where; the [drive](../../reference/navigator/lib/drives/base.md#drive) that `drive_of()` finds for it reads and
 writes there. Code meant to work on any drive takes a `Location` and never calls `open()` or `os.*` on it.
 
 <!-- test -->
@@ -299,9 +299,9 @@ def why_not_writable(panel) -> str:
 
 Two rules hold for anything that changes files:
 
-- **Off the loop.** The work runs on a thread through [`run_with_progress()`](../reference/navigator/lib/system/progress.md#run_with_progress),
+- **Off the loop.** The work runs on a thread through [`run_with_progress()`](../../reference/navigator/lib/system/progress.md#run_with_progress),
   which shows a progress box only if it takes long. The thread and the loop share a
-  [`Job`](../reference/navigator/lib/system/job.md#job): plain fields and a stop flag, never a widget or reactive state.
+  [`Job`](../../reference/navigator/lib/system/job.md#job): plain fields and a stop flag, never a widget or reactive state.
 - **Through the `file.*` hooks.** Ask `before` (a plugin may refuse) and tell `after`, or a guard plugin is bypassed.
   The hooks are declared in `navigator/lib/plugins/hooks.py`.
 

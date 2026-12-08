@@ -5,7 +5,7 @@ asks for, by key, menu or button, wherever the keyboard is.
 
 ## Events and their handlers
 
-An [`Event`](../reference/navkit/events.md#event) is a frozen dataclass. Its handler name is derived from the class
+An [`Event`](../../reference/navkit/events.md#event) is a frozen dataclass. Its handler name is derived from the class
 name: strip `Event`, snake-case the rest, prefix `on_`.
 
 | Event | Handler |
@@ -21,7 +21,7 @@ Every handler is `async def` and returns `True` when it has dealt with the event
 
 ## Emitting your own
 
-Declare the event, list it in the widget's `emits`, and [`emit()`](../reference/navkit/widget.md#widgetemit) it.
+Declare the event, list it in the widget's `emits`, and [`emit()`](../../reference/navkit/widget.md#widgetemit) it.
 The event goes to the widget itself, then each ancestor, then the application, stopping at the first handler that
 returns `True`.
 
@@ -84,7 +84,7 @@ Markup wires a child's event to a method by its id: `on_<id>_<event>` (see [The 
 
 ## Commands
 
-A [`Command`](../reference/navkit/commands.md#command) is an event with a `title` for menus and the key bar. It is
+A [`Command`](../../reference/navkit/commands.md#command) is an event with a `title` for menus and the key bar. It is
 emitted from the focused widget outwards, so **the nearest widget with the handler runs it**, whoever bound the key.
 
 ```python
@@ -160,10 +160,10 @@ assert not app.command_enabled(Save)
   A chord is keys separated by a blank: `"ctrl+k b"`. A spec that cannot match a key is refused when the class is
   created.
 - **A command nobody handles is disabled**, and a disabled command's key falls through as if unbound.
-- **The nearest handler decides.** Override [`refusal(command)`](../reference/navkit/widget.md#widgetrefusal) to
+- **The nearest handler decides.** Override [`refusal(command)`](../../reference/navkit/widget.md#widgetrefusal) to
   say why not (a greyed menu item or key bar item shows it as a tooltip);
-  [`enables()`](../reference/navkit/widget.md#widgetenables) is `not refusal(...)`.
-- [`checks(command)`](../reference/navkit/widget.md#widgetchecks) returns `True`/`False` for a toggle, which a menu
+  [`enables()`](../../reference/navkit/widget.md#widgetenables) is `not refusal(...)`.
+- [`checks(command)`](../../reference/navkit/widget.md#widgetchecks) returns `True`/`False` for a toggle, which a menu
   shows as a tick; `None` for anything else.
 - Read these from reactive state: menus and the key bar ask them every frame.
 
@@ -203,10 +203,10 @@ class MyApp(Application):
 
 ## Running a command from code
 
-[`run_command(binding, start=None)`](../reference/navkit/app/input.md#inputrun_command) asks for a command as if
+[`run_command(binding, start=None)`](../../reference/navkit/app/input.md#inputrun_command) asks for a command as if
 its key had been pressed; menu items and key bar buttons call it.
-[`command_enabled()`](../reference/navkit/app/input.md#inputcommand_enabled) and
-[`command_checked()`](../reference/navkit/app/input.md#inputcommand_checked) answer what a menu needs to show.
+[`command_enabled()`](../../reference/navkit/app/input.md#inputcommand_enabled) and
+[`command_checked()`](../../reference/navkit/app/input.md#inputcommand_checked) answer what a menu needs to show.
 
 ```python
 async def on_mouse_click(self, event):
@@ -218,10 +218,10 @@ async def on_mouse_click(self, event):
 
 ## The key bar
 
-Navigator's key bar is read off the bindings: [`app.bindings()`](../reference/navkit/app/input.md#inputbindings)
+Navigator's key bar is read off the bindings: [`app.bindings()`](../../reference/navkit/app/input.md#inputbindings)
 is every key that asks for a command from where the keyboard is now, nearest first.
-[`key_label()`](../reference/navkit/commands.md#key_label) spells a key for show, and
-[`key_for()`](../reference/navkit/commands.md#key_for) finds the key that runs a command.
+[`key_label()`](../../reference/navkit/commands.md#key_label) spells a key for show, and
+[`key_for()`](../../reference/navkit/commands.md#key_for) finds the key that runs a command.
 
 <!-- test -->
 ```python
@@ -256,5 +256,5 @@ assert key_label(key_for(app, View)) == "F3"
 
 So a key bar shows *F3 View* in full and *F4 Edit* greyed. Keys a widget takes without a table (a list's Space,
 a mode's arrows) are offered to the key bar by
-[`key_hints()`](../reference/navkit/widget.md#widgetkey_hints) as `(label, caption)` pairs. Every key hint belongs on
+[`key_hints()`](../../reference/navkit/widget.md#widgetkey_hints) as `(label, caption)` pairs. Every key hint belongs on
 the key bar, never in a window's frame.

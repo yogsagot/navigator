@@ -166,9 +166,11 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
 - Regenerate the library reference (`devdocs/reference/`, one Markdown page a module, from docstrings, `#:`
   comments and `.nml` declarations; committed) after changing any of them: `./venv/bin/python tools/apidoc.py`;
   `--check` exits 1 when a page is stale or a public name has no description (a test runs it), `--missing
-  [PREFIX]` lists those. The programming guides beside it, `devdocs/guides/`, are hand-written; their code blocks
-  are compiled, parsed and (marked `<!-- test -->`) run by `tests/test_devdocs.py`. Both are English only, never in
-  the wheel, and built into the site under `dev/` (`developer-docs` skill)
+  [PREFIX]` lists those. The programming guides beside it, `devdocs/guides/en/`, are hand-written; their code
+  blocks are compiled, parsed and (marked `<!-- test -->`) run by `tests/test_devdocs.py`. They are translated into
+  `devdocs/guides/CODE/` (prose only: `./venv/bin/python tools/guides.py status|sync|stamp|anchors`; after editing
+  an English guide run `sync`); the reference stays English. Neither is in the wheel; both are built into the site
+  under `dev/` (`developer-docs` skill)
 - Regenerate the screenshots: `./venv/bin/python tools/screenshot.py` paints each scene headless (pinned
   directory, clock and console). The README's writes `docs/screenshot.svg` plus the text copy between the README's
   `<!-- screenshot:begin/end -->` markers; Help's are cropped and written twice, `docs/en/shots/NAME.svg` and `.ans`

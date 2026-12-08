@@ -1,9 +1,10 @@
-# Dialogs and controls
+<!-- source: 6b5688c2e2ed -->
+# Dialogi un vadīklas
 
-A dialog is a [`Dialog`](../reference/navml/widgets/dialog/dialog/dialog.md#dialog): a framed, centred, modal box with
-a row of buttons and an answer. This page builds one, runs it and reads what it answers.
+Dialogs ir [`Dialog`](../../reference/navml/widgets/dialog/dialog/dialog.md#dialog): ierāmēts, centrēts modāls
+lodziņš ar pogu rindu un atbildi. Šajā lapā tiek uzbūvēts viens dialogs, tas tiek palaists un nolasīts, ko tas atbild.
 
-## A dialog in markup
+## Dialogs iezīmēšanā
 
 ```nml
 from navml.widgets.dialog.check_boxes import CheckBoxes
@@ -73,31 +74,31 @@ class FindDialog(Dialog):
         )
 ```
 
-- `modal_width`/`modal_height` size the box; the base centres it.
-- With no `buttons:` line the dialog shows OK and Cancel, at the bottom.
-- Tab runs through the controls in tree order, the dialog's own buttons last. Alt+letter reaches the control whose
-  caption marks that letter with `~`.
+- `modal_width`/`modal_height` nosaka lodziņa izmēru; bāzes klase to centrē.
+- Ja nav rindas `buttons:`, dialogs apakšā rāda pogas OK un Atcelt.
+- Tab iet cauri vadīklām koka secībā, dialoga paša pogas pēdējās. Alt+burts sasniedz vadīklu, kuras parakstā šis
+  burts ir atzīmēts ar `~`.
 
-## Controls
+## Vadīklas
 
-| Control | What it holds |
+| Vadīkla | Ko tā satur |
 |---|---|
-| [`StaticText`](../reference/navml/widgets/dialog/static_text/static_text.md#statictext) | `text`, wrapped with `wrap: True`; never focused |
-| [`Label`](../reference/navml/widgets/dialog/label/label.md#label) | a caption whose `~X~` letter focuses its `link` |
-| [`InputLine`](../reference/navml/widgets/dialog/input_line/input_line.md#inputline) | one line of text, `value`; `password: True` shows `*` |
-| [`Field`](../reference/navml/widgets/dialog/field/field.md#field) | a `Label`, an `InputLine` and an optional history button in a row; `value`, `label_text`, `label_width`, `history_id` |
-| [`CheckBoxes`](../reference/navml/widgets/dialog/check_boxes/check_boxes.md#checkboxes) | `items`; `value` is a bit set, bit *i* for item *i* |
-| [`RadioButtons`](../reference/navml/widgets/dialog/radio_buttons/radio_buttons.md#radiobuttons) | `items`; `value` is the index chosen |
-| [`Button`](../reference/navml/widgets/dialog/button/button.md#button) | `text`, `default`, `command`; emits `ClickEvent` |
-| [`ListViewer`](../reference/navml/widgets/dialog/list_viewer/list_viewer.md#listviewer) | `items` and a `cursor` |
+| [`StaticText`](../../reference/navml/widgets/dialog/static_text/static_text.md#statictext) | `text`, kas tiek aplauzts ar `wrap: True`; nekad nesaņem fokusu |
+| [`Label`](../../reference/navml/widgets/dialog/label/label.md#label) | paraksts, kura burts `~X~` nodod fokusu tā `link` |
+| [`InputLine`](../../reference/navml/widgets/dialog/input_line/input_line.md#inputline) | viena teksta rinda, `value`; `password: True` rāda `*` |
+| [`Field`](../../reference/navml/widgets/dialog/field/field.md#field) | `Label`, `InputLine` un neobligāta vēstures poga vienā rindā; `value`, `label_text`, `label_width`, `history_id` |
+| [`CheckBoxes`](../../reference/navml/widgets/dialog/check_boxes/check_boxes.md#checkboxes) | `items`; `value` ir bitu kopa, bits *i* elementam *i* |
+| [`RadioButtons`](../../reference/navml/widgets/dialog/radio_buttons/radio_buttons.md#radiobuttons) | `items`; `value` ir izvēlētā elementa indekss |
+| [`Button`](../../reference/navml/widgets/dialog/button/button.md#button) | `text`, `default`, `command`; emitē `ClickEvent` |
+| [`ListViewer`](../../reference/navml/widgets/dialog/list_viewer/list_viewer.md#listviewer) | `items` un `cursor` |
 
-One-row controls (`Label`, `InputLine`, `Field`, `StaticText`) are one row high by default; do not write `height: 1`
-under them.
+Vienas rindas vadīklas (`Label`, `InputLine`, `Field`, `StaticText`) pēc noklusējuma ir vienu rindu augstas;
+nerakstiet tām `height: 1`.
 
-### History
+### Vēsture
 
-`history_id` on a `Field` adds a `▐↓▌` button that drops the lines typed into fields of that id before. OK records
-the line; Cancel does not. Ids are plain strings shared across dialogs:
+`history_id` laukam `Field` pievieno pogu `▐↓▌`, kas izkrīt sarakstu ar rindām, kas agrāk ierakstītas šī id
+laukos. OK rindu ieraksta vēsturē, Atcelt ne. Id ir parastas virknes, kopīgas visiem dialogiem:
 
 ```nml
 from navml.widgets.dialog.dialog import Dialog
@@ -119,24 +120,24 @@ GotoDialog(Dialog):
         history_id: "goto"
 ```
 
-A fixed list instead of a history: set the field's `choices` from Python (`self.target.choices = ["/", "/tmp"]`).
+Fiksēts saraksts vēstures vietā: iestatiet lauka `choices` no Python (`self.target.choices = ["/", "/tmp"]`).
 
-## Buttons
+## Pogas
 
-`buttons:` picks the row the dialog shows:
+`buttons:` izvēlas, kādu pogu rindu dialogs rāda:
 
-| `buttons` | Row | Answers |
+| `buttons` | Rinda | Atbildes |
 |---|---|---|
 | `"ok"` | OK | `accept()` |
-| `"ok-cancel"` (default) | OK, Cancel | `accept()`, `None` |
-| `"ok-cancel-help"` | OK, Cancel, Help | as above |
-| `"yes-no"` | Yes, No | `True`, `False`; Esc `None` |
-| `"yes-no-cancel"` | Yes, No, Cancel | `True`, `False`, `None` |
-| `"none"` | nothing | whatever the dialog's own buttons say |
+| `"ok-cancel"` (noklusējums) | OK, Atcelt | `accept()`, `None` |
+| `"ok-cancel-help"` | OK, Atcelt, Palīdzība | kā iepriekš |
+| `"yes-no"` | Jā, Nē | `True`, `False`; Esc `None` |
+| `"yes-no-cancel"` | Jā, Nē, Atcelt | `True`, `False`, `None` |
+| `"none"` | nekas | to, ko saka dialoga paša pogas |
 
-Other buttons: say `buttons: "none"`, put your own in a
-[`ButtonRow`](../reference/navml/widgets/dialog/button_row/button_row.md#buttonrow) and list them in `buttons_row`, so
-they come last in the tab order.
+Citas pogas: rakstiet `buttons: "none"`, ielieciet savas pogas
+[`ButtonRow`](../../reference/navml/widgets/dialog/button_row/button_row.md#buttonrow) un uzskaitiet tās `buttons_row`,
+lai tās tabulēšanas secībā būtu pēdējās.
 
 ```nml
 from navml.widgets.dialog.button import Button
@@ -180,15 +181,15 @@ OverwriteQuery(Dialog):
             command: Help
 ```
 
-- `default: True` is the button Enter presses wherever the focus is.
-- `command:` makes the button ask for a command, as its key would, instead of emitting a click.
-- `prompt` is the message above the buttons; it shows only while it is not empty.
+- `default: True` ir poga, ko Enter nospiež neatkarīgi no tā, kur ir fokuss.
+- `command:` liek pogai pieprasīt komandu, kā to darītu tās taustiņš, nevis emitēt klikšķi.
+- `prompt` ir ziņojums virs pogām; tas redzams tikai tad, kad nav tukšs.
 
-## Running a dialog
+## Dialoga palaišana
 
-[`Dialog.execute()`](../reference/navml/widgets/dialog/dialog/dialog.md#dialogexecute) shows the dialog and returns
-its answer when it closes. **A handler starts it and returns; it never awaits it**, because the handler holds the loop
-that would paint the dialog. `execute()` raises if you try.
+[`Dialog.execute()`](../../reference/navml/widgets/dialog/dialog/dialog.md#dialogexecute) parāda dialogu un atgriež
+tā atbildi, kad tas aizveras. **Apstrādātājs to palaiž un atgriežas; tas to nekad negaida ar `await`**, jo
+apstrādātājs aizņem ciklu, kuram būtu jāzīmē dialogs. `execute()` izraisa izņēmumu, ja to mēģināt.
 
 ```python
 from navkit.commands import Command
@@ -214,7 +215,7 @@ class Browser(Widget):
         ...
 ```
 
-A message box needs no document of its own:
+Ziņojuma lodziņam nav vajadzīgs savs dokuments:
 
 ```python
 from navkit.i18n import tr
@@ -230,9 +231,9 @@ async def confirm_delete(app, name: str) -> bool:
     return answer is True
 ```
 
-## A dialog built in Python, run headless
+## Dialogs, uzbūvēts Python, palaists bez ekrāna
 
-The same works with no markup at all. Children of a dialog keep the geometry they are given:
+Tas pats darbojas arī bez jebkādas iezīmēšanas. Dialoga bērni patur tiem doto ģeometriju:
 
 <!-- test -->
 ```python
@@ -272,10 +273,10 @@ run_app(app, [
 assert answers == ["ADA"]
 ```
 
-## Validation
+## Validācija
 
-[`valid()`](../reference/navml/widgets/dialog/dialog/dialog.md#dialogvalid) is asked before OK closes the dialog.
-Return False to keep it up with what the user typed; say why yourself.
+[`valid()`](../../reference/navml/widgets/dialog/dialog/dialog.md#dialogvalid) tiek jautāts, pirms OK aizver dialogu.
+Atgrieziet False, lai dialogs paliktu atvērts ar lietotāja ierakstīto; iemeslu pasakiet paši.
 
 ```python
 from typing import Any
@@ -296,28 +297,29 @@ class PortDialog(Dialog):
         return int(self.port.value)
 ```
 
-Asking before a dismissal (Esc, the close icon, a click outside) is
-[`must_ask()`](../reference/navml/widgets/dialog/dialog/dialog.md#dialogmust_ask) and
-[`ask_to_close()`](../reference/navml/widgets/dialog/dialog/dialog.md#dialogask_to_close), the same pair a window has
-(see [Windows and menus](10-windows-and-menus.md#asking-before-closing)).
+Jautāšana pirms aizvēršanas bez atbildes (Esc, aizvēršanas ikona, klikšķis ārpusē) ir
+[`must_ask()`](../../reference/navml/widgets/dialog/dialog/dialog.md#dialogmust_ask) un
+[`ask_to_close()`](../../reference/navml/widgets/dialog/dialog/dialog.md#dialogask_to_close) — tas pats pāris, kas ir
+logam (sk. [Logi un izvēlnes](10-windows-and-menus.md#jautāšana-pirms-aizvēršanas)).
 
-From Python, [`close(result)`](../reference/navml/widgets/dialog/dialog/dialog.md#dialogclose) closes a dialog with
-that answer.
+No Python [`close(result)`](../../reference/navml/widgets/dialog/dialog/dialog.md#dialogclose) aizver dialogu ar šo
+atbildi.
 
-## Four rules
+## Četri noteikumi
 
-- **A handler starts a dialog; it does not wait for one.** `self.spawn(self.work())`, then `await dialog.execute()`
-  inside `work`.
-- **A dialog's geometry is bound.** Set `modal_width`/`modal_height`, never `width`/`height`: a literal size is
-  overwritten to full screen when the dialog is shown, and assigning over the base's binding raises.
-- **A derived dialog's controls come after its base's buttons in the tree.** `Dialog` moves its own buttons to the end
-  of the tab order; a dialog with its own buttons lists them in `buttons_row`.
-- **Effects go in `mounted()`, not `__init__`**, since a dialog is removed when it closes and that disposes them.
+- **Apstrādātājs dialogu palaiž; tas to negaida.** `self.spawn(self.work())`, un tad `await dialog.execute()`
+  iekš `work`.
+- **Dialoga ģeometrija ir piesaistīta.** Iestatiet `modal_width`/`modal_height`, nekad `width`/`height`: burtiski
+  dots izmērs, dialogu parādot, tiek pārrakstīts uz visu ekrānu, un piešķiršana pāri bāzes klases piesaistei
+  izraisa izņēmumu.
+- **Atvasināta dialoga vadīklas kokā ir aiz bāzes klases pogām.** `Dialog` pārvieto savas pogas uz tabulēšanas
+  secības beigām; dialogs ar savām pogām tās uzskaita `buttons_row`.
+- **Efekti pieder `mounted()`, nevis `__init__`**, jo dialogs, aizveroties, tiek noņemts, un tas tos likvidē.
 
-## Layouts
+## Izkārtojumi
 
-A layout places its children; they take no `x`/`y`/`anchors`. Each child asks for room with style hints: `basis`
-(cells), `grow` (share of what is left, 1 by default).
+Izkārtojums izvieto savus bērnus; tiem nav `x`/`y`/`anchors`. Katrs bērns pieprasa vietu ar stila norādēm: `basis`
+(šūnas), `grow` (daļa no atlikušā, pēc noklusējuma 1).
 
 ```nml
 from navml.widgets.dialog.list_viewer import ListViewer
@@ -336,4 +338,4 @@ TwoLists(HorizontalLayout):
         id: right
 ```
 
-`HorizontalLayout`, `VerticalLayout`, `GridLayout`, `DockLayout` and `StackLayout` live in `navml/widgets/layout/`.
+`HorizontalLayout`, `VerticalLayout`, `GridLayout`, `DockLayout` un `StackLayout` atrodas `navml/widgets/layout/`.

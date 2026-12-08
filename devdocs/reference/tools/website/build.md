@@ -16,9 +16,10 @@ Every link the site writes is relative, so one build serves at a domain's root
 `--base-url` only names the canonical address, for `<link rel=canonical>`,
 the language alternates and `sitemap.xml`.
 
-The developer documentation under `devdocs/` -- the programming guides and
-the library reference `tools/apidoc.py` generates -- is built beside it,
-English only, under `dev/` (the `developer-docs` skill).
+The developer documentation under `devdocs/` is built beside it under
+`dev/`: the programming guides in every language built (a page not yet
+translated in English, with a note), the library reference `tools/apidoc.py`
+generates in English only (the `developer-docs` skill).
 
 The colours are read from `navigator/styles/themes/default.nss` at every
 build (`assets/palette.css`), so the site follows the palette; the Markdown
@@ -117,6 +118,42 @@ font_system: str = 'System monospace'
 font_vga: str = 'VGA 8x16'
 ```
 
+#### `Language.guides`
+
+```python
+guides: str = 'Guides'
+```
+
+#### `Language.reference`
+
+```python
+reference: str = 'Reference'
+```
+
+#### `Language.developers`
+
+```python
+developers: str = 'Developers'
+```
+
+#### `Language.programming_guides`
+
+```python
+programming_guides: str = 'Programming guides'
+```
+
+#### `Language.library_reference`
+
+```python
+library_reference: str = 'Library reference'
+```
+
+#### `Language.outdated`
+
+```python
+outdated: str = 'The English page has changed since this page was translated; it may be out o...
+```
+
 #### `Language.tag`
 
 ```python
@@ -175,6 +212,12 @@ site: bool = False
 
 ```python
 dev: bool = False
+```
+
+#### `Page.outdated`
+
+```python
+outdated: bool = False
 ```
 
 #### `Page.title`
@@ -296,8 +339,18 @@ directory's `README.md` is its `index.html`, so a module named `index`
 def dev_pages() -> list[Page]
 ```
 
-Every page of `devdocs/`, in English: the index, the guides in their
-order, then the reference in the order of its modules' names.
+The pages of `devdocs/` that exist once, in English: the index, then
+the reference in the order of its modules' names.
+
+### `guide_pages()`
+
+```python
+def guide_pages(language: Language) -> list[Page]
+```
+
+The programming guides in *language*, in their order: its translation of
+each, or English's standing in (`fallback`), a translation whose English
+has changed since marked `outdated`.
 
 ### `parser()`
 
@@ -341,6 +394,15 @@ def rewrite(href: str, env: Env, *, image: bool=False) -> str
 ```
 
 A link or a picture of the page, as the site's file it names, relative to the page.
+
+### `guide_anchor()`
+
+```python
+def guide_anchor(name: PurePosixPath, anchor: str) -> str
+```
+
+*anchor*, an English heading's, as the translated guide *name* has it in
+the same place -- or as it is, where the page is English's standing in.
 
 ### `_asset_on_disk()`
 
@@ -410,11 +472,12 @@ Each directory of the reference: (the module or package, its page) under it, by 
 ### `dev_tree_html()`
 
 ```python
-def dev_tree_html(current: Page, pages: dict[str, Page], kids: dict[PurePosixPath, list[tuple[PurePosixPath, Page]]] | None=None) -> str
+def dev_tree_html(current: Page, pages: dict[str, Page], guides: list[Page], kids: dict[PurePosixPath, list[tuple[PurePosixPath, Page]]] | None=None) -> str
 ```
 
-The developer documentation's contents as a tree: the guides always
-listed, the reference opened down to the current page's package.
+The developer documentation's contents as a tree, in *current*'s
+language: its *guides* always listed, the reference (English) opened down
+to the current page's package.
 
 ### `page_sections()`
 

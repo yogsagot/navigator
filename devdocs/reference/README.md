@@ -2,7 +2,7 @@
 
 # Library reference
 
-Every module of Navigator's source, with its classes, functions and data, generated from the docstrings and the `.nml` markup by `tools/apidoc.py`. The [programming guides](../guides/README.md) explain how the pieces fit together.
+Every module of Navigator's source, with its classes, functions and data, generated from the docstrings and the `.nml` markup by `tools/apidoc.py`. The [programming guides](../guides/en/README.md) explain how the pieces fit together.
 
 ## [`navkit`](navkit/README.md)
 
@@ -116,6 +116,7 @@ Maintenance scripts: generators, checkers, the website.
 - [`tools.bikram_sambat`](tools/bikram_sambat.md) -- Write Nepal's Bikram Sambat calendar, `navml/nepali_data.py`.
 - [`tools.chinese_calendar`](tools/chinese_calendar.md) -- Write the Chinese calendar's months, `navml/chinese_data.py`.
 - [`tools.fitcheck`](tools/fitcheck.md) -- Every caption in every dialog and window, in a language: what does not fit.
+- [`tools.guides`](tools/guides.md) -- Keep the translated programming guides in step with English's (`devdocs/guides/CODE/`, the `developer-docs` skill).
 - [`tools.help_anchors`](tools/help_anchors.md) -- Point a translated help page's links at its own headings.
 - [`tools.highlight_ini`](tools/highlight_ini.md) -- Write `navigator/assets/highlight.ini`, the template of `highlight.ini`, from the Pygments installed: every language it lexes, with the file names it claims.
 - [`tools.hijri_criteria`](tools/hijri_criteria.md) -- Compute Hijri calendars that begin a month by a crescent-visibility criterion.

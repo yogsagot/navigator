@@ -9,6 +9,7 @@
 - [`bikram_sambat`](bikram_sambat.md) -- Write Nepal's Bikram Sambat calendar, `navml/nepali_data.py`.
 - [`chinese_calendar`](chinese_calendar.md) -- Write the Chinese calendar's months, `navml/chinese_data.py`.
 - [`fitcheck`](fitcheck.md) -- Every caption in every dialog and window, in a language: what does not fit.
+- [`guides`](guides.md) -- Keep the translated programming guides in step with English's (`devdocs/guides/CODE/`, the `developer-docs` skill).
 - [`help_anchors`](help_anchors.md) -- Point a translated help page's links at its own headings.
 - [`highlight_ini`](highlight_ini.md) -- Write `navigator/assets/highlight.ini`, the template of `highlight.ini`, from the Pygments installed: every language it lexes, with the file names it claims.
 - [`hijri_criteria`](hijri_criteria.md) -- Compute Hijri calendars that begin a month by a crescent-visibility criterion.

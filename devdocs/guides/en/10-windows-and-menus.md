@@ -1,9 +1,9 @@
 # Windows and menus
 
-Windows live on a [`Desktop`](../reference/navml/widgets/desktop/desktop.md#desktop), overlapping, each one a
-[`Window`](../reference/navml/widgets/window/window.md#window) the user can drag, resize, zoom and close. Menus are
-trees of invisible entry widgets that a [`MenuBar`](../reference/navml/widgets/menu/menu_bar/menu_bar.md#menubar) or a
-[`PopupMenu`](../reference/navml/widgets/menu/popup_menu/popup_menu.md#popupmenu) shows.
+Windows live on a [`Desktop`](../../reference/navml/widgets/desktop/desktop.md#desktop), overlapping, each one a
+[`Window`](../../reference/navml/widgets/window/window.md#window) the user can drag, resize, zoom and close. Menus are
+trees of invisible entry widgets that a [`MenuBar`](../../reference/navml/widgets/menu/menu_bar/menu_bar.md#menubar) or a
+[`PopupMenu`](../../reference/navml/widgets/menu/popup_menu/popup_menu.md#popupmenu) shows.
 
 ## A window in markup
 
@@ -57,26 +57,26 @@ notes.close()                  # off the desktop; the next one is activated
 
 | Call | Does |
 |---|---|
-| [`Desktop.open(window)`](../reference/navml/widgets/desktop/desktop.md#desktopopen) | add on top, number it, give it the keyboard |
-| [`Desktop.activate(window)`](../reference/navml/widgets/desktop/desktop.md#desktopactivate) | raise it and give it back the control that had the keyboard |
-| [`Window.move_to(x, y)`](../reference/navml/widgets/window/window.md#windowmove_to), [`resize_to(w, h)`](../reference/navml/widgets/window/window.md#windowresize_to), [`locate(x, y, w, h)`](../reference/navml/widgets/window/window.md#windowlocate) | place it, kept on the desktop and above its minimum size |
-| [`Window.toggle_zoom()`](../reference/navml/widgets/window/window.md#windowtoggle_zoom) | fill the desktop, or go back |
-| [`Window.begin_move()`](../reference/navml/widgets/window/window.md#windowbegin_move) | Ctrl+F5: arrows move, Shift+arrows size, Enter keeps, Esc undoes |
-| [`Desktop.tile()`](../reference/navml/widgets/desktop/desktop.md#desktoptile), [`cascade()`](../reference/navml/widgets/desktop/desktop.md#desktopcascade), [`close_all()`](../reference/navml/widgets/desktop/desktop.md#desktopclose_all) | Window > Tile, Cascade, Close all |
-| [`Window.request_close()`](../reference/navml/widgets/window/window.md#windowrequest_close) | close as the user asked: asks first if the window must |
-| [`Window.close()`](../reference/navml/widgets/window/window.md#windowclose) | close now, no questions |
+| [`Desktop.open(window)`](../../reference/navml/widgets/desktop/desktop.md#desktopopen) | add on top, number it, give it the keyboard |
+| [`Desktop.activate(window)`](../../reference/navml/widgets/desktop/desktop.md#desktopactivate) | raise it and give it back the control that had the keyboard |
+| [`Window.move_to(x, y)`](../../reference/navml/widgets/window/window.md#windowmove_to), [`resize_to(w, h)`](../../reference/navml/widgets/window/window.md#windowresize_to), [`locate(x, y, w, h)`](../../reference/navml/widgets/window/window.md#windowlocate) | place it, kept on the desktop and above its minimum size |
+| [`Window.toggle_zoom()`](../../reference/navml/widgets/window/window.md#windowtoggle_zoom) | fill the desktop, or go back |
+| [`Window.begin_move()`](../../reference/navml/widgets/window/window.md#windowbegin_move) | Ctrl+F5: arrows move, Shift+arrows size, Enter keeps, Esc undoes |
+| [`Desktop.tile()`](../../reference/navml/widgets/desktop/desktop.md#desktoptile), [`cascade()`](../../reference/navml/widgets/desktop/desktop.md#desktopcascade), [`close_all()`](../../reference/navml/widgets/desktop/desktop.md#desktopclose_all) | Window > Tile, Cascade, Close all |
+| [`Window.request_close()`](../../reference/navml/widgets/window/window.md#windowrequest_close) | close as the user asked: asks first if the window must |
+| [`Window.close()`](../../reference/navml/widgets/window/window.md#windowclose) | close now, no questions |
 
 `Desktop.open_windows` is a reactive tuple of the windows, replaced when one opens or closes; bind to it to show
 them all. Window > List (Alt+0) is the `WindowManager` command, which the desktop runs; it lists each window by
-[`list_name()`](../reference/navml/widgets/window/window.md#windowlist_name), which a window may override.
+[`list_name()`](../../reference/navml/widgets/window/window.md#windowlist_name), which a window may override.
 
 The desktop's own keys: Ctrl+F5 size/move, Alt+Z zoom, F9/Shift+F9 next/previous, Ctrl+F4 close, Alt+0 the list.
 
 ## Asking before closing
 
-A window with something to lose says so in [`must_ask()`](../reference/navml/widgets/window/window.md#windowmust_ask),
+A window with something to lose says so in [`must_ask()`](../../reference/navml/widgets/window/window.md#windowmust_ask),
 which is synchronous, and asks in
-[`ask_to_close()`](../reference/navml/widgets/window/window.md#windowask_to_close), which may show a dialog. The close
+[`ask_to_close()`](../../reference/navml/widgets/window/window.md#windowask_to_close), which may show a dialog. The close
 icon, Ctrl+F4, Close all and quitting all go through them.
 
 <!-- test -->
@@ -186,12 +186,12 @@ GameWindow(Window):
         MenuItem: text='~C~lose', command=CloseWindow
 ```
 
-The bar shows such menus when its [`context`](../reference/navml/widgets/menu/menu_bar/menu_bar.md#menubarcontext)
+The bar shows such menus when its [`context`](../../reference/navml/widgets/menu/menu_bar/menu_bar.md#menubarcontext)
 is the window; Navigator binds it to the desktop's active window.
 
 ## Menus from Python
 
-`MenuBar` and `SubMenu` share [`MenuContainer`](../reference/navml/widgets/menu/sub_menu/sub_menu.md#menucontainer)'s
+`MenuBar` and `SubMenu` share [`MenuContainer`](../../reference/navml/widgets/menu/sub_menu/sub_menu.md#menucontainer)'s
 methods. An anchor (`before=`, `after=`, `remove_entry`) is an entry, its English caption without tildes, or a command.
 
 <!-- test -->
@@ -223,7 +223,7 @@ file.remove_entry(Greet)
 
 ## Popup menus
 
-A [`PopupMenu`](../reference/navml/widgets/menu/popup_menu/popup_menu.md#popupmenu) shows one `SubMenu` anywhere and
+A [`PopupMenu`](../../reference/navml/widgets/menu/popup_menu/popup_menu.md#popupmenu) shows one `SubMenu` anywhere and
 answers the `MenuItem` chosen, or `None`. Like a dialog, it is started with `spawn` and awaited there.
 
 <!-- test -->
@@ -258,8 +258,8 @@ assert chosen == ["By ~s~ize"]
 ## Context menus
 
 A right click, the Menu key or Shift+F10 opens a widget's context menu. A window gets one from `local_menu`. Any other
-widget mixes in [`ContextMenuHost`](../reference/navml/widgets/menu/context_menu/context_menu.md#contextmenuhost) and
-holds a [`ContextMenu`](../reference/navml/widgets/menu/context_menu/context_menu.md#contextmenu) child, which never
+widget mixes in [`ContextMenuHost`](../../reference/navml/widgets/menu/context_menu/context_menu.md#contextmenuhost) and
+holds a [`ContextMenu`](../../reference/navml/widgets/menu/context_menu/context_menu.md#contextmenu) child, which never
 joins the bar:
 
 ```python
@@ -280,7 +280,7 @@ class FileList(ContextMenuHost, ListViewer):
 ```
 
 The chosen command runs from the host, not from whatever had the keyboard. Override
-[`context_menu()`](../reference/navml/widgets/menu/context_menu/context_menu.md#contextmenuhostcontext_menu) to build a
+[`context_menu()`](../../reference/navml/widgets/menu/context_menu/context_menu.md#contextmenuhostcontext_menu) to build a
 menu that depends on what is under the pointer.
 
 ## The command palette

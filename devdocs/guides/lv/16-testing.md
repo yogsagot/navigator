@@ -1,10 +1,12 @@
-# Testing
+<!-- source: f02053352a6d -->
+# Testēšana
 
-Navigator's tests run the real application headless: a fake terminal records what would be painted, and events are
-posted to the loop instead of typed. Everything here is in [`navigator.testing`](../reference/navigator/testing.md),
-which `tests/conftest.py` re-exports and plugins import directly.
+Navigator testi darbina īsto lietotni bez ekrāna: viltots terminālis pieraksta, kas tiktu uzzīmēts, un notikumi tiek
+nosūtīti ciklam, nevis ierakstīti ar tastatūru. Viss šeit aprakstītais atrodas
+[`navigator.testing`](../../reference/navigator/testing.md), ko `tests/conftest.py` eksportē tālāk un spraudņi importē
+tieši.
 
-## Running the tests
+## Testu palaišana
 
 ```sh
 ./venv/bin/python -m pytest                                   # everything (minutes)
@@ -13,13 +15,13 @@ which `tests/conftest.py` re-exports and plugins import directly.
 ./venv/bin/python -m pytest -k "rescan and cursor"            # by name
 ```
 
-`pytest | tail` exits 0 whatever the result: read the summary line.
+`pytest | tail` beidzas ar 0 neatkarīgi no rezultāta: izlasiet kopsavilkuma rindu.
 
-## A headless Navigator
+## Navigator bez ekrāna
 
-Build `Navigator` with a [`FakeTerminal`](../reference/navigator/testing.md#faketerminal) and hand it to
-[`run_app()`](../reference/navigator/testing.md#run_app) with a list of actions. `run_app` starts the loop, applies the
-actions in order, then exits the application and returns.
+Izveidojiet `Navigator` ar [`FakeTerminal`](../../reference/navigator/testing.md#faketerminal) un nododiet to
+[`run_app()`](../../reference/navigator/testing.md#run_app) kopā ar darbību sarakstu. `run_app` palaiž ciklu, izpilda
+darbības pēc kārtas, tad aizver lietotni un atgriežas.
 
 <!-- test -->
 ```python
@@ -48,9 +50,9 @@ assert seen == {"cursor": "c.txt", "marked": frozenset({"c.txt"})}
 assert not app.is_running and app.terminal.frames
 ```
 
-Inside Navigator's own suite the autouse fixtures in `tests/conftest.py` already do what `Sandbox` does (an empty
-`:memory:` database, default settings, XDG directories under `tmp_path`, no hook subscribers), so a test there only
-builds the app:
+Navigator paša testu komplektā automātiskās (autouse) fiksācijas failā `tests/conftest.py` jau dara to, ko dara
+`Sandbox` (tukša `:memory:` datubāze, noklusējuma iestatījumi, XDG direktorijas zem `tmp_path`, neviena āķu
+abonenta), tāpēc tur tests tikai izveido lietotni:
 
 ```python
 from conftest import LISTED, FakeTerminal, run_app
@@ -67,26 +69,27 @@ def test_ctrl_h_hides_dot_files(tmp_path):
     assert ".hidden" not in seen
 ```
 
-## Actions
+## Darbības
 
-Each action is one of:
+Katra darbība ir viens no šiem:
 
-| Action | What `run_app` does |
+| Darbība | Ko dara `run_app` |
 |---|---|
-| an `Event` (`KeyEvent("f5")`, `KeyEvent("a", "a")`, `PasteEvent("text")`, `MouseClickEvent(3, 4, "left")`) | posts it, then waits until it is handled and painted |
-| a callable taking the app | calls it on the loop, then waits the same way |
-| an [`Until`](../reference/navigator/testing.md#until)`(predicate, timeout=2.0)` | waits until `predicate(app)` holds; fails the test after the timeout |
+| `Event` (`KeyEvent("f5")`, `KeyEvent("a", "a")`, `PasteEvent("text")`, `MouseClickEvent(3, 4, "left")`) | nosūta to, tad gaida, līdz tas ir apstrādāts un uzzīmēts |
+| izsaucams objekts, kas pieņem lietotni | izsauc to ciklā, tad gaida tāpat |
+| [`Until`](../../reference/navigator/testing.md#until)`(predicate, timeout=2.0)` | gaida, līdz `predicate(app)` ir patiess; pēc noildzes tests neizdodas |
 
-Keys are named as in key tables: `KeyEvent("f8")`, `KeyEvent("h", ctrl=True)`, `KeyEvent("x", alt=True)`. A typed
-character needs its text: `KeyEvent("n", "n")`.
+Taustiņus nosauc tāpat kā taustiņu tabulās: `KeyEvent("f8")`, `KeyEvent("h", ctrl=True)`, `KeyEvent("x", alt=True)`.
+Ievadītai rakstzīmei vajag tās tekstu: `KeyEvent("n", "n")`.
 
-Events posted from one callable land in one batch, which is how "one frame per batch" is tested. An exception in an
-action fails the test with that exception. `run_app` returns what `app.exit(result)` was given.
+Notikumi, kas nosūtīti no viena izsaucama objekta, nonāk vienā paketē, un tā tiek testēts princips „viens kadrs uz
+paketi”. Izņēmums darbībā izraisa testa neveiksmi ar šo izņēmumu. `run_app` atgriež to, kas tika nodots
+`app.exit(result)`.
 
-## Waiting for work on a thread
+## Gaidīšana uz darbu pavedienā
 
-`run_app` waits for posted events, not for work an event only started: a file read, a copy, a dialog a handler
-spawned. Wait on the result with `Until`, never with a guessed number of empty steps.
+`run_app` gaida nosūtītos notikumus, nevis darbu, ko notikums tikai uzsāka: faila nolasīšanu, kopēšanu, dialogu, ko
+palaida apstrādātājs. Gaidiet rezultātu ar `Until`, nekad ar uzminētu tukšu soļu skaitu.
 
 ```python
 from navigator.testing import IDLE, LISTED, Until
@@ -104,17 +107,17 @@ run_app(app, [
 ])
 ```
 
-- [`IDLE`](../reference/navigator/testing.md#idle): every task `spawn` started has ended. Not for a dialog left open,
-  which never ends by itself.
-- [`LISTED`](../reference/navigator/testing.md#listed): every panel's listing has landed. Use it after moving a panel,
-  re-sorting it or filling it with a search.
-- `app.modal` is the dialog on top, or None.
+- [`IDLE`](../../reference/navigator/testing.md#idle): katrs uzdevums, ko uzsāka `spawn`, ir beidzies. Nav
+  piemērots atvērtam dialogam, kas pats nekad nebeidzas.
+- [`LISTED`](../../reference/navigator/testing.md#listed): katra paneļa saraksts ir pienācis. Izmantojiet to pēc
+  paneļa pārvietošanas, pārkārtošanas vai aizpildīšanas ar meklēšanas rezultātiem.
+- `app.modal` ir augšējais dialogs vai None.
 
-## Driving the loop yourself
+## Cikla vadīšana pašam
 
-For a longer conversation with the app, run `run_async()` in your own coroutine and wait with
-[`started()`](../reference/navigator/testing.md#started), [`wait_until()`](../reference/navigator/testing.md#wait_until)
-and [`handled()`](../reference/navigator/testing.md#handled):
+Garākai sarunai ar lietotni palaidiet `run_async()` savā korutīnā un gaidiet ar
+[`started()`](../../reference/navigator/testing.md#started), [`wait_until()`](../../reference/navigator/testing.md#wait_until)
+un [`handled()`](../../reference/navigator/testing.md#handled):
 
 <!-- test -->
 ```python
@@ -150,14 +153,14 @@ with Sandbox(Path("home").resolve()):
 assert (files / "reports").is_dir()
 ```
 
-`handled(app)` waits until every posted event is handled and painted: what to wait for when a key is meant to change
-nothing you can see.
+`handled(app)` gaida, līdz katrs nosūtītais notikums ir apstrādāts un uzzīmēts: to gaidiet, ja taustiņam nav jāmaina
+nekas redzams.
 
-## Testing a widget or a model directly
+## Logrīka vai modeļa testēšana tieši
 
-Without a running loop, nothing drains the queue of reactive effects. A test that changes a widget's model directly
-calls [`settle()`](../reference/navigator/testing.md#settle) between acting and asserting, as the loop would between
-batches:
+Bez darbojoša cikla neviens neiztukšo reaktīvo efektu rindu. Tests, kas tieši maina logrīka modeli, izsauc
+[`settle()`](../../reference/navigator/testing.md#settle) starp darbību un pārbaudi, kā to darītu cikls starp
+paketēm:
 
 <!-- test -->
 ```python
@@ -179,8 +182,8 @@ settle()
 assert seen == [0, 1]
 ```
 
-A widget's effects start in `mounted()`, so it has to be in a live tree first: make it the root of an `Application`
-on a fake terminal.
+Logrīka efekti sākas `mounted()`, tāpēc tam vispirms jābūt dzīvā kokā: padariet to par `Application` sakni uz viltota
+termināļa.
 
 <!-- test -->
 ```python
@@ -207,14 +210,14 @@ with Sandbox(Path("home").resolve()):
     assert panel.selected.name == "a.txt"
 ```
 
-Tests going through `run_app` never need `settle()`. To call one async handler directly, `awaited(coro)` runs it to
-completion.
+Testiem, kas iet caur `run_app`, `settle()` nekad nav vajadzīgs. Lai tieši izsauktu vienu asinhronu apstrādātāju,
+`awaited(coro)` to izpilda līdz galam.
 
-## Frames or renders
+## Kadri vai renderēšanas
 
-`FakeTerminal.frames` gets one entry per flush that wrote something; `FakeTerminal.painted` is all of them joined. A
-widget's own render count is the number of paint passes. A pass that changes no cell writes nothing, so the two
-differ: assert on the one you mean.
+`FakeTerminal.frames` saņem vienu ierakstu par katru izvadi (flush), kas kaut ko uzrakstīja; `FakeTerminal.painted`
+ir tie visi kopā. Logrīka paša renderēšanas skaits ir zīmēšanas gājienu skaits. Gājiens, kas nemaina nevienu šūnu,
+neko neuzraksta, tāpēc abi skaitļi atšķiras: pārbaudiet to, kuru domājat.
 
 <!-- test -->
 ```python
@@ -250,12 +253,12 @@ assert len(terminal.frames) == 1          # only the first changed anything
 assert "#" in terminal.painted
 ```
 
-`FakeTerminal` also records what an application asks of a terminal: `bells`, `clipboard`, `notifications`, `title`.
+`FakeTerminal` pieraksta arī to, ko lietotne prasa terminālim: `bells`, `clipboard`, `notifications`, `title`.
 
-## The database in tests
+## Datubāze testos
 
-Every test gets an empty `:memory:` database (the `_fresh_database` fixture; `Sandbox` does the same). Models are used
-as in the application, through their class:
+Katrs tests saņem tukšu `:memory:` datubāzi (fiksācija `_fresh_database`; `Sandbox` dara to pašu). Modeļus izmanto
+tāpat kā lietotnē, caur to klasi:
 
 ```python
 from navigator.lib.config.bookmarks import seed_bookmarks
@@ -268,33 +271,33 @@ def test_seeding_happens_once():
     assert Marker.where(name="bookmarks seeded").count() == 1
 ```
 
-Nothing a test writes reaches `~/.local/state/navigator/navigator.db`; only `main()` opens a file.
+Nekas, ko tests ieraksta, nenonāk `~/.local/state/navigator/navigator.db`; failu atver tikai `main()`.
 
-## Flushing out races
+## Sacensību stāvokļu atklāšana
 
-Two environment variables make thread timing hostile, so a test that counts on luck fails every time instead of once
-in a hundred runs:
+Divi vides mainīgie padara pavedienu laiku naidīgu, tāpēc tests, kas paļaujas uz veiksmi, neizdodas katru reizi,
+nevis reizi simts palaišanās:
 
 ```sh
 NAVIGATOR_SLOW_THREADS=0.05 ./venv/bin/python -m pytest tests/test_editor.py
 NAVIGATOR_SLOW_THREADS=0.05 NAVIGATOR_SLOW_SCANS=1 ./venv/bin/python -m pytest tests/test_nav.py
 ```
 
-- `NAVIGATOR_SLOW_THREADS=SECONDS` delays everything sent to a thread pool (`asyncio.to_thread`, `Background`) and
-  every thread of navkit's, navml's or Navigator's. Run it after writing a test that opens, reads, saves or lists
-  anything.
-- `NAVIGATOR_SLOW_SCANS=1` adds the panels' directory scans. A test that fails only with it needs a `LISTED`.
+- `NAVIGATOR_SLOW_THREADS=SECONDS` aizkavē visu, kas nosūtīts pavedienu pūlam (`asyncio.to_thread`, `Background`), un
+  katru navkit, navml vai Navigator pavedienu. Palaidiet to pēc tam, kad esat uzrakstījis testu, kas kaut ko atver,
+  nolasa, saglabā vai uzskaita.
+- `NAVIGATOR_SLOW_SCANS=1` pievieno paneļu direktoriju skenēšanu. Testam, kas neizdodas tikai ar to, vajag `LISTED`.
 
-## On a real terminal
+## Īstā terminālī
 
-What a fake terminal cannot show (raw mode, the escape codes actually sent, `SIGWINCH`) is tested by running
-`python -m navigator` on a pty. `tests/test_pty_end_to_end.py` does it and is skipped unless asked for:
+To, ko viltots terminālis nevar parādīt (raw režīmu, faktiski nosūtītās vadības secības, `SIGWINCH`), testē, palaižot
+`python -m navigator` uz pty. `tests/test_pty_end_to_end.py` to dara, un to izlaiž, ja vien to nepieprasa:
 
 ```sh
 NAVIGATOR_PTY_TESTS=1 ./venv/bin/python -m pytest tests/test_pty_end_to_end.py
 ```
 
-The pattern: fork on a pty, set its size, write key bytes, read what comes back and feed it to `pyte`.
+Paraugs: sazarot procesu uz pty, iestatīt tā izmēru, rakstīt taustiņu baitus, nolasīt atbildi un padot to `pyte`.
 
 ```python
 import fcntl
@@ -313,5 +316,5 @@ os.write(fd, b"\x1bx")                             # Alt+X
 output = os.read(fd, 65536)                        # what it painted
 ```
 
-Give the child its own `--database` and `--config`, and an environment whose `HOME` and `XDG_*` point into a temporary
-directory, so it touches nothing of yours.
+Piešķiriet bērnprocesam savu `--database` un `--config`, kā arī vidi, kuras `HOME` un `XDG_*` norāda uz pagaidu
+direktoriju, lai tas neskartu neko no jūsu failiem.

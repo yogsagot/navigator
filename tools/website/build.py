@@ -11,9 +11,10 @@ Every link the site writes is relative, so one build serves at a domain's root
 ``--base-url`` only names the canonical address, for ``<link rel=canonical>``,
 the language alternates and ``sitemap.xml``.
 
-The developer documentation under ``devdocs/`` -- the programming guides and
-the library reference ``tools/apidoc.py`` generates -- is built beside it,
-English only, under ``dev/`` (the ``developer-docs`` skill).
+The developer documentation under ``devdocs/`` is built beside it under
+``dev/``: the programming guides in every language built (a page not yet
+translated in English, with a note), the library reference ``tools/apidoc.py``
+generates in English only (the ``developer-docs`` skill).
 
 The colours are read from ``navigator/styles/themes/default.nss`` at every
 build (``assets/palette.css``), so the site follows the palette; the Markdown
@@ -57,6 +58,10 @@ from navigator.lib.viewer import markdown as help_markdown  # noqa: E402
 from navigator.lib.highlight.lexers import NmlLexer, NssLexer  # noqa: E402
 from navigator.lib.viewer.layout import slug  # noqa: E402
 
+sys.path.insert(0, str(ROOT / "tools"))
+import guides as dev_guides  # noqa: E402
+from navigator.lib.help.pages import aliases as help_pages_aliases  # noqa: E402
+
 HERE = Path(__file__).resolve().parent
 DOCS = ROOT / "docs"
 DEVDOCS = ROOT / "devdocs"
@@ -99,6 +104,13 @@ class Language:
     font: str = "Font"
     font_system: str = "System monospace"
     font_vga: str = "VGA 8x16"
+    # The developer documentation: its guides are translated, its reference is English only.
+    guides: str = "Guides"
+    reference: str = "Reference"
+    developers: str = "Developers"
+    programming_guides: str = "Programming guides"
+    library_reference: str = "Library reference"
+    outdated: str = "The English page has changed since this page was translated; it may be out of date."
 
     @property
     def tag(self) -> str:
@@ -113,7 +125,10 @@ LANGUAGES = [
              "Font", "System monospace", "VGA 8x16"),
     Language("lv", "Latviešu", False, "Saturs", "Instalēšana", "Valoda", "Palīdzība", "Iepriekšējā", "Nākamā",
              "Šī lapa vēl nav iztulkota; tā ir parādīta angliski.",
-             "Fonts", "Sistēmas vienplatuma", "VGA 8x16"),
+             "Fonts", "Sistēmas vienplatuma", "VGA 8x16",
+             guides="Ceļveži", reference="Rokasgrāmata", developers="Izstrādātājiem",
+             programming_guides="Programmēšanas ceļveži", library_reference="Bibliotēkas rokasgrāmata",
+             outdated="Angļu lapa ir mainījusies kopš šīs lapas tulkošanas; tā var būt novecojusi."),
     Language("ru", "Русский", False, "Содержание", "Установка", "Язык", "Справка", "Назад", "Далее",
              "Эта страница ещё не переведена; она показана на английском.",
              "Шрифт", "Системный моноширинный", "VGA 8x16"),
@@ -372,6 +387,7 @@ class Page:
     fallback: bool = False  # English text standing in for a missing translation
     site: bool = False  # one of the site's own pages (pages/), not Help's
     dev: bool = False  # the developer documentation (devdocs/), not Help's
+    outdated: bool = False  # a translated guide whose English page has changed since
     title: str = ""
     body: str = ""
     anchors: list[str] = field(default_factory=list)
@@ -416,18 +432,34 @@ def dev_out(name: PurePosixPath) -> PurePosixPath:
 
 
 def dev_pages() -> list[Page]:
-    """Every page of ``devdocs/``, in English: the index, the guides in their
-    order, then the reference in the order of its modules' names."""
+    """The pages of ``devdocs/`` that exist once, in English: the index, then
+    the reference in the order of its modules' names."""
     def key(source: Path) -> tuple[int, str]:
         name = source.relative_to(DEVDOCS)
-        section = {"guides": 1, "reference": 2}.get(name.parts[0], 0) if len(name.parts) > 1 else 0
         # A package's README.md comes before the modules in it, as the module's name does.
         path = name.parent.as_posix() if name.name == "README.md" else name.with_suffix("").as_posix()
-        return section, path
+        return (0 if len(name.parts) == 1 else 1), path
     pages = []
-    for source in sorted(DEVDOCS.rglob("*.md"), key=key):
+    sources = [DEVDOCS / "README.md", *(DEVDOCS / "reference").rglob("*.md")]
+    for source in sorted(sources, key=key):
         name = PurePosixPath(source.relative_to(DEVDOCS).as_posix())
         pages.append(Page(ENGLISH, name, source, dev_out(name), dev=True))
+    return pages
+
+
+def guide_pages(language: Language) -> list[Page]:
+    """The programming guides in *language*, in their order: its translation of
+    each, or English's standing in (``fallback``), a translation whose English
+    has changed since marked ``outdated``."""
+    english = dev_guides.ENGLISH
+    pages = []
+    for source in sorted(english.glob("*.md"), key=lambda p: (p.name != "README.md", p.name)):
+        name = PurePosixPath("guides", language.code, source.name)
+        own = dev_guides.GUIDES / language.code / source.name
+        translated = language.code != "en" and own.is_file()
+        pages.append(Page(language, name, own if translated else source, dev_out(name), dev=True,
+                          fallback=language.code != "en" and not translated,
+                          outdated=translated and dev_guides.recorded(own) != dev_guides.source_hash(source)))
     return pages
 
 
@@ -534,10 +566,14 @@ def rewrite(href: str, env: Env, *, image: bool = False) -> str:
                             else ROOT / target, target))
         return quote(relative(str(target) + ("/" if path.endswith("/") else ""), page.out)) + hash_ + anchor
     if page.dev:  # devdocs/: its own pages, or a file of the repository on GitHub
-        source = (page.source.parent / path).resolve()
+        # Resolved from where the page stands, not where its text came from: an
+        # English guide standing in for a translation links to that language's pages.
+        source = ((DEVDOCS / page.name).parent / path).resolve()
         if source.is_relative_to(DEVDOCS) and source.suffix == ".md":
-            target = dev_out(PurePosixPath(source.relative_to(DEVDOCS).as_posix()))
-            return quote(relative(target, page.out)) + hash_ + anchor
+            name = PurePosixPath(source.relative_to(DEVDOCS).as_posix())
+            if anchor and name.parts[0] == "guides" and name.parts[1] != "en":
+                anchor = guide_anchor(name, anchor)
+            return quote(relative(dev_out(name), page.out)) + hash_ + anchor
         return f"{GITHUB}/blob/master/{source.relative_to(ROOT).as_posix()}" + hash_ + anchor
     if page.site:
         raise ValueError(f"{page.source}: link {href!r} should start with / (the site's root)")
@@ -550,6 +586,19 @@ def rewrite(href: str, env: Env, *, image: bool = False) -> str:
     target = PurePosixPath(source.relative_to(DOCS).as_posix())
     env.assets.add((source, target))
     return quote(relative(target, page.out)) + hash_ + anchor
+
+
+def guide_anchor(name: PurePosixPath, anchor: str) -> str:
+    """*anchor*, an English heading's, as the translated guide *name* has it in
+    the same place -- or as it is, where the page is English's standing in."""
+    own = dev_guides.GUIDES / name.parent.name / name.name
+    english = dev_guides.ENGLISH / name.name
+    if not own.is_file() or not english.is_file():
+        return anchor
+    translated = dev_guides.headings(own)
+    if anchor in translated:
+        return anchor
+    return help_pages_aliases(dev_guides.headings(english), translated).get(anchor, anchor)
 
 
 def _asset_on_disk(href: str, env: Env) -> Path | None:
@@ -759,11 +808,13 @@ def dev_children(pages: dict[str, Page]) -> dict[PurePosixPath, list[tuple[PureP
     return kids
 
 
-def dev_tree_html(current: Page, pages: dict[str, Page],
+def dev_tree_html(current: Page, pages: dict[str, Page], guides: list[Page],
                   kids: dict[PurePosixPath, list[tuple[PurePosixPath, Page]]] | None = None) -> str:
-    """The developer documentation's contents as a tree: the guides always
-    listed, the reference opened down to the current page's package."""
+    """The developer documentation's contents as a tree, in *current*'s
+    language: its *guides* always listed, the reference (English) opened down
+    to the current page's package."""
     kids = dev_children(pages) if kids is None else kids
+    language = current.language
     rows: list[str] = []
     here = current.out
 
@@ -771,6 +822,8 @@ def dev_tree_html(current: Page, pages: dict[str, Page],
         selected = page is current
         classes = kind + (" selected" if selected else "")
         attribute = ' aria-current="page"' if selected else ""
+        if language.rtl:
+            prefix = prefix.translate(_MIRRORED)
         rows.append(f'<li class="{classes}"><span class="lines" aria-hidden="true">{html.escape(prefix)}</span>'
                     f'<a class="label" href="{html.escape(relative(page.out, here))}"{attribute}>'
                     f'{html.escape(caption)}</a></li>')
@@ -779,16 +832,18 @@ def dev_tree_html(current: Page, pages: dict[str, Page],
         found = page_sections(page) if page is current else []
         for k, (anchor, text) in enumerate(found):
             last = k == len(found) - 1
+            lines = prefix + ("└─" if last else "├─")
+            if language.rtl:
+                lines = lines.translate(_MIRRORED)
             rows.append(f'<li class="section"><span class="lines" aria-hidden="true">'
-                        f'{html.escape(prefix + ("└─" if last else "├─"))}</span>'
+                        f'{html.escape(lines)}</span>'
                         f'<a class="label" href="#{html.escape(quote(anchor))}">{html.escape(text)}</a></li>')
 
-    row("", "Developers", pages["README.md"], "root")
-    guides = sorted((p for name, p in pages.items() if name.startswith("guides/") and p.name.name != "README.md"),
-                    key=lambda p: p.name.name)
-    row("├─", "Programming guides", pages["guides/README.md"], "page")
-    for k, page in enumerate(guides):
-        last = k == len(guides) - 1
+    row("", language.developers, pages["README.md"], "root")
+    index, chapters = guides[0], guides[1:]
+    row("├─", language.programming_guides, index, "page")
+    for k, page in enumerate(chapters):
+        last = k == len(chapters) - 1
         row("│ " + ("└─" if last else "├─"), page.title, page, "page")
         sections("│ " + ("  " if last else "│ "), page)
 
@@ -801,7 +856,7 @@ def dev_tree_html(current: Page, pages: dict[str, Page],
             if package and current.name.is_relative_to(path):
                 walk(path, prefix + ("  " if last else "│ "))
 
-    row("└─", "Library reference", pages["reference/README.md"], "page")
+    row("└─", language.library_reference, pages["reference/README.md"], "page")
     walk(PurePosixPath("reference"), "  ")
     return "\n".join(rows)
 
@@ -843,6 +898,8 @@ def write_page(out: Path, page: Page, *, language: Language, tree: str, previous
     note = ""
     if page.fallback:
         note = f'<p class="note" lang="{language.tag}">{html.escape(language.untranslated)}</p>\n'
+    elif page.outdated:
+        note = f'<p class="note" lang="{language.tag}">{html.escape(language.outdated)}</p>\n'
     keys = [("1", language.help, link(contents), "contents")]
     keys.append(("2", language.install, link("install/index.html"), "install"))
     if previous is not None:
@@ -875,9 +932,9 @@ def write_page(out: Path, page: Page, *, language: Language, tree: str, previous
         contents=link(contents),
         menu_install=hot(language.install),
         install=link("install/index.html"),
-        menu_guides=hot("Guides"),
-        guides=link(DEV / "guides" / "index.html"),
-        menu_reference=hot("Reference"),
+        menu_guides=hot(language.guides),
+        guides=link(DEV / "guides" / (language.code if (DEVDOCS / "guides").is_dir() else "en") / "index.html"),
+        menu_reference=hot(language.reference),
         reference=link(DEV / "reference" / "index.html"),
         github=GITHUB,
         menu_language=hot(language.language),
@@ -956,21 +1013,33 @@ def build(out: Path, languages: list[Language], base_url: str | None, font: str 
                    menu=root_alternates, font=font)
         written.append(page)
 
-    # The developer documentation, in English.
+    # The developer documentation: the guides in each language, the rest in English.
     if DEVDOCS.is_dir():
-        ordered = dev_pages()
-        for page in ordered:
+        shared = dev_pages()
+        guides = {language.code: guide_pages(language) for language in languages}
+        for page in [*shared, *(page for pages_ in guides.values() for page in pages_)]:
             render(page, assets)
-        pages = {str(page.name): page for page in ordered}
+        pages = {str(page.name): page for page in shared}
+        kids = dev_children({name: page for name, page in pages.items() if name.startswith("reference/")})
         menu = {code: PurePosixPath(code) / "index.html" for code in by_language}
-        kids = dev_children(pages)
-        for i, page in enumerate(ordered):
+        for language in languages:
+            ordered = guides[language.code]
+            for i, page in enumerate(ordered):
+                alternates = {code: guides[code][i].out for code in guides}
+                write_page(out, page, language=language, tree=dev_tree_html(page, pages, ordered, kids),
+                           previous=ordered[i - 1] if i else None,
+                           following=ordered[i + 1] if i + 1 < len(ordered) else None,
+                           alternates=alternates, base_url=base_url, font=font)
+                written.append(page)
+        english_guides = guides.get("en") or next(iter(guides.values()))
+        for i, page in enumerate(shared):
             section = page.name.parts[0] if len(page.name.parts) > 1 else ""
-            previous = ordered[i - 1] if i and (ordered[i - 1].name.parts[0] == section) else None
-            following = (ordered[i + 1] if i + 1 < len(ordered) and ordered[i + 1].name.parts[0] == section
+            previous = shared[i - 1] if i and (shared[i - 1].name.parts[0] == section) else None
+            following = (shared[i + 1] if i + 1 < len(shared) and shared[i + 1].name.parts[0] == section
                          else None)
-            write_page(out, page, language=ENGLISH, tree=dev_tree_html(page, pages, kids), previous=previous,
-                       following=following, alternates={}, base_url=base_url, menu=menu, font=font)
+            write_page(out, page, language=ENGLISH, tree=dev_tree_html(page, pages, english_guides, kids),
+                       previous=previous, following=following, alternates={}, base_url=base_url, menu=menu,
+                       font=font)
             written.append(page)
 
     # What the pages show, and what every page loads.

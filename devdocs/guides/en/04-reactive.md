@@ -2,14 +2,14 @@
 
 A reactive attribute looks like a plain attribute but remembers who read it. Change it, and everything derived
 from it is out of date; the widgets that painted it repaint. All of it lives in
-[`navkit.reactive`](../reference/navkit/reactive.md).
+[`navkit.reactive`](../../reference/navkit/reactive.md).
 
 | Declaration | What it is |
 |---|---|
-| [`reactive(default)`](../reference/navkit/reactive.md#reactive) | a source: a value you assign |
-| [`computed`](../reference/navkit/reactive.md#computed) | a value derived from others, recomputed when read after they change |
-| [`bind(expression)`](../reference/navkit/reactive.md#bind) | a reactive attribute of *one instance* following an expression |
-| [`effect(obj, function)`](../reference/navkit/reactive.md#effect) | a side effect re-run after its inputs change |
+| [`reactive(default)`](../../reference/navkit/reactive.md#reactive) | a source: a value you assign |
+| [`computed`](../../reference/navkit/reactive.md#computed) | a value derived from others, recomputed when read after they change |
+| [`bind(expression)`](../../reference/navkit/reactive.md#bind) | a reactive attribute of *one instance* following an expression |
+| [`effect(obj, function)`](../../reference/navkit/reactive.md#effect) | a side effect re-run after its inputs change |
 
 ## `reactive` and `computed`
 
@@ -33,12 +33,12 @@ selection.cursor = 1
 assert selection.current == "b.txt"  # recomputed on read, once
 ```
 
-Any object with a `__dict__` can carry them; on a [`Widget`](../reference/navkit/widget.md#widget), a change to
+Any object with a `__dict__` can carry them; on a [`Widget`](../../reference/navkit/widget.md#widget), a change to
 any reactive attribute asks for a repaint. Give a mutable default with `factory=`:
 `entries: list = reactive(factory=list)`.
 
 **A write is checked against the annotation.** `count: int = reactive(0)` refuses a `str` with
-[`ReactiveTypeError`](../reference/navkit/reactive.md#reactivetypeerror) (a `TypeError`). Annotate as `Any`, or not
+[`ReactiveTypeError`](../../reference/navkit/reactive.md#reactivetypeerror) (a `TypeError`). Annotate as `Any`, or not
 at all, to skip the check.
 
 ## Collections must be replaced
@@ -57,7 +57,7 @@ widget.classes = widget.classes | {"hot"} # frozensets the same way (or add_clas
 ## A computed may not write
 
 A computed is pure: it may be re-run at any moment, even in the middle of a paint. Assigning a reactive attribute
-from one raises [`ReactiveError`](../reference/navkit/reactive.md#reactiveerror). Use an effect for that.
+from one raises [`ReactiveError`](../../reference/navkit/reactive.md#reactiveerror). Use an effect for that.
 
 ```python
 class Panel(Widget):
@@ -96,8 +96,8 @@ assert not is_bound(child, Widget.width)
 ```
 
 - **Assigning a value over a live binding raises.** `unbind()` first, or assign another `bind()` to replace it.
-- [`unbind()`](../reference/navkit/reactive.md#unbind), [`is_bound()`](../reference/navkit/reactive.md#is_bound)
-  and [`peek()`](../reference/navkit/reactive.md#peek) name the attribute by its class attribute
+- [`unbind()`](../../reference/navkit/reactive.md#unbind), [`is_bound()`](../../reference/navkit/reactive.md#is_bound)
+  and [`peek()`](../../reference/navkit/reactive.md#peek) name the attribute by its class attribute
   (`Widget.width`), not by a string.
 - `bind()` on an attribute that is not reactive is simply stored: nothing follows. Its repr,
   `<unassigned binding ...>`, gives that away.
@@ -141,16 +141,16 @@ assert viewer.title == "View: /etc/hosts"
 ```
 
 **Effects belong in `mounted()`** for any widget that can be removed and put back:
-[`remove()`](../reference/navkit/widget.md#widgetremove) disposes the effects of the whole subtree, and a widget
+[`remove()`](../../reference/navkit/widget.md#widgetremove) disposes the effects of the whole subtree, and a widget
 put back is mounted again. `effect()` returns a handle whose `dispose()` stops it earlier.
 
-Use [`peek(obj, Class.attr)`](../reference/navkit/reactive.md#peek) to read a value inside an effect without
+Use [`peek(obj, Class.attr)`](../../reference/navkit/reactive.md#peek) to read a value inside an effect without
 depending on it, typically the attribute the effect is about to assign.
 
 ## Testing without an application
 
 With no loop running, nothing flushes the queued effects. A test that changes a model directly calls
-[`settle()`](../reference/navigator/testing.md#settle) before asserting.
+[`settle()`](../../reference/navigator/testing.md#settle) before asserting.
 
 <!-- test -->
 ```python

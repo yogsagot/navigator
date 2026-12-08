@@ -1,7 +1,7 @@
 # Programming guides
 
 Each guide is short on prose and long on code. Read them in order the first time: each builds on the ones before.
-Names link to the [library reference](../reference/README.md).
+Names link to the [library reference](../../reference/README.md).
 
 ## navkit: the application core
 

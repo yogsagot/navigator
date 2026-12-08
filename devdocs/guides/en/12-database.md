@@ -2,11 +2,11 @@
 
 What an application remembers that is not a setting -- histories, bookmarks, window positions -- lives in one
 SQLite file. A table is declared as a *model document* in `.nml`; the generated class is the whole API.
-Everything is in [`navkit.database`](../reference/navkit/database.md).
+Everything is in [`navkit.database`](../../reference/navkit/database.md).
 
 ## Declaring a model
 
-A model is a component directory whose `.nml` root extends [`Model`](../reference/navkit/database.md#model):
+A model is a component directory whose `.nml` root extends [`Model`](../../reference/navkit/database.md#model):
 
 ```nml
 from navkit.database import Model
@@ -70,7 +70,7 @@ row.save()
 row.delete()
 ```
 
-A [`Query`](../reference/navkit/database.md#query) is immutable and runs when iterated or asked for results:
+A [`Query`](../../reference/navkit/database.md#query) is immutable and runs when iterated or asked for results:
 `where()`, `order("-field")` (a leading `-` is descending), `limit()`, `offset()`, then `all()`, `first()`,
 `count()`, `exists()`, `values()`, `update()` or `delete()`. Conditions are `field=value` or `field__op=value` with
 `eq ne lt le gt ge like in`. Names are checked against the model and every value is a parameter.
@@ -113,9 +113,9 @@ DATABASE.open()  # back to an in-memory database
 
 ## Transactions and raw SQL
 
-Each statement commits by itself. [`DATABASE.transaction()`](../reference/navkit/database.md#databasetransaction)
+Each statement commits by itself. [`DATABASE.transaction()`](../../reference/navkit/database.md#databasetransaction)
 groups several: all or nothing, a nested one becoming a savepoint.
-[`DATABASE.execute(sql, params)`](../reference/navkit/database.md#databaseexecute) is the way out for what a
+[`DATABASE.execute(sql, params)`](../../reference/navkit/database.md#databaseexecute) is the way out for what a
 query cannot say.
 
 ```python
@@ -134,8 +134,8 @@ Writes are small and run on the loop. Bulk work goes to a thread like any other 
 
 ## Opening the file
 
-[`DATABASE`](../reference/navkit/database.md#database-1) is the one instance.
-[`open(path)`](../reference/navkit/database.md#databaseopen) connects, creating the file; with no argument it opens
+[`DATABASE`](../../reference/navkit/database.md#database-1) is the one instance.
+[`open(path)`](../../reference/navkit/database.md#databaseopen) connects, creating the file; with no argument it opens
 `:memory:`. Nothing opens it but the program's `main()`: Navigator uses
 `$XDG_STATE_HOME/navigator/navigator.db` (else `~/.local/state/navigator/navigator.db`), and
 `nav --database PATH` another file for one session. A model used before any `open()` gets an in-memory database.
