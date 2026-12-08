@@ -233,6 +233,18 @@ def _read_jsonl(data: bytes) -> Node
 
 One document a line: the root an array of them.
 
+### `from_python()`
+
+```python
+def from_python(value: Any, format: str='json') -> Node
+```
+
+A tree of *value* -- dicts, lists and scalars, as a parser makes them --
+whose branches are made when first opened, for a window of data that was
+never a file: a plugin's (the binaries plugin's headers and symbols).
+*format* is how a path and *Copy value* write it: `json` (jq's paths),
+`toml` or `plist`.
+
 ### `_python()`
 
 ```python

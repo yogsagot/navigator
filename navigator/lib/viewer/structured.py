@@ -370,6 +370,17 @@ def _read_plist(data: bytes) -> Node:
     return _python(None, value, None, "plist")
 
 
+def from_python(value: Any, format: str = "json") -> Node:
+    """A tree of *value* -- dicts, lists and scalars, as a parser makes them --
+    whose branches are made when first opened, for a window of data that was
+    never a file: a plugin's (the binaries plugin's headers and symbols).
+    *format* is how a path and *Copy value* write it: ``json`` (jq's paths),
+    ``toml`` or ``plist``."""
+    if format not in ("json", "toml", "plist"):
+        raise ValueError(f"a Python value's tree is json, toml or plist, not {format!r}")
+    return _python(None, value, None, format)
+
+
 def _python(key: Any, value: Any, parent: Node | None, format: str) -> Node:
     """A node for a Python value a parser made."""
     if isinstance(value, _Pairs):

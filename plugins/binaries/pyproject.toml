@@ -1,0 +1,28 @@
+# The binaries plugin as a distribution: `python -m build --wheel` here makes its wheel.  Not part of Navigator's own
+# packages; .github/workflows/plugin-index.yml builds it and publishes it with the plugin index.
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "navigator-plugin-binaries"
+version = "0.1.0"
+description = "Binaries for Navigator: ELF, PE and Mach-O headers, libraries, symbols and strings in F3"
+license = "MIT"
+requires-python = ">=3.12"
+# Never navigator-fm: a plugin runs inside Navigator.  The standard library reads every format.
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/binaries"
+
+# How Navigator finds it when it is pip-installed beside Navigator.
+[project.entry-points."navigator.plugins"]
+binaries = "navigator_plugin_binaries:BinariesPlugin"
+
+[tool.setuptools.packages.find]
+include = ["navigator_plugin_binaries*"]
+
+# What is not Python: the manifest, the markup's halves, catalogues, help.
+[tool.setuptools.package-data]
+"*" = ["plugin.toml", "*.nml", "*.pyi", "locales/*.toml", "docs/**/*.md", "styles/*.nss"]

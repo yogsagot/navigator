@@ -37,12 +37,16 @@ FORMAT_NAMES = {"html": "HTML", "json": "JSON", "jsonl": "JSON", "yaml": "YAML",
 
 class StructWindow(Window):
     """A document's data as a tree: *root* (the parsed file's root node),
-    read from *path* as *kind*."""
+    read from *path* as *kind*.  *kind_name* is what Window > List calls a
+    kind :data:`FORMAT_NAMES` does not know (a plugin's tree of something
+    that is not one of these formats)."""
 
-    def __init__(self, root: structured.Node, path: Path | str, kind: str, **kwargs: Any) -> None:
+    def __init__(self, root: structured.Node, path: Path | str, kind: str, *, kind_name: str = "",
+                 **kwargs: Any) -> None:
         super().__init__(**kwargs)
         self.path = Path(path)
         self.kind = kind
+        self.kind_name = kind_name
         self.tree.root = root_node(root)
         self.title = str(self.path)
         #: The copy of a file fetched from another drive, let go with the window.
@@ -53,7 +57,8 @@ class StructWindow(Window):
 
     def list_name(self) -> str:
         """Window > List's line: ``Data - `` and the name, as a viewer's is ``View - ``."""
-        return tr("{format} View - {path}").format(format=FORMAT_NAMES.get(self.kind, ""), path=self.path)
+        return tr("{format} View - {path}").format(format=self.kind_name or FORMAT_NAMES.get(self.kind, ""),
+                                                   path=self.path)
 
     def short_name(self) -> str:
         return PurePosixPath(str(self.path)).name

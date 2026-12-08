@@ -83,7 +83,8 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
   `.github/workflows/plugin-index.yml` (`tools/plugin_index/publish-gh-pages.sh`), signed with the release's key
   (`navigator-plugins`)
 - `plugins/*/` are the first-party plugins: `git` (PyCharm's Log, Commit window, Branches) and `documents` (EPUB,
-  DOCX, OpenDocument, FB2, `.ipynb` in F3's Markup view). In this repository, **not** in Navigator's
+  DOCX, OpenDocument, FB2, `.ipynb` in F3's Markup view), `binaries` (F3 on ELF/PE/Mach-O: headers, libraries,
+  symbols, strings). In this repository, **not** in Navigator's
   packages (`setup.py` takes `navigator*` only); their wheels are built by the index workflow (`repo:plugins/ID`).
   Tests, one plugin at a time (each has its own `conftest.py`): `./venv/bin/python -m pytest -o addopts="" plugins/ID/tests`;
   after editing its `.nml`, in `plugins/ID`: `PYTHONPATH=.:../.. ../../venv/bin/python -m navml build navigator_plugin_ID`;

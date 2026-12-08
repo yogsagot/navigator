@@ -1,0 +1,44 @@
+from navml.widgets.dialog.check_boxes import CheckBoxes
+from navml.widgets.dialog.masked_field import MaskedField
+from navigator.widgets.setup.settings_page import SettingsPage
+
+#: Options > Settings > Binaries: ``[plugin_binaries]`` -- whether F3 opens a
+#: binary's information, and how its strings are gathered.  Each control says
+#: the setting it edits (``key:``), and ``SettingsPage`` does the rest.
+BinariesSettingsPage(SettingsPage):
+    class help_topic: "plugin_binaries/README.md#settings"
+    class section_name: "plugin_binaries"
+
+    #: The caption on its tab, which *Settings* gives it.
+    property title: "Binaries"
+
+    CheckBoxes:
+        id: f3_opens
+        key: "f3_opens"
+        x: 2
+        y: 1
+        width: 50
+        height: 1
+        items: ["~F~3 opens an executable's information"]
+
+    MaskedField:
+        id: min_string
+        key: "min_string"
+        x: 3
+        y: 3
+        width: 40
+        label_text: "~S~hortest string"
+        label_width: 32
+        mask: "99"
+        page_keys: False
+
+    MaskedField:
+        id: max_strings
+        key: "max_strings"
+        x: 3
+        y: 4
+        width: 40
+        label_text: "~M~ost strings listed"
+        label_width: 32
+        mask: "999999"
+        page_keys: False

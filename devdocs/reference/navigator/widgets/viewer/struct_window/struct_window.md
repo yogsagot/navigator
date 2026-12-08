@@ -22,7 +22,9 @@ class StructWindow(Window)
 ```
 
 A document's data as a tree: *root* (the parsed file's root node),
-read from *path* as *kind*.
+read from *path* as *kind*.  *kind_name* is what Window > List calls a
+kind [`FORMAT_NAMES`](#format_names) does not know (a plugin's tree of something
+that is not one of these formats).
 
 Markup: [`struct_window.nml`](https://github.com/yogsagot/navigator/blob/master/navigator/widgets/viewer/struct_window/struct_window.nml)
 
@@ -56,7 +58,7 @@ Markup: [`struct_window.nml`](https://github.com/yogsagot/navigator/blob/master/
 #### `StructWindow.__init__()`
 
 ```python
-def __init__(root: structured.Node, path: Path | str, kind: str, **kwargs: Any) -> None
+def __init__(root: structured.Node, path: Path | str, kind: str, *, kind_name: str='', **kwargs: Any) -> None
 ```
 
 #### `StructWindow.list_name()`

@@ -11,6 +11,7 @@ from navkit.events import KeyEvent
 from navkit.screen import ScreenBuffer
 
 from navigator.__main__ import Navigator
+from navigator.lib.viewer import structured
 from navigator.lib.viewer.structured import ParseFailed, find, kind_by_name, parse, path, walk
 
 
@@ -336,3 +337,26 @@ def test_on_a_mirrored_screen_a_key_and_its_value_read_as_one_text():
     # Drawn apart, the value was a paragraph of its own: ``: "navigator"name``.
     assert any('name: "navigator" ──├' in row for row in right)
     assert any("port: 22───└" in row for row in right)
+
+
+# -- a plugin's tree of Python values --------------------------------------------------------
+
+
+def test_from_python_makes_branches_when_opened_and_paths_as_jq():
+    root = structured.from_python({"Header": {"Machine": "x86-64"}, "Symbols": ["main", "printf"]})
+    assert root.kind == "object" and root.count == 2 and root._children is None
+    header, symbols = root.children()
+    assert symbols.count == 2 and symbols._children is None
+    printf = symbols.children()[1]
+    assert printf.text == "printf" and structured.path(printf) == ".Symbols[1]"
+    assert '"Machine": "x86-64"' in header.value()
+    with pytest.raises(ValueError):
+        structured.from_python({}, "yaml")
+
+
+def test_a_struct_window_of_another_kind_is_listed_by_its_own_name():
+    from navigator.widgets.viewer.struct_window.struct_window import StructWindow
+
+    window = StructWindow(structured.from_python({"a": 1}), "/bin/true", "json", kind_name="ELF")
+    assert window.list_name() == "ELF View - /bin/true"
+    assert StructWindow(structured.from_python({}), "/x.json", "json").list_name() == "JSON View - /x.json"
