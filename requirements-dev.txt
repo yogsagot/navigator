@@ -15,6 +15,8 @@ Pillow>=10
 anthropic>=2
 # The music plugin's tags (plugins/music/tests).
 mutagen>=1.47
+# The share plugin's QR code (plugins/share/tests).
+segno>=1.6
 # Type checking, configured in pyproject.toml's [tool.pyright]: ./venv/bin/pyright
 # (the code is not clean under it; see there).  The pip package fetches its
 # Node.js runtime on first use.
