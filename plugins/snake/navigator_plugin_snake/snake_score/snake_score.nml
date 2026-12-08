@@ -1,0 +1,19 @@
+from navkit.database import Model
+
+#: One of Snake's best games (``navigator.lib.utilities.scores.Board``,
+#: higher is better), with walls or without.
+SnakeScore(Model):
+    table: "plugin_snake_scores"
+    #: ``"walls"`` or ``"wrap"``.
+    field kind: str
+    #: The player's name, at most 30 characters.
+    field name: str
+    #: The score: larger is better.
+    field value: int
+    #: How long the snake was at the end.
+    field length: int
+    #: The speed it was played at, 1 to 9.
+    field speed: int
+    #: Larger is newer: the tie-break, older first.
+    field seq: int
+    index by_kind: kind, value

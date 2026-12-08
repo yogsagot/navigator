@@ -1,0 +1,65 @@
+from navigator_plugin_snake.commands import NewSnake, PauseSnake, SnakeScores, SnakeSetup
+from navigator_plugin_snake.snake_window.field import SnakeField
+from navml.commands import CloseWindow
+from navml.widgets.dialog.static_text import StaticText
+from navml.widgets.menu.menu_item import MenuItem
+from navml.widgets.menu.menu_line import MenuLine
+from navml.widgets.menu.sub_menu import SubMenu
+from navml.widgets.timer import Timer
+from navml.widgets.window import Window
+
+#: ≡ > Snake: the field, and the score, length and speed over it.  One at a
+#: time; the game pauses when the window loses the keyboard.
+SnakeWindow(Window):
+    title: "Snake"
+    help_topic: "plugin_snake/README.md"
+    zoomable: False
+    resizable: False
+    width: 66
+    height: 22
+
+    keys:
+        escape: CloseWindow
+        f2: NewSnake
+        f3: PauseSnake
+        f4: SnakeScores
+        f5: SnakeSetup
+
+    commands:
+        NewSnake: root.new_game()
+        PauseSnake: root.pause()
+        SnakeScores: root.spawn(root.show_scores())
+        SnakeSetup: root.spawn(root.setup())
+
+    local_menu: game_menu
+    first_focus: field
+
+    #: The score, the length, the speed and the best.
+    StaticText:
+        id: info
+        wrap: False
+        height: 1
+        anchors:
+            left: 2
+            right: 2
+            top: 1
+
+    SnakeField:
+        id: field
+        x: 2
+        y: 2
+
+    SubMenu: text='~G~ame', after='File'
+        id: game_menu
+        MenuItem: text='~N~ew', command=NewSnake, key='F2'
+        MenuItem: text='~P~ause', command=PauseSnake, key='F3'
+        MenuItem: text='~B~est scores', command=SnakeScores, key='F4'
+        MenuItem: text='~S~etup', command=SnakeSetup, key='F5'
+        MenuLine:
+        MenuItem: text='~C~lose', command=CloseWindow
+
+    #: The game's clock: each tick adds up to the speed's step.
+    Timer:
+        id: clock
+        interval: 25
+        on_timer: root.tick()

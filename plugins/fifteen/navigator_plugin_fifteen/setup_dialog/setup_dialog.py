@@ -14,7 +14,7 @@ class FifteenSetupDialog(Dialog):
 
     def __init__(self, size: int = 4, **kwargs: Any) -> None:
         super().__init__(**kwargs)
-        self.sizes.value = SIZES.index(size) if size in SIZES else 1
+        self.sizes.value = self.sizes.sel = SIZES.index(size) if size in SIZES else 1
 
     def accept(self) -> int:
         return SIZES[self.sizes.value]

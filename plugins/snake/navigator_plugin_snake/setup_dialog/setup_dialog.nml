@@ -1,0 +1,43 @@
+from navml.widgets.dialog.check_boxes import CheckBoxes
+from navml.widgets.dialog.dialog import Dialog
+from navml.widgets.dialog.label import Label
+from navml.widgets.dialog.radio_buttons import RadioButtons
+
+#: Snake's *Setup*: the speed, and whether the edge is a wall.  OK starts a
+#: new game.
+SnakeSetupDialog(Dialog):
+    modal_width: 44
+    modal_height: 16
+    title: "Setup"
+    help_topic: "plugin_snake/README.md#setup"
+
+    Label:
+        x: 3
+        y: 2
+        width: 16
+        text: "S~p~eed"
+        link: speeds
+
+    RadioButtons:
+        id: speeds
+        x: 3
+        y: 3
+        width: 16
+        height: 9
+        items: ["~1~ - slowest", "~2~", "~3~", "~4~", "~5~", "~6~", "~7~", "~8~", "~9~ - fastest"]
+
+    Label:
+        x: 21
+        y: 2
+        width: 20
+        text: "~E~dge"
+        link: options
+
+    CheckBoxes:
+        id: options
+        x: 21
+        y: 3
+        width: 20
+        height: 1
+        items: ["~W~alls"]
+        tooltips: ["Off, the snake comes out the far side (and scores half)"]
