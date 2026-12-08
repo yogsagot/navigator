@@ -26,9 +26,10 @@ What Enter, F3/F4 and Quick run do with a file: extensions.ini, viewers.ini, edi
 async def on_open_file(event: Any) -> bool
 ```
 
-Enter on a file that is not itself a program: `ExecFile` -- what
-`extensions.ini` says for its name (DN's `DN.EXT`), else the
-desktop's application for it ([`open_on_desktop()`](#associationsopen_on_desktop)), else nothing.
+Enter on a file that is not itself a program: `ExecFile` -- a
+plugin's opener for its name (`Host.register_opener`), else what
+`extensions.ini` says for it (DN's `DN.EXT`), else the desktop's
+application for it ([`open_on_desktop()`](#associationsopen_on_desktop)), else nothing.
 
 #### `Associations.desktop_opens()`
 

@@ -373,6 +373,16 @@ class Host:
         kind = registry.register_viewer(masks, open, owner=self.name)
         self.on_close(lambda: registry.unregister_viewer(kind))
 
+    def register_opener(self, masks: str, open: Callable[[Any, Any], Any]) -> None:
+        """Enter on a file on the disk whose name matches *masks* goes to
+        ``async def open(manager, path) -> bool`` first -- before ``extensions.ini``
+        and the desktop; False passes it on.  It comes before the user's own
+        associations, so gate it with a setting of the plugin's."""
+        from navigator.lib.config import openers
+
+        opener = openers.register_opener(masks, open, owner=self.name)
+        self.on_close(lambda: openers.unregister_opener(opener))
+
     def register_markup_format(self, name: str, masks: str, render: Callable[..., Any], *, label: str,
                                short: str = "", limit: int = 0) -> str:
         """Markup view renders names matching *masks*, when none of Navigator's

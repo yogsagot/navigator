@@ -17,6 +17,7 @@ The user's files and state: key bindings, associations, menus, bookmarks, histor
 - [`keybindings`](keybindings.md) -- The keys, as the user has them: `keybindings.ini` beside `navigator.ini`.
 - [`language`](language.md) -- Which language Navigator speaks, and where its catalogues are.
 - [`macros`](macros.md) -- Macros: DOS Navigator's two kinds.
+- [`openers`](openers.md) -- What plugins add to Enter on a file: an opener for some names, asked before `extensions.ini` (`navigator-plugins` skill).
 - [`panel_state`](panel_state.md) -- What each side of the file manager was left showing: Ctrl+H's hidden files and Alt+I's footer.
 - [`projects`](projects.md) -- File > Projects: folders opened as projects, and what each was left as.
 - [`usermenu`](usermenu.md) -- F2's user menu: `menu.ini`, what was DOS Navigator's `dn.mnu` (USERMENU.PAS).

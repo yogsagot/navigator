@@ -315,6 +315,17 @@ F3 on a name matching *masks* goes to ``async def open(manager,
 place) -> bool` first -- *place* a `Location``, on any drive; False
 passes the file on.  Not for Alt+F3's plain viewer nor an asked-for mode.
 
+#### `Host.register_opener()`
+
+```python
+def register_opener(masks: str, open: Callable[[Any, Any], Any]) -> None
+```
+
+Enter on a file on the disk whose name matches *masks* goes to
+`async def open(manager, path) -> bool` first -- before `extensions.ini`
+and the desktop; False passes it on.  It comes before the user's own
+associations, so gate it with a setting of the plugin's.
+
 #### `Host.register_markup_format()`
 
 ```python

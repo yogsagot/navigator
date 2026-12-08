@@ -935,3 +935,43 @@ def test_an_exec_drive_is_told_where_each_command_is_for():
     with drive.open_read(place) as stream:
         stream.read()
     assert seen == ["/ns/pod/x", "/ns/pod/x"]
+
+
+def test_an_opener_takes_enter_on_its_files_first(tmp_path):
+    """``Host.register_opener``: Enter on a matching file goes to the plugin's opener before extensions.ini;
+    False passes it on."""
+    from navigator.lib.config import openers
+
+    (tmp_path / "secret.vault").write_text("x")
+    (tmp_path / "other.vault").write_text("x")
+    asked = []
+
+    async def opener(manager, path):
+        asked.append((type(manager).__name__, path.name))
+        return path.name == "secret.vault"
+
+    openers.register_opener("*.VAULT", opener, owner="p")
+    with pytest.raises(TypeError):
+        openers.register_opener("*.x", lambda manager, path: True)
+    passed = []
+
+    async def fallback(table, name, *args, **kwargs):
+        passed.append(name)
+        return True
+
+    app = navigator(tmp_path)
+
+    def on(name):
+        def act(a):
+            panel = a.manager.active_panel
+            panel.cursor = [entry.name for entry in panel.items].index(name)
+        return act
+
+    def stub(a):
+        a.shell.run_associated = fallback
+
+    run_app(app, [Until(lambda a: any(e.name == "secret.vault" for e in a.manager.active_panel.items)), stub,
+                  on("secret.vault"), KeyEvent("enter"), Until(lambda a: asked),
+                  on("other.vault"), KeyEvent("enter"), Until(lambda a: passed)])
+    assert asked == [("Manager", "secret.vault"), ("Manager", "other.vault")]
+    assert passed == ["other.vault"]  # declined: on to extensions.ini

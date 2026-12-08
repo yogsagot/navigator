@@ -32,9 +32,10 @@ class Associations(_Base):
     # -- extensions.ini, viewers.ini, editors.ini, quickrun.ini ----------------
 
     async def on_open_file(self, event: Any) -> bool:
-        """Enter on a file that is not itself a program: ``ExecFile`` -- what
-        ``extensions.ini`` says for its name (DN's ``DN.EXT``), else the
-        desktop's application for it (:meth:`open_on_desktop`), else nothing."""
+        """Enter on a file that is not itself a program: ``ExecFile`` -- a
+        plugin's opener for its name (``Host.register_opener``), else what
+        ``extensions.ini`` says for it (DN's ``DN.EXT``), else the desktop's
+        application for it (:meth:`open_on_desktop`), else nothing."""
         if self.console.busy:
             return True
         if isinstance(event.path, Location) and not event.path.is_local:
@@ -44,6 +45,11 @@ class Associations(_Base):
         return True
 
     async def _open_here(self, path: Path) -> None:
+        from navigator.lib.config import openers
+
+        # A plugin's opener for the name first (navigator.lib.config.openers).
+        if openers.OPENERS and await openers.open_by_plugin(self.active_manager, path):
+            return
         if not await self.run_associated(EXTENSIONS, path.name):
             await self.open_on_desktop(path)
 
