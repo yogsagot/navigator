@@ -28,3 +28,7 @@ description: ≡ > Game (Alt+F9), DOS Navigator's TETRIS.PAS "Navigator's game" 
   not show): *New* F2, *Pause* F3, *Top 10* F4, *Setup* F5, *Level up* Gray +, *Preview* Gray *, *Close*; *Pause* and
   *Preview* ticked while on (`GameWindow.checks`). The same entries are its right-click menu, `ContextMenuHost`'s
   hooks written out on the window. The glass's own keys (arrows, Home, PgUp, Space) stay off it, as they were off DN's.
+- **The plugins' games share a general version, not this one**: `navigator/lib/utilities/scores.py`'s `Board` and
+  `widgets/game/best_scores_dialog/` (`BestScoresDialog`, `ask_name` reusing `WinnerDialog`), over a model of the
+  plugin's own. The Top Ten above stays as TETRIS.PAS had it; don't move it onto `Board` (its columns, `start`/`end`
+  levels and `style` are DN's). `navigator-plugins`, *Games' best scores*.

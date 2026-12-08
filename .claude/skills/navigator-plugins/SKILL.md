@@ -291,6 +291,17 @@ being the name with non-word characters as `_`).
 | `register_panel_annotator(name, annotate(location, entries), needs=)` | `panel_extras.ANNOTATORS` (`Annotator.needs`, `wanted(columns, sort)`) | run on the scan thread in `Panel._read_location` (before the plugin re-sort) and by `restat_found` for a *Find:* listing (location None); each guarded, reported, the others still run. Data goes in `DirEntry.extra` (a new slot, None until used). `Host.request_repaint()` bumps `REVISION` for a plugin's own slow cache. With `needs` (column keys / sort modes) it is skipped unless the panel shows one or sorts by one: `Panel`'s scan reads `shown_columns` **tracked** only while `panel_extras.wants_columns()`, so ticking the column re-reads; `_read_location(columns=)` and `restat_found(columns=)` pass them to `annotate(..., columns=, sort=)` (None = run) |
 | `register_panel_decoration(key, mark(panel, entry) -> (char, class), when=)` | `panel_extras.DECORATIONS` | one cell each, left of the git letter, painted in `Panel::git` with the class; counted in `Painting.git_cells` (which now means *all* cells at a name's end), so every layout that reserved the git letter reserves them |
 
+### Games' best scores
+
+Not a `Host` method: `navigator/lib/utilities/scores.py` (`Board(model, better=, keep=10)`: `top`, `place_for`,
+`enter`, ties after by `seq`, a blank name `Anonymous`; `Column`, `time_text`) and
+`navigator/widgets/game/best_scores_dialog/` (`BestScoresDialog(columns, entries, highlight, empty=)`, a label a column
+as `TopTenDialog`; `ask_name(app, history=)` is `WinnerDialog` with its own history and title). They add no caption of
+their own (the box's headings are the caller's, translated with `tr` when shown), so the base catalogues need nothing.
+The game plugins' models are imported from their `_nml` module: `Plugin.models` is read at import, before
+`register_package` joins the plugin's components (and `navml build` imports the package too). Tests:
+`tests/test_scores.py`.
+
 ### Undo
 
 `Host.push_undo(entry)`: a `undo.PluginEntry` subclass (frozen dataclass: `owner` = the plugin's name, `description` the

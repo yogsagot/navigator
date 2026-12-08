@@ -1,0 +1,15 @@
+from navml.widgets.dialog.dialog import Dialog
+
+#: A game's best scores (``navigator.lib.utilities.scores``): a heading a
+#: column, the entries under them, the one just entered bright.  OK alone.
+#: Not DN's (its one Top Ten is ``TopTenDialog``): the plugins' games share it.
+BestScoresDialog(Dialog):
+    modal_width: root.box_width
+    modal_height: root.box_height
+    help_topic: "game.md#the-top-ten"
+    buttons: "ok"
+
+    #: How wide the box is: its columns' widths and the blanks between them, and a frame.
+    property box_width: 40
+    #: How tall: the heading, a line an entry (at least one), the buttons.
+    property box_height: 10

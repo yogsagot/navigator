@@ -10,6 +10,7 @@ DOS Navigator's Utilities and the About box: calculator, SmartPad, the game.
 
 - [`about`](about.md) -- What the About box says, read from the project's own metadata.
 - [`calculator`](calculator.md) -- Ctrl+F6's calculator: DOS Navigator's `CCALC.PAS` and the parser in `PAR.PAS`.
+- [`scores`](scores.md) -- Best scores for a game: the built-in Top Ten's rules (`tetris.top_ten`, `place_for`, `enter`) for any game's own table.
 - [`smartpad`](smartpad.md) -- SmartPad: DOS Navigator's notepad (`OpenSmartpad` in `MICROED.PAS`).
 - [`tetris`](tetris.md) -- ≡ > Game: DOS Navigator's *Navigator's game* (TETRIS.PAS), Tetris and Pentix, the rules alone -- the window is `navigator.widgets.shell.game_window.GameWindow`.
 - [`unicode_table`](unicode_table.md) -- What the character table lists: every Unicode character, by block, by general category and by name, and a Nerd Font's icons by set.

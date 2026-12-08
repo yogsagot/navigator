@@ -13,6 +13,7 @@ A **group**, not a component -- see *Components come in groups* in
 
 ## Modules
 
+- [`best_scores_dialog`](best_scores_dialog/README.md) -- A game's best scores: the box, and the name asked for a new entry.
 - [`commands`](commands.md) -- The game window's commands: `StatusDef hcTetris`'s keys.
 - [`game_setup_dialog`](game_setup_dialog/README.md) -- The game's *Setup game*.
 - [`game_window`](game_window/README.md) -- ≡ > Game: *Navigator's game*.

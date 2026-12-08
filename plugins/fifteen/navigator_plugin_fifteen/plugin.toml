@@ -1,0 +1,15 @@
+# What the plugin is; Navigator reads it without importing the code.
+id = "fifteen"
+name = "Fifteen puzzle"
+version = "0.1.0"
+api = 1
+entry = "navigator_plugin_fifteen:FifteenPlugin"
+description = "The sliding tile puzzle, 3x3 to 6x6, in a window off the system menu, with the best games kept per size."
+homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/fifteen"
+license = "MIT"
+
+# What "remove with its data" deletes: its [plugin_fifteen] settings, its best scores and its key table.
+[data]
+settings = true
+tables = true
+keybindings = true

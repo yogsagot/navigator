@@ -336,6 +336,14 @@ class ShowProtected(Command):
 
 A window of your own needs no registration: `app.shell.desktop.open(MyWindow(...))`.
 
+A game's best scores need no registration either. Declare a model with `kind` (which of the game's tables: a board size,
+a difficulty), `name`, `value` (what is ranked), `seq` (the tie-break) and any columns of your own, name it in the class's
+`models`, and keep a `navigator.lib.utilities.scores.Board(Model, better="higher" or "lower")` over it: `top(kind)`,
+`place_for(kind, value)`, `enter(kind, name, value, **columns)`. `navigator.widgets.game.best_scores_dialog` has the
+box that shows them (`BestScoresDialog(columns, board.top(kind), highlight)`, with `scores.Column`s) and `ask_name(app)`
+for a new entry. The fifteen puzzle (`plugins/fifteen`) uses both. Import a model's generated module directly
+(`...my_score.my_score_nml`): the class's `models` is read before the plugin's components are registered.
+
 ### Changing Navigator's own windows and dialogs
 
 | Method | What it does |

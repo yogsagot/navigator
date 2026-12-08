@@ -1,0 +1,17 @@
+from navkit.database import Model
+
+#: One of the fifteen puzzle's best games: fewest moves for its size, a time beside them
+#: (``navigator.lib.utilities.scores.Board``, lower is better).
+FifteenScore(Model):
+    table: "plugin_fifteen_scores"
+    #: The board's size, ``"4x4"``.
+    field kind: str
+    #: The player's name, at most 30 characters.
+    field name: str
+    #: The moves the game took: fewer is better.
+    field value: int
+    #: How long it took, in seconds.
+    field seconds: int
+    #: Larger is newer: the tie-break, older first.
+    field seq: int
+    index by_kind: kind, value

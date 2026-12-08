@@ -1,0 +1,61 @@
+from navigator_plugin_fifteen.commands import FifteenScores, FifteenSetup, NewFifteen
+from navigator_plugin_fifteen.fifteen_window.tile_board import TileBoard
+from navml.commands import CloseWindow
+from navml.widgets.dialog.static_text import StaticText
+from navml.widgets.menu.menu_item import MenuItem
+from navml.widgets.menu.menu_line import MenuLine
+from navml.widgets.menu.sub_menu import SubMenu
+from navml.widgets.timer import Timer
+from navml.widgets.window import Window
+
+#: ≡ > Fifteen puzzle: the tiles to slide into order, the moves and the time
+#: over them.  One at a time; it sizes itself to the board.
+FifteenWindow(Window):
+    title: "Fifteen Puzzle"
+    help_topic: "plugin_fifteen/README.md"
+    zoomable: False
+    resizable: False
+
+    keys:
+        escape: CloseWindow
+        f2: NewFifteen
+        f4: FifteenScores
+        f5: FifteenSetup
+
+    commands:
+        NewFifteen: root.new_game()
+        FifteenScores: root.spawn(root.show_scores())
+        FifteenSetup: root.spawn(root.setup())
+
+    local_menu: game_menu
+    first_focus: board
+
+    #: The moves and the time.
+    StaticText:
+        id: info
+        wrap: False
+        align: "center"
+        height: 1
+        anchors:
+            left: 2
+            right: 2
+            top: 1
+
+    TileBoard:
+        id: board
+        x: 2
+        y: 3
+
+    SubMenu: text='~G~ame', after='File'
+        id: game_menu
+        MenuItem: text='~N~ew', command=NewFifteen, key='F2'
+        MenuItem: text='~B~est scores', command=FifteenScores, key='F4'
+        MenuItem: text='~S~etup', command=FifteenSetup, key='F5'
+        MenuLine:
+        MenuItem: text='~C~lose', command=CloseWindow
+
+    #: The time, a second at a time, while the window has the keyboard.
+    Timer:
+        id: clock
+        interval: 1000
+        on_timer: root.tick()
