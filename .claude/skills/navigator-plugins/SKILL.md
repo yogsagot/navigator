@@ -251,6 +251,13 @@ is why it is at the top level and not under `navigator/`.
   waiting for a file to exist must wait for the **`after` hook** when it asserts on it, or `NAVIGATOR_SLOW_THREADS` makes
   it fail.
 
+- **A plugin's test must not import its components before `plugin_app`** registers the package: the `.nml` half is
+  joined to the hand-written class only through `host.register_package` (navml's finder), so a class imported first is
+  the bare half -- its markup's ids missing, building it raises, and a command whose handler builds it fails only in
+  `errors.log`. Name a dialog by `type(a.modal).__name__` in an `Until`, or import inside an action after start.
+- **A widget already has `name`** (and the other `Widget` attributes): a method of that name on a dialog is shadowed
+  (`'str' object is not callable`). pdftools' merge box found it.
+
 ## Registering (step 3): `Host` methods and the module functions under them
 
 Every `Host.register_*` records its undo, so `Plugins.stop` (or a failed `register`/`start`) takes it all away; each

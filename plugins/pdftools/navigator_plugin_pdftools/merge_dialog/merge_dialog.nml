@@ -1,0 +1,56 @@
+from navml.widgets.dialog.button import Button
+from navml.widgets.dialog.dialog import Dialog
+from navml.widgets.dialog.field import Field
+from navml.widgets.dialog.label import Label
+from navml.widgets.dialog.list_viewer import ListViewer
+
+#: PDF tools > Merge: the selected PDFs in the order their pages will follow
+#: one another -- moved up and down here, the panel keeping no order of its
+#: own for what was tagged -- and the new file's name.
+MergeDialog(Dialog):
+    modal_width: 64
+    modal_height: 18
+    title: "Merge PDF Files"
+    help_topic: "plugin_pdftools/README.md#merge"
+    buttons: "ok-cancel"
+
+    Label:
+        x: 2
+        y: 1
+        width: 40
+        text: "~F~iles, in this order"
+        link: files
+
+    ListViewer:
+        id: files
+        framed: False
+        page_keys: False
+        x: 2
+        y: 2
+        width: 42
+        height: 9
+
+    Button:
+        id: up_button
+        x: 46
+        y: 3
+        width: 14
+        text: "Move ~u~p"
+        on_click: root.move(-1)
+
+    Button:
+        id: down_button
+        x: 46
+        y: 5
+        width: 14
+        text: "Move ~d~own"
+        on_click: root.move(1)
+
+    Field:
+        id: target
+        y: 12
+        anchors:
+            left: 2
+            right: 2
+        label_text: "~N~ew file"
+        label_width: 12
