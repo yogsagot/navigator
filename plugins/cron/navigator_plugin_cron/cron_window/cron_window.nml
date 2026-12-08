@@ -1,0 +1,113 @@
+from navigator.widgets.manager.commands import Rescan
+from navigator_plugin_cron.commands import CronEdit, CronLog, CronNew, CronRunNow
+from navigator_plugin_cron.cron_list import CronList
+from navml.commands import CloseWindow
+from navml.widgets.dialog.button import Button
+from navml.widgets.dialog.static_text import StaticText
+from navml.widgets.menu.menu_item import MenuItem
+from navml.widgets.menu.menu_line import MenuLine
+from navml.widgets.menu.sub_menu import SubMenu
+from navml.widgets.window import Window
+
+#: Utilities > Cron jobs and timers: everything that runs on a schedule --
+#: the user's crontab, the system's crontabs and systemd's timers -- a row
+#: each, the next to run first.  Laid out as Services is.
+CronWindow(Window):
+    help_topic: "plugin_cron/README.md#the-window"
+    title: "Cron Jobs and Timers"
+    min_width: 70
+
+    keys:
+        escape: CloseWindow
+        ctrl+r: Rescan
+        f3: CronLog
+        f4: CronEdit
+        f5: CronRunNow
+        insert: CronNew
+
+    commands:
+        Rescan: root.reload()
+        CronEdit: root.spawn(root.edit())
+        CronNew: root.spawn(root.new_job())
+        CronLog: root.spawn(root.log())
+        CronRunNow: root.spawn(root.run_now())
+
+    first_focus: jobs
+
+    CronList:
+        id: jobs
+        framed: False
+        anchors:
+            left: 1
+            right: 0
+            top: 1
+            bottom: 4
+
+    StaticText:
+        id: status
+        anchors:
+            left: 2
+            right: 2
+            bottom: 3
+
+    Button:
+        id: new_button
+        text: "~N~ew"
+        width: root.caption_width(self.text) + 5
+        height: 2
+        anchors:
+            before: edit_button + 1
+            bottom: 1
+        command: CronNew
+
+    Button:
+        id: edit_button
+        text: "~E~dit"
+        default: True
+        width: root.caption_width(self.text) + 5
+        height: 2
+        anchors:
+            before: log_button + 1
+            bottom: 1
+        command: CronEdit
+
+    Button:
+        id: log_button
+        text: "~L~og"
+        width: root.caption_width(self.text) + 5
+        height: 2
+        anchors:
+            before: run_button + 1
+            bottom: 1
+        command: CronLog
+
+    Button:
+        id: run_button
+        text: "~R~un now"
+        width: root.caption_width(self.text) + 5
+        height: 2
+        anchors:
+            before: close_button + 1
+            bottom: 1
+        command: CronRunNow
+
+    Button:
+        id: close_button
+        text: "Close"
+        width: root.caption_width(self.text) + 5
+        height: 2
+        anchors:
+            right: 2
+            bottom: 1
+        on_click: root.request_close()
+
+    SubMenu: text='~C~ron', after='File'
+        id: cron_menu
+        MenuItem: text='~R~e-read', command=Rescan, key='Ctrl-R'
+        MenuLine:
+        MenuItem: text='~N~ew job...', command=CronNew, key='Ins'
+        MenuItem: text='~E~dit', command=CronEdit, key='F4'
+        MenuItem: text='~L~og', command=CronLog, key='F3'
+        MenuItem: text='R~u~n now', command=CronRunNow, key='F5'
+        MenuLine:
+        MenuItem: text='~C~lose', command=CloseWindow

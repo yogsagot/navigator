@@ -1,0 +1,28 @@
+# The cron plugin as a distribution: `python -m build --wheel` here makes its wheel.  Not part of Navigator's own
+# packages; .github/workflows/plugin-index.yml builds it and publishes it with the plugin index.
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "navigator-plugin-cron"
+version = "0.1.0"
+description = "Cron for Navigator: cron jobs and systemd timers in one window"
+license = "MIT"
+requires-python = ">=3.12"
+# Never navigator-fm: a plugin runs inside Navigator.  crontab and systemctl do the work.
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/cron"
+
+# How Navigator finds it when it is pip-installed beside Navigator.
+[project.entry-points."navigator.plugins"]
+cron = "navigator_plugin_cron:CronPlugin"
+
+[tool.setuptools.packages.find]
+include = ["navigator_plugin_cron*"]
+
+# What is not Python: the manifest, the markup's halves, catalogues, help, styles.
+[tool.setuptools.package-data]
+"*" = ["plugin.toml", "*.nml", "*.pyi", "locales/*.toml", "docs/**/*.md", "styles/*.nss"]
