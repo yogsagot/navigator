@@ -109,12 +109,13 @@ def test_the_guides_are_built_in_each_language_and_the_reference_once(built):
     assert not (out / "dev" / "reference" / "he").exists()
 
 
-def test_every_page_links_to_its_markdown_on_github(built):
+def test_every_page_s_key_bar_links_to_its_markdown_on_github(built):
     out, pages = built
     for page in pages:
         text = (out / page.out).read_text(encoding="utf-8")
         path = page.source.resolve().relative_to(Path(__file__).resolve().parents[1]).as_posix()
-        assert f'href="https://github.com/yogsagot/navigator/blob/master/{path}"' in text, page.out
+        assert (f'<a href="https://github.com/yogsagot/navigator/blob/master/{path}" data-key="F8"'
+                f' rel="noopener"><span class="key">8</span>{page.language.source}</a>') in text, page.out
     help_page = (out / "he" / "panels.html").read_text(encoding="utf-8")
     assert "blob/master/docs/he/panels.md" in help_page
     guide = (out / "dev" / "guides" / "he" / "03-widgets.html").read_text(encoding="utf-8")

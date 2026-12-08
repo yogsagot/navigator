@@ -24,8 +24,9 @@ dependency beyond Navigator's own run-time ones (`markdown-it-py`, `pygments`) a
 - `build.py` -- the generator. `template.html` -- every page's frame (`string.Template`, so a literal `$` in it is
   `$$`). `static/site.css`, `static/site.js` (the key bar's F1-F4 and F9, and the Font menu),
   `static/fonts/` -- *PxPlus IBM VGA 8x16* (int10h.org, **CC BY-SA 4.0**: every page's footer credits it, and
-  must keep doing so). The same footer links *This page's source* to the page's Markdown on GitHub
-  (`blob/master/` + `Page.source`: the English file where English stands in), in English like the rest of the credits.
+  must keep doing so). The key bar's **8** links the page's Markdown on GitHub
+  (`blob/master/` + `Page.source`: the English file where English stands in), captioned with the catalogues' *Source
+  code* (`Language.source`); F8 because F5 must stay the browser's reload.
 - `pages/index.md` (the front page, `/`) and `pages/install.md` (`/install/`): the site's own pages, in English.
   Their links and pictures are written **from the site's root** (`/en/index.html`, `/docs/screenshot.svg`) and
   made relative at build; `{{languages}}` is replaced by the list of the manual's built languages.

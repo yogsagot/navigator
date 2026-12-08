@@ -1,5 +1,6 @@
 // The key bar's keys, as Navigator's: F1 the contents, F2 Install, F3/F4 the
-// previous and next page, F9 the Language menu, Esc closes a menu.  The page
+// previous and next page, F8 the page's Markdown on GitHub (F5 is left to
+// reload), F9 the Language menu, Esc closes a menu.  The page
 // needs none of this; every key is a link too.
 document.addEventListener("keydown", (event) => {
   if (event.ctrlKey || event.altKey || event.metaKey || event.shiftKey) return;
