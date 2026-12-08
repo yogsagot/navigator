@@ -313,7 +313,8 @@ now calls it) -- `file.attributes` before/after, `_watch_job`, *As root*, both p
 changed, `[]` on a veto. `Manager.show_listing(panel, title, entries, keep_order=)` wraps `FindListing` and
 `_way_back`. `Manager.watch_job(work, job, make_box, refresh, answer=, title=, abort=)` is `_watch_job` with
 `WriteAsked` answered by `hooks.answer_write` (photos' transform). `Manager.multi_rename(panel, items=, rule=)` and
-`MultiRenameDialog(rule=)`: a preset rule, not saved as the session's (`keeps_rule`). The tags plugin writes `user.xdg.tags` through the first and shows *Find by tag* with the second
+`MultiRenameDialog(rule=)`: a preset rule, not saved as the session's (`keeps_rule`). `multirename.Item.fields`
+(`compare=False, hash=False`) feeds `[F:name]` (`_FIELD`; `/` and NUL made `_`): the music plugin's tags. The tags plugin writes `user.xdg.tags` through the first and shows *Find by tag* with the second
 (`tests/test_manager_plugin_api.py`). **An undo record's `owner` is `Host.name`, the manifest's id**, not
 `Plugin.name` (the manifest's display name): `push_undo` raises otherwise, which a plugin's spawned task reports
 only to `errors.log`.

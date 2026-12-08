@@ -52,6 +52,18 @@ def test_the_date_comes_from_the_modification_time():
     assert names(Rule(name_mask="[Y]-[M]-[D]_[h][m]"), "x.jpg", mtime=stamp) == ["2024-03-09_0705.jpg"]
 
 
+def test_a_field_the_caller_gave_each_file():
+    """``[F:name]``: what a caller knows of a file (the music plugin's tags), empty where a file has none."""
+    rule = Rule(name_mask="[F:track] - [F:artist] - [F:title]")
+    songs = [Item("01.mp3", HERE, fields={"track": "01", "artist": "AC/DC", "title": "Hells Bells"}),
+             Item("02.mp3", HERE, fields={"track": "02", "title": "Shoot to Thrill"})]
+    assert new_names(rule, songs) == ["01 - AC_DC - Hells Bells.mp3", "02 -  - Shoot to Thrill.mp3"]
+    assert Item("a", HERE, fields={"x": "1"}) == Item("a", HERE)  # the fields are not the item's identity
+    for bad in ("[F]", "[F:]", "[F:two words]", "[Fx]"):
+        with pytest.raises(RuleError):
+            multirename.compile_mask(bad)
+
+
 def test_search_and_replace_plain_and_regular():
     assert names(Rule(search="O", replace="0"), "Photo.JPG") == ["Ph0t0.JPG"]
     assert names(Rule(search="O", replace="0", case_sensitive=True), "Photo.JPG") == ["Photo.JPG"]

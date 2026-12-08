@@ -37,6 +37,9 @@ optional zeroth:
      the three parts may be left out (``[C:2]``).
    - ``[Y]`` ``[M]`` ``[D]`` ``[h]`` ``[m]`` ``[s]``: the file's modification
      time, the year as four digits, the rest as two.
+   - ``[F:name]``: a field the caller gave each file (:attr:`Item.fields`) --
+     a song's ``[F:artist]`` from the music plugin -- empty where a file has
+     none; a ``/`` in it becomes ``_``.
    - ``[[]`` and ``[]]``: a ``[`` and a ``]``.
 
    An empty extension leaves the name without a dot.  A directory's name is
@@ -193,6 +196,16 @@ mtime: float = 0.0
 ```python
 parent_name: str = ''
 ```
+
+#### `Item.fields`
+
+```python
+fields: Mapping[str, str] = field(default_factory=dict, compare=False, hash=False)
+```
+
+What `[F:name]` puts in, by name: what a caller knows of the file
+that a name and a time do not say (a song's tags).  Not part of the
+item's identity.
 
 ### `Row`
 

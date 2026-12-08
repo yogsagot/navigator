@@ -13,6 +13,8 @@ Pillow>=10
 # The assistant plugin's tests (plugins/assistant/tests), which never send a request: they
 # replace the client.
 anthropic>=2
+# The music plugin's tags (plugins/music/tests).
+mutagen>=1.47
 # Type checking, configured in pyproject.toml's [tool.pyright]: ./venv/bin/pyright
 # (the code is not clean under it; see there).  The pip package fetches its
 # Node.js runtime on first use.

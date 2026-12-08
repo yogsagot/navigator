@@ -98,6 +98,7 @@ placeholder in square brackets is replaced:
 | `[C]` | A counter, from *Counter*, *Step* and *Digits* |
 | `[C10+5:3]` | A counter that starts at 10, steps by 5 and has three digits: 010, 015, 020 |
 | `[Y]` `[M]` `[D]` `[h]` `[m]` `[s]` | The file's modification date and time |
+| `[F:name]` | A field another tool gave each file, such as `[F:artist]` from the music plugin's *Rename by tags*; empty where a file has none |
 | `[[]` `[]]` | A `[` and a `]` |
 
 An empty extension mask leaves the name without a dot.

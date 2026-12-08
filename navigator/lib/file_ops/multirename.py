@@ -31,6 +31,9 @@ optional zeroth:
      the three parts may be left out (``[C:2]``).
    - ``[Y]`` ``[M]`` ``[D]`` ``[h]`` ``[m]`` ``[s]``: the file's modification
      time, the year as four digits, the rest as two.
+   - ``[F:name]``: a field the caller gave each file (:attr:`Item.fields`) --
+     a song's ``[F:artist]`` from the music plugin -- empty where a file has
+     none; a ``/`` in it becomes ``_``.
    - ``[[]`` and ``[]]``: a ``[`` and a ``]``.
 
    An empty extension leaves the name without a dot.  A directory's name is
@@ -57,8 +60,8 @@ from __future__ import annotations
 import re
 import time
 import unicodedata
-from collections.abc import Hashable, Iterable, Sequence
-from dataclasses import dataclass, replace
+from collections.abc import Hashable, Iterable, Mapping, Sequence
+from dataclasses import dataclass, field, replace
 from typing import Any, Callable
 
 from navkit.i18n import tr
@@ -115,6 +118,10 @@ class Item:
     is_dir: bool = False
     mtime: float = 0.0
     parent_name: str = ""
+    #: What ``[F:name]`` puts in, by name: what a caller knows of the file
+    #: that a name and a time do not say (a song's tags).  Not part of the
+    #: item's identity.
+    fields: Mapping[str, str] = field(default_factory=dict, compare=False, hash=False)
 
 
 @dataclass
@@ -202,6 +209,7 @@ def numbered(name: str, number: int, is_dir: bool = False) -> str:
 _RANGE = re.compile(r"^(-?\d+)?(?:(-)(-?\d+)?|,(\d+))?$")
 _COUNTER = re.compile(r"^(\d+)?(?:\+(-?\d+))?(?::(\d+))?$")
 _TIME = {"Y": "%Y", "M": "%m", "D": "%d", "h": "%H", "m": "%M", "s": "%S"}
+_FIELD = re.compile(r"^:([A-Za-z_][A-Za-z0-9_]*)$")
 
 
 def _part(text: str, spec: str, token: str) -> str:
@@ -254,7 +262,9 @@ def compile_mask(mask: str) -> list[str | tuple[str, str]]:
             raise RuleError(tr("A [ is never closed"))
         token = mask[index + 1:close]
         letter, spec = token[:1], token[1:]
-        if letter not in "NEPC" and not (letter in _TIME and not spec):
+        if letter == "F" and _FIELD.match(spec) is None:
+            raise RuleError(tr("[{token}] is not a placeholder").format(token=token))
+        if letter not in "NEPCF" and not (letter in _TIME and not spec):
             raise RuleError(tr("[{token}] is not a placeholder").format(token=token))
         if letter == "C" and _COUNTER.match(spec) is None:
             raise RuleError(tr("[{token}] is not a placeholder").format(token=token))
@@ -285,6 +295,9 @@ def _fill(parts: Sequence[str | tuple[str, str]], item: Item, number: int, rule:
             out.append(_part(ext, spec, token))
         elif letter == "P":
             out.append(_part(item.parent_name, spec, token))
+        elif letter == "F":
+            value = str(item.fields.get(spec[1:], "") or "")
+            out.append(value.replace("/", "_").replace("\0", "_"))
         elif letter == "C":
             found = _COUNTER.match(spec)
             start = int(found.group(1)) if found.group(1) is not None else rule.counter_start

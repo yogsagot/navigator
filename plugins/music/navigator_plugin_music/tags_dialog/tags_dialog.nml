@@ -1,0 +1,93 @@
+from navml.widgets.dialog.dialog import Dialog
+from navml.widgets.dialog.field import Field
+from navml.widgets.dialog.static_text import StaticText
+
+#: Music > Edit tags: a song's tags -- or what the selected songs share, a
+#: field left empty where they differ -- and only the fields changed are
+#: written.
+TagsDialog(Dialog):
+    modal_width: 64
+    modal_height: 17
+    title: "Edit Tags"
+    help_topic: "plugin_music/README.md#edit-tags"
+    buttons: "ok-cancel"
+
+    StaticText:
+        id: subject
+        y: 1
+        height: 1
+        anchors:
+            left: 2
+            right: 2
+
+    Field:
+        id: title_field
+        y: 3
+        anchors:
+            left: 2
+            right: 2
+        label_text: "~T~itle"
+        label_width: 14
+
+    Field:
+        id: artist
+        y: 4
+        anchors:
+            left: 2
+            right: 2
+        label_text: "~A~rtist"
+        label_width: 14
+
+    Field:
+        id: album
+        y: 5
+        anchors:
+            left: 2
+            right: 2
+        label_text: "Al~b~um"
+        label_width: 14
+
+    Field:
+        id: albumartist
+        y: 6
+        anchors:
+            left: 2
+            right: 2
+        label_text: "Album a~r~tist"
+        label_width: 14
+
+    Field:
+        id: date
+        y: 7
+        anchors:
+            left: 2
+            right: 2
+        label_text: "~Y~ear"
+        label_width: 14
+
+    Field:
+        id: tracknumber
+        y: 8
+        anchors:
+            left: 2
+            right: 2
+        label_text: "Trac~k~"
+        label_width: 14
+
+    Field:
+        id: discnumber
+        y: 9
+        anchors:
+            left: 2
+            right: 2
+        label_text: "~D~isc"
+        label_width: 14
+
+    Field:
+        id: genre
+        y: 10
+        anchors:
+            left: 2
+            right: 2
+        label_text: "~G~enre"
+        label_width: 14
