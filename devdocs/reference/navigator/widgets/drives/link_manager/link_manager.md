@@ -508,12 +508,14 @@ one-off, as the box opens.
 ### `add_family()`
 
 ```python
-def add_family(scheme: str, owner: str='') -> Family
+def add_family(scheme: str, owner: str='', *, live: Any=None) -> Family
 ```
 
 A plugin's protocol's manager (`sessions.register_scheme(manager=True)`):
 the generic one -- host, login, port, directory -- listing and writing the
-*scheme*'s saved links, its lines' histories its own.  Taken away by
+*scheme*'s saved links, its lines' histories its own.  With *live* --
+`live() -> [(caption, Entry)]` -- a live family, as Docker's is: what is
+there now listed under them ([`live_targets()`](#live_targets)).  Taken away by
 `remove_family()`.
 
 ### `live_targets()`
@@ -592,3 +594,11 @@ FAMILIES: dict[str, Family] = {'sftp': Family('sftp', ('sftp',), history='ssh'),
 ```
 
 Every family, by its key.
+
+### `LIVE_PROVIDERS`
+
+```python
+LIVE_PROVIDERS: dict[str, Any] = {}
+```
+
+A plugin family's live list, by its key (`register_scheme(live=)`).

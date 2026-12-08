@@ -80,19 +80,28 @@ FAMILIES: dict[str, Family] = {
 }
 
 
-def add_family(scheme: str, owner: str = "") -> Family:
+#: A plugin family's live list, by its key (``register_scheme(live=)``).
+LIVE_PROVIDERS: dict[str, Any] = {}
+
+
+def add_family(scheme: str, owner: str = "", *, live: Any = None) -> Family:
     """A plugin's protocol's manager (``sessions.register_scheme(manager=True)``):
     the generic one -- host, login, port, directory -- listing and writing the
-    *scheme*'s saved links, its lines' histories its own.  Taken away by
+    *scheme*'s saved links, its lines' histories its own.  With *live* --
+    ``live() -> [(caption, Entry)]`` -- a live family, as Docker's is: what is
+    there now listed under them (:func:`live_targets`).  Taken away by
     :func:`remove_family`."""
     if scheme in FAMILIES:
         raise ValueError(f"there is a link manager for {scheme!r} already")
-    FAMILIES[scheme] = Family(scheme, (scheme,), history=f"plugin_{scheme}")
+    FAMILIES[scheme] = Family(scheme, (scheme,), history=f"plugin_{scheme}", live=live is not None)
+    if live is not None:
+        LIVE_PROVIDERS[scheme] = live
     return FAMILIES[scheme]
 
 
 def remove_family(scheme: str) -> None:
     FAMILIES.pop(scheme, None)
+    LIVE_PROVIDERS.pop(scheme, None)
 
 
 def live_targets(family: str) -> list[tuple[str, Entry]]:
@@ -124,6 +133,10 @@ def live_targets(family: str) -> list[tuple[str, Entry]]:
         width = max((len(each.name) for each in found), default=0)
         return [(f"{each.name.ljust(width)}  {each.kind}".rstrip(), Entry(each.name, "rclone", each.name))
                 for each in found]
+    provider = LIVE_PROVIDERS.get(family)
+    if provider is not None:
+        # A plugin's: its own words when it cannot say, as the engines' are.
+        return list(provider())
     return []
 
 

@@ -885,3 +885,53 @@ def test_remote_shell_runs_the_plugins_words_and_lists_it(tmp_path):
     assert seen["shell"] == [PluginShell("ww")]
     sessions.unregister_scheme("ww")
     del sys.modules["fake_ww_module"]
+
+
+def test_a_plugins_live_list_and_shell_exit_rule():
+    """``register_scheme(live=, closes=)``: what is there now listed in the scheme's link manager (Docker's
+    way), and the plugin saying which exit statuses of its shell's program are its own failures."""
+    import os
+
+    from navigator.lib.drives import profiles, remote_shell, sessions
+    from navigator.widgets.drives.link_manager import link_manager
+
+    async def connect(shell, panel):
+        return True
+
+    rows = [("pod-a  default", profiles.Entry("pod-a", "kube", "ctx", path="/default/pod-a/app"))]
+    sessions.register_scheme("kube", "x", caption="~K~ube...", manager=True, shell=lambda location: ["true"],
+                             closes=lambda code: code not in (1, 126, 127), live=lambda: rows, owner="p")
+    assert link_manager.FAMILIES["kube"].live
+    assert link_manager.live_targets("kube") == rows
+    exited = lambda code: code << 8  # a wait status for an exit with *code*
+    assert remote_shell.ended_well(exited(0), "kube") and remote_shell.ended_well(exited(2), "kube")
+    assert not remote_shell.ended_well(exited(1), "kube")
+    assert os.WIFEXITED(exited(1))
+    sessions.unregister_scheme("kube")
+    assert "kube" not in link_manager.LIVE_PROVIDERS and "kube" not in link_manager.FAMILIES
+    with pytest.raises(ValueError, match="give shell"):
+        sessions.register_scheme("half2", "x", caption="H", manager=True, closes=lambda code: True)
+    with pytest.raises(ValueError, match="manager=True"):
+        sessions.register_scheme("half3", "x", caption="H", connect=connect, live=lambda: [])
+
+
+def test_an_exec_drive_is_told_where_each_command_is_for():
+    """``ExecDrive.argv(..., where=)``: a drive whose other end depends on the path (a Kubernetes pod) picks it."""
+    from pathlib import PurePosixPath
+
+    from navigator.lib.drives.execdrive import ExecDrive
+    from navigator.lib.drives.location import Location, Site
+
+    seen = []
+
+    class Picky(ExecDrive):
+        def argv(self, words, *, stdin=False, where=None):
+            seen.append(None if where is None else str(where.path))
+            return ["sh", "-c", 'printf "%s\\n" "$@"', "sh", *words[3:]] if words[:2] == ["sh", "-c"] else ["true"]
+
+    drive = Picky(Site("picky", "", "h"))
+    place = Location(drive.site, PurePosixPath("/ns/pod/x"))
+    drive._run(["true"], where=place)
+    with drive.open_read(place) as stream:
+        stream.read()
+    assert seen == ["/ns/pod/x", "/ns/pod/x"]

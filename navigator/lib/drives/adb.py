@@ -25,6 +25,7 @@ import shlex
 import shutil
 import subprocess
 from dataclasses import dataclass
+from typing import Any
 from pathlib import Path, PurePosixPath
 
 from navkit.i18n import tr
@@ -121,7 +122,7 @@ class AdbDrive(ExecDrive):
     def name(self) -> str:
         return self.serial or self.model or "adb"
 
-    def argv(self, words: list[str], *, stdin: bool = False) -> list[str]:
+    def argv(self, words: list[str], *, stdin: bool = False, where: Any = None) -> list[str]:
         return _argv(self.serial, "shell", "-T", shlex.join(words))
 
     def lost(self, text: str, status: int) -> str | None:

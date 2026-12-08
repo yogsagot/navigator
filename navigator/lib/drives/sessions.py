@@ -125,7 +125,12 @@ class LinkEntry:
     box for a saved link (Saved links' *Add* and *Edit*, F2 in the Alt+F1
     box); without one the generic box is.  *shell* -- ``shell(location) ->
     argv`` -- makes Utilities > *Remote shell* list it too, the place picked in
-    its link manager."""
+    its link manager.  *closes* -- ``closes(exit_code) -> bool`` -- says whether
+    that shell's window closes when its program exits with *exit_code*
+    (without it: unless 255, ``ssh``'s own failure).  *live* -- ``live() ->
+    [(caption, profiles.Entry)]``, on a thread -- lists under the link
+    manager's saved links what is there to connect to now (Docker's running
+    containers are listed so), again on Ctrl+R."""
 
     scheme: str
     caption: str
@@ -134,6 +139,8 @@ class LinkEntry:
     edit: Callable[..., Any] | None = None
     shell: Callable[[Any], list[str]] | None = None
     manager: bool = False
+    closes: Callable[[int], bool] | None = None
+    live: Callable[[], list[Any]] | None = None
 
 
 #: The plugins' protocols where Navigator lists its own, in the order registered.
@@ -144,7 +151,8 @@ def register_scheme(scheme: str, module: str, *, sign: str = "", name: str = "",
                     as_written: bool = False, caption: str = "",
                     connect: Callable[..., Any] | None = None, owner: str = "",
                     edit: Callable[..., Any] | None = None, shell: Callable[[Any], list[str]] | None = None,
-                    manager: bool = False) -> None:
+                    manager: bool = False, closes: Callable[[int], bool] | None = None,
+                    live: Callable[[], list[Any]] | None = None) -> None:
     """Make *scheme* a connection: ``scheme://...`` places go to *module*
     (a module name, importable: ``available() -> str | None`` and ``connect(site,
     answers) -> Drive``, as :data:`SCHEMES` says), named *name* in boxes and
@@ -169,10 +177,15 @@ def register_scheme(scheme: str, module: str, *, sign: str = "", name: str = "",
         raise ValueError(f"{scheme}:// is spoken already")
     if caption and connect is None and not manager:
         raise ValueError("a link entry needs a connect function or a link manager")
-    if not caption and (connect is not None or edit is not None or shell is not None or manager):
+    if not caption and (connect is not None or edit is not None or shell is not None or manager
+                        or closes is not None or live is not None):
         raise ValueError("a link entry needs a caption")
     if shell is not None and not manager:
         raise ValueError("a remote shell needs the link manager to pick the place in")
+    if closes is not None and shell is None:
+        raise ValueError("closes is for a remote shell's window: give shell too")
+    if live is not None and not manager:
+        raise ValueError("a live list is the link manager's: give manager=True too")
     for function, what in ((connect, "connect"), (edit, "edit")):
         if function is not None and not asyncio.iscoroutinefunction(function):
             raise TypeError(f"{what} for {scheme}:// must be `async def`")
@@ -183,11 +196,11 @@ def register_scheme(scheme: str, module: str, *, sign: str = "", name: str = "",
     if as_written:
         location.AS_WRITTEN.add(scheme)
     if caption:
-        LINK_ENTRIES.append(LinkEntry(scheme, caption, connect, owner, edit, shell, manager))
+        LINK_ENTRIES.append(LinkEntry(scheme, caption, connect, owner, edit, shell, manager, closes, live))
     if manager:
         from navigator.widgets.drives.link_manager.link_manager import add_family
 
-        add_family(scheme, owner)
+        add_family(scheme, owner, live=live)
 
 
 def unregister_scheme(scheme: str) -> None:

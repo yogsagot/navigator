@@ -362,9 +362,12 @@ class ExecDrive(Drive):
 
     # -- what a subclass says -----------------------------------------------------------
 
-    def argv(self, words: list[str], *, stdin: bool = False) -> list[str]:
+    def argv(self, words: list[str], *, stdin: bool = False, where: Any = None) -> list[str]:
         """The local command line that runs *words* there; *stdin* when it
-        reads its standard input."""
+        reads its standard input.  *where* is the location the command is
+        for (None when it is for none): a drive whose "there" depends on the
+        path -- a Kubernetes pod's, which is its path's first names -- picks it
+        from that."""
         raise NotImplementedError
 
     def lost(self, text: str, status: int) -> str | None:
@@ -411,7 +414,7 @@ class ExecDrive(Drive):
         ``OSError`` its words say (:meth:`_failure`).  *check_stderr*: a run
         that printed nothing but an error failed, whatever its status (a
         pipeline's is its last command's)."""
-        argv = self.argv(words, stdin=input is not None)
+        argv = self.argv(words, stdin=input is not None, where=where)
         try:
             done = subprocess.run(argv, input=input, capture_output=True, timeout=timeout,
                                   stdin=None if input is not None else subprocess.DEVNULL)
@@ -429,7 +432,7 @@ class ExecDrive(Drive):
         return self._run(["sh", "-c", script, "sh", *args], where=where, timeout=timeout)
 
     def _start(self, words: list[str], *, stdin: bool, where: Location) -> subprocess.Popen[bytes]:
-        argv = self.argv(words, stdin=stdin)
+        argv = self.argv(words, stdin=stdin, where=where)
         try:
             return subprocess.Popen(argv, stdin=subprocess.PIPE if stdin else subprocess.DEVNULL,
                                     stdout=subprocess.DEVNULL if stdin else subprocess.PIPE,

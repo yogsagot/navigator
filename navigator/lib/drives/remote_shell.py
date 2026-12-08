@@ -50,6 +50,15 @@ def ended_well(status: int, scheme: str = "sftp") -> bool:
     code = os.WEXITSTATUS(status)
     if scheme in ("docker", "podman"):
         return code not in EXEC_FAILED
+    from navigator.lib.drives import sessions
+
+    entry = sessions.link_entry(scheme)
+    if entry is not None and entry.closes is not None:
+        # A plugin's protocol: its program's own failures, as it says them.
+        try:
+            return bool(entry.closes(code))
+        except Exception:
+            return False
     return code != SSH_FAILED
 
 

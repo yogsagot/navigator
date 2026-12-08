@@ -155,7 +155,7 @@ def _plugin_registries():
         location.AS_WRITTEN, archive.READERS, archive.READ_ONLY_KINDS, filetypes._archive_extras,
         associations.LAYERS, registry.VIEWERS, registry.MARKUP_FORMATS, panel_extras.COLUMNS,
         panel_extras.DECORATIONS, panel_extras.SORTS, panel_extras.ANNOTATORS, context_menu.CONTRIBUTIONS, bookmarks.PLACE_PROVIDERS, usermenu.LAYERS,
-        added_pages.ADDED_PAGES, link_manager.FAMILIES,
+        added_pages.ADDED_PAGES, link_manager.FAMILIES, link_manager.LIVE_PROVIDERS,
     ]
     # A level deeper where a registry holds containers of its own (``_ADDED``, ``LAYERS``).
     kept = [copy.deepcopy(each) if each is commands._ADDED or each is associations.LAYERS else copy.copy(each)

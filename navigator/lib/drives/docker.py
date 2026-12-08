@@ -77,7 +77,7 @@ class DockerDrive(ExecDrive):
         self.image = image
         self.version = version
 
-    def argv(self, words: list[str], *, stdin: bool = False) -> list[str]:
+    def argv(self, words: list[str], *, stdin: bool = False, where: Any = None) -> list[str]:
         argv = [self.engine, "exec"]
         if stdin:
             argv.append("-i")

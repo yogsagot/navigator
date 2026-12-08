@@ -216,11 +216,14 @@ def __init__(site: Site) -> None
 #### `ExecDrive.argv()`
 
 ```python
-def argv(words: list[str], *, stdin: bool=False) -> list[str]
+def argv(words: list[str], *, stdin: bool=False, where: Any=None) -> list[str]
 ```
 
 The local command line that runs *words* there; *stdin* when it
-reads its standard input.
+reads its standard input.  *where* is the location the command is
+for (None when it is for none): a drive whose "there" depends on the
+path -- a Kubernetes pod's, which is its path's first names -- picks it
+from that.
 
 #### `ExecDrive.lost()`
 

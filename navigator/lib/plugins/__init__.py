@@ -323,7 +323,8 @@ class Host:
     def register_scheme(self, scheme: str, module: Any, *, sign: str = "", name: str = "", hint: str = "",
                         as_written: bool = False, caption: str = "", connect: Callable[..., Any] | None = None,
                         edit: Callable[..., Any] | None = None, shell: Callable[[Any], list[str]] | None = None,
-                        manager: bool = False) -> None:
+                        manager: bool = False, closes: Callable[[int], bool] | None = None,
+                        live: Callable[[], list[Any]] | None = None) -> None:
         """``scheme://`` places are connections made by *module* (its name, or
         the module: ``available() -> str | None`` and ``connect(site, answers) ->
         Drive``).  The scheme is global (``ValueError`` for one in use).
@@ -338,13 +339,17 @@ class Host:
         profiles.Entry | None`` is the plugin's box for a saved link, *entry*
         None for a new one; without it the generic box edits it.
         ``shell(location) -> argv`` (with *manager*, which picks the place)
-        lists it under Utilities > *Remote shell* too.  See
-        :func:`navigator.lib.drives.sessions.register_scheme`."""
+        lists it under Utilities > *Remote shell* too; ``closes(exit_code) ->
+        bool`` says whether that shell's window closes when it ends so (else
+        unless 255, ``ssh``'s failure).  ``live() -> [(caption,
+        profiles.Entry)]``, with *manager*, run on a thread, lists what is
+        there to connect to now under the saved links, as Docker's running
+        containers are.  See :func:`navigator.lib.drives.sessions.register_scheme`."""
         from navigator.lib.drives import sessions
 
         sessions.register_scheme(scheme, getattr(module, "__name__", module), sign=sign, name=name, hint=hint,
                                  as_written=as_written, caption=caption, connect=connect, owner=self.name,
-                                 edit=edit, shell=shell, manager=manager)
+                                 edit=edit, shell=shell, manager=manager, closes=closes, live=live)
         self.on_close(lambda: sessions.unregister_scheme(scheme))
 
     def register_archive_reader(self, kind: str, sniff: Callable[[Any, bytes], bool],

@@ -45,7 +45,12 @@ edit(app, entry | None) -> profiles.Entry | None`` -- is the plugin's own
 box for a saved link (Saved links' *Add* and *Edit*, F2 in the Alt+F1
 box); without one the generic box is.  *shell* -- ``shell(location) ->
 argv`` -- makes Utilities > *Remote shell* list it too, the place picked in
-its link manager.
+its link manager.  *closes* -- `closes(exit_code) -> bool` -- says whether
+that shell's window closes when its program exits with *exit_code*
+(without it: unless 255, `ssh`'s own failure).  *live* -- ``live() ->
+[(caption, profiles.Entry)]``, on a thread -- lists under the link
+manager's saved links what is there to connect to now (Docker's running
+containers are listed so), again on Ctrl+R.
 
 #### `LinkEntry.scheme`
 
@@ -87,6 +92,18 @@ shell: Callable[[Any], list[str]] | None = None
 
 ```python
 manager: bool = False
+```
+
+#### `LinkEntry.closes`
+
+```python
+closes: Callable[[int], bool] | None = None
+```
+
+#### `LinkEntry.live`
+
+```python
+live: Callable[[], list[Any]] | None = None
 ```
 
 ### `NeedPassword`
@@ -336,7 +353,7 @@ The connections nothing uses, idle for *idle* seconds, closed:
 ### `register_scheme()`
 
 ```python
-def register_scheme(scheme: str, module: str, *, sign: str='', name: str='', hint: str='', as_written: bool=False, caption: str='', connect: Callable[..., Any] | None=None, owner: str='', edit: Callable[..., Any] | None=None, shell: Callable[[Any], list[str]] | None=None, manager: bool=False) -> None
+def register_scheme(scheme: str, module: str, *, sign: str='', name: str='', hint: str='', as_written: bool=False, caption: str='', connect: Callable[..., Any] | None=None, owner: str='', edit: Callable[..., Any] | None=None, shell: Callable[[Any], list[str]] | None=None, manager: bool=False, closes: Callable[[int], bool] | None=None, live: Callable[[], list[Any]] | None=None) -> None
 ```
 
 Make *scheme* a connection: `scheme://...` places go to *module*

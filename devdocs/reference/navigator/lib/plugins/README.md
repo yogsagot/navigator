@@ -269,7 +269,7 @@ prefix they are named under, [`help_prefix`](#hosthelp_prefix).
 #### `Host.register_scheme()`
 
 ```python
-def register_scheme(scheme: str, module: Any, *, sign: str='', name: str='', hint: str='', as_written: bool=False, caption: str='', connect: Callable[..., Any] | None=None, edit: Callable[..., Any] | None=None, shell: Callable[[Any], list[str]] | None=None, manager: bool=False) -> None
+def register_scheme(scheme: str, module: Any, *, sign: str='', name: str='', hint: str='', as_written: bool=False, caption: str='', connect: Callable[..., Any] | None=None, edit: Callable[..., Any] | None=None, shell: Callable[[Any], list[str]] | None=None, manager: bool=False, closes: Callable[[int], bool] | None=None, live: Callable[[], list[Any]] | None=None) -> None
 ```
 
 `scheme://` places are connections made by *module* (its name, or
@@ -286,8 +286,12 @@ directory) whose saved links are its own.  ``async edit(app, entry) ->
 profiles.Entry | None`` is the plugin's box for a saved link, *entry*
 None for a new one; without it the generic box edits it.
 `shell(location) -> argv` (with *manager*, which picks the place)
-lists it under Utilities > *Remote shell* too.  See
-[`navigator.lib.drives.sessions.register_scheme()`](../drives/sessions.md#register_scheme).
+lists it under Utilities > *Remote shell* too; ``closes(exit_code) ->
+bool`` says whether that shell's window closes when it ends so (else
+unless 255, `ssh`'s failure).  ``live() -> [(caption,
+profiles.Entry)]``, with *manager*, run on a thread, lists what is
+there to connect to now under the saved links, as Docker's running
+containers are.  See [`navigator.lib.drives.sessions.register_scheme()`](../drives/sessions.md#register_scheme).
 
 #### `Host.register_archive_reader()`
 
