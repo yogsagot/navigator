@@ -93,7 +93,7 @@ class PhotosPlugin(Plugin):
         host = self.host
         self.plan: Any = None
         taken = host.register_panel_column("taken", tr("Taken"), 16, panel.taken_text, default=False,
-                                           caption=tr("Date ~t~aken"))
+                                           caption=tr("Date tak~e~n"))
         camera = host.register_panel_column("camera", tr("Camera"), 16, panel.camera_text, default=False,
                                             caption=tr("Ca~m~era"))
         pixels = host.register_panel_column("pixels", tr("Pixels"), 11, panel.size_text, default=False,

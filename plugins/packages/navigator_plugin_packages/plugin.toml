@@ -1,0 +1,15 @@
+# What the plugin is; Navigator reads it without importing the code.
+id = "packages"
+name = "Packages"
+version = "0.1.0"
+api = 1
+entry = "navigator_plugin_packages:PackagesPlugin"
+description = "Which installed package owns a file (a column, a right-click command), and installed packages as a pkg:// drive."
+homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/packages"
+license = "MIT"
+
+# What "remove with its data" deletes: nothing -- it keeps no settings, tables or keys.
+[data]
+settings = false
+tables = false
+keybindings = false

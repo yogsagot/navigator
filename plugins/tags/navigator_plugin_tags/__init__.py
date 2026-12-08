@@ -65,7 +65,7 @@ class TagsPlugin(Plugin):
         host.register_panel_annotator("tags", panel.annotate)
         column = host.register_panel_column("tags", tr("Tags"), 16, panel.column_text, default=False,
                                             caption=tr("~T~ags"))
-        host.register_panel_sort("tags", tr("by ~t~ags"), panel.sort_key, column=column)
+        host.register_panel_sort("tags", tr("by ta~g~s"), panel.sort_key, column=column)
         host.register_panel_decoration("mark", panel.mark)
 
     async def start(self, app: Any) -> None:
