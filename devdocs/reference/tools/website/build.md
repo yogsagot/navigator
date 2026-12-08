@@ -286,7 +286,9 @@ translation lacks standing in English.
 def dev_out(name: PurePosixPath) -> PurePosixPath
 ```
 
-Where the developer documentation's page *name* (under `devdocs/`) is written.
+Where the developer documentation's page *name* (under `devdocs/`) is written: a
+directory's `README.md` is its `index.html`, so a module named `index`
+(`navigator.lib.plugins.index`) is `index-module.html` beside it.
 
 ### `dev_pages()`
 

@@ -419,10 +419,11 @@ class Coder:
         """A new Coder holding the template file *file_name*, put in place of *tag*'s placeholder
         when given."""
         c = Coder()
-        c.import_template(file_path, file_name, eol, context, auto_indent, indent)
+        c.import_template(file_path, file_name, context=context, eol=eol, auto_indent=auto_indent, indent=indent)
 
         if tag is not None:
             self.replace_block(tag, c)
+        return c
 
         return c
 
@@ -722,14 +723,14 @@ class Coder:
     def it(self, file_path, file_name, eol="\n", auto_indent=False, indent=0):
         """Short for :meth:`import_template`."""
         self.import_template(
-            file_path, file_name, eol, auto_indent=auto_indent, indent=indent
+            file_path, file_name, eol=eol, auto_indent=auto_indent, indent=indent
         )
 
     # Shorthand for import_template_block
     def itb(self, file_path, file_name, eol="\n", auto_indent=False, indent=0):
         """Short for :meth:`import_template_block`."""
         return self.import_template_block(
-            file_path, file_name, eol, auto_indent=auto_indent, indent=indent
+            file_path, file_name, eol=eol, auto_indent=auto_indent, indent=indent
         )
 
     # Shorthand for replace_all
@@ -1070,19 +1071,19 @@ class CoderUtilities:
     # Shorthand for python_to_coder
     def ptc(self, file_path, file_name, eol="\n", auto_indent=False, i=0):
         """Short for :meth:`python_to_coder`."""
-        self.python_to_coder(file_path, file_name, eol, auto_indent, i)
+        return self.python_to_coder(file_path, file_name, eol, auto_indent, i)
 
     # Shorthand for html_to_coder
     def htc(self, file_path, file_name, eol="\n", auto_indent=False, i=0):
         """Short for :meth:`html_to_coder`."""
-        self.html_to_coder(file_path, file_name, eol, auto_indent, i)
+        return self.html_to_coder(file_path, file_name, eol, auto_indent, i)
 
     # Shorthand for java_to_coder
     def jtc(self, file_path, file_name, eol="\n", auto_indent=False, i=0):
         """Short for :meth:`java_to_coder`."""
-        self.java_to_coder(file_path, file_name, eol, auto_indent, i)
+        return self.java_to_coder(file_path, file_name, eol, auto_indent, i)
 
     # Shorthand for dart_to_coder
     def dtc(self, file_path, file_name, eol="\n", auto_indent=False, i=0):
         """Short for :meth:`dart_to_coder`."""
-        self.dart_to_coder(file_path, file_name, eol, auto_indent, i)
+        return self.dart_to_coder(file_path, file_name, eol, auto_indent, i)
