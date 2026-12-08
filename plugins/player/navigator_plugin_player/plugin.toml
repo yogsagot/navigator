@@ -1,0 +1,15 @@
+# What the plugin is; Navigator reads it without importing the code.
+id = "player"
+name = "Player"
+version = "0.1.0"
+api = 1
+entry = "navigator_plugin_player:PlayerPlugin"
+description = "Play music in the background with mpv: play or queue the selected files, and a queue window with pause, next, seek and volume."
+homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/player"
+license = "MIT"
+
+# What "remove with its data" deletes: its [plugin_player] settings and its key table.
+[data]
+settings = true
+tables = false
+keybindings = true

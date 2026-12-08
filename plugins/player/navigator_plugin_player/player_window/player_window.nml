@@ -1,0 +1,93 @@
+from navigator_plugin_player.commands import PlayerAdd, PlayerBack, PlayerForward, PlayerLouder, PlayerNext, PlayerPause, PlayerPrevious, PlayerQuieter, PlayerRemove, StopPlayback
+from navigator_plugin_player.queue_list import QueueList
+from navml.commands import CloseWindow
+from navml.widgets.dialog.static_text import StaticText
+from navml.widgets.menu.menu_item import MenuItem
+from navml.widgets.menu.menu_line import MenuLine
+from navml.widgets.menu.sub_menu import SubMenu
+from navml.widgets.timer import Timer
+from navml.widgets.window import Window
+
+#: Utilities > Play queue > Show player: mpv's queue, what plays and where it
+#: is.  Closing the window leaves the music playing; *Stop* stops it.
+PlayerWindow(Window):
+    help_topic: "plugin_player/README.md#the-player"
+    title: "Player"
+    min_width: 40
+    min_height: 8
+
+    keys:
+        escape: CloseWindow
+        space: PlayerPause
+        ctrl+right: PlayerNext
+        ctrl+left: PlayerPrevious
+        right: PlayerForward
+        left: PlayerBack
+        kp_plus: PlayerLouder
+        kp_minus: PlayerQuieter
+        delete: PlayerRemove
+        insert: PlayerAdd
+
+    commands:
+        PlayerPause: root.spawn(root.send("cycle", "pause"))
+        PlayerNext: root.spawn(root.send("playlist-next", "force"))
+        PlayerPrevious: root.spawn(root.send("playlist-prev", "force"))
+        PlayerForward: root.spawn(root.send("seek", root.step, "relative"))
+        PlayerBack: root.spawn(root.send("seek", -root.step, "relative"))
+        PlayerLouder: root.spawn(root.send("add", "volume", 5))
+        PlayerQuieter: root.spawn(root.send("add", "volume", -5))
+        PlayerRemove: root.spawn(root.remove())
+        PlayerAdd: root.spawn(root.add_selection())
+        StopPlayback: root.spawn(root.send("stop"))
+
+    first_focus: queue
+
+    StaticText:
+        id: playing
+        wrap: False
+        height: 1
+        anchors:
+            left: 2
+            right: 2
+            top: 1
+
+    StaticText:
+        id: position
+        wrap: False
+        height: 1
+        anchors:
+            left: 2
+            right: 2
+            top: 2
+
+    QueueList:
+        id: queue
+        framed: False
+        anchors:
+            left: 1
+            right: 0
+            top: 4
+            bottom: 1
+
+    SubMenu: text='~P~layer', after='File'
+        id: player_menu
+        MenuItem: text='~P~ause or play', command=PlayerPause, key='Space'
+        MenuItem: text='~N~ext track', command=PlayerNext, key='Ctrl-Right'
+        MenuItem: text='P~r~evious track', command=PlayerPrevious, key='Ctrl-Left'
+        MenuItem: text='~F~orward', command=PlayerForward, key='Right'
+        MenuItem: text='~B~ack', command=PlayerBack, key='Left'
+        MenuLine:
+        MenuItem: text='Volume ~u~p', command=PlayerLouder, key='Gray +'
+        MenuItem: text='Volume ~d~own', command=PlayerQuieter, key='Gray -'
+        MenuLine:
+        MenuItem: text='~A~dd the panel''s selection', command=PlayerAdd, key='Ins'
+        MenuItem: text='R~e~move from queue', command=PlayerRemove, key='Del'
+        MenuItem: text='~S~top', command=StopPlayback
+        MenuLine:
+        MenuItem: text='~C~lose', command=CloseWindow
+
+    #: The position, a few times a second.
+    Timer:
+        id: ticker
+        interval: 500
+        on_timer: root.refresh()
