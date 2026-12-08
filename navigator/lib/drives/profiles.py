@@ -45,10 +45,13 @@ def profiles() -> list[RemoteProfile]:
 
 
 def find(name: str) -> RemoteProfile | None:
+    """The profile named *name*, or None."""
     return RemoteProfile.get(name=name)
 
 
 def site_of(profile: RemoteProfile) -> Site:
+    """The :class:`~navigator.lib.drives.location.Site` *profile* connects to: its scheme, login, host and
+    port."""
     return Site(profile.scheme, profile.user, profile.host, profile.port)
 
 
@@ -80,6 +83,7 @@ def save(name: str, scheme: str, host: str, user: str = "", port: int = 0, path:
 
 
 def remove(name: str) -> bool:
+    """The profile named *name* deleted; whether there was one."""
     row = find(name)
     if row is None:
         return False

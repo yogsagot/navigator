@@ -83,6 +83,8 @@ def check_english(layers: dict[str, Found]) -> int:
 
 
 def check(code: str, layers: dict[str, Found]) -> int:
+    """Print *code*'s gaps in every layer -- untranslated, unused and clashing hotkeys -- and return
+    how many problems there were."""
     problems = 0
     shown: dict = {}
     for layer, found in layers.items():
@@ -110,10 +112,13 @@ def check(code: str, layers: dict[str, Found]) -> int:
 
 
 def codes() -> list[str]:
+    """Every language with a catalogue in any layer."""
     return sorted({p.stem for layer in LAYERS for p in (ROOT / layer / "locales").glob("*.toml")})
 
 
 def main() -> int:
+    """``extract`` creates or updates a language's catalogues in every layer; ``check`` reports
+    gaps, returning 1 if there are any."""
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     sub = parser.add_subparsers(dest="action", required=True)
     extract = sub.add_parser("extract", help="create or update a language's catalogues")

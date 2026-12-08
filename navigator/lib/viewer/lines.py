@@ -103,10 +103,12 @@ class LineScan:
     # -- the job contract SearchProgress reads ---------------------------------
 
     def stop(self) -> None:
+        """Ask the thread to stop."""
         self._stop.set()
 
     @property
     def stopped(self) -> bool:
+        """Whether :meth:`stop` was asked."""
         return self._stop.is_set()
 
     # -- what is shown ----------------------------------------------------------
@@ -117,6 +119,7 @@ class LineScan:
         return self.hits if self.tail is None else [*self.hits, self.tail]
 
     def matches(self, text: str) -> bool:
+        """Whether the line *text* is one the pattern keeps: it matches, or does not when the pattern is inverted."""
         return (self._compiled.search(text) is not None) != self.pattern.invert
 
     def spans(self, text: str) -> list[tuple[int, int]]:
@@ -208,6 +211,7 @@ class Reader:
             self.read = lambda offset, count: os.pread(fd, count, offset)
 
     def close(self) -> None:
+        """Close the reader's own descriptor, if it has one."""
         if self._fd is not None:
             import os
 

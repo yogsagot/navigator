@@ -388,6 +388,7 @@ class LinkManagerDialog(Dialog):
         self.links.cursor = max(0, min(self.links.cursor, len(rows) - 1))
 
     async def on_read_live_links(self, event: ReadLiveLinks) -> bool:
+        """Ctrl+R: read the live targets again, for a family that has them."""
         if self.family.live:
             self.spawn(self.read_live())
         return True

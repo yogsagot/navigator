@@ -21,23 +21,36 @@ EditRecord(FileRecord):
     field path: str
     #: The flag: a pinned record is never evicted or deleted.
     field pinned: bool = False
+    #: The order: larger is newer, and the list comes newest first.
     field seq: int
     #: When the file was last viewed or edited, by ``time.time()``; 0 for a
     #: record from before this was kept.  A departure: DN's record kept no time.
     field used: float = 0.0
     #: The window, ``fOrigin``/``fSize``, on a desktop ``fDeskSize`` big.
     field zoomed: bool = True
+    #: The window's left column on that desktop.
     field x: int
+    #: The window's top row on that desktop.
     field y: int
+    #: The window's width.
     field width: int
+    #: The window's height.
     field height: int
+    #: ``fDeskSize``: the width of the desktop the rectangle was on.
     field desk_width: int
+    #: ``fDeskSize``: the height of the desktop the rectangle was on.
     field desk_height: int
+    #: ``fPos``: the cursor's line.
     field line: int
+    #: ``fPos``: the cursor's column.
     field col: int
+    #: ``fDelta``: the first line shown.
     field top: int
+    #: ``fDelta``: the columns scrolled to the left.
     field left: int
+    #: Whether the editor was typing over: the opposite of ``InsMode``.
     field overwrite: bool = False
+    #: ``VertBlock``: whether blocks were marked as columns.
     field vertical_blocks: bool = False
     #: ``HiLite``: Editor > Options > *Syntax highlight*.
     field highlight: bool = True
@@ -50,14 +63,23 @@ EditRecord(FileRecord):
     #: a column block's two corners (screen cells) as ``|line:col-line:col``,
     #: empty for none.
     field block: str = ""
+    #: Whether the block was hidden: the opposite of ``fBlockVisible``.
     field block_hidden: bool = False
+    #: ``fHiliteLine``: whether the cursor's line was highlighted.
     field highlight_line: bool | None
+    #: ``fHiliteColumn``: whether the cursor's column was highlighted.
     field highlight_column: bool | None
+    #: ``fAutoIndent``: whether a new line took the one above's indent.
     field auto_indent: bool | None
+    #: ``fAutoJustify``: whether the line a wrap left was widened to the margin.
     field justify_on_wrap: bool | None
+    #: ``fAutoBrackets``: whether an opening bracket typed its closing one.
     field auto_brackets: bool | None
+    #: ``fLeftSide``: the left margin.
     field left_margin: int | None
+    #: ``fRightSide``: the right margin.
     field right_margin: int | None
+    #: ``fInSide``: the paragraph indent.
     field paragraph: int | None
     #: *Tab characters* (not DN's, nor in its record): None in a record from
     #: before it was kept, which leaves the setup's or the mask's value.
@@ -69,6 +91,8 @@ EditRecord(FileRecord):
     #: *Split preview* and its width in columns, 0 for half (not DN's):
     #: None in a record from before it was kept.
     field preview: bool | None
+    #: The split preview's width in columns, 0 for half; None in a record from
+    #: before it was kept.
     field preview_width: int | None
     unique by_path: path
     index by_seq: seq

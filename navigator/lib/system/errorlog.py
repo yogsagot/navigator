@@ -139,9 +139,11 @@ class Watchdog:
         self._thread = threading.Thread(target=self._run, name="nav-watchdog", daemon=True)
 
     def start(self) -> None:
+        """Start watching, on the daemon thread."""
         self._thread.start()
 
     def stop(self) -> None:
+        """Stop watching: the thread ends at its next poll."""
         self._stop.set()
 
     def _run(self) -> None:
@@ -159,6 +161,8 @@ class Watchdog:
                 self.report(busy)
 
     def report(self, busy: float) -> None:
+        """Write a ``STALL`` entry to ``errors.log``: how long the loop has been *busy*, the recent input, every
+        thread's stack and, if the loop answers, every task's.  Runs on the watchdog's thread."""
         try:
             recent = list(self.app.recent_events)
         except RuntimeError:  # appended to mid-copy: the loop is not stalled after all

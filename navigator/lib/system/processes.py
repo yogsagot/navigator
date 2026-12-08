@@ -111,6 +111,7 @@ class Process:
 
     @property
     def kernel_thread(self) -> bool:
+        """Whether it is a kernel thread: its command is in square brackets."""
         return self.command.startswith("[") and self.command.endswith("]")
 
 
@@ -229,6 +230,7 @@ def machine_ticks(proc: Path = PROC) -> int:
 
 
 def processors() -> int:
+    """How many processors this process may run on."""
     try:
         return len(os.sched_getaffinity(0)) or 1
     except (AttributeError, OSError):
@@ -356,6 +358,7 @@ def tree(found: Iterable[Process], by: str = "pid", descending: bool = False,
 
 
 def boot_time(proc: Path = PROC) -> float | None:
+    """When the system booted (``btime`` in ``/proc/stat``), seconds since the epoch; None when it does not say."""
     raw = _read_bytes(proc / "stat")
     if raw is None:
         return None

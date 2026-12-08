@@ -65,9 +65,12 @@ class ProjectTab:
 
     @property
     def name(self) -> str:
+        """The file's name, its last path component."""
         return PurePosixPath(str(getattr(self.place, "path", self.place))).name or str(self.place)
 
     def modified(self) -> bool:
+        """Whether the parked tab's text is unsaved or its last save has still to go back to its drive;
+        False for the tab shown, which the editor answers for."""
         if self.parked is None:
             return False
         return bool(self.parked["buffer"].modified) or self.unsent
@@ -100,6 +103,7 @@ class ProjectWindow(EditWindow):
     # -- names -------------------------------------------------------------------
 
     def project_name(self) -> str:
+        """The project folder's name."""
         path = getattr(self.place, "path", self.place)
         return PurePosixPath(str(path)).name or str(self.place)
 
@@ -136,11 +140,13 @@ class ProjectWindow(EditWindow):
         self.tabs.reveal(self.current)
 
     def refresh_tabs(self) -> None:
+        """Makes the strip's captions and the title be worked out again."""
         self.editor.revision += 1
 
     # -- the tabs ----------------------------------------------------------------
 
     def current_tab(self) -> ProjectTab | None:
+        """The tab shown, or None with none open."""
         index = self.current
         return self.project_tabs[index] if 0 <= index < len(self.project_tabs) else None
 
@@ -159,6 +165,7 @@ class ProjectWindow(EditWindow):
         return []
 
     def index_of(self, place: Any) -> int:
+        """Which tab holds *place*, or -1 when none does."""
         for index, tab in enumerate(self.project_tabs):
             if same_place(tab.place, place):
                 return index
@@ -371,26 +378,32 @@ class ProjectWindow(EditWindow):
             self.select_tab(self.project_tabs.index(kept))
 
     async def on_close_tab(self, command: CloseTab) -> bool:
+        """Closes *command*'s tab (-1: the one shown), asking first when its text is unsaved."""
         self.spawn(self.close_tab(command.index))
         return True
 
     async def on_close_all_tabs(self, command: CloseAllTabs) -> bool:
+        """Closes every tab, asking first about the unsaved ones."""
         self.spawn(self.close_tabs())
         return True
 
     async def on_close_other_tabs(self, command: CloseOtherTabs) -> bool:
+        """Closes every tab but *command*'s (the one shown when it names none)."""
         self.spawn(self.close_tabs(keep=command.index if command.index >= 0 else self.current))
         return True
 
     async def on_tab_selected(self, event: TabSelected) -> bool:
+        """A tab clicked in the strip: that file shown."""
         self.select_tab(event.index)
         return True
 
     async def on_tab_closing(self, event: TabClosing) -> bool:
+        """A tab's close mark clicked: that tab closed."""
         self.spawn(self.close_tab(event.index))
         return True
 
     async def on_tab_moved(self, event: TabMoved) -> bool:
+        """A tab dragged along the strip: the open files reordered to match."""
         self.move_tab(event.old, event.new)
         return True
 
@@ -456,6 +469,7 @@ class ProjectWindow(EditWindow):
         return found
 
     def remember_project(self) -> None:
+        """Puts this project first in File > Projects' list, as it is now."""
         from navigator.lib.config import projects
 
         projects.remember(self)
@@ -463,18 +477,22 @@ class ProjectWindow(EditWindow):
     # -- the divider ---------------------------------------------------------------
 
     def divider_column(self) -> int:
+        """The divider's column between the tree and the text, in the window."""
         return 1 + self.tree_width
 
     def divider_hit(self, x: int, y: int) -> bool:
+        """Whether window cell (*x*, *y*) is on the divider."""
         return x == self.divider_column() and 1 <= y < self.height - 1
 
     def clamp_tree(self, width: int) -> int:
+        """*width* kept between :data:`MIN_TREE` and what leaves the text (and a split preview) its narrowest."""
         # The text keeps MIN_TEXT columns, and a split preview its own too.
         preview = 2 * self.MIN_PREVIEW + 1 if self.preview else 0
         most = max(MIN_TREE, self.width - 3 - MIN_TEXT - preview)
         return max(MIN_TREE, min(most, width))
 
     def default_tree_width(self) -> int:
+        """The tree's width before the divider is moved: a quarter of the window, clamped."""
         return self.clamp_tree(max(MIN_TREE, self.width // 4))
 
     def tooltip_at(self, x: int, y: int) -> str:

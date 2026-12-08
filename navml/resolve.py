@@ -59,6 +59,7 @@ class Resolved:
 
     @property
     def filename(self) -> str:
+        """The document's file name."""
         return self.document.filename
 
     def class_of(self, block: Block) -> type:

@@ -46,10 +46,12 @@ class LineFormat(_Base):
         return True
 
     async def on_reopen_with_encoding(self, event: ReopenWithEncoding) -> bool:
+        """*Reopen with encoding*: :meth:`reopen_with_encoding` started with *event*'s encoding."""
         self.spawn(self.reopen_with_encoding(event.encoding))
         return True
 
     async def on_save_with_encoding(self, event: SaveWithEncoding) -> bool:
+        """*Save with encoding*: :meth:`save_with_encoding` started with *event*'s encoding."""
         self.spawn(self.save_with_encoding(event.encoding))
         return True
 

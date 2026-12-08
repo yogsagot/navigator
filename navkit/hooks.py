@@ -95,6 +95,7 @@ class Call:
         return key in self.data
 
     def get(self, key: str, default: Any = None) -> Any:
+        """The value *key* has in :attr:`data`, else *default*."""
         return self.data.get(key, default)
 
     def __repr__(self) -> str:
@@ -119,6 +120,7 @@ class Subscription:
     errors: int = field(default=0, repr=False)
 
     def cancel(self) -> None:
+        """Unsubscribe; nothing if already gone."""
         self.hooks.off(self)
 
     __call__ = cancel
@@ -201,6 +203,7 @@ class Hooks:
         return sub
 
     def off(self, sub: Subscription) -> None:
+        """Remove *sub*; nothing if it is no longer subscribed."""
         with self._lock:
             bucket = self._subs.get((sub.name, sub.phase))
             if bucket and sub in bucket:

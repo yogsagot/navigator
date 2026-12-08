@@ -21,6 +21,8 @@ OK, STALE, BROKEN = 0, 1, 2
 
 
 def main(argv: Sequence[str] | None = None) -> int:
+    """``python -m navml``: ``build`` regenerates (or with ``--check`` checks) the generated halves,
+    ``extract`` adds a package's untranslated text to its catalogue; returns the exit status."""
     parser = argparse.ArgumentParser(
         prog="python -m navml",
         description="Generate the Python half of a .nml component.",

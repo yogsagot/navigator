@@ -13,7 +13,9 @@ FindProgress(Dialog):
     buttons: "ok"
     closable: False
 
+    #: The directory being looked in.
     property directory: ""
+    #: How many files have been found so far.
     property count: 0
 
     StaticText:

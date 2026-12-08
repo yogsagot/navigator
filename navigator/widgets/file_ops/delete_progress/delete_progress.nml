@@ -22,12 +22,19 @@ DeleteProgress(Dialog):
     buttons: "yes-no" if root.background else "ok"
     closable: False
 
+    #: Whether the watcher can let the box go: *Background* beside *Cancel*.
     property background: False
+    #: The first line, what is being done: *Erasing the file*, *Moving to the Trash*...
     property action: ""
+    #: The entry in hand.
     property path: ""
+    #: The entries dealt with so far, skipped ones included.
     property done: 0
+    #: The entries counted to erase.
     property total: 0
+    #: Entries a second; negative while not known.
     property speed: -1.0
+    #: The seconds left; negative while not known.
     property left: -1.0
 
     StaticText:

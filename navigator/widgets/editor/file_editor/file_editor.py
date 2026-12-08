@@ -827,15 +827,18 @@ class FileEditor(Cursor, Block, Drawing, Switches, Edits, LineFormat, Mouse, Sea
 
     @computed
     def modified(self) -> bool:
+        """Whether the text differs from what was last read or saved."""
         self.revision
         return self.buffer.modified
 
     @property
     def document(self) -> Document:
+        """The edited :class:`~navigator.lib.editor.Document`, the buffer's."""
         return self.buffer.document
 
     @computed
     def line_count(self) -> int:
+        """The number of lines in the text."""
         self.revision
         return len(self.buffer.document)
 

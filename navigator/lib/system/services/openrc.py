@@ -245,6 +245,8 @@ def conf_text(unit: Unit, script: Path, text: str) -> str:
 
 
 def edit_plan(unit: Unit) -> EditPlan:
+    """*unit*'s ``/etc/conf.d`` file, seeded from its init script's settings when it is new.  Raises ``OSError``
+    for a name that is not a service's."""
     if not valid_service(unit.name):
         raise OSError(errno.EINVAL, tr("Not a service's name"), unit.name)
     path = CONF_D / unit.name

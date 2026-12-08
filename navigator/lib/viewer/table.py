@@ -178,6 +178,7 @@ class TableSource:
             self._thread.start()
 
     def stop(self) -> None:
+        """Ask the walk to stop."""
         self._stop.set()
 
     def index(self) -> None:
@@ -240,6 +241,7 @@ class TableSource:
 
     @property
     def percent(self) -> int:
+        """How far the walk has got through the file, 0 to 100; 100 once it is over."""
         return 100 if self.complete or not self.size else min(99, self.position * 100 // self.size)
 
     # -- reading -----------------------------------------------------------------------
@@ -324,6 +326,7 @@ class TableSource:
         return TableSource(self.path, dialect)
 
     def close(self) -> None:
+        """Stop the walk and close the descriptor rows are read through."""
         self._stop.set()
         if self._fd is not None:
             os.close(self._fd)
@@ -346,10 +349,12 @@ class Work:
         self._stop = threading.Event()
 
     def stop(self) -> None:
+        """Ask the thread to stop."""
         self._stop.set()
 
     @property
     def stopped(self) -> bool:
+        """Whether :meth:`stop` was asked."""
         return self._stop.is_set()
 
 
@@ -398,15 +403,19 @@ class SortedView:
 
     @property
     def count(self) -> int:
+        """How many rows the order has."""
         return len(self.order)
 
     def source_index(self, index: int) -> int:
+        """The source's index of the row shown at *index*; *index* itself outside the order."""
         return self.order[index] if 0 <= index < len(self.order) else index
 
     def record(self, index: int) -> Any:
+        """The source's record shown at *index*, or None outside the order."""
         return self.db.record(self.order[index]) if 0 <= index < len(self.order) else None
 
     def write_field(self, index: int, field: Any, text: str) -> None:
+        """F4's write of *text* into *field* of the record shown at *index*, passed to the source."""
         self.db.write_field(self.source_index(index), field, text)
 
 
@@ -457,32 +466,40 @@ class CSVTable:
 
     @property
     def count(self) -> int:
+        """How many rows have been found under the titles so far."""
         return self.source.count
 
     @property
     def complete(self) -> bool:
+        """Whether the walk has reached the end of the file."""
         return self.source.complete
 
     @property
     def percent(self) -> int:
+        """How far the walk has got, 0 to 100."""
         return self.source.percent
 
     @property
     def dialect(self) -> Dialect:
+        """How the file is cut into cells: its delimiter, quote, header and encoding."""
         return self.source.dialect
 
     def wait(self) -> None:
+        """Until the walk is over: for a thread that needs every record."""
         self.source.wait()
 
     def record(self, index: int) -> list[str] | None:
+        """Row *index* under the titles, as its cells; None when it is not found yet."""
         return self.source.row(index)
 
     @staticmethod
     def flag(record: list[str]) -> str:
+        """No delete flag: a CSV file has none."""
         return " "
 
     @staticmethod
     def raw(record: list[str], field: CSVField) -> str:
+        """The cell of *field* in *record* as the file has it; ``""`` for a row too short to have it."""
         return record[field.offset] if field.offset < len(record) else ""
 
     @classmethod
@@ -496,12 +513,15 @@ class CSVTable:
 
     @classmethod
     def memo(cls, record: list[str], field: CSVField) -> str | None:
+        """*Memo view*: the whole cell."""
         return cls.raw(record, field)
 
     def row_offset(self, index: int) -> int:
+        """Where row *index* starts in the file: what the text view opens at."""
         return self.source.row_offset(index)
 
     def close(self) -> None:
+        """Stop the walk and close the file."""
         self.source.close()
 
 

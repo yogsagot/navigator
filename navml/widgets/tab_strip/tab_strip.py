@@ -104,9 +104,11 @@ class TabStrip(ContextMenuHost, Widget):
     # -- glyphs -------------------------------------------------------------------
 
     def close_mark(self) -> str:
+        """The close mark on a tab: ``×``, or ``x`` on an ASCII glyphs."""
         return "×" if self.glyphs > 1 else "x"
 
     def unsaved_mark(self) -> str:
+        """The mark before an unsaved tab's caption: ``☼``, or ``*`` on an ASCII glyphs."""
         return "☼" if self.glyphs > 1 else "*"
 
     # -- geometry -----------------------------------------------------------------

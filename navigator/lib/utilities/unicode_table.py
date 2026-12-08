@@ -126,11 +126,14 @@ class Category:
 
     @property
     def ident(self) -> str:
+        """``kind:key``: what tells the category from every other."""
         return f"{self.kind}:{self.key}"
 
 
 @dataclass(frozen=True)
 class Block:
+    """One of Unicode's blocks: its first and last code points and its name."""
+
     first: int
     last: int
     name: str
@@ -245,10 +248,12 @@ def block_categories() -> list[Category]:
 
 
 def general_categories() -> list[Category]:
+    """A category for each of Unicode's general categories, named by its code and what it is."""
     return [Category("general", code, f"{code} {name}") for code, name in GENERAL.items()]
 
 
 def nerd_categories() -> list[Category]:
+    """A category for each Nerd Fonts icon set, by its name prefix."""
     return [Category("nerd", prefix, name) for prefix, name in NERD_SETS.items()]
 
 

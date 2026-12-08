@@ -51,6 +51,7 @@ class Filled:
     places: dict[str, tuple[int, int]] = field(default_factory=dict)
 
     def key_of(self, item: MenuItem | None) -> str | None:
+        """The key *item* was filled in for, or None for an item :func:`fill` did not put in."""
         return None if item is None else self.keys.get(id(item))
 
 

@@ -74,6 +74,7 @@ UJJAIN = 75 + 46 / 60 + 6 / 3600
 
 
 def wheel(name: str, version: str) -> zipfile.ZipFile:
+    """Download *name*'s wheel of *version* from PyPI, as an open zip file."""
     with urllib.request.urlopen(f"https://pypi.org/pypi/{name}/{version}/json", timeout=60) as response:
         release = json.load(response)
     url = next(f["url"] for f in release["urls"] if f["packagetype"] == "bdist_wheel")
@@ -97,6 +98,8 @@ def months_of(name: str, text: str) -> dict[int, list[int]]:
 
 
 def placed(table: dict[int, list[int]], first_year: int, first_day: datetime.date) -> dict[int, tuple[int, list[int]]]:
+    """*table*'s years from *first_year* on, each with the ordinal of its first day, counted on from
+    *first_day*."""
     out, day = {}, first_day.toordinal()
     for year in sorted(y for y in table if y >= first_year):
         out[year] = (day, table[year])
@@ -218,12 +221,15 @@ YEARS: tuple[tuple[int, tuple[int, ...]], ...] = (
 
 
 def module_text(years: dict[int, tuple[int, list[int]]]) -> str:
+    """The data module's text for *years*."""
     rows = "".join(f"    ({start}, ({', '.join(map(str, months))})),  # {year}\n"
                    for year, (start, months) in sorted(years.items()))
     return HEADER.format(first=min(years), last=max(years), published_last=PUBLISHED_LAST) + rows + ")\n"
 
 
 def check() -> int:
+    """``--check``: whether every year in the module has twelve months of 29 to 32 days adding up to
+    the year; 1 (naming each problem) if not."""
     namespace: dict = {}
     exec(MODULE.read_text(encoding="utf-8"), namespace)
     first, table = namespace["FIRST_YEAR"], namespace["YEARS"]
@@ -239,6 +245,8 @@ def check() -> int:
 
 
 def main() -> int:
+    """Check the rule against the years the packages agree on, then write the module with the later
+    years computed by it, unless it agrees too seldom; then :func:`check` it."""
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--check", action="store_true", help="exit 1 when the module is inconsistent")
     args = parser.parse_args()

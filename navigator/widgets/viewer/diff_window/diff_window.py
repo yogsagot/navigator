@@ -44,11 +44,13 @@ class DiffWindow(Window):
     # -- the commands --------------------------------------------------------------
 
     async def on_next_difference(self, event: NextDifference) -> bool:
+        """The next difference shown; a bell when there is none."""
         if not self.view.next_difference() and self.application is not None:
             self.application.bell()
         return True
 
     async def on_previous_difference(self, event: PreviousDifference) -> bool:
+        """The previous difference shown; a bell when there is none."""
         if not self.view.previous_difference() and self.application is not None:
             self.application.bell()
         return True
@@ -75,6 +77,7 @@ class DiffWindow(Window):
         return super().refusal(command)
 
     async def on_bar_scroll(self, event: ScrollEvent) -> bool:
+        """The scroll bar moved: the view to the row it names."""
         self.view.scroll_to(event.value)
         return True
 

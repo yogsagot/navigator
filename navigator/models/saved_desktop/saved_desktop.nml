@@ -6,6 +6,7 @@ from navkit.database import Model
 #: ``$DNDSK``.
 SavedDesktop(Model):
     table: "desktops"
+    #: The name it was saved under: ``default`` for Navigator's own.
     field name: str
     #: ``navigator.lib.config.desktop_state.snapshot``'s dict, as JSON.
     field data: str

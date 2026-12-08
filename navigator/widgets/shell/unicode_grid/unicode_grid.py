@@ -76,6 +76,7 @@ class UnicodeGrid(ListViewer):
 
     @computed
     def columns(self) -> int:
+        """How many characters a row holds: the inner width over :data:`CELL`, one at least."""
         return max(1, self.inner_width // CELL)
 
     @computed

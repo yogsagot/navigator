@@ -66,6 +66,7 @@ ORDINAL = 1_721_425
 
 
 def d(degrees: float) -> float:
+    """*degrees* as radians, reduced to one turn."""
     return math.radians(degrees % 360)
 
 
@@ -182,6 +183,8 @@ class Reckoning:
         self.uncertain: list[tuple[int, str]] = []
 
     def day(self, jde: float, what: str) -> int:
+        """The local day (a ``date`` ordinal) of the instant *jde*, noting it as uncertain, named by
+        *what*, when it falls within :data:`MARGIN` of midnight."""
         instant = ut(jde)
         ordinal, margin = local(instant, self.hours(instant))
         if margin < MARGIN:
@@ -275,6 +278,7 @@ def years(months: list[tuple[int, int, bool]], first_year: int, last_year: int) 
 
 
 def chinese_years() -> list[tuple[int, int, int, int]]:
+    """The Chinese calendar's years from ``navml.chinese_data``, as :func:`years` gives them."""
     from navml import chinese_data
 
     return [(chinese_data.FIRST_YEAR + i, start, leap, bits) for i, (start, leap, bits) in enumerate(chinese_data.YEARS)]
@@ -291,6 +295,7 @@ def beijing(jd_ut: float) -> float:
 
 
 def vietnam(jd_ut: float) -> float:
+    """Vietnam's offset from UTC in hours at *jd_ut*: China's until 1968, UTC+7 since."""
     return beijing(jd_ut) if jd_ut < _since(datetime.date(1968, 1, 1)) else 7.0
 
 
@@ -303,6 +308,7 @@ KOREA = (
 
 
 def korea(jd_ut: float) -> float:
+    """Korea's offset from UTC in hours at *jd_ut*, by the changes in :data:`KOREA`."""
     hours = 8 + 28 / 60
     for since, offset in KOREA:
         if jd_ut >= _since(since):
@@ -333,11 +339,14 @@ MODULES = {
 
 
 def module_text(title: str, how: str, table: list[tuple[int, int, int, int]]) -> str:
+    """The data module's text: *title*, *how* it was computed, and *table*'s years."""
     rows = "".join(f"    ({first}, {leap}, 0x{bits:04x}),  # {year}\n" for year, first, leap, bits in table)
     return HEADER.format(title=title, first=table[0][0], last=table[-1][0], how=how) + rows + ")\n"
 
 
 def compute(hours) -> tuple[list[tuple[int, int, int, int]], list[tuple[int, str]]]:
+    """The years reckoned in the time *hours* gives, and the days found too near midnight to be sure
+    of."""
     reckoning = Reckoning(hours)
     table = years(reckoning.months(FIRST_YEAR, LAST_YEAR), FIRST_YEAR, LAST_YEAR)
     return table, reckoning.uncertain
@@ -364,6 +373,8 @@ def verify() -> bool:
 
 
 def check(name: str) -> int:
+    """``--check``: whether the years of module *name* have sound months adding up to the year; 1
+    (naming each problem) if not."""
     path = ROOT / "navml" / f"{name}_data.py"
     namespace: dict = {}
     exec(path.read_text(encoding="utf-8"), namespace)
@@ -382,6 +393,8 @@ def check(name: str) -> int:
 
 
 def main() -> int:
+    """Verify the method against the HKO table, then (unless ``--verify``) compute and write each
+    module."""
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--check", action="store_true", help="exit 1 when a module is inconsistent")
     parser.add_argument("--verify", action="store_true", help="only compare Beijing's months with HKO's")

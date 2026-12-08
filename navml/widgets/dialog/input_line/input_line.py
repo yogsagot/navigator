@@ -157,6 +157,7 @@ class InputLine(Control):
 
     @property
     def selected_text(self) -> str:
+        """The text selected, in the text's order."""
         return "".join(self.value[index] for index in self.picked())
 
     @property
@@ -186,6 +187,7 @@ class InputLine(Control):
                 if low <= _cell_of(value, index, rtl) < high]
 
     def select_all(self) -> None:
+        """Select the whole value, the cursor at its end."""
         self.anchor, self.cursor = 0, len(self.value)
 
     def _replace_selection(self, text: str) -> None:
@@ -388,6 +390,7 @@ class InputLine(Control):
         self._replace_selection("")
 
     def copy(self, text: str) -> None:
+        """Put *text* on the clipboard; nothing for empty text or a password line."""
         app = self.application
         if text and app is not None and not self.password:
             app.copy_to_clipboard(text)
@@ -463,16 +466,19 @@ class InputLine(Control):
             self._move(index, False)
 
     def context_point(self) -> tuple[int, int]:
+        """Where the context menu opens from the keyboard: under the caret."""
         from navml.widgets.menu.context_menu.context_menu import default_point
 
         return default_point(self)
 
     async def on_context_menu(self, event: ContextMenuEvent) -> bool:
+        """A right click opens the context menu at the pointer."""
         from navml.widgets.menu.context_menu.context_menu import open_on_click
 
         return open_on_click(self, event)
 
     async def on_show_context_menu(self, command: ShowContextMenu) -> bool:
+        """The context-menu key opens it at :meth:`context_point`."""
         from navml.widgets.menu.context_menu.context_menu import open_on_key
 
         return open_on_key(self)

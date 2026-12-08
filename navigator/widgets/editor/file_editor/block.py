@@ -376,10 +376,12 @@ class Block(_Base):
         self._set_ordered(*((here, end) if first else (start, here)))
 
     async def on_block_start(self, event: BlockStart) -> bool:
+        """``cmBlockStart`` (^K^B): the block's start at the cursor (:meth:`_mark_end`)."""
         self._mark_end(first=True)
         return True
 
     async def on_block_end(self, event: BlockEnd) -> bool:
+        """``cmBlockEnd`` (^K^K): the block's end at the cursor (:meth:`_mark_end`)."""
         self._mark_end(first=False)
         return True
 
@@ -389,6 +391,7 @@ class Block(_Base):
         return True
 
     async def on_mark_word(self, event: MarkWord) -> bool:
+        """``cmMarkWord``: the word at the cursor marked as the block, whatever was marked before dropped."""
         self._unmark()
         self._mark_word()
         return True
@@ -408,12 +411,14 @@ class Block(_Base):
         return True
 
     async def on_move_block_start(self, event: MoveBlockStart) -> bool:
+        """``cmMoveBlockStart``: the cursor to the block's start (its corner, for a column block)."""
         self._moved()
         start, _ = self._ordered_ends()
         self._go_column(*start) if self.vertical_blocks else self._go(start)
         return True
 
     async def on_move_block_end(self, event: MoveBlockEnd) -> bool:
+        """``cmMoveBlockEnd``: the cursor to the block's end (its corner, for a column block)."""
         self._moved()
         _, end = self._ordered_ends()
         self._go_column(*end) if self.vertical_blocks else self._go(end)
@@ -825,14 +830,17 @@ class Block(_Base):
         return True
 
     async def on_upcase_block(self, event: UpcaseBlock) -> bool:
+        """``cmUpcaseBlock``: the block's text in upper case (:meth:`_recase`)."""
         self._recase(str.upper)
         return True
 
     async def on_lowcase_block(self, event: LowcaseBlock) -> bool:
+        """``cmLowcaseBlock``: the block's text in lower case (:meth:`_recase`)."""
         self._recase(str.lower)
         return True
 
     async def on_capitalize_block(self, event: CapitalizeBlock) -> bool:
+        """``cmCapitalizeBlock``: each word of the block capitalised (:meth:`_recase`)."""
         self._recase(capitalize)
         return True
 
@@ -873,26 +881,32 @@ class Block(_Base):
         self._go_column(number, col)
 
     async def on_up_word(self, event: UpWord) -> bool:
+        """``cmUpWord``: the word at the cursor in upper case (:meth:`_recase_here`)."""
         self._recase_here(str.upper, line=False)
         return True
 
     async def on_low_word(self, event: LowWord) -> bool:
+        """``cmLowWord``: the word at the cursor in lower case (:meth:`_recase_here`)."""
         self._recase_here(str.lower, line=False)
         return True
 
     async def on_cap_word(self, event: CapWord) -> bool:
+        """``cmCapWord``: the word at the cursor capitalised (:meth:`_recase_here`)."""
         self._recase_here(capitalize, line=False)
         return True
 
     async def on_up_string(self, event: UpString) -> bool:
+        """``cmUpString``: the cursor's line in upper case (:meth:`_recase_here`)."""
         self._recase_here(str.upper, line=True)
         return True
 
     async def on_low_string(self, event: LowString) -> bool:
+        """``cmLowString``: the cursor's line in lower case (:meth:`_recase_here`)."""
         self._recase_here(str.lower, line=True)
         return True
 
     async def on_cap_string(self, event: CapString) -> bool:
+        """``cmCapString``: each word of the cursor's line capitalised (:meth:`_recase_here`)."""
         self._recase_here(capitalize, line=True)
         return True
 

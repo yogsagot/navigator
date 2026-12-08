@@ -119,6 +119,7 @@ class LinkDialog(Dialog):
     # -- the buttons -----------------------------------------------------------
 
     async def on_pick_click(self, event: Event) -> bool:
+        """OK: remember the lines in their histories and close the box with :meth:`accept`'s answer."""
         self.record_history()
         self.close(self.accept())
         return True

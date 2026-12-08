@@ -221,6 +221,8 @@ class Navigation(_Base):
         return menu
 
     async def on_rescan(self, event: Rescan) -> bool:
+        """Ctrl+R: the tree read again when it has the focus; else the active panel, a panelized command's
+        listing by running the command again."""
         found = self.active_panel.found
         if self.tree.focused:
             self.tree.reload()
@@ -233,6 +235,7 @@ class Navigation(_Base):
 
     async def on_change_directory(self, event: ChangeDirectory) -> bool:
         # Started, not awaited, for the reason ``on_make_directory`` gives.
+        """Alt+T: *Choose Directory*'s tree, and the active panel sent where it points."""
         self.spawn(self.change_directory(search=event.search))
         return True
 
@@ -542,6 +545,8 @@ class Navigation(_Base):
                 panel.reload(key=key)
 
     async def on_go_parent(self, event: GoParent) -> bool:
+        """Ctrl+PgUp or Backspace: the active panel to the parent directory -- except a Backspace held to
+        clear the command line, which is swallowed."""
         line = self._command_line()
         if event.by_key and line is not None and line.holds_backspace():
             # The Backspace held (or tapped on) to clear the line: swallowed,

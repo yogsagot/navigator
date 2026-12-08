@@ -68,6 +68,8 @@ class Painting(_Base):
     # -- the mouse -------------------------------------------------------------
 
     async def on_mouse_click(self, event: MouseClickEvent) -> bool:
+        """The wheel scrolls; a left press, held, sends the key of the quarter the pointer is in, as DN's
+        viewer did -- or, in an editable hex view, puts the cursor on the byte clicked."""
         await super().on_mouse_click(event)
         if self.source is None:
             return False
@@ -285,6 +287,8 @@ class Painting(_Base):
         return "\n".join((str(self.path), tr_n("{count} byte", "{count} bytes", self.size, count=f"{self.size:,}")))
 
     def render(self, surface: Surface) -> None:
+        """Paints what is shown -- the filtered lines, a picture, a rendered page, text, or hex -- and says so
+        when the file's bytes are still on the way or cannot be read."""
         style = self.style
         surface.fill(0, 0, self.width, self.height, " ", style)
         if self.source is None:

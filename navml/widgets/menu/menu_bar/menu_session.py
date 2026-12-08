@@ -81,6 +81,7 @@ class MenuSession(Widget):
 
     @property
     def boxes(self) -> list[MenuBox]:
+        """The boxes open, in the order they opened."""
         return [child for child in self.children if isinstance(child, MenuBox)]
 
     def tooltip_at(self, x: int, y: int) -> str:

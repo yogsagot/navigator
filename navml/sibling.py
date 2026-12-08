@@ -110,6 +110,7 @@ class Sibling:
 
     @property
     def filename(self) -> str:
+        """The hand-written file's name."""
         return self.path.name
 
     def component(self, name: str) -> SiblingClass | None:

@@ -59,6 +59,7 @@ class Found:
     scopes: list[tuple[str, list[str]]] = field(default_factory=list)
 
     def add(self, key: str, where: str) -> None:
+        """Record that *key* is used at *where*."""
         self.keys.setdefault(key, []).append(where)
 
 
@@ -77,6 +78,7 @@ def package_directory(entry: str | Path) -> Path:
 
 
 def catalogue_path(package: Path, code: str) -> Path:
+    """*package*'s catalogue for the language *code*: ``locales/<code>.toml`` in it."""
     return package / "locales" / f"{code}.toml"
 
 
@@ -246,6 +248,7 @@ def _value(value: str | list[str]) -> str:
 
 
 def read(path: Path) -> dict:
+    """The TOML catalogue at *path*, or an empty dict when there is none."""
     if not path.is_file():
         return {}
     return tomllib.loads(path.read_text(encoding="utf-8"))

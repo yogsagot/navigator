@@ -341,6 +341,8 @@ class Utilities(_Base):
         return True
 
     async def on_empty_trash(self, event: EmptyTrash) -> bool:
+        """Disk > Empty Trash: everything in the Trash erased for good, once asked; declined with no file
+        manager window."""
         manager = self.active_manager
         if manager is None:
             return False
@@ -591,6 +593,7 @@ class Utilities(_Base):
         return True
 
     async def on_open_process_window(self, event: OpenProcessWindow) -> bool:
+        """Utilities > Process list: a new :class:`ProcessWindow` on the desktop."""
         from navigator.widgets.shell.process_window import ProcessWindow
 
         self.desktop.open(ProcessWindow())

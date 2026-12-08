@@ -62,6 +62,8 @@ class TempCopy:
     digest: bytes | None = None
 
     def through(self) -> Any:
+        """The drive the copy was fetched through and goes back through: :attr:`drive`, else the
+        drive *origin* is on."""
         return self.drive or drive_of(self.origin)
 
 
@@ -73,6 +75,7 @@ class UseSet:
     copies: list[TempCopy] = field(default_factory=list)
 
     def local_for(self, origin: Location) -> Path | None:
+        """The local copy of *origin* in this set, or None if it has none."""
         for copy in self.copies:
             if copy.origin == origin:
                 return copy.local

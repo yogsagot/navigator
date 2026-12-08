@@ -664,10 +664,12 @@ class Plugins:
         return len(self.items)
 
     def get(self, name: str) -> Record | None:
+        """The plugin called *name*, or None."""
         return next((plugin for plugin in self.items if plugin.name == name), None)
 
     @property
     def names(self) -> list[str]:
+        """Every plugin's name, in load order."""
         return [plugin.name for plugin in self.items]
 
     # -- finding -----------------------------------------------------------------------------

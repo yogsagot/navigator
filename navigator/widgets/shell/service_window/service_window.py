@@ -308,15 +308,20 @@ class ServiceWindow(Window):
         self._show()
 
     async def on_sort_chosen(self, event: SortChosen) -> bool:
+        """A column's title clicked: sorted by it, or the other way round when already."""
         self._sort_by(event.by)
         return True
 
     async def on_service_user_units(self, command: ServiceUserUnits) -> bool:
+        """Ctrl+U, *User units*: the user's own manager's units, or the system's; nothing while the box is
+        greyed."""
         if not self.user_box.disabled:
             self.user = not self.user
         return True
 
     async def on_service_all_types(self, command: ServiceAllTypes) -> bool:
+        """Ctrl+A, *All types*: timers, sockets, mounts... too, or services only; nothing while the box is
+        greyed."""
         if not self.types_box.disabled:
             self.all_types = not self.all_types
         return True
@@ -332,6 +337,7 @@ class ServiceWindow(Window):
         return await self.on_filter_services(FilterServices())
 
     async def on_clear_filter_click(self, event: Event) -> bool:
+        """The filter's clear button: the filter emptied and the keyboard on it."""
         self.filter.value = ""
         self.filter.cursor = 0
         self.filter.focus()
@@ -364,6 +370,7 @@ class ServiceWindow(Window):
 
     @property
     def selected(self) -> services.Unit | None:
+        """The unit under the cursor, or None."""
         return self.units.selected
 
     def allows(self) -> bool:
@@ -389,6 +396,7 @@ class ServiceWindow(Window):
         return True
 
     async def on_service_details(self, command: ServiceDetails) -> bool:
+        """Enter, *Details*: what the service manager says of the unit under the cursor, in a box."""
         unit = self.selected
         if unit is not None:
             self.spawn(self._details(unit))
@@ -412,6 +420,7 @@ class ServiceWindow(Window):
                      modal_height=min(tall + 6, max(10, screen_height - 2))).execute(self.application)
 
     async def on_service_journal(self, command: ServiceJournal) -> bool:
+        """F3, *Journal*: the unit's journal or log in the viewer, following its end."""
         unit = self.selected
         if unit is not None:
             from navigator.widgets.shell.service_window.journal_window import open_log
@@ -422,6 +431,7 @@ class ServiceWindow(Window):
     # -- F4: the unit's file in the editor -------------------------------------------------
 
     async def on_edit_unit_file(self, command: EditUnitFile) -> bool:
+        """F4, *Edit*: what sets the unit under the cursor up, in an editor window."""
         unit = self.selected
         if unit is not None:
             self.spawn(self._edit(unit))

@@ -97,6 +97,7 @@ class SettingsDialog(Dialog):
             await app.run_command(Help(), start=self)
 
     def page(self, tab: str) -> Widget:
+        """The page whose tab is *tab*, a plugin's included; ``KeyError`` for no such page."""
         if tab in self._added:
             return self._added[tab]
         if tab not in PAGES:

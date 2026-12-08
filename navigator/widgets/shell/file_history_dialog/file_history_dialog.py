@@ -38,6 +38,7 @@ class FileHistoryDialog(Dialog):
         return None if record is None else record.path
 
     async def on_drop_click(self, event: Event) -> bool:
+        """*Drop*: the selected file taken out of the history; the box closes once the history is empty."""
         self.records.delete_selected()
         if not self.records.items:
             self.close(None)

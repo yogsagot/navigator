@@ -68,6 +68,7 @@ def register_places(provider: Callable[[], list[tuple[str, str]]], owner: str = 
 
 
 def unregister_places(provider: Callable[[], list[tuple[str, str]]]) -> None:
+    """Take back *provider*, given to :func:`register_places`."""
     PLACE_PROVIDERS[:] = [each for each in PLACE_PROVIDERS if each[0] is not provider]
 
 
@@ -286,6 +287,7 @@ def _forget() -> None:
 
 
 def find_bookmark(path: Path | str) -> Bookmark | None:
+    """The bookmark for *path*, or None."""
     return Bookmark.get(path=key_of(path))
 
 

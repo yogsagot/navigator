@@ -268,6 +268,7 @@ class UsageWindow(Window):
         return True
 
     async def on_go_to_usage(self, command: GoToUsage) -> bool:
+        """*Go*: the active panel to the entry under the cursor (``..``: the directory shown), the window closed."""
         selected = self.entries.selected
         self.go(self.here if selected is UP else selected, close=True)
         return True
@@ -304,6 +305,8 @@ class UsageWindow(Window):
     # -- F8 ---------------------------------------------------------------------------
 
     async def on_delete(self, command: Delete) -> bool:
+        """Del: the entry under the cursor erased by the file manager; nothing on ``..``, with no panel, or
+        while scanning."""
         node = self.entries.selected
         if (not isinstance(node, dirusage.UsageNode) or self.manager is None
                 or self.manager.parent is None or self.scanning):

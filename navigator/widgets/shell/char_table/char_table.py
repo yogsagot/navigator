@@ -102,6 +102,7 @@ class CharTable(Widget):
         return True
 
     async def on_double_click(self, event: DoubleClickEvent) -> bool:
+        """A left double click: the character under the pointer chosen (:class:`ChosenEvent`)."""
         if event.button != "left":
             return False
         self._move(event.x, event.y)

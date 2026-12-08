@@ -20,10 +20,12 @@ WriteWin(Dialog):
     buttons: "ok"
     closable: False
 
+    #: The message, centred: *Reading file*, *Writing file* and the like.
     property notice: ""
     #: How far the work has got, and how far it goes; a total of 0 is not
     #: known, and shows neither gauge nor percentage.
     property position: 0
+    #: How far the work goes; 0 when that is not known.
     property total: 0
     #: False for work that cannot stop half way -- a file written in place --
     #: which takes *Cancel* away and lets Esc and Enter do nothing.

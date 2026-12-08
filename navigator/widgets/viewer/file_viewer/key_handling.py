@@ -24,6 +24,8 @@ class KeyHandling(_Base):
     # -- keys ------------------------------------------------------------------
 
     async def on_key(self, event: KeyEvent) -> bool:
+        """The movement keys, by what is shown: the filtered lines, a rendered page, text, the dump, or hex
+        (where an editable view takes typed bytes first); Ctrl+PgUp and Ctrl+PgDn go to either end in all."""
         if self.source is None:
             return False
         name = event.name

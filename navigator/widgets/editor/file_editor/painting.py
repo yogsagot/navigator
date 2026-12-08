@@ -167,6 +167,7 @@ class Painting(_Base):
     # -- painting ------------------------------------------------------------------
 
     def cursor_position(self) -> tuple[int, int] | None:
+        """Where the terminal's cursor stands (:meth:`cursor_cell`), or None when it is outside the area."""
         x, y = self.cursor_cell()
         if 0 <= x < self.width and 0 <= y < self.height:
             return x, y

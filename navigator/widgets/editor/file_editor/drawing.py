@@ -184,6 +184,7 @@ class Drawing(_Base):
     # -- Ctrl+J 0: macros ------------------------------------------------------------
 
     async def on_select_macro(self, event: SelectMacro) -> bool:
+        """``cmSelectMacro``: :meth:`select_macro` started."""
         self.spawn(self.select_macro())
         return True
 

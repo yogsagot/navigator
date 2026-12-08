@@ -662,6 +662,7 @@ class Navigator(Application):
         return True
 
     async def on_toggle_console(self, event: ToggleConsole) -> bool:
+        """Ctrl+O: put the windows away to show the console, or bring them back."""
         self.shell.toggle_console()
         return True
 
@@ -1048,6 +1049,8 @@ def open_database(path: Path | None = None) -> None:
 
 
 def main(argv: list[str] | None = None) -> int:
+    """The ``nav`` command on *argv* (``sys.argv``'s by default): ``nav plugin VERB``, or Navigator itself.
+    Returns the exit status."""
     arguments = sys.argv[1:] if argv is None else argv
     # ``nav plugin VERB ...`` -- not ``nav plugin``, a directory of that name.
     if arguments[:1] == ["plugin"]:

@@ -31,12 +31,15 @@ class UserMenu(_Base):
     # -- F2: the user menu (navigator.lib.config.usermenu) ------------------------------------
 
     async def on_menu_file_edit(self, event: MenuFileEdit) -> bool:
+        """Options > Global menu definition, ``cmMenuFileEdit``: the global ``menu.ini`` in an editor."""
         from navigator.lib.config.associations import MENU
 
         self.spawn(self.edit_associations(MENU))
         return True
 
     async def on_local_menu_file_edit(self, event: LocalMenuFileEdit) -> bool:
+        """Options > Local menu definition: the active panel's ``.navigator-menu.ini`` in an editor, made on its
+        first save."""
         from navigator.lib.config.usermenu import LOCAL_NAME
 
         self.spawn(self.edit_menu_file(self._menu_directory() / LOCAL_NAME))

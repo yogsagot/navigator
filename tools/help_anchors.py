@@ -64,6 +64,8 @@ def fix(page: Path, language: Path) -> tuple[str, list[str]]:
 
 
 def main(argv: list[str] | None = None) -> int:
+    """Rewrite the anchors of the pages in the languages named (every translation by default); with
+    ``--check`` write nothing and return 1 when a page would change."""
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("languages", nargs="*", metavar="CODE")
     parser.add_argument("--check", action="store_true", help="write nothing; exit 1 when a page would change")

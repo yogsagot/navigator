@@ -66,6 +66,8 @@ class Archives(_Base):
         return True
 
     async def archive_files(self, panel: Panel) -> None:
+        """Shift+F1: *panel*'s selection copied into a new archive, after the Archive dialog asks for its name
+        and kind."""
         from navigator.widgets.file_ops.archive_dialog import ArchiveDialog
 
         app = self.application

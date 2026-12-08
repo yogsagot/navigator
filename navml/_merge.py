@@ -120,6 +120,9 @@ class ComponentFinder(importlib.abc.MetaPathFinder):
     def find_spec(
         self, fullname: str, path: Sequence[str] | None = None, target: Any = None
     ) -> importlib.machinery.ModuleSpec | None:
+        """A spec for a registered package's component module with a ``<name>_nml.py`` beside it:
+        both halves through :class:`RebaseLoader`, markup only through :class:`GeneratedLoader`;
+        None for anything else."""
         package, _, name = fullname.rpartition(".")
         # `path is None' is the cheaper of the two and fails for every
         # top-level import, so it goes first: this runs for every import in
@@ -166,6 +169,7 @@ class ComponentFinder(importlib.abc.MetaPathFinder):
         return spec
 
     def invalidate_caches(self) -> None:  # pragma: no cover - nothing cached
+        """Nothing: the finder caches nothing."""
         pass
 
     def __repr__(self) -> str:
@@ -202,9 +206,13 @@ class RebaseLoader(importlib.abc.Loader):
         return getattr(self._inner, name)
 
     def create_module(self, spec: importlib.machinery.ModuleSpec) -> ModuleType | None:
+        """The inner loader's module."""
         return self._inner.create_module(spec)
 
     def exec_module(self, module: ModuleType) -> None:
+        """Run the hand-written module, then splice its component class onto the generated one as
+        its base (after any mixins), refusing a missing class or a base that would drop out of the
+        MRO."""
         self._inner.exec_module(module)
         generated = importlib.import_module(self._generated_name)
         name = _component_name(generated)
@@ -311,9 +319,12 @@ class GeneratedLoader(importlib.abc.Loader):
         self._generated_name = generated_name
 
     def create_module(self, spec: importlib.machinery.ModuleSpec) -> ModuleType | None:
+        """None: the default module."""
         return None
 
     def exec_module(self, module: ModuleType) -> None:
+        """Copy the generated module's public names (its ``__all__``) and docstring across and
+        re-home the component class here."""
         generated = importlib.import_module(self._generated_name)
         name = _component_name(generated)
         exported = getattr(generated, "__all__", None)

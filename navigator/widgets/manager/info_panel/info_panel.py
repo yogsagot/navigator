@@ -252,6 +252,7 @@ class InfoPanel(Widget):
         return max(0, len(self.lines() if lines is None else lines) - self.rows)
 
     def scroll_to(self, top: int) -> None:
+        """Scroll so that line *top* is the first shown, kept between the first line and :meth:`last_top`."""
         self.top = max(0, min(top, self.last_top()))
 
     def shown(self) -> list[tuple[str, bool]]:

@@ -645,6 +645,7 @@ class Edits(_Base):
         return True
 
     async def on_delete_to_end(self, event: DeleteToEnd) -> bool:
+        """``cmDeltoEOLN`` (^Q^Y): the cursor's line deleted from the cursor to its end, as one undo step."""
         index, past = self._index()
         text = self._text()
         if past or index >= len(text):
@@ -655,6 +656,7 @@ class Edits(_Base):
         return True
 
     async def on_undo(self, event: Undo) -> bool:
+        """``cmUndo``: the last edit taken back, the cursor where it was made."""
         self._edit_here()
         before = self.buffer.undo()
         if before is not None:
@@ -690,6 +692,8 @@ class Edits(_Base):
     # -- keys the table cannot name ------------------------------------------------
 
     async def on_key(self, event: KeyEvent) -> bool:
+        """A printable key typed at the cursor (:meth:`type_text`), and handed to the language server as a
+        possible trigger; Esc puts away the Find bar while its matches are lit."""
         if event.is_printable:
             self.type_text(event.char)
             # A language server's trigger (``.``, ``(``): completion or the
@@ -704,6 +708,7 @@ class Edits(_Base):
         return False
 
     async def on_paste(self, event: PasteEvent) -> bool:
+        """A bracketed paste inserted at the cursor (:meth:`insert_text`)."""
         if event.text:
             self.insert_text(event.text)
         return True

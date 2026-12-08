@@ -7,12 +7,20 @@ from navkit.database import Model
 #: One row a kind -- ``editor``.
 WindowBounds(Model):
     table: "window_bounds"
+    #: Which kind of window: ``editor``.
     field kind: str
+    #: Whether the window was zoomed.
     field zoomed: bool = False
+    #: The window's left column on that desktop.
     field x: int = 0
+    #: The window's top row on that desktop.
     field y: int = 0
+    #: The window's width.
     field width: int = 0
+    #: The window's height.
     field height: int = 0
+    #: The width of the desktop the rectangle was on.
     field desk_width: int = 0
+    #: The height of the desktop the rectangle was on.
     field desk_height: int = 0
     unique by_kind: kind

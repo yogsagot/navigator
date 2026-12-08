@@ -11,6 +11,7 @@ RecentLink(Model):
     table: "recent_links"
     #: The protocol: ``sftp``, and later ``ftp``, ``smb``.
     field scheme: str
+    #: The host name or address connected to.
     field host: str
     #: Empty for the system's (or ``~/.ssh/config``'s).
     field user: str

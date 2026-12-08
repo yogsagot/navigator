@@ -61,6 +61,7 @@ def _mentions_mixins(path: Path) -> bool:
 
 
 def surface_path(path: Path) -> Path:
+    """Where *path*'s generated ``<stem>_surface.pyi`` goes: beside it."""
     return path.with_name(f"{path.stem}{SUFFIX}")
 
 

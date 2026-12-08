@@ -100,14 +100,18 @@ CONF_LINE = 3
 
 
 def valid_service(name: str) -> bool:
+    """Whether *name* may be an init script's: letters, digits and ``._@:+-``, not starting with a dot or a
+    dash, at most 255 long."""
     return len(name) <= 255 and SERVICE_NAME.fullmatch(name) is not None
 
 
 def init_dir() -> Path | None:
+    """The directory the init scripts are in (:data:`INIT_DIRS`), or None."""
     return next((where for where in INIT_DIRS if where.is_dir()), None)
 
 
 def refusal() -> str:
+    """Why SysVinit is not this system's service manager, or ``""``."""
     from navkit.i18n import tr
 
     if init_dir() is None:
@@ -166,6 +170,7 @@ def shutdown_only(fields: dict[str, str]) -> bool:
 
 
 def describe(fields: dict[str, str]) -> str:
+    """The description an init script's header *fields* give, or ``""``."""
     return fields.get("Short-Description") or fields.get("description") or fields.get("Description", "")
 
 
@@ -265,6 +270,7 @@ def states() -> dict[str, tuple[str, str]]:
 
 
 def gather(user: bool = False, all_types: bool = False) -> list[Unit]:
+    """Every init script as a service, with its state, start-up and description."""
     known = states()
     found = []
     for name, path in scripts().items():
@@ -283,6 +289,8 @@ def enabler() -> str | None:
 
 
 def verbs() -> tuple[str, ...]:
+    """What may be done to a service here: the scripts' own actions, and enable/disable when there is a tool
+    for them (:func:`enabler`)."""
     return SCRIPT_VERBS + (("enable", "disable") if enabler() else ())
 
 
@@ -320,6 +328,8 @@ def act(unit: Unit, verb: str) -> None:
 
 
 def details(unit: Unit) -> str:
+    """*unit*'s name and description, what its script's ``status`` says, its start-up, its LSB header's
+    ordering fields and the script's path.  Raises ``OSError`` for a name with no script."""
     from navkit.i18n import tr
 
     script = scripts().get(unit.name) if valid_service(unit.name) else None
@@ -348,6 +358,7 @@ def details(unit: Unit) -> str:
 
 
 def log(unit: Unit) -> LogFile:
+    """What F3 follows for *unit*: ``/var/log/<name>.log`` when there is one, else the system log."""
     own = LOG_DIR / f"{unit.name}.log"
     if valid_service(unit.name) and own.is_file():
         return LogFile(own, guessed=True)
@@ -364,6 +375,8 @@ def settings_file(name: str, script: str) -> Path | None:
 
 
 def edit_plan(unit: Unit) -> EditPlan:
+    """What F4 opens for *unit*: the settings file its script reads (seeded from the script when new), else the
+    script itself, with a warning.  Raises ``OSError`` for a name with no script."""
     from navkit.i18n import tr
 
     from navigator.lib.system.services.openrc import conf_text

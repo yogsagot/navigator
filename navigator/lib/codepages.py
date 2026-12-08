@@ -32,6 +32,8 @@ from navkit.i18n import tr
 
 
 class CodePage(NamedTuple):
+    """A character set Navigator offers: its codec, how menus and frames name it, and where it is listed."""
+
     #: The codec's name, as Python looks it up and ``navigator.ini`` keeps it.
     key: str
     #: The short name the bottom frame and the option strip show.
@@ -146,6 +148,7 @@ _BY_KEY = {page.key: page for page in CODEPAGES}
 
 
 def find(key: str) -> CodePage | None:
+    """The code page whose codec is *key*, or None."""
     return _BY_KEY.get(key)
 
 

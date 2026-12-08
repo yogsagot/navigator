@@ -18,14 +18,19 @@ CountProgress(Dialog):
 
     #: The directory being counted; shown only when there are *several*.
     property directory: ""
+    #: Whether more than one directory is being counted.
     property several: False
     #: What has been met in the directory being counted now.
     property here_size: 0
+    #: The files met in it.
     property here_files: 0
+    #: The directories met in it.
     property here_directories: 0
     #: What has been met across every directory counted so far.
     property size: 0
+    #: The files met in them all.
     property files: 0
+    #: The directories met in them all.
     property directories: 0
 
     #: In the labels' column, the path after it.

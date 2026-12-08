@@ -20,6 +20,8 @@ __all__ = ["Row", "gather"]
 
 @dataclass
 class Row:
+    """One plugin as Options > Plugins and ``nav plugin list`` show it: this run's state and the next start's."""
+
     id: str
     name: str
     #: The version the next start loads ("" when it loads none); else this run's.
@@ -49,6 +51,7 @@ class Row:
 
     @property
     def enabled_next(self) -> bool:
+        """Whether the next start loads it: neither turned off nor removed."""
         return self.next not in ("off", "removed")
 
     @property

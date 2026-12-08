@@ -61,6 +61,7 @@ class CommitWindow(Window):
     # -- reading ------------------------------------------------------------------------
 
     def reload(self) -> None:
+        """Read the repository's status again on a thread; nothing without a repository."""
         if self.repo is None:
             return
         self._reads += 1
@@ -155,6 +156,8 @@ class CommitWindow(Window):
             self.reload()
 
     async def toggle_stage(self) -> None:
+        """Stage the selected file, or every file under the selected heading; unstage it where it is
+        staged."""
         row = self.changes.selected
         if row is None or self.repo is None:
             return
@@ -165,6 +168,7 @@ class CommitWindow(Window):
         await self._git(lambda: repo.stage(paths) if staging else repo.unstage(paths))
 
     async def stage_all(self, staging: bool) -> None:
+        """Stage every change not staged yet, or (*staging* false) unstage everything staged."""
         if self.repo is None:
             return
         repo = self.repo
@@ -176,6 +180,9 @@ class CommitWindow(Window):
             await self._git(lambda: repo.unstage(paths))
 
     async def show_diff(self) -> None:
+        """Open the file under the cursor side by side with its other version: HEAD's against the
+        index's when staged, the index's against the work tree's otherwise, nothing against an
+        untracked file."""
         from navigator_plugin_git.git_diff import open_diff
 
         change = self.changes.current_file
@@ -201,6 +208,7 @@ class CommitWindow(Window):
             await Dialog(title=tr("Git"), prompt=escape_caption(str(error)), buttons="ok").execute(self.application)
 
     async def edit_file(self) -> None:
+        """Open the file under the cursor in the editor; a bell for a deleted one."""
         from navigator.lib.config.file_history import open_editor
 
         change = self.changes.current_file
@@ -257,6 +265,8 @@ class CommitWindow(Window):
         self.reload()
 
     async def commit(self) -> None:
+        """Commit what is staged with the message (amending when the box is checked), clear the
+        message and read the status again; a git error is shown in a box."""
         if self.repo is None or self.commit_button.disabled:
             if self.application is not None:
                 self.application.bell()
@@ -281,11 +291,13 @@ class CommitWindow(Window):
         return True
 
     async def on_sort_chosen(self, event: Any) -> bool:
+        """Swallow a click on a column title: the list has no other order."""
         return True
 
     # -- kept on a saved desktop --------------------------------------------------------
 
     def saved_state(self) -> dict[str, Any]:
+        """What a saved desktop keeps of the window: the repository's root."""
         return {"root": str(self.repo.root) if self.repo else ""}
 
 

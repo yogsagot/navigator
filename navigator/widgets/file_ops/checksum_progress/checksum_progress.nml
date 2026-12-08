@@ -14,10 +14,15 @@ ChecksumProgress(Dialog):
     buttons: "ok"
     closable: False
 
+    #: The file being read.
     property current: ""
+    #: The bytes of them all read so far.
     property position: 0
+    #: The bytes of them all.
     property total: 0
+    #: How many files are done.
     property files_done: 0
+    #: How many files there are.
     property files_total: 0
 
     Spinner:

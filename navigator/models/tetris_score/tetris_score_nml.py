@@ -27,14 +27,14 @@ class TetrisScore(Model):    # tetris_score.nml:7
     __table__ = "tetris_scores"
     __fields__ = (
         _Field("style", str, ''),    # tetris_score.nml:10
-        _Field("name", str, ''),    # tetris_score.nml:11
-        _Field("start", int, 0),    # tetris_score.nml:13
-        _Field("end", int, 0),    # tetris_score.nml:14
-        _Field("score", int, 0),    # tetris_score.nml:15
-        _Field("seq", int, 0),    # tetris_score.nml:17
+        _Field("name", str, ''),    # tetris_score.nml:12
+        _Field("start", int, 0),    # tetris_score.nml:14
+        _Field("end", int, 0),    # tetris_score.nml:16
+        _Field("score", int, 0),    # tetris_score.nml:18
+        _Field("seq", int, 0),    # tetris_score.nml:20
     )
     __indexes__ = (
-        _Index("by_style", ('style', 'score')),    # tetris_score.nml:18
+        _Index("by_style", ('style', 'score')),    # tetris_score.nml:21
     )
 
     #: What the table is made from, and the fingerprint _navml_schema
@@ -49,12 +49,18 @@ class TetrisScore(Model):    # tetris_score.nml:7
 
     #: ``tetris`` or ``pentix``.
     style: str    # tetris_score.nml:10
-    name: str    # tetris_score.nml:11
+
+    #: The player's name, at most 30 characters.
+    name: str    # tetris_score.nml:12
 
     #: The level the game began at and the one it ended at.
-    start: int    # tetris_score.nml:13
-    end: int    # tetris_score.nml:14
-    score: int    # tetris_score.nml:15
+    start: int    # tetris_score.nml:14
+
+    #: The level the game ended at.
+    end: int    # tetris_score.nml:16
+
+    #: The points scored: larger is better.
+    score: int    # tetris_score.nml:18
 
     #: Larger is newer: the tie-break, older first.
-    seq: int    # tetris_score.nml:17
+    seq: int    # tetris_score.nml:20

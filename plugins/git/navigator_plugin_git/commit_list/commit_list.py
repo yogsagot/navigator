@@ -32,6 +32,8 @@ LANE_COLOURS = 6
 
 @dataclass(frozen=True)
 class LogRow:
+    """One row of the Log: a commit, and the graph's cells beside it."""
+
     commit: Commit
     graph: Row | None = None
 
@@ -69,6 +71,7 @@ class CommitList(ColumnList):
         self.show_graph = True
 
     def titles(self) -> tuple[str, ...]:
+        """The column titles: subject, author, date and hash."""
         return (tr("Subject"), tr("Author"), tr("Date"), tr("Hash"))
 
     def cells(self, row: LogRow) -> list[tuple[str, bool]]:

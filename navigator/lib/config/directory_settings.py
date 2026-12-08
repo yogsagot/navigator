@@ -37,6 +37,7 @@ CURSORS = 2000
 
 
 def mode() -> str:
+    """File Manager Setup's *remember directories* setting: which directories keep their own settings."""
     from navigator.settings import SETTINGS
 
     return SETTINGS.file_manager.remember_directories
@@ -155,6 +156,7 @@ def remember(key: str, kept: dict[str, Any], subdirs: bool | None = None) -> Non
 
 
 def forget(key: str) -> None:
+    """Drop the settings kept for the directory *key*."""
     from navigator.models.directory_settings import DirectorySettings
 
     DirectorySettings.delete_where(path=key)

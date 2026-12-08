@@ -79,6 +79,7 @@ def refusal_reason() -> str:
 
 
 def available() -> bool:
+    """Whether there are services to list: :func:`refusal_reason` has nothing to say."""
     return not refusal_reason()
 
 
@@ -116,6 +117,8 @@ def act(unit: Unit, verb: str) -> None:
 
 
 def details(unit: Unit) -> str:
+    """What the manager says of *unit* (Enter's details box), as the backend that read it puts it.  Raises
+    ``OSError``."""
     return backend_of(unit).details(unit)
 
 

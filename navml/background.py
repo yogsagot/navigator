@@ -31,6 +31,7 @@ class Outcome:
         self.error = error
 
     def result(self) -> Any:
+        """The value, or raise the exception the work raised."""
         if self.error is not None:
             raise self.error
         return self.value

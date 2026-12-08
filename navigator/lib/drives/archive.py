@@ -188,6 +188,8 @@ def register_reader(kind: str, sniff: Callable[[Path, bytes], bool], open: Calla
 
 
 def unregister_reader(kind: str) -> None:
+    """The reader for archives of *kind* taken away again, with its file masks: the undoing of
+    :func:`register_reader`."""
     from navigator.lib.appearance import filetypes
 
     READERS[:] = [reader for reader in READERS if reader.kind != kind]
@@ -1283,6 +1285,7 @@ _HOLDERS: dict[Location, set[int]] = {}
 
 
 def find(outer: Location) -> ArchiveDrive | None:
+    """The archive at *outer* if it is open already, else None."""
     with _LOCK:
         return _OPEN.get(outer)
 
@@ -1381,6 +1384,8 @@ def _register(outer: Location, drive: ArchiveDrive) -> ArchiveDrive:
 
 
 def hold(outer: Location, holder: object) -> None:
+    """*holder* (a panel) counted in *outer*'s archive, so it stays open until :func:`leave` lets go of
+    the last one."""
     with _LOCK:
         _HOLDERS.setdefault(outer, set()).add(id(holder))
 
@@ -1421,6 +1426,7 @@ def release_unused(in_use: set[Location]) -> None:
 
 
 def close_all() -> None:
+    """Every open archive closed, held or not: what quitting does, on a thread."""
     release_unused(set())
 
 

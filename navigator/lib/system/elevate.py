@@ -153,6 +153,7 @@ class Elevation:
 
     @property
     def running(self) -> bool:
+        """Whether the root helper is up: started, still running and ready for calls."""
         return self._process is not None and self._process.poll() is None and self._ready
 
     _ready = False
@@ -161,6 +162,8 @@ class Elevation:
     _closing = False
 
     def argv(self, tool: str) -> list[str]:
+        """The command line that starts the root helper through *tool* (``sudo`` or ``pkexec``), or
+        :attr:`command` when a test set one."""
         # ``-B``: nothing imported as root writes a ``.pyc`` -- it would be
         # root's, in the user's tree (or site-packages), and outlive this.
         helper = [sys.executable, "-I", "-B", "-c", _BOOT]
@@ -290,6 +293,8 @@ class Elevation:
         return value
 
     def call_data(self, op: str, payload: bytes = b"", **args: Any) -> tuple[Any, bytes]:
+        """One step as root, as :meth:`call` is, with the bytes the helper sent back beside its answer.  ``OSError``
+        when root access is not open, the helper ended, or the step failed there."""
         with self._lock:
             if self._closing or not self.running or self._channel is None:
                 raise OSError(errno.EACCES, tr("Root access is not open"), args.get("path"))
@@ -341,6 +346,7 @@ class Elevation:
             self._held += 1
 
     def unhold(self) -> None:
+        """Let go of a file :meth:`hold` kept open."""
         with self._lock:
             self._held = max(0, self._held - 1)
 

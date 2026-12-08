@@ -107,6 +107,7 @@ class PanelOptions(_Base):
 
     async def on_select_group(self, event: SelectGroup) -> bool:
         # Started, not awaited, for the reason ``on_make_directory`` gives.
+        """Gray ``+``: ask for a mask, then tag what it matches (:meth:`select_group`)."""
         self.spawn(self.select_group(select=True, invert=event.invert))
         return True
 

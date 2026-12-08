@@ -198,12 +198,24 @@ class HeadlessTerminal:
         self.is_tty = False
         self.input_fd = -1
 
-    def start(self) -> None: ...
-    def stop(self) -> None: ...
-    def set_title(self, title: str) -> None: ...
-    def read(self, size: int = 0) -> bytes: return b""
-    def write(self, text: str) -> None: ...
-    def flush(self) -> None: ...
+    def start(self) -> None:
+        """Nothing: there is no tty."""
+
+    def stop(self) -> None:
+        """Nothing: there is no tty."""
+
+    def set_title(self, title: str) -> None:
+        """Nothing: there is no title."""
+
+    def read(self, size: int = 0) -> bytes:
+        """No bytes: no input ever comes."""
+        return b""
+
+    def write(self, text: str) -> None:
+        """Nothing: the frame is read from the buffer."""
+
+    def flush(self) -> None:
+        """Nothing: nothing was written."""
 
 
 def sized(text: str, size: int) -> bytes:
@@ -226,6 +238,8 @@ def pinned(*paths: Path) -> None:
 
 
 def populate(directory: Path) -> None:
+    """Fill *directory* with the scenes' pinned tree: the files at their sizes and texts, the modes
+    and times fixed."""
     def fill(where: Path, entries: dict[str, int | None]) -> None:
         for name, size in entries.items():
             path = where / name
@@ -1816,6 +1830,7 @@ def paint(
 
 
 def as_text(buffer: ScreenBuffer) -> str:
+    """The screen's characters, one line a row, trailing spaces cut."""
     rows = (
         "".join(buffer.get(x, y)[0] or "" for x in range(buffer.width)).rstrip()
         for y in range(buffer.height)
@@ -1824,6 +1839,7 @@ def as_text(buffer: ScreenBuffer) -> str:
 
 
 def readme_block(text: str, width: int, height: int) -> str:
+    """The README's text between the markers: the picture, and *text* in a collapsed block."""
     return (
         f"{BEGIN}\n"
         f"![Navigator, {width}x{height}]({IMAGE_URL})\n\n"
@@ -1835,6 +1851,8 @@ def readme_block(text: str, width: int, height: int) -> str:
 
 
 def with_block(readme: str, block: str) -> str:
+    """*readme* with *block* in place of what stands between the markers; exits when there are none.
+    """
     pattern = re.compile(re.escape(BEGIN) + ".*?" + re.escape(END), re.DOTALL)
     if not pattern.search(readme):
         sys.exit(f"{README.name}: no {BEGIN} ... {END} markers to write between")
@@ -2002,6 +2020,7 @@ def box_lines(arms: dict[str, int], x: float, y: float) -> list[tuple[float, flo
 
 
 def hex_of(rgb: tuple[int, int, int]) -> str:
+    """*rgb* as ``#rrggbb``."""
     return "#{:02x}{:02x}{:02x}".format(*rgb)
 
 
@@ -2012,6 +2031,8 @@ def colours(style: Style, info: TerminalInfo) -> tuple[str, str]:
 
 
 def as_svg(buffer: ScreenBuffer, info: TerminalInfo) -> str:
+    """The screen as an SVG picture: the backgrounds, the box-drawing lines as strokes, and the
+    text."""
     width, height = buffer.width * CELL_W, buffer.height * CELL_H
     backgrounds, strokes, texts = [], [], []
     for row in range(buffer.height):
@@ -2143,6 +2164,8 @@ def outputs_of(
 
 
 def main(argv: list[str] | None = None) -> int:
+    """Paint the scenes asked for and write those that changed, or with ``--check`` return 1 when
+    any is stale."""
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--theme", default="default", help="colour scheme (default: %(default)s)")
     parser.add_argument("--size", default=None, help="WIDTHxHEIGHT of the terminal (default: the scene's, 80x24)")

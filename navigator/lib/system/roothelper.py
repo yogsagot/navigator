@@ -94,14 +94,18 @@ def console_environment(passwd: Any, sent: dict[str, str]) -> dict[str, str]:
 
 
 def pack_stat(st: os.stat_result) -> list[Any]:
+    """*st* as JSON can carry it: its ten fields, and the extra ones it has by name."""
     return [list(st), {name: getattr(st, name) for name in STAT_EXTRA if hasattr(st, name)}]
 
 
 def unpack_stat(value: list[Any]) -> os.stat_result:
+    """The ``os.stat_result`` :func:`pack_stat` made *value* of."""
     return os.stat_result(tuple(value[0]), value[1])
 
 
 def send(stream: IO[bytes], message: dict[str, Any], payload: bytes = b"") -> None:
+    """Write *message* and its *payload* to *stream* as one frame -- a four-byte length, the JSON, the payload
+    (its ``size`` added to the message) -- and flush."""
     if payload:
         message = {**message, "size": len(payload)}
     body = json.dumps(message).encode()
@@ -647,6 +651,8 @@ def _end_console(pid: int, directory: str) -> None:
 
 
 def serve(reader: IO[bytes], writer: IO[bytes]) -> None:
+    """Answer the requests read from *reader* on *writer* until the end; the journals followed and consoles
+    run as root end with it."""
     helper = _Helper()
     try:
         _serve(helper, reader, writer)
@@ -707,6 +713,7 @@ def _serve(helper: _Helper, reader: IO[bytes], writer: IO[bytes]) -> None:
 
 
 def main() -> None:
+    """The helper's entry point: serve on standard input and output."""
     serve(sys.stdin.buffer, sys.stdout.buffer)
 
 

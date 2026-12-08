@@ -449,13 +449,17 @@ class ConsoleScreen:
 
     @property
     def columns(self) -> int:
+        """The screen's width in cells."""
         return self.screen.columns
 
     @property
     def lines(self) -> int:
+        """The screen's height in lines."""
         return self.screen.lines
 
     def resize(self, columns: int, lines: int) -> None:
+        """Make the screen *columns* by *lines* (at least one of each), marking every line to be
+        painted again."""
         columns, lines = max(1, columns), max(1, lines)
         if (columns, lines) == (self.screen.columns, self.screen.lines):
             return
@@ -490,6 +494,8 @@ class ConsoleScreen:
             self._synced = False
 
     def reset(self) -> None:
+        """Clear the screen and its modes back to a fresh terminal's, marking every line to be
+        painted again."""
         self.screen.reset()
         self.screen.dirty.update(range(self.screen.lines))
         self._synced = False

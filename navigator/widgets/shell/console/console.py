@@ -184,6 +184,7 @@ class Console(ScreenView):
         self.subshell.run(command, cwd)
 
     def stop(self) -> None:
+        """Ends the shell, and the user's own too while a root shell stands in for it."""
         self.subshell.stop()
         if self.subshell is not self.user_subshell:
             self.user_subshell.stop()

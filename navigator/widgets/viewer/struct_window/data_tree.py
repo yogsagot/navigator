@@ -272,6 +272,7 @@ class DataTree(TreeView):
         return [(": ", "punct"), (pieces[0] if pieces else "", self.value_part(node))]
 
     def value_part(self, node: Node) -> str:
+        """The style part *node*'s value is painted in: its kind, ``string`` for a kind with no part of its own."""
         return node.kind if node.kind in self.parts else "string"
 
     def render_row(self, surface: Surface, y: int, index: int, item: TreeRow) -> None:
@@ -349,6 +350,7 @@ class DataTree(TreeView):
         return node.text[:structured.VALUE_LIMIT] if cut else ""
 
     def path_text(self) -> str:
+        """The selected node's path from the document's root, empty with none selected."""
         node = self.selected_data
         return structured.path(node) if node is not None else ""
 

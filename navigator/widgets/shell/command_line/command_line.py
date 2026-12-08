@@ -159,6 +159,7 @@ class CommandLine(InputLine):
         return max(0, self.width - self.prompt_width)
 
     def clear(self) -> None:
+        """Empties the line, forgetting any recalled command and the draft kept while walking the history."""
         self.value = ""
         self.cursor = self.first = 0
         self.anchor = None
@@ -166,6 +167,7 @@ class CommandLine(InputLine):
         self._draft, self._walked = "", None
 
     def set_text(self, text: str) -> None:
+        """Puts *text* on the line, the cursor after it and nothing selected."""
         self.value = text
         self.anchor = None
         self.cursor = len(text)
@@ -207,9 +209,11 @@ class CommandLine(InputLine):
         return char in _SEPARATORS
 
     def home(self) -> None:
+        """The cursor to the line's start, the selection dropped."""
         self._move(0, False)
 
     def end(self) -> None:
+        """The cursor to the line's end, the selection dropped."""
         self._move(len(self.value), False)
 
     def insert(self, text: str) -> None:

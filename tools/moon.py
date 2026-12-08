@@ -156,6 +156,8 @@ def conjunction(near: float) -> float:
 
 
 def verify() -> int:
+    """Self-test: 0 when every conjunction from 1900 to 2100 is within :data:`CONJUNCTION_TOLERANCE`
+    of ``tools/lunisolar.py``'s new moon, else 1."""
     sys.path.insert(0, __file__.rsplit("/", 1)[0])
     from lunisolar import new_moon
 

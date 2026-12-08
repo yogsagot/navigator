@@ -44,6 +44,7 @@ class DropDown(Widget):
             self.parent.remove(self)
 
     async def on_click_outside(self, event: ClickOutsideEvent) -> bool:
+        """A click outside closes it, where :attr:`close_on_outside_click` says so."""
         if not self.close_on_outside_click:
             return False
         self.close()

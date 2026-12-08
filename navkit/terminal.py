@@ -1228,10 +1228,12 @@ class Terminal:
 
     @property
     def input_fd(self) -> int:
+        """The input's file descriptor."""
         return self._in.fileno()
 
     @property
     def is_tty(self) -> bool:
+        """Whether both input and output are a terminal."""
         return is_a_tty(self._in, self._out)
 
     @property
@@ -1244,6 +1246,9 @@ class Terminal:
         return max(1, size.columns), max(1, size.lines)
 
     def start(self) -> None:
+        """Put a tty in raw mode and enter the application's modes (alternate screen, mouse, paste,
+        keyboard protocol), once; on a UTF-8 tty also measure how the terminal lays out grapheme
+        clusters."""
         if self._started:
             return
         self._started = True
@@ -1307,6 +1312,7 @@ class Terminal:
         return bool(self._held_input)
 
     def stop(self) -> None:
+        """Undo :meth:`start`: leave the modes, restore the title and the saved tty attributes."""
         if not self._started:
             return
         self._started = False

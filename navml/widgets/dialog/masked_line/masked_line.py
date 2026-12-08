@@ -188,6 +188,8 @@ class MaskedLine(InputLine):
         self.anchor = None
 
     def type_digit(self, digit: str) -> None:
+        """Type *digit* over the place the caret is on and move to the next place; nothing for a
+        digit the base lacks or on the ``am``/``pm`` place."""
         places = self.places
         if not places or not self.accepts(digit):
             return

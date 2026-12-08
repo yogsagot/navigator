@@ -70,14 +70,16 @@ class Modal(_Component):
 
     #: The size the modal asks for.  Overridden by a derived document.
     modal_width: int = _reactive(50)    # modal.nml:43
-    modal_height: int = _reactive(10)    # modal.nml:44
+
+    #: The height the modal asks for.
+    modal_height: int = _reactive(10)    # modal.nml:45
 
     def __init__(self, **kwargs: _Any) -> None:
         super().__init__(**kwargs)
 
-        self.width = _bind(lambda _o: _o.modal_width)    # modal.nml:46
-        self.height = _bind(lambda _o: _o.modal_height)    # modal.nml:47
-        self.x = _bind(lambda _o: max(0, (_o.parent.width - _o.width) // 2))    # modal.nml:49
-        self.y = _bind(lambda _o: max(0, (_o.parent.height - _o.height) // 2))    # modal.nml:49
+        self.width = _bind(lambda _o: _o.modal_width)    # modal.nml:47
+        self.height = _bind(lambda _o: _o.modal_height)    # modal.nml:48
+        self.x = _bind(lambda _o: max(0, (_o.parent.width - _o.width) // 2))    # modal.nml:50
+        self.y = _bind(lambda _o: max(0, (_o.parent.height - _o.height) // 2))    # modal.nml:50
 
         self._navml_built(__class__)

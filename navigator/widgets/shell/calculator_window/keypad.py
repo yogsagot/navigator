@@ -114,4 +114,5 @@ class Keypad(GridLayout):
             button.disabled = digit is not None and digit >= self.radix
 
     def buttons(self) -> list[PadButton]:
+        """The pad's buttons, in their order among its children."""
         return [child for child in self.children if isinstance(child, PadButton)]

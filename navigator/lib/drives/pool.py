@@ -43,6 +43,7 @@ class Pool(Generic[T]):
 
     @property
     def made(self) -> int:
+        """How many items of this generation are made and not thrown away, free or taken."""
         with self._ready:
             return self._made
 

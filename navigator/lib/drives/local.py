@@ -19,6 +19,8 @@ from navigator.lib.drives.location import LOCAL_SITE, Location
 
 
 class LocalDrive(Drive):
+    """The disk: every step an ``os`` call on the location's :attr:`~Location.local` path, with every
+    capability and a listing that is quick."""
     site = LOCAL_SITE
     capabilities = EVERYTHING
     quick_listing = True

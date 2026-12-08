@@ -41,6 +41,7 @@ Modal:
 
     #: The size the modal asks for.  Overridden by a derived document.
     property modal_width: 50
+    #: The height the modal asks for.
     property modal_height: 10
 
     width: self.modal_width

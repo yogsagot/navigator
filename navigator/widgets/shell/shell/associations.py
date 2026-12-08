@@ -305,16 +305,19 @@ class Associations(_Base):
     # and ``EditLSP`` (``handler_name``, an underscore before each capital).
     # Named ``on_edit_hgl`` the entry was greyed, nothing answering it.
     async def on_edit_h_g_l(self, event: EditHGL) -> bool:
+        """Options > Highlight file edit, ``cmEditHGL``: ``highlight.ini`` in an editor (:meth:`edit_associations`)."""
         self.spawn(self.edit_associations(HIGHLIGHT))
         return True
 
     async def on_edit_l_s_p(self, event: EditLSP) -> bool:
+        """Options > Language servers file edit: ``lsp.ini`` in an editor (:meth:`edit_associations`)."""
         from navigator.lib.config.associations import LSP
 
         self.spawn(self.edit_associations(LSP))
         return True
 
     async def on_edit_macros(self, event: EditMacros) -> bool:
+        """Options > Macro file edit: ``macros.ini`` in an editor (:meth:`edit_associations`)."""
         from navigator.lib.config.associations import MACROS
 
         self.spawn(self.edit_associations(MACROS))

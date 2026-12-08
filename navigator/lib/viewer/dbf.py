@@ -79,6 +79,7 @@ class Field:
 
     @property
     def width(self) -> int:
+        """How wide the field's column is: its name or its value, whichever is wider."""
         # A memo is as wide as its block number, 10 (DBWATCH.PAS: max(name, Len)).
         shown = DATE_WIDTH if self.kind == "D" else self.length
         return max(len(self.name), shown)
@@ -146,6 +147,7 @@ class DBFile:
         return data if len(data) == self.record_length else None
 
     def close(self) -> None:
+        """Close the file, if it is open."""
         if self._fd is not None:
             os.close(self._fd)
             self._fd = None
@@ -164,6 +166,7 @@ class DBFile:
         return record[:1].decode(self.codec, "replace")
 
     def raw(self, record: bytes, field: Field) -> str:
+        """*field*'s bytes in *record*, decoded as they are, padding and all."""
         return record[field.offset:field.offset + field.length].decode(self.codec, "replace")
 
     def shown(self, record: bytes, field: Field) -> str:

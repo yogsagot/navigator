@@ -387,37 +387,46 @@ class Desktop(Widget):
         return ""
 
     async def on_size_move_window(self, event: SizeMoveWindow) -> bool:
+        """Start moving or resizing the active window from the keyboard."""
         self.active_window.begin_move()
         return True
 
     async def on_zoom_window(self, event: ZoomWindow) -> bool:
+        """Zoom the active window, or put it back."""
         self.active_window.toggle_zoom()
         return True
 
     async def on_next_window(self, event: NextWindow) -> bool:
+        """Bring the next window forward."""
         self.next_window()
         return True
 
     async def on_select_window(self, event: SelectWindow) -> bool:
+        """Bring forward the window with the event's number; whether there is one."""
         return self.select_window(event.number)
 
     async def on_previous_window(self, event: PreviousWindow) -> bool:
+        """Bring the previous window forward."""
         self.previous_window()
         return True
 
     async def on_tile_windows(self, event: TileWindows) -> bool:
+        """Tile the windows."""
         self.tile()
         return True
 
     async def on_cascade_windows(self, event: CascadeWindows) -> bool:
+        """Cascade the windows."""
         self.cascade()
         return True
 
     async def on_close_all_windows(self, event: CloseAllWindows) -> bool:
+        """Close every window."""
         self.close_all()
         return True
 
     async def on_window_manager(self, event: WindowManager) -> bool:
+        """Open the window list (:meth:`window_manager`), started rather than awaited."""
         # Started, not awaited: a handler that waits for a dialog holds the
         # loop that would paint it.
         self.spawn(self.window_manager())
@@ -440,5 +449,6 @@ class Desktop(Widget):
             self.activate(chosen)
 
     async def on_close_window(self, event: CloseWindow) -> bool:
+        """Ask the active window to close."""
         self.active_window.request_close()
         return True

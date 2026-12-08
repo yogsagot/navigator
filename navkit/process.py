@@ -91,6 +91,7 @@ class PtyProcess:
 
     @property
     def is_running(self) -> bool:
+        """Whether the child was started and has not exited."""
         return self.pid is not None and self.status is None
 
     def environment(self) -> dict[str, str]:
@@ -129,6 +130,8 @@ class PtyProcess:
         self._loop.add_reader(fd, self._on_readable)
 
     def set_size(self, columns: int, lines: int) -> None:
+        """Make the pseudo-terminal *columns* by *lines* (at least one of each), telling the child
+        when it runs."""
         self.columns, self.lines = max(1, columns), max(1, lines)
         if self._fd is not None:
             try:
@@ -183,6 +186,7 @@ class PtyProcess:
     terminate = signal
 
     def kill(self) -> None:
+        """Send the child ``SIGKILL``."""
         self.signal(signal.SIGKILL)
 
     def close(self) -> None:
@@ -324,6 +328,7 @@ class AttachedPty(PtyProcess):
     terminate = signal
 
     def kill(self) -> None:
+        """Send the process ``SIGKILL``."""
         self.signal(signal.SIGKILL)
 
     def reap(self) -> bool:

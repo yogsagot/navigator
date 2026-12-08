@@ -351,6 +351,7 @@ class SensorList(_Meters):
 
     @computed
     def widths(self) -> tuple[int, int]:
+        """The label column's width and the value column's, over every reading."""
         return _columns(self.items)
 
     def row_text(self, index: int, item: Any) -> str:

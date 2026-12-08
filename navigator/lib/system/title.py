@@ -37,6 +37,7 @@ def root_host() -> str:
 
 @functools.cache
 def root_home() -> str:
+    """Root's home directory, from the password database; ``/root`` when it has no entry."""
     try:
         return pwd.getpwuid(0).pw_dir
     except KeyError:

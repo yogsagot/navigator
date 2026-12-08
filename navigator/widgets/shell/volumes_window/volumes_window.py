@@ -188,18 +188,21 @@ class VolumesWindow(Window):
             self.request_close()
 
     async def on_mount_volume(self, command: MountVolume) -> bool:
+        """*Mount*: the volume under the cursor mounted through the desktop or udisks."""
         volume = self.volumes.selected
         if volume is not None and volume.native is not None:
             self.spawn(self._desktop(desktop.mount_device, volume.native))
         return True
 
     async def on_unmount_volume(self, command: UnmountVolume) -> bool:
+        """*Unmount*: the volume under the cursor unmounted, when mounted."""
         volume = self.volumes.selected
         if volume is not None and volume.mounted:
             self.spawn(self._desktop(desktop.unmount, volume.target))
         return True
 
     async def on_eject_volume(self, command: EjectVolume) -> bool:
+        """*Eject*: the volume under the cursor unmounted and its medium ejected, when mounted."""
         volume = self.volumes.selected
         if volume is not None and volume.mounted:
             self.spawn(self._desktop(desktop.eject, volume.target))
@@ -249,6 +252,8 @@ class VolumesWindow(Window):
         return udisks.image_at(volume.mount)
 
     async def on_unmount_image(self, command: UnmountImage) -> bool:
+        """*Unmount image*: every mount of the disk image the row under the cursor is of unmounted, its loop
+        device detached, and the list read again; nothing on a row of no image."""
         mounts = self._image_mounts()
         if mounts:
             self.spawn(self._unmount_image(mounts))

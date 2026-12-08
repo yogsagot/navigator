@@ -54,6 +54,8 @@ class CalculateChecksumsDialog(Dialog):
         return {"algorithm": ChecksumData.ALGORITHMS[self.algorithm.value], "mode": mode, "name": name}
 
     async def on_pick_click(self, event: Event) -> bool:
+        """OK: close the box with :meth:`accept`'s answer, the file line remembered when it is used (one
+        combined file)."""
         if ChecksumData.MODES[self.mode.value] == "combined":
             self.record_history()
         self.close(self.accept())

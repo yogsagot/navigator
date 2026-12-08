@@ -93,6 +93,7 @@ class DBViewer(ContextMenuHost, Widget):
         return shown or [self.first_field]
 
     def go(self, field: int | None = None, record: int | None = None) -> None:
+        """The cursor to *field* and *record*, either left where it is when None, kept within the table."""
         if field is not None:
             self.field = field
         if record is not None:

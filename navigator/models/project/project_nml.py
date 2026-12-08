@@ -32,15 +32,15 @@ class Project(FileRecord):    # project.nml:12
     __navml_source__ = "project.nml"
     __table__ = "projects"
     __fields__ = (
-        _Field("path", str, ''),    # project.nml:14
-        _Field("pinned", bool, False),    # project.nml:16
-        _Field("seq", int, 0),    # project.nml:17
-        _Field("used", float, 0.0),    # project.nml:19
-        _Field("data", str, ''),    # project.nml:20
+        _Field("path", str, ''),    # project.nml:15
+        _Field("pinned", bool, False),    # project.nml:17
+        _Field("seq", int, 0),    # project.nml:19
+        _Field("used", float, 0.0),    # project.nml:21
+        _Field("data", str, ''),    # project.nml:23
     )
     __indexes__ = (
-        _Index("by_path", ('path',), unique=True),    # project.nml:21
-        _Index("by_seq", ('seq',)),    # project.nml:22
+        _Index("by_path", ('path',), unique=True),    # project.nml:24
+        _Index("by_seq", ('seq',)),    # project.nml:25
     )
 
     #: What the table is made from, and the fingerprint _navml_schema
@@ -53,12 +53,18 @@ class Project(FileRecord):    # project.nml:12
     __schema__ = "25d4a4e2acaadf62"
 
     id: int | None
-    path: str    # project.nml:14
+
+    #: Where the folder is, as ``Location.parse`` reads it back.
+    path: str    # project.nml:15
 
     #: A pinned project is never evicted or deleted.
-    pinned: bool    # project.nml:16
-    seq: int    # project.nml:17
+    pinned: bool    # project.nml:17
+
+    #: The order: larger is newer, and the list comes newest first.
+    seq: int    # project.nml:19
 
     #: When it was last opened or left, by ``time.time()``.
-    used: float    # project.nml:19
-    data: str    # project.nml:20
+    used: float    # project.nml:21
+
+    #: What the window was when last left, as JSON.
+    data: str    # project.nml:23

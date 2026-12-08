@@ -61,6 +61,7 @@ class Language(_Base):
     # -- opening and closing the text on the server ------------------------------------
 
     def mounted(self) -> None:
+        """Opens the text on its language server (:meth:`follow_language`) once the editor is on the desktop."""
         # A window takes its text up before it is on the desktop, with no
         # application to run the opening: it is done once it is.
         super().mounted()
@@ -159,6 +160,7 @@ class Language(_Base):
         return f"{problem.start.line + 1}:{column} {problem.message}{source}"
 
     async def on_next_problem(self, event: NextProblem) -> bool:
+        """*Next problem*: the cursor to the language server's next problem after it, round to the first."""
         problems = self.problems
         if problems:
             here = self._pos()
@@ -166,6 +168,7 @@ class Language(_Base):
         return True
 
     async def on_previous_problem(self, event: PreviousProblem) -> bool:
+        """*Previous problem*: the cursor to the language server's problem before it, round to the last."""
         problems = self.problems
         if problems:
             here = self._pos()
@@ -174,6 +177,7 @@ class Language(_Base):
         return True
 
     async def on_goto_problem(self, event: GotoProblem) -> bool:
+        """The cursor to the problem chosen from :meth:`_choose_problem`'s box, by *event*'s index."""
         problems = self.problems
         if 0 <= event.index < len(problems):
             self._moved()
@@ -181,6 +185,7 @@ class Language(_Base):
         return True
 
     async def on_show_problems(self, event: ShowProblems) -> bool:
+        """*Show problems*: every problem in a box (:meth:`_choose_problem`), when there are any."""
         if self.problems:
             self.spawn(self._choose_problem())
         return True

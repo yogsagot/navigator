@@ -29,6 +29,7 @@ from navigator.widgets.shell.commands import CloseRootAccess, ToggleRootAccess
 
 
 def caption() -> str:
+    """The mark's text: ``ROOT``, translated, between two blanks."""
     return f" {tr('ROOT')} "
 
 

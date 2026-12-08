@@ -514,10 +514,12 @@ class TerminalInfo:
 
     @property
     def truecolor(self) -> bool:
+        """Whether the terminal takes 24-bit colour."""
         return self.colors >= TRUECOLOR
 
     @property
     def monochrome(self) -> bool:
+        """Whether the terminal has fewer than the eight ANSI colours."""
         return self.colors < ANSI
 
     def rgb(self, color: Color | None) -> tuple[int, int, int] | None:
@@ -536,10 +538,13 @@ class TerminalInfo:
 
     @property
     def nerd_font(self) -> bool:
+        """Whether the font is assumed to draw Nerd Font icons."""
         return self.glyphs >= GLYPHS_NERD
 
     @property
     def unicode(self) -> bool:
+        """Whether the font is assumed to draw Unicode's box and block characters, not just ASCII.
+        """
         return self.glyphs >= GLYPHS_UNICODE
 
     @classmethod

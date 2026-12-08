@@ -395,6 +395,8 @@ class DBWindow(Window):
     # -- F2, F3 ----------------------------------------------------------------------
 
     async def on_show_fields(self, event: ShowFields) -> bool:
+        """F2, ``cmShowFields``: the structure in a box -- a SQLite table's schema, a CSV's columns, or a dBase
+        file's fields."""
         if self.sqlite is not None:
             self.spawn(self.show_schema())
         elif self.csv is not None:

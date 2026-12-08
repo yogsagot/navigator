@@ -110,6 +110,8 @@ class ColorsDialog(Dialog):
         return self._shown
 
     def value(self, key: str) -> str:
+        """The shown entry's *key* (``fg``, ``bg`` or an attribute): its value, else ``inherit`` for an
+        attribute and ``default`` for a colour."""
         return self.values.get(f"{self._shown}-{key}", "inherit" if key in ATTRIBUTES else "default")
 
     def _show(self, stem: str) -> None:

@@ -127,6 +127,7 @@ class Row:
 
     @property
     def changed(self) -> bool:
+        """Whether the new name differs from the old."""
         return self.new != self.item.name
 
 

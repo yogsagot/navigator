@@ -46,6 +46,7 @@ def register_page(id: str, make: Callable[[], Any], sections: tuple[str, ...] | 
 
 
 def unregister_page(id: str) -> None:
+    """Take the page *id* off the dialog's pages; nothing when no page has it."""
     ADDED_PAGES.pop(id, None)
 
 

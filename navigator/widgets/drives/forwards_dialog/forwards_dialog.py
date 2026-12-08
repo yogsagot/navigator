@@ -37,6 +37,7 @@ class ForwardsDialog(Dialog):
 
     @property
     def current(self) -> int | None:
+        """The index of the forward under the cursor, or None when the list is empty."""
         cursor = self.forwards.cursor
         return cursor if 0 <= cursor < len(self.items) else None
 
@@ -65,6 +66,7 @@ class ForwardsDialog(Dialog):
         self.forwards.focus()
 
     async def edit_forward(self) -> None:
+        """The forward under the cursor, changed in its own box."""
         from navigator.widgets.drives.forwards_dialog.forward_dialog import ForwardDialog
 
         index = self.current
@@ -77,6 +79,7 @@ class ForwardsDialog(Dialog):
         self.forwards.focus()
 
     async def delete_forward(self) -> None:
+        """The forward under the cursor, gone from the list."""
         index = self.current
         if index is None:
             return

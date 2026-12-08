@@ -52,6 +52,7 @@ def canonical(name: str) -> str:
 
 
 def sha256_of(path: Path) -> str:
+    """The SHA-256 of the file at *path*, in hexadecimal."""
     digest = hashlib.sha256()
     with path.open("rb") as file:
         for block in iter(lambda: file.read(1 << 20), b""):
@@ -70,6 +71,7 @@ class Requirement:
 
     @classmethod
     def parse(cls, text: str) -> Requirement:
+        """*text*, a ``Requires-Dist`` value, read; :class:`WheelError` when it cannot be."""
         text, _, marker = text.partition(";")
         found = re.match(r"\s*([A-Za-z0-9][A-Za-z0-9._-]*)\s*(\[[^\]]*\])?\s*\(?([^)]*)\)?\s*\Z", text)
         if found is None:
@@ -103,9 +105,11 @@ class Wheel:
 
     @property
     def key(self) -> str:
+        """The distribution's name as PEP 503 compares it."""
         return canonical(self.name)
 
     def manifest_text(self, package: str) -> str:
+        """The text of *package*'s ``plugin.toml`` in the wheel; :class:`WheelError` when it has none."""
         with zipfile.ZipFile(self.path) as archive:
             for name, target in self.members:
                 if target == f"{package}/plugin.toml":

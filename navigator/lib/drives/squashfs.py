@@ -43,6 +43,7 @@ MISSING = "squashfs images need unsquashfs: install squashfs-tools"
 
 
 def program() -> str | None:
+    """Where ``unsquashfs`` is, or None (:data:`MISSING` says what to install)."""
     return _which("unsquashfs")
 
 

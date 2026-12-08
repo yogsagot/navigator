@@ -69,6 +69,7 @@ class Watch:
 
     @property
     def active(self) -> bool:
+        """Whether the watch is still on: not cancelled."""
         return self._notify is not None
 
     def cancel(self) -> None:

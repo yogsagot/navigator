@@ -55,6 +55,8 @@ YEARS: tuple[tuple[int, int, int], ...] = (
 
 
 def fetch(year: int, cache: Path | None) -> str:
+    """The Hong Kong Observatory's conversion table for *year*, read from *cache* when it holds it,
+    else downloaded (and kept there)."""
     if cache is not None:
         path = cache / f"T{year}e.txt"
         if path.exists():
@@ -122,11 +124,14 @@ def years(starts: list[tuple[int, int]], end: int) -> list[tuple[int, int, int, 
 
 
 def module_text(table: list[tuple[int, int, int, int]]) -> str:
+    """The data module's text for *table*."""
     rows = "".join(f"    ({first}, {leap}, 0x{bits:04x}),  # {year}\n" for year, first, leap, bits in table)
     return HEADER.format(first=table[0][0]) + rows + ")\n"
 
 
 def check() -> int:
+    """``--check``: whether every year in the module has sound months adding up to the year and
+    begins in its Gregorian year; 1 (naming each problem) if not."""
     namespace: dict = {}
     exec(MODULE.read_text(encoding="utf-8"), namespace)
     first, table = namespace["FIRST_YEAR"], namespace["YEARS"]
@@ -148,6 +153,7 @@ def check() -> int:
 
 
 def main() -> int:
+    """Read the Observatory's tables, write the module from them and :func:`check` it."""
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--check", action="store_true", help="exit 1 when the module is inconsistent")
     parser.add_argument("--cache", type=Path, help="keep the downloaded files here, and read them from here")

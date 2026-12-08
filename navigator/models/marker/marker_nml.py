@@ -27,10 +27,10 @@ class Marker(Model):    # marker.nml:8
     __navml_source__ = "marker.nml"
     __table__ = "markers"
     __fields__ = (
-        _Field("name", str, ''),    # marker.nml:10
+        _Field("name", str, ''),    # marker.nml:11
     )
     __indexes__ = (
-        _Index("by_name", ('name',), unique=True),    # marker.nml:11
+        _Index("by_name", ('name',), unique=True),    # marker.nml:12
     )
 
     #: What the table is made from, and the fingerprint _navml_schema
@@ -42,4 +42,6 @@ class Marker(Model):    # marker.nml:8
     __schema__ = "80a994a8a4fe7520"
 
     id: int | None
-    name: str    # marker.nml:10
+
+    #: What was done, in words: ``"bookmarks seeded"``.
+    name: str    # marker.nml:11

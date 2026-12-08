@@ -199,6 +199,7 @@ def save_password(site: Site, password: str) -> str | None:
 
 
 def forget_password(site: Site) -> None:
+    """*site*'s password taken out of the keyring, if one is installed; a failure is passed over."""
     if not keyring_available():
         return
     import keyring

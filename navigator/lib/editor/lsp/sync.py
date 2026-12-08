@@ -54,6 +54,8 @@ class Problem:
         return SEVERITY_NAMES.get(self.severity, "error")
 
     def moved(self, kind: str, start: Pos, end: Pos) -> Problem:
+        """The problem where it is after an edit (as :func:`~navigator.lib.editor.document.shifted` moves a place),
+        its end staying put for text inserted right at it."""
         first = shifted(self.start, kind, start, end)
         last = shifted(self.end, kind, start, end, stay=True)
         return Problem(first, max(first, last), self.severity, self.message, self.source, self.code, self.raw)
@@ -98,6 +100,7 @@ class TextSync:
     # -- what the server is told ----------------------------------------------------
 
     def open(self) -> None:
+        """Tell the server the document is open, with its whole text, and register it with the client."""
         self.client.documents[self.uri] = self
         self.sent = self.version
         self.client.notify("textDocument/didOpen", {"textDocument": {

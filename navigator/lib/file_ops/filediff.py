@@ -102,6 +102,7 @@ class TextDiff:
 
     @property
     def rows(self) -> int:
+        """How many rows the aligned texts take."""
         return len(self.kinds)
 
     def line(self, side: str, row: int) -> bytes | None:

@@ -105,6 +105,7 @@ class FindBar(Widget):
 
     @property
     def editor(self) -> Any:
+        """The :class:`FileEditor` the bar searches: its window's."""
         return self.parent.editor
 
     def data(self) -> SearchData:
@@ -369,6 +370,8 @@ class FindBar(Widget):
     # -- the commands ----------------------------------------------------------------------
 
     async def on_find_next(self, command: FindNext) -> bool:
+        """Enter: the next match (:meth:`step`); in the new text of a Replace bar, the match lit replaced
+        (:meth:`replace_one`)."""
         # Enter in the new text replaces, as IDEA's does.
         if self.replace and self.new.entry.focused:
             self.replace_one()
@@ -377,12 +380,14 @@ class FindBar(Widget):
         return True
 
     async def on_replace_match(self, command: ReplaceMatch) -> bool:
+        """*Replace*: the match lit replaced and the next found (:meth:`replace_one`); declined on a Find bar."""
         if not self.replace:
             return False
         self.replace_one()
         return True
 
     async def on_replace_matches(self, command: ReplaceMatches) -> bool:
+        """*All*: every match replaced (:meth:`replace_every`); declined on a Find bar."""
         if not self.replace:
             return False
         self.replace_every()

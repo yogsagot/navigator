@@ -101,6 +101,7 @@ def register_sheet(name: str, source: str | Path) -> None:
 
 
 def unregister_sheet(name: str) -> None:
+    """Take back the sheet :func:`register_sheet` added as *name*: schemes loaded from now on go without it."""
     PLUGIN_SHEETS.pop(name, None)
 
 

@@ -107,6 +107,7 @@ def register_kind(name: str, cls: type, save: Callable[[Any], dict[str, Any] | N
 
 
 def unregister_kind(name: str) -> None:
+    """Take back the kind *name*, given to :func:`register_kind`."""
     KINDS.pop(name, None)
 
 

@@ -244,6 +244,8 @@ class FileDialog(Dialog):
         return str(self.file_name())
 
     async def on_pick_click(self, event: Event) -> bool:
+        """The pick button: close with the file named, recording it in the history, when the line is
+        valid."""
         if not self.valid():
             return True
         self.record_history()

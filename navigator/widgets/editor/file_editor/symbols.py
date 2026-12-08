@@ -146,6 +146,8 @@ class Symbols(_Base):
             return None
 
     async def on_goto_definition(self, event: GotoDefinition) -> bool:
+        """*Go to definition*: the cursor to where the language server says the name at it is defined; several
+        places are offered in a box."""
         self.spawn(self._definition())
         return True
 
@@ -163,6 +165,7 @@ class Symbols(_Base):
             await self._choose_location(tr("Definitions"), places, sync)
 
     async def on_find_references(self, event: FindReferences) -> bool:
+        """*Find references*: every place the language server finds the name at the cursor used, in a box."""
         self.spawn(self._references())
         return True
 
@@ -178,6 +181,7 @@ class Symbols(_Base):
         await self._choose_location(tr("References"), places, sync)
 
     async def on_symbol_info(self, event: SymbolInfo) -> bool:
+        """*Symbol info*: what the language server says about the name at the cursor, shown beside it."""
         self.spawn(self._symbol_info())
         return True
 
@@ -271,6 +275,8 @@ class Symbols(_Base):
         return getattr(window, "editor", None)
 
     async def on_go_back(self, event: GoBack) -> bool:
+        """*Go back*: the cursor back to where the last jump left from (:data:`BACK`), in whichever editor
+        holds that file."""
         if BACK:
             path, pos = BACK.pop()
             self.spawn(self._go_back_to(path, pos))
@@ -342,6 +348,7 @@ class Symbols(_Base):
         return found
 
     async def on_goto_location(self, event: GotoLocation) -> bool:
+        """The cursor to the place chosen from the last box of locations, by *event*'s index."""
         offered = self._offered
         if offered is not None and 0 <= event.index < len(offered[0]):
             places, encoding = offered

@@ -54,6 +54,7 @@ class FileClip:
         return self.text
 
     def clear(self) -> None:
+        """Forget what was clipped, and any text."""
         if self.entries:
             self.here = None
             self.entries = ()
@@ -65,6 +66,7 @@ class FileClip:
         return bool(self.entries)
 
     def holds(self, location: Any) -> bool:
+        """Whether *location* is one of the entries clipped."""
         return location in self.locations
 
 

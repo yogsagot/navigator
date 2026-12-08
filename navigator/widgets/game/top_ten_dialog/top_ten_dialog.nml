@@ -11,4 +11,5 @@ TopTenDialog(Dialog):
     help_topic: "game.md#the-top-ten"
     buttons: "ok"
 
+    #: Whose Top Ten it is, ``"tetris"`` or ``"pentix"``: the title and the scores listed.
     property game_style: "tetris"

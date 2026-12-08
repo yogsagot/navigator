@@ -72,6 +72,8 @@ class EncryptDialog(Dialog):
         }
 
     async def on_pick_click(self, event: Event) -> bool:
+        """OK: say what is wrong while :meth:`problem` names something; else close the box with
+        :meth:`accept`'s answer, the recipients line remembered when it is used."""
         problem = self.problem()
         if problem:
             self.spawn(self._say(problem))

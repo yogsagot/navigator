@@ -47,6 +47,8 @@ def program(engine: str = ENGINE) -> str | None:
 
 
 def available() -> str | None:
+    """Why Docker containers cannot be reached here -- no ``docker`` command -- or None
+    (``sessions.available``)."""
     if program() is None:
         return f"{ENGINE_NAME} needs the {ENGINE} command"
     return None
@@ -144,6 +146,7 @@ def connect_engine(engine: str, site: Site, answers: Answers) -> DockerDrive:
 
 
 def connect(site: Site, answers: Answers) -> DockerDrive:
+    """*site*'s container on Docker, through :func:`connect_engine`: blocks."""
     return connect_engine(ENGINE, site, answers)
 
 

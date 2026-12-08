@@ -323,6 +323,8 @@ def is_connection(scheme: str) -> bool:
 
 
 def scheme_module(scheme: str) -> Any:
+    """The drive module that speaks *scheme* (:func:`module_name`), imported;
+    :class:`~navigator.lib.drives.base.DriveGone` when none does."""
     name = module_name(scheme)
     if name is None:
         raise DriveGone(scheme, tr("No drive speaks {scheme}://").format(scheme=scheme))
@@ -367,6 +369,8 @@ class SessionManager:
             self._listeners.append(held)
 
     def remove_listener(self, listener: Listener) -> None:
+        """*listener* no longer told of connections closed; listeners already gone are
+        dropped with it."""
         with self._lock:
             self._listeners = [each for each in self._listeners if each() not in (None, listener)]
 
@@ -385,6 +389,7 @@ class SessionManager:
     # -- connecting ------------------------------------------------------------------------------
 
     def is_open(self, site: Site) -> bool:
+        """Whether a drive on *site* is connected now."""
         return any(drive.site == site for drive in mounted())
 
     def connect(self, site: Site, answers: Answers | None = None) -> Drive:
@@ -400,6 +405,7 @@ class SessionManager:
         return mounted_drive
 
     def touch(self, site: Site) -> None:
+        """*site* marked as used now, for :meth:`reap`'s idle time."""
         self._used[site] = time.monotonic()
 
     def close(self, site: Site, why: str = "closed") -> bool:
@@ -425,6 +431,7 @@ class SessionManager:
         return self._reasons.pop(site, "")
 
     def close_all(self) -> None:
+        """Every connection closed, and everyone told: what quitting does."""
         for drive in mounted():
             self.close(drive.site)
 

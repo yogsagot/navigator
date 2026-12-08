@@ -213,6 +213,8 @@ class SyncWindow(Window):
         self.summary.text = self.summary_text()
 
     def summary_text(self) -> str:
+        """The line under the list: how many rows go right and left, with their bytes, and how many are
+        deleted."""
         totals = self.totals
         return tr("{right} right ({right_size}), {left} left ({left_size}), {delete} to delete").format(
             right=totals.right, right_size=human_size(totals.right_bytes), left=totals.left,

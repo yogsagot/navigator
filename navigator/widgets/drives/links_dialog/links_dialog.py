@@ -80,6 +80,7 @@ class LinksDialog(Dialog):
         return "ok", list(self.entries)
 
     async def on_connect_click(self, event: Event) -> bool:
+        """*Connect*: close the box answering ``("connect", entries, index)`` for the focused link."""
         index = self.current
         if index is None:
             return True

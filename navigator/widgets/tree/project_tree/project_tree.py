@@ -98,6 +98,7 @@ class ProjectTree(ContextMenuHost, TreeView):
 
     @computed
     def selected_place(self) -> Any:
+        """The place under the cursor, a file's or a directory's, or None with nothing selected."""
         node = self.selected_node
         return node.data if node is not None else None
 
@@ -159,6 +160,8 @@ class ProjectTree(ContextMenuHost, TreeView):
         self.reopen(branches, cursor)
 
     def set_show_hidden(self, shown: bool) -> None:
+        """Show hidden files and directories with *shown*, or hide them, reading the tree again on a change.
+        """
         if shown != self.show_hidden:
             self.show_hidden = shown
             self.reload()
@@ -166,10 +169,12 @@ class ProjectTree(ContextMenuHost, TreeView):
     # -- keys, the mouse and the menu ----------------------------------------------
 
     async def on_rescan(self, command: Rescan) -> bool:
+        """Ctrl+R: the tree read again, keeping what was open and the cursor."""
         self.reload()
         return True
 
     async def on_toggle_hidden(self, command: ToggleHidden) -> bool:
+        """Ctrl+H: hidden files and directories shown, or hidden again."""
         self.set_show_hidden(not self.show_hidden)
         return True
 

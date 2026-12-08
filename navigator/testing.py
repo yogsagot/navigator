@@ -74,44 +74,57 @@ class FakeTerminal:
         self._pending: list[str] = []
 
     def start(self) -> None:
+        """Record that the application started the terminal."""
         self.started = True
 
     def stop(self) -> None:
+        """Record that the application stopped the terminal."""
         self.stopped = True
 
     def suspend(self) -> None:
+        """Record that the terminal was handed to a child program."""
         self.suspended = True
 
     def resume(self) -> None:
+        """Record that the terminal came back from a child program."""
         self.suspended = False
 
     def write_bytes(self, data: bytes) -> None:
+        """Keep *data*, written raw, in ``relayed``."""
         self.relayed.append(data)
 
     def set_title(self, title: str) -> None:
+        """Keep the window title asked for in ``title``."""
         self.title = title
 
     def bell(self) -> None:
+        """Count a bell in ``bells``."""
         self.bells += 1
 
     def set_clipboard(self, text: str, *, primary: bool = False) -> None:
+        """Keep what was copied in ``clipboard``, as ``(text, primary)``."""
         self.clipboard.append((text, primary))
 
     def notify(self, title: str, body: str, *, kind: str | None = None) -> bool:
+        """Keep the notification in ``notifications``; always shown."""
         self.notifications.append((title, body, kind))
         return True
 
     def query_clipboard(self, *, primary: bool = False) -> None:
+        """Keep the clipboard read asked for in ``clipboard_queries``."""
         self.clipboard_queries.append(primary)
 
     def read(self, size: int = 0) -> bytes:
+        """Nothing: no key ever arrives this way."""
         return b""
 
     def write(self, text: str) -> None:
+        """Hold *text* until the next :meth:`flush`."""
         if text:
             self._pending.append(text)
 
     def flush(self) -> None:
+        """Make what was written since the last flush one entry of ``frames``."""
         if self._pending:
             self.frames.append("".join(self._pending))
             self._pending = []
@@ -389,7 +402,7 @@ def plugin_app(package: Path, *, size: tuple[int, int] = (100, 30), directory: P
     whose package is *package* (the directory holding its ``plugin.toml``)
     found and registered by Navigator's own loader -- started, and stopped,
     by :func:`run_app` as Navigator does.  Its panels open on *directory*
-    (else the sandbox's base, or the package's parent).  With *strict*, a
+    (else the package's parent).  With *strict*, a
     plugin that did not register is ``AssertionError`` with the loader's
     reason.  Use it inside a :class:`Sandbox`."""
     from navigator.__main__ import Navigator

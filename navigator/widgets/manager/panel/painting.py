@@ -117,6 +117,7 @@ class Painting(_Base):
         return super().tooltip_anchor()
 
     def index_at(self, x: int, y: int) -> int | None:
+        """The index of the entry at *x*, *y*, or None for no entry -- in the list mode, by its columns."""
         if self.view_mode != "list":
             return super().index_at(x, y)
         row = y - self.inset - self.header
@@ -129,6 +130,8 @@ class Painting(_Base):
         return None
 
     def can_scroll_names(self, step: int) -> bool:
+        """Whether the names can scroll *step* cells along: left while scrolled, right while one is cut short.
+        """
         offset = self.name_offset
         return offset > 0 if step < 0 else offset < self.max_name_scroll
 
@@ -315,6 +318,8 @@ class Painting(_Base):
         return classes + (category,) if category else classes
 
     def row_style(self, index: int, item: DirEntry) -> Style:
+        """Row *index*'s ``Panel::row`` style: its file type, tag, clipboard and own classes, and the cursor
+        bar."""
         classes = self.type_classes(item)
         if self.is_marked(item):
             classes += ("marked",)
@@ -365,6 +370,7 @@ class Painting(_Base):
     }
 
     def clip_mark(self, move: bool) -> str:
+        """The gutter's mark of an entry clipped to copy, or with *move* to move, in this glyph tier."""
         return self.CLIP_MARKS.get(self.glyphs, self.CLIP_MARKS[glyphs_module.GLYPHS_UNICODE])[move]
 
     def is_bookmarked(self, item: DirEntry) -> bool:
@@ -473,6 +479,7 @@ class Painting(_Base):
             surface.draw_runs(x + gutter, y, runs, room)
 
     def render_row(self, surface: Surface, y: int, index: int, item: DirEntry) -> None:
+        """Paint *item*, row *index*, on line *y*: the name and the size, or the detailed mode's columns."""
         style = self.row_style(index, item)
         if self.view_mode == "detailed":
             selected = self.row_selected(index)
@@ -495,10 +502,13 @@ class Painting(_Base):
         surface.draw_text(self.width - 9, y, item.display_size, style, 8)
 
     def render(self, surface: Surface) -> None:
+        """The list, then the footer's info lines under it."""
         super().render(surface)
         self.render_info(surface)
 
     def render_items(self, surface: Surface) -> None:
+        """The rows: *Reading directory...* while scanning, and in the list mode the entries column by column.
+        """
         if self.scanning:
             surface.draw_text(self.inset + 1, self.inset + self.header, tr("Reading directory..."),
                               self.style, max(0, self.width - 4))

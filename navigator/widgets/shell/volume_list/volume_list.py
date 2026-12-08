@@ -75,6 +75,7 @@ class VolumeList(ListViewer):
 
     @property
     def ellipsis(self) -> str:
+        """The ellipsis a cut cell ends with, in the glyph tier in use."""
         return glyphs_module.ellipsis(self.glyphs)
 
     @property
@@ -98,10 +99,12 @@ class VolumeList(ListViewer):
 
     @computed
     def mount_x(self) -> int:
+        """Where the *Mount point* column starts."""
         return self.columns()[2][0]
 
     @computed
     def mount_width(self) -> int:
+        """The *Mount point* column's width."""
         return self.columns()[2][1]
 
     @computed

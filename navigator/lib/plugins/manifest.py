@@ -61,6 +61,8 @@ class DataPolicy:
 
 @dataclass(frozen=True)
 class Manifest:
+    """A plugin's ``plugin.toml`` as read: its id, name, version, the plugin API it speaks and its entry point."""
+
     id: str
     name: str
     version: str

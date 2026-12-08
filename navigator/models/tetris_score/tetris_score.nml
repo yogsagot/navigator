@@ -8,10 +8,13 @@ TetrisScore(Model):
     table: "tetris_scores"
     #: ``tetris`` or ``pentix``.
     field style: str
+    #: The player's name, at most 30 characters.
     field name: str
     #: The level the game began at and the one it ended at.
     field start: int
+    #: The level the game ended at.
     field end: int
+    #: The points scored: larger is better.
     field score: int
     #: Larger is newer: the tie-break, older first.
     field seq: int

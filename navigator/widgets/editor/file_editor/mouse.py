@@ -132,6 +132,9 @@ class Mouse(_Base):
     # -- the mouse -----------------------------------------------------------------
 
     async def on_mouse_click(self, event: MouseClickEvent) -> bool:
+        """The wheel scrolls, the middle button pastes the primary selection, the right opens the
+        context menu (a drag, DN's column ruler), and the left places the cursor and marks: Shift or
+        Ctrl extends the block, a drag marks, a double-click marks a word."""
         await super().on_mouse_click(event)
         if event.is_wheel:
             if event.button in ("wheel_up", "wheel_down"):
@@ -256,6 +259,7 @@ class Mouse(_Base):
         self.ruler = False
 
     def unmounting(self) -> None:
+        """Puts the ruler away before the editor leaves the screen."""
         self._end_ruler()
         super().unmounting()
 

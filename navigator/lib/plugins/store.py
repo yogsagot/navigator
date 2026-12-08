@@ -142,13 +142,16 @@ class Installed:
 
     @property
     def lib(self) -> Path:
+        """The directory its package and dependency wheels are unpacked into."""
         return self.path / "lib"
 
     @property
     def manifest_path(self) -> Path:
+        """Its ``plugin.toml``, in its package under :attr:`lib`."""
         return self.lib / self.package / manifests.FILE
 
     def record(self) -> dict[str, Any]:
+        """The fields the store's record file keeps: all but :attr:`path`, :attr:`removing` and :attr:`purge`."""
         data = asdict(self)
         for key in ("path", "removing", "purge"):
             data.pop(key)
@@ -200,6 +203,7 @@ def active(where: Path | None = None) -> list[Installed]:
 
 
 def find(plugin_id: str, where: Path | None = None) -> Installed | None:
+    """The plugin *plugin_id* installed in the store (*where*, else the user's), or None."""
     return next((each for each in installed(where) if each.id == plugin_id), None)
 
 

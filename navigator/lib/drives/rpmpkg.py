@@ -32,6 +32,7 @@ class RpmError(Exception):
 
 
 def is_rpm(head: bytes) -> bool:
+    """Whether *head*, a file's first bytes, starts with an rpm's lead magic."""
     return head.startswith(MAGIC)
 
 

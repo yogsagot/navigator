@@ -11,6 +11,10 @@ Every link the site writes is relative, so one build serves at a domain's root
 ``--base-url`` only names the canonical address, for ``<link rel=canonical>``,
 the language alternates and ``sitemap.xml``.
 
+The developer documentation under ``devdocs/`` -- the programming guides and
+the library reference ``tools/apidoc.py`` generates -- is built beside it,
+English only, under ``dev/`` (the ``developer-docs`` skill).
+
 The colours are read from ``navigator/styles/themes/default.nss`` at every
 build (``assets/palette.css``), so the site follows the palette; the Markdown
 is the subset Help renders, with heading anchors made by Help's own ``slug``.
@@ -50,10 +54,14 @@ from navkit import style as _style  # noqa: E402
 from navkit.capabilities import VGA_PALETTE  # noqa: E402
 from navkit.stylesheet import variables_in  # noqa: E402
 from navigator.lib.viewer import markdown as help_markdown  # noqa: E402
+from navigator.lib.highlight.lexers import NmlLexer, NssLexer  # noqa: E402
 from navigator.lib.viewer.layout import slug  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 DOCS = ROOT / "docs"
+DEVDOCS = ROOT / "devdocs"
+#: Where the developer documentation is written in the site.
+DEV = PurePosixPath("dev")
 PALETTE = ROOT / "navigator" / "styles" / "themes" / "default.nss"
 DEFAULT_OUT = ROOT / "build" / "site"
 GITHUB = "https://github.com/yogsagot/navigator"
@@ -75,6 +83,9 @@ RESERVED = {"deb", "rpm", "navigator-fm-archive-keyring.asc", "navigator-fm-arch
 
 @dataclass(frozen=True)
 class Language:
+    """One language the site is built in: its code, its own name, its direction, and the captions
+    the site's frame shows in it."""
+
     code: str
     name: str  # in itself
     rtl: bool
@@ -294,7 +305,7 @@ ENGLISH = BY_CODE["en"]
 #: gh-pages replaces, every other name there being the repositories'.  Both
 #: tools/website/publish-gh-pages.sh and the release workflow ask for them
 #: (--own-names), so a language added here is never taken for a stranger's.
-OWN_NAMES = ("index.html", "404.html", "install", "assets", "docs",
+OWN_NAMES = ("index.html", "404.html", "install", "assets", "docs", "dev",
              *(language.code for language in LANGUAGES), "sitemap.xml", "robots.txt", MARKER)
 
 #: A key as the key bar and the menus caption it, which a page writes in inline
@@ -304,6 +315,10 @@ KEY = re.compile(
     r"(?:F\d{1,2}|Tab|Enter|Esc|Ins|Del|Home|End|PgUp|PgDn|Space|Backspace|Up|Down|Left|Right|Gray [-+*/])$"
     r"|^(?:(?:Ctrl|Alt|Shift)\+)+.$"
 )
+
+#: Navigator's own languages, which a code block of the developer
+#: documentation names and Pygments does not know.
+OWN_LEXERS = {alias: lexer for lexer in (NmlLexer, NssLexer) for alias in lexer.aliases}
 
 _SVG_SIZE = re.compile(rb'<svg[^>]*?\swidth="(\d+)"[^>]*?\sheight="(\d+)"')
 _COMMENT = re.compile(r"<!--.*?-->", re.S)
@@ -347,12 +362,16 @@ def palette_css(sheet: Path = PALETTE) -> str:
 
 @dataclass
 class Page:
+    """One page of the site: where its Markdown comes from and where its HTML goes, and once
+    rendered its title, body and anchors."""
+
     language: Language
     name: PurePosixPath  # the page under docs/CODE/, or under pages/ for the site's own
     source: Path
     out: PurePosixPath  # where it is written, under the site
     fallback: bool = False  # English text standing in for a missing translation
     site: bool = False  # one of the site's own pages (pages/), not Help's
+    dev: bool = False  # the developer documentation (devdocs/), not Help's
     title: str = ""
     body: str = ""
     anchors: list[str] = field(default_factory=list)
@@ -385,6 +404,30 @@ def help_pages(language: Language) -> list[Page]:
         own = DOCS / language.code / name
         pages.append(Page(language, name, own if own.is_file() else source, out_of(language, name),
                           fallback=not own.is_file()))
+    return pages
+
+
+def dev_out(name: PurePosixPath) -> PurePosixPath:
+    """Where the developer documentation's page *name* (under ``devdocs/``) is written: a
+    directory's ``README.md`` is its ``index.html``, so a module named ``index``
+    (``navigator.lib.plugins.index``) is ``index-module.html`` beside it."""
+    stem = "index" if name.name == "README.md" else "index-module" if name.stem == "index" else name.stem
+    return DEV / name.parent / f"{stem}.html"
+
+
+def dev_pages() -> list[Page]:
+    """Every page of ``devdocs/``, in English: the index, the guides in their
+    order, then the reference in the order of its modules' names."""
+    def key(source: Path) -> tuple[int, str]:
+        name = source.relative_to(DEVDOCS)
+        section = {"guides": 1, "reference": 2}.get(name.parts[0], 0) if len(name.parts) > 1 else 0
+        # A package's README.md comes before the modules in it, as the module's name does.
+        path = name.parent.as_posix() if name.name == "README.md" else name.with_suffix("").as_posix()
+        return section, path
+    pages = []
+    for source in sorted(DEVDOCS.rglob("*.md"), key=key):
+        name = PurePosixPath(source.relative_to(DEVDOCS).as_posix())
+        pages.append(Page(ENGLISH, name, source, dev_out(name), dev=True))
     return pages
 
 
@@ -469,6 +512,9 @@ def order_of(language: Language, pages: list[Page]) -> list[Page]:
 
 @dataclass
 class Env:
+    """What the render rules share while one page is rendered: the page, the assets it links, and
+    the heading anchors used so far."""
+
     page: Page
     assets: set[tuple[Path, PurePosixPath]]  # (file on disk, where it goes in the site)
     taken: dict[str, int] = field(default_factory=dict)
@@ -487,6 +533,12 @@ def rewrite(href: str, env: Env, *, image: bool = False) -> str:
             env.assets.add((HERE / "static" / target.relative_to("assets") if target.parts[0] == "assets"
                             else ROOT / target, target))
         return quote(relative(str(target) + ("/" if path.endswith("/") else ""), page.out)) + hash_ + anchor
+    if page.dev:  # devdocs/: its own pages, or a file of the repository on GitHub
+        source = (page.source.parent / path).resolve()
+        if source.is_relative_to(DEVDOCS) and source.suffix == ".md":
+            target = dev_out(PurePosixPath(source.relative_to(DEVDOCS).as_posix()))
+            return quote(relative(target, page.out)) + hash_ + anchor
+        return f"{GITHUB}/blob/master/{source.relative_to(ROOT).as_posix()}" + hash_ + anchor
     if page.site:
         raise ValueError(f"{page.source}: link {href!r} should start with / (the site's root)")
     if path.endswith(".md"):  # another page of Help, in the page's own language
@@ -575,7 +627,8 @@ def _fence(self, tokens, idx, options, env: Env):
     token = tokens[idx]
     language = (token.info or "").strip().split()[0] if token.info else ""
     try:
-        lexer = get_lexer_by_name(language) if language else None
+        lexer = (OWN_LEXERS[language]() if language in OWN_LEXERS
+                 else get_lexer_by_name(language) if language else None)
     except ClassNotFound:
         lexer = None
     if lexer is None:
@@ -601,6 +654,8 @@ def _table_close(self, tokens, idx, options, env: Env):
 
 
 def renderer() -> MarkdownIt:
+    """Help's Markdown parser with the site's own render rules for headings, links, pictures, code
+    and tables."""
     md = parser()
     for name, rule in (("heading_open", _heading_open), ("heading_close", _heading_close),
                        ("link_open", _link_open), ("image", _image), ("fence", _fence),
@@ -689,6 +744,68 @@ def tree_html(language: Language, current: Page | None, pages: dict[str, Page],
     return "\n".join(rows)
 
 
+def dev_children(pages: dict[str, Page]) -> dict[PurePosixPath, list[tuple[PurePosixPath, Page]]]:
+    """Each directory of the reference: (the module or package, its page) under it, by name."""
+    kids: dict[PurePosixPath, list[tuple[PurePosixPath, Page]]] = {}
+    for name, page in pages.items():
+        path = PurePosixPath(name)
+        if path.name == "README.md":
+            if path.parent != PurePosixPath("."):
+                kids.setdefault(path.parent.parent, []).append((path.parent, page))
+        else:
+            kids.setdefault(path.parent, []).append((path.with_suffix(""), page))
+    for items in kids.values():
+        items.sort(key=lambda item: item[0].name)
+    return kids
+
+
+def dev_tree_html(current: Page, pages: dict[str, Page],
+                  kids: dict[PurePosixPath, list[tuple[PurePosixPath, Page]]] | None = None) -> str:
+    """The developer documentation's contents as a tree: the guides always
+    listed, the reference opened down to the current page's package."""
+    kids = dev_children(pages) if kids is None else kids
+    rows: list[str] = []
+    here = current.out
+
+    def row(prefix: str, caption: str, page: Page, kind: str) -> None:
+        selected = page is current
+        classes = kind + (" selected" if selected else "")
+        attribute = ' aria-current="page"' if selected else ""
+        rows.append(f'<li class="{classes}"><span class="lines" aria-hidden="true">{html.escape(prefix)}</span>'
+                    f'<a class="label" href="{html.escape(relative(page.out, here))}"{attribute}>'
+                    f'{html.escape(caption)}</a></li>')
+
+    def sections(prefix: str, page: Page) -> None:
+        found = page_sections(page) if page is current else []
+        for k, (anchor, text) in enumerate(found):
+            last = k == len(found) - 1
+            rows.append(f'<li class="section"><span class="lines" aria-hidden="true">'
+                        f'{html.escape(prefix + ("└─" if last else "├─"))}</span>'
+                        f'<a class="label" href="#{html.escape(quote(anchor))}">{html.escape(text)}</a></li>')
+
+    row("", "Developers", pages["README.md"], "root")
+    guides = sorted((p for name, p in pages.items() if name.startswith("guides/") and p.name.name != "README.md"),
+                    key=lambda p: p.name.name)
+    row("├─", "Programming guides", pages["guides/README.md"], "page")
+    for k, page in enumerate(guides):
+        last = k == len(guides) - 1
+        row("│ " + ("└─" if last else "├─"), page.title, page, "page")
+        sections("│ " + ("  " if last else "│ "), page)
+
+    def walk(directory: PurePosixPath, prefix: str) -> None:
+        items = kids.get(directory, [])
+        for k, (path, page) in enumerate(items):
+            last = k == len(items) - 1
+            package = page.name.name == "README.md"
+            row(prefix + ("└─" if last else "├─"), path.name, page, "page")
+            if package and current.name.is_relative_to(path):
+                walk(path, prefix + ("  " if last else "│ "))
+
+    row("└─", "Library reference", pages["reference/README.md"], "page")
+    walk(PurePosixPath("reference"), "  ")
+    return "\n".join(rows)
+
+
 _MIRRORED = str.maketrans("├└┌", "┤┘┐")
 
 _SECTION = re.compile(r'<h2 id="([^"]+)">(.*?)<a class="anchor"', re.S)
@@ -758,6 +875,10 @@ def write_page(out: Path, page: Page, *, language: Language, tree: str, previous
         contents=link(contents),
         menu_install=hot(language.install),
         install=link("install/index.html"),
+        menu_guides=hot("Guides"),
+        guides=link(DEV / "guides" / "index.html"),
+        menu_reference=hot("Reference"),
+        reference=link(DEV / "reference" / "index.html"),
         github=GITHUB,
         menu_language=hot(language.language),
         languages=languages,
@@ -793,6 +914,9 @@ def prepare(out: Path) -> None:
 
 
 def build(out: Path, languages: list[Language], base_url: str | None, font: str = "system") -> list[Page]:
+    """Build the site into *out*: Help in each of *languages*, the site's own pages, the developer
+    documentation when there is any, the assets and, with *base_url*, ``sitemap.xml``; returns the
+    pages written."""
     if base_url and not base_url.endswith("/"):
         base_url += "/"
     prepare(out)
@@ -831,6 +955,23 @@ def build(out: Path, languages: list[Language], base_url: str | None, font: str 
                    alternates=root_alternates if name == "index.md" else {}, base_url=base_url,
                    menu=root_alternates, font=font)
         written.append(page)
+
+    # The developer documentation, in English.
+    if DEVDOCS.is_dir():
+        ordered = dev_pages()
+        for page in ordered:
+            render(page, assets)
+        pages = {str(page.name): page for page in ordered}
+        menu = {code: PurePosixPath(code) / "index.html" for code in by_language}
+        kids = dev_children(pages)
+        for i, page in enumerate(ordered):
+            section = page.name.parts[0] if len(page.name.parts) > 1 else ""
+            previous = ordered[i - 1] if i and (ordered[i - 1].name.parts[0] == section) else None
+            following = (ordered[i + 1] if i + 1 < len(ordered) and ordered[i + 1].name.parts[0] == section
+                         else None)
+            write_page(out, page, language=ENGLISH, tree=dev_tree_html(page, pages, kids), previous=previous,
+                       following=following, alternates={}, base_url=base_url, menu=menu, font=font)
+            written.append(page)
 
     # What the pages show, and what every page loads.
     for disk, target in sorted(assets):
@@ -937,7 +1078,7 @@ def check(out: Path, pages: list[Page]) -> list[str]:
                 if unquote(anchor) not in ids:
                     problems.append(f"{where}: no #{unquote(anchor)} in {target.relative_to(out)}")
     for page in pages:
-        if page.site:
+        if page.site or page.dev:
             continue
         helps = set(help_markdown.render(page.source.read_bytes(), 80).anchors)
         if set(page.anchors) != helps:
@@ -948,6 +1089,8 @@ def check(out: Path, pages: list[Page]) -> list[str]:
 
 
 def main(argv: list[str] | None = None) -> int:
+    """Build the site into ``--out``, or with ``--check`` into a temporary directory, returning 1 on
+    a broken link or anchor."""
     parser_ = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser_.add_argument("--out", type=Path, default=DEFAULT_OUT, help="where to write the site (build/site)")
     parser_.add_argument("--base-url", help="the canonical address the site is served at, such as "

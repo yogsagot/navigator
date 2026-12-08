@@ -250,12 +250,15 @@ def _navml(arguments: list[str], cwd: Path) -> subprocess.CompletedProcess[str]:
 
 @dataclass
 class Report:
+    """What :func:`check` found: the errors, the warnings and the checks passed, each a line."""
+
     errors: list[str] = field(default_factory=list)
     warnings: list[str] = field(default_factory=list)
     passed: list[str] = field(default_factory=list)
 
     @property
     def ok(self) -> bool:
+        """Whether the check found no error."""
         return not self.errors
 
 

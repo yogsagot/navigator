@@ -87,6 +87,8 @@ class BitGrid(Control):
         return None
 
     async def flip(self, bit: int) -> bool:
+        """Bit *bit* flipped: the cursor put on it and :class:`BitFlipped` emitted.  Nothing past the word's
+        width or while the grid is inert."""
         if bit >= self.bits or self.inert:
             return True
         self.cursor = bit

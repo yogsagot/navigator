@@ -167,6 +167,7 @@ class LineReader:
         self._chars = 0
 
     def feed(self, chunk: bytes) -> None:
+        """Take the next *chunk* of bytes: the lines it completes are decoded and kept, the rest held for the next."""
         if self._head is not None:
             chunk = self._head + chunk
             if len(chunk) < 4 and chunk and any(
@@ -480,9 +481,11 @@ class Document:
 
     @property
     def end(self) -> Pos:
+        """The position just after the last character."""
         return Pos(len(self.lines) - 1, len(self.lines[-1]))
 
     def clamp(self, pos: Pos) -> Pos:
+        """*pos* moved inside the text: onto its last line at most, and no further than that line's end."""
         line = max(0, min(pos.line, len(self.lines) - 1))
         return Pos(line, max(0, min(pos.index, len(self.lines[line]))))
 

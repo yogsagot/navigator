@@ -55,52 +55,56 @@ class LogWindow(Window, _Component):
     __navml_source__ = "log_window.nml"
 
     #: The keys this component binds, read through key_table().
-    keys = {    # log_window.nml:38
-        'escape': CloseWindow,    # log_window.nml:39
-        'ctrl+r': Rescan,    # log_window.nml:40
-        'alt+r': Rescan,    # log_window.nml:41
-        'ctrl+a': GitShowAll,    # log_window.nml:42
-        'f3': GitShowDiff,    # log_window.nml:43
-        'tab': SelectNext,    # log_window.nml:44
-        'shift+tab': SelectPrevious,    # log_window.nml:45
+    keys = {    # log_window.nml:40
+        'escape': CloseWindow,    # log_window.nml:41
+        'ctrl+r': Rescan,    # log_window.nml:42
+        'alt+r': Rescan,    # log_window.nml:43
+        'ctrl+a': GitShowAll,    # log_window.nml:44
+        'f3': GitShowDiff,    # log_window.nml:45
+        'tab': SelectNext,    # log_window.nml:46
+        'shift+tab': SelectPrevious,    # log_window.nml:47
     }
 
     #: The branches' column, and how many rows the details and the files take.
     tree_width: int = _reactive(24)    # log_window.nml:34
-    details_height: int = _reactive(5)    # log_window.nml:35
-    files_height: int = _reactive(6)    # log_window.nml:36
+
+    #: The rows the commit's details take.
+    details_height: int = _reactive(5)    # log_window.nml:36
+
+    #: The rows its changed files take.
+    files_height: int = _reactive(6)    # log_window.nml:38
 
     #: Ids, annotated so the hand-written half completes them.
-    branches: BranchTree    # log_window.nml:59
-    filter_caption: Label    # log_window.nml:68
-    filter: ProcessFilter    # log_window.nml:77
-    commits: CommitList    # log_window.nml:85
-    details: StaticText    # log_window.nml:95
-    files: FileList    # log_window.nml:104
-    git_menu: SubMenu    # log_window.nml:114
+    branches: BranchTree    # log_window.nml:61
+    filter_caption: Label    # log_window.nml:70
+    filter: ProcessFilter    # log_window.nml:79
+    commits: CommitList    # log_window.nml:87
+    details: StaticText    # log_window.nml:97
+    files: FileList    # log_window.nml:106
+    git_menu: SubMenu    # log_window.nml:116
 
     #: The commands this component handles itself.
-    async def on_rescan(self, event: _Any) -> bool:    # log_window.nml:49
+    async def on_rescan(self, event: _Any) -> bool:    # log_window.nml:51
         """``Rescan``."""
         self.reload()
         return True
 
-    async def on_git_show_all(self, event: _Any) -> bool:    # log_window.nml:50
+    async def on_git_show_all(self, event: _Any) -> bool:    # log_window.nml:52
         """``GitShowAll``."""
         self.show_ref('--all')
         return True
 
-    async def on_git_show_diff(self, event: _Any) -> bool:    # log_window.nml:51
+    async def on_git_show_diff(self, event: _Any) -> bool:    # log_window.nml:53
         """``GitShowDiff``."""
         self.spawn(self.show_diff())
         return True
 
-    async def on_select_next(self, event: _Any) -> bool:    # log_window.nml:52
+    async def on_select_next(self, event: _Any) -> bool:    # log_window.nml:54
         """``SelectNext``."""
         self._step(1)
         return True
 
-    async def on_select_previous(self, event: _Any) -> bool:    # log_window.nml:53
+    async def on_select_previous(self, event: _Any) -> bool:    # log_window.nml:55
         """``SelectPrevious``."""
         self._step(-1)
         return True
@@ -113,140 +117,140 @@ class LogWindow(Window, _Component):
     # so its override wins over the stub without either half naming
     # the other.
 
-    async def on_branches_chosen(self, event: _Event) -> bool:    # log_window.nml:59
+    async def on_branches_chosen(self, event: _Event) -> bool:    # log_window.nml:61
         """``branches`` raised an event whose handler is ``on_chosen``."""
         return False
 
-    async def on_commits_chosen(self, event: _Event) -> bool:    # log_window.nml:85
+    async def on_commits_chosen(self, event: _Event) -> bool:    # log_window.nml:87
         """``commits`` raised an event whose handler is ``on_chosen``."""
         return False
 
-    async def on_commits_sort_chosen(self, event: _Event) -> bool:    # log_window.nml:85
+    async def on_commits_sort_chosen(self, event: _Event) -> bool:    # log_window.nml:87
         """``commits`` raised an event whose handler is ``on_sort_chosen``."""
         return False
 
-    async def on_files_chosen(self, event: _Event) -> bool:    # log_window.nml:104
+    async def on_files_chosen(self, event: _Event) -> bool:    # log_window.nml:106
         """``files`` raised an event whose handler is ``on_chosen``."""
         return False
 
-    async def on_files_sort_chosen(self, event: _Event) -> bool:    # log_window.nml:104
+    async def on_files_sort_chosen(self, event: _Event) -> bool:    # log_window.nml:106
         """``files`` raised an event whose handler is ``on_sort_chosen``."""
         return False
 
     def __init__(self, **kwargs: _Any) -> None:
         super().__init__(**kwargs)
-        self.branches = BranchTree(parent=self)    # log_window.nml:58
-        self.filter_caption = Label(parent=self)    # log_window.nml:67
-        self.filter = ProcessFilter(parent=self)    # log_window.nml:76
-        self.commits = CommitList(parent=self)    # log_window.nml:84
-        self.details = StaticText(parent=self)    # log_window.nml:94
-        self.files = FileList(parent=self)    # log_window.nml:103
-        self.git_menu = SubMenu(parent=self)    # log_window.nml:113
-        _w1 = MenuItem(parent=self.git_menu)    # log_window.nml:116
-        _w2 = MenuItem(parent=self.git_menu)    # log_window.nml:117
-        _w3 = MenuItem(parent=self.git_menu)    # log_window.nml:118
-        _w4 = MenuLine(parent=self.git_menu)    # log_window.nml:120
-        _w5 = MenuItem(parent=self.git_menu)    # log_window.nml:121
-        _w6 = MenuItem(parent=self.git_menu)    # log_window.nml:122
-        _w7 = MenuLine(parent=self.git_menu)    # log_window.nml:123
-        _w8 = MenuItem(parent=self.git_menu)    # log_window.nml:124
+        self.branches = BranchTree(parent=self)    # log_window.nml:60
+        self.filter_caption = Label(parent=self)    # log_window.nml:69
+        self.filter = ProcessFilter(parent=self)    # log_window.nml:78
+        self.commits = CommitList(parent=self)    # log_window.nml:86
+        self.details = StaticText(parent=self)    # log_window.nml:96
+        self.files = FileList(parent=self)    # log_window.nml:105
+        self.git_menu = SubMenu(parent=self)    # log_window.nml:115
+        _w1 = MenuItem(parent=self.git_menu)    # log_window.nml:118
+        _w2 = MenuItem(parent=self.git_menu)    # log_window.nml:119
+        _w3 = MenuItem(parent=self.git_menu)    # log_window.nml:120
+        _w4 = MenuLine(parent=self.git_menu)    # log_window.nml:122
+        _w5 = MenuItem(parent=self.git_menu)    # log_window.nml:123
+        _w6 = MenuItem(parent=self.git_menu)    # log_window.nml:124
+        _w7 = MenuLine(parent=self.git_menu)    # log_window.nml:125
+        _w8 = MenuItem(parent=self.git_menu)    # log_window.nml:126
 
         self.help_topic = 'plugin_git/README.md#the-log'    # log_window.nml:27
         self.title = _bind(lambda _o: _tr('Git log'), yielding=True)    # log_window.nml:28
         self.zoomed = True    # log_window.nml:29
         self.min_width = 60    # log_window.nml:30
         self.min_height = 18    # log_window.nml:31
-        self.first_focus = _bind(lambda _o: self.commits)    # log_window.nml:55
-        self.local_menu = _bind(lambda _o: self.git_menu)    # log_window.nml:56
+        self.first_focus = _bind(lambda _o: self.commits)    # log_window.nml:57
+        self.local_menu = _bind(lambda _o: self.git_menu)    # log_window.nml:58
 
-        self.branches.framed = False    # log_window.nml:60
-        self.branches.x = 1    # log_window.nml:61
-        self.branches.width = _bind(lambda _o: self.tree_width)    # log_window.nml:62
-        self.branches.y = 1    # log_window.nml:64
-        self.branches.height = _bind(lambda _o: max(0, _o.parent.height - 2))    # log_window.nml:65
-        self.branches.on_chosen = self.on_branches_chosen    # log_window.nml:59
+        self.branches.framed = False    # log_window.nml:62
+        self.branches.x = 1    # log_window.nml:63
+        self.branches.width = _bind(lambda _o: self.tree_width)    # log_window.nml:64
+        self.branches.y = 1    # log_window.nml:66
+        self.branches.height = _bind(lambda _o: max(0, _o.parent.height - 2))    # log_window.nml:67
+        self.branches.on_chosen = self.on_branches_chosen    # log_window.nml:61
 
-        self.filter_caption.x = _bind(lambda _o: self.tree_width + 2)    # log_window.nml:69
-        self.filter_caption.y = 1    # log_window.nml:70
-        self.filter_caption.width = 8    # log_window.nml:71
-        self.filter_caption.text = _bind(    # log_window.nml:72
+        self.filter_caption.x = _bind(lambda _o: self.tree_width + 2)    # log_window.nml:71
+        self.filter_caption.y = 1    # log_window.nml:72
+        self.filter_caption.width = 8    # log_window.nml:73
+        self.filter_caption.text = _bind(    # log_window.nml:74
             lambda _o: _tr('~F~ilter'),
             yielding=True,
         )
-        self.filter_caption.link = _bind(lambda _o: self.filter)    # log_window.nml:73
+        self.filter_caption.link = _bind(lambda _o: self.filter)    # log_window.nml:75
 
-        self.filter.y = 1    # log_window.nml:78
-        self.filter.width = _bind(    # log_window.nml:79
+        self.filter.y = 1    # log_window.nml:80
+        self.filter.width = _bind(    # log_window.nml:81
             lambda _o: max(1, _o.parent.width - 2 - _o.x)
         )
-        self.filter.tooltip = _bind(    # log_window.nml:82
+        self.filter.tooltip = _bind(    # log_window.nml:84
             lambda _o: _tr('Show only the commits whose subject, author or hash holds this'),
             yielding=True,
         )
-        self.filter.x = _bind(    # log_window.nml:81
+        self.filter.x = _bind(    # log_window.nml:83
             lambda _o: self.filter_caption.x + self.filter_caption.width
         )
 
-        self.commits.framed = False    # log_window.nml:86
-        self.commits.x = _bind(lambda _o: self.tree_width + 1)    # log_window.nml:88
-        self.commits.width = _bind(lambda _o: max(0, _o.parent.width - _o.x))    # log_window.nml:89
-        self.commits.y = 2    # log_window.nml:90
-        self.commits.height = _bind(    # log_window.nml:91
+        self.commits.framed = False    # log_window.nml:88
+        self.commits.x = _bind(lambda _o: self.tree_width + 1)    # log_window.nml:90
+        self.commits.width = _bind(lambda _o: max(0, _o.parent.width - _o.x))    # log_window.nml:91
+        self.commits.y = 2    # log_window.nml:92
+        self.commits.height = _bind(    # log_window.nml:93
             lambda _o: max(0, _o.parent.height - (self.details_height + self.files_height + 1) - 2)
         )
-        self.commits.on_chosen = self.on_commits_chosen    # log_window.nml:85
-        self.commits.on_sort_chosen = self.on_commits_sort_chosen    # log_window.nml:85
+        self.commits.on_chosen = self.on_commits_chosen    # log_window.nml:87
+        self.commits.on_sort_chosen = self.on_commits_sort_chosen    # log_window.nml:87
 
-        self.details.wrap = True    # log_window.nml:96
-        self.details.height = _bind(lambda _o: self.details_height)    # log_window.nml:97
-        self.details.x = _bind(lambda _o: self.tree_width + 2)    # log_window.nml:99
-        self.details.width = _bind(    # log_window.nml:100
+        self.details.wrap = True    # log_window.nml:98
+        self.details.height = _bind(lambda _o: self.details_height)    # log_window.nml:99
+        self.details.x = _bind(lambda _o: self.tree_width + 2)    # log_window.nml:101
+        self.details.width = _bind(    # log_window.nml:102
             lambda _o: max(0, _o.parent.width - 1 - _o.x)
         )
-        self.details.y = _bind(    # log_window.nml:101
+        self.details.y = _bind(    # log_window.nml:103
             lambda _o: max(0, _o.parent.height - (self.files_height + 1) - _o.height)
         )
 
-        self.files.framed = False    # log_window.nml:105
-        self.files.height = _bind(lambda _o: self.files_height)    # log_window.nml:106
-        self.files.x = _bind(lambda _o: self.tree_width + 1)    # log_window.nml:108
-        self.files.width = _bind(lambda _o: max(0, _o.parent.width - _o.x))    # log_window.nml:109
-        self.files.y = _bind(    # log_window.nml:110
+        self.files.framed = False    # log_window.nml:107
+        self.files.height = _bind(lambda _o: self.files_height)    # log_window.nml:108
+        self.files.x = _bind(lambda _o: self.tree_width + 1)    # log_window.nml:110
+        self.files.width = _bind(lambda _o: max(0, _o.parent.width - _o.x))    # log_window.nml:111
+        self.files.y = _bind(    # log_window.nml:112
             lambda _o: max(0, _o.parent.height - 1 - _o.height)
         )
-        self.files.on_chosen = self.on_files_chosen    # log_window.nml:104
-        self.files.on_sort_chosen = self.on_files_sort_chosen    # log_window.nml:104
+        self.files.on_chosen = self.on_files_chosen    # log_window.nml:106
+        self.files.on_sort_chosen = self.on_files_sort_chosen    # log_window.nml:106
 
-        self.git_menu.text = _bind(lambda _o: _tr('~G~it'), yielding=True)    # log_window.nml:113
-        self.git_menu.after = 'File'    # log_window.nml:113
-        self.git_menu.tooltip = _bind(    # log_window.nml:115
+        self.git_menu.text = _bind(lambda _o: _tr('~G~it'), yielding=True)    # log_window.nml:115
+        self.git_menu.after = 'File'    # log_window.nml:115
+        self.git_menu.tooltip = _bind(    # log_window.nml:117
             lambda _o: _tr("The repository's history, branches and changes"),
             yielding=True,
         )
 
-        _w1.text = _bind(lambda _o: _tr('~R~e-read'), yielding=True)    # log_window.nml:116
-        _w1.command = Rescan    # log_window.nml:116
-        _w1.key = 'Ctrl-R'    # log_window.nml:116
+        _w1.text = _bind(lambda _o: _tr('~R~e-read'), yielding=True)    # log_window.nml:118
+        _w1.command = Rescan    # log_window.nml:118
+        _w1.key = 'Ctrl-R'    # log_window.nml:118
 
-        _w2.text = _bind(lambda _o: _tr('~A~ll branches'), yielding=True)    # log_window.nml:117
-        _w2.command = GitShowAll    # log_window.nml:117
-        _w2.key = 'Ctrl-A'    # log_window.nml:117
+        _w2.text = _bind(lambda _o: _tr('~A~ll branches'), yielding=True)    # log_window.nml:119
+        _w2.command = GitShowAll    # log_window.nml:119
+        _w2.key = 'Ctrl-A'    # log_window.nml:119
 
-        _w3.text = _bind(lambda _o: _tr('~D~iff'), yielding=True)    # log_window.nml:118
-        _w3.command = GitShowDiff    # log_window.nml:118
-        _w3.key = 'F3'    # log_window.nml:118
-        _w3.tooltip = _bind(    # log_window.nml:119
+        _w3.text = _bind(lambda _o: _tr('~D~iff'), yielding=True)    # log_window.nml:120
+        _w3.command = GitShowDiff    # log_window.nml:120
+        _w3.key = 'F3'    # log_window.nml:120
+        _w3.tooltip = _bind(    # log_window.nml:121
             lambda _o: _tr('The file under the cursor beside its version before the commit'),
             yielding=True,
         )
 
-        _w5.text = _bind(lambda _o: _tr('~C~ommit...'), yielding=True)    # log_window.nml:121
-        _w5.command = ShowGitCommit    # log_window.nml:121
+        _w5.text = _bind(lambda _o: _tr('~C~ommit...'), yielding=True)    # log_window.nml:123
+        _w5.command = ShowGitCommit    # log_window.nml:123
 
-        _w6.text = _bind(lambda _o: _tr('~B~ranches...'), yielding=True)    # log_window.nml:122
-        _w6.command = ShowGitBranches    # log_window.nml:122
+        _w6.text = _bind(lambda _o: _tr('~B~ranches...'), yielding=True)    # log_window.nml:124
+        _w6.command = ShowGitBranches    # log_window.nml:124
 
-        _w8.text = _bind(lambda _o: _tr('C~l~ose'), yielding=True)    # log_window.nml:124
-        _w8.command = CloseWindow    # log_window.nml:124
+        _w8.text = _bind(lambda _o: _tr('C~l~ose'), yielding=True)    # log_window.nml:126
+        _w8.command = CloseWindow    # log_window.nml:126
 
         self._navml_built(__class__)

@@ -8,6 +8,7 @@ HistoryEntry(Model):
     table: "history"
     #: The history id the input lines sharing this list name.
     field list_id: str
+    #: The text remembered.
     field text: str
     #: DOS Navigator's flag byte: a pinned entry is never evicted.
     field pinned: bool = False

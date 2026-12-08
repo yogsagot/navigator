@@ -140,6 +140,7 @@ class ListViewer(Control):
             self.scroll = cursor - rows + 1
 
     def move_cursor(self, delta: int) -> None:
+        """Move the cursor *delta* rows; nothing in an empty list."""
         if not self.items:
             return
         # Deliberately unclamped: _clamp_cursor owns that invariant.
@@ -216,9 +217,11 @@ class ListViewer(Control):
                           self.row_style(index, item), self.inner_width)
 
     def title_text(self) -> str:
+        """The caption written into a framed list's top edge; none by default."""
         return ""
 
     def footer_text(self) -> str:
+        """The caption written into a framed list's bottom edge; none by default."""
         return ""
 
     # -- input ---------------------------------------------------------------

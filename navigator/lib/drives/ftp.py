@@ -44,6 +44,7 @@ CONNECTIONS = 3
 
 
 def available() -> str | None:
+    """Always None: FTP is the standard library's ``ftplib`` (``sessions.available``)."""
     return None  # the standard library's
 
 

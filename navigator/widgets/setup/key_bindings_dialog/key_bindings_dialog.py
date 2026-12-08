@@ -108,6 +108,7 @@ class KeyBindingsDialog(Dialog):
         self.detail.text = text
 
     def keys_of(self, entry: Entry) -> tuple[str, ...]:
+        """*entry*'s keys as the dialog has them now: changed, or its defaults."""
         section = self.section
         return self.assignments[section.name].get(entry.name, entry.defaults)
 
@@ -176,6 +177,7 @@ class KeyBindingsDialog(Dialog):
             await self.bind_key(entry, spec, replace)
 
     async def on_unbind_click(self, event: Event) -> bool:
+        """*Clear*: the command under the cursor left with no key."""
         entry = self.entry
         if entry is not None:
             current = dict(self.assignments[self.section.name])
@@ -184,6 +186,7 @@ class KeyBindingsDialog(Dialog):
         return True
 
     async def on_restore_click(self, event: Event) -> bool:
+        """*Default*: the command under the cursor given its default keys back."""
         entry = self.entry
         if entry is not None:
             current = dict(self.assignments[self.section.name])

@@ -262,6 +262,7 @@ class HistoryList(ListViewer, DropDown):
         return True
 
     def footer_text(self) -> str:
+        """The search typed so far while searching, else the list's own footer."""
         if self.search is None:
             return super().footer_text()
         return tr(" Search: ") + f"{self.search} "

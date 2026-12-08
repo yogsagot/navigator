@@ -109,6 +109,7 @@ class TreeNode:
 
     @property
     def loaded(self) -> bool:
+        """Whether the children have been read."""
         return self._children is not None
 
     def children(self) -> list[TreeNode]:
@@ -122,6 +123,7 @@ class TreeNode:
         return self._children  # type: ignore[return-value]
 
     def set_children(self, children: Iterable[TreeNode]) -> None:
+        """Make *children* this node's, each with it as parent."""
         self._children = list(children)
         for child in self._children:
             child.parent = self
@@ -283,6 +285,7 @@ class TreeView(ListViewer):
 
     @computed
     def selected_node(self) -> TreeNode | None:
+        """The node on the selected row, or None."""
         row = self.selected
         return row.node if row is not None else None
 
@@ -347,6 +350,7 @@ class TreeView(ListViewer):
         self.revision += 1
 
     def expand(self, node: TreeNode) -> None:
+        """Open *node* and list the rows again; nothing if it is open already."""
         if not node.expanded:
             node.expanded = True
             self.refresh()
@@ -621,6 +625,7 @@ class TreeView(ListViewer):
             self.search = ""
 
     def end_search(self) -> None:
+        """End the quick search, forgetting what was typed."""
         self.search = None
         self.search_scope = None
         self.search_trail = ()

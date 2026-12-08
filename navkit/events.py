@@ -226,6 +226,7 @@ class MouseClickEvent(Event):
 
     @property
     def is_wheel(self) -> bool:
+        """Whether this is a wheel turn rather than a button press."""
         return self.button.startswith("wheel_")
 
     def translated(self, dx: int, dy: int) -> MouseClickEvent:

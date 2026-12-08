@@ -84,6 +84,7 @@ def parse(text: str, source: str = "<string>") -> tuple[ServerSpec, ...]:
 
 @lru_cache(maxsize=1)
 def default_specs() -> tuple[ServerSpec, ...]:
+    """The language servers the shipped ``lsp.ini`` names, read once."""
     return parse(TEMPLATES[LSP], LSP)
 
 

@@ -46,6 +46,7 @@ class PluginCatalogueDialog(Dialog):
         return usable[0].version if usable else ""
 
     def row_text(self, entry: Any) -> str:
+        """*entry*'s row: its id, its newest usable version and its name, and the version installed if any."""
         newest = self._newest(entry) or "-"
         mark = ""
         if entry.id in self.have:
@@ -62,6 +63,7 @@ class PluginCatalogueDialog(Dialog):
 
     @property
     def current(self) -> Any:
+        """The index entry under the cursor, or None when none is listed."""
         cursor = self.entries.cursor
         return self.shown[cursor] if 0 <= cursor < len(self.shown) else None
 

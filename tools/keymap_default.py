@@ -39,10 +39,12 @@ HEADER = (
 
 
 def text() -> str:
+    """The default key set's text, rendered from Navigator's key tables."""
     return keybindings.render(keybindings.sections(Navigator), {}, HEADER)
 
 
 def main() -> int:
+    """Write the default key set, or with ``--check`` return 1 when the file on disk is stale."""
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--check", action="store_true", help="exit 1 when the file is stale")
     args = parser.parse_args()

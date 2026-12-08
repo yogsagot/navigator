@@ -143,12 +143,15 @@ class Input(_Base):
         return False
 
     async def on_key(self, event: KeyEvent) -> bool:
+        """A key no chord or key table took, before the focus path is offered it; True keeps it."""
         return False
 
     async def on_mouse_click(self, event: MouseClickEvent) -> bool:
+        """A mouse click, before the widgets are offered it; True keeps it."""
         return False
 
     async def on_resize(self, event: ResizeEvent) -> None:
+        """The terminal changed size; a hook for an application subclass."""
         pass
 
     async def on_paste(self, event: PasteEvent) -> bool:

@@ -123,6 +123,7 @@ class DecodeError:
 
     @property
     def text(self) -> str:
+        """:attr:`reason` in words, its values filled in: read on the loop, where the language is."""
         if callable(self.reason):
             text = self.reason()
             return text.format(**self.values) if self.values else text
@@ -157,12 +158,14 @@ class Crc64:
         self.value = ((value << 1) | (value >> 63)) & self.MASK
 
     def update(self, data: bytes) -> None:
+        """Add *data* to the sum."""
         for byte in data:
             self._add(byte)
             self._add(self.count & 0xFF)
             self.count = (self.count + 1) & 0xFFFF
 
     def hex(self) -> str:
+        """The sum as sixteen hexadecimal digits."""
         return f"{self.value:016x}"
 
 
@@ -268,10 +271,12 @@ class Plan:
 
     @property
     def lines(self) -> int:
+        """How many encoded lines a full section takes."""
         return _ceil_div(self.section_size, LINE_BYTES)
 
     @property
     def last_lines(self) -> int:
+        """How many encoded lines the last section takes."""
         return _ceil_div(self.last_size, LINE_BYTES)
 
 

@@ -22,6 +22,7 @@ class FilterLinesDialog(Dialog):
             self.options.value = int(last.regex) | int(last.case) << 1 | int(last.invert) << 2
 
     def pattern(self) -> LinePattern | None:
+        """The :class:`LinePattern` the box describes, or None while its text is empty."""
         what = self.what.value
         if not what:
             return None

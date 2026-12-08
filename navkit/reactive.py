@@ -427,6 +427,7 @@ class Scheduler:
         return bool(self._pending)
 
     def add(self, effect: Effect) -> None:
+        """Queue *effect* to run, by its order, and wake the loop."""
         self._pending.append((effect.order, weakref.ref(effect)))
         if self.wake is not None:
             self.wake()
@@ -681,6 +682,7 @@ class Declaration:
             )
 
     def cell(self, obj: object) -> _Cell:
+        """The cell holding this declaration's value on *obj*, made on first use."""
         cells = _cells(obj)
         cell = cells.get(self.name)
         if cell is None:
@@ -688,6 +690,7 @@ class Declaration:
         return cell
 
     def make(self, obj: object) -> _Cell:
+        """A new cell for *obj*; each kind of declaration makes its own."""
         raise NotImplementedError
 
 
@@ -720,6 +723,7 @@ class Reactive(Declaration, Generic[T]):
         self.equal = equal
 
     def make(self, obj: object) -> _Cell:
+        """A cell holding the default (or the factory's fresh value) for *obj*."""
         value = self.factory() if self.factory is not None else self.default
         return _Cell(obj, self.name, value=value, equal=self.equal)
 
@@ -779,6 +783,7 @@ class Computed(Declaration, Generic[T]):
         self.__doc__ = function.__doc__
 
     def make(self, obj: object) -> _Cell:
+        """A cell that computes its value from the function on *obj*."""
         return _Cell(obj, self.name, compute=self.function, equal=self.equal)
 
     @overload

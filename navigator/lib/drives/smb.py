@@ -44,6 +44,7 @@ CLIENT: Any = None
 
 
 def available() -> str | None:
+    """Why SMB cannot be used here -- smbprotocol missing -- or None (``sessions.available``)."""
     if CLIENT is None and importlib.util.find_spec("smbclient") is None:
         return f"SMB needs smbprotocol: pip install {EXTRA}"
     return None

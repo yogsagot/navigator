@@ -30,6 +30,8 @@ _READER = Background("nav-git-log", workers=1)
 
 
 def matches(commit: Commit, text: str) -> bool:
+    """Whether every word of *text* is found, ignoring case, in *commit*'s subject, author, email or
+    hash."""
     words = text.lower().split()
     haystack = f"{commit.subject} {commit.author} {commit.email} {commit.sha}".lower()
     return all(word in haystack for word in words)
@@ -192,6 +194,7 @@ class LogWindow(Window):
         return False
 
     async def on_sort_chosen(self, event: Any) -> bool:
+        """Swallow a click on a column title: the log's order is the graph's."""
         return True  # the log's order is the graph's: a title is not a sort
 
     async def show_diff(self) -> None:
@@ -224,6 +227,8 @@ class LogWindow(Window):
     # -- kept on a saved desktop --------------------------------------------------------
 
     def saved_state(self) -> dict[str, Any]:
+        """What a saved desktop keeps of the window: the repository's root, the ref and the path
+        shown."""
         return {"root": str(self.repo.root) if self.repo else "", "ref": self.ref, "path": self.path}
 
     @classmethod

@@ -70,6 +70,8 @@ def table(source: str) -> list[int]:
 
 
 def module_text(starts: list[int]) -> str:
+    """The data module's text for the month starts *starts*, twelve a year and the day after the
+    last."""
     years = (len(starts) - 1) // 12
     rows = []
     for year in range(years):
@@ -81,6 +83,8 @@ def module_text(starts: list[int]) -> str:
 
 
 def check() -> int:
+    """``--check``: whether the months are whole years of 29 or 30 days each (or a known exception);
+    1 (naming each problem) if not."""
     namespace: dict = {}
     exec(MODULE.read_text(encoding="utf-8"), namespace)
     starts = namespace["MONTH_STARTS"]
@@ -97,6 +101,7 @@ def check() -> int:
 
 
 def main() -> int:
+    """Download van Gent's tabulation, write the module from it and :func:`check` it."""
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--check", action="store_true", help="exit 1 when the module is inconsistent")
     args = parser.parse_args()

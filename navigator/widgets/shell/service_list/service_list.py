@@ -43,6 +43,7 @@ class ServiceList(ColumnList):
         self.noun = "unit"
 
     def titles(self) -> tuple[str, ...]:
+        """The service list's column titles: unit (or service), state, start-up and description."""
         first = tr("Unit") if self.noun == "unit" else tr("Service")
         return (first, tr("State"), tr("Start-up"), tr("Description"))
 

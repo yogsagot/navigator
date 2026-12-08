@@ -22,10 +22,12 @@ from navigator.commands import PrintFile  # noqa: F401 -- re-exported
 
 
 class UserMenu(Command):
+    """F2, Utilities > *User menu*: ``cmUserMenu``, DN's ``ExecUserMenu`` -- the ``menu.ini`` box."""
     title = "User"
 
 
 class View(Command):
+    """F3: ``cmFileView``, the file at the cursor in a viewer window."""
     title = "View"
 
 
@@ -61,6 +63,7 @@ class ViewAsSpreadsheet(Command):
 
 
 class Edit(Command):
+    """F4: ``cmEditFile``, the file at the cursor in an editor window."""
     title = "Edit"
 
 
@@ -73,10 +76,12 @@ class AlternateEdit(Command):
 
 
 class Copy(Command):
+    """F5: ``cmCopyFiles``, the selection copied after the Copy dialog asks where."""
     title = "Copy"
 
 
 class RenameMove(Command):
+    """F6: ``cmMoveFiles``, the selection renamed or moved: the Copy dialog with *Remove source* ticked."""
     title = "Ren"
 
 
@@ -142,6 +147,7 @@ class ChangeAttributes(Command):
 
 
 class MakeDirectory(Command):
+    """F7: ``cmPanelMkDir``, a new directory in the active panel's, or under the tree's cursor."""
     title = "MkDir"
 
 

@@ -529,6 +529,7 @@ class AttrDialog(Dialog):
         return True
 
     async def add_acl_entry(self) -> None:
+        """Insert or *Add*: an ACL entry asked for in a box over the dialog, joining the list."""
         from navigator.widgets.file_ops.acl_entry_dialog import AclEntryDialog
 
         box = AclEntryDialog(self._all_users, self._all_groups, can_default=bool(self.survey.dirs))
@@ -544,6 +545,7 @@ class AttrDialog(Dialog):
         self.acl_list.focus()
 
     async def edit_acl_entry(self) -> None:
+        """Enter or *Edit*: the cursor's ACL entry's permissions changed in a box over the dialog."""
         from navigator.widgets.file_ops.acl_entry_dialog import AclEntryDialog
 
         row = self._acl_row()
@@ -564,6 +566,7 @@ class AttrDialog(Dialog):
         self.acl_list.focus()
 
     def delete_acl_entry(self) -> None:
+        """Delete or *Delete*: the cursor's ACL entry gone from the list."""
         row = self._acl_row()
         if row is None:
             return
@@ -608,6 +611,7 @@ class AttrDialog(Dialog):
         return True
 
     async def add_xattr(self) -> None:
+        """Insert or *Add*: an extended attribute asked for in a box over the dialog, joining the list."""
         from navigator.widgets.file_ops.xattr_entry_dialog import XattrEntryDialog
 
         answer = await XattrEntryDialog().execute(self.application)
@@ -619,6 +623,7 @@ class AttrDialog(Dialog):
         self.xattr_list.focus()
 
     async def edit_xattr(self) -> None:
+        """Enter or *Edit*: the cursor's extended attribute's value changed in a box over the dialog."""
         from navigator.widgets.file_ops.xattr_entry_dialog import XattrEntryDialog
 
         name = self._xattr_row()
@@ -632,6 +637,7 @@ class AttrDialog(Dialog):
         self.xattr_list.focus()
 
     def delete_xattr(self) -> None:
+        """Delete or *Delete*: the cursor's extended attribute gone from the list."""
         name = self._xattr_row()
         if name is None:
             return

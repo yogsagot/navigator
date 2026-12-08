@@ -81,6 +81,8 @@ def available() -> str | None:
 
 
 def is_aws(host: str) -> bool:
+    """Whether *host* is Amazon's own endpoint (:data:`AWS_HOST`) or a regional one of Amazon's, not
+    another service's that speaks S3."""
     return host == AWS_HOST or _AWS_REGIONAL.match(host) is not None
 
 

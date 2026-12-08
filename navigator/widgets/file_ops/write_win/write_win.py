@@ -26,11 +26,13 @@ class WriteWin(Dialog):
         return None
 
     async def on_cancel(self, event: Cancel) -> bool:
+        """Esc: stop the work, unless it cannot stop half way, when it does nothing."""
         if not self.cancellable:
             return True
         return await super().on_cancel(event)
 
     async def on_default(self, event: Default) -> bool:
+        """Enter on *Cancel*: as Esc, unless the work cannot stop half way, when it does nothing."""
         if not self.cancellable:
             return True
         return await super().on_default(event)

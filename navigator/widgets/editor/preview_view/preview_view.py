@@ -180,10 +180,12 @@ class PreviewView(Widget):
         return max(0, min(top, max(0, rows - self.height)))
 
     def scroll_by(self, rows: int) -> None:
+        """The view scrolled by *rows*, kept within the layout."""
         self.top = self._clamp(self.top + rows)
 
     @property
     def total(self) -> int:
+        """The number of rows the rendered layout has, 0 before the first lands."""
         layout = self.layout
         return len(layout.rows) if layout is not None else 0
 

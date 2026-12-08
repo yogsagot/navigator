@@ -101,6 +101,7 @@ def calendar_view(section: CountryData | None = None) -> str:
 
 
 def twelve_hours(section: CountryData | None = None) -> bool:
+    """Whether times are shown on a twelve-hour clock, as *section* (else Country Setup's) says."""
     return (section or SETTINGS.country).time_format == "12h"
 
 

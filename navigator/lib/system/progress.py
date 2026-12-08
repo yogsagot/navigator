@@ -53,6 +53,7 @@ class Rate:
         self.samples: deque[tuple[float, int]] = deque()
 
     def add(self, now: float, done: int) -> None:
+        """Take the count *done* at the moment *now*, dropping samples older than the window (two always kept)."""
         self.samples.append((now, done))
         while len(self.samples) > 2 and now - self.samples[0][0] > self.window:
             self.samples.popleft()

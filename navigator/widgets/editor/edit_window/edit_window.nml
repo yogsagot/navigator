@@ -105,6 +105,7 @@ EditWindow(Window):
     #: that puts something beside or above it (``ProjectWindow``'s tree and
     #: tab strip).
     property area_left: 1
+    #: The row where the edit area starts, as :attr:`area_left` is its column.
     property area_top: 1
     #: Whether there is a text to show: a project's window with no tab open
     #: shows none, and hides the editor and everything that reports on it.
@@ -113,6 +114,7 @@ EditWindow(Window):
     #: rendered on the right, a divider between; its width in columns, 0
     #: for half (``EditWindow.preview_columns``).
     property preview: False
+    #: The split preview's width in columns; 0 for half the area.
     property preview_width: 0
 
     #: *Line numbers* (a departure: DN numbered no lines), left of the text

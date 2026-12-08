@@ -164,6 +164,7 @@ def lexers() -> list[tuple[str, str, tuple[str, ...]]]:
 
 
 def render() -> str:
+    """The text of ``highlight.ini``'s template, generated from the installed Pygments' lexers."""
     entries = lexers()
     claims: dict[str, set[str]] = defaultdict(set)   # pattern, folded -> lexer names
     for name, _, patterns in entries:
@@ -211,6 +212,7 @@ def render() -> str:
 
 
 def main() -> int:
+    """Write the template, or with ``--check`` return 1 when the file on disk is stale."""
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--check", action="store_true", help="exit 1 if the file is stale")
     args = parser.parse_args()

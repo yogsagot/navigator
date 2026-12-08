@@ -57,6 +57,7 @@ NO_CHECKSUMS = "no checksums in it"
 
 
 def new_hash(algorithm: str) -> Any:
+    """A new hash object for *algorithm*, as :mod:`hashlib` names it."""
     return hashlib.blake2b() if algorithm == "blake2b" else hashlib.new(algorithm)
 
 
@@ -362,6 +363,7 @@ class VerifyResult:
 
     @property
     def bad(self) -> int:
+        """How many files did not verify: failed, missing or unreadable."""
         return len(self.failed) + len(self.missing) + len(self.unreadable)
 
 

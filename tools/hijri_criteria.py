@@ -37,6 +37,7 @@ EARTH_RADIUS = 6378.14
 
 
 def tt(jd_ut: float) -> float:
+    """*jd_ut* (Universal Time) as Terrestrial Time, by :func:`delta_t`."""
     year = 2000 + (jd_ut - 2451545.0) / 365.25
     return jd_ut + delta_t(year) / 86400
 
@@ -45,6 +46,7 @@ def tt(jd_ut: float) -> float:
 
 
 def sun_altitude(jd_ut: float, lat: float, lon: float) -> float:
+    """The Sun's altitude in degrees at *jd_ut*, seen from latitude *lat* and longitude *lon*."""
     jde = tt(jd_ut)
     ls, _ = M.sun(jde)
     _, eps = M.nutation(jde)
@@ -89,6 +91,7 @@ def crescent(jd_ut: float, lat: float, lon: float, topocentric: bool, refraction
 
 
 def grid(lat0, lat1, lon0, lon1, step):
+    """Every ``(lat, lon)`` from *lat0*, *lon0* to *lat1*, *lon1* in steps of *step* degrees."""
     lat = lat0
     while lat <= lat1 + 1e-9:
         lon = lon0
@@ -148,6 +151,8 @@ class Rule:
         self.americas_exception = americas_exception
 
     def seen(self, day: datetime.date, conjunction_ut: float) -> bool:
+        """Whether the crescent is seen in the rule's region at sunset on *day*, the conjunction at
+        *conjunction_ut*, or else on the Americas' mainland where the rule's exception allows it."""
         if self._seen(self.region, day, conjunction_ut, self.before_utc_midnight):
             return True
         if self.americas_exception and conjunction_ut < self._nz_fajr(day):
@@ -195,6 +200,7 @@ class Rule:
 
 
 def published(name: str, source: str) -> list[int]:
+    """The month starts of the array *name* in van Gent's *source*, as ``date`` ordinals."""
     match = re.search(name + r"\s*=\s*new Array\(([^)]*)\)", source)
     return [int(v) + MCJDN - ORDINAL for v in re.findall(r"\d+", match[1])]
 
@@ -269,10 +275,13 @@ def hijri_month(day: int) -> tuple[int, int]:
 
 
 def rule_for(rules, year: int) -> Rule:
+    """The rule in force in Hijri *year*: the last of *rules* whose ``since`` it has reached."""
     return [rule for since, rule in rules if year >= since][-1]
 
 
 def check(name: str) -> int:
+    """``--check``: whether the months of calendar *name*'s module are each 29 or 30 days; 1 (naming
+    each problem) if not."""
     path = ROOT / "navml" / f"{name}_data.py"
     namespace: dict = {}
     exec(path.read_text(encoding="utf-8"), namespace)
@@ -284,6 +293,9 @@ def check(name: str) -> int:
 
 
 def main() -> int:
+    """Compare each calendar's rules with van Gent's published months and, where they agree often
+    enough (and not ``--verify``), write its module: the published months, then the computed ones.
+    """
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--verify", action="store_true", help="only compare the rules with the published months")
     parser.add_argument("--check", action="store_true", help="exit 1 when a module is inconsistent")

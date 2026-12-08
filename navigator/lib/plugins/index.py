@@ -91,6 +91,9 @@ class Dependency:
 
 @dataclass(frozen=True)
 class Lock:
+    """The dependency wheels the index resolved for one Python version and platform (``any``, or a machine
+    such as ``linux_x86_64``)."""
+
     python: str
     platform: str
     dependencies: tuple[Dependency, ...] = ()
@@ -98,6 +101,9 @@ class Lock:
 
 @dataclass(frozen=True)
 class Release:
+    """One version of a plugin in the index: its plugin API, the Navigator versions it is for, its wheel and
+    its locks."""
+
     version: str
     api: int
     navigator: str
@@ -117,6 +123,8 @@ class Release:
 
 @dataclass(frozen=True)
 class Entry:
+    """One plugin in the index: what it is, and its releases."""
+
     id: str
     name: str
     description: str = ""
@@ -141,11 +149,14 @@ class Entry:
         return sorted(found, key=lambda release: newer_key(release.version), reverse=True)
 
     def release(self, version: str) -> Release | None:
+        """The release of *version*, or None."""
         return next((release for release in self.releases if release.version == version), None)
 
 
 @dataclass
 class Index:
+    """The plugin index as read: its plugins by id, and where it came from and whether it was verified."""
+
     plugins: dict[str, Entry] = field(default_factory=dict)
     generated: str = ""
     #: Where it came from.
@@ -156,6 +167,8 @@ class Index:
     notes: list[str] = field(default_factory=list)
 
     def search(self, text: str = "") -> list[Entry]:
+        """The plugins whose id, name or description hold every word of *text* (case ignored), by id; all of them
+        for no words."""
         words = text.lower().split()
         return [entry for entry in sorted(self.plugins.values(), key=lambda each: each.id)
                 if all(word in f"{entry.id} {entry.name} {entry.description}".lower() for word in words)]

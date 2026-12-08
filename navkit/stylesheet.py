@@ -92,6 +92,8 @@ class PropertySpec:
     def of(
         cls, default: Any = None, values: Iterable[Any] | None = None
     ) -> PropertySpec:
+        """A spec typed after *default* (untyped when None), limited to *values* when given; raises
+        :exc:`ValueError` if the default is not one of them."""
         allowed = None if values is None else frozenset(values)
         if allowed is not None and default is not None and default not in allowed:
             raise ValueError(
@@ -323,6 +325,8 @@ class Compound:
         return self.states.union(*(n.states for n in self.negated))
 
     def matches(self, widget: Widget, request: PartRequest) -> bool:
+        """Whether *widget*'s *request* matches this compound alone: part, type, name, classes and
+        states, and none of the negations."""
         if self.part != request.part:
             return False
         if self.type_name is not None and not _is_a(widget, self.type_name):
@@ -371,6 +375,8 @@ class Selector:
         return names, classes, types
 
     def matches(self, widget: Widget, request: PartRequest) -> bool:
+        """Whether *widget*'s *request* matches the subject and the ancestors stand in the parent
+        chain as the combinators require."""
         if not self.subject.matches(widget, request):
             return False
         # Ancestors are matched innermost-first against the parent chain; a
@@ -436,6 +442,7 @@ class Rule:
 
     @property
     def sort_key(self) -> tuple[tuple[int, int, int], int]:
+        """What orders rules in the cascade: specificity, then the order they were written."""
         return self.selector.specificity, self.order
 
 

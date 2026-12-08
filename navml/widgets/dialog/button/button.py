@@ -253,6 +253,7 @@ class Button(Control):
         return order[start:end]
 
     async def on_key_release(self, event: KeyReleaseEvent) -> bool:
+        """Releasing Space over a button held down by it presses the button."""
         if not (_is_space(event) and self.down) or self._flash is not None:
             return False
         return await self._release()

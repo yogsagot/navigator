@@ -15,20 +15,26 @@ ENGINE = "podman"
 
 
 def program() -> str | None:
+    """Where the ``podman`` command is, or None."""
     return docker.program(ENGINE)
 
 
 def available() -> str | None:
+    """Why Podman containers cannot be reached here -- no ``podman`` command -- or None
+    (``sessions.available``)."""
     if program() is None:
         return "Podman needs the podman command"
     return None
 
 
 def connect(site: Site, answers: Answers) -> docker.DockerDrive:
+    """*site*'s container on Podman, through :func:`navigator.lib.drives.docker.connect_engine`: blocks."""
     return docker.connect_engine(ENGINE, site, answers)
 
 
 def list_containers() -> list[docker.Container]:
+    """The running Podman containers, as ``podman ps`` lists them (on a thread); raises ``OSError`` when
+    it cannot say."""
     return docker.list_containers(ENGINE)
 
 

@@ -30,10 +30,10 @@ class KeyMacro(Model):    # key_macro.nml:9
     __table__ = "key_macros"
     __fields__ = (
         _Field("slot", int, 0),    # key_macro.nml:12
-        _Field("keys", str, '[]'),    # key_macro.nml:13
+        _Field("keys", str, '[]'),    # key_macro.nml:14
     )
     __indexes__ = (
-        _Index("by_slot", ('slot',), unique=True),    # key_macro.nml:14
+        _Index("by_slot", ('slot',), unique=True),    # key_macro.nml:15
     )
 
     #: What the table is made from, and the fingerprint _navml_schema
@@ -48,4 +48,6 @@ class KeyMacro(Model):    # key_macro.nml:9
 
     #: 1 to 9: the digit of ``Ctrl+J R N`` and ``Ctrl+J N``.
     slot: int    # key_macro.nml:12
-    keys: str    # key_macro.nml:13
+
+    #: The recording as JSON (``macros.encode``).
+    keys: str    # key_macro.nml:14

@@ -42,6 +42,8 @@ from navkit.terminal import (  # noqa: E402
 
 
 def main() -> int:
+    """Turn on Navigator's terminal modes and print what each read brings and what it decodes to,
+    until q twice or Ctrl+C."""
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--legacy", action="store_true", help="do not push the kitty keyboard flags")
     parser.add_argument("--no-mouse", action="store_true", help="do not turn mouse tracking on")

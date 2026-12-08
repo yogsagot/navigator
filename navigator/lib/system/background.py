@@ -57,6 +57,7 @@ class Running:
 
 
 def percent(done: int, total: int) -> int:
+    """*done* as a percentage of *total*, 0 to 100; 0 for no total."""
     if total <= 0:
         return 0
     return max(0, min(100, done * 100 // total))
@@ -76,16 +77,19 @@ class Background:
             self.listener()
 
     def add(self, job: Any, title: str, subject: str = "") -> Running:
+        """*job* listed as running in the background under *title*; its entry, for its watcher to keep up to date."""
         entry = Running(job, title, self, subject)
         self.jobs = (*self.jobs, entry)
         return entry
 
     def remove(self, entry: Running) -> None:
+        """*entry* taken off the list, if it is on it."""
         if entry in self.jobs:
             self.jobs = tuple(other for other in self.jobs if other is not entry)
 
     @property
     def asking(self) -> bool:
+        """Whether an operation in the background waits for an answer."""
         return any(entry.asking for entry in self.jobs)
 
     def recall(self, entry: Running | None = None) -> bool:

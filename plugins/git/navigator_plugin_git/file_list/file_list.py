@@ -31,6 +31,8 @@ class Heading:
 
 
 def group_title(group: str) -> str:
+    """The heading for a group of changes (``staged``, ``changes``, ``conflict``, ``untracked``),
+    translated."""
     return {"staged": tr("Staged"), "changes": tr("Changes"), "conflict": tr("Conflicts"),
             "untracked": tr("Untracked")}.get(group, group)
 
@@ -48,6 +50,7 @@ class FileList(ColumnList):
         self.sort = "-"
 
     def titles(self) -> tuple[str, ...]:
+        """The column titles: the status letter's, and the file's."""
         return ("", tr("File"))
 
     def cells(self, row: Any) -> list[tuple[str, bool]]:

@@ -45,36 +45,55 @@ class Links(_Base):
     # -- other drives: Navigator Link ------------------------------------------
 
     async def on_navy_link(self, event: NavyLink) -> bool:
+        """Utilities > *SSH link (SFTP)*, Alt+F11: where to connect asked, and the active panel sent there
+        (:meth:`navy_link`)."""
         return self._link_command("sftp")
 
     async def on_ftp_link(self, event: FtpLink) -> bool:
+        """Utilities > *FTP link*: an FTP server asked for, and the active panel sent there (:meth:`navy_link`)."""
         return self._link_command("ftp")
 
     async def on_smb_link(self, event: SmbLink) -> bool:
+        """Utilities > *SMB link*: a Windows or Samba share asked for, and the active panel sent there
+        (:meth:`navy_link`)."""
         return self._link_command("smb")
 
     async def on_s3_link(self, event: S3Link) -> bool:
+        """Utilities > *S3 link*: an S3 endpoint asked for, and the active panel sent there (:meth:`navy_link`)."""
         return self._link_command("s3")
 
     async def on_gvfs_link(self, event: GvfsLink) -> bool:
+        """Utilities > *GVfs/KIO link*: a place the desktop's GVfs or KIO reaches asked for, and the active
+        panel sent there (:meth:`navy_link`)."""
         return self._link_command("gvfs")
 
     async def on_docker_link(self, event: DockerLink) -> bool:
+        """Utilities > *Link* > *Docker container*: a running container picked, and the active panel sent into
+        it (:meth:`navy_link`)."""
         return self._link_command("docker")
 
     async def on_podman_link(self, event: PodmanLink) -> bool:
+        """Utilities > *Link* > *Podman container*: a running container picked, and the active panel sent into
+        it (:meth:`navy_link`)."""
         return self._link_command("podman")
 
     async def on_adb_link(self, event: AdbLink) -> bool:
+        """Utilities > *Link* > *Android device*: a device picked, and the active panel sent onto it
+        (:meth:`navy_link`)."""
         return self._link_command("adb")
 
     async def on_rclone_link(self, event: RcloneLink) -> bool:
+        """Utilities > *Link* > *rclone remote*: a remote ``rclone config`` has picked, and the active panel
+        sent there (:meth:`navy_link`)."""
         return self._link_command("rclone")
 
     async def on_plugin_link(self, event: PluginLink) -> bool:
+        """Utilities > *Link* > a plugin's protocol: its connect box or link manager, and the active panel sent
+        there (:meth:`navy_link`)."""
         return self._link_command(event.scheme)
 
     async def on_plugin_shell(self, event: PluginShell) -> bool:
+        """Utilities > *Remote shell* > a plugin's protocol: a shell there (:meth:`open_remote_shell`)."""
         self.spawn(self.open_remote_shell(event.scheme))
         return True
 
@@ -361,6 +380,8 @@ class Links(_Base):
                 raise
 
     async def on_edit_links(self, event: EditLinks) -> bool:
+        """Utilities > *Saved links*: the connection profiles in one box (:meth:`edit_links`), *Connect* sending
+        the active panel there."""
         manager = self.active_manager
         self.spawn(self.edit_links(manager.active_panel if manager is not None else None))
         return True
@@ -650,8 +671,10 @@ def fill_plugin_menu(menu: Any, shells: bool) -> None:
 
 
 def fill_link_menu(menu: Any) -> None:
+    """Utilities > *Link*'s filler: the plugins' protocols after Navigator's own (:func:`fill_plugin_menu`)."""
     fill_plugin_menu(menu, shells=False)
 
 
 def fill_shell_menu(menu: Any) -> None:
+    """Utilities > *Remote shell*'s filler: the plugins' protocols giving a shell (:func:`fill_plugin_menu`)."""
     fill_plugin_menu(menu, shells=True)

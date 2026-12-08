@@ -51,6 +51,7 @@ NERD_URL = "https://raw.githubusercontent.com/ryanoasis/nerd-fonts/{tag}/glyphna
 
 
 def fetch(url: str) -> bytes:
+    """The bytes at *url*."""
     with urllib.request.urlopen(url, timeout=60) as response:
         return response.read()
 
@@ -68,6 +69,7 @@ def nerd_table(names: dict) -> str:
 
 
 def blocks_version(text: str) -> str | None:
+    """The Unicode version a ``Blocks.txt`` text names in its first line, or None."""
     found = re.match(r"# Blocks-(\d+\.\d+\.\d+)\.txt", text)
     return found.group(1) if found else None
 
@@ -77,6 +79,8 @@ def _version(text: str) -> tuple[int, ...]:
 
 
 def check() -> int:
+    """``--check``: whether the block table is for :data:`UNICODE`, no Python's ``unicodedata`` is
+    newer, and the glyph names are for :data:`NERD_FONTS`; 1 (naming each) if not."""
     stale = []
     blocks = ASSETS / "Blocks.txt"
     if not blocks.exists() or blocks_version(blocks.read_text(encoding="utf-8")) != UNICODE:
@@ -93,6 +97,7 @@ def check() -> int:
 
 
 def main() -> int:
+    """Download both tables and write them, or with ``--check`` :func:`check` them."""
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--check", action="store_true", help="exit 1 when the tables are stale")
     args = parser.parse_args()

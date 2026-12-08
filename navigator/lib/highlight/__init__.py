@@ -163,6 +163,7 @@ class Rules:
         return found
 
     def by_mask(self, file_name: str) -> str | None:
+        """The lexer the first mask section matching *file_name* names (case ignored), or None."""
         name = file_name.lower()
         for masks, lexer in self.masks:
             if any(fnmatch.fnmatchcase(name, mask.lower()) for mask in masks):
@@ -170,6 +171,8 @@ class Rules:
         return None
 
     def by_shebang(self, first_line: str) -> str | None:
+        """The lexer ``[#!]`` names for the interpreter on *first_line*'s shebang -- tried with its version number
+        too, then without -- or None."""
         interpreter = shebang_interpreter(first_line)
         if interpreter is None:
             return None

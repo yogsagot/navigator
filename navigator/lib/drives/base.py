@@ -101,10 +101,12 @@ class FileStat(NamedTuple):
 
     @property
     def st_mtime_ns(self) -> int:
+        """``st_mtime`` in nanoseconds, as ``os.stat_result`` has it."""
         return int(self.st_mtime * 1_000_000_000)
 
     @property
     def st_atime_ns(self) -> int:
+        """``st_atime`` in nanoseconds, as ``os.stat_result`` has it."""
         return int(self.st_atime * 1_000_000_000)
 
 
@@ -151,6 +153,7 @@ class Drive:
     lost_reason: str = ""
 
     def can(self, capability: str) -> bool:
+        """Whether the drive has *capability* (one of the constants above) among its :attr:`capabilities`."""
         return capability in self.capabilities
 
     # -- names -------------------------------------------------------------------
@@ -171,12 +174,16 @@ class Drive:
         raise unsupported(location)
 
     def stat(self, location: Location) -> Any:
+        """*location*'s facts with links followed: an ``os.stat_result`` or a :class:`FileStat`."""
         raise unsupported(location)
 
     def lstat(self, location: Location) -> Any:
+        """*location*'s own facts, a link not followed; :meth:`stat` where the drive has no links."""
         return self.stat(location)
 
     def lexists(self, location: Location) -> bool:
+        """Whether there is anything at *location*, a broken link included; an error other than
+        *not found* counts as there."""
         try:
             self.lstat(location)
         except FileNotFoundError:
@@ -186,6 +193,7 @@ class Drive:
         return True
 
     def exists(self, location: Location) -> bool:
+        """Whether *location* is there with its links followed; any error counts as not."""
         try:
             self.stat(location)
         except OSError:
@@ -193,12 +201,14 @@ class Drive:
         return True
 
     def is_dir(self, location: Location) -> bool:
+        """Whether *location* is a directory, links followed; False on any error."""
         try:
             return stat.S_ISDIR(self.stat(location).st_mode)
         except OSError:
             return False
 
     def is_link(self, location: Location) -> bool:
+        """Whether *location* is a symbolic link itself; False on any error."""
         try:
             return stat.S_ISLNK(self.lstat(location).st_mode)
         except OSError:
@@ -210,9 +220,11 @@ class Drive:
         raise unsupported(location)
 
     def names(self, location: Location) -> list[str]:
+        """The names in the directory at *location*, from :meth:`children`."""
         return [name for name, _ in self.children(location)]
 
     def readlink(self, location: Location) -> str:
+        """The target a symbolic link at *location* names, as written."""
         raise unsupported(location)
 
     def realpath(self, location: Location) -> Location:
@@ -238,6 +250,7 @@ class Drive:
         return None
 
     def open_read(self, location: Location) -> IO[bytes]:
+        """*location* opened to read its bytes from the start."""
         raise unsupported(location)
 
     def open_random(self, location: Location) -> Any:
@@ -262,6 +275,7 @@ class Drive:
         handle.flush()
 
     def mkdir(self, location: Location, mode: int = 0o777) -> None:
+        """A directory made at *location* with *mode*; its parent must be there."""
         raise unsupported(location)
 
     def makedirs(self, location: Location) -> None:
@@ -278,9 +292,11 @@ class Drive:
                 pass
 
     def rmdir(self, location: Location) -> None:
+        """The empty directory at *location* removed."""
         raise unsupported(location)
 
     def unlink(self, location: Location) -> None:
+        """The file or link at *location* removed (not a directory)."""
         raise unsupported(location)
 
     def rename(self, source: Location, dest: Location) -> None:
@@ -292,6 +308,7 @@ class Drive:
         raise unsupported(source)
 
     def symlink(self, target: str, location: Location) -> None:
+        """A symbolic link made at *location* naming *target*."""
         raise unsupported(location)
 
     def link(self, source: Location, dest: Location) -> None:
@@ -300,24 +317,33 @@ class Drive:
         raise unsupported(dest)
 
     def chmod(self, location: Location, mode: int) -> None:
+        """*location*'s permission bits set to *mode*."""
         raise unsupported(location)
 
     def chown(self, location: Location, uid: int, gid: int, *, follow: bool = True) -> None:
+        """*location*'s owner and group set to *uid* and *gid*; a link itself when *follow* is
+        false."""
         raise unsupported(location)
 
     def utime(self, location: Location, atime_ns: int, mtime_ns: int, *, follow: bool = True) -> None:
+        """*location*'s access and modification times set, in nanoseconds; a link itself when *follow*
+        is false."""
         raise unsupported(location)
 
     def listxattr(self, location: Location, *, follow: bool = True) -> list[str]:
+        """The names of *location*'s extended attributes."""
         raise unsupported(location)
 
     def getxattr(self, location: Location, name: str, *, follow: bool = True) -> bytes:
+        """The value of *location*'s extended attribute *name*."""
         raise unsupported(location)
 
     def setxattr(self, location: Location, name: str, value: bytes, *, follow: bool = True) -> None:
+        """*location*'s extended attribute *name* set to *value*."""
         raise unsupported(location)
 
     def removexattr(self, location: Location, name: str, *, follow: bool = True) -> None:
+        """*location*'s extended attribute *name* removed."""
         raise unsupported(location)
 
     def get_flags(self, location: Location, *, follow: bool = True) -> int:
@@ -325,6 +351,7 @@ class Drive:
         raise unsupported(location)
 
     def set_flags(self, location: Location, flags: int, *, follow: bool = True) -> None:
+        """``chattr``: *location*'s flags set to *flags* (:mod:`navigator.lib.file_ops.fsflags`)."""
         raise unsupported(location)
 
     def copy_attributes(self, source_drive: Drive, source: Location, dest: Location, st: Any, *,
@@ -441,6 +468,7 @@ class PollWatch:
 
     @property
     def active(self) -> bool:
+        """Whether the watch still calls, :meth:`cancel` not yet called."""
         return self._notify is not None
 
     def _look(self) -> Any:
@@ -461,6 +489,7 @@ class PollWatch:
                     notify()
 
     def cancel(self) -> None:
+        """Stop calling *notify*, and end the thread that looks."""
         self._notify = None
         self._stop.set()
 

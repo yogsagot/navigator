@@ -110,10 +110,12 @@ class Switches(_Base):
         self._end()
 
     async def on_insert_date(self, event: InsertDate) -> bool:
+        """``cmInsertDate``: today's date inserted at the cursor (:meth:`_insert_now`)."""
         self._insert_now(country.format_date(_now()))
         return True
 
     async def on_insert_time(self, event: InsertTime) -> bool:
+        """``cmInsertTime``: the time, with seconds, inserted at the cursor (:meth:`_insert_now`)."""
         self._insert_now(country.format_time(_now(), seconds=True))
         return True
 
@@ -233,15 +235,18 @@ class Switches(_Base):
         return True
 
     async def on_clipboard_copy(self, event: ClipboardCopy) -> bool:
+        """``cmCopy``: the block put on the clipboard."""
         self._copy_block()
         return True
 
     async def on_clipboard_cut(self, event: ClipboardCut) -> bool:
+        """``cmCut``: the block put on the clipboard and deleted."""
         await self.on_clipboard_copy(ClipboardCopy())
         self._delete_block()
         return True
 
     async def on_clear(self, event: Clear) -> bool:
+        """``cmClear``: the block deleted, the clipboard untouched."""
         self._delete_block()
         return True
 
@@ -253,6 +258,7 @@ class Switches(_Base):
         return True
 
     async def on_switch_insert(self, event: SwitchInsert) -> bool:
+        """``cmSwitchIns`` (Insert): insert and overwrite mode swapped."""
         self.overwrite = not self.overwrite
         return True
 

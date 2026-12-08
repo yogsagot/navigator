@@ -35,18 +35,31 @@ CopyProgress(Dialog):
     buttons: "yes-no" if root.background else "ok"
     closable: False
 
+    #: Whether the watcher can let the box go: *Background* beside *Stop*.
     property background: False
+    #: Whether this is a rename/move rather than a copy.
     property move: False
+    #: Whether this is the packing of an archive being written.
     property packing: False
+    #: The file being copied.
     property source: ""
+    #: Where it goes.
     property dest: ""
+    #: The bytes of this file copied so far.
     property file_done: 0
+    #: This file's size in bytes.
     property file_bytes: 0
+    #: The bytes of the whole copy done so far.
     property done: 0
+    #: The whole copy's size in bytes.
     property total: 0
+    #: Bytes a second; negative while not known yet.
     property speed: -1.0
+    #: Whether the sources are still being counted: *Checking directories...*.
     property measuring: False
+    #: DN's line of the moment (*File exists - skipped*...), shown over the speed; empty for none.
     property note: ""
+    #: The seconds left; negative while not known yet.
     property left: -1.0
 
     StaticText:

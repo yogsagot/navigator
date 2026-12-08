@@ -76,6 +76,7 @@ class StructWindow(Window):
         return True
 
     async def on_expand_all(self, event: ExpandAll) -> bool:
+        """``*``, *Expand all*: every branch opened, or said why not when there are too many nodes."""
         if not self.tree.expand_all():
             self.spawn(self._say(tr("Too many nodes to open at once: open the branches one by one"),
                                  tr("Expand all")))
@@ -114,6 +115,7 @@ class StructWindow(Window):
         await self.search(search.what, case=search.case, backward=search.backward)
 
     async def search_again(self) -> None:
+        """The last search again (:meth:`search`), when there has been one."""
         import navigator.lib.viewer as viewer_model
 
         search = viewer_model.last_search

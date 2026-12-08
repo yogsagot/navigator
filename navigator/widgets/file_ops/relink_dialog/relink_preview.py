@@ -31,6 +31,8 @@ class RelinkPreview(ListViewer):
         return f"{mark}{item.link.name}: {item.old}{tail}"
 
     def footer_text(self) -> str:
+        """The line under the list: why the cursor's link cannot be changed, else its new target in
+        full (its old one when unchanged)."""
         row = self.selected
         if row is None:
             return ""

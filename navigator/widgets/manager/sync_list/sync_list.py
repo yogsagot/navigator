@@ -99,6 +99,7 @@ class Line:
 
     @property
     def path(self) -> PurePosixPath:
+        """The path the line stands for: its directory's, or its row's."""
         return self.node.path if self.node is not None else self.row.path  # type: ignore[union-attr]
 
 
@@ -199,6 +200,7 @@ class SyncList(ListViewer):
         self._relist()
 
     def open_all(self) -> None:
+        """Every closed branch opened again."""
         if self.collapsed:
             self.collapsed = frozenset()
             self._relist()
@@ -207,6 +209,7 @@ class SyncList(ListViewer):
 
     @property
     def selected_line(self) -> Line | None:
+        """The tree view's line under the cursor, or None in the flat view."""
         item = self.selected
         return item if isinstance(item, Line) else None
 
@@ -276,10 +279,12 @@ class SyncList(ListViewer):
 
     @property
     def ellipsis(self) -> str:
+        """What marks a name or path cut short: ``…``, or ``...`` in ASCII."""
         return glyphs_module.ellipsis(self.glyphs)
 
     @property
     def divider_glyph(self) -> str:
+        """``│`` between columns, in this glyph tier."""
         return glyphs_module.charset("single", self.glyphs)[5]
 
     def columns(self) -> list[tuple[int, int]]:

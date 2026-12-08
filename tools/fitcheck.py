@@ -323,6 +323,8 @@ def check_language(code: str) -> list[str]:
 
 
 def main(argv: list[str] | None = None) -> int:
+    """Print every caption that does not fit, in each language asked for; 1 with ``--check`` if any.
+    """
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--language", action="append", metavar="CODE",
                         help="check this language (repeatable); default: English and every catalogue")

@@ -382,6 +382,7 @@ class Manager(Encoding, Archives, Listings, Navigation, PanelOptions, Renaming, 
     # is the application's.
 
     async def on_switch_panel(self, event: SwitchPanel) -> bool:
+        """Tab: the keyboard to the other panel, or to the other Miller column."""
         if self.miller_mode:
             self.miller.switch_focus()
         else:
@@ -389,10 +390,12 @@ class Manager(Encoding, Archives, Listings, Navigation, PanelOptions, Renaming, 
         return True
 
     async def on_hide_left(self, event: HideLeft) -> bool:
+        """Ctrl+F1: the left side hidden, or shown again (:meth:`toggle_side`)."""
         await self.toggle_side("left")
         return True
 
     async def on_move_separator(self, event: MoveSeparator) -> bool:
+        """Alt+Left/Alt+Right: the divider moved by the event's ``step``, while both sides are shown."""
         sides = self._sides()
         if len(sides) == 2:
             self.move_divider_to(sides[1].x + event.step)

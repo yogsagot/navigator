@@ -32,6 +32,7 @@ class Tagging(_Base):
     # -- tagging -------------------------------------------------------------
 
     def is_marked(self, item: DirEntry) -> bool:
+        """Whether *item* is tagged."""
         return item.key in self.marked
 
     def untag_paths(self, paths: Iterable[Path]) -> None:

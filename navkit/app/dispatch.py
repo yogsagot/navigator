@@ -363,6 +363,8 @@ class Dispatch(_Base):
         return binding is not None and isinstance(commands.command_of(binding), ShowTooltip)
 
     async def on_show_tooltip(self, event: ShowTooltip) -> bool:
+        """Show the tooltip of where the keyboard is (:meth:`show_focus_tooltip`); always handled.
+        """
         self.show_focus_tooltip()
         return True
 

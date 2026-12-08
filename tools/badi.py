@@ -141,6 +141,8 @@ NAW_RUZ: tuple[int, ...] = (
 
 
 def check() -> int:
+    """``--check``: whether the module's Naw-Rúz days are each 365 or 366 apart; 1 (naming each gap)
+    if not."""
     namespace: dict = {}
     exec(MODULE.read_text(encoding="utf-8"), namespace)
     days = namespace["NAW_RUZ"]
@@ -152,6 +154,8 @@ def check() -> int:
 
 
 def main() -> int:
+    """Compute the Naw-Rúz days, compare them with the World Centre's table and write the module,
+    unless one differs by more than the method's precision; then :func:`check` it."""
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--check", action="store_true", help="exit 1 when the module is inconsistent")
     args = parser.parse_args()

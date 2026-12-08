@@ -138,6 +138,7 @@ class MemoryDrive(Drive):
         return location
 
     def read(self, path: str) -> bytes:
+        """The bytes of the file at *path* on this drive (a test's check)."""
         with self.lock:
             return bytes(self._node(self.location(path)).data)
 

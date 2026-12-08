@@ -287,6 +287,8 @@ class Opened:
     error: str = ""
 
     def describe(self) -> str:
+        """The forward in words (:func:`describe`, with the port it got), and why it is not
+        listening when it is not."""
         text = describe(self.forward, self.port)
         return f"{text}: {self.error}" if self.error else text
 
@@ -316,6 +318,7 @@ class Tunnels:
     # -- opening ---------------------------------------------------------------------------------
 
     def start(self) -> Tunnels:
+        """Every forward opened, each one's port or failure kept in :attr:`opened`; returns itself."""
         for forward in self.forwards:
             opened = Opened(forward)
             try:

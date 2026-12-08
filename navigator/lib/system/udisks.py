@@ -158,10 +158,12 @@ class UdisksVolume:
 
     @property
     def mounted(self) -> bool:
+        """Whether it is mounted: it has a mount point."""
         return bool(self.local)
 
     @property
     def ident(self) -> str:
+        """What it is mounted by: its device."""
         return self.device
 
     @property

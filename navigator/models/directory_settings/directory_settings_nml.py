@@ -32,14 +32,14 @@ class DirectorySettings(Model):    # directory_settings.nml:8
         _Field("subdirs", bool, False),    # directory_settings.nml:14
         _Field("view_mode", str, ''),    # directory_settings.nml:16
         _Field("sort_mode", str, ''),    # directory_settings.nml:18
-        _Field("sort_reverse", bool, False),    # directory_settings.nml:19
-        _Field("file_mask", str, ''),    # directory_settings.nml:20
-        _Field("show_hidden", bool, True),    # directory_settings.nml:21
-        _Field("columns", str, ''),    # directory_settings.nml:23
-        _Field("display", str, '*'),    # directory_settings.nml:26
+        _Field("sort_reverse", bool, False),    # directory_settings.nml:20
+        _Field("file_mask", str, ''),    # directory_settings.nml:22
+        _Field("show_hidden", bool, True),    # directory_settings.nml:24
+        _Field("columns", str, ''),    # directory_settings.nml:26
+        _Field("display", str, '*'),    # directory_settings.nml:29
     )
     __indexes__ = (
-        _Index("by_path", ('path',), unique=True),    # directory_settings.nml:27
+        _Index("by_path", ('path',), unique=True),    # directory_settings.nml:30
     )
 
     #: What the table is made from, and the fingerprint _navml_schema
@@ -64,13 +64,19 @@ class DirectorySettings(Model):    # directory_settings.nml:8
 
     #: ``SORT_MODES``' one.
     sort_mode: str    # directory_settings.nml:18
-    sort_reverse: bool    # directory_settings.nml:19
-    file_mask: str    # directory_settings.nml:20
-    show_hidden: bool    # directory_settings.nml:21
+
+    #: Whether the order is reversed.
+    sort_reverse: bool    # directory_settings.nml:20
+
+    #: The panel's file mask; empty leaves the panel's own.
+    file_mask: str    # directory_settings.nml:22
+
+    #: Whether hidden files are listed (Ctrl+H).
+    show_hidden: bool    # directory_settings.nml:24
 
     #: The detailed mode's columns, comma-separated.
-    columns: str    # directory_settings.nml:23
+    columns: str    # directory_settings.nml:26
 
     #: The *Display* boxes, comma-separated; ``*`` while the panel followed
     #: the *New Manager defaults*.
-    display: str    # directory_settings.nml:26
+    display: str    # directory_settings.nml:29

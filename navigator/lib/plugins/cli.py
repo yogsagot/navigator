@@ -70,6 +70,7 @@ def wants(argv: list[str]) -> bool:
 
 
 def parser() -> argparse.ArgumentParser:
+    """The argument parser of ``nav plugin``: its options and one subcommand a verb."""
     top = argparse.ArgumentParser(prog="nav plugin", description="Install, remove, enable and disable plugins. "
                                   + NEXT_START)
     top.add_argument("--config", metavar="PATH", type=Path, default=None,

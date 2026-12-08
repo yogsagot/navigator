@@ -93,6 +93,7 @@ class MillerColumn(Panel):
 
     @property
     def view(self) -> MillerView | None:
+        """The :class:`MillerView` this column is in, or None when it is in none."""
         parent = self.parent
         return parent if isinstance(parent, MillerView) else None
 

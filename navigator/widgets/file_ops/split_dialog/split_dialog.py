@@ -74,6 +74,8 @@ class SplitDialog(Dialog):
         }
 
     async def on_pick_click(self, event: Event) -> bool:
+        """OK: back to the size line while it does not parse; else remember the lines and close the box with
+        :meth:`accept`'s answer."""
         if not self.valid():
             self.size.entry.focus()
             return True
@@ -82,6 +84,8 @@ class SplitDialog(Dialog):
         return True
 
     async def choose_target(self) -> None:
+        """*Tree*: choose the target directory in *Choose Directory*
+        (:func:`~navigator.widgets.file_ops.copy_dialog.copy_dialog.choose_target_line`)."""
         from navigator.widgets.file_ops.copy_dialog.copy_dialog import choose_target_line
 
         await choose_target_line(self, self._here, self._hidden)

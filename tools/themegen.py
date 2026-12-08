@@ -562,6 +562,7 @@ def _wrap(text: str, width: int = 70) -> list[str]:
 
 
 def main(argv: list[str] | None = None) -> int:
+    """Write every modern theme's sheet, or with ``--check`` return 1 when any is stale."""
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--check", action="store_true", help="write nothing; exit 1 if a sheet is stale")
     args = parser.parse_args(argv)

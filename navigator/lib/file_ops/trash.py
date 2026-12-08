@@ -64,6 +64,7 @@ class Item:
 
     @property
     def info(self) -> Path:
+        """The item's info file in ``info/``."""
         return self.trash / "info" / (self.name + INFO_SUFFIX)
 
 

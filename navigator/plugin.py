@@ -73,14 +73,17 @@ class Plugin:
 
     @property
     def id(self) -> str:
+        """The plugin's id, from its manifest."""
         return self.manifest.id
 
     @property
     def name(self) -> str:
+        """The plugin's name, from its manifest."""
         return self.manifest.name
 
     @property
     def version(self) -> str:
+        """The plugin's version, from its manifest."""
         return self.manifest.version
 
     # -- what Navigator calls ----------------------------------------------------------------

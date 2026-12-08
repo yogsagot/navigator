@@ -37,6 +37,7 @@ class CpioError(Exception):
 
 
 def is_cpio(head: bytes) -> bool:
+    """Whether *head*, a file's first bytes, starts with one of cpio's magic numbers (:data:`MAGICS`)."""
     return head.startswith(MAGICS[:3]) or head[:2] in MAGICS[3:]
 
 

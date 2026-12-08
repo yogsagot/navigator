@@ -215,6 +215,7 @@ class ProcessWindow(Window):
         self._show()
 
     async def on_sort_chosen(self, event: SortChosen) -> bool:
+        """A column's title clicked: sorted by it, or the other way round when already (:meth:`_sort_by`)."""
         self._sort_by(event.by)
         return True
 
@@ -229,6 +230,7 @@ class ProcessWindow(Window):
         return await self.on_filter_processes(FilterProcesses())
 
     async def on_clear_filter_click(self, event: Event) -> bool:
+        """The filter's clear button: the filter emptied and the keyboard on it."""
         self.filter.value = ""
         self.filter.cursor = 0
         self.filter.focus()
@@ -249,6 +251,7 @@ class ProcessWindow(Window):
 
     @property
     def selected(self) -> processes.Process | None:
+        """The process under the cursor, or None."""
         row = self.processes.selected
         return row.process if row is not None else None
 
@@ -278,6 +281,7 @@ class ProcessWindow(Window):
         return True
 
     async def on_process_details(self, command: ProcessDetails) -> bool:
+        """F3, *Details*: what ``/proc`` says of the process under the cursor, in a box."""
         process = self.selected
         if process is not None:
             self.spawn(self._details(process))
@@ -307,6 +311,7 @@ class ProcessWindow(Window):
                      modal_height=min(tall + 6, max(10, screen_height - 2))).execute(app)
 
     async def on_kill_process(self, command: KillProcess) -> bool:
+        """F8, *Kill*: SIGTERM to the process under the cursor, once asked; never to a protected one."""
         process = self.selected
         if process is not None and not processes.protected(process.pid):
             self.spawn(self._kill(process))
@@ -323,6 +328,8 @@ class ProcessWindow(Window):
             await self._signal(process, signal.SIGTERM)
 
     async def on_signal_process(self, command: SignalProcess) -> bool:
+        """F7, *Signal*: a signal chosen from a box and sent to the process under the cursor; never to a
+        protected one."""
         process = self.selected
         if process is not None and not processes.protected(process.pid):
             self.spawn(self._choose_signal(process))
@@ -352,6 +359,7 @@ class ProcessWindow(Window):
         await self._signal(process, chosen.command.signal)
 
     async def on_send_signal(self, command: SendSignal) -> bool:
+        """An entry of *Signal*'s box: *command*'s signal sent to the process under the cursor."""
         process = self.selected
         if process is not None and not processes.protected(process.pid):
             self.spawn(self._signal(process, command.signal))

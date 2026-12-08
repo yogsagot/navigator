@@ -18,6 +18,7 @@ from navigator.models.recent_link import RecentLink
 
 @dataclass(frozen=True)
 class Recent:
+    """One connection made: its scheme, host, login, port and the directory last opened there."""
     scheme: str
     host: str
     user: str = ""
@@ -60,6 +61,7 @@ def remember(link: Recent) -> None:
 
 
 def forget(link: Recent) -> None:
+    """*link* taken out of the list, whatever directory it had."""
     RecentLink.where(scheme=link.scheme, host=link.host, user=link.user, port=link.port).delete()
 
 

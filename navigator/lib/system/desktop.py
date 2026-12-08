@@ -127,6 +127,8 @@ def opener() -> str | None:
 
 
 def open_file(path: Path | str) -> None:
+    """*path* opened in the desktop's default application for its type, through :func:`backend`, else
+    ``xdg-open``; ``OSError`` when there is neither."""
     module = backend()
     if module is not None:
         module.open_file(path)
@@ -161,14 +163,17 @@ def run_xdg_open(xdg: str, path: Path | str, wait: float = XDG_OPEN_WAIT) -> Non
 
 
 def content_type(path: Path | str) -> str:
+    """*path*'s MIME type as the desktop sees it, through :func:`backend`."""
     return _module().content_type(path)
 
 
 def applications(mime: str) -> list[App]:
+    """The applications that open *mime*, the default first, through :func:`backend`."""
     return _module().applications(mime)
 
 
 def launch(app: App, path: Path | str) -> None:
+    """*path* opened in *app*, through :func:`backend`."""
     _module().launch(app, path)
 
 
@@ -179,6 +184,7 @@ def other_applications(listed: list[App]) -> list[App]:
 
 
 def set_default(mime: str, app: App) -> None:
+    """*app* what *mime* opens in from now on, through :func:`backend`."""
     _module().set_default(mime, app)
 
 
@@ -208,22 +214,28 @@ def _volume_module() -> ModuleType:
 
 
 def volumes() -> list[Any]:
+    """The volumes and mounts :func:`volume_backend` knows of now."""
     return _volume_module().volumes()
 
 
 def mount_device(volume: Any) -> None:
+    """*volume* mounted, through :func:`volume_backend`."""
     _volume_module().mount_device(volume)
 
 
 def unmount(where: str) -> None:
+    """The mount at *where* unmounted, through :func:`volume_backend`."""
     _volume_module().unmount(where)
 
 
 def eject(where: str) -> None:
+    """The mount at *where* unmounted and its medium ejected or drive made safe to remove, through
+    :func:`volume_backend`."""
     _volume_module().eject(where)
 
 
 def trash(path: Path | str) -> None:
+    """*path* moved to the desktop's trash, through :func:`backend`."""
     _module().trash(path)
 
 

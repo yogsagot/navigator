@@ -93,6 +93,7 @@ class UsageList(ListViewer):
 
     @property
     def ellipsis(self) -> str:
+        """The ellipsis a cut cell ends with, in the glyph tier in use."""
         return glyphs_module.ellipsis(self.glyphs)
 
     @property
@@ -141,6 +142,7 @@ class UsageList(ListViewer):
 
     @computed
     def name_x(self) -> int:
+        """Where the name column, the last, starts."""
         return self.columns()[-1][0]
 
     @computed

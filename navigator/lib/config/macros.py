@@ -139,6 +139,7 @@ class Recorder:
         self.playing = False
 
     def start(self, slot: int) -> None:
+        """Start recording into *slot*: every key and paste from now on is kept, through ``Application.input_tap``."""
         self.recording = slot
         self.events = []
         self._chord_at = 0
@@ -231,6 +232,7 @@ class MacroSection:
     layer: bool = False
 
     def matches(self, name: str) -> bool:
+        """Whether the file *name* matches one of the section's masks, case ignored."""
         name = name.lower()
         return any(fnmatch.fnmatchcase(name, mask.lower()) for mask in self.masks)
 

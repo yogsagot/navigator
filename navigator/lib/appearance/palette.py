@@ -385,12 +385,14 @@ def palette_path(theme: str = "default") -> Path:
 
 
 def legacy_palette_path() -> Path:
+    """The old single palette file beside ``navigator.ini``, whether or not it is there."""
     from navigator.settings import config_dir
 
     return config_dir() / LEGACY_PALETTE_NAME
 
 
 def user_themes() -> Path:
+    """The directory beside ``navigator.ini`` that Store palette writes themes into and ``--theme`` looks in."""
     from navigator.settings import config_dir
 
     return config_dir() / THEMES_NAME

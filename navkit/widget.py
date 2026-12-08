@@ -575,6 +575,7 @@ class Widget:
         self.classes = self.classes | frozenset(names)
 
     def remove_class(self, *names: str) -> None:
+        """Take the class *names* off the widget."""
         self.classes = self.classes - frozenset(names)
 
     def merge_style(self, declarations: Any) -> None:

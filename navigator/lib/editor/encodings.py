@@ -76,6 +76,7 @@ _WIDE = (UTF16_LE, UTF16_BE, UTF32_LE, UTF32_BE)
 
 
 def known(key: str) -> bool:
+    """Whether *key* is an encoding this module knows."""
     return key in _BY_KEY
 
 

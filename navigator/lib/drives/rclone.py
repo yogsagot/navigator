@@ -123,6 +123,8 @@ def program() -> str | None:
 
 
 def available() -> str | None:
+    """Why rclone remotes cannot be reached here -- no ``rclone`` command -- or None
+    (``sessions.available``)."""
     if program() is None:
         return "rclone remotes need the rclone command"
     return None
@@ -334,6 +336,8 @@ class Daemon:
         self.version = ""
 
     def argv(self) -> list[str]:
+        """The command line that starts the daemon: on 127.0.0.1 with a port of its choosing when
+        :attr:`tcp`, else on the Unix socket at :attr:`path` with no authentication."""
         if self.tcp:
             return [program() or PROGRAM, "rcd", "--rc-addr=127.0.0.1:0", "--rc-serve", "--ask-password=false"]
         return [program() or PROGRAM, "rcd", f"--rc-addr=unix://{self.path}", "--rc-serve", "--rc-no-auth",
@@ -400,9 +404,12 @@ class Daemon:
 
     @property
     def alive(self) -> bool:
+        """Whether the daemon's process is running."""
         return self.process is not None and self.process.poll() is None
 
     def connection(self, timeout: float) -> http.client.HTTPConnection:
+        """A new HTTP connection to the daemon, over TCP or its Unix socket, giving up after
+        *timeout* seconds."""
         if self.tcp:
             return _TcpConnection(self.port, self._authorization, timeout)
         return _UnixConnection(self.path, timeout)
@@ -426,6 +433,8 @@ class Daemon:
         return _answer(response.status, data)
 
     def stop(self) -> None:
+        """The daemon ended -- asked to quit, else sent ``SIGTERM`` and then ``SIGKILL`` -- and its
+        socket (and the directory made for it) removed."""
         process, self.process = self.process, None
         if process is not None and process.poll() is None:
             try:
@@ -454,6 +463,7 @@ class Daemon:
                     pass
 
     def call_quietly(self, method: str) -> None:
+        """``method`` called with no parameters, its answer and any failure passed over."""
         try:
             connection = self.connection(2)
             connection.request("POST", f"/{method}", b"{}", {"Content-Type": "application/json"})

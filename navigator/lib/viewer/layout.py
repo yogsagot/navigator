@@ -69,6 +69,8 @@ ASCII = Glyphs("*", "-", "=", "-", "|", "[ ]", "[x]", "-|+++++++++")
 
 @dataclass(slots=True)
 class Row:
+    """One screen row of a laid-out document: its cells, and the source line and block it comes from."""
+
     cells: list[Cell]
     #: The byte offset of the source line the row's block (or line) starts on.
     src: int
@@ -88,6 +90,7 @@ class Row:
 
     @property
     def text(self) -> str:
+        """The row's characters, as one string."""
         return "".join(char for char, _, _ in self.cells)
 
 
@@ -113,6 +116,8 @@ class Link:
 
 @dataclass(slots=True, eq=False)
 class Layout:
+    """A rendered document laid out at one width: its rows, and where its headings and links are."""
+
     rows: list[Row] = field(default_factory=list)
     width: int = 0
     #: Each heading's anchor (:func:`slug`) and the row it begins on.
@@ -321,9 +326,12 @@ class Builder:
     # -- emitting -------------------------------------------------------------
 
     def room(self) -> int:
+        """How many cells a row has after its containers' prefixes; 1 at least."""
         return max(1, self.width - sum(len(entry[1]) for entry in self.prefixes))
 
     def emit(self, cells: list[Cell], src: int, rtl: bool = False) -> None:
+        """Add a row of *cells* from source offset *src*, behind its containers' prefixes (a container's first
+        row gets its *first*, the rest its *rest*)."""
         prefix: list[Cell] = []
         for entry in self.prefixes:
             prefix.extend(entry[1] if entry[2] else entry[0])
@@ -344,6 +352,7 @@ class Builder:
         self.block += 1
 
     def classes(self, *own: str) -> tuple[str, ...]:
+        """The classes of every container the next row is inside, then *own*."""
         outer = tuple(name for group in self.inside for name in group)
         return outer + own
 
@@ -357,6 +366,7 @@ class Builder:
         self.inside.append(inside)
 
     def pop(self) -> None:
+        """Leave the innermost container."""
         if self.prefixes:
             self.prefixes.pop()
             self.inside.pop()
@@ -369,6 +379,7 @@ class Builder:
         self.push(gutter, gutter, ("quote",))
 
     def finish(self) -> Layout:
+        """The layout made, empty rows at its end dropped."""
         while self.layout.rows and not self.layout.rows[-1].cells:
             self.layout.rows.pop()
         return self.layout
@@ -403,6 +414,7 @@ class Builder:
             self.emit(line, src, rtl)
 
     def rule(self, src: int) -> None:
+        """A horizontal rule across the room left, a block of its own, from source offset *src*."""
         self.open_block()
         self.emit(_cells(self.glyphs.rule * self.room(), self.classes("rule")), src)
 

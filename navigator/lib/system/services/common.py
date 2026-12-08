@@ -58,14 +58,17 @@ class Unit:
 
     @property
     def failed(self) -> bool:
+        """Whether its manager says it failed (or crashed)."""
         return self.active in ("failed", "crashed", "fail")
 
     @property
     def running(self) -> bool:
+        """Whether it is running, or starting or reloading."""
         return self.active in ("active", "reloading", "activating", "started", "starting", "run", "running")
 
     @property
     def masked(self) -> bool:
+        """Whether it is masked: it may not be started at all."""
         return self.startup.startswith("masked") or self.load == "masked"
 
 
@@ -165,18 +168,23 @@ class Backend:
         return True
 
     def gather(self, user: bool, all_types: bool) -> list[Unit]:
+        """Every service the manager has (*user*: the user's own manager's), of every kind when *all_types*."""
         raise NotImplementedError
 
     def act(self, unit: Unit, verb: str) -> None:
+        """*verb* (one of :attr:`verbs`) done to *unit* as the user; ``EPERM`` when refused."""
         raise NotImplementedError
 
     def details(self, unit: Unit) -> str:
+        """What the manager says of *unit* (``systemctl status``...), as lines of text for the details box."""
         raise NotImplementedError
 
     def log(self, unit: Unit) -> Journal | LogFile:
+        """What F3 follows for *unit*: a command into a file, or a log file."""
         raise NotImplementedError
 
     def edit_plan(self, unit: Unit) -> EditPlan:
+        """What F4 opens for *unit*: the file its settings are in, and its first text when it is new."""
         raise NotImplementedError
 
     def after_edit(self, user: bool) -> None:
@@ -232,6 +240,7 @@ class Follower:
 
     @property
     def pid(self) -> int:
+        """The command's process id."""
         return self.process.pid
 
     def stop(self) -> None:

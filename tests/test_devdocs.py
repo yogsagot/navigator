@@ -1,0 +1,94 @@
+"""The programming guides (``devdocs/guides/``) say nothing the code does not:
+every ``python`` block compiles, every ``nml`` block parses, every block
+marked ``<!-- test -->`` runs, and every link to another page -- a guide or
+the library reference -- lands on a page and a heading that exist (the
+``developer-docs`` skill)."""
+
+from __future__ import annotations
+
+import re
+import sys
+import textwrap
+import types
+from pathlib import Path
+
+import pytest
+
+from navml.parser import parse
+from navigator.lib.viewer.layout import slug
+
+ROOT = Path(__file__).resolve().parent.parent
+DEVDOCS = ROOT / "devdocs"
+GUIDES = sorted((DEVDOCS / "guides").glob("*.md"))
+PAGES = [DEVDOCS / "README.md", *GUIDES]
+
+_FENCE = re.compile(r"^(<!-- test -->\n)?```(\w*)[^\n]*\n(.*?)^```", re.M | re.S)
+_LINK = re.compile(r"\]\(([^)\s]+)\)")
+
+
+def blocks(page: Path) -> list[tuple[str, str, bool, int]]:
+    """(language, code, marked to run, line) of each fenced block of *page*."""
+    text = page.read_text(encoding="utf-8")
+    return [(m.group(2), m.group(3), bool(m.group(1)), text.count("\n", 0, m.start()) + 1)
+            for m in _FENCE.finditer(text)]
+
+
+def anchors(page: Path) -> set[str]:
+    taken: dict[str, int] = {}
+    out: set[str] = set()
+    fence = False
+    for line in page.read_text(encoding="utf-8").splitlines():
+        if line.startswith("```"):
+            fence = not fence
+        elif not fence and re.match(r"#{1,6} ", line):
+            out.add(slug(line.lstrip("#").strip().replace("`", ""), taken))
+    return out
+
+
+def test_there_are_guides():
+    assert GUIDES, "devdocs/guides/ has no pages"
+
+
+@pytest.mark.parametrize("page", GUIDES, ids=lambda p: p.name)
+def test_python_blocks_compile(page):
+    for language, code, _, line in blocks(page):
+        if language == "python":
+            compile(textwrap.dedent(code), f"{page.name}:{line}", "exec", dont_inherit=True)
+
+
+@pytest.mark.parametrize("page", GUIDES, ids=lambda p: p.name)
+def test_nml_blocks_parse(page):
+    for language, code, _, line in blocks(page):
+        if language == "nml":
+            parse(textwrap.dedent(code), filename=f"{page.name}:{line}")
+
+
+@pytest.mark.parametrize("page", GUIDES, ids=lambda p: p.name)
+def test_marked_blocks_run(page, tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    for language, code, run, line in blocks(page):
+        if run:
+            assert language == "python", f"{page.name}:{line}: only a python block can be run"
+            # A module of its own, as a reader's script would be: a dataclass looks its module up in
+            # sys.modules, and this file's ``from __future__`` must not leak into the example.
+            module = types.ModuleType("__guide__")
+            monkeypatch.setitem(sys.modules, "__guide__", module)
+            exec(compile(textwrap.dedent(code), f"{page.name}:{line}", "exec", dont_inherit=True), module.__dict__)
+
+
+@pytest.mark.parametrize("page", PAGES, ids=lambda p: p.name)
+def test_links_land(page):
+    text = page.read_text(encoding="utf-8")
+    text = re.sub(r"^```.*?^```", "", text, flags=re.M | re.S)
+    text = re.sub(r"`[^`\n]*`", "", text)
+    broken = []
+    for href in _LINK.findall(text):
+        if re.match(r"[a-z]+:", href):
+            continue
+        path, _, anchor = href.partition("#")
+        target = (page.parent / path).resolve() if path else page
+        if not target.exists():
+            broken.append(href)
+        elif anchor and target.suffix == ".md" and anchor not in anchors(target):
+            broken.append(href)
+    assert not broken, f"{page.name}: links leading nowhere: {broken}"

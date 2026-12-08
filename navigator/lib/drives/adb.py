@@ -76,6 +76,7 @@ def command() -> str:
 
 
 def available() -> str | None:
+    """Why Android devices cannot be reached here -- no ``adb`` -- or None (``sessions.available``)."""
     if program() is None:
         return "Android devices need the adb command (Android platform tools)"
     return None

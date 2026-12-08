@@ -108,6 +108,7 @@ class MenuBox(Widget):
         """
 
     def entries(self) -> list[MenuNode]:
+        """The entries of the menu shown, or none without one."""
         return self.menu.entries() if self.menu is not None else []
 
     @staticmethod

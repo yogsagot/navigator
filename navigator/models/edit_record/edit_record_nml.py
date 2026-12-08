@@ -39,43 +39,43 @@ class EditRecord(FileRecord):    # edit_record.nml:18
     __fields__ = (
         _Field("path", str, ''),    # edit_record.nml:21
         _Field("pinned", bool, False),    # edit_record.nml:23
-        _Field("seq", int, 0),    # edit_record.nml:24
-        _Field("used", float, 0.0),    # edit_record.nml:27
-        _Field("zoomed", bool, True),    # edit_record.nml:29
-        _Field("x", int, 0),    # edit_record.nml:30
-        _Field("y", int, 0),    # edit_record.nml:31
-        _Field("width", int, 0),    # edit_record.nml:32
-        _Field("height", int, 0),    # edit_record.nml:33
-        _Field("desk_width", int, 0),    # edit_record.nml:34
-        _Field("desk_height", int, 0),    # edit_record.nml:35
-        _Field("line", int, 0),    # edit_record.nml:36
-        _Field("col", int, 0),    # edit_record.nml:37
-        _Field("top", int, 0),    # edit_record.nml:38
-        _Field("left", int, 0),    # edit_record.nml:39
-        _Field("overwrite", bool, False),    # edit_record.nml:40
-        _Field("vertical_blocks", bool, False),    # edit_record.nml:41
-        _Field("highlight", bool, True),    # edit_record.nml:43
-        _Field("file_type", str, ''),    # edit_record.nml:46
-        _Field("marks", str, ''),    # edit_record.nml:48
-        _Field("block", str, ''),    # edit_record.nml:52
-        _Field("block_hidden", bool, False),    # edit_record.nml:53
-        _Field("highlight_line", bool, None, null=True),    # edit_record.nml:54
-        _Field("highlight_column", bool, None, null=True),    # edit_record.nml:55
-        _Field("auto_indent", bool, None, null=True),    # edit_record.nml:56
-        _Field("justify_on_wrap", bool, None, null=True),    # edit_record.nml:57
-        _Field("auto_brackets", bool, None, null=True),    # edit_record.nml:58
-        _Field("left_margin", int, None, null=True),    # edit_record.nml:59
-        _Field("right_margin", int, None, null=True),    # edit_record.nml:60
-        _Field("paragraph", int, None, null=True),    # edit_record.nml:61
-        _Field("insert_tabs", bool, None, null=True),    # edit_record.nml:64
-        _Field("line_numbers", bool, None, null=True),    # edit_record.nml:66
-        _Field("soft_wrap", bool, None, null=True),    # edit_record.nml:68
-        _Field("preview", bool, None, null=True),    # edit_record.nml:71
-        _Field("preview_width", int, None, null=True),    # edit_record.nml:72
+        _Field("seq", int, 0),    # edit_record.nml:25
+        _Field("used", float, 0.0),    # edit_record.nml:28
+        _Field("zoomed", bool, True),    # edit_record.nml:30
+        _Field("x", int, 0),    # edit_record.nml:32
+        _Field("y", int, 0),    # edit_record.nml:34
+        _Field("width", int, 0),    # edit_record.nml:36
+        _Field("height", int, 0),    # edit_record.nml:38
+        _Field("desk_width", int, 0),    # edit_record.nml:40
+        _Field("desk_height", int, 0),    # edit_record.nml:42
+        _Field("line", int, 0),    # edit_record.nml:44
+        _Field("col", int, 0),    # edit_record.nml:46
+        _Field("top", int, 0),    # edit_record.nml:48
+        _Field("left", int, 0),    # edit_record.nml:50
+        _Field("overwrite", bool, False),    # edit_record.nml:52
+        _Field("vertical_blocks", bool, False),    # edit_record.nml:54
+        _Field("highlight", bool, True),    # edit_record.nml:56
+        _Field("file_type", str, ''),    # edit_record.nml:59
+        _Field("marks", str, ''),    # edit_record.nml:61
+        _Field("block", str, ''),    # edit_record.nml:65
+        _Field("block_hidden", bool, False),    # edit_record.nml:67
+        _Field("highlight_line", bool, None, null=True),    # edit_record.nml:69
+        _Field("highlight_column", bool, None, null=True),    # edit_record.nml:71
+        _Field("auto_indent", bool, None, null=True),    # edit_record.nml:73
+        _Field("justify_on_wrap", bool, None, null=True),    # edit_record.nml:75
+        _Field("auto_brackets", bool, None, null=True),    # edit_record.nml:77
+        _Field("left_margin", int, None, null=True),    # edit_record.nml:79
+        _Field("right_margin", int, None, null=True),    # edit_record.nml:81
+        _Field("paragraph", int, None, null=True),    # edit_record.nml:83
+        _Field("insert_tabs", bool, None, null=True),    # edit_record.nml:86
+        _Field("line_numbers", bool, None, null=True),    # edit_record.nml:88
+        _Field("soft_wrap", bool, None, null=True),    # edit_record.nml:90
+        _Field("preview", bool, None, null=True),    # edit_record.nml:93
+        _Field("preview_width", int, None, null=True),    # edit_record.nml:96
     )
     __indexes__ = (
-        _Index("by_path", ('path',), unique=True),    # edit_record.nml:73
-        _Index("by_seq", ('seq',)),    # edit_record.nml:74
+        _Index("by_path", ('path',), unique=True),    # edit_record.nml:97
+        _Index("by_seq", ('seq',)),    # edit_record.nml:98
     )
 
     #: What the table is made from, and the fingerprint _navml_schema
@@ -94,62 +94,109 @@ class EditRecord(FileRecord):    # edit_record.nml:18
 
     #: The flag: a pinned record is never evicted or deleted.
     pinned: bool    # edit_record.nml:23
-    seq: int    # edit_record.nml:24
+
+    #: The order: larger is newer, and the list comes newest first.
+    seq: int    # edit_record.nml:25
 
     #: When the file was last viewed or edited, by ``time.time()``; 0 for a
     #: record from before this was kept.  A departure: DN's record kept no time.
-    used: float    # edit_record.nml:27
+    used: float    # edit_record.nml:28
 
     #: The window, ``fOrigin``/``fSize``, on a desktop ``fDeskSize`` big.
-    zoomed: bool    # edit_record.nml:29
-    x: int# edit_record.nml:30
-    y: int# edit_record.nml:31
-    width: int    # edit_record.nml:32
-    height: int    # edit_record.nml:33
-    desk_width: int    # edit_record.nml:34
-    desk_height: int    # edit_record.nml:35
-    line: int    # edit_record.nml:36
-    col: int    # edit_record.nml:37
-    top: int    # edit_record.nml:38
-    left: int    # edit_record.nml:39
-    overwrite: bool    # edit_record.nml:40
-    vertical_blocks: bool    # edit_record.nml:41
+    zoomed: bool    # edit_record.nml:30
+
+    #: The window's left column on that desktop.
+    x: int# edit_record.nml:32
+
+    #: The window's top row on that desktop.
+    y: int# edit_record.nml:34
+
+    #: The window's width.
+    width: int    # edit_record.nml:36
+
+    #: The window's height.
+    height: int    # edit_record.nml:38
+
+    #: ``fDeskSize``: the width of the desktop the rectangle was on.
+    desk_width: int    # edit_record.nml:40
+
+    #: ``fDeskSize``: the height of the desktop the rectangle was on.
+    desk_height: int    # edit_record.nml:42
+
+    #: ``fPos``: the cursor's line.
+    line: int    # edit_record.nml:44
+
+    #: ``fPos``: the cursor's column.
+    col: int    # edit_record.nml:46
+
+    #: ``fDelta``: the first line shown.
+    top: int    # edit_record.nml:48
+
+    #: ``fDelta``: the columns scrolled to the left.
+    left: int    # edit_record.nml:50
+
+    #: Whether the editor was typing over: the opposite of ``InsMode``.
+    overwrite: bool    # edit_record.nml:52
+
+    #: ``VertBlock``: whether blocks were marked as columns.
+    vertical_blocks: bool    # edit_record.nml:54
 
     #: ``HiLite``: Editor > Options > *Syntax highlight*.
-    highlight: bool    # edit_record.nml:43
+    highlight: bool    # edit_record.nml:56
 
     #: *File type*: the lexer chosen for the text, ``none``, or empty for
     #: ``highlight.ini``'s choice.  DN chose by ``DN.HGL``'s masks alone.
-    file_type: str    # edit_record.nml:46
+    file_type: str    # edit_record.nml:59
 
     #: ``fMarks``: markers 1 to 9 as ``line:col``, comma-separated, empty where unset.
-    marks: str    # edit_record.nml:48
+    marks: str    # edit_record.nml:61
 
     #: ``fBlockStart``/``fBlockEnd``: the stream block as ``line:col-line:col``,
     #: a column block's two corners (screen cells) as ``|line:col-line:col``,
     #: empty for none.
-    block: str    # edit_record.nml:52
-    block_hidden: bool    # edit_record.nml:53
-    highlight_line: bool | None    # edit_record.nml:54
-    highlight_column: bool | None    # edit_record.nml:55
-    auto_indent: bool | None    # edit_record.nml:56
-    justify_on_wrap: bool | None    # edit_record.nml:57
-    auto_brackets: bool | None    # edit_record.nml:58
-    left_margin: int | None    # edit_record.nml:59
-    right_margin: int | None    # edit_record.nml:60
-    paragraph: int | None    # edit_record.nml:61
+    block: str    # edit_record.nml:65
+
+    #: Whether the block was hidden: the opposite of ``fBlockVisible``.
+    block_hidden: bool    # edit_record.nml:67
+
+    #: ``fHiliteLine``: whether the cursor's line was highlighted.
+    highlight_line: bool | None    # edit_record.nml:69
+
+    #: ``fHiliteColumn``: whether the cursor's column was highlighted.
+    highlight_column: bool | None    # edit_record.nml:71
+
+    #: ``fAutoIndent``: whether a new line took the one above's indent.
+    auto_indent: bool | None    # edit_record.nml:73
+
+    #: ``fAutoJustify``: whether the line a wrap left was widened to the margin.
+    justify_on_wrap: bool | None    # edit_record.nml:75
+
+    #: ``fAutoBrackets``: whether an opening bracket typed its closing one.
+    auto_brackets: bool | None    # edit_record.nml:77
+
+    #: ``fLeftSide``: the left margin.
+    left_margin: int | None    # edit_record.nml:79
+
+    #: ``fRightSide``: the right margin.
+    right_margin: int | None    # edit_record.nml:81
+
+    #: ``fInSide``: the paragraph indent.
+    paragraph: int | None    # edit_record.nml:83
 
     #: *Tab characters* (not DN's, nor in its record): None in a record from
     #: before it was kept, which leaves the setup's or the mask's value.
-    insert_tabs: bool | None    # edit_record.nml:64
+    insert_tabs: bool | None    # edit_record.nml:86
 
     #: *Line numbers* (not DN's): None in a record from before it was kept.
-    line_numbers: bool | None    # edit_record.nml:66
+    line_numbers: bool | None    # edit_record.nml:88
 
     #: *Soft wrap* (not DN's): None in a record from before it was kept.
-    soft_wrap: bool | None    # edit_record.nml:68
+    soft_wrap: bool | None    # edit_record.nml:90
 
     #: *Split preview* and its width in columns, 0 for half (not DN's):
     #: None in a record from before it was kept.
-    preview: bool | None    # edit_record.nml:71
-    preview_width: int | None    # edit_record.nml:72
+    preview: bool | None    # edit_record.nml:93
+
+    #: The split preview's width in columns, 0 for half; None in a record from
+    #: before it was kept.
+    preview_width: int | None    # edit_record.nml:96

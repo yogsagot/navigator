@@ -12,6 +12,7 @@ RemoteProfile(Model):
     field name: str
     #: The drive: ``sftp``, ``ftp``/``ftps``, ``smb``, ``s3``/``s3+http``.
     field scheme: str
+    #: The host name or address to connect to; for S3, the endpoint.
     field host: str
     #: 0 for the scheme's own (or ``~/.ssh/config``'s).
     field port: int

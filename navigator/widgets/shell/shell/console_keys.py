@@ -362,6 +362,7 @@ class UserScreenPeek(Widget):
         self._done: Any = None
 
     async def execute(self, app: Any) -> None:
+        """Shows the user screen over everything and returns once a key or a click puts it away."""
         import asyncio
 
         self._done = asyncio.get_running_loop().create_future()

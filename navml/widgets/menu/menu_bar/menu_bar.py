@@ -190,6 +190,7 @@ class MenuBar(MenuContainer, Widget):
 
     @property
     def is_open(self) -> bool:
+        """Whether a menu is open from the bar."""
         return self.session is not None
 
     def hint(self) -> str:

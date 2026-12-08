@@ -109,6 +109,8 @@ class FindFileDialog(Dialog):
         return filereplace.check(filereplace.ReplaceRequest(request, self.replacement.value if self.replacing else ""))
 
     async def on_pick_click(self, event: Event) -> bool:
+        """OK: say why when :meth:`close_refusal` gives a reason; else remember the lines and close the box
+        with :meth:`accept`'s answer."""
         reason = self.close_refusal()
         if reason is not None:
             self.spawn(self.refuse(reason))
@@ -118,6 +120,7 @@ class FindFileDialog(Dialog):
         return True
 
     async def refuse(self, reason: str) -> None:
+        """Say *reason* in an *Error* box over the dialog."""
         from navml.widgets.dialog.control import escape_caption
 
         await Dialog(title=tr("Error"), prompt=escape_caption(reason), buttons="ok").execute(self.application)

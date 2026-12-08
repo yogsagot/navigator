@@ -131,6 +131,7 @@ class ListingFacts:
 
     @classmethod
     def of(cls, items: Iterable[DirEntry]) -> ListingFacts:
+        """The facts of *items*, made in one walk."""
         has_entries = any_trashed = any_link = False
         files = file_bytes = 0
         for item in items:

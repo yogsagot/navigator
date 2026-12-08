@@ -624,6 +624,7 @@ class EditWindow(Window):
         return self.width - 2 - self.preview_columns()
 
     def preview_hit(self, x: int, y: int) -> bool:
+        """Whether window cell (*x*, *y*) is on the split preview's divider."""
         return bool(self.preview_columns()) and x == self.preview_column() and self.area_top <= y < self.height - 1
 
     def tooltip_at(self, x: int, y: int) -> str:
@@ -1367,6 +1368,7 @@ class EditWindow(Window):
         return True
 
     async def on_hbar_scroll(self, event: ScrollEvent) -> bool:
+        """The horizontal scroll bar moved: the cursor to the column it names, on its line."""
         editor = self.editor
         editor.buffer.seal()
         editor._go_column(editor.line, event.value)

@@ -35,7 +35,8 @@ class TopTenDialog(Dialog, _Component):
     #: The document this class was generated from.
     __navml_source__ = "top_ten_dialog.nml"
 
-    game_style: str = _reactive('tetris')    # top_ten_dialog.nml:14
+    #: Whose Top Ten it is, ``"tetris"`` or ``"pentix"``: the title and the scores listed.
+    game_style: str = _reactive('tetris')    # top_ten_dialog.nml:15
 
     def __init__(self, **kwargs: _Any) -> None:
         super().__init__(**kwargs)

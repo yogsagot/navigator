@@ -190,9 +190,11 @@ class HelpViewer(Widget):
             self.left = 0
 
     def scroll_to(self, row: int) -> None:
+        """The page scrolled so *row* is at the top, kept within the page."""
         self.top = max(0, min(row, self.total - max(1, self.height)))
 
     def scroll_by(self, rows: int) -> None:
+        """The page scrolled by *rows*, down for a positive count."""
         self.scroll_to(self.top + rows)
 
     def page_rows(self) -> int:
@@ -200,9 +202,11 @@ class HelpViewer(Widget):
         return max(1, self.height - 1)
 
     def scroll_sideways_to(self, column: int) -> None:
+        """The page scrolled sideways so *column* is at the left edge, kept within the page's width."""
         self.left = max(0, min(column, self.span - self.width))
 
     def scroll_sideways(self, by: int) -> None:
+        """The page scrolled sideways by *by* columns."""
         self.scroll_sideways_to(self.left + by)
 
     def _name(self) -> str:

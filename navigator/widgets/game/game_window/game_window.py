@@ -35,6 +35,7 @@ class GameWindow(Window):
 
     @property
     def style_name(self) -> str:
+        """The stylesheet's name for the game played: ``pentix`` or ``tetris``."""
         return "pentix" if self.game.pentix else "tetris"
 
     def mounted(self) -> None:
@@ -126,23 +127,27 @@ class GameWindow(Window):
     # -- the buttons and the keys -----------------------------------------------------
 
     async def on_new_game(self, event: NewGame) -> bool:
+        """*New game*: an empty glass and the score at 0, the keyboard on the glass."""
         self.game.new_game()
         self.glass.focus()
         self._redraw()
         return True
 
     async def on_pause_game(self, event: PauseGame) -> bool:
+        """F3, *Pause*: the game stopped or started again (not once it is over), the keyboard on the glass."""
         self.game.pause()
         self.glass.focus()
         self._redraw()
         return True
 
     async def on_level_up(self, event: LevelUp) -> bool:
+        """Gray +: the level one up, ten at most."""
         self.game.level_up()
         self._redraw()
         return True
 
     async def on_toggle_preview(self, event: TogglePreview) -> bool:
+        """*Preview*: the next figure shown beside the glass, or hidden."""
         self.game.preview = not self.game.preview
         self._redraw()
         return True

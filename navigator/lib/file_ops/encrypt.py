@@ -373,6 +373,7 @@ def gpg_encrypt_args(options: Options, name: str, passphrase_fd: int | None) -> 
 
 
 def gpg_decrypt_args(passphrase_fd: int | None) -> list[str]:
+    """gpg's arguments for decrypting standard input, the passphrase read from *passphrase_fd* when given."""
     args = [*GPG_BASE]
     if passphrase_fd is not None:
         args += ["--passphrase-fd", str(passphrase_fd)]
@@ -394,6 +395,8 @@ def age_encrypt_args(options: Options, plugin: bool) -> list[str]:
 
 
 def age_decrypt_args(options: Options, passphrase: bool, plugin: bool) -> list[str]:
+    """age's arguments for decrypting standard input: with a *passphrase* (batchpass when *plugin*, else age
+    prompts on its terminal), or with *options*' identity files."""
     args = ["-d"]
     if passphrase:
         if plugin:
@@ -630,6 +633,8 @@ def _age_bad(message: str) -> bool:
 
 
 def encrypt_one(plan: Plan, options: Options, job: EncryptJob) -> None:
+    """Encrypt *plan*'s source to its target with its program, as *options* say.  Raises :class:`ToolError`
+    when the program is missing or fails; runs on *job*'s thread."""
     command = program(plan.tool)
     if command is None:
         raise ToolError(tr("{name} is not installed").format(name=plan.tool))

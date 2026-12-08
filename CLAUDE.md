@@ -162,7 +162,13 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
 - Build the website (Help's pages as static HTML in Navigator's look, `navigator-website` skill):
   `./venv/bin/python tools/website/build.py [--base-url https://navigatorfm.org/]` into `build/site/`; `--check`
   exits 1 on a broken link or anchor (a test builds two languages). The release workflow publishes it on gh-pages,
-  and so does `.github/workflows/site.yml` (by hand, or on a push changing `docs/` or `tools/website/`)
+  and so does `.github/workflows/site.yml` (by hand, or on a push changing `docs/`, `devdocs/` or `tools/website/`)
+- Regenerate the library reference (`devdocs/reference/`, one Markdown page a module, from docstrings, `#:`
+  comments and `.nml` declarations; committed) after changing any of them: `./venv/bin/python tools/apidoc.py`;
+  `--check` exits 1 when a page is stale or a public name has no description (a test runs it), `--missing
+  [PREFIX]` lists those. The programming guides beside it, `devdocs/guides/`, are hand-written; their code blocks
+  are compiled, parsed and (marked `<!-- test -->`) run by `tests/test_devdocs.py`. Both are English only, never in
+  the wheel, and built into the site under `dev/` (`developer-docs` skill)
 - Regenerate the screenshots: `./venv/bin/python tools/screenshot.py` paints each scene headless (pinned
   directory, clock and console). The README's writes `docs/screenshot.svg` plus the text copy between the README's
   `<!-- screenshot:begin/end -->` markers; Help's are cropped and written twice, `docs/en/shots/NAME.svg` and `.ans`
@@ -319,6 +325,7 @@ Each was found by running something, not by reasoning; the owning skill has the 
 | `i18n` | `tr`/`tr_n`, TOML catalogues, generated live captions and yielding bindings, `--language`, `tools/i18n.py` |
 | `navkit-bidi` | Hebrew/Arabic layout (`navkit/bidi.py`), `draw_runs`, the mirrored screen, `Widget.mirrors`, `--direction`, kitty/VTE handling |
 | `navigator-plugins` | the plugin loader (`navigator.plugins` entry points, `plugins/` beside `navigator.ini`, `register`/`start`/`stop`, `--no-plugins`, `[plugins]` in navigator.ini) navkit's hook bus (`HOOKS`, declared names, `before` veto/`after`/`fire`, where each is fired) and what a plugin registers (`Host.register_*`: commands, keys, settings sections, key tables, window kinds, stylesheets, help, connection schemes, archive readers, F3 viewers and Markup formats, `.ini` layers, panel columns and decorations, context-menu entries, bookmark places, F2 items, Settings pages) |
+| `developer-docs` | `devdocs/`: the library reference `tools/apidoc.py` generates (what counts as public, inherited docs, anchors), docstring conventions, the programming guides and their test, the site's `dev/` section |
 | `release-packaging` | PyPI, version, `.deb`/`.rpm`, repositories, GPG, release workflow |
 | `dn-porting` | finding DN's source, naming after it, recording departures |
 

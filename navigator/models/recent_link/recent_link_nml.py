@@ -31,15 +31,15 @@ class RecentLink(Model):    # recent_link.nml:10
     __table__ = "recent_links"
     __fields__ = (
         _Field("scheme", str, ''),    # recent_link.nml:13
-        _Field("host", str, ''),    # recent_link.nml:14
-        _Field("user", str, ''),    # recent_link.nml:16
-        _Field("port", int, 0),    # recent_link.nml:18
-        _Field("path", str, ''),    # recent_link.nml:20
-        _Field("seq", int, 0),    # recent_link.nml:22
+        _Field("host", str, ''),    # recent_link.nml:15
+        _Field("user", str, ''),    # recent_link.nml:17
+        _Field("port", int, 0),    # recent_link.nml:19
+        _Field("path", str, ''),    # recent_link.nml:21
+        _Field("seq", int, 0),    # recent_link.nml:23
     )
     __indexes__ = (
-        _Index("by_place", ('scheme', 'host', 'user', 'port'), unique=True),    # recent_link.nml:23
-        _Index("by_seq", ('seq',)),    # recent_link.nml:24
+        _Index("by_place", ('scheme', 'host', 'user', 'port'), unique=True),    # recent_link.nml:24
+        _Index("by_seq", ('seq',)),    # recent_link.nml:25
     )
 
     #: What the table is made from, and the fingerprint _navml_schema
@@ -55,16 +55,18 @@ class RecentLink(Model):    # recent_link.nml:10
 
     #: The protocol: ``sftp``, and later ``ftp``, ``smb``.
     scheme: str    # recent_link.nml:13
-    host: str    # recent_link.nml:14
+
+    #: The host name or address connected to.
+    host: str    # recent_link.nml:15
 
     #: Empty for the system's (or ``~/.ssh/config``'s).
-    user: str    # recent_link.nml:16
+    user: str    # recent_link.nml:17
 
     #: 0 for the scheme's own (or ``~/.ssh/config``'s).
-    port: int    # recent_link.nml:18
+    port: int    # recent_link.nml:19
 
     #: The directory it opened on; empty for the home directory there.
-    path: str    # recent_link.nml:20
+    path: str    # recent_link.nml:21
 
     #: Larger is newer: the list comes newest first.
-    seq: int    # recent_link.nml:22
+    seq: int    # recent_link.nml:23

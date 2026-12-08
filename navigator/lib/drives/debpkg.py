@@ -30,6 +30,7 @@ class ArError(Exception):
 
 
 def is_ar(head: bytes) -> bool:
+    """Whether *head*, a file's first bytes, starts as an ``ar`` archive (a ``.deb`` is one)."""
     return head.startswith(MAGIC)
 
 

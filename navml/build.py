@@ -52,6 +52,7 @@ class Artefact:
 
     @property
     def stale(self) -> bool:
+        """Whether the file on disk is not what would be written."""
         return self.differs is not None
 
 
@@ -69,6 +70,7 @@ class BuildReport:
 
     @property
     def ok(self) -> bool:
+        """Whether nothing was found stale."""
         return not self.stale
 
 

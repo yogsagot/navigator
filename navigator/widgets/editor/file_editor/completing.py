@@ -84,6 +84,8 @@ class Completing(_Base):
     # -- completion ------------------------------------------------------------------
 
     async def on_complete(self, event: Complete) -> bool:
+        """*Complete*: the language server asked what may follow at the cursor, on a task; one choice is taken
+        at once, several are offered in a box."""
         self.spawn(self._complete(None))
         return True
 
@@ -162,6 +164,8 @@ class Completing(_Base):
     # -- the signature -----------------------------------------------------------------
 
     async def on_parameter_info(self, event: ParameterInfo) -> bool:
+        """*Parameter info*: the signature of the call the cursor is in, from the language server, shown
+        beside the cursor with the current parameter highlighted."""
         self.spawn(self._parameter_info(None, asked=True))
         return True
 

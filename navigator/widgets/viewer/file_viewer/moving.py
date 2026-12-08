@@ -127,6 +127,7 @@ class Moving(_Base):
         self.top = top
 
     def to_start(self) -> None:
+        """The view and the cursor back to the file's start, following the end stopped."""
         self.follow = False
         self.top = self.x_delta = self.render_row = 0
         self.cursor = 0
@@ -221,6 +222,7 @@ class Moving(_Base):
         self.invalidate()
 
     def set_filter(self, filter: int) -> None:
+        """The filter F6 cycles set to *filter*, an index into ``FILTER_TAGS``; ``ValueError`` on any other."""
         if not 0 <= filter < len(FILTER_TAGS):
             raise ValueError(f"{filter} is not a viewer filter; there are {len(FILTER_TAGS)}")
         self.filter = filter

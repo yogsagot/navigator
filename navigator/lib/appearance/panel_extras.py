@@ -41,6 +41,9 @@ def _changed() -> None:
 
 @dataclass(frozen=True)
 class PanelColumn:
+    """A plugin's column in the detailed view (:func:`register_column`): its key, title, width and what it
+    shows for an entry."""
+
     key: str
     #: The title, already in the user's language: the plugin translates.
     heading: str
@@ -75,6 +78,9 @@ def column_choice(column: PanelColumn, ticked: bool) -> set[str]:
 
 @dataclass(frozen=True)
 class Decoration:
+    """A plugin's mark at the end of every name (:func:`register_decoration`): what it draws, and for which
+    panels."""
+
     key: str
     #: ``mark(panel, entry) -> (character, class) | None``.
     mark: Callable[[Any, Any], tuple[str, str] | None]
@@ -104,6 +110,7 @@ def register_column(key: str, heading: str, width: int, text: Callable[[Any], st
 
 
 def unregister_column(key: str) -> None:
+    """Take back the column *key*, if there is one; the panels lay themselves out again."""
     if COLUMNS.pop(key, None) is not None:
         _changed()
 
@@ -119,6 +126,7 @@ def register_decoration(key: str, mark: Callable[[Any, Any], tuple[str, str] | N
 
 
 def unregister_decoration(key: str) -> None:
+    """Take back the decoration *key*, if there is one; the panels lay themselves out again."""
     if DECORATIONS.pop(key, None) is not None:
         _changed()
 
@@ -162,6 +170,7 @@ def register_sort(mode: str, caption: str, key: Callable[[Any], Any], *, column:
 
 
 def unregister_sort(mode: str) -> None:
+    """Take back the order *mode*, if there is one."""
     if SORTS.pop(mode, None) is not None:
         _changed()
 
@@ -218,6 +227,7 @@ def register_annotator(key: str, annotate: Callable[[Any, list[Any]], None], *, 
 
 
 def unregister_annotator(key: str) -> None:
+    """Take back the annotator *key*, if there is one."""
     if ANNOTATORS.pop(key, None) is not None:
         _changed()
 

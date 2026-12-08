@@ -76,13 +76,21 @@ class Found:
 
 
 class Sources(Protocol):
-    def releases(self, source: str) -> list[Found]: ...
+    """Where a plugin's releases are found and fetched from; :class:`Web` is the real one."""
 
-    def download(self, url: str, target: Path) -> None: ...
+    def releases(self, source: str) -> list[Found]:
+        """Every release of *source* (``pypi:NAME``, ``github:OWNER/REPO`` or ``repo:PATH``)."""
+
+    def download(self, url: str, target: Path) -> None:
+        """Fetch *url* into the file *target*."""
 
 
 class Locker(Protocol):
-    def lock(self, wheel: Path, python: str, platform: str) -> list[dict[str, str]] | None: ...
+    """What works out a wheel's dependencies; :class:`Pip` is the real one."""
+
+    def lock(self, wheel: Path, python: str, platform: str) -> list[dict[str, str]] | None:
+        """The locked dependencies of *wheel* for *python* on *platform*, or None when they cannot
+        be installed."""
 
 
 # -- where releases are ----------------------------------------------------------------------------------
@@ -173,6 +181,8 @@ class Web:
         return [Found(manifest.version, url, sha256_of(wheel), wheel.stat().st_size)]
 
     def releases(self, source: str) -> list[Found]:
+        """The wheels of *source*: built from this repository for ``repo:``, a PyPI project's
+        releases for ``pypi:``, a GitHub repository's published releases for ``github:``."""
         kind, _, name = source.partition(":")
         if kind == "repo":
             return self._repo_release(name)
@@ -198,6 +208,7 @@ class Web:
         raise ValueError(f"source {source!r} is not pypi:NAME, github:OWNER/REPO or repo:PATH")
 
     def download(self, url: str, target: Path) -> None:
+        """Fetch *url* into *target*, copying a wheel built here instead of downloading it."""
         if url in self._local:
             shutil.copyfile(self._local[url], target)
             return
@@ -231,6 +242,8 @@ class Pip:
         self.own = {canonical(re.split(r"[<>=!~\[ ]", each, maxsplit=1)[0]) for each in self.requirements}
 
     def lock(self, wheel: Path, python: str, platform: str) -> list[dict[str, str]] | None:
+        """What pip would install beside the wheel (each name, version, URL and SHA-256), leaving
+        out the plugin and Navigator's own requirements; None when pip finds no way."""
         with tempfile.TemporaryDirectory() as work:
             constraints = Path(work) / "constraints.txt"
             constraints.write_text("\n".join(self.requirements) + "\n")
@@ -281,6 +294,7 @@ class Rejected(Exception):
 
 
 def sha256_of(path: Path) -> str:
+    """The SHA-256 of the file at *path*, in hex."""
     digest = hashlib.sha256()
     with path.open("rb") as file:
         for block in iter(lambda: file.read(1 << 20), b""):
@@ -422,6 +436,8 @@ def sign(path: Path, key: str) -> Path:
 
 
 def main(argv: list[str] | None = None) -> int:
+    """Build ``index.json`` and ``report.txt`` into ``--out`` from the entries, signing the index
+    when given a key."""
     parser = argparse.ArgumentParser(description="Build the plugin index from entries/*.toml.")
     parser.add_argument("--entries", type=Path, default=Path("plugin-index/entries"))
     parser.add_argument("--out", type=Path, default=Path("build/plugin-index"))

@@ -48,6 +48,7 @@ class Names:
 
     @property
     def complete(self) -> bool:
+        """Whether every name the file has was found."""
         return len(self.paths) >= self.count
 
 

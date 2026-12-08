@@ -178,18 +178,22 @@ class Stat:
 
     @property
     def st_mtime_ns(self) -> int:
+        """``st_mtime`` in nanoseconds (whole seconds: ``stat -c`` gives no more)."""
         return int(self.st_mtime) * 1_000_000_000
 
     @property
     def st_atime_ns(self) -> int:
+        """``st_atime`` in nanoseconds (whole seconds: ``stat -c`` gives no more)."""
         return int(self.st_atime) * 1_000_000_000
 
     def facts(self) -> FileStat:
+        """The facts as a :class:`~navigator.lib.drives.base.FileStat`, the names and the link left out."""
         return FileStat(self.st_mode, self.st_size, self.st_mtime, self.st_atime, self.st_uid, self.st_gid,
                         self.st_nlink, 0, self.st_ino)
 
     @property
     def owner(self) -> str:
+        """``user:group``, by name, as the panel's owner column shows it."""
         return f"{self.user}:{self.group}"
 
 
@@ -380,6 +384,7 @@ class ExecDrive(Drive):
     # -- running ------------------------------------------------------------------------
 
     def path_of(self, location: Location) -> str:
+        """*location* as the path the commands run inside are given."""
         return str(location.path)
 
     def _gone(self, reason: str) -> DriveGone:
@@ -456,6 +461,8 @@ class ExecDrive(Drive):
     # -- reading --------------------------------------------------------------------------
 
     def listing(self, location: Location, *, free: bool = False) -> tuple[list[Stat], tuple[int, str] | None]:
+        """*location*'s children, read by one :data:`LIST` run: their facts, and the free space
+        when *free* asks for it (else None).  Blocks; raises as the run fails."""
         out = self._sh(LIST, self.path_of(location), "free" if free else "", where=location,
                        timeout=self._timeout)
         return parse_listing(_text(out))

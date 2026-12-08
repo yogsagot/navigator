@@ -153,12 +153,15 @@ class CalendarSystem:
         raise NotImplementedError
 
     def to_fixed(self, year: int, month: int, day: int) -> int:
+        """The fixed day of *year*, *month* (in year order) and *day*."""
         raise NotImplementedError
 
     def months_in_year(self, year: int) -> int:
+        """How many months *year* has; twelve unless a calendar says otherwise."""
         return 12
 
     def days_in_month(self, year: int, month: int) -> int:
+        """How many days *month* of *year* has."""
         raise NotImplementedError
 
     def month_names(self, year: int) -> list[str]:
@@ -168,6 +171,7 @@ class CalendarSystem:
     # -- what follows from those ---------------------------------------------
 
     def from_date(self, day: datetime.date) -> tuple[int, int, int]:
+        """The year, month and day of *day* in this calendar."""
         return self.from_fixed(day.toordinal())
 
     def span(self) -> tuple[int, int]:
@@ -176,6 +180,7 @@ class CalendarSystem:
         return FIRST, LAST
 
     def holds(self, day: datetime.date) -> bool:
+        """Whether *day* falls within :meth:`span`."""
         first, last = self.span()
         return first <= day.toordinal() <= last
 
@@ -189,6 +194,7 @@ class CalendarSystem:
         return _date(fixed)
 
     def month_name(self, year: int, month: int) -> str:
+        """The name of *month* of *year*, in the current language."""
         return self.month_names(year)[month - 1]
 
     def years(self) -> tuple[int, int]:

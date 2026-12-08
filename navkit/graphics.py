@@ -63,6 +63,7 @@ class Picture:
     id: int = field(default_factory=_next_id)
 
     def drawable(self, protocol: str) -> bool:
+        """Whether the picture has an encoding for *protocol* (``"kitty"`` or ``"sixel"``)."""
         return bool(self.png if protocol == "kitty" else self.sixel if protocol == "sixel" else False)
 
 

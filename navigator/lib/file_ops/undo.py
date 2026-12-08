@@ -59,6 +59,7 @@ class Renamed:
         return [(place, new, old) for place, old, new in reversed(self.pairs)]
 
     def question(self) -> str:
+        """What File > Undo asks before renaming back."""
         if len(self.pairs) == 1:
             _, old, new = self.pairs[0]
             return tr("Rename {new} back to {old}?").format(new=new, old=old)
@@ -66,6 +67,7 @@ class Renamed:
                     len(self.pairs))
 
     def undone(self) -> str:
+        """What the toast says once the names are back."""
         return tr("Renamed back")
 
 
@@ -82,6 +84,7 @@ class Moved:
         return [(dest, source) for source, dest in reversed(self.pairs)]
 
     def question(self) -> str:
+        """What File > Undo asks before moving back, and what cannot come back with it."""
         sources = [source for source, _ in self.pairs]
         if len(sources) == 1:
             text = tr("Move {name} back to {where}?").format(
@@ -100,6 +103,7 @@ class Moved:
         return text
 
     def undone(self) -> str:
+        """What the toast says once the entries are back."""
         return tr("Moved back")
 
 
@@ -113,6 +117,7 @@ class Copied:
 
     @property
     def locations(self) -> list[Any]:
+        """Every entry the copy made."""
         return [dest for dest, _ in self.pairs]
 
     @property
@@ -121,6 +126,7 @@ class Copied:
         return all(location.is_local for location in self.locations)
 
     def question(self) -> str:
+        """What File > Undo asks before removing the copies, and where they go."""
         made = self.locations
         n = len(made)
         if n == 1:
@@ -143,6 +149,7 @@ class Copied:
         return text
 
     def undone(self) -> str:
+        """What the toast says once the copies are gone."""
         return tr("Copies removed")
 
 
@@ -153,6 +160,7 @@ class Trashed:
     items: tuple[Any, ...]
 
     def question(self) -> str:
+        """What File > Undo asks before restoring from the Trash."""
         if len(self.items) == 1:
             item = self.items[0]
             return tr("Restore {name} from the Trash?").format(
@@ -161,6 +169,7 @@ class Trashed:
                     len(self.items))
 
     def undone(self) -> str:
+        """What the toast says once the entries are restored."""
         return tr("Restored from the Trash")
 
 
@@ -173,10 +182,12 @@ class MadeDirectory:
     above: tuple[Any, ...] = ()
 
     def question(self) -> str:
+        """What File > Undo asks before removing the new directory (the topmost one F7 made)."""
         top = self.above[-1] if self.above else self.location
         return tr("Remove the new directory {name}?").format(name=top.name)
 
     def undone(self) -> str:
+        """What the toast says once the directory is removed."""
         return tr("Directory removed")
 
 
@@ -197,9 +208,11 @@ class PluginEntry:
     done: str = ""
 
     def question(self) -> str:
+        """The plugin's *description*: what File > Undo asks."""
         return self.description
 
     def undone(self) -> str:
+        """The plugin's *done*: what the toast says, or ``""`` for none."""
         return self.done
 
     async def undo(self, manager: Any, panel: Any) -> "PluginEntry | None":
@@ -221,16 +234,20 @@ class History:
         self._entries: list[Entry] = []
 
     def push(self, entry: Entry) -> None:
+        """Add *entry* as the newest, dropping the oldest beyond :attr:`limit`."""
         self._entries.append(entry)
         del self._entries[:-self.limit]
 
     def peek(self) -> Entry | None:
+        """The newest entry, left in place, or None."""
         return self._entries[-1] if self._entries else None
 
     def pop(self) -> Entry | None:
+        """The newest entry, taken out, or None."""
         return self._entries.pop() if self._entries else None
 
     def clear(self) -> None:
+        """Forget every entry."""
         self._entries.clear()
 
     def drop_owner(self, owner: str) -> int:

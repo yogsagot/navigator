@@ -43,6 +43,7 @@ class Reader:
         self._length: int | None = None
 
     def feed(self, data: bytes) -> list[dict[str, Any]]:
+        """Take *data* and answer the messages it completes, in order."""
         self._buffer += data
         messages = []
         while True:

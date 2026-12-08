@@ -64,6 +64,7 @@ class HistoryStore:
         HistoryEntry.where(list_id=history_id, text=text).update(pinned=pinned)
 
     def is_pinned(self, history_id: str, text: str) -> bool:
+        """Whether *text* is pinned in *history_id*'s list."""
         return HistoryEntry.where(
             list_id=history_id, text=text, pinned=True
         ).exists()

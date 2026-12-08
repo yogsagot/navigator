@@ -54,6 +54,7 @@ def register_viewer(masks: str, open: Callable[[Any, Any], Awaitable[bool]], *, 
 
 
 def unregister_viewer(kind: ViewerKind) -> None:
+    """Take back *kind*, given by :func:`register_viewer`."""
     if kind in VIEWERS:
         VIEWERS.remove(kind)
 
@@ -99,6 +100,7 @@ def register_markup_format(name: str, masks: str, render: Callable[..., Any], *,
 
 
 def unregister_markup_format(name: str) -> None:
+    """Take back the markup format *name*, given by :func:`register_markup_format`."""
     MARKUP_FORMATS.pop(name, None)
 
 

@@ -48,6 +48,8 @@ def _environment() -> dict[str, str]:
 
 @dataclass(frozen=True)
 class Commit:
+    """One commit as the log lists it."""
+
     sha: str
     parents: tuple[str, ...]
     author: str
@@ -60,11 +62,14 @@ class Commit:
 
     @property
     def short(self) -> str:
+        """The hash's first eight characters."""
         return self.sha[:8]
 
 
 @dataclass(frozen=True)
 class Branch:
+    """A local or remote branch, or a tag."""
+
     #: ``main``, ``origin/main``, ``v1.0``.
     name: str
     #: ``local``, ``remote`` or ``tag``.
@@ -84,6 +89,8 @@ class Branch:
 
 @dataclass(frozen=True)
 class CommitFile:
+    """One file a commit changed."""
+
     #: ``M``, ``A``, ``D``, ``R``, ``C``, ``T``.
     status: str
     path: str
@@ -105,6 +112,8 @@ class Change:
 
 @dataclass(frozen=True)
 class Status:
+    """The work tree's state: the branch, how far it is from its upstream, and every change."""
+
     branch: str = ""
     detached: bool = False
     upstream: str = ""
@@ -113,6 +122,7 @@ class Status:
     changes: tuple[Change, ...] = ()
 
     def of(self, group: str) -> list[Change]:
+        """The changes in *group*."""
         return [change for change in self.changes if change.group == group]
 
 
@@ -297,6 +307,7 @@ class Repository:
             return ""
 
     def branches(self) -> list[Branch]:
+        """Every local branch, remote branch and tag, the current one marked."""
         output = self.run("for-each-ref", "--format=%(refname)%00%(objectname)%00%(upstream:short)%00%(upstream:track)",
                           "refs/heads", "refs/remotes", "refs/tags")
         return parse_refs(output, self.current_branch())
@@ -340,15 +351,19 @@ class Repository:
             return b""
 
     def status(self) -> Status:
+        """The work tree's :class:`Status`, untracked files listed one by one."""
         return parse_status(self.run("status", "--porcelain=v2", "-z", "--branch", "--untracked-files=all"))
 
     # -- changing -------------------------------------------------------------------------------------
 
     def stage(self, paths: list[str]) -> None:
+        """``git add --all`` *paths*: stage them, deletions included; nothing for none."""
         if paths:
             self.run("add", "--all", "--", *paths)
 
     def unstage(self, paths: list[str]) -> None:
+        """Take *paths* out of the index back to HEAD's version, or out of it altogether before the
+        first commit."""
         if not paths:
             return
         if self.log(limit=1):
@@ -385,12 +400,14 @@ class Repository:
         return name
 
     def create_branch(self, name: str, start: str = "HEAD", *, checkout: bool = True) -> None:
+        """Create branch *name* at *start*, switching to it when *checkout*."""
         if checkout:
             self.run("switch", "--create", name, start, timeout=WRITE_TIMEOUT)
         else:
             self.run("branch", name, start)
 
     def rename_branch(self, old: str, new: str) -> None:
+        """Rename branch *old* to *new*."""
         self.run("branch", "--move", old, new)
 
     def delete_branch(self, name: str, *, force: bool = False) -> None:
@@ -409,6 +426,7 @@ class Repository:
             raise
 
     def check_branch_name(self, name: str) -> bool:
+        """Whether git accepts *name* as a branch name."""
         try:
             self.run("check-ref-format", "--branch", name)
             return True

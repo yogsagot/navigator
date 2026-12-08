@@ -105,6 +105,7 @@ class Game:
 
     @property
     def delay(self) -> int:
+        """The level's delay between one row's fall and the next, in hundredths of a second."""
         return DELAYS[self.level]
 
     def valid(self, dx: int = 0, dy: int = 0, cells: list[tuple[int, int]] | None = None) -> bool:

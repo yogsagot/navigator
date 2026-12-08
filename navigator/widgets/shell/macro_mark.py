@@ -37,6 +37,7 @@ class MacroMark(Widget):
 
     @computed
     def natural_width(self) -> int:
+        """The width ``>MACRO<`` takes."""
         return display_width(caption())
 
     def tooltip_at(self, x: int, y: int) -> str:

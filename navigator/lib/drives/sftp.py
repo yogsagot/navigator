@@ -497,6 +497,8 @@ class SftpDrive(Drive):
 
     @property
     def lost_reason(self) -> str:  # type: ignore[override]
+        """Why the connection went and could not be made again, as the connection keeps it;
+        ``""`` while it is up (``Drive.lost_reason``)."""
         return self.connection.lost_reason
 
     # -- channels ----------------------------------------------------------------------------------

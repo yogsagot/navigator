@@ -119,6 +119,8 @@ class QuickSearching(_Base):
         return min(x, self.width - 2), self.height - 1
 
     async def on_mouse_click(self, event: MouseClickEvent) -> bool:
+        """A click in the panel, which ends a quick search: drags, the footer's parts, tagging by the middle
+        and right buttons, the title's drive and path, Shift/Ctrl+click's range and a heading's sort."""
         if self._drag is not None and event.action in ("move", "release"):
             return self._dragging(event)
         if event.action == "press" and not event.is_wheel and not self.inert:

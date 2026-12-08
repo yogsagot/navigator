@@ -65,10 +65,12 @@ class Memory:
 
     @property
     def used(self) -> int:
+        """The memory in use: all of it but what is available."""
         return max(0, self.total - self.available)
 
     @property
     def swap_used(self) -> int:
+        """The swap in use."""
         return max(0, self.swap_total - self.swap_free)
 
 

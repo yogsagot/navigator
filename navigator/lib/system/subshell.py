@@ -720,6 +720,7 @@ class Subshell:
 
     @property
     def is_running(self) -> bool:
+        """Whether the shell's process is running."""
         return self.process is not None and self.process.is_running
 
     @property
@@ -780,6 +781,7 @@ class Subshell:
         return self._prompt
 
     def stop(self) -> None:
+        """End the shell, and forget everything waiting on it."""
         if self.process is not None:
             self.process.terminate()
             self.process.close()
@@ -798,6 +800,7 @@ class Subshell:
             shutil.rmtree(directory, ignore_errors=True)
 
     def set_size(self, columns: int, lines: int) -> None:
+        """Tell the shell's terminal it is *columns* by *lines*."""
         if self.process is not None:
             self.process.set_size(columns, lines)
 
@@ -1026,6 +1029,7 @@ class Subshell:
 
     @property
     def parked(self) -> bool:
+        """Whether the shell's output is being kept back (:meth:`park`)."""
         return self._parked is not None
 
     @property

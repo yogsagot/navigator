@@ -97,6 +97,7 @@ class ColumnList(ListViewer):
 
     @property
     def ellipsis(self) -> str:
+        """The ellipsis a cut cell ends with, in the glyph tier in use."""
         return glyphs_module.ellipsis(self.glyphs)
 
     @property
@@ -124,6 +125,7 @@ class ColumnList(ListViewer):
         return None
 
     def titles(self) -> tuple[str, ...]:
+        """The columns' titles, one a column; a subclass says them."""
         raise NotImplementedError
 
     def cells(self, row: Any) -> list[tuple[str, bool]]:
@@ -233,6 +235,7 @@ class ProcessList(ColumnList):
     keys = {"ctrl+s": QuickSearch}
 
     def titles(self) -> tuple[str, ...]:
+        """The process list's column titles: PID, user, state, CPU, memory and command."""
         return (tr("PID"), tr("User"), tr("S"), tr("CPU %"), tr("Memory"), tr("Command"))
 
     def cells(self, row: processes.Row) -> list[tuple[str, bool]]:

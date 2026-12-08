@@ -93,6 +93,7 @@ def register_root(prefix: str, base: Traversable | Path, title: str = "") -> Non
 
 
 def unregister_root(prefix: str) -> None:
+    """Take back the pages :func:`register_root` added under *prefix*."""
     ROOTS.pop(prefix, None)
     TITLES.pop(prefix, None)
 

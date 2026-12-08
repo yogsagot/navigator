@@ -84,17 +84,19 @@ class Window(_Component):
 
     #: The smallest a resize may make it.  Turbo Vision's ``minWinSize``.
     min_width: int = _reactive(16)    # window.nml:58
-    min_height: int = _reactive(6)    # window.nml:59
+
+    #: The lowest a resize may make it.
+    min_height: int = _reactive(6)    # window.nml:60
 
     #: What F1 shows while this window is active: a topic the application
     #: understands, as a modal's ``help_topic`` is.  Empty, the application
     #: looks further out.
-    help_topic: str = _reactive('')    # window.nml:64
+    help_topic: str = _reactive('')    # window.nml:65
 
     #: Filling the whole desktop, with the rectangle it came from kept aside.
     #: Declared here so that a derived document can open zoomed with one
     #: literal line; toggled by :meth:`toggle_zoom`, never bound.
-    zoomed: bool = _reactive(False)    # window.nml:69
+    zoomed: bool = _reactive(False)    # window.nml:70
 
     def __init__(self, **kwargs: _Any) -> None:
         super().__init__(**kwargs)

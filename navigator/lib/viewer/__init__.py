@@ -536,6 +536,7 @@ class ViewSource:
 
     @property
     def can_undo(self) -> bool:
+        """Whether there is a byte typed (or reverted) to take back."""
         return bool(self._undo)
 
     def _patched(self, index: int, chunk: bytes) -> bytes:
@@ -1018,10 +1019,12 @@ class SearchJob:
         self._stop = threading.Event()
 
     def stop(self) -> None:
+        """Ask the thread to stop."""
         self._stop.set()
 
     @property
     def stopped(self) -> bool:
+        """Whether :meth:`stop` was asked."""
         return self._stop.is_set()
 
 
@@ -1173,6 +1176,7 @@ HEX_PAIRS_AT = 10
 
 
 def hex_chars_at(per_row: int) -> int:
+    """Where a hex row's characters begin, with *per_row* bytes to a row."""
     return HEX_PAIRS_AT + per_row * 3 + 2
 
 
@@ -1255,6 +1259,7 @@ class ViewSearch:
     data: bytes | None = None
 
     def compile(self, encoding: str = "utf-8") -> tuple[re.Pattern[bytes], int]:
+        """The bytes pattern and longest match :func:`compile_search` makes of this search in *encoding*."""
         return compile_search(self.what, case=self.case, words=self.words, encoding=encoding, data=self.data)
 
 

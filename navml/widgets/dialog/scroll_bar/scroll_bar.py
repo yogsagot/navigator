@@ -71,6 +71,7 @@ class ScrollBar(Widget):
 
     @property
     def vertical(self) -> bool:
+        """Whether the bar runs up and down."""
         return self.orientation != "horizontal"
 
     @property

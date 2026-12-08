@@ -17,7 +17,7 @@ dependency beyond Navigator's own run-time ones (`markdown-it-py`, `pygments`) a
 ./venv/bin/python -m http.server -d build/site                # look at it
 ```
 
-`tests/test_website.py` builds English and Hebrew and runs the same check (about a second).
+`tests/test_website.py` builds English and Hebrew and runs the same check (with `devdocs/`, about 20 seconds).
 
 ## Files
 
@@ -29,6 +29,10 @@ dependency beyond Navigator's own run-time ones (`markdown-it-py`, `pygments`) a
   Their links and pictures are written **from the site's root** (`/en/index.html`, `/docs/screenshot.svg`) and
   made relative at build; `{{languages}}` is replaced by the list of the manual's built languages.
   `install.md` replaced `packaging/linux/repo/index.html`, the repository's old one-page front.
+- `devdocs/` (the programming guides and the generated library reference) is built under `dev/`, English only,
+  with its own tree (`dev_pages`, `dev_out`, `dev_children`, `dev_tree_html`) and *Guides*/*Reference* in every
+  page's menu bar; its links leaving `devdocs/` become GitHub URLs. The ~900 reference pages make the build take
+  about 20 s. The `developer-docs` skill has the rest.
 
 ## Rules
 

@@ -64,6 +64,7 @@ class FileRecordList(ListViewer):
     # -- TTHistList's keys -------------------------------------------------------
 
     def toggle_pin(self) -> None:
+        """Space, ``TTHistList.SelectItem``: the selected file pinned, or unpinned, and the list read again."""
         record = self.selected
         if record is not None:
             self.model.toggle_pin(record.path)

@@ -10,5 +10,6 @@ KeyMacro(Model):
     table: "key_macros"
     #: 1 to 9: the digit of ``Ctrl+J R N`` and ``Ctrl+J N``.
     field slot: int
+    #: The recording as JSON (``macros.encode``).
     field keys: str = "[]"
     unique by_slot: slot

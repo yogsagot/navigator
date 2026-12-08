@@ -155,6 +155,7 @@ class DiffView(Widget):
         self.top = min(max(0, top), self.last_top)
 
     def scroll_rows(self, count: int) -> None:
+        """The view scrolled by *count* rows, down for a positive one."""
         self.scroll_to(self.top + count)
 
     def go_to(self, index: int) -> None:
@@ -189,6 +190,8 @@ class DiffView(Widget):
         return True
 
     def previous_difference(self) -> bool:
+        """To the difference before the current one -- or before the top of the view, when the current one is
+        out of it.  False when there is none."""
         model = self.model
         if model is None:
             return False

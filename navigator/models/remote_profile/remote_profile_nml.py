@@ -31,17 +31,17 @@ class RemoteProfile(Model):    # remote_profile.nml:9
     __fields__ = (
         _Field("name", str, ''),    # remote_profile.nml:12
         _Field("scheme", str, ''),    # remote_profile.nml:14
-        _Field("host", str, ''),    # remote_profile.nml:15
-        _Field("port", int, 0),    # remote_profile.nml:17
-        _Field("user", str, ''),    # remote_profile.nml:19
-        _Field("path", str, ''),    # remote_profile.nml:21
-        _Field("options", str, ''),    # remote_profile.nml:25
-        _Field("forwards", str, ''),    # remote_profile.nml:30
-        _Field("seq", int, 0),    # remote_profile.nml:32
+        _Field("host", str, ''),    # remote_profile.nml:16
+        _Field("port", int, 0),    # remote_profile.nml:18
+        _Field("user", str, ''),    # remote_profile.nml:20
+        _Field("path", str, ''),    # remote_profile.nml:22
+        _Field("options", str, ''),    # remote_profile.nml:26
+        _Field("forwards", str, ''),    # remote_profile.nml:31
+        _Field("seq", int, 0),    # remote_profile.nml:33
     )
     __indexes__ = (
-        _Index("by_name", ('name',), unique=True),    # remote_profile.nml:33
-        _Index("by_seq", ('seq',)),    # remote_profile.nml:34
+        _Index("by_name", ('name',), unique=True),    # remote_profile.nml:34
+        _Index("by_seq", ('seq',)),    # remote_profile.nml:35
     )
 
     #: What the table is made from, and the fingerprint _navml_schema
@@ -60,27 +60,29 @@ class RemoteProfile(Model):    # remote_profile.nml:9
 
     #: The drive: ``sftp``, ``ftp``/``ftps``, ``smb``, ``s3``/``s3+http``.
     scheme: str    # remote_profile.nml:14
-    host: str    # remote_profile.nml:15
+
+    #: The host name or address to connect to; for S3, the endpoint.
+    host: str    # remote_profile.nml:16
 
     #: 0 for the scheme's own (or ``~/.ssh/config``'s).
-    port: int    # remote_profile.nml:17
+    port: int    # remote_profile.nml:18
 
     #: Empty for the system's (or ``~/.ssh/config``'s).
-    user: str    # remote_profile.nml:19
+    user: str    # remote_profile.nml:20
 
     #: Where the panel opens; empty for the home directory there.
-    path: str    # remote_profile.nml:21
+    path: str    # remote_profile.nml:22
 
     #: SSH's alone: words added to Remote shell's ``ssh`` command, after
     #: ``[remote] ssh_options`` -- ``-A -J jump``.  SSH link's panel goes
     #: through paramiko, which reads ``~/.ssh/config`` and no flags.
-    options: str    # remote_profile.nml:25
+    options: str    # remote_profile.nml:26
 
     #: SSH's alone: the port forwards kept with the connection, one a line in
     #: ``ssh``'s own words -- ``L 8080:db:5432``, ``R 9000:localhost:9000``,
     #: ``D 1080`` (``navigator/lib/drives/forwards.py``).  Opened while a
     #: panel's connection is up, and passed to Remote shell's ``ssh``.
-    forwards: str    # remote_profile.nml:30
+    forwards: str    # remote_profile.nml:31
 
     #: Smaller first; a profile added goes after every other.
-    seq: int    # remote_profile.nml:32
+    seq: int    # remote_profile.nml:33

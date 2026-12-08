@@ -253,10 +253,12 @@ class KioVolume:
 
     @property
     def mounted(self) -> bool:
+        """Whether it is mounted: it has a mount point."""
         return bool(self.local)
 
     @property
     def ident(self) -> str:
+        """What it is known by: its UUID, else its device, else its Solid UDI."""
         return self.uuid or self.device or self.udi
 
     @property

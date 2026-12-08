@@ -337,6 +337,7 @@ class ToolArchive:
             raise NeedPassword(str(self.local))
 
     def infolist(self) -> list[ToolInfo]:
+        """Every member, as the tool listed it on opening (a copy of the list)."""
         return list(self._members)
 
     def open(self, info: ToolInfo) -> IO[bytes]:
@@ -392,6 +393,7 @@ class ToolArchive:
         return failures or [("", _reason(text) or f"{Path(self.program).name} exited with {done.returncode}")]
 
     def close(self) -> None:
+        """Nothing to let go of: every read is a process of its own."""
         pass
 
 

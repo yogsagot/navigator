@@ -28,15 +28,15 @@ class PanelState(Model):    # panel_state.nml:8
     __navml_source__ = "panel_state.nml"
     __table__ = "panel_states"
     __fields__ = (
-        _Field("side", str, ''),    # panel_state.nml:10
-        _Field("show_hidden", bool, True),    # panel_state.nml:11
-        _Field("show_info", bool, True),    # panel_state.nml:12
-        _Field("view_mode", str, ''),    # panel_state.nml:14
-        _Field("sort_mode", str, ''),    # panel_state.nml:16
-        _Field("sort_reverse", bool, False),    # panel_state.nml:17
+        _Field("side", str, ''),    # panel_state.nml:11
+        _Field("show_hidden", bool, True),    # panel_state.nml:13
+        _Field("show_info", bool, True),    # panel_state.nml:15
+        _Field("view_mode", str, ''),    # panel_state.nml:17
+        _Field("sort_mode", str, ''),    # panel_state.nml:19
+        _Field("sort_reverse", bool, False),    # panel_state.nml:21
     )
     __indexes__ = (
-        _Index("by_side", ('side',), unique=True),    # panel_state.nml:18
+        _Index("by_side", ('side',), unique=True),    # panel_state.nml:22
     )
 
     #: What the table is made from, and the fingerprint _navml_schema
@@ -48,13 +48,21 @@ class PanelState(Model):    # panel_state.nml:8
     __schema__ = "6280eb079007ff3a"
 
     id: int | None
-    side: str    # panel_state.nml:10
-    show_hidden: bool    # panel_state.nml:11
-    show_info: bool    # panel_state.nml:12
+
+    #: ``left`` or ``right``.
+    side: str    # panel_state.nml:11
+
+    #: Whether hidden files are listed (Ctrl+H).
+    show_hidden: bool    # panel_state.nml:13
+
+    #: Whether the footer is shown (Alt+I).
+    show_info: bool    # panel_state.nml:15
 
     #: ``Panel.VIEW_MODES``' one; empty for *New Manager defaults*'.
-    view_mode: str    # panel_state.nml:14
+    view_mode: str    # panel_state.nml:17
 
     #: ``SORT_MODES``' one; empty for *New Manager defaults*'.
-    sort_mode: str    # panel_state.nml:16
-    sort_reverse: bool    # panel_state.nml:17
+    sort_mode: str    # panel_state.nml:19
+
+    #: Whether the order is reversed.
+    sort_reverse: bool    # panel_state.nml:21

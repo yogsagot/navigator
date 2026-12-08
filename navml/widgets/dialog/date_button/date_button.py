@@ -239,6 +239,7 @@ class CalendarView(Widget):
         return max(LEAST_WEEKS, sum(1 for week in self.weeks() if any(week)))
 
     def move(self, days: int) -> None:
+        """Move the day *days* on (back when negative); nothing past the dates a ``date`` holds."""
         try:
             self.day = self.day + datetime.timedelta(days=days)
         except OverflowError:
@@ -384,30 +385,37 @@ class CalendarView(Widget):
         return True
 
     async def on_previous_month(self, command: PreviousMonth) -> bool:
+        """Show the previous month."""
         self.turn(-1)
         return True
 
     async def on_next_month(self, command: NextMonth) -> bool:
+        """Show the next month."""
         self.turn(1)
         return True
 
     async def on_previous_year(self, command: PreviousYear) -> bool:
+        """Show the previous year."""
         self.turn_years(-1)
         return True
 
     async def on_next_year(self, command: NextYear) -> bool:
+        """Show the next year."""
         self.turn_years(1)
         return True
 
     async def on_choose_month(self, command: ChooseMonth) -> bool:
+        """Drop the list of months."""
         self.drop("month")
         return True
 
     async def on_choose_year(self, command: ChooseYear) -> bool:
+        """Drop the list of years."""
         self.drop("year")
         return True
 
     async def on_go_to_today(self, command: GoToToday) -> bool:
+        """Go to today, on the days."""
         self.day = datetime.date.today()
         self.section = "days"
         return True

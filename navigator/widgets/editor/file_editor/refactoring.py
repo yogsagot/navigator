@@ -141,6 +141,8 @@ class Refactoring(_Base):
     # -- formatting --------------------------------------------------------------------
 
     async def on_format_text(self, event: FormatText) -> bool:
+        """*Format*: the language server's formatting of the block, or of the whole text without one, applied
+        on a task."""
         self.spawn(self._format())
         return True
 
@@ -177,6 +179,8 @@ class Refactoring(_Base):
         return (index - (len(before.group()) if before else 0), index + (len(after.group()) if after else 0))
 
     async def on_rename_symbol(self, event: RenameSymbol) -> bool:
+        """*Rename symbol*: a new name asked for the name at the cursor, and the language server's edits
+        applied in every file they touch."""
         self.spawn(self._rename())
         return True
 
@@ -230,6 +234,8 @@ class Refactoring(_Base):
         return sent
 
     async def on_code_actions(self, event: CodeActions) -> bool:
+        """*Code actions*: what the language server offers for the block or the cursor, in a box, the one
+        chosen run."""
         self.spawn(self._code_actions())
         return True
 

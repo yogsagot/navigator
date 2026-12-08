@@ -122,11 +122,13 @@ class CopyDialog(Dialog):
     # -- the buttons -----------------------------------------------------------
 
     async def on_pick_click(self, event: Event) -> bool:
+        """OK: remember the lines in their histories and close the box with :meth:`accept`'s answer."""
         self.record_history()
         self.close(self.accept())
         return True
 
     async def choose_target(self) -> None:
+        """*Tree* (F10): choose the target directory in *Choose Directory* (:func:`choose_target_line`)."""
         await choose_target_line(self, self._here, self._hidden)
 
 

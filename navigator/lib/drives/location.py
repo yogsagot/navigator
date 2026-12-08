@@ -54,6 +54,7 @@ class Site:
 
     @property
     def is_local(self) -> bool:
+        """Whether the site is the local disk (scheme ``file``)."""
         return self.scheme == "file"
 
     def __str__(self) -> str:
@@ -149,6 +150,7 @@ class Location:
 
     @property
     def is_local(self) -> bool:
+        """Whether the location is a path on the local disk: a local site, not inside an archive."""
         return self.site.is_local and self.outer is None
 
     @property
@@ -160,14 +162,18 @@ class Location:
 
     @property
     def name(self) -> str:
+        """The last part of the path; ``""`` at the root."""
         return self.path.name
 
     @property
     def parent(self) -> Location:
+        """The directory the location is in, on the same site and in the same archive (the root's
+        is itself)."""
         return Location(self.site, self.path.parent, self.outer)
 
     @property
     def is_root(self) -> bool:
+        """Whether the path is its site's (or archive's) root."""
         return self.path == self.path.parent
 
     def __truediv__(self, name: str) -> Location:

@@ -167,6 +167,7 @@ def add_archive_masks(owner: str, mask: str) -> None:
 
 
 def remove_archive_masks(owner: str) -> None:
+    """Take back what :func:`add_archive_masks` added for *owner*, if anything."""
     if _archive_extras.pop(owner, None) is not None:
         _reindex_archives()
 

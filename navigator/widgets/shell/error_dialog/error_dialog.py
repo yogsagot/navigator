@@ -95,6 +95,7 @@ class ErrorDialog(Dialog):
             self.trace.cursor = max(0, len(rows) - 1)
 
     async def on_copy_click(self, event: Event) -> bool:
+        """*Copy*: the traceback put on the clipboard, the button then saying so."""
         app = self.application
         if app is not None:
             app.copy_to_clipboard(self.text)
@@ -102,5 +103,6 @@ class ErrorDialog(Dialog):
         return True
 
     async def on_quit_click(self, event: Event) -> bool:
+        """*Quit*: the box closed with ``"quit"``, for its caller to end Navigator."""
         self.close("quit")
         return True

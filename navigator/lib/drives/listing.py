@@ -570,6 +570,7 @@ class ScanJob:
         self.stopped = False
 
     def stop(self) -> None:
+        """Stop the read: ``stopped`` set, for the counting to see at its next step."""
         self.stopped = True
 
 

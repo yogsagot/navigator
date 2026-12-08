@@ -33,6 +33,8 @@ ASCII = str.maketrans({"●": "*", "│": "|", "─": "-", "┼": "+", "╮": "\
 
 @dataclass(frozen=True)
 class Row:
+    """The graph's cells at one commit's row."""
+
     #: Two cells a lane, as wide as the lanes in use at that row.
     cells: str
     #: The lane each cell is coloured as.
@@ -41,6 +43,7 @@ class Row:
     lane: int
 
     def ascii(self) -> str:
+        """The cells with :data:`ASCII`'s stand-ins for the box-drawing glyphs."""
         return self.cells.translate(ASCII)
 
 

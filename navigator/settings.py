@@ -186,6 +186,7 @@ class Setting(Reactive):
         return str(value)
 
     def comment(self) -> str:
+        """The comment written beside the key in the file: its doc, and its choices when it has any."""
         text = self.doc
         if self.choices is not None:
             text += f" ({' / '.join(self.choices)})"
@@ -212,10 +213,12 @@ class Section:
 
     @classmethod
     def field(cls, key: str) -> Setting | None:
+        """The :class:`Setting` called *key* in this section, or None when there is none."""
         value = getattr(cls, key, None)
         return value if isinstance(value, Setting) else None
 
     def values(self) -> dict[str, Any]:
+        """Every setting of this section by key, with its current value."""
         return {field.name: getattr(self, field.name) for field in self.fields()}
 
     def update(self, values: Mapping[str, Any]) -> None:
@@ -226,6 +229,7 @@ class Section:
             setattr(self, key, value)
 
     def reset(self) -> None:
+        """Every setting of this section back to its default."""
         for field in self.fields():
             setattr(self, field.name, field.default)
 
@@ -1340,9 +1344,11 @@ class Settings:
         self.path: Path | None = None
 
     def sections(self) -> list[Section]:
+        """Every section, in the order of ``SECTIONS``."""
         return [getattr(self, cls.name) for cls in SECTIONS]
 
     def section(self, name: str) -> Section:
+        """The section whose ``[name]`` is *name*; ``KeyError`` when there is none."""
         for section in self.sections():
             if section.name == name:
                 return section

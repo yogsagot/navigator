@@ -86,6 +86,7 @@ class ScreenSaver(Widget):
                 self.parent.remove(self)
 
     def end(self) -> None:
+        """Puts the saver away: :meth:`execute` returns."""
         if self._done is not None and not self._done.done():
             self._done.set_result(None)
 
@@ -98,6 +99,7 @@ class ScreenSaver(Widget):
         return True
 
     async def on_paste(self, event: PasteEvent) -> bool:
+        """A paste ends the saver, as a key does."""
         self.end()
         return True
 

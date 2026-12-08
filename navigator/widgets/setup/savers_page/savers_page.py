@@ -34,12 +34,14 @@ class SaversPage(SettingsPage):
         self.offered.tooltip = tr("Every saver there is; Add puts the one at the cursor among the selected")
 
     async def on_join_click(self, event: Event) -> bool:
+        """*Add*: the offered saver under the cursor among the chosen ones, unless it is there already."""
         picked = self.offered.selected
         if picked is not None and picked not in self.chosen.items:
             self.chosen.items = [*self.chosen.items, picked]
         return True
 
     async def on_drop_click(self, event: Event) -> bool:
+        """*Remove*: the chosen saver under the cursor taken out."""
         items = list(self.chosen.items)
         cursor = self.chosen.cursor
         if 0 <= cursor < len(items):

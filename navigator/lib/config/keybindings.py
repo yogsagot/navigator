@@ -214,6 +214,8 @@ class Section:
 
     @cached_property
     def base(self) -> type:
+        """The class whose keys this table is laid over: the first in the MRO that is neither a half of
+        :attr:`cls` nor one of its mixins."""
         from navkit.widget import Mixin
 
         return next(k for k in self.cls.__mro__[1:]
@@ -221,9 +223,11 @@ class Section:
 
     @cached_property
     def entries(self) -> tuple[Entry, ...]:
+        """Every binding the table's own class makes over :attr:`base`, keyed or keyless."""
         return entries(default_keys(self.cls, self.base), keyless(self.cls, self.base))
 
     def entry(self, name: str) -> Entry | None:
+        """The entry for the command *name*, or None."""
         return next((entry for entry in self.entries if entry.name == name), None)
 
     def defaults(self) -> Assignment:

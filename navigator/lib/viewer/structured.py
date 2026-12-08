@@ -158,6 +158,7 @@ class Node:
 
     @property
     def container(self) -> bool:
+        """Whether the node holds others: an object, an array or an element."""
         return self.kind in ("object", "array", "element")
 
     @property

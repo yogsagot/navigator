@@ -51,6 +51,7 @@ class HelpWindow(Dialog):
         self.viewer.show(topic)
 
     def toggle_zoom(self) -> None:
+        """Zooms the window to the whole desktop, or back."""
         self.zoomed = not self.zoomed
 
     # -- where it is ---------------------------------------------------------------
@@ -88,6 +89,8 @@ class HelpWindow(Dialog):
         self.viewer.key_taker = self._move_key
 
     def end_move(self, keep: bool = True) -> None:
+        """Ends a Ctrl+F5 move: the window stays where it was put, or with *keep* False goes back to where it
+        was."""
         if self._key_move is None:
             return
         (before,), self._key_move = self._key_move, None
@@ -116,18 +119,22 @@ class HelpWindow(Dialog):
         return True
 
     async def on_help_on_help(self, event: HelpOnHelp) -> bool:
+        """*Help on help*: the page about using Help shown."""
         self.viewer.show(pages.HELP_ON_HELP)
         return True
 
     async def on_help_index(self, event: HelpIndex) -> bool:
+        """Shift+F1, *Index*: the contents page shown."""
         self.viewer.show(pages.CONTENTS)
         return True
 
     async def on_bar_scroll(self, event: ScrollEvent) -> bool:
+        """The scroll bar moved: the page to the row it names."""
         self.viewer.scroll_to(event.value)
         return True
 
     async def on_hbar_scroll(self, event: ScrollEvent) -> bool:
+        """The horizontal scroll bar moved: the page to the column it names."""
         self.viewer.scroll_sideways_to(event.value)
         return True
 

@@ -46,6 +46,8 @@ from navigator.widgets.viewer.commands import (
 
 
 async def goto_address(host: Any) -> None:
+    """F5, ``cmGotoCell``: a hex address asked for in a box, and the cursor and the view put there, kept
+    within the file."""
     from navigator.widgets.viewer.goto_dialog import GotoDialog
 
     address = await GotoDialog().execute(host.application)

@@ -46,11 +46,14 @@ class ExtractDialog(Dialog):
         }
 
     async def on_pick_click(self, event: Event) -> bool:
+        """OK: remember the lines in their histories and close the box with :meth:`accept`'s answer."""
         self.record_history()
         self.close(self.accept())
         return True
 
     async def choose_target(self) -> None:
+        """*Tree*: choose the target directory in *Choose Directory*
+        (:func:`~navigator.widgets.file_ops.copy_dialog.copy_dialog.choose_target_line`)."""
         from navigator.widgets.file_ops.copy_dialog.copy_dialog import choose_target_line
 
         await choose_target_line(self, self._here, self._hidden)

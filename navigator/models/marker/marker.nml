@@ -7,5 +7,6 @@ from navkit.database import Model
 #: whenever the user has removed every bookmark.
 Marker(Model):
     table: "markers"
+    #: What was done, in words: ``"bookmarks seeded"``.
     field name: str
     unique by_name: name

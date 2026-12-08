@@ -204,6 +204,7 @@ class GioVolume:
 
     @property
     def mounted(self) -> bool:
+        """Whether it is mounted: it has a URI."""
         return bool(self.uri)
 
     @property

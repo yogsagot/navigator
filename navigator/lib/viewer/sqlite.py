@@ -154,10 +154,12 @@ class SQLiteFile:
         raise SQLiteError(str(last))
 
     def close(self) -> None:
+        """Close the connection, once a read in progress has let go of it."""
         with self.lock:
             self.connection.close()
 
     def execute(self, sql: str, parameters: tuple = ()) -> sqlite3.Cursor:
+        """*sql* run with *parameters* on the one connection, under its lock; the cursor."""
         with self.lock:
             return self.connection.execute(sql, parameters)
 
@@ -308,6 +310,7 @@ class SQLTable:
 
     @property
     def count(self) -> int:
+        """How many rows there are."""
         return len(self._rowids) if self._rowids is not None else len(self._rows or ())
 
     def record(self, index: int) -> tuple | None:
@@ -338,6 +341,7 @@ class SQLTable:
 
     @staticmethod
     def shown(record: tuple, field: SQLField) -> str:
+        """The cell of *field* in *record* as it paints (:func:`shown`)."""
         return shown(record[field.offset])
 
     @staticmethod

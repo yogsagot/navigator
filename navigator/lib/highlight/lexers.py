@@ -153,6 +153,8 @@ class NmlLexer(Lexer):
         self._nss = NssLexer(stripnl=False, ensurenl=False)
 
     def get_tokens_unprocessed(self, text: str) -> Iterator[tuple[int, _TokenType, str]]:
+        """Pygments' token stream for *text*: markup lines, and the Python inside ``style:``/``keys:`` blocks and
+        values, a line at a time."""
         # Nothing is kept on the lexer: one instance serves every thread.
         #: The block whose lines are not markup -- ``("style" | "keys", its
         #: head's indent)`` -- or None.

@@ -89,10 +89,12 @@ class ScreenGrabber(Widget):
         self.area = (left + dx, top + dy, right + dx, bottom + dy)
 
     def move(self, dx: int, dy: int) -> None:
+        """The rectangle moved by *dx*, *dy*, kept on the screen."""
         left, top, right, bottom = self.area
         self._fit(left + dx, top + dy, right + dx, bottom + dy)
 
     def resize(self, dx: int, dy: int) -> None:
+        """The rectangle's right and bottom moved by *dx*, *dy*, a cell at least and kept on the screen."""
         left, top, right, bottom = self.area
         self._fit(left, top, max(left + 1, right + dx), max(top + 1, bottom + dy))
 

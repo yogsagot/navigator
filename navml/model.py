@@ -82,6 +82,7 @@ class ResolvedModel:
 
     @property
     def filename(self) -> str:
+        """The document's file name."""
         return self.document.filename
 
 

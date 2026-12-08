@@ -48,6 +48,7 @@ class FileRecord(Model):
 
     @classmethod
     def find(cls: type[R], path: Path | str) -> R | None:
+        """*path*'s record, or None when it has none."""
         return cls.get(path=key_of(path))
 
     @classmethod

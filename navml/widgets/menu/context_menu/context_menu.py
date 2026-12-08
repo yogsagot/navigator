@@ -176,6 +176,7 @@ def contribute(host: type, add: Callable[[Any, SubMenu], None], *, owner: str = 
 
 
 def withdraw(contribution: Contribution) -> None:
+    """Take back a :func:`contribute`; nothing if it is gone already."""
     if contribution in CONTRIBUTIONS:
         CONTRIBUTIONS.remove(contribution)
 

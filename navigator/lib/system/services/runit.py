@@ -70,6 +70,8 @@ CONF_LINE = 3
 
 
 def valid_service(name: str) -> bool:
+    """Whether *name* may be a service's: letters, digits and ``._@:+-``, not starting with a dot or a dash,
+    at most 255 long."""
     return len(name) <= 255 and SERVICE_NAME.fullmatch(name) is not None
 
 
@@ -158,6 +160,8 @@ def parse_status(text: str) -> tuple[dict[str, tuple[str, str]], bool]:
 
 
 def enabled_names() -> list[str]:
+    """The services enabled: every directory in the supervised directory, by name; none when there is no such
+    directory or it cannot be read."""
     supervised = service_dir()
     if supervised is None:
         return []
@@ -248,6 +252,8 @@ def act(unit: Unit, verb: str) -> None:
 
 
 def details(unit: Unit) -> str:
+    """*unit*'s name and description, its ``sv status`` (when enabled) or state, its start-up, and where it
+    is defined and logs to.  Raises ``OSError`` for a name that is not a service's."""
     from navkit.i18n import tr
 
     if not valid_service(unit.name):
@@ -323,6 +329,8 @@ def conf_text(unit: Unit, run: Path, script: str) -> str:
 
 
 def edit_plan(unit: Unit) -> EditPlan:
+    """What F4 opens for *unit*: its ``conf`` when its ``run`` script reads one (seeded from the script when
+    new), else the ``run`` script itself, with a warning.  Raises ``OSError`` with no service directory."""
     from navkit.i18n import tr
 
     where = _definition(unit.name) if valid_service(unit.name) else None

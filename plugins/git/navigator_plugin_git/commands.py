@@ -58,10 +58,14 @@ class GitStage(Command):
 
 
 class GitStageAll(Command):
+    """The Commit window: every change not staged yet staged."""
+
     title = "Stage all"
 
 
 class GitUnstageAll(Command):
+    """The Commit window: everything staged unstaged."""
+
     title = "Unstage all"
 
 
@@ -72,6 +76,8 @@ class GitRollback(Command):
 
 
 class GitCommitNow(Command):
+    """The Commit window: commit what is staged with the message typed."""
+
     title = "Commit"
 
 

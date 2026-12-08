@@ -22,6 +22,7 @@ SearchProgress(Dialog):
     #: Where the search has got to, and how far it can go.  The position is
     #: the offset being read, backwards or forwards, as ``StrGrd(L, I)`` was.
     property position: 0
+    #: The file's size, the gauge's full width.
     property total: 0
 
     #: ``StrGrd``'s gauge, as wide as the box leaves it: thirty columns at

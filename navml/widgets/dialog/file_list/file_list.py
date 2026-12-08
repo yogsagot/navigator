@@ -207,6 +207,8 @@ class FileInfoPane(Widget):
     stamp: ClassVar[Callable[[float], str]] = dn_stamp
 
     def lines(self) -> tuple[str, str]:
+        """The pane's two lines: the directory, and the focused entry's name, size (or
+        ``Directory``) and date."""
         item = self.item
         if item is None:
             return " " + self.path, ""

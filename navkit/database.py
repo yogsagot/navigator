@@ -115,15 +115,18 @@ class Field:
 
     @property
     def codec(self) -> Codec:
+        """The :class:`Codec` for this field's type."""
         return CODECS[self.type]
 
     def encode(self, value: Any) -> Any:
+        """*value* as the column stores it; None stays None."""
         if value is None:
             return None
         encode = self.codec.encode
         return value if encode is None else encode(value)
 
     def decode(self, value: Any) -> Any:
+        """A stored *value* back as the field's type; None stays None."""
         if value is None:
             return None
         decode = self.codec.decode
@@ -277,6 +280,7 @@ class Database:
         self.path = None if memory else Path(path)
 
     def close(self) -> None:
+        """Close the connection and forget the path and every schema checked through it."""
         if self._connection is not None:
             self._connection.close()
         self._connection = None
@@ -531,6 +535,8 @@ class Query(Generic[M]):
         return Query(self.model, **values)
 
     def where(self, **conditions: Any) -> Query[M]:
+        """A copy narrowed by *conditions*, ANDed with the ones already there (the operators are in
+        the class's description); an empty ``__in`` list matches nothing."""
         clauses = list(self._where)
         parameters = list(self._parameters)
         for key, value in conditions.items():
@@ -566,9 +572,11 @@ class Query(Generic[M]):
         return self._copy(order=self._order + tuple(terms))
 
     def limit(self, count: int) -> Query[M]:
+        """A copy that returns at most *count* rows."""
         return self._copy(limit=int(count))
 
     def offset(self, count: int) -> Query[M]:
+        """A copy that skips the first *count* rows."""
         return self._copy(offset=int(count))
 
     def _sql(self, what: str) -> tuple[str, tuple[Any, ...]]:
@@ -595,17 +603,21 @@ class Query(Generic[M]):
             yield model._from_row(columns, row)
 
     def all(self) -> list[M]:
+        """Every matching row, as a list of models."""
         return list(self)
 
     def first(self) -> M | None:
+        """The first matching row, or None."""
         return next(iter(self.limit(1)), None)
 
     def count(self) -> int:
+        """How many rows match, honouring a limit or offset."""
         if self._limit is None and self._offset is None:
             return self._run("COUNT(*)").fetchone()[0]
         return sum(1 for _ in self._run(_quote(KEY)))
 
     def exists(self) -> bool:
+        """Whether any row matches."""
         return self.first() is not None
 
     def values(self, name: str) -> list[Any]:
@@ -715,14 +727,17 @@ class Model:
 
     @classmethod
     def query(cls: type[M]) -> Query[M]:
+        """A :class:`Query` over every row of this model."""
         return Query(cls)
 
     @classmethod
     def where(cls: type[M], **conditions: Any) -> Query[M]:
+        """A :class:`Query` over the rows matching *conditions* (see :meth:`Query.where`)."""
         return Query(cls).where(**conditions)
 
     @classmethod
     def all(cls: type[M]) -> list[M]:
+        """Every row of this model."""
         return Query(cls).all()
 
     @classmethod
@@ -732,10 +747,12 @@ class Model:
 
     @classmethod
     def count(cls, **conditions: Any) -> int:
+        """How many rows match *conditions*."""
         return Query(cls).where(**conditions).count()
 
     @classmethod
     def delete_where(cls, **conditions: Any) -> int:
+        """Delete the rows matching *conditions*, returning how many went."""
         return Query(cls).where(**conditions).delete()
 
     @classmethod
@@ -806,6 +823,7 @@ class Model:
         )
 
     def delete(self) -> None:
+        """Delete this row, leaving ``id`` None; nothing for one never saved."""
         if self.id is None:
             return
         cls = type(self)

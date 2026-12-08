@@ -55,11 +55,13 @@ class FindDialog(Dialog):
         return "ok"
 
     async def on_pick_click(self, event: Event) -> bool:
+        """OK: the box closed with ``"ok"``, the search stored and its lines kept in their histories."""
         self.record_history()
         self.close(self.accept())
         return True
 
     async def on_all_click(self, event: Event) -> bool:
+        """*Change all*: the box closed with ``"all"``, the search stored and its lines kept in their histories."""
         self.record_history()
         self._store()
         self.close("all")

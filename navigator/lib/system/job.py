@@ -43,13 +43,16 @@ class Job:
         self._asker = asker
 
     def stop(self) -> None:
+        """Ask the worker to stop, letting it go on first if it was paused."""
         self._stop.set()
         self._going.set()
 
     def pause(self) -> None:
+        """Hold the worker at its next check until :meth:`resume`."""
         self._going.clear()
 
     def resume(self) -> None:
+        """Let a paused worker go on."""
         self._going.set()
 
     def wait_while_paused(self) -> None:
@@ -58,6 +61,7 @@ class Job:
 
     @property
     def stopped(self) -> bool:
+        """Whether :meth:`stop` was asked."""
         return self._stop.is_set()
 
     def ask(self, question: Any) -> Any:

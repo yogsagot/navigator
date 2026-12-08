@@ -178,30 +178,38 @@ class QuickViewer(Widget):
     # view at start, and its dialogs (and the editor's commands) wait for a key.
 
     async def on_goto_address(self, event: GotoAddress) -> bool:
+        """F5, ``cmGotoCell``: a hex address asked for and gone to
+        (:func:`~navigator.widgets.viewer.viewer_host.goto_address`)."""
         self.spawn(_host().goto_address(self))
         return True
 
     async def on_save_view_as(self, event: SaveViewAs) -> bool:
+        """Shift+F5: the view saved as another file (:func:`~navigator.widgets.viewer.viewer_host.save_as`)."""
         self.spawn(_host().save_as(self))
         return True
 
     async def on_choose_encoding(self, event: ChooseEncoding) -> bool:
+        """Shift+F6: the code page chosen in a box (:func:`~navigator.widgets.viewer.viewer_host.choose_encoding`)."""
         self.spawn(_host().choose_encoding(self))
         return True
 
     async def on_search_for(self, event: SearchFor) -> bool:
+        """F7: a search asked for and run (:func:`~navigator.widgets.viewer.viewer_host.search_for`)."""
         self.spawn(_host().search_for(self))
         return True
 
     async def on_continue_search(self, event: ContinueSearch) -> bool:
+        """Shift+F7, ``cmContinueSearch``: the last search again, forwards."""
         self.spawn(_host().search_again(self, reverse=False))
         return True
 
     async def on_search_again(self, event: SearchAgain) -> bool:
+        """Ctrl+L and Ctrl+Enter: the last search again, forwards."""
         self.spawn(_host().search_again(self, reverse=False))
         return True
 
     async def on_reverse_search(self, event: ReverseSearch) -> bool:
+        """Ctrl+F7, ``cmReverseSearch``: the last search again, backwards."""
         self.spawn(_host().search_again(self, reverse=True))
         return True
 
@@ -285,6 +293,7 @@ class QuickViewer(Widget):
         self.viewer.open(path, source=source)
 
     async def on_bar_scroll(self, event: ScrollEvent) -> bool:
+        """The scroll bar moved: the view to the offset it names."""
         self.viewer.seek(event.value)
         return True
 
@@ -300,6 +309,7 @@ class QuickViewer(Widget):
         return True
 
     def title_text(self) -> str:
+        """The file's name for the frame, cut with ``...`` to the room the frame leaves; empty with no file."""
         path = self.viewer.path
         if path is None:
             return ""

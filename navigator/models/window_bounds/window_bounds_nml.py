@@ -28,17 +28,17 @@ class WindowBounds(Model):    # window_bounds.nml:8
     __navml_source__ = "window_bounds.nml"
     __table__ = "window_bounds"
     __fields__ = (
-        _Field("kind", str, ''),    # window_bounds.nml:10
-        _Field("zoomed", bool, False),    # window_bounds.nml:11
-        _Field("x", int, 0),    # window_bounds.nml:12
-        _Field("y", int, 0),    # window_bounds.nml:13
-        _Field("width", int, 0),    # window_bounds.nml:14
-        _Field("height", int, 0),    # window_bounds.nml:15
-        _Field("desk_width", int, 0),    # window_bounds.nml:16
-        _Field("desk_height", int, 0),    # window_bounds.nml:17
+        _Field("kind", str, ''),    # window_bounds.nml:11
+        _Field("zoomed", bool, False),    # window_bounds.nml:13
+        _Field("x", int, 0),    # window_bounds.nml:15
+        _Field("y", int, 0),    # window_bounds.nml:17
+        _Field("width", int, 0),    # window_bounds.nml:19
+        _Field("height", int, 0),    # window_bounds.nml:21
+        _Field("desk_width", int, 0),    # window_bounds.nml:23
+        _Field("desk_height", int, 0),    # window_bounds.nml:25
     )
     __indexes__ = (
-        _Index("by_kind", ('kind',), unique=True),    # window_bounds.nml:18
+        _Index("by_kind", ('kind',), unique=True),    # window_bounds.nml:26
     )
 
     #: What the table is made from, and the fingerprint _navml_schema
@@ -50,11 +50,27 @@ class WindowBounds(Model):    # window_bounds.nml:8
     __schema__ = "ae9e9a573d6f5b94"
 
     id: int | None
-    kind: str    # window_bounds.nml:10
-    zoomed: bool    # window_bounds.nml:11
-    x: int# window_bounds.nml:12
-    y: int# window_bounds.nml:13
-    width: int    # window_bounds.nml:14
-    height: int    # window_bounds.nml:15
-    desk_width: int    # window_bounds.nml:16
-    desk_height: int    # window_bounds.nml:17
+
+    #: Which kind of window: ``editor``.
+    kind: str    # window_bounds.nml:11
+
+    #: Whether the window was zoomed.
+    zoomed: bool    # window_bounds.nml:13
+
+    #: The window's left column on that desktop.
+    x: int# window_bounds.nml:15
+
+    #: The window's top row on that desktop.
+    y: int# window_bounds.nml:17
+
+    #: The window's width.
+    width: int    # window_bounds.nml:19
+
+    #: The window's height.
+    height: int    # window_bounds.nml:21
+
+    #: The width of the desktop the rectangle was on.
+    desk_width: int    # window_bounds.nml:23
+
+    #: The height of the desktop the rectangle was on.
+    desk_height: int    # window_bounds.nml:25

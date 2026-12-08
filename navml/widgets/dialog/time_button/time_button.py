@@ -93,6 +93,7 @@ class TimePicker(DropDown):
 
     @property
     def columns(self) -> int:
+        """How many columns there are: the numbers, and ``am``/``pm`` on a 12-hour face."""
         return self.numbers + (1 if self.twelve else 0)
 
     @property
@@ -109,6 +110,7 @@ class TimePicker(DropDown):
 
     @property
     def time(self) -> datetime.time:
+        """The time set."""
         hours, minutes, seconds = self.values
         return datetime.time(hours, minutes, seconds)
 
@@ -124,6 +126,7 @@ class TimePicker(DropDown):
         self._typed = ""
 
     def pick(self, column: int) -> None:
+        """Move to *column*, kept within the columns, dropping a half-typed number."""
         self.column = max(0, min(column, self.columns - 1))
         self._typed = ""
 
@@ -154,6 +157,7 @@ class TimePicker(DropDown):
             self._typed = digit
 
     def choose(self) -> None:
+        """Close, handing the time to the button."""
         self.close()
         if self.button is not None:
             self.button.pick(self.time)
@@ -192,6 +196,7 @@ class TimePicker(DropDown):
         return True
 
     def column_at(self, x: int) -> int | None:
+        """The column whose number is painted at *x*, or None."""
         for column in range(self.columns):
             if 2 + 5 * column <= x <= 3 + 5 * column:
                 return column

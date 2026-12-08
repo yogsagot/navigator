@@ -113,9 +113,11 @@ class Mask:
         return ";".join(found)
 
     def files(self, name: str) -> bool:
+        """Whether the mask lets the file *name* through."""
         return in_filter(name, self._files)
 
     def dirs(self, name: str) -> bool:
+        """Whether the mask lets the directory *name* through."""
         return in_filter(name, self._dirs)
 
 
@@ -153,6 +155,7 @@ class Side:
 
     @classmethod
     def of(cls, info: Any) -> Side:
+        """The side an ``lstat`` result *info* describes; a directory's size counts as 0."""
         mode = info.st_mode
         if stat.S_ISDIR(mode):
             kind = "dir"
@@ -186,10 +189,14 @@ class SyncRow:
 
     @property
     def allowed(self) -> tuple[str, ...]:
+        """The actions the row's status allows."""
         return ALLOWED[self.status]
 
     @property
     def default_action(self) -> str:
+        """What is done with the row unless the user says otherwise: in a mirror the left copied over the right and
+        what is only on the right deleted; else a differing pair's newer side copied over the older (skipped when
+        neither is newer), and any other row the first action :attr:`allowed`."""
         if self.mirror and self.status == RIGHT_ONLY:
             return DELETE
         if self.status == DIFFERS:
@@ -200,6 +207,7 @@ class SyncRow:
 
     @property
     def is_dir(self) -> bool:
+        """Whether the row is a directory, on whichever side has it."""
         side = self.left or self.right
         return side is not None and side.kind == "dir"
 
@@ -457,6 +465,7 @@ class DirNode:
 
     @property
     def name(self) -> str:
+        """The directory's name."""
         return self.path.name
 
 

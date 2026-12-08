@@ -94,6 +94,7 @@ class CopyRequest:
 
     @property
     def move(self) -> bool:
+        """Whether this is a move (F6) rather than a copy."""
         return bool(self.options & MOVE)
 
 
@@ -117,6 +118,8 @@ class Overwrite:
 
 @dataclass
 class OverwriteAnswer:
+    """What the user answered the overwrite query (:class:`OverwriteQuery`)."""
+
     #: ``"overwrite"``, ``"append"``, ``"rename"`` or ``"skip"``.
     action: str
     #: *Accept choice for all files*; ignored for a rename, as DN ignored it.
@@ -161,6 +164,7 @@ class Failure:
 
     @property
     def message(self) -> str:
+        """:attr:`reason` in words, its values filled in: read on the loop, where the language is."""
         if callable(self.reason):
             text = self.reason()
             return text.format(**self.values) if self.values else text
@@ -313,6 +317,8 @@ class Destination:
     create: bool = False
 
     def name_for(self, source: Path | Location) -> str:
+        """The name *source* gets at the destination: the single new name, else the rename mask applied,
+        else its own."""
         if self.name:
             return self.name
         if self.mask:
@@ -320,6 +326,7 @@ class Destination:
         return source.name
 
     def path_for(self, source: Path | Location) -> Path | Location:
+        """Where *source* goes: :attr:`directory` and :meth:`name_for`."""
         return self.directory / self.name_for(source)
 
 

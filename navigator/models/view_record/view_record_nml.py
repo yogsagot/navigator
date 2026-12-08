@@ -30,28 +30,28 @@ class ViewRecord(FileRecord):    # view_record.nml:9
     __fields__ = (
         _Field("path", str, ''),    # view_record.nml:12
         _Field("pinned", bool, False),    # view_record.nml:14
-        _Field("seq", int, 0),    # view_record.nml:15
-        _Field("used", float, 0.0),    # view_record.nml:18
-        _Field("zoomed", bool, True),    # view_record.nml:20
-        _Field("x", int, 0),    # view_record.nml:21
-        _Field("y", int, 0),    # view_record.nml:22
-        _Field("width", int, 0),    # view_record.nml:23
-        _Field("height", int, 0),    # view_record.nml:24
-        _Field("desk_width", int, 0),    # view_record.nml:25
-        _Field("desk_height", int, 0),    # view_record.nml:26
-        _Field("mode", str, 'text'),    # view_record.nml:28
-        _Field("wrap", bool, False),    # view_record.nml:29
-        _Field("filter", int, 0),    # view_record.nml:30
-        _Field("highlight", bool, True),    # view_record.nml:32
-        _Field("file_type", str, ''),    # view_record.nml:35
-        _Field("rendered", str, ''),    # view_record.nml:38
-        _Field("top", int, 0),    # view_record.nml:40
-        _Field("x_delta", int, 0),    # view_record.nml:41
-        _Field("cursor", int, 0),    # view_record.nml:42
+        _Field("seq", int, 0),    # view_record.nml:16
+        _Field("used", float, 0.0),    # view_record.nml:19
+        _Field("zoomed", bool, True),    # view_record.nml:21
+        _Field("x", int, 0),    # view_record.nml:23
+        _Field("y", int, 0),    # view_record.nml:25
+        _Field("width", int, 0),    # view_record.nml:27
+        _Field("height", int, 0),    # view_record.nml:29
+        _Field("desk_width", int, 0),    # view_record.nml:31
+        _Field("desk_height", int, 0),    # view_record.nml:33
+        _Field("mode", str, 'text'),    # view_record.nml:35
+        _Field("wrap", bool, False),    # view_record.nml:37
+        _Field("filter", int, 0),    # view_record.nml:39
+        _Field("highlight", bool, True),    # view_record.nml:41
+        _Field("file_type", str, ''),    # view_record.nml:44
+        _Field("rendered", str, ''),    # view_record.nml:47
+        _Field("top", int, 0),    # view_record.nml:49
+        _Field("x_delta", int, 0),    # view_record.nml:51
+        _Field("cursor", int, 0),    # view_record.nml:53
     )
     __indexes__ = (
-        _Index("by_path", ('path',), unique=True),    # view_record.nml:43
-        _Index("by_seq", ('seq',)),    # view_record.nml:44
+        _Index("by_path", ('path',), unique=True),    # view_record.nml:54
+        _Index("by_seq", ('seq',)),    # view_record.nml:55
     )
 
     #: What the table is made from, and the fingerprint _navml_schema
@@ -70,38 +70,60 @@ class ViewRecord(FileRecord):    # view_record.nml:9
 
     #: The flag: a pinned record is never evicted or deleted.
     pinned: bool    # view_record.nml:14
-    seq: int    # view_record.nml:15
+
+    #: The order: larger is newer, and the list comes newest first.
+    seq: int    # view_record.nml:16
 
     #: When the file was last viewed or edited, by ``time.time()``; 0 for a
     #: record from before this was kept.  A departure: DN's record kept no time.
-    used: float    # view_record.nml:18
+    used: float    # view_record.nml:19
 
     #: The window, ``fOrigin``/``fSize``, on a desktop ``fDeskSize`` big.
-    zoomed: bool    # view_record.nml:20
-    x: int# view_record.nml:21
-    y: int# view_record.nml:22
-    width: int    # view_record.nml:23
-    height: int    # view_record.nml:24
-    desk_width: int    # view_record.nml:25
-    desk_height: int    # view_record.nml:26
+    zoomed: bool    # view_record.nml:21
+
+    #: The window's left column on that desktop.
+    x: int# view_record.nml:23
+
+    #: The window's top row on that desktop.
+    y: int# view_record.nml:25
+
+    #: The window's width.
+    width: int    # view_record.nml:27
+
+    #: The window's height.
+    height: int    # view_record.nml:29
+
+    #: ``fDeskSize``: the width of the desktop the rectangle was on.
+    desk_width: int    # view_record.nml:31
+
+    #: ``fDeskSize``: the height of the desktop the rectangle was on.
+    desk_height: int    # view_record.nml:33
 
     #: ``fViewMode``: text, hex or dump.
-    mode: str    # view_record.nml:28
-    wrap: bool    # view_record.nml:29
-    filter: int    # view_record.nml:30
+    mode: str    # view_record.nml:35
+
+    #: Whether long lines were wrapped.
+    wrap: bool    # view_record.nml:37
+
+    #: F6's filter, an index into ``viewer.FILTER_TAGS``.
+    filter: int    # view_record.nml:39
 
     #: View > *Syntax highlight*, which DN's viewer had not.
-    highlight: bool    # view_record.nml:32
+    highlight: bool    # view_record.nml:41
 
     #: View > *File type*: the lexer chosen, ``none``, or empty for
     #: ``highlight.ini``'s choice.
-    file_type: str    # view_record.nml:35
+    file_type: str    # view_record.nml:44
 
     #: View > *Markup view*, which DN's viewer had not: ``on``, ``off``, or
     #: empty for the ``[viewer]`` masks' choice.
-    rendered: str    # view_record.nml:38
+    rendered: str    # view_record.nml:47
 
     #: The byte offset on top.
-    top: int    # view_record.nml:40
-    x_delta: int    # view_record.nml:41
-    cursor: int    # view_record.nml:42
+    top: int    # view_record.nml:49
+
+    #: ``XDelta``: the columns the text was scrolled to the left.
+    x_delta: int    # view_record.nml:51
+
+    #: ``HexPos``/``Cur``: the byte the hex cursor was on.
+    cursor: int    # view_record.nml:53

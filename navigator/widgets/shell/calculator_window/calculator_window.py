@@ -412,14 +412,18 @@ class CalculatorWindow(Window):
     # -- events ----------------------------------------------------------------------------
 
     async def on_pad_pressed(self, event: PadPressed) -> bool:
+        """A pad's key pressed: what it does done to the line (:meth:`press_key`)."""
         self.press_key(event.key)
         return True
 
     async def on_bit_flipped(self, event: BitFlipped) -> bool:
+        """A bit flipped on the grid: the line becomes the new value (:meth:`flip_bit`)."""
         self.flip_bit(event.bit)
         return True
 
     async def on_toggle_bit_keypad(self, event: ToggleBitKeypad) -> bool:
+        """The bit grid shown instead of the keypad, or back; kept in ``[calculator]``, and the keyboard on
+        whichever now takes it."""
         self.bit_keypad = not self.bit_keypad
         self._keep(bit_keypad=self.bit_keypad)
         if self.bit_keypad:

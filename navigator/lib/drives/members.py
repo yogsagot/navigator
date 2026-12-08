@@ -31,9 +31,11 @@ class ListedArchive:
         self._members = members
 
     def infolist(self) -> list[ToolInfo]:
+        """Every member, as listed on opening (a copy of the list)."""
         return list(self._members)
 
     def open(self, info: ToolInfo) -> IO[bytes]:  # pragma: no cover - every back-end has its own
+        """*info*'s bytes, to read from the start."""
         raise NotImplementedError
 
     def read_link(self, info: ToolInfo) -> str:
@@ -48,6 +50,7 @@ class ListedArchive:
         return []
 
     def close(self) -> None:
+        """Let go of what the archive holds open: nothing here; a back-end that made a temporary file removes it."""
         pass
 
 

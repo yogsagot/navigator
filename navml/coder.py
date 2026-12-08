@@ -1,3 +1,5 @@
+"""Coder: lines of code with their indent levels, built up and rendered as a source file."""
+
 import inspect
 import os
 from typing import Optional
@@ -7,6 +9,9 @@ from typing import Optional
 # Class to help simplify writing code
 #
 class Coder:
+    """A buffer of code lines, each with an indent level, for writing a source file: comments,
+    templates with ``{{ tag }}`` placeholders, and rendering it all as text."""
+
     code: list = []
     lines: int = 0
     last_indent: int = 0
@@ -70,6 +75,8 @@ class Coder:
     # comment
     #
     def comment(self, indent, comment, same_line=False):
+        """Add *comment* in the language's comment syntax at *indent* (-1: the last one), or onto
+        the end of the last line when *same_line*."""
         if indent == -1:
             indent = self.last_indent
 
@@ -105,6 +112,7 @@ class Coder:
     # comment_begin
     #
     def comment_begin(self, indent, comment):
+        """Open a block comment with *comment* as its first line."""
         if indent == -1:
             indent = self.last_indent
 
@@ -124,6 +132,7 @@ class Coder:
     # comment_end
     #
     def comment_end(self, indent, comment):
+        """Close a block comment, *comment* its last line."""
         if indent == -1:
             indent = self.last_indent
 
@@ -143,6 +152,7 @@ class Coder:
     # add
     #
     def add(self, indent, code):
+        """Add one line of *code* at *indent* (-1: the last one used)."""
         if indent == -1:
             indent = self.last_indent
         line = {"indent": indent, "code": code}
@@ -154,6 +164,7 @@ class Coder:
     # add_formatted
     #
     def add_formatted(self, indent, code):
+        """Add each line of *code* at *indent* (-1: the last one used)."""
         if indent == -1:
             indent = self.last_indent
 
@@ -167,6 +178,7 @@ class Coder:
     # new_line
     #
     def new_line(self):
+        """Add an empty line."""
         line = {"indent": 0, "code": ""}
         self.code.append(line)
         self.lines += 1
@@ -175,6 +187,7 @@ class Coder:
     # block
     #
     def block(self, block_indent, block):
+        """Add every line of the Coder *block*, indented *block_indent* further."""
         indent = 0
 
         if block:
@@ -190,6 +203,8 @@ class Coder:
     # replace_block
     #
     def replace_block(self, tag, block):
+        """Put the Coder *block*'s lines in place of the first line holding *tag*'s placeholder, at
+        that line's indent."""
         found = None
         i = 0
 
@@ -219,6 +234,8 @@ class Coder:
     # render
     #
     def render(self, context=None):
+        """The lines as text, indented, after filling in *context*'s placeholders when given; JSON
+        also has commas dropped before a closing line."""
         if context is not None:
             self.context_replace(context)
 
@@ -283,6 +300,7 @@ class Coder:
     # search
     #
     def search(self, search):
+        """The lines whose code contains *search*."""
         result = []
 
         for line in self.code:
@@ -295,6 +313,7 @@ class Coder:
     # delete
     #
     def delete(self, search):
+        """Remove the lines whose code contains *search*, returning how many."""
         count_val = 0
 
         for line in self.code:
@@ -310,6 +329,7 @@ class Coder:
     # delete_block
     #
     def delete_block(self, tag):
+        """Remove the lines from one *tag* placeholder through the next, both included."""
         end_block = False
         delete = False
         new_code = []
@@ -341,6 +361,9 @@ class Coder:
     def import_template(
         self, file_path, file_name, context=None, eol="\n", auto_indent=False, indent=0
     ):
+        """Add the lines of the template file *file_name* in *file_path*, their indent from the
+        file's (or stepped by one per change when *auto_indent*), then fill in *context*'s
+        placeholders."""
         _file = os.path.join(file_path, file_name)
         file = open(_file, "r", encoding="utf8")
         data = file.read()
@@ -393,6 +416,8 @@ class Coder:
         auto_indent=False,
         indent=0,
     ):
+        """A new Coder holding the template file *file_name*, put in place of *tag*'s placeholder
+        when given."""
         c = Coder()
         c.import_template(file_path, file_name, eol, context, auto_indent, indent)
 
@@ -405,6 +430,7 @@ class Coder:
     # replace_all
     #
     def replace_all(self, tag, replace_with):
+        """Put *replace_with* for every *tag* placeholder."""
         for index, line in enumerate(self.code):
             self.code[index]["code"] = line["code"].replace(
                 self.start_tag + tag + self.end_tag, replace_with
@@ -494,6 +520,8 @@ class Coder:
     # context_replace
     #
     def context_replace(self, context):
+        """Fill in the placeholders named by *context*'s keys (a nested dict or object's as
+        ``tag.key``), with each value spelt for the language."""
         if context:
             for k in context.keys():
                 self._replace(k, context[k])
@@ -502,12 +530,15 @@ class Coder:
     # strip_last
     #
     def strip_last(self, characters: int):
+        """Cut *characters* off the end of the last line."""
         if self.lines > 0:
             self.code[self.lines - 1]["code"] = self.code[self.lines - 1]["code"][
                 0:-characters
             ]
 
     def remove_last_comma_before_comment(self, line_no: Optional[int] = None):
+        """Drop the trailing comma of line *line_no* (default the last) -- its last character, or
+        with a comment after it, the comma before the comment."""
         if self.lines == 0:
             return
         if line_no is None:
@@ -536,6 +567,7 @@ class Coder:
     # Append last line
     #
     def append(self, line: str):
+        """Add *line* onto the end of the last line, or as a new first line."""
         if self.lines > 0:
             self.code[self.lines - 1]["code"] = self.code[self.lines - 1]["code"] + line
         else:
@@ -545,6 +577,7 @@ class Coder:
     # clear_all
     #
     def clear_all(self):
+        """Forget every line."""
         self.code = []
         self.lines = 0
         self.last_indent = 0
@@ -554,6 +587,7 @@ class Coder:
     # render_to_file
     #
     def render_to_file(self, file_path: str, file_name: str, context=None):
+        """Render with *context* and write it to *file_name* in *file_path* as UTF-8."""
         s = self.render(context=context)
         s = s.encode("utf-8")
         _file = os.path.join(file_path, file_name)
@@ -565,6 +599,7 @@ class Coder:
     # print
     #
     def print(self):
+        """Print what :meth:`render` returns."""
         s = self.render()
         print(s)
 
@@ -573,6 +608,7 @@ class Coder:
     #
     @staticmethod
     def help():
+        """Print a summary of the methods."""
         print("Help for coder")
         print("==============")
         print("")
@@ -624,86 +660,106 @@ class Coder:
 
     # Shorthand for comment
     def c(self, indent, comment, same_line=False):
+        """Short for :meth:`comment`."""
         self.comment(indent, comment, same_line)
 
     # Shorthand for comment_begin
     def cs(self, indent, comment):
+        """Short for :meth:`comment_begin`."""
         self.comment_begin(indent, comment)
 
     # Shorthand for comment_end
     def ce(self, indent, comment):
+        """Short for :meth:`comment_end`."""
         self.comment_end(indent, comment)
 
     # Shorthand for add
     def a(self, indent, code):
+        """Short for :meth:`add`."""
         self.add(indent, code)
 
     # Shorthand for add_formatted
     def af(self, indent, code):
+        """Short for :meth:`add_formatted`."""
         self.add_formatted(indent, code)
 
     # Shorthand for new_line
     def nl(self):
+        """Short for :meth:`new_line`."""
         self.new_line()
 
     # Shorthand for block
     def b(self, block_indent, block):
+        """Short for :meth:`block`."""
         self.block(block_indent, block)
 
     # Shorthand for replace_block
     def rb(self, tag, block):
+        """Short for :meth:`replace_block`."""
         self.replace_block(tag, block)
 
     # Shorthand for render
     def r(self, context=None):
+        """Short for :meth:`render`."""
         return self.render(context=context)
 
     # Shorthand for search
     def s(self, search):
+        """Short for :meth:`search`."""
         return self.search(search)
 
     # Shorthand for delete
     def d(self, search):
+        """Short for :meth:`delete`."""
         return self.delete(search)
 
     # Shorthand for delete_block
     def db(self, tag):
+        """Short for :meth:`delete_block`."""
         self.delete_block(tag)
 
     # Shorthand for import_template
     def it(self, file_path, file_name, eol="\n", auto_indent=False, indent=0):
+        """Short for :meth:`import_template`."""
         self.import_template(
             file_path, file_name, eol, auto_indent=auto_indent, indent=indent
         )
 
     # Shorthand for import_template_block
     def itb(self, file_path, file_name, eol="\n", auto_indent=False, indent=0):
+        """Short for :meth:`import_template_block`."""
         return self.import_template_block(
             file_path, file_name, eol, auto_indent=auto_indent, indent=indent
         )
 
     # Shorthand for replace_all
     def ra(self, tag, replace_with):
+        """Short for :meth:`replace_all`."""
         self.replace_all(tag, replace_with)
 
     # Shorthand for context_replace
     def cr(self, context):
+        """Short for :meth:`context_replace`."""
         self.context_replace(context)
 
     # Shorthand for clear_all
     def ca(self):
+        """Short for :meth:`clear_all`."""
         self.clear_all()
 
     # Shorthand for render_to_file
     def rtf(self, file_path, file_name, context=None):
+        """Short for :meth:`render_to_file`."""
         self.render_to_file(file_path, file_name, context=context)
 
     # Shorthand for print
     def p(self):
+        """Short for :meth:`print`."""
         self.print()
 
     # Shorthand for help
     def h(self):
+        """Short for :meth:`help`."""
         self.help()
 
 
@@ -711,6 +767,8 @@ class Coder:
 # CoderUtilities
 #
 class CoderUtilities:
+    """Turns a source file into the :class:`Coder` calls that would write it."""
+
     #
     # Imports a python file into coder, that can be inserted into main code
     #
@@ -727,6 +785,8 @@ class CoderUtilities:
 
     @staticmethod
     def python_to_coder(file_path, file_name, eol="\n", auto_indent=False, i=0):
+        """A Coder whose lines are the ``c.add``/``c.comment`` calls that write the Python file
+        *file_name* in *file_path*, each at *i*."""
         c = Coder()
         _file = os.path.join(file_path, file_name)
         file = open(_file, "r", encoding="utf8")
@@ -787,6 +847,8 @@ class CoderUtilities:
 
     @staticmethod
     def html_to_coder(file_path, file_name, eol="\n", auto_indent=False, i=0):
+        """A Coder whose lines are the ``c.add``/``c.comment`` calls that write the HTML file
+        *file_name* in *file_path*, each at *i*."""
         c = Coder(code_type="html")
         _file = os.path.join(file_path, file_name)
         file = open(_file, "r", encoding="utf8")
@@ -849,6 +911,8 @@ class CoderUtilities:
 
     @staticmethod
     def java_to_coder(file_path, file_name, eol="\n", auto_indent=False, i=0):
+        """A Coder whose lines are the ``c.add``/``c.comment`` calls that write the Java file
+        *file_name* in *file_path*, each at *i*."""
         c = Coder(code_type="java")
         _file = os.path.join(file_path, file_name)
         file = open(_file, "r", encoding="utf8")
@@ -909,6 +973,8 @@ class CoderUtilities:
 
     @staticmethod
     def dart_to_coder(file_path, file_name, eol="\n", auto_indent=False, i=0):
+        """A Coder whose lines are the ``c.add``/``c.comment`` calls that write the Dart file
+        *file_name* in *file_path*, each at *i*."""
         c = Coder(code_type="dart")
         _file = os.path.join(file_path, file_name)
         file = open(_file, "r", encoding="utf8")
@@ -955,6 +1021,8 @@ class CoderUtilities:
 
     @staticmethod
     def sql_to_coder(file_path, file_name, eol="\n", auto_indent=False, i=0):
+        """A Coder whose lines are the ``c.add``/``c.comment`` calls that write the SQL file
+        *file_name* in *file_path*, each at *i*."""
         c = Coder(code_type="sql")
         _file = os.path.join(file_path, file_name)
         file = open(_file, "r", encoding="utf8")
@@ -1001,16 +1069,20 @@ class CoderUtilities:
 
     # Shorthand for python_to_coder
     def ptc(self, file_path, file_name, eol="\n", auto_indent=False, i=0):
+        """Short for :meth:`python_to_coder`."""
         self.python_to_coder(file_path, file_name, eol, auto_indent, i)
 
     # Shorthand for html_to_coder
     def htc(self, file_path, file_name, eol="\n", auto_indent=False, i=0):
+        """Short for :meth:`html_to_coder`."""
         self.html_to_coder(file_path, file_name, eol, auto_indent, i)
 
     # Shorthand for java_to_coder
     def jtc(self, file_path, file_name, eol="\n", auto_indent=False, i=0):
+        """Short for :meth:`java_to_coder`."""
         self.java_to_coder(file_path, file_name, eol, auto_indent, i)
 
     # Shorthand for dart_to_coder
     def dtc(self, file_path, file_name, eol="\n", auto_indent=False, i=0):
+        """Short for :meth:`dart_to_coder`."""
         self.dart_to_coder(file_path, file_name, eol, auto_indent, i)

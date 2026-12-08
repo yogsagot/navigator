@@ -46,6 +46,7 @@ class State:
 
     @classmethod
     def of(cls, document: Document) -> State:
+        """*document*'s text as it is now, copied."""
         return cls(list(document.lines), list(document.endings), document.newline, document.encoding)
 
 
@@ -137,6 +138,7 @@ class EditBuffer:
     # -- the two edits -----------------------------------------------------------
 
     def insert(self, at: Pos, text: str) -> Pos:
+        """Insert *text* at *at*, recorded for undo and told to the listeners; where it ends."""
         if not text:
             return at
         end = self.document.insert(at, text)
@@ -145,6 +147,8 @@ class EditBuffer:
         return end
 
     def delete(self, start: Pos, end: Pos) -> str:
+        """Delete the text between *start* and *end* (either order), recorded for undo and told to the listeners;
+        the text deleted."""
         if start == end:
             return ""
         if end < start:
@@ -190,6 +194,7 @@ class EditBuffer:
 
     @property
     def can_undo(self) -> bool:
+        """Whether there is a change to undo."""
         return any(group.changes for group in self.undo_stack)
 
     def undo(self) -> tuple[int, int] | None:
@@ -216,6 +221,7 @@ class EditBuffer:
 
     @property
     def can_redo(self) -> bool:
+        """Whether there is an undone change to redo."""
         return bool(self.redo_stack)
 
     def redo(self) -> Pos | None:
@@ -245,6 +251,7 @@ class EditBuffer:
 
     @property
     def modified(self) -> bool:
+        """Whether the text differs from what :meth:`mark_saved` last recorded."""
         top = self.undo_stack[-1] if self.undo_stack else None
         return top is not self._saved
 

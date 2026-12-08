@@ -14,7 +14,9 @@ CompareProgress(Dialog):
     buttons: "ok"
     closable: False
 
+    #: The directory being compared.
     property directory: ""
+    #: How many differences have been found so far.
     property count: 0
 
     StaticText:

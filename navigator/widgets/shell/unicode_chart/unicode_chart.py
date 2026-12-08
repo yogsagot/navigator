@@ -89,6 +89,8 @@ class UnicodeChart(Dialog):
 
     @property
     def index(self) -> Index | None:
+        """The character index for the glyph tier in use (with the Nerd Font's names on a ``nerd`` one), None
+        until it is read."""
         return _indexes.get(self.nerd)
 
     def mounted(self) -> None:
@@ -240,6 +242,7 @@ class UnicodeChart(Dialog):
         return None if code is None else chr(code)
 
     def take(self) -> None:
+        """The character under the cursor chosen: kept in *Recent* and the box closed with it."""
         code = self.grid.code
         if code is None:
             return
@@ -248,6 +251,8 @@ class UnicodeChart(Dialog):
         self.close(chr(code))
 
     def copy_out(self) -> None:
+        """The character under the cursor put on the clipboard and kept in *Recent*, the box closed with
+        nothing."""
         code = self.grid.code
         app = self.application
         if code is None or app is None:
@@ -258,6 +263,7 @@ class UnicodeChart(Dialog):
         self.close(None)
 
     def clear_filter_line(self) -> None:
+        """The filter line emptied and the keyboard on it."""
         self.filter.value = ""
         self.filter.cursor = 0
         self.filter.focus()

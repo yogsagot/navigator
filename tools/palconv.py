@@ -180,6 +180,8 @@ class Slot:
 
     @property
     def comment(self) -> str:
+        """The slot's comment line in a generated sheet: ``>`` for a live one, its index, item and
+        chain."""
         mark = ">" if self.live else " "
         tail = f" -- {self.chain}" if self.chain else ""
         return f"{mark} [{self.index:>3}] {self.item}{tail}"
@@ -590,6 +592,7 @@ class Palette:
 
     @property
     def blinking(self) -> bool:
+        """Whether bit 7 means blink, ``False`` where the palette did not say."""
         return bool(self.blink)
 
     @property
@@ -938,6 +941,8 @@ def _dump(path: Path) -> None:
 
 
 def main(argv: list[str] | None = None) -> int:
+    """Convert every ``.PAL`` in a DN ``COLORS`` directory to a sheet in ``--out``, or with
+    ``--dump`` or ``--names`` print instead."""
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument(
         "source", type=Path, nargs="?",

@@ -476,6 +476,7 @@ def check_xattr_name(name: str) -> str:
 
 
 def date_text(mtime: float | None, format: str = DATE_FORMAT) -> str:
+    """*mtime* as *format* puts it in local time, or ``""`` for None."""
     return "" if mtime is None else time.strftime(format, time.localtime(mtime))
 
 
@@ -654,14 +655,17 @@ class AttrRequest:
 
     @property
     def changes_acl(self) -> bool:
+        """Whether the request changes an access or default ACL."""
         return bool(self.acl_set or self.acl_remove or self.default_set or self.default_remove)
 
     @property
     def changes_flags(self) -> bool:
+        """Whether the request sets or clears a file system flag."""
         return bool(self.flags_set or self.flags_clear)
 
     @property
     def changes_nothing(self) -> bool:
+        """Whether the request changes nothing at all."""
         return not (
             self.set_bits or self.clear_bits or self.uid is not None
             or self.gid is not None or self.mtime is not None or self.when is not None

@@ -47,5 +47,6 @@ class RenamePreview(ListViewer):
         return f"{mark}{pad_cells(old, half)} {arrow if item.changed else ' '} {new}"
 
     def footer_text(self) -> str:
+        """The line under the list: why the cursor's file cannot be renamed, if it cannot."""
         row = self.selected
         return problem_text(row.problem) if row is not None else ""

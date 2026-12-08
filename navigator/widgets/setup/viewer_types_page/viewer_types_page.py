@@ -17,6 +17,7 @@ MASKS = {"images": "image_masks", "tables": "table_masks"}
 
 
 def masks_of(name: str) -> str:
+    """The setting that holds format *name*'s masks: ``<name>_masks``, or :data:`MASKS`' name for it."""
     return MASKS.get(name, f"{name}_masks")
 
 

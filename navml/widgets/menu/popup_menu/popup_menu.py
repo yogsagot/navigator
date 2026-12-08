@@ -99,6 +99,7 @@ class PopupBox(MenuBox):
 
     @property
     def filterable(self) -> bool:
+        """Whether the menu can be narrowed by typing."""
         return bool(getattr(self.menu, "filterable", False))
 
     def enabled(self, entry: MenuNode) -> bool:

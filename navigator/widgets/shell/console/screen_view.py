@@ -181,12 +181,14 @@ class ScreenView(ContextMenuHost, Widget):
 
     @property
     def selected_text(self) -> str:
+        """The text the selection covers, empty with none."""
         if self.selection is None:
             return ""
         start, end = self.selection
         return self.screen.text(start, end)
 
     def clear_selection(self) -> None:
+        """Drops the selection, if there is one."""
         if self.selection is not None:
             self.selection = None
 
@@ -217,6 +219,7 @@ class ScreenView(ContextMenuHost, Widget):
         return super().refusal(command)
 
     async def on_clipboard_copy(self, command: ClipboardCopy) -> bool:
+        """``cmCopy``: the selected text put on the clipboard."""
         self._copy_selection()
         return True
 
@@ -229,6 +232,7 @@ class ScreenView(ContextMenuHost, Widget):
         return True
 
     async def on_clear(self, command: Clear) -> bool:
+        """``cmClear``: the selection dropped."""
         self.clear_selection()
         return True
 

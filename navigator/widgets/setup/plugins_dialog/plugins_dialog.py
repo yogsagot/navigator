@@ -67,6 +67,7 @@ class PluginsDialog(Dialog):
 
     @staticmethod
     def row_text(row: Row) -> str:
+        """*row*'s line: its name, its version and its state."""
         name = row.name if len(row.name) <= NAME_WIDTH else row.name[:NAME_WIDTH - 1] + "…"
         version = row.version[:VERSION_WIDTH]
         return escape_caption(f"{name:<{NAME_WIDTH}} {version:<{VERSION_WIDTH}} {state_text(row)}")
@@ -80,10 +81,12 @@ class PluginsDialog(Dialog):
 
     @property
     def current(self) -> Row | None:
+        """The plugin under the cursor, or None when there is none."""
         cursor = self.plugins.cursor
         return self.rows[cursor] if 0 <= cursor < len(self.rows) else None
 
     def current_page(self) -> str:
+        """The settings page of the plugin under the cursor; ``""`` when it has none."""
         row = self.current
         return row.settings_page if row is not None else ""
 
@@ -120,6 +123,8 @@ class PluginsDialog(Dialog):
     # -- the buttons --------------------------------------------------------------------
 
     async def toggle_plugin(self) -> None:
+        """*Enable*/*Disable*: the plugin under the cursor enabled or disabled in ``[plugins] disabled``, from
+        the next start."""
         from navigator.lib.plugins import store
         from navigator.settings import SETTINGS, config_path
 
@@ -135,6 +140,8 @@ class PluginsDialog(Dialog):
         self.plugins.focus()
 
     async def remove_plugin(self) -> None:
+        """*Remove...*: the plugin under the cursor removed at the next start, after asking -- and whether its
+        settings, tables and files go too."""
         from navigator.lib.plugins import store
 
         row = self.current
@@ -156,6 +163,8 @@ class PluginsDialog(Dialog):
         self.plugins.focus()
 
     async def install_file(self) -> None:
+        """*Install...*: a wheel, zip or https:// address asked for and, once the warning is answered Yes,
+        installed for the next start."""
         from navigator.widgets.shell.edit_line_dialog import EditLineDialog
 
         app = self.application
@@ -175,6 +184,8 @@ class PluginsDialog(Dialog):
         await self._installing(source, lambda: cli.install_from(source))
 
     async def open_catalogue(self) -> None:
+        """*Catalogue...*: the plugin index read, and the plugin chosen from it installed for the next start.
+        """
         from navigator.lib.plugins import index, store
         from navigator.widgets.setup.plugin_catalogue_dialog import PluginCatalogueDialog
 

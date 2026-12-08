@@ -27,6 +27,7 @@ class DirHistoryDialog(Dialog):
         return self.places.selected
 
     async def on_drop_click(self, event: Event) -> bool:
+        """*Delete*: the place under the cursor gone from the directory history, and from the list."""
         place = self.places.selected
         if place is not None:
             HISTORY.remove(HISTORY_ID, place)

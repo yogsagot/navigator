@@ -212,18 +212,22 @@ class Search(_Base):
         self._go(Pos(start.line, 0))
 
     async def on_f_justify(self, event: FJustify) -> bool:
+        """``cmFJustify``: the block formatted as one justified paragraph (:meth:`format_block`)."""
         self.format_block("justify")
         return True
 
     async def on_f_right(self, event: FRight) -> bool:
+        """``cmFRight``: the block formatted as one paragraph flush right (:meth:`format_block`)."""
         self.format_block("right")
         return True
 
     async def on_f_left(self, event: FLeft) -> bool:
+        """``cmFLeft``: the block formatted as one paragraph flush left (:meth:`format_block`)."""
         self.format_block("left")
         return True
 
     async def on_f_center(self, event: FCenter) -> bool:
+        """``cmFCenter``: the block formatted as one centred paragraph (:meth:`format_block`)."""
         self.format_block("center")
         return True
 
@@ -246,17 +250,21 @@ class Search(_Base):
         self.format_block(mode)
 
     async def on_l_justify(self, event: LJustify) -> bool:
+        """``cmLJustify``: the cursor's line justified (:meth:`format_line`)."""
         self.format_line("justify")
         return True
 
     async def on_l_right(self, event: LRight) -> bool:
+        """``cmLRight``: the cursor's line flush right (:meth:`format_line`)."""
         self.format_line("right")
         return True
 
     async def on_l_left(self, event: LLeft) -> bool:
+        """``cmLLeft``: the cursor's line flush left (:meth:`format_line`)."""
         self.format_line("left")
         return True
 
     async def on_l_center(self, event: LCenter) -> bool:
+        """``cmLCenter``: the cursor's line centred (:meth:`format_line`)."""
         self.format_line("center")
         return True

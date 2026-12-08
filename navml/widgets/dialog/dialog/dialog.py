@@ -217,6 +217,7 @@ class Dialog(Modal):
         return super().enables(command)
 
     async def on_cancel(self, event: Cancel) -> bool:
+        """Esc: ask the dialog to close."""
         self.request_close()
         return True
 
@@ -234,6 +235,7 @@ class Dialog(Modal):
         return True
 
     async def on_default(self, event: Default) -> bool:
+        """Enter: press the default button."""
         return await self.default_button.press()
 
     def _application_or_raise(self) -> Application:

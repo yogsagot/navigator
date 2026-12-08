@@ -24,6 +24,7 @@ class FilterList(ListViewer):
         return f"{sign if index in self.marks else ' '} {item}"
 
     def toggle(self, index: int) -> None:
+        """Mark the mask at *index*, or unmark it."""
         if 0 <= index < len(self.items):
             self.marks = self.marks ^ {index}
 

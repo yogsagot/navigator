@@ -184,9 +184,11 @@ class TabView(Layout):
 
     @property
     def pages(self) -> list[Widget]:
+        """The pages, in tab order."""
         return list(self.children)
 
     def index_of(self, page: Widget) -> int:
+        """Where *page* is among the pages."""
         return self.children.index(page)
 
     def select(self, index: int) -> None:
@@ -244,16 +246,19 @@ class TabView(Layout):
         return True
 
     async def on_next_tab(self, event: NextTab) -> bool:
+        """Show the next page."""
         self.select(self.current + 1)
         return True
 
     async def on_previous_tab(self, event: PreviousTab) -> bool:
+        """Show the previous page."""
         self.select(self.current - 1)
         return True
 
     # -- the strip -----------------------------------------------------------
 
     def captions(self) -> list[str]:
+        """Every page's tab caption: its ``title``, else its number."""
         return [str(getattr(page, "title", "") or index + 1) for index, page in enumerate(self.children)]
 
     @staticmethod
@@ -388,6 +393,7 @@ class TabView(Layout):
         return super().tooltip_anchor()
 
     def tab_at(self, x: int, y: int) -> int | None:
+        """The index of the tab at *x*, *y*, or None."""
         if not self.in_strip(x, y):
             return None
         for at, index, caption in self.tabs():

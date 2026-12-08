@@ -155,24 +155,32 @@ class CalendarWindow(Window):
         return await view.emit(command)
 
     async def on_previous_month(self, command: PreviousMonth) -> bool:
+        """PgUp: the month before, on the month the keys are on (:meth:`view`)."""
         return await self._month(command)
 
     async def on_next_month(self, command: NextMonth) -> bool:
+        """PgDn: the month after, on the month the keys are on (:meth:`view`)."""
         return await self._month(command)
 
     async def on_previous_year(self, command: PreviousYear) -> bool:
+        """The year before, on the month the keys are on (:meth:`view`)."""
         return await self._month(command)
 
     async def on_next_year(self, command: NextYear) -> bool:
+        """The year after, on the month the keys are on (:meth:`view`)."""
         return await self._month(command)
 
     async def on_choose_month(self, command: ChooseMonth) -> bool:
+        """M: the list of months dropped, on the month the keys are on (:meth:`view`)."""
         return await self._month(command)
 
     async def on_choose_year(self, command: ChooseYear) -> bool:
+        """Y: the list of years dropped, on the month the keys are on (:meth:`view`)."""
         return await self._month(command)
 
     async def on_set_calendar_system(self, command: SetCalendarSystem) -> bool:
+        """The calendar the month is shown in set to *command*'s; the keyboard on the first month unless two
+        are shown."""
         self.chosen = command.calendar
         if not self.both():
             self.month.focus()
@@ -209,6 +217,8 @@ class CalendarWindow(Window):
         return [("C", SYSTEMS[self.calendar_system()].name()), *super().key_hints()]
 
     async def on_set_calendar_view(self, command: SetCalendarView) -> bool:
+        """Which months are shown set to *command*'s view, a ``C`` swap undone; the keyboard on the first month
+        unless two are shown."""
         self.display = command.view
         self.swapped = False
         if not self.both():

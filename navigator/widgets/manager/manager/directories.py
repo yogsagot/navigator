@@ -32,6 +32,8 @@ class Directories(_Base):
         # the key that would dismiss it is never dispatched.  `spawn' lets
         # this handler return, the batch finish and the frame appear -- see
         # `Dialog.execute', which refuses the mistake.
+        """F7: a directory made under the tree's cursor when the tree has the focus, else in the active
+        panel's."""
         self.spawn(self.tree_make_directory() if self.tree.focused else self.make_directory())
         return True
 

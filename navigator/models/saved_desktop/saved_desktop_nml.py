@@ -27,11 +27,11 @@ class SavedDesktop(Model):    # saved_desktop.nml:7
     __navml_source__ = "saved_desktop.nml"
     __table__ = "desktops"
     __fields__ = (
-        _Field("name", str, ''),    # saved_desktop.nml:9
-        _Field("data", str, ''),    # saved_desktop.nml:11
+        _Field("name", str, ''),    # saved_desktop.nml:10
+        _Field("data", str, ''),    # saved_desktop.nml:12
     )
     __indexes__ = (
-        _Index("by_name", ('name',), unique=True),    # saved_desktop.nml:12
+        _Index("by_name", ('name',), unique=True),    # saved_desktop.nml:13
     )
 
     #: What the table is made from, and the fingerprint _navml_schema
@@ -43,7 +43,9 @@ class SavedDesktop(Model):    # saved_desktop.nml:7
     __schema__ = "d9124dfceb780eb5"
 
     id: int | None
-    name: str    # saved_desktop.nml:9
+
+    #: The name it was saved under: ``default`` for Navigator's own.
+    name: str    # saved_desktop.nml:10
 
     #: ``navigator.lib.config.desktop_state.snapshot``'s dict, as JSON.
-    data: str    # saved_desktop.nml:11
+    data: str    # saved_desktop.nml:12

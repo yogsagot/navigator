@@ -436,6 +436,8 @@ class Cursor(_Base):
 
     @_marking
     async def on_move_right(self, event: MoveRight) -> bool:
+        """One column right; at the line's end to the next line, or on past it while drawing lines or
+        marking a column block."""
         self._moved()
         if self._step_visually(1):
             return True
@@ -452,6 +454,7 @@ class Cursor(_Base):
 
     @_marking
     async def on_move_up(self, event: MoveUp) -> bool:
+        """One line up, the column kept; soft wrapped, one painted row."""
         self._moved()
         if self.soft_wrap:
             self._move_rows(-1)
@@ -461,6 +464,7 @@ class Cursor(_Base):
 
     @_marking
     async def on_move_down(self, event: MoveDown) -> bool:
+        """One line down, the column kept; soft wrapped, one painted row."""
         self._moved()
         if self.soft_wrap:
             self._move_rows(1)
@@ -470,6 +474,7 @@ class Cursor(_Base):
 
     @_marking
     async def on_line_start(self, event: LineStart) -> bool:
+        """Home: the line's first column."""
         self._moved()
         self._go_column(self.line, 0)
         return True
@@ -484,6 +489,7 @@ class Cursor(_Base):
 
     @_marking
     async def on_page_up(self, event: PageUp) -> bool:
+        """``cmPgUp``: the view and the cursor a screenful up."""
         self._moved()
         rows = max(1, self.height)
         if self.soft_wrap:
@@ -496,6 +502,8 @@ class Cursor(_Base):
 
     @_marking
     async def on_page_down(self, event: PageDown) -> bool:
+        """``cmPgDn``: the view and the cursor a screenful down, the view no further than leaves the last
+        line at the bottom."""
         self._moved()
         rows = max(1, self.height)
         if self.soft_wrap:
@@ -511,6 +519,7 @@ class Cursor(_Base):
 
     @_marking
     async def on_screen_top(self, event: ScreenTop) -> bool:
+        """``cmCtrlHome`` (Ctrl+Home): the cursor to the view's top row, the column kept."""
         self._moved()
         if self.soft_wrap:
             row, _ = self._locate(self.line, self.col)
@@ -521,6 +530,7 @@ class Cursor(_Base):
 
     @_marking
     async def on_screen_bottom(self, event: ScreenBottom) -> bool:
+        """``cmCtrlEnd`` (Ctrl+End): the cursor to the view's bottom row, the column kept."""
         self._moved()
         if self.soft_wrap:
             row, _ = self._locate(self.line, self.col)
@@ -563,6 +573,7 @@ class Cursor(_Base):
         return True
 
     async def on_scroll_down(self, event: ScrollDown) -> bool:
+        """``cmScrollDn``: the view a line down; the cursor moves only to stay on it.  Soft wrapped, a row."""
         if self.soft_wrap:
             if self._rows_from(self.top, self.top_row, 2) > 1:
                 self._moved()
@@ -622,6 +633,8 @@ class Cursor(_Base):
 
     @_marking
     async def on_word_left(self, event: WordLeft) -> bool:
+        """``cmWordLeft``: to the start of this word or the one before (:meth:`_word_left`); on a reordered
+        right-to-left line, by where the words are painted."""
         self._moved()
         if not self._word_visually(-1):
             self._go(self._word_left(self._pos()))
@@ -629,6 +642,8 @@ class Cursor(_Base):
 
     @_marking
     async def on_word_right(self, event: WordRight) -> bool:
+        """``cmWordRight``: to the start of the next word (:meth:`_word_right`); on a reordered right-to-left
+        line, by where the words are painted."""
         self._moved()
         if not self._word_visually(1):
             self._go(self._word_right(self._pos()))

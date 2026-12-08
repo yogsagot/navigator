@@ -68,6 +68,7 @@ class ReplaceRequest:
     replacement: str = ""
 
     def template(self) -> bytes:
+        """The replacement as bytes, the template a regular expression's ``sub`` takes."""
         return self.replacement.encode("utf-8", "surrogateescape")
 
 
