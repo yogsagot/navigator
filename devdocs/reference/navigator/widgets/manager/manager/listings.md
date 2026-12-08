@@ -20,6 +20,19 @@ class Listings(_Base)
 
 Listings that are no directory: File Find, Panelize, Read file list, Find duplicates,
 
+#### `Listings.show_listing()`
+
+```python
+def show_listing(panel: Panel, title: str, entries: list[Any], *, keep_order: bool=False) -> None
+```
+
+*entries* (`DirEntry`s, each with its `directory`: what
+`navigator.lib.drives.listing.entry_at(path, path.parent)` makes) shown in *panel* as a *Find:* listing
+titled *title*, `..` leading back to where the panel was, on the
+entry it was on -- for a plugin's own search (the tags plugin's *Find
+by tag*).  *keep_order*: the listing's order whatever the panel
+sorts by.  The panel is given the focus.
+
 #### `Listings.read_file_list()`
 
 ```python

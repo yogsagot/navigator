@@ -300,6 +300,15 @@ dropped, not pushed back for ever. `manager.undo_landing` places the cursor. The
 | `add_user_menu(text or Path)` | `usermenu.add_layer` / `LAYERS` | `usermenu.layered(menu)` appends the items after the file's own, a line between, on a thread in `Shell.user_menu` -- local or global file alike. Not when neither file exists (that is still *File not found*) |
 | `register_settings_page(id, make(), sections)` | `navigator/widgets/setup/added_pages.py` (`register_page`, `ADDED_PAGES`, `all_sections`) -- not in `settings_dialog.py`, a component half whose generated `.pyi` hides module functions | id `own(id)`; `SettingsDialog.__init__` builds each with `make()` and `tabs.add`s it after Navigator's (tab caption = the page's `title`; no tooltip -- `TabView.tooltips` is a bound live caption list); `page()`/`accept()` know them; `Shell.settings` saves `all_sections()`, and `Shell.setup` skips a section no page answered (a page that failed to build). A page that raises in `accept` costs its own values |
 
+**The file manager's own operations, for a plugin** (not `Host` methods: `app.shell.active_manager`'s):
+`Manager.apply_attributes(request, title=, untag=)` is Alt+E's work split out of `Opening.change_attributes` (which
+now calls it) -- `file.attributes` before/after, `_watch_job`, *As root*, both panels re-read; it returns the sources
+changed, `[]` on a veto. `Manager.show_listing(panel, title, entries, keep_order=)` wraps `FindListing` and
+`_way_back`. The tags plugin writes `user.xdg.tags` through the first and shows *Find by tag* with the second
+(`tests/test_manager_plugin_api.py`). **An undo record's `owner` is `Host.name`, the manifest's id**, not
+`Plugin.name` (the manifest's display name): `push_undo` raises otherwise, which a plugin's spawned task reports
+only to `errors.log`.
+
 There is deliberately **no window-by-name registry**: `app.shell.desktop.open(window)` already opens a plugin window, and
 `register_window_kind`'s `make` covers restoring one.
 

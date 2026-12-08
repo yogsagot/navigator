@@ -357,7 +357,15 @@ A window of your own needs no registration: `app.shell.desktop.open(MyWindow(...
 | `register_panel_annotator(name, annotate(location, entries))` | Runs on the thread that read a directory, before the panel shows it: put your data in `entry.extra` (`entry.extra = entry.extra or {}`, under your own key) for your columns and orders. It holds up the listing, so keep it quick; for slow data keep your own cache and call `request_repaint()` |
 | `request_repaint()` | Paints the panels again, for data your plugin keeps itself and has just changed |
 | `register_panel_decoration(key, mark(panel, entry) -> (char, class), when=)` | Adds a one-cell mark at the end of each name, beside the git letter |
-| `push_undo(entry)` | Puts what your plugin did on File > Undo's history (Ctrl+Z). `entry` is your own frozen dataclass subclassing `navigator.lib.file_ops.undo.PluginEntry`, with `owner` your plugin's name, `description` the question Ctrl+Z asks, `done` what a toast says afterwards (empty for nothing), and `async undo(manager, panel)` returning what could not be taken back as another record, or None. Your records leave the history when the plugin stops |
+| `push_undo(entry)` | Puts what your plugin did on File > Undo's history (Ctrl+Z). `entry` is your own frozen dataclass subclassing `navigator.lib.file_ops.undo.PluginEntry`, with `owner` your plugin's id (`self.host.name`; not the manifest's `name`, which is for people), `description` the question Ctrl+Z asks, `done` what a toast says afterwards (empty for nothing), and `async undo(manager, panel)` returning what could not be taken back as another record, or None. Your records leave the history when the plugin stops |
+
+A plugin that changes files itself can do it as Navigator's own commands do, through the file manager window
+(`app.shell.active_manager`):
+
+| Method | What it does |
+|---|---|
+| `await manager.apply_attributes(request, title=, untag=)` | Alt+E's work without its box: changes what a `navigator.lib.file_ops.fileattr.AttrRequest` says (modes, owner, times, ACLs, extended attributes, flags) on a thread, asking the `file.attributes` hook first and telling it after, offering *As root* where permission is refused, with a progress box titled `title` for a long one, then reads both panels again. Returns the files changed; none when a plugin refused |
+| `manager.show_listing(panel, title, entries, keep_order=)` | Shows `entries` (each made by `navigator.lib.drives.listing.entry_at(path, path.parent)`) in `panel` as a *Find:* listing titled `title`; `..` goes back to where the panel was |
 
 Syntax highlighting needs no host call: install a Pygments lexer through Pygments' own `pygments.lexers` entry point,
 and name it in a `highlight.ini` layer.

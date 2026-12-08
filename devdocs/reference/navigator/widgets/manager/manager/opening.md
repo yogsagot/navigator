@@ -39,6 +39,21 @@ progress box, titled *Attributes*, shows only for a long recursion --
 and each failure put as Copy's *Skip* / *Cancel*.  What was changed
 without a failure is untagged.
 
+#### `Opening.apply_attributes()`
+
+```python
+async def apply_attributes(request: Any, *, title: str | None=None, untag: bool=True) -> list[Path]
+```
+
+Change what *request* (a `fileattr.AttrRequest`) says, as Alt+E
+does once its box is accepted -- for a plugin that knows what to
+change without asking (the tags plugin's `user.xdg.tags`): the
+`file.attributes` hook asked first and told after, the work on a
+thread under a box titled *title* (*Attributes*) when it is long,
+*As root* offered on a refusal, each failure *Skip* / *Cancel*, and
+both panels read again.  With *untag*, what was changed is untagged.
+The sources changed; none when a plugin refused.
+
 #### `Opening.on_open_with()`
 
 ```python

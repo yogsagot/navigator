@@ -31,6 +31,20 @@ else:
 class Listings(_Base):
     """Listings that are no directory: File Find, Panelize, Read file list, Find duplicates,"""
 
+    def show_listing(self, panel: Panel, title: str, entries: list[Any], *, keep_order: bool = False) -> None:
+        """*entries* (``DirEntry``s, each with its ``directory``: what
+        ``navigator.lib.drives.listing.entry_at(path, path.parent)`` makes) shown in *panel* as a *Find:* listing
+        titled *title*, ``..`` leading back to where the panel was, on the
+        entry it was on -- for a plugin's own search (the tags plugin's *Find
+        by tag*).  *keep_order*: the listing's order whatever the panel
+        sorts by.  The panel is given the focus."""
+        from navigator.lib.file_ops.filefind import FindListing
+
+        here = Path(panel.path)
+        panel.show_found(FindListing(title, here, list(entries), return_to=self._way_back(panel, panel.selected),
+                                     keep_order=keep_order))
+        panel.focus()
+
     async def read_file_list(self, panel: Panel) -> None:
         """Alt+V: ``cmPanelMakeList`` -- the list file at the cursor read on a
         thread (:func:`navigator.lib.file_ops.filefind.read_list`) into a listing titled

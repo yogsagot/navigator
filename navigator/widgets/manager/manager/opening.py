@@ -52,9 +52,7 @@ class Opening(_Base):
         and each failure put as Copy's *Skip* / *Cancel*.  What was changed
         without a failure is untagged.
         """
-        from navigator.lib.file_ops import fileattr
         from navigator.widgets.file_ops.attr_dialog import AttrDialog
-        from navigator.widgets.file_ops.delete_progress import DeleteProgress
 
         app = self.application
         panel, other = self.active_panel, self.passive_panel
@@ -81,11 +79,27 @@ class Opening(_Base):
         request = await AttrDialog(entries=entries, here=here, facts=facts).execute(app)
         if request is None:
             return
+        await self.apply_attributes(request, untag=not single)
+
+    async def apply_attributes(self, request: Any, *, title: str | None = None, untag: bool = True) -> list[Path]:
+        """Change what *request* (a ``fileattr.AttrRequest``) says, as Alt+E
+        does once its box is accepted -- for a plugin that knows what to
+        change without asking (the tags plugin's ``user.xdg.tags``): the
+        ``file.attributes`` hook asked first and told after, the work on a
+        thread under a box titled *title* (*Attributes*) when it is long,
+        *As root* offered on a refusal, each failure *Skip* / *Cancel*, and
+        both panels read again.  With *untag*, what was changed is untagged.
+        The sources changed; none when a plugin refused."""
+        from navigator.lib.file_ops import fileattr
+        from navigator.widgets.file_ops.delete_progress import DeleteProgress
+
+        panel, other = self.active_panel, self.passive_panel
+        title = title or tr("Attributes")
         # A plugin's say: it may refuse (the request says what would change).
         asked = await HOOKS.before("file.attributes", sources=list(request.sources), request=request)
         if asked.vetoed:
-            self._refused(asked, tr("Attributes"))
-            return
+            self._refused(asked, title)
+            return []
         job = fileattr.AttrJob()
         work = asyncio.ensure_future(asyncio.to_thread(fileattr.run, request, job))
 
@@ -93,7 +107,7 @@ class Opening(_Base):
             # The *Erase* box's lines and gauge fit as they are; only the
             # title is the document's, and so is assigned after it.
             box = DeleteProgress()
-            box.title = tr("Attributes")
+            box.title = title
             return box
 
         def refresh(box: Any) -> None:
@@ -108,10 +122,11 @@ class Opening(_Base):
         finally:
             if not work.done():
                 job.stop()
-            if not single:
+            if untag:
                 panel.untag_paths(done)
             panel.reload()
             other.reload()
+        return done
 
     async def on_open_with(self, event: OpenWith) -> bool:
         """File > *Open with*: the file at the cursor in one of the desktop's applications."""
