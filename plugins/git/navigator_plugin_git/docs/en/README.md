@@ -58,6 +58,9 @@ track are left alone.
 
 The window reads the work tree again whenever Navigator saves a file or finishes copying, moving or erasing.
 
+Other plugins can add ways to write the message to the window's *Git* menu: the assistant plugin's *Suggest message
+(Assistant)...* writes one from what is staged.
+
 ## Branches
 
 A box of the branches: the one checked out is its title, then *New branch...*, *Checkout tag or revision...*, the

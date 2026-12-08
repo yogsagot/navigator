@@ -47,3 +47,11 @@ Raise `version` in both `navigator_plugin_git/plugin.toml` and `pyproject.toml`,
 `https://navigatorfm.org/plugins/wheels/`, and lists it in the index (`plugin-index/entries/git.toml`). A version is
 built once and never again, so a change merged without raising the version is not published, and the workflow's report
 says so.
+
+## For other plugins
+
+`navigator_plugin_git/api.py` lets another plugin add a way to write the commit message: `add_message_source(caption,
+async suggest(window) -> str | None, owner=)` lists *caption* in the Commit window's *Git* menu, and what `suggest`
+answers becomes the message (`window.set_message`). `window.repo.staged_diff(limit)` gives what is staged. The
+assistant plugin's *Suggest message* is one. Plugins cannot declare that they need each other, so such a plugin imports
+the module in a `try` and does without it when the git plugin is not there.

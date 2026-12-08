@@ -311,6 +311,15 @@ def run(*args: str, timeout: float=TIMEOUT, input: bytes | None=None) -> bytes
 
 `git -C ROOT ARGS`'s output; [`GitError`](#giterror) when it fails.
 
+#### `Repository.staged_diff()`
+
+```python
+def staged_diff(limit: int=256 * 1024) -> tuple[str, bool]
+```
+
+What is staged, as `git diff --cached` shows it (no colour, no
+external diff program), and whether it was cut at *limit* bytes.
+
 #### `Repository.current_branch()`
 
 ```python

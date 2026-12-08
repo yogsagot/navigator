@@ -94,6 +94,7 @@ The file manager.
 
 The git plugin.
 
+- [`navigator_plugin_git.api`](navigator_plugin_git/api.md) -- What the git plugin offers other plugins: things that write a commit message.
 - [`navigator_plugin_git.branch_tree`](navigator_plugin_git/branch_tree/README.md) -- The Log's branches.
 - [`navigator_plugin_git.branches`](navigator_plugin_git/branches.md) -- Utilities > Git > Branches: PyCharm's branches popup.
 - [`navigator_plugin_git.commands`](navigator_plugin_git/commands.md) -- The git plugin's commands.

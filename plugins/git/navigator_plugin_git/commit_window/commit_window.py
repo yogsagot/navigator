@@ -56,7 +56,34 @@ class CommitWindow(Window):
         super().mounted()
         effect(self, CommitWindow._follow_amend)
         effect(self, CommitWindow._follow_buttons)
+        self._add_message_sources()
         self.reload()
+
+    def _add_message_sources(self) -> None:
+        """Other plugins' ways to write the message (:mod:`navigator_plugin_git.api`), after *Message...*."""
+        from navigator_plugin_git.api import MESSAGE_SOURCES
+        from navigator_plugin_git.commands import GitEditMessage, GitSuggestMessage
+
+        for source in reversed(list(MESSAGE_SOURCES.values())):
+            if self.git_menu.item_for(GitSuggestMessage(source.key)) is None:
+                self.git_menu.add_item(source.caption, GitSuggestMessage(source.key), after=GitEditMessage)
+
+    async def on_git_suggest_message(self, event: Any) -> bool:
+        """A message source chosen: what it writes becomes the message."""
+        self.spawn(self.suggest_message(event.key))
+        return True
+
+    async def suggest_message(self, key: str) -> None:
+        """The message source *key* asked for a message, which becomes the message; nothing when its plugin has
+        gone or it answers none."""
+        from navigator_plugin_git.api import MESSAGE_SOURCES
+
+        source = MESSAGE_SOURCES.get(key)
+        if source is None:
+            return  # its plugin has gone
+        text = await source.suggest(self)
+        if text and text.strip() and self.parent is not None:
+            self.set_message(text)
 
     # -- reading ------------------------------------------------------------------------
 
@@ -129,10 +156,14 @@ class CommitWindow(Window):
             return
         self._set_message(text)
 
-    def _set_message(self, text: str) -> None:
+    def set_message(self, text: str) -> None:
+        """*text* as the message: its first line on the line, the whole kept for *Message...* and *Commit*."""
         lines = text.strip("\n").split("\n")
         self.full_message = text if len(lines) > 1 else ""
         self.message.value = lines[0] if lines else ""
+
+    #: The name it had before other plugins were given it.
+    _set_message = set_message
 
     def message_text(self) -> str:
         """What is committed: the whole message, its first line as the line has it."""

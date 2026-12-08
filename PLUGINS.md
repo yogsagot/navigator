@@ -396,5 +396,8 @@ that would install a second copy.
 ## Not yet possible
 
 - Help pages of a plugin in the contents page.
+- A plugin saying it needs another. A plugin that uses another's API tries to import it and does without it when
+  that fails: the assistant plugin adds *Suggest message* to the git plugin's Commit window only when
+  `navigator_plugin_git.api` imports (`plugins/git/navigator_plugin_git/api.py`).
 
 The design notes are in `.claude/skills/navigator-plugins/SKILL.md`.

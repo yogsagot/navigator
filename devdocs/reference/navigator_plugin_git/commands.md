@@ -195,3 +195,18 @@ The Commit window: the file under the cursor in the editor.
 ```python
 title = 'Edit'
 ```
+
+### `GitSuggestMessage`
+
+```python
+class GitSuggestMessage(Command)
+```
+
+The Commit window's *Git* menu: a message source of another plugin's (`api.add_message_source`)
+writing the message.
+
+#### `GitSuggestMessage.key`
+
+```python
+key: str = ''
+```

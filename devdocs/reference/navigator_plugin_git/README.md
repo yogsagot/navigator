@@ -28,6 +28,7 @@ catalogues by convention.
 
 ## Modules
 
+- [`api`](api.md) -- What the git plugin offers other plugins: things that write a commit message.
 - [`branch_tree`](branch_tree/README.md) -- The Log's branches.
 - [`branches`](branches.md) -- Utilities > Git > Branches: PyCharm's branches popup.
 - [`commands`](commands.md) -- The git plugin's commands.

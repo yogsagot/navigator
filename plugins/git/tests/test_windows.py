@@ -192,3 +192,43 @@ def test_both_windows_come_back_with_a_saved_desktop(repo_dir, tmp_path):
     names = {type(w).__name__: w for w in restored}
     assert "LogWindow" in names and "CommitWindow" in names
     assert names["LogWindow"].ref == "refs/heads/topic" and names["CommitWindow"].repo.root == Path(repo_dir)
+
+
+def test_another_plugins_message_source_writes_the_commit_message(repo_dir, tmp_path):
+    """``api.add_message_source``: listed in the Commit window's Git menu; chosen, what it answers is the message."""
+    import asyncio
+
+    from navigator_plugin_git import api
+    from navigator_plugin_git.commands import GitSuggestMessage, ShowGitCommit
+
+    (repo_dir / "a.txt").write_text("changed\n")
+    git(repo_dir, "add", "a.txt")
+    seen = {}
+
+    async def suggest(window):
+        diff, cut = await asyncio.to_thread(window.repo.staged_diff)
+        seen["diff"], seen["cut"] = diff, cut
+        return "Change a.txt\n\nThe first line is all that changed."
+
+    source = api.add_message_source("~S~uggest message...", suggest, owner="test")
+    try:
+        with Sandbox(tmp_path / "sandbox"):
+            app = plugin_app(PACKAGE, size=(100, 30), directory=repo_dir)
+
+            def win(a):
+                return window_of(a, "CommitWindow")
+
+            def choose(a):
+                window = win(a)
+                seen["listed"] = window.git_menu.item_for(GitSuggestMessage(source.key)) is not None
+                a.spawn(window.suggest_message(source.key))
+
+            run_app(app, [Until(started), lambda a: a.spawn(a.run_command(ShowGitCommit)),
+                          Until(lambda a: win(a) is not None and win(a).changes.items, timeout=5), choose,
+                          Until(lambda a: win(a).message.value == "Change a.txt", timeout=5),
+                          lambda a: seen.update(text=win(a).message_text())])
+    finally:
+        api.remove_message_source(source)
+    assert seen["listed"]
+    assert "a.txt" in seen["diff"] and "+changed" in seen["diff"] and not seen["cut"]
+    assert seen["text"] == "Change a.txt\n\nThe first line is all that changed."

@@ -1,0 +1,28 @@
+# The assistant plugin as a distribution: `python -m build --wheel` here makes its wheel.  Not part of Navigator's own
+# packages; .github/workflows/plugin-index.yml builds it and publishes it with the plugin index.
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "navigator-plugin-assistant"
+version = "0.1.0"
+description = "Assistant for Navigator: Claude explains files and writes shell commands and commit messages"
+license = "MIT"
+requires-python = ">=3.12"
+# Never navigator-fm: a plugin runs inside Navigator.  The Anthropic SDK speaks to Claude.
+dependencies = ["anthropic>=2"]
+
+[project.urls]
+Homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/assistant"
+
+# How Navigator finds it when it is pip-installed beside Navigator.
+[project.entry-points."navigator.plugins"]
+assistant = "navigator_plugin_assistant:AssistantPlugin"
+
+[tool.setuptools.packages.find]
+include = ["navigator_plugin_assistant*"]
+
+# What is not Python: the manifest, the markup's halves, catalogues, help.
+[tool.setuptools.package-data]
+"*" = ["plugin.toml", "*.nml", "*.pyi", "locales/*.toml", "docs/**/*.md", "styles/*.nss"]

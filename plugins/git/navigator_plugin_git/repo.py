@@ -289,6 +289,13 @@ class Repository:
 
     # -- reading --------------------------------------------------------------------------------------
 
+    def staged_diff(self, limit: int = 256 * 1024) -> tuple[str, bool]:
+        """What is staged, as ``git diff --cached`` shows it (no colour, no
+        external diff program), and whether it was cut at *limit* bytes."""
+        data = self.run("diff", "--cached", "--no-color", "--no-ext-diff", "--stat", "--patch")
+        cut = len(data) > limit
+        return data[:limit].decode("utf-8", "replace"), cut
+
     def current_branch(self) -> str:
         """The branch checked out, or "" with HEAD detached."""
         try:

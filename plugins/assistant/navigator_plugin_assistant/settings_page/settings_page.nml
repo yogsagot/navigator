@@ -1,0 +1,84 @@
+from navml.widgets.dialog.button import Button
+from navml.widgets.dialog.check_boxes import CheckBoxes
+from navml.widgets.dialog.label import Label
+from navml.widgets.dialog.masked_field import MaskedField
+from navml.widgets.dialog.radio_buttons import RadioButtons
+from navml.widgets.dialog.static_text import StaticText
+from navigator.widgets.setup.settings_page import SettingsPage
+
+#: Options > Settings > Assistant: ``[plugin_assistant]`` -- the model, how
+#: much it thinks, how much of a file is sent, whether the first request of a
+#: session asks -- and the API key, kept in the keyring (or, plainly, here).
+AssistantSettingsPage(SettingsPage):
+    class help_topic: "plugin_assistant/README.md#settings"
+    class section_name: "plugin_assistant"
+
+    #: The caption on its tab, which *Settings* gives it.
+    property title: "Assistant"
+
+    Label:
+        x: 2
+        y: 1
+        width: 20
+        text: "~M~odel"
+        link: model
+
+    RadioButtons:
+        id: model
+        key: "model"
+        x: 2
+        y: 2
+        width: 30
+        height: 3
+        items: ["Claude ~O~pus 5.5", "Claude ~S~onnet 5.5", "Claude ~H~aiku 5.5"]
+
+    Label:
+        x: 34
+        y: 1
+        width: 20
+        text: "~E~ffort"
+        link: effort
+
+    RadioButtons:
+        id: effort
+        key: "effort"
+        x: 34
+        y: 2
+        width: 20
+        height: 3
+        items: ["~L~ow", "Me~d~ium", "Hi~g~h"]
+
+    MaskedField:
+        id: max_file_kib
+        key: "max_file_kib"
+        x: 3
+        y: 6
+        width: 46
+        label_text: "Most of a file ~s~ent, KiB"
+        label_width: 32
+        mask: "99999"
+        page_keys: False
+
+    CheckBoxes:
+        id: confirm
+        key: "confirm"
+        x: 2
+        y: 8
+        width: 52
+        height: 1
+        items: ["~A~sk before a session's first request"]
+
+    Button:
+        id: key_button
+        x: 2
+        y: 10
+        width: 16
+        text: "API ~k~ey..."
+        on_click: root.spawn(root.set_key())
+
+    StaticText:
+        id: key_place
+        x: 20
+        y: 10
+        width: 36
+        height: 2

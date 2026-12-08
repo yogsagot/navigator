@@ -29,6 +29,14 @@ The changes in *repo*'s work tree, to stage and commit.
 
 Markup: [`commit_window.nml`](https://github.com/yogsagot/navigator/blob/master/plugins/git/navigator_plugin_git/commit_window/commit_window.nml)
 
+#### `CommitWindow._set_message`
+
+```python
+_set_message = set_message
+```
+
+The name it had before other plugins were given it.
+
 **Children with an id** (attributes of the instance):
 
 - `changes`: `FileList`
@@ -100,6 +108,31 @@ with a parent -- and a constructor cannot await.  It takes no event
 for the same reason it is not called `on_mount`: nothing is being
 dispatched, the tree is telling a widget where it now is.
 
+#### `CommitWindow._add_message_sources()`
+
+```python
+def _add_message_sources() -> None
+```
+
+Other plugins' ways to write the message ([`navigator_plugin_git.api`](../api.md)), after *Message...*.
+
+#### `CommitWindow.on_git_suggest_message()`
+
+```python
+async def on_git_suggest_message(event: Any) -> bool
+```
+
+A message source chosen: what it writes becomes the message.
+
+#### `CommitWindow.suggest_message()`
+
+```python
+async def suggest_message(key: str) -> None
+```
+
+The message source *key* asked for a message, which becomes the message; nothing when its plugin has
+gone or it answers none.
+
 #### `CommitWindow.reload()`
 
 ```python
@@ -123,6 +156,14 @@ def _follow_amend() -> None
 ```
 
 *Amend* ticked with no message written: the last commit's message, to change (an effect).
+
+#### `CommitWindow.set_message()`
+
+```python
+def set_message(text: str) -> None
+```
+
+*text* as the message: its first line on the line, the whole kept for *Message...* and *Commit*.
 
 #### `CommitWindow.message_text()`
 
