@@ -4,6 +4,7 @@ crontabs are files under ``tmp_path``."""
 
 from __future__ import annotations
 
+import datetime
 import os
 import sys
 from pathlib import Path
@@ -56,4 +57,7 @@ if "list-timers" in sys.argv:
     (etc / "cron.d" / "certbot").write_text("0 */12 * * * root certbot -q renew\n")
     monkeypatch.setenv("PATH", f"{bin_dir}{os.pathsep}{os.environ.get('PATH', '')}")
     monkeypatch.setattr(sources, "ETC", etc)
+    # A fixed time, so the order is too: at 10:05 the user's */15 (10:15) comes before /etc/crontab's 17 (10:17)
+    # and certbot's 0 */12 (12:00).  At a quarter past the hour it would not.
+    monkeypatch.setattr(sources, "clock", lambda: datetime.datetime(2026, 1, 1, 10, 5))
     return table, etc

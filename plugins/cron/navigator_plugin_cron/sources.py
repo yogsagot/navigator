@@ -110,8 +110,12 @@ def timer_rows(*, user: bool) -> list[Row]:
     return rows
 
 
+#: What the time is, for the next runs: a function, so a test can say (the window's order follows it).
+clock = datetime.datetime.now
+
+
 def gather(now: datetime.datetime | None = None) -> list[Row]:
     """Every scheduled thing, sooner first (what never runs again last)."""
-    now = now or datetime.datetime.now()
+    now = now or clock()
     rows = [*cron_rows(now), *timer_rows(user=False), *timer_rows(user=True)]
     return sorted(rows, key=lambda row: (row.next is None, row.next or 0.0, row.source, row.line))

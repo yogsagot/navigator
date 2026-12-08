@@ -401,8 +401,11 @@ def _default_settings(monkeypatch, tmp_path):
     from navigator.settings import SETTINGS
 
     monkeypatch.setenv("XDG_CONFIG_HOME", str(tmp_path / "config"))
-    # Nor the user's Trash (navigator.lib.file_ops.trash).
+    # Nor the user's Trash (navigator.lib.file_ops.trash), nor the plugins they installed.
     monkeypatch.setenv("XDG_DATA_HOME", str(tmp_path / "data"))
+    # Nor their cache: ``plugins.json`` there lists the entry points of the plugins they installed, and
+    # load_plugins() reads it before asking importlib.metadata, which a test patches.
+    monkeypatch.setenv("XDG_CACHE_HOME", str(tmp_path / "cache"))
     # Nor the machine's installed applications (*Open with*'s *Other applications*).
     monkeypatch.setenv("XDG_DATA_DIRS", str(tmp_path / "data-dirs"))
     SETTINGS.reset()
