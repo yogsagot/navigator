@@ -73,7 +73,9 @@ class MarkupFormat:
     when none of Navigator's five does, rendered by ``render(data, width, *,
     codec, unicode)`` -- on a thread, as :func:`navigator.lib.viewer.markdown.render`
     is -- into a ``Layout``.  *label* names it in the mark (``{Org}``) and *short*
-    in the Options menu."""
+    in the Options menu.  *limit* is the largest file it renders, in bytes; 0
+    is the text formats' ``RENDER_LIMIT`` (a zipped document holding pictures
+    is bigger than a page of text, and only its text is read)."""
 
     name: str
     masks: str
@@ -81,6 +83,7 @@ class MarkupFormat:
     label: str
     short: str = ""
     owner: str = ""
+    limit: int = 0
 
 
 MARKUP_FORMATS: dict[str, MarkupFormat] = {}
@@ -90,12 +93,14 @@ BUILT_IN_FORMATS = ("image", "pdf", "html", "rst", "markdown")
 
 
 def register_markup_format(name: str, masks: str, render: Callable[..., Any], *, label: str, short: str = "",
-                           owner: str = "") -> MarkupFormat:
-    """:class:`MarkupFormat` added; ``ValueError`` for a name in use.  Taken
-    back by :func:`unregister_markup_format`."""
+                           owner: str = "", limit: int = 0) -> MarkupFormat:
+    """:class:`MarkupFormat` added; ``ValueError`` for a name in use or a
+    negative *limit*.  Taken back by :func:`unregister_markup_format`."""
     if name in MARKUP_FORMATS or name in BUILT_IN_FORMATS or not name:
         raise ValueError(f"there is a markup format called {name!r} already")
-    MARKUP_FORMATS[name] = MarkupFormat(name, masks, render, label, short, owner)
+    if limit < 0:
+        raise ValueError(f"a markup format's limit cannot be negative: {limit}")
+    MARKUP_FORMATS[name] = MarkupFormat(name, masks, render, label, short, owner, limit)
     return MARKUP_FORMATS[name]
 
 

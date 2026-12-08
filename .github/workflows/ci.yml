@@ -40,12 +40,15 @@ jobs:
         run: |
           ulimit -c unlimited
           python -m pytest -o addopts="" -v
-      # The git plugin (plugins/git): not part of Navigator's packages, but the
-      # plugin system's large example, so it is kept working with every change.
-      - name: The git plugin's tests and check
+      # The plugins kept in this repository (plugins/*): not part of Navigator's
+      # packages, but kept working with every change.  Each runs on its own, since
+      # each tests directory has a conftest.py of its own.
+      - name: The repository's plugins' tests and checks
         run: |
-          python -m pytest -o addopts="" -v plugins/git/tests
-          python -m navigator plugin check plugins/git
+          for plugin in plugins/*/; do
+            python -m pytest -o addopts="" -v "${plugin}tests"
+            python -m navigator plugin check "$plugin"
+          done
       - name: Native stacks of a crash
         if: failure()
         run: |

@@ -77,14 +77,15 @@ class MarkupView(_Base):
     @property
     def can_render(self) -> bool:
         """Whether this file can be rendered at all: no bigger than
-        ``RENDER_LIMIT`` (a PDF, ``PDF_LIMIT``), since it is read and parsed
-        whole.  A picture wants ``IMAGE_LIMIT``, a terminal that draws
+        ``RENDER_LIMIT`` (a PDF, ``PDF_LIMIT``; a plugin's format, its own
+        ``limit`` when it set one), since it is read and parsed whole.  A picture wants ``IMAGE_LIMIT``, a terminal that draws
         pictures, and Pillow unless it is a PNG on kitty."""
         format = self.render_format
         if format == "image":
             return (self.source is not None and self.size <= image.IMAGE_LIMIT
                     and image.can_show(self.source.path.name, self.graphics))
-        limit = pdf.PDF_LIMIT if format == "pdf" else RENDER_LIMIT
+        added = registry.MARKUP_FORMATS.get(format)
+        limit = pdf.PDF_LIMIT if format == "pdf" else (added.limit if added is not None and added.limit else RENDER_LIMIT)
         return self.source is not None and self.size <= limit
 
     def render_refusal(self) -> str:

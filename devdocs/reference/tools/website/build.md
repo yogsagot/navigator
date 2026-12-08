@@ -154,6 +154,12 @@ library_reference: str = 'Library reference'
 outdated: str = 'The English page has changed since this page was translated; it may be out o...
 ```
 
+#### `Language.source`
+
+```python
+source: str = 'Source code'
+```
+
 #### `Language.tag`
 
 ```python

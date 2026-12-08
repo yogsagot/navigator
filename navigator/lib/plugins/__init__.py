@@ -369,15 +369,16 @@ class Host:
         self.on_close(lambda: registry.unregister_viewer(kind))
 
     def register_markup_format(self, name: str, masks: str, render: Callable[..., Any], *, label: str,
-                               short: str = "") -> str:
+                               short: str = "", limit: int = 0) -> str:
         """Markup view renders names matching *masks*, when none of Navigator's
         formats takes them, with ``render(data, width, *, codec, unicode)`` (on a
         thread) into a ``navigator.lib.viewer.layout.Layout``; *label* names it in
-        the mark.  The format's name, :meth:`own` of (*name*)."""
+        the mark.  *limit*: the largest file rendered, in bytes (0: the text
+        formats' 4 MiB).  The format's name, :meth:`own` of (*name*)."""
         from navigator.lib.viewer import registry
 
         full = self.own(name)
-        registry.register_markup_format(full, masks, render, label=label, short=short, owner=self.name)
+        registry.register_markup_format(full, masks, render, label=label, short=short, owner=self.name, limit=limit)
         self.on_close(lambda: registry.unregister_markup_format(full))
         return full
 

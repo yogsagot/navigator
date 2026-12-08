@@ -56,7 +56,9 @@ A format F3's Markup view lays out: files whose name matches *masks*,
 when none of Navigator's five does, rendered by ``render(data, width, *,
 codec, unicode)`` -- on a thread, as [`navigator.lib.viewer.markdown.render()`](markdown.md#render)
 is -- into a `Layout`.  *label* names it in the mark (`{Org}`) and *short*
-in the Options menu.
+in the Options menu.  *limit* is the largest file it renders, in bytes; 0
+is the text formats' `RENDER_LIMIT` (a zipped document holding pictures
+is bigger than a page of text, and only its text is read).
 
 #### `MarkupFormat.name`
 
@@ -94,6 +96,12 @@ short: str = ''
 owner: str = ''
 ```
 
+#### `MarkupFormat.limit`
+
+```python
+limit: int = 0
+```
+
 ## Functions
 
 ### `register_viewer()`
@@ -124,11 +132,11 @@ The plugin viewers whose masks match *name*, in the order registered.
 ### `register_markup_format()`
 
 ```python
-def register_markup_format(name: str, masks: str, render: Callable[..., Any], *, label: str, short: str='', owner: str='') -> MarkupFormat
+def register_markup_format(name: str, masks: str, render: Callable[..., Any], *, label: str, short: str='', owner: str='', limit: int=0) -> MarkupFormat
 ```
 
-[`MarkupFormat`](#markupformat) added; `ValueError` for a name in use.  Taken
-back by [`unregister_markup_format()`](#unregister_markup_format).
+[`MarkupFormat`](#markupformat) added; `ValueError` for a name in use or a
+negative *limit*.  Taken back by [`unregister_markup_format()`](#unregister_markup_format).
 
 ### `unregister_markup_format()`
 

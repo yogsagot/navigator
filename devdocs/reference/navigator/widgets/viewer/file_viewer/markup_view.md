@@ -47,8 +47,8 @@ property can_render: bool
 ```
 
 Whether this file can be rendered at all: no bigger than
-`RENDER_LIMIT` (a PDF, `PDF_LIMIT`), since it is read and parsed
-whole.  A picture wants `IMAGE_LIMIT`, a terminal that draws
+`RENDER_LIMIT` (a PDF, `PDF_LIMIT`; a plugin's format, its own
+`limit` when it set one), since it is read and parsed whole.  A picture wants `IMAGE_LIMIT`, a terminal that draws
 pictures, and Pillow unless it is a PNG on kitty.
 
 #### `MarkupView.render_refusal()`

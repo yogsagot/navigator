@@ -308,6 +308,30 @@ def test_a_markup_format_is_found_after_ours_labelled_and_rendered(tmp_path):
         registry.register_markup_format("plugin_p_org", "*.x", render, label="x")
 
 
+def test_a_markup_formats_own_limit_is_what_greys_markup_view():
+    """A zipped document with pictures is bigger than ``RENDER_LIMIT``; its format says how big it may be."""
+    from types import SimpleNamespace
+
+    from navigator.lib.viewer import registry
+    from navigator.lib.viewer.layout import RENDER_LIMIT
+    from navigator.widgets.viewer.file_viewer.markup_view import MarkupView
+
+    def render(data, width, *, codec="utf-8", unicode=True):
+        raise AssertionError("not rendered here")
+
+    registry.register_markup_format("plugin_p_small", "*.small", render, label="Small", owner="p")
+    registry.register_markup_format("plugin_p_big", "*.big", render, label="Big", owner="p", limit=64 << 20)
+    size = RENDER_LIMIT + 1
+
+    def can(format):
+        return MarkupView.can_render.fget(SimpleNamespace(render_format=format, source=object(), size=size))
+
+    assert not can("plugin_p_small")  # no limit given: the text formats'
+    assert can("plugin_p_big")
+    with pytest.raises(ValueError):
+        registry.register_markup_format("plugin_p_bad", "*.bad", render, label="Bad", limit=-1)
+
+
 # -- layered ini data ----------------------------------------------------------------------------
 
 
