@@ -1,0 +1,59 @@
+from navigator_plugin_mines.commands import MinesScores, MinesSetup, NewMines
+from navigator_plugin_mines.mines_window.board import MinesBoard
+from navml.commands import CloseWindow
+from navml.widgets.dialog.static_text import StaticText
+from navml.widgets.menu.menu_item import MenuItem
+from navml.widgets.menu.menu_line import MenuLine
+from navml.widgets.menu.sub_menu import SubMenu
+from navml.widgets.timer import Timer
+from navml.widgets.window import Window
+
+#: ≡ > Mines: the field, and the mines left and the time over it.  One at a
+#: time; it sizes itself to the field.
+MinesWindow(Window):
+    title: "Mines"
+    help_topic: "plugin_mines/README.md"
+    zoomable: False
+    resizable: False
+
+    keys:
+        escape: CloseWindow
+        f2: NewMines
+        f4: MinesScores
+        f5: MinesSetup
+
+    commands:
+        NewMines: root.new_game()
+        MinesScores: root.spawn(root.show_scores())
+        MinesSetup: root.spawn(root.setup())
+
+    local_menu: game_menu
+    first_focus: board
+
+    #: The mines left (less the flags), the time, the field.
+    StaticText:
+        id: info
+        wrap: False
+        height: 1
+        anchors:
+            left: 2
+            right: 2
+            top: 1
+
+    MinesBoard:
+        id: board
+        y: 2
+
+    SubMenu: text='~G~ame', after='File'
+        id: game_menu
+        MenuItem: text='~N~ew', command=NewMines, key='F2'
+        MenuItem: text='~B~est times', command=MinesScores, key='F4'
+        MenuItem: text='~S~etup', command=MinesSetup, key='F5'
+        MenuLine:
+        MenuItem: text='~C~lose', command=CloseWindow
+
+    #: The time, a second at a time, while a game goes on and the window has the keyboard.
+    Timer:
+        id: clock
+        interval: 1000
+        on_timer: root.tick()

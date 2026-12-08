@@ -1,0 +1,15 @@
+from navkit.database import Model
+
+#: One of Mines' best times (``navigator.lib.utilities.scores.Board``, lower
+#: is better), per field.
+MinesScore(Model):
+    table: "plugin_mines_scores"
+    #: The field: ``beginner``, ``intermediate``, ``expert`` or ``WxH/M``.
+    field kind: str
+    #: The player's name, at most 30 characters.
+    field name: str
+    #: The time, in seconds: smaller is better.
+    field value: int
+    #: Larger is newer: the tie-break, older first.
+    field seq: int
+    index by_kind: kind, value

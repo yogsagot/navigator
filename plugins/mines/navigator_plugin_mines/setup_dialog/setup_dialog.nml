@@ -1,0 +1,61 @@
+from navml.widgets.dialog.check_boxes import CheckBoxes
+from navml.widgets.dialog.dialog import Dialog
+from navml.widgets.dialog.field import Field
+from navml.widgets.dialog.label import Label
+from navml.widgets.dialog.radio_buttons import RadioButtons
+
+#: Mines' *Setup*: one of the three fields or a custom one, and whether a
+#: flag's second click makes a question mark.  OK starts a new game.
+MinesSetupDialog(Dialog):
+    modal_width: 52
+    modal_height: 15
+    title: "Setup"
+    help_topic: "plugin_mines/README.md#setup"
+
+    Label:
+        x: 3
+        y: 2
+        width: 20
+        text: "~F~ield"
+        link: fields
+
+    RadioButtons:
+        id: fields
+        x: 3
+        y: 3
+        width: 46
+        height: 4
+        items: ["~B~eginner: 9 × 9, 10 mines", "~I~ntermediate: 16 × 16, 40 mines", "~E~xpert: 30 × 16, 99 mines", "C~u~stom:"]
+
+    Field:
+        id: custom_width
+        x: 8
+        y: 7
+        width: 16
+        label_text: "~W~idth"
+        label_width: 9
+
+    Field:
+        id: custom_height
+        x: 26
+        y: 7
+        width: 16
+        label_text: "~H~eight"
+        label_width: 9
+
+    Field:
+        id: custom_mines
+        x: 8
+        y: 8
+        width: 16
+        label_text: "~M~ines"
+        label_width: 9
+
+    CheckBoxes:
+        id: options
+        x: 3
+        y: 10
+        width: 46
+        height: 1
+        items: ["~Q~uestion marks"]
+        tooltips: ["A flag's second right-click makes it a question mark"]

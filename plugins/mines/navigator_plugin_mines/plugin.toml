@@ -1,0 +1,15 @@
+# What the plugin is; Navigator reads it without importing the code.
+id = "mines"
+name = "Mines"
+version = "0.1.0"
+api = 1
+entry = "navigator_plugin_mines:MinesPlugin"
+description = "The minefield game in a window off the system menu: three fields and a custom one, mouse and keyboard, best times kept."
+homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/mines"
+license = "MIT"
+
+# What "remove with its data" deletes: its [plugin_mines] settings, its best times and its key table.
+[data]
+settings = true
+tables = true
+keybindings = true
