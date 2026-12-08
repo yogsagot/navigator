@@ -1,0 +1,15 @@
+# What the plugin is; Navigator reads it without importing the code.
+id = "httpindex"
+name = "HTTP directories"
+version = "0.1.0"
+api = 1
+entry = "navigator_plugin_httpindex:HttpIndexPlugin"
+description = "A web server's directory listings (http://, https://) as a read-only panel: browse, view, copy out."
+homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/httpindex"
+license = "MIT"
+
+# What "remove with its data" deletes: nothing -- it keeps no settings, tables or keys.
+[data]
+settings = false
+tables = false
+keybindings = false

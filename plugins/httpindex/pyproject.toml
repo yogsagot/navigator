@@ -1,0 +1,28 @@
+# The httpindex plugin as a distribution: `python -m build --wheel` here makes its wheel.  Not part of Navigator's own
+# packages; .github/workflows/plugin-index.yml builds it and publishes it with the plugin index.
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "navigator-plugin-httpindex"
+version = "0.1.0"
+description = "HTTP directories for Navigator: web servers' directory listings as a read-only drive"
+license = "MIT"
+requires-python = ">=3.12"
+# Never navigator-fm: a plugin runs inside Navigator.  The standard library reads every format.
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/httpindex"
+
+# How Navigator finds it when it is pip-installed beside Navigator.
+[project.entry-points."navigator.plugins"]
+httpindex = "navigator_plugin_httpindex:HttpIndexPlugin"
+
+[tool.setuptools.packages.find]
+include = ["navigator_plugin_httpindex*"]
+
+# What is not Python: the manifest, catalogues, help.
+[tool.setuptools.package-data]
+"*" = ["plugin.toml", "*.nml", "*.pyi", "locales/*.toml", "docs/**/*.md", "styles/*.nss"]
