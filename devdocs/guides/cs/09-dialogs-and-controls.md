@@ -1,0 +1,342 @@
+<!-- source: 6b5688c2e2ed -->
+# Dialogová okna a ovládací prvky
+
+Dialogové okno je [`Dialog`](../../reference/navml/widgets/dialog/dialog/dialog.md#dialog): modální okno v rámečku,
+vystředěné, s řadou tlačítek a s odpovědí. Tato stránka jedno sestaví, spustí a přečte, co odpoví.
+
+## Dialogové okno ve značkování
+
+```nml
+from navml.widgets.dialog.check_boxes import CheckBoxes
+from navml.widgets.dialog.dialog import Dialog
+from navml.widgets.dialog.field import Field
+from navml.widgets.dialog.label import Label
+from navml.widgets.dialog.radio_buttons import RadioButtons
+
+#: Find files by name.
+FindDialog(Dialog):
+    modal_width: 50
+    modal_height: 13
+    title: "Find files"
+    help_topic: "find.md"
+
+    Field:
+        id: mask
+        y: 2
+        anchors:
+            left: 2
+            right: 2
+        label_text: "~M~ask"
+        label_width: 8
+        history_id: "find_mask"
+
+    CheckBoxes:
+        id: options
+        y: 4
+        height: 2
+        anchors:
+            left: 2
+            right: 2
+        items: ["~C~ase sensitive", "~H~idden files"]
+
+    Label:
+        x: 2
+        y: 7
+        width: 12
+        text: "~W~here"
+        link: where
+
+    RadioButtons:
+        id: where
+        x: 14
+        y: 7
+        height: 1
+        anchors:
+            right: 2
+        items: ["~H~ere", "~E~verywhere"]
+```
+
+```python
+# find_dialog.py
+from typing import Any
+
+from navml.widgets.dialog.dialog import Dialog
+
+
+class FindDialog(Dialog):
+    def accept(self) -> Any:
+        """What OK answers: the mask, the two options and where to look."""
+        return (
+            self.mask.value,
+            bool(self.options.value & 1),
+            bool(self.options.value & 2),
+            ("here", "everywhere")[self.where.value],
+        )
+```
+
+- `modal_width`/`modal_height` určují velikost okna; základní třída ho vystředí.
+- Bez řádku `buttons:` ukazuje dialog dole tlačítka OK a Storno.
+- Tab prochází ovládacími prvky v pořadí stromu, vlastní tlačítka dialogu nakonec. Alt+písmeno přejde na ovládací
+  prvek, jehož popisek dané písmeno označuje znaky `~`.
+
+## Ovládací prvky
+
+| Ovládací prvek | Co obsahuje |
+|---|---|
+| [`StaticText`](../../reference/navml/widgets/dialog/static_text/static_text.md#statictext) | `text`, zalomený při `wrap: True`; nikdy nedostane fokus |
+| [`Label`](../../reference/navml/widgets/dialog/label/label.md#label) | popisek, jehož písmeno `~X~` přesune fokus na jeho `link` |
+| [`InputLine`](../../reference/navml/widgets/dialog/input_line/input_line.md#inputline) | jeden řádek textu, `value`; `password: True` zobrazuje `*` |
+| [`Field`](../../reference/navml/widgets/dialog/field/field.md#field) | `Label`, `InputLine` a volitelné tlačítko historie v jednom řádku; `value`, `label_text`, `label_width`, `history_id` |
+| [`CheckBoxes`](../../reference/navml/widgets/dialog/check_boxes/check_boxes.md#checkboxes) | `items`; `value` je množina bitů, bit *i* pro položku *i* |
+| [`RadioButtons`](../../reference/navml/widgets/dialog/radio_buttons/radio_buttons.md#radiobuttons) | `items`; `value` je index vybrané položky |
+| [`Button`](../../reference/navml/widgets/dialog/button/button.md#button) | `text`, `default`, `command`; vysílá `ClickEvent` |
+| [`ListViewer`](../../reference/navml/widgets/dialog/list_viewer/list_viewer.md#listviewer) | `items` a `cursor` |
+
+Jednořádkové ovládací prvky (`Label`, `InputLine`, `Field`, `StaticText`) jsou ve výchozím stavu vysoké jeden řádek;
+`height: 1` u nich nepište.
+
+### Historie
+
+`history_id` u prvku `Field` přidá tlačítko `▐↓▌`, které rozbalí řádky dříve zadané do polí se stejným id. OK řádek
+zaznamená, Storno ne. Id jsou obyčejné řetězce sdílené mezi dialogovými okny:
+
+```nml
+from navml.widgets.dialog.dialog import Dialog
+from navml.widgets.dialog.field import Field
+
+GotoDialog(Dialog):
+    modal_width: 40
+    modal_height: 8
+    title: "Go to"
+
+    Field:
+        id: target
+        y: 2
+        anchors:
+            left: 2
+            right: 2
+        label_text: "~D~irectory"
+        label_width: 11
+        history_id: "goto"
+```
+
+Pevný seznam místo historie: nastavte poli `choices` z Pythonu (`self.target.choices = ["/", "/tmp"]`).
+
+## Tlačítka
+
+`buttons:` vybírá řadu tlačítek, kterou dialog ukazuje:
+
+| `buttons` | Řada | Odpovědi |
+|---|---|---|
+| `"ok"` | OK | `accept()` |
+| `"ok-cancel"` (výchozí) | OK, Storno | `accept()`, `None` |
+| `"ok-cancel-help"` | OK, Storno, Nápověda | jako výše |
+| `"yes-no"` | Ano, Ne | `True`, `False`; Esc `None` |
+| `"yes-no-cancel"` | Ano, Ne, Storno | `True`, `False`, `None` |
+| `"none"` | nic | cokoli řeknou vlastní tlačítka dialogu |
+
+Jiná tlačítka: napište `buttons: "none"`, vložte vlastní tlačítka do
+[`ButtonRow`](../../reference/navml/widgets/dialog/button_row/button_row.md#buttonrow) a vyjmenujte je v `buttons_row`,
+aby byla v pořadí tabulátoru poslední.
+
+```nml
+from navml.widgets.dialog.button import Button
+from navml.widgets.dialog.button_row import ButtonRow
+from navml.widgets.dialog.commands import Help
+from navml.widgets.dialog.dialog import Dialog
+
+OverwriteQuery(Dialog):
+    modal_width: 46
+    modal_height: 8
+    title: "File exists"
+    prompt: "Overwrite the file?"
+    buttons: "none"
+    buttons_row: (overwrite, skip, cancel_all, helper)
+
+    ButtonRow:
+        anchors:
+            left: 0
+            right: 0
+            bottom: 2
+
+        Button:
+            id: overwrite
+            text: "~O~verwrite"
+            default: True
+            on_click: root.close("overwrite")
+
+        Button:
+            id: skip
+            text: "~S~kip"
+            on_click: root.close("skip")
+
+        Button:
+            id: cancel_all
+            text: "Cancel"
+            on_click: root.close(None)
+
+        Button:
+            id: helper
+            text: "Help"
+            command: Help
+```
+
+- `default: True` je tlačítko, které stiskne Enter, ať je fokus kdekoli.
+- `command:` způsobí, že tlačítko místo vyslání kliknutí požádá o příkaz, jako by to udělala jeho klávesa.
+- `prompt` je zpráva nad tlačítky; zobrazuje se, jen dokud není prázdná.
+
+## Spuštění dialogového okna
+
+[`Dialog.execute()`](../../reference/navml/widgets/dialog/dialog/dialog.md#dialogexecute) dialog zobrazí a po jeho
+zavření vrátí odpověď. **Obsluha ho spustí a vrátí se; nikdy na něj nečeká (await)**, protože obsluha drží smyčku,
+která by dialog vykreslila. `execute()` vyvolá výjimku, pokud se o to pokusíte.
+
+```python
+from navkit.commands import Command
+from navkit.widget import Widget
+
+
+class FindFiles(Command):
+    title = "Find"
+
+
+class Browser(Widget):
+    async def on_find_files(self, event: FindFiles) -> bool:
+        self.spawn(self.find())          # start it; do not await it here
+        return True
+
+    async def find(self) -> None:
+        from mypackage.find_dialog import FindDialog
+
+        answer = await FindDialog().execute(self.application)
+        if answer is None:               # Cancel, Esc or the close icon
+            return
+        mask, case, hidden, where = answer
+        ...
+```
+
+Okno se zprávou nepotřebuje vlastní dokument:
+
+```python
+from navkit.i18n import tr
+from navml.widgets import Dialog
+
+
+async def confirm_delete(app, name: str) -> bool:
+    answer = await Dialog(
+        title=tr("Delete"),
+        prompt=tr("Delete {name}?").format(name=name),
+        buttons="yes-no",
+    ).execute(app)
+    return answer is True
+```
+
+## Dialogové okno sestavené v Pythonu, spuštěné bez obrazovky
+
+Totéž funguje úplně bez značkování. Potomci dialogového okna si ponechají geometrii, kterou dostanou:
+
+<!-- test -->
+```python
+from navkit.application import Application
+from navkit.events import KeyEvent
+from navkit.widget import Widget
+from navml.widgets import CheckBoxes, Dialog, Field
+from navigator.testing import FakeTerminal, Until, run_app
+
+
+class AskName(Dialog):
+    def __init__(self, **kwargs) -> None:
+        super().__init__(title="Name", modal_width=40, modal_height=9, **kwargs)
+        self.name_field = Field(parent=self, x=2, y=2, width=36, label_text="~N~ame", label_width=6)
+        self.upper = CheckBoxes(parent=self, x=2, y=4, width=36, height=1, items=["~U~pper case"])
+
+    def accept(self):
+        text = self.name_field.value
+        return text.upper() if self.upper.value & 1 else text
+
+
+answers = []
+
+
+async def ask(app: Application) -> None:
+    answers.append(await AskName().execute(app))
+
+
+app = Application(Widget(), terminal=FakeTerminal(60, 16))
+run_app(app, [
+    lambda app: app.spawn(ask(app)),
+    *[KeyEvent(key=c, char=c) for c in "ada"],
+    KeyEvent(key="u", alt=True),        # Alt+U ticks "Upper case"
+    KeyEvent(key="enter"),              # the default button: OK
+    Until(lambda app: answers),
+])
+assert answers == ["ADA"]
+```
+
+## Ověření
+
+[`valid()`](../../reference/navml/widgets/dialog/dialog/dialog.md#dialogvalid) se volá dříve, než OK dialog zavře.
+Vraťte False, aby zůstal otevřený s tím, co uživatel zadal; důvod sdělte sami.
+
+```python
+from typing import Any
+
+from navml.widgets.dialog.dialog import Dialog
+
+
+class PortDialog(Dialog):
+    def valid(self) -> bool:
+        text = self.port.value.strip()
+        if text.isdigit() and 0 < int(text) < 65536:
+            return True
+        self.prompt = "A port is a number from 1 to 65535."
+        self.port.entry.focus()
+        return False
+
+    def accept(self) -> Any:
+        return int(self.port.value)
+```
+
+Dotaz před zavřením (Esc, ikona zavření, kliknutí mimo) zajišťují
+[`must_ask()`](../../reference/navml/widgets/dialog/dialog/dialog.md#dialogmust_ask) a
+[`ask_to_close()`](../../reference/navml/widgets/dialog/dialog/dialog.md#dialogask_to_close), stejná dvojice, jakou má
+okno (viz [Okna a nabídky](10-windows-and-menus.md#dotaz-před-zavřením)).
+
+Z Pythonu dialog zavře s danou odpovědí
+[`close(result)`](../../reference/navml/widgets/dialog/dialog/dialog.md#dialogclose).
+
+## Čtyři pravidla
+
+- **Obsluha dialogové okno spouští, nečeká na ně.** `self.spawn(self.work())`, pak `await dialog.execute()`
+  uvnitř `work`.
+- **Geometrie dialogového okna je navázaná.** Nastavujte `modal_width`/`modal_height`, nikdy `width`/`height`:
+  doslovná velikost se při zobrazení dialogu přepíše na celou obrazovku a přiřazení přes vazbu základní třídy vyvolá
+  výjimku.
+- **Ovládací prvky odvozeného dialogu jsou ve stromu za tlačítky jeho základní třídy.** `Dialog` přesouvá svá
+  tlačítka na konec pořadí tabulátoru; dialog s vlastními tlačítky je vyjmenuje v `buttons_row`.
+- **Efekty patří do `mounted()`, ne do `__init__`**, protože dialog se při zavření odstraní a tím se jeho efekty
+  zruší.
+
+## Rozvržení
+
+Rozvržení rozmisťuje své potomky; ti nedostávají `x`/`y`/`anchors`. Každý potomek si o místo řekne stylovými
+nápovědami: `basis` (buňky), `grow` (podíl ze zbylého místa, ve výchozím stavu 1).
+
+```nml
+from navml.widgets.dialog.list_viewer import ListViewer
+from navml.widgets.layout.horizontal_layout import HorizontalLayout
+
+TwoLists(HorizontalLayout):
+    spacing: 1
+
+    ListViewer:
+        id: left
+        style:
+            basis: 20
+            grow: 0
+
+    ListViewer:
+        id: right
+```
+
+`HorizontalLayout`, `VerticalLayout`, `GridLayout`, `DockLayout` a `StackLayout` jsou v `navml/widgets/layout/`.

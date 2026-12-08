@@ -83,7 +83,7 @@ def test_marked_blocks_run(page, tmp_path, monkeypatch):
             exec(compile(textwrap.dedent(code), f"{page.name}:{line}", "exec", dont_inherit=True), module.__dict__)
 
 
-@pytest.mark.parametrize("page", PAGES, ids=lambda p: p.name)
+@pytest.mark.parametrize("page", PAGES, ids=lambda p: f"{p.parent.name}/{p.name}")
 def test_links_land(page):
     text = page.read_text(encoding="utf-8")
     text = re.sub(r"^```.*?^```", "", text, flags=re.M | re.S)
@@ -94,6 +94,10 @@ def test_links_land(page):
             continue
         path, _, anchor = href.partition("#")
         target = (page.parent / path).resolve() if path else page
+        if (not target.exists() and page in TRANSLATED and target.parent == page.parent.resolve()
+                and (guides.ENGLISH / target.name).is_file()):
+            target = guides.ENGLISH / target.name  # not translated yet: English stands in, as on the site
+            anchor = ""  # an English anchor into it is then English's, which the English page's test checks
         if not target.exists():
             broken.append(href)
         elif anchor and target.suffix == ".md" and anchor not in anchors(target):

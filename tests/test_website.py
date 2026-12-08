@@ -104,6 +104,6 @@ def test_the_guides_are_built_in_each_language_and_the_reference_once(built):
     hebrew = sorted(p.name for p in (out / "dev" / "guides" / "he").glob("*.html"))
     assert english == hebrew and "index.html" in english
     page = (out / "dev" / "guides" / "he" / "03-widgets.html").read_text(encoding="utf-8")
-    assert 'class="note"' in page and 'dir="rtl"' in page  # English standing in, in the Hebrew frame
+    assert 'dir="rtl"' in page and 'class="note"' not in page  # the Hebrew translation, current
     assert (out / "dev" / "reference" / "index.html").is_file()
     assert not (out / "dev" / "reference" / "he").exists()
