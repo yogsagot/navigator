@@ -976,6 +976,7 @@ def write_page(out: Path, page: Page, *, language: Language, tree: str, previous
         for number, caption, href, rel in keys
     )
     text_language = ENGLISH if page.fallback or page.site else language
+    source_path = page.source.resolve().relative_to(ROOT).as_posix()  # the Markdown shown, English when standing in
     rendered = TEMPLATE.substitute(
         lang=language.tag,
         dir="rtl" if language.rtl else "ltr",
@@ -1000,6 +1001,8 @@ def write_page(out: Path, page: Page, *, language: Language, tree: str, previous
         menu_reference=hot(language.reference),
         reference=link(DEV / "reference" / "index.html"),
         github=GITHUB,
+        source_url=html.escape(f"{GITHUB}/blob/master/{source_path}"),
+        source_path=html.escape(source_path),
         menu_language=hot(language.language),
         languages=languages,
         tree_title=html.escape(language.contents),
