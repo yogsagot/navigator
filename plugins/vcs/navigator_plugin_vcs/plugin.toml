@@ -1,0 +1,15 @@
+# What the plugin is; Navigator reads it without importing the code.
+id = "vcs"
+name = "Version control"
+version = "0.1.0"
+api = 1
+entry = "navigator_plugin_vcs:VcsPlugin"
+description = "Mercurial, Subversion and Jujutsu status letters in the panels, as git's are."
+homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/vcs"
+license = "MIT"
+
+# What "remove with its data" deletes: its [plugin_vcs] settings; it keeps no tables or keys.
+[data]
+settings = true
+tables = false
+keybindings = false
