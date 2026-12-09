@@ -107,3 +107,13 @@ def check(path: Path, *, load: bool=True) -> Report
 ```
 
 What `this module`'s docstring lists, for the project or package at *path*.
+
+### `_stylesheets()`
+
+```python
+def _stylesheets(names: list[str], report: Report) -> None
+```
+
+The sheets the plugin registered, each parsed after the default theme's, as Navigator reads them --
+with the plugin's widgets imported, so a property is checked against what they declare.  One that will
+not parse is left out at the start (and logged), so the plugin's windows would come up unstyled.

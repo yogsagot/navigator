@@ -368,8 +368,10 @@ def _catalogues(package: Path, report: Report) -> None:
 
 
 def _load(package: Path, manifest: manifests.Manifest, report: Report) -> None:
+    from navigator.lib.appearance import scheme
     from navigator.lib.plugins import Plugins
 
+    before = set(scheme.PLUGIN_SHEETS)
     found = Plugins.discover(folder=package.parent, entry_points=[])
     found.items = [record for record in found.items if record.source == str(package)]
     found.register()
@@ -378,4 +380,28 @@ def _load(package: Path, manifest: manifests.Manifest, report: Report) -> None:
         report.errors.append(f"loading: {record.error if record is not None else 'not found'}")
     else:
         report.passed.append("loading: imported, registered and taken away again")
+        _stylesheets([name for name in scheme.PLUGIN_SHEETS if name not in before], report)
     asyncio.run(found.stop(None))
+
+
+def _stylesheets(names: list[str], report: Report) -> None:
+    """The sheets the plugin registered, each parsed after the default theme's, as Navigator reads them --
+    with the plugin's widgets imported, so a property is checked against what they declare.  One that will
+    not parse is left out at the start (and logged), so the plugin's windows would come up unstyled."""
+    from navkit.stylesheet import StylesheetError, load
+    from navigator.lib.appearance import scheme
+
+    scheme._import_widgets()
+    base = [scheme._source(item) for item in (scheme.SCHEME_PATH, scheme.ATTRIBUTES_PATH,
+                                              scheme.theme_path(scheme.DEFAULT_THEME))]
+    for name in names:
+        source = scheme.PLUGIN_SHEETS[name]
+        try:
+            text = source.read_text(encoding="utf-8") if isinstance(source, Path) else source
+            load([*base, (name, text)])
+        except OSError as error:
+            report.errors.append(f"stylesheet {name}: {error}")
+        except StylesheetError as error:
+            report.errors.append(f"stylesheet: {error}")
+        else:
+            report.passed.append(f"stylesheet {name}: read with the default theme")

@@ -75,6 +75,19 @@ def test_check_loads_it_and_says_why_it_would_not(project):
     assert authoring.check(project, load=False).ok
 
 
+def test_check_reads_each_stylesheet_with_the_theme_as_navigator_would(project):
+    # An unclosed comment left out the cron plugin's whole sheet at every start, and nothing checked it.
+    styles = project / "navigator_plugin_hello" / "styles"
+    styles.mkdir()
+    sheet = styles / "hello.nss"
+    sheet.write_text("Dialog Button { fg: $dialog-label-normal-fg }\n", encoding="utf-8")
+    report = authoring.check(project)
+    assert report.ok and any("plugin_hello_hello: read with the default theme" in each for each in report.passed)
+    sheet.write_text("/* an unclosed comment,\nDialog Button { dim: true }\n", encoding="utf-8")
+    report = authoring.check(project)
+    assert any(each.startswith("stylesheet: plugin_hello_hello:") for each in report.errors)
+
+
 def test_check_counts_each_catalogues_gaps(project):
     locales = project / "navigator_plugin_hello" / "locales"
     (locales / "lv.toml").write_text('[meta]\nname = "Latviešu"\n[strings]\n"Hello world" = "Sveika pasaule"\n')

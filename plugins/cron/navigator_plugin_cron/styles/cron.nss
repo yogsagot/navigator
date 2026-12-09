@@ -12,5 +12,5 @@ CronWindow ScrollBar                          { fg: $dialog-scroll-bar-page-fg; 
 CronWindow ScrollBar::arrow,
 CronWindow ScrollBar::thumb                   { fg: $dialog-scroll-bar-icons-fg; bg: $dialog-scroll-bar-icons-bg; bold: $dialog-scroll-bar-icons-bold; dim: $dialog-scroll-bar-icons-dim; italic: $dialog-scroll-bar-icons-italic; underline: $dialog-scroll-bar-icons-underline; reverse: $dialog-scroll-bar-icons-reverse }
 
-/* Utilities > System monitor, not DN's: a dialog's frame as Process list's,
+/* A job with no next run (a disabled timer, an @reboot line): faint. */
 CronWindow CronList::row.idle               { dim: true }

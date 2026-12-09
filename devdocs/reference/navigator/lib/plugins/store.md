@@ -330,7 +330,10 @@ def environment() -> dict[str, str]
 ```
 
 The distributions Navigator's Python has, by canonical name: its own
-dependencies, what pip put there.
+dependencies, what pip put there.  Its `site-packages` only: a plugin
+this store installed puts its own `lib/` on `sys.path` when it loads,
+and reading that too would take the running plugin (and the libraries it
+brought) for a pip install -- refusing to update it.
 
 ### `_satisfies()`
 

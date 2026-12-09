@@ -399,13 +399,17 @@ def set_enabled(plugin_id: str, enabled: bool, settings_path: Path, live: Any = 
 
 def environment() -> dict[str, str]:
     """The distributions Navigator's Python has, by canonical name: its own
-    dependencies, what pip put there."""
+    dependencies, what pip put there.  Its ``site-packages`` only: a plugin
+    this store installed puts its own ``lib/`` on ``sys.path`` when it loads,
+    and reading that too would take the running plugin (and the libraries it
+    brought) for a pip install -- refusing to update it."""
     import importlib.metadata
 
+    from navigator.lib.plugins import _site_packages
     from navigator.lib.plugins.wheel import canonical
 
     found: dict[str, str] = {}
-    for distribution in importlib.metadata.distributions():
+    for distribution in importlib.metadata.distributions(path=_site_packages()):
         name = distribution.metadata["Name"]
         if name:
             found.setdefault(canonical(name), distribution.version)

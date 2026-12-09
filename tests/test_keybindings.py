@@ -121,7 +121,9 @@ from pathlib import Path
 from navigator.__main__ import Navigator
 from navigator.lib.config import keybindings
 from navkit.commands import key_table
+from navigator.lib.system import errorlog
 
+errorlog.PATH = Path(sys.argv[2])
 warnings = keybindings.load(Navigator, Path(sys.argv[1]))
 before = {name: name in sys.modules for name in (
     "navigator.widgets.viewer.file_window", "navigator.widgets.editor.edit_window")}
@@ -130,7 +132,8 @@ from navigator.widgets.editor.edit_window import EditWindow
 viewer, window = key_table(FileWindow), key_table(EditWindow)
 print(json.dumps({"warnings": warnings, "before": before,
                   "viewer": {key: viewer[key].__name__ for key in ("ctrl+l", "ctrl+enter") if key in viewer},
-                  "window_f6": "ctrl+f6" in window}))
+                  "window_f6": "ctrl+f6" in window,
+                  "logged": errorlog.PATH.read_text() if errorlog.PATH.exists() else ""}))
 """
 
 
@@ -144,8 +147,9 @@ def test_a_window_not_opened_yet_is_not_imported_for_its_keys(tmp_path):
     import sys
 
     file = tmp_path / "keybindings.ini"
-    file.write_text("[viewer]\nsearch_again = ctrl+l\n\n[edit_window]\ncont_search = shift+f7, ctrl+l\n")
-    run = subprocess.run([sys.executable, "-c", _UNIMPORTED, str(file)],
+    file.write_text("[manager]\nmake_directory = f7, shift+f7\n\n"
+                    "[viewer]\nsearch_again = ctrl+l\n\n[edit_window]\ncont_search = shift+f7, ctrl+l\n")
+    run = subprocess.run([sys.executable, "-c", _UNIMPORTED, str(file), str(tmp_path / "errors.log")],
                          capture_output=True, text=True, check=True)
     result = json.loads(run.stdout)
     assert result["warnings"] == []
@@ -153,6 +157,8 @@ def test_a_window_not_opened_yet_is_not_imported_for_its_keys(tmp_path):
                                 "navigator.widgets.editor.edit_window": False}
     assert set(result["viewer"]) == {"ctrl+l"}  # the file's line, read late
     assert result["window_f6"]  # a line left out: the default
+    # A section read late reads itself alone: the file's others were the start's ("[manager]: no such section").
+    assert result["logged"] == ""
 
 
 def test_what_will_not_do_is_a_warning_and_the_default(tmp_path):

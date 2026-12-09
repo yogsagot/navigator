@@ -577,7 +577,9 @@ def _read_later(file: Path, parser: configparser.ConfigParser, name: str, title:
 
     def make(cls: type) -> None:
         section = Section(name, title, cls)
-        assignments, warnings = read(file, [section], parser=parser)
+        # This section alone: the file's others were read at the start, and are no strangers to it.
+        others = [other for other in parser.sections() if other != name]
+        assignments, warnings = read(file, [section], parser=parser, skip=others)
         apply([section], assignments)
         if warnings:
             from navigator.lib.system import errorlog

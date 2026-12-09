@@ -196,6 +196,16 @@ def test_a_newer_version_is_active_and_the_old_one_goes_at_the_next_start(tmp_pa
     assert not (store.base() / "alpha" / "1.0").exists() and (store.base() / "alpha" / "1.1").is_dir()
 
 
+def test_a_running_plugin_updates_though_its_own_lib_is_on_sys_path(tmp_path, monkeypatch):
+    # Loading a store plugin puts its lib/ on sys.path; its .dist-info there is not a pip install, and the
+    # update was refused as "installed in Navigator's Python already (pip)".
+    store.install_wheels(plugin_wheel(tmp_path / "1", "alpha", "1.0"), have={})
+    monkeypatch.syspath_prepend(str(store.find("alpha").lib))
+    assert "navigator-plugin-alpha" not in store.environment()
+    assert store.install_wheels(plugin_wheel(tmp_path / "2", "alpha", "1.1")).record.version == "1.1"
+    assert store.find("alpha").version == "1.1"
+
+
 def test_removal_waits_for_the_next_start_and_a_purge_takes_exactly_the_plugins_data(tmp_path):
     from navigator.settings import cache_dir, data_dir
 

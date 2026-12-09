@@ -218,6 +218,10 @@ is why it is at the top level and not under `navigator/`.
   First frame on a pty measured against the commit before the plugin work: 267-283 ms before, 269-280 ms after
   (medians of 9, noise ~15 ms).
   A cached entry point is loaded by `_Point.load` (`module:attr`), without `importlib.metadata`.
+- **Anything asking what "Navigator's Python has" reads `site-packages` only**: `store.environment()` too, the
+  versions an install checks against. Reading all of `sys.path` took a running store plugin for a pip install and
+  refused its update (*installed in Navigator's Python already (pip)*), and counted other plugins' bundled
+  libraries as Navigator's own (2026-12-09).
 - **Entry points are read from `site-packages` only** (`importlib.metadata.distributions(path=_site_packages())`),
   the same directories the cache's stamp watches. A store plugin's `lib/` holds its `.dist-info` and goes on
   `sys.path` when it loads, so reading the whole `sys.path` cached each loaded store plugin as a pip one too; the next
