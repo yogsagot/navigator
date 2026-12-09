@@ -138,7 +138,7 @@ class KlondikeWindow(Window, _Component):
         _w2.command = KlondikeFinish    # klondike_window.nml:69
         _w2.key = 'F3'    # klondike_window.nml:69
 
-        _w3.text = _bind(lambda _o: _tr('~U~ndo'), yielding=True)    # klondike_window.nml:70
+        _w3.text = _bind(lambda _o: _tr('~U~ndo move'), yielding=True)    # klondike_window.nml:70
         _w3.command = KlondikeUndo    # klondike_window.nml:70
         _w3.key = 'Ctrl-Z'    # klondike_window.nml:70
 

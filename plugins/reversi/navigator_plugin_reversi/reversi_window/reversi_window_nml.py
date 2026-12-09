@@ -125,7 +125,7 @@ class ReversiWindow(Window, _Component):
         _w1.command = NewReversi    # reversi_window.nml:66
         _w1.key = 'F2'    # reversi_window.nml:66
 
-        _w2.text = _bind(lambda _o: _tr('~U~ndo'), yielding=True)    # reversi_window.nml:67
+        _w2.text = _bind(lambda _o: _tr('~U~ndo move'), yielding=True)    # reversi_window.nml:67
         _w2.command = ReversiUndo    # reversi_window.nml:67
         _w2.key = 'Ctrl-Z'    # reversi_window.nml:67
 

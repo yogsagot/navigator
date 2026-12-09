@@ -64,7 +64,7 @@ ReversiWindow(Window):
     SubMenu: text='~G~ame', after='File'
         id: game_menu
         MenuItem: text='~N~ew', command=NewReversi, key='F2'
-        MenuItem: text='~U~ndo', command=ReversiUndo, key='Ctrl-Z'
+        MenuItem: text='~U~ndo move', command=ReversiUndo, key='Ctrl-Z'
         MenuLine:
         MenuItem: text='~R~ecord', command=ReversiRecordShow, key='F4'
         MenuItem: text='~S~etup', command=ReversiSetup, key='F5'

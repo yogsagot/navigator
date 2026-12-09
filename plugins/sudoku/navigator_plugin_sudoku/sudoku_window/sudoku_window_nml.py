@@ -166,7 +166,7 @@ class SudokuWindow(Window, _Component):
         _w3.command = SudokuCheck    # sudoku_window.nml:78
         _w3.key = 'F6'    # sudoku_window.nml:78
 
-        _w5.text = _bind(lambda _o: _tr('~U~ndo'), yielding=True)    # sudoku_window.nml:80
+        _w5.text = _bind(lambda _o: _tr('~U~ndo move'), yielding=True)    # sudoku_window.nml:80
         _w5.command = SudokuUndo    # sudoku_window.nml:80
         _w5.key = 'Ctrl-Z'    # sudoku_window.nml:80
 

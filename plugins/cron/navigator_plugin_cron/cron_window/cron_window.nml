@@ -106,7 +106,7 @@ CronWindow(Window):
         MenuItem: text='~R~e-read', command=Rescan, key='Ctrl-R'
         MenuLine:
         MenuItem: text='~N~ew job...', command=CronNew, key='Ins'
-        MenuItem: text='~E~dit', command=CronEdit, key='F4'
+        MenuItem: text='~E~dit job', command=CronEdit, key='F4'
         MenuItem: text='~L~og', command=CronLog, key='F3'
         MenuItem: text='R~u~n now', command=CronRunNow, key='F5'
         MenuLine:

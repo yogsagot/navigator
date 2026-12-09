@@ -77,7 +77,7 @@ SudokuWindow(Window):
         MenuItem: text='~H~int', command=SudokuHint, key='F3'
         MenuItem: text='Chec~k~', command=SudokuCheck, key='F6'
         MenuLine:
-        MenuItem: text='~U~ndo', command=SudokuUndo, key='Ctrl-Z'
+        MenuItem: text='~U~ndo move', command=SudokuUndo, key='Ctrl-Z'
         MenuItem: text='~R~edo', command=SudokuRedo, key='Ctrl-Y'
         MenuItem: text='~P~encil mode', command=SudokuPencil, key='Ins'
         MenuLine:

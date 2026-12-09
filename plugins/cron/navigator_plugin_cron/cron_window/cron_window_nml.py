@@ -250,7 +250,7 @@ class CronWindow(Window, _Component):
         _w3.command = CronNew    # cron_window.nml:108
         _w3.key = 'Ins'    # cron_window.nml:108
 
-        _w4.text = _bind(lambda _o: _tr('~E~dit'), yielding=True)    # cron_window.nml:109
+        _w4.text = _bind(lambda _o: _tr('~E~dit job'), yielding=True)    # cron_window.nml:109
         _w4.command = CronEdit    # cron_window.nml:109
         _w4.key = 'F4'    # cron_window.nml:109
 

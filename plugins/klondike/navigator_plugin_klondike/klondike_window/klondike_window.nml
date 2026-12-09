@@ -67,7 +67,7 @@ KlondikeWindow(Window):
         id: game_menu
         MenuItem: text='~N~ew deal', command=NewKlondike, key='F2'
         MenuItem: text='~P~lay off the rest', command=KlondikeFinish, key='F3'
-        MenuItem: text='~U~ndo', command=KlondikeUndo, key='Ctrl-Z'
+        MenuItem: text='~U~ndo move', command=KlondikeUndo, key='Ctrl-Z'
         MenuLine:
         MenuItem: text='~R~ecord', command=KlondikeRecordShow, key='F4'
         MenuItem: text='~S~etup', command=KlondikeSetup, key='F5'
