@@ -218,8 +218,8 @@ class PluginsDialog(Dialog):
         await self._installing(source, lambda: cli.install_from(source))
 
     async def open_catalogue(self) -> None:
-        """*Catalogue...*: the plugin index read, and the plugin chosen from it installed for the next start.
-        """
+        """*Catalogue...*: the plugin index read, and the catalogue over it, which installs and updates for the
+        next start itself; once it is closed the list is read again, the cursor on the last plugin it installed."""
         from navigator.lib.plugins import index, store
         from navigator.widgets.setup.plugin_catalogue_dialog import PluginCatalogueDialog
 
@@ -231,10 +231,11 @@ class PluginsDialog(Dialog):
             return
         have = {each.id: each.version for each in await asyncio.to_thread(store.installed)}
         answer = await PluginCatalogueDialog(found, have).execute(app)
-        if answer is None:
-            return
-        _, plugin_id, version = answer
-        await self._installing(plugin_id, lambda: index.install(found, plugin_id, version))
+        # Read again whatever it answered: Esc closes it too, after installing.
+        await self._reread()
+        if answer:
+            self._show_plugin(answer[-1].id)
+        self.plugins.focus()
 
     async def _installing(self, what: str, work: Callable[[], Any]) -> None:
         from navigator.lib.plugins import index, store
@@ -245,23 +246,20 @@ class PluginsDialog(Dialog):
             await self._failed(error)
             return
         await self._reread()
-        record = outcome.record
-        at = next((number for number, row in enumerate(self.rows) if row.id == record.id), None)
+        self._show_plugin(outcome.record.id)
+        self.plugins.focus()
+
+    def _show_plugin(self, plugin_id: str) -> None:
+        """The cursor on *plugin_id*'s row, if it is listed."""
+        at = next((number for number, row in enumerate(self.rows) if row.id == plugin_id), None)
         if at is not None:
             self._show(at)
-        self.plugins.focus()
 
     async def _with_progress(self, caption: str, work: Callable[[], Any]) -> Any:
         """*work* on a thread, a box saying *caption* while it takes long."""
-        from navigator.lib.system.job import Job
-        from navigator.lib.system.progress import run_with_progress
-        from navigator.widgets.editor.loading import progress_box
+        from navigator.widgets.setup.plugin_catalogue_dialog.plugin_catalogue_dialog import run_with_box
 
-        job = Job()
-        job.position = job.total = 0
-        # The box's Cancel only hides it: the work (a download, a git command) has no stop to check.
-        job.cancellable = False
-        return await run_with_progress(self.application, work, job, lambda: progress_box(job, caption))
+        return await run_with_box(self.application, caption, work)
 
 
 __all__ = ["PluginsDialog", "state_text"]

@@ -9,7 +9,7 @@ Options > Plugins > Catalogue: the plugin index's plugins.
 ## Modules
 
 - [`catalogue_list`](catalogue_list.md) -- The catalogue's grid: a row a plugin of the index under column titles, as Process list's and Services' lists are (`ColumnList`), each row coloured by what it is to this Navigator -- installed, with an update, not installed, or with no release for it.
-- [`plugin_catalogue_dialog`](plugin_catalogue_dialog.md) -- The handlers behind `plugin_catalogue_dialog.nml`: the index's entries in a grid, filtered as *Find* is typed and sorted by a column's title, and the button saying what it will do to the one under the cursor.
+- [`plugin_catalogue_dialog`](plugin_catalogue_dialog.md) -- The handlers behind `plugin_catalogue_dialog.nml`: the index's entries in a grid, filtered as *Find* is typed and sorted by a column's title, the button saying what it will do to the one under the cursor -- and doing it there, the box staying open -- and *Update all*.
 
 ## Exports
 

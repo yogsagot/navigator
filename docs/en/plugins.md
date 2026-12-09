@@ -75,7 +75,11 @@ installed and how many have an update. Under the grid is the description of the 
 tags, and what is installed of it.
 
 The button beside it says what it will do: `Install` installs the newest suitable release, `Update` replaces your
-version with it, and it reads `Installed` (and does nothing) when you have the latest.
+version with it, and it reads `Installed` (and does nothing) when you have the latest. The catalogue stays open, its
+row turning *Installed*, so you can go on to the next plugin. `Update all`, at the top, updates every plugin that has
+an update, one after another under a progress bar; `Cancel` stops once the plugin being installed is done, and a
+plugin that fails is said at the end while the rest still update. What is installed runs from Navigator's next start:
+closing the catalogue goes back to the Plugins box, where `Restart now` does it.
 
 Each plugin and every library it needs is downloaded and checked against the checksum the index gives; a file that
 differs is refused. The index is signed, and Navigator checks the signature when `gpg` is installed. When the line at the

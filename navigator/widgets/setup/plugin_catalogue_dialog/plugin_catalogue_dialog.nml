@@ -10,9 +10,11 @@ from navml.widgets.dialog.static_text import StaticText
 #: what each is here (installed, an update, not installed, none for this
 #: Navigator), its id, name, category, latest release, installed version and
 #: description -- the ones of the *Category* chosen with every word typed in
-#: *Find* (in the id, name, description or tags), to install or update one.  As wide and tall as the screen allows.  Its answer is
-#: ``("install", id, version)`` -- the newest release for this Navigator,
-#: Python and machine -- or None.
+#: *Find* (in the id, name, description or tags), to install or update one
+#: -- or, with *Update all*, every one with an update -- for the next start,
+#: the box staying open.  As wide and tall as the screen allows.  Its answer
+#: is the records (``store.Installed``) of what it installed, the last one
+#: last, or None when it installed nothing.
 PluginCatalogueDialog(Dialog):
     modal_width: max(76, min(parent.width - 4, 150)) if parent is not None else 76
     modal_height: max(21, min(parent.height - 2, 40)) if parent is not None else 21
@@ -30,15 +32,26 @@ PluginCatalogueDialog(Dialog):
         text: "~F~ind"
         link: find.entry
 
+    #: What is left of the row beside *Update all*.
     Field:
         id: find
+        x: 14
         y: 1
+        width: max(10, root.width - 14 - 2 - root.update_all_button.width - 2)
         label_text: ""
         label_width: 0
         history_id: "plugin_find"
+
+    #: Every plugin with an update, updated in turn under a progress bar.  As wide as its caption needs.
+    Button:
+        id: update_all_button
+        text: "Update ~a~ll"
+        y: 1
+        width: max(14, root.caption_width(self.text) + 5)
+        height: 2
         anchors:
-            left: 14
             right: 2
+        on_click: root.spawn(root.update_all())
 
     #: All, or one category: those the index's plugins name.
     ChoiceField:
@@ -99,7 +112,7 @@ PluginCatalogueDialog(Dialog):
         anchors:
             right: 2
             bottom: 3
-        on_click: root.close(root.accept())
+        on_click: root.spawn(root.install_current())
 
     Button:
         id: done
@@ -109,4 +122,4 @@ PluginCatalogueDialog(Dialog):
         anchors:
             right: 2
             bottom: 1
-        on_click: root.close(None)
+        on_click: root.close(root.installed or None)

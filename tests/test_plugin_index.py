@@ -321,3 +321,99 @@ def test_a_wheels_address_relative_to_the_index_is_resolved_against_where_it_was
     assert index.load(path).plugins["alpha"].releases[0].url == (tmp_path / "plugins" / "wheels").as_uri() + \
         "/a-1.0-py3-none-any.whl"
 
+
+
+# -- the catalogue window installing ------------------------------------------------------------------
+
+
+def test_the_catalogue_installs_and_updates_all_and_stays_open(tmp_path):
+    from navigator.__main__ import Navigator
+    from navigator.widgets.setup.plugin_catalogue_dialog import PluginCatalogueDialog
+    from tests.conftest import FakeTerminal, Until, run_app
+
+    old = {pid: plugin_wheel(tmp_path / f"old_{pid}", pid, "1.0") for pid in ("alpha", "beta")}
+    new = {pid: plugin_wheel(tmp_path / f"new_{pid}", pid, "1.1") for pid in ("alpha", "beta", "gamma")}
+    for pid, wheel in old.items():
+        store.install_wheels(wheel, have={})
+    found = index.parse({"schema": 1, "plugins": {
+        pid: entry(release(new[pid], "1.1"), name=pid.title()) for pid in ("alpha", "beta", "gamma")}})
+    app = Navigator(tmp_path, tmp_path, terminal=FakeTerminal(120, 40))
+    seen = {}
+
+    def show(a):
+        seen["answer"] = a.spawn(PluginCatalogueDialog(found, {"alpha": "1.0", "beta": "1.0"}).execute(a))
+
+    def install_gamma(a):
+        dialog = seen["dialog"] = a.modal
+        seen["update_all_before"] = dialog.update_all_button.disabled
+        dialog.entries.cursor = [e.id for e in dialog.shown].index("gamma")
+        a.spawn(dialog.install_current())
+
+    def after_one(a):
+        dialog = a.modal
+        seen["still_open"] = dialog is seen["dialog"]
+        seen["gamma"] = (dialog.entries.status(found.plugins["gamma"]), dialog.pick.text, dialog.pick.disabled)
+        a.spawn(dialog.update_all())
+
+    def after_all(a):
+        dialog = seen["dialog"]
+        seen["statuses"] = {e.id: dialog.entries.status(e) for e in dialog.shown}
+        seen["update_all_after"] = dialog.update_all_button.disabled
+        seen["counts"] = dialog.counts.text
+        dialog.close(dialog.installed or None)
+
+    run_app(app, [show, Until(lambda a: isinstance(a.modal, PluginCatalogueDialog)), install_gamma,
+                  Until(lambda a: store.find("gamma") is not None and a.modal is seen["dialog"]
+                        and a.modal.have.get("gamma") == "1.1"), after_one,
+                  Until(lambda a: seen["dialog"].have == {"alpha": "1.1", "beta": "1.1", "gamma": "1.1"}
+                        and a.modal is seen["dialog"], timeout=10), after_all], timeout=60)
+    assert seen["update_all_before"] is False  # alpha and beta have one
+    assert seen["still_open"] and seen["gamma"] == ("installed", "Installed", True)
+    assert seen["statuses"] == {"alpha": "installed", "beta": "installed", "gamma": "installed"}
+    assert seen["update_all_after"] is True and seen["counts"] == "3 plugins, 3 installed"
+    assert {pid: store.find(pid).version for pid in ("alpha", "beta", "gamma")} == {
+        "alpha": "1.1", "beta": "1.1", "gamma": "1.1"}
+    assert [record.id for record in seen["answer"].result()] == ["gamma", "alpha", "beta"]
+
+
+def test_cancel_stops_update_all_once_the_plugin_being_installed_is_done(tmp_path, monkeypatch):
+    import threading
+
+    from navigator.__main__ import Navigator
+    from navigator.widgets.file_ops.write_win import WriteWin
+    from navigator.widgets.setup.plugin_catalogue_dialog import PluginCatalogueDialog
+    from tests.conftest import FakeTerminal, Until, run_app
+
+    for pid in ("alpha", "beta"):
+        store.install_wheels(plugin_wheel(tmp_path / f"old_{pid}", pid, "1.0"), have={})
+    new = {pid: plugin_wheel(tmp_path / f"new_{pid}", pid, "1.1") for pid in ("alpha", "beta")}
+    found = index.parse({"schema": 1, "plugins": {pid: entry(release(new[pid], "1.1"), name=pid.title())
+                                                  for pid in ("alpha", "beta")}})
+    first, go_on = threading.Event(), threading.Event()
+    real = index.install
+
+    def slow(*args, **kwargs):  # the first install waits until the box has been cancelled
+        first.set()
+        go_on.wait(5)
+        return real(*args, **kwargs)
+
+    monkeypatch.setattr(index, "install", slow)
+    app = Navigator(tmp_path, tmp_path, terminal=FakeTerminal(120, 40))
+    seen = {}
+
+    def start(a):
+        dialog = seen["dialog"] = a.modal
+        a.spawn(dialog.update_all())
+
+    def cancel(a):
+        seen["notice"] = a.modal.notice
+        a.modal.close(None)  # Cancel
+        go_on.set()
+
+    run_app(app, [lambda a: a.spawn(PluginCatalogueDialog(found, {"alpha": "1.0", "beta": "1.0"}).execute(a)),
+                  Until(lambda a: isinstance(a.modal, PluginCatalogueDialog)), start,
+                  Until(lambda a: first.is_set() and isinstance(a.modal, WriteWin)), cancel,
+                  Until(lambda a: a.modal is seen["dialog"] and seen["dialog"].installed)], timeout=30)
+    assert seen["notice"] == "Updating Alpha (1 of 2)"
+    assert [record.id for record in seen["dialog"].installed] == ["alpha"]  # beta never started
+    assert (store.find("alpha").version, store.find("beta").version) == ("1.1", "1.0")

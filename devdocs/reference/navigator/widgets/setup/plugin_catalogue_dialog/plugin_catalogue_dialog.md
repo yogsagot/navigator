@@ -5,7 +5,8 @@
 Source: [`navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py`](https://github.com/yogsagot/navigator/blob/master/navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py), [`plugin_catalogue_dialog.nml`](https://github.com/yogsagot/navigator/blob/master/navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml)
 
 The handlers behind `plugin_catalogue_dialog.nml`: the index's entries in a grid, filtered as *Find* is
-typed and sorted by a column's title, and the button saying what it will do to the one under the cursor.
+typed and sorted by a column's title, the button saying what it will do to the one under the cursor -- and doing it
+there, the box staying open -- and *Update all*.
 
 ## Classes
 
@@ -23,7 +24,8 @@ Markup: [`plugin_catalogue_dialog.nml`](https://github.com/yogsagot/navigator/bl
 **Children with an id** (attributes of the instance):
 
 - `find_caption`: `Label`
-- `find`: `Field`
+- `find`: `Field` -- What is left of the row beside *Update all*.
+- `update_all_button`: `Button` -- Every plugin with an update, updated in turn under a progress bar. As wide as its caption needs.
 - `category`: `ChoiceField` -- All, or one category: those the index's plugins name.
 - `counts`: `StaticText` -- How many are listed, and how many of them are installed.
 - `entries`: `CatalogueList` -- The whole width: the buttons are under it, beside the description.
@@ -37,6 +39,15 @@ Markup: [`plugin_catalogue_dialog.nml`](https://github.com/yogsagot/navigator/bl
 ```python
 def __init__(index: Any=None, have: dict[str, str] | None=None, **kwargs: Any) -> None
 ```
+
+#### `PluginCatalogueDialog.caption_width()`
+
+```python
+@staticmethod
+def caption_width(text: str) -> int
+```
+
+How many cells *text* takes drawn as a caption, its `~` marks gone (*Update all*'s width).
 
 #### `PluginCatalogueDialog.mounted()`
 
@@ -92,6 +103,58 @@ The index entry under the cursor, or None when none is listed.
 def accept() -> tuple[str, str, str] | None
 ```
 
-*Documented on [`Dialog.accept`](../../../../navml/widgets/dialog/dialog/dialog.md#dialogaccept):*
+What the button would do to the plugin under the cursor: `("install", id, version)`, or None.
 
-What OK means.  `True` unless a derived dialog says otherwise.
+#### `PluginCatalogueDialog.updates()`
+
+```python
+def updates() -> list[Any]
+```
+
+The index's entries with a newer usable release than the one installed, by id.
+
+#### `PluginCatalogueDialog.install_current()`
+
+```python
+async def install_current() -> None
+```
+
+*Install* or *Update*: the newest usable release of the plugin under the cursor, for the next start.
+
+#### `PluginCatalogueDialog.update_all()`
+
+```python
+async def update_all() -> None
+```
+
+*Update all*: every plugin with an update, in turn, under a progress bar; *Cancel* stops after the
+one being installed.  One that fails is said at the end, and the rest still update.
+
+#### `PluginCatalogueDialog._installed()`
+
+```python
+def _installed(records: list[Any]) -> None
+```
+
+*records* now installed: their versions in `have`, the grid's states and counts again, the
+cursor kept on its plugin.
+
+#### `PluginCatalogueDialog._said()`
+
+```python
+def _said(text: str) -> None
+```
+
+*text* in a toast, over the box.
+
+## Functions
+
+### `run_with_box()`
+
+```python
+async def run_with_box(app: Any, caption: str, work: Callable[[], Any], *, job: Any=None, refresh: Callable[[Any], None] | None=None, delay: float | None=None) -> Any
+```
+
+*work* on a thread, a box saying *caption* -- with a progress bar when *job* has a total -- while it takes
+long (at once with *delay* 0).  Without a *job* the box's Cancel only hides it: a download has no stop to
+check.  The Plugins box's reading of the index and installing from a file go through it too.

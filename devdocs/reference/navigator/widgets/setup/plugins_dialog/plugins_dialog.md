@@ -162,8 +162,16 @@ installed for the next start.
 async def open_catalogue() -> None
 ```
 
-*Catalogue...*: the plugin index read, and the plugin chosen from it installed for the next start.
-        
+*Catalogue...*: the plugin index read, and the catalogue over it, which installs and updates for the
+next start itself; once it is closed the list is read again, the cursor on the last plugin it installed.
+
+#### `PluginsDialog._show_plugin()`
+
+```python
+def _show_plugin(plugin_id: str) -> None
+```
+
+The cursor on *plugin_id*'s row, if it is listed.
 
 #### `PluginsDialog._with_progress()`
 
