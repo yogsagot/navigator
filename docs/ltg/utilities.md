@@ -130,7 +130,7 @@ Izvieļne `≡` izvieļnis joslys kreisajā golā satur tū, kas pīdar Navigato
 | *Izvadis lūgs*, `Ctrl+O` | Nūlīk lūgus maliņā, lai rakstātu konsulē, un atgrīž tūs |
 | *SmartPad*, `Alt+Q` | Attaisa [pīzeimu burtnīcu](#smartpad) |
 | *Atkrytne īsl./izsl.* | Ruoda voi paslāp atkrytnis kostu, uz kuru failus mat, lai dzēstu |
-| *Spieles > Tetris i Pentix*, `Alt+F9` | Attaisa [spēli](game.md) |
+| *Spēle*, `Alt+F9` | Attaisa [spēli](game.md) |
 
 `Alt+X` izīt nu Navigator. Tys pyrma tuo vaicoj; *Vairs naprasēt* vaicuojumā voi *Apstyprynuot izīšonu*
 [Apstyprynuojumu](settings.md#apstyprynuojumi) lopā izslēdz vaicuojumu.

@@ -129,7 +129,7 @@ Menýu zolagynyň çep ujundaky `≡` menýusynda Navigator-yň bütinine degiş
 | *Çykyş penjiresi*, `Ctrl+O` | Konsolda ýazmak üçin penjireleri aýryp goýýar we yzyna getirýär |
 | *SmartPad*, `Alt+Q` | [Bloknoty](#smartpad) açýar |
 | *Sebet açmak/ýapmak* | Pozmak üçin faýllar taşlanýan sebedi görkezýär ýa-da gizleýär |
-| *Oýunlar > Tetris we Pentiks*, `Alt+F9` | [Oýny](game.md) açýar |
+| *Oýun*, `Alt+F9` | [Oýny](game.md) açýar |
 
 `Alt+X` Navigator-dan çykýar. Ol ilki soraýar; soragdaky *Gaýtadan soramazlyk* ýa-da
 [Tassyklamalar](settings.md#tassyklamalar) sahypasyndaky *Çykmagy tassyklamak* soragy öçürýär.

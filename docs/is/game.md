@@ -1,6 +1,6 @@
 # Leikurinn
 
-`Alt+F9`, eða *Leikir > Tetris og Pentix* í `≡` valmyndinni, opnar leikinn: form falla ofan í glas og röð sem fyllist hverfur. Hann hefur
+`Alt+F9`, eða *Leikur* í `≡` valmyndinni, opnar leikinn: form falla ofan í glas og röð sem fyllist hverfur. Hann hefur
 tvo stíla, Tetris með sjö formum og Pentix með tuttugu og sjö.
 
 ![Leikur Navigator: glasið með formum neðst og einu á leið niður, stigin og hnapparnir](shots/game.svg)

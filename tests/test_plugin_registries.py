@@ -567,20 +567,25 @@ def test_plugins_share_one_plugins_submenu_and_games_go_under_games(tmp_path):
         seen["utilities_tail"] = [caption(e) for e in utilities.all_entries()[-2:]]
         plugins = utilities.all_entries()[-1]
         seen["plugins"] = [caption(e) for e in plugins.all_entries()]
-        seen["games"] = [caption(e) for e in a.shell.menu.games.all_entries()]
-        seen["system_tail"] = caption(a.shell.menu.system.all_entries()[-1])
+        shown = a.shell.menu.system.entries()
+        seen["system_tail"] = caption(shown[-1])
+        seen["games"] = [caption(e) for e in shown[-1].all_entries()]
+        seen["game_hidden"] = a.shell.menu.game_item.hidden
 
     run_app(app, [Until(lambda a: all(p.state == "started" for p in app.plugins)), look])
     # One entry on Utilities (under a line) for both plugins; each game in ≡ > Games after Navigator's own.
     assert seen["utilities_tail"] == ["-", "Plu~g~ins"]
     assert seen["plugins"] == ["~O~ool one", "~T~ool two"]
-    assert seen["games"] == ["~T~etris and Pentix", "One ~g~ame", "Two ~g~ame"]
-    assert seen["system_tail"] == "~G~ames"
+    # ≡'s Game gives way to a Games submenu: Navigator's own game first, then the plugins'.
+    assert seen["system_tail"] == "~G~ames" and seen["game_hidden"] is True
+    assert seen["games"] == ["~N~avigator's game", "One ~g~ame", "Two ~g~ame"]
     # Stopped: the submenu and its line go with the last plugin's item, the games with theirs.
     utilities = app.shell.menu.utilities
     assert not any(getattr(e, "plugin_items", False) or getattr(e, "plugin_items_line", False)
                    for e in utilities.all_entries())
-    assert [caption(e) for e in app.shell.menu.games.all_entries()] == ["~T~etris and Pentix"]
+    # ... and with the last plugin game gone, ≡ has DN's Game again.
+    assert caption(app.shell.menu.system.entries()[-1]) == "~G~ame" and not app.shell.menu.game_item.hidden
+    assert not any(getattr(e, "game_items", False) for e in app.shell.menu.system.all_entries())
 
 
 def test_a_plugins_right_click_items_are_in_the_menus_plugins_submenu(tmp_path):

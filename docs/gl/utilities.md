@@ -129,7 +129,7 @@ O menú `≡`, no extremo esquerdo da barra de menú, ten o que pertence a Navig
 | *Xanela de saída*, `Ctrl+O` | Aparta as xanelas para escribir na consola, e devólveas |
 | *SmartPad*, `Alt+Q` | Abre o [bloc de notas](#smartpad) |
 | *Papeleira si/non* | Mostra ou oculta a papeleira sobre a que se soltan os ficheiros para eliminalos |
-| *Xogos > Tetris e Pentix*, `Alt+F9` | Abre [o xogo](game.md) |
+| *Xogo*, `Alt+F9` | Abre [o xogo](game.md) |
 
 `Alt+X` sae de Navigator. Pregunta primeiro; *Non preguntar máis* na pregunta, ou *Confirmar a saída* na páxina
 [Confirmacións](settings.md#confirmacións), desactiva a pregunta.

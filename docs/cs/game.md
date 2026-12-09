@@ -1,6 +1,6 @@
 # Hra
 
-`Alt+F9` nebo položka *Hry > Tetris a Pentix* v nabídce `≡` otevře hru: dílky padají do sklenice a řádek, který se zaplní,
+`Alt+F9` nebo položka *Hra* v nabídce `≡` otevře hru: dílky padají do sklenice a řádek, který se zaplní,
 zmizí. Hra má dva druhy: Tetris se sedmi dílky a Pentix s dvaceti sedmi.
 
 ![Hra v Navigatoru: sklenice s dílky na dně a jedním padajícím, skóre a tlačítka](shots/game.svg)

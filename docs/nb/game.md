@@ -1,6 +1,6 @@
 # Spillet
 
-`Alt+F9`, eller *Spill > Tetris og Pentix* i menyen `≡`, åpner spillet: figurer faller ned i et glass, og en rad som fylles, forsvinner.
+`Alt+F9`, eller *Spill* i menyen `≡`, åpner spillet: figurer faller ned i et glass, og en rad som fylles, forsvinner.
 Det har to stiler, Tetris med sju figurer og Pentix med tjuesju.
 
 ![Navigators spill: glasset med figurer på bunnen og én som faller, poengsummen og knappene](shots/game.svg)

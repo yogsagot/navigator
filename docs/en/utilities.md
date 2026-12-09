@@ -130,7 +130,7 @@ The `≡` menu, at the left end of the menu bar, has what belongs to Navigator a
 | *Output window*, `Ctrl+O` | Puts the windows away to type in the console, and brings them back |
 | *SmartPad*, `Alt+Q` | Opens the [notepad](#smartpad) |
 | *Trashcan on/off* | Shows or hides the trash can that files are dropped on to delete them |
-| *Games > Tetris and Pentix*, `Alt+F9` | Opens [the game](game.md) |
+| *Game*, `Alt+F9` | Opens [the game](game.md) |
 
 `Alt+X` leaves Navigator. It asks first; *Don't ask again* in the question, or *Exit confirmation* on the
 [Confirmations](settings.md#confirmations) page, turns the question off.

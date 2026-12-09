@@ -1,6 +1,6 @@
 # Le jeu
 
-`Alt+F9`, ou *Jeux > Tetris et Pentix* dans le menu `≡`, ouvre le jeu : des pièces tombent dans un verre, et une rangée qui se remplit
+`Alt+F9`, ou *Jeu* dans le menu `≡`, ouvre le jeu : des pièces tombent dans un verre, et une rangée qui se remplit
 disparaît. Il a deux styles, Tetris avec sept pièces et Pentix avec vingt-sept.
 
 ![Le jeu de Navigator : le verre avec des pièces au fond et une en train de tomber, le score, et les boutons](shots/game.svg)

@@ -131,7 +131,7 @@ Menyu zolağının sol ucundakı `≡` menyusunda Navigator-a bütövlükdə aid
 | *Çıxış pəncərəsi*, `Ctrl+O` | Konsolda yazmaq üçün pəncərələri yığışdırır və onları qaytarır |
 | *SmartPad*, `Alt+Q` | [Qeyd dəftərini](#smartpad) açır |
 | *Zibil qutusu aç/bağla* | Silmək üçün faylların atıldığı zibil qutusunu göstərir və ya gizlədir |
-| *Oyunlar > Tetris və Pentix*, `Alt+F9` | [Oyunu](game.md) açır |
+| *Oyun*, `Alt+F9` | [Oyunu](game.md) açır |
 
 `Alt+X` Navigator-dan çıxır. Əvvəlcə soruşur; sualdakı *Bir daha soruşma* və ya
 [Təsdiqlər](settings.md#təsdiqlər) səhifəsindəki *Çıxışın təsdiqi* sualı söndürür.

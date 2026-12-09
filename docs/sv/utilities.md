@@ -129,7 +129,7 @@ Menyn `≡`, längst till vänster på menyraden, har det som hör till Navigato
 | *Utdatafönster*, `Ctrl+O` | Lägger undan fönstren för att skriva i konsolen, och tar tillbaka dem |
 | *SmartPad*, `Alt+Q` | Öppnar [anteckningsblocket](#smartpad) |
 | *Papperskorg på/av* | Visar eller döljer papperskorgen som filer släpps på för att tas bort |
-| *Spel > Tetris och Pentix*, `Alt+F9` | Öppnar [spelet](game.md) |
+| *Spel*, `Alt+F9` | Öppnar [spelet](game.md) |
 
 `Alt+X` lämnar Navigator. Det frågar först; *Fråga inte igen* i frågan, eller *Bekräfta avslut* på sidan
 [Bekräftelser](settings.md#bekräftelser), stänger av frågan.

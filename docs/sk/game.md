@@ -1,6 +1,6 @@
 # Hra
 
-`Alt+F9` alebo *Hry > Tetris a Pentix* v ponuke `≡` otvorí hru: do pohára padajú útvary a zaplnený riadok zmizne. Má dva štýly, Tetris so siedmimi útvarmi a Pentix s dvadsiatimi siedmimi.
+`Alt+F9` alebo *Hra* v ponuke `≡` otvorí hru: do pohára padajú útvary a zaplnený riadok zmizne. Má dva štýly, Tetris so siedmimi útvarmi a Pentix s dvadsiatimi siedmimi.
 
 ![Hra Navigator: pohár s útvarmi na dne a jedným padajúcim, skóre a tlačidlá](shots/game.svg)
 

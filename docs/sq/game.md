@@ -1,6 +1,6 @@
 # Loja
 
-`Alt+F9`, ose *Lojëra > Tetris dhe Pentix* në menynë `≡`, e hap lojën: figura bien në një gotë, dhe një rresht që mbushet zhduket. Ka dy
+`Alt+F9`, ose *Loja* në menynë `≡`, e hap lojën: figura bien në një gotë, dhe një rresht që mbushet zhduket. Ka dy
 stile, Tetris me shtatë figura dhe Pentix me njëzet e shtatë.
 
 ![Loja e Navigator: gota me figura në fund dhe njërën duke rënë, pikët dhe butonat](shots/game.svg)

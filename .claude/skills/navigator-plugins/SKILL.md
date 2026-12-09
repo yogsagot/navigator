@@ -296,7 +296,7 @@ being the name with non-word characters as `_`).
 | `register_stylesheet(name, Path or text)` | `scheme.register_sheet` / `PLUGIN_SHEETS` | loaded after the theme and before the user's palette, in `load_scheme` and `theme_sources` (Options > Colors). **Call it in `register`**: a scheme already made is not made again. A sheet that will not read or parse (`StylesheetError.filename` names it) is dropped into `SHEET_PROBLEMS` and `errors.log`, the rest load |
 | `register_help(base)` | `pages.register_root` / `ROOTS` | pages named `plugin_<slug>/...` read from `base/<lang>/...`, English the fallback; topic ids and screenshots work; the contents page does not list them |
 | `add_menu_item/submenu/line(menu, ...)` | `MenuContainer.add_*` | removed again when the plugin goes; call from `start` (the menu exists). **A menu of the bar is never added to directly**: `Host._home` puts the entry in that menu's *Plugins* submenu (`_plugins_submenu`: made under a line on first use, `plugin_items` marks it, dropped with its line when the last entry goes) -- the rule the user set 2026-12-09, plugins do not litter the menus. Deeper submenus (`file_rename_tools`) are added to as they are |
-| `add_game(caption, Command, key)` | `app.shell.menu.games` | ≡ > *Games*, DN's *Game* item made a submenu (main_menu.nml; Tetris and Pentix first, Alt+F9) |
+| `add_game(caption, Command, key)` | `_games_submenu(menu.system, menu.game_item)` | ≡ > *Games*, made in DN's *Game* item's place (hidden) when a plugin first adds a game, *Navigator's game* first (Alt+F9); *Game* back when the last plugin game goes |
 | `register_package(pkg)` | `navml.register` + `i18n.register_package` | step 1 |
 
 ### The domains (step 4)

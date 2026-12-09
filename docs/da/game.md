@@ -1,6 +1,6 @@
 # Spillet
 
-`Alt+F9` eller *Spil > Tetris og Pentix* i menuen `≡` åbner spillet: figurer falder ned i et glas, og en række, der bliver fyldt, forsvinder. Det har to stilarter, Tetris med syv figurer og Pentix med syvogtyve.
+`Alt+F9` eller *Spil* i menuen `≡` åbner spillet: figurer falder ned i et glas, og en række, der bliver fyldt, forsvinder. Det har to stilarter, Tetris med syv figurer og Pentix med syvogtyve.
 
 ![Navigators spil: glasset med figurer nederst og én faldende figur, point og knapperne](shots/game.svg)
 

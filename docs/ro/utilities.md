@@ -129,7 +129,7 @@ Meniul `≡`, la capătul din stânga al barei de meniu, conține ce ține de Na
 | *Fereastră de ieșire*, `Ctrl+O` | Pune deoparte ferestrele pentru a tasta în consolă și le readuce |
 | *SmartPad*, `Alt+Q` | Deschide [carnetul de notițe](#smartpad) |
 | *Coș pornit/oprit* | Afișează sau ascunde coșul de gunoi pe care sunt lăsate fișierele pentru a fi șterse |
-| *Jocuri > Tetris și Pentix*, `Alt+F9` | Deschide [jocul](game.md) |
+| *Joc*, `Alt+F9` | Deschide [jocul](game.md) |
 
 `Alt+X` iese din Navigator. Întreabă mai întâi; *Nu mai întreba* din întrebare, sau *Confirmare ieșire* de pe pagina
 [Confirmări](settings.md#confirmări), dezactivează întrebarea.

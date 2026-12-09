@@ -130,7 +130,7 @@ O menu `≡`, na ponta esquerda da barra de menus, tem o que diz respeito ao Nav
 | *Janela de saída*, `Ctrl+O` | Guarda as janelas para digitar no console, e as traz de volta |
 | *SmartPad*, `Alt+Q` | Abre o [bloco de notas](#smartpad) |
 | *Lixeira lig/desl* | Mostra ou esconde a lixeira sobre a qual os arquivos são soltos para serem excluídos |
-| *Jogos > Tetris e Pentix*, `Alt+F9` | Abre [o jogo](game.md) |
+| *Jogo*, `Alt+F9` | Abre [o jogo](game.md) |
 
 `Alt+X` sai do Navigator. Ele pergunta antes; *Não perguntar mais* na pergunta, ou *Sair do programa* na página
 [Confirmações](settings.md#confirmações), desliga a pergunta.

@@ -129,7 +129,7 @@ Meni `≡` na levem koncu menijske vrstice ima to, kar pripada Navigatorju kot c
 | *Okno izhoda*, `Ctrl+O` | Odloži okna, da lahko tipkate v konzolo, in jih vrne |
 | *SmartPad*, `Alt+Q` | Odpre [beležnico](#smartpad) |
 | *Koš vklop/izklop* | Prikaže ali skrije koš, na katerega se spuščajo datoteke za brisanje |
-| *Igre > Tetris in Pentix*, `Alt+F9` | Odpre [igro](game.md) |
+| *Igra*, `Alt+F9` | Odpre [igro](game.md) |
 
 `Alt+X` zapusti Navigator. Prej vpraša; *Ne sprašuj več* v vprašanju ali *Potrditev izhoda* na strani
 [Potrditve](settings.md#potrditve) vprašanje izklopi.

@@ -1,6 +1,6 @@
 # El joc
 
-`Alt+F9`, o *Jocs > Tetris i Pentix* al menú `≡`, obre el joc: unes peces cauen dins d'un got, i una fila que s'omple desapareix. Té dos estils: Tetris, amb set peces, i Pentix, amb vint-i-set.
+`Alt+F9`, o *Joc* al menú `≡`, obre el joc: unes peces cauen dins d'un got, i una fila que s'omple desapareix. Té dos estils: Tetris, amb set peces, i Pentix, amb vint-i-set.
 
 ![El joc del Navigator: el got amb peces al fons i una de caient, la puntuació i els botons](shots/game.svg)
 

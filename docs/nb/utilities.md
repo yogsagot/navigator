@@ -128,7 +128,7 @@ Menyen `≡`, ytterst til venstre på menylinjen, har det som hører til Navigat
 | *Utdatavindu*, `Ctrl+O` | Legger vinduene bort for å skrive i konsollen, og henter dem tilbake |
 | *SmartPad*, `Alt+Q` | Åpner [notatblokken](#smartpad) |
 | *Papirkurv av/på* | Viser eller skjuler papirkurven som filer slippes på for å slettes |
-| *Spill > Tetris og Pentix*, `Alt+F9` | Åpner [spillet](game.md) |
+| *Spill*, `Alt+F9` | Åpner [spillet](game.md) |
 
 `Alt+X` forlater Navigator. Den spør først; *Spør ikke igjen* i spørsmålet, eller *Bekreft avslutning* på siden
 [Bekreftelser](settings.md#bekreftelser), slår spørsmålet av.

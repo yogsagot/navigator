@@ -131,7 +131,7 @@ Le menu `≡`, à l'extrémité gauche de la barre de menus, contient ce qui con
 | *Fenêtre de sortie*, `Ctrl+O` | Range les fenêtres pour taper dans la console, et les ramène |
 | *SmartPad*, `Alt+Q` | Ouvre le [bloc-notes](#smartpad) |
 | *Corbeille oui/non* | Affiche ou masque la corbeille sur laquelle on dépose les fichiers pour les supprimer |
-| *Jeux > Tetris et Pentix*, `Alt+F9` | Ouvre [le jeu](game.md) |
+| *Jeu*, `Alt+F9` | Ouvre [le jeu](game.md) |
 
 `Alt+X` quitte Navigator. Il demande d'abord ; *Ne plus demander* dans la question, ou *Confirmation pour quitter*
 sur la page [Confirmations](settings.md#confirmations), supprime la question.

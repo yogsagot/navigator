@@ -1,6 +1,6 @@
 # Jokoa
 
-`Alt+F9` edo `≡` menuko *Jokoak > Tetris eta Pentix* sarrerak jokoa irekitzen du: figurak edalontzi batera erortzen dira, eta betetzen den lerro bat desagertu egiten da. Bi estilo ditu: Tetris, zazpi figurarekin, eta Pentix, hogeita zazpirekin.
+`Alt+F9` edo `≡` menuko *Jokoa* sarrerak jokoa irekitzen du: figurak edalontzi batera erortzen dira, eta betetzen den lerro bat desagertu egiten da. Bi estilo ditu: Tetris, zazpi figurarekin, eta Pentix, hogeita zazpirekin.
 
 ![Navigatorren jokoa: edalontzia, behean figurak eta bat erortzen, puntuazioa eta botoiak](shots/game.svg)
 

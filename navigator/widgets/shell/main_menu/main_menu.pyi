@@ -16,7 +16,7 @@ from navml.widgets.menu.sub_menu import SubMenu
 
 class MainMenu(MenuBar, _Component):
     system: SubMenu
-    games: SubMenu
+    game_item: MenuItem
     file: SubMenu
     file_view: SubMenu
     file_edit: SubMenu

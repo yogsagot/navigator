@@ -175,6 +175,32 @@ def _plugins_submenu(menu: Any, *, context: bool = False) -> tuple[Any, bool]:
     return plugins, True
 
 
+def _games_submenu(system: Any, game_item: Any) -> Any:
+    """≡'s *Games* submenu, made in DN's *Game* item's place the first time a
+    plugin adds a game: Navigator's game first, under its own title, the item
+    hidden meanwhile."""
+    from navkit.i18n import tr
+
+    for entry in system.all_entries():
+        if getattr(entry, "game_items", False):
+            return entry
+    games = system.add_submenu(tr("~G~ames"), after=game_item)
+    games.game_items = True
+    games.tooltip = tr("Navigator's game, and the games plugins add")
+    games.help_topic = getattr(game_item, "help_topic", "")
+    games.add_item(tr("~N~avigator's game"), game_item.command, game_item.key)
+    game_item.hidden = True
+    return games
+
+
+def _drop_games_submenu(system: Any, game_item: Any) -> None:
+    """The *Games* submenu taken away, its last plugin's game gone, and DN's *Game* shown again."""
+    for entry in list(system.all_entries()):
+        if getattr(entry, "game_items", False):
+            system.remove_entry(entry)
+    game_item.hidden = False
+
+
 class _SharedMenu:
     """A right-click menu's *Plugins* submenu as a plugin's ``add`` is given it:
     ``before=``/``after=`` naming an entry not in it (the host's own, from
@@ -678,11 +704,23 @@ class Host:
         return self._added(home, home.add_line(before=before, after=after))
 
     def add_game(self, text: str, command: Any = None, key: str = "") -> Any:
-        """A game on ≡ > *Games*, after Navigator's own (Tetris and Pentix) and
-        the other plugins' games; taken out again when the plugin goes.  Call it
+        """A game on ≡ > *Games*, after Navigator's own and the other plugins'
+        games; taken out again when the plugin goes.  ≡ has DN's *Game* alone
+        until a plugin adds one: then a *Games* submenu takes its place, holding
+        it first, and *Game* is back when the last plugin's game goes.  Call it
         from ``start``: the menu is the application's."""
-        games = self.app.shell.menu.games
-        return self._added(games, games.add_item(text, command, key))
+        menu = self.app.shell.menu
+        games = _games_submenu(menu.system, menu.game_item)
+        entry = games.add_item(text, command, key)
+
+        def remove() -> None:
+            if entry.parent is games:
+                games.remove_entry(entry)
+            if len(games.all_entries()) <= 1 and games.parent is not None:
+                _drop_games_submenu(menu.system, menu.game_item)
+
+        self.on_close(remove)
+        return entry
 
     def _home(self, menu: Any) -> Any:
         """Where an entry for *menu* goes: one of the menu bar's own menus gives

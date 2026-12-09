@@ -129,7 +129,7 @@ Izbornik `≡`, na lijevom kraju trake izbornika, sadrži ono što pripada Navig
 | *Prozor izlaza*, `Ctrl+O` | Sklanja prozore radi tipkanja u konzoli i vraća ih |
 | *SmartPad*, `Alt+Q` | Otvara [bilježnicu](#smartpad) |
 | *Smeće uklj./isklj.* | Prikazuje ili skriva kantu za smeće na koju se spuštaju datoteke radi brisanja |
-| *Igre > Tetris i Pentix*, `Alt+F9` | Otvara [igru](game.md) |
+| *Igra*, `Alt+F9` | Otvara [igru](game.md) |
 
 `Alt+X` napušta Navigator. Prvo pita; *Ne pitaj ponovno* u pitanju, ili *Potvrda izlaza* na stranici
 [Potvrde](settings.md#potvrde), isključuje pitanje.

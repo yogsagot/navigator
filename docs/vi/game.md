@@ -1,6 +1,6 @@
 # Trò chơi
 
-`Alt+F9`, hoặc *Trò chơi > Tetris và Pentix* trong menu `≡`, mở trò chơi: các hình rơi vào một chiếc cốc, và một hàng được lấp đầy
+`Alt+F9`, hoặc *Trò chơi* trong menu `≡`, mở trò chơi: các hình rơi vào một chiếc cốc, và một hàng được lấp đầy
 sẽ biến mất. Trò chơi có hai kiểu: Tetris với bảy hình và Pentix với hai mươi bảy hình.
 
 ![Trò chơi của Navigator: chiếc cốc với các hình ở đáy và một hình đang rơi, điểm số, và các nút](shots/game.svg)

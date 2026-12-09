@@ -1,12 +1,14 @@
 ---
 name: navigator-game
-description: ≡ > Games > Tetris and Pentix (Alt+F9), DOS Navigator's TETRIS.PAS "Navigator's game" -- navigator/lib/utilities/tetris.py (Game: the glass, the 27 figures, rotation, scoring, levels; the Top Ten helpers), the TetrisScore model, the [tetris] settings section, and navigator/widgets/game/ (GameWindow with Glass and GameInfo, GameSetupDialog, TopTenDialog, WinnerDialog). Use when changing the game.
+description: ≡ > Game (Alt+F9; ≡ > Games > Navigator's game once a game plugin is installed), DOS Navigator's TETRIS.PAS "Navigator's game" -- navigator/lib/utilities/tetris.py (Game: the glass, the 27 figures, rotation, scoring, levels; the Top Ten helpers), the TetrisScore model, the [tetris] settings section, and navigator/widgets/game/ (GameWindow with Glass and GameInfo, GameSetupDialog, TopTenDialog, WinnerDialog). Use when changing the game.
 ---
 
-# The game (≡ > Games > Tetris and Pentix, Alt+F9)
+# The game (≡ > Game, Alt+F9)
 
-- **≡ > Games** (2026-12-09, a departure, asked for): DN's single *Game* item is a submenu -- *Tetris and Pentix*
-  first (`Game`, Alt+F9), then each game plugin's (`Host.add_game`), so games never lengthen ≡.
+- **≡ > Games** (2026-12-09, a departure, asked for): DN's *Game* stays alone on ≡ until a plugin adds a game
+  (`Host.add_game`); then a *Games* submenu takes its place (`_games_submenu`, *Game* hidden), holding *Navigator's
+  game* (DN's own title for it: "Tetris" is not a name to put on a menu) first and the plugins' games after, and is
+  taken away when the last of them goes. Not "Tetris and Pentix": a trademark.
 
 - **The rules are `navigator/lib/utilities/tetris.py`'s `Game`, transcribed from TETRIS.PAS**: the glass `SHI` 12 by `VIS` 19 with
   walls and a floor (a dict keyed `(row, col)`, columns from 1, rows -2 above it empty); `FIGURES` (the first seven

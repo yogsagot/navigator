@@ -129,7 +129,7 @@ Menu `≡`, na lewym końcu paska menu, zawiera to, co dotyczy Navigatora jako c
 | *Okno wyjścia*, `Ctrl+O` | Chowa okna, by można było pisać w konsoli, i przywraca je |
 | *SmartPad*, `Alt+Q` | Otwiera [notatnik](#smartpad) |
 | *Kosz wł./wył.* | Pokazuje lub ukrywa kosz, na który upuszcza się pliki, by je usunąć |
-| *Gry > Tetris i Pentix*, `Alt+F9` | Otwiera [grę](game.md) |
+| *Gra*, `Alt+F9` | Otwiera [grę](game.md) |
 
 `Alt+X` kończy pracę Navigatora. Najpierw pyta; *Nie pytaj ponownie* w pytaniu lub *Wyjście z programu* na stronie
 [Potwierdzenia](settings.md#potwierdzenia) wyłącza to pytanie.

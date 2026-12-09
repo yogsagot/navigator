@@ -1,6 +1,6 @@
 # A játék
 
-Az `Alt+F9` vagy a `≡` menü *Játékok > Tetris és Pentix* menüpontja megnyitja a játékot: alakzatok hullanak egy pohárba, és a megtelt
+Az `Alt+F9` vagy a `≡` menü *Játék* menüpontja megnyitja a játékot: alakzatok hullanak egy pohárba, és a megtelt
 sor eltűnik. Két stílusa van: a Tetris hét alakzattal és a Pentix huszonhéttel.
 
 ![A Navigator játéka: a pohár alján alakzatokkal és egy hulló alakzattal, a pontszám és a gombok](shots/game.svg)

@@ -132,7 +132,7 @@ Das Menü `≡` am linken Ende der Menüleiste enthält, was zu Navigator als Ga
 | *Ausgabefenster*, `Ctrl+O` | Räumt die Fenster weg, um in der Konsole zu tippen, und holt sie zurück |
 | *SmartPad*, `Alt+Q` | Öffnet den [Notizblock](#smartpad) |
 | *Papierkorb ein/aus* | Zeigt oder verbirgt den Papierkorb, auf den Dateien gezogen werden, um sie zu löschen |
-| *Spiele > Tetris und Pentix*, `Alt+F9` | Öffnet [das Spiel](game.md) |
+| *Spiel*, `Alt+F9` | Öffnet [das Spiel](game.md) |
 
 `Alt+X` verlässt Navigator. Es fragt vorher; *Nicht mehr fragen* in der Frage oder *Beenden bestätigen* auf der
 Seite [Bestätigungen](settings.md#bestätigungen) schaltet die Frage ab.

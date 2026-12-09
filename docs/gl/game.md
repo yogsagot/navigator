@@ -1,6 +1,6 @@
 # O xogo
 
-`Alt+F9`, ou *Xogos > Tetris e Pentix* no menú `≡`, abre o xogo: caen figuras nun vaso, e unha fila que se enche desaparece. Ten
+`Alt+F9`, ou *Xogo* no menú `≡`, abre o xogo: caen figuras nun vaso, e unha fila que se enche desaparece. Ten
 dous estilos, Tetris con sete figuras e Pentix con vinte e sete.
 
 ![O xogo de Navigator: o vaso con figuras no fondo e unha caendo, a puntuación e os botóns](shots/game.svg)

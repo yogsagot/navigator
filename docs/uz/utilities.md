@@ -130,7 +130,7 @@ Menyu satrining chap chetidagi `≡` menyusida butun Navigator'ga tegishli narsa
 | *Chiqish oynasi*, `Ctrl+O` | Konsolda yozish uchun oynalarni olib qoʻyadi va qaytaradi |
 | *SmartPad*, `Alt+Q` | [Bloknot](#smartpad)ni ochadi |
 | *Savat yoq/oʻchir* | Oʻchirish uchun fayllar tashlanadigan savatni koʻrsatadi yoki yashiradi |
-| *Oʻyinlar > Tetris va Pentix*, `Alt+F9` | [Oʻyin](game.md)ni ochadi |
+| *Oʻyin*, `Alt+F9` | [Oʻyin](game.md)ni ochadi |
 
 `Alt+X` Navigator'dan chiqadi. U avval soʻraydi; savoldagi *Boshqa soʻramaslik* yoki [Tasdiqlar](settings.md#tasdiqlar)
 sahifasidagi *Chiqishni tasdiqlash* savolni oʻchiradi.

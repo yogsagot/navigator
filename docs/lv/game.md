@@ -1,6 +1,6 @@
 # Spēle
 
-`Alt+F9` jeb *Spēles > Tetris un Pentix* izvēlnē `≡` atver spēli: figūras krīt glāzē, un rinda, kas piepildās, pazūd. Tai ir divi
+`Alt+F9` jeb *Spēle* izvēlnē `≡` atver spēli: figūras krīt glāzē, un rinda, kas piepildās, pazūd. Tai ir divi
 veidi: Tetris ar septiņām figūrām un Pentix ar divdesmit septiņām.
 
 ![Navigator spēle: glāze ar figūrām apakšā un vienu krītošu, rezultāts un pogas](shots/game.svg)

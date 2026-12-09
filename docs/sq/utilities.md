@@ -129,7 +129,7 @@ Menyja `≡`, në skajin e majtë të shiritit të menysë, ka çfarë i përket
 | *Dritarja e daljes*, `Ctrl+O` | I heq dritaret për të shkruar në konsolë, dhe i kthen |
 | *SmartPad*, `Alt+Q` | Hap [bllokun e shënimeve](#smartpad) |
 | *Koshi po/jo* | Shfaq ose fsheh koshin ku hidhen skedarët për t'u fshirë |
-| *Lojëra > Tetris dhe Pentix*, `Alt+F9` | Hap [lojën](game.md) |
+| *Loja*, `Alt+F9` | Hap [lojën](game.md) |
 
 `Alt+X` del nga Navigator-i. Pyet më parë; *Mos pyet më* në pyetje, ose *Konfirmo daljen* në faqen
 [Konfirmimet](settings.md#konfirmimet), e çaktivizon pyetjen.

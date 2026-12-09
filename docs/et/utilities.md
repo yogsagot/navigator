@@ -129,7 +129,7 @@ Menüü `≡` menüüriba vasakus otsas sisaldab seda, mis kuulub Navigatorile t
 | *Väljundaken*, `Ctrl+O` | Paneb aknad kõrvale, et konsoolis tippida, ja toob need tagasi |
 | *SmartPad*, `Alt+Q` | Avab [märkmiku](#smartpad) |
 | *Prügikast sees/väljas* | Näitab või peidab prügikasti, millele failid kustutamiseks lohistatakse |
-| *Mängud > Tetris ja Pentix*, `Alt+F9` | Avab [mängu](game.md) |
+| *Mäng*, `Alt+F9` | Avab [mängu](game.md) |
 
 `Alt+X` lahkub Navigatorist. See küsib esmalt; *Ära enam küsi* küsimuses või *Väljumise kinnitus* seadete lehel
 [Kinnitused](settings.md#kinnitused) lülitab küsimuse välja.

@@ -130,7 +130,7 @@ Valmyndin `≡`, við vinstri enda valmyndastikunnar, hefur það sem tilheyrir 
 | *Úttaksgluggi*, `Ctrl+O` | Leggur gluggana til hliðar til að slá inn í stjórnborðið og kemur þeim til baka |
 | *SmartPad*, `Alt+Q` | Opnar [minnisblaðið](#smartpad) |
 | *Ruslafata af/á* | Sýnir eða felur ruslafötuna sem skrám er sleppt á til að eyða þeim |
-| *Leikir > Tetris og Pentix*, `Alt+F9` | Opnar [leikinn](game.md) |
+| *Leikur*, `Alt+F9` | Opnar [leikinn](game.md) |
 
 `Alt+X` yfirgefur Navigator. Hann spyr fyrst; *Ekki spyrja aftur* í spurningunni, eða *Staðfesta hætta* á síðunni
 [Staðfestingar](settings.md#staðfestingar), slekkur á spurningunni.

@@ -130,7 +130,7 @@ El menú `≡`, en el extremo izquierdo de la barra de menús, contiene lo que p
 | *Ventana de salida*, `Ctrl+O` | Aparta las ventanas para escribir en la consola, y las vuelve a traer |
 | *SmartPad*, `Alt+Q` | Abre el [bloc de notas](#smartpad) |
 | *Papelera sí/no* | Muestra u oculta la papelera sobre la que se sueltan los archivos para borrarlos |
-| *Juegos > Tetris y Pentix*, `Alt+F9` | Abre [el juego](game.md) |
+| *Juego*, `Alt+F9` | Abre [el juego](game.md) |
 
 `Alt+X` sale de Navigator. Antes pregunta; *No preguntar más* en la pregunta, o *Confirmar salida* en la página
 [Confirmaciones](settings.md#confirmaciones), desactiva la pregunta.

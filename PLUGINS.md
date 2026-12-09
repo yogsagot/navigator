@@ -327,7 +327,7 @@ what it read changes. This works for `panel.location`, `panel.marked`, `app.mana
 ### Commands, keys and menus
 
 **Plugins do not litter Navigator's menus.** However many are installed, each of Navigator's menus gains at most one
-entry for them: a game goes to `≡ > Games` (`add_game`), anything for `Utilities`, `Disk` or another menu of the bar
+entry for them: a game goes to `≡ > Games` (`add_game`), which takes *Game*'s place once there is one, anything for `Utilities`, `Disk` or another menu of the bar
 to that menu's *Plugins* submenu, and right-click items to the right-click menu's *Plugins* submenu. The host puts
 them there itself; a plugin adding to `app.shell.menu.utilities` gets `Utilities > Plugins`. Give a plugin with
 several entries a submenu of its own (`add_menu_submenu`), so that it takes one line of *Plugins*. A submenu deeper in
@@ -339,7 +339,7 @@ Navigator's menus (`app.shell.menu.file_rename_tools`) is added to as it is, for
 | `register_keys(WidgetClass, {"ctrl+shift+k": Command})` | Binds keys that are still free on a class (the application, `Manager`, `FileEditor`...). The user's own bindings always win |
 | `register_key_table(title, WidgetClass, name="")` | Lists the class's own `keys` under Options > Key bindings, where the user can change them. Its section in `keybindings.ini` is kept while the plugin is not loaded |
 | `add_menu_item(menu, caption, Command, key, before=, after=)`, `add_menu_submenu`, `add_menu_line` | Adds to one of the menu bar's menus (`app.shell.menu.utilities`, `.disk`...) -- **in that menu's *Plugins* submenu**, which every plugin shares -- or to a submenu of the plugin's own; the entries are removed again when the plugin stops. Call these from `start` |
-| `add_game(caption, Command, key)` | A game, in `≡ > Games` after Navigator's own (Tetris and Pentix) and the other games. From `start` |
+| `add_game(caption, Command, key)` | A game, in `≡ > Games` after Navigator's own and the other games. ≡ has Navigator's *Game* alone until a plugin adds a game; then a *Games* submenu takes its place, and *Game* is back when the last plugin game goes. From `start` |
 | `contribute_context_menu(WidgetClass, add(widget, menu))` | Adds entries to every right-click menu of a class (`Panel`, `FileEditor`, `FileViewer`...) after the widget has built its own -- *menu* is that menu's *Plugins* submenu, shared by every plugin and shown only when one has an item. A command may carry fields, such as `ProtectName(entry.name)` |
 | `register_places(provider)` | Lists `[(caption, place)]` above *Link* in the Alt+F1/Alt+F2 box. `provider` runs on a thread |
 | `add_user_menu(text or Path)` | Adds items, in `menu.ini`'s format, after F2's user menu |

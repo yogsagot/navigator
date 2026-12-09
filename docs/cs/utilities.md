@@ -129,7 +129,7 @@ Nabídka `≡` na levém konci lišty nabídek obsahuje to, co patří k Navigat
 | *Okno výstupu*, `Ctrl+O` | Odsune okna, abyste mohli psát v konzoli, a vrátí je zpět |
 | *SmartPad*, `Alt+Q` | Otevře [poznámkový blok](#smartpad) |
 | *Koš zap/vyp* | Zobrazí nebo skryje koš, na který se soubory přetahují, aby se smazaly |
-| *Hry > Tetris a Pentix*, `Alt+F9` | Otevře [hru](game.md) |
+| *Hra*, `Alt+F9` | Otevře [hru](game.md) |
 
 `Alt+X` Navigator opustí. Nejprve se zeptá; *Příště se neptat* v otázce nebo *Ukončení programu* na stránce
 [Potvrzení](settings.md#potvrzení) dotaz vypne.

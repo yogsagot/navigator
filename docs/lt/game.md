@@ -1,6 +1,6 @@
 # Žaidimas
 
-`Alt+F9` arba *Žaidimai > Tetris ir Pentix* meniu `≡` atveria žaidimą: figūros krenta į stiklinę, o užsipildžiusi eilutė išnyksta.
+`Alt+F9` arba *Žaidimas* meniu `≡` atveria žaidimą: figūros krenta į stiklinę, o užsipildžiusi eilutė išnyksta.
 Žaidimas turi du stilius: Tetris su septyniomis figūromis ir Pentix su dvidešimt septyniomis.
 
 ![Navigator žaidimas: stiklinė su figūromis apačioje ir viena krintančia, rezultatas ir mygtukai](shots/game.svg)

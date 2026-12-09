@@ -117,6 +117,6 @@ Menu-barraren ezkerreko muturreko `≡` menuak Navigator osoari dagokiona du.
 | *Irteera-leihoa*, `Ctrl+O` | Leihoak alde batera uzten ditu kontsolan idazteko, eta itzultzen ditu |
 | *SmartPad*, `Alt+Q` | [Bloc-notesa](#smartpad) irekitzen du |
 | *Zakarrontzia bai/ez* | Fitxategiak ezabatzeko jaurtitzen diren zakarrontzia erakusten edo ezkutatzen du |
-| *Jokoak > Tetris eta Pentix*, `Alt+F9` | [Jokoa](game.md) irekitzen du |
+| *Jokoa*, `Alt+F9` | [Jokoa](game.md) irekitzen du |
 
 `Alt+X` teklak Navigator uzten du. Aurretik galdetzen du; galderako *Ez galdetu berriro* aukerak, edo [Berrespenak](settings.md#berrespenak) orriko *Irteteko berrespena* aukerak, galdera desaktibatzen du.

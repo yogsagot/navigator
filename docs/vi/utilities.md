@@ -131,7 +131,7 @@ Menu `≡`, ở đầu bên trái của thanh menu, chứa những gì thuộc v
 | *Cửa sổ output*, `Ctrl+O` | Cất các cửa sổ đi để gõ trong bảng điều khiển, và đưa chúng trở lại |
 | *SmartPad*, `Alt+Q` | Mở [sổ ghi chép](#smartpad) |
 | *Thùng rác bật/tắt* | Hiển thị hoặc ẩn thùng rác mà tệp được thả vào để xóa |
-| *Trò chơi > Tetris và Pentix*, `Alt+F9` | Mở [trò chơi](game.md) |
+| *Trò chơi*, `Alt+F9` | Mở [trò chơi](game.md) |
 
 `Alt+X` thoát Navigator. Navigator hỏi trước; *Không hỏi lại* trong câu hỏi, hoặc *Xác nhận thoát* trên trang
 [Xác nhận](settings.md#xác-nhận), tắt câu hỏi này.

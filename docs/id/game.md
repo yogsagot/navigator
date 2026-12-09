@@ -1,6 +1,6 @@
 # Permainan
 
-`Alt+F9`, atau *Permainan > Tetris dan Pentix* di menu `≡`, membuka permainan: bentuk-bentuk jatuh ke dalam sebuah gelas, dan baris
+`Alt+F9`, atau *Permainan* di menu `≡`, membuka permainan: bentuk-bentuk jatuh ke dalam sebuah gelas, dan baris
 yang terisi penuh akan hilang. Ada dua gaya, Tetris dengan tujuh bentuk dan Pentix dengan dua puluh tujuh.
 
 ![Permainan Navigator: gelas dengan bentuk-bentuk di dasarnya dan satu yang sedang jatuh, skor, dan tombol-tombol](shots/game.svg)

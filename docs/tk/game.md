@@ -1,6 +1,6 @@
 # Oýun
 
-`Alt+F9` ýa-da `≡` menýusyndaky *Oýunlar > Tetris we Pentiks* oýuny açýar: figuralar stakana düşýär, dolan hatar bolsa ýitýär. Onuň iki
+`Alt+F9` ýa-da `≡` menýusyndaky *Oýun* oýuny açýar: figuralar stakana düşýär, dolan hatar bolsa ýitýär. Onuň iki
 stili bar: ýedi figuraly Tetris we ýigrimi ýedi figuraly Pentix.
 
 ![Navigator-yň oýny: aşagynda figuralary bar we biri düşýän stakan, utuk hasaby we düwmeler](shots/game.svg)

@@ -131,7 +131,7 @@ A menüsor bal szélén lévő `≡` menü azt tartalmazza, ami a Navigator egé
 | *Kimeneti ablak*, `Ctrl+O` | Félreteszi az ablakokat, hogy a konzolon gépelhessen, majd visszahozza őket |
 | *SmartPad*, `Alt+Q` | Megnyitja a [jegyzettömböt](#smartpad) |
 | *Kuka be/ki* | Megmutatja vagy elrejti a kukát, amelyre fájlokat húzva törölheti őket |
-| *Játékok > Tetris és Pentix*, `Alt+F9` | Megnyitja [a játékot](game.md) |
+| *Játék*, `Alt+F9` | Megnyitja [a játékot](game.md) |
 
 Az `Alt+X` kilép a Navigatorból. Előbb rákérdez; a kérdésben a *Ne kérdezze újra*, vagy a
 [Megerősítések](settings.md#megerősítések) oldalon a *Kilépés megerősítése* kikapcsolja a kérdést.
