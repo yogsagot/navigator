@@ -164,7 +164,6 @@ Kuva:
 - *Märgistusmärk* ja *Märk*: märgitud fail tähistatakse märgiga ning see valib, millise märgiga.
 - *Lingi sihtkoha rida*: paneeli all olev rida näitab, kuhu sümbollink osutab.
 - *Valikute lipud*: alumine raam näitab paneeli valikuid ja klõps lülitab ühte.
-- *Giti olek*: giti töökaustas iga faili olek ja haru nimi pealkirjas.
 
 *Parem nupp* valib, mida hiire parem nupp paneelil teeb: avab kontekstimenüü või märgib faile.
 *Kataloogi seadete meeldejätmine* valib, millised kataloogid säilitavad oma sortimisjärjekorra, vaate, veerud ja

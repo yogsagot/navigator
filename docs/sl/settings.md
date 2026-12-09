@@ -140,7 +140,6 @@ Prikaz:
 - *Znak označevanja* in *Znak*: označena datoteka je zaznamovana z znakom in kateri znak je.
 - *Vrstica cilja povezave*: vrstica pod ploščo pokaže, kam kaže simbolna povezava.
 - *Zastavice možnosti*: spodnji okvir pokaže možnosti plošče, klik pa eno od njih preklopi.
-- *Stanje Gita*: v delovnem drevesu gita stanje vsake datoteke in veja v naslovu.
 
 *Desni gumb* izbere, kaj naredi desni gumb miške v plošči: odpre priročni meni ali označuje datoteke. *Zapomni si nastavitve mape* izbere, katere mape obdržijo svoj vrstni red, prikaz, stolpce in masko datotek.
 

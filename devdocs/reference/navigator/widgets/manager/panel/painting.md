@@ -70,15 +70,6 @@ MIN_NAME_WIDTH = 12
 The narrowest the detailed mode lets the name column get before it
 gives up a column to widen it.
 
-#### `Painting.GIT_CELLS`
-
-```python
-GIT_CELLS = 3
-```
-
-The cells a git letter takes at the end of a name: a blank, it, and a
-blank keeping it off the column divider.
-
 #### `Painting.TAG_CHAR`
 
 ```python
@@ -219,20 +210,20 @@ entry's [`tag_char`](#paintingtag_char-1) is drawn there too.
 property decoration_cells: int
 ```
 
-The cells plugins' decorations take before the git letter's:
-one each, while its `when` says this panel has it
-([`navigator.lib.appearance.panel_extras`](../../../lib/appearance/panel_extras.md)), and without the git
-letter a blank after them.
+The cells plugins' decorations take at the end of a name: one each,
+while its `when` says this panel has it
+([`navigator.lib.appearance.panel_extras`](../../../lib/appearance/panel_extras.md); the git plugin's status
+letter among them), and a blank after them keeping them off the column
+divider.
 
-#### `Painting.git_cells`
+#### `Painting.mark_cells`
 
 ```python
-property git_cells: int
+property mark_cells: int
 ```
 
-The cells at the end of a name that are not the name's: [`GIT_CELLS`](#paintinggit_cells)
-while the directory shown is in a work tree, and one for each plugin
-decoration.  (Named for the first, which was the only one.)
+The cells at the end of a name that are not the name's: the plugins'
+decorations ([`decoration_cells`](#paintingdecoration_cells)).
 
 #### `Painting.column_text()`
 
@@ -242,14 +233,6 @@ def column_text(key: str, item: DirEntry) -> str
 
 What detailed column *key* shows for *item*: a `DirEntry` property
 of Navigator's, or a plugin's column's text.
-
-#### `Painting.git_mark()`
-
-```python
-def git_mark(item: DirEntry) -> str
-```
-
-*item*'s letter ([`navigator.lib.system.gitstatus`](../../../lib/system/gitstatus.md)), or a blank.
 
 #### `Painting.read_only_mark()`
 
@@ -273,15 +256,6 @@ its own record, `◇` for one above's (`*` and `+` in ASCII, a
 pin and a bookmark at the Nerd tier); `""` elsewhere.  Without it
 a sort or a mask coming back with a directory would look like a
 fault.
-
-#### `Painting.git_text()`
-
-```python
-def git_text() -> str
-```
-
-The branch for the title, with how far it is ahead of and behind
-its upstream (`master ↑2↓1`), or `""` outside a work tree.
 
 #### `Painting.title_location`
 
@@ -314,9 +288,9 @@ Enter mounted is never written, and the title says so first.
 **In a remembered directory a mark goes first**
 ([`remembered_mark()`](#paintingremembered_mark)), `◆ /src`, not DN's either.
 
-**In a git work tree the branch follows** ([`git_text()`](#paintinggit_text)), also
-not DN's: it is dropped before the path would be cut under
-[`MIN_NAME_WIDTH`](#paintingmin_name_width) cells to keep it.
+**What plugins add follows** (`Host.register_panel_title`: the git
+plugin's branch), not DN's either: dropped before the path would be cut
+under [`MIN_NAME_WIDTH`](#paintingmin_name_width) cells to keep it.
 
 #### `Painting.footer_text()`
 
@@ -443,13 +417,14 @@ def _cut_start(text: str, room: int) -> str
 def _draw_name(surface: Surface, x: int, y: int, width: int, item: DirEntry, style: Style, offset: int=0, selected: bool=False) -> None
 ```
 
-The tag, the icon or the type mark, the name, and in a work tree
-its git letter, in *width* cells.
+The tag, the icon or the type mark, the name, and the plugins'
+decorations (the git plugin's status letter), in *width* cells.
 
 A tag takes the gutter over whichever of the other two it would hold:
 the colour says *tagged* too, but not on a monochrome terminal.  The
-letter stands a cell before the end, in its own colour (`Panel::git`) except
-under the cursor bar, whose colours keep it readable.
+decorations stand before a blank at the end, each in its class's colour
+(`Panel::mark`) except under the cursor bar, whose colours keep them
+readable.
 
 #### `Painting.render_row()`
 

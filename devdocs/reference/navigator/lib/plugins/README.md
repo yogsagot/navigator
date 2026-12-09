@@ -478,7 +478,23 @@ def register_panel_decoration(key: str, mark: Callable[[Any, Any], tuple[str, st
 
 One cell at the end of every name in a panel where `when(panel)` is
 true: `mark(panel, entry) -> (character, class) | None`, painted in
-the `Panel::git` part with that class.  The key, [`own()`](#hostown) of (*key*).
+the `Panel::mark` part with that class (the git plugin's status
+letters, the vcs plugin's, the tags plugin's mark).  The key, [`own()`](#hostown)
+of (*key*).
+
+#### `Host.register_panel_title()`
+
+```python
+def register_panel_title(key: str, text: Callable[[Any], str], *, tooltip: Callable[[Any], list[str]] | None=None) -> str
+```
+
+A piece of every panel's title after its path: `text(panel) -> str`
+(`""` where it has nothing, as the git plugin's branch outside a work
+tree), dropped before the path would be cut under a dozen cells to keep
+it; and `tooltip(panel) -> [line, ...]` added to the title's tooltip.
+Painted from the loop: keep both to what the plugin already knows (its
+own cache, filled on a thread, then [`request_repaint()`](#hostrequest_repaint)).  The key,
+[`own()`](#hostown) of (*key*).
 
 #### `Host.contribute_context_menu()`
 

@@ -172,7 +172,6 @@ Näyttö:
 - *Merkintämerkki* ja *Merkki*: merkitty tiedosto merkitään merkillä, ja tämä kertoo, millä.
 - *Linkin kohderivi*: paneelin alla oleva rivi näyttää, mihin symbolinen linkki osoittaa.
 - *Valintaliput*: alareunan kehys näyttää paneelin valinnat, ja napsautus vaihtaa yhtä.
-- *Gitin tila*: git-työpuussa jokaisen tiedoston tila ja haara otsikossa.
 
 *Oikea painike* valitsee, mitä hiiren oikea painike tekee paneelissa: avaa kontekstivalikon tai merkitsee
 tiedostoja. *Muista hakemiston asetukset* valitsee, mitkä hakemistot säilyttävät oman lajittelujärjestyksensä,

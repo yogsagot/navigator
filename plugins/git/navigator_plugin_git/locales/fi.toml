@@ -20,7 +20,7 @@ name = "Suomi"
 "~R~ollback..." = "~P~eru..."
 # navigator_plugin_git/commit_window/commit_window.nml:129
 "Undo the changes to the file under the cursor" = "Peru kohdistimen kohdalla olevan tiedoston muutokset"
-# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:187
 "~G~it" = "~G~it"
 # navigator_plugin_git/commit_window/commit_window.nml:144
 "Stage, compare and commit the work tree's changes" = "Valmistele, vertaa ja commitoi työpuun muutokset"
@@ -42,7 +42,7 @@ name = "Suomi"
 "~M~essage..." = "V~i~esti..."
 # navigator_plugin_git/commit_window/commit_window.nml:157
 "Lo~g~" = "~L~oki"
-# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:196
 "~B~ranches..." = "~H~aarat..."
 # navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
 "Git log" = "Git-loki"
@@ -56,7 +56,7 @@ name = "Suomi"
 "~A~ll branches" = "~K~aikki haarat"
 # navigator_plugin_git/log_window/log_window.nml:121
 "The file under the cursor beside its version before the commit" = "Kohdistimen kohdalla oleva tiedosto rinnakkain sen commitia edeltävän version kanssa"
-# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:195
 "~C~ommit..." = "~C~ommitoi..."
 # navigator_plugin_git/settings_page/settings_page.nml:22
 "~C~ommits read at a time" = "Kerralla luettavat ~c~ommitit"
@@ -64,13 +64,15 @@ name = "Suomi"
 "Draw the commit ~g~raph" = "Piirrä commit-~g~raafi"
 # navigator_plugin_git/settings_page/settings_page.nml:43
 "Open the Log on ~a~ll branches" = "Avaa loki ~k~aikista haaroista"
+# navigator_plugin_git/settings_page/settings_page.nml:53
+"Git ~s~tatus" = "~G~itin tila"
 # navigator_plugin_git/__init__.py:69
 "The git command is not installed" = "git-komentoa ei ole asennettu"
 # navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
 "The active panel is not in a git repository" = "Aktiivinen paneeli ei ole git-säilössä"
 # navigator_plugin_git/__init__.py:148
 "Git: ~h~istory of this file" = "Git: tämän tiedoston ~h~istoria"
-# navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/__init__.py:195
 "~L~og" = "~L~oki"
 # navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
 "Git" = "Git"
@@ -170,7 +172,7 @@ name = "Suomi"
 "{branch}: nothing to commit" = "{branch}: ei mitään commitoitavaa"
 # navigator_plugin_git/commit_window/commit_window.py:133
 "{n} not staged" = ["{n} valmistelematon", "{n} valmistelematonta"]
-# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:223
 "nothing" = "ei mitään"
 # navigator_plugin_git/commit_window/commit_window.py:315
 "Committed {sha}" = "Commitoitu {sha}"
@@ -190,9 +192,17 @@ name = "Suomi"
 "Untracked" = "Seuraamattomat"
 # navigator_plugin_git/git_diff.py:29
 "Diff {left} with {right}" = "Erot: {left} ja {right}"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commits" = "Ei committeja"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commit matches the filter" = "Mikään commit ei vastaa suodatinta"
-# navigator_plugin_git/log_window/log_window.py:67
+# navigator_plugin_git/log_window/log_window.py:75
 "Git log: {what}" = "Git-loki: {what}"
+# navigator_plugin_git/panel_status.py:223
+"{n} commit ahead of its upstream" = ["{n} commit upstreamia edellä", "{n} committia upstreamia edellä"]
+# navigator_plugin_git/panel_status.py:225
+"{n} commit behind its upstream" = ["{n} commit upstreamia jäljessä", "{n} committia upstreamia jäljessä"]
+# navigator_plugin_git/panel_status.py:220
+"Git work tree, HEAD detached at {commit}" = "Git-työpuu, HEAD irrallaan kohdassa {commit}"
+# navigator_plugin_git/panel_status.py:221
+"Git work tree, on {branch}" = "Git-työpuu, haarassa {branch}"

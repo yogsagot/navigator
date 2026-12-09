@@ -43,3 +43,4 @@ The caption on its tab, which *Settings* gives it.
 - `log_limit`: `MaskedField`
 - `show_graph`: `CheckBoxes`
 - `all_branches`: `CheckBoxes`
+- `panel_status`: `CheckBoxes` -- Each file's letter and the branch in the panels (`panel_status`).

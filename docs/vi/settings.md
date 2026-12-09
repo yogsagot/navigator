@@ -167,7 +167,6 @@ Hiển thị:
 - *Ký tự đánh dấu* và *Dấu*: một tệp đã đánh dấu được ghi bằng một ký hiệu, và ký hiệu đó là gì.
 - *Dòng đích liên kết*: một dòng dưới bảng cho biết một liên kết tượng trưng trỏ tới đâu.
 - *Cờ tùy chọn*: khung dưới hiện các tùy chọn của bảng, và một cú nhấp sẽ bật/tắt một tùy chọn.
-- *Trạng thái git*: trong một cây làm việc git, trạng thái của từng tệp, và nhánh trên tiêu đề.
 
 *Nút phải* chọn việc nút chuột phải làm trong một bảng: mở menu ngữ cảnh, hoặc đánh dấu tệp.
 *Ghi nhớ cài đặt thư mục* chọn những thư mục nào giữ thứ tự sắp xếp, kiểu xem, các cột và mặt nạ tệp riêng.

@@ -140,7 +140,6 @@ Visualització:
 - *Caràcter de marca* i *Signe marca*: un fitxer marcat s'assenyala amb un signe, i quin signe.
 - *Línia de destinació de l'enllaç*: una línia sota el plafó mostra on apunta un enllaç simbòlic.
 - *Indicadors d'opció*: el marc inferior mostra les opcions del plafó, i un clic en canvia una.
-- *Estat de Git*: en un arbre de treball de git, l'estat de cada fitxer, i la branca al títol.
 
 *Botó dret* tria què fa el botó dret del ratolí en un plafó: obrir el menú contextual o marcar fitxers. *Recorda la config. del directori* tria quins directoris conserven el seu propi ordre, vista, columnes i màscara de fitxers.
 

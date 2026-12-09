@@ -176,7 +176,6 @@ Presentación:
 - *Carácter de marca* y *Signo marca*: un archivo marcado se señala con un signo, y cuál.
 - *Línea de destino del enlace*: una línea bajo el panel muestra adónde apunta un enlace simbólico.
 - *Indicadores de opción*: el marco inferior muestra las opciones del panel, y un clic cambia una.
-- *Estado de Git*: en un árbol de trabajo de git, el estado de cada archivo, y la rama en el título.
 
 *Botón derecho* elige qué hace el botón derecho del ratón en un panel: abrir el menú contextual o marcar archivos.
 *Recordar ajustes de directorio* elige qué directorios conservan su propio orden, vista, columnas y máscara de

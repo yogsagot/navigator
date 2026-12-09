@@ -10,7 +10,7 @@ a cache its plugin fills on a thread.
 **A decoration** is one cell a panel draws at the end of every name -- a
 version-control letter, a sync state -- where ``mark(panel, entry)`` says what
 and in what colour.  The cell is reserved while ``when(panel)`` is true, and drawn
-in the stylesheet's ``Panel::git`` part with the class ``mark`` names (a class
+in the stylesheet's ``Panel::mark`` part with the class ``mark`` names (a class
 Navigator's sheet has -- ``modified``, ``added``... -- or one of the plugin's own,
 from a stylesheet it registered).
 """
@@ -89,8 +89,23 @@ class Decoration:
     owner: str = ""
 
 
+@dataclass(frozen=True)
+class PanelTitle:
+    """A plugin's piece of the panel title and lines of its tooltip (:func:`register_title`): git's branch."""
+
+    key: str
+    #: ``text(panel) -> str``: what follows the path, ``""`` for nothing here.  Short: it is dropped before the
+    #: path would be cut too far to keep it.
+    text: Callable[[Any], str]
+    #: ``tooltip(panel) -> list[str]``: lines added to the title's tooltip, or None for none.
+    tooltip: Callable[[Any], list[str]] | None = None
+    owner: str = ""
+
+
 #: The plugins' columns, in the order registered.
 COLUMNS: dict[str, PanelColumn] = {}
+#: The plugins' pieces of the panel title, in the order registered.
+TITLES: dict[str, PanelTitle] = {}
 #: The plugins' decorations, in the order registered: the first is leftmost.
 DECORATIONS: dict[str, Decoration] = {}
 
@@ -129,6 +144,51 @@ def unregister_decoration(key: str) -> None:
     """Take back the decoration *key*, if there is one; the panels lay themselves out again."""
     if DECORATIONS.pop(key, None) is not None:
         _changed()
+
+
+def register_title(key: str, text: Callable[[Any], str], *, tooltip: Callable[[Any], list[str]] | None = None,
+                   owner: str = "") -> PanelTitle:
+    """A piece of the panel title added; ``ValueError`` for a key in use."""
+    if key in TITLES:
+        raise ValueError(f"there is a panel title piece called {key!r} already")
+    TITLES[key] = PanelTitle(key, text, tooltip, owner)
+    _changed()
+    return TITLES[key]
+
+
+def unregister_title(key: str) -> None:
+    """Take back the title piece *key*, if there is one; the panels paint again."""
+    if TITLES.pop(key, None) is not None:
+        _changed()
+
+
+def title_texts(panel: Any) -> list[str]:
+    """What the plugins put after *panel*'s path, in the order registered, blanks left out; what one raises is
+    reported and left out."""
+    _ = REVISION.n  # read for the dependency: one is added, taken away or asks for a repaint
+    found = []
+    for each in TITLES.values():
+        try:
+            text = str(each.text(panel) or "")
+        except Exception as error:
+            _report(error, f"panel title {each.key}", each.owner)
+            continue
+        if text:
+            found.append(text)
+    return found
+
+
+def title_tooltips(panel: Any) -> list[str]:
+    """The lines the plugins add to *panel*'s title tooltip."""
+    found: list[str] = []
+    for each in TITLES.values():
+        if each.tooltip is None:
+            continue
+        try:
+            found.extend(str(line) for line in each.tooltip(panel) or [])
+        except Exception as error:
+            _report(error, f"panel title {each.key}", each.owner)
+    return found
 
 
 # -- sorting by what a plugin knows -----------------------------------------------------------
@@ -295,7 +355,10 @@ def column_text(column: PanelColumn, entry: Any) -> str:
 
 
 def active(panel: Any) -> list[Decoration]:
-    """The decorations *panel* reserves a cell for now."""
+    """The decorations *panel* reserves a cell for now: none in a panel whose ``shows_marks`` is false (a Miller
+    column, too narrow to give them a cell each)."""
+    if not getattr(panel, "shows_marks", True):
+        return []
     found = []
     for each in DECORATIONS.values():
         try:

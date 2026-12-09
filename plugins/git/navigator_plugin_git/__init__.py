@@ -169,11 +169,21 @@ class GitPlugin(Plugin):
         host.register_settings_page("settings", GitSettingsPage, GitData.name)
         host.on("file.saved", self._saved)
         host.on("job.finished", self._finished)
+        from navigator.settings import SETTINGS
+
+        from navigator_plugin_git.panel_status import PanelStatus
+        from navigator_plugin_git.settings import settings
+
+        #: Git's letters and branch in the panels.
+        self.panels = PanelStatus(host, lambda: settings().panel_status,
+                                  lambda: SETTINGS.file_manager.auto_refresh)
 
     async def start(self, app: Any) -> None:
         from navigator.widgets.manager.panel import Panel
 
         host = self.host
+        self.panels.loop = asyncio.get_running_loop()
+        host.request_repaint()  # what was read before the loop ran
         git = host.add_menu_submenu(app.shell.menu.utilities, tr("~G~it"))
         bound = {}
         for key, command in KEYS.items():
@@ -215,14 +225,16 @@ class GitPlugin(Plugin):
         return [window for window in app.shell.desktop.windows() if type(window).__name__ == cls_name]
 
     def _saved(self, call: Any) -> None:
-        """``file.saved``: the Commit windows read again (or take back their message)."""
+        """``file.saved``: the Commit windows read again (or take back their message), and the panels' letters."""
         for window in self._windows("CommitWindow"):
             window.heard_saved(Path(call["path"]))
+        self.panels.reread_all()
 
     def _finished(self, call: Any) -> None:
-        """``job.finished``: a copy, move or erase ended -- the Commit windows read again."""
+        """``job.finished``: a copy, move or erase ended -- the Commit windows read again, and the panels' letters."""
         for window in self._windows("CommitWindow"):
             window.reload()
+        self.panels.reread_all()
 
 
 def _shown(key: str) -> str:

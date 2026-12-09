@@ -16,7 +16,7 @@ The file listing panel, and the `DirEntry` it lists.
 - [`option_items`](option_items.md) -- What a panel's option strip shows (`navml`'s `OptionStrip`, as the editor's and the viewer's -- `navigator.widgets.editor.option_items`).
 - [`painting`](painting.md) -- Painting: the columns, scrolling the names, the gutter and its marks, the title and footer, the rows and the header.
 - [`panel`](panel.md) -- The file listing panel, and the entries it lists.
-- [`places`](places.md) -- Where the panel is besides a directory: the archive it holds open, browsing as root, the watch that refreshes it, and git.
+- [`places`](places.md) -- Where the panel is besides a directory: the archive it holds open, browsing as root, the watch that refreshes it.
 - [`quick_search`](quick_search.md) -- Ctrl+S quick search, and the mouse's left button.
 - [`tagging`](tagging.md) -- Tagging (Insert, Space, Gray +/-/*), and choosing an entry: Enter, an archive, an image, a program run.
 

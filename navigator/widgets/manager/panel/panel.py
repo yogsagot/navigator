@@ -264,11 +264,6 @@ class Panel(Places, Tagging, Modes, QuickSearching, Mouse, InfoLines, Painting, 
     #: this clamped to what the longest name needs.  Back to 0 on a change of
     #: directory or of mode.
     name_scroll: int = reactive(0)
-    #: What git says of the directory shown (:mod:`navigator.lib.system.gitstatus`):
-    #: a letter per entry and the branch for the title, or None outside a
-    #: work tree, off the local disk, over a *Find:* listing, or with File
-    #: Manager Setup's *Git status* off.  A departure: DN knew no git.
-    git: Any = reactive(None)
 
     #: ``simple``: name and size.  ``detailed``: name and *Columns Setup*'s
     #: choice of size, permissions, links, owner and date -- and the packed
@@ -276,10 +271,15 @@ class Panel(Places, Tagging, Modes, QuickSearching, Mouse, InfoLines, Painting, 
     #: as many columns as fit.
     VIEW_MODES = ("simple", "detailed", "list")
 
+    #: Whether plugins' decorations (``Host.register_panel_decoration``: the git
+    #: plugin's status letter) get their cells at the end of each name; a
+    #: Miller column, too narrow, says no.
+    shows_marks = True
+
     #: ``heading`` is the column-titles row the detailed and list modes draw.
     parts = ListViewer.parts + (
         "heading", "current-file", "selected-files", "selected-files-numbers", "packed", "packed-numbers",
-        "totals", "totals-numbers", "free-space", "free-space-numbers", "git",
+        "totals", "totals-numbers", "free-space", "free-space-numbers", "mark",
     )
 
     def __init__(self, path: Path | None = None, **kwargs: Any):
@@ -342,17 +342,6 @@ class Panel(Places, Tagging, Modes, QuickSearching, Mouse, InfoLines, Painting, 
         #: writing into this directory -- a change per block written -- from
         #: costing the loop a wake-up per block.
         self._heard = False
-        #: Counts the git reads started, so one that lands after a later one
-        #: was asked for is dropped.
-        self._git_generation = 0
-        #: The git directory being watched for the user's ``git add``,
-        #: ``commit`` and ``checkout`` -- which change it and not the directory
-        #: shown -- the read again a change asked for, and whether the
-        #: watcher's thread has told the loop already, as for :attr:`_watch`.
-        self._git_watch: dirwatch.Watch | None = None
-        self._git_watched: Path | None = None
-        self._git_refresh: asyncio.TimerHandle | None = None
-        self._git_heard = False
         #: The panel's own settings (``directory_settings.KEPT``), held aside
         #: while a remembered directory's are shown; None while its own are.
         self._base: dict[str, Any] | None = None
@@ -409,8 +398,6 @@ class Panel(Places, Tagging, Modes, QuickSearching, Mouse, InfoLines, Painting, 
         effect(self, Panel._watch_directory)
         effect(self, Panel._hold_archive)
         effect(self, Panel._hold_root)
-        effect(self, Panel._follow_git)
-        effect(self, Panel._watch_git)
         effect(self, Panel._keep_directory_settings)
         effect(self, Panel._announce_selection)
 
@@ -423,7 +410,6 @@ class Panel(Places, Tagging, Modes, QuickSearching, Mouse, InfoLines, Painting, 
 
     def unmounting(self) -> None:
         self._stop_watching()
-        self._stop_watching_git()
         self._let_go_of_archive()
         self._let_go_of_root()
         super().unmounting()
@@ -564,8 +550,6 @@ class Panel(Places, Tagging, Modes, QuickSearching, Mouse, InfoLines, Painting, 
             marked = frozenset()
             self.quick_search = None
             self.name_scroll = 0
-            # The last directory's letters are not this one's names'.
-            self.git = None
         elif marked:
             marked &= {entry.key for entry in entries}
         self.marked = marked
@@ -1096,7 +1080,7 @@ class Panel(Places, Tagging, Modes, QuickSearching, Mouse, InfoLines, Painting, 
         run past the right edge and be clipped.
         """
         rows, inner, inset = self.rows, self.inner_width, self.inset
-        items, gutter = self.items, self.gutter + self.git_cells
+        items, gutter = self.items, self.gutter + self.mark_cells
         if not rows or inner <= 0:
             return ()
         cap = inner if len(items) - self.scroll <= rows else max(1, (inner - 1) // 2)
@@ -1129,7 +1113,7 @@ class Panel(Places, Tagging, Modes, QuickSearching, Mouse, InfoLines, Painting, 
             width = columns[0][2] if columns else 0
         else:
             width = max(1, self.name_width)
-        return max(0, width - self.gutter - self.git_cells)
+        return max(0, width - self.gutter - self.mark_cells)
 
     @computed
     def max_name_scroll(self) -> int:

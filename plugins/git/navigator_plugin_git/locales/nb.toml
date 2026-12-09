@@ -20,7 +20,7 @@ name = "Norsk bokmål"
 "~R~ollback..." = "~A~ngre..."
 # navigator_plugin_git/commit_window/commit_window.nml:129
 "Undo the changes to the file under the cursor" = "Angre endringene i filen under markøren"
-# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:187
 "~G~it" = "~G~it"
 # navigator_plugin_git/commit_window/commit_window.nml:144
 "Stage, compare and commit the work tree's changes" = "Klargjør, sammenlign og commit arbeidstreets endringer"
@@ -42,7 +42,7 @@ name = "Norsk bokmål"
 "~M~essage..." = "~M~elding..."
 # navigator_plugin_git/commit_window/commit_window.nml:157
 "Lo~g~" = "Lo~g~g"
-# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:196
 "~B~ranches..." = "G~r~ener..."
 # navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
 "Git log" = "Git-logg"
@@ -56,7 +56,7 @@ name = "Norsk bokmål"
 "~A~ll branches" = "~A~lle grener"
 # navigator_plugin_git/log_window/log_window.nml:121
 "The file under the cursor beside its version before the commit" = "Filen under markøren ved siden av versjonen før commiten"
-# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:195
 "~C~ommit..." = "~C~ommit..."
 # navigator_plugin_git/settings_page/settings_page.nml:22
 "~C~ommits read at a time" = "~C~ommits lest om gangen"
@@ -64,13 +64,15 @@ name = "Norsk bokmål"
 "Draw the commit ~g~raph" = "Tegn commit-~g~rafen"
 # navigator_plugin_git/settings_page/settings_page.nml:43
 "Open the Log on ~a~ll branches" = "Åpne loggen med ~a~lle grener"
+# navigator_plugin_git/settings_page/settings_page.nml:53
+"Git ~s~tatus" = "~G~it-status"
 # navigator_plugin_git/__init__.py:69
 "The git command is not installed" = "Kommandoen git er ikke installert"
 # navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
 "The active panel is not in a git repository" = "Det aktive panelet er ikke i et git-lager"
 # navigator_plugin_git/__init__.py:148
 "Git: ~h~istory of this file" = "Git: ~h~istorikk for denne filen"
-# navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/__init__.py:195
 "~L~og" = "~L~ogg"
 # navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
 "Git" = "Git"
@@ -170,7 +172,7 @@ name = "Norsk bokmål"
 "{branch}: nothing to commit" = "{branch}: ingenting å committe"
 # navigator_plugin_git/commit_window/commit_window.py:133
 "{n} not staged" = ["{n} ikke klargjort", "{n} ikke klargjort"]
-# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:223
 "nothing" = "ingenting"
 # navigator_plugin_git/commit_window/commit_window.py:315
 "Committed {sha}" = "Committet {sha}"
@@ -190,9 +192,17 @@ name = "Norsk bokmål"
 "Untracked" = "Ikke sporet"
 # navigator_plugin_git/git_diff.py:29
 "Diff {left} with {right}" = "Diff {left} mot {right}"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commits" = "Ingen commits"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commit matches the filter" = "Ingen commit passer filteret"
-# navigator_plugin_git/log_window/log_window.py:67
+# navigator_plugin_git/log_window/log_window.py:75
 "Git log: {what}" = "Git-logg: {what}"
+# navigator_plugin_git/panel_status.py:223
+"{n} commit ahead of its upstream" = ["{n} commit foran upstream", "{n} commits foran upstream"]
+# navigator_plugin_git/panel_status.py:225
+"{n} commit behind its upstream" = ["{n} commit bak upstream", "{n} commits bak upstream"]
+# navigator_plugin_git/panel_status.py:220
+"Git work tree, HEAD detached at {commit}" = "Git-arbeidstre, HEAD frakoblet på {commit}"
+# navigator_plugin_git/panel_status.py:221
+"Git work tree, on {branch}" = "Git-arbeidstre, på {branch}"

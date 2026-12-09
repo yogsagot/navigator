@@ -26,7 +26,6 @@ from navigator.lib.drives import DriveGone, drive_of
 from navigator.lib.file_ops.clip import CLIP
 from navigator.lib.drives.listing import DirEntry
 from navigator.lib.appearance import panel_extras
-from navigator.lib.system import gitstatus
 from navigator.settings import SETTINGS
 from navigator.widgets.manager.panel.helpers import fit_text, text_width, window_text
 
@@ -170,28 +169,22 @@ class Painting(_Base):
         """
         return 2 if self.show_icons else 1
 
-    #: The cells a git letter takes at the end of a name: a blank, it, and a
-    #: blank keeping it off the column divider.
-    GIT_CELLS = 3
-
     @property
     def decoration_cells(self) -> int:
-        """The cells plugins' decorations take before the git letter's:
-        one each, while its ``when`` says this panel has it
-        (:mod:`navigator.lib.appearance.panel_extras`), and without the git
-        letter a blank after them."""
+        """The cells plugins' decorations take at the end of a name: one each,
+        while its ``when`` says this panel has it
+        (:mod:`navigator.lib.appearance.panel_extras`; the git plugin's status
+        letter among them), and a blank after them keeping them off the column
+        divider."""
         _ = panel_extras.REVISION.n  # read for the dependency: one is added or taken away
         count = len(panel_extras.active(self)) if panel_extras.DECORATIONS else 0
-        # And a blank keeping them off the column divider, which the git
-        # letter's own cells keep when it is there.
-        return count + 1 if count and self.git is None else count
+        return count + 1 if count else 0
 
     @property
-    def git_cells(self) -> int:
-        """The cells at the end of a name that are not the name's: :data:`GIT_CELLS`
-        while the directory shown is in a work tree, and one for each plugin
-        decoration.  (Named for the first, which was the only one.)"""
-        return (self.GIT_CELLS if self.git is not None else 0) + self.decoration_cells
+    def mark_cells(self) -> int:
+        """The cells at the end of a name that are not the name's: the plugins'
+        decorations (:attr:`decoration_cells`)."""
+        return self.decoration_cells
 
     def column_text(self, key: str, item: DirEntry) -> str:
         """What detailed column *key* shows for *item*: a ``DirEntry`` property
@@ -200,13 +193,6 @@ class Painting(_Base):
         if column is not None:
             return panel_extras.column_text(column, item)
         return getattr(item, self.DETAIL_COLUMNS[key][2])
-
-    def git_mark(self, item: DirEntry) -> str:
-        """*item*'s letter (:mod:`navigator.lib.system.gitstatus`), or a blank."""
-        git = self.git
-        if git is None or item.name == ".." or item.directory is not None:
-            return " "
-        return git.marks.get(item.name, " ")
 
     def read_only_mark(self) -> str:
         """What the title says a read-only file system with: a lock at the
@@ -231,16 +217,6 @@ class Painting(_Base):
         if self.glyphs <= glyphs_module.GLYPHS_ASCII:
             return "*" if own else "+"
         return "\u25c6" if own else "\u25c7"
-
-    def git_text(self) -> str:
-        """The branch for the title, with how far it is ahead of and behind
-        its upstream (``master ↑2↓1``), or ``""`` outside a work tree."""
-        git = self.git
-        if git is None or not git.branch:
-            return ""
-        up, down = ("^", "v") if self.glyphs <= glyphs_module.GLYPHS_ASCII else ("\u2191", "\u2193")
-        counts = (f"{up}{git.ahead}" if git.ahead else "") + (f"{down}{git.behind}" if git.behind else "")
-        return f"{git.branch} {counts}" if counts else git.branch
 
     @property
     def title_location(self) -> str:
@@ -271,9 +247,9 @@ class Painting(_Base):
         **In a remembered directory a mark goes first**
         (:meth:`remembered_mark`), ``◆ /src``, not DN's either.
 
-        **In a git work tree the branch follows** (:meth:`git_text`), also
-        not DN's: it is dropped before the path would be cut under
-        :data:`MIN_NAME_WIDTH` cells to keep it.
+        **What plugins add follows** (``Host.register_panel_title``: the git
+        plugin's branch), not DN's either: dropped before the path would be cut
+        under :data:`MIN_NAME_WIDTH` cells to keep it.
         """
         title = self.found.title if self.found is not None else self.title_location
         mask = self.file_mask.strip()
@@ -283,13 +259,12 @@ class Painting(_Base):
         room = max(4, self.width - 4 - 2 * self.title_margin)
         if suffix and len(suffix) > room - 4:
             suffix = suffix[: max(0, room - 8)] + "...]" if room > 12 else ""
-        # The branch goes before the mask does, once the path would be cut
-        # under a dozen cells to keep it.
-        branch = self.git_text()
-        if branch:
-            branch = f"  {branch}"
-            if room - len(suffix) - len(branch) < min(len(title), self.MIN_NAME_WIDTH):
-                branch = ""
+        # The plugins' pieces go before the mask does, once the path would be
+        # cut under a dozen cells to keep them.
+        pieces = panel_extras.title_texts(self) if panel_extras.TITLES else []
+        branch = "".join(f"  {piece}" for piece in pieces)
+        if branch and room - len(suffix) - len(branch) < min(len(title), self.MIN_NAME_WIDTH):
+            branch = ""
         mark = self.remembered_mark()
         prefix = f"{mark} " if mark else ""
         space = room - len(suffix) - len(branch) - len(prefix)
@@ -421,13 +396,14 @@ class Painting(_Base):
 
     def _draw_name(self, surface: Surface, x: int, y: int, width: int,
                    item: DirEntry, style: Style, offset: int = 0, selected: bool = False) -> None:
-        """The tag, the icon or the type mark, the name, and in a work tree
-        its git letter, in *width* cells.
+        """The tag, the icon or the type mark, the name, and the plugins'
+        decorations (the git plugin's status letter), in *width* cells.
 
         A tag takes the gutter over whichever of the other two it would hold:
         the colour says *tagged* too, but not on a monochrome terminal.  The
-        letter stands a cell before the end, in its own colour (``Panel::git``) except
-        under the cursor bar, whose colours keep it readable.
+        decorations stand before a blank at the end, each in its class's colour
+        (``Panel::mark``) except under the cursor bar, whose colours keep them
+        readable.
         """
         gutter = min(self.gutter, width)
         if gutter:
@@ -449,26 +425,18 @@ class Painting(_Base):
             else:
                 mark = item.type_mark
             surface.draw_text(x, y, mark, sign, gutter)
-        git = self.git_cells if width > gutter + self.git_cells else 0
+        git = self.mark_cells if width > gutter + self.mark_cells else 0
         if git:
-            # Right to left: the git letter (a blank either side), then the
-            # plugins' decorations, the last registered nearest the letter.
-            tail = x + width
-            if self.git is not None:
-                mark = self.git_mark(item)
-                letter = style if selected or mark == " " else self.part_style(
-                    "git", classes=(gitstatus.CLASSES.get(mark, "modified"),))
-                surface.draw_text(tail - 2, y, mark, letter, 1)
-                tail -= self.GIT_CELLS
-            elif panel_extras.DECORATIONS:
-                tail -= 1  # the blank before the divider
+            # Right to left: the blank before the divider, then the plugins'
+            # decorations, the last registered rightmost.
+            tail = x + width - 1
             for each in reversed(panel_extras.active(self)) if panel_extras.DECORATIONS else ():
                 tail -= 1
                 found = panel_extras.mark_of(each, self, item)
                 if found is not None:
                     char, css = found
                     surface.draw_text(tail, y, char, style if selected else self.part_style(
-                        "git", classes=(css,)), 1)
+                        "mark", classes=(css,)), 1)
         if width > gutter + git:
             room = width - gutter - git
             name = window_text(reveal(item.name, REVEALED), offset, room, self.ellipsis)

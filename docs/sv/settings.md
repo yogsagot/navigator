@@ -167,7 +167,6 @@ Visning:
 - *Markeringstecken* och *Tecken*: en markerad fil märks ut med ett tecken, och vilket tecken.
 - *Rad med länkmål*: en rad under panelen visar vart en symbolisk länk pekar.
 - *Alternativflaggor*: den nedre ramen visar panelens alternativ, och ett klick växlar ett av dem.
-- *Git-status*: i ett git-arbetsträd varje fils status, och grenen i titeln.
 
 *Högerknapp* väljer vad musens högra knapp gör i en panel: öppnar snabbmenyn eller markerar filer.
 *Kom ihåg kataloginställningar* väljer vilka kataloger som behåller sin egen sorteringsordning, vy, kolumner och

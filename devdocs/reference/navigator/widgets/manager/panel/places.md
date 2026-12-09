@@ -5,7 +5,7 @@
 Source: [`navigator/widgets/manager/panel/places.py`](https://github.com/yogsagot/navigator/blob/master/navigator/widgets/manager/panel/places.py)
 
 Where the panel is besides a directory: the archive it holds open, browsing as root, the
-watch that refreshes it, and git.
+watch that refreshes it.
 
 A mixin of [`Panel`](panel.md#panel) (`navkit.widget.Mixin`): methods only; its state,
 keys and the listing are in `panel.py`.
@@ -104,51 +104,3 @@ def _changed_on_disk() -> None
 ```
 
 The watched directory changed: re-read it once the burst is over.
-
-#### `Places._follow_git()`
-
-```python
-def _follow_git() -> None
-```
-
-Read git again whenever a listing lands -- every re-read, Ctrl+R,
-an auto refresh -- or File Manager Setup's *Git status* changes.
-
-After the listing rather than in its read, so a slow `git status`
-never holds the listing up.  Only the local disk outside an archive,
-never a *Find:* listing.  With no application it reads nothing, as
-[`_watch_directory()`](#places_watch_directory) watches nothing, so model tests stay
-deterministic; before the loop runs it waits for the read.
-
-#### `Places._read_git()`
-
-```python
-def _read_git() -> None
-```
-
-Start a read of git for the directory shown, or say there is none.
-
-#### `Places._watch_git()`
-
-```python
-def _watch_git() -> None
-```
-
-Watch the git directory while *Auto refresh panels* is on: the
-user's `git add` changes the index there, not the directory shown.
-
-#### `Places._heard_git()`
-
-```python
-def _heard_git(app: Any) -> None
-```
-
-On the watcher's thread: tell the loop, unless it has been told already.
-
-#### `Places._git_changed()`
-
-```python
-def _git_changed() -> None
-```
-
-The git directory changed: read git again once the burst is over.

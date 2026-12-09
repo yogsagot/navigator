@@ -38,9 +38,11 @@ catalogues by convention.
 - [`git_diff`](git_diff.md) -- Two versions of one file side by side: Navigator's diff window, fed from git.
 - [`graph`](graph.md) -- The commit graph beside the Log's subjects, as PyCharm draws it: a lane per line of history, the commit a dot in its lane, merges and branch points joined by corners.
 - [`log_window`](log_window/README.md) -- Utilities > Git > Log.
+- [`panel_status`](panel_status.md) -- Git in the panels: a letter after each name in a work tree, the branch and how far it is ahead of and behind its upstream in the title, and those in the title's tooltip.
 - [`repo`](repo.md) -- The git command, and what it says, read into data: no widgets here.
 - [`settings`](settings.md) -- `[plugin_git]` in `navigator.ini`: the git plugin's own settings.
 - [`settings_page`](settings_page/README.md) -- Options > Settings > Git.
+- [`status`](status.md) -- What git thinks of the directory a panel shows: a letter per entry and the branch for the title (`panel_status` puts them in the panels).
 
 ## Classes
 
@@ -86,7 +88,7 @@ windows.  Given ten seconds; a dialog is started, never waited for.
 def _saved(call: Any) -> None
 ```
 
-`file.saved`: the Commit windows read again (or take back their message).
+`file.saved`: the Commit windows read again (or take back their message), and the panels' letters.
 
 #### `GitPlugin._finished()`
 
@@ -94,7 +96,7 @@ def _saved(call: Any) -> None
 def _finished(call: Any) -> None
 ```
 
-`job.finished`: a copy, move or erase ended -- the Commit windows read again.
+`job.finished`: a copy, move or erase ended -- the Commit windows read again, and the panels' letters.
 
 ## Functions
 

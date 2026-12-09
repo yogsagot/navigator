@@ -20,7 +20,7 @@ name = "Čeština"
 "~R~ollback..." = "~V~rátit..."
 # navigator_plugin_git/commit_window/commit_window.nml:129
 "Undo the changes to the file under the cursor" = "Vrátit změny souboru pod kurzorem"
-# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:187
 "~G~it" = "~G~it"
 # navigator_plugin_git/commit_window/commit_window.nml:144
 "Stage, compare and commit the work tree's changes" = "Připravit, porovnat a zapsat změny pracovního stromu"
@@ -42,7 +42,7 @@ name = "Čeština"
 "~M~essage..." = "Zpr~á~va..."
 # navigator_plugin_git/commit_window/commit_window.nml:157
 "Lo~g~" = "~H~istorie"
-# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:196
 "~B~ranches..." = "~V~ětve..."
 # navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
 "Git log" = "Historie Git"
@@ -56,7 +56,7 @@ name = "Čeština"
 "~A~ll branches" = "Vš~e~chny větve"
 # navigator_plugin_git/log_window/log_window.nml:121
 "The file under the cursor beside its version before the commit" = "Soubor pod kurzorem vedle jeho verze před commitem"
-# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:195
 "~C~ommit..." = "~C~ommit..."
 # navigator_plugin_git/settings_page/settings_page.nml:22
 "~C~ommits read at a time" = "~C~ommitů načtených najednou"
@@ -64,13 +64,15 @@ name = "Čeština"
 "Draw the commit ~g~raph" = "Kreslit ~g~raf commitů"
 # navigator_plugin_git/settings_page/settings_page.nml:43
 "Open the Log on ~a~ll branches" = "Otevírat historii ~v~šech větví"
+# navigator_plugin_git/settings_page/settings_page.nml:53
+"Git ~s~tatus" = "~S~tav gitu"
 # navigator_plugin_git/__init__.py:69
 "The git command is not installed" = "Příkaz git není nainstalován"
 # navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
 "The active panel is not in a git repository" = "Aktivní panel není v repozitáři git"
 # navigator_plugin_git/__init__.py:148
 "Git: ~h~istory of this file" = "Git: ~h~istorie tohoto souboru"
-# navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/__init__.py:195
 "~L~og" = "Zázna~m~"
 # navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
 "Git" = "Git"
@@ -170,7 +172,7 @@ name = "Čeština"
 "{branch}: nothing to commit" = "{branch}: nic k zapsání"
 # navigator_plugin_git/commit_window/commit_window.py:133
 "{n} not staged" = ["{n} nepřipraven", "{n} nepřipraveny", "{n} nepřipraveno"]
-# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:223
 "nothing" = "nic"
 # navigator_plugin_git/commit_window/commit_window.py:315
 "Committed {sha}" = "Zapsán commit {sha}"
@@ -190,9 +192,17 @@ name = "Čeština"
 "Untracked" = "Nesledované"
 # navigator_plugin_git/git_diff.py:29
 "Diff {left} with {right}" = "Rozdíly {left} a {right}"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commits" = "Žádné commity"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commit matches the filter" = "Filtru neodpovídá žádný commit"
-# navigator_plugin_git/log_window/log_window.py:67
+# navigator_plugin_git/log_window/log_window.py:75
 "Git log: {what}" = "Historie Git: {what}"
+# navigator_plugin_git/panel_status.py:223
+"{n} commit ahead of its upstream" = ["{n} commit před upstreamem", "{n} commity před upstreamem", "{n} commitů před upstreamem"]
+# navigator_plugin_git/panel_status.py:225
+"{n} commit behind its upstream" = ["{n} commit za upstreamem", "{n} commity za upstreamem", "{n} commitů za upstreamem"]
+# navigator_plugin_git/panel_status.py:220
+"Git work tree, HEAD detached at {commit}" = "Pracovní strom git, HEAD odpojen na {commit}"
+# navigator_plugin_git/panel_status.py:221
+"Git work tree, on {branch}" = "Pracovní strom git, na {branch}"

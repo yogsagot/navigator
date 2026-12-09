@@ -140,7 +140,6 @@ Pantaila:
 - *Marka-karakterea* eta *Marka*: markatutako fitxategi bat zeinu batekin markatzen da, eta zein zeinurekin.
 - *Estekaren helburu-lerroa*: panelaren azpiko lerro batek esteka sinboliko batek nora seinalatzen duen erakusten du.
 - *Aukera-banderak*: beheko markoak panelaren aukerak erakusten ditu, eta klik batek bat aldatzen du.
-- *Git egoera*: git lan-zuhaitz batean, fitxategi bakoitzaren egoera, eta adarra izenburuan.
 
 *Eskuin-botoia*-k saguaren eskuineko botoiak panelean zer egiten duen hautatzen du: testuinguru-menua ireki, edo fitxategiak markatu. *Gogoratu karpeta-ezarpenak*-k zein karpetak mantentzen dituzten beren ordena, ikuspegi, zutabe eta fitxategi-maskara hautatzen du.
 

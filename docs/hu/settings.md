@@ -173,7 +173,6 @@ Megjelenítés:
 - *Jelölőkarakter* és *Jel*: a jelölt fájlt egy jel mutatja, és hogy melyik.
 - *Hivatkozás célsora*: a panel alatti sor megmutatja, hová mutat egy szimbolikus hivatkozás.
 - *Beállításjelzők*: az alsó keret mutatja a panel beállításait, és egy kattintás átkapcsol egyet.
-- *Git állapot*: git munkafában minden fájl állapota, a címben pedig az ág.
 
 A *Jobb gomb* megadja, mit csinál a jobb egérgomb a panelen: megnyitja a helyi menüt, vagy fájlokat jelöl.
 A *Könyvtárbeállítások megjegyzése* megadja, mely könyvtárak őrzik meg saját rendezési sorrendjüket,

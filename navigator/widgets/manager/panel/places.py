@@ -1,5 +1,5 @@
 """Where the panel is besides a directory: the archive it holds open, browsing as root, the
-watch that refreshes it, and git.
+watch that refreshes it.
 
 A mixin of :class:`Panel` (``navkit.widget.Mixin``): methods only; its state,
 keys and the listing are in ``panel.py``.
@@ -16,7 +16,7 @@ from navkit.i18n import tr
 from navkit.reactive import untracked
 
 from navigator.lib.drives import DriveGone, Location, drive_of
-from navigator.lib.system import dirwatch, gitstatus
+from navigator.lib.system import dirwatch
 from navigator.settings import SETTINGS
 from navigator.widgets.manager.panel.helpers import REFRESH_DELAY, _SCANNER, _scanner_for
 
@@ -256,97 +256,3 @@ class Places(_Base):
         if app is not None:
             app.post_event(WakeEvent())
 
-    # -- git -----------------------------------------------------------------
-
-    def _follow_git(self) -> None:
-        """Read git again whenever a listing lands -- every re-read, Ctrl+R,
-        an auto refresh -- or File Manager Setup's *Git status* changes.
-
-        After the listing rather than in its read, so a slow ``git status``
-        never holds the listing up.  Only the local disk outside an archive,
-        never a *Find:* listing.  With no application it reads nothing, as
-        :meth:`_watch_directory` watches nothing, so model tests stay
-        deterministic; before the loop runs it waits for the read.
-        """
-        _ = self.items  # read for the dependency: replaced by every read landed
-        _ = self.error, self.found, self.location, self.scanning
-        _ = SETTINGS.file_manager.git_status
-        with untracked():
-            self._read_git()
-
-    def _read_git(self) -> None:
-        """Start a read of git for the directory shown, or say there is none."""
-        self._git_generation += 1
-        generation = self._git_generation
-        location = self.location
-        app = self.application
-        if self.scanning:
-            return  # the listing's landing reads again
-        if (app is None or not SETTINGS.file_manager.git_status
-                or not location.is_local or location.outer is not None
-                or self.found is not None or self.error is not None):
-            self.git = None
-            return
-        future = _SCANNER.submit(gitstatus.read, location.local)
-        if not app.is_running:
-            # Navigator's first listing, before the loop starts: waited for,
-            # as the listing itself is (:meth:`_rescan`).
-            self.git = future.result()
-            return
-        app.spawn(self._await_git(generation, location, future))
-
-    async def _await_git(self, generation: int, location: Location,
-                         future: concurrent.futures.Future[Any]) -> None:
-        state = await asyncio.wrap_future(future)
-        if generation != self._git_generation or self.location != location:
-            return  # read again, or somewhere else, since
-        self.git = state
-        app = self.application
-        if app is not None:
-            app.post_event(WakeEvent())
-
-    def _watch_git(self) -> None:
-        """Watch the git directory while *Auto refresh panels* is on: the
-        user's ``git add`` changes the index there, not the directory shown."""
-        git = self.git
-        wanted = git.git_dir if git is not None and SETTINGS.file_manager.auto_refresh else None
-        with untracked():
-            if wanted == self._git_watched:
-                return
-            self._stop_watching_git()
-            app = self.application
-            if wanted is None or app is None:
-                return
-            self._git_watched = wanted
-            self._git_watch = dirwatch.watch(wanted, lambda: self._heard_git(app))
-
-    def _heard_git(self, app: Any) -> None:
-        """On the watcher's thread: tell the loop, unless it has been told already."""
-        if self._git_heard:
-            return
-        self._git_heard = True
-        app.call_from_thread(self._git_changed)
-
-    def _git_changed(self) -> None:
-        """The git directory changed: read git again once the burst is over."""
-        if self._git_watch is None or self._git_refresh is not None:
-            return
-        self._git_refresh = asyncio.get_running_loop().call_later(REFRESH_DELAY, self._git_refresh_now)
-
-    def _git_refresh_now(self) -> None:
-        self._git_refresh = None
-        if self._git_watch is None:
-            return
-        # Before the read, so a change made while it runs asks for another.
-        self._git_heard = False
-        self._read_git()
-
-    def _stop_watching_git(self) -> None:
-        if self._git_watch is not None:
-            self._git_watch.cancel()
-            self._git_watch = None
-        if self._git_refresh is not None:
-            self._git_refresh.cancel()
-            self._git_refresh = None
-        self._git_watched = None
-        self._git_heard = False

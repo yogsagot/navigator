@@ -171,7 +171,6 @@ Wyświetlanie:
 - *Znak zaznaczenia* i *Znak*: zaznaczony plik jest oznaczany znakiem, oraz jakim.
 - *Wiersz celu dowiązania*: wiersz pod panelem pokazuje, dokąd wskazuje dowiązanie symboliczne.
 - *Flagi opcji*: dolna ramka pokazuje opcje panelu, a kliknięcie przełącza jedną z nich.
-- *Stan git*: w drzewie roboczym gita stan każdego pliku, a gałąź w tytule.
 
 *Prawy przycisk* wybiera, co robi prawy przycisk myszy w panelu: otwiera menu kontekstowe albo zaznacza pliki.
 *Zapamiętaj ustawienia katalogu* wybiera, które katalogi zachowują własną kolejność sortowania, widok, kolumny i

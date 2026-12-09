@@ -58,6 +58,17 @@ def test_the_user_palette_goes_over_the_theme_and_a_broken_one_is_left_out():
     assert not palette_path().exists()
 
 
+def test_a_palette_saved_before_the_vcs_rename_still_colours_the_letters():
+    """The status colours were ``$git-*`` and their part ``Panel::git`` while git was Navigator's own; a palette
+    saved then (or a plugin sheet written then) still reads, under the new names."""
+    palette_path().parent.mkdir(parents=True, exist_ok=True)
+    palette_path().write_text("/* Theme: default */\n$git-modified-fg: #ff0000;\n")
+    sheet, problem = user_scheme("default")
+    assert problem is None and sheet.variables["vcs-modified-fg"] == "#ff0000"
+    assert "git-modified-fg" not in sheet.variables
+    palette_path().unlink()
+
+
 def test_each_theme_keeps_its_own_palette_and_no_other_sees_it():
     """What differs from one theme laid over another recoloured it in the
     first one's colours -- ember's amber keywords on paper's cream."""

@@ -1,6 +1,6 @@
 # Version control for Navigator
 
-A Navigator plugin that shows Mercurial, Subversion and Jujutsu status letters in the panels, in git's letters and
+A Navigator plugin that shows Mercurial, Subversion and Jujutsu status letters in the panels, in the git plugin's letters and
 colours. Its user's manual is [navigator_plugin_vcs/docs/en/README.md](navigator_plugin_vcs/docs/en/README.md), F1's
 page under *Plugins* once it is installed.
 
@@ -25,7 +25,7 @@ python -m pytest -o addopts="" plugins/vcs/tests  # its tests, against a stand-i
 |---|---|
 | `__init__.py` | The plugin: `[plugin_vcs]`, the annotator (which only asks), the decoration (which only looks), `file.saved` |
 | `backends.py` | Each tool's command and its output read into root-relative paths and letters |
-| `marks.py` | Finding the working copy's root; a directory's entries marked, sub-directories by `gitstatus.PRIORITY` |
+| `marks.py` | Finding the working copy's root; a directory's entries marked, sub-directories by `PRIORITY` |
 | `refresher.py` | The plugin's one reading thread: requests coalesced, `MARKS` replaced whole, the panels repainted |
 
 The panel's scan thread never runs a tool: it finds the root (a few `stat`s) and queues the directory.

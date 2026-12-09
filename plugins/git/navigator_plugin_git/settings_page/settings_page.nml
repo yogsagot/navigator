@@ -3,8 +3,8 @@ from navml.widgets.dialog.masked_field import MaskedField
 from navigator.widgets.setup.settings_page import SettingsPage
 
 #: Options > Settings > Git: ``[plugin_git]`` -- how many commits the Log
-#: reads at a time, whether it draws the graph, and whether it opens on every
-#: branch.  A page a plugin adds (``host.register_settings_page``); each control
+#: reads at a time, whether it draws the graph, whether it opens on every
+#: branch, and whether the panels show git's status.  A page a plugin adds (``host.register_settings_page``); each control
 #: says the setting it edits (``key:``), and ``SettingsPage`` does the rest.
 GitSettingsPage(SettingsPage):
     class help_topic: "plugin_git/README.md#settings"
@@ -41,3 +41,13 @@ GitSettingsPage(SettingsPage):
         width: 40
         height: 1
         items: ["Open the Log on ~a~ll branches"]
+
+    #: Each file's letter and the branch in the panels (``panel_status``).
+    CheckBoxes:
+        id: panel_status
+        key: "panel_status"
+        x: 2
+        y: 5
+        width: 40
+        height: 1
+        items: ["Git ~s~tatus"]

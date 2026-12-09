@@ -20,7 +20,7 @@ name = "Oʻzbekcha"
 "~R~ollback..." = "~Q~aytarish..."
 # navigator_plugin_git/commit_window/commit_window.nml:129
 "Undo the changes to the file under the cursor" = "Kursor ostidagi fayl oʻzgarishlarini bekor qilish"
-# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:187
 "~G~it" = "~G~it"
 # navigator_plugin_git/commit_window/commit_window.nml:144
 "Stage, compare and commit the work tree's changes" = "Ishchi daraxt oʻzgarishlarini indeksga qoʻshish, solishtirish va commit qilish"
@@ -42,7 +42,7 @@ name = "Oʻzbekcha"
 "~M~essage..." = "~X~abar..."
 # navigator_plugin_git/commit_window/commit_window.nml:157
 "Lo~g~" = "~J~urnal"
-# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:196
 "~B~ranches..." = "~S~hoxlar..."
 # navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
 "Git log" = "Git jurnali"
@@ -56,7 +56,7 @@ name = "Oʻzbekcha"
 "~A~ll branches" = "~B~archa shoxlar"
 # navigator_plugin_git/log_window/log_window.nml:121
 "The file under the cursor beside its version before the commit" = "Kursor ostidagi fayl commitdan oldingi versiyasi yonida"
-# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:195
 "~C~ommit..." = "~C~ommit..."
 # navigator_plugin_git/settings_page/settings_page.nml:22
 "~C~ommits read at a time" = "Bir martada oʻqiladigan ~c~ommitlar"
@@ -64,13 +64,15 @@ name = "Oʻzbekcha"
 "Draw the commit ~g~raph" = "Commitlar ~g~rafigini chizish"
 # navigator_plugin_git/settings_page/settings_page.nml:43
 "Open the Log on ~a~ll branches" = "Jurnalni ~b~archa shoxlarda ochish"
+# navigator_plugin_git/settings_page/settings_page.nml:53
+"Git ~s~tatus" = "~G~it holati"
 # navigator_plugin_git/__init__.py:69
 "The git command is not installed" = "git buyrugʻi oʻrnatilmagan"
 # navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
 "The active panel is not in a git repository" = "Faol panel git omborida emas"
 # navigator_plugin_git/__init__.py:148
 "Git: ~h~istory of this file" = "Git: bu fayl ~t~arixi"
-# navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/__init__.py:195
 "~L~og" = "~J~urnal"
 # navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
 "Git" = "Git"
@@ -170,7 +172,7 @@ name = "Oʻzbekcha"
 "{branch}: nothing to commit" = "{branch}: commit qilinadigan narsa yoʻq"
 # navigator_plugin_git/commit_window/commit_window.py:133
 "{n} not staged" = ["{n} ta indeksda emas", "{n} ta indeksda emas"]
-# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:223
 "nothing" = "hech narsa"
 # navigator_plugin_git/commit_window/commit_window.py:315
 "Committed {sha}" = "Commit qilindi: {sha}"
@@ -190,9 +192,17 @@ name = "Oʻzbekcha"
 "Untracked" = "Kuzatilmaydigan"
 # navigator_plugin_git/git_diff.py:29
 "Diff {left} with {right}" = "{left} va {right} farqi"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commits" = "Commitlar yoʻq"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commit matches the filter" = "Filtrga mos commit yoʻq"
-# navigator_plugin_git/log_window/log_window.py:67
+# navigator_plugin_git/log_window/log_window.py:75
 "Git log: {what}" = "Git jurnali: {what}"
+# navigator_plugin_git/panel_status.py:223
+"{n} commit ahead of its upstream" = ["upstream dan {n} ta commit oldinda", "upstream dan {n} ta commit oldinda"]
+# navigator_plugin_git/panel_status.py:225
+"{n} commit behind its upstream" = ["upstream dan {n} ta commit orqada", "upstream dan {n} ta commit orqada"]
+# navigator_plugin_git/panel_status.py:220
+"Git work tree, HEAD detached at {commit}" = "Git ish daraxti, HEAD {commit} da ajratilgan"
+# navigator_plugin_git/panel_status.py:221
+"Git work tree, on {branch}" = "Git ish daraxti, {branch} da"

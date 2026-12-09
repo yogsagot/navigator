@@ -20,7 +20,7 @@ name = "Bahasa Indonesia"
 "~R~ollback..." = "~R~ollback..."
 # navigator_plugin_git/commit_window/commit_window.nml:129
 "Undo the changes to the file under the cursor" = "Batalkan perubahan pada berkas di bawah kursor"
-# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:187
 "~G~it" = "~G~it"
 # navigator_plugin_git/commit_window/commit_window.nml:144
 "Stage, compare and commit the work tree's changes" = "Stage, bandingkan dan commit perubahan work tree"
@@ -42,7 +42,7 @@ name = "Bahasa Indonesia"
 "~M~essage..." = "~P~esan..."
 # navigator_plugin_git/commit_window/commit_window.nml:157
 "Lo~g~" = "Lo~g~"
-# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:196
 "~B~ranches..." = "Bra~n~ch..."
 # navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
 "Git log" = "Log git"
@@ -56,7 +56,7 @@ name = "Bahasa Indonesia"
 "~A~ll branches" = "~S~emua branch"
 # navigator_plugin_git/log_window/log_window.nml:121
 "The file under the cursor beside its version before the commit" = "Berkas di bawah kursor di samping versinya sebelum commit"
-# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:195
 "~C~ommit..." = "~C~ommit..."
 # navigator_plugin_git/settings_page/settings_page.nml:22
 "~C~ommits read at a time" = "~C~ommit dibaca sekali jalan"
@@ -64,13 +64,15 @@ name = "Bahasa Indonesia"
 "Draw the commit ~g~raph" = "Gambar ~g~rafik commit"
 # navigator_plugin_git/settings_page/settings_page.nml:43
 "Open the Log on ~a~ll branches" = "Buka Log pada ~s~emua branch"
+# navigator_plugin_git/settings_page/settings_page.nml:53
+"Git ~s~tatus" = "~S~tatus git"
 # navigator_plugin_git/__init__.py:69
 "The git command is not installed" = "Perintah git tidak terpasang"
 # navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
 "The active panel is not in a git repository" = "Panel aktif tidak berada di repositori git"
 # navigator_plugin_git/__init__.py:148
 "Git: ~h~istory of this file" = "Git: ~r~iwayat berkas ini"
-# navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/__init__.py:195
 "~L~og" = "~L~og"
 # navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
 "Git" = "Git"
@@ -170,7 +172,7 @@ name = "Bahasa Indonesia"
 "{branch}: nothing to commit" = "{branch}: tidak ada yang di-commit"
 # navigator_plugin_git/commit_window/commit_window.py:133
 "{n} not staged" = ["{n} belum di-stage"]
-# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:223
 "nothing" = "tidak ada"
 # navigator_plugin_git/commit_window/commit_window.py:315
 "Committed {sha}" = "Di-commit {sha}"
@@ -190,9 +192,17 @@ name = "Bahasa Indonesia"
 "Untracked" = "Tidak dilacak"
 # navigator_plugin_git/git_diff.py:29
 "Diff {left} with {right}" = "Diff {left} dengan {right}"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commits" = "Tidak ada commit"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commit matches the filter" = "Tidak ada commit yang cocok dengan filter"
-# navigator_plugin_git/log_window/log_window.py:67
+# navigator_plugin_git/log_window/log_window.py:75
 "Git log: {what}" = "Log git: {what}"
+# navigator_plugin_git/panel_status.py:223
+"{n} commit ahead of its upstream" = ["{n} commit di depan upstream"]
+# navigator_plugin_git/panel_status.py:225
+"{n} commit behind its upstream" = ["{n} commit di belakang upstream"]
+# navigator_plugin_git/panel_status.py:220
+"Git work tree, HEAD detached at {commit}" = "Work tree git, HEAD terlepas di {commit}"
+# navigator_plugin_git/panel_status.py:221
+"Git work tree, on {branch}" = "Work tree git, di {branch}"

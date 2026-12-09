@@ -20,7 +20,7 @@ name = "한국어"
 "~R~ollback..." = "롤백(~R~)..."
 # navigator_plugin_git/commit_window/commit_window.nml:129
 "Undo the changes to the file under the cursor" = "커서 위치 파일의 변경을 되돌립니다"
-# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:187
 "~G~it" = "~G~it"
 # navigator_plugin_git/commit_window/commit_window.nml:144
 "Stage, compare and commit the work tree's changes" = "작업 트리의 변경을 스테이징, 비교, 커밋"
@@ -42,7 +42,7 @@ name = "한국어"
 "~M~essage..." = "메시지(~M~)..."
 # navigator_plugin_git/commit_window/commit_window.nml:157
 "Lo~g~" = "로그(~G~)"
-# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:196
 "~B~ranches..." = "브랜치(~B~)..."
 # navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
 "Git log" = "Git 로그"
@@ -56,7 +56,7 @@ name = "한국어"
 "~A~ll branches" = "모든 브랜치(~A~)"
 # navigator_plugin_git/log_window/log_window.nml:121
 "The file under the cursor beside its version before the commit" = "커서 위치의 파일을 커밋 전 버전과 나란히 표시"
-# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:195
 "~C~ommit..." = "커밋(~C~)..."
 # navigator_plugin_git/settings_page/settings_page.nml:22
 "~C~ommits read at a time" = "한 번에 읽는 커밋 수(~C~)"
@@ -64,13 +64,15 @@ name = "한국어"
 "Draw the commit ~g~raph" = "커밋 그래프 그리기(~G~)"
 # navigator_plugin_git/settings_page/settings_page.nml:43
 "Open the Log on ~a~ll branches" = "로그를 모든 브랜치로 열기(~A~)"
+# navigator_plugin_git/settings_page/settings_page.nml:53
+"Git ~s~tatus" = "Git 상태(~S~)"
 # navigator_plugin_git/__init__.py:69
 "The git command is not installed" = "git 명령이 설치되어 있지 않습니다"
 # navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
 "The active panel is not in a git repository" = "활성 패널이 git 저장소 안에 있지 않습니다"
 # navigator_plugin_git/__init__.py:148
 "Git: ~h~istory of this file" = "Git: 이 파일의 기록(~H~)"
-# navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/__init__.py:195
 "~L~og" = "로그(~L~)"
 # navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
 "Git" = "Git"
@@ -170,7 +172,7 @@ name = "한국어"
 "{branch}: nothing to commit" = "{branch}: 커밋할 것이 없음"
 # navigator_plugin_git/commit_window/commit_window.py:133
 "{n} not staged" = ["{n}개 스테이징 안 됨"]
-# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:223
 "nothing" = "없음"
 # navigator_plugin_git/commit_window/commit_window.py:315
 "Committed {sha}" = "{sha} 커밋함"
@@ -190,9 +192,17 @@ name = "한국어"
 "Untracked" = "추적 안 됨"
 # navigator_plugin_git/git_diff.py:29
 "Diff {left} with {right}" = "{left}와(과) {right} 비교"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commits" = "커밋 없음"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commit matches the filter" = "필터에 맞는 커밋이 없습니다"
-# navigator_plugin_git/log_window/log_window.py:67
+# navigator_plugin_git/log_window/log_window.py:75
 "Git log: {what}" = "Git 로그: {what}"
+# navigator_plugin_git/panel_status.py:223
+"{n} commit ahead of its upstream" = ["업스트림보다 커밋 {n}개 앞섬"]
+# navigator_plugin_git/panel_status.py:225
+"{n} commit behind its upstream" = ["업스트림보다 커밋 {n}개 뒤처짐"]
+# navigator_plugin_git/panel_status.py:220
+"Git work tree, HEAD detached at {commit}" = "Git 작업 트리, HEAD가 {commit}에서 분리됨"
+# navigator_plugin_git/panel_status.py:221
+"Git work tree, on {branch}" = "Git 작업 트리, {branch} 브랜치"

@@ -170,7 +170,6 @@ Görünüş:
 - *İşarə simvolu* və *Nişan*: işarələnmiş fayl nişanla qeyd olunur və hansı nişanla.
 - *Link hədəfi sətri*: panelin altındakı sətir simvolik linkin hara göstərdiyini bildirir.
 - *Seçim bayraqları*: alt çərçivə panelin seçimlərini göstərir və klik birini dəyişir.
-- *Git vəziyyəti*: git iş ağacında hər faylın vəziyyəti və başlıqda budaq göstərilir.
 
 *Sağ düymə* siçanın sağ düyməsinin paneldə nə etdiyini seçir: kontekst menyusunu açmaq və ya faylları işarələmək.
 *Qovluq parametrlərini yadda saxla* hansı qovluqların öz sıralamasını, görünüşünü, sütunlarını və fayl maskasını

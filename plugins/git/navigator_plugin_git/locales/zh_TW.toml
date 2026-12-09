@@ -20,7 +20,7 @@ name = "繁體中文"
 "~R~ollback..." = "復原(~R~)..."
 # navigator_plugin_git/commit_window/commit_window.nml:129
 "Undo the changes to the file under the cursor" = "復原游標處檔案的變更"
-# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:187
 "~G~it" = "~G~it"
 # navigator_plugin_git/commit_window/commit_window.nml:144
 "Stage, compare and commit the work tree's changes" = "暫存、比較並提交工作樹的變更"
@@ -42,7 +42,7 @@ name = "繁體中文"
 "~M~essage..." = "訊息(~M~)..."
 # navigator_plugin_git/commit_window/commit_window.nml:157
 "Lo~g~" = "日誌(~G~)"
-# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:196
 "~B~ranches..." = "分支(~B~)..."
 # navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
 "Git log" = "Git 日誌"
@@ -56,7 +56,7 @@ name = "繁體中文"
 "~A~ll branches" = "所有分支(~A~)"
 # navigator_plugin_git/log_window/log_window.nml:121
 "The file under the cursor beside its version before the commit" = "游標處的檔案與其提交前的版本並排顯示"
-# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:195
 "~C~ommit..." = "提交(~C~)..."
 # navigator_plugin_git/settings_page/settings_page.nml:22
 "~C~ommits read at a time" = "每次讀取的提交數(~C~)"
@@ -64,13 +64,15 @@ name = "繁體中文"
 "Draw the commit ~g~raph" = "繪製提交圖(~G~)"
 # navigator_plugin_git/settings_page/settings_page.nml:43
 "Open the Log on ~a~ll branches" = "日誌預設顯示所有分支(~A~)"
+# navigator_plugin_git/settings_page/settings_page.nml:53
+"Git ~s~tatus" = "Git 狀態(~S~)"
 # navigator_plugin_git/__init__.py:69
 "The git command is not installed" = "未安裝 git 命令"
 # navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
 "The active panel is not in a git repository" = "作用中面板不在 git 儲存庫中"
 # navigator_plugin_git/__init__.py:148
 "Git: ~h~istory of this file" = "Git：此檔案的歷史(~H~)"
-# navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/__init__.py:195
 "~L~og" = "日誌(~L~)"
 # navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
 "Git" = "Git"
@@ -170,7 +172,7 @@ name = "繁體中文"
 "{branch}: nothing to commit" = "{branch}：沒有要提交的內容"
 # navigator_plugin_git/commit_window/commit_window.py:133
 "{n} not staged" = ["{n} 個未暫存"]
-# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:223
 "nothing" = "無"
 # navigator_plugin_git/commit_window/commit_window.py:315
 "Committed {sha}" = "已提交 {sha}"
@@ -190,9 +192,17 @@ name = "繁體中文"
 "Untracked" = "未追蹤"
 # navigator_plugin_git/git_diff.py:29
 "Diff {left} with {right}" = "比較 {left} 與 {right}"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commits" = "沒有提交"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commit matches the filter" = "沒有符合篩選條件的提交"
-# navigator_plugin_git/log_window/log_window.py:67
+# navigator_plugin_git/log_window/log_window.py:75
 "Git log: {what}" = "Git 日誌：{what}"
+# navigator_plugin_git/panel_status.py:223
+"{n} commit ahead of its upstream" = ["領先上游 {n} 個提交"]
+# navigator_plugin_git/panel_status.py:225
+"{n} commit behind its upstream" = ["落後上游 {n} 個提交"]
+# navigator_plugin_git/panel_status.py:220
+"Git work tree, HEAD detached at {commit}" = "Git 工作樹，HEAD 分離於 {commit}"
+# navigator_plugin_git/panel_status.py:221
+"Git work tree, on {branch}" = "Git 工作樹，位於 {branch}"

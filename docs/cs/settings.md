@@ -168,7 +168,6 @@ Zobrazení:
 - *Znak označení* a *Znak*: označený soubor se vyznačí znakem, a kterým.
 - *Řádek cíle odkazu*: řádek pod panelem ukazuje, kam vede symbolický odkaz.
 - *Příznaky voleb*: spodní rámeček zobrazuje volby panelu a kliknutím se volba přepne.
-- *Stav gitu*: v pracovním stromu gitu stav každého souboru a větev v titulku.
 
 *Pravé tlačítko* určuje, co v panelu dělá pravé tlačítko myši: otevře místní nabídku, nebo označuje soubory.
 *Pamatovat nastavení adresáře* určuje, které adresáře si ponechají vlastní řazení, zobrazení, sloupce a masku

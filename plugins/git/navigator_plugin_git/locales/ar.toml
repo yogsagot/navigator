@@ -20,7 +20,7 @@ name = "العربية"
 "~R~ollback..." = "استرجا~ع~..."
 # navigator_plugin_git/commit_window/commit_window.nml:129
 "Undo the changes to the file under the cursor" = "التراجع عن تغييرات الملف تحت المؤشر"
-# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:187
 "~G~it" = "~G~it"
 # navigator_plugin_git/commit_window/commit_window.nml:144
 "Stage, compare and commit the work tree's changes" = "تجهيز تغييرات شجرة العمل ومقارنتها وإيداعها"
@@ -42,7 +42,7 @@ name = "العربية"
 "~M~essage..." = "ال~ر~سالة..."
 # navigator_plugin_git/commit_window/commit_window.nml:157
 "Lo~g~" = "ال~س~جل"
-# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:196
 "~B~ranches..." = "ال~ف~روع..."
 # navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
 "Git log" = "سجل Git"
@@ -56,7 +56,7 @@ name = "العربية"
 "~A~ll branches" = "~ك~ل الفروع"
 # navigator_plugin_git/log_window/log_window.nml:121
 "The file under the cursor beside its version before the commit" = "الملف تحت المؤشر بجانب نسخته قبل الإيداع"
-# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:195
 "~C~ommit..." = "إ~ي~داع..."
 # navigator_plugin_git/settings_page/settings_page.nml:22
 "~C~ommits read at a time" = "~ا~لإيداعات المقروءة في كل مرة"
@@ -64,13 +64,15 @@ name = "العربية"
 "Draw the commit ~g~raph" = "رسم م~خ~طط الإيداعات"
 # navigator_plugin_git/settings_page/settings_page.nml:43
 "Open the Log on ~a~ll branches" = "فتح السجل على ~ك~ل الفروع"
+# navigator_plugin_git/settings_page/settings_page.nml:53
+"Git ~s~tatus" = "~و~ضع Git"
 # navigator_plugin_git/__init__.py:69
 "The git command is not installed" = "الأمر git غير مثبت"
 # navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
 "The active panel is not in a git repository" = "اللوحة النشطة ليست في مستودع git"
 # navigator_plugin_git/__init__.py:148
 "Git: ~h~istory of this file" = "Git: ~ت~اريخ هذا الملف"
-# navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/__init__.py:195
 "~L~og" = "ال~س~جل"
 # navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
 "Git" = "Git"
@@ -170,7 +172,7 @@ name = "العربية"
 "{branch}: nothing to commit" = "{branch}: لا شيء للإيداع"
 # navigator_plugin_git/commit_window/commit_window.py:133
 "{n} not staged" = ["{n} غير مجهز", "واحد غير مجهز", "اثنان غير مجهزين", "{n} غير مجهزة", "{n} غير مجهز", "{n} غير مجهز"]
-# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:223
 "nothing" = "لا شيء"
 # navigator_plugin_git/commit_window/commit_window.py:315
 "Committed {sha}" = "أُودع {sha}"
@@ -190,9 +192,17 @@ name = "العربية"
 "Untracked" = "غير متتبعة"
 # navigator_plugin_git/git_diff.py:29
 "Diff {left} with {right}" = "الفروق بين {left} و{right}"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commits" = "لا إيداعات"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commit matches the filter" = "لا إيداع يطابق المرشح"
-# navigator_plugin_git/log_window/log_window.py:67
+# navigator_plugin_git/log_window/log_window.py:75
 "Git log: {what}" = "سجل Git: {what}"
+# navigator_plugin_git/panel_status.py:223
+"{n} commit ahead of its upstream" = ["متقدم بـ {n} إيداع عن الفرع الأعلى", "متقدم بإيداع واحد عن الفرع الأعلى", "متقدم بإيداعين عن الفرع الأعلى", "متقدم بـ {n} إيداعات عن الفرع الأعلى", "متقدم بـ {n} إيداعا عن الفرع الأعلى", "متقدم بـ {n} إيداع عن الفرع الأعلى"]
+# navigator_plugin_git/panel_status.py:225
+"{n} commit behind its upstream" = ["متأخر بـ {n} إيداع عن الفرع الأعلى", "متأخر بإيداع واحد عن الفرع الأعلى", "متأخر بإيداعين عن الفرع الأعلى", "متأخر بـ {n} إيداعات عن الفرع الأعلى", "متأخر بـ {n} إيداعا عن الفرع الأعلى", "متأخر بـ {n} إيداع عن الفرع الأعلى"]
+# navigator_plugin_git/panel_status.py:220
+"Git work tree, HEAD detached at {commit}" = "شجرة عمل git، HEAD منفصل عند {commit}"
+# navigator_plugin_git/panel_status.py:221
+"Git work tree, on {branch}" = "شجرة عمل git، على {branch}"

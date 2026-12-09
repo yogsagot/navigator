@@ -20,7 +20,7 @@ name = "বাংলা"
 "~R~ollback..." = "ফেরত(~R~)..."
 # navigator_plugin_git/commit_window/commit_window.nml:129
 "Undo the changes to the file under the cursor" = "কার্সরের নিচের ফাইলের পরিবর্তন বাতিল করুন"
-# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:187
 "~G~it" = "Git(~G~)"
 # navigator_plugin_git/commit_window/commit_window.nml:144
 "Stage, compare and commit the work tree's changes" = "ওয়ার্ক ট্রির পরিবর্তন স্টেজ, তুলনা ও কমিট করুন"
@@ -42,7 +42,7 @@ name = "বাংলা"
 "~M~essage..." = "বার্তা(~M~)..."
 # navigator_plugin_git/commit_window/commit_window.nml:157
 "Lo~g~" = "লগ(~G~)"
-# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:196
 "~B~ranches..." = "ব্রাঞ্চ(~B~)..."
 # navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
 "Git log" = "Git লগ"
@@ -56,7 +56,7 @@ name = "বাংলা"
 "~A~ll branches" = "সব ব্রাঞ্চ(~A~)"
 # navigator_plugin_git/log_window/log_window.nml:121
 "The file under the cursor beside its version before the commit" = "কার্সরের নিচের ফাইল কমিটের আগের সংস্করণের পাশে"
-# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:195
 "~C~ommit..." = "কমিট(~C~)..."
 # navigator_plugin_git/settings_page/settings_page.nml:22
 "~C~ommits read at a time" = "একবারে পড়া কমিট(~C~)"
@@ -64,13 +64,15 @@ name = "বাংলা"
 "Draw the commit ~g~raph" = "কমিট গ্রাফ আঁকুন(~G~)"
 # navigator_plugin_git/settings_page/settings_page.nml:43
 "Open the Log on ~a~ll branches" = "লগ সব ব্রাঞ্চে খুলুন(~A~)"
+# navigator_plugin_git/settings_page/settings_page.nml:53
+"Git ~s~tatus" = "Git অবস্থা(~S~)"
 # navigator_plugin_git/__init__.py:69
 "The git command is not installed" = "git কমান্ড ইনস্টল করা নেই"
 # navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
 "The active panel is not in a git repository" = "সক্রিয় প্যানেল কোনো git রিপোজিটরিতে নেই"
 # navigator_plugin_git/__init__.py:148
 "Git: ~h~istory of this file" = "Git: এই ফাইলের ইতিহাস(~H~)"
-# navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/__init__.py:195
 "~L~og" = "লগ(~L~)"
 # navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
 "Git" = "Git"
@@ -170,7 +172,7 @@ name = "বাংলা"
 "{branch}: nothing to commit" = "{branch}: কমিট করার কিছু নেই"
 # navigator_plugin_git/commit_window/commit_window.py:133
 "{n} not staged" = ["{n}টি স্টেজ হয়নি", "{n}টি স্টেজ হয়নি"]
-# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:223
 "nothing" = "কিছু না"
 # navigator_plugin_git/commit_window/commit_window.py:315
 "Committed {sha}" = "{sha} কমিট হয়েছে"
@@ -190,9 +192,17 @@ name = "বাংলা"
 "Untracked" = "অনুসরণহীন"
 # navigator_plugin_git/git_diff.py:29
 "Diff {left} with {right}" = "{left} ও {right}-এর পার্থক্য"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commits" = "কোনো কমিট নেই"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commit matches the filter" = "কোনো কমিট ফিল্টারের সাথে মেলে না"
-# navigator_plugin_git/log_window/log_window.py:67
+# navigator_plugin_git/log_window/log_window.py:75
 "Git log: {what}" = "Git লগ: {what}"
+# navigator_plugin_git/panel_status.py:223
+"{n} commit ahead of its upstream" = ["upstream-এর চেয়ে {n}টি commit এগিয়ে", "upstream-এর চেয়ে {n}টি commit এগিয়ে"]
+# navigator_plugin_git/panel_status.py:225
+"{n} commit behind its upstream" = ["upstream-এর চেয়ে {n}টি commit পিছিয়ে", "upstream-এর চেয়ে {n}টি commit পিছিয়ে"]
+# navigator_plugin_git/panel_status.py:220
+"Git work tree, HEAD detached at {commit}" = "Git কাজের ট্রি, HEAD {commit}-এ বিচ্ছিন্ন"
+# navigator_plugin_git/panel_status.py:221
+"Git work tree, on {branch}" = "Git কাজের ট্রি, {branch}-এ"

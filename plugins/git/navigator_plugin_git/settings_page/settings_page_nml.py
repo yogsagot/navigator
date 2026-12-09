@@ -29,8 +29,8 @@ __all__ = ["GitSettingsPage"]
 class GitSettingsPage(SettingsPage, _Component):
     """Options > Settings > Git: ``[plugin_git]`` -- how many commits the Log
 
-    reads at a time, whether it draws the graph, and whether it opens on every
-    branch.  A page a plugin adds (``host.register_settings_page``); each control
+    reads at a time, whether it draws the graph, whether it opens on every
+    branch, and whether the panels show git's status.  A page a plugin adds (``host.register_settings_page``); each control
     says the setting it edits (``key:``), and ``SettingsPage`` does the rest.
     """
 
@@ -47,12 +47,14 @@ class GitSettingsPage(SettingsPage, _Component):
     log_limit: MaskedField    # settings_page.nml:17
     show_graph: CheckBoxes    # settings_page.nml:28
     all_branches: CheckBoxes    # settings_page.nml:37
+    panel_status: CheckBoxes    # settings_page.nml:47
 
     def __init__(self, **kwargs: _Any) -> None:
         super().__init__(**kwargs)
         self.log_limit = MaskedField(parent=self)    # settings_page.nml:16
         self.show_graph = CheckBoxes(parent=self)    # settings_page.nml:27
         self.all_branches = CheckBoxes(parent=self)    # settings_page.nml:36
+        self.panel_status = CheckBoxes(parent=self)    # settings_page.nml:46
 
         self.log_limit.key = 'log_limit'    # settings_page.nml:18
         self.log_limit.x = 3    # settings_page.nml:19
@@ -83,6 +85,16 @@ class GitSettingsPage(SettingsPage, _Component):
         self.all_branches.height = 1    # settings_page.nml:42
         self.all_branches.items = _bind(    # settings_page.nml:43
             lambda _o: [_tr('Open the Log on ~a~ll branches')],
+            yielding=True,
+        )
+
+        self.panel_status.key = 'panel_status'    # settings_page.nml:48
+        self.panel_status.x = 2    # settings_page.nml:49
+        self.panel_status.y = 5    # settings_page.nml:50
+        self.panel_status.width = 40    # settings_page.nml:51
+        self.panel_status.height = 1    # settings_page.nml:52
+        self.panel_status.items = _bind(    # settings_page.nml:53
+            lambda _o: [_tr('Git ~s~tatus')],
             yielding=True,
         )
 

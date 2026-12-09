@@ -20,7 +20,7 @@ name = "Nederlands"
 "~R~ollback..." = "~H~erstellen..."
 # navigator_plugin_git/commit_window/commit_window.nml:129
 "Undo the changes to the file under the cursor" = "De wijzigingen in het bestand onder de cursor ongedaan maken"
-# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:187
 "~G~it" = "Gi~t~"
 # navigator_plugin_git/commit_window/commit_window.nml:144
 "Stage, compare and commit the work tree's changes" = "Wijzigingen van de werkboom stagen, vergelijken en committen"
@@ -42,7 +42,7 @@ name = "Nederlands"
 "~M~essage..." = "Beric~h~t..."
 # navigator_plugin_git/commit_window/commit_window.nml:157
 "Lo~g~" = "Lo~g~"
-# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:196
 "~B~ranches..." = "B~r~anches..."
 # navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
 "Git log" = "Git-log"
@@ -56,7 +56,7 @@ name = "Nederlands"
 "~A~ll branches" = "~A~lle branches"
 # navigator_plugin_git/log_window/log_window.nml:121
 "The file under the cursor beside its version before the commit" = "Het bestand onder de cursor naast zijn versie vóór de commit"
-# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:195
 "~C~ommit..." = "~C~ommit..."
 # navigator_plugin_git/settings_page/settings_page.nml:22
 "~C~ommits read at a time" = "~C~ommits per keer gelezen"
@@ -64,13 +64,15 @@ name = "Nederlands"
 "Draw the commit ~g~raph" = "Commit~g~rafiek tekenen"
 # navigator_plugin_git/settings_page/settings_page.nml:43
 "Open the Log on ~a~ll branches" = "De log openen op ~a~lle branches"
+# navigator_plugin_git/settings_page/settings_page.nml:53
+"Git ~s~tatus" = "~G~it-status"
 # navigator_plugin_git/__init__.py:69
 "The git command is not installed" = "De opdracht git is niet geïnstalleerd"
 # navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
 "The active panel is not in a git repository" = "Het actieve paneel staat niet in een git-repository"
 # navigator_plugin_git/__init__.py:148
 "Git: ~h~istory of this file" = "Git: ~g~eschiedenis van dit bestand"
-# navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/__init__.py:195
 "~L~og" = "L~o~g"
 # navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
 "Git" = "Git"
@@ -170,7 +172,7 @@ name = "Nederlands"
 "{branch}: nothing to commit" = "{branch}: niets te committen"
 # navigator_plugin_git/commit_window/commit_window.py:133
 "{n} not staged" = ["{n} niet gestaged", "{n} niet gestaged"]
-# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:223
 "nothing" = "niets"
 # navigator_plugin_git/commit_window/commit_window.py:315
 "Committed {sha}" = "{sha} gecommit"
@@ -190,9 +192,17 @@ name = "Nederlands"
 "Untracked" = "Niet gevolgd"
 # navigator_plugin_git/git_diff.py:29
 "Diff {left} with {right}" = "Diff van {left} met {right}"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commits" = "Geen commits"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commit matches the filter" = "Geen commit past bij het filter"
-# navigator_plugin_git/log_window/log_window.py:67
+# navigator_plugin_git/log_window/log_window.py:75
 "Git log: {what}" = "Git-log: {what}"
+# navigator_plugin_git/panel_status.py:223
+"{n} commit ahead of its upstream" = ["{n} commit voor op zijn upstream", "{n} commits voor op zijn upstream"]
+# navigator_plugin_git/panel_status.py:225
+"{n} commit behind its upstream" = ["{n} commit achter op zijn upstream", "{n} commits achter op zijn upstream"]
+# navigator_plugin_git/panel_status.py:220
+"Git work tree, HEAD detached at {commit}" = "Git-werkboom, HEAD los op {commit}"
+# navigator_plugin_git/panel_status.py:221
+"Git work tree, on {branch}" = "Git-werkboom, op {branch}"

@@ -741,7 +741,7 @@ def test_a_panel_row_names_itself_whole_while_cut_and_a_links_target(place, mode
 
 def test_the_panel_title_says_what_it_leaves_out(place):
     from navigator.__main__ import Navigator
-    from navigator.lib.system.gitstatus import GitState
+    from navigator.lib.appearance import panel_extras
 
     deep = place / "one" / "a-rather-long-directory-name" / "and-another-one-below-it"
     deep.mkdir(parents=True)
@@ -760,19 +760,19 @@ def test_the_panel_title_says_what_it_leaves_out(place):
         settle()
         seen["mask"] = plain(over_title(panel))
         panel.file_mask = "*"
-        panel.git = GitState("main", ahead=2, behind=1)
+        # A plugin's piece of the title (Host.register_panel_title: the git plugin's branch) and its lines.
+        panel_extras.register_title("plugin_p_branch", lambda p: "main",
+                                    tooltip=lambda p: ["On main", "2 commits ahead"], owner="p")
         settle()
-        seen["git"] = over_title(panel)
-        panel.git = GitState("1a2b3c4", detached=True)
-        settle()
-        seen["detached"] = over_title(panel)
+        seen["title"] = panel.title_text()
+        seen["plugin"] = over_title(panel)
+        panel_extras.unregister_title("plugin_p_branch")
 
     run_app(app, [look])
     assert seen["cut"] == str(deep)
     assert seen["beside"] == ""
     assert seen["mask"] == f"{deep}\nOnly files matching *.c are shown (Alt-Del)"
-    assert seen["git"].endswith("Git work tree, on main\n2 commits ahead of its upstream\n1 commit behind its upstream")
-    assert seen["detached"].endswith("Git work tree, HEAD detached at 1a2b3c4")
+    assert seen["plugin"].endswith("On main\n2 commits ahead")
 
 
 def test_a_panel_title_that_says_it_all_has_no_tooltip(place):

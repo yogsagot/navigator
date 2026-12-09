@@ -1,8 +1,8 @@
 # Version control
 
 The version control plugin marks files in the panels for Mercurial, Subversion and Jujutsu working copies, the way
-Navigator marks them for git. In a directory of a working copy each changed entry gets a letter after its name, in
-git's colours:
+the git plugin marks them for git. In a directory of a working copy each changed entry gets a letter after its name, in
+the *VCS* colours of `Options > Colors`:
 
 | Letter | Meaning |
 |---|---|
@@ -27,7 +27,7 @@ no letters.
 
 ## Jujutsu and git together
 
-A Jujutsu repository made with `jj git init --colocate` is a git one too, and Navigator's own git letters already show
+A Jujutsu repository made with `jj git init --colocate` is a git one too, and the git plugin's letters show
 there. The plugin leaves such a repository to git unless *colocated_jj* is set, when Jujutsu's letter is shown as well,
 to the left of git's.
 

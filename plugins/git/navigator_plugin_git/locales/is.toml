@@ -20,7 +20,7 @@ name = "Íslenska"
 "~R~ollback..." = "~A~fturkalla..."
 # navigator_plugin_git/commit_window/commit_window.nml:129
 "Undo the changes to the file under the cursor" = "Afturkalla breytingarnar á skránni við bendilinn"
-# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:187
 "~G~it" = "~G~it"
 # navigator_plugin_git/commit_window/commit_window.nml:144
 "Stage, compare and commit the work tree's changes" = "Sviðsetja, bera saman og commit-a breytingar vinnutrésins"
@@ -42,7 +42,7 @@ name = "Íslenska"
 "~M~essage..." = "S~k~ilaboð..."
 # navigator_plugin_git/commit_window/commit_window.nml:157
 "Lo~g~" = "A~n~náll"
-# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:196
 "~B~ranches..." = "G~r~einar..."
 # navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
 "Git log" = "Git-annáll"
@@ -56,7 +56,7 @@ name = "Íslenska"
 "~A~ll branches" = "~A~llar greinar"
 # navigator_plugin_git/log_window/log_window.nml:121
 "The file under the cursor beside its version before the commit" = "Skráin við bendilinn við hlið útgáfu sinnar fyrir commit"
-# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:195
 "~C~ommit..." = "~C~ommit..."
 # navigator_plugin_git/settings_page/settings_page.nml:22
 "~C~ommits read at a time" = "~C~ommit lesin í einu"
@@ -64,13 +64,15 @@ name = "Íslenska"
 "Draw the commit ~g~raph" = "Teikna commit-~g~rafið"
 # navigator_plugin_git/settings_page/settings_page.nml:43
 "Open the Log on ~a~ll branches" = "Opna annálinn með ~ö~llum greinum"
+# navigator_plugin_git/settings_page/settings_page.nml:53
+"Git ~s~tatus" = "~S~taða Git"
 # navigator_plugin_git/__init__.py:69
 "The git command is not installed" = "Skipunin git er ekki uppsett"
 # navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
 "The active panel is not in a git repository" = "Virka spjaldið er ekki í git-geymslu"
 # navigator_plugin_git/__init__.py:148
 "Git: ~h~istory of this file" = "Git: ~s~aga þessarar skrár"
-# navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/__init__.py:195
 "~L~og" = "~A~nnáll"
 # navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
 "Git" = "Git"
@@ -170,7 +172,7 @@ name = "Íslenska"
 "{branch}: nothing to commit" = "{branch}: ekkert til að commit-a"
 # navigator_plugin_git/commit_window/commit_window.py:133
 "{n} not staged" = ["{n} ekki sviðsett", "{n} ekki sviðsett"]
-# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:223
 "nothing" = "ekkert"
 # navigator_plugin_git/commit_window/commit_window.py:315
 "Committed {sha}" = "Commit-aði {sha}"
@@ -190,9 +192,17 @@ name = "Íslenska"
 "Untracked" = "Ekki rakið"
 # navigator_plugin_git/git_diff.py:29
 "Diff {left} with {right}" = "Diff {left} við {right}"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commits" = "Engin commit"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commit matches the filter" = "Ekkert commit passar við síuna"
-# navigator_plugin_git/log_window/log_window.py:67
+# navigator_plugin_git/log_window/log_window.py:75
 "Git log: {what}" = "Git-annáll: {what}"
+# navigator_plugin_git/panel_status.py:223
+"{n} commit ahead of its upstream" = ["{n} commit á undan upstream", "{n} commit á undan upstream"]
+# navigator_plugin_git/panel_status.py:225
+"{n} commit behind its upstream" = ["{n} commit á eftir upstream", "{n} commit á eftir upstream"]
+# navigator_plugin_git/panel_status.py:220
+"Git work tree, HEAD detached at {commit}" = "Git-vinnutré, HEAD laus á {commit}"
+# navigator_plugin_git/panel_status.py:221
+"Git work tree, on {branch}" = "Git-vinnutré, á {branch}"

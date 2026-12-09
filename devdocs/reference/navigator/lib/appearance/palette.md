@@ -63,7 +63,8 @@ The directory beside `navigator.ini` that Store palette writes themes into and `
 def read_palette(path: Path) -> dict[str, str]
 ```
 
-*path*'s definitions, as written.  Raises `OSError`.
+*path*'s definitions, as written (a name from before a rename in its present spelling,
+`scheme.renamed`).  Raises `OSError`.
 
 ### `entry_values()`
 

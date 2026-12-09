@@ -104,9 +104,11 @@ The git plugin.
 - [`navigator_plugin_git.git_diff`](navigator_plugin_git/git_diff.md) -- Two versions of one file side by side: Navigator's diff window, fed from git.
 - [`navigator_plugin_git.graph`](navigator_plugin_git/graph.md) -- The commit graph beside the Log's subjects, as PyCharm draws it: a lane per line of history, the commit a dot in its lane, merges and branch points joined by corners.
 - [`navigator_plugin_git.log_window`](navigator_plugin_git/log_window/README.md) -- Utilities > Git > Log.
+- [`navigator_plugin_git.panel_status`](navigator_plugin_git/panel_status.md) -- Git in the panels: a letter after each name in a work tree, the branch and how far it is ahead of and behind its upstream in the title, and those in the title's tooltip.
 - [`navigator_plugin_git.repo`](navigator_plugin_git/repo.md) -- The git command, and what it says, read into data: no widgets here.
 - [`navigator_plugin_git.settings`](navigator_plugin_git/settings.md) -- `[plugin_git]` in `navigator.ini`: the git plugin's own settings.
 - [`navigator_plugin_git.settings_page`](navigator_plugin_git/settings_page/README.md) -- Options > Settings > Git.
+- [`navigator_plugin_git.status`](navigator_plugin_git/status.md) -- What git thinks of the directory a panel shows: a letter per entry and the branch for the title (`panel_status` puts them in the panels).
 
 ## [`tools`](tools/README.md)
 

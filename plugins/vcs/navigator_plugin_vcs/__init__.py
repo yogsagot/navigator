@@ -23,8 +23,7 @@ from navigator.plugin import Plugin
 from navigator.settings import SETTINGS, Section, Setting
 
 from navigator_plugin_vcs import refresher
-from navigator_plugin_vcs.marks import find_root
-from navigator.lib.system.gitstatus import CLASSES
+from navigator_plugin_vcs.marks import CLASSES, find_root
 
 
 class VcsData(Section):

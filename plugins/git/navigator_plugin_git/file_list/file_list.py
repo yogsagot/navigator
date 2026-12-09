@@ -15,7 +15,7 @@ from typing import Any
 from navkit.i18n import tr
 from navkit.style import Style
 
-from navigator.lib.system.gitstatus import CLASSES
+from navigator_plugin_git.status import CLASSES
 from navigator.widgets.shell.process_list import ColumnList
 
 #: The status letter's column.

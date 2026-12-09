@@ -82,7 +82,7 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
   `tools/plugin_index/build_index.py` and published on `gh-pages` under `plugins/` by
   `.github/workflows/plugin-index.yml` (`tools/plugin_index/publish-gh-pages.sh`), signed with the release's key
   (`navigator-plugins`)
-- `plugins/*/` are the first-party plugins: `git` (PyCharm's Log, Commit window, Branches) and `documents` (EPUB,
+- `plugins/*/` are the first-party plugins: `git` (status letters and branch in the panels -- Navigator itself knows no git --, PyCharm's Log, Commit window, Branches) and `documents` (EPUB,
   DOCX, OpenDocument, FB2, `.ipynb` in F3's Markup view), `binaries` (F3 on ELF/PE/Mach-O: headers, libraries,
   symbols, strings), `httpindex` (web servers' directory listings as a read-only `http(s)://` drive),
   `backups` (restic and borg repositories as read-only `restic://`/`borg://` drives), `tags`

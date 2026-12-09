@@ -165,7 +165,6 @@ Birting:
 - *Merkjastafur* og *Merki*: merkt skrá er auðkennd með tákni, og hvaða tákn það er.
 - *Lína tengilmarks*: lína undir spjaldinu sýnir hvert táknrænn tengill bendir.
 - *Valkostaflögg*: neðri rammi sýnir valkosti spjaldsins og smellur skiptir einum.
-- *Staða Git*: í git-vinnutré, staða hverrar skrár, og greinin í titlinum.
 
 *Hægri hnappur* velur hvað hægri músarhnappurinn gerir í spjaldi: opna samhengisvalmynd, eða merkja skrár.
 *Muna möppustillingar* velur hvaða möppur halda sinni eigin röðun, sýn, dálkum og skráargrímu.

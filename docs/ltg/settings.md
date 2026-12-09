@@ -165,7 +165,6 @@ Ruodeišona:
 - *Atlasis zeime* i *Atl. zeime*: atlasāts fails tiek atzeimāts ar zeimi, i kuru zeimi.
 - *Saitis miērķs*: rinda zam paneļa ruoda, kur sasaisteita simbolyska saite.
 - *Opceju karūgi*: apakšejais rūbs ruoda paneļa opcejis, i klikšķis puorslādz vīnu.
-- *Git markiejums*: git darba kūkā kotra faila statuss i atzars virsrakstā.
 
 *Lobuo poga* izavielej, kū lobuo pelis poga dora panelī: attaisa konteksta izvieļni voi atzeimoj failus.
 *Atguoduot direktoreju īstatejumus* izavielej, kuri direktoreji tur sovu kuortuošonu, skotu, kolonys i failu masku.

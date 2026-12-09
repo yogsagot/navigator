@@ -164,7 +164,6 @@ Prikaz:
 - *Znak označavanja* i *Znak*: označena datoteka označava se znakom, i to kojim.
 - *Redak cilja veze*: redak ispod ploče pokazuje kamo pokazuje simbolička veza.
 - *Zastavice mogućnosti*: donji okvir prikazuje mogućnosti ploče, a klik jednu od njih mijenja.
-- *Stanje Gita*: u git radnom stablu, stanje svake datoteke i grana u naslovu.
 
 *Desna tipka* bira što desna tipka miša radi u ploči: otvara kontekstni izbornik ili označava datoteke. *Zapamti
 postavke mape* bira koje mape zadržavaju svoj redoslijed, prikaz, stupce i masku datoteka.

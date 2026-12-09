@@ -20,7 +20,7 @@ name = "اردو"
 "~R~ollback..." = "~ر~ول بیک..."
 # navigator_plugin_git/commit_window/commit_window.nml:129
 "Undo the changes to the file under the cursor" = "کرسر کے نیچے والی فائل کی تبدیلیاں واپس لیں"
-# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:187
 "~G~it" = "~G~it"
 # navigator_plugin_git/commit_window/commit_window.nml:144
 "Stage, compare and commit the work tree's changes" = "ورک ٹری کی تبدیلیاں stage، موازنہ اور commit کریں"
@@ -42,7 +42,7 @@ name = "اردو"
 "~M~essage..." = "~پ~یغام..."
 # navigator_plugin_git/commit_window/commit_window.nml:157
 "Lo~g~" = "~ل~اگ"
-# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:196
 "~B~ranches..." = "~ش~اخیں..."
 # navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
 "Git log" = "Git لاگ"
@@ -56,7 +56,7 @@ name = "اردو"
 "~A~ll branches" = "~ت~مام شاخیں"
 # navigator_plugin_git/log_window/log_window.nml:121
 "The file under the cursor beside its version before the commit" = "کرسر کے نیچے والی فائل commit سے پہلے کے ورژن کے ساتھ"
-# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:195
 "~C~ommit..." = "~C~ommit..."
 # navigator_plugin_git/settings_page/settings_page.nml:22
 "~C~ommits read at a time" = "ایک بار میں پڑھے گئے ~c~ommits"
@@ -64,13 +64,15 @@ name = "اردو"
 "Draw the commit ~g~raph" = "commit ~گ~راف بنائیں"
 # navigator_plugin_git/settings_page/settings_page.nml:43
 "Open the Log on ~a~ll branches" = "لاگ ~ت~مام شاخوں پر کھولیں"
+# navigator_plugin_git/settings_page/settings_page.nml:53
+"Git ~s~tatus" = "~G~it حالت"
 # navigator_plugin_git/__init__.py:69
 "The git command is not installed" = "git کمانڈ انسٹال نہیں"
 # navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
 "The active panel is not in a git repository" = "فعال پینل git ریپوزٹری میں نہیں"
 # navigator_plugin_git/__init__.py:148
 "Git: ~h~istory of this file" = "Git: اس فائل کی ~ت~اریخ"
-# navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/__init__.py:195
 "~L~og" = "~ل~اگ"
 # navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
 "Git" = "Git"
@@ -170,7 +172,7 @@ name = "اردو"
 "{branch}: nothing to commit" = "{branch}: commit کو کچھ نہیں"
 # navigator_plugin_git/commit_window/commit_window.py:133
 "{n} not staged" = ["{n} staged نہیں", "{n} staged نہیں"]
-# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:223
 "nothing" = "کچھ نہیں"
 # navigator_plugin_git/commit_window/commit_window.py:315
 "Committed {sha}" = "commit ہو گیا {sha}"
@@ -190,9 +192,17 @@ name = "اردو"
 "Untracked" = "غیر ٹریک شدہ"
 # navigator_plugin_git/git_diff.py:29
 "Diff {left} with {right}" = "{left} کا {right} سے فرق"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commits" = "کوئی commit نہیں"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commit matches the filter" = "کوئی commit فلٹر سے میل نہیں کھاتا"
-# navigator_plugin_git/log_window/log_window.py:67
+# navigator_plugin_git/log_window/log_window.py:75
 "Git log: {what}" = "Git لاگ: {what}"
+# navigator_plugin_git/panel_status.py:223
+"{n} commit ahead of its upstream" = ["upstream سے {n} commit آگے", "upstream سے {n} commit آگے"]
+# navigator_plugin_git/panel_status.py:225
+"{n} commit behind its upstream" = ["upstream سے {n} commit پیچھے", "upstream سے {n} commit پیچھے"]
+# navigator_plugin_git/panel_status.py:220
+"Git work tree, HEAD detached at {commit}" = "Git ورک ٹری، HEAD {commit} پر الگ"
+# navigator_plugin_git/panel_status.py:221
+"Git work tree, on {branch}" = "Git ورک ٹری، {branch} پر"

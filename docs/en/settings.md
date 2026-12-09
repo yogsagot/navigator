@@ -167,7 +167,6 @@ Display:
 - *Tag character* and *Tag sign*: a tagged file is marked with a sign, and which sign.
 - *Link target line*: a line under the panel shows where a symbolic link points.
 - *Option flags*: the bottom frame shows the panel's options, and a click switches one.
-- *Git status*: in a git work tree, each file's status, and the branch in the title.
 
 *Right button* chooses what the right mouse button does in a panel: open the context menu, or tag files.
 *Remember directory settings* chooses which directories keep their own sort order, view, columns and file mask.

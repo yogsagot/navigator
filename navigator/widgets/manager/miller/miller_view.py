@@ -71,8 +71,8 @@ class MillerColumn(Panel):
 
     Simple mode drawn narrow -- the gutter, the name and ``▸`` after a
     directory -- with no footer, no option strip, no ``..`` (the column to
-    the left is the parent) and no git letters, which would take a quarter of
-    it.  Only the column being browsed adds its directory to Alt+Backspace's
+    the left is the parent) and no plugin decorations (the git plugin's
+    letters), which would take a quarter of it (:attr:`shows_marks`).  Only the column being browsed adds its directory to Alt+Backspace's
     history and offers *As root*; the preview moves with every cursor step,
     and neither belongs to a step.
     """
@@ -106,13 +106,12 @@ class MillerColumn(Panel):
     def _remember_directory(self, path: Location) -> None:
         """Not each column: :meth:`MillerView.step_in` remembers a step."""
 
+    #: No plugin decorations in a column this narrow (``panel_extras.active``).
+    shows_marks = False
+
     def _offer_root(self, path: Location) -> None:
         if self.current:
             super()._offer_root(path)
-
-    def _read_git(self) -> None:
-        self._git_generation += 1
-        self.git = None
 
     def point_at(self, name: str | None) -> None:
         """The cursor on *name*, now if it is listed, else once the read lands."""

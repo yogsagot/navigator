@@ -177,7 +177,6 @@ Display:
 - *Karakter na tanda* at *Tanda*: minamarkahan ng tanda ang markadong file, at kung aling tanda.
 - *Linya ng target ng link*: isang linya sa ilalim ng panel ang nagpapakita kung saan nakaturo ang symbolic link.
 - *Mga flag ng opsyon*: ipinapakita ng ilalim na frame ang mga opsyon ng panel, at pinapalitan ng click ang isa.
-- *Git status*: sa git work tree, ang status ng bawat file, at ang branch sa pamagat.
 
 Pinipili ng *Kanang button* kung ano ang ginagawa ng kanang button ng mouse sa panel: buksan ang context menu, o
 markahan ang mga file. Pinipili ng *Tandaan ang setting ng direktoryo* kung aling mga direktoryo ang may sariling ayos,

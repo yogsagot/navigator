@@ -10,7 +10,7 @@ from __future__ import annotations
 from typing import TYPE_CHECKING, Any
 
 from navkit.commands import key_for, key_label
-from navkit.i18n import tr, tr_n
+from navkit.i18n import tr
 from navkit.reactive import untracked
 from navkit.tooltip import lines as tooltip_lines, with_keys
 
@@ -224,16 +224,11 @@ class Modes(_Base):
             app = self.application
             key = key_for(app, AdvancedFilter, self) if app is not None else None
             lines.append(with_keys(shown, key_label(key) if key else ""))
-        git = self.git
-        if git is not None and git.branch:
-            if git.detached:
-                lines.append(tr("Git work tree, HEAD detached at {commit}").format(commit=git.branch))
-            else:
-                lines.append(tr("Git work tree, on {branch}").format(branch=git.branch))
-            if git.ahead:
-                lines.append(tr_n("{n} commit ahead of its upstream", "{n} commits ahead of its upstream", git.ahead))
-            if git.behind:
-                lines.append(tr_n("{n} commit behind its upstream", "{n} commits behind its upstream", git.behind))
+        # What plugins add of their own (Host.register_panel_title): the git plugin's branch and upstream.
+        from navigator.lib.appearance import panel_extras
+
+        if panel_extras.TITLES:
+            lines.extend(panel_extras.title_tooltips(self))
         return tooltip_lines(*lines)
 
     def _row_tooltip_at(self, index: int, x: int) -> str:
@@ -275,8 +270,8 @@ class Modes(_Base):
         else:
             width = max(1, self.name_width)
         gutter = min(self.gutter, width)
-        git = self.git_cells if width > gutter + self.git_cells else 0
-        return max(0, width - gutter - git)
+        marks = self.mark_cells if width > gutter + self.mark_cells else 0
+        return max(0, width - gutter - marks)
 
     @staticmethod
     def column_description(key: str) -> str:

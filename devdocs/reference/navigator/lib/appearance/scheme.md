@@ -107,14 +107,22 @@ def _drop_breaking(theme: str, plugins: list[tuple[str, str]], extra: tuple[Any,
 The plugins' sheets added one at a time to the theme's; each one the
 scheme will not parse with is dropped.  Whether any was.
 
+### `renamed()`
+
+```python
+def renamed(text: str) -> str
+```
+
+*text*, a sheet, with the names [`_RENAMED`](#_renamed) lists in their present spelling.
+
 ### `_source()`
 
 ```python
 def _source(item: str | Path | tuple[str, str]) -> tuple[str, str]
 ```
 
-An *extra* sheet as a `(name, text)` pair; `StylesheetError` for a
-file that cannot be read, as [`read()`](../../../navkit/stylesheet.md#read) raises.
+An *extra* sheet as a `(name, text)` pair (old names in their new spelling, [`renamed()`](#renamed));
+`StylesheetError` for a file that cannot be read, as [`read()`](../../../navkit/stylesheet.md#read) raises.
 
 ### `theme_sources()`
 
@@ -133,7 +141,7 @@ and reads them once, on a thread.  Raises `OSError` and `LookupError`.
 def scheme_from(sources: list[tuple[str, str]], *extra: tuple[str, str]) -> Stylesheet
 ```
 
-[`theme_sources()`](#theme_sources)' sheets parsed, with *extra* loaded last.
+[`theme_sources()`](#theme_sources)' sheets parsed, with *extra* loaded last (old names in their new spelling).
 
 ### `palette_source()`
 
@@ -261,3 +269,13 @@ CACHE_DIR: Path | None = None
 Where [`load_scheme()`](#load_scheme) keeps the sheet it parsed for the next start
 (`navkit.stylesheet.load_cached`), or None to parse every time.  Set by
 `main()` alone, so a test or a tool never reads a cache.
+
+### `_RENAMED`
+
+```python
+_RENAMED = re.compile('\\$git-(modified|added|deleted|renamed|untracked|ignored|conflict...
+```
+
+Names a sheet written before 2026-12-09 may use, and what they are now: the status colours and the panel's
+decoration part were git's while git was Navigator's own, and are every version control's (the git, vcs and
+tags plugins').  A user's palette or theme, or a plugin installed before, still reads.

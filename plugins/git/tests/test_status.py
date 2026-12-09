@@ -1,5 +1,5 @@
 """Git status in the panels: a letter per entry, the branch in the title
-(navigator.lib.system.gitstatus, Panel.git)."""
+(navigator_plugin_git.status reads it, navigator_plugin_git.panel_status shows it)."""
 
 from __future__ import annotations
 
@@ -9,13 +9,12 @@ from pathlib import Path
 
 import pytest
 
-from conftest import FakeTerminal, Until, run_app
+from conftest import PACKAGE
 from navkit.screen import ScreenBuffer
 
-from navigator.__main__ import Navigator
-from navigator.lib.system import gitstatus
-from navigator.lib.system.gitstatus import GitState
-from navigator.settings import SETTINGS
+from navigator.testing import Sandbox, Until, plugin_app, run_app
+from navigator_plugin_git import status as gitstatus
+from navigator_plugin_git.status import GitState
 
 pytestmark = pytest.mark.skipif(shutil.which("git") is None, reason="needs git")
 
@@ -149,6 +148,13 @@ def row_of(panel, name: str) -> str:
     return "".join(buffer.get(x, y)[0] or " " for x in range(panel.width))
 
 
+def state_of(app):
+    """What the plugin read for the left panel's directory, or None."""
+    from navigator_plugin_git.panel_status import STATES
+
+    return STATES.get(str(app.manager.left.location.local))
+
+
 def test_the_panel_marks_its_rows_and_names_the_branch(repo, tmp_path, no_shell):
     (repo / "changed").write_text("more\n")
     clone = tmp_path / "clone"
@@ -163,29 +169,36 @@ def test_the_panel_marks_its_rows_and_names_the_branch(repo, tmp_path, no_shell)
         seen["kept"] = row_of(panel, "kept")
         seen["changed"] = row_of(panel, "changed")
         seen["title"] = panel.title_text()
+        seen["tooltip"] = panel._title_tooltip()
 
-    app = Navigator(clone, tmp_path, terminal=FakeTerminal(100, 30))
-    run_app(app, [Until(lambda a: a.manager.left.git is not None), look])
-    # The cursor bar is on ``..``; ``kept`` is painted with its letter at the
-    # end of the name's cells, a blank after it, ``changed`` (committed,
-    # clean) with none.
-    name_end = 1 + app.manager.left.name_width - 2
-    assert seen["kept"][name_end] == "M"
-    assert seen["changed"][name_end] == " "
+    with Sandbox(tmp_path / "sandbox"):
+        app = plugin_app(PACKAGE, size=(100, 30), directory=clone)
+        run_app(app, [Until(lambda a: state_of(a) is not None and "main" in a.manager.left.title_text()), look])
+    # The cursor bar is on ``..``; ``kept`` is painted with its letter before
+    # the blank at the end of the name's cells, ``changed`` (committed, clean) with none.
+    # The letter stands before the blank that ends the name's cells, whatever the view mode: here, before the
+    # first column's divider.
+    assert seen["kept"][seen["kept"].index("\u2502") - 2] == "M"
+    assert seen["changed"][seen["changed"].index("\u2502") - 2] == " "
     assert "main ↑1" in seen["title"]
+    assert "Git work tree, on main" in seen["tooltip"] and "1 commit ahead of its upstream" in seen["tooltip"]
 
 
-def test_with_git_status_off_there_is_neither(repo, tmp_path, no_shell):
-    SETTINGS.file_manager.git_status = False
+def test_with_panel_status_off_there_is_neither(repo, tmp_path, no_shell):
     (repo / "kept").write_text("edited\n")
     seen = {}
 
     def look(app):
-        seen["git"] = app.manager.left.git
+        seen["state"] = state_of(app)
         seen["title"] = app.manager.left.title_text()
 
-    run_app(Navigator(repo, tmp_path, terminal=FakeTerminal(100, 30)), [look])
-    assert seen["git"] is None and "main" not in seen["title"]
+    with Sandbox(tmp_path / "sandbox"):
+        from navigator.settings import SETTINGS
+
+        app = plugin_app(PACKAGE, size=(100, 30), directory=repo)
+        SETTINGS.plugin_git.panel_status = False
+        run_app(app, [Until(lambda a: a.manager.left.items), look])
+    assert seen["state"] is None and "main" not in seen["title"]
 
 
 def test_a_change_in_the_git_directory_alone_reads_again(repo, tmp_path, no_shell):
@@ -197,11 +210,12 @@ def test_a_change_in_the_git_directory_alone_reads_again(repo, tmp_path, no_shel
         git(repo, "add", "fresh")
 
     def mark(app):
-        git_state = app.manager.left.git
-        return git_state.marks.get("fresh") if git_state is not None else None
+        state = state_of(app)
+        return state.marks.get("fresh") if state is not None else None
 
-    run_app(Navigator(repo, tmp_path, terminal=FakeTerminal(100, 30)), [
-        Until(lambda a: mark(a) == "?"),
-        stage,
-        Until(lambda a: mark(a) == "A", timeout=3.0),
-    ])
+    with Sandbox(tmp_path / "sandbox"):
+        from navigator.settings import SETTINGS
+
+        app = plugin_app(PACKAGE, size=(100, 30), directory=repo)
+        SETTINGS.file_manager.auto_refresh = True
+        run_app(app, [Until(lambda a: mark(a) == "?"), stage, Until(lambda a: mark(a) == "A", timeout=5.0)])

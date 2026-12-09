@@ -20,7 +20,7 @@ name = "Polski"
 "~R~ollback..." = "~W~ycofaj..."
 # navigator_plugin_git/commit_window/commit_window.nml:129
 "Undo the changes to the file under the cursor" = "Cofnij zmiany pliku pod kursorem"
-# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:187
 "~G~it" = "~G~it"
 # navigator_plugin_git/commit_window/commit_window.nml:144
 "Stage, compare and commit the work tree's changes" = "Dodawaj do poczekalni, porównuj i zatwierdzaj zmiany drzewa roboczego"
@@ -42,7 +42,7 @@ name = "Polski"
 "~M~essage..." = "~O~pis..."
 # navigator_plugin_git/commit_window/commit_window.nml:157
 "Lo~g~" = "~H~istoria"
-# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:196
 "~B~ranches..." = "~G~ałęzie..."
 # navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
 "Git log" = "Historia Git"
@@ -56,7 +56,7 @@ name = "Polski"
 "~A~ll branches" = "~W~szystkie gałęzie"
 # navigator_plugin_git/log_window/log_window.nml:121
 "The file under the cursor beside its version before the commit" = "Plik pod kursorem obok jego wersji sprzed commita"
-# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:195
 "~C~ommit..." = "~C~ommit..."
 # navigator_plugin_git/settings_page/settings_page.nml:22
 "~C~ommits read at a time" = "~C~ommitów czytanych naraz"
@@ -64,13 +64,15 @@ name = "Polski"
 "Draw the commit ~g~raph" = "Rysuj ~g~raf commitów"
 # navigator_plugin_git/settings_page/settings_page.nml:43
 "Open the Log on ~a~ll branches" = "Otwieraj historię na ~w~szystkich gałęziach"
+# navigator_plugin_git/settings_page/settings_page.nml:53
+"Git ~s~tatus" = "~S~tan git"
 # navigator_plugin_git/__init__.py:69
 "The git command is not installed" = "Polecenie git nie jest zainstalowane"
 # navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
 "The active panel is not in a git repository" = "Aktywny panel nie jest w repozytorium git"
 # navigator_plugin_git/__init__.py:148
 "Git: ~h~istory of this file" = "Git: ~h~istoria tego pliku"
-# navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/__init__.py:195
 "~L~og" = "~D~ziennik"
 # navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
 "Git" = "Git"
@@ -170,7 +172,7 @@ name = "Polski"
 "{branch}: nothing to commit" = "{branch}: nic do zatwierdzenia"
 # navigator_plugin_git/commit_window/commit_window.py:133
 "{n} not staged" = ["{n} poza poczekalnią", "{n} poza poczekalnią", "{n} poza poczekalnią"]
-# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:223
 "nothing" = "nic"
 # navigator_plugin_git/commit_window/commit_window.py:315
 "Committed {sha}" = "Zatwierdzono {sha}"
@@ -190,9 +192,17 @@ name = "Polski"
 "Untracked" = "Nieśledzone"
 # navigator_plugin_git/git_diff.py:29
 "Diff {left} with {right}" = "Różnice {left} i {right}"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commits" = "Brak commitów"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commit matches the filter" = "Żaden commit nie pasuje do filtru"
-# navigator_plugin_git/log_window/log_window.py:67
+# navigator_plugin_git/log_window/log_window.py:75
 "Git log: {what}" = "Historia Git: {what}"
+# navigator_plugin_git/panel_status.py:223
+"{n} commit ahead of its upstream" = ["{n} commit przed gałęzią nadrzędną", "{n} commity przed gałęzią nadrzędną", "{n} commitów przed gałęzią nadrzędną"]
+# navigator_plugin_git/panel_status.py:225
+"{n} commit behind its upstream" = ["{n} commit za gałęzią nadrzędną", "{n} commity za gałęzią nadrzędną", "{n} commitów za gałęzią nadrzędną"]
+# navigator_plugin_git/panel_status.py:220
+"Git work tree, HEAD detached at {commit}" = "Drzewo robocze git, HEAD odłączony na {commit}"
+# navigator_plugin_git/panel_status.py:221
+"Git work tree, on {branch}" = "Drzewo robocze git, na {branch}"

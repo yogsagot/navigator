@@ -169,7 +169,6 @@ Shfaqja:
 - *Shenja e shënimit* dhe *Shenja*: një skedar i shënuar shënohet me një shenjë, dhe cilën shenjë.
 - *Rreshti i objektivit të lidhjes*: një rresht nën panel tregon ku shpie një lidhje simbolike.
 - *Flamujt e opsioneve*: korniza e poshtme shfaq opsionet e panelit, dhe një klik e ndërron njërin.
-- *Gjendja e Git*: në një pemë pune të git, gjendja e çdo skedari, dhe dega në titull.
 
 *Klik djathtas* zgjedh çfarë bën tasti i djathtë i miut në një panel: hap menynë e kontekstit, ose shënon
 skedarët. *Mbaj mend cilësimet e dosjes* zgjedh cilat dosje mbajnë renditjen, pamjen, kolonat dhe maskën e vet të

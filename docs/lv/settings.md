@@ -165,7 +165,6 @@ Rādīšana:
 - *Atlases zīme* un *Atl. zīme*: atlasīts fails tiek apzīmēts ar zīmi, un kura zīme tā ir.
 - *Saites mērķis*: rinda zem paneļa rāda, uz kurieni norāda simboliskā saite.
 - *Opciju karogi*: apakšējais rāmis rāda paneļa opcijas, un klikšķis kādu pārslēdz.
-- *Git marķējums*: git darba kokā katra faila statuss un virsrakstā zars.
 
 *Labā poga* izvēlas, ko panelī dara labā peles poga: atver konteksta izvēlni vai atlasa failus.
 *Atcerēties direktoriju iestatījumus* izvēlas, kuras direktorijas patur savu kārtošanas secību, skatu, kolonnas un

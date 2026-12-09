@@ -1193,7 +1193,7 @@ BEHAVIOR: ClassVar[tuple[str, ...]] = ('auto_change_dir', 'drag_drop_columns', '
 #### `FMSetupData.DISPLAY`
 
 ```python
-DISPLAY: ClassVar[tuple[str, ...]] = ('column_titles', 'info_divider', 'tag_character', 'link_line', 'show_options...
+DISPLAY: ClassVar[tuple[str, ...]] = ('column_titles', 'info_divider', 'tag_character', 'link_line', 'show_options')
 ```
 
 #### `FMSetupData.auto_change_dir`
@@ -1339,14 +1339,6 @@ show_options: bool = Setting(True, doc="A panel's bottom frame shows its options
 ```
 
 Not DN's either, as the editor's and viewer's strips are not.
-
-#### `FMSetupData.git_status`
-
-```python
-git_status: bool = Setting(True, doc="In a git work tree, each file's status and the branch in t...
-```
-
-Not DN's, which knew no git (navigator.lib.system.gitstatus).
 
 #### `FMSetupData.tag_sign`
 

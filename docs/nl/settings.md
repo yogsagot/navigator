@@ -175,7 +175,6 @@ Weergave:
 - *Markeerteken* en *Teken*: een gemarkeerd bestand krijgt een teken, en welk teken.
 - *Linkdoelregel*: een regel onder het paneel toont waarheen een symbolische koppeling wijst.
 - *Optievlaggen*: het onderste kader toont de opties van het paneel, en een klik schakelt er een om.
-- *Git-status*: in een git-werkmap de status van elk bestand, en de branch in de titel.
 
 *Rechterknop* kiest wat de rechtermuisknop in een paneel doet: het contextmenu openen, of bestanden markeren.
 *Mapinstellingen onthouden* kiest welke mappen hun eigen sorteervolgorde, weergave, kolommen en bestandsmasker

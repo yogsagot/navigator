@@ -20,7 +20,7 @@ name = "Македонски"
 "~R~ollback..." = "Вра~ќ~ање..."
 # navigator_plugin_git/commit_window/commit_window.nml:129
 "Undo the changes to the file under the cursor" = "Врати ги промените на датотеката под курсорот"
-# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:187
 "~G~it" = "~G~it"
 # navigator_plugin_git/commit_window/commit_window.nml:144
 "Stage, compare and commit the work tree's changes" = "Индексирај, спореди и комитувај ги промените во работното дрво"
@@ -42,7 +42,7 @@ name = "Македонски"
 "~M~essage..." = "~П~орака..."
 # navigator_plugin_git/commit_window/commit_window.nml:157
 "Lo~g~" = "~Д~невник"
-# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:196
 "~B~ranches..." = "Гра~н~ки..."
 # navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
 "Git log" = "Дневник на Git"
@@ -56,7 +56,7 @@ name = "Македонски"
 "~A~ll branches" = "~С~ите гранки"
 # navigator_plugin_git/log_window/log_window.nml:121
 "The file under the cursor beside its version before the commit" = "Датотеката под курсорот покрај нејзината верзија пред комитот"
-# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:195
 "~C~ommit..." = "~К~омит..."
 # navigator_plugin_git/settings_page/settings_page.nml:22
 "~C~ommits read at a time" = "~К~омити по едно читање"
@@ -64,13 +64,15 @@ name = "Македонски"
 "Draw the commit ~g~raph" = "Цртај ~г~раф на комитите"
 # navigator_plugin_git/settings_page/settings_page.nml:43
 "Open the Log on ~a~ll branches" = "Отвори го дневникот за ~с~ите гранки"
+# navigator_plugin_git/settings_page/settings_page.nml:53
+"Git ~s~tatus" = "~С~татус на Git"
 # navigator_plugin_git/__init__.py:69
 "The git command is not installed" = "Командата git не е инсталирана"
 # navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
 "The active panel is not in a git repository" = "Активниот панел не е во репозиториум на git"
 # navigator_plugin_git/__init__.py:148
 "Git: ~h~istory of this file" = "Git: ~и~сторија на датотеката"
-# navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/__init__.py:195
 "~L~og" = "~Д~невник"
 # navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
 "Git" = "Git"
@@ -170,7 +172,7 @@ name = "Македонски"
 "{branch}: nothing to commit" = "{branch}: нема ништо за комит"
 # navigator_plugin_git/commit_window/commit_window.py:133
 "{n} not staged" = ["{n} надвор од индексот", "{n} надвор од индексот"]
-# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:223
 "nothing" = "ништо"
 # navigator_plugin_git/commit_window/commit_window.py:315
 "Committed {sha}" = "Комитувано {sha}"
@@ -190,9 +192,17 @@ name = "Македонски"
 "Untracked" = "Неследени"
 # navigator_plugin_git/git_diff.py:29
 "Diff {left} with {right}" = "Разлики меѓу {left} и {right}"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commits" = "Нема комити"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commit matches the filter" = "Ниеден комит не одговара на филтерот"
-# navigator_plugin_git/log_window/log_window.py:67
+# navigator_plugin_git/log_window/log_window.py:75
 "Git log: {what}" = "Дневник на Git: {what}"
+# navigator_plugin_git/panel_status.py:223
+"{n} commit ahead of its upstream" = ["{n} commit пред upstream", "{n} commit-и пред upstream"]
+# navigator_plugin_git/panel_status.py:225
+"{n} commit behind its upstream" = ["{n} commit зад upstream", "{n} commit-и зад upstream"]
+# navigator_plugin_git/panel_status.py:220
+"Git work tree, HEAD detached at {commit}" = "Git работно дрво, HEAD откачен на {commit}"
+# navigator_plugin_git/panel_status.py:221
+"Git work tree, on {branch}" = "Git работно дрво, на {branch}"

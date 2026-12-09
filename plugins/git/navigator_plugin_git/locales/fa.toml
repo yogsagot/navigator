@@ -20,7 +20,7 @@ name = "فارسی"
 "~R~ollback..." = "~ب~ازگردانی..."
 # navigator_plugin_git/commit_window/commit_window.nml:129
 "Undo the changes to the file under the cursor" = "لغو تغییرات فایل زیر مکان‌نما"
-# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:187
 "~G~it" = "~G~it"
 # navigator_plugin_git/commit_window/commit_window.nml:144
 "Stage, compare and commit the work tree's changes" = "stage، مقایسه و commit تغییرات درخت کاری"
@@ -42,7 +42,7 @@ name = "فارسی"
 "~M~essage..." = "~پ~یام..."
 # navigator_plugin_git/commit_window/commit_window.nml:157
 "Lo~g~" = "~گ~زارش"
-# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:196
 "~B~ranches..." = "~ش~اخه‌ها..."
 # navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
 "Git log" = "گزارش Git"
@@ -56,7 +56,7 @@ name = "فارسی"
 "~A~ll branches" = "~ه~مه شاخه‌ها"
 # navigator_plugin_git/log_window/log_window.nml:121
 "The file under the cursor beside its version before the commit" = "فایل زیر مکان‌نما کنار نسخه پیش از commit آن"
-# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:195
 "~C~ommit..." = "~C~ommit..."
 # navigator_plugin_git/settings_page/settings_page.nml:22
 "~C~ommits read at a time" = "شمار ~c~ommitهای خوانده‌شده در هر بار"
@@ -64,13 +64,15 @@ name = "فارسی"
 "Draw the commit ~g~raph" = "رسم ~گ~راف commitها"
 # navigator_plugin_git/settings_page/settings_page.nml:43
 "Open the Log on ~a~ll branches" = "باز کردن گزارش روی ~ه~مه شاخه‌ها"
+# navigator_plugin_git/settings_page/settings_page.nml:53
+"Git ~s~tatus" = "~و~ضعیت Git"
 # navigator_plugin_git/__init__.py:69
 "The git command is not installed" = "فرمان git نصب نیست"
 # navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
 "The active panel is not in a git repository" = "پنل فعال در یک مخزن git نیست"
 # navigator_plugin_git/__init__.py:148
 "Git: ~h~istory of this file" = "Git: ~ت~اریخچه این فایل"
-# navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/__init__.py:195
 "~L~og" = "~گ~زارش"
 # navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
 "Git" = "Git"
@@ -170,7 +172,7 @@ name = "فارسی"
 "{branch}: nothing to commit" = "{branch}: چیزی برای commit نیست"
 # navigator_plugin_git/commit_window/commit_window.py:133
 "{n} not staged" = ["{n} stage نشده", "{n} stage نشده"]
-# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:223
 "nothing" = "هیچ"
 # navigator_plugin_git/commit_window/commit_window.py:315
 "Committed {sha}" = "commit شد {sha}"
@@ -190,9 +192,17 @@ name = "فارسی"
 "Untracked" = "ردیابی‌نشده"
 # navigator_plugin_git/git_diff.py:29
 "Diff {left} with {right}" = "تفاوت {left} با {right}"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commits" = "commitی نیست"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commit matches the filter" = "هیچ commitی با پالایه جور نیست"
-# navigator_plugin_git/log_window/log_window.py:67
+# navigator_plugin_git/log_window/log_window.py:75
 "Git log: {what}" = "گزارش Git: {what}"
+# navigator_plugin_git/panel_status.py:223
+"{n} commit ahead of its upstream" = ["{n} commit جلوتر از upstream", "{n} commit جلوتر از upstream"]
+# navigator_plugin_git/panel_status.py:225
+"{n} commit behind its upstream" = ["{n} commit عقب‌تر از upstream", "{n} commit عقب‌تر از upstream"]
+# navigator_plugin_git/panel_status.py:220
+"Git work tree, HEAD detached at {commit}" = "درخت کاری Git، HEAD جدا در {commit}"
+# navigator_plugin_git/panel_status.py:221
+"Git work tree, on {branch}" = "درخت کاری Git، روی {branch}"

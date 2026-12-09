@@ -140,7 +140,6 @@ Zobrazenie:
 - *Znak označenia* a *Znak*: označený súbor je poznačený znakom a toto určuje, ktorým.
 - *Riadok cieľa odkazu*: riadok pod panelom ukazuje, kam smeruje symbolický odkaz.
 - *Príznaky možností*: spodný rámec zobrazuje voľby panela a kliknutie jednu prepne.
-- *Stav Git*: v pracovnom strome gitu stav každého súboru a vetva v názve.
 
 *Pravé tlačidlo* určuje, čo robí pravé tlačidlo myši v paneli: otvorí kontextovú ponuku, alebo označuje súbory. *Zapamätať nastavenia adresára* určuje, ktoré adresáre si ponechávajú vlastné poradie, zobrazenie, stĺpce a masku súborov.
 

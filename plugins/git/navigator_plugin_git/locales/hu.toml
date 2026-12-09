@@ -20,7 +20,7 @@ name = "Magyar"
 "~R~ollback..." = "Elve~t~és..."
 # navigator_plugin_git/commit_window/commit_window.nml:129
 "Undo the changes to the file under the cursor" = "A kurzor alatti fájl változásainak visszavonása"
-# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:187
 "~G~it" = "G~i~t"
 # navigator_plugin_git/commit_window/commit_window.nml:144
 "Stage, compare and commit the work tree's changes" = "A munkafa változásainak előkészítése, összehasonlítása és commitolása"
@@ -42,7 +42,7 @@ name = "Magyar"
 "~M~essage..." = "Ü~z~enet..."
 # navigator_plugin_git/commit_window/commit_window.nml:157
 "Lo~g~" = "~N~apló"
-# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:196
 "~B~ranches..." = "Á~g~ak..."
 # navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
 "Git log" = "Git-napló"
@@ -56,7 +56,7 @@ name = "Magyar"
 "~A~ll branches" = "~M~inden ág"
 # navigator_plugin_git/log_window/log_window.nml:121
 "The file under the cursor beside its version before the commit" = "A kurzor alatti fájl a commit előtti változata mellett"
-# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:195
 "~C~ommit..." = "~C~ommit..."
 # navigator_plugin_git/settings_page/settings_page.nml:22
 "~C~ommits read at a time" = "Egyszerre ~b~eolvasott commitok"
@@ -64,13 +64,15 @@ name = "Magyar"
 "Draw the commit ~g~raph" = "Commit~g~ráf rajzolása"
 # navigator_plugin_git/settings_page/settings_page.nml:43
 "Open the Log on ~a~ll branches" = "A napló megnyitása ~m~inden ágon"
+# navigator_plugin_git/settings_page/settings_page.nml:53
+"Git ~s~tatus" = "~G~it állapot"
 # navigator_plugin_git/__init__.py:69
 "The git command is not installed" = "A git parancs nincs telepítve"
 # navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
 "The active panel is not in a git repository" = "Az aktív panel nem git-tárolóban van"
 # navigator_plugin_git/__init__.py:148
 "Git: ~h~istory of this file" = "Git: a fájl ~e~lőzményei"
-# navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/__init__.py:195
 "~L~og" = "~N~apló"
 # navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
 "Git" = "Git"
@@ -170,7 +172,7 @@ name = "Magyar"
 "{branch}: nothing to commit" = "{branch}: nincs mit commitolni"
 # navigator_plugin_git/commit_window/commit_window.py:133
 "{n} not staged" = ["{n} nincs előkészítve", "{n} nincs előkészítve"]
-# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:223
 "nothing" = "semmi"
 # navigator_plugin_git/commit_window/commit_window.py:315
 "Committed {sha}" = "Commitolva: {sha}"
@@ -190,9 +192,17 @@ name = "Magyar"
 "Untracked" = "Követetlen"
 # navigator_plugin_git/git_diff.py:29
 "Diff {left} with {right}" = "Különbség: {left} és {right}"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commits" = "Nincsenek commitok"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commit matches the filter" = "Egy commit sem felel meg a szűrőnek"
-# navigator_plugin_git/log_window/log_window.py:67
+# navigator_plugin_git/log_window/log_window.py:75
 "Git log: {what}" = "Git-napló: {what}"
+# navigator_plugin_git/panel_status.py:223
+"{n} commit ahead of its upstream" = ["{n} commit előnyben az upstreamhez képest", "{n} commit előnyben az upstreamhez képest"]
+# navigator_plugin_git/panel_status.py:225
+"{n} commit behind its upstream" = ["{n} commit lemaradásban az upstreamhez képest", "{n} commit lemaradásban az upstreamhez képest"]
+# navigator_plugin_git/panel_status.py:220
+"Git work tree, HEAD detached at {commit}" = "Git-munkafa, HEAD leválasztva itt: {commit}"
+# navigator_plugin_git/panel_status.py:221
+"Git work tree, on {branch}" = "Git-munkafa, ágon: {branch}"

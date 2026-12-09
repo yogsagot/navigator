@@ -1,6 +1,7 @@
 # Git for Navigator
 
-A Navigator plugin bringing PyCharm's git tools to Navigator: the Log (branches, the commit graph, a commit's message,
+A Navigator plugin bringing git to Navigator: each file's status and the branch in the panels, and PyCharm's git
+tools -- the Log (branches, the commit graph, a commit's message,
 files and diffs), the Commit window (stage, compare, roll back, commit and amend) and the Branches box (checkout, new
 branch, merge, rename, delete). Its user's manual is [navigator_plugin_git/docs/en/README.md](navigator_plugin_git/docs/en/README.md),
 F1's page under *Plugins* once it is installed.

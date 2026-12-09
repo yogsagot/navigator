@@ -173,7 +173,6 @@ Koʻrinish:
 - *Belgi belgisi* va *Nishon*: belgilangan fayl nishon bilan belgilanadi va qaysi nishon.
 - *Havola manzili satri*: panel ostidagi satr simvolik havola qayerga olib borishini koʻrsatadi.
 - *Parametr bayroqlari*: pastki ramka panelning parametrlarini koʻrsatadi va bosish birini almashtiradi.
-- *Git holati*: git ish daraxtida har bir faylning holati, sarlavhada esa tarmoq.
 
 *Oʻng tugma* sichqonchaning oʻng tugmasi panelda nima qilishini tanlaydi: kontekst menyusini ochish yoki
 fayllarni belgilash. *Jild sozlamalarini eslab qolish* qaysi jildlar oʻz saralash tartibi, koʻrinishi,

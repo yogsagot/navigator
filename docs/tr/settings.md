@@ -172,7 +172,6 @@ Görünüm:
 - *İşaret karakteri* ve *İşaret*: işaretli bir dosyanın bir simgeyle işaretlenmesi ve hangi simgeyle.
 - *Bağlantı hedef satırı*: panelin altındaki bir satır, sembolik bir bağlantının nereyi gösterdiğini belirtir.
 - *Seçenek bayrakları*: alt çerçeve panelin seçeneklerini gösterir ve bir tıklama birini değiştirir.
-- *Git durumu*: bir git çalışma ağacında her dosyanın durumu ve başlıkta dal.
 
 *Sağ düğme*, farenin sağ düğmesinin bir panelde ne yapacağını seçer: bağlam menüsünü açmak ya da dosyaları
 işaretlemek. *Dizin ayarlarını hatırla*, hangi dizinlerin kendi sıralama düzenini, görünümünü, sütunlarını ve dosya

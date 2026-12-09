@@ -20,7 +20,7 @@ name = "עברית"
 "~R~ollback..." = "~ש~חזר..."
 # navigator_plugin_git/commit_window/commit_window.nml:129
 "Undo the changes to the file under the cursor" = "בטל את השינויים בקובץ שתחת הסמן"
-# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:187
 "~G~it" = "~G~it"
 # navigator_plugin_git/commit_window/commit_window.nml:144
 "Stage, compare and commit the work tree's changes" = "הכן, השווה ובצע commit לשינויים בעץ העבודה"
@@ -42,7 +42,7 @@ name = "עברית"
 "~M~essage..." = "ה~ו~דעה..."
 # navigator_plugin_git/commit_window/commit_window.nml:157
 "Lo~g~" = "~י~ומן"
-# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:196
 "~B~ranches..." = "ע~נ~פים..."
 # navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
 "Git log" = "יומן Git"
@@ -56,7 +56,7 @@ name = "עברית"
 "~A~ll branches" = "~כ~ל הענפים"
 # navigator_plugin_git/log_window/log_window.nml:121
 "The file under the cursor beside its version before the commit" = "הקובץ שתחת הסמן לצד גרסתו לפני ה־commit"
-# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:195
 "~C~ommit..." = "~C~ommit..."
 # navigator_plugin_git/settings_page/settings_page.nml:22
 "~C~ommits read at a time" = "~C~ommits שנקראים בכל פעם"
@@ -64,13 +64,15 @@ name = "עברית"
 "Draw the commit ~g~raph" = "צייר את ~ג~רף ה־commits"
 # navigator_plugin_git/settings_page/settings_page.nml:43
 "Open the Log on ~a~ll branches" = "פתח את היומן על ~כ~ל הענפים"
+# navigator_plugin_git/settings_page/settings_page.nml:53
+"Git ~s~tatus" = "~נ~תוני Git"
 # navigator_plugin_git/__init__.py:69
 "The git command is not installed" = "הפקודה git אינה מותקנת"
 # navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
 "The active panel is not in a git repository" = "הלוח הפעיל אינו במאגר git"
 # navigator_plugin_git/__init__.py:148
 "Git: ~h~istory of this file" = "Git: ~ה~יסטוריה של הקובץ"
-# navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/__init__.py:195
 "~L~og" = "~י~ומן"
 # navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
 "Git" = "Git"
@@ -170,7 +172,7 @@ name = "עברית"
 "{branch}: nothing to commit" = "{branch}: אין מה לבצע commit"
 # navigator_plugin_git/commit_window/commit_window.py:133
 "{n} not staged" = ["אחד לא מוכן", "שניים לא מוכנים", "{n} לא מוכנים"]
-# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:223
 "nothing" = "כלום"
 # navigator_plugin_git/commit_window/commit_window.py:315
 "Committed {sha}" = "בוצע commit {sha}"
@@ -190,9 +192,17 @@ name = "עברית"
 "Untracked" = "לא במעקב"
 # navigator_plugin_git/git_diff.py:29
 "Diff {left} with {right}" = "הבדלים בין {left} ל־{right}"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commits" = "אין commits"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commit matches the filter" = "אף commit אינו מתאים למסנן"
-# navigator_plugin_git/log_window/log_window.py:67
+# navigator_plugin_git/log_window/log_window.py:75
 "Git log: {what}" = "יומן Git: {what}"
+# navigator_plugin_git/panel_status.py:223
+"{n} commit ahead of its upstream" = ["קומיט אחד לפני ה-upstream שלו", "שני קומיטים לפני ה-upstream שלו", "{n} קומיטים לפני ה-upstream שלו"]
+# navigator_plugin_git/panel_status.py:225
+"{n} commit behind its upstream" = ["קומיט אחד אחרי ה-upstream שלו", "שני קומיטים אחרי ה-upstream שלו", "{n} קומיטים אחרי ה-upstream שלו"]
+# navigator_plugin_git/panel_status.py:220
+"Git work tree, HEAD detached at {commit}" = "עץ עבודה של Git, HEAD מנותק ב-{commit}"
+# navigator_plugin_git/panel_status.py:221
+"Git work tree, on {branch}" = "עץ עבודה של Git, על {branch}"

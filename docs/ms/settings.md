@@ -174,7 +174,6 @@ Paparan:
 - *Aksara tanda* dan *Tanda*: fail bertanda ditandakan dengan satu simbol, dan simbol yang mana.
 - *Baris destinasi pautan*: satu baris di bawah panel menunjukkan ke mana pautan simbolik menuju.
 - *Bendera pilihan*: bingkai bawah memaparkan pilihan panel, dan satu klik menukar sesuatu pilihan.
-- *Status git*: dalam pepohon kerja git, status setiap fail, dan cabang pada tajuk.
 
 *Butang kanan* memilih fungsi butang kanan tetikus dalam panel: membuka menu konteks, atau menandakan fail.
 *Ingat tetapan direktori* memilih direktori mana yang mengekalkan susunan isih, paparan, lajur dan topeng failnya

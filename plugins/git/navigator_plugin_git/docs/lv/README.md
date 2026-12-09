@@ -1,7 +1,7 @@
 # Git
 
-Git spraudnis ienes Navigator PyCharm git rīkus: repozitorija vēsturi ar tā zariem, logu izmaiņu pievienošanai un
-iesūtīšanai un zaru lodziņu. Tas strādā ar repozitoriju, kurā atrodas aktīvais panelis, un pats palaiž komandu `git`,
+Git spraudnis ienes Navigator git: katra faila statusu un zaru paneļos, un PyCharm git rīkus -- repozitorija
+vēsturi ar tā zariem, logu izmaiņu pievienošanai un iesūtīšanai un zaru lodziņu. Tas strādā ar repozitoriju, kurā atrodas aktīvais panelis, un pats palaiž komandu `git`,
 tāpēc tam vajag tikai instalētu git.
 
 | Komanda | Taustiņš | Ko tā atver |
@@ -74,6 +74,29 @@ zari un attālie. Izvēloties zaru, atveras tas, ko ar to var darīt:
 Ja git atsakās (piemēram, darba kokā ir izmaiņas, ko pārslēgšanās pārrakstītu), tiek parādīts tā paša ziņojums. Pēc
 katras izmaiņas paneļi un atvērtie spraudņa logi nolasa repozitoriju vēlreiz.
 
+## Statuss paneļos
+
+Git darba kokā katrs faila un direktorijas nosaukums panelī beidzas ar burtu, `Iestatījumi > Krāsas` *VCS* krāsās:
+
+| Burts | Nozīme |
+|---|---|
+| `M` | Mainīts |
+| `A` | Pievienots (sagatavots iesūtīšanai) |
+| `D` | Dzēsts |
+| `R` | Pārdēvēts vai kopēts |
+| `?` | Neizsekots |
+| `!` | Ignorēts |
+| `U` | Nesapludināts: konflikts, kas jāatrisina |
+
+Direktorija saņem stiprāko burtu no tā, kas tajā mainīts (`U`, tad `M`, `D`, `R`, `A`, `?`); ignorēts fails par savu
+direktoriju neko nesaka. Paneļa virsraksts nosauc zaru un cik tas apsteidz vai atpaliek no augšteces (`main ↑2↓1`;
+atvienots HEAD rāda savu iesūtījumu), un virsraksta paskaidrojums saka to pašu vārdos. Zars atkāpjas, pirms ceļš tiktu
+saīsināts par daudz.
+
+Git tiek nolasīts pēc katra saraksta, spraudņa paša pavedienā, tāpēc lēns `git status` paneli neaiztur. Ar ieslēgtu
+*Automātiski atjaunot paneļus* (`Iestatījumi > Pārvaldnieka iestatīšana`) arī ārpus Navigator izdarīts
+`git add` vai `git commit` ir redzams uzreiz. Tiek lasīts tikai lokālais disks, nekad arhīvs vai *Find:* saraksts.
+
 ## Uzstādījumi
 
 `Iestatījumi > Uzstādījumi > Git`:
@@ -83,3 +106,4 @@ katras izmaiņas paneļi un atvērtie spraudņa logi nolasa repozitoriju vēlrei
 | *Iesūtījumi vienā nolasīšanā* | Cik iesūtījumu nolasa vēsture |
 | *Zīmēt iesūtījumu grafu* | Grafs blakus tematiem |
 | *Atvērt vēsturi ar visiem zariem* | Vēsture sākas ar visu zaru vēsturi, citādi ar pašreizējo zaru |
+| *Git marķējums* | Katra faila burts un zars paneļos ([Statuss paneļos](#statuss-panelos)) |

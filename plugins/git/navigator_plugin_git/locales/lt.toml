@@ -20,7 +20,7 @@ name = "Lietuvių"
 "~R~ollback..." = "~A~tšaukti..."
 # navigator_plugin_git/commit_window/commit_window.nml:129
 "Undo the changes to the file under the cursor" = "Atšaukti failo po žymekliu pakeitimus"
-# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:187
 "~G~it" = "~G~it"
 # navigator_plugin_git/commit_window/commit_window.nml:144
 "Stage, compare and commit the work tree's changes" = "Darbinio medžio pakeitimų paruošimas, lyginimas ir komitavimas"
@@ -42,7 +42,7 @@ name = "Lietuvių"
 "~M~essage..." = "~Ž~inutė..."
 # navigator_plugin_git/commit_window/commit_window.nml:157
 "Lo~g~" = "Ist~o~rija"
-# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:196
 "~B~ranches..." = "~Š~akos..."
 # navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
 "Git log" = "Git istorija"
@@ -56,7 +56,7 @@ name = "Lietuvių"
 "~A~ll branches" = "~V~isos šakos"
 # navigator_plugin_git/log_window/log_window.nml:121
 "The file under the cursor beside its version before the commit" = "Failas po žymekliu šalia jo versijos prieš komitą"
-# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:195
 "~C~ommit..." = "~K~omituoti..."
 # navigator_plugin_git/settings_page/settings_page.nml:22
 "~C~ommits read at a time" = "~K~omitų per kartą"
@@ -64,13 +64,15 @@ name = "Lietuvių"
 "Draw the commit ~g~raph" = "Piešti komitų ~g~rafą"
 # navigator_plugin_git/settings_page/settings_page.nml:43
 "Open the Log on ~a~ll branches" = "Atverti istoriją su ~v~isomis šakomis"
+# navigator_plugin_git/settings_page/settings_page.nml:53
+"Git ~s~tatus" = "~G~it būsena"
 # navigator_plugin_git/__init__.py:69
 "The git command is not installed" = "Komanda git neįdiegta"
 # navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
 "The active panel is not in a git repository" = "Aktyvus skydelis nėra git saugykloje"
 # navigator_plugin_git/__init__.py:148
 "Git: ~h~istory of this file" = "Git: šio failo ~i~storija"
-# navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/__init__.py:195
 "~L~og" = "~Ž~urnalas"
 # navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
 "Git" = "Git"
@@ -170,7 +172,7 @@ name = "Lietuvių"
 "{branch}: nothing to commit" = "{branch}: nėra ką komituoti"
 # navigator_plugin_git/commit_window/commit_window.py:133
 "{n} not staged" = ["{n} neparuoštas", "{n} neparuošti", "{n} neparuoštų"]
-# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:223
 "nothing" = "nieko"
 # navigator_plugin_git/commit_window/commit_window.py:315
 "Committed {sha}" = "Komituota {sha}"
@@ -190,9 +192,17 @@ name = "Lietuvių"
 "Untracked" = "Nesekami"
 # navigator_plugin_git/git_diff.py:29
 "Diff {left} with {right}" = "{left} ir {right} skirtumai"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commits" = "Nėra komitų"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commit matches the filter" = "Joks komitas neatitinka filtro"
-# navigator_plugin_git/log_window/log_window.py:67
+# navigator_plugin_git/log_window/log_window.py:75
 "Git log: {what}" = "Git istorija: {what}"
+# navigator_plugin_git/panel_status.py:223
+"{n} commit ahead of its upstream" = ["{n} commit prieš upstream", "{n} commit prieš upstream", "{n} commit prieš upstream"]
+# navigator_plugin_git/panel_status.py:225
+"{n} commit behind its upstream" = ["{n} commit už upstream", "{n} commit už upstream", "{n} commit už upstream"]
+# navigator_plugin_git/panel_status.py:220
+"Git work tree, HEAD detached at {commit}" = "Git darbinis medis, HEAD atskirtas ties {commit}"
+# navigator_plugin_git/panel_status.py:221
+"Git work tree, on {branch}" = "Git darbinis medis, šakoje {branch}"

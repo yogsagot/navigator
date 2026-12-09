@@ -18,7 +18,6 @@ The host system: the subshell, worker threads, disks, memory, printing.
 - [`errorlog`](errorlog.md) -- `errors.log` beside the database: every failure, kept past the screen.
 - [`fuzzy`](fuzzy.md) -- fzf and zoxide, where the user has them: not DOS Navigator's (a departure, asked for).
 - [`gio`](gio.md) -- The desktop's GIO, through its `gio` command.
-- [`gitstatus`](gitstatus.md) -- What git thinks of the directory a panel shows: a letter per entry and the branch for the title.
 - [`job`](job.md) -- What a worker thread and the loop watching it share: DN's `TWhileView` contract.
 - [`kio`](kio.md) -- KDE's KIO and Solid, through their commands.
 - [`mediainfo`](mediainfo.md) -- What Ctrl+L's *Current file* says of a media file or a PDF: a departure, DOS Navigator's `TDiskInfo` described the directory alone.

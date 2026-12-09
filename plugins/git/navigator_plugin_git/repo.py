@@ -2,8 +2,8 @@
 
 Every call is ``git -C ROOT ...`` with ``LC_ALL=C`` (git's words in one
 language, for the parsers) and ``GIT_OPTIONAL_LOCKS=0`` (a read never takes
-``index.lock`` from under the user's own command), as Navigator's panels run it
-(``navigator.lib.system.gitstatus``).  Output that names files is asked for
+``index.lock`` from under the user's own command), as the panels' status runs it
+(:mod:`navigator_plugin_git.status`).  Output that names files is asked for
 NUL-separated (``-z``), so a name with a blank or a newline in it comes through
 whole.  **Every call blocks**: run them on a thread (``Background``,
 ``run_with_progress``, ``asyncio.to_thread``), never on the loop.

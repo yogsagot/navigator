@@ -1,8 +1,8 @@
 # Git
 
-The git plugin brings PyCharm's git tools to Navigator: the history of a repository with its branches, a window to
-stage and commit changes, and the branches box. It works on the repository the active panel is in, and runs the `git`
-command itself, so it needs git installed and nothing else.
+The git plugin brings git to Navigator: each file's status and the branch in the panels, and PyCharm's git tools --
+the history of a repository with its branches, a window to stage and commit changes, and the branches box. It works on
+the repository the active panel is in, and runs the `git` command itself, so it needs git installed and nothing else.
 
 | Command | Key | What it opens |
 |---|---|---|
@@ -77,6 +77,30 @@ local branches and the remote ones. Choosing a branch opens what can be done to 
 When git refuses (changes in the work tree that a checkout would overwrite, for instance), its own message is shown.
 After every change, the panels and the plugin's open windows read the repository again.
 
+## Status in the panels
+
+In a git work tree each file and directory a panel lists ends in a letter, in the colours of `Options > Colors`'
+*VCS* entries:
+
+| Letter | Meaning |
+|---|---|
+| `M` | Modified |
+| `A` | Added (staged) |
+| `D` | Deleted |
+| `R` | Renamed or copied |
+| `?` | Untracked |
+| `!` | Ignored |
+| `U` | Unmerged: a conflict to resolve |
+
+A directory takes the strongest letter of what is changed beneath it (`U`, then `M`, `D`, `R`, `A`, `?`); an ignored
+file says nothing of its directory. The panel's title names the branch, with how far it is ahead of and behind its
+upstream (`main ↑2↓1`; a detached HEAD shows its commit), and the title's tooltip says the same in words. The branch
+gives way before the path would be cut too short to read.
+
+Git is read after each listing, on the plugin's own thread, so a slow `git status` never holds a panel up. With
+*Auto refresh panels* on (`Options > File Manager Setup`), a `git add` or `git commit` made outside Navigator is seen
+at once. Only the local disk is read, never an archive or a *Find:* listing.
+
 ## Settings
 
 `Options > Settings > Git`:
@@ -86,3 +110,4 @@ After every change, the panels and the plugin's open windows read the repository
 | *Commits read at a time* | How many commits the Log reads |
 | *Draw the commit graph* | The graph beside the subjects |
 | *Open the Log on all branches* | The Log starts on every branch's history, else on the branch checked out |
+| *Git status* | Each file's letter and the branch in the panels ([Status in the panels](#status-in-the-panels)) |

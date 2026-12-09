@@ -178,7 +178,6 @@ Anzeige:
 - *Markierzeichen* und *Zeichen*: Eine markierte Datei wird mit einem Zeichen gekennzeichnet, und mit welchem.
 - *Linkziel zeigen*: Eine Zeile unter dem Panel zeigt, wohin eine symbolische Verknüpfung zeigt.
 - *Options-Flags*: Der untere Rahmen zeigt die Optionen des Panels, und ein Klick schaltet eine um.
-- *Git-Status*: In einem Git-Arbeitsbaum der Status jeder Datei und der Branch im Titel.
 
 *Rechte Taste* wählt, was die rechte Maustaste in einem Panel tut: das Kontextmenü öffnen oder Dateien markieren.
 *Verzeichniseinstellungen merken* wählt, welche Verzeichnisse ihre eigene Sortierung, Ansicht, Spalten und

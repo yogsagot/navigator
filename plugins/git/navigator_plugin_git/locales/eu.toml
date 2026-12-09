@@ -20,7 +20,7 @@ name = "Euskara"
 "~R~ollback..." = "~D~esegin..."
 # navigator_plugin_git/commit_window/commit_window.nml:129
 "Undo the changes to the file under the cursor" = "Desegin kurtsoreko fitxategiaren aldaketak"
-# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:187
 "~G~it" = "~G~it"
 # navigator_plugin_git/commit_window/commit_window.nml:144
 "Stage, compare and commit the work tree's changes" = "Prestatu, konparatu eta commit egin lan-zuhaitzaren aldaketak"
@@ -42,7 +42,7 @@ name = "Euskara"
 "~M~essage..." = "~M~ezua..."
 # navigator_plugin_git/commit_window/commit_window.nml:157
 "Lo~g~" = "E~g~unkaria"
-# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:196
 "~B~ranches..." = "Ada~r~rak..."
 # navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
 "Git log" = "Git egunkaria"
@@ -56,7 +56,7 @@ name = "Euskara"
 "~A~ll branches" = "Adar ~g~uztiak"
 # navigator_plugin_git/log_window/log_window.nml:121
 "The file under the cursor beside its version before the commit" = "Kurtsoreko fitxategia commit-aren aurreko bertsioaren ondoan"
-# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:195
 "~C~ommit..." = "~C~ommit..."
 # navigator_plugin_git/settings_page/settings_page.nml:22
 "~C~ommits read at a time" = "Aldi bakoitzean irakurritako ~c~ommit-ak"
@@ -64,13 +64,15 @@ name = "Euskara"
 "Draw the commit ~g~raph" = "Marraztu commit-en ~g~rafoa"
 # navigator_plugin_git/settings_page/settings_page.nml:43
 "Open the Log on ~a~ll branches" = "Ireki egunkaria ~a~dar guztietan"
+# navigator_plugin_git/settings_page/settings_page.nml:53
+"Git ~s~tatus" = "~G~it egoera"
 # navigator_plugin_git/__init__.py:69
 "The git command is not installed" = "git komandoa ez dago instalatuta"
 # navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
 "The active panel is not in a git repository" = "Panel aktiboa ez dago git biltegi batean"
 # navigator_plugin_git/__init__.py:148
 "Git: ~h~istory of this file" = "Git: fitxategi honen ~h~istoria"
-# navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/__init__.py:195
 "~L~og" = "E~g~unkaria"
 # navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
 "Git" = "Git"
@@ -170,7 +172,7 @@ name = "Euskara"
 "{branch}: nothing to commit" = "{branch}: ez dago ezer commit egiteko"
 # navigator_plugin_git/commit_window/commit_window.py:133
 "{n} not staged" = ["{n} prestatu gabe", "{n} prestatu gabe"]
-# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:223
 "nothing" = "ezer ez"
 # navigator_plugin_git/commit_window/commit_window.py:315
 "Committed {sha}" = "{sha} commit egin da"
@@ -190,9 +192,17 @@ name = "Euskara"
 "Untracked" = "Jarraitu gabeak"
 # navigator_plugin_git/git_diff.py:29
 "Diff {left} with {right}" = "{left} eta {right} arteko diff-a"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commits" = "Ez dago commit-ik"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commit matches the filter" = "Ez dago iragazkiarekin bat datorren commit-ik"
-# navigator_plugin_git/log_window/log_window.py:67
+# navigator_plugin_git/log_window/log_window.py:75
 "Git log: {what}" = "Git egunkaria: {what}"
+# navigator_plugin_git/panel_status.py:223
+"{n} commit ahead of its upstream" = ["Commit {n} aurrerago bere upstream-a baino", "{n} commit aurrerago bere upstream-a baino"]
+# navigator_plugin_git/panel_status.py:225
+"{n} commit behind its upstream" = ["Commit {n} atzerago bere upstream-a baino", "{n} commit atzerago bere upstream-a baino"]
+# navigator_plugin_git/panel_status.py:220
+"Git work tree, HEAD detached at {commit}" = "Git lan-zuhaitza, HEAD {commit}(e)n askatuta"
+# navigator_plugin_git/panel_status.py:221
+"Git work tree, on {branch}" = "Git lan-zuhaitza, {branch} adarrean"

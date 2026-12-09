@@ -14,4 +14,5 @@ class GitSettingsPage(SettingsPage, _Component):
     log_limit: MaskedField
     show_graph: CheckBoxes
     all_branches: CheckBoxes
+    panel_status: CheckBoxes
     def __init__(self, **kwargs: _Any) -> None: ...

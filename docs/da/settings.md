@@ -140,7 +140,6 @@ Visning:
 - *Markeringstegn* og *Tegn*: en markeret fil mærkes med et tegn, og hvilket tegn.
 - *Linje med linkmål*: en linje under panelet viser, hvad et symbolsk link peger på.
 - *Indstillingsflag*: den nederste ramme viser panelets indstillinger, og et klik skifter en.
-- *Git-status*: i et git-arbejdstræ vises hver fils status og grenen i titlen.
 
 *Højre knap* vælger, hvad den højre museknap gør i et panel: åbne genvejsmenuen eller markere filer. *Husk mappeindstillinger* vælger, hvilke mapper der beholder deres egen sorteringsrækkefølge, visning, kolonner og filmaske.
 

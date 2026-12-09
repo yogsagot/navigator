@@ -166,7 +166,6 @@ Rodymas:
 - *Žymėjimo simbolis* ir *Ženklas*: pažymėtas failas pažymimas ženklu, ir kuriuo.
 - *Nuorodos tikslo eilutė*: eilutė po skydeliu parodo, kur rodo simbolinė nuoroda.
 - *Parinkčių vėliavėlės*: apatinis rėmelis rodo skydelio parinktis, o spustelėjimas vieną jų perjungia.
-- *Git būsena*: git darbo medyje – kiekvieno failo būsena, o šaka – pavadinime.
 
 *Dešinysis* mygtukas parenka, ką skydelyje daro dešinysis pelės mygtukas: atveria kontekstinį meniu arba žymi
 failus. *Katalogo nustatymų įsiminimas* parenka, kurie katalogai išsaugo savo rūšiavimo tvarką, rodinį, stulpelius

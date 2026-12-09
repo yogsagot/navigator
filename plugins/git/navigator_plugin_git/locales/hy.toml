@@ -20,7 +20,7 @@ name = "Հայերեն"
 "~R~ollback..." = "~Հ~ետ գլորել..."
 # navigator_plugin_git/commit_window/commit_window.nml:129
 "Undo the changes to the file under the cursor" = "Հետարկել կուրսորի տակ գտնվող ֆայլի փոփոխությունները"
-# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:187
 "~G~it" = "~G~it"
 # navigator_plugin_git/commit_window/commit_window.nml:144
 "Stage, compare and commit the work tree's changes" = "Ինդեքսավորել, համեմատել և commit անել աշխատանքային ծառի փոփոխությունները"
@@ -42,7 +42,7 @@ name = "Հայերեն"
 "~M~essage..." = "~Հ~աղորդագրություն..."
 # navigator_plugin_git/commit_window/commit_window.nml:157
 "Lo~g~" = "~Մ~ատյան"
-# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:196
 "~B~ranches..." = "~Ճ~յուղեր..."
 # navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
 "Git log" = "Git մատյան"
@@ -56,7 +56,7 @@ name = "Հայերեն"
 "~A~ll branches" = "~Բ~ոլոր ճյուղերը"
 # navigator_plugin_git/log_window/log_window.nml:121
 "The file under the cursor beside its version before the commit" = "Կուրսորի տակ գտնվող ֆայլը՝ commit-ից առաջ իր տարբերակի կողքին"
-# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:195
 "~C~ommit..." = "~C~ommit..."
 # navigator_plugin_git/settings_page/settings_page.nml:22
 "~C~ommits read at a time" = "Մեկ անգամում կարդացվող ~c~ommit-ներ"
@@ -64,13 +64,15 @@ name = "Հայերեն"
 "Draw the commit ~g~raph" = "Գծել commit-ների ~գ~րաֆը"
 # navigator_plugin_git/settings_page/settings_page.nml:43
 "Open the Log on ~a~ll branches" = "Բացել մատյանը ~բ~ոլոր ճյուղերով"
+# navigator_plugin_git/settings_page/settings_page.nml:53
+"Git ~s~tatus" = "~G~it վիճակ"
 # navigator_plugin_git/__init__.py:69
 "The git command is not installed" = "git հրամանը տեղադրված չէ"
 # navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
 "The active panel is not in a git repository" = "Ակտիվ վահանակը git պահոցում չէ"
 # navigator_plugin_git/__init__.py:148
 "Git: ~h~istory of this file" = "Git՝ այս ֆայլի ~պ~ատմությունը"
-# navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/__init__.py:195
 "~L~og" = "~Մ~ատյան"
 # navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
 "Git" = "Git"
@@ -170,7 +172,7 @@ name = "Հայերեն"
 "{branch}: nothing to commit" = "{branch}՝ commit անելու բան չկա"
 # navigator_plugin_git/commit_window/commit_window.py:133
 "{n} not staged" = ["{n}-ը ինդեքսում չէ", "{n}-ը ինդեքսում չէ"]
-# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:223
 "nothing" = "ոչինչ"
 # navigator_plugin_git/commit_window/commit_window.py:315
 "Committed {sha}" = "Commit {sha} արված է"
@@ -190,9 +192,17 @@ name = "Հայերեն"
 "Untracked" = "Չհետևվող"
 # navigator_plugin_git/git_diff.py:29
 "Diff {left} with {right}" = "{left}-ի տարբերությունը {right}-ից"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commits" = "Commit-ներ չկան"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commit matches the filter" = "Ոչ մի commit չի համապատասխանում զտիչին"
-# navigator_plugin_git/log_window/log_window.py:67
+# navigator_plugin_git/log_window/log_window.py:75
 "Git log: {what}" = "Git մատյան՝ {what}"
+# navigator_plugin_git/panel_status.py:223
+"{n} commit ahead of its upstream" = ["{n} commit առաջ upstream-ից", "{n} commit առաջ upstream-ից"]
+# navigator_plugin_git/panel_status.py:225
+"{n} commit behind its upstream" = ["{n} commit հետ upstream-ից", "{n} commit հետ upstream-ից"]
+# navigator_plugin_git/panel_status.py:220
+"Git work tree, HEAD detached at {commit}" = "Git աշխատանքային ծառ, HEAD-ը անջատված է {commit}-ում"
+# navigator_plugin_git/panel_status.py:221
+"Git work tree, on {branch}" = "Git աշխատանքային ծառ, {branch}-ում"

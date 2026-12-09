@@ -20,7 +20,7 @@ name = "Português"
 "~R~ollback..." = "~R~everter..."
 # navigator_plugin_git/commit_window/commit_window.nml:129
 "Undo the changes to the file under the cursor" = "Desfazer as alterações do arquivo sob o cursor"
-# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:187
 "~G~it" = "~G~it"
 # navigator_plugin_git/commit_window/commit_window.nml:144
 "Stage, compare and commit the work tree's changes" = "Preparar, comparar e fazer commit das alterações da árvore de trabalho"
@@ -42,7 +42,7 @@ name = "Português"
 "~M~essage..." = "Me~n~sagem..."
 # navigator_plugin_git/commit_window/commit_window.nml:157
 "Lo~g~" = "~H~istórico"
-# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:196
 "~B~ranches..." = "Ra~m~os..."
 # navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
 "Git log" = "Histórico Git"
@@ -56,7 +56,7 @@ name = "Português"
 "~A~ll branches" = "~T~odos os ramos"
 # navigator_plugin_git/log_window/log_window.nml:121
 "The file under the cursor beside its version before the commit" = "O arquivo sob o cursor ao lado de sua versão anterior ao commit"
-# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:195
 "~C~ommit..." = "~C~ommit..."
 # navigator_plugin_git/settings_page/settings_page.nml:22
 "~C~ommits read at a time" = "~C~ommits lidos por vez"
@@ -64,13 +64,15 @@ name = "Português"
 "Draw the commit ~g~raph" = "Desenhar o ~g~rafo de commits"
 # navigator_plugin_git/settings_page/settings_page.nml:43
 "Open the Log on ~a~ll branches" = "Abrir o histórico com ~t~odos os ramos"
+# navigator_plugin_git/settings_page/settings_page.nml:53
+"Git ~s~tatus" = "~S~tatus do Git"
 # navigator_plugin_git/__init__.py:69
 "The git command is not installed" = "O comando git não está instalado"
 # navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
 "The active panel is not in a git repository" = "O painel ativo não está em um repositório git"
 # navigator_plugin_git/__init__.py:148
 "Git: ~h~istory of this file" = "Git: ~h~istórico deste arquivo"
-# navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/__init__.py:195
 "~L~og" = "~L~og"
 # navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
 "Git" = "Git"
@@ -170,7 +172,7 @@ name = "Português"
 "{branch}: nothing to commit" = "{branch}: nada para commit"
 # navigator_plugin_git/commit_window/commit_window.py:133
 "{n} not staged" = ["{n} não preparado", "{n} não preparados"]
-# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:223
 "nothing" = "nada"
 # navigator_plugin_git/commit_window/commit_window.py:315
 "Committed {sha}" = "Commit {sha} feito"
@@ -190,9 +192,17 @@ name = "Português"
 "Untracked" = "Não rastreados"
 # navigator_plugin_git/git_diff.py:29
 "Diff {left} with {right}" = "Diff de {left} com {right}"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commits" = "Nenhum commit"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commit matches the filter" = "Nenhum commit corresponde ao filtro"
-# navigator_plugin_git/log_window/log_window.py:67
+# navigator_plugin_git/log_window/log_window.py:75
 "Git log: {what}" = "Histórico Git: {what}"
+# navigator_plugin_git/panel_status.py:223
+"{n} commit ahead of its upstream" = ["{n} commit à frente do upstream", "{n} commits à frente do upstream"]
+# navigator_plugin_git/panel_status.py:225
+"{n} commit behind its upstream" = ["{n} commit atrás do upstream", "{n} commits atrás do upstream"]
+# navigator_plugin_git/panel_status.py:220
+"Git work tree, HEAD detached at {commit}" = "Árvore de trabalho Git, HEAD destacado em {commit}"
+# navigator_plugin_git/panel_status.py:221
+"Git work tree, on {branch}" = "Árvore de trabalho Git, em {branch}"

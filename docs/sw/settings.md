@@ -167,7 +167,6 @@ Uonyeshaji:
 - *Herufi ya alama* na *Alama*: faili iliyowekwa alama hutiwa kialama, na kialama kipi.
 - *Mstari wa lengo la kiungo*: mstari chini ya paneli huonyesha kiungo cha ishara kinaelekeza wapi.
 - *Bendera za chaguo*: fremu ya chini huonyesha chaguo za paneli, na kubofya hubadilisha moja.
-- *Hali ya Git*: katika mti wa kazi wa git, hali ya kila faili, na tawi katika kichwa.
 
 *Kitufe kulia* huchagua kipanya cha kulia hufanya nini kwenye paneli: kufungua menyu ya muktadha, au kuweka alama kwenye faili.
 *Kumbuka mipangilio ya folda* huchagua folda zipi hutunza mpangilio wake wa kupanga, mwonekano, safu wima na kinyago cha faili.

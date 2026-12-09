@@ -176,7 +176,6 @@ Tampilan:
 - *Karakter tanda* dan *Tanda*: berkas bertanda diberi sebuah tanda, dan tanda yang mana.
 - *Baris tujuan tautan*: baris di bawah panel menampilkan ke mana tautan simbolik menunjuk.
 - *Flag opsi*: bingkai bawah menampilkan opsi panel, dan klik mengubah salah satunya.
-- *Status git*: di dalam pohon kerja git, status setiap berkas, dan cabangnya pada judul.
 
 *Tombol kanan* memilih apa yang dilakukan tombol kanan mouse di panel: membuka menu konteks, atau menandai berkas.
 *Ingat pengaturan direktori* memilih direktori mana yang menyimpan urutan, tampilan, kolom dan masker berkasnya

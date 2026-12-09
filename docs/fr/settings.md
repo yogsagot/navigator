@@ -178,7 +178,6 @@ Affichage :
 - *Caractère de marque* et *Marque* : un fichier marqué est signalé par un signe, et lequel.
 - *Ligne de cible des liens* : une ligne sous le panneau indique où pointe un lien symbolique.
 - *Indicateurs d'options* : le cadre inférieur affiche les options du panneau, et un clic en bascule une.
-- *État Git* : dans un arbre de travail git, l'état de chaque fichier, et la branche dans le titre.
 
 *Bouton droit* choisit ce que fait le bouton droit de la souris dans un panneau : ouvrir le menu contextuel, ou
 marquer des fichiers. *Mémoriser réglages des répertoires* choisit quels répertoires gardent leurs propres ordre de

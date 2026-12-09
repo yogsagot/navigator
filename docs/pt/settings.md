@@ -173,7 +173,6 @@ Exibição:
 - *Sinal de marca* e *Símbolo*: um arquivo marcado é indicado por um sinal, e qual sinal.
 - *Linha do destino do link*: uma linha abaixo do painel mostra para onde aponta um link simbólico.
 - *Sinalizadores de opção*: a moldura inferior mostra as opções do painel, e um clique alterna uma delas.
-- *Status do Git*: numa árvore de trabalho do git, o status de cada arquivo, e o branch no título.
 
 *Botão direito* escolhe o que o botão direito do mouse faz num painel: abrir o menu de contexto, ou marcar
 arquivos. *Lembrar configurações de diretórios* escolhe quais diretórios guardam sua própria ordenação, exibição,

@@ -16,7 +16,7 @@ a cache its plugin fills on a thread.
 **A decoration** is one cell a panel draws at the end of every name -- a
 version-control letter, a sync state -- where `mark(panel, entry)` says what
 and in what colour.  The cell is reserved while `when(panel)` is true, and drawn
-in the stylesheet's `Panel::git` part with the class `mark` names (a class
+in the stylesheet's `Panel::mark` part with the class `mark` names (a class
 Navigator's sheet has -- `modified`, `added`... -- or one of the plugin's own,
 from a stylesheet it registered).
 
@@ -136,6 +136,43 @@ when: Callable[[Any], bool]
 `when(panel) -> bool`: whether this panel reserves its cell.
 
 #### `Decoration.owner`
+
+```python
+owner: str = ''
+```
+
+### `PanelTitle`
+
+```python
+class PanelTitle
+```
+
+A plugin's piece of the panel title and lines of its tooltip ([`register_title()`](#register_title)): git's branch.
+
+#### `PanelTitle.key`
+
+```python
+key: str
+```
+
+#### `PanelTitle.text`
+
+```python
+text: Callable[[Any], str]
+```
+
+`text(panel) -> str`: what follows the path, `""` for nothing here.  Short: it is dropped before the
+path would be cut too far to keep it.
+
+#### `PanelTitle.tooltip`
+
+```python
+tooltip: Callable[[Any], list[str]] | None = None
+```
+
+`tooltip(panel) -> list[str]`: lines added to the title's tooltip, or None for none.
+
+#### `PanelTitle.owner`
 
 ```python
 owner: str = ''
@@ -288,6 +325,39 @@ def unregister_decoration(key: str) -> None
 
 Take back the decoration *key*, if there is one; the panels lay themselves out again.
 
+### `register_title()`
+
+```python
+def register_title(key: str, text: Callable[[Any], str], *, tooltip: Callable[[Any], list[str]] | None=None, owner: str='') -> PanelTitle
+```
+
+A piece of the panel title added; `ValueError` for a key in use.
+
+### `unregister_title()`
+
+```python
+def unregister_title(key: str) -> None
+```
+
+Take back the title piece *key*, if there is one; the panels paint again.
+
+### `title_texts()`
+
+```python
+def title_texts(panel: Any) -> list[str]
+```
+
+What the plugins put after *panel*'s path, in the order registered, blanks left out; what one raises is
+reported and left out.
+
+### `title_tooltips()`
+
+```python
+def title_tooltips(panel: Any) -> list[str]
+```
+
+The lines the plugins add to *panel*'s title tooltip.
+
 ### `register_sort()`
 
 ```python
@@ -390,7 +460,8 @@ def column_text(column: PanelColumn, entry: Any) -> str
 def active(panel: Any) -> list[Decoration]
 ```
 
-The decorations *panel* reserves a cell for now.
+The decorations *panel* reserves a cell for now: none in a panel whose `shows_marks` is false (a Miller
+column, too narrow to give them a cell each).
 
 ### `mark_of()`
 
@@ -415,6 +486,14 @@ COLUMNS: dict[str, PanelColumn] = {}
 ```
 
 The plugins' columns, in the order registered.
+
+### `TITLES`
+
+```python
+TITLES: dict[str, PanelTitle] = {}
+```
+
+The plugins' pieces of the panel title, in the order registered.
 
 ### `DECORATIONS`
 

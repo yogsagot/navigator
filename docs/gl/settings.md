@@ -170,7 +170,6 @@ Visualización:
 - *Carácter de marca* e *Signo marca*: un ficheiro marcado sinálase cun signo, e cal é.
 - *Liña de destino da ligazón*: unha liña baixo o panel mostra a onde apunta unha ligazón simbólica.
 - *Marcas de opción*: o marco inferior mostra as opcións do panel, e un clic cambia unha.
-- *Estado de Git*: nunha árbore de traballo de git, o estado de cada ficheiro e a rama no título.
 
 *Botón dereito* escolle o que fai o botón dereito do rato nun panel: abrir o menú contextual, ou marcar ficheiros.
 *Lembrar axustes do directorio* escolle que directorios conservan a súa propia orde, vista, columnas e máscara de

@@ -168,7 +168,6 @@ Visning:
 - *Merketegn* og *Tegn*: en merket fil markeres med et tegn, og hvilket tegn.
 - *Linje med lenkemål*: en linje under panelet viser hvor en symbolsk lenke peker.
 - *Valgflagg*: den nederste rammen viser panelets valg, og et klikk bytter ett av dem.
-- *Git-status*: i et git-arbeidstre, hver fils status, og grenen i tittelen.
 
 *Høyre knapp* velger hva høyre museknapp gjør i et panel: åpne hurtigmenyen, eller merke filer.
 *Husk mappeinnstillinger* velger hvilke mapper som beholder sin egen sorteringsrekkefølge, visning, kolonner og

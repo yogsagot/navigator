@@ -1,14 +1,15 @@
 """What git thinks of the directory a panel shows: a letter per entry and
-the branch for the title.
+the branch for the title (``panel_status`` puts them in the panels).
 
-**A departure from DOS Navigator**, which knew no version control.  Asked
-for: a panel in a work tree marks each entry it lists -- ``M`` modified,
+Once Navigator's own (``navigator.lib.system.gitstatus``), the git plugin's
+since 2026-12-09: Navigator knows no git.  A panel in a work tree marks each
+entry it lists -- ``M`` modified,
 ``A`` added, ``D`` deleted, ``R`` renamed, ``?`` untracked, ``!`` ignored,
 ``U`` conflicted -- and names the branch, with how far it is ahead of and
 behind its upstream.
 
-Read by running ``git`` itself (no library, nothing to install), on a
-thread, behind ``[file_manager] git_status``.  **``GIT_OPTIONAL_LOCKS=0``**
+Read by running ``git`` itself (no library, nothing to install), on the
+plugin's thread, behind ``[plugin_git] panel_status``.  **``GIT_OPTIONAL_LOCKS=0``**
 keeps ``git status`` from refreshing the index: a read never takes
 ``index.lock`` from under the user's own command, and never writes into the
 ``.git`` directory the panel watches for that command's changes -- which
@@ -30,7 +31,8 @@ TIMEOUT = 5.0
 #: of its directory.
 PRIORITY = "UMDRA?"
 
-#: The letters and the stylesheet classes that colour them (``Panel::git``).
+#: The letters and the stylesheet classes that colour them (``Panel::mark``, the git plugin's own
+#: ``plugin_git_*`` classes there; ``FileList::status`` in the Commit window).
 CLASSES = {
     "M": "modified", "A": "added", "D": "deleted", "R": "renamed",
     "?": "untracked", "!": "ignored", "U": "conflict",

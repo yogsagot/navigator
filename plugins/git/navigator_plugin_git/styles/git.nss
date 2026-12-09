@@ -29,31 +29,31 @@ LogWindow BranchTree::node                           { fg: $dialog-tree-normal-n
 LogWindow BranchTree::node:selected                  { fg: $dialog-tree-selected-passive-fg; bg: $dialog-tree-selected-passive-bg; bold: $dialog-tree-selected-passive-bold; dim: $dialog-tree-selected-passive-dim; italic: $dialog-tree-selected-passive-italic; underline: $dialog-tree-selected-passive-underline; reverse: $dialog-tree-selected-passive-reverse }
 LogWindow BranchTree:focused::node:selected          { fg: $dialog-tree-selected-node-fg; bg: $dialog-tree-selected-node-bg; bold: $dialog-tree-selected-node-bold; dim: $dialog-tree-selected-node-dim; italic: $dialog-tree-selected-node-italic; underline: $dialog-tree-selected-node-underline; reverse: $dialog-tree-selected-node-reverse }
 /* A lane each colour, the panels' git letters' foregrounds on the list's ground. */
-LogWindow CommitList::graph.lane0                    { fg: $git-added-fg; bold: $git-added-bold }
-LogWindow CommitList::graph.lane1                    { fg: $git-modified-fg; bold: $git-modified-bold }
-LogWindow CommitList::graph.lane2                    { fg: $git-renamed-fg; bold: $git-renamed-bold }
-LogWindow CommitList::graph.lane3                    { fg: $git-untracked-fg; bold: $git-untracked-bold }
-LogWindow CommitList::graph.lane4                    { fg: $git-conflict-fg; bold: $git-conflict-bold }
-LogWindow CommitList::graph.lane5                    { fg: $git-deleted-fg; bold: $git-deleted-bold }
+LogWindow CommitList::graph.lane0                    { fg: $vcs-added-fg; bold: $vcs-added-bold }
+LogWindow CommitList::graph.lane1                    { fg: $vcs-modified-fg; bold: $vcs-modified-bold }
+LogWindow CommitList::graph.lane2                    { fg: $vcs-renamed-fg; bold: $vcs-renamed-bold }
+LogWindow CommitList::graph.lane3                    { fg: $vcs-untracked-fg; bold: $vcs-untracked-bold }
+LogWindow CommitList::graph.lane4                    { fg: $vcs-conflict-fg; bold: $vcs-conflict-bold }
+LogWindow CommitList::graph.lane5                    { fg: $vcs-deleted-fg; bold: $vcs-deleted-bold }
 /* The refs at a commit: the branch checked out, a local one, a remote one, a tag. */
-LogWindow CommitList::ref.head                       { fg: $git-added-fg; bold: true }
-LogWindow CommitList::ref.branch                     { fg: $git-modified-fg; bold: true }
-LogWindow CommitList::ref.remote                     { fg: $git-renamed-fg; bold: true }
-LogWindow CommitList::ref.tag                        { fg: $git-untracked-fg; bold: true }
+LogWindow CommitList::ref.head                       { fg: $vcs-added-fg; bold: true }
+LogWindow CommitList::ref.branch                     { fg: $vcs-modified-fg; bold: true }
+LogWindow CommitList::ref.remote                     { fg: $vcs-renamed-fg; bold: true }
+LogWindow CommitList::ref.tag                        { fg: $vcs-untracked-fg; bold: true }
 /* A status letter as a panel shows it. */
-LogWindow FileList::status.modified                  { fg: $git-modified-fg; bold: $git-modified-bold }
-LogWindow FileList::status.added                     { fg: $git-added-fg; bold: $git-added-bold }
-LogWindow FileList::status.deleted                   { fg: $git-deleted-fg; bold: $git-deleted-bold }
-LogWindow FileList::status.renamed                   { fg: $git-renamed-fg; bold: $git-renamed-bold }
-LogWindow FileList::status.untracked                 { fg: $git-untracked-fg; bold: $git-untracked-bold }
-LogWindow FileList::status.ignored                   { fg: $git-ignored-fg; bold: $git-ignored-bold }
-LogWindow FileList::status.conflict                  { fg: $git-conflict-fg; bold: $git-conflict-bold }
-CommitWindow FileList::status.modified               { fg: $git-modified-fg; bold: $git-modified-bold }
-CommitWindow FileList::status.added                  { fg: $git-added-fg; bold: $git-added-bold }
-CommitWindow FileList::status.deleted                { fg: $git-deleted-fg; bold: $git-deleted-bold }
-CommitWindow FileList::status.renamed                { fg: $git-renamed-fg; bold: $git-renamed-bold }
-CommitWindow FileList::status.untracked              { fg: $git-untracked-fg; bold: $git-untracked-bold }
-CommitWindow FileList::status.ignored                { fg: $git-ignored-fg; bold: $git-ignored-bold }
-CommitWindow FileList::status.conflict               { fg: $git-conflict-fg; bold: $git-conflict-bold }
+LogWindow FileList::status.modified                  { fg: $vcs-modified-fg; bold: $vcs-modified-bold }
+LogWindow FileList::status.added                     { fg: $vcs-added-fg; bold: $vcs-added-bold }
+LogWindow FileList::status.deleted                   { fg: $vcs-deleted-fg; bold: $vcs-deleted-bold }
+LogWindow FileList::status.renamed                   { fg: $vcs-renamed-fg; bold: $vcs-renamed-bold }
+LogWindow FileList::status.untracked                 { fg: $vcs-untracked-fg; bold: $vcs-untracked-bold }
+LogWindow FileList::status.ignored                   { fg: $vcs-ignored-fg; bold: $vcs-ignored-bold }
+LogWindow FileList::status.conflict                  { fg: $vcs-conflict-fg; bold: $vcs-conflict-bold }
+CommitWindow FileList::status.modified               { fg: $vcs-modified-fg; bold: $vcs-modified-bold }
+CommitWindow FileList::status.added                  { fg: $vcs-added-fg; bold: $vcs-added-bold }
+CommitWindow FileList::status.deleted                { fg: $vcs-deleted-fg; bold: $vcs-deleted-bold }
+CommitWindow FileList::status.renamed                { fg: $vcs-renamed-fg; bold: $vcs-renamed-bold }
+CommitWindow FileList::status.untracked              { fg: $vcs-untracked-fg; bold: $vcs-untracked-bold }
+CommitWindow FileList::status.ignored                { fg: $vcs-ignored-fg; bold: $vcs-ignored-bold }
+CommitWindow FileList::status.conflict               { fg: $vcs-conflict-fg; bold: $vcs-conflict-bold }
 CommitWindow FileList::group                         { bold: true }
 CommitWindow FileList::group:selected                { bold: true }

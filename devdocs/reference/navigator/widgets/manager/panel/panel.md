@@ -105,11 +105,6 @@ Markup: [`panel.nml`](https://github.com/yogsagot/navigator/blob/master/navigato
 | [`_watch_directory()`](places.md#places_watch_directory) | [`Places`](places.md#places) | Watch the directory shown, while *Auto refresh panels* is on. |
 | [`_heard_change()`](places.md#places_heard_change) | [`Places`](places.md#places) | On the watcher's thread: tell the loop, unless it has been told already. |
 | [`_changed_on_disk()`](places.md#places_changed_on_disk) | [`Places`](places.md#places) | The watched directory changed: re-read it once the burst is over. |
-| [`_follow_git()`](places.md#places_follow_git) | [`Places`](places.md#places) | Read git again whenever a listing lands -- every re-read, Ctrl+R, an auto refresh -- or File Manager Setup's *Git status* changes. |
-| [`_read_git()`](places.md#places_read_git) | [`Places`](places.md#places) | Start a read of git for the directory shown, or say there is none. |
-| [`_watch_git()`](places.md#places_watch_git) | [`Places`](places.md#places) | Watch the git directory while *Auto refresh panels* is on: the user's `git add` changes the index there, not the directory shown. |
-| [`_heard_git()`](places.md#places_heard_git) | [`Places`](places.md#places) | On the watcher's thread: tell the loop, unless it has been told already. |
-| [`_git_changed()`](places.md#places_git_changed) | [`Places`](places.md#places) | The git directory changed: read git again once the burst is over. |
 | [`is_marked()`](tagging.md#taggingis_marked) | [`Tagging`](tagging.md#tagging) | Whether *item* is tagged. |
 | [`untag_paths()`](tagging.md#tagginguntag_paths) | [`Tagging`](tagging.md#tagging) | Take the tags off the entries at *paths*: what a copy, a move or an erase leaves of the ones it finished. |
 | [`tag_paths()`](tagging.md#taggingtag_paths) | [`Tagging`](tagging.md#tagging) | Tag the entries at *locations* this panel lists: what Verify checksums leaves on the files that did not match. |
@@ -197,13 +192,11 @@ Markup: [`panel.nml`](https://github.com/yogsagot/navigator/blob/master/navigato
 | [`on_hbar_scroll()`](painting.md#paintingon_hbar_scroll) | [`Painting`](painting.md#painting) | The bottom bar was worked (a departure, as the editor's): the names scrolled to its value. |
 | [`show_icons`](painting.md#paintingshow_icons) | [`Painting`](painting.md#painting) | Whether to reserve the icon gutter. |
 | [`gutter`](painting.md#paintinggutter) | [`Painting`](painting.md#painting) | Columns held back at the left of a row, for the icon or the type mark. |
-| [`decoration_cells`](painting.md#paintingdecoration_cells) | [`Painting`](painting.md#painting) | The cells plugins' decorations take before the git letter's: one each, while its `when` says this panel has it ([`navigator.lib.appearance.panel_extras`](../../../lib/appearance/panel_extras.md)), and without the git letter a blank after them. |
-| [`git_cells`](painting.md#paintinggit_cells-1) | [`Painting`](painting.md#painting) | The cells at the end of a name that are not the name's: [`GIT_CELLS`](painting.md#paintinggit_cells) while the directory shown is in a work tree, and one for each plugin decoration. |
+| [`decoration_cells`](painting.md#paintingdecoration_cells) | [`Painting`](painting.md#painting) | The cells plugins' decorations take at the end of a name: one each, while its `when` says this panel has it ([`navigator.lib.appearance.panel_extras`](../../../lib/appearance/panel_extras.md); the git plugin's status letter among them), and a blank after them keeping them off the column divider. |
+| [`mark_cells`](painting.md#paintingmark_cells) | [`Painting`](painting.md#painting) | The cells at the end of a name that are not the name's: the plugins' decorations ([`decoration_cells`](painting.md#paintingdecoration_cells)). |
 | [`column_text()`](painting.md#paintingcolumn_text) | [`Painting`](painting.md#painting) | What detailed column *key* shows for *item*: a `DirEntry` property of Navigator's, or a plugin's column's text. |
-| [`git_mark()`](painting.md#paintinggit_mark) | [`Painting`](painting.md#painting) | *item*'s letter ([`navigator.lib.system.gitstatus`](../../../lib/system/gitstatus.md)), or a blank. |
 | [`read_only_mark()`](painting.md#paintingread_only_mark) | [`Painting`](painting.md#painting) | What the title says a read-only file system with: a lock at the Nerd tier, else `[R/O]`. |
 | [`remembered_mark()`](painting.md#paintingremembered_mark) | [`Painting`](painting.md#painting) | What the title starts with in a remembered directory: `◆` for its own record, `◇` for one above's (`*` and `+` in ASCII, a pin and a bookmark at the Nerd tier); `""` elsewhere. |
-| [`git_text()`](painting.md#paintinggit_text) | [`Painting`](painting.md#painting) | The branch for the title, with how far it is ahead of and behind its upstream (`master ↑2↓1`), or `""` outside a work tree. |
 | [`title_location`](painting.md#paintingtitle_location) | [`Painting`](painting.md#painting) | What the title names the directory by: its path on the disk, and elsewhere what the drive calls it (`GetDir`). |
 | [`title_text()`](painting.md#paintingtitle_text) | [`Painting`](painting.md#painting) | The path across the top frame, clipped to fit -- or, for a *Find:* listing, what it was found by (DN's drive name, `Find: *.c`). |
 | [`footer_text()`](painting.md#paintingfooter_text) | [`Painting`](painting.md#painting) | What a search has typed, while it is searching; else nothing -- the current file and the selection are info lines, as DN's were. |
@@ -219,7 +212,7 @@ Markup: [`panel.nml`](https://github.com/yogsagot/navigator/blob/master/navigato
 | [`shown_name()`](painting.md#paintingshown_name) | [`Painting`](painting.md#painting) | *item*'s name as the panel shows it: a direction override, an isolate or a control in it as a visible `⁇` (`?` in ASCII) that reorders nothing, so `photo` + U+202E + `gpj.exe` cannot pass for a picture. |
 | [`_cut_title()`](painting.md#painting_cut_title) | [`Painting`](painting.md#painting) | The title's path in *room* characters, cut in its middle: the drive part kept, then the ellipsis, then as much of the end as fits. |
 | [`_cut_start()`](painting.md#painting_cut_start) | [`Painting`](painting.md#painting) | *text* in *room* characters, its start cut and marked if it must be. |
-| [`_draw_name()`](painting.md#painting_draw_name) | [`Painting`](painting.md#painting) | The tag, the icon or the type mark, the name, and in a work tree its git letter, in *width* cells. |
+| [`_draw_name()`](painting.md#painting_draw_name) | [`Painting`](painting.md#painting) | The tag, the icon or the type mark, the name, and the plugins' decorations (the git plugin's status letter), in *width* cells. |
 | [`render_row()`](painting.md#paintingrender_row) | [`Painting`](painting.md#painting) | Paint *item*, row *index*, on line *y*: the name and the size, or the detailed mode's columns. |
 | [`render()`](painting.md#paintingrender) | [`Painting`](painting.md#painting) | The list, then the footer's info lines under it. |
 | [`render_items()`](painting.md#paintingrender_items) | [`Painting`](painting.md#painting) | The rows: *Reading directory...* while scanning, and in the list mode the entries column by column. |
@@ -482,17 +475,6 @@ for its column can be read.  What is shown is [`name_offset`](#panelname_offset)
 this clamped to what the longest name needs.  Back to 0 on a change of
 directory or of mode.
 
-#### `Panel.git`
-
-```python
-git: Any = reactive(None)
-```
-
-What git says of the directory shown ([`navigator.lib.system.gitstatus`](../../../lib/system/gitstatus.md)):
-a letter per entry and the branch for the title, or None outside a
-work tree, off the local disk, over a *Find:* listing, or with File
-Manager Setup's *Git status* off.  A departure: DN knew no git.
-
 #### `Panel.VIEW_MODES`
 
 ```python
@@ -503,6 +485,16 @@ VIEW_MODES = ('simple', 'detailed', 'list')
 choice of size, permissions, links, owner and date -- and the packed
 size and ratio in an archive -- in columns.  `list`: names alone, in
 as many columns as fit.
+
+#### `Panel.shows_marks`
+
+```python
+shows_marks = True
+```
+
+Whether plugins' decorations (`Host.register_panel_decoration`: the git
+plugin's status letter) get their cells at the end of each name; a
+Miller column, too narrow, says no.
 
 #### `Panel.parts`
 

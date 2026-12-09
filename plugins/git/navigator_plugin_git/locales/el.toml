@@ -20,7 +20,7 @@ name = "Ελληνικά"
 "~R~ollback..." = "~Ε~παναφορά..."
 # navigator_plugin_git/commit_window/commit_window.nml:129
 "Undo the changes to the file under the cursor" = "Αναίρεση των αλλαγών στο αρχείο κάτω από τον δρομέα"
-# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:187
 "~G~it" = "~G~it"
 # navigator_plugin_git/commit_window/commit_window.nml:144
 "Stage, compare and commit the work tree's changes" = "Προσθήκη, σύγκριση και υποβολή των αλλαγών του δέντρου εργασίας"
@@ -42,7 +42,7 @@ name = "Ελληνικά"
 "~M~essage..." = "~Μ~ήνυμα..."
 # navigator_plugin_git/commit_window/commit_window.nml:157
 "Lo~g~" = "Ισ~τ~ορικό"
-# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:196
 "~B~ranches..." = "~Κ~λάδοι..."
 # navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
 "Git log" = "Ιστορικό Git"
@@ -56,7 +56,7 @@ name = "Ελληνικά"
 "~A~ll branches" = "Όλ~ο~ι οι κλάδοι"
 # navigator_plugin_git/log_window/log_window.nml:121
 "The file under the cursor beside its version before the commit" = "Το αρχείο κάτω από τον δρομέα δίπλα στην έκδοσή του πριν από την υποβολή"
-# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:195
 "~C~ommit..." = "~Υ~ποβολή..."
 # navigator_plugin_git/settings_page/settings_page.nml:22
 "~C~ommits read at a time" = "~Υ~ποβολές ανά ανάγνωση"
@@ -64,13 +64,15 @@ name = "Ελληνικά"
 "Draw the commit ~g~raph" = "Σχεδίαση του ~γ~ραφήματος υποβολών"
 # navigator_plugin_git/settings_page/settings_page.nml:43
 "Open the Log on ~a~ll branches" = "Άνοιγμα ιστορικού σε ό~λ~ους τους κλάδους"
+# navigator_plugin_git/settings_page/settings_page.nml:53
+"Git ~s~tatus" = "~Κ~ατάσταση git"
 # navigator_plugin_git/__init__.py:69
 "The git command is not installed" = "Η εντολή git δεν είναι εγκατεστημένη"
 # navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
 "The active panel is not in a git repository" = "Το ενεργό πλαίσιο δεν είναι σε αποθετήριο git"
 # navigator_plugin_git/__init__.py:148
 "Git: ~h~istory of this file" = "Git: ~ι~στορικό αυτού του αρχείου"
-# navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/__init__.py:195
 "~L~og" = "~Η~μερολόγιο"
 # navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
 "Git" = "Git"
@@ -170,7 +172,7 @@ name = "Ελληνικά"
 "{branch}: nothing to commit" = "{branch}: τίποτα για υποβολή"
 # navigator_plugin_git/commit_window/commit_window.py:133
 "{n} not staged" = ["{n} εκτός ευρετηρίου", "{n} εκτός ευρετηρίου"]
-# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:223
 "nothing" = "τίποτα"
 # navigator_plugin_git/commit_window/commit_window.py:315
 "Committed {sha}" = "Υποβλήθηκε {sha}"
@@ -190,9 +192,17 @@ name = "Ελληνικά"
 "Untracked" = "Μη παρακολουθούμενα"
 # navigator_plugin_git/git_diff.py:29
 "Diff {left} with {right}" = "Διαφορές {left} με {right}"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commits" = "Καμία υποβολή"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commit matches the filter" = "Καμία υποβολή δεν ταιριάζει με το φίλτρο"
-# navigator_plugin_git/log_window/log_window.py:67
+# navigator_plugin_git/log_window/log_window.py:75
 "Git log: {what}" = "Ιστορικό Git: {what}"
+# navigator_plugin_git/panel_status.py:223
+"{n} commit ahead of its upstream" = ["{n} commit μπροστά από το upstream", "{n} commit μπροστά από το upstream"]
+# navigator_plugin_git/panel_status.py:225
+"{n} commit behind its upstream" = ["{n} commit πίσω από το upstream", "{n} commit πίσω από το upstream"]
+# navigator_plugin_git/panel_status.py:220
+"Git work tree, HEAD detached at {commit}" = "Δέντρο εργασίας Git, HEAD αποκομμένο στο {commit}"
+# navigator_plugin_git/panel_status.py:221
+"Git work tree, on {branch}" = "Δέντρο εργασίας Git, στο {branch}"

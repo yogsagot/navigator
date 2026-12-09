@@ -35,8 +35,8 @@ One column: a directory, listed by name alone.
 
 Simple mode drawn narrow -- the gutter, the name and `▸` after a
 directory -- with no footer, no option strip, no `..` (the column to
-the left is the parent) and no git letters, which would take a quarter of
-it.  Only the column being browsed adds its directory to Alt+Backspace's
+the left is the parent) and no plugin decorations (the git plugin's
+letters), which would take a quarter of it ([`shows_marks`](#millercolumnshows_marks)).  Only the column being browsed adds its directory to Alt+Backspace's
 history and offers *As root*; the preview moves with every cursor step,
 and neither belongs to a step.
 
@@ -48,6 +48,14 @@ trail: bool = reactive(False)
 
 Whether the row under the cursor is drawn as the way to the column to
 the right, while another column has the keyboard (`Panel::row.trail`).
+
+#### `MillerColumn.shows_marks`
+
+```python
+shows_marks = False
+```
+
+No plugin decorations in a column this narrow (`panel_extras.active`).
 
 #### `MillerColumn.__init__()`
 

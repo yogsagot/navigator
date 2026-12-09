@@ -140,7 +140,6 @@ Nîşandan:
 - *Tîpa nîşankirinê* û *Nîşana nîşankirinê*: pelê nîşankirî bi nîşanekê tê nîşankirin, û kîjan nîşan.
 - *Rêza armanca girêdanê*: rêzek li binê panelê nîşan dide girêdana sembolîk ber bi ku ve diçe.
 - *Alayên vebijarkê*: çarçoveya jêrîn vebijarkên panelê nîşan dide, û klîk yekê diguherîne.
-- *Rewşa Git*: di dara xebatê ya git de, rewşa her pelî, û şax di sernavê de.
 
 *Bişkoka rastê* hildibijêre ku bişkoka mişkê ya rastê di panelê de çi dike: menuya naverokê vedike, an pelan nîşan dike. *Mîhengên peldankê bîne bîrê* hildibijêre ku kîjan peldank rêzkirin, dîtin, stûn û maska pelan a xwe diparêzin.
 

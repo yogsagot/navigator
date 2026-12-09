@@ -165,7 +165,6 @@ Görkezilişi:
 - *Bellik nyşany* we *Belgi*: bellenen faýl bir nyşan bilen bellenýär, haýsy nyşan bolsa şu ýerde saýlanýar.
 - *Baglanyşyk maksady setiri*: paneliň aşagyndaky setir simwoliki baglanyşygyň nirä görkezýändigini görkezýär.
 - *Parametr baýdaklary*: aşaky çarçuwa paneliň opsiýalaryny görkezýär, basyş bolsa birini çalyşýar.
-- *Git ýagdaýy*: git iş agajynda her faýlyň ýagdaýy we sözbaşyda şahasy.
 
 *Sag düwme* syçanyň sag düwmesiniň panelde näme edýändigini saýlaýar: kontekst menýusyny açmak ýa-da faýllary
 bellemek. *Bukja sazlamalaryny ýatda saklamak* haýsy bukjalaryň öz tertibini, görnüşini, sütünlerini we faýl

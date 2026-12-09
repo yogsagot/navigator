@@ -173,7 +173,6 @@ Visualizzazione:
 - *Carattere marcatura* e *Segno*: un file marcato viene indicato con un segno, e quale segno.
 - *Riga destinazione link*: una riga sotto il pannello mostra dove punta un collegamento simbolico.
 - *Flag opzioni*: la cornice inferiore mostra le opzioni del pannello, e un clic ne cambia una.
-- *Stato Git*: in un albero di lavoro git, lo stato di ogni file, e il ramo nel titolo.
 
 *Tasto destro* sceglie che cosa fa il tasto destro del mouse in un pannello: aprire il menu contestuale oppure
 marcare file. *Memorizza impostazioni directory* sceglie quali directory conservano il proprio ordinamento, la

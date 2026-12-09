@@ -20,7 +20,7 @@ name = "Română"
 "~R~ollback..." = "~R~evenire..."
 # navigator_plugin_git/commit_window/commit_window.nml:129
 "Undo the changes to the file under the cursor" = "Anularea modificărilor fișierului de sub cursor"
-# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:187
 "~G~it" = "~G~it"
 # navigator_plugin_git/commit_window/commit_window.nml:144
 "Stage, compare and commit the work tree's changes" = "Pregătirea, compararea și commit-ul modificărilor din arborele de lucru"
@@ -42,7 +42,7 @@ name = "Română"
 "~M~essage..." = "~M~esaj..."
 # navigator_plugin_git/commit_window/commit_window.nml:157
 "Lo~g~" = "~I~storic"
-# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:196
 "~B~ranches..." = "Ram~u~ri..."
 # navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
 "Git log" = "Istoric Git"
@@ -56,7 +56,7 @@ name = "Română"
 "~A~ll branches" = "~T~oate ramurile"
 # navigator_plugin_git/log_window/log_window.nml:121
 "The file under the cursor beside its version before the commit" = "Fișierul de sub cursor alături de versiunea dinaintea commit-ului"
-# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:195
 "~C~ommit..." = "~C~ommit..."
 # navigator_plugin_git/settings_page/settings_page.nml:22
 "~C~ommits read at a time" = "~C~ommit-uri citite odată"
@@ -64,13 +64,15 @@ name = "Română"
 "Draw the commit ~g~raph" = "Desenare ~g~raf de commit-uri"
 # navigator_plugin_git/settings_page/settings_page.nml:43
 "Open the Log on ~a~ll branches" = "Deschidere istoric pe ~t~oate ramurile"
+# navigator_plugin_git/settings_page/settings_page.nml:53
+"Git ~s~tatus" = "~S~tare git"
 # navigator_plugin_git/__init__.py:69
 "The git command is not installed" = "Comanda git nu este instalată"
 # navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
 "The active panel is not in a git repository" = "Panoul activ nu este într-un depozit git"
 # navigator_plugin_git/__init__.py:148
 "Git: ~h~istory of this file" = "Git: ~i~storicul acestui fișier"
-# navigator_plugin_git/__init__.py:185
+# navigator_plugin_git/__init__.py:195
 "~L~og" = "~J~urnal"
 # navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
 "Git" = "Git"
@@ -170,7 +172,7 @@ name = "Română"
 "{branch}: nothing to commit" = "{branch}: nimic de comis"
 # navigator_plugin_git/commit_window/commit_window.py:133
 "{n} not staged" = ["{n} nepregătit", "{n} nepregătite", "{n} de nepregătite"]
-# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:223
 "nothing" = "nimic"
 # navigator_plugin_git/commit_window/commit_window.py:315
 "Committed {sha}" = "Commit {sha} efectuat"
@@ -190,9 +192,17 @@ name = "Română"
 "Untracked" = "Neurmărite"
 # navigator_plugin_git/git_diff.py:29
 "Diff {left} with {right}" = "Diferențe {left} și {right}"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commits" = "Niciun commit"
-# navigator_plugin_git/log_window/log_window.py:126
+# navigator_plugin_git/log_window/log_window.py:134
 "No commit matches the filter" = "Niciun commit nu corespunde filtrului"
-# navigator_plugin_git/log_window/log_window.py:67
+# navigator_plugin_git/log_window/log_window.py:75
 "Git log: {what}" = "Istoric Git: {what}"
+# navigator_plugin_git/panel_status.py:223
+"{n} commit ahead of its upstream" = ["{n} commit înaintea upstreamului", "{n} commituri înaintea upstreamului", "{n} de commituri înaintea upstreamului"]
+# navigator_plugin_git/panel_status.py:225
+"{n} commit behind its upstream" = ["{n} commit în urma upstreamului", "{n} commituri în urma upstreamului", "{n} de commituri în urma upstreamului"]
+# navigator_plugin_git/panel_status.py:220
+"Git work tree, HEAD detached at {commit}" = "Arbore de lucru Git, HEAD detașat la {commit}"
+# navigator_plugin_git/panel_status.py:221
+"Git work tree, on {branch}" = "Arbore de lucru Git, pe {branch}"

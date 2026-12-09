@@ -109,35 +109,26 @@ after `super().__init__()` -- see `navml-markup`). `Panel` assigns `path` and le
   `Panel.unmounting()` cancels the watch, `Navigator.on_stop` calls `dirwatch.shutdown()`, and so does an autouse
   fixture in `tests/conftest.py`, because each watch holds an inotify instance and a user gets 128 of them.
 
-## Git status (`[file_manager] git_status`)
+## Plugins' marks and title pieces (git status is the git plugin's)
 
-A departure (asked for): DN knew no git. In a work tree, each row ends in a letter, and the title names the branch.
-- **The letters** are `M` modified, `A` added, `D` deleted, `R` renamed or copied, `?` untracked, `!` ignored and `U`
-  unmerged. A directory takes the strongest letter beneath it (`gitstatus.PRIORITY`, `U M D R A ?`). An ignored file
-  inside says nothing of its directory.
-- **Where the letter goes**: it sits in the middle of `Panel.GIT_CELLS` (3: a blank, the letter, a blank keeping it
-  off the column divider) at the end of the name's cells, in every view mode (`_draw_name`). `name_room` and `list_columns` give those cells up while `git` is
-  set.
-- **Colours**: the letter is coloured by `Panel::git.<class>` (`gitstatus.CLASSES`), the `git-*` `DERIVED` entries.
-  Under the cursor bar it takes the row's own colours.
-- **The title** reads `path [mask]  branch ↑N↓M` (`git_text`; `^`/`v` at the ASCII tier). A detached HEAD shows a
-  7-character commit. The branch is dropped before the path would be cut under `MIN_NAME_WIDTH` cells.
-- **How it is read**: `navigator/lib/system/gitstatus.py`'s `read` runs `git rev-parse` and then
-  `git status --porcelain=v2 -z --branch --ignored=matching -- .` on `_SCANNER`. The result is `Panel.git`, a
-  `GitState`, or None.
-  - It runs with **`GIT_OPTIONAL_LOCKS=0`**, so a read never writes the index. Without it, a read would take the
-    user's `index.lock`, and its own write would set off the `.git` watch below, for ever.
-- **When it is read**:
-  - **After a listing lands, never inside the scan**: `_follow_git` is an effect on `items`, `error`, `found`,
-    `location`, `scanning` and the setting. This way a slow `git status` never holds up a listing.
-  - It runs only for the local disk outside an archive, and never for a *Find:* listing. With no application it
-    reads nothing; before the loop runs it waits for the read, as the first listing does.
-  - A change of directory clears `git` in `_apply`, so the last directory's letters never land on new names.
-- **The `.git` watch**: `git add`/`commit`/`checkout` change the git directory and not the directory shown.
-  `_watch_git` therefore watches `GitState.git_dir` (non-recursive: index and HEAD) under *Auto refresh panels*, and
-  reads git again after `REFRESH_DELAY`. It uses the same one-shot hop to the loop as the directory watch.
-  An edit in a subdirectory the panel does not show is heard only by Ctrl+R or the next listing.
-- **The setting** is File Manager Setup's sixth *Display* box. The README screenshot turns it off.
+**Navigator knows no git** (2026-12-09: moved into the git plugin, asked for). What a panel shows for version control
+comes from plugins, through two generic slots:
+- **Decorations** (`Host.register_panel_decoration`, `panel_extras.DECORATIONS`): one cell each at the end of every
+  name, in `Panel::mark.<class>` (`$vcs-*` colours, named for no one system: git, vcs and tags plugins all paint
+  there), then one blank keeping them off the column divider (`decoration_cells`, `mark_cells`). `_draw_name` draws
+  them right to left, the last registered rightmost; `name_room` and `list_columns` give the cells up. A panel whose
+  `shows_marks` is false (a Miller column, too narrow) gets none (`panel_extras.active`). Under the cursor bar a mark
+  takes the row's colours.
+- **Title pieces** (`Host.register_panel_title`, `panel_extras.TITLES`): `text(panel)` follows the path and mask, two
+  blanks before each, and all are dropped before the path would be cut under `MIN_NAME_WIDTH` cells;
+  `tooltip(panel)` lines are added to the title's tooltip (`_title_tooltip`). Both run on the loop: a plugin keeps
+  what it read on a thread and calls `request_repaint`.
+- **The git plugin** (`plugins/git/navigator_plugin_git/panel_status.py`, `status.py`, `[plugin_git] panel_status`)
+  is the worked example: an annotator queues each listing's directory (a `.git` stat walk on the scan thread), its
+  `Reader` thread runs `git status --porcelain=v2` with `GIT_OPTIONAL_LOCKS=0`, its `Watcher` watches up to eight
+  `.git` directories under *Auto refresh panels*, and the branch with ↑N↓M is its title piece.
+- **Old names**: `$git-*` and `Panel::git` in a user's palette or theme, or an older plugin's sheet, are read as
+  `$vcs-*` and `Panel::mark` (`scheme.renamed`).
 
 ## View modes (Ctrl+Y, DN's `cmToggleShowMode`)
 
@@ -219,7 +210,7 @@ Per panel: `Panel.view_mode`, `cycle_view_mode`, and *Panel > Display > View mod
   room `_draw_name` gives it, in every mode) and a link's `-> target`; over the detailed mode's owner and path, their
   whole text while cut; nothing over `..`, sizes, dates or attributes.
 - **The title's tooltip** (`_title_tooltip`, over the title's own cells): the whole path where its start was cut,
-  the mask in words with Alt+Del's key, the git branch (or detached HEAD) and ahead/behind spelled out -- even where
+  the mask in words with Alt+Del's key, what plugins add (the git plugin's branch and ahead/behind) -- even where
   a narrow title dropped the branch. A title that says it all has none.
 - **A press on the title** (`Panel.title_part_at`, DN's `TTopView.HandleEvent`): the panel takes the keyboard, then
   its drive part opens the bookmarks (`ChangeDrive`, DN's `cmChangeDrive`) and the rest *Change directory*

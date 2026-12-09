@@ -174,7 +174,6 @@ Afișare:
 - *Caracter de marcare* și *Semn*: un fișier marcat este însemnat cu un semn, și care anume.
 - *Linie țintă legătură*: o linie sub panou arată spre ce indică o legătură simbolică.
 - *Indicatori opțiuni*: rama de jos afișează opțiunile panoului, iar un clic comută una dintre ele.
-- *Stare git*: într-un arbore de lucru git, starea fiecărui fișier, iar ramura în titlu.
 
 *Butonul drept* alege ce face butonul drept al mouse-ului într-un panou: deschide meniul contextual sau marchează
 fișiere. *Memorare setări director* alege care directoare își păstrează propria ordine de sortare, vedere,

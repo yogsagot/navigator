@@ -468,7 +468,7 @@ def test_a_decoration_takes_a_cell_where_it_applies_and_draws_its_mark(tmp_path)
 
     def look(a):
         panel = a.manager.left
-        seen["cells"] = panel.git_cells
+        seen["cells"] = panel.mark_cells
         seen["decoration"] = panel.decoration_cells
         keep = next(e for e in panel.items if e.name == "keep.txt")
         skip = next(e for e in panel.items if e.name == "skip.txt")
@@ -476,8 +476,8 @@ def test_a_decoration_takes_a_cell_where_it_applies_and_draws_its_mark(tmp_path)
         seen["marks"] = [panel_extras.mark_of(found[0], panel, keep), panel_extras.mark_of(found[0], panel, skip)]
         panel_extras.unregister_decoration("plugin_p_flag")
 
-    run_app(app, [Until(lambda a: a.manager.left.items), look, lambda a: seen.update(after=a.manager.left.git_cells)])
-    # Its cell and, with no git letter there, a blank before the divider.
+    run_app(app, [Until(lambda a: a.manager.left.items), look, lambda a: seen.update(after=a.manager.left.mark_cells)])
+    # Its cell and a blank before the divider.
     assert seen["cells"] == seen["decoration"] == 2 and seen["marks"] == [("!", "modified"), None]
     assert seen["after"] == 0
 
@@ -975,3 +975,28 @@ def test_an_opener_takes_enter_on_its_files_first(tmp_path):
                   on("other.vault"), KeyEvent("enter"), Until(lambda a: passed)])
     assert asked == [("Manager", "secret.vault"), ("Manager", "other.vault")]
     assert passed == ["other.vault"]  # declined: on to extensions.ini
+
+
+def test_a_title_piece_follows_the_path_and_gives_way_before_the_path_does(tmp_path):
+    from navigator.lib.appearance import panel_extras
+
+    deep = tmp_path / "a-rather-long-directory-name" / "and-another-one-below-it"
+    deep.mkdir(parents=True)
+    panel_extras.register_title("plugin_p_branch", lambda panel: "main ↑2", owner="p")
+    app = navigator(deep)
+    seen = {}
+
+    def look(a):
+        panel = a.manager.left
+        seen["wide"] = panel.title_text()
+        panel.width = 30  # the path would be cut under a dozen cells to keep it
+        seen["narrow"] = panel.title_text()
+        panel_extras.unregister_title("plugin_p_branch")
+        seen["gone"] = panel.title_text()
+
+    try:
+        run_app(app, [Until(lambda a: a.manager.left.items), look])
+    finally:
+        panel_extras.unregister_title("plugin_p_branch")
+    assert seen["wide"].rstrip().endswith("  main ↑2")
+    assert "main" not in seen["narrow"] and "main" not in seen["gone"]
