@@ -129,7 +129,7 @@ Menu `≡`, di hujung kiri bar menu, mempunyai apa yang berkaitan dengan Navigat
 | *Tetingkap output*, `Ctrl+O` | Menyimpan tetingkap untuk menaip dalam konsol, dan membawanya kembali |
 | *SmartPad*, `Alt+Q` | Membuka [buku nota](#smartpad) |
 | *Tong Sampah hidup/mati* | Memaparkan atau menyembunyikan tong sampah tempat fail dijatuhkan untuk dipadam |
-| *Permainan*, `Alt+F9` | Membuka [permainan](game.md) |
+| *Permainan > Tetris dan Pentix*, `Alt+F9` | Membuka [permainan](game.md) |
 
 `Alt+X` meninggalkan Navigator. Ia bertanya dahulu; *Jangan tanya lagi* dalam soalan itu, atau *Pengesahan keluar* pada halaman
 [Pengesahan](settings.md#pengesahan), mematikan soalan itu.

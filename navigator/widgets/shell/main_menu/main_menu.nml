@@ -87,8 +87,15 @@ MainMenu(MenuBar):
             help_topic: "utilities.md#the-system-menu"
             tooltip: "Show or hide the trash can that files are dropped on to delete them"
         MenuLine:
-        MenuItem: text='~G~ame', command=Game, key='Alt-F9'
+        #: DN's *Game* item, made a submenu (a departure, asked for): Navigator's
+        #: own game first, then every game plugin's (``Host.add_game``), so that
+        #: installing games never lengthens ≡ itself.
+        SubMenu: text='~G~ames'
             help_topic: "game.md"
+            id: games
+            tooltip: "Navigator's game, and the games plugins add"
+            MenuItem: text='~T~etris and Pentix', command=Game, key='Alt-F9'
+                help_topic: "game.md"
     SubMenu: text='~F~ile'
         help_topic: "file-operations.md"
         id: file

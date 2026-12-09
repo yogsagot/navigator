@@ -129,7 +129,7 @@ Ponuka `≡` na ľavom konci lišty ponúk má to, čo patrí Navigatoru ako cel
 | *Okno výstupu*, `Ctrl+O` | Odloží okná, aby ste mohli písať v konzole, a vráti ich |
 | *SmartPad*, `Alt+Q` | Otvorí [poznámkový blok](#smartpad) |
 | *Kôš zap./vyp.* | Zobrazí alebo skryje kôš, na ktorý sa púšťajú súbory na odstránenie |
-| *Hra*, `Alt+F9` | Otvorí [hru](game.md) |
+| *Hry > Tetris a Pentix*, `Alt+F9` | Otvorí [hru](game.md) |
 
 `Alt+X` opustí Navigator. Najprv sa opýta; *Už sa nepýtať* v otázke alebo *Potvrdenie ukončenia* na stránke
 [Potvrdenia](settings.md#potvrdenia) nastavení otázku vypne.

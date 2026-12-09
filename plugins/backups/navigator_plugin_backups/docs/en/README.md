@@ -13,7 +13,7 @@ menu entry, which says what to install.
 - `Utilities > Link > restic repository...` or `borg repository...`, or the same entries under *Link* in the
   `Alt+F1`/`Alt+F2` box. Type the repository as you would give it to the tool: a directory such as `/srv/backup`,
   or a remote one such as `sftp:ann@nas:/srv/restic`, `s3:s3.amazonaws.com/bucket` or `ssh://ann@nas/./borg`.
-- On a repository's directory in a panel, the right-click menu's *Open as backup repository*.
+- On a repository's directory in a panel, the right-click menu's *Plugins > Open as backup repository*.
 
 `Alt+H` (Disconnect) closes it, as it does any link.
 

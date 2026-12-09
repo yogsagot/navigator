@@ -1,6 +1,6 @@
 # Oyun
 
-`Alt+F9` və ya `≡` menyusundakı *Oyun* oyunu açır: fiqurlar stəkana düşür, dolan sıra isə yox olur. İki növü var:
+`Alt+F9` və ya `≡` menyusundakı *Oyunlar > Tetris və Pentix* oyunu açır: fiqurlar stəkana düşür, dolan sıra isə yox olur. İki növü var:
 yeddi fiqurlu Tetris və iyirmi yeddi fiqurlu Pentix.
 
 ![Navigator-un oyunu: dibində fiqurlar və düşən bir fiqur olan stəkan, xal və düymələr](shots/game.svg)

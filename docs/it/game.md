@@ -1,6 +1,6 @@
 # Il gioco
 
-`Alt+F9`, oppure *Gioco* nel menu `≡`, apre il gioco: i pezzi cadono in un bicchiere, e una riga che si riempie
+`Alt+F9`, oppure *Giochi > Tetris e Pentix* nel menu `≡`, apre il gioco: i pezzi cadono in un bicchiere, e una riga che si riempie
 scompare. Ha due stili: Tetris con sette pezzi e Pentix con ventisette.
 
 ![Il gioco di Navigator: il bicchiere con i pezzi in fondo e uno che cade, il punteggio e i pulsanti](shots/game.svg)

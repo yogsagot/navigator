@@ -130,7 +130,7 @@ Meniu `≡` meniu juostos kairiajame gale turi tai, kas priklauso visam Navigato
 | *Išvesties langas*, `Ctrl+O` | Paslepia langus, kad būtų galima rinkti konsolėje, ir juos grąžina |
 | *SmartPad*, `Alt+Q` | Atveria [užrašų knygelę](#smartpad) |
 | *Šiukšlinė įj./išj.* | Parodo arba paslepia šiukšlinę, į kurią numetami failai jiems pašalinti |
-| *Žaidimas*, `Alt+F9` | Atveria [žaidimą](game.md) |
+| *Žaidimai > Tetris ir Pentix*, `Alt+F9` | Atveria [žaidimą](game.md) |
 
 `Alt+X` išeina iš Navigator. Prieš tai paklausia; *Neklausti vėl* klausime arba *Išėjimo patvirtinimas*
 [Patvirtinimų](settings.md#patvirtinimai) puslapyje klausimą išjungia.

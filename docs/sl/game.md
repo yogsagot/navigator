@@ -1,6 +1,6 @@
 # Igra
 
-`Alt+F9` ali *Igra* v meniju `≡` odpre igro: liki padajo v kozarec, vrstica, ki se napolni, pa izgine. Igra ima dva sloga, Tetris s sedmimi liki in Pentix s sedemindvajsetimi.
+`Alt+F9` ali *Igre > Tetris in Pentix* v meniju `≡` odpre igro: liki padajo v kozarec, vrstica, ki se napolni, pa izgine. Igra ima dva sloga, Tetris s sedmimi liki in Pentix s sedemindvajsetimi.
 
 ![Navigatorjeva igra: kozarec z liki na dnu in enim padajočim likom, rezultat in gumbi](shots/game.svg)
 

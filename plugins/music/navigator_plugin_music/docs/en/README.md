@@ -14,7 +14,7 @@ you do not use them costs nothing.
 
 ## Rename by tags
 
-Select songs and choose `Utilities > Music tags > Rename by tags...` (also in `File > Rename tools`). It opens the
+Select songs and choose `Utilities > Plugins > Music tags > Rename by tags...` (also in `File > Rename tools`). It opens the
 multi-rename box (`Alt+A`) with each song's tags as fields of the name mask, beginning with `[F:track] - [F:title]`:
 `track01.mp3` becomes `01 - Hells Bells.mp3`. Change the mask as you like:
 
@@ -30,7 +30,7 @@ there: the preview of every new name, the checks, and `Ctrl+Z`.
 
 ## Edit tags
 
-`Utilities > Music tags > Edit tags...`, or *Music: edit tags...* in a song's right-click menu, shows the title, artist,
+`Utilities > Plugins > Music tags > Edit tags...`, or *Music: edit tags...* in a song's right-click menu (under *Plugins*), shows the title, artist,
 album, album artist, year, track, disc and genre. With several songs selected, a field shows what they all have, and is
 empty where they differ: only the fields you change are written, to every selected song. Emptying a field they all had
 removes that tag.

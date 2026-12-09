@@ -23,7 +23,7 @@ python -m pytest -o addopts="" plugins/tags/tests  # its tests (skipped where th
 
 | Module | What it is |
 |---|---|
-| `__init__.py` | The plugin: commands, Utilities > Tags, the right-click entry, the panel's annotator, column, order and mark |
+| `__init__.py` | The plugin: commands, Utilities > Plugins > Tags, the right-click entry, the panel's annotator, column, order and mark |
 | `xdgtags.py` | The attribute's format: reading, writing, parsing what was typed |
 | `panel.py` | The annotator (on the panel's reading thread), the column's text, the order's key, the mark |
 | `actions.py` | *Tag...* and *Find by tag...*; writing through `Manager.apply_attributes`; `TagsUndo` |

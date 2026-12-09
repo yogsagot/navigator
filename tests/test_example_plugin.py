@@ -106,8 +106,10 @@ def test_protect_this_name_from_the_panels_menu_saves_the_mask(tmp_path):
     run_app(app, [Until(started), Until(lambda a: a.manager.left.items), open_menu,
                   Until(lambda a: popup(a) is not None),
                   lambda a: seen.extend(parse_shortcut(e.text)[0] for e in popup(a).box.entries() if hasattr(e, "text")),
-                  KeyEvent("n", char="n"), Until(lambda a: "d.txt" in SETTINGS.plugin_protect.masks)])
-    assert "Protect this name" in seen
+                  KeyEvent("n", char="n"), KeyEvent("n", char="n"),
+                  Until(lambda a: "d.txt" in SETTINGS.plugin_protect.masks)])
+    # A plugin's items are in the menu's Plugins submenu (N), not among the panel's own.
+    assert "Plugins" in seen and "Protect this name" not in seen
     text = (tmp_path / "navigator.ini").read_text()
     assert "[plugin_protect]" in text and "masks = *.keep;d.txt" in text
 

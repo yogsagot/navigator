@@ -13,7 +13,7 @@ Nothing is changed: the snapshots are only read, and getting something back is a
 
 ## Previous versions
 
-`Disk > Previous versions...` lists the snapshots that hold the active panel's directory, newest first, by date, kind,
+`Disk > Plugins > Previous versions...` lists the snapshots that hold the active panel's directory, newest first, by date, kind,
 name and description. A snapshot taken before the directory existed says *(not there then)*. Choose one: the active
 panel goes to the directory as it was in that snapshot, and the other panel to the directory as it is now. To restore a
 file, copy it across with `F5`.
@@ -23,13 +23,13 @@ directory as it is now.
 
 ## Compare with snapshot
 
-`Disk > Compare with snapshot...` asks for a snapshot in the same way, puts the panels side by side, and opens the
+`Disk > Plugins > Compare with snapshot...` asks for a snapshot in the same way, puts the panels side by side, and opens the
 *Synchronize* window: every file that differs between the snapshot and now, down both trees. Its `F5` copies the
 chosen side across, as in `Compare directories`.
 
 ## Versions of a file
 
-*Versions of this file*, in a file's right-click menu, lists that file's copy in every snapshot that has one, newest
+*Versions of this file*, in a file's right-click menu (under *Plugins*), lists that file's copy in every snapshot that has one, newest
 first. Their sizes and dates show which ones differ. `F3` views one, `F5` copies it back, and `..` returns to the
 directory.
 

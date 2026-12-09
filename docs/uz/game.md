@@ -1,6 +1,6 @@
 # Oʻyin
 
-`Alt+F9` yoki `≡` menyusidagi *Oʻyin* oʻyinni ochadi: shakllar stakanga tushadi, toʻlgan qator esa yoʻqoladi.
+`Alt+F9` yoki `≡` menyusidagi *Oʻyinlar > Tetris va Pentix* oʻyinni ochadi: shakllar stakanga tushadi, toʻlgan qator esa yoʻqoladi.
 Uning ikki uslubi bor: yettita shaklli Tetris va yigirma yettita shaklli Pentix.
 
 ![Navigator oʻyini: pastida shakllar va bittasi tushayotgan stakan, hisob va tugmalar](shots/game.svg)

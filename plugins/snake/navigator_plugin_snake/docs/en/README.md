@@ -1,7 +1,7 @@
 # Snake
 
 Steer a snake round a field to its food. Each bite makes it one longer and scores; running into the wall or into
-itself ends the game. Choose `≡ > Snake`.
+itself ends the game. Choose `≡ > Games > Snake`.
 
 ## Playing
 

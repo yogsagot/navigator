@@ -129,7 +129,7 @@ Menyu ya `≡`, mwisho wa kushoto wa upau wa menyu, ina vitu vinavyohusu Navigat
 | *Dirisha la matokeo*, `Ctrl+O` | Huweka madirisha kando ili kuandika kwenye kiweko, na kuyarudisha |
 | *SmartPad*, `Alt+Q` | Hufungua [daftari](#smartpad) |
 | *Pipa la taka washa/zima* | Huonyesha au kuficha pipa la taka ambalo faili hutupwa humo ili kufutwa |
-| *Mchezo*, `Alt+F9` | Hufungua [mchezo](game.md) |
+| *Michezo > Tetris na Pentix*, `Alt+F9` | Hufungua [mchezo](game.md) |
 
 `Alt+X` huondoka kwenye Navigator. Huuliza kwanza; *Usiulize tena* kwenye swali, au *Thibitisha kutoka* kwenye
 ukurasa wa [Uthibitisho](settings.md#uthibitisho), huzima swali.

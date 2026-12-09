@@ -32,7 +32,7 @@ A file is recognised by its first bytes, not its name, so a program with no exte
 A large file is read under a *Reading file* box, which `Esc` cancels. Only files on the disk are read this way; on
 another drive `F3` shows the bytes.
 
-A panel's right-click menu has *Binary information* on an executable file or a library, which opens the tree even
+A panel's right-click menu (under *Plugins*) has *Binary information* on an executable file or a library, which opens the tree even
 when `F3` is set to show the bytes.
 
 ## Settings
@@ -41,6 +41,6 @@ when `F3` is set to show the bytes.
 
 | Setting | What it does |
 |---|---|
-| *F3 opens an executable's information* | Off, `F3` shows a binary's bytes as it does any file's; the right-click menu still opens the tree |
+| *F3 opens an executable's information* | Off, `F3` shows a binary's bytes as it does any file's; the right-click menu (under *Plugins*) still opens the tree |
 | *Shortest string* | The fewest characters in a row counted as a string (6 at first) |
 | *Most strings listed* | The most strings the tree holds (50000 at first); 0 lists none and reads faster |

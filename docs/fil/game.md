@@ -1,6 +1,6 @@
 # Ang laro
 
-Binubuksan ng `Alt+F9`, o ng *Laro* sa menu na `≡`, ang laro: bumabagsak ang mga hugis sa isang baso, at nawawala ang
+Binubuksan ng `Alt+F9`, o ng *Mga laro > Tetris at Pentix* sa menu na `≡`, ang laro: bumabagsak ang mga hugis sa isang baso, at nawawala ang
 hanay na napuno. May dalawa itong estilo: ang Tetris na may pitong hugis at ang Pentix na may dalawampu't pito.
 
 ![Ang laro ng Navigator: ang baso na may mga hugis sa ibaba at isang bumabagsak, ang iskor, at ang mga button](shots/game.svg)

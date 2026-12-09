@@ -133,7 +133,7 @@ Het menu `≡`, aan de linkerkant van de menubalk, bevat wat bij Navigator als g
 | *Uitvoervenster*, `Ctrl+O` | Zet de vensters weg om in de console te typen, en brengt ze terug |
 | *SmartPad*, `Alt+Q` | Opent het [kladblok](#smartpad) |
 | *Prullenbak aan/uit* | Toont of verbergt de prullenbak waarop bestanden worden neergezet om ze te verwijderen |
-| *Spel*, `Alt+F9` | Opent [het spel](game.md) |
+| *Spellen > Tetris en Pentix*, `Alt+F9` | Opent [het spel](game.md) |
 
 `Alt+X` verlaat Navigator. Er wordt eerst gevraagd; *Niet meer vragen* in de vraag, of *Vragen bij afsluiten* op
 de pagina [Bevestigingen](settings.md#bevestigingen), schakelt de vraag uit.

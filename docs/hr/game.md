@@ -1,6 +1,6 @@
 # Igra
 
-`Alt+F9`, ili *Igra* u izborniku `≡`, otvara igru: likovi padaju u čašu, a red koji se napuni nestaje. Ima dva stila,
+`Alt+F9`, ili *Igre > Tetris i Pentix* u izborniku `≡`, otvara igru: likovi padaju u čašu, a red koji se napuni nestaje. Ima dva stila,
 Tetris sa sedam likova i Pentix s dvadeset i sedam.
 
 ![Navigatorova igra: čaša s likovima na dnu i jednim koji pada, rezultat i gumbi](shots/game.svg)

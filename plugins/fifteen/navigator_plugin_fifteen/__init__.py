@@ -45,7 +45,7 @@ class FifteenPlugin(Plugin):
         self.host.register_key_table(tr("Fifteen puzzle"), FifteenWindow, "game")
 
     async def start(self, app: Any) -> None:
-        self.host.add_menu_item(app.shell.menu.system, tr("~F~ifteen puzzle"), PlayFifteen)
+        self.host.add_game(tr("~F~ifteen puzzle"), PlayFifteen)
 
     async def play(self, app: Any, command: Any) -> None:
         from navigator_plugin_fifteen.fifteen_window import FifteenWindow

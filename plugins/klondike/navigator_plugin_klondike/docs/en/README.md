@@ -1,6 +1,6 @@
 # Klondike solitaire
 
-The patience game for one player. Choose `≡ > Klondike solitaire`.
+The patience game for one player. Choose `≡ > Games > Klondike solitaire`.
 
 ## The rules
 

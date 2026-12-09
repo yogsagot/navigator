@@ -1,7 +1,7 @@
 # Reversi
 
 A board game for two sides, dark and light. Play against the computer, or against another person at the same
-keyboard. Choose `≡ > Reversi`.
+keyboard. Choose `≡ > Games > Reversi`.
 
 ## The rules
 

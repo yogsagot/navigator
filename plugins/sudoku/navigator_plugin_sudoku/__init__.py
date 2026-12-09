@@ -66,7 +66,7 @@ class SudokuPlugin(Plugin):
         self.host.register_key_table(tr("Sudoku"), SudokuWindow, "game")
 
     async def start(self, app: Any) -> None:
-        self.host.add_menu_item(app.shell.menu.system, tr("Su~d~oku"), PlaySudoku)
+        self.host.add_game(tr("Su~d~oku"), PlaySudoku)
 
     async def stop(self, app: Any) -> None:
         """A puzzle still open kept, as closing its window would."""

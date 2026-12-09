@@ -130,7 +130,7 @@ Menü çubuğunun sol ucundaki `≡` menüsü, Navigator'ın bütününe ait ola
 | *Çıktı penceresi*, `Ctrl+O` | Konsolda yazmak için pencereleri kaldırır ve geri getirir |
 | *SmartPad*, `Alt+Q` | [Not defterini](#smartpad) açar |
 | *Çöp kutusu aç/kapa* | Silmek için dosyaların üzerine bırakıldığı çöp kutusunu gösterir ya da gizler |
-| *Oyun*, `Alt+F9` | [Oyunu](game.md) açar |
+| *Oyunlar > Tetris ve Pentix*, `Alt+F9` | [Oyunu](game.md) açar |
 
 `Alt+X` Navigator'dan çıkar. Önce sorar; sorudaki *Bir daha sorma* ya da [Onaylar](settings.md#onaylar)
 sayfasındaki *Çıkış onayı* soruyu kapatır.

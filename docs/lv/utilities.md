@@ -129,7 +129,7 @@ Izvēlnē `≡` izvēlņu joslas kreisajā galā ir tas, kas attiecas uz Navigat
 | *Izvades logs*, `Ctrl+O` | Novāc logus, lai rakstītu konsolē, un atgriež tos |
 | *SmartPad*, `Alt+Q` | Atver [piezīmju bloku](#smartpad) |
 | *Atkritne iesl./izsl.* | Parāda vai paslēpj atkritni, uz kuras nomet failus, lai tos dzēstu |
-| *Spēle*, `Alt+F9` | Atver [spēli](game.md) |
+| *Spēles > Tetris un Pentix*, `Alt+F9` | Atver [spēli](game.md) |
 
 `Alt+X` iziet no Navigator. Vispirms tas pajautā; *Vairs nejautāt* jautājumā vai *Apstiprināt iziešanu* lappusē
 [Apstiprinājumi](settings.md#apstiprinājumi) izslēdz jautājumu.

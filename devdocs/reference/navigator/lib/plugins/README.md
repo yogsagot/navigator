@@ -78,6 +78,41 @@ value: str
 def load() -> Any
 ```
 
+### `_SharedMenu`
+
+```python
+class _SharedMenu
+```
+
+A right-click menu's *Plugins* submenu as a plugin's `add` is given it:
+`before=`/`after=` naming an entry not in it (the host's own, from
+before they moved here) is left out instead of refused, and a line is not
+its first entry.  Anything else is the submenu's.
+
+#### `_SharedMenu.__init__()`
+
+```python
+def __init__(menu: Any) -> None
+```
+
+#### `_SharedMenu.add_item()`
+
+```python
+def add_item(text: str, command: Any=None, key: str='', *, before: Any=None, after: Any=None) -> Any
+```
+
+#### `_SharedMenu.add_submenu()`
+
+```python
+def add_submenu(text: str, *, before: Any=None, after: Any=None) -> Any
+```
+
+#### `_SharedMenu.add_line()`
+
+```python
+def add_line(*, before: Any=None, after: Any=None) -> Any
+```
+
 ### `Host`
 
 ```python
@@ -457,6 +492,11 @@ Every right-click menu of a *host* (a widget class: `Panel`,
 its own, and taken out again when the box closes.  The command runs
 from the host, as the host's own items do.
 
+*menu* is the box's *Plugins* submenu, not the box itself: every plugin's
+items share it, at the end of the host's own, and it is shown only when
+some plugin has an item for what was clicked -- plugins do not litter
+the menu (`PLUGINS.md`).
+
 #### `Host.register_places()`
 
 ```python
@@ -495,8 +535,15 @@ opens on it.
 def add_menu_item(menu: Any, text: str, command: Any=None, key: str='', *, before: Any=None, after: Any=None) -> Any
 ```
 
-`menu.add_item(...)` (a menu bar or a submenu, found as
-`app.shell.menu.file`), the item taken out again when the plugin goes.
+`menu.add_item(...)` (a submenu found as `app.shell.menu.utilities`,
+or one of the plugin's own), the item taken out again when the plugin goes.
+
+**One of the menu bar's own menus is not added to**: the item goes into
+that menu's *Plugins* submenu, made the first time a plugin adds to it
+and taken away with its last item -- so `Utilities` gains one entry
+however many plugins are installed.  A game goes to ≡ > *Games*
+([`add_game()`](#hostadd_game)).  A submenu deeper down (`file_rename_tools`) is
+added to as it is.
 
 #### `Host.add_menu_submenu()`
 
@@ -504,7 +551,8 @@ def add_menu_item(menu: Any, text: str, command: Any=None, key: str='', *, befor
 def add_menu_submenu(menu: Any, text: str, *, before: Any=None, after: Any=None) -> Any
 ```
 
-`menu.add_submenu(...)`, taken out again when the plugin goes.
+`menu.add_submenu(...)`, taken out again when the plugin goes; in the
+*Plugins* submenu of one of the bar's menus, as [`add_menu_item()`](#hostadd_menu_item).
 
 #### `Host.add_menu_line()`
 
@@ -512,7 +560,27 @@ def add_menu_submenu(menu: Any, text: str, *, before: Any=None, after: Any=None)
 def add_menu_line(menu: Any, *, before: Any=None, after: Any=None) -> Any
 ```
 
-`menu.add_line(...)`, taken out again when the plugin goes.
+`menu.add_line(...)`, taken out again when the plugin goes; in the
+*Plugins* submenu of one of the bar's menus, as [`add_menu_item()`](#hostadd_menu_item).
+
+#### `Host.add_game()`
+
+```python
+def add_game(text: str, command: Any=None, key: str='') -> Any
+```
+
+A game on ≡ > *Games*, after Navigator's own (Tetris and Pentix) and
+the other plugins' games; taken out again when the plugin goes.  Call it
+from `start`: the menu is the application's.
+
+#### `Host._home()`
+
+```python
+def _home(menu: Any) -> Any
+```
+
+Where an entry for *menu* goes: one of the menu bar's own menus gives
+its *Plugins* submenu, anything else is itself.
 
 #### `Host.on_close()`
 
@@ -747,6 +815,25 @@ itself: each has its own `lib/`, put on `sys.path` when it is loaded, whose `.di
 otherwise be read as a second, pip-installed copy.  With *cache*, read from it while [`_stamp()`](#_stamp) (and
 [`CACHE_FORMAT`](#cache_format)) is what it was, and asked of `importlib.metadata` -- and kept there -- when it
 is not.
+
+### `_plugins_submenu()`
+
+```python
+def _plugins_submenu(menu: Any, *, context: bool=False) -> tuple[Any, bool]
+```
+
+*menu*'s *Plugins* submenu, at its end under a line -- the one every
+plugin's entries for *menu* share -- and whether it was made now.  Its
+hotkey is G in the bar's menus and N in a right-click menu, the letters
+free there in English (P is *Process list*'s and *Select group*'s).
+
+### `_drop_plugins_submenu()`
+
+```python
+def _drop_plugins_submenu(menu: Any) -> None
+```
+
+*menu*'s *Plugins* submenu and the line over it taken away: its last entry has gone.
 
 ### `_point_manifest()`
 

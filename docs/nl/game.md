@@ -1,6 +1,6 @@
 # Het spel
 
-`Alt+F9`, of *Spel* in het menu `≡`, opent het spel: figuren vallen in een glas, en een rij die vol raakt,
+`Alt+F9`, of *Spellen > Tetris en Pentix* in het menu `≡`, opent het spel: figuren vallen in een glas, en een rij die vol raakt,
 verdwijnt. Er zijn twee soorten: Tetris met zeven figuren en Pentix met zevenentwintig.
 
 ![Het spel van Navigator: het glas met figuren onderin en één die valt, de score, en de knoppen](shots/game.svg)

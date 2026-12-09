@@ -1,6 +1,6 @@
 # Spēle
 
-`Alt+F9` voi *Spēle* izvieļnē `≡` attaisa spēli: figuras kreit glazē, i rinda, kas pīpylst, pazūd. Spēlei ir divi
+`Alt+F9` voi *Spieles > Tetris i Pentix* izvieļnē `≡` attaisa spēli: figuras kreit glazē, i rinda, kas pīpylst, pazūd. Spēlei ir divi
 vaidi: Tetris ar septeņom figurom i Pentix ar divdesmit septeņom.
 
 ![Navigator spēle: glaze ar figurom apakšā i vīnu kreitūšu, rezultats i pogys](shots/game.svg)

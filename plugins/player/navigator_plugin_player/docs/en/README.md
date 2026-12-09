@@ -6,7 +6,7 @@ play them, and a small window shows the queue. It uses [mpv](https://mpv.io), wh
 
 ## Playing
 
-`Utilities > Play queue`, or the right-click menu of a sound file or a directory:
+`Utilities > Plugins > Play queue`, or the right-click menu (under *Plugins*) of a sound file or a directory:
 
 | Command | What it does |
 |---|---|

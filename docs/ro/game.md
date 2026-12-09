@@ -1,6 +1,6 @@
 # Jocul
 
-`Alt+F9` sau *Joc* din meniul `≡` deschide jocul: figurile cad într-un pahar, iar un rând care se umple dispare.
+`Alt+F9` sau *Jocuri > Tetris și Pentix* din meniul `≡` deschide jocul: figurile cad într-un pahar, iar un rând care se umple dispare.
 Jocul are două stiluri: Tetris, cu șapte figuri, și Pentix, cu douăzeci și șapte.
 
 ![Jocul lui Navigator: paharul cu figuri pe fund și una în cădere, scorul și butoanele](shots/game.svg)

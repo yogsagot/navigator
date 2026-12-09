@@ -1,7 +1,7 @@
 # Sudoku
 
 Fill the grid so that every row, every column and every 3 × 3 box holds the digits 1 to 9 once each. Choose
-`≡ > Sudoku`. Each puzzle is made fresh and has exactly one solution.
+`≡ > Games > Sudoku`. Each puzzle is made fresh and has exactly one solution.
 
 ## Playing
 

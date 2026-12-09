@@ -62,7 +62,7 @@ class KlondikePlugin(Plugin):
         self.host.register_key_table(tr("Klondike solitaire"), KlondikeWindow, "game")
 
     async def start(self, app: Any) -> None:
-        self.host.add_menu_item(app.shell.menu.system, tr("~K~londike solitaire"), PlayKlondike)
+        self.host.add_game(tr("~K~londike solitaire"), PlayKlondike)
 
     async def stop(self, app: Any) -> None:
         """A deal still open with a move made counted as played, as closing its window would."""

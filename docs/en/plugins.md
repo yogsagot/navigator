@@ -10,6 +10,13 @@ plugins someone has read, or from people you trust.
 Every change to the plugins takes effect when Navigator next starts. Navigator never loads or unloads a plugin while it
 runs.
 
+## Where plugins add to the menus
+
+Plugins do not lengthen Navigator's menus: a game is in `≡ > Games`, after Navigator's own (Tetris and Pentix), and
+what a plugin adds to another menu is in that menu's *Plugins* submenu -- `Utilities > Plugins`, `Disk > Plugins` --
+as what it adds to a right-click menu is in that menu's *Plugins* submenu. Each appears only when some plugin has put
+something in it.
+
 ## The Plugins box
 
 `Options > Plugins` lists every plugin, with its version and its state:

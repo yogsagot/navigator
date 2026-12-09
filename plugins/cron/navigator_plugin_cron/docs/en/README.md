@@ -5,7 +5,7 @@ system's crontabs (`/etc/crontab` and `/etc/cron.d`), and systemd's timers, the 
 
 ## The window
 
-`Utilities > Cron jobs and timers...` opens it. Each row is a job or a timer, the next to run first:
+`Utilities > Plugins > Cron jobs and timers...` opens it. Each row is a job or a timer, the next to run first:
 
 | Column | What it shows |
 |---|---|

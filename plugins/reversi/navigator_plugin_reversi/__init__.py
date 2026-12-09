@@ -72,7 +72,7 @@ class ReversiPlugin(Plugin):
         self.host.register_key_table(tr("Reversi"), ReversiWindow, "game")
 
     async def start(self, app: Any) -> None:
-        self.host.add_menu_item(app.shell.menu.system, tr("Re~v~ersi"), PlayReversi)
+        self.host.add_game(tr("Re~v~ersi"), PlayReversi)
 
     async def play(self, app: Any, command: Any) -> None:
         from navigator_plugin_reversi.reversi_window import ReversiWindow

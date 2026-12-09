@@ -117,6 +117,6 @@ Menuya `≡`, li dawiya çepê ya rêza menuyê, tiştê ku ji Navigator re wek�
 | *Paceya derketinê*, `Ctrl+O` | Paceyan vedişêre da ku di konsolê de binivîsin, û wan vedigerîne |
 | *SmartPad*, `Alt+Q` | [Defterê](#smartpad) vedike |
 | *Selika çopê veke/bigire* | Selika çopê ya ku pel ji bo jêbirinê tê de têne avêtin nîşan dide an vedişêre |
-| *Lîstik*, `Alt+F9` | [Lîstikê](game.md) vedike |
+| *Lîstik > Tetrîs û Pentîks*, `Alt+F9` | [Lîstikê](game.md) vedike |
 
 `Alt+X` ji Navigator derdikeve. Pêşî dipirse; *Dîsa nepirse* di pirsê de, an *Derketinê piştrast bike* li ser rûpela [Piştrastkirin](settings.md#pejirandin), pirsê vemirîne.

@@ -1,6 +1,6 @@
 # Lîstik
 
-`Alt+F9`, an *Lîstik* di menuya `≡` de, lîstikê vedike: şekil dikevin nav qedehekê û rêzeke ku tije dibe winda dibe. Du şêwazên wê hene: Tetris bi heft şekilan û Pentix bi bîst û heft şekilan.
+`Alt+F9`, an *Lîstik > Tetrîs û Pentîks* di menuya `≡` de, lîstikê vedike: şekil dikevin nav qedehekê û rêzeke ku tije dibe winda dibe. Du şêwazên wê hene: Tetris bi heft şekilan û Pentix bi bîst û heft şekilan.
 
 ![Lîstika Navigator: qedeh bi şekilên li binî û yekî dikeve, pûan û bişkojk](shots/game.svg)
 

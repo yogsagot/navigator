@@ -46,7 +46,7 @@ class SnakePlugin(Plugin):
         self.host.register_key_table(tr("Snake"), SnakeWindow, "game")
 
     async def start(self, app: Any) -> None:
-        self.host.add_menu_item(app.shell.menu.system, tr("S~n~ake"), PlaySnake)
+        self.host.add_game(tr("S~n~ake"), PlaySnake)
 
     async def play(self, app: Any, command: Any) -> None:
         from navigator_plugin_snake.snake_window import SnakeWindow

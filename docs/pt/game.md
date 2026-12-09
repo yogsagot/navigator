@@ -1,6 +1,6 @@
 # O jogo
 
-`Alt+F9`, ou *Jogo* no menu `≡`, abre o jogo: peças caem num poço, e uma linha que se completa desaparece. Ele tem
+`Alt+F9`, ou *Jogos > Tetris e Pentix* no menu `≡`, abre o jogo: peças caem num poço, e uma linha que se completa desaparece. Ele tem
 dois estilos, Tetris com sete peças e Pentix com vinte e sete.
 
 ![O jogo do Navigator: o poço com peças no fundo e uma caindo, a pontuação e os botões](shots/game.svg)

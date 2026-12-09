@@ -13,9 +13,9 @@ the key's account.
 
 | Command | Where | What it does |
 |---|---|---|
-| *Explain this file* | `Utilities > Assistant`, a file's right-click menu | Sends the file under the cursor and opens Claude's explanation in the viewer: what the file is, how it is put together, what stands out |
+| *Explain this file* | `Utilities > Plugins > Assistant`, a file's right-click menu (under *Plugins*) | Sends the file under the cursor and opens Claude's explanation in the viewer: what the file is, how it is put together, what stands out |
 | *Summarise this file* | The same | The file's gist in a few sentences and its main points |
-| *Command from description...* | `Utilities > Assistant` | Asks what the command should do, and puts the command Claude writes on the command line, with a note saying what it does. **It is not run**: read it, change it if you need to, and press `Enter` yourself |
+| *Command from description...* | `Utilities > Plugins > Assistant` | Asks what the command should do, and puts the command Claude writes on the command line, with a note saying what it does. **It is not run**: read it, change it if you need to, and press `Enter` yourself |
 | *Suggest message (Assistant)...* | The git plugin's Commit window, `Git` menu | Sends what is staged (`git diff --cached`) and puts the message Claude writes in the message line. Edit it before you commit |
 
 The answers to *Explain* and *Summarise* are Markdown pages, kept in Navigator's cache directory, so you can open them

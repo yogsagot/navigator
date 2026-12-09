@@ -129,7 +129,7 @@ El menú `≡`, a l'extrem esquerre de la barra de menús, té el que pertany a 
 | *Finestra de sortida*, `Ctrl+O` | Aparta les finestres per escriure a la consola, i les torna |
 | *SmartPad*, `Alt+Q` | Obre el [bloc de notes](#smartpad) |
 | *Paperera sí/no* | Mostra o amaga la paperera on es deixen caure els fitxers per suprimir-los |
-| *Joc*, `Alt+F9` | Obre [el joc](game.md) |
+| *Jocs > Tetris i Pentix*, `Alt+F9` | Obre [el joc](game.md) |
 
 `Alt+X` surt de Navigator. Primer ho pregunta; *No ho preguntis més* a la pregunta, o *Confirma la sortida* a la
 pàgina [Confirmacions](settings.md#confirmacions), desactiva la pregunta.

@@ -130,7 +130,7 @@ Se on [muokkain](editor.md)-ikkuna, ja se tallentaa itsensä, kun suljet sen.
 | *Tulosteikkuna*, `Ctrl+O` | Panee ikkunat pois konsoliin kirjoittamista varten ja tuo ne takaisin |
 | *SmartPad*, `Alt+Q` | Avaa [muistiinpanolehtiön](#smartpad) |
 | *Roskakori päälle/pois* | Näyttää tai piilottaa roskakorin, johon tiedostoja pudotetaan poistettaviksi |
-| *Peli*, `Alt+F9` | Avaa [pelin](game.md) |
+| *Pelit > Tetris ja Pentix*, `Alt+F9` | Avaa [pelin](game.md) |
 
 `Alt+X` poistuu Navigatorista. Se kysyy ensin; *Älä kysy uudelleen* kysymyksessä tai *Lopetuksen vahvistus*
 [Vahvistukset](settings.md#vahvistukset)-sivulla kytkee kysymyksen pois.

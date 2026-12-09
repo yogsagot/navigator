@@ -121,6 +121,9 @@ class HelloPlugin(Plugin):
 
 Notes:
 
+- `add_menu_item(app.shell.menu.utilities, ...)` lands in `Utilities > Plugins`: a plugin never adds to one of the
+  menu bar's menus directly, so that installing plugins does not lengthen them. A game uses `add_game`, which puts it
+  in `≡ > Games`.
 - `register_command` is for a command no widget handles; the handler is `async def handler(app, command)`. Pass
   `refusal=lambda app, command: "..."` to grey it out with a reason.
 - `register_keys` fills only free keys, and the user's own bindings win. Bind on `type(app)` for a key that works

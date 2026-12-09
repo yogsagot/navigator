@@ -1,6 +1,6 @@
 # Peli
 
-`Alt+F9` tai *Peli* `≡`-valikossa avaa pelin: palat putoavat lasiin, ja täyttynyt rivi katoaa. Tyylejä on kaksi,
+`Alt+F9` tai *Pelit > Tetris ja Pentix* `≡`-valikossa avaa pelin: palat putoavat lasiin, ja täyttynyt rivi katoaa. Tyylejä on kaksi,
 Tetris seitsemällä palalla ja Pentix kahdellakymmenelläseitsemällä.
 
 ![Navigatorin peli: lasi, jonka pohjalla on paloja ja yksi putoaa, pistemäärä ja painikkeet](shots/game.svg)

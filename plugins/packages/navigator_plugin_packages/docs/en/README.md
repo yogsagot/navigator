@@ -16,7 +16,7 @@ removed.
 
 ## Package of this file
 
-*Package of this file* in a file's right-click menu says which package installed it, with its version, and offers to
+*Package of this file* in a file's right-click menu (under *Plugins*) says which package installed it, with its version, and offers to
 list all of that package's files as a find listing, to view or copy them; `..` returns to the directory.
 
 On a system where `/bin` is a link to `/usr/bin`, a file is found whichever of the two paths its package listed.
@@ -27,4 +27,4 @@ On a system where `/bin` is a link to `/usr/bin`, a file is found whichever of t
 installed size. Inside a package are the files it installed, in their directories, as they are on the disk now: `F3`
 views one and `F5` copies it out. Nothing can be changed there.
 
-In that panel, *Go to file on disk* in the right-click menu takes the panel to the file where it really is.
+In that panel, *Go to file on disk* in the right-click menu (under *Plugins*) takes the panel to the file where it really is.

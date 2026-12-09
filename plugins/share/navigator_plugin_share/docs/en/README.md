@@ -5,8 +5,8 @@ or apps: Navigator offers the files on a temporary web page, and the other devic
 
 ## Sharing
 
-Select files (and directories) and choose `Utilities > Web share...`, or *Share on the network...* in the right-click
-menu. A window opens with:
+Select files (and directories) and choose `Utilities > Plugins > Web share...`, or *Share on the network...* in the right-click
+menu (under *Plugins*). A window opens with:
 
 - a QR code: scan it with the phone's camera to open the page;
 - the address, to type into another computer's browser (`Copy address` puts it on the clipboard);

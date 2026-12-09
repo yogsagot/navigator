@@ -6,13 +6,13 @@ command itself, so it needs git installed and nothing else.
 
 | Command | Key | What it opens |
 |---|---|---|
-| `Utilities > Git > Log` | `Ctrl+Shift+G` | [The Log](#the-log) |
-| `Utilities > Git > Commit...` | `Alt+Shift+G` | [The Commit window](#the-commit-window) |
-| `Utilities > Git > Branches...` | `Ctrl+Shift+B` | [Branches](#branches) |
+| `Utilities > Plugins > Git > Log` | `Ctrl+Shift+G` | [The Log](#the-log) |
+| `Utilities > Plugins > Git > Commit...` | `Alt+Shift+G` | [The Commit window](#the-commit-window) |
+| `Utilities > Plugins > Git > Branches...` | `Ctrl+Shift+B` | [Branches](#branches) |
 
 A key another plugin or your own key bindings already use is left free; `Options > Configuration > Key bindings` lists
 the windows' keys under *Git log* and *Git commit*. Outside a repository the commands are greyed, and the menu says why.
-A file's right-click menu in a panel has *Git: history of this file*, which opens the Log of that file alone.
+A file's right-click menu (under *Plugins*) in a panel has *Git: history of this file*, which opens the Log of that file alone.
 
 ## The Log
 

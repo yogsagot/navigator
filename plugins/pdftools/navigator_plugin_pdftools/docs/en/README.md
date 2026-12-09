@@ -1,7 +1,7 @@
 # PDF tools
 
 The PDF tools work on the PDF files selected in the panel: tagged ones, or the one under the cursor. They are under
-`Utilities > PDF tools`; *Rotate pages* and *Extract pages* are also in a PDF's right-click menu.
+`Utilities > Plugins > PDF tools`; *Rotate pages* and *Extract pages* are also in a PDF's right-click menu (under *Plugins*).
 
 Every new file goes beside the original, in the same directory, and an existing file is never overwritten: a name that
 is taken gets a number, as in `merged (2).pdf`. The only exception is *Rotate pages* with *Replace the original*.

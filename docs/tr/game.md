@@ -1,6 +1,6 @@
 # Oyun
 
-`Alt+F9` ya da `≡` menüsündeki *Oyun* öğesi oyunu açar: şekiller bir bardağın içine düşer ve dolan bir sıra
+`Alt+F9` ya da `≡` menüsündeki *Oyunlar > Tetris ve Pentix* öğesi oyunu açar: şekiller bir bardağın içine düşer ve dolan bir sıra
 kaybolur. İki türü vardır: yedi şekilli Tetris ve yirmi yedi şekilli Pentix.
 
 ![Navigator'ın oyunu: dibinde şekiller ve düşen bir şekil bulunan bardak, puan ve düğmeler](shots/game.svg)

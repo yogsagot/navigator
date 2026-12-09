@@ -213,7 +213,6 @@ class SnapshotsPlugin(Plugin):
 
         host = self.host
         disk = app.shell.menu.disk
-        host.add_menu_line(disk)
         host.add_menu_item(disk, tr("~P~revious versions..."), PreviousVersions)
         host.add_menu_item(disk, tr("Compare with sn~a~pshot..."), CompareWithSnapshot)
         host.contribute_context_menu(Panel, add_to_panel_menu)

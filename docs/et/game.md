@@ -1,6 +1,6 @@
 # Mäng
 
-`Alt+F9` või menüü `≡` käsk *Mäng* avab mängu: klaasi kukuvad kujundid ja rida, mis täitub, kaob. Mängul on kaks
+`Alt+F9` või menüü `≡` käsk *Mängud > Tetris ja Pentix* avab mängu: klaasi kukuvad kujundid ja rida, mis täitub, kaob. Mängul on kaks
 stiili: Tetris seitsme kujundiga ja Pentix kahekümne seitsmega.
 
 ![Navigatori mäng: klaas, mille põhjas on kujundid ja üks kukub, skoor ja nupud](shots/game.svg)

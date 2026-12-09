@@ -1,7 +1,7 @@
 # Fifteen puzzle
 
 The sliding tile puzzle: numbered tiles in a square with one gap, to be slid back into order, 1 in the top left and
-the gap in the bottom right. Choose `≡ > Fifteen puzzle`.
+the gap in the bottom right. Choose `≡ > Games > Fifteen puzzle`.
 
 ## Playing
 

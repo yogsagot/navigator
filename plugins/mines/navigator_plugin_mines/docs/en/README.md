@@ -1,7 +1,7 @@
 # Mines
 
 The minefield game: some of the field's cells hide mines. Open every cell that is not a mine; a cell you open tells
-how many mines touch it. Open a mine and the game is lost. Choose `≡ > Mines`.
+how many mines touch it. Open a mine and the game is lost. Choose `≡ > Games > Mines`.
 
 ## Playing
 

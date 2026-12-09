@@ -57,7 +57,7 @@ class MinesPlugin(Plugin):
         self.host.register_key_table(tr("Mines"), MinesWindow, "game")
 
     async def start(self, app: Any) -> None:
-        self.host.add_menu_item(app.shell.menu.system, tr("M~i~nes"), PlayMines)
+        self.host.add_game(tr("M~i~nes"), PlayMines)
 
     async def play(self, app: Any, command: Any) -> None:
         from navigator_plugin_mines.mines_window import MinesWindow

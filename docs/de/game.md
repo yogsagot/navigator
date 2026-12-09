@@ -1,6 +1,6 @@
 # Das Spiel
 
-`Alt+F9` oder *Spiel* im Menü `≡` öffnet das Spiel: Figuren fallen in ein Glas, und eine Reihe, die sich füllt,
+`Alt+F9` oder *Spiele > Tetris und Pentix* im Menü `≡` öffnet das Spiel: Figuren fallen in ein Glas, und eine Reihe, die sich füllt,
 verschwindet. Es gibt zwei Spielarten: Tetris mit sieben Figuren und Pentix mit siebenundzwanzig.
 
 ![Navigators Spiel: das Glas mit Figuren am Boden und einer fallenden, der Punktestand und die Schaltflächen](shots/game.svg)

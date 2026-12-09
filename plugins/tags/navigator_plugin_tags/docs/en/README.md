@@ -13,8 +13,8 @@ file when it is copied or moved on the same kind of disk.
 
 ## Tagging
 
-Select the files (or put the cursor on one) and choose `Utilities > Tags > Tag...`, or *Tags...* in the panel's
-right-click menu. The box shows the tags the files all share, separated by commas. Change them and press `Enter`:
+Select the files (or put the cursor on one) and choose `Utilities > Plugins > Tags > Tag...`, or *Tags...* in the panel's
+right-click menu (under *Plugins*). The box shows the tags the files all share, separated by commas. Change them and press `Enter`:
 
 - a tag you add is added to every selected file;
 - a tag you remove is taken off every selected file;
@@ -27,7 +27,7 @@ offered where you lack permission. `File > Undo` (`Ctrl+Z`) puts the tags back a
 
 ## Finding by tag
 
-`Utilities > Tags > Find by tag...` asks for a tag and lists every file and directory under the panel's directory
+`Utilities > Plugins > Tags > Find by tag...` asks for a tag and lists every file and directory under the panel's directory
 that has it, in any case (`Red` finds `red`). The list is a find listing: work with the files as in any panel, and
 `..` takes you back.
 

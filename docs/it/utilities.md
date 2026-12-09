@@ -129,7 +129,7 @@ Il menu `≡`, all'estremità sinistra della barra dei menu, contiene ciò che r
 | *Finestra di output*, `Ctrl+O` | Mette da parte le finestre per digitare nella console, e le riporta |
 | *SmartPad*, `Alt+Q` | Apre il [blocco note](#smartpad) |
 | *Cestino on/off* | Mostra o nasconde il cestino su cui si trascinano i file per eliminarli |
-| *Gioco*, `Alt+F9` | Apre [il gioco](game.md) |
+| *Giochi > Tetris e Pentix*, `Alt+F9` | Apre [il gioco](game.md) |
 
 `Alt+X` esce da Navigator. Prima chiede conferma; *Non chiedere più* nella domanda, o *Conferma uscita* nella pagina
 [Conferme](settings.md#conferme), disattiva la domanda.

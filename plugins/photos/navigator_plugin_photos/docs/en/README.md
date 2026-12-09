@@ -23,8 +23,8 @@ HEIC and AVIF pictures are read.
 
 ## Renaming by date taken
 
-Select the pictures and choose `Utilities > Photos (EXIF) > Rename by date taken...`, or the same entry in a
-picture's right-click menu. It opens the multi-rename box (`Alt+A`) with each picture's date taken as its time and
+Select the pictures and choose `Utilities > Plugins > Photos (EXIF) > Rename by date taken...`, or the same entry in a
+picture's right-click menu (under *Plugins*). It opens the multi-rename box (`Alt+A`) with each picture's date taken as its time and
 the name mask `[Y]-[M]-[D]_[h][m][s]`, so `IMG_4021.jpg` becomes `2026-07-14_183302.jpg`. Everything the box does is
 there: change the mask (`[Y][M][D]_[C:3]`, `[N]_[Y]`...), see every new name before anything is renamed, and undo
 the renaming with `Ctrl+Z`. A picture that does not say when it was taken uses its file's time.
@@ -33,7 +33,7 @@ The mask you began with here is not kept as the box's own: the next `Alt+A` star
 
 ## Transforming pictures
 
-Select the pictures and choose `Utilities > Photos (EXIF) > Transform pictures...`:
+Select the pictures and choose `Utilities > Plugins > Photos (EXIF) > Transform pictures...`:
 
 | Choice | What it does |
 |---|---|

@@ -130,7 +130,7 @@ Ang menu na `≡`, sa kaliwang dulo ng menu bar, ay may nauukol sa Navigator sa 
 | *Output window*, `Ctrl+O` | Itinatabi ang mga window para makapag-type sa console, at ibinabalik ang mga ito |
 | *SmartPad*, `Alt+Q` | Binubuksan ang [notepad](#smartpad) |
 | *Basurahan on/off* | Ipinapakita o itinatago ang basurahang pinaghuhulugan ng mga file para burahin ang mga ito |
-| *Laro*, `Alt+F9` | Binubuksan ang [laro](game.md) |
+| *Mga laro > Tetris at Pentix*, `Alt+F9` | Binubuksan ang [laro](game.md) |
 
 Ang `Alt+X` ay lumalabas sa Navigator. Nagtatanong muna ito; ang *Huwag nang itanong* sa tanong, o ang *Kumpirmasyon sa pag-exit* sa pahinang
 [Mga Kumpirmasyon](settings.md#mga-kumpirmasyon), ay pinapatay ang tanong.

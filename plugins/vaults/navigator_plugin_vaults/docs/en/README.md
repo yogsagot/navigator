@@ -14,8 +14,8 @@ A kind whose program is not installed says what to install.
 ## Opening
 
 - `Enter` on a vault's `gocryptfs.conf` or `cryfs.config`, or on a VeraCrypt volume.
-- `Disk > Encrypted vaults > Open vault...`: the vault under the cursor, or the vault directory the panel is in.
-- *Open vault...* in the right-click menu of a vault.
+- `Disk > Plugins > Encrypted vaults > Open vault...`: the vault under the cursor, or the vault directory the panel is in.
+- *Open vault...* in the right-click menu (under *Plugins*) of a vault.
 
 The password is asked in a box (again, if it was wrong) and handed to the tool privately: it never appears on a
 command line other users could see. The vault is opened in a private directory of Navigator's, and the panel goes
@@ -23,7 +23,7 @@ there. Open vaults are listed in the `Alt+F1`/`Alt+F2` box.
 
 ## Locking
 
-`Disk > Encrypted vaults > Lock vault` locks the vault the panel is in (or asks which, when several are open), and
+`Disk > Plugins > Encrypted vaults > Lock vault` locks the vault the panel is in (or asks which, when several are open), and
 *Lock all* locks every one. Each panel inside it first goes back to the vault in its directory, so nothing holds it
 open; a vault still busy for a moment is tried again.
 

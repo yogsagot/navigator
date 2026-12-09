@@ -525,6 +525,106 @@ def test_everything_a_plugin_registered_goes_when_it_stops(tmp_path):
     assert app.shell.menu.file.item_for(module.Hello) is None
 
 
+def test_plugins_share_one_plugins_submenu_and_games_go_under_games(tmp_path):
+    folder = tmp_path / "plugins"
+    folder.mkdir()
+    for name in ("one", "two"):
+        write(folder, name, f"""
+            from dataclasses import dataclass
+
+            from navkit.commands import Command
+
+            @dataclass(frozen=True, slots=True)
+            class Tool{name.title()}(Command):
+                title = "{name}"
+
+            @dataclass(frozen=True, slots=True)
+            class Game{name.title()}(Command):
+                title = "{name} game"
+
+            async def nothing(app, command):
+                pass
+
+            def register(host):
+                host.register_command(Tool{name.title()}, nothing)
+                host.register_command(Game{name.title()}, nothing)
+
+            def start(app):
+                host = app.plugins.get("{name}").host
+                host.add_menu_item(app.shell.menu.utilities, "~{name[0].upper()}~ool {name}", Tool{name.title()})
+                host.add_game("{name.title()} ~g~ame", Game{name.title()})
+            """)
+    app = navigator(tmp_path)
+    app.plugins = Plugins.discover(folder=folder, entry_points=[])
+    app.plugins.register()
+    seen = {}
+
+    def caption(entry):
+        return getattr(entry, "text", "-")
+
+    def look(a):
+        utilities = a.shell.menu.utilities
+        seen["utilities_tail"] = [caption(e) for e in utilities.all_entries()[-2:]]
+        plugins = utilities.all_entries()[-1]
+        seen["plugins"] = [caption(e) for e in plugins.all_entries()]
+        seen["games"] = [caption(e) for e in a.shell.menu.games.all_entries()]
+        seen["system_tail"] = caption(a.shell.menu.system.all_entries()[-1])
+
+    run_app(app, [Until(lambda a: all(p.state == "started" for p in app.plugins)), look])
+    # One entry on Utilities (under a line) for both plugins; each game in ≡ > Games after Navigator's own.
+    assert seen["utilities_tail"] == ["-", "Plu~g~ins"]
+    assert seen["plugins"] == ["~O~ool one", "~T~ool two"]
+    assert seen["games"] == ["~T~etris and Pentix", "One ~g~ame", "Two ~g~ame"]
+    assert seen["system_tail"] == "~G~ames"
+    # Stopped: the submenu and its line go with the last plugin's item, the games with theirs.
+    utilities = app.shell.menu.utilities
+    assert not any(getattr(e, "plugin_items", False) or getattr(e, "plugin_items_line", False)
+                   for e in utilities.all_entries())
+    assert [caption(e) for e in app.shell.menu.games.all_entries()] == ["~T~etris and Pentix"]
+
+
+def test_a_plugins_right_click_items_are_in_the_menus_plugins_submenu(tmp_path):
+    from navml.widgets.menu.context_menu.context_menu import _contribute, _take_out
+    from navigator.widgets.manager.panel import Panel
+
+    folder = tmp_path / "plugins"
+    folder.mkdir()
+    write(folder, "clicky", """
+        def register(host):
+            from navigator.widgets.manager.panel import Panel
+
+            def add(panel, menu):
+                if panel.selected is not None and panel.selected.name == "keep.txt":
+                    # As a plugin written before the Plugins submenu might: a line first, an anchor among the
+                    # panel's own entries.  Neither may cost it its item.
+                    menu.add_line()
+                    menu.add_item("~K~eep it", after="Paste from clip~b~oard")
+
+            host.contribute_context_menu(Panel, add)
+        """)
+    (tmp_path / "keep.txt").write_text("k")
+    (tmp_path / "other.txt").write_text("o")
+    app = navigator(tmp_path)
+    app.plugins = Plugins.discover(folder=folder, entry_points=[])
+    app.plugins.register()
+    seen = {}
+
+    def look(a):
+        panel = a.manager.left
+        for name in ("keep.txt", "other.txt"):
+            panel.cursor = next(i for i, e in enumerate(panel.items) if e.name == name)
+            menu = panel.context_menu()
+            added = _contribute(panel, menu)
+            top = [getattr(e, "text", "-") for e in menu.entries()]
+            inner = [getattr(e, "text", "-") for e in menu.entries()[-1].entries()] if added else []
+            seen[name] = (top[-2:], inner)
+            _take_out(menu, added)
+
+    run_app(app, [Until(lambda a: a.manager.left.items), look])
+    assert seen["keep.txt"] == (["-", "Plugi~n~s"], ["~K~eep it"])
+    assert "Plugi~n~s" not in seen["other.txt"][0]  # no plugin item for it: no submenu either
+
+
 def test_a_plugin_may_register_only_under_its_own_name(tmp_path):
     folder = tmp_path / "plugins"
     folder.mkdir()

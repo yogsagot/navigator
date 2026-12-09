@@ -1,6 +1,6 @@
 # Mchezo
 
-`Alt+F9`, au *Mchezo* katika menyu ya `≡`, hufungua mchezo: maumbo huanguka ndani ya glasi, na safu inayojaa hupotea.
+`Alt+F9`, au *Michezo > Tetris na Pentix* katika menyu ya `≡`, hufungua mchezo: maumbo huanguka ndani ya glasi, na safu inayojaa hupotea.
 Una mitindo miwili, Tetris yenye maumbo saba na Pentix yenye maumbo ishirini na saba.
 
 ![Mchezo wa Navigator: glasi yenye maumbo chini na umbo moja linaloanguka, alama, na vitufe](shots/game.svg)

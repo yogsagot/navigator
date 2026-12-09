@@ -1,6 +1,6 @@
 # Gra
 
-`Alt+F9` albo *Gra* w menu `≡` otwiera grę: klocki spadają do szklanki, a wiersz, który się zapełni, znika. Gra
+`Alt+F9` albo *Gry > Tetris i Pentix* w menu `≡` otwiera grę: klocki spadają do szklanki, a wiersz, który się zapełni, znika. Gra
 ma dwa rodzaje: Tetris z siedmioma klockami i Pentix z dwudziestoma siedmioma.
 
 ![Gra Navigatora: szklanka z klockami na dnie i jednym spadającym, wynik i przyciski](shots/game.svg)

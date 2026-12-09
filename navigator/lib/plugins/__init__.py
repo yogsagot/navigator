@@ -157,6 +157,60 @@ def installed(cache: Path | None = None) -> list[_Point]:
     return points
 
 
+def _plugins_submenu(menu: Any, *, context: bool = False) -> tuple[Any, bool]:
+    """*menu*'s *Plugins* submenu, at its end under a line -- the one every
+    plugin's entries for *menu* share -- and whether it was made now.  Its
+    hotkey is G in the bar's menus and N in a right-click menu, the letters
+    free there in English (P is *Process list*'s and *Select group*'s)."""
+    from navkit.i18n import tr
+
+    for entry in menu.all_entries():
+        if getattr(entry, "plugin_items", False):
+            return entry, False
+    line = menu.add_line()
+    line.plugin_items_line = True
+    plugins = menu.add_submenu(tr("Plugi~n~s") if context else tr("Plu~g~ins"))
+    plugins.plugin_items = True
+    plugins.tooltip = tr("What the installed plugins add here")
+    return plugins, True
+
+
+class _SharedMenu:
+    """A right-click menu's *Plugins* submenu as a plugin's ``add`` is given it:
+    ``before=``/``after=`` naming an entry not in it (the host's own, from
+    before they moved here) is left out instead of refused, and a line is not
+    its first entry.  Anything else is the submenu's."""
+
+    def __init__(self, menu: Any) -> None:
+        self._menu = menu
+
+    def _anchor(self, anchor: Any) -> Any:
+        return anchor if anchor is None or self._menu.entry(anchor) is not None else None
+
+    def add_item(self, text: str, command: Any = None, key: str = "", *, before: Any = None,
+                 after: Any = None) -> Any:
+        return self._menu.add_item(text, command, key, before=self._anchor(before), after=self._anchor(after))
+
+    def add_submenu(self, text: str, *, before: Any = None, after: Any = None) -> Any:
+        return self._menu.add_submenu(text, before=self._anchor(before), after=self._anchor(after))
+
+    def add_line(self, *, before: Any = None, after: Any = None) -> Any:
+        entries = self._menu.all_entries()
+        if not entries or getattr(entries[-1], "is_line", False) or type(entries[-1]).__name__ == "MenuLine":
+            return None
+        return self._menu.add_line(before=self._anchor(before), after=self._anchor(after))
+
+    def __getattr__(self, name: str) -> Any:
+        return getattr(self._menu, name)
+
+
+def _drop_plugins_submenu(menu: Any) -> None:
+    """*menu*'s *Plugins* submenu and the line over it taken away: its last entry has gone."""
+    for entry in list(menu.all_entries()):
+        if getattr(entry, "plugin_items", False) or getattr(entry, "plugin_items_line", False):
+            menu.remove_entry(entry)
+
+
 class Host:
     """What a plugin is given: its way into Navigator.
 
@@ -546,10 +600,23 @@ class Host:
         ``FileEditor``, ``FileViewer``...) gets what ``add(host, menu)`` adds with
         ``menu.add_item(caption, Command, before=/after=)`` -- after the host built
         its own, and taken out again when the box closes.  The command runs
-        from the host, as the host's own items do."""
+        from the host, as the host's own items do.
+
+        *menu* is the box's *Plugins* submenu, not the box itself: every plugin's
+        items share it, at the end of the host's own, and it is shown only when
+        some plugin has an item for what was clicked -- plugins do not litter
+        the menu (``PLUGINS.md``)."""
         from navml.widgets.menu.context_menu.context_menu import contribute, withdraw
 
-        found = contribute(host, add, owner=self.name)
+        def into_plugins(target: Any, menu: Any) -> None:
+            plugins, made = _plugins_submenu(menu, context=True)
+            try:
+                add(target, _SharedMenu(plugins))
+            finally:
+                if made and not plugins.all_entries():
+                    _drop_plugins_submenu(menu)
+
+        found = contribute(host, into_plugins, owner=self.name)
         self.on_close(lambda: withdraw(found))
 
     def register_places(self, provider: Callable[[], list[tuple[str, str]]]) -> None:
@@ -586,22 +653,52 @@ class Host:
 
     def add_menu_item(self, menu: Any, text: str, command: Any = None, key: str = "", *,
                       before: Any = None, after: Any = None) -> Any:
-        """``menu.add_item(...)`` (a menu bar or a submenu, found as
-        ``app.shell.menu.file``), the item taken out again when the plugin goes."""
-        return self._added(menu, menu.add_item(text, command, key, before=before, after=after))
+        """``menu.add_item(...)`` (a submenu found as ``app.shell.menu.utilities``,
+        or one of the plugin's own), the item taken out again when the plugin goes.
+
+        **One of the menu bar's own menus is not added to**: the item goes into
+        that menu's *Plugins* submenu, made the first time a plugin adds to it
+        and taken away with its last item -- so ``Utilities`` gains one entry
+        however many plugins are installed.  A game goes to ≡ > *Games*
+        (:meth:`add_game`).  A submenu deeper down (``file_rename_tools``) is
+        added to as it is."""
+        home = self._home(menu)
+        return self._added(home, home.add_item(text, command, key, before=before, after=after))
 
     def add_menu_submenu(self, menu: Any, text: str, *, before: Any = None, after: Any = None) -> Any:
-        """``menu.add_submenu(...)``, taken out again when the plugin goes."""
-        return self._added(menu, menu.add_submenu(text, before=before, after=after))
+        """``menu.add_submenu(...)``, taken out again when the plugin goes; in the
+        *Plugins* submenu of one of the bar's menus, as :meth:`add_menu_item`."""
+        home = self._home(menu)
+        return self._added(home, home.add_submenu(text, before=before, after=after))
 
     def add_menu_line(self, menu: Any, *, before: Any = None, after: Any = None) -> Any:
-        """``menu.add_line(...)``, taken out again when the plugin goes."""
-        return self._added(menu, menu.add_line(before=before, after=after))
+        """``menu.add_line(...)``, taken out again when the plugin goes; in the
+        *Plugins* submenu of one of the bar's menus, as :meth:`add_menu_item`."""
+        home = self._home(menu)
+        return self._added(home, home.add_line(before=before, after=after))
+
+    def add_game(self, text: str, command: Any = None, key: str = "") -> Any:
+        """A game on ≡ > *Games*, after Navigator's own (Tetris and Pentix) and
+        the other plugins' games; taken out again when the plugin goes.  Call it
+        from ``start``: the menu is the application's."""
+        games = self.app.shell.menu.games
+        return self._added(games, games.add_item(text, command, key))
+
+    def _home(self, menu: Any) -> Any:
+        """Where an entry for *menu* goes: one of the menu bar's own menus gives
+        its *Plugins* submenu, anything else is itself."""
+        from navml.widgets.menu.menu_bar.menu_bar import MenuBar
+
+        if isinstance(getattr(menu, "parent", None), MenuBar) and not getattr(menu, "plugin_items", False):
+            return _plugins_submenu(menu)[0]
+        return menu
 
     def _added(self, menu: Any, entry: Any) -> Any:
         def remove() -> None:
             if entry.parent is menu:
                 menu.remove_entry(entry)
+            if getattr(menu, "plugin_items", False) and not menu.all_entries() and menu.parent is not None:
+                _drop_plugins_submenu(menu.parent)
 
         self.on_close(remove)
         return entry

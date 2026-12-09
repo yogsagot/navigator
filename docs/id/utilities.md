@@ -131,7 +131,7 @@ Menu `≡`, di ujung kiri bilah menu, memuat hal-hal yang menyangkut Navigator s
 | *Jendela keluaran*, `Ctrl+O` | Menyingkirkan jendela untuk mengetik di konsol, dan memunculkannya kembali |
 | *SmartPad*, `Alt+Q` | Membuka [buku catatan](#smartpad) |
 | *Tempat Sampah nyala/mati* | Menampilkan atau menyembunyikan tempat sampah tempat berkas dijatuhkan untuk dihapus |
-| *Permainan*, `Alt+F9` | Membuka [permainan](game.md) |
+| *Permainan > Tetris dan Pentix*, `Alt+F9` | Membuka [permainan](game.md) |
 
 `Alt+X` keluar dari Navigator. Navigator bertanya dahulu; *Jangan tanya lagi* pada pertanyaan itu, atau
 *Konfirmasi keluar* di halaman [Konfirmasi](settings.md#konfirmasi), mematikan pertanyaan itu.
