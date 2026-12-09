@@ -1,18 +1,18 @@
-"""The handlers behind ``plugin_catalogue_dialog.nml``: the index's entries, filtered as *Find* is typed."""
+"""The handlers behind ``plugin_catalogue_dialog.nml``: the index's entries in a grid, filtered as *Find* is
+typed and sorted by a column's title, and the button saying what it will do to the one under the cursor."""
 
 from __future__ import annotations
 
 from typing import Any
 
-from navkit.i18n import tr
+from navkit.i18n import tr, tr_n
 from navkit.reactive import effect
 
 from navml.widgets.dialog.control import escape_caption
 from navml.widgets.dialog.dialog import Dialog
 
-#: The id column's width in a row, and the version's.
-ID_WIDTH = 14
-VERSION_WIDTH = 10
+from navigator.widgets.setup.plugin_catalogue_dialog.catalogue_list import (
+    AVAILABLE, INSTALLED, STATUS_ORDER, UNAVAILABLE, UPDATE, newest)
 
 
 class PluginCatalogueDialog(Dialog):
@@ -23,6 +23,9 @@ class PluginCatalogueDialog(Dialog):
         super().__init__(**kwargs)
         self.index = index
         self.have = dict(have or {})
+        self.entries.have = self.have
+        self.entries.filter_line = self.find.entry
+        self.entries.sort = "id"
         self.shown: list[Any] = []
         self._words: str | None = None
         self._filter("")
@@ -41,25 +44,51 @@ class PluginCatalogueDialog(Dialog):
             self._filter(words)
         self._describe()
 
-    def _newest(self, entry: Any) -> str:
-        usable = entry.usable()
-        return usable[0].version if usable else ""
+    # -- what is listed -----------------------------------------------------------------------------
 
-    def row_text(self, entry: Any) -> str:
-        """*entry*'s row: its id, its newest usable version and its name, and the version installed if any."""
-        newest = self._newest(entry) or "-"
-        mark = ""
-        if entry.id in self.have:
-            mark = "  " + tr("(installed: {version})").format(version=self.have[entry.id])
-        return escape_caption(f"{entry.id[:ID_WIDTH]:<{ID_WIDTH}} {newest[:VERSION_WIDTH]:<{VERSION_WIDTH}} "
-                              f"{entry.name}{mark}")
+    def _key(self, entry: Any) -> Any:
+        from navigator.lib.plugins.index import newer_key
+
+        by = self.entries.sort
+        if by == "status":
+            return STATUS_ORDER[self.entries.status(entry)], entry.id
+        if by == "name":
+            return entry.name.casefold(), entry.id
+        if by == "newest":
+            return newer_key(newest(entry) or "0"), entry.id
+        if by == "installed":
+            return newer_key(self.have.get(entry.id, "0")), entry.id
+        if by == "description":
+            return entry.description.casefold(), entry.id
+        return entry.id
 
     def _filter(self, words: str) -> None:
         self._words = words
-        self.shown = self.index.search(words) if self.index is not None else []
-        self.entries.items = [self.row_text(entry) for entry in self.shown] or [tr("No plugins")]
+        found = self.index.search(words) if self.index is not None else []
+        self.shown = sorted(found, key=self._key, reverse=self.entries.descending)
+        self.entries.items = list(self.shown)
         self.entries.cursor = 0
+        installed = sum(1 for entry in self.shown if entry.id in self.have)
+        updates = sum(1 for entry in self.shown if self.entries.status(entry) == UPDATE)
+        parts = [tr_n("{n} plugin", "{n} plugins", len(self.shown))]
+        if installed:
+            parts.append(tr_n("{n} installed", "{n} installed", installed))
+        if updates:
+            parts.append(tr_n("{n} update", "{n} updates", updates))
+        self.counts.text = escape_caption(", ".join(parts)) if self.shown else tr("No plugins")
         self._describe()
+
+    async def on_sort_chosen(self, event: Any) -> bool:
+        """A column's title pressed: sorted by it, pressed again the other way round."""
+        selected = self.current
+        if self.entries.sort == event.by:
+            self.entries.descending = not self.entries.descending
+        else:
+            self.entries.sort, self.entries.descending = event.by, False
+        self._filter(self._words or "")
+        if selected is not None and selected in self.shown:
+            self.entries.cursor = self.shown.index(selected)
+        return True
 
     @property
     def current(self) -> Any:
@@ -67,25 +96,34 @@ class PluginCatalogueDialog(Dialog):
         cursor = self.entries.cursor
         return self.shown[cursor] if 0 <= cursor < len(self.shown) else None
 
+    # -- the one under the cursor -------------------------------------------------------------------
+
     def _describe(self) -> None:
         entry = self.current
-        self.pick.disabled = entry is None or not self._newest(entry)
+        status = self.entries.status(entry) if entry is not None else None
+        self.pick.text = {UPDATE: tr("~U~pdate"), INSTALLED: tr("Installed")}.get(status, tr("~I~nstall"))
+        self.pick.disabled = status not in (UPDATE, AVAILABLE)
         if entry is None:
             self.about.text = ""
             return
         lines = [entry.description] if entry.description else []
-        if not self._newest(entry):
+        if status == UNAVAILABLE:
             lines.append(tr("No release of it is for this Navigator, Python or machine."))
         else:
+            if status == UPDATE:
+                lines.append(tr("Version {installed} is installed; {latest} is newer.").format(
+                    installed=self.have[entry.id], latest=newest(entry)))
+            elif status == INSTALLED:
+                lines.append(tr("Version {installed} is installed, the latest.").format(installed=self.have[entry.id]))
             lines.append(" — ".join(part for part in (entry.license, ", ".join(entry.maintainers), entry.homepage)
                                     if part))
         self.about.text = escape_caption("\n".join(lines))
 
     def accept(self) -> tuple[str, str, str] | None:
         entry = self.current
-        if entry is None or not self._newest(entry):
+        if entry is None or self.entries.status(entry) not in (UPDATE, AVAILABLE):
             return None
-        return "install", entry.id, self._newest(entry)
+        return "install", entry.id, newest(entry)
 
 
 __all__ = ["PluginCatalogueDialog"]

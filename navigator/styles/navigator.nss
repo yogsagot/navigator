@@ -503,6 +503,14 @@ Modal ScrollBar::thumb   { fg: $dialog-scroll-bar-icons-fg; bg: $dialog-scroll-b
 Modal ListViewer             { fg: $dialog-list-normal-fg;     bg: $dialog-list-normal-bg; bold: $dialog-list-normal-bold; dim: $dialog-list-normal-dim; italic: $dialog-list-normal-italic; underline: $dialog-list-normal-underline; reverse: $dialog-list-normal-reverse }
 Modal ListViewer::row:selected { fg: $dialog-list-focused-fg;  bg: $dialog-list-focused-bg; bold: $dialog-list-focused-bold; dim: $dialog-list-focused-dim; italic: $dialog-list-focused-italic; underline: $dialog-list-focused-underline; reverse: $dialog-list-focused-reverse }
 Modal ListViewer::divider    { fg: $dialog-list-divider-fg;    bg: $dialog-list-divider-bg; bold: $dialog-list-divider-bold; dim: $dialog-list-divider-dim; italic: $dialog-list-divider-italic; underline: $dialog-list-divider-underline; reverse: $dialog-list-divider-reverse }
+/* Options > Plugins > Catalogue, not DN's: its grid's titles as a dialog's labels, and each plugin's row by what it
+   is here -- installed in the list's *selected* colours, as tagged items are (every theme makes them stand out), an
+   update bold too, one with no release for this Navigator faint.  The cursor's rule after them, so it still wins. */
+PluginCatalogueDialog CatalogueList::heading            { fg: $dialog-label-normal-fg; bg: $dialog-label-normal-bg; bold: $dialog-label-normal-bold; dim: $dialog-label-normal-dim; italic: $dialog-label-normal-italic; underline: $dialog-label-normal-underline; reverse: $dialog-label-normal-reverse }
+PluginCatalogueDialog CatalogueList::row.installed      { fg: $dialog-list-selected-fg; bg: $dialog-list-selected-bg; bold: $dialog-list-selected-bold; dim: $dialog-list-selected-dim; italic: $dialog-list-selected-italic; underline: $dialog-list-selected-underline; reverse: $dialog-list-selected-reverse }
+PluginCatalogueDialog CatalogueList::row.update         { fg: $dialog-list-selected-fg; bg: $dialog-list-selected-bg; bold: true; dim: $dialog-list-selected-dim; italic: $dialog-list-selected-italic; underline: $dialog-list-selected-underline; reverse: $dialog-list-selected-reverse }
+PluginCatalogueDialog CatalogueList::row.unavailable    { dim: true; italic: true }
+PluginCatalogueDialog CatalogueList::row:selected       { fg: $dialog-list-focused-fg; bg: $dialog-list-focused-bg; bold: $dialog-list-focused-bold; dim: $dialog-list-focused-dim; italic: $dialog-list-focused-italic; underline: $dialog-list-focused-underline; reverse: $dialog-list-focused-reverse }
 /* The Directory Tree window: TTreeWindow takes CTreeDialog, the dialog
    palette, so its frame is a dialog's and its tree the Dialogs group's Tree,
    [104] to [110], with the path and file count in the information pane [61].

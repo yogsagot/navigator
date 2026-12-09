@@ -4,7 +4,8 @@
 
 Source: [`navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py`](https://github.com/yogsagot/navigator/blob/master/navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.py), [`plugin_catalogue_dialog.nml`](https://github.com/yogsagot/navigator/blob/master/navigator/widgets/setup/plugin_catalogue_dialog/plugin_catalogue_dialog.nml)
 
-The handlers behind `plugin_catalogue_dialog.nml`: the index's entries, filtered as *Find* is typed.
+The handlers behind `plugin_catalogue_dialog.nml`: the index's entries in a grid, filtered as *Find* is
+typed and sorted by a column's title, and the button saying what it will do to the one under the cursor.
 
 ## Classes
 
@@ -23,8 +24,9 @@ Markup: [`plugin_catalogue_dialog.nml`](https://github.com/yogsagot/navigator/bl
 
 - `find_caption`: `Label`
 - `find`: `Field`
-- `entries`: `ListViewer`
-- `about`: `StaticText` -- The focused plugin: its description, licence and maintainers.
+- `counts`: `StaticText` -- How many are listed, and how many of them are installed.
+- `entries`: `CatalogueList` -- The whole width: the buttons are under it, beside the description.
+- `about`: `StaticText` -- The focused plugin: its description, licence, maintainers and home page.
 - `note`: `StaticText` -- What the index said of itself: not verified, entries left out.
 - `pick`: `Button`
 - `done`: `Button`
@@ -67,13 +69,13 @@ def _follow() -> None
 
 A word typed in *Find*, or the cursor moved (an effect).
 
-#### `PluginCatalogueDialog.row_text()`
+#### `PluginCatalogueDialog.on_sort_chosen()`
 
 ```python
-def row_text(entry: Any) -> str
+async def on_sort_chosen(event: Any) -> bool
 ```
 
-*entry*'s row: its id, its newest usable version and its name, and the version installed if any.
+A column's title pressed: sorted by it, pressed again the other way round.
 
 #### `PluginCatalogueDialog.current`
 
@@ -92,13 +94,3 @@ def accept() -> tuple[str, str, str] | None
 *Documented on [`Dialog.accept`](../../../../navml/widgets/dialog/dialog/dialog.md#dialogaccept):*
 
 What OK means.  `True` unless a derived dialog says otherwise.
-
-## Data
-
-### `ID_WIDTH`
-
-```python
-ID_WIDTH = 14
-```
-
-The id column's width in a row, and the version's.

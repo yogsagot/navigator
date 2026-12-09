@@ -37,10 +37,25 @@ installed with pip, or a directory in `plugins/` beside `navigator.ini`.
 
 ## The catalogue
 
-`Catalogue` reads the plugin index, the list of plugins that Navigator's maintainers have read, and shows them. Type in
-`Find` to keep the plugins with every word typed in their name or description. The list shows each plugin's newest
-release that suits this Navigator, Python and computer, and which version is installed, if any. `Install` installs that
-release.
+`Catalogue` reads the plugin index, the list of plugins that Navigator's maintainers have read, and shows them in a
+grid as large as the screen allows. Type in `Find` (or just type in the grid) to keep the plugins with every word typed
+in their name or description. Each row shows:
+
+| Column | What it shows |
+|---|---|
+| Status | *Installed*, *Update* (a newer release than yours is out), *Unavailable* (no release suits this Navigator, Python or computer), or nothing: not installed |
+| Plugin, Name | The plugin's id and its name |
+| Latest | Its newest release that suits this Navigator, Python and computer |
+| Installed | The version you have, if any |
+| Description | What it does (on a screen wide enough; otherwise it is shown under the grid) |
+
+Installed plugins are drawn in the list's highlight colour, updates in bold, and unavailable ones faint. Click a
+column's title to sort by it, and again to reverse. The line over the grid counts the plugins listed, how many are
+installed and how many have an update. Under the grid is the description of the plugin at the cursor, and what is
+installed of it.
+
+The button beside it says what it will do: `Install` installs the newest suitable release, `Update` replaces your
+version with it, and it reads `Installed` (and does nothing) when you have the latest.
 
 Each plugin and every library it needs is downloaded and checked against the checksum the index gives; a file that
 differs is refused. The index is signed, and Navigator checks the signature when `gpg` is installed. When the line at the

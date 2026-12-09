@@ -213,31 +213,60 @@ def test_the_catalogue_filters_as_find_is_typed_and_answers_the_newest_usable_re
                               "wheel": {"url": "https://x/b.whl", "sha256": "0" * 64}, "locks": locks}]}
 
     found = index.parse({"schema": 1, "plugins": {"git": entry("Git status", "Shows git"),
-                                                  "zip": entry("Zip tools", "More archives")}})
+                                                  "zip": entry("Zip tools", "More archives"),
+                                                  "tags": entry("Tags", "Dolphin's tags"),
+                                                  "old": entry("Old", "For another API", api=99)}})
     found.notes.append("the plugin index is not verified")
-    app = Navigator(tmp_path, tmp_path, terminal=FakeTerminal(100, 30))
+    app = Navigator(tmp_path, tmp_path, terminal=FakeTerminal(120, 40))
     seen = {}
 
     def show(a):
-        a.spawn(PluginCatalogueDialog(found, {"git": "0.9"}).execute(a))
+        a.spawn(PluginCatalogueDialog(found, {"git": "0.9", "tags": "1.0"}).execute(a))
 
     def look(a):
         dialog = a.modal
-        seen["rows"] = list(dialog.entries.items)
+        seen["size"] = (dialog.width, dialog.height)
+        seen["rows"] = {e.id: dialog.entries.cells(e) for e in dialog.entries.items}
+        seen["status"] = {e.id: dialog.entries.status(e) for e in dialog.entries.items}
+        seen["counts"] = dialog.counts.text
         seen["note"] = dialog.note.text
-        dialog.find.value = "archives"
+        buttons = {}
+        for number, e in enumerate(dialog.shown):
+            dialog.entries.cursor = number
+            dialog._describe()
+            buttons[e.id] = (dialog.pick.text, dialog.pick.disabled, dialog.accept())
+        seen["buttons"] = buttons
+
+    async def sort_by_status(a):
+        from navigator.widgets.shell.process_list.process_list import SortChosen
+
+        await a.modal.on_sort_chosen(SortChosen("status"))
+
+    def sorted_look(a):
+        seen["by_status"] = [e.id for e in a.modal.shown]
+        a.modal.find.value = "archives"
 
     def filtered(a):
         dialog = a.modal
-        seen["filtered"] = list(dialog.entries.items)
+        seen["filtered"] = [e.id for e in dialog.entries.items]
         seen["answer"] = dialog.accept()
         dialog.close(None)
 
     run_app(app, [show, Until(lambda a: a.modal is not None), look,
+                  lambda a: a.spawn(sort_by_status(a)), Until(lambda a: a.modal.entries.sort == "status"), sorted_look,
                   Until(lambda a: len(a.modal.entries.items) == 1), filtered])
-    assert len(seen["rows"]) == 2 and "(installed: 0.9)" in seen["rows"][0] and "1.0" in seen["rows"][0]
+    assert seen["size"] == (116, 38)  # as large as the screen allows
+    assert seen["rows"]["git"][:5] == [("Update", False), ("git", False), ("Git status", False), ("1.0", True),
+                                       ("0.9", True)]
+    assert seen["status"] == {"git": "update", "old": "unavailable", "tags": "installed", "zip": "available"}
+    assert seen["counts"] == "4 plugins, 2 installed, 1 update"
     assert seen["note"] == "the plugin index is not verified"
-    assert "zip" in seen["filtered"][0]
+    assert seen["buttons"]["git"] == ("~U~pdate", False, ("install", "git", "1.0"))
+    assert seen["buttons"]["tags"] == ("Installed", True, None)
+    assert seen["buttons"]["zip"] == ("~I~nstall", False, ("install", "zip", "1.0"))
+    assert seen["buttons"]["old"][1:] == (True, None)
+    assert seen["by_status"] == ["git", "tags", "zip", "old"]  # update, installed, available, unavailable
+    assert seen["filtered"] == ["zip"]
     assert seen["answer"] == ("install", "zip", "1.0")
 
 
