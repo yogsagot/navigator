@@ -121,7 +121,9 @@ class KlondikeWindow(Window):
         chosen = await KlondikeSetupDialog(draw=shown.draw).execute(self.application)
         if chosen is not None:
             shown.draw = chosen
-            shown.save()
+            from navigator.settings import save_or_say
+
+            save_or_say("plugin_klondike", self.application)  # the section's own name: a Section has no save()
             self.new_game(chosen)
         self.table.focus()
 

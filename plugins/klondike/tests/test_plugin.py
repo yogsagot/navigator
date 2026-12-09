@@ -95,3 +95,24 @@ def test_draw_move_send_up_win_and_the_record(tmp_path):
     # Two deals played with draw one: the one moved in and left for the next (played, not won), and the won one.
     assert seen["record"][0] == ["~Draw one~", "~2~", "~1~", "~1:35~", "~1~"]
     assert seen["records"]["draw3"] == {"played": 1, "won": 0, "best": 0, "fewest": 0}
+
+
+def test_setup_ok_saves_the_settings_section(tmp_path):
+    # Setup's OK wrote the section with a save() a Section does not have (AttributeError in the field).
+    from navkit.events import KeyEvent
+
+    from navigator.settings import SETTINGS
+    from navigator_plugin_klondike.commands import PlayKlondike
+
+    def window(a):
+        return next((w for w in a.shell.desktop.windows() if type(w).__name__ == "KlondikeWindow"), None)
+
+    def setup_box(a):
+        return a.modal is not None and type(a.modal).__name__.endswith("SetupDialog")
+
+    with Sandbox(tmp_path / "sandbox"):
+        app = plugin_app(PACKAGE, size=(100, 40), directory=tmp_path)
+        run_app(app, [lambda a: a.spawn(a.run_command(PlayKlondike())), Until(lambda a: window(a) is not None),
+                      lambda a: a.spawn(window(a).setup()), Until(setup_box), KeyEvent("enter"),
+                      Until(lambda a: not setup_box(a) and SETTINGS.path is not None
+                            and "[plugin_klondike]" in SETTINGS.path.read_text())], timeout=30)

@@ -61,3 +61,24 @@ def test_solve_by_keys_and_by_click_and_the_best_score(tmp_path):
     assert seen["info"].startswith("1 move")
     assert seen["title"] == "Best Scores 3×3"
     assert seen["lines"][0][0] == "~Ann~" and seen["lines"][0][1] == "~2~"
+
+
+def test_setup_ok_saves_the_settings_section(tmp_path):
+    # Setup's OK wrote the section with a save() a Section does not have (AttributeError in the field).
+    from navkit.events import KeyEvent
+
+    from navigator.settings import SETTINGS
+    from navigator_plugin_fifteen.commands import PlayFifteen
+
+    def window(a):
+        return next((w for w in a.shell.desktop.windows() if type(w).__name__ == "FifteenWindow"), None)
+
+    def setup_box(a):
+        return a.modal is not None and type(a.modal).__name__.endswith("SetupDialog")
+
+    with Sandbox(tmp_path / "sandbox"):
+        app = plugin_app(PACKAGE, size=(100, 40), directory=tmp_path)
+        run_app(app, [lambda a: a.spawn(a.run_command(PlayFifteen())), Until(lambda a: window(a) is not None),
+                      lambda a: a.spawn(window(a).setup()), Until(setup_box), KeyEvent("enter"),
+                      Until(lambda a: not setup_box(a) and SETTINGS.path is not None
+                            and "[plugin_fifteen]" in SETTINGS.path.read_text())], timeout=30)

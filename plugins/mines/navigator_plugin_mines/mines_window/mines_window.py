@@ -112,7 +112,9 @@ class MinesWindow(Window):
         if chosen is not None:
             for name, value in chosen.items():
                 setattr(shown, name, value)
-            shown.save()
+            from navigator.settings import save_or_say
+
+            save_or_say("plugin_mines", self.application)  # the section's own name: a Section has no save()
             from navigator_plugin_mines import chosen_size
 
             self.questions = shown.questions

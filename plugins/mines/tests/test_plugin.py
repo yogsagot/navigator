@@ -124,3 +124,24 @@ def test_a_right_click_on_a_square_flags_it_and_opens_no_menu(tmp_path):
                       look, right_press_beside_the_field, Until(lambda a: menu(a) is not None),
                       lambda a: menu(a).close(None)])
     assert seen["state"] == FLAGGED and seen["menu"] is None
+
+
+def test_setup_ok_saves_the_settings_section(tmp_path):
+    # Setup's OK wrote the section with a save() a Section does not have (AttributeError in the field).
+    from navkit.events import KeyEvent
+
+    from navigator.settings import SETTINGS
+    from navigator_plugin_mines.commands import PlayMines
+
+    def window(a):
+        return next((w for w in a.shell.desktop.windows() if type(w).__name__ == "MinesWindow"), None)
+
+    def setup_box(a):
+        return a.modal is not None and type(a.modal).__name__.endswith("SetupDialog")
+
+    with Sandbox(tmp_path / "sandbox"):
+        app = plugin_app(PACKAGE, size=(100, 40), directory=tmp_path)
+        run_app(app, [lambda a: a.spawn(a.run_command(PlayMines())), Until(lambda a: window(a) is not None),
+                      lambda a: a.spawn(window(a).setup()), Until(setup_box), KeyEvent("enter"),
+                      Until(lambda a: not setup_box(a) and SETTINGS.path is not None
+                            and "[plugin_mines]" in SETTINGS.path.read_text())], timeout=30)

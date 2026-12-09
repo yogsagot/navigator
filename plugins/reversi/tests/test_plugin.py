@@ -81,3 +81,24 @@ def test_play_the_computer_undo_and_the_record(tmp_path, monkeypatch):
     assert seen["end"].startswith("You win, 64–0!")
     assert seen["record"][1] == ["~Normal~", "~1~", "~0~", "~0~"]
     assert seen["records"] == {"normal": {"wins": 1, "losses": 0, "draws": 1}}
+
+
+def test_setup_ok_saves_the_settings_section(tmp_path):
+    # Setup's OK wrote the section with a save() a Section does not have (AttributeError in the field).
+    from navkit.events import KeyEvent
+
+    from navigator.settings import SETTINGS
+    from navigator_plugin_reversi.commands import PlayReversi
+
+    def window(a):
+        return next((w for w in a.shell.desktop.windows() if type(w).__name__ == "ReversiWindow"), None)
+
+    def setup_box(a):
+        return a.modal is not None and type(a.modal).__name__.endswith("SetupDialog")
+
+    with Sandbox(tmp_path / "sandbox"):
+        app = plugin_app(PACKAGE, size=(100, 40), directory=tmp_path)
+        run_app(app, [lambda a: a.spawn(a.run_command(PlayReversi())), Until(lambda a: window(a) is not None),
+                      lambda a: a.spawn(window(a).setup()), Until(setup_box), KeyEvent("enter"),
+                      Until(lambda a: not setup_box(a) and SETTINGS.path is not None
+                            and "[plugin_reversi]" in SETTINGS.path.read_text())], timeout=30)

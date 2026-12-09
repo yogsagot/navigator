@@ -110,6 +110,8 @@ class FifteenWindow(Window):
         chosen = await FifteenSetupDialog(size=settings().size).execute(self.application)
         if chosen is not None:
             settings().size = chosen
-            settings().save()
+            from navigator.settings import save_or_say
+
+            save_or_say("plugin_fifteen", self.application)  # the section's own name: a Section has no save()
             self.new_game(chosen)
         self.board.focus()

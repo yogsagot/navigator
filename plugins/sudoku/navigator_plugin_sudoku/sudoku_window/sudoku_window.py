@@ -211,7 +211,9 @@ class SudokuWindow(Window):
         chosen = await SudokuSetupDialog(difficulty=shown.difficulty).execute(self.application)
         if chosen is not None:
             shown.difficulty = chosen
-            shown.save()
+            from navigator.settings import save_or_say
+
+            save_or_say("plugin_sudoku", self.application)  # the section's own name: a Section has no save()
             await self.new_game(chosen)
         self.grid.focus()
 

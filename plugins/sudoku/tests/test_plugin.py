@@ -104,3 +104,24 @@ def test_play_keep_come_back_and_win(tmp_path):
     assert seen["back"] == (0, True)  # the kept game came back, its note-only cell still empty
     assert seen["lines"][0] == ["~Ann~", "~1:01~"]
     assert seen["hint"][0].startswith("Hint: ") and "1 hint" in seen["hint"][1]
+
+
+def test_setup_ok_saves_the_settings_section(tmp_path):
+    # Setup's OK wrote the section with a save() a Section does not have (AttributeError in the field).
+    from navkit.events import KeyEvent
+
+    from navigator.settings import SETTINGS
+    from navigator_plugin_sudoku.commands import PlaySudoku
+
+    def window(a):
+        return next((w for w in a.shell.desktop.windows() if type(w).__name__ == "SudokuWindow"), None)
+
+    def setup_box(a):
+        return a.modal is not None and type(a.modal).__name__.endswith("SetupDialog")
+
+    with Sandbox(tmp_path / "sandbox"):
+        app = plugin_app(PACKAGE, size=(100, 40), directory=tmp_path)
+        run_app(app, [lambda a: a.spawn(a.run_command(PlaySudoku())), Until(lambda a: window(a) is not None),
+                      lambda a: a.spawn(window(a).setup()), Until(setup_box), KeyEvent("enter"),
+                      Until(lambda a: not setup_box(a) and SETTINGS.path is not None
+                            and "[plugin_sudoku]" in SETTINGS.path.read_text())], timeout=30)
