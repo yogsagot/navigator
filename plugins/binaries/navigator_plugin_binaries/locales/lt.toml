@@ -1,0 +1,124 @@
+[meta]
+name = "Lietuvių"
+
+[strings]
+# navigator_plugin_binaries/settings_page/settings_page.nml:22
+"~F~3 opens an executable's information" = "~F~3 atveria vykdomojo failo informaciją"
+# navigator_plugin_binaries/settings_page/settings_page.nml:30
+"~S~hortest string" = "~T~rumpiausia eilutė"
+# navigator_plugin_binaries/settings_page/settings_page.nml:41
+"~M~ost strings listed" = "~D~augiausia rodomų eilučių"
+# navigator_plugin_binaries/__init__.py:106
+"~B~inary information" = "~D~vejetainio failo informacija"
+# navigator_plugin_binaries/__init__.py:53
+"Reading file" = "Failo skaitymas"
+# navigator_plugin_binaries/__init__.py:89
+"Binary information" = "Dvejetainio failo informacija"
+# navigator_plugin_binaries/elf.py:220, navigator_plugin_binaries/elf.py:223, navigator_plugin_binaries/macho.py:156 ...
+"Header" = "Antraštė"
+# navigator_plugin_binaries/elf.py:221
+"Program headers" = "Programos antraštės"
+# navigator_plugin_binaries/elf.py:230, navigator_plugin_binaries/macho.py:120, navigator_plugin_binaries/pe.py:158
+"Sections" = "Sekcijos"
+# navigator_plugin_binaries/elf.py:231
+"Dynamic" = "Dinaminė sekcija"
+# navigator_plugin_binaries/elf.py:232
+"Dynamic symbols" = "Dinaminiai simboliai"
+# navigator_plugin_binaries/elf.py:233, navigator_plugin_binaries/macho.py:167, navigator_plugin_binaries/macho.py:169
+"Symbols" = "Simboliai"
+# navigator_plugin_binaries/elf.py:68, navigator_plugin_binaries/macho.py:59
+"Class" = "Klasė"
+# navigator_plugin_binaries/elf.py:69
+"Byte order" = "Baitų tvarka"
+# navigator_plugin_binaries/elf.py:70
+"OS/ABI" = "OS/ABI"
+# navigator_plugin_binaries/elf.py:71, navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97 ...
+"Type" = "Tipas"
+# navigator_plugin_binaries/elf.py:72, navigator_plugin_binaries/pe.py:53
+"Machine" = "Architektūra"
+# navigator_plugin_binaries/elf.py:73, navigator_plugin_binaries/macho.py:91, navigator_plugin_binaries/pe.py:71
+"Entry point" = "Įėjimo taškas"
+# navigator_plugin_binaries/elf.py:74, navigator_plugin_binaries/elf.py:99, navigator_plugin_binaries/macho.py:60 ...
+"Flags" = "Vėliavėlės"
+# navigator_plugin_binaries/elf.py:223
+"Interpreter" = "Interpretatorius"
+# navigator_plugin_binaries/elf.py:69
+"little-endian" = "little-endian"
+# navigator_plugin_binaries/elf.py:69
+"big-endian" = "big-endian"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/macho.py:119, navigator_plugin_binaries/pe.py:140 ...
+"Name" = "Vardas"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:119 ...
+"Address" = "Adresas"
+# navigator_plugin_binaries/elf.py:227, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:120 ...
+"Offset" = "Poslinkis"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:120
+"File size" = "Dydis faile"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:119
+"Memory size" = "Dydis atmintyje"
+# navigator_plugin_binaries/elf.py:100
+"Alignment" = "Lygiavimas"
+# navigator_plugin_binaries/elf.py:201, navigator_plugin_binaries/macho.py:136
+"undefined" = "neapibrėžtas"
+# navigator_plugin_binaries/macho.py:59
+"CPU" = "CPU"
+# navigator_plugin_binaries/macho.py:159, navigator_plugin_binaries/macho.py:162
+"Load commands" = "Įkėlimo komandos"
+# navigator_plugin_binaries/macho.py:75
+"Command" = "Komanda"
+# navigator_plugin_binaries/macho.py:79, navigator_plugin_binaries/macho.py:85, navigator_plugin_binaries/tree.py:70
+"Path" = "Kelias"
+# navigator_plugin_binaries/macho.py:164
+"Segments" = "Segmentai"
+# navigator_plugin_binaries/macho.py:166, navigator_plugin_binaries/tree.py:85
+"Run paths" = "Vykdymo keliai"
+# navigator_plugin_binaries/macho.py:89
+"UUID" = "UUID"
+# navigator_plugin_binaries/macho.py:94
+"Platform" = "Platforma"
+# navigator_plugin_binaries/macho.py:95
+"Minimum OS" = "Mažiausia OS"
+# navigator_plugin_binaries/pe.py:159
+"Imports" = "Importai"
+# navigator_plugin_binaries/pe.py:160
+"Exports" = "Eksportai"
+# navigator_plugin_binaries/pe.py:54
+"Time stamp" = "Laiko žymė"
+# navigator_plugin_binaries/pe.py:56
+"Characteristics" = "Charakteristikos"
+# navigator_plugin_binaries/pe.py:141
+"Functions" = "Funkcijos"
+# navigator_plugin_binaries/pe.py:141
+"Exported names" = "Eksportuoti vardai"
+# navigator_plugin_binaries/pe.py:63, navigator_plugin_binaries/tree.py:70
+"Format" = "Formatas"
+# navigator_plugin_binaries/pe.py:72
+"Image base" = "Atvaizdo bazė"
+# navigator_plugin_binaries/pe.py:73
+"Subsystem" = "Posistemė"
+# navigator_plugin_binaries/pe.py:74
+"DLL characteristics" = "DLL charakteristikos"
+# navigator_plugin_binaries/pe.py:76
+"Runtime" = "Vykdymo aplinka"
+# navigator_plugin_binaries/pe.py:88
+"Virtual size" = "Virtualus dydis"
+# navigator_plugin_binaries/pe.py:120
+"ordinal {number}" = "eilės numeris {number}"
+# navigator_plugin_binaries/settings.py:14
+"Binaries" = "Dvejetainiai failai"
+# navigator_plugin_binaries/tree.py:70
+"File" = "Failas"
+# navigator_plugin_binaries/tree.py:69
+"Not an ELF, PE or Mach-O file" = "Ne ELF, PE ar Mach-O failas"
+# navigator_plugin_binaries/tree.py:116
+"Problems" = "Problemos"
+# navigator_plugin_binaries/tree.py:46
+"not found" = "nerasta"
+# navigator_plugin_binaries/tree.py:80, navigator_plugin_binaries/tree.py:91, navigator_plugin_binaries/tree.py:109 ...
+"Needed libraries" = "Reikalingos bibliotekos"
+# navigator_plugin_binaries/tree.py:114
+"Strings" = "Eilutės"
+# navigator_plugin_binaries/tree.py:83
+"All libraries loaded" = "Visos įkeltos bibliotekos"
+# navigator_plugin_binaries/tree.py:103
+"Architectures" = "Architektūros"

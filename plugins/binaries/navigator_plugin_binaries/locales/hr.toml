@@ -1,0 +1,124 @@
+[meta]
+name = "Hrvatski"
+
+[strings]
+# navigator_plugin_binaries/settings_page/settings_page.nml:22
+"~F~3 opens an executable's information" = "~F~3 otvara podatke o izvršnoj datoteci"
+# navigator_plugin_binaries/settings_page/settings_page.nml:30
+"~S~hortest string" = "~N~ajkraći niz"
+# navigator_plugin_binaries/settings_page/settings_page.nml:41
+"~M~ost strings listed" = "~M~aks. broj nizova"
+# navigator_plugin_binaries/__init__.py:106
+"~B~inary information" = "~P~odaci o binarnoj"
+# navigator_plugin_binaries/__init__.py:53
+"Reading file" = "Čitanje datoteke"
+# navigator_plugin_binaries/__init__.py:89
+"Binary information" = "Podaci o binarnoj datoteci"
+# navigator_plugin_binaries/elf.py:220, navigator_plugin_binaries/elf.py:223, navigator_plugin_binaries/macho.py:156 ...
+"Header" = "Zaglavlje"
+# navigator_plugin_binaries/elf.py:221
+"Program headers" = "Programska zaglavlja"
+# navigator_plugin_binaries/elf.py:230, navigator_plugin_binaries/macho.py:120, navigator_plugin_binaries/pe.py:158
+"Sections" = "Odjeljci"
+# navigator_plugin_binaries/elf.py:231
+"Dynamic" = "Dinamički"
+# navigator_plugin_binaries/elf.py:232
+"Dynamic symbols" = "Dinamički simboli"
+# navigator_plugin_binaries/elf.py:233, navigator_plugin_binaries/macho.py:167, navigator_plugin_binaries/macho.py:169
+"Symbols" = "Simboli"
+# navigator_plugin_binaries/elf.py:68, navigator_plugin_binaries/macho.py:59
+"Class" = "Klasa"
+# navigator_plugin_binaries/elf.py:69
+"Byte order" = "Redoslijed bajtova"
+# navigator_plugin_binaries/elf.py:70
+"OS/ABI" = "OS/ABI"
+# navigator_plugin_binaries/elf.py:71, navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97 ...
+"Type" = "Vrsta"
+# navigator_plugin_binaries/elf.py:72, navigator_plugin_binaries/pe.py:53
+"Machine" = "Stroj"
+# navigator_plugin_binaries/elf.py:73, navigator_plugin_binaries/macho.py:91, navigator_plugin_binaries/pe.py:71
+"Entry point" = "Ulazna točka"
+# navigator_plugin_binaries/elf.py:74, navigator_plugin_binaries/elf.py:99, navigator_plugin_binaries/macho.py:60 ...
+"Flags" = "Zastavice"
+# navigator_plugin_binaries/elf.py:223
+"Interpreter" = "Interpreter"
+# navigator_plugin_binaries/elf.py:69
+"little-endian" = "little-endian"
+# navigator_plugin_binaries/elf.py:69
+"big-endian" = "big-endian"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/macho.py:119, navigator_plugin_binaries/pe.py:140 ...
+"Name" = "Naziv"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:119 ...
+"Address" = "Adresa"
+# navigator_plugin_binaries/elf.py:227, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:120 ...
+"Offset" = "Pomak"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:120
+"File size" = "Veličina u datoteci"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:119
+"Memory size" = "Veličina u memoriji"
+# navigator_plugin_binaries/elf.py:100
+"Alignment" = "Poravnanje"
+# navigator_plugin_binaries/elf.py:201, navigator_plugin_binaries/macho.py:136
+"undefined" = "nedefinirano"
+# navigator_plugin_binaries/macho.py:59
+"CPU" = "CPU"
+# navigator_plugin_binaries/macho.py:159, navigator_plugin_binaries/macho.py:162
+"Load commands" = "Naredbe učitavanja"
+# navigator_plugin_binaries/macho.py:75
+"Command" = "Naredba"
+# navigator_plugin_binaries/macho.py:79, navigator_plugin_binaries/macho.py:85, navigator_plugin_binaries/tree.py:70
+"Path" = "Putanja"
+# navigator_plugin_binaries/macho.py:164
+"Segments" = "Segmenti"
+# navigator_plugin_binaries/macho.py:166, navigator_plugin_binaries/tree.py:85
+"Run paths" = "Putanje izvođenja"
+# navigator_plugin_binaries/macho.py:89
+"UUID" = "UUID"
+# navigator_plugin_binaries/macho.py:94
+"Platform" = "Platforma"
+# navigator_plugin_binaries/macho.py:95
+"Minimum OS" = "Najmanji OS"
+# navigator_plugin_binaries/pe.py:159
+"Imports" = "Uvozi"
+# navigator_plugin_binaries/pe.py:160
+"Exports" = "Izvozi"
+# navigator_plugin_binaries/pe.py:54
+"Time stamp" = "Vremenska oznaka"
+# navigator_plugin_binaries/pe.py:56
+"Characteristics" = "Svojstva"
+# navigator_plugin_binaries/pe.py:141
+"Functions" = "Funkcije"
+# navigator_plugin_binaries/pe.py:141
+"Exported names" = "Izvezeni nazivi"
+# navigator_plugin_binaries/pe.py:63, navigator_plugin_binaries/tree.py:70
+"Format" = "Format"
+# navigator_plugin_binaries/pe.py:72
+"Image base" = "Baza slike"
+# navigator_plugin_binaries/pe.py:73
+"Subsystem" = "Podsustav"
+# navigator_plugin_binaries/pe.py:74
+"DLL characteristics" = "Svojstva DLL-a"
+# navigator_plugin_binaries/pe.py:76
+"Runtime" = "Okruženje izvođenja"
+# navigator_plugin_binaries/pe.py:88
+"Virtual size" = "Virtualna veličina"
+# navigator_plugin_binaries/pe.py:120
+"ordinal {number}" = "redni broj {number}"
+# navigator_plugin_binaries/settings.py:14
+"Binaries" = "Binarne datoteke"
+# navigator_plugin_binaries/tree.py:70
+"File" = "Datoteka"
+# navigator_plugin_binaries/tree.py:69
+"Not an ELF, PE or Mach-O file" = "Nije datoteka ELF, PE ni Mach-O"
+# navigator_plugin_binaries/tree.py:116
+"Problems" = "Problemi"
+# navigator_plugin_binaries/tree.py:46
+"not found" = "nije pronađeno"
+# navigator_plugin_binaries/tree.py:80, navigator_plugin_binaries/tree.py:91, navigator_plugin_binaries/tree.py:109 ...
+"Needed libraries" = "Potrebne biblioteke"
+# navigator_plugin_binaries/tree.py:114
+"Strings" = "Nizovi"
+# navigator_plugin_binaries/tree.py:83
+"All libraries loaded" = "Sve učitane biblioteke"
+# navigator_plugin_binaries/tree.py:103
+"Architectures" = "Arhitekture"

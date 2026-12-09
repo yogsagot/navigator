@@ -1,0 +1,106 @@
+[meta]
+name = "Svenska"
+
+[strings]
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:13, navigator_plugin_pdftools/__init__.py:123
+"Merge PDF Files" = "Slå ihop PDF-filer"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:21
+"~F~iles, in this order" = "~F~iler, i den här ordningen"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:38
+"Move ~u~p" = "Flytta ~u~pp"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:46
+"Move ~d~own" = "Flytta ~n~ed"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:55
+"~N~ew file" = "N~y~ fil"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:12, navigator_plugin_pdftools/__init__.py:175
+"Rotate Pages" = "Rotera sidor"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:22
+"~P~ages (1-3,5,8-)" = "~S~idor (1-3,5,8-)"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:29
+"~T~urn" = "~V~rid"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"90 degrees ~c~lockwise" = "90 grader ~m~edurs"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"~1~80 degrees" = "~1~80 grader"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"90 degrees ~a~nticlockwise" = "90 grader m~o~turs"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:46
+"~R~eplace the original" = "~E~rsätt originalet"
+# navigator_plugin_pdftools/__init__.py:49
+"PDF files are worked on on this computer's disk only" = "PDF-filer hanteras bara på den här datorns disk"
+# navigator_plugin_pdftools/__init__.py:51
+"Select two PDF files or more" = "Markera två eller fler PDF-filer"
+# navigator_plugin_pdftools/__init__.py:53
+"No PDF file is selected" = "Ingen PDF-fil är markerad"
+# navigator_plugin_pdftools/__init__.py:229
+"PDF: rotate pages..." = "PDF: rotera sidor..."
+# navigator_plugin_pdftools/__init__.py:230
+"PDF: extract pages..." = "PDF: extrahera sidor..."
+# navigator_plugin_pdftools/__init__.py:133
+"Split into Pages" = "Dela upp i sidor"
+# navigator_plugin_pdftools/__init__.py:154, navigator_plugin_pdftools/__init__.py:140
+"Extract Pages" = "Extrahera sidor"
+# navigator_plugin_pdftools/__init__.py:200, navigator_plugin_pdftools/__init__.py:182, navigator_plugin_pdftools/__init__.py:185 ...
+"Encrypt PDF" = "Kryptera PDF"
+# navigator_plugin_pdftools/__init__.py:221, navigator_plugin_pdftools/__init__.py:212, navigator_plugin_pdftools/commands.py:41
+"Decrypt PDF" = "Dekryptera PDF"
+# navigator_plugin_pdftools/__init__.py:245
+"PD~F~ tools" = "PDF-~b~earbetning"
+# navigator_plugin_pdftools/__init__.py:189
+"The passwords differ" = "Lösenorden skiljer sig"
+# navigator_plugin_pdftools/__init__.py:193
+"The cryptography package is not installed: the PDF is locked with RC4, which is weak. Install cryptography for AES-256." = "Paketet cryptography är inte installerat: PDF:en låses med RC4, som är svagt. Installera cryptography för AES-256."
+# navigator_plugin_pdftools/__init__.py:209
+"None of the selected PDF files is encrypted" = "Ingen av de markerade PDF-filerna är krypterad"
+# navigator_plugin_pdftools/__init__.py:246
+"~M~erge..." = "~S~lå ihop..."
+# navigator_plugin_pdftools/__init__.py:246
+"~S~plit into pages" = "~D~ela upp i sidor"
+# navigator_plugin_pdftools/__init__.py:247
+"~E~xtract pages..." = "~E~xtrahera sidor..."
+# navigator_plugin_pdftools/__init__.py:247
+"~R~otate pages..." = "~R~otera sidor..."
+# navigator_plugin_pdftools/__init__.py:248
+"E~n~crypt..." = "~K~ryptera..."
+# navigator_plugin_pdftools/__init__.py:248
+"~D~ecrypt..." = "Dekr~y~ptera..."
+# navigator_plugin_pdftools/__init__.py:108
+"{n} file written" = ["{n} fil skriven", "{n} filer skrivna"]
+# navigator_plugin_pdftools/__init__.py:182
+"Password to open the PDF with" = "Lösenord att öppna PDF:en med"
+# navigator_plugin_pdftools/__init__.py:185
+"The same password again" = "Samma lösenord igen"
+# navigator_plugin_pdftools/__init__.py:62
+"PDF tools" = "PDF-bearbetning"
+# navigator_plugin_pdftools/__init__.py:141
+"~P~ages to extract (1-3,5,8-)" = "~S~idor att extrahera (1-3,5,8-)"
+# navigator_plugin_pdftools/__init__.py:212
+"Password of the selected PDF files" = "Lösenord för de markerade PDF-filerna"
+# navigator_plugin_pdftools/__init__.py:211
+"Password of {name}" = "Lösenord för {name}"
+# navigator_plugin_pdftools/commands.py:11
+"Merge PDF files" = "Slå ihop PDF-filer"
+# navigator_plugin_pdftools/commands.py:17
+"Split PDF into pages" = "Dela upp PDF i sidor"
+# navigator_plugin_pdftools/commands.py:23
+"Extract PDF pages" = "Extrahera PDF-sidor"
+# navigator_plugin_pdftools/commands.py:29
+"Rotate PDF pages" = "Rotera PDF-sidor"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.py:35
+"Give the new file a name" = "Ge den nya filen ett namn"
+# navigator_plugin_pdftools/pdfops.py:206
+"Pages turn by 90, 180 or 270 degrees" = "Sidor vrids 90, 180 eller 270 grader"
+# navigator_plugin_pdftools/pdfops.py:229
+"Give a password" = "Ange ett lösenord"
+# navigator_plugin_pdftools/pdfops.py:62
+"{text} is not a page or a range of pages" = "{text} är inte en sida eller ett sidintervall"
+# navigator_plugin_pdftools/pdfops.py:69
+"{text}: the document has pages 1 to {count}" = "{text}: dokumentet har sidorna 1 till {count}"
+# navigator_plugin_pdftools/pdfops.py:98
+"{name} is not a PDF that can be read: {reason}" = "{name} är ingen läsbar PDF: {reason}"
+# navigator_plugin_pdftools/pdfops.py:108
+"Wrong password for {name}" = "Fel lösenord för {name}"
+# navigator_plugin_pdftools/pdfops.py:103
+"{name} is encrypted with AES: install cryptography to open it" = "{name} är krypterad med AES: installera cryptography för att öppna den"
+# navigator_plugin_pdftools/pdfops.py:107
+"{name} needs a password: decrypt it first" = "{name} kräver ett lösenord: dekryptera den först"

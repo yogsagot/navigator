@@ -1,0 +1,106 @@
+[meta]
+name = "Magyar"
+
+[strings]
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:13, navigator_plugin_pdftools/__init__.py:123
+"Merge PDF Files" = "PDF-fájlok egyesítése"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:21
+"~F~iles, in this order" = "~F~ájlok, ebben a sorrendben"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:38
+"Move ~u~p" = "F~e~ljebb"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:46
+"Move ~d~own" = "~L~ejjebb"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:55
+"~N~ew file" = "Ú~j~ fájl"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:12, navigator_plugin_pdftools/__init__.py:175
+"Rotate Pages" = "Oldalak forgatása"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:22
+"~P~ages (1-3,5,8-)" = "~O~ldalak (1-3,5,8-)"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:29
+"~T~urn" = "~F~orgatás"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"90 degrees ~c~lockwise" = "90 fok az ó~r~amutató irányába"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"~1~80 degrees" = "~1~80 fok"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"90 degrees ~a~nticlockwise" = "90 fok az óramutatóval ~e~llentétesen"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:46
+"~R~eplace the original" = "Az eredeti ~c~seréje"
+# navigator_plugin_pdftools/__init__.py:49
+"PDF files are worked on on this computer's disk only" = "PDF-fájlokkal csak ennek a számítógépnek a lemezén lehet dolgozni"
+# navigator_plugin_pdftools/__init__.py:51
+"Select two PDF files or more" = "Jelöljön ki legalább két PDF-fájlt"
+# navigator_plugin_pdftools/__init__.py:53
+"No PDF file is selected" = "Nincs kijelölt PDF-fájl"
+# navigator_plugin_pdftools/__init__.py:229
+"PDF: rotate pages..." = "PDF: oldalak forgatása..."
+# navigator_plugin_pdftools/__init__.py:230
+"PDF: extract pages..." = "PDF: oldalak kinyerése..."
+# navigator_plugin_pdftools/__init__.py:133
+"Split into Pages" = "Szétvágás oldalakra"
+# navigator_plugin_pdftools/__init__.py:154, navigator_plugin_pdftools/__init__.py:140
+"Extract Pages" = "Oldalak kinyerése"
+# navigator_plugin_pdftools/__init__.py:200, navigator_plugin_pdftools/__init__.py:182, navigator_plugin_pdftools/__init__.py:185 ...
+"Encrypt PDF" = "PDF titkosítása"
+# navigator_plugin_pdftools/__init__.py:221, navigator_plugin_pdftools/__init__.py:212, navigator_plugin_pdftools/commands.py:41
+"Decrypt PDF" = "PDF visszafejtése"
+# navigator_plugin_pdftools/__init__.py:245
+"PD~F~ tools" = "P~D~F-eszközök"
+# navigator_plugin_pdftools/__init__.py:189
+"The passwords differ" = "A jelszavak eltérnek"
+# navigator_plugin_pdftools/__init__.py:193
+"The cryptography package is not installed: the PDF is locked with RC4, which is weak. Install cryptography for AES-256." = "A cryptography csomag nincs telepítve: a PDF RC4-gyel lesz lezárva, ami gyenge. Az AES-256-hoz telepítse a cryptography csomagot."
+# navigator_plugin_pdftools/__init__.py:209
+"None of the selected PDF files is encrypted" = "Egyik kijelölt PDF-fájl sincs titkosítva"
+# navigator_plugin_pdftools/__init__.py:246
+"~M~erge..." = "~E~gyesítés..."
+# navigator_plugin_pdftools/__init__.py:246
+"~S~plit into pages" = "~S~zétvágás oldalakra"
+# navigator_plugin_pdftools/__init__.py:247
+"~E~xtract pages..." = "Oldalak ~k~inyerése..."
+# navigator_plugin_pdftools/__init__.py:247
+"~R~otate pages..." = "Oldalak ~f~orgatása..."
+# navigator_plugin_pdftools/__init__.py:248
+"E~n~crypt..." = "~T~itkosítás..."
+# navigator_plugin_pdftools/__init__.py:248
+"~D~ecrypt..." = "~V~isszafejtés..."
+# navigator_plugin_pdftools/__init__.py:108
+"{n} file written" = ["{n} fájl kiírva", "{n} fájl kiírva"]
+# navigator_plugin_pdftools/__init__.py:182
+"Password to open the PDF with" = "A PDF megnyitásához szükséges jelszó"
+# navigator_plugin_pdftools/__init__.py:185
+"The same password again" = "Ugyanaz a jelszó még egyszer"
+# navigator_plugin_pdftools/__init__.py:62
+"PDF tools" = "PDF-eszközök"
+# navigator_plugin_pdftools/__init__.py:141
+"~P~ages to extract (1-3,5,8-)" = "Kinyerendő ~o~ldalak (1-3,5,8-)"
+# navigator_plugin_pdftools/__init__.py:212
+"Password of the selected PDF files" = "A kijelölt PDF-fájlok jelszava"
+# navigator_plugin_pdftools/__init__.py:211
+"Password of {name}" = "A(z) {name} jelszava"
+# navigator_plugin_pdftools/commands.py:11
+"Merge PDF files" = "PDF-fájlok egyesítése"
+# navigator_plugin_pdftools/commands.py:17
+"Split PDF into pages" = "PDF szétvágása oldalakra"
+# navigator_plugin_pdftools/commands.py:23
+"Extract PDF pages" = "PDF-oldalak kinyerése"
+# navigator_plugin_pdftools/commands.py:29
+"Rotate PDF pages" = "PDF-oldalak forgatása"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.py:35
+"Give the new file a name" = "Adjon nevet az új fájlnak"
+# navigator_plugin_pdftools/pdfops.py:206
+"Pages turn by 90, 180 or 270 degrees" = "Az oldalak 90, 180 vagy 270 fokkal forgathatók"
+# navigator_plugin_pdftools/pdfops.py:229
+"Give a password" = "Adjon meg jelszót"
+# navigator_plugin_pdftools/pdfops.py:62
+"{text} is not a page or a range of pages" = "A(z) {text} nem oldal vagy oldaltartomány"
+# navigator_plugin_pdftools/pdfops.py:69
+"{text}: the document has pages 1 to {count}" = "{text}: a dokumentum oldalai 1-től {count}-ig tartanak"
+# navigator_plugin_pdftools/pdfops.py:98
+"{name} is not a PDF that can be read: {reason}" = "A(z) {name} nem olvasható PDF: {reason}"
+# navigator_plugin_pdftools/pdfops.py:108
+"Wrong password for {name}" = "Hibás jelszó ehhez: {name}"
+# navigator_plugin_pdftools/pdfops.py:103
+"{name} is encrypted with AES: install cryptography to open it" = "A(z) {name} AES-sel titkosított: a megnyitásához telepítse a cryptography csomagot"
+# navigator_plugin_pdftools/pdfops.py:107
+"{name} needs a password: decrypt it first" = "A(z) {name} jelszót kér: előbb fejtse vissza"

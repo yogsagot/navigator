@@ -1,0 +1,86 @@
+[meta]
+name = "Հայերեն"
+
+[strings]
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:9
+"Setup game" = "Խաղի կարգավորում"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:16
+"~D~ifficulty" = "~Դ~ժվարություն"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~E~asy: every step is a cell only one digit fits" = "~Թ~եթև՝ ամեն վանդակում միայն մեկ թիվ է տեղավորվում"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~M~edium: a digit's last place, too" = "~Մ~իջին՝ նաև թվի վերջին տեղը"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~H~ard: more than that" = "~Բ~արդ՝ դրանից ավելին"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:15, navigator_plugin_sudoku/__init__.py:29, navigator_plugin_sudoku/__init__.py:66 ...
+"Sudoku" = "Սուդոկու"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:74
+"~G~ame" = "~Խ~աղ"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:76
+"~N~ew puzzle" = "~Ն~որ գլուխկոտրուկ"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:77
+"~H~int" = "Հու~շ~ում"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:78
+"Chec~k~" = "~Ս~տուգել"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:80
+"~U~ndo" = "~Հ~ետարկել"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:81
+"~R~edo" = "~Վ~երարկել"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:82
+"~P~encil mode" = "~Մ~ատիտի ռեժիմ"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:84
+"~B~est times" = "~Լ~ավագույն ժամանակներ"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:85
+"~S~etup" = "~Կ~արգ."
+# navigator_plugin_sudoku/__init__.py:69
+"Su~d~oku" = "Սու~դ~ոկու"
+# navigator_plugin_sudoku/commands.py:15
+"New puzzle" = "Նոր"
+# navigator_plugin_sudoku/commands.py:19
+"Hint" = "Հուշում"
+# navigator_plugin_sudoku/commands.py:23
+"Check" = "Ստուգել"
+# navigator_plugin_sudoku/commands.py:31
+"Redo" = "Վերարկ."
+# navigator_plugin_sudoku/commands.py:35
+"Pencil mode" = "Մատիտի ռեժիմ"
+# navigator_plugin_sudoku/commands.py:39
+"Best times" = "Ռեկորդներ"
+# navigator_plugin_sudoku/commands.py:43
+"Setup" = "Կարգավորում"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:65, navigator_plugin_sudoku/sudoku_window/sudoku_window.py:51
+"Making a puzzle..." = "Գլուխկոտրուկ է ստեղծվում..."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:36
+"Hint: the solution has {digit} here" = "Հուշում՝ լուծման մեջ այստեղ {digit} է"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:155
+"{n} cell is wrong" = ["{n} վանդակ սխալ է", "{n} վանդակ սխալ է"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:156
+"Nothing wrong so far" = "Առայժմ սխալ չկա"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:183
+"Solved in {time} with {n} hint: not a best time" = ["Լուծված է {time}-ում {n} հուշումով՝ ռեկորդ չէ", "Լուծված է {time}-ում {n} հուշումով՝ ռեկորդ չէ"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Easy" = "Թեթև"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Medium" = "Միջին"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Hard" = "Բարդ"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:29
+"Hint: only {digit} fits this cell" = "Հուշում՝ այս վանդակում միայն {digit}-ն է տեղավորվում"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:31
+"Hint: {digit} has no other place in this row" = "Հուշում՝ {digit}-ն այս տողում այլ տեղ չունի"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:33
+"Hint: {digit} has no other place in this column" = "Հուշում՝ {digit}-ն այս սյունակում այլ տեղ չունի"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:35
+"Hint: {digit} has no other place in this box" = "Հուշում՝ {digit}-ն այս քառակուսում այլ տեղ չունի"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:79
+"Sudoku: {difficulty}" = "Սուդոկու՝ {difficulty}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:91
+"{n} hint" = ["{n} հուշում", "{n} հուշում"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:93
+"Pencil" = "Մատիտ"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:108
+"Notes: {digits}" = "Նշումներ՝ {digits}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:116
+"Solved in {time}!" = "Լուծված է {time}-ում։"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:202
+"Best Times: {difficulty}" = "Լավագույն ժամանակներ՝ {difficulty}"

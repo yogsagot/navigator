@@ -1,0 +1,26 @@
+[meta]
+name = "Ελληνικά"
+
+[strings]
+# navigator_plugin_k8s/__init__.py:33
+"Choose a container: k8s://CONTEXT/NAMESPACE/POD/CONTAINER" = "Επιλέξτε κοντέινερ: k8s://CONTEXT/NAMESPACE/POD/CONTAINER"
+# navigator_plugin_k8s/__init__.py:69
+"Kubernetes pod" = "Pod Kubernetes"
+# navigator_plugin_k8s/__init__.py:70
+"~K~ubernetes pod..." = "Pod ~K~ubernetes..."
+# navigator_plugin_k8s/drive.py:226, navigator_plugin_k8s/kube.py:46
+"The kubectl command is not installed" = "Η εντολή kubectl δεν είναι εγκατεστημένη"
+# navigator_plugin_k8s/drive.py:73
+"Not inside a container: choose a namespace, a pod and a container" = "Όχι μέσα σε κοντέινερ: επιλέξτε χώρο ονομάτων, pod και κοντέινερ"
+# navigator_plugin_k8s/drive.py:164
+"Namespaces, pods and containers are not changed here" = "Οι χώροι ονομάτων, τα pod και τα κοντέινερ δεν αλλάζουν εδώ"
+# navigator_plugin_k8s/drive.py:233
+"kubectl knows no context {name}" = "Το kubectl δεν γνωρίζει το περιβάλλον {name}"
+# navigator_plugin_k8s/drive.py:118
+"No pod {name} in {namespace}" = "Δεν υπάρχει pod {name} στο {namespace}"
+# navigator_plugin_k8s/kube.py:39
+"Kubernetes pods need the kubectl command" = "Τα pod του Kubernetes χρειάζονται την εντολή kubectl"
+# navigator_plugin_k8s/kube.py:51
+"kubectl did not answer" = "Το kubectl δεν απάντησε"
+# navigator_plugin_k8s/kube.py:54
+"kubectl failed ({status})" = "Το kubectl απέτυχε ({status})"

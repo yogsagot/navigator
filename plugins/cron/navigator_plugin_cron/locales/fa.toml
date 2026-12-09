@@ -1,0 +1,72 @@
+[meta]
+name = "فارسی"
+
+[strings]
+# navigator_plugin_cron/cron_window/cron_window.nml:17, navigator_plugin_cron/__init__.py:82, navigator_plugin_cron/__init__.py:79 ...
+"Cron Jobs and Timers" = "کارهای cron و زمان‌سنج‌ها"
+# navigator_plugin_cron/cron_window/cron_window.nml:55
+"~N~ew" = "~ت~ازه"
+# navigator_plugin_cron/cron_window/cron_window.nml:65, navigator_plugin_cron/cron_window/cron_window.nml:109
+"~E~dit" = "~و~یرایش"
+# navigator_plugin_cron/cron_window/cron_window.nml:76, navigator_plugin_cron/cron_window/cron_window.nml:110
+"~L~og" = "~گ~زارش"
+# navigator_plugin_cron/cron_window/cron_window.nml:86
+"~R~un now" = "~ا~جرا اکنون"
+# navigator_plugin_cron/cron_window/cron_window.nml:104
+"~C~ron" = "~C~ron"
+# navigator_plugin_cron/cron_window/cron_window.nml:106
+"~R~e-read" = "~خ~واندن دوباره"
+# navigator_plugin_cron/cron_window/cron_window.nml:108
+"~N~ew job..." = "کار ~ت~ازه..."
+# navigator_plugin_cron/cron_window/cron_window.nml:111
+"R~u~n now" = "ا~ج~را اکنون"
+# navigator_plugin_cron/__init__.py:34
+"The crontab command is not installed" = "فرمان crontab نصب نیست"
+# navigator_plugin_cron/__init__.py:37
+"crontab failed" = "crontab ناکام ماند"
+# navigator_plugin_cron/__init__.py:63
+"Cron ~j~obs and timers..." = "کارهای cron و ~ز~مان‌سنج‌ها..."
+# navigator_plugin_cron/__init__.py:82
+"Crontab installed" = "crontab نصب شد"
+# navigator_plugin_cron/__init__.py:80
+"cron did not take the crontab:\n{reason}" = "cron فایل crontab را نپذیرفت:\n{reason}"
+# navigator_plugin_cron/commands.py:11
+"Cron jobs and timers" = "کارهای cron و زمان‌سنج‌ها"
+# navigator_plugin_cron/commands.py:17
+"Edit crontab" = "ویرایش crontab"
+# navigator_plugin_cron/commands.py:23
+"New cron job" = "کار cron تازه"
+# navigator_plugin_cron/commands.py:29
+"Timer's journal" = "گزارش زمان‌سنج"
+# navigator_plugin_cron/commands.py:35, navigator_plugin_cron/cron_window/cron_window.py:172, navigator_plugin_cron/cron_window/cron_window.py:161
+"Run now" = "اجرا اکنون"
+# navigator_plugin_cron/cron_list.py:30
+"Schedule" = "زمان‌بندی"
+# navigator_plugin_cron/cron_list.py:30
+"User" = "کاربر"
+# navigator_plugin_cron/cron_list.py:30
+"From" = "از"
+# navigator_plugin_cron/cron_list.py:30
+"Command" = "فرمان"
+# navigator_plugin_cron/cron_list.py:34
+"timer" = "زمان‌سنج"
+# navigator_plugin_cron/cron_list.py:36
+"(yours)" = "(مال شما)"
+# navigator_plugin_cron/cron_list.py:50
+"Last run: {when}" = "آخرین اجرا: {when}"
+# navigator_plugin_cron/cron_window/cron_window.py:60
+"Reading..." = "در حال خواندن..."
+# navigator_plugin_cron/cron_window/cron_window.py:80
+"{n} timer" = ["{n} زمان‌سنج", "{n} زمان‌سنج"]
+# navigator_plugin_cron/cron_window/cron_window.py:79
+"{n} cron job" = ["{n} کار cron", "{n} کار cron"]
+# navigator_plugin_cron/cron_window/cron_window.py:147
+"cron writes what its jobs do to the system log, or mails it to their user" = "cron کارکرد کارهایش را در گزارش سیستم می‌نویسد، یا برای کاربرشان ایمیل می‌کند"
+# navigator_plugin_cron/cron_window/cron_window.py:161
+"On the command line: read it, then press Enter" = "در خط فرمان: آن را بخوانید، سپس Enter را بزنید"
+# navigator_plugin_cron/cron_window/cron_window.py:172
+"{unit} started" = "{unit} آغاز شد"
+# navigator_plugin_cron/cron_window/cron_window.py:126
+"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} یک یونیت systemd است: آن را در ابزارها > سرویس‌ها (F4) ویرایش کنید"
+# navigator_plugin_cron/cron_window/cron_window.py:167
+"{unit} could not be started: {reason}" = "{unit} آغاز نشد: {reason}"

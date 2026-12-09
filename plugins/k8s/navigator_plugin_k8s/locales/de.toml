@@ -1,0 +1,26 @@
+[meta]
+name = "Deutsch"
+
+[strings]
+# navigator_plugin_k8s/__init__.py:33
+"Choose a container: k8s://CONTEXT/NAMESPACE/POD/CONTAINER" = "Wählen Sie einen Container: k8s://CONTEXT/NAMESPACE/POD/CONTAINER"
+# navigator_plugin_k8s/__init__.py:69
+"Kubernetes pod" = "Kubernetes-Pod"
+# navigator_plugin_k8s/__init__.py:70
+"~K~ubernetes pod..." = "~K~ubernetes-Pod..."
+# navigator_plugin_k8s/drive.py:226, navigator_plugin_k8s/kube.py:46
+"The kubectl command is not installed" = "Der Befehl kubectl ist nicht installiert"
+# navigator_plugin_k8s/drive.py:73
+"Not inside a container: choose a namespace, a pod and a container" = "Nicht in einem Container: wählen Sie einen Namespace, einen Pod und einen Container"
+# navigator_plugin_k8s/drive.py:164
+"Namespaces, pods and containers are not changed here" = "Namespaces, Pods und Container werden hier nicht geändert"
+# navigator_plugin_k8s/drive.py:233
+"kubectl knows no context {name}" = "kubectl kennt keinen Kontext {name}"
+# navigator_plugin_k8s/drive.py:118
+"No pod {name} in {namespace}" = "Kein Pod {name} in {namespace}"
+# navigator_plugin_k8s/kube.py:39
+"Kubernetes pods need the kubectl command" = "Kubernetes-Pods brauchen den Befehl kubectl"
+# navigator_plugin_k8s/kube.py:51
+"kubectl did not answer" = "kubectl hat nicht geantwortet"
+# navigator_plugin_k8s/kube.py:54
+"kubectl failed ({status})" = "kubectl ist fehlgeschlagen ({status})"

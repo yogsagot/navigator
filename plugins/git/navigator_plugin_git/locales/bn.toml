@@ -1,0 +1,198 @@
+[meta]
+name = "বাংলা"
+
+[strings]
+# navigator_plugin_git/commit_window/commit_window.nml:28, navigator_plugin_git/__init__.py:166, navigator_plugin_git/commands.py:26
+"Git commit" = "Git কমিট"
+# navigator_plugin_git/commit_window/commit_window.nml:79
+"~M~essage" = "বার্তা(~M~)"
+# navigator_plugin_git/commit_window/commit_window.nml:95
+"~A~mend" = "সংশোধন(~A~)"
+# navigator_plugin_git/commit_window/commit_window.nml:96
+"Change the last commit instead of making a new one" = "নতুন কমিট না করে শেষ কমিটটি বদলান"
+# navigator_plugin_git/commit_window/commit_window.nml:100, navigator_plugin_git/commit_window/commit_window.nml:155
+"~C~ommit" = "কমিট(~C~)"
+# navigator_plugin_git/commit_window/commit_window.nml:111
+"Me~s~sage..." = "বার্তা(~S~)..."
+# navigator_plugin_git/commit_window/commit_window.nml:118
+"Write the whole message in the editor" = "পুরো বার্তা সম্পাদকে লিখুন"
+# navigator_plugin_git/commit_window/commit_window.nml:122
+"~R~ollback..." = "ফেরত(~R~)..."
+# navigator_plugin_git/commit_window/commit_window.nml:129
+"Undo the changes to the file under the cursor" = "কার্সরের নিচের ফাইলের পরিবর্তন বাতিল করুন"
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+"~G~it" = "Git(~G~)"
+# navigator_plugin_git/commit_window/commit_window.nml:144
+"Stage, compare and commit the work tree's changes" = "ওয়ার্ক ট্রির পরিবর্তন স্টেজ, তুলনা ও কমিট করুন"
+# navigator_plugin_git/commit_window/commit_window.nml:145, navigator_plugin_git/log_window/log_window.nml:118
+"~R~e-read" = "আবার পড়ুন(~R~)"
+# navigator_plugin_git/commit_window/commit_window.nml:147
+"~S~tage or unstage" = "স্টেজ বা আনস্টেজ(~S~)"
+# navigator_plugin_git/commit_window/commit_window.nml:148
+"Stage ~a~ll" = "সব স্টেজ(~A~)"
+# navigator_plugin_git/commit_window/commit_window.nml:149
+"~U~nstage all" = "সব আনস্টেজ(~U~)"
+# navigator_plugin_git/commit_window/commit_window.nml:150, navigator_plugin_git/log_window/log_window.nml:120
+"~D~iff" = "পার্থক্য(~D~)"
+# navigator_plugin_git/commit_window/commit_window.nml:151
+"~E~dit file" = "ফাইল সম্পাদনা(~E~)"
+# navigator_plugin_git/commit_window/commit_window.nml:152
+"R~o~llback..." = "ফেরত(~O~)..."
+# navigator_plugin_git/commit_window/commit_window.nml:154
+"~M~essage..." = "বার্তা(~M~)..."
+# navigator_plugin_git/commit_window/commit_window.nml:157
+"Lo~g~" = "লগ(~G~)"
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+"~B~ranches..." = "ব্রাঞ্চ(~B~)..."
+# navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
+"Git log" = "Git লগ"
+# navigator_plugin_git/log_window/log_window.nml:74
+"~F~ilter" = "ফিল্টার(~F~)"
+# navigator_plugin_git/log_window/log_window.nml:84
+"Show only the commits whose subject, author or hash holds this" = "শুধু সেই কমিট দেখান যাদের বিষয়, লেখক বা হ্যাশে এটি আছে"
+# navigator_plugin_git/log_window/log_window.nml:117
+"The repository's history, branches and changes" = "রিপোজিটরির ইতিহাস, ব্রাঞ্চ ও পরিবর্তন"
+# navigator_plugin_git/log_window/log_window.nml:119
+"~A~ll branches" = "সব ব্রাঞ্চ(~A~)"
+# navigator_plugin_git/log_window/log_window.nml:121
+"The file under the cursor beside its version before the commit" = "কার্সরের নিচের ফাইল কমিটের আগের সংস্করণের পাশে"
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+"~C~ommit..." = "কমিট(~C~)..."
+# navigator_plugin_git/settings_page/settings_page.nml:22
+"~C~ommits read at a time" = "একবারে পড়া কমিট(~C~)"
+# navigator_plugin_git/settings_page/settings_page.nml:34
+"Draw the commit ~g~raph" = "কমিট গ্রাফ আঁকুন(~G~)"
+# navigator_plugin_git/settings_page/settings_page.nml:43
+"Open the Log on ~a~ll branches" = "লগ সব ব্রাঞ্চে খুলুন(~A~)"
+# navigator_plugin_git/__init__.py:69
+"The git command is not installed" = "git কমান্ড ইনস্টল করা নেই"
+# navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
+"The active panel is not in a git repository" = "সক্রিয় প্যানেল কোনো git রিপোজিটরিতে নেই"
+# navigator_plugin_git/__init__.py:148
+"Git: ~h~istory of this file" = "Git: এই ফাইলের ইতিহাস(~H~)"
+# navigator_plugin_git/__init__.py:185
+"~L~og" = "লগ(~L~)"
+# navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
+"Git" = "Git"
+# navigator_plugin_git/branch_tree/branch_tree.py:43, navigator_plugin_git/commands.py:45
+"All branches" = "সব ব্রাঞ্চ"
+# navigator_plugin_git/branch_tree/branch_tree.py:37
+"Local" = "স্থানীয়"
+# navigator_plugin_git/branch_tree/branch_tree.py:39
+"Remotes" = "রিমোট"
+# navigator_plugin_git/branch_tree/branch_tree.py:42
+"Tags" = "ট্যাগ"
+# navigator_plugin_git/branch_tree/branch_tree.py:35
+"HEAD ({branch})" = "HEAD ({branch})"
+# navigator_plugin_git/branches.py:88
+"~N~ew branch..." = "নতুন ব্রাঞ্চ(~N~)..."
+# navigator_plugin_git/branches.py:89
+"Checkout ~t~ag or revision..." = "ট্যাগ বা রিভিশন চেকআউট(~T~)..."
+# navigator_plugin_git/branches.py:125
+"~N~ew branch from..." = "এখান থেকে নতুন ব্রাঞ্চ(~N~)..."
+# navigator_plugin_git/branches.py:91
+"Local branches" = "স্থানীয় ব্রাঞ্চ"
+# navigator_plugin_git/branches.py:91
+"Remote branches" = "রিমোট ব্রাঞ্চ"
+# navigator_plugin_git/branches.py:124
+"~C~heckout" = "চেকআউট(~C~)"
+# navigator_plugin_git/branches.py:127
+"~M~erge into current" = "বর্তমানটিতে মার্জ(~M~)"
+# navigator_plugin_git/branches.py:129
+"~R~ename..." = "নাম বদল(~R~)..."
+# navigator_plugin_git/branches.py:178
+"New branch" = "নতুন ব্রাঞ্চ"
+# navigator_plugin_git/branches.py:206
+"{name} is not merged: its commits would be lost. Delete it anyway?" = "{name} মার্জ হয়নি: এর কমিটগুলো হারিয়ে যাবে। তবুও মুছবেন?"
+# navigator_plugin_git/branches.py:131
+"~D~elete" = "মুছুন(~D~)"
+# navigator_plugin_git/branches.py:102
+"Branches: {head}" = "ব্রাঞ্চ: {head}"
+# navigator_plugin_git/branches.py:108
+"Checkout tag or revision" = "ট্যাগ বা রিভিশন চেকআউট"
+# navigator_plugin_git/branches.py:108
+"~T~ag, branch or commit" = "ট্যাগ, ব্রাঞ্চ বা কমিট(~T~)"
+# navigator_plugin_git/branches.py:161
+"{name} is not a valid branch name" = "{name} বৈধ ব্রাঞ্চ নাম নয়"
+# navigator_plugin_git/branches.py:102
+"no commit yet" = "এখনো কোনো কমিট নেই"
+# navigator_plugin_git/branches.py:180
+"Creating {ref}" = "{ref} তৈরি হচ্ছে"
+# navigator_plugin_git/branches.py:185
+"Merging {ref}" = "{ref} মার্জ হচ্ছে"
+# navigator_plugin_git/branches.py:191
+"Merging {ref} stopped on conflicts. Resolve them, stage the files and commit." = "{ref}-এর মার্জ সংঘাতে থেমেছে। সেগুলো সমাধান করুন, ফাইলগুলো স্টেজ করুন এবং কমিট করুন।"
+# navigator_plugin_git/branches.py:200, navigator_plugin_git/branches.py:209
+"Deleting {ref}" = "{ref} মোছা হচ্ছে"
+# navigator_plugin_git/branches.py:138, navigator_plugin_git/branches.py:141, navigator_plugin_git/branches.py:110
+"Checking out {ref}" = "{ref} চেকআউট হচ্ছে"
+# navigator_plugin_git/branches.py:147
+"Rename branch" = "ব্রাঞ্চের নাম বদল"
+# navigator_plugin_git/branches.py:147
+"~N~ew name" = "নতুন নাম(~N~)"
+# navigator_plugin_git/branches.py:196
+"Delete the branch {name}?" = "ব্রাঞ্চ {name} মুছবেন?"
+# navigator_plugin_git/branches.py:151
+"Renaming {ref}" = "{ref}-এর নাম বদলানো হচ্ছে"
+# navigator_plugin_git/commands.py:32
+"Git branches" = "Git ব্রাঞ্চ"
+# navigator_plugin_git/commands.py:51
+"Show diff" = "পার্থক্য দেখান"
+# navigator_plugin_git/commands.py:57
+"Stage" = "স্টেজ"
+# navigator_plugin_git/commands.py:63
+"Stage all" = "সব স্টেজ"
+# navigator_plugin_git/commands.py:69
+"Unstage all" = "সব আনস্টেজ"
+# navigator_plugin_git/commands.py:75, navigator_plugin_git/commit_window/commit_window.py:271
+"Rollback" = "ফিরিয়ে নিন"
+# navigator_plugin_git/commands.py:81
+"Commit" = "কমিট"
+# navigator_plugin_git/commands.py:87
+"Edit message" = "বার্তা সম্পাদনা"
+# navigator_plugin_git/commands.py:93
+"Edit" = "সম্পাদনা"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Subject" = "বিষয়"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Author" = "লেখক"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Date" = "তারিখ"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Hash" = "হ্যাশ"
+# navigator_plugin_git/commit_window/commit_window.py:269
+"Undo the changes to {names}? They are lost." = ["{names}-এর পরিবর্তন বাতিল করবেন? সেগুলো হারিয়ে যাবে।", "{names}-এর পরিবর্তন বাতিল করবেন? সেগুলো হারিয়ে যাবে।"]
+# navigator_plugin_git/commit_window/commit_window.py:125
+"detached HEAD" = "বিচ্ছিন্ন HEAD"
+# navigator_plugin_git/commit_window/commit_window.py:53
+"Git commit: {name}" = "Git কমিট: {name}"
+# navigator_plugin_git/commit_window/commit_window.py:129
+"{branch}: nothing to commit" = "{branch}: কমিট করার কিছু নেই"
+# navigator_plugin_git/commit_window/commit_window.py:133
+"{n} not staged" = ["{n}টি স্টেজ হয়নি", "{n}টি স্টেজ হয়নি"]
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+"nothing" = "কিছু না"
+# navigator_plugin_git/commit_window/commit_window.py:315
+"Committed {sha}" = "{sha} কমিট হয়েছে"
+# navigator_plugin_git/commit_window/commit_window.py:131
+"{branch}: {n} staged" = ["{branch}: {n}টি স্টেজ করা", "{branch}: {n}টি স্টেজ করা"]
+# navigator_plugin_git/commit_window/commit_window.py:227, navigator_plugin_git/commit_window/commit_window.py:233
+"index:{path}" = "index:{path}"
+# navigator_plugin_git/file_list/file_list.py:54
+"File" = "ফাইল"
+# navigator_plugin_git/file_list/file_list.py:36
+"Staged" = "স্টেজ করা"
+# navigator_plugin_git/file_list/file_list.py:36
+"Changes" = "পরিবর্তন"
+# navigator_plugin_git/file_list/file_list.py:36
+"Conflicts" = "সংঘাত"
+# navigator_plugin_git/file_list/file_list.py:37
+"Untracked" = "অনুসরণহীন"
+# navigator_plugin_git/git_diff.py:29
+"Diff {left} with {right}" = "{left} ও {right}-এর পার্থক্য"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commits" = "কোনো কমিট নেই"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commit matches the filter" = "কোনো কমিট ফিল্টারের সাথে মেলে না"
+# navigator_plugin_git/log_window/log_window.py:67
+"Git log: {what}" = "Git লগ: {what}"

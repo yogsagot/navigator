@@ -1,0 +1,116 @@
+[meta]
+name = "हिन्दी"
+
+[strings]
+# navigator_plugin_assistant/settings_page/settings_page.nml:23
+"~M~odel" = "मॉडल(~M~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~O~pus 5.5" = "Claude ~O~pus 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~S~onnet 5.5" = "Claude ~S~onnet 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~H~aiku 5.5" = "Claude ~H~aiku 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:39
+"~E~ffort" = "प्रयास(~E~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"~L~ow" = "कम(~L~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Me~d~ium" = "मध्यम(~D~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Hi~g~h" = "उच्च(~G~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:57
+"Most of a ~f~ile sent, KiB" = "फ़ाइल का अधिकतम भेजा भाग(~F~), KiB"
+# navigator_plugin_assistant/settings_page/settings_page.nml:69
+"~A~sk before a session's first request" = "सत्र के पहले अनुरोध से पहले पूछें(~A~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:76
+"API ~k~ey..." = "API कुंजी(~K~)..."
+# navigator_plugin_assistant/__init__.py:71
+"Assistant: explain" = "सहायक: समझाएँ"
+# navigator_plugin_assistant/__init__.py:72
+"Assistant: summari~z~e" = "सहायक: सारांश(~Z~)"
+# navigator_plugin_assistant/__init__.py:45
+"No file is under the cursor" = "कर्सर के नीचे कोई फ़ाइल नहीं है"
+# navigator_plugin_assistant/__init__.py:96, navigator_plugin_assistant/actions.py:38, navigator_plugin_assistant/actions.py:46 ...
+"Assistant" = "सहायक"
+# navigator_plugin_assistant/__init__.py:97
+"~E~xplain this file" = "यह फ़ाइल समझाएँ(~E~)"
+# navigator_plugin_assistant/__init__.py:98
+"~S~ummarise this file" = "इस फ़ाइल का सारांश(~S~)"
+# navigator_plugin_assistant/__init__.py:99
+"~C~ommand from description..." = "विवरण से कमांड(~C~)..."
+# navigator_plugin_assistant/__init__.py:106
+"S~u~ggest message (Assistant)..." = "संदेश सुझाएँ (सहायक)(~U~)..."
+# navigator_plugin_assistant/actions.py:45
+"{what} will be sent to Anthropic's {model}. Go on?" = "{what} Anthropic के {model} को भेजा जाएगा। जारी रखें?"
+# navigator_plugin_assistant/actions.py:139
+"*The answer was cut short.*" = "*उत्तर बीच में कट गया।*"
+# navigator_plugin_assistant/actions.py:168
+"Asking for a command" = "कमांड माँगी जा रही है"
+# navigator_plugin_assistant/actions.py:196
+"Nothing is staged" = "कुछ भी स्टेज नहीं है"
+# navigator_plugin_assistant/actions.py:207
+"Writing a commit message" = "कमिट संदेश लिखा जा रहा है"
+# navigator_plugin_assistant/actions.py:111
+"{name} is bigger than {limit} KiB. Send only its first {limit} KiB?" = "{name} {limit} KiB से बड़ी है। केवल पहले {limit} KiB भेजें?"
+# navigator_plugin_assistant/actions.py:119
+"Only the first {limit} KiB of the file are sent." = "फ़ाइल के केवल पहले {limit} KiB भेजे जाते हैं।"
+# navigator_plugin_assistant/actions.py:123
+"Summarising {name}" = "{name} का सारांश बन रहा है"
+# navigator_plugin_assistant/actions.py:123
+"Explaining {name}" = "{name} समझाई जा रही है"
+# navigator_plugin_assistant/actions.py:160
+"What you typed, the directory's path and the name of your shell" = "आपने जो टाइप किया, निर्देशिका का पथ और आपके शेल का नाम"
+# navigator_plugin_assistant/actions.py:178
+"Not run: read it, then press Enter" = "चलाई नहीं गई: पढ़ें, फिर Enter दबाएँ"
+# navigator_plugin_assistant/actions.py:199
+"The staged changes are bigger than {limit} KiB. Send only their first {limit} KiB?" = "स्टेज किए गए बदलाव {limit} KiB से बड़े हैं। केवल पहले {limit} KiB भेजें?"
+# navigator_plugin_assistant/actions.py:108
+"{name} is not a text file" = "{name} टेक्स्ट फ़ाइल नहीं है"
+# navigator_plugin_assistant/actions.py:173
+"No single command came back:" = "कोई एक कमांड वापस नहीं आई:"
+# navigator_plugin_assistant/actions.py:156, navigator_plugin_assistant/commands.py:23
+"Command from description" = "विवरण से कमांड"
+# navigator_plugin_assistant/actions.py:157
+"~W~hat should the command do?" = "कमांड क्या करे?(~W~)"
+# navigator_plugin_assistant/actions.py:115
+"{name} ({size} bytes)" = "{name} ({size} बाइट)"
+# navigator_plugin_assistant/actions.py:203
+"The staged changes ({size} bytes)" = "स्टेज किए गए बदलाव ({size} बाइट)"
+# navigator_plugin_assistant/client.py:42
+"The anthropic package is not installed: pip install anthropic" = "anthropic पैकेज स्थापित नहीं है: pip install anthropic"
+# navigator_plugin_assistant/client.py:117, navigator_plugin_assistant/client.py:115
+"The answer was not what was asked for" = "उत्तर वह नहीं था जो माँगा गया था"
+# navigator_plugin_assistant/client.py:82
+"Anthropic refused the API key: set one in Options > Settings > Assistant" = "Anthropic ने API कुंजी अस्वीकार की: विकल्प > सेटिंग्स > सहायक में एक सेट करें"
+# navigator_plugin_assistant/client.py:104
+"The model declined to answer." = "मॉडल ने उत्तर देने से मना कर दिया।"
+# navigator_plugin_assistant/client.py:99
+"No API key: set one in Options > Settings > Assistant" = "API कुंजी नहीं: विकल्प > सेटिंग्स > सहायक में एक सेट करें"
+# navigator_plugin_assistant/client.py:84
+"The API key may not use {model}" = "API कुंजी {model} का उपयोग नहीं कर सकती"
+# navigator_plugin_assistant/client.py:87
+"Too many requests: try again in {seconds} seconds" = "बहुत अधिक अनुरोध: {seconds} सेकंड में फिर प्रयास करें"
+# navigator_plugin_assistant/client.py:90
+"Anthropic did not take the request: {reason}" = "Anthropic ने अनुरोध स्वीकार नहीं किया: {reason}"
+# navigator_plugin_assistant/client.py:92
+"Anthropic's service failed ({status}): try again later" = "Anthropic की सेवा विफल ({status}): बाद में फिर प्रयास करें"
+# navigator_plugin_assistant/client.py:95
+"Anthropic's service cannot be reached: {reason}" = "Anthropic की सेवा तक नहीं पहुँचा जा सकता: {reason}"
+# navigator_plugin_assistant/commands.py:11
+"Explain this file" = "यह फ़ाइल समझाएँ"
+# navigator_plugin_assistant/commands.py:17
+"Summarise this file" = "इस फ़ाइल का सारांश"
+# navigator_plugin_assistant/settings_page/settings_page.py:28
+"No key: the SDK's own login is used, if there is one" = "कुंजी नहीं: SDK का अपना लॉगिन उपयोग होगा, यदि हो"
+# navigator_plugin_assistant/settings_page/settings_page.py:25
+"The key is in the keyring" = "कुंजी कीरिंग में है"
+# navigator_plugin_assistant/settings_page/settings_page.py:26
+"The key is ANTHROPIC_API_KEY's" = "कुंजी ANTHROPIC_API_KEY की है"
+# navigator_plugin_assistant/settings_page/settings_page.py:27
+"The key is in navigator.ini, as plain text" = "कुंजी navigator.ini में सादे टेक्स्ट में है"
+# navigator_plugin_assistant/settings_page/settings_page.py:40
+"Anthropic API key (empty: none)" = "Anthropic API कुंजी (खाली: कोई नहीं)"
+# navigator_plugin_assistant/settings_page/settings_page.py:41, navigator_plugin_assistant/settings_page/settings_page.py:49
+"API key" = "API कुंजी"
+# navigator_plugin_assistant/settings_page/settings_page.py:49
+"The keyring would not keep it: {reason}" = "कीरिंग ने इसे नहीं रखा: {reason}"

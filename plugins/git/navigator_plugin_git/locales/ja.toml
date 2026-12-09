@@ -1,0 +1,198 @@
+[meta]
+name = "日本語"
+
+[strings]
+# navigator_plugin_git/commit_window/commit_window.nml:28, navigator_plugin_git/__init__.py:166, navigator_plugin_git/commands.py:26
+"Git commit" = "Git コミット"
+# navigator_plugin_git/commit_window/commit_window.nml:79
+"~M~essage" = "内容(~M~)"
+# navigator_plugin_git/commit_window/commit_window.nml:95
+"~A~mend" = "修正(~A~)"
+# navigator_plugin_git/commit_window/commit_window.nml:96
+"Change the last commit instead of making a new one" = "新しいコミットを作らず直前のコミットを修正します"
+# navigator_plugin_git/commit_window/commit_window.nml:100, navigator_plugin_git/commit_window/commit_window.nml:155
+"~C~ommit" = "コミット(~C~)"
+# navigator_plugin_git/commit_window/commit_window.nml:111
+"Me~s~sage..." = "内容(~S~)..."
+# navigator_plugin_git/commit_window/commit_window.nml:118
+"Write the whole message in the editor" = "メッセージ全体をエディターで書きます"
+# navigator_plugin_git/commit_window/commit_window.nml:122
+"~R~ollback..." = "取消(~R~)..."
+# navigator_plugin_git/commit_window/commit_window.nml:129
+"Undo the changes to the file under the cursor" = "カーソル位置のファイルの変更を取り消します"
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+"~G~it" = "~G~it"
+# navigator_plugin_git/commit_window/commit_window.nml:144
+"Stage, compare and commit the work tree's changes" = "作業ツリーの変更をステージ、比較、コミット"
+# navigator_plugin_git/commit_window/commit_window.nml:145, navigator_plugin_git/log_window/log_window.nml:118
+"~R~e-read" = "再読込(~R~)"
+# navigator_plugin_git/commit_window/commit_window.nml:147
+"~S~tage or unstage" = "ステージ/ステージ解除(~S~)"
+# navigator_plugin_git/commit_window/commit_window.nml:148
+"Stage ~a~ll" = "すべてステージ(~A~)"
+# navigator_plugin_git/commit_window/commit_window.nml:149
+"~U~nstage all" = "すべてステージ解除(~U~)"
+# navigator_plugin_git/commit_window/commit_window.nml:150, navigator_plugin_git/log_window/log_window.nml:120
+"~D~iff" = "差分(~D~)"
+# navigator_plugin_git/commit_window/commit_window.nml:151
+"~E~dit file" = "ファイルを編集(~E~)"
+# navigator_plugin_git/commit_window/commit_window.nml:152
+"R~o~llback..." = "ロールバック(~O~)..."
+# navigator_plugin_git/commit_window/commit_window.nml:154
+"~M~essage..." = "メッセージ(~M~)..."
+# navigator_plugin_git/commit_window/commit_window.nml:157
+"Lo~g~" = "ログ(~G~)"
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+"~B~ranches..." = "ブランチ(~B~)..."
+# navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
+"Git log" = "Git ログ"
+# navigator_plugin_git/log_window/log_window.nml:74
+"~F~ilter" = "フィルタ(~F~)"
+# navigator_plugin_git/log_window/log_window.nml:84
+"Show only the commits whose subject, author or hash holds this" = "件名、作者、ハッシュにこれを含むコミットだけを表示"
+# navigator_plugin_git/log_window/log_window.nml:117
+"The repository's history, branches and changes" = "リポジトリの履歴、ブランチ、変更"
+# navigator_plugin_git/log_window/log_window.nml:119
+"~A~ll branches" = "全ブランチ(~A~)"
+# navigator_plugin_git/log_window/log_window.nml:121
+"The file under the cursor beside its version before the commit" = "カーソル位置のファイルをコミット前の版と並べて表示"
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+"~C~ommit..." = "コミット(~C~)..."
+# navigator_plugin_git/settings_page/settings_page.nml:22
+"~C~ommits read at a time" = "一度に読むコミット数(~C~)"
+# navigator_plugin_git/settings_page/settings_page.nml:34
+"Draw the commit ~g~raph" = "コミットグラフを描く(~G~)"
+# navigator_plugin_git/settings_page/settings_page.nml:43
+"Open the Log on ~a~ll branches" = "ログを全ブランチで開く(~A~)"
+# navigator_plugin_git/__init__.py:69
+"The git command is not installed" = "git コマンドがインストールされていません"
+# navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
+"The active panel is not in a git repository" = "アクティブパネルは git リポジトリ内にありません"
+# navigator_plugin_git/__init__.py:148
+"Git: ~h~istory of this file" = "Git: このファイルの履歴(~H~)"
+# navigator_plugin_git/__init__.py:185
+"~L~og" = "ログ(~L~)"
+# navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
+"Git" = "Git"
+# navigator_plugin_git/branch_tree/branch_tree.py:43, navigator_plugin_git/commands.py:45
+"All branches" = "全ブランチ"
+# navigator_plugin_git/branch_tree/branch_tree.py:37
+"Local" = "ローカル"
+# navigator_plugin_git/branch_tree/branch_tree.py:39
+"Remotes" = "リモート"
+# navigator_plugin_git/branch_tree/branch_tree.py:42
+"Tags" = "タグ"
+# navigator_plugin_git/branch_tree/branch_tree.py:35
+"HEAD ({branch})" = "HEAD ({branch})"
+# navigator_plugin_git/branches.py:88
+"~N~ew branch..." = "新しいブランチ(~N~)..."
+# navigator_plugin_git/branches.py:89
+"Checkout ~t~ag or revision..." = "タグまたはリビジョンをチェックアウト(~T~)..."
+# navigator_plugin_git/branches.py:125
+"~N~ew branch from..." = "ここから新しいブランチ(~N~)..."
+# navigator_plugin_git/branches.py:91
+"Local branches" = "ローカルブランチ"
+# navigator_plugin_git/branches.py:91
+"Remote branches" = "リモートブランチ"
+# navigator_plugin_git/branches.py:124
+"~C~heckout" = "チェックアウト(~C~)"
+# navigator_plugin_git/branches.py:127
+"~M~erge into current" = "現在のブランチにマージ(~M~)"
+# navigator_plugin_git/branches.py:129
+"~R~ename..." = "名前変更(~R~)..."
+# navigator_plugin_git/branches.py:178
+"New branch" = "新しいブランチ"
+# navigator_plugin_git/branches.py:206
+"{name} is not merged: its commits would be lost. Delete it anyway?" = "{name} はマージされていません: そのコミットは失われます。それでも削除しますか?"
+# navigator_plugin_git/branches.py:131
+"~D~elete" = "削除(~D~)"
+# navigator_plugin_git/branches.py:102
+"Branches: {head}" = "ブランチ: {head}"
+# navigator_plugin_git/branches.py:108
+"Checkout tag or revision" = "タグまたはリビジョンをチェックアウト"
+# navigator_plugin_git/branches.py:108
+"~T~ag, branch or commit" = "タグ、ブランチ、コミット(~T~)"
+# navigator_plugin_git/branches.py:161
+"{name} is not a valid branch name" = "{name} は有効なブランチ名ではありません"
+# navigator_plugin_git/branches.py:102
+"no commit yet" = "まだコミットなし"
+# navigator_plugin_git/branches.py:180
+"Creating {ref}" = "{ref} を作成中"
+# navigator_plugin_git/branches.py:185
+"Merging {ref}" = "{ref} をマージ中"
+# navigator_plugin_git/branches.py:191
+"Merging {ref} stopped on conflicts. Resolve them, stage the files and commit." = "{ref} のマージは競合で止まりました。競合を解決し、ファイルをステージしてコミットしてください。"
+# navigator_plugin_git/branches.py:200, navigator_plugin_git/branches.py:209
+"Deleting {ref}" = "{ref} を削除中"
+# navigator_plugin_git/branches.py:138, navigator_plugin_git/branches.py:141, navigator_plugin_git/branches.py:110
+"Checking out {ref}" = "{ref} をチェックアウト中"
+# navigator_plugin_git/branches.py:147
+"Rename branch" = "ブランチの名前変更"
+# navigator_plugin_git/branches.py:147
+"~N~ew name" = "新しい名前(~N~)"
+# navigator_plugin_git/branches.py:196
+"Delete the branch {name}?" = "ブランチ {name} を削除しますか?"
+# navigator_plugin_git/branches.py:151
+"Renaming {ref}" = "{ref} の名前を変更中"
+# navigator_plugin_git/commands.py:32
+"Git branches" = "Git ブランチ"
+# navigator_plugin_git/commands.py:51
+"Show diff" = "差分表示"
+# navigator_plugin_git/commands.py:57
+"Stage" = "ステージ"
+# navigator_plugin_git/commands.py:63
+"Stage all" = "全ステージ"
+# navigator_plugin_git/commands.py:69
+"Unstage all" = "全解除"
+# navigator_plugin_git/commands.py:75, navigator_plugin_git/commit_window/commit_window.py:271
+"Rollback" = "ロールバック"
+# navigator_plugin_git/commands.py:81
+"Commit" = "コミット"
+# navigator_plugin_git/commands.py:87
+"Edit message" = "メッセージ"
+# navigator_plugin_git/commands.py:93
+"Edit" = "編集"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Subject" = "件名"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Author" = "作成者"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Date" = "日付"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Hash" = "ハッシュ"
+# navigator_plugin_git/commit_window/commit_window.py:269
+"Undo the changes to {names}? They are lost." = ["{names} の変更を取り消しますか? 変更は失われます。"]
+# navigator_plugin_git/commit_window/commit_window.py:125
+"detached HEAD" = "切り離された HEAD"
+# navigator_plugin_git/commit_window/commit_window.py:53
+"Git commit: {name}" = "Git コミット: {name}"
+# navigator_plugin_git/commit_window/commit_window.py:129
+"{branch}: nothing to commit" = "{branch}: コミットするものはありません"
+# navigator_plugin_git/commit_window/commit_window.py:133
+"{n} not staged" = ["{n} 個が未ステージ"]
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+"nothing" = "なし"
+# navigator_plugin_git/commit_window/commit_window.py:315
+"Committed {sha}" = "{sha} をコミットしました"
+# navigator_plugin_git/commit_window/commit_window.py:131
+"{branch}: {n} staged" = ["{branch}: {n} 個をステージ済み"]
+# navigator_plugin_git/commit_window/commit_window.py:227, navigator_plugin_git/commit_window/commit_window.py:233
+"index:{path}" = "インデックス:{path}"
+# navigator_plugin_git/file_list/file_list.py:54
+"File" = "ファイル"
+# navigator_plugin_git/file_list/file_list.py:36
+"Staged" = "ステージ済み"
+# navigator_plugin_git/file_list/file_list.py:36
+"Changes" = "変更"
+# navigator_plugin_git/file_list/file_list.py:36
+"Conflicts" = "競合"
+# navigator_plugin_git/file_list/file_list.py:37
+"Untracked" = "未追跡"
+# navigator_plugin_git/git_diff.py:29
+"Diff {left} with {right}" = "{left} と {right} の差分"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commits" = "コミットはありません"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commit matches the filter" = "フィルターに一致するコミットはありません"
+# navigator_plugin_git/log_window/log_window.py:67
+"Git log: {what}" = "Git ログ: {what}"

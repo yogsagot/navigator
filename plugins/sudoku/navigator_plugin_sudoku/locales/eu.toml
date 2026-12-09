@@ -1,0 +1,86 @@
+[meta]
+name = "Euskara"
+
+[strings]
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:9
+"Setup game" = "Jokoaren ezarpenak"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:16
+"~D~ifficulty" = "~Z~ailtasuna"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~E~asy: every step is a cell only one digit fits" = "~E~rraza: gelaxka bakoitzean digitu bakarra doa"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~M~edium: a digit's last place, too" = "E~r~taina: digitu baten azken lekua ere bai"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~H~ard: more than that" = "Zai~l~a: hori baino gehiago"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:15, navigator_plugin_sudoku/__init__.py:29, navigator_plugin_sudoku/__init__.py:66 ...
+"Sudoku" = "Sudoku"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:74
+"~G~ame" = "~J~okoa"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:76
+"~N~ew puzzle" = "~P~uzzle berria"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:77
+"~H~int" = "~A~holkua"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:78
+"Chec~k~" = "E~g~iaztatu"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:80
+"~U~ndo" = "~D~esegin"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:81
+"~R~edo" = "~B~erregin"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:82
+"~P~encil mode" = "A~r~katz modua"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:84
+"~B~est times" = "Denbora ~o~nenak"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:85
+"~S~etup" = "~E~zarpenak"
+# navigator_plugin_sudoku/__init__.py:69
+"Su~d~oku" = "Su~d~oku"
+# navigator_plugin_sudoku/commands.py:15
+"New puzzle" = "Puzzle berria"
+# navigator_plugin_sudoku/commands.py:19
+"Hint" = "Aholkua"
+# navigator_plugin_sudoku/commands.py:23
+"Check" = "Egiaztatu"
+# navigator_plugin_sudoku/commands.py:31
+"Redo" = "Berregin"
+# navigator_plugin_sudoku/commands.py:35
+"Pencil mode" = "Arkatz modua"
+# navigator_plugin_sudoku/commands.py:39
+"Best times" = "Errekorrak"
+# navigator_plugin_sudoku/commands.py:43
+"Setup" = "Ezarp."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:65, navigator_plugin_sudoku/sudoku_window/sudoku_window.py:51
+"Making a puzzle..." = "Puzzlea sortzen..."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:36
+"Hint: the solution has {digit} here" = "Aholkua: soluzioak {digit} du hemen"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:155
+"{n} cell is wrong" = ["Gelaxka {n} okerra da", "{n} gelaxka okerrak dira"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:156
+"Nothing wrong so far" = "Ezer okerrik oraingoz"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:183
+"Solved in {time} with {n} hint: not a best time" = ["{time}-n ebatzita aholku {n}ekin: ez da denbora onena", "{time}-n ebatzita {n} aholkurekin: ez da denbora onena"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Easy" = "Erraza"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Medium" = "Ertaina"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Hard" = "Zaila"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:29
+"Hint: only {digit} fits this cell" = "Aholkua: {digit} bakarrik sartzen da gelaxka honetan"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:31
+"Hint: {digit} has no other place in this row" = "Aholkua: {digit}-k ez du beste lekurik errenkada honetan"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:33
+"Hint: {digit} has no other place in this column" = "Aholkua: {digit}-k ez du beste lekurik zutabe honetan"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:35
+"Hint: {digit} has no other place in this box" = "Aholkua: {digit}-k ez du beste lekurik karratu honetan"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:79
+"Sudoku: {difficulty}" = "Sudoku: {difficulty}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:91
+"{n} hint" = ["Aholku {n}", "{n} aholku"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:93
+"Pencil" = "Arkatza"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:108
+"Notes: {digits}" = "Oharrak: {digits}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:116
+"Solved in {time}!" = "{time}-n ebatzita!"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:202
+"Best Times: {difficulty}" = "Denbora Onenak: {difficulty}"

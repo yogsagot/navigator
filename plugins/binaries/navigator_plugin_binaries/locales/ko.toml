@@ -1,0 +1,124 @@
+[meta]
+name = "한국어"
+
+[strings]
+# navigator_plugin_binaries/settings_page/settings_page.nml:22
+"~F~3 opens an executable's information" = "F3으로 실행 파일 정보 열기(~F~)"
+# navigator_plugin_binaries/settings_page/settings_page.nml:30
+"~S~hortest string" = "최소 문자열 길이(~S~)"
+# navigator_plugin_binaries/settings_page/settings_page.nml:41
+"~M~ost strings listed" = "최대 문자열 수(~M~)"
+# navigator_plugin_binaries/__init__.py:106
+"~B~inary information" = "바이너리 정보(~B~)"
+# navigator_plugin_binaries/__init__.py:53
+"Reading file" = "파일 읽는 중"
+# navigator_plugin_binaries/__init__.py:89
+"Binary information" = "바이너리 정보"
+# navigator_plugin_binaries/elf.py:220, navigator_plugin_binaries/elf.py:223, navigator_plugin_binaries/macho.py:156 ...
+"Header" = "헤더"
+# navigator_plugin_binaries/elf.py:221
+"Program headers" = "프로그램 헤더"
+# navigator_plugin_binaries/elf.py:230, navigator_plugin_binaries/macho.py:120, navigator_plugin_binaries/pe.py:158
+"Sections" = "섹션"
+# navigator_plugin_binaries/elf.py:231
+"Dynamic" = "동적"
+# navigator_plugin_binaries/elf.py:232
+"Dynamic symbols" = "동적 심볼"
+# navigator_plugin_binaries/elf.py:233, navigator_plugin_binaries/macho.py:167, navigator_plugin_binaries/macho.py:169
+"Symbols" = "기호"
+# navigator_plugin_binaries/elf.py:68, navigator_plugin_binaries/macho.py:59
+"Class" = "클래스"
+# navigator_plugin_binaries/elf.py:69
+"Byte order" = "바이트 순서"
+# navigator_plugin_binaries/elf.py:70
+"OS/ABI" = "OS/ABI"
+# navigator_plugin_binaries/elf.py:71, navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97 ...
+"Type" = "종류"
+# navigator_plugin_binaries/elf.py:72, navigator_plugin_binaries/pe.py:53
+"Machine" = "머신"
+# navigator_plugin_binaries/elf.py:73, navigator_plugin_binaries/macho.py:91, navigator_plugin_binaries/pe.py:71
+"Entry point" = "진입점"
+# navigator_plugin_binaries/elf.py:74, navigator_plugin_binaries/elf.py:99, navigator_plugin_binaries/macho.py:60 ...
+"Flags" = "플래그"
+# navigator_plugin_binaries/elf.py:223
+"Interpreter" = "인터프리터"
+# navigator_plugin_binaries/elf.py:69
+"little-endian" = "리틀 엔디언"
+# navigator_plugin_binaries/elf.py:69
+"big-endian" = "빅 엔디언"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/macho.py:119, navigator_plugin_binaries/pe.py:140 ...
+"Name" = "이름"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:119 ...
+"Address" = "주소"
+# navigator_plugin_binaries/elf.py:227, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:120 ...
+"Offset" = "오프셋"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:120
+"File size" = "파일 크기"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:119
+"Memory size" = "메모리 크기"
+# navigator_plugin_binaries/elf.py:100
+"Alignment" = "정렬"
+# navigator_plugin_binaries/elf.py:201, navigator_plugin_binaries/macho.py:136
+"undefined" = "정의되지 않음"
+# navigator_plugin_binaries/macho.py:59
+"CPU" = "CPU"
+# navigator_plugin_binaries/macho.py:159, navigator_plugin_binaries/macho.py:162
+"Load commands" = "로드 명령"
+# navigator_plugin_binaries/macho.py:75
+"Command" = "명령"
+# navigator_plugin_binaries/macho.py:79, navigator_plugin_binaries/macho.py:85, navigator_plugin_binaries/tree.py:70
+"Path" = "경로"
+# navigator_plugin_binaries/macho.py:164
+"Segments" = "세그먼트"
+# navigator_plugin_binaries/macho.py:166, navigator_plugin_binaries/tree.py:85
+"Run paths" = "실행 경로"
+# navigator_plugin_binaries/macho.py:89
+"UUID" = "UUID"
+# navigator_plugin_binaries/macho.py:94
+"Platform" = "플랫폼"
+# navigator_plugin_binaries/macho.py:95
+"Minimum OS" = "최소 OS"
+# navigator_plugin_binaries/pe.py:159
+"Imports" = "가져오기"
+# navigator_plugin_binaries/pe.py:160
+"Exports" = "내보내기"
+# navigator_plugin_binaries/pe.py:54
+"Time stamp" = "타임스탬프"
+# navigator_plugin_binaries/pe.py:56
+"Characteristics" = "특성"
+# navigator_plugin_binaries/pe.py:141
+"Functions" = "함수"
+# navigator_plugin_binaries/pe.py:141
+"Exported names" = "내보낸 이름"
+# navigator_plugin_binaries/pe.py:63, navigator_plugin_binaries/tree.py:70
+"Format" = "형식"
+# navigator_plugin_binaries/pe.py:72
+"Image base" = "이미지 베이스"
+# navigator_plugin_binaries/pe.py:73
+"Subsystem" = "서브시스템"
+# navigator_plugin_binaries/pe.py:74
+"DLL characteristics" = "DLL 특성"
+# navigator_plugin_binaries/pe.py:76
+"Runtime" = "런타임"
+# navigator_plugin_binaries/pe.py:88
+"Virtual size" = "가상 크기"
+# navigator_plugin_binaries/pe.py:120
+"ordinal {number}" = "서수 {number}"
+# navigator_plugin_binaries/settings.py:14
+"Binaries" = "바이너리"
+# navigator_plugin_binaries/tree.py:70
+"File" = "파일"
+# navigator_plugin_binaries/tree.py:69
+"Not an ELF, PE or Mach-O file" = "ELF, PE, Mach-O 파일이 아닙니다"
+# navigator_plugin_binaries/tree.py:116
+"Problems" = "문제"
+# navigator_plugin_binaries/tree.py:46
+"not found" = "찾을 수 없음"
+# navigator_plugin_binaries/tree.py:80, navigator_plugin_binaries/tree.py:91, navigator_plugin_binaries/tree.py:109 ...
+"Needed libraries" = "필요한 라이브러리"
+# navigator_plugin_binaries/tree.py:114
+"Strings" = "문자열"
+# navigator_plugin_binaries/tree.py:83
+"All libraries loaded" = "로드되는 모든 라이브러리"
+# navigator_plugin_binaries/tree.py:103
+"Architectures" = "아키텍처"

@@ -1,0 +1,198 @@
+[meta]
+name = "Norsk bokmål"
+
+[strings]
+# navigator_plugin_git/commit_window/commit_window.nml:28, navigator_plugin_git/__init__.py:166, navigator_plugin_git/commands.py:26
+"Git commit" = "Git-commit"
+# navigator_plugin_git/commit_window/commit_window.nml:79
+"~M~essage" = "~M~elding"
+# navigator_plugin_git/commit_window/commit_window.nml:95
+"~A~mend" = "~E~ndre forrige"
+# navigator_plugin_git/commit_window/commit_window.nml:96
+"Change the last commit instead of making a new one" = "Endre den siste commiten i stedet for å lage en ny"
+# navigator_plugin_git/commit_window/commit_window.nml:100, navigator_plugin_git/commit_window/commit_window.nml:155
+"~C~ommit" = "~C~ommit"
+# navigator_plugin_git/commit_window/commit_window.nml:111
+"Me~s~sage..." = "Me~l~ding..."
+# navigator_plugin_git/commit_window/commit_window.nml:118
+"Write the whole message in the editor" = "Skriv hele meldingen i redigeringsprogrammet"
+# navigator_plugin_git/commit_window/commit_window.nml:122
+"~R~ollback..." = "~A~ngre..."
+# navigator_plugin_git/commit_window/commit_window.nml:129
+"Undo the changes to the file under the cursor" = "Angre endringene i filen under markøren"
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+"~G~it" = "~G~it"
+# navigator_plugin_git/commit_window/commit_window.nml:144
+"Stage, compare and commit the work tree's changes" = "Klargjør, sammenlign og commit arbeidstreets endringer"
+# navigator_plugin_git/commit_window/commit_window.nml:145, navigator_plugin_git/log_window/log_window.nml:118
+"~R~e-read" = "Les p~å~ nytt"
+# navigator_plugin_git/commit_window/commit_window.nml:147
+"~S~tage or unstage" = "~K~largjør eller fjern"
+# navigator_plugin_git/commit_window/commit_window.nml:148
+"Stage ~a~ll" = "Klargjør ~a~lle"
+# navigator_plugin_git/commit_window/commit_window.nml:149
+"~U~nstage all" = "Fjer~n~ alle"
+# navigator_plugin_git/commit_window/commit_window.nml:150, navigator_plugin_git/log_window/log_window.nml:120
+"~D~iff" = "~D~iff"
+# navigator_plugin_git/commit_window/commit_window.nml:151
+"~E~dit file" = "Rediger ~f~il"
+# navigator_plugin_git/commit_window/commit_window.nml:152
+"R~o~llback..." = "Tilbake~s~till..."
+# navigator_plugin_git/commit_window/commit_window.nml:154
+"~M~essage..." = "~M~elding..."
+# navigator_plugin_git/commit_window/commit_window.nml:157
+"Lo~g~" = "Lo~g~g"
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+"~B~ranches..." = "G~r~ener..."
+# navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
+"Git log" = "Git-logg"
+# navigator_plugin_git/log_window/log_window.nml:74
+"~F~ilter" = "~F~ilter"
+# navigator_plugin_git/log_window/log_window.nml:84
+"Show only the commits whose subject, author or hash holds this" = "Vis bare commits der emne, forfatter eller hash inneholder dette"
+# navigator_plugin_git/log_window/log_window.nml:117
+"The repository's history, branches and changes" = "Lagerets historikk, grener og endringer"
+# navigator_plugin_git/log_window/log_window.nml:119
+"~A~ll branches" = "~A~lle grener"
+# navigator_plugin_git/log_window/log_window.nml:121
+"The file under the cursor beside its version before the commit" = "Filen under markøren ved siden av versjonen før commiten"
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+"~C~ommit..." = "~C~ommit..."
+# navigator_plugin_git/settings_page/settings_page.nml:22
+"~C~ommits read at a time" = "~C~ommits lest om gangen"
+# navigator_plugin_git/settings_page/settings_page.nml:34
+"Draw the commit ~g~raph" = "Tegn commit-~g~rafen"
+# navigator_plugin_git/settings_page/settings_page.nml:43
+"Open the Log on ~a~ll branches" = "Åpne loggen med ~a~lle grener"
+# navigator_plugin_git/__init__.py:69
+"The git command is not installed" = "Kommandoen git er ikke installert"
+# navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
+"The active panel is not in a git repository" = "Det aktive panelet er ikke i et git-lager"
+# navigator_plugin_git/__init__.py:148
+"Git: ~h~istory of this file" = "Git: ~h~istorikk for denne filen"
+# navigator_plugin_git/__init__.py:185
+"~L~og" = "~L~ogg"
+# navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
+"Git" = "Git"
+# navigator_plugin_git/branch_tree/branch_tree.py:43, navigator_plugin_git/commands.py:45
+"All branches" = "Alle grener"
+# navigator_plugin_git/branch_tree/branch_tree.py:37
+"Local" = "Lokale"
+# navigator_plugin_git/branch_tree/branch_tree.py:39
+"Remotes" = "Eksterne"
+# navigator_plugin_git/branch_tree/branch_tree.py:42
+"Tags" = "Tagger"
+# navigator_plugin_git/branch_tree/branch_tree.py:35
+"HEAD ({branch})" = "HEAD ({branch})"
+# navigator_plugin_git/branches.py:88
+"~N~ew branch..." = "~N~y gren..."
+# navigator_plugin_git/branches.py:89
+"Checkout ~t~ag or revision..." = "Sjekk ut ~t~agg eller revisjon..."
+# navigator_plugin_git/branches.py:125
+"~N~ew branch from..." = "~N~y gren herfra..."
+# navigator_plugin_git/branches.py:91
+"Local branches" = "Lokale grener"
+# navigator_plugin_git/branches.py:91
+"Remote branches" = "Eksterne grener"
+# navigator_plugin_git/branches.py:124
+"~C~heckout" = "~S~jekk ut"
+# navigator_plugin_git/branches.py:127
+"~M~erge into current" = "~F~lett inn i gjeldende"
+# navigator_plugin_git/branches.py:129
+"~R~ename..." = "~G~i nytt navn..."
+# navigator_plugin_git/branches.py:178
+"New branch" = "Ny gren"
+# navigator_plugin_git/branches.py:206
+"{name} is not merged: its commits would be lost. Delete it anyway?" = "{name} er ikke flettet: commitene ville gå tapt. Slette likevel?"
+# navigator_plugin_git/branches.py:131
+"~D~elete" = "~S~lett"
+# navigator_plugin_git/branches.py:102
+"Branches: {head}" = "Grener: {head}"
+# navigator_plugin_git/branches.py:108
+"Checkout tag or revision" = "Sjekk ut tagg eller revisjon"
+# navigator_plugin_git/branches.py:108
+"~T~ag, branch or commit" = "~T~agg, gren eller commit"
+# navigator_plugin_git/branches.py:161
+"{name} is not a valid branch name" = "{name} er ikke et gyldig navn på en gren"
+# navigator_plugin_git/branches.py:102
+"no commit yet" = "ingen commit ennå"
+# navigator_plugin_git/branches.py:180
+"Creating {ref}" = "Oppretter {ref}"
+# navigator_plugin_git/branches.py:185
+"Merging {ref}" = "Fletter {ref}"
+# navigator_plugin_git/branches.py:191
+"Merging {ref} stopped on conflicts. Resolve them, stage the files and commit." = "Flettingen av {ref} stoppet på konflikter. Løs dem, klargjør filene og commit."
+# navigator_plugin_git/branches.py:200, navigator_plugin_git/branches.py:209
+"Deleting {ref}" = "Sletter {ref}"
+# navigator_plugin_git/branches.py:138, navigator_plugin_git/branches.py:141, navigator_plugin_git/branches.py:110
+"Checking out {ref}" = "Sjekker ut {ref}"
+# navigator_plugin_git/branches.py:147
+"Rename branch" = "Gi grenen nytt navn"
+# navigator_plugin_git/branches.py:147
+"~N~ew name" = "~N~ytt navn"
+# navigator_plugin_git/branches.py:196
+"Delete the branch {name}?" = "Slette grenen {name}?"
+# navigator_plugin_git/branches.py:151
+"Renaming {ref}" = "Gir {ref} nytt navn"
+# navigator_plugin_git/commands.py:32
+"Git branches" = "Git-grener"
+# navigator_plugin_git/commands.py:51
+"Show diff" = "Vis diff"
+# navigator_plugin_git/commands.py:57
+"Stage" = "Klargjør"
+# navigator_plugin_git/commands.py:63
+"Stage all" = "Klargjør alle"
+# navigator_plugin_git/commands.py:69
+"Unstage all" = "Fjern alle"
+# navigator_plugin_git/commands.py:75, navigator_plugin_git/commit_window/commit_window.py:271
+"Rollback" = "Tilbakestill"
+# navigator_plugin_git/commands.py:81
+"Commit" = "Commit"
+# navigator_plugin_git/commands.py:87
+"Edit message" = "Rediger melding"
+# navigator_plugin_git/commands.py:93
+"Edit" = "Rediger"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Subject" = "Emne"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Author" = "Forfatter"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Date" = "Dato"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Hash" = "Hash"
+# navigator_plugin_git/commit_window/commit_window.py:269
+"Undo the changes to {names}? They are lost." = ["Angre endringene i {names}? De går tapt.", "Angre endringene i {n} filer ({names})? De går tapt."]
+# navigator_plugin_git/commit_window/commit_window.py:125
+"detached HEAD" = "frakoblet HEAD"
+# navigator_plugin_git/commit_window/commit_window.py:53
+"Git commit: {name}" = "Git-commit: {name}"
+# navigator_plugin_git/commit_window/commit_window.py:129
+"{branch}: nothing to commit" = "{branch}: ingenting å committe"
+# navigator_plugin_git/commit_window/commit_window.py:133
+"{n} not staged" = ["{n} ikke klargjort", "{n} ikke klargjort"]
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+"nothing" = "ingenting"
+# navigator_plugin_git/commit_window/commit_window.py:315
+"Committed {sha}" = "Committet {sha}"
+# navigator_plugin_git/commit_window/commit_window.py:131
+"{branch}: {n} staged" = ["{branch}: {n} klargjort", "{branch}: {n} klargjort"]
+# navigator_plugin_git/commit_window/commit_window.py:227, navigator_plugin_git/commit_window/commit_window.py:233
+"index:{path}" = "indeks:{path}"
+# navigator_plugin_git/file_list/file_list.py:54
+"File" = "Fil"
+# navigator_plugin_git/file_list/file_list.py:36
+"Staged" = "Klargjort"
+# navigator_plugin_git/file_list/file_list.py:36
+"Changes" = "Endringer"
+# navigator_plugin_git/file_list/file_list.py:36
+"Conflicts" = "Konflikter"
+# navigator_plugin_git/file_list/file_list.py:37
+"Untracked" = "Ikke sporet"
+# navigator_plugin_git/git_diff.py:29
+"Diff {left} with {right}" = "Diff {left} mot {right}"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commits" = "Ingen commits"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commit matches the filter" = "Ingen commit passer filteret"
+# navigator_plugin_git/log_window/log_window.py:67
+"Git log: {what}" = "Git-logg: {what}"

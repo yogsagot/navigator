@@ -172,7 +172,9 @@ class LogWindow(Window, _Component):
 
         self.filter_caption.x = _bind(lambda _o: self.tree_width + 2)    # log_window.nml:71
         self.filter_caption.y = 1    # log_window.nml:72
-        self.filter_caption.width = 8    # log_window.nml:73
+        self.filter_caption.width = _bind(    # log_window.nml:73
+            lambda _o: self.caption_width(_o.text) + 1
+        )
         self.filter_caption.text = _bind(    # log_window.nml:74
             lambda _o: _tr('~F~ilter'),
             yielding=True,

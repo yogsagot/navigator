@@ -1,0 +1,62 @@
+[meta]
+name = "Русский"
+
+[strings]
+# navigator_plugin_mines/mines_window/mines_window.nml:14, navigator_plugin_mines/__init__.py:26, navigator_plugin_mines/__init__.py:57 ...
+"Mines" = "Сапёр"
+# navigator_plugin_mines/mines_window/mines_window.nml:47
+"~G~ame" = "~И~гра"
+# navigator_plugin_mines/mines_window/mines_window.nml:49
+"~N~ew" = "~Н~овый"
+# navigator_plugin_mines/mines_window/mines_window.nml:50
+"~B~est times" = "~Л~учшее время"
+# navigator_plugin_mines/mines_window/mines_window.nml:51
+"~S~etup" = "~О~пции"
+# navigator_plugin_mines/setup_dialog/setup_dialog.nml:12
+"Setup game" = "Настройка игры"
+# navigator_plugin_mines/setup_dialog/setup_dialog.nml:19
+"~F~ield" = "~П~оле"
+# navigator_plugin_mines/setup_dialog/setup_dialog.nml:28
+"~B~eginner: 9 × 9, 10 mines" = "~Н~овичок: 9 × 9, 10 мин"
+# navigator_plugin_mines/setup_dialog/setup_dialog.nml:28
+"~I~ntermediate: 16 × 16, 40 mines" = "~Л~юбитель: 16 × 16, 40 мин"
+# navigator_plugin_mines/setup_dialog/setup_dialog.nml:28
+"~E~xpert: 30 × 16, 99 mines" = "~Э~ксперт: 30 × 16, 99 мин"
+# navigator_plugin_mines/setup_dialog/setup_dialog.nml:28
+"C~u~stom:" = "~О~собое:"
+# navigator_plugin_mines/setup_dialog/setup_dialog.nml:35
+"~W~idth" = "~Ш~ирина"
+# navigator_plugin_mines/setup_dialog/setup_dialog.nml:43
+"~H~eight" = "~В~ысота"
+# navigator_plugin_mines/setup_dialog/setup_dialog.nml:51
+"~M~ines" = "~М~ины"
+# navigator_plugin_mines/setup_dialog/setup_dialog.nml:60
+"~Q~uestion marks" = "~З~наки вопроса"
+# navigator_plugin_mines/setup_dialog/setup_dialog.nml:61
+"A flag's second right-click makes it a question mark" = "Второй щелчок правой кнопкой по флажку делает его знаком вопроса"
+# navigator_plugin_mines/__init__.py:60
+"M~i~nes" = "~С~апёр"
+# navigator_plugin_mines/commands.py:15
+"New game" = "Заново"
+# navigator_plugin_mines/commands.py:19
+"Best times" = "Лучшее время"
+# navigator_plugin_mines/commands.py:23
+"Setup" = "Настр."
+# navigator_plugin_mines/mines_window/mines_window.py:24
+"{width}×{height}, {n} mine" = ["{width}×{height}, {n} мина", "{width}×{height}, {n} мины", "{width}×{height}, {n} мин"]
+# navigator_plugin_mines/mines_window/mines_window.py:21
+"Beginner" = "Новичок"
+# navigator_plugin_mines/mines_window/mines_window.py:21
+"Intermediate" = "Любитель"
+# navigator_plugin_mines/mines_window/mines_window.py:21
+"Expert" = "Эксперт"
+# navigator_plugin_mines/mines_window/mines_window.py:54
+"Mines: {field}" = "Сапёр: {field}"
+# navigator_plugin_mines/mines_window/mines_window.py:60
+"Mines left {left}   Time {time}" = "Осталось мин {left}   Время {time}"
+# navigator_plugin_mines/mines_window/mines_window.py:75
+"Boom!  F2 plays again" = "Бум!  F2 — заново"
+# navigator_plugin_mines/mines_window/mines_window.py:77
+"Cleared in {time}!" = "Разминировано за {time}!"
+# navigator_plugin_mines/mines_window/mines_window.py:101
+"Best Times: {field}" = "Лучшее время: {field}"

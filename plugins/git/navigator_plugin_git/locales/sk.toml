@@ -1,0 +1,198 @@
+[meta]
+name = "Slovenčina"
+
+[strings]
+# navigator_plugin_git/commit_window/commit_window.nml:28, navigator_plugin_git/__init__.py:166, navigator_plugin_git/commands.py:26
+"Git commit" = "Git commit"
+# navigator_plugin_git/commit_window/commit_window.nml:79
+"~M~essage" = "~S~práva"
+# navigator_plugin_git/commit_window/commit_window.nml:95
+"~A~mend" = "~O~praviť"
+# navigator_plugin_git/commit_window/commit_window.nml:96
+"Change the last commit instead of making a new one" = "Zmeniť posledný commit namiesto vytvorenia nového"
+# navigator_plugin_git/commit_window/commit_window.nml:100, navigator_plugin_git/commit_window/commit_window.nml:155
+"~C~ommit" = "~C~ommit"
+# navigator_plugin_git/commit_window/commit_window.nml:111
+"Me~s~sage..." = "Sp~r~áva..."
+# navigator_plugin_git/commit_window/commit_window.nml:118
+"Write the whole message in the editor" = "Napísať celú správu v editore"
+# navigator_plugin_git/commit_window/commit_window.nml:122
+"~R~ollback..." = "~V~rátiť..."
+# navigator_plugin_git/commit_window/commit_window.nml:129
+"Undo the changes to the file under the cursor" = "Vrátiť zmeny súboru pod kurzorom"
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+"~G~it" = "~G~it"
+# navigator_plugin_git/commit_window/commit_window.nml:144
+"Stage, compare and commit the work tree's changes" = "Pripraviť, porovnať a zapísať zmeny pracovného stromu"
+# navigator_plugin_git/commit_window/commit_window.nml:145, navigator_plugin_git/log_window/log_window.nml:118
+"~R~e-read" = "Načí~t~ať znova"
+# navigator_plugin_git/commit_window/commit_window.nml:147
+"~S~tage or unstage" = "~P~ripraviť / odobrať"
+# navigator_plugin_git/commit_window/commit_window.nml:148
+"Stage ~a~ll" = "Pripraviť vš~e~tko"
+# navigator_plugin_git/commit_window/commit_window.nml:149
+"~U~nstage all" = "~O~dobrať všetko"
+# navigator_plugin_git/commit_window/commit_window.nml:150, navigator_plugin_git/log_window/log_window.nml:120
+"~D~iff" = "~R~ozdiely"
+# navigator_plugin_git/commit_window/commit_window.nml:151
+"~E~dit file" = "~U~praviť súbor"
+# navigator_plugin_git/commit_window/commit_window.nml:152
+"R~o~llback..." = "Vrát~i~ť..."
+# navigator_plugin_git/commit_window/commit_window.nml:154
+"~M~essage..." = "~S~práva..."
+# navigator_plugin_git/commit_window/commit_window.nml:157
+"Lo~g~" = "~H~istória"
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+"~B~ranches..." = "Vetv~y~..."
+# navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
+"Git log" = "História Git"
+# navigator_plugin_git/log_window/log_window.nml:74
+"~F~ilter" = "~F~ilter"
+# navigator_plugin_git/log_window/log_window.nml:84
+"Show only the commits whose subject, author or hash holds this" = "Zobraziť len commity, ktorých predmet, autor alebo hash obsahuje tento text"
+# navigator_plugin_git/log_window/log_window.nml:117
+"The repository's history, branches and changes" = "História, vetvy a zmeny repozitára"
+# navigator_plugin_git/log_window/log_window.nml:119
+"~A~ll branches" = "Vš~e~tky vetvy"
+# navigator_plugin_git/log_window/log_window.nml:121
+"The file under the cursor beside its version before the commit" = "Súbor pod kurzorom vedľa jeho verzie pred commitom"
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+"~C~ommit..." = "~C~ommit..."
+# navigator_plugin_git/settings_page/settings_page.nml:22
+"~C~ommits read at a time" = "~C~ommitov načítaných naraz"
+# navigator_plugin_git/settings_page/settings_page.nml:34
+"Draw the commit ~g~raph" = "Kresliť ~g~raf commitov"
+# navigator_plugin_git/settings_page/settings_page.nml:43
+"Open the Log on ~a~ll branches" = "Otvárať históriu ~v~šetkých vetiev"
+# navigator_plugin_git/__init__.py:69
+"The git command is not installed" = "Príkaz git nie je nainštalovaný"
+# navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
+"The active panel is not in a git repository" = "Aktívny panel nie je v repozitári git"
+# navigator_plugin_git/__init__.py:148
+"Git: ~h~istory of this file" = "Git: ~h~istória tohto súboru"
+# navigator_plugin_git/__init__.py:185
+"~L~og" = "Zázna~m~"
+# navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
+"Git" = "Git"
+# navigator_plugin_git/branch_tree/branch_tree.py:43, navigator_plugin_git/commands.py:45
+"All branches" = "Všetky vetvy"
+# navigator_plugin_git/branch_tree/branch_tree.py:37
+"Local" = "Miestne"
+# navigator_plugin_git/branch_tree/branch_tree.py:39
+"Remotes" = "Vzdialené"
+# navigator_plugin_git/branch_tree/branch_tree.py:42
+"Tags" = "Tagy"
+# navigator_plugin_git/branch_tree/branch_tree.py:35
+"HEAD ({branch})" = "HEAD ({branch})"
+# navigator_plugin_git/branches.py:88
+"~N~ew branch..." = "~N~ová vetva..."
+# navigator_plugin_git/branches.py:89
+"Checkout ~t~ag or revision..." = "Prepnúť na ~t~ag alebo revíziu..."
+# navigator_plugin_git/branches.py:125
+"~N~ew branch from..." = "~N~ová vetva z..."
+# navigator_plugin_git/branches.py:91
+"Local branches" = "Miestne vetvy"
+# navigator_plugin_git/branches.py:91
+"Remote branches" = "Vzdialené vetvy"
+# navigator_plugin_git/branches.py:124
+"~C~heckout" = "~P~repnúť"
+# navigator_plugin_git/branches.py:127
+"~M~erge into current" = "~Z~lúčiť do aktuálnej"
+# navigator_plugin_git/branches.py:129
+"~R~ename..." = "Pr~e~menovať..."
+# navigator_plugin_git/branches.py:178
+"New branch" = "Nová vetva"
+# navigator_plugin_git/branches.py:206
+"{name} is not merged: its commits would be lost. Delete it anyway?" = "{name} nie je zlúčená: jej commity by sa stratili. Napriek tomu odstrániť?"
+# navigator_plugin_git/branches.py:131
+"~D~elete" = "Odstr~á~niť"
+# navigator_plugin_git/branches.py:102
+"Branches: {head}" = "Vetvy: {head}"
+# navigator_plugin_git/branches.py:108
+"Checkout tag or revision" = "Prepnúť na tag alebo revíziu"
+# navigator_plugin_git/branches.py:108
+"~T~ag, branch or commit" = "~T~ag, vetva alebo commit"
+# navigator_plugin_git/branches.py:161
+"{name} is not a valid branch name" = "{name} nie je platný názov vetvy"
+# navigator_plugin_git/branches.py:102
+"no commit yet" = "zatiaľ žiadny commit"
+# navigator_plugin_git/branches.py:180
+"Creating {ref}" = "Vytváranie {ref}"
+# navigator_plugin_git/branches.py:185
+"Merging {ref}" = "Zlučovanie {ref}"
+# navigator_plugin_git/branches.py:191
+"Merging {ref} stopped on conflicts. Resolve them, stage the files and commit." = "Zlučovanie {ref} sa zastavilo na konfliktoch. Vyriešte ich, pripravte súbory a zapíšte commit."
+# navigator_plugin_git/branches.py:200, navigator_plugin_git/branches.py:209
+"Deleting {ref}" = "Odstraňovanie {ref}"
+# navigator_plugin_git/branches.py:138, navigator_plugin_git/branches.py:141, navigator_plugin_git/branches.py:110
+"Checking out {ref}" = "Prepínanie na {ref}"
+# navigator_plugin_git/branches.py:147
+"Rename branch" = "Premenovať vetvu"
+# navigator_plugin_git/branches.py:147
+"~N~ew name" = "~N~ový názov"
+# navigator_plugin_git/branches.py:196
+"Delete the branch {name}?" = "Odstrániť vetvu {name}?"
+# navigator_plugin_git/branches.py:151
+"Renaming {ref}" = "Premenovanie {ref}"
+# navigator_plugin_git/commands.py:32
+"Git branches" = "Vetvy Git"
+# navigator_plugin_git/commands.py:51
+"Show diff" = "Zobraziť rozdiely"
+# navigator_plugin_git/commands.py:57
+"Stage" = "Pripraviť"
+# navigator_plugin_git/commands.py:63
+"Stage all" = "Pripraviť všetko"
+# navigator_plugin_git/commands.py:69
+"Unstage all" = "Odobrať všetko"
+# navigator_plugin_git/commands.py:75, navigator_plugin_git/commit_window/commit_window.py:271
+"Rollback" = "Vrátiť"
+# navigator_plugin_git/commands.py:81
+"Commit" = "Commit"
+# navigator_plugin_git/commands.py:87
+"Edit message" = "Upraviť správu"
+# navigator_plugin_git/commands.py:93
+"Edit" = "Uprav"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Subject" = "Predmet"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Author" = "Autor"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Date" = "Dátum"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Hash" = "Hash"
+# navigator_plugin_git/commit_window/commit_window.py:269
+"Undo the changes to {names}? They are lost." = ["Vrátiť zmeny v {names}? Stratia sa.", "Vrátiť zmeny v {names}? Stratia sa.", "Vrátiť zmeny v {names}? Stratia sa."]
+# navigator_plugin_git/commit_window/commit_window.py:125
+"detached HEAD" = "odpojený HEAD"
+# navigator_plugin_git/commit_window/commit_window.py:53
+"Git commit: {name}" = "Git commit: {name}"
+# navigator_plugin_git/commit_window/commit_window.py:129
+"{branch}: nothing to commit" = "{branch}: nič na zapísanie"
+# navigator_plugin_git/commit_window/commit_window.py:133
+"{n} not staged" = ["{n} nepripravený", "{n} nepripravené", "{n} nepripravených"]
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+"nothing" = "nič"
+# navigator_plugin_git/commit_window/commit_window.py:315
+"Committed {sha}" = "Zapísaný commit {sha}"
+# navigator_plugin_git/commit_window/commit_window.py:131
+"{branch}: {n} staged" = ["{branch}: {n} pripravený", "{branch}: {n} pripravené", "{branch}: {n} pripravených"]
+# navigator_plugin_git/commit_window/commit_window.py:227, navigator_plugin_git/commit_window/commit_window.py:233
+"index:{path}" = "index:{path}"
+# navigator_plugin_git/file_list/file_list.py:54
+"File" = "Súbor"
+# navigator_plugin_git/file_list/file_list.py:36
+"Staged" = "Pripravené"
+# navigator_plugin_git/file_list/file_list.py:36
+"Changes" = "Zmeny"
+# navigator_plugin_git/file_list/file_list.py:36
+"Conflicts" = "Konflikty"
+# navigator_plugin_git/file_list/file_list.py:37
+"Untracked" = "Nesledované"
+# navigator_plugin_git/git_diff.py:29
+"Diff {left} with {right}" = "Rozdiely {left} a {right}"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commits" = "Žiadne commity"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commit matches the filter" = "Filtru nezodpovedá žiadny commit"
+# navigator_plugin_git/log_window/log_window.py:67
+"Git log: {what}" = "História Git: {what}"

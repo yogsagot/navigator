@@ -1,0 +1,72 @@
+[meta]
+name = "Ελληνικά"
+
+[strings]
+# navigator_plugin_cron/cron_window/cron_window.nml:17, navigator_plugin_cron/__init__.py:82, navigator_plugin_cron/__init__.py:79 ...
+"Cron Jobs and Timers" = "Εργασίες cron και χρονόμετρα"
+# navigator_plugin_cron/cron_window/cron_window.nml:55
+"~N~ew" = "~Ν~έο"
+# navigator_plugin_cron/cron_window/cron_window.nml:65, navigator_plugin_cron/cron_window/cron_window.nml:109
+"~E~dit" = "Επεξε~ρ~γ."
+# navigator_plugin_cron/cron_window/cron_window.nml:76, navigator_plugin_cron/cron_window/cron_window.nml:110
+"~L~og" = "~Η~μερολόγιο"
+# navigator_plugin_cron/cron_window/cron_window.nml:86
+"~R~un now" = "~Ε~κτέλεση τώρα"
+# navigator_plugin_cron/cron_window/cron_window.nml:104
+"~C~ron" = "~C~ron"
+# navigator_plugin_cron/cron_window/cron_window.nml:106
+"~R~e-read" = "Α~ν~ανέωση"
+# navigator_plugin_cron/cron_window/cron_window.nml:108
+"~N~ew job..." = "Νέα ~ε~ργασία..."
+# navigator_plugin_cron/cron_window/cron_window.nml:111
+"R~u~n now" = "Εκτέλεση ~τ~ώρα"
+# navigator_plugin_cron/__init__.py:34
+"The crontab command is not installed" = "Η εντολή crontab δεν είναι εγκατεστημένη"
+# navigator_plugin_cron/__init__.py:37
+"crontab failed" = "Το crontab απέτυχε"
+# navigator_plugin_cron/__init__.py:63
+"Cron ~j~obs and timers..." = "Εργασίες ~c~ron και χρονόμετρα..."
+# navigator_plugin_cron/__init__.py:82
+"Crontab installed" = "Το crontab εγκαταστάθηκε"
+# navigator_plugin_cron/__init__.py:80
+"cron did not take the crontab:\n{reason}" = "Το cron δεν δέχτηκε το crontab:\n{reason}"
+# navigator_plugin_cron/commands.py:11
+"Cron jobs and timers" = "Εργασίες cron και χρονόμετρα"
+# navigator_plugin_cron/commands.py:17
+"Edit crontab" = "Επεξ. crontab"
+# navigator_plugin_cron/commands.py:23
+"New cron job" = "Νέα εργασία"
+# navigator_plugin_cron/commands.py:29
+"Timer's journal" = "Ημερολόγιο"
+# navigator_plugin_cron/commands.py:35, navigator_plugin_cron/cron_window/cron_window.py:172, navigator_plugin_cron/cron_window/cron_window.py:161
+"Run now" = "Εκτέλεση"
+# navigator_plugin_cron/cron_list.py:30
+"Schedule" = "Χρονοδιάγραμμα"
+# navigator_plugin_cron/cron_list.py:30
+"User" = "Χρήστης"
+# navigator_plugin_cron/cron_list.py:30
+"From" = "Προέλευση"
+# navigator_plugin_cron/cron_list.py:30
+"Command" = "Εντολή"
+# navigator_plugin_cron/cron_list.py:34
+"timer" = "χρονόμετρο"
+# navigator_plugin_cron/cron_list.py:36
+"(yours)" = "(δικό σας)"
+# navigator_plugin_cron/cron_list.py:50
+"Last run: {when}" = "Τελευταία εκτέλεση: {when}"
+# navigator_plugin_cron/cron_window/cron_window.py:60
+"Reading..." = "Ανάγνωση..."
+# navigator_plugin_cron/cron_window/cron_window.py:80
+"{n} timer" = ["{n} χρονόμετρο", "{n} χρονόμετρα"]
+# navigator_plugin_cron/cron_window/cron_window.py:79
+"{n} cron job" = ["{n} εργασία cron", "{n} εργασίες cron"]
+# navigator_plugin_cron/cron_window/cron_window.py:147
+"cron writes what its jobs do to the system log, or mails it to their user" = "Το cron γράφει την έξοδο των εργασιών του στο ημερολόγιο συστήματος ή τη στέλνει με email στον χρήστη τους"
+# navigator_plugin_cron/cron_window/cron_window.py:161
+"On the command line: read it, then press Enter" = "Στη γραμμή εντολών: διαβάστε την και πατήστε Enter"
+# navigator_plugin_cron/cron_window/cron_window.py:172
+"{unit} started" = "Το {unit} ξεκίνησε"
+# navigator_plugin_cron/cron_window/cron_window.py:126
+"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "Το {unit} είναι μονάδα systemd: επεξεργαστείτε τη στο Εργαλεία > Υπηρεσίες (F4)"
+# navigator_plugin_cron/cron_window/cron_window.py:167
+"{unit} could not be started: {reason}" = "Το {unit} δεν ήταν δυνατό να ξεκινήσει: {reason}"

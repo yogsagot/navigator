@@ -1,0 +1,34 @@
+[meta]
+name = "ไทย"
+
+[strings]
+# navigator_plugin_backups/__init__.py:73
+"Open as ~b~ackup repository" = "เปิดเป็นคลังสำรองข้อมูล(~B~)"
+# navigator_plugin_backups/__init__.py:91, navigator_plugin_backups/__init__.py:93
+"restic repository" = "คลัง restic"
+# navigator_plugin_backups/__init__.py:92
+"r~e~stic repository..." = "คลัง restic(~E~)..."
+# navigator_plugin_backups/__init__.py:95, navigator_plugin_backups/__init__.py:97
+"borg repository" = "คลัง borg"
+# navigator_plugin_backups/__init__.py:96
+"b~o~rg repository..." = "คลัง borg(~O~)..."
+# navigator_plugin_backups/__init__.py:50
+"~R~epository" = "คลัง(~R~)"
+# navigator_plugin_backups/borg.py:34
+"Reading borg repositories needs the borg command (borgbackup)" = "การอ่านคลัง borg ต้องใช้คำสั่ง borg (borgbackup)"
+# navigator_plugin_backups/borg.py:114
+"Not in the archive" = "ไม่อยู่ในไฟล์บีบอัด"
+# navigator_plugin_backups/borg.py:65
+"borg failed ({status})" = "borg ล้มเหลว ({status})"
+# navigator_plugin_backups/drive.py:216
+"A link inside a backup is not followed" = "ไม่ติดตามลิงก์ภายในข้อมูลสำรอง"
+# navigator_plugin_backups/drive.py:86
+"The {program} command is not installed" = "ไม่ได้ติดตั้งคำสั่ง {program}"
+# navigator_plugin_backups/drive.py:157
+"No snapshot {name}" = "ไม่มีสแนปช็อต {name}"
+# navigator_plugin_backups/restic.py:35
+"Reading restic repositories needs the restic command" = "การอ่านคลัง restic ต้องใช้คำสั่ง restic"
+# navigator_plugin_backups/restic.py:90
+"Not in the snapshot" = "ไม่อยู่ในสแนปช็อต"
+# navigator_plugin_backups/restic.py:52
+"restic failed ({status})" = "restic ล้มเหลว ({status})"

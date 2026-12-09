@@ -1,0 +1,86 @@
+[meta]
+name = "اردو"
+
+[strings]
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:9
+"Setup game" = "کھیل کی ترتیب"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:16
+"~D~ifficulty" = "~م~شکل"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~E~asy: every step is a cell only one digit fits" = "~آ~سان: ہر قدم پر خانے میں صرف ایک ہندسہ"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~M~edium: a digit's last place, too" = "~د~رمیانہ: کسی ہندسے کی آخری جگہ بھی"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~H~ard: more than that" = "م~ش~کل: اس سے زیادہ"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:15, navigator_plugin_sudoku/__init__.py:29, navigator_plugin_sudoku/__init__.py:66 ...
+"Sudoku" = "سوڈوکو"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:74
+"~G~ame" = "کھ~ی~ل"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:76
+"~N~ew puzzle" = "~ن~ئی پہیلی"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:77
+"~H~int" = "~ا~شارہ"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:78
+"Chec~k~" = "~ج~انچ"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:80
+"~U~ndo" = "~و~اپس"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:81
+"~R~edo" = "~د~وبارہ"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:82
+"~P~encil mode" = "~پ~نسل موڈ"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:84
+"~B~est times" = "بہترین او~ق~ات"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:85
+"~S~etup" = "~ت~رتیب"
+# navigator_plugin_sudoku/__init__.py:69
+"Su~d~oku" = "سو~ڈ~وکو"
+# navigator_plugin_sudoku/commands.py:15
+"New puzzle" = "نئی پہیلی"
+# navigator_plugin_sudoku/commands.py:19
+"Hint" = "اشارہ"
+# navigator_plugin_sudoku/commands.py:23
+"Check" = "جانچ"
+# navigator_plugin_sudoku/commands.py:31
+"Redo" = "دوبارہ"
+# navigator_plugin_sudoku/commands.py:35
+"Pencil mode" = "پنسل موڈ"
+# navigator_plugin_sudoku/commands.py:39
+"Best times" = "بہترین اوقات"
+# navigator_plugin_sudoku/commands.py:43
+"Setup" = "ترتیب"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:65, navigator_plugin_sudoku/sudoku_window/sudoku_window.py:51
+"Making a puzzle..." = "پہیلی بن رہی ہے..."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:36
+"Hint: the solution has {digit} here" = "اشارہ: حل میں یہاں {digit} ہے"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:155
+"{n} cell is wrong" = ["{n} خانہ غلط ہے", "{n} خانے غلط ہیں"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:156
+"Nothing wrong so far" = "ابھی تک کچھ غلط نہیں"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:183
+"Solved in {time} with {n} hint: not a best time" = ["{time} میں {n} اشارے سے حل: بہترین وقت نہیں", "{time} میں {n} اشاروں سے حل: بہترین وقت نہیں"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Easy" = "آسان"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Medium" = "درمیانہ"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Hard" = "مشکل"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:29
+"Hint: only {digit} fits this cell" = "اشارہ: اس خانے میں صرف {digit} آتا ہے"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:31
+"Hint: {digit} has no other place in this row" = "اشارہ: اس قطار میں {digit} کی کوئی اور جگہ نہیں"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:33
+"Hint: {digit} has no other place in this column" = "اشارہ: اس کالم میں {digit} کی کوئی اور جگہ نہیں"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:35
+"Hint: {digit} has no other place in this box" = "اشارہ: اس خانے کے بلاک میں {digit} کی کوئی اور جگہ نہیں"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:79
+"Sudoku: {difficulty}" = "سوڈوکو: {difficulty}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:91
+"{n} hint" = ["{n} اشارہ", "{n} اشارے"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:93
+"Pencil" = "پنسل"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:108
+"Notes: {digits}" = "نوٹس: {digits}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:116
+"Solved in {time}!" = "{time} میں حل!"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:202
+"Best Times: {difficulty}" = "بہترین اوقات: {difficulty}"

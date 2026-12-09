@@ -1,0 +1,72 @@
+[meta]
+name = "简体中文"
+
+[strings]
+# navigator_plugin_cron/cron_window/cron_window.nml:17, navigator_plugin_cron/__init__.py:82, navigator_plugin_cron/__init__.py:79 ...
+"Cron Jobs and Timers" = "cron 任务和定时器"
+# navigator_plugin_cron/cron_window/cron_window.nml:55
+"~N~ew" = "新建(~N~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:65, navigator_plugin_cron/cron_window/cron_window.nml:109
+"~E~dit" = "编辑(~E~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:76, navigator_plugin_cron/cron_window/cron_window.nml:110
+"~L~og" = "日志(~L~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:86
+"~R~un now" = "立即运行(~R~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:104
+"~C~ron" = "~C~ron"
+# navigator_plugin_cron/cron_window/cron_window.nml:106
+"~R~e-read" = "刷新(~R~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:108
+"~N~ew job..." = "新建任务(~N~)..."
+# navigator_plugin_cron/cron_window/cron_window.nml:111
+"R~u~n now" = "立即运行(~U~)"
+# navigator_plugin_cron/__init__.py:34
+"The crontab command is not installed" = "未安装 crontab 命令"
+# navigator_plugin_cron/__init__.py:37
+"crontab failed" = "crontab 失败"
+# navigator_plugin_cron/__init__.py:63
+"Cron ~j~obs and timers..." = "cron 任务和定时器(~J~)..."
+# navigator_plugin_cron/__init__.py:82
+"Crontab installed" = "已安装 crontab"
+# navigator_plugin_cron/__init__.py:80
+"cron did not take the crontab:\n{reason}" = "cron 未接受该 crontab：\n{reason}"
+# navigator_plugin_cron/commands.py:11
+"Cron jobs and timers" = "cron 任务和定时器"
+# navigator_plugin_cron/commands.py:17
+"Edit crontab" = "编辑 crontab"
+# navigator_plugin_cron/commands.py:23
+"New cron job" = "新建 cron 任务"
+# navigator_plugin_cron/commands.py:29
+"Timer's journal" = "定时器日志"
+# navigator_plugin_cron/commands.py:35, navigator_plugin_cron/cron_window/cron_window.py:172, navigator_plugin_cron/cron_window/cron_window.py:161
+"Run now" = "立即运行"
+# navigator_plugin_cron/cron_list.py:30
+"Schedule" = "计划"
+# navigator_plugin_cron/cron_list.py:30
+"User" = "用户"
+# navigator_plugin_cron/cron_list.py:30
+"From" = "来源"
+# navigator_plugin_cron/cron_list.py:30
+"Command" = "命令"
+# navigator_plugin_cron/cron_list.py:34
+"timer" = "定时器"
+# navigator_plugin_cron/cron_list.py:36
+"(yours)" = "(您的)"
+# navigator_plugin_cron/cron_list.py:50
+"Last run: {when}" = "上次运行：{when}"
+# navigator_plugin_cron/cron_window/cron_window.py:60
+"Reading..." = "正在读取..."
+# navigator_plugin_cron/cron_window/cron_window.py:80
+"{n} timer" = ["{n} 个定时器"]
+# navigator_plugin_cron/cron_window/cron_window.py:79
+"{n} cron job" = ["{n} 个 cron 任务"]
+# navigator_plugin_cron/cron_window/cron_window.py:147
+"cron writes what its jobs do to the system log, or mails it to their user" = "cron 将任务的输出写入系统日志，或通过邮件发给任务的用户"
+# navigator_plugin_cron/cron_window/cron_window.py:161
+"On the command line: read it, then press Enter" = "已放到命令行：请先阅读，然后按 Enter"
+# navigator_plugin_cron/cron_window/cron_window.py:172
+"{unit} started" = "{unit} 已启动"
+# navigator_plugin_cron/cron_window/cron_window.py:126
+"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} 是 systemd 单元：请在 工具 > 服务 (F4) 中编辑"
+# navigator_plugin_cron/cron_window/cron_window.py:167
+"{unit} could not be started: {reason}" = "无法启动 {unit}：{reason}"

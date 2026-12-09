@@ -1,0 +1,86 @@
+[meta]
+name = "Беларуская"
+
+[strings]
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:9
+"Setup game" = "Налады гульні"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:16
+"~D~ifficulty" = "~С~кладанасць"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~E~asy: every step is a cell only one digit fits" = "~Л~ёгкая: кожны крок — клетка для адной лічбы"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~M~edium: a digit's last place, too" = "С~я~рэдняя: і апошняе месца лічбы"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~H~ard: more than that" = "~Ц~яжкая: больш за гэта"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:15, navigator_plugin_sudoku/__init__.py:29, navigator_plugin_sudoku/__init__.py:66 ...
+"Sudoku" = "Судоку"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:74
+"~G~ame" = "~Г~ульня"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:76
+"~N~ew puzzle" = "~Н~овая галаваломка"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:77
+"~H~int" = "~П~адказка"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:78
+"Chec~k~" = "П~р~авярыць"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:80
+"~U~ndo" = "~А~драбіць"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:81
+"~R~edo" = "Па~ў~тарыць"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:82
+"~P~encil mode" = "Ало~в~ак"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:84
+"~B~est times" = "Лепшы ~ч~ас"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:85
+"~S~etup" = "На~л~ады"
+# navigator_plugin_sudoku/__init__.py:69
+"Su~d~oku" = "Су~д~оку"
+# navigator_plugin_sudoku/commands.py:15
+"New puzzle" = "Новая"
+# navigator_plugin_sudoku/commands.py:19
+"Hint" = "Падказка"
+# navigator_plugin_sudoku/commands.py:23
+"Check" = "Праверыць"
+# navigator_plugin_sudoku/commands.py:31
+"Redo" = "Паўтарыць"
+# navigator_plugin_sudoku/commands.py:35
+"Pencil mode" = "Аловак"
+# navigator_plugin_sudoku/commands.py:39
+"Best times" = "Лепшы час"
+# navigator_plugin_sudoku/commands.py:43
+"Setup" = "Налады"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:65, navigator_plugin_sudoku/sudoku_window/sudoku_window.py:51
+"Making a puzzle..." = "Складаецца галаваломка..."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:36
+"Hint: the solution has {digit} here" = "Падказка: у рашэнні тут {digit}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:155
+"{n} cell is wrong" = ["Няправільная {n} клетка", "Няправільныя {n} клеткі", "Няправільных {n} клетак"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:156
+"Nothing wrong so far" = "Пакуль памылак няма"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:183
+"Solved in {time} with {n} hint: not a best time" = ["Рашана за {time} з {n} падказкай: не рэкорд", "Рашана за {time} з {n} падказкамі: не рэкорд", "Рашана за {time} з {n} падказкамі: не рэкорд"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Easy" = "Лёгкі"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Medium" = "Сярэдняя"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Hard" = "Цяжкая"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:29
+"Hint: only {digit} fits this cell" = "Падказка: у гэтую клетку падыходзіць толькі {digit}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:31
+"Hint: {digit} has no other place in this row" = "Падказка: {digit} больш няма куды паставіць у гэтым радку"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:33
+"Hint: {digit} has no other place in this column" = "Падказка: {digit} больш няма куды паставіць у гэтым слупку"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:35
+"Hint: {digit} has no other place in this box" = "Падказка: {digit} больш няма куды паставіць у гэтым блоку"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:79
+"Sudoku: {difficulty}" = "Судоку: {difficulty}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:91
+"{n} hint" = ["{n} падказка", "{n} падказкі", "{n} падказак"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:93
+"Pencil" = "Аловак"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:108
+"Notes: {digits}" = "Нататкі: {digits}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:116
+"Solved in {time}!" = "Рашана за {time}!"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:202
+"Best Times: {difficulty}" = "Лепшы час: {difficulty}"

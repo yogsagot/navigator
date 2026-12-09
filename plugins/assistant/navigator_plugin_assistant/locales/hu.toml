@@ -1,0 +1,116 @@
+[meta]
+name = "Magyar"
+
+[strings]
+# navigator_plugin_assistant/settings_page/settings_page.nml:23
+"~M~odel" = "~M~odell"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~O~pus 5.5" = "Claude ~O~pus 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~S~onnet 5.5" = "Claude ~S~onnet 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~H~aiku 5.5" = "Claude ~H~aiku 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:39
+"~E~ffort" = "~R~áfordítás"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"~L~ow" = "~A~lacsony"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Me~d~ium" = "Köze~p~es"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Hi~g~h" = "Ma~g~as"
+# navigator_plugin_assistant/settings_page/settings_page.nml:57
+"Most of a ~f~ile sent, KiB" = "Fájlból ~e~lküldött legfeljebb, KiB"
+# navigator_plugin_assistant/settings_page/settings_page.nml:69
+"~A~sk before a session's first request" = "Kér~d~és a munkamenet első kérése előtt"
+# navigator_plugin_assistant/settings_page/settings_page.nml:76
+"API ~k~ey..." = "API-~k~ulcs..."
+# navigator_plugin_assistant/__init__.py:71
+"Assistant: explain" = "Asszisztens: magyarázat"
+# navigator_plugin_assistant/__init__.py:72
+"Assistant: summari~z~e" = "Asszisztens: ö~s~szefoglalás"
+# navigator_plugin_assistant/__init__.py:45
+"No file is under the cursor" = "Nincs fájl a kurzor alatt"
+# navigator_plugin_assistant/__init__.py:96, navigator_plugin_assistant/actions.py:38, navigator_plugin_assistant/actions.py:46 ...
+"Assistant" = "Asszisztens"
+# navigator_plugin_assistant/__init__.py:97
+"~E~xplain this file" = "A fájl ~m~agyarázata"
+# navigator_plugin_assistant/__init__.py:98
+"~S~ummarise this file" = "A fájl ö~s~szefoglalása"
+# navigator_plugin_assistant/__init__.py:99
+"~C~ommand from description..." = "~P~arancs leírásból..."
+# navigator_plugin_assistant/__init__.py:106
+"S~u~ggest message (Assistant)..." = "Üzenet ~j~avaslása (Asszisztens)..."
+# navigator_plugin_assistant/actions.py:45
+"{what} will be sent to Anthropic's {model}. Go on?" = "{what} elküldésre kerül az Anthropic {model} modelljének. Folytatja?"
+# navigator_plugin_assistant/actions.py:139
+"*The answer was cut short.*" = "*A válasz megszakadt.*"
+# navigator_plugin_assistant/actions.py:168
+"Asking for a command" = "Parancs kérése"
+# navigator_plugin_assistant/actions.py:196
+"Nothing is staged" = "Nincs semmi előkészítve"
+# navigator_plugin_assistant/actions.py:207
+"Writing a commit message" = "Commit-üzenet írása"
+# navigator_plugin_assistant/actions.py:111
+"{name} is bigger than {limit} KiB. Send only its first {limit} KiB?" = "A(z) {name} nagyobb, mint {limit} KiB. Csak az első {limit} KiB-ot küldi el?"
+# navigator_plugin_assistant/actions.py:119
+"Only the first {limit} KiB of the file are sent." = "Csak a fájl első {limit} KiB-ja kerül elküldésre."
+# navigator_plugin_assistant/actions.py:123
+"Summarising {name}" = "Összefoglalás: {name}"
+# navigator_plugin_assistant/actions.py:123
+"Explaining {name}" = "Magyarázat: {name}"
+# navigator_plugin_assistant/actions.py:160
+"What you typed, the directory's path and the name of your shell" = "Amit beírt, a könyvtár útvonala és a héj neve"
+# navigator_plugin_assistant/actions.py:178
+"Not run: read it, then press Enter" = "Nincs futtatva: olvassa el, majd nyomja meg az Entert"
+# navigator_plugin_assistant/actions.py:199
+"The staged changes are bigger than {limit} KiB. Send only their first {limit} KiB?" = "Az előkészített változások nagyobbak, mint {limit} KiB. Csak az első {limit} KiB-ot küldi el?"
+# navigator_plugin_assistant/actions.py:108
+"{name} is not a text file" = "A(z) {name} nem szövegfájl"
+# navigator_plugin_assistant/actions.py:173
+"No single command came back:" = "Nem egyetlen parancs érkezett vissza:"
+# navigator_plugin_assistant/actions.py:156, navigator_plugin_assistant/commands.py:23
+"Command from description" = "Parancs leírásból"
+# navigator_plugin_assistant/actions.py:157
+"~W~hat should the command do?" = "~M~it csináljon a parancs?"
+# navigator_plugin_assistant/actions.py:115
+"{name} ({size} bytes)" = "{name} ({size} bájt)"
+# navigator_plugin_assistant/actions.py:203
+"The staged changes ({size} bytes)" = "Az előkészített változások ({size} bájt)"
+# navigator_plugin_assistant/client.py:42
+"The anthropic package is not installed: pip install anthropic" = "Az anthropic csomag nincs telepítve: pip install anthropic"
+# navigator_plugin_assistant/client.py:117, navigator_plugin_assistant/client.py:115
+"The answer was not what was asked for" = "A válasz nem az volt, amit kértünk"
+# navigator_plugin_assistant/client.py:82
+"Anthropic refused the API key: set one in Options > Settings > Assistant" = "Az Anthropic elutasította az API-kulcsot: adjon meg egyet itt: Beállítások > Beállítások > Asszisztens"
+# navigator_plugin_assistant/client.py:104
+"The model declined to answer." = "A modell nem volt hajlandó válaszolni."
+# navigator_plugin_assistant/client.py:99
+"No API key: set one in Options > Settings > Assistant" = "Nincs API-kulcs: adjon meg egyet itt: Beállítások > Beállítások > Asszisztens"
+# navigator_plugin_assistant/client.py:84
+"The API key may not use {model}" = "Az API-kulcs nem használhatja ezt: {model}"
+# navigator_plugin_assistant/client.py:87
+"Too many requests: try again in {seconds} seconds" = "Túl sok kérés: próbálja újra {seconds} másodperc múlva"
+# navigator_plugin_assistant/client.py:90
+"Anthropic did not take the request: {reason}" = "Az Anthropic nem fogadta el a kérést: {reason}"
+# navigator_plugin_assistant/client.py:92
+"Anthropic's service failed ({status}): try again later" = "Az Anthropic szolgáltatása hibát adott ({status}): próbálja újra később"
+# navigator_plugin_assistant/client.py:95
+"Anthropic's service cannot be reached: {reason}" = "Az Anthropic szolgáltatása nem érhető el: {reason}"
+# navigator_plugin_assistant/commands.py:11
+"Explain this file" = "A fájl magyarázata"
+# navigator_plugin_assistant/commands.py:17
+"Summarise this file" = "A fájl összefoglalása"
+# navigator_plugin_assistant/settings_page/settings_page.py:28
+"No key: the SDK's own login is used, if there is one" = "Nincs kulcs: az SDK saját bejelentkezése használatos, ha van"
+# navigator_plugin_assistant/settings_page/settings_page.py:25
+"The key is in the keyring" = "A kulcs a kulcstartóban van"
+# navigator_plugin_assistant/settings_page/settings_page.py:26
+"The key is ANTHROPIC_API_KEY's" = "A kulcs az ANTHROPIC_API_KEY-ből jön"
+# navigator_plugin_assistant/settings_page/settings_page.py:27
+"The key is in navigator.ini, as plain text" = "A kulcs a navigator.ini-ben van, sima szövegként"
+# navigator_plugin_assistant/settings_page/settings_page.py:40
+"Anthropic API key (empty: none)" = "Anthropic API-kulcs (üres: nincs)"
+# navigator_plugin_assistant/settings_page/settings_page.py:41, navigator_plugin_assistant/settings_page/settings_page.py:49
+"API key" = "API-kulcs"
+# navigator_plugin_assistant/settings_page/settings_page.py:49
+"The keyring would not keep it: {reason}" = "A kulcstartó nem tárolta: {reason}"

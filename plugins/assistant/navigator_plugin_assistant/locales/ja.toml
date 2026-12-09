@@ -1,0 +1,116 @@
+[meta]
+name = "日本語"
+
+[strings]
+# navigator_plugin_assistant/settings_page/settings_page.nml:23
+"~M~odel" = "モデル(~M~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~O~pus 5.5" = "Claude ~O~pus 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~S~onnet 5.5" = "Claude ~S~onnet 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~H~aiku 5.5" = "Claude ~H~aiku 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:39
+"~E~ffort" = "思考量(~E~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"~L~ow" = "低(~L~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Me~d~ium" = "中(~D~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Hi~g~h" = "高(~G~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:57
+"Most of a ~f~ile sent, KiB" = "送信するファイルの上限、KiB(~F~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:69
+"~A~sk before a session's first request" = "セッション最初の要求の前に確認(~A~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:76
+"API ~k~ey..." = "API キー(~K~)..."
+# navigator_plugin_assistant/__init__.py:71
+"Assistant: explain" = "アシスタント: 説明"
+# navigator_plugin_assistant/__init__.py:72
+"Assistant: summari~z~e" = "アシスタント: 要約(~Z~)"
+# navigator_plugin_assistant/__init__.py:45
+"No file is under the cursor" = "カーソル位置にファイルがありません"
+# navigator_plugin_assistant/__init__.py:96, navigator_plugin_assistant/actions.py:38, navigator_plugin_assistant/actions.py:46 ...
+"Assistant" = "アシスタント"
+# navigator_plugin_assistant/__init__.py:97
+"~E~xplain this file" = "このファイルを説明(~E~)"
+# navigator_plugin_assistant/__init__.py:98
+"~S~ummarise this file" = "このファイルを要約(~S~)"
+# navigator_plugin_assistant/__init__.py:99
+"~C~ommand from description..." = "説明からコマンド(~C~)..."
+# navigator_plugin_assistant/__init__.py:106
+"S~u~ggest message (Assistant)..." = "メッセージを提案 (アシスタント)(~U~)..."
+# navigator_plugin_assistant/actions.py:45
+"{what} will be sent to Anthropic's {model}. Go on?" = "{what}を Anthropic の {model} に送信します。続けますか?"
+# navigator_plugin_assistant/actions.py:139
+"*The answer was cut short.*" = "*回答は途中で打ち切られました。*"
+# navigator_plugin_assistant/actions.py:168
+"Asking for a command" = "コマンドを問い合わせ中"
+# navigator_plugin_assistant/actions.py:196
+"Nothing is staged" = "ステージされたものはありません"
+# navigator_plugin_assistant/actions.py:207
+"Writing a commit message" = "コミットメッセージを作成中"
+# navigator_plugin_assistant/actions.py:111
+"{name} is bigger than {limit} KiB. Send only its first {limit} KiB?" = "{name} は {limit} KiB を超えています。先頭の {limit} KiB だけ送信しますか?"
+# navigator_plugin_assistant/actions.py:119
+"Only the first {limit} KiB of the file are sent." = "ファイルの先頭 {limit} KiB だけが送信されます。"
+# navigator_plugin_assistant/actions.py:123
+"Summarising {name}" = "{name} を要約中"
+# navigator_plugin_assistant/actions.py:123
+"Explaining {name}" = "{name} を説明中"
+# navigator_plugin_assistant/actions.py:160
+"What you typed, the directory's path and the name of your shell" = "入力した内容、ディレクトリのパス、シェルの名前"
+# navigator_plugin_assistant/actions.py:178
+"Not run: read it, then press Enter" = "未実行: 内容を確認してから Enter を押してください"
+# navigator_plugin_assistant/actions.py:199
+"The staged changes are bigger than {limit} KiB. Send only their first {limit} KiB?" = "ステージされた変更は {limit} KiB を超えています。先頭の {limit} KiB だけ送信しますか?"
+# navigator_plugin_assistant/actions.py:108
+"{name} is not a text file" = "{name} はテキストファイルではありません"
+# navigator_plugin_assistant/actions.py:173
+"No single command came back:" = "単一のコマンドが返されませんでした:"
+# navigator_plugin_assistant/actions.py:156, navigator_plugin_assistant/commands.py:23
+"Command from description" = "説明からコマンド"
+# navigator_plugin_assistant/actions.py:157
+"~W~hat should the command do?" = "コマンドに何をさせますか?(~W~)"
+# navigator_plugin_assistant/actions.py:115
+"{name} ({size} bytes)" = "{name} ({size} バイト)"
+# navigator_plugin_assistant/actions.py:203
+"The staged changes ({size} bytes)" = "ステージされた変更 ({size} バイト)"
+# navigator_plugin_assistant/client.py:42
+"The anthropic package is not installed: pip install anthropic" = "anthropic パッケージがインストールされていません: pip install anthropic"
+# navigator_plugin_assistant/client.py:117, navigator_plugin_assistant/client.py:115
+"The answer was not what was asked for" = "回答が要求した形式ではありませんでした"
+# navigator_plugin_assistant/client.py:82
+"Anthropic refused the API key: set one in Options > Settings > Assistant" = "Anthropic が API キーを拒否しました: 設定 > 設定 > アシスタント で設定してください"
+# navigator_plugin_assistant/client.py:104
+"The model declined to answer." = "モデルは回答を断りました。"
+# navigator_plugin_assistant/client.py:99
+"No API key: set one in Options > Settings > Assistant" = "API キーがありません: 設定 > 設定 > アシスタント で設定してください"
+# navigator_plugin_assistant/client.py:84
+"The API key may not use {model}" = "この API キーでは {model} を使用できません"
+# navigator_plugin_assistant/client.py:87
+"Too many requests: try again in {seconds} seconds" = "要求が多すぎます: {seconds} 秒後にやり直してください"
+# navigator_plugin_assistant/client.py:90
+"Anthropic did not take the request: {reason}" = "Anthropic が要求を受け付けませんでした: {reason}"
+# navigator_plugin_assistant/client.py:92
+"Anthropic's service failed ({status}): try again later" = "Anthropic のサービスでエラーが発生しました ({status}): 後でやり直してください"
+# navigator_plugin_assistant/client.py:95
+"Anthropic's service cannot be reached: {reason}" = "Anthropic のサービスに接続できません: {reason}"
+# navigator_plugin_assistant/commands.py:11
+"Explain this file" = "ファイルを説明"
+# navigator_plugin_assistant/commands.py:17
+"Summarise this file" = "ファイルを要約"
+# navigator_plugin_assistant/settings_page/settings_page.py:28
+"No key: the SDK's own login is used, if there is one" = "キーなし: SDK 自身のログインがあればそれを使用します"
+# navigator_plugin_assistant/settings_page/settings_page.py:25
+"The key is in the keyring" = "キーはキーリングにあります"
+# navigator_plugin_assistant/settings_page/settings_page.py:26
+"The key is ANTHROPIC_API_KEY's" = "キーは ANTHROPIC_API_KEY のものです"
+# navigator_plugin_assistant/settings_page/settings_page.py:27
+"The key is in navigator.ini, as plain text" = "キーは navigator.ini に平文で保存されています"
+# navigator_plugin_assistant/settings_page/settings_page.py:40
+"Anthropic API key (empty: none)" = "Anthropic API キー (空: なし)"
+# navigator_plugin_assistant/settings_page/settings_page.py:41, navigator_plugin_assistant/settings_page/settings_page.py:49
+"API key" = "API キー"
+# navigator_plugin_assistant/settings_page/settings_page.py:49
+"The keyring would not keep it: {reason}" = "キーリングに保存できませんでした: {reason}"

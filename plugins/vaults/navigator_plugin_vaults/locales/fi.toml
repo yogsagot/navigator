@@ -1,0 +1,50 @@
+[meta]
+name = "Suomi"
+
+[strings]
+# navigator_plugin_vaults/__init__.py:40
+"Vaults" = "Holvit"
+# navigator_plugin_vaults/__init__.py:242, navigator_plugin_vaults/__init__.py:276, navigator_plugin_vaults/commands.py:17
+"Lock vault" = "Lukitse holvi"
+# navigator_plugin_vaults/__init__.py:80
+"En~c~rypted vaults" = "~S~alatut holvit"
+# navigator_plugin_vaults/__init__.py:81
+"~O~pen vault..." = "~A~vaa holvi..."
+# navigator_plugin_vaults/__init__.py:82
+"~L~ock vault" = "~L~ukitse holvi"
+# navigator_plugin_vaults/__init__.py:83
+"Lock ~a~ll" = "Lukitse ~k~aikki"
+# navigator_plugin_vaults/__init__.py:133
+"Put the cursor on a vault, or go into its directory" = "Vie kohdistin holvin kohdalle tai mene sen hakemistoon"
+# navigator_plugin_vaults/__init__.py:140
+"No vault is open" = "Yhtään holvia ei ole avattu"
+# navigator_plugin_vaults/__init__.py:284
+"Locked" = "Lukittu"
+# navigator_plugin_vaults/__init__.py:154
+"Open vault..." = "Avaa holvi..."
+# navigator_plugin_vaults/__init__.py:210
+"Opened at {where}" = "Avattu kohteeseen {where}"
+# navigator_plugin_vaults/__init__.py:146
+"Vault: {name}" = "Holvi: {name}"
+# navigator_plugin_vaults/__init__.py:186
+"Wrong password for {name}. Try again:" = "Väärä salasana kohteelle {name}. Yritä uudelleen:"
+# navigator_plugin_vaults/__init__.py:187
+"Password of {name}:" = "Kohteen {name} salasana:"
+# navigator_plugin_vaults/__init__.py:188, navigator_plugin_vaults/__init__.py:201, navigator_plugin_vaults/commands.py:11
+"Open vault" = "Avaa holvi"
+# navigator_plugin_vaults/__init__.py:196
+"Opening vault" = "Avataan holvia"
+# navigator_plugin_vaults/__init__.py:276
+"Cannot lock {name}: {reason}" = "Kohdetta {name} ei voi lukita: {reason}"
+# navigator_plugin_vaults/__init__.py:201
+"Cannot open {name}: {reason}" = "Kohdetta {name} ei voi avata: {reason}"
+# navigator_plugin_vaults/commands.py:23
+"Lock all vaults" = "Lukitse kaikki holvit"
+# navigator_plugin_vaults/tools.py:67
+"Opening a {kind} vault needs the {program} command (package {package})" = "{kind}-holvin avaaminen vaatii komennon {program} (paketti {package})"
+# navigator_plugin_vaults/tools.py:70
+"Opening a {kind} vault needs FUSE (package fuse3)" = "{kind}-holvin avaaminen vaatii FUSE:n (paketti fuse3)"
+# navigator_plugin_vaults/tools.py:82
+"failed ({status})" = "epäonnistui ({status})"
+# navigator_plugin_vaults/tools.py:95
+"{path} holds no cryfs.config" = "Kohteessa {path} ei ole tiedostoa cryfs.config"

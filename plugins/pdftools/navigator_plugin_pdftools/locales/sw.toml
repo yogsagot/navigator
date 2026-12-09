@@ -1,0 +1,106 @@
+[meta]
+name = "Kiswahili"
+
+[strings]
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:13, navigator_plugin_pdftools/__init__.py:123
+"Merge PDF Files" = "Unganisha Faili za PDF"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:21
+"~F~iles, in this order" = "~F~aili, kwa mpangilio huu"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:38
+"Move ~u~p" = "Sogeza ~j~uu"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:46
+"Move ~d~own" = "Sogeza ~c~hini"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:55
+"~N~ew file" = "Faili ~m~pya"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:12, navigator_plugin_pdftools/__init__.py:175
+"Rotate Pages" = "Zungusha Kurasa"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:22
+"~P~ages (1-3,5,8-)" = "~K~urasa (1-3,5,8-)"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:29
+"~T~urn" = "~Z~ungusha"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"90 degrees ~c~lockwise" = "Digrii 90 ~s~aa"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"~1~80 degrees" = "Digrii ~1~80"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"90 degrees ~a~nticlockwise" = "Digrii 90 ki~n~yume saa"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:46
+"~R~eplace the original" = "~B~adilisha asili"
+# navigator_plugin_pdftools/__init__.py:49
+"PDF files are worked on on this computer's disk only" = "Faili za PDF hushughulikiwa kwenye diski ya kompyuta hii tu"
+# navigator_plugin_pdftools/__init__.py:51
+"Select two PDF files or more" = "Chagua faili mbili za PDF au zaidi"
+# navigator_plugin_pdftools/__init__.py:53
+"No PDF file is selected" = "Hakuna faili ya PDF iliyochaguliwa"
+# navigator_plugin_pdftools/__init__.py:229
+"PDF: rotate pages..." = "PDF: zungusha kurasa..."
+# navigator_plugin_pdftools/__init__.py:230
+"PDF: extract pages..." = "PDF: toa kurasa..."
+# navigator_plugin_pdftools/__init__.py:133
+"Split into Pages" = "Gawanya kuwa Kurasa"
+# navigator_plugin_pdftools/__init__.py:154, navigator_plugin_pdftools/__init__.py:140
+"Extract Pages" = "Toa Kurasa"
+# navigator_plugin_pdftools/__init__.py:200, navigator_plugin_pdftools/__init__.py:182, navigator_plugin_pdftools/__init__.py:185 ...
+"Encrypt PDF" = "Simba PDF kwa fiche"
+# navigator_plugin_pdftools/__init__.py:221, navigator_plugin_pdftools/__init__.py:212, navigator_plugin_pdftools/commands.py:41
+"Decrypt PDF" = "Fumbua PDF"
+# navigator_plugin_pdftools/__init__.py:245
+"PD~F~ tools" = "Zana za ~P~DF"
+# navigator_plugin_pdftools/__init__.py:189
+"The passwords differ" = "Manenosiri hayalingani"
+# navigator_plugin_pdftools/__init__.py:193
+"The cryptography package is not installed: the PDF is locked with RC4, which is weak. Install cryptography for AES-256." = "Kifurushi cha cryptography hakijasakinishwa: PDF imefungwa kwa RC4, ambayo ni dhaifu. Sakinisha cryptography kwa AES-256."
+# navigator_plugin_pdftools/__init__.py:209
+"None of the selected PDF files is encrypted" = "Hakuna faili ya PDF iliyochaguliwa iliyosimbwa"
+# navigator_plugin_pdftools/__init__.py:246
+"~M~erge..." = "~U~nganisha..."
+# navigator_plugin_pdftools/__init__.py:246
+"~S~plit into pages" = "~G~awanya kuwa kurasa"
+# navigator_plugin_pdftools/__init__.py:247
+"~E~xtract pages..." = "~T~oa kurasa..."
+# navigator_plugin_pdftools/__init__.py:247
+"~R~otate pages..." = "~Z~ungusha kurasa..."
+# navigator_plugin_pdftools/__init__.py:248
+"E~n~crypt..." = "~S~imba..."
+# navigator_plugin_pdftools/__init__.py:248
+"~D~ecrypt..." = "~F~umbua..."
+# navigator_plugin_pdftools/__init__.py:108
+"{n} file written" = ["Faili {n} imeandikwa", "Faili {n} zimeandikwa"]
+# navigator_plugin_pdftools/__init__.py:182
+"Password to open the PDF with" = "Nenosiri la kufungua PDF"
+# navigator_plugin_pdftools/__init__.py:185
+"The same password again" = "Nenosiri hilo hilo tena"
+# navigator_plugin_pdftools/__init__.py:62
+"PDF tools" = "Zana za PDF"
+# navigator_plugin_pdftools/__init__.py:141
+"~P~ages to extract (1-3,5,8-)" = "~K~urasa za kutoa (1-3,5,8-)"
+# navigator_plugin_pdftools/__init__.py:212
+"Password of the selected PDF files" = "Nenosiri la faili za PDF zilizochaguliwa"
+# navigator_plugin_pdftools/__init__.py:211
+"Password of {name}" = "Nenosiri la {name}"
+# navigator_plugin_pdftools/commands.py:11
+"Merge PDF files" = "Unganisha faili za PDF"
+# navigator_plugin_pdftools/commands.py:17
+"Split PDF into pages" = "Gawanya PDF kuwa kurasa"
+# navigator_plugin_pdftools/commands.py:23
+"Extract PDF pages" = "Toa kurasa za PDF"
+# navigator_plugin_pdftools/commands.py:29
+"Rotate PDF pages" = "Zungusha kurasa za PDF"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.py:35
+"Give the new file a name" = "Ipe faili mpya jina"
+# navigator_plugin_pdftools/pdfops.py:206
+"Pages turn by 90, 180 or 270 degrees" = "Kurasa huzunguka kwa digrii 90, 180 au 270"
+# navigator_plugin_pdftools/pdfops.py:229
+"Give a password" = "Toa nenosiri"
+# navigator_plugin_pdftools/pdfops.py:62
+"{text} is not a page or a range of pages" = "{text} si ukurasa wala safu ya kurasa"
+# navigator_plugin_pdftools/pdfops.py:69
+"{text}: the document has pages 1 to {count}" = "{text}: hati ina kurasa 1 hadi {count}"
+# navigator_plugin_pdftools/pdfops.py:98
+"{name} is not a PDF that can be read: {reason}" = "{name} si PDF inayosomeka: {reason}"
+# navigator_plugin_pdftools/pdfops.py:108
+"Wrong password for {name}" = "Nenosiri si sahihi kwa {name}"
+# navigator_plugin_pdftools/pdfops.py:103
+"{name} is encrypted with AES: install cryptography to open it" = "{name} imesimbwa kwa AES: sakinisha cryptography kuifungua"
+# navigator_plugin_pdftools/pdfops.py:107
+"{name} needs a password: decrypt it first" = "{name} inahitaji nenosiri: ifumbue kwanza"

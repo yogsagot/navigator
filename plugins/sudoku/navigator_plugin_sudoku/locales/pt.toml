@@ -1,0 +1,86 @@
+[meta]
+name = "Português"
+
+[strings]
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:9
+"Setup game" = "Configurar jogo"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:16
+"~D~ifficulty" = "~D~ificuldade"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~E~asy: every step is a cell only one digit fits" = "~F~ácil: cada casa só aceita um dígito"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~M~edium: a digit's last place, too" = "~M~édio: também o último lugar de um dígito"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~H~ard: more than that" = "Difí~c~il: mais que isso"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:15, navigator_plugin_sudoku/__init__.py:29, navigator_plugin_sudoku/__init__.py:66 ...
+"Sudoku" = "Sudoku"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:74
+"~G~ame" = "Jo~g~o"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:76
+"~N~ew puzzle" = "~N~ovo sudoku"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:77
+"~H~int" = "D~i~ca"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:78
+"Chec~k~" = "~V~erificar"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:80
+"~U~ndo" = "~D~esfazer"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:81
+"~R~edo" = "R~e~fazer"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:82
+"~P~encil mode" = "Modo ~l~ápis"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:84
+"~B~est times" = "~M~elhores tempos"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:85
+"~S~etup" = "~C~onfigurar"
+# navigator_plugin_sudoku/__init__.py:69
+"Su~d~oku" = "Sud~o~ku"
+# navigator_plugin_sudoku/commands.py:15
+"New puzzle" = "Novo sudoku"
+# navigator_plugin_sudoku/commands.py:19
+"Hint" = "Dica"
+# navigator_plugin_sudoku/commands.py:23
+"Check" = "Verificar"
+# navigator_plugin_sudoku/commands.py:31
+"Redo" = "Refazer"
+# navigator_plugin_sudoku/commands.py:35
+"Pencil mode" = "Modo lápis"
+# navigator_plugin_sudoku/commands.py:39
+"Best times" = "Melhores tempos"
+# navigator_plugin_sudoku/commands.py:43
+"Setup" = "Config"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:65, navigator_plugin_sudoku/sudoku_window/sudoku_window.py:51
+"Making a puzzle..." = "Criando um sudoku..."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:36
+"Hint: the solution has {digit} here" = "Dica: a solução tem {digit} aqui"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:155
+"{n} cell is wrong" = ["{n} casa está errada", "{n} casas estão erradas"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:156
+"Nothing wrong so far" = "Nada errado até agora"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:183
+"Solved in {time} with {n} hint: not a best time" = ["Resolvido em {time} com {n} dica: não conta como recorde", "Resolvido em {time} com {n} dicas: não conta como recorde"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Easy" = "Fácil"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Medium" = "Médio"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Hard" = "Difícil"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:29
+"Hint: only {digit} fits this cell" = "Dica: só {digit} cabe nesta casa"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:31
+"Hint: {digit} has no other place in this row" = "Dica: {digit} não tem outro lugar nesta linha"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:33
+"Hint: {digit} has no other place in this column" = "Dica: {digit} não tem outro lugar nesta coluna"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:35
+"Hint: {digit} has no other place in this box" = "Dica: {digit} não tem outro lugar neste bloco"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:79
+"Sudoku: {difficulty}" = "Sudoku: {difficulty}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:91
+"{n} hint" = ["{n} dica", "{n} dicas"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:93
+"Pencil" = "Lápis"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:108
+"Notes: {digits}" = "Notas: {digits}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:116
+"Solved in {time}!" = "Resolvido em {time}!"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:202
+"Best Times: {difficulty}" = "Melhores tempos: {difficulty}"

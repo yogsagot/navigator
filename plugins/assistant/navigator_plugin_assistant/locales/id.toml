@@ -1,0 +1,116 @@
+[meta]
+name = "Bahasa Indonesia"
+
+[strings]
+# navigator_plugin_assistant/settings_page/settings_page.nml:23
+"~M~odel" = "~M~odel"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~O~pus 5.5" = "Claude ~O~pus 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~S~onnet 5.5" = "Claude ~S~onnet 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~H~aiku 5.5" = "Claude ~H~aiku 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:39
+"~E~ffort" = "~U~paya"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"~L~ow" = "~R~endah"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Me~d~ium" = "Se~d~ang"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Hi~g~h" = "~T~inggi"
+# navigator_plugin_assistant/settings_page/settings_page.nml:57
+"Most of a ~f~ile sent, KiB" = "Maks. ~b~erkas dikirim, KiB"
+# navigator_plugin_assistant/settings_page/settings_page.nml:69
+"~A~sk before a session's first request" = "T~a~nya sebelum permintaan pertama sesi"
+# navigator_plugin_assistant/settings_page/settings_page.nml:76
+"API ~k~ey..." = "~K~unci API..."
+# navigator_plugin_assistant/__init__.py:71
+"Assistant: explain" = "Asisten: jelaskan"
+# navigator_plugin_assistant/__init__.py:72
+"Assistant: summari~z~e" = "Asisten: ring~k~as"
+# navigator_plugin_assistant/__init__.py:45
+"No file is under the cursor" = "Tidak ada berkas di bawah kursor"
+# navigator_plugin_assistant/__init__.py:96, navigator_plugin_assistant/actions.py:38, navigator_plugin_assistant/actions.py:46 ...
+"Assistant" = "Asisten"
+# navigator_plugin_assistant/__init__.py:97
+"~E~xplain this file" = "~J~elaskan berkas ini"
+# navigator_plugin_assistant/__init__.py:98
+"~S~ummarise this file" = "~R~ingkas berkas ini"
+# navigator_plugin_assistant/__init__.py:99
+"~C~ommand from description..." = "~P~erintah dari deskripsi..."
+# navigator_plugin_assistant/__init__.py:106
+"S~u~ggest message (Assistant)..." = "Sar~a~nkan pesan (Asisten)..."
+# navigator_plugin_assistant/actions.py:45
+"{what} will be sent to Anthropic's {model}. Go on?" = "{what} akan dikirim ke {model} milik Anthropic. Lanjutkan?"
+# navigator_plugin_assistant/actions.py:139
+"*The answer was cut short.*" = "*Jawaban terpotong.*"
+# navigator_plugin_assistant/actions.py:168
+"Asking for a command" = "Meminta perintah"
+# navigator_plugin_assistant/actions.py:196
+"Nothing is staged" = "Tidak ada yang di-stage"
+# navigator_plugin_assistant/actions.py:207
+"Writing a commit message" = "Menulis pesan commit"
+# navigator_plugin_assistant/actions.py:111
+"{name} is bigger than {limit} KiB. Send only its first {limit} KiB?" = "{name} lebih besar dari {limit} KiB. Kirim hanya {limit} KiB pertama?"
+# navigator_plugin_assistant/actions.py:119
+"Only the first {limit} KiB of the file are sent." = "Hanya {limit} KiB pertama dari berkas yang dikirim."
+# navigator_plugin_assistant/actions.py:123
+"Summarising {name}" = "Meringkas {name}"
+# navigator_plugin_assistant/actions.py:123
+"Explaining {name}" = "Menjelaskan {name}"
+# navigator_plugin_assistant/actions.py:160
+"What you typed, the directory's path and the name of your shell" = "Yang Anda ketik, path direktori dan nama shell Anda"
+# navigator_plugin_assistant/actions.py:178
+"Not run: read it, then press Enter" = "Tidak dijalankan: baca dulu, lalu tekan Enter"
+# navigator_plugin_assistant/actions.py:199
+"The staged changes are bigger than {limit} KiB. Send only their first {limit} KiB?" = "Perubahan yang di-stage lebih besar dari {limit} KiB. Kirim hanya {limit} KiB pertama?"
+# navigator_plugin_assistant/actions.py:108
+"{name} is not a text file" = "{name} bukan berkas teks"
+# navigator_plugin_assistant/actions.py:173
+"No single command came back:" = "Tidak ada satu perintah pun yang kembali:"
+# navigator_plugin_assistant/actions.py:156, navigator_plugin_assistant/commands.py:23
+"Command from description" = "Perintah dari deskripsi"
+# navigator_plugin_assistant/actions.py:157
+"~W~hat should the command do?" = "~A~pa yang harus dilakukan perintah?"
+# navigator_plugin_assistant/actions.py:115
+"{name} ({size} bytes)" = "{name} ({size} byte)"
+# navigator_plugin_assistant/actions.py:203
+"The staged changes ({size} bytes)" = "Perubahan yang di-stage ({size} byte)"
+# navigator_plugin_assistant/client.py:42
+"The anthropic package is not installed: pip install anthropic" = "Paket anthropic tidak terpasang: pip install anthropic"
+# navigator_plugin_assistant/client.py:117, navigator_plugin_assistant/client.py:115
+"The answer was not what was asked for" = "Jawaban bukan yang diminta"
+# navigator_plugin_assistant/client.py:82
+"Anthropic refused the API key: set one in Options > Settings > Assistant" = "Anthropic menolak kunci API: atur di Opsi > Pengaturan > Asisten"
+# navigator_plugin_assistant/client.py:104
+"The model declined to answer." = "Model menolak menjawab."
+# navigator_plugin_assistant/client.py:99
+"No API key: set one in Options > Settings > Assistant" = "Tidak ada kunci API: atur di Opsi > Pengaturan > Asisten"
+# navigator_plugin_assistant/client.py:84
+"The API key may not use {model}" = "Kunci API tidak boleh memakai {model}"
+# navigator_plugin_assistant/client.py:87
+"Too many requests: try again in {seconds} seconds" = "Terlalu banyak permintaan: coba lagi dalam {seconds} detik"
+# navigator_plugin_assistant/client.py:90
+"Anthropic did not take the request: {reason}" = "Anthropic tidak menerima permintaan: {reason}"
+# navigator_plugin_assistant/client.py:92
+"Anthropic's service failed ({status}): try again later" = "Layanan Anthropic gagal ({status}): coba lagi nanti"
+# navigator_plugin_assistant/client.py:95
+"Anthropic's service cannot be reached: {reason}" = "Layanan Anthropic tidak dapat dihubungi: {reason}"
+# navigator_plugin_assistant/commands.py:11
+"Explain this file" = "Jelaskan berkas ini"
+# navigator_plugin_assistant/commands.py:17
+"Summarise this file" = "Ringkas berkas ini"
+# navigator_plugin_assistant/settings_page/settings_page.py:28
+"No key: the SDK's own login is used, if there is one" = "Tanpa kunci: login milik SDK dipakai, jika ada"
+# navigator_plugin_assistant/settings_page/settings_page.py:25
+"The key is in the keyring" = "Kunci ada di keyring"
+# navigator_plugin_assistant/settings_page/settings_page.py:26
+"The key is ANTHROPIC_API_KEY's" = "Kunci berasal dari ANTHROPIC_API_KEY"
+# navigator_plugin_assistant/settings_page/settings_page.py:27
+"The key is in navigator.ini, as plain text" = "Kunci ada di navigator.ini, sebagai teks biasa"
+# navigator_plugin_assistant/settings_page/settings_page.py:40
+"Anthropic API key (empty: none)" = "Kunci API Anthropic (kosong: tidak ada)"
+# navigator_plugin_assistant/settings_page/settings_page.py:41, navigator_plugin_assistant/settings_page/settings_page.py:49
+"API key" = "Kunci API"
+# navigator_plugin_assistant/settings_page/settings_page.py:49
+"The keyring would not keep it: {reason}" = "Keyring tidak mau menyimpannya: {reason}"

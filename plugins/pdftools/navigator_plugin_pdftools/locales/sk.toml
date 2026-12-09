@@ -1,0 +1,106 @@
+[meta]
+name = "Slovenčina"
+
+[strings]
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:13, navigator_plugin_pdftools/__init__.py:123
+"Merge PDF Files" = "Zlúčenie súborov PDF"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:21
+"~F~iles, in this order" = "~S~úbory v tomto poradí"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:38
+"Move ~u~p" = "~N~ahor"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:46
+"Move ~d~own" = "Na~d~ol"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:55
+"~N~ew file" = "Nový sú~b~or"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:12, navigator_plugin_pdftools/__init__.py:175
+"Rotate Pages" = "Otočenie strán"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:22
+"~P~ages (1-3,5,8-)" = "~S~trany (1-3,5,8-)"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:29
+"~T~urn" = "~O~točiť"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"90 degrees ~c~lockwise" = "90 stupňov ~d~oprava"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"~1~80 degrees" = "~1~80 stupňov"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"90 degrees ~a~nticlockwise" = "90 stupňov do~ľ~ava"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:46
+"~R~eplace the original" = "~N~ahradiť originál"
+# navigator_plugin_pdftools/__init__.py:49
+"PDF files are worked on on this computer's disk only" = "So súbormi PDF sa pracuje len na disku tohto počítača"
+# navigator_plugin_pdftools/__init__.py:51
+"Select two PDF files or more" = "Vyberte aspoň dva súbory PDF"
+# navigator_plugin_pdftools/__init__.py:53
+"No PDF file is selected" = "Nie je vybraný žiadny súbor PDF"
+# navigator_plugin_pdftools/__init__.py:229
+"PDF: rotate pages..." = "PDF: otočiť strany..."
+# navigator_plugin_pdftools/__init__.py:230
+"PDF: extract pages..." = "PDF: vybrať strany..."
+# navigator_plugin_pdftools/__init__.py:133
+"Split into Pages" = "Rozdelenie na strany"
+# navigator_plugin_pdftools/__init__.py:154, navigator_plugin_pdftools/__init__.py:140
+"Extract Pages" = "Vybratie strán"
+# navigator_plugin_pdftools/__init__.py:200, navigator_plugin_pdftools/__init__.py:182, navigator_plugin_pdftools/__init__.py:185 ...
+"Encrypt PDF" = "Zašifrovať PDF"
+# navigator_plugin_pdftools/__init__.py:221, navigator_plugin_pdftools/__init__.py:212, navigator_plugin_pdftools/commands.py:41
+"Decrypt PDF" = "Dešifrovať PDF"
+# navigator_plugin_pdftools/__init__.py:245
+"PD~F~ tools" = "Nástroje PD~F~"
+# navigator_plugin_pdftools/__init__.py:189
+"The passwords differ" = "Heslá sa líšia"
+# navigator_plugin_pdftools/__init__.py:193
+"The cryptography package is not installed: the PDF is locked with RC4, which is weak. Install cryptography for AES-256." = "Balík cryptography nie je nainštalovaný: PDF je zamknuté slabou šifrou RC4. Pre AES-256 nainštalujte cryptography."
+# navigator_plugin_pdftools/__init__.py:209
+"None of the selected PDF files is encrypted" = "Žiadny z vybraných súborov PDF nie je zašifrovaný"
+# navigator_plugin_pdftools/__init__.py:246
+"~M~erge..." = "~Z~lúčiť..."
+# navigator_plugin_pdftools/__init__.py:246
+"~S~plit into pages" = "~R~ozdeliť na strany"
+# navigator_plugin_pdftools/__init__.py:247
+"~E~xtract pages..." = "~V~ybrať strany..."
+# navigator_plugin_pdftools/__init__.py:247
+"~R~otate pages..." = "~O~točiť strany..."
+# navigator_plugin_pdftools/__init__.py:248
+"E~n~crypt..." = "Za~š~ifrovať..."
+# navigator_plugin_pdftools/__init__.py:248
+"~D~ecrypt..." = "~D~ešifrovať..."
+# navigator_plugin_pdftools/__init__.py:108
+"{n} file written" = ["Zapísaný {n} súbor", "Zapísané {n} súbory", "Zapísaných {n} súborov"]
+# navigator_plugin_pdftools/__init__.py:182
+"Password to open the PDF with" = "Heslo na otvorenie PDF"
+# navigator_plugin_pdftools/__init__.py:185
+"The same password again" = "To isté heslo znova"
+# navigator_plugin_pdftools/__init__.py:62
+"PDF tools" = "Nástroje PDF"
+# navigator_plugin_pdftools/__init__.py:141
+"~P~ages to extract (1-3,5,8-)" = "~S~trany na vybratie (1-3,5,8-)"
+# navigator_plugin_pdftools/__init__.py:212
+"Password of the selected PDF files" = "Heslo vybraných súborov PDF"
+# navigator_plugin_pdftools/__init__.py:211
+"Password of {name}" = "Heslo {name}"
+# navigator_plugin_pdftools/commands.py:11
+"Merge PDF files" = "Zlúčiť súbory PDF"
+# navigator_plugin_pdftools/commands.py:17
+"Split PDF into pages" = "Rozdeliť PDF na strany"
+# navigator_plugin_pdftools/commands.py:23
+"Extract PDF pages" = "Vybrať strany PDF"
+# navigator_plugin_pdftools/commands.py:29
+"Rotate PDF pages" = "Otočiť strany PDF"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.py:35
+"Give the new file a name" = "Zadajte názov nového súboru"
+# navigator_plugin_pdftools/pdfops.py:206
+"Pages turn by 90, 180 or 270 degrees" = "Strany sa otáčajú o 90, 180 alebo 270 stupňov"
+# navigator_plugin_pdftools/pdfops.py:229
+"Give a password" = "Zadajte heslo"
+# navigator_plugin_pdftools/pdfops.py:62
+"{text} is not a page or a range of pages" = "{text} nie je strana ani rozsah strán"
+# navigator_plugin_pdftools/pdfops.py:69
+"{text}: the document has pages 1 to {count}" = "{text}: dokument má strany 1 až {count}"
+# navigator_plugin_pdftools/pdfops.py:98
+"{name} is not a PDF that can be read: {reason}" = "{name} nie je čitateľné PDF: {reason}"
+# navigator_plugin_pdftools/pdfops.py:108
+"Wrong password for {name}" = "Nesprávne heslo pre {name}"
+# navigator_plugin_pdftools/pdfops.py:103
+"{name} is encrypted with AES: install cryptography to open it" = "{name} je zašifrovaný AES: na otvorenie nainštalujte cryptography"
+# navigator_plugin_pdftools/pdfops.py:107
+"{name} needs a password: decrypt it first" = "{name} vyžaduje heslo: najprv ho dešifrujte"

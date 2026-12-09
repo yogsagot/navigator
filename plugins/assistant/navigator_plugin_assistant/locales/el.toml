@@ -1,0 +1,116 @@
+[meta]
+name = "Ελληνικά"
+
+[strings]
+# navigator_plugin_assistant/settings_page/settings_page.nml:23
+"~M~odel" = "~Μ~οντέλο"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~O~pus 5.5" = "Claude ~O~pus 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~S~onnet 5.5" = "Claude ~S~onnet 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~H~aiku 5.5" = "Claude ~H~aiku 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:39
+"~E~ffort" = "~Π~ροσπάθεια"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"~L~ow" = "~Χ~αμηλή"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Me~d~ium" = "Με~σ~αία"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Hi~g~h" = "~Υ~ψηλή"
+# navigator_plugin_assistant/settings_page/settings_page.nml:57
+"Most of a ~f~ile sent, KiB" = "Μέγιστο ~τ~μήμα αρχείου προς αποστολή, KiB"
+# navigator_plugin_assistant/settings_page/settings_page.nml:69
+"~A~sk before a session's first request" = "~Ε~ρώτηση πριν από το πρώτο αίτημα της συνεδρίας"
+# navigator_plugin_assistant/settings_page/settings_page.nml:76
+"API ~k~ey..." = "~Κ~λειδί API..."
+# navigator_plugin_assistant/__init__.py:71
+"Assistant: explain" = "Βοηθός: εξήγηση"
+# navigator_plugin_assistant/__init__.py:72
+"Assistant: summari~z~e" = "Βοηθός: σ~ύ~νοψη"
+# navigator_plugin_assistant/__init__.py:45
+"No file is under the cursor" = "Δεν υπάρχει αρχείο κάτω από τον δρομέα"
+# navigator_plugin_assistant/__init__.py:96, navigator_plugin_assistant/actions.py:38, navigator_plugin_assistant/actions.py:46 ...
+"Assistant" = "Βοηθός"
+# navigator_plugin_assistant/__init__.py:97
+"~E~xplain this file" = "~Ε~ξήγηση αυτού του αρχείου"
+# navigator_plugin_assistant/__init__.py:98
+"~S~ummarise this file" = "~Σ~ύνοψη αυτού του αρχείου"
+# navigator_plugin_assistant/__init__.py:99
+"~C~ommand from description..." = "Ε~ν~τολή από περιγραφή..."
+# navigator_plugin_assistant/__init__.py:106
+"S~u~ggest message (Assistant)..." = "Πρό~τ~αση μηνύματος (Βοηθός)..."
+# navigator_plugin_assistant/actions.py:45
+"{what} will be sent to Anthropic's {model}. Go on?" = "{what} θα σταλεί στο {model} της Anthropic. Συνέχεια;"
+# navigator_plugin_assistant/actions.py:139
+"*The answer was cut short.*" = "*Η απάντηση διακόπηκε.*"
+# navigator_plugin_assistant/actions.py:168
+"Asking for a command" = "Αίτημα για εντολή"
+# navigator_plugin_assistant/actions.py:196
+"Nothing is staged" = "Τίποτα δεν έχει προστεθεί στο ευρετήριο"
+# navigator_plugin_assistant/actions.py:207
+"Writing a commit message" = "Σύνταξη μηνύματος υποβολής"
+# navigator_plugin_assistant/actions.py:111
+"{name} is bigger than {limit} KiB. Send only its first {limit} KiB?" = "Το {name} είναι μεγαλύτερο από {limit} KiB. Αποστολή μόνο των πρώτων {limit} KiB;"
+# navigator_plugin_assistant/actions.py:119
+"Only the first {limit} KiB of the file are sent." = "Στέλνονται μόνο τα πρώτα {limit} KiB του αρχείου."
+# navigator_plugin_assistant/actions.py:123
+"Summarising {name}" = "Σύνοψη του {name}"
+# navigator_plugin_assistant/actions.py:123
+"Explaining {name}" = "Εξήγηση του {name}"
+# navigator_plugin_assistant/actions.py:160
+"What you typed, the directory's path and the name of your shell" = "Ό,τι πληκτρολογήσατε, η διαδρομή του καταλόγου και το όνομα του κελύφους σας"
+# navigator_plugin_assistant/actions.py:178
+"Not run: read it, then press Enter" = "Δεν εκτελέστηκε: διαβάστε την και πατήστε Enter"
+# navigator_plugin_assistant/actions.py:199
+"The staged changes are bigger than {limit} KiB. Send only their first {limit} KiB?" = "Οι αλλαγές στο ευρετήριο είναι μεγαλύτερες από {limit} KiB. Αποστολή μόνο των πρώτων {limit} KiB;"
+# navigator_plugin_assistant/actions.py:108
+"{name} is not a text file" = "Το {name} δεν είναι αρχείο κειμένου"
+# navigator_plugin_assistant/actions.py:173
+"No single command came back:" = "Δεν επιστράφηκε μία μόνο εντολή:"
+# navigator_plugin_assistant/actions.py:156, navigator_plugin_assistant/commands.py:23
+"Command from description" = "Εντολή από περιγραφή"
+# navigator_plugin_assistant/actions.py:157
+"~W~hat should the command do?" = "~Τ~ι πρέπει να κάνει η εντολή;"
+# navigator_plugin_assistant/actions.py:115
+"{name} ({size} bytes)" = "{name} ({size} byte)"
+# navigator_plugin_assistant/actions.py:203
+"The staged changes ({size} bytes)" = "Οι αλλαγές στο ευρετήριο ({size} byte)"
+# navigator_plugin_assistant/client.py:42
+"The anthropic package is not installed: pip install anthropic" = "Το πακέτο anthropic δεν είναι εγκατεστημένο: pip install anthropic"
+# navigator_plugin_assistant/client.py:117, navigator_plugin_assistant/client.py:115
+"The answer was not what was asked for" = "Η απάντηση δεν ήταν αυτή που ζητήθηκε"
+# navigator_plugin_assistant/client.py:82
+"Anthropic refused the API key: set one in Options > Settings > Assistant" = "Η Anthropic απέρριψε το κλειδί API: ορίστε ένα στο Επιλογές > Ρυθμίσεις > Βοηθός"
+# navigator_plugin_assistant/client.py:104
+"The model declined to answer." = "Το μοντέλο αρνήθηκε να απαντήσει."
+# navigator_plugin_assistant/client.py:99
+"No API key: set one in Options > Settings > Assistant" = "Δεν υπάρχει κλειδί API: ορίστε ένα στο Επιλογές > Ρυθμίσεις > Βοηθός"
+# navigator_plugin_assistant/client.py:84
+"The API key may not use {model}" = "Το κλειδί API δεν επιτρέπεται να χρησιμοποιεί το {model}"
+# navigator_plugin_assistant/client.py:87
+"Too many requests: try again in {seconds} seconds" = "Πάρα πολλά αιτήματα: δοκιμάστε ξανά σε {seconds} δευτερόλεπτα"
+# navigator_plugin_assistant/client.py:90
+"Anthropic did not take the request: {reason}" = "Η Anthropic δεν δέχτηκε το αίτημα: {reason}"
+# navigator_plugin_assistant/client.py:92
+"Anthropic's service failed ({status}): try again later" = "Η υπηρεσία της Anthropic απέτυχε ({status}): δοκιμάστε αργότερα"
+# navigator_plugin_assistant/client.py:95
+"Anthropic's service cannot be reached: {reason}" = "Η υπηρεσία της Anthropic δεν είναι προσβάσιμη: {reason}"
+# navigator_plugin_assistant/commands.py:11
+"Explain this file" = "Εξήγηση αρχείου"
+# navigator_plugin_assistant/commands.py:17
+"Summarise this file" = "Σύνοψη αρχείου"
+# navigator_plugin_assistant/settings_page/settings_page.py:28
+"No key: the SDK's own login is used, if there is one" = "Χωρίς κλειδί: χρησιμοποιείται η σύνδεση του ίδιου του SDK, αν υπάρχει"
+# navigator_plugin_assistant/settings_page/settings_page.py:25
+"The key is in the keyring" = "Το κλειδί είναι στην κλειδοθήκη"
+# navigator_plugin_assistant/settings_page/settings_page.py:26
+"The key is ANTHROPIC_API_KEY's" = "Το κλειδί είναι από το ANTHROPIC_API_KEY"
+# navigator_plugin_assistant/settings_page/settings_page.py:27
+"The key is in navigator.ini, as plain text" = "Το κλειδί είναι στο navigator.ini, ως απλό κείμενο"
+# navigator_plugin_assistant/settings_page/settings_page.py:40
+"Anthropic API key (empty: none)" = "Κλειδί API της Anthropic (κενό: κανένα)"
+# navigator_plugin_assistant/settings_page/settings_page.py:41, navigator_plugin_assistant/settings_page/settings_page.py:49
+"API key" = "Κλειδί API"
+# navigator_plugin_assistant/settings_page/settings_page.py:49
+"The keyring would not keep it: {reason}" = "Η κλειδοθήκη δεν το αποθήκευσε: {reason}"

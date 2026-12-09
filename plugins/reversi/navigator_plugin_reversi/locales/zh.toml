@@ -1,0 +1,84 @@
+[meta]
+name = "简体中文"
+
+[strings]
+# navigator_plugin_reversi/reversi_window/reversi_window.nml:13, navigator_plugin_reversi/__init__.py:27, navigator_plugin_reversi/__init__.py:72 ...
+"Reversi" = "黑白棋"
+# navigator_plugin_reversi/reversi_window/reversi_window.nml:64
+"~G~ame" = "游戏(~G~)"
+# navigator_plugin_reversi/reversi_window/reversi_window.nml:66
+"~N~ew" = "新建(~N~)"
+# navigator_plugin_reversi/reversi_window/reversi_window.nml:67
+"~U~ndo" = "撤销(~U~)"
+# navigator_plugin_reversi/reversi_window/reversi_window.nml:69
+"~R~ecord" = "战绩(~R~)"
+# navigator_plugin_reversi/reversi_window/reversi_window.nml:70
+"~S~etup" = "设置(~S~)"
+# navigator_plugin_reversi/setup_dialog/setup_dialog.nml:10
+"Setup game" = "游戏设置"
+# navigator_plugin_reversi/setup_dialog/setup_dialog.nml:17
+"~O~pponent" = "对手(~O~)"
+# navigator_plugin_reversi/setup_dialog/setup_dialog.nml:26
+"The ~c~omputer" = "电脑(~C~)"
+# navigator_plugin_reversi/setup_dialog/setup_dialog.nml:26
+"~A~nother person" = "另一位玩家(~A~)"
+# navigator_plugin_reversi/setup_dialog/setup_dialog.nml:32
+"~S~trength" = "难度(~S~)"
+# navigator_plugin_reversi/setup_dialog/setup_dialog.nml:41
+"~E~asy" = "简单(~E~)"
+# navigator_plugin_reversi/setup_dialog/setup_dialog.nml:41
+"~N~ormal" = "普通(~N~)"
+# navigator_plugin_reversi/setup_dialog/setup_dialog.nml:41
+"S~t~rong" = "困难(~T~)"
+# navigator_plugin_reversi/setup_dialog/setup_dialog.nml:47
+"~Y~ou play" = "您执(~Y~)"
+# navigator_plugin_reversi/setup_dialog/setup_dialog.nml:56
+"~D~ark (moves first)" = "黑 (先行)(~D~)"
+# navigator_plugin_reversi/setup_dialog/setup_dialog.nml:56
+"~L~ight" = "白(~L~)"
+# navigator_plugin_reversi/__init__.py:75
+"Re~v~ersi" = "黑白棋(~V~)"
+# navigator_plugin_reversi/commands.py:15
+"New game" = "新游戏"
+# navigator_plugin_reversi/commands.py:23
+"Results" = "战绩"
+# navigator_plugin_reversi/commands.py:27
+"Setup" = "设置"
+# navigator_plugin_reversi/reversi_window/reversi_window.py:55
+"Reversi: two players" = "黑白棋：双人"
+# navigator_plugin_reversi/reversi_window/reversi_window.py:66
+"Computer" = "电脑"
+# navigator_plugin_reversi/reversi_window/reversi_window.py:66
+"You" = "您"
+# navigator_plugin_reversi/reversi_window/reversi_window.py:26
+"Easy" = "简单"
+# navigator_plugin_reversi/reversi_window/reversi_window.py:26
+"Normal" = "普通"
+# navigator_plugin_reversi/reversi_window/reversi_window.py:26
+"Strong" = "困难"
+# navigator_plugin_reversi/reversi_window/reversi_window.py:65
+"Dark" = "黑"
+# navigator_plugin_reversi/reversi_window/reversi_window.py:65
+"Light" = "白"
+# navigator_plugin_reversi/reversi_window/reversi_window.py:82
+"The computer is thinking..." = "电脑正在思考..."
+# navigator_plugin_reversi/reversi_window/reversi_window.py:57
+"Reversi: {strength}" = "黑白棋：{strength}"
+# navigator_plugin_reversi/reversi_window/reversi_window.py:89
+"Your move" = "轮到您了"
+# navigator_plugin_reversi/reversi_window/reversi_window.py:135
+"A draw, {score}.  F2 plays again" = "平局，{score}。F2 再玩一局"
+# navigator_plugin_reversi/reversi_window/reversi_window.py:80
+"{side} cannot move: passes." = "{side} 无处可下：跳过。"
+# navigator_plugin_reversi/reversi_window/reversi_window.py:137
+"{side} wins, {score}.  F2 plays again" = "{side} 获胜，{score}。F2 再玩一局"
+# navigator_plugin_reversi/reversi_window/reversi_window.py:85
+"{side} to move" = "轮到{side}"
+# navigator_plugin_reversi/reversi_window/reversi_window.py:139
+"The computer wins, {score}.  F2 plays again" = "电脑获胜，{score}。F2 再玩一局"
+# navigator_plugin_reversi/reversi_window/reversi_window.py:141
+"You win, {score}!  F2 plays again" = "您赢了，{score}！ F2 再玩一局"
+# navigator_plugin_reversi/reversi_window/reversi_window.py:161
+"Record Against the Computer" = "对战电脑战绩"
+# navigator_plugin_reversi/reversi_window/reversi_window.py:88
+"The computer played {square}." = "电脑下在 {square}。"

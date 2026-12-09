@@ -1,0 +1,86 @@
+[meta]
+name = "한국어"
+
+[strings]
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:9
+"Setup game" = "게임 설정"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:16
+"~D~ifficulty" = "난이도(~D~)"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~E~asy: every step is a cell only one digit fits" = "쉬움: 모든 단계가 숫자 하나만 들어가는 칸(~E~)"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~M~edium: a digit's last place, too" = "보통: 숫자의 마지막 자리도(~M~)"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~H~ard: more than that" = "어려움: 그 이상(~H~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:15, navigator_plugin_sudoku/__init__.py:29, navigator_plugin_sudoku/__init__.py:66 ...
+"Sudoku" = "스도쿠"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:74
+"~G~ame" = "게임(~G~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:76
+"~N~ew puzzle" = "새 퍼즐(~N~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:77
+"~H~int" = "힌트(~H~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:78
+"Chec~k~" = "검사(~K~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:80
+"~U~ndo" = "실행 취소(~U~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:81
+"~R~edo" = "다시 실행(~R~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:82
+"~P~encil mode" = "연필 모드(~P~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:84
+"~B~est times" = "최고 기록(~B~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:85
+"~S~etup" = "설정(~S~)"
+# navigator_plugin_sudoku/__init__.py:69
+"Su~d~oku" = "스도쿠(~D~)"
+# navigator_plugin_sudoku/commands.py:15
+"New puzzle" = "새 퍼즐"
+# navigator_plugin_sudoku/commands.py:19
+"Hint" = "힌트"
+# navigator_plugin_sudoku/commands.py:23
+"Check" = "검사"
+# navigator_plugin_sudoku/commands.py:31
+"Redo" = "다시 실행"
+# navigator_plugin_sudoku/commands.py:35
+"Pencil mode" = "연필 모드"
+# navigator_plugin_sudoku/commands.py:39
+"Best times" = "최고 기록"
+# navigator_plugin_sudoku/commands.py:43
+"Setup" = "설정"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:65, navigator_plugin_sudoku/sudoku_window/sudoku_window.py:51
+"Making a puzzle..." = "퍼즐을 만드는 중..."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:36
+"Hint: the solution has {digit} here" = "힌트: 정답에서 이곳은 {digit}입니다"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:155
+"{n} cell is wrong" = ["칸 {n}개가 틀렸습니다"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:156
+"Nothing wrong so far" = "지금까지 틀린 곳이 없습니다"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:183
+"Solved in {time} with {n} hint: not a best time" = ["힌트 {n}개로 {time} 만에 풀었습니다: 최고 기록에 들지 않습니다"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Easy" = "쉬움"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Medium" = "보통"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Hard" = "어려움"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:29
+"Hint: only {digit} fits this cell" = "힌트: 이 칸에는 {digit}만 들어갑니다"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:31
+"Hint: {digit} has no other place in this row" = "힌트: 이 행에서 {digit}이(가) 들어갈 다른 곳이 없습니다"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:33
+"Hint: {digit} has no other place in this column" = "힌트: 이 열에서 {digit}이(가) 들어갈 다른 곳이 없습니다"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:35
+"Hint: {digit} has no other place in this box" = "힌트: 이 상자에서 {digit}이(가) 들어갈 다른 곳이 없습니다"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:79
+"Sudoku: {difficulty}" = "스도쿠: {difficulty}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:91
+"{n} hint" = ["힌트 {n}개"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:93
+"Pencil" = "연필"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:108
+"Notes: {digits}" = "메모: {digits}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:116
+"Solved in {time}!" = "{time} 만에 풀었습니다!"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:202
+"Best Times: {difficulty}" = "최고 기록: {difficulty}"

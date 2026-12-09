@@ -1,0 +1,72 @@
+[meta]
+name = "Монгол"
+
+[strings]
+# navigator_plugin_cron/cron_window/cron_window.nml:17, navigator_plugin_cron/__init__.py:82, navigator_plugin_cron/__init__.py:79 ...
+"Cron Jobs and Timers" = "Cron ажлууд ба таймерууд"
+# navigator_plugin_cron/cron_window/cron_window.nml:55
+"~N~ew" = "~Ш~инэ"
+# navigator_plugin_cron/cron_window/cron_window.nml:65, navigator_plugin_cron/cron_window/cron_window.nml:109
+"~E~dit" = "~З~асах"
+# navigator_plugin_cron/cron_window/cron_window.nml:76, navigator_plugin_cron/cron_window/cron_window.nml:110
+"~L~og" = "~Б~үртгэл"
+# navigator_plugin_cron/cron_window/cron_window.nml:86
+"~R~un now" = "Одоо ~а~жиллуулах"
+# navigator_plugin_cron/cron_window/cron_window.nml:104
+"~C~ron" = "~C~ron"
+# navigator_plugin_cron/cron_window/cron_window.nml:106
+"~R~e-read" = "~Д~ахин унших"
+# navigator_plugin_cron/cron_window/cron_window.nml:108
+"~N~ew job..." = "~Ш~инэ ажил..."
+# navigator_plugin_cron/cron_window/cron_window.nml:111
+"R~u~n now" = "Одоо ~а~жиллуулах"
+# navigator_plugin_cron/__init__.py:34
+"The crontab command is not installed" = "crontab тушаал суулгаагүй"
+# navigator_plugin_cron/__init__.py:37
+"crontab failed" = "crontab амжилтгүй"
+# navigator_plugin_cron/__init__.py:63
+"Cron ~j~obs and timers..." = "~C~ron ажлууд ба таймерууд..."
+# navigator_plugin_cron/__init__.py:82
+"Crontab installed" = "Crontab суулгав"
+# navigator_plugin_cron/__init__.py:80
+"cron did not take the crontab:\n{reason}" = "cron crontab-ыг хүлээж авсангүй:\n{reason}"
+# navigator_plugin_cron/commands.py:11
+"Cron jobs and timers" = "Cron ажлууд ба таймерууд"
+# navigator_plugin_cron/commands.py:17
+"Edit crontab" = "Crontab засах"
+# navigator_plugin_cron/commands.py:23
+"New cron job" = "Шинэ cron ажил"
+# navigator_plugin_cron/commands.py:29
+"Timer's journal" = "Таймерын журнал"
+# navigator_plugin_cron/commands.py:35, navigator_plugin_cron/cron_window/cron_window.py:172, navigator_plugin_cron/cron_window/cron_window.py:161
+"Run now" = "Одоо ажиллуулах"
+# navigator_plugin_cron/cron_list.py:30
+"Schedule" = "Хуваарь"
+# navigator_plugin_cron/cron_list.py:30
+"User" = "Хэрэг."
+# navigator_plugin_cron/cron_list.py:30
+"From" = "Эх"
+# navigator_plugin_cron/cron_list.py:30
+"Command" = "Тушаал"
+# navigator_plugin_cron/cron_list.py:34
+"timer" = "таймер"
+# navigator_plugin_cron/cron_list.py:36
+"(yours)" = "(таных)"
+# navigator_plugin_cron/cron_list.py:50
+"Last run: {when}" = "Сүүлд ажилласан: {when}"
+# navigator_plugin_cron/cron_window/cron_window.py:60
+"Reading..." = "Уншиж байна..."
+# navigator_plugin_cron/cron_window/cron_window.py:80
+"{n} timer" = ["{n} таймер", "{n} таймер"]
+# navigator_plugin_cron/cron_window/cron_window.py:79
+"{n} cron job" = ["{n} cron ажил", "{n} cron ажил"]
+# navigator_plugin_cron/cron_window/cron_window.py:147
+"cron writes what its jobs do to the system log, or mails it to their user" = "cron ажлуудынхаа гаралтыг системийн бүртгэлд бичдэг, эсвэл хэрэглэгчид нь шуудангаар илгээдэг"
+# navigator_plugin_cron/cron_window/cron_window.py:161
+"On the command line: read it, then press Enter" = "Тушаалын мөрөнд байна: уншаад Enter дарна уу"
+# navigator_plugin_cron/cron_window/cron_window.py:172
+"{unit} started" = "{unit} эхэллээ"
+# navigator_plugin_cron/cron_window/cron_window.py:126
+"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} нь systemd нэгж: Хэрэгсэл > Үйлчилгээ (F4) хэсэгт засна уу"
+# navigator_plugin_cron/cron_window/cron_window.py:167
+"{unit} could not be started: {reason}" = "{unit}-г эхлүүлж чадсангүй: {reason}"

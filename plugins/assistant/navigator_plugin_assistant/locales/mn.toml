@@ -1,0 +1,116 @@
+[meta]
+name = "Монгол"
+
+[strings]
+# navigator_plugin_assistant/settings_page/settings_page.nml:23
+"~M~odel" = "~З~агвар"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~O~pus 5.5" = "Claude ~O~pus 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~S~onnet 5.5" = "Claude ~S~onnet 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~H~aiku 5.5" = "Claude ~H~aiku 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:39
+"~E~ffort" = "Б~о~долтын түвшин"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"~L~ow" = "~Б~ага"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Me~d~ium" = "~Д~унд"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Hi~g~h" = "~И~х"
+# navigator_plugin_assistant/settings_page/settings_page.nml:57
+"Most of a ~f~ile sent, KiB" = "Илгээх файлын дээд ~х~эмжээ, KiB"
+# navigator_plugin_assistant/settings_page/settings_page.nml:69
+"~A~sk before a session's first request" = "Сессийн эхний хүсэлтийн өмнө ~а~суух"
+# navigator_plugin_assistant/settings_page/settings_page.nml:76
+"API ~k~ey..." = "API ~т~үлхүүр..."
+# navigator_plugin_assistant/__init__.py:71
+"Assistant: explain" = "Туслах: тайлбарлах"
+# navigator_plugin_assistant/__init__.py:72
+"Assistant: summari~z~e" = "Туслах: ~х~ураангуйлах"
+# navigator_plugin_assistant/__init__.py:45
+"No file is under the cursor" = "Курсор дээр файл алга"
+# navigator_plugin_assistant/__init__.py:96, navigator_plugin_assistant/actions.py:38, navigator_plugin_assistant/actions.py:46 ...
+"Assistant" = "Туслах"
+# navigator_plugin_assistant/__init__.py:97
+"~E~xplain this file" = "Энэ файлыг ~т~айлбарлах"
+# navigator_plugin_assistant/__init__.py:98
+"~S~ummarise this file" = "Энэ файлыг ~х~ураангуйлах"
+# navigator_plugin_assistant/__init__.py:99
+"~C~ommand from description..." = "Тайлбараас т~у~шаал..."
+# navigator_plugin_assistant/__init__.py:106
+"S~u~ggest message (Assistant)..." = "Мэдэгдэл с~а~нал болгох (Туслах)..."
+# navigator_plugin_assistant/actions.py:45
+"{what} will be sent to Anthropic's {model}. Go on?" = "{what} Anthropic-ийн {model} руу илгээгдэнэ. Үргэлжлүүлэх үү?"
+# navigator_plugin_assistant/actions.py:139
+"*The answer was cut short.*" = "*Хариулт дутуу тасарсан.*"
+# navigator_plugin_assistant/actions.py:168
+"Asking for a command" = "Тушаал асууж байна"
+# navigator_plugin_assistant/actions.py:196
+"Nothing is staged" = "Бэлтгэсэн зүйл алга"
+# navigator_plugin_assistant/actions.py:207
+"Writing a commit message" = "Коммитын мэдэгдэл бичиж байна"
+# navigator_plugin_assistant/actions.py:111
+"{name} is bigger than {limit} KiB. Send only its first {limit} KiB?" = "{name} {limit} KiB-аас том. Зөвхөн эхний {limit} KiB-ыг илгээх үү?"
+# navigator_plugin_assistant/actions.py:119
+"Only the first {limit} KiB of the file are sent." = "Файлын зөвхөн эхний {limit} KiB илгээгдсэн."
+# navigator_plugin_assistant/actions.py:123
+"Summarising {name}" = "{name}-г хураангуйлж байна"
+# navigator_plugin_assistant/actions.py:123
+"Explaining {name}" = "{name}-г тайлбарлаж байна"
+# navigator_plugin_assistant/actions.py:160
+"What you typed, the directory's path and the name of your shell" = "Таны бичсэн зүйл, хавтасны зам, таны shell-ийн нэр"
+# navigator_plugin_assistant/actions.py:178
+"Not run: read it, then press Enter" = "Ажиллуулаагүй: уншаад Enter дарна уу"
+# navigator_plugin_assistant/actions.py:199
+"The staged changes are bigger than {limit} KiB. Send only their first {limit} KiB?" = "Бэлтгэсэн өөрчлөлтүүд {limit} KiB-аас том. Зөвхөн эхний {limit} KiB-ыг илгээх үү?"
+# navigator_plugin_assistant/actions.py:108
+"{name} is not a text file" = "{name} текст файл биш"
+# navigator_plugin_assistant/actions.py:173
+"No single command came back:" = "Ганц тушаал ирсэнгүй:"
+# navigator_plugin_assistant/actions.py:156, navigator_plugin_assistant/commands.py:23
+"Command from description" = "Тайлбараас тушаал"
+# navigator_plugin_assistant/actions.py:157
+"~W~hat should the command do?" = "Тушаал ~ю~у хийх ёстой вэ?"
+# navigator_plugin_assistant/actions.py:115
+"{name} ({size} bytes)" = "{name} ({size} байт)"
+# navigator_plugin_assistant/actions.py:203
+"The staged changes ({size} bytes)" = "Бэлтгэсэн өөрчлөлтүүд ({size} байт)"
+# navigator_plugin_assistant/client.py:42
+"The anthropic package is not installed: pip install anthropic" = "anthropic багц суулгаагүй: pip install anthropic"
+# navigator_plugin_assistant/client.py:117, navigator_plugin_assistant/client.py:115
+"The answer was not what was asked for" = "Хариулт хүссэн хэлбэрээр ирсэнгүй"
+# navigator_plugin_assistant/client.py:82
+"Anthropic refused the API key: set one in Options > Settings > Assistant" = "Anthropic API түлхүүрийг татгалзсан: Сонголтууд > Тохиргоо > Туслах хэсэгт тохируулна уу"
+# navigator_plugin_assistant/client.py:104
+"The model declined to answer." = "Загвар хариулахаас татгалзсан."
+# navigator_plugin_assistant/client.py:99
+"No API key: set one in Options > Settings > Assistant" = "API түлхүүр алга: Сонголтууд > Тохиргоо > Туслах хэсэгт тохируулна уу"
+# navigator_plugin_assistant/client.py:84
+"The API key may not use {model}" = "Энэ API түлхүүрээр {model}-г ашиглах эрхгүй"
+# navigator_plugin_assistant/client.py:87
+"Too many requests: try again in {seconds} seconds" = "Хэт олон хүсэлт: {seconds} секундын дараа дахин оролдоно уу"
+# navigator_plugin_assistant/client.py:90
+"Anthropic did not take the request: {reason}" = "Anthropic хүсэлтийг хүлээж авсангүй: {reason}"
+# navigator_plugin_assistant/client.py:92
+"Anthropic's service failed ({status}): try again later" = "Anthropic-ийн үйлчилгээ алдаа гаргав ({status}): дараа дахин оролдоно уу"
+# navigator_plugin_assistant/client.py:95
+"Anthropic's service cannot be reached: {reason}" = "Anthropic-ийн үйлчилгээнд холбогдож чадсангүй: {reason}"
+# navigator_plugin_assistant/commands.py:11
+"Explain this file" = "Файлыг тайлбарлах"
+# navigator_plugin_assistant/commands.py:17
+"Summarise this file" = "Файлыг хураангуйлах"
+# navigator_plugin_assistant/settings_page/settings_page.py:28
+"No key: the SDK's own login is used, if there is one" = "Түлхүүргүй: SDK-ийн өөрийн нэвтрэлт байвал түүнийг ашиглана"
+# navigator_plugin_assistant/settings_page/settings_page.py:25
+"The key is in the keyring" = "Түлхүүр keyring-д байна"
+# navigator_plugin_assistant/settings_page/settings_page.py:26
+"The key is ANTHROPIC_API_KEY's" = "Түлхүүр нь ANTHROPIC_API_KEY-ийнх"
+# navigator_plugin_assistant/settings_page/settings_page.py:27
+"The key is in navigator.ini, as plain text" = "Түлхүүр navigator.ini-д ил текстээр байна"
+# navigator_plugin_assistant/settings_page/settings_page.py:40
+"Anthropic API key (empty: none)" = "Anthropic API түлхүүр (хоосон: байхгүй)"
+# navigator_plugin_assistant/settings_page/settings_page.py:41, navigator_plugin_assistant/settings_page/settings_page.py:49
+"API key" = "API түлхүүр"
+# navigator_plugin_assistant/settings_page/settings_page.py:49
+"The keyring would not keep it: {reason}" = "Keyring үүнийг хадгалсангүй: {reason}"

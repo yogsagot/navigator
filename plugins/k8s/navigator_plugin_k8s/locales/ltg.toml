@@ -1,0 +1,26 @@
+[meta]
+name = "Latgaļu volūda"
+
+[strings]
+# navigator_plugin_k8s/__init__.py:33
+"Choose a container: k8s://CONTEXT/NAMESPACE/POD/CONTAINER" = "Izalasit konteineru: k8s://CONTEXT/NAMESPACE/POD/CONTAINER"
+# navigator_plugin_k8s/__init__.py:69
+"Kubernetes pod" = "Kubernetes pods"
+# navigator_plugin_k8s/__init__.py:70
+"~K~ubernetes pod..." = "~K~ubernetes pods..."
+# navigator_plugin_k8s/drive.py:226, navigator_plugin_k8s/kube.py:46
+"The kubectl command is not installed" = "Komanda kubectl nav instalāta"
+# navigator_plugin_k8s/drive.py:73
+"Not inside a container: choose a namespace, a pod and a container" = "Na konteinerī: izalasit nūsaukumvītu, podu i konteineru"
+# navigator_plugin_k8s/drive.py:164
+"Namespaces, pods and containers are not changed here" = "Nūsaukumvītys, podi i konteineri šite nateik maineiti"
+# navigator_plugin_k8s/drive.py:233
+"kubectl knows no context {name}" = "kubectl nazyna konteksta {name}"
+# navigator_plugin_k8s/drive.py:118
+"No pod {name} in {namespace}" = "Nūsaukumvītā {namespace} nav poda {name}"
+# navigator_plugin_k8s/kube.py:39
+"Kubernetes pods need the kubectl command" = "Kubernetes podim vajadzeiga komanda kubectl"
+# navigator_plugin_k8s/kube.py:51
+"kubectl did not answer" = "kubectl naatbiļdēja"
+# navigator_plugin_k8s/kube.py:54
+"kubectl failed ({status})" = "kubectl naizadeve ({status})"

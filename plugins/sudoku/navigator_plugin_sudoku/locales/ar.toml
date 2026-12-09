@@ -1,0 +1,86 @@
+[meta]
+name = "العربية"
+
+[strings]
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:9
+"Setup game" = "إعداد اللعبة"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:16
+"~D~ifficulty" = "ال~ص~عوبة"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~E~asy: every step is a cell only one digit fits" = "~س~هل: كل خطوة خانة لا يناسبها إلا رقم واحد"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~M~edium: a digit's last place, too" = "~م~توسط: والمكان الأخير لرقم أيضًا"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~H~ard: more than that" = "صع~ب~: أكثر من ذلك"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:15, navigator_plugin_sudoku/__init__.py:29, navigator_plugin_sudoku/__init__.py:66 ...
+"Sudoku" = "سودوكو"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:74
+"~G~ame" = "~ل~عبة"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:76
+"~N~ew puzzle" = "لغز ~ج~ديد"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:77
+"~H~int" = "~ت~لميح"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:78
+"Chec~k~" = "ت~ح~قق"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:80
+"~U~ndo" = "تر~ا~جع"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:81
+"~R~edo" = "إعا~د~ة"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:82
+"~P~encil mode" = "وضع ال~ق~لم"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:84
+"~B~est times" = "~أ~فضل الأوقات"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:85
+"~S~etup" = "إ~ع~داد"
+# navigator_plugin_sudoku/__init__.py:69
+"Su~d~oku" = "سو~د~وكو"
+# navigator_plugin_sudoku/commands.py:15
+"New puzzle" = "لغز جديد"
+# navigator_plugin_sudoku/commands.py:19
+"Hint" = "تلميح"
+# navigator_plugin_sudoku/commands.py:23
+"Check" = "تحقق"
+# navigator_plugin_sudoku/commands.py:31
+"Redo" = "إعادة"
+# navigator_plugin_sudoku/commands.py:35
+"Pencil mode" = "وضع القلم"
+# navigator_plugin_sudoku/commands.py:39
+"Best times" = "أفضل الأوقات"
+# navigator_plugin_sudoku/commands.py:43
+"Setup" = "إعداد"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:65, navigator_plugin_sudoku/sudoku_window/sudoku_window.py:51
+"Making a puzzle..." = "إنشاء لغز..."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:36
+"Hint: the solution has {digit} here" = "تلميح: في الحل {digit} هنا"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:155
+"{n} cell is wrong" = ["{n} خانة خاطئة", "خانة واحدة خاطئة", "خانتان خاطئتان", "{n} خانات خاطئة", "{n} خانة خاطئة", "{n} خانة خاطئة"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:156
+"Nothing wrong so far" = "لا شيء خاطئ حتى الآن"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:183
+"Solved in {time} with {n} hint: not a best time" = ["حُلّ في {time} بـ {n} تلميح: ليس أفضل وقت", "حُلّ في {time} بتلميح واحد: ليس أفضل وقت", "حُلّ في {time} بتلميحين: ليس أفضل وقت", "حُلّ في {time} بـ {n} تلميحات: ليس أفضل وقت", "حُلّ في {time} بـ {n} تلميحًا: ليس أفضل وقت", "حُلّ في {time} بـ {n} تلميح: ليس أفضل وقت"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Easy" = "سهل"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Medium" = "متوسط"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Hard" = "صعب"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:29
+"Hint: only {digit} fits this cell" = "تلميح: لا يناسب هذه الخانة إلا {digit}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:31
+"Hint: {digit} has no other place in this row" = "تلميح: لا مكان آخر لـ {digit} في هذا الصف"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:33
+"Hint: {digit} has no other place in this column" = "تلميح: لا مكان آخر لـ {digit} في هذا العمود"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:35
+"Hint: {digit} has no other place in this box" = "تلميح: لا مكان آخر لـ {digit} في هذا المربع"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:79
+"Sudoku: {difficulty}" = "سودوكو: {difficulty}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:91
+"{n} hint" = ["{n} تلميح", "تلميح واحد", "تلميحان", "{n} تلميحات", "{n} تلميحًا", "{n} تلميح"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:93
+"Pencil" = "القلم"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:108
+"Notes: {digits}" = "ملاحظات: {digits}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:116
+"Solved in {time}!" = "حُلّ في {time}!"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:202
+"Best Times: {difficulty}" = "أفضل الأوقات: {difficulty}"

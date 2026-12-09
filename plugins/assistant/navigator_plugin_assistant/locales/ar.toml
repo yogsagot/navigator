@@ -1,0 +1,116 @@
+[meta]
+name = "العربية"
+
+[strings]
+# navigator_plugin_assistant/settings_page/settings_page.nml:23
+"~M~odel" = "ال~ن~موذج"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~O~pus 5.5" = "Claude ~O~pus 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~S~onnet 5.5" = "Claude ~S~onnet 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~H~aiku 5.5" = "Claude ~H~aiku 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:39
+"~E~ffort" = "ال~ج~هد"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"~L~ow" = "~م~نخفض"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Me~d~ium" = "م~ت~وسط"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Hi~g~h" = "~ع~الٍ"
+# navigator_plugin_assistant/settings_page/settings_page.nml:57
+"Most of a ~f~ile sent, KiB" = "أقصى ما ~ي~رسل من الملف، KiB"
+# navigator_plugin_assistant/settings_page/settings_page.nml:69
+"~A~sk before a session's first request" = "~ا~سأل قبل أول طلب في الجلسة"
+# navigator_plugin_assistant/settings_page/settings_page.nml:76
+"API ~k~ey..." = "م~ف~تاح API..."
+# navigator_plugin_assistant/__init__.py:71
+"Assistant: explain" = "المساعد: شرح"
+# navigator_plugin_assistant/__init__.py:72
+"Assistant: summari~z~e" = "المساعد: ~ت~لخيص"
+# navigator_plugin_assistant/__init__.py:45
+"No file is under the cursor" = "لا يوجد ملف تحت المؤشر"
+# navigator_plugin_assistant/__init__.py:96, navigator_plugin_assistant/actions.py:38, navigator_plugin_assistant/actions.py:46 ...
+"Assistant" = "المساعد"
+# navigator_plugin_assistant/__init__.py:97
+"~E~xplain this file" = "~ش~رح هذا الملف"
+# navigator_plugin_assistant/__init__.py:98
+"~S~ummarise this file" = "~ت~لخيص هذا الملف"
+# navigator_plugin_assistant/__init__.py:99
+"~C~ommand from description..." = "~أ~مر من وصف..."
+# navigator_plugin_assistant/__init__.py:106
+"S~u~ggest message (Assistant)..." = "ا~ق~تراح رسالة (المساعد)..."
+# navigator_plugin_assistant/actions.py:45
+"{what} will be sent to Anthropic's {model}. Go on?" = "سيُرسل {what} إلى {model} من Anthropic. هل تتابع؟"
+# navigator_plugin_assistant/actions.py:139
+"*The answer was cut short.*" = "*انقطعت الإجابة.*"
+# navigator_plugin_assistant/actions.py:168
+"Asking for a command" = "طلب أمر"
+# navigator_plugin_assistant/actions.py:196
+"Nothing is staged" = "لا شيء مُجهّز"
+# navigator_plugin_assistant/actions.py:207
+"Writing a commit message" = "كتابة رسالة الإيداع"
+# navigator_plugin_assistant/actions.py:111
+"{name} is bigger than {limit} KiB. Send only its first {limit} KiB?" = "{name} أكبر من {limit} KiB. هل يُرسل أول {limit} KiB منه فقط؟"
+# navigator_plugin_assistant/actions.py:119
+"Only the first {limit} KiB of the file are sent." = "يُرسل أول {limit} KiB من الملف فقط."
+# navigator_plugin_assistant/actions.py:123
+"Summarising {name}" = "تلخيص {name}"
+# navigator_plugin_assistant/actions.py:123
+"Explaining {name}" = "شرح {name}"
+# navigator_plugin_assistant/actions.py:160
+"What you typed, the directory's path and the name of your shell" = "ما كتبته، ومسار المجلد، واسم الصدفة لديك"
+# navigator_plugin_assistant/actions.py:178
+"Not run: read it, then press Enter" = "لم يُنفّذ: اقرأه، ثم اضغط Enter"
+# navigator_plugin_assistant/actions.py:199
+"The staged changes are bigger than {limit} KiB. Send only their first {limit} KiB?" = "التغييرات المجهزة أكبر من {limit} KiB. هل يُرسل أول {limit} KiB منها فقط؟"
+# navigator_plugin_assistant/actions.py:108
+"{name} is not a text file" = "{name} ليس ملفًا نصيًا"
+# navigator_plugin_assistant/actions.py:173
+"No single command came back:" = "لم يعد أمر واحد:"
+# navigator_plugin_assistant/actions.py:156, navigator_plugin_assistant/commands.py:23
+"Command from description" = "أمر من وصف"
+# navigator_plugin_assistant/actions.py:157
+"~W~hat should the command do?" = "~م~اذا يجب أن يفعل الأمر؟"
+# navigator_plugin_assistant/actions.py:115
+"{name} ({size} bytes)" = "{name} ({size} بايت)"
+# navigator_plugin_assistant/actions.py:203
+"The staged changes ({size} bytes)" = "التغييرات المجهزة ({size} بايت)"
+# navigator_plugin_assistant/client.py:42
+"The anthropic package is not installed: pip install anthropic" = "الحزمة anthropic غير مثبتة: pip install anthropic"
+# navigator_plugin_assistant/client.py:117, navigator_plugin_assistant/client.py:115
+"The answer was not what was asked for" = "لم تكن الإجابة ما طُلب"
+# navigator_plugin_assistant/client.py:82
+"Anthropic refused the API key: set one in Options > Settings > Assistant" = "رفضت Anthropic مفتاح API: عيّن مفتاحًا في خيارات > الإعدادات > المساعد"
+# navigator_plugin_assistant/client.py:104
+"The model declined to answer." = "رفض النموذج الإجابة."
+# navigator_plugin_assistant/client.py:99
+"No API key: set one in Options > Settings > Assistant" = "لا يوجد مفتاح API: عيّن مفتاحًا في خيارات > الإعدادات > المساعد"
+# navigator_plugin_assistant/client.py:84
+"The API key may not use {model}" = "لا يحق لمفتاح API استخدام {model}"
+# navigator_plugin_assistant/client.py:87
+"Too many requests: try again in {seconds} seconds" = "طلبات كثيرة جدًا: حاول مجددًا بعد {seconds} ثانية"
+# navigator_plugin_assistant/client.py:90
+"Anthropic did not take the request: {reason}" = "لم تقبل Anthropic الطلب: {reason}"
+# navigator_plugin_assistant/client.py:92
+"Anthropic's service failed ({status}): try again later" = "فشلت خدمة Anthropic ({status}): حاول لاحقًا"
+# navigator_plugin_assistant/client.py:95
+"Anthropic's service cannot be reached: {reason}" = "تعذر الوصول إلى خدمة Anthropic: {reason}"
+# navigator_plugin_assistant/commands.py:11
+"Explain this file" = "شرح هذا الملف"
+# navigator_plugin_assistant/commands.py:17
+"Summarise this file" = "تلخيص هذا الملف"
+# navigator_plugin_assistant/settings_page/settings_page.py:28
+"No key: the SDK's own login is used, if there is one" = "لا مفتاح: يُستخدم تسجيل الدخول الخاص بـ SDK إن وجد"
+# navigator_plugin_assistant/settings_page/settings_page.py:25
+"The key is in the keyring" = "المفتاح في حلقة المفاتيح"
+# navigator_plugin_assistant/settings_page/settings_page.py:26
+"The key is ANTHROPIC_API_KEY's" = "المفتاح هو ANTHROPIC_API_KEY"
+# navigator_plugin_assistant/settings_page/settings_page.py:27
+"The key is in navigator.ini, as plain text" = "المفتاح في navigator.ini، كنص صريح"
+# navigator_plugin_assistant/settings_page/settings_page.py:40
+"Anthropic API key (empty: none)" = "مفتاح API لـ Anthropic (فارغ: لا شيء)"
+# navigator_plugin_assistant/settings_page/settings_page.py:41, navigator_plugin_assistant/settings_page/settings_page.py:49
+"API key" = "مفتاح API"
+# navigator_plugin_assistant/settings_page/settings_page.py:49
+"The keyring would not keep it: {reason}" = "لم تحفظه حلقة المفاتيح: {reason}"

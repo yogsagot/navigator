@@ -1,0 +1,116 @@
+[meta]
+name = "Slovenčina"
+
+[strings]
+# navigator_plugin_assistant/settings_page/settings_page.nml:23
+"~M~odel" = "~M~odel"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~O~pus 5.5" = "Claude ~O~pus 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~S~onnet 5.5" = "Claude ~S~onnet 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~H~aiku 5.5" = "Claude ~H~aiku 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:39
+"~E~ffort" = "~Ú~silie"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"~L~ow" = "~N~ízke"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Me~d~ium" = "Stre~d~né"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Hi~g~h" = "~V~ysoké"
+# navigator_plugin_assistant/settings_page/settings_page.nml:57
+"Most of a ~f~ile sent, KiB" = "~L~imit odoslania súboru, KiB"
+# navigator_plugin_assistant/settings_page/settings_page.nml:69
+"~A~sk before a session's first request" = "~P~ýtať sa pred prvou požiadavkou relácie"
+# navigator_plugin_assistant/settings_page/settings_page.nml:76
+"API ~k~ey..." = "~K~ľúč API..."
+# navigator_plugin_assistant/__init__.py:71
+"Assistant: explain" = "Asistent: vysvetliť"
+# navigator_plugin_assistant/__init__.py:72
+"Assistant: summari~z~e" = "Asistent: ~z~hrnúť"
+# navigator_plugin_assistant/__init__.py:45
+"No file is under the cursor" = "Pod kurzorom nie je súbor"
+# navigator_plugin_assistant/__init__.py:96, navigator_plugin_assistant/actions.py:38, navigator_plugin_assistant/actions.py:46 ...
+"Assistant" = "Asistent"
+# navigator_plugin_assistant/__init__.py:97
+"~E~xplain this file" = "~V~ysvetliť tento súbor"
+# navigator_plugin_assistant/__init__.py:98
+"~S~ummarise this file" = "~Z~hrnúť tento súbor"
+# navigator_plugin_assistant/__init__.py:99
+"~C~ommand from description..." = "~P~ríkaz z popisu..."
+# navigator_plugin_assistant/__init__.py:106
+"S~u~ggest message (Assistant)..." = "Na~v~rhnúť správu (Asistent)..."
+# navigator_plugin_assistant/actions.py:45
+"{what} will be sent to Anthropic's {model}. Go on?" = "{what} sa odošle modelu {model} spoločnosti Anthropic. Pokračovať?"
+# navigator_plugin_assistant/actions.py:139
+"*The answer was cut short.*" = "*Odpoveď bola skrátená.*"
+# navigator_plugin_assistant/actions.py:168
+"Asking for a command" = "Požiadavka na príkaz"
+# navigator_plugin_assistant/actions.py:196
+"Nothing is staged" = "Nič nie je pripravené"
+# navigator_plugin_assistant/actions.py:207
+"Writing a commit message" = "Písanie správy commitu"
+# navigator_plugin_assistant/actions.py:111
+"{name} is bigger than {limit} KiB. Send only its first {limit} KiB?" = "{name} je väčší ako {limit} KiB. Odoslať len prvých {limit} KiB?"
+# navigator_plugin_assistant/actions.py:119
+"Only the first {limit} KiB of the file are sent." = "Odosiela sa len prvých {limit} KiB súboru."
+# navigator_plugin_assistant/actions.py:123
+"Summarising {name}" = "Zhŕňanie {name}"
+# navigator_plugin_assistant/actions.py:123
+"Explaining {name}" = "Vysvetľovanie {name}"
+# navigator_plugin_assistant/actions.py:160
+"What you typed, the directory's path and the name of your shell" = "To, čo ste napísali, cesta k adresáru a názov vášho shellu"
+# navigator_plugin_assistant/actions.py:178
+"Not run: read it, then press Enter" = "Nespustené: prečítajte si ho a stlačte Enter"
+# navigator_plugin_assistant/actions.py:199
+"The staged changes are bigger than {limit} KiB. Send only their first {limit} KiB?" = "Pripravené zmeny sú väčšie ako {limit} KiB. Odoslať len prvých {limit} KiB?"
+# navigator_plugin_assistant/actions.py:108
+"{name} is not a text file" = "{name} nie je textový súbor"
+# navigator_plugin_assistant/actions.py:173
+"No single command came back:" = "Nevrátil sa jediný príkaz:"
+# navigator_plugin_assistant/actions.py:156, navigator_plugin_assistant/commands.py:23
+"Command from description" = "Príkaz z popisu"
+# navigator_plugin_assistant/actions.py:157
+"~W~hat should the command do?" = "Č~o~ má príkaz robiť?"
+# navigator_plugin_assistant/actions.py:115
+"{name} ({size} bytes)" = "{name} ({size} B)"
+# navigator_plugin_assistant/actions.py:203
+"The staged changes ({size} bytes)" = "Pripravené zmeny ({size} B)"
+# navigator_plugin_assistant/client.py:42
+"The anthropic package is not installed: pip install anthropic" = "Balík anthropic nie je nainštalovaný: pip install anthropic"
+# navigator_plugin_assistant/client.py:117, navigator_plugin_assistant/client.py:115
+"The answer was not what was asked for" = "Odpoveď nebola tým, čo sa žiadalo"
+# navigator_plugin_assistant/client.py:82
+"Anthropic refused the API key: set one in Options > Settings > Assistant" = "Anthropic odmietol kľúč API: nastavte ho v Možnosti > Nastavenia > Asistent"
+# navigator_plugin_assistant/client.py:104
+"The model declined to answer." = "Model odmietol odpovedať."
+# navigator_plugin_assistant/client.py:99
+"No API key: set one in Options > Settings > Assistant" = "Chýba kľúč API: nastavte ho v Možnosti > Nastavenia > Asistent"
+# navigator_plugin_assistant/client.py:84
+"The API key may not use {model}" = "Kľúč API nesmie používať {model}"
+# navigator_plugin_assistant/client.py:87
+"Too many requests: try again in {seconds} seconds" = "Príliš veľa požiadaviek: skúste znova o {seconds} s"
+# navigator_plugin_assistant/client.py:90
+"Anthropic did not take the request: {reason}" = "Anthropic požiadavku neprijal: {reason}"
+# navigator_plugin_assistant/client.py:92
+"Anthropic's service failed ({status}): try again later" = "Služba Anthropic zlyhala ({status}): skúste neskôr"
+# navigator_plugin_assistant/client.py:95
+"Anthropic's service cannot be reached: {reason}" = "Služba Anthropic nie je dostupná: {reason}"
+# navigator_plugin_assistant/commands.py:11
+"Explain this file" = "Vysvetliť súbor"
+# navigator_plugin_assistant/commands.py:17
+"Summarise this file" = "Zhrnúť súbor"
+# navigator_plugin_assistant/settings_page/settings_page.py:28
+"No key: the SDK's own login is used, if there is one" = "Bez kľúča: použije sa vlastné prihlásenie SDK, ak existuje"
+# navigator_plugin_assistant/settings_page/settings_page.py:25
+"The key is in the keyring" = "Kľúč je v kľúčenke"
+# navigator_plugin_assistant/settings_page/settings_page.py:26
+"The key is ANTHROPIC_API_KEY's" = "Kľúč pochádza z ANTHROPIC_API_KEY"
+# navigator_plugin_assistant/settings_page/settings_page.py:27
+"The key is in navigator.ini, as plain text" = "Kľúč je v navigator.ini ako obyčajný text"
+# navigator_plugin_assistant/settings_page/settings_page.py:40
+"Anthropic API key (empty: none)" = "Kľúč API Anthropic (prázdny: žiadny)"
+# navigator_plugin_assistant/settings_page/settings_page.py:41, navigator_plugin_assistant/settings_page/settings_page.py:49
+"API key" = "Kľúč API"
+# navigator_plugin_assistant/settings_page/settings_page.py:49
+"The keyring would not keep it: {reason}" = "Kľúčenka ho neuložila: {reason}"

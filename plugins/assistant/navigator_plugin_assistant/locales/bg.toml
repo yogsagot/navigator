@@ -1,0 +1,116 @@
+[meta]
+name = "Български"
+
+[strings]
+# navigator_plugin_assistant/settings_page/settings_page.nml:23
+"~M~odel" = "~М~одел"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~O~pus 5.5" = "Claude ~O~pus 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~S~onnet 5.5" = "Claude ~S~onnet 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~H~aiku 5.5" = "Claude ~H~aiku 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:39
+"~E~ffort" = "~У~силие"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"~L~ow" = "~Н~иско"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Me~d~ium" = "~С~редно"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Hi~g~h" = "~В~исоко"
+# navigator_plugin_assistant/settings_page/settings_page.nml:57
+"Most of a ~f~ile sent, KiB" = "~Л~имит за изпращане от файл, KiB"
+# navigator_plugin_assistant/settings_page/settings_page.nml:69
+"~A~sk before a session's first request" = "Питане преди ~п~ървата заявка в сесията"
+# navigator_plugin_assistant/settings_page/settings_page.nml:76
+"API ~k~ey..." = "~К~люч за API..."
+# navigator_plugin_assistant/__init__.py:71
+"Assistant: explain" = "Асистент: обяснение"
+# navigator_plugin_assistant/__init__.py:72
+"Assistant: summari~z~e" = "Асистент: ~р~езюме"
+# navigator_plugin_assistant/__init__.py:45
+"No file is under the cursor" = "Под курсора няма файл"
+# navigator_plugin_assistant/__init__.py:96, navigator_plugin_assistant/actions.py:38, navigator_plugin_assistant/actions.py:46 ...
+"Assistant" = "Асистент"
+# navigator_plugin_assistant/__init__.py:97
+"~E~xplain this file" = "~О~бяснение на файла"
+# navigator_plugin_assistant/__init__.py:98
+"~S~ummarise this file" = "~Р~езюме на файла"
+# navigator_plugin_assistant/__init__.py:99
+"~C~ommand from description..." = "Ко~м~анда по описание..."
+# navigator_plugin_assistant/__init__.py:106
+"S~u~ggest message (Assistant)..." = "~П~редложение за съобщение (Асистент)..."
+# navigator_plugin_assistant/actions.py:45
+"{what} will be sent to Anthropic's {model}. Go on?" = "{what} ще бъде изпратено до {model} на Anthropic. Продължаване?"
+# navigator_plugin_assistant/actions.py:139
+"*The answer was cut short.*" = "*Отговорът е прекъснат.*"
+# navigator_plugin_assistant/actions.py:168
+"Asking for a command" = "Искане на команда"
+# navigator_plugin_assistant/actions.py:196
+"Nothing is staged" = "Нищо не е в индекса"
+# navigator_plugin_assistant/actions.py:207
+"Writing a commit message" = "Писане на съобщение за къмит"
+# navigator_plugin_assistant/actions.py:111
+"{name} is bigger than {limit} KiB. Send only its first {limit} KiB?" = "{name} е по-голям от {limit} KiB. Да се изпратят ли само първите {limit} KiB?"
+# navigator_plugin_assistant/actions.py:119
+"Only the first {limit} KiB of the file are sent." = "Изпратени са само първите {limit} KiB от файла."
+# navigator_plugin_assistant/actions.py:123
+"Summarising {name}" = "Резюмиране на {name}"
+# navigator_plugin_assistant/actions.py:123
+"Explaining {name}" = "Обясняване на {name}"
+# navigator_plugin_assistant/actions.py:160
+"What you typed, the directory's path and the name of your shell" = "Въведеният текст, пътят на папката и името на обвивката ви"
+# navigator_plugin_assistant/actions.py:178
+"Not run: read it, then press Enter" = "Не е изпълнена: прочетете я, после натиснете Enter"
+# navigator_plugin_assistant/actions.py:199
+"The staged changes are bigger than {limit} KiB. Send only their first {limit} KiB?" = "Промените в индекса са над {limit} KiB. Да се изпратят ли само първите {limit} KiB?"
+# navigator_plugin_assistant/actions.py:108
+"{name} is not a text file" = "{name} не е текстов файл"
+# navigator_plugin_assistant/actions.py:173
+"No single command came back:" = "Не се върна единична команда:"
+# navigator_plugin_assistant/actions.py:156, navigator_plugin_assistant/commands.py:23
+"Command from description" = "Команда по описание"
+# navigator_plugin_assistant/actions.py:157
+"~W~hat should the command do?" = "~К~акво да прави командата?"
+# navigator_plugin_assistant/actions.py:115
+"{name} ({size} bytes)" = "{name} ({size} байта)"
+# navigator_plugin_assistant/actions.py:203
+"The staged changes ({size} bytes)" = "Промените в индекса ({size} байта)"
+# navigator_plugin_assistant/client.py:42
+"The anthropic package is not installed: pip install anthropic" = "Пакетът anthropic не е инсталиран: pip install anthropic"
+# navigator_plugin_assistant/client.py:117, navigator_plugin_assistant/client.py:115
+"The answer was not what was asked for" = "Отговорът не е според заявката"
+# navigator_plugin_assistant/client.py:82
+"Anthropic refused the API key: set one in Options > Settings > Assistant" = "Anthropic отказа ключа за API: задайте го в Опции > Настройки > Асистент"
+# navigator_plugin_assistant/client.py:104
+"The model declined to answer." = "Моделът отказа да отговори."
+# navigator_plugin_assistant/client.py:99
+"No API key: set one in Options > Settings > Assistant" = "Няма ключ за API: задайте го в Опции > Настройки > Асистент"
+# navigator_plugin_assistant/client.py:84
+"The API key may not use {model}" = "Ключът за API няма достъп до {model}"
+# navigator_plugin_assistant/client.py:87
+"Too many requests: try again in {seconds} seconds" = "Твърде много заявки: опитайте след {seconds} секунди"
+# navigator_plugin_assistant/client.py:90
+"Anthropic did not take the request: {reason}" = "Anthropic не прие заявката: {reason}"
+# navigator_plugin_assistant/client.py:92
+"Anthropic's service failed ({status}): try again later" = "Услугата на Anthropic се провали ({status}): опитайте по-късно"
+# navigator_plugin_assistant/client.py:95
+"Anthropic's service cannot be reached: {reason}" = "Услугата на Anthropic е недостъпна: {reason}"
+# navigator_plugin_assistant/commands.py:11
+"Explain this file" = "Обясни файла"
+# navigator_plugin_assistant/commands.py:17
+"Summarise this file" = "Резюме на файла"
+# navigator_plugin_assistant/settings_page/settings_page.py:28
+"No key: the SDK's own login is used, if there is one" = "Без ключ: ползва се собственият вход на SDK, ако има такъв"
+# navigator_plugin_assistant/settings_page/settings_page.py:25
+"The key is in the keyring" = "Ключът е в ключодържателя"
+# navigator_plugin_assistant/settings_page/settings_page.py:26
+"The key is ANTHROPIC_API_KEY's" = "Ключът е от ANTHROPIC_API_KEY"
+# navigator_plugin_assistant/settings_page/settings_page.py:27
+"The key is in navigator.ini, as plain text" = "Ключът е в navigator.ini, като обикновен текст"
+# navigator_plugin_assistant/settings_page/settings_page.py:40
+"Anthropic API key (empty: none)" = "Ключ за API на Anthropic (празно: няма)"
+# navigator_plugin_assistant/settings_page/settings_page.py:41, navigator_plugin_assistant/settings_page/settings_page.py:49
+"API key" = "Ключ за API"
+# navigator_plugin_assistant/settings_page/settings_page.py:49
+"The keyring would not keep it: {reason}" = "Ключодържателят не го запази: {reason}"

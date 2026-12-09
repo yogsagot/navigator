@@ -1,0 +1,124 @@
+[meta]
+name = "Slovenčina"
+
+[strings]
+# navigator_plugin_binaries/settings_page/settings_page.nml:22
+"~F~3 opens an executable's information" = "~F~3 otvorí informácie o spustiteľnom súbore"
+# navigator_plugin_binaries/settings_page/settings_page.nml:30
+"~S~hortest string" = "~N~ajkratší reťazec"
+# navigator_plugin_binaries/settings_page/settings_page.nml:41
+"~M~ost strings listed" = "~M~ax. počet reťazcov"
+# navigator_plugin_binaries/__init__.py:106
+"~B~inary information" = "~I~nformácie o binárke"
+# navigator_plugin_binaries/__init__.py:53
+"Reading file" = "Čítanie súboru"
+# navigator_plugin_binaries/__init__.py:89
+"Binary information" = "Informácie o binárnom súbore"
+# navigator_plugin_binaries/elf.py:220, navigator_plugin_binaries/elf.py:223, navigator_plugin_binaries/macho.py:156 ...
+"Header" = "Hlavička"
+# navigator_plugin_binaries/elf.py:221
+"Program headers" = "Programové hlavičky"
+# navigator_plugin_binaries/elf.py:230, navigator_plugin_binaries/macho.py:120, navigator_plugin_binaries/pe.py:158
+"Sections" = "Sekcie"
+# navigator_plugin_binaries/elf.py:231
+"Dynamic" = "Dynamické"
+# navigator_plugin_binaries/elf.py:232
+"Dynamic symbols" = "Dynamické symboly"
+# navigator_plugin_binaries/elf.py:233, navigator_plugin_binaries/macho.py:167, navigator_plugin_binaries/macho.py:169
+"Symbols" = "Symboly"
+# navigator_plugin_binaries/elf.py:68, navigator_plugin_binaries/macho.py:59
+"Class" = "Trieda"
+# navigator_plugin_binaries/elf.py:69
+"Byte order" = "Poradie bajtov"
+# navigator_plugin_binaries/elf.py:70
+"OS/ABI" = "OS/ABI"
+# navigator_plugin_binaries/elf.py:71, navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97 ...
+"Type" = "Typ"
+# navigator_plugin_binaries/elf.py:72, navigator_plugin_binaries/pe.py:53
+"Machine" = "Stroj"
+# navigator_plugin_binaries/elf.py:73, navigator_plugin_binaries/macho.py:91, navigator_plugin_binaries/pe.py:71
+"Entry point" = "Vstupný bod"
+# navigator_plugin_binaries/elf.py:74, navigator_plugin_binaries/elf.py:99, navigator_plugin_binaries/macho.py:60 ...
+"Flags" = "Príznaky"
+# navigator_plugin_binaries/elf.py:223
+"Interpreter" = "Interpret"
+# navigator_plugin_binaries/elf.py:69
+"little-endian" = "little-endian"
+# navigator_plugin_binaries/elf.py:69
+"big-endian" = "big-endian"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/macho.py:119, navigator_plugin_binaries/pe.py:140 ...
+"Name" = "Názov"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:119 ...
+"Address" = "Adresa"
+# navigator_plugin_binaries/elf.py:227, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:120 ...
+"Offset" = "Posun"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:120
+"File size" = "Veľkosť v súbore"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:119
+"Memory size" = "Veľkosť v pamäti"
+# navigator_plugin_binaries/elf.py:100
+"Alignment" = "Zarovnanie"
+# navigator_plugin_binaries/elf.py:201, navigator_plugin_binaries/macho.py:136
+"undefined" = "nedefinované"
+# navigator_plugin_binaries/macho.py:59
+"CPU" = "CPU"
+# navigator_plugin_binaries/macho.py:159, navigator_plugin_binaries/macho.py:162
+"Load commands" = "Zavádzacie príkazy"
+# navigator_plugin_binaries/macho.py:75
+"Command" = "Príkaz"
+# navigator_plugin_binaries/macho.py:79, navigator_plugin_binaries/macho.py:85, navigator_plugin_binaries/tree.py:70
+"Path" = "Cesta"
+# navigator_plugin_binaries/macho.py:164
+"Segments" = "Segmenty"
+# navigator_plugin_binaries/macho.py:166, navigator_plugin_binaries/tree.py:85
+"Run paths" = "Cesty behu"
+# navigator_plugin_binaries/macho.py:89
+"UUID" = "UUID"
+# navigator_plugin_binaries/macho.py:94
+"Platform" = "Platforma"
+# navigator_plugin_binaries/macho.py:95
+"Minimum OS" = "Minimálny OS"
+# navigator_plugin_binaries/pe.py:159
+"Imports" = "Importy"
+# navigator_plugin_binaries/pe.py:160
+"Exports" = "Exporty"
+# navigator_plugin_binaries/pe.py:54
+"Time stamp" = "Časová pečiatka"
+# navigator_plugin_binaries/pe.py:56
+"Characteristics" = "Vlastnosti"
+# navigator_plugin_binaries/pe.py:141
+"Functions" = "Funkcie"
+# navigator_plugin_binaries/pe.py:141
+"Exported names" = "Exportované názvy"
+# navigator_plugin_binaries/pe.py:63, navigator_plugin_binaries/tree.py:70
+"Format" = "Format"
+# navigator_plugin_binaries/pe.py:72
+"Image base" = "Báza obrazu"
+# navigator_plugin_binaries/pe.py:73
+"Subsystem" = "Subsystém"
+# navigator_plugin_binaries/pe.py:74
+"DLL characteristics" = "Vlastnosti DLL"
+# navigator_plugin_binaries/pe.py:76
+"Runtime" = "Behové prostredie"
+# navigator_plugin_binaries/pe.py:88
+"Virtual size" = "Virtuálna veľkosť"
+# navigator_plugin_binaries/pe.py:120
+"ordinal {number}" = "poradové číslo {number}"
+# navigator_plugin_binaries/settings.py:14
+"Binaries" = "Binárne súbory"
+# navigator_plugin_binaries/tree.py:70
+"File" = "Súbor"
+# navigator_plugin_binaries/tree.py:69
+"Not an ELF, PE or Mach-O file" = "Nie je to súbor ELF, PE ani Mach-O"
+# navigator_plugin_binaries/tree.py:116
+"Problems" = "Problémy"
+# navigator_plugin_binaries/tree.py:46
+"not found" = "nenájdené"
+# navigator_plugin_binaries/tree.py:80, navigator_plugin_binaries/tree.py:91, navigator_plugin_binaries/tree.py:109 ...
+"Needed libraries" = "Potrebné knižnice"
+# navigator_plugin_binaries/tree.py:114
+"Strings" = "Reťazce"
+# navigator_plugin_binaries/tree.py:83
+"All libraries loaded" = "Všetky načítané knižnice"
+# navigator_plugin_binaries/tree.py:103
+"Architectures" = "Architektúry"

@@ -1,0 +1,124 @@
+[meta]
+name = "فارسی"
+
+[strings]
+# navigator_plugin_binaries/settings_page/settings_page.nml:22
+"~F~3 opens an executable's information" = "F3 اطلاعات فایل اجرایی را ~ب~از می‌کند"
+# navigator_plugin_binaries/settings_page/settings_page.nml:30
+"~S~hortest string" = "~ک~وتاه‌ترین رشته"
+# navigator_plugin_binaries/settings_page/settings_page.nml:41
+"~M~ost strings listed" = "بیشترین ~ش~مار رشته‌ها"
+# navigator_plugin_binaries/__init__.py:106
+"~B~inary information" = "اطلاعات ~د~ودویی"
+# navigator_plugin_binaries/__init__.py:53
+"Reading file" = "خواندن فایل"
+# navigator_plugin_binaries/__init__.py:89
+"Binary information" = "اطلاعات دودویی"
+# navigator_plugin_binaries/elf.py:220, navigator_plugin_binaries/elf.py:223, navigator_plugin_binaries/macho.py:156 ...
+"Header" = "سرآیند"
+# navigator_plugin_binaries/elf.py:221
+"Program headers" = "سرآیندهای برنامه"
+# navigator_plugin_binaries/elf.py:230, navigator_plugin_binaries/macho.py:120, navigator_plugin_binaries/pe.py:158
+"Sections" = "بخش‌ها"
+# navigator_plugin_binaries/elf.py:231
+"Dynamic" = "پویا"
+# navigator_plugin_binaries/elf.py:232
+"Dynamic symbols" = "نمادهای پویا"
+# navigator_plugin_binaries/elf.py:233, navigator_plugin_binaries/macho.py:167, navigator_plugin_binaries/macho.py:169
+"Symbols" = "نمادها"
+# navigator_plugin_binaries/elf.py:68, navigator_plugin_binaries/macho.py:59
+"Class" = "کلاس"
+# navigator_plugin_binaries/elf.py:69
+"Byte order" = "ترتیب بایت"
+# navigator_plugin_binaries/elf.py:70
+"OS/ABI" = "OS/ABI"
+# navigator_plugin_binaries/elf.py:71, navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97 ...
+"Type" = "نوع"
+# navigator_plugin_binaries/elf.py:72, navigator_plugin_binaries/pe.py:53
+"Machine" = "ماشین"
+# navigator_plugin_binaries/elf.py:73, navigator_plugin_binaries/macho.py:91, navigator_plugin_binaries/pe.py:71
+"Entry point" = "نقطه ورود"
+# navigator_plugin_binaries/elf.py:74, navigator_plugin_binaries/elf.py:99, navigator_plugin_binaries/macho.py:60 ...
+"Flags" = "پرچم‌ها"
+# navigator_plugin_binaries/elf.py:223
+"Interpreter" = "مفسر"
+# navigator_plugin_binaries/elf.py:69
+"little-endian" = "little-endian"
+# navigator_plugin_binaries/elf.py:69
+"big-endian" = "big-endian"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/macho.py:119, navigator_plugin_binaries/pe.py:140 ...
+"Name" = "نام"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:119 ...
+"Address" = "نشانی"
+# navigator_plugin_binaries/elf.py:227, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:120 ...
+"Offset" = "آفست"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:120
+"File size" = "اندازه در فایل"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:119
+"Memory size" = "اندازه در حافظه"
+# navigator_plugin_binaries/elf.py:100
+"Alignment" = "هم‌ترازی"
+# navigator_plugin_binaries/elf.py:201, navigator_plugin_binaries/macho.py:136
+"undefined" = "تعریف‌نشده"
+# navigator_plugin_binaries/macho.py:59
+"CPU" = "CPU"
+# navigator_plugin_binaries/macho.py:159, navigator_plugin_binaries/macho.py:162
+"Load commands" = "فرمان‌های بارگذاری"
+# navigator_plugin_binaries/macho.py:75
+"Command" = "فرمان"
+# navigator_plugin_binaries/macho.py:79, navigator_plugin_binaries/macho.py:85, navigator_plugin_binaries/tree.py:70
+"Path" = "مسیر"
+# navigator_plugin_binaries/macho.py:164
+"Segments" = "سگمنت‌ها"
+# navigator_plugin_binaries/macho.py:166, navigator_plugin_binaries/tree.py:85
+"Run paths" = "مسیرهای اجرا"
+# navigator_plugin_binaries/macho.py:89
+"UUID" = "UUID"
+# navigator_plugin_binaries/macho.py:94
+"Platform" = "سکو"
+# navigator_plugin_binaries/macho.py:95
+"Minimum OS" = "کمینه سیستم‌عامل"
+# navigator_plugin_binaries/pe.py:159
+"Imports" = "واردشده‌ها"
+# navigator_plugin_binaries/pe.py:160
+"Exports" = "صادرشده‌ها"
+# navigator_plugin_binaries/pe.py:54
+"Time stamp" = "مهر زمانی"
+# navigator_plugin_binaries/pe.py:56
+"Characteristics" = "ویژگی‌ها"
+# navigator_plugin_binaries/pe.py:141
+"Functions" = "تابع‌ها"
+# navigator_plugin_binaries/pe.py:141
+"Exported names" = "نام‌های صادرشده"
+# navigator_plugin_binaries/pe.py:63, navigator_plugin_binaries/tree.py:70
+"Format" = "قالب"
+# navigator_plugin_binaries/pe.py:72
+"Image base" = "پایه تصویر"
+# navigator_plugin_binaries/pe.py:73
+"Subsystem" = "زیرسیستم"
+# navigator_plugin_binaries/pe.py:74
+"DLL characteristics" = "ویژگی‌های DLL"
+# navigator_plugin_binaries/pe.py:76
+"Runtime" = "زمان اجرا"
+# navigator_plugin_binaries/pe.py:88
+"Virtual size" = "اندازه مجازی"
+# navigator_plugin_binaries/pe.py:120
+"ordinal {number}" = "ترتیبی {number}"
+# navigator_plugin_binaries/settings.py:14
+"Binaries" = "دودویی‌ها"
+# navigator_plugin_binaries/tree.py:70
+"File" = "فایل"
+# navigator_plugin_binaries/tree.py:69
+"Not an ELF, PE or Mach-O file" = "فایل ELF، PE یا Mach-O نیست"
+# navigator_plugin_binaries/tree.py:116
+"Problems" = "مشکلات"
+# navigator_plugin_binaries/tree.py:46
+"not found" = "یافت نشد"
+# navigator_plugin_binaries/tree.py:80, navigator_plugin_binaries/tree.py:91, navigator_plugin_binaries/tree.py:109 ...
+"Needed libraries" = "کتابخانه‌های لازم"
+# navigator_plugin_binaries/tree.py:114
+"Strings" = "رشته‌ها"
+# navigator_plugin_binaries/tree.py:83
+"All libraries loaded" = "همه کتابخانه‌های بارشده"
+# navigator_plugin_binaries/tree.py:103
+"Architectures" = "معماری‌ها"

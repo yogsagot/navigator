@@ -1,0 +1,34 @@
+[meta]
+name = "Norsk bokmål"
+
+[strings]
+# navigator_plugin_backups/__init__.py:73
+"Open as ~b~ackup repository" = "Åpne som ~s~ikkerhetskopilager"
+# navigator_plugin_backups/__init__.py:91, navigator_plugin_backups/__init__.py:93
+"restic repository" = "restic-lager"
+# navigator_plugin_backups/__init__.py:92
+"r~e~stic repository..." = "r~e~stic-lager..."
+# navigator_plugin_backups/__init__.py:95, navigator_plugin_backups/__init__.py:97
+"borg repository" = "borg-lager"
+# navigator_plugin_backups/__init__.py:96
+"b~o~rg repository..." = "b~o~rg-lager..."
+# navigator_plugin_backups/__init__.py:50
+"~R~epository" = "~L~ager"
+# navigator_plugin_backups/borg.py:34
+"Reading borg repositories needs the borg command (borgbackup)" = "Lesing av borg-lagre krever kommandoen borg (borgbackup)"
+# navigator_plugin_backups/borg.py:114
+"Not in the archive" = "Ikke i arkivet"
+# navigator_plugin_backups/borg.py:65
+"borg failed ({status})" = "borg feilet ({status})"
+# navigator_plugin_backups/drive.py:216
+"A link inside a backup is not followed" = "En lenke i en sikkerhetskopi følges ikke"
+# navigator_plugin_backups/drive.py:86
+"The {program} command is not installed" = "Kommandoen {program} er ikke installert"
+# navigator_plugin_backups/drive.py:157
+"No snapshot {name}" = "Ikke noe øyeblikksbilde {name}"
+# navigator_plugin_backups/restic.py:35
+"Reading restic repositories needs the restic command" = "Lesing av restic-lagre krever kommandoen restic"
+# navigator_plugin_backups/restic.py:90
+"Not in the snapshot" = "Ikke i øyeblikksbildet"
+# navigator_plugin_backups/restic.py:52
+"restic failed ({status})" = "restic feilet ({status})"

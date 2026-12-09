@@ -1,0 +1,86 @@
+[meta]
+name = "Filipino"
+
+[strings]
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:9
+"Setup game" = "Ayusin ang laro"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:16
+"~D~ifficulty" = "~H~irap"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~E~asy: every step is a cell only one digit fits" = "~M~adali: bawat hakbang, isang digit lang ang kasya"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~M~edium: a digit's last place, too" = "~K~atamtaman: pati huling lugar ng isang digit"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~H~ard: more than that" = "M~a~hirap: higit pa roon"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:15, navigator_plugin_sudoku/__init__.py:29, navigator_plugin_sudoku/__init__.py:66 ...
+"Sudoku" = "Sudoku"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:74
+"~G~ame" = "~L~aro"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:76
+"~N~ew puzzle" = "~B~agong puzzle"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:77
+"~H~int" = "~P~ahiwatig"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:78
+"Chec~k~" = "Su~r~iin"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:80
+"~U~ndo" = "I-~u~ndo"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:81
+"~R~edo" = "~G~awing muli"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:82
+"~P~encil mode" = "Pencil ~m~ode"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:84
+"~B~est times" = "Pinakamabilis na ~o~ras"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:85
+"~S~etup" = "~A~yusin"
+# navigator_plugin_sudoku/__init__.py:69
+"Su~d~oku" = "Su~d~oku"
+# navigator_plugin_sudoku/commands.py:15
+"New puzzle" = "Bagong puzzle"
+# navigator_plugin_sudoku/commands.py:19
+"Hint" = "Pahiwatig"
+# navigator_plugin_sudoku/commands.py:23
+"Check" = "Suriin"
+# navigator_plugin_sudoku/commands.py:31
+"Redo" = "Redo"
+# navigator_plugin_sudoku/commands.py:35
+"Pencil mode" = "Lapis"
+# navigator_plugin_sudoku/commands.py:39
+"Best times" = "Pinakamabilis"
+# navigator_plugin_sudoku/commands.py:43
+"Setup" = "Ayusin"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:65, navigator_plugin_sudoku/sudoku_window/sudoku_window.py:51
+"Making a puzzle..." = "Gumagawa ng puzzle..."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:36
+"Hint: the solution has {digit} here" = "Pahiwatig: may {digit} dito ang solusyon"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:155
+"{n} cell is wrong" = ["{n} cell ang mali", "{n} cell ang mali"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:156
+"Nothing wrong so far" = "Wala pang mali"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:183
+"Solved in {time} with {n} hint: not a best time" = ["Nalutas sa {time} gamit ang {n} pahiwatig: hindi pinakamabilis na oras", "Nalutas sa {time} gamit ang {n} pahiwatig: hindi pinakamabilis na oras"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Easy" = "Madali"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Medium" = "Katamtaman"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Hard" = "Mahirap"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:29
+"Hint: only {digit} fits this cell" = "Pahiwatig: {digit} lang ang kasya sa cell na ito"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:31
+"Hint: {digit} has no other place in this row" = "Pahiwatig: walang ibang lugar ang {digit} sa row na ito"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:33
+"Hint: {digit} has no other place in this column" = "Pahiwatig: walang ibang lugar ang {digit} sa column na ito"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:35
+"Hint: {digit} has no other place in this box" = "Pahiwatig: walang ibang lugar ang {digit} sa box na ito"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:79
+"Sudoku: {difficulty}" = "Sudoku: {difficulty}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:91
+"{n} hint" = ["{n} pahiwatig", "{n} pahiwatig"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:93
+"Pencil" = "Lapis"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:108
+"Notes: {digits}" = "Mga tala: {digits}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:116
+"Solved in {time}!" = "Nalutas sa {time}!"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:202
+"Best Times: {difficulty}" = "Pinakamabilis na Oras: {difficulty}"

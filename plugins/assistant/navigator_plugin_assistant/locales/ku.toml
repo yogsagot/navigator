@@ -1,0 +1,116 @@
+[meta]
+name = "Kurmancî"
+
+[strings]
+# navigator_plugin_assistant/settings_page/settings_page.nml:23
+"~M~odel" = "~M~odel"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~O~pus 5.5" = "Claude ~O~pus 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~S~onnet 5.5" = "Claude ~S~onnet 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~H~aiku 5.5" = "Claude ~H~aiku 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:39
+"~E~ffort" = "He~w~l"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"~L~ow" = "~K~êm"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Me~d~ium" = "~N~avîn"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Hi~g~h" = "~Z~êde"
+# navigator_plugin_assistant/settings_page/settings_page.nml:57
+"Most of a ~f~ile sent, KiB" = "Herî zêde ji pelê tê ~ş~andin, KiB"
+# navigator_plugin_assistant/settings_page/settings_page.nml:69
+"~A~sk before a session's first request" = "Berî daxwaza yekem a danişînê ~b~ipirse"
+# navigator_plugin_assistant/settings_page/settings_page.nml:76
+"API ~k~ey..." = "Kilîta ~A~PI..."
+# navigator_plugin_assistant/__init__.py:71
+"Assistant: explain" = "Alîkar: rave bike"
+# navigator_plugin_assistant/__init__.py:72
+"Assistant: summari~z~e" = "Alîkar: ~k~urt bike"
+# navigator_plugin_assistant/__init__.py:45
+"No file is under the cursor" = "Di bin nîşankerê de tu pel nîne"
+# navigator_plugin_assistant/__init__.py:96, navigator_plugin_assistant/actions.py:38, navigator_plugin_assistant/actions.py:46 ...
+"Assistant" = "Alîkar"
+# navigator_plugin_assistant/__init__.py:97
+"~E~xplain this file" = "Vê pelê ~r~ave bike"
+# navigator_plugin_assistant/__init__.py:98
+"~S~ummarise this file" = "Vê pelê ~k~urt bike"
+# navigator_plugin_assistant/__init__.py:99
+"~C~ommand from description..." = "~F~erman ji ravekirinê..."
+# navigator_plugin_assistant/__init__.py:106
+"S~u~ggest message (Assistant)..." = "Peyamê ~p~êşniyar bike (Alîkar)..."
+# navigator_plugin_assistant/actions.py:45
+"{what} will be sent to Anthropic's {model}. Go on?" = "{what} dê ji {model} ya Anthropic re were şandin. Bidomîne?"
+# navigator_plugin_assistant/actions.py:139
+"*The answer was cut short.*" = "*Bersiv nîvco ma.*"
+# navigator_plugin_assistant/actions.py:168
+"Asking for a command" = "Ferman tê xwestin"
+# navigator_plugin_assistant/actions.py:196
+"Nothing is staged" = "Tiştek stage nebûye"
+# navigator_plugin_assistant/actions.py:207
+"Writing a commit message" = "Peyama commit tê nivîsîn"
+# navigator_plugin_assistant/actions.py:111
+"{name} is bigger than {limit} KiB. Send only its first {limit} KiB?" = "{name} ji {limit} KiB mezintir e. Tenê {limit} KiB yên pêşî bişîne?"
+# navigator_plugin_assistant/actions.py:119
+"Only the first {limit} KiB of the file are sent." = "Tenê {limit} KiB yên pêşî yên pelê tên şandin."
+# navigator_plugin_assistant/actions.py:123
+"Summarising {name}" = "{name} tê kurtkirin"
+# navigator_plugin_assistant/actions.py:123
+"Explaining {name}" = "{name} tê ravekirin"
+# navigator_plugin_assistant/actions.py:160
+"What you typed, the directory's path and the name of your shell" = "Tiştê ku te nivîsî, rêya peldankê û navê şêla te"
+# navigator_plugin_assistant/actions.py:178
+"Not run: read it, then press Enter" = "Nehat xebitandin: bixwîne, paşê Enter bitikîne"
+# navigator_plugin_assistant/actions.py:199
+"The staged changes are bigger than {limit} KiB. Send only their first {limit} KiB?" = "Guhertinên stagekirî ji {limit} KiB mezintir in. Tenê {limit} KiB yên pêşî bişîne?"
+# navigator_plugin_assistant/actions.py:108
+"{name} is not a text file" = "{name} ne pelek nivîsê ye"
+# navigator_plugin_assistant/actions.py:173
+"No single command came back:" = "Fermanek tenê venegeriya:"
+# navigator_plugin_assistant/actions.py:156, navigator_plugin_assistant/commands.py:23
+"Command from description" = "Ferman ji ravekirinê"
+# navigator_plugin_assistant/actions.py:157
+"~W~hat should the command do?" = "~F~erman divê çi bike?"
+# navigator_plugin_assistant/actions.py:115
+"{name} ({size} bytes)" = "{name} ({size} bayt)"
+# navigator_plugin_assistant/actions.py:203
+"The staged changes ({size} bytes)" = "Guhertinên stagekirî ({size} bayt)"
+# navigator_plugin_assistant/client.py:42
+"The anthropic package is not installed: pip install anthropic" = "Pakêta anthropic ne sazkirî ye: pip install anthropic"
+# navigator_plugin_assistant/client.py:117, navigator_plugin_assistant/client.py:115
+"The answer was not what was asked for" = "Bersiv ne ya ku hatibû xwestin bû"
+# navigator_plugin_assistant/client.py:82
+"Anthropic refused the API key: set one in Options > Settings > Assistant" = "Anthropic kilîta API red kir: yekê di Vebijark > Mîheng > Alîkar de saz bike"
+# navigator_plugin_assistant/client.py:104
+"The model declined to answer." = "Model bersiv neda."
+# navigator_plugin_assistant/client.py:99
+"No API key: set one in Options > Settings > Assistant" = "Kilîta API tune: yekê di Vebijark > Mîheng > Alîkar de saz bike"
+# navigator_plugin_assistant/client.py:84
+"The API key may not use {model}" = "Kilîta API nikare {model} bi kar bîne"
+# navigator_plugin_assistant/client.py:87
+"Too many requests: try again in {seconds} seconds" = "Pir zêde daxwaz: piştî {seconds} çirkeyan dîsa biceribîne"
+# navigator_plugin_assistant/client.py:90
+"Anthropic did not take the request: {reason}" = "Anthropic daxwaz qebûl nekir: {reason}"
+# navigator_plugin_assistant/client.py:92
+"Anthropic's service failed ({status}): try again later" = "Xizmeta Anthropic têk çû ({status}): paşê dîsa biceribîne"
+# navigator_plugin_assistant/client.py:95
+"Anthropic's service cannot be reached: {reason}" = "Xizmeta Anthropic nayê gihîştin: {reason}"
+# navigator_plugin_assistant/commands.py:11
+"Explain this file" = "Vê pelê rave bike"
+# navigator_plugin_assistant/commands.py:17
+"Summarise this file" = "Vê pelê kurt bike"
+# navigator_plugin_assistant/settings_page/settings_page.py:28
+"No key: the SDK's own login is used, if there is one" = "Kilît tune: têketina SDK bi xwe tê bikaranîn, heke hebe"
+# navigator_plugin_assistant/settings_page/settings_page.py:25
+"The key is in the keyring" = "Kilît di kilîtdankê de ye"
+# navigator_plugin_assistant/settings_page/settings_page.py:26
+"The key is ANTHROPIC_API_KEY's" = "Kilît ya ANTHROPIC_API_KEY ye"
+# navigator_plugin_assistant/settings_page/settings_page.py:27
+"The key is in navigator.ini, as plain text" = "Kilît di navigator.ini de ye, wek nivîsa vekirî"
+# navigator_plugin_assistant/settings_page/settings_page.py:40
+"Anthropic API key (empty: none)" = "Kilîta API ya Anthropic (vala: tune)"
+# navigator_plugin_assistant/settings_page/settings_page.py:41, navigator_plugin_assistant/settings_page/settings_page.py:49
+"API key" = "Kilîta API"
+# navigator_plugin_assistant/settings_page/settings_page.py:49
+"The keyring would not keep it: {reason}" = "Kilîtdankê ew neparast: {reason}"

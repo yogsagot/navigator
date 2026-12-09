@@ -1,0 +1,116 @@
+[meta]
+name = "简体中文"
+
+[strings]
+# navigator_plugin_assistant/settings_page/settings_page.nml:23
+"~M~odel" = "模型(~M~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~O~pus 5.5" = "Claude ~O~pus 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~S~onnet 5.5" = "Claude ~S~onnet 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~H~aiku 5.5" = "Claude ~H~aiku 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:39
+"~E~ffort" = "思考力度(~E~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"~L~ow" = "低(~L~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Me~d~ium" = "中(~D~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Hi~g~h" = "高(~G~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:57
+"Most of a ~f~ile sent, KiB" = "文件发送上限，KiB(~F~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:69
+"~A~sk before a session's first request" = "会话的首个请求前询问(~A~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:76
+"API ~k~ey..." = "API 密钥(~K~)..."
+# navigator_plugin_assistant/__init__.py:71
+"Assistant: explain" = "助手：解释"
+# navigator_plugin_assistant/__init__.py:72
+"Assistant: summari~z~e" = "助手：摘要(~Z~)"
+# navigator_plugin_assistant/__init__.py:45
+"No file is under the cursor" = "光标处没有文件"
+# navigator_plugin_assistant/__init__.py:96, navigator_plugin_assistant/actions.py:38, navigator_plugin_assistant/actions.py:46 ...
+"Assistant" = "助手"
+# navigator_plugin_assistant/__init__.py:97
+"~E~xplain this file" = "解释此文件(~E~)"
+# navigator_plugin_assistant/__init__.py:98
+"~S~ummarise this file" = "摘要此文件(~S~)"
+# navigator_plugin_assistant/__init__.py:99
+"~C~ommand from description..." = "根据描述生成命令(~C~)..."
+# navigator_plugin_assistant/__init__.py:106
+"S~u~ggest message (Assistant)..." = "建议提交信息 (助手)(~U~)..."
+# navigator_plugin_assistant/actions.py:45
+"{what} will be sent to Anthropic's {model}. Go on?" = "{what}将发送给 Anthropic 的 {model}。继续吗？"
+# navigator_plugin_assistant/actions.py:139
+"*The answer was cut short.*" = "*回答被截断了。*"
+# navigator_plugin_assistant/actions.py:168
+"Asking for a command" = "正在请求命令"
+# navigator_plugin_assistant/actions.py:196
+"Nothing is staged" = "没有暂存任何内容"
+# navigator_plugin_assistant/actions.py:207
+"Writing a commit message" = "正在撰写提交信息"
+# navigator_plugin_assistant/actions.py:111
+"{name} is bigger than {limit} KiB. Send only its first {limit} KiB?" = "{name} 大于 {limit} KiB。只发送前 {limit} KiB 吗？"
+# navigator_plugin_assistant/actions.py:119
+"Only the first {limit} KiB of the file are sent." = "只发送了文件的前 {limit} KiB。"
+# navigator_plugin_assistant/actions.py:123
+"Summarising {name}" = "正在摘要 {name}"
+# navigator_plugin_assistant/actions.py:123
+"Explaining {name}" = "正在解释 {name}"
+# navigator_plugin_assistant/actions.py:160
+"What you typed, the directory's path and the name of your shell" = "您输入的内容、目录路径和您的 shell 名称"
+# navigator_plugin_assistant/actions.py:178
+"Not run: read it, then press Enter" = "未运行：请先阅读，然后按 Enter"
+# navigator_plugin_assistant/actions.py:199
+"The staged changes are bigger than {limit} KiB. Send only their first {limit} KiB?" = "暂存的更改大于 {limit} KiB。只发送前 {limit} KiB 吗？"
+# navigator_plugin_assistant/actions.py:108
+"{name} is not a text file" = "{name} 不是文本文件"
+# navigator_plugin_assistant/actions.py:173
+"No single command came back:" = "返回的不是单条命令："
+# navigator_plugin_assistant/actions.py:156, navigator_plugin_assistant/commands.py:23
+"Command from description" = "根据描述生成命令"
+# navigator_plugin_assistant/actions.py:157
+"~W~hat should the command do?" = "命令应该做什么？(~W~)"
+# navigator_plugin_assistant/actions.py:115
+"{name} ({size} bytes)" = "{name} ({size} 字节)"
+# navigator_plugin_assistant/actions.py:203
+"The staged changes ({size} bytes)" = "暂存的更改 ({size} 字节)"
+# navigator_plugin_assistant/client.py:42
+"The anthropic package is not installed: pip install anthropic" = "未安装 anthropic 包：pip install anthropic"
+# navigator_plugin_assistant/client.py:117, navigator_plugin_assistant/client.py:115
+"The answer was not what was asked for" = "回答不符合请求的格式"
+# navigator_plugin_assistant/client.py:82
+"Anthropic refused the API key: set one in Options > Settings > Assistant" = "Anthropic 拒绝了 API 密钥：请在 选项 > 设置 > 助手 中设置"
+# navigator_plugin_assistant/client.py:104
+"The model declined to answer." = "模型拒绝回答。"
+# navigator_plugin_assistant/client.py:99
+"No API key: set one in Options > Settings > Assistant" = "没有 API 密钥：请在 选项 > 设置 > 助手 中设置"
+# navigator_plugin_assistant/client.py:84
+"The API key may not use {model}" = "此 API 密钥无权使用 {model}"
+# navigator_plugin_assistant/client.py:87
+"Too many requests: try again in {seconds} seconds" = "请求过多：请在 {seconds} 秒后重试"
+# navigator_plugin_assistant/client.py:90
+"Anthropic did not take the request: {reason}" = "Anthropic 未接受请求：{reason}"
+# navigator_plugin_assistant/client.py:92
+"Anthropic's service failed ({status}): try again later" = "Anthropic 服务出错 ({status})：请稍后重试"
+# navigator_plugin_assistant/client.py:95
+"Anthropic's service cannot be reached: {reason}" = "无法连接 Anthropic 服务：{reason}"
+# navigator_plugin_assistant/commands.py:11
+"Explain this file" = "解释此文件"
+# navigator_plugin_assistant/commands.py:17
+"Summarise this file" = "摘要此文件"
+# navigator_plugin_assistant/settings_page/settings_page.py:28
+"No key: the SDK's own login is used, if there is one" = "无密钥：如有 SDK 自身的登录则使用它"
+# navigator_plugin_assistant/settings_page/settings_page.py:25
+"The key is in the keyring" = "密钥保存在密钥环中"
+# navigator_plugin_assistant/settings_page/settings_page.py:26
+"The key is ANTHROPIC_API_KEY's" = "密钥来自 ANTHROPIC_API_KEY"
+# navigator_plugin_assistant/settings_page/settings_page.py:27
+"The key is in navigator.ini, as plain text" = "密钥以明文保存在 navigator.ini 中"
+# navigator_plugin_assistant/settings_page/settings_page.py:40
+"Anthropic API key (empty: none)" = "Anthropic API 密钥 (留空：无)"
+# navigator_plugin_assistant/settings_page/settings_page.py:41, navigator_plugin_assistant/settings_page/settings_page.py:49
+"API key" = "API 密钥"
+# navigator_plugin_assistant/settings_page/settings_page.py:49
+"The keyring would not keep it: {reason}" = "密钥环无法保存它：{reason}"

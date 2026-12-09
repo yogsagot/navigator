@@ -1,0 +1,198 @@
+[meta]
+name = "Bahasa Indonesia"
+
+[strings]
+# navigator_plugin_git/commit_window/commit_window.nml:28, navigator_plugin_git/__init__.py:166, navigator_plugin_git/commands.py:26
+"Git commit" = "Commit git"
+# navigator_plugin_git/commit_window/commit_window.nml:79
+"~M~essage" = "~P~esan"
+# navigator_plugin_git/commit_window/commit_window.nml:95
+"~A~mend" = "~A~mend"
+# navigator_plugin_git/commit_window/commit_window.nml:96
+"Change the last commit instead of making a new one" = "Ubah commit terakhir alih-alih membuat yang baru"
+# navigator_plugin_git/commit_window/commit_window.nml:100, navigator_plugin_git/commit_window/commit_window.nml:155
+"~C~ommit" = "~C~ommit"
+# navigator_plugin_git/commit_window/commit_window.nml:111
+"Me~s~sage..." = "Pe~s~an..."
+# navigator_plugin_git/commit_window/commit_window.nml:118
+"Write the whole message in the editor" = "Tulis seluruh pesan di editor"
+# navigator_plugin_git/commit_window/commit_window.nml:122
+"~R~ollback..." = "~R~ollback..."
+# navigator_plugin_git/commit_window/commit_window.nml:129
+"Undo the changes to the file under the cursor" = "Batalkan perubahan pada berkas di bawah kursor"
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+"~G~it" = "Git (~1~)"
+# navigator_plugin_git/commit_window/commit_window.nml:144
+"Stage, compare and commit the work tree's changes" = "Stage, bandingkan dan commit perubahan work tree"
+# navigator_plugin_git/commit_window/commit_window.nml:145, navigator_plugin_git/log_window/log_window.nml:118
+"~R~e-read" = "~B~aca ulang"
+# navigator_plugin_git/commit_window/commit_window.nml:147
+"~S~tage or unstage" = "~S~tage atau unstage"
+# navigator_plugin_git/commit_window/commit_window.nml:148
+"Stage ~a~ll" = "Stage semu~a~"
+# navigator_plugin_git/commit_window/commit_window.nml:149
+"~U~nstage all" = "~U~nstage semua"
+# navigator_plugin_git/commit_window/commit_window.nml:150, navigator_plugin_git/log_window/log_window.nml:120
+"~D~iff" = "~D~iff"
+# navigator_plugin_git/commit_window/commit_window.nml:151
+"~E~dit file" = "~E~dit berkas"
+# navigator_plugin_git/commit_window/commit_window.nml:152
+"R~o~llback..." = "R~o~llback..."
+# navigator_plugin_git/commit_window/commit_window.nml:154
+"~M~essage..." = "~P~esan..."
+# navigator_plugin_git/commit_window/commit_window.nml:157
+"Lo~g~" = "Lo~g~"
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+"~B~ranches..." = "Bra~n~ch..."
+# navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
+"Git log" = "Log git"
+# navigator_plugin_git/log_window/log_window.nml:74
+"~F~ilter" = "~F~ilter"
+# navigator_plugin_git/log_window/log_window.nml:84
+"Show only the commits whose subject, author or hash holds this" = "Tampilkan hanya commit yang subjek, penulis atau hash-nya memuat ini"
+# navigator_plugin_git/log_window/log_window.nml:117
+"The repository's history, branches and changes" = "Riwayat, branch dan perubahan repositori"
+# navigator_plugin_git/log_window/log_window.nml:119
+"~A~ll branches" = "~S~emua branch"
+# navigator_plugin_git/log_window/log_window.nml:121
+"The file under the cursor beside its version before the commit" = "Berkas di bawah kursor di samping versinya sebelum commit"
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+"~C~ommit..." = "~C~ommit..."
+# navigator_plugin_git/settings_page/settings_page.nml:22
+"~C~ommits read at a time" = "~C~ommit dibaca sekali jalan"
+# navigator_plugin_git/settings_page/settings_page.nml:34
+"Draw the commit ~g~raph" = "Gambar ~g~rafik commit"
+# navigator_plugin_git/settings_page/settings_page.nml:43
+"Open the Log on ~a~ll branches" = "Buka Log pada ~s~emua branch"
+# navigator_plugin_git/__init__.py:69
+"The git command is not installed" = "Perintah git tidak terpasang"
+# navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
+"The active panel is not in a git repository" = "Panel aktif tidak berada di repositori git"
+# navigator_plugin_git/__init__.py:148
+"Git: ~h~istory of this file" = "Git: ~r~iwayat berkas ini"
+# navigator_plugin_git/__init__.py:185
+"~L~og" = "~L~og"
+# navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
+"Git" = "Git"
+# navigator_plugin_git/branch_tree/branch_tree.py:43, navigator_plugin_git/commands.py:45
+"All branches" = "Semua branch"
+# navigator_plugin_git/branch_tree/branch_tree.py:37
+"Local" = "Lokal"
+# navigator_plugin_git/branch_tree/branch_tree.py:39
+"Remotes" = "Remote"
+# navigator_plugin_git/branch_tree/branch_tree.py:42
+"Tags" = "Tag"
+# navigator_plugin_git/branch_tree/branch_tree.py:35
+"HEAD ({branch})" = "HEAD ({branch})"
+# navigator_plugin_git/branches.py:88
+"~N~ew branch..." = "~B~ranch baru..."
+# navigator_plugin_git/branches.py:89
+"Checkout ~t~ag or revision..." = "Checkout ~t~ag atau revisi..."
+# navigator_plugin_git/branches.py:125
+"~N~ew branch from..." = "~B~ranch baru dari..."
+# navigator_plugin_git/branches.py:91
+"Local branches" = "Branch lokal"
+# navigator_plugin_git/branches.py:91
+"Remote branches" = "Branch remote"
+# navigator_plugin_git/branches.py:124
+"~C~heckout" = "~C~heckout"
+# navigator_plugin_git/branches.py:127
+"~M~erge into current" = "~M~erge ke yang aktif"
+# navigator_plugin_git/branches.py:129
+"~R~ename..." = "~G~anti nama..."
+# navigator_plugin_git/branches.py:178
+"New branch" = "Branch baru"
+# navigator_plugin_git/branches.py:206
+"{name} is not merged: its commits would be lost. Delete it anyway?" = "{name} belum di-merge: commit-nya akan hilang. Tetap hapus?"
+# navigator_plugin_git/branches.py:131
+"~D~elete" = "~H~apus"
+# navigator_plugin_git/branches.py:102
+"Branches: {head}" = "Branch: {head}"
+# navigator_plugin_git/branches.py:108
+"Checkout tag or revision" = "Checkout tag atau revisi"
+# navigator_plugin_git/branches.py:108
+"~T~ag, branch or commit" = "~T~ag, branch atau commit"
+# navigator_plugin_git/branches.py:161
+"{name} is not a valid branch name" = "{name} bukan nama branch yang valid"
+# navigator_plugin_git/branches.py:102
+"no commit yet" = "belum ada commit"
+# navigator_plugin_git/branches.py:180
+"Creating {ref}" = "Membuat {ref}"
+# navigator_plugin_git/branches.py:185
+"Merging {ref}" = "Merge {ref}"
+# navigator_plugin_git/branches.py:191
+"Merging {ref} stopped on conflicts. Resolve them, stage the files and commit." = "Merge {ref} berhenti karena konflik. Selesaikan, stage berkasnya lalu commit."
+# navigator_plugin_git/branches.py:200, navigator_plugin_git/branches.py:209
+"Deleting {ref}" = "Menghapus {ref}"
+# navigator_plugin_git/branches.py:138, navigator_plugin_git/branches.py:141, navigator_plugin_git/branches.py:110
+"Checking out {ref}" = "Checkout {ref}"
+# navigator_plugin_git/branches.py:147
+"Rename branch" = "Ganti nama branch"
+# navigator_plugin_git/branches.py:147
+"~N~ew name" = "Nama ~b~aru"
+# navigator_plugin_git/branches.py:196
+"Delete the branch {name}?" = "Hapus branch {name}?"
+# navigator_plugin_git/branches.py:151
+"Renaming {ref}" = "Mengganti nama {ref}"
+# navigator_plugin_git/commands.py:32
+"Git branches" = "Branch git"
+# navigator_plugin_git/commands.py:51
+"Show diff" = "Tampilkan diff"
+# navigator_plugin_git/commands.py:57
+"Stage" = "Stage"
+# navigator_plugin_git/commands.py:63
+"Stage all" = "Stage semua"
+# navigator_plugin_git/commands.py:69
+"Unstage all" = "Unstage semua"
+# navigator_plugin_git/commands.py:75, navigator_plugin_git/commit_window/commit_window.py:271
+"Rollback" = "Rollback"
+# navigator_plugin_git/commands.py:81
+"Commit" = "Commit"
+# navigator_plugin_git/commands.py:87
+"Edit message" = "Edit pesan"
+# navigator_plugin_git/commands.py:93
+"Edit" = "Edit"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Subject" = "Subjek"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Author" = "Penulis"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Date" = "Tanggal"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Hash" = "Hash"
+# navigator_plugin_git/commit_window/commit_window.py:269
+"Undo the changes to {names}? They are lost." = ["Batalkan perubahan pada {names}? Perubahan itu akan hilang."]
+# navigator_plugin_git/commit_window/commit_window.py:125
+"detached HEAD" = "HEAD terlepas"
+# navigator_plugin_git/commit_window/commit_window.py:53
+"Git commit: {name}" = "Commit git: {name}"
+# navigator_plugin_git/commit_window/commit_window.py:129
+"{branch}: nothing to commit" = "{branch}: tidak ada yang di-commit"
+# navigator_plugin_git/commit_window/commit_window.py:133
+"{n} not staged" = ["{n} belum di-stage"]
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+"nothing" = "tidak ada"
+# navigator_plugin_git/commit_window/commit_window.py:315
+"Committed {sha}" = "Di-commit {sha}"
+# navigator_plugin_git/commit_window/commit_window.py:131
+"{branch}: {n} staged" = ["{branch}: {n} di-stage"]
+# navigator_plugin_git/commit_window/commit_window.py:227, navigator_plugin_git/commit_window/commit_window.py:233
+"index:{path}" = "index:{path}"
+# navigator_plugin_git/file_list/file_list.py:54
+"File" = "Berkas"
+# navigator_plugin_git/file_list/file_list.py:36
+"Staged" = "Di-stage"
+# navigator_plugin_git/file_list/file_list.py:36
+"Changes" = "Perubahan"
+# navigator_plugin_git/file_list/file_list.py:36
+"Conflicts" = "Konflik"
+# navigator_plugin_git/file_list/file_list.py:37
+"Untracked" = "Tidak dilacak"
+# navigator_plugin_git/git_diff.py:29
+"Diff {left} with {right}" = "Diff {left} dengan {right}"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commits" = "Tidak ada commit"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commit matches the filter" = "Tidak ada commit yang cocok dengan filter"
+# navigator_plugin_git/log_window/log_window.py:67
+"Git log: {what}" = "Log git: {what}"

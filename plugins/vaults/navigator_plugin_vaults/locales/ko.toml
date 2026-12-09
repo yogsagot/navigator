@@ -1,0 +1,50 @@
+[meta]
+name = "한국어"
+
+[strings]
+# navigator_plugin_vaults/__init__.py:40
+"Vaults" = "금고"
+# navigator_plugin_vaults/__init__.py:242, navigator_plugin_vaults/__init__.py:276, navigator_plugin_vaults/commands.py:17
+"Lock vault" = "금고 잠그기"
+# navigator_plugin_vaults/__init__.py:80
+"En~c~rypted vaults" = "암호화 금고(~C~)"
+# navigator_plugin_vaults/__init__.py:81
+"~O~pen vault..." = "금고 열기(~O~)..."
+# navigator_plugin_vaults/__init__.py:82
+"~L~ock vault" = "금고 잠그기(~L~)"
+# navigator_plugin_vaults/__init__.py:83
+"Lock ~a~ll" = "모두 잠그기(~A~)"
+# navigator_plugin_vaults/__init__.py:133
+"Put the cursor on a vault, or go into its directory" = "커서를 금고에 두거나 그 디렉터리로 들어가십시오"
+# navigator_plugin_vaults/__init__.py:140
+"No vault is open" = "열린 금고가 없습니다"
+# navigator_plugin_vaults/__init__.py:284
+"Locked" = "잠갔습니다"
+# navigator_plugin_vaults/__init__.py:154
+"Open vault..." = "금고 열기..."
+# navigator_plugin_vaults/__init__.py:210
+"Opened at {where}" = "{where}에 열었습니다"
+# navigator_plugin_vaults/__init__.py:146
+"Vault: {name}" = "금고: {name}"
+# navigator_plugin_vaults/__init__.py:186
+"Wrong password for {name}. Try again:" = "{name}의 암호가 틀렸습니다. 다시 입력:"
+# navigator_plugin_vaults/__init__.py:187
+"Password of {name}:" = "{name}의 암호:"
+# navigator_plugin_vaults/__init__.py:188, navigator_plugin_vaults/__init__.py:201, navigator_plugin_vaults/commands.py:11
+"Open vault" = "금고 열기"
+# navigator_plugin_vaults/__init__.py:196
+"Opening vault" = "금고를 여는 중"
+# navigator_plugin_vaults/__init__.py:276
+"Cannot lock {name}: {reason}" = "{name}을(를) 잠글 수 없습니다: {reason}"
+# navigator_plugin_vaults/__init__.py:201
+"Cannot open {name}: {reason}" = "{name}을(를) 열 수 없습니다: {reason}"
+# navigator_plugin_vaults/commands.py:23
+"Lock all vaults" = "모두 잠그기"
+# navigator_plugin_vaults/tools.py:67
+"Opening a {kind} vault needs the {program} command (package {package})" = "{kind} 금고를 열려면 {program} 명령이 필요합니다 (패키지 {package})"
+# navigator_plugin_vaults/tools.py:70
+"Opening a {kind} vault needs FUSE (package fuse3)" = "{kind} 금고를 열려면 FUSE가 필요합니다 (패키지 fuse3)"
+# navigator_plugin_vaults/tools.py:82
+"failed ({status})" = "실패 ({status})"
+# navigator_plugin_vaults/tools.py:95
+"{path} holds no cryfs.config" = "{path}에 cryfs.config가 없습니다"

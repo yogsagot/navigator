@@ -1,0 +1,86 @@
+[meta]
+name = "Svenska"
+
+[strings]
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:9
+"Setup game" = "Spelinställningar"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:16
+"~D~ifficulty" = "~S~vårighetsgrad"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~E~asy: every step is a cell only one digit fits" = "~L~ätt: alltid bara en siffra som passar i en ruta"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~M~edium: a digit's last place, too" = "~M~edel: även en siffras sista plats"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~H~ard: more than that" = "S~v~år: mer än så"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:15, navigator_plugin_sudoku/__init__.py:29, navigator_plugin_sudoku/__init__.py:66 ...
+"Sudoku" = "Sudoku"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:74
+"~G~ame" = "Sp~e~l"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:76
+"~N~ew puzzle" = "~N~y sudoku"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:77
+"~H~int" = "~T~ips"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:78
+"Chec~k~" = "~K~ontrollera"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:80
+"~U~ndo" = "Ån~g~ra"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:81
+"~R~edo" = "Gö~r~ om"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:82
+"~P~encil mode" = "Bl~y~ertsläge"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:84
+"~B~est times" = "~B~ästa tider"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:85
+"~S~etup" = "~I~nst."
+# navigator_plugin_sudoku/__init__.py:69
+"Su~d~oku" = "Su~d~oku"
+# navigator_plugin_sudoku/commands.py:15
+"New puzzle" = "Ny sudoku"
+# navigator_plugin_sudoku/commands.py:19
+"Hint" = "Tips"
+# navigator_plugin_sudoku/commands.py:23
+"Check" = "Kontrollera"
+# navigator_plugin_sudoku/commands.py:31
+"Redo" = "Gör om"
+# navigator_plugin_sudoku/commands.py:35
+"Pencil mode" = "Blyertsläge"
+# navigator_plugin_sudoku/commands.py:39
+"Best times" = "Bästa tider"
+# navigator_plugin_sudoku/commands.py:43
+"Setup" = "Inst."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:65, navigator_plugin_sudoku/sudoku_window/sudoku_window.py:51
+"Making a puzzle..." = "Skapar en sudoku..."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:36
+"Hint: the solution has {digit} here" = "Tips: lösningen har {digit} här"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:155
+"{n} cell is wrong" = ["{n} ruta är fel", "{n} rutor är fel"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:156
+"Nothing wrong so far" = "Inget fel hittills"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:183
+"Solved in {time} with {n} hint: not a best time" = ["Löst på {time} med {n} tips: ingen bästa tid", "Löst på {time} med {n} tips: ingen bästa tid"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Easy" = "Lätt"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Medium" = "Medel"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Hard" = "Svår"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:29
+"Hint: only {digit} fits this cell" = "Tips: bara {digit} passar i den här rutan"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:31
+"Hint: {digit} has no other place in this row" = "Tips: {digit} har ingen annan plats i den här raden"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:33
+"Hint: {digit} has no other place in this column" = "Tips: {digit} har ingen annan plats i den här kolumnen"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:35
+"Hint: {digit} has no other place in this box" = "Tips: {digit} har ingen annan plats i den här lådan"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:79
+"Sudoku: {difficulty}" = "Sudoku: {difficulty}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:91
+"{n} hint" = ["{n} tips", "{n} tips"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:93
+"Pencil" = "Blyerts"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:108
+"Notes: {digits}" = "Anteckningar: {digits}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:116
+"Solved in {time}!" = "Löst på {time}!"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:202
+"Best Times: {difficulty}" = "Bästa tider: {difficulty}"

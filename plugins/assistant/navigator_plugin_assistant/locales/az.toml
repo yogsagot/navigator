@@ -1,0 +1,116 @@
+[meta]
+name = "Azərbaycan dili"
+
+[strings]
+# navigator_plugin_assistant/settings_page/settings_page.nml:23
+"~M~odel" = "~M~odel"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~O~pus 5.5" = "Claude ~O~pus 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~S~onnet 5.5" = "Claude ~S~onnet 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~H~aiku 5.5" = "Claude ~H~aiku 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:39
+"~E~ffort" = "~Ə~mək"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"~L~ow" = "~A~şağı"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Me~d~ium" = "O~r~ta"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Hi~g~h" = "~Y~uxarı"
+# navigator_plugin_assistant/settings_page/settings_page.nml:57
+"Most of a ~f~ile sent, KiB" = "Göndərilən ən çox ~f~ayl, KiB"
+# navigator_plugin_assistant/settings_page/settings_page.nml:69
+"~A~sk before a session's first request" = "Sessiyanın ilk sorğ~u~sundan əvvəl soruş"
+# navigator_plugin_assistant/settings_page/settings_page.nml:76
+"API ~k~ey..." = "API açarı~n~ı..."
+# navigator_plugin_assistant/__init__.py:71
+"Assistant: explain" = "Assistent: izah et"
+# navigator_plugin_assistant/__init__.py:72
+"Assistant: summari~z~e" = "Assistent: ~x~ülasə et"
+# navigator_plugin_assistant/__init__.py:45
+"No file is under the cursor" = "Kursorun altında fayl yoxdur"
+# navigator_plugin_assistant/__init__.py:96, navigator_plugin_assistant/actions.py:38, navigator_plugin_assistant/actions.py:46 ...
+"Assistant" = "Assistent"
+# navigator_plugin_assistant/__init__.py:97
+"~E~xplain this file" = "Bu faylı ~i~zah et"
+# navigator_plugin_assistant/__init__.py:98
+"~S~ummarise this file" = "Bu faylın ~x~ülasəsi"
+# navigator_plugin_assistant/__init__.py:99
+"~C~ommand from description..." = "Təsvirdən ~ə~mr..."
+# navigator_plugin_assistant/__init__.py:106
+"S~u~ggest message (Assistant)..." = "Mesaj ~t~əklif et (Assistent)..."
+# navigator_plugin_assistant/actions.py:45
+"{what} will be sent to Anthropic's {model}. Go on?" = "{what} Anthropic-in {model} modelinə göndəriləcək. Davam edilsin?"
+# navigator_plugin_assistant/actions.py:139
+"*The answer was cut short.*" = "*Cavab yarımçıq kəsildi.*"
+# navigator_plugin_assistant/actions.py:168
+"Asking for a command" = "Əmr istənilir"
+# navigator_plugin_assistant/actions.py:196
+"Nothing is staged" = "Hazırlanmış heç nə yoxdur"
+# navigator_plugin_assistant/actions.py:207
+"Writing a commit message" = "Commit mesajı yazılır"
+# navigator_plugin_assistant/actions.py:111
+"{name} is bigger than {limit} KiB. Send only its first {limit} KiB?" = "{name} {limit} KiB-dan böyükdür. Yalnız ilk {limit} KiB göndərilsin?"
+# navigator_plugin_assistant/actions.py:119
+"Only the first {limit} KiB of the file are sent." = "Faylın yalnız ilk {limit} KiB-ı göndərilir."
+# navigator_plugin_assistant/actions.py:123
+"Summarising {name}" = "{name} xülasə edilir"
+# navigator_plugin_assistant/actions.py:123
+"Explaining {name}" = "{name} izah edilir"
+# navigator_plugin_assistant/actions.py:160
+"What you typed, the directory's path and the name of your shell" = "Yazdığınız, qovluğun yolu və shell-inizin adı"
+# navigator_plugin_assistant/actions.py:178
+"Not run: read it, then press Enter" = "İcra edilmədi: oxuyun, sonra Enter düyməsini basın"
+# navigator_plugin_assistant/actions.py:199
+"The staged changes are bigger than {limit} KiB. Send only their first {limit} KiB?" = "Hazırlanmış dəyişikliklər {limit} KiB-dan böyükdür. Yalnız ilk {limit} KiB göndərilsin?"
+# navigator_plugin_assistant/actions.py:108
+"{name} is not a text file" = "{name} mətn faylı deyil"
+# navigator_plugin_assistant/actions.py:173
+"No single command came back:" = "Tək bir əmr qayıtmadı:"
+# navigator_plugin_assistant/actions.py:156, navigator_plugin_assistant/commands.py:23
+"Command from description" = "Təsvirdən əmr"
+# navigator_plugin_assistant/actions.py:157
+"~W~hat should the command do?" = "Əmr ~n~ə etməlidir?"
+# navigator_plugin_assistant/actions.py:115
+"{name} ({size} bytes)" = "{name} ({size} bayt)"
+# navigator_plugin_assistant/actions.py:203
+"The staged changes ({size} bytes)" = "Hazırlanmış dəyişikliklər ({size} bayt)"
+# navigator_plugin_assistant/client.py:42
+"The anthropic package is not installed: pip install anthropic" = "anthropic paketi quraşdırılmayıb: pip install anthropic"
+# navigator_plugin_assistant/client.py:117, navigator_plugin_assistant/client.py:115
+"The answer was not what was asked for" = "Cavab istənilən deyildi"
+# navigator_plugin_assistant/client.py:82
+"Anthropic refused the API key: set one in Options > Settings > Assistant" = "Anthropic API açarını rədd etdi: onu Seçimlər > Parametrlər > Assistent bölməsində təyin edin"
+# navigator_plugin_assistant/client.py:104
+"The model declined to answer." = "Model cavab verməkdən imtina etdi."
+# navigator_plugin_assistant/client.py:99
+"No API key: set one in Options > Settings > Assistant" = "API açarı yoxdur: onu Seçimlər > Parametrlər > Assistent bölməsində təyin edin"
+# navigator_plugin_assistant/client.py:84
+"The API key may not use {model}" = "API açarı {model} modelindən istifadə edə bilməz"
+# navigator_plugin_assistant/client.py:87
+"Too many requests: try again in {seconds} seconds" = "Həddən çox sorğu: {seconds} saniyədən sonra yenidən cəhd edin"
+# navigator_plugin_assistant/client.py:90
+"Anthropic did not take the request: {reason}" = "Anthropic sorğunu qəbul etmədi: {reason}"
+# navigator_plugin_assistant/client.py:92
+"Anthropic's service failed ({status}): try again later" = "Anthropic xidməti uğursuz oldu ({status}): sonra yenidən cəhd edin"
+# navigator_plugin_assistant/client.py:95
+"Anthropic's service cannot be reached: {reason}" = "Anthropic xidmətinə çatmaq olmur: {reason}"
+# navigator_plugin_assistant/commands.py:11
+"Explain this file" = "Bu faylı izah et"
+# navigator_plugin_assistant/commands.py:17
+"Summarise this file" = "Bu faylın xülasəsi"
+# navigator_plugin_assistant/settings_page/settings_page.py:28
+"No key: the SDK's own login is used, if there is one" = "Açar yoxdur: varsa SDK-nın öz girişi istifadə olunur"
+# navigator_plugin_assistant/settings_page/settings_page.py:25
+"The key is in the keyring" = "Açar açar dəstəsindədir"
+# navigator_plugin_assistant/settings_page/settings_page.py:26
+"The key is ANTHROPIC_API_KEY's" = "Açar ANTHROPIC_API_KEY-dən götürülür"
+# navigator_plugin_assistant/settings_page/settings_page.py:27
+"The key is in navigator.ini, as plain text" = "Açar navigator.ini-dədir, adi mətn kimi"
+# navigator_plugin_assistant/settings_page/settings_page.py:40
+"Anthropic API key (empty: none)" = "Anthropic API açarı (boş: yoxdur)"
+# navigator_plugin_assistant/settings_page/settings_page.py:41, navigator_plugin_assistant/settings_page/settings_page.py:49
+"API key" = "API açarı"
+# navigator_plugin_assistant/settings_page/settings_page.py:49
+"The keyring would not keep it: {reason}" = "Açar dəstəsi onu saxlamadı: {reason}"

@@ -1,0 +1,86 @@
+[meta]
+name = "Српски"
+
+[strings]
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:9
+"Setup game" = "Подешавање игре"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:16
+"~D~ifficulty" = "~Т~ежина"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~E~asy: every step is a cell only one digit fits" = "~Л~ако: сваки корак је поље за само једну цифру"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~M~edium: a digit's last place, too" = "~С~редње: и последње место цифре"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~H~ard: more than that" = "Т~е~шко: више од тога"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:15, navigator_plugin_sudoku/__init__.py:29, navigator_plugin_sudoku/__init__.py:66 ...
+"Sudoku" = "Судоку"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:74
+"~G~ame" = "И~г~ра"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:76
+"~N~ew puzzle" = "~Н~ова загонетка"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:77
+"~H~int" = "На~г~овештај"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:78
+"Chec~k~" = "П~р~овери"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:80
+"~U~ndo" = "~П~оништи"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:81
+"~R~edo" = "Понов~и~"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:82
+"~P~encil mode" = "~О~ловка"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:84
+"~B~est times" = "Нај~б~оља времена"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:85
+"~S~etup" = "~П~одешавање"
+# navigator_plugin_sudoku/__init__.py:69
+"Su~d~oku" = "С~у~доку"
+# navigator_plugin_sudoku/commands.py:15
+"New puzzle" = "Нова"
+# navigator_plugin_sudoku/commands.py:19
+"Hint" = "Савет"
+# navigator_plugin_sudoku/commands.py:23
+"Check" = "Провери"
+# navigator_plugin_sudoku/commands.py:31
+"Redo" = "Понови"
+# navigator_plugin_sudoku/commands.py:35
+"Pencil mode" = "Оловка"
+# navigator_plugin_sudoku/commands.py:39
+"Best times" = "Најбоља времена"
+# navigator_plugin_sudoku/commands.py:43
+"Setup" = "Подеш."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:65, navigator_plugin_sudoku/sudoku_window/sudoku_window.py:51
+"Making a puzzle..." = "Прављење загонетке..."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:36
+"Hint: the solution has {digit} here" = "Наговештај: у решењу је овде {digit}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:155
+"{n} cell is wrong" = ["{n} поље је погрешно", "{n} поља су погрешна", "{n} поља је погрешно"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:156
+"Nothing wrong so far" = "Засад нема грешака"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:183
+"Solved in {time} with {n} hint: not a best time" = ["Решено за {time} уз {n} наговештај: није рекорд", "Решено за {time} уз {n} наговештаја: није рекорд", "Решено за {time} уз {n} наговештаја: није рекорд"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Easy" = "Лако"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Medium" = "Средње"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Hard" = "Тешко"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:29
+"Hint: only {digit} fits this cell" = "Наговештај: у ово поље може само {digit}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:31
+"Hint: {digit} has no other place in this row" = "Наговештај: {digit} нема друго место у овом реду"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:33
+"Hint: {digit} has no other place in this column" = "Наговештај: {digit} нема друго место у овој колони"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:35
+"Hint: {digit} has no other place in this box" = "Наговештај: {digit} нема друго место у овом квадрату"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:79
+"Sudoku: {difficulty}" = "Судоку: {difficulty}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:91
+"{n} hint" = ["{n} наговештај", "{n} наговештаја", "{n} наговештаја"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:93
+"Pencil" = "Оловка"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:108
+"Notes: {digits}" = "Белешке: {digits}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:116
+"Solved in {time}!" = "Решено за {time}!"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:202
+"Best Times: {difficulty}" = "Најбоља времена: {difficulty}"

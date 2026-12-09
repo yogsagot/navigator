@@ -1,0 +1,26 @@
+[meta]
+name = "Íslenska"
+
+[strings]
+# navigator_plugin_k8s/__init__.py:33
+"Choose a container: k8s://CONTEXT/NAMESPACE/POD/CONTAINER" = "Veldu gám: k8s://CONTEXT/NAMESPACE/POD/CONTAINER"
+# navigator_plugin_k8s/__init__.py:69
+"Kubernetes pod" = "Kubernetes-pod"
+# navigator_plugin_k8s/__init__.py:70
+"~K~ubernetes pod..." = "~K~ubernetes-pod..."
+# navigator_plugin_k8s/drive.py:226, navigator_plugin_k8s/kube.py:46
+"The kubectl command is not installed" = "Skipunin kubectl er ekki uppsett"
+# navigator_plugin_k8s/drive.py:73
+"Not inside a container: choose a namespace, a pod and a container" = "Ekki inni í gámi: veldu nafnrými, pod og gám"
+# navigator_plugin_k8s/drive.py:164
+"Namespaces, pods and containers are not changed here" = "Nafnrýmum, pods og gámum er ekki breytt hér"
+# navigator_plugin_k8s/drive.py:233
+"kubectl knows no context {name}" = "kubectl þekkir ekkert samhengi {name}"
+# navigator_plugin_k8s/drive.py:118
+"No pod {name} in {namespace}" = "Ekkert pod {name} í {namespace}"
+# navigator_plugin_k8s/kube.py:39
+"Kubernetes pods need the kubectl command" = "Kubernetes-pods þurfa skipunina kubectl"
+# navigator_plugin_k8s/kube.py:51
+"kubectl did not answer" = "kubectl svaraði ekki"
+# navigator_plugin_k8s/kube.py:54
+"kubectl failed ({status})" = "kubectl brást ({status})"

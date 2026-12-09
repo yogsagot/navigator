@@ -1,0 +1,86 @@
+[meta]
+name = "Türkmençe"
+
+[strings]
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:9
+"Setup game" = "Oýny sazlamak"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:16
+"~D~ifficulty" = "Ky~n~lyk"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~E~asy: every step is a cell only one digit fits" = "~Ý~eňil: her ädim diňe bir san gelýän öýjük"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~M~edium: a digit's last place, too" = "~O~rta: sanyň soňky ýeri hem"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~H~ard: more than that" = "~K~yn: ondan hem köp"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:15, navigator_plugin_sudoku/__init__.py:29, navigator_plugin_sudoku/__init__.py:66 ...
+"Sudoku" = "Sudoku"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:74
+"~G~ame" = "~O~ýun"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:76
+"~N~ew puzzle" = "~T~äze tapmaça"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:77
+"~H~int" = "~M~aslahat"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:78
+"Chec~k~" = "~B~arlamak"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:80
+"~U~ndo" = "~Y~zyna al"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:81
+"~R~edo" = "~G~aýtalamak"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:82
+"~P~encil mode" = "Ga~l~am tertibi"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:84
+"~B~est times" = "~I~ň gowy wagtlar"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:85
+"~S~etup" = "~S~azlamak"
+# navigator_plugin_sudoku/__init__.py:69
+"Su~d~oku" = "Sudo~k~u"
+# navigator_plugin_sudoku/commands.py:15
+"New puzzle" = "Täze tapmaça"
+# navigator_plugin_sudoku/commands.py:19
+"Hint" = "Maslahat"
+# navigator_plugin_sudoku/commands.py:23
+"Check" = "Barla"
+# navigator_plugin_sudoku/commands.py:31
+"Redo" = "Gaýtala"
+# navigator_plugin_sudoku/commands.py:35
+"Pencil mode" = "Galam tertibi"
+# navigator_plugin_sudoku/commands.py:39
+"Best times" = "Iň gowy wagtlar"
+# navigator_plugin_sudoku/commands.py:43
+"Setup" = "Sazla"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:65, navigator_plugin_sudoku/sudoku_window/sudoku_window.py:51
+"Making a puzzle..." = "Tapmaça düzülýär..."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:36
+"Hint: the solution has {digit} here" = "Maslahat: çözgütde bu ýerde {digit}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:155
+"{n} cell is wrong" = ["{n} öýjük nädogry", "{n} öýjük nädogry"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:156
+"Nothing wrong so far" = "Häzirlikçe ýalňyş ýok"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:183
+"Solved in {time} with {n} hint: not a best time" = ["{time} içinde {n} maslahat bilen çözüldi: iň gowy wagt däl", "{time} içinde {n} maslahat bilen çözüldi: iň gowy wagt däl"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Easy" = "Ýeňil"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Medium" = "Orta"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Hard" = "Kyn"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:29
+"Hint: only {digit} fits this cell" = "Maslahat: bu öýjüge diňe {digit} gelýär"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:31
+"Hint: {digit} has no other place in this row" = "Maslahat: bu setirde {digit} üçin başga ýer ýok"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:33
+"Hint: {digit} has no other place in this column" = "Maslahat: bu sütünde {digit} üçin başga ýer ýok"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:35
+"Hint: {digit} has no other place in this box" = "Maslahat: bu kwadratda {digit} üçin başga ýer ýok"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:79
+"Sudoku: {difficulty}" = "Sudoku: {difficulty}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:91
+"{n} hint" = ["{n} maslahat", "{n} maslahat"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:93
+"Pencil" = "Galam"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:108
+"Notes: {digits}" = "Bellikler: {digits}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:116
+"Solved in {time}!" = "{time} içinde çözüldi!"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:202
+"Best Times: {difficulty}" = "Iň gowy wagtlar: {difficulty}"

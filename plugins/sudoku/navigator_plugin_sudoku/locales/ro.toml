@@ -1,0 +1,86 @@
+[meta]
+name = "Română"
+
+[strings]
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:9
+"Setup game" = "Configurare joc"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:16
+"~D~ifficulty" = "~D~ificultate"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~E~asy: every step is a cell only one digit fits" = "~U~șor: mereu o celulă unde încape o singură cifră"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~M~edium: a digit's last place, too" = "~M~ediu: și ultimul loc al unei cifre"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~H~ard: more than that" = "~G~reu: mai mult de atât"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:15, navigator_plugin_sudoku/__init__.py:29, navigator_plugin_sudoku/__init__.py:66 ...
+"Sudoku" = "Sudoku"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:74
+"~G~ame" = "~J~oc"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:76
+"~N~ew puzzle" = "Joc ~n~ou"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:77
+"~H~int" = "~I~ndiciu"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:78
+"Chec~k~" = "~V~erificare"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:80
+"~U~ndo" = "~A~nulare"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:81
+"~R~edo" = "~R~efacere"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:82
+"~P~encil mode" = "Mod cr~e~ion"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:84
+"~B~est times" = "Cei mai ~b~uni timpi"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:85
+"~S~etup" = "~C~onfig."
+# navigator_plugin_sudoku/__init__.py:69
+"Su~d~oku" = "Sudo~k~u"
+# navigator_plugin_sudoku/commands.py:15
+"New puzzle" = "Joc nou"
+# navigator_plugin_sudoku/commands.py:19
+"Hint" = "Indiciu"
+# navigator_plugin_sudoku/commands.py:23
+"Check" = "Verificare"
+# navigator_plugin_sudoku/commands.py:31
+"Redo" = "Refacere"
+# navigator_plugin_sudoku/commands.py:35
+"Pencil mode" = "Creion"
+# navigator_plugin_sudoku/commands.py:39
+"Best times" = "Recorduri"
+# navigator_plugin_sudoku/commands.py:43
+"Setup" = "Config."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:65, navigator_plugin_sudoku/sudoku_window/sudoku_window.py:51
+"Making a puzzle..." = "Se creează jocul..."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:36
+"Hint: the solution has {digit} here" = "Indiciu: soluția are aici {digit}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:155
+"{n} cell is wrong" = ["{n} celulă este greșită", "{n} celule sunt greșite", "{n} de celule sunt greșite"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:156
+"Nothing wrong so far" = "Nicio greșeală deocamdată"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:183
+"Solved in {time} with {n} hint: not a best time" = ["Rezolvat în {time} cu {n} indiciu: timpul nu contează", "Rezolvat în {time} cu {n} indicii: timpul nu contează", "Rezolvat în {time} cu {n} de indicii: timpul nu contează"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Easy" = "Ușor"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Medium" = "Mediu"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Hard" = "Greu"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:29
+"Hint: only {digit} fits this cell" = "Indiciu: în această celulă încape doar {digit}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:31
+"Hint: {digit} has no other place in this row" = "Indiciu: {digit} nu are alt loc în acest rând"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:33
+"Hint: {digit} has no other place in this column" = "Indiciu: {digit} nu are alt loc în această coloană"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:35
+"Hint: {digit} has no other place in this box" = "Indiciu: {digit} nu are alt loc în acest pătrat"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:79
+"Sudoku: {difficulty}" = "Sudoku: {difficulty}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:91
+"{n} hint" = ["{n} indiciu", "{n} indicii", "{n} de indicii"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:93
+"Pencil" = "Creion"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:108
+"Notes: {digits}" = "Note: {digits}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:116
+"Solved in {time}!" = "Rezolvat în {time}!"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:202
+"Best Times: {difficulty}" = "Cei mai buni timpi: {difficulty}"

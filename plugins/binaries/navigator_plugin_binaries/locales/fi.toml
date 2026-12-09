@@ -1,0 +1,124 @@
+[meta]
+name = "Suomi"
+
+[strings]
+# navigator_plugin_binaries/settings_page/settings_page.nml:22
+"~F~3 opens an executable's information" = "~F~3 avaa suoritettavan tiedoston tiedot"
+# navigator_plugin_binaries/settings_page/settings_page.nml:30
+"~S~hortest string" = "~L~yhin merkkijono"
+# navigator_plugin_binaries/settings_page/settings_page.nml:41
+"~M~ost strings listed" = "~E~nintään merkkijonoja"
+# navigator_plugin_binaries/__init__.py:106
+"~B~inary information" = "~B~inääritiedot"
+# navigator_plugin_binaries/__init__.py:53
+"Reading file" = "Luetaan tiedostoa"
+# navigator_plugin_binaries/__init__.py:89
+"Binary information" = "Binääritiedot"
+# navigator_plugin_binaries/elf.py:220, navigator_plugin_binaries/elf.py:223, navigator_plugin_binaries/macho.py:156 ...
+"Header" = "Otsake"
+# navigator_plugin_binaries/elf.py:221
+"Program headers" = "Ohjelmaotsakkeet"
+# navigator_plugin_binaries/elf.py:230, navigator_plugin_binaries/macho.py:120, navigator_plugin_binaries/pe.py:158
+"Sections" = "Osiot"
+# navigator_plugin_binaries/elf.py:231
+"Dynamic" = "Dynaaminen"
+# navigator_plugin_binaries/elf.py:232
+"Dynamic symbols" = "Dynaamiset symbolit"
+# navigator_plugin_binaries/elf.py:233, navigator_plugin_binaries/macho.py:167, navigator_plugin_binaries/macho.py:169
+"Symbols" = "Symbolit"
+# navigator_plugin_binaries/elf.py:68, navigator_plugin_binaries/macho.py:59
+"Class" = "Luokka"
+# navigator_plugin_binaries/elf.py:69
+"Byte order" = "Tavujärjestys"
+# navigator_plugin_binaries/elf.py:70
+"OS/ABI" = "OS/ABI"
+# navigator_plugin_binaries/elf.py:71, navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97 ...
+"Type" = "Tyyppi"
+# navigator_plugin_binaries/elf.py:72, navigator_plugin_binaries/pe.py:53
+"Machine" = "Arkkitehtuuri"
+# navigator_plugin_binaries/elf.py:73, navigator_plugin_binaries/macho.py:91, navigator_plugin_binaries/pe.py:71
+"Entry point" = "Aloituskohta"
+# navigator_plugin_binaries/elf.py:74, navigator_plugin_binaries/elf.py:99, navigator_plugin_binaries/macho.py:60 ...
+"Flags" = "Liput"
+# navigator_plugin_binaries/elf.py:223
+"Interpreter" = "Tulkki"
+# navigator_plugin_binaries/elf.py:69
+"little-endian" = "little-endian"
+# navigator_plugin_binaries/elf.py:69
+"big-endian" = "big-endian"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/macho.py:119, navigator_plugin_binaries/pe.py:140 ...
+"Name" = "Nimi"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:119 ...
+"Address" = "Osoite"
+# navigator_plugin_binaries/elf.py:227, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:120 ...
+"Offset" = "Siirtymä"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:120
+"File size" = "Koko tiedostossa"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:119
+"Memory size" = "Koko muistissa"
+# navigator_plugin_binaries/elf.py:100
+"Alignment" = "Tasaus"
+# navigator_plugin_binaries/elf.py:201, navigator_plugin_binaries/macho.py:136
+"undefined" = "määrittelemätön"
+# navigator_plugin_binaries/macho.py:59
+"CPU" = "CPU"
+# navigator_plugin_binaries/macho.py:159, navigator_plugin_binaries/macho.py:162
+"Load commands" = "Latauskomennot"
+# navigator_plugin_binaries/macho.py:75
+"Command" = "Komento"
+# navigator_plugin_binaries/macho.py:79, navigator_plugin_binaries/macho.py:85, navigator_plugin_binaries/tree.py:70
+"Path" = "Polku"
+# navigator_plugin_binaries/macho.py:164
+"Segments" = "Segmentit"
+# navigator_plugin_binaries/macho.py:166, navigator_plugin_binaries/tree.py:85
+"Run paths" = "Ajonaikaiset polut"
+# navigator_plugin_binaries/macho.py:89
+"UUID" = "UUID"
+# navigator_plugin_binaries/macho.py:94
+"Platform" = "Alusta"
+# navigator_plugin_binaries/macho.py:95
+"Minimum OS" = "Vähimmäis-OS"
+# navigator_plugin_binaries/pe.py:159
+"Imports" = "Tuonnit"
+# navigator_plugin_binaries/pe.py:160
+"Exports" = "Viennit"
+# navigator_plugin_binaries/pe.py:54
+"Time stamp" = "Aikaleima"
+# navigator_plugin_binaries/pe.py:56
+"Characteristics" = "Ominaisuudet"
+# navigator_plugin_binaries/pe.py:141
+"Functions" = "Funktiot"
+# navigator_plugin_binaries/pe.py:141
+"Exported names" = "Viedyt nimet"
+# navigator_plugin_binaries/pe.py:63, navigator_plugin_binaries/tree.py:70
+"Format" = "Muoto"
+# navigator_plugin_binaries/pe.py:72
+"Image base" = "Kuvan kanta-osoite"
+# navigator_plugin_binaries/pe.py:73
+"Subsystem" = "Alijärjestelmä"
+# navigator_plugin_binaries/pe.py:74
+"DLL characteristics" = "DLL-ominaisuudet"
+# navigator_plugin_binaries/pe.py:76
+"Runtime" = "Ajonaikainen ympäristö"
+# navigator_plugin_binaries/pe.py:88
+"Virtual size" = "Virtuaalikoko"
+# navigator_plugin_binaries/pe.py:120
+"ordinal {number}" = "järjestysnumero {number}"
+# navigator_plugin_binaries/settings.py:14
+"Binaries" = "Binäärit"
+# navigator_plugin_binaries/tree.py:70
+"File" = "Tiedosto"
+# navigator_plugin_binaries/tree.py:69
+"Not an ELF, PE or Mach-O file" = "Ei ELF-, PE- tai Mach-O-tiedosto"
+# navigator_plugin_binaries/tree.py:116
+"Problems" = "Ongelmat"
+# navigator_plugin_binaries/tree.py:46
+"not found" = "ei löydy"
+# navigator_plugin_binaries/tree.py:80, navigator_plugin_binaries/tree.py:91, navigator_plugin_binaries/tree.py:109 ...
+"Needed libraries" = "Tarvittavat kirjastot"
+# navigator_plugin_binaries/tree.py:114
+"Strings" = "Merkkijonot"
+# navigator_plugin_binaries/tree.py:83
+"All libraries loaded" = "Kaikki ladatut kirjastot"
+# navigator_plugin_binaries/tree.py:103
+"Architectures" = "Arkkitehtuurit"

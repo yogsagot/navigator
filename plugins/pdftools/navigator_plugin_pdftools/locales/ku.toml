@@ -1,0 +1,106 @@
+[meta]
+name = "Kurmancî"
+
+[strings]
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:13, navigator_plugin_pdftools/__init__.py:123
+"Merge PDF Files" = "Pelên PDF Têkel Bike"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:21
+"~F~iles, in this order" = "~P~el, bi vê rêzê"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:38
+"Move ~u~p" = "Ber bi ~j~or"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:46
+"Move ~d~own" = "Ber bi ~x~war"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:55
+"~N~ew file" = "Pelê ~n~û"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:12, navigator_plugin_pdftools/__init__.py:175
+"Rotate Pages" = "Rûpelan Bizivirîne"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:22
+"~P~ages (1-3,5,8-)" = "~R~ûpel (1-3,5,8-)"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:29
+"~T~urn" = "~Z~ivirandin"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"90 degrees ~c~lockwise" = "90 pile ~b~i aliyê saetê"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"~1~80 degrees" = "~1~80 pile"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"90 degrees ~a~nticlockwise" = "90 pile ~d~ijî aliyê saetê"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:46
+"~R~eplace the original" = "Ya ~e~slî biguherîne"
+# navigator_plugin_pdftools/__init__.py:49
+"PDF files are worked on on this computer's disk only" = "Pelên PDF tenê li ser dîska vê kompûterê tên xebitandin"
+# navigator_plugin_pdftools/__init__.py:51
+"Select two PDF files or more" = "Du an zêdetir pelên PDF hilbijêre"
+# navigator_plugin_pdftools/__init__.py:53
+"No PDF file is selected" = "Tu pelê PDF nehatiye hilbijartin"
+# navigator_plugin_pdftools/__init__.py:229
+"PDF: rotate pages..." = "PDF: rûpelan bizivirîne..."
+# navigator_plugin_pdftools/__init__.py:230
+"PDF: extract pages..." = "PDF: rûpelan derxe..."
+# navigator_plugin_pdftools/__init__.py:133
+"Split into Pages" = "Li Rûpelan Parçe Bike"
+# navigator_plugin_pdftools/__init__.py:154, navigator_plugin_pdftools/__init__.py:140
+"Extract Pages" = "Rûpelan Derxe"
+# navigator_plugin_pdftools/__init__.py:200, navigator_plugin_pdftools/__init__.py:182, navigator_plugin_pdftools/__init__.py:185 ...
+"Encrypt PDF" = "PDF Şîfre Bike"
+# navigator_plugin_pdftools/__init__.py:221, navigator_plugin_pdftools/__init__.py:212, navigator_plugin_pdftools/commands.py:41
+"Decrypt PDF" = "Şîfreya PDF Rake"
+# navigator_plugin_pdftools/__init__.py:245
+"PD~F~ tools" = "Am~û~rên PDF"
+# navigator_plugin_pdftools/__init__.py:189
+"The passwords differ" = "Şîfre cuda ne"
+# navigator_plugin_pdftools/__init__.py:193
+"The cryptography package is not installed: the PDF is locked with RC4, which is weak. Install cryptography for AES-256." = "Pakêta cryptography ne sazkirî ye: PDF bi RC4 tê girtin, ku qels e. Ji bo AES-256 cryptography saz bike."
+# navigator_plugin_pdftools/__init__.py:209
+"None of the selected PDF files is encrypted" = "Tu ji pelên PDF yên hilbijartî ne şîfrekirî ye"
+# navigator_plugin_pdftools/__init__.py:246
+"~M~erge..." = "~T~êkel bike..."
+# navigator_plugin_pdftools/__init__.py:246
+"~S~plit into pages" = "Li rûpelan ~p~arçe bike"
+# navigator_plugin_pdftools/__init__.py:247
+"~E~xtract pages..." = "Rûpelan ~d~erxe..."
+# navigator_plugin_pdftools/__init__.py:247
+"~R~otate pages..." = "Rûpelan ~b~izivirîne..."
+# navigator_plugin_pdftools/__init__.py:248
+"E~n~crypt..." = "Şî~f~re bike..."
+# navigator_plugin_pdftools/__init__.py:248
+"~D~ecrypt..." = "Şîfreyê ~r~ake..."
+# navigator_plugin_pdftools/__init__.py:108
+"{n} file written" = ["{n} pel hat nivîsîn", "{n} pel hatin nivîsîn"]
+# navigator_plugin_pdftools/__init__.py:182
+"Password to open the PDF with" = "Şîfreya vekirina PDFê"
+# navigator_plugin_pdftools/__init__.py:185
+"The same password again" = "Heman şîfre dîsa"
+# navigator_plugin_pdftools/__init__.py:62
+"PDF tools" = "Amûrên PDF"
+# navigator_plugin_pdftools/__init__.py:141
+"~P~ages to extract (1-3,5,8-)" = "~R~ûpelên ji bo derxistinê (1-3,5,8-)"
+# navigator_plugin_pdftools/__init__.py:212
+"Password of the selected PDF files" = "Şîfreya pelên PDF yên hilbijartî"
+# navigator_plugin_pdftools/__init__.py:211
+"Password of {name}" = "Şîfreya {name}"
+# navigator_plugin_pdftools/commands.py:11
+"Merge PDF files" = "Pelên PDF têkel bike"
+# navigator_plugin_pdftools/commands.py:17
+"Split PDF into pages" = "PDFê li rûpelan parçe bike"
+# navigator_plugin_pdftools/commands.py:23
+"Extract PDF pages" = "Rûpelên PDF derxe"
+# navigator_plugin_pdftools/commands.py:29
+"Rotate PDF pages" = "Rûpelên PDF bizivirîne"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.py:35
+"Give the new file a name" = "Navekî bide pelê nû"
+# navigator_plugin_pdftools/pdfops.py:206
+"Pages turn by 90, 180 or 270 degrees" = "Rûpel bi 90, 180 an 270 pileyan dizivirin"
+# navigator_plugin_pdftools/pdfops.py:229
+"Give a password" = "Şîfreyekê bide"
+# navigator_plugin_pdftools/pdfops.py:62
+"{text} is not a page or a range of pages" = "{text} ne rûpelek an navberek rûpelan e"
+# navigator_plugin_pdftools/pdfops.py:69
+"{text}: the document has pages 1 to {count}" = "{text}: belgeyê rûpelên 1 heta {count} hene"
+# navigator_plugin_pdftools/pdfops.py:98
+"{name} is not a PDF that can be read: {reason}" = "{name} ne PDFek xwendbar e: {reason}"
+# navigator_plugin_pdftools/pdfops.py:108
+"Wrong password for {name}" = "Şîfreya {name} şaş e"
+# navigator_plugin_pdftools/pdfops.py:103
+"{name} is encrypted with AES: install cryptography to open it" = "{name} bi AES şîfrekirî ye: ji bo vekirinê cryptography saz bike"
+# navigator_plugin_pdftools/pdfops.py:107
+"{name} needs a password: decrypt it first" = "{name} şîfreyê dixwaze: pêşî şîfreyê rake"

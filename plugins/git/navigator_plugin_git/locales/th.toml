@@ -1,0 +1,198 @@
+[meta]
+name = "ไทย"
+
+[strings]
+# navigator_plugin_git/commit_window/commit_window.nml:28, navigator_plugin_git/__init__.py:166, navigator_plugin_git/commands.py:26
+"Git commit" = "คอมมิต Git"
+# navigator_plugin_git/commit_window/commit_window.nml:79
+"~M~essage" = "ข้อความ(~M~)"
+# navigator_plugin_git/commit_window/commit_window.nml:95
+"~A~mend" = "แก้คอมมิต(~A~)"
+# navigator_plugin_git/commit_window/commit_window.nml:96
+"Change the last commit instead of making a new one" = "แก้คอมมิตล่าสุดแทนการสร้างใหม่"
+# navigator_plugin_git/commit_window/commit_window.nml:100, navigator_plugin_git/commit_window/commit_window.nml:155
+"~C~ommit" = "คอมมิต(~C~)"
+# navigator_plugin_git/commit_window/commit_window.nml:111
+"Me~s~sage..." = "ข้อความ(~S~)..."
+# navigator_plugin_git/commit_window/commit_window.nml:118
+"Write the whole message in the editor" = "เขียนข้อความทั้งหมดในตัวแก้ไข"
+# navigator_plugin_git/commit_window/commit_window.nml:122
+"~R~ollback..." = "ย้อนกลับ(~R~)..."
+# navigator_plugin_git/commit_window/commit_window.nml:129
+"Undo the changes to the file under the cursor" = "เลิกทำการเปลี่ยนแปลงของไฟล์ที่เคอร์เซอร์"
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+"~G~it" = "Git(~G~)"
+# navigator_plugin_git/commit_window/commit_window.nml:144
+"Stage, compare and commit the work tree's changes" = "stage เปรียบเทียบ และคอมมิตการเปลี่ยนแปลงใน work tree"
+# navigator_plugin_git/commit_window/commit_window.nml:145, navigator_plugin_git/log_window/log_window.nml:118
+"~R~e-read" = "อ่านใหม่(~R~)"
+# navigator_plugin_git/commit_window/commit_window.nml:147
+"~S~tage or unstage" = "stage หรือ unstage(~S~)"
+# navigator_plugin_git/commit_window/commit_window.nml:148
+"Stage ~a~ll" = "stage ทั้งหมด(~A~)"
+# navigator_plugin_git/commit_window/commit_window.nml:149
+"~U~nstage all" = "unstage ทั้งหมด(~U~)"
+# navigator_plugin_git/commit_window/commit_window.nml:150, navigator_plugin_git/log_window/log_window.nml:120
+"~D~iff" = "ความต่าง(~D~)"
+# navigator_plugin_git/commit_window/commit_window.nml:151
+"~E~dit file" = "แก้ไขไฟล์(~E~)"
+# navigator_plugin_git/commit_window/commit_window.nml:152
+"R~o~llback..." = "ย้อนกลับ(~O~)..."
+# navigator_plugin_git/commit_window/commit_window.nml:154
+"~M~essage..." = "ข้อความ(~M~)..."
+# navigator_plugin_git/commit_window/commit_window.nml:157
+"Lo~g~" = "ประวัติ(~G~)"
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+"~B~ranches..." = "แบรนช์(~B~)..."
+# navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
+"Git log" = "ประวัติ Git"
+# navigator_plugin_git/log_window/log_window.nml:74
+"~F~ilter" = "ตัวกรอง(~F~)"
+# navigator_plugin_git/log_window/log_window.nml:84
+"Show only the commits whose subject, author or hash holds this" = "แสดงเฉพาะคอมมิตที่หัวเรื่อง ผู้เขียน หรือแฮชมีข้อความนี้"
+# navigator_plugin_git/log_window/log_window.nml:117
+"The repository's history, branches and changes" = "ประวัติ แบรนช์ และการเปลี่ยนแปลงของคลัง"
+# navigator_plugin_git/log_window/log_window.nml:119
+"~A~ll branches" = "ทุกแบรนช์(~A~)"
+# navigator_plugin_git/log_window/log_window.nml:121
+"The file under the cursor beside its version before the commit" = "ไฟล์ที่เคอร์เซอร์เทียบกับรุ่นก่อนคอมมิต"
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+"~C~ommit..." = "คอมมิต(~C~)..."
+# navigator_plugin_git/settings_page/settings_page.nml:22
+"~C~ommits read at a time" = "จำนวนคอมมิตที่อ่านต่อครั้ง(~C~)"
+# navigator_plugin_git/settings_page/settings_page.nml:34
+"Draw the commit ~g~raph" = "วาดกราฟคอมมิต(~G~)"
+# navigator_plugin_git/settings_page/settings_page.nml:43
+"Open the Log on ~a~ll branches" = "เปิดประวัติบนทุกแบรนช์(~A~)"
+# navigator_plugin_git/__init__.py:69
+"The git command is not installed" = "ไม่ได้ติดตั้งคำสั่ง git"
+# navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
+"The active panel is not in a git repository" = "พาเนลที่ใช้งานไม่ได้อยู่ในคลัง git"
+# navigator_plugin_git/__init__.py:148
+"Git: ~h~istory of this file" = "Git: ประวัติของไฟล์นี้(~H~)"
+# navigator_plugin_git/__init__.py:185
+"~L~og" = "บันทึก(~L~)"
+# navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
+"Git" = "Git"
+# navigator_plugin_git/branch_tree/branch_tree.py:43, navigator_plugin_git/commands.py:45
+"All branches" = "ทุกแบรนช์"
+# navigator_plugin_git/branch_tree/branch_tree.py:37
+"Local" = "ภายในเครื่อง"
+# navigator_plugin_git/branch_tree/branch_tree.py:39
+"Remotes" = "รีโมต"
+# navigator_plugin_git/branch_tree/branch_tree.py:42
+"Tags" = "แท็ก"
+# navigator_plugin_git/branch_tree/branch_tree.py:35
+"HEAD ({branch})" = "HEAD ({branch})"
+# navigator_plugin_git/branches.py:88
+"~N~ew branch..." = "แบรนช์ใหม่(~N~)..."
+# navigator_plugin_git/branches.py:89
+"Checkout ~t~ag or revision..." = "เช็กเอาต์แท็กหรือรีวิชัน(~T~)..."
+# navigator_plugin_git/branches.py:125
+"~N~ew branch from..." = "แบรนช์ใหม่จากที่นี่(~N~)..."
+# navigator_plugin_git/branches.py:91
+"Local branches" = "แบรนช์ในเครื่อง"
+# navigator_plugin_git/branches.py:91
+"Remote branches" = "แบรนช์รีโมต"
+# navigator_plugin_git/branches.py:124
+"~C~heckout" = "เช็กเอาต์(~C~)"
+# navigator_plugin_git/branches.py:127
+"~M~erge into current" = "รวมเข้าแบรนช์ปัจจุบัน(~M~)"
+# navigator_plugin_git/branches.py:129
+"~R~ename..." = "เปลี่ยนชื่อ(~R~)..."
+# navigator_plugin_git/branches.py:178
+"New branch" = "แบรนช์ใหม่"
+# navigator_plugin_git/branches.py:206
+"{name} is not merged: its commits would be lost. Delete it anyway?" = "{name} ยังไม่ได้ถูกรวม: คอมมิตของมันจะหายไป ลบต่อไหม?"
+# navigator_plugin_git/branches.py:131
+"~D~elete" = "ลบ(~D~)"
+# navigator_plugin_git/branches.py:102
+"Branches: {head}" = "แบรนช์: {head}"
+# navigator_plugin_git/branches.py:108
+"Checkout tag or revision" = "เช็กเอาต์แท็กหรือรีวิชัน"
+# navigator_plugin_git/branches.py:108
+"~T~ag, branch or commit" = "แท็ก แบรนช์ หรือคอมมิต(~T~)"
+# navigator_plugin_git/branches.py:161
+"{name} is not a valid branch name" = "{name} ไม่ใช่ชื่อแบรนช์ที่ถูกต้อง"
+# navigator_plugin_git/branches.py:102
+"no commit yet" = "ยังไม่มีคอมมิต"
+# navigator_plugin_git/branches.py:180
+"Creating {ref}" = "กำลังสร้าง {ref}"
+# navigator_plugin_git/branches.py:185
+"Merging {ref}" = "กำลังรวม {ref}"
+# navigator_plugin_git/branches.py:191
+"Merging {ref} stopped on conflicts. Resolve them, stage the files and commit." = "การรวม {ref} หยุดเพราะข้อขัดแย้ง แก้ไขข้อขัดแย้ง stage ไฟล์ แล้วคอมมิต"
+# navigator_plugin_git/branches.py:200, navigator_plugin_git/branches.py:209
+"Deleting {ref}" = "กำลังลบ {ref}"
+# navigator_plugin_git/branches.py:138, navigator_plugin_git/branches.py:141, navigator_plugin_git/branches.py:110
+"Checking out {ref}" = "กำลังเช็กเอาต์ {ref}"
+# navigator_plugin_git/branches.py:147
+"Rename branch" = "เปลี่ยนชื่อแบรนช์"
+# navigator_plugin_git/branches.py:147
+"~N~ew name" = "ชื่อใหม่(~N~)"
+# navigator_plugin_git/branches.py:196
+"Delete the branch {name}?" = "ลบแบรนช์ {name} ไหม?"
+# navigator_plugin_git/branches.py:151
+"Renaming {ref}" = "กำลังเปลี่ยนชื่อ {ref}"
+# navigator_plugin_git/commands.py:32
+"Git branches" = "แบรนช์ Git"
+# navigator_plugin_git/commands.py:51
+"Show diff" = "แสดงความต่าง"
+# navigator_plugin_git/commands.py:57
+"Stage" = "stage"
+# navigator_plugin_git/commands.py:63
+"Stage all" = "stage ทั้งหมด"
+# navigator_plugin_git/commands.py:69
+"Unstage all" = "unstage ทั้งหมด"
+# navigator_plugin_git/commands.py:75, navigator_plugin_git/commit_window/commit_window.py:271
+"Rollback" = "ย้อนกลับ"
+# navigator_plugin_git/commands.py:81
+"Commit" = "คอมมิต"
+# navigator_plugin_git/commands.py:87
+"Edit message" = "แก้ไขข้อความ"
+# navigator_plugin_git/commands.py:93
+"Edit" = "แก้ไข"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Subject" = "หัวข้อ"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Author" = "ผู้เขียน"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Date" = "วันที่"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Hash" = "แฮช"
+# navigator_plugin_git/commit_window/commit_window.py:269
+"Undo the changes to {names}? They are lost." = ["เลิกทำการเปลี่ยนแปลงของ {names} ไหม? จะสูญหาย"]
+# navigator_plugin_git/commit_window/commit_window.py:125
+"detached HEAD" = "HEAD ที่แยกออก"
+# navigator_plugin_git/commit_window/commit_window.py:53
+"Git commit: {name}" = "คอมมิต Git: {name}"
+# navigator_plugin_git/commit_window/commit_window.py:129
+"{branch}: nothing to commit" = "{branch}: ไม่มีอะไรให้คอมมิต"
+# navigator_plugin_git/commit_window/commit_window.py:133
+"{n} not staged" = ["ยังไม่ stage {n}"]
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+"nothing" = "ไม่มี"
+# navigator_plugin_git/commit_window/commit_window.py:315
+"Committed {sha}" = "คอมมิต {sha} แล้ว"
+# navigator_plugin_git/commit_window/commit_window.py:131
+"{branch}: {n} staged" = ["{branch}: stage แล้ว {n}"]
+# navigator_plugin_git/commit_window/commit_window.py:227, navigator_plugin_git/commit_window/commit_window.py:233
+"index:{path}" = "index:{path}"
+# navigator_plugin_git/file_list/file_list.py:54
+"File" = "ไฟล์"
+# navigator_plugin_git/file_list/file_list.py:36
+"Staged" = "stage แล้ว"
+# navigator_plugin_git/file_list/file_list.py:36
+"Changes" = "การเปลี่ยนแปลง"
+# navigator_plugin_git/file_list/file_list.py:36
+"Conflicts" = "ข้อขัดแย้ง"
+# navigator_plugin_git/file_list/file_list.py:37
+"Untracked" = "ไม่ได้ติดตาม"
+# navigator_plugin_git/git_diff.py:29
+"Diff {left} with {right}" = "ความต่างระหว่าง {left} กับ {right}"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commits" = "ไม่มีคอมมิต"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commit matches the filter" = "ไม่มีคอมมิตที่ตรงกับตัวกรอง"
+# navigator_plugin_git/log_window/log_window.py:67
+"Git log: {what}" = "ประวัติ Git: {what}"

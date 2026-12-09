@@ -1,0 +1,198 @@
+[meta]
+name = "한국어"
+
+[strings]
+# navigator_plugin_git/commit_window/commit_window.nml:28, navigator_plugin_git/__init__.py:166, navigator_plugin_git/commands.py:26
+"Git commit" = "Git 커밋"
+# navigator_plugin_git/commit_window/commit_window.nml:79
+"~M~essage" = "메시지(~M~)"
+# navigator_plugin_git/commit_window/commit_window.nml:95
+"~A~mend" = "수정(~A~)"
+# navigator_plugin_git/commit_window/commit_window.nml:96
+"Change the last commit instead of making a new one" = "새 커밋을 만들지 않고 마지막 커밋을 고칩니다"
+# navigator_plugin_git/commit_window/commit_window.nml:100, navigator_plugin_git/commit_window/commit_window.nml:155
+"~C~ommit" = "커밋(~C~)"
+# navigator_plugin_git/commit_window/commit_window.nml:111
+"Me~s~sage..." = "메시지(~S~)..."
+# navigator_plugin_git/commit_window/commit_window.nml:118
+"Write the whole message in the editor" = "편집기에서 메시지 전체를 씁니다"
+# navigator_plugin_git/commit_window/commit_window.nml:122
+"~R~ollback..." = "롤백(~R~)..."
+# navigator_plugin_git/commit_window/commit_window.nml:129
+"Undo the changes to the file under the cursor" = "커서 위치 파일의 변경을 되돌립니다"
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+"~G~it" = "~G~it"
+# navigator_plugin_git/commit_window/commit_window.nml:144
+"Stage, compare and commit the work tree's changes" = "작업 트리의 변경을 스테이징, 비교, 커밋"
+# navigator_plugin_git/commit_window/commit_window.nml:145, navigator_plugin_git/log_window/log_window.nml:118
+"~R~e-read" = "다시 읽기(~R~)"
+# navigator_plugin_git/commit_window/commit_window.nml:147
+"~S~tage or unstage" = "스테이징/해제(~S~)"
+# navigator_plugin_git/commit_window/commit_window.nml:148
+"Stage ~a~ll" = "모두 스테이징(~A~)"
+# navigator_plugin_git/commit_window/commit_window.nml:149
+"~U~nstage all" = "모두 스테이징 해제(~U~)"
+# navigator_plugin_git/commit_window/commit_window.nml:150, navigator_plugin_git/log_window/log_window.nml:120
+"~D~iff" = "차이(~D~)"
+# navigator_plugin_git/commit_window/commit_window.nml:151
+"~E~dit file" = "파일 편집(~E~)"
+# navigator_plugin_git/commit_window/commit_window.nml:152
+"R~o~llback..." = "롤백(~O~)..."
+# navigator_plugin_git/commit_window/commit_window.nml:154
+"~M~essage..." = "메시지(~M~)..."
+# navigator_plugin_git/commit_window/commit_window.nml:157
+"Lo~g~" = "로그(~G~)"
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+"~B~ranches..." = "브랜치(~B~)..."
+# navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
+"Git log" = "Git 로그"
+# navigator_plugin_git/log_window/log_window.nml:74
+"~F~ilter" = "필터(~F~)"
+# navigator_plugin_git/log_window/log_window.nml:84
+"Show only the commits whose subject, author or hash holds this" = "제목, 작성자, 해시에 이것이 들어 있는 커밋만 표시"
+# navigator_plugin_git/log_window/log_window.nml:117
+"The repository's history, branches and changes" = "저장소의 기록, 브랜치, 변경"
+# navigator_plugin_git/log_window/log_window.nml:119
+"~A~ll branches" = "모든 브랜치(~A~)"
+# navigator_plugin_git/log_window/log_window.nml:121
+"The file under the cursor beside its version before the commit" = "커서 위치의 파일을 커밋 전 버전과 나란히 표시"
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+"~C~ommit..." = "커밋(~C~)..."
+# navigator_plugin_git/settings_page/settings_page.nml:22
+"~C~ommits read at a time" = "한 번에 읽는 커밋 수(~C~)"
+# navigator_plugin_git/settings_page/settings_page.nml:34
+"Draw the commit ~g~raph" = "커밋 그래프 그리기(~G~)"
+# navigator_plugin_git/settings_page/settings_page.nml:43
+"Open the Log on ~a~ll branches" = "로그를 모든 브랜치로 열기(~A~)"
+# navigator_plugin_git/__init__.py:69
+"The git command is not installed" = "git 명령이 설치되어 있지 않습니다"
+# navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
+"The active panel is not in a git repository" = "활성 패널이 git 저장소 안에 있지 않습니다"
+# navigator_plugin_git/__init__.py:148
+"Git: ~h~istory of this file" = "Git: 이 파일의 기록(~H~)"
+# navigator_plugin_git/__init__.py:185
+"~L~og" = "로그(~L~)"
+# navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
+"Git" = "Git"
+# navigator_plugin_git/branch_tree/branch_tree.py:43, navigator_plugin_git/commands.py:45
+"All branches" = "모든 브랜치"
+# navigator_plugin_git/branch_tree/branch_tree.py:37
+"Local" = "로컬"
+# navigator_plugin_git/branch_tree/branch_tree.py:39
+"Remotes" = "원격"
+# navigator_plugin_git/branch_tree/branch_tree.py:42
+"Tags" = "태그"
+# navigator_plugin_git/branch_tree/branch_tree.py:35
+"HEAD ({branch})" = "HEAD ({branch})"
+# navigator_plugin_git/branches.py:88
+"~N~ew branch..." = "새 브랜치(~N~)..."
+# navigator_plugin_git/branches.py:89
+"Checkout ~t~ag or revision..." = "태그나 리비전 체크아웃(~T~)..."
+# navigator_plugin_git/branches.py:125
+"~N~ew branch from..." = "여기서 새 브랜치(~N~)..."
+# navigator_plugin_git/branches.py:91
+"Local branches" = "로컬 브랜치"
+# navigator_plugin_git/branches.py:91
+"Remote branches" = "원격 브랜치"
+# navigator_plugin_git/branches.py:124
+"~C~heckout" = "체크아웃(~C~)"
+# navigator_plugin_git/branches.py:127
+"~M~erge into current" = "현재 브랜치에 병합(~M~)"
+# navigator_plugin_git/branches.py:129
+"~R~ename..." = "이름 바꾸기(~R~)..."
+# navigator_plugin_git/branches.py:178
+"New branch" = "새 브랜치"
+# navigator_plugin_git/branches.py:206
+"{name} is not merged: its commits would be lost. Delete it anyway?" = "{name}은(는) 병합되지 않았습니다: 그 커밋을 잃게 됩니다. 그래도 삭제하시겠습니까?"
+# navigator_plugin_git/branches.py:131
+"~D~elete" = "삭제(~D~)"
+# navigator_plugin_git/branches.py:102
+"Branches: {head}" = "브랜치: {head}"
+# navigator_plugin_git/branches.py:108
+"Checkout tag or revision" = "태그나 리비전 체크아웃"
+# navigator_plugin_git/branches.py:108
+"~T~ag, branch or commit" = "태그, 브랜치 또는 커밋(~T~)"
+# navigator_plugin_git/branches.py:161
+"{name} is not a valid branch name" = "{name}은(는) 올바른 브랜치 이름이 아닙니다"
+# navigator_plugin_git/branches.py:102
+"no commit yet" = "아직 커밋 없음"
+# navigator_plugin_git/branches.py:180
+"Creating {ref}" = "{ref} 만드는 중"
+# navigator_plugin_git/branches.py:185
+"Merging {ref}" = "{ref} 병합 중"
+# navigator_plugin_git/branches.py:191
+"Merging {ref} stopped on conflicts. Resolve them, stage the files and commit." = "{ref} 병합이 충돌로 멈췄습니다. 충돌을 해결하고 파일을 스테이징한 뒤 커밋하십시오."
+# navigator_plugin_git/branches.py:200, navigator_plugin_git/branches.py:209
+"Deleting {ref}" = "{ref} 삭제 중"
+# navigator_plugin_git/branches.py:138, navigator_plugin_git/branches.py:141, navigator_plugin_git/branches.py:110
+"Checking out {ref}" = "{ref} 체크아웃 중"
+# navigator_plugin_git/branches.py:147
+"Rename branch" = "브랜치 이름 바꾸기"
+# navigator_plugin_git/branches.py:147
+"~N~ew name" = "새 이름(~N~)"
+# navigator_plugin_git/branches.py:196
+"Delete the branch {name}?" = "브랜치 {name}을(를) 삭제하시겠습니까?"
+# navigator_plugin_git/branches.py:151
+"Renaming {ref}" = "{ref} 이름 바꾸는 중"
+# navigator_plugin_git/commands.py:32
+"Git branches" = "Git 브랜치"
+# navigator_plugin_git/commands.py:51
+"Show diff" = "차이 보기"
+# navigator_plugin_git/commands.py:57
+"Stage" = "스테이징"
+# navigator_plugin_git/commands.py:63
+"Stage all" = "모두 스테이징"
+# navigator_plugin_git/commands.py:69
+"Unstage all" = "모두 해제"
+# navigator_plugin_git/commands.py:75, navigator_plugin_git/commit_window/commit_window.py:271
+"Rollback" = "롤백"
+# navigator_plugin_git/commands.py:81
+"Commit" = "커밋"
+# navigator_plugin_git/commands.py:87
+"Edit message" = "메시지 편집"
+# navigator_plugin_git/commands.py:93
+"Edit" = "편집"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Subject" = "주제"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Author" = "작성자"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Date" = "날짜"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Hash" = "해시"
+# navigator_plugin_git/commit_window/commit_window.py:269
+"Undo the changes to {names}? They are lost." = ["{names}의 변경을 되돌리시겠습니까? 변경 내용은 사라집니다."]
+# navigator_plugin_git/commit_window/commit_window.py:125
+"detached HEAD" = "분리된 HEAD"
+# navigator_plugin_git/commit_window/commit_window.py:53
+"Git commit: {name}" = "Git 커밋: {name}"
+# navigator_plugin_git/commit_window/commit_window.py:129
+"{branch}: nothing to commit" = "{branch}: 커밋할 것이 없음"
+# navigator_plugin_git/commit_window/commit_window.py:133
+"{n} not staged" = ["{n}개 스테이징 안 됨"]
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+"nothing" = "없음"
+# navigator_plugin_git/commit_window/commit_window.py:315
+"Committed {sha}" = "{sha} 커밋함"
+# navigator_plugin_git/commit_window/commit_window.py:131
+"{branch}: {n} staged" = ["{branch}: {n}개 스테이징됨"]
+# navigator_plugin_git/commit_window/commit_window.py:227, navigator_plugin_git/commit_window/commit_window.py:233
+"index:{path}" = "인덱스:{path}"
+# navigator_plugin_git/file_list/file_list.py:54
+"File" = "파일"
+# navigator_plugin_git/file_list/file_list.py:36
+"Staged" = "스테이징됨"
+# navigator_plugin_git/file_list/file_list.py:36
+"Changes" = "변경"
+# navigator_plugin_git/file_list/file_list.py:36
+"Conflicts" = "충돌"
+# navigator_plugin_git/file_list/file_list.py:37
+"Untracked" = "추적 안 됨"
+# navigator_plugin_git/git_diff.py:29
+"Diff {left} with {right}" = "{left}와(과) {right} 비교"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commits" = "커밋 없음"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commit matches the filter" = "필터에 맞는 커밋이 없습니다"
+# navigator_plugin_git/log_window/log_window.py:67
+"Git log: {what}" = "Git 로그: {what}"

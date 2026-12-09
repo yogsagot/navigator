@@ -1,0 +1,106 @@
+[meta]
+name = "Polski"
+
+[strings]
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:13, navigator_plugin_pdftools/__init__.py:123
+"Merge PDF Files" = "Scalanie plików PDF"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:21
+"~F~iles, in this order" = "~P~liki, w tej kolejności"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:38
+"Move ~u~p" = "~W~ górę"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:46
+"Move ~d~own" = "W ~d~ół"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:55
+"~N~ew file" = "~N~owy plik"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:12, navigator_plugin_pdftools/__init__.py:175
+"Rotate Pages" = "Obracanie stron"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:22
+"~P~ages (1-3,5,8-)" = "~S~trony (1-3,5,8-)"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:29
+"~T~urn" = "~O~bróć"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"90 degrees ~c~lockwise" = "90 stopni w ~p~rawo"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"~1~80 degrees" = "~1~80 stopni"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"90 degrees ~a~nticlockwise" = "90 stopni w ~l~ewo"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:46
+"~R~eplace the original" = "~Z~astąp oryginał"
+# navigator_plugin_pdftools/__init__.py:49
+"PDF files are worked on on this computer's disk only" = "Pliki PDF obsługiwane są tylko na dysku tego komputera"
+# navigator_plugin_pdftools/__init__.py:51
+"Select two PDF files or more" = "Wybierz co najmniej dwa pliki PDF"
+# navigator_plugin_pdftools/__init__.py:53
+"No PDF file is selected" = "Nie wybrano żadnego pliku PDF"
+# navigator_plugin_pdftools/__init__.py:229
+"PDF: rotate pages..." = "PDF: obróć strony..."
+# navigator_plugin_pdftools/__init__.py:230
+"PDF: extract pages..." = "PDF: wyodrębnij strony..."
+# navigator_plugin_pdftools/__init__.py:133
+"Split into Pages" = "Podział na strony"
+# navigator_plugin_pdftools/__init__.py:154, navigator_plugin_pdftools/__init__.py:140
+"Extract Pages" = "Wyodrębnianie stron"
+# navigator_plugin_pdftools/__init__.py:200, navigator_plugin_pdftools/__init__.py:182, navigator_plugin_pdftools/__init__.py:185 ...
+"Encrypt PDF" = "Szyfrowanie PDF"
+# navigator_plugin_pdftools/__init__.py:221, navigator_plugin_pdftools/__init__.py:212, navigator_plugin_pdftools/commands.py:41
+"Decrypt PDF" = "Odszyfrowanie PDF"
+# navigator_plugin_pdftools/__init__.py:245
+"PD~F~ tools" = "Narzędzia PD~F~"
+# navigator_plugin_pdftools/__init__.py:189
+"The passwords differ" = "Hasła się różnią"
+# navigator_plugin_pdftools/__init__.py:193
+"The cryptography package is not installed: the PDF is locked with RC4, which is weak. Install cryptography for AES-256." = "Pakiet cryptography nie jest zainstalowany: PDF jest zabezpieczony słabym RC4. Zainstaluj cryptography, aby użyć AES-256."
+# navigator_plugin_pdftools/__init__.py:209
+"None of the selected PDF files is encrypted" = "Żaden z wybranych plików PDF nie jest zaszyfrowany"
+# navigator_plugin_pdftools/__init__.py:246
+"~M~erge..." = "~S~cal..."
+# navigator_plugin_pdftools/__init__.py:246
+"~S~plit into pages" = "~P~odziel na strony"
+# navigator_plugin_pdftools/__init__.py:247
+"~E~xtract pages..." = "~W~yodrębnij strony..."
+# navigator_plugin_pdftools/__init__.py:247
+"~R~otate pages..." = "~O~bróć strony..."
+# navigator_plugin_pdftools/__init__.py:248
+"E~n~crypt..." = "~Z~aszyfruj..."
+# navigator_plugin_pdftools/__init__.py:248
+"~D~ecrypt..." = "O~d~szyfruj..."
+# navigator_plugin_pdftools/__init__.py:108
+"{n} file written" = ["Zapisano {n} plik", "Zapisano {n} pliki", "Zapisano {n} plików"]
+# navigator_plugin_pdftools/__init__.py:182
+"Password to open the PDF with" = "Hasło do otwarcia PDF"
+# navigator_plugin_pdftools/__init__.py:185
+"The same password again" = "To samo hasło ponownie"
+# navigator_plugin_pdftools/__init__.py:62
+"PDF tools" = "Narzędzia PDF"
+# navigator_plugin_pdftools/__init__.py:141
+"~P~ages to extract (1-3,5,8-)" = "~S~trony do wyodrębnienia (1-3,5,8-)"
+# navigator_plugin_pdftools/__init__.py:212
+"Password of the selected PDF files" = "Hasło wybranych plików PDF"
+# navigator_plugin_pdftools/__init__.py:211
+"Password of {name}" = "Hasło {name}"
+# navigator_plugin_pdftools/commands.py:11
+"Merge PDF files" = "Scal pliki PDF"
+# navigator_plugin_pdftools/commands.py:17
+"Split PDF into pages" = "Podziel PDF na strony"
+# navigator_plugin_pdftools/commands.py:23
+"Extract PDF pages" = "Wyodrębnij strony PDF"
+# navigator_plugin_pdftools/commands.py:29
+"Rotate PDF pages" = "Obróć strony PDF"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.py:35
+"Give the new file a name" = "Podaj nazwę nowego pliku"
+# navigator_plugin_pdftools/pdfops.py:206
+"Pages turn by 90, 180 or 270 degrees" = "Strony obraca się o 90, 180 lub 270 stopni"
+# navigator_plugin_pdftools/pdfops.py:229
+"Give a password" = "Podaj hasło"
+# navigator_plugin_pdftools/pdfops.py:62
+"{text} is not a page or a range of pages" = "{text} nie jest stroną ani zakresem stron"
+# navigator_plugin_pdftools/pdfops.py:69
+"{text}: the document has pages 1 to {count}" = "{text}: dokument ma strony od 1 do {count}"
+# navigator_plugin_pdftools/pdfops.py:98
+"{name} is not a PDF that can be read: {reason}" = "{name} nie jest czytelnym plikiem PDF: {reason}"
+# navigator_plugin_pdftools/pdfops.py:108
+"Wrong password for {name}" = "Złe hasło do {name}"
+# navigator_plugin_pdftools/pdfops.py:103
+"{name} is encrypted with AES: install cryptography to open it" = "{name} jest zaszyfrowany AES: zainstaluj cryptography, aby go otworzyć"
+# navigator_plugin_pdftools/pdfops.py:107
+"{name} needs a password: decrypt it first" = "{name} wymaga hasła: najpierw go odszyfruj"

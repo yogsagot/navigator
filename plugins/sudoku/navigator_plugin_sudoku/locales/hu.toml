@@ -1,0 +1,86 @@
+[meta]
+name = "Magyar"
+
+[strings]
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:9
+"Setup game" = "Játékbeállítások"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:16
+"~D~ifficulty" = "~N~ehézség"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~E~asy: every step is a cell only one digit fits" = "~K~önnyű: mindig van cella egyetlen számjeggyel"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~M~edium: a digit's last place, too" = "Köz~e~pes: egy számjegy utolsó helye is"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~H~ard: more than that" = "Ne~h~éz: ennél több"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:15, navigator_plugin_sudoku/__init__.py:29, navigator_plugin_sudoku/__init__.py:66 ...
+"Sudoku" = "Sudoku"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:74
+"~G~ame" = "~J~áték"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:76
+"~N~ew puzzle" = "Ú~j~ feladvány"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:77
+"~H~int" = "~T~ipp"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:78
+"Chec~k~" = "Ellen~ő~rzés"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:80
+"~U~ndo" = "~V~isszavonás"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:81
+"~R~edo" = "Új~r~a"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:82
+"~P~encil mode" = "~C~eruza mód"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:84
+"~B~est times" = "~L~egjobb idők"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:85
+"~S~etup" = "B~e~áll."
+# navigator_plugin_sudoku/__init__.py:69
+"Su~d~oku" = "Su~d~oku"
+# navigator_plugin_sudoku/commands.py:15
+"New puzzle" = "Új feladvány"
+# navigator_plugin_sudoku/commands.py:19
+"Hint" = "Tipp"
+# navigator_plugin_sudoku/commands.py:23
+"Check" = "Ellenőrzés"
+# navigator_plugin_sudoku/commands.py:31
+"Redo" = "Ismétlés"
+# navigator_plugin_sudoku/commands.py:35
+"Pencil mode" = "Ceruza mód"
+# navigator_plugin_sudoku/commands.py:39
+"Best times" = "Legjobb idők"
+# navigator_plugin_sudoku/commands.py:43
+"Setup" = "Beáll."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:65, navigator_plugin_sudoku/sudoku_window/sudoku_window.py:51
+"Making a puzzle..." = "Feladvány készítése..."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:36
+"Hint: the solution has {digit} here" = "Tipp: a megoldásban itt {digit} áll"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:155
+"{n} cell is wrong" = ["{n} cella hibás", "{n} cella hibás"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:156
+"Nothing wrong so far" = "Eddig nincs hiba"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:183
+"Solved in {time} with {n} hint: not a best time" = ["Megoldva, idő: {time}, {n} tippel: nem számít legjobb időnek", "Megoldva, idő: {time}, {n} tippel: nem számít legjobb időnek"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Easy" = "Könnyű"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Medium" = "Közepes"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Hard" = "Nehéz"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:29
+"Hint: only {digit} fits this cell" = "Tipp: ebbe a cellába csak {digit} illik"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:31
+"Hint: {digit} has no other place in this row" = "Tipp: a(z) {digit} számjegynek nincs más helye ebben a sorban"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:33
+"Hint: {digit} has no other place in this column" = "Tipp: a(z) {digit} számjegynek nincs más helye ebben az oszlopban"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:35
+"Hint: {digit} has no other place in this box" = "Tipp: a(z) {digit} számjegynek nincs más helye ebben a blokkban"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:79
+"Sudoku: {difficulty}" = "Sudoku: {difficulty}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:91
+"{n} hint" = ["{n} tipp", "{n} tipp"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:93
+"Pencil" = "Ceruza"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:108
+"Notes: {digits}" = "Jegyzetek: {digits}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:116
+"Solved in {time}!" = "Megoldva, idő: {time}!"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:202
+"Best Times: {difficulty}" = "Legjobb idők: {difficulty}"

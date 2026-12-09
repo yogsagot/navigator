@@ -1,0 +1,124 @@
+[meta]
+name = "Oʻzbekcha"
+
+[strings]
+# navigator_plugin_binaries/settings_page/settings_page.nml:22
+"~F~3 opens an executable's information" = "~F~3 bajariladigan fayl maʼlumotini ochadi"
+# navigator_plugin_binaries/settings_page/settings_page.nml:30
+"~S~hortest string" = "Eng ~q~isqa satr"
+# navigator_plugin_binaries/settings_page/settings_page.nml:41
+"~M~ost strings listed" = "Roʻyxatdagi eng ~k~oʻp satr"
+# navigator_plugin_binaries/__init__.py:106
+"~B~inary information" = "~B~inar maʼlumot"
+# navigator_plugin_binaries/__init__.py:53
+"Reading file" = "Fayl oʻqilmoqda"
+# navigator_plugin_binaries/__init__.py:89
+"Binary information" = "Binar maʼlumot"
+# navigator_plugin_binaries/elf.py:220, navigator_plugin_binaries/elf.py:223, navigator_plugin_binaries/macho.py:156 ...
+"Header" = "Sarlavha"
+# navigator_plugin_binaries/elf.py:221
+"Program headers" = "Dastur sarlavhalari"
+# navigator_plugin_binaries/elf.py:230, navigator_plugin_binaries/macho.py:120, navigator_plugin_binaries/pe.py:158
+"Sections" = "Seksiyalar"
+# navigator_plugin_binaries/elf.py:231
+"Dynamic" = "Dinamik"
+# navigator_plugin_binaries/elf.py:232
+"Dynamic symbols" = "Dinamik simvollar"
+# navigator_plugin_binaries/elf.py:233, navigator_plugin_binaries/macho.py:167, navigator_plugin_binaries/macho.py:169
+"Symbols" = "Belgilar"
+# navigator_plugin_binaries/elf.py:68, navigator_plugin_binaries/macho.py:59
+"Class" = "Sinf"
+# navigator_plugin_binaries/elf.py:69
+"Byte order" = "Baytlar tartibi"
+# navigator_plugin_binaries/elf.py:70
+"OS/ABI" = "OT/ABI"
+# navigator_plugin_binaries/elf.py:71, navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97 ...
+"Type" = "Turi"
+# navigator_plugin_binaries/elf.py:72, navigator_plugin_binaries/pe.py:53
+"Machine" = "Mashina"
+# navigator_plugin_binaries/elf.py:73, navigator_plugin_binaries/macho.py:91, navigator_plugin_binaries/pe.py:71
+"Entry point" = "Kirish nuqtasi"
+# navigator_plugin_binaries/elf.py:74, navigator_plugin_binaries/elf.py:99, navigator_plugin_binaries/macho.py:60 ...
+"Flags" = "Bayroqlar"
+# navigator_plugin_binaries/elf.py:223
+"Interpreter" = "Interpretator"
+# navigator_plugin_binaries/elf.py:69
+"little-endian" = "little-endian"
+# navigator_plugin_binaries/elf.py:69
+"big-endian" = "big-endian"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/macho.py:119, navigator_plugin_binaries/pe.py:140 ...
+"Name" = "Nomi"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:119 ...
+"Address" = "Manzil"
+# navigator_plugin_binaries/elf.py:227, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:120 ...
+"Offset" = "Siljish"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:120
+"File size" = "Fayl hajmi"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:119
+"Memory size" = "Xotiradagi hajm"
+# navigator_plugin_binaries/elf.py:100
+"Alignment" = "Tekislash"
+# navigator_plugin_binaries/elf.py:201, navigator_plugin_binaries/macho.py:136
+"undefined" = "aniqlanmagan"
+# navigator_plugin_binaries/macho.py:59
+"CPU" = "CPU"
+# navigator_plugin_binaries/macho.py:159, navigator_plugin_binaries/macho.py:162
+"Load commands" = "Yuklash buyruqlari"
+# navigator_plugin_binaries/macho.py:75
+"Command" = "Buyruq"
+# navigator_plugin_binaries/macho.py:79, navigator_plugin_binaries/macho.py:85, navigator_plugin_binaries/tree.py:70
+"Path" = "Yoʻl"
+# navigator_plugin_binaries/macho.py:164
+"Segments" = "Segmentlar"
+# navigator_plugin_binaries/macho.py:166, navigator_plugin_binaries/tree.py:85
+"Run paths" = "Ishga tushirish yoʻllari"
+# navigator_plugin_binaries/macho.py:89
+"UUID" = "UUID"
+# navigator_plugin_binaries/macho.py:94
+"Platform" = "Platforma"
+# navigator_plugin_binaries/macho.py:95
+"Minimum OS" = "Eng past OT"
+# navigator_plugin_binaries/pe.py:159
+"Imports" = "Importlar"
+# navigator_plugin_binaries/pe.py:160
+"Exports" = "Eksportlar"
+# navigator_plugin_binaries/pe.py:54
+"Time stamp" = "Vaqt belgisi"
+# navigator_plugin_binaries/pe.py:56
+"Characteristics" = "Xususiyatlar"
+# navigator_plugin_binaries/pe.py:141
+"Functions" = "Funksiyalar"
+# navigator_plugin_binaries/pe.py:141
+"Exported names" = "Eksport qilingan nomlar"
+# navigator_plugin_binaries/pe.py:63, navigator_plugin_binaries/tree.py:70
+"Format" = "Format"
+# navigator_plugin_binaries/pe.py:72
+"Image base" = "Obraz bazasi"
+# navigator_plugin_binaries/pe.py:73
+"Subsystem" = "Quyi tizim"
+# navigator_plugin_binaries/pe.py:74
+"DLL characteristics" = "DLL xususiyatlari"
+# navigator_plugin_binaries/pe.py:76
+"Runtime" = "Ijro muhiti"
+# navigator_plugin_binaries/pe.py:88
+"Virtual size" = "Virtual hajm"
+# navigator_plugin_binaries/pe.py:120
+"ordinal {number}" = "tartib raqami {number}"
+# navigator_plugin_binaries/settings.py:14
+"Binaries" = "Binar fayllar"
+# navigator_plugin_binaries/tree.py:70
+"File" = "Fayl"
+# navigator_plugin_binaries/tree.py:69
+"Not an ELF, PE or Mach-O file" = "ELF, PE yoki Mach-O fayli emas"
+# navigator_plugin_binaries/tree.py:116
+"Problems" = "Muammolar"
+# navigator_plugin_binaries/tree.py:46
+"not found" = "topilmadi"
+# navigator_plugin_binaries/tree.py:80, navigator_plugin_binaries/tree.py:91, navigator_plugin_binaries/tree.py:109 ...
+"Needed libraries" = "Kerakli kutubxonalar"
+# navigator_plugin_binaries/tree.py:114
+"Strings" = "Satrlar"
+# navigator_plugin_binaries/tree.py:83
+"All libraries loaded" = "Yuklangan barcha kutubxonalar"
+# navigator_plugin_binaries/tree.py:103
+"Architectures" = "Arxitekturalar"

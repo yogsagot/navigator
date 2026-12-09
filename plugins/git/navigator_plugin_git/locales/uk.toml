@@ -1,0 +1,198 @@
+[meta]
+name = "Українська"
+
+[strings]
+# navigator_plugin_git/commit_window/commit_window.nml:28, navigator_plugin_git/__init__.py:166, navigator_plugin_git/commands.py:26
+"Git commit" = "Коміт Git"
+# navigator_plugin_git/commit_window/commit_window.nml:79
+"~M~essage" = "~Т~екст"
+# navigator_plugin_git/commit_window/commit_window.nml:95
+"~A~mend" = "~В~иправити"
+# navigator_plugin_git/commit_window/commit_window.nml:96
+"Change the last commit instead of making a new one" = "Змінити останній коміт замість створення нового"
+# navigator_plugin_git/commit_window/commit_window.nml:100, navigator_plugin_git/commit_window/commit_window.nml:155
+"~C~ommit" = "~К~оміт"
+# navigator_plugin_git/commit_window/commit_window.nml:111
+"Me~s~sage..." = "Ре~д~актор..."
+# navigator_plugin_git/commit_window/commit_window.nml:118
+"Write the whole message in the editor" = "Написати все повідомлення в редакторі"
+# navigator_plugin_git/commit_window/commit_window.nml:122
+"~R~ollback..." = "Відкот~и~ти..."
+# navigator_plugin_git/commit_window/commit_window.nml:129
+"Undo the changes to the file under the cursor" = "Скасувати зміни файлу під курсором"
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+"~G~it" = "~G~it"
+# navigator_plugin_git/commit_window/commit_window.nml:144
+"Stage, compare and commit the work tree's changes" = "Індексувати, порівнювати й фіксувати зміни робочого дерева"
+# navigator_plugin_git/commit_window/commit_window.nml:145, navigator_plugin_git/log_window/log_window.nml:118
+"~R~e-read" = "~О~новити"
+# navigator_plugin_git/commit_window/commit_window.nml:147
+"~S~tage or unstage" = "~І~ндексувати або прибрати"
+# navigator_plugin_git/commit_window/commit_window.nml:148
+"Stage ~a~ll" = "Індексувати ~в~се"
+# navigator_plugin_git/commit_window/commit_window.nml:149
+"~U~nstage all" = "~У~се прибрати з індексу"
+# navigator_plugin_git/commit_window/commit_window.nml:150, navigator_plugin_git/log_window/log_window.nml:120
+"~D~iff" = "~Р~ізниця"
+# navigator_plugin_git/commit_window/commit_window.nml:151
+"~E~dit file" = "~П~равити файл"
+# navigator_plugin_git/commit_window/commit_window.nml:152
+"R~o~llback..." = "Відкот~и~ти..."
+# navigator_plugin_git/commit_window/commit_window.nml:154
+"~M~essage..." = "Пові~д~омлення..."
+# navigator_plugin_git/commit_window/commit_window.nml:157
+"Lo~g~" = "~Ж~урнал"
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+"~B~ranches..." = "Гі~л~ки..."
+# navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
+"Git log" = "Журнал Git"
+# navigator_plugin_git/log_window/log_window.nml:74
+"~F~ilter" = "~Ф~ільтр"
+# navigator_plugin_git/log_window/log_window.nml:84
+"Show only the commits whose subject, author or hash holds this" = "Показувати лише коміти, чия тема, автор або хеш містять це"
+# navigator_plugin_git/log_window/log_window.nml:117
+"The repository's history, branches and changes" = "Історія, гілки та зміни репозиторію"
+# navigator_plugin_git/log_window/log_window.nml:119
+"~A~ll branches" = "~У~сі гілки"
+# navigator_plugin_git/log_window/log_window.nml:121
+"The file under the cursor beside its version before the commit" = "Файл під курсором поруч із його версією до коміту"
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+"~C~ommit..." = "~К~оміт..."
+# navigator_plugin_git/settings_page/settings_page.nml:22
+"~C~ommits read at a time" = "~К~омітів за одне читання"
+# navigator_plugin_git/settings_page/settings_page.nml:34
+"Draw the commit ~g~raph" = "Малювати ~г~раф комітів"
+# navigator_plugin_git/settings_page/settings_page.nml:43
+"Open the Log on ~a~ll branches" = "Відкривати журнал за ~у~сіма гілками"
+# navigator_plugin_git/__init__.py:69
+"The git command is not installed" = "Команду git не встановлено"
+# navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
+"The active panel is not in a git repository" = "Активна панель не в репозиторії git"
+# navigator_plugin_git/__init__.py:148
+"Git: ~h~istory of this file" = "Git: ~і~сторія цього файлу"
+# navigator_plugin_git/__init__.py:185
+"~L~og" = "~Ж~урнал"
+# navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
+"Git" = "Git"
+# navigator_plugin_git/branch_tree/branch_tree.py:43, navigator_plugin_git/commands.py:45
+"All branches" = "Усі гілки"
+# navigator_plugin_git/branch_tree/branch_tree.py:37
+"Local" = "Локальні"
+# navigator_plugin_git/branch_tree/branch_tree.py:39
+"Remotes" = "Віддалені"
+# navigator_plugin_git/branch_tree/branch_tree.py:42
+"Tags" = "Теги"
+# navigator_plugin_git/branch_tree/branch_tree.py:35
+"HEAD ({branch})" = "HEAD ({branch})"
+# navigator_plugin_git/branches.py:88
+"~N~ew branch..." = "~Н~ова гілка..."
+# navigator_plugin_git/branches.py:89
+"Checkout ~t~ag or revision..." = "Перейти до ~т~ега або ревізії..."
+# navigator_plugin_git/branches.py:125
+"~N~ew branch from..." = "~Н~ова гілка від..."
+# navigator_plugin_git/branches.py:91
+"Local branches" = "Локальні гілки"
+# navigator_plugin_git/branches.py:91
+"Remote branches" = "Віддалені гілки"
+# navigator_plugin_git/branches.py:124
+"~C~heckout" = "~П~ерейти"
+# navigator_plugin_git/branches.py:127
+"~M~erge into current" = "~З~лити в поточну"
+# navigator_plugin_git/branches.py:129
+"~R~ename..." = "П~е~рейменувати..."
+# navigator_plugin_git/branches.py:178
+"New branch" = "Нова гілка"
+# navigator_plugin_git/branches.py:206
+"{name} is not merged: its commits would be lost. Delete it anyway?" = "{name} не злита: її коміти буде втрачено. Однаково видалити?"
+# navigator_plugin_git/branches.py:131
+"~D~elete" = "~В~илучити"
+# navigator_plugin_git/branches.py:102
+"Branches: {head}" = "Гілки: {head}"
+# navigator_plugin_git/branches.py:108
+"Checkout tag or revision" = "Перехід до тега або ревізії"
+# navigator_plugin_git/branches.py:108
+"~T~ag, branch or commit" = "~Т~ег, гілка або коміт"
+# navigator_plugin_git/branches.py:161
+"{name} is not a valid branch name" = "{name} — неприпустима назва гілки"
+# navigator_plugin_git/branches.py:102
+"no commit yet" = "комітів ще немає"
+# navigator_plugin_git/branches.py:180
+"Creating {ref}" = "Створення {ref}"
+# navigator_plugin_git/branches.py:185
+"Merging {ref}" = "Злиття {ref}"
+# navigator_plugin_git/branches.py:191
+"Merging {ref} stopped on conflicts. Resolve them, stage the files and commit." = "Злиття {ref} зупинено на конфліктах. Розв'яжіть їх, проіндексуйте файли й зробіть коміт."
+# navigator_plugin_git/branches.py:200, navigator_plugin_git/branches.py:209
+"Deleting {ref}" = "Видалення {ref}"
+# navigator_plugin_git/branches.py:138, navigator_plugin_git/branches.py:141, navigator_plugin_git/branches.py:110
+"Checking out {ref}" = "Перехід на {ref}"
+# navigator_plugin_git/branches.py:147
+"Rename branch" = "Перейменування гілки"
+# navigator_plugin_git/branches.py:147
+"~N~ew name" = "~Н~ове ім'я"
+# navigator_plugin_git/branches.py:196
+"Delete the branch {name}?" = "Видалити гілку {name}?"
+# navigator_plugin_git/branches.py:151
+"Renaming {ref}" = "Перейменування {ref}"
+# navigator_plugin_git/commands.py:32
+"Git branches" = "Гілки Git"
+# navigator_plugin_git/commands.py:51
+"Show diff" = "Різниця"
+# navigator_plugin_git/commands.py:57
+"Stage" = "Індекс"
+# navigator_plugin_git/commands.py:63
+"Stage all" = "Індекс усе"
+# navigator_plugin_git/commands.py:69
+"Unstage all" = "Прибрати все"
+# navigator_plugin_git/commands.py:75, navigator_plugin_git/commit_window/commit_window.py:271
+"Rollback" = "Відкотити"
+# navigator_plugin_git/commands.py:81
+"Commit" = "Коміт"
+# navigator_plugin_git/commands.py:87
+"Edit message" = "Повідомл."
+# navigator_plugin_git/commands.py:93
+"Edit" = "Ред."
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Subject" = "Тема"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Author" = "Автор"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Date" = "Дата"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Hash" = "Хеш"
+# navigator_plugin_git/commit_window/commit_window.py:269
+"Undo the changes to {names}? They are lost." = ["Скасувати зміни в {names}? Їх буде втрачено.", "Скасувати зміни в {names}? Їх буде втрачено.", "Скасувати зміни в {names}? Їх буде втрачено."]
+# navigator_plugin_git/commit_window/commit_window.py:125
+"detached HEAD" = "від'єднаний HEAD"
+# navigator_plugin_git/commit_window/commit_window.py:53
+"Git commit: {name}" = "Коміт Git: {name}"
+# navigator_plugin_git/commit_window/commit_window.py:129
+"{branch}: nothing to commit" = "{branch}: нічого фіксувати"
+# navigator_plugin_git/commit_window/commit_window.py:133
+"{n} not staged" = ["{n} не в індексі", "{n} не в індексі", "{n} не в індексі"]
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+"nothing" = "нічого"
+# navigator_plugin_git/commit_window/commit_window.py:315
+"Committed {sha}" = "Зафіксовано {sha}"
+# navigator_plugin_git/commit_window/commit_window.py:131
+"{branch}: {n} staged" = ["{branch}: {n} в індексі", "{branch}: {n} в індексі", "{branch}: {n} в індексі"]
+# navigator_plugin_git/commit_window/commit_window.py:227, navigator_plugin_git/commit_window/commit_window.py:233
+"index:{path}" = "індекс:{path}"
+# navigator_plugin_git/file_list/file_list.py:54
+"File" = "Файл"
+# navigator_plugin_git/file_list/file_list.py:36
+"Staged" = "В індексі"
+# navigator_plugin_git/file_list/file_list.py:36
+"Changes" = "Зміни"
+# navigator_plugin_git/file_list/file_list.py:36
+"Conflicts" = "Конфлікти"
+# navigator_plugin_git/file_list/file_list.py:37
+"Untracked" = "Невідстежувані"
+# navigator_plugin_git/git_diff.py:29
+"Diff {left} with {right}" = "Різниця {left} і {right}"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commits" = "Немає комітів"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commit matches the filter" = "Жоден коміт не відповідає фільтру"
+# navigator_plugin_git/log_window/log_window.py:67
+"Git log: {what}" = "Журнал Git: {what}"

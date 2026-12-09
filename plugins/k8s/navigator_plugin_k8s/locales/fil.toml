@@ -1,0 +1,26 @@
+[meta]
+name = "Filipino"
+
+[strings]
+# navigator_plugin_k8s/__init__.py:33
+"Choose a container: k8s://CONTEXT/NAMESPACE/POD/CONTAINER" = "Pumili ng container: k8s://CONTEXT/NAMESPACE/POD/CONTAINER"
+# navigator_plugin_k8s/__init__.py:69
+"Kubernetes pod" = "Kubernetes pod"
+# navigator_plugin_k8s/__init__.py:70
+"~K~ubernetes pod..." = "~K~ubernetes pod..."
+# navigator_plugin_k8s/drive.py:226, navigator_plugin_k8s/kube.py:46
+"The kubectl command is not installed" = "Hindi naka-install ang kubectl command"
+# navigator_plugin_k8s/drive.py:73
+"Not inside a container: choose a namespace, a pod and a container" = "Wala sa loob ng container: pumili ng namespace, pod at container"
+# navigator_plugin_k8s/drive.py:164
+"Namespaces, pods and containers are not changed here" = "Hindi binabago rito ang mga namespace, pod at container"
+# navigator_plugin_k8s/drive.py:233
+"kubectl knows no context {name}" = "Walang alam na context na {name} ang kubectl"
+# navigator_plugin_k8s/drive.py:118
+"No pod {name} in {namespace}" = "Walang pod na {name} sa {namespace}"
+# navigator_plugin_k8s/kube.py:39
+"Kubernetes pods need the kubectl command" = "Kailangan ng kubectl command para sa mga Kubernetes pod"
+# navigator_plugin_k8s/kube.py:51
+"kubectl did not answer" = "Hindi sumagot ang kubectl"
+# navigator_plugin_k8s/kube.py:54
+"kubectl failed ({status})" = "Pumalya ang kubectl ({status})"

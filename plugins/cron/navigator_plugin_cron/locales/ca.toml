@@ -1,0 +1,72 @@
+[meta]
+name = "Català"
+
+[strings]
+# navigator_plugin_cron/cron_window/cron_window.nml:17, navigator_plugin_cron/__init__.py:82, navigator_plugin_cron/__init__.py:79 ...
+"Cron Jobs and Timers" = "Tasques cron i temporitzadors"
+# navigator_plugin_cron/cron_window/cron_window.nml:55
+"~N~ew" = "~N~ou"
+# navigator_plugin_cron/cron_window/cron_window.nml:65, navigator_plugin_cron/cron_window/cron_window.nml:109
+"~E~dit" = "E~d~ita"
+# navigator_plugin_cron/cron_window/cron_window.nml:76, navigator_plugin_cron/cron_window/cron_window.nml:110
+"~L~og" = "~R~egistre"
+# navigator_plugin_cron/cron_window/cron_window.nml:86
+"~R~un now" = "~E~xecuta ara"
+# navigator_plugin_cron/cron_window/cron_window.nml:104
+"~C~ron" = "~C~ron"
+# navigator_plugin_cron/cron_window/cron_window.nml:106
+"~R~e-read" = "Relle~g~eix"
+# navigator_plugin_cron/cron_window/cron_window.nml:108
+"~N~ew job..." = "~N~ova tasca..."
+# navigator_plugin_cron/cron_window/cron_window.nml:111
+"R~u~n now" = "E~x~ecuta ara"
+# navigator_plugin_cron/__init__.py:34
+"The crontab command is not installed" = "L'ordre crontab no està instal·lada"
+# navigator_plugin_cron/__init__.py:37
+"crontab failed" = "crontab ha fallat"
+# navigator_plugin_cron/__init__.py:63
+"Cron ~j~obs and timers..." = "Tasques cron i temporit~z~adors..."
+# navigator_plugin_cron/__init__.py:82
+"Crontab installed" = "S'ha instal·lat la crontab"
+# navigator_plugin_cron/__init__.py:80
+"cron did not take the crontab:\n{reason}" = "cron no ha acceptat la crontab:\n{reason}"
+# navigator_plugin_cron/commands.py:11
+"Cron jobs and timers" = "Tasques cron i temporitzadors"
+# navigator_plugin_cron/commands.py:17
+"Edit crontab" = "Edita la crontab"
+# navigator_plugin_cron/commands.py:23
+"New cron job" = "Nova tasca cron"
+# navigator_plugin_cron/commands.py:29
+"Timer's journal" = "Diari del temporitzador"
+# navigator_plugin_cron/commands.py:35, navigator_plugin_cron/cron_window/cron_window.py:172, navigator_plugin_cron/cron_window/cron_window.py:161
+"Run now" = "Executa"
+# navigator_plugin_cron/cron_list.py:30
+"Schedule" = "Planificació"
+# navigator_plugin_cron/cron_list.py:30
+"User" = "Usuari"
+# navigator_plugin_cron/cron_list.py:30
+"From" = "Origen"
+# navigator_plugin_cron/cron_list.py:30
+"Command" = "Ordre"
+# navigator_plugin_cron/cron_list.py:34
+"timer" = "temporitzador"
+# navigator_plugin_cron/cron_list.py:36
+"(yours)" = "(vostra)"
+# navigator_plugin_cron/cron_list.py:50
+"Last run: {when}" = "Darrera execució: {when}"
+# navigator_plugin_cron/cron_window/cron_window.py:60
+"Reading..." = "S'està llegint..."
+# navigator_plugin_cron/cron_window/cron_window.py:80
+"{n} timer" = ["{n} temporitzador", "{n} temporitzadors"]
+# navigator_plugin_cron/cron_window/cron_window.py:79
+"{n} cron job" = ["{n} tasca cron", "{n} tasques cron"]
+# navigator_plugin_cron/cron_window/cron_window.py:147
+"cron writes what its jobs do to the system log, or mails it to their user" = "cron escriu el que fan les seves tasques al registre del sistema, o ho envia per correu al seu usuari"
+# navigator_plugin_cron/cron_window/cron_window.py:161
+"On the command line: read it, then press Enter" = "A la línia d'ordres: llegiu-la i premeu Enter"
+# navigator_plugin_cron/cron_window/cron_window.py:172
+"{unit} started" = "S'ha iniciat {unit}"
+# navigator_plugin_cron/cron_window/cron_window.py:126
+"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} és una unitat de systemd: editeu-la a Utilitats > Serveis (F4)"
+# navigator_plugin_cron/cron_window/cron_window.py:167
+"{unit} could not be started: {reason}" = "No s'ha pogut iniciar {unit}: {reason}"

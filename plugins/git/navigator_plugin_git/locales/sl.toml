@@ -1,0 +1,198 @@
+[meta]
+name = "Slovenščina"
+
+[strings]
+# navigator_plugin_git/commit_window/commit_window.nml:28, navigator_plugin_git/__init__.py:166, navigator_plugin_git/commands.py:26
+"Git commit" = "Uveljavitev Git"
+# navigator_plugin_git/commit_window/commit_window.nml:79
+"~M~essage" = "~S~poročilo"
+# navigator_plugin_git/commit_window/commit_window.nml:95
+"~A~mend" = "~P~opravi"
+# navigator_plugin_git/commit_window/commit_window.nml:96
+"Change the last commit instead of making a new one" = "Spremeni zadnjo uveljavitev namesto nove"
+# navigator_plugin_git/commit_window/commit_window.nml:100, navigator_plugin_git/commit_window/commit_window.nml:155
+"~C~ommit" = "Uvel~j~avi"
+# navigator_plugin_git/commit_window/commit_window.nml:111
+"Me~s~sage..." = "Sp~o~ročilo..."
+# navigator_plugin_git/commit_window/commit_window.nml:118
+"Write the whole message in the editor" = "Napiši celotno sporočilo v urejevalniku"
+# navigator_plugin_git/commit_window/commit_window.nml:122
+"~R~ollback..." = "~R~azveljavi..."
+# navigator_plugin_git/commit_window/commit_window.nml:129
+"Undo the changes to the file under the cursor" = "Razveljavi spremembe datoteke pod kazalko"
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+"~G~it" = "~G~it"
+# navigator_plugin_git/commit_window/commit_window.nml:144
+"Stage, compare and commit the work tree's changes" = "Pripravi, primerjaj in uveljavi spremembe delovnega drevesa"
+# navigator_plugin_git/commit_window/commit_window.nml:145, navigator_plugin_git/log_window/log_window.nml:118
+"~R~e-read" = "Osve~ž~i"
+# navigator_plugin_git/commit_window/commit_window.nml:147
+"~S~tage or unstage" = "~P~ripravi / odstrani"
+# navigator_plugin_git/commit_window/commit_window.nml:148
+"Stage ~a~ll" = "Pr~i~pravi vse"
+# navigator_plugin_git/commit_window/commit_window.nml:149
+"~U~nstage all" = "~O~dstrani vse"
+# navigator_plugin_git/commit_window/commit_window.nml:150, navigator_plugin_git/log_window/log_window.nml:120
+"~D~iff" = "Razli~k~e"
+# navigator_plugin_git/commit_window/commit_window.nml:151
+"~E~dit file" = "~U~redi datoteko"
+# navigator_plugin_git/commit_window/commit_window.nml:152
+"R~o~llback..." = "Razve~l~javi..."
+# navigator_plugin_git/commit_window/commit_window.nml:154
+"~M~essage..." = "~S~poročilo..."
+# navigator_plugin_git/commit_window/commit_window.nml:157
+"Lo~g~" = "~Z~godovina"
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+"~B~ranches..." = "~V~eje..."
+# navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
+"Git log" = "Zgodovina Git"
+# navigator_plugin_git/log_window/log_window.nml:74
+"~F~ilter" = "~F~ilter"
+# navigator_plugin_git/log_window/log_window.nml:84
+"Show only the commits whose subject, author or hash holds this" = "Prikaži samo uveljavitve, katerih zadeva, avtor ali zgoščena vrednost vsebuje to"
+# navigator_plugin_git/log_window/log_window.nml:117
+"The repository's history, branches and changes" = "Zgodovina, veje in spremembe skladišča"
+# navigator_plugin_git/log_window/log_window.nml:119
+"~A~ll branches" = "Vs~e~ veje"
+# navigator_plugin_git/log_window/log_window.nml:121
+"The file under the cursor beside its version before the commit" = "Datoteka pod kazalko ob njeni različici pred uveljavitvijo"
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+"~C~ommit..." = "~U~veljavi..."
+# navigator_plugin_git/settings_page/settings_page.nml:22
+"~C~ommits read at a time" = "Št. ~u~veljavitev naenkrat"
+# navigator_plugin_git/settings_page/settings_page.nml:34
+"Draw the commit ~g~raph" = "Riši ~g~raf uveljavitev"
+# navigator_plugin_git/settings_page/settings_page.nml:43
+"Open the Log on ~a~ll branches" = "Odpri zgodovino ~v~seh vej"
+# navigator_plugin_git/__init__.py:69
+"The git command is not installed" = "Ukaz git ni nameščen"
+# navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
+"The active panel is not in a git repository" = "Dejavna plošča ni v skladišču git"
+# navigator_plugin_git/__init__.py:148
+"Git: ~h~istory of this file" = "Git: ~z~godovina te datoteke"
+# navigator_plugin_git/__init__.py:185
+"~L~og" = "~D~nevnik"
+# navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
+"Git" = "Git"
+# navigator_plugin_git/branch_tree/branch_tree.py:43, navigator_plugin_git/commands.py:45
+"All branches" = "Vse veje"
+# navigator_plugin_git/branch_tree/branch_tree.py:37
+"Local" = "Krajevne"
+# navigator_plugin_git/branch_tree/branch_tree.py:39
+"Remotes" = "Oddaljene"
+# navigator_plugin_git/branch_tree/branch_tree.py:42
+"Tags" = "Oznake"
+# navigator_plugin_git/branch_tree/branch_tree.py:35
+"HEAD ({branch})" = "HEAD ({branch})"
+# navigator_plugin_git/branches.py:88
+"~N~ew branch..." = "~N~ova veja..."
+# navigator_plugin_git/branches.py:89
+"Checkout ~t~ag or revision..." = "Preklopi na ~o~znako ali revizijo..."
+# navigator_plugin_git/branches.py:125
+"~N~ew branch from..." = "~N~ova veja iz..."
+# navigator_plugin_git/branches.py:91
+"Local branches" = "Krajevne veje"
+# navigator_plugin_git/branches.py:91
+"Remote branches" = "Oddaljene veje"
+# navigator_plugin_git/branches.py:124
+"~C~heckout" = "~P~reklopi"
+# navigator_plugin_git/branches.py:127
+"~M~erge into current" = "~S~platni s trenutno"
+# navigator_plugin_git/branches.py:129
+"~R~ename..." = "P~r~eimenuj..."
+# navigator_plugin_git/branches.py:178
+"New branch" = "Nova veja"
+# navigator_plugin_git/branches.py:206
+"{name} is not merged: its commits would be lost. Delete it anyway?" = "{name} ni spojena: njene uveljavitve bi se izgubile. Jo vseeno izbrišem?"
+# navigator_plugin_git/branches.py:131
+"~D~elete" = "Iz~b~riši"
+# navigator_plugin_git/branches.py:102
+"Branches: {head}" = "Veje: {head}"
+# navigator_plugin_git/branches.py:108
+"Checkout tag or revision" = "Preklop na oznako ali revizijo"
+# navigator_plugin_git/branches.py:108
+"~T~ag, branch or commit" = "~O~znaka, veja ali uveljavitev"
+# navigator_plugin_git/branches.py:161
+"{name} is not a valid branch name" = "{name} ni veljavno ime veje"
+# navigator_plugin_git/branches.py:102
+"no commit yet" = "še brez uveljavitev"
+# navigator_plugin_git/branches.py:180
+"Creating {ref}" = "Ustvarjanje {ref}"
+# navigator_plugin_git/branches.py:185
+"Merging {ref}" = "Spajanje {ref}"
+# navigator_plugin_git/branches.py:191
+"Merging {ref} stopped on conflicts. Resolve them, stage the files and commit." = "Spajanje {ref} se je ustavilo pri sporih. Razrešite jih, pripravite datoteke in uveljavite."
+# navigator_plugin_git/branches.py:200, navigator_plugin_git/branches.py:209
+"Deleting {ref}" = "Brisanje {ref}"
+# navigator_plugin_git/branches.py:138, navigator_plugin_git/branches.py:141, navigator_plugin_git/branches.py:110
+"Checking out {ref}" = "Preklapljanje na {ref}"
+# navigator_plugin_git/branches.py:147
+"Rename branch" = "Preimenuj vejo"
+# navigator_plugin_git/branches.py:147
+"~N~ew name" = "~N~ovo ime"
+# navigator_plugin_git/branches.py:196
+"Delete the branch {name}?" = "Izbrišem vejo {name}?"
+# navigator_plugin_git/branches.py:151
+"Renaming {ref}" = "Preimenovanje {ref}"
+# navigator_plugin_git/commands.py:32
+"Git branches" = "Veje Git"
+# navigator_plugin_git/commands.py:51
+"Show diff" = "Prikaži razlike"
+# navigator_plugin_git/commands.py:57
+"Stage" = "Pripravi"
+# navigator_plugin_git/commands.py:63
+"Stage all" = "Pripravi vse"
+# navigator_plugin_git/commands.py:69
+"Unstage all" = "Odstrani vse"
+# navigator_plugin_git/commands.py:75, navigator_plugin_git/commit_window/commit_window.py:271
+"Rollback" = "Razveljavi"
+# navigator_plugin_git/commands.py:81
+"Commit" = "Uveljavi"
+# navigator_plugin_git/commands.py:87
+"Edit message" = "Uredi sporočilo"
+# navigator_plugin_git/commands.py:93
+"Edit" = "Uredi"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Subject" = "Zadeva"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Author" = "Avtor"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Date" = "Datum"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Hash" = "Zgoščena vrednost"
+# navigator_plugin_git/commit_window/commit_window.py:269
+"Undo the changes to {names}? They are lost." = ["Razveljavim spremembe v {names}? Izgubljene bodo.", "Razveljavim spremembe v {names}? Izgubljene bodo.", "Razveljavim spremembe v {names}? Izgubljene bodo.", "Razveljavim spremembe v {names}? Izgubljene bodo."]
+# navigator_plugin_git/commit_window/commit_window.py:125
+"detached HEAD" = "odpet HEAD"
+# navigator_plugin_git/commit_window/commit_window.py:53
+"Git commit: {name}" = "Uveljavitev Git: {name}"
+# navigator_plugin_git/commit_window/commit_window.py:129
+"{branch}: nothing to commit" = "{branch}: nič za uveljavitev"
+# navigator_plugin_git/commit_window/commit_window.py:133
+"{n} not staged" = ["{n} nepripravljena", "{n} nepripravljeni", "{n} nepripravljene", "{n} nepripravljenih"]
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+"nothing" = "nič"
+# navigator_plugin_git/commit_window/commit_window.py:315
+"Committed {sha}" = "Uveljavljeno {sha}"
+# navigator_plugin_git/commit_window/commit_window.py:131
+"{branch}: {n} staged" = ["{branch}: {n} pripravljena", "{branch}: {n} pripravljeni", "{branch}: {n} pripravljene", "{branch}: {n} pripravljenih"]
+# navigator_plugin_git/commit_window/commit_window.py:227, navigator_plugin_git/commit_window/commit_window.py:233
+"index:{path}" = "indeks:{path}"
+# navigator_plugin_git/file_list/file_list.py:54
+"File" = "Datoteka"
+# navigator_plugin_git/file_list/file_list.py:36
+"Staged" = "Pripravljeno"
+# navigator_plugin_git/file_list/file_list.py:36
+"Changes" = "Spremembe"
+# navigator_plugin_git/file_list/file_list.py:36
+"Conflicts" = "Spori"
+# navigator_plugin_git/file_list/file_list.py:37
+"Untracked" = "Nesledeno"
+# navigator_plugin_git/git_diff.py:29
+"Diff {left} with {right}" = "Razlike {left} in {right}"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commits" = "Ni uveljavitev"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commit matches the filter" = "Filtru ne ustreza nobena uveljavitev"
+# navigator_plugin_git/log_window/log_window.py:67
+"Git log: {what}" = "Zgodovina Git: {what}"

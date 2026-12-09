@@ -1,0 +1,198 @@
+[meta]
+name = "Polski"
+
+[strings]
+# navigator_plugin_git/commit_window/commit_window.nml:28, navigator_plugin_git/__init__.py:166, navigator_plugin_git/commands.py:26
+"Git commit" = "Git commit"
+# navigator_plugin_git/commit_window/commit_window.nml:79
+"~M~essage" = "~O~pis"
+# navigator_plugin_git/commit_window/commit_window.nml:95
+"~A~mend" = "~P~opraw"
+# navigator_plugin_git/commit_window/commit_window.nml:96
+"Change the last commit instead of making a new one" = "Zmień ostatni commit zamiast tworzyć nowy"
+# navigator_plugin_git/commit_window/commit_window.nml:100, navigator_plugin_git/commit_window/commit_window.nml:155
+"~C~ommit" = "~C~ommit"
+# navigator_plugin_git/commit_window/commit_window.nml:111
+"Me~s~sage..." = "Op~i~s..."
+# navigator_plugin_git/commit_window/commit_window.nml:118
+"Write the whole message in the editor" = "Napisz cały opis w edytorze"
+# navigator_plugin_git/commit_window/commit_window.nml:122
+"~R~ollback..." = "~W~ycofaj..."
+# navigator_plugin_git/commit_window/commit_window.nml:129
+"Undo the changes to the file under the cursor" = "Cofnij zmiany pliku pod kursorem"
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+"~G~it" = "Git (~1~)"
+# navigator_plugin_git/commit_window/commit_window.nml:144
+"Stage, compare and commit the work tree's changes" = "Dodawaj do poczekalni, porównuj i zatwierdzaj zmiany drzewa roboczego"
+# navigator_plugin_git/commit_window/commit_window.nml:145, navigator_plugin_git/log_window/log_window.nml:118
+"~R~e-read" = "Odśw~i~eż"
+# navigator_plugin_git/commit_window/commit_window.nml:147
+"~S~tage or unstage" = "~D~odaj lub usuń z poczekalni"
+# navigator_plugin_git/commit_window/commit_window.nml:148
+"Stage ~a~ll" = "Dod~a~j wszystko"
+# navigator_plugin_git/commit_window/commit_window.nml:149
+"~U~nstage all" = "~U~suń wszystko z poczekalni"
+# navigator_plugin_git/commit_window/commit_window.nml:150, navigator_plugin_git/log_window/log_window.nml:120
+"~D~iff" = "~R~óżnice"
+# navigator_plugin_git/commit_window/commit_window.nml:151
+"~E~dit file" = "~E~dytuj plik"
+# navigator_plugin_git/commit_window/commit_window.nml:152
+"R~o~llback..." = "W~y~cofaj..."
+# navigator_plugin_git/commit_window/commit_window.nml:154
+"~M~essage..." = "~O~pis..."
+# navigator_plugin_git/commit_window/commit_window.nml:157
+"Lo~g~" = "~H~istoria"
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+"~B~ranches..." = "~G~ałęzie..."
+# navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
+"Git log" = "Historia Git"
+# navigator_plugin_git/log_window/log_window.nml:74
+"~F~ilter" = "~F~iltr"
+# navigator_plugin_git/log_window/log_window.nml:84
+"Show only the commits whose subject, author or hash holds this" = "Pokaż tylko commity, których temat, autor lub skrót zawiera ten tekst"
+# navigator_plugin_git/log_window/log_window.nml:117
+"The repository's history, branches and changes" = "Historia, gałęzie i zmiany repozytorium"
+# navigator_plugin_git/log_window/log_window.nml:119
+"~A~ll branches" = "~W~szystkie gałęzie"
+# navigator_plugin_git/log_window/log_window.nml:121
+"The file under the cursor beside its version before the commit" = "Plik pod kursorem obok jego wersji sprzed commita"
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+"~C~ommit..." = "~C~ommit..."
+# navigator_plugin_git/settings_page/settings_page.nml:22
+"~C~ommits read at a time" = "~C~ommitów czytanych naraz"
+# navigator_plugin_git/settings_page/settings_page.nml:34
+"Draw the commit ~g~raph" = "Rysuj ~g~raf commitów"
+# navigator_plugin_git/settings_page/settings_page.nml:43
+"Open the Log on ~a~ll branches" = "Otwieraj historię na ~w~szystkich gałęziach"
+# navigator_plugin_git/__init__.py:69
+"The git command is not installed" = "Polecenie git nie jest zainstalowane"
+# navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
+"The active panel is not in a git repository" = "Aktywny panel nie jest w repozytorium git"
+# navigator_plugin_git/__init__.py:148
+"Git: ~h~istory of this file" = "Git: ~h~istoria tego pliku"
+# navigator_plugin_git/__init__.py:185
+"~L~og" = "~D~ziennik"
+# navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
+"Git" = "Git"
+# navigator_plugin_git/branch_tree/branch_tree.py:43, navigator_plugin_git/commands.py:45
+"All branches" = "Wszystkie gałęzie"
+# navigator_plugin_git/branch_tree/branch_tree.py:37
+"Local" = "Lokalne"
+# navigator_plugin_git/branch_tree/branch_tree.py:39
+"Remotes" = "Zdalne"
+# navigator_plugin_git/branch_tree/branch_tree.py:42
+"Tags" = "Tagi"
+# navigator_plugin_git/branch_tree/branch_tree.py:35
+"HEAD ({branch})" = "HEAD ({branch})"
+# navigator_plugin_git/branches.py:88
+"~N~ew branch..." = "~N~owa gałąź..."
+# navigator_plugin_git/branches.py:89
+"Checkout ~t~ag or revision..." = "Przełącz na ~t~ag lub rewizję..."
+# navigator_plugin_git/branches.py:125
+"~N~ew branch from..." = "~N~owa gałąź z..."
+# navigator_plugin_git/branches.py:91
+"Local branches" = "Gałęzie lokalne"
+# navigator_plugin_git/branches.py:91
+"Remote branches" = "Gałęzie zdalne"
+# navigator_plugin_git/branches.py:124
+"~C~heckout" = "~P~rzełącz"
+# navigator_plugin_git/branches.py:127
+"~M~erge into current" = "~S~cal z bieżącą"
+# navigator_plugin_git/branches.py:129
+"~R~ename..." = "~Z~mień nazwę..."
+# navigator_plugin_git/branches.py:178
+"New branch" = "Nowa gałąź"
+# navigator_plugin_git/branches.py:206
+"{name} is not merged: its commits would be lost. Delete it anyway?" = "{name} nie jest scalona: jej commity zostałyby utracone. Usunąć mimo to?"
+# navigator_plugin_git/branches.py:131
+"~D~elete" = "~U~suń"
+# navigator_plugin_git/branches.py:102
+"Branches: {head}" = "Gałęzie: {head}"
+# navigator_plugin_git/branches.py:108
+"Checkout tag or revision" = "Przełącz na tag lub rewizję"
+# navigator_plugin_git/branches.py:108
+"~T~ag, branch or commit" = "~T~ag, gałąź lub commit"
+# navigator_plugin_git/branches.py:161
+"{name} is not a valid branch name" = "{name} nie jest poprawną nazwą gałęzi"
+# navigator_plugin_git/branches.py:102
+"no commit yet" = "brak commitów"
+# navigator_plugin_git/branches.py:180
+"Creating {ref}" = "Tworzenie {ref}"
+# navigator_plugin_git/branches.py:185
+"Merging {ref}" = "Scalanie {ref}"
+# navigator_plugin_git/branches.py:191
+"Merging {ref} stopped on conflicts. Resolve them, stage the files and commit." = "Scalanie {ref} zatrzymało się na konfliktach. Rozwiąż je, dodaj pliki do poczekalni i zatwierdź."
+# navigator_plugin_git/branches.py:200, navigator_plugin_git/branches.py:209
+"Deleting {ref}" = "Usuwanie {ref}"
+# navigator_plugin_git/branches.py:138, navigator_plugin_git/branches.py:141, navigator_plugin_git/branches.py:110
+"Checking out {ref}" = "Przełączanie na {ref}"
+# navigator_plugin_git/branches.py:147
+"Rename branch" = "Zmień nazwę gałęzi"
+# navigator_plugin_git/branches.py:147
+"~N~ew name" = "~N~owa nazwa"
+# navigator_plugin_git/branches.py:196
+"Delete the branch {name}?" = "Usunąć gałąź {name}?"
+# navigator_plugin_git/branches.py:151
+"Renaming {ref}" = "Zmiana nazwy {ref}"
+# navigator_plugin_git/commands.py:32
+"Git branches" = "Gałęzie Git"
+# navigator_plugin_git/commands.py:51
+"Show diff" = "Pokaż różnice"
+# navigator_plugin_git/commands.py:57
+"Stage" = "Do poczekalni"
+# navigator_plugin_git/commands.py:63
+"Stage all" = "Dodaj wszystko"
+# navigator_plugin_git/commands.py:69
+"Unstage all" = "Usuń wszystko"
+# navigator_plugin_git/commands.py:75, navigator_plugin_git/commit_window/commit_window.py:271
+"Rollback" = "Wycofaj"
+# navigator_plugin_git/commands.py:81
+"Commit" = "Commit"
+# navigator_plugin_git/commands.py:87
+"Edit message" = "Edytuj opis"
+# navigator_plugin_git/commands.py:93
+"Edit" = "Edytuj"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Subject" = "Temat"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Author" = "Autor"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Date" = "Data"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Hash" = "Skrót"
+# navigator_plugin_git/commit_window/commit_window.py:269
+"Undo the changes to {names}? They are lost." = ["Cofnąć zmiany w {names}? Zostaną utracone.", "Cofnąć zmiany w {names}? Zostaną utracone.", "Cofnąć zmiany w {names}? Zostaną utracone."]
+# navigator_plugin_git/commit_window/commit_window.py:125
+"detached HEAD" = "odłączony HEAD"
+# navigator_plugin_git/commit_window/commit_window.py:53
+"Git commit: {name}" = "Git commit: {name}"
+# navigator_plugin_git/commit_window/commit_window.py:129
+"{branch}: nothing to commit" = "{branch}: nic do zatwierdzenia"
+# navigator_plugin_git/commit_window/commit_window.py:133
+"{n} not staged" = ["{n} poza poczekalnią", "{n} poza poczekalnią", "{n} poza poczekalnią"]
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+"nothing" = "nic"
+# navigator_plugin_git/commit_window/commit_window.py:315
+"Committed {sha}" = "Zatwierdzono {sha}"
+# navigator_plugin_git/commit_window/commit_window.py:131
+"{branch}: {n} staged" = ["{branch}: {n} w poczekalni", "{branch}: {n} w poczekalni", "{branch}: {n} w poczekalni"]
+# navigator_plugin_git/commit_window/commit_window.py:227, navigator_plugin_git/commit_window/commit_window.py:233
+"index:{path}" = "indeks:{path}"
+# navigator_plugin_git/file_list/file_list.py:54
+"File" = "Plik"
+# navigator_plugin_git/file_list/file_list.py:36
+"Staged" = "W poczekalni"
+# navigator_plugin_git/file_list/file_list.py:36
+"Changes" = "Zmiany"
+# navigator_plugin_git/file_list/file_list.py:36
+"Conflicts" = "Konflikty"
+# navigator_plugin_git/file_list/file_list.py:37
+"Untracked" = "Nieśledzone"
+# navigator_plugin_git/git_diff.py:29
+"Diff {left} with {right}" = "Różnice {left} i {right}"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commits" = "Brak commitów"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commit matches the filter" = "Żaden commit nie pasuje do filtru"
+# navigator_plugin_git/log_window/log_window.py:67
+"Git log: {what}" = "Historia Git: {what}"

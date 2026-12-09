@@ -1,0 +1,72 @@
+[meta]
+name = "Кыргызча"
+
+[strings]
+# navigator_plugin_cron/cron_window/cron_window.nml:17, navigator_plugin_cron/__init__.py:82, navigator_plugin_cron/__init__.py:79 ...
+"Cron Jobs and Timers" = "Cron тапшырмалары жана таймерлер"
+# navigator_plugin_cron/cron_window/cron_window.nml:55
+"~N~ew" = "Жа~ң~ы"
+# navigator_plugin_cron/cron_window/cron_window.nml:65, navigator_plugin_cron/cron_window/cron_window.nml:109
+"~E~dit" = "Т~ү~зөтүү"
+# navigator_plugin_cron/cron_window/cron_window.nml:76, navigator_plugin_cron/cron_window/cron_window.nml:110
+"~L~og" = "Жу~р~нал"
+# navigator_plugin_cron/cron_window/cron_window.nml:86
+"~R~un now" = "~А~зыр иштетүү"
+# navigator_plugin_cron/cron_window/cron_window.nml:104
+"~C~ron" = "~C~ron"
+# navigator_plugin_cron/cron_window/cron_window.nml:106
+"~R~e-read" = "Кайра ~о~куу"
+# navigator_plugin_cron/cron_window/cron_window.nml:108
+"~N~ew job..." = "Жаңы ~т~апшырма..."
+# navigator_plugin_cron/cron_window/cron_window.nml:111
+"R~u~n now" = "Азыр ~и~штетүү"
+# navigator_plugin_cron/__init__.py:34
+"The crontab command is not installed" = "crontab буйругу орнотулган эмес"
+# navigator_plugin_cron/__init__.py:37
+"crontab failed" = "crontab ишке ашкан жок"
+# navigator_plugin_cron/__init__.py:63
+"Cron ~j~obs and timers..." = "~C~ron тапшырмалары жана таймерлер..."
+# navigator_plugin_cron/__init__.py:82
+"Crontab installed" = "Crontab орнотулду"
+# navigator_plugin_cron/__init__.py:80
+"cron did not take the crontab:\n{reason}" = "cron crontab'ты кабыл алган жок:\n{reason}"
+# navigator_plugin_cron/commands.py:11
+"Cron jobs and timers" = "Cron тапшырмалары жана таймерлер"
+# navigator_plugin_cron/commands.py:17
+"Edit crontab" = "Crontab түзөтүү"
+# navigator_plugin_cron/commands.py:23
+"New cron job" = "Жаңы cron тапшырмасы"
+# navigator_plugin_cron/commands.py:29
+"Timer's journal" = "Таймердин журналы"
+# navigator_plugin_cron/commands.py:35, navigator_plugin_cron/cron_window/cron_window.py:172, navigator_plugin_cron/cron_window/cron_window.py:161
+"Run now" = "Азыр иштетүү"
+# navigator_plugin_cron/cron_list.py:30
+"Schedule" = "График"
+# navigator_plugin_cron/cron_list.py:30
+"User" = "Колд."
+# navigator_plugin_cron/cron_list.py:30
+"From" = "Кайдан"
+# navigator_plugin_cron/cron_list.py:30
+"Command" = "Буйрук"
+# navigator_plugin_cron/cron_list.py:34
+"timer" = "таймер"
+# navigator_plugin_cron/cron_list.py:36
+"(yours)" = "(сиздики)"
+# navigator_plugin_cron/cron_list.py:50
+"Last run: {when}" = "Акыркы иштетүү: {when}"
+# navigator_plugin_cron/cron_window/cron_window.py:60
+"Reading..." = "Окулууда..."
+# navigator_plugin_cron/cron_window/cron_window.py:80
+"{n} timer" = ["{n} таймер", "{n} таймер"]
+# navigator_plugin_cron/cron_window/cron_window.py:79
+"{n} cron job" = ["{n} cron тапшырмасы", "{n} cron тапшырмасы"]
+# navigator_plugin_cron/cron_window/cron_window.py:147
+"cron writes what its jobs do to the system log, or mails it to their user" = "cron тапшырмалары эмне кылганын система журналына жазат же колдонуучусуна почта менен жөнөтөт"
+# navigator_plugin_cron/cron_window/cron_window.py:161
+"On the command line: read it, then press Enter" = "Буйрук сабында: окуп чыгып, Enter басыңыз"
+# navigator_plugin_cron/cron_window/cron_window.py:172
+"{unit} started" = "{unit} иштетилди"
+# navigator_plugin_cron/cron_window/cron_window.py:126
+"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} - systemd бирдиги: аны Утилиталар > Кызматтар (F4) ичинде түзөтүңүз"
+# navigator_plugin_cron/cron_window/cron_window.py:167
+"{unit} could not be started: {reason}" = "{unit} иштетилген жок: {reason}"

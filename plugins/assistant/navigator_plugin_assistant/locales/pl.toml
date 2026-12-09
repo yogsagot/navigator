@@ -1,0 +1,116 @@
+[meta]
+name = "Polski"
+
+[strings]
+# navigator_plugin_assistant/settings_page/settings_page.nml:23
+"~M~odel" = "~M~odel"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~O~pus 5.5" = "Claude ~O~pus 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~S~onnet 5.5" = "Claude ~S~onnet 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~H~aiku 5.5" = "Claude ~H~aiku 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:39
+"~E~ffort" = "~W~ysiłek"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"~L~ow" = "~N~iski"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Me~d~ium" = "Ś~r~edni"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Hi~g~h" = "W~y~soki"
+# navigator_plugin_assistant/settings_page/settings_page.nml:57
+"Most of a ~f~ile sent, KiB" = "~L~imit wysyłki pliku, KiB"
+# navigator_plugin_assistant/settings_page/settings_page.nml:69
+"~A~sk before a session's first request" = "~P~ytaj przed pierwszym zapytaniem sesji"
+# navigator_plugin_assistant/settings_page/settings_page.nml:76
+"API ~k~ey..." = "~K~lucz API..."
+# navigator_plugin_assistant/__init__.py:71
+"Assistant: explain" = "Asystent: wyjaśnij"
+# navigator_plugin_assistant/__init__.py:72
+"Assistant: summari~z~e" = "Asystent: ~s~treść"
+# navigator_plugin_assistant/__init__.py:45
+"No file is under the cursor" = "Pod kursorem nie ma pliku"
+# navigator_plugin_assistant/__init__.py:96, navigator_plugin_assistant/actions.py:38, navigator_plugin_assistant/actions.py:46 ...
+"Assistant" = "Asystent"
+# navigator_plugin_assistant/__init__.py:97
+"~E~xplain this file" = "~W~yjaśnij ten plik"
+# navigator_plugin_assistant/__init__.py:98
+"~S~ummarise this file" = "~S~treść tego pliku"
+# navigator_plugin_assistant/__init__.py:99
+"~C~ommand from description..." = "~P~olecenie z opisu..."
+# navigator_plugin_assistant/__init__.py:106
+"S~u~ggest message (Assistant)..." = "Za~p~roponuj opis (Asystent)..."
+# navigator_plugin_assistant/actions.py:45
+"{what} will be sent to Anthropic's {model}. Go on?" = "{what} zostanie wysłane do {model} firmy Anthropic. Kontynuować?"
+# navigator_plugin_assistant/actions.py:139
+"*The answer was cut short.*" = "*Odpowiedź została ucięta.*"
+# navigator_plugin_assistant/actions.py:168
+"Asking for a command" = "Pytanie o polecenie"
+# navigator_plugin_assistant/actions.py:196
+"Nothing is staged" = "Nic nie jest w poczekalni"
+# navigator_plugin_assistant/actions.py:207
+"Writing a commit message" = "Pisanie opisu commita"
+# navigator_plugin_assistant/actions.py:111
+"{name} is bigger than {limit} KiB. Send only its first {limit} KiB?" = "{name} ma więcej niż {limit} KiB. Wysłać tylko pierwsze {limit} KiB?"
+# navigator_plugin_assistant/actions.py:119
+"Only the first {limit} KiB of the file are sent." = "Wysyłane jest tylko pierwsze {limit} KiB pliku."
+# navigator_plugin_assistant/actions.py:123
+"Summarising {name}" = "Streszczanie {name}"
+# navigator_plugin_assistant/actions.py:123
+"Explaining {name}" = "Wyjaśnianie {name}"
+# navigator_plugin_assistant/actions.py:160
+"What you typed, the directory's path and the name of your shell" = "To, co wpisano, ścieżka katalogu i nazwa powłoki"
+# navigator_plugin_assistant/actions.py:178
+"Not run: read it, then press Enter" = "Nie uruchomiono: przeczytaj, potem naciśnij Enter"
+# navigator_plugin_assistant/actions.py:199
+"The staged changes are bigger than {limit} KiB. Send only their first {limit} KiB?" = "Zmiany w poczekalni mają więcej niż {limit} KiB. Wysłać tylko pierwsze {limit} KiB?"
+# navigator_plugin_assistant/actions.py:108
+"{name} is not a text file" = "{name} nie jest plikiem tekstowym"
+# navigator_plugin_assistant/actions.py:173
+"No single command came back:" = "Nie otrzymano pojedynczego polecenia:"
+# navigator_plugin_assistant/actions.py:156, navigator_plugin_assistant/commands.py:23
+"Command from description" = "Polecenie z opisu"
+# navigator_plugin_assistant/actions.py:157
+"~W~hat should the command do?" = "~C~o ma robić polecenie?"
+# navigator_plugin_assistant/actions.py:115
+"{name} ({size} bytes)" = "{name} ({size} B)"
+# navigator_plugin_assistant/actions.py:203
+"The staged changes ({size} bytes)" = "Zmiany w poczekalni ({size} B)"
+# navigator_plugin_assistant/client.py:42
+"The anthropic package is not installed: pip install anthropic" = "Pakiet anthropic nie jest zainstalowany: pip install anthropic"
+# navigator_plugin_assistant/client.py:117, navigator_plugin_assistant/client.py:115
+"The answer was not what was asked for" = "Odpowiedź nie była tym, o co pytano"
+# navigator_plugin_assistant/client.py:82
+"Anthropic refused the API key: set one in Options > Settings > Assistant" = "Anthropic odrzucił klucz API: ustaw go w Opcje > Ustawienia > Asystent"
+# navigator_plugin_assistant/client.py:104
+"The model declined to answer." = "Model odmówił odpowiedzi."
+# navigator_plugin_assistant/client.py:99
+"No API key: set one in Options > Settings > Assistant" = "Brak klucza API: ustaw go w Opcje > Ustawienia > Asystent"
+# navigator_plugin_assistant/client.py:84
+"The API key may not use {model}" = "Klucz API nie może używać {model}"
+# navigator_plugin_assistant/client.py:87
+"Too many requests: try again in {seconds} seconds" = "Zbyt wiele zapytań: spróbuj ponownie za {seconds} s"
+# navigator_plugin_assistant/client.py:90
+"Anthropic did not take the request: {reason}" = "Anthropic nie przyjął zapytania: {reason}"
+# navigator_plugin_assistant/client.py:92
+"Anthropic's service failed ({status}): try again later" = "Usługa Anthropic zawiodła ({status}): spróbuj później"
+# navigator_plugin_assistant/client.py:95
+"Anthropic's service cannot be reached: {reason}" = "Nie można połączyć się z usługą Anthropic: {reason}"
+# navigator_plugin_assistant/commands.py:11
+"Explain this file" = "Wyjaśnij plik"
+# navigator_plugin_assistant/commands.py:17
+"Summarise this file" = "Streść plik"
+# navigator_plugin_assistant/settings_page/settings_page.py:28
+"No key: the SDK's own login is used, if there is one" = "Brak klucza: używane jest logowanie samego SDK, jeśli istnieje"
+# navigator_plugin_assistant/settings_page/settings_page.py:25
+"The key is in the keyring" = "Klucz jest w pęku kluczy"
+# navigator_plugin_assistant/settings_page/settings_page.py:26
+"The key is ANTHROPIC_API_KEY's" = "Klucz pochodzi z ANTHROPIC_API_KEY"
+# navigator_plugin_assistant/settings_page/settings_page.py:27
+"The key is in navigator.ini, as plain text" = "Klucz jest w navigator.ini, jawnym tekstem"
+# navigator_plugin_assistant/settings_page/settings_page.py:40
+"Anthropic API key (empty: none)" = "Klucz API Anthropic (pusty: brak)"
+# navigator_plugin_assistant/settings_page/settings_page.py:41, navigator_plugin_assistant/settings_page/settings_page.py:49
+"API key" = "Klucz API"
+# navigator_plugin_assistant/settings_page/settings_page.py:49
+"The keyring would not keep it: {reason}" = "Pęk kluczy go nie przyjął: {reason}"

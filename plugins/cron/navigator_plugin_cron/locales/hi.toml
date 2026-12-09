@@ -1,0 +1,72 @@
+[meta]
+name = "हिन्दी"
+
+[strings]
+# navigator_plugin_cron/cron_window/cron_window.nml:17, navigator_plugin_cron/__init__.py:82, navigator_plugin_cron/__init__.py:79 ...
+"Cron Jobs and Timers" = "Cron कार्य और टाइमर"
+# navigator_plugin_cron/cron_window/cron_window.nml:55
+"~N~ew" = "नया(~N~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:65, navigator_plugin_cron/cron_window/cron_window.nml:109
+"~E~dit" = "संपादन(~E~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:76, navigator_plugin_cron/cron_window/cron_window.nml:110
+"~L~og" = "लॉग(~L~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:86
+"~R~un now" = "अभी चलाएँ(~R~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:104
+"~C~ron" = "Cron(~C~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:106
+"~R~e-read" = "फिर पढ़ें(~R~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:108
+"~N~ew job..." = "नया कार्य(~N~)..."
+# navigator_plugin_cron/cron_window/cron_window.nml:111
+"R~u~n now" = "अभी चलाएँ(~U~)"
+# navigator_plugin_cron/__init__.py:34
+"The crontab command is not installed" = "crontab कमांड स्थापित नहीं है"
+# navigator_plugin_cron/__init__.py:37
+"crontab failed" = "crontab विफल"
+# navigator_plugin_cron/__init__.py:63
+"Cron ~j~obs and timers..." = "Cron कार्य और टाइमर(~J~)..."
+# navigator_plugin_cron/__init__.py:82
+"Crontab installed" = "Crontab स्थापित हुआ"
+# navigator_plugin_cron/__init__.py:80
+"cron did not take the crontab:\n{reason}" = "cron ने crontab स्वीकार नहीं किया:\n{reason}"
+# navigator_plugin_cron/commands.py:11
+"Cron jobs and timers" = "Cron कार्य और टाइमर"
+# navigator_plugin_cron/commands.py:17
+"Edit crontab" = "crontab संपादित करें"
+# navigator_plugin_cron/commands.py:23
+"New cron job" = "नया cron कार्य"
+# navigator_plugin_cron/commands.py:29
+"Timer's journal" = "टाइमर का जर्नल"
+# navigator_plugin_cron/commands.py:35, navigator_plugin_cron/cron_window/cron_window.py:172, navigator_plugin_cron/cron_window/cron_window.py:161
+"Run now" = "अभी चलाएँ"
+# navigator_plugin_cron/cron_list.py:30
+"Schedule" = "समय-सारणी"
+# navigator_plugin_cron/cron_list.py:30
+"User" = "उपयोगकर्ता"
+# navigator_plugin_cron/cron_list.py:30
+"From" = "स्रोत"
+# navigator_plugin_cron/cron_list.py:30
+"Command" = "कमांड"
+# navigator_plugin_cron/cron_list.py:34
+"timer" = "टाइमर"
+# navigator_plugin_cron/cron_list.py:36
+"(yours)" = "(आपका)"
+# navigator_plugin_cron/cron_list.py:50
+"Last run: {when}" = "पिछला रन: {when}"
+# navigator_plugin_cron/cron_window/cron_window.py:60
+"Reading..." = "पढ़ रहे हैं..."
+# navigator_plugin_cron/cron_window/cron_window.py:80
+"{n} timer" = ["{n} टाइमर", "{n} टाइमर"]
+# navigator_plugin_cron/cron_window/cron_window.py:79
+"{n} cron job" = ["{n} cron कार्य", "{n} cron कार्य"]
+# navigator_plugin_cron/cron_window/cron_window.py:147
+"cron writes what its jobs do to the system log, or mails it to their user" = "cron अपने कार्यों का आउटपुट सिस्टम लॉग में लिखता है, या उनके उपयोगकर्ता को मेल करता है"
+# navigator_plugin_cron/cron_window/cron_window.py:161
+"On the command line: read it, then press Enter" = "कमांड लाइन पर: पढ़ें, फिर Enter दबाएँ"
+# navigator_plugin_cron/cron_window/cron_window.py:172
+"{unit} started" = "{unit} शुरू हुआ"
+# navigator_plugin_cron/cron_window/cron_window.py:126
+"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} एक systemd यूनिट है: इसे उपयोगिताएँ > सेवाएँ (F4) में संपादित करें"
+# navigator_plugin_cron/cron_window/cron_window.py:167
+"{unit} could not be started: {reason}" = "{unit} शुरू नहीं हो सका: {reason}"

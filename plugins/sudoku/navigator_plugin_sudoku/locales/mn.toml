@@ -1,0 +1,86 @@
+[meta]
+name = "Монгол"
+
+[strings]
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:9
+"Setup game" = "Тоглоом тохируулах"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:16
+"~D~ifficulty" = "~Т~үвшин"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~E~asy: every step is a cell only one digit fits" = "~Х~ялбар: алхам бүр нэг л цифр тохирох нүд"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~M~edium: a digit's last place, too" = "~Д~унд: цифрийн сүүлчийн байр ч бас"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~H~ard: more than that" = "~Б~эрх: түүнээс илүү"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:15, navigator_plugin_sudoku/__init__.py:29, navigator_plugin_sudoku/__init__.py:66 ...
+"Sudoku" = "Судоку"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:74
+"~G~ame" = "Т~о~глоом"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:76
+"~N~ew puzzle" = "~Ш~инэ таавар"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:77
+"~H~int" = "~З~өвлөмж"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:78
+"Chec~k~" = "Ш~а~лгах"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:80
+"~U~ndo" = "~Б~уцаах"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:81
+"~R~edo" = "~Д~ахин хийх"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:82
+"~P~encil mode" = "Харандааны ~г~орим"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:84
+"~B~est times" = "Шилдэг х~у~гацаа"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:85
+"~S~etup" = "~Т~охируулах"
+# navigator_plugin_sudoku/__init__.py:69
+"Su~d~oku" = "Су~д~оку"
+# navigator_plugin_sudoku/commands.py:15
+"New puzzle" = "Шинэ таавар"
+# navigator_plugin_sudoku/commands.py:19
+"Hint" = "Зөвлөмж"
+# navigator_plugin_sudoku/commands.py:23
+"Check" = "Шалгах"
+# navigator_plugin_sudoku/commands.py:31
+"Redo" = "Дахин хийх"
+# navigator_plugin_sudoku/commands.py:35
+"Pencil mode" = "Харандаа"
+# navigator_plugin_sudoku/commands.py:39
+"Best times" = "Шилдэг хугацаа"
+# navigator_plugin_sudoku/commands.py:43
+"Setup" = "Тохируул"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:65, navigator_plugin_sudoku/sudoku_window/sudoku_window.py:51
+"Making a puzzle..." = "Таавар үүсгэж байна..."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:36
+"Hint: the solution has {digit} here" = "Зөвлөмж: шийдэлд энд {digit} байна"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:155
+"{n} cell is wrong" = ["{n} нүд буруу", "{n} нүд буруу"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:156
+"Nothing wrong so far" = "Одоогоор алдаа алга"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:183
+"Solved in {time} with {n} hint: not a best time" = ["{n} зөвлөмжтэйгээр {time}-д шийдлээ: шилдэг хугацаанд орохгүй", "{n} зөвлөмжтэйгээр {time}-д шийдлээ: шилдэг хугацаанд орохгүй"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Easy" = "Хялбар"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Medium" = "Дунд"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Hard" = "Бэрх"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:29
+"Hint: only {digit} fits this cell" = "Зөвлөмж: энэ нүдэнд зөвхөн {digit} тохирно"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:31
+"Hint: {digit} has no other place in this row" = "Зөвлөмж: энэ мөрөнд {digit}-д өөр байр алга"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:33
+"Hint: {digit} has no other place in this column" = "Зөвлөмж: энэ баганад {digit}-д өөр байр алга"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:35
+"Hint: {digit} has no other place in this box" = "Зөвлөмж: энэ хайрцагт {digit}-д өөр байр алга"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:79
+"Sudoku: {difficulty}" = "Судоку: {difficulty}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:91
+"{n} hint" = ["{n} зөвлөмж", "{n} зөвлөмж"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:93
+"Pencil" = "Харандаа"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:108
+"Notes: {digits}" = "Тэмдэглэл: {digits}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:116
+"Solved in {time}!" = "{time}-д шийдлээ!"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:202
+"Best Times: {difficulty}" = "Шилдэг хугацаа: {difficulty}"

@@ -1,0 +1,198 @@
+[meta]
+name = "Монгол"
+
+[strings]
+# navigator_plugin_git/commit_window/commit_window.nml:28, navigator_plugin_git/__init__.py:166, navigator_plugin_git/commands.py:26
+"Git commit" = "Git коммит"
+# navigator_plugin_git/commit_window/commit_window.nml:79
+"~M~essage" = "~М~эдэгдэл"
+# navigator_plugin_git/commit_window/commit_window.nml:95
+"~A~mend" = "~З~асах"
+# navigator_plugin_git/commit_window/commit_window.nml:96
+"Change the last commit instead of making a new one" = "Шинэ коммит хийхийн оронд сүүлийнхийг өөрчлөх"
+# navigator_plugin_git/commit_window/commit_window.nml:100, navigator_plugin_git/commit_window/commit_window.nml:155
+"~C~ommit" = "~К~оммит"
+# navigator_plugin_git/commit_window/commit_window.nml:111
+"Me~s~sage..." = "Мэ~д~эгдэл..."
+# navigator_plugin_git/commit_window/commit_window.nml:118
+"Write the whole message in the editor" = "Мэдэгдлийг бүтнээр нь засварлагчид бичих"
+# navigator_plugin_git/commit_window/commit_window.nml:122
+"~R~ollback..." = "~Б~уцаах..."
+# navigator_plugin_git/commit_window/commit_window.nml:129
+"Undo the changes to the file under the cursor" = "Курсор дээрх файлын өөрчлөлтийг буцаах"
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+"~G~it" = "~G~it"
+# navigator_plugin_git/commit_window/commit_window.nml:144
+"Stage, compare and commit the work tree's changes" = "Ажлын модны өөрчлөлтийг бэлтгэх, харьцуулах, коммитлох"
+# navigator_plugin_git/commit_window/commit_window.nml:145, navigator_plugin_git/log_window/log_window.nml:118
+"~R~e-read" = "~Д~ахин унших"
+# navigator_plugin_git/commit_window/commit_window.nml:147
+"~S~tage or unstage" = "Бэлтгэх эсвэл ~б~олих"
+# navigator_plugin_git/commit_window/commit_window.nml:148
+"Stage ~a~ll" = "Бүгдийг б~э~лтгэх"
+# navigator_plugin_git/commit_window/commit_window.nml:149
+"~U~nstage all" = "Бүх бэлтгэлийг бо~л~их"
+# navigator_plugin_git/commit_window/commit_window.nml:150, navigator_plugin_git/log_window/log_window.nml:120
+"~D~iff" = "~Я~лгаа"
+# navigator_plugin_git/commit_window/commit_window.nml:151
+"~E~dit file" = "Файл ~з~асах"
+# navigator_plugin_git/commit_window/commit_window.nml:152
+"R~o~llback..." = "Б~у~цаах..."
+# navigator_plugin_git/commit_window/commit_window.nml:154
+"~M~essage..." = "~М~эдэгдэл..."
+# navigator_plugin_git/commit_window/commit_window.nml:157
+"Lo~g~" = "Т~ү~үх"
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+"~B~ranches..." = "~С~алаанууд..."
+# navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
+"Git log" = "Git түүх"
+# navigator_plugin_git/log_window/log_window.nml:74
+"~F~ilter" = "~Ш~үүлтүүр"
+# navigator_plugin_git/log_window/log_window.nml:84
+"Show only the commits whose subject, author or hash holds this" = "Гарчиг, зохиогч эсвэл хэшдээ үүнийг агуулсан коммитуудыг л харуулах"
+# navigator_plugin_git/log_window/log_window.nml:117
+"The repository's history, branches and changes" = "Агуулахын түүх, салаанууд, өөрчлөлтүүд"
+# navigator_plugin_git/log_window/log_window.nml:119
+"~A~ll branches" = "~Б~үх салаа"
+# navigator_plugin_git/log_window/log_window.nml:121
+"The file under the cursor beside its version before the commit" = "Курсор дээрх файлыг коммитоос өмнөх хувилбартай нь зэрэгцүүлэх"
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+"~C~ommit..." = "~К~оммит..."
+# navigator_plugin_git/settings_page/settings_page.nml:22
+"~C~ommits read at a time" = "Нэг удаад унших ~к~оммит"
+# navigator_plugin_git/settings_page/settings_page.nml:34
+"Draw the commit ~g~raph" = "Коммитын ~г~раф зурах"
+# navigator_plugin_git/settings_page/settings_page.nml:43
+"Open the Log on ~a~ll branches" = "Түүхийг ~б~үх салаагаар нээх"
+# navigator_plugin_git/__init__.py:69
+"The git command is not installed" = "git тушаал суулгаагүй"
+# navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
+"The active panel is not in a git repository" = "Идэвхтэй самбар git агуулахад биш байна"
+# navigator_plugin_git/__init__.py:148
+"Git: ~h~istory of this file" = "Git: энэ файлын ~т~үүх"
+# navigator_plugin_git/__init__.py:185
+"~L~og" = "~Б~үртгэл"
+# navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
+"Git" = "Git"
+# navigator_plugin_git/branch_tree/branch_tree.py:43, navigator_plugin_git/commands.py:45
+"All branches" = "Бүх салаа"
+# navigator_plugin_git/branch_tree/branch_tree.py:37
+"Local" = "Дотоод"
+# navigator_plugin_git/branch_tree/branch_tree.py:39
+"Remotes" = "Алсын"
+# navigator_plugin_git/branch_tree/branch_tree.py:42
+"Tags" = "Шошго"
+# navigator_plugin_git/branch_tree/branch_tree.py:35
+"HEAD ({branch})" = "HEAD ({branch})"
+# navigator_plugin_git/branches.py:88
+"~N~ew branch..." = "~Ш~инэ салаа..."
+# navigator_plugin_git/branches.py:89
+"Checkout ~t~ag or revision..." = "~Ш~ошго эсвэл хувилбар руу шилжих..."
+# navigator_plugin_git/branches.py:125
+"~N~ew branch from..." = "Эндээс ~ш~инэ салаа..."
+# navigator_plugin_git/branches.py:91
+"Local branches" = "Дотоод салаанууд"
+# navigator_plugin_git/branches.py:91
+"Remote branches" = "Алсын салаанууд"
+# navigator_plugin_git/branches.py:124
+"~C~heckout" = "~Ш~илжих"
+# navigator_plugin_git/branches.py:127
+"~M~erge into current" = "Одоогийнхтой ~н~эгтгэх"
+# navigator_plugin_git/branches.py:129
+"~R~ename..." = "Нэр ~с~олих..."
+# navigator_plugin_git/branches.py:178
+"New branch" = "Шинэ салаа"
+# navigator_plugin_git/branches.py:206
+"{name} is not merged: its commits would be lost. Delete it anyway?" = "{name} нэгтгэгдээгүй: түүний коммитууд алга болно. Ямар ч байсан устгах уу?"
+# navigator_plugin_git/branches.py:131
+"~D~elete" = "~У~стгах"
+# navigator_plugin_git/branches.py:102
+"Branches: {head}" = "Салаанууд: {head}"
+# navigator_plugin_git/branches.py:108
+"Checkout tag or revision" = "Шошго эсвэл хувилбар руу шилжих"
+# navigator_plugin_git/branches.py:108
+"~T~ag, branch or commit" = "~Ш~ошго, салаа эсвэл коммит"
+# navigator_plugin_git/branches.py:161
+"{name} is not a valid branch name" = "{name} зөв салааны нэр биш"
+# navigator_plugin_git/branches.py:102
+"no commit yet" = "коммит алга"
+# navigator_plugin_git/branches.py:180
+"Creating {ref}" = "{ref} үүсгэж байна"
+# navigator_plugin_git/branches.py:185
+"Merging {ref}" = "{ref} нэгтгэж байна"
+# navigator_plugin_git/branches.py:191
+"Merging {ref} stopped on conflicts. Resolve them, stage the files and commit." = "{ref}-г нэгтгэх зөрчилдөөнөөр зогслоо. Зөрчлийг шийдээд, файлуудыг бэлтгэж коммитлоно уу."
+# navigator_plugin_git/branches.py:200, navigator_plugin_git/branches.py:209
+"Deleting {ref}" = "{ref} устгаж байна"
+# navigator_plugin_git/branches.py:138, navigator_plugin_git/branches.py:141, navigator_plugin_git/branches.py:110
+"Checking out {ref}" = "{ref} руу шилжиж байна"
+# navigator_plugin_git/branches.py:147
+"Rename branch" = "Салааны нэр солих"
+# navigator_plugin_git/branches.py:147
+"~N~ew name" = "~Ш~инэ нэр"
+# navigator_plugin_git/branches.py:196
+"Delete the branch {name}?" = "{name} салааг устгах уу?"
+# navigator_plugin_git/branches.py:151
+"Renaming {ref}" = "{ref}-ийн нэрийг сольж байна"
+# navigator_plugin_git/commands.py:32
+"Git branches" = "Git салаанууд"
+# navigator_plugin_git/commands.py:51
+"Show diff" = "Ялгаа харах"
+# navigator_plugin_git/commands.py:57
+"Stage" = "Бэлтгэх"
+# navigator_plugin_git/commands.py:63
+"Stage all" = "Бүгдийг бэлтгэх"
+# navigator_plugin_git/commands.py:69
+"Unstage all" = "Бүгдийг болих"
+# navigator_plugin_git/commands.py:75, navigator_plugin_git/commit_window/commit_window.py:271
+"Rollback" = "Буцаах"
+# navigator_plugin_git/commands.py:81
+"Commit" = "Коммит"
+# navigator_plugin_git/commands.py:87
+"Edit message" = "Мэдэгдэл засах"
+# navigator_plugin_git/commands.py:93
+"Edit" = "Засах"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Subject" = "Сэдэв"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Author" = "Зохиогч"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Date" = "Огноо"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Hash" = "Хэш"
+# navigator_plugin_git/commit_window/commit_window.py:269
+"Undo the changes to {names}? They are lost." = ["{names}-ийн өөрчлөлтийг буцаах уу? Тэд алга болно.", "{names}-ийн өөрчлөлтийг буцаах уу? Тэд алга болно."]
+# navigator_plugin_git/commit_window/commit_window.py:125
+"detached HEAD" = "салгагдсан HEAD"
+# navigator_plugin_git/commit_window/commit_window.py:53
+"Git commit: {name}" = "Git коммит: {name}"
+# navigator_plugin_git/commit_window/commit_window.py:129
+"{branch}: nothing to commit" = "{branch}: коммитлох зүйл алга"
+# navigator_plugin_git/commit_window/commit_window.py:133
+"{n} not staged" = ["{n} бэлтгээгүй", "{n} бэлтгээгүй"]
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+"nothing" = "юу ч үгүй"
+# navigator_plugin_git/commit_window/commit_window.py:315
+"Committed {sha}" = "{sha} коммитлов"
+# navigator_plugin_git/commit_window/commit_window.py:131
+"{branch}: {n} staged" = ["{branch}: {n} бэлтгэсэн", "{branch}: {n} бэлтгэсэн"]
+# navigator_plugin_git/commit_window/commit_window.py:227, navigator_plugin_git/commit_window/commit_window.py:233
+"index:{path}" = "индекс:{path}"
+# navigator_plugin_git/file_list/file_list.py:54
+"File" = "Файл"
+# navigator_plugin_git/file_list/file_list.py:36
+"Staged" = "Бэлтгэсэн"
+# navigator_plugin_git/file_list/file_list.py:36
+"Changes" = "Өөрчлөлтүүд"
+# navigator_plugin_git/file_list/file_list.py:36
+"Conflicts" = "Зөрчилдөөн"
+# navigator_plugin_git/file_list/file_list.py:37
+"Untracked" = "Хянагдаагүй"
+# navigator_plugin_git/git_diff.py:29
+"Diff {left} with {right}" = "{left} ба {right}-ийн ялгаа"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commits" = "Коммит алга"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commit matches the filter" = "Шүүлтүүрт тохирох коммит алга"
+# navigator_plugin_git/log_window/log_window.py:67
+"Git log: {what}" = "Git түүх: {what}"

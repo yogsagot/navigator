@@ -1,0 +1,86 @@
+[meta]
+name = "日本語"
+
+[strings]
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:9
+"Setup game" = "ゲーム設定"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:16
+"~D~ifficulty" = "難易度(~D~)"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~E~asy: every step is a cell only one digit fits" = "易しい: どの手も数字が 1 つしか入らないマス(~E~)"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~M~edium: a digit's last place, too" = "普通: 数字の最後の置き場所も(~M~)"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~H~ard: more than that" = "難しい: それ以上(~H~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:15, navigator_plugin_sudoku/__init__.py:29, navigator_plugin_sudoku/__init__.py:66 ...
+"Sudoku" = "数独"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:74
+"~G~ame" = "ゲーム(~G~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:76
+"~N~ew puzzle" = "新しい問題(~N~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:77
+"~H~int" = "ヒント(~H~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:78
+"Chec~k~" = "チェック(~K~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:80
+"~U~ndo" = "元に戻す(~U~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:81
+"~R~edo" = "やり直し(~R~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:82
+"~P~encil mode" = "メモモード(~P~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:84
+"~B~est times" = "ベストタイム(~B~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:85
+"~S~etup" = "設定(~S~)"
+# navigator_plugin_sudoku/__init__.py:69
+"Su~d~oku" = "数独(~D~)"
+# navigator_plugin_sudoku/commands.py:15
+"New puzzle" = "新しい問題"
+# navigator_plugin_sudoku/commands.py:19
+"Hint" = "ヒント"
+# navigator_plugin_sudoku/commands.py:23
+"Check" = "チェック"
+# navigator_plugin_sudoku/commands.py:31
+"Redo" = "やり直し"
+# navigator_plugin_sudoku/commands.py:35
+"Pencil mode" = "メモモード"
+# navigator_plugin_sudoku/commands.py:39
+"Best times" = "ベストタイム"
+# navigator_plugin_sudoku/commands.py:43
+"Setup" = "設定"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:65, navigator_plugin_sudoku/sudoku_window/sudoku_window.py:51
+"Making a puzzle..." = "問題を作成中..."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:36
+"Hint: the solution has {digit} here" = "ヒント: 答えではここは {digit} です"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:155
+"{n} cell is wrong" = ["{n} マスが間違っています"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:156
+"Nothing wrong so far" = "今のところ間違いはありません"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:183
+"Solved in {time} with {n} hint: not a best time" = ["{time} で解きました (ヒント {n} 回): ベストタイムにはなりません"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Easy" = "易しい"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Medium" = "普通"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Hard" = "難しい"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:29
+"Hint: only {digit} fits this cell" = "ヒント: このマスには {digit} しか入りません"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:31
+"Hint: {digit} has no other place in this row" = "ヒント: この行で {digit} が入る場所はほかにありません"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:33
+"Hint: {digit} has no other place in this column" = "ヒント: この列で {digit} が入る場所はほかにありません"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:35
+"Hint: {digit} has no other place in this box" = "ヒント: このブロックで {digit} が入る場所はほかにありません"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:79
+"Sudoku: {difficulty}" = "数独: {difficulty}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:91
+"{n} hint" = ["ヒント {n} 回"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:93
+"Pencil" = "メモ"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:108
+"Notes: {digits}" = "メモ: {digits}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:116
+"Solved in {time}!" = "{time} で解きました!"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:202
+"Best Times: {difficulty}" = "ベストタイム: {difficulty}"

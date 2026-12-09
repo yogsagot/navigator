@@ -1,0 +1,198 @@
+[meta]
+name = "Català"
+
+[strings]
+# navigator_plugin_git/commit_window/commit_window.nml:28, navigator_plugin_git/__init__.py:166, navigator_plugin_git/commands.py:26
+"Git commit" = "Commit de Git"
+# navigator_plugin_git/commit_window/commit_window.nml:79
+"~M~essage" = "~M~issatge"
+# navigator_plugin_git/commit_window/commit_window.nml:95
+"~A~mend" = "~E~smena"
+# navigator_plugin_git/commit_window/commit_window.nml:96
+"Change the last commit instead of making a new one" = "Canvia l'últim commit en lloc de crear-ne un de nou"
+# navigator_plugin_git/commit_window/commit_window.nml:100, navigator_plugin_git/commit_window/commit_window.nml:155
+"~C~ommit" = "~C~ommit"
+# navigator_plugin_git/commit_window/commit_window.nml:111
+"Me~s~sage..." = "Mi~s~satge..."
+# navigator_plugin_git/commit_window/commit_window.nml:118
+"Write the whole message in the editor" = "Escriu el missatge sencer a l'editor"
+# navigator_plugin_git/commit_window/commit_window.nml:122
+"~R~ollback..." = "~R~everteix..."
+# navigator_plugin_git/commit_window/commit_window.nml:129
+"Undo the changes to the file under the cursor" = "Desfà els canvis del fitxer sota el cursor"
+# navigator_plugin_git/commit_window/commit_window.nml:142, navigator_plugin_git/log_window/log_window.nml:115, navigator_plugin_git/__init__.py:177
+"~G~it" = "~G~it"
+# navigator_plugin_git/commit_window/commit_window.nml:144
+"Stage, compare and commit the work tree's changes" = "Prepara, compara i fes commit dels canvis de l'arbre de treball"
+# navigator_plugin_git/commit_window/commit_window.nml:145, navigator_plugin_git/log_window/log_window.nml:118
+"~R~e-read" = "Relle~g~eix"
+# navigator_plugin_git/commit_window/commit_window.nml:147
+"~S~tage or unstage" = "~P~repara o treu"
+# navigator_plugin_git/commit_window/commit_window.nml:148
+"Stage ~a~ll" = "Prep~a~ra-ho tot"
+# navigator_plugin_git/commit_window/commit_window.nml:149
+"~U~nstage all" = "Treu-ho t~o~t"
+# navigator_plugin_git/commit_window/commit_window.nml:150, navigator_plugin_git/log_window/log_window.nml:120
+"~D~iff" = "~D~iff"
+# navigator_plugin_git/commit_window/commit_window.nml:151
+"~E~dit file" = "~E~dita el fitxer"
+# navigator_plugin_git/commit_window/commit_window.nml:152
+"R~o~llback..." = "Re~v~erteix..."
+# navigator_plugin_git/commit_window/commit_window.nml:154
+"~M~essage..." = "Mi~s~satge..."
+# navigator_plugin_git/commit_window/commit_window.nml:157
+"Lo~g~" = "~H~istorial"
+# navigator_plugin_git/commit_window/commit_window.nml:158, navigator_plugin_git/log_window/log_window.nml:124, navigator_plugin_git/__init__.py:186
+"~B~ranches..." = "~B~ranques..."
+# navigator_plugin_git/log_window/log_window.nml:28, navigator_plugin_git/__init__.py:165, navigator_plugin_git/commands.py:20 ...
+"Git log" = "Historial de Git"
+# navigator_plugin_git/log_window/log_window.nml:74
+"~F~ilter" = "~F~iltre"
+# navigator_plugin_git/log_window/log_window.nml:84
+"Show only the commits whose subject, author or hash holds this" = "Mostra només els commits l'assumpte, autor o hash dels quals contingui això"
+# navigator_plugin_git/log_window/log_window.nml:117
+"The repository's history, branches and changes" = "Historial, branques i canvis del dipòsit"
+# navigator_plugin_git/log_window/log_window.nml:119
+"~A~ll branches" = "T~o~tes les branques"
+# navigator_plugin_git/log_window/log_window.nml:121
+"The file under the cursor beside its version before the commit" = "El fitxer sota el cursor al costat de la seva versió d'abans del commit"
+# navigator_plugin_git/log_window/log_window.nml:123, navigator_plugin_git/__init__.py:185
+"~C~ommit..." = "~C~ommit..."
+# navigator_plugin_git/settings_page/settings_page.nml:22
+"~C~ommits read at a time" = "~C~ommits llegits alhora"
+# navigator_plugin_git/settings_page/settings_page.nml:34
+"Draw the commit ~g~raph" = "Dibuixa el ~g~raf de commits"
+# navigator_plugin_git/settings_page/settings_page.nml:43
+"Open the Log on ~a~ll branches" = "Obre l'historial amb ~t~otes les branques"
+# navigator_plugin_git/__init__.py:69
+"The git command is not installed" = "L'ordre git no està instal·lada"
+# navigator_plugin_git/__init__.py:71, navigator_plugin_git/__init__.py:83
+"The active panel is not in a git repository" = "El plafó actiu no és en un dipòsit git"
+# navigator_plugin_git/__init__.py:148
+"Git: ~h~istory of this file" = "Git: ~h~istorial d'aquest fitxer"
+# navigator_plugin_git/__init__.py:185
+"~L~og" = "~R~egistre"
+# navigator_plugin_git/__init__.py:83, navigator_plugin_git/branches.py:59, navigator_plugin_git/branches.py:196 ...
+"Git" = "Git"
+# navigator_plugin_git/branch_tree/branch_tree.py:43, navigator_plugin_git/commands.py:45
+"All branches" = "Totes les branques"
+# navigator_plugin_git/branch_tree/branch_tree.py:37
+"Local" = "Locals"
+# navigator_plugin_git/branch_tree/branch_tree.py:39
+"Remotes" = "Remotes"
+# navigator_plugin_git/branch_tree/branch_tree.py:42
+"Tags" = "Etiquetes"
+# navigator_plugin_git/branch_tree/branch_tree.py:35
+"HEAD ({branch})" = "HEAD ({branch})"
+# navigator_plugin_git/branches.py:88
+"~N~ew branch..." = "~N~ova branca..."
+# navigator_plugin_git/branches.py:89
+"Checkout ~t~ag or revision..." = "Canvia a una ~e~tiqueta o revisió..."
+# navigator_plugin_git/branches.py:125
+"~N~ew branch from..." = "~N~ova branca des de..."
+# navigator_plugin_git/branches.py:91
+"Local branches" = "Branques locals"
+# navigator_plugin_git/branches.py:91
+"Remote branches" = "Branques remotes"
+# navigator_plugin_git/branches.py:124
+"~C~heckout" = "~C~anvia-hi"
+# navigator_plugin_git/branches.py:127
+"~M~erge into current" = "~F~usiona a l'actual"
+# navigator_plugin_git/branches.py:129
+"~R~ename..." = "~R~eanomena..."
+# navigator_plugin_git/branches.py:178
+"New branch" = "Nova branca"
+# navigator_plugin_git/branches.py:206
+"{name} is not merged: its commits would be lost. Delete it anyway?" = "{name} no està fusionada: se'n perdrien els commits. Voleu suprimir-la igualment?"
+# navigator_plugin_git/branches.py:131
+"~D~elete" = "Suprimei~x~"
+# navigator_plugin_git/branches.py:102
+"Branches: {head}" = "Branques: {head}"
+# navigator_plugin_git/branches.py:108
+"Checkout tag or revision" = "Canvia a una etiqueta o revisió"
+# navigator_plugin_git/branches.py:108
+"~T~ag, branch or commit" = "~E~tiqueta, branca o commit"
+# navigator_plugin_git/branches.py:161
+"{name} is not a valid branch name" = "{name} no és un nom de branca vàlid"
+# navigator_plugin_git/branches.py:102
+"no commit yet" = "encara cap commit"
+# navigator_plugin_git/branches.py:180
+"Creating {ref}" = "S'està creant {ref}"
+# navigator_plugin_git/branches.py:185
+"Merging {ref}" = "S'està fusionant {ref}"
+# navigator_plugin_git/branches.py:191
+"Merging {ref} stopped on conflicts. Resolve them, stage the files and commit." = "La fusió de {ref} s'ha aturat per conflictes. Resoleu-los, prepareu els fitxers i feu commit."
+# navigator_plugin_git/branches.py:200, navigator_plugin_git/branches.py:209
+"Deleting {ref}" = "S'està suprimint {ref}"
+# navigator_plugin_git/branches.py:138, navigator_plugin_git/branches.py:141, navigator_plugin_git/branches.py:110
+"Checking out {ref}" = "S'està canviant a {ref}"
+# navigator_plugin_git/branches.py:147
+"Rename branch" = "Reanomena la branca"
+# navigator_plugin_git/branches.py:147
+"~N~ew name" = "~N~om nou"
+# navigator_plugin_git/branches.py:196
+"Delete the branch {name}?" = "Voleu suprimir la branca {name}?"
+# navigator_plugin_git/branches.py:151
+"Renaming {ref}" = "S'està reanomenant {ref}"
+# navigator_plugin_git/commands.py:32
+"Git branches" = "Branques de Git"
+# navigator_plugin_git/commands.py:51
+"Show diff" = "Mostra el diff"
+# navigator_plugin_git/commands.py:57
+"Stage" = "Prepara"
+# navigator_plugin_git/commands.py:63
+"Stage all" = "Prepara-ho tot"
+# navigator_plugin_git/commands.py:69
+"Unstage all" = "Treu-ho tot"
+# navigator_plugin_git/commands.py:75, navigator_plugin_git/commit_window/commit_window.py:271
+"Rollback" = "Reverteix"
+# navigator_plugin_git/commands.py:81
+"Commit" = "Commit"
+# navigator_plugin_git/commands.py:87
+"Edit message" = "Edita el missatge"
+# navigator_plugin_git/commands.py:93
+"Edit" = "Edita"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Subject" = "Assumpte"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Author" = "Autor"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Date" = "Data"
+# navigator_plugin_git/commit_list/commit_list.py:75
+"Hash" = "Hash"
+# navigator_plugin_git/commit_window/commit_window.py:269
+"Undo the changes to {names}? They are lost." = ["Voleu desfer els canvis de {names}? Es perdran.", "Voleu desfer els canvis de {names}? Es perdran."]
+# navigator_plugin_git/commit_window/commit_window.py:125
+"detached HEAD" = "HEAD separat"
+# navigator_plugin_git/commit_window/commit_window.py:53
+"Git commit: {name}" = "Commit de Git: {name}"
+# navigator_plugin_git/commit_window/commit_window.py:129
+"{branch}: nothing to commit" = "{branch}: res per fer commit"
+# navigator_plugin_git/commit_window/commit_window.py:133
+"{n} not staged" = ["{n} sense preparar", "{n} sense preparar"]
+# navigator_plugin_git/commit_window/commit_window.py:230, navigator_plugin_git/log_window/log_window.py:215
+"nothing" = "res"
+# navigator_plugin_git/commit_window/commit_window.py:315
+"Committed {sha}" = "S'ha fet el commit {sha}"
+# navigator_plugin_git/commit_window/commit_window.py:131
+"{branch}: {n} staged" = ["{branch}: {n} preparat", "{branch}: {n} preparats"]
+# navigator_plugin_git/commit_window/commit_window.py:227, navigator_plugin_git/commit_window/commit_window.py:233
+"index:{path}" = "índex:{path}"
+# navigator_plugin_git/file_list/file_list.py:54
+"File" = "Fitxer"
+# navigator_plugin_git/file_list/file_list.py:36
+"Staged" = "Preparats"
+# navigator_plugin_git/file_list/file_list.py:36
+"Changes" = "Canvis"
+# navigator_plugin_git/file_list/file_list.py:36
+"Conflicts" = "Conflictes"
+# navigator_plugin_git/file_list/file_list.py:37
+"Untracked" = "Sense seguiment"
+# navigator_plugin_git/git_diff.py:29
+"Diff {left} with {right}" = "Diff de {left} amb {right}"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commits" = "Cap commit"
+# navigator_plugin_git/log_window/log_window.py:126
+"No commit matches the filter" = "Cap commit coincideix amb el filtre"
+# navigator_plugin_git/log_window/log_window.py:67
+"Git log: {what}" = "Historial de Git: {what}"

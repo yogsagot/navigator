@@ -1,0 +1,72 @@
+[meta]
+name = "Čeština"
+
+[strings]
+# navigator_plugin_cron/cron_window/cron_window.nml:17, navigator_plugin_cron/__init__.py:82, navigator_plugin_cron/__init__.py:79 ...
+"Cron Jobs and Timers" = "Úlohy cronu a časovače"
+# navigator_plugin_cron/cron_window/cron_window.nml:55
+"~N~ew" = "~N~ový"
+# navigator_plugin_cron/cron_window/cron_window.nml:65, navigator_plugin_cron/cron_window/cron_window.nml:109
+"~E~dit" = "~E~ditovat"
+# navigator_plugin_cron/cron_window/cron_window.nml:76, navigator_plugin_cron/cron_window/cron_window.nml:110
+"~L~og" = "Zázna~m~"
+# navigator_plugin_cron/cron_window/cron_window.nml:86
+"~R~un now" = "~S~pustit nyní"
+# navigator_plugin_cron/cron_window/cron_window.nml:104
+"~C~ron" = "~C~ron"
+# navigator_plugin_cron/cron_window/cron_window.nml:106
+"~R~e-read" = "Obnov~i~t"
+# navigator_plugin_cron/cron_window/cron_window.nml:108
+"~N~ew job..." = "~N~ová úloha..."
+# navigator_plugin_cron/cron_window/cron_window.nml:111
+"R~u~n now" = "S~p~ustit nyní"
+# navigator_plugin_cron/__init__.py:34
+"The crontab command is not installed" = "Příkaz crontab není nainstalován"
+# navigator_plugin_cron/__init__.py:37
+"crontab failed" = "crontab selhal"
+# navigator_plugin_cron/__init__.py:63
+"Cron ~j~obs and timers..." = "Ú~l~ohy cronu a časovače..."
+# navigator_plugin_cron/__init__.py:82
+"Crontab installed" = "Crontab nainstalován"
+# navigator_plugin_cron/__init__.py:80
+"cron did not take the crontab:\n{reason}" = "cron crontab nepřijal:\n{reason}"
+# navigator_plugin_cron/commands.py:11
+"Cron jobs and timers" = "Úlohy cronu a časovače"
+# navigator_plugin_cron/commands.py:17
+"Edit crontab" = "Upravit crontab"
+# navigator_plugin_cron/commands.py:23
+"New cron job" = "Nová úloha cronu"
+# navigator_plugin_cron/commands.py:29
+"Timer's journal" = "Žurnál časovače"
+# navigator_plugin_cron/commands.py:35, navigator_plugin_cron/cron_window/cron_window.py:172, navigator_plugin_cron/cron_window/cron_window.py:161
+"Run now" = "Spustit nyní"
+# navigator_plugin_cron/cron_list.py:30
+"Schedule" = "Plán"
+# navigator_plugin_cron/cron_list.py:30
+"User" = "Uživatel"
+# navigator_plugin_cron/cron_list.py:30
+"From" = "Zdroj"
+# navigator_plugin_cron/cron_list.py:30
+"Command" = "Příkaz"
+# navigator_plugin_cron/cron_list.py:34
+"timer" = "časovač"
+# navigator_plugin_cron/cron_list.py:36
+"(yours)" = "(váš)"
+# navigator_plugin_cron/cron_list.py:50
+"Last run: {when}" = "Naposledy: {when}"
+# navigator_plugin_cron/cron_window/cron_window.py:60
+"Reading..." = "Čtení..."
+# navigator_plugin_cron/cron_window/cron_window.py:80
+"{n} timer" = ["{n} časovač", "{n} časovače", "{n} časovačů"]
+# navigator_plugin_cron/cron_window/cron_window.py:79
+"{n} cron job" = ["{n} úloha cronu", "{n} úlohy cronu", "{n} úloh cronu"]
+# navigator_plugin_cron/cron_window/cron_window.py:147
+"cron writes what its jobs do to the system log, or mails it to their user" = "cron zapisuje výstup úloh do systémového logu, nebo ho posílá poštou jejich uživateli"
+# navigator_plugin_cron/cron_window/cron_window.py:161
+"On the command line: read it, then press Enter" = "Na příkazovém řádku: přečtěte si ho a stiskněte Enter"
+# navigator_plugin_cron/cron_window/cron_window.py:172
+"{unit} started" = "{unit} spuštěn"
+# navigator_plugin_cron/cron_window/cron_window.py:126
+"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} je jednotka systemd: upravte ji v Nástroje > Služby (F4)"
+# navigator_plugin_cron/cron_window/cron_window.py:167
+"{unit} could not be started: {reason}" = "{unit} nelze spustit: {reason}"

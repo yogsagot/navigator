@@ -1,0 +1,50 @@
+[meta]
+name = "简体中文"
+
+[strings]
+# navigator_plugin_vaults/__init__.py:40
+"Vaults" = "保险库"
+# navigator_plugin_vaults/__init__.py:242, navigator_plugin_vaults/__init__.py:276, navigator_plugin_vaults/commands.py:17
+"Lock vault" = "锁定保险库"
+# navigator_plugin_vaults/__init__.py:80
+"En~c~rypted vaults" = "加密保险库(~C~)"
+# navigator_plugin_vaults/__init__.py:81
+"~O~pen vault..." = "打开保险库(~O~)..."
+# navigator_plugin_vaults/__init__.py:82
+"~L~ock vault" = "锁定保险库(~L~)"
+# navigator_plugin_vaults/__init__.py:83
+"Lock ~a~ll" = "全部锁定(~A~)"
+# navigator_plugin_vaults/__init__.py:133
+"Put the cursor on a vault, or go into its directory" = "请将光标置于保险库上，或进入其目录"
+# navigator_plugin_vaults/__init__.py:140
+"No vault is open" = "没有打开的保险库"
+# navigator_plugin_vaults/__init__.py:284
+"Locked" = "已锁定"
+# navigator_plugin_vaults/__init__.py:154
+"Open vault..." = "打开保险库..."
+# navigator_plugin_vaults/__init__.py:210
+"Opened at {where}" = "已在 {where} 打开"
+# navigator_plugin_vaults/__init__.py:146
+"Vault: {name}" = "保险库：{name}"
+# navigator_plugin_vaults/__init__.py:186
+"Wrong password for {name}. Try again:" = "{name} 的密码错误。请重试:"
+# navigator_plugin_vaults/__init__.py:187
+"Password of {name}:" = "{name} 的密码："
+# navigator_plugin_vaults/__init__.py:188, navigator_plugin_vaults/__init__.py:201, navigator_plugin_vaults/commands.py:11
+"Open vault" = "打开保险库"
+# navigator_plugin_vaults/__init__.py:196
+"Opening vault" = "正在打开保险库"
+# navigator_plugin_vaults/__init__.py:276
+"Cannot lock {name}: {reason}" = "无法锁定 {name}：{reason}"
+# navigator_plugin_vaults/__init__.py:201
+"Cannot open {name}: {reason}" = "无法打开 {name}：{reason}"
+# navigator_plugin_vaults/commands.py:23
+"Lock all vaults" = "全部锁定"
+# navigator_plugin_vaults/tools.py:67
+"Opening a {kind} vault needs the {program} command (package {package})" = "打开 {kind} 保险库需要 {program} 命令 (软件包 {package})"
+# navigator_plugin_vaults/tools.py:70
+"Opening a {kind} vault needs FUSE (package fuse3)" = "打开 {kind} 保险库需要 FUSE (软件包 fuse3)"
+# navigator_plugin_vaults/tools.py:82
+"failed ({status})" = "失败 ({status})"
+# navigator_plugin_vaults/tools.py:95
+"{path} holds no cryfs.config" = "{path} 中没有 cryfs.config"

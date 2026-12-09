@@ -70,7 +70,7 @@ LogWindow(Window):
         id: filter_caption
         x: root.tree_width + 2
         y: 1
-        width: 8
+        width: root.caption_width(self.text) + 1
         text: "~F~ilter"
         link: filter
 

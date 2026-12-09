@@ -1,0 +1,26 @@
+[meta]
+name = "Hrvatski"
+
+[strings]
+# navigator_plugin_k8s/__init__.py:33
+"Choose a container: k8s://CONTEXT/NAMESPACE/POD/CONTAINER" = "Odaberite spremnik: k8s://CONTEXT/NAMESPACE/POD/CONTAINER"
+# navigator_plugin_k8s/__init__.py:69
+"Kubernetes pod" = "Kubernetes pod"
+# navigator_plugin_k8s/__init__.py:70
+"~K~ubernetes pod..." = "~K~ubernetes pod..."
+# navigator_plugin_k8s/drive.py:226, navigator_plugin_k8s/kube.py:46
+"The kubectl command is not installed" = "Naredba kubectl nije instalirana"
+# navigator_plugin_k8s/drive.py:73
+"Not inside a container: choose a namespace, a pod and a container" = "Niste u spremniku: odaberite imenski prostor, pod i spremnik"
+# navigator_plugin_k8s/drive.py:164
+"Namespaces, pods and containers are not changed here" = "Imenski prostori, podovi i spremnici ovdje se ne mijenjaju"
+# navigator_plugin_k8s/drive.py:233
+"kubectl knows no context {name}" = "kubectl ne poznaje kontekst {name}"
+# navigator_plugin_k8s/drive.py:118
+"No pod {name} in {namespace}" = "Nema poda {name} u {namespace}"
+# navigator_plugin_k8s/kube.py:39
+"Kubernetes pods need the kubectl command" = "Kubernetes podovi zahtijevaju naredbu kubectl"
+# navigator_plugin_k8s/kube.py:51
+"kubectl did not answer" = "kubectl nije odgovorio"
+# navigator_plugin_k8s/kube.py:54
+"kubectl failed ({status})" = "kubectl nije uspio ({status})"

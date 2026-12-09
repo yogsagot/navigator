@@ -1,0 +1,124 @@
+[meta]
+name = "Беларуская"
+
+[strings]
+# navigator_plugin_binaries/settings_page/settings_page.nml:22
+"~F~3 opens an executable's information" = "~F~3 адкрывае звесткі пра выканальны файл"
+# navigator_plugin_binaries/settings_page/settings_page.nml:30
+"~S~hortest string" = "~Н~айкарацейшы радок"
+# navigator_plugin_binaries/settings_page/settings_page.nml:41
+"~M~ost strings listed" = "~Г~раніца колькасці радкоў"
+# navigator_plugin_binaries/__init__.py:106
+"~B~inary information" = "Звесткі пра ~б~інарнік"
+# navigator_plugin_binaries/__init__.py:53
+"Reading file" = "Чытанне файла"
+# navigator_plugin_binaries/__init__.py:89
+"Binary information" = "Звесткі пра бінарнік"
+# navigator_plugin_binaries/elf.py:220, navigator_plugin_binaries/elf.py:223, navigator_plugin_binaries/macho.py:156 ...
+"Header" = "Загаловак"
+# navigator_plugin_binaries/elf.py:221
+"Program headers" = "Праграмныя загалоўкі"
+# navigator_plugin_binaries/elf.py:230, navigator_plugin_binaries/macho.py:120, navigator_plugin_binaries/pe.py:158
+"Sections" = "Секцыі"
+# navigator_plugin_binaries/elf.py:231
+"Dynamic" = "Дынамічная"
+# navigator_plugin_binaries/elf.py:232
+"Dynamic symbols" = "Дынамічныя сімвалы"
+# navigator_plugin_binaries/elf.py:233, navigator_plugin_binaries/macho.py:167, navigator_plugin_binaries/macho.py:169
+"Symbols" = "Сімвалы"
+# navigator_plugin_binaries/elf.py:68, navigator_plugin_binaries/macho.py:59
+"Class" = "Клас"
+# navigator_plugin_binaries/elf.py:69
+"Byte order" = "Парадак байтаў"
+# navigator_plugin_binaries/elf.py:70
+"OS/ABI" = "АС/ABI"
+# navigator_plugin_binaries/elf.py:71, navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97 ...
+"Type" = "Тып"
+# navigator_plugin_binaries/elf.py:72, navigator_plugin_binaries/pe.py:53
+"Machine" = "Машына"
+# navigator_plugin_binaries/elf.py:73, navigator_plugin_binaries/macho.py:91, navigator_plugin_binaries/pe.py:71
+"Entry point" = "Пункт уваходу"
+# navigator_plugin_binaries/elf.py:74, navigator_plugin_binaries/elf.py:99, navigator_plugin_binaries/macho.py:60 ...
+"Flags" = "Сцягі"
+# navigator_plugin_binaries/elf.py:223
+"Interpreter" = "Інтэрпрэтатар"
+# navigator_plugin_binaries/elf.py:69
+"little-endian" = "little-endian"
+# navigator_plugin_binaries/elf.py:69
+"big-endian" = "big-endian"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/macho.py:119, navigator_plugin_binaries/pe.py:140 ...
+"Name" = "Імя"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:119 ...
+"Address" = "Адрас"
+# navigator_plugin_binaries/elf.py:227, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:120 ...
+"Offset" = "Зрух"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:120
+"File size" = "Памер у файле"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:119
+"Memory size" = "Памер у памяці"
+# navigator_plugin_binaries/elf.py:100
+"Alignment" = "Выраўноўванне"
+# navigator_plugin_binaries/elf.py:201, navigator_plugin_binaries/macho.py:136
+"undefined" = "не вызначаны"
+# navigator_plugin_binaries/macho.py:59
+"CPU" = "CPU"
+# navigator_plugin_binaries/macho.py:159, navigator_plugin_binaries/macho.py:162
+"Load commands" = "Каманды загрузкі"
+# navigator_plugin_binaries/macho.py:75
+"Command" = "Каманда"
+# navigator_plugin_binaries/macho.py:79, navigator_plugin_binaries/macho.py:85, navigator_plugin_binaries/tree.py:70
+"Path" = "Шлях"
+# navigator_plugin_binaries/macho.py:164
+"Segments" = "Сегменты"
+# navigator_plugin_binaries/macho.py:166, navigator_plugin_binaries/tree.py:85
+"Run paths" = "Шляхі пошуку"
+# navigator_plugin_binaries/macho.py:89
+"UUID" = "UUID"
+# navigator_plugin_binaries/macho.py:94
+"Platform" = "Платформа"
+# navigator_plugin_binaries/macho.py:95
+"Minimum OS" = "Мінімальная АС"
+# navigator_plugin_binaries/pe.py:159
+"Imports" = "Імпарт"
+# navigator_plugin_binaries/pe.py:160
+"Exports" = "Экспарт"
+# navigator_plugin_binaries/pe.py:54
+"Time stamp" = "Метка часу"
+# navigator_plugin_binaries/pe.py:56
+"Characteristics" = "Характарыстыкі"
+# navigator_plugin_binaries/pe.py:141
+"Functions" = "Функцыі"
+# navigator_plugin_binaries/pe.py:141
+"Exported names" = "Экспартаваныя імёны"
+# navigator_plugin_binaries/pe.py:63, navigator_plugin_binaries/tree.py:70
+"Format" = "Фармат"
+# navigator_plugin_binaries/pe.py:72
+"Image base" = "База вобраза"
+# navigator_plugin_binaries/pe.py:73
+"Subsystem" = "Падсістэма"
+# navigator_plugin_binaries/pe.py:74
+"DLL characteristics" = "Характарыстыкі DLL"
+# navigator_plugin_binaries/pe.py:76
+"Runtime" = "Асяроддзе выканання"
+# navigator_plugin_binaries/pe.py:88
+"Virtual size" = "Віртуальны памер"
+# navigator_plugin_binaries/pe.py:120
+"ordinal {number}" = "ардынал {number}"
+# navigator_plugin_binaries/settings.py:14
+"Binaries" = "Бінарнікі"
+# navigator_plugin_binaries/tree.py:70
+"File" = "Файл"
+# navigator_plugin_binaries/tree.py:69
+"Not an ELF, PE or Mach-O file" = "Не файл ELF, PE ці Mach-O"
+# navigator_plugin_binaries/tree.py:116
+"Problems" = "Праблемы"
+# navigator_plugin_binaries/tree.py:46
+"not found" = "не знойдзена"
+# navigator_plugin_binaries/tree.py:80, navigator_plugin_binaries/tree.py:91, navigator_plugin_binaries/tree.py:109 ...
+"Needed libraries" = "Патрэбныя бібліятэкі"
+# navigator_plugin_binaries/tree.py:114
+"Strings" = "Радкі"
+# navigator_plugin_binaries/tree.py:83
+"All libraries loaded" = "Усе бібліятэкі, што загружаюцца"
+# navigator_plugin_binaries/tree.py:103
+"Architectures" = "Архітэктуры"

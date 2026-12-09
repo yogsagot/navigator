@@ -1,0 +1,106 @@
+[meta]
+name = "Қазақ тілі"
+
+[strings]
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:13, navigator_plugin_pdftools/__init__.py:123
+"Merge PDF Files" = "PDF файлдарын біріктіру"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:21
+"~F~iles, in this order" = "~Ф~айлдар, осы ретпен"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:38
+"Move ~u~p" = "Жо~ғ~ары"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:46
+"Move ~d~own" = "Т~ө~мен"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:55
+"~N~ew file" = "~Ж~аңа файл"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:12, navigator_plugin_pdftools/__init__.py:175
+"Rotate Pages" = "Беттерді бұру"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:22
+"~P~ages (1-3,5,8-)" = "~Б~еттер (1-3,5,8-)"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:29
+"~T~urn" = "Б~ұ~ру"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"90 degrees ~c~lockwise" = "Сағат тілімен ~9~0 градус"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"~1~80 degrees" = "~1~80 градус"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"90 degrees ~a~nticlockwise" = "Сағат тіліне ~қ~арсы 90 градус"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:46
+"~R~eplace the original" = "Түпнұсқаны ~а~уыстыру"
+# navigator_plugin_pdftools/__init__.py:49
+"PDF files are worked on on this computer's disk only" = "PDF файлдарымен тек осы компьютердің дискісінде жұмыс істеледі"
+# navigator_plugin_pdftools/__init__.py:51
+"Select two PDF files or more" = "Екі не одан көп PDF файлын таңдаңыз"
+# navigator_plugin_pdftools/__init__.py:53
+"No PDF file is selected" = "PDF файлы таңдалмаған"
+# navigator_plugin_pdftools/__init__.py:229
+"PDF: rotate pages..." = "PDF: беттерді бұру..."
+# navigator_plugin_pdftools/__init__.py:230
+"PDF: extract pages..." = "PDF: беттерді шығарып алу..."
+# navigator_plugin_pdftools/__init__.py:133
+"Split into Pages" = "Беттерге бөлу"
+# navigator_plugin_pdftools/__init__.py:154, navigator_plugin_pdftools/__init__.py:140
+"Extract Pages" = "Беттерді шығарып алу"
+# navigator_plugin_pdftools/__init__.py:200, navigator_plugin_pdftools/__init__.py:182, navigator_plugin_pdftools/__init__.py:185 ...
+"Encrypt PDF" = "PDF шифрлау"
+# navigator_plugin_pdftools/__init__.py:221, navigator_plugin_pdftools/__init__.py:212, navigator_plugin_pdftools/commands.py:41
+"Decrypt PDF" = "PDF шифрын ашу"
+# navigator_plugin_pdftools/__init__.py:245
+"PD~F~ tools" = "PD~F~ құралдары"
+# navigator_plugin_pdftools/__init__.py:189
+"The passwords differ" = "Құпиясөздер сәйкес емес"
+# navigator_plugin_pdftools/__init__.py:193
+"The cryptography package is not installed: the PDF is locked with RC4, which is weak. Install cryptography for AES-256." = "cryptography пакеті орнатылмаған: PDF әлсіз RC4 арқылы құлыпталады. AES-256 үшін cryptography орнатыңыз."
+# navigator_plugin_pdftools/__init__.py:209
+"None of the selected PDF files is encrypted" = "Таңдалған PDF файлдарының ешқайсысы шифрланбаған"
+# navigator_plugin_pdftools/__init__.py:246
+"~M~erge..." = "~Б~іріктіру..."
+# navigator_plugin_pdftools/__init__.py:246
+"~S~plit into pages" = "Беттерге б~ө~лу"
+# navigator_plugin_pdftools/__init__.py:247
+"~E~xtract pages..." = "Беттерді ~ш~ығарып алу..."
+# navigator_plugin_pdftools/__init__.py:247
+"~R~otate pages..." = "Беттерді б~ұ~ру..."
+# navigator_plugin_pdftools/__init__.py:248
+"E~n~crypt..." = "Ш~и~фрлау..."
+# navigator_plugin_pdftools/__init__.py:248
+"~D~ecrypt..." = "Шифрды ~а~шу..."
+# navigator_plugin_pdftools/__init__.py:108
+"{n} file written" = ["{n} файл жазылды", "{n} файл жазылды"]
+# navigator_plugin_pdftools/__init__.py:182
+"Password to open the PDF with" = "PDF ашуға арналған құпиясөз"
+# navigator_plugin_pdftools/__init__.py:185
+"The same password again" = "Сол құпиясөзді қайта"
+# navigator_plugin_pdftools/__init__.py:62
+"PDF tools" = "PDF құралдары"
+# navigator_plugin_pdftools/__init__.py:141
+"~P~ages to extract (1-3,5,8-)" = "Шығарылатын ~б~еттер (1-3,5,8-)"
+# navigator_plugin_pdftools/__init__.py:212
+"Password of the selected PDF files" = "Таңдалған PDF файлдарының құпиясөзі"
+# navigator_plugin_pdftools/__init__.py:211
+"Password of {name}" = "{name} құпиясөзі"
+# navigator_plugin_pdftools/commands.py:11
+"Merge PDF files" = "PDF біріктіру"
+# navigator_plugin_pdftools/commands.py:17
+"Split PDF into pages" = "PDF бөлу"
+# navigator_plugin_pdftools/commands.py:23
+"Extract PDF pages" = "PDF беттерін алу"
+# navigator_plugin_pdftools/commands.py:29
+"Rotate PDF pages" = "PDF беттерін бұру"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.py:35
+"Give the new file a name" = "Жаңа файлға ат беріңіз"
+# navigator_plugin_pdftools/pdfops.py:206
+"Pages turn by 90, 180 or 270 degrees" = "Беттер 90, 180 не 270 градусқа бұрылады"
+# navigator_plugin_pdftools/pdfops.py:229
+"Give a password" = "Құпиясөз беріңіз"
+# navigator_plugin_pdftools/pdfops.py:62
+"{text} is not a page or a range of pages" = "{text} бет те, беттер ауқымы да емес"
+# navigator_plugin_pdftools/pdfops.py:69
+"{text}: the document has pages 1 to {count}" = "{text}: құжатта 1-ден {count}-ке дейін бет бар"
+# navigator_plugin_pdftools/pdfops.py:98
+"{name} is not a PDF that can be read: {reason}" = "{name} оқылатын PDF емес: {reason}"
+# navigator_plugin_pdftools/pdfops.py:108
+"Wrong password for {name}" = "{name} үшін құпиясөз қате"
+# navigator_plugin_pdftools/pdfops.py:103
+"{name} is encrypted with AES: install cryptography to open it" = "{name} AES арқылы шифрланған: ашу үшін cryptography орнатыңыз"
+# navigator_plugin_pdftools/pdfops.py:107
+"{name} needs a password: decrypt it first" = "{name} құпиясөз қажет етеді: алдымен шифрын ашыңыз"

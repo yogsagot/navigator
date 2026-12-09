@@ -1,0 +1,106 @@
+[meta]
+name = "Română"
+
+[strings]
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:13, navigator_plugin_pdftools/__init__.py:123
+"Merge PDF Files" = "Îmbinare fișiere PDF"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:21
+"~F~iles, in this order" = "~F~ișiere, în această ordine"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:38
+"Move ~u~p" = "Mutare în ~s~us"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:46
+"Move ~d~own" = "Mutare în ~j~os"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:55
+"~N~ew file" = "Fișier ~n~ou"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:12, navigator_plugin_pdftools/__init__.py:175
+"Rotate Pages" = "Rotire pagini"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:22
+"~P~ages (1-3,5,8-)" = "~P~agini (1-3,5,8-)"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:29
+"~T~urn" = "~R~otire"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"90 degrees ~c~lockwise" = "90 de grade în sens ~o~rar"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"~1~80 degrees" = "~1~80 de grade"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"90 degrees ~a~nticlockwise" = "90 de grade în sens ~a~ntiorar"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:46
+"~R~eplace the original" = "Înlocuire ~f~ișier original"
+# navigator_plugin_pdftools/__init__.py:49
+"PDF files are worked on on this computer's disk only" = "Fișierele PDF se prelucrează doar pe discul acestui calculator"
+# navigator_plugin_pdftools/__init__.py:51
+"Select two PDF files or more" = "Selectați cel puțin două fișiere PDF"
+# navigator_plugin_pdftools/__init__.py:53
+"No PDF file is selected" = "Niciun fișier PDF selectat"
+# navigator_plugin_pdftools/__init__.py:229
+"PDF: rotate pages..." = "PDF: rotire pagini..."
+# navigator_plugin_pdftools/__init__.py:230
+"PDF: extract pages..." = "PDF: extragere pagini..."
+# navigator_plugin_pdftools/__init__.py:133
+"Split into Pages" = "Împărțire în pagini"
+# navigator_plugin_pdftools/__init__.py:154, navigator_plugin_pdftools/__init__.py:140
+"Extract Pages" = "Extragere pagini"
+# navigator_plugin_pdftools/__init__.py:200, navigator_plugin_pdftools/__init__.py:182, navigator_plugin_pdftools/__init__.py:185 ...
+"Encrypt PDF" = "Criptare PDF"
+# navigator_plugin_pdftools/__init__.py:221, navigator_plugin_pdftools/__init__.py:212, navigator_plugin_pdftools/commands.py:41
+"Decrypt PDF" = "Decriptare PDF"
+# navigator_plugin_pdftools/__init__.py:245
+"PD~F~ tools" = "Opera~ț~ii PDF"
+# navigator_plugin_pdftools/__init__.py:189
+"The passwords differ" = "Parolele diferă"
+# navigator_plugin_pdftools/__init__.py:193
+"The cryptography package is not installed: the PDF is locked with RC4, which is weak. Install cryptography for AES-256." = "Pachetul cryptography nu este instalat: PDF-ul este blocat cu RC4, care este slab. Instalați cryptography pentru AES-256."
+# navigator_plugin_pdftools/__init__.py:209
+"None of the selected PDF files is encrypted" = "Niciunul dintre fișierele PDF selectate nu este criptat"
+# navigator_plugin_pdftools/__init__.py:246
+"~M~erge..." = "Î~m~binare..."
+# navigator_plugin_pdftools/__init__.py:246
+"~S~plit into pages" = "Îm~p~ărțire în pagini"
+# navigator_plugin_pdftools/__init__.py:247
+"~E~xtract pages..." = "~E~xtragere pagini..."
+# navigator_plugin_pdftools/__init__.py:247
+"~R~otate pages..." = "~R~otire pagini..."
+# navigator_plugin_pdftools/__init__.py:248
+"E~n~crypt..." = "~C~riptare..."
+# navigator_plugin_pdftools/__init__.py:248
+"~D~ecrypt..." = "~D~ecriptare..."
+# navigator_plugin_pdftools/__init__.py:108
+"{n} file written" = ["{n} fișier scris", "{n} fișiere scrise", "{n} de fișiere scrise"]
+# navigator_plugin_pdftools/__init__.py:182
+"Password to open the PDF with" = "Parola pentru deschiderea PDF-ului"
+# navigator_plugin_pdftools/__init__.py:185
+"The same password again" = "Aceeași parolă din nou"
+# navigator_plugin_pdftools/__init__.py:62
+"PDF tools" = "Operații PDF"
+# navigator_plugin_pdftools/__init__.py:141
+"~P~ages to extract (1-3,5,8-)" = "~P~agini de extras (1-3,5,8-)"
+# navigator_plugin_pdftools/__init__.py:212
+"Password of the selected PDF files" = "Parola fișierelor PDF selectate"
+# navigator_plugin_pdftools/__init__.py:211
+"Password of {name}" = "Parola pentru {name}"
+# navigator_plugin_pdftools/commands.py:11
+"Merge PDF files" = "Îmbinare fișiere PDF"
+# navigator_plugin_pdftools/commands.py:17
+"Split PDF into pages" = "Împărțire PDF în pagini"
+# navigator_plugin_pdftools/commands.py:23
+"Extract PDF pages" = "Extragere pagini PDF"
+# navigator_plugin_pdftools/commands.py:29
+"Rotate PDF pages" = "Rotire pagini PDF"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.py:35
+"Give the new file a name" = "Dați un nume noului fișier"
+# navigator_plugin_pdftools/pdfops.py:206
+"Pages turn by 90, 180 or 270 degrees" = "Paginile se rotesc cu 90, 180 sau 270 de grade"
+# navigator_plugin_pdftools/pdfops.py:229
+"Give a password" = "Dați o parolă"
+# navigator_plugin_pdftools/pdfops.py:62
+"{text} is not a page or a range of pages" = "{text} nu este o pagină sau un interval de pagini"
+# navigator_plugin_pdftools/pdfops.py:69
+"{text}: the document has pages 1 to {count}" = "{text}: documentul are paginile 1 până la {count}"
+# navigator_plugin_pdftools/pdfops.py:98
+"{name} is not a PDF that can be read: {reason}" = "{name} nu este un PDF care poate fi citit: {reason}"
+# navigator_plugin_pdftools/pdfops.py:108
+"Wrong password for {name}" = "Parolă greșită pentru {name}"
+# navigator_plugin_pdftools/pdfops.py:103
+"{name} is encrypted with AES: install cryptography to open it" = "{name} este criptat cu AES: instalați cryptography pentru a-l deschide"
+# navigator_plugin_pdftools/pdfops.py:107
+"{name} needs a password: decrypt it first" = "{name} necesită o parolă: decriptați-l mai întâi"

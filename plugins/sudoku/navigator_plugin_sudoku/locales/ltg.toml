@@ -1,0 +1,86 @@
+[meta]
+name = "Latgaļu volūda"
+
+[strings]
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:9
+"Setup game" = "Spēlis īstateišona"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:16
+"~D~ifficulty" = "~L~eimiņs"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~E~asy: every step is a cell only one digit fits" = "~V~īgls: kotrā sūlī šyunā dar viņ vīns cipars"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~M~edium: a digit's last place, too" = "Vy~d~ējs: ari cipara pādejuo īspiejamuo vīta"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~H~ard: more than that" = "~G~ryuts: vairuok kai tys"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:15, navigator_plugin_sudoku/__init__.py:29, navigator_plugin_sudoku/__init__.py:66 ...
+"Sudoku" = "Sudoku"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:74
+"~G~ame" = "~S~pēle"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:76
+"~N~ew puzzle" = "~J~auna mīkla"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:77
+"~H~int" = "~P~adūms"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:78
+"Chec~k~" = "Puor~b~audeit"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:80
+"~U~ndo" = "~A~tsaukt"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:81
+"~R~edo" = "Atkuor~t~uot"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:82
+"~P~encil mode" = "Zei~m~uļa režims"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:84
+"~B~est times" = "~L~obuokī laiki"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:85
+"~S~etup" = "~Ī~stateit"
+# navigator_plugin_sudoku/__init__.py:69
+"Su~d~oku" = "Su~d~oku"
+# navigator_plugin_sudoku/commands.py:15
+"New puzzle" = "Jauna mīkla"
+# navigator_plugin_sudoku/commands.py:19
+"Hint" = "Padūms"
+# navigator_plugin_sudoku/commands.py:23
+"Check" = "Puorbaudeit"
+# navigator_plugin_sudoku/commands.py:31
+"Redo" = "Atkuortuot"
+# navigator_plugin_sudoku/commands.py:35
+"Pencil mode" = "Zeimuļa režims"
+# navigator_plugin_sudoku/commands.py:39
+"Best times" = "Rekordi"
+# navigator_plugin_sudoku/commands.py:43
+"Setup" = "Īstat."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:65, navigator_plugin_sudoku/sudoku_window/sudoku_window.py:51
+"Making a puzzle..." = "Taisa mīklu..."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:36
+"Hint: the solution has {digit} here" = "Padūms: atrysynuojumā šite ir {digit}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:155
+"{n} cell is wrong" = ["{n} šyuna ir napareiza", "{n} šyunys ir napareizys", "{n} šyunu ir napareizys"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:156
+"Nothing wrong so far" = "Pagaidam vyss pareizi"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:183
+"Solved in {time} with {n} hint: not a best time" = ["Atrysynuots, laiks {time}, ar {n} padūmu: na lobuokais laiks", "Atrysynuots, laiks {time}, ar {n} padūmim: na lobuokais laiks", "Atrysynuots, laiks {time}, ar {n} padūmim: na lobuokais laiks"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Easy" = "Vīgls"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Medium" = "Vydējs"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Hard" = "Gryuts"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:29
+"Hint: only {digit} fits this cell" = "Padūms: itymā šyunā dar viņ {digit}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:31
+"Hint: {digit} has no other place in this row" = "Padūms: {digit} itymā rindā nav cytys vītys"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:33
+"Hint: {digit} has no other place in this column" = "Padūms: {digit} itymā kolonā nav cytys vītys"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:35
+"Hint: {digit} has no other place in this box" = "Padūms: {digit} itymā blokā nav cytys vītys"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:79
+"Sudoku: {difficulty}" = "Sudoku: {difficulty}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:91
+"{n} hint" = ["{n} padūms", "{n} padūmi", "{n} padūmu"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:93
+"Pencil" = "Zeimuļs"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:108
+"Notes: {digits}" = "Pīzeimis: {digits}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:116
+"Solved in {time}!" = "Atrysynuots, laiks {time}!"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:202
+"Best Times: {difficulty}" = "Lobuokī laiki: {difficulty}"

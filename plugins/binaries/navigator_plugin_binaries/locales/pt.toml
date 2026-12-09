@@ -1,0 +1,124 @@
+[meta]
+name = "Português"
+
+[strings]
+# navigator_plugin_binaries/settings_page/settings_page.nml:22
+"~F~3 opens an executable's information" = "~F~3 abre as informações de um executável"
+# navigator_plugin_binaries/settings_page/settings_page.nml:30
+"~S~hortest string" = "~C~adeia mais curta"
+# navigator_plugin_binaries/settings_page/settings_page.nml:41
+"~M~ost strings listed" = "~M~áximo de cadeias listadas"
+# navigator_plugin_binaries/__init__.py:106
+"~B~inary information" = "Informações ~b~inárias"
+# navigator_plugin_binaries/__init__.py:53
+"Reading file" = "Lendo arquivo"
+# navigator_plugin_binaries/__init__.py:89
+"Binary information" = "Informações binárias"
+# navigator_plugin_binaries/elf.py:220, navigator_plugin_binaries/elf.py:223, navigator_plugin_binaries/macho.py:156 ...
+"Header" = "Cabeçalho"
+# navigator_plugin_binaries/elf.py:221
+"Program headers" = "Cabeçalhos de programa"
+# navigator_plugin_binaries/elf.py:230, navigator_plugin_binaries/macho.py:120, navigator_plugin_binaries/pe.py:158
+"Sections" = "Seções"
+# navigator_plugin_binaries/elf.py:231
+"Dynamic" = "Dinâmica"
+# navigator_plugin_binaries/elf.py:232
+"Dynamic symbols" = "Símbolos dinâmicos"
+# navigator_plugin_binaries/elf.py:233, navigator_plugin_binaries/macho.py:167, navigator_plugin_binaries/macho.py:169
+"Symbols" = "Símbolos"
+# navigator_plugin_binaries/elf.py:68, navigator_plugin_binaries/macho.py:59
+"Class" = "Classe"
+# navigator_plugin_binaries/elf.py:69
+"Byte order" = "Ordem dos bytes"
+# navigator_plugin_binaries/elf.py:70
+"OS/ABI" = "SO/ABI"
+# navigator_plugin_binaries/elf.py:71, navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97 ...
+"Type" = "Tipo"
+# navigator_plugin_binaries/elf.py:72, navigator_plugin_binaries/pe.py:53
+"Machine" = "Máquina"
+# navigator_plugin_binaries/elf.py:73, navigator_plugin_binaries/macho.py:91, navigator_plugin_binaries/pe.py:71
+"Entry point" = "Ponto de entrada"
+# navigator_plugin_binaries/elf.py:74, navigator_plugin_binaries/elf.py:99, navigator_plugin_binaries/macho.py:60 ...
+"Flags" = "Sinalizadores"
+# navigator_plugin_binaries/elf.py:223
+"Interpreter" = "Interpretador"
+# navigator_plugin_binaries/elf.py:69
+"little-endian" = "little-endian"
+# navigator_plugin_binaries/elf.py:69
+"big-endian" = "big-endian"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/macho.py:119, navigator_plugin_binaries/pe.py:140 ...
+"Name" = "Nome"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:119 ...
+"Address" = "Endereço"
+# navigator_plugin_binaries/elf.py:227, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:120 ...
+"Offset" = "Deslocamento"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:120
+"File size" = "Tamanho no arquivo"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:119
+"Memory size" = "Tamanho na memória"
+# navigator_plugin_binaries/elf.py:100
+"Alignment" = "Alinhamento"
+# navigator_plugin_binaries/elf.py:201, navigator_plugin_binaries/macho.py:136
+"undefined" = "indefinido"
+# navigator_plugin_binaries/macho.py:59
+"CPU" = "CPU"
+# navigator_plugin_binaries/macho.py:159, navigator_plugin_binaries/macho.py:162
+"Load commands" = "Comandos de carga"
+# navigator_plugin_binaries/macho.py:75
+"Command" = "Comando"
+# navigator_plugin_binaries/macho.py:79, navigator_plugin_binaries/macho.py:85, navigator_plugin_binaries/tree.py:70
+"Path" = "Caminho"
+# navigator_plugin_binaries/macho.py:164
+"Segments" = "Segmentos"
+# navigator_plugin_binaries/macho.py:166, navigator_plugin_binaries/tree.py:85
+"Run paths" = "Caminhos de execução"
+# navigator_plugin_binaries/macho.py:89
+"UUID" = "UUID"
+# navigator_plugin_binaries/macho.py:94
+"Platform" = "Plataforma"
+# navigator_plugin_binaries/macho.py:95
+"Minimum OS" = "SO mínimo"
+# navigator_plugin_binaries/pe.py:159
+"Imports" = "Importações"
+# navigator_plugin_binaries/pe.py:160
+"Exports" = "Exportações"
+# navigator_plugin_binaries/pe.py:54
+"Time stamp" = "Carimbo de tempo"
+# navigator_plugin_binaries/pe.py:56
+"Characteristics" = "Características"
+# navigator_plugin_binaries/pe.py:141
+"Functions" = "Funções"
+# navigator_plugin_binaries/pe.py:141
+"Exported names" = "Nomes exportados"
+# navigator_plugin_binaries/pe.py:63, navigator_plugin_binaries/tree.py:70
+"Format" = "Formato"
+# navigator_plugin_binaries/pe.py:72
+"Image base" = "Base da imagem"
+# navigator_plugin_binaries/pe.py:73
+"Subsystem" = "Subsistema"
+# navigator_plugin_binaries/pe.py:74
+"DLL characteristics" = "Características DLL"
+# navigator_plugin_binaries/pe.py:76
+"Runtime" = "Ambiente de execução"
+# navigator_plugin_binaries/pe.py:88
+"Virtual size" = "Tamanho virtual"
+# navigator_plugin_binaries/pe.py:120
+"ordinal {number}" = "ordinal {number}"
+# navigator_plugin_binaries/settings.py:14
+"Binaries" = "Binários"
+# navigator_plugin_binaries/tree.py:70
+"File" = "Arquivo"
+# navigator_plugin_binaries/tree.py:69
+"Not an ELF, PE or Mach-O file" = "Não é um arquivo ELF, PE nem Mach-O"
+# navigator_plugin_binaries/tree.py:116
+"Problems" = "Problemas"
+# navigator_plugin_binaries/tree.py:46
+"not found" = "não encontrada"
+# navigator_plugin_binaries/tree.py:80, navigator_plugin_binaries/tree.py:91, navigator_plugin_binaries/tree.py:109 ...
+"Needed libraries" = "Bibliotecas necessárias"
+# navigator_plugin_binaries/tree.py:114
+"Strings" = "Strings"
+# navigator_plugin_binaries/tree.py:83
+"All libraries loaded" = "Todas as bibliotecas carregadas"
+# navigator_plugin_binaries/tree.py:103
+"Architectures" = "Arquiteturas"

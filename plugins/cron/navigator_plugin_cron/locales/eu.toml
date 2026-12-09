@@ -1,0 +1,72 @@
+[meta]
+name = "Euskara"
+
+[strings]
+# navigator_plugin_cron/cron_window/cron_window.nml:17, navigator_plugin_cron/__init__.py:82, navigator_plugin_cron/__init__.py:79 ...
+"Cron Jobs and Timers" = "Cron lanak eta tenporizadoreak"
+# navigator_plugin_cron/cron_window/cron_window.nml:55
+"~N~ew" = "~B~erria"
+# navigator_plugin_cron/cron_window/cron_window.nml:65, navigator_plugin_cron/cron_window/cron_window.nml:109
+"~E~dit" = "Edi~t~atu"
+# navigator_plugin_cron/cron_window/cron_window.nml:76, navigator_plugin_cron/cron_window/cron_window.nml:110
+"~L~og" = "E~g~unkaria"
+# navigator_plugin_cron/cron_window/cron_window.nml:86
+"~R~un now" = "~E~xekutatu orain"
+# navigator_plugin_cron/cron_window/cron_window.nml:104
+"~C~ron" = "~C~ron"
+# navigator_plugin_cron/cron_window/cron_window.nml:106
+"~R~e-read" = "~F~reskatu"
+# navigator_plugin_cron/cron_window/cron_window.nml:108
+"~N~ew job..." = "~L~an berria..."
+# navigator_plugin_cron/cron_window/cron_window.nml:111
+"R~u~n now" = "E~x~ekutatu orain"
+# navigator_plugin_cron/__init__.py:34
+"The crontab command is not installed" = "crontab komandoa ez dago instalatuta"
+# navigator_plugin_cron/__init__.py:37
+"crontab failed" = "crontab-ek huts egin du"
+# navigator_plugin_cron/__init__.py:63
+"Cron ~j~obs and timers..." = "~C~ron lanak eta tenporizadoreak..."
+# navigator_plugin_cron/__init__.py:82
+"Crontab installed" = "Crontab instalatuta"
+# navigator_plugin_cron/__init__.py:80
+"cron did not take the crontab:\n{reason}" = "cron-ek ez du crontab onartu:\n{reason}"
+# navigator_plugin_cron/commands.py:11
+"Cron jobs and timers" = "Cron lanak eta tenporizadoreak"
+# navigator_plugin_cron/commands.py:17
+"Edit crontab" = "Editatu crontab"
+# navigator_plugin_cron/commands.py:23
+"New cron job" = "Lan berria"
+# navigator_plugin_cron/commands.py:29
+"Timer's journal" = "Egunkaria"
+# navigator_plugin_cron/commands.py:35, navigator_plugin_cron/cron_window/cron_window.py:172, navigator_plugin_cron/cron_window/cron_window.py:161
+"Run now" = "Exekutatu"
+# navigator_plugin_cron/cron_list.py:30
+"Schedule" = "Programazioa"
+# navigator_plugin_cron/cron_list.py:30
+"User" = "Erab."
+# navigator_plugin_cron/cron_list.py:30
+"From" = "Nondik"
+# navigator_plugin_cron/cron_list.py:30
+"Command" = "Komandoa"
+# navigator_plugin_cron/cron_list.py:34
+"timer" = "tenporizadorea"
+# navigator_plugin_cron/cron_list.py:36
+"(yours)" = "(zurea)"
+# navigator_plugin_cron/cron_list.py:50
+"Last run: {when}" = "Azken exekuzioa: {when}"
+# navigator_plugin_cron/cron_window/cron_window.py:60
+"Reading..." = "Irakurtzen..."
+# navigator_plugin_cron/cron_window/cron_window.py:80
+"{n} timer" = ["Tenporizadore {n}", "{n} tenporizadore"]
+# navigator_plugin_cron/cron_window/cron_window.py:79
+"{n} cron job" = ["Cron lan {n}", "{n} cron lan"]
+# navigator_plugin_cron/cron_window/cron_window.py:147
+"cron writes what its jobs do to the system log, or mails it to their user" = "cron-ek bere lanek egiten dutena sistemaren egunkarian idazten du, edo haien erabiltzaileari posta bidez bidaltzen dio"
+# navigator_plugin_cron/cron_window/cron_window.py:161
+"On the command line: read it, then press Enter" = "Komando-lerroan: irakurri eta sakatu Enter"
+# navigator_plugin_cron/cron_window/cron_window.py:172
+"{unit} started" = "{unit} abiarazi da"
+# navigator_plugin_cron/cron_window/cron_window.py:126
+"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} systemd unitate bat da: editatu Tresnak > Zerbitzuak (F4) atalean"
+# navigator_plugin_cron/cron_window/cron_window.py:167
+"{unit} could not be started: {reason}" = "Ezin izan da {unit} abiarazi: {reason}"

@@ -1,0 +1,124 @@
+[meta]
+name = "繁體中文"
+
+[strings]
+# navigator_plugin_binaries/settings_page/settings_page.nml:22
+"~F~3 opens an executable's information" = "F3 開啟執行檔的資訊(~F~)"
+# navigator_plugin_binaries/settings_page/settings_page.nml:30
+"~S~hortest string" = "最短字串(~S~)"
+# navigator_plugin_binaries/settings_page/settings_page.nml:41
+"~M~ost strings listed" = "最多列出的字串數(~M~)"
+# navigator_plugin_binaries/__init__.py:106
+"~B~inary information" = "二進位資訊(~B~)"
+# navigator_plugin_binaries/__init__.py:53
+"Reading file" = "正在讀取檔案"
+# navigator_plugin_binaries/__init__.py:89
+"Binary information" = "二進位資訊"
+# navigator_plugin_binaries/elf.py:220, navigator_plugin_binaries/elf.py:223, navigator_plugin_binaries/macho.py:156 ...
+"Header" = "檔頭"
+# navigator_plugin_binaries/elf.py:221
+"Program headers" = "程式標頭"
+# navigator_plugin_binaries/elf.py:230, navigator_plugin_binaries/macho.py:120, navigator_plugin_binaries/pe.py:158
+"Sections" = "區段"
+# navigator_plugin_binaries/elf.py:231
+"Dynamic" = "動態段"
+# navigator_plugin_binaries/elf.py:232
+"Dynamic symbols" = "動態符號"
+# navigator_plugin_binaries/elf.py:233, navigator_plugin_binaries/macho.py:167, navigator_plugin_binaries/macho.py:169
+"Symbols" = "符號"
+# navigator_plugin_binaries/elf.py:68, navigator_plugin_binaries/macho.py:59
+"Class" = "類別"
+# navigator_plugin_binaries/elf.py:69
+"Byte order" = "位元組順序"
+# navigator_plugin_binaries/elf.py:70
+"OS/ABI" = "OS/ABI"
+# navigator_plugin_binaries/elf.py:71, navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97 ...
+"Type" = "類型"
+# navigator_plugin_binaries/elf.py:72, navigator_plugin_binaries/pe.py:53
+"Machine" = "機器"
+# navigator_plugin_binaries/elf.py:73, navigator_plugin_binaries/macho.py:91, navigator_plugin_binaries/pe.py:71
+"Entry point" = "進入點"
+# navigator_plugin_binaries/elf.py:74, navigator_plugin_binaries/elf.py:99, navigator_plugin_binaries/macho.py:60 ...
+"Flags" = "旗標"
+# navigator_plugin_binaries/elf.py:223
+"Interpreter" = "直譯器"
+# navigator_plugin_binaries/elf.py:69
+"little-endian" = "小端序"
+# navigator_plugin_binaries/elf.py:69
+"big-endian" = "大端序"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/macho.py:119, navigator_plugin_binaries/pe.py:140 ...
+"Name" = "名稱"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:119 ...
+"Address" = "位址"
+# navigator_plugin_binaries/elf.py:227, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:120 ...
+"Offset" = "位移"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:120
+"File size" = "檔案大小"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:119
+"Memory size" = "記憶體大小"
+# navigator_plugin_binaries/elf.py:100
+"Alignment" = "對齊"
+# navigator_plugin_binaries/elf.py:201, navigator_plugin_binaries/macho.py:136
+"undefined" = "未定義"
+# navigator_plugin_binaries/macho.py:59
+"CPU" = "CPU"
+# navigator_plugin_binaries/macho.py:159, navigator_plugin_binaries/macho.py:162
+"Load commands" = "載入命令"
+# navigator_plugin_binaries/macho.py:75
+"Command" = "命令"
+# navigator_plugin_binaries/macho.py:79, navigator_plugin_binaries/macho.py:85, navigator_plugin_binaries/tree.py:70
+"Path" = "路徑"
+# navigator_plugin_binaries/macho.py:164
+"Segments" = "區段"
+# navigator_plugin_binaries/macho.py:166, navigator_plugin_binaries/tree.py:85
+"Run paths" = "執行路徑"
+# navigator_plugin_binaries/macho.py:89
+"UUID" = "UUID"
+# navigator_plugin_binaries/macho.py:94
+"Platform" = "平台"
+# navigator_plugin_binaries/macho.py:95
+"Minimum OS" = "最低系統版本"
+# navigator_plugin_binaries/pe.py:159
+"Imports" = "匯入"
+# navigator_plugin_binaries/pe.py:160
+"Exports" = "匯出"
+# navigator_plugin_binaries/pe.py:54
+"Time stamp" = "時間戳記"
+# navigator_plugin_binaries/pe.py:56
+"Characteristics" = "特性"
+# navigator_plugin_binaries/pe.py:141
+"Functions" = "函式"
+# navigator_plugin_binaries/pe.py:141
+"Exported names" = "匯出名稱"
+# navigator_plugin_binaries/pe.py:63, navigator_plugin_binaries/tree.py:70
+"Format" = "格式"
+# navigator_plugin_binaries/pe.py:72
+"Image base" = "映像基底"
+# navigator_plugin_binaries/pe.py:73
+"Subsystem" = "子系統"
+# navigator_plugin_binaries/pe.py:74
+"DLL characteristics" = "DLL 特性"
+# navigator_plugin_binaries/pe.py:76
+"Runtime" = "執行環境"
+# navigator_plugin_binaries/pe.py:88
+"Virtual size" = "虛擬大小"
+# navigator_plugin_binaries/pe.py:120
+"ordinal {number}" = "序數 {number}"
+# navigator_plugin_binaries/settings.py:14
+"Binaries" = "二進位檔"
+# navigator_plugin_binaries/tree.py:70
+"File" = "檔案"
+# navigator_plugin_binaries/tree.py:69
+"Not an ELF, PE or Mach-O file" = "不是 ELF、PE 或 Mach-O 檔案"
+# navigator_plugin_binaries/tree.py:116
+"Problems" = "問題"
+# navigator_plugin_binaries/tree.py:46
+"not found" = "找不到"
+# navigator_plugin_binaries/tree.py:80, navigator_plugin_binaries/tree.py:91, navigator_plugin_binaries/tree.py:109 ...
+"Needed libraries" = "所需程式庫"
+# navigator_plugin_binaries/tree.py:114
+"Strings" = "字串"
+# navigator_plugin_binaries/tree.py:83
+"All libraries loaded" = "載入的全部程式庫"
+# navigator_plugin_binaries/tree.py:103
+"Architectures" = "架構"

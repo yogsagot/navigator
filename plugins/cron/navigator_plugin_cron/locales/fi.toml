@@ -1,0 +1,72 @@
+[meta]
+name = "Suomi"
+
+[strings]
+# navigator_plugin_cron/cron_window/cron_window.nml:17, navigator_plugin_cron/__init__.py:82, navigator_plugin_cron/__init__.py:79 ...
+"Cron Jobs and Timers" = "Cron-työt ja ajastimet"
+# navigator_plugin_cron/cron_window/cron_window.nml:55
+"~N~ew" = "~U~usi"
+# navigator_plugin_cron/cron_window/cron_window.nml:65, navigator_plugin_cron/cron_window/cron_window.nml:109
+"~E~dit" = "~M~uokkaa"
+# navigator_plugin_cron/cron_window/cron_window.nml:76, navigator_plugin_cron/cron_window/cron_window.nml:110
+"~L~og" = "~L~oki"
+# navigator_plugin_cron/cron_window/cron_window.nml:86
+"~R~un now" = "~S~uorita nyt"
+# navigator_plugin_cron/cron_window/cron_window.nml:104
+"~C~ron" = "~C~ron"
+# navigator_plugin_cron/cron_window/cron_window.nml:106
+"~R~e-read" = "Vi~r~kistä"
+# navigator_plugin_cron/cron_window/cron_window.nml:108
+"~N~ew job..." = "~U~usi työ..."
+# navigator_plugin_cron/cron_window/cron_window.nml:111
+"R~u~n now" = "Suorita ~n~yt"
+# navigator_plugin_cron/__init__.py:34
+"The crontab command is not installed" = "crontab-komentoa ei ole asennettu"
+# navigator_plugin_cron/__init__.py:37
+"crontab failed" = "crontab epäonnistui"
+# navigator_plugin_cron/__init__.py:63
+"Cron ~j~obs and timers..." = "~C~ron-työt ja ajastimet..."
+# navigator_plugin_cron/__init__.py:82
+"Crontab installed" = "Crontab asennettu"
+# navigator_plugin_cron/__init__.py:80
+"cron did not take the crontab:\n{reason}" = "cron ei hyväksynyt crontabia:\n{reason}"
+# navigator_plugin_cron/commands.py:11
+"Cron jobs and timers" = "Cron-työt ja ajastimet"
+# navigator_plugin_cron/commands.py:17
+"Edit crontab" = "Muokkaa crontabia"
+# navigator_plugin_cron/commands.py:23
+"New cron job" = "Uusi cron-työ"
+# navigator_plugin_cron/commands.py:29
+"Timer's journal" = "Ajastimen loki"
+# navigator_plugin_cron/commands.py:35, navigator_plugin_cron/cron_window/cron_window.py:172, navigator_plugin_cron/cron_window/cron_window.py:161
+"Run now" = "Suorita nyt"
+# navigator_plugin_cron/cron_list.py:30
+"Schedule" = "Aikataulu"
+# navigator_plugin_cron/cron_list.py:30
+"User" = "Käyttäjä"
+# navigator_plugin_cron/cron_list.py:30
+"From" = "Lähde"
+# navigator_plugin_cron/cron_list.py:30
+"Command" = "Komento"
+# navigator_plugin_cron/cron_list.py:34
+"timer" = "ajastin"
+# navigator_plugin_cron/cron_list.py:36
+"(yours)" = "(sinun)"
+# navigator_plugin_cron/cron_list.py:50
+"Last run: {when}" = "Viimeksi suoritettu: {when}"
+# navigator_plugin_cron/cron_window/cron_window.py:60
+"Reading..." = "Luetaan..."
+# navigator_plugin_cron/cron_window/cron_window.py:80
+"{n} timer" = ["{n} ajastin", "{n} ajastinta"]
+# navigator_plugin_cron/cron_window/cron_window.py:79
+"{n} cron job" = ["{n} cron-työ", "{n} cron-työtä"]
+# navigator_plugin_cron/cron_window/cron_window.py:147
+"cron writes what its jobs do to the system log, or mails it to their user" = "cron kirjoittaa töidensä tulosteen järjestelmälokiin tai lähettää sen sähköpostina niiden käyttäjälle"
+# navigator_plugin_cron/cron_window/cron_window.py:161
+"On the command line: read it, then press Enter" = "Komentorivillä: lue se ja paina sitten Enter"
+# navigator_plugin_cron/cron_window/cron_window.py:172
+"{unit} started" = "{unit} käynnistetty"
+# navigator_plugin_cron/cron_window/cron_window.py:126
+"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} on systemd-yksikkö: muokkaa sitä kohdassa Työkalut > Palvelut (F4)"
+# navigator_plugin_cron/cron_window/cron_window.py:167
+"{unit} could not be started: {reason}" = "Yksikköä {unit} ei voitu käynnistää: {reason}"

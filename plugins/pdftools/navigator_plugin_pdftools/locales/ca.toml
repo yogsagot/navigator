@@ -1,0 +1,106 @@
+[meta]
+name = "Català"
+
+[strings]
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:13, navigator_plugin_pdftools/__init__.py:123
+"Merge PDF Files" = "Combina fitxers PDF"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:21
+"~F~iles, in this order" = "~F~itxers, en aquest ordre"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:38
+"Move ~u~p" = "~P~uja"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:46
+"Move ~d~own" = "~B~aixa"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:55
+"~N~ew file" = "~R~esultat"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:12, navigator_plugin_pdftools/__init__.py:175
+"Rotate Pages" = "Gira les pàgines"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:22
+"~P~ages (1-3,5,8-)" = "~P~àgines (1-3,5,8-)"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:29
+"~T~urn" = "~G~ir"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"90 degrees ~c~lockwise" = "90 graus cap a la ~d~reta"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"~1~80 degrees" = "~1~80 graus"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"90 degrees ~a~nticlockwise" = "90 graus cap a l'~e~squerra"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:46
+"~R~eplace the original" = "~R~eemplaça l'original"
+# navigator_plugin_pdftools/__init__.py:49
+"PDF files are worked on on this computer's disk only" = "Els fitxers PDF només es processen al disc d'aquest ordinador"
+# navigator_plugin_pdftools/__init__.py:51
+"Select two PDF files or more" = "Seleccioneu dos fitxers PDF o més"
+# navigator_plugin_pdftools/__init__.py:53
+"No PDF file is selected" = "No hi ha cap fitxer PDF seleccionat"
+# navigator_plugin_pdftools/__init__.py:229
+"PDF: rotate pages..." = "PDF: gira les pàgines..."
+# navigator_plugin_pdftools/__init__.py:230
+"PDF: extract pages..." = "PDF: extreu pàgines..."
+# navigator_plugin_pdftools/__init__.py:133
+"Split into Pages" = "Divideix en pàgines"
+# navigator_plugin_pdftools/__init__.py:154, navigator_plugin_pdftools/__init__.py:140
+"Extract Pages" = "Extreu pàgines"
+# navigator_plugin_pdftools/__init__.py:200, navigator_plugin_pdftools/__init__.py:182, navigator_plugin_pdftools/__init__.py:185 ...
+"Encrypt PDF" = "Xifra el PDF"
+# navigator_plugin_pdftools/__init__.py:221, navigator_plugin_pdftools/__init__.py:212, navigator_plugin_pdftools/commands.py:41
+"Decrypt PDF" = "Desxifra el PDF"
+# navigator_plugin_pdftools/__init__.py:245
+"PD~F~ tools" = "Eines PDF (~1~)"
+# navigator_plugin_pdftools/__init__.py:189
+"The passwords differ" = "Les contrasenyes no coincideixen"
+# navigator_plugin_pdftools/__init__.py:193
+"The cryptography package is not installed: the PDF is locked with RC4, which is weak. Install cryptography for AES-256." = "El paquet cryptography no està instal·lat: el PDF es protegeix amb RC4, que és feble. Instal·leu cryptography per a AES-256."
+# navigator_plugin_pdftools/__init__.py:209
+"None of the selected PDF files is encrypted" = "Cap dels fitxers PDF seleccionats està xifrat"
+# navigator_plugin_pdftools/__init__.py:246
+"~M~erge..." = "~C~ombina..."
+# navigator_plugin_pdftools/__init__.py:246
+"~S~plit into pages" = "~D~ivideix en pàgines"
+# navigator_plugin_pdftools/__init__.py:247
+"~E~xtract pages..." = "~E~xtreu pàgines..."
+# navigator_plugin_pdftools/__init__.py:247
+"~R~otate pages..." = "~G~ira les pàgines..."
+# navigator_plugin_pdftools/__init__.py:248
+"E~n~crypt..." = "~X~ifra..."
+# navigator_plugin_pdftools/__init__.py:248
+"~D~ecrypt..." = "Desxi~f~ra..."
+# navigator_plugin_pdftools/__init__.py:108
+"{n} file written" = ["S'ha escrit {n} fitxer", "S'han escrit {n} fitxers"]
+# navigator_plugin_pdftools/__init__.py:182
+"Password to open the PDF with" = "Contrasenya per obrir el PDF"
+# navigator_plugin_pdftools/__init__.py:185
+"The same password again" = "La mateixa contrasenya un altre cop"
+# navigator_plugin_pdftools/__init__.py:62
+"PDF tools" = "Eines PDF"
+# navigator_plugin_pdftools/__init__.py:141
+"~P~ages to extract (1-3,5,8-)" = "~P~àgines a extreure (1-3,5,8-)"
+# navigator_plugin_pdftools/__init__.py:212
+"Password of the selected PDF files" = "Contrasenya dels fitxers PDF seleccionats"
+# navigator_plugin_pdftools/__init__.py:211
+"Password of {name}" = "Contrasenya de {name}"
+# navigator_plugin_pdftools/commands.py:11
+"Merge PDF files" = "Combina PDF"
+# navigator_plugin_pdftools/commands.py:17
+"Split PDF into pages" = "Divideix PDF en pàgines"
+# navigator_plugin_pdftools/commands.py:23
+"Extract PDF pages" = "Extreu pàgines PDF"
+# navigator_plugin_pdftools/commands.py:29
+"Rotate PDF pages" = "Gira pàgines PDF"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.py:35
+"Give the new file a name" = "Doneu un nom al fitxer nou"
+# navigator_plugin_pdftools/pdfops.py:206
+"Pages turn by 90, 180 or 270 degrees" = "Les pàgines giren 90, 180 o 270 graus"
+# navigator_plugin_pdftools/pdfops.py:229
+"Give a password" = "Indiqueu una contrasenya"
+# navigator_plugin_pdftools/pdfops.py:62
+"{text} is not a page or a range of pages" = "{text} no és una pàgina ni un interval de pàgines"
+# navigator_plugin_pdftools/pdfops.py:69
+"{text}: the document has pages 1 to {count}" = "{text}: el document té les pàgines 1 a {count}"
+# navigator_plugin_pdftools/pdfops.py:98
+"{name} is not a PDF that can be read: {reason}" = "{name} no és un PDF llegible: {reason}"
+# navigator_plugin_pdftools/pdfops.py:108
+"Wrong password for {name}" = "Contrasenya incorrecta per a {name}"
+# navigator_plugin_pdftools/pdfops.py:103
+"{name} is encrypted with AES: install cryptography to open it" = "{name} està xifrat amb AES: instal·leu cryptography per obrir-lo"
+# navigator_plugin_pdftools/pdfops.py:107
+"{name} needs a password: decrypt it first" = "{name} necessita una contrasenya: desxifreu-lo primer"

@@ -1,0 +1,106 @@
+[meta]
+name = "Русский"
+
+[strings]
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:13, navigator_plugin_pdftools/__init__.py:123
+"Merge PDF Files" = "Объединение файлов PDF"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:21
+"~F~iles, in this order" = "~Ф~айлы в этом порядке"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:38
+"Move ~u~p" = "~В~верх"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:46
+"Move ~d~own" = "В~н~из"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:55
+"~N~ew file" = "Н~о~вый файл"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:12, navigator_plugin_pdftools/__init__.py:175
+"Rotate Pages" = "Поворот страниц"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:22
+"~P~ages (1-3,5,8-)" = "~С~траницы (1-3,5,8-)"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:29
+"~T~urn" = "~П~овернуть"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"90 degrees ~c~lockwise" = "На 90 градусов по ~ч~асовой"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"~1~80 degrees" = "На ~1~80 градусов"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"90 degrees ~a~nticlockwise" = "На 90 градусов п~р~отив часовой"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:46
+"~R~eplace the original" = "~З~аменить оригинал"
+# navigator_plugin_pdftools/__init__.py:49
+"PDF files are worked on on this computer's disk only" = "Файлы PDF обрабатываются только на диске этого компьютера"
+# navigator_plugin_pdftools/__init__.py:51
+"Select two PDF files or more" = "Выберите два файла PDF или больше"
+# navigator_plugin_pdftools/__init__.py:53
+"No PDF file is selected" = "Не выбран ни один файл PDF"
+# navigator_plugin_pdftools/__init__.py:229
+"PDF: rotate pages..." = "PDF: повернуть страницы..."
+# navigator_plugin_pdftools/__init__.py:230
+"PDF: extract pages..." = "PDF: извлечь страницы..."
+# navigator_plugin_pdftools/__init__.py:133
+"Split into Pages" = "Разбиение на страницы"
+# navigator_plugin_pdftools/__init__.py:154, navigator_plugin_pdftools/__init__.py:140
+"Extract Pages" = "Извлечение страниц"
+# navigator_plugin_pdftools/__init__.py:200, navigator_plugin_pdftools/__init__.py:182, navigator_plugin_pdftools/__init__.py:185 ...
+"Encrypt PDF" = "Шифрование PDF"
+# navigator_plugin_pdftools/__init__.py:221, navigator_plugin_pdftools/__init__.py:212, navigator_plugin_pdftools/commands.py:41
+"Decrypt PDF" = "Расшифровка PDF"
+# navigator_plugin_pdftools/__init__.py:245
+"PD~F~ tools" = "Инструменты PD~F~"
+# navigator_plugin_pdftools/__init__.py:189
+"The passwords differ" = "Пароли не совпадают"
+# navigator_plugin_pdftools/__init__.py:193
+"The cryptography package is not installed: the PDF is locked with RC4, which is weak. Install cryptography for AES-256." = "Пакет cryptography не установлен: PDF защищён слабым RC4. Установите cryptography для AES-256."
+# navigator_plugin_pdftools/__init__.py:209
+"None of the selected PDF files is encrypted" = "Ни один из выбранных файлов PDF не зашифрован"
+# navigator_plugin_pdftools/__init__.py:246
+"~M~erge..." = "~О~бъединить..."
+# navigator_plugin_pdftools/__init__.py:246
+"~S~plit into pages" = "~Р~азбить на страницы"
+# navigator_plugin_pdftools/__init__.py:247
+"~E~xtract pages..." = "~И~звлечь страницы..."
+# navigator_plugin_pdftools/__init__.py:247
+"~R~otate pages..." = "~П~овернуть страницы..."
+# navigator_plugin_pdftools/__init__.py:248
+"E~n~crypt..." = "~З~ашифровать..."
+# navigator_plugin_pdftools/__init__.py:248
+"~D~ecrypt..." = "Р~а~сшифровать..."
+# navigator_plugin_pdftools/__init__.py:108
+"{n} file written" = ["Записан {n} файл", "Записано {n} файла", "Записано {n} файлов"]
+# navigator_plugin_pdftools/__init__.py:182
+"Password to open the PDF with" = "Пароль для открытия PDF"
+# navigator_plugin_pdftools/__init__.py:185
+"The same password again" = "Тот же пароль ещё раз"
+# navigator_plugin_pdftools/__init__.py:62
+"PDF tools" = "Инструменты PDF"
+# navigator_plugin_pdftools/__init__.py:141
+"~P~ages to extract (1-3,5,8-)" = "~С~траницы для извлечения (1-3,5,8-)"
+# navigator_plugin_pdftools/__init__.py:212
+"Password of the selected PDF files" = "Пароль выбранных файлов PDF"
+# navigator_plugin_pdftools/__init__.py:211
+"Password of {name}" = "Пароль {name}"
+# navigator_plugin_pdftools/commands.py:11
+"Merge PDF files" = "Объединить PDF"
+# navigator_plugin_pdftools/commands.py:17
+"Split PDF into pages" = "Разбить PDF"
+# navigator_plugin_pdftools/commands.py:23
+"Extract PDF pages" = "Извлечь стр. PDF"
+# navigator_plugin_pdftools/commands.py:29
+"Rotate PDF pages" = "Повернуть стр. PDF"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.py:35
+"Give the new file a name" = "Дайте новому файлу имя"
+# navigator_plugin_pdftools/pdfops.py:206
+"Pages turn by 90, 180 or 270 degrees" = "Страницы поворачиваются на 90, 180 или 270 градусов"
+# navigator_plugin_pdftools/pdfops.py:229
+"Give a password" = "Укажите пароль"
+# navigator_plugin_pdftools/pdfops.py:62
+"{text} is not a page or a range of pages" = "{text} — не страница и не диапазон страниц"
+# navigator_plugin_pdftools/pdfops.py:69
+"{text}: the document has pages 1 to {count}" = "{text}: в документе страницы с 1 по {count}"
+# navigator_plugin_pdftools/pdfops.py:98
+"{name} is not a PDF that can be read: {reason}" = "{name} — нечитаемый PDF: {reason}"
+# navigator_plugin_pdftools/pdfops.py:108
+"Wrong password for {name}" = "Неверный пароль для {name}"
+# navigator_plugin_pdftools/pdfops.py:103
+"{name} is encrypted with AES: install cryptography to open it" = "{name} зашифрован AES: для открытия установите cryptography"
+# navigator_plugin_pdftools/pdfops.py:107
+"{name} needs a password: decrypt it first" = "{name} требует пароль: сначала расшифруйте его"

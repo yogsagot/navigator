@@ -1,0 +1,116 @@
+[meta]
+name = "Română"
+
+[strings]
+# navigator_plugin_assistant/settings_page/settings_page.nml:23
+"~M~odel" = "~M~odel"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~O~pus 5.5" = "Claude ~O~pus 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~S~onnet 5.5" = "Claude ~S~onnet 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~H~aiku 5.5" = "Claude ~H~aiku 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:39
+"~E~ffort" = "~E~fort"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"~L~ow" = "~R~edus"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Me~d~ium" = "Medi~u~"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Hi~g~h" = "R~i~dicat"
+# navigator_plugin_assistant/settings_page/settings_page.nml:57
+"Most of a ~f~ile sent, KiB" = "Maxim ~t~rimis din fișier, KiB"
+# navigator_plugin_assistant/settings_page/settings_page.nml:69
+"~A~sk before a session's first request" = "Întreb~a~re înaintea primei cereri din sesiune"
+# navigator_plugin_assistant/settings_page/settings_page.nml:76
+"API ~k~ey..." = "~C~heie API..."
+# navigator_plugin_assistant/__init__.py:71
+"Assistant: explain" = "Asistent: explicare"
+# navigator_plugin_assistant/__init__.py:72
+"Assistant: summari~z~e" = "Asistent: re~z~umat"
+# navigator_plugin_assistant/__init__.py:45
+"No file is under the cursor" = "Niciun fișier sub cursor"
+# navigator_plugin_assistant/__init__.py:96, navigator_plugin_assistant/actions.py:38, navigator_plugin_assistant/actions.py:46 ...
+"Assistant" = "Asistent"
+# navigator_plugin_assistant/__init__.py:97
+"~E~xplain this file" = "~E~xplicarea acestui fișier"
+# navigator_plugin_assistant/__init__.py:98
+"~S~ummarise this file" = "~R~ezumatul acestui fișier"
+# navigator_plugin_assistant/__init__.py:99
+"~C~ommand from description..." = "~C~omandă din descriere..."
+# navigator_plugin_assistant/__init__.py:106
+"S~u~ggest message (Assistant)..." = "Sugerare ~m~esaj (Asistent)..."
+# navigator_plugin_assistant/actions.py:45
+"{what} will be sent to Anthropic's {model}. Go on?" = "{what} va fi trimis la {model} de la Anthropic. Continuați?"
+# navigator_plugin_assistant/actions.py:139
+"*The answer was cut short.*" = "*Răspunsul a fost trunchiat.*"
+# navigator_plugin_assistant/actions.py:168
+"Asking for a command" = "Cerere de comandă"
+# navigator_plugin_assistant/actions.py:196
+"Nothing is staged" = "Nimic nu este pregătit"
+# navigator_plugin_assistant/actions.py:207
+"Writing a commit message" = "Scrierea mesajului de commit"
+# navigator_plugin_assistant/actions.py:111
+"{name} is bigger than {limit} KiB. Send only its first {limit} KiB?" = "{name} depășește {limit} KiB. Trimiteți doar primii {limit} KiB?"
+# navigator_plugin_assistant/actions.py:119
+"Only the first {limit} KiB of the file are sent." = "Se trimit doar primii {limit} KiB din fișier."
+# navigator_plugin_assistant/actions.py:123
+"Summarising {name}" = "Rezumare {name}"
+# navigator_plugin_assistant/actions.py:123
+"Explaining {name}" = "Explicare {name}"
+# navigator_plugin_assistant/actions.py:160
+"What you typed, the directory's path and the name of your shell" = "Ce ați tastat, calea directorului și numele shell-ului"
+# navigator_plugin_assistant/actions.py:178
+"Not run: read it, then press Enter" = "Nu s-a rulat: citiți-o, apoi apăsați Enter"
+# navigator_plugin_assistant/actions.py:199
+"The staged changes are bigger than {limit} KiB. Send only their first {limit} KiB?" = "Modificările pregătite depășesc {limit} KiB. Trimiteți doar primii {limit} KiB?"
+# navigator_plugin_assistant/actions.py:108
+"{name} is not a text file" = "{name} nu este un fișier text"
+# navigator_plugin_assistant/actions.py:173
+"No single command came back:" = "Nu s-a primit o singură comandă:"
+# navigator_plugin_assistant/actions.py:156, navigator_plugin_assistant/commands.py:23
+"Command from description" = "Comandă din descriere"
+# navigator_plugin_assistant/actions.py:157
+"~W~hat should the command do?" = "~C~e trebuie să facă comanda?"
+# navigator_plugin_assistant/actions.py:115
+"{name} ({size} bytes)" = "{name} ({size} B)"
+# navigator_plugin_assistant/actions.py:203
+"The staged changes ({size} bytes)" = "Modificările pregătite ({size} B)"
+# navigator_plugin_assistant/client.py:42
+"The anthropic package is not installed: pip install anthropic" = "Pachetul anthropic nu este instalat: pip install anthropic"
+# navigator_plugin_assistant/client.py:117, navigator_plugin_assistant/client.py:115
+"The answer was not what was asked for" = "Răspunsul nu a fost cel cerut"
+# navigator_plugin_assistant/client.py:82
+"Anthropic refused the API key: set one in Options > Settings > Assistant" = "Anthropic a refuzat cheia API: setați una în Opțiuni > Setări > Asistent"
+# navigator_plugin_assistant/client.py:104
+"The model declined to answer." = "Modelul a refuzat să răspundă."
+# navigator_plugin_assistant/client.py:99
+"No API key: set one in Options > Settings > Assistant" = "Nu există cheie API: setați una în Opțiuni > Setări > Asistent"
+# navigator_plugin_assistant/client.py:84
+"The API key may not use {model}" = "Cheia API nu poate folosi {model}"
+# navigator_plugin_assistant/client.py:87
+"Too many requests: try again in {seconds} seconds" = "Prea multe cereri: încercați din nou peste {seconds} s"
+# navigator_plugin_assistant/client.py:90
+"Anthropic did not take the request: {reason}" = "Anthropic nu a acceptat cererea: {reason}"
+# navigator_plugin_assistant/client.py:92
+"Anthropic's service failed ({status}): try again later" = "Serviciul Anthropic a eșuat ({status}): încercați mai târziu"
+# navigator_plugin_assistant/client.py:95
+"Anthropic's service cannot be reached: {reason}" = "Serviciul Anthropic nu poate fi contactat: {reason}"
+# navigator_plugin_assistant/commands.py:11
+"Explain this file" = "Explicare fișier"
+# navigator_plugin_assistant/commands.py:17
+"Summarise this file" = "Rezumat fișier"
+# navigator_plugin_assistant/settings_page/settings_page.py:28
+"No key: the SDK's own login is used, if there is one" = "Fără cheie: se folosește autentificarea proprie a SDK-ului, dacă există"
+# navigator_plugin_assistant/settings_page/settings_page.py:25
+"The key is in the keyring" = "Cheia este în portchei"
+# navigator_plugin_assistant/settings_page/settings_page.py:26
+"The key is ANTHROPIC_API_KEY's" = "Cheia provine din ANTHROPIC_API_KEY"
+# navigator_plugin_assistant/settings_page/settings_page.py:27
+"The key is in navigator.ini, as plain text" = "Cheia este în navigator.ini, ca text simplu"
+# navigator_plugin_assistant/settings_page/settings_page.py:40
+"Anthropic API key (empty: none)" = "Cheie API Anthropic (gol: niciuna)"
+# navigator_plugin_assistant/settings_page/settings_page.py:41, navigator_plugin_assistant/settings_page/settings_page.py:49
+"API key" = "Cheie API"
+# navigator_plugin_assistant/settings_page/settings_page.py:49
+"The keyring would not keep it: {reason}" = "Portcheiul nu a păstrat-o: {reason}"

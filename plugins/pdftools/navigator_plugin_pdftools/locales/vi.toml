@@ -1,0 +1,106 @@
+[meta]
+name = "Tiếng Việt"
+
+[strings]
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:13, navigator_plugin_pdftools/__init__.py:123
+"Merge PDF Files" = "Gộp tệp PDF"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:21
+"~F~iles, in this order" = "~T~ệp, theo thứ tự này"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:38
+"Move ~u~p" = "Chuyển ~l~ên"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:46
+"Move ~d~own" = "Chuyển ~x~uống"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.nml:55
+"~N~ew file" = "Tệp ~m~ới"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:12, navigator_plugin_pdftools/__init__.py:175
+"Rotate Pages" = "Xoay trang"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:22
+"~P~ages (1-3,5,8-)" = "~T~rang (1-3,5,8-)"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:29
+"~T~urn" = "~X~oay"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"90 degrees ~c~lockwise" = "90 độ th~e~o chiều kim đồng hồ"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"~1~80 degrees" = "~1~80 độ"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:38
+"90 degrees ~a~nticlockwise" = "90 độ ~n~gược chiều kim đồng hồ"
+# navigator_plugin_pdftools/rotate_dialog/rotate_dialog.nml:46
+"~R~eplace the original" = "Thay ~b~ản gốc"
+# navigator_plugin_pdftools/__init__.py:49
+"PDF files are worked on on this computer's disk only" = "Chỉ xử lý được tệp PDF trên ổ đĩa của máy này"
+# navigator_plugin_pdftools/__init__.py:51
+"Select two PDF files or more" = "Hãy chọn từ hai tệp PDF trở lên"
+# navigator_plugin_pdftools/__init__.py:53
+"No PDF file is selected" = "Chưa chọn tệp PDF nào"
+# navigator_plugin_pdftools/__init__.py:229
+"PDF: rotate pages..." = "PDF: xoay trang..."
+# navigator_plugin_pdftools/__init__.py:230
+"PDF: extract pages..." = "PDF: trích trang..."
+# navigator_plugin_pdftools/__init__.py:133
+"Split into Pages" = "Tách thành trang"
+# navigator_plugin_pdftools/__init__.py:154, navigator_plugin_pdftools/__init__.py:140
+"Extract Pages" = "Trích trang"
+# navigator_plugin_pdftools/__init__.py:200, navigator_plugin_pdftools/__init__.py:182, navigator_plugin_pdftools/__init__.py:185 ...
+"Encrypt PDF" = "Mã hóa PDF"
+# navigator_plugin_pdftools/__init__.py:221, navigator_plugin_pdftools/__init__.py:212, navigator_plugin_pdftools/commands.py:41
+"Decrypt PDF" = "Giải mã PDF"
+# navigator_plugin_pdftools/__init__.py:245
+"PD~F~ tools" = "Công cụ PD~F~"
+# navigator_plugin_pdftools/__init__.py:189
+"The passwords differ" = "Hai mật khẩu không khớp"
+# navigator_plugin_pdftools/__init__.py:193
+"The cryptography package is not installed: the PDF is locked with RC4, which is weak. Install cryptography for AES-256." = "Chưa cài gói cryptography: PDF được khóa bằng RC4, vốn yếu. Hãy cài cryptography để dùng AES-256."
+# navigator_plugin_pdftools/__init__.py:209
+"None of the selected PDF files is encrypted" = "Không tệp PDF nào được chọn có mã hóa"
+# navigator_plugin_pdftools/__init__.py:246
+"~M~erge..." = "~G~ộp..."
+# navigator_plugin_pdftools/__init__.py:246
+"~S~plit into pages" = "~T~ách thành trang"
+# navigator_plugin_pdftools/__init__.py:247
+"~E~xtract pages..." = "Tríc~h~ trang..."
+# navigator_plugin_pdftools/__init__.py:247
+"~R~otate pages..." = "~X~oay trang..."
+# navigator_plugin_pdftools/__init__.py:248
+"E~n~crypt..." = "~M~ã hóa..."
+# navigator_plugin_pdftools/__init__.py:248
+"~D~ecrypt..." = "Giải mã (~d~)..."
+# navigator_plugin_pdftools/__init__.py:108
+"{n} file written" = ["Đã ghi {n} tệp"]
+# navigator_plugin_pdftools/__init__.py:182
+"Password to open the PDF with" = "Mật khẩu để mở PDF"
+# navigator_plugin_pdftools/__init__.py:185
+"The same password again" = "Nhập lại mật khẩu"
+# navigator_plugin_pdftools/__init__.py:62
+"PDF tools" = "Công cụ PDF"
+# navigator_plugin_pdftools/__init__.py:141
+"~P~ages to extract (1-3,5,8-)" = "~T~rang cần trích (1-3,5,8-)"
+# navigator_plugin_pdftools/__init__.py:212
+"Password of the selected PDF files" = "Mật khẩu của các tệp PDF đã chọn"
+# navigator_plugin_pdftools/__init__.py:211
+"Password of {name}" = "Mật khẩu của {name}"
+# navigator_plugin_pdftools/commands.py:11
+"Merge PDF files" = "Gộp tệp PDF"
+# navigator_plugin_pdftools/commands.py:17
+"Split PDF into pages" = "Tách PDF thành trang"
+# navigator_plugin_pdftools/commands.py:23
+"Extract PDF pages" = "Trích trang PDF"
+# navigator_plugin_pdftools/commands.py:29
+"Rotate PDF pages" = "Xoay trang PDF"
+# navigator_plugin_pdftools/merge_dialog/merge_dialog.py:35
+"Give the new file a name" = "Hãy đặt tên cho tệp mới"
+# navigator_plugin_pdftools/pdfops.py:206
+"Pages turn by 90, 180 or 270 degrees" = "Trang xoay được 90, 180 hoặc 270 độ"
+# navigator_plugin_pdftools/pdfops.py:229
+"Give a password" = "Hãy nhập mật khẩu"
+# navigator_plugin_pdftools/pdfops.py:62
+"{text} is not a page or a range of pages" = "{text} không phải trang hay khoảng trang"
+# navigator_plugin_pdftools/pdfops.py:69
+"{text}: the document has pages 1 to {count}" = "{text}: tài liệu có trang 1 đến {count}"
+# navigator_plugin_pdftools/pdfops.py:98
+"{name} is not a PDF that can be read: {reason}" = "{name} không phải PDF đọc được: {reason}"
+# navigator_plugin_pdftools/pdfops.py:108
+"Wrong password for {name}" = "Sai mật khẩu cho {name}"
+# navigator_plugin_pdftools/pdfops.py:103
+"{name} is encrypted with AES: install cryptography to open it" = "{name} được mã hóa bằng AES: hãy cài cryptography để mở"
+# navigator_plugin_pdftools/pdfops.py:107
+"{name} needs a password: decrypt it first" = "{name} cần mật khẩu: hãy giải mã trước"

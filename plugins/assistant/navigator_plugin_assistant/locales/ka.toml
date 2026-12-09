@@ -1,0 +1,116 @@
+[meta]
+name = "ქართული"
+
+[strings]
+# navigator_plugin_assistant/settings_page/settings_page.nml:23
+"~M~odel" = "~მ~ოდელი"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~O~pus 5.5" = "Claude ~O~pus 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~S~onnet 5.5" = "Claude ~S~onnet 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~H~aiku 5.5" = "Claude ~H~aiku 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:39
+"~E~ffort" = "~ძ~ალისხმევა"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"~L~ow" = "~დ~აბალი"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Me~d~ium" = "~ს~აშუალო"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Hi~g~h" = "მა~ღ~ალი"
+# navigator_plugin_assistant/settings_page/settings_page.nml:57
+"Most of a ~f~ile sent, KiB" = "~ფ~აილიდან გასაგზავნი მაქსიმუმი, KiB"
+# navigator_plugin_assistant/settings_page/settings_page.nml:69
+"~A~sk before a session's first request" = "~კ~ითხვა სესიის პირველ მოთხოვნამდე"
+# navigator_plugin_assistant/settings_page/settings_page.nml:76
+"API ~k~ey..." = "API ~გ~ასაღები..."
+# navigator_plugin_assistant/__init__.py:71
+"Assistant: explain" = "ასისტენტი: ახსნა"
+# navigator_plugin_assistant/__init__.py:72
+"Assistant: summari~z~e" = "ასისტენტი: შე~ჯ~ამება"
+# navigator_plugin_assistant/__init__.py:45
+"No file is under the cursor" = "კურსორთან ფაილი არ არის"
+# navigator_plugin_assistant/__init__.py:96, navigator_plugin_assistant/actions.py:38, navigator_plugin_assistant/actions.py:46 ...
+"Assistant" = "ასისტენტი"
+# navigator_plugin_assistant/__init__.py:97
+"~E~xplain this file" = "ამ ფაილის ~ა~ხსნა"
+# navigator_plugin_assistant/__init__.py:98
+"~S~ummarise this file" = "ამ ფაილის ~შ~ეჯამება"
+# navigator_plugin_assistant/__init__.py:99
+"~C~ommand from description..." = "~ბ~რძანება აღწერიდან..."
+# navigator_plugin_assistant/__init__.py:106
+"S~u~ggest message (Assistant)..." = "შეტყობინების შე~თ~ავაზება (ასისტენტი)..."
+# navigator_plugin_assistant/actions.py:45
+"{what} will be sent to Anthropic's {model}. Go on?" = "{what} გაიგზავნება Anthropic-ის მოდელთან {model}. გავაგრძელო?"
+# navigator_plugin_assistant/actions.py:139
+"*The answer was cut short.*" = "*პასუხი შუაში გაწყდა.*"
+# navigator_plugin_assistant/actions.py:168
+"Asking for a command" = "ბრძანების მოთხოვნა"
+# navigator_plugin_assistant/actions.py:196
+"Nothing is staged" = "ინდექსში არაფერია"
+# navigator_plugin_assistant/actions.py:207
+"Writing a commit message" = "კომიტის შეტყობინების წერა"
+# navigator_plugin_assistant/actions.py:111
+"{name} is bigger than {limit} KiB. Send only its first {limit} KiB?" = "{name} {limit} KiB-ზე დიდია. გავაგზავნო მხოლოდ პირველი {limit} KiB?"
+# navigator_plugin_assistant/actions.py:119
+"Only the first {limit} KiB of the file are sent." = "იგზავნება ფაილის მხოლოდ პირველი {limit} KiB."
+# navigator_plugin_assistant/actions.py:123
+"Summarising {name}" = "{name}-ის შეჯამება"
+# navigator_plugin_assistant/actions.py:123
+"Explaining {name}" = "{name}-ის ახსნა"
+# navigator_plugin_assistant/actions.py:160
+"What you typed, the directory's path and the name of your shell" = "რაც აკრიფეთ, საქაღალდის მისამართი და თქვენი შელის სახელი"
+# navigator_plugin_assistant/actions.py:178
+"Not run: read it, then press Enter" = "არ გაშვებულა: წაიკითხეთ, შემდეგ დააჭირეთ Enter-ს"
+# navigator_plugin_assistant/actions.py:199
+"The staged changes are bigger than {limit} KiB. Send only their first {limit} KiB?" = "ინდექსის ცვლილებები {limit} KiB-ზე დიდია. გავაგზავნო მხოლოდ პირველი {limit} KiB?"
+# navigator_plugin_assistant/actions.py:108
+"{name} is not a text file" = "{name} ტექსტური ფაილი არ არის"
+# navigator_plugin_assistant/actions.py:173
+"No single command came back:" = "ერთი ბრძანება არ დაბრუნდა:"
+# navigator_plugin_assistant/actions.py:156, navigator_plugin_assistant/commands.py:23
+"Command from description" = "ბრძანება აღწერიდან"
+# navigator_plugin_assistant/actions.py:157
+"~W~hat should the command do?" = "~რ~ა უნდა გააკეთოს ბრძანებამ?"
+# navigator_plugin_assistant/actions.py:115
+"{name} ({size} bytes)" = "{name} ({size} ბაიტი)"
+# navigator_plugin_assistant/actions.py:203
+"The staged changes ({size} bytes)" = "ინდექსის ცვლილებები ({size} ბაიტი)"
+# navigator_plugin_assistant/client.py:42
+"The anthropic package is not installed: pip install anthropic" = "anthropic პაკეტი არ არის დაყენებული: pip install anthropic"
+# navigator_plugin_assistant/client.py:117, navigator_plugin_assistant/client.py:115
+"The answer was not what was asked for" = "პასუხი არ იყო ის, რაც მოითხოვეს"
+# navigator_plugin_assistant/client.py:82
+"Anthropic refused the API key: set one in Options > Settings > Assistant" = "Anthropic-მა API გასაღები უარყო: მიუთითეთ ის აქ: ოფციები > პარამეტრები > ასისტენტი"
+# navigator_plugin_assistant/client.py:104
+"The model declined to answer." = "მოდელმა პასუხზე უარი თქვა."
+# navigator_plugin_assistant/client.py:99
+"No API key: set one in Options > Settings > Assistant" = "API გასაღები არ არის: მიუთითეთ ის აქ: ოფციები > პარამეტრები > ასისტენტი"
+# navigator_plugin_assistant/client.py:84
+"The API key may not use {model}" = "API გასაღებს არ შეუძლია {model}-ის გამოყენება"
+# navigator_plugin_assistant/client.py:87
+"Too many requests: try again in {seconds} seconds" = "ძალიან ბევრი მოთხოვნა: სცადეთ {seconds} წამში"
+# navigator_plugin_assistant/client.py:90
+"Anthropic did not take the request: {reason}" = "Anthropic-მა მოთხოვნა არ მიიღო: {reason}"
+# navigator_plugin_assistant/client.py:92
+"Anthropic's service failed ({status}): try again later" = "Anthropic-ის სერვისი ჩავარდა ({status}): სცადეთ მოგვიანებით"
+# navigator_plugin_assistant/client.py:95
+"Anthropic's service cannot be reached: {reason}" = "Anthropic-ის სერვისთან დაკავშირება ვერ ხერხდება: {reason}"
+# navigator_plugin_assistant/commands.py:11
+"Explain this file" = "ფაილის ახსნა"
+# navigator_plugin_assistant/commands.py:17
+"Summarise this file" = "ფაილის შეჯამება"
+# navigator_plugin_assistant/settings_page/settings_page.py:28
+"No key: the SDK's own login is used, if there is one" = "გასაღები არ არის: გამოიყენება SDK-ის საკუთარი შესვლა, თუ არსებობს"
+# navigator_plugin_assistant/settings_page/settings_page.py:25
+"The key is in the keyring" = "გასაღები გასაღებების საცავშია"
+# navigator_plugin_assistant/settings_page/settings_page.py:26
+"The key is ANTHROPIC_API_KEY's" = "გასაღები ANTHROPIC_API_KEY-დან არის"
+# navigator_plugin_assistant/settings_page/settings_page.py:27
+"The key is in navigator.ini, as plain text" = "გასაღები navigator.ini-შია, ღია ტექსტად"
+# navigator_plugin_assistant/settings_page/settings_page.py:40
+"Anthropic API key (empty: none)" = "Anthropic API გასაღები (ცარიელი: არცერთი)"
+# navigator_plugin_assistant/settings_page/settings_page.py:41, navigator_plugin_assistant/settings_page/settings_page.py:49
+"API key" = "API გასაღები"
+# navigator_plugin_assistant/settings_page/settings_page.py:49
+"The keyring would not keep it: {reason}" = "საცავმა ვერ შეინახა: {reason}"

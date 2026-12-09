@@ -1,0 +1,26 @@
+[meta]
+name = "Kurmancî"
+
+[strings]
+# navigator_plugin_k8s/__init__.py:33
+"Choose a container: k8s://CONTEXT/NAMESPACE/POD/CONTAINER" = "Konteynerekê hilbijêre: k8s://CONTEXT/NAMESPACE/POD/CONTAINER"
+# navigator_plugin_k8s/__init__.py:69
+"Kubernetes pod" = "Poda Kubernetes"
+# navigator_plugin_k8s/__init__.py:70
+"~K~ubernetes pod..." = "Poda ~K~ubernetes..."
+# navigator_plugin_k8s/drive.py:226, navigator_plugin_k8s/kube.py:46
+"The kubectl command is not installed" = "Fermana kubectl ne sazkirî ye"
+# navigator_plugin_k8s/drive.py:73
+"Not inside a container: choose a namespace, a pod and a container" = "Ne di nav konteynerê de: namespace, pod û konteynerekê hilbijêre"
+# navigator_plugin_k8s/drive.py:164
+"Namespaces, pods and containers are not changed here" = "Namespace, pod û konteyner li vir nayên guhertin"
+# navigator_plugin_k8s/drive.py:233
+"kubectl knows no context {name}" = "kubectl tu context bi navê {name} nas nake"
+# navigator_plugin_k8s/drive.py:118
+"No pod {name} in {namespace}" = "Di {namespace} de poda {name} tune"
+# navigator_plugin_k8s/kube.py:39
+"Kubernetes pods need the kubectl command" = "Podên Kubernetes fermana kubectl dixwazin"
+# navigator_plugin_k8s/kube.py:51
+"kubectl did not answer" = "kubectl bersiv neda"
+# navigator_plugin_k8s/kube.py:54
+"kubectl failed ({status})" = "kubectl têk çû ({status})"

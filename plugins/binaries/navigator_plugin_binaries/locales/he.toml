@@ -1,0 +1,124 @@
+[meta]
+name = "עברית"
+
+[strings]
+# navigator_plugin_binaries/settings_page/settings_page.nml:22
+"~F~3 opens an executable's information" = "F3 ~פ~ותח מידע על קובץ הרצה"
+# navigator_plugin_binaries/settings_page/settings_page.nml:30
+"~S~hortest string" = "~מ~חרוזת הקצרה ביותר"
+# navigator_plugin_binaries/settings_page/settings_page.nml:41
+"~M~ost strings listed" = "מ~ק~סימום מחרוזות ברשימה"
+# navigator_plugin_binaries/__init__.py:106
+"~B~inary information" = "מידע ~ב~ינארי"
+# navigator_plugin_binaries/__init__.py:53
+"Reading file" = "קורא קובץ"
+# navigator_plugin_binaries/__init__.py:89
+"Binary information" = "מידע בינארי"
+# navigator_plugin_binaries/elf.py:220, navigator_plugin_binaries/elf.py:223, navigator_plugin_binaries/macho.py:156 ...
+"Header" = "כותרת"
+# navigator_plugin_binaries/elf.py:221
+"Program headers" = "כותרות תוכנית"
+# navigator_plugin_binaries/elf.py:230, navigator_plugin_binaries/macho.py:120, navigator_plugin_binaries/pe.py:158
+"Sections" = "מקטעים"
+# navigator_plugin_binaries/elf.py:231
+"Dynamic" = "דינמי"
+# navigator_plugin_binaries/elf.py:232
+"Dynamic symbols" = "סמלים דינמיים"
+# navigator_plugin_binaries/elf.py:233, navigator_plugin_binaries/macho.py:167, navigator_plugin_binaries/macho.py:169
+"Symbols" = "סמלים"
+# navigator_plugin_binaries/elf.py:68, navigator_plugin_binaries/macho.py:59
+"Class" = "מחלקה"
+# navigator_plugin_binaries/elf.py:69
+"Byte order" = "סדר בתים"
+# navigator_plugin_binaries/elf.py:70
+"OS/ABI" = "OS/ABI"
+# navigator_plugin_binaries/elf.py:71, navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97 ...
+"Type" = "סוג"
+# navigator_plugin_binaries/elf.py:72, navigator_plugin_binaries/pe.py:53
+"Machine" = "מכונה"
+# navigator_plugin_binaries/elf.py:73, navigator_plugin_binaries/macho.py:91, navigator_plugin_binaries/pe.py:71
+"Entry point" = "נקודת כניסה"
+# navigator_plugin_binaries/elf.py:74, navigator_plugin_binaries/elf.py:99, navigator_plugin_binaries/macho.py:60 ...
+"Flags" = "דגלים"
+# navigator_plugin_binaries/elf.py:223
+"Interpreter" = "מפרש"
+# navigator_plugin_binaries/elf.py:69
+"little-endian" = "little-endian"
+# navigator_plugin_binaries/elf.py:69
+"big-endian" = "big-endian"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/macho.py:119, navigator_plugin_binaries/pe.py:140 ...
+"Name" = "שם"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:119 ...
+"Address" = "כתובת"
+# navigator_plugin_binaries/elf.py:227, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:120 ...
+"Offset" = "היסט"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:120
+"File size" = "גודל בקובץ"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:119
+"Memory size" = "גודל בזיכרון"
+# navigator_plugin_binaries/elf.py:100
+"Alignment" = "יישור"
+# navigator_plugin_binaries/elf.py:201, navigator_plugin_binaries/macho.py:136
+"undefined" = "לא מוגדר"
+# navigator_plugin_binaries/macho.py:59
+"CPU" = "מעבד"
+# navigator_plugin_binaries/macho.py:159, navigator_plugin_binaries/macho.py:162
+"Load commands" = "פקודות טעינה"
+# navigator_plugin_binaries/macho.py:75
+"Command" = "פקודה"
+# navigator_plugin_binaries/macho.py:79, navigator_plugin_binaries/macho.py:85, navigator_plugin_binaries/tree.py:70
+"Path" = "נתיב"
+# navigator_plugin_binaries/macho.py:164
+"Segments" = "מקטעי זיכרון"
+# navigator_plugin_binaries/macho.py:166, navigator_plugin_binaries/tree.py:85
+"Run paths" = "נתיבי הרצה"
+# navigator_plugin_binaries/macho.py:89
+"UUID" = "UUID"
+# navigator_plugin_binaries/macho.py:94
+"Platform" = "פלטפורמה"
+# navigator_plugin_binaries/macho.py:95
+"Minimum OS" = "OS מינימלי"
+# navigator_plugin_binaries/pe.py:159
+"Imports" = "ייבוא"
+# navigator_plugin_binaries/pe.py:160
+"Exports" = "ייצוא"
+# navigator_plugin_binaries/pe.py:54
+"Time stamp" = "חותמת זמן"
+# navigator_plugin_binaries/pe.py:56
+"Characteristics" = "מאפיינים"
+# navigator_plugin_binaries/pe.py:141
+"Functions" = "פונקציות"
+# navigator_plugin_binaries/pe.py:141
+"Exported names" = "שמות מיוצאים"
+# navigator_plugin_binaries/pe.py:63, navigator_plugin_binaries/tree.py:70
+"Format" = "תבנית"
+# navigator_plugin_binaries/pe.py:72
+"Image base" = "בסיס התמונה"
+# navigator_plugin_binaries/pe.py:73
+"Subsystem" = "תת־מערכת"
+# navigator_plugin_binaries/pe.py:74
+"DLL characteristics" = "מאפייני DLL"
+# navigator_plugin_binaries/pe.py:76
+"Runtime" = "זמן ריצה"
+# navigator_plugin_binaries/pe.py:88
+"Virtual size" = "גודל וירטואלי"
+# navigator_plugin_binaries/pe.py:120
+"ordinal {number}" = "סידורי {number}"
+# navigator_plugin_binaries/settings.py:14
+"Binaries" = "בינאריים"
+# navigator_plugin_binaries/tree.py:70
+"File" = "קובץ"
+# navigator_plugin_binaries/tree.py:69
+"Not an ELF, PE or Mach-O file" = "לא קובץ ELF, PE או Mach-O"
+# navigator_plugin_binaries/tree.py:116
+"Problems" = "בעיות"
+# navigator_plugin_binaries/tree.py:46
+"not found" = "לא נמצא"
+# navigator_plugin_binaries/tree.py:80, navigator_plugin_binaries/tree.py:91, navigator_plugin_binaries/tree.py:109 ...
+"Needed libraries" = "ספריות נדרשות"
+# navigator_plugin_binaries/tree.py:114
+"Strings" = "מחרוזות"
+# navigator_plugin_binaries/tree.py:83
+"All libraries loaded" = "כל הספריות הנטענות"
+# navigator_plugin_binaries/tree.py:103
+"Architectures" = "ארכיטקטורות"

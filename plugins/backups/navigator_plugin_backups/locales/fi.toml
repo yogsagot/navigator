@@ -1,0 +1,34 @@
+[meta]
+name = "Suomi"
+
+[strings]
+# navigator_plugin_backups/__init__.py:73
+"Open as ~b~ackup repository" = "Avaa ~v~armuuskopiosäilönä"
+# navigator_plugin_backups/__init__.py:91, navigator_plugin_backups/__init__.py:93
+"restic repository" = "restic-säilö"
+# navigator_plugin_backups/__init__.py:92
+"r~e~stic repository..." = "r~e~stic-säilö..."
+# navigator_plugin_backups/__init__.py:95, navigator_plugin_backups/__init__.py:97
+"borg repository" = "borg-säilö"
+# navigator_plugin_backups/__init__.py:96
+"b~o~rg repository..." = "b~o~rg-säilö..."
+# navigator_plugin_backups/__init__.py:50
+"~R~epository" = "~S~äilö"
+# navigator_plugin_backups/borg.py:34
+"Reading borg repositories needs the borg command (borgbackup)" = "borg-säilöjen lukeminen vaatii borg-komennon (borgbackup)"
+# navigator_plugin_backups/borg.py:114
+"Not in the archive" = "Ei arkistossa"
+# navigator_plugin_backups/borg.py:65
+"borg failed ({status})" = "borg epäonnistui ({status})"
+# navigator_plugin_backups/drive.py:216
+"A link inside a backup is not followed" = "Varmuuskopion sisällä olevaa linkkiä ei seurata"
+# navigator_plugin_backups/drive.py:86
+"The {program} command is not installed" = "Komentoa {program} ei ole asennettu"
+# navigator_plugin_backups/drive.py:157
+"No snapshot {name}" = "Tilannevedosta {name} ei ole"
+# navigator_plugin_backups/restic.py:35
+"Reading restic repositories needs the restic command" = "restic-säilöjen lukeminen vaatii restic-komennon"
+# navigator_plugin_backups/restic.py:90
+"Not in the snapshot" = "Ei tilannevedoksessa"
+# navigator_plugin_backups/restic.py:52
+"restic failed ({status})" = "restic epäonnistui ({status})"

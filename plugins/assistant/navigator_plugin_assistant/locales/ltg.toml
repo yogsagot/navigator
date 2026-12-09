@@ -1,0 +1,116 @@
+[meta]
+name = "Latgaļu volūda"
+
+[strings]
+# navigator_plugin_assistant/settings_page/settings_page.nml:23
+"~M~odel" = "~M~odelis"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~O~pus 5.5" = "Claude ~O~pus 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~S~onnet 5.5" = "Claude ~S~onnet 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~H~aiku 5.5" = "Claude ~H~aiku 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:39
+"~E~ffort" = "~P~yuleņs"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"~L~ow" = "~Z~ams"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Me~d~ium" = "Vy~d~ējs"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Hi~g~h" = "Au~g~sts"
+# navigator_plugin_assistant/settings_page/settings_page.nml:57
+"Most of a ~f~ile sent, KiB" = "Leluokuo syutamuo faila daļa, ~K~iB"
+# navigator_plugin_assistant/settings_page/settings_page.nml:69
+"~A~sk before a session's first request" = "~J~autuot pyrma sesejis pyrmuo pīprasejuma"
+# navigator_plugin_assistant/settings_page/settings_page.nml:76
+"API ~k~ey..." = "API ~a~tslāga..."
+# navigator_plugin_assistant/__init__.py:71
+"Assistant: explain" = "Asistents: izskaidruot"
+# navigator_plugin_assistant/__init__.py:72
+"Assistant: summari~z~e" = "Asistents: kūp~s~avylkums"
+# navigator_plugin_assistant/__init__.py:45
+"No file is under the cursor" = "Zam kursora nav faila"
+# navigator_plugin_assistant/__init__.py:96, navigator_plugin_assistant/actions.py:38, navigator_plugin_assistant/actions.py:46 ...
+"Assistant" = "Asistents"
+# navigator_plugin_assistant/__init__.py:97
+"~E~xplain this file" = "~I~zskaidruot itū failu"
+# navigator_plugin_assistant/__init__.py:98
+"~S~ummarise this file" = "~K~ūpsavylkt itū failu"
+# navigator_plugin_assistant/__init__.py:99
+"~C~ommand from description..." = "Komanda piec ~a~praksta..."
+# navigator_plugin_assistant/__init__.py:106
+"S~u~ggest message (Assistant)..." = "Īteikt zi~ņ~uojumu (Asistents)..."
+# navigator_plugin_assistant/actions.py:45
+"{what} will be sent to Anthropic's {model}. Go on?" = "{what} tiks nūsyuteits Anthropic modeļam {model}. Turpynuot?"
+# navigator_plugin_assistant/actions.py:139
+"*The answer was cut short.*" = "*Atbiļde tyka puortraukta.*"
+# navigator_plugin_assistant/actions.py:168
+"Asking for a command" = "Prosa komandu"
+# navigator_plugin_assistant/actions.py:196
+"Nothing is staged" = "Nikas nav pīvīnuots īsyuteišonai"
+# navigator_plugin_assistant/actions.py:207
+"Writing a commit message" = "Roksta īsyuteijuma ziņuojumu"
+# navigator_plugin_assistant/actions.py:111
+"{name} is bigger than {limit} KiB. Send only its first {limit} KiB?" = "{name} ir leluoks kai {limit} KiB. Syuteit viņ juo pyrmūs {limit} KiB?"
+# navigator_plugin_assistant/actions.py:119
+"Only the first {limit} KiB of the file are sent." = "Teik nūsyuteiti viņ faila pyrmī {limit} KiB."
+# navigator_plugin_assistant/actions.py:123
+"Summarising {name}" = "Kūpsavelk {name}"
+# navigator_plugin_assistant/actions.py:123
+"Explaining {name}" = "Izskaidroj {name}"
+# navigator_plugin_assistant/actions.py:160
+"What you typed, the directory's path and the name of your shell" = "Tys, kū īrakstējot, direktorejis ceļš i jiusu čaulys nūsaukums"
+# navigator_plugin_assistant/actions.py:178
+"Not run: read it, then press Enter" = "Nav palaista: izlasit i tod nūspīdit Enter"
+# navigator_plugin_assistant/actions.py:199
+"The staged changes are bigger than {limit} KiB. Send only their first {limit} KiB?" = "Pīvīnuotuos izmainis ir leluokys kai {limit} KiB. Syuteit viņ juo pyrmūs {limit} KiB?"
+# navigator_plugin_assistant/actions.py:108
+"{name} is not a text file" = "{name} nav teksta fails"
+# navigator_plugin_assistant/actions.py:173
+"No single command came back:" = "Natyka atgrīzta vīna komanda:"
+# navigator_plugin_assistant/actions.py:156, navigator_plugin_assistant/commands.py:23
+"Command from description" = "Komanda piec apraksta"
+# navigator_plugin_assistant/actions.py:157
+"~W~hat should the command do?" = "~K~u komandai juodora?"
+# navigator_plugin_assistant/actions.py:115
+"{name} ({size} bytes)" = "{name} ({size} baiti)"
+# navigator_plugin_assistant/actions.py:203
+"The staged changes ({size} bytes)" = "Pīvīnuotuos izmainis ({size} baiti)"
+# navigator_plugin_assistant/client.py:42
+"The anthropic package is not installed: pip install anthropic" = "Pakotne anthropic nav instalāta: pip install anthropic"
+# navigator_plugin_assistant/client.py:117, navigator_plugin_assistant/client.py:115
+"The answer was not what was asked for" = "Atbiļde nabeja tuo, kū prasēja"
+# navigator_plugin_assistant/client.py:82
+"Anthropic refused the API key: set one in Options > Settings > Assistant" = "Anthropic atraideja API atslāgu: īstatit jū Īstatejumi > Īstatejumi > Asistents"
+# navigator_plugin_assistant/client.py:104
+"The model declined to answer." = "Modelis atsasaceja atbiļdēt."
+# navigator_plugin_assistant/client.py:99
+"No API key: set one in Options > Settings > Assistant" = "Nav API atslāgys: īstatit jū Īstatejumi > Īstatejumi > Asistents"
+# navigator_plugin_assistant/client.py:84
+"The API key may not use {model}" = "API atslāga nadreikst lītuot {model}"
+# navigator_plugin_assistant/client.py:87
+"Too many requests: try again in {seconds} seconds" = "Puoruok daudz pīprasejumu: raugit vēļreiz piec {seconds} sekundem"
+# navigator_plugin_assistant/client.py:90
+"Anthropic did not take the request: {reason}" = "Anthropic napījēme pīprasejuma: {reason}"
+# navigator_plugin_assistant/client.py:92
+"Anthropic's service failed ({status}): try again later" = "Anthropic pakolpuojums naizadeve ({status}): raugit vēļuok"
+# navigator_plugin_assistant/client.py:95
+"Anthropic's service cannot be reached: {reason}" = "Anthropic pakolpuojums nav sasnīdzams: {reason}"
+# navigator_plugin_assistant/commands.py:11
+"Explain this file" = "Izskaidruot itū failu"
+# navigator_plugin_assistant/commands.py:17
+"Summarise this file" = "Kūpsavylkt itū failu"
+# navigator_plugin_assistant/settings_page/settings_page.py:28
+"No key: the SDK's own login is used, if there is one" = "Nav atslāgys: teik lītuota SDK poša pīsasaceišona, ka taida ir"
+# navigator_plugin_assistant/settings_page/settings_page.py:25
+"The key is in the keyring" = "Atslāga ir atslāgu saiškī"
+# navigator_plugin_assistant/settings_page/settings_page.py:26
+"The key is ANTHROPIC_API_KEY's" = "Atslāga ir nu ANTHROPIC_API_KEY"
+# navigator_plugin_assistant/settings_page/settings_page.py:27
+"The key is in navigator.ini, as plain text" = "Atslāga ir navigator.ini, kai vīnkuoršs teksts"
+# navigator_plugin_assistant/settings_page/settings_page.py:40
+"Anthropic API key (empty: none)" = "Anthropic API atslāga (tukša: nav)"
+# navigator_plugin_assistant/settings_page/settings_page.py:41, navigator_plugin_assistant/settings_page/settings_page.py:49
+"API key" = "API atslāga"
+# navigator_plugin_assistant/settings_page/settings_page.py:49
+"The keyring would not keep it: {reason}" = "Atslāgu saiškis juos nasaglobuoja: {reason}"

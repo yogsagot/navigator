@@ -102,7 +102,7 @@ class AssistantSettingsPage(SettingsPage, _Component):
         self.max_file_kib.y = 6    # settings_page.nml:55
         self.max_file_kib.width = 46    # settings_page.nml:56
         self.max_file_kib.label_text = _bind(    # settings_page.nml:57
-            lambda _o: _tr('Most of a file ~s~ent, KiB'),
+            lambda _o: _tr('Most of a ~f~ile sent, KiB'),
             yielding=True,
         )
         self.max_file_kib.label_width = 32    # settings_page.nml:58

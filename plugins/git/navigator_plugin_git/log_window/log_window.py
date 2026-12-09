@@ -41,6 +41,14 @@ class LogWindow(Window):
     """The history of *repo*, from *ref* (``--all``, ``HEAD``, a branch's full
     ref), of *path* alone when given (a file's history)."""
 
+    @staticmethod
+    def caption_width(text: str) -> int:
+        """How many cells *text* takes drawn as a caption, its ``~`` marks gone (the filter's label)."""
+        from navkit.bidi import display_width
+        from navkit.text import caption_runs
+
+        return sum(display_width(run) for run, _ in caption_runs(text))
+
     def __init__(self, repo: Repository | None = None, ref: str = "", path: str = "", **kwargs: Any) -> None:
         super().__init__(**kwargs)
         from navigator_plugin_git.settings import settings

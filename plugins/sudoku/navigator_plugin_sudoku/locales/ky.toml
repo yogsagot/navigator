@@ -1,0 +1,86 @@
+[meta]
+name = "Кыргызча"
+
+[strings]
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:9
+"Setup game" = "Оюндун жөндөөлөрү"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:16
+"~D~ifficulty" = "Кыйын~ч~ылык"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~E~asy: every step is a cell only one digit fits" = "~О~ңой: ар бир кадам - бир гана цифра батчу уяча"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~M~edium: a digit's last place, too" = "О~р~точо: цифранын акыркы орду да"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~H~ard: more than that" = "~К~ыйын: андан да көп"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:15, navigator_plugin_sudoku/__init__.py:29, navigator_plugin_sudoku/__init__.py:66 ...
+"Sudoku" = "Судоку"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:74
+"~G~ame" = "~О~юн"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:76
+"~N~ew puzzle" = "Жаңы таб~ы~шмак"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:77
+"~H~int" = "К~е~ңеш"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:78
+"Chec~k~" = "~Т~екшерүү"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:80
+"~U~ndo" = "~К~айтаруу"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:81
+"~R~edo" = "Кайт~а~лоо"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:82
+"~P~encil mode" = "Карандаш ~р~ежими"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:84
+"~B~est times" = "~М~ыкты убакыттар"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:85
+"~S~etup" = "Ж~ө~ндөө"
+# navigator_plugin_sudoku/__init__.py:69
+"Su~d~oku" = "Су~д~оку"
+# navigator_plugin_sudoku/commands.py:15
+"New puzzle" = "Жаңы табышмак"
+# navigator_plugin_sudoku/commands.py:19
+"Hint" = "Кеңеш"
+# navigator_plugin_sudoku/commands.py:23
+"Check" = "Текшерүү"
+# navigator_plugin_sudoku/commands.py:31
+"Redo" = "Кайтала"
+# navigator_plugin_sudoku/commands.py:35
+"Pencil mode" = "Карандаш режими"
+# navigator_plugin_sudoku/commands.py:39
+"Best times" = "Мыкты убакыттар"
+# navigator_plugin_sudoku/commands.py:43
+"Setup" = "Жөндөө"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:65, navigator_plugin_sudoku/sudoku_window/sudoku_window.py:51
+"Making a puzzle..." = "Табышмак түзүлүүдө..."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:36
+"Hint: the solution has {digit} here" = "Кеңеш: чечимде бул жерде {digit}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:155
+"{n} cell is wrong" = ["{n} уяча туура эмес", "{n} уяча туура эмес"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:156
+"Nothing wrong so far" = "Азырынча ката жок"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:183
+"Solved in {time} with {n} hint: not a best time" = ["{time} ичинде {n} кеңеш менен чечилди: мыкты убакыт эмес", "{time} ичинде {n} кеңеш менен чечилди: мыкты убакыт эмес"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Easy" = "Оңой"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Medium" = "Орточо"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Hard" = "Кыйын"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:29
+"Hint: only {digit} fits this cell" = "Кеңеш: бул уячага {digit} гана туура келет"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:31
+"Hint: {digit} has no other place in this row" = "Кеңеш: бул сапта {digit} үчүн башка орун жок"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:33
+"Hint: {digit} has no other place in this column" = "Кеңеш: бул мамычада {digit} үчүн башка орун жок"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:35
+"Hint: {digit} has no other place in this box" = "Кеңеш: бул блокто {digit} үчүн башка орун жок"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:79
+"Sudoku: {difficulty}" = "Судоку: {difficulty}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:91
+"{n} hint" = ["{n} кеңеш", "{n} кеңеш"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:93
+"Pencil" = "Карандаш"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:108
+"Notes: {digits}" = "Эскертмелер: {digits}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:116
+"Solved in {time}!" = "{time} ичинде чечилди!"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:202
+"Best Times: {difficulty}" = "Мыкты убакыттар: {difficulty}"

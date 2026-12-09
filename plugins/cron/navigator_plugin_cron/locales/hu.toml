@@ -1,0 +1,72 @@
+[meta]
+name = "Magyar"
+
+[strings]
+# navigator_plugin_cron/cron_window/cron_window.nml:17, navigator_plugin_cron/__init__.py:82, navigator_plugin_cron/__init__.py:79 ...
+"Cron Jobs and Timers" = "Cron-feladatok és időzítők"
+# navigator_plugin_cron/cron_window/cron_window.nml:55
+"~N~ew" = "Ú~j~"
+# navigator_plugin_cron/cron_window/cron_window.nml:65, navigator_plugin_cron/cron_window/cron_window.nml:109
+"~E~dit" = "~S~zerk."
+# navigator_plugin_cron/cron_window/cron_window.nml:76, navigator_plugin_cron/cron_window/cron_window.nml:110
+"~L~og" = "~N~apló"
+# navigator_plugin_cron/cron_window/cron_window.nml:86
+"~R~un now" = "~F~uttatás most"
+# navigator_plugin_cron/cron_window/cron_window.nml:104
+"~C~ron" = "~C~ron"
+# navigator_plugin_cron/cron_window/cron_window.nml:106
+"~R~e-read" = "Friss~í~tés"
+# navigator_plugin_cron/cron_window/cron_window.nml:108
+"~N~ew job..." = "Ú~j~ feladat..."
+# navigator_plugin_cron/cron_window/cron_window.nml:111
+"R~u~n now" = "F~u~ttatás most"
+# navigator_plugin_cron/__init__.py:34
+"The crontab command is not installed" = "A crontab parancs nincs telepítve"
+# navigator_plugin_cron/__init__.py:37
+"crontab failed" = "A crontab hibát adott"
+# navigator_plugin_cron/__init__.py:63
+"Cron ~j~obs and timers..." = "Cr~o~n-feladatok és időzítők..."
+# navigator_plugin_cron/__init__.py:82
+"Crontab installed" = "Crontab telepítve"
+# navigator_plugin_cron/__init__.py:80
+"cron did not take the crontab:\n{reason}" = "A cron nem fogadta el a crontabot:\n{reason}"
+# navigator_plugin_cron/commands.py:11
+"Cron jobs and timers" = "Cron-feladatok és időzítők"
+# navigator_plugin_cron/commands.py:17
+"Edit crontab" = "Crontab szerkesztése"
+# navigator_plugin_cron/commands.py:23
+"New cron job" = "Új cron-feladat"
+# navigator_plugin_cron/commands.py:29
+"Timer's journal" = "Időzítő naplója"
+# navigator_plugin_cron/commands.py:35, navigator_plugin_cron/cron_window/cron_window.py:172, navigator_plugin_cron/cron_window/cron_window.py:161
+"Run now" = "Futtatás most"
+# navigator_plugin_cron/cron_list.py:30
+"Schedule" = "Ütemezés"
+# navigator_plugin_cron/cron_list.py:30
+"User" = "Felhasználó"
+# navigator_plugin_cron/cron_list.py:30
+"From" = "Forrás"
+# navigator_plugin_cron/cron_list.py:30
+"Command" = "Parancs"
+# navigator_plugin_cron/cron_list.py:34
+"timer" = "időzítő"
+# navigator_plugin_cron/cron_list.py:36
+"(yours)" = "(sajátja)"
+# navigator_plugin_cron/cron_list.py:50
+"Last run: {when}" = "Utolsó futás: {when}"
+# navigator_plugin_cron/cron_window/cron_window.py:60
+"Reading..." = "Olvasás..."
+# navigator_plugin_cron/cron_window/cron_window.py:80
+"{n} timer" = ["{n} időzítő", "{n} időzítő"]
+# navigator_plugin_cron/cron_window/cron_window.py:79
+"{n} cron job" = ["{n} cron-feladat", "{n} cron-feladat"]
+# navigator_plugin_cron/cron_window/cron_window.py:147
+"cron writes what its jobs do to the system log, or mails it to their user" = "A cron a feladatai kimenetét a rendszernaplóba írja, vagy elküldi levélben a felhasználójuknak"
+# navigator_plugin_cron/cron_window/cron_window.py:161
+"On the command line: read it, then press Enter" = "A parancssorban: olvassa el, majd nyomja meg az Entert"
+# navigator_plugin_cron/cron_window/cron_window.py:172
+"{unit} started" = "A(z) {unit} elindult"
+# navigator_plugin_cron/cron_window/cron_window.py:126
+"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "A(z) {unit} systemd-egység: szerkessze itt: Eszközök > Szolgáltatások (F4)"
+# navigator_plugin_cron/cron_window/cron_window.py:167
+"{unit} could not be started: {reason}" = "A(z) {unit} nem indítható: {reason}"

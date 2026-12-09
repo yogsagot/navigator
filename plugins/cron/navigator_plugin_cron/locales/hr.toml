@@ -1,0 +1,72 @@
+[meta]
+name = "Hrvatski"
+
+[strings]
+# navigator_plugin_cron/cron_window/cron_window.nml:17, navigator_plugin_cron/__init__.py:82, navigator_plugin_cron/__init__.py:79 ...
+"Cron Jobs and Timers" = "Cron poslovi i mjerači vremena"
+# navigator_plugin_cron/cron_window/cron_window.nml:55
+"~N~ew" = "~N~ova"
+# navigator_plugin_cron/cron_window/cron_window.nml:65, navigator_plugin_cron/cron_window/cron_window.nml:109
+"~E~dit" = "Ur~e~di"
+# navigator_plugin_cron/cron_window/cron_window.nml:76, navigator_plugin_cron/cron_window/cron_window.nml:110
+"~L~og" = "~D~nevnik"
+# navigator_plugin_cron/cron_window/cron_window.nml:86
+"~R~un now" = "~P~okreni sada"
+# navigator_plugin_cron/cron_window/cron_window.nml:104
+"~C~ron" = "~C~ron"
+# navigator_plugin_cron/cron_window/cron_window.nml:106
+"~R~e-read" = "Osvjež~i~"
+# navigator_plugin_cron/cron_window/cron_window.nml:108
+"~N~ew job..." = "~N~ovi posao..."
+# navigator_plugin_cron/cron_window/cron_window.nml:111
+"R~u~n now" = "Po~k~reni sada"
+# navigator_plugin_cron/__init__.py:34
+"The crontab command is not installed" = "Naredba crontab nije instalirana"
+# navigator_plugin_cron/__init__.py:37
+"crontab failed" = "crontab nije uspio"
+# navigator_plugin_cron/__init__.py:63
+"Cron ~j~obs and timers..." = "Cron poslovi i ~m~jerači vremena..."
+# navigator_plugin_cron/__init__.py:82
+"Crontab installed" = "Crontab instaliran"
+# navigator_plugin_cron/__init__.py:80
+"cron did not take the crontab:\n{reason}" = "cron nije prihvatio crontab:\n{reason}"
+# navigator_plugin_cron/commands.py:11
+"Cron jobs and timers" = "Cron poslovi i mjerači vremena"
+# navigator_plugin_cron/commands.py:17
+"Edit crontab" = "Uredi crontab"
+# navigator_plugin_cron/commands.py:23
+"New cron job" = "Novi cron posao"
+# navigator_plugin_cron/commands.py:29
+"Timer's journal" = "Dnevnik mjerača"
+# navigator_plugin_cron/commands.py:35, navigator_plugin_cron/cron_window/cron_window.py:172, navigator_plugin_cron/cron_window/cron_window.py:161
+"Run now" = "Pokreni sada"
+# navigator_plugin_cron/cron_list.py:30
+"Schedule" = "Raspored"
+# navigator_plugin_cron/cron_list.py:30
+"User" = "Korisnik"
+# navigator_plugin_cron/cron_list.py:30
+"From" = "Izvor"
+# navigator_plugin_cron/cron_list.py:30
+"Command" = "Naredba"
+# navigator_plugin_cron/cron_list.py:34
+"timer" = "mjerač"
+# navigator_plugin_cron/cron_list.py:36
+"(yours)" = "(vaš)"
+# navigator_plugin_cron/cron_list.py:50
+"Last run: {when}" = "Zadnje: {when}"
+# navigator_plugin_cron/cron_window/cron_window.py:60
+"Reading..." = "Čitanje..."
+# navigator_plugin_cron/cron_window/cron_window.py:80
+"{n} timer" = ["{n} mjerač vremena", "{n} mjerača vremena", "{n} mjerača vremena"]
+# navigator_plugin_cron/cron_window/cron_window.py:79
+"{n} cron job" = ["{n} cron posao", "{n} cron posla", "{n} cron poslova"]
+# navigator_plugin_cron/cron_window/cron_window.py:147
+"cron writes what its jobs do to the system log, or mails it to their user" = "cron zapisuje izlaz poslova u sistemski dnevnik ili ga šalje poštom njihovu korisniku"
+# navigator_plugin_cron/cron_window/cron_window.py:161
+"On the command line: read it, then press Enter" = "U naredbenom retku: pročitajte, zatim pritisnite Enter"
+# navigator_plugin_cron/cron_window/cron_window.py:172
+"{unit} started" = "{unit} pokrenut"
+# navigator_plugin_cron/cron_window/cron_window.py:126
+"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} je systemd jedinica: uredite je u Alati > Usluge (F4)"
+# navigator_plugin_cron/cron_window/cron_window.py:167
+"{unit} could not be started: {reason}" = "{unit} nije moguće pokrenuti: {reason}"

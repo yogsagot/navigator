@@ -1,0 +1,62 @@
+[meta]
+name = "한국어"
+
+[strings]
+# navigator_plugin_mines/mines_window/mines_window.nml:14, navigator_plugin_mines/__init__.py:26, navigator_plugin_mines/__init__.py:57 ...
+"Mines" = "지뢰 찾기"
+# navigator_plugin_mines/mines_window/mines_window.nml:47
+"~G~ame" = "게임(~G~)"
+# navigator_plugin_mines/mines_window/mines_window.nml:49
+"~N~ew" = "새 게임(~N~)"
+# navigator_plugin_mines/mines_window/mines_window.nml:50
+"~B~est times" = "최고 기록(~B~)"
+# navigator_plugin_mines/mines_window/mines_window.nml:51
+"~S~etup" = "설정(~S~)"
+# navigator_plugin_mines/setup_dialog/setup_dialog.nml:12
+"Setup game" = "게임 설정"
+# navigator_plugin_mines/setup_dialog/setup_dialog.nml:19
+"~F~ield" = "판(~F~)"
+# navigator_plugin_mines/setup_dialog/setup_dialog.nml:28
+"~B~eginner: 9 × 9, 10 mines" = "초급: 9 × 9, 지뢰 10개(~B~)"
+# navigator_plugin_mines/setup_dialog/setup_dialog.nml:28
+"~I~ntermediate: 16 × 16, 40 mines" = "중급: 16 × 16, 지뢰 40개(~I~)"
+# navigator_plugin_mines/setup_dialog/setup_dialog.nml:28
+"~E~xpert: 30 × 16, 99 mines" = "고급: 30 × 16, 지뢰 99개(~E~)"
+# navigator_plugin_mines/setup_dialog/setup_dialog.nml:28
+"C~u~stom:" = "사용자 지정(~U~):"
+# navigator_plugin_mines/setup_dialog/setup_dialog.nml:35
+"~W~idth" = "너비(~W~)"
+# navigator_plugin_mines/setup_dialog/setup_dialog.nml:43
+"~H~eight" = "높이(~H~)"
+# navigator_plugin_mines/setup_dialog/setup_dialog.nml:51
+"~M~ines" = "지뢰(~M~)"
+# navigator_plugin_mines/setup_dialog/setup_dialog.nml:60
+"~Q~uestion marks" = "물음표(~Q~)"
+# navigator_plugin_mines/setup_dialog/setup_dialog.nml:61
+"A flag's second right-click makes it a question mark" = "깃발을 한 번 더 오른쪽 클릭하면 물음표가 됩니다"
+# navigator_plugin_mines/__init__.py:60
+"M~i~nes" = "지뢰 찾기(~I~)"
+# navigator_plugin_mines/commands.py:15
+"New game" = "새 게임"
+# navigator_plugin_mines/commands.py:19
+"Best times" = "최고 기록"
+# navigator_plugin_mines/commands.py:23
+"Setup" = "설정"
+# navigator_plugin_mines/mines_window/mines_window.py:24
+"{width}×{height}, {n} mine" = ["{width}×{height}, 지뢰 {n}개"]
+# navigator_plugin_mines/mines_window/mines_window.py:21
+"Beginner" = "초급"
+# navigator_plugin_mines/mines_window/mines_window.py:21
+"Intermediate" = "중급"
+# navigator_plugin_mines/mines_window/mines_window.py:21
+"Expert" = "고급"
+# navigator_plugin_mines/mines_window/mines_window.py:54
+"Mines: {field}" = "지뢰 찾기: {field}"
+# navigator_plugin_mines/mines_window/mines_window.py:60
+"Mines left {left}   Time {time}" = "남은 지뢰 {left}   시간 {time}"
+# navigator_plugin_mines/mines_window/mines_window.py:75
+"Boom!  F2 plays again" = "쾅!  F2로 다시 하기"
+# navigator_plugin_mines/mines_window/mines_window.py:77
+"Cleared in {time}!" = "{time} 만에 완료!"
+# navigator_plugin_mines/mines_window/mines_window.py:101
+"Best Times: {field}" = "최고 기록: {field}"

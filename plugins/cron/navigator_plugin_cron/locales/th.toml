@@ -1,0 +1,72 @@
+[meta]
+name = "ไทย"
+
+[strings]
+# navigator_plugin_cron/cron_window/cron_window.nml:17, navigator_plugin_cron/__init__.py:82, navigator_plugin_cron/__init__.py:79 ...
+"Cron Jobs and Timers" = "งาน Cron และตัวตั้งเวลา"
+# navigator_plugin_cron/cron_window/cron_window.nml:55
+"~N~ew" = "ใหม่(~N~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:65, navigator_plugin_cron/cron_window/cron_window.nml:109
+"~E~dit" = "แก้ไข(~E~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:76, navigator_plugin_cron/cron_window/cron_window.nml:110
+"~L~og" = "บันทึก(~L~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:86
+"~R~un now" = "รันเลย(~R~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:104
+"~C~ron" = "Cron(~C~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:106
+"~R~e-read" = "อ่านใหม่(~R~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:108
+"~N~ew job..." = "งานใหม่(~N~)..."
+# navigator_plugin_cron/cron_window/cron_window.nml:111
+"R~u~n now" = "รันเลย(~U~)"
+# navigator_plugin_cron/__init__.py:34
+"The crontab command is not installed" = "ไม่ได้ติดตั้งคำสั่ง crontab"
+# navigator_plugin_cron/__init__.py:37
+"crontab failed" = "crontab ล้มเหลว"
+# navigator_plugin_cron/__init__.py:63
+"Cron ~j~obs and timers..." = "งาน Cron และตัวตั้งเวลา(~J~)..."
+# navigator_plugin_cron/__init__.py:82
+"Crontab installed" = "ติดตั้ง crontab แล้ว"
+# navigator_plugin_cron/__init__.py:80
+"cron did not take the crontab:\n{reason}" = "cron ไม่รับ crontab:\n{reason}"
+# navigator_plugin_cron/commands.py:11
+"Cron jobs and timers" = "งาน Cron และตัวตั้งเวลา"
+# navigator_plugin_cron/commands.py:17
+"Edit crontab" = "แก้ไข crontab"
+# navigator_plugin_cron/commands.py:23
+"New cron job" = "งาน cron ใหม่"
+# navigator_plugin_cron/commands.py:29
+"Timer's journal" = "journal ของตัวตั้งเวลา"
+# navigator_plugin_cron/commands.py:35, navigator_plugin_cron/cron_window/cron_window.py:172, navigator_plugin_cron/cron_window/cron_window.py:161
+"Run now" = "รันเลย"
+# navigator_plugin_cron/cron_list.py:30
+"Schedule" = "กำหนดเวลา"
+# navigator_plugin_cron/cron_list.py:30
+"User" = "ผู้ใช้"
+# navigator_plugin_cron/cron_list.py:30
+"From" = "จาก"
+# navigator_plugin_cron/cron_list.py:30
+"Command" = "คำสั่ง"
+# navigator_plugin_cron/cron_list.py:34
+"timer" = "ตัวตั้งเวลา"
+# navigator_plugin_cron/cron_list.py:36
+"(yours)" = "(ของคุณ)"
+# navigator_plugin_cron/cron_list.py:50
+"Last run: {when}" = "รันล่าสุด: {when}"
+# navigator_plugin_cron/cron_window/cron_window.py:60
+"Reading..." = "กำลังอ่าน..."
+# navigator_plugin_cron/cron_window/cron_window.py:80
+"{n} timer" = ["ตัวตั้งเวลา {n} ตัว"]
+# navigator_plugin_cron/cron_window/cron_window.py:79
+"{n} cron job" = ["งาน cron {n} งาน"]
+# navigator_plugin_cron/cron_window/cron_window.py:147
+"cron writes what its jobs do to the system log, or mails it to their user" = "cron เขียนสิ่งที่งานทำลงบันทึกระบบ หรือส่งเมลถึงผู้ใช้ของงาน"
+# navigator_plugin_cron/cron_window/cron_window.py:161
+"On the command line: read it, then press Enter" = "บนบรรทัดคำสั่ง: อ่านก่อน แล้วกด Enter"
+# navigator_plugin_cron/cron_window/cron_window.py:172
+"{unit} started" = "เริ่ม {unit} แล้ว"
+# navigator_plugin_cron/cron_window/cron_window.py:126
+"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} เป็นยูนิตของ systemd: แก้ไขได้ใน ยูทิลิตี > บริการ (F4)"
+# navigator_plugin_cron/cron_window/cron_window.py:167
+"{unit} could not be started: {reason}" = "เริ่ม {unit} ไม่ได้: {reason}"

@@ -1,0 +1,124 @@
+[meta]
+name = "Ελληνικά"
+
+[strings]
+# navigator_plugin_binaries/settings_page/settings_page.nml:22
+"~F~3 opens an executable's information" = "Το ~F~3 ανοίγει τις πληροφορίες εκτελέσιμου"
+# navigator_plugin_binaries/settings_page/settings_page.nml:30
+"~S~hortest string" = "~Σ~υντομότερη συμβολοσειρά"
+# navigator_plugin_binaries/settings_page/settings_page.nml:41
+"~M~ost strings listed" = "~Μ~έγιστος αριθμός συμβολοσειρών"
+# navigator_plugin_binaries/__init__.py:106
+"~B~inary information" = "Πληροφορίες ~δ~υαδικού"
+# navigator_plugin_binaries/__init__.py:53
+"Reading file" = "Ανάγνωση αρχείου"
+# navigator_plugin_binaries/__init__.py:89
+"Binary information" = "Πληροφορίες δυαδικού"
+# navigator_plugin_binaries/elf.py:220, navigator_plugin_binaries/elf.py:223, navigator_plugin_binaries/macho.py:156 ...
+"Header" = "Κεφαλίδα"
+# navigator_plugin_binaries/elf.py:221
+"Program headers" = "Κεφαλίδες προγράμματος"
+# navigator_plugin_binaries/elf.py:230, navigator_plugin_binaries/macho.py:120, navigator_plugin_binaries/pe.py:158
+"Sections" = "Ενότητες"
+# navigator_plugin_binaries/elf.py:231
+"Dynamic" = "Δυναμική ενότητα"
+# navigator_plugin_binaries/elf.py:232
+"Dynamic symbols" = "Δυναμικά σύμβολα"
+# navigator_plugin_binaries/elf.py:233, navigator_plugin_binaries/macho.py:167, navigator_plugin_binaries/macho.py:169
+"Symbols" = "Σύμβολα"
+# navigator_plugin_binaries/elf.py:68, navigator_plugin_binaries/macho.py:59
+"Class" = "Κλάση"
+# navigator_plugin_binaries/elf.py:69
+"Byte order" = "Σειρά byte"
+# navigator_plugin_binaries/elf.py:70
+"OS/ABI" = "OS/ABI"
+# navigator_plugin_binaries/elf.py:71, navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97 ...
+"Type" = "Τύπος"
+# navigator_plugin_binaries/elf.py:72, navigator_plugin_binaries/pe.py:53
+"Machine" = "Αρχιτεκτονική"
+# navigator_plugin_binaries/elf.py:73, navigator_plugin_binaries/macho.py:91, navigator_plugin_binaries/pe.py:71
+"Entry point" = "Σημείο εισόδου"
+# navigator_plugin_binaries/elf.py:74, navigator_plugin_binaries/elf.py:99, navigator_plugin_binaries/macho.py:60 ...
+"Flags" = "Σημαίες"
+# navigator_plugin_binaries/elf.py:223
+"Interpreter" = "Διερμηνέας"
+# navigator_plugin_binaries/elf.py:69
+"little-endian" = "little-endian"
+# navigator_plugin_binaries/elf.py:69
+"big-endian" = "big-endian"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/macho.py:119, navigator_plugin_binaries/pe.py:140 ...
+"Name" = "Όνομα"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:119 ...
+"Address" = "Διεύθυνση"
+# navigator_plugin_binaries/elf.py:227, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:120 ...
+"Offset" = "Μετατόπιση"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:120
+"File size" = "Μέγεθος στο αρχείο"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:119
+"Memory size" = "Μέγεθος στη μνήμη"
+# navigator_plugin_binaries/elf.py:100
+"Alignment" = "Στοίχιση"
+# navigator_plugin_binaries/elf.py:201, navigator_plugin_binaries/macho.py:136
+"undefined" = "απροσδιόριστο"
+# navigator_plugin_binaries/macho.py:59
+"CPU" = "CPU"
+# navigator_plugin_binaries/macho.py:159, navigator_plugin_binaries/macho.py:162
+"Load commands" = "Εντολές φόρτωσης"
+# navigator_plugin_binaries/macho.py:75
+"Command" = "Εντολή"
+# navigator_plugin_binaries/macho.py:79, navigator_plugin_binaries/macho.py:85, navigator_plugin_binaries/tree.py:70
+"Path" = "Διαδρομή"
+# navigator_plugin_binaries/macho.py:164
+"Segments" = "Τμήματα"
+# navigator_plugin_binaries/macho.py:166, navigator_plugin_binaries/tree.py:85
+"Run paths" = "Διαδρομές εκτέλεσης"
+# navigator_plugin_binaries/macho.py:89
+"UUID" = "UUID"
+# navigator_plugin_binaries/macho.py:94
+"Platform" = "Πλατφόρμα"
+# navigator_plugin_binaries/macho.py:95
+"Minimum OS" = "Ελάχιστο OS"
+# navigator_plugin_binaries/pe.py:159
+"Imports" = "Εισαγωγές"
+# navigator_plugin_binaries/pe.py:160
+"Exports" = "Εξαγωγές"
+# navigator_plugin_binaries/pe.py:54
+"Time stamp" = "Χρονοσφραγίδα"
+# navigator_plugin_binaries/pe.py:56
+"Characteristics" = "Χαρακτηριστικά"
+# navigator_plugin_binaries/pe.py:141
+"Functions" = "Συναρτήσεις"
+# navigator_plugin_binaries/pe.py:141
+"Exported names" = "Εξαγόμενα ονόματα"
+# navigator_plugin_binaries/pe.py:63, navigator_plugin_binaries/tree.py:70
+"Format" = "Μορφή"
+# navigator_plugin_binaries/pe.py:72
+"Image base" = "Βάση εικόνας"
+# navigator_plugin_binaries/pe.py:73
+"Subsystem" = "Υποσύστημα"
+# navigator_plugin_binaries/pe.py:74
+"DLL characteristics" = "Χαρακτηριστικά DLL"
+# navigator_plugin_binaries/pe.py:76
+"Runtime" = "Χρόνος εκτέλεσης"
+# navigator_plugin_binaries/pe.py:88
+"Virtual size" = "Εικονικό μέγεθος"
+# navigator_plugin_binaries/pe.py:120
+"ordinal {number}" = "αύξων αριθμός {number}"
+# navigator_plugin_binaries/settings.py:14
+"Binaries" = "Δυαδικά"
+# navigator_plugin_binaries/tree.py:70
+"File" = "Αρχείο"
+# navigator_plugin_binaries/tree.py:69
+"Not an ELF, PE or Mach-O file" = "Δεν είναι αρχείο ELF, PE ή Mach-O"
+# navigator_plugin_binaries/tree.py:116
+"Problems" = "Προβλήματα"
+# navigator_plugin_binaries/tree.py:46
+"not found" = "δεν βρέθηκε"
+# navigator_plugin_binaries/tree.py:80, navigator_plugin_binaries/tree.py:91, navigator_plugin_binaries/tree.py:109 ...
+"Needed libraries" = "Απαιτούμενες βιβλιοθήκες"
+# navigator_plugin_binaries/tree.py:114
+"Strings" = "Συμβολοσειρές"
+# navigator_plugin_binaries/tree.py:83
+"All libraries loaded" = "Όλες οι φορτωμένες βιβλιοθήκες"
+# navigator_plugin_binaries/tree.py:103
+"Architectures" = "Αρχιτεκτονικές"

@@ -1,0 +1,124 @@
+[meta]
+name = "Kurmancî"
+
+[strings]
+# navigator_plugin_binaries/settings_page/settings_page.nml:22
+"~F~3 opens an executable's information" = "F3 agahiyên pelê xebatbar ~v~edike"
+# navigator_plugin_binaries/settings_page/settings_page.nml:30
+"~S~hortest string" = "Rêzika herî ~k~urt"
+# navigator_plugin_binaries/settings_page/settings_page.nml:41
+"~M~ost strings listed" = "Herî ~z~êde rêzikên lîstekirî"
+# navigator_plugin_binaries/__init__.py:106
+"~B~inary information" = "Agahiyên ~b~înerî"
+# navigator_plugin_binaries/__init__.py:53
+"Reading file" = "Pel tê xwendin"
+# navigator_plugin_binaries/__init__.py:89
+"Binary information" = "Agahiyên bînerî"
+# navigator_plugin_binaries/elf.py:220, navigator_plugin_binaries/elf.py:223, navigator_plugin_binaries/macho.py:156 ...
+"Header" = "Serî"
+# navigator_plugin_binaries/elf.py:221
+"Program headers" = "Seriyên bernameyê"
+# navigator_plugin_binaries/elf.py:230, navigator_plugin_binaries/macho.py:120, navigator_plugin_binaries/pe.py:158
+"Sections" = "Beş"
+# navigator_plugin_binaries/elf.py:231
+"Dynamic" = "Dînamîk"
+# navigator_plugin_binaries/elf.py:232
+"Dynamic symbols" = "Sembolên dînamîk"
+# navigator_plugin_binaries/elf.py:233, navigator_plugin_binaries/macho.py:167, navigator_plugin_binaries/macho.py:169
+"Symbols" = "Sembol"
+# navigator_plugin_binaries/elf.py:68, navigator_plugin_binaries/macho.py:59
+"Class" = "Çîn"
+# navigator_plugin_binaries/elf.py:69
+"Byte order" = "Rêza baytan"
+# navigator_plugin_binaries/elf.py:70
+"OS/ABI" = "OS/ABI"
+# navigator_plugin_binaries/elf.py:71, navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97 ...
+"Type" = "Cure"
+# navigator_plugin_binaries/elf.py:72, navigator_plugin_binaries/pe.py:53
+"Machine" = "Makîne"
+# navigator_plugin_binaries/elf.py:73, navigator_plugin_binaries/macho.py:91, navigator_plugin_binaries/pe.py:71
+"Entry point" = "Xala têketinê"
+# navigator_plugin_binaries/elf.py:74, navigator_plugin_binaries/elf.py:99, navigator_plugin_binaries/macho.py:60 ...
+"Flags" = "Ala"
+# navigator_plugin_binaries/elf.py:223
+"Interpreter" = "Werger"
+# navigator_plugin_binaries/elf.py:69
+"little-endian" = "little-endian"
+# navigator_plugin_binaries/elf.py:69
+"big-endian" = "big-endian"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/macho.py:119, navigator_plugin_binaries/pe.py:140 ...
+"Name" = "Nav"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:119 ...
+"Address" = "Navnîşan"
+# navigator_plugin_binaries/elf.py:227, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:120 ...
+"Offset" = "Ofset"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:120
+"File size" = "Mezinahiya pelê"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:119
+"Memory size" = "Mezinahiya bîrê"
+# navigator_plugin_binaries/elf.py:100
+"Alignment" = "Rêzkirin"
+# navigator_plugin_binaries/elf.py:201, navigator_plugin_binaries/macho.py:136
+"undefined" = "nediyarkirî"
+# navigator_plugin_binaries/macho.py:59
+"CPU" = "CPU"
+# navigator_plugin_binaries/macho.py:159, navigator_plugin_binaries/macho.py:162
+"Load commands" = "Fermanên barkirinê"
+# navigator_plugin_binaries/macho.py:75
+"Command" = "Ferman"
+# navigator_plugin_binaries/macho.py:79, navigator_plugin_binaries/macho.py:85, navigator_plugin_binaries/tree.py:70
+"Path" = "Rêç"
+# navigator_plugin_binaries/macho.py:164
+"Segments" = "Segment"
+# navigator_plugin_binaries/macho.py:166, navigator_plugin_binaries/tree.py:85
+"Run paths" = "Rêyên xebitandinê"
+# navigator_plugin_binaries/macho.py:89
+"UUID" = "UUID"
+# navigator_plugin_binaries/macho.py:94
+"Platform" = "Platform"
+# navigator_plugin_binaries/macho.py:95
+"Minimum OS" = "OS ya kêmtirîn"
+# navigator_plugin_binaries/pe.py:159
+"Imports" = "Hawirde"
+# navigator_plugin_binaries/pe.py:160
+"Exports" = "Hinarde"
+# navigator_plugin_binaries/pe.py:54
+"Time stamp" = "Mora demê"
+# navigator_plugin_binaries/pe.py:56
+"Characteristics" = "Taybetmendî"
+# navigator_plugin_binaries/pe.py:141
+"Functions" = "Fonksiyon"
+# navigator_plugin_binaries/pe.py:141
+"Exported names" = "Navên hinardekirî"
+# navigator_plugin_binaries/pe.py:63, navigator_plugin_binaries/tree.py:70
+"Format" = "Format"
+# navigator_plugin_binaries/pe.py:72
+"Image base" = "Bingeha wêneyê"
+# navigator_plugin_binaries/pe.py:73
+"Subsystem" = "Binpergal"
+# navigator_plugin_binaries/pe.py:74
+"DLL characteristics" = "Taybetmendiyên DLL"
+# navigator_plugin_binaries/pe.py:76
+"Runtime" = "Dema xebitandinê"
+# navigator_plugin_binaries/pe.py:88
+"Virtual size" = "Mezinahiya virtual"
+# navigator_plugin_binaries/pe.py:120
+"ordinal {number}" = "rêzik {number}"
+# navigator_plugin_binaries/settings.py:14
+"Binaries" = "Bînerî"
+# navigator_plugin_binaries/tree.py:70
+"File" = "Pel"
+# navigator_plugin_binaries/tree.py:69
+"Not an ELF, PE or Mach-O file" = "Ne pelek ELF, PE an Mach-O ye"
+# navigator_plugin_binaries/tree.py:116
+"Problems" = "Pirsgirêk"
+# navigator_plugin_binaries/tree.py:46
+"not found" = "nehat dîtin"
+# navigator_plugin_binaries/tree.py:80, navigator_plugin_binaries/tree.py:91, navigator_plugin_binaries/tree.py:109 ...
+"Needed libraries" = "Pirtûkxaneyên pêwîst"
+# navigator_plugin_binaries/tree.py:114
+"Strings" = "Rêzik"
+# navigator_plugin_binaries/tree.py:83
+"All libraries loaded" = "Hemû pirtûkxaneyên barkirî"
+# navigator_plugin_binaries/tree.py:103
+"Architectures" = "Mîmarî"

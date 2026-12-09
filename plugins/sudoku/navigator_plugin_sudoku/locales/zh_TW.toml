@@ -1,0 +1,86 @@
+[meta]
+name = "繁體中文"
+
+[strings]
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:9
+"Setup game" = "遊戲設定"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:16
+"~D~ifficulty" = "難度(~D~)"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~E~asy: every step is a cell only one digit fits" = "簡單：每一步都是只能填一個數字的格子(~E~)"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~M~edium: a digit's last place, too" = "中等：還有數字的唯一位置(~M~)"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~H~ard: more than that" = "困難：比這更多(~H~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:15, navigator_plugin_sudoku/__init__.py:29, navigator_plugin_sudoku/__init__.py:66 ...
+"Sudoku" = "數獨"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:74
+"~G~ame" = "遊戲(~G~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:76
+"~N~ew puzzle" = "新題目(~N~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:77
+"~H~int" = "提示(~H~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:78
+"Chec~k~" = "檢查(~K~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:80
+"~U~ndo" = "復原(~U~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:81
+"~R~edo" = "重做(~R~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:82
+"~P~encil mode" = "筆記模式(~P~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:84
+"~B~est times" = "最佳時間(~B~)"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:85
+"~S~etup" = "設定(~S~)"
+# navigator_plugin_sudoku/__init__.py:69
+"Su~d~oku" = "數獨(~D~)"
+# navigator_plugin_sudoku/commands.py:15
+"New puzzle" = "新題目"
+# navigator_plugin_sudoku/commands.py:19
+"Hint" = "提示"
+# navigator_plugin_sudoku/commands.py:23
+"Check" = "檢查"
+# navigator_plugin_sudoku/commands.py:31
+"Redo" = "重做"
+# navigator_plugin_sudoku/commands.py:35
+"Pencil mode" = "筆記模式"
+# navigator_plugin_sudoku/commands.py:39
+"Best times" = "最佳時間"
+# navigator_plugin_sudoku/commands.py:43
+"Setup" = "設定"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:65, navigator_plugin_sudoku/sudoku_window/sudoku_window.py:51
+"Making a puzzle..." = "正在產生題目..."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:36
+"Hint: the solution has {digit} here" = "提示：答案此處為 {digit}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:155
+"{n} cell is wrong" = ["{n} 個格子有誤"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:156
+"Nothing wrong so far" = "目前沒有錯誤"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:183
+"Solved in {time} with {n} hint: not a best time" = ["用時 {time} 解出，使用 {n} 次提示：不計入最佳時間"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Easy" = "簡單"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Medium" = "中等"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Hard" = "困難"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:29
+"Hint: only {digit} fits this cell" = "提示：此格只能填 {digit}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:31
+"Hint: {digit} has no other place in this row" = "提示：{digit} 在此列沒有其他位置"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:33
+"Hint: {digit} has no other place in this column" = "提示：{digit} 在此行沒有其他位置"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:35
+"Hint: {digit} has no other place in this box" = "提示：{digit} 在此宮沒有其他位置"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:79
+"Sudoku: {difficulty}" = "數獨：{difficulty}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:91
+"{n} hint" = ["{n} 次提示"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:93
+"Pencil" = "筆記"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:108
+"Notes: {digits}" = "筆記：{digits}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:116
+"Solved in {time}!" = "用時 {time} 解出！"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:202
+"Best Times: {difficulty}" = "最佳時間：{difficulty}"

@@ -1,0 +1,116 @@
+[meta]
+name = "ไทย"
+
+[strings]
+# navigator_plugin_assistant/settings_page/settings_page.nml:23
+"~M~odel" = "โมเดล(~M~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~O~pus 5.5" = "Claude ~O~pus 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~S~onnet 5.5" = "Claude ~S~onnet 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~H~aiku 5.5" = "Claude ~H~aiku 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:39
+"~E~ffort" = "ความพยายาม(~E~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"~L~ow" = "ต่ำ(~L~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Me~d~ium" = "กลาง(~D~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Hi~g~h" = "สูง(~G~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:57
+"Most of a ~f~ile sent, KiB" = "ส่วนของไฟล์ที่ส่งได้มากสุด(~F~), KiB"
+# navigator_plugin_assistant/settings_page/settings_page.nml:69
+"~A~sk before a session's first request" = "ถามก่อนคำขอแรกของเซสชัน(~A~)"
+# navigator_plugin_assistant/settings_page/settings_page.nml:76
+"API ~k~ey..." = "คีย์ API(~K~)..."
+# navigator_plugin_assistant/__init__.py:71
+"Assistant: explain" = "ผู้ช่วย: อธิบาย"
+# navigator_plugin_assistant/__init__.py:72
+"Assistant: summari~z~e" = "ผู้ช่วย: สรุป(~Z~)"
+# navigator_plugin_assistant/__init__.py:45
+"No file is under the cursor" = "ไม่มีไฟล์ที่เคอร์เซอร์"
+# navigator_plugin_assistant/__init__.py:96, navigator_plugin_assistant/actions.py:38, navigator_plugin_assistant/actions.py:46 ...
+"Assistant" = "ผู้ช่วย"
+# navigator_plugin_assistant/__init__.py:97
+"~E~xplain this file" = "อธิบายไฟล์นี้(~E~)"
+# navigator_plugin_assistant/__init__.py:98
+"~S~ummarise this file" = "สรุปไฟล์นี้(~S~)"
+# navigator_plugin_assistant/__init__.py:99
+"~C~ommand from description..." = "คำสั่งจากคำบรรยาย(~C~)..."
+# navigator_plugin_assistant/__init__.py:106
+"S~u~ggest message (Assistant)..." = "เสนอข้อความ (ผู้ช่วย)(~U~)..."
+# navigator_plugin_assistant/actions.py:45
+"{what} will be sent to Anthropic's {model}. Go on?" = "{what} จะถูกส่งไปยัง {model} ของ Anthropic ทำต่อไหม?"
+# navigator_plugin_assistant/actions.py:139
+"*The answer was cut short.*" = "*คำตอบถูกตัดกลางคัน*"
+# navigator_plugin_assistant/actions.py:168
+"Asking for a command" = "กำลังขอคำสั่ง"
+# navigator_plugin_assistant/actions.py:196
+"Nothing is staged" = "ไม่มีอะไรถูก stage"
+# navigator_plugin_assistant/actions.py:207
+"Writing a commit message" = "กำลังเขียนข้อความคอมมิต"
+# navigator_plugin_assistant/actions.py:111
+"{name} is bigger than {limit} KiB. Send only its first {limit} KiB?" = "{name} ใหญ่กว่า {limit} KiB ส่งแค่ {limit} KiB แรกไหม?"
+# navigator_plugin_assistant/actions.py:119
+"Only the first {limit} KiB of the file are sent." = "ส่งเฉพาะ {limit} KiB แรกของไฟล์"
+# navigator_plugin_assistant/actions.py:123
+"Summarising {name}" = "กำลังสรุป {name}"
+# navigator_plugin_assistant/actions.py:123
+"Explaining {name}" = "กำลังอธิบาย {name}"
+# navigator_plugin_assistant/actions.py:160
+"What you typed, the directory's path and the name of your shell" = "สิ่งที่คุณพิมพ์ พาธของไดเรกทอรี และชื่อเชลล์ของคุณ"
+# navigator_plugin_assistant/actions.py:178
+"Not run: read it, then press Enter" = "ยังไม่ได้รัน: อ่านก่อน แล้วกด Enter"
+# navigator_plugin_assistant/actions.py:199
+"The staged changes are bigger than {limit} KiB. Send only their first {limit} KiB?" = "การเปลี่ยนแปลงที่ stage ไว้ใหญ่กว่า {limit} KiB ส่งแค่ {limit} KiB แรกไหม?"
+# navigator_plugin_assistant/actions.py:108
+"{name} is not a text file" = "{name} ไม่ใช่ไฟล์ข้อความ"
+# navigator_plugin_assistant/actions.py:173
+"No single command came back:" = "ไม่ได้คำสั่งเดียวกลับมา:"
+# navigator_plugin_assistant/actions.py:156, navigator_plugin_assistant/commands.py:23
+"Command from description" = "คำสั่งจากคำบรรยาย"
+# navigator_plugin_assistant/actions.py:157
+"~W~hat should the command do?" = "คำสั่งควรทำอะไร?(~W~)"
+# navigator_plugin_assistant/actions.py:115
+"{name} ({size} bytes)" = "{name} ({size} ไบต์)"
+# navigator_plugin_assistant/actions.py:203
+"The staged changes ({size} bytes)" = "การเปลี่ยนแปลงที่ stage ไว้ ({size} ไบต์)"
+# navigator_plugin_assistant/client.py:42
+"The anthropic package is not installed: pip install anthropic" = "ไม่ได้ติดตั้งแพ็กเกจ anthropic: pip install anthropic"
+# navigator_plugin_assistant/client.py:117, navigator_plugin_assistant/client.py:115
+"The answer was not what was asked for" = "คำตอบไม่ใช่สิ่งที่ขอ"
+# navigator_plugin_assistant/client.py:82
+"Anthropic refused the API key: set one in Options > Settings > Assistant" = "Anthropic ปฏิเสธคีย์ API: ตั้งค่าใน ตัวเลือก > การตั้งค่า > ผู้ช่วย"
+# navigator_plugin_assistant/client.py:104
+"The model declined to answer." = "โมเดลปฏิเสธที่จะตอบ"
+# navigator_plugin_assistant/client.py:99
+"No API key: set one in Options > Settings > Assistant" = "ไม่มีคีย์ API: ตั้งค่าใน ตัวเลือก > การตั้งค่า > ผู้ช่วย"
+# navigator_plugin_assistant/client.py:84
+"The API key may not use {model}" = "คีย์ API นี้ใช้ {model} ไม่ได้"
+# navigator_plugin_assistant/client.py:87
+"Too many requests: try again in {seconds} seconds" = "คำขอมากเกินไป: ลองใหม่ใน {seconds} วินาที"
+# navigator_plugin_assistant/client.py:90
+"Anthropic did not take the request: {reason}" = "Anthropic ไม่รับคำขอ: {reason}"
+# navigator_plugin_assistant/client.py:92
+"Anthropic's service failed ({status}): try again later" = "บริการของ Anthropic ล้มเหลว ({status}): ลองใหม่ภายหลัง"
+# navigator_plugin_assistant/client.py:95
+"Anthropic's service cannot be reached: {reason}" = "เข้าถึงบริการของ Anthropic ไม่ได้: {reason}"
+# navigator_plugin_assistant/commands.py:11
+"Explain this file" = "อธิบายไฟล์นี้"
+# navigator_plugin_assistant/commands.py:17
+"Summarise this file" = "สรุปไฟล์นี้"
+# navigator_plugin_assistant/settings_page/settings_page.py:28
+"No key: the SDK's own login is used, if there is one" = "ไม่มีคีย์: ใช้การล็อกอินของ SDK เอง ถ้ามี"
+# navigator_plugin_assistant/settings_page/settings_page.py:25
+"The key is in the keyring" = "คีย์อยู่ใน keyring"
+# navigator_plugin_assistant/settings_page/settings_page.py:26
+"The key is ANTHROPIC_API_KEY's" = "คีย์มาจาก ANTHROPIC_API_KEY"
+# navigator_plugin_assistant/settings_page/settings_page.py:27
+"The key is in navigator.ini, as plain text" = "คีย์อยู่ใน navigator.ini เป็นข้อความธรรมดา"
+# navigator_plugin_assistant/settings_page/settings_page.py:40
+"Anthropic API key (empty: none)" = "คีย์ API ของ Anthropic (ว่าง: ไม่มี)"
+# navigator_plugin_assistant/settings_page/settings_page.py:41, navigator_plugin_assistant/settings_page/settings_page.py:49
+"API key" = "คีย์ API"
+# navigator_plugin_assistant/settings_page/settings_page.py:49
+"The keyring would not keep it: {reason}" = "keyring ไม่ยอมเก็บ: {reason}"

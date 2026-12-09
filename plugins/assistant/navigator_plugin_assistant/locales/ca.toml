@@ -1,0 +1,116 @@
+[meta]
+name = "Català"
+
+[strings]
+# navigator_plugin_assistant/settings_page/settings_page.nml:23
+"~M~odel" = "~M~odel"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~O~pus 5.5" = "Claude ~O~pus 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~S~onnet 5.5" = "Claude ~S~onnet 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~H~aiku 5.5" = "Claude ~H~aiku 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:39
+"~E~ffort" = "~E~sforç"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"~L~ow" = "~B~aix"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Me~d~ium" = "Mi~t~jà"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Hi~g~h" = "~A~lt"
+# navigator_plugin_assistant/settings_page/settings_page.nml:57
+"Most of a ~f~ile sent, KiB" = "Màxim enviat d'un ~f~itxer, KiB"
+# navigator_plugin_assistant/settings_page/settings_page.nml:69
+"~A~sk before a session's first request" = "~P~regunta abans de la primera petició d'una sessió"
+# navigator_plugin_assistant/settings_page/settings_page.nml:76
+"API ~k~ey..." = "~C~lau de l'API..."
+# navigator_plugin_assistant/__init__.py:71
+"Assistant: explain" = "Assistent: explica"
+# navigator_plugin_assistant/__init__.py:72
+"Assistant: summari~z~e" = "Assistent: ~r~esumeix"
+# navigator_plugin_assistant/__init__.py:45
+"No file is under the cursor" = "No hi ha cap fitxer sota el cursor"
+# navigator_plugin_assistant/__init__.py:96, navigator_plugin_assistant/actions.py:38, navigator_plugin_assistant/actions.py:46 ...
+"Assistant" = "Assistent"
+# navigator_plugin_assistant/__init__.py:97
+"~E~xplain this file" = "~E~xplica aquest fitxer"
+# navigator_plugin_assistant/__init__.py:98
+"~S~ummarise this file" = "~R~esumeix aquest fitxer"
+# navigator_plugin_assistant/__init__.py:99
+"~C~ommand from description..." = "~O~rdre a partir d'una descripció..."
+# navigator_plugin_assistant/__init__.py:106
+"S~u~ggest message (Assistant)..." = "S~u~ggereix un missatge (Assistent)..."
+# navigator_plugin_assistant/actions.py:45
+"{what} will be sent to Anthropic's {model}. Go on?" = "{what} s'enviarà a {model} d'Anthropic. Voleu continuar?"
+# navigator_plugin_assistant/actions.py:139
+"*The answer was cut short.*" = "*La resposta ha quedat tallada.*"
+# navigator_plugin_assistant/actions.py:168
+"Asking for a command" = "S'està demanant una ordre"
+# navigator_plugin_assistant/actions.py:196
+"Nothing is staged" = "No hi ha res preparat"
+# navigator_plugin_assistant/actions.py:207
+"Writing a commit message" = "S'està escrivint un missatge de commit"
+# navigator_plugin_assistant/actions.py:111
+"{name} is bigger than {limit} KiB. Send only its first {limit} KiB?" = "{name} ocupa més de {limit} KiB. Voleu enviar-ne només els primers {limit} KiB?"
+# navigator_plugin_assistant/actions.py:119
+"Only the first {limit} KiB of the file are sent." = "Només s'envien els primers {limit} KiB del fitxer."
+# navigator_plugin_assistant/actions.py:123
+"Summarising {name}" = "S'està resumint {name}"
+# navigator_plugin_assistant/actions.py:123
+"Explaining {name}" = "S'està explicant {name}"
+# navigator_plugin_assistant/actions.py:160
+"What you typed, the directory's path and the name of your shell" = "El que heu escrit, el camí del directori i el nom del vostre intèrpret d'ordres"
+# navigator_plugin_assistant/actions.py:178
+"Not run: read it, then press Enter" = "No s'ha executat: llegiu-la i premeu Enter"
+# navigator_plugin_assistant/actions.py:199
+"The staged changes are bigger than {limit} KiB. Send only their first {limit} KiB?" = "Els canvis preparats ocupen més de {limit} KiB. Voleu enviar-ne només els primers {limit} KiB?"
+# navigator_plugin_assistant/actions.py:108
+"{name} is not a text file" = "{name} no és un fitxer de text"
+# navigator_plugin_assistant/actions.py:173
+"No single command came back:" = "La resposta no és una única ordre:"
+# navigator_plugin_assistant/actions.py:156, navigator_plugin_assistant/commands.py:23
+"Command from description" = "Ordre a partir d'una descripció"
+# navigator_plugin_assistant/actions.py:157
+"~W~hat should the command do?" = "~Q~uè ha de fer l'ordre?"
+# navigator_plugin_assistant/actions.py:115
+"{name} ({size} bytes)" = "{name} ({size} bytes)"
+# navigator_plugin_assistant/actions.py:203
+"The staged changes ({size} bytes)" = "Els canvis preparats ({size} bytes)"
+# navigator_plugin_assistant/client.py:42
+"The anthropic package is not installed: pip install anthropic" = "El paquet anthropic no està instal·lat: pip install anthropic"
+# navigator_plugin_assistant/client.py:117, navigator_plugin_assistant/client.py:115
+"The answer was not what was asked for" = "La resposta no és el que s'ha demanat"
+# navigator_plugin_assistant/client.py:82
+"Anthropic refused the API key: set one in Options > Settings > Assistant" = "Anthropic ha rebutjat la clau de l'API: definiu-ne una a Opcions > Configuració > Assistent"
+# navigator_plugin_assistant/client.py:104
+"The model declined to answer." = "El model ha refusat respondre."
+# navigator_plugin_assistant/client.py:99
+"No API key: set one in Options > Settings > Assistant" = "No hi ha clau de l'API: definiu-ne una a Opcions > Configuració > Assistent"
+# navigator_plugin_assistant/client.py:84
+"The API key may not use {model}" = "La clau de l'API no pot fer servir {model}"
+# navigator_plugin_assistant/client.py:87
+"Too many requests: try again in {seconds} seconds" = "Massa peticions: torneu-ho a provar d'aquí a {seconds} segons"
+# navigator_plugin_assistant/client.py:90
+"Anthropic did not take the request: {reason}" = "Anthropic no ha acceptat la petició: {reason}"
+# navigator_plugin_assistant/client.py:92
+"Anthropic's service failed ({status}): try again later" = "El servei d'Anthropic ha fallat ({status}): torneu-ho a provar més tard"
+# navigator_plugin_assistant/client.py:95
+"Anthropic's service cannot be reached: {reason}" = "No es pot arribar al servei d'Anthropic: {reason}"
+# navigator_plugin_assistant/commands.py:11
+"Explain this file" = "Explica aquest fitxer"
+# navigator_plugin_assistant/commands.py:17
+"Summarise this file" = "Resumeix aquest fitxer"
+# navigator_plugin_assistant/settings_page/settings_page.py:28
+"No key: the SDK's own login is used, if there is one" = "Sense clau: s'usa l'inici de sessió propi de l'SDK, si n'hi ha"
+# navigator_plugin_assistant/settings_page/settings_page.py:25
+"The key is in the keyring" = "La clau és al clauer"
+# navigator_plugin_assistant/settings_page/settings_page.py:26
+"The key is ANTHROPIC_API_KEY's" = "La clau és la d'ANTHROPIC_API_KEY"
+# navigator_plugin_assistant/settings_page/settings_page.py:27
+"The key is in navigator.ini, as plain text" = "La clau és a navigator.ini, en text pla"
+# navigator_plugin_assistant/settings_page/settings_page.py:40
+"Anthropic API key (empty: none)" = "Clau de l'API d'Anthropic (buida: cap)"
+# navigator_plugin_assistant/settings_page/settings_page.py:41, navigator_plugin_assistant/settings_page/settings_page.py:49
+"API key" = "Clau de l'API"
+# navigator_plugin_assistant/settings_page/settings_page.py:49
+"The keyring would not keep it: {reason}" = "El clauer no l'ha pogut desar: {reason}"

@@ -1,0 +1,116 @@
+[meta]
+name = "Հայերեն"
+
+[strings]
+# navigator_plugin_assistant/settings_page/settings_page.nml:23
+"~M~odel" = "~Մ~ոդել"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~O~pus 5.5" = "Claude ~O~pus 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~S~onnet 5.5" = "Claude ~S~onnet 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~H~aiku 5.5" = "Claude ~H~aiku 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:39
+"~E~ffort" = "~Ջ~անք"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"~L~ow" = "~Ց~ածր"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Me~d~ium" = "Մ~ի~ջին"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Hi~g~h" = "Բարձ~ր~"
+# navigator_plugin_assistant/settings_page/settings_page.nml:57
+"Most of a ~f~ile sent, KiB" = "Ֆայլից ~ո~ւղարկվող առավելագույնը, KiB"
+# navigator_plugin_assistant/settings_page/settings_page.nml:69
+"~A~sk before a session's first request" = "~Հ~արցնել սեսիայի առաջին հարցումից առաջ"
+# navigator_plugin_assistant/settings_page/settings_page.nml:76
+"API ~k~ey..." = "API ~բ~անալի..."
+# navigator_plugin_assistant/__init__.py:71
+"Assistant: explain" = "Օգնական՝ բացատրել"
+# navigator_plugin_assistant/__init__.py:72
+"Assistant: summari~z~e" = "Օգնական՝ ամ~փ~ոփել"
+# navigator_plugin_assistant/__init__.py:45
+"No file is under the cursor" = "Կուրսորի տակ ֆայլ չկա"
+# navigator_plugin_assistant/__init__.py:96, navigator_plugin_assistant/actions.py:38, navigator_plugin_assistant/actions.py:46 ...
+"Assistant" = "Օգնական"
+# navigator_plugin_assistant/__init__.py:97
+"~E~xplain this file" = "~Բ~ացատրել այս ֆայլը"
+# navigator_plugin_assistant/__init__.py:98
+"~S~ummarise this file" = "~Ա~մփոփել այս ֆայլը"
+# navigator_plugin_assistant/__init__.py:99
+"~C~ommand from description..." = "~Հ~րաման նկարագրությունից..."
+# navigator_plugin_assistant/__init__.py:106
+"S~u~ggest message (Assistant)..." = "~Ա~ռաջարկել հաղորդագրություն (Օգնական)..."
+# navigator_plugin_assistant/actions.py:45
+"{what} will be sent to Anthropic's {model}. Go on?" = "{what}-ը կուղարկվի Anthropic-ի {model}-ին։ Շարունակե՞լ"
+# navigator_plugin_assistant/actions.py:139
+"*The answer was cut short.*" = "*Պատասխանը կիսատ մնաց։*"
+# navigator_plugin_assistant/actions.py:168
+"Asking for a command" = "Հրաման է խնդրվում"
+# navigator_plugin_assistant/actions.py:196
+"Nothing is staged" = "Ինդեքսում ոչինչ չկա"
+# navigator_plugin_assistant/actions.py:207
+"Writing a commit message" = "Commit-ի հաղորդագրության գրում"
+# navigator_plugin_assistant/actions.py:111
+"{name} is bigger than {limit} KiB. Send only its first {limit} KiB?" = "{name}-ը {limit} KiB-ից մեծ է։ Ուղարկե՞լ միայն առաջին {limit} KiB-ը"
+# navigator_plugin_assistant/actions.py:119
+"Only the first {limit} KiB of the file are sent." = "Ուղարկվում է ֆայլի միայն առաջին {limit} KiB-ը։"
+# navigator_plugin_assistant/actions.py:123
+"Summarising {name}" = "Ամփոփվում է {name}-ը"
+# navigator_plugin_assistant/actions.py:123
+"Explaining {name}" = "Բացատրվում է {name}-ը"
+# navigator_plugin_assistant/actions.py:160
+"What you typed, the directory's path and the name of your shell" = "Ձեր մուտքագրածը, թղթապանակի ուղին և ձեր shell-ի անունը"
+# navigator_plugin_assistant/actions.py:178
+"Not run: read it, then press Enter" = "Չի գործարկվել՝ կարդացեք, ապա սեղմեք Enter"
+# navigator_plugin_assistant/actions.py:199
+"The staged changes are bigger than {limit} KiB. Send only their first {limit} KiB?" = "Ինդեքսի փոփոխությունները {limit} KiB-ից մեծ են։ Ուղարկե՞լ միայն առաջին {limit} KiB-ը"
+# navigator_plugin_assistant/actions.py:108
+"{name} is not a text file" = "{name}-ը տեքստային ֆայլ չէ"
+# navigator_plugin_assistant/actions.py:173
+"No single command came back:" = "Մեկ հրաման չվերադարձավ՝"
+# navigator_plugin_assistant/actions.py:156, navigator_plugin_assistant/commands.py:23
+"Command from description" = "Հրաման նկարագրությունից"
+# navigator_plugin_assistant/actions.py:157
+"~W~hat should the command do?" = "~Ի~՞նչ պետք է անի հրամանը"
+# navigator_plugin_assistant/actions.py:115
+"{name} ({size} bytes)" = "{name} ({size} բայթ)"
+# navigator_plugin_assistant/actions.py:203
+"The staged changes ({size} bytes)" = "Ինդեքսի փոփոխությունները ({size} բայթ)"
+# navigator_plugin_assistant/client.py:42
+"The anthropic package is not installed: pip install anthropic" = "anthropic փաթեթը տեղադրված չէ՝ pip install anthropic"
+# navigator_plugin_assistant/client.py:117, navigator_plugin_assistant/client.py:115
+"The answer was not what was asked for" = "Պատասխանը խնդրվածը չէր"
+# navigator_plugin_assistant/client.py:82
+"Anthropic refused the API key: set one in Options > Settings > Assistant" = "Anthropic-ը մերժեց API բանալին՝ նշեք այն Ընտրանքներ > Կարգավորումներ > Օգնական-ում"
+# navigator_plugin_assistant/client.py:104
+"The model declined to answer." = "Մոդելը հրաժարվեց պատասխանել։"
+# navigator_plugin_assistant/client.py:99
+"No API key: set one in Options > Settings > Assistant" = "API բանալի չկա՝ նշեք այն Ընտրանքներ > Կարգավորումներ > Օգնական-ում"
+# navigator_plugin_assistant/client.py:84
+"The API key may not use {model}" = "API բանալին չի կարող օգտագործել {model}-ը"
+# navigator_plugin_assistant/client.py:87
+"Too many requests: try again in {seconds} seconds" = "Չափազանց շատ հարցումներ՝ փորձեք {seconds} վայրկյանից"
+# navigator_plugin_assistant/client.py:90
+"Anthropic did not take the request: {reason}" = "Anthropic-ը չընդունեց հարցումը՝ {reason}"
+# navigator_plugin_assistant/client.py:92
+"Anthropic's service failed ({status}): try again later" = "Anthropic-ի ծառայությունը ձախողվեց ({status})՝ փորձեք ավելի ուշ"
+# navigator_plugin_assistant/client.py:95
+"Anthropic's service cannot be reached: {reason}" = "Anthropic-ի ծառայությունն անհասանելի է՝ {reason}"
+# navigator_plugin_assistant/commands.py:11
+"Explain this file" = "Բացատրել ֆայլը"
+# navigator_plugin_assistant/commands.py:17
+"Summarise this file" = "Ամփոփել ֆայլը"
+# navigator_plugin_assistant/settings_page/settings_page.py:28
+"No key: the SDK's own login is used, if there is one" = "Բանալի չկա՝ օգտագործվում է SDK-ի սեփական մուտքը, եթե կա"
+# navigator_plugin_assistant/settings_page/settings_page.py:25
+"The key is in the keyring" = "Բանալին բանալիների պահոցում է"
+# navigator_plugin_assistant/settings_page/settings_page.py:26
+"The key is ANTHROPIC_API_KEY's" = "Բանալին ANTHROPIC_API_KEY-ից է"
+# navigator_plugin_assistant/settings_page/settings_page.py:27
+"The key is in navigator.ini, as plain text" = "Բանալին navigator.ini-ում է, բաց տեքստով"
+# navigator_plugin_assistant/settings_page/settings_page.py:40
+"Anthropic API key (empty: none)" = "Anthropic API բանալի (դատարկ՝ չկա)"
+# navigator_plugin_assistant/settings_page/settings_page.py:41, navigator_plugin_assistant/settings_page/settings_page.py:49
+"API key" = "API բանալի"
+# navigator_plugin_assistant/settings_page/settings_page.py:49
+"The keyring would not keep it: {reason}" = "Բանալիների պահոցը չպահեց այն՝ {reason}"

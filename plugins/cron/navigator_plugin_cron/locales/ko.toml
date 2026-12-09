@@ -1,0 +1,72 @@
+[meta]
+name = "한국어"
+
+[strings]
+# navigator_plugin_cron/cron_window/cron_window.nml:17, navigator_plugin_cron/__init__.py:82, navigator_plugin_cron/__init__.py:79 ...
+"Cron Jobs and Timers" = "cron 작업과 타이머"
+# navigator_plugin_cron/cron_window/cron_window.nml:55
+"~N~ew" = "새 게임(~N~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:65, navigator_plugin_cron/cron_window/cron_window.nml:109
+"~E~dit" = "편집(~E~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:76, navigator_plugin_cron/cron_window/cron_window.nml:110
+"~L~og" = "로그(~L~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:86
+"~R~un now" = "지금 실행(~R~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:104
+"~C~ron" = "~C~ron"
+# navigator_plugin_cron/cron_window/cron_window.nml:106
+"~R~e-read" = "다시 읽기(~R~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:108
+"~N~ew job..." = "새 작업(~N~)..."
+# navigator_plugin_cron/cron_window/cron_window.nml:111
+"R~u~n now" = "지금 실행(~U~)"
+# navigator_plugin_cron/__init__.py:34
+"The crontab command is not installed" = "crontab 명령이 설치되어 있지 않습니다"
+# navigator_plugin_cron/__init__.py:37
+"crontab failed" = "crontab 실패"
+# navigator_plugin_cron/__init__.py:63
+"Cron ~j~obs and timers..." = "cron 작업과 타이머(~J~)..."
+# navigator_plugin_cron/__init__.py:82
+"Crontab installed" = "crontab을 설치했습니다"
+# navigator_plugin_cron/__init__.py:80
+"cron did not take the crontab:\n{reason}" = "cron이 crontab을 받지 않았습니다:\n{reason}"
+# navigator_plugin_cron/commands.py:11
+"Cron jobs and timers" = "cron 작업과 타이머"
+# navigator_plugin_cron/commands.py:17
+"Edit crontab" = "crontab 편집"
+# navigator_plugin_cron/commands.py:23
+"New cron job" = "새 cron 작업"
+# navigator_plugin_cron/commands.py:29
+"Timer's journal" = "타이머 저널"
+# navigator_plugin_cron/commands.py:35, navigator_plugin_cron/cron_window/cron_window.py:172, navigator_plugin_cron/cron_window/cron_window.py:161
+"Run now" = "지금 실행"
+# navigator_plugin_cron/cron_list.py:30
+"Schedule" = "일정"
+# navigator_plugin_cron/cron_list.py:30
+"User" = "사용자"
+# navigator_plugin_cron/cron_list.py:30
+"From" = "출처"
+# navigator_plugin_cron/cron_list.py:30
+"Command" = "명령"
+# navigator_plugin_cron/cron_list.py:34
+"timer" = "타이머"
+# navigator_plugin_cron/cron_list.py:36
+"(yours)" = "(내 것)"
+# navigator_plugin_cron/cron_list.py:50
+"Last run: {when}" = "마지막 실행: {when}"
+# navigator_plugin_cron/cron_window/cron_window.py:60
+"Reading..." = "읽는 중..."
+# navigator_plugin_cron/cron_window/cron_window.py:80
+"{n} timer" = ["타이머 {n}개"]
+# navigator_plugin_cron/cron_window/cron_window.py:79
+"{n} cron job" = ["cron 작업 {n}개"]
+# navigator_plugin_cron/cron_window/cron_window.py:147
+"cron writes what its jobs do to the system log, or mails it to their user" = "cron은 작업의 출력을 시스템 로그에 기록하거나 작업 사용자에게 메일로 보냅니다"
+# navigator_plugin_cron/cron_window/cron_window.py:161
+"On the command line: read it, then press Enter" = "명령줄에 넣었습니다: 읽어 본 뒤 Enter를 누르십시오"
+# navigator_plugin_cron/cron_window/cron_window.py:172
+"{unit} started" = "{unit}을(를) 시작했습니다"
+# navigator_plugin_cron/cron_window/cron_window.py:126
+"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit}은(는) systemd 유닛입니다: 도구 > 서비스 (F4)에서 편집하십시오"
+# navigator_plugin_cron/cron_window/cron_window.py:167
+"{unit} could not be started: {reason}" = "{unit}을(를) 시작할 수 없습니다: {reason}"

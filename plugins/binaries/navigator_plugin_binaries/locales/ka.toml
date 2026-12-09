@@ -1,0 +1,124 @@
+[meta]
+name = "ქართული"
+
+[strings]
+# navigator_plugin_binaries/settings_page/settings_page.nml:22
+"~F~3 opens an executable's information" = "F3 ~ხ~სნის შესრულებადი ფაილის ინფორმაციას"
+# navigator_plugin_binaries/settings_page/settings_page.nml:30
+"~S~hortest string" = "~უ~მოკლესი სტრიქონი"
+# navigator_plugin_binaries/settings_page/settings_page.nml:41
+"~M~ost strings listed" = "~ს~ტრიქონების მაქს. რაოდენობა"
+# navigator_plugin_binaries/__init__.py:106
+"~B~inary information" = "~ბ~ინარული ინფორმაცია"
+# navigator_plugin_binaries/__init__.py:53
+"Reading file" = "ფაილის კითხვა"
+# navigator_plugin_binaries/__init__.py:89
+"Binary information" = "ბინარული ინფორმაცია"
+# navigator_plugin_binaries/elf.py:220, navigator_plugin_binaries/elf.py:223, navigator_plugin_binaries/macho.py:156 ...
+"Header" = "თავსართი"
+# navigator_plugin_binaries/elf.py:221
+"Program headers" = "პროგრამის თავსართები"
+# navigator_plugin_binaries/elf.py:230, navigator_plugin_binaries/macho.py:120, navigator_plugin_binaries/pe.py:158
+"Sections" = "სექციები"
+# navigator_plugin_binaries/elf.py:231
+"Dynamic" = "დინამიკური"
+# navigator_plugin_binaries/elf.py:232
+"Dynamic symbols" = "დინამიკური სიმბოლოები"
+# navigator_plugin_binaries/elf.py:233, navigator_plugin_binaries/macho.py:167, navigator_plugin_binaries/macho.py:169
+"Symbols" = "სიმბოლოები"
+# navigator_plugin_binaries/elf.py:68, navigator_plugin_binaries/macho.py:59
+"Class" = "კლასი"
+# navigator_plugin_binaries/elf.py:69
+"Byte order" = "ბაიტების რიგი"
+# navigator_plugin_binaries/elf.py:70
+"OS/ABI" = "OS/ABI"
+# navigator_plugin_binaries/elf.py:71, navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97 ...
+"Type" = "ტიპი"
+# navigator_plugin_binaries/elf.py:72, navigator_plugin_binaries/pe.py:53
+"Machine" = "მანქანა"
+# navigator_plugin_binaries/elf.py:73, navigator_plugin_binaries/macho.py:91, navigator_plugin_binaries/pe.py:71
+"Entry point" = "შესვლის წერტილი"
+# navigator_plugin_binaries/elf.py:74, navigator_plugin_binaries/elf.py:99, navigator_plugin_binaries/macho.py:60 ...
+"Flags" = "ალმები"
+# navigator_plugin_binaries/elf.py:223
+"Interpreter" = "ინტერპრეტატორი"
+# navigator_plugin_binaries/elf.py:69
+"little-endian" = "little-endian"
+# navigator_plugin_binaries/elf.py:69
+"big-endian" = "big-endian"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/macho.py:119, navigator_plugin_binaries/pe.py:140 ...
+"Name" = "სახელი"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:119 ...
+"Address" = "მისამართი"
+# navigator_plugin_binaries/elf.py:227, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:120 ...
+"Offset" = "წანაცვლება"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:120
+"File size" = "ფაილის ზომა"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:119
+"Memory size" = "მეხსიერების ზომა"
+# navigator_plugin_binaries/elf.py:100
+"Alignment" = "სწორება"
+# navigator_plugin_binaries/elf.py:201, navigator_plugin_binaries/macho.py:136
+"undefined" = "განუსაზღვრელი"
+# navigator_plugin_binaries/macho.py:59
+"CPU" = "CPU"
+# navigator_plugin_binaries/macho.py:159, navigator_plugin_binaries/macho.py:162
+"Load commands" = "ჩატვირთვის ბრძანებები"
+# navigator_plugin_binaries/macho.py:75
+"Command" = "ბრძანება"
+# navigator_plugin_binaries/macho.py:79, navigator_plugin_binaries/macho.py:85, navigator_plugin_binaries/tree.py:70
+"Path" = "გზა"
+# navigator_plugin_binaries/macho.py:164
+"Segments" = "სეგმენტები"
+# navigator_plugin_binaries/macho.py:166, navigator_plugin_binaries/tree.py:85
+"Run paths" = "გაშვების გზები"
+# navigator_plugin_binaries/macho.py:89
+"UUID" = "UUID"
+# navigator_plugin_binaries/macho.py:94
+"Platform" = "პლატფორმა"
+# navigator_plugin_binaries/macho.py:95
+"Minimum OS" = "მინიმალური OS"
+# navigator_plugin_binaries/pe.py:159
+"Imports" = "იმპორტები"
+# navigator_plugin_binaries/pe.py:160
+"Exports" = "ექსპორტები"
+# navigator_plugin_binaries/pe.py:54
+"Time stamp" = "დროის ნიშნული"
+# navigator_plugin_binaries/pe.py:56
+"Characteristics" = "მახასიათებლები"
+# navigator_plugin_binaries/pe.py:141
+"Functions" = "ფუნქციები"
+# navigator_plugin_binaries/pe.py:141
+"Exported names" = "ექსპორტირებული სახელები"
+# navigator_plugin_binaries/pe.py:63, navigator_plugin_binaries/tree.py:70
+"Format" = "ფორმატი"
+# navigator_plugin_binaries/pe.py:72
+"Image base" = "საბაზო მისამართი"
+# navigator_plugin_binaries/pe.py:73
+"Subsystem" = "ქვესისტემა"
+# navigator_plugin_binaries/pe.py:74
+"DLL characteristics" = "DLL მახასიათებლები"
+# navigator_plugin_binaries/pe.py:76
+"Runtime" = "გაშვების გარემო"
+# navigator_plugin_binaries/pe.py:88
+"Virtual size" = "ვირტუალური ზომა"
+# navigator_plugin_binaries/pe.py:120
+"ordinal {number}" = "რიგითი {number}"
+# navigator_plugin_binaries/settings.py:14
+"Binaries" = "ბინარული ფაილები"
+# navigator_plugin_binaries/tree.py:70
+"File" = "ფაილი"
+# navigator_plugin_binaries/tree.py:69
+"Not an ELF, PE or Mach-O file" = "არ არის ELF, PE ან Mach-O ფაილი"
+# navigator_plugin_binaries/tree.py:116
+"Problems" = "პრობლემები"
+# navigator_plugin_binaries/tree.py:46
+"not found" = "ვერ მოიძებნა"
+# navigator_plugin_binaries/tree.py:80, navigator_plugin_binaries/tree.py:91, navigator_plugin_binaries/tree.py:109 ...
+"Needed libraries" = "საჭირო ბიბლიოთეკები"
+# navigator_plugin_binaries/tree.py:114
+"Strings" = "სტრიქონები"
+# navigator_plugin_binaries/tree.py:83
+"All libraries loaded" = "ყველა ჩატვირთული ბიბლიოთეკა"
+# navigator_plugin_binaries/tree.py:103
+"Architectures" = "არქიტექტურები"

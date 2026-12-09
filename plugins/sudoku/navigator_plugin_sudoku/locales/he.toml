@@ -1,0 +1,86 @@
+[meta]
+name = "עברית"
+
+[strings]
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:9
+"Setup game" = "הגדרות משחק"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:16
+"~D~ifficulty" = "קו~ש~י"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~E~asy: every step is a cell only one digit fits" = "~ק~ל: כל צעד הוא תא שרק ספרה אחת מתאימה לו"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~M~edium: a digit's last place, too" = "~ב~ינוני: גם המקום האחרון של ספרה"
+# navigator_plugin_sudoku/setup_dialog/setup_dialog.nml:25
+"~H~ard: more than that" = "קש~ה~: יותר מזה"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:15, navigator_plugin_sudoku/__init__.py:29, navigator_plugin_sudoku/__init__.py:66 ...
+"Sudoku" = "סודוקו"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:74
+"~G~ame" = "~מ~שחק"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:76
+"~N~ew puzzle" = "פאזל ~ח~דש"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:77
+"~H~int" = "~ר~מז"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:78
+"Chec~k~" = "~ב~דוק"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:80
+"~U~ndo" = "ב~ט~ל"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:81
+"~R~edo" = "בצע ~ש~וב"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:82
+"~P~encil mode" = "מצב ~ע~יפרון"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:84
+"~B~est times" = "ה~ז~מנים הטובים ביותר"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.nml:85
+"~S~etup" = "~ה~גדרות"
+# navigator_plugin_sudoku/__init__.py:69
+"Su~d~oku" = "סו~ד~וקו"
+# navigator_plugin_sudoku/commands.py:15
+"New puzzle" = "פאזל חדש"
+# navigator_plugin_sudoku/commands.py:19
+"Hint" = "רמז"
+# navigator_plugin_sudoku/commands.py:23
+"Check" = "בדוק"
+# navigator_plugin_sudoku/commands.py:31
+"Redo" = "בצע שוב"
+# navigator_plugin_sudoku/commands.py:35
+"Pencil mode" = "מצב עיפרון"
+# navigator_plugin_sudoku/commands.py:39
+"Best times" = "הזמנים הטובים ביותר"
+# navigator_plugin_sudoku/commands.py:43
+"Setup" = "הגדרות"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:65, navigator_plugin_sudoku/sudoku_window/sudoku_window.py:51
+"Making a puzzle..." = "יוצר פאזל..."
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:36
+"Hint: the solution has {digit} here" = "רמז: בפתרון יש כאן {digit}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:155
+"{n} cell is wrong" = ["תא אחד שגוי", "שני תאים שגויים", "{n} תאים שגויים"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:156
+"Nothing wrong so far" = "שום דבר לא שגוי עד כה"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:183
+"Solved in {time} with {n} hint: not a best time" = ["נפתר ב־{time} עם רמז אחד: לא זמן שיא", "נפתר ב־{time} עם שני רמזים: לא זמן שיא", "נפתר ב־{time} עם {n} רמזים: לא זמן שיא"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Easy" = "קל"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Medium" = "בינוני"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:23
+"Hard" = "קשה"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:29
+"Hint: only {digit} fits this cell" = "רמז: רק {digit} מתאים לתא הזה"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:31
+"Hint: {digit} has no other place in this row" = "רמז: ל־{digit} אין מקום אחר בשורה הזו"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:33
+"Hint: {digit} has no other place in this column" = "רמז: ל־{digit} אין מקום אחר בעמודה הזו"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:35
+"Hint: {digit} has no other place in this box" = "רמז: ל־{digit} אין מקום אחר בריבוע הזה"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:79
+"Sudoku: {difficulty}" = "סודוקו: {difficulty}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:91
+"{n} hint" = ["רמז אחד", "שני רמזים", "{n} רמזים"]
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:93
+"Pencil" = "עיפרון"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:108
+"Notes: {digits}" = "הערות: {digits}"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:116
+"Solved in {time}!" = "נפתר ב־{time}!"
+# navigator_plugin_sudoku/sudoku_window/sudoku_window.py:202
+"Best Times: {difficulty}" = "הזמנים הטובים ביותר: {difficulty}"

@@ -1,0 +1,124 @@
+[meta]
+name = "العربية"
+
+[strings]
+# navigator_plugin_binaries/settings_page/settings_page.nml:22
+"~F~3 opens an executable's information" = "F3 ي~ف~تح معلومات الملف التنفيذي"
+# navigator_plugin_binaries/settings_page/settings_page.nml:30
+"~S~hortest string" = "أ~ق~صر سلسلة"
+# navigator_plugin_binaries/settings_page/settings_page.nml:41
+"~M~ost strings listed" = "أ~ك~ثر عدد من السلاسل"
+# navigator_plugin_binaries/__init__.py:106
+"~B~inary information" = "معلومات ~ث~نائية"
+# navigator_plugin_binaries/__init__.py:53
+"Reading file" = "قراءة الملف"
+# navigator_plugin_binaries/__init__.py:89
+"Binary information" = "معلومات ثنائية"
+# navigator_plugin_binaries/elf.py:220, navigator_plugin_binaries/elf.py:223, navigator_plugin_binaries/macho.py:156 ...
+"Header" = "الترويسة"
+# navigator_plugin_binaries/elf.py:221
+"Program headers" = "ترويسات البرنامج"
+# navigator_plugin_binaries/elf.py:230, navigator_plugin_binaries/macho.py:120, navigator_plugin_binaries/pe.py:158
+"Sections" = "الأقسام"
+# navigator_plugin_binaries/elf.py:231
+"Dynamic" = "ديناميكي"
+# navigator_plugin_binaries/elf.py:232
+"Dynamic symbols" = "الرموز الديناميكية"
+# navigator_plugin_binaries/elf.py:233, navigator_plugin_binaries/macho.py:167, navigator_plugin_binaries/macho.py:169
+"Symbols" = "الرموز"
+# navigator_plugin_binaries/elf.py:68, navigator_plugin_binaries/macho.py:59
+"Class" = "الفئة"
+# navigator_plugin_binaries/elf.py:69
+"Byte order" = "ترتيب البايتات"
+# navigator_plugin_binaries/elf.py:70
+"OS/ABI" = "OS/ABI"
+# navigator_plugin_binaries/elf.py:71, navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97 ...
+"Type" = "النوع"
+# navigator_plugin_binaries/elf.py:72, navigator_plugin_binaries/pe.py:53
+"Machine" = "الآلة"
+# navigator_plugin_binaries/elf.py:73, navigator_plugin_binaries/macho.py:91, navigator_plugin_binaries/pe.py:71
+"Entry point" = "نقطة الدخول"
+# navigator_plugin_binaries/elf.py:74, navigator_plugin_binaries/elf.py:99, navigator_plugin_binaries/macho.py:60 ...
+"Flags" = "الأعلام"
+# navigator_plugin_binaries/elf.py:223
+"Interpreter" = "المفسّر"
+# navigator_plugin_binaries/elf.py:69
+"little-endian" = "little-endian"
+# navigator_plugin_binaries/elf.py:69
+"big-endian" = "big-endian"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/macho.py:119, navigator_plugin_binaries/pe.py:140 ...
+"Name" = "الاسم"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:119 ...
+"Address" = "العنوان"
+# navigator_plugin_binaries/elf.py:227, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:120 ...
+"Offset" = "الإزاحة"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:120
+"File size" = "الحجم في الملف"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:119
+"Memory size" = "الحجم في الذاكرة"
+# navigator_plugin_binaries/elf.py:100
+"Alignment" = "المحاذاة"
+# navigator_plugin_binaries/elf.py:201, navigator_plugin_binaries/macho.py:136
+"undefined" = "غير معرّف"
+# navigator_plugin_binaries/macho.py:59
+"CPU" = "المعالج"
+# navigator_plugin_binaries/macho.py:159, navigator_plugin_binaries/macho.py:162
+"Load commands" = "أوامر التحميل"
+# navigator_plugin_binaries/macho.py:75
+"Command" = "الأمر"
+# navigator_plugin_binaries/macho.py:79, navigator_plugin_binaries/macho.py:85, navigator_plugin_binaries/tree.py:70
+"Path" = "المسار"
+# navigator_plugin_binaries/macho.py:164
+"Segments" = "المقاطع"
+# navigator_plugin_binaries/macho.py:166, navigator_plugin_binaries/tree.py:85
+"Run paths" = "مسارات التشغيل"
+# navigator_plugin_binaries/macho.py:89
+"UUID" = "UUID"
+# navigator_plugin_binaries/macho.py:94
+"Platform" = "المنصة"
+# navigator_plugin_binaries/macho.py:95
+"Minimum OS" = "أدنى نظام"
+# navigator_plugin_binaries/pe.py:159
+"Imports" = "الواردات"
+# navigator_plugin_binaries/pe.py:160
+"Exports" = "الصادرات"
+# navigator_plugin_binaries/pe.py:54
+"Time stamp" = "الختم الزمني"
+# navigator_plugin_binaries/pe.py:56
+"Characteristics" = "الخصائص"
+# navigator_plugin_binaries/pe.py:141
+"Functions" = "الدوال"
+# navigator_plugin_binaries/pe.py:141
+"Exported names" = "الأسماء المصدّرة"
+# navigator_plugin_binaries/pe.py:63, navigator_plugin_binaries/tree.py:70
+"Format" = "تنسيق"
+# navigator_plugin_binaries/pe.py:72
+"Image base" = "قاعدة الصورة"
+# navigator_plugin_binaries/pe.py:73
+"Subsystem" = "النظام الفرعي"
+# navigator_plugin_binaries/pe.py:74
+"DLL characteristics" = "خصائص DLL"
+# navigator_plugin_binaries/pe.py:76
+"Runtime" = "وقت التشغيل"
+# navigator_plugin_binaries/pe.py:88
+"Virtual size" = "الحجم الافتراضي"
+# navigator_plugin_binaries/pe.py:120
+"ordinal {number}" = "الترتيبي {number}"
+# navigator_plugin_binaries/settings.py:14
+"Binaries" = "الثنائيات"
+# navigator_plugin_binaries/tree.py:70
+"File" = "ملف"
+# navigator_plugin_binaries/tree.py:69
+"Not an ELF, PE or Mach-O file" = "ليس ملف ELF أو PE أو Mach-O"
+# navigator_plugin_binaries/tree.py:116
+"Problems" = "المشكلات"
+# navigator_plugin_binaries/tree.py:46
+"not found" = "غير موجود"
+# navigator_plugin_binaries/tree.py:80, navigator_plugin_binaries/tree.py:91, navigator_plugin_binaries/tree.py:109 ...
+"Needed libraries" = "المكتبات المطلوبة"
+# navigator_plugin_binaries/tree.py:114
+"Strings" = "السلاسل النصية"
+# navigator_plugin_binaries/tree.py:83
+"All libraries loaded" = "كل المكتبات المحملة"
+# navigator_plugin_binaries/tree.py:103
+"Architectures" = "المعماريات"

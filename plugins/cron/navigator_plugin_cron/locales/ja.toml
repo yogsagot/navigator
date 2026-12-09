@@ -1,0 +1,72 @@
+[meta]
+name = "日本語"
+
+[strings]
+# navigator_plugin_cron/cron_window/cron_window.nml:17, navigator_plugin_cron/__init__.py:82, navigator_plugin_cron/__init__.py:79 ...
+"Cron Jobs and Timers" = "cron ジョブとタイマー"
+# navigator_plugin_cron/cron_window/cron_window.nml:55
+"~N~ew" = "新規(~N~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:65, navigator_plugin_cron/cron_window/cron_window.nml:109
+"~E~dit" = "編集(~E~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:76, navigator_plugin_cron/cron_window/cron_window.nml:110
+"~L~og" = "ログ(~L~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:86
+"~R~un now" = "今すぐ実行(~R~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:104
+"~C~ron" = "~C~ron"
+# navigator_plugin_cron/cron_window/cron_window.nml:106
+"~R~e-read" = "再読込(~R~)"
+# navigator_plugin_cron/cron_window/cron_window.nml:108
+"~N~ew job..." = "新しいジョブ(~N~)..."
+# navigator_plugin_cron/cron_window/cron_window.nml:111
+"R~u~n now" = "今すぐ実行(~U~)"
+# navigator_plugin_cron/__init__.py:34
+"The crontab command is not installed" = "crontab コマンドがインストールされていません"
+# navigator_plugin_cron/__init__.py:37
+"crontab failed" = "crontab が失敗しました"
+# navigator_plugin_cron/__init__.py:63
+"Cron ~j~obs and timers..." = "cron ジョブとタイマー(~J~)..."
+# navigator_plugin_cron/__init__.py:82
+"Crontab installed" = "crontab をインストールしました"
+# navigator_plugin_cron/__init__.py:80
+"cron did not take the crontab:\n{reason}" = "cron が crontab を受け付けませんでした:\n{reason}"
+# navigator_plugin_cron/commands.py:11
+"Cron jobs and timers" = "cron ジョブとタイマー"
+# navigator_plugin_cron/commands.py:17
+"Edit crontab" = "crontab 編集"
+# navigator_plugin_cron/commands.py:23
+"New cron job" = "新規 cron ジョブ"
+# navigator_plugin_cron/commands.py:29
+"Timer's journal" = "タイマーのジャーナル"
+# navigator_plugin_cron/commands.py:35, navigator_plugin_cron/cron_window/cron_window.py:172, navigator_plugin_cron/cron_window/cron_window.py:161
+"Run now" = "今すぐ実行"
+# navigator_plugin_cron/cron_list.py:30
+"Schedule" = "スケジュール"
+# navigator_plugin_cron/cron_list.py:30
+"User" = "ユーザ"
+# navigator_plugin_cron/cron_list.py:30
+"From" = "出所"
+# navigator_plugin_cron/cron_list.py:30
+"Command" = "コマンド"
+# navigator_plugin_cron/cron_list.py:34
+"timer" = "タイマー"
+# navigator_plugin_cron/cron_list.py:36
+"(yours)" = "(自分)"
+# navigator_plugin_cron/cron_list.py:50
+"Last run: {when}" = "前回の実行: {when}"
+# navigator_plugin_cron/cron_window/cron_window.py:60
+"Reading..." = "読み込み中..."
+# navigator_plugin_cron/cron_window/cron_window.py:80
+"{n} timer" = ["{n} 個のタイマー"]
+# navigator_plugin_cron/cron_window/cron_window.py:79
+"{n} cron job" = ["{n} 個の cron ジョブ"]
+# navigator_plugin_cron/cron_window/cron_window.py:147
+"cron writes what its jobs do to the system log, or mails it to their user" = "cron はジョブの出力をシステムログに書くか、ジョブのユーザーにメールで送ります"
+# navigator_plugin_cron/cron_window/cron_window.py:161
+"On the command line: read it, then press Enter" = "コマンドラインに入れました: 確認してから Enter を押してください"
+# navigator_plugin_cron/cron_window/cron_window.py:172
+"{unit} started" = "{unit} を開始しました"
+# navigator_plugin_cron/cron_window/cron_window.py:126
+"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} は systemd ユニットです: ツール > サービス (F4) で編集してください"
+# navigator_plugin_cron/cron_window/cron_window.py:167
+"{unit} could not be started: {reason}" = "{unit} を開始できませんでした: {reason}"

@@ -1,0 +1,116 @@
+[meta]
+name = "Euskara"
+
+[strings]
+# navigator_plugin_assistant/settings_page/settings_page.nml:23
+"~M~odel" = "~E~redua"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~O~pus 5.5" = "Claude ~O~pus 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~S~onnet 5.5" = "Claude ~S~onnet 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:33
+"Claude ~H~aiku 5.5" = "Claude ~H~aiku 5.5"
+# navigator_plugin_assistant/settings_page/settings_page.nml:39
+"~E~ffort" = "Aha~l~egina"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"~L~ow" = "~B~axua"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Me~d~ium" = "E~r~tainoa"
+# navigator_plugin_assistant/settings_page/settings_page.nml:49
+"Hi~g~h" = "~A~ltua"
+# navigator_plugin_assistant/settings_page/settings_page.nml:57
+"Most of a ~f~ile sent, KiB" = "~F~itxategitik bidalitako gehienez, KiB"
+# navigator_plugin_assistant/settings_page/settings_page.nml:69
+"~A~sk before a session's first request" = "~G~aldetu saioaren lehen eskaeraren aurretik"
+# navigator_plugin_assistant/settings_page/settings_page.nml:76
+"API ~k~ey..." = "API ga~k~oa..."
+# navigator_plugin_assistant/__init__.py:71
+"Assistant: explain" = "Laguntzailea: azaldu"
+# navigator_plugin_assistant/__init__.py:72
+"Assistant: summari~z~e" = "Laguntzailea: la~b~urtu"
+# navigator_plugin_assistant/__init__.py:45
+"No file is under the cursor" = "Ez dago fitxategirik kurtsorean"
+# navigator_plugin_assistant/__init__.py:96, navigator_plugin_assistant/actions.py:38, navigator_plugin_assistant/actions.py:46 ...
+"Assistant" = "Laguntzailea"
+# navigator_plugin_assistant/__init__.py:97
+"~E~xplain this file" = "~A~zaldu fitxategi hau"
+# navigator_plugin_assistant/__init__.py:98
+"~S~ummarise this file" = "~L~aburtu fitxategi hau"
+# navigator_plugin_assistant/__init__.py:99
+"~C~ommand from description..." = "~K~omandoa deskribapenetik..."
+# navigator_plugin_assistant/__init__.py:106
+"S~u~ggest message (Assistant)..." = "~I~radoki mezua (Laguntzailea)..."
+# navigator_plugin_assistant/actions.py:45
+"{what} will be sent to Anthropic's {model}. Go on?" = "{what} Anthropic-en {model} ereduari bidaliko zaio. Jarraitu?"
+# navigator_plugin_assistant/actions.py:139
+"*The answer was cut short.*" = "*Erantzuna moztuta geratu da.*"
+# navigator_plugin_assistant/actions.py:168
+"Asking for a command" = "Komando bat eskatzen"
+# navigator_plugin_assistant/actions.py:196
+"Nothing is staged" = "Ez dago ezer indizean"
+# navigator_plugin_assistant/actions.py:207
+"Writing a commit message" = "Commit mezua idazten"
+# navigator_plugin_assistant/actions.py:111
+"{name} is bigger than {limit} KiB. Send only its first {limit} KiB?" = "{name} {limit} KiB baino handiagoa da. Lehen {limit} KiB-ak bakarrik bidali?"
+# navigator_plugin_assistant/actions.py:119
+"Only the first {limit} KiB of the file are sent." = "Fitxategiaren lehen {limit} KiB-ak bakarrik bidaltzen dira."
+# navigator_plugin_assistant/actions.py:123
+"Summarising {name}" = "{name} laburtzen"
+# navigator_plugin_assistant/actions.py:123
+"Explaining {name}" = "{name} azaltzen"
+# navigator_plugin_assistant/actions.py:160
+"What you typed, the directory's path and the name of your shell" = "Idatzi duzuna, karpetaren bidea eta zure shell-aren izena"
+# navigator_plugin_assistant/actions.py:178
+"Not run: read it, then press Enter" = "Ez da exekutatu: irakurri eta sakatu Enter"
+# navigator_plugin_assistant/actions.py:199
+"The staged changes are bigger than {limit} KiB. Send only their first {limit} KiB?" = "Indizeko aldaketak {limit} KiB baino handiagoak dira. Lehen {limit} KiB-ak bakarrik bidali?"
+# navigator_plugin_assistant/actions.py:108
+"{name} is not a text file" = "{name} ez da testu-fitxategia"
+# navigator_plugin_assistant/actions.py:173
+"No single command came back:" = "Ez da komando bakar bat itzuli:"
+# navigator_plugin_assistant/actions.py:156, navigator_plugin_assistant/commands.py:23
+"Command from description" = "Komandoa deskribapenetik"
+# navigator_plugin_assistant/actions.py:157
+"~W~hat should the command do?" = "~Z~er egin behar du komandoak?"
+# navigator_plugin_assistant/actions.py:115
+"{name} ({size} bytes)" = "{name} ({size} byte)"
+# navigator_plugin_assistant/actions.py:203
+"The staged changes ({size} bytes)" = "Indizeko aldaketak ({size} byte)"
+# navigator_plugin_assistant/client.py:42
+"The anthropic package is not installed: pip install anthropic" = "anthropic paketea ez dago instalatuta: pip install anthropic"
+# navigator_plugin_assistant/client.py:117, navigator_plugin_assistant/client.py:115
+"The answer was not what was asked for" = "Erantzuna ez zen eskatutakoa"
+# navigator_plugin_assistant/client.py:82
+"Anthropic refused the API key: set one in Options > Settings > Assistant" = "Anthropic-ek API gakoa baztertu du: ezarri bat Aukerak > Ezarpenak > Laguntzailea atalean"
+# navigator_plugin_assistant/client.py:104
+"The model declined to answer." = "Ereduak ez du erantzun nahi izan."
+# navigator_plugin_assistant/client.py:99
+"No API key: set one in Options > Settings > Assistant" = "Ez dago API gakorik: ezarri bat Aukerak > Ezarpenak > Laguntzailea atalean"
+# navigator_plugin_assistant/client.py:84
+"The API key may not use {model}" = "API gakoak ezin du {model} erabili"
+# navigator_plugin_assistant/client.py:87
+"Too many requests: try again in {seconds} seconds" = "Eskaera gehiegi: saiatu berriro {seconds} segundo barru"
+# navigator_plugin_assistant/client.py:90
+"Anthropic did not take the request: {reason}" = "Anthropic-ek ez du eskaera onartu: {reason}"
+# navigator_plugin_assistant/client.py:92
+"Anthropic's service failed ({status}): try again later" = "Anthropic-en zerbitzuak huts egin du ({status}): saiatu geroago"
+# navigator_plugin_assistant/client.py:95
+"Anthropic's service cannot be reached: {reason}" = "Ezin da Anthropic-en zerbitzura iritsi: {reason}"
+# navigator_plugin_assistant/commands.py:11
+"Explain this file" = "Azaldu fitxategia"
+# navigator_plugin_assistant/commands.py:17
+"Summarise this file" = "Laburtu fitxategia"
+# navigator_plugin_assistant/settings_page/settings_page.py:28
+"No key: the SDK's own login is used, if there is one" = "Gakorik ez: SDK-aren saio-hasiera erabiltzen da, baldin badago"
+# navigator_plugin_assistant/settings_page/settings_page.py:25
+"The key is in the keyring" = "Gakoa gako-sortan dago"
+# navigator_plugin_assistant/settings_page/settings_page.py:26
+"The key is ANTHROPIC_API_KEY's" = "Gakoa ANTHROPIC_API_KEY-rena da"
+# navigator_plugin_assistant/settings_page/settings_page.py:27
+"The key is in navigator.ini, as plain text" = "Gakoa navigator.ini-n dago, testu arrunt gisa"
+# navigator_plugin_assistant/settings_page/settings_page.py:40
+"Anthropic API key (empty: none)" = "Anthropic API gakoa (hutsik: bat ere ez)"
+# navigator_plugin_assistant/settings_page/settings_page.py:41, navigator_plugin_assistant/settings_page/settings_page.py:49
+"API key" = "API gakoa"
+# navigator_plugin_assistant/settings_page/settings_page.py:49
+"The keyring would not keep it: {reason}" = "Gako-sortak ez du gorde: {reason}"

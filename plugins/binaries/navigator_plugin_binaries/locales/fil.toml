@@ -1,0 +1,124 @@
+[meta]
+name = "Filipino"
+
+[strings]
+# navigator_plugin_binaries/settings_page/settings_page.nml:22
+"~F~3 opens an executable's information" = "Binubuksan ng ~F~3 ang impormasyon ng executable"
+# navigator_plugin_binaries/settings_page/settings_page.nml:30
+"~S~hortest string" = "Pinakamaikling ~s~tring"
+# navigator_plugin_binaries/settings_page/settings_page.nml:41
+"~M~ost strings listed" = "Pinaka~m~araming string na ililista"
+# navigator_plugin_binaries/__init__.py:106
+"~B~inary information" = "Impormasyon ng ~b~inary"
+# navigator_plugin_binaries/__init__.py:53
+"Reading file" = "Binabasa ang file"
+# navigator_plugin_binaries/__init__.py:89
+"Binary information" = "Impormasyon ng binary"
+# navigator_plugin_binaries/elf.py:220, navigator_plugin_binaries/elf.py:223, navigator_plugin_binaries/macho.py:156 ...
+"Header" = "Header"
+# navigator_plugin_binaries/elf.py:221
+"Program headers" = "Mga program header"
+# navigator_plugin_binaries/elf.py:230, navigator_plugin_binaries/macho.py:120, navigator_plugin_binaries/pe.py:158
+"Sections" = "Mga section"
+# navigator_plugin_binaries/elf.py:231
+"Dynamic" = "Dynamic"
+# navigator_plugin_binaries/elf.py:232
+"Dynamic symbols" = "Mga dynamic symbol"
+# navigator_plugin_binaries/elf.py:233, navigator_plugin_binaries/macho.py:167, navigator_plugin_binaries/macho.py:169
+"Symbols" = "Mga simbolo"
+# navigator_plugin_binaries/elf.py:68, navigator_plugin_binaries/macho.py:59
+"Class" = "Class"
+# navigator_plugin_binaries/elf.py:69
+"Byte order" = "Byte order"
+# navigator_plugin_binaries/elf.py:70
+"OS/ABI" = "OS/ABI"
+# navigator_plugin_binaries/elf.py:71, navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97 ...
+"Type" = "Uri"
+# navigator_plugin_binaries/elf.py:72, navigator_plugin_binaries/pe.py:53
+"Machine" = "Makina"
+# navigator_plugin_binaries/elf.py:73, navigator_plugin_binaries/macho.py:91, navigator_plugin_binaries/pe.py:71
+"Entry point" = "Entry point"
+# navigator_plugin_binaries/elf.py:74, navigator_plugin_binaries/elf.py:99, navigator_plugin_binaries/macho.py:60 ...
+"Flags" = "Mga flag"
+# navigator_plugin_binaries/elf.py:223
+"Interpreter" = "Interpreter"
+# navigator_plugin_binaries/elf.py:69
+"little-endian" = "little-endian"
+# navigator_plugin_binaries/elf.py:69
+"big-endian" = "big-endian"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/macho.py:119, navigator_plugin_binaries/pe.py:140 ...
+"Name" = "Pangalan"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:119 ...
+"Address" = "Address"
+# navigator_plugin_binaries/elf.py:227, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:120 ...
+"Offset" = "Offset"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:120
+"File size" = "Laki ng file"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:119
+"Memory size" = "Laki sa memory"
+# navigator_plugin_binaries/elf.py:100
+"Alignment" = "Alignment"
+# navigator_plugin_binaries/elf.py:201, navigator_plugin_binaries/macho.py:136
+"undefined" = "hindi tinukoy"
+# navigator_plugin_binaries/macho.py:59
+"CPU" = "CPU"
+# navigator_plugin_binaries/macho.py:159, navigator_plugin_binaries/macho.py:162
+"Load commands" = "Mga load command"
+# navigator_plugin_binaries/macho.py:75
+"Command" = "Utos"
+# navigator_plugin_binaries/macho.py:79, navigator_plugin_binaries/macho.py:85, navigator_plugin_binaries/tree.py:70
+"Path" = "Path"
+# navigator_plugin_binaries/macho.py:164
+"Segments" = "Mga segment"
+# navigator_plugin_binaries/macho.py:166, navigator_plugin_binaries/tree.py:85
+"Run paths" = "Mga run path"
+# navigator_plugin_binaries/macho.py:89
+"UUID" = "UUID"
+# navigator_plugin_binaries/macho.py:94
+"Platform" = "Platform"
+# navigator_plugin_binaries/macho.py:95
+"Minimum OS" = "Pinakamababang OS"
+# navigator_plugin_binaries/pe.py:159
+"Imports" = "Mga import"
+# navigator_plugin_binaries/pe.py:160
+"Exports" = "Mga export"
+# navigator_plugin_binaries/pe.py:54
+"Time stamp" = "Time stamp"
+# navigator_plugin_binaries/pe.py:56
+"Characteristics" = "Mga katangian"
+# navigator_plugin_binaries/pe.py:141
+"Functions" = "Mga function"
+# navigator_plugin_binaries/pe.py:141
+"Exported names" = "Mga na-export na pangalan"
+# navigator_plugin_binaries/pe.py:63, navigator_plugin_binaries/tree.py:70
+"Format" = "Format"
+# navigator_plugin_binaries/pe.py:72
+"Image base" = "Image base"
+# navigator_plugin_binaries/pe.py:73
+"Subsystem" = "Subsystem"
+# navigator_plugin_binaries/pe.py:74
+"DLL characteristics" = "Mga katangian ng DLL"
+# navigator_plugin_binaries/pe.py:76
+"Runtime" = "Runtime"
+# navigator_plugin_binaries/pe.py:88
+"Virtual size" = "Virtual na laki"
+# navigator_plugin_binaries/pe.py:120
+"ordinal {number}" = "ordinal {number}"
+# navigator_plugin_binaries/settings.py:14
+"Binaries" = "Mga binary"
+# navigator_plugin_binaries/tree.py:70
+"File" = "File"
+# navigator_plugin_binaries/tree.py:69
+"Not an ELF, PE or Mach-O file" = "Hindi ELF, PE o Mach-O na file"
+# navigator_plugin_binaries/tree.py:116
+"Problems" = "Mga problema"
+# navigator_plugin_binaries/tree.py:46
+"not found" = "hindi nakita"
+# navigator_plugin_binaries/tree.py:80, navigator_plugin_binaries/tree.py:91, navigator_plugin_binaries/tree.py:109 ...
+"Needed libraries" = "Mga kailangang library"
+# navigator_plugin_binaries/tree.py:114
+"Strings" = "Mga string"
+# navigator_plugin_binaries/tree.py:83
+"All libraries loaded" = "Na-load ang lahat ng library"
+# navigator_plugin_binaries/tree.py:103
+"Architectures" = "Mga arkitektura"

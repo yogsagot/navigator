@@ -1,0 +1,124 @@
+[meta]
+name = "Euskara"
+
+[strings]
+# navigator_plugin_binaries/settings_page/settings_page.nml:22
+"~F~3 opens an executable's information" = "~F~3-k exekutagarri baten informazioa irekitzen du"
+# navigator_plugin_binaries/settings_page/settings_page.nml:30
+"~S~hortest string" = "Kate ~l~aburrena"
+# navigator_plugin_binaries/settings_page/settings_page.nml:41
+"~M~ost strings listed" = "~Z~errendatutako kate gehienez"
+# navigator_plugin_binaries/__init__.py:106
+"~B~inary information" = "~B~itar-informazioa"
+# navigator_plugin_binaries/__init__.py:53
+"Reading file" = "Fitxategia irakurtzen"
+# navigator_plugin_binaries/__init__.py:89
+"Binary information" = "Bitar-informazioa"
+# navigator_plugin_binaries/elf.py:220, navigator_plugin_binaries/elf.py:223, navigator_plugin_binaries/macho.py:156 ...
+"Header" = "Goiburua"
+# navigator_plugin_binaries/elf.py:221
+"Program headers" = "Programaren goiburuak"
+# navigator_plugin_binaries/elf.py:230, navigator_plugin_binaries/macho.py:120, navigator_plugin_binaries/pe.py:158
+"Sections" = "Atalak"
+# navigator_plugin_binaries/elf.py:231
+"Dynamic" = "Dinamikoa"
+# navigator_plugin_binaries/elf.py:232
+"Dynamic symbols" = "Ikur dinamikoak"
+# navigator_plugin_binaries/elf.py:233, navigator_plugin_binaries/macho.py:167, navigator_plugin_binaries/macho.py:169
+"Symbols" = "Ikurrak"
+# navigator_plugin_binaries/elf.py:68, navigator_plugin_binaries/macho.py:59
+"Class" = "Klasea"
+# navigator_plugin_binaries/elf.py:69
+"Byte order" = "Byte-ordena"
+# navigator_plugin_binaries/elf.py:70
+"OS/ABI" = "OS/ABI"
+# navigator_plugin_binaries/elf.py:71, navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97 ...
+"Type" = "Mota"
+# navigator_plugin_binaries/elf.py:72, navigator_plugin_binaries/pe.py:53
+"Machine" = "Makina"
+# navigator_plugin_binaries/elf.py:73, navigator_plugin_binaries/macho.py:91, navigator_plugin_binaries/pe.py:71
+"Entry point" = "Sarrera-puntua"
+# navigator_plugin_binaries/elf.py:74, navigator_plugin_binaries/elf.py:99, navigator_plugin_binaries/macho.py:60 ...
+"Flags" = "Banderak"
+# navigator_plugin_binaries/elf.py:223
+"Interpreter" = "Interpretatzailea"
+# navigator_plugin_binaries/elf.py:69
+"little-endian" = "little-endian"
+# navigator_plugin_binaries/elf.py:69
+"big-endian" = "big-endian"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/macho.py:119, navigator_plugin_binaries/pe.py:140 ...
+"Name" = "Izena"
+# navigator_plugin_binaries/elf.py:226, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:119 ...
+"Address" = "Helbidea"
+# navigator_plugin_binaries/elf.py:227, navigator_plugin_binaries/elf.py:97, navigator_plugin_binaries/macho.py:120 ...
+"Offset" = "Desplazamendua"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:120
+"File size" = "Fitxategi-tamaina"
+# navigator_plugin_binaries/elf.py:98, navigator_plugin_binaries/macho.py:119
+"Memory size" = "Memoria-tamaina"
+# navigator_plugin_binaries/elf.py:100
+"Alignment" = "Lerrokatzea"
+# navigator_plugin_binaries/elf.py:201, navigator_plugin_binaries/macho.py:136
+"undefined" = "definitu gabea"
+# navigator_plugin_binaries/macho.py:59
+"CPU" = "CPU"
+# navigator_plugin_binaries/macho.py:159, navigator_plugin_binaries/macho.py:162
+"Load commands" = "Karga-komandoak"
+# navigator_plugin_binaries/macho.py:75
+"Command" = "Komandoa"
+# navigator_plugin_binaries/macho.py:79, navigator_plugin_binaries/macho.py:85, navigator_plugin_binaries/tree.py:70
+"Path" = "Bide-izena"
+# navigator_plugin_binaries/macho.py:164
+"Segments" = "Segmentuak"
+# navigator_plugin_binaries/macho.py:166, navigator_plugin_binaries/tree.py:85
+"Run paths" = "Exekuzio-bideak"
+# navigator_plugin_binaries/macho.py:89
+"UUID" = "UUID"
+# navigator_plugin_binaries/macho.py:94
+"Platform" = "Plataforma"
+# navigator_plugin_binaries/macho.py:95
+"Minimum OS" = "Gutxieneko OS"
+# navigator_plugin_binaries/pe.py:159
+"Imports" = "Inportazioak"
+# navigator_plugin_binaries/pe.py:160
+"Exports" = "Esportazioak"
+# navigator_plugin_binaries/pe.py:54
+"Time stamp" = "Denbora-zigilua"
+# navigator_plugin_binaries/pe.py:56
+"Characteristics" = "Ezaugarriak"
+# navigator_plugin_binaries/pe.py:141
+"Functions" = "Funtzioak"
+# navigator_plugin_binaries/pe.py:141
+"Exported names" = "Esportatutako izenak"
+# navigator_plugin_binaries/pe.py:63, navigator_plugin_binaries/tree.py:70
+"Format" = "Formatua"
+# navigator_plugin_binaries/pe.py:72
+"Image base" = "Irudiaren oinarria"
+# navigator_plugin_binaries/pe.py:73
+"Subsystem" = "Azpisistema"
+# navigator_plugin_binaries/pe.py:74
+"DLL characteristics" = "DLL ezaugarriak"
+# navigator_plugin_binaries/pe.py:76
+"Runtime" = "Exekuzio-ingurunea"
+# navigator_plugin_binaries/pe.py:88
+"Virtual size" = "Tamaina birtuala"
+# navigator_plugin_binaries/pe.py:120
+"ordinal {number}" = "{number}. ordinala"
+# navigator_plugin_binaries/settings.py:14
+"Binaries" = "Bitarrak"
+# navigator_plugin_binaries/tree.py:70
+"File" = "Fitxategia"
+# navigator_plugin_binaries/tree.py:69
+"Not an ELF, PE or Mach-O file" = "Ez da ELF, PE edo Mach-O fitxategia"
+# navigator_plugin_binaries/tree.py:116
+"Problems" = "Arazoak"
+# navigator_plugin_binaries/tree.py:46
+"not found" = "ez da aurkitu"
+# navigator_plugin_binaries/tree.py:80, navigator_plugin_binaries/tree.py:91, navigator_plugin_binaries/tree.py:109 ...
+"Needed libraries" = "Behar diren liburutegiak"
+# navigator_plugin_binaries/tree.py:114
+"Strings" = "Kateak"
+# navigator_plugin_binaries/tree.py:83
+"All libraries loaded" = "Kargatutako liburutegi guztiak"
+# navigator_plugin_binaries/tree.py:103
+"Architectures" = "Arkitekturak"

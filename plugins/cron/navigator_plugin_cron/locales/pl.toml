@@ -1,0 +1,72 @@
+[meta]
+name = "Polski"
+
+[strings]
+# navigator_plugin_cron/cron_window/cron_window.nml:17, navigator_plugin_cron/__init__.py:82, navigator_plugin_cron/__init__.py:79 ...
+"Cron Jobs and Timers" = "Zadania cron i timery"
+# navigator_plugin_cron/cron_window/cron_window.nml:55
+"~N~ew" = "~N~owy"
+# navigator_plugin_cron/cron_window/cron_window.nml:65, navigator_plugin_cron/cron_window/cron_window.nml:109
+"~E~dit" = "~E~dytuj"
+# navigator_plugin_cron/cron_window/cron_window.nml:76, navigator_plugin_cron/cron_window/cron_window.nml:110
+"~L~og" = "~D~ziennik"
+# navigator_plugin_cron/cron_window/cron_window.nml:86
+"~R~un now" = "~U~ruchom teraz"
+# navigator_plugin_cron/cron_window/cron_window.nml:104
+"~C~ron" = "~C~ron"
+# navigator_plugin_cron/cron_window/cron_window.nml:106
+"~R~e-read" = "Odśw~i~eż"
+# navigator_plugin_cron/cron_window/cron_window.nml:108
+"~N~ew job..." = "~N~owe zadanie..."
+# navigator_plugin_cron/cron_window/cron_window.nml:111
+"R~u~n now" = "Ur~u~chom teraz"
+# navigator_plugin_cron/__init__.py:34
+"The crontab command is not installed" = "Polecenie crontab nie jest zainstalowane"
+# navigator_plugin_cron/__init__.py:37
+"crontab failed" = "crontab zawiódł"
+# navigator_plugin_cron/__init__.py:63
+"Cron ~j~obs and timers..." = "Cronta~b~ i timery..."
+# navigator_plugin_cron/__init__.py:82
+"Crontab installed" = "Zainstalowano crontab"
+# navigator_plugin_cron/__init__.py:80
+"cron did not take the crontab:\n{reason}" = "cron nie przyjął crontaba:\n{reason}"
+# navigator_plugin_cron/commands.py:11
+"Cron jobs and timers" = "Zadania cron i timery"
+# navigator_plugin_cron/commands.py:17
+"Edit crontab" = "Edytuj crontab"
+# navigator_plugin_cron/commands.py:23
+"New cron job" = "Nowe zadanie cron"
+# navigator_plugin_cron/commands.py:29
+"Timer's journal" = "Dziennik timera"
+# navigator_plugin_cron/commands.py:35, navigator_plugin_cron/cron_window/cron_window.py:172, navigator_plugin_cron/cron_window/cron_window.py:161
+"Run now" = "Uruchom teraz"
+# navigator_plugin_cron/cron_list.py:30
+"Schedule" = "Harmonogram"
+# navigator_plugin_cron/cron_list.py:30
+"User" = "Użytk."
+# navigator_plugin_cron/cron_list.py:30
+"From" = "Źródło"
+# navigator_plugin_cron/cron_list.py:30
+"Command" = "Polecenie"
+# navigator_plugin_cron/cron_list.py:34
+"timer" = "timer"
+# navigator_plugin_cron/cron_list.py:36
+"(yours)" = "(twój)"
+# navigator_plugin_cron/cron_list.py:50
+"Last run: {when}" = "Ostatnio: {when}"
+# navigator_plugin_cron/cron_window/cron_window.py:60
+"Reading..." = "Odczyt..."
+# navigator_plugin_cron/cron_window/cron_window.py:80
+"{n} timer" = ["{n} timer", "{n} timery", "{n} timerów"]
+# navigator_plugin_cron/cron_window/cron_window.py:79
+"{n} cron job" = ["{n} zadanie cron", "{n} zadania cron", "{n} zadań cron"]
+# navigator_plugin_cron/cron_window/cron_window.py:147
+"cron writes what its jobs do to the system log, or mails it to their user" = "cron zapisuje wyniki zadań w dzienniku systemowym lub wysyła je pocztą do ich użytkownika"
+# navigator_plugin_cron/cron_window/cron_window.py:161
+"On the command line: read it, then press Enter" = "W wierszu poleceń: przeczytaj, potem naciśnij Enter"
+# navigator_plugin_cron/cron_window/cron_window.py:172
+"{unit} started" = "Uruchomiono {unit}"
+# navigator_plugin_cron/cron_window/cron_window.py:126
+"{unit} is a systemd unit: edit it in Utilities > Services (F4)" = "{unit} to jednostka systemd: edytuj ją w Narzędzia > Usługi (F4)"
+# navigator_plugin_cron/cron_window/cron_window.py:167
+"{unit} could not be started: {reason}" = "Nie można uruchomić {unit}: {reason}"

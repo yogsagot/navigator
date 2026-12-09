@@ -1,0 +1,50 @@
+[meta]
+name = "Беларуская"
+
+[strings]
+# navigator_plugin_vaults/__init__.py:40
+"Vaults" = "Сейфы"
+# navigator_plugin_vaults/__init__.py:242, navigator_plugin_vaults/__init__.py:276, navigator_plugin_vaults/commands.py:17
+"Lock vault" = "Закрыць сейф"
+# navigator_plugin_vaults/__init__.py:80
+"En~c~rypted vaults" = "Зашыфраваныя ~с~ейфы"
+# navigator_plugin_vaults/__init__.py:81
+"~O~pen vault..." = "~А~дкрыць сейф..."
+# navigator_plugin_vaults/__init__.py:82
+"~L~ock vault" = "~З~акрыць сейф"
+# navigator_plugin_vaults/__init__.py:83
+"Lock ~a~ll" = "Закрыць ~у~се"
+# navigator_plugin_vaults/__init__.py:133
+"Put the cursor on a vault, or go into its directory" = "Пастаўце курсор на сейф або зайдзіце ў яго тэчку"
+# navigator_plugin_vaults/__init__.py:140
+"No vault is open" = "Няма адкрытых сейфаў"
+# navigator_plugin_vaults/__init__.py:284
+"Locked" = "Закрыта"
+# navigator_plugin_vaults/__init__.py:154
+"Open vault..." = "Адкрыць сейф..."
+# navigator_plugin_vaults/__init__.py:210
+"Opened at {where}" = "Адкрыта ў {where}"
+# navigator_plugin_vaults/__init__.py:146
+"Vault: {name}" = "Сейф: {name}"
+# navigator_plugin_vaults/__init__.py:186
+"Wrong password for {name}. Try again:" = "Няправільны пароль для {name}. Паспрабуйце зноў:"
+# navigator_plugin_vaults/__init__.py:187
+"Password of {name}:" = "Пароль {name}:"
+# navigator_plugin_vaults/__init__.py:188, navigator_plugin_vaults/__init__.py:201, navigator_plugin_vaults/commands.py:11
+"Open vault" = "Адкрыць сейф"
+# navigator_plugin_vaults/__init__.py:196
+"Opening vault" = "Адкрыццё сейфа"
+# navigator_plugin_vaults/__init__.py:276
+"Cannot lock {name}: {reason}" = "Немагчыма закрыць {name}: {reason}"
+# navigator_plugin_vaults/__init__.py:201
+"Cannot open {name}: {reason}" = "Немагчыма адкрыць {name}: {reason}"
+# navigator_plugin_vaults/commands.py:23
+"Lock all vaults" = "Закрыць усе"
+# navigator_plugin_vaults/tools.py:67
+"Opening a {kind} vault needs the {program} command (package {package})" = "Для адкрыцця сейфа {kind} патрэбна каманда {program} (пакет {package})"
+# navigator_plugin_vaults/tools.py:70
+"Opening a {kind} vault needs FUSE (package fuse3)" = "Для адкрыцця сейфа {kind} патрэбны FUSE (пакет fuse3)"
+# navigator_plugin_vaults/tools.py:82
+"failed ({status})" = "памылка ({status})"
+# navigator_plugin_vaults/tools.py:95
+"{path} holds no cryfs.config" = "У {path} няма cryfs.config"

@@ -1,0 +1,34 @@
+[meta]
+name = "Magyar"
+
+[strings]
+# navigator_plugin_backups/__init__.py:73
+"Open as ~b~ackup repository" = "Megnyitás ~b~iztonsági mentés tárolójaként"
+# navigator_plugin_backups/__init__.py:91, navigator_plugin_backups/__init__.py:93
+"restic repository" = "restic-tároló"
+# navigator_plugin_backups/__init__.py:92
+"r~e~stic repository..." = "r~e~stic-tároló..."
+# navigator_plugin_backups/__init__.py:95, navigator_plugin_backups/__init__.py:97
+"borg repository" = "borg-tároló"
+# navigator_plugin_backups/__init__.py:96
+"b~o~rg repository..." = "b~o~rg-tároló..."
+# navigator_plugin_backups/__init__.py:50
+"~R~epository" = "~T~ároló"
+# navigator_plugin_backups/borg.py:34
+"Reading borg repositories needs the borg command (borgbackup)" = "A borg-tárolók olvasásához a borg parancs kell (borgbackup)"
+# navigator_plugin_backups/borg.py:114
+"Not in the archive" = "Nincs az archívumban"
+# navigator_plugin_backups/borg.py:65
+"borg failed ({status})" = "A borg hibát adott ({status})"
+# navigator_plugin_backups/drive.py:216
+"A link inside a backup is not followed" = "A biztonsági mentésen belüli hivatkozás nem követhető"
+# navigator_plugin_backups/drive.py:86
+"The {program} command is not installed" = "A(z) {program} parancs nincs telepítve"
+# navigator_plugin_backups/drive.py:157
+"No snapshot {name}" = "Nincs ilyen pillanatkép: {name}"
+# navigator_plugin_backups/restic.py:35
+"Reading restic repositories needs the restic command" = "A restic-tárolók olvasásához a restic parancs kell"
+# navigator_plugin_backups/restic.py:90
+"Not in the snapshot" = "Nincs a pillanatképben"
+# navigator_plugin_backups/restic.py:52
+"restic failed ({status})" = "A restic hibát adott ({status})"
