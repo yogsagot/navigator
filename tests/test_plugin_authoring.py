@@ -34,12 +34,14 @@ def test_new_writes_a_project_that_checks_clean_and_starts(project, tmp_path):
     seen = []
 
     def look(a):
-        seen.extend(entry.text for entry in a.shell.menu.utilities.entries() if hasattr(entry, "text"))
+        # In Utilities > Plugins, not on Utilities itself: item_for searches the submenus.
+        item = a.shell.menu.utilities.item_for(app.plugins.get("hello").module.ShowHello)
+        seen.append(item.text if item is not None else None)
 
     with Sandbox(tmp_path / "sandbox"):
         app = plugin_app(package)
         run_app(app, [Until(lambda a: a.plugins.get("hello").state == "started"), look])
-    assert "Hello world..." in seen and app.plugins.get("hello").state == "stopped"
+    assert seen == ["Hello world..."] and app.plugins.get("hello").state == "stopped"
 
 
 def test_new_refuses_a_bad_id_and_a_taken_place(tmp_path):

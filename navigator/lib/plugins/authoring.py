@@ -215,10 +215,13 @@ def files_for(plugin_id: str, name: str) -> dict[str, str]:
                     seen = []
 
                     def look(a):
-                        seen.extend(entry.text for entry in a.shell.menu.utilities.entries() if hasattr(entry, "text"))
+                        # Searched through submenus: a plugin's item is in Utilities > Plugins, not on Utilities.
+                        command = a.plugins.get("{plugin_id}").module.Show{cls}
+                        item = a.shell.menu.utilities.item_for(command)
+                        seen.append(item.text if item is not None else None)
 
                     run_app(app, [Until(lambda a: a.plugins.get("{plugin_id}").state == "started"), look])
-                    assert "{name}..." in seen
+                    assert seen == ["{name}..."]
                     assert app.plugins.get("{plugin_id}").state == "stopped"
             ''',
     }

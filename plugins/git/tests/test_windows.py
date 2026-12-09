@@ -132,9 +132,14 @@ def test_the_commands_are_greyed_outside_a_repository_with_the_reason(tmp_path):
                       lambda a: seen.update(enabled=a.command_enabled(ShowGitLog()),
                                             why=a.command_refusal(ShowGitLog())
                                             if hasattr(a, "command_refusal") else ""),
-                      lambda a: seen.update(menu=[getattr(e, "text", "") for e in a.shell.menu.utilities.entries()])])
+                      lambda a: seen.update(menu=[getattr(e, "text", "") for e in plugins_menu(a).entries()])])
     assert seen["enabled"] is False
-    assert "~G~it" in seen["menu"]
+    assert "~G~it" in seen["menu"]  # in Utilities > Plugins: plugins do not add to Utilities itself
+
+
+def plugins_menu(app):
+    """Utilities' Plugins submenu, where every plugin's entries for Utilities are."""
+    return next(e for e in app.shell.menu.utilities.entries() if getattr(e, "plugin_items", False))
 
 
 def test_branches_popup_checks_out_a_branch(repo_dir, tmp_path):
