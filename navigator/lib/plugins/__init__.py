@@ -188,7 +188,7 @@ def _games_submenu(system: Any, game_item: Any) -> Any:
     games.game_items = True
     games.tooltip = tr("Navigator's game, and the games plugins add")
     games.help_topic = getattr(game_item, "help_topic", "")
-    games.add_item(tr("~N~avigator's game"), game_item.command, game_item.key)
+    games.add_item(tr("Navigator's ~g~ame"), game_item.command, game_item.key)
     game_item.hidden = True
     return games
 

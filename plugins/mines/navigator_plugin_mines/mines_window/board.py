@@ -80,14 +80,28 @@ class MinesBoard(Widget):
         self.invalidate()
         return True
 
+    def square_at(self, x: int, y: int) -> tuple[int, int] | None:
+        """The square at *x*, *y* (the board's own cells), or None outside the field."""
+        game = self.game
+        row, col = y - 1, (x - 1) // 2
+        if game is None or x < 1 or not (0 <= row < game.height and 0 <= col < game.width):
+            return None
+        return row, col
+
+    async def on_context_menu(self, event: MouseClickEvent) -> bool:
+        """A right press on a square flagged it (:meth:`on_mouse_click`): the window's right-click menu does not open
+        over it as well.  Off the field, beside it, the menu is the window's as anywhere else."""
+        return self.square_at(event.x, event.y) is not None
+
     async def on_mouse_click(self, event: MouseClickEvent) -> bool:
         await super().on_mouse_click(event)
         game = self.game
         if game is None or event.action != "press" or event.is_wheel:
             return False
-        row, col = event.y - 1, (event.x - 1) // 2
-        if not (0 <= row < game.height and 0 <= col < game.width and event.x >= 1):
+        square = self.square_at(event.x, event.y)
+        if square is None:
             return False
+        row, col = square
         self.focus()
         self.cursor = (row, col)
         if event.button == "left":

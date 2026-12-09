@@ -552,7 +552,7 @@ def test_plugins_share_one_plugins_submenu_and_games_go_under_games(tmp_path):
             def start(app):
                 host = app.plugins.get("{name}").host
                 host.add_menu_item(app.shell.menu.utilities, "~{name[0].upper()}~ool {name}", Tool{name.title()})
-                host.add_game("{name.title()} ~g~ame", Game{name.title()})
+                host.add_game("{name.title()} g~a~me" if "{name}" == "one" else "{name.title()} ga~m~e", Game{name.title()})
             """)
     app = navigator(tmp_path)
     app.plugins = Plugins.discover(folder=folder, entry_points=[])
@@ -578,7 +578,7 @@ def test_plugins_share_one_plugins_submenu_and_games_go_under_games(tmp_path):
     assert seen["plugins"] == ["~O~ool one", "~T~ool two"]
     # ≡'s Game gives way to a Games submenu: Navigator's own game first, then the plugins'.
     assert seen["system_tail"] == "~G~ames" and seen["game_hidden"] is True
-    assert seen["games"] == ["~N~avigator's game", "One ~g~ame", "Two ~g~ame"]
+    assert seen["games"] == ["Navigator's ~g~ame", "One g~a~me", "Two ga~m~e"]
     # Stopped: the submenu and its line go with the last plugin's item, the games with theirs.
     utilities = app.shell.menu.utilities
     assert not any(getattr(e, "plugin_items", False) or getattr(e, "plugin_items_line", False)

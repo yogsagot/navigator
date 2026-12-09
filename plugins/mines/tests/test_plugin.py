@@ -80,3 +80,47 @@ def test_win_by_keys_and_clicks_then_lose(tmp_path):
     assert seen["scores_title"] == "Best Times: 5×5, 1 mine"
     assert seen["lines"][0] == ["~Ann~", "~0:42~"]
     assert seen["lost"] == (True, "Boom!  F2 plays again")
+
+
+def test_a_right_click_on_a_square_flags_it_and_opens_no_menu(tmp_path):
+    from navkit.events import MouseClickEvent
+
+    from navigator_plugin_mines.commands import PlayMines
+    from navigator_plugin_mines.game import FLAGGED, Minefield, Size
+    from navml.widgets.menu.popup_menu import PopupMenu
+
+    def menu(a):
+        return next((child for child in a.root.children if isinstance(child, PopupMenu)), None)
+
+    def on_screen(widget, x, y):
+        while widget is not None:
+            x, y, widget = x + widget.x, y + widget.y, widget.parent
+        return x, y
+
+    seen: dict = {}
+    with Sandbox(tmp_path / "sandbox"):
+        app = plugin_app(PACKAGE, size=(100, 40), directory=tmp_path)
+
+        def small(a):
+            game = Minefield(Size(5, 5, 1), random.Random(0))
+            game.mines, game.started = {(0, 0)}, True
+            _window(a).new_game(game=game)
+
+        def right_press_on_a_square(a):
+            x, y = on_screen(_window(a).board, 1 + 2 * 2, 1 + 1)  # the square at row 1, column 2
+            a.post_event(MouseClickEvent(x=x, y=y, button="right", action="press"))
+
+        def look(a):
+            seen["state"] = _window(a).board.game.state.get((1, 2))
+            seen["menu"] = menu(a)
+
+        def right_press_beside_the_field(a):
+            board = _window(a).board
+            x, y = on_screen(board, board.width - 1, board.height - 1)  # inside the board, off the squares
+            a.post_event(MouseClickEvent(x=x, y=y, button="right", action="press"))
+
+        run_app(app, [lambda a: a.spawn(a.run_command(PlayMines())), Until(lambda a: _window(a) is not None), small,
+                      right_press_on_a_square, Until(lambda a: _window(a).board.game.state.get((1, 2)) == FLAGGED),
+                      look, right_press_beside_the_field, Until(lambda a: menu(a) is not None),
+                      lambda a: menu(a).close(None)])
+    assert seen["state"] == FLAGGED and seen["menu"] is None
