@@ -8,10 +8,12 @@ from navml.widgets.dialog.static_text import StaticText
 #: will, and what can be done to each.  Not DN's, which had no plugins; laid
 #: out as *Saved links* is, the list on the left and the buttons down the
 #: right.  What a button does is written at once and takes effect when
-#: Navigator restarts -- *Restart now* does that, keeping the desktop.
+#: Navigator restarts -- *Restart now* does that, keeping the desktop.  As
+#: large as the screen allows; under the list, a failed plugin's reason
+#: first, and *Why...* shows it whole, with the report errors.log has.
 PluginsDialog(Dialog):
-    modal_width: 76
-    modal_height: 21
+    modal_width: max(76, min(parent.width - 4, 120)) if parent is not None else 76
+    modal_height: max(21, min(parent.height - 2, 36)) if parent is not None else 21
     title: "Plugins"
     help_topic: "plugins.md"
     buttons: "none"
@@ -19,7 +21,7 @@ PluginsDialog(Dialog):
     #: Whether the first button enables the focused plugin (else it disables it).
     property toggle_enables: False
 
-    buttons_row: (toggle, uninstall, install, catalogue, configure, restart, done)
+    buttons_row: (toggle, uninstall, install, catalogue, configure, why, restart, done)
 
     Label:
         id: plugins_caption
@@ -31,90 +33,111 @@ PluginsDialog(Dialog):
 
     ListViewer:
         id: plugins
-        x: 2
-        y: 2
-        width: 56
-        height: 12
+        anchors:
+            left: 2
+            right: 18
+            top: 2
+            bottom: 9
 
-    #: The focused plugin: its description, where it comes from, why it failed.
+    #: The focused plugin: why it failed first, then its description and where it comes from.
     StaticText:
         id: about
-        x: 2
-        y: 15
-        width: 56
-        height: 3
+        height: 6
         text: ""
         wrap: True
+        anchors:
+            left: 2
+            right: 18
+            bottom: 2
 
     #: What waits for a restart.
     StaticText:
         id: waiting
-        x: 2
-        y: 18
-        width: 72
         height: 1
         text: ""
+        anchors:
+            left: 2
+            right: 18
+            bottom: 1
 
     Button:
         id: toggle
         text: "~E~nable" if root.toggle_enables else "~D~isable"
-        x: 60
         y: 2
         width: 14
         height: 2
+        anchors:
+            right: 2
         on_click: root.spawn(root.toggle_plugin())
 
     Button:
         id: uninstall
         text: "~R~emove..."
-        x: 60
         y: 4
         width: 14
         height: 2
+        anchors:
+            right: 2
         on_click: root.spawn(root.remove_plugin())
 
     Button:
         id: install
         text: "~I~nstall..."
-        x: 60
         y: 6
         width: 14
         height: 2
+        anchors:
+            right: 2
         on_click: root.spawn(root.install_file())
 
     Button:
         id: catalogue
         text: "Ca~t~alogue..."
-        x: 60
         y: 8
         width: 14
         height: 2
+        anchors:
+            right: 2
         on_click: root.spawn(root.open_catalogue())
 
     Button:
         id: configure
         text: "~S~ettings..."
-        x: 60
         y: 10
         width: 14
         height: 2
+        anchors:
+            right: 2
         on_click: root.close(("settings", root.current_page()))
+
+    #: A failed or left-out plugin: its reason whole, and errors.log's report of it.
+    Button:
+        id: why
+        text: "~W~hy..."
+        y: 12
+        width: 14
+        height: 2
+        anchors:
+            right: 2
+        on_click: root.spawn(root.why_failed())
 
     Button:
         id: restart
         text: "Restart ~n~ow"
-        x: 60
-        y: 13
         width: 14
         height: 2
+        anchors:
+            right: 2
+            bottom: 4
         on_click: root.close(("restart",))
 
     Button:
         id: done
         text: "Close"
         default: True
-        x: 60
-        y: 16
         width: 14
         height: 2
+        anchors:
+            right: 2
+            bottom: 2
         on_click: root.close(None)

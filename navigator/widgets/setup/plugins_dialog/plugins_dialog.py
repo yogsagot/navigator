@@ -102,12 +102,41 @@ class PluginsDialog(Dialog):
         self.uninstall.disabled = row is None or not row.removable
         self.configure.disabled = row is None or not row.settings_page or row.now != "running"
         self.restart.disabled = not any(each.pending for each in self.rows)
+        self.why.disabled = row is None or not self.failure(row)
         if row is None:
             self.about.text = ""
             return
-        lines = [row.description] if row.description else []
-        lines.append(row.error or row.source)
+        # Why it failed comes first: a long description must not push it out of the box.
+        lines = []
+        failure = self.failure(row)
+        if failure:
+            lines.append(failure)
+        if row.description:
+            lines.append(row.description)
+        lines.append(row.source)
         self.about.text = escape_caption("\n".join(lines))
+
+    @staticmethod
+    def failure(row: Row) -> str:
+        """*row*'s failure as said under the list -- *Failed: reason*, or why it is left out -- or ``""``."""
+        if row.now == "failed" or row.next == "failed":
+            return tr("Failed: {reason}").format(reason=row.error or tr("no reason given"))
+        if row.now == "incompatible" or row.next == "incompatible":
+            return tr("Not for this Navigator: {reason}").format(reason=row.error or tr("no reason given"))
+        return ""
+
+    async def why_failed(self) -> None:
+        """*Why...*: the focused plugin's reason, whole, with what errors.log has of it."""
+        from navigator.lib.system import errorlog
+        from navigator.widgets.setup.plugin_report_dialog import PluginReportDialog
+
+        row = self.current
+        if row is None or not self.failure(row):
+            return
+        report = await asyncio.to_thread(errorlog.last_entry, f"plugin {row.id}: ")
+        await PluginReportDialog(row.name, row.error or tr("no reason given"), report,
+                                 errorlog.PATH).execute(self.application)
+        self.plugins.focus()
 
     async def _reread(self) -> None:
         if self._gather is None:

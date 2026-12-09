@@ -104,7 +104,10 @@ def gather(running: Any, settings_path: Path, *, store_base: Path | None = None,
                                 store=[each for each in installed if not each.removing])
     folders = (str(place),)
     pages = {page.owner: page.id for page in added_pages.ADDED_PAGES.values() if page.owner}
-    now = {record.name: record for record in running}
+    # The first record of a name, as ``Plugins.get`` has it: the one that runs.
+    now: dict[str, Any] = {}
+    for record in running:
+        now.setdefault(record.name, record)
     rows: dict[str, Row] = {}
     for record in upcoming:
         manifest = record.manifest

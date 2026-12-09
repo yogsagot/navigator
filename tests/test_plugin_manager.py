@@ -131,6 +131,61 @@ def test_the_box_lists_the_plugins_and_disable_writes_the_settings_file(tmp_path
     assert SETTINGS.extras["plugins"]["disabled"] == "alpha"
 
 
+def test_a_failed_plugins_reason_comes_first_and_why_shows_its_logged_report(tmp_path, monkeypatch):
+    from navigator.lib.system import errorlog
+    from navigator.widgets.shell.commands import PluginManager
+
+    log = tmp_path / "errors.log"
+    monkeypatch.setattr(errorlog, "PATH", log)
+    package = write_plugin(tmp_path / "plugins", "broken", "raise ImportError('libfoo.so.3: cannot open shared object file')\n")
+    # A description long enough to fill the lines under the list by itself.
+    (package / "plugin.toml").write_text((package / "plugin.toml").read_text()
+                                         + 'description = "' + "A very useful plugin. " * 12 + '"\n')
+    app = navigator(tmp_path, loaded(tmp_path))
+    seen = {}
+
+    def look(a):
+        dialog = box(a)
+        seen["row"] = dialog.plugins.items[0]
+        seen["about"] = dialog.about.text
+        seen["why"] = dialog.why.disabled
+        a.spawn(dialog.why_failed())
+
+    def report(a):
+        from navigator.widgets.setup.plugin_report_dialog import PluginReportDialog
+
+        return a.modal if isinstance(a.modal, PluginReportDialog) else None
+
+    def read_report(a):
+        dialog = report(a)
+        seen["title"], seen["summary"] = dialog.title, dialog.summary.text
+        seen["trace"] = "\n".join(dialog.trace.items)
+        seen["logged"] = dialog.logged.text
+        dialog.close(None)
+
+    run_app(app, [lambda a: a.spawn(a.run_command(PluginManager)), Until(lambda a: box(a) is not None), look,
+                  Until(lambda a: report(a) is not None), read_report])
+    assert "Failed" in seen["row"]
+    assert seen["about"].startswith("Failed: loading: ImportError: libfoo.so.3")  # before the description
+    assert seen["why"] is False
+    assert seen["title"] == "Why broken failed" and "libfoo.so.3" in seen["summary"]
+    assert "Traceback (most recent call last)" in seen["trace"] and "while: plugin broken: loading" in seen["trace"]
+    assert str(log) in seen["logged"]
+
+
+def test_the_last_logged_entry_of_a_plugin_is_found(tmp_path):
+    from navigator.lib.system import errorlog
+
+    log = tmp_path / "errors.log"
+    log.write_text("=== 1 nav\nargv: nav\nwhile: plugin git: loading\nTraceback: first\n\n"
+                   "=== 2 nav\nargv: nav\nwhile: plugin tags: starting\nTraceback: tags\n\n"
+                   "=== 3 nav\nargv: nav\nwhile: plugin git: registering\nTraceback: second\n")
+    assert errorlog.last_entry("plugin git: ", log).endswith("Traceback: second")
+    assert errorlog.last_entry("plugin tags: ", log).startswith("=== 2 nav")
+    assert errorlog.last_entry("plugin mines: ", log) == ""
+    assert errorlog.last_entry("plugin git: ", tmp_path / "none.log") == ""
+
+
 def test_remove_asks_twice_and_marks_the_plugin_for_the_next_start(tmp_path):
     from navkit.events import KeyEvent
 

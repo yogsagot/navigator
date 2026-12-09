@@ -38,13 +38,14 @@ Whether the first button enables the focused plugin (else it disables it).
 
 - `plugins_caption`: `Label`
 - `plugins`: `ListViewer`
-- `about`: `StaticText` -- The focused plugin: its description, where it comes from, why it failed.
+- `about`: `StaticText` -- The focused plugin: why it failed first, then its description and where it comes from.
 - `waiting`: `StaticText` -- What waits for a restart.
 - `toggle`: `Button`
 - `uninstall`: `Button`
 - `install`: `Button`
 - `catalogue`: `Button`
 - `configure`: `Button`
+- `why`: `Button` -- A failed or left-out plugin: its reason whole, and errors.log's report of it.
 - `restart`: `Button`
 - `done`: `Button`
 
@@ -110,6 +111,23 @@ def _follow_cursor() -> None
 ```
 
 The cursor moved: the line under the list and the buttons follow (an effect).
+
+#### `PluginsDialog.failure()`
+
+```python
+@staticmethod
+def failure(row: Row) -> str
+```
+
+*row*'s failure as said under the list -- *Failed: reason*, or why it is left out -- or `""`.
+
+#### `PluginsDialog.why_failed()`
+
+```python
+async def why_failed() -> None
+```
+
+*Why...*: the focused plugin's reason, whole, with what errors.log has of it.
 
 #### `PluginsDialog.toggle_plugin()`
 

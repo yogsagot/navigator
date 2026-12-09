@@ -725,15 +725,26 @@ upgrading or removing one adds or removes that directory, which changes
 it.  The others (the current directory under `python -m`, the standard
 library) hold no entry points, and would only miss the cache.
 
+### `_site_packages()`
+
+```python
+def _site_packages() -> list[str]
+```
+
+The `site-packages` / `dist-packages` directories on `sys.path`: where an installed package is.
+
 ### `installed()`
 
 ```python
 def installed(cache: Path | None=None) -> list[_Point]
 ```
 
-The `navigator.plugins` entry points of the installed packages.
-With *cache*, read from it while [`_stamp()`](#_stamp) is what it was, and
-asked of `importlib.metadata` -- and kept there -- when it is not.
+The `navigator.plugins` entry points of the packages installed in Navigator's Python -- its
+`site-packages`, the directories [`_stamp()`](#_stamp) judges by.  Not those of the plugins Navigator installed
+itself: each has its own `lib/`, put on `sys.path` when it is loaded, whose `.dist-info` would
+otherwise be read as a second, pip-installed copy.  With *cache*, read from it while [`_stamp()`](#_stamp) (and
+[`CACHE_FORMAT`](#cache_format)) is what it was, and asked of `importlib.metadata` -- and kept there -- when it
+is not.
 
 ### `_point_manifest()`
 
@@ -790,3 +801,13 @@ START_TIMEOUT = 10.0
 ```
 
 Seconds an `async` `start` or `stop` is given before it is abandoned.
+
+### `CACHE_FORMAT`
+
+```python
+CACHE_FORMAT = 2
+```
+
+What [`installed()`](#installed)'s cache is written as; one of another format is asked again.  2: the points are the
+`site-packages` directories' only (1 took the whole `sys.path`, the store's plugins' own `lib/` among
+them once loaded -- each then listed twice, the second copy failing).

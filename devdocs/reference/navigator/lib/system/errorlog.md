@@ -115,6 +115,16 @@ Add *error* to the log, stamped -- *context*, given, says what was
 being done.  Never raises: it runs on the way down, and a log that
 cannot be written must not hide the failure.
 
+### `last_entry()`
+
+```python
+def last_entry(context: str, path: Path | None=None) -> str
+```
+
+The newest entry in the log (*path*, else [`PATH`](#path)) written while doing *context* -- its `while:`
+line starting so, e.g. `plugin git: ` -- stamp, traceback and all; `""` for none, or no log.  Reads the
+file: on a thread.
+
 ### `_write()`
 
 ```python

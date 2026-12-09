@@ -218,6 +218,16 @@ is why it is at the top level and not under `navigator/`.
   First frame on a pty measured against the commit before the plugin work: 267-283 ms before, 269-280 ms after
   (medians of 9, noise ~15 ms).
   A cached entry point is loaded by `_Point.load` (`module:attr`), without `importlib.metadata`.
+- **Entry points are read from `site-packages` only** (`importlib.metadata.distributions(path=_site_packages())`),
+  the same directories the cache's stamp watches. A store plugin's `lib/` holds its `.dist-info` and goes on
+  `sys.path` when it loads, so reading the whole `sys.path` cached each loaded store plugin as a pip one too; the next
+  start found no package for it and listed it twice, the copy *Failed* (`... is not an installed package`) and, as
+  `overview.gather` took the last record of a name, the real one shown failed as well. Fixed 2026-12-09, with
+  `CACHE_FORMAT` (bump it whenever what the cache holds changes: an old cache with the same stamp would be believed),
+  the taken-id check moved before `_point_manifest`, and `gather` taking the first record of a name, as `get` does.
+- **A failure is said first** under Options > Plugins' list (`PluginsDialog.failure`), and *Why...* opens
+  `PluginReportDialog`: the reason and `errorlog.last_entry("plugin ID: ")`, the traceback the loader's `_fail`
+  logged (context `plugin ID: loading/registering/starting`), read on a thread.
 - **An id is `[a-z][a-z0-9]*`, no `_`** (`manifest.ID`): with one, `pro` would own `plugin_pro_x...`, what `pro_x`
   names, and *Remove with its data* of `pro` would drop `pro_x`'s sections and tables. Found when the purge was written.
 - **Every name a plugin owns is `Host.prefix` (`plugin_<slug>`) or `plugin_<slug>_<x>`** (`Host.own`, `Host._named`):

@@ -106,6 +106,25 @@ def append(error: BaseException, context: str = "") -> None:
             log.write(entry)
 
 
+def last_entry(context: str, path: Path | None = None) -> str:
+    """The newest entry in the log (*path*, else :data:`PATH`) written while doing *context* -- its ``while:``
+    line starting so, e.g. ``plugin git: `` -- stamp, traceback and all; ``""`` for none, or no log.  Reads the
+    file: on a thread."""
+    path = path if path is not None else PATH
+    if path is None:
+        return ""
+    try:
+        text = path.read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return ""
+    for entry in reversed(text.split("\n=== ")):
+        lines = entry.split("\n")
+        if any(line.startswith(f"while: {context}") for line in lines[:4]):
+            entry = entry if entry.startswith("=== ") else "=== " + entry
+            return entry.strip("\n")
+    return ""
+
+
 def _stamp() -> str:
     return datetime.datetime.now().astimezone().isoformat(timespec="seconds")
 

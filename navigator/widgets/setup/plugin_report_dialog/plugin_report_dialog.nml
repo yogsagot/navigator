@@ -1,0 +1,65 @@
+from navml.widgets.dialog.button import Button
+from navml.widgets.dialog.button_row import ButtonRow
+from navml.widgets.dialog.dialog import Dialog
+from navml.widgets.dialog.static_text import StaticText
+from navigator.widgets.shell.error_dialog.trace_list import TraceList
+
+#: Options > Plugins > *Why...*: why a plugin failed or was left out -- the
+#: reason the loader gave, and its whole report from ``errors.log`` when it
+#: wrote one (a failure while importing, registering or starting it: the
+#: traceback).  *Copy* puts all of it on the clipboard.  As the unexpected
+#: failure's box shows a traceback, but nothing here ends Navigator.
+PluginReportDialog(Dialog):
+    modal_width: max(60, min(parent.width - 4, 140)) if parent is not None else 76
+    modal_height: max(16, parent.height - 2) if parent is not None else 20
+    title: "Why the plugin failed"
+    help_topic: "plugins.md#when-a-plugin-fails"
+    buttons: "none"
+    first_focus: close_button
+    buttons_row: (copy, close_button)
+
+    #: The reason, in a line or two.
+    StaticText:
+        id: summary
+        y: 1
+        height: 2
+        anchors:
+            left: 2
+            right: 2
+        wrap: True
+
+    #: The report: errors.log's entry, folded to the width and coloured as a traceback.
+    TraceList:
+        id: trace
+        y: 3
+        height: max(1, parent.height - 9)
+        anchors:
+            left: 2
+            right: 2
+
+    #: Where the report came from, or that there is none.
+    StaticText:
+        id: logged
+        height: 1
+        anchors:
+            left: 2
+            right: 2
+            bottom: 5
+
+    ButtonRow:
+        button_width: 14
+        spacing: 1
+        anchors:
+            left: 0
+            right: 0
+            bottom: 2
+
+        Button:
+            id: copy
+            text: "~C~opy"
+
+        Button:
+            id: close_button
+            text: "Close"
+            default: True
+            on_click: root.close(None)

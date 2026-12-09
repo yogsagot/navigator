@@ -40,6 +40,7 @@ A **group**, not a component -- see *Components come in groups* in
 - [`key_capture_dialog`](key_capture_dialog/README.md) -- Options > Configuration > Key bindings' *Press a key* box.
 - [`palette_file_dialog`](palette_file_dialog/README.md) -- Options > Load palette's file box.
 - [`plugin_catalogue_dialog`](plugin_catalogue_dialog/README.md) -- Options > Plugins > Catalogue: the plugin index's plugins.
+- [`plugin_report_dialog`](plugin_report_dialog/README.md) -- Options > Plugins > *Why...*: a plugin's failure, the reason and the logged report.
 - [`plugins_dialog`](plugins_dialog/README.md) -- Options > Plugins.
 - [`savers_page`](savers_page/README.md) -- Options > Configuration > Screen savers.
 - [`settings_dialog`](settings_dialog/README.md) -- Options > Settings: every setup page behind one row of tabs.

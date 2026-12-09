@@ -110,25 +110,47 @@ def _stamp() -> list[list[Any]]:
     return stamp
 
 
+#: What :func:`installed`'s cache is written as; one of another format is asked again.  2: the points are the
+#: ``site-packages`` directories' only (1 took the whole ``sys.path``, the store's plugins' own ``lib/`` among
+#: them once loaded -- each then listed twice, the second copy failing).
+CACHE_FORMAT = 2
+
+
+def _site_packages() -> list[str]:
+    """The ``site-packages`` / ``dist-packages`` directories on ``sys.path``: where an installed package is."""
+    return [entry for entry in sys.path
+            if os.path.basename(entry.rstrip(os.sep)) in ("site-packages", "dist-packages")]
+
+
 def installed(cache: Path | None = None) -> list[_Point]:
-    """The ``navigator.plugins`` entry points of the installed packages.
-    With *cache*, read from it while :func:`_stamp` is what it was, and
-    asked of :mod:`importlib.metadata` -- and kept there -- when it is not."""
+    """The ``navigator.plugins`` entry points of the packages installed in Navigator's Python -- its
+    ``site-packages``, the directories :func:`_stamp` judges by.  Not those of the plugins Navigator installed
+    itself: each has its own ``lib/``, put on ``sys.path`` when it is loaded, whose ``.dist-info`` would
+    otherwise be read as a second, pip-installed copy.  With *cache*, read from it while :func:`_stamp` (and
+    :data:`CACHE_FORMAT`) is what it was, and asked of :mod:`importlib.metadata` -- and kept there -- when it
+    is not."""
     stamp = _stamp()
     if cache is not None:
         try:
             kept = json.loads(cache.read_text(encoding="utf-8"))
-            if kept.get("stamp") == stamp:
+            if kept.get("format") == CACHE_FORMAT and kept.get("stamp") == stamp:
                 return [_Point(name, value) for name, value in kept["points"]]
-        except (OSError, ValueError, KeyError, TypeError):
+        except (OSError, ValueError, KeyError, TypeError, AttributeError):
             pass
     import importlib.metadata
 
-    points = [_Point(point.name, point.value) for point in importlib.metadata.entry_points(group=GROUP)]
+    points = []
+    seen: set[str] = set()
+    for distribution in importlib.metadata.distributions(path=_site_packages()):
+        for point in distribution.entry_points:
+            if point.group == GROUP and point.name not in seen:
+                seen.add(point.name)
+                points.append(_Point(point.name, point.value))
     if cache is not None:
         try:
             cache.parent.mkdir(parents=True, exist_ok=True)
-            cache.write_text(json.dumps({"stamp": stamp, "points": [[p.name, p.value] for p in points]}),
+            cache.write_text(json.dumps({"format": CACHE_FORMAT, "stamp": stamp,
+                                         "points": [[p.name, p.value] for p in points]}),
                              encoding="utf-8")
         except OSError:
             pass  # a cache that cannot be written is asked again next time
@@ -767,6 +789,12 @@ class Plugins:
         points = installed(cache) if entry_points is None else entry_points
         for point in sorted(points, key=lambda each: each.name):
             record = Record(point.name, f"entry point {point.name} = {point.value}", point=point)
+            if point.name in seen:
+                # Taken before its package is even looked for: one that cannot be found must not stand beside
+                # the plugin that has the id, as a second, failed one.
+                found.problems.append(f"plugin {point.name}: {record.source} is left out, "
+                                      f"{seen[point.name]} has the id")
+                continue
             try:
                 where = _point_manifest(point)
             except ManifestError as error:

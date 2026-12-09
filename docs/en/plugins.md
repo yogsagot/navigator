@@ -18,12 +18,13 @@ runs.
 |---|---|
 | Running | Loaded and working |
 | Off | Disabled; Navigator does not load it |
-| Failed | It raised an error while loading or starting, and was left out. The line under the list says why, and `errors.log` beside Navigator's database has the details |
+| Failed | It raised an error while loading or starting, and was left out. The lines under the list say why, first; [`Why`](#when-a-plugin-fails) shows the whole report |
 | Not for this Navigator | It was written for another version of Navigator, or of its plugin interface, and is not loaded |
 | On after a restart, Off after a restart, Removed after a restart, *version* after a restart | A change that waits for Navigator to start again |
 
-The line under the list describes the plugin under the cursor and says where it comes from: installed by Navigator,
-installed with pip, or a directory in `plugins/` beside `navigator.ini`.
+The lines under the list are about the plugin under the cursor: why it failed or is left out, if it did, then its
+description, then where it comes from: installed by Navigator, installed with pip, or a directory in `plugins/` beside
+`navigator.ini`.
 
 | Button | What it does |
 |---|---|
@@ -32,8 +33,25 @@ installed with pip, or a directory in `plugins/` beside `navigator.ini`.
 | Install | Installs a plugin from a file or an address (see below) |
 | Catalogue | Opens [the catalogue](#the-catalogue) |
 | Settings | Opens the plugin's page of `Options > Settings`, for a running plugin that has one |
+| Why | For a plugin that failed or is left out: [why](#when-a-plugin-fails), in full |
 | Restart now | Starts Navigator again, keeping the windows on the desktop, so the changes take effect. It asks about unsaved texts and work in the background as quitting does |
 | Close | Closes the box. What the buttons did is kept |
+
+## When a plugin fails
+
+`Why` opens a box with the reason the plugin failed and, under it, the report Navigator wrote in `errors.log` (beside
+its database) when the plugin raised an error while it was imported, registered or started: the error and the lines of
+code it came from, the last line the error itself. `Copy` puts the reason and the report on the clipboard, to send to
+whoever maintains the plugin. A plugin left out before any of its code ran (its `plugin.toml` could not be read, or it
+is for another Navigator) has no report: the reason is all there is.
+
+Common reasons:
+
+| Reason | What to do |
+|---|---|
+| `loading: ModuleNotFoundError: No module named ...` | The plugin needs a library that is not installed. Reinstall it from the catalogue, which installs what it needs, or install the library |
+| `... is not an installed package` | An entry point names a package Python cannot find: a plugin removed with pip but not completely. Reinstall or remove it with pip |
+| `... has the id` | Two plugins have the same id; the first found is loaded and the other left out |
 
 ## The catalogue
 

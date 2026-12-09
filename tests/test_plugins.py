@@ -227,7 +227,7 @@ def test_load_plugins_honours_no_plugins_and_the_settings(folder, monkeypatch):
 
     write(folder, "loaded", "")
     monkeypatch.setattr(plugins_module, "directory", lambda: folder)
-    monkeypatch.setattr(plugins_module.importlib.metadata, "entry_points", lambda group: [])
+    monkeypatch.setattr(plugins_module, "_site_packages", lambda: [])  # no package installed with pip
     assert load_plugins().names == ["loaded"]
     assert load_plugins(disabled=True).names == []
     monkeypatch.setitem(SETTINGS.extras, "plugins", {"enabled": "no"})
@@ -886,33 +886,59 @@ def test_each_window_before_start_says_so():
         Host("early").each_window(object, lambda window: None)
 
 
-def test_installed_entry_points_are_kept_until_the_packages_change(tmp_path, monkeypatch):
-    import importlib.metadata
+def _distribution(where: Path, name: str, value: str) -> None:
+    """An installed package's metadata in *where*: its ``.dist-info`` with a ``navigator.plugins`` entry point."""
+    info = where / f"{name}-1.0.dist-info"
+    info.mkdir(parents=True)
+    (info / "METADATA").write_text(f"Metadata-Version: 2.1\nName: {name}\nVersion: 1.0\n")
+    (info / "entry_points.txt").write_text(f"[navigator.plugins]\n{name} = {value}\n")
+
+
+def test_installed_entry_points_are_site_packages_only_and_kept_until_they_change(tmp_path, monkeypatch):
+    import json
+    import sys
 
     from navigator.lib import plugins
 
-    asked = []
-
-    class Point:
-        name, value = "sample", "json:dumps"
-
-    def entry_points(group):
-        asked.append(group)
-        return [Point()]
-
-    monkeypatch.setattr(importlib.metadata, "entry_points", entry_points)
+    site = tmp_path / "venv" / "site-packages"
+    _distribution(site, "sample", "json:dumps")
+    # A plugin Navigator installed itself: its lib/ on sys.path once loaded, its .dist-info in it. Not pip's.
+    store_lib = tmp_path / "store" / "ghost" / "0.1.0" / "lib"
+    _distribution(store_lib, "ghost", "navigator_plugin_ghost:GhostPlugin")
+    monkeypatch.setattr(sys, "path", [str(site), str(store_lib)])
     cache = tmp_path / "plugins.json"
+    # A cache of the old format, written while a store plugin's lib/ was on sys.path: not believed.
+    cache.write_text(json.dumps({"stamp": plugins._stamp(), "points": [["ghost", "navigator_plugin_ghost:X"]]}))
+    asked = []
+    real = plugins.importlib.metadata.distributions
+
+    def distributions(**kwargs):
+        asked.append(kwargs.get("path"))
+        return real(**kwargs)
+
+    monkeypatch.setattr(plugins.importlib.metadata, "distributions", distributions)
     first = plugins.installed(cache)
     second = plugins.installed(cache)
     assert [(p.name, p.value) for p in first] == [("sample", "json:dumps")] == [(p.name, p.value) for p in second]
-    assert asked == [plugins.GROUP]  # the second came from the cache
-    import json
-
+    assert asked == [[str(site)]]  # site-packages alone; the second came from the cache
     assert second[0].load() is json.dumps
-    # A package installed or removed changes a sys.path directory: asked again.
+    # A package installed or removed changes a site-packages directory: asked again.
     monkeypatch.setattr(plugins, "_stamp", lambda: [["elsewhere", 1]])
     plugins.installed(cache)
-    assert asked == [plugins.GROUP, plugins.GROUP]
+    assert len(asked) == 2
+
+
+def test_an_entry_point_with_a_taken_id_never_stands_beside_the_plugin(tmp_path):
+    from navigator.lib.plugins import Plugins
+
+    write(tmp_path / "plugins", "git", "")
+
+    class Point:
+        name, value = "git", "navigator_plugin_nowhere:GitPlugin"
+
+    found = Plugins.discover(folder=tmp_path / "plugins", entry_points=[Point()])
+    assert [(record.name, record.state) for record in found.items] == [("git", "found")]
+    assert any("entry point git" in problem and "has the id" in problem for problem in found.problems)
 
 
 # -- file.write from the workers: UU, split and combine -------------------------------------------
