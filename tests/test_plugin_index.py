@@ -417,3 +417,30 @@ def test_cancel_stops_update_all_once_the_plugin_being_installed_is_done(tmp_pat
     assert seen["notice"] == "Updating Alpha (1 of 2)"
     assert [record.id for record in seen["dialog"].installed] == ["alpha"]  # beta never started
     assert (store.find("alpha").version, store.find("beta").version) == ("1.1", "1.0")
+
+
+def test_a_double_click_on_a_plugin_installs_it_once(tmp_path, monkeypatch):
+    from navigator.__main__ import Navigator
+    from navigator.widgets.setup.plugin_catalogue_dialog import PluginCatalogueDialog
+    from tests.conftest import FakeTerminal, Until, run_app
+
+    wheel = plugin_wheel(tmp_path / "gamma", "gamma", "1.0")
+    found = index.parse({"schema": 1, "plugins": {"gamma": entry(release(wheel, "1.0"), name="Gamma")}})
+    calls = []
+    real = index.install
+    monkeypatch.setattr(index, "install", lambda *a, **k: (calls.append(a[1]), real(*a, **k))[1])
+    app = Navigator(tmp_path, tmp_path, terminal=FakeTerminal(120, 40))
+    seen = {}
+
+    def double_click_twice(a):
+        dialog = seen["dialog"] = a.modal
+        dialog.entries.cursor = 0
+        # What a double click on the row does (ListViewer.on_double_click), twice before the first is done.
+        a.spawn(dialog.entries.choose())
+        a.spawn(dialog.entries.choose())
+
+    run_app(app, [lambda a: a.spawn(PluginCatalogueDialog(found, {}).execute(a)),
+                  Until(lambda a: isinstance(a.modal, PluginCatalogueDialog)), double_click_twice,
+                  Until(lambda a: a.modal is seen["dialog"] and seen["dialog"].installed)], timeout=30)
+    assert calls == ["gamma"] and store.find("gamma").version == "1.0"
+    assert seen["dialog"].entries.status(found.plugins["gamma"]) == "installed"

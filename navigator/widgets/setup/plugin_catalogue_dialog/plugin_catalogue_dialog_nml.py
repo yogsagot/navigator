@@ -52,11 +52,11 @@ class PluginCatalogueDialog(Dialog, _Component):
     update_all_button: Button    # plugin_catalogue_dialog.nml:47
     category: ChoiceField    # plugin_catalogue_dialog.nml:58
     counts: StaticText    # plugin_catalogue_dialog.nml:67
-    entries: CatalogueList    # plugin_catalogue_dialog.nml:78
-    about: StaticText    # plugin_catalogue_dialog.nml:87
-    note: StaticText    # plugin_catalogue_dialog.nml:98
-    pick: Button    # plugin_catalogue_dialog.nml:107
-    done: Button    # plugin_catalogue_dialog.nml:118
+    entries: CatalogueList    # plugin_catalogue_dialog.nml:79
+    about: StaticText    # plugin_catalogue_dialog.nml:89
+    note: StaticText    # plugin_catalogue_dialog.nml:100
+    pick: Button    # plugin_catalogue_dialog.nml:109
+    done: Button    # plugin_catalogue_dialog.nml:120
 
     # One stub per (id, emitted event), each wired in ``__init__``
     # below.  They return False, so a component that overrides none
@@ -66,11 +66,7 @@ class PluginCatalogueDialog(Dialog, _Component):
     # so its override wins over the stub without either half naming
     # the other.
 
-    async def on_entries_chosen(self, event: _Event) -> bool:    # plugin_catalogue_dialog.nml:78
-        """``entries`` raised an event whose handler is ``on_chosen``."""
-        return False
-
-    async def on_entries_sort_chosen(self, event: _Event) -> bool:    # plugin_catalogue_dialog.nml:78
+    async def on_entries_sort_chosen(self, event: _Event) -> bool:    # plugin_catalogue_dialog.nml:79
         """``entries`` raised an event whose handler is ``on_sort_chosen``."""
         return False
 
@@ -81,11 +77,11 @@ class PluginCatalogueDialog(Dialog, _Component):
         self.update_all_button = Button(parent=self)    # plugin_catalogue_dialog.nml:46
         self.category = ChoiceField(parent=self)    # plugin_catalogue_dialog.nml:57
         self.counts = StaticText(parent=self)    # plugin_catalogue_dialog.nml:66
-        self.entries = CatalogueList(parent=self)    # plugin_catalogue_dialog.nml:77
-        self.about = StaticText(parent=self)    # plugin_catalogue_dialog.nml:86
-        self.note = StaticText(parent=self)    # plugin_catalogue_dialog.nml:97
-        self.pick = Button(parent=self)    # plugin_catalogue_dialog.nml:106
-        self.done = Button(parent=self)    # plugin_catalogue_dialog.nml:117
+        self.entries = CatalogueList(parent=self)    # plugin_catalogue_dialog.nml:78
+        self.about = StaticText(parent=self)    # plugin_catalogue_dialog.nml:88
+        self.note = StaticText(parent=self)    # plugin_catalogue_dialog.nml:99
+        self.pick = Button(parent=self)    # plugin_catalogue_dialog.nml:108
+        self.done = Button(parent=self)    # plugin_catalogue_dialog.nml:119
 
         self.modal_width = _bind(    # plugin_catalogue_dialog.nml:19
             lambda _o: max(76, min(_o.parent.width - 4, 150)) if _o.parent is not None else 76
@@ -147,53 +143,57 @@ class PluginCatalogueDialog(Dialog, _Component):
         self.counts.x = 2    # plugin_catalogue_dialog.nml:73
         self.counts.width = _bind(lambda _o: max(0, _o.parent.width - 4))    # plugin_catalogue_dialog.nml:74
 
-        self.entries.x = 2    # plugin_catalogue_dialog.nml:80
-        self.entries.width = _bind(lambda _o: max(0, _o.parent.width - 4))    # plugin_catalogue_dialog.nml:81
-        self.entries.y = 4    # plugin_catalogue_dialog.nml:82
-        self.entries.height = _bind(lambda _o: max(0, _o.parent.height - 10))    # plugin_catalogue_dialog.nml:83
-        self.entries.on_chosen = self.on_entries_chosen    # plugin_catalogue_dialog.nml:78
-        self.entries.on_sort_chosen = self.on_entries_sort_chosen    # plugin_catalogue_dialog.nml:78
+        self.entries.x = 2    # plugin_catalogue_dialog.nml:82
+        self.entries.width = _bind(lambda _o: max(0, _o.parent.width - 4))    # plugin_catalogue_dialog.nml:83
+        self.entries.y = 4    # plugin_catalogue_dialog.nml:84
+        self.entries.height = _bind(lambda _o: max(0, _o.parent.height - 10))    # plugin_catalogue_dialog.nml:85
 
-        self.about.height = 4    # plugin_catalogue_dialog.nml:88
-        self.about.text = ''    # plugin_catalogue_dialog.nml:89
-        self.about.wrap = True    # plugin_catalogue_dialog.nml:90
-        self.about.x = 2    # plugin_catalogue_dialog.nml:92
-        self.about.width = _bind(lambda _o: max(0, _o.parent.width - 20))    # plugin_catalogue_dialog.nml:93
-        self.about.y = _bind(    # plugin_catalogue_dialog.nml:94
+        async def _on_chosen(event):    # plugin_catalogue_dialog.nml:80
+            self.spawn(self.install_current())
+            return True
+        self.entries.on_chosen = _on_chosen
+        self.entries.on_sort_chosen = self.on_entries_sort_chosen    # plugin_catalogue_dialog.nml:79
+
+        self.about.height = 4    # plugin_catalogue_dialog.nml:90
+        self.about.text = ''    # plugin_catalogue_dialog.nml:91
+        self.about.wrap = True    # plugin_catalogue_dialog.nml:92
+        self.about.x = 2    # plugin_catalogue_dialog.nml:94
+        self.about.width = _bind(lambda _o: max(0, _o.parent.width - 20))    # plugin_catalogue_dialog.nml:95
+        self.about.y = _bind(    # plugin_catalogue_dialog.nml:96
             lambda _o: max(0, _o.parent.height - 2 - _o.height)
         )
 
-        self.note.height = 1    # plugin_catalogue_dialog.nml:99
-        self.note.text = ''    # plugin_catalogue_dialog.nml:100
-        self.note.x = 2    # plugin_catalogue_dialog.nml:102
-        self.note.width = _bind(lambda _o: max(0, _o.parent.width - 20))    # plugin_catalogue_dialog.nml:103
-        self.note.y = _bind(    # plugin_catalogue_dialog.nml:104
+        self.note.height = 1    # plugin_catalogue_dialog.nml:101
+        self.note.text = ''    # plugin_catalogue_dialog.nml:102
+        self.note.x = 2    # plugin_catalogue_dialog.nml:104
+        self.note.width = _bind(lambda _o: max(0, _o.parent.width - 20))    # plugin_catalogue_dialog.nml:105
+        self.note.y = _bind(    # plugin_catalogue_dialog.nml:106
             lambda _o: max(0, _o.parent.height - 1 - _o.height)
         )
 
-        self.pick.text = _bind(lambda _o: _tr('~I~nstall'), yielding=True)    # plugin_catalogue_dialog.nml:108
-        self.pick.default = True    # plugin_catalogue_dialog.nml:109
-        self.pick.width = 14    # plugin_catalogue_dialog.nml:110
-        self.pick.height = 2    # plugin_catalogue_dialog.nml:111
-        self.pick.x = _bind(lambda _o: max(0, _o.parent.width - 2 - _o.width))    # plugin_catalogue_dialog.nml:113
-        self.pick.y = _bind(    # plugin_catalogue_dialog.nml:114
+        self.pick.text = _bind(lambda _o: _tr('~I~nstall'), yielding=True)    # plugin_catalogue_dialog.nml:110
+        self.pick.default = True    # plugin_catalogue_dialog.nml:111
+        self.pick.width = 14    # plugin_catalogue_dialog.nml:112
+        self.pick.height = 2    # plugin_catalogue_dialog.nml:113
+        self.pick.x = _bind(lambda _o: max(0, _o.parent.width - 2 - _o.width))    # plugin_catalogue_dialog.nml:115
+        self.pick.y = _bind(    # plugin_catalogue_dialog.nml:116
             lambda _o: max(0, _o.parent.height - 3 - _o.height)
         )
 
-        async def _on_click(event):    # plugin_catalogue_dialog.nml:115
+        async def _on_click(event):    # plugin_catalogue_dialog.nml:117
             self.spawn(self.install_current())
             return True
         self.pick.on_click = _on_click
 
-        self.done.text = _bind(lambda _o: _tr('Close'), yielding=True)    # plugin_catalogue_dialog.nml:119
-        self.done.width = 14    # plugin_catalogue_dialog.nml:120
-        self.done.height = 2    # plugin_catalogue_dialog.nml:121
-        self.done.x = _bind(lambda _o: max(0, _o.parent.width - 2 - _o.width))    # plugin_catalogue_dialog.nml:123
-        self.done.y = _bind(    # plugin_catalogue_dialog.nml:124
+        self.done.text = _bind(lambda _o: _tr('Close'), yielding=True)    # plugin_catalogue_dialog.nml:121
+        self.done.width = 14    # plugin_catalogue_dialog.nml:122
+        self.done.height = 2    # plugin_catalogue_dialog.nml:123
+        self.done.x = _bind(lambda _o: max(0, _o.parent.width - 2 - _o.width))    # plugin_catalogue_dialog.nml:125
+        self.done.y = _bind(    # plugin_catalogue_dialog.nml:126
             lambda _o: max(0, _o.parent.height - 1 - _o.height)
         )
 
-        async def _on_click(event):    # plugin_catalogue_dialog.nml:125
+        async def _on_click(event):    # plugin_catalogue_dialog.nml:127
             self.close(self.installed or None)
             return True
         self.done.on_click = _on_click

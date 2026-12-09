@@ -73,9 +73,11 @@ PluginCatalogueDialog(Dialog):
             left: 2
             right: 2
 
-    #: The whole width: the buttons are under it, beside the description.
+    #: The whole width: the buttons are under it, beside the description.  A double click on a row (or Enter)
+    #: does what the button says: installs or updates it.
     CatalogueList:
         id: entries
+        on_chosen: root.spawn(root.install_current())
         anchors:
             left: 2
             right: 2

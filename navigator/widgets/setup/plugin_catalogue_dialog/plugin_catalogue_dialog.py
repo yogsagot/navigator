@@ -27,6 +27,9 @@ class PluginCatalogueDialog(Dialog):
         self.entries.have = self.have
         #: What this box installed, in order (``store.Installed``): its answer.
         self.installed: list[Any] = []
+        #: Whether an install is under way: a second double click, or *Update all* meanwhile, waits its turn
+        #: by doing nothing.
+        self.busy = False
         self.entries.filter_line = self.find.entry
         self.entries.sort = "id"
         self.shown: list[Any] = []
@@ -173,15 +176,21 @@ class PluginCatalogueDialog(Dialog):
         from navigator.lib.plugins import index, store
 
         answer = self.accept()
-        if answer is None:
+        if answer is None or self.busy:
             return
         _, plugin_id, version = answer
         name = self.index.plugins[plugin_id].name
+        self.busy = True
         try:
             outcome = await run_with_box(self.application, tr("Installing {name}").format(name=escape_caption(name)),
                                          lambda: index.install(self.index, plugin_id, version))
         except (store.StoreError, index.IndexError_, OSError) as error:
-            await Dialog(title=tr("Plugin catalogue"), prompt=escape_caption(str(error)),
+            outcome = None
+            failure = str(error)
+        finally:
+            self.busy = False
+        if outcome is None:
+            await Dialog(title=tr("Plugin catalogue"), prompt=escape_caption(failure),
                          buttons="ok").execute(self.application)
             return
         self._installed([outcome.record])
@@ -195,8 +204,9 @@ class PluginCatalogueDialog(Dialog):
         from navigator.lib.system.job import Job
 
         todo = [(entry, newest(entry)) for entry in self.updates()]
-        if not todo:
+        if not todo or self.busy:
             return
+        self.busy = True
         job = Job()
         job.position, job.total, job.cancellable = 0, len(todo), True
         job.name = todo[0][0].name
@@ -219,8 +229,11 @@ class PluginCatalogueDialog(Dialog):
                 name=job.name, number=min(job.position + 1, job.total), count=job.total)
             box.position, box.total = job.position, job.total
 
-        done, failed = await run_with_box(self.application, tr("Updating {name} ({number} of {count})").format(
-            name=job.name, number=1, count=len(todo)), work, job=job, refresh=refresh, delay=0)
+        try:
+            done, failed = await run_with_box(self.application, tr("Updating {name} ({number} of {count})").format(
+                name=job.name, number=1, count=len(todo)), work, job=job, refresh=refresh, delay=0)
+        finally:
+            self.busy = False
         self._installed(done)
         said = (tr("Updated: {plugins}").format(plugins=tr_n("{n} plugin", "{n} plugins", len(done))) + "\n"
                 + tr("Changes take effect when Navigator restarts."))

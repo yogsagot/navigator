@@ -28,7 +28,7 @@ Markup: [`plugin_catalogue_dialog.nml`](https://github.com/yogsagot/navigator/bl
 - `update_all_button`: `Button` -- Every plugin with an update, updated in turn under a progress bar. As wide as its caption needs.
 - `category`: `ChoiceField` -- All, or one category: those the index's plugins name.
 - `counts`: `StaticText` -- How many are listed, and how many of them are installed.
-- `entries`: `CatalogueList` -- The whole width: the buttons are under it, beside the description.
+- `entries`: `CatalogueList` -- The whole width: the buttons are under it, beside the description. A double click on a row (or Enter) does what the button says: installs or updates it.
 - `about`: `StaticText` -- The focused plugin: its description, category and tags, licence, maintainers and home page.
 - `note`: `StaticText` -- What the index said of itself: not verified, entries left out.
 - `pick`: `Button`

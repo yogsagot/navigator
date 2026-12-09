@@ -33,7 +33,6 @@ class PluginCatalogueDialog(Dialog, _Component):
     pick: Button
     done: Button
     def __init__(self, index: Any = ..., have: dict[str, str] | None = ..., **kwargs: Any) -> None: ...
-    async def on_entries_chosen(self, event: _Event) -> bool: ...
     async def on_entries_sort_chosen(self, event: _Event) -> bool: ...
     @staticmethod
     def caption_width(text: str) -> int: ...
@@ -54,6 +53,7 @@ class PluginCatalogueDialog(Dialog, _Component):
     index: _Any
     have: _Any
     installed: list[Any]
+    busy: _Any
     shown: list[Any]
     _words: str | None
     _category: str | None
