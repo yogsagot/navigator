@@ -98,7 +98,8 @@ half as `navigator/assets/plugin-index-key.asc`, a byte copy of `packaging/linux
 which a test keeps equal: rotating the release key means copying it there too. The release and site publishers keep
 `plugins/` as they keep everything that is not theirs (`plugins` is not among `build.py --own-names`). The publish
 script was dry-run against a local bare repository: only `plugins/` changes, and a release pushed mid-run makes the
-lease refuse ("stale info") with nothing changed.
+lease refuse ("stale info") with nothing changed -- status 75 then, and the workflow step runs it again over
+what landed, three attempts (as the site's; `navigator-website`).
 
 - **Schema 1** is in `index.py`'s docstring. A release's `locks` hold exact dependency wheels per `(python, platform)`.
   The builder's `collapse` makes one `any` lock per Python when every machine's list is the same pure wheels. The

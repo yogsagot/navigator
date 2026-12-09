@@ -12,8 +12,10 @@
 #   3. refuses if any file that is not the website's went missing,
 #   4. commits the tree as one parentless commit, as the release does, and
 #   5. pushes it only if gh-pages is still the commit step 1 read
-#      (--force-with-lease): a release that published meanwhile wins, and this
-#      run fails without having changed anything.
+#      (--force-with-lease): a release or a plugin index that published
+#      meanwhile wins, and this run fails without having changed anything --
+#      with status 75 when that is why, so the workflow runs it again over
+#      what landed.
 #
 # Nothing touches the checkout's own index or working tree: the published tree
 # lives in $WORK (a temporary directory), with an index of its own.
@@ -76,5 +78,13 @@ commit=$(git --git-dir="$GIT_DIR" \
     commit-tree "$tree" -m "Website from $(git rev-parse --short HEAD)")
 
 # 5. Only over the commit read in step 1 (an empty lease: only if none exists yet).
-git --git-dir="$GIT_DIR" push --force-with-lease="refs/heads/gh-pages:$live" "$REMOTE" "$commit:refs/heads/gh-pages"
+if ! git --git-dir="$GIT_DIR" push --force-with-lease="refs/heads/gh-pages:$live" "$REMOTE" "$commit:refs/heads/gh-pages"; then
+    # Refused: gh-pages moved since step 1 (another publish landed), or the push failed for another reason.
+    # 75 (EX_TEMPFAIL) says the first, which the workflow answers by running this again over the new gh-pages.
+    if [ "$(git ls-remote "$REMOTE" refs/heads/gh-pages | cut -f1)" != "$live" ]; then
+        echo "gh-pages moved while this ran: nothing published; run again to publish over it" >&2
+        exit 75
+    fi
+    exit 1
+fi
 echo "published $commit"

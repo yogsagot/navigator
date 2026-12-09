@@ -91,7 +91,11 @@ dependency beyond Navigator's own run-time ones (`markdown-it-py`, `pygments`) a
   `tools/website/publish-gh-pages.sh`: restores the published tree, replaces only the site's names, refuses if any
   other file changed, commits one parentless commit (as the release does) and pushes it with
   `--force-with-lease` on the commit it read, so a release publishing meanwhile wins and the site run fails
-  harmlessly. **Not release.yml's concurrency group**: GitHub cancels a pending run when another queues in the same
+  harmlessly -- **with status 75** when gh-pages moved (the lease refused, `ls-remote` no longer the commit read),
+  which the workflow step answers by running the script again over what landed, three attempts with 20/40 s
+  pauses (2026-12-09: the plugin index and the site, started by one push, raced and the site's publish was
+  lost). Any other failure is status 1 and is not retried. `tests/test_publish_gh_pages.py` lands a commit
+  mid-run through a stub `PYTHON`. **Not release.yml's concurrency group**: GitHub cancels a pending run when another queues in the same
   group, which could drop a queued release. The script works on a temporary directory with its own index, never
   the checkout's; tried against a local bare repository (packages kept, stale pages gone, stale lease refused,
   first publish).

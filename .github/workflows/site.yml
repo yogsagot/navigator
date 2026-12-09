@@ -6,7 +6,8 @@ name: Website
 #
 # gh-pages also carries the apt and dnf repositories, which only a release
 # writes; tools/website/publish-gh-pages.sh keeps them as they are and pushes
-# only over the commit it read, so a release that publishes meanwhile wins.
+# only over the commit it read, so a release that publishes meanwhile wins; when
+# a release or the plugin index landed meanwhile it runs again over it, twice at most.
 on:
   workflow_dispatch:
   push:
@@ -58,4 +59,12 @@ jobs:
           fi
 
       - name: Publish on gh-pages
-        run: ./tools/website/publish-gh-pages.sh origin https://navigatorfm.org/
+        # gh-pages moved while it ran (another publish landed: status 75): again, over what is there now.
+        run: |
+          for attempt in 1 2 3; do
+            ./tools/website/publish-gh-pages.sh origin https://navigatorfm.org/ && exit 0 || status=$?
+            [ "$status" -eq 75 ] || exit "$status"
+            echo "gh-pages moved; attempt $attempt of 3 published nothing, trying again"
+            sleep $((attempt * 20))
+          done
+          exit 1

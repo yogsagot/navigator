@@ -14,7 +14,8 @@ name: Plugin index
 # gh-pages also carries the website and the apt and dnf repositories;
 # tools/plugin_index/publish-gh-pages.sh replaces the index in plugins/, adds
 # new wheels and changes nothing else, and pushes only over the commit it read, so a release or a site publish that lands
-# meanwhile wins and this run fails without having changed anything.
+# meanwhile wins and this run fails without having changed anything -- and runs
+# again over what landed, twice at most.
 on:
   workflow_dispatch:
   schedule:
@@ -98,4 +99,12 @@ jobs:
       - name: Build, sign and publish on gh-pages
         env:
           GPG_KEY_ID: ${{ vars.GPG_KEY_ID }}
-        run: ./tools/plugin_index/publish-gh-pages.sh origin
+        # gh-pages moved while it ran (another publish landed: status 75): again, over what is there now.
+        run: |
+          for attempt in 1 2 3; do
+            ./tools/plugin_index/publish-gh-pages.sh origin && exit 0 || status=$?
+            [ "$status" -eq 75 ] || exit "$status"
+            echo "gh-pages moved; attempt $attempt of 3 published nothing, trying again"
+            sleep $((attempt * 20))
+          done
+          exit 1
