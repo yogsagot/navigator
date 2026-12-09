@@ -209,7 +209,9 @@ class Host:
     def register_package(self, package: str, *, locales: bool = True) -> None:
         """*package*'s ``.nml`` components findable by name (``navml.register``)
         and, with *locales*, its ``locales/*.toml`` catalogues added to the
-        languages (``navkit.i18n.register_package``) when it has any."""
+        languages (``navkit.i18n.register_package``) when it has any -- under
+        Navigator's and the user's: a plugin's catalogue fills in its own
+        captions and rewords none that Navigator already translates."""
         import navml
         from navkit import i18n
 
@@ -217,7 +219,7 @@ class Host:
         if locales:
             module = f"{package}.locales"
             if importlib.util.find_spec(module) is not None:
-                i18n.register_package(module)
+                i18n.register_package(module, below=True)
 
     # -- what a plugin adds, each taken away with it -----------------------------------------
 

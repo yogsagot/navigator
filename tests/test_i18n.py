@@ -105,6 +105,25 @@ def test_a_later_directory_wins_entry_by_entry(latvian, tmp_path_factory):
     assert tr("Make directory") == "Izveidot direktoriju"
 
 
+def test_a_package_registered_below_only_fills_in(latvian, tmp_path_factory, monkeypatch):
+    # A plugin's catalogue: its own captions translated, the application's left as the application says them
+    # (git's "Re-read" reworded the panel's menu, and clashed with its hotkeys there).
+    from navkit.i18n import register_package
+
+    root = tmp_path_factory.mktemp("addon")
+    package = root / "addon_below" / "locales"
+    package.mkdir(parents=True)
+    (root / "addon_below" / "__init__.py").write_text("")
+    (package / "__init__.py").write_text("")
+    (package / "lv.toml").write_text('[strings]\n"Make directory" = "Taisīt mapi"\n"Deal" = "Dalīt"\n',
+                                     encoding="utf-8")
+    monkeypatch.syspath_prepend(str(root))
+    register_package("addon_below.locales", below=True)
+    LOCALE.code = "lv"
+    assert tr("Make directory") == "Izveidot direktoriju"
+    assert tr("Deal") == "Dalīt"
+
+
 def test_a_broken_catalogue_is_english(tmp_path):
     (tmp_path / "lv.toml").write_text("[strings\n", encoding="utf-8")
     register_directory(tmp_path)

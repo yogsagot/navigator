@@ -4,9 +4,9 @@ from navml.widgets.dialog.radio_buttons import RadioButtons
 
 #: Sudoku's *Setup*: the difficulty.  OK makes a new puzzle.
 SudokuSetupDialog(Dialog):
-    modal_width: 52
+    modal_width: 60
     modal_height: 10
-    title: "Setup"
+    title: "Setup game"
     help_topic: "plugin_sudoku/README.md#setup"
 
     Label:
@@ -20,6 +20,6 @@ SudokuSetupDialog(Dialog):
         id: levels
         x: 3
         y: 3
-        width: 46
+        width: 54
         height: 3
         items: ["~E~asy: every step is a cell only one digit fits", "~M~edium: a digit's last place, too", "~H~ard: more than that"]

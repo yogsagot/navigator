@@ -44,7 +44,7 @@ class KlondikeSetupDialog(Dialog, _Component):
 
         self.modal_width = 46    # setup_dialog.nml:8
         self.modal_height = 9    # setup_dialog.nml:9
-        self.title = _bind(lambda _o: _tr('Setup'), yielding=True)    # setup_dialog.nml:10
+        self.title = _bind(lambda _o: _tr('Setup game'), yielding=True)    # setup_dialog.nml:10
         self.help_topic = 'plugin_klondike/README.md#setup'    # setup_dialog.nml:11
 
         _w1.x = 3# setup_dialog.nml:14

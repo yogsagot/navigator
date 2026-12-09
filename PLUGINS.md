@@ -247,7 +247,10 @@ Navigator is one asyncio loop, so these come from how it is built:
   writes `*_nml.py` and `.pyi`, and check them with `--check`. Navigator never compiles markup when it loads a plugin.
   Its components and its `locales/*.toml` catalogues are found by themselves; a second package of the plugin's
   calls `host.register_package("its.name")`.
-- **Text the user reads is translated by the plugin**: ship catalogues and call `navkit.i18n.tr`.
+- **Text the user reads is translated by the plugin**: ship catalogues and call `navkit.i18n.tr`. A plugin's
+  catalogue only adds: an English caption Navigator already translates (`Setup`, `~R~e-read`) shows in Navigator's
+  words, whatever the plugin's catalogue says, so its hotkeys and the key bar stay as Navigator has them. Give a
+  caption that means something else its own English (`Results`, not `Record`).
 
 ## Hooks: watch or refuse what happens
 

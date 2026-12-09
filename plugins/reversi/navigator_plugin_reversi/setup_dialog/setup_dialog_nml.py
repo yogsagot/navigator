@@ -50,7 +50,7 @@ class ReversiSetupDialog(Dialog, _Component):
 
         self.modal_width = 52    # setup_dialog.nml:8
         self.modal_height = 14    # setup_dialog.nml:9
-        self.title = _bind(lambda _o: _tr('Setup'), yielding=True)    # setup_dialog.nml:10
+        self.title = _bind(lambda _o: _tr('Setup game'), yielding=True)    # setup_dialog.nml:10
         self.help_topic = 'plugin_reversi/README.md#setup'    # setup_dialog.nml:11
 
         _w1.x = 3# setup_dialog.nml:14

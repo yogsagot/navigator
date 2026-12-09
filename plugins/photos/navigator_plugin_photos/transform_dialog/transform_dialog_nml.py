@@ -82,7 +82,10 @@ class TransformDialog(Dialog, _Component):
         self.longest.width = _bind(lambda _o: max(0, _o.parent.width - 4))    # transform_dialog.nml:31
 
         self.kind.y = 7    # transform_dialog.nml:37
-        self.kind.label_text = _bind(lambda _o: _tr('~F~ormat'), yielding=True)    # transform_dialog.nml:41
+        self.kind.label_text = _bind(    # transform_dialog.nml:41
+            lambda _o: _tr('~F~ile format'),
+            yielding=True,
+        )
         self.kind.label_width = 28    # transform_dialog.nml:42
         self.kind.x = 2    # transform_dialog.nml:39
         self.kind.width = _bind(lambda _o: max(0, _o.parent.width - 4))    # transform_dialog.nml:40

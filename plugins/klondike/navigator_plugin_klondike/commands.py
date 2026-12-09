@@ -24,7 +24,7 @@ class KlondikeUndo(Command):
 
 
 class KlondikeRecordShow(Command):
-    title = "Record"
+    title = "Results"
 
 
 class KlondikeSetup(Command):

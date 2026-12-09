@@ -80,7 +80,7 @@ PlayerWindow(Window):
         MenuItem: text='Volume ~u~p', command=PlayerLouder, key='Gray +'
         MenuItem: text='Volume ~d~own', command=PlayerQuieter, key='Gray -'
         MenuLine:
-        MenuItem: text='~A~dd the panel''s selection', command=PlayerAdd, key='Ins'
+        MenuItem: text="~A~dd the panel's selection", command=PlayerAdd, key='Ins'
         MenuItem: text='R~e~move from queue', command=PlayerRemove, key='Del'
         MenuItem: text='~S~top', command=StopPlayback
         MenuLine:

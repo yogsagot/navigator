@@ -109,7 +109,7 @@ class KlondikeWindow(Window):
                    scores.Column("Won", 5, lambda row: str(row.won)),
                    scores.Column("Best time", 10, lambda row: scores.time_text(row.best) if row.won else "-"),
                    scores.Column("Fewest moves", 13, lambda row: str(row.fewest) if row.won else "-"))
-        await BestScoresDialog(columns, rows, 0 if self.game.draw_count == 1 else 1, title=tr("Record"),
+        await BestScoresDialog(columns, rows, 0 if self.game.draw_count == 1 else 1, title=tr("Results"),
                                help_topic="plugin_klondike/README.md#record").execute(self.application)
         self.table.focus()
 

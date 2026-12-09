@@ -54,7 +54,7 @@ class MinesSetupDialog(Dialog, _Component):
 
         self.modal_width = 52    # setup_dialog.nml:10
         self.modal_height = 15    # setup_dialog.nml:11
-        self.title = _bind(lambda _o: _tr('Setup'), yielding=True)    # setup_dialog.nml:12
+        self.title = _bind(lambda _o: _tr('Setup game'), yielding=True)    # setup_dialog.nml:12
         self.help_topic = 'plugin_mines/README.md#setup'    # setup_dialog.nml:13
 
         _w1.x = 3# setup_dialog.nml:16

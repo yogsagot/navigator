@@ -39,9 +39,9 @@ class SudokuSetupDialog(Dialog, _Component):
         _w1 = Label(parent=self)    # setup_dialog.nml:12
         self.levels = RadioButtons(parent=self)    # setup_dialog.nml:19
 
-        self.modal_width = 52    # setup_dialog.nml:7
+        self.modal_width = 60    # setup_dialog.nml:7
         self.modal_height = 10    # setup_dialog.nml:8
-        self.title = _bind(lambda _o: _tr('Setup'), yielding=True)    # setup_dialog.nml:9
+        self.title = _bind(lambda _o: _tr('Setup game'), yielding=True)    # setup_dialog.nml:9
         self.help_topic = 'plugin_sudoku/README.md#setup'    # setup_dialog.nml:10
 
         _w1.x = 3# setup_dialog.nml:13
@@ -52,7 +52,7 @@ class SudokuSetupDialog(Dialog, _Component):
 
         self.levels.x = 3    # setup_dialog.nml:21
         self.levels.y = 3    # setup_dialog.nml:22
-        self.levels.width = 46    # setup_dialog.nml:23
+        self.levels.width = 54    # setup_dialog.nml:23
         self.levels.height = 3    # setup_dialog.nml:24
         self.levels.items = _bind(    # setup_dialog.nml:25
             lambda _o: [_tr('~E~asy: every step is a cell only one digit fits'), _tr("~M~edium: a digit's last place, too"), _tr('~H~ard: more than that')],

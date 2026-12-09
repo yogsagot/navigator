@@ -36,7 +36,7 @@ def build(branches: list[Branch], head: str) -> TreeNode:
     if local:
         groups.append(TreeNode(tr("Local"), local, expanded=True))
     if remotes:
-        groups.append(TreeNode(tr("Remote"), [TreeNode(remote, nodes, expanded=True)
+        groups.append(TreeNode(tr("Remotes"), [TreeNode(remote, nodes, expanded=True)
                                               for remote, nodes in sorted(remotes.items())], expanded=True))
     if tags:
         groups.append(TreeNode(tr("Tags"), tags, expanded=False))

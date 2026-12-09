@@ -20,7 +20,7 @@ class ReversiUndo(Command):
 
 
 class ReversiRecordShow(Command):
-    title = "Record"
+    title = "Results"
 
 
 class ReversiSetup(Command):

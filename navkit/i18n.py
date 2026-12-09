@@ -89,9 +89,15 @@ FSI, PDI = "\u2068", "\u2069"
 _META: dict[str, dict[str, Any]] = {}
 
 
-def register_package(package: str) -> None:
-    """Look for catalogues in *package* (a ``locales`` package) as well."""
-    _register(files(package))
+def register_package(package: str, *, below: bool = False) -> None:
+    """Look for catalogues in *package* (a ``locales`` package) as well.
+
+    With *below*, under every place registered: its catalogues add what the
+    others leave untranslated, and change nothing they translate -- an
+    add-on's catalogue that says a shared caption (``Re-read``) its own way
+    must not reword the application's menus, nor overrule the user's own
+    catalogue."""
+    _register(files(package), below=below)
 
 
 def register_directory(path: Path) -> None:
@@ -99,9 +105,12 @@ def register_directory(path: Path) -> None:
     _register(Path(path))
 
 
-def _register(source: Any) -> None:
+def _register(source: Any, *, below: bool = False) -> None:
     if source not in _SOURCES:
-        _SOURCES.append(source)
+        if below:
+            _SOURCES.insert(0, source)
+        else:
+            _SOURCES.append(source)
     _CACHE.clear()
     _PLAIN.clear()
     _RTL.clear()

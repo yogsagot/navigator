@@ -21,7 +21,11 @@ file-per-language shape and drops the numbered ids. gettext was rejected on purp
   Hungarian, Filipino, Bengali, Persian, Azerbaijani, Kazakh, Uzbek, Georgian, Kyrgyz, Turkmen, Tajik, Mongolian,
   Kurmanji and Nepali write both forms the same, a noun after a number staying as it is).
 - **Catalogues**: `navml/locales/<code>.toml` (the library's captions) and `navigator/locales/<code>.toml` (the
-  application's), plus the user's `locales/` beside `navigator.ini`, read last. `[strings]` is read; `[unused]` is
+  application's), plus the user's `locales/` beside `navigator.ini`, read last. A plugin's catalogues are registered
+  *below* all of them (`register_package(..., below=True)`): they translate the plugin's own captions and reword
+  none Navigator or the user already translates -- git's "~R~e-read" as "Pār~l~asīt" once reworded the panel's
+  menu and clashed there (2026-12-09). So a plugin caption meaning something else than Navigator's same English
+  (a games *Record* vs the macro *Record*) needs its own English, or a `context`. `[strings]` is read; `[unused]` is
   where `extract` parks translations nothing shows any more. An empty value means untranslated (English shows).
   A plural entry is a list of forms in the language's rule order (lv: one, other, zero -- `1 fails`, `2 faili`,
   `10 failu`; ru/uk: one, few, many; pl: one (1 only), few, many -- `1 plik`, `22 pliki`, `5 plików`; cs: one,

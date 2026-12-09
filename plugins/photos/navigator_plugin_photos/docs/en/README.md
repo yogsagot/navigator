@@ -41,7 +41,7 @@ Select the pictures and choose `Utilities > Photos (EXIF) > Transform pictures..
 | *Make smaller* | Shrinks a picture whose longest side is more than the number of pixels given; a smaller one is left as it is |
 | *Strip metadata* | Leaves out the EXIF (camera, settings, the place it was taken) and the colour profile. Do this before sharing pictures |
 | *Keep file times* | The new files keep the originals' modification times |
-| *Format* | Saves as JPEG, PNG, WebP or TIFF, or each in its own format |
+| *File format* | Saves as JPEG, PNG, WebP or TIFF, or each in its own format |
 | *Quality* | For JPEG and WebP: 95 is hardly told from the original, lower is smaller |
 | *Write* | Over the originals, or as new files whose names have the suffix added (`photo_edited.jpg`) |
 

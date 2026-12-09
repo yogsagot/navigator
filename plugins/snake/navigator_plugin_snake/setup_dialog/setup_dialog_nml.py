@@ -48,7 +48,7 @@ class SnakeSetupDialog(Dialog, _Component):
 
         self.modal_width = 44    # setup_dialog.nml:9
         self.modal_height = 16    # setup_dialog.nml:10
-        self.title = _bind(lambda _o: _tr('Setup'), yielding=True)    # setup_dialog.nml:11
+        self.title = _bind(lambda _o: _tr('Setup game'), yielding=True)    # setup_dialog.nml:11
         self.help_topic = 'plugin_snake/README.md#setup'    # setup_dialog.nml:12
 
         _w1.x = 3# setup_dialog.nml:15

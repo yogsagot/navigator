@@ -193,7 +193,7 @@ class PlayerWindow(Window, _Component):
         _w8.key = 'Gray -'    # player_window.nml:81
 
         _w10.text = _bind(    # player_window.nml:83
-            lambda _o: _tr('~A~dd the panels selection'),
+            lambda _o: _tr("~A~dd the panel's selection"),
             yielding=True,
         )
         _w10.command = PlayerAdd    # player_window.nml:83
