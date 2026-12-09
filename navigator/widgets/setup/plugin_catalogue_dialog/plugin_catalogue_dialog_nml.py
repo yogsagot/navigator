@@ -93,7 +93,7 @@ class PluginCatalogueDialog(Dialog, _Component):
 
         self.find_caption.x = 2    # plugin_catalogue_dialog.nml:26
         self.find_caption.y = 1    # plugin_catalogue_dialog.nml:27
-        self.find_caption.width = 6    # plugin_catalogue_dialog.nml:28
+        self.find_caption.width = 12    # plugin_catalogue_dialog.nml:28
         self.find_caption.text = _bind(lambda _o: _tr('~F~ind'), yielding=True)    # plugin_catalogue_dialog.nml:29
         self.find_caption.link = _bind(lambda _o: self.find.entry)    # plugin_catalogue_dialog.nml:30
 
@@ -101,8 +101,8 @@ class PluginCatalogueDialog(Dialog, _Component):
         self.find.label_text = ''    # plugin_catalogue_dialog.nml:35
         self.find.label_width = 0    # plugin_catalogue_dialog.nml:36
         self.find.history_id = 'plugin_find'    # plugin_catalogue_dialog.nml:37
-        self.find.x = 8    # plugin_catalogue_dialog.nml:39
-        self.find.width = _bind(lambda _o: max(0, _o.parent.width - 10))    # plugin_catalogue_dialog.nml:40
+        self.find.x = 14    # plugin_catalogue_dialog.nml:39
+        self.find.width = _bind(lambda _o: max(0, _o.parent.width - 16))    # plugin_catalogue_dialog.nml:40
 
         self.counts.y = 2    # plugin_catalogue_dialog.nml:45
         self.counts.height = 1    # plugin_catalogue_dialog.nml:46

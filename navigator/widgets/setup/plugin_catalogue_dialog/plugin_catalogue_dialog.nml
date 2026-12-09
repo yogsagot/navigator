@@ -25,7 +25,7 @@ PluginCatalogueDialog(Dialog):
         id: find_caption
         x: 2
         y: 1
-        width: 6
+        width: 12
         text: "~F~ind"
         link: find.entry
 
@@ -36,7 +36,7 @@ PluginCatalogueDialog(Dialog):
         label_width: 0
         history_id: "plugin_find"
         anchors:
-            left: 8
+            left: 14
             right: 2
 
     #: How many are listed, and how many of them are installed.
