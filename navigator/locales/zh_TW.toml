@@ -1713,8 +1713,6 @@ flag = "TW"
 "Li~n~k target line" = "連結目標行(~N~)"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:80
 "Option ~f~lags" = "選項旗標(~F~)"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:80
-"Git st~a~tus" = "Git 狀態(~A~)"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:87
 "Ta~g~ sign:" = "標記符號(~G~):"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:95
@@ -5261,18 +5259,10 @@ flag = "TW"
 "When the file was last modified" = "檔案的最後修改時間"
 # navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "此目錄保留自己的排序、檢視和檔案遮罩"
-# navigator/widgets/manager/panel/modes.py:234
-"{n} commit ahead of its upstream" = ["領先上游 {n} 個提交"]
-# navigator/widgets/manager/panel/modes.py:236
-"{n} commit behind its upstream" = ["落後上游 {n} 個提交"]
 # navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "按一下按{order}排序"
 # navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "以為 {path} 及以下記住的設定顯示"
-# navigator/widgets/manager/panel/modes.py:230
-"Git work tree, HEAD detached at {commit}" = "Git 工作樹，HEAD 分離於 {commit}"
-# navigator/widgets/manager/panel/modes.py:232
-"Git work tree, on {branch}" = "Git 工作樹，位於 {branch}"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "從剪貼簿貼上(~B~)"
 # navigator/widgets/manager/panel/mouse.py:302
@@ -6553,19 +6543,19 @@ flag = "TW"
 # navigator/lib/appearance/palette.py
 "Viewer headings" = "檢視器標題"
 # navigator/lib/appearance/palette.py
-"Git: modified" = "Git: 已修改"
+"VCS: modified" = "VCS: 已修改"
 # navigator/lib/appearance/palette.py
-"Git: added" = "Git: 已新增"
+"VCS: added" = "VCS: 已新增"
 # navigator/lib/appearance/palette.py
-"Git: deleted" = "Git: 已刪除"
+"VCS: deleted" = "VCS: 已刪除"
 # navigator/lib/appearance/palette.py
-"Git: renamed" = "Git: 已重新命名"
+"VCS: renamed" = "VCS: 已重新命名"
 # navigator/lib/appearance/palette.py
-"Git: untracked" = "Git: 未追蹤"
+"VCS: untracked" = "VCS: 未追蹤"
 # navigator/lib/appearance/palette.py
-"Git: ignored" = "Git: 已忽略"
+"VCS: ignored" = "VCS: 已忽略"
 # navigator/lib/appearance/palette.py
-"Git: conflict" = "Git: 衝突"
+"VCS: conflict" = "VCS: 衝突"
 # navigator/lib/appearance/palette.py
 "Compare: added lines" = "比較: 新增的行"
 # navigator/lib/appearance/palette.py
@@ -6945,7 +6935,6 @@ flag = "TW"
 # navigator/settings.py
 "A panel's bottom frame shows its options, lit while on; a click switches one" = "面板底部邊框顯示其選項，開啟時標示；按一下可切換"
 # navigator/settings.py
-"In a git work tree, each file's status and the branch in the panel title" = "在 git 工作樹中顯示每個檔案的狀態，並在面板標題中顯示分支"
 # navigator/settings.py
 "Tag sign; empty means √" = "標記符號；留空表示 √"
 # navigator/settings.py

@@ -240,13 +240,13 @@ DERIVED: dict[str, tuple[int | tuple[int, int], str]] = {
     "viewer-links": (114, "the viewer's links and bullets -- on its Frame icons"),
     "heading": (76, "a heading in the editor and the quick view -- on Normal text, as the keywords"),
     "viewer-heading": (76, "a heading in the viewer, the Markdown view's too -- on the editor's Normal text, as the viewer's keywords"),
-    "git-modified": (177, "a panel's git letter for a modified file -- DN knew no git; on Custom 3"),
-    "git-added": (176, "git's added -- on Custom 2"),
-    "git-deleted": (180, "git's deleted, beneath a directory -- on Custom 4"),
-    "git-renamed": (177, "git's renamed or copied -- on Custom 3, as modified"),
-    "git-untracked": (175, "git's untracked -- on Custom 1"),
-    "git-ignored": (85, "git's ignored -- on Normal text, as temporaries"),
-    "git-conflict": (180, "git's unmerged -- on Custom 4, as deleted"),
+    "vcs-modified": (177, "a panel's version-control letter for a modified file (the git and vcs plugins') -- DN knew none; on Custom 3"),
+    "vcs-added": (176, "version control's added -- on Custom 2"),
+    "vcs-deleted": (180, "version control's deleted, beneath a directory -- on Custom 4"),
+    "vcs-renamed": (177, "version control's renamed or copied -- on Custom 3, as modified"),
+    "vcs-untracked": (175, "version control's untracked -- on Custom 1"),
+    "vcs-ignored": (85, "version control's ignored -- on Normal text, as temporaries"),
+    "vcs-conflict": (180, "version control's unmerged -- on Custom 4, as deleted"),
     "diff-added": (189, "Compare files' added lines -- DN compared no files; on Symbols, as the viewer's"),
     "diff-removed": (190, "Compare files' removed lines -- on Strings"),
     "diff-changed": (191, "Compare files' changed lines -- on Numbers"),
@@ -316,13 +316,13 @@ DERIVED_ITEMS = {
     "viewer-links": "Viewer links",
     "heading": "Headings",
     "viewer-heading": "Viewer headings",
-    "git-modified": "Git: modified",
-    "git-added": "Git: added",
-    "git-deleted": "Git: deleted",
-    "git-renamed": "Git: renamed",
-    "git-untracked": "Git: untracked",
-    "git-ignored": "Git: ignored",
-    "git-conflict": "Git: conflict",
+    "vcs-modified": "VCS: modified",
+    "vcs-added": "VCS: added",
+    "vcs-deleted": "VCS: deleted",
+    "vcs-renamed": "VCS: renamed",
+    "vcs-untracked": "VCS: untracked",
+    "vcs-ignored": "VCS: ignored",
+    "vcs-conflict": "VCS: conflict",
     "diff-added": "Compare: added lines",
     "diff-removed": "Compare: removed lines",
     "diff-changed": "Compare: changed lines",
@@ -399,10 +399,13 @@ def user_themes() -> Path:
 
 
 def read_palette(path: Path) -> dict[str, str]:
-    """*path*'s definitions, as written.  Raises ``OSError``."""
+    """*path*'s definitions, as written (a name from before a rename in its present spelling,
+    ``scheme.renamed``).  Raises ``OSError``."""
     from navkit.stylesheet import variables_in
 
-    return variables_in(path.read_text(encoding="utf-8"))
+    from navigator.lib.appearance.scheme import renamed
+
+    return variables_in(renamed(path.read_text(encoding="utf-8")))
 
 
 def entry_values(variables: Mapping[str, str]) -> dict[str, str]:

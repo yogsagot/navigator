@@ -1713,8 +1713,6 @@ flag = "JP"
 "Li~n~k target line" = "リンク先の行(~N~)"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:80
 "Option ~f~lags" = "オプション表示(~F~)"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:80
-"Git st~a~tus" = "Git の状態(~A~)"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:87
 "Ta~g~ sign:" = "マーク(~G~):"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:95
@@ -5261,18 +5259,10 @@ flag = "JP"
 "When the file was last modified" = "最終更新日時"
 # navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "このディレクトリは独自のソート順・表示・ファイルマスクを持ちます"
-# navigator/widgets/manager/panel/modes.py:234
-"{n} commit ahead of its upstream" = ["上流より {n} コミット先行"]
-# navigator/widgets/manager/panel/modes.py:236
-"{n} commit behind its upstream" = ["上流より {n} コミット遅れ"]
 # navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "クリックで {order} 順に並べ替え"
 # navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "{path} 以下に記憶された設定で表示中"
-# navigator/widgets/manager/panel/modes.py:230
-"Git work tree, HEAD detached at {commit}" = "Git 作業ツリー、HEAD は {commit} で切り離し"
-# navigator/widgets/manager/panel/modes.py:232
-"Git work tree, on {branch}" = "Git 作業ツリー、ブランチ {branch}"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "クリップボードから貼り付け(~B~)"
 # navigator/widgets/manager/panel/mouse.py:302
@@ -6553,19 +6543,19 @@ flag = "JP"
 # navigator/lib/appearance/palette.py
 "Viewer headings" = "ビューアの見出し"
 # navigator/lib/appearance/palette.py
-"Git: modified" = "Git: 変更"
+"VCS: modified" = "VCS: 変更"
 # navigator/lib/appearance/palette.py
-"Git: added" = "Git: 追加"
+"VCS: added" = "VCS: 追加"
 # navigator/lib/appearance/palette.py
-"Git: deleted" = "Git: 削除"
+"VCS: deleted" = "VCS: 削除"
 # navigator/lib/appearance/palette.py
-"Git: renamed" = "Git: 名前変更"
+"VCS: renamed" = "VCS: 名前変更"
 # navigator/lib/appearance/palette.py
-"Git: untracked" = "Git: 未追跡"
+"VCS: untracked" = "VCS: 未追跡"
 # navigator/lib/appearance/palette.py
-"Git: ignored" = "Git: 無視"
+"VCS: ignored" = "VCS: 無視"
 # navigator/lib/appearance/palette.py
-"Git: conflict" = "Git: 競合"
+"VCS: conflict" = "VCS: 競合"
 # navigator/lib/appearance/palette.py
 "Compare: added lines" = "比較: 追加行"
 # navigator/lib/appearance/palette.py
@@ -6945,7 +6935,6 @@ flag = "JP"
 # navigator/settings.py
 "A panel's bottom frame shows its options, lit while on; a click switches one" = "パネル下枠にオプションを表示 (オンで点灯、クリックで切り替え)"
 # navigator/settings.py
-"In a git work tree, each file's status and the branch in the panel title" = "git 作業ツリーでは各ファイルの状態とパネルタイトルにブランチを表示"
 # navigator/settings.py
 "Tag sign; empty means √" = "マーク記号。空なら √"
 # navigator/settings.py

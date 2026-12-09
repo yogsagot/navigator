@@ -1713,8 +1713,6 @@ flag = "TH"
 "Li~n~k target line" = "บรรทัดเป้าหมายลิงก์(~N~)"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:80
 "Option ~f~lags" = "แฟล็กตัวเลือก(~F~)"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:80
-"Git st~a~tus" = "สถานะ git(~A~)"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:87
 "Ta~g~ sign:" = "ป้าย(~G~):"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:95
@@ -5261,18 +5259,10 @@ flag = "TH"
 "When the file was last modified" = "เวลาที่ไฟล์ถูกแก้ไขล่าสุด"
 # navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "ไดเรกทอรีนี้เก็บลำดับ มุมมอง และรูปแบบไฟล์ของตัวเอง"
-# navigator/widgets/manager/panel/modes.py:234
-"{n} commit ahead of its upstream" = ["นำหน้า upstream {n} commit"]
-# navigator/widgets/manager/panel/modes.py:236
-"{n} commit behind its upstream" = ["ตามหลัง upstream {n} commit"]
 # navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "คลิกเพื่อเรียงตาม {order}"
 # navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "แสดงด้วยการตั้งค่าที่จำไว้สำหรับ {path} และข้างใต้"
-# navigator/widgets/manager/panel/modes.py:230
-"Git work tree, HEAD detached at {commit}" = "work tree ของ git, HEAD แยกที่ {commit}"
-# navigator/widgets/manager/panel/modes.py:232
-"Git work tree, on {branch}" = "work tree ของ git บน {branch}"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "วางจากคลิปบอร์ด(~B~)"
 # navigator/widgets/manager/panel/mouse.py:302
@@ -6553,19 +6543,19 @@ flag = "TH"
 # navigator/lib/appearance/palette.py
 "Viewer headings" = "หัวเรื่องตัวดู"
 # navigator/lib/appearance/palette.py
-"Git: modified" = "Git: แก้ไข"
+"VCS: modified" = "VCS: แก้ไข"
 # navigator/lib/appearance/palette.py
-"Git: added" = "Git: เพิ่ม"
+"VCS: added" = "VCS: เพิ่ม"
 # navigator/lib/appearance/palette.py
-"Git: deleted" = "Git: ลบ"
+"VCS: deleted" = "VCS: ลบ"
 # navigator/lib/appearance/palette.py
-"Git: renamed" = "Git: เปลี่ยนชื่อ"
+"VCS: renamed" = "VCS: เปลี่ยนชื่อ"
 # navigator/lib/appearance/palette.py
-"Git: untracked" = "Git: ไม่ได้ติดตาม"
+"VCS: untracked" = "VCS: ไม่ได้ติดตาม"
 # navigator/lib/appearance/palette.py
-"Git: ignored" = "Git: ละเว้น"
+"VCS: ignored" = "VCS: ละเว้น"
 # navigator/lib/appearance/palette.py
-"Git: conflict" = "Git: ขัดแย้ง"
+"VCS: conflict" = "VCS: ขัดแย้ง"
 # navigator/lib/appearance/palette.py
 "Compare: added lines" = "เปรียบเทียบ: บรรทัดที่เพิ่ม"
 # navigator/lib/appearance/palette.py
@@ -6945,7 +6935,6 @@ flag = "TH"
 # navigator/settings.py
 "A panel's bottom frame shows its options, lit while on; a click switches one" = "กรอบล่างของพาเนลแสดงตัวเลือก สว่างเมื่อเปิด คลิกเพื่อสลับทีละตัว"
 # navigator/settings.py
-"In a git work tree, each file's status and the branch in the panel title" = "ใน work tree ของ git สถานะของแต่ละไฟล์และ branch ในชื่อพาเนล"
 # navigator/settings.py
 "Tag sign; empty means √" = "เครื่องหมายติดป้าย ว่างหมายถึง √"
 # navigator/settings.py

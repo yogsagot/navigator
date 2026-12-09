@@ -1713,8 +1713,6 @@ flag = "BG"
 "Li~n~k target line" = "Ред ~с~ цел на връзка"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:80
 "Option ~f~lags" = "Флагов~е~ на опции"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:80
-"Git st~a~tus" = "Състояние на ~g~it"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:87
 "Ta~g~ sign:" = "З~н~ак:"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:95
@@ -5261,18 +5259,10 @@ flag = "BG"
 "When the file was last modified" = "Кога файлът е променян за последно"
 # navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "Тази папка пази собствения си ред, изглед и маска на файловете"
-# navigator/widgets/manager/panel/modes.py:234
-"{n} commit ahead of its upstream" = ["{n} commit пред upstream", "{n} commit-а пред upstream"]
-# navigator/widgets/manager/panel/modes.py:236
-"{n} commit behind its upstream" = ["{n} commit зад upstream", "{n} commit-а зад upstream"]
 # navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "Щракване сортира по {order}"
 # navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "Показано с настройките, запомнени за {path} и отдолу"
-# navigator/widgets/manager/panel/modes.py:230
-"Git work tree, HEAD detached at {commit}" = "Работно дърво на Git, HEAD откачен на {commit}"
-# navigator/widgets/manager/panel/modes.py:232
-"Git work tree, on {branch}" = "Работно дърво на Git, на {branch}"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "По~с~тавяне от буфера"
 # navigator/widgets/manager/panel/mouse.py:302
@@ -6553,19 +6543,19 @@ flag = "BG"
 # navigator/lib/appearance/palette.py
 "Viewer headings" = "Преглед заглавия"
 # navigator/lib/appearance/palette.py
-"Git: modified" = "Git: променен"
+"VCS: modified" = "VCS: променен"
 # navigator/lib/appearance/palette.py
-"Git: added" = "Git: добавен"
+"VCS: added" = "VCS: добавен"
 # navigator/lib/appearance/palette.py
-"Git: deleted" = "Git: изтрит"
+"VCS: deleted" = "VCS: изтрит"
 # navigator/lib/appearance/palette.py
-"Git: renamed" = "Git: преименуван"
+"VCS: renamed" = "VCS: преименуван"
 # navigator/lib/appearance/palette.py
-"Git: untracked" = "Git: непроследен"
+"VCS: untracked" = "VCS: непроследен"
 # navigator/lib/appearance/palette.py
-"Git: ignored" = "Git: игнориран"
+"VCS: ignored" = "VCS: игнориран"
 # navigator/lib/appearance/palette.py
-"Git: conflict" = "Git: конфликт"
+"VCS: conflict" = "VCS: конфликт"
 # navigator/lib/appearance/palette.py
 "Compare: added lines" = "Сравняване: добавени редове"
 # navigator/lib/appearance/palette.py
@@ -6945,7 +6935,6 @@ flag = "BG"
 # navigator/settings.py
 "A panel's bottom frame shows its options, lit while on; a click switches one" = "Долната рамка на панела показва опциите му, осветени, когато са включени; щракване превключва една"
 # navigator/settings.py
-"In a git work tree, each file's status and the branch in the panel title" = "В работно дърво на git състоянието на всеки файл и клонът в заглавието на панела"
 # navigator/settings.py
 "Tag sign; empty means √" = "Знак за маркиране; празно означава √"
 # navigator/settings.py

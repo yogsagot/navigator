@@ -1714,8 +1714,6 @@ direction = "rtl"
 "Li~n~k target line" = "سطر ه~د~ف الرابط"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:80
 "Option ~f~lags" = "~ش~ارات الخيارات"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:80
-"Git st~a~tus" = "و~ض~ع Git"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:87
 "Ta~g~ sign:" = "~ر~مز التعليم:"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:95
@@ -5262,18 +5260,10 @@ direction = "rtl"
 "When the file was last modified" = "وقت آخر تعديل للملف"
 # navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "يحتفظ هذا المجلد بترتيبه وعرضه وقناع ملفاته"
-# navigator/widgets/manager/panel/modes.py:234
-"{n} commit ahead of its upstream" = ["متقدم بـ {n} إيداع عن الفرع الأعلى", "متقدم بإيداع واحد عن الفرع الأعلى", "متقدم بإيداعين عن الفرع الأعلى", "متقدم بـ {n} إيداعات عن الفرع الأعلى", "متقدم بـ {n} إيداعا عن الفرع الأعلى", "متقدم بـ {n} إيداع عن الفرع الأعلى"]
-# navigator/widgets/manager/panel/modes.py:236
-"{n} commit behind its upstream" = ["متأخر بـ {n} إيداع عن الفرع الأعلى", "متأخر بإيداع واحد عن الفرع الأعلى", "متأخر بإيداعين عن الفرع الأعلى", "متأخر بـ {n} إيداعات عن الفرع الأعلى", "متأخر بـ {n} إيداعا عن الفرع الأعلى", "متأخر بـ {n} إيداع عن الفرع الأعلى"]
 # navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "النقر يفرز حسب {order}"
 # navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "معروض بالإعدادات المحفوظة لـ {path} وما تحته"
-# navigator/widgets/manager/panel/modes.py:230
-"Git work tree, HEAD detached at {commit}" = "شجرة عمل git، HEAD منفصل عند {commit}"
-# navigator/widgets/manager/panel/modes.py:232
-"Git work tree, on {branch}" = "شجرة عمل git، على {branch}"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "~ل~صق من الحافظة"
 # navigator/widgets/manager/panel/mouse.py:302
@@ -6554,19 +6544,19 @@ direction = "rtl"
 # navigator/lib/appearance/palette.py
 "Viewer headings" = "عناوين العارض"
 # navigator/lib/appearance/palette.py
-"Git: modified" = "Git: معدل"
+"VCS: modified" = "VCS: معدل"
 # navigator/lib/appearance/palette.py
-"Git: added" = "Git: مضاف"
+"VCS: added" = "VCS: مضاف"
 # navigator/lib/appearance/palette.py
-"Git: deleted" = "Git: محذوف"
+"VCS: deleted" = "VCS: محذوف"
 # navigator/lib/appearance/palette.py
-"Git: renamed" = "Git: معاد تسميته"
+"VCS: renamed" = "VCS: معاد تسميته"
 # navigator/lib/appearance/palette.py
-"Git: untracked" = "Git: غير متتبع"
+"VCS: untracked" = "VCS: غير متتبع"
 # navigator/lib/appearance/palette.py
-"Git: ignored" = "Git: متجاهل"
+"VCS: ignored" = "VCS: متجاهل"
 # navigator/lib/appearance/palette.py
-"Git: conflict" = "Git: تعارض"
+"VCS: conflict" = "VCS: تعارض"
 # navigator/lib/appearance/palette.py
 "Compare: added lines" = "مقارنة: أسطر مضافة"
 # navigator/lib/appearance/palette.py
@@ -6946,7 +6936,6 @@ direction = "rtl"
 # navigator/settings.py
 "A panel's bottom frame shows its options, lit while on; a click switches one" = "الإطار السفلي للوحة يعرض خياراتها، مضاءة عند التفعيل؛ النقر يبدل أحدها"
 # navigator/settings.py
-"In a git work tree, each file's status and the branch in the panel title" = "في شجرة عمل git، حالة كل ملف والفرع في عنوان اللوحة"
 # navigator/settings.py
 "Tag sign; empty means √" = "علامة التحديد؛ الفارغ يعني √"
 # navigator/settings.py

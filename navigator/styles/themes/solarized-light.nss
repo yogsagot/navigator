@@ -449,20 +449,20 @@ $heading-fg: $color-heading;          /*  a heading in the editor and the quick 
 $heading-bg: $color-ground;
 $viewer-heading-fg: $color-heading;   /*  a heading in the viewer, the Markdown view's too -- on the editor's Normal text, as the viewer's keywords */
 $viewer-heading-bg: $color-ground;
-$git-modified-fg: $color-number;      /*  a panel's git letter for a modified file -- DN knew no git; on Custom 3 */
-$git-modified-bg: $color-ground;
-$git-added-fg: $color-string;         /*  git's added -- on Custom 2 */
-$git-added-bg: $color-ground;
-$git-deleted-fg: $color-broken;       /*  git's deleted, beneath a directory -- on Custom 4 */
-$git-deleted-bg: $color-ground;
-$git-renamed-fg: $color-number;       /*  git's renamed or copied -- on Custom 3, as modified */
-$git-renamed-bg: $color-ground;
-$git-untracked-fg: $color-link;       /*  git's untracked -- on Custom 1 */
-$git-untracked-bg: $color-ground;
-$git-ignored-fg: $color-temp;         /*  git's ignored -- on Normal text, as temporaries */
-$git-ignored-bg: $color-ground;
-$git-conflict-fg: $color-broken;      /*  git's unmerged -- on Custom 4, as deleted */
-$git-conflict-bg: $color-ground;
+$vcs-modified-fg: $color-number;      /*  a panel's version-control letter for a modified file (the git and vcs plugins') -- DN knew none; on Custom 3 */
+$vcs-modified-bg: $color-ground;
+$vcs-added-fg: $color-string;         /*  version control's added -- on Custom 2 */
+$vcs-added-bg: $color-ground;
+$vcs-deleted-fg: $color-broken;       /*  version control's deleted, beneath a directory -- on Custom 4 */
+$vcs-deleted-bg: $color-ground;
+$vcs-renamed-fg: $color-number;       /*  version control's renamed or copied -- on Custom 3, as modified */
+$vcs-renamed-bg: $color-ground;
+$vcs-untracked-fg: $color-link;       /*  version control's untracked -- on Custom 1 */
+$vcs-untracked-bg: $color-ground;
+$vcs-ignored-fg: $color-temp;         /*  version control's ignored -- on Normal text, as temporaries */
+$vcs-ignored-bg: $color-ground;
+$vcs-conflict-fg: $color-broken;      /*  version control's unmerged -- on Custom 4, as deleted */
+$vcs-conflict-bg: $color-ground;
 $diff-added-fg: $color-string;        /*  Compare files' added lines -- DN compared no files; on Symbols, as the viewer's */
 $diff-added-bg: $color-ground;
 $diff-removed-fg: $color-broken;      /*  Compare files' removed lines -- on Strings */

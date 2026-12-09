@@ -1713,8 +1713,6 @@ flag = "NP"
 "Li~n~k target line" = "लिङ्क लक्ष्य लाइन(~N~)"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:80
 "Option ~f~lags" = "विकल्प फ्ल्याग(~F~)"
-# navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:80
-"Git st~a~tus" = "Git स्थिति(~A~)"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:87
 "Ta~g~ sign:" = "चिन्ह संकेत(~G~):"
 # navigator/widgets/setup/fm_setup_page/fm_setup_page.nml:95
@@ -5261,18 +5259,10 @@ flag = "NP"
 "When the file was last modified" = "फाइल अन्तिम पटक कहिले बदलियो"
 # navigator/widgets/manager/panel/modes.py:217
 "This directory keeps its own sort order, view and file mask" = "यो फोल्डरले आफ्नै क्रम, दृश्य र फाइल मास्क राख्छ"
-# navigator/widgets/manager/panel/modes.py:234
-"{n} commit ahead of its upstream" = ["upstream भन्दा {n} commit अगाडि", "upstream भन्दा {n} commit अगाडि"]
-# navigator/widgets/manager/panel/modes.py:236
-"{n} commit behind its upstream" = ["upstream भन्दा {n} commit पछाडि", "upstream भन्दा {n} commit पछाडि"]
 # navigator/widgets/manager/panel/modes.py:175
 "A click sorts by {order}" = "क्लिकले {order} अनुसार क्रम मिलाउँछ"
 # navigator/widgets/manager/panel/modes.py:219
 "Shown with the settings remembered for {path} and below" = "{path} र तलका लागि सम्झिएको सेटिङले देखाइएको"
-# navigator/widgets/manager/panel/modes.py:230
-"Git work tree, HEAD detached at {commit}" = "Git work tree, HEAD {commit} मा छुट्टिएको"
-# navigator/widgets/manager/panel/modes.py:232
-"Git work tree, on {branch}" = "Git work tree, {branch} मा"
 # navigator/widgets/manager/panel/mouse.py:266
 "Paste from clip~b~oard" = "क्लिपबोर्डबाट टाँस्नुहोस्(~B~)"
 # navigator/widgets/manager/panel/mouse.py:302
@@ -6553,19 +6543,19 @@ flag = "NP"
 # navigator/lib/appearance/palette.py
 "Viewer headings" = "दर्शक शीर्षक"
 # navigator/lib/appearance/palette.py
-"Git: modified" = "Git: परिमार्जित"
+"VCS: modified" = "VCS: परिमार्जित"
 # navigator/lib/appearance/palette.py
-"Git: added" = "Git: थपिएको"
+"VCS: added" = "VCS: थपिएको"
 # navigator/lib/appearance/palette.py
-"Git: deleted" = "Git: मेटिएको"
+"VCS: deleted" = "VCS: मेटिएको"
 # navigator/lib/appearance/palette.py
-"Git: renamed" = "Git: नाम फेरिएको"
+"VCS: renamed" = "VCS: नाम फेरिएको"
 # navigator/lib/appearance/palette.py
-"Git: untracked" = "Git: ट्र्याक नगरिएको"
+"VCS: untracked" = "VCS: ट्र्याक नगरिएको"
 # navigator/lib/appearance/palette.py
-"Git: ignored" = "Git: बेवास्ता गरिएको"
+"VCS: ignored" = "VCS: बेवास्ता गरिएको"
 # navigator/lib/appearance/palette.py
-"Git: conflict" = "Git: द्वन्द्व"
+"VCS: conflict" = "VCS: द्वन्द्व"
 # navigator/lib/appearance/palette.py
 "Compare: added lines" = "तुलना: थपिएका लाइन"
 # navigator/lib/appearance/palette.py
@@ -6945,7 +6935,6 @@ flag = "NP"
 # navigator/settings.py
 "A panel's bottom frame shows its options, lit while on; a click switches one" = "प्यानलको तलको फ्रेमले विकल्पहरू देखाउँछ, खुला हुँदा उज्यालो; क्लिकले एउटा बदल्छ"
 # navigator/settings.py
-"In a git work tree, each file's status and the branch in the panel title" = "git work tree मा हरेक फाइलको स्थिति र प्यानल शीर्षकमा branch"
 # navigator/settings.py
 "Tag sign; empty means √" = "चिन्ह अक्षर; खाली भए √"
 # navigator/settings.py

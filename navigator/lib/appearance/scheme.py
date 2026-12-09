@@ -13,12 +13,14 @@ order of its own contents.  Here the question does not arise.
 
 from __future__ import annotations
 
+import re
+
 from functools import cache
 from importlib.resources import files
 from pathlib import Path
 from typing import Any
 
-from navkit.stylesheet import Stylesheet, StylesheetError, load, load_cached, read
+from navkit.stylesheet import Stylesheet, StylesheetError, load, load_cached
 
 
 #: Where sheets live.  A directory rather than a single file because a theme is
@@ -111,11 +113,11 @@ def plugin_sources() -> list[tuple[str, str]]:
     for name, source in list(PLUGIN_SHEETS.items()):
         if isinstance(source, Path):
             try:
-                found.append((name, source.read_text(encoding="utf-8")))
+                found.append((name, renamed(source.read_text(encoding="utf-8"))))
             except OSError as error:
                 _drop_sheet(name, error)
         else:
-            found.append((name, source))
+            found.append((name, renamed(source)))
     return found
 
 
@@ -151,10 +153,10 @@ def load_scheme(theme: str = DEFAULT_THEME, *extra) -> Stylesheet:
     while True:
         plugins = plugin_sources()
         try:
-            if CACHE_DIR is None:
-                return read(SCHEME_PATH, ATTRIBUTES_PATH, theme_path(theme), *plugins, *extra)
             # The sheets are read either way: they are the cache's key.
             sources = [_source(item) for item in (SCHEME_PATH, ATTRIBUTES_PATH, theme_path(theme), *plugins, *extra)]
+            if CACHE_DIR is None:
+                return load(sources)
             return load_cached(sources, CACHE_DIR)
         except StylesheetError as error:
             # A plugin's sheet that will not parse costs that sheet, not the scheme.
@@ -195,13 +197,26 @@ def _drop_breaking(theme: str, plugins: list[tuple[str, str]], extra: tuple[Any,
 CACHE_DIR: Path | None = None
 
 
+#: Names a sheet written before 2026-12-09 may use, and what they are now: the status colours and the panel's
+#: decoration part were git's while git was Navigator's own, and are every version control's (the git, vcs and
+#: tags plugins').  A user's palette or theme, or a plugin installed before, still reads.
+_RENAMED = re.compile(r"\$git-(modified|added|deleted|renamed|untracked|ignored|conflict)\b|Panel::git\b")
+
+
+def renamed(text: str) -> str:
+    """*text*, a sheet, with the names :data:`_RENAMED` lists in their present spelling."""
+    if "git" not in text:
+        return text
+    return _RENAMED.sub(lambda found: f"$vcs-{found.group(1)}" if found.group(1) else "Panel::mark", text)
+
+
 def _source(item: str | Path | tuple[str, str]) -> tuple[str, str]:
-    """An *extra* sheet as a ``(name, text)`` pair; ``StylesheetError`` for a
-    file that cannot be read, as :func:`~navkit.stylesheet.read` raises."""
+    """An *extra* sheet as a ``(name, text)`` pair (old names in their new spelling, :func:`renamed`);
+    ``StylesheetError`` for a file that cannot be read, as :func:`~navkit.stylesheet.read` raises."""
     if isinstance(item, tuple):
-        return item
+        return item[0], renamed(item[1])
     try:
-        return (str(item), Path(item).read_text(encoding="utf-8"))
+        return (str(item), renamed(Path(item).read_text(encoding="utf-8")))
     except OSError as exc:
         raise StylesheetError(f"cannot read {item}: {exc.strerror or exc}", 0, str(item)) from exc
 
@@ -222,14 +237,14 @@ def theme_sources(theme: str = DEFAULT_THEME) -> list[tuple[str, str]]:
     parses.  The disk half of :func:`load_scheme`, for a caller that parses
     the same three again and again -- Options > Colors, at every change --
     and reads them once, on a thread.  Raises ``OSError`` and ``LookupError``."""
-    return [*((str(path), path.read_text(encoding="utf-8"))
+    return [*((str(path), renamed(path.read_text(encoding="utf-8")))
               for path in (SCHEME_PATH, ATTRIBUTES_PATH, theme_path(theme))), *plugin_sources()]
 
 
 def scheme_from(sources: list[tuple[str, str]], *extra: tuple[str, str]) -> Stylesheet:
-    """:func:`theme_sources`' sheets parsed, with *extra* loaded last."""
+    """:func:`theme_sources`' sheets parsed, with *extra* loaded last (old names in their new spelling)."""
     _import_widgets()
-    return load([*sources, *extra])
+    return load([*sources, *(_source(each) for each in extra)])
 
 
 def palette_source(text: str) -> tuple[str, str]:

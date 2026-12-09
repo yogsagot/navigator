@@ -108,13 +108,13 @@ Panel::row.special    { fg: $special-fg;    bg: $special-bg; bold: $special-bold
 
 /* The git letter at the end of a name in a work tree (navigator.lib.system.gitstatus):
    not DN's, which knew no git.  Under the cursor bar it takes the row's colours. */
-Panel::git.modified   { fg: $git-modified-fg; bg: $git-modified-bg; bold: $git-modified-bold; dim: $git-modified-dim; italic: $git-modified-italic; underline: $git-modified-underline; reverse: $git-modified-reverse }
-Panel::git.added      { fg: $git-added-fg; bg: $git-added-bg; bold: $git-added-bold; dim: $git-added-dim; italic: $git-added-italic; underline: $git-added-underline; reverse: $git-added-reverse }
-Panel::git.deleted    { fg: $git-deleted-fg; bg: $git-deleted-bg; bold: $git-deleted-bold; dim: $git-deleted-dim; italic: $git-deleted-italic; underline: $git-deleted-underline; reverse: $git-deleted-reverse }
-Panel::git.renamed    { fg: $git-renamed-fg; bg: $git-renamed-bg; bold: $git-renamed-bold; dim: $git-renamed-dim; italic: $git-renamed-italic; underline: $git-renamed-underline; reverse: $git-renamed-reverse }
-Panel::git.untracked  { fg: $git-untracked-fg; bg: $git-untracked-bg; bold: $git-untracked-bold; dim: $git-untracked-dim; italic: $git-untracked-italic; underline: $git-untracked-underline; reverse: $git-untracked-reverse }
-Panel::git.ignored    { fg: $git-ignored-fg; bg: $git-ignored-bg; bold: $git-ignored-bold; dim: $git-ignored-dim; italic: $git-ignored-italic; underline: $git-ignored-underline; reverse: $git-ignored-reverse }
-Panel::git.conflict   { fg: $git-conflict-fg; bg: $git-conflict-bg; bold: $git-conflict-bold; dim: $git-conflict-dim; italic: $git-conflict-italic; underline: $git-conflict-underline; reverse: $git-conflict-reverse }
+Panel::mark.modified   { fg: $vcs-modified-fg; bg: $vcs-modified-bg; bold: $vcs-modified-bold; dim: $vcs-modified-dim; italic: $vcs-modified-italic; underline: $vcs-modified-underline; reverse: $vcs-modified-reverse }
+Panel::mark.added      { fg: $vcs-added-fg; bg: $vcs-added-bg; bold: $vcs-added-bold; dim: $vcs-added-dim; italic: $vcs-added-italic; underline: $vcs-added-underline; reverse: $vcs-added-reverse }
+Panel::mark.deleted    { fg: $vcs-deleted-fg; bg: $vcs-deleted-bg; bold: $vcs-deleted-bold; dim: $vcs-deleted-dim; italic: $vcs-deleted-italic; underline: $vcs-deleted-underline; reverse: $vcs-deleted-reverse }
+Panel::mark.renamed    { fg: $vcs-renamed-fg; bg: $vcs-renamed-bg; bold: $vcs-renamed-bold; dim: $vcs-renamed-dim; italic: $vcs-renamed-italic; underline: $vcs-renamed-underline; reverse: $vcs-renamed-reverse }
+Panel::mark.untracked  { fg: $vcs-untracked-fg; bg: $vcs-untracked-bg; bold: $vcs-untracked-bold; dim: $vcs-untracked-dim; italic: $vcs-untracked-italic; underline: $vcs-untracked-underline; reverse: $vcs-untracked-reverse }
+Panel::mark.ignored    { fg: $vcs-ignored-fg; bg: $vcs-ignored-bg; bold: $vcs-ignored-bold; dim: $vcs-ignored-dim; italic: $vcs-ignored-italic; underline: $vcs-ignored-underline; reverse: $vcs-ignored-reverse }
+Panel::mark.conflict   { fg: $vcs-conflict-fg; bg: $vcs-conflict-bg; bold: $vcs-conflict-bold; dim: $vcs-conflict-dim; italic: $vcs-conflict-italic; underline: $vcs-conflict-underline; reverse: $vcs-conflict-reverse }
 
 Panel::row:selected  { fg: $cursor-fg; bg: $cursor-bg; bold: $cursor-bold; dim: $cursor-dim; italic: $cursor-italic; underline: $cursor-underline; reverse: $cursor-reverse }
 
