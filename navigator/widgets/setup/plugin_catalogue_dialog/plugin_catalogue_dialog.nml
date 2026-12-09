@@ -1,5 +1,6 @@
 from navigator.widgets.setup.plugin_catalogue_dialog.catalogue_list import CatalogueList
 from navml.widgets.dialog.button import Button
+from navml.widgets.dialog.choice_field import ChoiceField
 from navml.widgets.dialog.dialog import Dialog
 from navml.widgets.dialog.field import Field
 from navml.widgets.dialog.label import Label
@@ -7,9 +8,9 @@ from navml.widgets.dialog.static_text import StaticText
 
 #: Options > Plugins > *Catalogue*: the plugin index's plugins in a grid --
 #: what each is here (installed, an update, not installed, none for this
-#: Navigator), its id, name, latest release, installed version and
-#: description -- the ones with every word typed in *Find*, to install or
-#: update one.  As wide and tall as the screen allows.  Its answer is
+#: Navigator), its id, name, category, latest release, installed version and
+#: description -- the ones of the *Category* chosen with every word typed in
+#: *Find* (in the id, name, description or tags), to install or update one.  As wide and tall as the screen allows.  Its answer is
 #: ``("install", id, version)`` -- the newest release for this Navigator,
 #: Python and machine -- or None.
 PluginCatalogueDialog(Dialog):
@@ -39,10 +40,19 @@ PluginCatalogueDialog(Dialog):
             left: 14
             right: 2
 
+    #: All, or one category: those the index's plugins name.
+    ChoiceField:
+        id: category
+        x: 2
+        y: 2
+        width: 44
+        label_text: "~C~ategory"
+        label_width: 12
+
     #: How many are listed, and how many of them are installed.
     StaticText:
         id: counts
-        y: 2
+        y: 3
         height: 1
         wrap: False
         text: ""
@@ -56,10 +66,10 @@ PluginCatalogueDialog(Dialog):
         anchors:
             left: 2
             right: 2
-            top: 3
+            top: 4
             bottom: 6
 
-    #: The focused plugin: its description, licence, maintainers and home page.
+    #: The focused plugin: its description, category and tags, licence, maintainers and home page.
     StaticText:
         id: about
         height: 4

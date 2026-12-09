@@ -23,7 +23,7 @@ runs.
 | On after a restart, Off after a restart, Removed after a restart, *version* after a restart | A change that waits for Navigator to start again |
 
 The lines under the list are about the plugin under the cursor: why it failed or is left out, if it did, then its
-description, then where it comes from: installed by Navigator, installed with pip, or a directory in `plugins/` beside
+description, its category and tags, then where it comes from: installed by Navigator, installed with pip, or a directory in `plugins/` beside
 `navigator.ini`.
 
 | Button | What it does |
@@ -57,20 +57,22 @@ Common reasons:
 
 `Catalogue` reads the plugin index, the list of plugins that Navigator's maintainers have read, and shows them in a
 grid as large as the screen allows. Type in `Find` (or just type in the grid) to keep the plugins with every word typed
-in their name or description. Each row shows:
+in their name, description or tags. `Category` keeps those of one kind: files and drives, viewers and documents,
+development, system, multimedia, productivity, AI, games, or all of them. Each row shows:
 
 | Column | What it shows |
 |---|---|
 | Status | *Installed*, *Update* (a newer release than yours is out), *Unavailable* (no release suits this Navigator, Python or computer), or nothing: not installed |
 | Plugin, Name | The plugin's id and its name |
+| Category | What kind of plugin it is (on a screen wide enough; otherwise it is shown under the grid) |
 | Latest | Its newest release that suits this Navigator, Python and computer |
 | Installed | The version you have, if any |
 | Description | What it does (on a screen wide enough; otherwise it is shown under the grid) |
 
 Installed plugins are drawn in the list's highlight colour, updates in bold, and unavailable ones faint. Click a
 column's title to sort by it, and again to reverse. The line over the grid counts the plugins listed, how many are
-installed and how many have an update. Under the grid is the description of the plugin at the cursor, and what is
-installed of it.
+installed and how many have an update. Under the grid is the description of the plugin at the cursor, its category and
+tags, and what is installed of it.
 
 The button beside it says what it will do: `Install` installs the newest suitable release, `Update` replaces your
 version with it, and it reads `Installed` (and does nothing) when you have the latest.
@@ -91,7 +93,7 @@ The `nav plugin` command does the same without opening Navigator:
 
 ```
 nav plugin list                    every plugin and its state
-nav plugin search WORDS            the catalogue's plugins with those words
+nav plugin search WORDS            the catalogue's plugins with those words (--category ID: of one kind)
 nav plugin install NAME            a plugin from the catalogue (NAME==VERSION for one release)
 nav plugin install FILE.whl        a plugin from a file or an https:// address, after asking
 nav plugin update                  newer releases of what the catalogue installed

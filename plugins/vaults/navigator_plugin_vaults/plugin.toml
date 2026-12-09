@@ -1,12 +1,14 @@
 # What the plugin is; Navigator reads it without importing the code.
 id = "vaults"
 name = "Vaults"
-version = "0.1.2"
+version = "0.1.3"
 api = 1
 entry = "navigator_plugin_vaults:VaultsPlugin"
 description = "gocryptfs, CryFS and VeraCrypt vaults opened in a panel with their password, and locked again."
 homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/vaults"
 license = "MIT"
+category = "files"
+tags = ["gocryptfs", "cryfs", "veracrypt", "encryption", "vault"]
 
 # What "remove with its data" deletes: its [plugin_vaults] settings; it keeps no tables or keys.
 [data]

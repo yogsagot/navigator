@@ -22,8 +22,12 @@ are installed.
 #### `CatalogueList.SORTS`
 
 ```python
-SORTS = ('status', 'id', 'name', 'newest', 'installed', 'description')
+property SORTS: tuple[str, ...]
 ```
+
+*Documented on [`ColumnList.SORTS`](../../shell/process_list/process_list.md#columnlistsorts):*
+
+Each column's sort key, in the columns' order.
 
 #### `CatalogueList.wide`
 
@@ -31,7 +35,7 @@ SORTS = ('status', 'id', 'name', 'newest', 'installed', 'description')
 property wide: bool
 ```
 
-Whether there is room for a *Description* column.
+Whether there is room for the *Category* and *Description* columns.
 
 #### `CatalogueList.WIDTHS`
 
@@ -150,6 +154,12 @@ ID_WIDTH = 12
 NAME_WIDTH = 24
 ```
 
+### `CATEGORY_WIDTH`
+
+```python
+CATEGORY_WIDTH = 20
+```
+
 ### `VERSION_WIDTH`
 
 ```python
@@ -168,8 +178,8 @@ INSTALLED_WIDTH = 11
 WIDE = 100
 ```
 
-How wide the grid must be for a *Description* column: narrower, *Name* takes what is left, and the description
-is read under the grid.
+How wide the grid must be for the *Category* and *Description* columns: narrower, *Name* takes what is left, and
+the category and the description are read under the grid.
 
 ### `STATUS_ORDER`
 

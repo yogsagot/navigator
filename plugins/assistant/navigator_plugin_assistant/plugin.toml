@@ -1,12 +1,14 @@
 # What the plugin is; Navigator reads it without importing the code.
 id = "assistant"
 name = "Assistant"
-version = "0.1.2"
+version = "0.1.3"
 api = 1
 entry = "navigator_plugin_assistant:AssistantPlugin"
 description = "Claude explains and summarises files, writes shell commands from a description and commit messages from staged changes -- only when asked."
 homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/assistant"
 license = "MIT"
+category = "ai"
+tags = ["claude", "anthropic", "llm", "explain", "commit"]
 
 # What "remove with its data" deletes: its [plugin_assistant] settings (the keyring's key is left; Options removes it).
 [data]

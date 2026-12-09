@@ -42,6 +42,9 @@ class Row:
     running_version: str = ""
     #: Its page in Options > Settings, if it registered one.
     settings_page: str = ""
+    #: Its ``plugin.toml``'s category and tags.
+    category: str = ""
+    tags: tuple[str, ...] = ()
 
     @property
     def removable(self) -> bool:
@@ -119,7 +122,8 @@ def gather(running: Any, settings_path: Path, *, store_base: Path | None = None,
             record.name, manifest.name if manifest else record.name, manifest.version if manifest else "",
             this_run, state, _kind(record, folders), record.source,
             manifest.description if manifest else "", record.error or (current.error if current else ""),
-            running_version, pages.get(record.name, ""))
+            running_version, pages.get(record.name, ""),
+            manifest.category if manifest else "", manifest.tags if manifest else ())
     # Loaded now and gone by the next start: removed, its directory taken away, uninstalled by pip.
     for name, record in now.items():
         if name in rows:
@@ -129,5 +133,6 @@ def gather(running: Any, settings_path: Path, *, store_base: Path | None = None,
         rows[name] = Row(name, manifest.name if manifest else name, manifest.version if manifest else "",
                          this_run, "removed", "store" if name in removing else _kind(record, folders),
                          record.source, manifest.description if manifest else "", record.error,
-                         settings_page=pages.get(name, ""))
+                         settings_page=pages.get(name, ""), category=manifest.category if manifest else "",
+                         tags=manifest.tags if manifest else ())
     return sorted(rows.values(), key=lambda row: row.name.lower())

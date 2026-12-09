@@ -1,12 +1,14 @@
 # What the plugin is; Navigator reads it without importing the code.
 id = "documents"
 name = "Documents"
-version = "0.1.2"
+version = "0.1.3"
 api = 1
 entry = "navigator_plugin_documents:DocumentsPlugin"
 description = "EPUB, Word, OpenDocument, FictionBook and Jupyter notebooks read in F3's Markup view."
 homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/documents"
 license = "MIT"
+category = "viewers"
+tags = ["epub", "docx", "odt", "fb2", "ipynb", "ebook"]
 
 # What "remove with its data" deletes: nothing -- it keeps no settings, tables or keys.
 [data]

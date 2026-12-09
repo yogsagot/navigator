@@ -1,12 +1,14 @@
 # What the plugin is; Navigator reads it without importing the code.
 id = "git"
 name = "Git"
-version = "0.2.2"
+version = "0.2.3"
 api = 1
 entry = "navigator_plugin_git:GitPlugin"
 description = "git Log, Commit window and Branches, in Navigator's windows."
 homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/git"
 license = "MIT"
+category = "development"
+tags = ["git", "vcs", "commit", "branches", "log", "diff"]
 
 # What "remove with its data" deletes: its [plugin_git] settings and its key bindings; it keeps no tables.
 [data]

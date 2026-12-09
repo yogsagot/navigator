@@ -35,6 +35,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from navigator.lib.plugins import manifest as manifests
+from navigator.lib.plugins.manifest import CATEGORIES
 
 __all__ = ["Report", "check", "new"]
 
@@ -50,6 +51,7 @@ def files_for(plugin_id: str, name: str) -> dict[str, str]:
     """The skeleton's files, by path relative to the project."""
     package = f"navigator_plugin_{plugin_id}"
     cls = _class_name(plugin_id)
+    categories = ", ".join(CATEGORIES)
     files = {
         "pyproject.toml": f'''\
             # `python -m build` makes the wheel; `nav plugin check .` first.
@@ -97,6 +99,10 @@ def files_for(plugin_id: str, name: str) -> dict[str, str]:
             description = "{name}: a Navigator plugin"
             homepage = ""
             license = ""
+            # Where the catalogue lists it: {categories}.
+            category = "other"
+            # Words the catalogue's Find matches: lower case, at most 8.
+            tags = []
 
             # What "remove with its data" deletes.
             [data]
@@ -301,6 +307,10 @@ def check(path: Path, *, load: bool = True) -> Report:
                                "every other module")
     if not manifest.license:
         report.warnings.append("plugin.toml: no license; the plugin index lists it")
+    if not manifest.category:
+        report.warnings.append(f"plugin.toml: no category; the catalogue lists it under none ({', '.join(CATEGORIES)})")
+    if not manifest.tags:
+        report.warnings.append("plugin.toml: no tags; the catalogue's Find matches only its id, name and description")
     # The project.
     _pyproject(project / "pyproject.toml", manifest, report)
     # The markup.

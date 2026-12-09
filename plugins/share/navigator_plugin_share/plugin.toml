@@ -1,12 +1,14 @@
 # What the plugin is; Navigator reads it without importing the code.
 id = "share"
 name = "Web share"
-version = "0.1.2"
+version = "0.1.3"
 api = 1
 entry = "navigator_plugin_share:SharePlugin"
 description = "Share the selected files on the local network for a while: an address with a QR code to scan with a phone."
 homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/share"
 license = "MIT"
+category = "files"
+tags = ["http", "qr", "share", "network", "upload"]
 
 # What "remove with its data" deletes: its [plugin_share] settings; it keeps no tables or keys.
 [data]

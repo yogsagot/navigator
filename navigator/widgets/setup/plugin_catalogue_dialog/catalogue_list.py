@@ -15,11 +15,12 @@ from navigator.widgets.shell.process_list.process_list import ColumnList
 STATUS_WIDTH = 13
 ID_WIDTH = 12
 NAME_WIDTH = 24
+CATEGORY_WIDTH = 20
 VERSION_WIDTH = 10
 INSTALLED_WIDTH = 11
 
-#: How wide the grid must be for a *Description* column: narrower, *Name* takes what is left, and the description
-#: is read under the grid.
+#: How wide the grid must be for the *Category* and *Description* columns: narrower, *Name* takes what is left, and
+#: the category and the description are read under the grid.
 WIDE = 100
 
 #: What a plugin of the index is here, as a class on its row's ``row`` part.
@@ -39,17 +40,21 @@ class CatalogueList(ColumnList):
     """The index's entries (:attr:`items`), with :attr:`have` -- the installed versions by id -- saying which
     are installed."""
 
-    SORTS = ("status", "id", "name", "newest", "installed", "description")
+    @property
+    def SORTS(self) -> tuple[str, ...]:  # noqa: N802 -- ColumnList's name for it: a column's sort, by position
+        if self.wide:
+            return ("status", "id", "name", "category", "newest", "installed", "description")
+        return ("status", "id", "name", "newest", "installed")
 
     @property
     def wide(self) -> bool:
-        """Whether there is room for a *Description* column."""
+        """Whether there is room for the *Category* and *Description* columns."""
         return self.inner_width >= WIDE
 
     @property
     def WIDTHS(self) -> tuple[int | None, ...]:  # noqa: N802 -- ColumnList's name for it
         if self.wide:
-            return (STATUS_WIDTH, ID_WIDTH, NAME_WIDTH, VERSION_WIDTH, INSTALLED_WIDTH, None)
+            return (STATUS_WIDTH, ID_WIDTH, NAME_WIDTH, CATEGORY_WIDTH, VERSION_WIDTH, INSTALLED_WIDTH, None)
         return (STATUS_WIDTH, ID_WIDTH, None, VERSION_WIDTH, INSTALLED_WIDTH)
 
     def __init__(self, **kwargs: Any) -> None:
@@ -73,14 +78,20 @@ class CatalogueList(ColumnList):
                 UNAVAILABLE: tr("Unavailable")}[self.status(entry)]
 
     def titles(self) -> tuple[str, ...]:
-        titles = (tr("Status"), tr("Plugin"), tr("Name"), tr("Latest"), tr("Installed"), tr("Description"))
-        return titles if self.wide else titles[:5]
+        if self.wide:
+            return (tr("Status"), tr("Plugin"), tr("Name"), tr("Category"), tr("Latest"), tr("Installed"),
+                    tr("Description"))
+        return (tr("Status"), tr("Plugin"), tr("Name"), tr("Latest"), tr("Installed"))
 
     def cells(self, entry: Any) -> list[tuple[str, bool]]:
-        cells = [(self.status_text(entry), False), (entry.id, False), (entry.name, False),
-                 (newest(entry) or "-", True), (self.have.get(entry.id, ""), True),
-                 (" ".join(entry.description.split()), False)]
-        return cells if self.wide else cells[:5]
+        from navigator.lib.plugins.manifest import category_caption
+
+        first = [(self.status_text(entry), False), (entry.id, False), (entry.name, False)]
+        versions = [(newest(entry) or "-", True), (self.have.get(entry.id, ""), True)]
+        if self.wide:
+            return [*first, (category_caption(entry.category), False), *versions,
+                    (" ".join(entry.description.split()), False)]
+        return [*first, *versions]
 
     def row_text(self, index: int, item: Any) -> str:
         return f"{item.id} {item.name}"

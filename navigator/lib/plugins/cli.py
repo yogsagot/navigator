@@ -35,6 +35,7 @@ from pathlib import Path
 from typing import Any, Callable, TextIO
 
 from navigator.lib.plugins import index, store
+from navigator.lib.plugins.manifest import CATEGORIES
 
 #: The words after ``nav plugin`` this module answers; anything else is a directory to open.
 VERBS = ("list", "info", "search", "install", "update", "remove", "enable", "disable", "new", "check")
@@ -82,8 +83,11 @@ def parser() -> argparse.ArgumentParser:
     verbs.add_parser("list", help="every plugin found, where it came from and its state")
     info = verbs.add_parser("info", help="what one plugin's plugin.toml says, and where it is")
     info.add_argument("id")
-    search = verbs.add_parser("search", help="the plugin index's plugins, those with every word given")
+    search = verbs.add_parser("search", help="the plugin index's plugins, those with every word given (in the "
+                                             "id, name, description or tags)")
     search.add_argument("words", nargs="*")
+    search.add_argument("--category", default="", help="only those of this category (--categories lists them)")
+    search.add_argument("--categories", action="store_true", help="list the categories a plugin may name")
     install = verbs.add_parser("install", help="a plugin from the plugin index by its id (ID or ID==VERSION), "
                                                "or its wheel or zip from a file or an https address with the "
                                                "wheels of what it needs")
@@ -231,7 +235,10 @@ def _info(plugin_id: str, settings_path: Path, out: TextIO) -> int:
         raise store.StoreError(f"there is no plugin {plugin_id}" if record is None else record.error)
     manifest = record.manifest
     lines = [("id", manifest.id), ("name", manifest.name), ("version", manifest.version),
-             ("description", manifest.description), ("homepage", manifest.homepage), ("license", manifest.license),
+             ("description", manifest.description),
+             ("category", f"{manifest.category} ({CATEGORIES[manifest.category]})" if manifest.category else ""),
+             ("tags", ", ".join(manifest.tags)),
+             ("homepage", manifest.homepage), ("license", manifest.license),
              ("plugin API", str(manifest.api)), ("Navigator", manifest.navigator or "any"),
              ("state", _state(record.state) + (f": {record.error}" if record.error else "")),
              ("from", record.source),
@@ -263,19 +270,31 @@ def _index(args: argparse.Namespace, settings_path: Path, out: TextIO) -> index.
 
 
 def _search(args: argparse.Namespace, settings_path: Path, out: TextIO) -> int:
+    if args.categories:
+        for category, caption in CATEGORIES.items():
+            print(f"{category:16} {caption}", file=out)
+        return 0
+    if args.category and args.category not in CATEGORIES:
+        print(f"nav plugin: no category {args.category}; one of {', '.join(CATEGORIES)}", file=sys.stderr)
+        return 2
     found = _index(args, settings_path, out)
     have = {each.id: each.version for each in store.installed()}
-    entries = found.search(" ".join(args.words))
+    entries = found.search(" ".join(args.words), args.category)
     if not entries:
-        print("Nothing in the plugin index has " + (" ".join(args.words) or "any plugin") + ".", file=out)
+        what = " ".join(args.words) or "any plugin"
+        print(f"Nothing in the plugin index has {what}" + (f" in {args.category}" if args.category else "") + ".",
+              file=out)
         return 0
     for entry in entries:
         usable = entry.usable()
         newest = usable[0].version if usable else "-"
         mark = f"  (installed: {have[entry.id]})" if entry.id in have else ""
-        print(f"{entry.id:16} {newest:10} {entry.name}{mark}", file=out)
+        kind = f"  [{entry.category}]" if entry.category else ""
+        print(f"{entry.id:16} {newest:10} {entry.name}{kind}{mark}", file=out)
         if entry.description:
             print(f"{'':16} {'':10} {entry.description}", file=out)
+        if entry.tags:
+            print(f"{'':16} {'':10} tags: {', '.join(entry.tags)}", file=out)
         if not usable:
             print(f"{'':16} {'':10} (no release for this Navigator, Python or machine)", file=out)
     return 0

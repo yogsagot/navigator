@@ -415,10 +415,11 @@ def build(entries: Path, *, sources: Sources, locker: Locker, previous: dict[str
         # What the newest release fetched says of itself; else what the index said before.
         if newest is not None:
             about = {"name": newest.name, "description": newest.description, "homepage": newest.homepage,
-                     "license": newest.license}
+                     "license": newest.license, "category": newest.category, "tags": list(newest.tags)}
         else:
             before = (previous or {}).get("plugins", {}).get(plugin_id, {})
-            about = {key: before.get(key, "") for key in ("name", "description", "homepage", "license")}
+            about = {key: before.get(key, "") for key in ("name", "description", "homepage", "license", "category")}
+            about["tags"] = list(before.get("tags", []))
         plugins[plugin_id] = {**about, "name": about["name"] or plugin_id,
                               "homepage": entry.get("homepage") or about["homepage"],
                               "maintainers": list(entry.get("maintainers", [])), "versions": versions}

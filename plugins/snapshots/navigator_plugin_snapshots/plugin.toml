@@ -1,12 +1,14 @@
 # What the plugin is; Navigator reads it without importing the code.
 id = "snapshots"
 name = "Snapshots"
-version = "0.1.2"
+version = "0.1.3"
 api = 1
 entry = "navigator_plugin_snapshots:SnapshotsPlugin"
 description = "Previous versions of a directory or file from snapper, Timeshift, ZFS and NetApp snapshots: browse, compare, restore."
 homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/snapshots"
 license = "MIT"
+category = "files"
+tags = ["snapper", "timeshift", "zfs", "btrfs", "versions", "restore"]
 
 # What "remove with its data" deletes: nothing -- it keeps no settings, tables or keys.
 [data]

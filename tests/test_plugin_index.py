@@ -63,6 +63,20 @@ def test_an_index_of_another_schema_or_none_is_refused_and_a_bad_entry_left_out(
     assert list(read.plugins) == ["good"] and len(read.notes) == 2
 
 
+def test_an_entrys_category_and_tags_are_found_by_search():
+    read = index.parse({"schema": 1, "plugins": {
+        "alpha": {**entry(), "category": "development", "tags": ["vcs", "commit"]},
+        "beta": {**entry(name="Beta", description="Beta things"), "category": "games"},
+        "gamma": {**entry(name="Gamma", description="Gamma"), "category": "teleportation"},  # a newer Navigator's
+        "delta": entry(name="Delta", description="Delta")}})  # an index written before categories
+    assert read.plugins["alpha"].tags == ("vcs", "commit") and read.plugins["delta"].category == ""
+    assert read.plugins["gamma"].category == "other"
+    assert [e.id for e in read.search("commit")] == ["alpha"]  # a tag
+    assert [e.id for e in read.search("", "games")] == ["beta"]
+    assert [e.id for e in read.search("things", "development")] == ["alpha"]
+    assert read.categories() == ["development", "games", "other"]  # CATEGORIES' order
+
+
 def test_usable_releases_speak_the_api_fit_navigator_and_have_a_lock():
     def made(version, api=1, navigator="", locks=(("3.12", "any"),)):
         return index.Release(version, api, navigator, "u", "s", 0,
@@ -173,6 +187,25 @@ def test_nav_plugin_search_install_and_update_from_the_index(tmp_path):
     assert status == 1
 
 
+def test_nav_plugin_search_by_category_and_tag_and_info_says_them(tmp_path):
+    one = plugin_wheel(tmp_path / "1", "alpha", "1.0", extra='category = "games"\ntags = ["cards"]\n')
+    address = write_index(tmp_path, {
+        "alpha": {**entry(release(one, "1.0")), "category": "games", "tags": ["cards"]},
+        "beta": {**entry(release(plugin_wheel(tmp_path / "b", "beta"), "1.0"), name="Beta", description="Other"),
+                 "category": "system"}})
+    status, said = run("--index", address, "search", "--category", "games")
+    assert status == 0 and "alpha" in said and "[games]" in said and "tags: cards" in said and "beta" not in said
+    assert "alpha" in run("--index", address, "search", "cards")[1]  # a tag
+    assert "Nothing in the plugin index has any plugin in ai." in run("--index", address, "search", "--category",
+                                                                       "ai")[1]
+    assert run("--index", address, "search", "--category", "nonsense")[0] == 2
+    said = run("search", "--categories")[1]
+    assert "development      Development" in said and "games            Games" in said
+    run("--index", address, "install", "alpha")
+    said = run("info", "alpha")[1]
+    assert "category:     games (Games)" in said and "tags:         cards" in said
+
+
 def test_the_index_addresses_come_from_the_settings_else_the_published_ones():
     from navigator.settings import Settings
 
@@ -216,7 +249,7 @@ def test_the_builder_checks_each_release_and_writes_what_the_client_reads(tmp_pa
     entries.mkdir()
     (entries / "alpha.toml").write_text('source = "pypi:alpha"\nmaintainers = ["A"]\nreviewed = "1.1"\n')
     (entries / "beta.toml").write_text('source = "pypi:beta"\nreviewed = "*"\n')
-    good = plugin_wheel(tmp_path / "1", "alpha", "1.0")
+    good = plugin_wheel(tmp_path / "1", "alpha", "1.0", extra='category = "games"\ntags = ["cards"]\n')
     later = plugin_wheel(tmp_path / "2", "alpha", "1.1", requires=["navigator-fm"])
     unread = plugin_wheel(tmp_path / "3", "alpha", "1.2")
     misnamed = plugin_wheel(tmp_path / "4", "gamma", "1.0")
@@ -231,6 +264,7 @@ def test_the_builder_checks_each_release_and_writes_what_the_client_reads(tmp_pa
     assert list(built["plugins"]) == ["alpha"]
     alpha = built["plugins"]["alpha"]
     assert [each["version"] for each in alpha["versions"]] == ["1.0"]
+    assert (alpha["category"], alpha["tags"]) == ("games", ["cards"])  # the newest release's plugin.toml says
     assert alpha["versions"][0]["locks"] == [{"python": "3.12", "platform": "any", "dependencies": []},
                                              {"python": "3.13", "platform": "any", "dependencies": []}]
     text = "\n".join(report)
@@ -246,6 +280,7 @@ def test_the_builder_checks_each_release_and_writes_what_the_client_reads(tmp_pa
     rebuilt = build.build(entries, sources=again, locker=FakeLocker(), previous=built, platforms=["linux_x86_64"])
     assert rebuilt["plugins"]["alpha"]["versions"] == alpha["versions"]
     assert good.as_uri() not in again.fetched and rebuilt["plugins"]["alpha"]["name"] == "alpha"
+    assert (rebuilt["plugins"]["alpha"]["category"], rebuilt["plugins"]["alpha"]["tags"]) == ("games", ["cards"])
 
 
 def test_locks_collapse_to_any_only_when_every_machine_has_the_same_pure_wheels():

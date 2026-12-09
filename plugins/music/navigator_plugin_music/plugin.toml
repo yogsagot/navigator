@@ -1,12 +1,14 @@
 # What the plugin is; Navigator reads it without importing the code.
 id = "music"
 name = "Music"
-version = "0.1.2"
+version = "0.1.3"
 api = 1
 entry = "navigator_plugin_music:MusicPlugin"
 description = "Song tags (artist, album, title, track, length) as panel columns, renaming songs by their tags, and editing tags."
 homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/music"
 license = "MIT"
+category = "multimedia"
+tags = ["id3", "mp3", "flac", "ogg", "music", "tags", "rename"]
 
 # What "remove with its data" deletes: nothing -- it keeps no settings, tables or keys.
 [data]

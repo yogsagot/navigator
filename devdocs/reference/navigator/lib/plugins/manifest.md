@@ -17,6 +17,8 @@ Every plugin package has one at its root, beside its `__init__.py`:
     description = "..."
     homepage = "https://..."
     license = "MIT"
+    category = "development"          # one of CATEGORIES: where the catalogue lists it
+    tags = ["git", "vcs", "commit"]   # words the catalogue's Find matches (lower case, at most 8)
 
     [data]                            # what removing it with its data deletes
     settings = true                   # [plugin_git*] in navigator.ini
@@ -134,6 +136,22 @@ license: str = ''
 data: DataPolicy = field(default_factory=DataPolicy)
 ```
 
+#### `Manifest.category`
+
+```python
+category: str = ''
+```
+
+One of [`CATEGORIES`](#categories), or `""` when it names none.
+
+#### `Manifest.tags`
+
+```python
+tags: tuple[str, ...] = ()
+```
+
+Words to find it by: lower case, at most [`MAX_TAGS`](#max_tags).
+
 #### `Manifest.path`
 
 ```python
@@ -167,6 +185,24 @@ property root: Path | None
 The package's directory, where its assets are (`docs/`, `styles/`...).
 
 ## Functions
+
+### `category_caption()`
+
+```python
+def category_caption(category: str) -> str
+```
+
+*category*'s caption in the current language; one this Navigator does not know (a newer index's) is
+*Other*'s, and none is `""`.
+
+### `kind_line()`
+
+```python
+def kind_line(category: str, tags: tuple[str, ...] | list[str]) -> str
+```
+
+The line the catalogue and the Plugins box show under a plugin's description: its category's caption and
+its tags, `Development — Tags: git, vcs`; `""` for neither.
 
 ### `read()`
 
@@ -242,6 +278,31 @@ ENTRY = re.compile('[A-Za-z_]\\w*(\\.[A-Za-z_]\\w*)*:[A-Za-z_]\\w*(\\.[A-Za-z_]\
 ```
 
 An `entry`: `package.module:Class`.
+
+### `CATEGORIES`
+
+```python
+CATEGORIES: dict[str, str] = {'files': tr_noop('Files and drives'), 'viewers': tr_noop('Viewers and docume...
+```
+
+The categories a plugin may name, in the order the catalogue lists them, with their captions (English; shown
+through `tr`).  A fixed list, so the catalogue groups and filters by it and every language names them.
+
+### `TAG`
+
+```python
+TAG = re.compile('[a-z0-9][a-z0-9+.-]{0,19}\\Z')
+```
+
+A tag: lower-case letters and digits, and `+`, `.`, `-` after the first (`c++`, `id3`, `k8s`).
+
+### `MAX_TAGS`
+
+```python
+MAX_TAGS = 8
+```
+
+How many tags a plugin may give.
 
 ### `CLAUSE`
 

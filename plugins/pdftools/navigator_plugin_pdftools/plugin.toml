@@ -1,12 +1,14 @@
 # What the plugin is; Navigator reads it without importing the code.
 id = "pdftools"
 name = "PDF tools"
-version = "0.1.2"
+version = "0.1.3"
 api = 1
 entry = "navigator_plugin_pdftools:PdfToolsPlugin"
 description = "Merge PDF files, split them into pages, extract and rotate pages, encrypt and decrypt."
 homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/pdftools"
 license = "MIT"
+category = "productivity"
+tags = ["pdf", "merge", "split", "rotate", "encrypt"]
 
 # What "remove with its data" deletes: nothing -- it keeps no settings, tables or keys.
 [data]

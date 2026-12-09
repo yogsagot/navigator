@@ -28,6 +28,15 @@ class PluginCatalogueDialog(Dialog):
         self.entries.sort = "id"
         self.shown: list[Any] = []
         self._words: str | None = None
+        self._category: str | None = None
+        from navigator.lib.plugins.manifest import category_caption
+
+        #: *Category*'s choices, caption to id: *All* first, then those the index's plugins name.
+        self.categories = {tr("All"): ""}
+        self.categories.update((category_caption(each), each)
+                               for each in (index.categories() if index is not None else []))
+        self.category.choices = list(self.categories)
+        self.category.value = tr("All")
         self._filter("")
         notes = list(getattr(index, "notes", []))
         self.note.text = escape_caption(notes[0]) if notes else ""
@@ -37,10 +46,11 @@ class PluginCatalogueDialog(Dialog):
         effect(self, PluginCatalogueDialog._follow)
 
     def _follow(self) -> None:
-        """A word typed in *Find*, or the cursor moved (an effect)."""
+        """A word typed in *Find*, a category chosen, or the cursor moved (an effect)."""
         words = self.find.value
+        category = self.categories.get(self.category.value, "")
         _ = self.entries.cursor
-        if words != self._words:
+        if words != self._words or category != self._category:
             self._filter(words)
         self._describe()
 
@@ -60,11 +70,17 @@ class PluginCatalogueDialog(Dialog):
             return newer_key(self.have.get(entry.id, "0")), entry.id
         if by == "description":
             return entry.description.casefold(), entry.id
+        if by == "category":
+            from navigator.lib.plugins.manifest import CATEGORIES
+
+            order = list(CATEGORIES)
+            return (order.index(entry.category) if entry.category in order else len(order)), entry.id
         return entry.id
 
     def _filter(self, words: str) -> None:
         self._words = words
-        found = self.index.search(words) if self.index is not None else []
+        self._category = self.categories.get(self.category.value, "")
+        found = self.index.search(words, self._category) if self.index is not None else []
         self.shown = sorted(found, key=self._key, reverse=self.entries.descending)
         self.entries.items = list(self.shown)
         self.entries.cursor = 0
@@ -106,7 +122,12 @@ class PluginCatalogueDialog(Dialog):
         if entry is None:
             self.about.text = ""
             return
+        from navigator.lib.plugins.manifest import kind_line
+
         lines = [entry.description] if entry.description else []
+        kind = kind_line(entry.category, entry.tags)
+        if kind:
+            lines.append(kind)
         if status == UNAVAILABLE:
             lines.append(tr("No release of it is for this Navigator, Python or machine."))
         else:

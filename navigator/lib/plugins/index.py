@@ -15,6 +15,7 @@ Schema 1::
      "plugins": {"git": {
         "name": "Git status", "description": "...", "homepage": "...", "license": "MIT",
         "maintainers": ["..."],
+        "category": "development", "tags": ["git", "vcs"],    # optional: an index without them reads
         "versions": [{
             "version": "1.2.0", "api": 1, "navigator": ">=0.3,<0.5",
             "wheel": {"url": "https://files.pythonhosted.org/...whl" or "wheels/...whl", "sha256": "...", "size": 1},
@@ -132,6 +133,11 @@ class Entry:
     license: str = ""
     maintainers: tuple[str, ...] = ()
     releases: tuple[Release, ...] = ()
+    #: Its ``plugin.toml``'s category (``manifest.CATEGORIES``; one this Navigator does not know reads as
+    #: ``other``), ``""`` for none.
+    category: str = ""
+    #: Its ``plugin.toml``'s tags.
+    tags: tuple[str, ...] = ()
 
     def usable(self, version: str | None = None, apis: Any = None, python: str | None = None,
                machine: str | None = None) -> list[Release]:
@@ -166,12 +172,19 @@ class Index:
     verified: bool = False
     notes: list[str] = field(default_factory=list)
 
-    def search(self, text: str = "") -> list[Entry]:
-        """The plugins whose id, name or description hold every word of *text* (case ignored), by id; all of them
-        for no words."""
+    def search(self, text: str = "", category: str = "") -> list[Entry]:
+        """The plugins whose id, name, description or tags hold every word of *text* (case ignored), of
+        *category* when given, by id; all of them for no words and no category."""
         words = text.lower().split()
         return [entry for entry in sorted(self.plugins.values(), key=lambda each: each.id)
-                if all(word in f"{entry.id} {entry.name} {entry.description}".lower() for word in words)]
+                if (not category or entry.category == category)
+                and all(word in f"{entry.id} {entry.name} {entry.description} {' '.join(entry.tags)}".lower()
+                        for word in words)]
+
+    def categories(self) -> list[str]:
+        """The categories its plugins name, in ``manifest.CATEGORIES``' order."""
+        named = {entry.category for entry in self.plugins.values() if entry.category}
+        return [category for category in manifests.CATEGORIES if category in named]
 
 
 def newer_key(version: str) -> tuple[int, ...]:
@@ -219,9 +232,13 @@ def parse(data: Any, address: str = "") -> Index:
                 releases.append(Release(str(version["version"]), int(version["api"]), str(version.get("navigator", "")),
                                         _absolute(str(wheel["url"]), address), str(wheel["sha256"]),
                                         int(wheel.get("size", 0)), locks))
+            category = str(raw.get("category", "") or "")
+            if category and category not in manifests.CATEGORIES:
+                category = "other"  # a newer Navigator's category: listed, under Other
             index.plugins[plugin_id] = Entry(plugin_id, str(raw.get("name", plugin_id)), str(raw.get("description", "")),
                                              str(raw.get("homepage", "")), str(raw.get("license", "")),
-                                             tuple(str(each) for each in raw.get("maintainers", [])), tuple(releases))
+                                             tuple(str(each) for each in raw.get("maintainers", [])), tuple(releases),
+                                             category, tuple(str(each) for each in raw.get("tags", [])))
         except (KeyError, TypeError, ValueError) as error:
             index.notes.append(f"{plugin_id}: left out, its entry does not read ({error})")
     return index

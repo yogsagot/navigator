@@ -106,6 +106,20 @@ settings_page: str = ''
 
 Its page in Options > Settings, if it registered one.
 
+#### `Row.category`
+
+```python
+category: str = ''
+```
+
+Its `plugin.toml`'s category and tags.
+
+#### `Row.tags`
+
+```python
+tags: tuple[str, ...] = ()
+```
+
 #### `Row.removable`
 
 ```python

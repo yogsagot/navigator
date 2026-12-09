@@ -82,12 +82,33 @@ entry = "navigator_plugin_protect:ProtectPlugin"
 description = "..."
 homepage = "https://..."
 license = "MIT"
+category = "files"                               # where the catalogue lists it (optional, one of the table below)
+tags = ["protect", "erase", "safety"]            # words the catalogue's Find matches (optional, at most 8)
 
 [data]                                           # what removing it with its data deletes
 settings = true                                  # [plugin_protect*] in navigator.ini
 tables = false                                   # plugin_protect_* tables in navigator.db
 keybindings = false                              # [plugin_protect*] in keybindings.ini
 ```
+
+`category` is one of a fixed list, so the catalogue can group and filter by it and every language names it
+(`nav plugin search --categories` prints it):
+
+| `category` | Shown as |
+|---|---|
+| `files` | Files and drives: drives, archives, file operations |
+| `viewers` | Viewers and documents: what F3 shows, formats read |
+| `development` | Development: version control, containers, programming |
+| `system` | System: services, schedules, packages |
+| `multimedia` | Multimedia: pictures, music, video |
+| `productivity` | Productivity: documents worked on, PDF |
+| `ai` | AI |
+| `games` | Games |
+| `other` | Other |
+
+`tags` are free: lower-case letters and digits (and `+ . -` after the first), at most 20 characters each and 8 in
+all, not translated. *Find* in the catalogue and `nav plugin search` match them beside the id, name and
+description. `nav plugin check` warns when a plugin has neither; an unknown category or a bad tag keeps it out.
 
 Navigator reads the manifest **without importing the plugin**, so a disabled plugin, or one written for another plugin
 API or outside its `navigator` range, is listed and never runs. The range takes `>=`, `<=`, `>`, `<`, `==`, `!=`

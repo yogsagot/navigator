@@ -1,12 +1,14 @@
 # What the plugin is; Navigator reads it without importing the code.
 id = "binaries"
 name = "Binaries"
-version = "0.1.2"
+version = "0.1.3"
 api = 1
 entry = "navigator_plugin_binaries:BinariesPlugin"
 description = "F3 on an executable or library shows its headers, the libraries it needs, its symbols and strings."
 homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/binaries"
 license = "MIT"
+category = "viewers"
+tags = ["elf", "pe", "macho", "exe", "symbols", "libraries"]
 
 # What "remove with its data" deletes: its [plugin_binaries] settings; it keeps no tables or keys.
 [data]

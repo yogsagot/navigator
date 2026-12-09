@@ -21,6 +21,7 @@ Schema 1:
      "plugins": {"git": {
         "name": "Git status", "description": "...", "homepage": "...", "license": "MIT",
         "maintainers": ["..."],
+        "category": "development", "tags": ["git", "vcs"],    # optional: an index without them reads
         "versions": [{
             "version": "1.2.0", "api": 1, "navigator": ">=0.3,<0.5",
             "wheel": {"url": "https://files.pythonhosted.org/...whl" or "wheels/...whl", "sha256": "...", "size": 1},
@@ -186,6 +187,23 @@ maintainers: tuple[str, ...] = ()
 releases: tuple[Release, ...] = ()
 ```
 
+#### `Entry.category`
+
+```python
+category: str = ''
+```
+
+Its `plugin.toml`'s category (`manifest.CATEGORIES`; one this Navigator does not know reads as
+`other`), `""` for none.
+
+#### `Entry.tags`
+
+```python
+tags: tuple[str, ...] = ()
+```
+
+Its `plugin.toml`'s tags.
+
 #### `Entry.usable()`
 
 ```python
@@ -250,11 +268,19 @@ notes: list[str] = field(default_factory=list)
 #### `Index.search()`
 
 ```python
-def search(text: str='') -> list[Entry]
+def search(text: str='', category: str='') -> list[Entry]
 ```
 
-The plugins whose id, name or description hold every word of *text* (case ignored), by id; all of them
-for no words.
+The plugins whose id, name, description or tags hold every word of *text* (case ignored), of
+*category* when given, by id; all of them for no words and no category.
+
+#### `Index.categories()`
+
+```python
+def categories() -> list[str]
+```
+
+The categories its plugins name, in `manifest.CATEGORIES`' order.
 
 ## Functions
 

@@ -259,15 +259,17 @@ def test_restart_quits_keeps_the_desktop_in_its_own_slot_and_execs(tmp_path, mon
 def test_the_catalogue_filters_as_find_is_typed_and_answers_the_newest_usable_release(tmp_path):
     from navigator.widgets.setup.plugin_catalogue_dialog import PluginCatalogueDialog
 
-    def entry(name, description, api=1):
+    def entry(name, description, api=1, category="files", tags=()):
         locks = [{"python": python, "platform": "any", "dependencies": []} for python in ("3.12", "3.13", "3.14")]
         return {"name": name, "description": description, "license": "MIT", "maintainers": ["A"],
+                "category": category, "tags": list(tags),
                 "versions": [{"version": "1.0", "api": api, "navigator": "",
                               "wheel": {"url": "https://x/a.whl", "sha256": "0" * 64}, "locks": locks},
                              {"version": "2.0", "api": 99, "navigator": "",
                               "wheel": {"url": "https://x/b.whl", "sha256": "0" * 64}, "locks": locks}]}
 
-    found = index.parse({"schema": 1, "plugins": {"git": entry("Git status", "Shows git"),
+    found = index.parse({"schema": 1, "plugins": {"git": entry("Git status", "Shows git", category="development",
+                                                                   tags=["vcs", "commit"]),
                                                   "zip": entry("Zip tools", "More archives"),
                                                   "tags": entry("Tags", "Dolphin's tags"),
                                                   "old": entry("Old", "For another API", api=99)}})
@@ -305,14 +307,29 @@ def test_the_catalogue_filters_as_find_is_typed_and_answers_the_newest_usable_re
         dialog = a.modal
         seen["filtered"] = [e.id for e in dialog.entries.items]
         seen["answer"] = dialog.accept()
+        seen["choices"] = list(dialog.category.choices)
+        dialog.find.value = ""
+        dialog.category.value = "Development"
+
+    def by_category(a):
+        seen["by_category"] = [e.id for e in a.modal.entries.items]
+        a.modal.category.value = "All"
+        a.modal.find.value = "commit"  # a tag
+
+    def by_tag(a):
+        dialog = a.modal
+        seen["by_tag"] = [e.id for e in dialog.entries.items]
+        seen["about"] = dialog.about.text
         dialog.close(None)
 
     run_app(app, [show, Until(lambda a: a.modal is not None), look,
                   lambda a: a.spawn(sort_by_status(a)), Until(lambda a: a.modal.entries.sort == "status"), sorted_look,
-                  Until(lambda a: len(a.modal.entries.items) == 1), filtered])
+                  Until(lambda a: len(a.modal.entries.items) == 1), filtered,
+                  Until(lambda a: [e.id for e in a.modal.entries.items] == ["git"]), by_category,
+                  Until(lambda a: a.modal.find.value == "commit" and len(a.modal.entries.items) == 1), by_tag])
     assert seen["size"] == (116, 38)  # as large as the screen allows
-    assert seen["rows"]["git"][:5] == [("Update", False), ("git", False), ("Git status", False), ("1.0", True),
-                                       ("0.9", True)]
+    assert seen["rows"]["git"][:6] == [("Update", False), ("git", False), ("Git status", False),
+                                       ("Development", False), ("1.0", True), ("0.9", True)]
     assert seen["status"] == {"git": "update", "old": "unavailable", "tags": "installed", "zip": "available"}
     assert seen["counts"] == "4 plugins, 2 installed, 1 update"
     assert seen["note"] == "the plugin index is not verified"
@@ -323,6 +340,11 @@ def test_the_catalogue_filters_as_find_is_typed_and_answers_the_newest_usable_re
     assert seen["by_status"] == ["git", "tags", "zip", "old"]  # update, installed, available, unavailable
     assert seen["filtered"] == ["zip"]
     assert seen["answer"] == ("install", "zip", "1.0")
+    # Category: All, and the categories the index's plugins name, in their order.
+    assert seen["choices"] == ["All", "Files and drives", "Development"]
+    assert seen["by_category"] == ["git"]
+    assert seen["by_tag"] == ["git"]  # Find matches the tags too
+    assert "Development — Tags: vcs, commit" in seen["about"]
 
 
 # -- F1's contents -------------------------------------------------------------------------------------

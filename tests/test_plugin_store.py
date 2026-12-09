@@ -55,19 +55,20 @@ def make_wheel(folder: Path, name: str, version: str, files: dict[str, bytes | s
     return path
 
 
-def plugin_files(plugin_id: str, version: str = "1.0", body: str = "", api: int = 1) -> dict[str, str]:
+def plugin_files(plugin_id: str, version: str = "1.0", body: str = "", api: int = 1, extra: str = "") -> dict[str, str]:
     package = f"navigator_plugin_{plugin_id}"
     return {
         f"{package}/__init__.py": f"from navigator.plugin import Plugin\n{body}\nclass Thing(Plugin):\n    pass\n",
         f"{package}/plugin.toml": (f'id = "{plugin_id}"\nname = "{plugin_id}"\nversion = "{version}"\napi = {api}\n'
-                                   f'entry = "{package}:Thing"\n'),
+                                   f'entry = "{package}:Thing"\n{extra}'),
     }
 
 
 def plugin_wheel(folder: Path, plugin_id: str, version: str = "1.0", **kwargs) -> Path:
     body = kwargs.pop("body", "")
-    return make_wheel(folder, f"navigator_plugin_{plugin_id}", version, plugin_files(plugin_id, version, body),
-                      **kwargs)
+    extra = kwargs.pop("extra", "")
+    return make_wheel(folder, f"navigator_plugin_{plugin_id}", version,
+                      plugin_files(plugin_id, version, body, extra=extra), **kwargs)
 
 
 # -- wheels --------------------------------------------------------------------------------------------

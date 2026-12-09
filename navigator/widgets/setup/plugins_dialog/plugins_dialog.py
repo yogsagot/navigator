@@ -113,6 +113,11 @@ class PluginsDialog(Dialog):
             lines.append(failure)
         if row.description:
             lines.append(row.description)
+        from navigator.lib.plugins.manifest import kind_line
+
+        kind = kind_line(row.category, row.tags)
+        if kind:
+            lines.append(kind)
         lines.append(row.source)
         self.about.text = escape_caption("\n".join(lines))
 

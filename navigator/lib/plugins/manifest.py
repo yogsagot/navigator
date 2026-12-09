@@ -11,6 +11,8 @@ Every plugin package has one at its root, beside its ``__init__.py``::
     description = "..."
     homepage = "https://..."
     license = "MIT"
+    category = "development"          # one of CATEGORIES: where the catalogue lists it
+    tags = ["git", "vcs", "commit"]   # words the catalogue's Find matches (lower case, at most 8)
 
     [data]                            # what removing it with its data deletes
     settings = true                   # [plugin_git*] in navigator.ini
@@ -30,7 +32,10 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
-__all__ = ["FILE", "DataPolicy", "Manifest", "ManifestError", "compatible", "matches", "parse", "read"]
+from navkit.i18n import tr_noop
+
+__all__ = ["CATEGORIES", "FILE", "DataPolicy", "Manifest", "ManifestError", "category_caption", "compatible",
+           "kind_line", "matches", "parse", "read"]
 
 #: The manifest's name, at the root of the plugin's package.
 FILE = "plugin.toml"
@@ -42,6 +47,46 @@ FILE = "plugin.toml"
 ID = re.compile(r"[a-z][a-z0-9]*\Z")
 #: An ``entry``: ``package.module:Class``.
 ENTRY = re.compile(r"[A-Za-z_]\w*(\.[A-Za-z_]\w*)*:[A-Za-z_]\w*(\.[A-Za-z_]\w*)*\Z")
+#: The categories a plugin may name, in the order the catalogue lists them, with their captions (English; shown
+#: through ``tr``).  A fixed list, so the catalogue groups and filters by it and every language names them.
+CATEGORIES: dict[str, str] = {
+    "files": tr_noop("Files and drives"),
+    "viewers": tr_noop("Viewers and documents"),
+    "development": tr_noop("Development"),
+    "system": tr_noop("System"),
+    "multimedia": tr_noop("Multimedia"),
+    "productivity": tr_noop("Productivity"),
+    "ai": tr_noop("AI"),
+    "games": tr_noop("Games"),
+    "other": tr_noop("Other"),
+}
+#: A tag: lower-case letters and digits, and ``+``, ``.``, ``-`` after the first (``c++``, ``id3``, ``k8s``).
+TAG = re.compile(r"[a-z0-9][a-z0-9+.-]{0,19}\Z")
+#: How many tags a plugin may give.
+MAX_TAGS = 8
+
+
+def category_caption(category: str) -> str:
+    """*category*'s caption in the current language; one this Navigator does not know (a newer index's) is
+    *Other*'s, and none is ``""``."""
+    from navkit.i18n import tr
+
+    if not category:
+        return ""
+    return tr(CATEGORIES.get(category, CATEGORIES["other"]))
+
+
+def kind_line(category: str, tags: tuple[str, ...] | list[str]) -> str:
+    """The line the catalogue and the Plugins box show under a plugin's description: its category's caption and
+    its tags, ``Development — Tags: git, vcs``; ``""`` for neither."""
+    from navkit.i18n import tr
+
+    parts = [category_caption(category)] if category else []
+    if tags:
+        parts.append(tr("Tags: {tags}").format(tags=", ".join(tags)))
+    return " — ".join(parts)
+
+
 #: One clause of a version range.
 CLAUSE = re.compile(r"\s*(>=|<=|==|!=|>|<)\s*([0-9][0-9A-Za-z.*+-]*)\s*\Z")
 
@@ -74,6 +119,10 @@ class Manifest:
     homepage: str = ""
     license: str = ""
     data: DataPolicy = field(default_factory=DataPolicy)
+    #: One of :data:`CATEGORIES`, or ``""`` when it names none.
+    category: str = ""
+    #: Words to find it by: lower case, at most :data:`MAX_TAGS`.
+    tags: tuple[str, ...] = ()
     #: The ``plugin.toml`` it was read from; its directory is the package.
     path: Path | None = None
 
@@ -139,8 +188,20 @@ def parse(text: str, path: Path | None = None) -> Manifest:
     if not isinstance(data, dict):
         raise ManifestError(f"{where}[data] is not a table")
     policy = DataPolicy(**{key: bool(data[key]) for key in ("settings", "tables", "keybindings") if key in data})
+    category = text_of("category")
+    if category and category not in CATEGORIES:
+        raise ManifestError(f"{where}category {category!r} is not one of {', '.join(CATEGORIES)}")
+    tags = table.get("tags", [])
+    if not isinstance(tags, list) or not all(isinstance(tag, str) for tag in tags):
+        raise ManifestError(f"{where}tags is not a list of strings")
+    if len(tags) > MAX_TAGS:
+        raise ManifestError(f"{where}tags: {len(tags)} of them; at most {MAX_TAGS}")
+    for tag in tags:
+        if not TAG.match(tag):
+            raise ManifestError(f"{where}tag {tag!r} is not lower-case letters and digits (and + . -), at most 20")
     return Manifest(plugin_id, text_of("name", required=True), text_of("version", required=True), api, entry,
-                    navigator, text_of("description"), text_of("homepage"), text_of("license"), policy, path)
+                    navigator, text_of("description"), text_of("homepage"), text_of("license"), policy,
+                    category=category, tags=tuple(dict.fromkeys(tags)), path=path)
 
 
 # -- versions ----------------------------------------------------------------------------------------

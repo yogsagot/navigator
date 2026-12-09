@@ -60,6 +60,18 @@ def test_a_manifest_reads_and_checks_what_it_must_have():
             parse(text)
 
 
+def test_a_manifests_category_and_tags_are_read_and_checked():
+    head = 'id = "g"\nname = "G"\nversion = "1"\napi = 1\nentry = "a:B"\n'
+    manifest = parse(head + 'category = "development"\ntags = ["git", "c++", "k8s", "git"]\n')
+    assert manifest.category == "development" and manifest.tags == ("git", "c++", "k8s")  # once each
+    assert (parse(head).category, parse(head).tags) == ("", ())  # both optional
+    for text, why in (('category = "tools"', "is not one of"), ('tags = "git"', "not a list"),
+                      ('tags = ["Git"]', "is not lower-case"), ('tags = ["two words"]', "is not lower-case"),
+                      ("tags = [" + ", ".join(f'"t{n}"' for n in range(9)) + "]", "at most 8")):
+        with pytest.raises(ManifestError, match=why):
+            parse(head + text)
+
+
 @pytest.mark.parametrize("spec, version, expected", [
     ("", "0.0.5", True), (">=0.3, <0.5", "0.4.2", True), (">=0.3, <0.5", "0.5", False),
     (">=0.3", "0.3.0", True), ("==0.4.*", "0.4.9", True), ("==0.4.*", "0.40", False),

@@ -1,12 +1,14 @@
 # What the plugin is; Navigator reads it without importing the code.
 id = "mail"
 name = "Mail"
-version = "0.1.2"
+version = "0.1.3"
 api = 1
 entry = "navigator_plugin_mail:MailPlugin"
 description = ".eml and .mbox files opened like archives: messages, their text and attachments as files."
 homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/mail"
 license = "MIT"
+category = "viewers"
+tags = ["eml", "mbox", "email", "mail", "archive"]
 
 # What "remove with its data" deletes: its [plugin_mail] setting; it keeps no tables or keys.
 [data]

@@ -6,6 +6,9 @@ api = 1
 entry = "navigator_plugin_protect:ProtectPlugin"
 description = "Names that cannot be erased, moved, renamed or written over; an Age column."
 license = "MIT"
+# Where the catalogue lists it, and words its Find matches.
+category = "files"
+tags = ["protect", "erase", "safety", "age"]
 
 # What removing it with its data deletes.
 [data]

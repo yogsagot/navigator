@@ -88,6 +88,17 @@ def test_check_reads_each_stylesheet_with_the_theme_as_navigator_would(project):
     assert any(each.startswith("stylesheet: plugin_hello_hello:") for each in report.errors)
 
 
+def test_the_skeleton_names_a_category_and_check_asks_for_tags(project):
+    from navigator.lib.plugins import manifest
+
+    toml = project / "navigator_plugin_hello" / "plugin.toml"
+    assert manifest.read(toml).category == "other"
+    report = authoring.check(project, load=False)
+    assert any("no tags" in each for each in report.warnings)
+    toml.write_text(toml.read_text().replace("tags = []", 'tags = ["hello", "example"]'))
+    assert not any("no tags" in each for each in authoring.check(project, load=False).warnings)
+
+
 def test_check_counts_each_catalogues_gaps(project):
     locales = project / "navigator_plugin_hello" / "locales"
     (locales / "lv.toml").write_text('[meta]\nname = "Latviešu"\n[strings]\n"Hello world" = "Sveika pasaule"\n')

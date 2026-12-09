@@ -1,12 +1,14 @@
 # What the plugin is; Navigator reads it without importing the code.
 id = "sudoku"
 name = "Sudoku"
-version = "0.1.2"
+version = "0.1.3"
 api = 1
 entry = "navigator_plugin_sudoku:SudokuPlugin"
 description = "Sudoku in a window off the system menu: fresh puzzles at three difficulties, pencil notes, hints, undo, best times."
 homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/sudoku"
 license = "MIT"
+category = "games"
+tags = ["puzzle", "sudoku", "numbers"]
 
 # What "remove with its data" deletes: its [plugin_sudoku] settings, its best times and kept game, its key table.
 [data]

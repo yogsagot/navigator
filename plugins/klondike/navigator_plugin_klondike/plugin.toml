@@ -1,12 +1,14 @@
 # What the plugin is; Navigator reads it without importing the code.
 id = "klondike"
 name = "Klondike solitaire"
-version = "0.1.2"
+version = "0.1.3"
 api = 1
 entry = "navigator_plugin_klondike:KlondikePlugin"
 description = "Klondike patience in a window off the system menu: draw one or three, mouse or keyboard, undo, play off the rest, a record kept."
 homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/klondike"
 license = "MIT"
+category = "games"
+tags = ["cards", "solitaire", "patience"]
 
 # What "remove with its data" deletes: its [plugin_klondike] settings, its record and its key table.
 [data]

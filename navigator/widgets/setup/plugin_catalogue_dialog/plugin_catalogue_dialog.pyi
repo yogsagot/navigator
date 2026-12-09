@@ -8,6 +8,7 @@ from navkit.events import Event as _Event
 from navml.component import Component as _Component
 from navigator.widgets.setup.plugin_catalogue_dialog.catalogue_list import CatalogueList
 from navml.widgets.dialog.button import Button
+from navml.widgets.dialog.choice_field import ChoiceField
 from navml.widgets.dialog.dialog import Dialog
 from navml.widgets.dialog.field import Field
 from navml.widgets.dialog.label import Label
@@ -23,6 +24,7 @@ from navigator.widgets.setup.plugin_catalogue_dialog.catalogue_list import AVAIL
 class PluginCatalogueDialog(Dialog, _Component):
     find_caption: Label
     find: Field
+    category: ChoiceField
     counts: StaticText
     entries: CatalogueList
     about: StaticText
@@ -45,3 +47,5 @@ class PluginCatalogueDialog(Dialog, _Component):
     have: _Any
     shown: list[Any]
     _words: str | None
+    _category: str | None
+    categories: _Any

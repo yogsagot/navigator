@@ -82,6 +82,15 @@ The rows its changed files take.
 | `SelectNext` | `root._step(1)` |
 | `SelectPrevious` | `root._step(-1)` |
 
+#### `LogWindow.caption_width()`
+
+```python
+@staticmethod
+def caption_width(text: str) -> int
+```
+
+How many cells *text* takes drawn as a caption, its `~` marks gone (the filter's label).
+
 #### `LogWindow.__init__()`
 
 ```python

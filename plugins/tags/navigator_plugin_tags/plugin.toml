@@ -1,12 +1,14 @@
 # What the plugin is; Navigator reads it without importing the code.
 id = "tags"
 name = "Tags"
-version = "0.1.2"
+version = "0.1.3"
 api = 1
 entry = "navigator_plugin_tags:TagsPlugin"
 description = "File tags as KDE's Dolphin keeps them (user.xdg.tags): a mark, a column, an order, tagging and finding by tag."
 homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/tags"
 license = "MIT"
+category = "files"
+tags = ["xdg", "dolphin", "labels", "tags", "search"]
 
 # What "remove with its data" deletes: nothing -- the tags are the files' own.
 [data]
