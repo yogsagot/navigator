@@ -569,8 +569,10 @@ def add_menu_line(menu: Any, *, before: Any=None, after: Any=None) -> Any
 def add_game(text: str, command: Any=None, key: str='') -> Any
 ```
 
-A game on ≡ > *Games*, after Navigator's own (Tetris and Pentix) and
-the other plugins' games; taken out again when the plugin goes.  Call it
+A game on ≡ > *Games*, after Navigator's own and the other plugins'
+games; taken out again when the plugin goes.  ≡ has DN's *Game* alone
+until a plugin adds one: then a *Games* submenu takes its place, holding
+it first, and *Game* is back when the last plugin's game goes.  Call it
 from `start`: the menu is the application's.
 
 #### `Host._home()`
@@ -826,6 +828,24 @@ def _plugins_submenu(menu: Any, *, context: bool=False) -> tuple[Any, bool]
 plugin's entries for *menu* share -- and whether it was made now.  Its
 hotkey is G in the bar's menus and N in a right-click menu, the letters
 free there in English (P is *Process list*'s and *Select group*'s).
+
+### `_games_submenu()`
+
+```python
+def _games_submenu(system: Any, game_item: Any) -> Any
+```
+
+≡'s *Games* submenu, made in DN's *Game* item's place the first time a
+plugin adds a game: Navigator's game first, under its own title, the item
+hidden meanwhile.
+
+### `_drop_games_submenu()`
+
+```python
+def _drop_games_submenu(system: Any, game_item: Any) -> None
+```
+
+The *Games* submenu taken away, its last plugin's game gone, and DN's *Game* shown again.
 
 ### `_drop_plugins_submenu()`
 

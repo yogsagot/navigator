@@ -66,7 +66,7 @@ Markup: [`main_menu.nml`](https://github.com/yogsagot/navigator/blob/master/navi
 **Children with an id** (attributes of the instance):
 
 - `system`: `SubMenu`
-- `games`: `SubMenu` -- DN's *Game* item, made a submenu (a departure, asked for): Navigator's own game first, then every game plugin's (`Host.add_game`), so that installing games never lengthens ≡ itself.
+- `game_item`: `MenuItem` -- DN's *Game*. Once a plugin adds a game (`Host.add_game`) it gives way to a *Games* submenu holding it first and every plugin's game after it, and is back when the last of them goes -- a departure, asked for, so that installing games never lengthens ≡.
 - `file`: `SubMenu`
 - `file_view`: `SubMenu`
 - `file_edit`: `SubMenu`
