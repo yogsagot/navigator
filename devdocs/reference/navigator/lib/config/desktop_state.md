@@ -129,11 +129,14 @@ Take back the kind *name*, given to [`register_kind()`](#register_kind).
 ### `_kept_by_plugin()`
 
 ```python
-def _kept_by_plugin(window: Any, kept: dict[str, Any]) -> tuple[bool, dict[str, Any] | None]
+def _kept_by_plugin(window: Any, kept: dict[str, Any], within: tuple[type, ...]=()) -> tuple[bool, dict[str, Any] | None]
 ```
 
 Whether a plugin's kind owns *window*, and then *kept* filled in for
-it -- or None to leave it out (its `save` said so, or failed).
+it -- or None to leave it out (its `save` said so, or failed).  With
+*within* (Navigator's own kinds' classes), only a kind whose class is a
+plugin's subclass of one of them: the projects plugin's `ProjectWindow`
+is an `EditWindow`, kept as a project and not as an editor.
 
 ### `_panel_values()`
 

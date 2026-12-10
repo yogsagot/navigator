@@ -135,33 +135,6 @@ def test_the_split_comes_back_with_the_file(place):
     assert seen == {"on": True, "width": 30}
 
 
-def test_in_a_project_each_tab_keeps_its_own_split(place):
-    from navigator.lib.config import projects
-
-    app = navigator(place)
-    seen = {}
-
-    def open_two(app):
-        w = window(app)
-        w.spawn(w.open_file(place / "notes.md"))
-
-    def second(app):
-        w = window(app)
-        w.spawn(w.open_file(place / "plain.txt"))
-
-    def check(app):
-        w = window(app)
-        seen["plain"] = w.preview
-        w.select_tab(0)
-        seen["notes"] = w.preview
-
-    run_app(app, [lambda a: a.shell.spawn(projects.open_project(a.shell.desktop, place)),
-                  Until(lambda a: hasattr(window(a), "project_tabs")), IDLE,
-                  open_two, IDLE, lambda a: window(a).switch_preview(),
-                  second, IDLE, check])
-    assert seen == {"plain": False, "notes": True}
-
-
 def test_the_bottom_frame_toggles_the_split_for_markup_alone(place):
     from navigator.widgets.editor.commands import SwitchPreview as Switch
 

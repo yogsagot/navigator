@@ -722,15 +722,9 @@ EditWindow OptionStrip::item:disabled          { dim: true }
 EditWindow ScrollBar                           { fg: $editor-scroll-bar-page-fg;  bg: $editor-scroll-bar-page-bg; bold: $editor-scroll-bar-page-bold; dim: $editor-scroll-bar-page-dim; italic: $editor-scroll-bar-page-italic; underline: $editor-scroll-bar-page-underline; reverse: $editor-scroll-bar-page-reverse }
 EditWindow ScrollBar::arrow,
 EditWindow ScrollBar::thumb                    { fg: $editor-scroll-bar-icons-fg; bg: $editor-scroll-bar-icons-bg; bold: $editor-scroll-bar-icons-bold; dim: $editor-scroll-bar-icons-dim; italic: $editor-scroll-bar-icons-italic; underline: $editor-scroll-bar-icons-underline; reverse: $editor-scroll-bar-icons-reverse }
-/* A departure, asked for: a project's window (File > Projects) -- its tree
-   in the directory tree's colours, without a frame of its own, and the tab
-   strip over the text in the editor frame's, the tab shown as Settings' current
-   tab is while it has the keyboard: a focused button's colours (a button's own
-   background is the frame's in several themes, which would hide it). */
-ProjectTree                                    { fg: $tree-normal-tree-fg; bg: $tree-normal-tree-bg; bold: $tree-normal-tree-bold; dim: $tree-normal-tree-dim; italic: $tree-normal-tree-italic; underline: $tree-normal-tree-underline; reverse: $tree-normal-tree-reverse }
-ProjectTree::node                              { fg: $tree-normal-nodes-fg; bg: $tree-normal-nodes-bg; bold: $tree-normal-nodes-bold; dim: $tree-normal-nodes-dim; italic: $tree-normal-nodes-italic; underline: $tree-normal-nodes-underline; reverse: $tree-normal-nodes-reverse }
-ProjectTree::node:selected                     { fg: $tree-selected-passive-fg; bg: $tree-selected-passive-bg; bold: $tree-selected-passive-bold; dim: $tree-selected-passive-dim; italic: $tree-selected-passive-italic; underline: $tree-selected-passive-underline; reverse: $tree-selected-passive-reverse }
-ProjectTree:focused::node:selected             { fg: $tree-selected-node-fg; bg: $tree-selected-node-bg; bold: $tree-selected-node-bold; dim: $tree-selected-node-dim; italic: $tree-selected-node-italic; underline: $tree-selected-node-underline; reverse: $tree-selected-node-reverse }
+/* navml's tab strip (the projects plugin's window puts one over its text): in the editor frame's colours,
+   the tab shown as Settings' current tab is while it has the keyboard -- a focused button's colours (a
+   button's own background is the frame's in several themes, which would hide it). */
 TabStrip                                       { fg: $editor-frame-passive-fg; bg: $editor-frame-passive-bg; bold: $editor-frame-passive-bold; dim: $editor-frame-passive-dim; italic: $editor-frame-passive-italic; underline: $editor-frame-passive-underline; reverse: $editor-frame-passive-reverse }
 TabStrip::tab                                  { fg: $editor-frame-passive-fg; bg: $editor-frame-passive-bg; bold: $editor-frame-passive-bold; dim: $editor-frame-passive-dim; italic: $editor-frame-passive-italic; underline: $editor-frame-passive-underline; reverse: $editor-frame-passive-reverse }
 TabStrip::tab:selected                         { fg: $dialog-button-selected-fg; bg: $dialog-button-selected-bg; bold: $dialog-button-selected-bold; dim: $dialog-button-selected-dim; italic: $dialog-button-selected-italic; underline: $dialog-button-selected-underline; reverse: $dialog-button-selected-reverse }

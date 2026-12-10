@@ -3,6 +3,31 @@ name: navigator-projects
 description: File > Projects -- a folder (local or on any drive) opened as a project: ProjectWindow (navigator/widgets/editor/project_window/, an EditWindow with a ProjectTree on the left, a draggable divider and navml's TabStrip over the text), one FileEditor whose text is swapped per tab by FileEditor.park/resume, ProjectTab (buffer, view state, lock, use_set/unsent), closing tabs and the window, Ctrl+F2, Save as; navml/widgets/tab_strip/ (TabStrip, TabItem, TabSelected/TabClosing/TabMoved, CloseTab/CloseAllTabs/CloseOtherTabs); navigator/widgets/tree/project_tree/ (files and directories, list_place); the Project model and navigator/lib/config/projects.py (record, open_project, the list via FileHistoryDialog); desktop kind "project". Use when changing projects, their window, tree or tabs.
 ---
 
+## Now the `projects` plugin (2026-12-10)
+
+**File > Projects moved out of Navigator into `plugins/projects/navigator_plugin_projects/`**: where this skill says
+`navigator/widgets/editor/project_window/`, `navigator/widgets/tree/project_tree/`, `navigator/lib/config/projects.py`
+or `navigator/models/project/`, read the plugin's `project_window/`, `project_tree/`, `projects.py` and `project/`.
+Its commands (`OpenProject`, `OpenRecentProject`, `ProjectList`, `ProjectFocus`) are its `commands.py`; its help is
+its `docs/CODE/README.md` (topic `plugin_projects/README.md`), its picture its `screenshots.py`. What changed:
+
+- **The menu keeps its place**: `add_menu_submenu(menu.file, "Pro~j~ects", after=menu.file_edit, in_place=True)` in
+  `start`, its `filler` `projects.fill_menu` as before (no `file_projects` id any more).
+- **The record is the plugin's table** `plugin_projects_project` (a plugin's tables are `plugin_ID_...`). Navigator's
+  old `projects` table is read once by `adopt_navigator_records()` in `start` while the plugin's is empty, never
+  written or dropped.
+- **The saved desktop**: `register_window_kind("project", ...)`, stored as `plugin_projects_project` with
+  `{"place": key}`. `ProjectWindow` is an `EditWindow`, so `desktop_state._window` asks a plugin kind whose class
+  subclasses one of Navigator's own kinds' classes **first** (`_kept_by_plugin(within=)`). A desktop saved before
+  the move has a `kind: "project"` entry, which is now skipped.
+- **What Navigator still knows**: `FileEditor._editor_for` opens go-to-definition's file through the window's
+  `open_file` when the window has `keeps_files` (the plugin's `ProjectWindow` sets it) -- no import of the plugin;
+  `clear_histories` fires `history.cleared`, which the plugin answers by deleting unpinned projects. navml's
+  `TabStrip` and its colours stay Navigator's; `ProjectTree`'s colours are the plugin's `styles/projects.nss`.
+- Tests: `plugins/projects/tests` (the window, the record seams, and the editor's split preview and language server
+  in a project, against Navigator's `tests/lsp_fake_server.py`).
+
+
 # Projects
 
 **A departure, asked for**: DOS Navigator had no projects. A project is a folder opened from *File > Projects >

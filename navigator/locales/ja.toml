@@ -2229,14 +2229,8 @@ flag = "JP"
 "Edit ~n~ew file..." = "新規ファイルを編集(~N~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "ファイル選択ボックスで選んだファイルを編集します"
-# navigator/widgets/shell/main_menu/main_menu.nml:139
-"Pro~j~ects" = "プロジェクト(~J~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:144
-"Open a folder as a project: its tree, and its files in tabs" = "フォルダをプロジェクトとして開く: ツリーと、タブで開くファイル"
 # navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "一覧(~L~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:147
-"The projects opened before, newest first" = "以前に開いたプロジェクト (新しい順)"
 # navigator/widgets/shell/main_menu/main_menu.nml:149
 "Open ~w~ith..." = "アプリで開く(~W~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:151
@@ -3729,8 +3723,6 @@ flag = "JP"
 "Save as" = "名前を付けて保存"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "すべて保存"
-# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
-"Project tree" = "プロジェクトツリー"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "次の問題"
 # navigator/widgets/editor/commands.py:799
@@ -3987,12 +3979,6 @@ flag = "JP"
 "Dump" = "ダンプ"
 # navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "大きすぎて整形できません"
-# navigator/widgets/editor/project_window/project_window.py:113
-"Project - {name}" = "プロジェクト - {name}"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Drag to resize the tree" = "ドラッグでツリーの幅を変更"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Double-click to reset its width" = "ダブルクリックで幅を元に戻す"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "ACL エントリの編集"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -5050,12 +5036,6 @@ flag = "JP"
 "Open to view" = "開いて表示"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "開いて編集"
-# navigator/widgets/shell/commands.py:160
-"Open project" = "プロジェクトを開く"
-# navigator/widgets/shell/commands.py:168
-"Open recent project" = "最近のプロジェクトを開く"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
-"Projects" = "プロジェクト"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "マウント"
 # navigator/widgets/shell/commands.py:200
@@ -5280,8 +5260,6 @@ flag = "JP"
 "Track viewing history" = "表示履歴を記録"
 # navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "編集履歴を記録"
-# navigator/widgets/shell/shell/utilities.py:502
-"No project has been opened yet" = "まだプロジェクトを開いていません"
 # navigator/widgets/shell/shell/utilities.py:548
 "View file" = "ファイルの表示"
 # navigator/widgets/shell/shell/utilities.py:548
@@ -5358,8 +5336,6 @@ flag = "JP"
 "Neither GIO, Solid nor udisks is installed" = "GIO、Solid、udisks のいずれもインストールされていません"
 # navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n} 個のファイル、計 {total}"]
-# navigator/widgets/tree/project_tree/project_tree.py:205
-"~H~idden files" = "隠しファイル(~H~)"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "折り返し"
 # navigator/widgets/viewer/commands.py:26
@@ -5894,8 +5870,6 @@ flag = "JP"
 "Editor" = "エディタ"
 # navigator/lib/config/keybindings.py
 "Editor window" = "エディタウィンドウ"
-# navigator/lib/config/keybindings.py
-"Project window" = "プロジェクトウィンドウ"
 # navigator/lib/config/keybindings.py
 "Viewer" = "ビューア"
 # navigator/lib/config/keybindings.py

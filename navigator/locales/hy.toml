@@ -2229,14 +2229,8 @@ flag = "AM"
 "Edit ~n~ew file..." = "Խմբագրել ~ն~որ ֆայլ..."
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "Խմբագրել ֆայլի տուփում ընտրված ֆայլը"
-# navigator/widgets/shell/main_menu/main_menu.nml:139
-"Pro~j~ects" = "~Ն~ախագծեր"
-# navigator/widgets/shell/main_menu/main_menu.nml:144
-"Open a folder as a project: its tree, and its files in tabs" = "Բացել թղթապանակը որպես նախագիծ՝ նրա ծառը, և ֆայլերը ներդիրներում"
 # navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "Ց~ո~ւցակ..."
-# navigator/widgets/shell/main_menu/main_menu.nml:147
-"The projects opened before, newest first" = "Նախկինում բացված նախագծերը, նորագույնը առաջինը"
 # navigator/widgets/shell/main_menu/main_menu.nml:149
 "Open ~w~ith..." = "Բացել ~ս~րանով..."
 # navigator/widgets/shell/main_menu/main_menu.nml:151
@@ -3729,8 +3723,6 @@ flag = "AM"
 "Save as" = "Որպես"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Բոլորը"
-# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
-"Project tree" = "Նախագծի ծառ"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Հաջորդ խնդիր"
 # navigator/widgets/editor/commands.py:799
@@ -3987,12 +3979,6 @@ flag = "AM"
 "Dump" = "Dump"
 # navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Չափազանց մեծ է մշակելու համար"
-# navigator/widgets/editor/project_window/project_window.py:113
-"Project - {name}" = "Նախագիծ - {name}"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Drag to resize the tree" = "Քաշեք՝ ծառի չափը փոխելու համար"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Double-click to reset its width" = "Կրկնակի սեղմեք՝ լայնությունը վերականգնելու համար"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "Խմբագրել ACL գրառումը"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -5050,12 +5036,6 @@ flag = "AM"
 "Open to view" = "Բացել դիտելու"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "Բացել խմբագրելու"
-# navigator/widgets/shell/commands.py:160
-"Open project" = "Բացել նախագիծ"
-# navigator/widgets/shell/commands.py:168
-"Open recent project" = "Բացել վերջին նախագիծը"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
-"Projects" = "Նախագծեր"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Միացնել"
 # navigator/widgets/shell/commands.py:200
@@ -5280,8 +5260,6 @@ flag = "AM"
 "Track viewing history" = "Հետևել դիտման պատմությանը"
 # navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Հետևել խմբագրման պատմությանը"
-# navigator/widgets/shell/shell/utilities.py:502
-"No project has been opened yet" = "Դեռ ոչ մի նախագիծ չի բացվել"
 # navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Դիտել ֆայլը"
 # navigator/widgets/shell/shell/utilities.py:548
@@ -5358,8 +5336,6 @@ flag = "AM"
 "Neither GIO, Solid nor udisks is installed" = "Ոչ GIO, ոչ Solid, ոչ udisks տեղադրված չեն"
 # navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n} ֆայլ, {total}", "{n} ֆայլ, {total}"]
-# navigator/widgets/tree/project_tree/project_tree.py:205
-"~H~idden files" = "~Թ~աքնված ֆայլեր"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "Փաթաթ."
 # navigator/widgets/viewer/commands.py:26
@@ -5894,8 +5870,6 @@ flag = "AM"
 "Editor" = "Խմբագրիչ"
 # navigator/lib/config/keybindings.py
 "Editor window" = "Խմբագրիչի պատուհան"
-# navigator/lib/config/keybindings.py
-"Project window" = "Նախագծի պատուհան"
 # navigator/lib/config/keybindings.py
 "Viewer" = "Դիտիչ"
 # navigator/lib/config/keybindings.py

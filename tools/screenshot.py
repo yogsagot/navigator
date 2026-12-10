@@ -904,27 +904,6 @@ async def _editor(app: Any) -> Any:
     return window
 
 
-async def _project(app: Any) -> Any:
-    from navigator.lib.config.projects import open_project
-
-    window = await open_project(app.shell.desktop, Path(".").absolute())
-    # The scratch directory's name is random: the picture calls it ``project``.
-    window.project_name = lambda: "project"  # type: ignore[method-assign]
-    window.tree.root.name = "project"
-    _placed(app, window, 80, 20)
-    window.tree_width = 22
-    for name in ("LICENSE", "src/app.py"):
-        await window.open_file(Path(name).absolute())
-    src = next(node for node in window.tree.root.children() if node.name == "src")
-    window.tree.expand(src)
-    await _until(lambda: src.loaded)
-    window.tree.select(next(node for node in src.children() if node.name == "app.py"))
-    window.editor.focus()
-    await asyncio.sleep(0.05)
-    await _until(lambda: window.editor._lex_stop is None and window.editor._lexed > 0)
-    return window
-
-
 def _pin_tree() -> None:
     """The directory tree from the scratch directory, called ``/project``:
     from ``/`` it is the machine's directories down to a random name."""
@@ -1488,7 +1467,6 @@ SCENES: tuple[Scene, ...] = (
     Scene("viewer", _viewer),
     Scene("viewer-hex", _viewer_hex),
     Scene("editor", _editor),
-    Scene("project", _project, size=(84, 24)),
     Scene("editor-preview", _editor_preview, size=(84, 24)),
     Scene("tree-panel", _tree_panel),
     Scene("change-directory", _change_directory),

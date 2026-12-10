@@ -2229,14 +2229,8 @@ flag = "AL"
 "Edit ~n~ew file..." = "Redakto ~s~kedar të ri..."
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "Redakto një skedar të zgjedhur në një kuti skedarësh"
-# navigator/widgets/shell/main_menu/main_menu.nml:139
-"Pro~j~ects" = "~P~rojektet"
-# navigator/widgets/shell/main_menu/main_menu.nml:144
-"Open a folder as a project: its tree, and its files in tabs" = "Hap një dosje si projekt: pemën e saj dhe skedarët në skeda"
 # navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "~L~ista..."
-# navigator/widgets/shell/main_menu/main_menu.nml:147
-"The projects opened before, newest first" = "Projektet e hapura më parë, më të rejat së pari"
 # navigator/widgets/shell/main_menu/main_menu.nml:149
 "Open ~w~ith..." = "Hap ~m~e..."
 # navigator/widgets/shell/main_menu/main_menu.nml:151
@@ -3729,8 +3723,6 @@ flag = "AL"
 "Save as" = "Ruaj si"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Ruaj të gjitha"
-# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
-"Project tree" = "Pema e projektit"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Problemi pasues"
 # navigator/widgets/editor/commands.py:799
@@ -3987,12 +3979,6 @@ flag = "AL"
 "Dump" = "Dump"
 # navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Shumë i madh për t'u përpunuar"
-# navigator/widgets/editor/project_window/project_window.py:113
-"Project - {name}" = "Projekti - {name}"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Drag to resize the tree" = "Tërhiqni për të ndryshuar gjerësinë e pemës"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Double-click to reset its width" = "Klikim i dyfishtë për të rikthyer gjerësinë"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "Redakto hyrjen ACL"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -5050,12 +5036,6 @@ flag = "AL"
 "Open to view" = "Hap për shikim"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "Hap për redaktim"
-# navigator/widgets/shell/commands.py:160
-"Open project" = "Hap projektin"
-# navigator/widgets/shell/commands.py:168
-"Open recent project" = "Hap projektin e fundit"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
-"Projects" = "Projektet"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Monto"
 # navigator/widgets/shell/commands.py:200
@@ -5280,8 +5260,6 @@ flag = "AL"
 "Track viewing history" = "Ndiq historikun e shikimit"
 # navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Ndiq historikun e redaktimit"
-# navigator/widgets/shell/shell/utilities.py:502
-"No project has been opened yet" = "Ende nuk është hapur asnjë projekt"
 # navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Shiko skedarin"
 # navigator/widgets/shell/shell/utilities.py:548
@@ -5358,8 +5336,6 @@ flag = "AL"
 "Neither GIO, Solid nor udisks is installed" = "As GIO, as Solid, as udisks nuk janë të instaluar"
 # navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n} skedar me {total}", "{n} skedarë me {total}"]
-# navigator/widgets/tree/project_tree/project_tree.py:205
-"~H~idden files" = "Skedarët e ~f~shehur"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "Mbështill"
 # navigator/widgets/viewer/commands.py:26
@@ -5894,8 +5870,6 @@ flag = "AL"
 "Editor" = "Redaktuesi"
 # navigator/lib/config/keybindings.py
 "Editor window" = "Dritarja e redaktuesit"
-# navigator/lib/config/keybindings.py
-"Project window" = "Dritarja e projektit"
 # navigator/lib/config/keybindings.py
 "Viewer" = "Shikuesi"
 # navigator/lib/config/keybindings.py

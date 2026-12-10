@@ -2229,14 +2229,8 @@ flag = "HU"
 "Edit ~n~ew file..." = "Ú~j~ fájl szerkesztése..."
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "Egy fájlmezőben választott fájl szerkesztése"
-# navigator/widgets/shell/main_menu/main_menu.nml:139
-"Pro~j~ects" = "~P~rojektek"
-# navigator/widgets/shell/main_menu/main_menu.nml:144
-"Open a folder as a project: its tree, and its files in tabs" = "Mappa megnyitása projektként: a fája, és a fájljai lapokon"
 # navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "Li~s~ta..."
-# navigator/widgets/shell/main_menu/main_menu.nml:147
-"The projects opened before, newest first" = "A korábban megnyitott projektek, a legújabb elöl"
 # navigator/widgets/shell/main_menu/main_menu.nml:149
 "Open ~w~ith..." = "Megnyitás ~e~zzel..."
 # navigator/widgets/shell/main_menu/main_menu.nml:151
@@ -3729,8 +3723,6 @@ flag = "HU"
 "Save as" = "Ment.m"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Ment.mind"
-# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
-"Project tree" = "Projektfa"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Következő probléma"
 # navigator/widgets/editor/commands.py:799
@@ -3987,12 +3979,6 @@ flag = "HU"
 "Dump" = "Dump"
 # navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Túl nagy a megjelenítéshez"
-# navigator/widgets/editor/project_window/project_window.py:113
-"Project - {name}" = "Projekt - {name}"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Drag to resize the tree" = "Húzza a fa átméretezéséhez"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Double-click to reset its width" = "Dupla kattintás visszaállítja a szélességét"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "ACL-bejegyzés szerkesztése"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -5050,12 +5036,6 @@ flag = "HU"
 "Open to view" = "Megnyitás megtekintésre"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "Megnyitás szerkesztésre"
-# navigator/widgets/shell/commands.py:160
-"Open project" = "Projekt megnyitása"
-# navigator/widgets/shell/commands.py:168
-"Open recent project" = "Legutóbbi projekt megnyitása"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
-"Projects" = "Projektek"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Csatol"
 # navigator/widgets/shell/commands.py:200
@@ -5280,8 +5260,6 @@ flag = "HU"
 "Track viewing history" = "Megtekintési előzmények"
 # navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Szerkesztési előzmények"
-# navigator/widgets/shell/shell/utilities.py:502
-"No project has been opened yet" = "Még nem nyitott meg projektet"
 # navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Fájl megtekintése"
 # navigator/widgets/shell/shell/utilities.py:548
@@ -5358,8 +5336,6 @@ flag = "HU"
 "Neither GIO, Solid nor udisks is installed" = "Sem a GIO, sem a Solid, sem az udisks nincs telepítve"
 # navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n} fájl, {total}", "{n} fájl, {total}"]
-# navigator/widgets/tree/project_tree/project_tree.py:205
-"~H~idden files" = "~R~ejtett fájlok"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "Tördel"
 # navigator/widgets/viewer/commands.py:26
@@ -5894,8 +5870,6 @@ flag = "HU"
 "Editor" = "Szerkesztő"
 # navigator/lib/config/keybindings.py
 "Editor window" = "Szerkesztőablak"
-# navigator/lib/config/keybindings.py
-"Project window" = "Projektablak"
 # navigator/lib/config/keybindings.py
 "Viewer" = "Megjelenítő"
 # navigator/lib/config/keybindings.py

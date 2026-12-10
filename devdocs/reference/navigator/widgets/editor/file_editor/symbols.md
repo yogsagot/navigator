@@ -126,10 +126,11 @@ async def _editor_for(path: Path | None) -> Any
 The editor on *path*: this one, one already open (brought to the
 front), or one opened now; None when it cannot be.
 
-In a project (File > Projects) the file's tab instead, in the same
-window -- the one it has, or a new one (`ProjectWindow.open_file`) --
-and the editor is this one, showing it: a project keeps its files
-together, as an IDE's go-to-definition does.
+In a window that keeps its files together -- one with
+`keeps_files` and `open_file(path)`, the projects plugin's -- the
+file's tab instead, in the same window (the one it has, or a new one),
+and the editor is this one, showing it, as an IDE's go-to-definition
+does.
 
 #### `Symbols.on_go_back()`
 

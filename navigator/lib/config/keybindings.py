@@ -100,8 +100,6 @@ TABLES: tuple[tuple[str, str, str | None], ...] = (
     ("editor", "Editor", "navigator.widgets.editor.file_editor:FileEditor"),
     ("edit_window", "Editor window", "navigator.widgets.editor.edit_window:EditWindow"),
     ("find_bar", "Find bar", "navigator.widgets.editor.find_bar:FindBar"),
-    ("project_window", "Project window", "navigator.widgets.editor.project_window:ProjectWindow"),
-    ("project_tree", "Project tree", "navigator.widgets.tree.project_tree:ProjectTree"),
     ("viewer", "Viewer", "navigator.widgets.viewer.file_window:FileWindow"),
     ("diff_window", "Compare files", "navigator.widgets.viewer.diff_window:DiffWindow"),
     ("db_viewer", "Database viewer", "navigator.widgets.viewer.db_window:DBWindow"),

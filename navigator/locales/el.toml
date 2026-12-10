@@ -2229,14 +2229,8 @@ flag = "GR"
 "Edit ~n~ew file..." = "Επεξεργασία ~ν~έου αρχείου..."
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "Επεξεργασία αρχείου που επιλέγεται σε πλαίσιο αρχείων"
-# navigator/widgets/shell/main_menu/main_menu.nml:139
-"Pro~j~ects" = "Έργα"
-# navigator/widgets/shell/main_menu/main_menu.nml:144
-"Open a folder as a project: its tree, and its files in tabs" = "Άνοιγμα φακέλου ως έργο: το δέντρο του, και τα αρχεία του σε καρτέλες"
 # navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "Λί~σ~τα..."
-# navigator/widgets/shell/main_menu/main_menu.nml:147
-"The projects opened before, newest first" = "Τα έργα που ανοίχτηκαν πριν, πρώτα τα νεότερα"
 # navigator/widgets/shell/main_menu/main_menu.nml:149
 "Open ~w~ith..." = "Άνοιγμα ~μ~ε..."
 # navigator/widgets/shell/main_menu/main_menu.nml:151
@@ -3729,8 +3723,6 @@ flag = "GR"
 "Save as" = "Αποθ.ως"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Αποθ.όλα"
-# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
-"Project tree" = "Δέντρο έργου"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Επόμενο πρόβλημα"
 # navigator/widgets/editor/commands.py:799
@@ -3987,12 +3979,6 @@ flag = "GR"
 "Dump" = "Dump"
 # navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Πολύ μεγάλο για απόδοση"
-# navigator/widgets/editor/project_window/project_window.py:113
-"Project - {name}" = "Έργο - {name}"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Drag to resize the tree" = "Σύρετε για αλλαγή πλάτους του δέντρου"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Double-click to reset its width" = "Διπλό κλικ για επαναφορά του πλάτους"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "Επεξεργασία καταχώρισης ACL"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -5050,12 +5036,6 @@ flag = "GR"
 "Open to view" = "Άνοιγμα για προβολή"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "Άνοιγμα για επεξεργασία"
-# navigator/widgets/shell/commands.py:160
-"Open project" = "Άνοιγμα έργου"
-# navigator/widgets/shell/commands.py:168
-"Open recent project" = "Άνοιγμα πρόσφατου έργου"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
-"Projects" = "Έργα"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Προσάρ"
 # navigator/widgets/shell/commands.py:200
@@ -5280,8 +5260,6 @@ flag = "GR"
 "Track viewing history" = "Ιστορικό προβολής"
 # navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Ιστορικό επεξεργασίας"
-# navigator/widgets/shell/shell/utilities.py:502
-"No project has been opened yet" = "Δεν έχει ανοιχτεί ακόμη κανένα έργο"
 # navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Προβολή αρχείου"
 # navigator/widgets/shell/shell/utilities.py:548
@@ -5358,8 +5336,6 @@ flag = "GR"
 "Neither GIO, Solid nor udisks is installed" = "Ούτε GIO, ούτε Solid, ούτε udisks είναι εγκατεστημένο"
 # navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n} αρχείο με {total}", "{n} αρχεία με {total}"]
-# navigator/widgets/tree/project_tree/project_tree.py:205
-"~H~idden files" = "~Κ~ρυφά αρχεία"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "Αναδ"
 # navigator/widgets/viewer/commands.py:26
@@ -5894,8 +5870,6 @@ flag = "GR"
 "Editor" = "Επεξεργαστής"
 # navigator/lib/config/keybindings.py
 "Editor window" = "Παράθυρο επεξεργαστή"
-# navigator/lib/config/keybindings.py
-"Project window" = "Παράθυρο έργου"
 # navigator/lib/config/keybindings.py
 "Viewer" = "Προβολέας"
 # navigator/lib/config/keybindings.py

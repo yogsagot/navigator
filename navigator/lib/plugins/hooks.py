@@ -132,6 +132,11 @@ declare(
     section="the section's name, or None for the whole file",
 )
 declare(
+    "history.cleared",
+    "Options > *Clear histories* emptied Navigator's histories, what is pinned kept: a plugin empties its own "
+    "lists of the same kind (the projects plugin's projects opened) the same way.",
+)
+declare(
     "drive.connected",
     "A connection to another drive was opened (SFTP, FTP, S3, a container...).",
     site="the Site",

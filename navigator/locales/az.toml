@@ -2229,14 +2229,8 @@ flag = "AZ"
 "Edit ~n~ew file..." = "~Y~eni faylı redaktə et..."
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "Fayl qutusunda seçilmiş faylı redaktə et"
-# navigator/widgets/shell/main_menu/main_menu.nml:139
-"Pro~j~ects" = "La~y~ihələr"
-# navigator/widgets/shell/main_menu/main_menu.nml:144
-"Open a folder as a project: its tree, and its files in tabs" = "Qovluğu layihə kimi aç: ağacı, faylları isə tablarda"
 # navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "~S~iyahı..."
-# navigator/widgets/shell/main_menu/main_menu.nml:147
-"The projects opened before, newest first" = "Əvvəl açılmış layihələr, ən yenisi əvvəldə"
 # navigator/widgets/shell/main_menu/main_menu.nml:149
 "Open ~w~ith..." = "Bununla a~ç~..."
 # navigator/widgets/shell/main_menu/main_menu.nml:151
@@ -3729,8 +3723,6 @@ flag = "AZ"
 "Save as" = "Fərqli"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Hamısı"
-# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
-"Project tree" = "Layihə ağacı"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Növbəti problem"
 # navigator/widgets/editor/commands.py:799
@@ -3987,12 +3979,6 @@ flag = "AZ"
 "Dump" = "Dump"
 # navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "İşləmək üçün çox böyükdür"
-# navigator/widgets/editor/project_window/project_window.py:113
-"Project - {name}" = "Layihə - {name}"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Drag to resize the tree" = "Ağacın ölçüsünü dəyişmək üçün sürükləyin"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Double-click to reset its width" = "Enini sıfırlamaq üçün iki dəfə klikləyin"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "ACL yazısını düzəlt"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -5050,12 +5036,6 @@ flag = "AZ"
 "Open to view" = "Baxmaq üçün aç"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "Redaktə üçün aç"
-# navigator/widgets/shell/commands.py:160
-"Open project" = "Layihəni aç"
-# navigator/widgets/shell/commands.py:168
-"Open recent project" = "Son layihəni aç"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
-"Projects" = "Layihələr"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Qoş"
 # navigator/widgets/shell/commands.py:200
@@ -5280,8 +5260,6 @@ flag = "AZ"
 "Track viewing history" = "Baxış tarixçəsini izlə"
 # navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Redaktə tarixçəsini izlə"
-# navigator/widgets/shell/shell/utilities.py:502
-"No project has been opened yet" = "Hələ heç bir layihə açılmayıb"
 # navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Fayla bax"
 # navigator/widgets/shell/shell/utilities.py:548
@@ -5358,8 +5336,6 @@ flag = "AZ"
 "Neither GIO, Solid nor udisks is installed" = "Nə GIO, nə Solid, nə də udisks quraşdırılıb"
 # navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n} fayl, {total}", "{n} fayl, {total}"]
-# navigator/widgets/tree/project_tree/project_tree.py:205
-"~H~idden files" = "~G~izli fayllar"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "Keçid"
 # navigator/widgets/viewer/commands.py:26
@@ -5894,8 +5870,6 @@ flag = "AZ"
 "Editor" = "Redaktor"
 # navigator/lib/config/keybindings.py
 "Editor window" = "Redaktor pəncərəsi"
-# navigator/lib/config/keybindings.py
-"Project window" = "Layihə pəncərəsi"
 # navigator/lib/config/keybindings.py
 "Viewer" = "Baxış"
 # navigator/lib/config/keybindings.py

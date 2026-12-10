@@ -92,7 +92,9 @@ Manager Setup says so, off by default), or in memory (the tests'). F1 Help is a 
   `LinkForm.button`) -- the three Navigator's own until 2026-12-10 --, `services` (Utilities > Plugins > Services;
   its root half stays in the base as `navigator/lib/system/rootservices/`, so the root helper runs no plugin code)
   and `processes` (Process list and System monitor) -- both Navigator's own until 2026-12-10, the Options > Settings >
-  Tools page gone with them --, `dirsizes` (Disk > Directory
+  Tools page gone with them --, `projects` (File > Projects, in its old place; Navigator's own until 2026-12-10: an
+  editor window with `keeps_files` gets go-to-definition's file in its own tab, and *Clear histories* fires
+  `history.cleared`), `dirsizes` (Disk > Directory
   sizes, ncdu's view; Navigator's own until 2026-12-10, its menu item kept in place), `encryption` (File >
   Encoding > Encryption over gpg/age; Navigator's own until 2026-12-10, through the Manager's public operation
   helpers -- `run_in_box`, `ask_over_targets`, `writes_allowed`, `again_as_root`, `untag_done`, `say_errors`...),
@@ -341,7 +343,7 @@ Each was found by running something, not by reasoning; the owning skill has the 
 | `navigator-website` | `tools/website/build.py`: Help's pages as a static site in Navigator's look, `palette.css` from `default.nss`, relative links, the site's own pages, publishing on gh-pages |
 | `navigator-help` | F1 Help: `HelpWindow`/`HelpViewer`, Markdown pages under `docs/en/` (one directory a language), the Markdown subset, links and topic ids, screenshots as `.svg` + `.ans`, the `$help-*` colours |
 | `navigator-editor` | F4 editor |
-| `navigator-projects` | File > Projects: `ProjectWindow` (tree, divider, tabs over one swapped `FileEditor`), navml's `TabStrip`, `ProjectTree`, the `Project` record |
+| `navigator-projects` | The `projects` plugin's File > Projects (in its old place; a departure): `ProjectWindow` (tree, divider, tabs over one swapped `FileEditor`), navml's `TabStrip`, `ProjectTree`, the `Project` record |
 | `navigator-keybindings` | `keybindings.ini`, navkit's run-time key-table overrides, the Key bindings and *Press a key* dialogs |
 | `navigator-settings` | `navigator.ini`, `SETTINGS`, precedence, the Options setup dialogs |
 | `navigator-file-ops` | copy, move, symlink, erase, attributes, mkdir, jobs |

@@ -2229,14 +2229,8 @@ flag = "TM"
 "Edit ~n~ew file..." = "~T~äze faýly düzetmek..."
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "Faýl gutusynda saýlanan faýly düzetmek"
-# navigator/widgets/shell/main_menu/main_menu.nml:139
-"Pro~j~ects" = "Taslamalar"
-# navigator/widgets/shell/main_menu/main_menu.nml:144
-"Open a folder as a project: its tree, and its files in tabs" = "Bukjany taslama hökmünde açmak: onuň agajy we faýllary bölümlerde"
 # navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "~S~anaw..."
-# navigator/widgets/shell/main_menu/main_menu.nml:147
-"The projects opened before, newest first" = "Öň açylan taslamalar, iň täzesi birinji"
 # navigator/widgets/shell/main_menu/main_menu.nml:149
 "Open ~w~ith..." = "Bi~l~en açmak..."
 # navigator/widgets/shell/main_menu/main_menu.nml:151
@@ -3729,8 +3723,6 @@ flag = "TM"
 "Save as" = "Başgaça"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Hemmesi"
-# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
-"Project tree" = "Taslama agajy"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Indiki mesele"
 # navigator/widgets/editor/commands.py:799
@@ -3987,12 +3979,6 @@ flag = "TM"
 "Dump" = "Dump"
 # navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Işlemek üçin örän uly"
-# navigator/widgets/editor/project_window/project_window.py:113
-"Project - {name}" = "Taslama - {name}"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Drag to resize the tree" = "Agajyň inini üýtgetmek üçin süýräň"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Double-click to reset its width" = "Inini dikeltmek üçin iki gezek basyň"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "ACL ýazgysyny düzetmek"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -5050,12 +5036,6 @@ flag = "TM"
 "Open to view" = "Görmek üçin açmak"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "Düzetmek üçin açmak"
-# navigator/widgets/shell/commands.py:160
-"Open project" = "Taslamany açmak"
-# navigator/widgets/shell/commands.py:168
-"Open recent project" = "Soňky taslamany açmak"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
-"Projects" = "Taslamalar"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Birikdirmek"
 # navigator/widgets/shell/commands.py:200
@@ -5280,8 +5260,6 @@ flag = "TM"
 "Track viewing history" = "Göriş taryhyny ýöretmek"
 # navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Düzediş taryhyny ýöretmek"
-# navigator/widgets/shell/shell/utilities.py:502
-"No project has been opened yet" = "Entek hiç bir taslama açylmady"
 # navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Faýly görmek"
 # navigator/widgets/shell/shell/utilities.py:548
@@ -5358,8 +5336,6 @@ flag = "TM"
 "Neither GIO, Solid nor udisks is installed" = "GIO hem, Solid hem, udisks hem gurnalmadyk"
 # navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n} faýl, {total}", "{n} faýl, {total}"]
-# navigator/widgets/tree/project_tree/project_tree.py:205
-"~H~idden files" = "~G~izlin faýllar"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "Geçir"
 # navigator/widgets/viewer/commands.py:26
@@ -5894,8 +5870,6 @@ flag = "TM"
 "Editor" = "Redaktor"
 # navigator/lib/config/keybindings.py
 "Editor window" = "Redaktor penjiresi"
-# navigator/lib/config/keybindings.py
-"Project window" = "Taslama penjiresi"
 # navigator/lib/config/keybindings.py
 "Viewer" = "Görüji"
 # navigator/lib/config/keybindings.py

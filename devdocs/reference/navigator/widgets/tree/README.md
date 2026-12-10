@@ -19,5 +19,4 @@ or through its own directory:
 
 - [`change_dir_dialog`](change_dir_dialog/README.md) -- Panel > Change directory: DOS Navigator's *Choose Directory* dialog.
 - [`directory_tree`](directory_tree/README.md) -- The directory tree a panel can become.
-- [`project_tree`](project_tree/README.md) -- A project's files as a tree.
 - [`tree_window`](tree_window/README.md) -- Disk > Directory tree: a directory tree in a window of its own.

@@ -1,6 +1,6 @@
 from navigator.commands import AsciiTable, NewView, OpenSmartpad, PrintFile, Quit, Refresh, ScreenGrab, ShowUserScreen, ToggleConsole
 from navigator.widgets.manager.commands import RestoreTrash, AlternateEdit, AlternateView, ArchiveFiles, Calculator, ChangeAttributes, ChangeLeft, ChangeRight, Copy, Delete, DeleteSingle, DiffFiles, Edit, EditNamed, ExtractArchive, ExtractTo, ArcTest, OpenArchive, MultiRename, Undo, FindFile, ReplaceInFiles, OpenWith, HideInactive, HideLeft, HideRight, MakeDirectory, MakeLink, EditLinkTarget, LinkAbsolute, LinkRelative, SelectBrokenLinks, SelectBadNames, ShowHardLinks, QuickRename, RenameMove, SwapPanels, ToggleMiller, UserMenu, UuDecode, UuEncode, SplitCombine, CalculateChecksums, VerifyChecksums, ConvertText, View, ViewAsDataBase, ViewAsHex, ViewAsSpreadsheet, ViewAsText, MountImage, UnmountImage
-from navigator.widgets.shell.commands import OpenEdit, OpenProject, OpenView, ProjectList, About, OpenCommandPalette, CloseRootAccess, ToggleRootAccess, ShowBackground, EditLinks, GvfsLink, Game, HangUp, NavyLink, Terminal, SetupLink, SaversSetup, CountrySetup, ScreenRest, ToggleTrashCan, OpenTrash, EmptyTrash, ChangeColors, ColumnDefaults, HighlightGroups, EditQuickRun, ExtFileEdit, EditHGL, EditLSP, EditMacros, ExternalViewers, ExternalEditors, LoadColors, StoreColors, LoadDesktop, SaveDesktop, DriveInfoSetup, EditHistory, EnvEdit, ExecuteOsCommand, HistoryList, FuzzyHistory, OpenCalendar, SystemInfo, EditorDefaults, FileManagerDefaults, FileManagerSetup, InterfaceSetup, KeyBindingsSetup, LocalMenuFileEdit, PluginManager, MenuFileEdit, NewManager, OpenTreeWindow, OpenVolumesWindow, SetupConfirmation, Settings, StartupSetup, SystemSetup, ViewHistory
+from navigator.widgets.shell.commands import OpenEdit, OpenView, About, OpenCommandPalette, CloseRootAccess, ToggleRootAccess, ShowBackground, EditLinks, GvfsLink, Game, HangUp, NavyLink, Terminal, SetupLink, SaversSetup, CountrySetup, ScreenRest, ToggleTrashCan, OpenTrash, EmptyTrash, ChangeColors, ColumnDefaults, HighlightGroups, EditQuickRun, ExtFileEdit, EditHGL, EditLSP, EditMacros, ExternalViewers, ExternalEditors, LoadColors, StoreColors, LoadDesktop, SaveDesktop, DriveInfoSetup, EditHistory, EnvEdit, ExecuteOsCommand, HistoryList, FuzzyHistory, OpenCalendar, SystemInfo, EditorDefaults, FileManagerDefaults, FileManagerSetup, InterfaceSetup, KeyBindingsSetup, LocalMenuFileEdit, PluginManager, MenuFileEdit, NewManager, OpenTreeWindow, OpenVolumesWindow, SetupConfirmation, Settings, StartupSetup, SystemSetup, ViewHistory
 from navml.commands import CascadeWindows, CloseAllWindows, CloseWindow, NextWindow, PreviousWindow, SizeMoveWindow, TileWindows, WindowManager, ZoomWindow
 from navml.widgets.menu.menu_bar import MenuBar
 from navml.widgets.menu.menu_item import MenuItem
@@ -140,16 +140,6 @@ MainMenu(MenuBar):
             MenuItem: text='~O~pen...', command=OpenEdit
                 help_topic: "editor.md#opening-a-file"
                 tooltip: "Edit a file chosen in a file box"
-        #: Not DN's: a folder as a project -- its tree, and its files in tabs.
-        SubMenu: text='Pro~j~ects'
-            help_topic: "editor.md#projects"
-            id: file_projects
-            MenuItem: text='~O~pen...', command=OpenProject
-                help_topic: "editor.md#projects"
-                tooltip: "Open a folder as a project: its tree, and its files in tabs"
-            MenuItem: text='~L~ist...', command=ProjectList
-                help_topic: "editor.md#projects"
-                tooltip: "The projects opened before, newest first"
         #: Not DN's: one of the desktop's applications for the file, through ``gio`` or KIO.
         MenuItem: text='Open ~w~ith...', command=OpenWith
             help_topic: "file-operations.md#open-with"
@@ -302,8 +292,8 @@ MainMenu(MenuBar):
         MenuItem: text='Delete single file', command=DeleteSingle, key='Shift-Del'
             help_topic: "file-operations.md#erase"
             tooltip: "Delete the file at the cursor, not the selection"
-        #: No line before it, as DN had: dropped so the box, with *Projects*
-        #: added, still fits an 80 by 25 screen (asked for).
+        #: No line before it, as DN had: dropped so the box, with the projects
+        #: plugin's *Projects* added, still fits an 80 by 25 screen (asked for).
         MenuItem: text='Execute ~O~S command', command=ExecuteOsCommand
             help_topic: "console.md#execute-a-command"
             tooltip: "Type a command in a box and run it"

@@ -153,29 +153,6 @@ class OpenEdit(Command):
     title = "Open to edit"
 
 
-class OpenProject(Command):
-    """File > Projects > *Open...*: a folder chosen from a tree, opened as a
-    project -- its tree and its files in tabs.  Not DN's, which had no projects."""
-
-    title = "Open project"
-
-
-@dataclass(frozen=True, slots=True)
-class OpenRecentProject(Command):
-    """File > Projects' recent entries: the project recorded under *key*
-    (``projects.key_of``), opened again as it was left."""
-
-    title = "Open recent project"
-    key: str = ""
-
-
-class ProjectList(Command):
-    """File > Projects > *List...*: the projects opened before, newest first,
-    one of them opened again as it was left."""
-
-    title = "Projects"
-
-
 class OpenTreeWindow(Command):
     """Disk > Directory tree: a *Directory Tree* window on the desktop.
 

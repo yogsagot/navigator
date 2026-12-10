@@ -86,7 +86,7 @@ class EditWindow(Window, _Component):
 
     #: Where the edit area (the gutter, then the text) starts inside the
     #: frame: the frame's own column and row here, further in for a window
-    #: that puts something beside or above it (``ProjectWindow``'s tree and
+    #: that puts something beside or above it (the projects plugin's ``ProjectWindow``: its tree and
     #: tab strip).
     area_left: int = _reactive(1)    # edit_window.nml:107
 

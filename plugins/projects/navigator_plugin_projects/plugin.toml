@@ -1,0 +1,17 @@
+# What the plugin is; Navigator reads it without importing the code.
+id = "projects"
+name = "Projects"
+version = "0.1.0"
+api = 1
+entry = "navigator_plugin_projects:ProjectsPlugin"
+description = "File > Projects: a folder opened as a project -- its tree beside the editor, its files in tabs, all kept between sessions."
+homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/projects"
+license = "MIT"
+category = "development"
+tags = ["projects", "ide", "tabs", "editor", "workspace", "folder"]
+
+# What "remove with its data" deletes: its table (the projects opened) and any keys rebound in its window.
+[data]
+settings = false
+tables = true
+keybindings = true

@@ -117,10 +117,16 @@ def _report(error: BaseException, kind: Kind, what: str) -> None:
     HOOKS.report(error, f"{what} a {kind.name} window on the saved desktop")
 
 
-def _kept_by_plugin(window: Any, kept: dict[str, Any]) -> tuple[bool, dict[str, Any] | None]:
+def _kept_by_plugin(window: Any, kept: dict[str, Any],
+                    within: tuple[type, ...] = ()) -> tuple[bool, dict[str, Any] | None]:
     """Whether a plugin's kind owns *window*, and then *kept* filled in for
-    it -- or None to leave it out (its ``save`` said so, or failed)."""
+    it -- or None to leave it out (its ``save`` said so, or failed).  With
+    *within* (Navigator's own kinds' classes), only a kind whose class is a
+    plugin's subclass of one of them: the projects plugin's ``ProjectWindow``
+    is an ``EditWindow``, kept as a project and not as an editor."""
     for kind in KINDS.values():
+        if within and (kind.cls in within or not issubclass(kind.cls, within)):
+            continue
         if isinstance(window, kind.cls):
             try:
                 state = kind.save(window)
@@ -249,7 +255,6 @@ def _window(window: Any) -> dict[str, Any] | None:
     """*window*'s entry, or None for one that is not kept."""
     from navigator.lib.config.file_history import window_values
     from navigator.widgets.editor.edit_window import EditWindow
-    from navigator.widgets.editor.project_window import ProjectWindow
     from navigator.widgets.manager.manager import Manager
     from navigator.widgets.shell.calculator_window import CalculatorWindow
     from navigator.widgets.shell.calendar_window import CalendarWindow
@@ -259,6 +264,11 @@ def _window(window: Any) -> dict[str, Any] | None:
     from navigator.widgets.viewer.file_window import FileWindow
 
     kept: dict[str, Any] = {"rect": window_values(window)}
+    own = (Manager, EditWindow, FileWindow, TreeWindow, CalculatorWindow, CalendarWindow, VolumesWindow, DBWindow)
+    if KINDS:
+        owned, state = _kept_by_plugin(window, kept, own)
+        if owned:
+            return state
     if isinstance(window, Manager):
         replacement = window.replacement
         kept.update(
@@ -273,13 +283,6 @@ def _window(window: Any) -> dict[str, Any] | None:
             miller=_miller(window),
             **_manager_extras(window),
         )
-    elif isinstance(window, ProjectWindow):
-        # Its tabs are the project's own record's (``projects``), written
-        # as the window is now.
-        from navigator.lib.config import projects
-
-        projects.remember(window)
-        kept.update(kind="project", place=projects.key_of(window.place))
     elif isinstance(window, EditWindow):
         if window.editor.path is None:
             return None
@@ -471,12 +474,6 @@ async def _make(desktop: Any, kept: dict[str, Any], dirs: tuple[Path, Path] | No
         return await _plugin_window(desktop, kept, kind)
     if kind == "manager":
         return _manager(desktop, kept, dirs)
-    if kind == "project":
-        from navigator.lib.config import projects
-
-        if not isinstance(kept.get("place"), str):
-            return None
-        return await projects.open_project(desktop, projects.place_of(kept["place"]))
     if kind == "editor":
         if kept.get("smartpad"):
             from navigator.lib.utilities.smartpad import open_smartpad

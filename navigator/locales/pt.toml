@@ -2229,14 +2229,8 @@ flag = "BR"
 "Edit ~n~ew file..." = "Editar arquivo no~v~o..."
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "Editar um arquivo escolhido numa caixa de arquivos"
-# navigator/widgets/shell/main_menu/main_menu.nml:139
-"Pro~j~ects" = "Projetos"
-# navigator/widgets/shell/main_menu/main_menu.nml:144
-"Open a folder as a project: its tree, and its files in tabs" = "Abrir uma pasta como projeto: sua árvore e seus arquivos em abas"
 # navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "Li~s~ta..."
-# navigator/widgets/shell/main_menu/main_menu.nml:147
-"The projects opened before, newest first" = "Os projetos abertos antes, os mais recentes primeiro"
 # navigator/widgets/shell/main_menu/main_menu.nml:149
 "Open ~w~ith..." = "A~b~rir com..."
 # navigator/widgets/shell/main_menu/main_menu.nml:151
@@ -3729,8 +3723,6 @@ flag = "BR"
 "Save as" = "Sal.como"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Sal.tudo"
-# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
-"Project tree" = "Árvore do projeto"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Próximo problema"
 # navigator/widgets/editor/commands.py:799
@@ -3987,12 +3979,6 @@ flag = "BR"
 "Dump" = "Dump"
 # navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Grande demais para renderizar"
-# navigator/widgets/editor/project_window/project_window.py:113
-"Project - {name}" = "Projeto - {name}"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Drag to resize the tree" = "Arraste para redimensionar a árvore"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Double-click to reset its width" = "Clique duplo para restaurar a largura"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "Editar entrada de ACL"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -5050,12 +5036,6 @@ flag = "BR"
 "Open to view" = "Abrir para ver"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "Abrir para editar"
-# navigator/widgets/shell/commands.py:160
-"Open project" = "Abrir projeto"
-# navigator/widgets/shell/commands.py:168
-"Open recent project" = "Abrir projeto recente"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
-"Projects" = "Projetos"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Montar"
 # navigator/widgets/shell/commands.py:200
@@ -5280,8 +5260,6 @@ flag = "BR"
 "Track viewing history" = "Histórico do visualizador"
 # navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Histórico do editor"
-# navigator/widgets/shell/shell/utilities.py:502
-"No project has been opened yet" = "Nenhum projeto foi aberto ainda"
 # navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Visualizar arquivo"
 # navigator/widgets/shell/shell/utilities.py:548
@@ -5358,8 +5336,6 @@ flag = "BR"
 "Neither GIO, Solid nor udisks is installed" = "Nem GIO, nem Solid, nem udisks estão instalados"
 # navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n} arquivo com {total}", "{n} arquivos com {total}"]
-# navigator/widgets/tree/project_tree/project_tree.py:205
-"~H~idden files" = "Arquivos ~o~cultos"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "Quebra"
 # navigator/widgets/viewer/commands.py:26
@@ -5894,8 +5870,6 @@ flag = "BR"
 "Editor" = "Editor"
 # navigator/lib/config/keybindings.py
 "Editor window" = "Janela do editor"
-# navigator/lib/config/keybindings.py
-"Project window" = "Janela do projeto"
 # navigator/lib/config/keybindings.py
 "Viewer" = "Visualizador"
 # navigator/lib/config/keybindings.py

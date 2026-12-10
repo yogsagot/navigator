@@ -2229,14 +2229,8 @@ flag = "TH"
 "Edit ~n~ew file..." = "แก้ไขไฟล์ใหม่(~N~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "แก้ไขไฟล์ที่เลือกในกล่องไฟล์"
-# navigator/widgets/shell/main_menu/main_menu.nml:139
-"Pro~j~ects" = "โปรเจกต์(~J~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:144
-"Open a folder as a project: its tree, and its files in tabs" = "เปิดโฟลเดอร์เป็นโปรเจกต์: ต้นไม้ของโฟลเดอร์ และไฟล์ในแท็บ"
 # navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "รายการ(~L~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:147
-"The projects opened before, newest first" = "โปรเจกต์ที่เปิดก่อนหน้า ล่าสุดก่อน"
 # navigator/widgets/shell/main_menu/main_menu.nml:149
 "Open ~w~ith..." = "เปิดด้วย(~W~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:151
@@ -3729,8 +3723,6 @@ flag = "TH"
 "Save as" = "บันทึกเป็น"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "บันทึกหมด"
-# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
-"Project tree" = "ต้นไม้โปรเจกต์"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "ปัญหาถัดไป"
 # navigator/widgets/editor/commands.py:799
@@ -3987,12 +3979,6 @@ flag = "TH"
 "Dump" = "Dump"
 # navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "ใหญ่เกินกว่าจะเรนเดอร์"
-# navigator/widgets/editor/project_window/project_window.py:113
-"Project - {name}" = "โปรเจกต์ - {name}"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Drag to resize the tree" = "ลากเพื่อปรับขนาดต้นไม้"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Double-click to reset its width" = "ดับเบิลคลิกเพื่อคืนความกว้าง"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "แก้ไขรายการ ACL"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -5050,12 +5036,6 @@ flag = "TH"
 "Open to view" = "เปิดเพื่อดู"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "เปิดเพื่อแก้ไข"
-# navigator/widgets/shell/commands.py:160
-"Open project" = "เปิดโปรเจกต์"
-# navigator/widgets/shell/commands.py:168
-"Open recent project" = "เปิดโปรเจกต์ล่าสุด"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
-"Projects" = "โปรเจกต์"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "เมานต์"
 # navigator/widgets/shell/commands.py:200
@@ -5280,8 +5260,6 @@ flag = "TH"
 "Track viewing history" = "ติดตามประวัติการดู"
 # navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "ติดตามประวัติการแก้ไข"
-# navigator/widgets/shell/shell/utilities.py:502
-"No project has been opened yet" = "ยังไม่เคยเปิดโปรเจกต์ใด"
 # navigator/widgets/shell/shell/utilities.py:548
 "View file" = "ดูไฟล์"
 # navigator/widgets/shell/shell/utilities.py:548
@@ -5358,8 +5336,6 @@ flag = "TH"
 "Neither GIO, Solid nor udisks is installed" = "ไม่ได้ติดตั้ง GIO, Solid หรือ udisks"
 # navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n} ไฟล์ {total}"]
-# navigator/widgets/tree/project_tree/project_tree.py:205
-"~H~idden files" = "ไฟล์ซ่อน(~H~)"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "ตัดบรรทัด"
 # navigator/widgets/viewer/commands.py:26
@@ -5894,8 +5870,6 @@ flag = "TH"
 "Editor" = "ตัวแก้ไข"
 # navigator/lib/config/keybindings.py
 "Editor window" = "หน้าต่างตัวแก้ไข"
-# navigator/lib/config/keybindings.py
-"Project window" = "หน้าต่างโปรเจกต์"
 # navigator/lib/config/keybindings.py
 "Viewer" = "ตัวดู"
 # navigator/lib/config/keybindings.py

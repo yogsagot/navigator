@@ -225,7 +225,7 @@ class ServiceWindow(Window, _Component):
         _w26 = MenuItem(parent=self.service_menu)    # service_window.nml:250
         self.ticker = Timer(parent=self)    # service_window.nml:253
 
-        self.help_topic = 'utilities.md#services'    # service_window.nml:44
+        self.help_topic = 'plugin_services/README.md'    # service_window.nml:44
         self.title = _bind(lambda _o: _tr('Services'), yielding=True)    # service_window.nml:45
         self.min_width = _bind(    # service_window.nml:46
             lambda _o: max(self.user_box.column_x(1), self.types_box.column_x(1)) + self.start_button.width + self.stop_button.width + self.journal_button.width + self.edit_button.width + self.close_button.width + 9

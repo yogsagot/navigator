@@ -29,7 +29,6 @@ from navigator.widgets.shell.commands import (
     NewManager,
     OpenTreeWindow,
     OpenVolumesWindow,
-    OpenRecentProject,
 )
 from navigator.settings import SETTINGS
 from navigator.widgets.manager.manager import Manager
@@ -460,50 +459,6 @@ class Utilities(_Base):
                 prompt=f"{path}: {error.strerror or error}",
                 buttons="ok",
             ).execute(self.application)
-
-    # -- File > Projects ------------------------------------------------------
-
-    async def open_project(self) -> None:
-        """File > Projects > *Open...*: a folder chosen from a tree (Alt+T's
-        box, on the active panel's directory), opened as a project."""
-        from navigator.lib.config.projects import open_project
-        from navigator.widgets.tree.change_dir_dialog import ChangeDirDialog
-
-        manager = self.active_manager
-        panel = manager.active_panel if manager is not None else None
-        start = panel.location if panel is not None else Path.cwd()
-        hidden = panel.show_hidden if panel is not None else True
-        chosen = await ChangeDirDialog(start=start, hidden=hidden).execute(self.application)
-        if chosen is None or self.desktop is None:
-            return
-        await open_project(self.desktop, chosen)
-
-    async def on_open_recent_project(self, command: OpenRecentProject) -> bool:
-        """One of File > Projects' recent entries: that project, as it was left."""
-        from navigator.lib.config.projects import open_project, place_of
-
-        if self.desktop is not None and command.key:
-            self.spawn(open_project(self.desktop, place_of(command.key)))
-        return True
-
-    async def project_list(self) -> None:
-        """File > Projects > *List...*: the projects opened before, newest first
-        -- the File Edit History's box over them -- and the one chosen opened
-        again as it was left.  With none yet, it says so."""
-        from navml.widgets.dialog.dialog import Dialog
-
-        from navigator.lib.config.projects import open_project, place_of
-        from navigator.models.project import Project
-        from navigator.widgets.shell.file_history_dialog import FileHistoryDialog
-
-        if not Project.count():
-            await Dialog(title=tr("Projects"), prompt=tr("No project has been opened yet"),
-                         buttons="ok").execute(self.application)
-            return
-        key = await FileHistoryDialog(Project, title=tr("Projects")).execute(self.application)
-        if key is None or self.desktop is None:
-            return
-        await open_project(self.desktop, place_of(str(key)))
 
     # -- File > View > Open..., File > Edit > Open... ---------------------------
 

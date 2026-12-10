@@ -29,5 +29,4 @@ or through its own directory:
 - [`margins_dialog`](margins_dialog/README.md) -- *Format Margins*: the editor's left and right margins and paragraph indent.
 - [`option_items`](option_items.md) -- What the editor's and the viewer's option strips show (`navml`'s `OptionStrip`).
 - [`preview_view`](preview_view/README.md) -- The editor's split preview of a Markdown or HTML text.
-- [`project_window`](project_window/README.md) -- File > Projects: a folder's tree, and its files in tabs.
 - [`replace_query`](replace_query/README.md) -- *Replace this occurence?*: one replacement asked about.

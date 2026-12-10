@@ -762,15 +762,6 @@ class SaveText(Command):
     title = "Save"
 
 
-# -- a project's window (a departure: DN had no projects) -------------------------
-
-
-class ProjectFocus(Command):
-    """Move the keyboard between a project's tree and its text."""
-
-    title = "Project tree"
-
-
 # -- language servers (not DN's) --------------------------------------------------
 #
 # A departure, asked for: DN's editor knew no language beyond DN.HGL's
@@ -895,7 +886,6 @@ class GotoProblem(Command):
 
 __all__ = [
     "SwitchPreview",
-    "ProjectFocus",
     "SelectMacro",
     "Clear",
     "ClipboardCopy",

@@ -2229,14 +2229,8 @@ flag = "IS"
 "Edit ~n~ew file..." = "Breyta ~n~ýrri skrá..."
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "Breyta skrá valinni í skráareit"
-# navigator/widgets/shell/main_menu/main_menu.nml:139
-"Pro~j~ects" = "~V~erkefni"
-# navigator/widgets/shell/main_menu/main_menu.nml:144
-"Open a folder as a project: its tree, and its files in tabs" = "Opna möppu sem verkefni: tré hennar og skrár hennar í flipum"
 # navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "L~i~sti..."
-# navigator/widgets/shell/main_menu/main_menu.nml:147
-"The projects opened before, newest first" = "Verkefnin sem voru opnuð áður, nýjasta fyrst"
 # navigator/widgets/shell/main_menu/main_menu.nml:149
 "Open ~w~ith..." = "Opna ~m~eð..."
 # navigator/widgets/shell/main_menu/main_menu.nml:151
@@ -3729,8 +3723,6 @@ flag = "IS"
 "Save as" = "Vista sem"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Vista allt"
-# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
-"Project tree" = "Verkefnistré"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Næsta vandamál"
 # navigator/widgets/editor/commands.py:799
@@ -3987,12 +3979,6 @@ flag = "IS"
 "Dump" = "Dump"
 # navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Of stórt til að vinna"
-# navigator/widgets/editor/project_window/project_window.py:113
-"Project - {name}" = "Verkefni - {name}"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Drag to resize the tree" = "Dragðu til að breyta stærð trésins"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Double-click to reset its width" = "Tvísmelltu til að endurstilla breiddina"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "Breyta ACL-færslu"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -5050,12 +5036,6 @@ flag = "IS"
 "Open to view" = "Opna til skoðunar"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "Opna til breytinga"
-# navigator/widgets/shell/commands.py:160
-"Open project" = "Opna verkefni"
-# navigator/widgets/shell/commands.py:168
-"Open recent project" = "Opna nýlegt verkefni"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
-"Projects" = "Verkefni"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Tengja"
 # navigator/widgets/shell/commands.py:200
@@ -5280,8 +5260,6 @@ flag = "IS"
 "Track viewing history" = "Skrá skoðunarferil"
 # navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Skrá breytingaferil"
-# navigator/widgets/shell/shell/utilities.py:502
-"No project has been opened yet" = "Ekkert verkefni hefur verið opnað enn"
 # navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Skoða skrá"
 # navigator/widgets/shell/shell/utilities.py:548
@@ -5358,8 +5336,6 @@ flag = "IS"
 "Neither GIO, Solid nor udisks is installed" = "Hvorki GIO, Solid né udisks er uppsett"
 # navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n} skrá með {total}", "{n} skrár með {total}"]
-# navigator/widgets/tree/project_tree/project_tree.py:205
-"~H~idden files" = "~F~aldar skrár"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "Skipting"
 # navigator/widgets/viewer/commands.py:26
@@ -5894,8 +5870,6 @@ flag = "IS"
 "Editor" = "Ritill"
 # navigator/lib/config/keybindings.py
 "Editor window" = "Ritilsgluggi"
-# navigator/lib/config/keybindings.py
-"Project window" = "Verkefnisgluggi"
 # navigator/lib/config/keybindings.py
 "Viewer" = "Skoðari"
 # navigator/lib/config/keybindings.py

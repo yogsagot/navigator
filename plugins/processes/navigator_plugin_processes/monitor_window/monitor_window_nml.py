@@ -104,7 +104,7 @@ class MonitorWindow(Window, _Component):
         _w3 = MenuItem(parent=self.monitor_menu)    # monitor_window.nml:110
         self.ticker = Timer(parent=self)    # monitor_window.nml:113
 
-        self.help_topic = 'utilities.md#system-monitor'    # monitor_window.nml:29
+        self.help_topic = 'plugin_processes/README.md#system-monitor'    # monitor_window.nml:29
         self.title = _bind(lambda _o: _tr('System monitor'), yielding=True)    # monitor_window.nml:30
         self.min_width = 40    # monitor_window.nml:31
         self.min_height = 11    # monitor_window.nml:32

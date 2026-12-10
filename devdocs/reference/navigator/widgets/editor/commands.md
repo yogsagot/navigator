@@ -1533,20 +1533,6 @@ class SaveText(Command)
 title = 'Save'
 ```
 
-### `ProjectFocus`
-
-```python
-class ProjectFocus(Command)
-```
-
-Move the keyboard between a project's tree and its text.
-
-#### `ProjectFocus.title`
-
-```python
-title = 'Project tree'
-```
-
 ### `SwitchLanguageServer`
 
 ```python

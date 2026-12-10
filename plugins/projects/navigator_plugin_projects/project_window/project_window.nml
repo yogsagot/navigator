@@ -1,0 +1,53 @@
+from navigator.widgets.editor.edit_window import EditWindow
+from navigator_plugin_projects.commands import ProjectFocus
+from navigator_plugin_projects.project_tree import ProjectTree
+from navml.widgets.dialog.commands import NextTab, PreviousTab
+from navml.widgets.tab_strip import TabStrip
+
+#: File > Projects: a folder opened as a project (a departure, asked for: DOS
+#: Navigator had no projects).  An Edit window -- its *Editor* menu, info
+#: line, find bar and saving -- with the folder's tree down the left, a
+#: divider to drag between the two, and a tab for each file opened from the
+#: tree above the text.  There is one ``FileEditor``; a tab switched to puts
+#: its text in it and the one left is parked, its buffer, undo and place
+#: kept (``FileEditor.park``/``resume``).
+ProjectWindow(EditWindow):
+    help_topic: "plugin_projects/README.md"
+
+    #: The tree's width, the divider's column after it: dragged, and kept
+    #: with the project.
+    property tree_width: 24
+    #: The tab shown, -1 while none is open.
+    property current: -1
+
+    area_left: 2 + root.tree_width
+    #: The tab strip on the first row, a line under it, then the text.
+    area_top: 3
+    shows_text: root.current >= 0
+    first_focus: root.editor if root.current >= 0 else root.tree
+
+    keys:
+        ctrl+tab: NextTab
+        ctrl+shift+tab: PreviousTab
+        alt+f1: ProjectFocus
+
+    commands:
+        NextTab: root.step_tab(1)
+        PreviousTab: root.step_tab(-1)
+        ProjectFocus: root.switch_focus()
+
+    ProjectTree:
+        id: tree
+        x: 1
+        width: root.tree_width
+        anchors:
+            top: 1
+            bottom: 1
+
+    TabStrip:
+        id: tabs
+        x: root.area_left
+        y: 1
+        width: max(0, parent.width - 1 - root.area_left)
+        height: 1
+        current: root.current

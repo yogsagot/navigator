@@ -2229,14 +2229,8 @@ flag = "KR"
 "Edit ~n~ew file..." = "새 파일 편집(~N~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "파일 상자에서 고른 파일을 편집합니다"
-# navigator/widgets/shell/main_menu/main_menu.nml:139
-"Pro~j~ects" = "프로젝트(~J~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:144
-"Open a folder as a project: its tree, and its files in tabs" = "폴더를 프로젝트로 열기: 트리와 탭으로 여는 파일"
 # navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "목록(~L~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:147
-"The projects opened before, newest first" = "이전에 연 프로젝트, 최신순"
 # navigator/widgets/shell/main_menu/main_menu.nml:149
 "Open ~w~ith..." = "연결 프로그램(~W~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:151
@@ -3729,8 +3723,6 @@ flag = "KR"
 "Save as" = "다른 이름 저장"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "모두 저장"
-# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
-"Project tree" = "프로젝트 트리"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "다음 문제"
 # navigator/widgets/editor/commands.py:799
@@ -3987,12 +3979,6 @@ flag = "KR"
 "Dump" = "덤프"
 # navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "너무 커서 렌더링할 수 없음"
-# navigator/widgets/editor/project_window/project_window.py:113
-"Project - {name}" = "프로젝트 - {name}"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Drag to resize the tree" = "드래그하여 트리 크기 조절"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Double-click to reset its width" = "더블 클릭하면 너비를 되돌립니다"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "ACL 항목 편집"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -5050,12 +5036,6 @@ flag = "KR"
 "Open to view" = "열어서 보기"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "열어서 편집"
-# navigator/widgets/shell/commands.py:160
-"Open project" = "프로젝트 열기"
-# navigator/widgets/shell/commands.py:168
-"Open recent project" = "최근 프로젝트 열기"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
-"Projects" = "프로젝트"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "마운트"
 # navigator/widgets/shell/commands.py:200
@@ -5280,8 +5260,6 @@ flag = "KR"
 "Track viewing history" = "보기 기록 남기기"
 # navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "편집 기록 남기기"
-# navigator/widgets/shell/shell/utilities.py:502
-"No project has been opened yet" = "아직 연 프로젝트가 없습니다"
 # navigator/widgets/shell/shell/utilities.py:548
 "View file" = "파일 보기"
 # navigator/widgets/shell/shell/utilities.py:548
@@ -5358,8 +5336,6 @@ flag = "KR"
 "Neither GIO, Solid nor udisks is installed" = "GIO, Solid, udisks 중 어느 것도 설치되어 있지 않습니다"
 # navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["파일 {n}개, {total}"]
-# navigator/widgets/tree/project_tree/project_tree.py:205
-"~H~idden files" = "숨김 파일(~H~)"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "줄바꿈"
 # navigator/widgets/viewer/commands.py:26
@@ -5894,8 +5870,6 @@ flag = "KR"
 "Editor" = "편집기"
 # navigator/lib/config/keybindings.py
 "Editor window" = "편집기 창"
-# navigator/lib/config/keybindings.py
-"Project window" = "프로젝트 창"
 # navigator/lib/config/keybindings.py
 "Viewer" = "뷰어"
 # navigator/lib/config/keybindings.py

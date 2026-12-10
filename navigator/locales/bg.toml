@@ -2229,14 +2229,8 @@ flag = "BG"
 "Edit ~n~ew file..." = "Редакция на ~н~ов файл..."
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "Редакция на файл, избран в прозорец за файлове"
-# navigator/widgets/shell/main_menu/main_menu.nml:139
-"Pro~j~ects" = "Проекти"
-# navigator/widgets/shell/main_menu/main_menu.nml:144
-"Open a folder as a project: its tree, and its files in tabs" = "Отваряне на папка като проект: дървото ѝ и файловете ѝ в раздели"
 # navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "Спис~ъ~к..."
-# navigator/widgets/shell/main_menu/main_menu.nml:147
-"The projects opened before, newest first" = "Отваряните досега проекти, най-новите първи"
 # navigator/widgets/shell/main_menu/main_menu.nml:149
 "Open ~w~ith..." = "Отваряне ~с~..."
 # navigator/widgets/shell/main_menu/main_menu.nml:151
@@ -3729,8 +3723,6 @@ flag = "BG"
 "Save as" = "Зап.като"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Зап.вс."
-# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
-"Project tree" = "Дърво на проекта"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Следващ проблем"
 # navigator/widgets/editor/commands.py:799
@@ -3987,12 +3979,6 @@ flag = "BG"
 "Dump" = "Дъмп"
 # navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Твърде голям за изобразяване"
-# navigator/widgets/editor/project_window/project_window.py:113
-"Project - {name}" = "Проект - {name}"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Drag to resize the tree" = "Плъзнете за промяна на размера на дървото"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Double-click to reset its width" = "Двойно щракване връща ширината му"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "Редакция на запис в ACL"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -5050,12 +5036,6 @@ flag = "BG"
 "Open to view" = "Отваряне за преглед"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "Отваряне за редакция"
-# navigator/widgets/shell/commands.py:160
-"Open project" = "Отваряне на проект"
-# navigator/widgets/shell/commands.py:168
-"Open recent project" = "Отваряне на скорошен проект"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
-"Projects" = "Проекти"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Монтир"
 # navigator/widgets/shell/commands.py:200
@@ -5280,8 +5260,6 @@ flag = "BG"
 "Track viewing history" = "История на преглеждането"
 # navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "История на редактирането"
-# navigator/widgets/shell/shell/utilities.py:502
-"No project has been opened yet" = "Още не е отварян проект"
 # navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Преглед на файл"
 # navigator/widgets/shell/shell/utilities.py:548
@@ -5358,8 +5336,6 @@ flag = "BG"
 "Neither GIO, Solid nor udisks is installed" = "Не е инсталиран нито GIO, нито Solid, нито udisks"
 # navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n} файл с {total}", "{n} файла с {total}"]
-# navigator/widgets/tree/project_tree/project_tree.py:205
-"~H~idden files" = "~С~крити файлове"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "Прен"
 # navigator/widgets/viewer/commands.py:26
@@ -5894,8 +5870,6 @@ flag = "BG"
 "Editor" = "Редактор"
 # navigator/lib/config/keybindings.py
 "Editor window" = "Прозорец на редактора"
-# navigator/lib/config/keybindings.py
-"Project window" = "Прозорец на проекта"
 # navigator/lib/config/keybindings.py
 "Viewer" = "Преглед"
 # navigator/lib/config/keybindings.py

@@ -20,7 +20,7 @@ from navigator.widgets.shell.commands import ExecuteCommandLine, ExecuteOsComman
 from navigator.widgets.shell.commands import ExternalViewers, FileManagerDefaults, FileManagerSetup, FuzzyHistory
 from navigator.widgets.shell.commands import HangUp, HighlightGroups, HistoryList, InsertName, InsertPath
 from navigator.widgets.shell.commands import InterfaceSetup, KeyBindingsSetup, LoadColors, LoadDesktop, PluginManager
-from navigator.widgets.shell.commands import OpenCommandPalette, OpenEdit, OpenProject, OpenView, ProjectList, SaversSetup
+from navigator.widgets.shell.commands import OpenCommandPalette, OpenEdit, OpenView, SaversSetup
 from navigator.widgets.shell.commands import ScreenRest, Settings, SetupConfirmation, SetupLink, StartupSetup
 from navigator.widgets.shell.commands import StoreColors, SystemInfo, SystemSetup, Terminal, ToggleMarkBySpace
 from navigator.widgets.shell.commands import ToggleRootAccess, ToggleTrashCan, ViewHistory
@@ -126,8 +126,6 @@ Shell(DockLayout):
         EditHistory: root.spawn(root.file_history('edit'))
         OpenView: root.spawn(root.open_chosen('view'))
         OpenEdit: root.spawn(root.open_chosen('edit'))
-        OpenProject: root.spawn(root.open_project())
-        ProjectList: root.spawn(root.project_list())
 
 
     Console:

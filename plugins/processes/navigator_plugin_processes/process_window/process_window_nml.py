@@ -242,7 +242,7 @@ class ProcessWindow(Window, _Component):
         _w18 = MenuItem(parent=self.process_menu)    # process_window.nml:246
         self.ticker = Timer(parent=self)    # process_window.nml:249
 
-        self.help_topic = 'utilities.md#process-list'    # process_window.nml:49
+        self.help_topic = 'plugin_processes/README.md'    # process_window.nml:49
         self.title = _bind(lambda _o: _tr('Process list'), yielding=True)    # process_window.nml:50
         self.min_width = _bind(    # process_window.nml:51
             lambda _o: max(self.mine_box.width, self.tree_box.width) + self.signal_button.width + self.kill_button.width + self.details_button.width + self.close_button.width + 8

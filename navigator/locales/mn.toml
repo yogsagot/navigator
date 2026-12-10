@@ -2229,14 +2229,8 @@ flag = "MN"
 "Edit ~n~ew file..." = "~Ш~инэ файл засах..."
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "Файлын хайрцагт сонгосон файлыг засах"
-# navigator/widgets/shell/main_menu/main_menu.nml:139
-"Pro~j~ects" = "Т~ө~слүүд"
-# navigator/widgets/shell/main_menu/main_menu.nml:144
-"Open a folder as a project: its tree, and its files in tabs" = "Хавтсыг төсөл болгон нээх: түүний мод, хуудсууд дахь файлууд"
 # navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "~Ж~агсаалт..."
-# navigator/widgets/shell/main_menu/main_menu.nml:147
-"The projects opened before, newest first" = "Өмнө нээсэн төслүүд, хамгийн шинэ нь эхэндээ"
 # navigator/widgets/shell/main_menu/main_menu.nml:149
 "Open ~w~ith..." = "Ү~ү~гээр нээх..."
 # navigator/widgets/shell/main_menu/main_menu.nml:151
@@ -3729,8 +3723,6 @@ flag = "MN"
 "Save as" = "Өөрөөр"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Бүгдийг"
-# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
-"Project tree" = "Төслийн мод"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Дараагийн асуудал"
 # navigator/widgets/editor/commands.py:799
@@ -3987,12 +3979,6 @@ flag = "MN"
 "Dump" = "Dump"
 # navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Боловсруулахад хэт том"
-# navigator/widgets/editor/project_window/project_window.py:113
-"Project - {name}" = "Төсөл - {name}"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Drag to resize the tree" = "Модны хэмжээг өөрчлөхийн тулд чирнэ үү"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Double-click to reset its width" = "Өргөнийг сэргээхийн тулд давхар дарна уу"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "ACL бичлэг засах"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -5050,12 +5036,6 @@ flag = "MN"
 "Open to view" = "Харахаар нээх"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "Засахаар нээх"
-# navigator/widgets/shell/commands.py:160
-"Open project" = "Төсөл нээх"
-# navigator/widgets/shell/commands.py:168
-"Open recent project" = "Сүүлийн төсөл нээх"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
-"Projects" = "Төслүүд"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Холбох"
 # navigator/widgets/shell/commands.py:200
@@ -5280,8 +5260,6 @@ flag = "MN"
 "Track viewing history" = "Үзсэн түүх хөтлөх"
 # navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Засварын түүх хөтлөх"
-# navigator/widgets/shell/shell/utilities.py:502
-"No project has been opened yet" = "Одоогоор ямар ч төсөл нээгээгүй байна"
 # navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Файл харах"
 # navigator/widgets/shell/shell/utilities.py:548
@@ -5358,8 +5336,6 @@ flag = "MN"
 "Neither GIO, Solid nor udisks is installed" = "GIO, Solid, udisks аль нь ч суулгаагүй"
 # navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n} файл, {total}", "{n} файл, {total}"]
-# navigator/widgets/tree/project_tree/project_tree.py:205
-"~H~idden files" = "Нуугдм~а~л файлууд"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "Шилж"
 # navigator/widgets/viewer/commands.py:26
@@ -5894,8 +5870,6 @@ flag = "MN"
 "Editor" = "Засварлагч"
 # navigator/lib/config/keybindings.py
 "Editor window" = "Засварлагчийн цонх"
-# navigator/lib/config/keybindings.py
-"Project window" = "Төслийн цонх"
 # navigator/lib/config/keybindings.py
 "Viewer" = "Харагч"
 # navigator/lib/config/keybindings.py

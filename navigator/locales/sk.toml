@@ -2229,14 +2229,8 @@ flag = "SK"
 "Edit ~n~ew file..." = "Upraviť ~n~ový súbor..."
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "Upraviť súbor vybraný v dialógu súborov"
-# navigator/widgets/shell/main_menu/main_menu.nml:139
-"Pro~j~ects" = "Pro~j~ekty"
-# navigator/widgets/shell/main_menu/main_menu.nml:144
-"Open a folder as a project: its tree, and its files in tabs" = "Otvoriť adresár ako projekt: jeho strom a súbory v kartách"
 # navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "Zozna~m~..."
-# navigator/widgets/shell/main_menu/main_menu.nml:147
-"The projects opened before, newest first" = "Projekty otvorené predtým, najnovšie prvé"
 # navigator/widgets/shell/main_menu/main_menu.nml:149
 "Open ~w~ith..." = "Otvoriť ~p~omocou..."
 # navigator/widgets/shell/main_menu/main_menu.nml:151
@@ -3729,8 +3723,6 @@ flag = "SK"
 "Save as" = "Ulož.ako"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Ulož.vš."
-# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
-"Project tree" = "Strom projektu"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Ďalší problém"
 # navigator/widgets/editor/commands.py:799
@@ -3987,12 +3979,6 @@ flag = "SK"
 "Dump" = "Výpis"
 # navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Príliš veľký na vykreslenie"
-# navigator/widgets/editor/project_window/project_window.py:113
-"Project - {name}" = "Projekt - {name}"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Drag to resize the tree" = "Ťahaním zmeníte šírku stromu"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Double-click to reset its width" = "Dvojklikom obnovíte jeho šírku"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "Upraviť položku ACL"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -5050,12 +5036,6 @@ flag = "SK"
 "Open to view" = "Otvoriť na zobrazenie"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "Otvoriť na úpravu"
-# navigator/widgets/shell/commands.py:160
-"Open project" = "Otvoriť projekt"
-# navigator/widgets/shell/commands.py:168
-"Open recent project" = "Otvoriť nedávny projekt"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
-"Projects" = "Projekty"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Pripoj"
 # navigator/widgets/shell/commands.py:200
@@ -5280,8 +5260,6 @@ flag = "SK"
 "Track viewing history" = "Sledovať históriu zobrazení"
 # navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Sledovať históriu úprav"
-# navigator/widgets/shell/shell/utilities.py:502
-"No project has been opened yet" = "Zatiaľ nebol otvorený žiadny projekt"
 # navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Zobraziť súbor"
 # navigator/widgets/shell/shell/utilities.py:548
@@ -5358,8 +5336,6 @@ flag = "SK"
 "Neither GIO, Solid nor udisks is installed" = "Nie je nainštalované GIO, Solid ani udisks"
 # navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n} súbor s {total}", "{n} súbory s {total}", "{n} súborov s {total}"]
-# navigator/widgets/tree/project_tree/project_tree.py:205
-"~H~idden files" = "~S~kryté súbory"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "Zalom."
 # navigator/widgets/viewer/commands.py:26
@@ -5894,8 +5870,6 @@ flag = "SK"
 "Editor" = "Editor"
 # navigator/lib/config/keybindings.py
 "Editor window" = "Okno editora"
-# navigator/lib/config/keybindings.py
-"Project window" = "Okno projektu"
 # navigator/lib/config/keybindings.py
 "Viewer" = "Prehliadač"
 # navigator/lib/config/keybindings.py

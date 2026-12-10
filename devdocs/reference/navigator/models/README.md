@@ -21,7 +21,6 @@ plain-Python base the per-file histories share.
 - [`key_macro`](key_macro/README.md) -- The `KeyMacro` model: a recorded key macro's slot and its keys.
 - [`marker`](marker/README.md) -- The `Marker` model: a thing done once.
 - [`panel_state`](panel_state/README.md) -- The `PanelState` model: what each side's panel was left showing.
-- [`project`](project/README.md) -- The `Project` model: a folder opened as a project, and its tabs.
 - [`recent_char`](recent_char/README.md) -- The `RecentChar` model: the character table's *Recent*.
 - [`recent_link`](recent_link/README.md) -- The `RecentLink` model: one connection made from the SSH link box.
 - [`remote_profile`](remote_profile/README.md) -- The `RemoteProfile` model: a named place on another drive to connect to.

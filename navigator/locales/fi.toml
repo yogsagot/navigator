@@ -2229,14 +2229,8 @@ flag = "FI"
 "Edit ~n~ew file..." = "Muokkaa ~u~utta tiedostoa..."
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "Muokkaa tiedostoikkunassa valittua tiedostoa"
-# navigator/widgets/shell/main_menu/main_menu.nml:139
-"Pro~j~ects" = "Projektit"
-# navigator/widgets/shell/main_menu/main_menu.nml:144
-"Open a folder as a project: its tree, and its files in tabs" = "Avaa kansio projektina: sen puu, ja sen tiedostot välilehdillä"
 # navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "~L~uettelo..."
-# navigator/widgets/shell/main_menu/main_menu.nml:147
-"The projects opened before, newest first" = "Aiemmin avatut projektit, uusin ensin"
 # navigator/widgets/shell/main_menu/main_menu.nml:149
 "Open ~w~ith..." = "Avaa oh~j~elmalla..."
 # navigator/widgets/shell/main_menu/main_menu.nml:151
@@ -3729,8 +3723,6 @@ flag = "FI"
 "Save as" = "Tall.nim"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Tall.kaik"
-# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
-"Project tree" = "Projektipuu"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Seuraava ongelma"
 # navigator/widgets/editor/commands.py:799
@@ -3987,12 +3979,6 @@ flag = "FI"
 "Dump" = "Vedos"
 # navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Liian suuri esitettäväksi"
-# navigator/widgets/editor/project_window/project_window.py:113
-"Project - {name}" = "Projekti - {name}"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Drag to resize the tree" = "Muuta puun kokoa vetämällä"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Double-click to reset its width" = "Kaksoisnapsauta palauttaaksesi leveyden"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "Muokkaa ACL-merkintää"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -5050,12 +5036,6 @@ flag = "FI"
 "Open to view" = "Avaa katseltavaksi"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "Avaa muokattavaksi"
-# navigator/widgets/shell/commands.py:160
-"Open project" = "Avaa projekti"
-# navigator/widgets/shell/commands.py:168
-"Open recent project" = "Avaa viimeaikainen projekti"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
-"Projects" = "Projektit"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Liitä"
 # navigator/widgets/shell/commands.py:200
@@ -5280,8 +5260,6 @@ flag = "FI"
 "Track viewing history" = "Katseluhistoria"
 # navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Muokkaushistoria"
-# navigator/widgets/shell/shell/utilities.py:502
-"No project has been opened yet" = "Yhtään projektia ei ole vielä avattu"
 # navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Katsele tiedostoa"
 # navigator/widgets/shell/shell/utilities.py:548
@@ -5358,8 +5336,6 @@ flag = "FI"
 "Neither GIO, Solid nor udisks is installed" = "Mitään GIO:ta, Solidia tai udisksia ei ole asennettu"
 # navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n} tiedosto, {total}", "{n} tiedostoa, {total}"]
-# navigator/widgets/tree/project_tree/project_tree.py:205
-"~H~idden files" = "P~i~ilotiedostot"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "Rivitä"
 # navigator/widgets/viewer/commands.py:26
@@ -5894,8 +5870,6 @@ flag = "FI"
 "Editor" = "Muokkain"
 # navigator/lib/config/keybindings.py
 "Editor window" = "Muokkainikkuna"
-# navigator/lib/config/keybindings.py
-"Project window" = "Projekti-ikkuna"
 # navigator/lib/config/keybindings.py
 "Viewer" = "Katselin"
 # navigator/lib/config/keybindings.py

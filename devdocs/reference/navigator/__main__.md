@@ -595,9 +595,9 @@ def clear_histories() -> None
 ```
 
 `ClearHistories`: every unpinned entry gone -- each input line's
-list, the commands, the directories, the files viewed and edited, and
-the projects opened (not DN's: it had none).
-What is pinned stays, as DN kept an entry flagged `'+'`.
+list, the commands, the directories, the files viewed and edited --
+and a plugin's own lists (`history.cleared`: the projects plugin's
+projects opened).  What is pinned stays, as DN kept an entry flagged `'+'`.
 
 ### `load_plugins()`
 

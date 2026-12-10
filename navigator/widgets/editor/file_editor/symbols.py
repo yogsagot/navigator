@@ -243,16 +243,15 @@ class Symbols(_Base):
         """The editor on *path*: this one, one already open (brought to the
         front), or one opened now; None when it cannot be.
 
-        In a project (File > Projects) the file's tab instead, in the same
-        window -- the one it has, or a new one (``ProjectWindow.open_file``) --
-        and the editor is this one, showing it: a project keeps its files
-        together, as an IDE's go-to-definition does."""
+        In a window that keeps its files together -- one with
+        ``keeps_files`` and ``open_file(path)``, the projects plugin's -- the
+        file's tab instead, in the same window (the one it has, or a new one),
+        and the editor is this one, showing it, as an IDE's go-to-definition
+        does."""
         if path is None or _same(path, self.path):
             return self
-        from navigator.widgets.editor.project_window import ProjectWindow
-
         window = self.parent
-        if isinstance(window, ProjectWindow):
+        if getattr(window, "keeps_files", False):
             return window.editor if await window.open_file(path) else None
         app = self.application
         desktop = getattr(getattr(app, "shell", None), "desktop", None)

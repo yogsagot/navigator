@@ -2229,14 +2229,8 @@ flag = "BD"
 "Edit ~n~ew file..." = "নতুন ফাইল সম্পাদনা(~N~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "ফাইল বাক্সে বাছা ফাইল সম্পাদনা"
-# navigator/widgets/shell/main_menu/main_menu.nml:139
-"Pro~j~ects" = "প্রকল্প(~J~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:144
-"Open a folder as a project: its tree, and its files in tabs" = "একটি ফোল্ডার প্রকল্প হিসেবে খুলুন: তার ট্রি, আর তার ফাইল ট্যাবে"
 # navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "তালিকা(~L~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:147
-"The projects opened before, newest first" = "আগে খোলা প্রকল্পগুলি, নতুনটি আগে"
 # navigator/widgets/shell/main_menu/main_menu.nml:149
 "Open ~w~ith..." = "এটি দিয়ে খুলুন(~W~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:151
@@ -3729,8 +3723,6 @@ flag = "BD"
 "Save as" = "এভাবে সংরক্ষণ"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "সব সংরক্ষণ"
-# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
-"Project tree" = "প্রকল্প ট্রি"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "পরের সমস্যা"
 # navigator/widgets/editor/commands.py:799
@@ -3987,12 +3979,6 @@ flag = "BD"
 "Dump" = "Dump"
 # navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "রেন্ডার করার পক্ষে খুব বড়"
-# navigator/widgets/editor/project_window/project_window.py:113
-"Project - {name}" = "প্রকল্প - {name}"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Drag to resize the tree" = "ট্রির আকার বদলাতে টানুন"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Double-click to reset its width" = "প্রস্থ আগের মতো করতে ডাবল-ক্লিক করুন"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "ACL এন্ট্রি সম্পাদনা"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -5050,12 +5036,6 @@ flag = "BD"
 "Open to view" = "দেখতে খুলুন"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "সম্পাদনায় খুলুন"
-# navigator/widgets/shell/commands.py:160
-"Open project" = "প্রকল্প খুলুন"
-# navigator/widgets/shell/commands.py:168
-"Open recent project" = "সাম্প্রতিক প্রকল্প খুলুন"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
-"Projects" = "প্রকল্প"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "মাউন্ট"
 # navigator/widgets/shell/commands.py:200
@@ -5280,8 +5260,6 @@ flag = "BD"
 "Track viewing history" = "দেখার ইতিহাস রাখুন"
 # navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "সম্পাদনার ইতিহাস রাখুন"
-# navigator/widgets/shell/shell/utilities.py:502
-"No project has been opened yet" = "এখনও কোনো প্রকল্প খোলা হয়নি"
 # navigator/widgets/shell/shell/utilities.py:548
 "View file" = "ফাইল দেখুন"
 # navigator/widgets/shell/shell/utilities.py:548
@@ -5358,8 +5336,6 @@ flag = "BD"
 "Neither GIO, Solid nor udisks is installed" = "GIO, Solid বা udisks কোনোটিই ইনস্টল নেই"
 # navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n}টি ফাইল, {total}", "{n}টি ফাইল, {total}"]
-# navigator/widgets/tree/project_tree/project_tree.py:205
-"~H~idden files" = "লুকানো ফাইল(~H~)"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "র‍্যাপ"
 # navigator/widgets/viewer/commands.py:26
@@ -5894,8 +5870,6 @@ flag = "BD"
 "Editor" = "সম্পাদক"
 # navigator/lib/config/keybindings.py
 "Editor window" = "সম্পাদক উইন্ডো"
-# navigator/lib/config/keybindings.py
-"Project window" = "প্রকল্প উইন্ডো"
 # navigator/lib/config/keybindings.py
 "Viewer" = "দর্শক"
 # navigator/lib/config/keybindings.py

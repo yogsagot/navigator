@@ -2229,14 +2229,8 @@ flag = "GE"
 "Edit ~n~ew file..." = "ახალი ~ფ~აილის რედაქტირება..."
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "ფაილის ყუთში არჩეული ფაილის რედაქტირება"
-# navigator/widgets/shell/main_menu/main_menu.nml:139
-"Pro~j~ects" = "პრო~ე~ქტები"
-# navigator/widgets/shell/main_menu/main_menu.nml:144
-"Open a folder as a project: its tree, and its files in tabs" = "საქაღალდის გახსნა პროექტად: მისი ხე და ფაილები ჩანართებში"
 # navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "ს~ი~ა..."
-# navigator/widgets/shell/main_menu/main_menu.nml:147
-"The projects opened before, newest first" = "ადრე გახსნილი პროექტები, უახლესი პირველი"
 # navigator/widgets/shell/main_menu/main_menu.nml:149
 "Open ~w~ith..." = "გახსნა ა~მ~ით..."
 # navigator/widgets/shell/main_menu/main_menu.nml:151
@@ -3729,8 +3723,6 @@ flag = "GE"
 "Save as" = "როგორც"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "ყველა"
-# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
-"Project tree" = "პროექტის ხე"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "შემდეგი პრობლემა"
 # navigator/widgets/editor/commands.py:799
@@ -3987,12 +3979,6 @@ flag = "GE"
 "Dump" = "Dump"
 # navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "დასამუშავებლად ზედმეტად დიდია"
-# navigator/widgets/editor/project_window/project_window.py:113
-"Project - {name}" = "პროექტი - {name}"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Drag to resize the tree" = "გადაათრიეთ ხის ზომის შესაცვლელად"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Double-click to reset its width" = "ორმაგი დაწკაპება სიგანეს აღადგენს"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "ACL ჩანაწერის რედაქტირება"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -5050,12 +5036,6 @@ flag = "GE"
 "Open to view" = "გახსნა სანახავად"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "გახსნა სარედაქტიროდ"
-# navigator/widgets/shell/commands.py:160
-"Open project" = "პროექტის გახსნა"
-# navigator/widgets/shell/commands.py:168
-"Open recent project" = "ბოლო პროექტის გახსნა"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
-"Projects" = "პროექტები"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "მიმაგრ."
 # navigator/widgets/shell/commands.py:200
@@ -5280,8 +5260,6 @@ flag = "GE"
 "Track viewing history" = "ნახვის ისტორიის თვალყური"
 # navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "რედაქტირების ისტორიის თვალყური"
-# navigator/widgets/shell/shell/utilities.py:502
-"No project has been opened yet" = "ჯერ არცერთი პროექტი არ გახსნილა"
 # navigator/widgets/shell/shell/utilities.py:548
 "View file" = "ფაილის ნახვა"
 # navigator/widgets/shell/shell/utilities.py:548
@@ -5358,8 +5336,6 @@ flag = "GE"
 "Neither GIO, Solid nor udisks is installed" = "არც GIO, არც Solid და არც udisks არ არის დაყენებული"
 # navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n} ფაილი, {total}", "{n} ფაილი, {total}"]
-# navigator/widgets/tree/project_tree/project_tree.py:205
-"~H~idden files" = "~დ~ამალული ფაილები"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "გადატ."
 # navigator/widgets/viewer/commands.py:26
@@ -5894,8 +5870,6 @@ flag = "GE"
 "Editor" = "რედაქტორი"
 # navigator/lib/config/keybindings.py
 "Editor window" = "რედაქტორის ფანჯარა"
-# navigator/lib/config/keybindings.py
-"Project window" = "პროექტის ფანჯარა"
 # navigator/lib/config/keybindings.py
 "Viewer" = "მნახველი"
 # navigator/lib/config/keybindings.py

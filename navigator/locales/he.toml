@@ -2230,14 +2230,8 @@ direction = "rtl"
 "Edit ~n~ew file..." = "ערוך קובץ ~ח~דש..."
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "ערוך קובץ שנבחר בתיבת קבצים"
-# navigator/widgets/shell/main_menu/main_menu.nml:139
-"Pro~j~ects" = "פ~ר~ויקטים"
-# navigator/widgets/shell/main_menu/main_menu.nml:144
-"Open a folder as a project: its tree, and its files in tabs" = "פתח תיקייה כפרויקט: העץ שלה, והקבצים שלה בכרטיסיות"
 # navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "~ר~שימה..."
-# navigator/widgets/shell/main_menu/main_menu.nml:147
-"The projects opened before, newest first" = "הפרויקטים שנפתחו קודם, החדש ביותר ראשון"
 # navigator/widgets/shell/main_menu/main_menu.nml:149
 "Open ~w~ith..." = "פתח ~ב~אמצעות..."
 # navigator/widgets/shell/main_menu/main_menu.nml:151
@@ -3730,8 +3724,6 @@ direction = "rtl"
 "Save as" = "שמור בשם"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "שמור הכל"
-# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
-"Project tree" = "עץ הפרויקט"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "הבעיה הבאה"
 # navigator/widgets/editor/commands.py:799
@@ -3988,12 +3980,6 @@ direction = "rtl"
 "Dump" = "Dump"
 # navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "גדול מדי לעיבוד"
-# navigator/widgets/editor/project_window/project_window.py:113
-"Project - {name}" = "פרויקט - {name}"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Drag to resize the tree" = "גרור כדי לשנות את רוחב העץ"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Double-click to reset its width" = "לחיצה כפולה מאפסת את רוחבו"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "עריכת רשומת ACL"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -5051,12 +5037,6 @@ direction = "rtl"
 "Open to view" = "פתח לתצוגה"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "פתח לעריכה"
-# navigator/widgets/shell/commands.py:160
-"Open project" = "פתח פרויקט"
-# navigator/widgets/shell/commands.py:168
-"Open recent project" = "פתח פרויקט אחרון"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
-"Projects" = "פרויקטים"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "עגן"
 # navigator/widgets/shell/commands.py:200
@@ -5281,8 +5261,6 @@ direction = "rtl"
 "Track viewing history" = "מעקב היסטוריית הצגה"
 # navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "מעקב היסטוריית עריכה"
-# navigator/widgets/shell/shell/utilities.py:502
-"No project has been opened yet" = "עדיין לא נפתח אף פרויקט"
 # navigator/widgets/shell/shell/utilities.py:548
 "View file" = "הצגת קובץ"
 # navigator/widgets/shell/shell/utilities.py:548
@@ -5359,8 +5337,6 @@ direction = "rtl"
 "Neither GIO, Solid nor udisks is installed" = "לא מותקנים GIO, Solid או udisks"
 # navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["קובץ אחד, {total}", "שני קבצים, {total}", "{n} קבצים, {total}"]
-# navigator/widgets/tree/project_tree/project_tree.py:205
-"~H~idden files" = "קבצים ~נ~סתרים"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "גלישה"
 # navigator/widgets/viewer/commands.py:26
@@ -5895,8 +5871,6 @@ direction = "rtl"
 "Editor" = "עורך"
 # navigator/lib/config/keybindings.py
 "Editor window" = "חלון עורך"
-# navigator/lib/config/keybindings.py
-"Project window" = "חלון פרויקט"
 # navigator/lib/config/keybindings.py
 "Viewer" = "מציג"
 # navigator/lib/config/keybindings.py

@@ -234,33 +234,6 @@ With the Interface option off the list is not shown, and DN's
 `dlSetViewHistory`/`dlSetEditHistory` says why; an empty history
 shows nothing at all, as `Count = 0` did.
 
-#### `Utilities.open_project()`
-
-```python
-async def open_project() -> None
-```
-
-File > Projects > *Open...*: a folder chosen from a tree (Alt+T's
-box, on the active panel's directory), opened as a project.
-
-#### `Utilities.on_open_recent_project()`
-
-```python
-async def on_open_recent_project(command: OpenRecentProject) -> bool
-```
-
-One of File > Projects' recent entries: that project, as it was left.
-
-#### `Utilities.project_list()`
-
-```python
-async def project_list() -> None
-```
-
-File > Projects > *List...*: the projects opened before, newest first
--- the File Edit History's box over them -- and the one chosen opened
-again as it was left.  With none yet, it says so.
-
 #### `Utilities.on_edit_named()`
 
 ```python

@@ -1,7 +1,7 @@
 """A row of tabs, one a document, each with its own close mark -- a component in Python alone.
 
 Not Turbo Vision's or DOS Navigator's, which had neither tabs nor more than a
-file a window: what a project's editor window (``ProjectWindow``) shows above
+file a window: what a project's editor window (the projects plugin's ``ProjectWindow``) shows above
 its text.  :class:`~navml.widgets.dialog.tab_view.TabView` is a dialog's pages
 and owns them; this owns nothing but its captions, and says what the mouse
 asked for as events, for the window to act on:

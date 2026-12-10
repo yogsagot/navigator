@@ -237,57 +237,6 @@ box lists the directory and only a file that is there is opened.
 title = 'Open to edit'
 ```
 
-### `OpenProject`
-
-```python
-class OpenProject(Command)
-```
-
-File > Projects > *Open...*: a folder chosen from a tree, opened as a
-project -- its tree and its files in tabs.  Not DN's, which had no projects.
-
-#### `OpenProject.title`
-
-```python
-title = 'Open project'
-```
-
-### `OpenRecentProject`
-
-```python
-class OpenRecentProject(Command)
-```
-
-File > Projects' recent entries: the project recorded under *key*
-(`projects.key_of`), opened again as it was left.
-
-#### `OpenRecentProject.title`
-
-```python
-title = 'Open recent project'
-```
-
-#### `OpenRecentProject.key`
-
-```python
-key: str = ''
-```
-
-### `ProjectList`
-
-```python
-class ProjectList(Command)
-```
-
-File > Projects > *List...*: the projects opened before, newest first,
-one of them opened again as it was left.
-
-#### `ProjectList.title`
-
-```python
-title = 'Projects'
-```
-
 ### `OpenTreeWindow`
 
 ```python

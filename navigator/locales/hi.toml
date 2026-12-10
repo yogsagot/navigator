@@ -2229,14 +2229,8 @@ flag = "IN"
 "Edit ~n~ew file..." = "नई फ़ाइल संपादित करें(~N~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "फ़ाइल बॉक्स में चुनी फ़ाइल संपादित करें"
-# navigator/widgets/shell/main_menu/main_menu.nml:139
-"Pro~j~ects" = "प्रोजेक्ट(~J~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:144
-"Open a folder as a project: its tree, and its files in tabs" = "फ़ोल्डर को प्रोजेक्ट के रूप में खोलें: उसका ट्री, और उसकी फ़ाइलें टैब में"
 # navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "सूची(~L~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:147
-"The projects opened before, newest first" = "पहले खोले गए प्रोजेक्ट, नवीनतम पहले"
 # navigator/widgets/shell/main_menu/main_menu.nml:149
 "Open ~w~ith..." = "इससे खोलें(~W~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:151
@@ -3729,8 +3723,6 @@ flag = "IN"
 "Save as" = "ऐसे सहेजें"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "सब सहेजें"
-# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
-"Project tree" = "प्रोजेक्ट ट्री"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "अगली समस्या"
 # navigator/widgets/editor/commands.py:799
@@ -3987,12 +3979,6 @@ flag = "IN"
 "Dump" = "Dump"
 # navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "रेंडर करने के लिए बहुत बड़ा"
-# navigator/widgets/editor/project_window/project_window.py:113
-"Project - {name}" = "प्रोजेक्ट - {name}"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Drag to resize the tree" = "ट्री का आकार बदलने को खींचें"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Double-click to reset its width" = "चौड़ाई फिर से सेट करने को डबल-क्लिक करें"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "ACL प्रविष्टि संपादित करें"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -5050,12 +5036,6 @@ flag = "IN"
 "Open to view" = "देखने को खोलें"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "संपादन को खोलें"
-# navigator/widgets/shell/commands.py:160
-"Open project" = "प्रोजेक्ट खोलें"
-# navigator/widgets/shell/commands.py:168
-"Open recent project" = "हाल का प्रोजेक्ट खोलें"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
-"Projects" = "प्रोजेक्ट"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "माउंट"
 # navigator/widgets/shell/commands.py:200
@@ -5280,8 +5260,6 @@ flag = "IN"
 "Track viewing history" = "देखने का इतिहास रखें"
 # navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "संपादन इतिहास रखें"
-# navigator/widgets/shell/shell/utilities.py:502
-"No project has been opened yet" = "अभी तक कोई प्रोजेक्ट नहीं खोला गया"
 # navigator/widgets/shell/shell/utilities.py:548
 "View file" = "फ़ाइल देखें"
 # navigator/widgets/shell/shell/utilities.py:548
@@ -5358,8 +5336,6 @@ flag = "IN"
 "Neither GIO, Solid nor udisks is installed" = "न GIO, न Solid, न udisks इंस्टॉल है"
 # navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n} फ़ाइल, {total}", "{n} फ़ाइलें, {total}"]
-# navigator/widgets/tree/project_tree/project_tree.py:205
-"~H~idden files" = "छिपी फ़ाइलें(~H~)"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "रैप"
 # navigator/widgets/viewer/commands.py:26
@@ -5894,8 +5870,6 @@ flag = "IN"
 "Editor" = "संपादक"
 # navigator/lib/config/keybindings.py
 "Editor window" = "संपादक विंडो"
-# navigator/lib/config/keybindings.py
-"Project window" = "प्रोजेक्ट विंडो"
 # navigator/lib/config/keybindings.py
 "Viewer" = "व्यूअर"
 # navigator/lib/config/keybindings.py

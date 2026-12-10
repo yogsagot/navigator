@@ -102,7 +102,7 @@ EditWindow(Window):
 
     #: Where the edit area (the gutter, then the text) starts inside the
     #: frame: the frame's own column and row here, further in for a window
-    #: that puts something beside or above it (``ProjectWindow``'s tree and
+    #: that puts something beside or above it (the projects plugin's ``ProjectWindow``: its tree and
     #: tab strip).
     property area_left: 1
     #: The row where the edit area starts, as :attr:`area_left` is its column.

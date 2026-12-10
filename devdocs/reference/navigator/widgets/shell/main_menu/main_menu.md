@@ -70,7 +70,6 @@ Markup: [`main_menu.nml`](https://github.com/yogsagot/navigator/blob/master/navi
 - `file`: `SubMenu`
 - `file_view`: `SubMenu`
 - `file_edit`: `SubMenu`
-- `file_projects`: `SubMenu` -- Not DN's: a folder as a project -- its tree, and its files in tabs.
 - `file_rename_tools`: `SubMenu` -- The two renames that are not DN's, nested so File fits an 80x25 screen with Undo -- a departure.
 - `file_archive`: `SubMenu` -- DN's two archive entries, nested with the archive panel's *Extract to* and *Test archive* (DN's `hcArchives` key bar, once on Panel) -- a departure, so File fits an 80x25 screen.
 - `file_symlinks`: `SubMenu` -- Not DN's -- DOS had no links: Shift+F5's link made (symbolic or hard), the rest changing symbolic links already there (EditLinkTarget's docstring), and a file's hard links shown.

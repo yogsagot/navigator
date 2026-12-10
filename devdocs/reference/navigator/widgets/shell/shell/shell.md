@@ -207,9 +207,6 @@ Markup: [`shell.nml`](https://github.com/yogsagot/navigator/blob/master/navigato
 | [`rest()`](utilities.md#utilitiesrest) | [`Utilities`](utilities.md#utilities) | `InsertIdler`: one of the selected savers, at random, until a key. |
 | [`setup()`](utilities.md#utilitiessetup) | [`Utilities`](utilities.md#utilities) | Run a setup *dialog*, then apply what it accepted and save it. |
 | [`file_history()`](utilities.md#utilitiesfile_history) | [`Utilities`](utilities.md#utilities) | `ViewHistoryMenu`/`EditHistoryMenu`: pick a file, open it as it was left. |
-| [`open_project()`](utilities.md#utilitiesopen_project) | [`Utilities`](utilities.md#utilities) | File > Projects > *Open...*: a folder chosen from a tree (Alt+T's box, on the active panel's directory), opened as a project. |
-| [`on_open_recent_project()`](utilities.md#utilitieson_open_recent_project) | [`Utilities`](utilities.md#utilities) | One of File > Projects' recent entries: that project, as it was left. |
-| [`project_list()`](utilities.md#utilitiesproject_list) | [`Utilities`](utilities.md#utilities) | File > Projects > *List...*: the projects opened before, newest first -- the File Edit History's box over them -- and the one chosen opened again as it was left. |
 | [`on_edit_named()`](utilities.md#utilitieson_edit_named) | [`Utilities`](utilities.md#utilities) | Shift+F4 outside the panels -- in a viewer, the sheet or the data tree: DN's `cmXEditFile`, on every status line. |
 | [`open_chosen()`](utilities.md#utilitiesopen_chosen) | [`Utilities`](utilities.md#utilities) | A file chosen in a file box, viewed or edited -- not DN's. |
 | [`on_open_tree_window()`](utilities.md#utilitieson_open_tree_window) | [`Utilities`](utilities.md#utilities) | Disk > Directory tree: a tree window, opened on the active panel's directory. |
@@ -314,8 +311,6 @@ of sudo or pkexec asked once, not each time a menu is painted.
 | `EditHistory` | `root.spawn(root.file_history('edit'))` |
 | `OpenView` | `root.spawn(root.open_chosen('view'))` |
 | `OpenEdit` | `root.spawn(root.open_chosen('edit'))` |
-| `OpenProject` | `root.spawn(root.open_project())` |
-| `ProjectList` | `root.spawn(root.project_list())` |
 
 #### `Shell.__init__()`
 

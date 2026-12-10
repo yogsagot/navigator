@@ -39,7 +39,7 @@ from navigator.widgets.shell.commands import ExecuteCommandLine, ExecuteOsComman
 from navigator.widgets.shell.commands import ExternalViewers, FileManagerDefaults, FileManagerSetup, FuzzyHistory    # shell.nml:20
 from navigator.widgets.shell.commands import HangUp, HighlightGroups, HistoryList, InsertName, InsertPath    # shell.nml:21
 from navigator.widgets.shell.commands import InterfaceSetup, KeyBindingsSetup, LoadColors, LoadDesktop, PluginManager    # shell.nml:22
-from navigator.widgets.shell.commands import OpenCommandPalette, OpenEdit, OpenProject, OpenView, ProjectList, SaversSetup    # shell.nml:23
+from navigator.widgets.shell.commands import OpenCommandPalette, OpenEdit, OpenView, SaversSetup    # shell.nml:23
 from navigator.widgets.shell.commands import ScreenRest, Settings, SetupConfirmation, SetupLink, StartupSetup    # shell.nml:24
 from navigator.widgets.shell.commands import StoreColors, SystemInfo, SystemSetup, Terminal, ToggleMarkBySpace    # shell.nml:25
 from navigator.widgets.shell.commands import ToggleRootAccess, ToggleTrashCan, ViewHistory    # shell.nml:26
@@ -85,18 +85,18 @@ class Shell(DockLayout, _Component):
     console_visible: bool = _reactive(False)    # shell.nml:55
 
     #: Ids, annotated so the hand-written half completes them.
-    console: Console    # shell.nml:134
-    desktop: Desktop    # shell.nml:137
-    menu: MainMenu    # shell.nml:153
-    window_strip: WindowStrip    # shell.nml:168
-    clock: Clock    # shell.nml:187
-    root_mark: RootMark    # shell.nml:200
-    macro_mark: MacroMark    # shell.nml:213
-    job_mark: JobMark    # shell.nml:228
-    trash: TrashCan    # shell.nml:239
-    keybar: KeyBar    # shell.nml:247
-    key_root_mark: RootMark    # shell.nml:260
-    command_line: CommandLine    # shell.nml:278
+    console: Console    # shell.nml:132
+    desktop: Desktop    # shell.nml:135
+    menu: MainMenu    # shell.nml:151
+    window_strip: WindowStrip    # shell.nml:166
+    clock: Clock    # shell.nml:185
+    root_mark: RootMark    # shell.nml:198
+    macro_mark: MacroMark    # shell.nml:211
+    job_mark: JobMark    # shell.nml:226
+    trash: TrashCan    # shell.nml:237
+    keybar: KeyBar    # shell.nml:245
+    key_root_mark: RootMark    # shell.nml:258
+    command_line: CommandLine    # shell.nml:276
 
     #: The commands this component handles itself.
     async def on_load_desktop(self, event: _Any) -> bool:    # shell.nml:58
@@ -369,16 +369,6 @@ class Shell(DockLayout, _Component):
         self.spawn(self.open_chosen('edit'))
         return True
 
-    async def on_open_project(self, event: _Any) -> bool:    # shell.nml:129
-        """``OpenProject``."""
-        self.spawn(self.open_project())
-        return True
-
-    async def on_project_list(self, event: _Any) -> bool:    # shell.nml:130
-        """``ProjectList``."""
-        self.spawn(self.project_list())
-        return True
-
     # One stub per (id, emitted event), each wired in ``__init__``
     # below.  They return False, so a component that overrides none
     # of them is exactly a component that never mentioned them: the
@@ -387,129 +377,129 @@ class Shell(DockLayout, _Component):
     # so its override wins over the stub without either half naming
     # the other.
 
-    async def on_desktop_opened(self, event: _Event) -> bool:    # shell.nml:137
+    async def on_desktop_opened(self, event: _Event) -> bool:    # shell.nml:135
         """``desktop`` raised an event whose handler is ``on_opened``."""
         return False
 
     def __init__(self, **kwargs: _Any) -> None:
         super().__init__(**kwargs)
-        self.console = Console(parent=self)    # shell.nml:133
-        self.desktop = Desktop(parent=self)    # shell.nml:136
-        self.menu = MainMenu(parent=self)    # shell.nml:152
-        self.window_strip = WindowStrip(parent=self)    # shell.nml:167
-        self.clock = Clock(parent=self)    # shell.nml:186
-        self.root_mark = RootMark(parent=self)    # shell.nml:199
-        self.macro_mark = MacroMark(parent=self)    # shell.nml:212
-        self.job_mark = JobMark(parent=self)    # shell.nml:227
-        self.trash = TrashCan(parent=self)    # shell.nml:238
-        self.keybar = KeyBar(parent=self)    # shell.nml:246
-        self.key_root_mark = RootMark(parent=self)    # shell.nml:259
-        self.command_line = CommandLine(parent=self)    # shell.nml:277
+        self.console = Console(parent=self)    # shell.nml:131
+        self.desktop = Desktop(parent=self)    # shell.nml:134
+        self.menu = MainMenu(parent=self)    # shell.nml:150
+        self.window_strip = WindowStrip(parent=self)    # shell.nml:165
+        self.clock = Clock(parent=self)    # shell.nml:184
+        self.root_mark = RootMark(parent=self)    # shell.nml:197
+        self.macro_mark = MacroMark(parent=self)    # shell.nml:210
+        self.job_mark = JobMark(parent=self)    # shell.nml:225
+        self.trash = TrashCan(parent=self)    # shell.nml:236
+        self.keybar = KeyBar(parent=self)    # shell.nml:244
+        self.key_root_mark = RootMark(parent=self)    # shell.nml:257
+        self.command_line = CommandLine(parent=self)    # shell.nml:275
 
-        self.desktop.visible = _bind(lambda _o: not _o.parent.console_visible)    # shell.nml:138
+        self.desktop.visible = _bind(lambda _o: not _o.parent.console_visible)    # shell.nml:136
 
-        async def _on_emptied(event):    # shell.nml:140
+        async def _on_emptied(event):    # shell.nml:138
             self.show_console()
             return True
         self.desktop.on_emptied = _on_emptied
-        self.desktop.on_opened = self.on_desktop_opened    # shell.nml:137
+        self.desktop.on_opened = self.on_desktop_opened    # shell.nml:135
 
-        self.menu.context = _bind(    # shell.nml:154
+        self.menu.context = _bind(    # shell.nml:152
             lambda _o: None if _o.parent.console_visible else self.desktop.active_window
         )
-        self.menu.width = _bind(lambda _o: _o.parent.width)    # shell.nml:155
-        self.menu.height = 1    # shell.nml:156
-        self.menu.inline_style = _bind(    # shell.nml:157
+        self.menu.width = _bind(lambda _o: _o.parent.width)    # shell.nml:153
+        self.menu.height = 1    # shell.nml:154
+        self.menu.inline_style = _bind(    # shell.nml:155
             lambda _o: 'dock: none' if SETTINGS.interface.hide_menu_bar else 'dock: top; basis: 1'
         )
-        self.menu.visible = _bind(    # shell.nml:158
+        self.menu.visible = _bind(    # shell.nml:156
             lambda _o: not SETTINGS.interface.hide_menu_bar or _o.current >= 0
         )
-        self.menu.reserve = _bind(    # shell.nml:159
+        self.menu.reserve = _bind(    # shell.nml:157
             lambda _o: max(0, _o.width - self.clock.x + 1) if self.clock.visible else 0
         )
 
-        self.window_strip.desktop = _bind(lambda _o: _o.parent.desktop)    # shell.nml:169
-        self.window_strip.align = 'right'    # shell.nml:170
-        self.window_strip.x = _bind(    # shell.nml:171
+        self.window_strip.desktop = _bind(lambda _o: _o.parent.desktop)    # shell.nml:167
+        self.window_strip.align = 'right'    # shell.nml:168
+        self.window_strip.x = _bind(    # shell.nml:169
             lambda _o: self.menu.item_span(len(self.menu.entries()))[0] + 1 + (self.job_mark.width if self.job_mark.visible else 0)
         )
-        self.window_strip.y = 0    # shell.nml:172
-        self.window_strip.height = 1    # shell.nml:173
-        self.window_strip.labels = _bind(    # shell.nml:177
+        self.window_strip.y = 0    # shell.nml:170
+        self.window_strip.height = 1    # shell.nml:171
+        self.window_strip.labels = _bind(    # shell.nml:175
             lambda _o: SETTINGS.interface.window_strip == 'full'
         )
-        self.window_strip.visible = _bind(    # shell.nml:178
+        self.window_strip.visible = _bind(    # shell.nml:176
             lambda _o: SETTINGS.interface.window_strip != 'off' and (not SETTINGS.interface.hide_menu_bar) and (not _o.parent.console_visible)
         )
-        self.window_strip.width = _bind(    # shell.nml:175
+        self.window_strip.width = _bind(    # shell.nml:173
             lambda _o: max(0, (self.macro_mark.x - 1 if self.macro_mark.visible and self.macro_mark.width else self.root_mark.x - 1 if self.root_mark.visible and self.root_mark.width else self.clock.x - 1 if self.clock.visible and self.clock.width else _o.parent.width - 1) - _o.x)
         )
-        self.window_strip.inline_style = 'dock: none'    # shell.nml:179
+        self.window_strip.inline_style = 'dock: none'    # shell.nml:177
 
-        self.clock.visible = _bind(lambda _o: SETTINGS.interface.clock)    # shell.nml:188
-        self.clock.width = _bind(lambda _o: 7 if country.twelve_hours() else 5)    # shell.nml:189
-        self.clock.y = 0    # shell.nml:190
-        self.clock.x = _bind(lambda _o: max(0, _o.parent.width - _o.width))    # shell.nml:192
-        self.clock.inline_style = 'dock: none'    # shell.nml:193
+        self.clock.visible = _bind(lambda _o: SETTINGS.interface.clock)    # shell.nml:186
+        self.clock.width = _bind(lambda _o: 7 if country.twelve_hours() else 5)    # shell.nml:187
+        self.clock.y = 0    # shell.nml:188
+        self.clock.x = _bind(lambda _o: max(0, _o.parent.width - _o.width))    # shell.nml:190
+        self.clock.inline_style = 'dock: none'    # shell.nml:191
 
-        self.root_mark.y = 0    # shell.nml:201
-        self.root_mark.width = _bind(lambda _o: _o.natural_width)    # shell.nml:202
-        self.root_mark.visible = _bind(    # shell.nml:206
+        self.root_mark.y = 0    # shell.nml:199
+        self.root_mark.width = _bind(lambda _o: _o.natural_width)    # shell.nml:200
+        self.root_mark.visible = _bind(    # shell.nml:204
             lambda _o: _o.open and (not SETTINGS.interface.hide_menu_bar) and (not _o.parent.console_visible)
         )
-        self.root_mark.x = _bind(    # shell.nml:204
+        self.root_mark.x = _bind(    # shell.nml:202
             lambda _o: max(0, (self.clock.x - 1 if self.clock.visible and self.clock.width else _o.parent.width) - _o.width)
         )
-        self.root_mark.inline_style = 'dock: none'    # shell.nml:207
+        self.root_mark.inline_style = 'dock: none'    # shell.nml:205
 
-        self.macro_mark.y = 0    # shell.nml:214
-        self.macro_mark.width = _bind(lambda _o: _o.natural_width)    # shell.nml:215
-        self.macro_mark.visible = _bind(    # shell.nml:219
+        self.macro_mark.y = 0    # shell.nml:212
+        self.macro_mark.width = _bind(lambda _o: _o.natural_width)    # shell.nml:213
+        self.macro_mark.visible = _bind(    # shell.nml:217
             lambda _o: _o.slot > 0 and (not SETTINGS.interface.hide_menu_bar) and (not _o.parent.console_visible)
         )
-        self.macro_mark.x = _bind(    # shell.nml:217
+        self.macro_mark.x = _bind(    # shell.nml:215
             lambda _o: max(0, (self.root_mark.x - 1 if self.root_mark.visible and self.root_mark.width else self.clock.x - 1 if self.clock.visible and self.clock.width else _o.parent.width - 1) - _o.width)
         )
-        self.macro_mark.inline_style = 'dock: none'    # shell.nml:220
+        self.macro_mark.inline_style = 'dock: none'    # shell.nml:218
 
-        self.job_mark.x = _bind(lambda _o: self.strip_start() - _o.width)    # shell.nml:229
-        self.job_mark.y = 0    # shell.nml:230
-        self.job_mark.width = _bind(lambda _o: _o.natural_width)    # shell.nml:231
-        self.job_mark.visible = _bind(    # shell.nml:232
+        self.job_mark.x = _bind(lambda _o: self.strip_start() - _o.width)    # shell.nml:227
+        self.job_mark.y = 0    # shell.nml:228
+        self.job_mark.width = _bind(lambda _o: _o.natural_width)    # shell.nml:229
+        self.job_mark.visible = _bind(    # shell.nml:230
             lambda _o: _o.busy and (not SETTINGS.interface.hide_menu_bar) and (not _o.parent.console_visible)
         )
-        self.job_mark.inline_style = 'dock: none'    # shell.nml:233
+        self.job_mark.inline_style = 'dock: none'    # shell.nml:231
 
-        self.trash.desktop = _bind(lambda _o: _o.parent.desktop)    # shell.nml:240
-        self.trash.inline_style = 'dock: none'    # shell.nml:241
+        self.trash.desktop = _bind(lambda _o: _o.parent.desktop)    # shell.nml:238
+        self.trash.inline_style = 'dock: none'    # shell.nml:239
 
-        self.keybar.visible = _bind(    # shell.nml:248
+        self.keybar.visible = _bind(    # shell.nml:246
             lambda _o: not SETTINGS.interface.hide_status_line
         )
-        self.keybar.reserve = _bind(    # shell.nml:250
+        self.keybar.reserve = _bind(    # shell.nml:248
             lambda _o: self.key_root_mark.width + 1 if self.key_root_mark.visible else 0
         )
-        self.keybar.inline_style = 'dock: bottom; basis: 1'    # shell.nml:251
+        self.keybar.inline_style = 'dock: bottom; basis: 1'    # shell.nml:249
 
-        self.key_root_mark.open = _bind(lambda _o: self.root_mark.open)    # shell.nml:261
-        self.key_root_mark.y = _bind(lambda _o: self.keybar.y)    # shell.nml:262
-        self.key_root_mark.width = _bind(lambda _o: _o.natural_width)    # shell.nml:263
-        self.key_root_mark.visible = _bind(    # shell.nml:266
+        self.key_root_mark.open = _bind(lambda _o: self.root_mark.open)    # shell.nml:259
+        self.key_root_mark.y = _bind(lambda _o: self.keybar.y)    # shell.nml:260
+        self.key_root_mark.width = _bind(lambda _o: _o.natural_width)    # shell.nml:261
+        self.key_root_mark.visible = _bind(    # shell.nml:264
             lambda _o: _o.open and self.keybar.visible and (SETTINGS.interface.hide_menu_bar or _o.parent.console_visible)
         )
-        self.key_root_mark.x = _bind(    # shell.nml:265
+        self.key_root_mark.x = _bind(    # shell.nml:263
             lambda _o: max(0, _o.parent.width - _o.width)
         )
-        self.key_root_mark.inline_style = 'dock: none'    # shell.nml:267
+        self.key_root_mark.inline_style = 'dock: none'    # shell.nml:265
 
-        self.command_line.prompt = _bind(lambda _o: _o.parent.command_prompt)    # shell.nml:279
-        self.command_line.prompt_cells = _bind(    # shell.nml:280
+        self.command_line.prompt = _bind(lambda _o: _o.parent.command_prompt)    # shell.nml:277
+        self.command_line.prompt_cells = _bind(    # shell.nml:278
             lambda _o: _o.parent.command_prompt_cells
         )
-        self.command_line.visible = _bind(    # shell.nml:281
+        self.command_line.visible = _bind(    # shell.nml:279
             lambda _o: not SETTINGS.interface.hide_command_line and (not SETTINGS.interface.auto_hide_command_line or _o.value != '')
         )
-        self.command_line.inline_style = 'dock: bottom; basis: 1'    # shell.nml:282
+        self.command_line.inline_style = 'dock: bottom; basis: 1'    # shell.nml:280
 
         self._navml_built(__class__)

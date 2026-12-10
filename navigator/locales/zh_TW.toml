@@ -2229,14 +2229,8 @@ flag = "TW"
 "Edit ~n~ew file..." = "編輯新檔案(~N~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "編輯在檔案框中選擇的檔案"
-# navigator/widgets/shell/main_menu/main_menu.nml:139
-"Pro~j~ects" = "專案(~J~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:144
-"Open a folder as a project: its tree, and its files in tabs" = "將資料夾當作專案開啟：其目錄樹，以及標籤頁中的檔案"
 # navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "清單(~L~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:147
-"The projects opened before, newest first" = "之前開啟的專案，最新的在前"
 # navigator/widgets/shell/main_menu/main_menu.nml:149
 "Open ~w~ith..." = "開啟方式(~W~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:151
@@ -3729,8 +3723,6 @@ flag = "TW"
 "Save as" = "另存"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "全部儲存"
-# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
-"Project tree" = "專案樹"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "下一個問題"
 # navigator/widgets/editor/commands.py:799
@@ -3987,12 +3979,6 @@ flag = "TW"
 "Dump" = "傾印"
 # navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "太大，無法渲染"
-# navigator/widgets/editor/project_window/project_window.py:113
-"Project - {name}" = "專案 - {name}"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Drag to resize the tree" = "拖曳以調整目錄樹寬度"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Double-click to reset its width" = "按兩下以還原其寬度"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "編輯 ACL 項目"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -5050,12 +5036,6 @@ flag = "TW"
 "Open to view" = "開啟檢視"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "開啟編輯"
-# navigator/widgets/shell/commands.py:160
-"Open project" = "開啟專案"
-# navigator/widgets/shell/commands.py:168
-"Open recent project" = "開啟最近的專案"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
-"Projects" = "專案"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "掛載"
 # navigator/widgets/shell/commands.py:200
@@ -5280,8 +5260,6 @@ flag = "TW"
 "Track viewing history" = "記錄檢視歷史"
 # navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "記錄編輯歷史"
-# navigator/widgets/shell/shell/utilities.py:502
-"No project has been opened yet" = "尚未開啟過任何專案"
 # navigator/widgets/shell/shell/utilities.py:548
 "View file" = "檢視檔案"
 # navigator/widgets/shell/shell/utilities.py:548
@@ -5358,8 +5336,6 @@ flag = "TW"
 "Neither GIO, Solid nor udisks is installed" = "GIO、Solid 和 udisks 均未安裝"
 # navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n} 個檔案，共 {total}"]
-# navigator/widgets/tree/project_tree/project_tree.py:205
-"~H~idden files" = "隱藏檔案(~H~)"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "換行"
 # navigator/widgets/viewer/commands.py:26
@@ -5894,8 +5870,6 @@ flag = "TW"
 "Editor" = "編輯器"
 # navigator/lib/config/keybindings.py
 "Editor window" = "編輯器視窗"
-# navigator/lib/config/keybindings.py
-"Project window" = "專案視窗"
 # navigator/lib/config/keybindings.py
 "Viewer" = "檢視器"
 # navigator/lib/config/keybindings.py

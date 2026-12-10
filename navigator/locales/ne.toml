@@ -2229,14 +2229,8 @@ flag = "NP"
 "Edit ~n~ew file..." = "नयाँ फाइल सम्पादन(~N~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "फाइल बाकसमा छानिएको फाइल सम्पादन"
-# navigator/widgets/shell/main_menu/main_menu.nml:139
-"Pro~j~ects" = "परियोजनाहरू(~J~)"
-# navigator/widgets/shell/main_menu/main_menu.nml:144
-"Open a folder as a project: its tree, and its files in tabs" = "फोल्डरलाई परियोजनाको रूपमा खोल्नुहोस्: यसको रूख, र ट्याबमा यसका फाइलहरू"
 # navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "सूची(~L~)..."
-# navigator/widgets/shell/main_menu/main_menu.nml:147
-"The projects opened before, newest first" = "पहिले खोलिएका परियोजनाहरू, नयाँ पहिले"
 # navigator/widgets/shell/main_menu/main_menu.nml:149
 "Open ~w~ith..." = "यसले खोल्नुहोस्(~W~)..."
 # navigator/widgets/shell/main_menu/main_menu.nml:151
@@ -3729,8 +3723,6 @@ flag = "NP"
 "Save as" = "यस रूपमा सुरक्षित"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "सबै सुरक्षित"
-# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
-"Project tree" = "परियोजना रूख"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "अर्को समस्या"
 # navigator/widgets/editor/commands.py:799
@@ -3987,12 +3979,6 @@ flag = "NP"
 "Dump" = "Dump"
 # navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "रेन्डर गर्न धेरै ठूलो"
-# navigator/widgets/editor/project_window/project_window.py:113
-"Project - {name}" = "परियोजना - {name}"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Drag to resize the tree" = "रूखको आकार बदल्न तान्नुहोस्"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Double-click to reset its width" = "चौडाइ फर्काउन डबल-क्लिक गर्नुहोस्"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "ACL प्रविष्टि सम्पादन"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -5050,12 +5036,6 @@ flag = "NP"
 "Open to view" = "हेर्न खोल्नुहोस्"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "सम्पादन गर्न खोल्नुहोस्"
-# navigator/widgets/shell/commands.py:160
-"Open project" = "परियोजना खोल्नुहोस्"
-# navigator/widgets/shell/commands.py:168
-"Open recent project" = "हालको परियोजना खोल्नुहोस्"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
-"Projects" = "परियोजनाहरू"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "माउन्ट"
 # navigator/widgets/shell/commands.py:200
@@ -5280,8 +5260,6 @@ flag = "NP"
 "Track viewing history" = "हेराइ इतिहास राख्ने"
 # navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "सम्पादन इतिहास राख्ने"
-# navigator/widgets/shell/shell/utilities.py:502
-"No project has been opened yet" = "अहिलेसम्म कुनै परियोजना खोलिएको छैन"
 # navigator/widgets/shell/shell/utilities.py:548
 "View file" = "फाइल हेर्नुहोस्"
 # navigator/widgets/shell/shell/utilities.py:548
@@ -5358,8 +5336,6 @@ flag = "NP"
 "Neither GIO, Solid nor udisks is installed" = "न GIO, न Solid, न udisks स्थापना छ"
 # navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n} फाइल, {total}", "{n} फाइल, {total}"]
-# navigator/widgets/tree/project_tree/project_tree.py:205
-"~H~idden files" = "लुकेका फाइल(~H~)"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "र्याप"
 # navigator/widgets/viewer/commands.py:26
@@ -5894,8 +5870,6 @@ flag = "NP"
 "Editor" = "सम्पादक"
 # navigator/lib/config/keybindings.py
 "Editor window" = "सम्पादक विन्डो"
-# navigator/lib/config/keybindings.py
-"Project window" = "परियोजना विन्डो"
 # navigator/lib/config/keybindings.py
 "Viewer" = "दर्शक"
 # navigator/lib/config/keybindings.py

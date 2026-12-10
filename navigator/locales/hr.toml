@@ -2229,14 +2229,8 @@ flag = "HR"
 "Edit ~n~ew file..." = "Uredi ~n~ovu datoteku..."
 # navigator/widgets/shell/main_menu/main_menu.nml:137
 "Edit a file chosen in a file box" = "Uredi datoteku odabranu u dijalogu datoteka"
-# navigator/widgets/shell/main_menu/main_menu.nml:139
-"Pro~j~ects" = "Projekti"
-# navigator/widgets/shell/main_menu/main_menu.nml:144
-"Open a folder as a project: its tree, and its files in tabs" = "Otvori mapu kao projekt: njezino stablo i njezine datoteke u karticama"
 # navigator/widgets/shell/main_menu/main_menu.nml:145, navigator/widgets/shell/main_menu/main_menu.nml:611
 "~L~ist..." = "Pop~i~s..."
-# navigator/widgets/shell/main_menu/main_menu.nml:147
-"The projects opened before, newest first" = "Ranije otvoreni projekti, najnoviji prvi"
 # navigator/widgets/shell/main_menu/main_menu.nml:149
 "Open ~w~ith..." = "O~t~vori pomoću..."
 # navigator/widgets/shell/main_menu/main_menu.nml:151
@@ -3729,8 +3723,6 @@ flag = "HR"
 "Save as" = "Spr.kao"
 # navigator/widgets/editor/commands.py:756
 "Save all" = "Spr.sve"
-# navigator/widgets/editor/commands.py:771, navigator/lib/config/keybindings.py
-"Project tree" = "Stablo projekta"
 # navigator/widgets/editor/commands.py:792
 "Next problem" = "Sljedeći problem"
 # navigator/widgets/editor/commands.py:799
@@ -3987,12 +3979,6 @@ flag = "HR"
 "Dump" = "Ispis"
 # navigator/widgets/editor/preview_view/preview_view.py:141
 "Too large to render" = "Prevelik za iscrtavanje"
-# navigator/widgets/editor/project_window/project_window.py:113
-"Project - {name}" = "Projekt - {name}"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Drag to resize the tree" = "Povucite za promjenu veličine stabla"
-# navigator/widgets/editor/project_window/project_window.py:482
-"Double-click to reset its width" = "Dvokliknite da vratite njegovu širinu"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:58
 "Edit ACL Entry" = "Uredi ACL stavku"
 # navigator/widgets/file_ops/acl_entry_dialog/acl_entry_dialog.py:64
@@ -5050,12 +5036,6 @@ flag = "HR"
 "Open to view" = "Otvori za pregled"
 # navigator/widgets/shell/commands.py:153
 "Open to edit" = "Otvori za uređivanje"
-# navigator/widgets/shell/commands.py:160
-"Open project" = "Otvori projekt"
-# navigator/widgets/shell/commands.py:168
-"Open recent project" = "Otvori nedavni projekt"
-# navigator/widgets/shell/commands.py:176, navigator/widgets/shell/shell/utilities.py:505, navigator/widgets/shell/shell/utilities.py:502
-"Projects" = "Projekti"
 # navigator/widgets/shell/commands.py:194
 "Mount" = "Montir"
 # navigator/widgets/shell/commands.py:200
@@ -5280,8 +5260,6 @@ flag = "HR"
 "Track viewing history" = "Prati povijest pregleda"
 # navigator/widgets/shell/shell/utilities.py:440
 "Track editing history" = "Prati povijest uređivanja"
-# navigator/widgets/shell/shell/utilities.py:502
-"No project has been opened yet" = "Još nije otvoren nijedan projekt"
 # navigator/widgets/shell/shell/utilities.py:548
 "View file" = "Pregledaj datoteku"
 # navigator/widgets/shell/shell/utilities.py:548
@@ -5358,8 +5336,6 @@ flag = "HR"
 "Neither GIO, Solid nor udisks is installed" = "Nije instaliran ni GIO, ni Solid, ni udisks"
 # navigator/widgets/tree/directory_tree/directory_tree.py:265
 "{n} file with {total}" = ["{n} datoteka s {total}", "{n} datoteke s {total}", "{n} datoteka s {total}"]
-# navigator/widgets/tree/project_tree/project_tree.py:205
-"~H~idden files" = "~S~krivene datoteke"
 # navigator/widgets/viewer/commands.py:19
 "(Un)Wrap" = "Prijel."
 # navigator/widgets/viewer/commands.py:26
@@ -5894,8 +5870,6 @@ flag = "HR"
 "Editor" = "Uređivač"
 # navigator/lib/config/keybindings.py
 "Editor window" = "Prozor uređivača"
-# navigator/lib/config/keybindings.py
-"Project window" = "Prozor projekta"
 # navigator/lib/config/keybindings.py
 "Viewer" = "Preglednik"
 # navigator/lib/config/keybindings.py
