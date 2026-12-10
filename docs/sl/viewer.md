@@ -63,6 +63,8 @@ dokler vidite besedilo, preklopi pa tudi klik nanjo.
 - Z [vtičnikom](plugins.md) *documents* se kot stran prikažejo tudi **datoteke reStructuredText, EPUB, Word in OpenDocument**,
   **PDF** pa kot besedilo, stran za stranjo: slike v njem so izpuščene, `F7` pa ne najde besedila v PDF, ker je
   zapakirano v datoteki.
+- **ANSI grafika** (`.ans`) se nariše v lastnih barvah, tako kot jo je risal zaslon DOS ali BBS: bloki in črte iz
+  kodne strani 437, šestnajst barv VGA in premiki kazalke. `Shift+F3` namesto tega pokaže njene krmilne kode.
 - **Slika** se nariše kot slika na terminalu, ki to zmore, prek kittyjevega grafičnega protokola ali sixel.
   Večina vrst slik potrebuje paket Python Pillow (`pip install navigator-fm[images]`); brez njega se nariše
   samo PNG na kittyju. Drugje se prikažejo bajti slike. `--graphics` v [ukazni vrstici](command-line.md#barve-in-znaki)

@@ -5,7 +5,7 @@ from navml.widgets.dialog.static_text import StaticText
 from navigator.widgets.setup.settings_page import SettingsPage
 
 #: Options > Settings > *Viewer file types*: which files F3 shows rendered --
-#: a Markdown page, a picture, a spreadsheet, a tree, a database -- and by
+#: a Markdown page, ANSI art, a picture, a spreadsheet, a tree, a database -- and by
 #: what masks (``[viewer] render_*``, ``*_masks``).  Not DN's: its viewer
 #: rendered nothing, so these are departures' settings, given a page so that
 #: none is the ini file's alone.  View > *Markup view* still switches one
@@ -66,10 +66,26 @@ ViewerTypesPage(SettingsPage):
         width: max(1, parent.width - 30)
 
     CheckBoxes:
+        id: ansi
+        key: "render_ansi"
+        x: 2
+        y: 4
+        width: 26
+        height: 1
+        items: ["~A~NSI art"]
+
+    InputLine:
+        id: ansi_masks
+        key: "ansi_masks"
+        x: 28
+        y: 4
+        width: max(1, parent.width - 30)
+
+    CheckBoxes:
         id: images
         key: "render_images"
         x: 2
-        y: 4
+        y: 5
         width: 26
         height: 1
         items: ["P~i~ctures"]
@@ -78,14 +94,14 @@ ViewerTypesPage(SettingsPage):
         id: images_masks
         key: "image_masks"
         x: 28
-        y: 4
+        y: 5
         width: max(1, parent.width - 30)
 
     CheckBoxes:
         id: tables
         key: "render_tables"
         x: 2
-        y: 5
+        y: 6
         width: 26
         height: 1
         items: ["~T~ables (CSV, TSV)"]
@@ -94,14 +110,14 @@ ViewerTypesPage(SettingsPage):
         id: tables_masks
         key: "table_masks"
         x: 28
-        y: 5
+        y: 6
         width: max(1, parent.width - 30)
 
     CheckBoxes:
         id: structured
         key: "render_structured"
         x: 2
-        y: 6
+        y: 7
         width: 26
         height: 1
         items: ["~S~tructured, as a tree"]
@@ -110,7 +126,7 @@ ViewerTypesPage(SettingsPage):
         id: structured_masks
         key: "structured_masks"
         x: 28
-        y: 6
+        y: 7
         width: max(1, parent.width - 30)
 
     #: SQLite has masks alone: a file is opened as a database when its header
@@ -118,7 +134,7 @@ ViewerTypesPage(SettingsPage):
     Label:
         id: database_caption
         x: 6
-        y: 7
+        y: 8
         width: 22
         text: "SQ~L~ite databases"
         link: database_masks
@@ -127,5 +143,5 @@ ViewerTypesPage(SettingsPage):
         id: database_masks
         key: "database_masks"
         x: 28
-        y: 7
+        y: 8
         width: max(1, parent.width - 30)

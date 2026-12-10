@@ -133,10 +133,10 @@ fungerar som redigerarens.
 
 ![Dialogrutan Inställningar på sidan Visartyper: varje sorts fil som F3 visar särskilt, med en kryssruta för att slå på den och dess filmasker](shots/settings-viewer-types.svg)
 
-Vilka filer `F3` visar som något annat än sin text: Markdown och HTML som en sida, bilder som bilder, CSV och TSV som
-en tabell, och strukturerade filer (JSON, YAML, TOML, XML) som ett träd. Var och en har en kryssruta för att slå på
-den och en rad med [filmasker](panels.md#filmasker) som anger vilka filer den gäller. *SQLite-databaser* är masken för
-filer som ska öppnas som en databas.
+Vilka filer `F3` visar som något annat än sin text: Markdown och HTML som en sida, ANSI-konst i sina färger, bilder
+som bilder, CSV och TSV som en tabell, och strukturerade filer (JSON, YAML, TOML, XML) som ett träd. Var och en har
+en kryssruta för att slå på den och en rad med [filmasker](panels.md#filmasker) som anger vilka filer den gäller.
+*SQLite-databaser* är masken för filer som ska öppnas som en databas.
 
 ## Filpaneler
 

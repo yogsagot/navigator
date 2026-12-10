@@ -63,6 +63,8 @@ tekstu, un arī klikšķis uz tās pārslēdz.
 - Ar [spraudni](plugins.md) *documents* kā lapa tiek rādīti arī **reStructuredText, EPUB, Word un OpenDocument faili**, bet **PDF**
   — kā tā teksts, lapu pa lapai: attēli tajā tiek izlaisti, un `F7` neatrod PDF tekstu, kas faila iekšienē ir
   saspiests.
+- **ANSI māksla** (`.ans`) tiek uzzīmēta tās pašas krāsās, kā to zīmēja DOS ekrāns vai BBS: kodu lapas 437 bloki un
+  līnijas, sešpadsmit VGA krāsas un kursora pārvietojumi. `Shift+F3` tā vietā rāda tās vadības kodus.
 - **Attēls** tiek uzzīmēts kā attēls terminālī, kas to prot, ar kitty grafikas protokolu vai sixel. Vairumam attēlu
   veidu vajag Python pakotni Pillow (`pip install navigator-fm[images]`); bez tās tiek zīmēts tikai PNG kitty
   terminālī. Citur tiek rādīti attēla baiti. `--graphics` [komandrindā](command-line.md#krāsas-un-rakstzīmes)

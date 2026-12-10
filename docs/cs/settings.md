@@ -134,10 +134,10 @@ a *Pruh možností* funguje jako u editoru.
 
 ![Dialogové okno Nastavení na stránce Typy prohlížeče: každý druh souboru, který F3 zobrazuje zvláštním způsobem, se zaškrtávacím polem k zapnutí a maskami souborů](shots/settings-viewer-types.svg)
 
-Které soubory `F3` zobrazuje jinak než jako jejich text: Markdown a HTML jako stránku, obrázky jako obrázky, CSV a TSV
-jako tabulku a strukturované soubory (JSON, YAML, TOML, XML) jako strom. Každý typ má zaškrtávací pole, kterým se
-zapíná, a řádek [masek souborů](panels.md#masky-souborů), který říká, na které soubory se vztahuje. *Databáze SQLite*
-je maska souborů, které se otevírají jako databáze.
+Které soubory `F3` zobrazuje jinak než jako jejich text: Markdown a HTML jako stránku, grafiku ANSI v jejích barvách,
+obrázky jako obrázky, CSV a TSV jako tabulku a strukturované soubory (JSON, YAML, TOML, XML) jako strom. Každý typ má
+zaškrtávací pole, kterým se zapíná, a řádek [masek souborů](panels.md#masky-souborů), který říká, na které soubory se
+vztahuje. *Databáze SQLite* je maska souborů, které se otevírají jako databáze.
 
 ## Souborové panely
 

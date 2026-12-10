@@ -64,6 +64,9 @@ görürken üstü çizili olur ve üzerine tıklamak da geçiş yapar.
 - *documents* [eklentisiyle](plugins.md) **reStructuredText, EPUB, Word ve OpenDocument dosyaları** da bir sayfa olarak,
   **bir PDF** ise sayfa sayfa metni olarak gösterilir: içindeki resimler atlanır ve `F7`, dosyanın içinde
   paketlenmiş olan PDF metnini bulamaz.
+- **ANSI sanatı** (`.ans`), bir DOS ekranının ya da bir BBS'in çizdiği gibi kendi renkleriyle çizilir: 437 kod
+  sayfasının blokları ve çizgileri, on altı VGA rengi ve imleç hareketleri. `Shift+F3` bunun yerine kaçış kodlarını
+  gösterir.
 - **Bir resim**, resim çizebilen bir terminalde kitty'nin grafik protokolü ya da sixel üzerinden resim olarak çizilir.
   Çoğu resim türü Python paketi Pillow'u gerektirir (`pip install navigator-fm[images]`); o olmadan yalnızca
   kitty'de bir PNG çizilir. Başka yerlerde resmin baytları gösterilir. Terminale sormak ters giderse,

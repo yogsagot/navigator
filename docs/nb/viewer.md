@@ -64,6 +64,8 @@ teksten, og et klikk på det bytter også.
 - Med [programtillegget](plugins.md) *documents* vises også **reStructuredText-, EPUB-, Word- og OpenDocument-filer** som en side,
   og **en PDF** som teksten sin, side for side: bilder i den utelates, og `F7` finner ikke teksten i en PDF, som er
   pakket inne i filen.
+- **ANSI-kunst** (`.ans`) males i sine egne farger, slik en DOS-skjerm eller en BBS tegnet den: blokkene og strekene
+  fra tegntabell 437, de seksten VGA-fargene og markørbevegelsene. `Shift+F3` viser escape-kodene i stedet.
 - **Et bilde** tegnes som et bilde på en terminal som kan tegne det, gjennom kittys grafikkprotokoll eller
   sixel. De fleste bildetyper trenger Python-pakken Pillow (`pip install navigator-fm[images]`);
   uten den tegnes bare en PNG på kitty. Ellers vises bildets byte. `--graphics` på

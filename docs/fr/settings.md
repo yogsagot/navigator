@@ -143,10 +143,11 @@ lignes, et *Barre d'options* fonctionne comme celle de l'éditeur.
 
 ![La boîte Réglages sur sa page Types de vue : chaque sorte de fichier que F3 affiche de façon particulière, avec une case pour l'activer et ses masques de fichiers](shots/settings-viewer-types.svg)
 
-Quels fichiers `F3` affiche autrement que comme leur texte : Markdown et HTML comme une page, les images comme des
-images, CSV et TSV comme un tableau, et les fichiers structurés (JSON, YAML, TOML, XML) comme une arborescence. Chacun
-a une case pour l'activer et une ligne de [masques de fichiers](panels.md#masques-de-fichiers) indiquant à quels
-fichiers il s'applique. *Bases SQLite* est le masque des fichiers à ouvrir comme base de données.
+Quels fichiers `F3` affiche autrement que comme leur texte : Markdown et HTML comme une page, l'art ANSI dans ses
+couleurs, les images comme des images, CSV et TSV comme un tableau, et les fichiers structurés (JSON, YAML, TOML,
+XML) comme une arborescence. Chacun a une case pour l'activer et une ligne de [masques de
+fichiers](panels.md#masques-de-fichiers) indiquant à quels fichiers il s'applique. *Bases SQLite* est le masque des
+fichiers à ouvrir comme base de données.
 
 ## Panneaux de fichiers
 

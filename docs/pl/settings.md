@@ -137,10 +137,10 @@ Opcje podglądu: *Tryb hex* otwiera pliki w trybie szesnastkowym, *Łamanie wier
 
 ![Okno Ustawienia na stronie Typy podglądu: każdy rodzaj pliku, który F3 pokazuje w szczególny sposób, z polem do włączania i maskami plików](shots/settings-viewer-types.svg)
 
-Które pliki `F3` pokazuje inaczej niż jako tekst: Markdown i HTML jako stronę, obrazy jako obrazy, CSV i TSV jako
-tabelę, a pliki strukturalne (JSON, YAML, TOML, XML) jako drzewo. Każdy rodzaj ma pole, które go włącza, i wiersz
-[masek plików](panels.md#maski-plików) mówiący, do których plików się stosuje. *Bazy SQLite* to maska plików, które
-mają być otwierane jako baza danych.
+Które pliki `F3` pokazuje inaczej niż jako tekst: Markdown i HTML jako stronę, grafikę ANSI w jej kolorach, obrazy
+jako obrazy, CSV i TSV jako tabelę, a pliki strukturalne (JSON, YAML, TOML, XML) jako drzewo. Każdy rodzaj ma pole,
+które go włącza, i wiersz [masek plików](panels.md#maski-plików) mówiący, do których plików się stosuje. *Bazy
+SQLite* to maska plików, które mają być otwierane jako baza danych.
 
 ## Panele plików
 

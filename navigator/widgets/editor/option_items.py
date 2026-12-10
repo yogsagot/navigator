@@ -50,6 +50,8 @@ HIDDEN = ("¶", icons.OPTION_HIDDEN)
 #: The Markdown mark, ``M↓``, and a tag for HTML.
 MARKDOWN = ("M↓", icons.OPTION_MARKDOWN)
 HTML = ("</>", icons.OPTION_HTML)
+#: ANSI art: shades of a block, as the art is drawn with.
+ANSI = ("▓▒", icons.OPTION_ANSI)
 IMAGE = ("Img", icons.OPTION_IMAGE)
 #: The editor's split preview: two columns side by side.
 PREVIEW = ("‖", icons.OPTION_PREVIEW)
@@ -125,6 +127,8 @@ def _format_label(viewer: Any) -> str:
         return option_label(tr("Img"), IMAGE, viewer.glyphs)
     if format == "html":
         return option_label(tr("HTML"), HTML, viewer.glyphs)
+    if format == "ansi":
+        return option_label(tr("ANSI"), ANSI, viewer.glyphs)
     added = registry.MARKUP_FORMATS.get(format)
     if added is not None:
         return option_label(added.short or added.label, MARKDOWN, viewer.glyphs)
@@ -133,7 +137,7 @@ def _format_label(viewer: Any) -> str:
 
 def viewer_items(viewer: Any) -> tuple[OptionItem, ...]:
     """The viewer's: the mode, Wrap, Syntax highlight, Hidden characters, the
-    encoding, the file type and Markup view (``MD``, ``HTML`` or a plugin format's)."""
+    encoding, the file type and Markup view (``MD``, ``HTML``, ``ANSI`` or a plugin format's)."""
     def switch(command: Any, word: Any, spellings: tuple[str, str], tooltip: Any) -> OptionItem:
         return OptionItem(command, lambda: option_label(word(), spellings, viewer.glyphs), tooltip=tooltip)
 

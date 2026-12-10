@@ -53,6 +53,7 @@
 
 - **Markdown 和 HTML** 显示为页面：标题、列表、表格、引用和代码块都会排好版，段落按窗口宽度重排。你的终端也许能打开页面上的链接。用 `F7` 搜索时，搜索的是文件本身的文本，并在页面上显示找到的位置。
 - 有了 *documents* [插件](plugins.md)，**reStructuredText、EPUB、Word 和 OpenDocument 文件** 也显示为页面，**PDF** 则逐页显示为文本：其中的图片会略去；由于 PDF 的文本在文件内部是压缩存放的，`F7` 找不到 PDF 中的文字。
+- **ANSI 艺术**（`.ans`）按其自身的颜色绘制，就像当年 DOS 屏幕或 BBS 画出的那样：代码页 437 的方块和线条、十六种 VGA 颜色以及光标移动都会还原。`Shift+F3` 改为显示其转义码。
 - **图片** 在能够绘图的终端上通过 kitty 的图形协议或 sixel 画成图片。大多数图片格式需要 Python 包 Pillow（`pip install navigator-fm[images]`）；没有它，只有 kitty 上的 PNG 能画出来。其他情况下显示图片的字节。当询问终端出错时，可用[命令行](command-line.md#颜色和字符)上的 `--graphics` 指明终端的能力。
 - **JSON、YAML、TOML、XML 和属性列表** 以文本打开，`Shift+F3` 把它们显示为[数据树](#数据树)。
 - **dBase、SQLite 和 CSV 文件** 在单独的窗口中作为记录[表格](#表格)打开。

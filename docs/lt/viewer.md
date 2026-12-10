@@ -63,6 +63,8 @@ tekstą, o spustelėjus ją irgi perjungiama.
 - Su [papildiniu](plugins.md) *documents* kaip puslapis rodomi ir **reStructuredText, EPUB, Word ir OpenDocument failai**, o **PDF**
   rodomas kaip jo tekstas, puslapis po puslapio: paveikslėliai jame praleidžiami, o `F7` PDF teksto neranda, nes jis
   supakuotas failo viduje.
+- **ANSI menas** (`.ans`) piešiamas jo paties spalvomis, kaip jį piešė DOS ekranas ar BBS: 437 kodų lentelės blokai
+  ir linijos, šešiolika VGA spalvų ir žymeklio judesiai. `Shift+F3` vietoj to rodo jo valdymo kodus.
 - **Paveikslėlis** piešiamas kaip paveikslėlis terminale, kuris tai moka, per kitty grafikos protokolą arba
   sixel. Daugumai paveikslėlių rūšių reikia Python paketo Pillow (`pip install navigator-fm[images]`);
   be jo piešiamas tik PNG kitty terminale. Kitur rodomi paveikslėlio baitai. `--graphics` [komandų

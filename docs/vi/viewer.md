@@ -63,6 +63,9 @@ văn bản, và nhấp chuột vào nó cũng chuyển đổi.
 - Với [plugin](plugins.md) *documents*, **các tệp reStructuredText, EPUB, Word và OpenDocument** cũng được hiển thị như một
   trang, còn **tệp PDF** dưới dạng văn bản, từng trang một: hình ảnh trong đó bị bỏ qua, và `F7` không tìm
   được văn bản của PDF, vốn được nén bên trong tệp.
+- **Tranh ANSI** (`.ans`) được vẽ bằng màu của chính nó, như màn hình DOS hay một BBS từng vẽ: các khối và đường kẻ
+  của bảng mã 437, mười sáu màu VGA, và các lần di chuyển con trỏ của nó. `Shift+F3` hiện các mã escape của nó thay
+  vào đó.
 - **Hình ảnh** được vẽ thành hình trên terminal có khả năng vẽ, qua giao thức đồ họa của kitty hoặc sixel. Phần
   lớn các loại hình cần gói Python Pillow (`pip install navigator-fm[images]`); không có gói này thì chỉ vẽ được
   PNG trên kitty. Ở những nơi khác, các byte của hình được hiển thị. `--graphics` trên

@@ -138,9 +138,9 @@ hosszú sorokat, a *Beállítássáv* pedig ugyanaz, mint a szerkesztőé.
 
 ![A Beállítások párbeszédablak a Megjelenítés típusai lapon: minden fájlfajta, amelyet az F3 különlegesen mutat, egy kapcsolóval és a fájlmaszkjaival](shots/settings-viewer-types.svg)
 
-Mely fájlokat mutatja az `F3` másként, mint szövegként: a Markdownt és a HTML-t oldalként,
-a képeket képként, a CSV-t és a TSV-t táblázatként, a strukturált fájlokat (JSON, YAML,
-TOML, XML) pedig faként. Mindegyikhez tartozik egy bekapcsoló jelölőnégyzet és egy sor
+Mely fájlokat mutatja az `F3` másként, mint szövegként: a Markdownt és a HTML-t oldalként, az ANSI-grafikát a
+saját színeivel, a képeket képként, a CSV-t és a TSV-t táblázatként, a strukturált fájlokat (JSON, YAML, TOML,
+XML) pedig faként. Mindegyikhez tartozik egy bekapcsoló jelölőnégyzet és egy sor
 [fájlmaszk](panels.md#fájlmaszkok), amely megmondja, mely fájlokra vonatkozik. Az *SQLite adatbázisok* azoknak a
 fájloknak a maszkja, amelyeket adatbázisként kell megnyitni.
 

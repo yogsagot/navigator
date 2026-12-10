@@ -1080,6 +1080,22 @@ The same for HTML, read by the standard library's parser.
 html_masks: str = Setting('*.html;*.htm;*.xhtml', doc="The files F3 renders as HTML, as masks s...
 ```
 
+#### `ViewerDefaultsData.render_ansi`
+
+```python
+render_ansi: bool = Setting(True, doc='F3 paints an ANSI art file in its colours rather than show...
+```
+
+The same for ANSI art -- a `.ans` file of text and escape codes, as
+BBSes and DOS drew screens, and Help's screenshots -- painted in its
+colours (`navigator.lib.viewer.ansi`, a departure: DN showed the bytes).
+
+#### `ViewerDefaultsData.ansi_masks`
+
+```python
+ansi_masks: str = Setting('*.ans;*.ansi', doc="The files F3 paints as ANSI art, as masks separa...
+```
+
 #### `ViewerDefaultsData.render_images`
 
 ```python

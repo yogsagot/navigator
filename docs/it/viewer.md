@@ -64,6 +64,9 @@ mentre vedi il testo, e anche un clic su di esso fa passare dall'una all'altro.
 - Con il [plugin](plugins.md) *documents*, anche **i file reStructuredText, EPUB, Word e OpenDocument** sono mostrati come pagina, e
   **un PDF** come il suo testo, pagina per pagina: le immagini contenute vengono omesse, e `F7` non trova il testo di
   un PDF, che è compresso all'interno del file.
+- **L'arte ANSI** (`.ans`) è dipinta nei suoi colori, come la disegnava uno schermo DOS o una BBS: i blocchi e le
+  linee della code page 437, i sedici colori VGA e i movimenti del cursore. `Shift+F3` mostra invece i suoi codici di
+  escape.
 - **Un'immagine** è disegnata come immagine su un terminale in grado di farlo, tramite il protocollo grafico di
   kitty o sixel. La maggior parte dei tipi di immagine richiede il pacchetto Python Pillow
   (`pip install navigator-fm[images]`); senza di esso si disegna solo un PNG su kitty. Altrove vengono mostrati i

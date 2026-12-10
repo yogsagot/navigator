@@ -53,6 +53,7 @@
 
 - **Markdown 和 HTML** 以頁面顯示：標題、清單、表格、引文和程式碼區塊都經過排版，段落依視窗寬度重排。您的終端機或許能開啟頁面上的連結。以 `F7` 搜尋時，搜尋的是檔案本身的文字，並在頁面上顯示其位置。
 - 有了 *documents* [外掛](plugins.md)，**reStructuredText、EPUB、Word 和 OpenDocument 檔案** 也以頁面顯示，**PDF** 則逐頁顯示其文字：其中的圖片會被略去，且 `F7` 找不到 PDF 的文字，因為它被壓縮在檔案內。
+- **ANSI 藝術**（`.ans`）以其自身的色彩繪製，就像當年 DOS 螢幕或 BBS 畫出的那樣：字碼頁 437 的方塊與線條、十六種 VGA 色彩以及游標移動都會重現。`Shift+F3` 改為顯示其跳脫碼。
 - **圖片** 在能夠繪製圖片的終端機上，透過 kitty 的圖形協定或 sixel 以圖片繪出。大多數圖片類型需要 Python 套件 Pillow（`pip install navigator-fm[images]`）；沒有它時，只有 kitty 上的 PNG 會被繪出。在其他情況下則顯示圖片的位元組。若詢問終端機出錯，可用[命令列](command-line.md#色彩與字元)上的 `--graphics` 指定終端機的能力。
 - **JSON、YAML、TOML、XML 和屬性清單** 以文字開啟，`Shift+F3` 將其顯示為[資料樹](#資料樹)。
 - **dBase、SQLite 和 CSV 檔案** 在專屬視窗中以記錄的[表格](#表格)開啟。

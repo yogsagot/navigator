@@ -62,6 +62,8 @@ Käbir faýllar tekst hökmünde däl, başga görnüşde görkezilýär. `Shift
 - *documents* [plagini](plugins.md) bilen **reStructuredText, EPUB, Word we OpenDocument faýllary** hem sahypa hökmünde, **PDF** bolsa
   sahypa-sahypa teksti hökmünde görkezilýär: onuň içindäki suratlar taşlanýar we `F7` PDF-iň tekstini tapmaýar,
   sebäbi ol faýlyň içinde gaplanan.
+- **ANSI grafikasy** (`.ans`) DOS ekranynyň ýa-da BBS-iň çekişi ýaly öz reňklerinde çekilýär: 437 kod sahypasynyň
+  bloklary we çyzyklary, on alty VGA reňki we kursoryň hereketleri. `Shift+F3` onuň ýerine escape kodlaryny görkezýär.
 - **Surat** surat çekip bilýän terminalda surat hökmünde çekilýär, kitty-niň grafika protokoly ýa-da
   sixel arkaly. Suratlaryň köp görnüşi Pillow Python paketini talap edýär (`pip install navigator-fm[images]`);
   ol ýok bolsa, diňe kitty-de PNG çekilýär. Başga ýerde suratyň baýtlary görkezilýär. Terminalyň näme edip bilýänini

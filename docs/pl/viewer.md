@@ -64,6 +64,9 @@ gdy widać tekst, a kliknięcie go również przełącza widok.
 - Z [wtyczką](plugins.md) *documents* jako strona pokazywane są też **pliki reStructuredText, EPUB, Word i OpenDocument**, a **PDF**
   jako jego tekst, strona po stronie: obrazy w nim są pomijane, a `F7` nie znajduje tekstu PDF-a, który jest w pliku
   spakowany.
+- **Grafika ANSI** (`.ans`) jest malowana w jej własnych kolorach, tak jak rysował ją ekran DOS-u lub BBS: jej bloki
+  i linie ze strony kodowej 437, jej szesnaście kolorów VGA i jej ruchy kursora. `Shift+F3` pokazuje zamiast tego jej
+  kody sterujące.
 - **Obraz** jest rysowany jako obraz w terminalu, który to potrafi, przez protokół graficzny kitty lub sixel.
   Większość rodzajów obrazów wymaga pakietu Pythona Pillow (`pip install navigator-fm[images]`); bez niego rysowany
   jest tylko PNG w kitty. W pozostałych przypadkach pokazywane są bajty obrazu. Opcja `--graphics` w

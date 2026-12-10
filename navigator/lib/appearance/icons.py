@@ -148,6 +148,7 @@ OPTION_BRACKETS = "\uf121"   # nf-fa-code
 OPTION_HIGHLIGHT = "\uf1fc"  # nf-fa-paint_brush
 OPTION_HIDDEN = "\uf1dd"     # nf-fa-paragraph
 OPTION_MARKDOWN = "\uf48a"   # nf-oct-markdown, the .md files' own
+OPTION_ANSI = "\uf120"       # nf-fa-terminal: ANSI art, a terminal's screen
 OPTION_HTML = "\uf13b"       # nf-fa-html5
 OPTION_RST = "\uf15c"        # nf-fa-file_text
 OPTION_PDF = "\uf1c1"        # nf-fa-file_pdf_o

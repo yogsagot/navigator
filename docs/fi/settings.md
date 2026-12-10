@@ -138,9 +138,9 @@ kuten muokkaimella.
 
 ![Asetukset-ikkuna Katselutyypit-sivullaan: jokainen tiedostolaji, jonka F3 näyttää erikoisesti, ruutu sen kytkemiseksi ja sen tiedostomaskit](shots/settings-viewer-types.svg)
 
-Mitkä tiedostot `F3` näyttää muuna kuin tekstinään: Markdown ja HTML sivuna, kuvat
-kuvina, CSV ja TSV taulukkona sekä rakenteiset tiedostot (JSON, YAML, TOML, XML) puuna. Jokaisella on ruutu, jolla
-sen saa päälle, ja rivi [tiedostomaskeja](panels.md#tiedostomaskit), jotka kertovat, mihin tiedostoihin se koskee.
+Mitkä tiedostot `F3` näyttää muuna kuin tekstinään: Markdown ja HTML sivuna, ANSI-taide omin värein, kuvat kuvina,
+CSV ja TSV taulukkona sekä rakenteiset tiedostot (JSON, YAML, TOML, XML) puuna. Jokaisella on ruutu, jolla sen saa
+päälle, ja rivi [tiedostomaskeja](panels.md#tiedostomaskit), jotka kertovat, mihin tiedostoihin se koskee.
 *SQLite-tietokannat* on maski tiedostoille, jotka avataan tietokantana.
 
 ## Tiedostopaneelit

@@ -63,6 +63,9 @@ teks, dan satu klik padanya juga bertukar.
 - Dengan [pemalam](plugins.md) *documents*, **fail reStructuredText, EPUB, Word dan OpenDocument** turut dipaparkan sebagai
   halaman, dan **PDF** sebagai teksnya, halaman demi halaman: gambar di dalamnya ditinggalkan, dan `F7` tidak menemui
   teks PDF, kerana teks itu dimampatkan di dalam fail.
+- **Seni ANSI** (`.ans`) dilukis dengan warnanya sendiri, seperti skrin DOS atau BBS melukisnya: blok dan garis code
+  page 437-nya, enam belas warna VGA-nya, dan pergerakan kursornya. `Shift+F3` menunjukkan kod escape-nya sebagai
+  ganti.
 - **Gambar** dilukis sebagai gambar pada terminal yang mampu melukisnya, melalui protokol grafik kitty atau
   sixel. Kebanyakan jenis gambar memerlukan pakej Python Pillow (`pip install navigator-fm[images]`);
   tanpanya hanya PNG pada kitty dilukis. Di tempat lain bait gambar itu yang dipaparkan. `--graphics` pada

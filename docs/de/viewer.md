@@ -64,6 +64,9 @@ wechselt zwischen dieser Darstellung und dem eigenen Text der Datei; eine Markie
 - Mit dem [Plugin](plugins.md) *documents* werden auch **reStructuredText-, EPUB-, Word- und OpenDocument-Dateien** als Seite
   gezeigt, und **ein PDF** als sein Text, Seite für Seite: Bilder darin werden ausgelassen, und `F7` findet den Text
   eines PDF nicht, da er in der Datei gepackt ist.
+- **ANSI-Art** (`.ans`) wird in ihren eigenen Farben gemalt, wie ein DOS-Bildschirm oder eine Mailbox sie zeichnete:
+  mit ihren Block- und Linienzeichen aus Codepage 437, ihren sechzehn VGA-Farben und ihren Cursorbewegungen.
+  `Shift+F3` zeigt stattdessen ihre Escape-Codes.
 - **Ein Bild** wird als Bild gezeichnet, auf einem Terminal, das eines zeichnen kann, über das Grafikprotokoll von
   kitty oder über Sixel. Die meisten Bildarten brauchen das Python-Paket Pillow (`pip install navigator-fm[images]`);
   ohne es wird nur ein PNG auf kitty gezeichnet. Anderswo werden die Bytes des Bildes gezeigt. `--graphics` auf der

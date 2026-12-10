@@ -63,6 +63,9 @@ habang teksto ang nakikita mo, at ang pag-click dito ay nagpapalit din.
 - Kapag may [plugin](plugins.md) na *documents*, ipinapakita rin bilang pahina ang **mga file na reStructuredText, EPUB, Word at
   OpenDocument**, at **ang PDF** bilang teksto nito, pahina por pahina: hindi isinasama ang mga larawan dito, at hindi
   nahahanap ng `F7` ang teksto ng PDF, dahil nakabalot ito sa loob ng file.
+- **Ang sining ANSI** (`.ans`) ay ipinipinta sa sarili nitong mga kulay, gaya ng pagguhit dito ng isang DOS screen o
+  BBS: ang mga block at linya nito ng code page 437, ang labing-anim nitong kulay ng VGA, at ang mga galaw ng cursor
+  nito. Ipinapakita ng `Shift+F3` ang mga escape code nito sa halip.
 - **Ang larawan** ay iginuguhit bilang larawan sa terminal na kayang gumuhit nito, sa pamamagitan ng graphics protocol ng kitty o
   sixel. Karamihan ng uri ng larawan ay nangangailangan ng Python package na Pillow (`pip install navigator-fm[images]`);
   kung wala ito, PNG lamang sa kitty ang iginuguhit. Sa iba, ipinapakita ang mga byte ng larawan. Ang `--graphics` sa

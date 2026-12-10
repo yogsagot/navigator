@@ -63,6 +63,9 @@ chizib tashlanadi, unga bosish ham almashtiradi.
 - *documents* [plagini](plugins.md) bilan **reStructuredText, EPUB, Word va OpenDocument fayllari** ham sahifa sifatida
   koʻrsatiladi, **PDF** esa sahifa-sahifa matn sifatida: undagi rasmlar tashlab ketiladi, `F7` esa PDF matnini topa olmaydi,
   chunki u fayl ichida siqilgan.
+- **ANSI grafikasi** (`.ans`) DOS ekrani yoki BBS uni qanday chizgan boʻlsa, xuddi shunday oʻz ranglarida chiziladi:
+  437-kod sahifasining bloklari va chiziqlari, oʻn oltita VGA rangi va kursor harakatlari bilan. `Shift+F3` buning
+  oʻrniga uning escape kodlarini koʻrsatadi.
 - **Rasm** rasm chizishga qodir terminalda rasm sifatida chiziladi, kitty grafika protokoli yoki sixel orqali.
   Rasmlarning koʻpchiligi uchun Pillow Python paketi kerak (`pip install navigator-fm[images]`);
   usiz faqat kitty'dagi PNG chiziladi. Boshqa joyda rasmning baytlari koʻrsatiladi. Terminalning imkoniyatini soʻrash

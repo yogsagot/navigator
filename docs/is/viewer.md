@@ -63,6 +63,8 @@ meðan textinn er sýndur, og smellur á það skiptir líka.
 - Með [viðbótinni](plugins.md) *documents* eru **reStructuredText-, EPUB-, Word- og OpenDocument-skrár** líka sýndar sem síða,
   og **PDF** sem texti, síða fyrir síðu: myndir í því eru slepptar og `F7` finnur ekki textann í PDF-skrá, því
   hann er pakkaður inni í skránni.
+- **ANSI-list** (`.ans`) er teiknað í eigin litum, eins og DOS-skjár eða BBS teiknaði það: kubbar og línur kóðasíðu
+  437, sextán VGA-litir og hreyfingar bendilsins. `Shift+F3` sýnir stýrikóðana í staðinn.
 - **Mynd** er teiknuð sem mynd á útstöð sem getur það, með myndsamskiptareglum kitty eða sixel. Flestar
   gerðir mynda þurfa Python-pakkann Pillow (`pip install navigator-fm[images]`); án hans er aðeins PNG teiknað á
   kitty. Annars staðar eru bæti myndarinnar sýnd. `--graphics` á

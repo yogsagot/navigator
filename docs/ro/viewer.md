@@ -63,6 +63,9 @@ cu o linie cât timp vedeți textul, iar un clic pe el comută de asemenea.
 - Cu [pluginul](plugins.md) *documents*, **fișierele reStructuredText, EPUB, Word și OpenDocument** sunt afișate tot ca pagină,
   iar **un PDF** ca text, pagină cu pagină: imaginile din el sunt omise, iar `F7` nu găsește textul unui PDF, care
   este împachetat în interiorul fișierului.
+- **Arta ANSI** (`.ans`) este desenată în propriile culori, așa cum o desena un ecran DOS sau un BBS: blocurile și
+  liniile din pagina de cod 437, cele șaisprezece culori VGA și mișcările cursorului. `Shift+F3` arată în schimb
+  codurile ei de control.
 - **O imagine** este desenată ca imagine pe un terminal care poate desena una, prin protocolul grafic kitty sau
   sixel. Majoritatea tipurilor de imagini au nevoie de pachetul Python Pillow (`pip install navigator-fm[images]`);
   fără el este desenat doar un PNG pe kitty. În rest sunt afișați octeții imaginii. `--graphics` din

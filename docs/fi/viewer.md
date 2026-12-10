@@ -63,6 +63,8 @@ näet tekstin, ja sen napsautus vaihtaa myös.
 - [Laajennuksen](plugins.md) *documents* avulla myös **reStructuredText-, EPUB-, Word- ja OpenDocument-tiedostot** näytetään sivuna
   ja **PDF** tekstinä sivu kerrallaan: sen kuvat jätetään pois, eikä `F7` löydä PDF:n tekstiä, koska se on pakattu
   tiedoston sisään.
+- **ANSI-taide** (`.ans`) piirretään omin värein, niin kuin DOS-näyttö tai BBS sen piirsi: koodisivun 437 lohkot ja
+  viivat, kuusitoista VGA-väriä ja kohdistimen siirrot. `Shift+F3` näyttää sen sijaan ohjauskoodit.
 - **Kuva** piirretään kuvana päätteessä, joka osaa piirtää sen, kittyn grafiikkaprotokollan tai
   sixelin avulla. Useimmat kuvatyypit tarvitsevat Python-paketin Pillow (`pip install navigator-fm[images]`);
   ilman sitä piirretään vain PNG kittyssä. Muualla näytetään kuvan tavut. `--graphics`

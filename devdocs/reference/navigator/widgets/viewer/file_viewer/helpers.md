@@ -15,9 +15,9 @@ What the FileViewer's mixins share: module-level helpers of
 def _renderer(format: str) -> Any
 ```
 
-*format*'s renderer.  HTML's is imported on first use: `html.parser`
-is a few milliseconds of every start, the quick view being in the
-file manager's markup whether or not it is ever shown.
+*format*'s renderer.  HTML's and ANSI art's are imported on first use:
+`html.parser` is a few milliseconds of every start, the quick view being
+in the file manager's markup whether or not it is ever shown.
 
 ### `_when_here()`
 
@@ -165,7 +165,7 @@ The thread a Markdown or HTML file -- or a plugin's format -- is read and laid o
 ### `RENDERERS`
 
 ```python
-RENDERERS = {'markdown': markdown.render, 'html': None}
+RENDERERS = {'markdown': markdown.render, 'html': None, 'ansi': None}
 ```
 
 How each format a file can be rendered as is laid out.

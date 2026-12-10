@@ -133,10 +133,10 @@ eilutes, o *Parinkčių juosta* yra tokia pati kaip redaktoriaus.
 
 ![Nustatymų langas ties puslapiu Peržiūros tipai: kiekviena failų rūšis, kurią F3 rodo ypatingai, su langeliu jai įjungti ir jos failų kaukėmis](shots/settings-viewer-types.svg)
 
-Kuriuos failus `F3` rodo kitaip nei jų tekstą: Markdown ir HTML kaip puslapį, paveikslėlius kaip paveikslėlius, CSV ir
-TSV kaip lentelę, o struktūrizuotus failus (JSON, YAML, TOML, XML) kaip medį. Kiekvienas turi langelį jam įjungti ir
-[failų kaukių](panels.md#failų-kaukės) eilutę, nurodančią, kuriems failams jis taikomas. *SQLite duomenų bazės* yra
-kaukė failams, atveriamiems kaip duomenų bazė.
+Kuriuos failus `F3` rodo kitaip nei jų tekstą: Markdown ir HTML kaip puslapį, ANSI meną jo spalvomis, paveikslėlius
+kaip paveikslėlius, CSV ir TSV kaip lentelę, o struktūrizuotus failus (JSON, YAML, TOML, XML) kaip medį. Kiekvienas
+turi langelį jam įjungti ir [failų kaukių](panels.md#failų-kaukės) eilutę, nurodančią, kuriems failams jis taikomas.
+*SQLite duomenų bazės* yra kaukė failams, atveriamiems kaip duomenų bazė.
 
 ## Failų skydeliai
 

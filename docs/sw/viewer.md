@@ -63,6 +63,9 @@ juu yake wakati unaona maandishi, na kubofya alama hiyo pia hubadilisha.
 - Ukiwa na [programu-jalizi](plugins.md) ya *documents*, **faili za reStructuredText, EPUB, Word na OpenDocument** huonyeshwa kama
   ukurasa pia, na **PDF** kama maandishi yake, ukurasa kwa ukurasa: picha zilizomo huachwa, na `F7` haipati maandishi ya
   PDF, kwa kuwa yamefungashwa ndani ya faili.
+- **Sanaa ya ANSI** (`.ans`) huchorwa kwa rangi zake yenyewe, kama skrini ya DOS au BBS ilivyoichora: vitalu na
+  mistari yake ya code page 437, rangi zake kumi na sita za VGA, na mienendo yake ya kishale. `Shift+F3` huonyesha
+  misimbo yake ya escape badala yake.
 - **Picha** huchorwa kama picha kwenye terminal inayoweza kuchora, kupitia itifaki ya picha ya kitty au
   sixel. Aina nyingi za picha zinahitaji kifurushi cha Python Pillow (`pip install navigator-fm[images]`);
   bila hicho ni PNG tu kwenye kitty huchorwa. Mahali pengine baiti za picha huonyeshwa. `--graphics` kwenye

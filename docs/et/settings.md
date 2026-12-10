@@ -131,10 +131,10 @@ riba* on nagu redaktoril.
 
 ![Seadete aken lehel Vaatetüübid: iga failitüüp, mida F3 eriliselt näitab, koos märkeruudu ja failimaskidega](shots/settings-viewer-types.svg)
 
-Milliseid faile näitab `F3` muul kujul kui nende tekst: Markdown ja HTML lehena, pildid piltidena, CSV ja TSV tabelina
-ning struktureeritud failid (JSON, YAML, TOML, XML) puuna. Igaühel on märkeruut selle sisselülitamiseks ja rida
-[failimaske](panels.md#failimaskid), mis ütlevad, millistele failidele see kehtib. *SQLite andmebaasid* on mask
-failidele, mis avatakse andmebaasina.
+Milliseid faile näitab `F3` muul kujul kui nende tekst: Markdown ja HTML lehena, ANSI-kunst oma värvides, pildid
+piltidena, CSV ja TSV tabelina ning struktureeritud failid (JSON, YAML, TOML, XML) puuna. Igaühel on märkeruut selle
+sisselülitamiseks ja rida [failimaske](panels.md#failimaskid), mis ütlevad, millistele failidele see kehtib. *SQLite
+andmebaasid* on mask failidele, mis avatakse andmebaasina.
 
 ## Failipaneelid
 

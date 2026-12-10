@@ -61,6 +61,8 @@ apakšejā rūmī, pīmāram `{Markdown}`, ir puorsvytruota, kamēr radzams teks
 - Ar [spraudni](plugins.md) *documents* **reStructuredText, EPUB, Word un OpenDocument faili** ari teik rōdeiti kai lopa, a **PDF**
   kai teksts, lopu pa lopai: attāli tymā teik izlaisti, un `F7` PDF tekstu naatrūn, jo tys ir
   saspīsts failā.
+- **ANSI muoksla** (`.ans`) teik zeimāta juos pošys kruosuos, kai juo zeimēja DOS ekrans voi BBS: kodu lopys 437 bloki
+  i lineji, sešpadsmit VGA kruosys i kursora puorvītuojumi. `Shift+F3` tuo vītā ruoda juos vadeibys kodus.
 - **Attāls** teik zeimāts kai attāls terminālā, kas var zeimēt, ar kitty grafikys protokolu voi sixel. Lelokajai daļai
   attālu vajag Python pakotni Pillow (`pip install navigator-fm[images]`);
   bez jōs zeimej viņ PNG kitty terminālā. Cytur ruoda attāla baitus. `--graphics` [komandrindā](command-line.md#kruosys-un-rokstzeimis) pasaka, kū

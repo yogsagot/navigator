@@ -63,6 +63,8 @@ olur, ona klik etmək də keçid edir.
 - *documents* [plagini](plugins.md) ilə **reStructuredText, EPUB, Word və OpenDocument faylları** da səhifə kimi göstərilir,
   **PDF** isə səhifə-səhifə mətni kimi: içindəki şəkillər buraxılır, `F7` isə PDF-in mətnini tapmır, çünki
   o, faylın içində sıxılmış şəkildə saxlanılır.
+- **ANSI qrafikası** (`.ans`) DOS ekranının və ya BBS-in çəkdiyi kimi öz rəngləri ilə çəkilir: kod səhifəsi 437-nin
+  blokları və xətləri, on altı VGA rəngi və kursor hərəkətləri. `Shift+F3` əvəzinə onun escape kodlarını göstərir.
 - **Şəkil** onu çəkə bilən terminalda kitty qrafika protokolu və ya sixel vasitəsilə şəkil kimi çəkilir. Şəkillərin
   əksər növləri Pillow Python paketini tələb edir (`pip install navigator-fm[images]`); o olmadan yalnız kitty-də
   PNG çəkilir. Başqa yerlərdə şəklin baytları göstərilir. Terminaldan soruşmaq səhv nəticə verəndə, terminalın

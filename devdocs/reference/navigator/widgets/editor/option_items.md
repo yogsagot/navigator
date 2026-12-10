@@ -63,7 +63,7 @@ def viewer_items(viewer: Any) -> tuple[OptionItem, ...]
 ```
 
 The viewer's: the mode, Wrap, Syntax highlight, Hidden characters, the
-encoding, the file type and Markup view (`MD`, `HTML` or a plugin format's).
+encoding, the file type and Markup view (`MD`, `HTML`, `ANSI` or a plugin format's).
 
 ## Data
 
@@ -137,6 +137,14 @@ The Markdown mark, `M↓`, and a tag for HTML.
 ```python
 HTML = ('</>', icons.OPTION_HTML)
 ```
+
+### `ANSI`
+
+```python
+ANSI = ('▓▒', icons.OPTION_ANSI)
+```
+
+ANSI art: shades of a block, as the art is drawn with.
 
 ### `IMAGE`
 

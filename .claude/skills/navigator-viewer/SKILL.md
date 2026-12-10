@@ -115,6 +115,18 @@ description: The internal file viewer (F3, DN's FVIEWER.PAS) -- navigator/lib/vi
   editor skill has the rules), text mode only. A file of 256 KiB or less is lexed whole and exactly; deeper into a bigger one, a comment or string opened more than
   `LEX_BACK` above is not known to be open -- the documented limit. The window is keyed on path, encoding, size and file type
   (Shift+F6 re-lexes) and never asked for twice, so a line longer than it cannot loop.
+- **ANSI art** (`navigator/lib/viewer/ansi.py`, 2026-12-10, asked for): a built-in Markup-view format `ansi`
+  (`[viewer] render_ansi` + `ansi_masks`, `*.ans;*.ansi`; a row on *Viewer types*; mark `{ANSI art}`). The bytes are
+  played into a `pyte.Screen` (LNM on, so a bare LF is CR LF as ANSI.SYS took it) and its cells become **one picture
+  block** (`Builder.picture`), each row's `Row.picture` holding styled cells -- `_paint_rendered` paints those as
+  they are, cut at the view's width (no sideways scroll yet), as Help's `help_viewer` does. Rules: SAUCE record and
+  everything after `^Z` dropped, its width used; text is UTF-8 only when it reads so **and** looks like UTF-8 text
+  (a character past U+07FF, or only letters beyond ASCII) and no SAUCE -- two CP437 bytes are often valid UTF-8
+  (`█░` -> U+06F0) -- else CP437 unless the viewer was told another encoding; width 80 (a UTF-8 file as wide as its
+  widest line, for Help's 84-column screenshots); the 16 colours are `VGA_PALETTE` RGB, not the terminal's theme;
+  bold brightens fg, blink brightens bg (iCE); default light grey on black. Help's own strict reader
+  (`navigator/lib/help/ansi.py`) is separate and unchanged; `tests/test_viewer_ansi.py` checks the two agree on a
+  screenshot.
 - **Markup view: Markdown, reStructuredText, HTML and PDF rendered**, a departure (DN's viewer had none): Shift+F3, View > *Markup view*
   (`SwitchRendered`, handled by `FileWindow` and by `QuickViewer`, ticked; the strip's last item,
   `MD`, `RST` or `HTML` (`M↓`, `rST`, `</>` as symbols), dropped first from a short frame) renders the file rather than showing its source, in text mode only.

@@ -63,6 +63,9 @@ o texto, e un clic nela tamén alterna.
 - Co [complemento](plugins.md) *documents*, **os ficheiros reStructuredText, EPUB, Word e OpenDocument** tamén se mostran como
   unha páxina, e **un PDF** como o seu texto, páxina a páxina: as imaxes que contén omítense, e `F7` non atopa o
   texto dun PDF, porque vai comprimido dentro do ficheiro.
+- **A arte ANSI** (`.ans`) píntase nas súas propias cores, tal como a debuxaba unha pantalla de DOS ou unha BBS: os
+  bloques e liñas da páxina de códigos 437, as dezaseis cores VGA e os movementos do cursor. `Shift+F3` amosa no seu
+  lugar os seus códigos de escape.
 - **Unha imaxe** debúxase como imaxe nun terminal que sexa quen de facelo, mediante o protocolo gráfico de kitty ou
   sixel. A maioría dos tipos de imaxe precisan o paquete de Python Pillow (`pip install navigator-fm[images]`);
   sen el só se debuxa un PNG en kitty. Noutros casos móstranse os bytes da imaxe. `--graphics` na

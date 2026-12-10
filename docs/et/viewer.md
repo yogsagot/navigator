@@ -63,6 +63,8 @@ teksti, ja sellele klõpsamine vahetab samuti.
 - [Lisamooduliga](plugins.md) *documents* kuvatakse lehena ka **reStructuredTexti-, EPUB-, Wordi- ja OpenDocumenti-failid** ning
   **PDF** tekstina, lehekülgede kaupa: selles olevad pildid jäetakse välja ja `F7` ei leia PDF-i teksti, sest see on
   failis pakitud.
+- **ANSI-kunst** (`.ans`) joonistatakse selle enda värvides, nagu DOS-i ekraan või BBS selle joonistas: koodilehe 437
+  plokid ja jooned, kuusteist VGA värvi ja kursori liikumised. `Shift+F3` näitab selle asemel juhtkoode.
 - **Pilt** joonistatakse pildina terminalis, mis seda suudab, kitty graafikaprotokolli või sixeli kaudu. Enamik
   pildiliike vajab Pythoni paketti Pillow (`pip install navigator-fm[images]`); ilma selleta joonistatakse ainult
   PNG kitty'l. Mujal näidatakse pildi baite. `--graphics` [käsureal](command-line.md#värvid-ja-märgid)

@@ -674,6 +674,15 @@ class ViewerDefaultsData(Section):
     html_masks: str = Setting(
         "*.html;*.htm;*.xhtml", doc="The files F3 renders as HTML, as masks separated by ';'",
     )
+    #: The same for ANSI art -- a ``.ans`` file of text and escape codes, as
+    #: BBSes and DOS drew screens, and Help's screenshots -- painted in its
+    #: colours (``navigator.lib.viewer.ansi``, a departure: DN showed the bytes).
+    render_ansi: bool = Setting(
+        True, doc="F3 paints an ANSI art file in its colours rather than showing its escape codes",
+    )
+    ansi_masks: str = Setting(
+        "*.ans;*.ansi", doc="The files F3 paints as ANSI art, as masks separated by ';'",
+    )
     #: The same for a picture, drawn on a terminal that speaks kitty's
     #: graphics protocol or sixel (``navigator.lib.viewer.image``).
     render_images: bool = Setting(

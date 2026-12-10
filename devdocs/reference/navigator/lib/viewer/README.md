@@ -29,6 +29,7 @@ the way it does in a terminal.
 
 ## Modules
 
+- [`ansi`](ansi.md) -- ANSI art for F3's Markup view: a `.ans` file painted in its own colours.
 - [`dbf`](dbf.md) -- dBase files for File > View > As DataBase: DOS Navigator's `TDBFile` (DBWATCH.PAS) and the parts of `TDBViewer` (DBVIEW.PAS) that are not drawing.
 - [`html`](html.md) -- The viewer's *HTML* reading of a file: a departure, DN's viewer had none.
 - [`image`](image.md) -- The viewer's *Image* reading of a file: a departure, DN's viewer had none.

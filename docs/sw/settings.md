@@ -134,7 +134,7 @@ wa kihariri.
 
 ![Kisanduku cha Mipangilio kwenye ukurasa wa Aina za kitazamaji: kila aina ya faili ambayo F3 huonyesha kwa namna maalum, na kisanduku cha kuiwasha na vinyago vyake vya faili](shots/settings-viewer-types.svg)
 
-Faili zipi `F3` huonyesha kama kitu kingine kuliko maandishi yake: Markdown na HTML kama ukurasa, picha kama picha, CSV na TSV kama jedwali, na faili zenye muundo (JSON, YAML, TOML, XML) kama mti.
+Faili zipi `F3` huonyesha kama kitu kingine kuliko maandishi yake: Markdown na HTML kama ukurasa, sanaa ya ANSI kwa rangi zake, picha kama picha, CSV na TSV kama jedwali, na faili zenye muundo (JSON, YAML, TOML, XML) kama mti.
 Kila moja ina kisanduku cha kuiwasha na mstari wa [vinyago vya faili](panels.md#vinyago-vya-faili) vinavyosema ni faili zipi inatumika
 kwazo. *Hifadhidata za SQLite* ni kinyago cha faili zitakazofunguliwa kama hifadhidata.
 

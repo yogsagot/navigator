@@ -112,7 +112,7 @@ Opcions del visualitzador: *Mode hex* obre els fitxers en hexadecimal, *Ajusta l
 
 ![El quadre de configuració en la pàgina Tipus de visualització: cada classe de fitxer que F3 mostra de manera especial, amb una casella per activar-la i les seves màscares de fitxers](shots/settings-viewer-types.svg)
 
-Quins fitxers mostra `F3` com una altra cosa que el seu text: Markdown i HTML com a pàgina, les imatges com a imatges, CSV i TSV com a taula, i els fitxers estructurats (JSON, YAML, TOML, XML) com a arbre. Cadascun té una casella per activar-lo i una línia de [màscares de fitxers](panels.md#màscares-de-fitxers) que diu a quins fitxers s'aplica. *Bases de dades SQLite* és la màscara dels fitxers que s'han d'obrir com a base de dades.
+Quins fitxers mostra `F3` com una altra cosa que el seu text: Markdown i HTML com a pàgina, l'art ANSI amb els seus colors, les imatges com a imatges, CSV i TSV com a taula, i els fitxers estructurats (JSON, YAML, TOML, XML) com a arbre. Cadascun té una casella per activar-lo i una línia de [màscares de fitxers](panels.md#màscares-de-fitxers) que diu a quins fitxers s'aplica. *Bases de dades SQLite* és la màscara dels fitxers que s'han d'obrir com a base de dades.
 
 ## Plafons de fitxers
 

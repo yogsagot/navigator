@@ -171,7 +171,7 @@ MARKUP_FORMATS: dict[str, MarkupFormat] = {}
 ### `BUILT_IN_FORMATS`
 
 ```python
-BUILT_IN_FORMATS = ('image', 'html', 'markdown')
+BUILT_IN_FORMATS = ('image', 'html', 'markdown', 'ansi')
 ```
 
 What Navigator's own formats are called, which a plugin's may not be.

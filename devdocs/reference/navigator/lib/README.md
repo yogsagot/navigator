@@ -15,7 +15,7 @@ Navigator's supporting code: everything the application and its widgets use.
 - [`drives`](drives/README.md) -- Drives: where a panel's files are -- the disk, a server, an archive.
 - [`editor`](editor/README.md) -- F4's model: DOS Navigator's editor (`MICROED.PAS`, `EDITOR.PAS`) without its widgets.
 - [`file_ops`](file_ops/README.md) -- File operations without their widgets: copy, move, link, erase, attributes, find.
-- [`help`](help/README.md) -- F1 Help's model: the pages are Markdown under `docs/` (the `navigator-help` skill has the rules), and [`ansi`](help/ansi.md) reads the screenshots Help shows in their SVGs' place.
+- [`help`](help/README.md) -- F1 Help's model: the pages are Markdown under `docs/` (the `navigator-help` skill has the rules), and `ansi` reads the screenshots Help shows in their SVGs' place.
 - [`highlight`](highlight/README.md) -- Syntax highlighting: DOS Navigator's `DN.HGL` and `DoHighlite`, by Pygments.
 - [`plugins`](plugins/README.md) -- Plugins: code that is not Navigator's, loaded into it.
 - [`system`](system/README.md) -- The host system: the subshell, worker threads, disks, memory, printing.

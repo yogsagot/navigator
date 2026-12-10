@@ -89,7 +89,7 @@ class MarkupFormat:
 MARKUP_FORMATS: dict[str, MarkupFormat] = {}
 
 #: What Navigator's own formats are called, which a plugin's may not be.
-BUILT_IN_FORMATS = ("image", "html", "markdown")
+BUILT_IN_FORMATS = ("image", "html", "markdown", "ansi")
 
 
 def register_markup_format(name: str, masks: str, render: Callable[..., Any], *, label: str, short: str = "",

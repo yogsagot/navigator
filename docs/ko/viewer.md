@@ -64,6 +64,8 @@
 - *documents* [플러그인](plugins.md)이 있으면 **reStructuredText, EPUB, Word, OpenDocument 파일**도 페이지로 보여 주고,
   **PDF**는 그 텍스트를 페이지별로 보여 줍니다. 안에 든 그림은 빠지며, PDF의 텍스트는 파일 안에 압축되어
   있으므로 `F7` 키로는 찾지 못합니다.
+- **ANSI 아트**(`.ans`)는 DOS 화면이나 BBS가 그리던 그대로 자체 색으로 그려집니다. 코드 페이지 437의 블록과 선, VGA의 16가지 색, 커서 이동까지 그대로입니다. `Shift+F3`을
+  누르면 대신 이스케이프 코드를 보여 줍니다.
 - **그림**은 그림을 그릴 수 있는 터미널에서 kitty의 그래픽 프로토콜이나 sixel로 그림으로 그려집니다. 대부분의
   그림 종류에는 Python 패키지 Pillow가 필요합니다(`pip install navigator-fm[images]`). Pillow가 없으면 kitty에서
   PNG만 그려집니다. 그 밖의 경우에는 그림의 바이트를 보여 줍니다. 터미널에 물어보는 것이 잘 되지 않을 때는

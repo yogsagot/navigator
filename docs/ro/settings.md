@@ -140,10 +140,10 @@ lungi, iar *Bandă de opțiuni* este ca la editor.
 
 ![Caseta Setări la pagina Tipuri vizualizare: fiecare tip de fișier pe care F3 îl afișează special, cu o casetă care îl comută și măștile sale de fișiere](shots/settings-viewer-types.svg)
 
-Ce fișiere afișează `F3` altfel decât ca text: Markdown și HTML ca pagină,
-imaginile ca imagini, CSV și TSV ca tabel, iar fișierele structurate (JSON, YAML, TOML, XML) ca arbore. Fiecare
-are o casetă de bifare care îl activează și o linie de [măști de fișiere](panels.md#măști-de-fișiere) care spune la ce
-fișiere se aplică. *Baze de date SQLite* este masca fișierelor care se deschid ca bază de date.
+Ce fișiere afișează `F3` altfel decât ca text: Markdown și HTML ca pagină, arta ANSI în culorile ei, imaginile ca
+imagini, CSV și TSV ca tabel, iar fișierele structurate (JSON, YAML, TOML, XML) ca arbore. Fiecare are o casetă de
+bifare care îl activează și o linie de [măști de fișiere](panels.md#măști-de-fișiere) care spune la ce fișiere se
+aplică. *Baze de date SQLite* este masca fișierelor care se deschid ca bază de date.
 
 ## Panouri de fișiere
 

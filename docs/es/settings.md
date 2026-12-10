@@ -141,10 +141,10 @@ Opciones del visor: *Modo hex* abre los archivos en hexadecimal, *Ajustar línea
 
 ![El cuadro Ajustes en su página Tipos de visor: cada clase de archivo que F3 muestra de forma especial, con una casilla para activarla y sus máscaras de archivo](shots/settings-viewer-types.svg)
 
-Qué archivos muestra `F3` como algo distinto de su texto: Markdown y HTML como una página, imágenes como imágenes, CSV
-y TSV como una tabla, y archivos estructurados (JSON, YAML, TOML, XML) como un árbol. Cada uno tiene una casilla para
-activarlo y una línea de [máscaras de archivo](panels.md#máscaras-de-archivos) que indica a qué archivos se aplica.
-*Bases SQLite* es la máscara de los archivos que se abren como base de datos.
+Qué archivos muestra `F3` como algo distinto de su texto: Markdown y HTML como una página, el arte ANSI en sus
+colores, imágenes como imágenes, CSV y TSV como una tabla, y archivos estructurados (JSON, YAML, TOML, XML) como un
+árbol. Cada uno tiene una casilla para activarlo y una línea de [máscaras de archivo](panels.md#máscaras-de-archivos)
+que indica a qué archivos se aplica. *Bases SQLite* es la máscara de los archivos que se abren como base de datos.
 
 ## Paneles
 

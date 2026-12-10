@@ -65,6 +65,9 @@ egy kattintás rá szintén vált.
 - A *documents* [bővítménnyel](plugins.md) **a reStructuredText, EPUB, Word és OpenDocument fájlok** is oldalként jelennek
   meg, **a PDF** pedig a szövegeként, oldalanként: a benne lévő képek kimaradnak, és az `F7` nem találja meg a PDF
   szövegét, amely tömörítve van a fájlban.
+- **Az ANSI-grafika** (`.ans`) a saját színeivel rajzolódik ki, ahogy egy DOS-képernyő vagy egy BBS rajzolta: a
+  437-es kódlap blokkjaival és vonalaival, a tizenhat VGA-színnel és a kurzor mozgásaival. A `Shift+F3` helyette a
+  vezérlőkódjait mutatja.
 - **A kép** képként jelenik meg egy olyan terminálon, amely képes megrajzolni, a kitty grafikus protokollján vagy
   sixelen keresztül. A legtöbb képfajtához a Pillow Python-csomag szükséges (`pip install navigator-fm[images]`);
   nélküle csak a PNG-képek rajzolódnak ki kittyn. Máshol a kép bájtjai jelennek meg. A `--graphics` kapcsoló a

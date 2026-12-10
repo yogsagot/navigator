@@ -112,7 +112,7 @@ Ikustailearen aukerak: *Hex modua*-k fitxategiak hex-ean irekitzen ditu, *Egokit
 
 ![Ezarpenak koadroa Ikustaile-motak orrian: F3-k modu berezian erakusten duen fitxategi mota bakoitza, aktibatzeko koadro batekin eta bere fitxategi-maskarekin](shots/settings-viewer-types.svg)
 
-`F3`-k zein fitxategi erakusten dituen testua ez den beste zerbait gisa: Markdown eta HTML orri gisa, irudiak irudi gisa, CSV eta TSV taula gisa, eta fitxategi egituratuak (JSON, YAML, TOML, XML) zuhaitz gisa. Bakoitzak aktibatzeko koadro bat du eta zeini aplikatzen zaion esaten duten [fitxategi-maskaren](panels.md#fitxategi-maskarak) lerro bat. *SQLite datu-baseak* datu-base gisa irekiko diren fitxategien maskara da.
+`F3`-k zein fitxategi erakusten dituen testua ez den beste zerbait gisa: Markdown eta HTML orri gisa, ANSI artea bere koloreetan, irudiak irudi gisa, CSV eta TSV taula gisa, eta fitxategi egituratuak (JSON, YAML, TOML, XML) zuhaitz gisa. Bakoitzak aktibatzeko koadro bat du eta zeini aplikatzen zaion esaten duten [fitxategi-maskaren](panels.md#fitxategi-maskarak) lerro bat. *SQLite datu-baseak* datu-base gisa irekiko diren fitxategien maskara da.
 
 ## Fitxategi-panelak
 

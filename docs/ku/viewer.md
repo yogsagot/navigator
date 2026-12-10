@@ -53,6 +53,7 @@ Hin pel wekî tiştekî ji nivîsa xwe cuda tên nîşandan. `Shift+F3`, an *Dî
 
 - **Markdown û HTML** wekî rûpel têne nîşandan: sernav, lîste, tablo, gotin û blokên kodê hatine rêzkirin, û paragraf li gorî firehiya paceyê hatine rijandin. Termînala we dikare girêdanek li ser rûpelê veke. Lêgerîna bi `F7` nivîsa pelê bi xwe dinihêre û cih li ser rûpelê nîşan dide.
 - Bi [pêveka](plugins.md) *documents*, **pelên reStructuredText, EPUB, Word û OpenDocument** jî wekî rûpel têne nîşandan, û **PDF** wekî nivîsa xwe, rûpel bi rûpel: wêneyên tê de nayên nîşandan, û `F7` nivîsa PDF-ê nabîne, ji ber ku ew di nav pelê de pakkirî ye.
+- **Hunera ANSI** (`.ans`) bi rengên xwe tê xêzkirin, wek ku ekraneke DOS an BBS ew xêz dikir: blok û xetên wê yên code page 437, şanzdeh rengên wê yên VGA û livînên nîşanderê. `Shift+F3` li şûna wê kodên wê yên escape nîşan dide.
 - **Wêne** li ser termînalekî ku dikare wêneyekî xêz bike, bi protokola grafîkê ya kitty an bi sixel, wekî wêne tê xêzkirin. Piraniya cureyên wêneyan pakêta Python Pillow hewce dikin (`pip install navigator-fm[images]`); bêyî wê tenê PNG li ser kitty tê xêzkirin. Li derekî din baytên wêne tên nîşandan. Gava pirsîna termînalê xelet derkeve, `--graphics` li ser [rêza fermanê](command-line.md#reng-û-tîp) dibêje ku termînal çi dikare bike.
 - **JSON, YAML, TOML, XML û lîsteyên taybetiyan** wekî nivîs vedibin, û `Shift+F3` wan wekî [darê daneyan](#darê-daneyan) nîşan dide.
 - **Pelên dBase, SQLite û CSV** wekî [tabloya](#tablo) tomaran di paceyeke xwe de vedibin.

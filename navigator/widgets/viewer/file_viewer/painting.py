@@ -403,7 +403,14 @@ class Painting(_Base):
             index = self.render_row + y
             if index >= len(layout.rows):
                 break
-            cells, columns = _laid_row(layout.rows[index], width)
+            row = layout.rows[index]
+            if row.picture is not None:
+                # ANSI art: the cells as the file coloured them, cut where the view ends.
+                for x, (char, look) in enumerate(row.picture[:width]):
+                    if char != "":
+                        surface.set_cell(x, y, char, selected if (index, x) in marks else look)
+                continue
+            cells, columns = _laid_row(row, width)
             for x, (char, classes, link) in enumerate(cells[:width]):
                 if (index, columns[x]) in marks:
                     look = selected

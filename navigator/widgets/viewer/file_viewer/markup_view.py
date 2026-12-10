@@ -42,7 +42,7 @@ class MarkupView(_Base):
     @staticmethod
     def format_by_name(path: Path | str | None) -> str:
         """The format *path* is rendered in when it opens -- ``image``,
-        ``html`` or ``markdown``, or a plugin's (the documents plugin's
+        ``html``, ``ansi`` or ``markdown``, or a plugin's (the documents plugin's
         reStructuredText and PDF) -- or "" for none: its name one of
         ``[viewer]``'s ``image_masks``, ``html_masks`` or ``markdown_masks``,
         that format's switch on, else a plugin format's masks."""
@@ -52,6 +52,7 @@ class MarkupView(_Base):
         name = Path(path).name.lower()
         for format, on, masks in (("image", settings.render_images, settings.image_masks),
                                   ("html", settings.render_html, settings.html_masks),
+                                  ("ansi", settings.render_ansi, settings.ansi_masks),
                                   ("markdown", settings.render_markdown, settings.markdown_masks)):
             if on and any(fnmatch.fnmatchcase(name, mask.strip().lower())
                           for mask in masks.split(";") if mask.strip()):
@@ -66,6 +67,8 @@ class MarkupView(_Base):
             return tr("Image")
         if format == "html":
             return tr("HTML")
+        if format == "ansi":
+            return tr("ANSI art")
         added = registry.MARKUP_FORMATS.get(format)
         return added.label if added is not None else tr("Markdown")
 

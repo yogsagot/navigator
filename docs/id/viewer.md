@@ -64,6 +64,9 @@ Anda melihat teksnya, dan mengekliknya juga beralih.
 - Dengan [plugin](plugins.md) *documents*, **berkas reStructuredText, EPUB, Word, dan OpenDocument** juga ditampilkan sebagai
   halaman, dan **PDF** sebagai teksnya, halaman demi halaman: gambar di dalamnya dilewati, dan `F7` tidak menemukan
   teks PDF, yang tersimpan terkompresi di dalam berkas.
+- **Seni ANSI** (`.ans`) digambar dengan warnanya sendiri, seperti layar DOS atau BBS menggambarnya: blok dan garis
+  code page 437-nya, enam belas warna VGA-nya, dan gerakan kursornya. `Shift+F3` menampilkan kode escape-nya sebagai
+  gantinya.
 - **Gambar** digambar sebagai gambar pada terminal yang mampu, melalui protokol grafis kitty atau sixel.
   Sebagian besar jenis gambar memerlukan paket Python Pillow (`pip install navigator-fm[images]`); tanpanya hanya
   PNG di kitty yang digambar. Di tempat lain byte gambar itu yang ditampilkan. `--graphics` di [baris

@@ -64,6 +64,9 @@ is doorgestreept zolang u de tekst ziet, en een klik erop wisselt ook.
 - Met de [plug-in](plugins.md) *documents* worden ook **reStructuredText-, EPUB-, Word- en OpenDocument-bestanden** als pagina
   getoond, en **een PDF** als zijn tekst, pagina voor pagina: afbeeldingen erin worden weggelaten, en `F7` vindt de
   tekst van een PDF niet, omdat die in het bestand ingepakt zit.
+- **ANSI-art** (`.ans`) wordt in zijn eigen kleuren getekend, zoals een DOS-scherm of een BBS het tekende: de blokken
+  en lijnen van codepagina 437, de zestien VGA-kleuren en de bewegingen van de cursor. `Shift+F3` toont in plaats
+  daarvan de escapecodes.
 - **Een afbeelding** wordt als afbeelding getekend op een terminal die er een kan tekenen, via het
   grafische protocol van kitty of via sixel. De meeste soorten afbeeldingen hebben het Python-pakket Pillow nodig
   (`pip install navigator-fm[images]`); zonder dat wordt alleen een PNG op kitty getekend. Elders worden de bytes

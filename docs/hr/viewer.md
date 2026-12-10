@@ -63,6 +63,9 @@ tekst, a klik na nju također prebacuje.
 - S [dodatkom](plugins.md) *documents* **datoteke reStructuredText, EPUB, Word i OpenDocument** također se prikazuju kao
   stranica, a **PDF** kao tekst, stranicu po stranicu: slike u njemu izostavljaju se, a `F7` ne pronalazi tekst
   PDF-a, jer je on spakiran unutar datoteke.
+- **ANSI grafika** (`.ans`) crta se u vlastitim bojama, onako kako ju je crtao DOS zaslon ili BBS: blokovi i linije
+  iz kodne stranice 437, šesnaest VGA boja i pomaci kursora. `Shift+F3` umjesto toga prikazuje njezine kontrolne
+  kodove.
 - **Slika** se crta kao slika na terminalu koji to može, pomoću kittyjeva grafičkog protokola ili sixela. Većini
   vrsta slika potreban je Python paket Pillow (`pip install navigator-fm[images]`); bez njega se crta samo PNG na
   kittyju. Drugdje se prikazuju bajtovi slike. `--graphics` u [naredbenom retku](command-line.md#boje-i-znakovi)

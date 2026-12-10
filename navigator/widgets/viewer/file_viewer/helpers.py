@@ -52,21 +52,26 @@ HEAD = 256
 _RENDERER = Background("nav-view-render", workers=1)
 
 #: How each format a file can be rendered as is laid out.
-RENDERERS = {"markdown": markdown.render, "html": None}
+RENDERERS = {"markdown": markdown.render, "html": None, "ansi": None}
 
 
 def _renderer(format: str) -> Any:
-    """*format*'s renderer.  HTML's is imported on first use: ``html.parser``
-    is a few milliseconds of every start, the quick view being in the
-    file manager's markup whether or not it is ever shown."""
+    """*format*'s renderer.  HTML's and ANSI art's are imported on first use:
+    ``html.parser`` is a few milliseconds of every start, the quick view being
+    in the file manager's markup whether or not it is ever shown."""
     if format not in RENDERERS:
         # A plugin's (``navigator.lib.viewer.registry``).
         return registry.MARKUP_FORMATS[format].render
     found = RENDERERS[format]
     if found is None:
-        from navigator.lib.viewer import html
+        if format == "ansi":
+            from navigator.lib.viewer import ansi
 
-        found = RENDERERS[format] = html.render
+            found = RENDERERS[format] = ansi.render
+        else:
+            from navigator.lib.viewer import html
+
+            found = RENDERERS[format] = html.render
     return found
 
 

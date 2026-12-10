@@ -131,10 +131,10 @@ tāda pati kā redaktoram.
 
 ![Logs Uzstādījumi lapā Skatītāja tipi: katrs failu veids, ko F3 rāda īpaši, ar rūtiņu tā ieslēgšanai un tā failu maskām](shots/settings-viewer-types.svg)
 
-Kurus failus `F3` rāda citādi, nevis kā to tekstu: Markdown un HTML kā lapu, attēlus kā attēlus, CSV un TSV kā tabulu,
-un strukturētus failus (JSON, YAML, TOML, XML) kā koku. Katram ir rūtiņa tā ieslēgšanai un [failu
-masku](panels.md#failu-maskas) rinda, kas nosaka, uz kuriem failiem tas attiecas. *SQLite datubāzes* ir maska failiem,
-ko atvērt kā datubāzi.
+Kurus failus `F3` rāda citādi, nevis kā to tekstu: Markdown un HTML kā lapu, ANSI mākslu tās krāsās, attēlus kā
+attēlus, CSV un TSV kā tabulu, un strukturētus failus (JSON, YAML, TOML, XML) kā koku. Katram ir rūtiņa tā
+ieslēgšanai un [failu masku](panels.md#failu-maskas) rinda, kas nosaka, uz kuriem failiem tas attiecas. *SQLite
+datubāzes* ir maska failiem, ko atvērt kā datubāzi.
 
 ## Failu paneļi
 

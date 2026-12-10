@@ -63,6 +63,9 @@ ratllada mentre veieu el text, i un clic a la marca també hi canvia.
 - Amb el [connector](plugins.md) *documents*, **els fitxers reStructuredText, EPUB, Word i OpenDocument** també es mostren com
   a pàgina, i **un PDF** com el seu text, pàgina per pàgina: les imatges que conté s'ometen, i `F7` no troba el
   text d'un PDF, que és empaquetat dins del fitxer.
+- **L'art ANSI** (`.ans`) es pinta amb els seus propis colors, tal com el dibuixava una pantalla de DOS o una BBS:
+  els blocs i les línies de la pàgina de codis 437, els setze colors VGA i els moviments del cursor. `Shift+F3` en
+  mostra en canvi els codis d'escapament.
 - **Una imatge** es dibuixa com a imatge en un terminal que en sàpiga dibuixar, mitjançant el protocol gràfic de
   kitty o sixel. La majoria de tipus d'imatge necessiten el paquet de Python Pillow (`pip install navigator-fm[images]`);
   sense ell només es dibuixa un PNG a kitty. En els altres casos es mostren els bytes de la imatge. `--graphics` a la

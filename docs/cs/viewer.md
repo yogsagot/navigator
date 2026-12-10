@@ -63,6 +63,9 @@ dokud vidíte text, a kliknutí na ni také přepíná.
 - Se [zásuvným modulem](plugins.md) *documents* se jako stránka zobrazují i **soubory reStructuredText, EPUB, Word a OpenDocument**
   a **PDF** jako svůj text, stránku po stránce: obrázky v něm jsou vynechány a `F7` nenajde text PDF, který je v
   souboru zabalený.
+- **Grafika ANSI** (`.ans`) se vykreslí ve vlastních barvách, jak ji kreslila obrazovka DOSu nebo BBS: její bloky a
+  čáry z kódové stránky 437, jejích šestnáct barev VGA a její pohyby kurzoru. `Shift+F3` místo toho ukáže její řídicí
+  kódy.
 - **Obrázek** se na terminálu, který umí obrázky kreslit, vykreslí jako obrázek, pomocí grafického protokolu
   kitty nebo sixel. Většina druhů obrázků potřebuje balíček Pythonu Pillow (`pip install navigator-fm[images]`);
   bez něj se vykreslí jen PNG na kitty. Jinde se zobrazí bajty obrázku. `--graphics` na

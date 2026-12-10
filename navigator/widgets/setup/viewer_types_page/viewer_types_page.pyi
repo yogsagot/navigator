@@ -21,6 +21,8 @@ class ViewerTypesPage(SettingsPage, _Component):
     markdown_masks: InputLine
     html: CheckBoxes
     html_masks: InputLine
+    ansi: CheckBoxes
+    ansi_masks: InputLine
     images: CheckBoxes
     images_masks: InputLine
     tables: CheckBoxes

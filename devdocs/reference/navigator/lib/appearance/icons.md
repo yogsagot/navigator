@@ -210,6 +210,12 @@ OPTION_HIDDEN = '\uf1dd'
 OPTION_MARKDOWN = '\uf48a'
 ```
 
+### `OPTION_ANSI`
+
+```python
+OPTION_ANSI = '\uf120'
+```
+
 ### `OPTION_HTML`
 
 ```python

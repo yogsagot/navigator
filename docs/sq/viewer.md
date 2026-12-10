@@ -63,6 +63,9 @@ sa kohë shihni tekstin, dhe një klikim mbi të e kalon po ashtu.
 - Me [shtojcën](plugins.md) *documents*, edhe **skedarët reStructuredText, EPUB, Word dhe OpenDocument** shfaqen si faqe, dhe
   **një PDF** si teksti i tij, faqe pas faqeje: figurat në të lihen jashtë, dhe `F7` nuk e gjen tekstin e një
   PDF-je, sepse ai është i paketuar brenda skedarit.
+- **Arti ANSI** (`.ans`) vizatohet me ngjyrat e veta, ashtu si e vizatonte një ekran DOS ose një BBS: blloqet dhe
+  vijat e faqes së kodit 437, gjashtëmbëdhjetë ngjyrat VGA dhe lëvizjet e kursorit. `Shift+F3` shfaq në vend të kësaj
+  kodet e tij të kontrollit.
 - **Një figurë** vizatohet si figurë në një terminal që mund ta vizatojë, përmes protokollit grafik të kitty-t ose
   sixel. Shumica e llojeve të figurave kërkojnë paketën Python Pillow (`pip install navigator-fm[images]`);
   pa të vizatohet vetëm një PNG në kitty. Gjetkë shfaqen bajtet e figurës. `--graphics` te

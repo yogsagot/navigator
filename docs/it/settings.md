@@ -139,10 +139,10 @@ opzioni* è come quella dell'editor.
 
 ![Il riquadro Impostazioni alla pagina Tipi di visore: ogni tipo di file che F3 mostra in modo speciale, con una casella per attivarlo e le sue maschere di file](shots/settings-viewer-types.svg)
 
-Quali file `F3` mostra come qualcosa di diverso dal loro testo: Markdown e HTML come pagina, le immagini come
-immagini, CSV e TSV come tabella, e i file strutturati (JSON, YAML, TOML, XML) come albero. Ciascuno ha una casella
-per attivarlo e una riga di [maschere di file](panels.md#maschere-di-file) che dice a quali file si applica. *Database
-SQLite* è la maschera dei file da aprire come database.
+Quali file `F3` mostra come qualcosa di diverso dal loro testo: Markdown e HTML come pagina, l'arte ANSI nei suoi
+colori, le immagini come immagini, CSV e TSV come tabella, e i file strutturati (JSON, YAML, TOML, XML) come albero.
+Ciascuno ha una casella per attivarlo e una riga di [maschere di file](panels.md#maschere-di-file) che dice a quali
+file si applica. *Database SQLite* è la maschera dei file da aprire come database.
 
 ## Pannelli file
 
